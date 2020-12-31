@@ -5,7231 +5,3068 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Ordinanza del 31 ottobre 1947 sull'assicurazione per la vecchiaia e per i superstiti (OAVS)"
 short: "OAVS"
 lang: "it"
-version: "2020-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20200921/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20200921-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20210101/it/xml/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20210101-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza
-sull’assicurazione per la vecchiaia e per i superstiti
-
 831.101
 
-(OAVS)1
-del 31 ottobre 1947 (Stato 21 settembre 2020)
+Ordinanza<br>sull’assicurazione per la vecchiaia e per i superstiti
+
+(OAVS)[^1]
+
+del 31 ottobre 1947 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
-del diritto delle assicurazioni sociali (LPGA);
-visto l’articolo 154 capoverso 2 della legge federale del 20 dicembre 19463
-sull’assicurazione per la vecchiaia e per i superstiti (LAVS),4
+
+visto l’articolo 81 della legge federale del 6 ottobre 2000[^2] sulla parte generale <br>del diritto delle assicurazioni sociali (LPGA); <br>visto l’articolo 154 capoverso 2 della legge federale del 20 dicembre 1946[^3] <br>sull’assicurazione per la vecchiaia e per i superstiti (LAVS),[^4]
+
 ordina:
 
-Capo primo: Persone assicurate
-A.5 Assoggettamento
-Art. 16
+# Capo primo: Persone assicurate
 
-Cittadini svizzeri che lavorano all’estero al servizio di
-un’organizzazione internazionale
+## A.[^5] Assoggettamento
 
-Il Comitato internazionale della Croce Rossa e della Mezzaluna Rossa è un’organizzazione internazionale considerata datore di lavoro ai sensi dell’articolo 1a capoverso 1 lettera c numero 2 LAVS.
-Art. 1a
+###### Art. 1[^6] Cittadini svizzeri che lavorano all’estero al servizio <br>di un’organizzazione internazionale
 
-Cittadini svizzeri che lavorano all’estero al servizio di
-un’organizzazione privata di assistenza
+Il Comitato internazionale della Croce Rossa è un’organizzazione internazionale considerata datore di lavoro ai sensi dell’articolo 1*a* capoverso 1 lettera c numero 2 LAVS ma solo nella misura prevista all’articolo 12*a* dell’Accordo del 19 marzo 1993[^7] tra il Consiglio federale svizzero e il Comitato internazionale della Croce Rossa per determinare lo statuto giuridico del Comitato in Svizzera.
 
-1 Si intendono per organizzazioni private di assistenza sostenute in modo sostanziale
-dalla Confederazione secondo l’articolo 1a capoverso 1 lettera c numero 3 LAVS, le
-organizzazioni con le quali esiste una relazione contrattuale regolare come un contratto di programma o che ricevono sussidi regolari dalla Direzione dello sviluppo e
-della Cooperazione (DSC), comprese quelle sostenute tramite UNITE7.8
+###### Art. 1a Cittadini svizzeri che lavorano all’estero al servizio di un’organizzazione privata di assistenza
 
-CS 8 493
-1
-Nuovo tit. giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2338). Secondo la medesima disp. i tit. marg. sono stati accentrati.
-2
-RS 830.1
-3
-RS 831.10
-4
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-5
-Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2824).
-6
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-7
-Associazione Svizzera per lo scambio di persone nella cooperazione internazionale.
-8
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
+<sup>1</sup> Si intendono per organizzazioni private di assistenza sostenute in modo sostanziale dalla Confederazione secondo l’articolo 1a capoverso 1 lettera c numero 3 LAVS, le organizzazioni con le quali esiste una relazione contrattuale regolare come un contratto di programma o che ricevono sussidi regolari dalla Direzione dello sviluppo e della Cooperazione (DSC), comprese quelle sostenute tramite UNITE[^8].[^9]
 
-1
+<sup>2</sup> L’Ufficio federale delle assicurazioni sociali (Ufficio federale) allestisce in collaborazione con la DSC la lista delle organizzazioni interessate.
 
-831.101
+## B. Esenzioni dall’assicurazione[^10]
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 1b[^11] Stranieri con privilegi diplomatici
 
-2 L’Ufficio federale delle assicurazioni sociali (Ufficio federale) allestisce in colla-
+Sono considerati stranieri che fruiscono di immunità e privilegi ai sensi dell’articolo 1*a* capoverso 2 lettera a LAVS:[^12]
 
-borazione con la DSC la lista delle organizzazioni interessate.
+- a.[^13] i membri del personale delle missioni diplomatiche, delle missioni permanenti o altre rappresentanze presso organizzazioni intergovernative e delle missioni speciali di cui all’articolo 2 della legge del 22 giugno 2007[^14] sullo Stato ospite, nonché i membri delle loro famiglie senza attività lucrativa;
+- b.[^15] i membri del personale di carriera dei posti consolari, nonché i membri delle loro famiglie senza attività lucrativa;
+- c.[^16] le persone beneficiarie di cui all’articolo 2 capoverso 2 lettera a della legge del 22 giugno 2007 sullo Stato ospite, nonché i membri delle loro famiglie senza attività lucrativa, se tali persone beneficiarie sono chiamate in veste ufficiale presso un’organizzazione intergovernativa, un’istituzione internazionale, un segretariato o altro organo istituito da un trattato internazionale, una commissione indipendente, un tribunale internazionale, un tribunale arbitrale o un altro organismo internazionale ai sensi della legge sullo Stato ospite;
+- d.[^17] il personale di IATA[^18] e SITA[^19], nonché i membri delle loro famiglie senza attività lucrativa.
 
-B. Esenzioni dall’assicurazione9
-Art. 1b10
+###### Art. 2[^20] Periodo di tempo relativamente breve
 
-Stranieri con privilegi diplomatici
+Per attività lucrativa esercitata per un periodo di tempo relativamente breve ai sensi dell’articolo 1*a* capoverso 2 lettera c LAVS s’intende un’attività lucrativa esercitata durante al massimo tre mesi consecutivi per anno civile.
 
-Sono considerati stranieri che fruiscono di immunità e privilegi ai sensi dell’articolo 1a capoverso 2 lettera a LAVS:11
-a.12 i membri del personale delle missioni diplomatiche, delle missioni permanenti o altre rappresentanze presso organizzazioni intergovernative e delle
-missioni speciali di cui all’articolo 2 della legge del 22 giugno 200713 sullo
-Stato ospite, nonché i membri delle loro famiglie senza attività lucrativa;
-b.14 i membri del personale di carriera dei posti consolari, nonché i membri delle
-loro famiglie senza attività lucrativa;
-c.15 le persone beneficiarie di cui all’articolo 2 capoverso 2 lettera a della legge
-del 22 giugno 2007 sullo Stato ospite, nonché i membri delle loro famiglie
-senza attività lucrativa, se tali persone beneficiarie sono chiamate in veste
-ufficiale presso un’organizzazione intergovernativa, un’istituzione internazionale, un segretariato o altro organo istituito da un trattato internazionale,
-una commissione indipendente, un tribunale internazionale, un tribunale arbitrale o un altro organismo internazionale ai sensi della legge sullo Stato
-ospite;
-d.16 il personale di IATA17 e SITA18, nonché i membri delle loro famiglie senza
-attività lucrativa.
+###### Art. 3 Persone che partecipano ad un’assicurazione statale estera per la vecchiaia e per i superstiti
 
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
+<sup>1</sup> Le persone che partecipano ad un’assicurazione statale estera per la vecchiaia e per i superstiti, per le quali l’assoggettamento all’assicurazione giusta la legge federale costituisce un doppio onere che non si potrebbe equamente imporre, devono essere esentate, a richiesta motivata, dall’assicurazione obbligatoria da parte della cassa di compensazione competente.
 
-2
+<sup>2</sup> ...[^21]
 
-Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-Originario art. 1. Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal
-1° gen. 1999 (RU 1998 2579).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
-gen. 2008 (RU 2007 6657).
-RS 192.12
-Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
-gen. 2008 (RU 2007 6657).
-Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
-gen. 2008 (RU 2007 6657).
-Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° lug. 2000
-(RU 2000 1765).
-Organizzazione Internazionale dell’Aviazione Civile.
-Société internationale de télécommunication aéronautique.
+###### Art. 4[^22]
 
-Assicurazione per la vecchiaia e per i superstiti. O
+## C. Adesione all’assicurazione[^23]
 
-Art. 219
+### I.[^24] Persone occupate all’estero da un datore di lavoro in Svizzera
 
-831.101
-
-Periodo di tempo relativamente breve
-
-Per attività lucrativa esercitata per un periodo di tempo relativamente breve ai sensi
-dell’articolo 1a capoverso 2 lettera c LAVS s’intende un’attività lucrativa esercitata
-durante al massimo tre mesi consecutivi per anno civile.
-Art. 3
-
-Persone che partecipano ad un’assicurazione statale estera per la
-vecchiaia e per i superstiti
-
-1 Le persone che partecipano ad un’assicurazione statale estera per la vecchiaia e per
-
-i superstiti, per le quali l’assoggettamento all’assicurazione giusta la legge federale
-costituisce un doppio onere che non si potrebbe equamente imporre, devono essere
-esentate, a richiesta motivata, dall’assicurazione obbligatoria da parte della cassa di
-compensazione competente.
-2 ...20
-
-Art. 421
-
-C. Adesione all’assicurazione22
-I.23 Persone occupate all’estero da un datore di lavoro in Svizzera
-Art. 5
-
-Diritto di continuare l’assicurazione
+###### Art. 5 Diritto di continuare l’assicurazione
 
 Le persone che lavorano all’estero per un datore di lavoro in Svizzera possono continuare l’assicurazione se esse sono state assicurate almeno durante cinque anni consecutivi immediatamente prima:
-a.
 
-dell’inizio dell’attività all’estero; o
+- a. dell’inizio dell’attività all’estero; o
+- b. del termine del periodo di attività all’estero ammesso da una convenzione internazionale.
 
-b.
+###### Art. 5a[^25] Richiesta
 
-del termine del periodo di attività all’estero ammesso da una convenzione
-internazionale.
+Per continuare l’assicurazione occorre presentare alla competente cassa di compensa-zione una richiesta in forma scritta o tramite un sistema d’informazione previsto nell’ambito dell’assoggettamento assicurativo.
 
-Art. 5a24
+###### Art. 5b Inizio dell’assicurazione
 
-Richiesta
+<sup>1</sup> L’assicurazione è continuata senza interruzione, se la richiesta è depositata entro un termine di sei mesi a contare dal giorno in cui le condizioni dell’articolo 5 sono soddisfatte.
 
-Per continuare l’assicurazione occorre presentare alla competente cassa di compensa-zione una richiesta in forma scritta o tramite un sistema d’informazione previsto
-nell’ambito dell’assoggettamento assicurativo.
+<sup>2</sup> Dopo la scadenza del termine non è più possibile continuare l’assicurazione.
 
-19
-20
-21
-22
-23
-24
+###### Art. 5c Fine dell’assicurazione
 
-Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4759).
-Abrogato dal n. I del DCF del 30 dic. 1953, con effetto dal 1° gen. 1954 (RU 1954 110).
-Abrogato dal n. I dell’O del 30 set. 2009, con effetto dal 1° gen. 2010 (RU 2009 5183).
-Originario tit. B. Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal
-1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4057).
+<sup>1</sup> Lavoratori e datori di lavoro possono, con reciproca intesa e rispettando un termine di 30 giorni, recedere dall’assicurazione per la fine di un mese civile.
 
-3
+<sup>2</sup> Quando il lavoratore cambia il datore di lavoro, l’assicurazione finisce. Quando il lavoratore cambia il datore di lavoro in Svizzera, l’assicurazione continua se entro sei mesi dall’inizio del lavoro è presentata una richiesta in forma scritta o tramite un sistema d’informazione previsto nell’ambito dell’assoggettamento assicurativo.[^26]
 
-831.101
-Art. 5b
+### II. Persone domiciliate in Svizzera che non sono assicurate in base a una convenzione internazionale[^27]
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 5d Condizioni d’adesione
 
-Inizio dell’assicurazione
+Le persone domiciliate in Svizzera che non sono assicurate in base a una convenzione internazionale possono aderire all’assicurazione.[^28] L’adesione deve essere dichiarata presso la cassa di compensazione del Cantone di domicilio.
 
-1 L’assicurazione è continuata senza interruzione, se la richiesta è depositata entro
+###### Art. 5e Inizio dell’assicurazione
 
-un termine di sei mesi a contare dal giorno in cui le condizioni dell’articolo 5 sono
-soddisfatte.
-2 Dopo la scadenza del termine non è più possibile continuare l’assicurazione.
+<sup>1</sup> Se la dichiarazione di adesione è depositata entro un termine di sei mesi, l’assicurazione comincia il giorno in cui la convenzione internazionale ha effetto.
 
-Art. 5c
+<sup>2</sup> Se la dichiarazione d’adesione è depositata più tardi, l’assicurazione comincia il primo giorno del mese che segue quello del deposito della dichiarazione.
 
-Fine dell’assicurazione
+###### Art. 5f Fine dell’assicurazione
 
-1 Lavoratori e datori di lavoro possono, con reciproca intesa e rispettando un termine
+<sup>1</sup> Gli assicurati possono recedere dall’assicurazione per la fine di un mese civile, con un preavviso di 30 giorni.
 
-di 30 giorni, recedere dall’assicurazione per la fine di un mese civile.
-2 Quando il lavoratore cambia il datore di lavoro, l’assicurazione finisce. Quando il
+<sup>2</sup> Se, nonostante diffida, l’assicurato non adempie i suoi obblighi, la cassa di compensazione gli intima una seconda diffida e gli impartisce un termine supplementare di 30 giorni comminandogli l’esclusione. Alla scadenza del termine inutilizzato, l’assicurato è escluso dall’assicurazione.[^29]
 
-lavoratore cambia il datore di lavoro in Svizzera, l’assicurazione continua se entro
-sei mesi dall’inizio del lavoro è presentata una richiesta in forma scritta o tramite un
-sistema d’informazione previsto nell’ambito dell’assoggettamento assicurativo.25
+### III.[^30] Studenti senza attività lucrativa domiciliati all’estero
 
-II. Persone domiciliate in Svizzera che non sono assicurate in base a
-una convenzione internazionale26
-Art. 5d
-
-Condizioni d’adesione
-
-Le persone domiciliate in Svizzera che non sono assicurate in base a una convenzione internazionale possono aderire all’assicurazione.27 L’adesione deve essere
-dichiarata presso la cassa di compensazione del Cantone di domicilio.
-Art. 5e
-
-Inizio dell’assicurazione
-
-1 Se la dichiarazione di adesione è depositata entro un termine di sei mesi, l’assicu-
-
-razione comincia il giorno in cui la convenzione internazionale ha effetto.
-2 Se la dichiarazione d’adesione è depositata più tardi, l’assicurazione comincia il
-
-primo giorno del mese che segue quello del deposito della dichiarazione.
-Art. 5f
-
-Fine dell’assicurazione
-
-1 Gli assicurati possono recedere dall’assicurazione per la fine di un mese civile, con
-
-un preavviso di 30 giorni.
-2 Se, nonostante diffida, l’assicurato non adempie i suoi obblighi, la cassa di com-
-
-pensazione gli intima una seconda diffida e gli impartisce un termine supplementare
-
-25
-26
-27
-
-4
-
-Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4057).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2824).
-Nuovo testo del per. giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2824).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-di 30 giorni comminandogli l’esclusione. Alla scadenza del termine inutilizzato,
-l’assicurato è escluso dall’assicurazione.28
-
-III.29 Studenti senza attività lucrativa domiciliati all’estero
-Art. 5g
-
-Diritto alla continuazione dell’assicurazione
+###### Art. 5g Diritto alla continuazione dell’assicurazione
 
 Gli studenti senza attività lucrativa domiciliati all’estero possono continuare l’assicurazione se sono stati assicurati durante almeno cinque anni consecutivi immediatamente prima dell’inizio della loro formazione all’estero.
-Art. 5h
 
-Inizio dell’assicurazione
+###### Art. 5h Inizio dell’assicurazione
 
-1 L’assicurazione è continuata senza interruzione se la richiesta è depositata entro sei
+<sup>1</sup> L’assicurazione è continuata senza interruzione se la richiesta è depositata entro sei mesi a contare dall’inizio della formazione all’estero.
 
-mesi a contare dall’inizio della formazione all’estero.
-2 Dopo la scadenza del termine, non è più possibile continuare l’assicurazione.
+<sup>2</sup> Dopo la scadenza del termine, non è più possibile continuare l’assicurazione.
 
-Art. 5i
+###### Art. 5i Fine dell’assicurazione
 
-Fine dell’assicurazione
+<sup>1</sup> Gli assicurati possono recedere dall’assicurazione per fine di un mese civile, con un preavviso di 30 giorni.
 
-1 Gli assicurati possono recedere dall’assicurazione per fine di un mese civile, con
+<sup>2</sup> L’assicurato che non versa interamente il suo contributo annuo entro il 31 dicembre dell’anno civile è escluso con effetto retroattivo dall’assicurazione. Lo stesso vale per l’assicurato che non inoltra alla cassa di compensazione, entro il 31 dicembre successivo, i documenti giustificativi richiesti. Prima della scadenza del termine, la cassa di compensazione notifica per raccomandata all’assicurato una diffida con la comminatoria dell’esclusione.
 
-un preavviso di 30 giorni.
-2 L’assicurato che non versa interamente il suo contributo annuo entro il 31 dicem-
+### IV.[^31] Persone senza attività lucrativa che accompagnano all’estero il loro coniuge assicurato
 
-bre dell’anno civile è escluso con effetto retroattivo dall’assicurazione. Lo stesso
-vale per l’assicurato che non inoltra alla cassa di compensazione, entro il 31 dicembre successivo, i documenti giustificativi richiesti. Prima della scadenza del termine,
-la cassa di compensazione notifica per raccomandata all’assicurato una diffida con la
-comminatoria dell’esclusione.
+###### Art. 5j Inizio dell’assicurazione
 
-IV.30 Persone senza attività lucrativa che accompagnano all’estero il
-loro coniuge assicurato
-Art. 5j
+<sup>1</sup> L’assicurazione è continuata senza interruzione se la dichiarazione di adesione è depositata entro sei mesi dalla partenza all’estero.
 
-Inizio dell’assicurazione
+<sup>2</sup> Se la dichiarazione è depositata più tardi, l’assicurazione comincia il primo giorno che segue quello del deposito della dichiarazione.
 
-1 L’assicurazione è continuata senza interruzione se la dichiarazione di adesione è
+###### Art. 5k Fine dell’assicurazione
 
-depositata entro sei mesi dalla partenza all’estero.
-2 Se la dichiarazione è depositata più tardi, l’assicurazione comincia il primo giorno
+L’articolo 5*i* si applica per analogia alle persone senza attività lucrativa che accompagnano all’estero il loro coniuge assicurato.
 
-che segue quello del deposito della dichiarazione.
+# Capo secondo: Contributi[^32]
 
-28
-29
-30
+## A. Contributi degli assicurati che esercitano un’attività lucrativa
 
-Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2629).
-Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+###### Art. 6 Nozioni del reddito da un’attività lucrativa
 
-5
-
-831.101
-Art. 5k
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Fine dell’assicurazione
-
-L’articolo 5i si applica per analogia alle persone senza attività lucrativa che accompagnano all’estero il loro coniuge assicurato.
-
-Capo secondo: Contributi31
-A. Contributi degli assicurati che esercitano un’attività lucrativa
-Art. 6
-
-Nozioni del reddito da un’attività lucrativa
-
-1 Con riserva delle eccezioni indicate espressamente nelle disposizioni che seguono,
-
-il reddito proveniente da un’attività lucrativa comprende qualsiasi reddito in denaro
-o in natura conseguito nella Svizzera o all’estero con l’esercizio di un’attività, inclusi i guadagni accessori.
-2 Non sono considerati reddito proveniente da un’attività lucrativa:
-
-a.32 il soldo militare, l’indennità di funzione nella protezione civile, l’importo per
-le piccole spese personali versato nel servizio civile, il soldo dei pompieri di
-milizia esente da imposta ai sensi dell’articolo 24 lettera fbis della legge federale del 14 dicembre 199033 sull’imposta federale diretta (LIFD) e le indennità analoghe al soldo nei corsi per monitori di giovani tiratori;
-b.34 le prestazioni di assicurazione in caso d’infortunio, malattia o invalidità, eccettuate le indennità giornaliere giusta l’articolo 25 della legge federale del
-19 giugno 195935 sull’assicurazione per l’invalidità (LAI) e l’articolo 29 della legge federale del 19 giugno 199236 sull’assicurazione militare;
-c.37 ...
-d.38 ...
-e.39 ...
-f.40 gli assegni familiari accordati come assegni per i figli, la formazione professionale, l’economia domestica, il matrimonio e la nascita, nell’ambito degli
-usi locali o professionali;
-31
-
-32
-33
-34
-35
-36
-37
-38
-39
-40
-
-6
-
-Il termine «contributo» è stato sostituito al termine «quota» (n. II cpv. 1 della LF del
-19 giu. 1959 che mod. la LF su l’assicurazione per la vecchiaia e per i superstiti,
-in vigore dal 1° gen. 1960 – RU 1959 872 875).
-Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6329).
-RS 642.11
-Nuovo testo giusta il n. I dell’O del 10 set. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3683).
-RS 831.20
-RS 833.1
-Abrogata dal n. I dell’O del 15 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3331).
-Abrogata dal n. I dell’O del 31 ago. 1992, con effetto dal 1° gen. 1993 (RU 1992 1830).
-Abrogata dal n. I dell’O del 29 giu. 1983, con effetto dal 1° gen. 1984 (RU 1983 903).
-Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-g.41 le prestazioni per la formazione e il perfezionamento; se versate dal datore di
-lavoro, sono tuttavia escluse dal reddito da attività lucrativa soltanto se la
-formazione o il perfezionamento sono strettamente legati all’attività professionale del beneficiario;
-h.42 le prestazioni regolamentari di istituzioni di previdenza professionale se il
-beneficiario può pretenderle personalmente all’insorgenza dell’evento assicurato o allo scioglimento dell’istituzione di previdenza;
-i. e k.43...44
-Art. 6bis 45
-Art. 6ter 46
-
-Reddito lucrativo realizzato all’estero
-
-Sono eccettuati dal calcolo dei contributi i redditi d’attività lucrativa che pervengono
-a una persona domiciliata nella Svizzera:
-a.47 come proprietario o socio di aziende o di stabilimenti con sede in uno Stato
-con il quale la Svizzera non ha concluso una convenzione di sicurezza sociale;
-b.48 come organo di una persona giuridica con sede in uno Stato con il quale la
-Svizzera non ha concluso una convenzione di sicurezza sociale, o
-c.49 che paga l’imposta secondo il dispendio giusta l’articolo 14 LIFD50.
-Art. 6quater 51
-
-Contributi dovuti dagli assicurati dopo il 64° o il 65° anno di età
-
-1 I contributi delle persone esercitanti un’attività lucrativa dipendente dopo il com-
-
-pimento dei 64 anni, se di sesso femminile, o dei 65 anni, se di sesso maschile, sono
-riscossi dal datore di lavoro soltanto sulla parte del reddito eccedente 1400 franchi
-mensili o 16 800 franchi l’anno.
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-
-Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4711).
-Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2629).
-Nuovo testo giusta il n. I dell’O del 27 mag. 1981, in vigore dal 1° lug. 1981
-(RU 1981 538).
-Abrogate dal n. I dell’O del 18 set. 2000, con effetto dal 1° gen. 2001 (RU 2000 2629).
-Introdotto dal n. I dell’O del 27 mag. 1981 (RU 1981 538). Abrogato dal n. I dell’O
-del 18 set. 2000, con effetto dal 1° gen. 2001 (RU 2000 2629).
-Originario art. 6bis. Introdotto dal n. I 2 dell’O dell’11 ott. 1972, in vigore dal
-1° gen. 1974 (RU 1972 2338).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° giu. 2002
-(RU 2002 1351).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° giu. 2002
-(RU 2002 1351).
-Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2162).
-RS 642.11
-Originario art. 6ter. Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo
-giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5631).
-
-7
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-2 I contributi delle persone esercitanti un’attività lucrativa indipendente che hanno
-
-compiuto i 64 anni, se di sesso femminile, o i 65 anni, se di sesso maschile, sono
-percepiti soltanto sulla parte del reddito eccedente 16 800 franchi l’anno.
-
-I. Contributi previsti sul reddito proveniente da un’attività dipendente
-Art. 7
-
-Salario determinante. Elementi
-
-Il salario determinante per il calcolo dei contributi comprende in particolare:52
-a.
-
-il salario a tempo, il salario a fattura (a cottimo) e a premi, comprese le indennità per le ore di lavoro supplementare, per il lavoro notturno e per le
-supplenze;
-
-b.53 le indennità di residenza e di rincaro;
-c.54 le gratificazioni e i premi di fedeltà e di produzione;
-cbis.55 i vantaggi valutabili in denaro derivanti dalle partecipazioni di collaboratore; per la determinazione del momento della riscossione dei contributi e del
-valore si applicano le disposizioni sull’imposta federale diretta;
-d.56 i redditi degli accomandanti derivanti da un rapporto di servizio con la società in accomandita; le partecipazioni dei salariati57 agli utili, nella misura in
-cui tali proventi eccedono l’interesse di un capitale eventualmente investito;
-e.
-
-le mance, qualora esse costituiscano un elemento importante della retribuzione del lavoro;
-
-f.
-
-le prestazioni in natura regolari;
-
-g.
-
-le provvigioni e le commissioni;
-
-h.58 i tantièmes, le indennità fisse e i gettoni di presenza ai membri dell’amministrazione e degli organi direttivi delle persone giuridiche;
-
-52
-53
-54
-55
-56
-57
-58
-
-8
-
-i.
-
-il reddito dei membri delle autorità federali, cantonali e comunali;
-
-k.
-
-le sportule e le indennità fisse ricevute da assicurati la cui attività è disciplinata dal diritto pubblico; sono riservate le disposizioni cantonali contrarie;
-
-Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4711).
-Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2338).
-Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6329).
-Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
-Nuovo testo giusta il n. I dell’O del 18 ott. 1974, in vigore dal 1° gen. 1976
-(RU 1974 1594).
-Nuova denominazione giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420). Di tale mod. è tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999
-(RU 1998 2579).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-l.
-
-831.101
-
-le rimunerazioni dei liberi docenti e degli altri insegnanti retribuiti in modo
-analogo;
-
-m.59 le prestazioni dei datori di lavoro per la perdita di salario subita a causa
-d’infortunio o di malattia;
-n.
-
-le prestazioni eseguite dai datori di lavoro per compensare la perdita di salario subìta a causa di servizio militare;
-
-o.
-
-le indennità di vacanza o per i giorni festivi;
-
-p.60 le prestazioni del datore di lavoro risultanti dall’assunzione del pagamento
-del contributo dovuto dal salariato all’assicurazione per la vecchiaia, i superstiti e l’invalidità, all’ordinamento delle indennità di perdita di guadagno e
-all’assicurazione contro la disoccupazione come pure del pagamento delle
-imposte; è eccettuata l’assunzione del pagamento dei contributi dovuti dal
-salariato sui redditi in natura e sui salari globali;
-q.61 le prestazioni del datore di lavoro al termine del rapporto di lavoro, per
-quanto non siano escluse dal salario determinante conformemente agli articoli 8bis o 8ter. Le rendite sono convertite in capitale. L’Ufficio federale allestisce a tal fine tavole vincolanti.
-Art. 862
-
-Salario determinante. Eccezioni
+<sup>1</sup> Con riserva delle eccezioni indicate espressamente nelle disposizioni che seguono, il reddito proveniente da un’attività lucrativa comprende qualsiasi reddito in denaro o in natura conseguito nella Svizzera o all’estero con l’esercizio di un’attività, inclusi i guadagni accessori.
+
+<sup>2</sup>
+
+Non sono considerati reddito proveniente da un’attività lucrativa:
+
+- a.[^33] il soldo militare, l’indennità di funzione nella protezione civile, l’importo per le piccole spese personali versato nel servizio civile, il soldo dei pompieri di milizia esente da imposta ai sensi dell’articolo 24 lettera f<sup>bis</sup> della legge federale del 14 dicembre 1990[^34] sull’imposta federale diretta (LIFD) e le indennità analoghe al soldo nei corsi per monitori di giovani tiratori;
+- b.[^35] le prestazioni di assicurazione in caso d’infortunio, malattia o invalidità, eccettuate le indennità giornaliere giusta l’articolo 25 della legge federale del 19 giugno 1959[^36] sull’assicurazione per l’invalidità (LAI) e l’articolo 29 della legge federale del 19 giugno 1992[^37] sull’assicurazione militare;
+- c.[^38] ...
+- d.[^39] ...
+- e.[^40] ...
+- f.[^41] gli assegni familiari accordati come assegni per i figli, la formazione professionale, l’economia domestica, il matrimonio e la nascita, nell’ambito degli usi locali o professionali;
+- g.[^42] le prestazioni per la formazione e il perfezionamento; se versate dal datore di lavoro, sono tuttavia escluse dal reddito da attività lucrativa soltanto se la formazione o il perfezionamento sono strettamente legati all’attività professionale del beneficiario;
+- h.[^43] le prestazioni regolamentari di istituzioni di previdenza professionale se il beneficiario può pretenderle personalmente all’insorgenza dell’evento assicurato o allo scioglimento dell’istituzione di previdenza;
+- [tab] i. e k.[^44]...[^45]
+
+###### Art. 6<sup>bis</sup>[^46]
+
+###### Art. 6<sup>ter</sup>[^47] Reddito lucrativo realizzato all’estero
+
+Sono eccettuati dal calcolo dei contributi i redditi d’attività lucrativa che pervengono a una persona domiciliata nella Svizzera:
+
+- a.[^48] come proprietario o socio di aziende o di stabilimenti con sede in uno Stato con il quale la Svizzera non ha concluso una convenzione di sicurezza sociale;
+- b.[^49] come organo di una persona giuridica con sede in uno Stato con il quale la Svizzera non ha concluso una convenzione di sicurezza sociale, o
+- c.[^50] che paga l’imposta secondo il dispendio giusta l’articolo 14 LIFD[^51].
+
+###### Art. 6<sup>quater</sup>[^52] Contributi dovuti dagli assicurati dopo il 64° o il 65° anno di età
+
+<sup>1</sup> I contributi delle persone esercitanti un’attività lucrativa dipendente dopo il compimento dei 64 anni, se di sesso femminile, o dei 65 anni, se di sesso maschile, sono riscossi dal datore di lavoro soltanto sulla parte del reddito eccedente 1400 franchi mensili o 16 800 franchi l’anno.
+
+<sup>2</sup> I contributi delle persone esercitanti un’attività lucrativa indipendente che hanno compiuto i 64 anni, se di sesso femminile, o i 65 anni, se di sesso maschile, sono percepiti soltanto sulla parte del reddito eccedente 16 800 franchi l’anno.
+
+### I. Contributi previsti sul reddito proveniente da un’attività dipendente
+
+###### Art. 7 Salario determinante. Elementi
+
+Il salario determinante per il calcolo dei contributi comprende in particolare:[^53]
+
+- a. il salario a tempo, il salario a fattura (a cottimo) e a premi, comprese le indennità per le ore di lavoro supplementare, per il lavoro notturno e per le supplenze;
+- b.[^54] le indennità di residenza e di rincaro;
+- c.[^55] le gratificazioni e i premi di fedeltà e di produzione;
+- c<sup>bis</sup>.[^56] i vantaggi valutabili in denaro derivanti dalle partecipazioni di collaboratore; per la determinazione del momento della riscossione dei contributi e del valore si applicano le disposizioni sull’imposta federale diretta;
+- d.[^57] i redditi degli accomandanti derivanti da un rapporto di servizio con la società in accomandita; le partecipazioni dei salariati[^58] agli utili, nella misura in cui tali proventi eccedono l’interesse di un capitale eventualmente investito;
+- e. le mance, qualora esse costituiscano un elemento importante della retribuzione del lavoro;
+- f. le prestazioni in natura regolari;
+- g. le provvigioni e le commissioni;
+- h.[^59] i tantièmes, le indennità fisse e i gettoni di presenza ai membri dell’amministrazione e degli organi direttivi delle persone giuridiche;
+- i. il reddito dei membri delle autorità federali, cantonali e comunali;
+- k. le sportule e le indennità fisse ricevute da assicurati la cui attività è disciplinata dal diritto pubblico; sono riservate le disposizioni cantonali contrarie;
+- l. le rimunerazioni dei liberi docenti e degli altri insegnanti retribuiti in modo analogo;
+- m.[^60] le prestazioni dei datori di lavoro per la perdita di salario subita a causa d’infortunio o di malattia;
+- n. le prestazioni eseguite dai datori di lavoro per compensare la perdita di salario subìta a causa di servizio militare;
+- o. le indennità di vacanza o per i giorni festivi;
+- p.[^61] le prestazioni del datore di lavoro risultanti dall’assunzione del pagamento del contributo dovuto dal salariato all’assicurazione per la vecchiaia, i superstiti e l’invalidità, all’ordinamento delle indennità di perdita di guadagno e all’assicurazione contro la disoccupazione come pure del pagamento delle imposte; è eccettuata l’assunzione del pagamento dei contributi dovuti dal salariato sui redditi in natura e sui salari globali;
+- q.[^62] le prestazioni del datore di lavoro al termine del rapporto di lavoro, per quanto non siano escluse dal salario determinante conformemente agli articoli 8<sup>bis</sup> o 8<sup>ter</sup>. Le rendite sono convertite in capitale. L’Ufficio federale allestisce a tal fine tavole vincolanti.
+
+###### Art. 8[^63] Salario determinante. Eccezioni
 
 Non sono compresi nel salario determinante:
 
-59
-60
-61
-62
-63
-64
+- a. i contributi regolamentari versati dal datore di lavoro a istituti di previdenza che adempiono le condizioni per l’esenzione fiscale conformemente alla LIFD[^64];
+- b. i contributi versati dal datore lavoro agli assicuratori malattia e infortuni dei loro salariati e alle casse di compensazione per la gestione degli assegni familiari, nella misura in cui tutti i salariati fruiscano dello stesso trattamento;
+- c. le sovvenzioni del datore di lavoro in caso di morte di parenti dei salariati, quelle per i superstiti di questi ultimi, i regali per giubilei dell’azienda, fidanzamento, matrimonio e superamento di esami professionali;
+- d. le prestazioni del datore di lavoro per le spese mediche, farmaceutiche, di ospedale e di cura, nella misura in cui non siano coperte dall’assicurazione obbligatoria delle cure medico-sanitarie (art. 25–31 della LF del 18 mar. 1994[^65] sull’assicurazione malattie, LAMal) e tutti i salariati fruiscano dello stesso trattamento.
 
-a.
+###### Art. 8<sup>bis</sup>[^66] Prestazioni sociali in caso di previdenza professionale insufficiente
 
-i contributi regolamentari versati dal datore di lavoro a istituti di previdenza
-che adempiono le condizioni per l’esenzione fiscale conformemente alla
-LIFD63;
+Nel caso di prestazioni versate dal datore di lavoro al termine di un rapporto di lavoro pluriennale, dal salario determinate è escluso, per ogni anno in cui il salariato non era assicurato nella previdenza professionale, un importo pari alla metà della rendita minima di vecchiaia mensile vigente al momento del versamento.
 
-b.
+###### Art. 8<sup>ter</sup>[^67] Prestazioni sociali in caso di licenziamento per motivi aziendali
 
-i contributi versati dal datore lavoro agli assicuratori malattia e infortuni dei
-loro salariati e alle casse di compensazione per la gestione degli assegni familiari, nella misura in cui tutti i salariati fruiscano dello stesso trattamento;
+<sup>1</sup> Le prestazioni versate dal datore di lavoro in caso di licenziamento per motivi aziendali sono escluse dal salario determinante fino a concorrenza di un importo pari a quattro volte e mezza la rendita massima di vecchiaia annua.[^68]
 
-c.
+<sup>2</sup>
 
-le sovvenzioni del datore di lavoro in caso di morte di parenti dei salariati,
-quelle per i superstiti di questi ultimi, i regali per giubilei dell’azienda, fidanzamento, matrimonio e superamento di esami professionali;
+Sono considerati motivi aziendali la chiusura, la fusione e la ristrutturazione di un’azienda. Si ha una ristrutturazione aziendale:
 
-d.
+- a. quando sono adempiute le condizioni di cui all’articolo 53*b* capoverso 1 lettera a o b della legge federale del 25 giugno 1982[^69] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità per la liquidazione parziale di un istituto di previdenza che attua la previdenza professionale obbligatoria; oppure
+- b. in caso di licenziamento collettivo disciplinato da un piano sociale.
 
-le prestazioni del datore di lavoro per le spese mediche, farmaceutiche, di
-ospedale e di cura, nella misura in cui non siano coperte dall’assicurazione
-obbligatoria delle cure medico-sanitarie (art. 25–31 della LF del 18 mar.
-199464 sull’assicurazione malattie, LAMal) e tutti i salariati fruiscano dello
-stesso trattamento.
+###### Art. 8<sup>quater</sup>[^70] Prestazioni versate in casi di rigore
 
-Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954
-(RU 1954 110).
-Introdotta dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I
-dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-Introdotta dal n. I dell’O del 27 mag. 1981 (RU 1981 538). Nuovo testo giusta il n. I
-dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-Nuovo testo giusta il n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997
-(RU 1996 2758).
-RS 642.11
-RS 832.10
+<sup>1</sup> Le prestazioni di assistenza straordinarie versate dal datore di lavoro per attenuare una situazione di grave difficoltà finanziaria del salariato dovuta a motivi familiari, professionali, di salute o di altro tipo sono escluse dal salario determinante.
 
-9
+<sup>2</sup> Vi è una situazione di grave difficoltà finanziaria quando la copertura del fabbisogno vitale non è garantita.
 
-831.101
-Art. 8bis 65
+<sup>3</sup> Il datore di lavoro e il salariato devono fornire alla cassa di compensazione tutte le informazioni necessarie per valutare la situazione di grave difficoltà finanziaria.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 9[^71] Spese generali
 
-Prestazioni sociali in caso di previdenza professionale insufficiente
+<sup>1</sup> Sono spese generali quelle cui il salariato deve far fronte nell’ambito della propria attività.[^72] Le indennità per spese generali non rientrano nel salario determinante.[^73]
 
-Nel caso di prestazioni versate dal datore di lavoro al termine di un rapporto di
-lavoro pluriennale, dal salario determinate è escluso, per ogni anno in cui il salariato
-non era assicurato nella previdenza professionale, un importo pari alla metà della
-rendita minima di vecchiaia mensile vigente al momento del versamento.
-Art. 8ter 66
+<sup>2</sup> Non fanno parte delle spese generali le indennità periodiche per gli spostamenti del salariato dal luogo di domicilio al luogo di lavoro abituale e per i pasti usuali presi a domicilio o sul luogo di lavoro abituale; tali indennità rientrano di norma nel salario determinante.
 
-Prestazioni sociali in caso di licenziamento per motivi aziendali
+<sup>3</sup> ...[^74]
 
-1 Le prestazioni versate dal datore di lavoro in caso di licenziamento per motivi
+###### Art. 10[^75]
 
-aziendali sono escluse dal salario determinante fino a concorrenza di un importo pari
-a quattro volte e mezza la rendita massima di vecchiaia annua.67
-2 Sono considerati motivi aziendali la chiusura, la fusione e la ristrutturazione di
-un’azienda. Si ha una ristrutturazione aziendale:
+###### Art. 11[^76] Vitto e alloggio
 
-a.
+<sup>1</sup> Il vitto e l’alloggio dei lavoratori occupati nell’azienda e del personale domestico sono valutati 33 franchi il giorno. È fatto salvo l’articolo 14.
 
-quando sono adempiute le condizioni di cui all’articolo 53b capoverso 1 lettera a o b della legge federale del 25 giugno 198268 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità per la liquidazione parziale
-di un istituto di previdenza che attua la previdenza professionale obbligatoria; oppure
+<sup>2</sup> Se il datore di lavoro non dà vitto e alloggio completo, l’importo totale è ripartito come segue:
 
-b.
+|  | fr. |
+|---|---|
+| colazione | 3.50 |
+| pranzo | 10.— |
+| cena | 8.— |
+| alloggio | 11.50 |
 
-in caso di licenziamento collettivo disciplinato da un piano sociale.
+###### Art. 12[^77]
 
-Art. 8quater 69
+###### Art. 13[^78] Reddito in natura di altra specie
 
-Prestazioni versate in casi di rigore
+Le prestazioni in natura di altra specie sono valutate, caso per caso, dalla cassa di compensazione secondo le circostanze.
 
-1 Le prestazioni di assistenza straordinarie versate dal datore di lavoro per attenuare
+###### Art. 14[^79] Membri della famiglia del capo azienda che lavorano con lui
 
-una situazione di grave difficoltà finanziaria del salariato dovuta a motivi familiari,
-professionali, di salute o di altro tipo sono escluse dal salario determinante.
-2 Vi è una situazione di grave difficoltà finanziaria quando la copertura del fabbiso-
+<sup>1</sup> Di regola, i contributi dei membri della famiglia del capo azienda che lavorano con lui sono fissati in base al reddito in denaro e in natura. È riservato l’articolo 5 capoverso 3 LAVS.
 
-gno vitale non è garantita.
-3 Il datore di lavoro e il salariato devono fornire alla cassa di compensazione tutte le
+<sup>2</sup> Il reddito in natura dei membri della famiglia del capo azienda che lavorano con lui sono fissati secondo gli articoli 11 e 13.
 
-informazioni necessarie per valutare la situazione di grave difficoltà finanziaria.
+<sup>3</sup>
 
-65
+Nella misura in cui i redditi in contanti e in natura dei membri della famiglia che lavorano con l’esercente agricolo non raggiungano gli importi qui appresso, i contributi sono calcolati in base al salario mensile globale seguente:[^80]
 
-66
+- a. 2070 franchi per i membri della famiglia che non sono coniugati;
+- b. 3060 franchi per i familiari coniugati; se ambedue i coniugi lavorano a tempo pieno nell’azienda, l’importo fissato alla lettera a fa stato per ognuno di essi.
 
-67
-68
-69
+###### Art. 15[^81] Mance
 
-10
+<sup>1</sup> e <sup>2</sup> ...[^82]
 
-Introdotto dal n. I del DCF del 10 mag. 1957 (RU 1957 422). Nuovo testo giusta il n. I
-dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp.
-fin. di detta mod. alla fine del presente testo.
-Introdotto dal n. I dell’O del 18 set. 2000 (RU 2000 2629). Nuovo testo giusta il n. I
-dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp.
-fin. di detta mod. alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3331).
-RS 831.40
-Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+<sup>3</sup> Le mance versate ai salariati d’imprese di trasporto vanno calcolate nel salario determinante soltanto nella misura in cui sono assoggettate ai contributi dovuti all’assicurazione obbligatoria contro gli infortuni.
 
-Assicurazione per la vecchiaia e per i superstiti. O
+###### Art. 16[^83] Contributi dei lavoratori i cui datori di lavoro non sono tenuti a pagare i contributi
 
-Art. 970
+Per la fissazione e la determinazione dei contributi si applicano per analogia gli articoli 22–27. È fatto salvo l’articolo 6 capoverso 2 LAVS.
 
-831.101
+### II. Contributi prelevati sul reddito proveniente da un’attività indipendente
 
-Spese generali
+#### 1. In generale
 
-1 Sono spese generali quelle cui il salariato deve far fronte nell’ambito della propria
+###### Art. 17[^84] Nozione di reddito proveniente da un’attività lucrativa indipendente
 
-attività.71 Le indennità per spese generali non rientrano nel salario determinante.72
-2 Non fanno parte delle spese generali le indennità periodiche per gli spostamenti del
+Sono considerati reddito proveniente da un’attività lucrativa indipendente ai sensi dell’articolo 9 capoverso 1 LAVS tutti i redditi conseguiti in proprio da un’azienda commerciale, industriale, artigianale, agricola o silvicola, dall’esercizio di una professione liberale o da qualsiasi altra attività compresi gli utili in capitale e gli utili realizzati con il trasferimento di elementi patrimoniali giusta l’articolo 18 capoverso 2 LIFD[^85] e gli utili conseguiti con l’alienazione di fondi agricoli e silvicoli giusta l’articolo 18 capoverso 4 LIFD, eccetto i redditi da partecipazioni dichiarati quali sostanza commerciale giusta l’articolo 18 capoverso 2 LIFD.
 
-salariato dal luogo di domicilio al luogo di lavoro abituale e per i pasti usuali presi a
-domicilio o sul luogo di lavoro abituale; tali indennità rientrano di norma nel salario
-determinante.
-3 ...73
+###### Art. 18[^86] Deduzioni dal reddito
 
-Art. 1074
-Art. 1175
+<sup>1</sup> Per distinguere e determinare le deduzioni ammesse in conformità dell’articolo 9 capoverso 2 lettere a–e LAVS, sono applicabili le disposizioni in materia di imposta federale diretta.
 
-Vitto e alloggio
+<sup>1bis</sup> Le perdite commerciali secondo l’articolo 9 capoverso 2 lettera c LAVS possono essere dedotte, se sono state subite e allibrate nell’anno di contribuzione corrispondente e in quello immediatamente precedente.[^87]
 
-1 Il vitto e l’alloggio dei lavoratori occupati nell’azienda e del personale domestico
+<sup>2</sup> Il tasso d’interesse di cui all’articolo 9 capoverso 2 lettera f LAVS equivale al rendimento medio annuo dei prestiti in franchi svizzeri dei debitori svizzeri che non sono enti pubblici, conformemente alla statistica della Banca nazionale svizzera, arrotondato al mezzo punto percentuale superiore o inferiore. Il capitale proprio è arrotondato al multiplo di 1000 franchi immediatamente superiore.[^88]
 
-sono valutati 33 franchi il giorno. È fatto salvo l’articolo 14.
-2 Se il datore di lavoro non dà vitto e alloggio completo, l’importo totale è ripartito
-come segue:
-fr.
+###### Art. 19[^89] Reddito di poco conto proveniente da attività indipendenti esercitate a titolo accessorio
 
-colazione
+Se il reddito proveniente da attività indipendenti esercitate a titolo accessorio non supera 2300 franchi per anno civile, il contributo è percepito soltanto a richiesta dell’assicurato.
 
-3.50
+###### Art. 20 Persone tenute a pagare i contributi
 
-pranzo
+<sup>1</sup> I contributi prelevati sul reddito proveniente da un’attività lucrativa indipendente conseguito in un’azienda devono essere pagati dal proprietario e, in caso di affitto o di usufrutto, dall’affittuario o dall’usufruttuario. In caso di dubbio, deve versare i contributi chi è tenuto a pagare le imposte sul reddito entrante in linea di conto o, se quest’ultimo non è soggetto all’imposta, chi conduce l’azienda per conto proprio.
 
-10.—
+<sup>2</sup> ...[^90]
 
-cena
+<sup>3</sup> I membri di società in nome collettivo, di società in accomandita e di altre società di persone, che perseguono uno scopo lucrativo e non hanno personalità giuridica, devono pagare i contributi sulla loro parte del reddito della collettività.[^91]
 
-8.—
+###### Art. 21[^92] Tavola scalare dei contributi per le persone esercitanti un’attività lucrativa indipendente
 
-alloggio
+<sup>1</sup> Se il reddito conseguito con un’attività lucrativa indipendente ammonta almeno a 9600 franchi annui, ma è inferiore a 57 400 franchi annui, i contributi sono calcolati come segue:
 
-11.50
+| Reddito annuo dell’attività lucrativa |  | Tasso del contributo in percentuale del reddito dell’attività lucrativa |
+|---|---|---|
+| di almeno fr. | ma inferiore a fr. |  |
+| 9 600 | 17 400 | 4,35 |
+| 17 400 | 21 400 | 4,45 |
+| 21 400 | 23 800 | 4,55 |
+| 23 800 | 26 200 | 4,65 |
+| 26 200 | 28 600 | 4,75 |
+| 28 600 | 31 000 | 4,85 |
+| 31 000 | 33 400 | 5,05 |
+| 33 400 | 35 800 | 5,25 |
+| 35 800 | 38 200 | 5,45 |
+| 38 200 | 40 600 | 5,65 |
+| 40 600 | 43 000 | 5,85 |
+| 43 000 | 45 400 | 6,05 |
+| 45 400 | 47 800 | 6,35 |
+| 47 800 | 50 200 | 6,65 |
+| 50 200 | 52 600 | 6,95 |
+| 52 600 | 55 000 | 7,25 |
+| 55 000 | 57 400 | 7,55 |
 
-Art. 1276
-Art. 1377
+<sup>2</sup> Se il reddito computabile ai sensi dell’articolo 6<sup>quater</sup> è inferiore a 9600 franchi, l’assicurato deve pagare un contributo del 4,35 per cento.
 
-Reddito in natura di altra specie
+#### 2. Fissazione e determinazione dei contributi[^93]
 
-Le prestazioni in natura di altra specie sono valutate, caso per caso, dalla cassa di
-compensazione secondo le circostanze.
+###### Art. 22[^94] Anno di contribuzione e calcolo dei contributi nel tempo
 
-70
-71
-72
-73
-74
-75
-76
-77
+<sup>1</sup> I contributi sono fissati per ciascun anno di contribuzione. Per anno di contribuzione si intende l’anno civile.
 
-Nuovo testo giusta il n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997
-(RU 1996 2758).
-Correzione del 5 set. 2017 (RU 2017 4813).
-Per. introdotto dal n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
-Abrogato dal n. I dell’O del 26 set. 2008, con effetto dal 1° gen. 2009 (RU 2008 4711).
-Abrogato dal n. I dell’O del 26 set. 1994, con effetto dal 1° gen. 1995 (RU 1994 2162).
-Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4141).
-Abrogato dal n. I dell’O del 26 set. 1994, con effetto dal 1° gen. 1995 (RU 1994 2162).
-Nuovo testo giusta il n. I del DCF del 4 lug. 1961, in vigore dal 1° gen. 1962
-(RU 1961 517).
+<sup>2</sup> Per il calcolo dei contributi sono determinanti il reddito secondo il risultato dell’esercizio commerciale chiuso nell’anno di contribuzione e il capitale proprio investito nell’azienda alla fine dell’esercizio commerciale.[^95]
 
-11
+<sup>3</sup> Se l’esercizio commerciale non corrisponde all’anno di contribuzione, il reddito non è ripartito sugli anni di contribuzione. È fatto salvo il capoverso 4.[^96]
 
-831.101
-Art. 1478
+<sup>4</sup> Se in un anno di contribuzione non si è proceduto alla chiusura dei conti, il reddito dell’esercizio commerciale va ripartito sugli anni di contribuzione conformemente alla sua durata.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>5</sup> Il reddito non è convertito in reddito annuo.[^97]
 
-Membri della famiglia del capo azienda che lavorano con lui
+###### Art. 23[^98] Determinazione del reddito e del capitale proprio
 
-1 Di regola, i contributi dei membri della famiglia del capo azienda che lavorano con
+<sup>1</sup> Le autorità fiscali cantonali stabiliscono il reddito determinante per il calcolo dei contributi in base alla tassazione dell’imposta federale diretta, passata in giudicato, e il capitale proprio investito nell’azienda in base alla corrispondente tassazione dell’imposta cantonale, passata in giudicato e adeguata ai valori di ripartizione intercantonali.[^99]
 
-lui sono fissati in base al reddito in denaro e in natura. È riservato l’articolo 5 capoverso 3 LAVS.
-2 Il reddito in natura dei membri della famiglia del capo azienda che lavorano con lui
-sono fissati secondo gli articoli 11 e 13.
-3 Nella misura in cui i redditi in contanti e in natura dei membri della famiglia che
+<sup>2</sup> In difetto di una tassazione dell’imposta federale diretta passata in giudicato, gli elementi fiscali determinanti sono desunti dalla tassazione dell’imposta cantonale sul reddito e, in mancanza di essa, dalla dichiarazione controllata d’imposta federale diretta.[^100]
 
-lavorano con l’esercente agricolo non raggiungano gli importi qui appresso, i contributi sono calcolati in base al salario mensile globale seguente:79
-a.
+<sup>3</sup> Nei casi di procedura per sottrazione d’imposta, i capoversi 1 e 2 sono applicabili per analogia.[^101]
 
-2070 franchi per i membri della famiglia che non sono coniugati;
+<sup>4</sup> Le indicazioni fornite dalle autorità fiscali cantonali sono vincolanti per le casse di compensazione.
 
-b.
+<sup>5</sup> Se le autorità fiscali cantonali non possono comunicare il reddito, le casse di compensazione devono valutare il reddito determinante per stabilire il contributo e il capitale proprio investito nell’azienda fondandosi sui dati a loro disposizione. Gli assicurati devono dare le indicazioni necessarie alle casse di compensazione e, se richiesto, presentare i giustificativi.[^102]
 
-3060 franchi per i familiari coniugati; se ambedue i coniugi lavorano a tempo pieno nell’azienda, l’importo fissato alla lettera a fa stato per ognuno di
-essi.
+###### Art. 24[^103] Contributi d’acconto
 
-Art. 1580
+<sup>1</sup> Nell’anno di contribuzione corrente, le persone tenute a pagare i contributi devono pagare contributi d’acconto a scadenze periodiche.
 
-Mance
+<sup>2</sup> Le casse di compensazione stabiliscono i contributi d’acconto sulla base del reddito presumibile dell’anno di contribuzione. Possono fondarsi sul reddito determinante per l’ultima decisione di fissazione dei contributi, salvo che la persona tenuta a pagare i contributi renda verosimile che detto reddito non corrisponde manifestamente al reddito presumibile.
 
-1 e 2 ...81
-3 Le mance versate ai salariati d’imprese di trasporto vanno calcolate nel salario
+<sup>3</sup> Se durante o dopo l’anno di contribuzione risulta che il reddito diverge sostanzialmente dal reddito presumibile, le casse di compensazione adeguano i contributi d’acconto.
 
-determinante soltanto nella misura in cui sono assoggettate ai contributi dovuti
-all’assicurazione obbligatoria contro gli infortuni.
-Art. 1682
+<sup>4</sup> Le persone tenute a pagare i contributi devono dare alle casse di compensazione le indicazioni necessarie per la fissazione dei contributi d’acconto, presentare, se richiesto, i giustificativi e segnalare le divergenze sostanziali dal reddito presumibile.
 
-Contributi dei lavoratori i cui datori di lavoro non sono tenuti a
-pagare i contributi
+<sup>5</sup> Se entro il termine fissato non vengono date le indicazioni necessarie, non vengono presentati i giustificativi o non vengono pagati i contributi d’acconto, le casse di compensazione fissano i contributi d’acconto dovuti in una decisione.
 
-Per la fissazione e la determinazione dei contributi si applicano per analogia gli
-articoli 22–27. È fatto salvo l’articolo 6 capoverso 2 LAVS.
+###### Art. 25[^104] Fissazione e compensazione
 
-78
-79
-80
-81
-82
+<sup>1</sup> Le casse di compensazione fissano i contributi dovuti per l’anno di contribuzione in una decisione e procedono alla compensazione con i contributi d’acconto pagati.
 
-12
+<sup>2</sup> I contributi non versati dagli assicurati vanno pagati entro 30 giorni a contare dalla fatturazione.
 
-Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4141).
-Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4759).
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-Abrogati dal n. I dell’O del 7 dic. 1981, con effetto dal 1° gen. 1982 (RU 1981 2042).
-Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 1982
-(RU 2011 4759).
+<sup>3</sup> Le casse di compensazione devono restituire o compensare i contributi non dovuti.
 
-Assicurazione per la vecchiaia e per i superstiti. O
+###### Art. 26[^105]
 
-831.101
+###### Art. 27[^106] Comunicazione delle autorità fiscali
 
-II.
-Contributi prelevati sul reddito proveniente da un’attività indipendente
-1. In generale
-Art. 1783
+<sup>1</sup> Per le persone esercitanti un’attività lucrativa indipendente a esse affiliate, le casse di compensazione domandano alle competenti autorità fiscali cantonali le indicazioni necessarie al calcolo dei contributi. L’Ufficio federale emana direttive in merito alle indicazioni necessarie e alla procedura di notifica.[^107]
 
-Nozione di reddito proveniente da un’attività lucrativa indipendente
+<sup>2</sup> Le autorità fiscali cantonali trasmettono man mano le indicazioni per ogni anno fiscale alle casse di compensazione.
 
-Sono considerati reddito proveniente da un’attività lucrativa indipendente ai sensi
-dell’articolo 9 capoverso 1 LAVS tutti i redditi conseguiti in proprio da un’azienda
-commerciale, industriale, artigianale, agricola o silvicola, dall’esercizio di una professione liberale o da qualsiasi altra attività compresi gli utili in capitale e gli utili
-realizzati con il trasferimento di elementi patrimoniali giusta l’articolo 18 capoverso 2 LIFD84 e gli utili conseguiti con l’alienazione di fondi agricoli e silvicoli
-giusta l’articolo 18 capoverso 4 LIFD, eccetto i redditi da partecipazioni dichiarati
-quali sostanza commerciale giusta l’articolo 18 capoverso 2 LIFD.
-Art. 1885
+<sup>3</sup> L’autorità fiscale cantonale che non ha ricevuto nessuna domanda di comunicazione per una persona esercitante un’attività lucrativa indipendente il cui reddito può essere stabilito conformemente all’articolo 23 trasmette spontaneamente gli elementi di calcolo alla cassa cantonale di compensazione. Questa li inoltra, ove occorra, alla cassa di compensazione competente.
 
-Deduzioni dal reddito
+<sup>4</sup> Per ogni persona esercitante un’attività lucrativa indipendente, le autorità fiscali che trasmettono le comunicazioni attraverso la piattaforma informatica e di comunicazione centrale della Confederazione Sedex ricevono per ogni anno di contribuzione un’indennità di 7 franchi prelevata dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti. L’Ufficio federale calcola le indennità per le autorità fiscali cantonali interessate.[^108]
 
-1 Per distinguere e determinare le deduzioni ammesse in conformità dell’articolo 9
+## B. Contributi delle persone che non esercitano un’attività lucrativa[^109]
 
-capoverso 2 lettere a–e LAVS, sono applicabili le disposizioni in materia di imposta
-federale diretta.
-1bis Le perdite commerciali secondo l’articolo 9 capoverso 2 lettera c LAVS possono
+###### Art. 28[^110] Calcolo dei contributi
 
-essere dedotte, se sono state subite e allibrate nell’anno di contribuzione corrispondente e in quello immediatamente precedente.86
-2 Il tasso d’interesse di cui all’articolo 9 capoverso 2 lettera f LAVS equivale al rendimento medio annuo dei prestiti in franchi svizzeri dei debitori svizzeri che non
-sono enti pubblici, conformemente alla statistica della Banca nazionale svizzera,
-arrotondato al mezzo punto percentuale superiore o inferiore. Il capitale proprio è
-arrotondato al multiplo di 1000 franchi immediatamente superiore.87
+<sup>1</sup> Per le persone che non esercitano un’attività lucrativa e per le quali non è previsto il contributo minimo annuo di 413 franchi (art. 10 cpv. 2 LAVS), i contributi sono determinati in base alla sostanza e al reddito conseguito in forma di rendita. Le rendite giusta gli articoli 36 e 39 LAI[^111] non rientrano nel reddito conseguito in forma di rendita. I contributi sono calcolati nel modo seguente:
 
-Art. 1988
+| Sostanza o reddito annuo conseguito in forma di rendita moltiplicato per 20<br><br>Franchi |  | Contributo annuo<br><br><br>Franchi | Supplemento per ogni 50 000 franchi di sostanza o di reddito conseguito in forma di rendita moltiplicato per 20 |
+|---|---|---|---|
+| meno di | 300 000 | 413 | – |
+|  | 300 000 | 435 | 87 |
+|  | 1 750 000 | 2 958 | 130,50 |
+|  | 8 550 000 e oltre | 20 650 | – .[^112] |
 
-Reddito di poco conto proveniente da attività indipendenti esercitate
-a titolo accessorio
+<sup>2</sup> Se la persona che non esercita un’attività lucrativa dispone contemporaneamente di sostanza e di una rendita, l’importo annuo della rendita moltiplicato per 20 va addizionato alla sostanza.
 
-Se il reddito proveniente da attività indipendenti esercitate a titolo accessorio non
-supera 2300 franchi per anno civile, il contributo è percepito soltanto a richiesta
-dell’assicurato.
+<sup>3</sup> Per il calcolo del contributo, la sostanza e l’importo del reddito annuo conseguito in forma di rendita moltiplicato per 20 devono essere arrotondati ai 50 000 franchi inferiori.[^113]
 
-83
+<sup>4</sup> Se una persona coniugata deve pagare contributi come persona senza attività lucrativa, i suoi contributi sono determinati in base alla metà della sostanza e del reddito conseguito in forma di rendita dei coniugi. Questa disposizione si applica anche a tutto l’anno civile in cui è stato concluso il matrimonio. Per tutto l’anno civile durante il quale è stato pronunciato il divorzio, i contributi sono determinati secondo il capoverso 1. Quest’ultimo si applica pure al periodo successivo al decesso del coniuge.[^114]
 
-84
-85
-86
-87
-88
-
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente
-testo.
-RS 642.11
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4759).
-Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4573).
-
-13
-
-831.101
-Art. 20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Persone tenute a pagare i contributi
-
-1 I contributi prelevati sul reddito proveniente da un’attività lucrativa indipendente
+<sup>4bis</sup> ...[^115]
 
-conseguito in un’azienda devono essere pagati dal proprietario e, in caso di affitto o
-di usufrutto, dall’affittuario o dall’usufruttuario. In caso di dubbio, deve versare i
-contributi chi è tenuto a pagare le imposte sul reddito entrante in linea di conto o, se
-quest’ultimo non è soggetto all’imposta, chi conduce l’azienda per conto proprio.
-2 ...89
-3 I membri di società in nome collettivo, di società in accomandita e di altre società
+<sup>5</sup> I coniugi senza attività lucrativa, i cui contributi non sono considerati pagati (art. 3 cpv. 3 LAVS), devono annunciarsi presso la cassa di compensazione competente.[^116]
 
-di persone, che perseguono uno scopo lucrativo e non hanno personalità giuridica,
-devono pagare i contributi sulla loro parte del reddito della collettività.90
-Art. 2191
+<sup>6</sup> Gli assicurati che ricevono prestazioni in virtù della legge federale del 6 ottobre 2006[^117] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità versano il contributo minimo a meno che nel calcolo delle prestazioni complementari annue la presa in considerazione del contributo minimo non cagioni un’eccedenza di redditi.[^118]
 
-Tavola scalare dei contributi per le persone esercitanti un’attività
-lucrativa indipendente
+###### Art. 28<sup>bis</sup>[^119] Persone la cui attività lucrativa non è durevolmente esercitata a tempo pieno
 
-1 Se il reddito conseguito con un’attività lucrativa indipendente ammonta almeno a
+<sup>1</sup> Le persone la cui attività lucrativa non è esercitata durevolmente a tempo pieno pagano i contributi come se fossero senza attività lucrativa se, nel corso di un anno civile, i contributi pagati a titolo di un’attività lucrativa, aggiunti a quelli del datore di lavoro, non raggiungono almeno la metà del contributo dovuto giusta l’articolo 28. I loro contributi pagati sul reddito di[^120] una attività lucrativa devono in tutti i casi raggiungere il contributo minimo secondo l’articolo 28.
 
-9500 franchi annui, ma è inferiore a 56 900 franchi annui, i contributi sono calcolati
-come segue:
-Reddito annuo dell’attività lucrativa
-di almeno fr.
+<sup>2</sup> Se l’assicurato è assoggettato come persona senza attività lucrativa, è applicabile l’articolo 30.
 
-ma inferiore a fr.
+###### Art. 29[^121] Anno di contribuzione e basi di calcolo
 
-9 500
-17 300
-20 900
-23 300
-25 700
-28 100
-30 500
-32 900
-35 300
-37 700
-40 100
-42 500
-44 900
-47 300
-49 700
-52 100
-54 500
+<sup>1</sup> I contributi sono fissati per ciascun anno di contribuzione. Per anno di contribuzione si intende l’anno civile.
 
-17 300
-20 900
-23 300
-25 700
-28 100
-30 500
-32 900
-35 300
-37 700
-40 100
-42 500
-44 900
-47 300
-49 700
-52 100
-54 500
-56 900
-
-Tasso del contributo in percentuale del reddito
-dell’attività lucrativa
-
-4,35
-4,45
-4,55
-4,65
-4,75
-4,85
-5,05
-5,25
-5,45
-5,65
-5,85
-6,05
-6,35
-6,65
-6,95
-7,25
-7,55
-
-2 Se il reddito computabile ai sensi dell’articolo 6quater è inferiore a 9500 franchi,
-
-l’assicurato deve pagare un contributo del 4,35 per cento.
-89
-90
-91
-
-14
-
-Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
-Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996
-(RU 1995 4376).
-Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020
-(RU 2019 3751).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-2. Fissazione e determinazione dei contributi92
-Art. 2293
-
-Anno di contribuzione e calcolo dei contributi nel tempo
-
-1 I contributi sono fissati per ciascun anno di contribuzione. Per anno di contribu-
-
-zione si intende l’anno civile.
-2 Per
+<sup>2</sup> I contributi sono calcolati sul reddito conseguito in forma di rendita durante l’anno di contribuzione e sulla sostanza al 31 dicembre. Il reddito conseguito in forma di rendita non è convertito in reddito annuo. È fatto salvo il capoverso 6.[^122]
 
-il calcolo dei contributi sono determinanti il reddito secondo il risultato
-dell’esercizio commerciale chiuso nell’anno di contribuzione e il capitale proprio
-investito nell’azienda alla fine dell’esercizio commerciale.94
+<sup>3</sup> Le autorità fiscali cantonali stabiliscono la sostanza determinante per il calcolo dei contributi in base alla corrispondente tassazione cantonale passata in giudicato. Tengono conto dei valori di riparto intercantonali.
 
-3 Se l’esercizio commerciale non corrisponde all’anno di contribuzione, il reddito
+<sup>4</sup> La determinazione del reddito conseguito in forma di rendita incombe alle casse di compensazione, che si avvalgono della collaborazione delle autorità fiscali cantonali.
 
-non è ripartito sugli anni di contribuzione. È fatto salvo il capoverso 4.95
-4 Se in un anno di contribuzione non si è proceduto alla chiusura dei conti, il reddito
+<sup>5</sup> L’importo delle spese stimato per il calcolo dell’imposta secondo il dispendio giusta l’articolo 14 LIFD[^123] deve essere equiparato al reddito conseguito in forma di rendita. La corrispondente tassazione relativa a quest’imposta è vincolante per le casse di compensazione.
 
-dell’esercizio commerciale va ripartito sugli anni di contribuzione conformemente
-alla sua durata.
-5 Il reddito non è convertito in reddito annuo.96
+<sup>6</sup> Se l’obbligo di contribuzione non dura tutto l’anno, i contributi sono riscossi proporzionalmente alla sua durata. Per il calcolo dei contributi sono determinanti il reddito conseguito in forma di rendita convertito in reddito annuo e la sostanza stabilita dalle autorità fiscali per l’anno civile in questione. Su richiesta dell’assicurato è tuttavia considerata la sostanza alla fine dell’obbligo contributivo, qualora questa si scosti considerevolmente da quella stabilita dalle autorità fiscali.[^124]
 
-Art. 2397
+<sup>7</sup> Per il resto, gli articoli 22–27 sono applicabili per analogia alla fissazione e alla determinazione dei contributi. L’indennità di cui all’articolo 27 capoverso 4 è corrisposta per ogni persona senza attività lucrativa tenuta a versare più del contributo minimo.[^125]
 
-Determinazione del reddito e del capitale proprio
+###### Art. 29<sup>bis</sup>[^126] Notifica degli studenti da parte degli istituti scolastici
 
-1 Le autorità fiscali cantonali stabiliscono il reddito determinante per il calcolo dei
+<sup>1</sup> L’istituto scolastico notifica alla cassa di compensazione competente, secondo l’articolo 118 capoverso 3, il nome, la data di nascita, l’indirizzo, lo stato civile, il numero di assicurato e la cittadinanza degli studenti che hanno compiuto 20 anni nel corso dell’anno civile precedente.
 
-contributi in base alla tassazione dell’imposta federale diretta, passata in giudicato, e
-il capitale proprio investito nell’azienda in base alla corrispondente tassazione
-dell’imposta cantonale, passata in giudicato e adeguata ai valori di ripartizione intercantonali.98
-2 In difetto di una tassazione dell’imposta federale diretta passata in giudicato, gli
-elementi fiscali determinanti sono desunti dalla tassazione dell’imposta cantonale sul
-reddito e, in mancanza di essa, dalla dichiarazione controllata d’imposta federale
-diretta.99
-3 Nei casi di procedura per sottrazione d’imposta, i capoversi 1 e 2 sono applicabili
+<sup>2</sup> L’istituto scolastico ricerca i dati menzionati nel capoverso 1 presso gli studenti e li trasmette alla cassa di compensazione allegando eventualmente documenti attestanti che lo studente ha esercitato un’attività lucrativa. L’istituto informa gli studenti della trasmissione delle informazioni ottenute.
 
-per analogia.100
-92
+<sup>3</sup> Se la formazione dura meno di un anno, la notifica deve essere effettuata al più tardi due mesi dopo l’inizio della formazione. Quando la formazione si estende su parecchi anni, la notifica è effettuata una volta all’anno, ma al più tardi al termine dell’anno civile corrispondente.
 
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-93
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-94
-Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4711).
-95
-Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4711).
-96
-Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4711).
-97
-Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966
-(RU 1965 1019).
-98
-Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2162).
-99
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-100 Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4141).
+<sup>4</sup> Se per frequentare l’istituto è necessario che lo studente debba esercitare un’attività lucrativa, l’obbligo di notifica decade.
 
-15
+###### Art. 29<sup>ter</sup>[^127] Riscossione dei contributi da parte degli istituti scolastici
 
-831.101
+<sup>1</sup>
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+La riscossione dei contributi può essere affidata a un istituto scolastico se esso conclude con la cassa di compensazione un accordo scritto mediante il quale s’impegna:
 
-4 Le indicazioni fornite dalle autorità fiscali cantonali sono vincolanti per le casse di
+- a. ad agire in nome della cassa di compensazione e secondo le disposizioni legali;
+- b. a rispettare la divisione del lavoro convenuta tra la cassa di compensazione e l’istituto scolastico;
+- c. ad autorizzare la cassa di compensazione a consultare i documenti determinanti in caso di disaccordo.
 
-compensazione.
-5 Se le autorità fiscali cantonali non possono comunicare il reddito, le casse di com-
-
-pensazione devono valutare il reddito determinante per stabilire il contributo e il
-capitale proprio investito nell’azienda fondandosi sui dati a loro disposizione. Gli
-assicurati devono dare le indicazioni necessarie alle casse di compensazione e, se
-richiesto, presentare i giustificativi.101
-Art. 24102
-
-Contributi d’acconto
-
-1 Nell’anno di contribuzione corrente, le persone tenute a pagare i contributi devono
+<sup>2</sup> Se l’istituto scolastico non può garantire la riscossione dei contributi, la cassa di compensazione scioglie l’accordo.
 
-pagare contributi d’acconto a scadenze periodiche.
-2 Le casse di compensazione stabiliscono i contributi d’acconto sulla base del red-
+###### Art. 30[^128] Imputazione, dei contributi versati, al reddito di un’attività lucrativa
 
-dito presumibile dell’anno di contribuzione. Possono fondarsi sul reddito determinante per l’ultima decisione di fissazione dei contributi, salvo che la persona tenuta a
-pagare i contributi renda verosimile che detto reddito non corrisponde manifestamente al reddito presumibile.
-3 Se durante o dopo l’anno di contribuzione risulta che il reddito diverge sostanzialmente dal reddito presumibile, le casse di compensazione adeguano i contributi
-d’acconto.
-4 Le persone tenute a pagare i contributi devono dare alle casse di compensazione le
+<sup>1</sup> Gli assicurati, considerati per un anno civile come persone senza attività lucrativa, possono chiedere che i contributi pagati per l’anno in questione sul reddito di un’attività lucrativa vengano imputati a quelli che pagano in qualità di persone senza attività lucrativa.[^129]
 
-indicazioni necessarie per la fissazione dei contributi d’acconto, presentare, se
-richiesto, i giustificativi e segnalare le divergenze sostanziali dal reddito presumibile.
-5 Se entro il termine fissato non vengono date le indicazioni necessarie, non vengono
-presentati i giustificativi o non vengono pagati i contributi d’acconto, le casse di
-compensazione fissano i contributi d’acconto dovuti in una decisione.
+<sup>2</sup> Gli assicurati, senza attività lucrativa, che chiedono l’imputazione, devono comprovare il versamento di contributi sul reddito di un’attività lucrativa alla cassa di compensazione cui sono affiliati come persone senza attività lucrativa.
 
-Art. 25103
+<sup>3</sup> ...[^130]
 
-Fissazione e compensazione
+## C. Riduzione e condono dei contributi delle persone che esercitano un’attività lucrativa indipendente e delle persone che non esercitano un’attività lucrativa[^131]
 
-1 Le casse di compensazione fissano i contributi dovuti per l’anno di contribuzione
+###### Art. 31 Riduzione dei contributi[^132]
 
-in una decisione e procedono alla compensazione con i contributi d’acconto pagati.
-2 I contributi non versati dagli assicurati vanno pagati entro 30 giorni a contare dalla
+<sup>1</sup> Chi intende chiedere la riduzione dei suoi contributi, deve presentare alla cassa di compensazione cui è affiliato una domanda scritta, corredata dei documenti giustificativi necessari e rendere verosimile che non si può esigere da lui il pagamento del contributo intiero.[^133]
 
-fatturazione.
-3 Le casse di compensazione devono restituire o compensare i contributi non dovuti.
+<sup>2</sup> La cassa di compensazione accorda la riduzione dopo aver fatto le indagini necessarie. ...[^134].[^135]
 
-101
-102
+###### Art. 32 Condono dei contributi
 
-Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-103 Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
+<sup>1</sup> Le persone tenute a pagare i contributi che, conformemente all’articolo 11 capoverso 2 LAVS, domandano il condono, devono presentare una domanda scritta e motivata alla cassa di compensazione cui esse sono affiliate; la cassa trasmette la domanda all’autorità designata dal Cantone di domicilio, affinché questa possa esprimere il suo parere.
 
-16
+<sup>2</sup> La cassa di compensazione decide della domanda di condono in base al parere dell’autorità designata dal Cantone di domicilio. Il condono può essere accordato per il periodo di due anni al massimo.
 
-Assicurazione per la vecchiaia e per i superstiti. O
+<sup>3</sup> Una copia della decisione di condono dev’essere notificata al Cantone di domicilio; questo può fare opposizione ai sensi dell’articolo 52 LPGA o impugnare la decisione in conformità agli articoli 56 e 62 LPGA.[^136]
 
-831.101
+<sup>4</sup> ...[^137]
 
-Art. 26104
-Art. 27105
+## D. Contributi dei datori di lavoro
 
-Comunicazione delle autorità fiscali
-
-1 Per le persone esercitanti un’attività lucrativa indipendente a esse affiliate, le casse
-
-di compensazione domandano alle competenti autorità fiscali cantonali le indicazioni necessarie al calcolo dei contributi. L’Ufficio federale emana direttive in
-merito alle indicazioni necessarie e alla procedura di notifica.106
-2 Le autorità fiscali cantonali trasmettono man mano le indicazioni per ogni anno
-fiscale alle casse di compensazione.
-3 L’autorità fiscale cantonale che non ha ricevuto nessuna domanda di comunicazione per una persona esercitante un’attività lucrativa indipendente il cui reddito può
-essere stabilito conformemente all’articolo 23 trasmette spontaneamente gli elementi
-di calcolo alla cassa cantonale di compensazione. Questa li inoltra, ove occorra, alla
-cassa di compensazione competente.
-4 Per ogni persona esercitante un’attività lucrativa indipendente, le autorità fiscali
-che trasmettono le comunicazioni attraverso la piattaforma informatica e di comunicazione centrale della Confederazione Sedex ricevono per ogni anno di contribuzione un’indennità di 7 franchi prelevata dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti. L’Ufficio federale calcola le indennità per le
-autorità fiscali cantonali interessate.107
-
-B. Contributi delle persone che non esercitano un’attività lucrativa108
-Art. 28109
-
-Calcolo dei contributi
-
-1 Per le persone che non esercitano un’attività lucrativa e per le quali non è previsto
-
-il contributo minimo annuo di 409 franchi (art. 10 cpv. 2 LAVS), i contributi sono
-determinati in base alla sostanza e al reddito conseguito in forma di rendita. Le
-rendite giusta gli articoli 36 e 39 LAI110 non rientrano nel reddito conseguito in
-forma di rendita. I contributi sono calcolati nel modo seguente:
-
-104
-105
-106
-107
-108
-109
-110
-
-Abrogato dal n. I dell’O del 1° mar. 2000, con effetto dal 1° gen. 2001 (RU 2000 1441).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4759).
-Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4573). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-Tit. che precedeva l’art. 27 e posposto giusta il n. II cpv. 2 del DCF del 19 nov. 1965,
-in vigore dal 1° gen. 1966 (RU 1965 1019).
-Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986
-(RU 1985 913).
-RS 831.20
-
-17
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Sostanza o reddito annuo conseguito in forma
-di rendita moltiplicato per 20
-
-Contributo annuo
-
-Franchi
-
-Franchi
-
-meno di
-
-300 000
-300 000
-1 750 000
-8 450 000 e oltre
-
-409
-435
-2 958
-20 450
-
-Supplemento per ogni 50 000 franchi
-di sostanza o di reddito conseguito in
-forma di rendita moltiplicato per 20
-
-–
-87
-130,50
-–
-.111
-
-2 Se la persona che non esercita un’attività lucrativa dispone contemporaneamente di
-sostanza e di una rendita, l’importo annuo della rendita moltiplicato per 20 va addizionato alla sostanza.
-3 Per il calcolo del contributo, la sostanza e l’importo del reddito annuo conseguito
-
-in forma di rendita moltiplicato per 20 devono essere arrotondati ai 50 000 franchi
-inferiori.112
-4 Se una persona coniugata deve pagare contributi come persona senza attività lucra-
-
-tiva, i suoi contributi sono determinati in base alla metà della sostanza e del reddito
-conseguito in forma di rendita dei coniugi. Questa disposizione si applica anche a
-tutto l’anno civile in cui è stato concluso il matrimonio. Per tutto l’anno civile durante il quale è stato pronunciato il divorzio, i contributi sono determinati secondo il
-capoverso 1. Quest’ultimo si applica pure al periodo successivo al decesso del
-coniuge.113
-4bis ...114
-5 I coniugi senza attività lucrativa, i cui contributi non sono considerati pagati (art. 3
-
-cpv. 3 LAVS), devono annunciarsi presso la cassa di compensazione competente.115
-6 Gli assicurati che ricevono prestazioni in virtù della legge federale del 6 ottobre
-
-2006116 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità versano il contributo minimo a meno che nel calcolo delle prestazioni complementari annue la presa in considerazione del contributo minimo non
-cagioni un’eccedenza di redditi.117
-
-111
-112
-113
-114
-115
-116
-117
-
-18
-
-Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020
-(RU 2019 3751).
-RU 2000 701
-Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668, 2000 701). Nuovo testo giusta
-il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3337).
-Introdotto dal n. I dell’O del 20 set. 2002 (RU 2002 3337). Abrogato dal n. I dell’O del
-19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4759).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-RS 831.30
-Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-Art. 28bis 118
-
-831.101
-
-Persone la cui attività lucrativa non è durevolmente esercitata a
-tempo pieno
-
-1 Le persone la cui attività lucrativa non è esercitata durevolmente a tempo pieno
-
-pagano i contributi come se fossero senza attività lucrativa se, nel corso di un anno
-civile, i contributi pagati a titolo di un’attività lucrativa, aggiunti a quelli del datore
-di lavoro, non raggiungono almeno la metà del contributo dovuto giusta l’articolo 28. I loro contributi pagati sul reddito di119 una attività lucrativa devono in tutti
-i casi raggiungere il contributo minimo secondo l’articolo 28.
-2 Se l’assicurato è assoggettato come persona senza attività lucrativa, è applicabile
-
-l’articolo 30.
-Art. 29120
-
-Anno di contribuzione e basi di calcolo
-
-1 I contributi sono fissati per ciascun anno di contribuzione. Per anno di contribu-
-
-zione si intende l’anno civile.
-2 I contributi sono calcolati sul reddito conseguito in forma di rendita durante l’anno
-
-di contribuzione e sulla sostanza al 31 dicembre. Il reddito conseguito in forma di
-rendita non è convertito in reddito annuo. È fatto salvo il capoverso 6.121
-3 Le autorità fiscali cantonali stabiliscono la sostanza determinante per il calcolo dei
-
-contributi in base alla corrispondente tassazione cantonale passata in giudicato.
-Tengono conto dei valori di riparto intercantonali.
-4 La determinazione del reddito conseguito in forma di rendita incombe alle casse di
-
-compensazione, che si avvalgono della collaborazione delle autorità fiscali cantonali.
-5 L’importo delle spese stimato per il calcolo dell’imposta secondo il dispendio giu-
-
-sta l’articolo 14 LIFD122 deve essere equiparato al reddito conseguito in forma di
-rendita. La corrispondente tassazione relativa a quest’imposta è vincolante per le
-casse di compensazione.
-6 Se l’obbligo di contribuzione non dura tutto l’anno, i contributi sono riscossi
-proporzionalmente alla sua durata. Per il calcolo dei contributi sono determinanti il
-reddito conseguito in forma di rendita convertito in reddito annuo e la sostanza
-stabilita dalle autorità fiscali per l’anno civile in questione. Su richiesta dell’assicurato è tuttavia considerata la sostanza alla fine dell’obbligo contributivo, qualora
-questa si scosti considerevolmente da quella stabilita dalle autorità fiscali.123
-
-118
-119
-120
-121
-122
-123
-
-Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O
-del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
-RU 1985 1449
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4711).
-RS 642.11
-Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4711).
-
-19
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-7 Per il resto, gli articoli 22–27 sono applicabili per analogia alla fissazione e alla
-determinazione dei contributi. L’indennità di cui all’articolo 27 capoverso 4 è corrisposta per ogni persona senza attività lucrativa tenuta a versare più del contributo
-minimo.124
-
-Art. 29bis 125
-
-Notifica degli studenti da parte degli istituti scolastici
-
-1 L’istituto scolastico notifica alla cassa di compensazione competente, secondo l’ar-
-
-ticolo 118 capoverso 3, il nome, la data di nascita, l’indirizzo, lo stato civile, il
-numero di assicurato e la cittadinanza degli studenti che hanno compiuto 20 anni nel
-corso dell’anno civile precedente.
-2 L’istituto scolastico ricerca i dati menzionati nel capoverso 1 presso gli studenti e li
-
-trasmette alla cassa di compensazione allegando eventualmente documenti attestanti
-che lo studente ha esercitato un’attività lucrativa. L’istituto informa gli studenti della
-trasmissione delle informazioni ottenute.
-3 Se la formazione dura meno di un anno, la notifica deve essere effettuata al più
-
-tardi due mesi dopo l’inizio della formazione. Quando la formazione si estende su
-parecchi anni, la notifica è effettuata una volta all’anno, ma al più tardi al termine
-dell’anno civile corrispondente.
-4 Se per frequentare l’istituto è necessario che lo studente debba esercitare un’attività
-
-lucrativa, l’obbligo di notifica decade.
-Art. 29ter 126
-
-Riscossione dei contributi da parte degli istituti scolastici
-
-1 La riscossione dei contributi può essere affidata a un istituto scolastico se esso
-
-conclude con la cassa di compensazione un accordo scritto mediante il quale s’impegna:
-a.
-
-ad agire in nome della cassa di compensazione e secondo le disposizioni legali;
-
-b.
-
-a rispettare la divisione del lavoro convenuta tra la cassa di compensazione e
-l’istituto scolastico;
-
-c.
-
-ad autorizzare la cassa di compensazione a consultare i documenti determinanti in caso di disaccordo.
-
-2 Se l’istituto scolastico non può garantire la riscossione dei contributi, la cassa di
-
-compensazione scioglie l’accordo.
-
-124
-
-Introdotto dal n. I dell’O del 26 set. 2008 (RU 2008 4711). Nuovo testo giusta il n. I
-dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573). Vedi anche le disp.
-fin. di detta mod. alla fine del presente testo.
-125 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-126 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-
-20
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-Art. 30127
-
-831.101
-
-Imputazione, dei contributi versati, al reddito di un’attività lucrativa
-
-1 Gli assicurati, considerati per un anno civile come persone senza attività lucrativa,
-
-possono chiedere che i contributi pagati per l’anno in questione sul reddito di
-un’attività lucrativa vengano imputati a quelli che pagano in qualità di persone senza
-attività lucrativa.128
-2 Gli assicurati, senza attività lucrativa, che chiedono l’imputazione, devono com-
-
-provare il versamento di contributi sul reddito di un’attività lucrativa alla cassa di
-compensazione cui sono affiliati come persone senza attività lucrativa.
-3 ...129
-
-C. Riduzione e condono dei contributi delle persone che esercitano
-un’attività lucrativa indipendente e delle persone che non esercitano
-un’attività lucrativa130
-Art. 31
-
-Riduzione dei contributi131
-
-1 Chi intende chiedere la riduzione dei suoi contributi, deve presentare alla cassa di
-compensazione cui è affiliato una domanda scritta, corredata dei documenti giustificativi necessari e rendere verosimile che non si può esigere da lui il pagamento del
-contributo intiero.132
-2 La cassa di compensazione accorda la riduzione dopo aver fatto le indagini neces-
-
-sarie. ...133.134
-Art. 32
-
-Condono dei contributi
-
-1 Le persone tenute a pagare i contributi che, conformemente all’articolo 11 capo-
-
-verso 2 LAVS, domandano il condono, devono presentare una domanda scritta e
-motivata alla cassa di compensazione cui esse sono affiliate; la cassa trasmette la
-domanda all’autorità designata dal Cantone di domicilio, affinché questa possa
-esprimere il suo parere.
-
-127
-128
-129
-130
-131
-132
-133
-134
-
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-Correzione del 16 giu. 2020 (RU 2020 2185).
-Abrogato dal n. I dell’O del 16 set. 1996, con effetto dal 1° gen. 1997 (RU 1996 2758).
-Tit. che precedeva l’art. 30 e posposto giusta il n. I dell’O del 5 apr. 1978, in vigore dal
-1° gen. 1979 (RU 1978 420).
-Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951
-(RU 1951 392).
-Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951
-(RU 1951 392).
-Per. abrogato dal n. I 1 dell’O dell’11 ott. 1972, con effetto dal 1° gen. 1973
-(RU 1972 2338).
-Nuovo testo giusta il n. I del DCF del 4 lug. 1961, in vigore dal 1° gen. 1962
-(RU 1961 517).
-
-21
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-2 La cassa di compensazione decide della domanda di condono in base al parere
-
-dell’autorità designata dal Cantone di domicilio. Il condono può essere accordato per
-il periodo di due anni al massimo.
-3 Una copia della decisione di condono dev’essere notificata al Cantone di domicilio; questo può fare opposizione ai sensi dell’articolo 52 LPGA o impugnare la decisione in conformità agli articoli 56 e 62 LPGA.135
-4 ...136
-
-D. Contributi dei datori di lavoro
-Art. 33137
-
-Eccezioni all’obbligo di pagare i contributi
+###### Art. 33[^138] Eccezioni all’obbligo di pagare i contributi
 
 Non sono tenuti a pagare i contributi in qualità di datori di lavoro:
-a.138 le missioni diplomatiche, le missioni permanenti o altre rappresentanze presso organizzazioni intergovernative, le missioni speciali, nonché i posti consolari di cui all’articolo 2 della legge del 22 giugno 2007139 sullo Stato ospite;
-b.140 i beneficiari istituzionali di privilegi, immunità e facilitazioni di cui
-all’articolo 2 capoverso 1 lettere a, b, i, j, k, l e m della legge del 22 giugno
-2007 sullo Stato ospite con i quali il Consiglio federale ha concluso un accordo di sede;
-c.
-
-le amministrazioni pubbliche e le imprese di trasporto degli Stati esteri.
-
-E. Riscossione dei contributi141
-I. In generale142
-Art. 34143
-
-Periodi di pagamento
-
-1 Devono pagare i contributi alla cassa di compensazione:
-
-135
-136
-137
-138
-139
-140
-141
-142
-143
 
-22
+- a.[^139] le missioni diplomatiche, le missioni permanenti o altre rappresentanze presso organizzazioni intergovernative, le missioni speciali, nonché i posti consolari di cui all’articolo 2 della legge del 22 giugno 2007[^140] sullo Stato ospite;
+- b.[^141] i beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a, b, i, j, k, l e m della legge del 22 giugno 2007 sullo Stato ospite con i quali il Consiglio federale ha concluso un accordo di sede;
+- c. le amministrazioni pubbliche e le imprese di trasporto degli Stati esteri.
 
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
-gen. 2008 (RU 2007 6657).
-RS 192.12
-Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1°
-gen. 2008 (RU 2007 6657).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
+## E. Riscossione dei contributi[^142]
 
-Assicurazione per la vecchiaia e per i superstiti. O
+### I. In generale[^143]
 
-831.101
+###### Art. 34[^144] Periodi di pagamento
 
-a.
+<sup>1</sup>
 
-i datori di lavoro, ogni mese o, se la somma dei salari non supera i 200 000
-franchi, ogni trimestre;
+Devono pagare i contributi alla cassa di compensazione:
 
-b.
+- a. i datori di lavoro, ogni mese o, se la somma dei salari non supera i 200 000 franchi, ogni trimestre;
+- b. le persone esercitanti un’attività lucrativa indipendente, le persone che non esercitano un’attività lucrativa e i salariati il cui datore di lavoro non è tenuto a pagare i contributi, di regola ogni trimestre;
+- c.[^145] i datori di lavoro che applicano la procedura semplificata secondo gli articoli 2 e 3 della legge del 17 giugno 2005[^146] contro il lavoro nero (LLN), una volta all’anno.
 
-le persone esercitanti un’attività lucrativa indipendente, le persone che non
-esercitano un’attività lucrativa e i salariati il cui datore di lavoro non è tenuto
-a pagare i contributi, di regola ogni trimestre;
+<sup>2</sup> In casi motivati, per le persone tenute a pagare contributi secondo il capoverso 1 lettere a e b il cui contributo annuo versato all’assicurazione per la vecchiaia, i superstiti e l’invalidità e all’indennità per perdita di guadagno non supera i 3000 franchi, la cassa di compensazione può stabilire periodi di pagamento più lunghi ma non superiori a un anno.[^147]
 
-c.144 i datori di lavoro che applicano la procedura semplificata secondo gli articoli
-2 e 3 della legge del 17 giugno 2005145 contro il lavoro nero (LLN), una volta all’anno.
-2 In casi motivati, per le persone tenute a pagare contributi secondo il capoverso 1
+<sup>3</sup> I contributi devono essere pagati entro dieci giorni dalla scadenza del periodo di pagamento. In caso di procedura semplificata secondo gli articoli 2 e 3 LLN, i contributi vanno pagati entro 30 giorni a contare dalla fatturazione.[^148]
 
-lettere a e b il cui contributo annuo versato all’assicurazione per la vecchiaia, i
-superstiti e l’invalidità e all’indennità per perdita di guadagno non supera i
-3000 franchi, la cassa di compensazione può stabilire periodi di pagamento più
-lunghi ma non superiori a un anno.146
-3 I contributi devono essere pagati entro dieci giorni dalla scadenza del periodo di
+###### Art. 34a[^149] Diffida di pagamento dei contributi e per il regolamento dei conti
 
-pagamento. In caso di procedura semplificata secondo gli articoli 2 e 3 LLN, i contributi vanno pagati entro 30 giorni a contare dalla fatturazione.147
-Art. 34a148
+<sup>1</sup> Le persone che non pagano i contributi ai quali sono tenute o non consegnano il conteggio relativo ai contributi paritari entro i termini prescritti, devono essere immediatamente diffidate per scritto dalla cassa di compensazione.
 
-Diffida di pagamento dei contributi e per il regolamento dei conti
+<sup>2</sup> Con la diffida è addossata all’interessato una tassa da 20 a 200 franchi.
 
-1 Le persone che non pagano i contributi ai quali sono tenute o non consegnano il
+###### Art. 34b[^150] Dilazione di pagamento
 
-conteggio relativo ai contributi paritari entro i termini prescritti, devono essere
-immediatamente diffidate per scritto dalla cassa di compensazione.
-2 Con la diffida è addossata all’interessato una tassa da 20 a 200 franchi.
+<sup>1</sup> Se un debitore di contributi rende verosimile che si trova in difficoltà finanziarie, si impegna a versare regolarmente acconti ed esegue immediatamente il primo pagamento, la cassa di compensazione può concedergli una dilazione di pagamento, sempreché abbia fondate ragioni d’ammettere che gli acconti successivi e i contributi correnti potranno essere pagati puntualmente.
 
-Art. 34b149
+<sup>2</sup> La cassa di compensazione fissa per scritto le condizioni di pagamento, segnatamente l’importo degli acconti e i termini di pagamento, tenendo conto della particolare situazione del debitore.
 
-Dilazione di pagamento
+<sup>3</sup> La dilazione concessa decade automaticamente se non sono osservate le condizioni di pagamento. La concessione della dilazione di pagamento vale come diffida ai sensi dell’articolo 34*a*, se quest’ultima non è stata ancora emessa.
 
-1 Se un debitore di contributi rende verosimile che si trova in difficoltà finanziarie, si
+###### Art. 34c[^151] Contributi irrecuperabili
 
-impegna a versare regolarmente acconti ed esegue immediatamente il primo pagamento, la cassa di compensazione può concedergli una dilazione di pagamento,
-sempreché abbia fondate ragioni d’ammettere che gli acconti successivi e i contributi correnti potranno essere pagati puntualmente.
-2 La cassa di compensazione fissa per scritto le condizioni di pagamento, segnatamente l’importo degli acconti e i termini di pagamento, tenendo conto della particolare situazione del debitore.
-3 La dilazione concessa decade automaticamente se non sono osservate le condizioni
+<sup>1</sup> Se l’esecuzione promossa contro un debitore di contributi è rimasta senza successo o se appare evidente che sarà infruttuosa e se non può essere operata una compensazione, la cassa dichiara irrecuperabili i contributi dovuti. Se più tardi il debitore diventa solvente, deve essere richiesto il pagamento dei contributi dichiarati irrecuperabili.
 
-di pagamento. La concessione della dilazione di pagamento vale come diffida ai
-sensi dell’articolo 34a, se quest’ultima non è stata ancora emessa.
-144
-145
-146
-147
-148
-149
+<sup>2</sup> Se è dichiarata irrecuperabile solo una parte del credito, l’importo riscosso è imputato, dedotte le eventuali spese di esecuzione, anzitutto ai contributi dei salariati e successivamente, in misura proporzionale agli altri crediti collocati nella seconda classe secondo l’articolo 219 della legge federale dell’11 aprile 1889[^152] sull’esecuzione e sul fallimento (LEF).[^153]
 
-Introdotta dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
-1° gen. 2008 (RU 2007 373).
-RS 822.41
-Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
-1° gen. 2008 (RU 2007 373).
-Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
-1° gen. 2008 (RU 2007 373).
-Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+### II. Contributi paritari[^154]
 
-23
+###### Art. 34d[^155] Salario di poco conto
 
-831.101
-Art. 34c150
+<sup>1</sup> Se il salario determinante non supera 2300 franchi per anno civile e per datore di lavoro, il contributo è percepito soltanto a richiesta dell’assicurato.[^156]
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>2</sup>
 
-Contributi irrecuperabili
+I contributi devono essere versati in ogni caso:
 
-1 Se l’esecuzione promossa contro un debitore di contributi è rimasta senza successo
+- a.
+  sul salario determinante delle persone impiegate nelle economie domestiche; sono eccettuati, salvo se gli assicurati esigono il versamento dei contributi, i salari:
+  - 1. conseguiti fino al 31 dicembre dell’anno in cui esse compiono il 25° anno d’età, e
+  - 2. non superiori a 750 franchi per datore di lavoro e per anno civile;
+- b. sul salario determinante delle persone impiegate da produttori di danza e di teatro, orchestre, produttori di supporti audio o audiovisivi ed emittenti radiofoniche o televisive nonché da scuole del settore artistico.[^157]
 
-o se appare evidente che sarà infruttuosa e se non può essere operata una compensazione, la cassa dichiara irrecuperabili i contributi dovuti. Se più tardi il debitore
-diventa solvente, deve essere richiesto il pagamento dei contributi dichiarati irrecuperabili.
-2 Se è dichiarata irrecuperabile solo una parte del credito, l’importo riscosso è impu-
+<sup>3</sup> Se accetta che il salario sia versato senza deduzione dei contributi, il lavoratore non può chiedere che gli stessi siano percepiti successivamente.
 
-tato, dedotte le eventuali spese di esecuzione, anzitutto ai contributi dei salariati e
-successivamente, in misura proporzionale agli altri crediti collocati nella seconda
-classe secondo l’articolo 219 della legge federale dell’11 aprile 1889151 sull’esecuzione e sul fallimento (LEF).152
+<sup>4</sup> Il capoverso 1 non è applicabile al soldo per i compiti fondamentali dei pompieri eccedente l’importo non soggetto a contribuzione secondo l’articolo 6 capoverso 2 lettera a.[^158]
 
-II. Contributi paritari153
-Art. 34d154
+###### Art. 35[^159] Contributi d’acconto
 
-Salario di poco conto
+<sup>1</sup> Nell’anno corrente, i datori di lavoro devono versare periodicamente contributi d’acconto. Questi ultimi sono fissati dalla cassa di compensazione in base alla somma dei salari presumibile.
 
-1 Se il salario determinante non supera 2300 franchi per anno civile e per datore di
+<sup>2</sup> I datori di lavoro devono comunicare alla cassa di compensazione i mutamenti importanti riguardanti la somma dei salari durante l’anno corrente.
 
-lavoro, il contributo è percepito soltanto a richiesta dell’assicurato.155
-2 I contributi devono essere versati in ogni caso:
+<sup>3</sup> Se sussiste la garanzia di un pagamento puntuale, la cassa di compensazione può consentire ai datori di lavoro di versare, al posto dei contributi d’acconto, i contributi effettivamente dovuti per il periodo di pagamento.
 
-a.
+<sup>4</sup> In caso di procedura semplificata secondo gli articoli 2 e 3 LLN[^160], i datori di lavoro non versano alcun contributo d’acconto.[^161]
 
-sul salario determinante delle persone impiegate nelle economie domestiche;
-sono eccettuati, salvo se gli assicurati esigono il versamento dei contributi, i
-salari:
-1. conseguiti fino al 31 dicembre dell’anno in cui esse compiono il 25°
-anno d’età, e
-2. non superiori a 750 franchi per datore di lavoro e per anno civile;
+###### Art. 36[^162] Conteggio e compensazione
 
-b.
+<sup>1</sup> I conteggi dei datori di lavoro contengono le indicazioni necessarie per la registrazione dei contributi e la loro iscrizione nel conto individuale.
 
-sul salario determinante delle persone impiegate da produttori di danza e di
-teatro, orchestre, produttori di supporti audio o audiovisivi ed emittenti radiofoniche o televisive nonché da scuole del settore artistico.156
+<sup>2</sup> I datori di lavoro devono conteggiare i salari entro 30 giorni dal termine del periodo di conteggio.
 
-3 Se accetta che il salario sia versato senza deduzione dei contributi, il lavoratore non
+<sup>3</sup> Il periodo di conteggio comprende l’anno civile. Qualora i contributi siano pagati conformemente all’articolo 35 capoverso 3, il periodo di conteggio corrisponde al periodo di pagamento.
 
-può chiedere che gli stessi siano percepiti successivamente.
+<sup>4</sup> La cassa di compensazione, basandosi sul conteggio, procede alla compensazione fra i contributi d’acconto pagati e i contributi effettivamente dovuti. I contributi scoperti vanno pagati entro 30 giorni a contare dalla fatturazione. I contributi eccedenti vengono restituiti o compensati dalla cassa di compensazione.
 
-150
-151
-152
-153
-154
-155
-156
+###### Art. 37[^163] Riscossione dei contributi dei vignaioli a cottimo
 
-24
+<sup>1</sup> I vignaioli a cottimo devono pagare direttamente alla cassa di compensazione competente i contributi dei salariati e quelli del datore di lavoro.
 
-Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-RS 281.1
-Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2824).
-Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
-1° gen. 2008 (RU 2007 373).
-Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4573).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3331).
+<sup>2</sup> I datori di lavoro sono tenuti a rimborsare ai vignaioli a cottimo il contributo a carico del datore di lavoro sul totale dei salari pagati loro.
 
-Assicurazione per la vecchiaia e per i superstiti. O
+###### Art. 38[^164] Tassazione d’ufficio
 
-831.101
+<sup>1</sup> Se entro il termine fissato non sono fornite le indicazioni necessarie per il regolamento dei conti oppure non sono pagati i contributi del datore di lavoro o quelli dei salariati, la cassa di compensazione deve fissare i contributi dovuti mediante tassazione d’ufficio.[^165]
 
-4 Il capoverso 1 non è applicabile al soldo per i compiti fondamentali dei pompieri
+<sup>2</sup> La cassa di compensazione è autorizzata a emanare una decisione di tassazione in base a un esame sul posto della situazione. Può, nel caso di tassazione d’ufficio nel corso dell’anno, basarsi sulla somma dei salari presumibile e procedere al regolamento definitivo dei conti soltanto dopo la fine dell’anno.[^166]
 
-eccedente l’importo non soggetto a contribuzione secondo l’articolo 6 capoverso 2
-lettera a.157
-Art. 35158
+<sup>3</sup> Le spese causate dalla tassazione d’ufficio possono essere messe a carico dell’inadempiente.
 
-Contributi d’acconto
+### III. Pagamento di contributi arretrati e restituzione di contributi[^167]
 
-1 Nell’anno corrente, i datori di lavoro devono versare periodicamente contributi
+###### Art. 39[^168] Pagamento di contributi arretrati
 
-d’acconto. Questi ultimi sono fissati dalla cassa di compensazione in base alla somma dei salari presumibile.
-2 I datori di lavoro devono comunicare alla cassa di compensazione i mutamenti
-importanti riguardanti la somma dei salari durante l’anno corrente.
-3 Se sussiste la garanzia di un pagamento puntuale, la cassa di compensazione può
+<sup>1</sup> Se ha conoscenza che una persona non ha pagato i contributi dovuti o ha pagato contributi inferiori a quelli dovuti, la cassa di compensazione deve esigere il pagamento dei contributi arretrati e, ove occorra, stabilirlo mediante decisione. È fatta salva la prescrizione prevista dall’articolo 16 capoverso 1 LAVS.
 
-consentire ai datori di lavoro di versare, al posto dei contributi d’acconto, i contributi
-effettivamente dovuti per il periodo di pagamento.
-4 In caso di procedura semplificata secondo gli articoli 2 e 3 LLN159, i datori di
+<sup>2</sup> I contributi reclamati vanno pagati entro 30 giorni a contare dalla fatturazione.
 
-lavoro non versano alcun contributo d’acconto.160
-Art. 36161
+###### Art. 40 Condono del debito
 
-Conteggio e compensazione
+<sup>1</sup> Alle persone che potevano ritenere in buona fede di non dovere i contributi loro reclamati può essere condonato tutto il debito o parte di esso, quando il pagamento dei contributi costituisca per esse un onere troppo grave avuto riguardo alle loro condizioni economiche.
 
-1 I conteggi dei datori di lavoro contengono le indicazioni necessarie per la registra-
+<sup>2</sup> Il condono è accordato dalla cassa di compensazione a domanda scritta della persona tenuta a pagare i contributi arretrati. La domanda dev’essere motivata e presentata alla cassa di compensazione entro 20 giorni dalla notificazione dell’ordine di pagamento. È riservato il capoverso 3.
 
-zione dei contributi e la loro iscrizione nel conto individuale.
-2 I datori di lavoro devono conteggiare i salari entro 30 giorni dal termine del perio-
+<sup>3</sup> Se le condizioni indicate nel capoverso 1 sono adempite in modo evidente, la cassa di compensazione può accordare il condono anche di moto proprio.
 
-do di conteggio.
-3 Il periodo di conteggio comprende l’anno civile. Qualora i contributi siano pagati
+<sup>4</sup> Le decisioni di condono devono essere notificate al richiedente.[^169]
 
-conformemente all’articolo 35 capoverso 3, il periodo di conteggio corrisponde al
-periodo di pagamento.
-4 La cassa di compensazione, basandosi sul conteggio, procede alla compensazione
-
-fra i contributi d’acconto pagati e i contributi effettivamente dovuti. I contributi scoperti vanno pagati entro 30 giorni a contare dalla fatturazione. I contributi eccedenti
-vengono restituiti o compensati dalla cassa di compensazione.
-Art. 37162
-
-Riscossione dei contributi dei vignaioli a cottimo
-
-1 I vignaioli a cottimo devono pagare direttamente alla cassa di compensazione
-
-competente i contributi dei salariati e quelli del datore di lavoro.
-
-157
-158
-159
-160
-161
-162
-
-Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-RS 822.41
-Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
-1° gen. 2008 (RU 2007 373).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5125).
-
-25
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-2 I datori di lavoro sono tenuti a rimborsare ai vignaioli a cottimo il contributo a
-
-carico del datore di lavoro sul totale dei salari pagati loro.
-Art. 38163
-
-Tassazione d’ufficio
-
-1 Se entro il termine fissato non sono fornite le indicazioni necessarie per il regola-
-
-mento dei conti oppure non sono pagati i contributi del datore di lavoro o quelli dei
-salariati, la cassa di compensazione deve fissare i contributi dovuti mediante tassazione d’ufficio.164
-2 La cassa di compensazione è autorizzata a emanare una decisione di tassazione in
-base a un esame sul posto della situazione. Può, nel caso di tassazione d’ufficio nel
-corso dell’anno, basarsi sulla somma dei salari presumibile e procedere al regolamento definitivo dei conti soltanto dopo la fine dell’anno.165
-3 Le spese causate dalla tassazione d’ufficio possono essere messe a carico dell’ina-
-
-dempiente.
-
-III. Pagamento di contributi arretrati e restituzione di contributi166
-Art. 39167
-
-Pagamento di contributi arretrati
-
-1 Se ha conoscenza che una persona non ha pagato i contributi dovuti o ha pagato
-
-contributi inferiori a quelli dovuti, la cassa di compensazione deve esigere il pagamento dei contributi arretrati e, ove occorra, stabilirlo mediante decisione. È fatta
-salva la prescrizione prevista dall’articolo 16 capoverso 1 LAVS.
-2 I contributi reclamati vanno pagati entro 30 giorni a contare dalla fatturazione.
-
-Art. 40
-
-Condono del debito
-
-1 Alle persone che potevano ritenere in buona fede di non dovere i contributi loro
-
-reclamati può essere condonato tutto il debito o parte di esso, quando il pagamento
-dei contributi costituisca per esse un onere troppo grave avuto riguardo alle loro
-condizioni economiche.
-2 Il condono è accordato dalla cassa di compensazione a domanda scritta della per-
-
-sona tenuta a pagare i contributi arretrati. La domanda dev’essere motivata e presentata alla cassa di compensazione entro 20 giorni dalla notificazione dell’ordine di
-pagamento. È riservato il capoverso 3.
-
-163
-164
-165
-166
-167
-
-26
-
-Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951
-(RU 1951 392).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-3 Se le condizioni indicate nel capoverso 1 sono adempite in modo evidente, la cassa
-
-di compensazione può accordare il condono anche di moto proprio.
-4 Le decisioni di condono devono essere notificate al richiedente.168
-
-Art. 41169
-
-Ricupero di contributi non dovuti
+###### Art. 41[^170] Ricupero di contributi non dovuti
 
 Chi ha pagato contributi non dovuti può esigerne la restituzione dalla cassa di compensazione. È riservata la prescrizione prevista dall’articolo 16 capoverso 3 LAVS
 
-IV. Interessi170
-Art. 41bis 171
+### IV. Interessi[^171]
 
-Interessi di mora
+###### Art. 41<sup>bis</sup>[^172] Interessi di mora
 
-1 Devono pagare gli interessi di mora:
+<sup>1</sup>
 
-a.
+Devono pagare gli interessi di mora:
 
-di regola, le persone tenute a pagare i contributi, sui contributi che non pagano entro 30 giorni dal termine del periodo di pagamento, a partire da tale
-termine;
+- a. di regola, le persone tenute a pagare i contributi, sui contributi che non pagano entro 30 giorni dal termine del periodo di pagamento, a partire da tale termine;
+- b. le persone tenute a pagare i contributi, sui contributi reclamati per gli anni civili passati, a partire dal 1° gennaio dopo il termine dell’anno civile per il quale i contributi sono dovuti;
+- c.[^173] i datori di lavoro, sui contributi da compensare e sui contributi da versare nell’ambito della procedura semplificata secondo gli articoli 2 e 3 LLN[^174] che non pagano entro 30 giorni dalla fatturazione da parte della cassa di compensazione, a partire da tale fatturazione;
+- d.[^175] i datori di lavoro, sui contributi da compensare e sui contributi da versare nell’ambito della procedura semplificata secondo gli articoli 2 e 3 LLN per i quali non presentano alla cassa di compensazione un regolare conteggio entro 30 giorni dal termine del periodo di contribuzione, a partire dal 1° gennaio dopo tale termine;
+- e. le persone che esercitano un’attività lucrativa indipendente, le persone che non esercitano un’attività lucrativa e i salariati i cui datori di lavoro non sono obbligati a pagare i contributi, sui contributi personali da compensare che non pagano entro 30 giorni dalla fatturazione da parte della cassa di compensazione, a partire da tale fatturazione;
+- f. le persone che esercitano un’attività lucrativa indipendente, le persone che non esercitano un’attività lucrativa e i salariati i cui datori di lavoro non sono obbligati a pagare i contributi, sui contributi da compensare, qualora i contributi d’acconto siano almeno il 25 per cento inferiori ai contributi effettivamente dovuti e non vengano versati fino al 1° gennaio dopo il termine dell’anno civile seguente l’anno di contribuzione, a partire dal 1° gennaio dopo tale termine.
 
-b.
+<sup>1bis</sup> ...[^176]
 
-le persone tenute a pagare i contributi, sui contributi reclamati per gli anni
-civili passati, a partire dal 1° gennaio dopo il termine dell’anno civile per il
-quale i contributi sono dovuti;
+<sup>1ter</sup> Per il periodo compreso tra il 21 marzo 2020 e il 30 giugno 2020 non sono dovuti interessi di mora.[^177]
 
-c.172 i datori di lavoro, sui contributi da compensare e sui contributi da versare
-nell’ambito della procedura semplificata secondo gli articoli 2 e 3 LLN173
-che non pagano entro 30 giorni dalla fatturazione da parte della cassa di
-compensazione, a partire da tale fatturazione;
-d.174 i datori di lavoro, sui contributi da compensare e sui contributi da versare
-nell’ambito della procedura semplificata secondo gli articoli 2 e 3 LLN per i
-quali non presentano alla cassa di compensazione un regolare conteggio entro 30 giorni dal termine del periodo di contribuzione, a partire dal
-1° gennaio dopo tale termine;
+<sup>2</sup> Gli interessi cessano di decorrere con il pagamento completo dei contributi, con la presentazione del regolare conteggio o, in mancanza di esso, con la fatturazione. In caso di reclamo di contributi arretrati, gli interessi cessano di decorrere con la fatturazione, sempreché i contributi siano pagati entro il termine fissato.
 
-168
-169
-170
-171
+###### Art. 41<sup>ter</sup>[^178] Interessi compensativi
 
-172
-173
-174
+<sup>1</sup> Vengono accordati interessi compensativi per contributi non dovuti che vengono restituiti o compensati dalle casse di compensazione.
 
-Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2338).
-Nuovo testo giusta il n. I 1 del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954
-(RU 1954 110).
-Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O
-del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di
-detta mod. alla fine del presente testo.
-Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
-1° gen. 2008 (RU 2007 373).
-RS 822.41
-Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
-1° gen. 2008 (RU 2007 373).
+<sup>2</sup> Di regola, gli interessi cominciano a decorrere il 1° gennaio dopo la fine dell’anno civile nel corso del quale sono stati versati i contributi non dovuti.
 
-27
+<sup>3</sup> Sui contributi paritari che sono da compensare in base al conteggio, dopo la ricezione del conteggio completo e regolare da parte della cassa di compensazione, sono accordati interessi compensativi se la restituzione non ha luogo entro 30 giorni.
 
-831.101
+<sup>4</sup> Gli interessi decorrono fino alla restituzione completa.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 42[^179] Varie
 
-e.
+<sup>1</sup> I contributi sono considerati pagati con la ricezione del pagamento da parte della cassa di compensazione.
 
-le persone che esercitano un’attività lucrativa indipendente, le persone che
-non esercitano un’attività lucrativa e i salariati i cui datori di lavoro non sono
-obbligati a pagare i contributi, sui contributi personali da compensare che
-non pagano entro 30 giorni dalla fatturazione da parte della cassa di compensazione, a partire da tale fatturazione;
+<sup>2</sup> Il tasso per gli interessi di mora e per gli interessi compensativi è del 5 per cento all’anno.
 
-f.
+<sup>3</sup> Gli interessi sono calcolati in giorni. I mesi interi sono calcolati come 30 giorni.
 
-le persone che esercitano un’attività lucrativa indipendente, le persone che
-non esercitano un’attività lucrativa e i salariati i cui datori di lavoro non sono
-obbligati a pagare i contributi, sui contributi da compensare, qualora i contributi d’acconto siano almeno il 25 per cento inferiori ai contributi effettivamente dovuti e non vengano versati fino al 1° gennaio dopo il termine
-dell’anno civile seguente l’anno di contribuzione, a partire dal 1° gennaio
-dopo tale termine.
+## F. Garanzia degli eredi[^180]
 
-1bis ...175
-1ter Per il periodo compreso tra il 21 marzo 2020 e il 30 giugno 2020 non sono dovuti
+###### Art. 43 ...[^181]
 
-interessi di mora.176
-2 Gli interessi cessano di decorrere con il pagamento completo dei contributi, con la
+Se la persona tenuta a pagare i contributi muore, gli eredi rispondono solidalmente del pagamento dei contributi dovuti da essa fino al giorno del decesso. Sono riservati gli articoli 566, 589 e 593 del Codice civile svizzero[^182].
 
-presentazione del regolare conteggio o, in mancanza di esso, con la fatturazione. In
-caso di reclamo di contributi arretrati, gli interessi cessano di decorrere con la fatturazione, sempreché i contributi siano pagati entro il termine fissato.
-Art. 41ter 177
+# Capo terzo: Rendite e assegno per grandi invalidi[^183]
 
-Interessi compensativi
+## A. Diritto alla rendita
 
-1 Vengono accordati interessi compensativi per contributi non dovuti che vengono
+###### Art. 44 e 45[^184]
 
-restituiti o compensati dalle casse di compensazione.
-2 Di regola, gli interessi cominciano a decorrere il 1° gennaio dopo la fine dell’anno
+###### Art. 46[^185] Diritto alla rendita per vedove e per vedovi
 
-civile nel corso del quale sono stati versati i contributi non dovuti.
-3 Sui contributi paritari che sono da compensare in base al conteggio, dopo la rice-
+<sup>1</sup> La moglie incinta alla morte del marito è parificata alla vedova con figli ai sensi dell’articolo 23 capoverso 1 LAVS, sempreché il figlio nasca vivo. Se il figlio nasce entro 300 giorni dalla morte del marito, si presume che quest’ultimo sia il padre del figlio.
 
-zione del conteggio completo e regolare da parte della cassa di compensazione, sono
-accordati interessi compensativi se la restituzione non ha luogo entro 30 giorni.
-4 Gli interessi decorrono fino alla restituzione completa.
+<sup>2</sup> Sono considerati affiliati secondo l’articolo 23 capoverso 2 lettera b LAVS i figli ai quali, alla morte della madre affiliante o del padre affiliante, spetterebbe una rendita per orfani secondo l’articolo 49.
 
-Art. 42178
+<sup>3</sup> Il diritto ad una rendita per vedove o per vedovi, estinto col nuovo matrimonio della vedova o del vedovo, rinasce il primo giorno del mese successivo allo scioglimento del matrimonio, se quest’ultimo è dichiarato sciolto o nullo entro dieci anni dalla sua conclusione.
 
-Varie
+###### Art. 47[^186] Rendite d’orfani per figli postumi
 
-1 I contributi sono considerati pagati con la ricezione del pagamento da parte della
+Il figlio nato dopo la morte del padre ha diritto a una rendita per orfani a contare dal primo giorno del mese seguente a quello della nascita.
 
-cassa di compensazione.
+###### Art. 48[^187]
 
-175
+###### Art. 49[^188] Rendite per affiliati
 
-Introdotto dal n. I 1 dell’O del 20 mar. 2020 sui provvedimenti riguardo al coronavirus
-concernenti l’indennità per lavoro ridotto e il conteggio dei contributi alle assicurazioni
-sociali, in vigore dal 21 mar. al 20 set. 2020 (RU 2020 875).
-176 Introdotto dal n. I dell’O del 29 apr. 2020, in vigore dal 21 mar. 2020 (RU 2020 1407).
-177 Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O
-del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di
-detta mod. alla fine del presente testo.
-178 Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+<sup>1</sup> Gli affiliati hanno diritto alla rendita per orfani alla morte dei genitori affilianti in virtù dell’articolo 25 LAVS, se questi si sono assunti gratuitamente e durevolmente le spese di mantenimento e d’educazione.
 
-28
+<sup>2</sup> Tale diritto non sorge se l’affiliato alla morte dei genitori affilianti è già al beneficio di una rendita ordinaria per orfani conformemente all’articolo 25 LAVS.[^189]
 
-Assicurazione per la vecchiaia e per i superstiti. O
+<sup>3</sup> Il diritto si estingue se l’affiliato ritorna presso uno dei suoi genitori o se uno di essi provvede al suo mantenimento.
 
-831.101
+###### Art. 49<sup>bis</sup>[^190] Formazione
 
-2 Il tasso per gli interessi di mora e per gli interessi compensativi è del 5 per cento
+<sup>1</sup> Un figlio è ritenuto in formazione se segue un ciclo di formazione regolare e riconosciuto giuridicamente o perlomeno di fatto e, sistematicamente e per la maggior parte del suo tempo, si prepara a un diploma professionale o acquisisce una formazione generale che funge da base per diverse professioni.
 
-all’anno.
-3 Gli interessi sono calcolati in giorni. I mesi interi sono calcolati come 30 giorni.
+<sup>2</sup> Sono considerate formazione anche soluzioni di occupazione transitorie quali i semestri di motivazione e i pretirocini nonché i soggiorni alla pari e i soggiorni linguistici, a condizione che comprendano una parte d’insegnamento scolastico.
 
-F. Garanzia degli eredi179
-Art. 43
+<sup>3</sup> Un figlio non è considerato in formazione se consegue un reddito da attività lucrativa mensile medio superiore all’importo massimo della rendita di vecchiaia completa dell’AVS.
 
-...180
+###### Art. 49<sup>ter</sup>[^191] Fine o interruzione della formazione
 
-Se la persona tenuta a pagare i contributi muore, gli eredi rispondono solidalmente
-del pagamento dei contributi dovuti da essa fino al giorno del decesso. Sono riservati
-gli articoli 566, 589 e 593 del Codice civile svizzero181.
+<sup>1</sup> La formazione si conclude con un diploma professionale o scolastico.
 
-Capo terzo: Rendite e assegno per grandi invalidi182
-A. Diritto alla rendita
-Art. 44 e 45183
-Art. 46184
+<sup>2</sup> La formazione è considerata conclusa anche se è abbandonata o interrotta o se nasce il diritto a una rendita d’invalidità.
 
-Diritto alla rendita per vedove e per vedovi
+<sup>3</sup>
 
-1 La moglie incinta alla morte del marito è parificata alla vedova con figli ai sensi
+Non sono considerati interruzioni ai sensi del capoverso 2 i seguenti periodi, a condizione che la formazione sia proseguita immediatamente dopo:
 
-dell’articolo 23 capoverso 1 LAVS, sempreché il figlio nasca vivo. Se il figlio nasce
-entro 300 giorni dalla morte del marito, si presume che quest’ultimo sia il padre del
-figlio.
-2 Sono considerati affiliati secondo l’articolo 23 capoverso 2 lettera b LAVS i figli ai
+- a. usuali periodi senza lezioni e vacanze per una durata massima di quattro mesi;
+- b. il servizio militare o civile per una durata massima di cinque mesi;
+- c. le interruzioni per motivi di salute o per gravidanza per una durata massima di 12 mesi.
 
-quali, alla morte della madre affiliante o del padre affiliante, spetterebbe una rendita
-per orfani secondo l’articolo 49.
-3 Il diritto ad una rendita per vedove o per vedovi, estinto col nuovo matrimonio
+## B. Rendite ordinarie
 
-della vedova o del vedovo, rinasce il primo giorno del mese successivo allo scioglimento del matrimonio, se quest’ultimo è dichiarato sciolto o nullo entro dieci anni
-dalla sua conclusione.
+###### Art. 50[^192] Concetto dell’anno intero di contribuzione
 
-179
-180
-181
-182
+Si ha un anno intero di contribuzione quando una persona è stata assicurata secondo gli articoli 1*a* o 2 LAVS durante più di undici mesi in totale e se, durante detto periodo, essa ha versato il contributo minimo o se presenta periodi di contribuzione secondo l’articolo 29<sup>ter</sup> capoverso 2 lettere b e c LAVS.
 
-Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-Abrogato dal n. I dell’O del 1° mar. 2000, con effetto dal 1° gen. 2001 (RU 2000 1441).
-RS 210
-Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1969
-(RU 1969 135).
-183 Abrogati dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-184 Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
+###### Art. 50a[^193] Determinazione della durata di contribuzione degli anni 1948–1968
 
-29
+<sup>1</sup> La cassa di compensazione può ricorrere ad una procedura semplificata per determinare la durata di contribuzione delle persone che hanno esercitato un’attività lucrativa in Svizzera tra il 1948 e il 1968 pur essendo domiciliate all’estero secondo il dritto civile e i cui periodi di contribuzione corrispondenti a questi anni d’attività non possono essere ricostituiti esattamente.
 
-831.101
-Art. 47185
+<sup>2</sup> L’Ufficio federale elabora tavole vincolanti per determinare la durata di contribuzione degli anni 1948–1968.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 50b[^194] Ripartizione dei redditi<br>a. Disposizioni generali
 
-Rendite d’orfani per figli postumi
+<sup>1</sup> I redditi dei coniugi sono divisi a metà per ogni anno civile durante il quale entrambi i coniugi erano assicurati presso l’AVS.[^195]
 
-Il figlio nato dopo la morte del padre ha diritto a una rendita per orfani a contare dal
-primo giorno del mese seguente a quello della nascita.
-Art. 48186
-Art. 49187
+<sup>2</sup> Anche se nel corso di un anno civile i due coniugi non erano assicurati durante gli stessi mesi, sono ripartiti i redditi dell’anno civile intero. I periodi di contributo non sono tuttavia trasferiti.
 
-Rendite per affiliati
+<sup>3</sup> I redditi realizzati durante l’anno del matrimonio nonché durante l’anno dello scioglimento del matrimonio non sono sottoposti alla ripartizione.
 
-1 Gli affiliati hanno diritto alla rendita per orfani alla morte dei genitori affilianti in
+###### Art. 50c[^196] b. Domanda di ripartizione dei redditi in caso di divorzio o di annullamento del matrimonio
 
-virtù dell’articolo 25 LAVS, se questi si sono assunti gratuitamente e durevolmente
-le spese di mantenimento e d’educazione.
-2 Tale diritto non sorge se l’affiliato alla morte dei genitori affilianti è già al benefi-
+<sup>1</sup> In caso di scioglimento di un matrimonio mediante divorzio o annullamento, i coniugi possono chiedere congiuntamente o separatamente la ripartizione dei redditi. È fatto salvo l’articolo 50*g*.
 
-cio di una rendita ordinaria per orfani conformemente all’articolo 25 LAVS.188
-3 Il diritto si estingue se l’affiliato ritorna presso uno dei suoi genitori o se uno di
+<sup>2</sup> La domanda di ripartizione dei redditi può essere presentata presso ogni cassa di compensazione che tiene un conto individuale per uno dei coniugi.
 
-essi provvede al suo mantenimento.
-Art. 49bis189
+###### Art. 50d[^197] c. Compiti delle casse di compensazione committenti
 
-Formazione
+<sup>1</sup> La cassa di compensazione che riceve la domanda relativa alla ripartizione dei redditi (cassa committente) incarica tutte le casse di compensazione che tengono i conti individuali dei coniugi (casse coinvolte) di ripartire i redditi realizzati durante il matrimonio. Essa comunica alle casse coinvolte quali sono gli anni sottoposti alla ripartizione.
 
-1 Un figlio è ritenuto in formazione se segue un ciclo di formazione regolare e rico-
+<sup>2</sup> Alla fine della procedura di ripartizione dei redditi, la cassa committente consegna a ogni coniuge un compendio dei suoi conti individuali.[^198]
 
-nosciuto giuridicamente o perlomeno di fatto e, sistematicamente e per la maggior
-parte del suo tempo, si prepara a un diploma professionale o acquisisce una formazione generale che funge da base per diverse professioni.
-2 Sono considerate formazione anche soluzioni di occupazione transitorie quali i
-
-semestri di motivazione e i pretirocini nonché i soggiorni alla pari e i soggiorni
-linguistici, a condizione che comprendano una parte d’insegnamento scolastico.
-3 Un figlio non è considerato in formazione se consegue un reddito da attività lucra-
-
-tiva mensile medio superiore all’importo massimo della rendita di vecchiaia completa dell’AVS.
-Art. 49ter190
-
-Fine o interruzione della formazione
-
-1 La formazione si conclude con un diploma professionale o scolastico.
-2 La formazione è considerata conclusa anche se è abbandonata o interrotta o se
-
-nasce il diritto a una rendita d’invalidità.
-3 Non sono considerati interruzioni ai sensi del capoverso 2 i seguenti periodi, a
-
-condizione che la formazione sia proseguita immediatamente dopo:
-
-185
-186
-187
-188
-189
-190
-
-30
-
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-RU 2012 5759
-Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
-Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-a.
-
-usuali periodi senza lezioni e vacanze per una durata massima di quattro mesi;
-
-b.
-
-il servizio militare o civile per una durata massima di cinque mesi;
-
-c.
-
-le interruzioni per motivi di salute o per gravidanza per una durata massima
-di 12 mesi.
-
-B. Rendite ordinarie
-Art. 50191
-
-Concetto dell’anno intero di contribuzione
-
-Si ha un anno intero di contribuzione quando una persona è stata assicurata secondo
-gli articoli 1a o 2 LAVS durante più di undici mesi in totale e se, durante detto
-periodo, essa ha versato il contributo minimo o se presenta periodi di contribuzione
-secondo l’articolo 29ter capoverso 2 lettere b e c LAVS.
-Art. 50a192
-
-Determinazione della durata di contribuzione degli anni 1948–1968
-
-1 La cassa di compensazione può ricorrere ad una procedura semplificata per deter-
-
-minare la durata di contribuzione delle persone che hanno esercitato un’attività
-lucrativa in Svizzera tra il 1948 e il 1968 pur essendo domiciliate all’estero secondo
-il dritto civile e i cui periodi di contribuzione corrispondenti a questi anni d’attività
-non possono essere ricostituiti esattamente.
-2 L’Ufficio federale elabora tavole vincolanti per determinare la durata di contribu-
-
-zione degli anni 1948–1968.
-Art. 50b193
-
-Ripartizione dei redditi
-a. Disposizioni generali
-
-1 I redditi dei coniugi sono divisi a metà per ogni anno civile durante il quale en-
-
-trambi i coniugi erano assicurati presso l’AVS.194
-2 Anche se nel corso di un anno civile i due coniugi non erano assicurati durante gli
-
-stessi mesi, sono ripartiti i redditi dell’anno civile intero. I periodi di contributo non
-sono tuttavia trasferiti.
-3 I redditi realizzati durante l’anno del matrimonio nonché durante l’anno dello scio-
-
-glimento del matrimonio non sono sottoposti alla ripartizione.
-
-191
-
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-192 Originario art. 50bis. Introdotto dal n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2162).
-193 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-194 Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4759).
-
-31
-
-831.101
-Art. 50c195
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-b. Domanda di ripartizione dei redditi in caso di divorzio o di annullamento del matrimonio
-
-1 In caso di scioglimento di un matrimonio mediante divorzio o annullamento, i
-
-coniugi possono chiedere congiuntamente o separatamente la ripartizione dei redditi.
-È fatto salvo l’articolo 50g.
-2 La domanda di ripartizione dei redditi può essere presentata presso ogni cassa di
-
-compensazione che tiene un conto individuale per uno dei coniugi.
-Art. 50d196
-
-c. Compiti delle casse di compensazione committenti
-
-1 La cassa di compensazione che riceve la domanda relativa alla ripartizione dei red-
-
-diti (cassa committente) incarica tutte le casse di compensazione che tengono i conti
-individuali dei coniugi (casse coinvolte) di ripartire i redditi realizzati durante il
-matrimonio. Essa comunica alle casse coinvolte quali sono gli anni sottoposti alla
-ripartizione.
-2 Alla fine della procedura di ripartizione dei redditi, la cassa committente consegna
-
-a ogni coniuge un compendio dei suoi conti individuali.197
-Art. 50e198
-
-d. Compiti delle casse di compensazione interessate
+###### Art. 50e[^199] d. Compiti delle casse di compensazione interessate
 
 Se le condizioni per una ripartizione dei redditi sono soddisfatte, le casse di compensazione interessate devono svolgere i compiti seguenti:
-a.
 
-aprire un nuovo conto individuale per il coniuge del loro assicurato, nella
-misura in cui non sia già disponibile;
+- a. aprire un nuovo conto individuale per il coniuge del loro assicurato, nella misura in cui non sia già disponibile;
+- b. procedere alla divisione a metà dei redditi dell’assicurato durante gli anni civili del matrimonio;
+- c. iscrivere la metà del reddito dell’assicurato nel conto individuale del suo coniuge;
+- d. trasmettere alla cassa committente un compendio dei conti individuali di ogni coniuge, contenente informazioni relative alla ripartizione dei redditi.
 
-b.
+###### Art. 50f[^200] e. Procedura in caso di deposito della domanda di ripartizione dei redditi da parte di uno dei coniugi
 
-procedere alla divisione a metà dei redditi dell’assicurato durante gli anni
-civili del matrimonio;
+<sup>1</sup> Quando la domanda di ripartizione dei redditi è depositata da uno solo dei coniugi, la cassa di compensazione committente informa l’altro coniuge del deposito della domanda. Essa invita quest’ultimo a partecipare alla procedura e richiama la sua attenzione sulle conseguenze del suo rifiuto.
 
-c.
+<sup>2</sup> Se l’altro coniuge rinuncia a partecipare alla procedura o se la comunicazione non gli può essere trasmessa, in particolare perché il suo indirizzo è sconosciuto, soltanto il coniuge che ha depositato la domanda di ripartizione dei redditi riceve un compendio dei suoi conti individuali.[^201]
 
-iscrivere la metà del reddito dell’assicurato nel conto individuale del suo coniuge;
+###### Art. 50g[^202] f. Procedura in caso di riscossione di una rendita
 
-d.
+Se uno dei coniugi è già al beneficio di una rendita, la procedura di ripartizione dei redditi deve essere effettuata d’ufficio dalla cassa di compensazione che versa la rendita.
 
-trasmettere alla cassa committente un compendio dei conti individuali di
-ogni coniuge, contenente informazioni relative alla ripartizione dei redditi.
+###### Art. 50h[^203] g. Effetto della ripartizione dei redditi
 
-Art. 50f199
+Il reddito proveniente da un’attività lucrativa iscritto nel conto individuale in ragione della ripartizione dei redditi è considerato come reddito proprio all’atto del calcolo delle rendite che sorgono successivamente.
 
-e. Procedura in caso di deposito della domanda di ripartizione dei
-redditi da parte di uno dei coniugi
+###### Art. 51[^204] Calcolo del reddito annuo medio
 
-1 Quando la domanda di ripartizione dei redditi è depositata da uno solo dei coniugi,
-la cassa di compensazione committente informa l’altro coniuge del deposito della
-domanda. Essa invita quest’ultimo a partecipare alla procedura e richiama la sua
-attenzione sulle conseguenze del suo rifiuto.
+<sup>1</sup> ...[^205]
 
-195
-196
-197
+<sup>2</sup> Nel calcolo del reddito annuo medio si deve parimenti tener conto degli anni di contribuzione aggiunti conformemente all’articolo 52*d*, come pure dei periodi contributivi e dei relativi redditi conteggiati in virtù dell’articolo 52*b*.[^206]
 
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° lug. 2008
-(RU 2007 5271).
-198 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-199 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+<sup>3</sup> Non è tenuto conto, nel calcolo del reddito annuo medio, di una rendita di vecchiaia o per i superstiti che non succede immediatamente a una rendita d’invalidità, degli anni civili durante i quali è stata assegnata una rendita d’invalidità, né del pertinente reddito dell’attività lucrativa, qualora ciò risultasse più favorevole all’avente diritto.[^207]
 
-32
+<sup>4</sup> All’atto del calcolo della rendita di vecchiaia di una persona il cui coniuge riscuote o ha riscosso una rendita d’invalidità viene preso in considerazione, per gli anni durante i quali la rendita è stata versata, soltanto il reddito annuo medio determinante per la rendita d’invalidità in quanto reddito del coniuge proveniente da un’attività lucrativa secondo l’articolo 29<sup>quinquies</sup> LAVS.[^208]
 
-Assicurazione per la vecchiaia e per i superstiti. O
+<sup>5</sup> Se il coniuge ha diritto soltanto a una mezza rendita o a un quarto di rendita, la metà del reddito annuo determinante è aggiunta al reddito del coniuge invalido.[^209]
 
-831.101
+<sup>6</sup> I capoversi 4 e 5 sono applicabili per analogia per la ripartizione dei redditi in caso di scioglimento del matrimonio.[^210]
 
-2 Se l’altro coniuge rinuncia a partecipare alla procedura o se la comunicazione non
-gli può essere trasmessa, in particolare perché il suo indirizzo è sconosciuto, soltanto
-il coniuge che ha depositato la domanda di ripartizione dei redditi riceve un compendio dei suoi conti individuali.200
+###### Art. 51<sup>bis</sup>[^211] Fattori di rivalutazione
 
-Art. 50g201
+<sup>1</sup> L’Ufficio federale stabilisce ogni anno i fattori di rivalutazione dell’ammontare dei redditi dell’attività lucrativa secondo l’articolo 30 capoverso 1 LAVS.[^212]
 
-f. Procedura in caso di riscossione di una rendita
+<sup>2</sup> Per determinare i fattori di rivalutazione si divide l’indice delle rendite, secondo l’articolo 33<sup>ter</sup> capoverso 2 LAVS, per la media, ponderata con il fattore 1,1, degli indici dei salari di tutti gli anni civili registrati dalla prima iscrizione nel conto individuale dell’assicurato fino all’anno precedente l’evento assicurativo.[^213]
 
-Se uno dei coniugi è già al beneficio di una rendita, la procedura di ripartizione dei
-redditi deve essere effettuata d’ufficio dalla cassa di compensazione che versa la rendita.
-Art. 50h202
+###### Art. 51<sup>ter</sup>[^214] Adeguamento delle rendite all’evoluzione dei salari e dei prezzi
 
-g. Effetto della ripartizione dei redditi
+<sup>1</sup>
 
-Il reddito proveniente da un’attività lucrativa iscritto nel conto individuale in ragione
-della ripartizione dei redditi è considerato come reddito proprio all’atto del calcolo
-delle rendite che sorgono successivamente.
-Art. 51203
+L’Ufficio federale informa la Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità dell’evoluzione dell’indice svizzero dei prezzi al consumo dell’Ufficio federale di statistica nonché dell’indice dei salari dell’Ufficio federale dell’industria, delle arti e mestieri e del lavoro. La Commissione sottopone al Consiglio federale proposte circa la fissazione dell’indice delle rendite al 1° gennaio seguente se:
 
-Calcolo del reddito annuo medio
+- a. l’indice svizzero dei prezzi al consumo del mese di giugno è aumentato di più del 4 per cento negli ultimi dodici mesi; o
+- b. le rendite non sono state aumentate il 1° gennaio precedente.[^215]
 
-1 ...204
-2 Nel calcolo del reddito annuo medio si deve parimenti tener conto degli anni di
+<sup>1bis</sup>
 
-contribuzione aggiunti conformemente all’articolo 52d, come pure dei periodi contributivi e dei relativi redditi conteggiati in virtù dell’articolo 52b.205
-3 Non è tenuto conto, nel calcolo del reddito annuo medio, di una rendita di vec-
+La base (valore 100 punti) dell’indice delle rendite secondo l’articolo 33<sup>ter</sup> capoverso 2 LAVS è costituita:
 
-chiaia o per i superstiti che non succede immediatamente a una rendita d’invalidità,
-degli anni civili durante i quali è stata assegnata una rendita d’invalidità, né del pertinente reddito dell’attività lucrativa, qualora ciò risultasse più favorevole all’avente
-diritto.206
-4 All’atto del calcolo della rendita di vecchiaia di una persona il cui coniuge riscuote
+- a. dal livello di 104,1 punti (settembre 1977 = 100) dell’indice svizzero dei prezzi al consumo;
+- b.[^216] dal livello di 1004 punti (giugno 1939 = 100) dell’indice dei salari nominali.[^217]
 
-o ha riscosso una rendita d’invalidità viene preso in considerazione, per gli anni
-durante i quali la rendita è stata versata, soltanto il reddito annuo medio determinante per la rendita d’invalidità in quanto reddito del coniuge proveniente da un’attività
-lucrativa secondo l’articolo 29quinquies LAVS.207
-5 Se il coniuge ha diritto soltanto a una mezza rendita o a un quarto di rendita, la
-metà del reddito annuo determinante è aggiunta al reddito del coniuge invalido.208
-200
-201
-202
-203
-204
-205
-206
-207
-208
+<sup>2</sup> L’Ufficio federale esamina periodicamente la situazione finanziaria dell’assicurazione per la vecchiaia e per i superstiti. Sottopone per esame i risultati delle indagini alla Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità. Questa Commissione propone, se necessario, modificazioni del rapporto tra i due indici menzionati all’articolo 33<sup>ter</sup> capoverso 2 LAVS, tenendo conto dell’articolo 212 OAVS.
 
-Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° lug. 2008
-(RU 2007 5271).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1969
-(RU 1969 135).
-Abrogato dal n. I dell’O del 17 set. 1997, con effetto dal 1° gen. 1998 (RU 1997 2219).
-Nuovo testo giusta il n. I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4361, 2012 5797).
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+###### Art. 51<sup>quater</sup>[^218] Comunicazione dell’importo della rendita adeguata
 
-33
+L’importo della rendita adeguata all’indice delle rendite secondo l’articolo 33<sup>ter</sup> capoverso 1 LAVS è notificato all’avente diritto sotto forma di decisione soltanto su domanda scritta.
 
-831.101
+###### Art. 52[^219] Scala delle rendite parziali
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>1</sup> Le rendite parziali corrispondono alle seguenti percentuali della rendita completa:
 
-6 I capoversi 4 e 5 sono applicabili per analogia per la ripartizione dei redditi in caso
+| Rapporto tra il numero di anni interi di contribuzione dell’assicurato e quello degli assicurati della sua classe d’età, in per cento |  | Rendita parzialein per cento della rendita completa | Numero della scala delle rendite |
+|---|---|---|---|
+| di almeno | ma inferiore a |  |  |
+|  | 2,28 | 2,27 | 1 |
+| 2,28 | 4,55 | 4,55 | 2 |
+| 4,55 | 6,82 | 6,82 | 3 |
+| 6,82 | 9,10 | 9,09 | 4 |
+| 9,10 | 11,37 | 11,36 | 5 |
+| 11,37 | 13,64 | 13,64 | 6 |
+| 13,64 | 15,91 | 15,91 | 7 |
+| 15,91 | 18,19 | 18,18 | 8 |
+| 18,19 | 20,46 | 20,45 | 9 |
+| 20,46 | 22,73 | 22,73 | 10 |
+| 22,73 | 25,01 | 25,00 | 11 |
+| 25,01 | 27,28 | 27,27 | 12 |
+| 27,28 | 29,55 | 29,55 | 13 |
+| 29,55 | 31,82 | 31,82 | 14 |
+| 31,82 | 34,10 | 34,09 | 15 |
+| 34,10 | 36,37 | 36,36 | 16 |
+| 36,37 | 38,64 | 38,64 | 17 |
+| 38,64 | 40,91 | 40,91 | 18 |
+| 40,91 | 43,19 | 43,18 | 19 |
+| 43,19 | 45,46 | 45,45 | 20 |
+| 45,46 | 47,73 | 47,73 | 21 |
+| 47,73 | 50,01 | 50,00 | 22 |
+| 50,01 | 52,28 | 52,27 | 23 |
+| 52,28 | 54,55 | 54,55 | 24 |
+| 54,55 | 56,82 | 56,82 | 25 |
+| 56,82 | 59,10 | 59,09 | 26 |
+| 59,10 | 61,37 | 61,36 | 27 |
+| 61,37 | 63,64 | 63,64 | 28 |
+| 63,64 | 65,91 | 65,91 | 29 |
+| 65,91 | 68,19 | 68,18 | 30 |
+| 68,19 | 70,46 | 70,45 | 31 |
+| 70,46 | 72,73 | 72,73 | 32 |
+| 72,73 | 75,01 | 75,00 | 33 |
+| 75,01 | 77,28 | 77,27 | 34 |
+| 77,28 | 79,55 | 79,55 | 35 |
+| 79,55 | 81,82 | 81,82 | 36 |
+| 81,82 | 84,10 | 84,09 | 37 |
+| 84,10 | 86,37 | 86,36 | 38 |
+| 86,37 | 88,64 | 88,64 | 39 |
+| 88,64 | 90,91 | 90,91 | 40 |
+| 90,91 | 93,19 | 93,18 | 41 |
+| 93,19 | 95,46 | 95,45 | 42 |
+| 95,46 | 97,73 | 97,73 | 43 |
+| 97,73 | 100,00 | 100,00 | 44 |
 
-di scioglimento del matrimonio.209
-Art. 51bis 210
-
-Fattori di rivalutazione
-
-1 L’Ufficio federale stabilisce ogni anno i fattori di rivalutazione dell’ammontare dei
-
-redditi dell’attività lucrativa secondo l’articolo 30 capoverso 1 LAVS.211
-2 Per determinare i fattori di rivalutazione si divide l’indice delle rendite, secondo
-
-l’articolo 33ter capoverso 2 LAVS, per la media, ponderata con il fattore 1,1, degli
-indici dei salari di tutti gli anni civili registrati dalla prima iscrizione nel conto individuale dell’assicurato fino all’anno precedente l’evento assicurativo.212
-Art. 51ter 213
-
-Adeguamento delle rendite all’evoluzione dei salari e dei prezzi
-
-1 L’Ufficio federale informa la Commissione federale dell’assicurazione per la vec-
-
-chiaia, i superstiti e l’invalidità dell’evoluzione dell’indice svizzero dei prezzi al
-consumo dell’Ufficio federale di statistica nonché dell’indice dei salari dell’Ufficio
-federale dell’industria, delle arti e mestieri e del lavoro. La Commissione sottopone
-al Consiglio federale proposte circa la fissazione dell’indice delle rendite al 1° gennaio seguente se:
-a.
-
-l’indice svizzero dei prezzi al consumo del mese di giugno è aumentato di
-più del 4 per cento negli ultimi dodici mesi; o
-
-b.
-
-le rendite non sono state aumentate il 1° gennaio precedente.214
-
-1bis La base (valore 100 punti) dell’indice delle rendite secondo l’articolo 33ter capo-
-
-verso 2 LAVS è costituita:
-a.
-
-dal livello di 104,1 punti (settembre 1977 = 100) dell’indice svizzero dei
-prezzi al consumo;
-
-b.215 dal livello di 1004 punti (giugno 1939 = 100) dell’indice dei salari nominali.216
-2 L’Ufficio federale esamina periodicamente la situazione finanziaria dell’assicura-
-
-zione per la vecchiaia e per i superstiti. Sottopone per esame i risultati delle indagini
-alla Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità. Questa Commissione propone, se necessario, modificazioni del rapporto tra i
-due indici menzionati all’articolo 33ter capoverso 2 LAVS, tenendo conto dell’articolo 212 OAVS.
-209
-210
-211
-212
-213
-214
-215
-216
-
-34
-
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2219).
-Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-Nuovo testo giusta il n. I dell’O del 24 giu. 1992, in vigore dal 1° gen. 1992
-(RU 1992 1288).
-Nuovo testo giusta il n. I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4361).
-Introdotto dall’art. 11 dell’O 82 del 24 giu. 1981 su gli adeguamenti all’evoluzione dei
-prezzi e dei salari nell’AVS/AI, in vigore dal 1° gen. 1982 (RU 1981 1014).
-
-831.101
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-Art. 51quater 217 Comunicazione dell’importo della rendita adeguata
-L’importo della rendita adeguata all’indice delle rendite secondo l’articolo 33ter
-capoverso 1 LAVS è notificato all’avente diritto sotto forma di decisione soltanto su
-domanda scritta.
-Art. 52218
-
-Scala delle rendite parziali
-
-1 Le rendite parziali corrispondono alle seguenti percentuali della rendita completa:
-Rapporto tra il numero di anni interi di contribuzione
-dell’assicurato e quello degli assicurati della sua
-classe d’età, in per cento
-di almeno
-
-ma inferiore a
-
-2,28
-4,55
-6,82
-9,10
-11,37
-13,64
-15,91
-18,19
-20,46
-22,73
-25,01
-27,28
-29,55
-31,82
-34,10
-36,37
-38,64
-40,91
-43,19
-45,46
-47,73
-50,01
-52,28
-54,55
-56,82
-59,10
-61,37
-63,64
-65,91
-68,19
-
-2,28
-4,55
-6,82
-9,10
-11,37
-13,64
-15,91
-18,19
-20,46
-22,73
-25,01
-27,28
-29,55
-31,82
-34,10
-36,37
-38,64
-40,91
-43,19
-45,46
-47,73
-50,01
-52,28
-54,55
-56,82
-59,10
-61,37
-63,64
-65,91
-68,19
-70,46
-
-217
-218
-
-Rendita parzialein per cento
-della rendita completa
-
-Numero della scala
-delle rendite
-
-2,27
-4,55
-6,82
-9,09
-11,36
-13,64
-15,91
-18,18
-20,45
-22,73
-25,00
-27,27
-29,55
-31,82
-34,09
-36,36
-38,64
-40,91
-43,18
-45,45
-47,73
-50,00
-52,27
-54,55
-56,82
-59,09
-61,36
-63,64
-65,91
-68,18
-70,45
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-
-Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-
-35
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Rapporto tra il numero di anni interi di contribuzione
-dell’assicurato e quello degli assicurati della sua
-classe d’età, in per cento
-di almeno
-
-ma inferiore a
-
-70,46
-72,73
-75,01
-77,28
-79,55
-81,82
-84,10
-86,37
-88,64
-90,91
-93,19
-95,46
-97,73
-
-72,73
-75,01
-77,28
-79,55
-81,82
-84,10
-86,37
-88,64
-90,91
-93,19
-95,46
-97,73
-100,00
-
-Rendita parzialein per cento
-della rendita completa
-
-Numero della scala
-delle rendite
-
-72,73
-75,00
-77,27
-79,55
-81,82
-84,09
-86,36
-88,64
-90,91
-93,18
-95,45
-97,73
-100,00
-
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-
-1bis L’Ufficio federale emana tavole relative alla graduazione delle rendite parziali in
-caso di anticipazione del diritto alla rendita.219
-2 Viene assegnata una rendita completa qualora il rapporto tra il numero degli anni
-interi di contribuzione dell’assicurato e quello degli assicurati della sua classe d’età
-comporti almeno il 97,73 per cento.
-3 e 4 ...220.
-
-Art. 52a221
-
-Insorgere dell’evento assicurato prima di compiere 21 anni
-
-Se una persona non ha una durata di contribuzione di un anno intero, tra il 1°gennaio
-che segue il compimento dei 20 anni e il 31 dicembre precedente l’insorgere
-dell’evento assicurato, la somma di tutti i redditi provenienti da un’attività lucrativa
-sui quali sono stati versati contributi dall’età di 17 anni compiuti fino al sorgere del
-diritto alla rendita, nonché la somma degli accrediti per compiti educativi e per
-compiti assistenziali sono divisi per la somma degli anni e dei mesi durante i quali la
-persona ha versato contributi.
-Art. 52b222
-
-Conteggio dei periodi di contribuzione compiuti prima dei 20 anni
-
-Quando la durata di contribuzione è incompleta ai sensi dell’articolo 29ter LAVS, i
-periodi di contribuzione compiuti prima del 1° gennaio che segue il compimento dei
-20 anni sono computati ai fini di colmare lacune successive contributive.
-
-219
-220
-221
-222
-
-36
-
-Introdotto dal n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
-Abrogato dal n. I dell’O del 18 ott. 2000, con effetto dal 1° giu. 2002 (RU 2002 1351).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-Art. 52c223
-
-831.101
-
-Periodi di contribuzione nell’anno in cui sorge il diritto alla rendita
-
-I periodi di contribuzione tra il 31 dicembre precedente l’insorgere dell’evento assicurato e il sorgere del diritto alla rendita possono essere computati per colmare
-lacune di contribuzione. I redditi provenienti da un’attività lucrativa realizzati durante questo periodo non sono tuttavia presi in considerazione per il calcolo della rendita.
-Art. 52d224
-
-Conteggio degli anni di contribuzione mancanti
-
-Per compensare gli anni di contribuzione mancanti anteriori al 1° gennaio 1979 si
-aggiungono, se l’interessato era assicurato in applicazione degli articoli 1a o 2
-LAVS o avrebbe avuto la possibilità di esserlo, gli anni di contribuzione giusta la
-tabella seguente:225
-Anni interi di contribuzione
-dell’assicurato
-
-Anni interi di contribuzione computati
-completivamente fino a
-
-da
-
-a
-
-20
-27
-da 34
-
-26
-33
-
-Art. 52e226
-
-Diritto all’attribuzione di accrediti per compiti educativi
-
-1
-2
-3
-
-Gli accrediti per compiti educativi sono attribuiti anche per gli anni durante i quali i
-genitori avevano la custodia dei figli senza avere l’autorità parentale.
-Art. 52f227
-
-Computo di accrediti per compiti educativi
-
-1 Gli accrediti per compiti educativi sono sempre attribuiti per l’intero anno civile.
-
-Nessun accredito è attribuito per l’anno in cui sorge il diritto. Sono invece attribuiti
-accrediti per l’anno in cui il diritto si estingue. È fatto salvo il capoverso 5.
-2 L’accredito per compiti educativi corrispondente all’anno dello scioglimento del
-matrimonio o all’anno del decesso di uno dei genitori è concesso al genitore al quale
-è stata attribuita l’autorità parentale o al genitore superstite.
-2bis ...228
-3 Se il figlio muore durante l’anno civile della sua nascita, vengono computati accrediti per compiti educativi durante un anno. Questi accrediti sono ripartiti tra i coniu-
-
-223
-224
-225
-
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-226 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-227 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-228 Introdotto dal n. I dell’O del 25 ago. 1999 (RU 1999 2681). Abrogato dal n. I dell’O
-del 14 mag. 2014, con effetto dal 1° gen. 2015 (RU 2014 1361).
-
-37
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-gi, anche quando cadono nell’anno civile del matrimonio. È fatto salvo il capoverso 5.
-4 Per gli anni in cui il proprio coniuge non era assicurato presso l’assicurazione per
-la vecchiaia e per i superstiti svizzera, al genitore assicurato è attribuito l’accredito
-intero per compiti educativi.
-5 Se una persona è assicurata soltanto durante determinati mesi, si addizionano que-
-
-sti mesi oltre l’anno civile. Un accredito per compiti educativi è concesso per dodici
-mesi.
-Art. 52fbis229
-
-Assegnazione di accrediti per compiti educativi in caso di autorità
-parentale congiunta di genitori divorziati o non uniti in matrimonio
-
-1 Il giudice o l’autorità di protezione dei minori che decide in merito all’autorità
-parentale congiunta di genitori divorziati o non uniti in matrimonio, all’attribuzione
-della custodia oppure alla partecipazione alla cura del figlio stabilisce nel contempo
-l’assegnazione degli accrediti per compiti educativi.
-2 Il giudice o l’autorità di protezione dei minori assegna l’intero accredito per compiti educativi al genitore che provvede in misura preponderante alla cura del figlio
-comune. L’accredito per compiti educativi va diviso per metà se i genitori partecipano in ugual misura alla cura del figlio.
-3 I genitori che istituiscono l’autorità parentale congiunta sulla base di una dichia-
-
-razione all’ufficio dello stato civile o all’autorità di protezione dei minori concludono nel contempo per scritto una convenzione secondo cui l’intero accredito per
-compiti educativi va assegnato a uno di loro o diviso per metà, oppure presentano
-una tale convenzione entro tre mesi alla competente autorità di protezione dei minori. Se la convenzione non è presentata entro tale termine, l’autorità di protezione dei
-minori decide d’ufficio sull’assegnazione degli accrediti per compiti educativi
-conformemente al capoverso 2.
-4 I genitori possono convenire per scritto in ogni momento che, fatto salvo l’arti-
-
-colo 52f capoverso 4, in futuro l’accredito per compiti educativi sarà interamente
-assegnato a uno di loro o diviso per metà. Ciò vale anche se un giudice o l’autorità di
-protezione dei minori ha già deciso in merito all’assegnazione dell’accredito per
-compiti educativi.
-5 L’articolo 29sexies capoverso 3 secondo periodo LAVS si applica per analogia alla
-
-divisione per metà dell’accredito per compiti educativi.
-6 Fino alla decisione in merito alla sua assegnazione, l’accredito per compiti edu-
-
-cativi è interamente assegnato alla madre.
-7 Le modifiche nell’assegnazione dell’accredito per compiti educativi hanno effetto
-
-dal 1° gennaio dell’anno successivo.
-
-229
-
-38
-
-Introdotto dal n. I dell’O del 14 mag. 2014, in vigore dal 1° gen. 2015 (RU 2014 1361).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-Art. 52g230
-
-831.101
-
-Accrediti per compiti assistenziali
-a. Condizione della facile raggiungibilità
-
-La condizione della facile raggiungibilità è adempiuta in particolare se chi prodiga
-assistenza abita a non più di 30 chilometri di distanza dalla persona assistita o può
-raggiungerla entro un’ora.
-Art. 52h231
-Art. 52i232
-
-c. Condizioni soddisfatte contemporaneamente da parecchie persone
-
-Quando parecchie persone soddisfano contemporaneamente le condizioni per il
-computo di accrediti per compiti assistenziali, l’accredito è suddiviso in parti uguali
-fra tutte le persone che ne hanno diritto.
-Art. 52k233
-
-d. Computo di accrediti per compiti assistenziali
-
-Per la determinazione dell’importo degli accrediti per compiti assistenziali, l’articolo 52f è applicabile per analogia.
-Art. 52l234
-
-e. Domanda
-
-1 Il diritto al computo di accrediti per compiti assistenziali deve essere notificato alla
-
-cassa di compensazione cantonale del domicilio della persona assistita. La domanda
-deve essere firmata sia dalla persona che prodiga le cure sia da quella che le riceve o
-dal suo rappresentante legale.
-2 Se parecchie persone fanno valere il diritto all’accredito per compiti assistenziali,
-
-devono indirizzare la loro domanda congiuntamente.
-Art. 53235
-
-Tavole delle rendite
-
-1 L’Ufficio federale stabilisce tavole delle rendite d’uso obbligatorio. La digradazio-
-
-ne delle rendite mensili, relativa alla rendita semplice e completa di vecchiaia ammonta al massimo al 2,6 per cento dell’importo minimo della stessa.236
-2 Le rendite mensili vengono arrotondate al franco superiore qualora l’importo con-
-
-siderato comprenda una frazione uguale o superiore a 50 centesimi e al franco inferiore se detta frazione non raggiunge i 50 centesimi.
-230
-231
-232
-233
-234
-235
-236
-
-Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668). Nuovo testo giusta il n. I
-dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668). Abrogato dal n. I dell’O del
-21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3835).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-Nuovo testo giusta il n. I dell’O del 31 ago. 1992, in vigore dal 1° gen. 1993
-(RU 1992 1830).
-
-39
-
-831.101
-Art. 53bis 237
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Somma delle rendite spettanti ai coniugi con durata di contribuzione
-incompleta
-
-Se uno dei due coniugi non presenta una durata di contribuzione completa, l’importo
-massimo delle due rendite corrisponde a una percentuale dell’importo massimo in
-caso di rendite complete (art. 35 cpv. 1 LAVS). Questo importo è determinato addizionando la percentuale corrispondente alla scala di rendite più bassa e il doppio
-della percentuale corrispondente alla scala di rendite più elevata (art. 52). Questo
-totale deve essere diviso per tre.
-Art. 54238
-
-Calcolo delle rendite per superstiti
-
-Quando la persona deceduta ha compiuto l’età indicata qui sotto, l’aumento del reddito medio proveniente da un’attività lucrativa, secondo l’articolo 33 capoverso 3
-LAVS, ammonta a:
-per cento
-
-meno di 23
-23
-24
-25
-26
-27
-28–29
-30–31
-32–34
-35–38
-39–45
-più di 45
-
-Art. 54bis 239
-
-100
-90
-80
-70
-60
-50
-40
-30
-20
-10
-5
-0
-
-Riduzione delle rendite per figli e delle rendite per orfani
-
-1 ...240
-2 Esse non sono ridotte quando, addizionate alla rendita del padre o della madre, non
-
-superano la somma del 150 per cento dell’importo minimo della rendita di vecchiaia
-a cui si aggiungono gli importi minimi di tre rendite per figli o per orfani. Questo
-importo è aumentato, a partire dal quarto figlio, e per ciascuno dei seguenti, dell’importo mensile massimo della rendita di vecchiaia (art. 34 cpv. 3 LAVS).
-3 La riduzione è ripartita tra ciascuna delle rendite per figli o delle rendite per orfani.
-
-237
-
-Introdotto dal n. I 1 dell’O dell’11 ott. 1972 (RU 1972 2338). Nuovo testo giusta il n. I
-dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-238 Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-239 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-240 Abrogato dal n. II 2 dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-
-40
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-4 Nei casi di rendita parziale, l’importo ridotto corrisponde alla percentuale, fissata
-
-secondo l’articolo 52, della rendita completa, ridotta conformemente ai capoversi 1 e 2.
-
-C. Rendite straordinarie241 242
-Art. 55243
-
-Riduzione delle rendite straordinarie per figli e per orfani
-
-La riduzione delle rendite straordinarie per figli e per orfani (art. 43 cpv. 3 LAVS) si
-effettua conformemente all’articolo 54bis capoversi 2 e 3. Gli importi mensili delle
-rendite ridotte sono arrotondati al franco superiore o inferiore conformemente all’articolo 53 capoverso 2.
-
-D. Età flessibile per il godimento della rendita244
-I. Rinvio della rendita245
-Art. 55bis 246
-
-Esclusione del rinvio delle rendite247
-
-Sono escluse dal rinvio previsto all’articolo 39 LAVS248:
-a.249 ...
-b.250 le rendite di vecchiaia che succedono a una rendita d’invalidità;
-c.
-
-le rendite di vecchiaia cui è aggiunto un assegno per grande invalido;
-
-d. a f. ...251
-g.
-
-241
-242
-243
-244
-245
-246
-247
-248
-249
-250
-251
-252
-
-le rendite di vecchiaia degli assicurati facoltativamente i quali, fino all’età
-prevista all’articolo 21 capoversi 1 e 2 LAVS, abbiano beneficiato di un assegno assistenziale secondo l’articolo 92 LAVS, o l’articolo 76 LAI252.
-
-Nuova denominazione giusta il n. II del DCF del 5 feb. 1960, in vigore dal 1° gen. 1960
-(RU 1960 242).
-Originario tit. avanti l’art. 56.
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I del DCF del 10 gen. 1969, in vigore 1° gen. 1969 (RU 1969 135).
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-Abrogata dal n. I dell’O del 29 giu. 1983, con effetto dal 1° gen. 1984 (RU 1983 903).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Abrogate dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 19997 (RU 1996 668).
-RS 831.20. Abbreviazione introdotta dal n. I dell’O del 5 apr. 1978, in vigore
-dal 1° gen. 1979 (RU 1978 420).
-
-41
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Art. 55ter 253
-
-Supplemento per il rinvio della rendita
-
-1 In caso di rinvio, il supplemento percentuale della rendita è il seguente:
-Anni
-
-e 0–2 mesi
-
-e 3–5 mesi
-
-e 6–8 mesi
-
-e 9–11 mesi
-
-1
-2
-3
-4
-5
-
-5,2
-10,8
-17,1
-24,0
-31,5
-
-6,6
-12,3
-18,8
-25,8
-
-8,0
-13,9
-20,5
-27,7
-
-9,4
-15,5
-22,2
-29,6
-
-2 Il supplemento è determinato dividendo la somma delle quote mensili rinviate per
-
-il numero di mesi corrispondenti. Questa somma è moltiplicata per il tasso d’aumento corrispondente in virtù del capoverso 1.
-3 Quando rendite di superstite succedono a una rendita di vecchiaia rinviata, l’im-
-
-porto del supplemento ammonta:
-a.
-
-per le rendite di vedove e di vedovi, all’80 per cento del supplemento versato
-sino ad allora;
-
-b.
-
-per le rendite di orfani, al 40 per cento del supplemento versato sino ad allora.
-
-4 La somma di tutti i supplementi non deve superare l’importo del supplemento della
-
-rendita di vecchiaia.
-5 L’importo della riduzione è adeguato all’evoluzione dei salari e dei prezzi.
-
-Art. 55quater 254 Dichiarazione di rinvio e revoca
-1 Il periodo di rinvio comincia il primo giorno del mese seguente il raggiungimento
-
-dell’età di pensionamento secondo l’articolo 21 capoverso 1 LAVS.255 La dichiarazione di rinvio va presentata, per iscritto, entro un anno dall’inizio del periodo di
-rinvio. Se, durante questo termine, nessuna domanda di rinvio fu presentata, la rendita di vecchiaia va stabilita, e pagata, secondo le disposizioni generali vigenti.
-2 La revoca va fatta per iscritto.
-3 Quando il rinvio di una rendita è revocato, essa è pagata dal mese seguente; è
-
-escluso il pagamento retroattivo delle rendite.
-4 Il decesso dell’avente diritto alla rendita comporta la revoca del rinvio.256
-5 ...257
-253
-254
-255
-256
-257
-
-42
-
-Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I
-dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I
-dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2002 199).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-II. Anticipazione della rendita258
-Art. 56259
-
-Importo della riduzione
-
-1 La rendita viene ridotta dell’equivalente della rendita anticipata.
-2 Fino all’età del pensionamento, questo importo corrisponde al 6,8 per cento per
-
-anno d’anticipazione della rendita anticipata.260
-3 Dopo aver compiuto l’età di pensionamento, questo importo corrisponde al 6,8 per
-
-cento per anno d’anticipazione della somma delle rendite non ridotte, divisa per il
-numero dei mesi durante i quali la rendita è stata anticipata.
-4 L’importo della riduzione è adeguato all’evoluzione dei salari e dei prezzi.
-
-Art. 57261
-
-Riduzione delle rendite per superstiti
-
-1 Quando una rendita per superstiti succede a una rendita di vecchiaia anticipata, la
-
-rendita è ridotta soltanto di una percentuale dell’importo della riduzione determinata
-in virtù dell’articolo 56. Questa percentuale ammonta:
-a.
-
-all’80 per cento per le rendite per vedove e per vedovi;
-
-b.
-
-al 40 per cento per le rendite per orfani.
-
-2 La somma delle riduzioni delle rendite per vedove, per vedovi o per orfani non
-
-deve superare l’importo della riduzione secondo l’articolo 56. Quando il numero
-d’aventi diritto cambia, l’importo della riduzione deve essere adeguato.
-
-E. Calcolo anticipato della rendita262
-Art. 58263
-
-Diritto e costi
-
-1 Le persone assicurate o che lo sono state, e i loro coniugi, possono chiedere un
-
-calcolo anticipato della rendita di vecchiaia o delle rendite per i superstiti.
-2 I calcoli anticipati sono gratuiti.
-3 Per il calcolo anticipato di una rendita di vecchiaia può eccezionalmente essere
-
-riscosso un emolumento di 300 franchi al massimo se:
-
-258
-259
-260
-261
-262
-263
-
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Vedi anche le disp. fin. della mod. del 29 nov. 1995 alla fine del presente testo
-(n. II RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Introdotto dal il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
-Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2629).
-
-43
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-a.
-
-una persona ha meno di 40 anni o ha già chiesto un calcolo negli ultimi cinque anni; e
-
-b.
-
-la domanda non è inoltrata per un motivo specifico, quale il cambiamento di
-stato civile, la nascita di un figlio, la perdita del lavoro o l’inizio di un’attività indipendente.
-
-Art. 59264
-
-Competenza
-
-Il calcolo anticipato è effettuato dalla cassa di compensazione competente per la
-riscossione dei contributi al momento dell’inoltro della domanda. L’articolo 64a
-LAVS e gli articoli 122 e seguenti della presente ordinanza si applicano per analogia.
-Art. 60265
-
-Basi di calcolo
-
-1 Di massima, il calcolo anticipato è effettuato conformemente agli articoli 50–57.
-
-Per il calcolo anticipato delle rendite per superstiti, è determinante il momento
-dell’inoltro della domanda. Per il calcolo anticipato della rendita di vecchiaia è
-determinante l’età ordinaria di pensionamento o la data di anticipazione della rendita.
-2 La cassa di compensazione può effettuare il calcolo sulla base dei dati forniti nella
-
-domanda.
-3 La cassa di compensazione si procura d’ufficio gli estratti di conti.
-
-Art. 61 a 66266
-
-F.267 Assegno per grandi invalidi e mezzi ausiliari
-Art. 66bis
-
-Assegno per grandi invalidi268
-
-1 L’articolo 37 capoversi 1, 2 lettere a e b e 3 lettere a–d dell’ordinanza del 17 gen-
-
-naio 1961269 sull’assicurazione per l’invalidità (OAI) è applicabile per analogia alla
-valutazione della grande invalidità.270
-264
-265
-266
-267
-
-268
-269
-270
-
-44
-
-Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2629).
-Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2629).
-Abrogati dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-Originario tit. D divenuto in seguito E. Introdotto dal n. I del DCF del 10 gen. 1969
-(RU 1969 135). Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore
-dal 1° gen. 1979 (RU 1978 420).
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-RS 831.201
-Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011
-(RU 2009 3523 6847 n. II 1).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-2 Gli articoli 87–88bis OAI sono applicabili per analogia alla revisione dell’assegno
-
-per grandi invalidi.271
-3 È considerata istituto ai sensi dell’articolo 43bis capoverso 1bis LAVS qualsiasi
-
-struttura riconosciuta tale da un Cantone o che dispone di un’autorizzazione d’esercizio cantonale.272
-Art. 66ter 273
-
-Mezzi ausiliari
-
-1 Il Dipartimento federale dell’interno (DFI) stabilisce le condizioni del diritto alla
-
-consegna di mezzi ausiliari ai beneficiari di rendite di vecchiaia, prescrive il genere
-dei mezzi ausiliari da consegnare e regola la procedura di consegna.
-2 Gli articoli 14bis e 14ter OAI274 sono applicabili per analogia.275
-
-G. Rapporto con l’assegno per grandi invalidi dell’assicurazione contro
-gli infortuni276
-Art. 66quater 277
-1 Se l’assicurato ha diritto a un assegno per grandi invalidi dell’AVS e può preten-
-
-dere in seguito un assegno per grandi invalidi dell’assicurazione contro gli infortuni,
-la cassa di compensazione versa l’assegno per grandi invalidi dell’AVS all’assicuratore contro gli infortuni tenuto a prestazioni.
-2 Se l’assicurato ha diritto a un assegno per grandi invalidi dell’assicurazione contro
-
-gli infortuni e il suo ammontare è in seguito maggiorato per cause estranee a infortunio, la cassa di compensazione versa all’assicuratore contro gli infortuni, tenuto a
-prestazioni, l’importo dell’assegno per grandi invalidi che l’AVS avrebbe dovuto
-pagare all’assicurato se non si fosse infortunato.
-
-271
-272
-273
-274
-275
-276
-
-277
-
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Introdotto dal n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3523
-6847 n. II 1).
-Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-RS 831.201
-Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6483).
-Originario tit. E divenuto in seguito F. Introdotto dal n. I del DCF del 10 gen. 1969
-(RU 1969 135). Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione
-contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
-Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta l’art. 143
-dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984
-(RU 1983 38).
-
-45
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-H. Disposizioni varie278
-I. Esercizio del diritto
-Art. 67
-1 Il diritto alla rendita o all’assegno per grandi invalidi deve essere fatto valere presentando alla cassa di compensazione competente giusta gli articoli 122 e seguenti,
-un modulo di richiesta debitamente riempito. Sono legittimati alla richiesta il richiedente e, per lui, il suo rappresentante legale, il coniuge, i genitori o i nonni, i figli o
-gli abiatici, i fratelli e sorelle come pure i terzi o l’autorità che possono domandare il
-versamento della rendita nelle loro mani.279 280
-1bis Soltanto l’avente diritto o il suo rappresentante legale può far valere il diritto alla
-
-rendita ordinaria anticipata di vecchiaia. Questo diritto non può essere richiesto
-retroattivamente.281
-1ter L’articolo 66 OAI282 è applicabile all’esercizio del diritto ad assegni per grandi
-
-invalidi e a mezzi ausiliari.283 284
-2 Una volta l’anno almeno, le casse cantonali di compensazione devono, mediante
-
-pubblicazioni, richiamare l’attenzione degli assicurati sulle prestazioni assicurative,
-le condizioni di diritto e la richiesta.285
-
-II. Determinazione delle rendite
-Art. 68
-
-Rendite ordinarie
-
-1 Il modulo di richiesta deve contenere tutte le indicazioni necessarie per il calcolo
-
-della rendita.286
-2 Sulla base di queste indicazioni, la cassa di compensazione determina se l’avente
-
-diritto ha o aveva il domicilio in Svizzera, fa riunire dall’Ufficio centrale di compensazione (UCC) i conti individuali, quindi esamina il diritto alla rendita e la stabilisce.287
-
-278
-279
-280
-
-281
-282
-283
-284
-285
-286
-287
-
-46
-
-Originario tit. F divenuto in seguito G.
-Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta l’art. 143
-dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984
-(RU 1983 38).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-RS 831.201
-Introdotto dal n. I dell’O del 29 giu. 1983, in vigore dal 1° gen. 1984 (RU 1983 903).
-Originario cpv. 1bis.
-Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966
-(RU 1965 1019).
-Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007
-(RU 2007 5271).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-3 La decisione di assegnazione della rendita dev’essere notificata alle parti, segnata-
-
-mente:288
-a.
-
-all’avente diritto, personalmente, o al suo rappresentante legale;
-
-b.289 alla terza persona o all’autorità che ha fatto valere il diritto alla rendita o alla
-quale è versata la rendita;
-c.290 all’assicuratore contro gli infortuni competente, se è tenuto a fornire prestazioni.
-d.291 ...
-Art. 69292
-
-III. Determinazione dell’assegno per grandi invalidi
-Art. 69bis 293
-
-Richiesta
-
-1 Il modulo di richiesta deve contenere tutte le indicazioni necessarie per la determi-
-
-nazione del diritto all’assegno per grande invalido.
-2 ...294
-3 La cassa di compensazione deve apporre la data di ricezione del modulo e trasmet-
-
-terlo all’ufficio dell’assicurazione per l’invalidità (detto qui di seguito: «ufficio
-AI»).295
-Art. 69ter 296
-
-Accertamento della grande invalidità
-
-Gli articoli 69–72bis OAI297 sono applicabili per analogia.
-
-288
-289
-290
-291
-292
-293
-294
-295
-296
-297
-
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Abrogata dal n. I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1969 (RU 1969 135).
-Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Nuovo testo giusta il n. II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
-(RU 1992 1251).
-Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I
-dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-RS 831.201
-
-47
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Art. 69quater 298 Deliberazione
-1 Ultimata l’istruttoria, di regola solo l’ufficio AI delibera sul diritto. Esso redige
-
-immediatamente la deliberazione e la trasmette alla cassa di compensazione competente ai sensi dell’articolo 125bis.
-2 Gli articoli 74ter capoverso 1 lettera f e 74quater OAI299 sono applicabili per analogia.
-
-Art. 69quinquies 300 Decisione
-La decisione concernente l’assegno per grandi invalidi è notificata ai destinatari di
-cui all’articolo 68 capoverso 3 e all’ufficio AI competente.
-
-IV. Disposizioni procedurali comuni
-Art. 70301
-
-Comunicazione dei dati concernenti le rendite e registro delle rendite
-
-Le casse di compensazione comunicano, in modo adeguato, all’UCC i dati necessari
-alla tenuta del registro centrale delle rendite. Va tenuto, inoltre, un registro nel quale
-deve essere annotata qualsiasi modificazione circa ogni rendita e assegno per grandi
-invalidi versati dalla cassa di compensazione o da un datore di lavoro che regola i
-conti con essa.
-Art. 70bis 302
-
-Avviso obbligatorio
-
-1 L’avente diritto o il suo rappresentante legale oppure, se è il caso, la terza persona
-
-o l’autorità alla quale è pagata la rendita o l’assegno per grandi invalidi deve annunciare alla cassa di compensazione ogni mutamento importante nelle condizioni personali o nel grado della grande invalidità.303
-2 Ove occorra, la cassa di compensazione trasmette gli avvisi all’ufficio AI.304
-
-298
-299
-300
-301
-302
-303
-304
-
-48
-
-Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. II
-dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-RS 831.201
-Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I
-dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543),
-Introdotto dal n. I del DCF del 10 mag. 1957 (RU 1957 422). Nuovo testo giusta il n. I del
-DCF del 10 gen. 1969, con effetto dal 1° gen. 1997 (RU 1969 135).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Nuovo testo giusta il n. II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992
-(RU 1992 1251).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-V. Pagamento della rendita e dell’assegno per grandi invalidi
-Art. 71305
-
-Modo di pagamento
-
-1 ...306
-2 Se un avente diritto deve regolare contemporaneamente, in qualità di persona tenuta a pagare i contributi, i conti con la cassa di compensazione, le rendite e gli assegni
-per grandi invalidi possono essere compensati con i contributi dovuti.
-
-Art. 71bis 307
-Art. 71ter 308
-
-Versamento della rendita per i figli309
-
-1 Se i genitori non sono o non sono più sposati o se vivono separati, la rendita per i
-
-figli è versata su domanda al genitore che non ha diritto alla rendita principale, sempre che sia titolare dell’autorità parentale sul figlio e viva con quest’ultimo. Sono
-salve disposizioni diverse imposte dal giudice civile o dall’autorità tutoria.
-2 Il capoverso 1 è pure applicabile per il pagamento arretrato delle rendite per i figli.
-
-Se il genitore che ha diritto alla rendita ha adempiuto l’obbligo di mantenimento
-verso il figlio, ha diritto al pagamento arretrato delle rendite fino a concorrenza dei
-contributi mensili forniti.
-3 Il raggiungimento della maggiore età del figlio non modifica le modalità di ver-
-
-samento applicate fino a quel momento, a meno che il figlio maggiorenne non chieda che la rendita per i figli sia versata a lui personalmente. Sono salve disposizioni
-diverse imposte dal giudice civile o dall’autorità tutoria.310
-Art. 72311
-
-Termini
-
-Le casse di compensazione impartiscono per tempo alla posta o alla banca gli ordini
-di pagamento, in modo che il pagamento possa essere effettuato entro il ventesimo
-giorno del mese.
-
-305
-306
-307
-308
-309
-310
-311
-
-Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997
-(RU 1969 135).
-Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-Introdotto dal n. I dell’O del 7 lug. 1982 (RU 1982 1279). Abrogato dal n. I dell’O
-dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Introdotto dal n. I dell’O del 14 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 199).
-Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011
-(RU 2010 4573).
-Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-
-49
-
-831.101
-Art. 73312
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Prova del pagamento
-
-La prova del pagamento delle rendite o dell’assegno per grandi invalidi è fornita
-dalle liste di pagamenti interni delle casse e dagli avvisi di addebitamento della
-Posta Svizzera o delle banche.
-Art. 74
-
-Misure di garanzia
-
-1 ...313
-2 Le casse di compensazione procedono a verificare se l’avente diritto è ancora
-
-vivente, in modo corrente o fondandosi sui documenti che sono a loro disposizione,
-sugli avvisi che pervengono loro e sugli annunci dei casi di morte spediti periodicamente dall’UCC. Se è necessario, le casse di compensazione si procurano un
-certificato di vita.314
-3 In caso di rendite pagate a persone residenti all’estero, la Cassa svizzera di compensazione si procura periodicamente un certificato di vita.315
-
-Art. 75316
-
-Cumulo con altri pagamenti di rendite
-
-Le casse di compensazione possono versare, contemporaneamente alla rendita
-dell’assicurazione per la vecchiaia e per i superstiti, anche le prestazioni periodiche
-di previdenza, che esse devono pagare all’avente diritto in esecuzione di un altro
-compito loro affidato dal Cantone o dall’associazione fondatrice.
-Art. 76317
-Art. 76bis 318
-
-312
-313
-314
-315
-316
-317
-318
-
-50
-
-Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2779).
-Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
-(RU 1974 1594).
-Introdotto dal n. I dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I
-dell’O del 24 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4361).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Abrogato dal n. I dell’O
-dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-VI. Ricupero e impossibilità di restituzione319
-Art. 77
-
-Ricupero delle rendite non ricevute
-
-Chi non ha ricevuto una rendita alla quale aveva diritto o ha ricevuto una rendita
-inferiore a quella che poteva pretendere, può esigere dalla cassa di compensazione il
-pagamento dell’importo dovutogli. Se una cassa di compensazione viene a conoscenza che un avente diritto ha ricevuto nessuna rendita o una rendita troppo bassa,
-essa deve versare l’importo non pagato. È riservata la prescrizione conformemente
-all’articolo 46 LAVS.
-Art. 78 a 79320
-Art. 79bis 321
-
-Crediti per restituzione di rendite irrecuperabili
-
-1 Se l’esecuzione promossa contro una persona tenuta a restituire delle rendite è
-
-rimasta senza successo o se appare evidente che sarà infruttuosa e se non può essere
-operata una compensazione, la cassa dichiara irrecuperabili le rendite di cui ha chiesto la restituzione. Se più tardi il debitore diventa solvente, dev’essere richiesto il
-pagamento degli importi dichiarati irrecuperabili.
-2 ...322
-
-Art. 79ter 323
-
-Ricupero e impossibilità di restituzione di assegni per grandi invalidi
-
-Gli articoli 77 e 79bis sono applicabili per analogia agli assegni per grandi invalidi.
-
-VII. ...
-Art. 79quater 324
-
-Capo quarto: Organizzazione
-A. ...
-Art. 80325
-319
-320
-321
-322
-323
-324
-325
-
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-Abrogato dal n. I 1 dell’O dell’11 ott. 1972, con effetto dal 1° gen. 1973 (RU 1972 2338).
-Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I
-dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dal n. I dell’O dell’11
-set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-
-51
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Art. 81 e 82326
-
-B. Casse di compensazione professionali
-I. In generale
-Art. 83
-
-Associazioni autorizzate a costituire casse di compensazione
-
-1 Sono considerate come associazioni di datori di lavoro e di persone esercitanti
-
-un’attività lucrativa indipendente, nel senso dell’articolo 53 LAVS, quelle costituite
-nella forma giuridica di associazioni conformemente agli articoli 60 e seguenti del
-Codice civile svizzero327 o in quella di una società cooperativa conformemente agli
-articoli 828 e seguenti del Codice delle obbligazioni (CO)328.
-2 Sono considerate come associazioni professionali svizzere le associazioni che,
-secondo i loro statuti, comprendono datori di lavoro o persone esercitanti un’attività
-lucrativa indipendente nell’intero territorio della Svizzera o almeno di una regione
-linguistica della Svizzera, che hanno i medesimi interessi d’ordine professionale o le
-stesse funzioni economiche.
-3 Sono considerate come associazioni interprofessionali le associazioni che, secondo
-
-i loro statuti, e in realtà, comprendono datori di lavoro e persone esercitanti un’attività lucrativa indipendente di più professioni e che si estendono almeno su tutto il
-territorio di un Cantone, o su un’intera regione linguistica di un Cantone.
-Art. 84329
-
-Costituzione di casse di compensazione in comune
-
-Conformemente all’articolo 53 LAVS, una cassa di compensazione in comune può
-essere costituita congiuntamente da più associazioni professionali svizzere o associazioni interprofessionali.
-Art. 85330
-
-Condizioni per la costituzione di una cassa di compensazione
-professionale
-
-La prova che la costituenda cassa di compensazione adempie le condizioni dell’articolo 53 capoverso 1 lettera a LAVS deve essere fornita in modo appropriato all’Ufficio federale fino al 1° aprile331 dell’anno precedente la costituzione, mediante
-l’elenco aggiornato dei datori di lavoro e delle persone esercitanti un’attività lucrativa indipendente che saranno affiliati alla cassa di compensazione.
-
-326
-327
-328
-329
-
-Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-RS 210
-RS 220
-Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6329).
-330 Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-331 Nuovo termine giusta il n. I dell’O del 29 giu. 1988, in vigore dal 1° gen. 1989
-(RU 1988 1480).
-
-52
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-Art. 86
-
-831.101
-
-Applicazione regolare dell’assicurazione
-
-Le associazioni che intendono costituire una cassa di compensazione devono provare
-che hanno preso in tempo utile tutte le misure necessarie per garantire sin dall’inizio
-l’applicazione regolare dell’assicurazione.
-Art. 87
-
-Costituzione provvisoria delle casse
-
-Un’associazione la cui decisione di costituire una cassa è contestata mediante azione
-giudiziaria; può essere autorizzata a costituire provvisoriamente una cassa di compensazione. L’autorizzazione è revocata se la decisione di costituzione è stata revocata per sentenza giudiziaria e se entro i sei mesi dalla sentenza passata in giudicato
-non è stata presa una nuova decisione di costituzione.
-
-II. Casse di compensazione professionali paritetiche
-Art. 88
-
-Nozione delle associazioni di salariati
-
-1 Sono considerate come associazioni di salariati nel senso dell’articolo 54 LAVS le
-
-associazioni che hanno la forma giuridica di un’associazione conformemente agli
-articoli 60 e seguenti del Codice civile svizzero332 o di una società cooperativa conformemente agli articoli 828 e seguenti del CO333.
-2 Le organizzazioni generali svizzere di associazioni indipendenti di salariati non
-possono domandare la partecipazione paritetica all’amministrazione della cassa.
-
-Art. 89
-
-Partecipazione delle organizzazioni della minoranza
-
-Se è costituita una cassa di compensazione paritetica, alle associazioni di salariati
-cui appartiene almeno il 10 per cento di tutti i salariati membri della cassa di compensazione deve esser reso possibile di partecipare, a loro richiesta scritta, all’amministrazione della cassa, sempreché esse approvino il regolamento della cassa e
-assumano la parte degli obblighi che ne derivano loro.
-Art. 90
-
-Condizioni della partecipazione paritetica
-
-1 Le associazioni di salariati interessate devono provare all’Ufficio federale che
-
-adempiono le condizioni indicate nell’articolo 54 capoverso 1 LAVS e nell’articolo 89 della presente ordinanza. Le associazioni di datori di lavoro interessate sono
-tenute a mettere a disposizione delle associazioni di salariati o dell’Ufficio federale i
-documenti necessari per la prova.
-2 Si può rinunciare, con il consenso delle associazioni di datori di lavoro, alla prova
-
-che le condizioni sono adempite, se le associazioni interessate di datori di lavoro e di
-salariati si accordano sulla costituzione di una cassa di compensazione paritetica.
-
-332
-333
-
-RS 210
-RS 220
-
-53
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-3 Se le associazioni di datori di lavoro interessate contestano l’esattezza delle prove
-addotte dalle associazioni di salariati, il DFI decide se le condizioni della partecipazione paritetica all’amministrazione della cassa sono o no adempite.
-
-Art. 91
-
-Spese di amministrazione
-
-1 Se le associazioni interessate dei datori di lavoro e dei salariati non possono accor-
-
-darsi sulla copertura delle spese di amministrazione di una cassa di compensazione
-paritetica, le associazioni dei salariati devono assumere la metà di tali spese.
-2 La cassa di compensazione non può prelevare dai singoli salariati l’aliquota delle
-
-spese di amministrazione dovuta dalle associazioni dei salariati.
-
-III. Prestazione della garanzia
-Art. 92334
-
-Disposizioni applicabili
-
-In quanto la presente ordinanza non contenga prescrizioni derogative, sono applicabili le disposizioni dell’ordinanza del 4 gennaio 1938335 relativa alla costituzione
-di garanzie a favore della Confederazione.
-Art. 93
-
-Pegno di cartevalori
-
-1 Di regola, le cartevalori devono essere depositate presso la Banca nazionale sviz-
-
-zera a Berna. Esse possono essere depositate anche presso banche svizzere, se queste
-sono soggette alla legge federale dell’8 novembre 1934336 sulle banche e casse di
-risparmio.
-2 ...337
-
-Art. 94
-
-Liberazione338
-
-1 Le cauzioni reali sono liberate nelle mani di chi le ha prestate. Esse sono liberate
-
-nelle mani di una terza persona soltanto se questa prova di avere il diritto di riceverle.
-
-334
-335
-336
-337
-338
-
-54
-
-Nuovo testo giusta il n. I del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957
-(RU 1957 422).
-[CS 6 31. RU 1957 527 art. 22 cpv. 2]. Ora: dell’O dell’5 apr. 2006 sulle finanze
-della Confederazione (RS 611.01).
-RS 952.0
-Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
-Nuovo testo giusta il n. II del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957
-(RU 1957 422).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-2 Se cessano di esistere le condizioni per cui era richiesta la prestazione di garanzia,
-
-le cauzioni reali devono essere liberate decorsi cinque anni dal momento in cui più
-non si avverano le condizioni. Lo stesso vale quando le cauzioni reali sono sostituite
-da fideiussioni e il fideiussore non assume garanzia per danni anteriori alla prestazione della fideiussione.
-3 ...339
-
-Art. 95
+<sup>1bis</sup> L’Ufficio federale emana tavole relative alla graduazione delle rendite parziali in caso di anticipazione del diritto alla rendita.[^220]
 
-Fideiussioni
-
-1 Il fideiussore deve obbligarsi a garantire in solido il soddisfacimento degli obblighi
+<sup>2</sup> Viene assegnata una rendita completa qualora il rapporto tra il numero degli anni interi di contribuzione dell’assicurato e quello degli assicurati della sua classe d’età comporti almeno il 97,73 per cento.
 
-a norma dell’articolo 78 capoverso 1 LPGA e dell’articolo 70 LAVS.340
-2 Sono accettate come fideiussori le banche soggette alla legge federale dell’8 novembre 1934341 su le banche e casse di risparmio, nonché le società di assicurazione
-concessionarie nella Svizzera, che esercitano l’assicurazione sulle cauzioni.
-3 Sono applicabili le disposizioni del CO342 relative alla fideiussione e in particolare
-alle fideiussioni verso la Confederazione.
+<sup>3</sup> e <sup>4</sup> ...[^221].
 
-Art. 96
+###### Art. 52a[^222] Insorgere dell’evento assicurato prima di compiere 21 anni
 
-Forma e durata delle fideiussioni
+Se una persona non ha una durata di contribuzione di un anno intero, tra il 1°gennaio che segue il compimento dei 20 anni e il 31 dicembre precedente l’insorgere dell’evento assicurato, la somma di tutti i redditi provenienti da un’attività lucrativa sui quali sono stati versati contributi dall’età di 17 anni compiuti fino al sorgere del diritto alla rendita, nonché la somma degli accrediti per compiti educativi e per compiti assistenziali sono divisi per la somma degli anni e dei mesi durante i quali la persona ha versato contributi.
 
-1 La fideiussione dev’essere stipulata su modulo ufficiale.
-2 La fideiussione dev’essere stipulata per un tempo indeterminato e deve prevedere
-la disdetta scritta, in ogni tempo, con termine di sei mesi.
+###### Art. 52b[^223] Conteggio dei periodi di contribuzione compiuti prima dei 20 anni
 
-Art. 97343
+Quando la durata di contribuzione è incompleta ai sensi dell’articolo 29<sup>ter</sup> LAVS, i periodi di contribuzione compiuti prima del 1° gennaio che segue il compimento dei 20 anni sono computati ai fini di colmare lacune successive contributive.
 
-Importo della garanzia
+###### Art. 52c[^224] Periodi di contribuzione nell’anno in cui sorge il diritto alla rendita
 
-Per la fissazione dell’importo della garanzia è determinante, anno per anno, la somma dei contributi dell’anno civile precedente. Se l’importo della garanzia non è più
-conforme alle prescrizioni legali, l’ufficio federale assegna all’associazione fondatrice un termine massimo di tre mesi per coprire la differenza.
+I periodi di contribuzione tra il 31 dicembre precedente l’insorgere dell’evento assicurato e il sorgere del diritto alla rendita possono essere computati per colmare lacune di contribuzione. I redditi provenienti da un’attività lucrativa realizzati durante questo periodo non sono tuttavia presi in considerazione per il calcolo della rendita.
 
-IV. Costituzione della cassa
-Art. 98344
+###### Art. 52d[^225] Conteggio degli anni di contribuzione mancanti
 
-Domanda
+Per compensare gli anni di contribuzione mancanti anteriori al 1° gennaio 1979 si aggiungono, se l’interessato era assicurato in applicazione degli articoli 1*a* o 2 LAVS o avrebbe avuto la possibilità di esserlo, gli anni di contribuzione giusta la tabella seguente:[^226]
 
-La domanda di costituire una cassa di compensazione professionale deve essere presentata dalle associazioni fondatrici all’Ufficio federale; alla stessa vanno allegate
+| Anni interi di contribuzione dell’assicurato | Anni interi di contribuzione computati completivamente fino a |  |
+|---|---|---|
+| da | a |  |
+| 20 | 26 | 1 |
+| 27 | 33 | 2 |
+| da 34 |  | 3 |
 
-339
-340
-341
-342
-343
-344
+###### Art. 52e[^227] Diritto all’attribuzione di accrediti per compiti educativi
 
-Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-RS 952.0
-RS 220
-Nuovo testo giusta il n. I dell’O del 7 dic. 1981, con effetto dal 1° gen. 1982
-(RU 1981 2042).
-Nuovo testo giusta il n. II lett. B n. 4 del DCF del 23 dic. 1968, in vigore dal 1° gen. 1969
-(RU 1969 81).
+Gli accrediti per compiti educativi sono attribuiti anche per gli anni durante i quali i genitori avevano la custodia dei figli senza avere l’autorità parentale.
 
-55
+###### Art. 52f[^228] Computo di accrediti per compiti educativi
 
-831.101
+<sup>1</sup> Gli accrediti per compiti educativi sono sempre attribuiti per l’intero anno civile. Nessun accredito è attribuito per l’anno in cui sorge il diritto. Sono invece attribuiti accrediti per l’anno in cui il diritto si estingue. È fatto salvo il capoverso 5.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>2</sup> L’accredito per compiti educativi corrispondente all’anno dello scioglimento del matrimonio o all’anno del decesso di uno dei genitori è concesso al genitore al quale è stata attribuita l’autorità parentale o al genitore superstite.
 
-due copie della decisione di costituzione documentata con atto pubblico e degli statuti dell’associazione.
-Art. 99345
+<sup>2bis</sup> ...[^229]
 
-Costituzione di nuove casse di compensazione e trasformazione di
-casse di compensazione esistenti
+<sup>3</sup> Se il figlio muore durante l’anno civile della sua nascita, vengono computati accrediti per compiti educativi durante un anno. Questi accrediti sono ripartiti tra i coniugi, anche quando cadono nell’anno civile del matrimonio. È fatto salvo il capoverso 5.
 
-1 Le associazioni che non hanno costituito una cassa di compensazione al 1° gennaio
+<sup>4</sup> Per gli anni in cui il proprio coniuge non era assicurato presso l’assicurazione per la vecchiaia e per i superstiti svizzera, al genitore assicurato è attribuito l’accredito intero per compiti educativi.
 
-1948 possono, per la prima volta, tre anni dopo l’entrata in vigore della LAVS e, in
-seguito, soltanto ogni cinque anni, costituire una nuova cassa di compensazione
-oppure partecipare, come nuova associazione fondatrice, all’amministrazione di una
-cassa di compensazione già esistente.
-2 La fusione di casse di compensazione è attuabile in qualsiasi momento, nella misu-
+<sup>5</sup> Se una persona è assicurata soltanto durante determinati mesi, si addizionano questi mesi oltre l’anno civile. Un accredito per compiti educativi è concesso per dodici mesi.
 
-ra in cui i membri affiliati alla nuova cassa di compensazione nata dalla fusione sono
-approssimativamente gli stessi di quelli delle casse che fusionano.
-3 Le associazioni fondatrici la cui cassa di compensazione è sciolta, possono, con il
+###### Art. 52f<sup>bis</sup>[^230] Assegnazione di accrediti per compiti educativi in caso di autorità parentale congiunta di genitori divorziati o non uniti in matrimonio
 
-consenso dell’Ufficio federale, partecipare in qualsiasi momento all’amministrazione di una cassa di compensazione già esistente, sempre che ciò appaia indicato
-dalle circostanze particolari.
-4 Lo stato delle associazioni fondatrici di una cassa di compensazione può essere
+<sup>1</sup> Il giudice o l’autorità di protezione dei minori che decide in merito all’autorità parentale congiunta di genitori divorziati o non uniti in matrimonio, all’attribuzione della custodia oppure alla partecipazione alla cura del figlio stabilisce nel contempo l’assegnazione degli accrediti per compiti educativi.
 
-modificato in ogni tempo, con il consenso dell’Ufficio federale, a patto che i mutamenti non tocchino per nulla i membri finora affiliati alla cassa di compensazione.
-5 La trasformazione di una cassa di compensazione non paritetica in una cassa di
+<sup>2</sup> Il giudice o l’autorità di protezione dei minori assegna l’intero accredito per compiti educativi al genitore che provvede in misura preponderante alla cura del figlio comune. L’accredito per compiti educativi va diviso per metà se i genitori partecipano in ugual misura alla cura del figlio.
 
-compensazione paritetica o viceversa, nonché la partecipazione di altre associazioni
-di salariati all’amministrazione di una cassa di compensazione o le dimissioni di
-associazioni di salariati dall’amministrazione di una cassa di compensazione sono
-ammesse soltanto alla scadenza del periodo di tre e di cinque anni indicato nel capoverso 1.
-6 L’Ufficio federale assegna il termine entro il quale devono essere prese le misure
+<sup>3</sup> I genitori che istituiscono l’autorità parentale congiunta sulla base di una dichiarazione all’ufficio dello stato civile o all’autorità di protezione dei minori concludono nel contempo per scritto una convenzione secondo cui l’intero accredito per compiti educativi va assegnato a uno di loro o diviso per metà, oppure presentano una tale convenzione entro tre mesi alla competente autorità di protezione dei minori. Se la convenzione non è presentata entro tale termine, l’autorità di protezione dei minori decide d’ufficio sull’assegnazione degli accrediti per compiti educativi conformemente al capoverso 2.
 
-necessarie per la costituzione di nuove casse di compensazione o per la trasformazione di casse di compensazione esistenti.
+<sup>4</sup> I genitori possono convenire per scritto in ogni momento che, fatto salvo l’articolo 52*f* capoverso 4, in futuro l’accredito per compiti educativi sarà interamente assegnato a uno di loro o diviso per metà. Ciò vale anche se un giudice o l’autorità di protezione dei minori ha già deciso in merito all’assegnazione dell’accredito per compiti educativi.
 
-V. Regolamento della cassa
-Art. 100346
+<sup>5</sup> L’articolo 29<sup>sexies</sup> capoverso 3 secondo periodo LAVS si applica per analogia alla divisione per metà dell’accredito per compiti educativi.
 
-Approvazione
+<sup>6</sup> Fino alla decisione in merito alla sua assegnazione, l’accredito per compiti educativi è interamente assegnato alla madre.
 
-Il regolamento della cassa deve essere presentato all’Ufficio federale il quale ha la
-competenza di approvarlo.
+<sup>7</sup> Le modifiche nell’assegnazione dell’accredito per compiti educativi hanno effetto dal 1° gennaio dell’anno successivo.
 
-345
+###### Art. 52g[^231] Accrediti per compiti assistenziali<br>a. Condizione della facile raggiungibilità
 
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-346 Nuovo testo giusta il n. II lett. B n. 4 del DCF del 23 dic. 1968, in vigore dal 1° gen. 1969
-(RU 1969 81).
+La condizione della facile raggiungibilità è adempiuta in particolare se chi prodiga assistenza abita a non più di 30 chilometri di distanza dalla persona assistita o può raggiungerla entro un’ora.
 
-56
+###### Art. 52h[^232]
 
-Assicurazione per la vecchiaia e per i superstiti. O
+###### Art. 52i[^233] c. Condizioni soddisfatte contemporaneamente da parecchie persone
 
-Art. 101
+Quando parecchie persone soddisfano contemporaneamente le condizioni per il computo di accrediti per compiti assistenziali, l’accredito è suddiviso in parti uguali fra tutte le persone che ne hanno diritto.
 
-831.101
+###### Art. 52k[^234] d. Computo di accrediti per compiti assistenziali
 
-Contenuto
+Per la determinazione dell’importo degli accrediti per compiti assistenziali, l’articolo 52*f*è applicabile per analogia.
 
-1 Il regolamento della cassa deve contenere disposizioni sul diritto di voto dei mem-
+###### Art. 52l[^235] e. Domanda
 
-bri del comitato direttivo della cassa e degli eventuali supplenti, nonché per stabilire
-la validità delle deliberazioni e delle decisioni.
-2 Il regolamento delle casse di compensazione paritetiche deve contenere, oltre a
+<sup>1</sup> Il diritto al computo di accrediti per compiti assistenziali deve essere notificato alla cassa di compensazione cantonale del domicilio della persona assistita. La domanda deve essere firmata sia dalla persona che prodiga le cure sia da quella che le riceve o dal suo rappresentante legale.
 
-quelle citate nell’articolo 57 capoverso 2 LAVS, e nel capoverso 1 del presente articolo, disposizioni su:
-a.
+<sup>2</sup> Se parecchie persone fanno valere il diritto all’accredito per compiti assistenziali, devono indirizzare la loro domanda congiuntamente.
 
-la partecipazione alle spese di amministrazione, nonché all’obbligo di fare
-versamenti supplementari conformemente all’articolo 97 ...347;
+###### Art. 53[^236] Tavole delle rendite
 
-b.
+<sup>1</sup> L’Ufficio federale stabilisce tavole delle rendite d’uso obbligatorio. La digradazione delle rendite mensili, relativa alla rendita semplice e completa di vecchiaia ammonta al massimo al 2,6 per cento dell’importo minimo della stessa.[^237]
 
-la nomina del presidente e del vicepresidente del comitato direttivo della
-cassa, e la durata della loro carica;
+<sup>2</sup> Le rendite mensili vengono arrotondate al franco superiore qualora l’importo considerato comprenda una frazione uguale o superiore a 50 centesimi e al franco inferiore se detta frazione non raggiunge i 50 centesimi.
 
-c.
+###### Art. 53<sup>bis</sup>[^238] Somma delle rendite spettanti ai coniugi con durata di contribuzione incompleta
 
-la ripartizione dell’eventuale attivo o la copertura di un eventuale disavanzo
-delle spese di amministrazione nel caso di liquidazione.
+Se uno dei due coniugi non presenta una durata di contribuzione completa, l’importo massimo delle due rendite corrisponde a una percentuale dell’importo massimo in caso di rendite complete (art. 35 cpv. 1 LAVS). Questo importo è determinato addizionando la percentuale corrispondente alla scala di rendite più bassa e il doppio della percentuale corrispondente alla scala di rendite più elevata (art. 52). Questo totale deve essere diviso per tre.
 
-VI. Comitato direttivo della cassa
-Art. 102
+###### Art. 54[^239] Calcolo delle rendite per superstiti
 
-In generale
+Quando la persona deceduta ha compiuto l’età indicata qui sotto, l’aumento del reddito medio proveniente da un’attività lucrativa, secondo l’articolo 33 capoverso 3 LAVS, ammonta a:
 
-1 Il comitato direttivo della cassa stabilisce il proprio regolamento interno.
-2 Un membro del comitato direttivo della cassa può essere revocato dalla sua carica
+|  | per cento |
+|---|---|
+| meno di 23 | 100 |
+| 23 | 90 |
+| 24 | 80 |
+| 25 | 70 |
+| 26 | 60 |
+| 27 | 50 |
+| 28–29 | 40 |
+| 30–31 | 30 |
+| 32–34 | 20 |
+| 35–38 | 10 |
+| 39–45 | 5 |
+| più di 45 | 0 |
 
-soltanto dall’associazione che lo ha nominato.
-3 Il gerente della cassa non può essere membro del comitato direttivo della cassa.
+###### Art. 54<sup>bis</sup>[^240] Riduzione delle rendite per figli e delle rendite per orfani
 
-Art. 103
+<sup>1</sup> ...[^241]
 
-Sedute
+<sup>2</sup> Esse non sono ridotte quando, addizionate alla rendita del padre o della madre, non superano la somma del 150 per cento dell’importo minimo della rendita di vecchiaia a cui si aggiungono gli importi minimi di tre rendite per figli o per orfani. Questo importo è aumentato, a partire dal quarto figlio, e per ciascuno dei seguenti, dell’importo mensile massimo della rendita di vecchiaia (art. 34 cpv. 3 LAVS).
 
-1 Il comitato direttivo della cassa deve riunirsi in seduta ordinaria almeno una volta
+<sup>3</sup> La riduzione è ripartita tra ciascuna delle rendite per figli o delle rendite per orfani.
 
-l’anno. Altre sedute possono essere ordinate in ogni tempo dal presidente del comitato direttivo della cassa. Il presidente deve convocare una seduta se almeno un terzo
-dei membri del comitato lo domanda.
-2 La convocazione del comitato direttivo della cassa dev’essere fatta per iscritto, con
+<sup>4</sup> Nei casi di rendita parziale, l’importo ridotto corrisponde alla percentuale, fissata secondo l’articolo 52, della rendita completa, ridotta conformemente ai capoversi 1 e 2.
 
-indicazione delle trattande all’ordine del giorno e, di regola, almeno dieci giorni
-prima della seduta, altrimenti le decisioni non possono essere prese che
-all’unanimità di tutti i membri del comitato.
-Art. 104
+## C. Rendite straordinarie[^242] [^243]
 
-Compiti e competenze
+###### Art. 55[^244] Riduzione delle rendite straordinarie per figli e per orfani
 
-1 Il comitato direttivo della cassa vigila sulla gestione della cassa. Esso designa l’or-
+La riduzione delle rendite straordinarie per figli e per orfani (art. 43 cpv. 3 LAVS) si effettua conformemente all’articolo 54<sup>bis</sup> capoversi 2 e 3. Gli importi mensili delle rendite ridotte sono arrotondati al franco superiore o inferiore conformemente all’articolo 53 capoverso 2.
 
-gano incaricato delle revisioni della cassa e dei controlli dei datori di lavoro; conferisce, a questo scopo, i mandati necessari.348
-347
+## D. Età flessibile per il godimento della rendita[^245]
 
-Parole cancellate dal n. I dell’O del 29 giu. 1983, con effetto dal 1° gen. 1984
-(RU 1983 903).
-348 Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
+### I. Rinvio della rendita[^246]
 
-57
+###### Art. 55<sup>bis</sup>[^247] Esclusione del rinvio delle rendite[^248]
 
-831.101
+Sono escluse dal rinvio previsto all’articolo 39 LAVS[^249]:
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+- a.[^250] ...
+- b.[^251] le rendite di vecchiaia che succedono a una rendita d’invalidità;
+- c. le rendite di vecchiaia cui è aggiunto un assegno per grande invalido;
+- [tab] d. a f. ...[^252]
+- g. le rendite di vecchiaia degli assicurati facoltativamente i quali, fino all’età prevista all’articolo 21 capoversi 1 e 2 LAVS, abbiano beneficiato di un assegno assistenziale secondo l’articolo 92 LAVS, o l’articolo 76 LAI[^253].
 
-2 I membri del comitato direttivo possono, con il
+###### Art. 55<sup>ter</sup>[^254] Supplemento per il rinvio della rendita
 
-consenso dell’intero comitato
-direttivo, esigere dal gerente della cassa informazioni sugli affari concernenti la
-cassa di compensazione e sul trattamento dei singoli casi, nonché esaminare determinati atti.
-Art. 105
+<sup>1</sup> In caso di rinvio, il supplemento percentuale della rendita è il seguente:
 
-Rappresentanza delle associazioni di salariati
+| Anni | e 0–2 mesi | e 3–5 mesi | e 6–8 mesi | e 9–11 mesi |
+|---|---|---|---|---|
+| 1 | 5,2 | 6,6 | 8,0 | 9,4 |
+| 2 | 10,8 | 12,3 | 13,9 | 15,5 |
+| 3 | 17,1 | 18,8 | 20,5 | 22,2 |
+| 4 | 24,0 | 25,8 | 27,7 | 29,6 |
+| 5 | 31,5 |  |  |  |
 
-1 Il diritto di essere rappresentate nel comitato direttivo della cassa è conferito sol-
+<sup>2</sup> Il supplemento è determinato dividendo la somma delle quote mensili rinviate per il numero di mesi corrispondenti. Questa somma è moltiplicata per il tasso d’aumento corrispondente in virtù del capoverso 1.
 
-tanto ad associazioni di salariati che adempiono le condizioni indicate nell’articolo 88.
-2 Le associazioni di salariati devono disporre insieme di almeno due seggi.
-3 Per la prova relativa alla determinazione del numero dei salariati e dell’apparte-
+<sup>3</sup>
 
-nenza degli stessi all’associazione, sono applicabili le disposizioni dell’articolo 90
-capoverso 1.
-4 Il Tribunale arbitrale decide delle controversie relative al diritto di rappresentanza
+Quando rendite di superstite succedono a una rendita di vecchiaia rinviata, l’importo del supplemento ammonta:
 
-delle associazioni di salariati giusta l’articolo 54 capoverso 3 LAVS. Sono applicabili le disposizioni della legge federale del 20 dicembre 1968349 sulla procedura
-amministrativa.350
+- a. per le rendite di vedove e di vedovi, all’80 per cento del supplemento versato sino ad allora;
+- b. per le rendite di orfani, al 40 per cento del supplemento versato sino ad allora.
 
-VII. Gerente della cassa
-Art. 106
-1 Il gerente della cassa deve essere cittadino svizzero. Egli non deve essere in rap-
+<sup>4</sup> La somma di tutti i supplementi non deve superare l’importo del supplemento della rendita di vecchiaia.
 
-porto di dipendenza con un datore di lavoro, con una persona che esercita un’attività
-lucrativa indipendente o con una persona che non esercita attività lucrativa ed è affiliata alla cassa, e deve occuparsi della gestione della cassa a titolo di attività principale; ove le circostanze lo giustificano, l’Ufficio federale può consentire eccezioni.
-2 I poteri di rappresentanza del gerente della cassa devono essere delimitati nel rego-
+<sup>5</sup> L’importo della riduzione è adeguato all’evoluzione dei salari e dei prezzi.
 
-lamento della cassa. Questo non può tuttavia escludere né la competenza del gerente
-della cassa a prendere decisioni nei casi particolari, né i rapporti diretti tra il gerente
-della cassa e gli uffici federali e tra il gerente della cassa e i datori di lavoro e gli
-assicurati affiliati alla cassa di compensazione.
-3 Il rapporto di servizio tra la cassa di compensazione e il gerente deve essere regolato mediante contratto. È vietato affidare la gerenza della cassa a una persona giuridica o a una corporazione.
+###### Art. 55<sup>quater</sup>[^255] Dichiarazione di rinvio e revoca
 
-349
-350
+<sup>1</sup> Il periodo di rinvio comincia il primo giorno del mese seguente il raggiungimento dell’età di pensionamento secondo l’articolo 21 capoverso 1 LAVS.[^256] La dichiarazione di rinvio va presentata, per iscritto, entro un anno dall’inizio del periodo di rinvio. Se, durante questo termine, nessuna domanda di rinvio fu presentata, la rendita di vecchiaia va stabilita, e pagata, secondo le disposizioni generali vigenti.
 
-58
+<sup>2</sup> La revoca va fatta per iscritto.
 
-RS 172.021
-Nuovo testo giusta il n. I dell’O del 7 dic. 1981, in vigore dal 1° gen. 1982
-(RU 1981 2042).
+<sup>3</sup> Quando il rinvio di una rendita è revocato, essa è pagata dal mese seguente; è escluso il pagamento retroattivo delle rendite.
 
-Assicurazione per la vecchiaia e per i superstiti. O
+<sup>4</sup> Il decesso dell’avente diritto alla rendita comporta la revoca del rinvio.[^257]
 
-831.101
+<sup>5</sup> ...[^258]
 
-VIII. Scioglimento della cassa di compensazione
-Art. 107351
-1 L’Ufficio federale determina il momento dello scioglimento della cassa di compen-
+### II. Anticipazione della rendita[^259]
 
-sazione. Ne ordina i provvedimenti necessari e stabilisce, con il consenso delle associazioni fondatrici, l’assegnazione dell’eventuale sostanza restante.
-2 La cassa di compensazione che non adempie più durante tre anni consecutivi le
+###### Art. 56[^260] Importo della riduzione
 
-condizioni indicate nell’articolo 53 capoverso 1 lettera a o nell’articolo 60 capoverso
-2 secondo e terzo periodo LAVS è sciolta. L’Ufficio federale può autorizzare la continuazione della gestione della cassa per tre anni al massimo, se è reso verosimile
-che entro questo tempo le condizioni saranno nuovamente adempiute.352
+<sup>1</sup> La rendita viene ridotta dell’equivalente della rendita anticipata.
 
-C. Casse di compensazione cantonali
-Art. 108353
-Art. 109
+<sup>2</sup> Fino all’età del pensionamento, questo importo corrisponde al 6,8 per cento per anno d’anticipazione della rendita anticipata.[^261]
 
-Rappresentanza esterna
+<sup>3</sup> Dopo aver compiuto l’età di pensionamento, questo importo corrisponde al 6,8 per cento per anno d’anticipazione della somma delle rendite non ridotte, divisa per il numero dei mesi durante i quali la rendita è stata anticipata.
 
-La cassa di compensazione cantonale è rappresentata, di fronte ai terzi, dal gerente
-della cassa. Questi cura i rapporti diretti con gli uffici federali, nonché con i datori di
-lavoro e gli assicurati affiliati alla cassa.
+<sup>4</sup> L’importo della riduzione è adeguato all’evoluzione dei salari e dei prezzi.
 
-D. Casse di compensazione della Confederazione
-I. Cassa di compensazione federale
-Art. 110
+###### Art. 57[^262] Riduzione delle rendite per superstiti
 
-Costituzione e organizzazione
+<sup>1</sup>
 
-1 Per il personale della Confederazione e delle aziende federali è istituita, nell’am-
+Quando una rendita per superstiti succede a una rendita di vecchiaia anticipata, la rendita è ridotta soltanto di una percentuale dell’importo della riduzione determinata in virtù dell’articolo 56. Questa percentuale ammonta:
 
-bito dell’Amministrazione federale, una cassa di compensazione speciale chiamata
-Cassa di compensazione federale.
-2 La Cassa di compensazione federale dipende dal Dipartimento federale delle
-finanze (DFF)354. Questo è autorizzato a emanare, d’accordo con il DFI le prescrizioni necessarie concernenti l’organizzazione, l’affiliazione alla Cassa, la revisione
-della Cassa, nonché il controllo dei datori di lavoro.
+- a. all’80 per cento per le rendite per vedove e per vedovi;
+- b. al 40 per cento per le rendite per orfani.
 
-351
+<sup>2</sup> La somma delle riduzioni delle rendite per vedove, per vedovi o per orfani non deve superare l’importo della riduzione secondo l’articolo 56. Quando il numero d’aventi diritto cambia, l’importo della riduzione deve essere adeguato.
 
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-352 Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-353 Abrogato dal n. II dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
-354 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
-delle disp. di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
+## E. Calcolo anticipato della rendita[^263]
 
-59
+###### Art. 58[^264] Diritto e costi
 
-831.101
-Art. 111355
+<sup>1</sup> Le persone assicurate o che lo sono state, e i loro coniugi, possono chiedere un calcolo anticipato della rendita di vecchiaia o delle rendite per i superstiti.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>2</sup> I calcoli anticipati sono gratuiti.
 
-Affiliazione alla Cassa
+<sup>3</sup>
 
-Sono affiliate alla Cassa di compensazione federale l’Amministrazione federale, i
-tribunali e le aziende federali. Vi possono essere affiliate anche altre istituzioni sottoposte alla vigilanza della Confederazione o aventi stretti rapporti con essa.
-Art. 112356
+Per il calcolo anticipato di una rendita di vecchiaia può eccezionalmente essere riscosso un emolumento di 300 franchi al massimo se:
 
-II. Cassa svizzera di compensazione
-Art. 113357
-1 Nell’ambito dell’UCC è costituita una speciale cassa di compensazione, denominata Cassa svizzera di compensazione, alla quale incombono segnatamente
-l’applicazione dell’assicurazione facoltativa e i compiti a essa assegnati dalle convenzioni internazionali. Essa affilia inoltre gli studenti senza attività lucrativa assicurati in virtù dell’articolo 1a capoverso 3 lettera b LAVS.358 359
-2 Il DFF emana, d’intesa con il Dipartimento federale degli affari esteri e il DFI, il
+- a. una persona ha meno di 40 anni o ha già chiesto un calcolo negli ultimi cinque anni; e
+- b. la domanda non è inoltrata per un motivo specifico, quale il cambiamento di stato civile, la nascita di un figlio, la perdita del lavoro o l’inizio di un’attività indipendente.
 
-regolamento della cassa.
+###### Art. 59[^265] Competenza
 
-E. Agenzie delle casse di compensazione
-Art. 114
+Il calcolo anticipato è effettuato dalla cassa di compensazione competente per la riscossione dei contributi al momento dell’inoltro della domanda. L’articolo 64*a* LAVS e gli articoli 122 e seguenti della presente ordinanza si applicano per analogia.
 
-Agenzie delle casse di compensazione professionali
+###### Art. 60[^266] Basi di calcolo
 
-1 Se nonostante la richiesta di un numero importante di datori di lavoro o di persone
+<sup>1</sup> Di massima, il calcolo anticipato è effettuato conformemente agli articoli 50–57. Per il calcolo anticipato delle rendite per superstiti, è determinante il momento dell’inoltro della domanda. Per il calcolo anticipato della rendita di vecchiaia è determinante l’età ordinaria di pensionamento o la data di anticipazione della rendita.
 
-esercitanti un’attività lucrativa indipendente, una cassa di compensazione non istituisce agenzie in singole regioni linguistiche oppure in determinati Cantoni, l’Ufficio federale, ordina, a richiesta degli interessati, l’istituzione di agenzie.
-2 L’istituzione di un’agenzia comune da parte di più casse di compensazione profes-
+<sup>2</sup> La cassa di compensazione può effettuare il calcolo sulla base dei dati forniti nella domanda.
 
-sionali può essere autorizzata dall’Ufficio federale, per quanto sia garantita la separazione delle contabilità e degli atti.
-3 L’istituzione di agenzie per singole professioni rappresentate in una cassa di com-
+<sup>3</sup> La cassa di compensazione si procura d’ufficio gli estratti di conti.
 
-pensazione non è permessa.
+###### Art. 61 a 66[^267]
 
-355
-356
-357
-358
-359
+## F.[^268] Assegno per grandi invalidi e mezzi ausiliari
 
-60
+###### Art. 66<sup>bis</sup> Assegno per grandi invalidi[^269]
 
-Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4759).
-Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951
-(RU 1951 392).
-Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2824).
+<sup>1</sup> L’articolo 37 capoversi 1, 2 lettere a e b e 3 lettere a–d dell’ordinanza del 17 gennaio 1961[^270] sull’assicurazione per l’invalidità (OAI) è applicabile per analogia alla valutazione della grande invalidità.[^271]
 
-Assicurazione per la vecchiaia e per i superstiti. O
+<sup>2</sup> Gli articoli 87–88<sup>bis</sup> OAI sono applicabili per analogia alla revisione dell’assegno per grandi invalidi.[^272]
 
-Art. 115
+<sup>3</sup> È considerata istituto ai sensi dell’articolo 43<sup>bis</sup> capoverso 1<sup>bis</sup> LAVS qualsiasi struttura riconosciuta tale da un Cantone o che dispone di un’autorizzazione d’esercizio cantonale.[^273]
 
-831.101
+###### Art. 66<sup>ter</sup>[^274] Mezzi ausiliari
 
-Agenzie delle casse di compensazione cantonali
+<sup>1</sup> Il Dipartimento federale dell’interno (DFI) stabilisce le condizioni del diritto alla consegna di mezzi ausiliari ai beneficiari di rendite di vecchiaia, prescrive il genere dei mezzi ausiliari da consegnare e regola la procedura di consegna.
 
-1 I Cantoni possono affidare la gestione delle agenzie ai Comuni, se essi stessi ri-
+<sup>2</sup> Gli articoli 14<sup>bis</sup> e 14<sup>ter</sup> OAI[^275] sono applicabili per analogia.[^276]
 
-spondono dei danni a norma dell’articolo 78 capoverso 1 LPGA nonché dell’articolo
-70 capoverso 1 LAVS, causati da funzionari o impiegati comunali, garantiscono
-rapporti diretti tra la cassa di compensazione e i Comuni e conferiscono alla cassa di
-compensazione il diritto di impartire istruzioni e ordini alle agenzie.360
-2 L’istituzione di agenzie per singole professioni non è permessa.
+## G. Rapporto con l’assegno per grandi invalidi dell’assicurazione contro gli infortuni[^277]
 
-Art. 116
+###### Art. 66<sup>quater</sup> [^278]
 
-Compiti delle agenzie
+<sup>1</sup> Se l’assicurato ha diritto a un assegno per grandi invalidi dell’AVS e può pretendere in seguito un assegno per grandi invalidi dell’assicurazione contro gli infortuni, la cassa di compensazione versa l’assegno per grandi invalidi dell’AVS all’assicuratore contro gli infortuni tenuto a prestazioni.
 
-1 Alle agenzie comunali delle casse di compensazione cantonali incombono in ogni
+<sup>2</sup> Se l’assicurato ha diritto a un assegno per grandi invalidi dell’assicurazione contro gli infortuni e il suo ammontare è in seguito maggiorato per cause estranee a infortunio, la cassa di compensazione versa all’assicuratore contro gli infortuni, tenuto a prestazioni, l’importo dell’assegno per grandi invalidi che l’AVS avrebbe dovuto pagare all’assicurato se non si fosse infortunato.
 
-caso i compiti seguenti:
-a.
+## H. Disposizioni varie[^279]
 
-dare informazioni;
+### I. Esercizio del diritto
 
-b.
+###### Art. 67
 
-ricevere e trasmettere la corrispondenza;
+<sup>1</sup> Il diritto alla rendita o all’assegno per grandi invalidi deve essere fatto valere presentando alla cassa di compensazione competente giusta gli articoli 122 e seguenti, un modulo di richiesta debitamente riempito. Sono legittimati alla richiesta il richiedente e, per lui, il suo rappresentante legale, il coniuge, i genitori o i nonni, i figli o gli abiatici, i fratelli e sorelle come pure i terzi o l’autorità che possono domandare il versamento della rendita nelle loro mani.[^280] [^281]
 
-c.
+<sup>1bis</sup> Soltanto l’avente diritto o il suo rappresentante legale può far valere il diritto alla rendita ordinaria anticipata di vecchiaia. Questo diritto non può essere richiesto retroattivamente.[^282]
 
-distribuire i moduli e i testi legali;
+<sup>1ter</sup> L’articolo 66 OAI[^283] è applicabile all’esercizio del diritto ad assegni per grandi invalidi e a mezzi ausiliari.[^284] [^285]
 
-d.
+<sup>2</sup> Una volta l’anno almeno, le casse cantonali di compensazione devono, mediante pubblicazioni, richiamare l’attenzione degli assicurati sulle prestazioni assicurative, le condizioni di diritto e la richiesta.[^286]
 
-collaborare al regolamento dei conti;
+### II. Determinazione delle rendite
 
-e.
+###### Art. 68 Rendite ordinarie
 
-collaborare all’assunzione dei documenti necessari per la fissazione delle
-rendite straordinarie361;
+<sup>1</sup> Il modulo di richiesta deve contenere tutte le indicazioni necessarie per il calcolo della rendita.[^287]
 
-f.
+<sup>2</sup> Sulla base di queste indicazioni, la cassa di compensazione determina se l’avente diritto ha o aveva il domicilio in Svizzera, fa riunire dall’Ufficio centrale di compensazione (UCC) i conti individuali, quindi esamina il diritto alla rendita e la stabilisce.[^288]
 
-collaborare all’accertamento delle condizioni di reddito e di sostanza delle
-persone che esercitano un’attività lucrativa indipendente e delle persone che
-non esercitano un’attività lucrativa;
+<sup>3</sup>
 
-g.
+La decisione di assegnazione della rendita dev’essere notificata alle parti, segnatamente:[^289]
 
-collaborare all’assoggettamento di tutte le persone tenute al pagamento dei
-contributi.
+- a. all’avente diritto, personalmente, o al suo rappresentante legale;
+- b.[^290] alla terza persona o all’autorità che ha fatto valere il diritto alla rendita o alla quale è versata la rendita;
+- c.[^291] all’assicuratore contro gli infortuni competente, se è tenuto a fornire prestazioni.
+- d.[^292] ...
+
+###### Art. 69[^293]
+
+### III. Determinazione dell’assegno per grandi invalidi
+
+###### Art. 69<sup>bis</sup>[^294] Richiesta
+
+<sup>1</sup> Il modulo di richiesta deve contenere tutte le indicazioni necessarie per la determinazione del diritto all’assegno per grande invalido.
+
+<sup>2</sup> ...[^295]
+
+<sup>3</sup> La cassa di compensazione deve apporre la data di ricezione del modulo e trasmetterlo all’ufficio dell’assicurazione per l’invalidità (detto qui di seguito: «ufficio AI»).[^296]
+
+###### Art. 69<sup>ter</sup>[^297] Accertamento della grande invalidità
+
+Gli articoli 69–72<sup>bis</sup> OAI[^298] sono applicabili per analogia.
+
+###### Art. 69<sup>quater</sup>[^299] Deliberazione
+
+<sup>1</sup> Ultimata l’istruttoria, di regola solo l’ufficio AI delibera sul diritto. Esso redige immediatamente la deliberazione e la trasmette alla cassa di compensazione competente ai sensi dell’articolo 125<sup>bis</sup>.
+
+<sup>2</sup> Gli articoli 74<sup>ter</sup> capoverso 1 lettera f e 74<sup>quater</sup> OAI[^300] sono applicabili per analogia.
+
+###### Art. 69<sup>quinquies</sup>[^301] Decisione
+
+La decisione concernente l’assegno per grandi invalidi è notificata ai destinatari di cui all’articolo 68 capoverso 3 e all’ufficio AI competente.
+
+### IV. Disposizioni procedurali comuni
+
+###### Art. 70[^302] Comunicazione dei dati concernenti le rendite e registro delle rendite
+
+Le casse di compensazione comunicano, in modo adeguato, all’UCC i dati necessari alla tenuta del registro centrale delle rendite. Va tenuto, inoltre, un registro nel quale deve essere annotata qualsiasi modificazione circa ogni rendita e assegno per grandi invalidi versati dalla cassa di compensazione o da un datore di lavoro che regola i conti con essa.
+
+###### Art. 70<sup>bis</sup>[^303] Avviso obbligatorio
+
+<sup>1</sup> L’avente diritto o il suo rappresentante legale oppure, se è il caso, la terza persona o l’autorità alla quale è pagata la rendita o l’assegno per grandi invalidi deve annunciare alla cassa di compensazione ogni mutamento importante nelle condizioni personali o nel grado della grande invalidità.[^304]
+
+<sup>2</sup> Ove occorra, la cassa di compensazione trasmette gli avvisi all’ufficio AI.[^305]
+
+### V. Pagamento della rendita e dell’assegno per grandi invalidi
+
+###### Art. 71[^306] Modo di pagamento
+
+<sup>1</sup> ...[^307]
+
+<sup>2</sup> Se un avente diritto deve regolare contemporaneamente, in qualità di persona tenuta a pagare i contributi, i conti con la cassa di compensazione, le rendite e gli assegni per grandi invalidi possono essere compensati con i contributi dovuti.
+
+###### Art. 71<sup>bis</sup> [^308]
+
+###### Art. 71<sup>ter</sup>[^309] Versamento della rendita per i figli[^310]
+
+<sup>1</sup> Se i genitori non sono o non sono più sposati o se vivono separati, la rendita per i figli è versata su domanda al genitore che non ha diritto alla rendita principale, sempre che sia titolare dell’autorità parentale sul figlio e viva con quest’ultimo. Sono salve disposizioni diverse imposte dal giudice civile o dall’autorità tutoria.
+
+<sup>2</sup> Il capoverso 1 è pure applicabile per il pagamento arretrato delle rendite per i figli. Se il genitore che ha diritto alla rendita ha adempiuto l’obbligo di mantenimento verso il figlio, ha diritto al pagamento arretrato delle rendite fino a concorrenza dei contributi mensili forniti.
+
+<sup>3</sup> Il raggiungimento della maggiore età del figlio non modifica le modalità di versamento applicate fino a quel momento, a meno che il figlio maggiorenne non chieda che la rendita per i figli sia versata a lui personalmente. Sono salve disposizioni diverse imposte dal giudice civile o dall’autorità tutoria.[^311]
+
+###### Art. 72[^312] Termini
+
+Le casse di compensazione impartiscono per tempo alla posta o alla banca gli ordini di pagamento, in modo che il pagamento possa essere effettuato entro il ventesimo giorno del mese.
+
+###### Art. 73[^313] Prova del pagamento
+
+La prova del pagamento delle rendite o dell’assegno per grandi invalidi è fornita dalle liste di pagamenti interni delle casse e dagli avvisi di addebitamento della Posta Svizzera o delle banche.
+
+###### Art. 74 Misure di garanzia
+
+<sup>1</sup> ...[^314]
+
+<sup>2</sup> Le casse di compensazione procedono a verificare se l’avente diritto è ancora vivente, in modo corrente o fondandosi sui documenti che sono a loro disposizione, sugli avvisi che pervengono loro e sugli annunci dei casi di morte spediti periodicamente dall’UCC. Se è necessario, le casse di compensazione si procurano un certificato di vita.[^315]
+
+<sup>3</sup> In caso di rendite pagate a persone residenti all’estero, la Cassa svizzera di compensazione si procura periodicamente un certificato di vita.[^316]
+
+###### Art. 75[^317] Cumulo con altri pagamenti di rendite
+
+Le casse di compensazione possono versare, contemporaneamente alla rendita dell’assicurazione per la vecchiaia e per i superstiti, anche le prestazioni periodiche di previdenza, che esse devono pagare all’avente diritto in esecuzione di un altro compito loro affidato dal Cantone o dall’associazione fondatrice.
+
+###### Art. 76[^318]
+
+###### Art. 76<sup>bis</sup>[^319]
+
+### VI. Ricupero e impossibilità di restituzione[^320]
+
+###### Art. 77 Ricupero delle rendite non ricevute
+
+Chi non ha ricevuto una rendita alla quale aveva diritto o ha ricevuto una rendita inferiore a quella che poteva pretendere, può esigere dalla cassa di compensazione il pagamento dell’importo dovutogli. Se una cassa di compensazione viene a conoscenza che un avente diritto ha ricevuto nessuna rendita o una rendita troppo bassa, essa deve versare l’importo non pagato. È riservata la prescrizione conformemente all’articolo 46 LAVS.
+
+###### Art. 78 a 79[^321]
+
+###### Art. 79<sup>bis</sup>[^322] Crediti per restituzione di rendite irrecuperabili
+
+<sup>1</sup> Se l’esecuzione promossa contro una persona tenuta a restituire delle rendite è rimasta senza successo o se appare evidente che sarà infruttuosa e se non può essere operata una compensazione, la cassa dichiara irrecuperabili le rendite di cui ha chiesto la restituzione. Se più tardi il debitore diventa solvente, dev’essere richiesto il pagamento degli importi dichiarati irrecuperabili.
+
+<sup>2</sup> ...[^323]
+
+###### Art. 79<sup>ter</sup>[^324] Ricupero e impossibilità di restituzione di assegni per grandi invalidi
+
+Gli articoli 77 e 79<sup>bis</sup> sono applicabili per analogia agli assegni per grandi invalidi.
+
+### VII. ...
+
+###### Art. 79<sup>quater</sup> [^325]
+
+# Capo quarto: Organizzazione
+
+## A. ...
+
+###### Art. 80[^326]
+
+###### Art. 81 e 82[^327]
+
+## B. Casse di compensazione professionali
+
+### I. In generale
+
+###### Art. 83 Associazioni autorizzate a costituire casse di compensazione
+
+<sup>1</sup> Sono considerate come associazioni di datori di lavoro e di persone esercitanti un’attività lucrativa indipendente, nel senso dell’articolo 53 LAVS, quelle costituite nella forma giuridica di associazioni conformemente agli articoli 60 e seguenti del Codice civile svizzero[^328] o in quella di una società cooperativa conformemente agli articoli 828 e seguenti del Codice delle obbligazioni (CO)[^329].
+
+<sup>2</sup> Sono considerate come associazioni professionali svizzere le associazioni che, secondo i loro statuti, comprendono datori di lavoro o persone esercitanti un’attività lucrativa indipendente nell’intero territorio della Svizzera o almeno di una regione linguistica della Svizzera, che hanno i medesimi interessi d’ordine professionale o le stesse funzioni economiche.
+
+<sup>3</sup> Sono considerate come associazioni interprofessionali le associazioni che, secondo i loro statuti, e in realtà, comprendono datori di lavoro e persone esercitanti un’attività lucrativa indipendente di più professioni e che si estendono almeno su tutto il territorio di un Cantone, o su un’intera regione linguistica di un Cantone.
+
+###### Art. 84[^330] Costituzione di casse di compensazione in comune
+
+Conformemente all’articolo 53 LAVS, una cassa di compensazione in comune può essere costituita congiuntamente da più associazioni professionali svizzere o associazioni interprofessionali.
+
+###### Art. 85[^331] Condizioni per la costituzione di una cassa di compensazione professionale
+
+La prova che la costituenda cassa di compensazione adempie le condizioni dell’articolo 53 capoverso 1 lettera a LAVS deve essere fornita in modo appropriato all’Ufficio federale fino al 1° aprile[^332] dell’anno precedente la costituzione, mediante l’elenco aggiornato dei datori di lavoro e delle persone esercitanti un’attività lucrativa indipendente che saranno affiliati alla cassa di compensazione.
+
+###### Art. 86 Applicazione regolare dell’assicurazione
+
+Le associazioni che intendono costituire una cassa di compensazione devono provare che hanno preso in tempo utile tutte le misure necessarie per garantire sin dall’inizio l’applicazione regolare dell’assicurazione.
+
+###### Art. 87 Costituzione provvisoria delle casse
+
+Un’associazione la cui decisione di costituire una cassa è contestata mediante azione giudiziaria; può essere autorizzata a costituire provvisoriamente una cassa di compensazione. L’autorizzazione è revocata se la decisione di costituzione è stata revocata per sentenza giudiziaria e se entro i sei mesi dalla sentenza passata in giudicato non è stata presa una nuova decisione di costituzione.
+
+### II. Casse di compensazione professionali paritetiche
+
+###### Art. 88 Nozione delle associazioni di salariati
+
+<sup>1</sup> Sono considerate come associazioni di salariati nel senso dell’articolo 54 LAVS le associazioni che hanno la forma giuridica di un’associazione conformemente agli articoli 60 e seguenti del Codice civile svizzero[^333] o di una società cooperativa conformemente agli articoli 828 e seguenti del CO[^334].
+
+<sup>2</sup> Le organizzazioni generali svizzere di associazioni indipendenti di salariati non possono domandare la partecipazione paritetica all’amministrazione della cassa.
+
+###### Art. 89 Partecipazione delle organizzazioni della minoranza
+
+Se è costituita una cassa di compensazione paritetica, alle associazioni di salariati cui appartiene almeno il 10 per cento di tutti i salariati membri della cassa di compensazione deve esser reso possibile di partecipare, a loro richiesta scritta, all’amministrazione della cassa, sempreché esse approvino il regolamento della cassa e assumano la parte degli obblighi che ne derivano loro.
+
+###### Art. 90 Condizioni della partecipazione paritetica
+
+<sup>1</sup> Le associazioni di salariati interessate devono provare all’Ufficio federale che adempiono le condizioni indicate nell’articolo 54 capoverso 1 LAVS e nell’articolo 89 della presente ordinanza. Le associazioni di datori di lavoro interessate sono tenute a mettere a disposizione delle associazioni di salariati o dell’Ufficio federale i documenti necessari per la prova.
+
+<sup>2</sup> Si può rinunciare, con il consenso delle associazioni di datori di lavoro, alla prova che le condizioni sono adempite, se le associazioni interessate di datori di lavoro e di salariati si accordano sulla costituzione di una cassa di compensazione paritetica.
+
+<sup>3</sup> Se le associazioni di datori di lavoro interessate contestano l’esattezza delle prove addotte dalle associazioni di salariati, il DFI decide se le condizioni della partecipazione paritetica all’amministrazione della cassa sono o no adempite.
+
+###### Art. 91 Spese di amministrazione
+
+<sup>1</sup> Se le associazioni interessate dei datori di lavoro e dei salariati non possono accordarsi sulla copertura delle spese di amministrazione di una cassa di compensazione paritetica, le associazioni dei salariati devono assumere la metà di tali spese.
+
+<sup>2</sup> La cassa di compensazione non può prelevare dai singoli salariati l’aliquota delle spese di amministrazione dovuta dalle associazioni dei salariati.
+
+### III. Prestazione della garanzia
+
+###### Art. 92[^335] Disposizioni applicabili
+
+In quanto la presente ordinanza non contenga prescrizioni derogative, sono applicabili le disposizioni dell’ordinanza del 4 gennaio 1938[^336] relativa alla costituzione di garanzie a favore della Confederazione.
+
+###### Art. 93 Pegno di cartevalori
+
+<sup>1</sup> Di regola, le cartevalori devono essere depositate presso la Banca nazionale svizzera a Berna. Esse possono essere depositate anche presso banche svizzere, se queste sono soggette alla legge federale dell’8 novembre 1934[^337] sulle banche e casse di risparmio.
+
+<sup>2</sup> ...[^338]
+
+###### Art. 94 Liberazione[^339]
+
+<sup>1</sup> Le cauzioni reali sono liberate nelle mani di chi le ha prestate. Esse sono liberate nelle mani di una terza persona soltanto se questa prova di avere il diritto di riceverle.
+
+<sup>2</sup> Se cessano di esistere le condizioni per cui era richiesta la prestazione di garanzia, le cauzioni reali devono essere liberate decorsi cinque anni dal momento in cui più non si avverano le condizioni. Lo stesso vale quando le cauzioni reali sono sostituite da fideiussioni e il fideiussore non assume garanzia per danni anteriori alla prestazione della fideiussione.
+
+<sup>3</sup> ...[^340]
+
+###### Art. 95 Fideiussioni
+
+<sup>1</sup> Il fideiussore deve obbligarsi a garantire in solido il soddisfacimento degli obblighi a norma dell’articolo 78 capoverso 1 LPGA e dell’articolo 70 LAVS.[^341]
+
+<sup>2</sup> Sono accettate come fideiussori le banche soggette alla legge federale dell’8 novembre 1934[^342] su le banche e casse di risparmio, nonché le società di assicurazione concessionarie nella Svizzera, che esercitano l’assicurazione sulle cauzioni.
+
+<sup>3</sup> Sono applicabili le disposizioni del CO[^343] relative alla fideiussione e in particolare alle fideiussioni verso la Confederazione.
+
+###### Art. 96 Forma e durata delle fideiussioni
+
+<sup>1</sup> La fideiussione dev’essere stipulata su modulo ufficiale.
+
+<sup>2</sup> La fideiussione dev’essere stipulata per un tempo indeterminato e deve prevedere la disdetta scritta, in ogni tempo, con termine di sei mesi.
+
+###### Art. 97[^344] Importo della garanzia
+
+Per la fissazione dell’importo della garanzia è determinante, anno per anno, la somma dei contributi dell’anno civile precedente. Se l’importo della garanzia non è più conforme alle prescrizioni legali, l’ufficio federale assegna all’associazione fondatrice un termine massimo di tre mesi per coprire la differenza.
+
+### IV. Costituzione della cassa
+
+###### Art. 98[^345] Domanda
+
+La domanda di costituire una cassa di compensazione professionale deve essere presentata dalle associazioni fondatrici all’Ufficio federale; alla stessa vanno allegate due copie della decisione di costituzione documentata con atto pubblico e degli statuti dell’associazione.
+
+###### Art. 99[^346] Costituzione di nuove casse di compensazione e trasformazione di casse di compensazione esistenti
+
+<sup>1</sup> Le associazioni che non hanno costituito una cassa di compensazione al 1° gennaio 1948 possono, per la prima volta, tre anni dopo l’entrata in vigore della LAVS e, in seguito, soltanto ogni cinque anni, costituire una nuova cassa di compensazione oppure partecipare, come nuova associazione fondatrice, all’amministrazione di una cassa di compensazione già esistente.
+
+<sup>2</sup> La fusione di casse di compensazione è attuabile in qualsiasi momento, nella misura in cui i membri affiliati alla nuova cassa di compensazione nata dalla fusione sono approssimativamente gli stessi di quelli delle casse che fusionano.
+
+<sup>3</sup> Le associazioni fondatrici la cui cassa di compensazione è sciolta, possono, con il consenso dell’Ufficio federale, partecipare in qualsiasi momento all’amministrazione di una cassa di compensazione già esistente, sempre che ciò appaia indicato dalle circostanze particolari.
+
+<sup>4</sup> Lo stato delle associazioni fondatrici di una cassa di compensazione può essere modificato in ogni tempo, con il consenso dell’Ufficio federale, a patto che i mutamenti non tocchino per nulla i membri finora affiliati alla cassa di compensazione.
+
+<sup>5</sup> La trasformazione di una cassa di compensazione non paritetica in una cassa di compensazione paritetica o viceversa, nonché la partecipazione di altre associazioni di salariati all’amministrazione di una cassa di compensazione o le dimissioni di associazioni di salariati dall’amministrazione di una cassa di compensazione sono ammesse soltanto alla scadenza del periodo di tre e di cinque anni indicato nel capoverso 1.
+
+<sup>6</sup> L’Ufficio federale assegna il termine entro il quale devono essere prese le misure necessarie per la costituzione di nuove casse di compensazione o per la trasformazione di casse di compensazione esistenti.
+
+### V. Regolamento della cassa
+
+###### Art. 100[^347] Approvazione
+
+Il regolamento della cassa deve essere presentato all’Ufficio federale il quale ha la competenza di approvarlo.
+
+###### Art. 101 Contenuto
+
+<sup>1</sup> Il regolamento della cassa deve contenere disposizioni sul diritto di voto dei membri del comitato direttivo della cassa e degli eventuali supplenti, nonché per stabilire la validità delle deliberazioni e delle decisioni.
+
+<sup>2</sup>
+
+Il regolamento delle casse di compensazione paritetiche deve contenere, oltre a quelle citate nell’articolo 57 capoverso 2 LAVS, e nel capoverso 1 del presente articolo, disposizioni su:
+
+- a. la partecipazione alle spese di amministrazione, nonché all’obbligo di fare versamenti supplementari conformemente all’articolo 97 ...[^348];
+- b. la nomina del presidente e del vicepresidente del comitato direttivo della cassa, e la durata della loro carica;
+- c. la ripartizione dell’eventuale attivo o la copertura di un eventuale disavanzo delle spese di amministrazione nel caso di liquidazione.
+
+### VI. Comitato direttivo della cassa
+
+###### Art. 102 In generale
+
+<sup>1</sup> Il comitato direttivo della cassa stabilisce il proprio regolamento interno.
+
+<sup>2</sup> Un membro del comitato direttivo della cassa può essere revocato dalla sua carica soltanto dall’associazione che lo ha nominato.
+
+<sup>3</sup> Il gerente della cassa non può essere membro del comitato direttivo della cassa.
+
+###### Art. 103 Sedute
+
+<sup>1</sup> Il comitato direttivo della cassa deve riunirsi in seduta ordinaria almeno una volta l’anno. Altre sedute possono essere ordinate in ogni tempo dal presidente del comitato direttivo della cassa. Il presidente deve convocare una seduta se almeno un terzo dei membri del comitato lo domanda.
+
+<sup>2</sup> La convocazione del comitato direttivo della cassa dev’essere fatta per iscritto, con indicazione delle trattande all’ordine del giorno e, di regola, almeno dieci giorni prima della seduta, altrimenti le decisioni non possono essere prese che all’unanimità di tutti i membri del comitato.
+
+###### Art. 104 Compiti e competenze
+
+<sup>1</sup> Il comitato direttivo della cassa vigila sulla gestione della cassa. Esso designa l’organo incaricato delle revisioni della cassa e dei controlli dei datori di lavoro; conferisce, a questo scopo, i mandati necessari.[^349]
+
+<sup>2</sup> I membri del comitato direttivo possono, con il consenso dell’intero comitato direttivo, esigere dal gerente della cassa informazioni sugli affari concernenti la cassa di compensazione e sul trattamento dei singoli casi, nonché esaminare determinati atti.
+
+###### Art. 105 Rappresentanza delle associazioni di salariati
+
+<sup>1</sup> Il diritto di essere rappresentate nel comitato direttivo della cassa è conferito soltanto ad associazioni di salariati che adempiono le condizioni indicate nell’articolo 88.
+
+<sup>2</sup> Le associazioni di salariati devono disporre insieme di almeno due seggi.
+
+<sup>3</sup> Per la prova relativa alla determinazione del numero dei salariati e dell’appartenenza degli stessi all’associazione, sono applicabili le disposizioni dell’articolo 90 capoverso 1.
+
+<sup>4</sup> Il Tribunale arbitrale decide delle controversie relative al diritto di rappresentanza delle associazioni di salariati giusta l’articolo 54 capoverso 3 LAVS. Sono applicabili le disposizioni della legge federale del 20 dicembre 1968[^350] sulla procedura amministrativa.[^351]
+
+### VII. Gerente della cassa
+
+###### Art. 106
+
+<sup>1</sup> Il gerente della cassa deve essere cittadino svizzero. Egli non deve essere in rapporto di dipendenza con un datore di lavoro, con una persona che esercita un’attività lucrativa indipendente o con una persona che non esercita attività lucrativa ed è affiliata alla cassa, e deve occuparsi della gestione della cassa a titolo di attività principale; ove le circostanze lo giustificano, l’Ufficio federale può consentire eccezioni.
+
+<sup>2</sup> I poteri di rappresentanza del gerente della cassa devono essere delimitati nel regolamento della cassa. Questo non può tuttavia escludere né la competenza del gerente della cassa a prendere decisioni nei casi particolari, né i rapporti diretti tra il gerente della cassa e gli uffici federali e tra il gerente della cassa e i datori di lavoro e gli assicurati affiliati alla cassa di compensazione.
+
+<sup>3</sup> Il rapporto di servizio tra la cassa di compensazione e il gerente deve essere regolato mediante contratto. È vietato affidare la gerenza della cassa a una persona giuridica o a una corporazione.
+
+### VIII. Scioglimento della cassa di compensazione
+
+###### Art. 107[^352]
+
+<sup>1</sup> L’Ufficio federale determina il momento dello scioglimento della cassa di compensazione. Ne ordina i provvedimenti necessari e stabilisce, con il consenso delle associazioni fondatrici, l’assegnazione dell’eventuale sostanza restante.
+
+<sup>2</sup> La cassa di compensazione che non adempie più durante tre anni consecutivi le condizioni indicate nell’articolo 53 capoverso 1 lettera a o nell’articolo 60 capoverso 2 secondo e terzo periodo LAVS è sciolta. L’Ufficio federale può autorizzare la continuazione della gestione della cassa per tre anni al massimo, se è reso verosimile che entro questo tempo le condizioni saranno nuovamente adempiute.[^353]
+
+## C. Casse di compensazione cantonali
+
+###### Art. 108[^354]
+
+###### Art. 109 Rappresentanza esterna
+
+La cassa di compensazione cantonale è rappresentata, di fronte ai terzi, dal gerente della cassa. Questi cura i rapporti diretti con gli uffici federali, nonché con i datori di lavoro e gli assicurati affiliati alla cassa.
+
+## D. Casse di compensazione della Confederazione
+
+### I. Cassa di compensazione federale
+
+###### Art. 110 Costituzione e organizzazione
+
+<sup>1</sup> Per il personale della Confederazione e delle aziende federali è istituita, nell’ambito dell’Amministrazione federale, una cassa di compensazione speciale chiamata Cassa di compensazione federale.
+
+<sup>2</sup> La Cassa di compensazione federale dipende dal Dipartimento federale delle finanze (DFF)[^355]. Questo è autorizzato a emanare, d’accordo con il DFI le prescrizioni necessarie concernenti l’organizzazione, l’affiliazione alla Cassa, la revisione della Cassa, nonché il controllo dei datori di lavoro.
+
+###### Art. 111[^356] Affiliazione alla Cassa
+
+Sono affiliate alla Cassa di compensazione federale l’Amministrazione federale, i tribunali e le aziende federali. Vi possono essere affiliate anche altre istituzioni sottoposte alla vigilanza della Confederazione o aventi stretti rapporti con essa.
+
+###### Art. 112[^357]
+
+### II. Cassa svizzera di compensazione
+
+###### Art. 113[^358]
+
+<sup>1</sup> Nell’ambito dell’UCC è costituita una speciale cassa di compensazione, denominata Cassa svizzera di compensazione, alla quale incombono segnatamente l’applicazione dell’assicurazione facoltativa e i compiti a essa assegnati dalle convenzioni internazionali. Essa affilia inoltre gli studenti senza attività lucrativa assicurati in virtù dell’articolo 1a capoverso 3 lettera b LAVS.[^359] [^360]
+
+<sup>2</sup> Il DFF emana, d’intesa con il Dipartimento federale degli affari esteri e il DFI, il regolamento della cassa.
+
+## E. Agenzie delle casse di compensazione
+
+###### Art. 114 Agenzie delle casse di compensazione professionali
+
+<sup>1</sup> Se nonostante la richiesta di un numero importante di datori di lavoro o di persone esercitanti un’attività lucrativa indipendente, una cassa di compensazione non istituisce agenzie in singole regioni linguistiche oppure in determinati Cantoni, l’Ufficio federale, ordina, a richiesta degli interessati, l’istituzione di agenzie.
+
+<sup>2</sup> L’istituzione di un’agenzia comune da parte di più casse di compensazione professionali può essere autorizzata dall’Ufficio federale, per quanto sia garantita la separazione delle contabilità e degli atti.
+
+<sup>3</sup> L’istituzione di agenzie per singole professioni rappresentate in una cassa di compensazione non è permessa.
+
+###### Art. 115 Agenzie delle casse di compensazione cantonali
+
+<sup>1</sup> I Cantoni possono affidare la gestione delle agenzie ai Comuni, se essi stessi rispondono dei danni a norma dell’articolo 78 capoverso 1 LPGA nonché dell’articolo 70 capoverso 1 LAVS, causati da funzionari o impiegati comunali, garantiscono rapporti diretti tra la cassa di compensazione e i Comuni e conferiscono alla cassa di compensazione il diritto di impartire istruzioni e ordini alle agenzie.[^361]
+
+<sup>2</sup> L’istituzione di agenzie per singole professioni non è permessa.
+
+###### Art. 116 Compiti delle agenzie
+
+<sup>1</sup>
+
+Alle agenzie comunali delle casse di compensazione cantonali incombono in ogni caso i compiti seguenti:
+
+- a. dare informazioni;
+- b. ricevere e trasmettere la corrispondenza;
+- c. distribuire i moduli e i testi legali;
+- d. collaborare al regolamento dei conti;
+- e. collaborare all’assunzione dei documenti necessari per la fissazione delle rendite straordinarie[^362];
+- f. collaborare all’accertamento delle condizioni di reddito e di sostanza delle persone che esercitano un’attività lucrativa indipendente e delle persone che non esercitano un’attività lucrativa;
+- g. collaborare all’assoggettamento di tutte le persone tenute al pagamento dei contributi.
 
 Alle agenzie comunali possono essere affidati altri compiti.
-2 Alle agenzie delle casse di compensazione professionali incombono in ogni caso i
 
-compiti enumerati nel capoverso 1 lettere a a d. Il regolamento della cassa può prevedere altri compiti.
-3 Se a un’agenzia è data la competenza di emanare decisioni in nome della cassa,
+<sup>2</sup> Alle agenzie delle casse di compensazione professionali incombono in ogni caso i compiti enumerati nel capoverso 1 lettere a a d. Il regolamento della cassa può prevedere altri compiti.
 
-questa può esigere una copia di ogni decisione, verificare le decisioni e, all’occorrenza, rettificarle.
+<sup>3</sup> Se a un’agenzia è data la competenza di emanare decisioni in nome della cassa, questa può esigere una copia di ogni decisione, verificare le decisioni e, all’occorrenza, rettificarle.
 
-360
+## F. Affiliazione alle casse
 
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-361 Nuova denominazione giusta il n. II del DCF del 5 feb. 1960, in vigore dal 1° gen. 1960
-(RU 1960 242).
+### I. Cassa competente a riscuotere i contributi
 
-61
+###### Art. 117 Datori di lavoro e persone che esercitano un’attività lucrativa indipendente
 
-831.101
+<sup>1</sup> Se un datore di lavoro o una persona che esercita un’attività lucrativa indipendente fa parte di più associazioni fondatrici, egli deve designare la cassa di compensazione professionale competente a riscuotere i contributi. Egli non può più cambiare la cassa da lui designata che alla fine del periodo di tre o di cinque anni indicato nell’articolo 99, a meno che non si avverino più le condizioni per l’affiliazione alla cassa designata.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>2</sup> I datori di lavoro e le persone esercitanti un’attività lucrativa indipendente che non sono membri di un’associazione fondatrice, sono affiliati alla cassa di compensazione del loro Cantone di domicilio o del Cantone in cui ha sede legale l’azienda. Se il domicilio o la sede non corrisponde al luogo dell’amministrazione o dell’azienda, con il consenso delle casse di compensazione può essere considerato come determinante il luogo dove si trova l’amministrazione, l’azienda o una parte principale di questa.
 
-F. Affiliazione alle casse
-I. Cassa competente a riscuotere i contributi
-Art. 117
+<sup>3</sup> Le succursali sono affiliate alla cassa di compensazione di cui fa parte la sede principale dell’azienda. Ove circostanze speciali lo giustifichino, l’Ufficio federale può consentire eccezioni.
 
-Datori di lavoro e persone che esercitano un’attività lucrativa
-indipendente
+<sup>4</sup> I datori di lavoro e le persone che esercitano un’attività lucrativa indipendente possono essere affiliati a una sola cassa di compensazione. Sono riservati gli articoli 119 capoverso 2 e 120 capoverso 1.
 
-1 Se un datore di lavoro o una persona che esercita un’attività lucrativa indipendente
+###### Art. 118 Persone che non esercitano un’attività lucrativa
 
-fa parte di più associazioni fondatrici, egli deve designare la cassa di compensazione
-professionale competente a riscuotere i contributi. Egli non può più cambiare la
-cassa da lui designata che alla fine del periodo di tre o di cinque anni indicato
-nell’articolo 99, a meno che non si avverino più le condizioni per l’affiliazione alla
-cassa designata.
-2 I datori di lavoro e le persone esercitanti un’attività lucrativa indipendente che non
+<sup>1</sup> Le persone che non esercitano un’attività lucrativa devono pagare i loro contributi alla cassa di compensazione del loro Cantone di domicilio; quelle assicurate in virtù dell’articolo 1*a* capoverso 4 lettera c LAVS sono tuttavia affiliate presso la cassa di compensazione del loro coniuge.[^363]
 
-sono membri di un’associazione fondatrice, sono affiliati alla cassa di compensazione del loro Cantone di domicilio o del Cantone in cui ha sede legale l’azienda. Se
-il domicilio o la sede non corrisponde al luogo dell’amministrazione o dell’azienda,
-con il consenso delle casse di compensazione può essere considerato come determinante il luogo dove si trova l’amministrazione, l’azienda o una parte principale di
-questa.
-3 Le succursali sono affiliate alla cassa di compensazione di cui fa parte la sede principale dell’azienda. Ove circostanze speciali lo giustifichino, l’Ufficio federale può
-consentire eccezioni.
-4 I datori di lavoro e le persone che esercitano un’attività lucrativa indipendente pos-
+<sup>2</sup> Gli assicurati considerati persone senza attività lucrativa al più presto a partire dall’anno civile durante il quale hanno compiuto il 58° anno di età restano affiliati alla cassa di compensazione precedentemente competente. La stessa cassa di compensazione è competente anche per la riscossione dei contributi dovuti dai coniugi senza attività lucrativa di tali assicurati.[^364]
 
-sono essere affiliati a una sola cassa di compensazione. Sono riservati gli articoli 119
-capoverso 2 e 120 capoverso 1.
-Art. 118
+<sup>3</sup> Gli studenti che non esercitano un’attività lucrativa domiciliati in Svizzera devono pagare i contributi alla cassa di compensazione del Cantone in cui si trova l’istituto degli studi. Gli studenti domiciliati all’estero assicurati in virtù dell’articolo 1*a* capoverso 3 lettera b LAVS pagano i contributi alla Cassa svizzera di compensazione.[^365] [^366]
 
-Persone che non esercitano un’attività lucrativa
+<sup>4</sup> Per le persone che non esercitano un’attività lucrativa, ricoverate in uno stabilimento o membri di comunità religiose, l’Ufficio federale può prescrivere che i contributi siano riscossi dalla cassa di compensazione del Cantone in cui si trova lo stabilimento o ha sede la comunità.[^367]
 
-1 Le persone che non esercitano un’attività lucrativa devono pagare i loro contributi
+###### Art. 119 Salariati, in casi particolari
 
-alla cassa di compensazione del loro Cantone di domicilio; quelle assicurate in virtù
-dell’articolo 1a capoverso 4 lettera c LAVS sono tuttavia affiliate presso la cassa di
-compensazione del loro coniuge.362
-2 Gli assicurati considerati persone senza attività lucrativa al più presto a partire
-dall’anno civile durante il quale hanno compiuto il 58° anno di età restano affiliati
-alla cassa di compensazione precedentemente competente. La stessa cassa di compensazione è competente anche per la riscossione dei contributi dovuti dai coniugi
-senza attività lucrativa di tali assicurati.363
-3 Gli studenti che non esercitano un’attività lucrativa domiciliati in Svizzera devono
+<sup>1</sup> Competente a riscuotere i contributi del personale di un’associazione fondatrice, delle sue sezioni e della sua cassa di compensazione, è la cassa di compensazione professionale corrispondente. Il personale delle organizzazioni generali svizzere di associazioni indipendenti può, a richiesta di esse, essere affiliato alla cassa di una associazione subalterna.
 
-pagare i contributi alla cassa di compensazione del Cantone in cui si trova l’istituto
-degli studi. Gli studenti domiciliati all’estero assicurati in virtù dell’articolo 1a
+<sup>2</sup> La cassa di compensazione competente a riscuotere i contributi del personale domestico è, di regola, quella del Cantone di domicilio del datore di lavoro. Se quest’ultimo regola già i conti con un’altra cassa di compensazione, esso può versare a essa anche i contributi per il personale domestico.
 
-362
+###### Art. 120 Disposizioni particolari
 
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-363 Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4759).
+<sup>1</sup> Gli agricoltori e le organizzazioni agricole, membri di un’associazione fondatrice, possono, a loro scelta, affiliarsi alla cassa cantonale di compensazione o alla cassa di compensazione professionale. Si dovranno però in ogni caso regolare i conti con la cassa di compensazione del Cantone di domicilio, quando si tratti di contributi di salariati agricoli per salari dei quali deve essere versato un contributo particolare in conformità della legge federale del 20 giugno 1952[^368] sugli assegni familiari nell’agricoltura (LAF) [^369].[^370]
 
-62
+<sup>2</sup> Se un’azienda cantonale o comunale, membro di un’associazione fondatrice, forma una parte dell’amministrazione cantonale o comunale senza essere giuridicamente indipendente, il Cantone o il Comune può decidere di affiliare l’azienda alla cassa cantonale di compensazione o alla cassa di compensazione professionale.
 
-Assicurazione per la vecchiaia e per i superstiti. O
+<sup>3</sup> È riservata in ogni caso la competenza delle casse di compensazione della Confederazione.
 
-831.101
+###### Art. 121 Passaggio da una cassa all’altra
 
-capoverso 3 lettera b LAVS pagano i contributi alla Cassa svizzera di compensazione.364 365
-4 Per le persone che non esercitano un’attività lucrativa, ricoverate in uno stabili-
+<sup>1</sup> Il passaggio da una cassa all’altra è ammesso soltanto quando più non si avverano le condizioni dell’affiliazione alla cassa di compensazione fino allora competente.
 
-mento o membri di comunità religiose, l’Ufficio federale può prescrivere che i contributi siano riscossi dalla cassa di compensazione del Cantone in cui si trova lo stabilimento o ha sede la comunità.366
-Art. 119
+<sup>2</sup> L’ammissione a un’associazione fondatrice non può giustificare l’affiliazione alla cassa di compensazione professionale di essa, se l’ammissione è avvenuta esclusivamente a tale fine e non può essere provato che esiste altro interesse particolare che giustifichi l’appartenenza all’associazione.
 
-Salariati, in casi particolari
+<sup>3</sup> Se l’acquisto della qualità di membro di un’associazione professionale implica il passaggio da una cassa all’altra, la nuova cassa di compensazione è tenuta a darne comunicazione alla cassa di compensazione cui il membro era affiliato.
 
-1 Competente a riscuotere i contributi del personale di un’associazione fondatrice,
+<sup>4</sup> Se cessa, a causa della perdita della qualità di membro di una associazione fondatrice, la competenza di una cassa di compensazione professionale, questa è tenuta a darne comunicazione alla cassa di compensazione del Cantone di domicilio dell’ex-membro dell’associazione.
 
-delle sue sezioni e della sua cassa di compensazione, è la cassa di compensazione
-professionale corrispondente. Il personale delle organizzazioni generali svizzere di
-associazioni indipendenti può, a richiesta di esse, essere affiliato alla cassa di una
-associazione subalterna.
-2 La cassa di compensazione competente a riscuotere i contributi del personale
-domestico è, di regola, quella del Cantone di domicilio del datore di lavoro. Se quest’ultimo regola già i conti con un’altra cassa di compensazione, esso può versare a
-essa anche i contributi per il personale domestico.
+<sup>5</sup> Il passaggio da una cassa di compensazione all’altra può avvenire soltanto alla fine di ogni anno. Tuttavia, il passaggio da una cassa di compensazione cantonale all’altra, a causa di cambiamento di domicilio, può avere luogo in ogni tempo. L’Ufficio federale può consentire eccezioni in casi motivati.
 
-Art. 120
+### II. Cassa competente a fissare e a pagare le rendite
 
-Disposizioni particolari
+###### Art. 122[^371] Rendite ordinarie in Svizzera
 
-1 Gli agricoltori e le organizzazioni agricole, membri di un’associazione fondatrice,
+<sup>1</sup> Le rendite sono fissate e pagate dalla cassa di compensazione che, al verificarsi dell’evento assicurato, era competente a riscuotere i contributi. Se più casse di compensazione erano contemporaneamente competenti, il beneficiario della rendita designerà la cassa che dovrà fissare e pagare la rendita.
 
-possono, a loro scelta, affiliarsi alla cassa cantonale di compensazione o alla cassa di
-compensazione professionale. Si dovranno però in ogni caso regolare i conti con la
-cassa di compensazione del Cantone di domicilio, quando si tratti di contributi di
-salariati agricoli per salari dei quali deve essere versato un contributo particolare in
-conformità della legge federale del 20 giugno 1952367 sugli assegni familiari
-nell’agricoltura (LAF) 368.369
-2 Se un’azienda cantonale o comunale, membro di un’associazione fondatrice, forma
+<sup>2</sup> Se il beneficiario della rendita è ancora tenuto a pagare i contributi in qualità di persona esercitante un’attività lucrativa indipendente, la rendita sarà pagata dalla cassa di compensazione competente a riscuotere i contributi.
 
-una parte dell’amministrazione cantonale o comunale senza essere giuridicamente
-indipendente, il Cantone o il Comune può decidere di affiliare l’azienda alla cassa
-cantonale di compensazione o alla cassa di compensazione professionale.
-3 È riservata in ogni caso la competenza delle casse di compensazione della Confe-
+<sup>3</sup> I beneficiari di rendite, che ricevono da un datore di lavoro prestazioni periodiche d’assicurazione o di previdenza, possono tuttavia optare per la cassa di compensazione cui è affiliato il datore di lavoro, se costui versa la rendita congiuntamente alle prestazioni assicurative o previdenziali.
 
-derazione.
+###### Art. 123[^372] Rendite ordinarie all’estero
 
-364
-365
-366
-367
-368
-369
+<sup>1</sup> Gli aventi diritto che abitano all’estero ricevono le loro rendite dalla Cassa svizzera di compensazione. L’Ufficio federale può consentire eccezioni per i membri di comunità religiose che abitano all’estero.
 
-Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2824).
-Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951
-(RU 1951 392).
-RS 836.1
-Nuova denominazione giusta il n. I dell’O del 27 mag. 1981, in vigore dal 1° lug. 1981
-(RU 1981 538).
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420) .
+<sup>2</sup> L’Ufficio federale regola la questione della competenza a pagare le rendite agli aventi diritto che rientrano in Svizzera dopo il verificarsi dell’evento assicurato.
 
-63
+###### Art. 124[^373] Rendite straordinarie
 
-831.101
-Art. 121
+La cassa cantonale di compensazione del Cantone di domicilio del richiedente è competente per ricevere ed esaminare le domande di rendita, nonché per pagare le rendite straordinarie.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 125[^374] Passaggio da una cassa all’altra
 
-Passaggio da una cassa all’altra
+Un cambiamento della cassa di compensazione competente a pagare le rendite ha luogo soltanto:
 
-1 Il passaggio da una cassa all’altra è ammesso soltanto quando più non si avverano
+- a. quando il datore di lavoro che versa la rendita è affiliato a un’altra cassa di compensazione;
+- b. quando il beneficiario trasferisce il domicilio dalla Svizzera all’estero o dall’estero in Svizzera;
+- c. quando il beneficiario d’una rendita straordinaria[^375], versata da una cassa cantonale di compensazione, trasferisce il domicilio in un altro Cantone;
+- d.[^376] quando un avente diritto alla rendita beneficia di prestazioni complementari e se l’Ufficio federale ha autorizzato le competenti casse di compensazione a procedere al cambiamento.
 
-le condizioni dell’affiliazione alla cassa di compensazione fino allora competente.
-2 L’ammissione a un’associazione fondatrice non può giustificare l’affiliazione alla
+###### Art. 125<sup>bis</sup>[^377] Assegno per grandi invalidi
 
-cassa di compensazione professionale di essa, se l’ammissione è avvenuta esclusivamente a tale fine e non può essere provato che esiste altro interesse particolare che
-giustifichi l’appartenenza all’associazione.
-3 Se l’acquisto della qualità di membro di un’associazione professionale implica il
-
-passaggio da una cassa all’altra, la nuova cassa di compensazione è tenuta a darne
-comunicazione alla cassa di compensazione cui il membro era affiliato.
-4 Se cessa, a causa della perdita della qualità di membro di una associazione fonda-
-
-trice, la competenza di una cassa di compensazione professionale, questa è tenuta a
-darne comunicazione alla cassa di compensazione del Cantone di domicilio dell’exmembro dell’associazione.
-5 Il passaggio da una cassa di compensazione all’altra può avvenire soltanto alla fine
-
-di ogni anno. Tuttavia, il passaggio da una cassa di compensazione cantonale all’altra, a causa di cambiamento di domicilio, può avere luogo in ogni tempo. L’Ufficio
-federale può consentire eccezioni in casi motivati.
-
-II. Cassa competente a fissare e a pagare le rendite
-Art. 122370
-
-Rendite ordinarie in Svizzera
-
-1 Le rendite sono fissate e pagate dalla cassa di compensazione che, al verificarsi
-
-dell’evento assicurato, era competente a riscuotere i contributi. Se più casse di compensazione erano contemporaneamente competenti, il beneficiario della rendita
-designerà la cassa che dovrà fissare e pagare la rendita.
-2 Se il beneficiario della rendita è ancora tenuto a pagare i contributi in qualità di
-
-persona esercitante un’attività lucrativa indipendente, la rendita sarà pagata dalla
-cassa di compensazione competente a riscuotere i contributi.
-3 I beneficiari di rendite, che ricevono da un datore di lavoro prestazioni periodiche
-
-d’assicurazione o di previdenza, possono tuttavia optare per la cassa di compensazione cui è affiliato il datore di lavoro, se costui versa la rendita congiuntamente alle
-prestazioni assicurative o previdenziali.
-
-370
-
-64
-
-Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951
-(RU 1951 392).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-Art. 123371
-
-831.101
-
-Rendite ordinarie all’estero
-
-1 Gli aventi diritto che abitano all’estero ricevono le loro rendite dalla Cassa svizzera
-
-di compensazione. L’Ufficio federale può consentire eccezioni per i membri di
-comunità religiose che abitano all’estero.
-2 L’Ufficio federale regola la questione della competenza a pagare le rendite agli
-
-aventi diritto che rientrano in Svizzera dopo il verificarsi dell’evento assicurato.
-Art. 124372
-
-Rendite straordinarie
-
-La cassa cantonale di compensazione del Cantone di domicilio del richiedente è
-competente per ricevere ed esaminare le domande di rendita, nonché per pagare le
-rendite straordinarie.
-Art. 125373
-
-Passaggio da una cassa all’altra
-
-Un cambiamento della cassa di compensazione competente a pagare le rendite ha
-luogo soltanto:
-a.
-
-quando il datore di lavoro che versa la rendita è affiliato a un’altra cassa di
-compensazione;
-
-b.
-
-quando il beneficiario trasferisce il domicilio dalla Svizzera all’estero o
-dall’estero in Svizzera;
-
-c.
-
-quando il beneficiario d’una rendita straordinaria374, versata da una cassa
-cantonale di compensazione, trasferisce il domicilio in un altro Cantone;
-
-d.375 quando un avente diritto alla rendita beneficia di prestazioni complementari
-e se l’Ufficio federale ha autorizzato le competenti casse di compensazione a
-procedere al cambiamento.
-Art. 125bis 376 Assegno per grandi invalidi
 L’assegno per grandi invalidi è stabilito e pagato dalla cassa di compensazione competente per il versamento della rendita di vecchiaia all’avente diritto.
 
-371
-372
-373
-374
-375
-376
+###### Art. 125<sup>ter</sup>[^378] Accrediti per compiti assistenziali
 
-Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951
-(RU 1951 392).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Nuovo testo giusta il n. I del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957
-(RU 1957 422).
-Nuova denominazione giusta il n. II del DCF del 5 feb. 1960, in vigore dal 1° gen. 1960
-(RU 1960 242).
-Introdotta dal n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
-Introdotto dal n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+La cassa cantonale di compensazione del Cantone di domicilio della persona assistita è competente per determinare gli accrediti per compiti assistenziali e iscriverli nel conto individuale della persona che prodiga le cure.
 
-65
+### III. Disposizioni comuni
 
-831.101
+###### Art. 126 Disposizioni particolari
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+Se dall’affiliazione di tutto un gruppo professionale dell’industria a domicilio a una cassa di compensazione deriva una sensibile semplificazione amministrativa e una migliore applicazione dell’assicurazione, il DFI può obbligare una cassa di compensazione a riscuotere i contributi e a pagare le rendite per tutti i membri di questo gruppo professionale.
 
-Art. 125ter 377 Accrediti per compiti assistenziali
-La cassa cantonale di compensazione del Cantone di domicilio della persona assistita è competente per determinare gli accrediti per compiti assistenziali e iscriverli
-nel conto individuale della persona che prodiga le cure.
+###### Art. 127[^379]
 
-III. Disposizioni comuni
-Art. 126
+## G. Compiti delle casse di compensazione
 
-Disposizioni particolari
+###### Art. 128[^380]
 
-Se dall’affiliazione di tutto un gruppo professionale dell’industria a domicilio a una
-cassa di compensazione deriva una sensibile semplificazione amministrativa e una
-migliore applicazione dell’assicurazione, il DFI può obbligare una cassa di compensazione a riscuotere i contributi e a pagare le rendite per tutti i membri di questo
-gruppo professionale.
-Art. 127378
+###### Art. 129 Controllo dell’assoggettamento di tutte le persone tenute a pagare i contributi
 
-G. Compiti delle casse di compensazione
-Art. 128379
-Art. 129
+<sup>1</sup> Le casse di compensazione professionali hanno l’obbligo di notificare l’affiliazione delle persone tenute al pagamento dei contributi alla cassa di compensazione del Cantone dove la persona assoggettata al pagamento dei contributi ha eletto domicilio. L’Ufficio federale regola la procedura di notifica.[^381]
 
-Controllo dell’assoggettamento di tutte le persone tenute a pagare i
-contributi
+<sup>2</sup> L’Ufficio federale può prescrivere alle casse di compensazione cantonali controlli particolari dell’assoggettamento di tutte le persone tenute a pagare i contributi conformemente all’articolo 63 capoverso 2 LAVS.
 
-1 Le casse di compensazione professionali hanno l’obbligo di notificare l’affiliazione
-delle persone tenute al pagamento dei contributi alla cassa di compensazione del
-Cantone dove la persona assoggettata al pagamento dei contributi ha eletto domicilio. L’Ufficio federale regola la procedura di notifica.380
-2 L’Ufficio federale può prescrivere alle casse di compensazione cantonali controlli
+###### Art. 130[^382] Condizioni per l’assegnazione di altri compiti
 
-particolari dell’assoggettamento di tutte le persone tenute a pagare i contributi conformemente all’articolo 63 capoverso 2 LAVS.
-Art. 130381
+<sup>1</sup>
 
-Condizioni per l’assegnazione di altri compiti
+I Cantoni e le associazioni professionali fondatrici possono affidare alle casse di compensazione:
 
-1 I Cantoni e le associazioni professionali fondatrici possono affidare alle casse di
+- a. compiti inerenti all’assicurazione sociale;
+- b. compiti che servono alla previdenza professionale e sociale;
+- c. compiti che servono alla formazione e al perfezionamento professionale; oppure
+- d. ulteriori compiti senza scopo di lucro che vanno a beneficio dei Cantoni o delle associazioni professionali fondatrici.[^383]
 
-compensazione:
-a.
-377
-378
-379
-380
+<sup>2</sup> L’assegnazione di questi compiti non deve pregiudicare la regolare applicazione dell’assicurazione per la vecchiaia e per i superstiti.
 
-compiti inerenti all’assicurazione sociale;
+###### Art. 131[^384] Procedura per l’assegnazione di altri compiti
 
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Nuovo testo giusta il n. I dell’O del 7 dic. 1981, in vigore dal 1° gen. 1982
-(RU 1981 2042).
-381 Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2338).
+<sup>1</sup> I Cantoni e le associazioni fondatrici, che intendono affidare altri compiti alle loro casse di compensazione, devono presentare domanda scritta all’Ufficio federale, precisando i nuovi compiti e i provvedimenti organizzativi previsti.
 
-66
+<sup>1bis</sup> I Cantoni che intendono affidare altri compiti a tutte le casse di compensazione attive sul loro territorio devono presentare un’unica domanda scritta all’Ufficio federale, precisando i nuovi compiti e i provvedimenti organizzativi previsti.[^385]
 
-Assicurazione per la vecchiaia e per i superstiti. O
+<sup>2</sup> L’Ufficio federale decide le domande. Esso può sottoporre a determinate condizioni l’autorizzazione d’affidare altri compiti alle casse di compensazione.
 
-831.101
+<sup>3</sup> L’Ufficio federale può revocare l’autorizzazione se, più tardi, risulta che il conferimento di questi nuovi compiti pregiudica la regolare applicazione dell’assicurazione per la vecchiaia e per i superstiti.
 
-b.
+###### Art. 132 Disposizioni particolari
 
-compiti che servono alla previdenza professionale e sociale;
+<sup>1</sup> Le casse di compensazione ricevono un’indennità per l’adempimento dei compiti loro assegnati. Per coprire le spese di amministrazione derivanti dall’adempimento di tali compiti non possono essere impiegati né i contributi per le spese di amministrazione né i sussidi per le spese di amministrazione prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti secondo l’articolo 69 LAVS.[^386]
 
-c.
+<sup>2</sup> Le revisioni delle casse conformemente all’articolo 68 capoverso 1 LAVS devono essere estese anche agli altri compiti affidati alle casse, per quanto ciò sia necessario per la revisione della cassa di compensazione relativa all’applicazione dell’assicurazione per la vecchiaia e i superstiti. Se parte di questi compiti è stata affidata a un datore di lavoro, il controllo dei datori di lavoro conformemente all’articolo 68 capoverso 2 LAVS si estende pure all’adempimento di tali compiti.
 
-compiti che servono alla formazione e al perfezionamento professionale; oppure
+###### Art. 132<sup>bis</sup>[^387] Esecuzione tramite terzi di compiti incombenti alle casse di compensazione
 
-d.
+<sup>1</sup> L’autorizzazione per l’esecuzione di determinati compiti spettanti alle casse di compensazione tramite terzi, previste all’articolo 63 capoverso 5 LAVS, è rilasciata dall’Ufficio federale.
 
-ulteriori compiti senza scopo di lucro che vanno a beneficio dei Cantoni o
-delle associazioni professionali fondatrici.382
+<sup>2</sup> La domanda deve essere presentata dal Cantone o dall’associazione fondatrice e deve descrivere con esattezza i compiti da eseguire, i provvedimenti da prendere in vista del mantenimento dell’obbligo del segreto e della custodia degli atti e enunciare i principi determinanti la rimunerazione per l’adempimento dei compiti.
 
-2 L’assegnazione di questi compiti non deve pregiudicare la regolare applicazione
+<sup>3</sup> L’Ufficio federale può revocare l’autorizzazione se l’esecuzione dei compiti tramite terzi ostacola o compromette l’applicazione regolare dell’assicurazione per la vecchiaia e per i superstiti.
 
-dell’assicurazione per la vecchiaia e per i superstiti.
-Art. 131383
+###### Art. 132<sup>ter</sup>[^388] Emolumenti
 
-Procedura per l’assegnazione di altri compiti
+<sup>1</sup> Le informazioni fornite dall’UCC, dalle casse di compensazione e dalle loro agenzie agli assicurati o alle persone soggette all’obbligo contributivo sono per principio gratuite.
 
-1 I Cantoni e le associazioni fondatrici, che intendono affidare altri compiti alle loro
+<sup>2</sup> Se per poter fornire queste informazioni sono necessarie ricerche speciali o altri lavori che implicano delle spese, si può percepire un emolumento, applicando per analogia l’articolo 16 dell’ordinanza del 10 settembre 1969[^389] sulle tasse e spese nella procedura amministrativa.
 
-casse di compensazione, devono presentare domanda scritta all’Ufficio federale, precisando i nuovi compiti e i provvedimenti organizzativi previsti.
-1bis I Cantoni che intendono affidare altri compiti a tutte le casse di compensazione
-attive sul loro territorio devono presentare un’unica domanda scritta all’Ufficio
-federale, precisando i nuovi compiti e i provvedimenti organizzativi previsti.384
-2 L’Ufficio federale decide le domande. Esso può sottoporre a determinate condizioni l’autorizzazione d’affidare altri compiti alle casse di compensazione.
-3 L’Ufficio federale può revocare l’autorizzazione se, più tardi, risulta che il conferimento di questi nuovi compiti pregiudica la regolare applicazione dell’assicurazione per la vecchiaia e per i superstiti.
+## H. Numero d’assicurato[^390]
 
-Art. 132
+### I. Caratteristiche e assegnazione[^391]
 
-Disposizioni particolari
-
-1 Le casse di compensazione ricevono un’indennità per l’adempimento dei compiti
-
-loro assegnati. Per coprire le spese di amministrazione derivanti dall’adempimento
-di tali compiti non possono essere impiegati né i contributi per le spese di amministrazione né i sussidi per le spese di amministrazione prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti secondo l’articolo 69
-LAVS.385
-2 Le revisioni delle casse conformemente all’articolo 68 capoverso 1 LAVS devono
-
-essere estese anche agli altri compiti affidati alle casse, per quanto ciò sia necessario
-per la revisione della cassa di compensazione relativa all’applicazione dell’assicurazione per la vecchiaia e i superstiti. Se parte di questi compiti è stata affidata a un
-datore di lavoro, il controllo dei datori di lavoro conformemente all’articolo 68
-capoverso 2 LAVS si estende pure all’adempimento di tali compiti.
-
-382
-
-Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5183).
-383 Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966
-(RU 1965 1019).
-384 Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
-385 Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5183).
-
-67
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Art. 132bis 386 Esecuzione tramite terzi di compiti incombenti alle casse di compensazione
-1 L’autorizzazione per l’esecuzione di determinati compiti spettanti alle casse di
-
-compensazione tramite terzi, previste all’articolo 63 capoverso 5 LAVS, è rilasciata
-dall’Ufficio federale.
-2 La domanda deve essere presentata dal Cantone o dall’associazione fondatrice e
-
-deve descrivere con esattezza i compiti da eseguire, i provvedimenti da prendere in
-vista del mantenimento dell’obbligo del segreto e della custodia degli atti e enunciare i principi determinanti la rimunerazione per l’adempimento dei compiti.
-3 L’Ufficio federale può revocare l’autorizzazione se l’esecuzione dei compiti tramite terzi ostacola o compromette l’applicazione regolare dell’assicurazione per la
-vecchiaia e per i superstiti.
-
-Art. 132ter 387 Emolumenti
-1 Le informazioni fornite dall’UCC, dalle casse di compensazione e dalle loro agen-
-
-zie agli assicurati o alle persone soggette all’obbligo contributivo sono per principio
-gratuite.
-2 Se per poter fornire queste informazioni sono necessarie ricerche speciali o altri
-
-lavori che implicano delle spese, si può percepire un emolumento, applicando per
-analogia l’articolo 16 dell’ordinanza del 10 settembre 1969388 sulle tasse e spese
-nella procedura amministrativa.
-
-H. Numero d’assicurato389
-I. Caratteristiche e assegnazione390
-Art. 133391
-
-Numero d’assicurato
+###### Art. 133[^392] Numero d’assicurato
 
 Il numero d’assicurato ha 13 cifre. Esso si compone di:
 
-386
-387
-388
-389
+- a. un codice nazionale a tre cifre per la Svizzera (756);
+- b. un numero a nove cifre impiegato esclusivamente per una determinata persona figurante nel registro dell’AVS, ma che non permette di risalire alla sua identità;
+- c. un numero di controllo.
 
-a.
+###### Art. 133<sup>bis</sup>[^393] Assegnazione
 
-un codice nazionale a tre cifre per la Svizzera (756);
+<sup>1</sup> L’assegnazione del numero d’assicurato è di competenza dell’UCC.
 
-b.
+<sup>2</sup>
 
-un numero a nove cifre impiegato esclusivamente per una determinata persona figurante nel registro dell’AVS, ma che non permette di risalire alla sua
-identità;
+Il numero d’assicurato è assegnato in modo automatizzato non appena:
 
-c.
+- a. è comunicata la documentazione di una nascita nella banca dati elettronica centrale Infostar; oppure
+- b.
+  la Segreteria di Stato della migrazione[^394] ha comunicato i dati di cui all’articolo 13 capoverso 1 lettera a dell’ordinanza SIMIC del 12 aprile 2006[^395], necessari per la corretta assegnazione del numero da parte dell’UCC, relativi a:
+  - 1. persone cui è stato rilasciato per la prima volta un permesso di dimora di durata superiore a quattro mesi (settore degli stranieri),
+  - 2. persone che dimorano in Svizzera (settore dell’asilo).
 
-un numero di controllo.
+<sup>3</sup> In tutti gli altri casi, l’UCC assegna il numero d’assicurato non appena può escludere, in base ai dati che gli sono stati comunicati, che una persona abbia già un numero d’assicurato e dispone dei necessari dati personali.
 
-Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-Introdotto dal n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1279).
-RS 172.041.0
-Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007
-(RU 2007 5271).
-390 Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-391 Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007
-(RU 2007 5271).
+<sup>4</sup>
 
-68
+L’UCC può esigere i dati seguenti:
 
-Assicurazione per la vecchiaia e per i superstiti. O
+- a. cognome;
+- b. cognome prima del matrimonio;
+- c. nomi;
+- d. sesso;
+- e. data di nascita;
+- f. luogo di nascita;
+- g. cittadinanza;
+- h. vecchio numero d’assicurato;
+- i. cognomi e nomi dei genitori;
+- j.[^396] data del decesso.
 
-831.101
+<sup>5</sup> Prima di assegnare il numero, l’UCC può confrontare i dati di vari servizi ed istituzioni tenuti o autorizzati ad utilizzare sistematicamente il numero d’assicurato.
 
-Art. 133bis 392 Assegnazione
-1 L’assegnazione del numero d’assicurato è di competenza dell’UCC.
-2 Il numero d’assicurato è assegnato in modo automatizzato non appena:
+<sup>6</sup> Se i dati personali comunicati non bastano per assegnare il numero d’assicurato, l’UCC e il servizio o l’istituzione interessati si accordano sugli ulteriori dati da fornire. Se non si giunge a un’intesa, l’UCC stabilisce quali ulteriori dati debbano essere comunicati. Nel farlo tiene in considerazione il probabile onere amministrativo.
 
-a.
+###### Art. 134[^397]
 
-è comunicata la documentazione di una nascita nella banca dati elettronica
-centrale Infostar; oppure
+### II. Utilizzazione sistematica del numero d’assicurato al di fuori dell’AVS[^398]
 
-b.
+###### Art. 134<sup>bis</sup>[^399] Utilizzazione sistematica del numero d’assicurato
 
-la Segreteria di Stato della migrazione393 ha comunicato i dati di cui
-all’articolo 13 capoverso 1 lettera a dell’ordinanza SIMIC del 12 aprile
-2006394, necessari per la corretta assegnazione del numero da parte
-dell’UCC, relativi a:
-1. persone cui è stato rilasciato per la prima volta un permesso di dimora
-di durata superiore a quattro mesi (settore degli stranieri),
-2. persone che dimorano in Svizzera (settore dell’asilo).
+Per utilizzazione sistematica del numero d’assicurato si intende la raccolta in forma strutturata di dati personali tra i quali figura il numero a nove cifre di cui all’articolo 133 lettera b.
 
-3 In tutti gli altri casi, l’UCC assegna il numero d’assicurato non appena può esclu-
+###### Art. 134<sup>ter</sup>[^400] Annuncio dell’utilizzazione sistematica del numero d’assicurato
 
-dere, in base ai dati che gli sono stati comunicati, che una persona abbia già un
-numero d’assicurato e dispone dei necessari dati personali.
-4 L’UCC può esigere i dati seguenti:
+<sup>1</sup> L’utilizzazione sistematica del numero d’assicurato deve essere annunciata all’UCC mediante l’apposito modulo. Gli annunci collettivi per i servizi che tengono i registri di cui all’articolo 2 capoverso 2 della legge del 23 giugno 2006[^401] sull’armonizzazione dei registri (LArm) e per i fornitori di prestazioni secondo la LAMal[^402] devono essere effettuati rispettando le prescrizioni formali dell’UCC.
 
-a.
+<sup>2</sup>
 
-cognome;
+Sul modulo vanno indicati:
 
-b.
+- a. la base legale per l’utilizzazione sistematica del numero d’assicurato;
+- b. una persona di contatto.
 
-cognome prima del matrimonio;
+<sup>3</sup> L’UCC pubblica su Internet l’elenco dei servizi e delle istituzioni che utilizzano sistematicamente il numero d’assicurato (servizi e istituzioni annunciati).
 
-c.
+###### Art. 134<sup>quater</sup>[^403] Comunicazione e verifica del numero d’assicurato
 
-nomi;
+<sup>1</sup> L’UCC comunica il numero d’assicurato a Infostar, SIMIC, E-VERA e Ordipro subito dopo la sua assegnazione, mediante procedura elettronica automatizzata.[^404]
 
-d.
+<sup>2</sup> Elabora una procedura standard che consenta la comunicazione e la verifica del numero d’assicurato per interi complessi di dati.
 
-sesso;
+<sup>3</sup> Può mettere a disposizione dei servizi e delle istituzioni annunciati un sistema di ricerca elettronico.
 
-e.
+<sup>4</sup> Può approntare ulteriori soluzioni tecniche per garantire la comunicazione e la verifica del numero. A tal fine può collaborare con i servizi e le istituzioni annunciati.
 
-data di nascita;
+<sup>5</sup> Per la comunicazione o la verifica del numero possono essere confrontati i dati di servizi e istituzioni tenuti o autorizzati a utilizzare sistematicamente il numero.
 
-f.
+<sup>6</sup> In casi individuali, il numero d’assicurato è comunicato e verificato su richiesta.
 
-luogo di nascita;
+###### Art. 134<sup>quinquies</sup>[^405] Misure di garanzia
 
-g.
+<sup>1</sup> Quando procedono al primo e completo aggiornamento delle loro collezioni di dati elettroniche, i servizi che tengono i registri di cui all’articolo 2 LArm[^406] e gli assicuratori secondo l’articolo 11 LAMal[^407] sono autorizzati a registrare il numero d’assicurato soltanto se questo è stato comunicato loro mediante una delle procedure di cui all’articolo 134<sup>quater</sup> capoversi 2 o 4.
 
-cittadinanza;
+<sup>2</sup> Sono inoltre tenuti a far verificare periodicamente dall’UCC la correttezza di tutti i numeri d’assicurato e dei relativi dati personali registrati nelle loro collezioni di dati.
 
-h.
+<sup>3</sup> Se suppone che un servizio o un’istituzione non utilizzi il numero d’assicurato corretto, l’UCC ordina una verifica.
 
-vecchio numero d’assicurato;
+###### Art. 134<sup>sexies</sup>[^408] Obbligo di pagare emolumenti
 
-i.
+<sup>1</sup> I servizi e le istituzioni annunciati versano emolumenti all’UCC per la comunicazione e la verifica del numero d’assicurato secondo l’articolo 134<sup>quater</sup> capoversi 2–4.
 
-cognomi e nomi dei genitori;
+<sup>2</sup>
 
-j.395 data del decesso.
-5 Prima di assegnare il numero, l’UCC può confrontare i dati di vari servizi ed
+L’UCC non riscuote emolumenti, se il numero d’assicurato è utilizzato sistematicamente:
 
-istituzioni tenuti o autorizzati ad utilizzare sistematicamente il numero d’assicurato.
-6 Se i dati personali comunicati non bastano per assegnare il numero d’assicurato,
+- a. da un servizio della Confederazione;
+- b. da organi intercantonali o da servizi cantonali o comunali in applicazione della legislazione federale, se quest’ultima prescrive o autorizza l’utilizzazione sistematica del numero;
+- c. da un organo esecutivo, di controllo o di vigilanza dell’assicurazione sociale cantonale;
+- d. da servizi e istituzioni annunciati e ciò è nell’interesse dell’AVS o dell’adempimento dei compiti dell’UCC nell’ambito dell’assicurazione per l’invalidità.
 
-l’UCC e il servizio o l’istituzione interessati si accordano sugli ulteriori dati da
-fornire. Se non si giunge a un’intesa, l’UCC stabilisce quali ulteriori dati debbano
-essere comunicati. Nel farlo tiene in considerazione il probabile onere amministrativo.
-392
+<sup>3</sup>
 
-Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007, il cpv. 2 entra in
-vigore il 1° lug. 2008 (RU 2007 5271).
-393 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle publicazioni ufficiali (RU 2004 4937), con effetto dal
-1° gen. 2015.
-394 RS 142.513
-395 Introdotta dal n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+Un interesse ai sensi del capoverso 2 lettera d sussiste in particolare nel caso:
 
-69
+- a.
+  degli organi esecutivi, di controllo e di vigilanza:
+  - 1. dell’assicurazione per l’invalidità secondo la LAI[^409],
+  - 2. dell’ordinamento delle prestazioni complementari secondo la legge federale del 19 marzo 1965[^410] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
+  - 3. dell’ordinamento delle indennità per perdita di guadagno secondo la legge del 25 settembre 1952[^411] sulle indennità di perdita di guadagno,
+  - 4. dell’ordinamento degli assegni familiari nell’agricoltura secondo la LAF[^412],
+  - 5. dell’assicurazione contro la disoccupazione secondo la legge del 25 giugno 1982[^413] sull’assicurazione contro la disoccupazione,
+  - 6. dell’assicurazione contro gli infortuni secondo la legge federale del 20 marzo 1981[^414] sull’assicurazione contro gli infortuni,
+  - 7. dell’assicurazione malattie secondo la LAMal[^415],
+  - 8. dell’assicurazione militare secondo la legge federale del 19 giugno 1992[^416] sull’assicurazione militare,
+  - 9. della previdenza professionale, se gli organi esecutivi sono soggetti agli obblighi d’annuncio di cui agli articoli 24*a*–*c* della legge federale del 17 dicembre 1993[^417] sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità;
+- b. del fondo di garanzia di cui all’articolo 56 della legge federale del 25 giugno 1982[^418] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità;
+- c. delle autorità fiscali cantonali;
+- d. degli istituti di formazione frequentati in maggioranza da persone soggette all’obbligo di contribuzione AVS.
 
-831.101
+###### Art. 134<sup>septies</sup>[^419] Emolumenti
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>1</sup>
 
-Art. 134396
+Per la comunicazione e la verifica dei numeri d’assicurato secondo l’articolo 134<sup>quater</sup> capoversi 2 o 4 sono riscossi i seguenti emolumenti:
 
-II.
-Utilizzazione sistematica del numero d’assicurato al di fuori dell’AVS397
-Art. 134bis 398 Utilizzazione sistematica del numero d’assicurato
-Per utilizzazione sistematica del numero d’assicurato si intende la raccolta in forma
-strutturata di dati personali tra i quali figura il numero a nove cifre di cui all’articolo 133 lettera b.
-Art. 134ter 399 Annuncio dell’utilizzazione sistematica del numero d’assicurato
-1 L’utilizzazione sistematica del numero d’assicurato deve essere annunciata
-all’UCC mediante l’apposito modulo. Gli annunci collettivi per i servizi che tengono
-i registri di cui all’articolo 2 capoverso 2 della legge del 23 giugno 2006400
-sull’armonizzazione dei registri (LArm) e per i fornitori di prestazioni secondo la
-LAMal401 devono essere effettuati rispettando le prescrizioni formali dell’UCC.
-2 Sul modulo vanno indicati:
+- a. un importo forfettario di 800 franchi per ogni complesso di dati da trattare separatamente;
+- b. 1 centesimo per ogni numero d’assicurato per l’esecuzione del confronto tra dati interamente automatizzato;
+- c. 5 franchi per ogni numero d’assicurato che richiede accertamenti particolari.
 
-a.
+<sup>2</sup> Per l’accesso al sistema di ricerca di cui all’articolo 134<sup>quater</sup> capoverso 3 è riscosso un emolumento annuo di 1200 franchi.
 
-la base legale per l’utilizzazione sistematica del numero d’assicurato;
+###### Art. 134<sup>octies</sup>[^420] Ordinanza generale sugli emolumenti
 
-b.
+Per quanto la presente ordinanza non preveda disposizioni particolari, sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^421] sugli emolumenti.
 
-una persona di contatto.
+## H<sup>bis</sup>. Certificato di assicurazione e conto individuale[^422]
 
-3 L’UCC pubblica su Internet l’elenco dei servizi e delle istituzioni che utilizzano
+###### Art. 135[^423]
 
-sistematicamente il numero d’assicurato (servizi e istituzioni annunciati).
-Art. 134quater 402
+###### Art. 135<sup>bis</sup>[^424] Certificato di assicurazione
 
-Comunicazione e verifica del numero d’assicurato
+<sup>1</sup> Ogni assicurato può esigere dalla cassa di compensazione competente il rilascio di un certificato di assicurazione. Questo contiene il numero d’assicurato, il cognome, i nomi e la data di nascita.
 
-1 L’UCC comunica il numero d’assicurato a Infostar, SIMIC, E-VERA e Ordipro
+<sup>2</sup> Se la cassa di compensazione chiede l’assegnazione di un numero d’assicurato, il certificato di assicurazione è rilasciato d’ufficio.
 
-subito dopo la sua assegnazione, mediante procedura elettronica automatizzata.403
-2 Elabora una procedura standard che consenta la comunicazione e la verifica del
+###### Art. 136[^425]
 
-numero d’assicurato per interi complessi di dati.
-3 Può mettere a disposizione dei servizi e delle istituzioni annunciati un sistema di
+###### Art. 137[^426] Conto individuale
 
-ricerca elettronico.
+Ogni cassa di compensazione tiene, sotto il numero d’assicurato, un conto individuale dei redditi da attività lucrative sui quali le sono stati versati contributi fino all’insorgenza del diritto a una rendita di vecchiaia.
 
-396
-397
-398
-399
-400
-401
-402
-403
+###### Art. 138[^427] Redditi da registrare
 
-70
+<sup>1</sup> Vanno registrati i redditi provenienti da un’attività lucrativa conformemente all’articolo 30<sup>ter</sup> capoverso 2 LAVS.[^428]
 
-Abrogato dal n. I dell’O del 7 nov. 2007, con effetto dal 1° lug. 2008 (RU 2007 5271).
-Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-Introdotto dal n. I dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I
-dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-RS 431.02
-RS 832.10
-Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007, il cpv. 2 entra in
-vigore il 1° gen. 2008 (RU 2007 5271).
-Nuovo testo giusta l’art 17 n. 2 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag.
-2019 (RU 2019 1089).
+<sup>2</sup> I redditi dei salariati il cui datore di lavoro non è tenuto a pagare i contributi come pure quelli delle persone che esercitano un’attività lucrativa indipendente e delle persone che non esercitano un’attività lucrativa, sono registrati solo nella misura in cui su essi sono stati pagati contributi.
 
-Assicurazione per la vecchiaia e per i superstiti. O
+<sup>3</sup> Quando un danno derivante dal mancato pagamento di contributi è stato risarcito in virtù dell’articolo 78 capoverso 1 LPGA o degli articoli 52 o 70 LAVS, i redditi dell’attività lucrativa sono iscritti nei conti individuali degli assicurati.[^429]
 
-831.101
+###### Art. 139[^430] Periodo di registrazione
 
-4 Può approntare ulteriori soluzioni tecniche per garantire la comunicazione e la
-verifica del numero. A tal fine può collaborare con i servizi e le istituzioni annunciati.
-5 Per la comunicazione o la verifica del numero possono essere confrontati i dati di
-servizi e istituzioni tenuti o autorizzati a utilizzare sistematicamente il numero.
-6 In casi individuali, il numero d’assicurato è comunicato e verificato su richiesta.
+Di regola, la registrazione nel conto individuale di un assicurato ha luogo una volta all’anno.
 
-Art. 134quinquies 404 Misure di garanzia
-1 Quando procedono al primo e completo aggiornamento delle loro collezioni di dati
+###### Art. 140[^431] Contenuto della registrazione
 
-elettroniche, i servizi che tengono i registri di cui all’articolo 2 LArm405 e gli assicuratori secondo l’articolo 11 LAMal406 sono autorizzati a registrare il numero
-d’assicurato soltanto se questo è stato comunicato loro mediante una delle procedure
-di cui all’articolo 134quater capoversi 2 o 4.
-2 Sono inoltre tenuti a far verificare periodicamente dall’UCC la correttezza di tutti i
+<sup>1</sup>
 
-numeri d’assicurato e dei relativi dati personali registrati nelle loro collezioni di dati.
-3 Se suppone che un servizio o un’istituzione non utilizzi il numero d’assicurato
+La registrazione comprende:
 
-corretto, l’UCC ordina una verifica.
-Art. 134sexies 407
+- a. il numero dell’assicurato;
+- b.[^432] il numero d’identificazione delle imprese, il numero amministrativo o il numero di conteggio della persona tenuta a pagare i contributi che ha regolato il conto dei contributi con la cassa di compensazione o il numero d’assicurato del coniuge il cui reddito è stato ripartito;
+- c.[^433] un numero chiave indicante il genere di registrazione sul conto individuale;
+- d.[^434] l’anno di contribuzione e la durata contributiva in mesi;
+- e. il reddito annuo in franchi;
+- f.[^435] le indicazioni necessarie alla determinazione dell’importo dell’accredito per compiti assistenziali.
 
-Obbligo di pagare emolumenti
+<sup>2</sup> Le iscrizioni nei conti individuali sono riportate su un elenco e annunciate all’UCC ogni mese nell’anno successivo al periodo di conteggio, la prima volta entro il 31 marzo e l’ultima volta entro il 31 ottobre.[^436]
 
-1 I servizi e le istituzioni annunciati versano emolumenti all’UCC per la comuni-
+###### Art. 140<sup>bis</sup>[^437] Registrazione del reddito da attività dipendente
 
-cazione e la verifica del numero d’assicurato secondo l’articolo 134quater capoversi 2–4.
-2 L’UCC non riscuote emolumenti, se il numero d’assicurato è utilizzato sistematicamente:
+<sup>1</sup> Se le condizioni di cui all’articolo 30<sup>ter</sup> capoverso 3 lettera b LAVS sono adempiute, la cassa di compensazione, previa richiesta scritta della persona assicurata, registra il reddito da attività dipendente sotto l’anno in cui l’attività è stata esercitata. La richiesta può essere inoltrata fino all’insorgere del caso assicurativo.
 
-a.
+<sup>2</sup> La cassa di compensazione si pronuncia mediante decisione.
 
-da un servizio della Confederazione;
+###### Art. 141 Estratti di conti
 
-b.
+<sup>1</sup> L’assicurato ha il diritto di esigere da ogni cassa di compensazione che tiene per lui un conto individuale un estratto delle registrazioni ivi fatte, con indicazione degli eventuali datori di lavoro. L’estratto di conto è rilasciato gratuitamente.[^438]
 
-da organi intercantonali o da servizi cantonali o comunali in applicazione
-della legislazione federale, se quest’ultima prescrive o autorizza l’utilizzazione sistematica del numero;
+<sup>1bis</sup> L’assicurato può chiedere inoltre alla cassa di compensazione competente per la riscossione dei contributi, o a un’altra cassa di compensazione, estratti di tutti i conti individuali tenuti per lui da ogni singola cassa di compensazione. Gli assicurati all’estero indirizzano la domanda alla Cassa svizzera di compensazione.[^439]
 
-c.
+<sup>2</sup> L’assicurato può chiedere alla cassa di compensazione una rettificazione dell’estratto entro 30 giorni dal ricevimento. La cassa di compensazione si pronuncia mediante decisione.[^440]
 
-da un organo esecutivo, di controllo o di vigilanza dell’assicurazione sociale
-cantonale;
+<sup>3</sup> Se non è domandato nessun estratto del conto o nessuna rettificazione, o se la richiesta di rettificazione è stata respinta, la rettificazione delle registrazioni fatte nel conto individuale può essere richiesta, al momento in cui si verifica l’evento assicurato, soltanto quando gli errori di registrazione siano evidenti o debitamente provati.[^441]
 
-d.
+## H<sup>ter</sup>.[^442] Sistemi d’informazione per l’esecuzione di convenzioni internazionali
 
-da servizi e istituzioni annunciati e ciò è nell’interesse dell’AVS o dell’adempimento dei compiti dell’UCC nell’ambito dell’assicurazione per
-l’invalidità.
+### I. Sistema d’informazione destinato alla determinazione delle prestazioni previste in virtù di convenzioni internazionali
 
-3 Un interesse ai sensi del capoverso 2 lettera d sussiste in particolare nel caso:
+###### Art. 141<sup>bis</sup> Scopo, competenza e registrazione dei dati
 
-a.
+<sup>1</sup> Il sistema d’informazione destinato alla determinazione delle prestazioni previste in virtù di convenzioni internazionali è finalizzato alla registrazione e al trattamento delle richieste di prestazioni nonché allo scambio dei relativi dati tra le istituzioni competenti e l’organismo di collegamento.
 
-404
-405
-406
-407
+<sup>2</sup> Il sistema d’informazione permette lo scambio elettronico di tutti i dati necessari per la determinazione delle prestazioni assicurative tra gli organi svizzeri nonché tra questi e quelli esteri.
 
-degli organi esecutivi, di controllo e di vigilanza:
+<sup>3</sup> Il sistema d’informazione è messo a disposizione dall’UCC.
 
-Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-RS 431.02
-RS 832.10
-Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+<sup>4</sup> Le casse di compensazione e gli uffici AI registrano nel sistema d’informazione tutti i dati prescritti per la determinazione delle prestazioni secondo gli atti giuridici dell’Unione europea menzionati nell’allegato II sezione A punti 1–4 e sezione B dell’Accordo del 21 giugno 1999[^443] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (atti giuridici dell’Unione europea), nella loro versione vincolante per la Svizzera, e secondo altre convenzioni internazionali.
 
-71
+<sup>5</sup> L’UCC può registrare tutti i dati nel sistema d’informazione. Le casse di compensazione e gli uffici AI possono registrare soltanto i dati che rientrano nel proprio ambito di competenza.
 
-831.101
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
+###### Art. 141<sup>ter</sup> Trattamento dei dati
 
-b.
+<sup>1</sup>
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+Nel sistema d’informazione destinato alla determinazione delle prestazioni previste in virtù di convenzioni internazionali sono registrati tutti i dati prescritti per la determinazione delle prestazioni secondo gli atti giuridici dell’Unione europea e secondo altre convenzioni internazionali, segnatamente:
 
-dell’assicurazione per l’invalidità secondo la LAI408,
-dell’ordinamento delle prestazioni complementari secondo la legge federale del 19 marzo 1965409 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
-dell’ordinamento delle indennità per perdita di guadagno secondo la
-legge del 25 settembre 1952410 sulle indennità di perdita di guadagno,
-dell’ordinamento degli assegni familiari nell’agricoltura secondo la
-LAF411,
-dell’assicurazione contro la disoccupazione secondo la legge del
-25 giugno 1982412 sull’assicurazione contro la disoccupazione,
-dell’assicurazione contro gli infortuni secondo la legge federale del
-20 marzo 1981413 sull’assicurazione contro gli infortuni,
-dell’assicurazione malattie secondo la LAMal414,
-dell’assicurazione militare secondo la legge federale del 19 giugno
-1992415 sull’assicurazione militare,
-della previdenza professionale, se gli organi esecutivi sono soggetti agli
-obblighi d’annuncio di cui agli articoli 24a–c della legge federale del
-17 dicembre 1993416 sul libero passaggio nella previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità;
+- a. dati sull’assicurato;
+- b. numero d’assicurato;
+- c. rischi assicurati;
+- d. dati sul reddito e sulle prestazioni assicurative;
+- e. dati sul percorso assicurativo e professionale.
 
-del fondo di garanzia di cui all’articolo 56 della legge federale del 25 giugno
-1982417 sulla previdenza professionale per la vecchiaia, i superstiti e
-l’invalidità;
+<sup>2</sup> L’UCC può trattare tutti i dati. Le casse di compensazione e gli uffici AI possono trattare soltanto i dati che rientrano nel proprio ambito di competenza.
 
-c.
+### II. Sistema d’informazione nell’ambito dell’assoggettamento assicurativo
 
-delle autorità fiscali cantonali;
+###### Art. 141<sup>quater</sup> Scopo, competenza e registrazione dei dati
 
-d.
+<sup>1</sup> Il sistema d’informazione nell’ambito dell’assoggettamento assicurativo è finalizzato alla determinazione della legislazione applicabile in adempimento di convenzioni internazionali e in applicazione degli articoli 1*a* e 2 LAVS e allo svolgimento dei relativi compiti amministrativi.
 
-degli istituti di formazione frequentati in maggioranza da persone soggette
-all’obbligo di contribuzione AVS.
+<sup>2</sup> Il sistema d’informazione permette lo scambio elettronico di tutti i dati necessari per la determinazione dell’assoggettamento assicurativo tra gli organi svizzeri nonché tra questi e quelli esteri.
 
-Art. 134septies 418 Emolumenti
-1 Per
+<sup>3</sup> Il sistema d’informazione è messo a disposizione dall’Ufficio federale.
 
-la comunicazione e la verifica dei numeri d’assicurato secondo l’articolo 134quater capoversi 2 o 4 sono riscossi i seguenti emolumenti:
-a.
+<sup>4</sup> Le casse di compensazione e l’organismo di collegamento registrano nel sistema d’informazione tutti i dati di loro competenza prescritti per la determinazione della legislazione applicabile secondo gli atti giuridici dell’Unione europea, secondo altre convenzioni internazionali e secondo gli articoli 1*a* e 2 LAVS.
 
-408
-409
+###### Art. 141<sup>quinquies</sup> Trattamento dei dati
 
-410
-411
-412
-413
-414
-415
-416
-417
-418
+<sup>1</sup>
 
-72
+Nel sistema d’informazione nell’ambito dell’assoggettamento assicurativo sono registrati i dati prescritti per la determinazione della legislazione applicabile secondo gli atti giuridici dell’Unione europea, secondo altre convenzioni internazionali e secondo gli articoli 1*a* e 2 LAVS, segnatamente dati concernenti:
 
-un importo forfettario di 800 franchi per ogni complesso di dati da trattare
-separatamente;
-RS 831.20
+- a. gli assicurati e i loro familiari;
+- b. i datori di lavoro degli assicurati e le imprese locali;
+- c. la durata e il tipo di attività.
 
-[RU 1965 535, 1969 120, 1971 32, 1972 2537 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017,
-1986 699, 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 685 n. I 5 701 n. I 6 3371 all. n. 9
-3453, 2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35].
-Vedi ora la LF del 6 ott. 2006 (RS 831.30).
+<sup>2</sup> Le casse di compensazione e l’organismo di collegamento possono trattare i dati nell’ambito dei loro compiti legali. I datori di lavoro e gli assicurati possono registrare e consultare i dati.
 
-RS 834.1
-RS 836.1
-RS 837.0
-RS 832.20
-RS 832.10
-RS 833.1
-RS 831.42
-RS 831.40
-Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+## J. Regolamento dei conti e dei pagamenti
 
-Assicurazione per la vecchiaia e per i superstiti. O
+### I. Regolamento dei conti e dei pagamenti con le casse di compensazione
 
-831.101
+###### Art. 142 Estensione
 
-b.
+<sup>1</sup> L’obbligo del regolamento dei pagamenti e dei conti si estende a tutti i contributi dovuti da chi è tenuto a pagarli sia come assicurato, sia come datore di lavoro; esso si estende anche ai contributi alle spese di amministrazione. I contributi devono, di regola, essere compensati con le rendite alle quali la persona tenuta a pagare i contributi aveva diritto durante il periodo di conteggio o con quelle che essa ha pagato ai suoi salariati nel corso di tale periodo. ...[^444]
 
-1 centesimo per ogni numero d’assicurato per l’esecuzione del confronto tra
-dati interamente automatizzato;
+<sup>2</sup> Se alla cassa di compensazione sono stati affidati altri compiti, nel senso dell’articolo 63 capoverso 4 LAVS, i contributi necessari per tale scopo e le prestazioni fatte possono, con il consenso dell’Ufficio federale, essere comprese nel conteggio, a condizione che ciò non complichi il regolamento dei conti.
 
-c.
+<sup>3</sup> ...[^445]
 
-5 franchi per ogni numero d’assicurato che richiede accertamenti particolari.
+###### Art. 143[^446] Forme di conteggio e iscrizione dei salari[^447]
 
-2 Per l’accesso al sistema di ricerca di cui all’articolo 134quater capoverso 3 è riscosso
+<sup>1</sup> Le casse di compensazione stabiliscono in quale forma, secondo l’articolo 36, i datori di lavoro devono allestire il conteggio. Esse mettono a disposizione dei datori di lavoro i necessari strumenti e, ove occorra, li aiutano a compilare la dichiarazione. È fatto salvo l’articolo 210.[^448]
 
-un emolumento annuo di 1200 franchi.
-Art. 134octies 419
+<sup>2</sup> I datori di lavoro devono iscrivere, in modo continuo, i salari e le altre indicazioni richieste per la tenuta dei conti individuali, nella misura in cui tali iscrizioni sono necessarie per i conteggi e per eseguire le verificazioni dei datori di lavoro.[^449]
 
-Ordinanza generale sugli emolumenti
+<sup>3</sup> I datori di lavoro dichiarano alle casse di compensazione i vantaggi valutabili in denaro derivanti dalle partecipazioni di collaboratore, secondo i tempi e i modi previsti dalle autorità fiscali, allegando copia delle attestazioni che devono inoltrare conformemente alle disposizioni dell’ordinanza del 27 giugno 2012[^450] sulle partecipazioni di collaboratore.[^451]
 
-Per quanto la presente ordinanza non preveda disposizioni particolari, sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004420 sugli emolumenti.
+###### Art. 144[^452] Controllo dei conti e dei pagamenti
 
-Hbis. Certificato di assicurazione e conto individuale421
-Art. 135422
-Art. 135bis 423 Certificato di assicurazione
-1 Ogni assicurato può esigere dalla cassa di compensazione competente il rilascio di
+La cassa di compensazione comunica a ogni persona tenuta a pagare i contributi e a regolare i conti con essa il relativo numero d’identificazione delle imprese o numero amministrativo, oppure le attribuisce un numero di conteggio. La cassa di compensazione tiene un registro di queste persone.
 
-un certificato di assicurazione. Questo contiene il numero d’assicurato, il cognome, i
-nomi e la data di nascita.
-2 Se la cassa di compensazione chiede l’assegnazione di un numero d’assicurato, il
+### II. ...
 
-certificato di assicurazione è rilasciato d’ufficio.
-Art. 136424
-Art. 137425
+###### Art. 145 e 146[^453]
 
-Conto individuale
+### III. Movimento di fondi delle casse di compensazione
 
-Ogni cassa di compensazione tiene, sotto il numero d’assicurato, un conto individuale dei redditi da attività lucrative sui quali le sono stati versati contributi fino
-all’insorgenza del diritto a una rendita di vecchiaia.
+###### Art. 147 Regola
 
-419
-420
-421
-422
-423
-424
-425
+<sup>1</sup> Il traffico dei pagamenti delle casse di compensazione deve essere fatto, per quanto possibile, mediante girata su un conto postale o bancario.[^454]
 
-Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-RS 172.041.1
-Introdotto dal n. I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta il n. I
-dell’O del 20 apr. 2016, in vigore dal 1° giu. 2016 (RU 2016 1317).
-Abrogato dal n. I dell’O del 7 nov. 2007, con effetto dal 1° lug. 2008 (RU 2007 5271).
-Introdotto dal n. I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta il n. I
-dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-Abrogato dal n. I dell’O del 20 apr. 2016, con effetto dal 1° giu. 2016 (RU 2016 1317).
-Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° lug. 2008
-(RU 2007 5271).
+<sup>2</sup> Le casse di compensazione possono disporre di denaro liquido soltanto nella misura necessaria per coprire le spese minute.
 
-73
+###### Art. 148[^455] Consegna degli importi disponibili
 
-831.101
-Art. 138426
+Le casse di compensazione versano ogni giorno all’UCC, in importi arrotondati, i contributi sociali riscossi in virtù del diritto federale. L’Ufficio federale emana le istruzioni sulle modalità del movimento di fondi, d’intesa con l’UCC.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 148<sup>bis</sup>[^456] Registro sul movimento di fondi
 
-Redditi da registrare
+Le casse di compensazione tengono un registro sulla determinazione delle loro disponibilità e sugli importi versati all’UCC.
 
-1 Vanno registrati i redditi provenienti da un’attività lucrativa conformemente all’ar-
+###### Art. 149[^457] Fabbisogno in denaro
 
-ticolo 30ter capoverso 2 LAVS.427
-2 I redditi dei salariati il cui datore di lavoro non è tenuto a pagare i contributi come
+<sup>1</sup> L’UCC mette a disposizione delle casse di compensazione, in tempo utile, mediante un importo arrotondato, le somme necessarie al pagamento principale delle rendite.
 
-pure quelli delle persone che esercitano un’attività lucrativa indipendente e delle
-persone che non esercitano un’attività lucrativa, sono registrati solo nella misura in
-cui su essi sono stati pagati contributi.
-3 Quando un danno derivante dal mancato pagamento di contributi è stato risarcito in
+<sup>2</sup> Le casse di compensazione che necessitano di somme supplementari per il pagamento di altre prestazioni fondate sul diritto federale, devono inoltrare richiesta all’UCC.
 
-virtù dell’articolo 78 capoverso 1 LPGA o degli articoli 52 o 70 LAVS, i redditi
-dell’attività lucrativa sono iscritti nei conti individuali degli assicurati.428
-Art. 139429
+###### Art. 149<sup>bis</sup>[^458] Mutui
 
-Periodo di registrazione
+Se si avverano circostanze particolari, alle casse di compensazione possono essere concessi per la momentanea copertura delle spese di amministrazione mutui prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti. Le relative domande devono essere indirizzate all’Ufficio federale. Detto Ufficio può subordinare il suo consenso a determinate condizioni ed esigere garanzie.
 
-Di regola, la registrazione nel conto individuale di un assicurato ha luogo una volta
-all’anno.
-Art. 140430
+### IV. Contabilità delle casse di compensazione
 
-Contenuto della registrazione
+###### Art. 150[^459] Norma
 
-1 La registrazione comprende:
+La contabilità delle casse di compensazione riguardante l’assicurazione per la vecchiaia e per i superstiti deve indicare tutti i movimenti relativi ai regolamenti dei conti e dei pagamenti nonché quelli del conto d’esercizio e, in ogni momento, lo stato dei crediti e dei debiti della cassa di compensazione. Per i contributi e le prestazioni non sono necessari né ratei o risconti né accantonamenti.
 
-a.
+###### Art. 151[^460]
 
-il numero dell’assicurato;
+###### Art. 152[^461] Conti correnti
 
-b.431 il numero d’identificazione delle imprese, il numero amministrativo o il numero di conteggio della persona tenuta a pagare i contributi che ha regolato
-il conto dei contributi con la cassa di compensazione o il numero
-d’assicurato del coniuge il cui reddito è stato ripartito;
-c.432 un numero chiave indicante il genere di registrazione sul conto individuale;
-d.433 l’anno di contribuzione e la durata contributiva in mesi;
-e.
+<sup>1</sup> Le casse di compensazione tengono un conto contributi per ogni persona obbligata a pagare i contributi e che regola i conti con esse.
 
-il reddito annuo in franchi;
+<sup>2</sup> Il conto contributi deve indicare se la persona tenuta a pagare i contributi ha adempito l’obbligo di regolare i conti e i pagamenti nonché quali sono i suoi crediti o debiti verso la cassa.
 
-f.434 le indicazioni necessarie alla determinazione dell’importo dell’accredito per
-compiti assistenziali.
-426
-427
-428
-429
-430
-431
-432
-433
-434
+###### Art. 153[^462]
 
-74
+###### Art. 154[^463] Piano contabile e prescrizioni sulla tenuta dei conti
 
-Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997
-(RU 1969 135).
-Nuovo testo giusta il n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997
-(RU 1996 2758).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997
-(RU 1969 135).
-Nuovo testo giusta il n. I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1997
-(RU 1969 135).
-Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle
-imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 5 lug. 1978, in vigore dal 1° gen. 1979
-(RU 1978 1172).
-Introdotta dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+L’Ufficio federale fissa, d’intesa con l’UCC, il piano dei conti per la contabilità delle casse di compensazione ed emana le necessarie istruzioni sulla tenuta dei conti.
 
-Assicurazione per la vecchiaia e per i superstiti. O
+###### Art. 155[^464] Bilancio e conto d’esercizio
 
-831.101
+Le casse di compensazione devono presentare all’UCC, entro il 20 del mese successivo, un bilancio mensile con il conto d’esercizio e, entro il 20 febbraio dell’anno seguente, un bilancio e un conto d’esercizio annui comprendenti i bilanci e i conti d’esercizio mensili per i mesi da gennaio a dicembre.
 
-2 Le iscrizioni nei conti individuali sono riportate su un elenco e annunciate all’UCC
+### V. Conservazione degli atti
 
-ogni mese nell’anno successivo al periodo di conteggio, la prima volta entro il
-31 marzo e l’ultima volta entro il 31 ottobre.435
-Art. 140bis 436
+###### Art. 156
 
-Registrazione del reddito da attività dipendente
+<sup>1</sup> Gli atti delle casse di compensazione devono essere conservati accuratamente e in modo che nessuna persona non autorizzata possa prendere conoscenza del contenuto.
 
-1 Se le condizioni di cui all’articolo 30ter capoverso 3 lettera b LAVS sono adem-
+<sup>2</sup> L’Ufficio federale può emanare prescrizioni particolari sulla conservazione degli atti, nonché sulla consegna o distruzione di atti vecchi.
 
-piute, la cassa di compensazione, previa richiesta scritta della persona assicurata,
-registra il reddito da attività dipendente sotto l’anno in cui l’attività è stata esercitata.
-La richiesta può essere inoltrata fino all’insorgere del caso assicurativo.
-2 La cassa di compensazione si pronuncia mediante decisione.
+## K. Copertura delle spese di amministrazione
 
-Art. 141
+###### Art. 157[^465] Aliquote massime dei contributi alle spese di amministrazione
 
-Estratti di conti
+Il DFI fissa, per tutte le casse di compensazione, su proposta della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità, le aliquote massime dei contributi alle spese di amministrazione dovuti dai datori di lavoro, dalle persone che esercitano un’attività lucrativa indipendente, dai lavoratori i cui datori di lavoro non sono tenuti a pagare i contributi e dalle persone che non esercitano un’attività lucrativa.
 
-1 L’assicurato ha il diritto di esigere da ogni cassa di compensazione che tiene per lui
+###### Art. 158[^466] Sussidi del Fondo di compensazione per le spese di amministrazione delle casse di compensazione
 
-un conto individuale un estratto delle registrazioni ivi fatte, con indicazione degli
-eventuali datori di lavoro. L’estratto di conto è rilasciato gratuitamente.437
-1bis L’assicurato può chiedere inoltre alla cassa di compensazione competente per la
-riscossione dei contributi, o a un’altra cassa di compensazione, estratti di tutti i conti
-individuali tenuti per lui da ogni singola cassa di compensazione. Gli assicurati
-all’estero indirizzano la domanda alla Cassa svizzera di compensazione.438
-2 L’assicurato può chiedere alla cassa di compensazione una rettificazione dell’estratto entro 30 giorni dal ricevimento. La cassa di compensazione si pronuncia
-mediante decisione.439
-3 Se non è domandato nessun estratto del conto o nessuna rettificazione, o se la
+<sup>1</sup> Alle casse di compensazione sono accordati sussidi per le spese di amministrazione prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti.
 
-richiesta di rettificazione è stata respinta, la rettificazione delle registrazioni fatte nel
-conto individuale può essere richiesta, al momento in cui si verifica l’evento assicurato, soltanto quando gli errori di registrazione siano evidenti o debitamente provati.440
+<sup>2</sup> Su proposta della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità, il DFI stabilisce le condizioni del diritto ai sussidi e le modalità di calcolo dei medesimi.
 
-435
-436
-437
-438
-439
-440
+###### Art. 158<sup>bis</sup>[^467] Sussidi del Fondo di compensazione per i calcoli anticipati della rendita di vecchiaia, per l’incasso e per le procedure di risarcimento del danno
 
-Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4519).
-Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999
-(RU 1998 2579).
-Introdotto dal n. I dell’O del 7 dic. 1981 (RU 1981 2042). Nuovo testo giusta il n. I dell’O
-del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
+<sup>1</sup>
 
-75
+Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti rimborsa alle casse di compensazione:
 
-831.101
+- a. 110 franchi per ogni calcolo anticipato della rendita di vecchiaia secondo l’articolo 58;
+- b. 80 franchi per ogni domanda di continuazione ai sensi dell’articolo 88 LEF[^468];
+- c. 700 franchi per ogni richiesta di risarcimento del danno secondo l’articolo 52 capoverso 1 LAVS fatta valere nei confronti di uno o più datori di lavoro tenuti al risarcimento; l’indennità non è versata per i casi risolti mediante transazione.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>2</sup> L’Ufficio federale delle assicurazioni sociali è incaricato dell’esecuzione e del controllo.
 
-J. Regolamento dei conti e dei pagamenti
-I. Regolamento dei conti e dei pagamenti con le casse di compensazione
-Art. 142
+## L. Revisione delle casse e controllo dei datori di lavoro
 
-Estensione
+### I. Revisione delle casse
 
-1 L’obbligo del regolamento dei pagamenti e dei conti si estende a tutti i contributi
+###### Art. 159[^469] Regola
 
-dovuti da chi è tenuto a pagarli sia come assicurato, sia come datore di lavoro; esso
-si estende anche ai contributi alle spese di amministrazione. I contributi devono, di
-regola, essere compensati con le rendite alle quali la persona tenuta a pagare i contributi aveva diritto durante il periodo di conteggio o con quelle che essa ha pagato
-ai suoi salariati nel corso di tale periodo. ...441
-2 Se alla cassa di compensazione sono stati affidati altri compiti, nel senso dell’arti-
+Conformemente all’articolo 68 capoverso 1 LAVS, le casse di compensazione devono essere controllate due volte l’anno mediante revisioni. La prima revisione dev’essere fatta nel corso dell’anno di esercizio, la seconda dopo la chiusura dell’anno di esercizio.
 
-colo 63 capoverso 4 LAVS, i contributi necessari per tale scopo e le prestazioni fatte
-possono, con il consenso dell’Ufficio federale, essere comprese nel conteggio, a
-condizione che ciò non complichi il regolamento dei conti.
-3 ... 442
+###### Art. 160 Estensione
 
-Art. 143443
+<sup>1</sup> L’estensione delle revisioni deve essere adattata al movimento degli affari della cassa di compensazione.
 
-Forme di conteggio e iscrizione dei salari444
+<sup>2</sup> Le revisioni devono estendersi in particolare alla contabilità, al regolamento dei conti, all’applicazione materiale delle disposizioni legali, nonché all’organizzazione interna della cassa di compensazione. L’Ufficio federale può impartire agli uffici di revisione istruzioni in merito.
 
-1 Le casse di compensazione stabiliscono in quale forma, secondo l’articolo 36, i
+###### Art. 161 Revisione delle agenzie
 
-datori di lavoro devono allestire il conteggio. Esse mettono a disposizione dei datori
-di lavoro i necessari strumenti e, ove occorra, li aiutano a compilare la dichiarazione.
-È fatto salvo l’articolo 210.445
-2 I datori di lavoro devono iscrivere, in modo continuo, i salari e le altre indicazioni
+<sup>1</sup> Le disposizioni degli articoli 159 e 160 sono applicabili alla revisione delle agenzie che adempiono, nel loro ambito, tutti i compiti di una cassa di compensazione.
 
-richieste per la tenuta dei conti individuali, nella misura in cui tali iscrizioni sono
-necessarie per i conteggi e per eseguire le verificazioni dei datori di lavoro.446
-3 I datori di lavoro dichiarano alle casse di compensazione i vantaggi valutabili in
-denaro derivanti dalle partecipazioni di collaboratore, secondo i tempi e i modi
-previsti dalle autorità fiscali, allegando copia delle attestazioni che devono inoltrare
-conformemente alle disposizioni dell’ordinanza del 27 giugno 2012447 sulle partecipazioni di collaboratore.448
+<sup>2</sup> Le agenzie che non sono della categoria indicata nel capoverso 1, ma che non adempiono soltanto i compiti enumerati nell’articolo 116 capoverso 1, devono essere controllate sul posto almeno una volta l’anno. L’estensione della revisione va adeguata ai compiti affidati alle singole agenzie.
 
-441
-442
-443
-444
-445
-446
-447
-448
+<sup>3</sup> Le agenzie che adempiono unicamente i compiti enumerati nell’articolo 116 capoverso 1 devono essere controllate almeno una volta ogni tre anni.[^470]
 
-76
+<sup>4</sup> Previa approvazione dell’Ufficio federale, le casse di compensazione decidono se i capoversi 1 a 3 sono applicabili alle singole agenzie.
 
-Per. abrogato dal n. I del DCF del 19 nov. 1965, con effetto dal 1° gen. 1966
-(RU 1965 1019).
-Abrogato dal n. I dell’O del 17 giu. 1985, con effetto dal 1° gen. 1986 (RU 1985 913).
-Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966
-(RU 1965 1019).
-Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2338).
-Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6329).
-Introdotto dal n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
-RS 642.115.325.1
-Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
-Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+### II. Controllo dei datori di lavoro
 
-Assicurazione per la vecchiaia e per i superstiti. O
+###### Art. 162[^471] Norma
 
-Art. 144449
+<sup>1</sup> Il controllo periodico dei datori di lavoro di cui all’articolo 68 capoverso 2 primo periodo LAVS è effettuato in linea di massima sul posto. L’ufficio di revisione può rinunciare al controllo sul posto, se ha accesso ai dati e ai documenti necessari per via elettronica.[^472]
 
-831.101
+<sup>2</sup> Se un datore di lavoro passa da una cassa a un’altra, la prima cassa deve vigilare che egli sia controllato per il periodo anteriore al cambiamento di cassa.
 
-Controllo dei conti e dei pagamenti
+<sup>3</sup> Il gerente della cassa ha la responsabilità di ordinare i controlli e di stabilire i periodi di controllo.[^473] A tal fine tiene conto in particolare del risultato dell’ultimo controllo e della valutazione costante dei rischi relativa al datore di lavoro in questione. Il controllo deve essere annunciato in tempo utile al datore di lavoro.[^474]
 
-La cassa di compensazione comunica a ogni persona tenuta a pagare i contributi e a
-regolare i conti con essa il relativo numero d’identificazione delle imprese o numero
-amministrativo, oppure le attribuisce un numero di conteggio. La cassa di compensazione tiene un registro di queste persone.
+<sup>4</sup> L’Ufficio federale impartisce alle casse di compensazione istruzioni sulle modalità dei controlli.[^475]
 
-II. ...
-Art. 145 e 146450
+###### Art. 163[^476] Estensione
 
-III. Movimento di fondi delle casse di compensazione
-Art. 147
+<sup>1</sup> L’Ufficio di revisione deve verificare se il datore di lavoro adempie correttamente i compiti che gli spettano. Il controllo deve estendersi a tutti i documenti che sono necessari per tale verificazione.
 
-Regola
+<sup>2</sup> Il controllo verte sul periodo di contribuzione non ancora caduto in prescrizione. Esso è effettuato in una misura tale da garantire una verificazione efficace e da permettere l’accertamento di eventuali lacune.[^477]
 
-1 Il traffico dei pagamenti delle casse di compensazione deve essere fatto, per quanto
+<sup>3</sup> I verificatori devono limitarsi al controllo. Essi non possono emanare decisioni né impartire ordini. Possono assumere anche funzioni consultive.[^478]
 
-possibile, mediante girata su un conto postale o bancario.451
-2 Le casse di compensazione possono disporre di denaro liquido soltanto nella misu-
+### III. Uffici di revisione e di controllo
 
-ra necessaria per coprire le spese minute.
-Art. 148452
+###### Art. 164 Regola
 
-Consegna degli importi disponibili
+<sup>1</sup> Le casse di compensazione, nonché le agenzie nel senso dell’articolo 161 capoverso 1, devono essere controllate da uffici di revisione che adempiono le condizioni indicate nell’articolo 68 capoverso 3 LAVS (detti qui di seguito «Uffici di revisione esterni»).
 
-Le casse di compensazione versano ogni giorno all’UCC, in importi arrotondati, i
-contributi sociali riscossi in virtù del diritto federale. L’Ufficio federale emana le
-istruzioni sulle modalità del movimento di fondi, d’intesa con l’UCC.
-Art. 148bis 453 Registro sul movimento di fondi
-Le casse di compensazione tengono un registro sulla determinazione delle loro
-disponibilità e sugli importi versati all’UCC.
-Art. 149454
+<sup>2</sup> Le agenzie nel senso dell’articolo 161 capoversi 2 e 3, nonché i datori di lavoro, possono essere controllati da servizi speciali delle casse di compensazione (detti qui di seguito «Uffici di revisione interni»).
 
-Fabbisogno in denaro
+###### Art. 165 Condizioni pel riconoscimento
 
-1 L’UCC mette a disposizione delle casse di compensazione, in tempo utile, median-
+<sup>1</sup>
 
-te un importo arrotondato, le somme necessarie al pagamento principale delle rendite.
-449
-450
-451
-452
-453
-454
+Il riconoscimento di uffici di revisione e di controllo è subordinato alle condizioni seguenti:
 
-Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle
-imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-Abrogati dal n. I dell’O del 16 set. 1998, con effetto dal 1° gen. 1999 (RU 1998 2579).
-Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2779).
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5631).
-Introdotto dal n. I dell’O dell’11 ago. 1976 (RU 1976 1720). Nuovo testo giusta il n. I
-dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
-Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977
-(RU 1976 1720).
+- a.[^479] le persone che si occupano della revisione delle casse e dei controlli dei datori di lavoro devono conoscere a fondo la tecnica della revisione, la contabilità, le prescrizioni della LPGA e della LAVS e le loro disposizioni d’esecuzione nonché le istruzioni dell’Ufficio federale;
+- b.[^480] le persone che devono eseguire le revisioni e i controlli devono dedicare la loro attività in modo principale a lavori di revisione e, se sono salariate, essere legate da un contratto di lavoro all’ufficio di revisione o, nei casi indicati nell’articolo 164 capoverso 2, alla cassa di compensazione;
+- c.[^481] la revisione è diretta da persone fisiche abilitate a esercitare la funzione di perito revisore conformemente alla legge del 16 dicembre 2005[^482] sui revisori (LSR). Queste persone possono svolgere il mandato per sette esercizi annuali al massimo e rinnovarlo solo dopo un’interruzione di tre anni d’esercizio.
 
-77
+<sup>2</sup>
 
-831.101
+Gli uffici di revisione esterni, per quanto non si tratti di servizi di controllo cantonali, devono adempire inoltre le condizioni seguenti:
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+- a.[^483] sono imprese di revisione abilitate a esercitare la funzione di perito revisore conformemente alla LSR;
+- b.[^484] per la revisione delle casse, devono provare di essere stati incaricati della revisione di almeno tre casse di compensazione o agenzie ai sensi dell’articolo 161 capoverso 1 e, per i controlli dei datori di lavoro, del controllo di almeno dieci datori di lavoro l’anno; l’Ufficio federale può autorizzare eccezioni, a condizione che l’ufficio di revisione provi altrimenti la qualità del suo lavoro;
+- c. essi devono impegnarsi ad annunciare all’Ufficio federale le attività esercitate oltre alla revisione e ai controlli e, volta per volta, gli eventuali cambiamenti;
+- d. essi devono impegnarsi a mettere tutti i documenti a disposizione dell’Ufficio federale e a fornire a questo tutte le informazioni necessarie per il controllo dell’adempimento delle condizioni del riconoscimento.
 
-2 Le casse di compensazione che necessitano di somme supplementari per il paga-
+<sup>3</sup> Gli uffici di revisione interni devono occuparsi in modo preponderante di revisioni e di controlli ed essere indipendenti dalla direzione della cassa riguardo all’esercizio della loro attività. Essi non possono essere organizzati nel seno delle agenzie.
 
-mento di altre prestazioni fondate sul diritto federale, devono inoltrare richiesta
-all’UCC.
-Art. 149bis 455 Mutui
-Se si avverano circostanze particolari, alle casse di compensazione possono essere
-concessi per la momentanea copertura delle spese di amministrazione mutui prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti. Le relative domande devono essere indirizzate all’Ufficio federale. Detto Ufficio può subordinare il suo consenso a determinate condizioni ed esigere garanzie.
+<sup>4</sup> Gli uffici di revisione esterni e interni possono, verso adeguata rimunerazione, eseguire contemporaneamente altre revisioni e controlli per conto dell’associazione o del Cantone, qualora ciò permetta una revisione più razionale e non pregiudichi l’esecuzione regolare delle revisioni delle casse e dei controlli dei datori di lavoro.
 
-IV. Contabilità delle casse di compensazione
-Art. 150456
+###### Art. 166 Procedura pel riconoscimento e revoca dello stesso
 
-Norma
+<sup>1</sup> Gli uffici di revisione esterni, che intendono farsi riconoscere, devono presentare una domanda scritta all’Ufficio federale e provare che adempiono le condizioni del riconoscimento. La domanda di riconoscimento degli uffici di revisione interni dev’essere presentata dalla cassa di compensazione.
 
-La contabilità delle casse di compensazione riguardante l’assicurazione per la vecchiaia e per i superstiti deve indicare tutti i movimenti relativi ai regolamenti dei
-conti e dei pagamenti nonché quelli del conto d’esercizio e, in ogni momento, lo
-stato dei crediti e dei debiti della cassa di compensazione. Per i contributi e le prestazioni non sono necessari né ratei o risconti né accantonamenti.
-Art. 151457
-Art. 152458
+<sup>2</sup> L’Ufficio federale decide del riconoscimento degli uffici di revisione. La sua decisione dev’essere notificata per iscritto.
 
-Conti correnti
+<sup>3</sup> Il riconoscimento dev’essere revocato quando l’ufficio di revisione non adempie più le condizioni del riconoscimento, non offre più la garanzia di esecuzione regolare e oggettiva delle revisioni e dei controlli o non osserva, malgrado intimazioni, le istruzioni impartite dalle autorità.
 
-1 Le casse di compensazione tengono un conto contributi per ogni persona obbligata
+###### Art. 167 Indipendenza e astensione
 
-a pagare i contributi e che regola i conti con esse.
-2 Il conto contributi deve indicare se la persona tenuta a pagare i contributi ha adem-
+<sup>1</sup> Gli uffici di revisione devono essere indipendenti dalla direzione delle associazioni fondatrici della cassa di compensazione sottoposta a revisione, nonché dai datori di lavoro da controllare.
 
-pito l’obbligo di regolare i conti e i pagamenti nonché quali sono i suoi crediti o
-debiti verso la cassa.
-Art. 153459
-Art. 154460
+<sup>2</sup>
 
-Piano contabile e prescrizioni sulla tenuta dei conti
+Quando essi hanno ragioni di dubitare che esista questa indipendenza, gli uffici di revisione o le persone incaricate di eseguire le revisioni o i controlli devono astenersi. I motivi di astensione sono in particolare:
 
-L’Ufficio federale fissa, d’intesa con l’UCC, il piano dei conti per la contabilità
-delle casse di compensazione ed emana le necessarie istruzioni sulla tenuta dei conti.
-455
-456
-457
-458
-459
-460
+- a. una rilevante partecipazione finanziaria o di natura analoga all’associazione fondatrice, all’azienda da controllare o a un’azienda concorrente;
+- b. un contratto di lavoro o un rapporto di mandato, che non concerna l’esecuzione di una revisione o di un controllo, con il datore di lavoro da controllare o con un’impresa concorrente.
 
-78
+###### Art. 168 Mandato di revisione
 
-Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4057).
-Abrogato dal n. I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
-Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996
-(RU 1995 4376).
-Abrogato dal n. I dell’O del 13 set. 1995, con effetto dal 1° gen. 1996 (RU 1995 4376).
-Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977
-(RU 1976 1720).
+<sup>1</sup> Gli uffici di revisione devono essere incaricati di eseguire la revisione delle casse o i controlli dei datori di lavoro entro un termine che sarà fissato dall’Ufficio federale. Il mandato a un ufficio di revisione esterno deve sempre estendersi almeno a un anno di esercizio.
 
-Assicurazione per la vecchiaia e per i superstiti. O
+<sup>2</sup> Le casse di compensazione devono annunciare i loro uffici di revisione all’Ufficio federale.
 
-Art. 155461
+###### Art. 169 Rapporti di revisione e di controllo
 
-831.101
+<sup>1</sup> Del risultato di ogni revisione di una cassa di compensazione o di una agenzia, e di ogni controllo dei datori di lavoro è steso un rapporto.
 
-Bilancio e conto d’esercizio
+<sup>2</sup> I rapporti di revisione e di controllo devono indicare esaurientemente l’estensione e l’oggetto delle verificazioni fatte, nonché i difetti e le irregolarità rilevati. Essi devono indicare il risultato formale e materiale delle verificazioni fatte ed esporre chiaramente se e come le prescrizioni legali e amministrative, nonché le istruzioni sono state osservate esattamente. I rapporti devono inoltre informare se i difetti precedentemente rilevati sono stati eliminati. L’Ufficio federale può impartire istruzioni particolari concernenti la formazione dei rapporti di revisione e di controllo e respingere rapporti che non rispondono alle esigenze poste. Infine, esso può ordinare la compilazione dei rapporti di controllo mediante un modulo prescritto.
 
-Le casse di compensazione devono presentare all’UCC, entro il 20 del mese successivo, un bilancio mensile con il conto d’esercizio e, entro il 20 febbraio dell’anno
-seguente, un bilancio e un conto d’esercizio annui comprendenti i bilanci e i conti
-d’esercizio mensili per i mesi da gennaio a dicembre.
+<sup>3</sup> I rapporti di revisione e di controllo devono essere firmati dal revisore e, per gli uffici di revisione esterni, dalle persone rappresentanti l’ufficio di revisione o di controllo.
 
-V. Conservazione degli atti
-Art. 156
-1 Gli atti delle casse di compensazione devono essere conservati accuratamente e in
+<sup>4</sup> I rapporti di revisione devono essere trasmessi in due copie all’Ufficio federale entro un termine da fissarsi da quest’ultimo. Altri duplicati devono essere inviati direttamente alla cassa di compensazione e alle loro associazioni fondatrici. I rapporti di controllo devono essere inviati alle casse di compensazione.[^485]
 
-modo che nessuna persona non autorizzata possa prendere conoscenza del contenuto.
-2 L’Ufficio federale può emanare prescrizioni particolari sulla conservazione degli
+###### Art. 170 Tariffa
 
-atti, nonché sulla consegna o distruzione di atti vecchi.
+<sup>1</sup> Le indennità dovute agli uffici di revisione esterni sono fissate in una tariffa che sarà compilata dal DFI, previa consultazione degli interessati.
 
-K. Copertura delle spese di amministrazione
-Art. 157462
+<sup>2</sup> Le spese di revisione delle casse e di controllo dei datori di lavoro sono considerate come spese di amministrazione delle casse di compensazione.
 
-Aliquote massime dei contributi alle spese di amministrazione
+<sup>3</sup> Laddove, con un comportamento contrario ai suoi obblighi, il datore di lavoro complica l’esecuzione di un controllo, segnatamente allorché non iscrive i salari e altre indicazioni richieste ai sensi dell’articolo 143 capoverso 2 OAVS, o procede a dette iscrizioni soltanto in modo incompleto, o se tenta di sottrarsi al controllo, la cassa di compensazione può addossargli le spese supplementari cui essa va incontro.[^486]
 
-Il DFI fissa, per tutte le casse di compensazione, su proposta della Commissione
-federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità, le aliquote
-massime dei contributi alle spese di amministrazione dovuti dai datori di lavoro,
-dalle persone che esercitano un’attività lucrativa indipendente, dai lavoratori i cui
-datori di lavoro non sono tenuti a pagare i contributi e dalle persone che non esercitano un’attività lucrativa.
-Art. 158463
+### IV. Revisioni complementari e controlli[^487]
 
-Sussidi del Fondo di compensazione per le spese di amministrazione
-delle casse di compensazione
+###### Art. 171
 
-1 Alle casse di compensazione sono accordati sussidi per le spese di amministrazione
-prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i
-superstiti.
-2 Su proposta della Commissione federale dell’assicurazione per la vecchiaia, i
-superstiti e l’invalidità, il DFI stabilisce le condizioni del diritto ai sussidi e le modalità di calcolo dei medesimi.
+<sup>1</sup> L’Ufficio federale può, all’occorrenza, eseguire esso stesso revisioni complementari delle casse o farle eseguire dall’UCC o da un ufficio di revisione riconosciuto.
 
-461
+<sup>2</sup> L’Ufficio federale è competente a ordinare i controlli conformemente all’articolo 68 capoverso 2 in fine LAVS.
 
-Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996
-(RU 1995 4376).
-462 Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4759).
-463 Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5183).
+## M. ...
 
-79
+###### Art. 172 e 173[^488]
 
-831.101
+## N. Ufficio centrale di compensazione
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 174 Compiti
 
-Art. 158bis464 Sussidi del Fondo di compensazione per i calcoli anticipati della
-rendita di vecchiaia, per l’incasso e per le procedure di risarcimento
-del danno
-1 Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti
+<sup>1</sup>
 
-rimborsa alle casse di compensazione:
-a.
+All’UCC incombono, oltre a quelli indicati nell’articolo 71 LAVS e negli articoli 133<sup>bis</sup>, 134<sup>ter</sup>–134<sup>octies</sup>, 149, 154 e 171 della presente ordinanza, i compiti seguenti:[^489]
 
-110 franchi per ogni calcolo anticipato della rendita di vecchiaia secondo
-l’articolo 58;
+- a.[^490] i compiti secondo l’articolo 5 capoverso 4 dell’ordinanza del DFI del 7 novembre 2007<sup>[^491]</sup> sugli standard minimi delle misure tecniche ed organizzative per l’utilizzazione sistematica del numero d’assicurato al di fuori dell’AVS;
+- b.[^492] ...
+- c.[^493] riunire i conti individuali di un assicurato al verificarsi dell’evento assicurato;
+- d.[^494] trarre dagli annunci fatti[^495] in conformità dell’articolo 140 capoverso 2 e dal registro delle prestazioni correnti le informazioni necessarie richieste dall’Ufficio federale;
+- e.[^496] ricevere in consegna gli avvisi di morte inviati dagli uffici dello stato civile e inoltrarli alla cassa di compensazione, se gli avvisi riguardano i beneficiari di prestazioni che sono iscritti nel registro centrale;
+- f.[^497] gestire un registro centrale di tutti i beneficiari di prestazioni complementari che non riscuotono una rendita AVS o AI;
+- g.[^498] confrontare i dati secondo l’articolo 93 LAVS;
+- h.[^499] gestire il servizio di pseudonimizzazione di cui all’articolo 31 capoverso 1 lettera c della legge federale del 18 marzo 2016[^500] sulla registrazione delle malattie tumorali.
 
-b.
+<sup>1bis</sup> L’UCC confronta i dati dell’assicurazione contro la disoccupazione forniti dalla Segreteria di Stato dell’economia (SECO) entro il 31 marzo dell’anno successivo al periodo di conteggio con quelli forniti dalle casse di compensazione. Nell’anno successivo al periodo di conteggio, trasmette ogni mese alla SECO i dati risultanti dal confronto, la prima volta entro il 15 aprile e l’ultima volta entro il 15 novembre.[^501]
 
-80 franchi per ogni domanda di continuazione ai sensi dell’articolo 88
-LEF465;
+<sup>2</sup> ...[^502]
 
-c.
+<sup>3</sup> L’UCC stende ogni anno un rapporto particolareggiato sull’adempimento dei compiti che a esso incombono in virtù del primo capoverso e lo trasmette all’Ufficio federale.
 
-700 franchi per ogni richiesta di risarcimento del danno secondo l’articolo 52 capoverso 1 LAVS fatta valere nei confronti di uno o più datori di
-lavoro tenuti al risarcimento; l’indennità non è versata per i casi risolti mediante transazione.
-
-2 L’Ufficio federale delle assicurazioni sociali è incaricato dell’esecuzione e del
-
-controllo.
-
-L. Revisione delle casse e controllo dei datori di lavoro
-I. Revisione delle casse
-Art. 159466
-
-Regola
-
-Conformemente all’articolo 68 capoverso 1 LAVS, le casse di compensazione
-devono essere controllate due volte l’anno mediante revisioni. La prima revisione
-dev’essere fatta nel corso dell’anno di esercizio, la seconda dopo la chiusura
-dell’anno di esercizio.
-Art. 160
-
-Estensione
-
-1 L’estensione delle revisioni deve essere adattata al movimento degli affari della
-
-cassa di compensazione.
-2 Le revisioni devono estendersi in particolare alla contabilità, al regolamento dei
-
-conti, all’applicazione materiale delle disposizioni legali, nonché all’organizzazione
-interna della cassa di compensazione. L’Ufficio federale può impartire agli uffici di
-revisione istruzioni in merito.
-Art. 161
-
-Revisione delle agenzie
-
-1 Le disposizioni degli articoli 159 e 160 sono applicabili alla revisione delle agenzie
-
-che adempiono, nel loro ambito, tutti i compiti di una cassa di compensazione.
-464
-465
-466
-
-80
-
-Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
-RS 281.1
-Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3331).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-2 Le agenzie che non sono della categoria indicata nel capoverso 1, ma che non
-
-adempiono soltanto i compiti enumerati nell’articolo 116 capoverso 1, devono essere
-controllate sul posto almeno una volta l’anno. L’estensione della revisione va adeguata ai compiti affidati alle singole agenzie.
-3 Le agenzie che adempiono unicamente i compiti enumerati nell’articolo 116 capo-
-
-verso 1 devono essere controllate almeno una volta ogni tre anni.467
-4 Previa approvazione dell’Ufficio federale, le casse di compensazione decidono se i
-
-capoversi 1 a 3 sono applicabili alle singole agenzie.
-
-II. Controllo dei datori di lavoro
-Art. 162468
-
-Norma
-
-1 Il controllo periodico dei datori di lavoro di cui all’articolo 68 capoverso 2 primo
-
-periodo LAVS è effettuato sul posto.469
-2 Se un datore di lavoro passa da una cassa a un’altra, la prima cassa deve vigilare
-che egli sia controllato per il periodo anteriore al cambiamento di cassa.
-3 Il gerente della cassa ha la responsabilità di ordinare i controlli sul posto e di
-
-stabilire i periodi di controllo. A tal fine tiene conto in particolare del risultato
-dell’ultimo controllo e della valutazione costante dei rischi relativa al datore di
-lavoro in questione. Il controllo deve essere annunciato in tempo utile al datore di
-lavoro.470
-4 L’Ufficio federale impartisce alle casse di compensazione istruzioni sulle modalità
-dei controlli.471
-
-Art. 163472
-
-Estensione
-
-1 L’Ufficio di revisione deve verificare se il datore di lavoro adempie correttamente i
-
-compiti che gli spettano. Il controllo deve estendersi a tutti i documenti che sono
-necessari per tale verificazione.
-2 Il controllo verte sul periodo di contribuzione non ancora caduto in prescrizione.
-
-Esso è effettuato in una misura tale da garantire una verificazione efficace e da
-permettere l’accertamento di eventuali lacune.473
-467
-468
-469
-470
-471
-472
-473
-
-Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2110).
-Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954
-(RU 1954 110).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5125).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5125).
-Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954
-(RU 1954 110).
-Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5125).
-
-81
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-3 I verificatori devono limitarsi al controllo. Essi non possono emanare decisioni né
-
-impartire ordini. Possono assumere anche funzioni consultive.474
-
-III. Uffici di revisione e di controllo
-Art. 164
-
-Regola
-
-1 Le casse di compensazione, nonché le agenzie nel senso dell’articolo 161 capo-
-
-verso 1, devono essere controllate da uffici di revisione che adempiono le condizioni
-indicate nell’articolo 68 capoverso 3 LAVS (detti qui di seguito «Uffici di revisione
-esterni»).
-2 Le agenzie nel senso dell’articolo 161 capoversi 2 e 3, nonché i datori di lavoro,
-
-possono essere controllati da servizi speciali delle casse di compensazione (detti qui
-di seguito «Uffici di revisione interni»).
-Art. 165
-
-Condizioni pel riconoscimento
-
-1 Il riconoscimento di uffici di revisione e di controllo è subordinato alle condizioni
-
-seguenti:
-a.475 le persone che si occupano della revisione delle casse e dei controlli dei datori di lavoro devono conoscere a fondo la tecnica della revisione, la contabilità, le prescrizioni della LPGA e della LAVS e le loro disposizioni
-d’esecuzione nonché le istruzioni dell’Ufficio federale;
-b.476 le persone che devono eseguire le revisioni e i controlli devono dedicare la
-loro attività in modo principale a lavori di revisione e, se sono salariate, essere legate da un contratto di lavoro all’ufficio di revisione o, nei casi indicati nell’articolo 164 capoverso 2, alla cassa di compensazione;
-c.477 la revisione è diretta da persone fisiche abilitate a esercitare la funzione di
-perito revisore conformemente alla legge del 16 dicembre 2005478 sui revisori (LSR). Queste persone possono svolgere il mandato per sette esercizi
-annuali al massimo e rinnovarlo solo dopo un’interruzione di tre anni d’esercizio.
-2 Gli uffici di revisione esterni, per quanto non si tratti di servizi di controllo canto-
-
-nali, devono adempire inoltre le condizioni seguenti:
-
-474
-475
-476
-477
-478
-
-82
-
-Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5125).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Nuovo testo giusta il n. I dell’O del 31 ago. 1992, in vigore dal 1° gen. 1993
-(RU 1992 1830).
-Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6329).
-RS 221.302
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-a.479 sono imprese di revisione abilitate a esercitare la funzione di perito revisore
-conformemente alla LSR;
-b.480 per la revisione delle casse, devono provare di essere stati incaricati della revisione di almeno tre casse di compensazione o agenzie ai sensi dell’articolo
-161 capoverso 1 e, per i controlli dei datori di lavoro, del controllo di almeno
-dieci datori di lavoro l’anno; l’Ufficio federale può autorizzare eccezioni, a
-condizione che l’ufficio di revisione provi altrimenti la qualità del suo lavoro;
-c.
-
-essi devono impegnarsi ad annunciare all’Ufficio federale le attività esercitate oltre alla revisione e ai controlli e, volta per volta, gli eventuali cambiamenti;
-
-d.
-
-essi devono impegnarsi a mettere tutti i documenti a disposizione dell’Ufficio federale e a fornire a questo tutte le informazioni necessarie per il controllo dell’adempimento delle condizioni del riconoscimento.
-
-3 Gli uffici di revisione interni devono occuparsi in modo preponderante di revisioni
-e di controlli ed essere indipendenti dalla direzione della cassa riguardo all’esercizio
-della loro attività. Essi non possono essere organizzati nel seno delle agenzie.
-4 Gli uffici di revisione esterni e interni possono, verso adeguata rimunerazione, eseguire contemporaneamente altre revisioni e controlli per conto dell’associazione o
-del Cantone, qualora ciò permetta una revisione più razionale e non pregiudichi
-l’esecuzione regolare delle revisioni delle casse e dei controlli dei datori di lavoro.
-
-Art. 166
-
-Procedura pel riconoscimento e revoca dello stesso
-
-1 Gli uffici di revisione esterni, che intendono farsi riconoscere, devono presentare
-
-una domanda scritta all’Ufficio federale e provare che adempiono le condizioni del
-riconoscimento. La domanda di riconoscimento degli uffici di revisione interni
-dev’essere presentata dalla cassa di compensazione.
-2 L’Ufficio federale decide del riconoscimento degli uffici di revisione. La sua decisione dev’essere notificata per iscritto.
-3 Il riconoscimento dev’essere revocato quando l’ufficio di revisione non adempie
-
-più le condizioni del riconoscimento, non offre più la garanzia di esecuzione regolare e oggettiva delle revisioni e dei controlli o non osserva, malgrado intimazioni, le
-istruzioni impartite dalle autorità.
-Art. 167
-
-Indipendenza e astensione
-
-1 Gli uffici di revisione devono essere indipendenti dalla direzione delle associazioni
-
-fondatrici della cassa di compensazione sottoposta a revisione, nonché dai datori di
-lavoro da controllare.
-479
-
-Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6329).
-480 Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6329).
-
-83
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-2 Quando essi hanno ragioni di dubitare che esista questa indipendenza, gli uffici di
-
-revisione o le persone incaricate di eseguire le revisioni o i controlli devono astenersi. I motivi di astensione sono in particolare:
-a.
-
-una rilevante partecipazione finanziaria o di natura analoga all’associazione
-fondatrice, all’azienda da controllare o a un’azienda concorrente;
-
-b.
-
-un contratto di lavoro o un rapporto di mandato, che non concerna l’esecuzione di una revisione o di un controllo, con il datore di lavoro da controllare
-o con un’impresa concorrente.
-
-Art. 168
-
-Mandato di revisione
-
-1 Gli uffici di revisione devono essere incaricati di eseguire la revisione delle casse o
-
-i controlli dei datori di lavoro entro un termine che sarà fissato dall’Ufficio federale.
-Il mandato a un ufficio di revisione esterno deve sempre estendersi almeno a un
-anno di esercizio.
-2 Le casse di compensazione devono annunciare i loro uffici di revisione all’Ufficio
-
-federale.
-Art. 169
-
-Rapporti di revisione e di controllo
-
-1 Del risultato di ogni revisione di una cassa di compensazione o di una agenzia, e di
-
-ogni controllo dei datori di lavoro è steso un rapporto.
-2 I rapporti di revisione e di controllo devono indicare esaurientemente l’estensione e
-
-l’oggetto delle verificazioni fatte, nonché i difetti e le irregolarità rilevati. Essi devono indicare il risultato formale e materiale delle verificazioni fatte ed esporre chiaramente se e come le prescrizioni legali e amministrative, nonché le istruzioni sono
-state osservate esattamente. I rapporti devono inoltre informare se i difetti precedentemente rilevati sono stati eliminati. L’Ufficio federale può impartire istruzioni
-particolari concernenti la formazione dei rapporti di revisione e di controllo e respingere rapporti che non rispondono alle esigenze poste. Infine, esso può ordinare la
-compilazione dei rapporti di controllo mediante un modulo prescritto.
-3 I rapporti di revisione e di controllo devono essere firmati dal revisore e, per gli
-
-uffici di revisione esterni, dalle persone rappresentanti l’ufficio di revisione o di controllo.
-4 I rapporti di revisione devono essere trasmessi in due copie all’Ufficio federale
-entro un termine da fissarsi da quest’ultimo. Altri duplicati devono essere inviati
-direttamente alla cassa di compensazione e alle loro associazioni fondatrici. I rapporti di controllo devono essere inviati alle casse di compensazione.481
-
-Art. 170
-
-Tariffa
-
-1 Le indennità dovute agli uffici di revisione esterni sono fissate in una tariffa che
-
-sarà compilata dal DFI, previa consultazione degli interessati.
-481
-
-84
-
-Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2338).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-2 Le spese di revisione delle casse e di controllo dei datori di lavoro sono considerate
-come spese di amministrazione delle casse di compensazione.
-3 Laddove, con un comportamento contrario ai suoi obblighi, il datore di lavoro
-complica l’esecuzione di un controllo, segnatamente allorché non iscrive i salari e
-altre indicazioni richieste ai sensi dell’articolo 143 capoverso 2 OAVS, o procede a
-dette iscrizioni soltanto in modo incompleto, o se tenta di sottrarsi al controllo, la
-cassa di compensazione può addossargli le spese supplementari cui essa va incontro.482
-
-IV. Revisioni complementari e controlli483
-Art. 171
-1 L’Ufficio federale può, all’occorrenza, eseguire esso stesso revisioni complemen-
-
-tari delle casse o farle eseguire dall’UCC o da un ufficio di revisione riconosciuto.
-2 L’Ufficio
-
-federale è competente a ordinare i controlli conformemente all’articolo 68 capoverso 2 in fine LAVS.
-
-M. ...
-Art. 172 e 173484
-
-N. Ufficio centrale di compensazione
-Art. 174
-
-Compiti
-
-1 All’UCC incombono, oltre a quelli indicati nell’articolo 71 LAVS e negli artico-
-
-li 133bis, 134ter–134octies, 149, 154 e 171 della presente ordinanza, i compiti seguenti:485
-a.486 i compiti secondo l’articolo 5 capoverso 4 dell’ordinanza del DFI del 7 novembre 2007487 sugli standard minimi delle misure tecniche ed organizzative
-per l’utilizzazione sistematica del numero d’assicurato al di fuori dell’AVS;
-b.488 ...
-482
-483
-484
-485
-486
-487
-488
-
-Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007
-(RU 2007 5271).
-Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007
-(RU 2007 5271).
-RS 831.101.4
-Abrogata dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2905).
-
-85
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-c.489 riunire i conti individuali di un assicurato al verificarsi dell’evento assicurato;
-d.490 trarre dagli annunci fatti491 in conformità dell’articolo 140 capoverso 2 e dal
-registro delle prestazioni correnti le informazioni necessarie richieste
-dall’Ufficio federale;
-e.492 ricevere in consegna gli avvisi di morte inviati dagli uffici dello stato civile e
-inoltrarli alla cassa di compensazione, se gli avvisi riguardano i beneficiari
-di prestazioni che sono iscritti nel registro centrale;
-f.493 gestire un registro centrale di tutti i beneficiari di prestazioni complementari
-che non riscuotono una rendita AVS o AI;
-g.494 confrontare i dati secondo l’articolo 93 LAVS;
-h.495 gestire il servizio di pseudonimizzazione di cui all’articolo 31 capoverso 1
-lettera c della legge federale del 18 marzo 2016496 sulla registrazione delle
-malattie tumorali.
-1bis L’UCC confronta i dati dell’assicurazione contro la disoccupazione forniti dalla
-Segreteria di Stato dell’economia (SECO) entro il 31 marzo dell’anno successivo al
-periodo di conteggio con quelli forniti dalle casse di compensazione. Nell’anno
-successivo al periodo di conteggio, trasmette ogni mese alla SECO i dati risultanti
-dal confronto, la prima volta entro il 15 aprile e l’ultima volta entro il
-15 novembre.497
-2 ...498
-3 L’UCC stende ogni anno un rapporto particolareggiato sull’adempimento dei
-compiti che a esso incombono in virtù del primo capoverso e lo trasmette all’Ufficio
-federale.
-
-Art. 175499
-
-Organizzazione
+###### Art. 175[^503] Organizzazione
 
 L’UCC è sottoposto al DFF. Questo ne disciplina l’organizzazione interna.
 
-489
-490
-491
-492
-493
-494
-495
-496
-497
-498
-499
-
-86
-
-Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997
-(RU 1969 135).
-Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997
-(RU 1969 135).
-Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986
-(RU 1985 913).
-Introdotta dal n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
-Introdotta dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-Introdotta dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
-Introdotta dall’all. 2 n. 2 dell’O dell’11 apr. 2018 sulla registrazione delle malattie tumorali, in vigore dal 1° giu. 2018 (RU 2018 2019).
-RS 818.33
-Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
-Abrogato dal n. I dell’O del 26 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 4057).
-Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4057).
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-O. Vigilanza della Confederazione
-Art. 176
+## O. Vigilanza della Confederazione
 
-DFI e Ufficio federale
-
-1 Il DFI è incaricato di eseguire i compiti che in conformità dell’articolo 76 LPGA e
+###### Art. 176 DFI e Ufficio federale
 
-dell’articolo 72 LAVS incombono al Consiglio federale.500 Esso può affidare determinati compiti all’Ufficio federale, perché li disbrighi direttamente.
-2 L’Ufficio federale può, in generale e nei casi particolari, impartire ai servizi incaricati
+<sup>1</sup> Il DFI è incaricato di eseguire i compiti che in conformità dell’articolo 76 LPGA e dell’articolo 72 LAVS incombono al Consiglio federale.[^504] Esso può affidare determinati compiti all’Ufficio federale, perché li disbrighi direttamente.
 
-dell’applicazione dell’assicurazione istruzioni che ne garantiscano l’uniformità.501
-3 ...502
-4 L’Ufficio federale disciplina la collaborazione tra le casse di compensazione e
-l’UCC e provvede all’impiego razionale delle installazioni tecniche. Le prescrizioni
-concernenti l’organizzazione e l’attività dell’UCC sono emanate d’intesa con
-l’Amministrazione federale delle finanze.503
-5 ...504
-
-Art. 177
-
-Commissione federale dell’assicurazione per la vecchiaia, i superstiti
-e l’invalidità
+<sup>2</sup> L’Ufficio federale può, in generale e nei casi particolari, impartire ai servizi incaricati dell’applicazione dell’assicurazione istruzioni che ne garantiscano l’uniformità.[^505]
 
-1 I membri della Commissione federale dell’assicurazione per la vecchiaia, i super-
+<sup>3</sup> ...[^506]
 
-stiti e l’invalidità505 sono nominati per un periodo di quattro anni.
-2 La Commissione stabilisce il suo regolamento.
-3 L’Ufficio federale assume l’ufficio di segretariato della Commissione.
+<sup>4</sup> L’Ufficio federale disciplina la collaborazione tra le casse di compensazione e l’UCC e provvede all’impiego razionale delle installazioni tecniche. Le prescrizioni concernenti l’organizzazione e l’attività dell’UCC sono emanate d’intesa con l’Amministrazione federale delle finanze.[^507]
 
-Art. 178506
+<sup>5</sup> ...[^508]
 
-Rapporti di gestione delle casse di compensazione
+###### Art. 177 Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Le casse di compensazione devono presentare ogni anno all’Ufficio federale, in conformità delle istruzioni da esso impartite, un rapporto di gestione. ...507
+<sup>1</sup> I membri della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità[^509] sono nominati per un periodo di quattro anni.
 
-500
-501
-502
-503
-504
+<sup>2</sup> La Commissione stabilisce il suo regolamento.
 
-505
-506
-507
+<sup>3</sup> L’Ufficio federale assume l’ufficio di segretariato della Commissione.
 
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987
-(RU 1987 445).
-Abrogato dal n. I dell’O del 21 gen. 1987, con effetto dal 1° lug. 1987 (RU 1987 445).
-Introdotto dal n. I del DCF del 3 apr. 1964, (RU 1964 324). Nuovo testo giusta il n. I
-dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 445).
-Introdotto dall’all. n. 20 dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono
-essere deferite al TF e al TFA (RU 1993 901). Abrogato dal n. I dell’O dell’11 set. 2002,
-con effetto dal 1° gen. 2003 (RU 2002 3710).
-Nuova denominazione giusta il n. II lett. a del DCF del 10 gen. 1969, in vigore
-dal 1° gen. 1997 (RU 1969 135).
-Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951
-(RU 1951 392).
-Per. abrogato dal n. I del DCF del 15 gen. 1971, con effetto dal 1° gen. 1954
-(RU 1971 29).
+###### Art. 178[^510] Rapporti di gestione delle casse di compensazione
 
-87
+Le casse di compensazione devono presentare ogni anno all’Ufficio federale, in conformità delle istruzioni da esso impartite, un rapporto di gestione. ...[^511]
 
-831.101
-Art. 179508
+###### Art. 179[^512] Eliminazione dei difetti
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+Le casse di compensazione devono eliminare i difetti rilevati entro un termine adeguato. Se una cassa di compensazione non ottempera a tale dovere, l’Ufficio federale le assegna un termine supplementare.
 
-Eliminazione dei difetti
+###### Art. 180 Amministrazione da parte di un commissario
 
-Le casse di compensazione devono eliminare i difetti rilevati entro un termine adeguato. Se una cassa di compensazione non ottempera a tale dovere, l’Ufficio federale
-le assegna un termine supplementare.
-Art. 180
+<sup>1</sup> L’amministrazione da parte di un commissario conformemente all’articolo 72 capoverso 3 LAVS dev’essere ordinata dal DFI nei casi di grave e ripetuta inosservanza delle disposizioni legali e delle istruzioni delle autorità.
 
-Amministrazione da parte di un commissario
+<sup>2</sup> Il DFI nomina il commissario previa consultazione del Cantone o delle associazioni fondatrici. Il commissario sostituisce l’organo superiore della cassa e il gerente della cassa e ne assume tutti gli obblighi e le competenze.
 
-1 L’amministrazione
+<sup>3</sup> Il commissario deve amministrare la cassa di compensazione in conformità delle istruzioni dell’Ufficio federale. Le spese derivanti dall’amministrazione da parte di un commissario sono a carico della cassa di compensazione.
 
-da parte di un commissario conformemente all’articolo 72
-capoverso 3 LAVS dev’essere ordinata dal DFI nei casi di grave e ripetuta inosservanza delle disposizioni legali e delle istruzioni delle autorità.
+<sup>4</sup> L’amministrazione da parte di un commissario è revocata appena è data la garanzia che i compiti incombenti alla cassa di compensazione saranno adempiti in conformità delle prescrizioni. Il commissario deve stendere un rapporto finale per il DFI.
 
-2 Il DFI nomina il commissario previa consultazione del Cantone o delle associazio-
+# Capo quinto: ...
 
-ni fondatrici. Il commissario sostituisce l’organo superiore della cassa e il gerente
-della cassa e ne assume tutti gli obblighi e le competenze.
-3 Il commissario deve amministrare la cassa di compensazione in conformità delle
+###### Art. 181 a 199[^513]
 
-istruzioni dell’Ufficio federale. Le spese derivanti dall’amministrazione da parte di
-un commissario sono a carico della cassa di compensazione.
-4 L’amministrazione da parte di un commissario è revocata appena è data la garanzia
-che i compiti incombenti alla cassa di compensazione saranno adempiti in conformità delle prescrizioni. Il commissario deve stendere un rapporto finale per il DFI.
+# Capo sesto: Contenzioso
 
-Capo quinto: ...
-Art. 181 a 199509
+###### Art. 200[^514] Competenze particolari
 
-Capo sesto: Contenzioso
-Art. 200510
+Se un ricorrente assicurato obbligatoriamente è domiciliato all’estero, l’autorità competente a giudicare il ricorso è il tribunale delle assicurazioni del Cantone in cui ha sede il datore di lavoro dell’assicurato.
 
-Competenze particolari
+###### Art. 200<sup>bis</sup> [^515]
 
-Se un ricorrente assicurato obbligatoriamente è domiciliato all’estero, l’autorità
-competente a giudicare il ricorso è il tribunale delle assicurazioni del Cantone in cui
-ha sede il datore di lavoro dell’assicurato.
-Art. 200bis 511
+###### Art. 201[^516] Competenze delle autorità in materia di ricorso
 
-508
+<sup>1</sup> L’Ufficio federale, le casse di compensazione e gli uffici AI interessati sono autorizzati a impugnare le decisioni dei tribunali cantonali delle assicurazioni al Tribunale federale. L’Ufficio federale è anche autorizzato a impugnare le decisioni del Tribunale amministrativo federale.
 
-Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954
-(RU 1954 110).
-509 Abrogati dall’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1985 (RU 1984 543).
-510 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-511 Introdotto dal n. I del DCF del 20 apr. 1951 (RU 1951 392). Abrogato dal n. I dell’O
-dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+<sup>2</sup> Le decisioni sono notificate alle autorità legittimate a ricorrere mediante invio raccomandato.
 
-88
+###### Art. 202[^517]
 
-Assicurazione per la vecchiaia e per i superstiti. O
+###### Art. 203[^518]
 
-Art. 201512
+###### Art. 203a[^519]
 
-831.101
+###### Art. 204[^520]
 
-Competenze delle autorità in materia di ricorso
+# Capo settimo: Disposizioni diverse
 
-1 L’Ufficio federale, le casse di compensazione e gli uffici AI interessati sono auto-
+###### Art. 205[^521] Diffida
 
-rizzati a impugnare le decisioni dei tribunali cantonali delle assicurazioni al Tribunale federale. L’Ufficio federale è anche autorizzato a impugnare le decisioni del
-Tribunale amministrativo federale.
-2 Le decisioni sono notificate alle autorità legittimate a ricorrere mediante invio
-raccomandato.
+<sup>1</sup> A chi viola le prescrizioni di ordine e di verificazione previste nella LAVS e nella presente ordinanza, la cassa di compensazione notifica una diffida scritta, con la quale gli addossa una tassa di diffida da 20 a 200 franchi.
 
-Art. 202513
-Art. 203514
-Art. 203a515
-Art. 204516
+<sup>2</sup> Le tasse di diffida sono esigibili dalla data in cui sono state pronunciate e possono formare l’oggetto di una compensazione.
 
-Capo settimo: Disposizioni diverse
-Art. 205517
+###### Art. 206[^522] Impiego delle tasse di diffida, delle multe d’ordine, degli interessi di mora e dei supplementi
 
-Diffida
+Il provento delle tasse di diffida, delle multe d’ordine e un quinto degli interessi di mora e dei supplementi secondo l’articolo 14<sup>bis</sup> LAVS va a favore delle casse di compensazione e serve a coprire le spese di amministrazione.
 
-1 A chi viola le prescrizioni di ordine e di verificazione previste nella LAVS e nella
+###### Art. 207[^523] Prescrizione
 
-presente ordinanza, la cassa di compensazione notifica una diffida scritta, con la
-quale gli addossa una tassa di diffida da 20 a 200 franchi.
-2 Le tasse di diffida sono esigibili dalla data in cui sono state pronunciate e possono
-formare l’oggetto di una compensazione.
+Le infrazioni alle prescrizioni d’ordine e di controllo come pure le multe d’ordine si prescrivono in un anno a contare dal giorno in cui sono state commesse, rispettivamente dal giorno in cui il provvedimento è divenuto esecutivo. La prescrizione della multa è interrotta da ogni atto diretto all’esecuzione.
 
-512
+###### Art. 208 Obbligo di denunciare gli atti punibili
 
-513
-514
+I gerenti delle casse di compensazione sono obbligati a denunciare all’istanza cantonale competente gli atti punibili nel senso degli articoli 87 e seguenti LAVS, di cui le casse di compensazione hanno conoscenza.
 
-515
-516
-517
+###### Art. 209 Obbligo di informazione
 
-Nuovo testo giusta il n. II 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Abrogato dal n. II 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
-con effetto dal 1° gen. 2007 (RU 2006 4705).
-Introdotto dal n. I dell’O del 17 set. 1997 (RU 1997 2219). Abrogato dal n. I dell’O
-dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-Abrogato dall’all. n. 15 dell’O del 30 gen. 1991 sull’approvazione di atti legislativi
-dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 370).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441).
+<sup>1</sup> Le casse di compensazione e i datori di lavoro devono permettere agli uffici di revisione o di controllo di esaminare i loro registri e documenti e fornire a essi tutte le informazioni necessarie per l’adempimento dei loro compiti di revisione e di controllo.[^524]
 
-89
+<sup>2</sup> Le persone che esercitano un’attività lucrativa indipendente, le persone che non esercitano un’attività lucrativa e i salariati i cui datori di lavoro non sono obbligati a pagare i contributi sono tenuti a fornire alle casse di compensazione informazioni conformi alla verità per quanto ciò sia necessario per l’applicazione dell’assicurazione per la vecchiaia e per i superstiti.
 
-831.101
-Art. 206518
+<sup>3</sup> Le casse di compensazione, i datori di lavoro, tutte le altre persone e gli uffici incaricati dell’esecuzione della LAVS e del controllo della stessa, nonché gli assicurati, sono obbligati a fornire all’Ufficio federale tutte le informazioni, e a inviare allo stesso, in visione, tutti gli atti necessari per l’esercizio della vigilanza.[^525]
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 209<sup>bis</sup>[^526] Vertenze concernenti la comunicazione di dati
 
-Impiego delle tasse di diffida, delle multe d’ordine, degli interessi di
-mora e dei supplementi
+L’Ufficio federale statuisce in materia di vertenze concernenti la comunicazione dei dati conformemente all’articolo 50*a* LAVS mediante decisione.
 
-Il provento delle tasse di diffida, delle multe d’ordine e un quinto degli interessi di
-mora e dei supplementi secondo l’articolo 14bis LAVS va a favore delle casse di
-compensazione e serve a coprire le spese di amministrazione.
-Art. 207519
+###### Art. 209<sup>ter</sup>[^527] Spese di comunicazione e di pubblicazione di dati
 
-Prescrizione
+<sup>1</sup> Nei casi di cui all’articolo 50*a* capoverso 4 LAVS, è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 1969[^528] sulle tasse e spese nella procedura amministrativa.
 
-Le infrazioni alle prescrizioni d’ordine e di controllo come pure le multe d’ordine si
-prescrivono in un anno a contare dal giorno in cui sono state commesse, rispettivamente dal giorno in cui il provvedimento è divenuto esecutivo. La prescrizione della
-multa è interrotta da ogni atto diretto all’esecuzione.
-Art. 208
+<sup>2</sup> Per le pubblicazioni di cui all’articolo 50*a* capoverso 3 LAVS è riscosso un emolumento a copertura delle spese.
 
-Obbligo di denunciare gli atti punibili
+<sup>3</sup> L’emolumento può essere ridotto o condonato in caso di indigenza dell’assoggettato o per altri gravi motivi.
 
-I gerenti delle casse di compensazione sono obbligati a denunciare all’istanza cantonale competente gli atti punibili nel senso degli articoli 87 e seguenti LAVS, di cui
-le casse di compensazione hanno conoscenza.
-Art. 209
+###### Art. 210[^529] Moduli
 
-Obbligo di informazione
+<sup>1</sup> L’Ufficio federale ordina l’uso di determinati moduli ufficiali e provvede alla loro edizione. Esso può prescrivere l’uso di altri moduli uniformi.
 
-1 Le casse di compensazione e i datori di lavoro devono permettere agli uffici di
+<sup>2</sup> ...[^530]
 
-revisione o di controllo di esaminare i loro registri e documenti e fornire a essi tutte
-le informazioni necessarie per l’adempimento dei loro compiti di revisione e di controllo.520
-2 Le persone che esercitano un’attività lucrativa indipendente, le persone che non
+###### Art. 211[^531] Affrancatura in blocco
 
-esercitano un’attività lucrativa e i salariati i cui datori di lavoro non sono obbligati a
-pagare i contributi sono tenuti a fornire alle casse di compensazione informazioni
-conformi alla verità per quanto ciò sia necessario per l’applicazione dell’assicurazione per la vecchiaia e per i superstiti.
-3 Le casse di compensazione, i datori di lavoro, tutte le altre persone e gli uffici inca-
+<sup>1</sup> L’affrancatura in blocco comprende le tasse ed i diritti per gli invii postali e versamenti interni delle casse di compensazione e dell’UCC. Essa può essere estesa anche ad altri organi, come pure agli invii postali e versamenti delle casse di compensazione concernenti i compiti che sono loro conferiti secondo l’articolo 63 capoverso 4 LAVS.
 
-ricati dell’esecuzione della LAVS e del controllo della stessa, nonché gli assicurati,
-sono obbligati a fornire all’Ufficio federale tutte le informazioni, e a inviare allo
-stesso, in visione, tutti gli atti necessari per l’esercizio della vigilanza.521
+<sup>2</sup> L’ufficio federale, d’intesa con l’unità aziendale Postfinance della Posta Svizzera, prescrive i particolari d’applicazione.[^532]
 
-518
+<sup>3</sup> Gli abusi sono puniti, come l’elusione della tassa, in conformità dell’articolo 62 della legge federale del 2 ottobre 1924[^533] sul servizio delle poste.
 
-Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore
-dal 1° gen. 2008 (RU 2007 373).
-519 Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951
-(RU 1951 392).
-520 Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543).
-521 Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543).
+###### Art. 211<sup>bis</sup>[^534] Impiego di mezzi del Fondo di compensazione AVS per l’informazione degli assicurati
 
-90
+<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti contribuisce finanziariamente alla realizzazione di campagne informative d’importanza nazionale. L’Ufficio federale provvede all’ideazione e al coordinamento di tali campagne. A tal fine, può farsi assistere da organizzazioni esterne.
 
-Assicurazione per la vecchiaia e per i superstiti. O
+<sup>2</sup> L’ammontare dei contributi devoluti a favore delle campagne informative dipende dalla natura e dall’importanza del progetto in questione.
 
-831.101
+<sup>3</sup> Il DFI approva l’importo da devolvere alle campagne informative. Il consiglio di amministrazione di compenswiss (Fondi di compensazione AVS/AI/IPG) è previamente consultato.[^535]
 
-Art. 209bis 522 Vertenze concernenti la comunicazione di dati
-L’Ufficio federale statuisce in materia di vertenze concernenti la comunicazione dei
-dati conformemente all’articolo 50a LAVS mediante decisione.
-Art. 209ter 523 Spese di comunicazione e di pubblicazione di dati
-1 Nei casi di cui all’articolo 50a capoverso 4 LAVS, è riscosso un emolumento se la
-comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli
-14 e 16 dell’ordinanza del 10 settembre 1969524 sulle tasse e spese nella procedura
-amministrativa.
-2 Per le pubblicazioni di cui all’articolo 50a capoverso 3 LAVS è riscosso un emolumento a copertura delle spese.
-3 L’emolumento può essere ridotto o condonato in caso di indigenza dell’assogget-
+###### Art. 211<sup>ter</sup>[^536] Esecuzione della procedura di conteggio semplificata
 
-tato o per altri gravi motivi.
-Art. 210525
+<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti accorda alle casse di compensazione contributi per le spese iniziali legate all’introduzione della procedura di conteggio semplificata secondo gli articoli 2 e 3 LLN[^537]. L’Ufficio federale provvede all’ideazione e al coordinamento.
 
-Moduli
+<sup>2</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti accorda alle casse di compensazione sussidi forfetari alle spese di amministrazione per l’esecuzione della procedura di conteggio semplificata secondo gli articoli 2 e 3 LLN. Per i datori di lavoro che applicano la procedura di conteggio semplificata, il sussidio forfetario copre le spese di amministrazione che, nonostante una gestione razionale, non possono essere finanziate dai contributi alle spese di amministrazione. L’Ufficio federale provvede all’ideazione e al coordinamento dei sussidi.
 
-1 L’Ufficio federale ordina l’uso di determinati moduli ufficiali e provvede alla loro
+<sup>3</sup> In caso di aumento dei sussidi forfetari di cui al capoverso 2, l’importo da devolvere sottostà all’approvazione del DFI.[^538]
 
-edizione. Esso può prescrivere l’uso di altri moduli uniformi.
-2 ...526
+###### Art. 211<sup>quater</sup>[^539] Indennità per spese di esecuzione irrecuperabili
 
-Art. 211527
+<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti rimborsa alle casse di compensazione le spese di esecuzione anticipate conformemente all’articolo 68 LEF[^540] se il debitore non le paga ed è stato rilasciato un attestato di carenza di beni.
 
-Affrancatura in blocco
+<sup>2</sup> L’Ufficio federale delle assicurazioni sociali è incaricato dell’esecuzione e del controllo.
 
-1 L’affrancatura in blocco comprende le tasse ed i diritti per gli invii postali e versa-
+###### Art. 212[^541] Controllo periodico
 
-menti interni delle casse di compensazione e dell’UCC. Essa può essere estesa anche
-ad altri organi, come pure agli invii postali e versamenti delle casse di compensazione concernenti i compiti che sono loro conferiti secondo l’articolo 63 capoverso 4
-LAVS.
-2 L’ufficio federale, d’intesa con l’unità aziendale Postfinance della Posta Svizzera,
-prescrive i particolari d’applicazione.528
+<sup>1</sup> L’Ufficio federale esamina periodicamente le basi tecniche dell’assicurazione. Le direttive applicabili a tale scopo soggiacciono all’approvazione di una sottocommissione della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità.[^542]
 
-522
-523
-524
-525
-526
-527
-528
+<sup>2</sup> Gli elementi di calcolo sono desunti, in primo luogo, dai dati statistici di cui dispone l’UCC; detti dati saranno elaborati per ordine e secondo le istruzioni dell’Ufficio federale. L’elaborazione può aver luogo secondo il metodo delle indagini saltuarie, eseguite su un quantitativo adeguato di materiale statistico.
 
-Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 445). Nuovo testo giusta il n. I
-dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001(RU 2000 2905).
-Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2905).
-RS 172.041.0
-Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966
-(RU 1965 1019).
-Abrogato dal n. I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
-Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966
-(RU 1965 1019).
-Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2779).
+###### Art. 212<sup>bis</sup>[^543] Rapporto dell’Ufficio federale
 
-91
+L’Ufficio federale stenderà un rapporto su ogni anno di esercizio dell’assicurazione per la vecchiaia e per i superstiti. Questo rapporto sarà pubblicato dopo esser stato approvato dal Consiglio federale.
 
-831.101
+###### Art. 213[^544]
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 214[^545] Indicazione dei fondi nel bilancio dello Stato
 
-3 Gli abusi sono puniti, come l’elusione della tassa, in conformità dell’articolo 62
+<sup>1</sup> La riserva della Confederazione per l’assicurazione per la vecchiaia, i superstiti e l’invalidità giusta l’articolo 111 LAVS deve figurare nel bilancio dello Stato.
 
-della legge federale del 2 ottobre 1924529 sul servizio delle poste.
-Art. 211bis 530 Impiego di mezzi del Fondo di compensazione AVS per
-l’informazione degli assicurati
-1 Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti
+<sup>2</sup> Il fondo è amministrato dal DFF.
 
-contribuisce finanziariamente alla realizzazione di campagne informative d’importanza nazionale. L’Ufficio federale provvede all’ideazione e al coordinamento di tali
-campagne. A tal fine, può farsi assistere da organizzazioni esterne.
-2 L’ammontare dei contributi devoluti a favore delle campagne informative dipende
+# Capo ottavo: Sussidi di costruzione alle case e ad altre istituzioni per le persone anziane[^546]
 
-dalla natura e dall’importanza del progetto in questione.
-3 Il DFI approva l’importo da devolvere alle campagne informative. Il consiglio di
+###### Art. 215 a 219[^547]
 
-amministrazione di compenswiss (Fondi di compensazione AVS/AI/IPG) è previamente consultato.531
-Art. 211ter 532 Esecuzione della procedura di conteggio semplificata
-1 Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti
+###### Art. 220[^548]
 
-accorda alle casse di compensazione contributi per le spese iniziali legate all’introduzione della procedura di conteggio semplificata secondo gli articoli 2 e 3 LLN533.
-L’Ufficio federale provvede all’ideazione e al coordinamento.
-2 Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti
+###### Art. 221[^549] Restituzione dei sussidi
 
-accorda alle casse di compensazione sussidi forfetari alle spese di amministrazione
-per l’esecuzione della procedura di conteggio semplificata secondo gli articoli 2 e 3
-LLN. Per i datori di lavoro che applicano la procedura di conteggio semplificata, il
-sussidio forfetario copre le spese di amministrazione che, nonostante una gestione
-razionale, non possono essere finanziate dai contributi alle spese di amministrazione.
-L’Ufficio federale provvede all’ideazione e al coordinamento dei sussidi.
-3 In caso di aumento dei sussidi forfetari di cui al capoverso 2, l’importo da devolve-
+<sup>1</sup> I sussidi devono essere restituiti integralmente, quando le costruzioni per cui essi furono erogati sono alienate dallo scopo a cui erano destinate, o sono trasferite a un soggetto giuridico che non è di utilità pubblica, prima che siano trascorsi 25 anni dal pagamento finale[^550].
 
-re sottostà all’approvazione del DFI.534
+<sup>2</sup> La restituzione deve essere richiesta dall’Ufficio federale entro cinque anni dall’alienazione.
 
-529
+<sup>3</sup> Per l’importo da restituire, a favore della Confederazione, esiste un diritto legale di pegno senza iscrizione nel registro fondiario e posto[^551] dopo le ipoteche legali esistenti.
 
-530
-531
-532
-533
-534
+# Capo nono:[^552] Sussidi per il promovimento dell’aiuto alla vecchiaia
 
-92
+###### Art. 222[^553] Beneficiari
 
-[CS 7 698; RU 1949 851 art. 1, 1967 1527 n. I, II, 1969 1139 n. II, 1972 2500,
-1974 1857 all. n. 17, 1975 2027, 1977 2117, 1979 1170 n. VI, 1986 1974 art. 54 n. 4,
-1993 901 all. n. 17 3128 art. 22, 1995 5489. RU 1997 2452 app. n. 1]. Vedi ora la LF del
-17 dic. 2010 sulle poste (RS 783.0).
-Introdotto dal n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 5077).
-Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal
-1° gen. 2008 (RU 2007 373).
-RS 822.41
-Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4057).
+<sup>1</sup>
 
-Assicurazione per la vecchiaia e per i superstiti. O
+Hanno diritto ai sussidi le organizzazioni attive a livello nazionale che:
 
-Art. 211quater535
+- a. si dedicano essenzialmente all’aiuto alla vecchiaia;
+- b. organizzano corsi di perfezionamento per il personale ausiliario operante nell’ambito dell’aiuto alla vecchiaia;
+- c. organizzano corsi per anziani allo scopo di favorirne l’indipendenza ed agevolarne i contatti sociali.
 
-831.101
+<sup>2</sup> L’Ufficio federale stipula con le organizzazioni ai sensi del capoverso 1 contratti di prestazioni della durata massima di quattro anni in cui sono definiti gli obiettivi da raggiungere e le prestazioni computabili.
 
-Indennità per spese di esecuzione irrecuperabili
+<sup>3</sup> L’assicurazione partecipa in proporzione ai sussidi versati dall’assicurazione per l’invalidità alle organizzazioni private di aiuto agli invalidi secondo l’articolo 74 LAI[^554] che forniscono in misura rilevante prestazioni in favore delle persone che hanno subito un danno alla salute dopo aver raggiunto l’età di pensionamento. L’ammontare della quota è stabilito secondo le disposizioni dell’articolo 108<sup>quater</sup> OAI[^555].
 
-1 Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti
+###### Art. 223[^556] Criteri di sussidio
 
-rimborsa alle casse di compensazione le spese di esecuzione anticipate conformemente all’articolo 68 LEF536 se il debitore non le paga ed è stato rilasciato un attestato di carenza di beni.
-2 L’Ufficio federale delle assicurazioni sociali è incaricato dell’esecuzione e del
+<sup>1</sup> Per gli obiettivi stabiliti nel contratto di prestazioni è corrisposto un sussidio in funzione del grado del loro raggiungimento.
 
-controllo.
-Art. 212537
+<sup>2</sup> Per le prestazioni quantificabili definite nel contratto sono fissati e corrisposti sussidi per unità di prestazione. Le prestazioni d’aiuto a domicilio o in strutture ambulatoriali possono essere sussidiate soltanto se fornite da volontari.
 
-Controllo periodico
+<sup>3</sup> Per prestazioni permanenti non quantificabili di coordinamento e di sviluppo, nel contratto sono descritti compiti e stabiliti oneri computabili per il personale.
 
-1 L’Ufficio federale esamina periodicamente le basi tecniche dell’assicurazione. Le
+<sup>4</sup> Possono essere versati sussidi per progetti finalizzati al promovimento dell’aiuto alla vecchiaia.
 
-direttive applicabili a tale scopo soggiacciono all’approvazione di una sottocommissione della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e
-l’invalidità.538
-2 Gli elementi di calcolo sono desunti, in primo luogo, dai dati statistici di cui dispone l’UCC; detti dati saranno elaborati per ordine e secondo le istruzioni dell’Ufficio
-federale. L’elaborazione può aver luogo secondo il metodo delle indagini saltuarie,
-eseguite su un quantitativo adeguato di materiale statistico.
+<sup>5</sup> I corsi di perfezionamento offerti al personale ausiliario per l’acquisizione di capacità fondamentali sono sussidiati mediante importi forfettari. I requisiti del perfezionamento sono disciplinati nel contratto di prestazioni.
 
-Art. 212bis 539 Rapporto dell’Ufficio federale
-L’Ufficio federale stenderà un rapporto su ogni anno di esercizio dell’assicurazione
-per la vecchiaia e per i superstiti. Questo rapporto sarà pubblicato dopo esser stato
-approvato dal Consiglio federale.
-Art. 213540
-Art. 214541
+<sup>6</sup> L’Ufficio federale può subordinare il versamento dei sussidi a condizioni ed obblighi.
 
-Indicazione dei fondi nel bilancio dello Stato
+###### Art. 224[^557] Ammontare dei sussidi
 
-1 La riserva della Confederazione per l’assicurazione per la vecchiaia, i superstiti e
+<sup>1</sup> I sussidi sono versati soltanto per prestazioni fornite conformemente ai criteri dell’appropriatezza e dell’economicità. L’ammontare del sussidio è fissato in funzione del volume e della portata del campo d’attività dell’organizzazione e tenendo debitamente conto della sua capacità economica e degli oneri che può ragionevolmente sostenere. Nel calcolo dell’ammontare dei sussidi sono prese in considerazione le prestazioni finanziarie di altre corporazioni territoriali di diritto pubblico.
 
-l’invalidità giusta l’articolo 111 LAVS deve figurare nel bilancio dello Stato.
-2 Il fondo è amministrato dal DFF.
+<sup>2</sup> Per l’organizzazione di perfezionamenti e corsi ai sensi dell’articolo 222 capoverso 1 lettere b e c l’Ufficio federale fissa un importo forfettario per partecipante.
 
-535
-536
-537
-538
-539
-540
-541
+###### Art. 225[^558] Procedura
 
-Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
-RS 281.1
-Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964
-(RU 1964 324).
-Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997
-(RU 1969 135).
-Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-Abrogato dal n. I dell’O del 30 nov. 2018, con effetto dal 1° gen. 2019
-(RU 2018 5077).
-Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986
-(RU 1985 913).
+<sup>1</sup> Le organizzazioni che intendono ottenere sussidi dovranno fornire, al momento della prima istanza, indicazioni sull’organizzazione, sul programma di attività e sulla situazione finanziaria.
 
-93
+<sup>2</sup> L’Ufficio federale stabilisce quali documenti debbano essere presentati per la stipula di un contratto di prestazioni.
 
-831.101
+<sup>3</sup> L’Ufficio federale stabilisce quali documenti debbano essere presentati dall’organizzazione, vigente il contratto, al più tardi sei mesi dopo la conclusione dell’anno contabile. I documenti richiesti dall’Ufficio federale in relazione a corsi e perfezionamenti vanno presentati al più tardi tre mesi dopo la conclusione dei medesimi. Prima della loro scadenza, questi termini possono essere prorogati dietro richiesta scritta debitamente motivata. L’inosservanza, senza motivo plausibile, dei termini ordinari o prorogati comporta una riduzione del sussidio di un quinto per ritardi fino a un mese e di un altro quinto per ogni ulteriore mese di ritardo.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>4</sup> L’Ufficio federale esamina i documenti e stabilisce i sussidi dovuti. Può essere concordato il versamento di acconti.
 
-Capo ottavo:
-Sussidi di costruzione alle case e ad altre istituzioni per le persone
-anziane542
-Art. 215 a 219543
-Art. 220544
-Art. 221545
+<sup>5</sup> L’organizzazione è tenuta ad informare l’Ufficio federale circa l’impiego dei sussidi e a garantire in qualsiasi momento l’accesso alla contabilità analitica agli organi di controllo.
 
-Restituzione dei sussidi
+# Capo decimo: Disposizioni finali[^559]
 
-1 I sussidi devono essere restituiti integralmente, quando le costruzioni per cui essi
+###### Art. 226[^560] Entrata in vigore ed esecuzione
 
-furono erogati sono alienate dallo scopo a cui erano destinate, o sono trasferite a un
-soggetto giuridico che non è di utilità pubblica, prima che siano trascorsi 25 anni dal
-pagamento finale546.
-2 La restituzione deve essere richiesta dall’Ufficio federale entro cinque anni
-dall’alienazione.
-3 Per l’importo da restituire, a favore della Confederazione, esiste un diritto legale di
+<sup>1</sup> Con riserva del secondo capoverso, la presente ordinanza entra in vigore il 1° gennaio 1948.
 
-pegno senza iscrizione nel registro fondiario e posto547 dopo le ipoteche legali esistenti.
+<sup>2</sup> Gli articoli 22 a 26, 29, 67, 69, 83 a 127, 131, 133, 134, 174 a 177, 186, 187, 194 a 198, 205 a 217 e 219 capoverso 3 entrano in vigore il 1° novembre 1947.
 
-Capo nono:548 Sussidi per il promovimento dell’aiuto alla vecchiaia
-Art. 222549
+<sup>3</sup> Il DFI è incaricato di eseguire la presente ordinanza. Esso può emanare prescrizioni complementari o delegare tale competenza all’Ufficio federale.
 
-Beneficiari
+# Disposizione finale della modifica del 17 giugno 1985[^561]
 
-1 Hanno diritto ai sussidi le organizzazioni attive a livello nazionale che:
+# Disposizioni finali della modifica del 13 settembre 1995[^562]
 
-542
-543
-544
-545
-546
-547
+# Disposizioni finali della modifica del 29 novembre 1995[^563]
 
-548
-549
+a. ...[^564]
 
-94
-
-a.
-
-si dedicano essenzialmente all’aiuto alla vecchiaia;
-
-b.
-
-organizzano corsi di perfezionamento per il personale ausiliario operante
-nell’ambito dell’aiuto alla vecchiaia;
-
-c.
-
-organizzano corsi per anziani allo scopo di favorirne l’indipendenza ed agevolarne i contatti sociali.
-
-Nuovo testo giusta il n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
-(RU 1974 1594).
-Abrogati dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
-Introdotto dal n. 1 dell’O del 18 ott. 1974 (RU 1974 1594). Abrogato dal n. I dell’O del
-24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
-Introdotto dal n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
-RU 1975 900
-Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
-delle disp. di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato).
-Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla
-fine del presente testo.
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-2 L’Ufficio federale stipula con le organizzazioni ai sensi del capoverso 1 contratti di
-
-prestazioni della durata massima di quattro anni in cui sono definiti gli obiettivi da
-raggiungere e le prestazioni computabili.
-3 L’assicurazione partecipa in proporzione ai sussidi versati dall’assicurazione per
-
-l’invalidità alle organizzazioni private di aiuto agli invalidi secondo l’articolo 74
-LAI550 che forniscono in misura rilevante prestazioni in favore delle persone che
-hanno subito un danno alla salute dopo aver raggiunto l’età di pensionamento.
-L’ammontare della quota è stabilito secondo le disposizioni dell’articolo 108quater
-OAI551.
-Art. 223552
-
-Criteri di sussidio
-
-1 Per gli obiettivi stabiliti nel contratto di prestazioni è corrisposto un sussidio in
-
-funzione del grado del loro raggiungimento.
-2 Per le prestazioni quantificabili definite nel contratto sono fissati e corrisposti
-
-sussidi per unità di prestazione. Le prestazioni d’aiuto a domicilio o in strutture
-ambulatoriali possono essere sussidiate soltanto se fornite da volontari.
-3 Per prestazioni permanenti non quantificabili di coordinamento e di sviluppo, nel
-
-contratto sono descritti compiti e stabiliti oneri computabili per il personale.
-4 Possono essere versati sussidi per progetti finalizzati al promovimento dell’aiuto
-
-alla vecchiaia.
-5I
-
-corsi di perfezionamento offerti al personale ausiliario per l’acquisizione di
-capacità fondamentali sono sussidiati mediante importi forfettari. I requisiti del
-perfezionamento sono disciplinati nel contratto di prestazioni.
-
-6 L’Ufficio federale può subordinare il versamento dei sussidi a condizioni ed obbli-
-
-ghi.
-Art. 224553
-
-Ammontare dei sussidi
-
-1 I sussidi sono versati soltanto per prestazioni fornite conformemente ai criteri
-
-dell’appropriatezza e dell’economicità. L’ammontare del sussidio è fissato in funzione del volume e della portata del campo d’attività dell’organizzazione e tenendo
-debitamente conto della sua capacità economica e degli oneri che può ragionevolmente sostenere. Nel calcolo dell’ammontare dei sussidi sono prese in considerazione le prestazioni finanziarie di altre corporazioni territoriali di diritto pubblico.
-
-550
-551
-552
-
-RS 831.20
-RS 831.201
-Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla
-fine del presente testo.
-553 Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla
-fine del presente testo.
-
-95
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-2 Per l’organizzazione di perfezionamenti e corsi ai sensi dell’articolo 222 capo-
-
-verso 1 lettere b e c l’Ufficio federale fissa un importo forfettario per partecipante.
-Art. 225554
-
-Procedura
-
-1 Le organizzazioni che intendono ottenere sussidi dovranno fornire, al momento
-
-della prima istanza, indicazioni sull’organizzazione, sul programma di attività e sulla
-situazione finanziaria.
-2 L’Ufficio
-
-federale stabilisce quali documenti debbano essere presentati per la
-stipula di un contratto di prestazioni.
-
-3 L’Ufficio federale stabilisce quali documenti debbano essere presentati dall’orga-
-
-nizzazione, vigente il contratto, al più tardi sei mesi dopo la conclusione dell’anno
-contabile. I documenti richiesti dall’Ufficio federale in relazione a corsi e perfezionamenti vanno presentati al più tardi tre mesi dopo la conclusione dei medesimi.
-Prima della loro scadenza, questi termini possono essere prorogati dietro richiesta
-scritta debitamente motivata. L’inosservanza, senza motivo plausibile, dei termini
-ordinari o prorogati comporta una riduzione del sussidio di un quinto per ritardi fino
-a un mese e di un altro quinto per ogni ulteriore mese di ritardo.
-4 L’Ufficio federale esamina i documenti e stabilisce i sussidi dovuti. Può essere
-
-concordato il versamento di acconti.
-5 L’organizzazione
-
-è tenuta ad informare l’Ufficio federale circa l’impiego dei
-sussidi e a garantire in qualsiasi momento l’accesso alla contabilità analitica agli
-organi di controllo.
-
-Capo decimo: Disposizioni finali555
-Art. 226556
-
-Entrata in vigore ed esecuzione
-
-1 Con riserva del secondo capoverso, la presente ordinanza entra in vigore il 1° gen-
-
-naio 1948.
-2 Gli articoli 22 a 26, 29, 67, 69, 83 a 127, 131, 133, 134, 174 a 177, 186, 187, 194 a
-
-198, 205 a 217 e 219 capoverso 3 entrano in vigore il 1° novembre 1947.
-3 Il DFI è incaricato di eseguire la presente ordinanza. Esso può emanare prescrizio-
-
-ni complementari o delegare tale competenza all’Ufficio federale.
-
-554
-
-Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla
-fine del presente testo.
-555 Nuovo testo giusta il n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975
-(RU 1974 1594). Originario Capo nono.
-556 Originario art. 222.
-
-96
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-Disposizione finale della modifica del 17 giugno 1985557
-Disposizioni finali della modifica del 13 settembre 1995558
-Disposizioni finali della modifica del 29 novembre 1995559
-a. ...560
 b. Conversione delle rendite in corso
-1 Se la conversione delle rendite di persone vedove in virtù del numero 1 lettera c
 
-capoverso 7 delle disposizioni transitorie della decima revisione dell’AVS comporta
-una prestazione inferiore, il nuovo reddito annuo medio determinante è stabilito
-come segue:
-a.
+<sup>1</sup> Se la conversione delle rendite di persone vedove in virtù del numero 1 lettera c capoverso 7 delle disposizioni transitorie della decima revisione dell’AVS comporta una prestazione inferiore, il nuovo reddito annuo medio determinante è stabilito come segue:
 
-se il vecchio reddito annuo medio determinante si situa tra l’importo minimo
-della rendita di vecchiaia moltiplicato per 60 e l’importo minimo della rendita di vecchiaia moltiplicato per 72, il nuovo reddito annuo corrisponde al
-vecchio reddito medio ridotto dell’importo minimo della rendita di vecchiaia
-moltiplicato per 15,6 e diviso per 1,2.
+- a. se il vecchio reddito annuo medio determinante si situa tra l’importo minimo della rendita di vecchiaia moltiplicato per 60 e l’importo minimo della rendita di vecchiaia moltiplicato per 72, il nuovo reddito annuo corrisponde al vecchio reddito medio ridotto dell’importo minimo della rendita di vecchiaia moltiplicato per 15,6 e diviso per 1,2.
+- b. se il vecchio reddito annuo medio determinante ammonta almeno all’importo minimo della rendita di vecchiaia moltiplicato per 72, il nuovo valore corrisponde all’importo minimo della rendita di vecchiaia moltiplicato per 48.
 
-b.
+<sup>2</sup> Se la conversione del reddito annuo medio determinante delle persone divorziate in virtù del numero 1 lettera c capoverso 7 delle disposizioni transitorie della decima revisione dell’AVS non comporta un reddito più elevato, è mantenuto il vecchio valore.
 
-se il vecchio reddito annuo medio determinante ammonta almeno all’importo minimo della rendita di vecchiaia moltiplicato per 72, il nuovo valore
-corrisponde all’importo minimo della rendita di vecchiaia moltiplicato
-per 48.
-
-2 Se la conversione del reddito annuo medio determinante delle persone divorziate in
-
-virtù del numero 1 lettera c capoverso 7 delle disposizioni transitorie della decima
-revisione dell’AVS non comporta un reddito più elevato, è mantenuto il vecchio
-valore.
 c. Età flessibile per il godimento della rendita
-1 Il nuovo disciplinamento relativo al supplemento delle rendite rinviate si applica
 
-anche a tutte le rendite rinviate che non sono ancora state revocate al momento
-dell’entrata in vigore della decima revisione dell’AVS.
-2 All’atto della conversione delle rendite per coniugi beneficianti di un supplemento
+<sup>1</sup> Il nuovo disciplinamento relativo al supplemento delle rendite rinviate si applica anche a tutte le rendite rinviate che non sono ancora state revocate al momento dell’entrata in vigore della decima revisione dell’AVS.
 
-per il rinvio secondo il numero 1 lettera c capoverso 5 delle disposizioni transitorie
-della decima revisione dell’AVS, il supplemento è ripartito per metà tra le due nuove
-rendite. Dopo il decesso di uno dei coniugi il supplemento è aumentato di un terzo.
-557
+<sup>2</sup> All’atto della conversione delle rendite per coniugi beneficianti di un supplemento per il rinvio secondo il numero 1 lettera c capoverso 5 delle disposizioni transitorie della decima revisione dell’AVS, il supplemento è ripartito per metà tra le due nuove rendite. Dopo il decesso di uno dei coniugi il supplemento è aumentato di un terzo.
 
-RU 1985 913. Abrogata dal n. IV 42 dell’O del 22 ago. 2007 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
-(RU 2007 4477).
-558 RU 1995 4376. Abrogate dal n. IV 42 dell’O del 22 ago. 2007 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
-(RU 2007 4477).
-559 RU 1996 668
-560 Abrogata dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-97
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-3 Per le donne nate tra il 1939 e il 1947, la percentuale dell’importo della riduzione
-in caso di anticipazione della rendita secondo l’articolo 56 capoverso 2 OAVS è del
-3,4 per cento della rendita anticipata per anno di anticipazione.
+<sup>3</sup> Per le donne nate tra il 1939 e il 1947, la percentuale dell’importo della riduzione in caso di anticipazione della rendita secondo l’articolo 56 capoverso 2 OAVS è del 3,4 per cento della rendita anticipata per anno di anticipazione.
 
 d. Versamento della rendita da parte del datore di lavoro
-1 La cassa di compensazione comunica al datore di lavoro i dati necessari se que-
 
-st’ultimo versa la rendita o l’assegno per grandi invalidi.
-2 Il datore di lavoro deve comprovare periodicamente alla cassa di compensazione
+<sup>1</sup> La cassa di compensazione comunica al datore di lavoro i dati necessari se quest’ultimo versa la rendita o l’assegno per grandi invalidi.
 
-che ha versato le rendite e gli assegni per grandi invalidi.
-3 Il datore di lavoro deve avvisare la cassa di compensazione appena è informato che
+<sup>2</sup> Il datore di lavoro deve comprovare periodicamente alla cassa di compensazione che ha versato le rendite e gli assegni per grandi invalidi.
 
-il diritto a una rendita o a un assegno per grandi invalidi si è estinto in seguito a
-decesso o per altra causa, oppure se la posta o la banca non hanno, per altre ragioni,
-potuto eseguire il pagamento.
-4 I datori di lavoro che versano le rendite ai loro salariati sono autorizzati a trasmet-
+<sup>3</sup> Il datore di lavoro deve avvisare la cassa di compensazione appena è informato che il diritto a una rendita o a un assegno per grandi invalidi si è estinto in seguito a decesso o per altra causa, oppure se la posta o la banca non hanno, per altre ragioni, potuto eseguire il pagamento.
 
-tere loro, con lo stesso versamento, senza spese di porto, altre prestazioni periodiche
-d’assicurazione o di previdenza versate da loro stessi o da un’istituzione d’assicurazione o di previdenza indipendente in rapporto con la loro impresa.
-5 I datori di lavoro hanno il diritto di versare le rendite a un terzo o a un’autorità
+<sup>4</sup> I datori di lavoro che versano le rendite ai loro salariati sono autorizzati a trasmettere loro, con lo stesso versamento, senza spese di porto, altre prestazioni periodiche d’assicurazione o di previdenza versate da loro stessi o da un’istituzione d’assicurazione o di previdenza indipendente in rapporto con la loro impresa.
 
-soltanto se la cassa di compensazione lo ha deciso.561
-6 I datori di lavoro possono esigere dalla cassa di compensazione che essa metta
+<sup>5</sup> I datori di lavoro hanno il diritto di versare le rendite a un terzo o a un’autorità soltanto se la cassa di compensazione lo ha deciso.[^565]
 
-mensilmente a loro disposizione, sotto forma di un anticipo senza interessi, i fondi
-necessari al versamento delle rendite e degli assegni per grandi invalidi.
+<sup>6</sup> I datori di lavoro possono esigere dalla cassa di compensazione che essa metta mensilmente a loro disposizione, sotto forma di un anticipo senza interessi, i fondi necessari al versamento delle rendite e degli assegni per grandi invalidi.
 
-Disposizioni finali della modifica del 16 settembre 1996562
-Disposizioni finali della modifica del 27 aprile 1998563
-1 I contratti di prestazioni ai sensi dell’articolo 224 capoverso 1 devono essere sti-
+# Disposizioni finali della modifica del 16 settembre 1996[^566]
 
-pulati al più tardi entro la fine del 1999 con organizzazioni aventi già diritto al sussidio al momento dell’entrata in vigore della presente modifica.
-2 Fino all’entrata in vigore dei contratti di prestazioni, al più tardi però entro la fine
-del 1999, le organizzazioni previste all’articolo 222 capoverso 1 lettera a ricevono
-sussidi secondo il diritto vigente.
+# Disposizioni finali della modifica del 27 aprile 1998[^567]
 
-561
-
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3710).
-562 RU 1996 2758. Abrogate dal n. IV 42 dell’O del 22 ago. 2007 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
-(RU 2007 4477).
-563 RU 1998 1499
-
-98
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-Disposizione derogatoria per gli anni di contribuzione 2000 e 2001564
-Disposizioni finali della modifica del 1° marzo 2000565
-Disposizione finale della modifica del 17 ottobre 2007566
-1 Gli
-
-articoli 8bis e 8ter sono applicabili alle prestazioni sociali versate a partire
-dall’entrata in vigore della presente modifica sulle quali non sono ancora stati riscossi contributi a tale data.
-2 Per la determinazione del reddito di un’attività lucrativa indipendente nell’anno di
-entrata in vigore della modifica dell’articolo 18 capoverso 1bis, possono essere
-dedotte soltanto le perdite commerciali subite e allibrate in quell’anno e nell’anno
-immediatamente precedente.
-
-Disposizioni finali della modifica del 7 novembre 2007567
-1 Gli organi incaricati dell’esecuzione, del controllo o della vigilanza nell’ambito
-
-delle seguenti assicurazioni sociali utilizzano il numero d’assicurato secondo il
-diritto anteriore fino al 30 giugno 2008:
-a.
-
-l’AVS secondo la LAVS;
-
-b.
-
-l’assicurazione per l’invalidità secondo la LAI568;
-
-c.
-
-le prestazioni complementari secondo la legge federale del 19 marzo 1965569
-sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
-
-d.
-
-l’ordinamento delle indennità di perdita di guadagno secondo la legge del
-25 settembre 1952570 sulle indennità di perdita di guadagno;
-
-e.
-
-gli assegni familiari nell’agricoltura secondo la LAF571.
-
-2 Gli organi incaricati dell’esecuzione, del controllo o della vigilanza nell’ambito
-
-dell’assicurazione contro la disoccupazione secondo la legge del 25 giugno 1982572
-sull’assicurazione contro la disoccupazione possono utilizzare il numero d’assicurato
-conformemente al diritto anteriore al massimo fino al 31 dicembre 2008.
-564
-565
-566
-567
-568
-569
-
-570
-571
-572
-
-RU 1999 3044. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali
-dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
-RU 2000 1441. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali
-dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
-RU 2007 5125
-RU 2007 5271
-RS 831.20
-[RU 1965 535, 1969 120, 1971 32, 1972 2537 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017,
-1986 699, 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 685 n. I 5 701 n. I 6 3371 all. n. 9
-3453, 2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35].
-
-RS 834.1
-RS 836.1
-RS 837.0
-
-99
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-3 Fino al 31 dicembre 2008, l’UCC assegna, oltre al numero d’assicurato secondo il
-
-nuovo diritto, anche il numero d’assicurato secondo il diritto anteriore.
-
-Disposizione finale della modifica del 7 novembre 2007573
-La presente modifica degli articoli 222–225 è applicabile soltanto a formazioni e
-perfezionamenti iniziati successivamente alla sua entrata in vigore.
-
-Disposizioni finali della modifica del 24 settembre 2010574
-1 Le disposizioni concernenti le indennità per le comunicazioni fiscali giusta gli
-
-articoli 27 capoverso 4 e 29 capoverso 7 si applicano alle comunicazioni fiscali
-trasmesse a partire dall’entrata in vigore della presente modifica.
-2 Per ogni anno di contribuzione, le autorità fiscali che non trasmettono le comuni-
-
-cazioni attraverso la piattaforma informatica e di comunicazione centrale della
-Confederazione Sedex ricevono, per ogni persona esercitante un’attività lucrativa
-indipendente, per ogni persona senza attività lucrativa tenuta a versare più del contributo minimo e per ogni salariato il cui datore di lavoro non è tenuto a pagare i
-contributi, le seguenti indennità prelevate dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti:
-a.
-
-per le comunicazioni trasmesse nel 2011: 7 franchi;
-
-b.
-
-per le comunicazioni trasmesse nel 2012: 6 franchi;
-
-c.
-
-per le comunicazioni trasmesse nel 2013: 5 franchi;
-
-d.
-
-per le comunicazioni trasmesse a partire dal 2014: 3 franchi.
-
-Disposizione finale della modifica del 21 settembre 2012575
-Per quanto concerne gli obblighi di attestazione di cui all’articolo 143 capoverso 3, è
-applicabile per analogia l’articolo 18 (Disposizioni transitorie) dell’ordinanza del
-27 giugno 2012576 sulle partecipazioni di collaboratore.
-
-573
-574
-575
-576
-
-100
-
-RU 2007 5823
-RU 2010 4573
-RU 2012 6329
-RS 642.115.325.1
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-Indice
-
-Capo primo: Persone assicurate
-A. Assoggettamento
-Cittadini svizzeri che lavorano all’estero al servizio di
-un’organizzazione internazionale ...................................................Art. 1
-Cittadini svizzeri che lavorano all’estero al servizio di
-un’organizzazione privata di assistenza .......................................Art. 1a
-
-B. Esenzioni dall’assicurazione
-Stranieri con privilegi diplomatici ................................................Art. 1b
-Periodo di tempo relativamente breve ............................................Art. 2
-Persone che partecipano ad un’assicurazione statale estera
-per la vecchiaia e per i superstiti ....................................................Art. 3
-Abrogato .........................................................................................Art. 4
-
-C. Adesione all’assicurazione
-I. Persone occupate all’estero da un datore di lavoro in
-Svizzera
-Diritto di continuare l’assicurazione...............................................Art. 5
-Richiesta .......................................................................................Art. 5a
-Inizio dell’assicurazione ...............................................................Art. 5b
-Fine dell’assicurazione ................................................................. Art. 5c
-
-II. Persone domiciliate in Svizzera che non sono
-assicurate in base a una convenzione internazionale
-Condizioni d’adesione ..................................................................Art. 5d
-Inizio dell’assicurazione ............................................................... Art. 5e
-Fine dell’assicurazione ................................................................. Art. 5f
-
-III. Studenti senza attività lucrativa domiciliati all’estero
-Diritto alla continuazione dell’assicurazione ...............................Art. 5g
-Inizio dell’assicurazione ...............................................................Art. 5h
-Fine dell’assicurazione ................................................................. Art. 5i
-
-IV. Persone senza attività lucrativa che accompagnano
-all’estero il loro coniuge assicurato
-Inizio dell’assicurazione ............................................................... Art. 5j
-Fine dell’assicurazione ................................................................. Art. 5k
-
-101
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Capo secondo: Contributi
-A. Contributi degli assicurati che esercitano
-un’attività lucrativa
-Nozioni del reddito da un’attività lucrativa ................................... Art. 6
-Abrogato ..................................................................................... Art. 6bis
-Reddito lucrativo realizzato all’estero ........................................ Art. 6ter
-Contributi dovuti dagli assicurati dopo il 64° o il 65° anno
-di età........................................................................................ Art. 6quater
-
-I. Contributi previsti sul reddito proveniente da
-un’attività dipendente
-Salario determinante. Elementi ...................................................... Art. 7
-Salario determinante. Eccezioni .................................................... Art. 8
-Prestazioni sociali in caso di previdenza professionale
-insufficiente ................................................................................ Art. 8bis
-Prestazioni sociali in caso di licenziamento per motivi
-aziendali ...................................................................................... Art. 8ter
-Prestazioni versate in casi di rigore ........................................ Art. 8quater
-Spese generali ................................................................................ Art. 9
-Abrogato ...................................................................................... Art. 10
-Vitto e alloggio ............................................................................ Art. 11
-Abrogato ...................................................................................... Art. 12
-Reddito in natura di altra specie .................................................. Art. 13
-Membri della famiglia del capo azienda che lavorano con
-lui ................................................................................................. Art. 14
-Mance .......................................................................................... Art. 15
-Contributi dei lavoratori i cui datori di lavoro non sono
-tenuti a pagare i contributi ........................................................... Art. 16
-
-II. Contributi prelevati sul reddito proveniente da
-un’attività indipendente
-1. In generale
-Nozione di reddito proveniente da un’attività lucrativa
-indipendente ................................................................................. Art. 17
-Deduzioni dal reddito .................................................................. Art. 18
-Reddito di poco conto proveniente da attività indipendenti
-esercitate a titolo accessorio ........................................................ Art. 19
-Persone tenute a pagare i contributi ............................................. Art. 20
-Tavola scalare dei contributi per le persone esercitanti
-un’attività lucrativa indipendente ................................................ Art. 21
-
-102
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-2. Fissazione e determinazione dei contributi
-Anno di contribuzione e calcolo dei contributi nel tempo............Art. 22
-Determinazione del reddito e del capitale proprio........................Art. 23
-Contributi d’acconto .....................................................................Art. 24
-Fissazione e compensazione .........................................................Art. 25
-Abrogato .......................................................................................Art. 26
-Comunicazione delle autorità fiscali ............................................Art. 27
-
-B. Contributi delle persone che non esercitano
-un’attività lucrativa
-Calcolo dei contributi ...................................................................Art. 28
-Persone la cui attività lucrativa non è durevolmente
-esercitata a tempo pieno ........................................................... Art. 28bis
-Anno di contribuzione e basi di calcolo .......................................Art. 29
-Notifica degli studenti da parte degli istituti scolastici............. Art. 29bis
-Riscossione dei contributi da parte degli istituti scolastici ........Art. 29ter
-Imputazione, dei contributi versati, al reddito di un’attività
-lucrativa ........................................................................................Art. 30
-
-C. Riduzione e condono dei contributi delle persone
-che esercitano un’attività lucrativa indipendente e
-delle persone che non esercitano un’attività lucrativa
-Riduzione dei contributi ...............................................................Art. 31
-Condono dei contributi .................................................................Art. 32
-
-D. Contributi dei datori di lavoro
-Eccezioni all’obbligo di pagare i contributi .................................Art. 33
-
-E. Riscossione dei contributi
-I. In generale
-Periodi di pagamento ....................................................................Art. 34
-Diffida di pagamento dei contributi e per il regolamento
-dei conti ......................................................................................Art. 34a
-Dilazione di pagamento ..............................................................Art. 34b
-Contributi irrecuperabili ............................................................. Art. 34c
-
-II. Contributi paritari
-Salario di poco conto ..................................................................Art. 34d
-Contributi d’acconto .....................................................................Art. 35
-Conteggio e compensazione .........................................................Art. 36
-Riscossione dei contributi dei vignaioli a cottimo .......................Art. 37
-103
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Tassazione d’ufficio..................................................................... Art. 38
-
-III. Pagamento di contributi arretrati e restituzione di
-contributi
-Pagamento di contributi arretrati ................................................. Art. 39
-Condono del debito ...................................................................... Art. 40
-Ricupero di contributi non dovuti ................................................ Art. 41
-
-IV. Interessi
-Interessi di mora ....................................................................... Art. 41bis
-Interessi compensativi .............................................................. Art. 41ter
-Varie ............................................................................................ Art. 42
-
-F. Garanzia degli eredi
-... .................................................................................................. Art. 43
-
-Capo terzo: Rendite e assegno per grandi invalidi
-A. Diritto alla rendita
-Abrogati ................................................................................Art. 44 e 45
-Diritto alla rendita per vedove e per vedovi ................................ Art. 46
-Rendite d’orfani per figli postumi ............................................... Art. 47
-Abrogato ...................................................................................... Art. 48
-Rendite per affiliati ...................................................................... Art. 49
-Formazione ............................................................................... Art. 49bis
-Fine o interruzione della formazione ........................................ Art. 49ter
-
-B. Rendite ordinarie
-Concetto dell’anno intero di contribuzione ................................. Art. 50
-Determinazione della durata di contribuzione degli anni
-1948–1968 ................................................................................. Art. 50a
-Ripartizione dei redditi a. Disposizioni generali ....................... Art. 50b
-b. Domanda di ripartizione dei redditi in caso di divorzio o
-di annullamento del matrimonio .................................................Art. 50c
-c. Compiti delle casse di compensazione committenti .............. Art. 50d
-d. Compiti delle casse di compensazione interessate .................Art. 50e
-e. Procedura in caso di deposito della domanda di
-ripartizione dei redditi da parte di uno dei coniugi ..................... Art. 50f
-f. Procedura in caso di riscossione di una rendita ...................... Art. 50g
-g. Effetto della ripartizione dei redditi ....................................... Art. 50h
-Calcolo del reddito annuo medio ................................................. Art. 51
-Fattori di rivalutazione .............................................................. Art. 51bis
-104
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-Adeguamento delle rendite all’evoluzione dei salari e dei
-prezzi .........................................................................................Art. 51ter
-Comunicazione dell’importo della rendita adeguata ............ Art. 51quater
-Scala delle rendite parziali............................................................Art. 52
-Insorgere dell’evento assicurato prima di compiere 21 anni ......Art. 52a
-Conteggio dei periodi di contribuzione compiuti prima dei
-20 anni ........................................................................................Art. 52b
-Periodi di contribuzione nell’anno in cui sorge il diritto
-alla rendita .................................................................................. Art. 52c
-Conteggio degli anni di contribuzione mancanti ........................Art. 52d
-Diritto all’attribuzione di accrediti per compiti educativi .......... Art. 52e
-Computo di accrediti per compiti educativi ............................... Art. 52f
-Assegnazione di accrediti per compiti educativi in caso di
-autorità parentale congiunta di genitori divorziati o non
-uniti in matrimonio .................................................................. Art. 52fbis
-Accrediti per compiti assistenziali a. Condizione della
-facile raggiungibilità ...................................................................Art. 52g
-Abrogato .....................................................................................Art. 52h
-Condizioni soddisfatte contemporaneamente da parecchie
-persone ...................................................................................... Art. 52ic.
-Computo di accrediti per compiti assistenziali ........................ Art. 52kd.
-Domanda................................................................................... Art. 52le.
-Tavole delle rendite ......................................................................Art. 53
-Somma delle rendite spettanti ai coniugi con durata di
-contribuzione incompleta ......................................................... Art. 53bis
-Calcolo delle rendite per superstiti ...............................................Art. 54
-Riduzione delle rendite per figli e delle rendite per orfani ....... Art. 54bis
-
-C. Rendite straordinarie
-Riduzione delle rendite straordinarie per figli e per orfani ..........Art. 55
-
-D. Età flessibile per il godimento della rendita
-I. Rinvio della rendita
-Esclusione del rinvio delle rendite ........................................... Art. 55bis
-Supplemento per il rinvio della rendita .....................................Art. 55ter
-Dichiarazione di rinvio e revoca........................................... Art. 55quater
-
-II. Anticipazione della rendita
-Importo della riduzione ................................................................Art. 56
-Riduzione delle rendite per superstiti ...........................................Art. 57
-
-105
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-E. Calcolo anticipato della rendita
-Diritto e costi ............................................................................... Art. 58
-Competenza ................................................................................. Art. 59
-Basi di calcolo.............................................................................. Art. 60
-Abrogati ................................................................................Art. 61 a 66
-
-F. Assegno per grandi invalidi e mezzi ausiliari
-Assegno per grandi invalidi ...................................................... Art. 66bis
-Mezzi ausiliari .......................................................................... Art. 66ter
-
-G. Rapporto con l’assegno per grandi invalidi
-dell’assicurazione contro gli infortuni
-.............................................................................................. Art. 66quater
-
-H. Disposizioni varie
-I. Esercizio del diritto
-..................................................................................................... Art. 67
-
-II. Determinazione delle rendite
-Rendite ordinarie ......................................................................... Art. 68
-Abrogato ...................................................................................... Art. 69
-
-III. Determinazione dell’assegno per grandi invalidi
-Richiesta ................................................................................... Art. 69bis
-Accertamento della grande invalidità ....................................... Art. 69ter
-Deliberazione ........................................................................ Art. 69quater
-Decisione .......................................................................... Art. 69quinquies
-
-IV. Disposizioni procedurali comuni
-Comunicazione dei dati concernenti le rendite e registro
-delle rendite ................................................................................. Art. 70
-Avviso obbligatorio .................................................................. Art. 70bis
-
-V. Pagamento della rendita e dell’assegno per grandi
-invalidi
-Modo di pagamento ..................................................................... Art. 71
-Abrogato ................................................................................... Art. 71bis
-Versamento della rendita per i figli .......................................... Art. 71ter
-Termini ........................................................................................ Art. 72
-Prova del pagamento.................................................................... Art. 73
-Misure di garanzia ....................................................................... Art. 74
-Cumulo con altri pagamenti di rendite ........................................ Art. 75
-
-106
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-Abrogati ............................................................................ Art. 76 e 76bis
-
-VI. Ricupero e impossibilità di restituzione
-Ricupero delle rendite non ricevute ..............................................Art. 77
-Abrogati ................................................................................ Art. 78 e 79
-Crediti per restituzione di rendite irrecuperabili....................... Art. 79bis
-Ricupero e impossibilità di restituzione di assegni per
-grandi invalidi ............................................................................Art. 79ter
-
-VII. ...
-Abrogato ............................................................................... Art. 79quater
-
-Capo quarto: Organizzazione
-A. ...
-Abrogati ................................................................................ Art. 80 a 82
-
-B. Casse di compensazione professionali
-I. In generale
-Associazioni autorizzate a costituire casse di
-compensazione .............................................................................Art. 83
-Costituzione di casse di compensazione in comune .....................Art. 84
-Condizioni per la costituzione di una cassa di
-compensazione professionale .......................................................Art. 85
-Applicazione regolare dell’assicurazione .....................................Art. 86
-Costituzione provvisoria delle casse ............................................Art. 87
-
-II. Casse di compensazione professionali paritetiche
-Nozione delle associazioni di salariati..........................................Art. 88
-Partecipazione delle organizzazioni della minoranza ...................Art. 89
-Condizioni della partecipazione paritetica ...................................Art. 90
-Spese di amministrazione .............................................................Art. 91
-
-III. Prestazione della garanzia
-Disposizioni applicabili ................................................................Art. 92
-Pegno di cartevalori ......................................................................Art. 93
-Liberazione ...................................................................................Art. 94
-Fideiussioni...................................................................................Art. 95
-Forma e durata delle fideiussioni..................................................Art. 96
-Importo della garanzia ..................................................................Art. 97
-
-IV. Costituzione della cassa
-Domanda.......................................................................................Art. 98
-
-107
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Costituzione di nuove casse di compensazione e
-trasformazione di casse di compensazione esistenti .................... Art. 99
-
-V. Regolamento della cassa
-Approvazione ............................................................................. Art. 100
-Contenuto ................................................................................... Art. 101
-
-VI. Comitato direttivo della cassa
-In generale ................................................................................. Art. 102
-Sedute ........................................................................................ Art. 103
-Compiti e competenze ............................................................... Art. 104
-Rappresentanza delle associazioni di salariati ........................... Art. 105
-
-VII. Gerente della cassa
-................................................................................................... Art. 106
-
-VIII. Scioglimento della cassa di compensazione
-................................................................................................... Art. 107
-
-C. Casse di compensazione cantonali
-Abrogato .................................................................................... Art. 108
-Rappresentanza esterna .............................................................. Art. 109
-
-D. Casse di compensazione della Confederazione
-I. Cassa di compensazione federale
-Costituzione e organizzazione ................................................... Art. 110
-Affiliazione alla Cassa ............................................................... Art. 111
-Abrogato .................................................................................... Art. 112
-
-II. Cassa svizzera di compensazione
-................................................................................................... Art. 113
-
-E. Agenzie delle casse di compensazione
-Agenzie delle casse di compensazione professionali ................ Art. 114
-Agenzie delle casse di compensazione cantonali ...................... Art. 115
-Compiti delle agenzie ................................................................ Art. 116
-
-F. Affiliazione alle casse
-I. Cassa competente a riscuotere i contributi
-Datori di lavoro e persone che esercitano un’attività
-lucrativa indipendente ................................................................ Art. 117
-Persone che non esercitano un’attività lucrativa ....................... Art. 118
-Salariati, in casi particolari ........................................................ Art. 119
-
-108
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-Disposizioni particolari ..............................................................Art. 120
-Passaggio da una cassa all’altra ..................................................Art. 121
-
-II. Cassa competente a fissare e a pagare le rendite
-Rendite ordinarie in Svizzera .....................................................Art. 122
-Rendite ordinarie all’estero ........................................................Art. 123
-Rendite straordinarie ..................................................................Art. 124
-Passaggio da una cassa all’altra ..................................................Art. 125
-Assegno per grandi invalidi .................................................... Art. 125bis
-Accrediti per compiti assistenziali...........................................Art. 125ter
-
-III. Disposizioni comuni
-Disposizioni particolari ..............................................................Art. 126
-Abrogato .....................................................................................Art. 127
-
-G. Compiti delle casse di compensazione
-Abrogato .....................................................................................Art. 128
-Controllo dell’assoggettamento di tutte le persone tenute a
-pagare i contributi .......................................................................Art. 129
-Condizioni per l’assegnazione di altri compiti ...........................Art. 130
-Procedura per l’assegnazione di altri compiti.............................Art. 131
-Disposizioni particolari ..............................................................Art. 132
-Esecuzione tramite terzi di compiti incombenti alle casse
-di compensazione ................................................................... Art. 132bis
-Emolumenti .............................................................................Art. 132ter
-
-H. Numero d’assicurato
-I. Caratteristiche e assegnazione
-Numero d’assicurato ...................................................................Art. 133
-Assegnazione .......................................................................... Art. 133bis
-Abrogato .....................................................................................Art. 134
-
-II. Utilizzazione sistematica del numero d’assicurato al di
-fuori dell’AVS
-Utilizzazione sistematica del numero d’assicurato................. Art. 134bis
-Annuncio dell’utilizzazione sistematica del numero
-d’assicurato ..............................................................................Art. 134ter
-Comunicazione e verifica del numero d’assicurato............ Art. 134quater
-Misure di garanzia .......................................................... Art. 134quinquies
-Obbligo di pagare emolumenti ........................................... Art. 134sexies
-Emolumenti ........................................................................ Art. 134septies
-Ordinanza generale sugli emolumenti ................................. Art. 134octies
-109
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Hbis. Certificato di assicurazione e conto individuale
-Abrogato .................................................................................... Art. 135
-Certificato di assicurazione..................................................... Art. 135bis
-Abrogato .................................................................................... Art. 136
-Conto individuale....................................................................... Art. 137
-Redditi da registrare ................................................................... Art. 138
-Periodo di registrazione ............................................................. Art. 139
-Contenuto della registrazione .................................................... Art. 140
-Registrazione del reddito da attività dipendente ..................... Art. 140bis
-Estratti di conti ........................................................................... Art. 141
-
-J. Regolamento dei conti e dei pagamenti
-I. Regolamento dei conti e dei pagamenti con le casse di
-compensazione
-Estensione .................................................................................. Art. 142
-Forme di conteggio e iscrizione dei salari ................................. Art. 143
-Controllo dei conti e dei pagamenti ........................................... Art. 144
-
-II. ...
-Abrogati ............................................................................Art. 145 e 146
-
-III. Movimento di fondi delle casse di compensazione
-Regola ........................................................................................ Art. 147
-Consegna degli importi disponibili ............................................ Art. 148
-Registro sul movimento di fondi ............................................ Art. 148bis
-Fabbisogno in denaro ................................................................. Art. 149
-Mutui....................................................................................... Art. 149bis
-
-IV. Contabilità delle casse di compensazione
-Norma ........................................................................................ Art. 150
-Abrogato .................................................................................... Art. 151
-Conti correnti ............................................................................. Art. 152
-Abrogato .................................................................................... Art. 153
-Piano contabile e prescrizioni sulla tenuta dei conti .................. Art. 154
-Bilancio e conto d’esercizio....................................................... Art. 155
-
-V. Conservazione degli atti
-................................................................................................... Art. 156
-
-K. Copertura delle spese di amministrazione
-Aliquote massime dei contributi alle spese di
-amministrazione ......................................................................... Art. 157
-110
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-Sussidi del Fondo di compensazione per le spese di
-amministrazione delle casse di compensazione..........................Art. 158
-Sussidi del Fondo di compensazione per i calcoli anticipati
-della rendita di vecchiaia, per l’incasso e per le procedure
-di risarcimento del danno ....................................................... Art. 158bis
-
-L. Revisione delle casse e controllo dei datori di lavoro
-I. Revisione delle casse
-Regola .........................................................................................Art. 159
-Estensione ...................................................................................Art. 160
-Revisione delle agenzie ..............................................................Art. 161
-
-II. Controllo dei datori di lavoro
-Norma .........................................................................................Art. 162
-Estensione ...................................................................................Art. 163
-
-III. Uffici di revisione e di controllo
-Regola .........................................................................................Art. 164
-Condizioni pel riconoscimento ...................................................Art. 165
-Procedura pel riconoscimento e revoca dello stesso ..................Art. 166
-Indipendenza e astensione ..........................................................Art. 167
-Mandato di revisione ..................................................................Art. 168
-Rapporti di revisione e di controllo ............................................Art. 169
-Tariffa .........................................................................................Art. 170
-
-IV. Revisioni complementari e controlli
-....................................................................................................Art. 171
-
-M. ...
-Abrogati ............................................................................ Art. 172 e 173
-
-N. Ufficio centrale di compensazione
-Compiti .......................................................................................Art. 174
-Organizzazione ...........................................................................Art. 175
-
-O. Vigilanza della Confederazione
-DFI e Ufficio federale ................................................................Art. 176
-Commissione federale dell’assicurazione per la vecchiaia,
-i superstiti e l’invalidità ..............................................................Art. 177
-Rapporti di gestione delle casse di compensazione ....................Art. 178
-Eliminazione dei difetti ..............................................................Art. 179
-Amministrazione da parte di un commissario ............................Art. 180
-
-111
-
-831.101
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Capo quinto: ...
-Abrogati ............................................................................Art. 181 a 199
-
-Capo sesto: Contenzioso
-Competenze particolari .............................................................. Art. 200
-Abrogato ................................................................................. Art. 200bis
-Competenze delle autorità in materia di ricorso ........................ Art. 201
-Abrogati ............................................................................Art. 202 e 203
-Abrogato .................................................................................. Art. 203a
-Abrogato .................................................................................... Art. 204
-
-Capo settimo: Disposizioni diverse
-Diffida ........................................................................................ Art. 205
-Impiego delle tasse di diffida, delle multe d’ordine, degli
-interessi di mora e dei supplementi ........................................... Art. 206
-Prescrizione................................................................................ Art. 207
-Obbligo di denunciare gli atti punibili ....................................... Art. 208
-Obbligo di informazione ............................................................ Art. 209
-Vertenze concernenti la comunicazione di dati ...................... Art. 209bis
-Spese di comunicazione e di pubblicazione di dati ................ Art. 209ter
-Moduli........................................................................................ Art. 210
-Affrancatura in blocco ............................................................... Art. 211
-Impiego di mezzi del Fondo di compensazione AVS per
-l’informazione degli assicurati ............................................... Art. 211bis
-Esecuzione della procedura di conteggio semplificata ........... Art. 211ter
-Indennità per spese di esecuzione irrecuperabili ................ Art. 211quater
-Controllo periodico .................................................................... Art. 212
-Rapporto dell’Ufficio federale ................................................ Art. 212bis
-Abrogato .................................................................................... Art. 213
-Indicazione dei fondi nel bilancio dello Stato ........................... Art. 214
-
-Capo ottavo: Sussidi di costruzione alle case e ad altre
-istituzioni per le persone anziane
-Abrogati ............................................................................Art. 215 a 220
-Restituzione dei sussidi.............................................................. Art. 221
-
-Capo nono: Sussidi per il promovimento dell’aiuto alla
-vecchiaia
-Beneficiari.................................................................................. Art. 222
-Criteri di sussidio ....................................................................... Art. 223
-112
-
-Assicurazione per la vecchiaia e per i superstiti. O
-
-831.101
-
-Ammontare dei sussidi ...............................................................Art. 224
-Procedura ....................................................................................Art. 225
-
-Capo decimo: Disposizioni finali
-Entrata in vigore ed esecuzione ..................................................Art. 226
-
-Disposizione finale della modifica del 17 giugno 1985
-Disposizioni finali della modifica del 13 settembre 1995
-Disposizioni finali della modifica del 29 novembre 1995
-Disposizioni finali della modifica del 16 settembre 1996
-Disposizioni finali della modifica del 27 aprile 1998
-Disposizione derogatoria per gli anni di contribuzione
-2000 e 2001
-Disposizioni finali della modifica del 1° marzo 2000
-Disposizione finale della modifica del 17 ottobre 2007
-Disposizioni finali della modifica del 7 novembre 2007
-Disposizione finale della modifica del 7 novembre 2007
-Disposizioni finali della modifica del 24 settembre 2010
-Disposizioni finali della modifica del 21 settembre 2012
-
-113
-
-831.101
-
-114
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>1</sup> I contratti di prestazioni ai sensi dell’articolo 224 capoverso 1 devono essere stipulati al più tardi entro la fine del 1999 con organizzazioni aventi già diritto al sussidio al momento dell’entrata in vigore della presente modifica.
+
+<sup>2</sup> Fino all’entrata in vigore dei contratti di prestazioni, al più tardi però entro la fine del 1999, le organizzazioni previste all’articolo 222 capoverso 1 lettera a ricevono sussidi secondo il diritto vigente.
+
+# Disposizione derogatoria per gli anni di contribuzione 2000 e 2001[^568]
+
+# Disposizioni finali della modifica del 1° marzo 2000[^569]
+
+# Disposizione finale della modifica del 17 ottobre 2007[^570]
+
+<sup>1</sup> Gli articoli 8<sup>bis</sup> e 8<sup>ter</sup> sono applicabili alle prestazioni sociali versate a partire dall’entrata in vigore della presente modifica sulle quali non sono ancora stati riscossi contributi a tale data.
+
+<sup>2</sup> Per la determinazione del reddito di un’attività lucrativa indipendente nell’anno di entrata in vigore della modifica dell’articolo 18 capoverso 1<sup>bis</sup>, possono essere dedotte soltanto le perdite commerciali subite e allibrate in quell’anno e nell’anno immediatamente precedente.
+
+# Disposizioni finali della modifica del 7 novembre 2007[^571]
+
+<sup>1</sup> Gli organi incaricati dell’esecuzione, del controllo o della vigilanza nell’ambito delle seguenti assicurazioni sociali utilizzano il numero d’assicurato secondo il diritto anteriore fino al 30 giugno 2008:
+
+- a. l’AVS secondo la LAVS;
+- b. l’assicurazione per l’invalidità secondo la LAI<sup>[^572]</sup>;
+- c. le prestazioni complementari secondo la legge federale del 19 marzo 1965<sup>[^573]</sup> sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
+- d. l’ordinamento delle indennità di perdita di guadagno secondo la legge del 25 settembre 1952<sup>[^574]</sup> sulle indennità di perdita di guadagno;
+- e. gli assegni familiari nell’agricoltura secondo la LAF<sup>[^575]</sup>.
+
+<sup>2</sup> Gli organi incaricati dell’esecuzione, del controllo o della vigilanza nell’ambito dell’assicurazione contro la disoccupazione secondo la legge del 25 giugno 1982[^576] sull’assicurazione contro la disoccupazione possono utilizzare il numero d’assicurato conformemente al diritto anteriore al massimo fino al 31 dicembre 2008.
+
+<sup>3</sup> Fino al 31 dicembre 2008, l’UCC assegna, oltre al numero d’assicurato secondo il nuovo diritto, anche il numero d’assicurato secondo il diritto anteriore.
+
+# Disposizione finale della modifica del 7 novembre 2007[^577]
+
+La presente modifica degli articoli 222–225 è applicabile soltanto a formazioni e perfezionamenti iniziati successivamente alla sua entrata in vigore.
+
+# Disposizioni finali della modifica del 24 settembre 2010[^578]
+
+<sup>1</sup> Le disposizioni concernenti le indennità per le comunicazioni fiscali giusta gli articoli 27 capoverso 4 e 29 capoverso 7 si applicano alle comunicazioni fiscali trasmesse a partire dall’entrata in vigore della presente modifica.
+
+<sup>2</sup> Per ogni anno di contribuzione, le autorità fiscali che non trasmettono le comunicazioni attraverso la piattaforma informatica e di comunicazione centrale della Confederazione Sedex ricevono, per ogni persona esercitante un’attività lucrativa indipendente, per ogni persona senza attività lucrativa tenuta a versare più del contributo minimo e per ogni salariato il cui datore di lavoro non è tenuto a pagare i contributi, le seguenti indennità prelevate dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti:
+
+- a. per le comunicazioni trasmesse nel 2011: 7 franchi;
+- b. per le comunicazioni trasmesse nel 2012: 6 franchi;
+- c. per le comunicazioni trasmesse nel 2013: 5 franchi;
+- d. per le comunicazioni trasmesse a partire dal 2014: 3 franchi.
+
+# Disposizione finale della modifica del 21 settembre 2012[^579]
+
+Per quanto concerne gli obblighi di attestazione di cui all’articolo 143 capoverso 3, è applicabile per analogia l’articolo 18 (Disposizioni transitorie) dell’ordinanza del 27 giugno 2012[^580] sulle partecipazioni di collaboratore.
+
+[^1]: Nuovo tit. giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338). Secondo la medesima disp. i tit. marg. sono stati accentrati.
+[^2]: RS 830.1
+[^3]: RS 831.10
+[^4]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^5]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^6]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5437).
+[^7]: RS 0.192.122.50
+[^8]: Associazione Svizzera per lo scambio di persone nella cooperazione internazionale.
+[^9]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^10]: Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^11]: Originario art. 1. Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
+[^12]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^13]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^14]: RS 192.12
+[^15]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^16]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^17]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° lug. 2000 (RU 2000 1765).
+[^18]: Organizzazione Internazionale dell’Aviazione Civile.
+[^19]: Société internationale de télécommunication aéronautique.
+[^20]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^21]: Abrogato dal n. I del DCF del 30 dic. 1953, con effetto dal 1° gen. 1954 (RU 1954 110).
+[^22]: Abrogato dal n. I dell’O del 30 set. 2009, con effetto dal 1° gen. 2010 (RU 2009 5183).
+[^23]: Originario tit. B. Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^24]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^25]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^26]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^27]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^28]: Nuovo testo del per. giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^29]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^30]: Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^31]: Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^32]: Il termine «contributo» è stato sostituito al termine «quota» (n. II cpv. 1 della LF del 19 giu. 1959 che mod. la LF su l’assicurazione per la vecchiaia e per i superstiti, in vigore dal 1° gen. 1960 – RU 1959 872 875).
+[^33]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^34]: RS 642.11
+[^35]: Nuovo testo giusta il n. I dell’O del 10 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3683).
+[^36]: RS 831.20
+[^37]: RS 833.1
+[^38]: Abrogata dal n. I dell’O del 15 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3331).
+[^39]: Abrogata dal n. I dell’O del 31 ago. 1992, con effetto dal 1° gen. 1993 (RU 1992 1830).
+[^40]: Abrogata dal n. I dell’O del 29 giu. 1983, con effetto dal 1° gen. 1984 (RU 1983 903).
+[^41]: Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
+[^42]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^43]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^44]: Nuovo testo giusta il n. I dell’O del 27 mag. 1981, in vigore dal 1° lug. 1981 (RU 1981 538).
+[^45]: Abrogate dal n. I dell’O del 18 set. 2000, con effetto dal 1° gen. 2001 (RU 2000 2629).
+[^46]: Introdotto dal n. I dell’O del 27 mag. 1981 (RU 1981 538). Abrogato dal n. I dell’O del 18 set. 2000, con effetto dal 1° gen. 2001 (RU 2000 2629).
+[^47]: Originario art. 6bis. Introdotto dal n. I 2 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1974 (RU 1972 2338).
+[^48]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° giu. 2002 (RU 2002 1351).
+[^49]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° giu. 2002 (RU 2002 1351).
+[^50]: Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2162).
+[^51]: RS 642.11
+[^52]: Originario art. 6ter. Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5631).
+[^53]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^54]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^55]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^56]: Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^57]: Nuovo testo giusta il n. I dell’O del 18 ott. 1974, in vigore dal 1° gen. 1976 (RU 1974 1594).
+[^58]: Nuova denominazione giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420). Di tale mod. è tenuto conto in tutto il presente testo.
+[^59]: Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
+[^60]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
+[^61]: Introdotta dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^62]: Introdotta dal n. I dell’O del 27 mag. 1981 (RU 1981 538). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^63]: Nuovo testo giusta il n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
+[^64]: RS 642.11
+[^65]: RS 832.10
+[^66]: Introdotto dal n. I del DCF del 10 mag. 1957 (RU 1957 422). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^67]: Introdotto dal n. I dell’O del 18 set. 2000 (RU 2000 2629). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^68]: Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^69]: RS 831.40
+[^70]: Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^71]: Nuovo testo giusta il n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
+[^72]: Correzione del 5 set. 2017 (RU 2017 4813).
+[^73]: Per. introdotto dal n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^74]: Abrogato dal n. I dell’O del 26 set. 2008, con effetto dal 1° gen. 2009 (RU 2008 4711).
+[^75]: Abrogato dal n. I dell’O del 26 set. 1994, con effetto dal 1° gen. 1995 (RU 1994 2162).
+[^76]: Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4141).
+[^77]: Abrogato dal n. I dell’O del 26 set. 1994, con effetto dal 1° gen. 1995 (RU 1994 2162).
+[^78]: Nuovo testo giusta il n. I del DCF del 4 lug. 1961, in vigore dal 1° gen. 1962 (RU 1961 517).
+[^79]: Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4141).
+[^80]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^81]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^82]: Abrogati dal n. I dell’O del 7 dic. 1981, con effetto dal 1° gen. 1982 (RU 1981 2042).
+[^83]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 1982 (RU 2011 4759).
+[^84]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^85]: RS 642.11
+[^86]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^87]: Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^88]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^89]: Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^90]: Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
+[^91]: Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
+[^92]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4605).
+[^93]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^94]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^95]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^96]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^97]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^98]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^99]: Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2162).
+[^100]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^101]: Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4141).
+[^102]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^103]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^104]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^105]: Abrogato dal n. I dell’O del 1° mar. 2000, con effetto dal 1° gen. 2001 (RU 2000 1441).
+[^106]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^107]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^108]: Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^109]: Tit. che precedeva l’art. 27 e posposto giusta il n. II cpv. 2 del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^110]: Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^111]: RS 831.20
+[^112]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4605).
+[^113]: RU 2000 701
+[^114]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668, 2000 701). Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3337).
+[^115]: Introdotto dal n. I dell’O del 20 set. 2002 (RU 2002 3337). Abrogato dal n. I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4759).
+[^116]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^117]: RS 831.30
+[^118]: Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^119]: Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^120]: RU 1985 1449
+[^121]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^122]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^123]: RS 642.11
+[^124]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^125]: Introdotto dal n. I dell’O del 26 set. 2008 (RU 2008 4711). Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^126]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^127]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^128]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^129]: Correzione del 16 giu. 2020 (RU 2020 2185).
+[^130]: Abrogato dal n. I dell’O del 16 set. 1996, con effetto dal 1° gen. 1997 (RU 1996 2758).
+[^131]: Tit. che precedeva l’art. 30 e posposto giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^132]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^133]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^134]: Per. abrogato dal n. I 1 dell’O dell’11 ott. 1972, con effetto dal 1° gen. 1973 (RU 1972 2338).
+[^135]: Nuovo testo giusta il n. I del DCF del 4 lug. 1961, in vigore dal 1° gen. 1962 (RU 1961 517).
+[^136]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^137]: Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
+[^138]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^139]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^140]: RS 192.12
+[^141]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^142]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^143]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^144]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^145]: Introdotta dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^146]: RS 822.41
+[^147]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^148]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^149]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^150]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^151]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^152]: RS 281.1
+[^153]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^154]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^155]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^156]: Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^157]: Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^158]: Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^159]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^160]: RS 822.41
+[^161]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^162]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^163]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^164]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^165]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^166]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^167]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^168]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^169]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^170]: Nuovo testo giusta il n. I 1 del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110). Nuovo testo giusta il n. I del DCF del 30 dic. 1953 (RU 1954 110).
+[^171]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^172]: Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^173]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^174]: RS 822.41
+[^175]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^176]: Introdotto dal n. I 1 dell’O del 20 mar. 2020 sui provvedimenti riguardo al coronavirus concernenti l’indennità per lavoro ridotto e il conteggio dei contributi alle assicurazioni sociali, in vigore dal 21 mar. al 20 set. 2020 (RU 2020 875).
+[^177]: Introdotto dal n. I dell’O del 29 apr. 2020, in vigore dal 21 mar. 2020 (RU 2020 1407).
+[^178]: Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^179]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^180]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^181]: Abrogato dal n. I dell’O del 1° mar. 2000, con effetto dal 1° gen. 2001 (RU 2000 1441).
+[^182]: RS 210
+[^183]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1969 (RU 1969 135).
+[^184]: Abrogati dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^185]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^186]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^187]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^188]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^189]: RU 2012 5759
+[^190]: Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^191]: Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^192]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^193]: Originario art. 50bis. Introdotto dal n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2162).
+[^194]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^195]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^196]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^197]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^198]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° lug. 2008 (RU 2007 5271).
+[^199]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^200]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^201]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° lug. 2008 (RU 2007 5271).
+[^202]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^203]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^204]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1969 (RU 1969 135).
+[^205]: Abrogato dal n. I dell’O del 17 set. 1997, con effetto dal 1° gen. 1998 (RU 1997 2219).
+[^206]: Nuovo testo giusta il n. I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4361, 2012 5797).
+[^207]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^208]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^209]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^210]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^211]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^212]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^213]: Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 1998 (RU 1997 2219).
+[^214]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^215]: Nuovo testo giusta il n. I dell’O del 24 giu. 1992, in vigore dal 1° gen. 1992 (RU 1992 1288).
+[^216]: Nuovo testo giusta il n. I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4361).
+[^217]: Introdotto dall’art. 11 dell’O 82 del 24 giu. 1981 su gli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI, in vigore dal 1° gen. 1982 (RU 1981 1014).
+[^218]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^219]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^220]: Introdotto dal n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
+[^221]: Abrogato dal n. I dell’O del 18 ott. 2000, con effetto dal 1° giu. 2002 (RU 2002 1351).
+[^222]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^223]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^224]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^225]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^226]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^227]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^228]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^229]: Introdotto dal n. I dell’O del 25 ago. 1999 (RU 1999 2681). Abrogato dal n. I dell’O del 14 mag. 2014, con effetto dal 1° gen. 2015 (RU 2014 1361).
+[^230]: Introdotto dal n. I dell’O del 14 mag. 2014, in vigore dal 1° gen. 2015 (RU 2014 1361).
+[^231]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668). Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^232]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668). Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3835).
+[^233]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^234]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^235]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^236]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^237]: Nuovo testo giusta il n. I dell’O del 31 ago. 1992, in vigore dal 1° gen. 1993 (RU 1992 1830).
+[^238]: Introdotto dal n. I 1 dell’O dell’11 ott. 1972 (RU 1972 2338). Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^239]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^240]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^241]: Abrogato dal n. II 2 dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^242]: Nuova denominazione giusta il n. II del DCF del 5 feb. 1960, in vigore dal 1° gen. 1960 (RU 1960 242).
+[^243]: Originario tit. avanti l’art. 56.
+[^244]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^245]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^246]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^247]: Introdotto dal n. I del DCF del 10 gen. 1969, in vigore 1° gen. 1969 (RU 1969 135).
+[^248]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^249]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^250]: Abrogata dal n. I dell’O del 29 giu. 1983, con effetto dal 1° gen. 1984 (RU 1983 903).
+[^251]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^252]: Abrogate dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 19997 (RU 1996 668).
+[^253]: RS 831.20. Abbreviazione introdotta dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^254]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^255]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^256]: Nuovo testo giusta il n. I dell’O del 14 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 199).
+[^257]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^258]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^259]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^260]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^261]: Vedi anche le disp. fin. della mod. del 29 nov. 1995 alla fine del presente testo (n. II RU 1996 668).
+[^262]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^263]: Introdotto dal il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^264]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^265]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^266]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^267]: Abrogati dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^268]: Originario tit. D divenuto in seguito E. Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^269]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^270]: RS 831.201
+[^271]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3523 6847 n. II 1).
+[^272]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^273]: Introdotto dal n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3523 6847 n. II 1).
+[^274]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^275]: RS 831.201
+[^276]: Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6483).
+[^277]: Originario tit. E divenuto in seguito F. Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
+[^278]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
+[^279]: Originario tit. F divenuto in seguito G.
+[^280]: Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^281]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
+[^282]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^283]: RS 831.201
+[^284]: Introdotto dal n. I dell’O del 29 giu. 1983, in vigore dal 1° gen. 1984 (RU 1983 903).
+[^285]: Originario cpv. 1bis.
+[^286]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^287]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^288]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^289]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^290]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^291]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^292]: Abrogata dal n. I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1969 (RU 1969 135).
+[^293]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^294]: Introdotto dal n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^295]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^296]: Nuovo testo giusta il n. II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^297]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^298]: RS 831.201
+[^299]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^300]: RS 831.201
+[^301]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^302]: Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543),
+[^303]: Introdotto dal n. I del DCF del 10 mag. 1957 (RU 1957 422). Nuovo testo giusta il n. I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1997 (RU 1969 135).
+[^304]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^305]: Nuovo testo giusta il n. II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^306]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^307]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^308]: Introdotto dal n. I dell’O del 7 lug. 1982 (RU 1982 1279). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^309]: Introdotto dal n. I dell’O del 14 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 199).
+[^310]: Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^311]: Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^312]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^313]: Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^314]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^315]: Nuovo testo giusta il n. I dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
+[^316]: Introdotto dal n. I dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4361).
+[^317]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^318]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^319]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^320]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^321]: Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^322]: Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^323]: Abrogato dal n. I 1 dell’O dell’11 ott. 1972, con effetto dal 1° gen. 1973 (RU 1972 2338).
+[^324]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^325]: Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^326]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^327]: Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^328]: RS 210
+[^329]: RS 220
+[^330]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^331]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^332]: Nuovo termine giusta il n. I dell’O del 29 giu. 1988, in vigore dal 1° gen. 1989 (RU 1988 1480).
+[^333]: RS 210RS 210
+[^334]: RS 220
+[^335]: Nuovo testo giusta il n. I del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957 (RU 1957 422).
+[^336]: [CS 6 31. RU 1957 527 art. 22 cpv. 2]. Ora: dell’O dell’5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
+[^337]: RS 952.0
+[^338]: Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
+[^339]: Nuovo testo giusta il n. II del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957 (RU 1957 422).
+[^340]: Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
+[^341]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^342]: RS 952.0
+[^343]: RS 220
+[^344]: Nuovo testo giusta il n. I dell’O del 7 dic. 1981, con effetto dal 1° gen. 1982 (RU 1981 2042).
+[^345]: Nuovo testo giusta il n. II lett. B n. 4 del DCF del 23 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969 81).
+[^346]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^347]: Nuovo testo giusta il n. II lett. B n. 4 del DCF del 23 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969 81).
+[^348]: Parole cancellate dal n. I dell’O del 29 giu. 1983, con effetto dal 1° gen. 1984 (RU 1983 903).
+[^349]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^350]: RS 172.021
+[^351]: Nuovo testo giusta il n. I dell’O del 7 dic. 1981, in vigore dal 1° gen. 1982 (RU 1981 2042).
+[^352]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^353]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^354]: Abrogato dal n. II dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^355]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disp. di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
+[^356]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^357]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^358]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^359]: Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^360]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^361]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^362]: Nuova denominazione giusta il n. II del DCF del 5 feb. 1960, in vigore dal 1° gen. 1960 (RU 1960 242).
+[^363]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^364]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^365]: Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^366]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^367]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^368]: RS 836.1
+[^369]: Nuova denominazione giusta il n. I dell’O del 27 mag. 1981, in vigore dal 1° lug. 1981 (RU 1981 538).
+[^370]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420) .
+[^371]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^372]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^373]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^374]: Nuovo testo giusta il n. I del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957 (RU 1957 422).
+[^375]: Nuova denominazione giusta il n. II del DCF del 5 feb. 1960, in vigore dal 1° gen. 1960 (RU 1960 242).
+[^376]: Introdotta dal n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^377]: Introdotto dal n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^378]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^379]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^380]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^381]: Nuovo testo giusta il n. I dell’O del 7 dic. 1981, in vigore dal 1° gen. 1982 (RU 1981 2042).
+[^382]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^383]: Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^384]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^385]: Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^386]: Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^387]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^388]: Introdotto dal n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1279).
+[^389]: RS 172.041.0
+[^390]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^391]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^392]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^393]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007, il cpv. 2 entra in vigore il 1° lug. 2008 (RU 2007 5271).
+[^394]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle publicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
+[^395]: RS 142.513
+[^396]: Introdotta dal n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^397]: Abrogato dal n. I dell’O del 7 nov. 2007, con effetto dal 1° lug. 2008 (RU 2007 5271).
+[^398]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^399]: Introdotto dal n. I dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^400]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^401]: RS 431.02
+[^402]: RS 832.10
+[^403]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007, il cpv. 2 entra in vigore il 1° gen. 2008 (RU 2007 5271).
+[^404]: Nuovo testo giusta l’art 17 n. 2 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
+[^405]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^406]: RS 431.02
+[^407]: RS 832.10
+[^408]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^409]: RS 831.20
+[^410]: [RU 1965 535, 1969 120, 1971 32, 1972 2537 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699, 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 685 n. I 5 701 n. I 6 3371 all. n. 9 3453, 2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35]. Vedi ora la LF del 6 ott. 2006 (RS 831.30).
+[^411]: RS 834.1
+[^412]: RS 836.1
+[^413]: RS 837.0
+[^414]: RS 832.20
+[^415]: RS 832.10
+[^416]: RS 833.1
+[^417]: RS 831.42
+[^418]: RS 831.40
+[^419]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^420]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^421]: RS 172.041.1
+[^422]: Introdotto dal n. I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta il n. I dell’O del 20 apr. 2016, in vigore dal 1° giu. 2016 (RU 2016 1317).
+[^423]: Abrogato dal n. I dell’O del 7 nov. 2007, con effetto dal 1° lug. 2008 (RU 2007 5271).
+[^424]: Introdotto dal n. I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^425]: Abrogato dal n. I dell’O del 20 apr. 2016, con effetto dal 1° giu. 2016 (RU 2016 1317).
+[^426]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° lug. 2008 (RU 2007 5271).
+[^427]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^428]: Nuovo testo giusta il n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
+[^429]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^430]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^431]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1997 (RU 1969 135).
+[^432]: Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^433]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^434]: Nuovo testo giusta il n. I dell’O del 5 lug. 1978, in vigore dal 1° gen. 1979 (RU 1978 1172).
+[^435]: Introdotta dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^436]: Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
+[^437]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^438]: Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
+[^439]: Introdotto dal n. I dell’O del 7 dic. 1981 (RU 1981 2042). Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
+[^440]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^441]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^442]: Introdotto dall’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
+[^443]: RS 0.142.112.681
+[^444]: Per. abrogato dal n. I del DCF del 19 nov. 1965, con effetto dal 1° gen. 1966 (RU 1965 1019).
+[^445]: Abrogato dal n. I dell’O del 17 giu. 1985, con effetto dal 1° gen. 1986 (RU 1985 913).
+[^446]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^447]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^448]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^449]: Introdotto dal n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^450]: RS 642.115.325.1
+[^451]: Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^452]: Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^453]: Abrogati dal n. I dell’O del 16 set. 1998, con effetto dal 1° gen. 1999 (RU 1998 2579).
+[^454]: Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^455]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5631).
+[^456]: Introdotto dal n. I dell’O dell’11 ago. 1976 (RU 1976 1720). Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^457]: Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
+[^458]: Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^459]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^460]: Abrogato dal n. I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
+[^461]: Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
+[^462]: Abrogato dal n. I dell’O del 13 set. 1995, con effetto dal 1° gen. 1996 (RU 1995 4376).
+[^463]: Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
+[^464]: Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
+[^465]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^466]: Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^467]: Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^468]: RS 281.1
+[^469]: Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^470]: Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2110).
+[^471]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
+[^472]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4605).
+[^473]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4605).
+[^474]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^475]: Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^476]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
+[^477]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^478]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^479]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^480]: Nuovo testo giusta il n. I dell’O del 31 ago. 1992, in vigore dal 1° gen. 1993 (RU 1992 1830).
+[^481]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^482]: RS 221.302
+[^483]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^484]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^485]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^486]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^487]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^488]: Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^489]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^490]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^491]: RS 831.101.4
+[^492]: Abrogata dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2905).
+[^493]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^494]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^495]: Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^496]: Introdotta dal n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
+[^497]: Introdotta dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^498]: Introdotta dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
+[^499]: Introdotta dall’all. 2 n. 2 dell’O dell’11 apr. 2018 sulla registrazione delle malattie tumorali, in vigore dal 1° giu. 2018 (RU 2018 2019).
+[^500]: RS 818.33
+[^501]: Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
+[^502]: Abrogato dal n. I dell’O del 26 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 4057).
+[^503]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^504]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^505]: Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 445).
+[^506]: Abrogato dal n. I dell’O del 21 gen. 1987, con effetto dal 1° lug. 1987 (RU 1987 445).
+[^507]: Introdotto dal n. I del DCF del 3 apr. 1964, (RU 1964 324). Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 445).
+[^508]: Introdotto dall’all. n. 20 dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al TF e al TFA (RU 1993 901). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^509]: Nuova denominazione giusta il n. II lett. a del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^510]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^511]: Per. abrogato dal n. I del DCF del 15 gen. 1971, con effetto dal 1° gen. 1954 (RU 1971 29).
+[^512]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
+[^513]: Abrogati dall’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1985 (RU 1984 543).
+[^514]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^515]: Introdotto dal n. I del DCF del 20 apr. 1951 (RU 1951 392). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^516]: Nuovo testo giusta il n. II 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^517]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^518]: Abrogato dal n. II 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^519]: Introdotto dal n. I dell’O del 17 set. 1997 (RU 1997 2219). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^520]: Abrogato dall’all. n. 15 dell’O del 30 gen. 1991 sull’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 370).
+[^521]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^522]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^523]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^524]: Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543).
+[^525]: Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543).
+[^526]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 445). Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001(RU 2000 2905).
+[^527]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2905).
+[^528]: RS 172.041.0
+[^529]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^530]: Abrogato dal n. I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
+[^531]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^532]: Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^533]: [CS 7 698; RU 1949 851 art. 1, 1967 1527 n. I, II, 1969 1139 n. II, 1972 2500, 1974 1857 all. n. 17, 1975 2027, 1977 2117, 1979 1170 n. VI, 1986 1974 art. 54 n. 4, 1993 901 all. n. 17 3128 art. 22, 1995 5489. RU 1997 2452app. n. 1]. Vedi ora la LF del 17 dic. 2010 sulle poste (RS 783.0).
+[^534]: Introdotto dal n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
+[^535]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5077).
+[^536]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^537]: RS 822.41
+[^538]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^539]: Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^540]: RS 281.1
+[^541]: Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964 (RU 1964 324).
+[^542]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^543]: Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^544]: Abrogato dal n. I dell’O del 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 5077).
+[^545]: Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^546]: Nuovo testo giusta il n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
+[^547]: Abrogati dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
+[^548]: Introdotto dal n. 1 dell’O del 18 ott. 1974 (RU 1974 1594). Abrogato dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
+[^549]: Introdotto dal n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
+[^550]: RU 1975 900
+[^551]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disp. di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato).
+[^552]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^553]: Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^554]: RS 831.20
+[^555]: RS 831.201
+[^556]: Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^557]: Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^558]: Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^559]: Nuovo testo giusta il n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594). Originario Capo nono.
+[^560]: Originario art. 222.
+[^561]: RU 1985 913. Abrogata dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^562]: RU 1995 4376. Abrogate dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^563]: RU 1996 668
+[^564]: Abrogata dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^565]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^566]: RU 1996 2758. Abrogate dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^567]: RU 1998 1499
+[^568]: RU 1999 3044. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
+[^569]: RU 2000 1441. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
+[^570]: RU 2007 5125
+[^571]: RU 2007 5271
+[^572]: RS 831.20
+[^573]: [RU 1965 535, 1969 120, 1971 32, 1972 2537 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699, 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 685 n. I 5 701 n. I 6 3371 all. n. 9 3453, 2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35].
+[^574]: RS 834.1
+[^575]: RS 836.1
+[^576]: RS 837.0
+[^577]: RU 2007 5823
+[^578]: RU 2010 4573
+[^579]: RU 2012 6329
+[^580]: RS 642.115.325.1
