@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/20277/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200516/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "pdf"
 ---
 
 940.11
 Reglement über die Ausübung des Handels (HAR)
-vom 14.09.1998 (Fassung in Kraft getreten am 01.10.2018)
+vom 14.09.1998 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 25. September 1997 über die Ausübung des
@@ -305,15 +305,20 @@ Für jede Erneuerung der Bewilligung wird eine Gebühr von 250 Franken erhoben.
 3
 Für die Verweigerung einer Bewilligung sowie für alle Aufsichtsmassnahmen in diesem Bereich wird je nach Umfang und Komplexität der geleisteten
 Arbeit eine Gebühr von 50 bis 500 Franken erhoben.
-Art. 37
-
-…
+Art. 36b Unterhaltungsspiele
+1
+Für jede Bewilligung für die Durchführung eines Unterhaltungsspiels erhebt
+das Amt eine Gebühr von 100 Franken.
 
 6
 
 940.11
 
 Ausübung des Handels – R
+
+Art. 37
+
+…
 
 Art. 38
 Handel mit pornographischen Gegenständen
@@ -350,17 +355,18 @@ d) der Beschluss vom 12. März 1973 betreffend Änderung des Tarifs der
 öffentlichen Waagen (SGF 943.13);
 e) der Beschluss vom 20. Januar 1976 betreffend die Zahl der Eichkreise
 (SGF 943.21);
-f)
-der Beschluss vom 17. März 1987 zur Festsetzung der staatlichen Entschädigungen an die Eichmeister (SGF 943.22);
+
 7
 
 940.11
 
 Ausübung des Handels – R
 
+f)
 g)
 h)
 
+der Beschluss vom 17. März 1987 zur Festsetzung der staatlichen Entschädigungen an die Eichmeister (SGF 943.22);
 der Beschluss vom 7. April 1950 betreffend die öffentlichen Brückenwaagen (SGF 943.31);
 das Ausführungsreglement vom 20. Mai 1974 zum Gesetz vom 21. November 1972 über die öffentlichen Gaststätten, den Tanz und den Getränkehandel (SGF 947.1.11).
 
@@ -417,6 +423,7 @@ Beschluss
 04.09.2018
 04.09.2018
 04.09.2018
+23.02.2021
 
 Berührtes Element
 Erlass
@@ -457,6 +464,7 @@ Art. 3 Abs. 1, a)
 Art. 3 Abs. 1, b)
 Art. 3 Abs. 1, c)
 Art. 3 Abs. 1, d)
+Art. 36b
 
 Änderungstyp
 Grunderlass
@@ -496,6 +504,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 Inkrafttreten
@@ -537,6 +546,7 @@ Inkrafttreten
 01.10.2018
 01.10.2018
 01.10.2018
+01.01.2021
 
 Quelle (ASF seit 2002)
 BL/AGS 1998 f 434 / d 439
@@ -577,25 +587,23 @@ BL/AGS 1998 f 434 / d 439
 2018_072
 2018_072
 2018_072
+2021_026
 
 Inkrafttreten
 01.01.1999
 01.01.2003
 01.01.2003
 01.10.2003
-01.01.2004
 
 Quelle (ASF seit 2002)
 BL/AGS 1998 f 434 / d 439
 2002_120
 2003_054
 2003_118
-2004_006
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 1
 Art. 1
 Art. 1
 Art. 1
@@ -605,14 +613,12 @@ Grunderlass
 geändert
 geändert
 geändert
-geändert
 
 Beschluss
 14.09.1998
 14.11.2002
 08.04.2003
 16.09.2003
-16.12.2003
 
 9
 
@@ -620,6 +626,7 @@ Beschluss
 
 Ausübung des Handels – R
 Berührtes Element
+Art. 1
 Art. 2
 Art. 3
 Art. 3 Abs. 1, a)
@@ -651,6 +658,7 @@ Art. 29
 Art. 30
 Art. 32
 Art. 36a
+Art. 36b
 Art. 37
 Art. 37
 
@@ -660,6 +668,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -685,11 +694,13 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 aufgehoben
 
 Beschluss
+16.12.2003
 14.11.2002
 16.02.2016
 04.09.2018
@@ -721,12 +732,14 @@ Beschluss
 14.11.2002
 14.11.2002
 16.12.2003
+23.02.2021
 14.11.2002
 23.11.2010
 
 10
 
 Inkrafttreten
+01.01.2004
 01.01.2003
 16.02.2016
 01.10.2018
@@ -758,10 +771,12 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2004
+01.01.2021
 01.01.2003
 01.01.2011
 
 Quelle (ASF seit 2002)
+2004_006
 2002_120
 2016_019
 2018_072
@@ -793,5 +808,6 @@ Quelle (ASF seit 2002)
 2002_120
 2002_120
 2004_006
+2021_026
 2002_120
 2010_129

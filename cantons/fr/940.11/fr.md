@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "fr"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/20277/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200516/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "pdf"
 ---
 
 940.11
 Règlement sur l'exercice du commerce (RCom)
-du 14.09.1998 (version entrée en vigueur le 01.10.2018)
+du 14.09.1998 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 25 septembre 1997 sur l'exercice du commerce (LCom; la loi);
@@ -312,15 +312,20 @@ Pour chaque renouvellement de l'autorisation, il est perçu un émolument de
 En cas de refus de l'autorisation, de même que pour toutes les mesures de
 surveillance de ce secteur d'activité, il est perçu un émolument de 50 à 500
 francs, selon l'importance et la complexité du travail accompli.
-Art. 37
-
-…
+Art. 36b Jeux de distraction
+1
+Pour chaque autorisation d'exploiter un jeu de distraction, le Service perçoit
+un émolument de 100 francs.
 
 6
 
 940.11
 
 Exercice du commerce – R
+
+Art. 37
+
+…
 
 Art. 38
 Commerce d'objets pornographiques
@@ -364,17 +369,18 @@ c) le tarif du 1er juillet 1970 concernant les commissions de courtage (RSF
 d) l'arrêté du 12 mars 1973 modifiant le tarif des poids publics (RSF
 943.13);
 e) l'arrêté du 20 janvier 1976 fixant le nombre des arrondissements de vérification des poids et mesures (RSF 943.21);
-f)
-l'arrêté du 17 mars 1987 fixant les indemnités dues par l'Etat aux vérificateurs des poids et mesures (RSF 943.22);
+
 7
 
 940.11
 
 Exercice du commerce – R
 
+f)
 g)
 h)
 
+l'arrêté du 17 mars 1987 fixant les indemnités dues par l'Etat aux vérificateurs des poids et mesures (RSF 943.22);
 l'arrêté du 7 avril 1950 sur l'utilisation des ponts-bascules publics (RSF
 943.31);
 le règlement du 20 mai 1974 d'exécution de la loi du 21 novembre 1972
@@ -436,6 +442,7 @@ Elément touché
 04.09.2018
 04.09.2018
 04.09.2018
+23.02.2021
 
 Acte
 Art. 1
@@ -475,6 +482,7 @@ Art. 3 al. 1, a)
 Art. 3 al. 1, b)
 Art. 3 al. 1, c)
 Art. 3 al. 1, d)
+Art. 36b
 
 Type de
 modification
@@ -515,6 +523,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 introduit
 
 Entrée en
@@ -557,13 +566,13 @@ vigueur
 01.10.2018
 01.10.2018
 01.10.2018
+01.01.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.1999
-01.01.2003
 01.01.2003
 
 Source (ROF depuis 2002)
@@ -606,34 +615,32 @@ BL/AGS 1998 f 434 / d 439
 2018_072
 2018_072
 2018_072
+2021_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 1
 Art. 1
 
 Type de
 modification
 acte de base
 modifié
-modifié
 
 Adoption
 14.09.1998
 14.11.2002
-08.04.2003
 
 9
 
 BL/AGS 1998 f 434 / d 439
 2002_120
-2003_054
 
 940.11
 
 Exercice du commerce – R
 Elément touché
+Art. 1
 Art. 1
 Art. 1
 Art. 2
@@ -667,6 +674,7 @@ Art. 29
 Art. 30
 Art. 32
 Art. 36a
+Art. 36b
 Art. 37
 Art. 37
 
@@ -679,6 +687,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -704,11 +713,13 @@ modifié
 modifié
 modifié
 modifié
+introduit
 introduit
 modifié
 abrogé
 
 Adoption
+08.04.2003
 16.09.2003
 16.12.2003
 14.11.2002
@@ -742,6 +753,7 @@ Adoption
 14.11.2002
 14.11.2002
 16.12.2003
+23.02.2021
 14.11.2002
 23.11.2010
 
@@ -749,6 +761,7 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2003
 01.10.2003
 01.01.2004
 01.01.2003
@@ -782,10 +795,12 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2004
+01.01.2021
 01.01.2003
 01.01.2011
 
 Source (ROF depuis 2002)
+2003_054
 2003_118
 2004_006
 2002_120
@@ -819,5 +834,6 @@ Source (ROF depuis 2002)
 2002_120
 2002_120
 2004_006
+2021_026
 2002_120
 2010_129
