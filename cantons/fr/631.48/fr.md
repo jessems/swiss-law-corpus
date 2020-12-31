@@ -3,96 +3,58 @@ jurisdiction: "FR"
 number: "631.48"
 title: "Verordnung über den Abzug der Kranken- und Unfallversicherungsprämien"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/24650/fr"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.48/versions/6598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5511"
-format: "pdf"
+format: "lexwork"
 ---
 
 631.48
-Ordonnance concernant la déduction des primes
-d'assurance-maladie et accidents
-du 11.11.2013 (version entrée en vigueur le 01.01.2014)
+
+Ordonnance concernant la déduction des primes d'assurance-maladie et accidents
+
+du 08.09.2020 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'article 34 al. 1 let. g de la loi du 6 juin 2000 sur les impôts cantonaux
-directs (LICD);
+
+Vu l'article 34 al. 1 let. g de la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD);
+
 Considérant:
-Le Conseil d'Etat arrête, pour chaque catégorie d'assurés, les montants forfaitaires déductibles au titre de primes d'assurance-maladie et accidents en
-se fondant sur les chiffres publiés par l'Office fédéral de la santé publique
-(OFSP).
-Vu les mesures structurelles et d'économies destinées à améliorer les perspectives financières de l'Etat de Fribourg, le Conseil d'Etat décide de geler
-les montants forfaitaires déductibles aux montants accordés pour 2013.
+
+Le Conseil d'Etat arrête, pour chaque catégorie de personnes assurées, les montants forfaitaires déductibles au titre de primes d'assurance-maladie et accidents, en se fondant sur les chiffres publiés par l'Office fédéral de la santé publique (OFSP).
+
+Le Conseil d'Etat a décidé de geler les montants forfaitaires déductibles aux montants accordés pour 2013 en exécution des mesures structurelles et d'économies destinées à améliorer les perspectives financières de l'Etat de Fribourg.
+
+Le 20 décembre 2019, le Grand Conseil a, dans le cadre du traitement de la motion 2019-GC-152 Dafflon Hubert / Defferrard Francine, approuvé le dégel partiel de la déduction pour l'assurance-maladie.
+
 Sur la proposition de la Direction des finances,
 
 Arrête:
-Art. 1
-1
-Les primes déductibles d'assurance-maladie et accidents sont fixées forfai tairement, pour chaque catégorie d'assurés, de la manière suivante:
-a)
-b)
-c)
 
-pour les adultes: 4380 francs par année;
-pour les jeunes adultes en formation à charge (de 18 ans révolus à 25
-ans): 4040 francs par année;
-pour les enfants à charge (jusqu'à 18 ans révolus): 1040 francs par année.
+###### Art. 1
 
-Art. 2
-1
-Le droit à la déduction pour chaque catégorie d'assurés est déterminé en
-fonction de l'âge au 31 décembre de l'année fiscale ou à la fin de l'assujettissement.
+<sup>1</sup> Les primes d'assurance-maladie et accidents déductibles annuellement sont fixées forfaitairement, pour chaque catégorie de personnes assurées, de la manière suivante:
 
-1
+- a) adultes:
+- b) jeunes adultes en formation à charge (de 18 ans révolus à 25 ans):
+- c) enfants à charge (jusqu'à 18 ans révolus):
 
-631.48
-Art. 3
-1
-Cette ordonnance s'applique dès la période fiscale 2014.
-2
-Elle entre en vigueur le 1er janvier 2014.
+<sup>2</sup> Le droit à la déduction pour chaque catégorie de personnes assurées est déterminé en fonction de l'âge au 31 décembre de l'année fiscale ou à la fin de l'assujettissement.
 
-2
+###### Art. 2
 
-631.48
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> Cette ordonnance s'applique dès la période fiscale 2021.
 
-Elément touché
+2020_111
 
-11.11.2013
+# Tableau des modifications – Par date d'adoption
 
-Acte
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 08.09.2020 | Acte | acte de base | 01.01.2021 | 2020_111 |
 
-Type de
-modification
-acte de base
+# Tableau des modifications – Par article
 
-Entrée en
-vigueur
-01.01.2014
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2014
-
-Source (ROF depuis 2002)
-
-2013_104
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-
-Type de
-modification
-acte de base
-
-Adoption
-11.11.2013
-
-3
-
-2013_104
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 08.09.2020 | 01.01.2021 | 2020_111 |
