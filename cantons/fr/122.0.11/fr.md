@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/31824/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.11
 Arrêté attribuant les Directions administratives du Conseil
 d'Etat et formant ses délégations
-du 23.05.2018 (version entrée en vigueur le 01.07.2019)
+du 23.05.2018 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
@@ -47,7 +47,7 @@ Directions administratives du Conseil d’Etat et délégations – A
 
 Art. 2
 1
-Cinq délégations permanentes sont formées, dont la liste et la composition
+Six délégations permanentes sont formées, dont la liste et la composition
 sont les suivantes:
 a) Délégation des affaires économiques et financières: Olivier Curty
 (DEE), Georges Godel (DFIN), Jean-François Steiert (DAEC).
@@ -59,6 +59,10 @@ d) Délégation de la santé et des affaires sociales: Anne-Claude Demierre
 e) Délégation pour les agglomérations et les structures territoriales: Didier
 Castella (DIAF), Georges Godel (DFIN), Jean-François Steiert
 (DAEC).
+f)
+Délégation en matière de digitalisation et de systèmes d'information:
+Georges Godel (DFIN), Jean-François Steiert (DAEC), Didier Castella
+(DIAF).
 2
 Deux délégations temporaires sont en outre formées, dont la composition est
 la suivante:
@@ -94,56 +98,76 @@ Elément touché
 23.05.2018
 12.02.2019
 28.05.2019
+14.12.2020
+14.12.2020
 
 Acte
 Art. 2 al. 1, e)
 Art. 2 al. 1, d)
+Art. 2 al. 1
+Art. 2 al. 1, f)
 
 Type de
 modification
 acte de base
 modifié
 modifié
+modifié
+introduit
 
 Entrée en
 vigueur
 23.05.2018
 12.02.2019
 01.07.2019
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 23.05.2018
+01.01.2021
 01.07.2019
 12.02.2019
+01.01.2021
 
 Source (ROF depuis 2002)
 
 2018_030
 2019_010
 2019_040
+2020_185
+2020_185
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1
 Art. 2 al. 1, d)
 Art. 2 al. 1, e)
+Art. 2 al. 1, f)
 
 Type de
 modification
 acte de base
 modifié
 modifié
+modifié
+introduit
 
 Adoption
 23.05.2018
+14.12.2020
 28.05.2019
 12.02.2019
+14.12.2020
 
 3
 
 2018_030
+2020_185
 2019_040
 2019_010
+2020_185

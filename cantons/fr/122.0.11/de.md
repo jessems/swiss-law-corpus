@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/31824/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192662/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.11
 Beschluss über die Verteilung der Direktionen des Staatsrats
 und die Bildung seiner Delegationen
-vom 23.05.2018 (Fassung in Kraft getreten am 01.07.2019)
+vom 23.05.2018 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
@@ -52,7 +52,7 @@ Verteilung der Direktionen des Staatsrats und Delegationen – B
 
 Art. 2
 1
-Es werden fünf ständige Delegationen gebildet, die sich wie folgt zusammensetzen:
+Es werden sechs ständige Delegationen gebildet, die sich wie folgt zusammensetzen:
 a) Delegation für das Wirtschafts- und Finanzwesen: Olivier Curty
 (VWD), Georges Godel (FIND), Jean-François Steiert (RUBD).
 b) Delegation für öffentliche Bauten und Umweltschutz: Jean-François
@@ -62,6 +62,9 @@ d) Delegation für das Gesundheits- und Sozialwesen: Anne-Claude Demierre (GSD),
 e) Delegation für die Agglomerationen und die territorialen Strukturen:
 Didier Castella (ILFD), Georges Godel (FIND), Jean-François Steiert
 (RUBD).
+f)
+Delegation für die Digitalisierung und die Informationssysteme: Georges Godel (FIND), Jean-François Steiert (RUBD), Didier Castella
+(ILFD).
 2
 Ausserdem werden zwei befristete Delegationen gebildet, die sich wie folgt
 zusammensetzen:
@@ -86,12 +89,6 @@ und den Kantonsregierungen mitgeteilt.
 
 Verteilung der Direktionen des Staatsrats und Delegationen – B
 
-3
-
-122.0.11
-
-Verteilung der Direktionen des Staatsrats und Delegationen – B
-
 122.0.11
 
 Änderungstabelle – Nach Beschlussdatum
@@ -99,51 +96,71 @@ Beschluss
 23.05.2018
 12.02.2019
 28.05.2019
+14.12.2020
+14.12.2020
 
 Berührtes Element
 Erlass
 Art. 2 Abs. 1, e)
 Art. 2 Abs. 1, d)
+Art. 2 Abs. 1
+Art. 2 Abs. 1, f)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+eingefügt
 
 Inkrafttreten
 23.05.2018
 12.02.2019
 01.07.2019
+01.01.2021
+01.01.2021
 
 Quelle (ASF seit 2002)
 2018_030
 2019_010
 2019_040
+2020_185
+2020_185
 
 Inkrafttreten
 23.05.2018
+01.01.2021
 01.07.2019
 12.02.2019
+01.01.2021
 
 Quelle (ASF seit 2002)
 2018_030
+2020_185
 2019_040
 2019_010
+2020_185
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
 Art. 2 Abs. 1, d)
 Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, f)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+eingefügt
 
 Beschluss
 23.05.2018
+14.12.2020
 28.05.2019
 12.02.2019
+14.12.2020
 
-4
+3
