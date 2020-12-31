@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accord du 30 octobre 2014 entre le Conseil fédéral suisse et le gouvernement de la Principauté du Liechtenstein sur la reconnaissance mutuelle des certificats de capacité et des attestations de la formation professionnelle initiale (avec annexe)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20200101-fr-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20210101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 30 octobre 2014
 
 Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2015
 
-(Etat le 1<sup>er</sup> janvier 2020)
+(Etat le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse<br>et<br>le gouvernement de la Principauté du Liechtenstein,
 
@@ -113,7 +113,7 @@ Annexe
 
 (art. 4, al. 1)
 
-# Reconnaissance mutuelle des certificats de la formation professionnelle initiale[^1]
+# Reconnaissance mutuelle des certificats de la formation<br>professionnelle initiale[^1]
 
 | N<sup>o</sup> de la profession | Dénominations professionnelles CH/FL au masculin | Dénominations professionnelles CH/FL<br>au féminin | Orientations |
 |---|---|---|---|
@@ -177,6 +177,7 @@ Annexe
 | 51424 | Assistant-constructeur de sols industriels et de chapes AFP (champ professionnel Construction de voies de communication)/Assistant-constructeur de sols industriels et de chapes AP (champ professionnel Construction de voies de communication) | Assistante-constructrice de sols industriels et de chapes AFP (champ professionnel Construction de voies de communication)/Assistante-constructrice de sols industriels et de chapes AP (champ professionnel Construction de voies de communication) |  |
 | 51422 | Assistant-constructeur de voies ferrées AFP (champ professionnel Construction de voies de communication)/Assistant-constructeur de voies ferrées AP (champ professionnel Construction de voies de communication) | Assistante-constructrice de voies ferrées AFP (champ professionnel Construction de voies de communication) /Assistante-constructrice de voies ferrées AP (champ professionnel Construction de voies de communication) |  |
 | 86912 | Assistant dentaire CFC/<br>Assistant dentaire CC | Assistante dentaire CFC/<br>Assistante dentaire CC |  |
+| 86916 | Assistant dentaire CFC / <br>Assistant dentaire CC | Assistante dentaire CFC / <br>Assistante dentaire CC |  |
 | 46317 | Assistant en maintenance d’automobiles AFP/Assistant en maintenance d’automobiles AP | Assistante en maintenance d’automobiles AFP/Assistante en maintenance d’automobiles AP |  |
 | 46318 | Assistant en maintenance d’automobiles AFP/ Assistant en maintenance d’automobiles AP | Assistante en maintenance d’automobiles AFP/ Assistante en maintenance d’automobiles AP |  |
 | 35316 | Assistant en médias <br>imprimés AFP/Assistant <br>en médias imprimés AP | Assistante en médias <br>imprimés AFP/Assistante <br>en médias imprimés AP |  |
@@ -311,18 +312,22 @@ Annexe
 | 80201 | Employé d’exploitation AFP Employé d’exploitation AP | Employée d’exploitation AFP Employée d’exploitation AP |  |
 | 78420 | Employé en hôtellerie AFP/<br>Employé en hôtellerie AP | Employée en hôtellerie AFP/<br>Employée en hôtellerie AP |  |
 | 21604 | Employé en industrie <br>laitière AFP/Employé <br>en industrie laitière AP | Employée en industrie <br>laitière AFP/Employée <br>en industrie laitière AP |  |
+| 21607 | Employé en industrie laitière AFP / Employé en industrie laitière AP | Employée en industrie laitière AFP / Employée en industrie laitière AP |  |
 | 79614 | Employé en intendance AFP/<br>Employé en intendance AP | Employée en intendance AFP/<br>Employée en intendance AP |  |
 | 79616 | Employé en intendance AFP/ Employé en intendance AP | Employée en intendance AFP/ Employée en intendance AP |  |
 | 56503 | Employé de remontées mécaniques AFP/ Employé de remontées mécaniques AP | Employée de remontées mécaniques AFP/ Employée de remontées mécaniques AP |  |
+| 56505 | Employé de remontées mécaniques AFP / Employé de remontées mécaniques AP | Employée de remontées mécaniques AFP / Employée de remontées mécaniques AP |  |
 | 79023 | Employé en restauration AFP/<br>Employé en restauration AP | Employée en restauration AFP/<br>Employée en restauration AP |  |
 | 79024 | Employé en restauration AFP/ Employé en restauration AP | Employée en restauration AFP/ Employée en restauration AP |  |
 | 82112 | Esthéticien CFC/<br>Esthéticien CC | Esthéticienne CFC/<br>Esthéticienne CC |  |
 | 51914 | Étancheur CFC (champ professionnel Enveloppe des édifices)/ Étancheur CC (champ professionnel Enveloppe des édifices) | Étancheuse CFC (champ professionnel Enveloppe des édifices)/ Étancheuse CC (champ professionnel Enveloppe des édifices) |  |
 | 51916 | Façadier CFC (champ professionnel Enveloppe des édifices)/ Façadier CC (champ professionnel Enveloppe des édifices) | Façadière CFC (champ professionnel Enveloppe des édifices)/ Façadière CC (champ professionnel Enveloppe des édifices) |  |
 | 45404 | Ferblantier CFC/Ferblantier CC | Ferblantière CFC/Ferblantière CC |  |
+| 45405 | Ferblantier CFC / <br>Ferblantier CC | Ferblantière CFC / <br>Ferblantière CC |  |
 | 17205 | Fleuriste AFP/Fleuriste AP | Fleuriste AFP/Fleuriste AP |  |
 | 17204 | Fleuriste CFC/Fleuriste CC | Fleuriste CFC/Fleuriste CC |  |
 | 19102 | Forestier-bûcheron CFC/<br>Forestier-bûcheron CC | Forestière-bûcheronne CFC/<br>Forestière-bûcheronne CC |  |
+| 19104 | Forestier-bûcheron CFC / <br>Forestier-bûcheron CC | Forestière-bûcheronne CFC / Forestière-bûcheronne CC |  |
 | 18110 | Gardien d’animaux CFC/<br>Gardien d’animaux CC | Gardienne d’animaux CFC/<br>Gardienne d’animaux CC |  |
 | 18111 | Gardien d’animaux CFC/<br>Gardien d’animaux CC | Gardienne d’animaux CFC/<br>Gardienne d’animaux CC | Animaux de compagnie |
 | 18112 | Gardien d’animaux CFC/<br>Gardien d’animaux CC | Gardienne d’animaux CFC/<br>Gardienne d’animaux CC | Animaux de laboratoire |
@@ -410,9 +415,11 @@ Annexe
 | 47115 | Informaticien CFC/<br>Informaticien CC | Informaticienne CFC/<br>Informaticienne CC | Orientation «technique systèmes» |
 | 88603 | Informaticien CFC/<br>Informaticien CC | Informaticienne CFC/<br>Informaticienne CC | Technique des systèmes |
 | 47604 | Installateur en chauffage CFC/<br>Installateur en chauffage CC | Installatrice en chauffage CFC/<br>Installatrice en chauffage CC |  |
+| 47605 | Installateur en chauffage CFC / Installateur en chauffage CC | Installatrice en chauffage CFC / Installatrice en chauffage CC |  |
 | 47413 | Installateur-électricien CFC/<br>Installateur-électricien CC | Installatrice-électricienne CFC/<br>Installatrice-électricienne CC |  |
 | 47418 | Installateur-électricien CFC/ Installateur-électricien CC | Installatrice-électricienne CFC/ Installatrice-électricienne CC |  |
 | 47704 | Installateur sanitaire CFC/<br>Installateur sanitaire CC | Installatrice sanitaire CFC/<br>Installatrice sanitaire CC |  |
+| 47706 | Installateur sanitaire CFC / <br>Installateur sanitaire CC | Installatrice sanitaire CFC / Installatrice sanitaire CC |  |
 | 47117 | Interactive Media Designer CFC/ Interactive Media Designer CC | Interactive Media Designer CFC/ Interactive Media Designer CC |  |
 | 65324 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Biologie |
 | 65325 | Laborantin CFC/Laborantin CC | Laborantine CFC/Laborantine CC | Chimie |
@@ -450,6 +457,7 @@ Annexe
 | 46322 | Mécatronicien d’automobiles CFC/ Mécatronicien d’automobiles CC | Mécatronicienne d’automobiles CFC/ Mécatronicienne d’automobiles CC | Véhicules légers |
 | 46323 | Mécatronicien d’automobiles CFC/ Mécatronicien d’automobiles CC | Mécatronicienne d’automobiles CFC/ Mécatronicienne d’automobiles CC | Véhicules utlitaires |
 | 56502 | Mécatronicien de remontées mécaniques CFC/ Mécatronicien de remontées mécaniques CC | Mécatronicienne de remontées mécaniques CFC/ Mécatronicienne de remontées mécaniques CC |  |
+| 56504 | Mécatronicien de remontées mécaniques CFC / <br>Mécatronicien de remontées mécaniques CC | Mécatronicienne de remontées mécaniques CFC / Mécatronicienne de remontées mécaniques CC |  |
 | 47121 | Médiamaticien CFC/ Médiamaticien CC | Médiamaticienne CFC/ Médiamaticienne CC |  |
 | 88606 | Médiamaticien CFC/ Médiamaticien CC | Médiamaticienne CFC/ Médiamaticienne CC |  |
 | 46426 | Monteur automaticien CFC/<br>Monteur automaticien CC | Monteuse automaticienne CFC/<br>Monteuse automaticienne CC |  |
@@ -533,6 +541,12 @@ Annexe
 | 79008 | Spécialiste en restauration de système CFC/Spécialiste en restauration de système CC | Spécialiste en restauration de système CFC/Spécialiste en restauration de système CC |  |
 | 51918 | Storiste CFC (champ professionnel Enveloppe des édifices)/ Storiste CC (champ professionnel Enveloppe des édifices) | Storiste CFC (champ professionnel Enveloppe des édifices)/ Storiste CC (champ professionnel Enveloppe des édifices) |  |
 | 39204 | Tailleur de pierre CFC <br>(Champ professionnel travail <br>de la pierre)/Tailleur de <br>pierre CC (Champ professionnel travail de la pierre) | Tailleuse de pierre CFC <br>(Champ professionnel travail <br>de la pierre)/Tailleuse de <br>pierre CC (Champ professionnel travail de la pierre) |  |
+| 39207 | Tailleur de pierre CFC / <br>Tailleur de pierre CC | Tailleuse de pierre CFC / <br>Tailleuse de pierre CC |  |
+| 39208 | Tailleur de pierre CFC / <br>Tailleur de pierre CC | Tailleuse de pierre CFC / <br>Tailleuse de pierre CC | Sculpture |
+| 39209 | Tailleur de pierre CFC / <br>Tailleur de pierre CC | Tailleuse de pierre CFC / <br>Tailleuse de pierre CC | Industrie |
+| 39210 | Tailleur de pierre CFC / <br>Tailleur de pierre CC | Tailleuse de pierre CFC / <br>Tailleuse de pierre CC | Bâtiment <br>et rénovation |
+| 39211 | Tailleur de pierre CFC / <br>Tailleur de pierre CC | Tailleuse de pierre CFC / <br>Tailleuse de pierre CC | Conception et marbrerie |
+| 28420 | Tapissier-décorateur CFC / <br>Tapissier-décorateur CC | Tapissière-décoratrice CFC / Tapissière-décoratrice CC |  |
 | 54103 | Technicien-dentiste CFC/<br>Technicien-dentiste CC | Technicienne-dentiste CFC/<br>Technicienne-dentiste CC |  |
 | 54104 | Technicien-dentiste CFC/ Technicien-dentiste CC | Technicienne-dentiste CFC/ Technicienne-dentiste CC |  |
 | 66500 | Techniscéniste CFC/<br>Techniscéniste CC | Techniscéniste CFC/<br>Techniscéniste CC |  |
@@ -542,6 +556,7 @@ Annexe
 | 34128 | Technologue en impression CFC/<br>Technologue en impression CC | Technologue en impression CFC/<br>Technologue en impression CC | Impression feuilles |
 | 34129 | Technologue en impression CFC/<br>Technologue en impression CC | Technologue en impression CFC/<br>Technologue en impression CC | Impression rotative |
 | 21605 | Technologue du lait CFC/<br>Technologue du lait CC | Technologue du lait CFC/<br>Technologue du lait CC |  |
+| 21606 | Technologue du lait CFC / <br>Technologue du lait CC | Technologue du lait CFC / <br>Technologue du lait CC |  |
 | 34201 | Technologue en médias CFC/ Technologue en médias CC | Technologue en médias CFC/ Technologue en médias CC | Impression |
 | 34202 | Technologue en médias CFC/ Technologue en médias CC | Technologue en médias CFC/ Technologue en médias CC | Technique printmédia |
 | 34203 | Technologue en médias CFC/ Technologue en médias CC | Technologue en médias CFC/ Technologue en médias CC | Sérigraphie |
