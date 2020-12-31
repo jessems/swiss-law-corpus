@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.151"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/9660/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/195011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2704"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Pflegefinanzierung
 (PFV)
-vom 20. Dezember 2016 (Stand 1. Januar 2019)
+vom 20. Dezember 2016 (Stand 1. Januar 2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Gesetz über die Pflegefinanzierung vom 13. Juni 2016 1) und
@@ -364,14 +364,14 @@ Massnahme
 
 Franken je Stunde
 
-Abklärung, Beratung und Koordinati- 117.10
+Abklärung, Beratung und Koordinati- 121.80 *
 on nach Art. 7 Abs. 2 lit. a KLV
-Untersuchung und Behandlung nach 108.00
+Untersuchung und Behandlung nach 112.30 *
 Art. 7 Abs. 2 lit. b KLV
 Grundpflege nach Art. 7 Abs. 2 lit. c
 KLV
 
-93.30
+97.00 *
 
 2
 
@@ -380,14 +380,14 @@ Massnahme
 
 Franken je Stunde
 
-Abklärung, Beratung und Koordinati- 139.90
+Abklärung, Beratung und Koordinati- 145.50 *
 on nach Art. 7 Abs. 2 lit. a KLV
-Untersuchung und Behandlung nach 129.00
+Untersuchung und Behandlung nach 134.20 *
 Art. 7 Abs. 2 lit. b KLV
 Grundpflege nach Art. 7 Abs. 2 lit. c
 KLV
 
-111.40
+115.90 *
 
 3
 
@@ -396,14 +396,14 @@ Massnahme
 
 Franken je Stunde
 
-Abklärung, Beratung und Koordinati- 93.70
+Abklärung, Beratung und Koordinati- 97.40 *
 on nach Art. 7 Abs. 2 lit. a KLV
-Untersuchung und Behandlung nach 86.40
+Untersuchung und Behandlung nach 89.90 *
 Art. 7 Abs. 2 lit. b KLV
 Grundpflege nach Art. 7 Abs. 2 lit. c
 KLV
 
-74.60
+77.60 *
 
 5
 
@@ -1012,8 +1012,14 @@ Inkrafttreten
 01.01.2019
 
 27.11.2018
+22.09.2020
 
 01.01.2019
+01.01.2021
+
+22.09.2020
+
+01.01.2021
 
 12
 
@@ -1032,6 +1038,15 @@ Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
 Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
 Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
 Art. 12a
+Art. 12 Abs. 1, Tabelle, "Abklärung,
+Beratung und Koordination nach
+Art. 7 Abs. 2 lit. a
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 1, Tabelle, "Untersuchung und Behandlung nach Art.
+7 Abs. 2 lit. b
+KLV" / "Franken je
+Stunde"
 
 Änderung
 geändert
@@ -1088,12 +1103,113 @@ geändert
 1365 / 2018, S. 1292
 
 eingefügt
+geändert
 
 1370 / 2018, S. 1623
+1421 / 29.01.2021
+
+geändert
+
+1421 / 29.01.2021
 
 Ausserrhodische Gesetzessammlung
 
+Beschluss
+22.09.2020
+
+Inkrafttreten
+01.01.2021
+
+22.09.2020
+
+01.01.2021
+
+22.09.2020
+
+01.01.2021
+
+22.09.2020
+
+01.01.2021
+
+22.09.2020
+
+01.01.2021
+
+22.09.2020
+
+01.01.2021
+
+22.09.2020
+
+01.01.2021
+
+Element
+Art. 12 Abs. 1, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12 Abs. 2, Tabelle, "Abklärung,
+Beratung und Koordination nach
+Art. 7 Abs. 2 lit. a
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 2, Tabelle, "Untersuchung und Behandlung nach Art.
+7 Abs. 2 lit. b
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 2, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12 Abs. 3, Tabelle, "Abklärung,
+Beratung und Koordination nach
+Art. 7 Abs. 2 lit. a
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 3, Tabelle, "Untersuchung und Behandlung nach Art.
+7 Abs. 2 lit. b
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 3, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+
 833.151
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1421 / 29.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+13
+
+833.151
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1114,6 +1230,8 @@ Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag"
 
+14
+
 Beschluss
 09.01.2018
 
@@ -1246,9 +1364,8 @@ geändert
 
 1351 / 2018, S. 40
 
-13
+Ausserrhodische Gesetzessammlung
 
-833.151
 Element
 Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag"
 Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag"
@@ -1269,176 +1386,6 @@ Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag"
 Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag"
 Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
 
-14
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-18.09.2018
-
-Inkrafttreten
-01.01.2019
-
-Änderung
-geändert
-
-Lf. Nr. / Abl.
-1365 / 2018, S. 1292
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-18.09.2018
-
-01.01.2019
-
-geändert
-
-1365 / 2018, S. 1292
-
-09.01.2018
-
-01.01.2018
-
-geändert
-
-1351 / 2018, S. 40
-
-Ausserrhodische Gesetzessammlung
-
-Element
-Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
-Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
-Art. 12a
-
 833.151
 
 Beschluss
@@ -1549,6 +1496,295 @@ geändert
 
 1365 / 2018, S. 1292
 
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+15
+
+833.151
+Element
+Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag"
+Art. 12 Abs. 1, Tabelle, "Abklärung,
+Beratung und Koordination nach
+Art. 7 Abs. 2 lit. a
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 1, Tabelle, "Untersuchung und Behandlung nach Art.
+7 Abs. 2 lit. b
+KLV" / "Franken je
+Stunde"
+
+16
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+18.09.2018
+
+Inkrafttreten
+01.01.2019
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1365 / 2018, S. 1292
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+09.01.2018
+
+01.01.2018
+
+geändert
+
+1351 / 2018, S. 40
+
+18.09.2018
+
+01.01.2019
+
+geändert
+
+1365 / 2018, S. 1292
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Art. 12 Abs. 1, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12 Abs. 2, Tabelle, "Abklärung,
+Beratung und Koordination nach
+Art. 7 Abs. 2 lit. a
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 2, Tabelle, "Untersuchung und Behandlung nach Art.
+7 Abs. 2 lit. b
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 2, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12 Abs. 3, Tabelle, "Abklärung,
+Beratung und Koordination nach
+Art. 7 Abs. 2 lit. a
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 3, Tabelle, "Untersuchung und Behandlung nach Art.
+7 Abs. 2 lit. b
+KLV" / "Franken je
+Stunde"
+Art. 12 Abs. 3, Tabelle, "Grundpflege
+nach Art. 7 Abs. 2
+lit. c KLV" / "Franken je Stunde"
+Art. 12a
+
+833.151
+
+Beschluss
+22.09.2020
+
+Inkrafttreten
+01.01.2021
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1421 / 29.01.2021
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+1421 / 29.01.2021
+
 27.11.2018
 
 01.01.2019
@@ -1557,4 +1793,4 @@ eingefügt
 
 1370 / 2018, S. 1623
 
-15
+17
