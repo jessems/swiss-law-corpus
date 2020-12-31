@@ -1,420 +1,729 @@
 ---
 jurisdiction: "BS"
 number: "561.111"
-title: "Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten"
+title: "Gesamtschweizerisches Geldspielkonkordat"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/185965/de"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.111/versions/5137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4602"
-format: "pdf"
+format: "lexwork"
 ---
 
 561.111
 
-Lotterien und Wetten: Interkantonale Vereinbarung
+Gesamtschweizerisches Geldspielkonkordat[^1]
 
-Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und
-Ertragsverwendung von interkantonal oder gesamtschweizerisch
-durchgeführten Lotterien und Wetten
-1) 2)
+(GSK)
 
-Vom 7. Januar 2005 (Stand 1. Juli 2006)
+Vom 24. Juni 2020 (Stand 1. Januar 2021)
+
 Die Kantone,
-gestützt auf die Art. 15, 16 und 34 des Bundesgesetzes betreffend die Lotterien und die gewerbs mässigen Wetten vom 8. Juni 1923 3),
+
+gestützt auf Art. 48, Art. 106 sowie Art. 191b Abs. 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 (BV)[^2] und auf das Bundesgesetz vom 29. September 2017 über Geldspiele (Geldspielgesetz, BGS)[^3],
+
 vereinbaren:
 
-I. Allgemeine Bestimmungen: Gegenstand und Zweck
-Art. 1
-
-Gegenstand
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Diese Vereinbarung regelt die Aufsicht sowie die Bewilligung und die Ertragsverwendung von interkantonalen oder gesamtschweizerisch durchgeführten Lotterien und Wetten, die der Interkantonalen
-Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937 4) oder der
-Convention relative à la Loterie de la Suisse Romande vom 6. Februar 1985 5) unterstehen.
-1
-
-Art. 2
+###### Art. 1 Gegenstand
 
-Zweck
+<sup>1</sup> Dieses Konkordat regelt
 
-Diese Vereinbarung bezweckt die einheitliche und koordinierte Anwendung des Lotterierechts, den
-Schutz der Bevölkerung vor sozialschädlichen Auswirkungen der Lotterien und Wetten sowie die
-transparente Verwendung der Lotterie- und Wetterträge auf dem Gebiet der angeschlossenen Kantone.
-1
+- a. die interkantonale Trägerschaft Geldspiele (nachfolgend: Trägerschaft) einschliesslich das interkantonale Geldspielgericht (nachfolgend: Geldspielgericht);
+- b. die interkantonale Aufsichts- und Vollzugsbehörde gemäss Art. 105 BGS (nachfolgend: Interkantonale Geldspielaufsicht; GESPA);
+- c. die Stiftung Sportförderung Schweiz (nachfolgend SFS);
+- d. die Gewährung ausschliesslicher Veranstaltungsrechte für die Durchführung von Grosslotterien und grossen Sportwetten;
+- e. die Erhebung und Verwendung von Abgaben für die Finanzierung des Aufwands im Zusammenhang mit dem Geldspiel und der Bekämpfung der Spielsucht.
 
-II. Organisation
-Art. 3
-1
+# 2. Kapitel: Die interkantonale Trägerschaft Geldspiele
 
-Organe
+## 2. ERSTER ABSCHNITT: AUFGABEN UND ORGANISATION[^4]
 
-Organe dieser Vereinbarung sind:
-a)
-Fachdirektorenkonferenz Lotteriemarkt und Lotteriegesetz;
-b) Lotterie- und Wettkommission;
-c)
-Rekurskommission.
+### 2.1.a) Allgemeines[^5]
 
-II. 1. Fachdirektorenkonferenz 6)
-Art. 4
+###### Art. 2 Aufgaben der Trägerschaft
 
-Zuständigkeit
+<sup>1</sup> Die Trägerschaft
 
-Die Fachdirektorenkonferenz ist oberstes Vereinbarungsorgan. Sie setzt sich zusammen aus je einem
-Regierungsvertreter jedes Kantons.
-Sie nimmt folgende Aufgaben wahr:
-a)
-sie ist Depositärin der Vereinbarung;
-b) sie wählt auf Vorschlag der Kantone die Lotterie- und Wettkommission und bezeichnet deren
-Präsidentin oder Präsidenten;
-1
+- a. bestimmt im Rahmen des übergeordneten Rechts die Politik der Kantone im Bereich der Grossspiele und setzt politische Rahmenbedingungen für den Grossspielsektor;
+- b. nimmt die Verantwortung der Kantone als Träger der GESPA wahr; sie übt insbesondere die administrative Aufsicht über die GESPA aus;
+- c. stellt das Geldspielgericht;
+- d. gewährleistet die transparente Verwendung von Reingewinnen aus Grosslotterien und grossen Sportwetten zugunsten des nationalen Sports; sie übt insbesondere die administrative Aufsicht über die SFS aus;
+- e. ist Depositärin des Konkordats.
 
-1)
-2)
-3)
-4)
-5)
-6)
+###### Art. 3 Rechtsform, Sitz und Organe
 
-Von der Fachdirektorenkonferenz Lotteriemarkt und Lotteriegesetz am 7. 1. 2005 zur Ratifizierung in den Kantonen verabschiedet.
-Ermächtigung des Regierungsrates des Kantons Basel-Stadt durch RRB vom 11. 1. 2006 (wirksam seit 22. 2. 2006).
-SR 935.51.
-Art. 8 IKV.
-Art. 6 Convention.
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
+<sup>1</sup> Die Trägerschaft ist eine öffentlich-rechtliche Körperschaft mit Sitz in Bern.
 
-1
+<sup>2</sup> Organe der Trägerschaft sind:
 
-Lotterien und Wetten: Interkantonale Vereinbarung
+- a. die Fachdirektorenkonferenz Geldspiele (nachfolgend: FDKG);
+- b. der Vorstand;
+- c. das Geldspielgericht;
+- d. die Revisionsstelle.
 
-c)
-d)
-e)
-f)
-g)
+### 2.1.b) Die Fachdirektorenkonferenz Geldspiele (FDKG)
 
-561.111
+###### Art. 4 Zusammensetzung
 
-sie wählt auf Vorschlag der Kantone die Rekurskommission und bezeichnet deren Präsidentin
-oder Präsidenten;
-sie genehmigt das Geschäftsreglement der Lotterie- und Wettkommission sowie der Rekurskommission;
-sie genehmigt das Budget sowie den Geschäftsbericht und die von einer unabhängigen Revisionsstelle geprüfte Jahresrechnung der Lotterie- und Wettkommission;
-sie genehmigt das Budget sowie den Geschäftsbericht und die Jahresrechnung der Rekurskommission;
-sie genehmigt Leistungsverträge gemäss Art. 6 Abs. 3.
+<sup>1</sup> Die Kantone entsenden je ein Regierungsmitglied in die FDKG.
 
-II. 2. Lotterie- und Wettkommission
-Art. 5
+###### Art. 5 Zuständigkeiten der FDKG
 
-Zusammensetzung
+<sup>1</sup> Die FDKG:
 
-Die Kommission besteht aus fünf Mitgliedern, wovon je zwei Mitglieder aus der welschen und deutschen Schweiz sowie ein Mitglied aus der italienischsprachigen Schweiz stammen. Die Wahl erfolgt
-für eine Amtsdauer von 4 Jahren, Wiederwahl ist möglich.
-Die Kommissionsmitglieder dürfen weder Mitglied eines Organs noch Angestellte von Lotterie- oder
-Wettunternehmen, Spielbanken, Fabrikations- und Handelsbetrieben der Spielbedarfsbranche oder von
-diesen nahestehenden Unternehmen und Körperschaften sein.
-1
+- a. verabschiedet Stellungnahmen und Empfehlungen zuhanden der Kantone im Bereich der Geldspielpolitik;
+- b. wählt
+  -  die Mitglieder des Vorstands;
+  -  die Revisionsstelle;
+  -  die Mitglieder des Aufsichtsrats der GESPA sowie deren Präsidium;
+  -  die Richterinnen und Richter, die Ersatzrichterinnen und Ersatzrichter sowie die a.o. Richterinnen und Richter des Geldspielgerichts sowie dessen Präsidium;
+  -  die Mitglieder des Stiftungsrats der SFS sowie dessen Präsidium;
+  -  die Vertretungen der kantonalen Vollzugsbehörden und der GESPA im Koordinationsorgan gemäss Art. 113 ff. BGS;
+- c. bestimmt das Mitglied oder die Mitglieder der Kantone in der Eidgenössischen Spielbankenkommission gemäss Art. 94 ff. BGS;
+- d. erlässt das Organisationsreglement;
+- e. beschliesst
+  -  das Budget;
+  -  den Jahresbericht und die Jahresrechnung;
+  -  die Höhe des Anteils „Aufsicht“ der Abgabe gemäss Art. 67 Abs. 1;
+  -  den Leistungsauftrag der GESPA jeweils für 4 Jahre;
+  -  auf Antrag der GESPA den jährlichen Beitrag an die GESPA aus dem Ertrag der Abgabe gemäss Art. 67 Abs. 2;
+  -  auf Antrag der SFS das Stiftungsreglement der SFS;
+  -  auf Antrag der SFS den Betrag zur Förderung des nationalen Sports jeweils für 4 Jahre im Verfahren gemäss Art. 34;
+  -  auf Antrag der SFS die Schwerpunkte für den Einsatz der Mittel zugunsten des nationalen Sports jeweils für 4 Jahre;
+  -  geringfügige Änderungen des Konkordats im vereinfachten Verfahren gemäss Art. 71 Abs. 3;
+- f. genehmigt
+  -  das Organisationsreglement der GESPA;
+  -  das Gebührenreglement der GESPA;
+  -  die Entschädigungsordnung für die Mitglieder des Aufsichtsrats der GESPA;
+  -  den vierjährlichen Rechenschaftsbericht der GESPA;
+  -  das Geschäftsreglement des Geldspielgerichts;
+  -  den Jahresbericht und die Sonderrechnung des Geldspielgerichts;
+  -  die Entschädigungsordnung für die Mitglieder des Stiftungsrats der SFS;
+  -  den vierjährlichen Rechenschaftsbericht der SFS;
+- g. nimmt Kenntnis
+  -  vom jährlichen Budget der GESPA;
+  -  vom Jahresbericht und von der Jahresrechnung der GESPA;
+  -  vom Jahresbericht und von der Jahresrechnung der SFS;
+- h. nimmt darüber hinaus alle Zuständigkeiten der Trägerschaft wahr, die keinem anderen Organ der Trägerschaft übertragen sind.
 
-Art. 6
+###### Art. 6 Entscheidverfahren der FDKG
 
-Organisation
+<sup>1</sup> Die FDKG ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist.
 
-Die Kommission erlässt ein Geschäftsreglement, das von der Fachdirektorenkonferenz zu genehmigen ist. Darin regelt sie insbesondere die Einzelheiten ihrer Organisation, der Zuständigkeiten des Prä sidiums und der Entschädigungen.
-Die Kommission unterbreitet der Fachdirektorenkonferenz jährlich einen Geschäftsbericht mit revidierter Jahresrechnung und einen Budgetentwurf zur Genehmigung.
-Der Kommission steht ein ständiges Sekretariat zur Seite. Sie kann dazu mit Dritten Leistungsverträge
-abschliessen.
-1
+<sup>2</sup> Ein Beschluss der FDKG kommt unter Vorbehalt von Art. 34 und Art. 71 Abs. 3 zustande, wenn ihm die Mehrheit der Stimmenden zustimmt.
 
-Art. 7
+<sup>3</sup> Bei Stimmengleichheit fällt das Präsidium den Stichentscheid.
 
-Zuständigkeit
+### 2.1.c) Der Vorstand
 
-Die Kommission ist Zulassungs- und Aufsichtsbehörde für Lotterien und Wetten gemäss dieser Vereinbarung.
-Der Kommission stehen im übrigen alle Befugnisse zu, die nicht einem anderen Organ zugewiesen
-sind.
-1
+###### Art. 7 Zusammensetzung des Vorstands
 
-II. 3. Rekurskommission
-Art. 8
+<sup>1</sup> Die FDKG wählt aus ihrer Mitte fünf Mitglieder in den Vorstand. Mindestens zwei Mitglieder stammen aus der französischen Schweiz.
 
-Zusammensetzung
+<sup>2</sup> Eines der Mitglieder aus der französischen Schweiz übt das Amt des Präsidiums oder des Vizepräsidiums aus.
 
-Die Rekurskommission besteht aus fünf Mitgliedern, wovon je zwei Mitglieder aus der welschen und
-deutschen Schweiz sowie ein Mitglied aus der italienischsprachigen Schweiz stammen. Die Wahl erfolgt für eine Amtsdauer von 4 Jahren, Wiederwahl ist möglich.
-Die Kommissionsmitglieder dürfen weder Mitglied eines Organs noch Angestellte von Lotterie- oder
-Wettunternehmen, Spielbanken, Fabrikations- und Handelsbetrieben der Spielbedarfsbranche oder von
-diesen nahestehenden Unternehmen und Körperschaften sein.
-1
+<sup>3</sup> Der Conférence Romande des membres de gouvernement concernés par les jeux d’argent (CRJA) steht in Bezug auf die Mitglieder aus der französischen Schweiz ein Vorschlagsrecht zu.
 
-Art. 9
+###### Art. 8 Zuständigkeiten
 
-Organisation
+<sup>1</sup> Der Vorstand
 
-Die Rekurskommission erlässt ein Geschäftsreglement, das von der Fachdirektorenkonferenz zu genehmigen ist. Darin regelt sie insbesondere die Einzelheiten ihrer Organisation, der Zuständigkeiten
-des Präsidiums und der Entschädigungen.
-1
+- a. bereitet die Beschlüsse der FDKG vor, stellt Antrag und setzt die Beschlüsse der FDKG um;
+- b. vertritt die Trägerschaft nach aussen.
 
-2
+###### Art. 9 Entscheidverfahren
 
-Lotterien und Wetten: Interkantonale Vereinbarung
+<sup>1</sup> Der Vorstand ist beschlussfähig, wenn die Mehrheit seiner Mitglieder anwesend ist.
 
-561.111
+<sup>2</sup> Ein Beschluss des Vorstands kommt zustande, wenn ihm die Mehrheit der Stimmenden zustimmt.
 
-Die Rekurskommission unterbreitet der Fachdirektorenkonferenz jährlich einen Geschäftsbericht mit
-Jahresrechnung und einen Budgetentwurf zur Genehmigung.
-Art. 10
-1
+<sup>3</sup> Bei Stimmengleichheit fällt das Präsidium den Stichentscheid.
 
-Zuständigkeit
+###### Art. 10 Sekretariat
 
-Die Rekurskommission ist letztinstanzliche interkantonale richterliche Behörde.
+<sup>1</sup> Der Vorstand verfügt über ein Sekretariat.
 
-II. 4. Anwendbares Recht
-Art. 11
+<sup>2</sup> Soweit Personal angestellt wird, erfolgt die Anstellung öffentlich-rechtlich. Das Bundespersonalrecht ist sinngemäss anwendbar. Das Organisationsreglement kann davon abweichende Bestimmungen enthalten, soweit die besonderen Verhältnisse und die zu erfüllenden Aufgaben dies erfordern.
 
-Allgemein
+### 2.1.d) Das Geldspielgericht
 
-Wo diese Vereinbarung keine Bestimmungen enthält und weder die einzelnen Vereinbarungsmitglieder noch die Lotterie- und Wettkommission zur Regelung zuständig sind, gilt Bundesrecht analog.
-1
+###### Art. 11 Zusammensetzung, Amtsdauer, Amtszeit
 
-Art. 12
+<sup>1</sup> Das Geldspielgericht besteht aus fünf Richterinnen oder Richtern, wovon je zwei aus der französischen und der deutschen sowie eine oder einer aus der italienischen Schweiz stammen.
 
-Publikation
+<sup>2</sup> Dem Geldspielgericht gehören drei Ersatzrichterinnen oder Ersatzrichter an, wovon zwei aus der deutschen sowie eine oder einer aus der französischen oder der italienischen Schweiz stammen.
 
-Publikationen der Vereinbarungsorgane erfolgen in allen offiziellen Publikationsorganen der von der
-Mitteilung betroffenen Kantone.
-1
+<sup>3</sup> Die Amtsdauer beträgt 6 Jahre; Richterinnen und Richter sowie Ersatzrichterinnen und Ersatzrichter können einmal wiedergewählt werden. Die Amtsdauer der Ersatzrichterinnen oder Ersatzrichter wird für die Bemessung der maximalen Amtszeit einer Richterin oder eines Richters nicht angerechnet.
 
-Art. 13
+<sup>4</sup> Die FDKG kann auf Antrag des interkantonalen Geldspielgerichts ausserordentliche Richterinnen oder Richter ernennen,
 
-Verfahrensrecht
+- a. soweit infolge Ausstands der ordentlichen Richterinnen und Richter und der Ersatzrichterinnen und Ersatzrichter ansonsten keine gültige Verhandlung stattfinden kann, oder
+- b. wenn für die Beurteilung einer Streitsache besondere Fachkenntnisse erforderlich sind, über welche die ordentlichen Richterinnen und Richter bzw. die Ersatzrichterinnen oder Ersatzrichter nicht verfügen; diesfalls muss die a.o. Richterin bzw. der a.o. Richter über die entsprechenden Fachkenntnisse verfügen.
 
-Soweit diese Vereinbarung nichts anderes bestimmt, richtet sich das Verfahren für Verfügungen und
-andere Entscheide der Vereinbarungsorgane nach dem Bundesgesetz über das Verwaltungsverfahren
-(VwVG) 7).
-1
+###### Art. 12 Zuständigkeit
 
-III. Bewilligung und Aufsicht von interkantonal oder gesamtschweizerisch
-durchgeführten Lotterien und Wetten
-III. 1. Bewilligungen
-Art. 14
+<sup>1</sup> Das Geldspielgericht beurteilt als letztinstanzliche interkantonale richterliche Behörde mit voller Kognition in Sachverhalts- und Rechtsfragen Beschwerden gegen Verfügungen und Entscheide der übrigen mit diesem Konkordat geschaffenen Organisationen bzw. deren Organe.
 
-Zulassungsbewilligung
+###### Art. 13 Unabhängigkeit
 
-Lotterien und Wetten gemäss dieser Vereinbarung bedürfen einer Zulassungsbewilligung der Lotte rie- und Wettkommission.
-Die Kommission
-a)
-prüft die Gesuche und führt das Gesuchsverfahren durch,
-b) erlässt die Zulassungsverfügung und stellt sie vor Eröffnung den Kantonen zu.
-1
+<sup>1</sup> Das Geldspielgericht ist in seiner Recht sprechenden Tätigkeit unabhängig und nur dem Recht verpflichtet.
 
-Art. 15
+###### Art. 14 Organisation und Berichterstattung
 
-Durchführungsbewilligung
+<sup>1</sup> Das Geldspielgericht erlässt ein Geschäftsreglement, welches der Genehmigung durch die FDKG bedarf. Darin regelt es insbesondere die Organisation, die Zuständigkeiten, die Entschädigungen, das Personal und die Kommunikation seiner Tätigkeit.
 
-Die Kantone entscheiden innert 30 Tagen nach Zustellung der Zulassungsverfügung über die Durchführung auf ihrem Gebiet und stellen ihre Durchführungsbewilligungen der Kommission zu.
-Mit der Durchführungsbewilligung können die Kantone keine von der Zulassungsverfügung abweichenden spieltechnischen Bedingungen und Auflagen verfügen. Zulässig sind nur zusätzliche Bedingungen und Auflagen, welche die von der Kommission verfügten Massnahmen zur Prävention verschärfen.
-1
+<sup>2</sup> Soweit Personal angestellt wird, erfolgt die Anstellung öffentlich-rechtlich, das Bundespersonalrecht ist sinngemäss anwendbar. Das Geschäftsreglement kann davon abweichende Regelungen enthalten, soweit die besonderen Verhältnisse und die vom Geldspielgericht zu erfüllenden Aufgaben dies erfordern.
 
-Art. 16
+<sup>3</sup> Das Verfahren vor dem Geldspielgericht richtet sich nach dem Verwaltungsgerichtsgesetz des Bundes vom 17. Juni 2005 (VGG; SR 173.32).
 
-Eröffnung der Bewilligung
+<sup>4</sup> Das Geldspielgericht unterbreitet der FDKG jährlich einen Jahresbericht, zusammen mit der von der Revisionsstelle der Trägerschaft geprüften Sonderrechnung des Geldspielgerichts.
 
-Die Kommission eröffnet der Gesuchstellerin die Zulassungsverfügung und Durchführungsbewilligungen derjenigen Kantone, in denen die Lotterie oder Wette durchgeführt werden darf.
-1
+### 2.1.e) Die Revisionsstelle
 
-7)
+###### Art. 15 Wahl und Berichterstattung
 
-SR 172.021.
+<sup>1</sup> Die FDKG wählt als Revisionsstelle ein kantonales Rechnungsprüfungsorgan oder eine anerkannte private Revisionsstelle auf eine Amtsdauer von 4 Jahren; Wiederwahl ist möglich.
 
-3
+<sup>2</sup> Die Revisionsstelle führt eine im Sinne von Art. 728a des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches vom 30. März 1911 (Fünfter Teil: Obligationenrecht/OR; SR 220) ordentliche Revision der Rechnung der Trägerschaft, einschliesslich der Sonderrechnung des Geldspielgerichts, durch.
 
-Lotterien und Wetten: Interkantonale Vereinbarung
+<sup>3</sup> Sie berichtet der FDKG und stellt Antrag auf Genehmigung oder Nichtgenehmigung der jeweiligen Rechnung.
 
-561.111
+### 2.1.f) Weitere organisatorische Einheiten
 
-III. 2. Spielsucht und Werbung
-Art. 17
+###### Art. 16 Kommissionen und Arbeitsgruppen
 
-Massnahmen zur Prävention von Spielsucht
+<sup>1</sup> Die FDKG und der Vorstand können projektbezogene Arbeitsgruppen einsetzen; die FDKG kann zudem ständige Kommissionen einsetzen.
 
-Die Kommission prüft vor Erteilung der Bewilligung das Suchtpotenzial der Lotterie oder Wette und
-trifft die erforderlichen Massnahmen insbesondere im Interesse der Spielsuchtprävention und des Jugendschutzes.
-Die Kommission kann die Lotterie- und Wettunternehmen verpflichten, überall wo ihre Lotterien oder
-Wetten angeboten werden, Informationen über die Spielsucht, deren Prävention und Behandlungsmöglichkeiten zugänglich zu machen. Wo dies nicht zumutbar ist, können die Lotterie- und Wettunternehmen verpflichtet werden anzugeben, wo diese Informationen angefordert werden können.
-1
+<sup>2</sup> Das einsetzende Organ bestimmt den Auftrag, die Mitglieder der Kommission oder Arbeitsgruppe und die zur Verfügung stehenden Mittel.
 
-Art. 18
+<sup>3</sup> Die eingesetzten Einheiten berichten periodisch über den Stand der Geschäfte und stellen ihren Antrag.
 
-Spielsuchtabgabe
+## 2. ZWEITER ABSCHNITT: FINANZEN
 
-Die Lotterie- und Wettunternehmen leisten den Kantonen eine Abgabe von 0,5 Prozent der in ihren
-Kantonsgebieten mit den einzelnen Spielen erzielten Bruttospielerträgen.
-Die Kantone sind verpflichtet, die Abgaben zur Prävention und Spielsuchtbekämpfung einzusetzen.
-Sie können dabei zusammenarbeiten.
-1
+###### Art. 17 Finanzierung
 
-Art. 19
+<sup>1</sup> Die Trägerschaft deckt ihren Aufwand über die Abgabe gemäss Art. 67 sowie über Gebührenerträge des Geldspielgerichts.
 
-Werbung
+###### Art. 18 Rechnungswesen
 
-Für Lotterien und Wetten darf nicht in aufdringlicher Weise geworben werden. In der Werbung muss
-die Veranstalterin klar ersichtlich sein.
-1
+<sup>1</sup> Die Trägerschaft führt eine eigene Rechnung. Die Rechnungslegung erfolgt sinngemäss nach den Vorschriften des 32. Titels OR.
 
-III. 3. Aufsicht
-Art. 20
-Die Kommission überwacht die Einhaltung der gesetzlichen Vorschriften und der Bewilligungsvoraussetzungen. Stellt sie Verstösse fest, trifft sie die erforderlichen Massnahmen.
-Die Kommission kann die Ausübung von Aufsichtsaufgaben an die Kantone delegieren.
-Die Kommission entzieht die Bewilligung, wenn die Voraussetzungen für deren Erteilung nicht mehr
-erfüllt sind.
-1
+<sup>2</sup> Das Geldspielgericht führt eine Sonderrechnung, als Teil der Rechnung gemäss Abs. 1.
 
-III. 4. Gebühren
-Art. 21
+# 3. Kapitel: Die interkantonale Geldspielaufsicht (GESPA)
 
-Der Kommission
+## 3. ERSTER ABSCHNITT: AUFGABEN UND ORGANISATION
 
-Die Kommission erhebt für ihre Tätigkeit kostendeckende Gebühren.
-Die Gebühren bestehen aus:
-a)
-einer jährlichen Aufsichtsgebühr;
-b) Gebühren für Verfügungen und Dienstleistungen.
-1
+### 3.1.a) Allgemeines
 
-Die jährliche Aufsichtsgebühr wird im Verhältnis des im entsprechenden Jahres erzielten Bruttospielertrags den Lotterie- und Wettveranstalterinnen auferlegt.
-Die Gebühren für Verfügungen und Dienstleistungen richten sich nach dem Aufwand.
-Art. 22
-1
+###### Art. 19 Aufgaben und Befugnisse
 
-Der Kantone
+<sup>1</sup> Die GESPA nimmt die im BGS der interkantonalen Aufsichts- und Vollzugsbehörde zugewiesenen Aufgaben wahr und verfügt über die ihr bundesrechtlich zugewiesenen Befugnisse. Die Trägerschaft kann mit der GESPA allgemeine Grundsätze zur Aufgabenerfüllung vereinbaren.
 
-Die Kantone erheben für ihre Tätigkeiten kostendeckende Gebühren für
-a)
-den Erlass der Durchführungsbewilligung;
-b) die Ausübung der Aufsichtsaufgaben nach Art. 20 Abs. 2.
+<sup>2</sup> Die GESPA ist das Kompetenzzentrum der Kantone im Bereich Geldspiele. Die Trägerschaft erlässt mittels Leistungsauftrag allgemeine Vorgaben hinsichtlich Quantität und Qualität der Aufgabenerfüllung. Die Trägerschaft kann der GESPA weitere untergeordnete Aufgaben übertragen.
 
-4
+<sup>3</sup> Die GESPA kann zur Erfüllung ihrer Aufgaben Ausführungsbestimmungen erlassen.
 
-Lotterien und Wetten: Interkantonale Vereinbarung
+<sup>4</sup> Sie darf gegen kostendeckendes Entgelt im Auftrag Dritter Leistungen erbringen, soweit ein enger Zusammenhang zu den Aufgaben gemäss Abs. 1 bis 2 besteht.
 
-561.111
+<sup>5</sup> Sie darf selbst keine gewerblichen Leistungen am Markt erbringen und zu diesem Zweck keine Beteiligungen oder Kooperationen eingehen.
 
-III. 5. Rechtsschutz
-Art. 23
-Gegen Verfügungen und Entscheide der Vereinbarungsorgane, die gestützt auf diese Vereinbarung
-oder auf deren Folgeerlasse getroffen werden, kann bei der Rekurskommission Beschwerde erhoben
-werden.
-Das Verfahren vor der Rekurskommission richtet sich nach dem Verwaltungsgerichtsgesetz des Bundes (VVG) 8), soweit diese Vereinbarung nichts anderes bestimmt. Bis Inkrafttreten des VVG sind die
-Bestimmungen des VwVG analog anwendbar.
-Die Verfahrenskosten der Rekurskommission sind in der Regel so festzulegen, dass sie die Kosten decken. Ungedeckte Kosten der Rekurskommission werden durch die Lotterie- und Wettkommission getragen.
-1
+###### Art. 20 Rechtsform, Sitz und Organe
 
-IV. Lotterie- und Wettfonds und Verteilung der Mittel
-Art. 24
+<sup>1</sup> Die GESPA ist eine interkantonale öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Bern.
 
-Lotterie- und Wettfonds
+<sup>2</sup> Sie verfügt über die folgenden Organe:
 
-Jeder Kanton errichtet einen Lotterie- und Wettfonds. Die Kantone können separate Sportfonds führen.
-Die Lotterieveranstalterinnen liefern ihre Reinerträge in die Fonds jener Kantone, in denen die Lotterien und die Wetten durchgeführt worden sind.
-Die Kantone können einen Teil der Reinerträge vor der Verteilung in die kantonalen Fonds für nationale gemeinnützige oder wohltätige Zwecke verwenden.
-1
+- a. den Aufsichtsrat;
+- b. die Geschäftsstelle;
+- c. die Revisionsstelle.
 
-Art. 25
-1
+###### Art. 21 Unabhängigkeit
 
-Verteilinstanz
+<sup>1</sup> Die GESPA erfüllt ihre Aufgaben selbständig und unabhängig.
 
-Die Kantone bezeichnen die für Verteilung der Mittel aus den Fonds zuständige Instanz.
+<sup>2</sup> Das Präsidium der FDKG führt mit dem Präsidium der GESPA jährlich ein Gespräch über die Aufgabenerfüllung.
 
-Art. 26
+###### Art. 22 Organisation und Berichterstattung
 
-Verteilkriterien
+<sup>1</sup> Die GESPA organisiert sich im Rahmen der Vorgaben dieses Konkordats selbst.
 
-Die Kantone bestimmen die Kriterien, die die Verteilinstanz für die Unterstützung gemeinnütziger
-und wohltätiger Projekte anwenden muss.
-1
+<sup>2</sup> Sie unterbreitet der Trägerschaft jährlich einen Jahresbericht zur Kenntnisnahme, zusammen mit der von der Revisionsstelle geprüften Jahresrechnung.
 
-Art. 27
-1
+<sup>3</sup> Sie erstattet der Trägerschaft alle vier Jahre einen Rechenschaftsbericht.
 
-Entscheide
+### 3.1.b) Der Aufsichtsrat
 
-Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen aus den Fonds.
+###### Art. 23 Zusammensetzung, Amtsdauer, Amtszeit
 
-Art. 28
+<sup>1</sup> Der Aufsichtsrat besteht aus fünf oder sieben sachverständigen Mitgliedern, wovon je mindestens zwei Mitglieder aus der französischen und deutschen Schweiz sowie ein Mitglied aus der italienischen Schweiz stammen. Mindestens ein Mitglied muss über besondere Kenntnisse im Bereich der Suchtprävention verfügen.
 
-Bericht
+<sup>2</sup> Die Amtsdauer der Mitglieder beträgt 4 Jahre; jedes Mitglied kann zweimal wiedergewählt werden.
 
-Die für die Verteilung zuständige Instanz veröffentlicht jährlich einen Bericht mit folgenden Anga ben:
-a)
-den Namen der aus den Fonds Begünstigten;
-b) der Art der unterstützten Projekte;
-c)
-der Rechnung der Fonds.
-1
+###### Art. 24 Zuständigkeiten
 
-V. Schlussbestimmungen
-Art. 29
+<sup>1</sup> Der Aufsichtsrat
 
-Inkrafttreten
+- a. erlässt
+  -  das Organisationsreglement der GESPA, unter Vorbehalt der Genehmigung durch die FDKG;
+  -  das Gebührenreglement der GESPA, unter Vorbehalt der Genehmigung durch die FDKG;
+  -  die Entschädigungsordnung der Mitglieder des Aufsichtsrats, unter Vorbehalt der Genehmigung durch die FDKG;
+  -  die Regulierung betreffend das Personal;
+- b. kann zuhanden der Kantone Empfehlungen abgeben;
+- c. beschliesst
+  -  das jährliche Budget der GESPA;
+  -  den Jahresbericht und die Jahresrechnung der GESPA;
+  -  den Rechenschaftsbericht zuhanden der FDKG, jeweils für vier Jahre;
+- d. stellt die Direktorin oder den Direktor und die Vizedirektorin oder den Vizedirektor an und genehmigt die Anstellung der weiteren Mitarbeitenden der Geschäftsstelle.
 
-Diese Vereinbarung tritt in Kraft, sobald alle Kantone ihren Beitritt erklärt haben. 9)
-Der Beitritt ist gegenüber der Fachdirektorenkonferenz zu erklären. Sie teilt das Inkrafttreten den
-Kantonen sowie dem Bund mit.
-1
+<sup>2</sup> Der Aufsichtsrat übt die Zuständigkeiten gemäss BGS aus sowie darüber hinaus sämtliche Zuständigkeiten, die für die Erfüllung der mit diesem Konkordat und mit dem Leistungsauftrag der Trägerschaft übertragenen Aufgaben notwendig und keinem anderen Organ übertragen sind.
 
-8)
-9)
+<sup>3</sup> Der Aufsichtsrat erlässt insbesondere die Veranstalter- und Spielbewilligungen und verfügt die damit verbundenen Abgaben.
 
-VGG (Abkürzung redaktionell berichtigt) wirksam seit 1. 1. 2007.
-Wirksam seit 1. 7. 2006.
+<sup>4</sup> Der Aufsichtsrat kann im Organisationsreglement Zuständigkeiten an die Geschäftsstelle delegieren.
 
-5
+<sup>5</sup> Der Aufsichtsrat kann Kantonen oder Gemeinden im gegenseitigen Einvernehmen und gegen kostendeckendes Entgelt einzelne Aufsichtsaufgaben übertragen.
 
-Lotterien und Wetten: Interkantonale Vereinbarung
+### 3.1.c) Die Geschäftsstelle
 
-Art. 30
+###### Art. 25 Geschäftsstelle und Personal
 
-561.111
+<sup>1</sup> Die Geschäftsstelle steht unter der Leitung einer Direktorin oder eines Direktors.
 
-Geltungsdauer, Kündigung
+<sup>2</sup> Sie übt die unmittelbare Aufsicht über den Grossspielsektor aus; der Aufsichtsrat kann in Fällen von grosser Tragweite die Zuständigkeit an sich ziehen.
 
-Die Vereinbarung gilt unbefristet.
-Sie kann mit einer Frist von zwei Jahren auf das Ende einer Amtsdauer durch Mitteilung an die Fach direktorenkonferenz gekündigt werden, frühestens auf das Ende des 10. Jahres seit Inkrafttreten.
-Die Kündigung eines Kantons beendet die Vereinbarung.
-1
+<sup>3</sup> Sie bereitet die Geschäfte des Aufsichtsrats vor, stellt Antrag und vollzieht dessen Beschlüsse.
 
-Art. 31
+<sup>4</sup> Sie berichtet dem Aufsichtsrat regelmässig, bei besonderen Ereignissen ohne Verzug.
 
-Änderung der Vereinbarung
+<sup>5</sup> Sie verkehrt mit Veranstalterinnen, Behörden und Dritten direkt und erlässt in ihrem Zuständigkeitsbereich nach Massgabe des Organisationsreglements selbstständig Verfügungen und erhebt Abgaben.
 
-Auf Antrag eines Kantons oder der Lotterie- und Wettkommission leitet die Fachdirektorenkonferenz
-umgehend eine Teil- oder Totalrevision der Vereinbarung ein.
-Die Änderung tritt in Kraft, sobald ihr alle Kantone zugestimmt haben.
-1
+<sup>6</sup> Sie prüft die der GESPA gestützt auf Art. 32 Abs. 2 BGS von den kantonalen Bewilligungsbehörden zugestellten Bewilligungsentscheide auf Übereinstimmung mit dem Bundesrecht.
 
-Art. 32
+<sup>7</sup> Sie vertritt die GESPA vor eidgenössischen, interkantonalen und kantonalen Gerichten.
 
-Übergangsbestimmungen
+<sup>8</sup> Das Personal wird öffentlich-rechtlich angestellt. Das Bundespersonalrecht ist sinngemäss anwendbar. Das Reglement kann davon abweichende Regelungen enthalten, soweit die besonderen Verhältnisse und die zu erfüllenden Aufgaben dies erfordern.
 
-Zulassungsbewilligungen von interkantonalen oder gesamtschweizerischen Lotterien und Wetten sowie Beschlüsse über die Ertragsverwendung, die vor Inkrafttreten dieser Vereinbarung ausgesprochen
-wurden, bleiben von dieser Vereinbarung unberührt.
-Durchführungsbewilligungen für nach bisherigem Recht bewilligte Lotterien und Wetten in Kantonen,
-in denen sie noch nicht durchgeführt worden sind, richten sich nach dieser Vereinbarung. Gesuche um
-Erteilung von Durchführungsbewilligungen sind bei der Lotterie- und Wettkommission einzureichen.
-Die übrigen Bestimmungen dieser Vereinbarung, insbesondere über die Spielsuchtabgabe, Werbung,
-Aufsicht und Gebühren, finden auch für bestehende Zulassungs- und Durchführungsbewilligungen mit
-Inkrafttreten der Vereinbarung Anwendung.
-Neue Gesuche und Anträge sowie solche über Verlängerungen oder Erneuerungen bestehender Bewilligungen und Beschlüsse, die nach Inkrafttreten dieser Vereinbarung eingereicht werden, richten sich
-ausschliesslich nach dieser Vereinbarung.
-1
+### 3.1.d) Die Revisionsstelle
 
-Art. 33
+###### Art. 26 Wahl, Auftrag und Berichterstattung
 
-Verhältnis zu bestehenden interkantonalen Vereinbarungen
+<sup>1</sup> Der Aufsichtsrat wählt als Revisionsstelle ein kantonales Rechnungsprüfungsorgan oder eine anerkannte private Revisionsstelle auf eine Amtsdauer von vier Jahren; Wiederwahl ist möglich.
 
-Die Anwendung von dieser Vereinbarung widersprechenden Bestimmungen der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937 sowie der Convention relative à la Loterie de la Suisse Romande vom 6. Februar 1985 wird ausgesetzt, solange diese
-Vereinbarung in Kraft ist.
-1
+<sup>2</sup> Die Revisionsstelle führt eine im Sinn von Art. 728a OR ordentliche Revision durch und berichtet dem Aufsichtsrat.
 
-6
+## 3. ZWEITER ABSCHNITT: FINANZEN UND ANWENDBARES VERFAHRENSRECHT
+
+###### Art. 27 Reserven
+
+<sup>1</sup> Die GESPA bildet aus der einmaligen Abgabe (Art. 64) Reserven in der Höhe von CHF 3 Mio.
+
+<sup>2</sup> Die Reserven der GESPA müssen ab dem vierten Jahr nach Inkrafttreten dieses Konkordats stets mindestens 50% und höchstens 150% des Betrags ihres auf den Durchschnitt der drei vorangegangenen Jahre errechneten, jährlichen Gesamtaufwands aufweisen.
+
+###### Art. 28 Finanzierung
+
+<sup>1</sup> Die GESPA deckt ihren Aufwand über Abgaben gemäss Kapitel 7 dieses Konkordats sowie über Beiträge der Trägerschaft.
+
+###### Art. 29 Rechnungslegung
+
+<sup>1</sup> Der Aufbau der Rechnung stellt sicher, dass die Abgaben gemäss Kapitel 7 korrekt berechnet werden können.
+
+<sup>2</sup> Im Übrigen gelten die Vorschriften des 32. Titels OR sinngemäss.
+
+###### Art. 30 Verteilung eines Aufwand- oder Ertragsüberschusses bei Auflösung der GESPA
+
+<sup>1</sup> Bei einer Auflösung der Anstalt wird ein Aufwand- oder Ertragsüberschuss im Verhältnis der Wohnbevölkerung auf die Kantone verteilt.
+
+<sup>2</sup> Die Kantone verwenden einen Ertragsüberschuss ausschliesslich für die Finanzierung der Aufsicht über den Grossspielsektor oder für gemeinnützige Zwecke.
+
+###### Art. 31 Verfahrensrecht
+
+<sup>1</sup> Das Verfahren richtet sich sinngemäss nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1968 über das Verwaltungsverfahren (VwVG; SR 172.021).
+
+# 4. Kapitel: Die Stiftung Sportförderung Schweiz (SFS)
+
+###### Art. 32 Errichtung und Zweck
+
+<sup>1</sup> Die Kantone verwenden einen Teil der Reingewinne von Grosslotterien und grossen Sportwetten zur Förderung des nationalen Sports.
+
+<sup>2</sup> Zur Verteilung der Mittel gemäss Abs. 1 wird die rechtlich selbständige öffentlich-rechtliche Stiftung Sportförderung Schweiz (SFS) errichtet.
+
+<sup>3</sup> Die SFS gewährt Beiträge zur Förderung des nationalen Sports im Rahmen der Vorgaben des übergeordneten Rechts, dieses Konkordats sowie der Vorgaben der FDKG (Stiftungsreglement und Beschluss der FDKG über die Schwerpunkte für den Einsatz der Mittel).
+
+<sup>4</sup> Sie kontrolliert die zweckgemässe Verwendung der Beiträge durch die Destinatäre.
+
+<sup>5</sup> Sie kann nach Massgabe des Stiftungsreglements weitere Aufgaben erfüllen.
+
+###### Art. 33 Stiftungsvermögen
+
+<sup>1</sup> Die FDKG legt den Betrag aus dem Reingewinn, welcher der Stiftung jährlich zugewendet wird, im Verfahren gemäss Art. 34 jeweils auf vier Jahre fest.
+
+<sup>2</sup> Das aus Reingewinnen von Grosslotterien und grossen Sportwetten geäufnete Stiftungsvermögen darf ausschliesslich zum Zwecke der Förderung des nationalen Sports, insbesondere für den Nachwuchsleistungssport, für Aus- und Weiterbildung, für die Information sowie für die Verwaltung der Stiftung eingesetzt werden.
+
+<sup>3</sup> Im Falle einer Auflösung der Stiftung fällt das Stiftungsvermögen im Verhältnis der Wohnbevölkerung an die Kantone.
+
+<sup>4</sup> Die Kantone verwenden die Mittel gemäss Abs. 3 ausschliesslich zur Förderung des kantonalen Sports.
+
+###### Art. 34 Verfahren für die Festlegung des Betrags zur Förderung des nationalen Sports
+
+<sup>1</sup> Der Stiftungsrat der SFS stellt der FDKG spätestens 12 Monate vor Ablauf der Vierjahresperiode Antrag.
+
+<sup>2</sup> Die Mitglieder der FDKG informieren die Regierung des sie entsendenden Kantons frühzeitig über die bevorstehende Beschlussfassung. Die Regierung kann der bzw. dem Delegierten das Mandat binden.
+
+<sup>3</sup> Der Beschluss der FDKG kommt zustande, wenn sowohl die Mehrheit der Stimmenden der sechs Kantone der Westschweiz als auch die Mehrheit der Stimmenden der zwanzig Kantone der Deutschschweiz und des Kantons Tessin dem Antrag zustimmen.
+
+<sup>4</sup> Der Betrag wird von den Kantonen im Verhältnis der Einwohnerzahlen getragen. Die Einwohnerzahlen werden auf der Grundlage der aktuellsten Angaben des Bundesamts für Statistik zum Zeitpunkt der Beschlussfassung ermittelt.
+
+###### Art. 35 Organisation
+
+<sup>1</sup> Die SFS verfügt über einen Stiftungsrat als oberstes Organ sowie eine Revisionsstelle.
+
+<sup>2</sup> Der Stiftungsrat verfügt über 5 oder 7 Mitglieder; bei der Zusammensetzung ist auf eine angemessene Vertretung der verschiedenen Sprachregionen zu achten.
+
+<sup>3</sup> Die Rechnungslegung erfolgt sinngemäss nach den Vorschriften des 32. Titels OR.
+
+<sup>4</sup> Der Stiftungsrat wählt als Revisionsstelle ein kantonales Rechnungsprüfungsorgan oder eine anerkannte private Revisionsstelle auf eine Amtsdauer von vier Jahren; Wiederwahl ist möglich.
+
+<sup>5</sup> Die Revisionsstelle führt eine im Sinne von Art. 728a OR ordentliche Revision durch und prüft insbesondere, ob die Mittelverwendung im Einklang mit den Vorgaben erfolgt ist.
+
+<sup>6</sup> Die FDKG bestimmt den Sitz der Stiftung und regelt die Einzelheiten auf Antrag der SFS in einem Stiftungsreglement. Das Reglement regelt namentlich die Aufgaben der Stiftung abschliessend, die Organisation einschliesslich Rechnungswesen und Berichterstattung, die Unabhängigkeit von den Destinatären sowie das Verfahren und die Kriterien für die Mittelverwendung.
+
+<sup>7</sup> Soweit Personal angestellt wird, erfolgt die Anstellung privatrechtlich.
+
+###### Art. 36 Berichterstattung
+
+<sup>1</sup> Die SFS unterbreitet der FDKG jährlich einen Jahresbericht zur Kenntnisnahme, zusammen mit der von der Revisionsstelle geprüften Jahresrechnung.
+
+<sup>2</sup> Sie erstattet der FDKG alle vier Jahre einen Rechenschaftsbericht.
+
+###### Art. 37 Kriterien und Verfahren für die Mittelvergabe
+
+<sup>1</sup> Die SFS gewährt Beiträge
+
+- a. an den Dachverband der nationalen Sportverbände (Swiss Olympic);
+- b. an nationale Sportverbände, welche wie der Fussballverband und der Eishockeyverband massgebend in der Schweiz Wettsubstrat generieren.
+
+<sup>2</sup> Die FDKG regelt auf Antrag der SFS das Verfahren und die Kriterien für die Mittelverwendung im Stiftungsreglement und beschliesst auf Antrag der SFS die Schwerpunkte des Mitteleinsatzes jeweils für 4 Jahre.
+
+<sup>3</sup> Es besteht kein Rechtsanspruch auf Beiträge der SFS.
+
+###### Art. 38 Transparenz
+
+<sup>1</sup> Die SFS legt offen, welche Empfängerinnen und Empfänger für welche Bereiche wie hohe Beiträge erhalten haben.
+
+<sup>2</sup> Sie veröffentlicht die Informationen gemäss Abs. 1 sowie ihre Rechnung jährlich auf ihrer Website.
+
+# 5. Kapitel: Gemeinsame Bestimmungen
+
+###### Art. 39 Unvereinbarkeit
+
+<sup>1</sup> Niemand darf gleichzeitig in mehreren mit dem Konkordat geschaffenen Organen Einsitz nehmen.
+
+<sup>2</sup> Die Mitglieder der mit dem vorliegenden Konkordat geschaffenen Organe dürfen weder Mitglied eines Organs noch Mitarbeitende von Geldspielunternehmen oder von Fabrikations- und Handelsbetrieben der Geldspielbranche sein noch dürfen sie an solchen Unternehmungen beteiligt sein oder ein Mandat für eine solche Unternehmung ausüben.
+
+###### Art. 40 Offenlegung von Interessenbindungen
+
+<sup>1</sup> Die Mitglieder von mit dem vorliegenden Konkordat geschaffenen Organen legen ihre Interessenbindungen vor ihrer Wahl offen.
+
+<sup>2</sup> Wer sich weigert, seine Interessenbindungen offenzulegen, ist als Mitglied eines Organs nicht wählbar.
+
+###### Art. 41 Ausstandspflicht
+
+<sup>1</sup> Wer an einem Geschäft unmittelbar persönliche Interessen hat, ist bei dessen Behandlung ausstandspflichtig.
+
+<sup>2</sup> Ausstandspflichtig ist ebenfalls, wer mit einer Person, deren persönliche Interessen von einem Geschäft unmittelbar berührt werden, in gerader Linie oder in der Seitenlinie bis dem dritten Grade verwandt oder verschwägert oder durch Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden ist oder diese Person gesetzlich, statutarisch oder vertraglich vertritt.
+
+<sup>3</sup> Ausstandspflichtige müssen von sich aus ihre Interessenbindung offenlegen.
+
+<sup>4</sup> Sie dürfen sich vor Verlassen des Raumes zur Sache äussern.
+
+###### Art. 42 Verpflichtung zur Überbindung auf Mitarbeitende
+
+<sup>1</sup> Die mit dem vorliegenden Konkordat geschaffenen Organisationen stellen sicher, dass die Mitarbeitenden von der Geldspielbranche unabhängig sind und bei Interessenkonflikten in den Ausstand treten.
+
+###### Art. 43 Finanzaufsicht
+
+<sup>1</sup> Die mit dem GSK geschaffenen Organisationen unterstehen nicht der Finanzaufsicht der Kantone. Die Finanzaufsicht wird abschliessend durch die FDKG wahrgenommen.
+
+###### Art. 44 Haftung
+
+<sup>1</sup> Die Haftung richtet sich unter Vorbehalt der nachfolgenden Bestimmungen sinngemäss nach dem Verantwortlichkeitsgesetz des Bundes vom 14. März 1958 (VG; SR 170.32).
+
+<sup>2</sup> Für den Schaden, den die GESPA in Ausübung ihrer amtlichen Tätigkeit Dritten zufügt, haftet sie nur, wenn ihre Organe oder Mitarbeitenden
+
+- a. wesentliche Amtspflichten verletzt haben und
+- b. Schäden nicht auf Pflichtverletzungen eines Beaufsichtigten zurückzuführen sind.
+
+<sup>3</sup> Über streitige Ansprüche von Dritten erlässt die Organisation, gegen welche ein Anspruch gerichtet wird, eine Verfügung.
+
+<sup>4</sup> Gegenüber Organen oder Mitarbeitenden steht der oder dem Geschädigten kein Anspruch zu.
+
+<sup>5</sup> Soweit die haftpflichtige Organisation die geschuldete Entschädigung nicht zu leisten vermag, haften die Kantone solidarisch.
+
+<sup>6</sup> Die Kantone tragen einen allfälligen Schaden im Verhältnis ihrer Wohnbevölkerung.
+
+###### Art. 45 Datenschutz
+
+<sup>1</sup> Der Datenschutz richtet sich sinngemäss nach der Gesetzgebung des Bundes über den Datenschutz (DSG; SR 235.1 und Ausführungserlasse).
+
+<sup>2</sup> Die mit dem vorliegenden Konkordat geschaffenen Organisationen bezeichnen in ihrem Organisationsreglement eine unabhängige Datenschutzaufsichtsstelle. Deren Aufgaben richten sich sinngemäss nach den Artikeln 27, 30 und 31 DSG. Die übrigen Bestimmungen des 5. Abschnitts des DSG sind nicht anwendbar.
+
+###### Art. 46 Akteneinsicht
+
+<sup>1</sup> Die Einsicht in amtliche Akten richtet sich unter Vorbehalt der nachfolgenden Absätze sinngemäss nach der Gesetzgebung des Bundes über das Öffentlichkeitsprinzip der Verwaltung (SR 152.3 und Ausführungserlasse).
+
+<sup>2</sup> Kein Zugang wird zu amtlichen Akten gewährt, welche die Zulassungs- und Aufsichtstätigkeit der GESPA betreffen.
+
+<sup>3</sup> Die Bestimmungen über das Schlichtungsverfahren (Art. 13 bis 15 des Öffentlichkeitsgesetzes des Bundes, SR 152.3) finden keine Anwendung. Die um Gewährung der Akteneinsicht ersuchte Behörde informiert über eine Fristverlängerung oder ihren Entscheid und erlässt auf Verlangen eine Verfügung.
+
+<sup>4</sup> Die Einsicht in Akten von laufenden Verfahren richtet sich nach dem anwendbaren Verfahrensrecht.
+
+###### Art. 47 Publikationen
+
+<sup>1</sup> Die Trägerschaft, die GESPA und die SFS veröffentlichen ihre rechtsetzenden Erlasse und andere zu veröffentlichende Mitteilungen je auf ihrer Website.
+
+<sup>2</sup> Veröffentlichungen in vergaberechtlichen Verfahren erfolgen auf der gemeinsam von Bund und Kantonen betriebenen Internetplattform für öffentliche Beschaffungen.
+
+###### Art. 48 Anwendbares Recht
+
+<sup>1</sup> Soweit das vorliegende Konkordat oder die gestützt darauf erlassenen Reglemente keine besondere Regelung enthalten, gelangt Bundesrecht sinngemäss zur Anwendung.
+
+# 6. Kapitel: Gewährung ausschliesslicher Veranstaltungsrechte für die Durchführung von Grosslotterien und grossen Sportwetten
+
+###### Art. 49 Zugelassene Veranstalterinnen oder Veranstalter von Grosslotterien und grossen Sportwetten
+
+<sup>1</sup> Die Anzahl der Veranstalterinnen oder Veranstalter von Lotterien und Sportwetten ist i.S. von Art. 23 Abs. 1 BGS auf zwei beschränkt.
+
+<sup>2</sup> Auf dem Gebiet der Deutschschweizer Kantone und des Kantons Tessin darf im Sinne von Art. 23 Abs. 2 BGS bei gegebenen Bewilligungsvoraussetzungen nur eine einzige Bewilligung für die Veranstaltung von Lotterien und Sportwetten erteilt werden. Die Deutschschweizer Kantone und der Kanton Tessin benennen die Veranstalterin oder den Veranstalter in einer rechtsetzenden interkantonalen Vereinbarung.
+
+<sup>3</sup> Auf dem Gebiet der Westschweizer Kantone darf im Sinne von Art. 23 Abs. 2 BGS bei gegebenen Bewilligungsvoraussetzungen nur eine einzige Bewilligung für die Veranstaltung von Lotterien und Sportwetten erteilt werden. Die Westschweizer Kantone benennen die Veranstalterin oder den Veranstalter in einer rechtsetzenden interkantonalen Vereinbarung.
+
+###### Art. 50 Abgabe für die Gewährung ausschliesslicher Veranstaltungsrechte
+
+<sup>1</sup> Als Gegenleistung für die Gewährung der ausschliesslichen Veranstaltungsrechte gemäss Art. 49 hiervor entrichten die Inhaberinnen oder Inhaber der entsprechenden Veranstalterbewilligung der Trägerschaft eine einmalige sowie eine jährlich wiederkehrende Abgabe nach Massgabe der Art. 65 bis 68 dieses Konkordats.
+
+# 7. Kapitel: Abgaben
+
+## 7. ERSTER ABSCHNITT: ALLGEMEINE BESTIMMUNGEN
+
+###### Art. 51 Massgebender Gesamtaufwand
+
+<sup>1</sup> Der im Rahmen der nachfolgenden Bestimmungen mit Abgaben zu finanzierende Gesamtaufwand setzt sich wie folgt zusammen:
+
+- a. Aufwand der Trägerschaft, einschliesslich Geldspielgericht;
+- b. Aufwand der GESPA;
+- c. Auf die Kantone entfallender Anteil des Aufwands des Koordinationsorgans gemäss Art. 114 BGS.
+
+###### Art. 52 Finanzierung
+
+<sup>1</sup> Der Deckung des Gesamtaufwands gemäss Art. 51 hiervor dienen vorab
+
+- a. Gebühren für Verfügungen und Dienstleistungen der GESPA im Einzelfall (Art. 54 ff.);
+- b. Gebühren für Verfahren vor dem Geldspielgericht im Einzelfall (Art. 59).
+
+<sup>2</sup> Zur Deckung des Anteils des Gesamtaufwands, welcher durch die Gebühren gemäss Abs. 1 lit. a und b vorstehend nicht gedeckt wird, bei welchem jedoch ein enger Zurechnungszusammenhang zu den Veranstalterinnen oder Veranstaltern von Grossspielen besteht, erhebt die GESPA von den Veranstalterinnen oder Veranstaltern jährlich pro Aufsichtsbereich eine Aufsichtsabgabe (Art. 60 ff.).
+
+<sup>3</sup> Der nicht den Veranstalterinnen oder Veranstaltern von Grossspielen zurechenbare Anteil des Gesamtaufwands wird über den Ertrag aus der wiederkehrenden Abgabe für die Gewährung der ausschliesslichen Veranstaltungsrechte, Anteil „Aufsicht“, finanziert.
+
+###### Art. 53 Gebührenreglement der GESPA
+
+<sup>1</sup> Die GESPA regelt die Einzelheiten der Abgaben in einem zu publizierenden Gebührenreglement.
+
+<sup>2</sup> Sie regelt insbesondere die Abgrenzung zwischen dem zurechenbaren und dem nicht zurechenbaren Anteil des Gesamtaufwands (Art. 52 Abs. 2 und 3).
+
+<sup>3</sup> Soweit das vorliegende Konkordat und das Reglement der GESPA keine Regelungen enthalten, gelten die Bestimmungen der Allgemeinen Gebührenverordnung des Bundes vom 8. September 2004 (AllgGebV; SR 172.041.1) sinngemäss.
+
+## 7. ZWEITER ABSCHNITT: GEBÜHREN FÜR EINZELAKTE DER GESPA
+
+###### Art. 54 Gebührenpflicht
+
+<sup>1</sup> Wer eine Verfügung der GESPA veranlasst oder eine Dienstleistung der GESPA beansprucht, muss dafür Gebühren bezahlen.
+
+<sup>2</sup> Die GESPA kann für Verfahren, die einen erheblichen Kontrollaufwand verursachen und nicht mit einer Verfügung enden, im Einzelfall Gebühren erheben, sofern der Gebührenpflichtige Anlass zu dieser Untersuchung gegeben hat.
+
+###### Art. 55 Bemessung
+
+<sup>1</sup> Die Gebühren werden nach dem tatsächlichen, gebotenen Zeitaufwand, und der erforderlichen Sachkenntnis, abgestuft nach Funktionsstufen und Qualifikation des ausführenden Personals, bemessen.
+
+<sup>2</sup> Die Höhe der Gebühr liegt zwischen CHF 100.- und CHF 350.- pro Stunde.
+
+<sup>3</sup> Die GESPA legt die Ansätze für die einzelnen Funktionsstufen im Gebührenreglement fest.
+
+<sup>4</sup> Sie kann pauschalisierte Rahmentarife für standardisierte Verfahren festlegen.
+
+###### Art. 56 Gebührenzuschlag
+
+<sup>1</sup> Die GESPA kann Zuschläge bis zu 50 Prozent der Gebühren gemäss Art. 54 f. erheben für Dienstleistungen oder Verfügungen, die
+
+- a. auf Ersuchen hin dringlich verrichtet oder erlassen werden, oder
+- b. ausserhalb der normalen Arbeitszeit verrichtet oder erlassen werden müssen.
+
+###### Art. 57 Auslagen
+
+<sup>1</sup> Auslagen sind zusätzlich zur Gebühr geschuldet.
+
+<sup>2</sup> Als Auslagen gelten die Kosten, die für die einzelne Verfügung oder Dienstleistung zusätzlich anfallen, namentlich:
+
+- a. Kosten für beigezogene Sachverständige;
+- b. Reise- und Transportkosten;
+- c. Übernachtungs- und Verpflegungskosten;
+- d. Reproduktionskosten, Porti, Kommunikation.
+
+###### Art. 58 Vorschüsse
+
+<sup>1</sup> Die GESPA kann von der oder dem Gebührenpflichtigen bis zur voraussichtlichen Höhe der geschuldeten Gebühr einschliesslich Auslagen einen Vorschuss verlangen.
+
+## 7. DRITTER ABSCHNITT: GEBÜHREN DES GELDSPIELGERICHTS
+
+###### Art. 59 Gebühren des Geldspielgerichts
+
+<sup>1</sup> Die Gebühren für das Verfahren vor dem Geldspielgericht richten sich sinngemäss nach der Bundesgesetzgebung für das Verfahren vor Bundesverwaltungsgericht.
+
+## 7. VIERTER ABSCHNITT: AUFSICHTSABGABE
+
+###### Art. 60 Abgabepflicht
+
+<sup>1</sup> Die GESPA erhebt von den Inhaberinnen oder Inhabern einer Veranstalterbewilligung (Art. 21 BGS) jährlich eine Aufsichtsabgabe.
+
+###### Art. 61 Bemessung der Abgabe
+
+<sup>1</sup> Der Aufsichtsrat der GESPA legt die Höhe der Aufsichtsabgabe jährlich gestützt auf das Budget der GESPA fest.
+
+<sup>2</sup> Die Höhe der Abgabe ist so festzusetzen, dass die Erträge den nicht durch Einzelaktgebühren gedeckten, jedoch den Veranstalterinnen oder Veranstaltern von Grossspielen zurechenbaren Anteil des Gesamtaufwands deckt und die Vorgaben betreffend die Bildung von Reserven (Art. 27 Abs. 2) eingehalten werden.
+
+<sup>3</sup> Der jährlich über die Aufsichtsabgabe finanzierte Aufwand darf 70% des jährlichen Gesamtaufwands (Art. 51) nicht überschreiten.
+
+<sup>4</sup> Die Veranstalterinnen oder Veranstalter tragen die Aufsichtsabgabe im Verhältnis ihrer Bruttospielerträge.
+
+<sup>5</sup> Als Bruttospielertrag gilt die Differenz zwischen den Spieleinsätzen und den an die Spieler ausbezahlten Gewinnen.
+
+###### Art. 62 Beginn und Ende der Abgabepflicht
+
+<sup>1</sup> Die Abgabepflicht beginnt mit der Erteilung der Veranstalterbewilligung und endet mit deren Entzug bzw. mit der Entlassung aus der Aufsicht.
+
+<sup>2</sup> Beginnt oder endet die Abgabepflicht nicht mit dem Rechnungsjahr, so ist die Abgabe pro rata temporis geschuldet.
+
+###### Art. 63 Erhebung der Abgabe
+
+<sup>1</sup> Die GESPA stellt den abgabepflichtigen Veranstalterinnen oder Veranstaltern aufgrund ihres Budgets im Rechnungsjahr einen Kostenvorschuss in der Höhe des voraussichtlich geschuldeten Abgabebetrags in Rechnung.
+
+<sup>2</sup> Sie erstellt im ersten Semester des Folgejahres aufgrund ihrer Jahresrechnung sowie der definitiven Bruttospielerträge der Abgabepflichtigen die Schlussabrechnung. Differenzen zwischen dem geleisteten Kostenvorschuss und dem tatsächlich geschuldeten Abgabebetrag werden auf den Kostenvorschuss des Folgejahres vorgetragen.
+
+<sup>3</sup> Die Zahlungsfrist beträgt 30 Tage.
+
+<sup>4</sup> Ist die Aufsichtsabgabe strittig, so kann die Veranstalterin oder der Veranstalter von der GESPA eine beschwerdefähige Verfügung verlangen.
+
+<sup>5</sup> Mit der Eröffnung der Verfügung wird der ganze Abgabebetrag fällig.
+
+## 7. FÜNFTER ABSCHNITT: ABGABE FÜR DIE GEWÄHRUNG AUSSCHLIESSLICHER VERANSTALTUNGSRECHTE
+
+###### Art. 64 Einmalige Abgabe für die Gewährung ausschliesslicher Veranstaltungsrechte
+
+<sup>1</sup> Die einmalige Abgabe gemäss Art. 50 beträgt gesamthaft CHF 3 Mio.
+
+<sup>2</sup> Der Betrag gemäss Abs. 1 wird im Verhältnis der im ersten Jahr nach Inkrafttreten dieses Konkordats erzielten Bruttospielerträge auf die Inhaberinnen oder Inhaber der ausschliesslichen Veranstaltungsrechte verteilt.
+
+<sup>3</sup> Die Trägerschaft verwendet den Ertrag aus der einmaligen Abgabe gemäss Abs. 1 zur Ausstattung der GESPA mit Kapital (Art. 27 Abs. 1).
+
+###### Art. 65 Wiederkehrende Abgabe für die Gewährung ausschliesslicher Veranstaltungsrechte
+
+<sup>1</sup> Die jährlich wiederkehrende Abgabe gemäss Art. 50 setzt sich zusammen aus einem Anteil „Prävention“ und einem Anteil „Aufsicht“.
+
+###### Art. 66 Anteil „Prävention“
+
+<sup>1</sup> Der Anteil „Prävention“ beträgt 0.5% des mit den Lotterien und Sportwetten erzielten jährlichen Bruttospielertrags.
+
+<sup>2</sup> Die Erträge aus dem Anteil „Prävention“ dürfen ausschliesslich für Massnahmen gemäss Art. 85 BGS eingesetzt werden.
+
+<sup>3</sup> Sie werden mit der Zweckbindung gemäss Abs. 2 vorstehend nach dem in den einzelnen Kantonen erzielten Bruttospielertrag auf die Kantone verteilt.
+
+<sup>4</sup> Die FDKG erlässt Empfehlungen über die Verwendung der Abgabe.
+
+###### Art. 67 Anteil „Aufsicht“
+
+<sup>1</sup> Die Höhe des Anteils „Aufsicht“ wird jährlich von der FDKG nach Massgabe von Art. 52 Abs. 3 festgelegt.
+
+<sup>2</sup> Die Trägerschaft verwendet den Ertrag aus dieser Abgabe zur Deckung ihres Aufwands sowie zur Leistung des Beitrags an die GESPA gemäss Art. 28.
+
+###### Art. 68 Erhebung der Abgabe für die Gewährung ausschliesslicher Veranstaltungsrechte
+
+<sup>1</sup> Die Erhebung der Abgabe erfolgt im Namen und auf Rechnung der Trägerschaft durch die GESPA.
+
+<sup>2</sup> Art. 63 gilt sinngemäss. Die GESPA erlässt gegebenenfalls die Verfügung.
+
+# 8. Kapitel: Schlussbestimmungen
+
+###### Art. 69 Inkrafttreten
+
+<sup>1</sup> Dieses Konkordat tritt in Kraft, sobald mindestens 18 Kantone ihren Beitritt erklärt haben.
+
+<sup>2</sup> Der Beitritt ist gegenüber der Fachdirektorenkonferenz Lotteriemarkt und Lotteriegesetz zu erklären. Sie teilt das Inkrafttreten den Kantonen und dem Bund mit.
+
+<sup>3</sup> Mit Inkrafttreten dieses Konkordats wird die Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten (IVLW), welche von der Fachdirektorenkonferenz Lotteriemarkt und Lotteriegesetz am 7. Januar 2005 zur Ratifizierung in den Kantonen verabschiedet wurde, aufgehoben.
+
+<sup>4</sup> Die gestützt auf die IVLW erlassenen Ausführungsbestimmungen werden auf den Zeitpunkt des Inkrafttretens dieses Konkordats aufgehoben.
+
+###### Art. 70 Geltungsdauer, Kündigung
+
+<sup>1</sup> Das Konkordat gilt auf unbeschränkte Zeit.
+
+<sup>2</sup> Es kann mit einer Frist von zwei Jahren jeweils auf Ende eines Jahres durch schriftliche Mitteilung an die Trägerschaft gekündigt werden, frühestens auf das Ende des 10. Jahres seit Inkrafttreten.
+
+<sup>3</sup> Die Kündigung eines Kantons beendet das Konkordat, sofern dadurch die Anzahl der verbleibenden Vereinbarungskantone unter 18 sinkt.
+
+###### Art. 71 Änderung des Konkordats
+
+<sup>1</sup> Auf Antrag eines Kantons oder der GESPA entscheidet die FDKG darüber, ob sie eine Teil- oder Totalrevision des Konkordats einleitet.
+
+<sup>2</sup> Die Änderung tritt in Kraft, sobald ihr alle Vereinbarungskantone zugestimmt haben.
+
+<sup>3</sup> Anpassungen von untergeordneter Bedeutung können in einem vereinfachten Verfahren, durch einstimmigen Beschluss der FDKG, vorgenommen werden. Die Trägerschaft bringt den Wortlaut des beabsichtigten Beschlusses vorgängig den Kantonen zur Kenntnis.
+
+###### Art. 72 Verhältnis zu regional beschränkten Konkordaten
+
+<sup>1</sup> Das vorliegende Konkordat geht widersprechenden Bestimmungen der IKV[^6], der C-LoRo[^7] sowie deren Nachfolgekonkordate vor.
+
+###### Art. 73 Übergangsbestimmungen
+
+<sup>1</sup> Im Zeitpunkt des Inkrafttretens dieses Konkordats tritt die Trägerschaft an die Stelle der Fachdirektorenkonferenz Lotteriemarkt und Lotteriegesetz gemäss Art. 3 lit. a IVLW.
+
+<sup>2</sup> Im Zeitpunkt des Inkrafttretens dieses Konkordats tritt der Aufsichtsrat der GESPA an die Stelle der Lotterie- und Wettkommission gemäss Art. 3 lit. b IVLW. Die amtierenden Mitglieder der Lotterie- und Wettkommission können ihre Amtsdauer beenden und werden zu Mitgliedern des Aufsichtsrats. Unter Geltung der IVLW geleistete volle Amtsdauern werden für die Berechnung der maximalen Amtszeit angerechnet.
+
+<sup>3</sup> Sämtliche Rechte und Pflichten, die gestützt auf die IVLW entstanden sind, gehen unter Vorbehalt der nachfolgenden Absätze auf die GESPA über.
+
+<sup>4</sup> Die GESPA übernimmt alle Verfahren der Lotterie- und Wettkommission, die bei Inkrafttreten dieses Konkordats hängig sind.
+
+<sup>5</sup> Im Zeitpunkt des Inkrafttretens dieses Konkordats tritt das Geldspielgericht an die Stelle der Rekurskommission gemäss Art. 3 lit. c IVLW. Die amtierenden Richterinnen, Richter, Ersatzrichterinnen und Ersatzrichter der Rekurskommission können ihre Amtsdauer beenden und werden zu Richterinnen, Richtern, Ersatzrichterinnen und Ersatzrichtern des Geldspielgerichts. Unter Geltung der IVLW geleistete volle Amtsdauern werden für die Berechnung der maximalen Amtszeit angerechnet.
+
+<sup>6</sup> Das Geldspielgericht übernimmt alle Verfahren der Rekurskommission, die bei Inkrafttreten dieses Konkordats hängig sind.
+
+<sup>7</sup> Für Verfahren, die bei Inkrafttreten dieses Konkordats hängig sind, gilt das bisherige Verfahrensrecht bis zum Abschluss vor der betroffenen Instanz. Für die Rechtsmittel gilt das Recht, das bei der Eröffnung des Entscheides in Kraft ist. Bewilligungsgesuche gestützt auf das BGS werden nach neuem Verfahrensrecht beurteilt.
+
+<sup>8</sup> Die GESPA ist berechtigt, während einer Frist von 5 Jahren ab Inkrafttreten dieses Konkordats von den Inhaberinnen oder Inhabern altrechtlicher Bewilligungen Vorauszahlungen und Abgaben gestützt auf die altrechtlichen Bewilligungen zu erheben.
+
+<sup>9</sup> Die Festlegung des Betrags zur Förderung des nationalen Sports gemäss Art. 34 erfolgt erstmals im Jahr 2022 für die Periode 2023 - 2026. Bis Ende 2022 können die Kantone wie bisher einen Teil der Reinerträge vor der Verteilung in die kantonalen Fonds zur Förderung des nationalen Sports verwenden.
+
+<sup>10</sup> Die letzte altrechtlich bei den Veranstalterinnen oder Veranstaltern gestützt auf Art. 21 IVLW erhobene Aufsichtsgebühr gilt als Vorauszahlung im Sinne von Art. 58.
+
+KB 27.06.2020
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.06.2020 | 01.01.2021 | Erlass | Erstfassung | KB 27.06.2020 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.06.2020 | 01.01.2021 | Erstfassung | KB 27.06.2020 |
+
+[^1]: Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 24. 6. 2020 (publiziert am 27. 6. 2020).
+[^2]: SR 101
+[^3]: SR 935.51
+[^4]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern.
+[^5]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern.
+[^6]: Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937 (welchem die Deutschschweizerkantone und der Kanton Tessin beigetreten sind).
+[^7]: 9ème Convention relative à la Loterie Romande vom 18. November 2005 (welcher die Westschweizerkantone beigetreten sind).
