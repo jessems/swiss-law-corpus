@@ -3,407 +3,327 @@ jurisdiction: "BE"
 number: "521.12"
 title: "Direktionsverordnung über den Ersatzbeitragsfonds des Kantons Bern"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/133297/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/253760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23748"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Direktionsverordnung über den Ersatzbeitragsfonds des Kantons Bern (EBDV)
 
-521.12
-
-Direktionsverordnung
-über den Ersatzbeitragsfonds des Kantons Bern (EBDV)
-vom 21.10.2015 (Stand 01.01.2016)
+vom 21.10.2015 (Stand 01.01.2021)
 
 Die Polizei- und Militärdirektion des Kantons Bern,
-gestützt auf Artikel 75 und 81 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. Mai 2014 (KBZG) 1), Artikel 79, 81 Absatz 1 und 89 Absatz 2 der Kantonalen Verordnung vom 22. Oktober 2014 über den Bevölkerungsschutz (Kantonale Bevölkerungsschutzverordnung, KBSV)2) und Artikel 43 Absatz 1 des Gesetzes vom 20. Juni 1995 über die Organisation des
-Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)3),
+
+gestützt auf Artikel 75 und 81 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. Mai 2014 (KBZG)[^1], Artikel 79, 81 Absatz 1 und 89 Absatz 2 der Kantonalen Verordnung vom 22. Oktober 2014 über den Bevölkerungsschutz (Kantonale Bevölkerungsschutzverordnung, KBSV)[^2] und Artikel 43 Absatz 1 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)[^3],
+
 beschliesst:
 
-1 Gegenstand
-Art. 1
-1
-Muss eine Eigentümerin oder ein Eigentümer beim Bau eines Wohnhauses
-keine Schutzräume erstellen, hat sie oder er gemäss Artikel 46 Absatz 1 des
-Bundesgesetzes vom 4. Oktober 2002 über den Bevölkerungsschutz und den
-Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG) 4) einen Ersatzbeitrag
-zu leisten. Gemäss Artikel 75 Absatz 1 KBZG fliessen sämtliche Ersatzbeiträge
-in den Ersatzbeitragsfonds des Kantons.
-2
+# 1 Gegenstand
 
-Diese Verordnung regelt das Inkasso der Ersatzbeiträge, das Verfahren für
-Entnahmen aus dem kantonalen Ersatzbeitragsfonds sowie die Verwendung
-der Ersatzbeiträge und legt die Zuständigkeiten und Kompetenzen fest.
-3
+###### Art. 1
 
-Sie gilt für den durch den Kanton verwalteten Teil des Ersatzbeitragsfonds
-(zentraler Ersatzbeitragsfonds) und, soweit sie die Entnahmen aus dem Fonds
-betreffen, auch für die gemäss Artikel 77 Buchstabe a KBSV durch die
-Gemeinden verwalteten Teile des Ersatzbeitragsfonds (dezentrale Ersatzbeitragsfonds).
+<sup>1</sup> Muss eine Eigentümerin oder ein Eigentümer beim Bau eines Wohnhauses keine Schutzräume erstellen, hat sie oder er gemäss Artikel 61 Absatz 1 des Bundesgesetzes vom 20. Dezember 2019 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)[^4] einen Ersatzbeitrag zu leisten. \*
 
-1)
+<sup>2</sup> Diese Verordnung regelt das Inkasso der Ersatzbeiträge, das Verfahren für Entnahmen aus dem Ersatzbeitragsfonds sowie die Verwendung der Ersatzbeiträge und legt die Zuständigkeiten und Kompetenzen fest. \*
 
-BSG 521.1
-BSG 521.10
-3)
-BSG 152.01
-4)
-SR 520.1
-* Änderungstabellen am Schluss des Erlasses
-15-87
-2)
+<sup>3</sup> … \*
 
-521.12
+# 2 Inkasso der Ersatzbeiträge und Verwaltung des Ersatzbeitragsfonds
 
-2
+###### Art. 2 Inkasso
 
-2 Inkasso der Ersatzbeiträge und Verwaltung des
-Ersatzbeitragsfonds
-Art. 2
-Inkasso
-1
-Das Amt für Bevölkerungsschutz, Sport und Militär (BSM)
-a
-b
-c
-d
+<sup>1</sup> Das Amt für Bevölkerungsschutz, Sport und Militär (BSM)
 
-prüft die von den Gemeinden eingereichten Meldungen über die Schnurgerüstabnahme,
-führt eine Kontrolle über die dezentralen Ersatzbeitragsfonds sowie die
-ersatzbeitragspflichtigen und noch ausstehenden Bauprojekte ohne
-Schutzraumbaupflicht,
-vollzieht das Inkasso und Mahnwesen der in den zentralen Ersatzbeitragsfonds fliessenden Ersatzbeiträge,
-führt eine Rechnungskontrolle.
+- a prüft die von den Gemeinden eingereichten Meldungen über die Schnurgerüstabnahme,
+- b \* führt eine Kontrolle über die ersatzbeitragspflichtigen und noch ausstehenden Bauprojekte ohne Schutzraumbaupflicht,
+- c \* vollzieht das Inkasso und Mahnwesen der Ersatzbeiträge,
+- d führt eine Rechnungskontrolle.
 
-Art. 3
-Finanz- und Investitionsplanung
-1
-Das BSM erstellt eine mehrjährige Finanz- und Investitionsplanung. Diese
-enthält namentlich folgende Angaben:
-a
-b
-c
-d
-e
-f
-g
-h
+###### Art. 3 Finanz- und Investitionsplanung
 
-Bestand der dezentralen Ersatzbeitragsfonds und des zentralen Ersatzbeitragsfonds,
-prognostizierte Einnahmen durch Ersatzbeiträge,
-für die Erstellung fehlender Schutzplätze reservierte Fondsmittel, wobei
-die Gemeinden als Beurteilungsgebiet gelten,
-für die Ausrüstung, den Betrieb, den Unterhalt und die Erneuerung von öffentlichen Schutzräumen zur Verfügung stehende Fondsmittel,
-für die Erneuerung von privaten Schutzräumen zur Verfügung stehende
-Fondsmittel,
-für die Durchführung der Periodischen Schutzraumkontrolle (PSK) benötigte Fondsmittel,
-für weitere Zivilschutzmassnahmen der Gemeinden zur Verfügung stehende Fondsmittel,
-für Materialbeschaffungen der Zivilschutzorganisationen zur Verfügung
-stehende Fondsmittel.
+<sup>1</sup> Das BSM erstellt eine mehrjährige Finanz- und Investitionsplanung. Diese enthält namentlich folgende Angaben:
 
-Art. 4
-Steuerungsmassnahmen
-1
-Gemäss Artikel 81 Absatz 2 KBSV können Entnahmen aus dem Ersatzbeitragsfonds nur bewilligt werden, solange dieser über die entsprechenden Mittel
-verfügt.
+- a \* Bestand des Ersatzbeitragsfonds,
+- b prognostizierte Einnahmen durch Ersatzbeiträge,
+- c \* für die Erstellung fehlender Schutzplätze reservierte Fondsmittel,
 
-3
+c1 \* Verwendung der zur Verfügung stehenden Fondsmittel gemäss Artikel 62 Absatz 3 BZG.
 
-521.12
+d–h \*…
 
-2
+###### Art. 4 Steuerungsmassnahmen
 
-Ist aus der Finanz- und Investitionsplanung gemäss Artikel 3 ersichtlich, dass
-die Summe der erwarteten Entnahmegesuche für weitere Zivilschutzmassnahmen die für diesen Zweck verfügbaren Mittel übersteigen wird, ist das BSM berechtigt, geeignete Steuerungsmassnahmen zu ergreifen wie:
-a
-b
+<sup>1</sup> Gemäss Artikel 81 Absatz 2 KBSV können Entnahmen aus dem Ersatzbeitragsfonds nur bewilligt werden, solange dieser über die entsprechenden Mittel verfügt.
 
-Festlegung von Prioritäten, nach denen die Gesuche bewilligt werden,
-proportionale Beitragskürzungen.
+<sup>2</sup> Ist aus der Finanz- und Investitionsplanung gemäss Artikel 3 ersichtlich, dass die Summe der erwarteten Entnahmegesuche für zulässige Zivilschutzmassnahmen die für diesen Zweck verfügbaren Mittel übersteigen wird, ist das BSM berechtigt, geeignete Steuerungsmassnahmen zu ergreifen wie \*
 
-3 Entnahmen aus dem Ersatzbeitragsfonds
-Art. 5
-Zuständigkeiten
-1
-Das BSM
-a
+- a Festlegung von Prioritäten, nach denen die Gesuche bewilligt werden,
+- b proportionale Beitragskürzungen.
 
-prüft, ob die Gesuche zur Entnahme aus dem Ersatzbeitragsfonds den
-Anforderungen entsprechen und ausreichend dokumentiert sind,
-b
-überprüft, ob die Kriterien des Bundes und des Kantons gemäss Artikel 9
-bis 13 für eine Entnahme aus dem Ersatzbeitragsfonds erfüllt sind,
-c
-entscheidet unter Vorbehalt der Zustimmung der ausgabenkompetenten
-Stelle, ob eine Entnahme aus dem Ersatzbeitragsfonds möglich ist und eröffnet diesen Entscheid der Gesuchstellerin oder dem Gesuchsteller
-durch Verfügung,
-d
-führt eine Kontrolle über die dezentralen Ersatzbeitragsfonds,
-e
-erstellt die notwendigen Ausgabenbewilligungen für Entnahmen aus dem
-zentralen Ersatzbeitragsfonds und legt diese der ausgabenkompetenten
-Stelle vor,
-f
-veranlasst nach Eintritt der Rechtskraft seines Entscheids die Auszahlungen aus dem zentralen Ersatzbeitragsfonds an die Gesuchstellerin oder
-den Gesuchsteller.
-2
-Die Gemeinden
-a
+# 3 Entnahmen aus dem Ersatzbeitragsfonds
 
-b
+###### Art. 5 Zuständigkeiten
 
-veranlassen die Entnahme aus den dezentralen Ersatzbeitragsfonds gemäss dem Entscheid des BSM und veranlassen im Falle der Erneuerung
-von privaten Schutzräumen die Auszahlung an die private Gesuchstellerin
-oder den privaten Gesuchsteller,
-leiten eine Zahlung des Kantons für die Erneuerung privater Schutzräume
-an die private Gesuchstellerin oder den privaten Gesuchsteller weiter.
+<sup>1</sup> Das BSM
 
-Art. 6
-Einreichung von Entnahmegesuchen
-1
-Die Berechtigung zur Einreichung eines Gesuchs um eine Entnahme aus
-dem Ersatzbeitragsfonds richtet sich nach Artikel 82 bis 86 KBSV.
-2
+- a prüft, ob die Gesuche zur Entnahme aus dem Ersatzbeitragsfonds den Anforderungen entsprechen und ausreichend dokumentiert sind,
+- b überprüft, ob die Kriterien des Bundes und des Kantons gemäss Artikel 9 bis 13 für eine Entnahme aus dem Ersatzbeitragsfonds erfüllt sind,
+- c entscheidet unter Vorbehalt der Zustimmung der ausgabenkompetenten Stelle, ob eine Entnahme aus dem Ersatzbeitragsfonds möglich ist und eröffnet diesen Entscheid der Gesuchstellerin oder dem Gesuchsteller durch Verfügung,
+- d \*…
+- e \* erstellt die notwendigen Ausgabenbewilligungen für Entnahmen aus dem Ersatzbeitragsfonds und legt diese der ausgabenkompetenten Stelle vor,
+- f \* veranlasst nach Eintritt der Rechtskraft seines Entscheids die Auszahlungen aus dem Ersatzbeitragsfonds an die Gesuchstellerin oder den Gesuchsteller.
 
-Die Entnahmegesuche müssen eine rechtsgültige Unterschrift enthalten.
+<sup>2</sup> Die Gemeinden
 
-521.12
+- a \*…
+- b \* leiten eine Zahlung des Kantons für die Erneuerung privater Schutzräume an die private Gesuchstellerin oder den privaten Gesuchsteller weiter.
 
-4
+###### Art. 6 Einreichung von Entnahmegesuchen
 
-3
+<sup>1</sup> Die Berechtigung zur Einreichung eines Gesuchs um eine Entnahme aus dem Ersatzbeitragsfonds richtet sich nach Artikel 82 sowie 84 bis 86 KBSV. \*
 
-Gemeinden, deren dezentraler Ersatzbeitragsfonds keine Mittel mehr enthält,
-oder bei denen die Rückstellungen für fehlende Schutzplätze den Fondsbestand übersteigen, sind berechtigt, ein Gesuch um eine Entnahme aus dem
-zentralen Ersatzbeitragsfonds einzureichen.
-Art. 7
-Ausgabenbefugnisse
-1
-Gestützt auf Artikel 81 KBZG und Artikel 81 KBSV gelten folgende Ausgabenbefugnisse:
-a
-b
-c
+<sup>2</sup> Die Entnahmegesuche müssen eine rechtsgültige Unterschrift enthalten.
 
-Ausgaben bis zu 10'000 Franken: Vorsteherin oder Vorsteher der für die
-Verwaltung des Ersatzbeitragsfonds zuständigen Abteilung,
-Ausgaben von 10'001 bis zu 500'000 Franken: Vorsteherin oder Vorsteher
-des BSM,
-Ausgaben ab 500'001 Franken: Polizei- und Militärdirektorin oder Polizeiund Militärdirektor.
+<sup>3</sup> … \*
 
-Art. 8
-Zeitpunkt der Auszahlung aus dem zentralen Ersatzbeitragsfonds
-1
-Zahlungen aus dem zentralen Ersatzbeitragsfonds erfolgen in jedem Fall als
-Rückerstattungen an Gemeinden oder Zivilschutzorganisationen für bereits
-durch die Gesuchstellerin oder den Gesuchsteller bezahlte Rechnungen.
-2
+###### Art. 7 \*…
 
-Rechnungen privater Rechnungsstellerinnen und Rechnungssteller werden
-nicht beglichen.
+###### Art. 8 Zeitpunkt der Auszahlung aus dem Ersatzbeitragsfonds \*
 
-4 Verwendung der Ersatzbeiträge
-Art. 9
-Grundsatz
-1
-Die Verwendung der Ersatzbeiträge richtet sich nach den Vorgaben des Bundes sowie nach Artikel 88 und 89 KBSV.
+<sup>1</sup> Zahlungen aus dem Ersatzbeitragsfonds erfolgen in jedem Fall als Rückerstattungen an Gemeinden oder Zivilschutzorganisationen für bereits durch die Gesuchstellerin oder den Gesuchsteller bezahlte Rechnungen. \*
 
-5
+<sup>2</sup> Rechnungen privater Rechnungsstellerinnen und Rechnungssteller werden nicht beglichen.
 
-521.12
+# 4 Verwendung der Ersatzbeiträge
 
-Art. 10
-Erneuerung privater Schutzräume
-1
-Die Erneuerung privater Schutzräume gemäss Artikel 88 Absatz 3 KBSV
-beinhaltet einerseits die technische Anpassung von Schutzräumen, die nicht
-den Technischen Weisungen des Bundesamts für Zivilschutz vom 15. November 1966 für den Privaten Schutzraumbau (TWP 1966) entsprechen, und andererseits substanzerhaltende Massnahmen für Schutzräume, die nach den TWP
-1966 oder den Technischen Weisungen des Bundesamts für Zivilschutz vom 1.
-Februar 1984 für den Pflichtschutzbau (TWP 1984) erstellt wurden. Bei den
-Letzteren handelt es sich um die Reparatur oder den Ersatz des Belüftungssystems (wie z.B. Ventilationsaggregate und Ventile) sowie um die Reparatur
-der Abschlüsse und der Schutzraumhülle, sofern dies vom BSM als nötig erachtet wird.
-2
+###### Art. 9 Grundsätze \*
 
-Voraussetzung für eine Entnahme aus dem Ersatzbeitragsfonds ist die Einhaltung der Unterhaltspflicht durch die Eigentümerin oder den Eigentümer eines privaten Schutzraums. Mutwillig oder fahrlässig herbeigeführte Schäden
-können nicht zulasten des Ersatzbeitragsfonds behoben werden.
-3
+<sup>1</sup> Die Verwendung der Ersatzbeiträge richtet sich nach den Vorgaben des Bundes sowie nach Artikel 88 und 89 KBSV.
 
-Die Verwendung der Ersatzbeiträge bzw. die Abgrenzung zwischen der periodischen Schutzraumkontrolle, dem Unterhalt und der Erneuerung richten sich
-nach den Vorgaben des Bundesamts für Bevölkerungsschutz.
-4
+<sup>2</sup> Die Ersatzbeiträge dienen in erster Linie zur \*
 
-Es besteht kein Anspruch auf Erneuerung eines privaten Schutzraums. Der
-entsprechende Entscheid liegt beim BSM nach Rücksprache mit der betroffenen Gemeinde und unter Berücksichtigung deren Schutzplatzbilanz.
-Art. 11
-Weitere Zivilschutzmassnahmen
-1
-Die weiteren Zivilschutzmassnahmen gemäss Artikel 89 Absatz 2 KBSV umfassen namentlich
-a
-b
-c
+- a Finanzierung der öffentlichen Schutzräume der Gemeinden,
+- b Erneuerung öffentlicher und privater Schutzräume.
 
-d
-e
+###### Art. 10 Erneuerung öffentlicher und privater Schutzräume \*
 
-die reinen Administrationskosten, die im direkten Zusammenhang mit der
-Verwaltung der Ersatzbeiträge anfallen,
-die Ausrüstung von öffentlichen Schutzräumen, die den Vorgaben des
-Bundes, insbesondere den TWP 1966 und TWP 1984, entspricht,
-die durch die Durchführung der PSK anfallenden Kosten für Kontrollmaterial sowie Personalkosten beauftragter Dritter bis zu einem Kostendach
-von zehn Franken (inkl. Mehrwertsteuer) pro Schutzplatz und einen Franken (inkl. Mehrwertsteuer) pro Einwohner,
-die Erneuerung von Schutzanlagen, sofern allfällige Beiträge des Bundes
-ausgeschöpft sind,
-die Ausrüstung von Schutzanlagen nach den Vorgaben des Bundes, sofern allfällige Beiträge des Bundes ausgeschöpft sind,
+<sup>1</sup> Die Erneuerung öffentlicher und privater Schutzräume gemäss Artikel 88 Absatz 2 KBSV umfasst die technischen Einrichtungen sowie die Bausubstanz, sofern dies vom BSM als nötig erachtet wird. \*
 
-521.12
+<sup>1a</sup> Zu den technischen Einrichtungen gehören insbesondere \*
 
-6
+- a das Lüftungssystem mit allen Komponenten wie Überdruckventil, Ventilationsaggregat und Filter,
+- b bei grossen Schutzräumen auch das damit verbundene Notstromaggregat.
 
-f
+<sup>1b</sup> Zur Bausubstanz gehören namentlich die Betonhülle und die Panzertür mit Dichtung. \*
 
-die Reparatur von Sirenen mit Wartungsvertrag und die Montage externer
-Schlüsselschalter für stationäre Sirenen inklusive deren Zuleitung gemäss
-den Vorgaben des BSM,
-g
-Kosten, die entstehen, wenn eine stationäre Sirene aufgrund von Vorgaben des Bundes oder des Kantons versetzt werden muss, sofern allfällige
-Beiträge des Bundes ausgeschöpft sind,
-h
-die Beschaffung und die Reparatur von Polycom- und Funkkomponenten
-für den Zivilschutz, die den Empfehlungen gemäss Artikel 12 Absatz 2
-entsprechen,
-i
-die einmalige Beschaffung (inkl. Schulung) von Software für die Zuweisungsplanung und die Steuerung des Schutzraumbaus,
-k
-die einmalige Beschaffung von Software für die Einsatzplanung im Kulturgüterschutz sowie die Kontrollführung und Anlassabrechnung im Zivilschutz.
-2
-Keine weiteren Zivilschutzmassnahmen stellen namentlich dar
-a
+<sup>2</sup> Voraussetzung für eine Entnahme aus dem Ersatzbeitragsfonds ist die Einhaltung der Sorgfaltspflicht durch die Eigentümerin oder den Eigentümer eines öffentlichen oder privaten Schutzraums. Mutwillig oder fahrlässig herbeigeführte Schäden können nicht zulasten des Ersatzbeitragsfonds behoben werden. \*
 
-Massnahmen im Zusammenhang mit kantonalen, regionalen und kommunalen Zivilschutzverwaltungen, die über die reinen Administrationskosten
-im Zusammenhang mit der Verwaltung des Ersatzbeitragsfonds hinausgehen,
-b
-Ausgaben im Zusammenhang mit zivilen Führungsorganen,
-c
-die Ausrüstung privater Schutzräume,
-d
-die Ausrüstung öffentlicher Schutzräume und von Schutzanlagen, die
-nicht den Vorgaben des Bundes entspricht und einer zivilschutzfremden
-Nutzung dient,
-e
-die Behebung von Schäden an öffentlichen Schutzräumen und an Schutzanlagen sowie an deren Ausrüstung und Einrichtungen, die durch eine zi vilschutzfremde Nutzung entstanden sind,
-f
-die Behebung von vorsätzlich oder fahrlässig herbeigeführten Beschädigungen an öffentlichen Schutzräumen und Schutzanlagen.
-3
-Als wiederkehrende Kosten, die nicht über den Ersatzbeitragsfonds finanziert
-werden können, gelten namentlich
-a
-b
-c
-d
-e
-f
-g
+<sup>3</sup> Die Verwendung der Ersatzbeiträge bzw. die Abgrenzung zwischen der periodischen Schutzraumkontrolle, dem Unterhalt und der Erneuerung richtet sich nach den Vorgaben des Bundesamts für Bevölkerungsschutz. \*
 
-Mietausgaben,
-Gemeindebeiträge,
-Abonnementsgebühren,
-Anschlussgebühren an die Sirenenfernsteuerung,
-Wartungsgebühren,
-Kosten für den Wechsel der Batterien bei Sirenen mit Wartungsvertrag,
-Ausgaben für Verbrauchsmaterial.
+<sup>4</sup> Es besteht kein Anspruch auf Erneuerung eines öffentlichen oder privaten Schutzraums. Der entsprechende Entscheid liegt beim BSM nach Rücksprache mit der betroffenen Gemeinde und unter Berücksichtigung derer Schutzplatzbilanz. \*
 
-7
+###### Art. 11 Zulässige Zivilschutzmassnahmen \*
 
-521.12
+<sup>1</sup> Die zulässigen Massnahmen gemäss Artikel 89 Absatz 2 KBSV umfassen namentlich \*
 
-Art. 12
-Einsatzmaterial und persönliche Ausrüstung
-1
-Die Beschaffung und Reparatur des Einsatzmaterials des Zivilschutzes sowie
-die Beschaffung der persönlichen Ausrüstung der Schutzdienstleistenden, die
-den Empfehlungen des Kantons entsprechen, stellen weitere Zivilschutzmassnahmen gemäss Artikel 89 Absatz 2 KBSV dar und können über den Ersatzbeitragsfonds finanziert werden.
-2
+- a die reinen Administrationskosten, die im direkten Zusammenhang mit der Verwaltung der Ersatzbeiträge anfallen,
+- b \* die Ausrüstung von öffentlichen Schutzräumen, die den Vorgaben des Bundes, insbesondere den Technischen Weisungen des Bundesamts für Zivilschutz vom 15. November 1966 für den Privaten Schutzraumbau (TWP 1966) und den Technischen Weisungen des Bundesamts für Zivilschutz vom 1. Februar 1984 für den Pflichtschutzbau (TWP 1984), entspricht,
+- c \* die durch die Durchführung der PSK anfallenden Kosten für Kontrollmaterial sowie Personalkosten beauftragter Dritter bis zu einem Kostendach von zehn Franken (inkl. Mehrwertsteuer) pro Schutzplatz und einen Franken (inkl. Mehrwertsteuer) pro Einwohnerin und Einwohner,
 
-Die Empfehlungen des Kantons gemäss Artikel 75 Absatz 5 KBZG umfassen
+c1 \* die zivilschutznahe Umnutzung von Schutzanlagen, namentlich die Umnutzung von Schutzanlagen in öffentliche Schutzräume, Heimschutzräume, Notunterkünfte und Kulturgüterschutzräume oder eine Umnutzung zugunsten des Bevölkerungsschutzes und der Partnerorganisationen,
 
-a
+c2 \* den Rückbau von Schutzanlagen, wenn diese weiterhin für Zivilschutzzwecke genutzt werden (vgl. Art. 91 Abs. 3 BZG),
 
-den Angebotskatalog des Schweizerischen Materialforums für Zivilschutzmaterial (SMZM),
-b
-die darüber hinaus erweiterte Materialliste, die nach Konsultation des
-Fachausschusses Zivilschutz vom BSM erlassen wird.
-3
-Material aus dem Angebotskatalog des SMZM kann auch andernorts beschafft werden, wobei jedoch der Preis des SMZM als Kostendach für die Entnahme aus dem Ersatzbeitragsfonds gilt.
-4
+c3 \* die Beschaffung von Einsatzmaterial und persönlicher Ausrüstung gemäss Artikel 12,
 
-Ausgaben für die Beschaffung von Material, das nicht den in Absatz 2 definierten Empfehlungen entspricht, können nicht dem Ersatzbeitragsfonds entnommen werden.
-Art. 13
-Honorare
-1
-Honorare von Architektinnen und Architekten sowie Ingenieurinnen und Ingenieuren im Zusammenhang mit dem Bau, der Erneuerung von öffentlichen
-Schutzräumen sowie der Umnutzung von Schutzanlagen zu öffentlichen
-Schutzräumen können bis zu einer Obergrenze von 15 Prozent der Bausumme
-dem Ersatzbeitragsfonds entnommen werden.
+c4 \* Beiträge an nachweislich für die Ausbildung im Bereich des Zivilschutzes benötigtes Material gemäss Artikel 12 in den Ausbildungszentren.
 
-5 Übergangs- und Schlussbestimmungen
-Art. 14
-Übergangsbestimmung
-1
-Diese Direktionsverordnung ist auf alle zum Zeitpunkt des Inkrafttretens hängigen Entnahmegesuche aus dem Ersatzbeitragsfonds anwendbar.
-Art. 15
-Aufhebung eines Erlasses
-1
-Das Reglement der Polizei- und Militärdirektion vom 27. Januar 2012 über
-den Ersatzbeitragsfonds des Kantons Bern wird aufgehoben.
-Art. 16
-Inkrafttreten
-1
-Diese Direktionsverordnung tritt am 1. Januar 2016 in Kraft.
+d–k \*…
 
-521.12
-Bern, 21. Oktober 2015
+<sup>2</sup> Nicht zu den zulässigen Massnahmen gemäss Artikel 89 Absatz 2 KBSV gehören namentlich \*
 
-8
-Der Polizei- und Militärdirektor:
-Käser
+- a Massnahmen im Zusammenhang mit kantonalen, regionalen und kommunalen Zivilschutzverwaltungen, die über die reinen Administrationskosten im Zusammenhang mit der Verwaltung des Ersatzbeitragsfonds hinausgehen,
+- b Ausgaben im Zusammenhang mit zivilen Führungsorganen,
+- c die Ausrüstung privater Schutzräume,
+- d die Ausrüstung öffentlicher Schutzräume und von Schutzanlagen, die nicht den Vorgaben des Bundes entspricht und einer zivilschutzfremden Nutzung dient,
+- e die Behebung von Schäden an öffentlichen Schutzräumen und an Schutzanlagen sowie an deren Ausrüstung und Einrichtungen, die durch eine zivilschutzfremde Nutzung entstanden sind,
+- f \* die Behebung von vorsätzlich oder fahrlässig herbeigeführten Beschädigungen an öffentlichen Schutzräumen und an Schutzanlagen.
 
-9
+<sup>3</sup> Als wiederkehrende Kosten, die nicht über den Ersatzbeitragsfonds finanziert werden können, gelten namentlich
 
-521.12
+- a Mietausgaben,
+- b Gemeindebeiträge,
+- c Abonnementsgebühren,
+- d \*…
+- e Wartungsgebühren,
+- f \*…
+- g Ausgaben für Verbrauchsmaterial.
+
+###### Art. 12 Einsatzmaterial und persönliche Ausrüstung
+
+<sup>1</sup> Die Beschaffung des Einsatzmaterials des Zivilschutzes sowie die Beschaffung der persönlichen Ausrüstung der Schutzdienstpflichtigen, die den Empfehlungen des Kantons entsprechen, können gemäss Artikel 62 Absatz 3 Buchstabe c BZG über den Ersatzbeitragsfonds finanziert werden. \*
+
+<sup>2</sup> Die Empfehlungen des Kantons gemäss Artikel 75 Absatz 5 KBZG umfassen
+
+- a den Angebotskatalog des Schweizerischen Materialforums für Zivilschutzmaterial (SMZM),
+- b die darüber hinaus erweiterte Materialliste, die nach Konsultation des Fachausschusses Zivilschutz vom BSM erlassen wird.
+
+<sup>3</sup> Material aus dem Angebotskatalog des SMZM kann auch andernorts beschafft werden, wobei jedoch der Preis des SMZM als Kostendach für die Entnahme aus dem Ersatzbeitragsfonds gilt.
+
+<sup>4</sup> Ausgaben für die Beschaffung von Material, das nicht den in Absatz 2 definierten Empfehlungen entspricht, können nicht dem Ersatzbeitragsfonds entnommen werden.
+
+###### Art. 13 Honorare
+
+<sup>1</sup> Honorare von Architektinnen und Architekten sowie Ingenieurinnen und Ingenieuren im Zusammenhang mit dem Bau, der Erneuerung von öffentlichen Schutzräumen sowie der Umnutzung von Schutzanlagen zu öffentlichen Schutzräumen können bis zu einer Obergrenze von 15 Prozent der Bausumme dem Ersatzbeitragsfonds entnommen werden. \*
+
+# 5 Übergangs- und Schlussbestimmungen
+
+###### Art. 14 Übergangsbestimmung
+
+<sup>1</sup> Diese Direktionsverordnung ist auf alle zum Zeitpunkt des Inkrafttretens hängigen Entnahmegesuche aus dem Ersatzbeitragsfonds anwendbar.
+
+###### Art. 15 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Reglement der Polizei- und Militärdirektion vom 27. Januar 2012 über den Ersatzbeitragsfonds des Kantons Bern wird aufgehoben.
+
+###### Art. 16 Inkrafttreten
+
+<sup>1</sup> Diese Direktionsverordnung tritt am 1. Januar 2016 in Kraft.
+
+# T1 Übergangsbestimmung der Änderung vom 11.01.2021 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Auf Entnahmegesuche, für die bereits eine Zusicherung des BSM vorliegt, sind die Änderungen mit Inkrafttreten am 1. Januar 2021 nicht anwendbar.
+
+Bern, 21. Oktober 2015 Der Polizei- und Militärdirektor: Käser
 
 Änderungstabelle - nach Beschluss
-Beschluss
-21.10.2015
 
-Inkrafttreten
-01.01.2016
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-15-87
-
-521.12
-
-10
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 21.10.2015 |  | 01.01.2016 |  | Erlass |  | Erstfassung |  | 15-87 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 1 Abs. 1 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 1 Abs. 2 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 1 Abs. 3 |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 2 Abs. 1, b |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 2 Abs. 1, c |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 3 Abs. 1, a |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 3 Abs. 1, c |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 3 Abs. 1, c1 |  | eingefügt |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 3 Abs. 1, d |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 3 Abs. 1, e |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 3 Abs. 1, f |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 3 Abs. 1, g |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 3 Abs. 1, h |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 4 Abs. 2 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 5 Abs. 1, d |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 5 Abs. 1, e |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 5 Abs. 1, f |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 5 Abs. 2, a |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 5 Abs. 2, b |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 6 Abs. 1 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 6 Abs. 3 |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 7 |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 8 |  | Titel geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 8 Abs. 1 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 9 |  | Titel geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 9 Abs. 2 |  | eingefügt |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 10 |  | Titel geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 10 Abs. 1 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 10 Abs. 1a |  | eingefügt |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 10 Abs. 1b |  | eingefügt |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 10 Abs. 2 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 10 Abs. 3 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 10 Abs. 4 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 |  | Titel geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, b |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, c |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, c1 |  | eingefügt |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, c2 |  | eingefügt |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, c3 |  | eingefügt |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, c4 |  | eingefügt |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, d |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, e |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, f |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, g |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, h |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, i |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 1, k |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 2 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 2, f |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 3, d |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 11 Abs. 3, f |  | aufgehoben |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 12 Abs. 1 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. 13 Abs. 1 |  | geändert |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Titel T1 |  | eingefügt |  | 21-002 |  |
+| 11.01.2021 |  | 01.01.2021 |  | Art. T1-1 |  | eingefügt |  | 21-002 |  |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-21.10.2015
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 21.10.2015 |  | 01.01.2016 |  | Erstfassung |  | 15-87 |  |
+| Art. 1 Abs. 1 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 1 Abs. 2 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 1 Abs. 3 |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 2 Abs. 1, b |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 2 Abs. 1, c |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 3 Abs. 1, a |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 3 Abs. 1, c |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 3 Abs. 1, c1 |  | 11.01.2021 |  | 01.01.2021 |  | eingefügt |  | 21-002 |  |
+| Art. 3 Abs. 1, d |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 3 Abs. 1, e |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 3 Abs. 1, f |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 3 Abs. 1, g |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 3 Abs. 1, h |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 4 Abs. 2 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 5 Abs. 1, d |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 5 Abs. 1, e |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 5 Abs. 1, f |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 5 Abs. 2, a |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 5 Abs. 2, b |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 6 Abs. 1 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 6 Abs. 3 |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 7 |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 8 |  | 11.01.2021 |  | 01.01.2021 |  | Titel geändert |  | 21-002 |  |
+| Art. 8 Abs. 1 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 9 |  | 11.01.2021 |  | 01.01.2021 |  | Titel geändert |  | 21-002 |  |
+| Art. 9 Abs. 2 |  | 11.01.2021 |  | 01.01.2021 |  | eingefügt |  | 21-002 |  |
+| Art. 10 |  | 11.01.2021 |  | 01.01.2021 |  | Titel geändert |  | 21-002 |  |
+| Art. 10 Abs. 1 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 10 Abs. 1a |  | 11.01.2021 |  | 01.01.2021 |  | eingefügt |  | 21-002 |  |
+| Art. 10 Abs. 1b |  | 11.01.2021 |  | 01.01.2021 |  | eingefügt |  | 21-002 |  |
+| Art. 10 Abs. 2 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 10 Abs. 3 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 10 Abs. 4 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 11 |  | 11.01.2021 |  | 01.01.2021 |  | Titel geändert |  | 21-002 |  |
+| Art. 11 Abs. 1 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 11 Abs. 1, b |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 11 Abs. 1, c |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 11 Abs. 1, c1 |  | 11.01.2021 |  | 01.01.2021 |  | eingefügt |  | 21-002 |  |
+| Art. 11 Abs. 1, c2 |  | 11.01.2021 |  | 01.01.2021 |  | eingefügt |  | 21-002 |  |
+| Art. 11 Abs. 1, c3 |  | 11.01.2021 |  | 01.01.2021 |  | eingefügt |  | 21-002 |  |
+| Art. 11 Abs. 1, c4 |  | 11.01.2021 |  | 01.01.2021 |  | eingefügt |  | 21-002 |  |
+| Art. 11 Abs. 1, d |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 11 Abs. 1, e |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 11 Abs. 1, f |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 11 Abs. 1, g |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 11 Abs. 1, h |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 11 Abs. 1, i |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 11 Abs. 1, k |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 11 Abs. 2 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 11 Abs. 2, f |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 11 Abs. 3, d |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 11 Abs. 3, f |  | 11.01.2021 |  | 01.01.2021 |  | aufgehoben |  | 21-002 |  |
+| Art. 12 Abs. 1 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Art. 13 Abs. 1 |  | 11.01.2021 |  | 01.01.2021 |  | geändert |  | 21-002 |  |
+| Titel T1 |  | 11.01.2021 |  | 01.01.2021 |  | eingefügt |  | 21-002 |  |
+| Art. T1-1 |  | 11.01.2021 |  | 01.01.2021 |  | eingefügt |  | 21-002 |  |
 
-Inkrafttreten
-01.01.2016
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-15-87
+[^1]: BSG 521.1
+[^2]: BSG 521.10
+[^3]: BSG 152.01
+[^4]: SR 520.1
