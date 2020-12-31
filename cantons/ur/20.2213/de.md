@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2213"
 title: "REGLEMENT über die Prämienverbilligung für die Krankenpflege-Grundversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/90198/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18173"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Prämienverbilligung für die Krankenpflege-Grundversicherung
 (Prämienverbilligungsreglement; PVR)
-(vom 3. Dezember 20131; Stand am 1. Januar 2019)
+(vom 3. Dezember 20131; Stand am 1. Januar 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)2 und Artikel 11 der Verordnung vom 15. November 1995
@@ -140,8 +140,8 @@ haben einen Nachweis über ihre Ausbildung zu erbringen.
 4 Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, entspricht
 
 die Prämienverbilligung der vollen vom Bund festgelegten kantonalen
-Durchschnittsprämie5, für jene, die wirtschaftliche Sozialhilfe beziehen, der
-vollen Richtprämie.
+Durchschnittsprämie, höchstens jedoch der tatsächlichen Prämie 5, für jene,
+die wirtschaftliche Sozialhilfe beziehen, der vollen Richtprämie. 6
 Artikel 9
 
 Richtprämien
@@ -158,7 +158,10 @@ pflege-Grundversicherung.
 Fassung gemäss RRB vom 27. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 7. Dezember 2018).
 5
-SR 831.309.1
+SR 831.30
+6
+Fassung gemäss RRB vom 22. Dezember 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 8. Januar 2021).
 4
 
 3
@@ -176,16 +179,16 @@ Richtprämien.
 
 Prämienverbilligung geltend machen, ergeben sich die anrechenbaren
 Prämien aus der Summe der Richtprämien der einzelnen Personen.
-3 Bis zur Obergrenze des mittleren PV-Einkommens ist für Kinder und junge
+3 Bis zur Obergrenze des mittleren PV-Einkommens ist für Kinder höchstens
 
-Erwachsene in Ausbildung die Hälfte der Richtprämie massgebend.
+20 Prozent der Richtprämie und für junge Erwachsene in Ausbildung höchstens 50 Prozent der Richtprämie massgebend.7
 Artikel 11
 
 PV-Einkommen
 
 1 Bei ordentlich besteuerten Personen bestimmt sich das PV-Einkommen
 
-aufgrund der massgebenden Nettoeinkünfte zuzüglich eines vom Regierungsrat festzulegenden Anteils des steuerbaren Vermögens. 6
+aufgrund der massgebenden Nettoeinkünfte zuzüglich eines vom Regierungsrat festzulegenden Anteils des steuerbaren Vermögens. 8
 2 Die massgebenden Nettoeinkünfte entsprechen:
 
 a) den Einkünften (ohne Einkünfte aus Liegenschaften), wobei die Renteneinkommen aus beruflicher Vorsorge oder privater Versicherung zu 100
@@ -194,22 +197,24 @@ b) zuzüglich: Mietwert der eigenen Wohnung, Miet- und Pachtzinseinnahmen und Er
 c) abzüglich: Liegenschaftsunterhalt, Schuldzinsen, Berufskosten, berufsorientierte Aus- und Weiterbildungskosten, Unterhaltsbeiträge und
 Rentenleistungen, Krankheits- und Unfallkosten, behinde-rungsbedingte
 Kosten. Der Liegenschaftsunterhalt und die Schuldzinsen dürfen
-zusammen das Total der Einkünfte aus Liegenschaften nicht übersteigen.7
+zusammen das Total der Einkünfte aus Liegenschaften nicht übersteigen.9
 3 Grundlage bildet die vorletzte rechtskräftige Steuerveranlagung im Sinne
 
-der kantonalen Steuergesetzgebung.8 Ausnahmsweise gilt die letzte Steuerperiode, wenn die versicherte Person das innerhalb des Anspruch begründenden Jahres beantragt und sich die massgebenden Nettoeinkünfte um
+der kantonalen Steuergesetzgebung.10 Ausnahmsweise gilt die letzte Steuerperiode, wenn die versicherte Person das innerhalb des Anspruch begründenden Jahres beantragt und sich die massgebenden Nettoeinkünfte um
 mindestens 25 Prozent verändert haben. Für Neuzuzüger oder neu in die
 Steuerpflicht Eintretende ist die Steuerperiode des Zuzugs- oder Eintrittsjahres massgebend.
-
-Fassung gemäss RRB vom 27. November 2018, in Kraft gesetzt auf den 1. Januar 2019
-(AB vom 7. Dezember 2018).
-7
-Fassung gemäss RRB vom 27. November 2018, in Kraft gesetzt auf den 1. Januar 2019
-(AB vom 7. Dezember 2018).
+Fassung gemäss RRB vom 22. Dezember 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 8. Januar 2021).
 8
 Fassung gemäss RRB vom 27. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 7. Dezember 2018).
-6
+9
+Fassung gemäss RRB vom 27. November 2018, in Kraft gesetzt auf den 1. Januar 2019
+(AB vom 7. Dezember 2018).
+10
+Fassung gemäss RRB vom 27. November 2018, in Kraft gesetzt auf den 1. Januar 2019
+(AB vom 7. Dezember 2018).
+7
 
 4
 
@@ -363,7 +368,7 @@ sich nach dem Bundesrecht.
 
 15. Februar den gesamten Versichertenbestand per 1. Januar. Die Meldung
 hat die Personendaten gemäss Artikel 105g der Verordnung über die
-Krankenversicherung9 zu enthalten. Die Daten dürfen nur zur Anspruchsprüfung und zur Auszahlung der Prämienverbilligung verwendet werden.
+Krankenversicherung11 zu enthalten. Die Daten dürfen nur zur Anspruchsprüfung und zur Auszahlung der Prämienverbilligung verwendet werden.
 3 Zum Zweck des Datenabgleichs können die Versicherer beim Amt für
 
 Gesundheit jährlich alle erlassenen Prämienverbilligungsentscheide (Verfügungsbestand) per 31. Dezember einfordern.
@@ -373,7 +378,7 @@ Auskunft zu geben, ob eine bestimmte Person obligatorisch gemäss
 Bundesgesetz über die Krankenversicherung versichert war oder ist.
 5 Die Versicherer erstellen die Jahresrechnung gemäss Artikel 106c
 
-Absatz 3 der Verordnung über die Krankenversicherung 10 jeweils bis zum
+Absatz 3 der Verordnung über die Krankenversicherung 12 jeweils bis zum
 31. März des darauffolgenden Jahres.
 Artikel 21
 
@@ -382,23 +387,26 @@ Datenaustausch innerhalb des Kantons
 1 Die gewährte Prämienverbilligung sowie die Daten, die zu deren Berech-
 
 nung erforderlich sind, werden dem Amt für Steuern bekannt gegeben.
-9
+11
+12
 
 SR 832.102
 SR 832.102
-
-10
 
 7
 
 20.2213
-2 Die Sozialversicherungsstelle Uri meldet dem Amt für Gesundheit in der
+2 Das Amt für Gesundheit stellt der Sozialversicherungsstelle Uri diejenigen
 
-ersten Arbeitswoche des Kalenderjahres alle Personen, die Ergänzungsleistungen zur AHV/IV beziehen (Bestandesliste). Jeweils am ersten Arbeitstag
-eines jeden Monats meldet die Sozialversicherungsstelle Uri alle Zu- und
-Abgänge sowie weitere Mutationen des vergangenen Monats. Die
-Meldungen haben die Personendaten der versicherten Personen gemäss
-Artikel 105g der Verordnung über die Krankenversicherung 11 zu enthalten.
+Daten zur Verfügung, die für den Vollzug des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 13
+notwendig sind.14
+3 Die Sozialversicherungsstelle Uri meldet dem Amt für Gesundheit in der
+
+ersten Arbeitswoche des Kalenderjahrs alle Personen, die Ergänzungsleistungen zur AHV/IV beziehen mit dem entsprechenden Betrag für die obligatorische Krankenpflegeversicherung. Jeweils am ersten Arbeitstag eines
+Monats meldet die Sozialversicherungsstelle Uri alle Zu- und Abgänge
+sowie weitere Mutationen des vergangenen Monats. Die Meldungen haben
+die Personendaten der versicherten Personen gemäss Artikel 105g der
+Verordnung über die Krankenversicherung15 zu enthalten.16
 7. Abschnitt:
 
 Weitere Bestimmungen
@@ -431,23 +439,27 @@ Rechtspflege
 
 bei der Gesundheits-, Sozial- und Umweltdirektion angefochten werden.
 
+SR 831.30
+Fassung gemäss RRB vom 22. Dezember 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 8. Januar 2021).
+15
+SR 832.102
+16
+Fassung gemäss RRB vom 22. Dezember 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 8. Januar 2021).
+13
+14
+
+8
+
+20.2213
 2 Der Entscheid der Gesundheits-, Sozial- und Umweltdirektion unterliegt
 
 der Verwaltungsgerichtsbeschwerde an das Obergericht.
 
 3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungs-
 
-rechtspflege12.
-
-11
-12
-
-8
-
-SR 832.102
-RB 2.2345
-
-20.2213
+rechtspflege17.
 8. Abschnitt:
 
 Schlussbestimmungen
@@ -457,7 +469,7 @@ Artikel 24
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 26. September 2006 über die Prämienverbilligung für
-die Krankenpflege-Grundversicherung13 wird aufgehoben.
+die Krankenpflege-Grundversicherung18 wird aufgehoben.
 Artikel 25
 
 Inkrafttreten
@@ -467,8 +479,10 @@ Im Namen des Regierungsrats
 Der Landammann: Josef Dittli
 Der Kanzleidirektor: Roman Balli
 
-13
+17
+18
 
+RB 2.2345
 RB 20.2213
 
 9
