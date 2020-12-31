@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.300"
 title: "Verordnung über die Organisation des Verwaltungsgerichtes"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/183053/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/242134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9621"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die Organisation des
 Verwaltungsgerichtes (VGV)
-Vom 5. Dezember 2008 (Stand 1. Januar 2020)
+Vom 5. Dezember 2008 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 14 GOG1)
 vom Verwaltungsgericht erlassen am 5. Dezember 2008
@@ -22,19 +22,19 @@ vom Verwaltungsgericht erlassen am 5. Dezember 2008
 Art. 1
 Vorsitz, Aufgaben
 1
-Das Gesamtgericht steht unter dem Vorsitz der Präsidentin oder des Präsidenten. Es
+Das Gesamtgericht steht unter dem Vorsitz der Präsidentin oder des Präsidenten.
+Es
 a) * nimmt die ihm durch das Gerichtsorganisationsgesetz 2) zugewiesenen Aufgaben wahr;
 b)
 übt die Aufsicht über die Enteignungskommissionen aus3);
 c)
 erfüllt die Aufgaben im Zusammenhang mit der Schlichtungsstelle und dem
-Schiedsgericht nach eidgenössischem Sozialversicherungsrecht 4);
+Schiedsgericht nach eidgenössischem Sozialversicherungsrecht4);
 d)
 wählt die Gerichtskommissionen für die Dauer der Amtsperiode;
 e)
-genehmigt das Budget und die Rechnung des Verwaltungsgerichtes zu Handen
-des Grossen Rates;
-f) * verabschiedet den Geschäftsbericht an den Grossen Rat 5);
+genehmigt das Budget und die Rechnung des Verwaltungsgerichtes zu Handen des Grossen Rates;
+f) * verabschiedet den Geschäftsbericht an den Grossen Rat5);
 g) * stellt die gemäss Finanzhaushaltsrecht notwendigen Nachtragskreditanträge 6)
 an die Geschäftsprüfungskommission des Grossen Rates;
 h)
@@ -42,7 +42,6 @@ stellt Stellenschaffungsanträge an den Grossen Rat;
 i) * legt die Grundzüge der Besoldung der Aktuarinnen und Aktuare ad hoc des
 Verwaltungsgerichts und sonstiger Entschädigungen in Absprache mit dem
 kantonalen Personalamt fest;
-
 1)
 2)
 3)
@@ -139,9 +138,9 @@ Arbeitslosenversicherung;
 berufliche Vorsorge;
 Ergänzungsleistungen, Erwerbsersatzordnung;
 Familienzulagen;
-Opferhilfe;
-Sozialhilfe;
-unentgeltliche Rechtspflege.
+Opferhilfe.
+…
+…
 
 Art. 5
 3. Kammer
@@ -153,9 +152,11 @@ b)
 Krankenversicherung;
 c)
 Militärversicherung;
-d) * Gesundheitswesen.
+d) * Gesundheitswesen;
 e) * …
 f) * …
+g) * Sozialhilfe;
+h) * unentgeltliche Rechtspflege.
 Art. 6
 4. Kammer
 1
@@ -197,11 +198,15 @@ Waldrecht;
 g)
 Gebäude- und Elementarschaden;
 h) * Landwirtschaft;
-i) * Strassen- und Wasserbau;
-j) * Grundbuch.
 3
 
 173.300
+i) *
+j) *
+
+Strassen- und Wasserbau;
+Grundbuch.
+
 Art. 8
 Zuweisung im Zweifelsfall
 1
@@ -244,8 +249,7 @@ einer Aktuarin oder eines Aktuars;
 d)
 Erhebung von Beweisen, soweit sich dies als notwendig und zulässig erweist;
 e)
-Prüfung, ob sich Fragen grundsätzlicher Bedeutung stellen und demgemäss
-eine Fünfer-Besetzung notwendig wird;
+Prüfung, ob sich Fragen grundsätzlicher Bedeutung stellen und demgemäss eine Fünfer-Besetzung notwendig wird;
 f)
 bei Fällen mit Parteivortritt Organisation der mündlichen Verhandlung unter
 Mithilfe der Kanzlei und Leitung derselben.
@@ -279,8 +283,8 @@ Publikationskommission
 Die Publikationskommission setzt sich aus einer Richterin oder einem Richter und
 zwei Aktuarinnen oder Aktuaren zusammen.
 2
-Sie trifft die endgültige Auswahl unter den Entscheiden, die zur Veröffentlichung in
-der PVG vorgeschlagen sind.
+Sie trifft die endgültige Auswahl unter den Entscheiden, die zur Veröffentlichung
+in der PVG vorgeschlagen sind.
 3
 Sie vertritt das Gericht in allen Angelegenheiten, welche die Veröffentlichung seiner Rechtsprechung betreffen.
 Art. 16
@@ -347,11 +351,11 @@ Die Präsidentin oder der Präsident wird in zeitlichem Umfang der präsidialen 
 2
 Die Vizepräsidentin oder der Vizepräsident unterstützt die Präsidentin oder den
 Präsidenten bei der Erfüllung ihrer oder seiner Aufgaben und übernimmt ihre oder
-seine Stellvertretung. Im Stellvertretungsfall kommen ihr oder ihm die Prädisialaufgaben und –zuständigkeiten zu1).
+seine Stellvertretung. Im Stellvertretungsfall kommen ihr oder ihm die Prädisialaufgaben und –zuständigkeiten zu7).
 3
 Für besondere Aufgaben können auch die übrigen Richterinnen und Richter beigezogen werden.
 
-1)
+7)
 
 6
 
@@ -378,8 +382,7 @@ Art. 20
 Besoldung
 1. Aktuarinnen und Aktuare
 1
-Die festangestellten Aktuarinnen und Aktuare werden maximal in die Gehaltsklasse
-24 gemäss kantonalem Personalgesetz2) eingereiht. *
+Die festangestellten Aktuarinnen und Aktuare werden maximal in die Gehaltsklasse 24 gemäss kantonalem Personalgesetz8) eingereiht. *
 2
 Das Gesamtgericht legt zu Beginn des Arbeitsverhältnisses den Anfangslohn gemäss den Bestimmungen des kantonalen Personalrechts fest.
 3
@@ -408,7 +411,7 @@ f)
 Erledigung weiterer administrativer Arbeiten im Zusammenhang mit dem Gerichtsbetrieb und dem Personalwesen auf Anweisung der Präsidentin oder des
 Präsidenten.
 
-2)
+8)
 
 BR 170.400
 
@@ -428,10 +431,10 @@ Art. 25
 Besoldung
 1
 Die Kanzleichefin oder der Kanzleichef wird in die Gehaltsklasse 17 gemäss
-kantonalem Personalgesetz1) eingereiht, das übrige Kanzleipersonal in die Gehaltsklassen 11 bis 13.
+kantonalem Personalgesetz9) eingereiht, das übrige Kanzleipersonal in die Gehaltsklassen 11 bis 13.
 2
 Für die Festsetzung des Lohns zu Beginn des Arbeitsverhältnisses und den späteren
-Lohnanstieg gelten die gleichen Zuständigkeiten wie bei den Aktuarinnen und Aktuaren2).
+Lohnanstieg gelten die gleichen Zuständigkeiten wie bei den Aktuarinnen und Aktuaren10).
 
 7. Dienststellen der kantonalen Verwaltung
 Art. 26
@@ -440,36 +443,36 @@ Auslagerung spezieller Aufgaben
 Das Verwaltungsgericht kann in Absprache mit dem zuständigen Departement bestimmte Dienststellen der kantonalen Verwaltung mit Tätigkeiten betrauen, die nicht
 zu seinem Kernbereich gehören, wie
 a)
-das Inkasso der Gerichtsgebühren3);
+das Inkasso der Gerichtsgebühren11);
 b)
-für personalrechtliche Fragen und das Lohnwesen4);
+für personalrechtliche Fragen und das Lohnwesen12);
 c)
-die Übertragung der Verantwortung für die EDV5);
+die Übertragung der Verantwortung für die EDV13);
 d)
-die Betreuung der Gerichtsräumlichkeiten (Unterhalt, Reinigung) 6);
+die Betreuung der Gerichtsräumlichkeiten (Unterhalt, Reinigung)14);
 e) * Inkasso ausstehender Rückerstattungsforderungen betreffend unentgeltliche
-Rechtspflege 7).
+Rechtspflege 15).
 2
 Das Verwaltungsgericht regelt mit den Amtsstellen die Entschädigung für deren
 Aufwand.
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-8
+9)
 
 BR 170.400
 Vgl. Art. 20 Abs. 2 und 3 dieser Verordnung
+11)
 Finanzverwaltung
+12)
 Personalamt
+13)
 Amt für Informatik
+14)
 Hochbauamt
+15)
 Steuerverwaltung
+10)
+
+8
 
 173.300
 8. Rechnungswesen
@@ -484,7 +487,7 @@ Art. 28
 Kreditüberwachung
 1
 Die Präsidentin oder der Präsident überwacht zusammen mit der Kanzleichefin
-oder dem Kanzleichef die Budgetkredite und bereitet nötigenfalls rechtzeitig die er forderlichen Nachtragskreditanträge vor.
+oder dem Kanzleichef die Budgetkredite und bereitet nötigenfalls rechtzeitig die erforderlichen Nachtragskreditanträge vor.
 Art. 29
 Unterschriftenregelung
 1
@@ -501,8 +504,7 @@ Veröffentlichungen
 1
 Das Verwaltungsgericht veröffentlicht auf seiner Homepage im Internet alle wichtigeren Entscheide in anonymisierter Form.
 2
-In gleicher Weise nimmt das Gericht, soweit dies vorgeschrieben ist, die öffentliche
-Verkündung von Urteilen vor und orientiert über öffentliche Gerichtsverhandlungen.
+In gleicher Weise nimmt das Gericht, soweit dies vorgeschrieben ist, die öffentliche Verkündung von Urteilen vor und orientiert über öffentliche Gerichtsverhandlungen.
 3
 Jährlich werden die wichtigsten Entscheide in der Praxis des Verwaltungsgerichts
 des Kantons Graubünden (PVG) veröffentlicht. *
@@ -557,6 +559,12 @@ Beschluss
 21.02.2020
 21.02.2020
 21.02.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
 
 10
 
@@ -599,6 +607,12 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -639,6 +653,12 @@ Art. 17 Abs. 1, m)
 Art. 17 Abs. 2
 Art. 20 Abs. 1
 Art. 30 Abs. 3
+Art. 4 Abs. 1, g)
+Art. 4 Abs. 1, h)
+Art. 4 Abs. 1, i)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 1, g)
+Art. 5 Abs. 1, h)
 
 Änderung
 Erstfassung
@@ -679,6 +699,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2017-035
@@ -710,6 +736,12 @@ AGS Fundstelle
 2020-005
 2020-005
 2020-005
+2021-009
+2021-009
+2021-009
+2021-009
+2021-009
+2021-009
 
 173.300
 
@@ -727,11 +759,17 @@ Art. 3 Abs. 1, o)
 Art. 3 Abs. 1, p)
 Art. 3 Abs. 1, q)
 Art. 4 Abs. 1, g)
+Art. 4 Abs. 1, g)
+Art. 4 Abs. 1, h)
 Art. 4 Abs. 1, h)
 Art. 4 Abs. 1, i)
+Art. 4 Abs. 1, i)
+Art. 5 Abs. 1, d)
 Art. 5 Abs. 1, d)
 Art. 5 Abs. 1, e)
 Art. 5 Abs. 1, f)
+Art. 5 Abs. 1, g)
+Art. 5 Abs. 1, h)
 Art. 6 Abs. 1, g)
 Art. 6 Abs. 1, i)
 Art. 6 Abs. 1, j)
@@ -767,11 +805,17 @@ Beschluss
 21.02.2020
 21.02.2020
 21.02.2020
+10.11.2020
+21.02.2020
+10.11.2020
+21.02.2020
+10.11.2020
+21.02.2020
+10.11.2020
 21.02.2020
 21.02.2020
-21.02.2020
-21.02.2020
-21.02.2020
+10.11.2020
+10.11.2020
 21.02.2020
 26.09.2017
 21.02.2020
@@ -807,11 +851,17 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2020
+01.01.2021
+01.01.2020
+01.01.2021
+01.01.2020
+01.01.2021
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
+01.01.2021
+01.01.2021
 01.01.2020
 01.01.2018
 01.01.2020
@@ -847,11 +897,17 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
+geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -886,11 +942,17 @@ AGS Fundstelle
 2020-005
 2020-005
 2020-005
+2021-009
+2020-005
+2021-009
+2020-005
+2021-009
+2020-005
+2021-009
 2020-005
 2020-005
-2020-005
-2020-005
-2020-005
+2021-009
+2021-009
 2020-005
 2017-035
 2020-005

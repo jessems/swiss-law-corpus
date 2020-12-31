@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.300"
 title: "Verordnung über die Organisation des Verwaltungsgerichtes"
 lang: "rm"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/183053/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/242134/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9621"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la dretgira
 administrativa (ODA)
-dals 05-12-2008 (versiun dals 01-01-2020)
+dals 05-12-2008 (versiun dals 01-01-2021)
 
 sa basond sin l'art. 14 LOG1)
 relaschada da la dretgira administrativa ils 5 da december 2008
@@ -29,15 +29,15 @@ b)
 surveglia la cumissiun d'expropriaziun3);
 c)
 ademplescha las incumbensas che stattan en connex cun il post da mediaziun e
-cun la dretgira da cumpromiss tenor il dretg federal d'assicuranza sociala 4);
+cun la dretgira da cumpromiss tenor il dretg federal d'assicuranza sociala4);
 d)
 elegia las cumissiuns giudizialas per la durada da la perioda d'uffizi;
 e)
 approvescha il preventiv ed il quint da la dretgira administrativa per mauns dal
 cussegl grond;
-f) * deliberescha il rapport da gestiun per mauns dal Cussegl grond 5);
+f) * deliberescha il rapport da gestiun per mauns dal Cussegl grond5);
 g) * suttametta a la Cumissiun da gestiun dal Cussegl grond las dumondas per ils
-credits posteriurs necessaris tenor il dretg da finanzas 6);
+credits posteriurs necessaris tenor il dretg da finanzas6);
 h)
 suttametta al cussegl grond las dumondas per stgaffir plazzas;
 i) * fixescha ils princips da la salarisaziun da las actuaras e dals actuars ad hoc da
@@ -142,9 +142,9 @@ i) *
 prevenziun professiunala;
 prestaziuns supplementaras, urden da cumpensaziun dal gudogn;
 supplements da famiglia;
-agid a victimas;
-agid social;
-giurisdicziun gratuita.
+agid a victimas.
+…
+…
 
 Art. 5
 3. chombra
@@ -156,9 +156,11 @@ b)
 assicuranza da malsauns;
 c)
 assicuranza militara;
-d) * fatgs da sanadad.
+d) * fatgs da sanadad;
 e) * …
 f) * …
+g) * agid social;
+h) * giurisdicziun gratuita.
 Art. 6
 4. chombra
 1
@@ -201,11 +203,13 @@ g)
 donns vi d'edifizis e donns elementars;
 h) * agricultura;
 i) * construcziun da vias e construcziun idraulica;
-j) * register funsil.
-
 3
 
 173.300
+j) *
+
+register funsil.
+
 Art. 8
 Attribuziun en cas da dubi
 1
@@ -360,7 +364,7 @@ la dimensiun temporala da las activitads presidialas.
 2
 La vicepresidenta u il vicepresident sustegna la presidenta u il president en
 l'adempliment da sias incumbensas e surpiglia sia substituziun. En cas da
-substituziun ha ella u el da surpigliar incumbensas e cumpetenzas presidialas 1).
+substituziun ha ella u el da surpigliar incumbensas e cumpetenzas presidialas7).
 3
 Per incumbensas spezialas pon vegnir engaschads er las ulteriuras derschadras ed
 ils ulteriurs derschaders.
@@ -379,7 +383,7 @@ c)
 avair quità da la biblioteca da la dretgira;
 d)
 avair quità da la EED en collavuraziun cun l'uffizi d'informatica;
-1)
+7)
 
 6
 
@@ -396,7 +400,7 @@ Salarisaziun
 1. actuaras ed actuars
 1
 Las actuaras ed ils actuars en plazza fixa vegnan classifitgads maximalmain en la
-classa da salari 24 tenor la Lescha chantunala dal persunal 1). *
+classa da salari 24 tenor la Lescha chantunala dal persunal8). *
 2
 Al cumenzament da la relaziun da lavur fixescha la dretgira cumplessiva il salari
 inizial tenor las disposiziuns dal dretg chantunal dal persunal.
@@ -441,7 +445,7 @@ Art. 24
 Surveglianza
 1
 La chanzlia da la dretgira vegn survegliada da la presidenta u dal president.
-1)
+8)
 
 DG 170.400
 
@@ -453,11 +457,11 @@ Salarisaziun
 1
 La scheffa u il schef da la chanzlia vegn classifitgà en la classa da salari 17,
 l'ulteriur persunal da chanzlia en las classas da salari 11 fin 13 tenor la lescha
-chantunala dal persunal1).
+chantunala dal persunal9).
 2
 Per fixar il salari al cumenzament da la relaziun da lavur e per determinar pli tard
 l'augment dal salari valan las medemas cumpetenzas sco per las actuaras e per ils
-actuars2).
+actuars10).
 
 7. Posts da servetsch da l'administraziun chantunala
 Art. 26
@@ -467,15 +471,15 @@ En enclegientscha cun il departament cumpetent po la dretgira administrativa
 incumbensar tscherts posts da servetsch da l'administraziun chantunala cun
 activitads che na tutgan betg a ses sectur central, sco:
 a)
-l'incasso da las taxas da dretgira3);
+l'incasso da las taxas da dretgira11);
 b)
-las dumondas dal dretg dal persunal ed ils fatgs da salari 4);
+las dumondas dal dretg dal persunal ed ils fatgs da salari12);
 c)
-la delegaziun da la responsabladad per la EED5);
+la delegaziun da la responsabladad per la EED13);
 d)
-il quità da las localitads da dretgira (mantegniment, nettegiament) 6);
+il quità da las localitads da dretgira (mantegniment, nettegiament)14);
 e) * l'incasso da pretensiuns da restituziun nunpajadas concernent la giurisdicziun
-gratuita7).
+gratuita15).
 2
 Ensemen cun ils posts da servetsch regla la dretgira administrativa l'indemnisaziun
 da lur custs.
@@ -487,32 +491,31 @@ Preventiv e quint annual
 Ensemen cun la scheffa u cun il schef da la chanzlia e cun l'administraziun da
 finanzas elavura la presidenta u il president il preventiv ed il quint annual per mauns
 da la cumissiun administrativa respectivamain dal cussegl grond.
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-8
-
-DG 170.400
-cf. art. 20 al. 2 e 3 da questa ordinaziun
-administraziun da finanzas
-uffizi da persunal
-uffizi d'informatica
-uffizi da construcziun auta
-administraziun da taglia
-
-173.300
 Art. 28
 Surveglianza dals credits
 1
 Ensemen cun la scheffa u cun il schef da la chanzlia surveglia la presidenta u il
 president ils credits tenor il preventiv, ed en cas da basegn prepara ella u el a temp
 las dumondas per ils credits posteriurs necessaris.
+9)
+
+DG 170.400
+cf. art. 20 al. 2 e 3 da questa ordinaziun
+11)
+administraziun da finanzas
+12)
+uffizi da persunal
+13)
+uffizi d'informatica
+14)
+uffizi da construcziun auta
+15)
+administraziun da taglia
+10)
+
+8
+
+173.300
 Art. 29
 Regulaziun da las suttascripziuns
 1
@@ -586,6 +589,12 @@ Conclus
 21-02-2020
 21-02-2020
 21-02-2020
+10-11-2020
+10-11-2020
+10-11-2020
+10-11-2020
+10-11-2020
+10-11-2020
 
 10
 
@@ -628,6 +637,12 @@ Entrada en vigur
 01-01-2020
 01-01-2020
 01-01-2020
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 
 Element
 relasch
@@ -668,6 +683,12 @@ Art. 17 al. 1, m)
 Art. 17 al. 2
 Art. 20 al. 1
 Art. 30 al. 3
+Art. 4 al. 1, g)
+Art. 4 al. 1, h)
+Art. 4 al. 1, i)
+Art. 5 al. 1, d)
+Art. 5 al. 1, g)
+Art. 5 al. 1, h)
 
 Modificaziun
 emprima versiun
@@ -708,6 +729,12 @@ midada
 midada
 midada
 midada
+midada
+aboliziun
+aboliziun
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2017-035
@@ -739,6 +766,12 @@ Publicaziun en la CUL
 2020-005
 2020-005
 2020-005
+2021-009
+2021-009
+2021-009
+2021-009
+2021-009
+2021-009
 
 173.300
 
@@ -756,11 +789,17 @@ Art. 3 al. 1, o)
 Art. 3 al. 1, p)
 Art. 3 al. 1, q)
 Art. 4 al. 1, g)
+Art. 4 al. 1, g)
+Art. 4 al. 1, h)
 Art. 4 al. 1, h)
 Art. 4 al. 1, i)
+Art. 4 al. 1, i)
+Art. 5 al. 1, d)
 Art. 5 al. 1, d)
 Art. 5 al. 1, e)
 Art. 5 al. 1, f)
+Art. 5 al. 1, g)
+Art. 5 al. 1, h)
 Art. 6 al. 1, g)
 Art. 6 al. 1, i)
 Art. 6 al. 1, j)
@@ -796,11 +835,17 @@ Conclus
 21-02-2020
 21-02-2020
 21-02-2020
+10-11-2020
+21-02-2020
+10-11-2020
+21-02-2020
+10-11-2020
+21-02-2020
+10-11-2020
 21-02-2020
 21-02-2020
-21-02-2020
-21-02-2020
-21-02-2020
+10-11-2020
+10-11-2020
 21-02-2020
 26-09-2017
 21-02-2020
@@ -836,11 +881,17 @@ Entrada en vigur
 01-01-2020
 01-01-2020
 01-01-2020
+01-01-2021
+01-01-2020
+01-01-2021
+01-01-2020
+01-01-2021
+01-01-2020
+01-01-2021
 01-01-2020
 01-01-2020
-01-01-2020
-01-01-2020
-01-01-2020
+01-01-2021
+01-01-2021
 01-01-2020
 01-01-2018
 01-01-2020
@@ -876,11 +927,17 @@ integraziun
 integraziun
 integraziun
 midada
+midada
 integraziun
+aboliziun
 integraziun
+aboliziun
+midada
 midada
 aboliziun
 aboliziun
+integraziun
+integraziun
 midada
 midada
 midada
@@ -915,11 +972,17 @@ Publicaziun en la CUL
 2020-005
 2020-005
 2020-005
+2021-009
+2020-005
+2021-009
+2020-005
+2021-009
+2020-005
+2021-009
 2020-005
 2020-005
-2020-005
-2020-005
-2020-005
+2021-009
+2021-009
 2020-005
 2017-035
 2020-005
