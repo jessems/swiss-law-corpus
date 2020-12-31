@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "710.51"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/85113/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den öffentlichen Verkehr
-vom 8. Dezember 2015 (Stand 1. Januar 2020)
+vom 8. Dezember 2015 (Stand 1. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -369,7 +369,9 @@ Art. 16, Abs. 4
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
+Anhang 3
 Anhang 3
 
 Änderungstyp
@@ -385,6 +387,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2016-016
@@ -397,8 +401,10 @@ nGS-Fundstelle
 2017-009
 2018-071
 2019-085
+2020-079
 2018-071
 2017-009
+2020-079
 
 Erlassdatum
 08.12.2015
@@ -411,8 +417,10 @@ Erlassdatum
 15.11.2016
 21.08.2018
 19.11.2019
+20.10.2020
 21.08.2018
 15.11.2016
+20.10.2020
 
 Vollzugsbeginn
 01.01.2016
@@ -425,8 +433,10 @@ Vollzugsbeginn
 01.01.2017
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2019
 01.01.2017
+01.01.2021
 
 Änderungstyp
 Grunderlass
@@ -441,6 +451,8 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2016-016
@@ -455,6 +467,8 @@ nGS-Fundstelle
 2018-071
 2018-071
 2019-085
+2020-079
+2020-079
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -470,6 +484,8 @@ Erlassdatum
 21.08.2018
 21.08.2018
 19.11.2019
+20.10.2020
+20.10.2020
 
 Vollzugsbeginn
 01.01.2016
@@ -484,6 +500,8 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
 
 Bestimmung
 Erlass
@@ -498,10 +516,12 @@ Art. 16, Abs. 4
 Anhang 1
 Anhang 2
 Anhang 1
+Anhang 1
+Anhang 3
 
 7
 
-710.51
+710.51
 Anhang 1
 
 Abgeltungsberechtigte Linien
@@ -579,7 +599,7 @@ Engelburg–St.Gallen–Rehetobel–Heiden
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 
-710.51
+710.51
 Linie Nr.
 
 Linie/Strecke
@@ -603,8 +623,8 @@ St.Gallen–Wittenbach–Arbon
 St.Gallen–Arbon (Schnellkurse)
 St.Gallen–Wittenbach–Arbon (Nachtangebot)
 Häggenschwil-Winden–Lömmenschwil–Wittenbach
-St.Gallen–Mörschwil–Tübach–Obersteinach–Steinach
-St.Gallen–Mörschwil–Fahrn–Tübach–Horn–Steinach
+St.Gallen–Mörschwil–Tübach–Obersteinach–Steinach–Arbon
+St.Gallen–Mörschwil–Tübach–Horn–Steinach–Arbon
 Heiden–Rheineck
 Heiden–Walzenhausen–Rheineck (Abendangebot)
 Heiden–Zelg–Walzenhausen–St.Margrethen
@@ -624,8 +644,6 @@ Altstätten–Eichberg
 Altstätten–Kriessern–Oberriet–Kobelwald
 Altstätten–Landmark–St.Anton
 Heerbrugg–Widnau–Lustenau–Dornbirn
-Buchs–Sevelen–Sargans
-Grabs–Buchs–Räfis
 
 80.151
 80.152
@@ -643,8 +661,8 @@ Grabs–Buchs–Räfis
 80.201
 80.202
 80.205
-80.210
-80.211
+80.2105
+80.2116
 80.222
 80.223
 80.224
@@ -664,19 +682,23 @@ Grabs–Buchs–Räfis
 80.332
 80.333
 80.351
-80.400
-80.401
 3
 4
+5
+6
 
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
+Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 
-710.51
+710.51
 Linie Nr.
 
 Linie/Strecke
 
+80.400
+80.401
 80.410
 80.411
 80.412
@@ -690,7 +712,7 @@ Linie/Strecke
 80.442
 80.443
 80.444
-80.4455
+80.4457
 80.451
 80.452
 80.453
@@ -706,7 +728,7 @@ Linie/Strecke
 80.633
 80.635
 80.650
-80.7226
+80.7228
 80.724
 80.725
 80.726
@@ -715,9 +737,9 @@ Linie/Strecke
 80.729
 80.730
 80.732
-80.733
-80.734
 
+Buchs–Sevelen–Sargans
+Grabs–Buchs–Räfis
 Buchs–Grabs–Gams
 Sennwald–Gams–Bendern
 Grabs–Grabserberg–Voralp
@@ -756,20 +778,20 @@ Uzwil–Oberbüren–Zuckenriet
 Wil–Schwarzenbach–Henau–Uzwil
 Wil–Jonschwil–Uzwil
 Wil–Kirchberg–Gähwil
-Wil–Littenheid
-Wil–Sirnach–Dussnang–Fischingen
 
-5
-6
+7
+8
 
 Eingefügt durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 
-710.51
+710.51
 Linie Nr.
 
 Linie/Strecke
 
+80.733
+80.734
 80.735
 80.737
 80.738
@@ -790,8 +812,10 @@ Linie/Strecke
 80.792
 80.942
 90.022
-90.0307
+90.0309
 
+Wil–Littenheid
+Wil–Sirnach–Dussnang–Fischingen
 Wil–Sirnach–Eschlikon–Balterswil–Bichelsee
 Wil–Oberbüren–Uzwil (Nachtangebot)
 Wil–Jonschwil–Uzwil (Nachtangebot)
@@ -832,11 +856,11 @@ Linie/Strecke
 
 Unterterzen–Oberterzen–Tannenbodenalp (Flumserberg)
 
-7
+9
 
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 
-710.51
+710.51
 E. Gesamtsysteme Stadt-/Ortsbus
 St.Gallen
 Linie Nr.
@@ -865,23 +889,23 @@ St.Gallen Hölzli–Bahnhof–Rotmonten–Schuppis Nord
 St.Gallen Oberhofstetten–Bahnhof–Rosenberg–Bahnhof
 80.011
 St.Gallen Bahnhof–Abacus-Platz
-80.012
-Abtwil Zentrumspark–St.Gallen Spisegg–Bahnhof
+Abtwil Sonnenberg–St.Gallen Spisegg–Bahnhof
+80.01210
 Wil
 Linie Nr.
 
 Linie/Strecke
 
 80.701
-80.702
-80.703
+80.70211
+80.70312
 80.704
 80.705
 80.706
 
 Wil Bahnhof–Neulanden
-Wilen bei Wil–Wil Bahnhof–Neugruben
-Wil Reuttistrasse–Bahnhof–Oelberg
+Wilen bei Wil–Wil Bahnhof–Rossrüti
+Wil Reuttistrasse–Bahnhof–Neugruben
 Wil Bahnhof–Wilerwald
 Wil Bahnhof–Bildfeld–Bronschhofen Himmelrich
 Wil Bahnhof–Bronschhofen–Braunau
@@ -903,7 +927,15 @@ Rapperswil Bahnhof–Hanfländer–Vogelau–Tägernau Rank
 Rapperswil Bahnhof–Kempraten–Jona Wohnheim Balm–Bahnhof
 Rapperswil Bahnhof–Jona Kreuz–Hummelberg
 
-710.51
+10
+11
+12
+
+Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
+Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
+Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
+
+710.51
 Rorschach / Goldach / Rorschacherberg
 Linie Nr.
 
@@ -914,7 +946,7 @@ Hauptbahnhof Süd–Rorschacherberg Wilen
 80.252	Goldach Post–Rorschacherberg Sonnenhof MZH–
 Rorschach Signalstrasse
 80.253	Goldach Post–Sonnenhalde–Rorschach Signalstrasse–
-Rorschacherberg Gemeindehaus– Wilen
+Rorschacherberg Gemeindehaus–Wilen
 
 710.51
 Anhang 2
@@ -1027,12 +1059,12 @@ Linienbelastung
 4
 3
 
-710.51
+710.51
 Anhang 3
 
 Haltestellen mit abweichender Zuordnung nach Art. 181
-– Gübsensee;
-– Häggenschwil-Winden;2
+– …2
+– Häggenschwil-Winden;3
 – Heerbrugg;
 – Krummenau;
 – Lichtensteig;
@@ -1046,6 +1078,8 @@ Haltestellen mit abweichender Zuordnung nach Art. 181
 
 1
 2
+3
 
 Geändert durch Nachtrag vom 15. November 2016, nGS 2017-009.
+Aufgehoben durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 Eingefügt durch Nachtrag vom 15. November 2016, nGS 2017-009.
