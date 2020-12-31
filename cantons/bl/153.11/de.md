@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2020-12-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2844/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Arbeitszeit
 
-Vom 04.01.2000 (Stand 01.12.2020)
+Vom 04.01.2000 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -98,7 +98,7 @@ beschliesst:
 
 <sup>5</sup> … \*
 
-<sup>6</sup> Bei Auflösung des Arbeitsverhältnisses ist ein positiver Zeitsaldo abzutragen, wobei die Anstellungsbehörde im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten kann. Bei Mitarbeitenden in den Lohnklassen 1-7 legt der oder die Vorgesetzte dem Antrag eine Stellungnahme des Personalamts bei. \*
+<sup>6</sup> Bei Auflösung des Arbeitsverhältnisses ist ein positiver Zeitsaldo abzutragen, wobei die Anstellungsbehörde im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten kann. Bei Mitarbeitenden in den Lohnbändern 1–7 legt der oder die Vorgesetzte dem Antrag eine Stellungnahme des Personalamts bei. \*
 
 <sup>7</sup> Ein verbleibender, negativer Saldo wird bei Auflösung des Arbeitsverhältnisses mit dem letzten Lohn verrechnet oder in Rechnung gestellt. \*
 
@@ -285,9 +285,9 @@ beschliesst:
 
 ###### § 25 \* Definition
 
-<sup>1</sup> Überzeit ist die in den Lohnklassen 8–28 über die Sollarbeitszeit hinaus im Voraus angeordnete oder nachträglich innert 1 Woche genehmigte Arbeitszeit. \*
+<sup>1</sup> Überzeit ist die in den Lohnbändern 8–28 über die Sollarbeitszeit hinaus im Voraus angeordnete oder nachträglich innert 1 Woche genehmigte Arbeitszeit. \*
 
-<sup>2</sup> In den Lohnklassen 1–7 kann, mit Ausnahme der Verpflichtung zur Leistung von Pikettdienst, keine Überzeit angeordnet werden. \*
+<sup>2</sup> In den Lohnbändern 1–7 kann, mit Ausnahme der Verpflichtung zur Leistung von Pikettdienst, keine Überzeit angeordnet werden. \*
 
 ###### § 26 \* Höchstdauer
 
@@ -311,7 +311,7 @@ beschliesst:
 
 ###### § 29 Barvergütung
 
-<sup>1</sup> Die Barvergütung ist die Ausnahme und nur in den Lohnklassen 8–28 möglich. \*
+<sup>1</sup> Die Barvergütung ist die Ausnahme und nur in den Lohnbändern 8–28 möglich. \*
 
 <sup>2</sup> Die Ausrichtung einer Barvergütung ist von der oder dem Vorgesetzten schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
 
@@ -335,7 +335,7 @@ beschliesst:
 
 ###### § 33 Zulage
 
-<sup>1</sup> Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht- Samstags- und Sonntagsarbeit beträgt je Stunde CHF 10.–. \*
+<sup>1</sup> Die Zulage für die in den Lohnbändern 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht-, Samstags- und Sonntagsarbeit beträgt je Stunde CHF 10.–. \*
 
 <sup>2</sup> Die Zulagen werden bezogen auf die Arbeitsdauer pro rata ausbezahlt. Die minimale Anrechnungszeit beträgt 15 Minuten pro Stunde.
 
@@ -381,7 +381,7 @@ beschliesst:
 
 ###### § 36 Höhe der Zulage
 
-<sup>1</sup> Die Pikettentschädigung beträgt für Mitarbeiterinnen und Mitarbeiter in den Lohnklassen 28 bis und mit 11 pro Stunde CHF 2.–. \*
+<sup>1</sup> Die Pikettentschädigung beträgt für Mitarbeiterinnen und Mitarbeiter in den Lohnbändern 28 bis und mit 11 pro Stunde CHF 2.–. \*
 
 <sup>2</sup> Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
 
@@ -411,7 +411,7 @@ beschliesst:
 
 ###### § 39a \* Übergangsbestimmung zur Änderung vom 27. Januar 2015
 
-<sup>1</sup> In den Lohnklassen 1–7 bereits angeordnete Überzeit ist zu kompensieren und darf nicht vergütet werden.
+<sup>1</sup> In den Lohnklassen 1-7 bereits angeordnete Überzeit ist zu kompensieren und darf nicht vergütet werden. \*
 
 <sup>2</sup> Bei Auflösung des Arbeitsverhältnisses kann der Regierungsrat, resp. die Geschäftsleitung der Gerichte, im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten.
 
@@ -510,6 +510,13 @@ GS 33.1033
 | 12.12.2017 | 01.01.2018 | § 18 | Titel geändert | GS 2017.076 |
 | 12.12.2017 | 01.01.2018 | § 18 Abs. 1 | geändert | GS 2017.076 |
 | 12.12.2017 | 01.01.2018 | § 18 Abs. 2 | geändert | GS 2017.076 |
+| 10.11.2020 | 01.01.2021 | § 7 Abs. 6 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 25 Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 25 Abs. 2 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 29 Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 33 Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 36 Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 39a Abs. 1 | geändert | GS 2020.087 |
 | 08.12.2020 | 01.12.2020 | § 7 Abs. 4<sup>bis</sup> | eingefügt | GS 2020.108 |
 | 08.12.2020 | 01.12.2020 | § 7c Abs. 3 | aufgehoben | GS 2020.108 |
 
@@ -533,6 +540,7 @@ GS 33.1033
 | § 7 Abs. 4<sup>bis</sup> | 08.12.2020 | 01.12.2020 | eingefügt | GS 2020.108 |
 | § 7 Abs. 5 | 27.01.2015 | 01.03.2015 | aufgehoben | GS 2015.002 |
 | § 7 Abs. 6 | 27.01.2015 | 01.03.2015 | geändert | GS 2015.002 |
+| § 7 Abs. 6 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 7 Abs. 7 | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 | § 7a | 25.10.2011 | 01.01.2012 | eingefügt | GS 37.664 |
 | § 7a Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
@@ -564,8 +572,10 @@ GS 33.1033
 | § 22 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 25 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
 | § 25 Abs. 1 | 27.01.2015 | 01.03.2015 | geändert | GS 2015.002 |
+| § 25 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 25 Abs. 2 | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 | § 25 Abs. 2 | 22.12.2015 | 01.03.2016 | geändert | GS 2015.093 |
+| § 25 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 26 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
 | § 27 | 25.10.2011 | 01.01.2012 | totalrevidiert | GS 37.664 |
 | § 27 Abs. 1 | 27.01.2015 | 01.03.2015 | geändert | GS 2015.002 |
@@ -577,12 +587,14 @@ GS 33.1033
 | § 28 Abs. 2 | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 | § 28 Abs. 3 | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 | § 29 Abs. 1 | 22.12.2015 | 01.03.2016 | geändert | GS 2015.093 |
+| § 29 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 29 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 29 Abs. 3 | 27.01.2015 | 01.03.2015 | aufgehoben | GS 2015.002 |
 | § 30 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | Titel 6 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 31 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
 | § 33 Abs. 1 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
+| § 33 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 33 Abs. 4 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 33 Abs. 6 | 04.11.2008 | 01.01.2009 | eingefügt | GS 36.796 |
 | Titel 7 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
@@ -592,10 +604,12 @@ GS 33.1033
 | § 34b | 18.09.2012 | 01.01.2013 | eingefügt | GS 37.1039 |
 | § 34c | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015.093 |
 | § 36 Abs. 1 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
+| § 36 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 36 Abs. 3 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | § 38 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
 | § 38 Abs. 1 | 22.12.2015 | 01.03.2016 | geändert | GS 2015.093 |
 | § 39a | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
+| § 39a Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 
 [^1]: SGS 150
 [^2]: SGS 150.1
