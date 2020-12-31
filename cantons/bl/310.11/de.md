@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185547/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 310.11
 
 Finanzhaushaltsverordnung (Vo FHG)
-Vom 14. November 2017 (Stand 1. April 2020)
+Vom 14. November 2017 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -358,9 +358,12 @@ Bereich jährlich einen Stellenplan im Sinne von Abs. 1. Sie bringen ihre Stelle
 Die Stellenpläne korrespondieren mit den Budgetkrediten für den Personalaufwand.
 4
 Sie dürfen im Budgetjahr im Jahresdurchschnitt nicht überschritten werden.
-Davon ausgenommen sind die Stellen für die Lehrpersonen sowie die vom
-Bund zu Vollkosten refinanzierten Stellen des Amtes für Industrie, Gewerbe
-und Arbeit. *
+Davon ausgenommen sind die Stellen für die Lehrpersonen, für das Reinigungspersonal sowie die vom Bund zu Vollkosten refinanzierten Stellen des
+Amts für Industrie, Gewerbe und Arbeit. *
+5
+Die Termine und Prozesse für die unterjährige Steuerung des Stellenplans
+orientieren sich an jenen für die unterjährige Steuerung der Budgetkredite
+(§ 17–21a). *
 § 23
 Steuerungsbericht
 1
@@ -384,12 +387,7 @@ Form sowie in der von ihr angegebenen, angemessenen Frist.
 5
 Die Finanz- und Kirchendirektion unterbreitet die Steuerungsberichte dem
 Regierungsrat.
-§ 24
-Jahresbericht (§ 28 FHG)
-1
-Die kantonalen Behörden gemäss § 2 Abs. 2 Bst. c–h FHG unterbreiten ihre
-Angaben für den Jahresbericht des Regierungsrats jeweils bis spätestens
-Ende Februar der Finanz- und Kirchendirektion.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -398,8 +396,13 @@ GS 2017.064
 
 310.11
 
+§ 24
+Jahresbericht (§ 28 FHG)
+1
+Die kantonalen Behörden gemäss § 2 Abs. 2 Bst. c–h FHG unterbreiten ihre
+Angaben für den Jahresbericht des Regierungsrats jeweils bis spätestens
+Ende Februar der Finanz- und Kirchendirektion.
 2
-
 Die Finanz- und Kirchendirektion unterbreitet den Jahresbericht jeweils bis
 spätestens Ende April dem Regierungsrat zur Verabschiedung an den Landrat.
 § 25
@@ -442,7 +445,6 @@ der Leistung besteht;
 b.
 als Abrechnungsbasis für eine Refinanzierung lediglich die Finanzbuchhaltung zulässig ist;
 c. * die Leistung eine Spezialfinanzierung oder einen Fonds betrifft.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -454,7 +456,8 @@ GS 2017.064
 § 28
 
 Weiterbelastung von IT-Leistungen sowie von Materialbezügen
-bei der Schul- und Büromaterialverwaltung (§ 30 FHG)
+beim Stab Rechnungswesen, Einkauf und Logistik des Generalsekretariats der Bildungs-, Kultur- und Sportdirektion (§ 30
+FHG) *
 1
 Aufwendungen für Server, Storage und Clients (IT-Arbeitsplätze) für den
 Betrieb bestehender Arbeitsplätze belastet die Finanz- und Kirchendirektion
@@ -706,13 +709,18 @@ a.
 die interkantonalen Schulabkommen,
 b.
 die Lehrmittel,
+*
 c.
-das Schul- und Büromaterial, das durch die Schul- und Büromaterialverwaltung eingekauft wird;
+das Schul- und Büromaterial, das durch den Stab Rechnungswesen,
+Einkauf und Logistik des Generalsekretariats der Bildungs-, Kultur- und
+Sportdirektion eingekauft wird;
 d.
 die schulischen Aufgaben- und Leistungschecks;
-e. * die Kulturvertragspauschale,
-f. * die bedarfsabhängigen Leistungen der Behinderten-, Jugendhilfe und
-Sonderschulung.
+*
+e.
+die Kulturvertragspauschale,
+f. * die bedarfsabhängigen Leistungen der Behinderten- und Jugendhilfe,
+g. * die bedarfsabhängigen Leistungen der Sonderschulung und der Leistungen gemäss § 10 Abs. 2, § 12 und § 13 der Verordnung für die Sonderschulung vom 13. Mai 20031).
 § 40
 Verwaltungsinterne Ausgabenbewilligungen (§ 38 Abs. 3 FHG)
 1
@@ -721,6 +729,17 @@ Vorbehalten bleibt § 41.
 2
 Verträge, die von derjenigen Person unterzeichnet oder mitunterzeichnet
 sind, die für die Ausgabenbewilligung zuständig ist, gelten als Ausgabenbewilligungen. *
+
+1) SGS 640.71
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+14
+
+310.11
+
 § 41
 Zahlungsanweisung (§ 37 Abs. 1 FHG)
 1
@@ -730,16 +749,7 @@ a.
 Ausgaben gemäss § 39 nach Massgabe des direktionsinternen Reglements gemäss § 48 Abs. 2 Bst. a;
 b.
 Personalausgaben;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-14
-
-310.11
-
 c.
-
 Ausgaben für Kosten aufgrund von Rechtsentscheiden und -vergleichen
 sowie für alle damit verbundenen Kosten;
 d. * Ausgaben bis CHF 20‘000.– pro Geschäftsfall;
@@ -769,18 +779,11 @@ Ausgabenbewilligung des Organs gemäss Abs. 1. Im Falle von Minderkosten
 dürfen die eingesparten Mittel nicht ausgegeben werden.
 § 43
 
-Rahmenausgabenbewilligung für den Unterhalt von Bauwerken
-(§ 40 Abs. 2 FHG)
+Aufteilung von Rahmenausgabenbewilligungen (§ 40 Abs. 2
+FHG) *
 1
 Die Bau- und Umweltschutzdirektion entscheidet bei erteilten Rahmenausgabenbewilligungen für den Unterhalt von Bauwerken über die Aufteilung der
 Ausgabenbewilligung in einzelne Teile.
-§ 44
-Abrechnungen, Fristen (§ 41 Abs. 2-4 FHG)
-1
-Die Abrechnungen über die vom Volk oder vom Landrat bewilligten einmaligen Objekt- oder Rahmenausgaben sind innert 2 Jahren seit Abschluss des
-Vorhabens dem Landrat vorzulegen. *
-2
-…*
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -789,8 +792,19 @@ GS 2017.064
 
 310.11
 
-3
+2
 
+Die Landeskanzlei entscheidet bei erteilten Rahmenausgabenbewilligungen
+für die Beteiligung des Kantons an der Neuen Regionalpolitik des Bundes und
+an der Europäischen territorialen Zusammenarbeit (Interreg) über die Aufteilung der Ausgabenbewilligung in einzelne Teile bis maximal CHF 300'000.–. *
+§ 44
+Abrechnungen, Fristen (§ 41 Abs. 2-4 FHG)
+1
+Die Abrechnungen über die vom Volk oder vom Landrat bewilligten einmaligen Objekt- oder Rahmenausgaben sind innert 2 Jahren seit Abschluss des
+Vorhabens dem Landrat vorzulegen. *
+2
+…*
+3
 Die Abrechnungen über die vom Regierungsrat bewilligten einmaligen Ausgaben sind ihm innert 1 Jahr seit Abschluss des Vorhabens vorzulegen.
 4
 Keiner Abrechnung bedürfen:
@@ -830,7 +844,17 @@ Abrechnungen, Sammelvorlage und Sammelabrechnungen
 Die Bau- und Umweltschutzdirektion unterbreitet dem Regierungsrat einmal
 jährlich eine Sammelvorlage zuhanden des Landrats über die Abrechnung von
 Ausgaben, die vom Landrat oder vom Volk bewilligt worden sind.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+16
+
+310.11
+
 2
+
 Die kantonalen Behörden gemäss § 2 Abs. 2 Bst. c–h FHG stellen der Bauund Umweltschutzdirektion die Angaben für die Sammelvorlage innert der von
 ihr gesetzten Frist zu.
 3
@@ -842,17 +866,11 @@ Sie unterbreiten dem Regierungsrat Sammelabrechnungen über die Ausgaben, die in
 1
 Vom Landrat und vom Regierungsrat bewilligte wiederkehrende Ausgaben
 sind mindestens alle 4 Jahre zu überprüfen. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-16
-
-310.11
-
 2
-
 Über das Ergebnis der Überprüfung ist dem Regierungsrat Bericht zu erstatten. *
+3
+Im Rahmen der Berichterstattung kann der Regierungsrat auf Antrag der zuständigen Direktion einen Verzicht zukünftiger Überprüfungen beschliessen.
+Entsprechende Anträge sind zu begründen. *
 § 48
 Reglemente (§ 38 Abs. 3 FHG)
 1
@@ -883,7 +901,16 @@ anhand einer Gegenüberstellung von Kosten und Nutzen, letzterer, sofern möglic
 b.
 bei Investitionsvorhaben über CHF 5 Mio. anhand des Ergebnisses einer
 Nutzwertanalyse;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+17
+
+310.11
+
 c.
+
 bei Bauinvestitionen anhand einer zweckdienlichen Investitionsrechnung
 unter Einbezug der Lebenszykluskosten;
 d.
@@ -900,17 +927,8 @@ Regierungsrats (§ 8 Abs. 2 FHG)
 1
 Bei Anträgen an den Regierungsrat für Bewilligungen von gebundenen Ausgaben kann ausnahmsweise auf eine Wirtschaftlichkeitsrechnung verzichtet
 werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-17
 2
-
-310.11
-
 Der Verzicht ist zu begründen.
-
 § 51
 Vorgehen (§ 8 Abs. 2 FHG)
 1
@@ -938,7 +956,16 @@ FHG)
 1
 Die Ausgaben für Studien und Konzepte für Hoch- und Tiefbauvorhaben, welche einem konkreten Projekt zugerechnet werden können, sowie für deren
 Projektierung und Realisierung werden in der Investitionsrechnung verbucht.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+18
+
+310.11
+
 2
+
 Ausgaben für Hoch- und Tiefbauvorhaben, die nicht realisiert werden, sind innerhalb eines Jahres über die Erfolgsrechnung abzuschreiben.
 § 54
 Finanzvermögen (§ 47 Abs. 2 FHG)
@@ -955,17 +982,8 @@ unbeweglicher Werte gilt der Verkehrswert.
 Vermögenswerte, die zur Erfüllung öffentlicher Aufgaben nicht mehr benötigt
 werden, sind zum Restbuchwert in das Finanzvermögen zurückzuübertragen
 und auf Ende der Rechnungsperiode neu zu bewerten.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-18
 3
-
-310.11
-
 Veräusserungen von Vermögenswerten an Dritte erfolgen zum Verkehrswert.
-
 § 56
 
 Belastung mit Verwaltungskosten, Verzinsung (§§ 53 und 54
@@ -989,11 +1007,20 @@ Aktiviert werden:
 a.
 Sachanlagen, die in rechtlichem oder wirtschaftlichem Eigentum des
 Kantons stehen, wenn ihr Wert CHF 300‘000.– übersteigt;
-b.
-Investitionen, die durch Finanzierungsleasing finanziert werden.
+b. * Investitionen, die durch Finanzierungsleasing finanziert werden, wenn ihr
+Wert CHF 300'000.– übersteigt.
 3
 Nicht aktiviert werden Mobilien, Fahrzeuge, Maschinen, Informatikhardware
-und -software sowie immaterielle Anlagen.
+und -software sowie immaterielle Anlagen, auch wenn sie durch Finanzierungsleasing angeschafft worden sind. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+19
+
+310.11
+
 § 58
 Zahlungsverkehr (§ 64 Abs. 1 Bst. h FHG)
 1
@@ -1005,16 +1032,6 @@ Vermögens- und Schuldenbewirtschaftung (§ 64 Abs. 1 Bst. j
 FHG)
 1
 Für die Bewirtschaftung des Vermögens und der Schulden gilt die Verordnung vom 15. Dezember 20151) über Vermögens- und Schuldenbewirtschaftung.
-
-1) SGS 310.12
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-19
-
-310.11
 
 5 Zahlungsverkehr Kanton–Gemeinden (§ 63 Abs. 3 FHG)
 § 60
@@ -1048,18 +1065,8 @@ Der Kanton zeigt den Einwohnergemeinden einmalige sowie jährlich einmalige Bela
 2
 Er zeigt die übrigen wiederkehrenden Belastungen den betroffenen
 Einwohnergemeinden nachvollziehbar dargestellt an.
-3
-Er übermittelt den Einwohnergemeinden sowie der Kantonalbank zu Beginn
-des Jahres einen Überblick über die geplanten Zeitpunkte und die ungefähren
-Gesamthöhen der Gutschriften und Belastungen auf den Zahlungsverkehrskonten.
-§ 64
-Widerspruch
-1
-Jede Einwohnergemeinde kann gegen eine Belastung des Zahlungsverkehrskontos innerhalb von 30 Tagen schriftlich Widerspruch bei der Kantonalbank
-erheben.
-2
-Erhebt eine Einwohnergemeinde Widerspruch, macht die Kantonalbank die
-Belastung rückgängig und teilt dies dem Kanton mit.
+
+1) SGS 310.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1071,6 +1078,18 @@ GS 2017.064
 
 3
 
+Er übermittelt den Einwohnergemeinden sowie der Kantonalbank zu Beginn
+des Jahres einen Überblick über die geplanten Zeitpunkte und die ungefähren
+Gesamthöhen der Gutschriften und Belastungen auf den Zahlungsverkehrskonten.
+§ 64
+Widerspruch
+1
+Jede Einwohnergemeinde kann gegen eine Belastung des Zahlungsverkehrskontos innerhalb von 30 Tagen schriftlich Widerspruch bei der Kantonalbank
+erheben.
+2
+Erhebt eine Einwohnergemeinde Widerspruch, macht die Kantonalbank die
+Belastung rückgängig und teilt dies dem Kanton mit.
+3
 Erachtet der Kanton den Widerspruch als unbegründet, erlässt er gegenüber
 der Einwohnergemeinde nach erfolglosem Einigungsversuch eine anfechtbare
 Verfügung. Ist bereits eine Verfügung ergangen und in Rechtskraft erwachsen,
@@ -1109,16 +1128,6 @@ Wohnungsbau)
 Der Baurechtszinsbetrag ist auf der Basis von 80 % des marktüblichen Verkehrswertes des unbebauten Landes festzulegen.
 3
 Der Baurechtszins richtet sich nach den marktüblichen Bedingungen, er entspricht jedoch mindestens dem Satz für die 1. Hypothek der Basellandschaftlichen Kantonalbank für die entsprechende Nutzung.
-4
-Die Bedingungen für das Baurecht sind alle 5 Jahre zu überprüfen und allenfalls anzupassen.
-5
-Für den Heimfall gilt:
-a.
-Bei gewerblicher Nutzung erfolgt in der Regel keine Entschädigung.
-b.
-Bei Wohnnutzung ist eine Entschädigung zu vereinbaren, die einen
-Bruchteil des dannzumaligen Verkehrswertes beträgt.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -1127,6 +1136,16 @@ GS 2017.064
 
 310.11
 
+4
+
+Die Bedingungen für das Baurecht sind alle 5 Jahre zu überprüfen und allenfalls anzupassen.
+5
+Für den Heimfall gilt:
+a.
+Bei gewerblicher Nutzung erfolgt in der Regel keine Entschädigung.
+b.
+Bei Wohnnutzung ist eine Entschädigung zu vereinbaren, die einen
+Bruchteil des dannzumaligen Verkehrswertes beträgt.
 § 67
 Neurechtliche Spezialfinanzierungen (§ 67 Abs. 5 FHG)
 1
@@ -1740,6 +1759,166 @@ eingefügt
 
 GS 2020.028
 
+17.11.2020
+
+01.01.2021
+
+§ 28
+
+Titel geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 39 Abs. 5, lit. c.
+
+geändert
+
+GS 2020.092
+
+01.12.2020
+
+01.01.2021
+
+§ 22 Abs. 4
+
+geändert
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+§ 22 Abs. 5
+
+eingefügt
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+§ 39 Abs. 5, lit. f.
+
+geändert
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+§ 39 Abs. 5, lit. g.
+
+eingefügt
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+§ 43
+
+Titel geändert
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+§ 43 Abs. 2
+
+eingefügt
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+§ 47 Abs. 3
+
+eingefügt
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+§ 57 Abs. 2, lit. b.
+
+geändert
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+§ 57 Abs. 3
+
+geändert
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+Anhang I
+
+Inhalt geändert
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+Anhang II
+
+Inhalt geändert
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+Anhang III
+
+Name und Inhalt geändert
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+Anhang V
+
+Name und Inhalt geändert
+
+GS 2020.103
+
+01.12.2020
+
+01.01.2021
+
+Anhang VI
+
+Name geändert
+
+GS 2020.103
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -1879,6 +2058,26 @@ geändert
 
 GS 2018.084
 
+§ 22 Abs. 4
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.103
+
+§ 22 Abs. 5
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.103
+
 § 25 Abs. 1
 
 04.02.2020
@@ -1908,6 +2107,16 @@ GS 2020.013
 geändert
 
 GS 2018.084
+
+§ 28
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+GS 2020.092
 
 § 28 Abs. 1
 
@@ -2109,6 +2318,33 @@ eingefügt
 
 GS 2018.084
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+25
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 39 Abs. 5, lit. c.
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
+
 § 39 Abs. 5, lit. e.
 
 18.12.2018
@@ -2129,6 +2365,26 @@ eingefügt
 
 GS 2018.084
 
+§ 39 Abs. 5, lit. f.
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.103
+
+§ 39 Abs. 5, lit. g.
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.103
+
 § 40 Abs. 2
 
 18.12.2018
@@ -2138,23 +2394,6 @@ GS 2018.084
 eingefügt
 
 GS 2018.084
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-310.11
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 41 Abs. 1, lit. d.
 
@@ -2205,6 +2444,26 @@ GS 2018.084
 eingefügt
 
 GS 2018.084
+
+§ 43
+
+01.12.2020
+
+01.01.2021
+
+Titel geändert
+
+GS 2020.103
+
+§ 43 Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.103
 
 § 44 Abs. 1
 
@@ -2266,6 +2525,36 @@ geändert
 
 GS 2018.084
 
+§ 47 Abs. 3
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.103
+
+§ 57 Abs. 2, lit. b.
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.103
+
+§ 57 Abs. 3
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.103
+
 Anhang I
 
 18.12.2018
@@ -2285,6 +2574,16 @@ Anhang I
 Inhalt geändert
 
 GS 2019.071
+
+Anhang I
+
+01.12.2020
+
+01.01.2021
+
+Inhalt geändert
+
+GS 2020.103
 
 Anhang II
 
@@ -2296,6 +2595,16 @@ Name und Inhalt geändert
 
 GS 2019.071
 
+Anhang II
+
+01.12.2020
+
+01.01.2021
+
+Inhalt geändert
+
+GS 2020.103
+
 Anhang III
 
 18.12.2018
@@ -2306,6 +2615,16 @@ Inhalt geändert
 
 GS 2018.084
 
+Anhang III
+
+01.12.2020
+
+01.01.2021
+
+Name und Inhalt geändert
+
+GS 2020.103
+
 Anhang IV
 
 03.12.2019
@@ -2315,6 +2634,26 @@ Anhang IV
 Name und Inhalt geändert
 
 GS 2019.071
+
+Anhang V
+
+01.12.2020
+
+01.01.2021
+
+Name und Inhalt geändert
+
+GS 2020.103
+
+Anhang VI
+
+01.12.2020
+
+01.01.2021
+
+Name geändert
+
+GS 2020.103
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2362,9 +2701,7 @@ Tierseuchenkasse (neurechtlich: Spezialfinanzierung)
 
 Bau- und Umweltschutzdirektion:
 a.
-Generalsekretariat:
-1.
-Abteilung öffentlicher Verkehr
+Generalsekretariat
 b.
 Tiefbauamt:
 1.
@@ -2383,6 +2720,12 @@ Amt für Raumplanung:
 Kantonale Denkmalpflege
 2.
 Spezialfinanzierung Planungsmehrwertabgabe
+3.
+Abteilung öffentlicher Verkehr
+e.
+Amt für Umweltschutz und Energie:
+1.
+Spezialfinanzierung Wasser
 3
 
 Sicherheitsdirektion:
@@ -2399,21 +2742,30 @@ Generalsekretariat:
 Schulabkommen
 2.
 Projekte im Schulsektor
+3.
+Lehrmittel und Büromaterial
 b.
 BMH Berufsbildung, Mittelschulen und Hochschulen
 1.
-Gymnasien
+Berufsbildung, Mittelschulen und Hochschulen
 2.
-Berufsbildung und Berufsberatung
+Hochschulen
 3.
+Gymnasien
+4.
 Berufsfachschulen
+5
+
+2
 c.
+
 Amt für Volksschulen:
 1.
 Kindergärten, Primar- und Musikschulen
 2.
 Sekundarschulen
-5
+3.
+Sonderschulung
 
 Anhang II: Fonds (§ 8 Abs. 1, § 29 Abs. 1)
 Finanz- und Kirchendirektion:
@@ -2423,7 +2775,9 @@ Statistisches Amt:
 Ausgleichsfonds
 2.
 Härtefonds
-2
+
+1
+
 Bau- und Umweltschutzdirektion:
 a.
 Amt für Umweltschutz und Energie:
@@ -2431,7 +2785,8 @@ Amt für Umweltschutz und Energie:
 Fonds Bundessubventionen für KVA Basel
 2.
 Fonds Trinkwasserschutz
-1
+
+2
 
 Sicherheitsdirektion:
 a.
@@ -2447,6 +2802,14 @@ Sportamt:
 Swisslos-Sportfonds
 
 4
+
+Volkswirtschaft- und Gesundheitsdirektion
+a.
+Amt für Gesundheit
+1.
+Spielsuchtabgabefonds
+
+5
 
 Anhang III: Leistungskatalog der direktionsübergreifenden internen Verrechnungen (Kosten-Leistungsrechnung) (§ 26 Abs. 2)
 Leistung
@@ -2477,6 +2840,7 @@ Polizeiliche Leistungen für Bauinspektorat
 (Baugesuche)
 Verlustscheinbewirtschaftung Steuerbezug
 Nutzung Sporthalle Liestal
+Kosten für Stelleninserate (print-Medien)
 
 Ersteller
 
@@ -2590,12 +2954,15 @@ BUD
 2107
 
 2431
+2104
 
 FKD
 BKSD
+div.
 
 div.
 SID
+FKD
 
 2002
 2301
@@ -2686,8 +3053,7 @@ VGD
 2202-2203
 
 Anhang V: Organisationseinheiten (Profit-Center) mit Vollkostenmodell
-(§ 29 Absatz 3)
-1
+(§ 29 Abs. 3)
 
 Bau- und Umweltschutzdirektion:
 a.
@@ -2695,13 +3061,13 @@ Hochbauamt,
 b.
 Amt für industrielle Betriebe,
 c.
-Tiefbauamt, Strassen
+Tiefbauamt, Strassen,
 d.
 Amt für Umweltschutz und Energie,
 e.
 Bauinspektorat.
 
-2
+1
 
 Sicherheitsdirektion:
 a.
@@ -2709,15 +3075,16 @@ Generalsekretariat,
 b.
 Polizei Basel-Landschaft,
 c.
-Amt für Migration,
+Amt für Migration und Bürgerrecht,
 d.
 Motorfahrzeugkontrolle,
 e.
-Arxhof, Massnahmenzentrum für junge Erwachsene,
+Amt für Justizvollzug,
 f.
 Zivilrechtsverwaltung,
 g.
 Amt für Militär und Bevölkerungsschutz.
+2
 
 Anteil FKD
 
