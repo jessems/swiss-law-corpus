@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convention du 20 mai 1987 relative à un régime de transit commun (avec appendices et prot. add.)"
 lang: "fr"
-version: "2019-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20191204/fr/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20191204-fr-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 28 octobre 1987
 
 Entrée en vigueur le 1<sup>er</sup> janvier 1988
 
-(Etat le 4 décembre 2019)
+(Etat le 1<sup>er</sup> janvier 2021)
 
 La République d’Autriche, la République de Finlande, la République d’Islande, le Royaume de Norvège, le Royaume de Suède, la Confédération suisse <br>(ci-après dénommés «pays de l’AELE»)<br>et<br>la Communauté économique européenne <br>(ci-après dénommée «Communauté»),
 
@@ -88,7 +88,7 @@ Aux fins de la présente convention, on entend par:
 - c) «pays tiers»: tout État qui n’est pas partie contractante à la présente convention;
 - d)[^13] «pays de transit commun»: tout pays, autre qu’un État membre de la Communauté, qui est partie contractante à la présente Convention.
 
-<sup>2.</sup> …[^14]
+<sup>2.</sup> ...[^14]
 
 <sup>3.</sup> Dans l’application des règles énoncées dans la présente convention pour les procédures «T1» ou «T2», les pays de transit commun[^15] et la Communauté et ses États membres ont les mêmes droits et les mêmes obligations.
 
@@ -158,7 +158,7 @@ Les dispositions du paragraphe 1 s’appliquent sans préjudice du droit:
 - a) des parties contractantes de convenir entre elles de renoncer à la garantie pour les opérations T1 ou T2 impliquant uniquement leurs territoires;
 - b)[^34] d’une des parties contractantes de ne pas exiger de garantie pour la partie d’une opération T1 ou T2 entre le bureau de douane de départ et le premier bureau douane de passage.
 
-<sup>3.</sup> …[^35]
+<sup>3.</sup> ...[^35]
 
 ###### Art. 11[^36]
 
@@ -184,7 +184,7 @@ Le bureau de douane de départ considère qu’un moyen de transport et des cont
 
 ###### Art. 12
 
-<sup>1.</sup> et 2. …[^41]
+<sup>1.</sup> et 2. ...[^41]
 
 <sup>3.</sup> Le titulaire du régime ou son représentant habilité est tenu de fournir, à la demande des services nationaux compétents pour les statistiques de transit, tout renseignement se rapportant à la déclaration T1 ou T2 nécessaire à l’élaboration de ces statistiques.[^42]
 
@@ -250,7 +250,7 @@ Elle recommande notamment:
 La commission mixte arrête par voie de décision:
 
 - a) les amendements aux appendices;
-- b)[^47] …
+- b)[^47] ...
 - c) les autres amendements à la présente convention rendus nécessaires par les amendements des appendices;
 - d)[^48] les mesures transitoires[^49] requises en cas d’adhésion de nouveaux États membres à la Communauté;
 - e)[^50] les invitations à adresser à des pays tiers, au sens de l’art. 3, par. 1, point c), en vue de leur adhésion à la présente convention conformément à l’art. 15<sup>bis</sup>.
@@ -2043,10 +2043,10 @@ de l’appendice I
 - 13.2 Une opération de transit peut prendre fin dans un bureau de douane autre que celui prévu dans la déclaration de transit. Ce bureau devient alors le bureau de douane de destination effectif.
 -
   Si le bureau de douane de destination effectif relève d’une partie contractante différente de celle dont relève le bureau de douane déclaré, le bureau de douane effectif fait figurer dans la case «I. Contrôle par le bureau de douane de destination» de la déclaration de transit, en sus des mentions usuelles incombant au bureau de douane de destination, la mention suivante:
-  - – Différences: bureau de douane où les marchandises ont été présentées … (numéro de référence du bureau de douane) – 99203.
+  - – Différences: bureau de douane où les marchandises ont été présentées ... (numéro de référence du bureau de douane) – 99203.
 - 13.3
   Dans le cas visé au point 13.2, deuxième alinéa, de la présente annexe, lorsque la déclaration de transit porte la mention suivante, le bureau de douane de destination effectif garde la marchandise sous son contrôle et ne peut en permettre la disposition pour une autre destination que la partie contractante dont relève le bureau de douane de départ, sans l’autorisation expresse de celui-ci:
-  - – Sortie de l’Union soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> … – 99204.
+  - – Sortie de l’Union soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> ... – 99204.
 - 14. Récépissé
 - Le récépissé peut être établi sur le modèle figurant au verso de l’exemplaire n<sup>o</sup> 5 du DAU ou sur le formulaire prévu à l’annexe B10 de l’appendice III.
 - 15. Renvoi de l’exemplaire n<sup>o</sup> 5 du DAU ou du TAD.
@@ -3527,7 +3527,7 @@ La codification appliquée est la codification ISO alpha-2 définie dans la norm
 
 Les six chiffres du système harmonisé (SH6) doivent être utilisés. Le code des marchandises peut être étendu à huit chiffres pour un usage national.
 
-## 4. …
+## 4. ...
 
 ## 5. Codes emballage
 
@@ -3925,7 +3925,7 @@ Les codes applicables sont les suivants:
 - T2L = Document administratif unique certifiant le statut douanier des marchandises de l’Union.
 - T2LF = Document administratif unique certifiant le statut douanier des marchandises de l’Union dans les échanges entre parties du territoire douanier de l’Union qui appliquent les règles de l’Union relatives à la taxe sur la valeur ajoutée et parties dudit territoire qui ne les appliquent pas.
 - T1 = Déclaration de transit concernant une procédure de transit commun relative à des marchandises non Union.
-- *…… ………………………………………………………………………
+- *...... .................................................................................
 - * tout autre document précédent (an..5)
 
 ## 7. Codes documents/Certificats produits
@@ -4788,62 +4788,62 @@ En outre, lorsque les marchandises ont été chargées sur une semi-remorque et 
 | IS | Önnur sönnun |  |
 | NO | Alternativt bevis |  |
 | TR | Alternatif Kanıt |  |
-| BG | Различия: митническо учреждение, където стоките са представени (наименование и страна) | Différences: marchandises présentées au bureau de douane …….(nom et pays) – 99203 |
-| CS | Nesrovnalosti: úřad, kterému bylo zboží předloženo ……… (název a země) |  |
-| DA | Forskelle: det sted, hvor varerne blev frembudt ……… (navn og land) |  |
-| DE | Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte ……… (Name und Land) |  |
-| EE | Erinevused: asutus, kuhu kaup esitati ……… (nimi ja riik) |  |
-| EL | Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο ……… (΄Ονομα και χώρα) |  |
-| ES | Diferencias: mercancías presentadas en la oficina ……… (nombre y país) |  |
-| FR | Différences: marchandises présentées au bureau de douane ……… (nom et pays) |  |
-| HR | Razlike: Carinarnica kojoj je roba <br>podnesena … (naziv i zemlja) |  |
-| IT | Differenze: ufficio al quale sono state presentate le merci ……… (nome e paese) |  |
+| BG | Различия: митническо учреждение, където стоките са представени (наименование и страна) | Différences: marchandises présentées au bureau de douane .......(nom et pays) – 99203 |
+| CS | Nesrovnalosti: úřad, kterému bylo zboží předloženo ......... (název a země) |  |
+| DA | Forskelle: det sted, hvor varerne blev frembudt ......... (navn og land) |  |
+| DE | Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte ......... (Name und Land) |  |
+| EE | Erinevused: asutus, kuhu kaup esitati ......... (nimi ja riik) |  |
+| EL | Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο ......... (΄Ονομα και χώρα) |  |
+| ES | Diferencias: mercancías presentadas en la oficina ......... (nombre y país) |  |
+| FR | Différences: marchandises présentées au bureau de douane ......... (nom et pays) |  |
+| HR | Razlike: Carinarnica kojoj je roba <br>podnesena ... (naziv i zemlja) |  |
+| IT | Differenze: ufficio al quale sono state presentate le merci ......... (nome e paese) |  |
 | LV | Atšķirības: muitas iestāde, kurā preces tika uzrādītas (nosaukums un valsts) |  |
 | LT | Skirtumai: įstaiga, kuriai pateiktos prekės (pavadinimas ir valstybė) |  |
-| HU | Eltérések: hivatal, ahol az áruk bemutatása megtörtént ……… (név és ország) |  |
-| MK | Разлики: Испостава каде стоките се ставени на увид …… (назив и земја) |  |
+| HU | Eltérések: hivatal, ahol az áruk bemutatása megtörtént ......... (név és ország) |  |
+| MK | Разлики: Испостава каде стоките се ставени на увид ...... (назив и земја) |  |
 | MT | Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż) |  |
-| NL | Verschillen: kantoor waar de goederen zijn aangebracht ……… (naam en land) |  |
-| PL | Niezgodności: urząd w którym przedstawiono towar ……… (nazwa i kraj) |  |
-| PT | Diferenças: mercadorias apresentadas na estãncia ……… (nome e país) |  |
-| RO | Diferenţe: mărfuri prezentate la biroul vamal ……… (nume şi ţara) ò |  |
-| RS | Разлике: царински орган којем је предата роба …… (назив и земља) |  |
-| SL | Razlike: urad, pri katerem je bilo blago predloženo ……… (naziv in država) |  |
-| SK | Nezrovnalosti: úrad, ktorému bol tovar dodaný ……… (názov a krajina) |  |
-| FI | Muutos: toimipaikka, jossa tavarat esitetty ……… (nimi ja maa) |  |
-| SV | Avvikelse: tullkontor där varorna <br>anmäldes ……… (namn och land) |  |
-| EN | Differences: office where goods were presented ……… (name and country) |  |
-| IS | Breying: tollstjóraskrifstofa þar sem vörum var framvísað ……… (nafn og land) |  |
-| NO | Forskjell: det tollsted hvor varene ble fremlagt ……… (navn og land) |  |
-| TR | Değişiklikler: Eşyanın sunulduğu idare ……… (adı ve ülkesi) |  |
-| BG | Излизането от ............... подлежи на ограничения или такси съгласно Регламент/Директива/Решение № …, | Sortie de ……… soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n° … – 99204 |
-| CS | Výstup ze ……… podléhá omezením nebo dávkám podle nařízení/<br>směrnice/rozhodnutí č … |  |
-| DA | Udpassage fra ……… undergivet restriktioner eller afgifter i henhold til forordning/direktiv/afgørelse nr. … |  |
-| DE | Ausgang aus ……… – gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen |  |
-| EE | Väljumine ……… on aluseks piirangutele ja/või maksudele vastavalt määrusele/direktiivile/otsusele nr. … |  |
-| EL | Η έξοδος από ……… υποβάλλεται σε περιοριορισμούς ή σε επιβαρύνσεις από τον Κανονισμό/την Οδηγία/την Απόφαση αριθ. … |  |
-| ES | Salida de ……… sometida a restricciones o imposiciones en virtud del (de la) Reglamento/Directiva/Decisión no … |  |
-| FR | Sortie de ……… soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n° … |  |
-| HR | Izlaz iz … podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/Odluke br. … |  |
-| IT | Uscita dalla ……… soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/direttiva/decisione n. … |  |
-| LV | Izvešana no ………, piemērojot ierobežojumus vai maksājumus saskaņā ar Regulu/Direktīvu/Lēmumu No …, |  |
-| LT | Išvežimui iš ……… taikomi apribojimai arba mokesčiai, nustatytiReglamentu/Direktyva/Sprendimu Nr. …, |  |
-| HU | A kilépés ……… területéről a … rendelet/irányelv/határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esik |  |
-| MK | Излез од …………предмет на ограничувања или давачки согласно Уредба/Директива/Решение № ……. |  |
-| MT | Ħruġ mill-……… suġġett għall-restrizzjonijiet jew ħlasijiet taħt Regola/Direttiva/Deċiżjoni Nru… |  |
-| NL | Bij uitgang uit de ……… zijn de beperkingen of heffingen van Verordening/<br>Richtlijn/Besluit nr. … van toepassing |  |
-| PL | Wyprowadzenie z……… podlega <br>ograniczeniom lub opłatom zgodnie z <br>ozporządzeniem/dyrektywą/decyzją nr … |  |
-| PT | Saída da ……… sujeita a restrições <br>ou a imposições pelo(a) Regulamento/<br>Directiva/Decisão n.° … |  |
-| RO | Ieşire din ……… supusă restricţiilor sau impunerilor în temeiul Regulamentului/Directivei/Deciziei nr … |  |
-| RS | Излаз из …………… подлеже ограничењима или дажбинама на основу Уредбе/Директиве/Одлуке бр... |  |
-| SL | Iznos iz ……… zavezan omejitvam ali obveznim dajatvam na podlagi uredbe/direktive/odločbe št … |  |
-| SK | Výstup z……… podlieha obmedzeniam alebo platbám podľa nariadenia/smernice/rozhodnutia č …." |  |
-| FI | ……… vientiin sovelletaan asetuksen/<br>direktiivin ./päätöksen N:o … mukaisia rajoituksia tai maksuja |  |
-| SV | Utförsel från ……… underkastad restriktioner eller avgifter i enlighet med förordning/direktiv/beslut nr … |  |
-| EN | Exit from ……… subject to restrictions <br>or charges under Regulation/Directive/<br>Decision No … |  |
-| IS | Útflutningur frá ……… háð takmörkunum eða gjöldum samkvæmt reglugerð/<br>fyrirmælum/ákvörðun nr. … |  |
-| NO | Utførsel fra ……… underlagt restriksjoner eller avgifter i henhold til forordning/direktiv/vedtak nr. … |  |
-| TR | Eşyanın ………’dan çıkışı .…. No.lu Tüzük/Direktif/Karar kapsamında kısıtlamalara veya mali yükümlülüklere tabidir |  |
+| NL | Verschillen: kantoor waar de goederen zijn aangebracht ......... (naam en land) |  |
+| PL | Niezgodności: urząd w którym przedstawiono towar ......... (nazwa i kraj) |  |
+| PT | Diferenças: mercadorias apresentadas na estãncia ......... (nome e país) |  |
+| RO | Diferenţe: mărfuri prezentate la biroul vamal ......... (nume şi ţara) ò |  |
+| RS | Разлике: царински орган којем је предата роба ...... (назив и земља) |  |
+| SL | Razlike: urad, pri katerem je bilo blago predloženo ......... (naziv in država) |  |
+| SK | Nezrovnalosti: úrad, ktorému bol tovar dodaný ......... (názov a krajina) |  |
+| FI | Muutos: toimipaikka, jossa tavarat esitetty ......... (nimi ja maa) |  |
+| SV | Avvikelse: tullkontor där varorna <br>anmäldes ......... (namn och land) |  |
+| EN | Differences: office where goods were presented ......... (name and country) |  |
+| IS | Breying: tollstjóraskrifstofa þar sem vörum var framvísað ......... (nafn og land) |  |
+| NO | Forskjell: det tollsted hvor varene ble fremlagt ......... (navn og land) |  |
+| TR | Değişiklikler: Eşyanın sunulduğu idare ......... (adı ve ülkesi) |  |
+| BG | Излизането от ............... подлежи на ограничения или такси съгласно Регламент/Директива/Решение № ..., | Sortie de ......... soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n° ... – 99204 |
+| CS | Výstup ze ......... podléhá omezením nebo dávkám podle nařízení/<br>směrnice/rozhodnutí č ... |  |
+| DA | Udpassage fra ......... undergivet restriktioner eller afgifter i henhold til forordning/direktiv/afgørelse nr. ... |  |
+| DE | Ausgang aus ......... – gemäss Verordnung/Richtlinie/Beschluss Nr. ... Beschränkungen oder Abgaben unterworfen |  |
+| EE | Väljumine ......... on aluseks piirangutele ja/või maksudele vastavalt määrusele/direktiivile/otsusele nr. ... |  |
+| EL | Η έξοδος από ......... υποβάλλεται σε περιοριορισμούς ή σε επιβαρύνσεις από τον Κανονισμό/την Οδηγία/την Απόφαση αριθ. ... |  |
+| ES | Salida de ......... sometida a restricciones o imposiciones en virtud del (de la) Reglamento/Directiva/Decisión no ... |  |
+| FR | Sortie de ......... soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n° ... |  |
+| HR | Izlaz iz ... podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/Odluke br. ... |  |
+| IT | Uscita dalla ......... soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/direttiva/decisione n. ... |  |
+| LV | Izvešana no ........., piemērojot ierobežojumus vai maksājumus saskaņā ar Regulu/Direktīvu/Lēmumu No ..., |  |
+| LT | Išvežimui iš ......... taikomi apribojimai arba mokesčiai, nustatytiReglamentu/Direktyva/Sprendimu Nr. ..., |  |
+| HU | A kilépés ......... területéről a ... rendelet/irányelv/határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esik |  |
+| MK | Излез од ............предмет на ограничувања или давачки согласно Уредба/Директива/Решение № ....... |  |
+| MT | Ħruġ mill-......... suġġett għall-restrizzjonijiet jew ħlasijiet taħt Regola/Direttiva/Deċiżjoni Nru... |  |
+| NL | Bij uitgang uit de ......... zijn de beperkingen of heffingen van Verordening/<br>Richtlijn/Besluit nr. ... van toepassing |  |
+| PL | Wyprowadzenie z......... podlega <br>ograniczeniom lub opłatom zgodnie z <br>ozporządzeniem/dyrektywą/decyzją nr ... |  |
+| PT | Saída da ......... sujeita a restrições <br>ou a imposições pelo(a) Regulamento/<br>Directiva/Decisão n.° ... |  |
+| RO | Ieşire din ......... supusă restricţiilor sau impunerilor în temeiul Regulamentului/Directivei/Deciziei nr ... |  |
+| RS | Излаз из ............... подлеже ограничењима или дажбинама на основу Уредбе/Директиве/Одлуке бр... |  |
+| SL | Iznos iz ......... zavezan omejitvam ali obveznim dajatvam na podlagi uredbe/direktive/odločbe št ... |  |
+| SK | Výstup z......... podlieha obmedzeniam alebo platbám podľa nariadenia/smernice/rozhodnutia č ...." |  |
+| FI | ......... vientiin sovelletaan asetuksen/<br>direktiivin ./päätöksen N:o ... mukaisia rajoituksia tai maksuja |  |
+| SV | Utförsel från ......... underkastad restriktioner eller avgifter i enlighet med förordning/direktiv/beslut nr ... |  |
+| EN | Exit from ......... subject to restrictions <br>or charges under Regulation/Directive/<br>Decision No ... |  |
+| IS | Útflutningur frá ......... háð takmörkunum eða gjöldum samkvæmt reglugerð/<br>fyrirmælum/ákvörðun nr. ... |  |
+| NO | Utførsel fra ......... underlagt restriksjoner eller avgifter i henhold til forordning/direktiv/vedtak nr. ... |  |
+| TR | Eşyanın .........’dan çıkışı ..... No.lu Tüzük/Direktif/Karar kapsamında kısıtlamalara veya mali yükümlülüklere tabidir |  |
 | BG | Одобрен изпращач | Expéditeur agréé – 99206 |
 | CS | Schválený odesílatel |  |
 | DA | Godkendt afsender |  |
@@ -5108,12 +5108,12 @@ Annexe B8 de l’appendice III
 
 # TC10 – AVIS DE PASSAGE
 
-| TC 10 – AVIS DE PASSAGE Identification du moyen de transport…. |  |  |
+| TC 10 – AVIS DE PASSAGE Identification du moyen de transport.... |  |  |
 |---|---|---|
 | DECLARATION DE TRANSIT |  | NUMERO DE REFERENCE DU BUREAU DE DOUANE DE PASSAGE PREVU |
 | Nature (T1, T2 ou T2F) et numéro | Numéro de référence du bureau de douane de départ |  |
 |  |  | RESERVE À L’ADMINISTRATION |
-|  |  | Date de transit …………………………… …………………………… (Signature) Cachet officiel |
+|  |  | Date de transit ................................. ................................. (Signature) Cachet officiel |
 
 Annexe B9 de l’appendice III
 
@@ -5132,7 +5132,7 @@ Annexe B10 de l’appendice III
 
 # TC 11 – RECEPISSE
 
-| TC 11 – RECEPISSE Le bureau de douane de destination situé à ………… (lieu, nom et numéro de référence) certifie que la déclaration de transit T1, T2, T2F<sup>(1)</sup> enregistrée le ……………… (jj/mm/aa) sous le n<sup>o</sup> ……………… (MRN<sup>(2)</sup>) par le bureau de douane de départ situé à ………………………… (lieu, nom et numéro de référence) lui a été remis. [Bild] Fait à ……………, le …………… (jj/mm/aa) …………………………………………………… (Signature) <sup>(1)</sup> Biffer les mentions inutiles.<sup>(2)</sup> En cas de panne temporaire du système de transit électronique, veuillez indiquer un numéro utilisé dans le cadre du PCA. |
+| TC 11 – RECEPISSE Le bureau de douane de destination situé à ............ (lieu, nom et numéro de référence) certifie que la déclaration de transit T1, T2, T2F<sup>(1)</sup> enregistrée le .................. (jj/mm/aa) sous le n<sup>o</sup> .................. (MRN<sup>(2)</sup>) par le bureau de douane de départ situé à .............................. (lieu, nom et numéro de référence) lui a été remis. [Bild] Fait à ..............., le ............... (jj/mm/aa) ............................................................ (Signature) <sup>(1)</sup> Biffer les mentions inutiles.<sup>(2)</sup> En cas de panne temporaire du système de transit électronique, veuillez indiquer un numéro utilisé dans le cadre du PCA. |
 |---|
 
 Annexe B11 de l’appendice III
@@ -5145,25 +5145,25 @@ Annexe B11 de l’appendice III
 
 Annexe C1 de l’appendice III
 
-# Engagement de la caution – Garantie isolée
+# Engagement de la caution – garantie isolée
 
-**I. Engagement de la caution**
+## I. Engagement de la caution
 
 1. Le (la) soussigné(e) (1)
 
-domicilié(e) à (2)
+domicilié à (2)
 
 se rend caution solidaire au bureau de garantie de
 
 à concurrence d’un montant maximal de
 
-envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, de la République de Croatie, du Royaume d’Espagne, de la République française, de l’Irlande, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède et du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord) et la République d’Islande, la République de Macédoine du Nord, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie (3), la Principauté d’Andorre et la République de Saint-Marin (4), pour tout montant pour lequel la personne constituant la présente garantie (5):
+envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, de la République de Croatie, du Royaume d’Espagne, de la République française, de l’Irlande, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède) et la République d’Islande, l’ancienne République yougoslave de Macédoine, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie, le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (3), la Principauté d’Andorre et la République de Saint-Marin (4) pour tout montant pour lequel la personne constituant la présente garantie (5):
 
-est ou deviendrait débiteur envers les pays précités tant en principal et additionnel que pour frais et accessoires, au titre de la dette constituée des droits et des autres impositions (6), en ce qui concerne les marchandises décrites ci-dessous faisant l’objet de l’opération douanière suivante (7):
+est ou deviendrait débiteur envers les pays précités, au titre de la dette constituée des droits et des autres impositions (6), en ce qui concerne les marchandises décrites ci-dessous faisant l’objet de l’opération douanière suivante (7):
 
 Désignation des marchandises:
 
-2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au point 1, le paiement des sommes demandées, sans pouvoir le différer au-delà d’un délai de trente jours à compter de la date de la demande, à moins qu’il (elle) ou toute autre personne intéressée n’établisse avant l’expiration de ce délai, à la satisfaction des autorités douanières que le régime particulier, autre que le régime de la destination particulière, a été apuré, que la surveillance douanière des marchandises à destination particulière ou le dépôt temporaire ont pris fin de manière appropriée ou, dans le cas des opérations autres que les régimes particuliers et le dépôt temporaire, que la situation des marchandises a été régularisée.
+2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au point 1, le paiement des sommes demandées, sans pouvoir le différer au-delà d’un délai de trente jours à compter de la date de la demande, à moins qu’il (elle) ou toute autre personne intéressée n’établisse avant l’expiration de ce délai, à la satisfaction des autorités douanières, que le régime particulier, autre que le régime de la destination particulière, a été apuré, que la surveillance douanière des marchandises à destination particulière ou le dépôt temporaire ont pris fin de manière appropriée ou, dans le cas des opérations autres que les régimes particuliers et le dépôt temporaire, que la situation des marchandises a été régularisée.
 
 Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et pour toutes raisons reconnues valables, proroger au-delà du délai de trente jours, à compter de la date de la demande de paiement, le délai dans lequel le (la) soussigné(e) est tenu(e) d’effectuer le paiement des sommes demandées. Les frais résultant de l’octroi de ce délai supplémentaire, notamment les intérêts, doivent être calculés de telle façon que leur montant soit équivalent à celui qui serait exigé à cet effet sur le marché monétaire et financier national.
 
@@ -5171,8 +5171,8 @@ Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et p
 
 4. Aux fins du présent engagement, le (la) soussigné(e) fait élection de domicile (8) dans chacun des pays visés au point 1, à:
 
-| Pays |  | Nom et prénom ou raison sociale et adresse complète |
-|---|---|---|
+| Pays | Nom et prénom ou raison sociale et adresse complète |
+|---|---|
 
 Le (la) soussigné(e) reconnaît que toutes correspondances, significations et plus généralement toutes formalités ou procédures relatives au présent engagement adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et dûment remises à lui-même (elle-même).
 
@@ -5184,20 +5184,20 @@ Fait à , le
 
 (Signature) (9)
 
-**II. Approbation du bureau de garantie**
+## II. Approbation du bureau de garantie
 
 Bureau de garantie
 
-Engagement de la caution approuvé le …………… pour couvrir l’opération douanière ayant donné lieu à la déclaration en douane/déclaration de dépôt temporaire n<sup>o</sup> …………… du ……………(10).
+Engagement de la caution approuvé le pour couvrir l’opération douanière ayant donné lieu à la déclaration en douane/déclaration de dépôt temporaire <br>n<sup>o</sup> du (10)
 
 (cachet et signature)
 
-- (1) Nom et prénom ou raison sociale
-- (2) Adresse complète
-- (3) Supprimer le nom/les noms de l’État/des États sur le territoire duquel/desquels la garantie ne peut pas être utilisée.
+- (1) Nom et prénom ou raison sociale.
+- (2) Adresse complète.
+- (3) Supprimer le nom/les noms de l’État/des États sur le territoire duquel/<br> desquels la garantie ne peut pas être utilisée.
 - (4) Les références à la Principauté d’Andorre et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit de l’Union.
-- (5) Nom et prénom ou raison sociale et adresse complète de la personne constituant la garantie
-- (6) S’applique en ce qui concerne les autres impositions dues en rapport avec l’importation ou l’exportation des marchandises lorsque la garantie est utilisée aux fins du placement de marchandises sous le régime du transit de l’Union/commun ou susceptible d’être utilisée dans plusieurs États membres.
+- (5) Les références à la Principauté d’Andorre et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit de l’Union.
+- (6) S’applique en ce qui concerne les impositions dues en rapport avec l’importation ou l’exportation des marchandises lorsque la garantie est utilisée aux fins du placement de marchandises sous le régime du transit de l’Union/commun ou susceptible d’être utilisée dans plusieurs États membres.
 - (7)
   Indiquer l’une des opérations douanières suivantes:
   - a) dépôt temporaire;
@@ -5207,20 +5207,20 @@ Engagement de la caution approuvé le …………… pour couvrir l’opératio
   - e) régime du perfectionnement actif;
   - f) régime de la destination particulière;
   - g) mise en libre pratique dans le cadre d’une déclaration en douane normale sans report de paiement;
-  - h) mise en libre pratique dans le cadre d’une déclaration en douane normale avec report de paiement;
-  - i) mise en libre pratique dans le cadre d’une déclaration en douane présentée conformément à l’art. 166 du règlement (UE) n<sup>o</sup> 952/2013 du Parlement européen et du Conseil du 9 octobre 2013 établissant le code des douanes de l’Union (JO UE L 269 du 10.10.2013, p. 1);
-  - j) mise en libre pratique dans le cadre d’une déclaration en douane présentée conformément à l’art. 182 du règlement (UE) n<sup>o</sup> 952/2013;
+  - h) mise en libre pratique dans le cadre d’une déclaration normale avec report de paiement;
+  - i) mise en libre pratique dans le cadre d’une déclaration en douane présentée conformément à l’art. 166 du règlement (UE) n<sup>o</sup> 952/2013 du Parlement européen et du Conseil du 9 octobre 2013 établissant le code des douanes de l’Union (JO L 269 du 10.10.2013, p. 1);
+  - j) mise en libre pratique au titre d’une déclaration en douane déposée conformément à l’art. 182 du règlement (UE) n<sup>o</sup> 952/2013;
   - k) régime d’admission temporaire en exonération partielle des droits à l’importation;
   - l) autre – Préciser le type d’opération.
-- (8) Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes communications qui lui sont destinées et les engagements prévus au point 4, deuxième et quatrième alinéas, doivent être stipulés mutatis mutandis. Les juridictions respectives des lieux de domicile de la caution et des mandataires sont compétentes pour connaître des litiges concernant le présent cautionnement.
-- (9) Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à titre de caution pour le montant de …» (le montant doit être indiqué en toutes lettres).
+- (8) Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation du pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toute communication qui lui est destinée et les engagements prévus au point 4, deuxième et quatrième alinéas, doivent être stipulés mutatis mutandis. Les juridictions respectives des lieux de domicile de la caution ou de ses mandataires sont compétentes pour connaître des litiges concernant le présent cautionnement.
+- (9) Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à titre de caution pour le montant de ...» (le montant doit être indiqué en toutes lettres).
 - (10) À compléter par le bureau dans lequel les marchandises ont été placées sous le régime ou étaient en dépôt temporaire.
 
 Annexe C2 de l’appendice III
 
-# Engagement de la caution – Garantie isolée par titres
+# Engagement de la caution – garantie isolée par titres
 
-**I. Engagement de la caution**
+## I. Engagement de la caution
 
 1. Le (la) soussigné(e) (1)
 
@@ -5228,7 +5228,7 @@ domicilié(e) à (2)
 
 se rend caution solidaire au bureau de garantie de
 
-envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, de la République de Croatie, du Royaume d’Espagne, de la République française, de l’Irlande, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède et du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord) et la République d’Islande, la République de Macédoine du Nord, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie, la Principauté d’Andorre et la République de Saint-Marin (3), pour tout montant pour lequel le titulaire du régime constituant la présente garantie est ou deviendrait débiteur envers les pays précités, au titre de la dette constituée des droits et des autres impositions, en ce qui concerne l’importation ou l’exportation de marchandises placées sous le régime du transit commun ou de l’Union, pour lesquelles le (la) soussigné(e) s’est engagé à émettre des titres de garantie isolée d’un montant maximal de 10 000 EUR par titre.
+envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, de la République de Croatie, du Royaume d’Espagne, de la République française, de l’Irlande, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la République de Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède) et la République d’Islande, l’ancienne République yougoslave de Macédoine, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie, le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, la Principauté d’Andorre et la République de Saint-Marin (3), pour tout montant pour lequel le titulaire du régime constituant la présente garantie est ou deviendrait débiteur envers les pays précités, au titre de la dette constituée des droits et des autres impositions, en ce qui concerne l’importation ou l’exportation de marchandises placées sous le régime du transit commun ou de l’Union, pour lesquelles le (la) soussigné(e) s’est engagé(e) à émettre des titres de garantie isolée d’un montant maximal de 10 000 EUR par titre.
 
 2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au point 1, le paiement des sommes demandées à concurrence d’un montant maximal de 10 000 EUR par titre de garantie isolée, sans pouvoir le différer au-delà d’un délai de trente jours à compter de la date de la demande, à moins qu’il (elle) ou toute autre personne intéressée n’établisse avant l’expiration de ce délai, à la satisfaction des autorités douanières, que l’opération a été apurée.
 
@@ -5238,8 +5238,8 @@ Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et p
 
 4. Aux fins du présent engagement, le (la) soussigné(e) fait élection de domicile (4) dans chacun des pays visés au point 1, à:
 
-| Pays |  | Nom et prénom ou raison sociale et adresse complète |
-|---|---|---|
+| Pays | Nom et prénom ou raison sociale et adresse complète |
+|---|---|
 
 Le (la) soussigné(e) reconnaît que toutes correspondances, significations et plus généralement toutes formalités ou procédures relatives au présent engagement adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et dûment remises à lui-même (elle-même).
 
@@ -5247,22 +5247,22 @@ Le (la) soussigné(e) reconnaît la compétence des juridictions respectives des
 
 Le (la) soussigné(e) s’engage à maintenir l’élection de domicile ou, s’il (si elle) est conduit(e) à modifier l’un ou plusieurs des domiciles élus, à en informer au préalable le bureau de garantie.
 
-Fait à, , le
+Fait à , le
 
 (Signature) (5)
 
-**II. Approbation du bureau de garantie**
+## II. Approbation du bureau de garantie
 
 Bureau de garantie
 
 Engagement de la caution approuvé le
 
-(Cachet et signature)
+(cachet et signature)
 
-- (1) Nom et prénom ou raison sociale
-- (2) Adresse complète
+- (1) Nom et prénom ou raison sociale.
+- (2) Adresse complète.
 - (3) Les références à la Principauté d’Andorre et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit de l’Union.
-- (4) Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes communications qui lui sont destinées et les engagements prévus au point 4, deuxième et quatrième alinéas, doivent être stipulés mutatis mutandis. Les juridictions respectives des lieux de domicile de la caution et des mandataires sont compétentes pour connaître des litiges concernant le présent cautionnement.
+- (4) Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation du pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toute communication qui lui est destinée et les engagements prévus au point 4, deuxième et quatrième alinéas, doivent être stipulés *mutatis mutandis*. Les juridictions respectives des lieux de domicile de la caution ou de ses mandataires sont compétentes pour connaître des litiges concernant le présent cautionnement.
 - (5) Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à titre de caution».
 
 Annexe C3 de l’appendice III
@@ -5289,7 +5289,7 @@ Annexe C4 de l’appendice III
 
 # Engagement de la caution – garantie globale
 
-**I. Engagement de la caution**
+## I. Engagement de la caution
 
 1. Le (la) soussigné(e) (1)
 
@@ -5299,37 +5299,37 @@ se rend caution solidaire au bureau de garantie de
 
 à concurrence d’un montant maximal de
 
-envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de l’Irlande, de la République hellénique, du Royaume d’Espagne, de la République française, de la République de Croatie, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède, et du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord) et la République d’Islande, la République de Macédoine du Nord, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie (3), la Principauté d’Andorre et la République de Saint-Marin, (4) pour tout montant pour lequel la personne constituant la présente garantie (5):
+envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de l’Irlande, de la République hellénique, du Royaume d’Espagne, de la République française, de la République de Croatie, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède) et la République d’Islande, l’ancienne République yougoslave de Macédoine, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie, le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (3) la Principauté d’Andorre et la République de Saint-Marin (4), pour tout montant pour lequel la personne constituant la présente garantie (5)
 
-est ou deviendrait débiteur envers les pays précités tant en principal et additionnel que pour frais et accessoires, au titre de la dette constituée des droits et des autres impositions (6) susceptible de naître et/ou ayant pris naissance en ce qui concerne les marchandises faisant l’objet des opérations douanières mentionnées au point 1bis et/ou 1ter.
+est ou deviendrait débiteur envers les pays précités, au titre de la dette constituée des droits et des autres impositions (6) susceptible de naître et/ou ayant pris naissance en ce qui concerne les marchandises faisant l’objet des opérations douanières mentionnées au point 1bis et/ou 1ter.
 
-Le montant maximal de la garantie se compose d’un montant de:
+Le montant maximal de la garantie se compose d’un montant de
 
-- a) représentant 100/50/30 % (7) de la partie du montant de référence correspondant à un montant destiné à couvrir des dettes douanières et d’autres impositions susceptibles de naître, équivalent à la somme des montants figurant au point 1bis,
+- a) représentant 100/50/30 % (7) de la partie du montant de référence correspondant à un montant destiné à couvrir des dettes douanières et d’autres impositions susceptibles de naître, équivalent à la somme des montants figurant au point 1bis;
 - et
-- b) représentant 100/30 % (8) de la partie du montant de référence correspondant à un montant destiné à couvrir des dettes douanières et d’autres impositions ayant pris naissance, équivalent à la somme des montants figurant au point 1ter,
+- b) représentant 100/30 % (7) de la partie du montant de référence correspondant à un montant destiné à couvrir des dettes douanières et d’autres impositions ayant pris naissance, équivalent à la somme des montants figurant au point 1ter,
 
-1bis. Les montants qui constituent le montant de référence correspondant à un montant destiné à couvrir les dettes douanières et, le cas échéant, d’autres impositions susceptibles de naître sont indiqués ci-après pour chacune des finalités énumérées ci-dessous (9):
+1bis. Les montants qui constituent le montant de référence correspondant à un montant destiné à couvrir les dettes douanières et, le cas échéant, d’autres impositions susceptibles de naître sont indiqués ci-après pour chacune des finalités énumérées ci-dessous (8):
 
-- a) dépôt temporaire – …;
-- b) régime du transit de l’Union/régime de transit commun – …;
-- c) régime de l’entrepôt douanier – …;
-- d) régime d’admission temporaire en exonération totale des droits à l’importation – …;
-- e) régime du perfectionnement actif – …;
-- f) régime de la destination particulière – …;
-- g) autre (préciser le type d’opération) – ….
+- a) dépôt temporaire – ...;
+- b) régime du transit de l’Union/régime de transit commun – ...;
+- c) régime de l’entrepôt douanier – ...;
+- d) régime d’admission temporaire en exonération totale des droits à l’importation – ...;
+- e) régime du perfectionnement actif – ...;
+- f) régime de la destination particulière – ...;
+- g) autre (préciser le type d’opération) – ...
 
-1ter. Les montants qui constituent le montant de référence correspondant à un montant destiné à couvrir les dettes douanières et, le cas échéant, d’autres impositions ayant pris naissance sont indiqués ci-après pour chacune des finalités énumérées ci-dessous(10):
+1ter. Les montants qui constituent le montant de référence correspondant à un montant destiné à couvrir les dettes douanières et, le cas échéant, d’autres impositions ayant pris naissance sont indiqués ci-après pour chacune des finalités énumérées ci-dessous (8):
 
-- a) mise en libre pratique dans le cadre d’une déclaration en douane normale sans report de paiement – …,
-- b) mise en libre pratique dans le cadre d’une déclaration en douane normale avec report de paiement – …,
-- c) mise en libre pratique dans le cadre d’une déclaration en douane présentée conformément à l’art. 166 du règlement (UE) n<sup>o</sup> 952/2013: …,
-- d) mise en libre pratique dans le cadre d’une déclaration en douane présentée conformément à l’art. 182 du règlement (UE) n<sup>o</sup> 952/2013: …,
-- e) régime d’admission temporaire en exonération partielle des droits à l’importation – …,
-- f) régime de la destination particulière – … (11),
-- g) autre (préciser le type d’opération) – ….
+- a) mise en libre pratique dans le cadre d’une déclaration en douane normale sans report de paiement – ...;
+- b) mise en libre pratique dans le cadre d’une déclaration en douane normale avec report de paiement – ...;
+- c) mise en libre pratique dans le cadre d’une déclaration en douane présentée conformément à l’art. 166 du règlement (UE) n<sup>o</sup> 952/2013 du Parlement européen et du Conseil du 9 octobre 2013 établissant le code des douanes de l’Union – ...;
+- d) mise en libre pratique dans le cadre d’une déclaration en douane présentée conformément à l’art. 182 du règlement (UE) n<sup>o</sup> 952/2013 du Parlement européen et du Conseil du 9 octobre 2013 établissant le code des douanes de l’Union – ...;
+- e) régime d’admission temporaire en exonération partielle des droits à l’importation – ...;
+- f) régime de la destination particulière – ... (9),
+- g) autre (préciser le type d’opération) – ...
 
-2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au point 1, le paiement des sommes demandées à concurrence du montant maximal susmentionné, sans pouvoir le différer au-delà d’un délai de trente jours à compter de la date de la demande, à moins qu’il (elle) ou toute autre personne intéressée n’établisse avant l’expiration de ce délai, à la satisfaction des autorités douanières que le régime particulier, autre que le régime de la destination particulière, a été apuré, que la surveillance douanière des marchandises à destination particulière ou le dépôt temporaire ont pris fin de manière appropriée ou, dans le cas des opérations autres que les régimes particuliers, que la situation des marchandises a été régularisée.
+2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au point 1, le paiement des sommes demandées à concurrence du montant maximal susmentionné, sans pouvoir le différer au-delà d’un délai de trente jours à compter de la date de la demande, à moins qu’il (elle) ou toute autre personne intéressée n’établisse avant l’expiration de ce délai, à la satisfaction des autorités douanières, que le régime particulier, autre que le régime de la destination particulière, a été apuré, que la surveillance douanière des marchandises à destination particulière ou le dépôt temporaire ont pris fin de manière appropriée ou, dans le cas des opérations autres que les régimes particuliers, que la situation des marchandises a été régularisée.
 
 Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et pour toutes raisons reconnues valables, proroger au-delà du délai de trente jours, à compter de la date de la demande de paiement, le délai dans lequel le (la) soussigné(e) est tenu(e) d’effectuer le paiement des sommes demandées. Les frais résultant de l’octroi de ce délai supplémentaire, notamment les intérêts, doivent être calculés de telle façon que leur montant soit équivalent à celui qui serait exigé à cet effet sur le marché monétaire et financier national.
 
@@ -5337,10 +5337,10 @@ Ce montant ne peut être diminué des sommes déjà payées en vertu du présent
 
 3. Le présent engagement est valable à compter du jour de son approbation par le bureau de garantie. Le (la) soussigné(e) reste responsable du paiement de la dette née au cours de l’opération douanière, couverte par le présent engagement, ayant débuté avant la date de prise d’effet d’une révocation ou d’une résiliation de l’acte de cautionnement, même si le paiement en est exigé ultérieurement.
 
-4. Aux fins du présent engagement, le (la) soussigné(e) fait élection de domicile (12) dans chacun des pays visés au point 1, à:
+4. Aux fins du présent engagement, le (la) soussigné(e) fait élection de domicile (10) dans chacun des pays visés au point 1, à:
 
-| Pays |  | Nom et prénom ou raison sociale et adresse complète |
-|---|---|---|
+| Pays | Nom et prénom ou raison sociale et adresse complète |
+|---|---|
 
 Le (la) soussigné(e) reconnaît que toutes correspondances, significations et plus généralement toutes formalités ou procédures relatives au présent engagement adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et dûment remises à lui-même (elle-même).
 
@@ -5350,29 +5350,27 @@ Le (la) soussigné(e) s’engage à maintenir l’élection de domicile ou, s’
 
 Fait à, , le
 
-(Signature) (13)
+(Signature) (11)
 
-**II. Approbation du bureau de garantie**
+## II. Approbation du bureau de garantie
 
 Bureau de garantie
 
 Engagement de la caution accepté le
 
-(Cachet et signature)
+(cachet et signature)
 
-- (1) Nom et prénom ou raison sociale
-- (2) Adresse complète
+- (1) Nom et prénom ou raison sociale.
+- (2) Adresse complète.
 - (3) Supprimer le nom/les noms du/des pays sur le territoire duquel/desquels la garantie ne peut pas être utilisée.
 - (4) Les références à la Principauté d’Andorre et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit de l’Union.
 - (5) Nom et prénom ou raison sociale et adresse complète de la personne constituant la garantie.
-- (6) S’applique en ce qui concerne les autres impositions dues en rapport avec l’importation ou l’exportation des marchandises lorsque la garantie est utilisée aux fins du placement de marchandises sous le régime du transit de l’Union/commun ou susceptible d’être utilisée dans plusieurs États membres ou une seule partie contractante.
+- (6) S’applique en ce qui concerne les autres impositions dues en rapport avec l’importation ou l’exportation des marchandises lorsque la garantie est utilisée aux fins du placement de marchandises sous le régime du transit de l’Union/<br> commun ou susceptible d’être utilisée dans plusieurs États membres ou une seule partie contractante.
 - (7) Biffer les mentions inutiles.
-- (8) Biffer les mentions inutiles.
-- (9) Les régimes autres que le transit commun s’appliquent uniquement dans l’Union européenne.
-- (10) Les régimes autres que le transit commun s’appliquent uniquement dans l’Union européenne.
-- (11) Pour les montants déclarés dans une déclaration en douane aux fins du régime de la destination particulière.
-- (12) Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes communications qui lui sont destinées et les engagements prévus au par. 4, deuxième et quatrième alinéas, doivent être stipulés mutatis mutandis. Les juridictions respectives du lieu de domicile de la caution et des mandataires sont compétentes pour connaître des litiges concernant le présent cautionnement.
-- (13) Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à titre de caution pour le montant de …» (le montant doit être indiqué en toutes lettres).
+- (8) Les régimes autres que le transit commun s’appliquent uniquement dans l’Union.
+- (9) Pour les montants déclarés dans une déclaration en douane aux fins du régime de la destination particulière.
+- (10) Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation du pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toute communication qui lui est destinée et les engagements prévus au point 4, deuxième et quatrième alinéas, doivent être stipulés *mutatis mutandis*. Les juridictions respectives des lieux de domicile de la caution ou de ses mandataires sont compétentes pour connaître des litiges concernant le présent cautionnement.
+- (11) Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à titre de caution pour le montant de ...» (le montant doit être indiqué en toutes lettres).
 
 Annexe C5 de l’appendice III
 
@@ -5386,7 +5384,7 @@ Annexe C5 de l’appendice III
 | 4. Caution (nom et prénom ou raison sociale, adresse complète et pays) |  |  |  |  |
 | 5. Bureau de douane de garantie (numéro de référence) |  |  |  |  |
 | 6. Montant de référence Code «monnaie» | En chiffres: | En lettres: |  |  |
-| 7. Le bureau de douane de garantie certifie que le titulaire du régime désigné ci‑dessus a constitué une garantie globale valable pour les opérations de transit de l’Union/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas biffé: UNION EUROPEENNE, ISLANDE – MACEDOINE DU NORD – NORVÈGE – SERBIE – SUISSE – TURQUIE – ANDORRE<sup>(</sup>*<sup>)</sup> – SAINT-MARIN<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 7. Le bureau de douane de garantie certifie que le titulaire du régime désigné ci‑dessus a constitué une garantie globale valable pour les opérations de transit de l’Union/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas biffé: UNION EUROPEENNE, ISLANDE – MACEDOINE DU NORD – NORVÈGE – SERBIE – SUISSE – TURQUIE – ROYAUME-UNI – ANDORRE<sup>(</sup>*<sup>)</sup> – SAINT-MARIN<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 8. Mentions particulières |  |  |  |  |
 | 9. Délai de validité prolongé jusqu’au jj/mm/aa inclus Fait à , (Lieu) (Date) (Signature d’un fonctionnaire et cachet du bureau de douane de garantie) | Fait à , (Lieu) (Date) (Signature d’un fonctionnaire et cachet du bureau de douane de garantie) |  |  |  |
 
@@ -5412,7 +5410,7 @@ Annexe C6 de l’appendice III
 | 3. Titulaire du régime (nom et prénom ou raison sociale, adresse complète et pays) |  |  |  |  |
 | 4. Bureau de douane de garantie (numéro de référence) |  |  |  |  |
 | 5. Montant de référence Code «monnaie» | En chiffres: | En lettres: |  |  |
-| 6. Le bureau de douane de garantie certifie que le titulaire du régime désigné ci-dessus bénéficie d’une dispense de garantie pour couvrir ses opérations de transit de l’Union/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas biffé: UNION EUROPEENNE, ISLANDE, MACEDOINE DU NORD, NORVÈGE, SERBIE, SUISSE, TURQUIE, ANDORRE<sup>(</sup>*<sup>)</sup>, SAINT-MARIN<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 6. Le bureau de douane de garantie certifie que le titulaire du régime désigné ci-dessus bénéficie d’une dispense de garantie pour couvrir ses opérations de transit de l’Union/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas biffé: UNION EUROPEENNE, ISLANDE, MACEDOINE DU NORD, NORVÈGE, SERBIE, SUISSE, TURQUIE, ROYAUME-UNI, ANDORRE<sup>(</sup>*<sup>)</sup>, <br>SAINT-MARIN<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 7. Mentions particulières |  |  |  |  |
 | 8. Délai de validité prolongé jusqu’au jj/mm/aa inclus Fait , le (Lieu) (Date) (Signature d’un fonctionnaire et cachet du bureau de douane de garantie) | Fait , le (Lieu) (Date) (Signature d’un fonctionnaire et cachet du bureau de douane de garantie) |  |  |  |
 
@@ -5977,8 +5975,8 @@ Les codes à utiliser sont les suivants:
 | BG Ограничена валидност CS Omezená platnost DA Begrænset gyldighed DE Beschränkte Geltung EE Piiratud kehtivus EL Περιορισμένη ισχύς ES Validez limitada FR Validité limitée HR Valjanost ograničena IT Validità limitata LV Ierobežots derīgums LT Galiojimas apribotas HU Korlátozott érvényű MK Ограничено важење MT Validità limitata NL Beperkte geldigheid PL Ograniczona ważność PT Validade limitada RO Validitate limitată RS Ограничена важност SL Omejena veljavnost SK Obmedzená platnosť FI Voimassa rajoitetusti SV Begränsad giltighet EN Limited validity IS Takmarkað gildissvið NO Begrenset gyldighet TR Sınırlı Geçerli | Validité limitée – 99200 |
 | BG Освободено CS Osvobození DA Fritaget DE Befreiung EE Loobutud EL Απαλλαγή ES Dispensa FR Dispense HR Oslobođeno IT Dispensa LV Derīgs bez zīmoga LT Leista neplombuoti HU Mentesség MK Изземање MT Tneħħija NL Vrijstelling PL Zwolnienie PT Dispensa RO Dispensă RS Ослобођење SL Opustitev SK Upustenie FI Vapautettu SV Befrielse EN Waiver IS Undanþegið NO Fritak TR Vazgeçme | Dispense – 99201 |
 | BG Алтернативно доказателство CS Alternativní důkaz DA Alternativt bevis DE Alternativnachweis EE Alternatiivsed tõendid EL Εναλλακτική απόδειξη ES Prueba alternativa FR Preuve alternative HR Alternativni dokaz IT Prova alternativa LV Alternatīvs pierādījums LT Alternatyvusis įrodymas HU Alternatív igazolás MK Алтернативен доказ MT Prova alternattiva NL Alternatief bewijs PL Alternatywny dowód PT Prova alternativa RO Probă alternativă RS Алтернативни доказ SL Alternativno dokazilo SK Alternatívny dôkaz FI Vaihtoehtoinen todiste SV Alternativt bevis EN Alternative proof IS Önnur sönnun NO Alternativt bevis TR Alternatif Kanıt | Preuve alternative – 99202 |
-| BG Различия: митническо учреждение, където стоките са представени (наименование и страна CS Nesrovnalosti: úřad, kterému bylo zboží předloženo … (název a země) DA Forskelle: det sted, hvor varerne blev frembudt … (navn og land) DE Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte … (Name und Land) EE Erinevused: asutus, kuhu kaup esitati … (nimija riik) EL Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο … (Όνομα και χώρα) ES Diferencias: mercancías presentadas en la oficina … (nombre y país) FR Différences: marchandises présentées au bureau … (nom et pays) HR Razlike:Carinarnica kojoj je roba podnesena … (naziv i zemlja) IT Differenze: ufficio al quale sono state presentate le merci … (nome e paese) LV Atšķirības: muitas iestāde, kurā preces tika uzrādītas (nosaukums un valsts) LT Skirtumai: įstaiga, kuriai pateiktos prekės (pavadinimas ir valstybė) HU Eltérések: hivatal, ahol az áruk bemutatása megtörtént … (név és ország) MK Разлики: Испостава каде стоките се ставени на увид … (назив и земја) MT Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż) NL Verschillen: kantoor waar de goederen zijn aangebracht … (naam en land) PL Niezgodności: urząd, w którym przedstawiono towar … (nazwa i kraj) PT Diferenças: mercadorias apresentadas na estância … (nome e país) RO Diferenţe: mărfuri prezentate la biroul vamal … (nume şi ţara) RS Разлике: царински орган којем је предата роба … (назив и земља) SL Razlike: urad, pri katerem je bilo blago predloženo … (naziv in država) SK Rozdiely: úrad, ktorému bol tovar predložený … (názov a krajina) FI Muutos: toimipaikka, jossa tavarat esitetty … (nimi ja maa) SV Avvikelse: tullkontor där varorna anmäldes … (namn och land) EN Differences: office where goods were presented …… (name and country) IS Breying: tollstjóraskrifstofa þar sem vörum var framvísað …… (nafn og land) NO Forskjell: det tollsted hvor varene ble fremlagt … (navn og land) TR Değişiklikler: Eşyanın sunulduğu idare … (adı ve ülkesi). | Différences: marchandises présentées au bureau … (nom et pays) – 99203 |
-| BG Излизането от … подлежи на ограничения или такси съгласно Регламент/Директива/Решение № …, CS Výstup ze … podléhá omezením nebo dávkám podle nařízení/směrnice/rozhodnutí č. … DA Udpassage fra … undergivet restriktioner eller afgifter i henhold til forordning/direktiv/ afgørelse nr. … DE Ausgang aus … – gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen. EE Väljumine … on aluseks piirangutele ja/või maksudele vastavalt määrusele/direktiivile/otsusele nr … EL Η έξοδος από … υποβάλλεται σε περιορισμούς ή σε επιβαρύνσεις από τον κανονισμό/την οδηγία/την απόφαση αριθ. … ES Salida de … sometida a restricciones o imposiciones en virtud del (de la) Reglamento/ Directiva/Decisión no … FR Sortie de … soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> … HR Izlaz iz … podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/Odluke br … IT Uscita dal … soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/ direttiva/decisione n. … LV Izvešana no …, piemērojot ierobežojumus vai maksājumus saskaņā ar Regulu/Direktīvu/ Lēmumu Nr. …, LT Išvežimui iš … taikomi apribojimai arba mokesčiai, nustatyti Reglamentu/Direktyva/Sprendimu Nr. …, HU A kilépés … területéről a … rendelet/ irányelv/határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esik MK Излез од … предмет на ограничувања или давачки согласно Уредба/ Директива/Решение № … MT Ħruġ mill-… suġġett għall restrizzjonijiet jew ħlasijiet taħt Regola/Direttiva/Deċiżjoni Nru … NL Bij uitgang uit de … zijn de beperkingen of heffingen van Verordening/Richtlijn/Besluit nr. … van toepassing. PL Wyprowadzenie z … podlega ograniczeniom lub opłatom zgodnie z rozporządzeniem/ dyrektywą/decyzją nr … PT Saída da … sujeita a restrições ou a imposições pelo(a) Regulamento/Directiva/Decisão n.º … RO Ieşire din … supusă restricţiilor sau impunerilor în temeiul Regulamentului/Directivei/ Deciziei nr … RS Излаз из … подлеже ограничењима или дажбинама на основу Уредбе/ Директиве/Одлуке бр … SL Iznos iz … zavezan omejitvam ali obveznim dajatvam na podlagi Uredbe/Direktive/ Odločbe št. … SK Výstup z … podlieha obmedzeniam alebo platbám podľa nariadenia/smernice/rozhodnutia č. … FI … vientiin sovelletaan asetuksen/direktiivin/ päätöksen N:o … mukaisia rajoituksia tai maksuja SV Utförsel från … underkastad restriktioner eller avgifter i enlighet med förordning/direktiv/ beslut nr … EN Exit from … subject to restrictions or charges under Regulation/Directive/Decision No … IS Útflutningur frá … háð takmörkunum eða gjöldum samkvæmt reglugerð/fyrirmælum/ ákvörðun nr. … NO Utførsel fra … underlagt restriksjoner eller avgifter i henhold til forordning/direktiv/ vedtak nr. … TR Eşyanın …’dan çıkışı … No.lu Tüzük/ Direktif / Karar kapsamında kısıtlamalara veya mali yükümlülüklere tabidir | Sortie de … soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> … – 99204 |
+| BG Различия: митническо учреждение, където стоките са представени (наименование и страна CS Nesrovnalosti: úřad, kterému bylo zboží předloženo ... (název a země) DA Forskelle: det sted, hvor varerne blev frembudt ... (navn og land) DE Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte ... (Name und Land) EE Erinevused: asutus, kuhu kaup esitati ... (nimija riik) EL Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο ... (Όνομα και χώρα) ES Diferencias: mercancías presentadas en la oficina ... (nombre y país) FR Différences: marchandises présentées au bureau ... (nom et pays) HR Razlike:Carinarnica kojoj je roba podnesena ... (naziv i zemlja) IT Differenze: ufficio al quale sono state presentate le merci ... (nome e paese) LV Atšķirības: muitas iestāde, kurā preces tika uzrādītas (nosaukums un valsts) LT Skirtumai: įstaiga, kuriai pateiktos prekės (pavadinimas ir valstybė) HU Eltérések: hivatal, ahol az áruk bemutatása megtörtént ... (név és ország) MK Разлики: Испостава каде стоките се ставени на увид ... (назив и земја) MT Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż) NL Verschillen: kantoor waar de goederen zijn aangebracht ... (naam en land) PL Niezgodności: urząd, w którym przedstawiono towar ... (nazwa i kraj) PT Diferenças: mercadorias apresentadas na estância ... (nome e país) RO Diferenţe: mărfuri prezentate la biroul vamal ... (nume şi ţara) RS Разлике: царински орган којем је предата роба ... (назив и земља) SL Razlike: urad, pri katerem je bilo blago predloženo ... (naziv in država) SK Rozdiely: úrad, ktorému bol tovar predložený ... (názov a krajina) FI Muutos: toimipaikka, jossa tavarat esitetty ... (nimi ja maa) SV Avvikelse: tullkontor där varorna anmäldes ... (namn och land) EN Differences: office where goods were presented ...... (name and country) IS Breying: tollstjóraskrifstofa þar sem vörum var framvísað ...... (nafn og land) NO Forskjell: det tollsted hvor varene ble fremlagt ... (navn og land) TR Değişiklikler: Eşyanın sunulduğu idare ... (adı ve ülkesi). | Différences: marchandises présentées au bureau ... (nom et pays) – 99203 |
+| BG Излизането от ... подлежи на ограничения или такси съгласно Регламент/Директива/Решение № ..., CS Výstup ze ... podléhá omezením nebo dávkám podle nařízení/směrnice/rozhodnutí č. ... DA Udpassage fra ... undergivet restriktioner eller afgifter i henhold til forordning/direktiv/ afgørelse nr. ... DE Ausgang aus ... – gemäss Verordnung/Richtlinie/Beschluss Nr. ... Beschränkungen oder Abgaben unterworfen. EE Väljumine ... on aluseks piirangutele ja/või maksudele vastavalt määrusele/direktiivile/otsusele nr ... EL Η έξοδος από ... υποβάλλεται σε περιορισμούς ή σε επιβαρύνσεις από τον κανονισμό/την οδηγία/την απόφαση αριθ. ... ES Salida de ... sometida a restricciones o imposiciones en virtud del (de la) Reglamento/ Directiva/Decisión no ... FR Sortie de ... soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> ... HR Izlaz iz ... podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/Odluke br ... IT Uscita dal ... soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/ direttiva/decisione n. ... LV Izvešana no ..., piemērojot ierobežojumus vai maksājumus saskaņā ar Regulu/Direktīvu/ Lēmumu Nr. ..., LT Išvežimui iš ... taikomi apribojimai arba mokesčiai, nustatyti Reglamentu/Direktyva/Sprendimu Nr. ..., HU A kilépés ... területéről a ... rendelet/ irányelv/határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esik MK Излез од ... предмет на ограничувања или давачки согласно Уредба/ Директива/Решение № ... MT Ħruġ mill-... suġġett għall restrizzjonijiet jew ħlasijiet taħt Regola/Direttiva/Deċiżjoni Nru ... NL Bij uitgang uit de ... zijn de beperkingen of heffingen van Verordening/Richtlijn/Besluit nr. ... van toepassing. PL Wyprowadzenie z ... podlega ograniczeniom lub opłatom zgodnie z rozporządzeniem/ dyrektywą/decyzją nr ... PT Saída da ... sujeita a restrições ou a imposições pelo(a) Regulamento/Directiva/Decisão n.º ... RO Ieşire din ... supusă restricţiilor sau impunerilor în temeiul Regulamentului/Directivei/ Deciziei nr ... RS Излаз из ... подлеже ограничењима или дажбинама на основу Уредбе/ Директиве/Одлуке бр ... SL Iznos iz ... zavezan omejitvam ali obveznim dajatvam na podlagi Uredbe/Direktive/ Odločbe št. ... SK Výstup z ... podlieha obmedzeniam alebo platbám podľa nariadenia/smernice/rozhodnutia č. ... FI ... vientiin sovelletaan asetuksen/direktiivin/ päätöksen N:o ... mukaisia rajoituksia tai maksuja SV Utförsel från ... underkastad restriktioner eller avgifter i enlighet med förordning/direktiv/ beslut nr ... EN Exit from ... subject to restrictions or charges under Regulation/Directive/Decision No ... IS Útflutningur frá ... háð takmörkunum eða gjöldum samkvæmt reglugerð/fyrirmælum/ ákvörðun nr. ... NO Utførsel fra ... underlagt restriksjoner eller avgifter i henhold til forordning/direktiv/ vedtak nr. ... TR Eşyanın ...’dan çıkışı ... No.lu Tüzük/ Direktif / Karar kapsamında kısıtlamalara veya mali yükümlülüklere tabidir | Sortie de ... soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> ... – 99204 |
 | BG Одобрен изпращач CS Schválený odesílatel DA Godkendt afsender DE Zugelassener Versender EE Volitatud kaubasaatja EL Εγκεκριμένος αποστολέας ES Expedidor autorizado FR Expéditeur agréé HR Ovlašteni pošiljatelj IT Speditore autorizzato LV Atzītais nosūtītājs LT Įgaliotas siuntėjas HU Engedélyezett feladó MK Овластен испраќач MT Awtorizzat li jibgħat NL Toegelaten afzender PL Upoważniony nadawca PT Expedidor autorizado RO Expeditor agreat RS Овлашћени пошиљалац SL Pooblaščeni pošiljatelj SK Schválený odosielateľ FI Valtuutettu lähettäjä SV Godkänd avsändare EN Authorised consignor IS Viðurkenndur sendandi NO Autorisert avsender TR İzinli Gönderici. | Expéditeur agréé – 99206 |
 | BG Освободен от подпис CS Podpis se nevyžaduje DA Fritaget for underskrift DE Freistellung von der Unterschriftsleistung EE Allkirjanõudest loobutud EL Δεν απαιτείται υπογραφή ES Dispensa de firma FR Dispense de signature HR Oslobođeno potpisa IT Dispensa dalla firma LV Derīgs bez paraksta LT Leista nepasirašyti HU Aláírás alól mentesítve MK Изземање од потпис MT Firma mhux meħtieġa NL Van ondertekening vrijgesteld PL Zwolniony ze składania podpisu PT Dispensada a assinatura RO Dispensă de semnătură RS Ослобођено од потписа SL Opustitev podpisa SK Upustenie od podpisu FI Vapautettu allekirjoituksesta SV Befrielse från underskrift EN Signature waived IS Undanþegið undirskrift NO Fritatt for underskrift TR İmzadan Vazgeçme | Dispense de signature – 99207 |
 | BG ЗАБРАНЕНО ОБЩО ОБЕЗПЕЧЕНИЕ CS ZÁKAZ SOUBORNÉ JISTOTY DA FORBUD MOD SAMLET KAUTION DE GESAMTBÜRGSCHAFT UNTERSAGT EE ÜLDTAGATISE KASUTAMINE KEELATUD EL ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΥΝΟΛΙΚΗ ΕΓΓΥΗΣΗ ES GARANTÍA GLOBAL PROHIBIDA FR GARANTIE GLOBALE INTERDITE HR ZABRANJENO ZAJEDNIČKO JAMSTVO IT GARANZIA GLOBALE VIETATA LV VISPĀRĒJS GALVOJUMS AIZLIEGTS LT NAUDOTI BENDRĄJĄ GARANTIJĄ UŽDRAUSTA HU ÖSSZKEZESSÉG TILALMA MK ЗАБРАНА ЗА УПОТРЕБА НА ОПШТА ГАРАНЦИЈА MT MHUX PERMESSA GARANZIJA KOMPRENSIVA NL DOORLOPENDE ZEKERHEID VERBODEN PL ZAKAZ KORZYSTANIA Z GWARANCJI GENERALNEJ PT GARANTIA GLOBAL PROIBIDA RO GARANŢIA GLOBALĂ INTERZISĂ RS ЗАБРАЊЕНО ЗАЈЕДНИЧКО ОБЕЗБЕЂЕЊЕ SL PREPOVEDANO SPLOŠNO ZAVAROVANJE SK ZÁKAZ CELKOVEJ ZÁRUKY FI YLEISVAKUUDEN KÄYTTÖ KIELLETTY SV SAMLAD SÄKERHET FÖRBJUDEN EN COMPREHENSIVE GUARANTEE PROHIBITED IS ALLSHERJARTRYGGING BÖNNUÐ NO FORBUD MOT BRUK AV UNIVERSALGARANTI TR KAPSAMLI TEMİNAT YASAKLANMIŞTIR. | GARANTIE GLOBALE INTERDITE – 99208 |

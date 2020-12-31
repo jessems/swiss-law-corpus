@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2019-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20191204/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20191204-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987
 
 Entrata in vigore il 1° gennaio 1988
 
-(Stato 4 dicembre 2019)
+(Stato 1° gennaio 2021)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,<br>il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito <br>denominati «Paesi AELS») e la Comunità economica europea (in seguito denominata «Comunità»),
 
@@ -49,7 +49,7 @@ hanno deciso di stipulare la seguente convenzione:
 
 <sup>1.</sup> La presente convenzione, con l’introduzione di un regime comune di transito indipendentemente dal tipo e dall’origine delle merci, stabilisce le misure per il trasporto di merci in transito tra la Comunità ed i Paesi di transito comune nonché tra i Paesi di transito comune stessi, e riguarda, se del caso, le merci trasbordate, rispedite o immagazzinate.[^4]
 
-<sup>2.</sup> Fatte salve le disposizioni della presente convenzione, in particolare quelle concernenti le garanzie, le merci che circolano all’interno della Comunità sono considerate vincolate al regime di transito unionale. [^5]
+<sup>2.</sup> Fatte salve le disposizioni della presente convenzione, in particolare quelle concernenti le garanzie, le merci che circolano all’interno della Comunità sono considerate vincolate al regime di transito unionale.[^5]
 
 <sup>3.</sup> Fatte salve le disposizioni degli articoli 7 a 12, le norme che disciplinano la procedura di transito comunitario figurano nelle appendici I e II della presente convenzione.
 
@@ -5187,11 +5187,11 @@ Allegato B11 dell’appendice III
 
 Allegato C1 dell’appendice III
 
-# Impegno del fideiussore – Garanzia isolata
+# Impegno del fideiussore – garanzia isolata
 
 ## I. Impegno del fideiussore
 
-1. Il(la) sottoscritto(a) (1)
+1. IL(la) sottoscritto(a) (1)
 
 residente a (2)
 
@@ -5199,22 +5199,22 @@ si costituisce fideiussore in solido, presso l’ufficio di garanzia di
 
 a concorrenza di un importo massimo di
 
-nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord) nonché nei confronti della Repubblica d’Islanda, della Repubblica di Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia (3), del Principato di Andorra e della Repubblica di San Marino (4), per tutte le somme di cui il soggetto che costituisce la presente garanzia (5):
+nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia) nonché nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, del Regno Unito di Gran Bretagna e Irlanda del Nord (3), del Principato di Andorra e della Repubblica di San Marino (4), per tutte le somme di cui il soggetto che costituisce la presente garanzia (5)
 
-è o diventi debitore nei confronti di detti Paesi a titolo di dazi e altri diritti e tributi dovuti (6), con riguardo alle merci descritte di seguito oggetto della seguente operazione doganale (7):
+è o diventi debitore nei confronti di detti paesi a titolo di dazi e altri diritti e tributi dovuti (6), con riguardo alle merci descritte di seguito oggetto della seguente operazione doganale (7):
 
 Descrizione delle merci:
 
-2. Il(la) sottoscritto(a) si impegna a effettuare, alla prima richiesta scritta delle autorità competenti degli Stati di cui al paragrafo 1, il pagamento delle somme richieste senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità doganali, che il regime speciale diverso dal regime di uso finale è stato appurato, che la vigilanza doganale sulle merci in regime di uso finale o la custodia temporanea si sono concluse correttamente o, nel caso delle operazioni diverse dai regimi speciali e dalla custodia temporanea, che la situazione delle merci è stata regolarizzata.
+2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle autorità competenti degli Stati di cui al paragrafo 1, il pagamento delle somme richieste senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità doganali, che il regime speciale diverso dal regime di uso finale è stato appurato, che la vigilanza doganale sulle merci in regime di uso finale o la custodia temporanea si sono concluse correttamente o, nel caso delle operazioni diverse dai regimi speciali e dalla custodia temporanea, che la situazione delle merci è stata regolarizzata.
 
-Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare e, in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario o finanziario nazionale.
+Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario o finanziario nazionale.
 
 3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento dell’obbligazione sorta in occasione dell’operazione doganale coperta dal presente impegno, che abbia avuto inizio anteriormente alla data di efficacia della revoca o risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di pagamento successiva.
 
-4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio(8) in ciascuno degli altri Stati di cui al punto 1, presso:
+4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio in ciascuno degli altri Stati di cui al punto 1, presso (8):
 
-| Paese |  | Cognome e nome, o ragione sociale, e indirizzo completo |
-|---|---|---|
+| Paese | Cognome e nome, o ragione sociale, e indirizzo completo |
+|---|---|
 
 Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più generalmente, qualsiasi formalità o procedura relative al presente impegno, indirizzate o compiute per iscritto presso uno dei domicili eletti, saranno accettate e a lui(lei) debitamente comunicate.
 
@@ -5230,15 +5230,15 @@ Fatto a , il
 
 Ufficio di garanzia di
 
-Impegno del fideiussore accettato il …………… a copertura dell’operazione doganale che ha dato luogo alla dichiarazione doganale/dichiarazione di custodia temporanea n. …………… del ……………(10).
+Impegno del fideiussore accettato il a copertura dell’operazione doganale che ha dato luogo alla dichiarazione doganale/dichiarazione di custodia temporanea n. del (10)
 
 (Timbro e firma)
 
-- (1) Cognome e nome, o ragione sociale.
+- (1) Cognome e nome o ragione sociale.
 - (2) Indirizzo completo.
 - (3) Cancellare il nome dello Stato (i nomi degli Stati) sul cui territorio la garanzia non può essere utilizzata.
 - (4) I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
-- (5) Cognome e nome, o ragione sociale, e indirizzo completo della persona che presta la garanzia
+- (5) Cognome e nome, o ragione sociale, e indirizzo completo della persona che presta la garanzia.
 - (6) Applicabile con riguardo alle altre imposizioni dovute connesse all’importazione o all’esportazione delle merci quando la garanzia è utilizzata ai fini del vincolo delle merci al regime di transito unionale/comune o può essere utilizzata in più di uno Stato membro.
 - (7)
   Inserire una o più delle seguenti operazioni doganali:
@@ -5248,19 +5248,19 @@ Impegno del fideiussore accettato il …………… a copertura dell’operazio
   - d) regime di ammissione temporanea con esonero totale dai dazi all’importazione;
   - e) regime di perfezionamento attivo;
   - f) regime di uso finale;
-  - g) immissione in libera pratica nell’ambito di una dichiarazione doganale normale senza dilazione di pagamento;
-  - h) immissione in libera pratica nell’ambito di una dichiarazione doganale normale con dilazione di pagamento;
-  - i) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 166 del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione (GU UE L 269 del 10.10.2013, pag.1);
+  - g) immissione in libera pratica nell’ambito di una normale dichiarazione in dogana senza dilazione di pagamento;
+  - h) immissione in libera pratica nell’ambito di una normale dichiarazione in dogana con dilazione di pagamento;
+  - i) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 166 del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione (GU L 269 del 10.10.2013, pag. 1);
   - j) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 182 del regolamento (UE) n. 952/2013;
-  - k) regime di ammissione temporanea con esonero parziale dai dazi all’importazione;
+  - k) regime di ammissione temporanea con parziale esonero dai dazi all’importazione;
   - l) se diversa dalle precedenti, indicare il tipo di operazione.
-- (8) Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali Paesi, il fideiussore designa, in questo Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto paragrafo, devono essere stipulati mutatis mutandis. I giudici dei luoghi di domicilio del fideiussore e dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
-- (9) Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta: «Buono a titolo di garanzia per l’importo di …», indicando l’importo in lettere.
+- (8) Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali paesi, il fideiussore designa, in questo paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto paragrafo, devono essere stipulati mutatis mutandis. I giudici del luogo di domicilio del fideiussore e dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
+- (9) Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta: «Buono a titolo di garanzia per l’importo di ...», indicando l’importo in lettere.
 - (10) Deve essere compilato dall’ufficio in cui le merci sono state vincolate al regime o erano in custodia temporanea.
 
 Allegato C2 dell’appendice III
 
-# Impegno del fideiussore – Garanzia isolata a mezzo di certificati
+# Impegno del fideiussore – garanzia isolata a mezzo di certificati
 
 ## I. Impegno del fideiussore
 
@@ -5270,18 +5270,18 @@ residente a (2)
 
 si costituisce fideiussore in solido, presso l’ufficio di garanzia di
 
-nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord) nonché nei confronti della Repubblica d’Islanda, della Repubblica di Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione svizzera, della Repubblica di Turchia, del Principato di Andorra e della Repubblica di San Marino (3), per tutte le somme di cui un titolare del regime è o diventi debitore nei confronti di detti Paesi a titolo di dazi e altri diritti e tributi dovuti in relazione all’importazione o all’esportazione delle merci vincolate al regime di transito comune/unionale, per i quali il(la) sottoscritto(a) ha accettato di impegnare la propria responsabilità mediante il rilascio di certificati di garanzia isolata a concorrenza di un importo massimo di 10 000 EUR per certificato.
+nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia), nonché nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, del Regno Unito di Gran Bretagna e Irlanda del Nord, del Principato di Andorra e della Repubblica di San Marino (3) per tutte le somme di cui un titolare del regime è o diventi debitore nei confronti di detti paesi a titolo di dazi e altri diritti e tributi dovuti in relazione all’importazione o all’esportazione delle merci vincolate al regime di transito comune/unionale, per i quali il(la) sottoscritto(a) ha accettato di impegnare la propria responsabilità mediante il rilascio di certificati di garanzia isolata a concorrenza di un importo massimo di 10 000 EUR per certificato.
 
-2. Il(la) sottoscritto(a) si impegna a effettuare, alla prima richiesta scritta delle autorità competenti dei Paesi di cui al punto 1, il pagamento delle somme richieste, fino a concorrenza di 10 000 EUR per certificato di garanzia isolata e senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità competenti, che l’operazione è stata appurata.
+2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle autorità competenti dei paesi di cui al punto 1, il pagamento delle somme richieste, fino a concorrenza di 10 000 EUR per certificato di garanzia isolata e senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità competenti, che l’operazione è stata appurata.
 
-Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare e, in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario o finanziario nazionale.
+Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario o finanziario nazionale.
 
 3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento dell’obbligazione sorta in occasione dell’operazione di transito comune/unionale, coperta dal presente impegno, che abbia avuto inizio anteriormente alla data di efficacia della revoca o risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di pagamento successiva.
 
 4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio (4) in ciascuno degli altri Stati di cui al punto 1, presso:
 
-| Paese |  | Cognome e nome, o ragione sociale, e indirizzo completo |
-|---|---|---|
+| Paese | Cognome e nome, o ragione sociale, e indirizzo completo |
+|---|---|
 
 Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più generalmente, qualsiasi formalità o procedura relative al presente impegno, indirizzate o compiute per iscritto presso uno dei domicili eletti, saranno accettate e a lui(lei) debitamente comunicate.
 
@@ -5301,10 +5301,10 @@ Impegno del fideiussore accettato il
 
 (Timbro e firma)
 
-- (1) Cognome e nome, o ragione sociale.
+- (1) Cognome e nome o ragione sociale.
 - (2) Indirizzo completo.
 - (3) I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
-- (4) Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali paesi, il fideiussore designa, in questo Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto paragrafo, devono essere stipulati mutatis mutandis. I giudici dei luoghi di domicilio del fideiussore e dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
+- (4) Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali paesi, il fideiussore designa, in questo paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto paragrafo, devono essere stipulati mutatis mutandis. I giudici del luogo di domicilio del fideiussore e dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
 - (5) Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta: «Buono a titolo di garanzia».
 
 Allegato C3 dell’appendice III
@@ -5329,7 +5329,7 @@ Il certificato di garanzia isolata è corredato di una dicitura che indichi il n
 
 Allegato C4 dell’appendice III
 
-# Impegno del fideiussore – Garanzia globale
+# Impegno del fideiussore – garanzia globale
 
 ## I. Impegno del fideiussore
 
@@ -5341,46 +5341,48 @@ si costituisce fideiussore in solido, presso l’ufficio di garanzia di
 
 a concorrenza di un importo massimo di
 
-nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica di Croazia, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord) nonché nei confronti della Repubblica d’Islanda, della Repubblica di Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia (3), del Principato di Andorra e della Repubblica di San Marino (4), per tutte le somme di cui il soggetto che costituisce la presente garanzia (5): ……………… è o diventi debitore nei confronti di detti Paesi a titolo di dazi e altri diritti e tributi dovuti (6) che potrebbero sorgere o sono sorti con riguardo alle merci oggetto delle operazioni doganali descritte al punto 1bis e/o al punto 1ter.
+nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia), nonché nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, del Regno Unito di Gran Bretagna e Irlanda del Nord (3), del Principato di Andorra e della Repubblica di San Marino (4), per tutte le somme di cui il soggetto che costituisce la presente garanzia (5)
+
+è o diventi debitore nei confronti di detti paesi a titolo di dazi e altri diritti e tributi dovuti (6) che potrebbero sorgere o sono sorti con riguardo alle merci oggetto delle operazioni doganali descritte al punto 1bis e/o al punto 1ter.
 
 L’importo massimo della garanzia comprende un importo di
 
-- a) che rappresenta il 100/50/30 per cento (7) della quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e altre spese che potrebbero sorgere, pari alla somma degli importi di cui al punto 1bis,
-- e
-- b) che rappresenta il 100/30 per cento (8) della quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e altre spese sorte, pari alla somma degli importi di cui al punto 1ter.
+- a) che rappresenta il 100/50/30 % (7) della quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e altre spese che potrebbero sorgere, pari alla somma degli importi di cui al punto 1bis,
+- nonché
+- b) che rappresenta il 100/30 % (7) della quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e altre spese sorte, pari alla somma degli importi di cui al punto 1ter*.*
 
-1bis. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e, ove del caso, altre spese che potrebbero sorgere sono i seguenti per ciascuna delle finalità di seguito elencate (9):
+1bis. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e, ove del caso, altre spese che potrebbero sorgere sono i seguenti per ciascuna delle finalità di seguito elencate (8):
 
-- a) custodia temporanea – …;
-- b) regime di transito unionale/regime di transito comune – …;
-- c) regime di deposito doganale – …;
-- d) regime di ammissione temporanea con esonero totale dai dazi all’importazione – …;
-- e) regime di perfezionamento attivo – …;
-- f) regime di uso finale – …;
-- g) se diversa dalle precedenti, indicare il tipo di operazione – ….
+- a) custodia temporanea – ...;
+- b) regime di transito unionale/regime di transito comune – ...;
+- c) regime di deposito doganale – ...;
+- d) regime di ammissione temporanea con esonero totale dai dazi all’importazione – ...;
+- e) regime di perfezionamento attivo – ...;
+- f) regime di uso finale – ...;
+- g) se diversa dalle precedenti, indicare il tipo di operazione – ....
 
-1ter. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di debiti doganali e, ove del caso, altre spese insorte sono i seguenti per ciascuna delle finalità di seguito elencate (10):
+1ter. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e, ove del caso, altre spese insorte sono i seguenti per ciascuna delle finalità di seguito elencate (8):
 
-- a) immissione in libera pratica nell’ambito di una normale dichiarazione in dogana senza dilazione di pagamento – …;
-- b) immissione in libera pratica nell’ambito di una normale dichiarazione in dogana con dilazione di pagamento – …;
-- c) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 166 del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione …;
-- d) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 182 del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione …;
-- e) regime di ammissione temporanea con esonero parziale dai dazi all’importazione – …;
-- f) regime di uso finale – … (11);
-- g) se diversa dalle precedenti, indicare il tipo di operazione – ….
+- a) immissione in libera pratica nell’ambito di una normale dichiarazione in dogana senza dilazione di pagamento – ...;
+- b) immissione in libera pratica nell’ambito di una normale dichiarazione in dogana con dilazione di pagamento – ...;
+- c) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 166 del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione – ...;
+- d) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 182 del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione – ...;
+- e) regime di ammissione temporanea con esonero parziale dai dazi all’importazione – ...;
+- f) regime di uso finale – ... (9),
+- g) se diversa dalle precedenti, indicare il tipo di operazione – ....
 
 2. Il(la) sottoscritto(a) si impegna a effettuare, alla prima richiesta scritta delle autorità competenti degli Stati di cui al punto 1, il pagamento delle somme richieste senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, fino al limite dell’importo massimo sopra indicato, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità doganali, che il regime speciale diverso dal regime di uso finale è stato appurato, che la vigilanza doganale sulle merci in regime di uso finale o la custodia temporanea si sono concluse correttamente o, nel caso delle operazioni diverse dai regimi speciali, che la situazione delle merci è stata regolarizzata.
 
-Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare e, in particolare, gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario o finanziario nazionale.
+Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario o finanziario nazionale.
 
 Tale importo può essere diminuito delle somme già pagate in virtù del presente impegno soltanto quando il(la) sottoscritto(a) è invitato(a) a pagare un’obbligazione sorta in occasione di un’operazione doganale che ha avuto inizio anteriormente alla data di ricevimento della precedente richiesta di pagamento oppure nei trenta giorni successivi a tale data.
 
 3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento dell’obbligazione sorta in occasione dell’operazione doganale coperta dal presente impegno, che abbia avuto inizio anteriormente alla data di efficacia della revoca o risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di pagamento successiva.
 
-4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio (12) in ciascuno degli altri Stati di cui al punto 1, presso:
+4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio (10) in ciascuno degli altri Stati di cui al punto 1, presso:
 
-| Paese |  | Cognome e nome, o ragione sociale, e indirizzo completo |
-|---|---|---|
+| Paese | Cognome e nome, o ragione sociale, e indirizzo completo |
+|---|---|
 
 Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più generalmente, qualsiasi formalità o procedura relative al presente impegno, indirizzate o compiute per iscritto presso uno dei domicili eletti, saranno accettate e a lui(lei) debitamente comunicate.
 
@@ -5390,7 +5392,7 @@ Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se in
 
 Fatto a , il
 
-(Firma) (13)
+(Firma) (11)
 
 ## II. Accettazione dell’ufficio di garanzia
 
@@ -5402,17 +5404,15 @@ Impegno del fideiussore accettato il
 
 - (1) Cognome e nome o ragione sociale.
 - (2) Indirizzo completo.
-- (3) Cancellare il nome del Paese (i nomi dei Paesi) sul cui territorio la garanzia non può essere utilizzata.
+- (3) Cancellare il nome del paese (i nomi dei paesi) sul cui territorio la garanzia non può essere utilizzata.
 - (4) I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
 - (5) Cognome e nome, o ragione sociale, e indirizzo completo della persona che fornisce la garanzia.
 - (6) Applicabile con riguardo alle altre imposizioni dovute connesse all’importazione o all’esportazione delle merci quando la garanzia è utilizzata ai fini del vincolo delle merci al regime di transito comune/unionale o può essere utilizzata in più di uno Stato membro o in più di una parte contraente.
 - (7) Cancellare le menzioni inutili.
-- (8) Cancellare le menzioni inutili.
-- (9) I regimi diversi dal transito comune si applicano soltanto nell’Unione.
-- (10) I regimi diversi dal transito comune si applicano soltanto nell’Unione.
-- (11) Per gli importi dichiarati nell’ambito di una dichiarazione doganale per il regime di uso finale.
-- (12) Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali Paesi, il fideiussore designa, in questo Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto comma, devono essere stipulati mutatis mutandis. I giudici del luogo di domicilio del fideiussore e dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
-- (13) Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta: «Buono a titolo di garanzia per l’importo di …», indicando l’importo in lettere.
+- (8) I regimi diversi dal transito comune si applicano soltanto nell’Unione.
+- (9) Per gli importi dichiarati nell’ambito di una dichiarazione doganale per il regime di uso finale.
+- (10) Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali paesi, il fideiussore designa, in questo paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto comma, devono essere stipulati mutatis mutandis. I giudici del luogo di domicilio del fideiussore e dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
+- (11) Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta: «Buono a titolo di garanzia per l’importo di ...», indicando l’importo in lettere.
 
 Allegato C5 dell’appendice III
 
@@ -5426,7 +5426,7 @@ Allegato C5 dell’appendice III
 | 4. Garante (cognome e nome o ragione sociale, indirizzo completo e Paese) |  |  |  |  |
 | 5. Ufficio doganale di garanzia (numero di riferimento) |  |  |  |  |
 | 6. Importo di riferimento Codice valuta | In cifre: | In lettere: |  |  |
-| 7. L’ufficio doganale di garanzia certifica che il titolare del regime sopra designato ha costituito una garanzia globale valida per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA, ISLANDA – MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 7. L’ufficio doganale di garanzia certifica che il titolare del regime sopra designato ha costituito una garanzia globale valida per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA, ISLANDA – MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – REGNO UNITO – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 8. Menzioni particolari |  |  |  |  |
 | 9. Termine di validità prorogato fino al gg/mm/aa compreso Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) | Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) |  |  |  |
 
@@ -5452,7 +5452,7 @@ Allegato C6 dell’appendice III
 | 3. Titolare del regime (cognome e nome o ragione sociale, indirizzo completo e Paese) |  |  |  |  |
 | 4. Ufficio doganale di garanzia (numero di riferimento) |  |  |  |  |
 | 5. Importo di riferimento Codice valuta | In cifre: | In lettere: |  |  |
-| 6. L’ufficio doganale di garanzia certifica che al titolare del regime sopra designato è stato concesso un esonero dalla garanzia valido per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA, ISLANDA –MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 6. L’ufficio doganale di garanzia certifica che al titolare del regime sopra designato è stato concesso un esonero dalla garanzia valido per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA, ISLANDA –MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – REGNO UNITO – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 7. Menzioni particolari |  |  |  |  |
 | 8. Termine di validità prorogato fino al gg/mm/aa compreso Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) | Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) |  |  |  |
 
@@ -6122,9 +6122,7 @@ Le caselle dell’elenco degli articoli possono essere ingrandite in senso verti
 - c) Casella articolo (1/6) – numero d’ordine dell’articolo corrente;
 - d) Casella Codice metodo pagamento spese di trasporto(4/2) – inserire il codice del metodo di pagamento delle spese di trasporto.
 
-Allegato B2 bis dell’appendice III
-
-bis
+Allegato B2 bis dell’appendice III bis
 
 # Requisiti comuni in materia di dati per T2L/T2LF come prova della posizione doganale di merci unionali
 
@@ -6387,9 +6385,7 @@ Se del caso, per i container contemplati dalla norma ISO 6346, l’identificativ
 
 Per le casse mobili e i semirimorchi si utilizza il codice ILU (*Intermodal Loading Units*) quale introdotto dalla norma europea EN 13044.
 
-Allegato B3 bis dell’appendice III
-
-bis
+Allegato B3 bis dell’appendice III bis
 
 # Formato e codici dei requisiti comuni in materia di dati per T2L/T2LF come prova della posizione doganale di merci unionali
 
@@ -6427,7 +6423,7 @@ Esempi di lunghezze e formati del campo:
 
 6. La cardinalità a livello di intestazione nella tabella di cui al titolo II del presente allegato indica il numero di volte in cui il dato può essere utilizzato a livello di intestazione in una prova della posizione doganale di merci unionali.
 
-7. La cardinalità a livello di articolo nella tabella di cui al titolo II del presente allegato indica il numero di volte in cui il dato può essere ripetuto in relazione all’articolo nella prova della posizione doganale di merci unionali in questione
+7. La cardinalità a livello di articolo nella tabella di cui al titolo II del presente allegato indica il numero di volte in cui il dato può essere ripetuto in relazione all’articolo nella prova della posizione doganale di merci unionali in questione.
 
 ## Titolo II: Formati e cardinalità dei requisiti comuni in materia di dati per la prova della posizione doganale di merci unionali
 
