@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "rm"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/40974/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192738/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar la lescha federala
 davart il traffic sin via (ORtLItLTV)
-dals 08-12-2008 (versiun dals 01-01-2020)
+dals 08-12-2008 (versiun dals 01-01-2021)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 8 da december 2008
@@ -248,9 +248,9 @@ Reducziun d'uffizi
 1
 La taglia da traffic vegn reducida:
 a) * per 60 pertschient per vehichels a motor levs cun ina svapur maximala da
-CO2 da 110 g/km;
+CO2 da 105 g/km (tenor NEDC1)) respectivamain 125 g/km (tenor WLTP2));
 b) * per 80 pertschient per vehichels a motor levs cun ina svapur maximala da
-CO2 da 95 g/km;
+CO2 da 90 g/km (tenor NEDC) respectivamain 110 g/km (tenor WLTP);
 c)
 per 80 pertschient per vehichels a motor grevs da la classa EURO la pli severa
 ch'è mintgamai da survegnir sin il martgà svizzer.
@@ -276,14 +276,22 @@ per 50 pertschient per ambulanzas e per chars da morts privats che pon vegnir
 duvrads mo per quest intent;
 b) * per 50 pertschient per vehichels a motor che vegnan duvrads tenor il
 document dal vehichel en il traffic da lingia public.
-2
-Il relasch e la reducziun valan a partir da l'entrada da la dumonda. Las taglias da
-traffic ch'èn gia vegnidas pajadas vegnan restituidas mo per l'onn current ed
-applitgond l'artitgel 13 alinea 3 confurm al senn.
+
+1)
+2)
+
+Nov ciclus da manischar europeic
+Worldwide harmonized light vehicles test procedure
 
 5
 
 870.110
+2
+
+Il relasch e la reducziun valan a partir da l'entrada da la dumonda. Las taglias da
+traffic ch'èn gia vegnidas pajadas vegnan restituidas mo per l'onn current ed
+applitgond l'artitgel 13 alinea 3 confurm al senn.
+
 4. Numers d'immatriculaziun per vehichels a motor e per chars
 annexs
 Art. 17
@@ -323,10 +331,6 @@ Denunzias pervia da surpassaments da las regulaziuns da traffic localas ston veg
 inoltradas a la vischnanca, uschenavant che quella è cumpetenta per la persecuziun e
 per il giudicament tenor la legislaziun introductiva chantunala tar il cudesch da
 procedura penala svizzer2) . *
-Art. 20 *
-1
-…*
-
 1)
 2)
 
@@ -335,11 +339,12 @@ Art. 20 *
 DG 870.100
 DG 350.100
 
-Procedura da multas disciplinaras tenor il dretg federal *
-
 870.110
+Art. 20 *
+Procedura da multas disciplinaras tenor il dretg federal *
+1
+…*
 2
-
 Per incassar multas al lieu surdat la polizia chantunala a las vischnancas
 autorisadas quittanzas per multas disciplinaras e formulars cun termin da
 ponderaziun tenor las prescripziuns dal dretg federal.
@@ -383,6 +388,8 @@ Conclus
 19-12-2017
 10-12-2019
 10-12-2019
+10-11-2020
+10-11-2020
 
 8
 
@@ -402,6 +409,8 @@ Entrada en vigur
 01-01-2018
 01-01-2020
 01-01-2020
+01-01-2021
+01-01-2021
 
 Element
 relasch
@@ -419,6 +428,8 @@ Art. 2 al. 1
 Art. 2 al. 1, b)
 Art. 20
 Art. 20 al. 1
+Art. 15 al. 1, a)
+Art. 15 al. 1, b)
 
 Modificaziun
 emprima versiun
@@ -436,6 +447,8 @@ midada
 midada
 midada dal titel
 aboliziun
+midada
+midada
 
 Publicaziun en la CUL
 2010, 4817
@@ -448,6 +461,8 @@ Publicaziun en la CUL
 2017-048
 2019-030
 2019-030
+2020-051
+2020-051
 
 870.110
 
@@ -461,6 +476,8 @@ Art. 3 al. 1, d)
 Art. 14 al. 1
 Art. 15 al. 1, a)
 Art. 15 al. 1, a)
+Art. 15 al. 1, a)
+Art. 15 al. 1, b)
 Art. 15 al. 1, b)
 Art. 15 al. 1, b)
 Art. 16 al. 1, b)
@@ -478,8 +495,10 @@ Conclus
 09-09-2014
 09-09-2014
 27-09-2016
+10-11-2020
 09-09-2014
 27-09-2016
+10-11-2020
 09-09-2014
 21-12-2010
 21-12-2010
@@ -495,8 +514,10 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2017
+01-01-2021
 01-01-2015
 01-01-2017
+01-01-2021
 01-10-2014
 01-01-2011
 01-01-2011
@@ -516,6 +537,8 @@ midada
 midada
 midada
 midada
+midada
+midada
 revisiun totala
 midada dal titel
 aboliziun
@@ -526,7 +549,9 @@ Publicaziun en la CUL
 2017-048
 2010, 4817
 2016-022
+2020-051
 2016-022
+2020-051
 2010, 4817
 2010, 4817
 2019-030
