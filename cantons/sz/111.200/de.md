@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.200"
 title: "Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/86031/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17501"
 format: "pdf-layout"
 ---
@@ -67,7 +67,7 @@ Der Regierungsrat bezeichnet eine Ansprechstelle für Integrationsfragen, welche
 
 <sup>1</sup> Sieht das Bundesrecht die richterliche Überprüfung einer Zwangsmassnahme oder die Zustimmung zu einer Zwangsmassnahme vor, so urteilt als kantonale richterliche Behörde die Einzelrichterin oder der Einzelrichter des Zwangsmassnahmengerichts.
 
-<sup>2</sup> Für die Anordnung der Durchsuchung von Wohnungen und Räumen nach einem erstinstanzlichen Entscheid (Art. 70 Abs. 2 AuG) ist die kantonale Staatsanwaltschaft zuständig.
+<sup>2</sup> Für die Anordnung der Durchsuchung von Wohnungen und Räumen nach einem erstinstanzlichen Entscheid (Art. 70 Abs. 2 AuG) ist die Staatsanwaltschaft zuständig.
 
 ###### § 8 2. Gemeinden
 
@@ -257,11 +257,11 @@ Verfügungen und Entscheide kantonaler Ämter und des Departementes können gem�
 
 <sup>3</sup> Es tritt auf den 1. Januar 2009 in Kraft.[^13]
 
-[^1]: GS 22-8 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54c), vom 18. November 2009 (Justizverordnung, GS 22-82k) vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80y), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9c).
+[^1]: GS 22-8 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54c), vom 18. November 2009 (Justizverordnung, GS 22-82k) vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80y), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9c) und vom 14. März 2018 (KRB Übertragung der Aufgaben der Strafverfolgung und des Strafvollzugs auf den Kanton, GS 25-24b).
 [^2]: Angenommen in der Volksabstimmung vom 28. September 2008 mit 20 412 Ja gegen 9798 Nein (Abl 2008 2035).
 [^3]: SR 142.20.
 [^4]: SR 142.31.
-[^5]: Abs. 1 und 2 in der Fassung vom 18. November 2009.
+[^5]: Abs. 1 in der Fassung vom 18. November 2009, Abs. 2 in der Fassung vom 14. März 2018.
 [^6]: Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2008.
 [^7]: Gesetz über die Sozialhilfe vom 18. Mai 1983, SRSZ 380.100; Vollziehungsverordnung zum Gesetz über die Sozialhilfe vom 30. Oktober 1984, SRSZ 380.111.
 [^8]: Neu eingefügt am 25. Oktober 2017.
@@ -269,4 +269,4 @@ Verfügungen und Entscheide kantonaler Ämter und des Departementes können gem�
 [^10]: Neu eingefügt am 25. Oktober 2017.
 [^11]: SRSZ 231.110.
 [^12]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^13]: Abl 2008 1096; Änderungen vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83 in Kraft getreten.
+[^13]: Abl 2008 1096; Änderungen vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) und vom 14. März 2018 am 1. Januar 2021 (Abl 2020 1251) in Kraft getreten.
