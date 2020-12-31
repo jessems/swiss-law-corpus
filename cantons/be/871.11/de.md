@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/101615/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 871.11
 
 Feuerschutz- und Feuerwehrgesetz * (FFG)
-vom 20.01.1994 (Stand 01.01.2020)
+vom 20.01.1994 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -73,13 +73,13 @@ Feuerschutzaufgaben
 Der Feuerschutz umfasst insbesondere die folgenden Aufgaben:
 a
 b
-c
+c*
 d
 e
 
 Festlegen feuerschutztechnischer Auflagen im Rahmen von Baubewilligungs-, Plangenehmigungs- sowie Betriebs- und Gewerbebewilligungsverfahren,
 periodische, feuerschutztechnische Kontrollen bestehender Gebäude, Anlagen und Einrichtungen,
-Reinigung und Kontrolle von Feuerungs- und Rauchabzugsanlagen,
+Reinigung und Kontrolle von Feuerungs- und Abgasanlagen,
 Ausbildung der Vollzugsorgane und
 Information der Öffentlichkeit über den Feuerschutz.
 
@@ -129,43 +129,48 @@ Eigentümers oder einer zur Vertretung bezeichneten Person vorzunehmen.
 Für die Behebung von Mängeln sind angemessene Fristen einzuräumen und
 unverzüglich die erforderlichen Sofortmassnahmen zu treffen, wenn die Feuergefahr besonders gross ist.
 
-2.3 Reinigung von Feuerungsanlagen
+2.3 Reinigung und Kontrolle von Feuerungs- und Abgasanlagen *
 Art. 10
 Grundsatz
 1
-Feuerungs- und Rauchabzugsanlagen, die mit festen oder flüssigen Brennstoffen betrieben werden, sind nach Massgabe der feuerschutztechnischen, lufthygienischen und energetischen Erfordernisse periodisch zu reinigen.
+Die Gebäudeeigentümerinnen und Gebäudeeigentümer haben die
+Feuerungs- und Abgasanlagen, die mit festen oder flüssigen Brennstoffen
+betrieben werden, nach Massgabe der feuerschutztechnischen, lufthygienischen und energetischen Erfordernisse periodisch reinigen zu lassen. *
 2
 
-Die Reinigung von Feuerungs- und Rauchabzugsanlagen ist grundsätzlich
-Aufgabe der Kaminfegerin oder des Kaminfegers.
+Sie dürfen für die Reinigung grundsätzlich nur Kaminfegerinnen und Kaminfeger beauftragen, die über eine Konzession zur Berufsausübung verfügen. *
 3
 
-Der Regierungsrat legt die Ausnahmen durch Verordnung fest. Er kann insbesondere die Selbstreinigung von Feuerungen und Rauchabzugsanlagen zulassen, wenn dazu kein besonderes Fachwissen erforderlich ist.
+Der Regierungsrat legt die Ausnahmen durch Verordnung fest. Er kann insbesondere die Selbstreinigung zulassen, wenn dazu kein besonderes Fachwissen erforderlich ist. *
 Art. 11
-Organisation
+Konzession *
 1
-Der Regierungsrat teilt den Kanton in Kaminfegerkreise ein. In diesen haben
-die jeweilige Kreisinhaberin oder der Kreisinhaber grundsätzlich das alleinige
-Reinigungsrecht.
+Die Erteilung einer Konzession setzt das eidgenössische Kaminfegermeisterdiplom oder den Nachweis einer gleichwertigen Ausbildung voraus. *
 2
 
-Anstände bei der Verrichtung der Kaminfegerarbeiten berechtigen Hauseigentümerin oder Hauseigentümer, die Inhaberin oder den Inhaber eines Nachbarkreises mit den Arbeiten zu betrauen.
+Der Regierungsrat kann zur Ausübung dieses Berufs weitere persönliche Voraussetzungen sowie Weiterbildungspflichten durch Verordnung festlegen. *
 3
 
-Der Regierungsrat legt die Wählbarkeitsvoraussetzungen und die Aufgaben
-der Kreisinhaberin oder des Kreisinhabers fest und erlässt einen Kaminfegertarif.
+Wer ausserhalb des Kantons als Kaminfegerin oder Kaminfeger in einem Monopolsystem tätig ist, erhält keine Konzession. *
+4
+
+Reinigungsarbeiten und Brandschutzkontrollen dürfen Kaminfegerinnen und
+Kaminfeger ohne Konzession sowie Personen mit gleichwertiger Ausbildung
+und Lernende nur vornehmen, wenn sie von konzessionierten Kaminfegerinnen und Kaminfegern beaufsichtigt werden. *
 Art. 12
-Reinigungs- und Kontrollpflicht
+Reinigungs-, Kontroll- und Meldepflicht *
 1
 Anlässlich der Reinigung hat sich die Kaminfegerin oder der Kaminfeger zu
-vergewissern, ob die Feuerungs- und Rauchabzugsanlagen den Feuerschutzvorschriften entsprechen.
-2
-
-Festgestellte Mängel sind der Gebäudeeigentümerin oder dem Gebäudeeigentümer und der Gemeinde schriftlich zu melden.
+vergewissern, dass die Feuerungs- und Abgasanlagen den Feuerschutzvorschriften entsprechen. *
 
 871.11
 
 4
+
+2
+
+Festgestellte Mängel sind der Gebäudeeigentümerin oder dem Gebäudeeigentümer und der für die feuerschutztechnische Aufsicht zuständigen Stelle
+schriftlich zu melden. *
 
 3 Schadenbekämpfung
 3.1 Aufgaben der Feuerwehren *
@@ -208,16 +213,16 @@ Stützpunktfeuerwehren
 1
 Der Regierungsrat kann nach Rücksprache mit den betroffenen Gemeinden
 besonders geeignete Feuerwehren zur Unterstützung anderer Gemeinden bezeichnen.
-Art. 17
-Sondereinsätze, Sonderstützpunkte
-1
-Einsätze von Stützpunktfeuerwehren , die der Bekämpfung ausserordentlicher Schadenlagen wie Öl-, Chemie-, Strahlenereignissen und Unfällen auf
-Strassen, Bahnanlagen und in Tunneln dienen, gelten als Sondereinsätze. *
 
 5
 
 871.11
 
+Art. 17
+Sondereinsätze, Sonderstützpunkte
+1
+Einsätze von Stützpunktfeuerwehren , die der Bekämpfung ausserordentlicher Schadenlagen wie Öl-, Chemie-, Strahlenereignissen und Unfällen auf
+Strassen, Bahnanlagen und in Tunneln dienen, gelten als Sondereinsätze. *
 2
 
 Der Regierungsrat bezeichnet die erforderliche Zahl geeigneter Stützpunkte
@@ -254,7 +259,6 @@ eigene Kosten Betriebsfeuerwehren zu bilden. *
 2
 
 Die Betriebsfeuerwehren unterstehen der Aufsicht der betreffenden Gemeindefeuerwehren. *
-
 1)
 
 BSG 551.1
@@ -537,31 +541,27 @@ BSG 155.21
 
 Für feuerschutztechnische Anpassungen bestehender Bauten sind ausreichende Fristen zu gewähren.
 
-4.3 Reinigung von Feuerungsanlagen
+4.3 Konzessions- und Aufsichtsbehörde für die Kaminfegerinnen und
+Kaminfeger *
 Art. 41
-Wahl- und Aufsichtsbehörde der Kaminfeger
+*
 1
-Wahl- und Aufsichtsbehörde für Kaminfegerinnen und Kaminfeger ist die Gebäudeversicherung des Kantons Bern. *
+Konzessions- und Aufsichtsbehörde für die Kaminfegerinnen und Kaminfeger
+ist die Gebäudeversicherung. *
 2
 
-Die Aufsichtsbehörde kann Kaminfegerinnen oder Kaminfeger bei wiederholten Amtspflichtverletzungen verwarnen oder ins Provisorium versetzen. Bei
-groben Amtspflichtverletzungen kann sie die vorzeitige Entlassung verfügen.
-3
+Sie kann *
 
+a*
+
+bei wiederholten Konzessionsverletzungen die Kaminfegerin oder den Kaminfeger verwarnen oder die Konzession einschränken,
+b * bei groben Konzessionsverletzungen die Konzession widerrufen.
+3
 Der Regierungsrat regelt die Aufgaben nach Absatz 1 sowie deren Abgeltung
-durch Verordnung. Die Volkswirtschaftsdirektion schliesst mit der GVB eine
-Leistungsvereinbarung mit entsprechenden Zielvorgaben ab. *
-Art. 42
-Rechtspflege
-1
-Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt auf Klage
-hin vermögensrechtliche Streitigkeiten zwischen Hauseigentümerin oder Hauseigentümer und Kaminfegerin oder Kaminfeger.
-2
+durch Verordnung. Die Volkswirtschaftsdirektion schliesst mit der Gebäudeversicherung eine Leistungsvereinbarung mit entsprechenden Zielvorgaben ab. *
+Art. 42 *
 
-In den übrigen Streitigkeiten trifft die Regierungsstatthalterin oder der Regierungsstatthalter eine Verfügung. Diese unterliegt der Beschwerde an die Volkswirtschaftsdirektion. *
-3
-
-Im übrigen richtet sich das Verfahren nach den Vorschriften des VRPG. *
+…
 
 4.4 Schadenbekämpfung
 Art. 43
@@ -580,10 +580,6 @@ aus. *
 
 Sie sorgt für die Ausbildung der Feuerwehren, insbesondere ihrer Kader. *
 
-871.11
-
-12
-
 3
 
 Der Regierungsrat überträgt der Gebäudeversicherung durch Verordnung die
@@ -592,6 +588,11 @@ Unfällen auf Strassen, Bahnanlagen, Schiffen und in Tunneln. *
 4
 
 Er kann ihr durch Verordnung weitere Aufgaben im Fachbereich der Feuerwehr übertragen. Die Einzelheiten sind mittels Leistungsvereinbarung zu regeln. *
+
+871.11
+
+12
+
 Art. 45
 Rechtspflege
 1
@@ -616,34 +617,32 @@ Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
 Er kann technische Normen anerkannter Organisationen ganz oder teilweise
 verbindlich erklären.
+3
+
+Er kann vorsehen, dass die mit dem Vollzug der Reinigung von Feuerungsund Abgasanlagen betrauten Behörden die Ersatzvornahme anordnen können. *
 
 5 Strafen
 Art. 47
 Strafbestimmungen
 1
 Mit Busse von 20 bis 20'000 Franken wird bestraft, wer
-a
-b
-c
-d*
+a*
 
-unbefugt eine Handlung vornimmt, die nach diesem Gesetz bewilligungspflichtig ist,
-eine Bewilligung überschreitet,
+unbefugt eine Handlung vornimmt, die nach diesem Gesetz konzessionsoder bewilligungspflichtig ist,
+b * eine Konzession oder Bewilligung überschreitet,
+c
 rechtskräftigen Verfügungen nicht nachkommt oder
-Pflichten, die ein ordnungsgemässer Feuerwehrbetrieb mit sich bringt,
+d * Pflichten, die ein ordnungsgemässer Feuerwehrbetrieb mit sich bringt,
 nicht erfüllt.
+2
+In schweren Fällen kann auf Busse bis zu 50'000 Franken erkannt werden. *
+3
+
+In besonders leichten Fällen kann von Strafe abgesehen werden.
 
 13
 
 871.11
-
-2
-
-In schweren Fällen kann auf Busse bis zu 50'000 Franken erkannt werden. *
-
-3
-
-In besonders leichten Fällen kann von Strafe abgesehen werden.
 
 Art. 48
 Widerhandlung in Geschäftsbetrieben
@@ -687,18 +686,8 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-1)
-2)
-
 Gesetz vom 6. Juni 1971 über die Gebäudeversicherung 1):
 Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege 2):
-
-Aufgehoben durch G vom 9. 6. 2010 über die Gebäudeversicherung, BSG 873.11
-BSG 155.21
-
-871.11
-
-14
 
 Art. 53
 Aufhebung von Erlassen
@@ -706,17 +695,35 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1.
 2.
-3.
+
+1)
+2)
 
 Gesetz vom 6. Juli 1952 über die Wehrdienste
 Dekret vom 26. Mai 1953 über das Feuerwehrwesen und die Abwehr von
 Elementarschäden
+Aufgehoben durch G vom 9. 6. 2010 über die Gebäudeversicherung, BSG 873.11
+BSG 155.21
+
+871.11
+3.
+
+14
+
 Dekret vom 13. November 1986 über die Feuerpolizei
 
 Art. 54
 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+T1 Übergangsbestimmung der Änderung vom 05.12.2019 *
+Art. T1-1 * Datenübermittlung
+1
+Die bisherigen Inhaberinnen und Inhaber der Kaminfegerkreise haben der
+Gebäudeversicherung innert eines Monats seit Inkrafttreten der Änderung dieses Gesetzes die Adressen der Eigentümerinnen und Eigentümer der Gebäude
+mit Feuerungs- oder Abgasanlagen unentgeltlich und sortiert nach Gemeinden
+zu übermitteln.
 
 Bern, 20. Januar 1994
 
@@ -978,6 +985,27 @@ Beschluss
 20.02.2013
 10.02.2019
 10.02.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
 
 16
 Inkrafttreten
@@ -1005,6 +1033,27 @@ Inkrafttreten
 01.01.2014
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Art. 44 Abs. 4
@@ -1031,6 +1080,27 @@ Art. 45 Abs. 3
 Art. 28 Abs. 2
 Art. 17a
 Art. 18 Abs. 4
+Art. 5 Abs. 1, c
+Titel 2.3
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Titel 4.3
+Art. 41
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 41 Abs. 2, a
+Art. 41 Abs. 2, b
+Art. 41 Abs. 3
+Art. 42
 
 Änderung
 eingefügt
@@ -1057,6 +1127,27 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
 
 BAG-Fundstelle
 02-67
@@ -1083,16 +1174,87 @@ BAG-Fundstelle
 13-17
 19-077
 19-077
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
 
 17
+Beschluss
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
 
 871.11
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+Art. 46 Abs. 3
+Art. 47 Abs. 1, a
+Art. 47 Abs. 1, b
+Titel T1
+Art. T1-1
+
+Änderung
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+20-121
+20-121
+20-121
+20-121
+20-121
+
+871.11
+
+18
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Erlasstitel
 Art. 4 Abs. 2, a
+Art. 5 Abs. 1, c
+Titel 2.3
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 Titel 3.1
 Art. 13 Abs. 1
 Art. 13 Abs. 2, d
@@ -1119,24 +1281,24 @@ Art. 25 Abs. 1
 Art. 25 Abs. 2
 Art. 26 Abs. 1
 Art. 27
-Art. 28
-Art. 28 Abs. 2
-Art. 29
-Titel 3.4
-Art. 30 Abs. 1
-Art. 30 Abs. 2
-Art. 30 Abs. 3
-Art. 31
-Art. 33 Abs. 1
-Titel 3.5
-Art. 34
-Art. 37 Abs. 1
-Art. 37 Abs. 2
 
 Beschluss
 20.01.1994
 25.03.2002
 25.03.2002
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
 25.03.2002
 25.03.2002
 24.06.2004
@@ -1163,24 +1325,24 @@ Beschluss
 25.03.2002
 25.03.2002
 25.03.2002
-25.03.2002
-20.02.2013
-25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-07.06.2001
-07.06.2001
-29.10.2008
-29.10.2008
 
 Inkrafttreten
 01.01.1995
 01.01.2003
 01.01.2003
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2003
 01.01.2003
 01.01.2005
@@ -1207,22 +1369,22 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
-01.01.2003
-01.01.2014
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2002
-01.01.2002
-01.01.2009
-01.01.2009
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -1251,24 +1413,24 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 94-68
 02-67
 02-67
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
 02-67
 02-67
 04-100
@@ -1295,26 +1457,34 @@ BAG-Fundstelle
 02-67
 02-67
 02-67
-02-67
-13-17
-02-67
-02-67
-02-67
-02-67
-02-67
-02-67
-02-67
-01-91
-01-91
-08-123
-08-123
 
-871.11
+19
 Element
+Art. 28
+Art. 28 Abs. 2
+Art. 29
+Titel 3.4
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 31
+Art. 33 Abs. 1
+Titel 3.5
+Art. 34
+Art. 37 Abs. 1
+Art. 37 Abs. 2
 Art. 39 Abs. 1
 Art. 40 Abs. 2
+Titel 4.3
+Art. 41
 Art. 41 Abs. 1
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 41 Abs. 2, a
+Art. 41 Abs. 2, b
 Art. 41 Abs. 3
+Art. 41 Abs. 3
+Art. 42
 Art. 42 Abs. 2
 Art. 42 Abs. 3
 Art. 43 Abs. 1
@@ -1331,17 +1501,38 @@ Art. 45 Abs. 3
 Art. 45 Abs. 3
 Art. 45 Abs. 3
 Art. 45 Abs. 4
+Art. 46 Abs. 3
+Art. 47 Abs. 1, a
+Art. 47 Abs. 1, b
 Art. 47 Abs. 1, d
-Art. 47 Abs. 2
-Art. 50 Abs. 1
-Art. 50 Abs. 2
 
-18
+871.11
 Beschluss
 25.03.2002
+20.02.2013
 25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+07.06.2001
+07.06.2001
+29.10.2008
+29.10.2008
+25.03.2002
+25.03.2002
+05.12.2019
+05.12.2019
 28.03.2006
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
 09.06.2010
+05.12.2019
+05.12.2019
 29.10.2008
 29.10.2008
 25.03.2002
@@ -1358,46 +1549,62 @@ Beschluss
 29.10.2008
 09.06.2010
 29.10.2008
-25.03.2002
-14.12.2004
-25.03.2002
+05.12.2019
+05.12.2019
+05.12.2019
 25.03.2002
 
 Inkrafttreten
 01.01.2003
+01.01.2014
 01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2002
+01.01.2002
+01.01.2009
+01.01.2009
+01.01.2003
+01.01.2003
+01.01.2021
+01.01.2021
 01.01.2010
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2011
+01.01.2021
+01.01.2021
+01.01.2009
+01.01.2009
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2011
+01.01.2003
 01.01.2011
 01.01.2009
-01.01.2009
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2011
-01.01.2003
-01.01.2011
-01.01.2009
 01.01.2003
 01.01.2009
 01.01.2003
 01.01.2009
 01.01.2011
 01.01.2009
-01.01.2003
-01.01.2007
-01.01.2003
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2003
 
 Änderung
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1411,15 +1618,62 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
 02-67
+13-17
 02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+01-91
+01-91
+08-123
+08-123
+02-67
+02-67
+20-121
+20-121
 08-134
+20-121
+20-121
+20-121
+20-121
 10-114
+20-121
+20-121
 08-123
 08-123
 02-67
@@ -1436,7 +1690,44 @@ BAG-Fundstelle
 08-123
 10-114
 08-123
+20-121
+20-121
+20-121
 02-67
+
+871.11
+Element
+Art. 47 Abs. 2
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Titel T1
+Art. T1-1
+
+20
+Beschluss
+14.12.2004
+25.03.2002
+25.03.2002
+05.12.2019
+05.12.2019
+
+Inkrafttreten
+01.01.2007
+01.01.2003
+01.01.2003
+01.01.2021
+01.01.2021
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 06-129
 02-67
 02-67
+20-121
+20-121
