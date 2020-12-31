@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/188786/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Personalgesetz * (Personalverordnung)
-Vom 19. Dezember 2000 (Stand 1. August 2019)
+Vom 19. Dezember 2000 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 5, § 6 Bst. b, c und e, § 13 Abs. 2, § 16 Abs. 2, § 19 Abs. 4,
@@ -131,10 +131,9 @@ als 3-mal hintereinander abgeschlossen werden.
 § 6a *
 Beschwerde
 1
-Die Zuweisung der Lohnklasse und der Erfahrungsstufe kann von den Mitarbeitenden innert 10 Tagen nach der gegenseitigen Unterzeichnung des
-Arbeitsvertrags beim Regierungsrat bzw. von den Mitarbeitenden der Gerichte
-sowie des Ombudsman beim Kantonsgericht mit Beschwerde angefochten
-werden.
+Die Einreihung in ein Lohnband und die Zuweisung der Position im Lohnband
+kann von den Mitarbeitenden innert 10 Tagen nach der gegenseitigen Unterzeichnung des Arbeitsvertrags beim Regierungsrat bzw. von den Mitarbeitenden der Gerichte sowie der Aufsichtsstelle Datenschutz, der Finanzkontrolle
+und des Ombudsman beim Kantonsgericht mit Beschwerde angefochten werden. *
 § 7
 Personalakten
 1
@@ -150,13 +149,7 @@ Anstellungsbehörde sowie dem Personalamt steht das Akteneinsichtsrecht zu.
 2
 Im Bereich der Lehrpersonen haben das Amt für Volksschulen für den Volksschulbereich, das Amt für Berufsbildung und Berufsberatung für den Berufsschulbereich und der Personaldienst der Bildungs-, Kultur- und Sportdirektion
 sowie das Personalamt in sämtliche Personalakten Einsicht. *
-§ 8a *
 
-Beizug einer Fachperson in Bedrohungs- oder Gefahrensituationen
-1
-Besteht für Mitarbeitende eine Bedrohungs- oder Gefahrensituation, können
-die Generalsekretärinnen und Generalsekretäre der Direktionen, die Landschreiberin oder der Landschreiber, eine Leiterin oder ein Leiter der Gerichtsverwaltung und die Vorsteherinnen bzw. Vorsteher der besonderen Behörden
-vom Regierungsrat bezeichnete Fachpersonen für die Beurteilung der Bedrohungs- oder Gefahrensituation beiziehen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -165,36 +158,57 @@ GS 33.1471
 
 150.11
 
-2
+§ 8a *
 
+Beizug einer Fachperson in Bedrohungs- oder Gefahrensituationen
+1
+Besteht für Mitarbeitende eine Bedrohungs- oder Gefahrensituation, können
+die Generalsekretärinnen und Generalsekretäre der Direktionen, die Landschreiberin oder der Landschreiber, eine Leiterin oder ein Leiter der Gerichtsverwaltung und die Vorsteherinnen bzw. Vorsteher der besonderen Behörden
+vom Regierungsrat bezeichnete Fachpersonen für die Beurteilung der Bedrohungs- oder Gefahrensituation beiziehen. *
+2
 Wird zur Beurteilung einer Bedrohungs- oder Gefahrensituation eine Fachperson beigezogen, welche nicht der kantonalen Personalgesetzgebung untersteht, so ist die Schweigepflicht gegenüber Dritten sicherzustellen.
 1.2 Mitarbeitendengespräch *
 § 9*
 Allgemeines
 1
-Das Personalamt erlässt Richtlinien zur Durchführung von Mitarbeitendengesprächen. Das Mitarbeitendengesprächs-Formular bildet einen integrierenden
-Bestandteil dieser Richtlinien.
+Das Personalamt erlässt Richtlinien zur Durchführung von Mitarbeitendengesprächen. Das Mitarbeitendengesprächs-Formular bildet einen integralen Bestandteil dieser Richtlinien. *
+1bis
+Die Bildungs-, Kultur- und Sportdirektion erlässt Richtlinien zur Durchführung von Mitarbeitendengesprächen mit dem unterrichtenden Personal. Die dafür notwendigen Formulare bilden einen integralen Bestandteil dieser Richtlinien. *
 2
-Die Anstellungsbehörde führt eine Kontrolle über die Durchführung der Mitarbeitendengespräche und stellt sicher, dass die ausgefüllten Formulare rechtzeitig vollständig vorliegen. *
+Die Anstellungsbehörde führt eine Kontrolle über die Durchführung der Mitarbeitendengespräche und stellt sicher, dass die ausgefüllten Formulare und Unterlagen, insbesondere die Mitarbeitendenbeurteilungen, rechtzeitig vollständig
+vorliegen. *
 3
-Mit den Lehrpersonen werden Mitarbeitendengespräche gemäss den Richtlinien der Bildungs-, Kultur- und Sportdirektion durchgeführt.
+…*
 4
-Die Gesprächsunterlagen sind den Personalakten beizufügen, und das Bewertungsergebnis ist zu Auswertungszwecken zu erfassen.
+Die Formulare und Unterlagen sind den Personalakten beizufügen, und das
+Beurteilungsergebnis ist zu erfassen. *
 5
-Das Ergebnis der Gesamtbeurteilung der Mitarbeitendengespräche ist
-massgebend für die Gewährung des Erfahrungsstufenanstiegs. Ausgenommen
-davon ist das unterrichtende Personal der öffentlichen Schulen des Kantons
-und der Einwohnergemeinden sowie die Schulleitungen der Primarstufe und
-der Musikschulen. *
+Das Ergebnis der jährlichen Mitarbeitendenbeurteilung ist für die Gewährung
+der individuellen Lohnentwicklung im folgenden Kalenderjahr massgebend. *
 § 10 *
 Durchführung
 1
-Die Vorgesetzten führen mit den Mitarbeitenden Gespräche und zwar:
-a.
-bei unbefristeten und auf mehr als 12 Monate befristeten Arbeitsverträgen
-spätestens 10 Tage vor Ablauf der Probezeit;
+Die Vorgesetzten führen mit den Mitarbeitenden Gespräche und zwar bei unbefristeten und auf 12 und mehr Monate befristeten Arbeitsverträgen: *
+a. * spätestens 10 Tage, beim unterrichtenden Personal spätestens 30 Tage
+vor Ablauf der Probezeit;
 b.
 nach Ablauf der Probezeit in der Regel jährlich.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+5
+
+150.11
+
+1bis
+
+Mit dem unterrichtenden Personal finden die Mitarbeitendengespräche nach
+den betrieblichen Möglichkeiten grundsätzlich jährlich, mindestens aber
+alle 3 Jahre statt. Kann kein Mitarbeitendengespräch durchgeführt werden, erfolgt zumindest die Mitarbeitendenbeurteilung. Das Nähere regeln die Richtlinien. *
+1ter
+Die Richtlinien regeln die Fälle, in denen keine jährliche Mitarbeitendenbeurteilung erfolgt. *
 2
 Mit ihrer Unterschrift auf dem Mitarbeitendengesprächs-Formular bestätigen
 die Mitarbeitenden, dass das Gespräch stattgefunden hat und sie vom Inhalt
@@ -206,18 +220,9 @@ höchsten Beurteilungskategorie der nächst höher vorgesetzten Person im Voraus
 Zweitgespräch *
 1
 Ist die Mitarbeiterin oder der Mitarbeiter mit der Beurteilung nicht einverstanden, kann sie oder er innerhalb von 10 Arbeitstagen ein Zweitgespräch mit der
-nächst höher vorgesetzten Person verlangen. *
+nächsthöhervorgesetzten Person, beim unterrichtenden Personal mit dem Präsidium des Schulrats verlangen. *
 2
 Die oder der Erstbeurteilende ist zu dem Gespräch beizuziehen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-5
-
-150.11
-
 § 12 *
 Ungenügende Leistungen von Mitarbeitenden
 1
@@ -228,9 +233,7 @@ a. * schriftliche Verwarnung oder
 b. * …
 c * Kündigung des Arbeitsverhältnisses.
 2
-Beim unterrichtenden Personal der öffentlichen Schulen des Kantons und der
-Einwohnergemeinden sowie bei den Schulleitungen der Primarstufe und der
-Musikschule muss zudem die Massnahme der Nichtgewährung des Erfahrungsstufenanstiegs in Erwägung gezogen werden, beim übrigen Personal erfolgt gestützt auf § 27 Abs. 1bis kein Erfahrungsstufenanstieg. *
+…*
 § 13 *
 Controlling
 1
@@ -240,7 +243,16 @@ Das Personalamt wertet die Beurteilungsergebnisse der Mitarbeitendengespräche a
 Schriftliche Verwarnung
 1
 Eine Verwarnung ist insbesondere dann auszusprechen, wenn bei einer Mitarbeiterin oder einem Mitarbeiter Mängel in der Leistung oder im Verhalten vorliegen. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+6
+
+150.11
+
 2
+
 Zuständig für das Aussprechen einer schriftlichen Verwarnung ist die Anstellungsbehörde. *
 3
 Die Verwarnung muss schriftlich und begründet sein. *
@@ -254,16 +266,7 @@ Die Verbesserung der Mängel oder des Fehlverhaltens hat auch über die
 angesetzte Frist hinaus anzudauern. *
 3
 Eine Verwarnung ist nicht anfechtbar.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-6
 1.4 Beendigung
-
 § 16
 Kündigung
 1
@@ -296,15 +299,6 @@ Befristeter Arbeitsvertrag
 Das Arbeitsverhältnis endet:
 a.
 mit dem Ablauf der Frist;
-b.
-durch Kündigung;
-die Bestimmungen für den unbefristeten Vertrag gelten sinngemäss.
-1.5 Lohnwesen
-§ 21 *
-Lohnkosten
-1
-Die Direktionen, die Gerichte und die besonderen Behörden sind für die Einhaltung und Entwicklung der Lohnkosten im Rahmen ihrer Finanzkompetenz
-verantwortlich.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -313,18 +307,27 @@ GS 33.1471
 150.11
 
 7
+b.
+durch Kündigung;
+die Bestimmungen für den unbefristeten Vertrag gelten sinngemäss.
+1.5 Lohnwesen
 
-§ 22 *
-Einreihungskompetenz
+§ 21 *
+Lohnkosten
 1
-Die Anstellungsbehörde, bei Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, reiht die Mitarbeitenden in eine Lohnklasse ein und berechnet die Erfahrungsstufe.
+Die Direktionen, die Gerichte und die besonderen Behörden sind für die Einhaltung und Entwicklung der Lohnkosten im Rahmen ihrer Finanzkompetenz
+verantwortlich.
+§ 22 *
+Einreihungs- und Zuweisungskompetenz *
+1
+Die Anstellungsbehörde, bei Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, reiht die Mitarbeitenden in ein Lohnband ein und weist die Position im
+Lohnband zu. *
 2
 Grundlagen hierfür sind der Einreihungsplan, die Modellumschreibungen und
 der Stelleninhalt. Die Richtlinien des Personalamtes für die Berechnung des
 beruflichen und ausserberuflichen Erfahrungsanteils sind verbindlich.
 3
-Die Lohnklasse ermittelt sich aus der für die Stelle zutreffenden
-Modellumschreibungen bzw. Richtposition. *
+Das Lohnband ermittelt sich aus der für die Stelle zutreffenden Modellumschreibung bzw. Richtposition. *
 4
 Die Modellumschreibung bzw. Richtposition ist dann zutreffend, wenn die
 Stellenanforderungen
@@ -347,6 +350,14 @@ für Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion, zugesprochene
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+8
+
+150.11
+
 § 25 *
 Erziehungszulagen
 1
@@ -356,19 +367,7 @@ Auftrag der Bildungs-, Kultur- und Sportdirektion, zur Feststellung der Anspruch
 1
 Haben nach § 29 Abs. 7 des Dekrets vom 8. Juni 20001) zum Personalgesetz
 beide Elternteile Anspruch auf eine Erziehungszulage, wird ihnen diese anhand ihres Pensums und Lohnansatzes ausbezahlt. *
-
-1) SGS 150.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-8
-
-150.11
-
 2
-
 Ergeben die Arbeitspensen der beiden Elternteile mehr als 100 %, besteht ein
 Anspruch auf eine Erziehungszulage wie folgt:
 a.
@@ -376,42 +375,32 @@ Dem Elternteil mit dem höheren, vertraglichen Arbeitspensum wird die Erziehungs
 b.
 die allfällige Differenz zu einem 100-%-Pensum wird dem 2. Elternteil anhand dessen Pensums und Lohnansatzes ausbezahlt.
 § 26
-Einreihung in eine andere Lohnklasse
+Einreihung in ein anderes Lohnband *
 1
-Für eine Änderung der Lohnklasse infolge einer Änderung der Funktion ist die
-Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion
-zuständig. *
+Für eine Einreihung in ein anderes Lohnband infolge einer Änderung der
+Funktion ist die Anstellungsbehörde, für das unterrichtende Personal, die Bildungs-, Kultur- und Sportdirektion zuständig. *
 2
-Eine Änderung der Lohnklasse innerhalb der Probezeit ist nicht zulässig.
+Eine Einreihung in ein anderes Lohnband innerhalb der Probezeit ist nicht zulässig. *
+§ 26a * Generelle Lohnentwicklung
+1
+Wird ein Teuerungsausgleich durch den Landrat gewährt, werden neben der
+Anpassung der Lohntabelle zudem die Löhne der in Lohnbänder eingereihten
+Mitarbeitenden per 1. Januar des folgenden Jahres um den beschlossenen
+Prozentsatz angepasst.
+2
+Für die unter die Ausnahmen des Lohnbandsystems fallenden Mitarbeitenden
+der Gruppen A, B und D gemäss Anhang II Personaldekret wirken sich die Anpassungen der Lohntabelle direkt auf die Löhne der Mitarbeitenden aus.
 § 27 *
-Erfahrungsstufenanstieg
+Individuelle Lohnentwicklung *
 1
-Der Stellenauftrag und die Stellenanforderungen sind erfüllt, wenn die Leistung einer Mitarbeiterin oder eines Mitarbeiters in der Gesamtbeurteilung mit
-«Gut» bewertet wird. *
+Der Regierungsrat beschliesst jährlich die Mittel für die individuelle Lohnentwicklung in Höhe von ca. 1 % der Gesamtlohnsumme. *
 1bis
-Wird die Leistung einer Mitarbeiterin oder eines Mitarbeiters in der Gesamtbeurteilung des Mitarbeitendengesprächs mit «Ungenügend» beurteilt, erfolgt
-kein Erfahrungsstufenanstieg. *
+…*
 2
-Für Mitarbeitende, deren Leistung in der Gesamtbeurteilung des Mitarbeitendengesprächs mit «Sehr gut» beurteilt wird, muss geprüft werden, ob in einem
-Kalenderjahr maximal 1 zusätzliche lohnwirksame Stufe gewährt werden
-kann. *
-3
-Die Anstellungsbehörde teilt den betroffenen Mitarbeitenden einen ablehnenden Entscheid über die Beschleunigung des Erfahrungsstufenanstiegs in Form
-einer Verfügung mit. *
-§ 27a *
+Die Höhe der individuellen Lohnentwicklung wird mit den Lohnsteuerungsmatrizen prozentual festgelegt und ist abhängig: *
+a. * vom Ergebnis der jährlichen Mitarbeitendenbeurteilung;
+1) SGS 150.1
 
-Erfahrungsstufenanstieg beim unterrichtenden Personal der öffentlichen Schulen des Kantons und der Einwohnergemeinden
-sowie bei den Schulleitungen der Primarstufe und der Musikschulen
-1
-Beim unterrichtenden Personal der öffentlichen Schulen des Kantons und der
-Einwohnergemeinden sowie bei den Schulleitungen der Primarstufe und der
-Musikschulen ist anstelle des Ergebnisses der Gesamtbeurteilung des Mitarbeitendengesprächs die Erfüllung des Stellenauftrags oder der Stellenanforderungen für die Gewährung des Erfahrungsstufenanstiegs massgebend.
-2
-Werden der Stellenauftrag oder die Stellenanforderungen nicht erfüllt, erfolgt
-kein Erfahrungsstufenanstieg.
-3
-Wird eine nachhaltig ausserordentlich gute Leistung erbracht, kann in einem
-Kalenderjahr maximal 1 zusätzliche lohnwirksame Stufe gewährt werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -419,18 +408,87 @@ GS 33.1471
 150.11
 
 9
-4
 
-Die Anstellungsbehörde teilt den betroffenen Mitarbeitenden auf Antrag der
-Anstellungsbehörde ihren ablehnenden Entscheid über die Beschleunigung
-oder ihren Entscheid über die Nichtgewährung des Erfahrungsstufenanstiegs
-in Form einer Verfügung mit.
+b. * von der Position im Lohnband; sowie
+c. * von den durch den Regierungsrat beschlossenen Mitteln gemäss Abs. 1.
+3
+Wird die Leistung einer Mitarbeiterin oder eines Mitarbeiters in der jährlichen
+Mitarbeitendenbeurteilung mit «Gut» oder «Ausserordentlich gut» beurteilt, erfolgt im Folgejahr eine individuelle Lohnentwicklung gemäss Abs. 2. *
+4
+Wird die Leistung einer Mitarbeiterin oder eines Mitarbeiters in der jährlichen
+Mitarbeitendenbeurteilung mit «Ungenügend» beurteilt oder liegt keine jährliche Mitarbeitendenbeurteilung vor, erfolgt im folgenden Kalenderjahr keine individuelle Lohnentwicklung. *
+5
+Die Anstellungsbehörde teilt den Mitarbeitenden auf deren Gesuch hin den
+Entscheid über die individuelle Lohnentwicklung in Form einer Verfügung mit. *
+6
+Das Nähere regelt die Richtlinie des Personalamts. *
+§ 27a *
+
+…
+
+§ 27b * Lohnsteuerungsmatrizen
+1
+Der Regierungsrat beschliesst auf Antrag des Personalamts jährlich je eine
+Lohnsteuerungsmatrix für die Mitarbeitenden der nachfolgende Organisationseinheiten:
+a.
+Finanz- und Kirchendirektion;
+b.
+Volkswirtschafts- und Gesundheitsdirektion;
+c.
+Bau- und Umweltschutzdirektion;
+d.
+Sicherheitsdirektion;
+e.
+Bildungs-, Kultur- und Sportdirektion;
+f.
+Kindergarten- und Primarschulen;
+g.
+Musikschulen;
+h.
+Sekundarstufe I;
+i.
+Berufsbildende Schulen;
+j.
+Gymnasien;
+k.
+Landeskanzlei;
+l.
+Ombudsman;
+m. Aufsichtsstelle Datenschutz;
+n.
+Finanzkontrolle;
+o.
+Staatsanwaltschaft.
+2
+Er teilt den Organisationseinheiten ihre Anteile an der Gesamtsumme für die
+individuelle Lohnentwicklung zu.
+3
+Er legt für alle Lohnsteuerungsmatrizen identische prozentuale Werte für die
+individuelle Lohnentwicklung fest für:
+a.
+Mitarbeitende mit Gesamtbeurteilung «Ungenügend»;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+10
+b.
+
+Mitarbeitende mit Gesamtbeurteilung «Gut», abhängig von der Position
+im Lohnband;
+4
+Das Nähere regelt die Richtlinie des Personalamtes.
+5
+Die Geschäftsleitung des Kantonsgerichts beschliesst auf eigenen Antrag
+jährlich eine Lohnsteuerungsmatrix für die Mitarbeitenden der Gerichte und
+übernimmt dabei die Vorgaben gemäss Abs. 2, 3 und 4.
 § 28 *
 Einreihungsüberprüfung
 1
 Für neue Funktionen oder Funktionen, die eine massgebliche Veränderung
-erfahren haben, überprüft die Anstellungsbehörde die Einreihung. Sie berichtet
-dem Personalamt über Änderungen der Lohnklassen.
+erfahren haben, überprüft die Anstellungsbehörde, beim unterrichtenden Personal die BKSD auf Antrag der Anstellungsbehörde, die Einreihung. Sie berichtet dem Personalamt über Einreihungen in ein anderes Lohnband. *
 2
 Auf Antrag der Anstellungsbehörde überprüft das Personalamt die Einreihung
 einer neuen oder geänderten Funktion und erstellt einen schriftlichen Bericht.
@@ -440,7 +498,8 @@ sind
 mindestens
 der
 Einreihungsplan,
-die Modellumschreibungen und der Fragebogen zur Stellenanalyse.
+die
+Modellumschreibungen und der Fragebogen zur Stellenanalyse. *
 3
 Der Bericht des Personalamtes hat einen begründeten Einreihungsentscheid
 zu enthalten.
@@ -452,10 +511,11 @@ Die Übernahme einer anderen Funktion oder der Wechsel der Anstellungsbehörde b
 § 30 *
 Statistische Aufbereitung und Controlling
 1
-Das Personalamt führt die Statistik über die Entwicklung der Lohnkosten inklusive der funktions- und leistungsbezogenen Zulagen sowie über die Abweichungen vom ordentlichen Stufenanstieg.
+Das Personalamt führt die Statistik über die Entwicklung der Lohnkosten inklusive der funktions- und leistungsbezogenen Zulagen sowie über die individuelle Lohnentwicklung. *
 2
-Das Personalamt überprüft regelmässig die durch die Anstellungsbehörden,
-für Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion, vorgenommenen Einreihungen, gewährten bzw. nicht gewährten Erfahrungsstufen und ausgerichteten Zulagen und berichtet dem Regierungsrat.
+Das Personalamt überprüft regelmässig die durch die Anstellungsbehörden
+bzw. durch die Bildungs-, Kultur- und Sportdirektion vorgenommenen Einreihungen, gewährten bzw. nicht gewährten individuellen Lohnentwicklungen und
+ausgerichteten Zulagen und berichtet dem Regierungsrat. *
 3
 Bei Bedarf beantragt das Personalamt dem Regierungsrat Massnahmen zur
 Verbesserung der Anwendungspraxis der Bestimmungen im Lohnwesen zu ergreifen.
@@ -464,21 +524,20 @@ Verbesserung der Anwendungspraxis der Bestimmungen im Lohnwesen zu ergreifen.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+11
+
+150.11
+
 1.7 Zusammenarbeit mit dem Personalamt
 § 32
 Kompetenzen
 1
 Das Personalamt verkehrt mit den Anstellungsbehörden direkt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-10
-
-150.11
-
 2
-
 Das Personalamt kann gegenüber den dezentralen Personalstellen Richtlinien zur Handhabung des Personalrechts erlassen.
 3
 Für die Besetzung von offenen Stellen durch Mitarbeitende, denen aufgrund
@@ -511,7 +570,6 @@ Hierarchie und alle weiteren Laufbahnhemmnisse sowie bewusste Beeinträchtigung 
 Wer aufgrund einer zulässigen Meldung von einer Benachteiligung betroffen
 ist, kann an den Ombudsman gelangen oder direkt bei der Anstellungsbehörde
 beantragen, diese zu beseitigen.
-
 1) SGS 150
 2) SGS 160
 
@@ -519,7 +577,7 @@ beantragen, diese zu beseitigen.
 
 GS 33.1471
 
-11
+12
 
 150.11
 
@@ -564,7 +622,7 @@ d. * Coaching;
 
 GS 33.1471
 
-12
+13
 
 150.11
 
@@ -623,7 +681,7 @@ GS 33.1471
 
 150.11
 
-13
+14
 3
 
 Die Auswahl und Zuteilung der Teilnehmerinnen und Teilnehmer wird von
@@ -674,7 +732,7 @@ Arbeitgebers an der Teilnahme der Mitarbeitenden an der Personalentwicklungsmass
 
 GS 33.1471
 
-14
+15
 
 150.11
 
@@ -729,7 +787,7 @@ CHF 7‘000.– oder mehr, ist eine Arbeits- und Rückzahlungsverpflichtung abzu
 
 GS 33.1471
 
-15
+16
 8
 
 150.11
@@ -786,7 +844,7 @@ finanzielle Beiträge und/oder
 
 GS 33.1471
 
-16
+17
 
 150.11
 
@@ -835,7 +893,7 @@ Auf die Bedürfnisse des Betriebs oder der Schule ist Rücksicht zu nehmen.
 
 GS 33.1471
 
-17
+18
 
 150.11
 
@@ -897,7 +955,7 @@ des Personaldekrets vom 8. Juni 20001): 1 Arbeitstag.
 
 GS 33.1471
 
-18
+19
 
 150.11
 
@@ -944,7 +1002,7 @@ bei Lehrpersonen der weiterführenden Schulen auf Antrag der Schulleitung die An
 
 GS 33.1471
 
-19
+20
 
 150.11
 
@@ -1003,7 +1061,7 @@ Abs. 4. *
 
 GS 33.1471
 
-20
+21
 
 150.11
 
@@ -1046,7 +1104,7 @@ Mitarbeitende haben Gesuche um Ausübung eines öffentlichen Amtes vor der
 
 GS 33.1471
 
-21
+22
 
 150.11
 
@@ -1106,7 +1164,7 @@ die Leiterinnen und Leiter der Bauabteilungen;
 
 GS 33.1471
 
-22
+23
 
 150.11
 
@@ -1153,10 +1211,17 @@ Für Mitarbeitendengespräche über die Beurteilungsperiode bis zum 30. Juni
 
 GS 33.1471
 
-23
+24
 
 150.11
 
+§ 57b * Übergangsbestimmung zur Änderung vom xxx
+1
+Per 1. Januar 2021 wird der Lohn gemäss der jeweiligen Lohnklasse und Erfahrungsstufe sämtlicher in Lohnklassen eingereihten Mitarbeitenden in die
+Lohnbandsystematik überführt.
+2
+Für den Erfahrungsstufenanstieg per 1. Januar 2021 gilt die Verordnung in
+der Fassung vom 1. Juli 2018.
 8.1 Paritätische Kommission
 § 58
 Zusammensetzung
@@ -1194,20 +1259,19 @@ Kommissionskosten
 1
 Die der Kommission angehörenden Mitarbeiterinnen und Mitarbeiter des
 Kantons erhalten die notwendige Arbeitszeit zur Verfügung gestellt.
-2
-Mitglieder der Kommission, die nicht Mitarbeiterinnen oder Mitarbeiter des
-Kantons sind, erhalten eine Vergütung für die aufgewendete Zeit gemäss den
-Ansätzen, die für Kommissionssitzungen des Landrates gelten.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
 150.11
 
-24
-8.2 Aufhebung und Inkrafttreten
+25
+2
 
+Mitglieder der Kommission, die nicht Mitarbeiterinnen oder Mitarbeiter des
+Kantons sind, erhalten eine Vergütung für die aufgewendete Zeit gemäss den
+Ansätzen, die für Kommissionssitzungen des Landrates gelten.
+8.2 Aufhebung und Inkrafttreten
 § 63
 Aufhebung bisherigen Rechts
 1
@@ -1244,7 +1308,7 @@ GS 33.1471
 
 150.11
 
-25
+26
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1643,7 +1707,7 @@ GS 33.1471
 
 150.11
 
-26
+27
 Beschluss
 
 Inkraft seit
@@ -2070,7 +2134,7 @@ GS 33.1471
 
 150.11
 
-27
+28
 Beschluss
 
 Inkraft seit
@@ -2497,7 +2561,7 @@ GS 33.1471
 
 150.11
 
-28
+29
 Beschluss
 
 Inkraft seit
@@ -2924,7 +2988,7 @@ GS 33.1471
 
 150.11
 
-29
+30
 Beschluss
 
 Inkraft seit
@@ -2997,7 +3061,7 @@ GS 2018.010
 
 15.01.2019
 
-01.01.2019
+01.08.2019
 
 Anhang I
 
@@ -3007,7 +3071,7 @@ GS 2019.001
 
 15.01.2019
 
-01.08.2019
+01.01.2019
 
 Anhang I
 
@@ -3015,13 +3079,420 @@ Inhalt geändert
 
 GS 2019.001
 
+10.11.2020
+
+01.01.2021
+
+§ 6a Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 9 Abs. 1bis
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 9 Abs. 3
+
+aufgehoben
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 9 Abs. 4
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 9 Abs. 5
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 10 Abs. 1, lit. a.
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 10 Abs. 1bis
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 10 Abs. 1ter
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 12 Abs. 2
+
+aufgehoben
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 22
+
+Titel geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 22 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 22 Abs. 3
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 26
+
+Titel geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 26 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 26 Abs. 2
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 26a
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27
+
+Titel geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27 Abs. 1bis
+
+aufgehoben
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27 Abs. 2
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27 Abs. 3
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27 Abs. 4
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27 Abs. 5
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27 Abs. 6
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27a
+
+aufgehoben
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27b
+
+eingefügt
+
+GS 2020.087
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
 150.11
 
-30
+31
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+10.11.2020
+
+01.01.2021
+
+§ 28 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 28 Abs. 2
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 30 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 30 Abs. 2
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 57b
+
+eingefügt
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+Anhang I
+
+Inhalt geändert
+
+GS 2020.087
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+32
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3154,6 +3625,16 @@ eingefügt
 
 GS 37.1213
 
+§ 6a Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 8 Abs. 2
 
 09.03.2004
@@ -3204,6 +3685,26 @@ totalrevidiert
 
 GS 37.1213
 
+§ 9 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 9 Abs. 1bis
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
+
 § 9 Abs. 2
 
 20.03.2018
@@ -3213,6 +3714,36 @@ GS 37.1213
 geändert
 
 GS 2018.010
+
+§ 9 Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 9 Abs. 3
+
+10.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.087
+
+§ 9 Abs. 4
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 9 Abs. 5
 
@@ -3224,6 +3755,16 @@ eingefügt
 
 GS 2018.010
 
+§ 9 Abs. 5
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 10
 
 11.12.2012
@@ -3233,6 +3774,46 @@ GS 2018.010
 totalrevidiert
 
 GS 37.1213
+
+§ 10 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 10 Abs. 1, lit. a.
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 10 Abs. 1bis
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
+
+§ 10 Abs. 1ter
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
 
 § 11
 
@@ -3253,6 +3834,16 @@ GS 37.1213
 geändert
 
 GS 37.1213
+
+§ 11 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 12
 
@@ -3294,6 +3885,23 @@ geändert
 
 GS 2018.010
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+33
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 12 Abs. 2
 
 20.03.2018
@@ -3303,6 +3911,16 @@ GS 2018.010
 eingefügt
 
 GS 2018.010
+
+§ 12 Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.087
 
 § 13
 
@@ -3414,23 +4032,6 @@ totalrevidiert
 
 GS 37.1213
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-31
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 19 Abs. 2
 
 09.03.2004
@@ -3471,6 +4072,26 @@ totalrevidiert
 
 GS 35.47
 
+§ 22
+
+10.11.2020
+
+01.01.2021
+
+Titel geändert
+
+GS 2020.087
+
+§ 22 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 22 Abs. 3
 
 11.12.2012
@@ -3480,6 +4101,16 @@ GS 35.47
 geändert
 
 GS 37.1213
+
+§ 22 Abs. 3
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 22 Abs. 4
 
@@ -3561,6 +4192,16 @@ geändert
 
 GS 37.1213
 
+§ 26
+
+10.11.2020
+
+01.01.2021
+
+Titel geändert
+
+GS 2020.087
+
 § 26 Abs. 1
 
 09.03.2004
@@ -3570,6 +4211,36 @@ GS 37.1213
 geändert
 
 GS 35.47
+
+§ 26 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 26 Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 26a
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
 
 § 27
 
@@ -3581,6 +4252,16 @@ totalrevidiert
 
 GS 37.1213
 
+§ 27
+
+10.11.2020
+
+01.01.2021
+
+Titel geändert
+
+GS 2020.087
+
 § 27 Abs. 1
 
 20.03.2018
@@ -3590,6 +4271,16 @@ GS 37.1213
 geändert
 
 GS 2018.010
+
+§ 27 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 27 Abs. 1bis
 
@@ -3601,6 +4292,16 @@ eingefügt
 
 GS 2018.010
 
+§ 27 Abs. 1bis
+
+10.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.087
+
 § 27 Abs. 2
 
 20.03.2018
@@ -3610,6 +4311,63 @@ GS 2018.010
 geändert
 
 GS 2018.010
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+34
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 27 Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 27 Abs. 2, lit. a.
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
+
+§ 27 Abs. 2, lit. b.
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
+
+§ 27 Abs. 2, lit. c.
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
 
 § 27 Abs. 3
 
@@ -3621,6 +4379,46 @@ geändert
 
 GS 2018.010
 
+§ 27 Abs. 3
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 27 Abs. 4
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
+
+§ 27 Abs. 5
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
+
+§ 27 Abs. 6
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
+
 § 27a
 
 20.03.2018
@@ -3630,6 +4428,26 @@ GS 2018.010
 eingefügt
 
 GS 2018.010
+
+§ 27a
+
+10.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.087
+
+§ 27b
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
 
 § 28
 
@@ -3641,6 +4459,26 @@ totalrevidiert
 
 GS 37.1213
 
+§ 28 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 28 Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 30
 
 11.12.2012
@@ -3650,6 +4488,26 @@ GS 37.1213
 totalrevidiert
 
 GS 37.1213
+
+§ 30 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 30 Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 31
 
@@ -3841,23 +4699,6 @@ eingefügt
 
 GS 2017.076
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-32
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 36 Abs. 1, lit. d.
 
 12.12.2017
@@ -3897,6 +4738,23 @@ GS 2017.076
 eingefügt
 
 GS 2017.076
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+35
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 36 Abs. 1, lit. h.
 
@@ -4268,23 +5126,6 @@ geändert
 
 GS 37.1213
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-33
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 42 Abs. 1
 
 12.12.2017
@@ -4324,6 +5165,23 @@ GS 2017.076
 eingefügt
 
 GS 2017.076
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+36
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 42 Abs. 4
 
@@ -4695,23 +5553,6 @@ geändert
 
 GS 35.47
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-34
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 55a Abs. 1, lit. d.
 
 04.12.2012
@@ -4751,6 +5592,33 @@ GS 37.1213
 eingefügt
 
 GS 2018.010
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+37
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 57b
+
+10.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.087
 
 Anhang I
 
@@ -4792,6 +5660,16 @@ Inhalt geändert
 
 GS 2019.001
 
+Anhang I
+
+10.11.2020
+
+01.01.2021
+
+Inhalt geändert
+
+GS 2020.087
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -4803,79 +5681,15 @@ Anhang I zur Verordnung zum Personalgesetz: Modellumschreibungen
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-03/2014
+12/2020
+
+S. 1
 
 Kanton Basel-Landschaft
 Modellumschreibungen
 
 Auszug Einreihungsplan
 Funktionsbereich 1: Administrative Funktionen
-LK von bis
-101 Administrative Angestellte
-
-26
-
-19
-
-102 Sachbearbeitung 2 (mbA *)
-
-19
-
-13
-
-103 Sachbearbeitung 1 (wiss.)
-
-14
-
-7
-
-111 Spezifische Führungsfunktion
-
-18
-
-10
-
-* mit besonderen Aufgaben
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-
-
-
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
-
-7
 
 Modellumschreibungen (MU)
 Modellumschreibungen sind zusammenfassende und abstrahierte Umschreibungen von in
@@ -4894,11 +5708,13 @@ Administrative Angestellte
 111
 Spezifische Führungsfunktion
 
-Version 03/2014 ersetzt Version 07/2010
+Version 12/2020 ersetzt Version 03/2014
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-03/2014
+12/2020
+
+S. 2
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -4945,6 +5761,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 3
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -4990,6 +5808,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 4
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -5030,6 +5850,8 @@ Bis 3 Jahre Fachausbildung und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 5
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5079,6 +5901,8 @@ Anlehre und ein Jahr interne/externe Ausbildung und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 6
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5152,6 +5976,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 7
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -5200,6 +6026,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Fachausbildung (Höhere Fachprüfung/ Eid
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 8
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5265,6 +6093,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 9
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -5300,6 +6130,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Fachausbildung (Höhere Fachprüfung/ Eid
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 10
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5352,6 +6184,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 11
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -5387,6 +6221,8 @@ Berufsausbildung und Fachausbildung (Eidg. Diplom) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 12
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5432,6 +6268,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 13
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -5471,6 +6309,8 @@ Bachelor (alt Fachhochschulabschluss) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 14
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5517,6 +6357,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 15
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -5557,6 +6399,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 16
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -5588,7 +6432,6 @@ Fachliche und personelle Unterstellung einzelner Mitarbeiter/innen möglich, sow
 eigenen Sachbearbeitung erforderlich
 Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der Vorschriften selbständig
 erledigt werden
-
 Besondere Anforderungen
 
 Hinweise
@@ -5604,6 +6447,8 @@ Abschluss als IIR-Certified Internal Auditor (CIA) oder analog und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2010
+
+S. 17
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5649,9 +6494,12 @@ Master (Hochschulabschluss) und
 2 Jahre Berufserfahrung
 
 Version 12/2010 ersetzt Version 7/2010
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2010
+
+S. 18
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5689,6 +6537,8 @@ Master (Hochschulabschluss) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 19
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5732,6 +6582,8 @@ eidg. dipl. Wirtschaftsprüfer/in
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2010
+
+S. 20
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5781,6 +6633,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 21
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -5819,6 +6673,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2010
 
+S. 22
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -5856,6 +6712,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Führungserfahrung oder entsprechende Eig
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 23
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5897,6 +6755,8 @@ Führungserfahrung oder entsprechende Eignung und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 24
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -5942,6 +6802,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 25
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -5984,6 +6846,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 26
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -6024,74 +6888,13 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 27
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
 Auszug Einreihungsplan
 Funktionsbereich 2: Handwerklich-Technische und Hauswirtschaftliche Funktionen
-LK von bis
-201 Betriebsangestellte
-
-28
-
-20
-
-202 Handwerklich-Technische und
-Hauswirtschaftliche Angestellte
-
-20
-
-13
-
-203 Technisch-Wissenschaftliche Angeste 14
-
-7
-
-211 Spezifische Führungsfunktion
-
-11
-
-18
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-
-
-
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
-
-7
 
 Modellumschreibungen (MU)
 Modellumschreibungen sind zusammenfassende und abstrahierte Umschreibungen von in
@@ -6113,10 +6916,13 @@ Technisch-Wissenschaftliche Angestellte
 211
 Spezifische Führungsfunktion
 
-Version 03/2014 ersetzt Version 07/2010
+Version 12/2020 ersetzt Version 03/2014
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-03/2014
+12/2020
+
+S. 28
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6145,6 +6951,8 @@ Kurze Einarbeitung (bis zu drei Monaten) in die spezifischen Arbeitsverhältniss
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 29
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6176,6 +6984,8 @@ Kurze Einarbeitung (bis zu drei Monaten) in die spezifischen Arbeitsverhältniss
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 30
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6215,6 +7025,8 @@ Einarbeitung in die spezifischen Arbeitsverhältnisse bis 6 Monate und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 31
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6257,6 +7069,8 @@ Bis 1 Jahr Fachausbildung oder Anlehre (evtl. berufsfremde Lehre und Erfahrung) 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 32
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6307,6 +7121,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 33
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -6337,6 +7153,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 34
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6402,6 +7220,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 35
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -6440,6 +7260,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 36
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6481,6 +7303,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 37
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6543,6 +7367,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 38
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -6582,6 +7408,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Fachausbildung (Höhere Fachprüfung/ Eid
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 39
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6639,6 +7467,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 40
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -6685,6 +7515,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 41
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -6717,6 +7549,8 @@ Fachschule und Fachausbildung (Nachdiplom HF) und 7 Jahre Berufserfahrung
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 42
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6755,6 +7589,8 @@ Fachschule und Fachausbildung (Nachdiplom HF) und 7 Jahre Berufserfahrung
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 43
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6808,6 +7644,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 44
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -6845,6 +7683,8 @@ Fachschule und Fachausbildung (Nachdiplom HF) und 4 Jahre Berufserfahrung
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 45
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6899,6 +7739,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 46
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -6935,6 +7777,8 @@ Bachelor (alt Fachhochschulabschluss) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 47
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -6990,6 +7834,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 48
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -7039,6 +7885,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 49
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -7083,6 +7931,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 50
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -7119,6 +7969,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Führungserfahrung oder entsprechende Eig
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 51
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7158,6 +8010,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Führungserfahrung oder entsprechende Eig
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 52
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7200,6 +8054,8 @@ Fachprüfung/ Eidg. Fachausweis) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 53
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7251,6 +8107,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 54
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -7289,180 +8147,13 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 55
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
 Auszug Einreihungsplan
 Funktionsbereich 3: Gesundheit und Soziales
-LK von bis
-301 Pflege- und Betreuungsmitarbeit
-
-26
-
-21
-
-302 Krankenpflege FA SRK
-
-20
-
-19
-
-303 Diplomierte Krankenpflege
-
-18
-
-13
-
-304 Spezifische Führungsfunktion
-
-15
-
-13
-
-305 Spezifische Führungsfunktion
-
-13
-
-11
-
-311 Medizinisch-Technische Mithilfe
-
-27
-
-22
-
-312 Medizinisch-Technische Angestellte
-
-21
-
-18
-
-313 Medizinisch-Technische Assistenz
-
-18
-
-15
-
-314 Spezifische Führungsfunktion
-
-15
-
-12
-
-321 Therapiehilfe
-
-25
-
-22
-
-322 Therapieangestellte
-
-21
-
-18
-
-323 Diplomierte Therapieangestellte
-
-17
-
-14
-
-324 Spezifische Führungsfunktion
-
-14
-
-11
-
-331 Psychologie und Psychotherapie
-
-12
-
-8
-
-332 Arztfunktionen
-
-12
-
-2
-
-341 Sozialpädagogik
-
-19
-
-14
-
-342 Sozialarbeit
-
-16
-
-13
-
-351 Seelsorge
-
-9
-
-9
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-
-
-
-
-
-
-
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
 
 Modellumschreibungen (MU)
 Modellumschreibungen sind zusammenfassende und abstrahierte Umschreibungen von in
@@ -7516,10 +8207,13 @@ Arztfunktionen
 Sozialpädagogik
 Sozialarbeit
 
-Version 03/2014 ersetzt Version 07/2010
+Version 12/2020 ersetzt Version 03/2014
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-03/2014
+12/2020
+
+S. 56
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7549,6 +8243,8 @@ Einarbeitung in die spezifischen Arbeitsverhältnisse bis 6 Monate und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 57
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7588,6 +8284,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 58
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -7626,6 +8324,8 @@ Bis 1 Jahr Fachausbildung und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 59
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7668,6 +8368,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 60
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -7698,6 +8400,8 @@ Bis 3 Jahre Fachausbildung und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 61
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7730,6 +8434,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 62
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -7740,8 +8446,8 @@ Diplomierte Krankenpflege
 Aufgaben - Selbständigkeit - Verantwortung
 Selbständiges Planen, Ausführen, Überwachen, Dokumentieren und Evaluieren der Pflege mit in der Regel
 voraussehbarem und kontinuierlichem Verlauf in den Bereichen Akut-, Langzeit- und Psychiatriepflege
-− Unterstützende und stellvertretende Übernahme von Aktivitäten des täglichen Lebens sowie Begleiten in
-Krisensituationen
+− Unterstützende und stellvertretende Übernahme von Aktivitäten des täglichen Lebens sowie Begleiten
+in Krisensituationen
 − Mitwirken bei präventiven, diagnostischen und therapeutischen Massnahmen
 − Ausführen von diagnostischen Massnahmen und Behandlungspflege nach ärztlicher Anordnung
 − Führen von Gesprächen mit Angehörigen
@@ -7766,6 +8472,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 63
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -7776,8 +8484,8 @@ Diplomierte Krankenpflege
 Aufgaben - Selbständigkeit - Verantwortung
 Selbständiges Planen, Ausführen, Überwachen, Dokumentieren und Evaluieren der Pflege in komplexen
 Situationen in den Bereichen Akut-, Langzeit- und Psychiatriepflege
-− Unterstützende und stellvertretende Übernahme von Aktivitäten des täglichen Lebens sowie Begleiten in
-Krisensituationen
+− Unterstützende und stellvertretende Übernahme von Aktivitäten des täglichen Lebens sowie Begleiten
+in Krisensituationen
 − Mitwirken bei präventiven, diagnostischen und therapeutischen Massnahmen
 − Führen von Gesprächen mit Angehörigen
 − Interdisziplinäre Zusammenarbeit
@@ -7801,9 +8509,12 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Fachausbildung (Höhere Fachprüfung/ Eid
 2 Jahre Berufserfahrung
 
 Version 7/2009, ohne Teil für Krankenschwester/-pfleger DII aus Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 64
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7815,8 +8526,8 @@ Diplomierte Krankenpflege
 Aufgaben - Selbständigkeit - Verantwortung
 Selbständiges Planen, Ausführen, Überwachen, Dokumentieren und Evaluieren der Pflege in komplexen
 Situationen in den Bereichen Akut-, Langzeit- und Psychiatriepflege
-− Unterstützende und stellvertretende Übernahme von Aktivitäten des täglichen Lebens sowie Begleiten in
-Krisensituationen
+− Unterstützende und stellvertretende Übernahme von Aktivitäten des täglichen Lebens sowie Begleiten
+in Krisensituationen
 − Mitwirken bei präventiven, diagnostischen und therapeutischen Massnahmen
 − Führen von Gesprächen mit Angehörigen
 − Interdisziplinäre Zusammenarbeit
@@ -7840,9 +8551,12 @@ Höhere Fachschule und
 2 Jahre Berufserfahrung
 
 Version 7/2009, ersetzt 303.17a in der Version 1/2001 für Teil Krankenschwester/-pfleger DII
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 65
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7871,9 +8585,12 @@ Höhere Fachschule und
 3 Jahre Berufserfahrung
 
 Version 7/2009, ersetzt 303.17b in der Version 1/2001 für Teil Operationsfachmann/-frau
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 66
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7908,9 +8625,12 @@ Höhere Fachschule und
 
 Version 7/2009, ersetzt 303.17b in der Version 1/2001 für Teil Rettungssanität
 Version 7/2010, ersetzt 303.17c in der Version 7/2009
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 67
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7922,8 +8642,8 @@ Diplomierte Krankenpflege
 Aufgaben - Selbständigkeit - Verantwortung
 Selbständiges Planen, Ausführen, Überwachen, Dokumentieren und Evaluieren der Pflege in komplexen
 Situationen in den Bereichen Akut-, Langzeit- und Psychiatriepflege
-− Unterstützende und stellvertretende Übernahme von Aktivitäten des täglichen Lebens sowie Begleiten in
-Krisensituationen
+− Unterstützende und stellvertretende Übernahme von Aktivitäten des täglichen Lebens sowie Begleiten
+in Krisensituationen
 − Mitwirken bei präventiven, diagnostischen und therapeutischen Massnahmen
 − Fachliches und personelles Leiten einer Pflege- oder Betreuungsgruppe
 − Ausführen von diagnostischen Massnahmen und Behandlungspflege nach ärztlicher Anordnung
@@ -7945,9 +8665,12 @@ Höhere Fachschule, Fachausbildung (Höhere Fachprüfung/ Eidg. Fachausweis) und
 4 Jahre Berufserfahrung
 
 Version 7/2009, ersetzt 303.16a in der Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 68
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -7994,9 +8717,12 @@ Höhere Fachschule, fachliche Weiterbildung mind. 1 Jahr (NDS HF) und
 3 Jahre Berufserfahrung
 
 Version 7/2009, ersetzt 303.16b in der Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 69
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8024,9 +8750,12 @@ Höhere Fachschule, fachliche Weiterbildung mind. 1 Jahr (NDS HF) und
 4 Jahre Berufserfahrung
 
 Version 7/2009, ersetzt 303.15 in der Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 70
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8064,6 +8793,8 @@ Bachelor (alt Fachhochschulabschluss resp. bisher Kaderschule SRK) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 71
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8114,9 +8845,12 @@ Bachelor und
 1 Jahr Berufserfahrung
 
 Version 7/2009, ersetzt 304.15 in der Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 72
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8165,9 +8899,12 @@ Bachelor und
 2 Jahre Berufserfahrung
 
 Version 7/2009, ersetzt 304.14 in der Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 73
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8216,9 +8953,12 @@ Bachelor und
 4 Jahre Berufserfahrung
 
 Version 7/2009, ersetzt 304.13 in der Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 74
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8271,6 +9011,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 75
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -8322,6 +9064,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 76
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -8342,12 +9086,14 @@ Hinweise
 Ausbildung - Erfahrung
 −
 
-Kurze Einarbeitung (bis zu drei Monaten) in die spezifischen Arbeitsverhältnisse und
+Kurze Einarbeitung (bis zu 3 Monaten) in die spezifischen Arbeitsverhältnisse und
 2 Jahre Berufserfahrung
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 77
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8372,12 +9118,14 @@ Hinweise
 Ausbildung - Erfahrung
 −
 
-Kurze Einarbeitung (bis zu drei Monaten) in die spezifischen Arbeitsverhältnisse und
+Kurze Einarbeitung (bis zu 3 Monaten) in die spezifischen Arbeitsverhältnisse und
 4 Jahre Berufserfahrung
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 78
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8415,6 +9163,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 79
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -8447,6 +9197,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 80
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8484,6 +9236,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 81
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -8520,6 +9274,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 82
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -8534,8 +9290,8 @@ Funktionsanalysen bei geplanten Eingriffen und bei Notfalldienst
 − Berechnung und Zubereitung von radioaktiven Substanzen
 − Assistenz bei diagnostisch-therapeutischen Aktivitätsverabreichungen
 − Beurteilung der Aufnahmen in Bezug auf Bildqualität und einstelltechnische Kriterien
-− Aufklären, Lagern und Betreuen der Patientinnen und Patienten vor, während und nach Untersuchungen
-und Behandlungen
+− Aufklären, Lagern und Betreuen der Patientinnen und Patienten vor, während und nach
+Untersuchungen und Behandlungen
 − Gerätewartung und Ausführen von Reparaturarbeiten
 − Praktische und klinische Ausbildung von Lernenden
 Ausführende Funktion
@@ -8555,6 +9311,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Fachausbildung (Höhere Fachprüfung/ Eid
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 83
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8595,6 +9353,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 84
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -8634,6 +9394,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 85
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -8668,6 +9430,8 @@ Kurze Einarbeitung (bis zu drei Monaten) in die spezifischen Arbeitsverhältniss
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 86
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8707,6 +9471,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 87
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -8740,6 +9506,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 88
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -8770,6 +9538,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 89
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -8778,8 +9548,8 @@ Diplomierte Therapieangestellte
 323.17
 
 Aufgaben - Selbständigkeit - Verantwortung
-Selbständige Einzel- und Gruppenberatung von ambulanten und stationären Patientinnen und Patienten mit
-besonderen Ernährungsproblemen
+Selbständige Einzel- und Gruppenberatung von ambulanten und stationären Patientinnen und Patienten
+mit besonderen Ernährungsproblemen
 −
 −
 −
@@ -8809,9 +9579,12 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Fachausbildung (Höhere Fachprüfung/ Eid
 4 Jahre Berufserfahrung
 
 Version 8/2005, ersetzt Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 90
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8856,9 +9629,12 @@ Bachelor (alt Fachhochschulabschluss) und
 2 Jahre Berufserfahrung
 
 Version 8/2005, ersetzt Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 91
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8905,9 +9681,12 @@ Bachelor (alt Fachhochschulabschluss) und
 2 Jahre Berufserfahrung
 
 Version 8/2005, ersetzt Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 92
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8956,9 +9735,12 @@ Bachelor (alt Fachhochschulabschluss) und
 4 Jahre Berufserfahrung
 
 Version 8/2005, ersetzt Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 93
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -8998,9 +9780,12 @@ Bachelor (alt Fachhochschulabschluss) und
 6 Jahre Berufserfahrung
 
 Version 8/2005, ersetzt Version 1/2001
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 94
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9046,6 +9831,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 95
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -9090,6 +9877,8 @@ Master (Hochschulabschluss) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 96
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9138,6 +9927,8 @@ Master (Hochschulabschluss)
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 97
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9189,9 +9980,12 @@ Master (Hochschulabschluss) und
 6 Jahre Berufserfahrung
 
 Version 1/2012, ersetzt Version 1/2001 (A1-Text)
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2012
+
+S. 98
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9250,6 +10044,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 99
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -9286,6 +10082,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 100
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -9321,9 +10119,12 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre) und
 4 Jahre Berufserfahrung
 
 Version 3/2010, ersetzt Version 1/2001 (A2-Wert)
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 101
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9365,6 +10166,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 102
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -9402,6 +10205,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Fachausbildung (Höhere Fachprüfung/ Eid
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 103
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9450,6 +10255,8 @@ Bachelor (alt Fachhochschulabschluss) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 104
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9503,136 +10310,13 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 105
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
 Auszug Einreihungsplan
 Funktionsbereich 4: Bildungswesen
-LK von bis
-401 Kindergarten
-
-14
-
-12
-
-402 Primarschule
-
-14
-
-13
-
-403 Realschule / 404 Berufswahlklasse
-
-13
-
-11
-
-405 Heilpädagogik
-
-11
-
-10
-
-406 Werkjahr
-
-13
-
-10
-
-407 Sekundarschule
-
-13
-
-10
-
-408 Gymnasium
-
-12
-
-9
-
-409 Gewerblich-Industrielle Berufsschule
-
-11
-
-9
-
-410 Handelsschule KV
-
-13
-
-9
-
-411 Jugendmusikschule
-
-12
-
-12
-
-412 Kantonale Technikerschule
-
-10
-
-10
-
-414 Logopädie / Psychomotorik
-
-13
-
-12
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-
- 
- 
-
-
-
-
- 
-
-
-
- 
-
-
-
-
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
 
 Modellumschreibungen (MU)
 Modellumschreibungen sind zusammenfassende und abstrahierte Umschreibungen von in
@@ -9669,7 +10353,9 @@ Werkjahr wurden in der Version 8/2016 gelöscht
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-08/2016
+12/2020
+
+S. 106
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9696,8 +10382,8 @@ Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Kindern im Vorschulalter
 Hinweise
-− Die Arbeitsbedingungen, insbesondere Arbeitszeit und Ferienregelung, richten sich nach dem jeweiligen
-Arbeitgeber/Betrieb
+− Die Arbeitsbedingungen, insbesondere Arbeitszeit und Ferienregelung, richten sich nach dem
+jeweiligen Arbeitgeber/Betrieb
 
 Ausbildung - Erfahrung
 −
@@ -9715,6 +10401,8 @@ vgl. Personaldekret § 5
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 107
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9738,10 +10426,11 @@ Unterricht
 − Moderation bei der Bearbeitung von Fragen in den Bereichen Beurteilung, Beförderung, Zeugnis,
 Übertritt sowie schulischen Problemstellungen und Ausarbeitung der dazu gehörenden Entscheide
 − Organisation und Durchführung von Ausflügen, Schulreisen, Lagern, Festen und Elternanlässen
-− Begleitung und Beratung der Schülerinnen und Schüler sowie der Erziehungsberechtigten, insbesondere
-beim Schulübertritt
+− Begleitung und Beratung der Schülerinnen und Schüler sowie der Erziehungsberechtigten,
+insbesondere beim Schulübertritt
 − Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden etc.
-− Als Klassenlehrperson Hauptansprechpartner für Erziehungsberechtigte sowie Schülerinnen und Schüler
+− Als Klassenlehrperson Hauptansprechpartner für Erziehungsberechtigte sowie Schülerinnen und
+Schüler
 − Mitwirkung an Gesamtaufgaben und Aktivitäten der Schule
 − Erstellen von fachlich begründeten Dokumentationen und Auswertungen für die Aufsichtsbehörden
 − Leitung und Mitwirkung an Fachbereichsaufgaben
@@ -9761,14 +10450,14 @@ Ausbildung - Erfahrung
 − Bachelor of Arts in Pre-Primary and Primary Education oder in Primary Education und
 2 Jahre Berufserfahrung
 oder
-−
-
-Für die musikalischen Fächer Musikalischer Grundkurs/Musik: Bachelor of Arts in Musik und Bewegung und
+− Für die musikalischen Fächer Musikalischer Grundkurs/Musik: Bachelor of Arts in Musik und Bewegung und
 2 Jahre Berufserfahrung
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
+
+S. 108
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9814,6 +10503,8 @@ vgl. Personaldekret § 5
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 109
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9861,6 +10552,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 110
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -9884,10 +10577,11 @@ Unterricht
 − Moderation bei der Bearbeitung von Fragen in den Bereichen Beurteilung, Beförderung, Zeugnis,
 Übertritt sowie schulischen Problemstellungen und Ausarbeitung der dazu gehörenden Entscheide
 − Organisation und Durchführung von Ausflügen, Schulreisen, Lagern, Festen und Elternanlässen
-− Begleitung und Beratung der Schülerinnen und Schüler sowie der Erziehungsberechtigten, insbesondere
-im Berufswahlprozess
+− Begleitung und Beratung der Schülerinnen und Schüler sowie der Erziehungsberechtigten,
+insbesondere im Berufswahlprozess
 − Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden etc.
-− Als Klassenlehrperson Hauptansprechpartner für Erziehungsberechtigte sowie Schülerinnen und Schüler
+− Als Klassenlehrperson Hauptansprechpartner für Erziehungsberechtigte sowie Schülerinnen und
+Schüler
 − Mitwirkung an Gesamtaufgaben und Aktivitäten der Schule
 − Erstellen von fachlich begründeten Dokumentationen und Auswertungen für die Aufsichtsbehörden
 − Leitung und Mitwirkung an Fachbereichsaufgaben
@@ -9907,10 +10601,11 @@ Ausbildung - Erfahrung
 − Master of Arts in Secondary Education integrierte Ausbildung mit Abschluss in 3 Fächern
 oder konsekutive Ausbildung mit mind. 2 Fächern und
 4 Jahre Berufserfahrung
-
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2019
+
+S. 111
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9949,6 +10644,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
+S. 112
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -9974,7 +10671,8 @@ Unterricht
 − Organisation und Durchführung von Exkursionen, Schulreisen, Lagern und Festen
 − Begleitung und Beratung der Schülerinnen und Schüler sowie der Erziehungsberechtigten
 − Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden etc.
-− Als Klassenlehrperson Hauptansprechpartner für Erziehungsberechtigte sowie Schülerinnen und Schüler
+− Als Klassenlehrperson Hauptansprechpartner für Erziehungsberechtigte sowie Schülerinnen und
+Schüler
 − Mitwirkung an Gesamtaufgaben und Aktivitäten der Schule
 − Erstellen von fachlich begründeten Dokumentationen und Auswertungen für die Aufsichtsbehörden
 − Leitung und Mitwirkung an Fachbereichsaufgaben und Fachschaftskonferenzen
@@ -9995,6 +10693,8 @@ Lehrdiplom für Maturitätsschulen (1 Jahr) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
+
+S. 113
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10043,6 +10743,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
+S. 114
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -10081,6 +10783,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
+S. 115
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -10118,7 +10822,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 116
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10158,7 +10864,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 117
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10184,8 +10892,8 @@ Besondere Anforderungen
 Hinweise
 − Unterrichtserteilung in Sport und mind. in einem wissenschaftlichen Fach (mind. 25 % wissenschaftlich)
 − Pensenspezifische Bezahlung
-Sport LK 10 / Pflichtstunden vgl. Personaldekret § 5
-Wissenschaftliches Fach LK 9 / Pflichtstunden vgl. Personaldekret § 5
+Sport LB 10 / Pflichtstunden vgl. Personaldekret § 5
+Wissenschaftliches Fach LB 9 / Pflichtstunden vgl. Personaldekret § 5
 
 Ausbildung - Erfahrung
 −
@@ -10202,7 +10910,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 118
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10245,7 +10955,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 119
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10284,7 +10996,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 120
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10322,7 +11036,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 121
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10360,7 +11076,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 122
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10385,8 +11103,8 @@ Besondere Anforderungen
 Hinweise
 − Unterrichtserteilung in Sport und in mind. einem wissenschaftlichen Fach (mind. 25 % wissenschaftlich)
 − Pensenspezifische Bezahlung
-Sport LK 11 / Pflichtstunden vgl. Personaldekret § 5
-Wissenschaftliches Fach LK 10 / Pflichtstunden vgl. Personaldekret § 5
+Sport LB 11 / Pflichtstunden vgl. Personaldekret § 5
+Wissenschaftliches Fach LB 10 / Pflichtstunden vgl. Personaldekret § 5
 
 Ausbildung - Erfahrung
 −
@@ -10403,7 +11121,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 123
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10444,7 +11164,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 124
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10488,7 +11210,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 125
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10519,8 +11243,8 @@ M-Strang:
 − Höhere Kaufmännische Gesamtschule
 − Unterrichtserteilung in Sport und in mind. einem wissenschaftlichen Fach (mind. 25 % wissenschaftlich)
 − Pensenspezifische Bezahlung
-Sport LK 10 / Pflichtstunden vgl. Personaldekret § 5
-Wissenschaftliches Fach LK 9 / Pflichtstunden vgl. Personaldekret § 5
+Sport LB 10 / Pflichtstunden vgl. Personaldekret § 5
+Wissenschaftliches Fach LB 9 / Pflichtstunden vgl. Personaldekret § 5
 
 Ausbildung - Erfahrung
 −
@@ -10537,7 +11261,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 126
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10582,7 +11308,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 127
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10614,8 +11342,8 @@ Unterrichtserteilung an
 − Wirtschaftsfächer Verkaufslehre
 − Unterrichtserteilung in Sport und in mind. einem wissenschaftlichen Fach (mind. 25 % wissenschaftlich)
 − Pensenspezifische Bezahlung
-Sport LK 10 / Pflichtstunden vgl. Personaldekret § 5
-Wissenschaftliches Fach LK 9 / Pflichtstunden vgl. Personaldekret § 5
+Sport LB 10 / Pflichtstunden vgl. Personaldekret § 5
+Wissenschaftliches Fach LB 9 / Pflichtstunden vgl. Personaldekret § 5
 
 Ausbildung - Erfahrung
 −
@@ -10632,7 +11360,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 128
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10658,7 +11388,7 @@ Hinweise
 G-Strang:
 − Verkaufslehre
 − Bürolehre
-− Unterricht in nicht-wissenschaftlichem Fach max. 50%, max. 9 Stunden
+− Unterricht in nichtwissenschaftlichem Fach max. 50 %, max. 9 Stunden
 
 Ausbildung - Erfahrung
 −
@@ -10679,7 +11409,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 129
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10720,7 +11452,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 130
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10762,7 +11496,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 131
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10804,7 +11540,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 132
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10843,7 +11581,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 133
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10881,7 +11621,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 134
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10919,7 +11661,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 135
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10954,7 +11698,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 136
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -10983,7 +11729,7 @@ Besondere Anforderungen
 − Teamfähigkeit
 − Korrekter Umgang mit Jugendlichen
 Hinweise
-Für die ersten 4 Unterrichtsstunden wird ein Zuschlag von 25% bezahlt
+Für die ersten 4 Unterrichtsstunden wird ein Zuschlag von 25 % bezahlt
 
 Ausbildung - Erfahrung
 −
@@ -10998,7 +11744,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 137
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11025,8 +11773,8 @@ In klinischer Tätigkeit: Anleitung/Ausbildung von Logopädie-Studenten und -Stu
 Besondere Anforderungen
 − Einfühlungsvermögen
 Hinweise
-− Die Arbeitsbedingungen, insbesondere Arbeitszeit und Ferienregelung, richten sich nach dem jeweiligen
-Arbeitgeber/Betrieb
+− Die Arbeitsbedingungen, insbesondere Arbeitszeit und Ferienregelung, richten sich nach dem
+jeweiligen Arbeitgeber/Betrieb
 
 Ausbildung - Erfahrung
 −
@@ -11043,7 +11791,9 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 138
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11068,8 +11818,8 @@ Einbezug des individuellen Umfeldes in die Abklärungs- und Therapiemassnahmen
 Besondere Anforderungen
 − Einfühlungsvermögen
 Hinweise
-− Die Arbeitsbedingungen, insbesondere Arbeitszeit und Ferienregelung, richten sich nach dem jeweiligen
-Arbeitgeber/Betrieb
+− Die Arbeitsbedingungen, insbesondere Arbeitszeit und Ferienregelung, richten sich nach dem
+jeweiligen Arbeitgeber/Betrieb
 
 Ausbildung - Erfahrung
 −
@@ -11086,80 +11836,15 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 139
 
 Kanton Basel-Landschaft
 Modellumschreibungen
 
 Auszug Einreihungsplan
 Funktionsbereich 5: Justiz
-LK von bis
-501 Untersuchungsfunktion
-
-14
-
-9
-
-504 Staatsanwalt/-anwältin
-
-9
-
-6
-
-505 Gerichtsschreiber/in
-
-11
-
-6
-
-506 Gerichtspräsident/in 1. Instanz
-
-4
-
-3
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-2
-
-1
-
-
- *
-
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-* Lohnklasse 6 kommt nur zur Anwendung, wenn der Regierungsrat eine entsprechende, durch die Bewertungskommission
-bewertete Modellumschreibung beschliesst.
 
 Modellumschreibungen (MU)
 Modellumschreibungen sind zusammenfassende und abstrahierte Umschreibungen von in
@@ -11170,26 +11855,26 @@ wenn eine Funktion das Niveau einer tiefer eingereihten Funktion klar überschre
 Niveau der nächsten höheren Funktion in derselben Funktionskette nicht erreicht. Als
 Funktionskette wird eine Zeile im Einreihungsplan bezeichnet.
 501 (a) Untersuchungsfunktion
-501 (b) Untersuchungsfunktion (WK) 1
+501 (b) Untersuchungsfunktion (WK)1
 504 (a) Staatsanwalt/-anwältin
 504 (b) Staatsanwalt/-anwältin (WK)
-2
-504 (c) Staatsanwalt/-anwältin (GK/RV/StB)
+504 (c) Staatsanwalt/-anwältin (GK/RV/StB) 2
 505
 Gerichtsschreiber/in
 506
 Gerichtspräsident/in 1. Instanz
 
-1
-2
+1 Wirtschaftskriminalität
 
-Wirtschaftskriminalität
-Geschwindigkeitskontrollen/Richterliche Verbote/Strafbefehle
+2 Geschwindigkeitskontrollen/Richterliche Verbote/Strafbefehle
 
-Version 03/2014 ersetzt Version 07/2010
+Version 12/2020 ersetzt Version 03/2014
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-03/2014
+12/2020
+
+S. 140
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11202,12 +11887,12 @@ Untersuchungsfunktion I
 Aufgaben - Selbständigkeit - Verantwortung
 Führen von Strafuntersuchungen von vorwiegend einfachen und mittleren Verfahren in Zusammenarbeit
 mit dem zuständigen Staatsanwalt, der zuständigen Staatsanwältin, bei mittleren und grösseren,
-komplexen Verfahren mit erhöhter Unterstützung durch zuständige/n Staatsanwältin/-anwalt
+komplexen Verfahren mit erhöhter Unterstützung durch zuständige/n Staatsanwältin/ -anwalt
 − Verfahrensplanung in Zusammenarbeit mit zuständiger/m Staatsanwältin/-anwalt
 − Einvernahme von Verfahrensbeteiligten
 − Ermittlungsaufträge an die Polizei, Verfügung von Beweiserhebungen, Expertiseaufträgen, Stellen von
 Rechtshilfeersuchen
-− Vorbereitung von Verfügungen im gesamtem Zwangsmassnahmebereich
+− Vorbereitung von Verfügungen im gesamtem Zwangsmassnahmenbereich
 − Vorbereitung von einfachen Strafbefehlen, einfachen Einstellungs- und einfachen sonstigen
 Verfügungen
 Ausführende Funktion
@@ -11229,6 +11914,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
+S. 141
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -11240,12 +11927,12 @@ Untersuchungsfunktion II
 Aufgaben - Selbständigkeit - Verantwortung
 Führen von Strafuntersuchungen von vorwiegend einfachen und mittleren Verfahren in Zusammenarbeit
 mit dem zuständigen Staatsanwalt, der zuständigen Staatsanwältin, bei mittleren und grösseren,
-komplexen Verfahren mit erhöhter Unterstützung durch zuständige/n Staatsanwältin/-anwalt
+komplexen Verfahren mit erhöhter Unterstützung durch zuständige/n Staatsanwältin/ -anwalt
 − Verfahrensplanung in Zusammenarbeit mit zuständiger/m Staatsanwältin/-anwalt
 − Einvernahme von Verfahrensbeteiligten
 − Ermittlungsaufträge an die Polizei, Verfügung von Beweiserhebungen, Expertiseaufträgen, Stellen von
 Rechtshilfeersuchen
-− Vorbereitung von Verfügungen im gesamtem Zwangsmassnahmebereich
+− Vorbereitung von Verfügungen im gesamtem Zwangsmassnahmenbereich
 − Vorbereitung von einfachen Strafbefehlen, einfachen Einstellungs- und einfachen sonstigen
 Verfügungen
 − Im Rahmen des Pikettdienstes: Vollumfängliche Stellvertretung des Staatsanwalts mit Befugnis zur
@@ -11273,6 +11960,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
+S. 142
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -11289,7 +11978,7 @@ Staatsanwältin
 − Einvernahme von Verfahrensbeteiligten
 − Ermittlungsaufträge an die Polizei, Beweiserhebungen, Expertiseaufträgen, Stellen von
 Rechtshilfeersuchen
-− Vorbereitung von Verfügungen im gesamtem Zwangsmassnahmebereich
+− Vorbereitung von Verfügungen im gesamtem Zwangsmassnahmenbereich
 − Planung von und Teilnahme an grossen Hausdurchsuchungsaktionen
 − Analyse und Darstellung von komplexen Vorgängen
 − Vorbereitung von Strafbefehlen, Einstellungs- und sonstigen Verfügungen
@@ -11312,6 +12001,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
+S. 143
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -11327,7 +12018,7 @@ Zusammenarbeit mit dem zuständigen Staatsanwalt, der zuständigen Staatsanwält
 − Einvernahme von Verfahrensbeteiligten
 − Ermittlungsaufträge an die Polizei, Verfügung von Beweiserhebungen, Expertiseaufträgen, Stellen von
 Rechtshilfeersuchen
-− Vorbereitung von Verfügungen im gesamten Zwangsmassnahmebereich
+− Vorbereitung von Verfügungen im gesamten Zwangsmassnahmenbereich
 − Vorbereitung von schwierigeren Strafbefehlen, schwierigeren Einstellungs- und schwierigeren sonstigen
 Verfügungen
 − Im Rahmen des Pikettdienstes: Vollumfängliche Stellvertretung des Staatsanwalts mit Befugnis zur
@@ -11337,7 +12028,7 @@ Vertretung dieser vor Gericht.
 Vorwiegend ausführende Funktion
 Die Aufgaben sind allgemein umschrieben und müssen grösstenteils selbstständig erkannt werden
 Organisatorische Eingliederung
-− Dem vorgesetzte Staatsanwalt/der vorgesetzten Staatsanwältin unterstellt
+− Dem vorgesetzten Staatsanwalt/der vorgesetzten Staatsanwältin unterstellt
 Besondere Anforderungen
 − Abweichung von der normalen Arbeitszeiteinteilung
 − Belastbarkeit
@@ -11355,6 +12046,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
+S. 144
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -11371,7 +12064,7 @@ Fragen in Zusammenarbeit mit dem zuständigen Staatsanwalt, der zuständigen Sta
 − Einvernahme von Verfahrensbeteiligten
 − Ermittlungsaufträge an die Polizei, Beweiserhebungen, Expertiseaufträgen, Stellen von
 Rechtshilfeersuchen
-− Vorbereitung von Verfügungen im gesamtem Zwangsmassnahmebereich
+− Vorbereitung von Verfügungen im gesamtem Zwangsmassnahmenbereich
 − Planung von und Teilnahme an grossen Hausdurchsuchungsaktionen
 − Analyse und Darstellung von komplexen Vorgängen
 − Vorbereitung von Strafbefehlen, Einstellungs- und sonstigen Verfügungen
@@ -11399,6 +12092,8 @@ juristische Zusatzausbildung (Stufe MAS in Recht) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
+
+S. 145
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11434,8 +12129,8 @@ Privatklägerschaft
 − Vertretung in Fachgremien und Projekten
 − Fachliche Koordinations- und Entwicklungsaufgaben (Fachleitung)
 Ausführende Funktion
-Die Aufgaben müssen im Rahmen der gesetzlichen Grundlagen selbstständig erkannt, formuliert und gelöst
-werden
+Die Aufgaben müssen im Rahmen der gesetzlichen Grundlagen selbstständig erkannt, formuliert und
+gelöst werden
 Hohe Selbstständigkeit und Eigenverantwortung
 Fachliche & personelle Unterstellung von Mitarbeitenden (Untersuchungsbeauftragte,
 Staatsanwälte/-anwältinnen) möglich
@@ -11457,6 +12152,8 @@ Master (Rechtswissenschaften, in Ausnahmefällen gleichwertige, fachbezogene Aus
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
+
+S. 146
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11493,8 +12190,8 @@ Privatklägerschaft
 − Vertretung in Fachgremien und Projekten
 − Fachliche Koordinations- und Entwicklungsaufgaben (Fachleitung)
 Teilweise leitende Funktion
-Die Aufgaben müssen im Rahmen der gesetzlichen Grundlagen selbstständig erkannt, formuliert und gelöst
-werden
+Die Aufgaben müssen im Rahmen der gesetzlichen Grundlagen selbstständig erkannt, formuliert und
+gelöst werden
 Hohe Selbstständigkeit und Eigenverantwortung
 Fachliche & personelle Unterstellung von Mitarbeitenden (Untersuchungsbeauftragte,
 Staatsanwälte/-anwältinnen) möglich
@@ -11515,6 +12212,8 @@ Master (Rechtswissenschaften, in Ausnahmefällen gleichwertige, fachbezogene Aus
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
+
+S. 147
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11555,8 +12254,8 @@ Privatklägerschaft und Zusprechung einer Parteientschädigung
 − Vertretung in Fachgremien und Projekten
 − Fachliche Koordinations- und Entwicklungsaufgaben (Fachleitung)
 Vorwiegend leitende Funktion
-Die Aufgaben müssen im Rahmen der gesetzlichen Grundlagen selbstständig erkannt, formuliert und gelöst
-werden
+Die Aufgaben müssen im Rahmen der gesetzlichen Grundlagen selbstständig erkannt, formuliert und
+gelöst werden
 Organisatorische Eingliederung
 − Dem leitenden Staatsanwalt/der leitenden Staatsanwältin unterstellt
 Besondere Anforderungen
@@ -11574,6 +12273,8 @@ Zusatzausbildung oder gleichwertige Erfahrung im Führungsbereich und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
+
+S. 148
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11615,8 +12316,8 @@ Abwesenheit der leitenden Staatsanwältin/des leitenden Staatsanwaltes oder gem�
 Zuweisung
 − Vertretung der Hauptabteilung nach aussen
 Vorwiegend leitende Funktion
-Die Aufgaben müssen im Rahmen der gesetzlichen Grundlagen selbstständig erkannt, formuliert und gelöst
-werden
+Die Aufgaben müssen im Rahmen der gesetzlichen Grundlagen selbstständig erkannt, formuliert und
+gelöst werden
 Organisatorische Eingliederung
 − Dem leitenden Staatsanwalt/der leitenden Staatsanwältin unterstellt
 Besondere Anforderungen
@@ -11632,6 +12333,8 @@ Zusatzausbildung oder gleichwertige Erfahrung im Führungsbereich und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
+
+S. 149
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11671,8 +12374,8 @@ Privatklägerschaft
 − Fachliche Koordinations- und Entwicklungsaufgaben (Fachleitung)
 Teilweise leitende Funktion
 Hohe Selbstständigkeit und Eigenverantwortung
-Die Aufgaben müssen im Rahmen der gesetzlichen Grundlagen selbstständig erkannt, formuliert und gelöst
-werden
+Die Aufgaben müssen im Rahmen der gesetzlichen Grundlagen selbstständig erkannt, formuliert und
+gelöst werden
 Organisatorische Eingliederung
 − Dem leitenden Staatsanwalt/der leitenden Staatsanwältin unterstellt
 Besondere Anforderungen
@@ -11694,6 +12397,8 @@ Zusatzausbildung Stufe MAS (Bereich Rechtswissenschaften) und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
+
+S. 150
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11742,6 +12447,8 @@ Master (Hochschulabschluss), Führungserfahrung oder entsprechende Eignung und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 151
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11799,6 +12506,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 152
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -11839,6 +12548,8 @@ Ausbildung - Erfahrung
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 153
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -11893,69 +12604,13 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 154
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
 Auszug Einreihungsplan
 Funktionsbereich 6: Polizei
-LK von bis
-601 Polizeiaspirant/in
-
-19
-
-19
-
-602 Polizeiliche Sachbearbeitungsfunktion 18
-
-14
-
-603 Polizeiliche Führungsfunktion Fachspezialist/in
-
-11
-
-13
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-
-
-
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
 
 Modellumschreibungen (MU)
 Modellumschreibungen sind zusammenfassende und abstrahierte Umschreibungen von in
@@ -11989,10 +12644,13 @@ Hauptinspektor-/in I
 Kommissar-/in II
 Kommissar-/in I
 
-Version 03/2014 ersetzt Version 08/2013
+Version 12/2020 ersetzt Version 03/2014
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-03/2014
+12/2020
+
+S. 155
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12020,9 +12678,12 @@ Ausbildung - Erfahrung
 Berufsausbildung (EFZ, 3 bis 4 Jahre)
 
 Version 08/2013 ersetzt Version 7/2010
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
+
+S. 156
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12069,9 +12730,12 @@ Ausbildung - Erfahrung
 Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
 
 Version 08/2013 ersetzt Version 7/2010
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
+
+S. 157
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12099,8 +12763,6 @@ Mitwirkung
 
 im
 
--
-
 Polizeiliche Vorführungen
 Gefangenentransporte und Gerichtsvorführungen
 Gemeindepolizeiliche Aufgaben
@@ -12109,9 +12771,12 @@ Einzug von Kontrollschildern usw.)
 - Unterstützung bei verkehrspolizeilichen Einsätzen, Begleitung von Ausnahmetransporten
 - Einsätze im Ordnungsdienst
 - Allgemeine Unterstützung der Polizei
+-
+
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
 Organisatorische Eingliederung
-− Die Funktion ist in der Hauptabteilung Sicherheit & Ordnung einer vorgesetzten Linienstelle angegliedert
+− Die Funktion ist in der Hauptabteilung Sicherheit & Ordnung einer vorgesetzten Linienstelle
+angegliedert
 Besondere Anforderungen
 −
 −
@@ -12135,6 +12800,8 @@ Berufsausbildung (EFZ, 3 bis 4 Jahre), Fachausbildung (Fachprüfung/ Eidg. Facha
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
+
+S. 158
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12184,9 +12851,12 @@ Ausbildung - Erfahrung
 Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
 
 Version 08/2013 ersetzt Version 7/2010
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
+
+S. 159
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12213,7 +12883,8 @@ Erweiterte allgemeine Unterstützung der Polizei
 
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
 Organisatorische Eingliederung
-− Die Funktion ist in der Hauptabteilung Sicherheit & Ordnung einer vorgesetzten Linienstelle angegliedert
+− Die Funktion ist in der Hauptabteilung Sicherheit & Ordnung einer vorgesetzten Linienstelle
+angegliedert
 Besondere Anforderungen
 −
 −
@@ -12238,6 +12909,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
+S. 160
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -12247,7 +12920,7 @@ Inspektor-/in II
 602.16
 
 Aufgaben - Selbständigkeit - Verantwortung
-Wie LK 17, zusätzlich
+Wie LB 17, zusätzlich
 − Selbständiges Bearbeiten von Spezialaufgaben
 − Führen einer Fahrzeugbesatzung
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
@@ -12265,7 +12938,9 @@ Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 161
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12276,7 +12951,7 @@ Inspektor-/in I
 602.15
 
 Aufgaben - Selbständigkeit - Verantwortung
-Wie LK 16, zusätzlich
+Wie LB 16, zusätzlich
 − Selbständiges Bearbeiten schwieriger und umfangreicher Aufträge
 − Anleiten und Instruieren von Mitarbeiterinnen und Mitarbeitern
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
@@ -12294,7 +12969,9 @@ Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 162
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12305,7 +12982,7 @@ Hauptinspektor-/in II
 602.14
 
 Aufgaben - Selbständigkeit - Verantwortung
-Wie LK 15, zusätzlich
+Wie LB 15, zusätzlich
 − Spezialaufgaben mit erhöhter Verantwortung und Selbständigkeit
 − Stellvertretung einer Gruppen- oder Dienstleitung
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
@@ -12322,7 +12999,9 @@ Ausbildung - Erfahrung
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 163
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12362,7 +13041,9 @@ Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 164
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12373,7 +13054,7 @@ Kommissar/in II
 603.12
 
 Aufgaben - Selbständigkeit - Verantwortung
-Wie LK 13, zusätzlich
+Wie LB 13, zusätzlich
 − Stellvertretung einer Abteilungsleitung
 − Leiten eines Polizeistützpunktes oder eines Dienstes
 − Planen, Organisieren und Koordinieren von Polizeiaktionen und Kontrollen innerhalb eines erweiterten,
@@ -12395,7 +13076,9 @@ Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 165
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12406,7 +13089,7 @@ Kommissar/in I
 603.11
 
 Aufgaben - Selbständigkeit - Verantwortung
-Wie LK 12, jedoch erhöhte Anforderungen an Aufgaben, Selbständigkeit und Verantwortung wie z.B.
+Wie LB 12, jedoch erhöhte Anforderungen an Aufgaben, Selbständigkeit und Verantwortung wie z.B.
 Fachausbildung, Stabsaufgaben, Leiten von Projekten bzw. Arbeitsgruppen
 Die Aufgaben und Verantwortungen sind in der Stellenbeschreibung konkretisiert
 Organisatorische Eingliederung
@@ -12426,63 +13109,15 @@ Gemäss Beförderungsrichtlinien der Polizei Basel-Landschaft
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+12/2020
+
+S. 166
 
 Kanton Basel-Landschaft
 Modellumschreibungen
 
 Auszug Einreihungsplan
 Funktionsbereich 7: Allgemeine Führungsfunktionen
-LK von bis
-711 Allgemeine Führungsfunktion 2
-
-12
-
-7
-
-712 Allgemeine Führungsfunktion 1
-
-7
-
-1
-
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-
- 
-28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
 
 Modellumschreibungen (MU)
 Modellumschreibungen sind zusammenfassende und abstrahierte Umschreibungen von in
@@ -12493,10 +13128,13 @@ wenn eine Funktion das Niveau der tiefer eingereihten Funktion klar überschreit
 Niveau der nächsten höheren Funktion in derselben Funktionskette nicht erreicht. Als
 Funktionskette wird eine Zeile im Einreihungsplan bezeichnet.
 
-Version 03/2014 ersetzt Version 07/2010
+Version 12/2020 ersetzt Version 03/2014
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-03/2014
+12/2020
+
+S. 167
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12533,9 +13171,12 @@ Bachelor (alt Fachhochschulabschluss), Führungserfahrung oder entsprechende Eig
 5 Jahre Berufserfahrung
 
 Version 3/2010, ersetzt Version 1/2001 (A1-Wert)
+
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 168
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12581,6 +13222,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 169
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -12625,6 +13268,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 170
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -12652,6 +13297,8 @@ Master (Hochschulabschluss), Führungserfahrung oder entsprechende Eignung und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 171
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -12681,6 +13328,8 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
+S. 172
+
 Kanton Basel-Landschaft
 Modellumschreibungen
 
@@ -12708,3 +13357,5 @@ Master (Hochschulabschluss), Führungserfahrung oder entsprechende Eignung und
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
+
+S. 173
