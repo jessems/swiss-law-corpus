@@ -3,19 +3,15 @@ jurisdiction: "BL"
 number: "266.11"
 title: "Verordnung über das Massnahmenzentrum für junge Erwachsene Arxhof"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/266.11/versions/2586/show_as_json"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/252223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2793"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-266.11
+Verordnung über das Massnahmenzentrum für junge Erwachsene Arxhof <sup>\*</sup> (Arxhofverordnung)
 
-Verordnung<br>über das Massnahmenzentrum für junge Erwachsene Arxhof \*
-
-(Arxhofverordnung)
-
-Vom 21.01.2014 (Stand 01.01.2019)
+Vom 21. Januar 2014 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -35,17 +31,17 @@ beschliesst:
 
 <sup>4</sup> Das MZjE Arxhof hat einen Leistungsauftrag seitens des Kantons Basel-Landschaft. Das Strafvollzugskonkordat der Nordwest- und Innerschweiz setzt Standards, zu deren Einhaltung sich das MZjE Arxhof verpflichtet .
 
-<sup>5</sup> Zur Sicherstellung des Massnahmevollzugs verfügt das MZjE Arxhof sowohl über eine geschlossene Eintrittsabteilung als auch über offene Stammpavillons und eine Aussenwohngruppe. Es besteht die Möglichkeit von Wohnexternaten. \*
+<sup>5</sup> Zur Sicherstellung des Massnahmevollzugs verfügt das MZjE Arxhof sowohl über eine geschlossene Eintrittsabteilung als auch über offene Stammpavillons und eine Aussenwohngruppe. Es besteht die Möglichkeit von Wohnexternaten. <sup>\*</sup>
 
 ###### § 2 Voraussetzungen zur Aufnahme
 
-<sup>1</sup> In das MZjE Arxhof können – auch im Rahmen von vorsorglichen Schutzmassnahmen und Platzierungen – aufgenommen werden: \*
+<sup>1</sup> In das MZjE Arxhof können – auch im Rahmen von vorsorglichen Schutzmassnahmen und Platzierungen – aufgenommen werden: <sup>\*</sup>
 
 - a. junge erwachsene Männer, die in ein Massnahmenzentrum nach Art. 61 des Strafgesetzbuchs[^2] (StGB) einzuweisen sind;
-- b. \* männliche Jugendliche über 17 Jahre, wenn eine Massnahme nach Art. 15 des Jugendstrafgesetzes[^3] (JStG) in einer Einrichtung für junge Erwachsene durchgeführt werden soll (Art. 16 Abs. 3 JStG);
+- b. <sup>\*</sup>männliche Jugendliche über 17 Jahre, wenn eine Massnahme nach Art. 15 des Jugendstrafgesetzes[^3] (JStG) in einer Einrichtung für junge Erwachsene durchgeführt werden soll (Art. 16 Abs. 3 JStG);
 - c. junge erwachsene Männer mit Suchtproblematik, bei denen eine Massnahme nach Art. 60 StGB in Kombination mit Art. 61 StGB angezeigt ist;
 - d. junge erwachsene Männer, die einer stationären therapeutischen Massnahme bedürfen (Art. 59 StGB in Kombination mit Art. 61 StGB);
-- e. \* …
+- e. <sup>\*</sup>…
 
 ###### § 3 Aufnahmeverfahren
 
@@ -53,29 +49,29 @@ beschliesst:
 
 ###### § 4 Ausschlussgründe
 
-<sup>1</sup> Die Direktion des MZjE Arxhof kann den Eingewiesenen ausschliessen, wenn er: \*
+<sup>1</sup> Die Direktion des MZjE Arxhof kann den Eingewiesenen ausschliessen, wenn er: <sup>\*</sup>
 
 - a. sich so verhält, dass die Wirksamkeit der Massnahme in Frage gestellt ist, oder
 - b. wiederholt und in schwerwiegender Weise gegen die Regeln des MZjE Arxhof verstösst, oder
 - c. durch sein Verhalten das Institutionsmilieu und andere Bewohner gefährdet, oder
-- d. \* gegenüber Eingewiesenen oder Mitarbeitenden körperliche, sexuelle oder massive verbale Gewalt anwendet.
+- d. <sup>\*</sup>gegenüber Eingewiesenen oder Mitarbeitenden körperliche, sexuelle oder massive verbale Gewalt anwendet.
 
 # 2 Grundsätze der Institution
 
 ###### § 5 Ziel
 
-<sup>1</sup> Das MZjE Arxhof vermittelt dem Eingewiesenen Einsicht in seine Problemfelder und Risikoeigenschaften und versucht, ihn und seine Familie zur Mitarbeit zu gewinnen. \*
+<sup>1</sup> Das MZjE Arxhof vermittelt dem Eingewiesenen Einsicht in seine Problemfelder und Risikoeigenschaften und versucht, ihn und seine Familie zur Mitarbeit zu gewinnen. <sup>\*</sup>
 
-<sup>2</sup> Der Eingewiesene soll lernen, sich an die Gesetze zu halten und Verantwortung für sich selbst und Mitverantwortung für andere zu tragen. \*
+<sup>2</sup> Der Eingewiesene soll lernen, sich an die Gesetze zu halten und Verantwortung für sich selbst und Mitverantwortung für andere zu tragen. <sup>\*</sup>
 
 ###### § 6 Sozialtherapeutisches Milieu und die Kardinalregeln
 
-<sup>1</sup> Grundlage für die Arbeit mit dem Eingewiesenen bildet das sozialtherapeutische Milieu. Dieses Milieu dient dazu, den Eingewiesenen in das MZjE Arxhof einzubinden und zur Verantwortungsübernahme zu motivieren, indem es ihm Mitbestimmungs- und Mitgestaltungsmöglichkeiten anbietet. \*
+<sup>1</sup> Grundlage für die Arbeit mit dem Eingewiesenen bildet das sozialtherapeutische Milieu. Dieses Milieu dient dazu, den Eingewiesenen in das MZjE Arxhof einzubinden und zur Verantwortungsübernahme zu motivieren, indem es ihm Mitbestimmungs- und Mitgestaltungsmöglichkeiten anbietet. <sup>\*</sup>
 
-<sup>2</sup> Im MZjE Arxhof gelten 5 Kardinalregeln. Diese verbieten: \*
+<sup>2</sup> Im MZjE Arxhof gelten 5 Kardinalregeln. Diese verbieten: <sup>\*</sup>
 
 - a. das Androhen oder Ausüben von Gewalt,
-- b. \* das Einschleusen von Drogen, nicht ärztlich verschriebenen rezeptpflichtigen Medikamenten oder Alkohol,
+- b. <sup>\*</sup>das Einschleusen von Drogen, nicht ärztlich verschriebenen rezeptpflichtigen Medikamenten oder Alkohol,
 - c. das Diskriminieren und Beleidigen von Mitmenschen,
 - d. das Verüben einer Straftat,
 - e. das unerlaubte Verlassen des Areals.
@@ -90,7 +86,7 @@ beschliesst:
 
 <sup>1</sup> Ausbildungs- und Arbeitsbereiche sind Bestandteile des sozialtherapeutischen Angebots.
 
-<sup>2</sup> Das MZjE Arxhof bietet verschiedene berufliche Grundausbildungen im Rahmen der Berufsbildungsgesetzgebung des Bundes und des Kantons an. Das MZjE Arxhof: \*
+<sup>2</sup> Das MZjE Arxhof bietet verschiedene berufliche Grundausbildungen im Rahmen der Berufsbildungsgesetzgebung des Bundes und des Kantons an. Das MZjE Arxhof: <sup>\*</sup>
 
 - a. erteilt den Berufsfachschulunterricht in fachlicher Kooperation mit der entsprechenden Berufsfachschule des Kantons;
 - b. organisiert die berufsspezifischen überbetrieblichen Kurse;
@@ -98,21 +94,21 @@ beschliesst:
 
 <sup>3</sup> Im Einzelfall können je nach Persönlichkeitsentwicklung externe Ausbildungsmöglichkeiten angeboten werden.
 
-<sup>4</sup> Regulär entlassene Eingewiesene haben die Möglichkeit, ihre im MZjE Arxhof begonnene Ausbildung abzuschliessen. \*
+<sup>4</sup> Regulär entlassene Eingewiesene haben die Möglichkeit, ihre im MZjE Arxhof begonnene Ausbildung abzuschliessen. <sup>\*</sup>
 
-<sup>5</sup> Die Hauptabteilung Berufsbildung und Berufsberatung der Bildungs-, Kultur- und Sportdirektion (BKSD) ist für die fachliche Aufsicht sowie für die Prüfungsleitung im Rahmen des ordentlichen Qualifikationsverfahrens zuständig. \*
+<sup>5</sup> Die Hauptabteilung Berufsbildung und Berufsberatung der Bildungs-, Kultur- und Sportdirektion (BKSD) ist für die fachliche Aufsicht sowie für die Prüfungsleitung im Rahmen des ordentlichen Qualifikationsverfahrens zuständig. <sup>\*</sup>
 
-<sup>6</sup> Zusätzliche Bildungsangebote auch für weniger qualifizierte Eingewiesene, wie z. B. eine Ausbildungsmöglichkeit mit Kompetenznachweis, sind möglich. Ziel ist es, dass jeder Eingewiesene eine berufliche Anschlusslösung findet. \*
+<sup>6</sup> Zusätzliche Bildungsangebote auch für weniger qualifizierte Eingewiesene, wie z. B. eine Ausbildungsmöglichkeit mit Kompetenznachweis, sind möglich. Ziel ist es, dass jeder Eingewiesene eine berufliche Anschlusslösung findet. <sup>\*</sup>
 
 # 3 Organisation der Institution
 
 ###### § 9 Bereiche
 
-<sup>1</sup> Das MZjE Arxhof gliedert sich in 3 Bereiche: \*
+<sup>1</sup> Das MZjE Arxhof gliedert sich in 3 Bereiche: <sup>\*</sup>
 
-- a. \* die Sozialpädagogik,
-- b. \* den psychologisch-forensischer Dienst sowie
-- c. \* die Berufsbildung und Betriebe.
+- a. <sup>\*</sup>die Sozialpädagogik,
+- b. <sup>\*</sup>den psychologisch-forensischer Dienst sowie
+- c. <sup>\*</sup>die Berufsbildung und Betriebe.
 
 <sup>2</sup> Jedem Bereich ist ein Bereichsleiter oder eine Bereichsleiterin vorgesetzt.
 
@@ -122,15 +118,15 @@ beschliesst:
 
 <sup>2</sup> Der Direktor oder die Direktorin ist verantwortlich für die Verwirklichung der Gesamtaufgabe der Institution und trifft alle Entscheidungen, für die nicht ausdrücklich eine andere Zuständigkeit vorgesehen ist.
 
-<sup>3</sup> … \*
+<sup>3</sup> … <sup>\*</sup>
 
 ###### § 11 Direktion
 
-<sup>1</sup> Der Direktor oder die Direktorin, der Leiter oder die Leiterin des Bereichs Berufsbildung und Betriebe, der Leiter oder die Leiterin des Bereichs Sozialpädagogik sowie der Leiter oder die Leiterin des Bereichs psychologisch-forensischer Dienst bilden zusammen die Direktion des MZjE Arxhof. \*
+<sup>1</sup> Der Direktor oder die Direktorin, der Leiter oder die Leiterin des Bereichs Berufsbildung und Betriebe, der Leiter oder die Leiterin des Bereichs Sozialpädagogik sowie der Leiter oder die Leiterin des Bereichs psychologisch-forensischer Dienst bilden zusammen die Direktion des MZjE Arxhof. <sup>\*</sup>
 
-<sup>2</sup> Die Aufgaben und Zuständigkeiten der Direktion richten sich nach dieser Verordnung und dem Geschäftsreglement. \*
+<sup>2</sup> Die Aufgaben und Zuständigkeiten der Direktion richten sich nach dieser Verordnung und dem Geschäftsreglement. <sup>\*</sup>
 
-###### § 11a \* Geschäftsreglement
+###### § 11a <sup>\*</sup>Geschäftsreglement
 
 <sup>1</sup> Die Direktion des MZjE Arxhof erlässt das Geschäftsreglement. Dieses regelt die Zusammenarbeit, die Aufgabenverteilung, die Stellvertretungsregelungen und die Entscheidungskompetenzen innerhalb der Direktion. Bei Stimmengleichheit innerhalb der Direktion obliegt dem Direktor oder der Direktorin der Stichentscheid.
 
@@ -146,40 +142,40 @@ beschliesst:
 
 ###### § 14 Delegiertenrat
 
-<sup>1</sup> Der Delegiertenrat ist ein Entscheidungs- und Konsultativorgan des MZjE Arxhof. Als Teil der Idee des sozialtherapeutischen Milieus bildet er ein Forum, das Mitwirkung, Mitgestaltung und Informationstransparenz ermöglicht. \*
+<sup>1</sup> Der Delegiertenrat ist ein Entscheidungs- und Konsultativorgan des MZjE Arxhof. Als Teil der Idee des sozialtherapeutischen Milieus bildet er ein Forum, das Mitwirkung, Mitgestaltung und Informationstransparenz ermöglicht. <sup>\*</sup>
 
-<sup>2</sup> Der Direktor oder die Direktorin oder seine oder ihre Stellvertretung leitet die Sitzungen. \*
+<sup>2</sup> Der Direktor oder die Direktorin oder seine oder ihre Stellvertretung leitet die Sitzungen. <sup>\*</sup>
 
-<sup>3</sup> Der Delegiertenrat setzt sich wie folgt zusammen: \*
+<sup>3</sup> Der Delegiertenrat setzt sich wie folgt zusammen: <sup>\*</sup>
 
-- a. \* Eingewiesene
-- b. \* Bereich Sozialpädagogik
-- c. \* Bereich Berufsbildung und Betriebe
-- d. \* Bereich psychologisch-forensischer Dienst
-- e. \* Schule, Aussenwohngruppe/Externate und soziale Dienste
-- f. \* Direktion
+- a. <sup>\*</sup>Eingewiesene 4 Delegierte;
+- b. <sup>\*</sup>Bereich Sozialpädagogik 4 Delegierte;
+- c. <sup>\*</sup>Bereich Berufsbildung und Betriebe 4 Delegierte;
+- d. <sup>\*</sup>Bereich psychologisch-forensischer Dienst 1 Delegierter oder 1 Delegierte;
+- e. <sup>\*</sup>Schule, Aussenwohngruppe/Externate und soziale Dienste gemeinsam 1 Delegierter oder 1 Delegierte;
+- f. <sup>\*</sup>Direktion 2 Delegierte.
 
 <sup>4</sup> Die Delegierten entscheiden bei Abstimmungen aufgrund ihrer eigenen Meinung.
 
-<sup>5</sup> Jeder Eingewiesene und alle Mitarbeitenden haben das Recht, Anträge zu stellen. Die Anträge müssen rechtzeitig eingereicht werden, begründet sein und mit dem Konzept übereinstimmen. \*
+<sup>5</sup> Jeder Eingewiesene und alle Mitarbeitenden haben das Recht, Anträge zu stellen. Die Anträge müssen rechtzeitig eingereicht werden, begründet sein und mit dem Konzept übereinstimmen. <sup>\*</sup>
 
-<sup>6</sup> Der Delegiertenrat wird in Grundsatzfragen umfassend orientiert und stellt ein wichtiges Forum der Meinungsbildung des MZjE Arxhof dar. Er tritt mindestens einmal monatlich zusammen. \*
+<sup>6</sup> Der Delegiertenrat wird in Grundsatzfragen umfassend orientiert und stellt ein wichtiges Forum der Meinungsbildung des MZjE Arxhof dar. Er tritt mindestens einmal monatlich zusammen. <sup>\*</sup>
 
-<sup>7</sup> Der Delegiertenrat erlässt die Hausordnung. Er beschliesst die Änderungen der Hausordnung. \*
+<sup>7</sup> Der Delegiertenrat erlässt die Hausordnung. Er beschliesst die Änderungen der Hausordnung. <sup>\*</sup>
 
 <sup>8</sup> Entscheide erfolgen nach dem einfachen Mehr. Der DR ist entscheidungsfähig, wenn mehr als die Hälfte der Delegierten anwesend sind. Bei Stimmengleichheit entscheidet die Stimme der Sitzungsleitung.
 
-<sup>9</sup> Die Aufgaben und Pflichten des Delegiertenrats sind in seinem Reglement festgelegt. Dieses Reglement kann durch den Delegiertenrat im Einverständnis mit der Direktion geändert werden. \*
+<sup>9</sup> Die Aufgaben und Pflichten des Delegiertenrats sind in seinem Reglement festgelegt. Dieses Reglement kann durch den Delegiertenrat im Einverständnis mit der Direktion geändert werden. <sup>\*</sup>
 
 ###### § 15 Fachkommission für öffentliche Sicherheit
 
-<sup>1</sup> Die Fachkommission für öffentliche Sicherheit überprüft, welches Risiko ein Eingewiesener für die öffentliche Sicherheit darstellt und namentlich, ob und in welcher Form der Eingewiesene sich ausserhalb des MZjE Arxhofs aufhalten darf sowie welche internen Sicherheitsvorkehrungen notwendig sind. \*
+<sup>1</sup> Die Fachkommission für öffentliche Sicherheit überprüft, welches Risiko ein Eingewiesener für die öffentliche Sicherheit darstellt und namentlich, ob und in welcher Form der Eingewiesene sich ausserhalb des MZjE Arxhofs aufhalten darf sowie welche internen Sicherheitsvorkehrungen notwendig sind. <sup>\*</sup>
 
-<sup>2</sup> Die Direktion des MZjE Arxhof entscheidet je nach den Vereinbarungen mit den einweisenden Behörden selbst über die Lockerungen/Sicherheitsmassnahmen oder stellt Antrag an die einweisenden Behörden. \*
+<sup>2</sup> Die Direktion des MZjE Arxhof entscheidet je nach den Vereinbarungen mit den einweisenden Behörden selbst über die Lockerungen/Sicherheitsmassnahmen oder stellt Antrag an die einweisenden Behörden. <sup>\*</sup>
 
-<sup>3</sup> Die Fachkommission besteht aus den Mitgliedern der Direktion des MZjE Arxhof. Sie kann bei Bedarf externe Fachleute mit beratender Stimme beiziehen. \*
+<sup>3</sup> Die Fachkommission besteht aus den Mitgliedern der Direktion des MZjE Arxhof. Sie kann bei Bedarf externe Fachleute mit beratender Stimme beiziehen. <sup>\*</sup>
 
-###### § 15a \* Stufenwechsel
+###### § 15a <sup>\*</sup>Stufenwechsel
 
 <sup>1</sup> Ein Eintritt in das MZjE Arxhof erfolgt in der Regel in der geschlossenen Eintrittsabteilung. Ausnahmen sind aufgrund einvernehmlicher Absprachen der Direktion des Massnahmezentrums mit der einweisenden Behörde möglich.
 
@@ -193,7 +189,7 @@ beschliesst:
 
 <sup>1</sup> Die erforderliche ärztliche und zahnärztliche Versorgung ist gewährleistet.
 
-<sup>2</sup> Der Eingewiesene ist während seines Aufenthaltes auf dem MZjE Arxhof gegen Unfallrisiken (Todesfall, Invalidität und Heilungskosten) versichert. Er muss sich gegen Krankheit versichern. \*
+<sup>2</sup> Der Eingewiesene ist während seines Aufenthaltes auf dem MZjE Arxhof gegen Unfallrisiken (Todesfall, Invalidität und Heilungskosten) versichert. Er muss sich gegen Krankheit versichern. <sup>\*</sup>
 
 ###### § 17 Ausübung der religiösen Tätigkeit
 
@@ -201,21 +197,21 @@ beschliesst:
 
 <sup>2</sup> Die Ausübung der Religion ist gewährleistet, soweit sie nicht gegen das Konzept und die Regeln des MZjE Arxhof verstösst.
 
-<sup>3</sup> Eine seelsorgerische Betreuung wird angeboten. \*
+<sup>3</sup> Eine seelsorgerische Betreuung wird angeboten. <sup>\*</sup>
 
-###### § 18 Pekulium \*
+###### § 18 Pekulium <sup>\*</sup>
 
-<sup>1</sup> Der Eingewiesene hat Anspruch auf ein Pekulium (Arbeitsentgelt). \*
+<sup>1</sup> Der Eingewiesene hat Anspruch auf ein Pekulium (Arbeitsentgelt). <sup>\*</sup>
 
-<sup>2</sup> Die Direktion des MZjE Arxhof erlässt ein Reglement betreffend die Ansätze und Bemessungskriterien des Pekuliums. \*
+<sup>2</sup> Die Direktion des MZjE Arxhof erlässt ein Reglement betreffend die Ansätze und Bemessungskriterien des Pekuliums. <sup>\*</sup>
 
-<sup>3</sup> Das Pekulium darf die von der Konkordatskonferenz festgelegten Mindestansätze nicht unterschreiten. \*
+<sup>3</sup> Das Pekulium darf die von der Konkordatskonferenz festgelegten Mindestansätze nicht unterschreiten. <sup>\*</sup>
 
 ###### § 19 Schäden
 
-<sup>1</sup> Der Eingewiesene haftet dem MZjE Arxhof für absichtlich oder grobfahrlässig durch ihn verursachten Schaden an Mobilien und Immobilien. \*
+<sup>1</sup> Der Eingewiesene haftet dem MZjE Arxhof für absichtlich oder grobfahrlässig durch ihn verursachten Schaden an Mobilien und Immobilien. <sup>\*</sup>
 
-<sup>2</sup> Zur Schadensbehebung wird auf die finanziellen Mittel des Eingewiesenen zurückgegriffen. In Härtefällen kann die Direktion des MZjE Arxhof Teilforderungen erlassen. \*
+<sup>2</sup> Zur Schadensbehebung wird auf die finanziellen Mittel des Eingewiesenen zurückgegriffen. In Härtefällen kann die Direktion des MZjE Arxhof Teilforderungen erlassen. <sup>\*</sup>
 
 ###### § 20 Briefverkehr
 
@@ -223,47 +219,47 @@ beschliesst:
 
 <sup>2</sup> Der eingehende Briefverkehr wird grundsätzlich durch den Bewohner in Anwesenheit eines Mitarbeitenden geöffnet.
 
-<sup>3</sup> Der ausgehende Briefverkehr unterliegt keiner Zensur oder Kontrolle. Ausgenommen sind Stichproben aus Gründen der Deliktprävention oder der Sicherheit. \*
+<sup>3</sup> Der ausgehende Briefverkehr unterliegt keiner Zensur oder Kontrolle. Ausgenommen sind Stichproben aus Gründen der Deliktprävention oder der Sicherheit. <sup>\*</sup>
 
-<sup>4</sup> Wird ein ausgehender Brief aus Sicherheitserwägungen sichergestellt, so sind der Eingewiesene und der Direktor oder die Direktorin zu unterrichten, der oder die den Brief weiterleiten oder konfiszieren kann. \*
+<sup>4</sup> Wird ein ausgehender Brief aus Sicherheitserwägungen sichergestellt, so sind der Eingewiesene und der Direktor oder die Direktorin zu unterrichten, der oder die den Brief weiterleiten oder konfiszieren kann. <sup>\*</sup>
 
-<sup>5</sup> Der Zugang zu elektronischem Briefverkehr und zu elektronischer Kommunikation ist nicht gewährleistet. \*
+<sup>5</sup> Der Zugang zu elektronischem Briefverkehr und zu elektronischer Kommunikation ist nicht gewährleistet. <sup>\*</sup>
 
 ###### § 21 Besuche und Urlaube
 
-<sup>1</sup> Der Eingewiesene ist berechtigt, wöchentlich Besuche zu empfangen. Besuche von Personen, welche sich negativ auf den Entwicklungsprozess auswirken, können ausgeschlossen werden. Auf den Schutz der Familie wird Rücksicht genommen. \*
+<sup>1</sup> Der Eingewiesene ist berechtigt, wöchentlich Besuche zu empfangen. Besuche von Personen, welche sich negativ auf den Entwicklungsprozess auswirken, können ausgeschlossen werden. Auf den Schutz der Familie wird Rücksicht genommen. <sup>\*</sup>
 
-<sup>2</sup> Die Besuchszeit beträgt für jeden Eingewiesenen höchstens 4 Stunden pro Woche. \*
+<sup>2</sup> Die Besuchszeit beträgt für jeden Eingewiesenen höchstens 4 Stunden pro Woche. <sup>\*</sup>
 
-<sup>3</sup> Eingewiesene der Stammpavillons, der Aussenwohngruppe und der Wohnexternate haben Anspruch auf Urlaube (Ausgänge und Übernachtungen). Das Ausmass an Ausgängen und Urlauben ist von der Entwicklung des Eingewiesenen abhängig. Einzelheiten werden in der Hausordnung und im Trainingsprogramm für Ausgänge geregelt. \*
+<sup>3</sup> Eingewiesene der Stammpavillons, der Aussenwohngruppe und der Wohnexternate haben Anspruch auf Urlaube (Ausgänge und Übernachtungen). Das Ausmass an Ausgängen und Urlauben ist von der Entwicklung des Eingewiesenen abhängig. Einzelheiten werden in der Hausordnung und im Trainingsprogramm für Ausgänge geregelt. <sup>\*</sup>
 
-<sup>4</sup> Eingewiesene, die sich in der Eintrittsabteilung befinden, haben keinen Anspruch auf Ausgänge und Urlaube. \*
+<sup>4</sup> Eingewiesene, die sich in der Eintrittsabteilung befinden, haben keinen Anspruch auf Ausgänge und Urlaube. <sup>\*</sup>
 
-<sup>5</sup> Bei Missbrauch oder aus Sicherheitserwägungen können das Besuchsrecht und das Recht auf Urlaube aufgehoben oder eingeschränkt werden. \*
+<sup>5</sup> Bei Missbrauch oder aus Sicherheitserwägungen können das Besuchsrecht und das Recht auf Urlaube aufgehoben oder eingeschränkt werden. <sup>\*</sup>
 
 ###### § 22 Recht auf Information
 
-<sup>1</sup> Dem Eingewiesenen wird Gelegenheit geboten, sich durch Zeitungslektüre sowie durch Radio- und Fernsehsendungen zu informieren. \*
+<sup>1</sup> Dem Eingewiesenen wird Gelegenheit geboten, sich durch Zeitungslektüre sowie durch Radio- und Fernsehsendungen zu informieren. <sup>\*</sup>
 
 <sup>2</sup> Der Medienkonsum wird aus pädagogischen Gründen reguliert.
 
 ###### § 23 Recht auf Aussprache
 
-<sup>1</sup> Der Eingewiesene kann mit allen Mitarbeitenden und anderen Eingewiesenen eine Aussprache verlangen. \*
+<sup>1</sup> Der Eingewiesene kann mit allen Mitarbeitenden und anderen Eingewiesenen eine Aussprache verlangen. <sup>\*</sup>
 
 # 5 Freiheitsbeschränkende Massnahmen
 
 ###### § 24 Definition
 
-<sup>1</sup> Als freiheitsbeschränkende Massnahmen gelten Disziplinarmassnahmen, Sicherungsmassnahmen und Zwangsmittel sowie das Time-out (Rückversetzung in die Eintrittsabteilung). \*
+<sup>1</sup> Als freiheitsbeschränkende Massnahmen gelten Disziplinarmassnahmen, Sicherungsmassnahmen und Zwangsmittel sowie das Time-out (Rückversetzung in die Eintrittsabteilung). <sup>\*</sup>
 
 ###### § 25 Grundsatz und Zielsetzung
 
-<sup>1</sup> Das Zusammenleben wird durch die internen Regelungen namentlich wie die Hausordnung, das Behandlungskonzept und die Kardinalregeln bestimmt. \*
+<sup>1</sup> Das Zusammenleben wird durch die internen Regelungen namentlich wie die Hausordnung, das Behandlungskonzept und die Kardinalregeln bestimmt. <sup>\*</sup>
 
-<sup>2</sup> Die Achtung der Würde, der Individualität und des Entwicklungsstandes des Eingewiesenen sowie der Schutz vor Gewalt, Diskriminierung, Drogen und Alkohol sind gewährleistet. \*
+<sup>2</sup> Die Achtung der Würde, der Individualität und des Entwicklungsstandes des Eingewiesenen sowie der Schutz vor Gewalt, Diskriminierung, Drogen und Alkohol sind gewährleistet. <sup>\*</sup>
 
-<sup>3</sup> Die Freiheit eines Eingewiesenen darf nur insoweit beschränkt werden, als es das sozialtherapeutische oder das überwiegende öffentliche Interesse erfordert. \*
+<sup>3</sup> Die Freiheit eines Eingewiesenen darf nur insoweit beschränkt werden, als es das sozialtherapeutische oder das überwiegende öffentliche Interesse erfordert. <sup>\*</sup>
 
 ###### § 26 Subsidiarität der Massnahmen
 
@@ -275,111 +271,111 @@ beschliesst:
 
 ###### § 28 Kontrollen und Durchsuchungen
 
-<sup>1</sup> Die Direktion des MZjE Arxhof oder von ihr im Rahmen eines Reglements bezeichnete Mitarbeitende können bei Verdacht auf Verbergen unerlaubter Gegenstände folgende Kontrollen und Durchsuchungen anordnen: \*
+<sup>1</sup> Die Direktion des MZjE Arxhof oder von ihr im Rahmen eines Reglements bezeichnete Mitarbeitende können bei Verdacht auf Verbergen unerlaubter Gegenstände folgende Kontrollen und Durchsuchungen anordnen: <sup>\*</sup>
 
-- a. \* Kontrolle der persönlichen Gegenstände;
-- b. \* Zimmerkontrolle;
-- c. \* oberflächliche Leibesvisitation.
-- d. \* …
+- a. <sup>\*</sup>Kontrolle der persönlichen Gegenstände;
+- b. <sup>\*</sup>Zimmerkontrolle;
+- c. <sup>\*</sup>oberflächliche Leibesvisitation.
+- d. <sup>\*</sup>…
 
-<sup>2</sup> Beim Auffinden von gemäss Hausordnung verbotenen Gegenständen können diese durch die Direktion des MZjE Arxhof konfisziert werden. \*
+<sup>2</sup> Beim Auffinden von gemäss Hausordnung verbotenen Gegenständen können diese durch die Direktion des MZjE Arxhof konfisziert werden. <sup>\*</sup>
 
 ###### § 29 Blutprobe und intime Leibesvisitation
 
-<sup>1</sup> Bei Verdacht auf Verbergen unerlaubter Gegenstände oder auf Konsum und Besitz unerlaubter Substanzen können die Direktion des MZjE Arxhof oder von ihr im Rahmen eines Reglements bezeichnete Mitarbeitende folgende Massnahmen anordnen: \*
+<sup>1</sup> Bei Verdacht auf Verbergen unerlaubter Gegenstände oder auf Konsum und Besitz unerlaubter Substanzen können die Direktion des MZjE Arxhof oder von ihr im Rahmen eines Reglements bezeichnete Mitarbeitende folgende Massnahmen anordnen: <sup>\*</sup>
 
-- a. \* oberflächliche und intime Leibesvisitationen;
-- b. \* Blutproben;
-- c. \* Atemluftkontrollen;
-- d. \* Urin- und Haarprobe.
+- a. <sup>\*</sup>oberflächliche und intime Leibesvisitationen;
+- b. <sup>\*</sup>Blutproben;
+- c. <sup>\*</sup>Atemluftkontrollen;
+- d. <sup>\*</sup>Urin- und Haarprobe.
 
-<sup>2</sup> Die Leibesvisitation und die Urinprobe werden durch eine gleichgeschlechtliche Person, allenfalls unter Beizug einer Drittperson, in einem abgesonderten Raum unter Ausschluss anderer Personen durchgeführt bzw. abgenommen. \*
+<sup>2</sup> Die Leibesvisitation und die Urinprobe werden durch eine gleichgeschlechtliche Person, allenfalls unter Beizug einer Drittperson, in einem abgesonderten Raum unter Ausschluss anderer Personen durchgeführt bzw. abgenommen. <sup>\*</sup>
 
-<sup>3</sup> Blutproben und intime Leibesvisitation bedürfen der Zustimmung der Direktion des MZjE Arxhof. Die intime Leibesvisitation wird durch einen Arzt durchgeführt. \*
+<sup>3</sup> Blutproben und intime Leibesvisitation bedürfen der Zustimmung der Direktion des MZjE Arxhof. Die intime Leibesvisitation wird durch einen Arzt durchgeführt. <sup>\*</sup>
 
 ###### § 30 Besondere Sicherungsmassnahmen
 
-<sup>1</sup> Die Direktion des MZjE Arxhof oder von ihr bezeichnete Mitarbeitende können als besondere Sicherungsmassnahme die Polizei beiziehen: \*
+<sup>1</sup> Die Direktion des MZjE Arxhof oder von ihr bezeichnete Mitarbeitende können als besondere Sicherungsmassnahme die Polizei beiziehen: <sup>\*</sup>
 
-- a. \* bei Bedrohung bzw. Gefahr von Gewaltanwendung gegenüber Dritten, sich selbst oder Sachen oder
-- b. \* bei Flucht oder
-- c. \* bei Verweigerung bzw. fehlender Führbarkeit.
+- a. <sup>\*</sup>bei Bedrohung bzw. Gefahr von Gewaltanwendung gegenüber Dritten, sich selbst oder Sachen oder
+- b. <sup>\*</sup>bei Flucht oder
+- c. <sup>\*</sup>bei Verweigerung bzw. fehlender Führbarkeit.
 
-###### § 31 \* …
+###### § 31 <sup>\*</sup>…
 
 ###### § 32 Disziplinartatbestände
 
-<sup>1</sup> Verletzt der Eingewiesene seine Pflichten in schwerwiegender Weise (massive oder anhaltende Regelverstösse oder anhaltende Unführbarkeit) oder verstösst er gegen eine der Kardinalregeln, kann er disziplinarisch sanktioniert werden. \*
+<sup>1</sup> Verletzt der Eingewiesene seine Pflichten in schwerwiegender Weise (massive oder anhaltende Regelverstösse oder anhaltende Unführbarkeit) oder verstösst er gegen eine der Kardinalregeln, kann er disziplinarisch sanktioniert werden. <sup>\*</sup>
 
-<sup>2</sup> Insbesondere können Disziplinarmassnahmen angeordnet werden, wenn der Eingewiesene: \*
+<sup>2</sup> Insbesondere können Disziplinarmassnahmen angeordnet werden, wenn der Eingewiesene: <sup>\*</sup>
 
-- a. \* körperliche, sexuelle oder massive verbale Gewalt gegenüber Mitarbeitenden oder anderen Eingewiesenen ausübt;
-- b. \* Waffen, waffenähnliche, zur Verwendung als Waffen taugliche oder andere gefährliche Gegenstände einführt, sie von Dritten entgegennimmt, sie herstellt oder besitzt;
-- c. \* Betäubungsmittel, Alkohol, nicht ärztlich verschriebene rezeptpflichtige oder unerlaubte Medikamente einführt, besitzt, konsumiert oder damit handelt;
-- d. \* Mitmenschen diskriminiert oder beleidigt;
-- e. \* eine Straftat verübt;
-- f. \* das Areal unerlaubt verlässt;
-- g. \* nicht bewilligte Geldbeträge einführt, sie von Dritten entgegennimmt, besitzt oder weitergibt;
-- h. \* Einrichtungen und andere Gegenstände vorsätzlich oder grobfahrlässig beschädigt und dabei einen erheblichen Schaden verursacht;
-- i. \* die Ordnung und Sicherheit des Betriebs erheblich stört oder gefährdet;
-- j. \* den Anweisungen und Ermahnungen der Mitarbeitenden wiederholt zuwiderhandelt.
+- a. <sup>\*</sup>körperliche, sexuelle oder massive verbale Gewalt gegenüber Mitarbeitenden oder anderen Eingewiesenen ausübt;
+- b. <sup>\*</sup>Waffen, waffenähnliche, zur Verwendung als Waffen taugliche oder andere gefährliche Gegenstände einführt, sie von Dritten entgegennimmt, sie herstellt oder besitzt;
+- c. <sup>\*</sup>Betäubungsmittel, Alkohol, nicht ärztlich verschriebene rezeptpflichtige oder unerlaubte Medikamente einführt, besitzt, konsumiert oder damit handelt;
+- d. <sup>\*</sup>Mitmenschen diskriminiert oder beleidigt;
+- e. <sup>\*</sup>eine Straftat verübt;
+- f. <sup>\*</sup>das Areal unerlaubt verlässt;
+- g. <sup>\*</sup>nicht bewilligte Geldbeträge einführt, sie von Dritten entgegennimmt, besitzt oder weitergibt;
+- h. <sup>\*</sup>Einrichtungen und andere Gegenstände vorsätzlich oder grobfahrlässig beschädigt und dabei einen erheblichen Schaden verursacht;
+- i. <sup>\*</sup>die Ordnung und Sicherheit des Betriebs erheblich stört oder gefährdet;
+- j. <sup>\*</sup>den Anweisungen und Ermahnungen der Mitarbeitenden wiederholt zuwiderhandelt.
 
 ###### § 33 Disziplinarmassnahmen
 
 <sup>1</sup> Disziplinarmassnahmen sind:
 
-- a. \* die Verlegung in das Besinnungszimmer im offenen Vollzug;
+- a. <sup>\*</sup>die Verlegung in das Besinnungszimmer im offenen Vollzug;
 - b. der schriftliche Verweis;
 - c. der Entzug oder die Einschränkung des Besuchs- und Urlaubsrechts während längstens 20 Tagen;
 - d. der Disziplinararrest.
 
 ###### § 34 Rechtliches Gehör
 
-<sup>1</sup> Dem Eingewiesenen ist vor der Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren. \*
+<sup>1</sup> Dem Eingewiesenen ist vor der Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren. <sup>\*</sup>
 
 ###### § 35 Verlegung in das Besinnungszimmer
 
-<sup>1</sup> Während des Aufenthalts in einem offenen Stammpavillon können Eingewiesene in ein speziell eingerichtetes unverschlossenes Zimmer verlegt werden, wenn sich die Führbarkeit des Eingewiesenen als deutlich verringert erweist. \*
+<sup>1</sup> Während des Aufenthalts in einem offenen Stammpavillon können Eingewiesene in ein speziell eingerichtetes unverschlossenes Zimmer verlegt werden, wenn sich die Führbarkeit des Eingewiesenen als deutlich verringert erweist. <sup>\*</sup>
 
-<sup>2</sup> Der Eingewiesene darf das Besinnungszimmer während seiner Freizeit nur mit Erlaubnis des Mitarbeitenden für kurze Zeit verlassen. Die Betreuung mindestens in der Stunde vor der Nachtruhe durch sozialpädagogische Mitarbeitende ist sichergestellt. \*
+<sup>2</sup> Der Eingewiesene darf das Besinnungszimmer während seiner Freizeit nur mit Erlaubnis des Mitarbeitenden für kurze Zeit verlassen. Die Betreuung mindestens in der Stunde vor der Nachtruhe durch sozialpädagogische Mitarbeitende ist sichergestellt. <sup>\*</sup>
 
-<sup>3</sup> Der zuständige Tageskoordinator oder die Tageskoordinatorin kann die Verlegung in das Besinnungszimmer für längstens 24 Stunden anordnen. Die Anordnung muss innert 12 Stunden vom Direktor oder in seiner Abwesenheit einem anderen Mitglied der Direktion des MZjE Arxhof bestätigt werden. \*
+<sup>3</sup> Der zuständige Tageskoordinator oder die Tageskoordinatorin kann die Verlegung in das Besinnungszimmer für längstens 24 Stunden anordnen. Die Anordnung muss innert 12 Stunden vom Direktor oder in seiner Abwesenheit einem anderen Mitglied der Direktion des MZjE Arxhof bestätigt werden. <sup>\*</sup>
 
 ###### § 36 Disziplinararrest
 
-<sup>1</sup> Der Disziplinararrest wird durch die Einschliessung in einer besonders gesicherten Zelle vollzogen, in der Regel in der Jugendabteilung des Untersuchungsgefängnisses Basel-Stadt. \*
+<sup>1</sup> Der Disziplinararrest wird durch die Einschliessung in einer besonders gesicherten Zelle vollzogen, in der Regel in der Jugendabteilung des Untersuchungsgefängnisses Basel-Stadt. <sup>\*</sup>
 
-<sup>2</sup> Kurze Disziplinararreste können auch in einer dafür vorgesehenen Zelle innerhalb der Eintrittsabteilung des MZjE Arxhof oder ausnahmsweise in einem der Gefängnisse Basel-Landschaft vollzogen wegen. \*
+<sup>2</sup> Kurze Disziplinararreste können auch in einer dafür vorgesehenen Zelle innerhalb der Eintrittsabteilung des MZjE Arxhof oder ausnahmsweise in einem der Gefängnisse Basel-Landschaft vollzogen wegen. <sup>\*</sup>
 
-<sup>3</sup> In der Jugendabteilung des Untersuchungsgefängnisses Basel-Stadt wird der Eingeschlossene von Mitarbeitenden des MZjE Arxhof betreut. Bei anderweitiger Unterbringung sorgt das MZjE Arxhof für eine angemessene Betreuung. \*
+<sup>3</sup> In der Jugendabteilung des Untersuchungsgefängnisses Basel-Stadt wird der Eingeschlossene von Mitarbeitenden des MZjE Arxhof betreut. Bei anderweitiger Unterbringung sorgt das MZjE Arxhof für eine angemessene Betreuung. <sup>\*</sup>
 
-<sup>4</sup> Der Disziplinararrest darf nicht länger als 20 Tage dauern. Bei im Rahmen des Jugendstrafrechts Eingewiesenen beträgt die Maximaldauer 7 Tage. \*
+<sup>4</sup> Der Disziplinararrest darf nicht länger als 20 Tage dauern. Bei im Rahmen des Jugendstrafrechts Eingewiesenen beträgt die Maximaldauer 7 Tage. <sup>\*</sup>
 
-<sup>5</sup> Zuständig für die Anordnung des Disziplinararrests ist die Direktion des MZjE Arxhof. \*
+<sup>5</sup> Zuständig für die Anordnung des Disziplinararrests ist die Direktion des MZjE Arxhof. <sup>\*</sup>
 
 ###### § 37 Zuständigkeit zur Anordnung von anderen Disziplinarmassnahmen
 
-<sup>1</sup> Zuständig zur Anordnung des schriftlichen Verweises und zur Einschränkung oder zum Entzug des Besuchs- und Urlaubsrechts ist der Direktor oder die Direktorin des MZjE Arxhof. \*
+<sup>1</sup> Zuständig zur Anordnung des schriftlichen Verweises und zur Einschränkung oder zum Entzug des Besuchs- und Urlaubsrechts ist der Direktor oder die Direktorin des MZjE Arxhof. <sup>\*</sup>
 
 ###### § 38 Beschwerden gegen die Disziplinarmassnahmen
 
-<sup>1</sup> Gegen die Anordnung der Disziplinarmassnahmen gemäss § 33 Bst. a kann innert 5 Tagen schriftlich und begründet bei der Direktion des MZjE Arxhof Beschwerde erhoben werden. Gegen deren Entscheid kann innert 10 Tagen schriftlich und begründet bei der Sicherheitsdirektion Beschwerde erhoben werden. \*
+<sup>1</sup> Gegen die Anordnung der Disziplinarmassnahmen gemäss § 33 Bst. a kann innert 5 Tagen schriftlich und begründet bei der Direktion des MZjE Arxhof Beschwerde erhoben werden. Gegen deren Entscheid kann innert 10 Tagen schriftlich und begründet bei der Sicherheitsdirektion Beschwerde erhoben werden. <sup>\*</sup>
 
-<sup>2</sup> Gegen die Anordnung der Disziplinarmassnahmen gemäss § 33 Bst. b–d kann innert 10 Tagen schriftlich und begründet bei der Sicherheitsdirektion Beschwerde erhoben werden. \*
+<sup>2</sup> Gegen die Anordnung der Disziplinarmassnahmen gemäss § 33 Bst. b–d kann innert 10 Tagen schriftlich und begründet bei der Sicherheitsdirektion Beschwerde erhoben werden. <sup>\*</sup>
 
-<sup>3</sup> … \*
+<sup>3</sup> … <sup>\*</sup>
 
-<sup>4</sup> … \*
+<sup>4</sup> … <sup>\*</sup>
 
 ###### § 39 Andere Beschwerden
 
-<sup>1</sup> Fühlt sich ein Eingewiesener ungerecht behandelt oder macht er andere Unzulänglichkeiten geltend, so kann er dies beim Vorgesetzten oder dem zuständigen Bereichsleiter vorbringen. \*
+<sup>1</sup> Fühlt sich ein Eingewiesener ungerecht behandelt oder macht er andere Unzulänglichkeiten geltend, so kann er dies beim Vorgesetzten oder dem zuständigen Bereichsleiter vorbringen. <sup>\*</sup>
 
-<sup>2</sup> Es ist ihm innert angemessener Zeit Auskunft über die Erledigung der Beschwerde zu erstatten. \*
+<sup>2</sup> Es ist ihm innert angemessener Zeit Auskunft über die Erledigung der Beschwerde zu erstatten. <sup>\*</sup>
 
-<sup>3</sup> Gegen Entscheide der Mitarbeitenden oder der Bereichsleiter kann innert 10 Tagen bei der Direktion des MZjE Arxhof schriftlich und begründet Beschwerde erhoben werden. Gegen deren Entscheid kann innert 10 Tagen bei der Sicherheitsdirektion schriftlich und begründet Beschwerde erhoben werden. \*
+<sup>3</sup> Gegen Entscheide der Mitarbeitenden oder der Bereichsleiter kann innert 10 Tagen bei der Direktion des MZjE Arxhof schriftlich und begründet Beschwerde erhoben werden. Gegen deren Entscheid kann innert 10 Tagen bei der Sicherheitsdirektion schriftlich und begründet Beschwerde erhoben werden. <sup>\*</sup>
 
-###### § 39a \* Time-out (Rückversetzung in die Eintrittsabteilung)
+###### § 39a <sup>\*</sup>Time-out (Rückversetzung in die Eintrittsabteilung)
 
 <sup>1</sup> Befindet sich ein Eingewiesener in einem offenen Bereich des MZjE Arxhof und bestehen aufgrund seines Verhaltens erhebliche Zweifel, ob die Massnahme fortgesetzt werden kann, kann die Direktion des MZjE Arxhof in Absprache mit der einweisenden Behörde aus pädagogischen Gründen ein vorübergehendes Time-out (Rückversetzung in die Eintrittsabteilung) verfügen.
 
@@ -389,7 +385,7 @@ beschliesst:
 
 <sup>4</sup> Gegen Entscheide betreffend Time-out kann innert 10 Tagen bei der Sicherheitsdirektion schriftlich und begründet Beschwerde erhoben werden.
 
-###### § 39b \* Aufschiebende Wirkung
+###### § 39b <sup>\*</sup>Aufschiebende Wirkung
 
 <sup>1</sup> Beschwerden gegen Entscheide betreffend Disziplinarmassnahmen kommt keine aufschiebende Wirkung zu, wenn der sofortige Vollzug aus Sicherheits- oder Ordnungsgründen erforderlich ist.
 
@@ -403,7 +399,7 @@ beschliesst:
 
 <sup>2</sup> Mit beratender Stimme nehmen an den Sitzungen der Arxhofkommission teil:
 
-- a. der Generalsekretär oder die Generalsekretärin der Sicherheitsdirektion;
+- a. <sup>\*</sup>die Leiterin oder der Leiter des Amts für Justizvollzug;
 - b. der Direktor oder die Direktorin des MZjE Arxhof.
 
 ###### § 41 Aufgaben
@@ -428,9 +424,7 @@ beschliesst:
 
 <sup>1</sup> Die Sicherheitsdirektion erlässt, falls erforderlich, weitere Ausführungsbestimmungen.
 
-GS 2014.008
-
-# Änderungstabelle - Nach Beschlussdatum
+Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
@@ -548,8 +542,9 @@ GS 2014.008
 | 29.05.2018 | 01.01.2019 | § 39 Abs. 3 | geändert | GS 2018.036 |
 | 29.05.2018 | 01.01.2019 | § 39a | eingefügt | GS 2018.036 |
 | 29.05.2018 | 01.01.2019 | § 39b | eingefügt | GS 2018.036 |
+| 04.02.2020 | 01.01.2021 | § 40 Abs. 2, Bst. a. | geändert | GS 2020.014 |
 
-# Änderungstabelle - Nach Paragraf
+Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
@@ -667,6 +662,7 @@ GS 2014.008
 | § 39 Abs. 3 | 29.05.2018 | 01.01.2019 | geändert | GS 2018.036 |
 | § 39a | 29.05.2018 | 01.01.2019 | eingefügt | GS 2018.036 |
 | § 39b | 29.05.2018 | 01.01.2019 | eingefügt | GS 2018.036 |
+| § 40 Abs. 2, Bst. a. | 04.02.2020 | 01.01.2021 | geändert | GS 2020.014 |
 
 [^1]: SGS 100
 [^2]: SR 311.0
