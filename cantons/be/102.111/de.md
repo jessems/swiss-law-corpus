@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185535/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über das Sonderstatut des Berner Juras und über die
 französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
 (Sonderstatutsverordnung, SStV)
-vom 02.11.2005 (Stand 01.04.2020)
+vom 02.11.2005 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Buchstaben f und g, Artikel 33 Absatz 3 und Artikel 68
@@ -81,15 +81,16 @@ die er im Rahmen kommunaler Vernehmlassungen verfasst, entstehen. *
 Die Staatskanzlei berechnet einmal pro Jahr den Gemeindebeitrag jeder
 Gemeinde und stellt ihn ihnen in Rechnung.
 
-3 Staatsbeiträge aus dem Lotteriefonds oder aus dem Sportfonds
+3 Staatsbeiträge aus dem Lotteriefonds oder aus dem Sportfonds *
 Art. 6
 Einreichung der Gesuche und Geschäftsverwaltung
 1
-Die aus dem Berner Jura stammenden Gesuche um Staatsbeiträge aus dem
-Lotteriefonds oder aus dem Sportfonds sind beim Amt für Migration und Personenstand einzureichen.
+Die aus dem Berner Jura stammenden Gesuche um Beiträge aus dem Lotterie- und dem Sportfonds sind beim Generalsekretariat der Sicherheitsdirektion
+einzureichen. *
 2
 
-Das Amt für Migration und Personenstand registriert und verwaltet die Gesuche und überweist sie an den BJR.
+Das Generalsekretariat der Sicherheitsdirektion registriert und verwaltet die
+Gesuche und überweist sie an den BJR. *
 Art. 7
 Befugnisse des BJR
 1
@@ -762,6 +763,9 @@ Beschluss
 27.11.2019
 27.11.2019
 27.11.2019
+02.12.2020
+02.12.2020
+02.12.2020
 
 102.111
 Inkrafttreten
@@ -804,6 +808,9 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Art. 20 Abs. 3, k
@@ -845,6 +852,9 @@ Art. 20 Abs. 3, b
 Art. 20 Abs. 3, c
 Art. 20 Abs. 3, e
 Art. 20 Abs. 3, k
+Titel 3
+Art. 6 Abs. 1
+Art. 6 Abs. 2
 
 Änderung
 geändert
@@ -873,6 +883,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -927,6 +940,9 @@ BAG-Fundstelle
 20-001
 20-001
 20-001
+20-133
+20-133
+20-133
 
 102.111
 
@@ -938,6 +954,9 @@ Erlass
 Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Titel 3
+Art. 6 Abs. 1
+Art. 6 Abs. 2
 Titel 4
 Art. 9
 Art. 9 Abs. 1
@@ -973,15 +992,15 @@ Art. 19 Abs. 2, m
 Art. 19 Abs. 2, m
 Art. 19 Abs. 2, n
 Art. 19 Abs. 2, o
-Art. 19 Abs. 2, p
-Art. 19 Abs. 2, q
-Art. 19 Abs. 2, r
 
 Beschluss
 02.11.2005
 21.06.2017
 21.06.2017
 21.06.2017
+02.12.2020
+02.12.2020
+02.12.2020
 07.11.2012
 07.11.2012
 21.12.2016
@@ -1017,15 +1036,15 @@ Beschluss
 27.11.2019
 03.07.2013
 03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
 
 Inkrafttreten
 01.01.2006
 01.08.2017
 01.08.2017
 01.08.2017
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2013
 01.01.2013
 01.01.2017
@@ -1061,12 +1080,12 @@ Inkrafttreten
 01.04.2020
 01.09.2013
 01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1105,15 +1124,15 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 05-130
 17-031
 17-031
 17-031
+20-133
+20-133
+20-133
 12-105
 12-105
 17-002
@@ -1149,12 +1168,12 @@ BAG-Fundstelle
 20-001
 13-62
 13-62
-13-62
-13-62
-13-62
 
 15
 Element
+Art. 19 Abs. 2, p
+Art. 19 Abs. 2, q
+Art. 19 Abs. 2, r
 Art. 19 Abs. 2, r
 Art. 19 Abs. 2, s
 Art. 19 Abs. 2, t
@@ -1197,6 +1216,9 @@ Art. 21 Abs. 2
 
 102.111
 Beschluss
+03.07.2013
+03.07.2013
+03.07.2013
 23.05.2018
 03.07.2013
 03.07.2013
@@ -1238,6 +1260,9 @@ Beschluss
 23.05.2018
 
 Inkrafttreten
+01.09.2013
+01.09.2013
+01.09.2013
 01.07.2018
 01.09.2013
 01.09.2013
@@ -1279,6 +1304,9 @@ Inkrafttreten
 01.07.2018
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1320,6 +1348,9 @@ eingefügt
 geändert
 
 BAG-Fundstelle
+13-62
+13-62
+13-62
 18-043
 13-62
 13-62
