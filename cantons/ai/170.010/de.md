@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "170.010"
 title: "Behördenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/170.010/versions/1747/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/170.010/versions/1863/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/751"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Behördenverordnung \*
 
 (BehV)
 
-vom 15.06.1998 (Stand 01.01.2020)
+vom 15.06.1998 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -61,9 +61,12 @@ beschliesst:
   -  Mitglieder der Standeskommission
   -  Zulage regierender Landammann[^1]
   -  Zulage stillstehender Landammann
+- 1a. \* Des Grossen Rates:
+  -  Grossratspräsident
+  -  Mitglieder des Grossen Rates
 - 2. \* Übrige Behördenmitglieder:
   -  Kantonsgerichtspräsident
-  -  Grossratspräsident
+  -  …
   -  Präsident Erbschaftsbehörde innerer Landesteil
   -  Präsident Erbschaftsbehörde äusserer Landesteil
   -  Präsident Fachkommission Heimatschutz
@@ -71,7 +74,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Beginnt oder endet das Amt ausserhalb der üblichen Amtsperiode, wird die Entschädigung pro rata ausbezahlt. \*
+<sup>3</sup> Beginnt oder endet das Amt oder die feste Entschädigung ausserhalb der üblichen Amtsperiode, wird die Entschädigung pro rata ausbezahlt. \*
 
 ###### Art. 6a \* Weitere Leistungen für Standeskommission \*
 
@@ -100,7 +103,7 @@ beschliesst:
 
 <sup>1</sup> Mitglieder des Grossen Rates und der kantonalen Kommissionen erhalten für amtliche Tätigkeiten wie Sitzungen, Besprechungen, Delegationen und Bereisungen ein Sitzungsgeld von Fr. 100.-- für den halben und Fr. 200.-- für den ganzen Tag. \*
 
-<sup>2</sup> Das Präsidium erhält einen Zuschlag von Fr. 20.-- für jeden Halbtag, die Präsidien der vorberatenden Kommissionen und der Staatswirtschaftlichen Kommission des Grossen Rates erhalten einen solchen von Fr. 100.--. \*
+<sup>2</sup> Das Präsidium erhält einen Zuschlag von Fr. 20.-- für jeden Halbtag, die Präsidien der vorberatenden Kommissionen, der Gerichtskommission und der Staatswirtschaftlichen Kommission des Grossen Rates erhalten einen solchen von Fr. 100.--. \*
 
 <sup>3</sup> Für das Verfassen eines Amtsberichts erhält das verantwortliche Mitglied der Staatswirtschaftlichen Kommission eine Entschädigung von Fr. 100.--. \*
 
@@ -181,6 +184,10 @@ cGS -
 | 02.12.2019 | 01.01.2020 | Art. 8 Abs. 2 | geändert | 2019-45 |
 | 02.12.2019 | 01.01.2020 | Art. 8 Abs. 3 | geändert | 2019-45 |
 | 02.12.2019 | 01.01.2020 | Art. 8a | eingefügt | 2019-45 |
+| 19.10.2020 | 01.01.2021 | Art. 6 Abs. 1, 1a. | eingefügt | 2020-39 |
+| 19.10.2020 | 01.01.2021 | Art. 6 Abs. 1, 2., b) | aufgehoben | 2020-39 |
+| 19.10.2020 | 01.01.2021 | Art. 6 Abs. 3 | geändert | 2020-39 |
+| 19.10.2020 | 01.01.2021 | Art. 8 Abs. 2 | geändert | 2020-39 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -199,16 +206,19 @@ cGS -
 | Art. 6 Abs. 1, 1., a) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 6 Abs. 1, 1., b) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 6 Abs. 1, 1., c) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-45 |
+| Art. 6 Abs. 1, 1a. | 19.10.2020 | 01.01.2021 | eingefügt | 2020-39 |
 | Art. 6 Abs. 1, 2. | 22.10.2012 | 22.10.2012 | geändert | - |
 | Art. 6 Abs. 1, 2. | 02.12.2013 | 01.01.2014 | geändert | - |
 | Art. 6 Abs. 1, 2., a) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 6 Abs. 1, 2., b) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
+| Art. 6 Abs. 1, 2., b) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-39 |
 | Art. 6 Abs. 1, 2., c) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 6 Abs. 1, 2., d) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 6 Abs. 1, 2., e) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 6 Abs. 1, 2., f) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 6 Abs. 2 | 24.06.2013 | 01.01.2014 | aufgehoben | - |
 | Art. 6 Abs. 3 | 02.12.2019 | 01.01.2020 | eingefügt | 2019-45 |
+| Art. 6 Abs. 3 | 19.10.2020 | 01.01.2021 | geändert | 2020-39 |
 | Art. 6a | 03.12.2012 | 03.12.2012 | eingefügt | - |
 | Art. 6a | 02.12.2019 | 01.01.2020 | Titel geändert | 2019-45 |
 | Art. 6a Abs. 1 | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
@@ -227,6 +237,7 @@ cGS -
 | Art. 8 Abs. 1 | 02.12.2013 | 01.01.2014 | geändert | - |
 | Art. 8 Abs. 1 | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 8 Abs. 2 | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
+| Art. 8 Abs. 2 | 19.10.2020 | 01.01.2021 | geändert | 2020-39 |
 | Art. 8 Abs. 3 | 05.12.2011 | 01.01.2012 | geändert | - |
 | Art. 8 Abs. 3 | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 8a | 02.12.2019 | 01.01.2020 | eingefügt | 2019-45 |
