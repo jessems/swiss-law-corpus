@@ -3,511 +3,258 @@ jurisdiction: "BE"
 number: "152.061"
 title: "Verordnung über den Repräsentationskredit des Regierungsrates"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/128111/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/253362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22846"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über den Repräsentationskredit des Regierungsrates \*
 
-152.061
-
-Verordnung
-über den Repräsentationskredit des Regierungsrates *
-vom 11.11.1987 (Stand 01.01.2010)
+vom 11.11.1987 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 11 des Gesetzes vom 20. Juni 1995 über die Organisation
-des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG 1)),
-auf Antrag der Staatskanzlei, *
+
+gestützt auf Artikel 11 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG[^1]),
+
+auf Antrag der Staatskanzlei, \*
+
 beschliesst:
 
-1 Allgemeines
-Art. 1
-Grundsatz
-1
-Auslagen, die den gesamten Regierungsrat betreffen, gehen zu Lasten des
-Kredites «Allgemeine Ratskosten» (Ratskredit).
-2
+# 1 Allgemeines
 
-Es besteht kein Rechtsanspruch auf Leistungen aus dem Ratskredit.
+###### Art. 1 Grundsatz
 
-Art. 2
-Kosten aus Kontakten mit Dritten
-1
-Dem Ratskredit werden insbesondere belastet:
-a
-b
-c
-d
+<sup>1</sup> Auslagen, die den gesamten Regierungsrat betreffen, gehen zu Lasten des Kredites «Allgemeine Ratskosten» (Ratskredit).
 
-Besuche und Empfänge von Behörden, Organisationen und Privaten,
-Teilnahme an Konferenzen und Veranstaltungen von Gremien des Bundes, der Kantone oder weiterer öffentlicher oder privater Organisationen,
-ausserordentliche Ereignisse oder Anlässe wie Feiern für einen Präsidenten oder eine Präsidentin der eidgenössischen Räte oder Staatsbegräbnisse und
-wiederkehrende Anlässe des Regierungsrates wie der Neujahrsempfang
-oder der Empfang der Heereseinheitskommandanten.
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Leistungen aus dem Ratskredit.
 
-Art. 3
-Beiträge und Geschenke
-1
-Dem Ratskredit werden insbesondere belastet:
-a
-b
-c
-d*
-1)
+###### Art. 2 Kosten aus Kontakten mit Dritten
 
-Beiträge an Dritte für Empfänge, Jubiläumsanlässe, Apéritifs usw.,
-Beiträge an Institutionen,
-Defizitdeckungsgarantien für Anlässe.
-…
+<sup>1</sup> Dem Ratskredit werden insbesondere belastet:
 
-BSG 152.01
-* Änderungstabellen am Schluss des Erlasses
-1987 d 309 | f 320
+- a Besuche und Empfänge von Behörden, Organisationen und Privaten,
+- b Teilnahme an Konferenzen und Veranstaltungen von Gremien des Bundes, der Kantone oder weiterer öffentlicher oder privater Organisationen,
+- c ausserordentliche Ereignisse oder Anlässe wie Feiern für einen Präsidenten oder eine Präsidentin der eidgenössischen Räte oder Staatsbegräbnisse und
+- d wiederkehrende Anlässe des Regierungsrates wie der Neujahrsempfang oder der Empfang der Heereseinheitskommandanten.
 
-152.061
+###### Art. 3 Beiträge und Geschenke
 
-2
+<sup>1</sup> Dem Ratskredit werden insbesondere belastet:
 
-Art. 4
-Kosten des Regierungskollegiums
-1
-Dem Ratskredit werden insbesondere belastet:
-a*
+- a Beiträge an Dritte für Empfänge, Jubiläumsanlässe, Apéritifs usw.,
+- b Beiträge an Institutionen,
+- c Defizitdeckungsgarantien für Anlässe.
+- d \*…
 
-b
-c
-d
+###### Art. 4 Kosten des Regierungskollegiums
 
-die folgenden vom Grossen Rat beschlossenen Leistungen: persönliche
-Repräsentationsentschädigung und Generalabonnement erster Klasse
-der Regierungsmitglieder, des Staatsschreibers oder der Staatsschreiberin,
-Legislaturreisen und Arbeitstagungen des Regierungsrates,
-Auslagen für die Aktivitäten regierungsrätlicher Delegationen, die mit besonderem Aufwand verbunden sind und
-Auslagen aus besonderem Anlass (Essen, Abschiedsgeschenke).
+<sup>1</sup> Dem Ratskredit werden insbesondere belastet:
 
-Art. 5 *
-Zuständigkeit
-1
-Über die Beanspruchung des Ratskredits entscheidet der Regierungsrat auf
-Antrag der Staatskanzlei.
-2
+- a \* die folgenden vom Grossen Rat beschlossenen Leistungen: persönliche Repräsentationsentschädigung und Generalabonnement erster Klasse der Regierungsmitglieder, des Staatsschreibers oder der Staatsschreiberin,
+- b Legislaturreisen und Arbeitstagungen des Regierungsrates,
+- c Auslagen für die Aktivitäten regierungsrätlicher Delegationen, die mit besonderem Aufwand verbunden sind und
+- d Auslagen aus besonderem Anlass (Essen, Abschiedsgeschenke).
 
-Über Ausgaben, zu denen eine klare Praxis des Regierungsrates besteht,
-können der Regierungspräsident, die Regierungspräsidentin, der Staatsschreiber oder die Staatsschreiberin entscheiden.
+###### Art. 5 \* Zuständigkeit
 
-2 Bemessungskriterien und Mittel
-Art. 6
-1
-Der gesprochene Kredit bemisst sich für einen Anlass im Einzelfall nach:
-a
-seiner Bedeutung,
-b * dem kantonalen Interesse,
-c
-dem Territorialitätsprinzip,
-d
-der finanziellen Tragbarkeit,
-e
-angemessenem Durchführungsort und Teilnehmerkreis, und
-f
-dem Leitsatz einer rechtsgleichen Behandlung.
-2
-Die Leistungen richten sich grundsätzlich nach den verfügbaren Mitteln auf
-dem Konto «Allgemeine Ratskosten». Aus unvorhersehbaren und unumgänglichen Anlässen entstehende Überschreitungen des Kontos können mittels
-Nachkredit gedeckt werden.
+<sup>1</sup> Über die Beanspruchung des Ratskredits entscheidet der Regierungsrat auf Antrag der Staatskanzlei.
 
-3
+<sup>2</sup> Über Ausgaben, zu denen eine klare Praxis des Regierungsrates besteht, können der Regierungspräsident, die Regierungspräsidentin, der Staatsschreiber oder die Staatsschreiberin entscheiden.
 
-152.061
+# 2 Bemessungskriterien und Mittel
 
-3 Form der Leistungen
-Art. 7
+###### Art. 6
 
-Ehrung;
-1. Begriff
-1
-Die Ehrung besteht aus einem Empfang im Namen der Regierung durch einzelne Mitglieder, eine Delegation des Regierungsrates oder den gesamten Regierungsrat.
-Art. 8
-2. Gesuch, Kosten
-1
-Ehrungen erfolgen in der Regel auf detailliertes Gesuch hin. Es hat insbesondere Ort und Zeit der letztmaligen Durchführung des Anlasses im Kanton Bern
-anzugeben.
-2
+<sup>1</sup> Der gesprochene Kredit bemisst sich für einen Anlass im Einzelfall nach:
 
-Die Ehrung ist in der Regel verknüpft mit einem Ehrentrunk oder Imbiss und
-ausnahmsweise einem Bankett.
-3
+- a seiner Bedeutung,
+- b \* dem kantonalen Interesse,
+- c dem Territorialitätsprinzip,
+- d der finanziellen Tragbarkeit,
+- e angemessenem Durchführungsort und Teilnehmerkreis, und
+- f dem Leitsatz einer rechtsgleichen Behandlung.
 
-Für Empfänge, Besuche oder ausserordentliche Ereignisse des Regierungsrates können auch weitere Kosten übernommen werden.
-Art. 9
-3. Beteiligung anderer Gemeinwesen
-1
-Bei Empfängen in Bern treten Kanton und Einwohnergemeinde Bern in der
-Regel gemeinsam als Gastgeber auf. Ausnahmsweise beteiligen sich auch die
-Eidgenossenschaft und die Burgergemeinde Bern.
-2
+<sup>2</sup> Die Leistungen richten sich grundsätzlich nach den verfügbaren Mitteln auf dem Konto «Allgemeine Ratskosten». Aus unvorhersehbaren und unumgänglichen Anlässen entstehende Überschreitungen des Kontos können mittels Nachkredit gedeckt werden.
 
-Bei Empfängen im übrigen Kanton ist anzustreben, dass sich die Gemeinde
-des Durchführungsortes analog zu Absatz 1 an den Kosten angemessen beteiligt.
-Art. 10
+# 3 Form der Leistungen
 
-Finanzielle Beiträge und Geschenke;
-1. Kategorien
-1
-An die Kosten einer Veranstaltung nach den Artikeln 13–22 kann ein Beitrag
-gewährt oder eine begrenzte Defizitdeckungsgarantie zugesichert werden.
-2
+###### Art. 7 Ehrung; 1. Begriff
 
-Für Ehrengaben, Preise, Standes- oder andere Geschenke kann eine Zuwendung oder die gesamte Finanzierung bewilligt werden.
-Art. 11
-2. Gesuch, Voraussetzungen
-1
-Leistungen nach Artikel 10 Absatz 1 erfolgen nur auf detailliertes Gesuch hin.
-Es hat insbesondere einen Finanzierungsplan zu enthalten, auf dessen Einnahmenseite feste oder in Aussicht stehende Beteiligungen privater oder öffentlicher Geldgeber sowie Zuschüsse und Garantien Dritter auszuweisen sind.
+<sup>1</sup> Die Ehrung besteht aus einem Empfang im Namen der Regierung durch einzelne Mitglieder, eine Delegation des Regierungsrates oder den gesamten Regierungsrat.
 
-152.061
+###### Art. 8 2. Gesuch, Kosten
 
-4
+<sup>1</sup> Ehrungen erfolgen in der Regel auf detailliertes Gesuch hin. Es hat insbesondere Ort und Zeit der letztmaligen Durchführung des Anlasses im Kanton Bern anzugeben.
 
-2
+<sup>2</sup> Die Ehrung ist in der Regel verknüpft mit einem Ehrentrunk oder Imbiss und ausnahmsweise einem Bankett.
 
-Leistungen nach Artikel 10 Absatz 1 setzen in der Regel eine breit abgestützte Finanzierung und angemessene Eigenleistung der Veranstalter oder Teilnehmer oder Teilnehmerinnen voraus.
-Art. 12
-3. Abrechnung
-1
-Auf Verlangen der Staatskanzlei hat ein Gesuchsteller über die Verwendung
-der Leistungen Auskunft zu erteilen und dazu die erforderlichen Unterlagen
-vorzulegen. *
+<sup>3</sup> Für Empfänge, Besuche oder ausserordentliche Ereignisse des Regierungsrates können auch weitere Kosten übernommen werden.
 
-4 Besondere Anwendungsfälle
-4.1 Veranstaltungen
-Art. 13
+###### Art. 9 3. Beteiligung anderer Gemeinwesen
 
-Internationale Veranstaltungen;
-1. Stufe Kanton
-1
-Der Ratskredit kann beansprucht werden für:
-a
-b
+<sup>1</sup> Bei Empfängen in Bern treten Kanton und Einwohnergemeinde Bern in der Regel gemeinsam als Gastgeber auf. Ausnahmsweise beteiligen sich auch die Eidgenossenschaft und die Burgergemeinde Bern.
 
-den Empfang ausländischer Behördendelegationen und -gruppen und
-wissenschaftliche, kulturelle oder wirtschaftliche Kongresse und Konferenzen.
-2
-Soweit eine Veranstaltung der Fremdenverkehrswerbung oder -förderung
-dient, bleiben Beiträge aus entsprechenden Mitteln wie dem Gastgewerbefonds oder der SEVA-Lotterie vorbehalten.
-Art. 14
-2. Stufe Eidgenossenschaft
-1
-Werden internationale Kongresse und Konferenzen in Bern durch Bundesbehörden organisiert oder finden sie unter ihrem Patronat statt, deckt der Kanton
-einen Viertel der Kosten, wenn zugleich die Einwohnergemeinde Bern einen
-Viertel und die Eidgenossenschaft die Hälfte der Kosten tragen.
-2
+<sup>2</sup> Bei Empfängen im übrigen Kanton ist anzustreben, dass sich die Gemeinde des Durchführungsortes analog zu Absatz 1 an den Kosten angemessen beteiligt.
 
-In den übrigen Fällen übernehmen die drei empfangenden Behörden je einen
-Drittel der Kosten.
-3
+###### Art. 10 Finanzielle Beiträge und Geschenke; 1. Kategorien
 
-In besonderen Fällen kann der Regierungsrat Ausnahmen von diesen Regeln
-beschliessen.
-Art. 15
-Ausserkantonale Veranstaltungen
-1
-Die Unterstützung beschränkt sich auf althergebrachte, grosse oder einmalige
-Feiern historischer, kultureller oder sportlicher Art. Die Veranstaltung muss gesamtschweizerische oder überkantonale Bedeutung aufweisen.
+<sup>1</sup> An die Kosten einer Veranstaltung nach den Artikeln 13–22 kann ein Beitrag gewährt oder eine begrenzte Defizitdeckungsgarantie zugesichert werden.
 
-5
-2
+<sup>2</sup> Für Ehrengaben, Preise, Standes- oder andere Geschenke kann eine Zuwendung oder die gesamte Finanzierung bewilligt werden.
 
-a
-b
+###### Art. 11 2. Gesuch, Voraussetzungen
 
-152.061
-Leistungen können erbracht werden:
-als traditionelle Ehrengaben und
-als Beitrag an die Mitstände, die Eidgenossenschaft oder teilnehmende
-kantonale Organisationen.
+<sup>1</sup> Leistungen nach Artikel 10 Absatz 1 erfolgen nur auf detailliertes Gesuch hin. Es hat insbesondere einen Finanzierungsplan zu enthalten, auf dessen Einnahmenseite feste oder in Aussicht stehende Beteiligungen privater oder öffentlicher Geldgeber sowie Zuschüsse und Garantien Dritter auszuweisen sind.
 
-Art. 16
+<sup>2</sup> Leistungen nach Artikel 10 Absatz 1 setzen in der Regel eine breit abgestützte Finanzierung und angemessene Eigenleistung der Veranstalter oder Teilnehmer oder Teilnehmerinnen voraus.
 
-Übrige Veranstaltungen;
-1. Grundsatz
-1
-Veranstaltungen politischer Parteien und Organisationen werden nicht durch
-finanzielle Leistungen unterstützt.
-2
+###### Art. 12 3. Abrechnung
 
-Übliche General-, Delegierten- und Jahresversammlungen und andere jährlich wiederkehrende Veranstaltungen Privater werden nicht finanziell unterstützt.
-Art. 17
-2. Ausnahmen
-1
-Ausnahmen von Artikel 16 Absatz 2 können für Veranstaltungen mit mindestens regionaler Bedeutung in folgenden Fällen gemacht werden:
-a
-b
-c
-d
+<sup>1</sup> Auf Verlangen der Staatskanzlei hat ein Gesuchsteller über die Verwendung der Leistungen Auskunft zu erteilen und dazu die erforderlichen Unterlagen vorzulegen. \*
 
-bei erheblicher internationaler Beteiligung,
-bei Jubiläen von Vereinigungen und Institutionen (25 Jahre oder ein Mehrfaches davon),
-bei Anwesenheit einer Regierungsvertretung am Anlass oder
-bei besonders grossen oder für den Kanton besonders wichtigen Veranstaltungen, für welche eine Beteiligung des Kantons und allenfalls der
-Gemeinde geboten erscheint.
+# 4 Besondere Anwendungsfälle
 
-Art. 18
-3. Studenten- und Jugendtreffen
-1
-Studenten- und Jugendtreffen auf mindestens kantonaler Ebene können berücksichtigt werden, wenn Themenwahl und Organisation einen Beitrag zur Erörterung von für den Kanton Bern aktuellen Fragen erwarten lassen.
-2
+## 4.1 Veranstaltungen
 
-Die Leistung erfolgt in der Regel in Form eines finanziellen Beitrages.
+###### Art. 13 Internationale Veranstaltungen; 1. Stufe Kanton
 
-Art. 19
+<sup>1</sup> Der Ratskredit kann beansprucht werden für:
 
-Veranstaltungen von Behörden und Beamten;
-1. Parlamente
-1
-Bei besonderer Bedeutung für den Kanton Bern kann der Regierungsrat eine
-Leistung an Tagungen oder Besuche parlamentarischer Gruppierungen des
-Auslandes, der Eidgenossenschaft oder eines anderen Kantones erbringen.
+- a den Empfang ausländischer Behördendelegationen und -gruppen und
+- b wissenschaftliche, kulturelle oder wirtschaftliche Kongresse und Konferenzen.
 
-152.061
+<sup>2</sup> Soweit eine Veranstaltung der Fremdenverkehrswerbung oder -förderung dient, bleiben Beiträge aus entsprechenden Mitteln wie dem Gastgewerbefonds vorbehalten. \*
 
-6
+###### Art. 14 2. Stufe Eidgenossenschaft
 
-Art. 20
-2. Direktoren-Konferenzen
-1
-An die Konferenzen der kantonalen Fachdirektoren und Fachdirektorinnen,
-Staatsschreiber und Staatsschreiberinnen offeriert der Regierungsrat gemäss
-interkantonaler Gepflogenheit bei einem Tagungsort im Kanton Bern den Teilnehmern und Teilnehmerinnen in der Regel ein Essen inklusive Getränken.
-2
+<sup>1</sup> Werden internationale Kongresse und Konferenzen in Bern durch Bundesbehörden organisiert oder finden sie unter ihrem Patronat statt, deckt der Kanton einen Viertel der Kosten, wenn zugleich die Einwohnergemeinde Bern einen Viertel und die Eidgenossenschaft die Hälfte der Kosten tragen.
 
-Die übrigen Kosten, insbesondere der Organisation und Durchführung sowie
-allfälliger Rahmenveranstaltungen des Anlasses, gehen zulasten des Repräsentationskredites der interessierten kantonalen Fachdirektion.
-Art. 21 *
-3. Kreisbehörden
-1
-An Arbeitstagungen und Zusammenkünfte von Vertretern des Regierungsrates mit Kreisbehörden können Beiträge gewährt werden.
-Art. 22
-4. Beamtenkonferenzen
-1
-Hat eine Direktion eine Beamtenkonferenz auf gesamteidgenössischer, interkantonaler oder kantonaler Ebene turnusgemäss zu organisieren, gehen die
-vom Staat getragenen Kosten grundsätzlich zulasten des Repräsentationskredites der Direktion.
-2
+<sup>2</sup> In den übrigen Fällen übernehmen die drei empfangenden Behörden je einen Drittel der Kosten.
 
-Eine Leistung aus dem Ratskredit kann dann gewährt werden, wenn kumula tiv folgende Voraussetzungen erfüllt sind:
-a
+<sup>3</sup> In besonderen Fällen kann der Regierungsrat Ausnahmen von diesen Regeln beschliessen.
 
-die Konferenz dient als Arbeitstagung der beruflichen Weiterbildung oder
-der Erörterung von für den Kanton wichtigen Fachfragen;
-b
-die Teilnehmerzahl steht in angemessenem Verhältnis zum Gegenstand
-der Konferenz; pro Kanton sollen in der Regel nicht mehr als drei Beamte
-oder Beamtinnen teilnehmen und
-c
-der Kanton Bern war während mehrerer Jahre nicht Tagungsort: bei gesamtschweizerischen Konferenzen während 15 Jahren, bei interkantonalen Konferenzen gemäss der Zahl der beteiligten Kantone.
-3
-Als Leistungen können im Namen des Regierungsrates ein Ehrentrunk, ein
-Apéritif, ein Kaffee oder ein Imbiss, nicht aber ein Bankett offeriert werden.
-Sonstige finanzielle Beiträge dürfen nicht für gesellschaftliche Anlässe, Unterhaltungsprogramme oder Ausflüge benutzt werden.
+###### Art. 15 Ausserkantonale Veranstaltungen
 
-7
+<sup>1</sup> Die Unterstützung beschränkt sich auf althergebrachte, grosse oder einmalige Feiern historischer, kultureller oder sportlicher Art. Die Veranstaltung muss gesamtschweizerische oder überkantonale Bedeutung aufweisen.
 
-152.061
+<sup>2</sup> Leistungen können erbracht werden:
 
-4.2 Geschenke
-Art. 23
+- a als traditionelle Ehrengaben und
+- b als Beitrag an die Mitstände, die Eidgenossenschaft oder teilnehmende kantonale Organisationen.
 
-Geschenke;
-1. An Kantone, Gemeinden und Organisationen
-1
-Werden alle oder mehrere Kantone um eine gemeinsame Leistung an einen
-Mitstand ersucht, legt der Regierungsrat Gegenstand und Umfang nach altem
-eidgenössischem Ständebrauch fest.
-2
+###### Art. 16 Übrige Veranstaltungen; 1. Grundsatz
 
-Ehrengaben oder Preise kann der Regierungsrat für kantonale oder regionale
-Anlässe oder für besondere historische Jubiläen in Gemeinden stiften.
-Art. 24 *
+<sup>1</sup> Veranstaltungen politischer Parteien und Organisationen werden nicht durch finanzielle Leistungen unterstützt.
 
-…
+<sup>2</sup> Übliche General-, Delegierten- und Jahresversammlungen und andere jährlich wiederkehrende Veranstaltungen Privater werden nicht finanziell unterstützt.
 
-5 Übergangs- und Schlussbestimmungen
-Art. 25 *
-Kredite der Direktorinnen und Direktoren
-1
-Der Regierungsrat erlässt Richtlinien über die Verwendung der Kredite der Direktorinnen und Direktoren.
-Art. 26
-Aufhebung bisherigen Rechts
-1
-Mit dem Inkrafttreten dieser Verordnung werden alle damit in Widerspruch
-stehenden Regierungsratsbeschlüsse und anderen Bestimmungen aufgehoben, insbesondere:
-a
-b
-c
-d
+###### Art. 17 2. Ausnahmen
 
-RRB 686 vom 2. Februar 1954 betreffend internationale Empfänge,
-Kostenverteilung,
-RRB 5968 vom 23. August 1968 betreffend Weisungen für Ehrungen und
-Staatsbeiträge an Kongresse und Veranstaltungen,
-RRB 9306 vom 29. Dezember 1970 betreffend Bekanntmachung betreffend Regierungsratssitzung, Anlässe, Geschenke,
-RRB 1268 vom 29. März 1972 betreffend Beiträge an Anlässe.
+<sup>1</sup> Ausnahmen von Artikel 16 Absatz 2 können für Veranstaltungen mit mindestens regionaler Bedeutung in folgenden Fällen gemacht werden:
 
-Art. 27
-Inkrafttreten und hängige Gesuche
-1
-Die Verordnung tritt am 1. Dezember 1987 in Kraft.
-2
+- a bei erheblicher internationaler Beteiligung,
+- b bei Jubiläen von Vereinigungen und Institutionen (25 Jahre oder ein Mehrfaches davon),
+- c bei Anwesenheit einer Regierungsvertretung am Anlass oder
+- d bei besonders grossen oder für den Kanton besonders wichtigen Veranstaltungen, für welche eine Beteiligung des Kantons und allenfalls der Gemeinde geboten erscheint.
 
-Zu diesem Zeitpunkt bereits eingereichte, noch hängige Gesuche werden
-nach dieser Verordnung beurteilt, soweit der Regierungsrat nichts anderes beschliesst.
+###### Art. 18 3. Studenten- und Jugendtreffen
 
-152.061
-Bern, 11. November 1987
+<sup>1</sup> Studenten- und Jugendtreffen auf mindestens kantonaler Ebene können berücksichtigt werden, wenn Themenwahl und Organisation einen Beitrag zur Erörterung von für den Kanton Bern aktuellen Fragen erwarten lassen.
 
-8
-Im Namen des Regierungsrates
-Der Präsident: Müller
-Der Staatsschreiber: Nuspliger
+<sup>2</sup> Die Leistung erfolgt in der Regel in Form eines finanziellen Beitrages.
 
-9
+###### Art. 19 Veranstaltungen von Behörden und Beamten; 1. Parlamente
 
-152.061
+<sup>1</sup> Bei besonderer Bedeutung für den Kanton Bern kann der Regierungsrat eine Leistung an Tagungen oder Besuche parlamentarischer Gruppierungen des Auslandes, der Eidgenossenschaft oder eines anderen Kantones erbringen.
+
+###### Art. 20 2. Direktoren-Konferenzen
+
+<sup>1</sup> An die Konferenzen der kantonalen Fachdirektoren und Fachdirektorinnen, Staatsschreiber und Staatsschreiberinnen offeriert der Regierungsrat gemäss interkantonaler Gepflogenheit bei einem Tagungsort im Kanton Bern den Teilnehmern und Teilnehmerinnen in der Regel ein Essen inklusive Getränken.
+
+<sup>2</sup> Die übrigen Kosten, insbesondere der Organisation und Durchführung sowie allfälliger Rahmenveranstaltungen des Anlasses, gehen zulasten des Repräsentationskredites der interessierten kantonalen Fachdirektion.
+
+###### Art. 21 \* 3. Kreisbehörden
+
+<sup>1</sup> An Arbeitstagungen und Zusammenkünfte von Vertretern des Regierungsrates mit Kreisbehörden können Beiträge gewährt werden.
+
+###### Art. 22 4. Beamtenkonferenzen
+
+<sup>1</sup> Hat eine Direktion eine Beamtenkonferenz auf gesamteidgenössischer, interkantonaler oder kantonaler Ebene turnusgemäss zu organisieren, gehen die vom Staat getragenen Kosten grundsätzlich zulasten des Repräsentationskredites der Direktion.
+
+<sup>2</sup> Eine Leistung aus dem Ratskredit kann dann gewährt werden, wenn kumulativ folgende Voraussetzungen erfüllt sind:
+
+- a die Konferenz dient als Arbeitstagung der beruflichen Weiterbildung oder der Erörterung von für den Kanton wichtigen Fachfragen;
+- b die Teilnehmerzahl steht in angemessenem Verhältnis zum Gegenstand der Konferenz; pro Kanton sollen in der Regel nicht mehr als drei Beamte oder Beamtinnen teilnehmen und
+- c der Kanton Bern war während mehrerer Jahre nicht Tagungsort: bei gesamtschweizerischen Konferenzen während 15 Jahren, bei interkantonalen Konferenzen gemäss der Zahl der beteiligten Kantone.
+
+<sup>3</sup> Als Leistungen können im Namen des Regierungsrates ein Ehrentrunk, ein Apéritif, ein Kaffee oder ein Imbiss, nicht aber ein Bankett offeriert werden. Sonstige finanzielle Beiträge dürfen nicht für gesellschaftliche Anlässe, Unterhaltungsprogramme oder Ausflüge benutzt werden.
+
+## 4.2 Geschenke
+
+###### Art. 23 Geschenke; 1. An Kantone, Gemeinden und Organisationen
+
+<sup>1</sup> Werden alle oder mehrere Kantone um eine gemeinsame Leistung an einen Mitstand ersucht, legt der Regierungsrat Gegenstand und Umfang nach altem eidgenössischem Ständebrauch fest.
+
+<sup>2</sup> Ehrengaben oder Preise kann der Regierungsrat für kantonale oder regionale Anlässe oder für besondere historische Jubiläen in Gemeinden stiften.
+
+###### Art. 24 \*…
+
+# 5 Übergangs- und Schlussbestimmungen
+
+###### Art. 25 \* Kredite der Direktorinnen und Direktoren
+
+<sup>1</sup> Der Regierungsrat erlässt Richtlinien über die Verwendung der Kredite der Direktorinnen und Direktoren.
+
+###### Art. 26 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle damit in Widerspruch stehenden Regierungsratsbeschlüsse und anderen Bestimmungen aufgehoben, insbesondere:
+
+- a RRB 686 vom 2. Februar 1954 betreffend internationale Empfänge, Kostenverteilung,
+- b RRB 5968 vom 23. August 1968 betreffend Weisungen für Ehrungen und Staatsbeiträge an Kongresse und Veranstaltungen,
+- c RRB 9306 vom 29. Dezember 1970 betreffend Bekanntmachung betreffend Regierungsratssitzung, Anlässe, Geschenke,
+- d RRB 1268 vom 29. März 1972 betreffend Beiträge an Anlässe.
+
+###### Art. 27 Inkrafttreten und hängige Gesuche
+
+<sup>1</sup> Die Verordnung tritt am 1. Dezember 1987 in Kraft.
+
+<sup>2</sup> Zu diesem Zeitpunkt bereits eingereichte, noch hängige Gesuche werden nach dieser Verordnung beurteilt, soweit der Regierungsrat nichts anderes beschliesst.
+
+Bern, 11. November 1987 Im Namen des Regierungsrates Der Präsident: Müller Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-11.11.1987
-18.10.1995
-18.10.1995
-18.10.1995
-18.10.1995
-18.10.1995
-29.10.1997
-29.10.1997
-14.10.2009
-14.10.2009
-14.10.2009
 
-Inkrafttreten
-01.12.1987
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1998
-01.01.1998
-01.01.2010
-01.01.2010
-01.01.2010
-
-Element
-Erlass
-Erlasstitel
-Ingress
-Art. 4 Abs. 1, a
-Art. 5
-Art. 12 Abs. 1
-Art. 6 Abs. 1, b
-Art. 25
-Art. 3 Abs. 1, d
-Art. 21
-Art. 24
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-
-BAG-Fundstelle
-1987 d 309 | f 320
-95-82
-95-82
-95-82
-95-82
-95-82
-97-93
-97-93
-09-119
-09-119
-09-119
-
-152.061
-
-10
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 11.11.1987 | 01.12.1987 | Erlass | Erstfassung | 1987 d 309 \| f 320 |
+| 18.10.1995 | 01.01.1996 | Erlasstitel | geändert | 95-82 |
+| 18.10.1995 | 01.01.1996 | Ingress | geändert | 95-82 |
+| 18.10.1995 | 01.01.1996 | Art. 4 Abs. 1, a | geändert | 95-82 |
+| 18.10.1995 | 01.01.1996 | Art. 5 | geändert | 95-82 |
+| 18.10.1995 | 01.01.1996 | Art. 12 Abs. 1 | geändert | 95-82 |
+| 29.10.1997 | 01.01.1998 | Art. 6 Abs. 1, b | geändert | 97-93 |
+| 29.10.1997 | 01.01.1998 | Art. 25 | geändert | 97-93 |
+| 14.10.2009 | 01.01.2010 | Art. 3 Abs. 1, d | aufgehoben | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 21 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 24 | aufgehoben | 09-119 |
+| 02.12.2020 | 01.01.2021 | Art. 13 Abs. 2 | geändert | 20-133 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Erlasstitel
-Ingress
-Art. 3 Abs. 1, d
-Art. 4 Abs. 1, a
-Art. 5
-Art. 6 Abs. 1, b
-Art. 12 Abs. 1
-Art. 21
-Art. 24
-Art. 25
 
-Beschluss
-11.11.1987
-18.10.1995
-18.10.1995
-14.10.2009
-18.10.1995
-18.10.1995
-29.10.1997
-18.10.1995
-14.10.2009
-14.10.2009
-29.10.1997
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.11.1987 | 01.12.1987 | Erstfassung | 1987 d 309 \| f 320 |
+| Erlasstitel | 18.10.1995 | 01.01.1996 | geändert | 95-82 |
+| Ingress | 18.10.1995 | 01.01.1996 | geändert | 95-82 |
+| Art. 3 Abs. 1, d | 14.10.2009 | 01.01.2010 | aufgehoben | 09-119 |
+| Art. 4 Abs. 1, a | 18.10.1995 | 01.01.1996 | geändert | 95-82 |
+| Art. 5 | 18.10.1995 | 01.01.1996 | geändert | 95-82 |
+| Art. 6 Abs. 1, b | 29.10.1997 | 01.01.1998 | geändert | 97-93 |
+| Art. 12 Abs. 1 | 18.10.1995 | 01.01.1996 | geändert | 95-82 |
+| Art. 13 Abs. 2 | 02.12.2020 | 01.01.2021 | geändert | 20-133 |
+| Art. 21 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 24 | 14.10.2009 | 01.01.2010 | aufgehoben | 09-119 |
+| Art. 25 | 29.10.1997 | 01.01.1998 | geändert | 97-93 |
 
-Inkrafttreten
-01.12.1987
-01.01.1996
-01.01.1996
-01.01.2010
-01.01.1996
-01.01.1996
-01.01.1998
-01.01.1996
-01.01.2010
-01.01.2010
-01.01.1998
-
-Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-
-BAG-Fundstelle
-1987 d 309 | f 320
-95-82
-95-82
-09-119
-95-82
-95-82
-97-93
-95-82
-09-119
-09-119
-97-93
+[^1]: BSG 152.01
