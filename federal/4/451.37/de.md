@@ -5,17625 +5,4253 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/38"
 title: "Verordnung vom 13. Januar 2010 über den Schutz der Trockenwiesen und -weiden von nationaler Bedeutung (Trockenwiesenverordnung, TwwV)"
 short: "TwwV"
 lang: "de"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20171101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20171101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2010-38-20210101-de-xml-6.xml"
+format: "akn"
 ---
 
 451.37
-Verordnung
-über den Schutz der Trockenwiesen und -weiden
-von nationaler Bedeutung
+
+Verordnung<br>über den Schutz der Trockenwiesen und -weiden <br>von nationaler Bedeutung
+
 (Trockenwiesenverordnung, TwwV)
-vom 13. Januar 2010 (Stand am 1. November 2017)
+
+vom 13. Januar 2010 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
-über den Natur- und Heimatschutz,
+
+gestützt auf Artikel 18*a* Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 1966[^1] <br>über den Natur- und Heimatschutz,
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Mit dieser Verordnung sollen Trockenwiesen und -weiden (Trockenwiesen) von
-nationaler Bedeutung unter Berücksichtigung einer nachhaltigen Land- und Waldwirtschaft geschützt und gefördert werden.
-Art. 2
+Mit dieser Verordnung sollen Trockenwiesen und ‑weiden (Trockenwiesen) von nationaler Bedeutung unter Berücksichtigung einer nachhaltigen Land- und Waldwirtschaft geschützt und gefördert werden.
 
-Bundesinventar
+###### Art. 2 Bundesinventar
 
-1 Das Bundesinventar der Trockenwiesen und -weiden von nationaler Bedeutung
+<sup>1</sup> Das Bundesinventar der Trockenwiesen und -weiden von nationaler Bedeutung (Trockenwieseninventar) umfasst die in Anhang 1 aufgezählten Objekte.
 
-(Trockenwieseninventar) umfasst die in Anhang 1 aufgezählten Objekte.
-2 Die Umschreibung der Objekte ist Bestandteil dieser Verordnung, jedoch Gegen-
+<sup>2</sup> Die Umschreibung der Objekte ist Bestandteil dieser Verordnung, jedoch Gegenstand einer separaten Veröffentlichung.[^2]
 
-stand einer separaten Veröffentlichung.2
-Art. 33
+###### Art. 3[^3] Veröffentlichung
 
-Veröffentlichung
+<sup>1</sup> Die Umschreibung der Objekte wird in der Amtlichen Sammlung des Bundesrechts (AS) durch Verweis veröffentlicht (Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004[^4]). Sie ist in elektronischer Form[^5] zugänglich.
 
-1 Die Umschreibung der Objekte wird in der Amtlichen Sammlung des Bundes-
+<sup>2</sup> Das Trockenwieseninventar kann unentgeltlich beim Bundesamt für Umwelt (BAFU) und bei den zuständigen kantonalen Stellen eingesehen werden.
 
-rechts (AS) durch Verweis veröffentlicht (Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 20044). Sie ist in elektronischer Form5 zugänglich.
+###### Art. 4 Abgrenzung der Objekte
 
-AS 2010 283
-1
-SR 451
-2
-Eingefügt durch Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017
-(AS 2017 5409).
-3
-Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017
-(AS 2017 5409).
-4
-SR 170.512
-5
-www.bafu.admin.ch > Themen > Biodiversität > Fachinformationen > Massnahmen >
-Ökologische Infrastruktur > Biotope von nationaler Bedeutung > Trockenwiesen und weiden
+<sup>1</sup> Die Kantone legen den genauen Grenzverlauf der Objekte fest. Sie hören dabei die Grundeigentümerinnen und Grundeigentümer sowie die Nutzungsberechtigten, insbesondere die Bewirtschafterinnen und Bewirtschafter, an.
 
-1
+<sup>2</sup> Weisen Objekte einen räumlichen Bezug zu Konzepten und Sachplänen des Bundes auf, so hören die Kantone auch die zuständigen Bundesstellen an.
 
-451.37
+<sup>3</sup> Ist der genaue Grenzverlauf noch nicht festgelegt, so trifft die zuständige kantonale Behörde auf Antrag eine Feststellungsverfügung über die Zugehörigkeit eines Grundstücks zu einem Objekt. Einen Antrag stellen kann, wer ein schutzwürdiges Interesse an der Feststellung nachweist.
 
-Schutz von Natur, Landschaft und Tieren
+###### Art. 5 Vorranggebiete
 
-2 Das
+<sup>1</sup> Die Kantone können nach Anhören des BAFU Vorranggebiete bezeichnen.[^6] Diese umfassen ein Objekt oder mehrere nahe beieinander liegende Objekte sowie angrenzende natürliche oder naturnahe Lebensräume und Strukturelemente. Die Vorranggebiete stellen Lebensräume von hohem ökologischem Wert für Pflanzen- und Tierarten von Trockenwiesen dar.
 
-Trockenwieseninventar kann unentgeltlich beim Bundesamt für Umwelt
-(BAFU) und bei den zuständigen kantonalen Stellen eingesehen werden.
-Art. 4
+<sup>2</sup> Weisen Vorranggebiete einen räumlichen Bezug zu Konzepten und Sachplänen des Bundes auf, so hören die Kantone auch die zuständigen Bundesstellen an.
 
-Abgrenzung der Objekte
+<sup>3</sup> Die Vorranggebiete werden in Plänen und Vorschriften, welche die zulässige Nutzung des Bodens nach der Raumplanungsgesetzgebung regeln, in geeigneter Weise berücksichtigt.
 
-1 Die Kantone legen den genauen Grenzverlauf der Objekte fest. Sie hören dabei die
+<sup>4</sup> Die Kantone melden die Vorranggebiete dem BAFU; dieses veröffentlicht eine Liste der Vorranggebiete.
 
-Grundeigentümerinnen und Grundeigentümer sowie die Nutzungsberechtigten,
-insbesondere die Bewirtschafterinnen und Bewirtschafter, an.
-2 Weisen Objekte einen räumlichen Bezug zu Konzepten und Sachplänen des Bun-
+# 2. Abschnitt: Schutz der Trockenwiesen von nationaler Bedeutung
 
-des auf, so hören die Kantone auch die zuständigen Bundesstellen an.
-3 Ist der genaue Grenzverlauf noch nicht festgelegt, so trifft die zuständige kantonale
+###### Art. 6 Schutzziel
 
-Behörde auf Antrag eine Feststellungsverfügung über die Zugehörigkeit eines
-Grundstücks zu einem Objekt. Einen Antrag stellen kann, wer ein schutzwürdiges
-Interesse an der Feststellung nachweist.
-Art. 5
+<sup>1</sup>
 
-Vorranggebiete
+Die Objekte sind ungeschmälert zu erhalten. Das Schutzziel umfasst insbesondere:
 
-1 Die Kantone können nach Anhören des BAFU Vorranggebiete bezeichnen.6 Diese
+- a. die Erhaltung und Förderung der spezifischen Pflanzen- und Tierwelt sowie ihrer ökologischen Grundlagen;
+- b. die Erhaltung der für die Trockenwiesen typischen Eigenart, Struktur und Dynamik;
+- c. eine nachhaltig betriebene Land- und Waldwirtschaft.
 
-umfassen ein Objekt oder mehrere nahe beieinander liegende Objekte sowie angrenzende natürliche oder naturnahe Lebensräume und Strukturelemente. Die Vorranggebiete stellen Lebensräume von hohem ökologischem Wert für Pflanzen- und
-Tierarten von Trockenwiesen dar.
-2 Weisen Vorranggebiete einen räumlichen Bezug zu Konzepten und Sachplänen des
+<sup>2</sup> In Vorranggebieten sind die ökologische Qualität der an die Objekte angrenzenden natürlichen und naturnahen Lebensräume und Strukturelemente sowie deren Vernetzung zu fördern, damit die spezifische Funktionsfähigkeit der Objekte verbessert werden kann.
 
-Bundes auf, so hören die Kantone auch die zuständigen Bundesstellen an.
-3 Die
+<sup>3</sup> Die objektspezifischen Schutzziele sind in der Umschreibung der Objekte nach Artikel 3 festgehalten.
 
-Vorranggebiete werden in Plänen und Vorschriften, welche die zulässige
-Nutzung des Bodens nach der Raumplanungsgesetzgebung regeln, in geeigneter
-Weise berücksichtigt.
+###### Art. 7 Abweichungen vom Schutzziel
 
-4 Die Kantone melden die Vorranggebiete dem BAFU; dieses veröffentlicht eine
+<sup>1</sup> Ein Abweichen vom Schutzziel ist nur zulässig für unmittelbar standortgebundene Vorhaben, die dem Schutz des Menschen vor Naturgefahren oder einem andern überwiegenden öffentlichen Interesse von nationaler Bedeutung dienen. Verursacherinnen und Verursacher sind zu bestmöglichen Schutz-, Wiederherstellungs- oder ansonst angemessenen Ersatzmassnahmen zu verpflichten.
 
-Liste der Vorranggebiete.
+<sup>2</sup> In Vorranggebieten darf zudem vom Schutzziel abgewichen werden, wenn das Vorhaben die Voraussetzungen nach der Raumplanungsgesetzgebung erfüllt und die Fläche und die Qualität der Trockenwiesen insgesamt wiederhergestellt oder gesteigert werden.
 
-2. Abschnitt: Schutz der Trockenwiesen von nationaler Bedeutung
-Art. 6
+###### Art. 8 Schutz- und Unterhaltsmassnahmen
 
-Schutzziel
+<sup>1</sup> Die Kantone treffen nach Anhören der betroffenen Grundeigentümerinnen und Grundeigentümer sowie der Nutzungsberechtigten die zur Erreichung des Schutzziels geeigneten Schutz- und Unterhaltsmassnahmen. Dabei achten sie auf die Erhaltung und Förderung einer angepassten, nachhaltigen land- und waldwirtschaftlichen Nutzung.
 
-1 Die Objekte sind ungeschmälert zu erhalten. Das Schutzziel umfasst insbesondere:
+<sup>2</sup> Die Massnahmen sind Gegenstand von Vereinbarungen zwischen der kantonal zuständigen Behörde und den Betroffenen. Ist der Abschluss einer Vereinbarung nicht möglich, so werden die Massnahmen angeordnet.
 
-6
+<sup>3</sup>
 
-2
+Die Kantone sorgen insbesondere dafür, dass:
 
-a.
+- a. Pläne und Vorschriften, welche die zulässige Nutzung des Bodens nach der Raumplanungsgesetzgebung regeln, diese Verordnung in geeigneter Weise berücksichtigen;
+- b. nur Bauten und Anlagen errichtet und Bodenveränderungen vorgenommen werden, die dem Schutzziel nicht widersprechen;
+- c. bestehende und neue Nutzungen, insbesondere die Nutzung durch die Land- und Waldwirtschaft und durch den Tourismus sowie die Nutzung zur Erholung, mit dem Schutzziel in Einklang stehen;
+- d. Strukturelemente der Objekte erhalten und, soweit es dem Schutzziel dient, verbessert oder neu geschaffen werden;
+- e. seltene und gefährdete Pflanzen- und Tierarten sowie ihre Lebensgemeinschaften gefördert werden.
 
-die Erhaltung und Förderung der spezifischen Pflanzen- und Tierwelt sowie
-ihrer ökologischen Grundlagen;
+# 3. Abschnitt: Umsetzung und Finanzierung
 
-b.
+###### Art. 9 Fristen
 
-die Erhaltung der für die Trockenwiesen typischen Eigenart, Struktur und
-Dynamik;
+Die Massnahmen nach den Artikeln 4 Absatz 1 und 8 müssen innert zehn Jahren nach Aufnahme der Objekte in Anhang 1 getroffen werden.
 
-c.
+###### Art. 10 Vorsorglicher Schutz
 
-eine nachhaltig betriebene Land- und Waldwirtschaft.
+Solange die Kantone keine Schutz- und Unterhaltsmassnahmen getroffen haben, sorgen sie mit geeigneten Sofortmassnahmen dafür, dass sich der Zustand der Objekte nicht verschlechtert.
 
-Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017
-(AS 2017 5409).
+###### Art. 11 Beseitigung von Beeinträchtigungen
 
-Trockenwiesenverordnung
+Die Kantone sorgen dafür, dass bestehende Beeinträchtigungen von Objekten bei jeder sich bietenden Gelegenheit soweit möglich beseitigt werden.
 
-451.37
+###### Art. 12 Pflichten des Bundes
 
-2 In Vorranggebieten sind die ökologische Qualität der an die Objekte angrenzenden
+<sup>1</sup> Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe sind bei ihrer Tätigkeit zur schutzzielgerechten Erhaltung der Objekte verpflichtet.
 
-natürlichen und naturnahen Lebensräume und Strukturelemente sowie deren Vernetzung zu fördern, damit die spezifische Funktionsfähigkeit der Objekte verbessert
-werden kann.
-3 Die objektspezifischen Schutzziele sind in der Umschreibung der Objekte nach
+<sup>2</sup> Sie treffen die Massnahmen nach den Artikeln 8, 10 und 11 in Bereichen, in denen sie nach der Spezialgesetzgebung zuständig sind.
 
-Artikel 3 festgehalten.
-Art. 7
-
-Abweichungen vom Schutzziel
-
-1 Ein Abweichen vom Schutzziel ist nur zulässig für unmittelbar standortgebundene
-
-Vorhaben, die dem Schutz des Menschen vor Naturgefahren oder einem andern
-überwiegenden öffentlichen Interesse von nationaler Bedeutung dienen. Verursacherinnen und Verursacher sind zu bestmöglichen Schutz-, Wiederherstellungs- oder
-ansonst angemessenen Ersatzmassnahmen zu verpflichten.
-2 In Vorranggebieten darf zudem vom Schutzziel abgewichen werden, wenn das
-
-Vorhaben die Voraussetzungen nach der Raumplanungsgesetzgebung erfüllt und die
-Fläche und die Qualität der Trockenwiesen insgesamt wiederhergestellt oder gesteigert werden.
-Art. 8
-
-Schutz- und Unterhaltsmassnahmen
-
-1 Die Kantone treffen nach Anhören der betroffenen Grundeigentümerinnen und
-
-Grundeigentümer sowie der Nutzungsberechtigten die zur Erreichung des Schutzziels geeigneten Schutz- und Unterhaltsmassnahmen. Dabei achten sie auf die Erhaltung und Förderung einer angepassten, nachhaltigen land- und waldwirtschaftlichen
-Nutzung.
-2 Die Massnahmen sind Gegenstand von Vereinbarungen zwischen der kantonal
-
-zuständigen Behörde und den Betroffenen. Ist der Abschluss einer Vereinbarung
-nicht möglich, so werden die Massnahmen angeordnet.
-3 Die Kantone sorgen insbesondere dafür, dass:
-
-a.
-
-Pläne und Vorschriften, welche die zulässige Nutzung des Bodens nach der
-Raumplanungsgesetzgebung regeln, diese Verordnung in geeigneter Weise
-berücksichtigen;
-
-b.
-
-nur Bauten und Anlagen errichtet und Bodenveränderungen vorgenommen
-werden, die dem Schutzziel nicht widersprechen;
-
-c.
-
-bestehende und neue Nutzungen, insbesondere die Nutzung durch die Landund Waldwirtschaft und durch den Tourismus sowie die Nutzung zur Erholung, mit dem Schutzziel in Einklang stehen;
-
-d.
-
-Strukturelemente der Objekte erhalten und, soweit es dem Schutzziel dient,
-verbessert oder neu geschaffen werden;
-
-e.
-
-seltene und gefährdete Pflanzen- und Tierarten sowie ihre Lebensgemeinschaften gefördert werden.
-3
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-3. Abschnitt: Umsetzung und Finanzierung
-Art. 9
-
-Fristen
-
-Die Massnahmen nach den Artikeln 4 Absatz 1 und 8 müssen innert zehn Jahren
-nach Aufnahme der Objekte in Anhang 1 getroffen werden.
-Art. 10
-
-Vorsorglicher Schutz
-
-Solange die Kantone keine Schutz- und Unterhaltsmassnahmen getroffen haben,
-sorgen sie mit geeigneten Sofortmassnahmen dafür, dass sich der Zustand der Objekte nicht verschlechtert.
-Art. 11
-
-Beseitigung von Beeinträchtigungen
-
-Die Kantone sorgen dafür, dass bestehende Beeinträchtigungen von Objekten bei
-jeder sich bietenden Gelegenheit soweit möglich beseitigt werden.
-Art. 12
-
-Pflichten des Bundes
-
-1 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
-
-sind bei ihrer Tätigkeit zur schutzzielgerechten Erhaltung der Objekte verpflichtet.
-2 Sie treffen die Massnahmen nach den Artikeln 8, 10 und 11 in Bereichen, in denen
-
-sie nach der Spezialgesetzgebung zuständig sind.
-Art. 13
-
-Berichterstattung
+###### Art. 13 Berichterstattung
 
 Solange die Kantone die nach den Artikeln 4 Absatz 1 und 8 erforderlichen Massnahmen nicht getroffen haben, erstatten sie dem BAFU alle zwei Jahre am Jahresende Bericht über den Stand des Schutzes der Objekte.
-Art. 14
 
-Leistungen des Bundes
+###### Art. 14 Leistungen des Bundes
 
-1 Das BAFU berät und unterstützt die Kantone bei der Erfüllung ihrer Aufgaben
+<sup>1</sup> Das BAFU berät und unterstützt die Kantone bei der Erfüllung ihrer Aufgaben nach dieser Verordnung.
 
-nach dieser Verordnung.
-2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 4, 8, 10 und
+<sup>2</sup> Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 4, 8, 10 und 11 richten sich nach den Artikeln 18 und 19 der Verordnung vom 16. Januar 1991[^7] über den Natur- und Heimatschutz (NHV).
 
-11 richten sich nach den Artikeln 18 und 19 der Verordnung vom 16. Januar 19917
-über den Natur- und Heimatschutz (NHV).
-3 Umfassen Objekte nach dieser Verordnung Flächen, die nach den Artikeln 55–62
+<sup>3</sup> Umfassen Objekte nach dieser Verordnung Flächen, die nach den Artikeln 55–62 der Direktzahlungsverordnung vom 23. Oktober 2013[^8] zu Beiträgen berechtigen sind, so werden für diese Flächen anstelle der Beiträge für die regelmässige Pflege nach den Artikeln 18 und 19 NHV Beiträge nach der Direktzahlungsverordnung gewährt.[^9]
 
-der Direktzahlungsverordnung vom 23. Oktober 20138 zu Beiträgen berechtigen
-sind, so werden für diese Flächen anstelle der Beiträge für die regelmässige Pflege
+###### Art. 15 Zusammenarbeit mit der Land- und Waldwirtschaft
 
-7
-8
+Die zuständigen Stellen arbeiten bei der Festlegung der Schutz-, Unterhalts- und Aufwertungsmassnahmen eng mit den Fachstellen für Land- und Waldwirtschaft zusammen.
 
-4
+###### Art. 16 Vollzugshilfe
 
-SR 451.1
-SR 910.13
+Das BAFU erlässt im Einvernehmen mit dem Bundesamt für Landwirtschaft eine Vollzugshilfe zu den Schutz- und Unterhaltsmassnahmen nach dieser Verordnung.
 
-Trockenwiesenverordnung
+###### Art. 17 Entlassung von Objekten
 
-451.37
+<sup>1</sup> Ein Objekt ist aus dem Trockenwieseninventar zu entlassen, wenn die Erfüllung des Schutzziels aufgrund fortgeschrittener Vergandung nicht mehr gewährleistet werden kann.
 
-nach den Artikeln 18 und 19 NHV Beiträge nach der Direktzahlungsverordnung
-gewährt.9
-Art. 15
+<sup>2</sup> Vor der Entlassung eines Objekts sind die betroffenen Kantone anzuhören; diese hören die Betroffenen nach Artikel 4 Absatz 1 an.
 
-Zusammenarbeit mit der Land- und Waldwirtschaft
+# 4. Abschnitt: Schlussbestimmungen
 
-Die zuständigen Stellen arbeiten bei der Festlegung der Schutz-, Unterhalts- und
-Aufwertungsmassnahmen eng mit den Fachstellen für Land- und Waldwirtschaft
-zusammen.
-Art. 16
+###### Art. 18 Änderung bisherigen Rechts
 
-Vollzugshilfe
+…[^10]
 
-Das BAFU erlässt im Einvernehmen mit dem Bundesamt für Landwirtschaft eine
-Vollzugshilfe zu den Schutz- und Unterhaltsmassnahmen nach dieser Verordnung.
-Art. 17
+###### Art. 19 Übergangsbestimmungen
 
-Entlassung von Objekten
+<sup>1</sup> Der Schutz der in Anhang 2 aufgezählten Objekte richtet sich bis zum Entscheid über ihre Aufnahme in Anhang 1 nach Artikel 29 Absatz 1 Buchstabe a NHV[^11] sowie nach Artikel 10 der vorliegenden Verordnung.
 
-1 Ein Objekt ist aus dem Trockenwieseninventar zu entlassen, wenn die Erfüllung
+<sup>2</sup> Die Umschreibung dieser Objekte ist in elektronischer Form[^12] und unentgeltlich zugänglich.
 
-des Schutzziels aufgrund fortgeschrittener Vergandung nicht mehr gewährleistet
-werden kann.
-2 Vor der Entlassung eines Objekts sind die betroffenen Kantone anzuhören; diese
-
-hören die Betroffenen nach Artikel 4 Absatz 1 an.
-
-4. Abschnitt: Schlussbestimmungen
-Art. 18
-
-Änderung bisherigen Rechts
-
-…10
-Art. 19
-
-Übergangsbestimmungen
-
-1 Der Schutz der in Anhang 2 aufgezählten Objekte richtet sich bis zum Entscheid
-
-über ihre Aufnahme in Anhang 1 nach Artikel 29 Absatz 1 Buchstabe a NHV11
-sowie nach Artikel 10 der vorliegenden Verordnung.
-2 Die Umschreibung dieser Objekte ist in elektronischer Form12 und unentgeltlich
-
-zugänglich.
-Art. 20
-
-Inkrafttreten
+###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2010 in Kraft.
 
-9
-10
-11
-12
+Anhang 1
 
-Fassung gemäss Anhang 9 Ziff. 6 der Direktzahlungsverordnung vom 23. Okt. 2013, in
-Kraft seit 1. Jan. 2014 (AS 2013 4145).
-Die Änderungen können unter AS 2010 283 konsultiert werden.
-SR 451.1
-www.bafu.admin.ch/tww
-
-5
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Anhang 113
 (Art. 2 Abs. 1)
 
-Liste der Trockenwiesen und -weiden von nationaler Bedeutung
-Nr.
+# Liste der Trockenwiesen und -weiden von nationaler Bedeutung
+
+| Nr. | Lokalität | Gemeinde(n)[^13] | Aufnahme | Revisionen |
+|---|---|---|---|---|
+|  | Kanton Zürich |  |  |  |
+| 3527 | Schlatt | Unterstammheim | 2010 | 2017 |
+| 3650 | Lindenhof | Glattfelden | 2010 |  |
+| 3672 | Huser | Glattfelden | 2017 |  |
+| 3725 | Stallikon | Stallikon | 2010 |  |
+| 3727 | Nübrächten | Dättlikon | 2010 |  |
+| 3728 | Gartentobel | Zell | 2010 |  |
+| 3730 | Beschtentobel | Fischenthal | 2010 |  |
+| 3731 | Hörnen | Bauma | 2010 |  |
+| 3732 | Hard | Bülach | 2010 |  |
+| 3733 | Stampfi | Eglisau | 2010 |  |
+| 3734 | Schluechtächer | Turbenthal | 2010 |  |
+| 3737 | Matt | Bauma | 2010 |  |
+| 3738 | Vogelsang | Bülach | 2010 |  |
+| 3743 | Brütten | Fischenthal | 2010 |  |
+| 3746 | Stigenweid | Turbenthal | 2010 |  |
+| 3747 | Brand | Wasterkingen | 2010 |  |
+| 3748 | Hard | Bülach | 2010 |  |
+| 3749 | Vorder Tobel | Bauma | 2010 |  |
+| 3750 | Eglisgrund | Eglisau | 2010 |  |
+| 3751 | Wolfenzädel | Bauma | 2010 |  |
+| 3752 | Weid | Bauma | 2010 |  |
+| 3753 | Halden | Bäretswil | 2010 |  |
+| 3754 | Bifig | Weiach | 2010 |  |
+| 3755 | Underäntschberg | Bassersdorf | 2010 |  |
+| 3757 | Fuchsloch | Fischenthal | 2010 |  |
+| 3758 | Lätten | Bauma | 2010 |  |
+| 3760 | Felsen | Embrach | 2010 |  |
+| 3761 | Lochacker | Kleinandelfingen | 2010 |  |
+| 3762 | Rüedi | Freienstein-Teufen | 2010 |  |
+
+| Nr. | Lokalität | Gemeinde(n) | Aufnahme | Revisionen |
+|---|---|---|---|---|
+| 3764 | Auenriet | Rorbas | 2010 |  |
+| 3765 | Tobel | Turbenthal | 2010 |  |
+| 3766 | Nideltobel | Bauma | 2010 |  |
+| 3767 | Oberberg | Fischenthal | 2010 |  |
+| 3771 | Landbüel | Hüntwangen | 2010 |  |
+| 3772 | Büel | Wasterkingen | 2010 |  |
+| 3773 | Halden | Bauma | 2010 |  |
+| 3774 | Berenberg | Winterthur | 2010 |  |
+| 3776 | Schlossbuck | Rafz | 2010 |  |
+| 3777 | Talmüli | Bachs | 2010 |  |
+| 3778 | Cheibenacher | Dielsdorf | 2010 |  |
+| 3780 | Forbuck | Oberglatt | 2010 |  |
+| 3781 | Edelmann | Wasterkingen | 2010 |  |
+| 3782 | Schnäggen | Glattfelden | 2010 |  |
+| 3783 | Beschten | Fischenthal | 2010 |  |
+| 3784 | Frohberg | Dättlikon | 2010 |  |
+| 3785 | Ganeten | Benken | 2010 |  |
+| 3786 | Bleiki | Boppelsen | 2010 |  |
+| 3788 | Widmen | Stäfa | 2010 |  |
+| 3790 | Froacher | Weisslingen | 2010 |  |
+| 3791 | Blumetshalde | Dättlikon | 2010 |  |
+| 3792 | Lindirain | Glattfelden | 2010 |  |
+| 3794 | Dürrspitz | Wald | 2010 |  |
+| 3795 | Hinter Stig | Adliswil | 2010 |  |
+| 3796 | Ober Ror | Fischenthal | 2010 |  |
+| 3797 | Rebberg | Schlatt | 2010 |  |
+| 3798 | Ober Büel | Freienstein-Teufen | 2010 |  |
+| 3799 | Stracheren | Schöfflisdorf, Steinmaur | 2010 |  |
+| 3800 | Eigental | Kloten | 2010 |  |
+| 3801 | Homberg | Volketswil | 2010 |  |
+| 3802 | Moos | Waltalingen | 2010 |  |
+| 3803 | Letzibode | Bauma | 2010 |  |
+| 3804 | Leh | Freienstein-Teufen | 2010 |  |
+| 3805 | Oberholz | Dachsen | 2010 |  |
+| 3806 | Eich Köngistal | Zell | 2010 |  |
+| 3808 | Rüteren | Weiach | 2010 | 2017 |
+| 3809 | Hinterfeld | Maschwanden | 2010 |  |
+| 3810 | Bachacker | Dinhard | 2010 |  |
+| 3812 | Tössallmend | Pfungen | 2010 |  |
+| 3813 | Chöpfi | Winterthur | 2010 |  |
+| 3814 | Diebis | Stallikon | 2010 |  |
+| 3815 | Talgrueb | Freienstein-Teufen | 2010 |  |
+| 3817 | Stigenweid | Turbenthal | 2010 |  |
+| 3818 | Wigarten | Knonau | 2010 |  |
+| 3819 | Hegi | Turbenthal | 2010 |  |
+| 3821 | Ober Emmetschloo | Wetzikon | 2010 |  |
+| 3822 | Klarenwisen | Hochfelden | 2010 |  |
+| 3826 | Leutobel | Fischenthal | 2010 |  |
+| 3828 | Batzenegg | Bauma | 2010 |  |
+| 3830 | Rüti | Birmensdorf | 2010 |  |
+| 3832 | Stutz | Elgg | 2010 |  |
+| 3834 | Zelg | Oberembrach | 2010 |  |
+| 3836 | Ebnet | Andelfingen | 2010 |  |
+| 3837 | Edlibuck | Oberembrach | 2010 |  |
+| 3838 | Chräenbüel | Elsau | 2010 |  |
+| 3839 | Burgweid | Zell | 2010 |  |
+| 3842 | Langgraben | Bülach | 2010 |  |
+| 3845 | Untergries | Flaach | 2010 |  |
+| 3848 | Bahndamm Chrützstrass | Glattfelden | 2010 |  |
+| 3849 | Falletsche | Zürich | 2010 |  |
+| 3850 | Büel | Bauma | 2010 |  |
+| 3851 | Rotengübel | Fischenthal | 2010 |  |
+| 3853 | Langweid | Adliswil | 2010 |  |
+| 3859 | Lätten | Bauma | 2010 |  |
+| 3860 | Dättnau | Winterthur | 2010 |  |
+| 3861 | Wydenchlösterli | Rüti | 2010 |  |
+| 3862 | Berghof | Pfungen | 2010 |  |
+| 3863 | Tägerst | Stallikon | 2010 |  |
+| 3864 | Rotlauben | Freienstein-Teufen | 2010 |  |
+| 3867 | Lätten Felsenhof | Weiach | 2010 |  |
+| 3868 | Wolfen | Stallikon | 2010 |  |
+| 3869 | Fröschen | Volketswil | 2010 |  |
+| 3870 | Alt Landenberg | Bauma | 2010 |  |
+| 3871 | Hochwacht | Trüllikon | 2010 |  |
+| 3872 | Streuweid | Hirzel | 2010 |  |
+| 3874 | Alp | Oetwil an der Limmat | 2010 |  |
+| 3876 | Holberg | Kloten | 2010 |  |
+| 3877 | Rossweg | Adliswil | 2010 |  |
+| 3878 | Brueder | Bachenbülach | 2010 |  |
+| 3879 | Heiletsegg | Bauma | 2010 |  |
+| 3880 | Langfuri | Elsau | 2010 |  |
+| 3881 | Wissen | Zell | 2010 |  |
+| 3882 | Tüfmatt | Oberglatt | 2010 |  |
+| 3883 | Allmend | Zürich | 2010 |  |
+| 3885 | Uerchen | Fischenthal | 2010 |  |
+| 3886 | Vorrain | Meilen | 2010 |  |
+| 3887 | Hoh Wülflingen | Winterthur | 2010 |  |
+| 3888 | Gentner | Eglisau, Hüntwangen | 2010 |  |
+| 3889 | Rötelibuck | Wasterkingen | 2010 |  |
+| 3890 | Schwendli | Glattfelden | 2010 |  |
+| 3894 | Buchenhof | Flaach | 2010 |  |
+| 3895 | Tal | Zürich | 2010 |  |
+| 3897 | Oberschwendli | Glattfelden | 2010 |  |
+| 3898 | Breiti | Wildberg | 2010 |  |
+| 3900 | Dübendorf | Wallisellen | 2010 |  |
+| 3922 | Eichhalden | Eglisau | 2010 |  |
+| 3934 | Linden | Hüntwangen | 2017 |  |
+| 3935 | Summerhalden | Flurlingen | 2017 |  |
+| 3936 | Ifang | Kloten | 2017 |  |
+| 3938 | Glatt | Glattfelden | 2017 |  |
+| 3939 | Underäntschberg | Kloten | 2017 |  |
+|  | Kanton Bern |  |  |  |
+| 5004 | Graggen-Rächtli | Ringgenberg | 2010 |  |
+| 5007 | Weidli | Ringgenberg | 2010 |  |
+| 5010 | Widi | Niederried bei Interlaken, Ringgenberg | 2010 | 2017 |
+| 5016 | Rüppi | Ringgenberg | 2010 | 2017 |
+| 5018 | Am Hubel | Niederried bei Interlaken | 2010 |  |
+| 5019 | Schreielberg | Ringgenberg | 2010 |  |
+| 5029 | Bärenloch | Ringgenberg | 2010 |  |
+| 5044 | Ried | Ringgenberg | 2010 | 2017 |
+| 5045 | Forst | Ringgenberg | 2017 |  |
+| 5048 | Lochgrabe | Ringgenberg | 2010 |  |
+| 5053 | Burstegg | Frutigen, Reichenbach im Kandertal | 2010 |  |
+| 5056 | Chumi | Frutigen | 2010 |  |
+| 5057 | Metzli | Frutigen | 2010 |  |
+| 5058 | Mäggisserenegg | Frutigen | 2010 |  |
+| 5061 | Spissliegg | Frutigen | 2010 | 2017 |
+| 5064 | Granti | Frutigen | 2010 |  |
+| 5065 | Gempelebärgli | Frutigen | 2010 | 2017 |
+| 5066 | Meise | Frutigen | 2010 |  |
+| 5068 | Halte | Frutigen | 2010 |  |
+| 5071 | Wildi | Frutigen | 2010 |  |
+| 5073 | La Belle Etoile | Petit-Val | 2010 |  |
+| 5075 | Ryschere | Reichenbach im Kandertal | 2010 |  |
+| 5076 | Waachli | Oberwil im Simmental | 2010 | 2017 |
+| 5077 | Oberarni | Hasliberg | 2010 |  |
+| 5078 | Gummenalp | Hofstetten bei Brienz | 2010 |  |
+| 5079 | Brüch | Lauterbrunnen | 2010 |  |
+| 5080 | Thierachern-Allmid | Thierachern, Thun | 2010 |  |
+| 5081 | Chratzi | Reichenbach im Kandertal | 2010 |  |
+| 5082 | Reidige | Boltigen | 2010 |  |
+| 5083 | Underchlusi | Erlenbach im Simmental | 2010 | 2017 |
+| 5084 | Mittelweid | Därstetten | 2010 | 2017 |
+| 5085 | Albristhubel | St. Stephan | 2010 |  |
+| 5086 | Obersteinberg | Lauterbrunnen | 2010 | 2017 |
+| 5087 | Biglenalp | Lauterbrunnen | 2010 |  |
+| 5088 | Bunderspitz | Adelboden | 2010 |  |
+| 5090 | Le Gibet | La Neuveville | 2010 |  |
+| 5091 | Mosbielen | Hasliberg | 2010 |  |
+| 5093 | Matte | Lauenen, Lenk | 2010 | 2017 |
+| 5094 | Reckholderli | Saanen | 2010 | 2017 |
+| 5095 | Färmelmeder | St. Stephan | 2010 |  |
+| 5097 | Wilervorsess | Brienzwiler | 2010 | 2017 |
+| 5098 | Egritz | Grindelwald | 2010 |  |
+| 5099 | Laubwang | Hasliberg | 2010 |  |
+| 5100 | Ällmereweide | Erlenbach im Simmental | 2010 | 2017 |
+| 5101 | Schilt | Lütschental | 2010 | 2017 |
+| 5102 | Hintere Walop | Boltigen | 2010 | 2017 |
+| 5103 | Zind | Reichenbach im Kandertal | 2010 |  |
+| 5104 | Underste Gurbs | Diemtigen | 2010 |  |
+| 5106 | Höhi Egg | Ringgenberg | 2010 | 2017 |
+| 5107 | Aabeberg | Reichenbach im Kandertal | 2010 |  |
+| 5108 | Räbersegg | Erlenbach im Simmental | 2010 | 2017 |
+| 5109 | Galm | St. Stephan | 2010 |  |
+| 5111 | Pfaffebergmäder | Saanen | 2010 |  |
+| 5112 | Im Aabe | Reichenbach im Kandertal | 2010 | 2017 |
+| 5113 | Grümberg | Gsteig | 2010 |  |
+| 5114 | Meielsgrund | Saanen | 2010 | 2017 |
+| 5116 | Tschingel | Grindelwald, Lütschental | 2010 | 2017 |
+| 5117 | Chuelouenen | Därstetten | 2010 | 2017 |
+| 5118 | Pavillon | Biel/Bienne | 2010 |  |
+| 5120 | Tschäggere | Reichenbach im Kandertal | 2010 |  |
+| 5124 | Fangweid | Boltigen | 2010 |  |
+| 5125 | Riggis | Frutigen | 2010 |  |
+| 5127 | Weng | Innertkirchen | 2010 |  |
+| 5129 | Linterbärgli | Frutigen | 2010 |  |
+| 5130 | Blankenburg | Zweisimmen | 2010 |  |
+| 5131 | Geeristei | Därstetten, Erlenbach im Simmental | 2010 | 2017 |
+| 5132 | Bächenallmi | Erlenbach im Simmental | 2010 | 2017 |
+| 5133 | Meniggrund | Diemtigen | 2010 | 2017 |
+| 5134 | Stägeschopf | Lauterbrunnen | 2010 |  |
+| 5137 | Flüemeder | Reichenbach im Kandertal | 2010 | 2017 |
+| 5138 | Halte | St. Stephan | 2010 | 2017 |
+| 5139 | Bort | Grindelwald | 2010 |  |
+| 5140 | Arisberg | Reichenbach im Kandertal | 2010 |  |
+| 5143 | Tüüchtelwengli | Sigriswil | 2010 |  |
+| 5145 | In de Brüche | Lenk | 2010 |  |
+| 5147 | Allmi | Reichenbach im Kandertal | 2010 |  |
+| 5148 | Leitereweideni | Oberwil im Simmental | 2010 |  |
+| 5149 | Lineboden | Boltigen | 2010 |  |
+| 5152 | Eggmittelberg | Reichenbach im Kandertal | 2010 |  |
+| 5158 | Gugger | Reichenbach im Kandertal | 2010 |  |
+| 5159 | Gläckmeder | St. Stephan | 2010 |  |
+| 5163 | Wenden | Innertkirchen | 2010 |  |
+| 5164 | Muri | St. Stephan | 2010 |  |
+| 5167 | Nüjeberg | Boltigen | 2010 |  |
+| 5168 | Unders Gälmi | Reichenbach im Kandertal | 2010 |  |
+| 5170 | Obri Ammerta | Lauterbrunnen | 2010 |  |
+| 5171 | Rieder | Oberried am Brienzersee | 2010 |  |
+| 5173 | Betelbergmeder | Lenk | 2010 | 2017 |
+| 5175 | Wolfsgruebeweid | Oberwil im Simmental | 2010 |  |
+| 5176 | Sengg | Lütschental | 2010 |  |
+| 5177 | Houete | Oberwil im Simmental | 2010 |  |
+| 5179 | Tannersgrabe | Reichenbach im Kandertal | 2010 |  |
+| 5182 | Wanne | Kandergrund | 2010 |  |
+| 5183 | Bielenweid | Innertkirchen | 2010 |  |
+| 5186 | Albristmeder | St. Stephan | 2010 |  |
+| 5190 | Otteremeder | Adelboden, Frutigen | 2010 | 2017 |
+| 5194 | Schauenegg | Zweisimmen | 2010 | 2017 |
+| 5195 | Chöldrist | Lenk | 2010 |  |
+| 5196 | Bärgli | Kandersteg | 2010 |  |
+| 5201 | Loueneweidli | Lenk | 2010 | 2017 |
+| 5207 | Innerrüteni | Kandergrund | 2010 |  |
+| 5210 | Teller | Erlenbach im Simmental | 2010 |  |
+| 5214 | Scharte | Gsteigwiler | 2010 |  |
+| 5215 | Stafel | Iseltwald | 2010 | 2017 |
+| 5217 | Gütsch | Sigriswil | 2010 |  |
+| 5219 | Chäleweid | Zweisimmen | 2017 |  |
+| 5224 | Albristmeder | St. Stephan | 2010 |  |
+| 5225 | Sali | Oberwil im Simmental | 2010 |  |
+| 5226 | Chanderbrüggallmi | Frutigen | 2010 |  |
+| 5229 | Leuggis | Därstetten | 2010 | 2017 |
+| 5233 | Weid | Oberried am Brienzersee | 2010 | 2017 |
+| 5236 | Spicherallmi | Leissigen | 2010 |  |
+| 5237 | Lusseweid | Diemtigen | 2010 | 2017 |
+| 5238 | Linterbärgli | Frutigen | 2010 |  |
+| 5242 | Buechistock | Boltigen | 2010 | 2017 |
+| 5243 | Schwanderbärgli | Schwanden bei Brienz | 2010 |  |
+| 5247 | Schwendi | Wilderswil | 2010 |  |
+| 5248 | Senggi | Kandergrund | 2010 |  |
+| 5249 | Farniweid | Oberwil im Simmental | 2010 | 2017 |
+| 5251 | Steinacher | Därstetten | 2010 |  |
+| 5258 | Im Stutz | Erlenbach im Simmental | 2010 |  |
+| 5262 | Rosenegg | Erlenbach im Simmental | 2010 |  |
+| 5265 | Undri Hagweid | Iseltwald | 2010 |  |
+| 5267 | Sytiweidleni | Wilderswil | 2010 |  |
+| 5273 | Stäga | Lauterbrunnen | 2010 |  |
+| 5274 | Gstepf | Brienzwiler, Hofstetten bei Brienz | 2010 |  |
+| 5281 | Egglimäder | Saanen | 2010 |  |
+| 5282 | Hohstand | Grindelwald | 2010 | 2017 |
+| 5284 | Eigen | Hasliberg | 2010 |  |
+| 5285 | Küenzeli | Kandergrund | 2010 |  |
+| 5291 | Leesyten | Hasliberg | 2010 |  |
+| 5298 | Stampach | Sigriswil | 2010 |  |
+| 5299 | Uf de Höfte | Kandergrund | 2010 |  |
+| 5301 | Runtschi | Twann-Tüscherz | 2010 |  |
+| 5305 | Preech | Lauterbrunnen | 2010 |  |
+| 5307 | Äbnet | Oberwil im Simmental | 2010 |  |
+| 5309 | Am Stalden | Reichenbach im Kandertal | 2010 |  |
+| 5311 | Unterer Ofenbielen | Brienz | 2010 |  |
+| 5313 | Oberbürgle | Gsteigwiler | 2010 |  |
+| 5318 | In de Weidene | Sigriswil | 2010 |  |
+| 5321 | Reckenthal | Kandergrund | 2010 |  |
+| 5323 | Staldiberg | Innertkirchen | 2010 |  |
+| 5324 | Raben | Dotzigen | 2010 |  |
+| 5325 | Rohr | Hofstetten bei Brienz | 2010 |  |
+| 5326 | Stuel | Erlenbach im Simmental | 2010 |  |
+| 5328 | Ried | Leissigen | 2010 |  |
+| 5331 | Gwand | Brienz | 2010 |  |
+| 5333 | Ufem Dirr | Hofstetten bei Brienz | 2010 |  |
+| 5334 | Adelrain | Frutigen, Kandergrund | 2010 |  |
+| 5335 | Ausser Kandergrund | Kandergrund | 2010 |  |
+| 5338 | Am obere Laseberg | St. Stephan | 2010 |  |
+| 5340 | Tripfi | Meiringen | 2010 | 2017 |
+| 5341 | Vorsess | Innertkirchen | 2010 |  |
+| 5344 | Leewald | Därligen | 2010 |  |
+| 5351 | Enetgrabe | Diemtigen | 2010 |  |
+| 5352 | Chros | Twann-Tüscherz | 2010 | 2017 |
+| 5353 | Raufligrat | St. Stephan | 2010 |  |
+| 5355 | Sattelweid | Innertkirchen | 2010 |  |
+| 5356 | Büel | Wimmis | 2010 | 2017 |
+| 5358 | Nessligen | Hasliberg | 2010 |  |
+| 5359 | Vorsess | Innertkirchen | 2010 |  |
+| 5364 | Obermad | Brienz | 2010 |  |
+| 5367 | Chalberstall | Krattigen | 2010 |  |
+| 5369 | Rond Bois | Ligerz | 2010 |  |
+| 5370 | Staldi | Innertkirchen | 2010 |  |
+| 5371 | Obwang | Brienz | 2010 |  |
+| 5381 | Holestei | Twann-Tüscherz | 2010 |  |
+| 5384 | Gwiggi | Hasliberg | 2010 |  |
+| 5392 | Im Moos | Twann-Tüscherz | 2010 |  |
+| 5397 | Underbürgle | Gsteigwiler | 2010 |  |
+| 5402 | Weidboden | Grindelwald | 2010 |  |
+| 5406 | Schwanderbärgli | Schwanden bei Brienz | 2010 |  |
+| 5407 | Wiler | Sigriswil | 2010 |  |
+| 5417 | Bärenegg | Sigriswil | 2010 | 2017 |
+| 5420 | Ruine Festi | Oberwil im Simmental | 2010 |  |
+| 5424 | Chasseral | Nods, Villeret | 2010 |  |
+| 5425 | Les Prés d’Orvin | Nods, Orvin | 2010 | 2017 |
+| 5426 | Petit Chasseral | Cormoret, Courtelary, Villeret | 2010 | 2017 |
+| 5427 | Pâturage du Droit | Corgémont, Sonceboz-Sombeval | 2010 | 2017 |
+| 5428 | Pâturage du Droit | Crémines, Grandval | 2010 |  |
+| 5430 | Combe Gaumé | Plateau de Diesse | 2010 |  |
+| 5433 | Pré la Patte | Péry-La Heutte, Valbirse | 2010 |  |
+| 5435 | Le Piémont | Courtelary | 2010 |  |
+| 5436 | Lengachere | Reichenbach im Kandertal | 2010 | 2017 |
+| 5437 | Pâturage des Esserts | Sauge | 2010 |  |
+| 5438 | Pâturage aux Vaches | Péry-La Heutte | 2010 | 2017 |
+| 5439 | Le Brahon | Sonceboz-Sombeval | 2010 |  |
+| 5440 | La Citerne | Nods | 2010 |  |
+| 5442 | Grencheberg | Guggisberg | 2010 |  |
+| 5443 | Spiggeweid | Reichenbach im Kandertal | 2010 |  |
+| 5445 | Horemäder | Lauenen | 2010 |  |
+| 5453 | Les Grands Champs | Petit-Val | 2010 |  |
+| 5454 | Walderalp | Niederbipp | 2010 |  |
+| 5456 | Les Tayes | Romont, Sauge | 2010 | 2017 |
+| 5457 | Le Crât | Crémines | 2010 |  |
+| 5458 | Pré la Patte | Péry-La Heutte | 2010 |  |
+| 5459 | Bälmetsch | Adelboden | 2010 |  |
+| 5460 | Métairie de St-Jean | Villeret | 2010 |  |
+| 5463 | Buechmatt | Wolfisberg | 2010 |  |
+| 5464 | Eggebärgli | Frutigen | 2010 | 2017 |
+| 5465 | Schattwimeder | Lenk | 2010 |  |
+| 5468 | I de Wenge | Adelboden | 2010 | 2017 |
+| 5470 | Eggweid | Reichenbach im Kandertal | 2010 |  |
+| 5474 | Petit Van | Péry-La Heutte | 2010 |  |
+| 5476 | La Baruche | Sonceboz-Sombeval | 2010 |  |
+| 5478 | Schufli | Adelboden | 2010 | 2017 |
+| 5481 | Esserts vers Moutier | Belprahon | 2010 |  |
+| 5485 | Ahoreweid | Frutigen | 2010 |  |
+| 5486 | Les Lavettes | Orvin | 2010 |  |
+| 5487 | Ochsewang | Kandersteg | 2010 |  |
+| 5488 | Le Van | Péry-La Heutte | 2010 |  |
+| 5489 | Rüteli | Reichenbach im Kandertal | 2010 |  |
+| 5490 | Ademberg | Adelboden | 2010 |  |
+| 5492 | Belprahon | Belprahon | 2010 |  |
+| 5493 | Hoger | Bremgarten bei Bern | 2010 |  |
+| 5495 | Chli Rohrgrabe | Seehof | 2010 |  |
+| 5498 | Schattwimeder | Lenk | 2010 |  |
+| 5501 | Äschholz | Reichenbach im Kandertal | 2010 | 2017 |
+| 5503 | Vord. Hofbergli | Farnern | 2010 |  |
+| 5504 | Geissbach | Eggiwil | 2010 |  |
+| 5505 | Winteregg | Kandersteg | 2010 |  |
+| 5510 | Le Grimm | Tavannes | 2010 |  |
+| 5511 | Brenggenmeder | Lenk | 2010 |  |
+| 5513 | Louweid | Reichenbach im Kandertal | 2010 |  |
+| 5516 | Schöneberg | Schelten | 2010 |  |
+| 5522 | Imihubel | Niedermuhlern | 2010 |  |
+| 5525 | Brenggenmeder | Lenk | 2010 |  |
+| 5526 | Heuberg | Kandersteg | 2010 |  |
+| 5530 | Sillere | Kandersteg | 2010 |  |
+| 5532 | Chli Rohrgrabe | Seehof | 2010 |  |
+| 5534 | Tierpark | Biel/Bienne | 2010 |  |
+| 5536 | Chirschbäumliweid | Reichenbach im Kandertal | 2010 |  |
+| 5538 | Raafliweid | Reichenbach im Kandertal | 2017 |  |
+| 5542 | Le Grimm | Tavannes | 2010 |  |
+| 5545 | Le Pas | Péry-La Heutte | 2010 |  |
+| 5548 | Aargauerstalden | Bern | 2010 |  |
+| 5554 | Chrüzflue | Krauchthal | 2010 |  |
+| 5555 | Tierpark | Biel/Bienne | 2010 |  |
+| 5560 | Laupenau | Laupen | 2010 |  |
+| 5562 | Gampelen | Gampelen | 2010 |  |
+| 5563 | Pâturage de Sagne | Sauge | 2010 |  |
+| 5567 | Gümmenenau | Ferenbalm, Laupen | 2010 |  |
+| 5571 | Bir länge Stude | Müntschemier | 2010 |  |
+| 5572 | Golsenrainacher | Bargen | 2010 |  |
+| 5574 | Blatteree | Müntschemier | 2010 |  |
+| 5576 | Laupenau | Laupen | 2010 |  |
+| 5577 | Müligrien | Lyss | 2010 |  |
+| 5579 | Blatteree | Müntschemier | 2010 |  |
+| 5582 | Schafberg | Lenk | 2010 |  |
+| 5583 | Im Wengen | Innertkirchen | 2010 |  |
+| 5584 | Alpligen | Innertkirchen | 2010 |  |
+| 5585 | Lüpersberg | Erlenbach im Simmental | 2010 |  |
+| 5588 | Spicherberg | Sigriswil | 2010 |  |
+| 5591 | Schopf | Erlenbach im Simmental | 2010 | 2017 |
+| 5592 | Biglera | Reichenbach im Kandertal | 2010 |  |
+| 5593 | Lusbüel | Reichenbach im Kandertal | 2010 |  |
+| 5596 | Oberberg | Lauterbrunnen | 2010 |  |
+| 5597 | Unterniesen | Reichenbach im Kandertal | 2010 |  |
+| 5598 | Undrem Tritt | Innertkirchen | 2010 |  |
+| 5602 | Chlus | Boltigen | 2010 |  |
+| 5603 | Champ Matthieu | Nods | 2010 | 2017 |
+| 5605 | Louweli | Kandergrund | 2010 | 2017 |
+| 5606 | Sandey | Innertkirchen | 2010 |  |
+| 5607 | Ladholzgrabe | Frutigen | 2010 |  |
+| 5608 | Gümmenenau | Ferenbalm | 2010 |  |
+| 5612 | Müllersbode | Erlenbach im Simmental | 2010 |  |
+| 5615 | Tussweid | Frutigen | 2010 |  |
+| 5616 | Husallmi | Erlenbach im Simmental | 2010 |  |
+| 5622 | Napf | Sumiswald, Trub | 2010 |  |
+| 5624 | Schwand | Sigriswil | 2010 |  |
+| 5625 | Schlossweid | Frutigen | 2010 |  |
+| 5626 | Schälmegg | Reichenbach im Kandertal | 2010 |  |
+| 5634 | I de Huble | Kandersteg | 2010 | 2017 |
+| 5636 | Steinig Nacki | Erlenbach im Simmental, Reutigen | 2017 |  |
+| 5637 | Sunnig Riprächte | Oberwil im Simmental | 2017 |  |
+| 5638 | Alpetli | Diemtigen | 2017 |  |
+| 5640 | Schwand | Gündlischwand | 2017 |  |
+| 5641 | Vorderstocke | Erlenbach im Simmental | 2017 |  |
+| 5642 | Oberematte | Diemtigen | 2017 |  |
+| 5643 | Gmeinewang | Gündlischwand | 2017 |  |
+| 5644 | Fuchsallmi | Diemtigen | 2017 |  |
+| 5645 | Feldmöser | Erlenbach im Simmental | 2017 |  |
+| 5646 | Gsäss | Oberwil im Simmental | 2017 |  |
+| 5648 | Jurteteuffi | Schangnau | 2017 |  |
+| 5649 | Ramsere | Boltigen | 2017 |  |
+| 5650 | Buufal | Oberwil im Simmental | 2017 |  |
+| 5651 | Buechistock | Boltigen | 2017 |  |
+| 5652 | Geisseggallmi | Diemtigen | 2017 |  |
+| 5653 | Ober Schöriz | Horrenbach-Buchen | 2017 |  |
+| 5654 | Ufem Grüe | Därstetten | 2017 |  |
+| 5655 | Ramse | Diemtigen | 2017 |  |
+| 5657 | Mittelberg | Därstetten | 2017 |  |
+| 5658 | Bärgli | Diemtigen | 2017 |  |
+| 5659 | Pfruendnacki | Erlenbach im Simmental | 2017 |  |
+| 5660 | Hinderi Site | Oberwil im Simmental | 2017 |  |
+| 5661 | Rinderalp | Erlenbach im Simmental | 2017 |  |
+| 5663 | Blauseeli | Diemtigen | 2017 |  |
+| 5665 | Loueli | Erlenbach im Simmental | 2017 |  |
+| 5666 | Ramsere | Boltigen | 2017 |  |
+| 5667 | Stechelberg | Sigriswil | 2017 |  |
+| 5668 | Hinderi Richisalp | Oberwil im Simmental | 2017 |  |
+| 5669 | Nidermatti | Oberwil im Simmental | 2017 |  |
+| 5670 | Chilchflue | Diemtigen | 2017 |  |
+| 5672 | Alplige | Oberwil im Simmental | 2017 |  |
+| 5673 | Äbi | Boltigen | 2017 |  |
+| 5675 | Geissegg | Diemtigen | 2017 |  |
+| 5677 | Hinderstocke | Erlenbach im Simmental | 2017 |  |
+| 5678 | Baachegg | Därstetten | 2017 |  |
+| 5680 | Grabe | Diemtigen | 2017 |  |
+| 5681 | Ramsli | Oberwil im Simmental | 2017 |  |
+| 5683 | Waldersmoos | Boltigen | 2017 |  |
+| 5684 | Stierehütte | Därstetten | 2017 |  |
+| 5685 | Gmeinewänge | Schangnau | 2017 |  |
+| 5688 | Gürtschi | Boltigen | 2017 |  |
+| 5691 | Rüdli | Därstetten | 2017 |  |
+| 5693 | Abendmatte | Diemtigen | 2017 |  |
+| 5694 | Chatz u Mus | Därstetten | 2017 |  |
+| 5695 | Undergestele | Diemtigen | 2017 |  |
+| 5697 | Nessli | Diemtigen | 2017 |  |
+| 5698 | Mursbrunne | Oberwil im Simmental | 2017 |  |
+| 5700 | Chasseral | Cormoret, Nods | 2010 |  |
+| 5703 | Tubelfärrich | Diemtigen | 2017 |  |
+| 5704 | Bottigen | Boltigen | 2017 |  |
+| 5705 | Gurbsbach | Diemtigen | 2017 |  |
+| 5707 | Schnägge | Oberwil im Simmental | 2017 |  |
+| 5708 | Heubergtürli | Oberwil im Simmental | 2017 |  |
+| 5709 | Grueholz | Boltigen | 2017 |  |
+| 5710 | Wyssebachgrabe | Oberwil im Simmental | 2017 |  |
+| 5711 | Unders Chirgeli | Diemtigen | 2017 |  |
+| 5713 | Bärgli | Boltigen | 2017 |  |
+| 5714 | Houete | Diemtigen | 2017 |  |
+| 5716 | Oberried | Boltigen | 2017 |  |
+| 5718 | Flüeschwand | Diemtigen | 2017 |  |
+| 5719 | Schlatti | Diemtigen | 2017 |  |
+| 5720 | Cheibehore | Erlenbach im Simmental | 2017 |  |
+| 5722 | Buechi | Diemtigen | 2017 |  |
+| 5725 | Eselacher | Erlenbach im Simmental | 2017 |  |
+| 5728 | Stuel | Erlenbach im Simmental | 2017 |  |
+| 5729 | Schwarzeflüö | Meiringen | 2017 |  |
+| 5730 | Waldriedweideni | Oberwil im Simmental | 2017 |  |
+| 5731 | Talallmi | Erlenbach im Simmental | 2017 |  |
+| 5732 | Sunnhalte | Därstetten | 2017 |  |
+| 5733 | Wanne | Oberwil im Simmental | 2017 |  |
+| 5734 | Simmenegg | Boltigen | 2017 |  |
+| 5735 | Bodenacher | Oberwil im Simmental | 2017 |  |
+| 5736 | Vorders Bärgli | Diemtigen | 2017 |  |
+| 5737 | Betelegg | Boltigen | 2017 |  |
+| 5738 | Allmi | Erlenbach im Simmental | 2017 |  |
+| 5739 | Rämesgrabe | Oberwil im Simmental | 2017 |  |
+| 5744 | Schwendi | Oberwil im Simmental | 2017 |  |
+| 5745 | Enetgrabe | Diemtigen | 2017 |  |
+| 5746 | Houete | Diemtigen | 2017 |  |
+| 5749 | Underi Schüpfen | Boltigen | 2017 |  |
+| 5750 | Stockefeld | Erlenbach im Simmental | 2017 |  |
+| 5752 | Talallmi | Erlenbach im Simmental | 2017 |  |
+| 5753 | Obers Chemmeriloch | Schangnau | 2017 |  |
+| 5755 | Flüeli | Därstetten | 2017 |  |
+| 5757 | Chrützbüel | Oberwil im Simmental | 2017 |  |
+| 5758 | Hürliwald | Därstetten | 2017 |  |
+| 5762 | Dähli | Diemtigen | 2017 |  |
+| 5763 | Aspi | Därstetten | 2017 |  |
+| 5764 | Schönbüel | Diemtigen | 2017 |  |
+| 5767 | Im Bode | Sigriswil | 2017 |  |
+| 5768 | Blasi | Gündlischwand | 2017 |  |
+| 5769 | Grossdorf | Erlenbach im Simmental | 2017 |  |
+| 5770 | Tschugge | Diemtigen | 2017 |  |
+| 5771 | Eggi | Zweisimmen | 2017 |  |
+| 5772 | Bäderberg | Boltigen | 2017 |  |
+| 5774 | Im undren Loichbiel | Grindelwald | 2017 |  |
+| 5775 | Bim Sprung | Innertkirchen | 2017 |  |
+| 5776 | Gridmad | Innertkirchen | 2017 |  |
+| 5778 | La Rochalle | Plateau de Diesse | 2017 |  |
+| 5779 | Tierberg | Adelboden | 2017 |  |
+| 5780 | Spillmatten | Grindelwald | 2017 |  |
+| 5781 | Brüch | Lauterbrunnen | 2017 |  |
+| 5782 | Wyssematti | Frutigen | 2017 |  |
+| 5783 | Senggi | Zweisimmen | 2017 |  |
+| 5784 | Zitbode | Boltigen | 2017 |  |
+| 5785 | Stierewang | Kandersteg | 2017 |  |
+| 5786 | Höreli | Frutigen | 2017 |  |
+| 5787 | Mittelberg | Saxeten | 2017 |  |
+| 5788 | Flue | Boltigen | 2017 |  |
+| 5789 | Staldeweid | Lenk | 2017 |  |
+| 5790 | Roneweid | Diemtigen | 2017 |  |
+| 5792 | Stutz | Lenk | 2017 |  |
+| 5793 | Alpenrosenhubel | Brienz | 2017 |  |
+| 5796 | Ober Müncheberg | Boltigen | 2017 |  |
+| 5797 | Tossen | Hasliberg, Innertkirchen | 2017 |  |
+| 5799 | Gummla | Oberried am Brienzersee | 2017 |  |
+| 5800 | Libige | Kandergrund, Kandersteg | 2017 |  |
+| 5801 | Mülischüpfi | Gsteig | 2017 |  |
+| 5802 | Baumgarten | Hasliberg | 2017 |  |
+| 5803 | Dachbode | St. Stephan | 2017 |  |
+| 5805 | Gstüssi | Saanen | 2017 |  |
+| 5806 | Leiti | Hasliberg | 2017 |  |
+| 5807 | Geishalti | Grindelwald | 2017 |  |
+| 5808 | Bödeli | Beatenberg | 2017 |  |
+| 5810 | Hasli | Saanen | 2017 |  |
+| 5811 | Underenegg | Boltigen | 2017 |  |
+| 5812 | Riedbode | Zweisimmen | 2017 |  |
+| 5813 | Undere Giesene | Kandergrund | 2017 |  |
+| 5814 | Seiberg | Saanen | 2017 |  |
+| 5815 | Erle | St. Stephan | 2017 |  |
+| 5817 | Nüschlete | Boltigen | 2017 |  |
+| 5819 | Galgebüel | Zweisimmen | 2017 |  |
+| 5820 | Gridi | Gsteig | 2017 |  |
+| 5821 | Weid | Grindelwald | 2017 |  |
+| 5822 | Mattis Vorschess | Saanen | 2017 |  |
+| 5823 | Obere Schindelweg | Boltigen, Zweisimmen | 2017 |  |
+| 5824 | Reidige | Boltigen | 2017 |  |
+| 5825 | Einewang | Brienz | 2017 |  |
+| 5827 | Underi Trogsite | Boltigen | 2017 |  |
+| 5828 | Senggi | Kandergrund | 2017 |  |
+| 5830 | Bi de Hörelene | Kandergrund | 2017 |  |
+| 5831 | Sackli | Frutigen | 2017 |  |
+| 5832 | Schnitte | Frutigen | 2017 |  |
+| 5833 | Schrind | Grindelwald | 2017 |  |
+| 5834 | Wilde Bode | Saanen | 2017 |  |
+| 5835 | Rittmal | Saanen | 2017 |  |
+| 5836 | Port | Boltigen | 2017 |  |
+| 5837 | Tschärzis | Gsteig | 2017 |  |
+| 5840 | Ischboden | Grindelwald | 2017 |  |
+| 5841 | Spycheren | Oberried am Brienzersee | 2017 |  |
+| 5842 | Stockiweideni | Boltigen | 2017 |  |
+| 5843 | Am Undere Bluttlig | St. Stephan | 2017 |  |
+| 5844 | In de Brenden | Lenk | 2017 |  |
+| 5846 | Obers Dürri | Saanen | 2017 |  |
+| 5847 | Rote Wang | Innertkirchen | 2017 |  |
+| 5850 | Rotschalp | Brienz | 2017 |  |
+| 5852 | Eggeschwand | Kandersteg | 2017 |  |
+| 5853 | Horlaui | Innertkirchen | 2017 |  |
+| 5856 | Loos | Boltigen | 2017 |  |
+| 5857 | Tristli | Kandergrund | 2017 |  |
+| 5858 | Stotzweid | Grindelwald | 2017 |  |
+| 5859 | Mülisteine | Saanen | 2017 |  |
+| 5860 | Chüewengleni | Kandergrund | 2017 |  |
+| 5861 | Ällgäuli | Habkern | 2017 |  |
+| 5863 | Undere Stafel | Schattenhalb | 2017 |  |
+| 5864 | Schluechtschwand | Hasliberg | 2017 |  |
+| 5865 | Bärgli | Lenk | 2017 |  |
+| 5867 | Vordere Walop | Boltigen | 2017 |  |
+| 5868 | Schatthore | Lenk | 2017 |  |
+| 5869 | Halten | Saanen | 2017 |  |
+| 5871 | Färmel | St. Stephan | 2017 |  |
+| 5874 | Inneri Meri | Kandersteg | 2017 |  |
+| 5875 | Schlündi | Boltigen | 2017 |  |
+| 5876 | Bruchgeerenallmi | Diemtigen | 2017 |  |
+| 5877 | Saass | Hasliberg | 2017 |  |
+| 5878 | Schafweidli | Lenk | 2017 |  |
+| 5879 | Fürholz | Saanen | 2017 |  |
+| 5881 | Obers Holaas | Zweisimmen | 2017 |  |
+| 5883 | Gibel | Saanen | 2017 |  |
+| 5884 | Moosläger | Boltigen | 2017 |  |
+| 5885 | Rotschalp | Brienz | 2017 |  |
+| 5886 | Winteregg | Därstetten | 2017 |  |
+| 5888 | Mülleners Vorschess | Saanen | 2017 |  |
+| 5889 | Ischlag | Zweisimmen | 2017 |  |
+| 5891 | Stutz | Lenk | 2017 |  |
+| 5892 | Rossiweid | Erlenbach im Simmental | 2017 |  |
+| 5893 | Nüwenegg | St. Stephan | 2017 |  |
+| 5894 | Trütharts Vorschess | Saanen | 2017 |  |
+| 5895 | Uf der Egge | Lenk | 2017 |  |
+| 5899 | Remissere | Saanen | 2017 |  |
+| 5900 | Reeji | Gsteig | 2017 |  |
+| 5902 | Undere Stutz | Saanen | 2017 |  |
+| 5903 | Unders Dürri | Saanen | 2017 |  |
+| 5904 | Louene | Aeschi bei Spiez | 2017 |  |
+| 5907 | Ufem Port | Lenk | 2017 |  |
+| 5908 | Loch | Lauenen | 2017 |  |
+| 5909 | Roti Vorschess | Saanen | 2017 |  |
+| 5912 | Schwand | Lenk | 2017 |  |
+| 5913 | Oberhiisri | Hasliberg | 2017 |  |
+| 5914 | Oberriedallmi | Zweisimmen | 2017 |  |
+| 5915 | Honegg | Zweisimmen | 2017 |  |
+| 5918 | Äbnet | Boltigen | 2017 |  |
+| 5921 | Röhrli | St. Stephan | 2017 |  |
+| 5927 | Staldi | Hasliberg | 2017 |  |
+| 5928 | Bi de Hörelene | Kandergrund | 2017 |  |
+| 5931 | Winteregg | Boltigen | 2017 |  |
+| 5933 | Bleikiwald | Interlaken | 2017 |  |
+| 5934 | Hemlige | Kandergrund | 2017 |  |
+| 5936 | Underberg | Diemtigen | 2017 |  |
+| 5940 | Mülbe | Biel/Bienne | 2017 |  |
+| 5941 | Egereschwand | Adelboden | 2017 |  |
+| 5943 | Rügge | St. Stephan | 2017 |  |
+| 5946 | Voregg | Boltigen | 2017 |  |
+| 5948 | Ratelsmeder | Frutigen | 2017 |  |
+| 5952 | Gmürsweid | Saanen | 2017 |  |
+| 5955 | Wannegg | Adelboden | 2017 |  |
+| 5957 | Mederalp | Lauterbrunnen | 2017 |  |
+| 5958 | Marchgrabe | Frutigen | 2017 |  |
+| 5963 | Schneitböde | Kandersteg | 2017 |  |
+| 5972 | Leiteri | Boltigen | 2017 |  |
+| 5974 | Underflösch | Lenk | 2017 |  |
+| 5975 | Bleiki | Saanen | 2017 |  |
+| 5977 | Grüebli | Saanen | 2017 |  |
+| 5978 | Äbnet | Boltigen | 2017 |  |
+| 5981 | Brichli | Niederried bei Interlaken | 2017 |  |
+| 5984 | Falksmatte | Lauenen | 2017 |  |
+| 5985 | Weng | Iseltwald | 2017 |  |
+| 5988 | Wysstanne | Hasliberg | 2017 |  |
+| 5989 | Saxeten | Saxeten | 2017 |  |
+| 12000 | Ufem Ried | St. Stephan | 2017 |  |
+| 12004 | Sunneli | Saanen | 2017 |  |
+| 12005 | Im Spis | Lenk | 2017 |  |
+| 12006 | Indere Brand | Lenk | 2017 |  |
+| 12010 | Horemeder | Lenk | 2017 |  |
+| 12012 | Birchegg | Hasliberg | 2017 |  |
+| 12016 | Bleikestafel | Lenk | 2017 |  |
+| 12018 | Bättenalpburg | Iseltwald | 2017 |  |
+| 12019 | Sträbhalte | Boltigen | 2017 |  |
+| 12023 | Bluttliggrabe | St. Stephan | 2017 |  |
+| 12024 | Burgbüel | Lenk | 2017 |  |
+| 12025 | Heimersmad | Zweisimmen | 2017 |  |
+| 12027 | Oppersgaden | Hasliberg | 2017 |  |
+| 12031 | Olde | Gsteig | 2017 |  |
+| 12033 | Uf de Pörtlene | Adelboden | 2017 |  |
+| 12036 | Grabe | Boltigen | 2017 |  |
+| 12038 | Heimweid | Lauenen | 2017 |  |
+| 12039 | Twing | Hasliberg | 2017 |  |
+| 12043 | Städla | Niederried bei Interlaken | 2017 |  |
+| 12044 | Im Land | Schwanden bei Brienz | 2017 |  |
+| 12045 | Klein Weissenbach | Boltigen | 2017 |  |
+| 12046 | Gschwend | St. Stephan | 2017 |  |
+| 12048 | Im Hore | Adelboden | 2017 |  |
+| 12049 | Anggistalden | Grindelwald | 2017 |  |
+| 12050 | Sumeli | Saanen | 2017 |  |
+| 12054 | Ausser Schwand | Adelboden | 2017 |  |
+| 12055 | Örtlimatt | Leissigen | 2017 |  |
+| 12057 | Riedisegg | Grindelwald | 2017 |  |
+| 12059 | Port | Boltigen | 2017 |  |
+| 12061 | Hofstatt | Lauterbrunnen | 2017 |  |
+| 12062 | Metschwaldweid | Lenk | 2017 |  |
+| 12064 | Brunniweid | Grindelwald | 2017 |  |
+| 12069 | Vorsass | Lauenen | 2017 |  |
+| 12070 | Tristli | Frutigen | 2017 |  |
+| 12071 | Hochstalden | Frutigen | 2017 |  |
+| 12072 | Spitzebüel | Boltigen | 2017 |  |
+| 12073 | Mad | Zweisimmen | 2017 |  |
+| 12074 | Chumenegg | Frutigen | 2017 |  |
+| 12076 | Biitiflüö | Hasliberg | 2017 |  |
+| 12078 | Stockweid | Frutigen | 2017 |  |
+| 12079 | Schlafeggbergli | Kandergrund | 2017 |  |
+| 12080 | Underi Balme | Kandergrund | 2017 |  |
+| 12082 | Hobiel | Innertkirchen | 2017 |  |
+| 12083 | Zimmerböde | Boltigen | 2017 |  |
+| 12084 | Mannried | Zweisimmen | 2017 |  |
+| 12089 | Harderkulm | Unterseen | 2017 |  |
+| 12094 | Rossweidli | Lauenen | 2017 |  |
+| 12097 | Innere Schüdelegrabe | Gsteig | 2017 |  |
+| 12098 | Tal | Frutigen | 2017 |  |
+| 12101 | Schwendi | Hasliberg | 2017 |  |
+| 12112 | Oberegg | Hasliberg | 2017 |  |
+| 12122 | Buechholz | Reichenbach im Kandertal | 2017 |  |
+| 12126 | Unter Schutz | Brienz | 2017 |  |
+| 12127 | Tschore | Saanen | 2017 |  |
+| 12128 | Schwarzeflüö | Hasliberg | 2017 |  |
+| 12133 | Egge | Lenk | 2017 |  |
+| 12134 | Pfingstegg | Grindelwald | 2017 |  |
+| 12138 | Buechli | Münsingen, Wichtrach | 2017 |  |
+| 12140 | Egerleweid | Adelboden | 2017 |  |
+| 12150 | Bützi | Lauenen | 2017 |  |
+| 12153 | Acherli | Oberried am Brienzersee | 2017 |  |
+| 12158 | Fangmatte | Lauenen | 2017 |  |
+| 12161 | Egg | Gsteig | 2017 |  |
+| 12163 | Leiteri | Boltigen | 2017 |  |
+| 12164 | Under der Flüö | Grindelwald | 2017 |  |
+| 12165 | Port | Lenk | 2017 |  |
+| 12171 | Usserfeld | Saxeten | 2017 |  |
+| 12176 | Husmatta | Oberried am Brienzersee | 2017 |  |
+| 12177 | Richige Weid | Frutigen | 2017 |  |
+| 12180 | Dörfli | Reichenbach im Kandertal | 2017 |  |
+| 12183 | Zälg | Frutigen | 2017 |  |
+| 12184 | Glawematte | Gsteig | 2017 |  |
+| 12185 | Zwüschebäch | Frutigen | 2017 |  |
+| 12188 | Uf der Seeflue | Lenk | 2017 |  |
+| 12194 | Sulwald | Lauterbrunnen | 2017 |  |
+| 12196 | Ratelsgrabe | Frutigen | 2017 |  |
+| 12198 | Wassoltregg | St. Stephan | 2017 |  |
+| 12202 | Därnisflüö | Hasliberg | 2017 |  |
+| 12203 | Blätzli | Saanen | 2017 |  |
+| 12204 | Zügegg | Wilderswil | 2017 |  |
+| 12208 | Schlegeli | Adelboden | 2017 |  |
+| 12211 | Ussers Saali | Gsteig | 2017 |  |
+| 12217 | Farneren | Brienzwiler | 2017 |  |
+| 12218 | Feldmatt | Münsingen | 2017 |  |
+| 12220 | Holiebi | Zweisimmen | 2017 |  |
+| 12225 | Schwarzeflüö | Hasliberg | 2017 |  |
+| 12226 | Tal | Brienz | 2017 |  |
+| 12227 | Alpweg | Lauterbrunnen | 2017 |  |
+| 12228 | Schonegg | Saxeten | 2017 |  |
+| 12234 | Uf Egg | Wilderswil | 2017 |  |
+| 12238 | Chäle | Saanen | 2017 |  |
+| 12241 | Schadauli | Lenk | 2017 |  |
+| 12249 | Raufmatte | Adelboden | 2017 |  |
+| 12250 | Oppersgaden | Hasliberg | 2017 |  |
+| 12253 | Landgrichtsweid | Adelboden | 2017 |  |
+| 12255 | Schore | Beatenberg | 2017 |  |
+| 12259 | Erle | Gsteig | 2017 |  |
+| 12261 | Riggisberg | Riggisberg | 2017 |  |
+| 12263 | Grundacher | Münsingen | 2017 |  |
+| 12264 | Ägerdi | Schwanden bei Brienz | 2017 |  |
+| 12267 | Egereschwand | Adelboden | 2017 |  |
+| 12275 | Brüggwald | Ringgenberg | 2017 |  |
+| 12278 | Im Cheer | Reichenbach im Kandertal | 2017 |  |
+| 12281 | Inneri Tüüffi | Lauenen | 2017 |  |
+| 12284 | Faltsche | Gsteigwiler | 2017 |  |
+| 12285 | Cheisten | Innertkirchen | 2017 |  |
+| 12288 | Trüthartsweid | Lenk | 2017 |  |
+| 12290 | Biel | Oberried am Brienzersee | 2017 |  |
+| 12291 | Moosrain | Ringgenberg | 2017 |  |
+| 12294 | A der Halte | Adelboden | 2017 |  |
+| 12295 | Milimatta | Grindelwald | 2017 |  |
+| 12298 | Urseni | Hasliberg | 2017 |  |
+| 12305 | In Matten | Grindelwald | 2017 |  |
+| 12306 | Schlüöcht | Hasliberg | 2017 |  |
+| 12311 | Wyler Sunnsyten | Innertkirchen | 2017 |  |
+| 12319 | Bürteli | Reichenbach im Kandertal | 2017 |  |
+| 12328 | Rotmoos | Grindelwald | 2017 |  |
+| 12329 | Gertschesvorschess | Gsteig | 2017 |  |
+| 12330 | Geeren | Brienz | 2017 |  |
+| 12331 | Schwendi | Frutigen | 2017 |  |
+| 12360 | Minachri | Oberried am Brienzersee | 2017 |  |
+| 12404 | Graben | Riggisberg | 2017 |  |
+| 12406 | Ebligen | Oberried am Brienzersee | 2017 |  |
+| 12438 | Bergacher | Freimettigen | 2017 |  |
+| 12889 | Brääch | Brienzwiler, Meiringen | 2017 |  |
+| 12962 | Gürmschi | Reichenbach im Kandertal | 2017 |  |
+| 12964 | Hohwang | Kandersteg | 2017 |  |
+| 12965 | Pâturage du Raimeux | Crémines | 2017 |  |
+| 12966 | Les Coperies | Orvin | 2017 |  |
+| 12967 | Les Ordons | Court | 2017 |  |
+| 12968 | Malvaux | Tavannes | 2017 |  |
+| 12969 | Rosslaueni | Kandergrund | 2017 |  |
+| 12970 | Lengeberg | Reutigen | 2017 |  |
+| 12971 | Bergerie de Chavanney | Court | 2017 |  |
+| 12973 | Seeberg | Guggisberg | 2017 |  |
+| 12975 | La Sceut | Sonvilier | 2017 |  |
+| 12977 | Piémont | Courtelary | 2017 |  |
+| 12978 | Le Brahon | Tavannes | 2017 |  |
+| 12979 | Obers Chirgeli | Diemtigen | 2017 |  |
+| 12980 | Blanc Crêt | Cortébert | 2017 |  |
+| 12982 | Le Graben | Sonceboz-Sombeval | 2017 |  |
+| 12983 | La Cornette | Saint-Imier, Villeret | 2017 |  |
+| 12984 | Rengg | Reichenbach im Kandertal | 2017 |  |
+| 12985 | Fin de Chenaux | Plateau de Diesse | 2017 |  |
+| 12988 | Le Pendant | Sonceboz-Sombeval | 2017 |  |
+| 12989 | Flüeberg | Därstetten | 2017 |  |
+| 12990 | Fromberg | Reichenbach im Kandertal | 2017 |  |
+| 12991 | Tschingel | Reichenbach im Kandertal | 2017 |  |
+| 12993 | Hengst | Rüschegg | 2017 |  |
+| 12994 | Bündiegg | Reichenbach im Kandertal | 2017 |  |
+| 12995 | Chamalle | Péry-La Heutte | 2017 |  |
+| 12996 | La Côte | Plateau de Diesse | 2017 |  |
+| 12998 | Pâturage de la Montagne | Romont, Sauge | 2017 |  |
+| 12999 | Marchstei | Schelten | 2017 |  |
+| 13000 | Le Tacon | Valbirse | 2017 |  |
+| 13001 | Ritzbode | Guggisberg | 2017 |  |
+| 13002 | Balme | Kandersteg | 2017 |  |
+| 13003 | Au Saraigne | Sauge | 2017 |  |
+| 13004 | Chirschigrabe | Blumenstein | 2017 |  |
+| 13005 | Pâturage Dessous | Grandval | 2017 |  |
+| 13006 | La Heutte | Péry-La Heutte | 2017 |  |
+| 13011 | Graitery | Court | 2017 |  |
+| 13012 | Côte des Sauces | Saicourt | 2017 |  |
+| 13013 | Undere Gumpel | Reichenbach im Kandertal | 2017 |  |
+| 13014 | Les Frasses | Villeret | 2017 |  |
+| 13016 | Renggpass | Reichenbach im Kandertal | 2017 |  |
+| 13017 | Pâturage Dessus | Grandval | 2017 |  |
+| 13018 | Les Maisonettes | Belprahon | 2017 |  |
+| 13019 | Mét. de la Werdtberg | Péry-La Heutte | 2017 |  |
+| 13022 | Mürder | Guggisberg | 2017 |  |
+| 13023 | Plain de Prélay | Saicourt | 2017 |  |
+| 13024 | Gütschnessli | Reichenbach im Kandertal | 2017 |  |
+| 13025 | Pâturage sur l’Envers | Sauge | 2017 |  |
+| 13027 | Oberi Lauene | Kandergrund | 2017 |  |
+| 13028 | Pré Guérin | Grandval | 2017 |  |
+| 13029 | Graitery | Court | 2017 |  |
+| 13030 | Les Golats | Moutier | 2017 |  |
+| 13031 | Le Raimeux | Roches | 2017 |  |
+| 13032 | Pâturage Dessous | Grandval | 2017 |  |
+| 13034 | Furggi | Reichenbach im Kandertal | 2017 |  |
+| 13035 | Stockweid | Frutigen | 2017 |  |
+| 13036 | Underburg | Reichenbach im Kandertal | 2017 |  |
+| 13037 | Chrindi | Reutigen | 2017 |  |
+| 13039 | Mét. de la Werdtberg | Péry-La Heutte | 2017 |  |
+| 13040 | Pâturage de Droit | Tramelan | 2017 |  |
+| 13041 | Eggmatti | Reichenbach im Kandertal | 2017 |  |
+| 13042 | Crêt sor Neuchâtel | Orvin | 2017 |  |
+| 13043 | Wandgrabe | Seehof | 2017 |  |
+| 13045 | Montoz | Péry-La Heutte | 2017 |  |
+| 13046 | Dos les Creux | Reconvilier | 2017 |  |
+| 13047 | Pâturage aux Bœufs | Saicourt | 2017 |  |
+| 13048 | Jäggeli | Guggisberg | 2017 |  |
+| 13049 | Ryharts | Kandersteg | 2017 |  |
+| 13050 | Usserhorn | Kandergrund | 2017 |  |
+| 13052 | Envers des Convers | Renan | 2017 |  |
+| 13053 | La Ragie | Orvin | 2017 |  |
+| 13054 | Pâturage du Bas | Petit-Val | 2017 |  |
+| 13056 | Schildbergli | Guggisberg | 2017 |  |
+| 13059 | Mutz | Reichenbach im Kandertal | 2017 |  |
+| 13061 | Chatzehubel | Adelboden | 2017 |  |
+| 13062 | La Bergerie | Perrefitte | 2017 |  |
+| 13063 | Les Joux | Belprahon | 2017 |  |
+| 13064 | Hundsgrabe | Adelboden | 2017 |  |
+| 13065 | Prés Fleurets | Belprahon | 2017 |  |
+| 13066 | Pfaffli | Erlenbach im Simmental | 2017 |  |
+| 13067 | Oberi Milke | Guggisberg | 2017 |  |
+| 13069 | Schindlere | Reichenbach im Kandertal | 2017 |  |
+| 13071 | Höri | Reichenbach im Kandertal | 2017 |  |
+| 13077 | Hahnenmoos | Adelboden | 2017 |  |
+| 13079 | Glütsch | Reichenbach im Kandertal | 2017 |  |
+| 13086 | Chaluet | Court | 2017 |  |
+| 13087 | La Tuilerie | Sonvilier | 2017 |  |
+| 13088 | Rieder | Sauge | 2017 |  |
+| 13092 | La Bergerie | Perrefitte | 2017 |  |
+| 13093 | En Sonchal | Crémines | 2017 |  |
+| 13100 | Oberi Matte | Boltigen, Zweisimmen | 2017 |  |
+| 13102 | Les Ersattes | Perrefitte | 2017 |  |
+| 13103 | Hinderhus | Schelten | 2017 |  |
+| 13105 | Pâturage Communal | Romont | 2017 |  |
+| 13111 | Muelte | Schelten | 2017 |  |
+| 13117 | Les Places | Mont-Tramelan | 2017 |  |
+| 13118 | Ladholz | Frutigen | 2017 |  |
+| 13123 | Le Trondai | Roches | 2017 |  |
+| 13128 | La Tuilerie | Cormoret, Villeret | 2017 |  |
+| 13131 | Uf Rinters | Kandergrund | 2017 |  |
+| 13145 | Fromberg | Reichenbach im Kandertal | 2017 |  |
+| 13156 | Pâturage de la Côte | Villeret | 2017 |  |
+| 13162 | Bulle | Plateau de Diesse | 2017 |  |
+| 13163 | Zun | Ringgenberg | 2017 |  |
+| 13167 | Golat | Sorvilier | 2017 |  |
+| 13189 | Combe Vaulare | Sauge | 2017 |  |
+| 13198 | Sombeval | Sonceboz-Sombeval | 2017 |  |
+| 13201 | Mont Bijou | Twann-Tüscherz | 2017 |  |
+| 13202 | Gumme | Rumisberg | 2017 |  |
+| 13208 | Mittleri Hell | Seehof | 2017 |  |
+| 13220 | Lochacher | Moosseedorf, Münchenbuchsee | 2017 |  |
+| 13224 | Chatzehubel | Adelboden | 2017 |  |
+| 13266 | Hoschbach | Walkringen | 2017 |  |
+| 13270 | Ober Langenegg | Langnau im Emmental | 2017 |  |
+| 13275 | Äntscherz | Tschugg | 2017 |  |
+| 13277 | Burghubel | Walperswil | 2017 |  |
+| 13283 | Mittlere Breitebode | Trub | 2017 |  |
+| 13284 | Chräbsloch | Krauchthal | 2017 |  |
+| 13285 | Hoschbach | Walkringen | 2017 |  |
+| 13286 | Blaseflue | Signau | 2017 |  |
+|  | Kanton Luzern |  |  |  |
+| 4800 | Bachtalen | Schongau | 2010 |  |
+| 4801 | Bonsbrig | Dagmersellen | 2010 |  |
+| 4807 | Stuck | Weggis | 2010 |  |
+| 4809 | Bränte | Ruswil | 2010 |  |
+| 4812 | Buechen | Weggis | 2010 |  |
+| 4816 | Heiligchrüz | Weggis | 2010 |  |
+| 4817 | Würzenstock | Vitznau | 2010 |  |
+| 4818 | Unterstetten | Vitznau | 2010 |  |
+| 4819 | Chestenenweid | Weggis | 2010 |  |
+| 4820 | Dossen | Vitznau | 2010 |  |
+| 4824 | Träbel | Romoos | 2010 |  |
+| 4829 | Gäbetswil | Vitznau | 2010 |  |
+| 4830 | Chriesbaumberg | Vitznau | 2010 |  |
+| 4832 | Mülistutz | Romoos | 2010 |  |
+| 4834 | Mittel Grämse | Romoos | 2010 |  |
+| 4835 | Mülistutz | Romoos | 2010 |  |
+| 4838 | Märis | Vitznau | 2010 |  |
+| 4841 | Laui | Hasle | 2010 |  |
+| 4842 | Farneren | Schüpfheim | 2010 |  |
+| 4847 | Chäslistetten | Hasle | 2010 |  |
+| 4851 | Hurbelen | Flühli | 2010 |  |
+| 4855 | Chragen | Flühli | 2010 |  |
+| 4856 | Tällen | Flühli | 2010 |  |
+| 4857 | Ober Gummen | Flühli | 2010 |  |
+| 4858 | Bodenhütten | Flühli | 2010 |  |
+| 4861 | Böli | Flühli | 2010 |  |
+| 4862 | Chlus | Flühli | 2010 |  |
+| 4864 | Unter Wisstannen | Flühli | 2010 |  |
+| 4866 | Ober Wisstannen | Flühli | 2010 |  |
+| 4867 | Achs | Flühli | 2010 |  |
+| 4870 | Napf | Luthern | 2010 |  |
+| 4871 | Napf | Hergiswil bei Willisau, Luthern, Romoos | 2010 |  |
+|  | Kanton Uri |  |  |  |
+| 10012 | Weid | Seelisberg | 2010 |  |
+| 10025 | Hell | Sisikon | 2010 |  |
+| 10028 | Ober Axen | Flüelen | 2010 |  |
+| 10033 | Ober Bärchi | Isenthal | 2010 |  |
+| 10035 | Sulz | Spiringen | 2010 |  |
+| 10038 | Rophaien | Flüelen, Sisikon | 2010 | 2017 |
+| 10042 | Gross Zug | Isenthal | 2017 |  |
+| 10043 | Tannegg | Isenthal | 2010 |  |
+| 10045 | Hinter Wissenboden | Bürglen | 2010 | 2017 |
+| 10046 | Windgällen | Isenthal | 2010 | 2017 |
+| 10048 | Unter Weid | Altdorf | 2010 |  |
+| 10049 | Hinter Wissenboden | Spiringen | 2010 | 2017 |
+| 10050 | Vorder Wissenboden | Bürglen | 2010 |  |
+| 10056 | Hüenderegg | Bürglen | 2010 | 2017 |
+| 10059 | Chäserberg | Altdorf | 2010 |  |
+| 10060 | Fruttwald | Bürglen | 2010 |  |
+| 10061 | Schartihöreli | Isenthal | 2010 |  |
+| 10068 | Gietisflue | Isenthal | 2010 | 2017 |
+| 10072 | Läcki | Spiringen | 2017 |  |
+| 10074 | Obflüeweid | Spiringen | 2010 |  |
+| 10082 | Sidenplangg | Spiringen | 2010 |  |
+| 10086 | Rosegg | Isenthal | 2010 | 2017 |
+| 10105 | Gorplanggen | Spiringen | 2010 |  |
+| 10107 | Sassigrat | Isenthal | 2010 | 2017 |
+| 10117 | Butzlichöpf | Unterschächen | 2010 | 2017 |
+| 10118 | Trudelingen | Bürglen | 2010 |  |
+| 10124 | Wilischwand | Spiringen | 2010 |  |
+| 10127 | Schiffnossen | Unterschächen | 2017 |  |
+| 10134 | Platti | Bürglen | 2010 |  |
+| 10138 | Biwaldalp | Isenthal | 2010 | 2017 |
+| 10141 | In den Arven | Unterschächen | 2010 | 2017 |
+| 10150 | Hangbaum | Isenthal | 2017 |  |
+| 10151 | Spälten | Attinghausen | 2010 |  |
+| 10155 | Wettmatt | Attinghausen | 2010 |  |
+| 10156 | Ribi | Attinghausen | 2010 |  |
+| 10157 | Gross Pfaffen | Seedorf | 2010 |  |
+| 10167 | Rossboden | Attinghausen | 2010 |  |
+| 10168 | Gampelen | Unterschächen | 2010 |  |
+| 10171 | Usser Siten | Unterschächen | 2010 |  |
+| 10173 | Hol | Attinghausen | 2010 |  |
+| 10178 | Hinteren Bänder | Erstfeld | 2010 |  |
+| 10181 | Rüteli | Erstfeld | 2010 |  |
+| 10182 | Oberberg | Erstfeld | 2010 |  |
+| 10185 | Hinteren Bänder | Erstfeld | 2010 |  |
+| 10186 | Frutt | Erstfeld | 2010 |  |
+| 10192 | Gumi | Attinghausen | 2010 | 2017 |
+| 10195 | Elmenstein | Attinghausen | 2017 |  |
+| 10197 | Höch Flue | Attinghausen | 2010 |  |
+| 10201 | Waldegg | Attinghausen | 2010 |  |
+| 10202 | Gross Planggen | Attinghausen | 2010 |  |
+| 10211 | Seechälen | Silenen | 2010 |  |
+| 10212 | Fryetal | Silenen | 2010 |  |
+| 10232 | Chüenossen | Wassen | 2010 |  |
+| 10233 | Rieter | Wassen | 2010 |  |
+| 10234 | Langsimatten | Wassen | 2010 |  |
+| 10237 | Planggen | Wassen | 2010 |  |
+| 10240 | Geren | Wassen | 2010 |  |
+| 10253 | Börtli | Göschenen | 2010 |  |
+| 10254 | Oberer Nätschen | Andermatt | 2010 |  |
+| 10256 | Unterer Nätschen | Andermatt | 2010 |  |
+| 10258 | Mettlen | Andermatt | 2010 |  |
+| 10259 | Gspender | Hospental | 2010 |  |
+| 10262 | Laui | Realp | 2010 |  |
+| 10264 | Joggenen | Realp | 2010 |  |
+| 10265 | Börtli | Realp | 2010 |  |
+| 10267 | Haltenen | Seelisberg | 2010 |  |
+| 10268 | Bol | Seelisberg | 2010 |  |
+| 10272 | Hinter Bergli | Seelisberg | 2010 |  |
+| 10275 | Gartli | Bauen | 2010 |  |
+| 10279 | Baberg | Isenthal | 2010 |  |
+| 10283 | Bärchi | Isenthal | 2010 |  |
+| 10286 | Gandi | Isenthal | 2010 | 2017 |
+| 10288 | Zur Gand | Bürglen | 2010 |  |
+| 10289 | Gletti | Spiringen | 2010 |  |
+| 10290 | Oberen Hütten | Spiringen | 2010 | 2017 |
+| 10293 | Geissegg | Isenthal | 2010 |  |
+| 10295 | Chalberegg | Isenthal | 2010 | 2017 |
+| 10297 | Eggbergen | Altdorf | 2010 |  |
+| 10303 | Wandelen | Isenthal | 2010 |  |
+| 10308 | Hinteren Hütten | Spiringen | 2010 | 2017 |
+| 10315 | Ligmanig | Bürglen | 2010 |  |
+| 10327 | Horlachen | Isenthal | 2010 |  |
+| 10338 | Stein | Bürglen | 2010 | 2017 |
+| 10339 | Chessel | Bürglen | 2010 |  |
+| 10341 | Uf den Oberschwänden | Bürglen | 2010 |  |
+| 10342 | Äbnet | Bürglen | 2010 |  |
+| 10345 | Äbnet | Spiringen | 2010 |  |
+| 10351 | Schmidigberg | Spiringen | 2010 |  |
+| 10353 | Razismatt | Spiringen | 2010 |  |
+| 10356 | Graggi | Bürglen | 2010 |  |
+| 10362 | Eierschwand | Bürglen | 2010 |  |
+| 10366 | Gorplanggen | Spiringen | 2010 |  |
+| 10370 | Rüteli | Bürglen | 2010 |  |
+| 10372 | Ob den Hegen | Unterschächen | 2010 |  |
+| 10374 | Platten | Isenthal | 2010 | 2017 |
+| 10376 | Friteren | Unterschächen | 2010 |  |
+| 10377 | Windeggen | Unterschächen | 2010 |  |
+| 10378 | Gitschenberg | Seedorf | 2010 |  |
+| 10381 | Ahöri | Unterschächen | 2010 | 2017 |
+| 10389 | Honegg | Seedorf | 2010 |  |
+| 10397 | Vorderen Bänder | Erstfeld | 2010 |  |
+| 10398 | Rimiberg | Erstfeld | 2010 | 2017 |
+| 10399 | Sagerberg | Erstfeld | 2010 |  |
+| 10401 | Uf der Lauwi | Attinghausen | 2010 | 2017 |
+| 10402 | Oberberg | Erstfeld | 2010 |  |
+| 10403 | Wischflüe | Erstfeld | 2010 |  |
+| 10404 | Schützen | Silenen | 2010 |  |
+| 10406 | Buechholz | Silenen | 2010 |  |
+| 10407 | Oberchäseren | Silenen | 2010 | 2017 |
+| 10409 | Hanenspil | Silenen | 2010 |  |
+| 10417 | Trätter | Silenen | 2010 |  |
+| 10427 | Halten | Silenen | 2010 |  |
+| 10428 | Städeli | Wassen | 2010 |  |
+| 10433 | Balmen | Wassen | 2010 |  |
+| 10436 | Holderen | Wassen | 2010 |  |
+| 10439 | Altchilch | Andermatt | 2010 | 2017 |
+| 10441 | Rotboden | Hospental | 2010 |  |
+| 10442 | Tristlen | Hospental, Realp | 2010 | 2017 |
+| 10456 | Ober Frimseli | Flüelen | 2010 |  |
+| 10459 | Ober Axen | Flüelen | 2010 |  |
+| 10462 | Wasserplatten | Silenen | 2010 |  |
+| 10467 | Bodmi | Flüelen | 2010 |  |
+| 10471 | Chilcherbergen | Silenen | 2010 |  |
+| 10478 | Saum | Isenthal | 2017 |  |
+| 10479 | Chlus | Spiringen | 2017 |  |
+| 10480 | Usser Baberg | Isenthal | 2017 |  |
+| 10485 | Honegg | Schattdorf | 2017 |  |
+| 10487 | Alt Stafel | Isenthal | 2017 |  |
+| 10488 | Selezerflue | Bürglen | 2017 |  |
+| 10489 | Sidenplangg | Spiringen | 2017 |  |
+| 10490 | Römersbalm | Silenen | 2017 |  |
+| 10493 | Läger | Seelisberg | 2017 |  |
+| 10494 | Widderegg | Silenen | 2017 |  |
+| 10495 | Schnäbel | Unterschächen | 2017 |  |
+| 10496 | Scharberg | Attinghausen | 2017 |  |
+| 10497 | Hoftersmatt | Isenthal | 2017 |  |
+| 10498 | Rotenbalm | Sisikon | 2017 |  |
+| 11833 | Chälen | Bürglen, Unterschächen | 2017 |  |
+|  | Kanton Schwyz |  |  |  |
+| 11500 | Goldauer Bergsturz | Arth | 2010 | 2017 |
+| 11501 | Steinhüttli | Oberiberg | 2010 |  |
+| 11502 | Stöckplanggen | Schübelbach | 2010 |  |
+| 11503 | Mittler-Brunniberg | Ingenbohl | 2010 |  |
+| 11504 | Stapfenplangg | Riemenstalden | 2010 |  |
+| 11505 | Fönenbergen | Gersau, Ingenbohl | 2010 |  |
+| 11506 | Fron | Morschach | 2010 |  |
+| 11507 | Nollen | Morschach, Riemenstalden | 2010 |  |
+| 11508 | Martschen | Riemenstalden | 2010 |  |
+| 11510 | Dossen | Arth | 2010 |  |
+| 11511 | Roggenstock | Oberiberg | 2010 |  |
+| 11515 | Charenstöckli | Morschach | 2010 |  |
+| 11518 | Furggeli | Morschach | 2010 |  |
+| 11519 | Heubrigsflue | Muotathal | 2010 |  |
+| 11521 | Mittler-Urmi | Gersau | 2010 |  |
+| 11523 | Acherberg | Riemenstalden | 2010 |  |
+| 11524 | Steinhüttli | Muotathal | 2010 |  |
+| 11525 | Timpel | Ingenbohl | 2010 |  |
+| 11526 | Rübi | Gersau | 2010 |  |
+| 11527 | Masholdern | Schwyz | 2010 |  |
+| 11528 | Badegg | Muotathal | 2010 |  |
+| 11529 | Ratzli | Riemenstalden | 2010 |  |
+| 11534 | Husen | Riemenstalden | 2010 |  |
+| 11537 | Chalberweidli | Morschach | 2010 |  |
+| 11539 | Eggenwald | Innerthal | 2010 |  |
+| 11541 | Härzig | Arth | 2010 |  |
+| 11542 | Struss | Ingenbohl | 2010 |  |
+| 11550 | Sperlen | Muotathal | 2010 |  |
+| 11555 | Märis | Gersau | 2010 |  |
+| 11556 | Schlüsselflue | Schwyz | 2017 |  |
+| 11558 | Gängigerhof | Arth | 2017 |  |
+|  | Kanton Obwalden |  |  |  |
+| 4002 | Ämsigenplanggen | Alpnach | 2010 |  |
+| 4003 | Obere Ruessi | Alpnach | 2010 | 2017 |
+| 4005 | Rieden | Alpnach | 2010 |  |
+| 4006 | Laui | Alpnach | 2010 |  |
+| 4007 | Choleren | Kerns | 2010 |  |
+| 4008 | Vorder Schwarzenberg | Sarnen | 2010 |  |
+| 4010 | Ruedlen | Kerns | 2010 |  |
+| 4011 | Gletti | Kerns | 2010 |  |
+| 4012 | Arvihütte | Kerns | 2010 |  |
+| 4013 | Chueneren | Kerns | 2010 |  |
+| 4014 | Aaflue | Kerns | 2010 |  |
+| 4017 | Älpeli | Kerns | 2010 |  |
+| 4018 | Ei | Kerns | 2010 |  |
+| 4019 | Schildberg | Kerns | 2010 |  |
+| 4020 | Obheg | Kerns | 2010 |  |
+| 4021 | Spissegg | Engelberg | 2010 |  |
+| 4024 | Unter Büelen | Sachseln | 2010 |  |
+| 4026 | Müllerenschwand | Sachseln | 2010 |  |
+| 4027 | Erlimatt | Sachseln | 2010 |  |
+| 4028 | Grüt | Sachseln | 2010 |  |
+| 4029 | Grüt | Sachseln | 2010 |  |
+| 4030 | Musschwändeli | Sachseln | 2010 |  |
+| 4033 | Hinterbrenden | Giswil | 2010 |  |
+| 4034 | Obstocken | Sachseln | 2010 |  |
+| 4035 | Turrenegg | Sachseln | 2010 |  |
+| 4036 | Lehberg | Sachseln | 2010 |  |
+| 4037 | Obstocken | Sachseln | 2010 |  |
+| 4040 | Mettental | Sachseln | 2010 |  |
+| 4042 | Stollen | Sachseln | 2010 |  |
+| 4043 | Birchegg | Sachseln | 2010 |  |
+| 4044 | Steinmeise | Sachseln | 2010 |  |
+| 4047 | Gmeinegg | Engelberg | 2010 |  |
+| 4048 | Unter Zieblen | Engelberg | 2010 |  |
+| 4049 | Hanen | Sachseln | 2010 |  |
+| 4050 | Rinderalp | Engelberg | 2010 |  |
+| 4051 | Alpoglerberg | Giswil | 2010 |  |
+| 4052 | Äschligrat | Lungern | 2010 |  |
+| 4053 | Vogelsberg | Lungern | 2010 |  |
+| 4054 | Chlisterli | Sachseln | 2010 |  |
+| 4055 | Unter Schinberg | Lungern | 2010 |  |
+| 4056 | Ägerten | Lungern | 2010 |  |
+| 4057 | Chruteren | Sachseln | 2010 |  |
+| 4058 | Schwibbalm | Sachseln | 2010 |  |
+| 4063 | Turnacher | Lungern | 2010 |  |
+| 4064 | Obstollen | Lungern | 2010 | 2017 |
+| 4066 | Breitmatt | Lungern | 2010 |  |
+| 4067 | Tristelderen | Lungern | 2010 |  |
+| 4069 | Turren | Lungern | 2010 |  |
+| 4072 | Ober Steigli | Alpnach | 2010 |  |
+| 4073 | Vord. Rengg | Alpnach | 2010 |  |
+| 4078 | Ober Brand | Kerns | 2010 |  |
+| 4082 | Bösendorf | Sarnen | 2010 |  |
+| 4083 | Churigen | Sachseln | 2010 |  |
+| 4084 | Unter Lachen | Kerns | 2010 |  |
+| 4086 | Turren | Kerns | 2010 |  |
+| 4088 | Grüt | Sachseln | 2010 |  |
+| 4090 | Huggeten | Sachseln | 2010 |  |
+| 4091 | Hüttmatt | Sachseln | 2010 |  |
+| 4092 | Walsli | Sachseln | 2010 |  |
+| 4097 | Rütinen | Giswil, Lungern | 2010 | 2017 |
+| 4103 | Stäbnet | Lungern | 2010 |  |
+| 4105 | Lippeten | Sachseln | 2010 |  |
+|  | Kanton Nidwalden |  |  |  |
+| 469 | Chilchstein | Hergiswil | 2010 |  |
+| 470 | Acheregg | Stansstad | 2010 |  |
+| 472 | Chatzenstrick | Beckenried | 2010 | 2017 |
+| 473 | Platten | Beckenried | 2010 |  |
+| 476 | Laucheren | Emmetten | 2010 |  |
+| 479 | Klewenstock | Beckenried | 2010 |  |
+| 481 | Muetergotteswald | Dallenwil | 2010 | 2017 |
+| 484 | Stanserhorn | Dallenwil | 2010 |  |
+| 485 | Lang Hütte | Emmetten | 2010 |  |
+| 489 | Wigerts | Oberdorf | 2010 |  |
+| 490 | Plütschgen | Wolfenschiessen | 2010 |  |
+| 491 | Brüggenhalten | Wolfenschiessen | 2010 |  |
+| 494 | Gigi | Wolfenschiessen | 2010 |  |
+| 495 | Gibel | Wolfenschiessen | 2010 |  |
+| 501 | Geren | Wolfenschiessen | 2010 |  |
+| 503 | Heuwet | Wolfenschiessen | 2010 |  |
+| 504 | Ronengrat | Wolfenschiessen | 2010 |  |
+| 505 | Arvigrat | Dallenwil, Wolfenschiessen | 2010 |  |
+| 512 | Ängistafel | Wolfenschiessen | 2010 |  |
+| 514 | Schwand | Wolfenschiessen | 2010 |  |
+| 517 | Unterst Geberts | Wolfenschiessen | 2010 |  |
+| 518 | Vorderer Rossboden | Wolfenschiessen | 2010 |  |
+| 521 | Ober Alpeli | Wolfenschiessen | 2010 | 2017 |
+| 523 | Zingeli | Wolfenschiessen | 2010 |  |
+| 526 | Flüemattli | Wolfenschiessen | 2010 | 2017 |
+| 527 | Hüethütte | Wolfenschiessen | 2010 |  |
+| 529 | Rosswang | Wolfenschiessen | 2010 |  |
+| 533 | Stalden | Wolfenschiessen | 2010 |  |
+| 534 | Hirtplanggen | Wolfenschiessen | 2010 |  |
+| 535 | Ächerli | Stans | 2010 |  |
+| 536 | Vorder Stäckenmatt | Emmetten | 2010 |  |
+| 537 | Stöckmatt | Stans, Stansstad | 2010 |  |
+| 538 | Geissholz | Oberdorf | 2010 |  |
+| 540 | Schwandenberg | Oberdorf | 2010 | 2017 |
+| 541 | Ligg | Oberdorf | 2010 |  |
+| 542 | Niderhusen | Ennetmoos | 2010 | 2017 |
+| 556 | Brändlisweid | Wolfenschiessen | 2010 |  |
+| 558 | Unteralp | Wolfenschiessen | 2010 |  |
+| 565 | Oberst Geberts | Wolfenschiessen | 2010 |  |
+| 566 | Ifängi | Wolfenschiessen | 2010 |  |
+| 568 | Büelen | Wolfenschiessen | 2010 | 2017 |
+| 569 | Rotihalten | Wolfenschiessen | 2010 | 2017 |
+|  | Kanton Glarus |  |  |  |
+| 1802 | Linthkanal | Glarus Nord | 2010 |  |
+| 1804 | Tierweg | Glarus Nord | 2010 |  |
+| 1805 | Bergli | Glarus Nord | 2010 |  |
+| 1807 | Chammteil | Glarus Nord | 2010 |  |
+| 1809 | Stäfeli | Glarus Nord | 2010 |  |
+| 1811 | Ahornen | Glarus Nord | 2010 | 2017 |
+| 1813 | Fachtegg | Glarus Nord | 2010 |  |
+| 1818 | Schafplänggen | Glarus Nord | 2010 |  |
+| 1820 | Gumen | Glarus | 2010 |  |
+| 1822 | Alpgmach | Glarus Nord | 2010 |  |
+| 1826 | Stock | Glarus | 2010 |  |
+| 1829 | Rüchi | Glarus | 2010 |  |
+| 1830 | Vordere Planggen | Glarus | 2010 |  |
+| 1832 | Rigen | Glarus | 2010 |  |
+| 1833 | Hintere Planggen | Glarus | 2010 |  |
+| 1835 | Helgehüsli | Glarus | 2010 |  |
+| 1836 | Schlattberg | Glarus | 2010 |  |
+| 1837 | Ober Längenegg | Glarus | 2010 |  |
+| 1838 | Schwämmli | Glarus | 2010 |  |
+| 1839 | Chängelboden | Glarus | 2010 |  |
+| 1840 | Sturmigen | Glarus | 2010 | 2017 |
+| 1841 | Chämmenen | Glarus | 2010 |  |
+| 1842 | Ober Herberig | Glarus | 2010 |  |
+| 1843 | Widen | Glarus | 2010 | 2017 |
+| 1844 | Rhodannenberg | Glarus | 2010 |  |
+| 1845 | Ober Rueggis | Glarus | 2010 |  |
+| 1846 | Unter Herberig | Glarus | 2010 |  |
+| 1847 | Ochsenfeld | Glarus | 2010 |  |
+| 1852 | Bärenboden | Glarus | 2010 |  |
+| 1855 | Glattmatt | Glarus Süd | 2010 |  |
+| 1856 | Innerbergli | Glarus Süd | 2010 |  |
+| 1857 | Glattmatt | Glarus Süd | 2010 |  |
+| 1860 | Holzbort | Glarus Süd | 2010 |  |
+| 1861 | Schaft | Glarus Süd | 2010 |  |
+| 1862 | Schlattbergli | Glarus Süd | 2010 |  |
+| 1866 | Ochsenbüel | Glarus Süd | 2010 |  |
+| 1869 | Baumgarten | Glarus Süd | 2010 |  |
+| 1873 | Bruch | Glarus Süd | 2010 |  |
+| 1877 | Durlaui | Glarus Süd | 2010 |  |
+| 1882 | Bleiggen | Glarus Süd | 2010 |  |
+| 1883 | Rossboden | Glarus Süd | 2010 |  |
+| 1885 | Unter Friteren | Glarus Süd | 2010 |  |
+| 1890 | Rufiberg | Glarus Süd | 2010 |  |
+| 1891 | Trügglisrus | Glarus Süd | 2010 |  |
+| 1892 | Linthkanal | Glarus Nord | 2010 |  |
+| 1895 | Boggenberg | Glarus Nord | 2010 |  |
+| 1897 | Hintere Facht | Glarus Nord | 2010 |  |
+| 1898 | Mullerenplanggen | Glarus Nord | 2010 |  |
+| 1900 | Grund | Glarus Nord | 2010 |  |
+| 1901 | Schlatt | Glarus | 2010 |  |
+| 1904 | Schletter | Glarus | 2010 |  |
+| 1905 | Schilttal | Glarus | 2010 |  |
+| 1906 | Stöckli | Glarus | 2010 |  |
+| 1910 | Hinter Buchs | Glarus | 2010 |  |
+| 1911 | Äschenchöpf | Glarus Süd | 2010 |  |
+| 1914 | Geisstal | Glarus Süd | 2010 |  |
+| 1915 | Bergguet | Glarus Süd | 2010 |  |
+| 1921 | Bischofbach | Glarus Süd | 2010 | 2017 |
+|  | Kanton Zug |  |  |  |
+| 10503 | Fürholz | Menzingen | 2010 |  |
+| 10504 | Wösch | Menzingen | 2010 |  |
+|  | Kanton Freiburg |  |  |  |
+| 1002 | Sugiez | Mont-Vully | 2010 | 2017 |
+| 1004 | Nant-Dessus | Mont-Vully | 2010 | 2017 |
+| 1005 | Champ Ribaud | Mont-Vully | 2010 | 2017 |
+| 1010 | Maison de Commune | Belmont-Broye | 2010 | 2017 |
+| 1011 | Les Neigles | Fribourg | 2010 | 2017 |
+| 1012 | Montivert | Pierrafortscha | 2010 | 2017 |
+| 1013 | Neirvaux | Cheiry | 2010 | 2017 |
+| 1014 | Fayaule | La Folliaz | 2010 | 2017 |
+| 1015 | Vieux Châtel | Pont-en-Ogoz | 2010 | 2017 |
+| 1016 | Corbières | Corbières | 2010 |  |
+| 1017 | La Guille | Corbières | 2010 | 2017 |
+| 1019 | La Savoleire | Val-de-Charmey | 2010 | 2017 |
+| 1020 | Joulin | Riaz | 2010 | 2017 |
+| 1021 | Venettes | Corbières | 2010 | 2017 |
+| 1022 | Les Utsets | Val-de-Charmey | 2010 |  |
+| 1023 | Les Esserts Uldry | Val-de-Charmey | 2010 |  |
+| 1027 | Ciernedon | Bas-Intyamon | 2010 |  |
+| 1028 | La Côte | Bas-Intyamon | 2010 |  |
+| 1029 | Maumochy | Bas-Intyamon | 2010 |  |
+| 1030 | Plan de Tissiniva | Val-de-Charmey | 2010 | 2017 |
+| 1031 | Grande Oudèche | Val-de-Charmey | 2010 | 2017 |
+| 1033 | Petit Croset | Val-de-Charmey | 2010 | 2017 |
+| 1034 | Les Rontins | Bas-Intyamon | 2010 |  |
+| 1035 | La Case | Val-de-Charmey | 2010 | 2017 |
+| 1037 | Belles Raies | Châtel-Saint-Denis, Haut-Intyamon | 2010 |  |
+| 1040 | Plan Carré | Haut-Intyamon | 2010 |  |
+| 1041 | Les Dovalles | Haut-Intyamon | 2010 |  |
+| 1042 | Les Cressets | Grandvillard | 2010 |  |
+| 1044 | Haut Letron | Haut-Intyamon | 2010 |  |
+| 1048 | Chabloz Derrey | Haut-Intyamon | 2010 |  |
+| 1049 | L’Ombriau d’en Bas | Haut-Intyamon | 2010 |  |
+| 1050 | Vanil Blanc | Haut-Intyamon | 2010 |  |
+| 1052 | Sex d’Amont | Haut-Intyamon | 2010 |  |
+| 1054 | Les Tannes | Haut-Intyamon | 2010 |  |
+| 1056 | Prés d’Albeuve | Haut-Intyamon | 2010 |  |
+| 1057 | Chenalette | Haut-Intyamon | 2010 |  |
+| 1058 | Montbovon | Haut-Intyamon | 2010 |  |
+| 1059 | Grosse Orgevalette | Haut-Intyamon | 2010 |  |
+| 1064 | Orgevaux | Haut-Intyamon | 2010 |  |
+| 1065 | Motélon d’Avau | Haut-Intyamon | 2010 |  |
+| 1069 | Combe d’Allières | Haut-Intyamon | 2010 |  |
+| 1070 | Plan Châtel | Mont-Vully | 2010 | 2017 |
+| 1073 | Sous Mussillens | Lully | 2010 | 2017 |
+| 1074 | Le La | Cugy | 2010 | 2017 |
+| 1076 | Charmont | Pont-en-Ogoz | 2010 | 2017 |
+| 1079 | Le Devin | Val-de-Charmey | 2010 | 2017 |
+| 1080 | Cerniat | Val-de-Charmey | 2010 | 2017 |
+| 1081 | Clos Richoz | Semsales | 2010 | 2017 |
+| 1085 | Les Lésins | Bas-Intyamon | 2010 |  |
+| 1087 | Brenleire Dessous | Val-de-Charmey | 2010 | 2017 |
+| 1089 | Gros Moléson | Gruyères, Haut-Intyamon | 2010 |  |
+| 1090 | La Challa | Haut-Intyamon | 2010 |  |
+| 1091 | Teysachaux | Châtel-Saint-Denis | 2010 |  |
+| 1096 | Le Roc | Haut-Intyamon | 2010 |  |
+| 1097 | Le Coula | Grandvillard, Haut-Intyamon | 2010 |  |
+| 1103 | Cuvigné | Haut-Intyamon | 2010 |  |
+| 1104 | Servan | Haut-Intyamon | 2010 |  |
+| 1105 | Dent de Lys | Haut-Intyamon | 2010 |  |
+| 1106 | Petit Malessert | Haut-Intyamon | 2010 |  |
+| 1107 | Chaudzerya | Haut-Intyamon | 2010 |  |
+| 1111 | Chenau | Haut-Intyamon | 2010 |  |
+| 1116 | Aveneyre | Haut-Intyamon | 2010 |  |
+| 1117 | Bonaudon du Milieu | Haut-Intyamon | 2010 |  |
+| 1121 | Grand Chalet | Val-de-Charmey | 2010 | 2017 |
+| 1122 | Euschels | Jaun | 2010 | 2017 |
+| 1123 | Spitzflue | Val-de-Charmey | 2010 |  |
+| 1125 | Pointe de Balachaux | Val-de-Charmey | 2010 | 2017 |
+| 1127 | Fochsen | Jaun | 2010 | 2017 |
+| 1128 | Mittler Chüeboden | Jaun | 2010 | 2017 |
+| 1129 | Mittler Chüeboden | Jaun | 2010 |  |
+| 1130 | Balachaux | Val-de-Charmey | 2010 | 2017 |
+| 1131 | Ritzlialp | Jaun | 2010 |  |
+| 1133 | Pletscha | Jaun | 2010 |  |
+| 1134 | Chörbli | Jaun | 2010 |  |
+| 1135 | Gerstera | Jaun | 2010 | 2017 |
+| 1136 | Ob. Jansegg | Jaun | 2010 | 2017 |
+| 1137 | Chaux de Férédetse | Val-de-Charmey | 2010 | 2017 |
+| 1139 | La Jaquetta Dessous | Val-de-Charmey | 2010 | 2017 |
+| 1140 | Vorder Maischüpfen | Jaun | 2010 | 2017 |
+| 1141 | Schoresberg | Jaun | 2010 | 2017 |
+| 1143 | Les Raveires | Val-de-Charmey | 2010 | 2017 |
+| 1144 | Dürry | Jaun | 2010 | 2017 |
+| 1145 | Perlersweide | Jaun | 2010 | 2017 |
+| 1146 | Stützli | Jaun | 2010 | 2017 |
+| 1147 | Gross Rüggli | Jaun | 2010 |  |
+| 1149 | Litemard | Bas-Intyamon | 2010 |  |
+| 1151 | Grands Feniveis d’Amont | Bas-Intyamon | 2010 |  |
+| 1152 | Chaux du Lapé | Jaun, Val-de-Charmey | 2010 |  |
+| 1154 | Le Liti | Bas-Intyamon | 2010 |  |
+| 1155 | Hochmatt | Val-de-Charmey | 2010 | 2017 |
+| 1156 | Le Rosy d’Amont | Bas-Intyamon | 2010 |  |
+| 1158 | Les Râpes Dessus | Bas-Intyamon | 2010 |  |
+| 1159 | Le Rosy d’Avau | Bas-Intyamon | 2010 |  |
+| 1160 | Vacheresse | Bas-Intyamon | 2010 |  |
+| 1161 | Les Râpes Dessous | Bas-Intyamon | 2010 |  |
+| 1163 | Le Moléson | Gruyères | 2010 |  |
+| 1165 | Tsuatsaux d’en Haut | Haut-Intyamon | 2010 |  |
+| 1166 | Bounavaux | Grandvillard | 2010 |  |
+| 1168 | Petsernetse | Grandvillard | 2010 |  |
+| 1169 | Petsernetse | Grandvillard | 2010 |  |
+| 1170 | Tsavas | Grandvillard | 2010 |  |
+| 1171 | Joux Verte Dessus | Châtel-Saint-Denis | 2010 |  |
+| 1172 | Les Ontanettes | Grandvillard | 2010 |  |
+| 1173 | Col de Lys | Châtel-Saint-Denis | 2010 |  |
+| 1177 | Les Planeys du Milieu | Jaun | 2010 | 2017 |
+| 1178 | Jorat d’Amont | Haut-Intyamon | 2010 | 2017 |
+| 1179 | Pierra Derrey | Haut-Intyamon | 2010 |  |
+|  | Kanton Solothurn |  |  |  |
+| 10600 | Vorderer Brandberg | Herbetswil | 2010 |  |
+| 10601 | Matzendörfer Stierenberg | Aedermannsdorf, Mümliswil-Ramiswil | 2010 |  |
+| 10602 | Oberdörfer | Gänsbrunnen | 2010 | 2017 |
+| 10603 | Balmflue | Balm bei Günsberg, Rüttenen | 2010 |  |
+| 10604 | Holzflue | Balsthal | 2010 |  |
+| 10605 | Allmend | Aedermannsdorf, Herbetswil | 2010 |  |
+| 10606 | Stierenberg | Welschenrohr | 2010 |  |
+| 10608 | Allmend | Oberbuchsiten | 2010 |  |
+| 10610 | Hinterflue | Aedermannsdorf, Herbetswil | 2010 | 2017 |
+| 10611 | Ober Solterschwang | Aedermannsdorf | 2010 |  |
+| 10612 | Oberbeinwil | Beinwil | 2010 |  |
+| 10613 | Burgweid | Lostorf | 2010 |  |
+| 10614 | Rebenfeld | Lostorf, Stüsslingen | 2010 |  |
+| 10616 | Bützen | Bettlach | 2010 |  |
+| 10617 | Rinderweid | Holderbank | 2010 |  |
+| 10618 | Chellenchöpfli | Mümliswil-Ramiswil | 2010 |  |
+| 10619 | Nasenboden | Beinwil | 2010 |  |
+| 10620 | Unteres Brüggli | Selzach | 2010 |  |
+| 10621 | Mausteren | Laupersdorf | 2010 |  |
+| 10624 | Gwidem | Hägendorf | 2010 |  |
+| 10626 | Binzberg | Gänsbrunnen | 2010 | 2017 |
+| 10627 | Oberbergweid | Balsthal | 2010 | 2017 |
+| 10631 | Alte Gipsgrube | Kienberg | 2010 |  |
+| 10632 | Wirtshof | Gänsbrunnen | 2010 |  |
+| 10633 | Chüematt | Herbetswil | 2010 |  |
+| 10634 | Niederwiler Stierenberg | Balm bei Günsberg | 2010 |  |
+| 10635 | Hasenmatt | Selzach | 2010 |  |
+| 10636 | Hintere Schmidematt | Herbetswil | 2010 |  |
+| 10638 | Nieder Äbnet | Mümliswil-Ramiswil | 2010 |  |
+| 10640 | Holden | Holderbank | 2010 |  |
+| 10641 | Ravellen | Oensingen | 2010 |  |
+| 10645 | Walenmatt | Gänsbrunnen | 2010 |  |
+| 10646 | Buschle | Kleinlützel | 2010 |  |
+| 10647 | Sunnenhalb | Beinwil | 2010 |  |
+| 10648 | Oberer Sennhof | Wisen | 2010 |  |
+| 10650 | Hagliweid | Mümliswil-Ramiswil | 2010 |  |
+| 10651 | Rumpel | Wangen bei Olten | 2010 |  |
+| 10653 | Allmend | Oberbuchsiten | 2010 |  |
+| 10654 | Sonnenberg | Holderbank | 2010 |  |
+| 10657 | Dummeten | Seewen | 2010 |  |
+| 10661 | Waldenstein | Beinwil | 2010 |  |
+| 10662 | Schlegel | Beinwil | 2010 |  |
+| 10665 | Moretchopf | Erschwil | 2010 |  |
+| 10666 | Unter Möschbach | Beinwil | 2010 |  |
+| 10668 | Niederwiler Stierenberg | Balm bei Günsberg | 2010 |  |
+| 10669 | Müren | Selzach | 2010 |  |
+| 10670 | Hasenmatt | Selzach | 2010 |  |
+| 10671 | Untere Säge | Beinwil | 2010 |  |
+| 10672 | Latschgetweid | Himmelried | 2010 |  |
+| 10673 | Obere Rüti | Mümliswil-Ramiswil | 2010 |  |
+| 10674 | Meltingerberg | Meltingen | 2010 |  |
+| 10676 | Chalm | Balsthal | 2010 | 2017 |
+| 10678 | Allmend | Aedermannsdorf | 2010 |  |
+| 10679 | Wanne | Nunningen | 2017 |  |
+| 10680 | Sunnenberg | Hägendorf | 2010 |  |
+| 10681 | Lammet | Kienberg | 2010 |  |
+| 10683 | Hinter Geissberg | Beinwil | 2010 |  |
+| 10684 | Mittl. Rotmatt | Beinwil | 2010 |  |
+| 10686 | Vorder Hofbergli | Günsberg | 2010 |  |
+| 10688 | Hollenrain | Grindel | 2010 |  |
+| 10689 | Allmend | Bettlach | 2010 | 2017 |
+| 10691 | Schauenburg | Selzach | 2010 |  |
+| 10692 | Kanalbord | Obergösgen | 2010 |  |
+| 10694 | Hübel | Mümliswil-Ramiswil | 2010 | 2017 |
+| 10695 | Chlosterweid | Beinwil | 2010 |  |
+| 10696 | Wisigweid | Himmelried | 2010 |  |
+| 10698 | Wisshubel-Allmend | Rickenbach | 2010 |  |
+| 10699 | Attisholz | Riedholz | 2010 |  |
+| 10700 | Mahren | Lostorf | 2010 |  |
+| 10701 | Wartenfels | Lostorf | 2010 |  |
+| 10703 | Rämpis | Beinwil, Meltingen | 2010 |  |
+| 10704 | Summerhalde | Erlinsbach | 2010 |  |
+| 10705 | Rutigen | Olten | 2010 |  |
+| 10708 | Gitziberg | Rohr | 2010 |  |
+| 10712 | Mahren | Lostorf | 2010 |  |
+| 10713 | Winzligen | Nuglar-St. Pantaleon | 2010 |  |
+| 10714 | Bechburg | Oensingen | 2010 |  |
+| 10717 | Rintel | Lostorf | 2010 |  |
+| 10719 | Holzbünten | Egerkingen | 2010 |  |
+| 10720 | Schwang | Büsserach | 2010 |  |
+| 10725 | Mettlen | Bärschwil | 2010 |  |
+| 10731 | Mahren | Lostorf | 2010 |  |
+| 10732 | Rebenfeld | Lostorf | 2010 |  |
+| 10733 | Rintel | Lostorf | 2010 |  |
+| 10734 | Goldloch | Lostorf | 2010 |  |
+| 10737 | Moosmatt | Bärschwil | 2010 |  |
+| 10740 | Rotenrain | Hochwald | 2010 |  |
+| 10743 | Wiler | Bärschwil | 2010 |  |
+| 10747 | Stollenbord | Messen | 2010 |  |
+| 10749 | Röselen | Nuglar-St. Pantaleon | 2010 |  |
+| 10750 | Wilweid | Oberbuchsiten | 2010 | 2017 |
+| 10751 | Hard | Nuglar-St. Pantaleon | 2010 |  |
+| 10753 | Chatzenstigen | Seewen | 2010 | 2017 |
+| 10761 | Engelberg | Dulliken | 2010 |  |
+| 10763 | Burst | Egerkingen | 2010 |  |
+| 10765 | Hohe Winde | Beinwil | 2010 |  |
+| 10767 | Hasel | Büren | 2010 |  |
+| 10768 | Ring | Kleinlützel | 2010 |  |
+| 10769 | Hohe Winde | Beinwil | 2010 |  |
+| 10770 | Hohe Winde | Beinwil | 2010 |  |
+| 10771 | Roti Flue | Bärschwil | 2010 |  |
+| 10772 | Vorder Erzberg | Beinwil | 2010 |  |
+| 10774 | Luterbrunnen | Büren | 2010 |  |
+| 10775 | Büren | Büren | 2010 |  |
+| 10777 | Hofacher | Bettlach | 2017 |  |
+| 10780 | Riedenweid | Aedermannsdorf | 2017 |  |
+| 10781 | Chrüzboden | Zullwil | 2017 |  |
+| 10782 | Disliberg | Nuglar-St. Pantaleon | 2017 |  |
+| 10785 | Ober Barschwang | Mümliswil-Ramiswil | 2017 |  |
+| 10786 | Vogelberg | Mümliswil-Ramiswil | 2017 |  |
+| 10787 | Limm | Kienberg | 2017 |  |
+| 10789 | Rinderweid | Balsthal | 2017 |  |
+| 10791 | Vordere Hauberg | Mümliswil-Ramiswil | 2017 |  |
+| 10794 | Chalm | Balsthal | 2017 |  |
+| 10796 | Nüselboden | Beinwil | 2017 |  |
+| 10799 | Chalen | Welschenrohr | 2017 |  |
+| 10800 | Höngertüelen | Laupersdorf | 2017 |  |
+| 10801 | Alphöchi | Oberbuchsiten | 2017 |  |
+| 10802 | Hinter Beinwilberg | Beinwil, Mümliswil-Ramiswil | 2017 |  |
+| 10803 | Schwang | Herbetswil | 2017 |  |
+| 10804 | Grederhof | Lostorf | 2017 |  |
+| 10805 | Egg | Oberbuchsiten | 2017 |  |
+| 10806 | Siglisberg | Büsserach | 2017 |  |
+| 10807 | Flüematt | Egerkingen | 2017 |  |
+| 10808 | Bruech | Bettlach, Selzach | 2017 |  |
+| 10809 | Gauchrain | Laupersdorf | 2017 |  |
+| 10810 | Ober Möschbach | Meltingen | 2017 |  |
+| 10811 | Hinterfeld | Grindel | 2017 |  |
+| 10812 | Atligspor | Oberbuchsiten | 2017 |  |
+| 10813 | Lör | Seewen | 2017 |  |
+| 10814 | Pfundhof | Herbetswil | 2017 |  |
+| 10815 | Oberbergmatten | Balsthal | 2017 |  |
+| 10816 | Lindenhof | Seewen | 2017 |  |
+| 10817 | Rechtenberg | Seewen | 2017 |  |
+| 10818 | Chäsel | Meltingen | 2017 |  |
+| 10820 | Stolten | Mümliswil-Ramiswil | 2017 |  |
+| 10821 | Morbach | Erschwil | 2017 |  |
+| 10823 | Juntenloch | Seewen | 2017 |  |
+| 10824 | Juntenloch | Seewen | 2017 |  |
+| 10825 | Oberbergmatten | Balsthal | 2017 |  |
+| 10826 | Gross Chasten | Beinwil | 2017 |  |
+| 10831 | Unter Möschbach | Beinwil | 2017 |  |
+| 10832 | Morbachweid | Kienberg | 2017 |  |
+| 10833 | Faichlen | Laupersdorf | 2017 |  |
+| 10834 | Chambersberg | Hägendorf | 2017 |  |
+| 10835 | Bergmatten | Hofstetten-Flüh | 2017 |  |
+| 10836 | Niderfeld | Metzerlen-Mariastein | 2017 |  |
+| 10837 | Winterhus | Laupersdorf, Matzendorf | 2017 |  |
+| 10838 | Wasserberg | Bärschwil | 2017 |  |
+| 10839 | Schwänglen | Mümliswil-Ramiswil | 2017 |  |
+| 10841 | Feld | Seewen | 2017 |  |
+| 10842 | Niderfeld | Metzerlen-Mariastein | 2017 |  |
+| 10843 | Schilt | Mümliswil-Ramiswil | 2017 |  |
+| 10845 | Leimgruebenhübel | Büsserach | 2017 |  |
+| 10846 | Bärschwil | Bärschwil | 2017 |  |
+| 10847 | Mettlenmatt | Mümliswil-Ramiswil | 2017 |  |
+| 10848 | Lindenmatt | Mümliswil-Ramiswil | 2017 |  |
+| 10849 | Meltingerbrücke | Zullwil | 2017 |  |
+| 10850 | Allmend | Aedermannsdorf | 2017 |  |
+|  | Kanton Basel-Stadt |  |  |  |
+| 222 | Wiesengriener | Riehen | 2010 |  |
+| 224 | Elsässer Bahn | Basel | 2010 |  |
+| 225 | Schwarzpark | Basel | 2010 |  |
+| 226 | Elsässer Bahn | Basel | 2010 |  |
+| 227 | Brügglingen | Basel | 2010 |  |
+| 228 | Zwölf Jucharte | Basel | 2010 |  |
+| 231 | Tal | Bettingen | 2010 |  |
+|  | Kanton Basel-Landschaft |  |  |  |
+| 1 | Nänzligenweid | Nenzlingen | 2010 |  |
+| 8 | Blaue Räbe | Blauen | 2010 | 2017 |
+| 13 | Blauenweide | Blauen | 2010 |  |
+| 26 | Blauenweide | Blauen | 2010 |  |
+| 27 | Helfenbergrütenen | Langenbruck | 2010 |  |
+| 30 | Rehhagweid | Eptingen, Langenbruck | 2010 |  |
+| 33 | Wald | Langenbruck | 2010 |  |
+| 34 | Dürstel | Langenbruck | 2010 |  |
+| 36 | Mälste | Eptingen | 2010 | 2017 |
+| 39 | Bächle | Eptingen | 2010 | 2017 |
+| 51 | Bälweid | Tenniken | 2010 | 2017 |
+| 57 | Hagnau | Birsfelden | 2010 |  |
+| 61 | Arten | Oberdorf | 2010 |  |
+| 67 | Vogelberg | Reigoldswil | 2010 |  |
+| 68 | Bärengraben | Reigoldswil | 2010 |  |
+| 70 | Emlis | Reigoldswil | 2010 | 2017 |
+| 74 | Wasserfallen | Waldenburg | 2010 |  |
+| 78 | Richtacher | Waldenburg | 2010 | 2017 |
+| 90 | Häxenblätz | Bretzwil | 2010 | 2017 |
+| 92 | Rüti | Lausen | 2010 |  |
+| 100 | Rüti | Lausen | 2010 |  |
+| 103 | Löli | Röschenz | 2010 |  |
+| 106 | Hard | Zwingen | 2010 |  |
+| 112 | Reinacherheide | Reinach | 2010 | 2017 |
+| 118 | Ulmet | Lauwil | 2010 |  |
+| 119 | Mittlere Romaiweid | Lauwil | 2010 |  |
+| 121 | Chliweidli | Lauwil | 2010 |  |
+| 124 | Brügglingen | Münchenstein | 2010 |  |
+| 128 | Rumpel | Oltingen | 2010 |  |
+| 133 | Ried | Oltingen | 2010 |  |
+| 135 | Hag | Dittingen | 2010 | 2017 |
+| 136 | Dittinger Weide | Dittingen | 2010 | 2017 |
+| 148 | Holingen | Rothenfluh | 2010 |  |
+| 150 | Horn | Rothenfluh | 2010 |  |
+| 154 | Leimet | Rothenfluh | 2010 |  |
+| 160 | Dübach | Rothenfluh | 2010 |  |
+| 161 | Fridhag | Liedertswil | 2010 |  |
+| 168 | Erhollen | Liesberg | 2010 |  |
+| 172 | Hell | Liesberg | 2010 |  |
+| 174 | Albach | Liesberg | 2010 |  |
+| 177 | Oltme | Liesberg | 2010 |  |
+| 182 | Liesbergweid | Liesberg | 2010 |  |
+| 186 | Moos | Roggenburg | 2010 |  |
+| 187 | Sägemühle | Roggenburg | 2010 |  |
+| 196 | Fieleten | Bubendorf | 2010 | 2017 |
+| 200 | Wildenstein | Bubendorf | 2010 | 2017 |
+| 206 | Chilpen | Diegten | 2010 | 2017 |
+| 211 | Langenrain | Röschenz | 2010 | 2017 |
+| 215 | Rain | Sissach | 2010 | 2017 |
+| 218 | Bogental | Lauwil | 2010 |  |
+| 219 | Hinter Geissberg | Lauwil | 2010 |  |
+| 237 | Wizleste | Röschenz | 2017 |  |
+|  | Kanton Schaffhausen |  |  |  |
+| 3211 | Ramsen | Rüdlingen | 2010 |  |
+| 3214 | Oberriet | Buchberg | 2010 |  |
+| 3219 | Talhof | Löhningen | 2010 |  |
+| 3220 | Stig | Schaffhausen | 2010 |  |
+| 3221 | Uf der Gräte | Merishausen | 2010 |  |
+| 3223 | Randen | Schaffhausen | 2010 |  |
+| 3225 | Halde | Siblingen | 2010 |  |
+| 3226 | Hasedel | Schleitheim | 2010 |  |
+| 3228 | Buechberghus | Merishausen | 2010 |  |
+| 3229 | Hinderranden | Schaffhausen, Siblingen | 2010 |  |
+| 3230 | Herbsttal | Schaffhausen | 2010 |  |
+| 3231 | Hinter Freudental | Büttenhardt | 2010 |  |
+| 3232 | Randenhorn | Merishausen | 2010 |  |
+| 3233 | Eichhalde | Merishausen | 2010 |  |
+| 3234 | Chäferstei | Stein am Rhein | 2010 |  |
+| 3239 | Osterberg | Merishausen | 2010 |  |
+| 3240 | Uechben | Schleitheim | 2010 |  |
+| 3241 | Hohlgraben | Merishausen | 2010 |  |
+| 3242 | Leuengründli | Merishausen | 2010 |  |
+| 3243 | Chälen | Beggingen | 2010 |  |
+| 3244 | Bachmüli | Schleitheim | 2010 |  |
+| 3245 | Heerenbuck | Lohn | 2010 |  |
+| 3246 | Hohberg | Schaffhausen | 2010 |  |
+| 3247 | Mooshalde | Stetten | 2010 |  |
+| 3250 | Blaasen | Merishausen | 2010 |  |
+| 3251 | Mösli | Schaffhausen | 2010 |  |
+| 3253 | Lattweienacker | Bargen | 2010 |  |
+| 3254 | Götzenhalde | Schaffhausen | 2010 |  |
+| 3256 | Buck | Merishausen | 2010 |  |
+| 3257 | Ägistel | Schleitheim | 2010 |  |
+| 3258 | Seigen | Bargen | 2010 |  |
+| 3259 | Vitzboden | Siblingen | 2010 |  |
+| 3260 | Attenberg | Merishausen | 2010 |  |
+| 3262 | Dostental | Merishausen | 2010 |  |
+| 3263 | Barmen | Merishausen | 2010 |  |
+| 3264 | Chleebuck | Thayngen | 2010 |  |
+| 3266 | Braaten | Merishausen | 2010 |  |
+| 3267 | Uf der Tüele | Merishausen | 2010 |  |
+| 3268 | Geisshalde | Beringen | 2010 |  |
+| 3269 | Rietwisen | Beringen | 2010 |  |
+| 3270 | Chälen | Beggingen | 2010 |  |
+| 3272 | Hohrainchäpfli | Schaffhausen | 2010 |  |
+| 3273 | Talmüli | Schleitheim | 2010 | 2017 |
+| 3274 | Staufenberg | Schleitheim | 2010 |  |
+| 3275 | Lyten | Merishausen | 2010 |  |
+| 3276 | Haartel | Wilchingen | 2010 |  |
+| 3279 | Merishausen | Merishausen | 2010 |  |
+| 3280 | Uf der Stig | Schaffhausen | 2010 |  |
+| 3281 | Heidenbomm | Beggingen, Merishausen | 2010 |  |
+| 3282 | Tenterenberg | Siblingen | 2010 |  |
+| 3283 | Winkelacker | Schaffhausen | 2010 |  |
+| 3284 | Randenhorn | Merishausen | 2010 |  |
+| 3288 | Pöschen | Bargen | 2010 |  |
+| 3291 | Galliwisen | Bargen | 2010 |  |
+| 3292 | Schenenbüel | Bargen | 2010 |  |
+| 3293 | Haslenacker | Merishausen | 2010 |  |
+| 3296 | Grätental | Merishausen | 2010 |  |
+| 3298 | Birbistel | Schleitheim | 2010 |  |
+| 3300 | Heerenbergli | Beggingen | 2010 |  |
+| 3304 | Gerenbuck | Schaffhausen | 2010 |  |
+| 3307 | Hinteres Freudental | Merishausen | 2010 |  |
+| 3313 | Wangental | Wilchingen | 2010 |  |
+| 3314 | Santiergen | Schleitheim | 2010 |  |
+| 3317 | Chuttler | Thayngen | 2010 |  |
+| 3318 | Lieblosental | Beringen | 2010 |  |
+| 3319 | Hagenturm | Merishausen | 2010 |  |
+| 3323 | Staanenbergli | Merishausen | 2010 |  |
+| 3327 | Hanesbüel | Thayngen | 2010 |  |
+|  | Kanton Appenzell Ausserrhoden |  |  |  |
+| 1705 | Giger | Gais | 2010 |  |
+| 1708 | Nusshalden | Hundwil | 2010 |  |
+|  | Kanton Appenzell Innerrhoden |  |  |  |
+| 1743 | Hoher Kasten | Rüte | 2010 |  |
+| 1749 | Alp Sigel | Schwende | 2010 |  |
+| 1755 | Hüslers | Schlatt-Haslen | 2010 |  |
+| 1756 | Halten | Schwende | 2010 |  |
+|  | Kanton St. Gallen |  |  |  |
+| 240 | Rüti | Mels | 2010 |  |
+| 242 | Rheindamm Bendern | Sennwald | 2010 |  |
+| 252 | Linthdamm | Schänis | 2010 |  |
+| 257 | Hinterbetlis | Amden | 2010 |  |
+| 261 | Plättli | Amden | 2010 |  |
+| 262 | Haslengaden | Amden | 2010 |  |
+| 263 | Berg | Quarten | 2010 |  |
+| 265 | Grütt | Weesen | 2010 |  |
+| 268 | Hinterer Josen | Walenstadt | 2010 |  |
+| 269 | Schloss | Sargans | 2010 |  |
+| 275 | Eichbühl | Sevelen | 2010 |  |
+| 276 | Portnol | Sevelen | 2010 |  |
+| 283 | Verlüls | Wartau | 2010 |  |
+| 284 | Capätsch | Wartau | 2010 |  |
+| 285 | Ruine Wartau | Wartau | 2010 |  |
+| 291 | Sonnenberg | Wartau | 2010 |  |
+| 299 | Lochberg | Wartau | 2010 |  |
+| 300 | Hinterspina | Mels | 2010 |  |
+| 306 | Älpeli | Mels | 2010 |  |
+| 307 | Vorderspina | Mels | 2010 |  |
+| 308 | Heiligkreuz | Mels | 2010 |  |
+| 309 | Engen | Walenstadt | 2010 |  |
+| 317 | Bergweid | Mels | 2010 |  |
+| 320 | Ruine Freudenberg | Bad Ragaz | 2010 |  |
+| 331 | Tal | Pfäfers | 2010 |  |
+| 340 | Valenserberg | Pfäfers | 2010 |  |
+| 354 | Vättis Pardätsch | Pfäfers | 2010 |  |
+| 356 | Rofanätschli | Pfäfers | 2010 |  |
+| 359 | Rheindamm Schwetti | Wartau | 2010 |  |
+| 361 | Rheindamm Trübbach | Wartau | 2010 |  |
+| 363 | Rittersberg | Weesen | 2010 |  |
+| 364 | Cholholz | Schänis | 2010 |  |
+| 365 | Faren | Amden | 2010 |  |
+| 372 | Buechlet | Quarten | 2010 |  |
+| 375 | Schilt | Quarten | 2010 |  |
+| 377 | Landig | Schänis, Weesen | 2010 | 2017 |
+| 381 | Major | Wartau | 2010 |  |
+| 383 | Danggabünt | Wartau | 2010 |  |
+| 384 | Plattis-Chopf | Wartau | 2010 |  |
+| 386 | Malin | Wartau | 2010 |  |
+| 387 | Grüt | Wartau | 2010 |  |
+| 395 | Rollibach | Flums | 2010 |  |
+| 396 | Saxerberg | Wartau | 2010 |  |
+| 398 | Langhalde | Sargans, Wartau | 2010 |  |
+| 399 | Goodenberg | Wartau | 2010 |  |
+| 405 | Rheindamm Ruggell | Sennwald | 2010 |  |
+| 409 | Chrüzboden | Bad Ragaz | 2010 |  |
+| 417 | Valenserberg Gletti | Pfäfers | 2010 |  |
+| 418 | Egg | Pfäfers | 2010 |  |
+| 422 | Planggen | Pfäfers | 2010 |  |
+| 425 | Guger | Pfäfers | 2010 |  |
+| 428 | Rheindamm Sennwald | Altstätten, Sennwald | 2010 |  |
+| 429 | Rheindamm Rheinau | Buchs, Sennwald | 2010 |  |
+| 432 | Rheindamm Burgerau | Buchs, Sevelen | 2010 |  |
+| 434 | Rheindamm Sevelen | Sevelen, Wartau | 2010 |  |
+| 435 | Rheindamm Sarganser Au | Sargans, Wartau | 2010 |  |
+| 602 | Rossfallen | Bütschwil-Ganterschwil | 2010 |  |
+| 626 | Oberberg | Neckertal | 2010 |  |
+| 630 | Ober Schwendi | Neckertal | 2010 |  |
+| 631 | Brand | Neckertal | 2010 |  |
+| 639 | Oberstein | Mosnang | 2010 |  |
+| 640 | Breiten | Neckertal | 2010 |  |
+| 647 | Ruine Neutoggenburg | Oberhelfenschwil | 2010 |  |
+| 652 | Töbeliberg | Mosnang | 2010 |  |
+| 663 | Schnebelhorn | Mosnang | 2010 |  |
+| 676 | Schwamm | Mosnang | 2010 |  |
+| 680 | Chellenspitz | Mosnang | 2010 |  |
+| 682 | Schochen | Mosnang | 2010 |  |
+| 700 | Flisalp | Wildhaus-Alt St. Johann | 2010 |  |
+| 721 | Walau | Amden | 2010 |  |
+| 722 | Obloch | Amden | 2010 |  |
+| 724 | Stadtner Lüsis | Walenstadt | 2010 |  |
+| 725 | Breitplangg | Walenstadt | 2010 |  |
+| 727 | Chegelplatz | Walenstadt | 2010 |  |
+| 728 | Falggelen | Walenstadt | 2010 |  |
+| 739 | Halden | Uzwil | 2010 |  |
+| 742 | Grund | Jonschwil | 2010 |  |
+| 748 | Silberbüel | Mosnang | 2010 | 2017 |
+| 752 | Neuau | Oberriet | 2010 |  |
+| 759 | Rüfenen | Mosnang | 2010 |  |
+| 771 | Chapf | Wattwil | 2010 | 2017 |
+| 778 | Küeschtewasen | Altstätten | 2010 |  |
+| 779 | Vordere Better | Altstätten | 2010 |  |
+| 782 | Better | Altstätten, Sennwald | 2010 |  |
+| 784 | Eidenen | Sennwald | 2010 |  |
+| 786 | Stauberenfirst | Sennwald | 2010 |  |
+| 787 | Stelli | Sennwald | 2010 |  |
+| 788 | Stoss | Sennwald | 2010 |  |
+| 790 | Saxer Heuberge | Sennwald | 2010 |  |
+| 792 | Sonnenbüchel | Nesslau | 2010 |  |
+| 799 | Planggen | Wildhaus-Alt St. Johann | 2010 |  |
+| 804 | Alplichopf | Wildhaus-Alt St. Johann | 2010 |  |
+| 808 | Schwanten | Schänis | 2010 |  |
+| 811 | Ruestelplangg | Schänis | 2010 |  |
+| 814 | Laubegg | Quarten | 2010 |  |
+| 815 | Schlag | Quarten | 2010 |  |
+| 817 | Garadur | Walenstadt | 2010 |  |
+| 819 | Hoch Chapf | Eichberg | 2010 |  |
+| 820 | Bodmen | Mosnang | 2010 |  |
+| 822 | Grossweid | Mosnang | 2010 |  |
+| 824 | Hofen | Mosnang | 2010 |  |
+| 827 | Bärenlöcher | Rüthi | 2010 |  |
+| 828 | Suulöcher | Altstätten | 2010 |  |
+| 829 | Rüssel | Rapperswil-Jona | 2010 |  |
+| 833 | Rheindamm Rheinau | Buchs | 2010 |  |
+| 834 | Rheindamm Alberwald | Wartau | 2010 |  |
+| 835 | Rheindamm Melser Au | Bad Ragaz, Mels, Vilters-Wangs | 2010 |  |
+| 836 | Planggi | Rüthi | 2010 |  |
+| 837 | Schären | Wildhaus-Alt St. Johann | 2010 |  |
+|  | Kanton Graubünden |  |  |  |
+| 8002 | Bovel | Maienfeld | 2010 | 2021 |
+| 8004 | Magutters | Maienfeld | 2010 | 2021 |
+| 8005 | Hof | Maienfeld | 2010 | 2021 |
+| 8006 | Fuchsenwinkel | Maienfeld | 2010 | 2021 |
+| 8007 | Heidihof | Maienfeld | 2010 | 2021 |
+| 8008 | Böden | Jenins | 2010 | 2021 |
+| 8013 | Bofel | Jenins | 2010 | 2021 |
+| 8015 | Wineggrüti | Malans | 2010 | 2021 |
+| 8016 | Ruchenberg | Malans | 2010 | 2021 |
+| 8017 | Ruchenberg | Malans | 2010 | 2021 |
+| 8018 | Rohan-Schanze | Malans | 2010 | 2021 |
+| 8020 | Hinter Wals | Landquart | 2010 | 2021 |
+| 8025 | Frettis | Landquart | 2010 | 2021 |
+| 8030 | Prafieb | Landquart | 2010 | 2021 |
+| 8034 | Gissübel | Landquart | 2010 | 2021 |
+| 8037 | Unter Vajuoza | Landquart | 2010 | 2021 |
+| 8048 | Jerätsch | Landquart | 2010 | 2021 |
+| 8049 | Frättis | Landquart, Untervaz | 2010 | 2021 |
+| 8051 | Löser | Landquart | 2010 | 2021 |
+| 8054 | Schins | Domleschg | 2021 |  |
+| 8056 | Mateilis | Untervaz | 2010 | 2021 |
+| 8064 | Padnal | Untervaz | 2010 | 2021 |
+| 8066 | Pradardua | Untervaz | 2010 | 2021 |
+| 8067 | Untervaz | Untervaz | 2010 | 2021 |
+| 8070 | Michelis Bünten | Untervaz | 2010 | 2021 |
+| 8071 | Parvaz | Trimmis | 2010 | 2021 |
+| 8077 | Vorholz | Trimmis | 2010 | 2021 |
+| 8078 | Scalaripp | Haldenstein | 2010 | 2021 |
+| 8079 | Witenen | Trimmis | 2010 | 2021 |
+| 8083 | Böfel | Haldenstein | 2010 | 2021 |
+| 8085 | Schotsch | Haldenstein | 2021 |  |
+| 8086 | Rne. Haldenstein | Haldenstein | 2021 |  |
+| 8087 | Unter Kunkels | Tamins | 2010 | 2021 |
+| 8088 | Ober Kunkels | Tamins | 2010 | 2021 |
+| 8089 | Lärchen | Haldenstein | 2010 | 2021 |
+| 8090 | Parfuoss | Haldenstein | 2010 | 2021 |
+| 8091 | Dürrboden | Haldenstein | 2010 | 2021 |
+| 8092 | Unter Fopp | Haldenstein | 2010 | 2021 |
+| 8097 | Ober Kunkels | Tamins | 2010 | 2021 |
+| 8112 | Lusbühel | Tamins | 2010 | 2021 |
+| 8113 | Mataun | Arosa | 2010 | 2021 |
+| 8114 | Girsch | Tamins | 2010 | 2021 |
+| 8118 | Runggaleida | Felsberg | 2010 | 2021 |
+| 8119 | Laschein | Felsberg | 2010 | 2021 |
+| 8125 | Muris Halden | Tamins | 2010 | 2021 |
+| 8134 | Munt Sut | Tamins, Trin | 2010 | 2021 |
+| 8135 | Cartschitscha | Tamins | 2010 | 2021 |
+| 8139 | Monhämmerli | Tamins | 2010 | 2021 |
+| 8149 | Tignuppa | Trin | 2010 | 2021 |
+| 8157 | Fatschis | Tamins, Trin | 2010 | 2021 |
+| 8166 | Pruls | Trin | 2010 | 2021 |
+| 8169 | Proclis | Trin | 2010 | 2021 |
+| 8176 | Tuma da Zislis | Domat/Ems | 2010 | 2021 |
+| 8188 | Plez | Trin | 2010 | 2021 |
+| 8189 | Giufs/Juchs | Domat/Ems | 2010 | 2021 |
+| 8190 | Gurgs | Bonaduz | 2010 | 2021 |
+| 8191 | Bot Danisch | Bonaduz | 2010 | 2021 |
+| 8192 | Tadi | Bonaduz | 2010 | 2021 |
+| 8193 | Tadi | Bonaduz | 2010 | 2021 |
+| 8197 | Caumas | Bonaduz | 2010 | 2021 |
+| 8200 | Tuals | Domleschg | 2010 | 2021 |
+| 8203 | Alp Raguta | Domleschg | 2010 | 2021 |
+| 8204 | Runcalatsch | Rhäzüns | 2010 | 2021 |
+| 8208 | Tit | Domleschg | 2010 | 2021 |
+| 8210 | Plaun digls-Mats | Domleschg | 2010 | 2021 |
+| 8215 | Pandatsch | Domleschg | 2010 | 2021 |
+| 8220 | Tarmuz Ault | Rhäzüns | 2010 | 2021 |
+| 8221 | Bles | Domleschg | 2010 | 2021 |
+| 8230 | Fontaunas | Ilanz/Glion | 2010 | 2021 |
+| 8231 | Ginedas | Domleschg | 2010 | 2021 |
+| 8235 | Purz | Domleschg | 2010 | 2021 |
+| 8239 | Vals | Ilanz/Glion | 2010 | 2021 |
+| 8245 | Pischleras | Ilanz/Glion | 2010 | 2021 |
+| 8251 | Laschignas | Domleschg | 2010 | 2021 |
+| 8252 | Gitei | Tamins | 2010 | 2021 |
+| 8270 | Mulegns | Domleschg | 2010 | 2021 |
+| 8278 | Dutg da Fontanius | Domleschg | 2010 | 2021 |
+| 8279 | Meunt | Domleschg | 2010 | 2021 |
+| 8289 | Sogn Luregn | Domleschg | 2010 | 2021 |
+| 8290 | Dusch | Domleschg | 2010 | 2021 |
+| 8292 | Bargia | Cazis | 2010 | 2021 |
+| 8300 | Schins | Domleschg | 2010 | 2021 |
+| 8301 | Pardisla | Domleschg | 2010 | 2021 |
+| 8306 | Cresta Sut | Domleschg | 2010 | 2021 |
+| 8311 | Quadra | Domleschg | 2010 | 2021 |
+| 8317 | Schall Grond | Domleschg | 2010 | 2021 |
+| 8319 | Luvreu | Cazis | 2010 | 2021 |
+| 8324 | Pardieni | Domleschg | 2021 |  |
+| 8328 | Schall Pign | Domleschg | 2010 | 2021 |
+| 8333 | Culm | Scharans | 2010 | 2021 |
+| 8339 | Auareda | Fürstenau | 2010 | 2021 |
+| 8343 | Talegnas | Scharans | 2010 | 2021 |
+| 8348 | Carvenna | Scharans | 2010 | 2021 |
+| 8352 | Scharans | Scharans | 2010 | 2021 |
+| 8353 | Terziel | Scharans, Vaz/Obervaz | 2010 | 2021 |
+| 8361 | Crap la Massa | Scharans | 2010 | 2021 |
+| 8362 | Duven | Scharans | 2010 | 2021 |
+| 8364 | St. Agata | Scharans | 2010 | 2021 |
+| 8365 | Schauenstein | Masein | 2010 | 2021 |
+| 8368 | Schauenstein | Masein | 2010 | 2021 |
+| 8369 | Prodavos Sura | Scharans | 2010 | 2021 |
+| 8371 | Prin | Scharans | 2010 | 2021 |
+| 8372 | Parnegl | Scharans | 2021 |  |
+| 8382 | Bostg | Breil/Brigels | 2010 | 2021 |
+| 8383 | Tuliu | Breil/Brigels | 2010 | 2021 |
+| 8384 | Flantuosch | Breil/Brigels | 2010 | 2021 |
+| 8385 | Mangur | Trun | 2010 | 2021 |
+| 8386 | Rna Farbergt | Trun | 2021 |  |
+| 8387 | Gravas | Trun | 2010 | 2021 |
+| 8388 | Plaun Rensch | Trun | 2010 | 2021 |
+| 8389 | Prauet | Disentis/Mustér | 2010 | 2021 |
+| 8399 | Balegna | Poschiavo | 2010 | 2021 |
+| 8403 | Fanels | Trun | 2010 | 2021 |
+| 8404 | Sut Crestas | Tujetsch | 2010 | 2021 |
+| 8408 | Sursassa | Poschiavo | 2010 | 2021 |
+| 8413 | Doss Daint | Poschiavo | 2010 | 2021 |
+| 8414 | Scurtaseu | Poschiavo | 2010 | 2021 |
+| 8422 | Ried | Arosa | 2010 | 2021 |
+| 8424 | Muschgel | Arosa | 2010 | 2021 |
+| 8427 | Ried | Arosa | 2010 | 2021 |
+| 8429 | Muschgel | Arosa | 2010 | 2021 |
+| 8430 | Unterberg | Felsberg | 2010 | 2021 |
+| 8432 | Tarnatler-Boden | Arosa | 2010 | 2021 |
+| 8434 | Plaunca-Rudera | Trin | 2010 | 2021 |
+| 8435 | Purcs | Trin | 2021 |  |
+| 8438 | Er Davos | Trin | 2010 | 2021 |
+| 8440 | Bregl | Sagogn | 2010 | 2021 |
+| 8441 | Plaun Pigniel | Sagogn | 2021 |  |
+| 8442 | Quadras | Schluein | 2010 | 2021 |
+| 8447 | Runcalosa | Ilanz/Glion | 2021 |  |
+| 8449 | Darpinaus | Ilanz/Glion | 2010 | 2021 |
+| 8451 | Fless | Ilanz/Glion | 2021 |  |
+| 8455 | Matsch | Ilanz/Glion | 2021 |  |
+| 8456 | Signina | Ilanz/Glion | 2021 |  |
+| 8458 | Peiden Boger | Ilanz/Glion | 2010 | 2021 |
+| 8459 | Murtès | Lumnezia | 2010 | 2021 |
+| 8460 | Muletg | Ilanz/Glion | 2010 | 2021 |
+| 8468 | Genastga | Lumnezia | 2010 | 2021 |
+| 8469 | Palorgna | Lumnezia | 2010 | 2021 |
+| 8471 | Saulzas | Ilanz/Glion | 2021 |  |
+| 8472 | Chischagel | Lumnezia | 2010 | 2021 |
+| 8473 | Genastga | Lumnezia | 2010 | 2021 |
+| 8475 | Planezzas | Lumnezia | 2010 | 2021 |
+| 8477 | Seglias | Lumnezia | 2010 | 2021 |
+| 8478 | Prau da Cuolm | Ilanz/Glion | 2010 | 2021 |
+| 8480 | Schmitten | Schmitten | 2010 | 2021 |
+| 8485 | Varduz | Ilanz/Glion | 2021 |  |
+| 8488 | Waldmatte | Vals | 2010 | 2021 |
+| 8490 | Tristel | Vals | 2010 | 2021 |
+| 8497 | Foppa | Lumnezia | 2010 | 2021 |
+| 8498 | Valbella | Rossa | 2010 | 2021 |
+| 8499 | Ri Dedent | Rossa | 2010 | 2021 |
+| 8501 | Cavaionc | Calanca | 2010 | 2021 |
+| 8502 | Mondan | Calanca | 2010 | 2021 |
+| 8503 | Strec | Calanca | 2010 | 2021 |
+| 8505 | Miaddi | Calanca | 2010 | 2021 |
+| 8506 | Cant | Santa Maria in Calanca | 2010 | 2021 |
+| 8507 | Scalader | Santa Maria in Calanca | 2010 | 2021 |
+| 8508 | Fontana | Buseno | 2010 | 2021 |
+| 8509 | Stabiüch | Buseno | 2010 | 2021 |
+| 8510 | Giova | Buseno | 2010 | 2021 |
+| 8512 | Eilisch | Arosa | 2010 | 2021 |
+| 8513 | Cunggel | Arosa | 2010 | 2021 |
+| 8514 | Cunggel | Arosa | 2010 | 2021 |
+| 8516 | Arabühel | Felsberg, Haldenstein | 2010 | 2021 |
+| 8517 | Los | Arosa | 2010 | 2021 |
+| 8528 | Sand | Felsberg, Haldenstein | 2010 | 2021 |
+| 8540 | Matroz | Arosa | 2010 | 2021 |
+| 8541 | Plongga | Arosa | 2010 | 2021 |
+| 8544 | Maliens Sura | Trin | 2010 | 2021 |
+| 8545 | Maliens Sura | Trin | 2010 | 2021 |
+| 8547 | Munt Sura | Tamins, Trin | 2010 | 2021 |
+| 8548 | Canals | Flims, Trin | 2010 | 2021 |
+| 8550 | Munt Sut | Trin | 2010 | 2021 |
+| 8555 | Coma | Trin | 2010 | 2021 |
+| 8560 | Samuns | Trin | 2010 | 2021 |
+| 8563 | Tuora | Sagogn | 2010 | 2021 |
+| 8564 | Foppas | Sagogn | 2010 | 2021 |
+| 8566 | Planezzas-Sut | Sagogn | 2010 | 2021 |
+| 8567 | Planezzas-Sura | Sagogn | 2010 | 2021 |
+| 8571 | Vitg Dado | Sagogn | 2010 | 2021 |
+| 8573 | S.Bistgaun | Ilanz/Glion | 2010 | 2021 |
+| 8576 | Gadastatt | Safiental | 2010 | 2021 |
+| 8577 | Scansins | Lumnezia | 2010 | 2021 |
+| 8580 | Sum Bual | Lumnezia | 2010 | 2021 |
+| 8581 | Piz Plauncas | Lumnezia | 2010 | 2021 |
+| 8584 | Mulin da Pitasch | Ilanz/Glion | 2010 | 2021 |
+| 8585 | Scuntras | Ilanz/Glion | 2010 | 2021 |
+| 8590 | Runca | Ilanz/Glion | 2010 | 2021 |
+| 8594 | Trutg | Lumnezia | 2010 | 2021 |
+| 8597 | Scuntras | Ilanz/Glion | 2010 | 2021 |
+| 8599 | Rudiala | Lumnezia | 2010 | 2021 |
+| 8600 | Rampa | Lumnezia | 2010 | 2021 |
+| 8602 | Bual | Ilanz/Glion | 2010 | 2021 |
+| 8605 | Carrera | Lumnezia | 2010 | 2021 |
+| 8615 | Tschanabrels | Lumnezia | 2010 | 2021 |
+| 8616 | Divrein | Lumnezia | 2010 | 2021 |
+| 8619 | Rumassal | Lumnezia | 2021 |  |
+| 8621 | La Val | Albula/Alvra | 2010 | 2021 |
+| 8622 | Tschamiu | Lumnezia | 2010 | 2021 |
+| 8623 | Son Gieri | Albula/Alvra | 2010 | 2021 |
+| 8628 | Tgolda | Albula/Alvra | 2010 | 2021 |
+| 8629 | Trestel | Lumnezia, Vals | 2010 | 2021 |
+| 8631 | Brienz | Albula/Alvra | 2010 | 2021 |
+| 8632 | Cistiarna | Lumnezia | 2010 | 2021 |
+| 8634 | Pruel | Lumnezia | 2010 | 2021 |
+| 8636 | Tauf | Albula/Alvra | 2010 | 2021 |
+| 8637 | Cresta Bernard | Albula/Alvra | 2010 | 2021 |
+| 8642 | Mariaga | Vals | 2010 | 2021 |
+| 8643 | Igl Plaz | Albula/Alvra | 2010 | 2021 |
+| 8646 | Mons | Lumnezia | 2010 | 2021 |
+| 8647 | Mittel-Feistenberg | Vals | 2010 | 2021 |
+| 8649 | Montaschg | Vals | 2010 | 2021 |
+| 8651 | Val Tui | Lumnezia | 2010 | 2021 |
+| 8653 | Hasagada | Vals | 2010 | 2021 |
+| 8656 | Plansch | Vals | 2010 | 2021 |
+| 8658 | Carnalta | Rossa | 2010 | 2021 |
+| 8660 | Camanna | Calanca | 2010 | 2021 |
+| 8663 | La Motta | Calanca | 2010 | 2021 |
+| 8664 | Boliv | Calanca | 2010 | 2021 |
+| 8669 | Mont di Caute | Calanca | 2010 | 2021 |
+| 8674 | Refontana | Calanca | 2010 | 2021 |
+| 8675 | Monti di San Carlo | Buseno | 2010 | 2021 |
+| 8679 | Bald | Santa Maria in Calanca | 2010 | 2021 |
+| 8684 | Mazzucan | Buseno | 2010 | 2021 |
+| 8686 | Monti di San Vittore | Buseno | 2010 | 2021 |
+| 8693 | Hinter-Ochsenberg | Fläsch | 2010 | 2021 |
+| 8699 | Saguein | Seewis im Prättigau | 2010 | 2021 |
+| 8715 | Carstolia | Schiers | 2010 | 2021 |
+| 8718 | Schibabüel | Schiers | 2021 |  |
+| 8719 | Marola | Landquart | 2010 | 2021 |
+| 8720 | Hirzenboden | Landquart, Untervaz | 2010 | 2021 |
+| 8721 | Studenberg | Untervaz | 2010 | 2021 |
+| 8722 | Cyprianspitz | Trimmis | 2010 | 2021 |
+| 8724 | Pardätsch | Trimmis | 2010 | 2021 |
+| 8730 | Batänja | Haldenstein | 2010 | 2021 |
+| 8732 | Martschällis | Trimmis | 2021 |  |
+| 8733 | Sasserdunt | Haldenstein | 2021 |  |
+| 8734 | Berg | Haldenstein | 2010 | 2021 |
+| 8736 | La Rusna | Trin | 2010 | 2021 |
+| 8737 | Schneca | Flims, Trin | 2010 | 2021 |
+| 8738 | Bargis | Trin | 2010 | 2021 |
+| 8741 | Planezzas | Laax | 2021 |  |
+| 8744 | Ruine Nieder Juvalta | Rothenbrunnen | 2010 | 2021 |
+| 8745 | La Caglia | Ilanz/Glion | 2010 | 2021 |
+| 8748 | Ogna da Pardiala | Breil/Brigels | 2010 | 2021 |
+| 8749 | Innerhof | Safiental | 2021 |  |
+| 8755 | Plattas | Cazis | 2010 | 2021 |
+| 8761 | Clesalenz | Tschappina | 2010 | 2021 |
+| 8764 | Schautschen | Albula/Alvra | 2010 | 2021 |
+| 8772 | Tgampi | Albula/Alvra | 2010 | 2021 |
+| 8773 | Vazerol | Albula/Alvra | 2010 | 2021 |
+| 8775 | Curtins | Bergün Filisur | 2010 | 2021 |
+| 8776 | Clavasuras | Medel (Lucmagn) | 2021 |  |
+| 8777 | Acla Sut | Lohn | 2021 |  |
+| 8778 | Pnez | Bergün Filisur | 2010 | 2021 |
+| 8782 | Plattas | Albula/Alvra | 2010 | 2021 |
+| 8783 | Rundandagls | Albula/Alvra | 2010 | 2021 |
+| 8784 | God Davos | Bergün Filisur | 2010 | 2021 |
+| 8786 | Muntatsch | Zuoz | 2010 | 2021 |
+| 8789 | Studamatt | Vals | 2010 | 2021 |
+| 8791 | Nassel | Mesocco | 2010 | 2021 |
+| 8792 | Soliva | Mesocco | 2010 | 2021 |
+| 8798 | Soladro | Soazza | 2010 | 2021 |
+| 8799 | Selva | Soazza | 2010 | 2021 |
+| 8801 | Giovegna | Soazza | 2010 | 2021 |
+| 8802 | Val de Posseira | Soazza | 2010 | 2021 |
+| 8803 | Von | Lostallo | 2010 | 2021 |
+| 8805 | Tec Longh | Lostallo | 2010 | 2021 |
+| 8806 | Ronch | Grono | 2010 | 2021 |
+| 8807 | Prepianto | San Vittore | 2010 | 2021 |
+| 8808 | Bellen | San Vittore | 2010 | 2021 |
+| 8809 | Alva | San Vittore | 2010 | 2021 |
+| 8810 | Bregnon | San Vittore | 2010 | 2021 |
+| 8811 | Mont di Prebonella | Roveredo | 2010 | 2021 |
+| 8812 | Mont di Rodas | Roveredo | 2010 | 2021 |
+| 8813 | Guscha | Maienfeld | 2010 | 2021 |
+| 8817 | Elltal | Fläsch | 2010 | 2021 |
+| 8821 | Tanafreida | Seewis im Prättigau | 2010 | 2021 |
+| 8823 | Terlana | Seewis im Prättigau | 2021 |  |
+| 8827 | Caral | Seewis im Prättigau | 2010 | 2021 |
+| 8829 | Patenn | Seewis im Prättigau | 2010 | 2021 |
+| 8832 | Stettli | Seewis im Prättigau | 2010 | 2021 |
+| 8833 | Pilidetta | Seewis im Prättigau | 2010 | 2021 |
+| 8834 | Sponda | Grüsch, Schiers | 2010 | 2021 |
+| 8839 | Mundaditsch | Schiers | 2010 | 2021 |
+| 8840 | Munts | Grüsch, Seewis im Prättigau | 2010 | 2021 |
+| 8841 | Munza | Seewis im Prättigau | 2010 | 2021 |
+| 8845 | Saldos | Seewis im Prättigau | 2010 | 2021 |
+| 8846 | Pferpfier | Schiers | 2010 | 2021 |
+| 8848 | Eraplana | Schiers | 2010 | 2021 |
+| 8849 | Valtscharnus | Landquart, Untervaz | 2010 | 2021 |
+| 8850 | Vallils | Untervaz | 2010 | 2021 |
+| 8854 | Oberberge | Untervaz | 2010 | 2021 |
+| 8856 | Sässlina | Haldenstein | 2010 | 2021 |
+| 8857 | Funtanolja | Haldenstein | 2010 | 2021 |
+| 8858 | Vadres | Trin | 2010 | 2021 |
+| 8860 | Prau Tumasch | Flims | 2010 | 2021 |
+| 8862 | Saledis | Flims | 2010 | 2021 |
+| 8866 | Halda | Flims | 2010 | 2021 |
+| 8867 | Mittelkriz | Flims | 2010 | 2021 |
+| 8869 | Muntatsch | Flims | 2010 | 2021 |
+| 8876 | Conn | Flims | 2010 | 2021 |
+| 8878 | Panadeglias | Schluein | 2010 | 2021 |
+| 8881 | Acla Gronda | Ilanz/Glion | 2021 |  |
+| 8882 | Vintgins | Ilanz/Glion, Schluein | 2010 | 2021 |
+| 8885 | Ogna da Pardiala | Breil/Brigels | 2010 | 2021 |
+| 8886 | Serenera | Breil/Brigels | 2010 | 2021 |
+| 8888 | Baria dil Stefen | Cazis | 2010 | 2021 |
+| 8889 | Prau da l’Alp | Cazis | 2021 |  |
+| 8892 | Rüs | Cazis | 2010 | 2021 |
+| 8894 | Rüs | Cazis | 2010 | 2021 |
+| 8896 | Combras | Cazis | 2010 | 2021 |
+| 8897 | Glateren | Davos, Schmitten | 2010 | 2021 |
+| 8899 | Combras | Cazis | 2010 | 2021 |
+| 8900 | Paliu Mala | Cazis | 2010 | 2021 |
+| 8909 | Plaun | Cazis | 2010 | 2021 |
+| 8911 | Baria Fritsch | Flerden | 2010 | 2021 |
+| 8912 | Pardela | Schmitten | 2010 | 2021 |
+| 8915 | Auf dem Boden | Tschappina | 2010 | 2021 |
+| 8916 | Chalberweid | Tschappina | 2010 | 2021 |
+| 8918 | Börter | Tschappina | 2010 | 2021 |
+| 8920 | Rofna | Lantsch/Lenz | 2010 | 2021 |
+| 8922 | Pargnung | Albula/Alvra, Vaz/Obervaz | 2010 | 2021 |
+| 8923 | Zalaint | Schmitten | 2010 | 2021 |
+| 8924 | Munter | Lantsch/Lenz | 2010 | 2021 |
+| 8926 | Val Meltger | Lantsch/Lenz | 2010 | 2021 |
+| 8929 | Baselgia Viglia | Albula/Alvra, Lantsch/Lenz | 2010 | 2021 |
+| 8930 | Propissi Sot | Albula/Alvra | 2010 | 2021 |
+| 8931 | Runchols | Bergün Filisur | 2010 | 2021 |
+| 8938 | Inner Glas | Tschappina | 2010 | 2021 |
+| 8939 | Davos Ses | Albula/Alvra | 2010 | 2021 |
+| 8940 | Nutatsch | Albula/Alvra, Lantsch/Lenz | 2010 | 2021 |
+| 8942 | Unter-Rongelen | Rongellen | 2010 | 2021 |
+| 8945 | Plan Macov | Bergün Filisur | 2010 | 2021 |
+| 8946 | Bualet | Albula/Alvra | 2010 | 2021 |
+| 8948 | Sunderas | Albula/Alvra | 2010 | 2021 |
+| 8949 | Prada | Albula/Alvra | 2010 | 2021 |
+| 8955 | Sunderas | Albula/Alvra | 2010 | 2021 |
+| 8959 | Foppa | Albula/Alvra | 2010 | 2021 |
+| 8963 | Chaclauet | Bergün Filisur | 2010 | 2021 |
+| 8964 | Blais Torta | Bergün Filisur | 2010 | 2021 |
+| 8971 | Pro d’Men | Bergün Filisur | 2010 | 2021 |
+| 8977 | Latschs | Bergün Filisur | 2010 | 2021 |
+| 8978 | Quedras | S-chanf, Zuoz | 2010 | 2021 |
+| 8979 | Rischeili | Vals | 2010 | 2021 |
+| 8982 | Güngel | Vals | 2010 | 2021 |
+| 8983 | Dri Tachli | Vals | 2010 | 2021 |
+| 8985 | Peiler Bärga | Vals | 2010 | 2021 |
+| 8986 | Glarr | Vals | 2010 | 2021 |
+| 8988 | Pradatsch Grand | Madulain, Zuoz | 2010 | 2021 |
+| 8991 | Pradatsch | Madulain | 2010 | 2021 |
+| 8994 | Balmschli | Vals | 2010 | 2021 |
+| 8995 | Balmatachli | Vals | 2010 | 2021 |
+| 8999 | Giasum | Mesocco | 2010 | 2021 |
+| 9006 | Druna | Soazza | 2010 | 2021 |
+| 9007 | Casella | Soazza | 2010 | 2021 |
+| 9014 | Lottan | Bregaglia | 2010 | 2021 |
+| 9016 | Caccior | Bregaglia | 2010 | 2021 |
+| 9018 | Tumbler | Bregaglia | 2010 | 2021 |
+| 9020 | Caccior | Bregaglia | 2010 | 2021 |
+| 9021 | Caccior | Bregaglia | 2010 | 2021 |
+| 9022 | Luvadina | Seewis im Prättigau | 2010 | 2021 |
+| 9024 | Chlei Platte | Grüsch | 2010 | 2021 |
+| 9025 | Cavadürli | Grüsch | 2010 | 2021 |
+| 9030 | Eggli | Grüsch | 2010 | 2021 |
+| 9031 | Vadursch | Seewis im Prättigau | 2010 | 2021 |
+| 9033 | Rüti | Schiers | 2010 | 2021 |
+| 9040 | Hinter Cant | Grüsch, Schiers | 2010 | 2021 |
+| 9051 | Ral | Grüsch | 2010 | 2021 |
+| 9056 | Stafels | Schiers | 2010 | 2021 |
+| 9058 | Casällas | Grüsch | 2010 | 2021 |
+| 9059 | Terschieb | Schiers | 2010 | 2021 |
+| 9061 | Ganschier | Luzein, Schiers | 2010 | 2021 |
+| 9063 | Eggen | Grüsch | 2010 | 2021 |
+| 9066 | Plonggis | Luzein | 2010 | 2021 |
+| 9067 | Foppa | Luzein | 2010 | 2021 |
+| 9068 | Börtji | Furna, Jenaz | 2010 | 2021 |
+| 9069 | Calondis | Luzein | 2010 | 2021 |
+| 9080 | Plausi | Luzein | 2010 | 2021 |
+| 9082 | Nuois | Luzein | 2010 | 2021 |
+| 9083 | Sunniboden | Grüsch | 2021 |  |
+| 9084 | Börtji | Luzein | 2010 | 2021 |
+| 9088 | Schluocht | Grüsch | 2010 | 2021 |
+| 9091 | Tälfsch | Küblis | 2021 |  |
+| 9092 | Vadrain | Valsot | 2010 | 2021 |
+| 9093 | Balsarom | Valsot | 2010 | 2021 |
+| 9095 | Plan Grond | Valsot | 2010 | 2021 |
+| 9100 | Pra San Peder | Valsot | 2010 | 2021 |
+| 9105 | Pradatsch | Valsot | 2010 | 2021 |
+| 9107 | Praschan | Valsot | 2010 | 2021 |
+| 9108 | Chantata | Valsot | 2010 | 2021 |
+| 9114 | Tschardaina | Valsot | 2010 | 2021 |
+| 9123 | Naraus | Flims | 2010 | 2021 |
+| 9133 | Marièrs | Scuol | 2010 | 2021 |
+| 9138 | Plan da porchs | Scuol | 2021 |  |
+| 9146 | Ault la Runca | Flims | 2010 | 2021 |
+| 9147 | Pra da Punt | Scuol | 2010 | 2021 |
+| 9151 | Buzzera | Scuol | 2010 | 2021 |
+| 9177 | Brinzeuls | Laax | 2010 | 2021 |
+| 9181 | Suronnas | Scuol | 2010 | 2021 |
+| 9183 | Furmièrs | Scuol | 2010 | 2021 |
+| 9186 | Viluorna | Scuol | 2010 | 2021 |
+| 9189 | Paternaus | Falera | 2010 | 2021 |
+| 9190 | Flurius | Falera | 2010 | 2021 |
+| 9191 | Cavarschons | Falera | 2010 | 2021 |
+| 9195 | Chaposch | Scuol | 2010 | 2021 |
+| 9197 | Godplan | Scuol | 2010 | 2021 |
+| 9199 | Val Schameala | Vaz/Obervaz | 2010 | 2021 |
+| 9200 | Spoina | Vaz/Obervaz | 2010 | 2021 |
+| 9203 | Porclas | Vaz/Obervaz | 2010 | 2021 |
+| 9204 | Budagnis | Vaz/Obervaz | 2010 | 2021 |
+| 9205 | Porclas | Vaz/Obervaz | 2010 | 2021 |
+| 9206 | Creusen | Scharans, Vaz/Obervaz | 2010 | 2021 |
+| 9211 | Got da Lareschs | Vaz/Obervaz | 2010 | 2021 |
+| 9213 | Bargias | Vaz/Obervaz | 2010 | 2021 |
+| 9220 | Rain digl Lai | Vaz/Obervaz | 2010 | 2021 |
+| 9223 | Careins | Vaz/Obervaz | 2010 | 2021 |
+| 9227 | Teuas | Vaz/Obervaz | 2010 | 2021 |
+| 9228 | Mos | Vaz/Obervaz | 2010 | 2021 |
+| 9229 | Pas-cheus | Vaz/Obervaz | 2010 | 2021 |
+| 9233 | Solas | Vaz/Obervaz | 2010 | 2021 |
+| 9236 | Schlasung | Albula/Alvra | 2010 | 2021 |
+| 9238 | Stavialas | Lumnezia | 2010 | 2021 |
+| 9240 | Summaplaunca | Lumnezia | 2010 | 2021 |
+| 9244 | Mulegn | Albula/Alvra | 2010 | 2021 |
+| 9247 | Sendas | Albula/Alvra | 2010 | 2021 |
+| 9248 | Radons | Albula/Alvra | 2010 | 2021 |
+| 9251 | Planezza | Albula/Alvra | 2010 | 2021 |
+| 9255 | Pro digl Begl | Albula/Alvra | 2010 | 2021 |
+| 9256 | Plan digl Bistgat | Albula/Alvra | 2010 | 2021 |
+| 9260 | Dartschapetta | Albula/Alvra | 2010 | 2021 |
+| 9261 | Rungs | Albula/Alvra | 2010 | 2021 |
+| 9262 | Nesch | Albula/Alvra, Surses | 2010 | 2021 |
+| 9264 | Prada | Surses | 2010 | 2021 |
+| 9268 | Motta Vallac | Surses | 2010 | 2021 |
+| 9269 | Ratitsch | Surses | 2010 | 2021 |
+| 9271 | Salez | Surses | 2010 | 2021 |
+| 9275 | Prada Setga | Surses | 2010 | 2021 |
+| 9276 | Motta da Parpi | Surses | 2010 | 2021 |
+| 9277 | Salaschigns | Surses | 2010 | 2021 |
+| 9280 | Glignia | Surses | 2010 | 2021 |
+| 9281 | La Badogna | Surses | 2010 | 2021 |
+| 9282 | Pro Barlegn | Surses | 2010 | 2021 |
+| 9283 | Crap Barnagn | Surses | 2010 | 2021 |
+| 9285 | Fops | Surses | 2010 | 2021 |
+| 9286 | Talvangas | Surses | 2010 | 2021 |
+| 9289 | Pro Lung | Surses | 2010 | 2021 |
+| 9292 | Rudnal | Surses | 2010 | 2021 |
+| 9293 | Monas | Surses | 2010 | 2021 |
+| 9294 | Rudnal | Surses | 2010 | 2021 |
+| 9296 | Senslas | Surses | 2010 | 2021 |
+| 9299 | Crestas da Palpuogna | Bergün Filisur | 2010 | 2021 |
+| 9300 | Tinizong | Surses | 2010 | 2021 |
+| 9301 | Gioppa | Surses | 2010 | 2021 |
+| 9302 | Fotgs | Surses | 2010 | 2021 |
+| 9303 | Tgant Pensa | Surses | 2010 | 2021 |
+| 9304 | Parseiras da Fotgs | Surses | 2010 | 2021 |
+| 9306 | Proschen-Dafora | Surses | 2010 | 2021 |
+| 9308 | Foppa | Surses | 2010 | 2021 |
+| 9314 | Tigia | Surses | 2010 | 2021 |
+| 9316 | Tscheppa | Surses | 2010 | 2021 |
+| 9317 | Clavo Soura | Surses | 2010 | 2021 |
+| 9318 | Amodeus | Surses | 2010 | 2021 |
+| 9320 | Campsut | Avers | 2010 | 2021 |
+| 9321 | Macsur | Avers | 2010 | 2021 |
+| 9322 | Macsur | Avers | 2010 | 2021 |
+| 9323 | Alp Platta | Avers | 2010 | 2021 |
+| 9325 | Ramsa | Avers | 2010 | 2021 |
+| 9330 | Höjahus | Avers | 2010 | 2021 |
+| 9332 | Suossa | Mesocco | 2010 | 2021 |
+| 9334 | Fiess | Mesocco | 2010 | 2021 |
+| 9335 | Caurga | Mesocco | 2010 | 2021 |
+| 9337 | Gei Sura | Mesocco | 2021 |  |
+| 9339 | Ranghei | Mesocco | 2010 | 2021 |
+| 9342 | Lagüzzon | Poschiavo | 2010 | 2021 |
+| 9346 | Gesc | Mesocco | 2010 | 2021 |
+| 9347 | Valineu | Mesocco | 2010 | 2021 |
+| 9349 | Sulegn | Mesocco | 2010 | 2021 |
+| 9352 | Vündül | Poschiavo | 2010 | 2021 |
+| 9354 | Pei | Mesocco | 2010 | 2021 |
+| 9356 | Zarera | Poschiavo | 2010 | 2021 |
+| 9360 | Splüga | Poschiavo | 2010 | 2021 |
+| 9364 | Dava | Poschiavo | 2010 | 2021 |
+| 9366 | Prairol | Poschiavo | 2010 | 2021 |
+| 9368 | Scelbez | Poschiavo | 2010 | 2021 |
+| 9374 | Stabli da Varuna | Poschiavo | 2010 | 2021 |
+| 9377 | Motta da Cadera | Poschiavo | 2010 | 2021 |
+| 9380 | Cansumé | Poschiavo | 2010 | 2021 |
+| 9385 | Somdoss | Poschiavo | 2010 | 2021 |
+| 9396 | Puntiglia | Poschiavo | 2010 | 2021 |
+| 9397 | La Crota | Poschiavo | 2010 | 2021 |
+| 9401 | La Bosca | Poschiavo | 2010 | 2021 |
+| 9403 | Funtania | Poschiavo | 2010 | 2021 |
+| 9404 | Doss | Poschiavo | 2010 | 2021 |
+| 9408 | Li Gargati | Poschiavo | 2010 | 2021 |
+| 9409 | Barghi | Poschiavo | 2010 | 2021 |
+| 9412 | Scimingot | Poschiavo | 2010 | 2021 |
+| 9413 | Suasar Dafö | Poschiavo | 2010 | 2021 |
+| 9414 | San Romerio | Brusio | 2010 | 2021 |
+| 9415 | Predusasc | Brusio | 2010 | 2021 |
+| 9418 | Li Murus | Brusio | 2010 | 2021 |
+| 9419 | Piaz | Brusio | 2010 | 2021 |
+| 9420 | Stavaiun | Brusio | 2010 | 2021 |
+| 9424 | Zavena | Brusio | 2010 | 2021 |
+| 9427 | Irola | Brusio | 2010 | 2021 |
+| 9429 | Val Irola | Brusio | 2010 | 2021 |
+| 9430 | Forba | Brusio | 2021 |  |
+| 9432 | Pradel | Brusio | 2010 | 2021 |
+| 9433 | Cavaione | Brusio | 2010 | 2021 |
+| 9434 | Braga | Brusio | 2010 | 2021 |
+| 9439 | Scala | Brusio | 2010 | 2021 |
+| 9443 | Mälbereggen | Luzein | 2010 | 2021 |
+| 9444 | Aschüel | Luzein | 2010 | 2021 |
+| 9447 | Hundmeder | Luzein | 2010 | 2021 |
+| 9450 | Meder | Luzein | 2010 | 2021 |
+| 9457 | Rufinetia | Klosters-Serneus | 2010 | 2021 |
+| 9458 | Leidwang | Klosters-Serneus | 2010 | 2021 |
+| 9462 | Arensa | Klosters-Serneus | 2010 | 2021 |
+| 9464 | Rafailis | Klosters-Serneus | 2010 | 2021 |
+| 9466 | Ober Sattel | Klosters-Serneus | 2010 | 2021 |
+| 9472 | Spadlen | Klosters-Serneus | 2010 | 2021 |
+| 9473 | Sattelflue | Klosters-Serneus | 2010 | 2021 |
+| 9479 | Tanail | Fideris | 2010 | 2021 |
+| 9482 | Palü | Valsot | 2010 | 2021 |
+| 9484 | Palavrain | Valsot | 2010 | 2021 |
+| 9485 | Fazadra | Klosters-Serneus | 2010 | 2021 |
+| 9486 | Fraschmardin | Klosters-Serneus | 2010 | 2021 |
+| 9487 | Schluocht | Klosters-Serneus | 2010 | 2021 |
+| 9488 | Cadieris | Fideris | 2010 | 2021 |
+| 9490 | Plan da la Charbunera | Valsot | 2010 | 2021 |
+| 9494 | Truois | Scuol | 2010 | 2021 |
+| 9497 | Murtaröl | Scuol | 2010 | 2021 |
+| 9499 | Alp Suot | Scuol | 2021 |  |
+| 9503 | Sulains | Scuol | 2010 | 2021 |
+| 9504 | Suot Duas | Scuol | 2010 | 2021 |
+| 9510 | Prasarinun | Scuol | 2010 | 2021 |
+| 9512 | Charnadüras | Zernez | 2010 | 2021 |
+| 9513 | Arplan | Scuol | 2010 | 2021 |
+| 9515 | Carrera | Safiental | 2010 | 2021 |
+| 9518 | La Serra | Zernez | 2010 | 2021 |
+| 9520 | Bugnaidas | Zernez | 2010 | 2021 |
+| 9522 | Walihof | Safiental | 2010 | 2021 |
+| 9523 | Hofer-Hütta | Safiental | 2010 | 2021 |
+| 9524 | Hütti | Safiental | 2010 | 2021 |
+| 9525 | Chadench | Zernez | 2010 | 2021 |
+| 9527 | Suransun | Zillis-Reischen | 2010 | 2021 |
+| 9528 | Samest Sut | Zillis-Reischen | 2010 | 2021 |
+| 9529 | Closiras | Lohn | 2010 | 2021 |
+| 9530 | Pradatsch | S-chanf | 2010 | 2021 |
+| 9532 | God Susauna | S-chanf | 2010 | 2021 |
+| 9533 | Pro da Peadra | Mathon | 2010 | 2021 |
+| 9534 | Bächer-Hütta | Safiental | 2010 | 2021 |
+| 9535 | Cultira Dafora | Zillis-Reischen | 2010 | 2021 |
+| 9540 | Runtgols | Donat | 2010 | 2021 |
+| 9541 | Rofna | Donat | 2010 | 2021 |
+| 9542 | Tschessa Granda | S-chanf | 2010 | 2021 |
+| 9546 | Gasslitobel | Safiental | 2010 | 2021 |
+| 9557 | Val digl Artegl | Andeer | 2010 | 2021 |
+| 9562 | Caritsch | Andeer | 2010 | 2021 |
+| 9567 | Boda | Rheinwald | 2010 | 2021 |
+| 9568 | Peidra Grossa | Samedan | 2010 | 2021 |
+| 9569 | Proschimun | Samedan | 2010 | 2021 |
+| 9571 | Höfli | Rheinwald | 2010 | 2021 |
+| 9572 | Chalchera | Samedan | 2010 | 2021 |
+| 9573 | Drosa | Surses | 2010 | 2021 |
+| 9574 | San Gian | Celerina/Schlarigna | 2010 | 2021 |
+| 9575 | Planca | Ferrera | 2010 | 2021 |
+| 9576 | Blais Leda | Pontresina | 2010 | 2021 |
+| 9577 | Giondas | Surses | 2010 | 2021 |
+| 9579 | Mut | Ferrera | 2010 | 2021 |
+| 9581 | Stavel Veder | Ferrera | 2010 | 2021 |
+| 9582 | Anzuatsch | Avers, Ferrera | 2010 | 2021 |
+| 9583 | Pradatsch | Surses | 2010 | 2021 |
+| 9584 | Albana | Silvaplana | 2010 | 2021 |
+| 9585 | Campsut | Avers | 2010 | 2021 |
+| 9586 | Sur Ragn | Surses | 2010 | 2021 |
+| 9587 | Alp Platta | Avers | 2010 | 2021 |
+| 9588 | Albanella | Silvaplana | 2010 | 2021 |
+| 9589 | Albanatscha | Silvaplana | 2010 | 2021 |
+| 9590 | Stettlialpa | Avers | 2010 | 2021 |
+| 9593 | Zurstabüel | Avers | 2010 | 2021 |
+| 9594 | Zurstabüel | Avers | 2010 | 2021 |
+| 9595 | Chastè | Sils im Engadin/Segl | 2010 | 2021 |
+| 9596 | Zocca | Avers | 2010 | 2021 |
+| 9597 | Muotta | Sils im Engadin/Segl | 2010 | 2021 |
+| 9598 | Buels | Sils im Engadin/Segl | 2010 | 2021 |
+| 9599 | La Taiäda | Bregaglia | 2010 | 2021 |
+| 9600 | Bleisacia | Bregaglia | 2010 | 2021 |
+| 9601 | Lan Pensa da Rutic | Bregaglia | 2010 | 2021 |
+| 9602 | Plaz | Bregaglia | 2010 | 2021 |
+| 9603 | Nalghen | Bregaglia | 2010 | 2021 |
+| 9604 | Dair | Bregaglia | 2021 |  |
+| 9605 | Palza | Bregaglia | 2010 | 2021 |
+| 9608 | Dascciun | Bregaglia | 2010 | 2021 |
+| 9609 | Castelmur | Bregaglia | 2010 | 2021 |
+| 9614 | Flin | Bregaglia | 2010 | 2021 |
+| 9615 | Brentan | Bregaglia | 2010 | 2021 |
+| 9616 | Motta | Bregaglia | 2010 | 2021 |
+| 9618 | Casnac | Bregaglia | 2010 | 2021 |
+| 9620 | Pezza d’Munt | Samnaun | 2010 | 2021 |
+| 9622 | Urezza da Tea | Samnaun | 2010 | 2021 |
+| 9624 | Vanal | Samnaun | 2010 | 2021 |
+| 9625 | Salaaser-Wisen | Samnaun | 2010 | 2021 |
+| 9626 | Schlüecht | Luzein | 2010 | 2021 |
+| 9627 | Mot Salatsch | Samnaun | 2010 | 2021 |
+| 9628 | Börtermad | Luzein | 2010 | 2021 |
+| 9629 | Urezza Lischa | Samnaun | 2010 | 2021 |
+| 9630 | Mezpra | Samnaun | 2010 | 2021 |
+| 9631 | Ravaischa | Samnaun | 2010 | 2021 |
+| 9633 | Holzboden | Luzein | 2010 | 2021 |
+| 9634 | Sunnistafel | Luzein | 2010 | 2021 |
+| 9635 | Compradont | Samnaun | 2010 | 2021 |
+| 9636 | Schluchen | Luzein | 2010 | 2021 |
+| 9638 | Fedji | Luzein | 2010 | 2021 |
+| 9643 | Oberen Gadenstätt | Luzein | 2010 | 2021 |
+| 9653 | Ronggaletz | Luzein | 2010 | 2021 |
+| 9654 | Oberberg | Klosters-Serneus, Küblis | 2010 | 2021 |
+| 9656 | Clavamartsch | Küblis | 2010 | 2021 |
+| 9664 | Malfeis | Küblis | 2010 | 2021 |
+| 9669 | Bunsarsch | Klosters-Serneus | 2010 | 2021 |
+| 9678 | Tschuggen | Klosters-Serneus | 2010 | 2021 |
+| 9681 | Unter-Planggen | Klosters-Serneus | 2010 | 2021 |
+| 9682 | Flersch | Klosters-Serneus | 2010 | 2021 |
+| 9688 | Tschägi | Klosters-Serneus | 2010 | 2021 |
+| 9700 | Saloms | Valsot | 2010 | 2021 |
+| 9705 | Crusch | Valsot | 2010 | 2021 |
+| 9706 | Pardätsch | Fideris | 2010 | 2021 |
+| 9707 | Spinai | Valsot | 2010 | 2021 |
+| 9708 | Zug | Klosters-Serneus | 2010 | 2021 |
+| 9711 | Am Berg | Klosters-Serneus | 2010 | 2021 |
+| 9713 | Mot | Valsot | 2010 | 2021 |
+| 9715 | Magnüda Sura | Valsot | 2010 | 2021 |
+| 9720 | Palü | Valsot | 2010 | 2021 |
+| 9728 | God Sinestra | Valsot | 2010 | 2021 |
+| 9735 | Ruina Tschanüff | Valsot | 2010 | 2021 |
+| 9753 | Muntnaus | Scuol | 2010 | 2021 |
+| 9754 | Funtanivas | Scuol | 2010 | 2021 |
+| 9761 | Ruinatscha | Scuol | 2010 | 2021 |
+| 9768 | Chastè Steinsberg | Scuol | 2010 | 2021 |
+| 9769 | Tarasp | Scuol | 2010 | 2021 |
+| 9771 | Tulaida | Scuol | 2010 | 2021 |
+| 9775 | Teas | Scuol | 2010 | 2021 |
+| 9780 | Urezzas | Zernez | 2010 | 2021 |
+| 9781 | Valdez | Scuol | 2010 | 2021 |
+| 9784 | Flanoua | Scuol | 2010 | 2021 |
+| 9788 | Patnal | Scuol, Zernez | 2010 | 2021 |
+| 9789 | Lavuors | Zernez | 2010 | 2021 |
+| 9790 | Muraraida | Scuol | 2010 | 2021 |
+| 9798 | Lavin | Zernez | 2010 | 2021 |
+| 9800 | Nusch Dadaint | Zernez | 2010 | 2021 |
+| 9804 | Calörtsch | Safiental | 2010 | 2021 |
+| 9805 | Stn Sagliains | Zernez | 2010 | 2021 |
+| 9806 | Prada Bella | Zernez | 2010 | 2021 |
+| 9809 | Padnal | Zernez | 2010 | 2021 |
+| 9811 | Chaschinas | Zernez | 2010 | 2021 |
+| 9812 | Ils Chomps | Scuol | 2010 | 2021 |
+| 9814 | Plattas | Zernez | 2010 | 2021 |
+| 9815 | Gondas | Zernez | 2010 | 2021 |
+| 9816 | Umblin | Zernez | 2010 | 2021 |
+| 9817 | Muottas | Zernez | 2010 | 2021 |
+| 9819 | Muottas | Zernez | 2010 | 2021 |
+| 9822 | Prada d’Urezza | Zernez | 2010 | 2021 |
+| 9826 | Bord | Safiental | 2010 | 2021 |
+| 9827 | Bruschgaläschg | Safiental | 2010 | 2021 |
+| 9828 | Muttner Berge | Thusis | 2010 | 2021 |
+| 9830 | Spedlas-Vduogn | Zernez | 2010 | 2021 |
+| 9831 | Chadench | Zernez | 2010 | 2021 |
+| 9832 | Breitenberg | Zillis-Reischen | 2010 | 2021 |
+| 9834 | Samest Sura | Zillis-Reischen | 2010 | 2021 |
+| 9835 | Badér | Zillis-Reischen | 2010 | 2021 |
+| 9837 | Girs | Zillis-Reischen | 2010 | 2021 |
+| 9838 | Dasch | Lohn | 2010 | 2021 |
+| 9840 | Carols | Albula/Alvra | 2010 | 2021 |
+| 9844 | Pardatsch | Lohn | 2010 | 2021 |
+| 9845 | Bual | Lohn | 2010 | 2021 |
+| 9848 | Zanal | Zillis-Reischen | 2010 | 2021 |
+| 9850 | Chantatsch | Donat, Lohn | 2010 | 2021 |
+| 9852 | Alp da Stierva | Albula/Alvra | 2010 | 2021 |
+| 9853 | Mulagn | Lohn, Mathon | 2010 | 2021 |
+| 9857 | Spegna Lunga | Zillis-Reischen | 2010 | 2021 |
+| 9858 | God Nandet | S-chanf | 2010 | 2021 |
+| 9864 | Valvins | Donat | 2010 | 2021 |
+| 9870 | Teals | Zillis-Reischen | 2010 | 2021 |
+| 9872 | Giavaragns | Mathon | 2010 | 2021 |
+| 9873 | Tgoms | Mathon | 2010 | 2021 |
+| 9876 | Salvez | Mathon | 2010 | 2021 |
+| 9877 | Valleglia | Donat | 2010 | 2021 |
+| 9881 | Cultiras | Donat, Mathon | 2010 | 2021 |
+| 9883 | Bot Git | Donat | 2010 | 2021 |
+| 9885 | Donath | Donat | 2010 | 2021 |
+| 9886 | Scarvens | Casti-Wergenstein | 2010 | 2021 |
+| 9887 | Platta | Casti-Wergenstein | 2010 | 2021 |
+| 9890 | Casti | Casti-Wergenstein | 2010 | 2021 |
+| 9898 | Cuolm da Pignia | Andeer | 2010 | 2021 |
+| 9899 | Promischur | Andeer | 2010 | 2021 |
+| 9900 | Crasta | Zuoz | 2010 | 2021 |
+| 9901 | Promigilli | Andeer | 2010 | 2021 |
+| 9904 | Quadrellas | Zuoz | 2010 | 2021 |
+| 9909 | Spinas | Madulain | 2010 | 2021 |
+| 9910 | Gravulesch | La Punt-Chamues-ch | 2010 | 2021 |
+| 9912 | Seeberge | Andeer, Sufers | 2010 | 2021 |
+| 9917 | Igl Tufs | Ferrera | 2010 | 2021 |
+| 9918 | Gadastatt | Rheinwald | 2010 | 2021 |
+| 9924 | Unter den Bender | Rheinwald | 2010 | 2021 |
+| 9925 | Drigadma | Rheinwald | 2010 | 2021 |
+| 9928 | Eggschi | Rheinwald | 2010 | 2021 |
+| 9929 | Mittelegga | Rheinwald | 2010 | 2021 |
+| 9930 | Bruucheggen | Rheinwald | 2010 | 2021 |
+| 9931 | Brunst | Rheinwald | 2010 | 2021 |
+| 9934 | Treuabärg | Rheinwald | 2010 | 2021 |
+| 9941 | Cristolais | Celerina/Schlarigna, <br>Samedan | 2010 | 2021 |
+| 9942 | Pale Radonda | Surses | 2010 | 2021 |
+| 9943 | Crap Marsch | Surses | 2010 | 2021 |
+| 9946 | Saruels | Celerina/Schlarigna | 2010 | 2021 |
+| 9947 | Tgacrest | Surses | 2010 | 2021 |
+| 9951 | Botta Sassella | Celerina/Schlarigna | 2010 | 2021 |
+| 9953 | Foppa | Ferrera | 2010 | 2021 |
+| 9954 | Stgavatsch | Ferrera | 2010 | 2021 |
+| 9959 | Plaz | Surses | 2010 | 2021 |
+| 9960 | Cresta | Avers | 2021 |  |
+| 9961 | Avers | Avers | 2010 | 2021 |
+| 9965 | Mottas | Surses | 2010 | 2021 |
+| 9970 | Pfrunt | Avers | 2010 | 2021 |
+| 9976 | Plaun dal Sel | Sils im Engadin/Segl | 2010 | 2021 |
+| 9978 | Curtins | Sils im Engadin/Segl | 2010 | 2021 |
+| 9981 | L’Äla | Bregaglia | 2010 | 2021 |
+| 9983 | Pisnana | Bregaglia | 2010 | 2021 |
+| 9986 | Bleis | Bregaglia | 2010 | 2021 |
+| 9987 | Roticcio | Bregaglia | 2010 | 2021 |
+| 9988 | Cant | Bregaglia | 2010 | 2021 |
+| 9990 | Durbegia | Bregaglia | 2010 | 2021 |
+| 9994 | Creista | Bregaglia | 2010 | 2021 |
+| 9996 | Muntac | Bregaglia | 2010 | 2021 |
+| 9999 | Duegn | Bregaglia | 2010 | 2021 |
+| 11003 | Unterm Stein | Arosa | 2010 | 2021 |
+| 11004 | Im Berg | Arosa | 2010 | 2021 |
+| 11005 | Stellitobel | Arosa | 2010 | 2021 |
+| 11006 | Listboden | Arosa | 2010 | 2021 |
+| 11007 | Inneren Bleisa | Arosa | 2010 | 2021 |
+| 11008 | Flies | Chur | 2010 | 2021 |
+| 11013 | Meierhof | Arosa | 2010 | 2021 |
+| 11021 | Zianos | Arosa | 2010 | 2021 |
+| 11023 | Ober Pirigen | Arosa | 2010 | 2021 |
+| 11028 | Pirigen | Arosa | 2010 | 2021 |
+| 11029 | Unter Maiensäss | Arosa | 2021 |  |
+| 11030 | Maladers | Chur | 2010 | 2021 |
+| 11037 | Seewer Berg | Davos | 2010 | 2021 |
+| 11039 | Tewald | Arosa | 2010 | 2021 |
+| 11046 | Büschalp | Davos | 2010 | 2021 |
+| 11047 | Runcalier | Churwalden | 2010 | 2021 |
+| 11053 | Strelaberg | Davos | 2010 | 2021 |
+| 11055 | Chämpfenwald | Davos | 2010 | 2021 |
+| 11057 | Mederger Witi | Arosa | 2010 | 2021 |
+| 11058 | Valtschamela | Churwalden | 2010 | 2021 |
+| 11060 | Haupt | Churwalden | 2010 | 2021 |
+| 11061 | Ufem Joch | Churwalden | 2010 | 2021 |
+| 11062 | Ufem Joch | Churwalden | 2010 | 2021 |
+| 11063 | Am Berg | Davos | 2010 | 2021 |
+| 11064 | Foppa | Churwalden | 2010 | 2021 |
+| 11065 | Brüggigerberg | Churwalden | 2010 | 2021 |
+| 11066 | Meni | Churwalden | 2010 | 2021 |
+| 11068 | Schäratannen | Davos | 2010 | 2021 |
+| 11071 | Mättjen | Davos | 2010 | 2021 |
+| 11074 | Innerberg | Churwalden | 2010 | 2021 |
+| 11075 | Gämpimeder | Davos | 2010 | 2021 |
+| 11076 | Witibergmeder | Davos | 2010 | 2021 |
+| 11077 | Sältenüeb | Davos | 2010 | 2021 |
+| 11078 | Tällimeder | Davos | 2010 | 2021 |
+| 11079 | Glaris | Davos | 2010 | 2021 |
+| 11080 | Rieberalp | Davos | 2010 | 2021 |
+| 11081 | Barietta | Cazis | 2010 | 2021 |
+| 11083 | Plaun Maria | Lumnezia | 2010 | 2021 |
+| 11085 | Bual Dadens | Lumnezia | 2021 |  |
+| 11086 | Weng | Davos | 2010 | 2021 |
+| 11088 | Munt da la Bescha | Val Müstair | 2010 | 2021 |
+| 11089 | Plaun da l’Aua | Val Müstair | 2010 | 2021 |
+| 11090 | Mottas | Val Müstair | 2021 |  |
+| 11092 | Lü Daint | Val Müstair | 2010 | 2021 |
+| 11093 | Döss dal Schübel | Val Müstair | 2010 | 2021 |
+| 11097 | La Crusch | Val Müstair | 2010 | 2021 |
+| 11098 | Plaunpaschun | Val Müstair | 2010 | 2021 |
+| 11099 | Alp | Sils im Engadin/Segl | 2010 | 2021 |
+| 11100 | Platte | Arosa, Chur | 2010 | 2021 |
+| 11104 | Parsenn | Davos | 2010 | 2021 |
+| 11108 | Bleisstein | Arosa | 2010 | 2021 |
+| 11110 | Falgginis | Chur | 2010 | 2021 |
+| 11115 | Fondei | Arosa | 2010 | 2021 |
+| 11118 | Fondei | Arosa | 2010 | 2021 |
+| 11120 | Bargs | Chur | 2010 | 2021 |
+| 11122 | Liggboden | Arosa | 2010 | 2021 |
+| 11126 | Pardäls | Chur | 2010 | 2021 |
+| 11127 | Vascrestis | Arosa | 2010 | 2021 |
+| 11129 | Alat | Arosa | 2010 | 2021 |
+| 11130 | Sapün | Arosa | 2010 | 2021 |
+| 11131 | Alpwisli | Davos | 2010 | 2021 |
+| 11136 | Rungs | Arosa | 2010 | 2021 |
+| 11137 | In den Stöcken | Davos | 2010 | 2021 |
+| 11138 | Palüda | Davos | 2010 | 2021 |
+| 11139 | Pfaffenbarga | Churwalden | 2010 | 2021 |
+| 11143 | Balveins | Cazis | 2010 | 2021 |
+| 11144 | Leibachmeder | Davos | 2010 | 2021 |
+| 11145 | Linaus | Lumnezia | 2010 | 2021 |
+| 11146 | Saloms | Cazis | 2010 | 2021 |
+| 11147 | Breit Zug | Davos | 2010 | 2021 |
+| 11148 | Linaus | Lumnezia | 2010 | 2021 |
+| 11150 | Sogn Murezi | Lumnezia | 2010 | 2021 |
+| 11151 | Serenera | Lumnezia | 2010 | 2021 |
+| 11156 | Plaun Chamonas | Val Müstair | 2010 | 2021 |
+| 11157 | Chasuras | Val Müstair | 2010 | 2021 |
+| 11160 | Terza | Val Müstair | 2010 | 2021 |
+| 11163 | Costas | Val Müstair | 2010 | 2021 |
+| 11166 | Costeras | Val Müstair | 2010 | 2021 |
+| 11167 | Ob den Bender | Rheinwald | 2010 | 2021 |
+| 11171 | Wang | Rheinwald | 2010 | 2021 |
+| 11172 | Holz | Fläsch | 2010 | 2021 |
+| 11173 | Cha Noschas | Valsot | 2010 | 2021 |
+| 11174 | Pra Vegl | Valsot | 2010 | 2021 |
+| 11187 | Funtauna Naira | La Punt-Chamues-ch | 2010 | 2021 |
+| 11195 | Dalmiau | Lumnezia | 2021 |  |
+| 11196 | Schenaus | Lumnezia | 2021 |  |
+| 11198 | Runca | Ilanz/Glion | 2021 |  |
+| 11199 | Runcleida | Ilanz/Glion | 2021 |  |
+| 11200 | Rofna | Ilanz/Glion | 2021 |  |
+| 11201 | Bual | Ilanz/Glion | 2021 |  |
+| 11202 | Pardi | Ilanz/Glion | 2021 |  |
+| 11203 | Val Pilac | Ilanz/Glion | 2021 |  |
+| 11209 | Sumblein | Lumnezia | 2021 |  |
+| 11210 | Sais | Lumnezia | 2021 |  |
+| 11211 | Salmira | Lumnezia | 2021 |  |
+| 11215 | Val Nulens | Lumnezia | 2021 |  |
+| 11216 | Triel | Lumnezia | 2021 |  |
+| 11219 | Murtès | Lumnezia | 2021 |  |
+| 11220 | Puoz da Grun | Lumnezia | 2021 |  |
+| 11222 | Clavadi | Lumnezia | 2021 |  |
+| 11227 | Tersnaus | Lumnezia | 2021 |  |
+| 11228 | Plaunca | Lumnezia | 2021 |  |
+| 11230 | Disla | Lumnezia | 2021 |  |
+| 11234 | Puzzatsch | Lumnezia | 2021 |  |
+| 11235 | Surtatschas | Medel (Lucmagn) | 2021 |  |
+| 11236 | Alp Soliva | Medel (Lucmagn) | 2021 |  |
+| 11238 | Tuora | Sagogn | 2021 |  |
+| 11239 | Zir Grond | Sagogn | 2021 |  |
+| 11241 | Pastiras | Sagogn | 2021 |  |
+| 11243 | Rna Löwenstein | Schluein | 2021 |  |
+| 11244 | Caspusa | Tujetsch | 2021 |  |
+| 11246 | Giuv | Tujetsch | 2021 |  |
+| 11255 | Scombras | Bonaduz | 2021 |  |
+| 11256 | Gandus | Mathon | 2021 |  |
+| 11257 | Runcars | Rhäzüns | 2021 |  |
+| 11259 | Tgamflesch | Cazis | 2021 |  |
+| 11262 | Dogns | Cazis | 2021 |  |
+| 11263 | Muschlis | Cazis | 2021 |  |
+| 11264 | Luvreu | Cazis | 2021 |  |
+| 11265 | Panaglia | Cazis | 2021 |  |
+| 11266 | Badugns | Flerden | 2021 |  |
+| 11269 | Plaun gl’ Urs | Flims | 2021 |  |
+| 11270 | Runca Sut | Flims | 2021 |  |
+| 11272 | Studeras | Flims | 2021 |  |
+| 11274 | Prau Tuleritg | Flims | 2021 |  |
+| 11275 | Conn | Flims | 2021 |  |
+| 11276 | Stutz | Flims | 2021 |  |
+| 11278 | Altaun | Safiental | 2021 |  |
+| 11279 | Gul | Sufers | 2021 |  |
+| 11280 | Stoss | Sufers | 2021 |  |
+| 11282 | Parmunt | Tamins | 2021 |  |
+| 11285 | Laghizun | Trin | 2021 |  |
+| 11286 | Älpli | Tschappina | 2021 |  |
+| 11287 | Viamala | Zillis-Reischen | 2021 |  |
+| 11288 | Salons | Albula/Alvra | 2021 |  |
+| 11290 | Propissi Saura | Albula/Alvra | 2021 |  |
+| 11291 | Stillen Maiensäss | Churwalden | 2021 |  |
+| 11292 | Creista | Churwalden | 2021 |  |
+| 11295 | Büel | Churwalden | 2021 |  |
+| 11298 | Uf der Flue | Churwalden | 2021 |  |
+| 11299 | Samun | Domat/Ems | 2021 |  |
+| 11300 | Furtga | Lantsch/Lenz | 2021 |  |
+| 11302 | Duagn | Albula/Alvra | 2021 |  |
+| 11304 | Ognas | Domleschg | 2021 |  |
+| 11306 | Mottign | Surses | 2021 |  |
+| 11310 | Fugna | Surses | 2021 |  |
+| 11312 | Scoz | Surses | 2021 |  |
+| 11313 | Radons | Surses | 2021 |  |
+| 11314 | Curnatsch | Rothenbrunnen | 2021 |  |
+| 11315 | Cre digl Lai | Surses | 2021 |  |
+| 11316 | Mundaditsch | Surses | 2021 |  |
+| 11317 | Sars | Surses | 2021 |  |
+| 11320 | Lueras | Surses | 2021 |  |
+| 11321 | Tussagn Davains | Surses | 2021 |  |
+| 11322 | Nassegl | Surses | 2021 |  |
+| 11324 | Sant Albin | Sils im Domleschg | 2021 |  |
+| 11330 | Crap digl Diavel | Surses | 2021 |  |
+| 11331 | Rumadetsch | Domleschg | 2021 |  |
+| 11332 | Tumegl/Tomils | Domleschg | 2021 |  |
+| 11333 | Wasserböden | Vaz/Obervaz | 2021 |  |
+| 11335 | Cresta | Vaz/Obervaz | 2021 |  |
+| 11336 | Schmetta | Vaz/Obervaz | 2021 |  |
+| 11338 | Mondura | Trimmis | 2021 |  |
+| 11341 | Kühweg | Trimmis | 2021 |  |
+| 11342 | Talein | Trimmis | 2021 |  |
+| 11343 | Unter Spiel | Trimmis | 2021 |  |
+| 11344 | Caral | Trimmis | 2021 |  |
+| 11345 | Zarzasch | Trimmis | 2021 |  |
+| 11346 | Boden | Luzein | 2021 |  |
+| 11349 | Ganeiles | Schiers | 2021 |  |
+| 11350 | Zuzi | Schiers | 2021 |  |
+| 11352 | Sax | Chur | 2021 |  |
+| 11354 | Parmäris | Chur | 2021 |  |
+| 11355 | Heuberge | Chur | 2021 |  |
+| 11360 | Lächersch Tolen | Luzein | 2021 |  |
+| 11362 | Schurli | Luzein | 2021 |  |
+| 11363 | Maiensässe | Luzein | 2021 |  |
+| 11366 | Güger | Grüsch | 2021 |  |
+| 11368 | Wal | Grüsch | 2021 |  |
+| 11369 | Rueboden | Grüsch | 2021 |  |
+| 11373 | Lochji | Grüsch | 2021 |  |
+| 11375 | Boden | Grüsch | 2021 |  |
+| 11383 | Jann | Furna | 2021 |  |
+| 11384 | Höchstelli | Furna | 2021 |  |
+| 11385 | Wolfeggen | Furna | 2021 |  |
+| 11386 | Schluocht | Arosa | 2021 |  |
+| 11389 | Gross Tobel | Arosa | 2021 |  |
+| 11390 | Cont | Arosa | 2021 |  |
+| 11391 | Faninpass | Arosa | 2021 |  |
+| 11395 | Planzalüers | Arosa | 2021 |  |
+| 11400 | Sawadies | Seewis im Prättigau | 2021 |  |
+| 11401 | Freschidörsch | Seewis im Prättigau | 2021 |  |
+| 11404 | Zinols | Bergün Filisur | 2021 |  |
+| 11405 | Stückji | Davos | 2021 |  |
+| 11406 | In der Lerchen | Davos | 2021 |  |
+| 11407 | Schlappiner Grat | Klosters-Serneus | 2021 |  |
+| 11408 | Glatten Börteren | Klosters-Serneus | 2021 |  |
+| 11409 | Uf den Börteren | Klosters-Serneus | 2021 |  |
+| 11410 | Uf den Flüenen | Klosters-Serneus | 2021 |  |
+| 11412 | Chlus | Küblis | 2021 |  |
+| 11413 | Schmittner Alp | Schmitten | 2021 |  |
+| 11424 | Foura Turnina | Scuol | 2021 |  |
+| 11427 | Perlas | Scuol | 2021 |  |
+| 11429 | Val da Mot | Samnaun | 2021 |  |
+| 11432 | Prasiras | Samnaun | 2021 |  |
+| 11436 | Lischana | Scuol | 2021 |  |
+| 11439 | Plaun dals Bovs | Val Müstair | 2021 |  |
+| 11441 | Döss | Val Müstair | 2021 |  |
+| 11444 | Pass da Costainas | Val Müstair | 2021 |  |
+| 11445 | Champatsch | Val Müstair | 2021 |  |
+| 11447 | Valpaschun | Val Müstair | 2021 |  |
+| 11448 | Craistas | Val Müstair | 2021 |  |
+| 11449 | Aua Naira | Val Müstair | 2021 |  |
+| 11450 | Terza Sura | Val Müstair | 2021 |  |
+| 11451 | Pra d’Arsüra | Valsot | 2021 |  |
+| 11456 | Panas-ch | Valsot | 2021 |  |
+| 11459 | Clüs | Zernez | 2021 |  |
+| 11460 | Prada Laschadura | Zernez | 2021 |  |
+| 11461 | Curtinellas | Zuoz | 2021 |  |
+| 11466 | Pradiron Sot | Mesocco | 2021 |  |
+| 11468 | Darba | Mesocco | 2021 |  |
+| 11469 | Nassel | Mesocco | 2021 |  |
+| 11471 | Gareida Sot | Mesocco | 2021 |  |
+| 11476 | Tossa | Rheinwald | 2021 |  |
+| 11477 | Pro de Leura | Rossa | 2021 |  |
+| 11478 | Laura | Roveredo | 2021 |  |
+| 11479 | Laura | Roveredo | 2021 |  |
+| 11480 | Soltima | Roveredo | 2021 |  |
+| 11481 | San Fedele | Roveredo | 2021 |  |
+| 11482 | Bel | Roveredo | 2021 |  |
+| 11484 | Rovedero | Roveredo | 2021 |  |
+| 11485 | Terzan | Roveredo | 2021 |  |
+| 11486 | Toveda | Roveredo | 2021 |  |
+| 11488 | Carasole | Roveredo | 2021 |  |
+| 11489 | Gordel | Roveredo, San Vittore | 2021 |  |
+| 11491 | Ai Fornas | San Vittore | 2021 |  |
+| 11493 | Salasc | Santa Maria in Calanca | 2021 |  |
+| 11495 | Val de Posseira | Soazza | 2021 |  |
+| 11497 | Medels | Rheinwald | 2021 |  |
+| 11498 | Schgräend Bach | Rheinwald | 2021 |  |
+| 14003 | Böda | Rheinwald | 2021 |  |
+| 14004 | Böda | Rheinwald | 2021 |  |
+| 14005 | In da Walda | Rheinwald | 2021 |  |
+| 14006 | Bidanätsch | Vals | 2021 |  |
+| 14013 | Plattner Alpa | Avers | 2021 |  |
+| 14015 | Cröt | Avers | 2021 |  |
+| 14018 | Hubelboda | Avers | 2021 |  |
+| 14019 | Crester Alpa | Avers | 2021 |  |
+| 14021 | Juferalpa | Avers | 2021 |  |
+| 14022 | Vorder Bergalga | Avers | 2021 |  |
+| 14023 | Gorisch Hus | Avers | 2021 |  |
+| 14024 | Houliecht | Avers | 2021 |  |
+| 14027 | Houliecht | Avers | 2021 |  |
+| 14031 | Bögia | Surses | 2021 |  |
+| 14033 | Camon | Surses | 2021 |  |
+| 14036 | Soglio | Bregaglia | 2021 |  |
+| 14038 | Parlongh | Bregaglia | 2021 |  |
+| 14040 | Giöch | Bregaglia | 2021 |  |
+| 14042 | Tor | Bregaglia | 2021 |  |
+| 14044 | Staca | Poschiavo | 2021 |  |
+| 14045 | Scagnin | Poschiavo | 2021 |  |
+| 14046 | Suasar Daint | Poschiavo | 2021 |  |
+| 14048 | Campasc | Poschiavo | 2021 |  |
+| 14049 | Champagna | Samedan | 2021 |  |
+| 14053 | Sass Alv | Samedan | 2021 |  |
+| 14054 | Las Tschanglas | Sils im Engadin/Segl | 2021 |  |
+| 14057 | Alp Flix | Surses | 2021 |  |
+| 14065 | Masauna | Medel (Lucmagn) | 2021 |  |
+| 14067 | Cons | Lumnezia | 2021 |  |
+| 14069 | Aclas | Lumnezia | 2021 |  |
+| 14073 | Danis | Breil/Brigels | 2021 |  |
+| 14079 | Stufels | Scharans | 2021 |  |
+| 14080 | Parcom | Lantsch/Lenz | 2021 |  |
+| 14081 | God Clavadatsch | Celerina/Schlarigna, <br>Samedan | 2021 |  |
+| 14082 | Spina | Churwalden | 2021 |  |
+| 14084 | Ober Pirigen | Arosa | 2021 |  |
+| 14086 | Schiterberg | Grüsch | 2021 |  |
+| 14089 | Alt Säss | Seewis im Prättigau | 2021 |  |
+| 14090 | Wurmchöpf | Seewis im Prättigau | 2021 |  |
+| 14091 | Schanenn | Schiers | 2021 |  |
+| 14093 | Plan Cusner | Scuol | 2021 |  |
+| 14095 | Muglin | Val Müstair | 2021 |  |
+| 14097 | Alp Uaul | Laax | 2021 |  |
+| 14098 | Fieu | Ilanz/Glion | 2021 |  |
+| 14100 | Unteres Rütelti | Rheinwald | 2021 |  |
+| 14102 | Sclupetoir | Poschiavo | 2021 |  |
+| 14108 | Lavinar | Zernez | 2021 |  |
+| 14109 | Costa Tulai | Valsot | 2021 |  |
+| 14111 | Craista | Scuol | 2021 |  |
+| 14113 | Battaleins | Flims | 2021 |  |
+| 14114 | Steina | Flims | 2021 |  |
+| 14115 | Prau Tumasch | Flims | 2021 |  |
+| 14116 | Crestota | Bergün Filisur | 2021 |  |
+| 14117 | Pradatsch | Surses | 2021 |  |
+| 14121 | Burg Hohenrätien | Sils im Domleschg | 2021 |  |
+| 14129 | Wali | Vals | 2021 |  |
+| 14131 | Fop | Laax | 2021 |  |
+| 14133 | Braga | Poschiavo | 2021 |  |
+| 14134 | Sassiglion | Poschiavo | 2021 |  |
+| 14136 | Vederscion | Poschiavo | 2021 |  |
+| 14137 | Casaccia | Bregaglia | 2021 |  |
+| 14141 | Alp da Munt | Val Müstair | 2021 |  |
+| 14143 | Prada da Val Giaraingia | Zernez | 2021 |  |
+| 14144 | Crastatscha Suot | Zernez | 2021 |  |
+| 14146 | Bugnaidas | Zernez | 2021 |  |
+| 14149 | Braners | S-chanf | 2021 |  |
+| 14150 | Clavarut | Medel (Lucmagn) | 2021 |  |
+| 14151 | Runchiola | Lumnezia | 2021 |  |
+| 14153 | Lumadun | Grüsch | 2021 |  |
+| 14154 | Limartsch | Mathon | 2021 |  |
+| 14156 | Prosot Pitschen | Bergün Filisur | 2021 |  |
+| 14161 | Sur Trotg | Surses | 2021 |  |
+| 14162 | Barnols | Surses | 2021 |  |
+| 14164 | Falir | Trimmis | 2021 |  |
+| 14165 | Sulsch | Arosa | 2021 |  |
+| 14167 | Maselfa | Arosa | 2021 |  |
+| 14171 | Berg | Churwalden | 2021 |  |
+| 14172 | Madlainas | Vaz/Obervaz | 2021 |  |
+| 14173 | Muldain | Vaz/Obervaz | 2021 |  |
+| 14175 | Carschenna | Sils im Domleschg | 2021 |  |
+| 14176 | Salux | Grüsch | 2021 |  |
+| 14182 | Alp Mundatsch | Samedan | 2021 |  |
+| 14185 | Canariel | Sumvitg | 2021 |  |
+| 14186 | Clavadi | Sumvitg | 2021 |  |
+| 14188 | Champagnas | St. Moritz | 2021 |  |
+| 14190 | Chantarella | St. Moritz | 2021 |  |
+| 14192 | Laits | Sumvitg | 2021 |  |
+| 14194 | Monda | Grono | 2021 |  |
+| 14195 | Promazzola | Grono | 2021 |  |
+| 14196 | Oltra | Grono | 2021 |  |
+| 14197 | Al Pont | Cama | 2021 |  |
+| 14198 | Froda | Cama | 2021 |  |
+| 14199 | Gesa | Cama | 2021 |  |
+| 14200 | Fieu | Lumnezia | 2021 |  |
+| 14201 | Tuor | Sumvitg | 2021 |  |
+| 14203 | Mulin Sura | Ilanz/Glion | 2021 |  |
+| 14212 | Plan Grond | Scuol | 2021 |  |
+| 14216 | Ils Bügls | Val Müstair | 2021 |  |
+| 14220 | Boscascia | Poschiavo | 2021 |  |
+| 14221 | Massela | Poschiavo | 2021 |  |
+| 14222 | Varuna Daint | Poschiavo | 2021 |  |
+| 14223 | Cadera Dafora | Poschiavo | 2021 |  |
+| 14224 | Cavaglia | Poschiavo | 2021 |  |
+| 14230 | Pro Lorenz | Grono | 2021 |  |
+| 14234 | Bual | Lumnezia | 2021 |  |
+| 14236 | Vorderhof | Safiental | 2021 |  |
+| 14244 | Valleina | Cazis | 2021 |  |
+| 14246 | Sum Crap | Domat/Ems | 2021 |  |
+| 14247 | Ruppeten Boden | Trimmis | 2021 |  |
+| 14251 | Sartons | Vaz/Obervaz | 2021 |  |
+| 14252 | Sporz Davains | Vaz/Obervaz | 2021 |  |
+| 14253 | Pasqual | Albula/Alvra | 2021 |  |
+| 14254 | Lof | Albula/Alvra | 2021 |  |
+| 14292 | Madernal | Disentis/Mustér | 2021 |  |
+| 14650 | Boden | Landquart | 2021 |  |
+|  | Kanton Aargau |  |  |  |
+| 4502 | Gmeirüti | Biberstein | 2010 |  |
+| 4503 | Acheberg | Küttigen | 2010 |  |
+| 4510 | Brunneberg | Küttigen | 2010 |  |
+| 4513 | Acheberg | Küttigen | 2010 |  |
+| 4516 | Egg | Erlinsbach | 2010 |  |
+| 4522 | Egg | Erlinsbach | 2010 |  |
+| 4523 | Langenmoos | Sarmenstorf | 2010 |  |
+| 4524 | Rossweid | Reinach | 2010 |  |
+| 4529 | Hönger | Klingnau | 2010 |  |
+| 4530 | Steigrüti | Mettauertal | 2010 |  |
+| 4531 | Bauertacher | Mettauertal | 2010 |  |
+| 4532 | Müsler | Mettauertal | 2010 |  |
+| 4539 | Nassberg | Villigen | 2010 |  |
+| 4540 | Hörndlihau | Endingen | 2010 |  |
+| 4541 | Altenberg | Zeiningen | 2010 |  |
+| 4542 | Hasenberg | Mettauertal | 2010 |  |
+| 4543 | Eikerberg | Obermumpf | 2010 |  |
+| 4544 | Hämmenägerten | Remigen | 2010 |  |
+| 4545 | Schemel | Elfingen | 2010 |  |
+| 4546 | Schlatt | Untersiggenthal | 2010 |  |
+| 4548 | Stroppel | Untersiggenthal | 2010 |  |
+| 4551 | Rüteli | Untersiggenthal | 2010 |  |
+| 4554 | Ärfematt | Wegenstetten | 2010 |  |
+| 4555 | Rieden | Ehrendingen | 2010 |  |
+| 4556 | Wigarten | Wittnau | 2010 |  |
+| 4557 | Geissberg | Ennetbaden | 2010 |  |
+| 4560 | Sarbe | Herznach | 2010 |  |
+| 4562 | Bernau | Wettingen | 2010 |  |
+| 4564 | Herrenmatt | Küttigen | 2010 |  |
+| 4565 | Barmelweid | Erlinsbach | 2010 |  |
+| 4566 | Egghübel | Küttigen | 2010 |  |
+| 4567 | Buhalden | Biberstein | 2010 |  |
+| 4569 | Zetzwil | Gontenschwil, Zetzwil | 2010 |  |
+| 4573 | Altrüti | Mettauertal | 2010 |  |
+| 4574 | Chilhalde | Mettauertal | 2010 |  |
+| 4575 | Ritterhalde | Mettauertal | 2010 |  |
+| 4579 | Chänebüel | Böttstein | 2010 |  |
+| 4580 | Eichhalden | Böttstein | 2010 |  |
+| 4581 | Besseberg | Mandach, Mettauertal | 2010 |  |
+| 4583 | Nassbergegg | Villigen | 2010 |  |
+| 4584 | Besseberg | Mandach | 2010 |  |
+| 4585 | Laubberg | Gansingen | 2010 |  |
+| 4586 | Rotberg | Villigen | 2010 |  |
+| 4589 | Unterboden | Villigen | 2010 |  |
+| 4592 | Gugeli | Mettauertal | 2010 |  |
+| 4593 | Bützerberg | Laufenburg | 2010 |  |
+| 4595 | Chürzi | Obermumpf | 2010 |  |
+| 4596 | Laubberg | Gansingen | 2010 |  |
+| 4599 | Bernet | Zeiningen | 2010 |  |
+| 4600 | Bürersteig | Remigen | 2010 |  |
+| 4601 | Unterem Berg | Obermumpf | 2010 |  |
+| 4602 | Chatzehalde | Zuzgen | 2010 |  |
+| 4603 | Hüslimatt | Oeschgen | 2010 |  |
+| 4604 | Schlossberg | Villigen | 2010 |  |
+| 4609 | Grossmatt | Villigen | 2010 |  |
+| 4610 | Walledal | Zuzgen | 2010 |  |
+| 4612 | Zelg | Hellikon | 2010 |  |
+| 4614 | Zelg | Hellikon | 2010 |  |
+| 4615 | Schönenbüel | Schupfart | 2010 |  |
+| 4617 | Wolftel | Hornussen | 2010 |  |
+| 4618 | Langenacher | Hornussen | 2010 |  |
+| 4620 | Hessenberg | Bözen, Effingen | 2010 |  |
+| 4621 | Nätteberg | Bözen, Effingen | 2010 |  |
+| 4622 | Ruge | Effingen | 2010 |  |
+| 4623 | Chrendel | Riniken | 2010 |  |
+| 4624 | Chrendel | Riniken | 2010 |  |
+| 4625 | Breiten | Wittnau | 2010 |  |
+| 4628 | Winterholde | Wittnau | 2010 |  |
+| 4630 | Altenberg | Effingen | 2010 |  |
+| 4631 | Lören | Ueken | 2010 |  |
+| 4632 | Reben | Bözberg | 2010 |  |
+| 4634 | Schihalden | Villnachern | 2010 |  |
+| 4635 | Buessberg | Wettingen | 2010 |  |
+| 4636 | Schihalden | Villnachern | 2010 |  |
+| 4639 | Steindler | Wittnau | 2010 |  |
+| 4640 | Chripfe | Zeihen | 2010 |  |
+| 4642 | Chneublet | Schinznach | 2010 |  |
+| 4643 | Ämet | Densbüren | 2010 |  |
+| 4644 | Eiteberg | Lupfig | 2010 |  |
+| 4645 | Üselmatt | Densbüren | 2010 |  |
+| 4646 | Rohregg | Densbüren | 2010 |  |
+| 4647 | Unterem Hag | Thalheim | 2010 |  |
+| 4650 | Herzberg | Densbüren | 2010 |  |
+| 4651 | Staffelegg | Densbüren | 2010 |  |
+| 4652 | Chli Wolf | Küttigen | 2010 |  |
+| 4654 | Halden | Auenstein | 2010 |  |
+| 4655 | Ängi | Auenstein | 2010 |  |
+| 4657 | Luegeten | Küttigen | 2010 |  |
+| 4659 | Chüerüti | Küttigen | 2010 |  |
+| 4660 | Staltenmatt | Erlinsbach | 2010 |  |
+| 4661 | Buhalde | Biberstein | 2010 |  |
+| 4664 | Cholgrueben | Biberstein | 2010 |  |
+| 4667 | Wermet | Leibstadt | 2010 |  |
+| 4669 | Unteri Au | Klingnau | 2010 |  |
+| 4671 | Ämmeribuck | Döttingen | 2010 |  |
+| 4675 | Gugli | Gansingen | 2010 |  |
+| 4677 | Rüti | Villigen | 2010 |  |
+| 4680 | Eich | Hellikon | 2010 |  |
+| 4681 | Rüti | Hornussen | 2010 |  |
+| 4684 | Hännen | Wittnau | 2010 |  |
+| 4689 | Chessler | Villnachern | 2010 |  |
+| 4694 | Weid | Densbüren | 2010 |  |
+| 4695 | Rüdle | Densbüren | 2010 |  |
+| 4697 | Rüdlehöf | Densbüren | 2010 |  |
+| 4706 | Pilgerhöf | Oberhof | 2010 |  |
+| 4707 | Hellmatt | Thalheim | 2010 |  |
+| 4719 | Homberg | Auenstein | 2010 |  |
+| 4724 | Eggenrain | Zuzgen | 2010 |  |
+| 4728 | Lindebode | Densbüren | 2010 |  |
+| 4730 | Strihe | Oberhof | 2010 |  |
+| 4733 | Ufem Rain | Thalheim | 2010 |  |
+| 4737 | Eichlenen | Biberstein | 2010 |  |
+| 4740 | Hundruggen | Bözberg | 2010 |  |
+| 4745 | Tannenhof | Möhlin | 2010 |  |
+| 4746 | Chessler | Villnachern | 2010 |  |
+|  | Kanton Thurgau |  |  |  |
+| 2003 | Funkeblatz | Berlingen | 2010 |  |
+| 2004 | Hindere-Bärg | Weinfelden | 2010 |  |
+| 2005 | Loo | Frauenfeld | 2010 |  |
+| 2008 | Schelmebüel | Schlatt | 2010 |  |
+| 2009 | Weierste | Weinfelden | 2010 |  |
+| 2011 | Chabishaupt | Bichelsee-Balterswil | 2010 |  |
+| 2015 | Stettfurt | Stettfurt | 2010 |  |
+| 2016 | Spottebärg | Herdern | 2010 |  |
+| 2017 | Sandbüel | Warth-Weiningen | 2010 |  |
+| 2019 | Meiersbode | Fischingen | 2010 |  |
+| 2022 | Tanebööl | Fischingen | 2010 |  |
+| 2024 | Loch | Lommis | 2010 |  |
+|  | Kanton Tessin |  |  |  |
+| 1394 | Da l’Ovi | Maggia | 2017 |  |
+| 1400 | Sul Sasso | Acquarossa | 2017 |  |
+| 1401 | Lionza | Centovalli | 2010 |  |
+| 1402 | Bolla | Airolo | 2010 | 2017 |
+| 1403 | Preda di Ganosa | Blenio | 2010 |  |
+| 1404 | Fornéi | Blenio | 2010 |  |
+| 1405 | Ronchetto | Blenio | 2010 |  |
+| 1407 | Camperio | Blenio | 2010 |  |
+| 1408 | M. di Vento | Airolo | 2010 | 2017 |
+| 1409 | Soz | Airolo | 2010 |  |
+| 1410 | Orello | Bedretto | 2010 |  |
+| 1411 | Predèlp | Faido | 2010 | 2017 |
+| 1412 | Pianezza | Blenio | 2010 | 2017 |
+| 1416 | Bidré | Faido | 2010 |  |
+| 1418 | Ticiall | Acquarossa | 2010 |  |
+| 1419 | Tortengo | Faido | 2010 | 2017 |
+| 1420 | Ponto Valentino | Acquarossa | 2010 |  |
+| 1423 | S. Carlo di Negrentino | Acquarossa | 2010 |  |
+| 1425 | Campiroi | Acquarossa | 2010 |  |
+| 1426 | Doro | Faido | 2010 |  |
+| 1430 | Bedrin | Personico | 2010 |  |
+| 1433 | Brione | Brione (Verzasca) | 2010 |  |
+| 1436 | Monte | Onsernone | 2010 |  |
+| 1451 | Canedo | Monteceneri | 2010 | 2017 |
+| 1454 | Canscei | Capriasca | 2010 |  |
+| 1455 | Colla | Lugano | 2010 |  |
+| 1456 | Fescoggia | Alto Malcantone | 2010 | 2017 |
+| 1457 | Rovadé | Lugano | 2010 |  |
+| 1459 | S. Evasio | Arogno | 2010 | 2017 |
+| 1460 | Pinca Zuccone | Arogno | 2010 | 2017 |
+| 1462 | Berretta | Arogno | 2010 |  |
+| 1463 | Lunghi | Rovio | 2010 |  |
+| 1465 | Orsàira di Fuori | Blenio | 2010 |  |
+| 1467 | Töira | Blenio | 2010 |  |
+| 1471 | Cassina | Airolo | 2010 | 2017 |
+| 1472 | Croce | Airolo | 2010 | 2017 |
+| 1473 | Campra di Qua | Blenio | 2010 |  |
+| 1474 | Fontana | Airolo | 2010 |  |
+| 1476 | Soria Sopra | Bedretto | 2010 |  |
+| 1477 | Nostengo | Bedretto | 2010 |  |
+| 1484 | Rossinengo | Faido | 2010 |  |
+| 1486 | Gorda di Sotto | Blenio | 2010 |  |
+| 1487 | Gorda di Sopra | Blenio | 2010 |  |
+| 1489 | Chingéi | Faido | 2010 | 2017 |
+| 1491 | Premesti | Acquarossa | 2010 |  |
+| 1493 | Trascis | Acquarossa | 2010 |  |
+| 1495 | San Lorenzo | Faido | 2010 | 2017 |
+| 1498 | Suréi | Acquarossa | 2010 |  |
+| 1507 | Ciossera | Acquarossa | 2010 |  |
+| 1508 | Ca del Cucco | Serravalle | 2010 |  |
+| 1511 | Tros | Serravalle | 2010 |  |
+| 1512 | Pianzei | Serravalle | 2010 |  |
+| 1514 | Solgone | Biasca | 2010 | 2017 |
+| 1515 | Tasbèi | Serravalle | 2010 |  |
+| 1516 | Tücc nev | Biasca | 2010 | 2017 |
+| 1517 | Grotti di Loderio | Biasca | 2010 |  |
+| 1521 | Iragna | Iragna | 2010 | 2017 |
+| 1525 | Aurigeno | Maggia | 2010 |  |
+| 1528 | Torbeccio | Maggia | 2010 |  |
+| 1531 | Prou | Onsernone | 2010 | 2017 |
+| 1532 | Cortone | Onsernone | 2010 | 2017 |
+| 1537 | Monte di Comino | Centovalli | 2010 |  |
+| 1538 | Melera | Sant’Antonio | 2010 | 2017 |
+| 1543 | Carena | Sant Antonio | 2010 | 2017 |
+| 1544 | Monte di Comino | Centovalli | 2010 |  |
+| 1548 | Sasséll | Ronco sopra Ascona | 2010 | 2017 |
+| 1550 | Castra | Lugano | 2010 |  |
+| 1551 | Arogno | Arogno | 2010 | 2017 |
+| 1553 | A. Vicania | Vico Morcote | 2010 |  |
+| 1573 | Ex Aeroporto | Ascona | 2017 |  |
+| 1574 | Guasto | Breggia | 2010 |  |
+| 1582 | Acquacalda | Blenio | 2010 |  |
+| 1585 | Cassin | Faido | 2010 | 2017 |
+| 1591 | Denti della Vecchia | Lugano | 2010 |  |
+| 1594 | Monte Caslano | Caslano | 2010 |  |
+| 1598 | Monte Generoso | Melano, Rovio | 2010 |  |
+| 1599 | Corengiole | Breggia | 2010 |  |
+| 1600 | Scudellate | Breggia | 2010 |  |
+| 1601 | Segoletto | Breggia | 2010 |  |
+| 1603 | Roncapiano | Breggia | 2010 |  |
+| 1605 | Piancabella | Breggia | 2010 |  |
+| 1606 | Dosso d’Arla | Breggia | 2010 |  |
+| 1608 | Monte San Giorgio | Mendrisio | 2010 | 2017 |
+| 1610 | Croce | Breggia | 2010 |  |
+| 1612 | Sassi | Castel San Pietro | 2010 | 2017 |
+| 1613 | Poncione d’Arzo | Mendrisio | 2010 |  |
+| 1614 | Loasa | Breggia | 2010 |  |
+| 1615 | Perfetta | Mendrisio | 2010 |  |
+| 1616 | Caviano | Castel San Pietro | 2010 |  |
+| 1623 | Roncaccio | Breggia | 2010 |  |
+| 1624 | Peregai | Breggia | 2010 |  |
+| 1634 | Pianspessa | Breggia | 2010 |  |
+| 1636 | Pree | Mendrisio | 2010 |  |
+| 1637 | Meride | Mendrisio | 2010 |  |
+| 1638 | Roncaia | Castel San Pietro | 2010 |  |
+| 1639 | Grotto del Lauro | Castel San Pietro | 2010 |  |
+| 1640 | Pianche | Blenio | 2010 |  |
+| 1642 | Coleta | Onsernone | 2010 |  |
+| 1644 | Ronco | Quinto | 2010 | 2017 |
+| 1645 | Liràn | Quinto | 2010 |  |
+| 1646 | Grumascòi | Blenio | 2010 | 2017 |
+| 1648 | S. Giorgio | Acquarossa | 2010 |  |
+| 1650 | Margonègia | Lavizzara | 2010 |  |
+| 1652 | Selna | Centovalli | 2010 | 2017 |
+| 1654 | Prato di Ce | Airolo | 2010 |  |
+| 1655 | Cima del Bosco | Airolo | 2010 | 2017 |
+| 1656 | Busnengo | Quinto | 2010 |  |
+| 1657 | Deggio | Quinto | 2010 |  |
+| 1660 | Pradóir | Blenio | 2010 |  |
+| 1665 | Monte di Cima | Lavizzara | 2010 |  |
+| 1666 | Gropp | Terre di Pedemonte | 2010 | 2017 |
+| 1667 | Gerre | Losone, Terre di Pedemonte | 2010 |  |
+| 1669 | Andirö | Blenio | 2010 |  |
+| 1673 | Sasso Guidà | Sant’Antonio | 2010 |  |
+| 1674 | Travorno Maggiore | Ponte Capriasca | 2010 |  |
+| 1675 | Biscia | Sant’Antonio | 2010 | 2017 |
+| 1676 | Trivelli | Lugano | 2010 |  |
+| 1677 | San Salvatore | Lugano, Melide, Paradiso | 2010 |  |
+| 1680 | Redonda | Gudo | 2010 |  |
+| 1681 | Galbis | Monte Carasso, Sementina | 2010 |  |
+| 1682 | Cima di Fojorina | Lugano | 2010 |  |
+| 1685 | Posép | Blenio | 2010 |  |
+| 1689 | Croce Portera | Blenio | 2010 |  |
+| 1690 | Marzanéi | Blenio | 2010 |  |
+| 1692 | Anvéuda | Blenio | 2010 |  |
+| 1693 | M. Tamaro | Mezzovico-Vira, Monteceneri | 2010 |  |
+| 1694 | Camoghè | Quinto | 2010 |  |
+| 1695 | Casone | Lavizzara | 2010 |  |
+| 1696 | Pizzo Leone | Brissago | 2010 |  |
+| 1697 | Gaggio | Cevio | 2010 |  |
+| 1698 | Alpe Pianascio | Lavizzara | 2017 |  |
+|  | Kanton Waadt |  |  |  |
+| 6002 | Cht du Grand Essert | L’Abbaye | 2010 |  |
+| 6005 | Pièce à Neveu | L’Abbaye | 2010 |  |
+| 6006 | Pièce aux Reymond | L’Abbaye | 2010 |  |
+| 6009 | Pièce aux Reymond | L’Abbaye | 2010 |  |
+| 6011 | Grands Crosets Dessous | Le Chenit | 2010 |  |
+| 6014 | La Perrause | Le Chenit | 2010 | 2017 |
+| 6015 | Petites Chaumilles | Le Chenit | 2010 | 2017 |
+| 6024 | Sèche des Amburnex | Le Chenit | 2010 |  |
+| 6026 | La Baronne | Provence | 2010 |  |
+| 6027 | Les Amburnex | Le Chenit | 2010 |  |
+| 6029 | Pré aux Veaux | Bassins, Le Chenit | 2010 |  |
+| 6030 | Les Begnines | Arzier-Le Muids | 2010 |  |
+| 6031 | Mont Sâla | Arzier-Le Muids | 2010 |  |
+| 6034 | La Bullatonne Dessous | Bullet | 2010 |  |
+| 6042 | La Pidouse | Tévenon | 2010 |  |
+| 6046 | La Première | Ormont-Dessus | 2010 |  |
+| 6047 | Les Preisettes | Fontaines-sur-Grandson | 2010 |  |
+| 6052 | Chaux Commun | Bex | 2010 |  |
+| 6054 | Col des Etroits | Sainte-Croix | 2010 |  |
+| 6055 | Les Illars | Bullet, Fiez | 2010 |  |
+| 6057 | Les Etroits | Bex | 2010 |  |
+| 6059 | Champ de Gryonne | Gryon | 2010 |  |
+| 6061 | Le Chasseron | Bullet | 2010 |  |
+| 6062 | Crêt des Gouilles | Bullet | 2010 |  |
+| 6063 | Le Botsa | Bex | 2010 |  |
+| 6064 | Les Chaux | Ormont-Dessous | 2010 |  |
+| 6066 | Montérel | Villeneuve | 2010 |  |
+| 6068 | Les Larzettes | Bex | 2010 |  |
+| 6070 | Chaudet | Ormont-Dessous | 2010 |  |
+| 6072 | La Chaux | Ollon | 2010 |  |
+| 6073 | Mont de la Maya | Sainte-Croix | 2010 |  |
+| 6074 | Combe du Luissel | Leysin | 2010 |  |
+| 6075 | La Marnèche | Ormont-Dessus | 2010 |  |
+| 6077 | Petites Roches | Bullet | 2010 |  |
+| 6078 | Chaudet | Ormont-Dessous | 2010 |  |
+| 6079 | Longevaux | Villeneuve | 2010 |  |
+| 6081 | Orgevaux | Ormont-Dessus | 2010 |  |
+| 6082 | L’Ecuale | Ormont-Dessous | 2010 |  |
+| 6083 | Chaux Ronde | Ollon | 2010 | 2012 |
+| 6084 | Marche de Retaud | Ormont-Dessus | 2010 |  |
+| 6086 | Marnex d’en Haut | Ormont-Dessus | 2010 |  |
+| 6087 | Les Cernets Dessous | Bullet | 2010 |  |
+| 6088 | Dru aux Boyards | Bex | 2010 |  |
+| 6091 | La Calame | Fontaines-sur-Grandson | 2010 |  |
+| 6092 | Le Vey | Ormont-Dessus | 2010 |  |
+| 6093 | Le Cochet | Sainte-Croix | 2010 |  |
+| 6095 | Mayen | Leysin | 2010 |  |
+| 6096 | L’Abert | Ormont-Dessous | 2010 |  |
+| 6099 | Ste-Croix | Sainte-Croix | 2010 | 2012 |
+| 6101 | Euzanne | Bex | 2010 |  |
+| 6105 | Joux d’Aï | Leysin | 2010 |  |
+| 6106 | La Motte | Bex | 2010 |  |
+| 6111 | Sonna | Ormont-Dessous | 2010 |  |
+| 6112 | Rochers de Naye | Villeneuve | 2010 |  |
+| 6113 | Planachaux | Château-d’Oex | 2010 |  |
+| 6114 | Planex Dessous | Château-d’Oex, Rougemont | 2010 |  |
+| 6115 | Rougemont | Rougemont | 2010 |  |
+| 6116 | Les Fenils | Château-d’Oex, Rossinière | 2010 |  |
+| 6117 | Dent de Corjon | Rossinière | 2010 |  |
+| 6118 | Derrière Forcle | Château-d’Oex | 2010 |  |
+| 6119 | Paray Dorénaz | Château-d’Oex | 2010 |  |
+| 6120 | Mont Dessous | Rossinière | 2010 |  |
+| 6122 | Le Linderrey | Château-d’Oex | 2010 |  |
+| 6126 | Le Lévanchy | Rossinière | 2010 |  |
+| 6127 | Les Planards | Rossinière | 2010 |  |
+| 6128 | Prélan | Leysin | 2010 |  |
+| 6129 | Ruble | Rougemont | 2010 |  |
+| 6130 | Sassalas d’en Bas | Rougemont | 2010 |  |
+| 6132 | Le Chalotet | Château-d’Oex | 2010 |  |
+| 6133 | L’Orgeolet | Bex | 2010 |  |
+| 6134 | Les Chenolettes | Château-d’Oex | 2010 |  |
+| 6135 | Dent des Bimis | Rougemont | 2010 |  |
+| 6136 | La Videman Dessus | Château-d’Oex, Rougemont | 2010 |  |
+| 6137 | Les Rayes | Rougemont | 2010 |  |
+| 6138 | La Chanette d’en Haut | Château-d’Oex | 2010 |  |
+| 6139 | Veyges | Leysin | 2010 |  |
+| 6140 | La Boule de Gomme | Leysin | 2010 | 2012 |
+| 6143 | La Forcla | Rougemont | 2010 |  |
+| 6149 | L’Etivaz | Château-d’Oex | 2010 |  |
+| 6150 | Mont Derrière | Rossinière | 2010 |  |
+| 6151 | Sous Jable | Château-d’Oex | 2010 |  |
+| 6152 | Les Joux | Corbeyrier | 2010 | 2012/17 |
+| 6153 | Les Combettes | Château-d’Oex | 2010 |  |
+| 6154 | Petites Sauges | Rougemont | 2010 |  |
+| 6155 | Vers Cort | Corbeyrier | 2010 | 2012 |
+| 6156 | Le Pendant | Rossinière | 2010 |  |
+| 6158 | Sur Pra | Château-d’Oex | 2010 |  |
+| 6159 | La Laissy | Château-d’Oex | 2010 |  |
+| 6160 | La Randonnaire | Rougemont | 2010 |  |
+| 6161 | Les Riz | Rossinière | 2010 |  |
+| 6162 | Paray Dorénaz | Château-d’Oex | 2010 |  |
+| 6163 | Plan de l’Etalle | Château-d’Oex | 2010 |  |
+| 6164 | Les Posses | Bex, Gryon | 2010 | 2012/17 |
+| 6165 | Combette | Rougemont | 2010 |  |
+| 6166 | Petit Jable | Château-d’Oex | 2010 |  |
+| 6167 | Au Devin | Rossinière | 2010 |  |
+| 6168 | Plans Claude | Rossinière | 2010 |  |
+| 6169 | Sassalas d’en Haut | Rougemont | 2010 |  |
+| 6170 | Les Ecoumaudaux | Rougemont | 2010 |  |
+| 6175 | Le Van | Château-d’Oex | 2010 |  |
+| 6176 | Le Praude | Château-d’Oex | 2010 |  |
+| 6177 | La Montagnette | Château-d’Oex | 2010 | 2017 |
+| 6178 | Sisounette | Rougemont | 2010 |  |
+| 6179 | Crête d’Auliens | Ollon | 2010 | 2012/17 |
+| 6181 | Paray Charbon | Château-d’Oex | 2010 |  |
+| 6182 | Pâquier Martin | Château-d’Oex | 2010 |  |
+| 6185 | La Ville | Ormont-Dessous | 2010 |  |
+| 6188 | Fin de Juret | Ollon | 2010 |  |
+| 6189 | Grands Craux | Rougemont | 2010 |  |
+| 6190 | Les Combes du Milieu | Ollon | 2010 | 2017 |
+| 6195 | La Molaire | Château-d’Oex | 2010 |  |
+| 6198 | La Loune | Château-d’Oex | 2010 |  |
+| 6199 | Tête du Lévanchy | Château-d’Oex | 2010 |  |
+| 6203 | Pâquier Burnier | Rossinière | 2010 |  |
+| 6204 | Vers la Doey | Corbeyrier | 2010 | 2012 |
+| 6205 | Le Boura | Château-d’Oex | 2010 |  |
+| 6209 | Le Marais | Ollon | 2010 |  |
+| 6210 | Drapel | Aigle, Leysin | 2010 | 2017 |
+| 6217 | Les Combettes | Ollon | 2010 | 2012/17 |
+| 6221 | Vuargny Dessus | Ormont-Dessous | 2010 |  |
+| 6223 | Velard | Leysin | 2010 |  |
+| 6230 | Le Bouet | Ollon | 2010 | 2012 |
+| 6232 | Pra Sautier | Ollon | 2010 | 2012 |
+| 6238 | Les Torneresses | Bex | 2010 |  |
+| 6241 | Rabou | Gryon | 2010 | 2012 |
+| 6242 | La Pontie | Ollon | 2010 | 2012 |
+| 6243 | La Saussa | Rougemont | 2010 |  |
+| 6245 | Les Planards | Château-d’Oex | 2010 |  |
+| 6250 | Entremouille | Gryon | 2010 | 2012 |
+| 6252 | Combe Robert | Ollon | 2010 |  |
+| 6253 | Plan d’Essert | Ollon | 2010 | 2012 |
+| 6261 | Les Chargiaux | Château-d’Oex | 2010 |  |
+| 6262 | Le Flonzaley | Puidoux | 2010 | 2017 |
+| 6267 | Huémoz | Ollon | 2010 | 2012 |
+| 6279 | Genièvre | Bex | 2010 |  |
+| 6280 | La Combe | Bex | 2010 |  |
+| 6281 | Gotale | Villeneuve | 2010 |  |
+| 6284 | Ponty | Leysin | 2010 |  |
+| 6285 | Les Afforets | Aigle | 2010 |  |
+| 6289 | Eslex | Lavey-Morcles | 2010 |  |
+| 6291 | Crêt à Tavez | Ollon | 2010 |  |
+| 6297 | Ponty | Aigle, Leysin | 2010 |  |
+| 6304 | Goy | Puidoux | 2010 |  |
+| 6305 | Saurin | Aigle | 2010 |  |
+| 6306 | Sur Champagne | Bière | 2010 |  |
+| 6307 | Mont Tendre | Berolle, L’Abbaye, Montricher | 2010 | 2017 |
+| 6308 | La Dôle | Chéserex, Gingins, La Rippe | 2010 | 2017 |
+| 6310 | L’Arzière | Arzier-Le Muids | 2010 |  |
+| 6311 | Creux d’Enfer | Bière, Le Chenit | 2010 |  |
+| 6312 | Les Râpes | Berolle, Mollens | 2010 |  |
+| 6313 | Chassagne | Bonvillars, Onnens | 2010 |  |
+| 6314 | Pré de l’Haut Dessous | L’Abbaye, L’Isle | 2010 |  |
+| 6315 | Roche Perrause | Mollens, Montricher | 2010 |  |
+| 6316 | Le Noirmont | Arzier-Le Muids | 2010 |  |
+| 6317 | Col de Jaman | Montreux | 2010 |  |
+| 6321 | Pré Magnin | Mont-la-Ville | 2010 |  |
+| 6322 | Les Croisettes | L’Abbaye | 2010 |  |
+| 6323 | Sous la Roche | Gimel | 2010 |  |
+| 6324 | Petit Cunay | Bière | 2010 |  |
+| 6326 | Chalet Neuf du Mont Tendre | Montricher | 2010 |  |
+| 6329 | Le Suchet | Baulmes, Rances | 2010 |  |
+| 6330 | Dent de Vaulion | Vaulion | 2010 |  |
+| 6331 | Bois de Chênes | Arzier-Le Muids, Coinsins, Genolier, Vich | 2010 | 2017 |
+| 6333 | L’Etang | Le Lieu | 2010 |  |
+| 6334 | Rochey | Premier | 2010 |  |
+| 6335 | Plaine à Gallay | Arzier-Le Muids | 2010 |  |
+| 6336 | Potraux | La Rippe | 2010 |  |
+| 6337 | Sapelet Dessous | L’Abbaye | 2010 |  |
+| 6338 | Combe du Faoug | La Rippe | 2010 |  |
+| 6340 | Druchaux | Berolle | 2010 |  |
+| 6343 | Berge de la Broye | Lucens, Moudon | 2010 | 2012 |
+| 6345 | La Thomassette | Le Chenit | 2010 |  |
+| 6346 | Grand Essert du Vent | L’Abbaye | 2010 |  |
+| 6347 | Sonloup | Montreux | 2010 | 2017 |
+| 6348 | Le Planet | Bassins | 2010 |  |
+| 6349 | Bugnaux | Essertines-sur-Rolle | 2010 | 2012 |
+| 6350 | Chalet du Crêt à Chatron Vieux | Le Lieu | 2010 |  |
+| 6351 | Les Plainoz | Le Lieu | 2010 |  |
+| 6352 | Le Rosset | Saint-Cergue | 2010 |  |
+| 6356 | La Fréterette | Arzier-Le Muids | 2010 |  |
+| 6357 | Vernant | Mont-la-Ville | 2010 |  |
+| 6358 | Sur le Mont | Orny | 2010 |  |
+| 6359 | Les Envers | Sainte-Croix | 2010 | 2012 |
+| 6360 | La Sauge | Vaulion | 2010 | 2012 |
+| 6361 | Mondion | Bassins | 2010 |  |
+| 6362 | Les Esserts | Le Lieu | 2010 |  |
+| 6363 | Les Bioles | Arzier-Le Muids | 2010 |  |
+| 6364 | Communs du Haut des Prés | Le Lieu | 2010 |  |
+| 6365 | Pré aux Biches | Bière | 2010 |  |
+| 6366 | Gare de Vallorbe | Vallorbe | 2010 |  |
+| 6367 | Gare de Vallorbe | Vallorbe | 2010 |  |
+| 6368 | Pralioux Dessous | Vallorbe | 2010 |  |
+| 6369 | Champs Neufs | Corsier-sur-Vevey | 2010 |  |
+| 6370 | Lally | Blonay | 2010 |  |
+| 6371 | Prés de Joux | Marchissy | 2010 |  |
+| 6373 | Volaille | Saint-Livres | 2010 |  |
+| 6374 | Le Crotet | Bourg-en-Lavaux | 2010 |  |
+| 6375 | Le Risel | Montricher | 2010 |  |
+| 6376 | Le Chaney | Novalles, Vugelles-La Mothe | 2010 |  |
+| 6377 | Crêt de Grison | Bassins | 2010 |  |
+| 6378 | La Dunanche | Bassins | 2010 |  |
+| 6379 | Vieille Morte | Les Clées | 2010 |  |
+| 6380 | Les Orgères | Arzier-Le Muids | 2010 |  |
+| 6381 | Pré de Denens | Le Chenit | 2010 |  |
+| 6382 | Font. Froide | Le Chenit | 2010 |  |
+| 6383 | La Coche | L’Abbaye | 2010 |  |
+| 6385 | Combe Aubert | Premier | 2010 |  |
+| 6386 | Les Maisons Doubles | Mont-la-Ville | 2010 |  |
+| 6388 | La Biole | L’Abbaye | 2010 |  |
+| 6391 | Romainmôtier | Romainmôtier-Envy | 2010 | 2012 |
+| 6393 | Pré Nouveau | Arzier-Le Muids | 2010 |  |
+| 6394 | Le Molaret | Bassins | 2010 |  |
+| 6395 | Les Vidies | Mont-sur-Rolle | 2010 | 2017 |
+| 6396 | Derrière Forel | Bretonnières | 2010 |  |
+| 6397 | Lucens | Lucens | 2010 |  |
+| 6398 | Les Baumettes | Bassins | 2010 |  |
+| 6399 | L’Aouille | L’Abbaye | 2010 |  |
+| 6403 | Cht de la Dôle | La Rippe | 2010 |  |
+| 6406 | Grands Esserts | Vaulion | 2010 |  |
+| 6407 | Pré de Ballens | Berolle | 2010 |  |
+| 6408 | Pralioux Dessous | Vallorbe | 2010 |  |
+| 6410 | Bugnonet | Longirod | 2010 |  |
+| 6411 | Pré de Rolle | Saint-George | 2010 |  |
+| 6412 | Villas Prangins | Gland | 2010 |  |
+| 6415 | Cht du Communal de l’Abbaye | L’Abbaye | 2010 |  |
+| 6416 | Arruffens | Montricher | 2010 |  |
+| 6417 | Arruffens | Montricher | 2010 |  |
+| 6418 | Prévondavaux | Chevilly, La Chaux (Cossonay) | 2010 |  |
+| 6419 | St-Triphon | Ollon | 2010 |  |
+| 6421 | Motte | Champvent | 2010 |  |
+| 6422 | Pierre Sanche | Gimel, Saint-George | 2010 |  |
+| 6423 | Publoz | Puidoux | 2010 | 2017 |
+| 6425 | Les Auges | Bourg-en-Lavaux | 2010 |  |
+| 6427 | Les Côtes | Essertines-sur-Rolle | 2010 | 2012/17 |
+| 6429 | Chalet du Crêt à Chatron Neuf | Le Lieu | 2010 | 2017 |
+| 6431 | Les Avants | Montreux | 2010 | 2017 |
+| 6432 | La Biole | L’Isle | 2010 |  |
+| 6433 | Volota | Le Vaud | 2010 |  |
+| 6434 | Mont Dessus | Mont-sur-Rolle | 2010 | 2012/17 |
+| 6435 | Montéla | Cuarny | 2010 |  |
+| 6439 | Petite Enne | Arzier-Le Muids | 2010 |  |
+| 6440 | L’Aiguillon | Baulmes | 2010 |  |
+| 6442 | Le Levant | Le Lieu | 2010 |  |
+| 6444 | Grand Puits | Le Lieu | 2010 |  |
+| 6445 | Le Moulin | Novalles | 2010 |  |
+| 6446 | Le Sasselet | Mont-la-Ville | 2010 |  |
+| 6447 | Combe au Roc | Arzier-Le Muids | 2010 |  |
+| 6448 | Les Grassillières | Fontaines-sur-Grandson | 2010 | 2012 |
+| 6450 | La Tiole | Lignerolle | 2010 |  |
+| 6451 | Le Château de Ste-Croix | Sainte-Croix | 2010 |  |
+| 6453 | Baule | Mont-la-Ville | 2010 |  |
+| 6458 | La Palud | Montreux | 2010 |  |
+| 6459 | Vy de Vugelles | Bullet | 2010 |  |
+| 6460 | Le Signal | Cossonay | 2010 | 2012 |
+| 6462 | Les Vaux | Fiez, Fontaines-sur-Grandson | 2010 |  |
+| 6464 | La Daille | Bretonnières | 2010 |  |
+| 6466 | Bucley | La Rippe | 2010 | 2017 |
+| 6467 | La Rochette | Bonvillars | 2010 |  |
+| 6470 | Les Chaux | Corsier-sur-Vevey | 2010 |  |
+| 6471 | Les Bordes | Arnex-sur-Orbe | 2010 |  |
+| 6472 | Sur Pévraz | Eclépens, Orny | 2010 |  |
+| 6474 | Moille Saulaz | Corsier-sur-Vevey | 2010 |  |
+| 6476 | La Vaux | Saint-Livres | 2010 |  |
+| 6479 | Villard | Montreux | 2010 |  |
+| 6480 | Haut de Baume | Pomy | 2010 |  |
+| 6484 | Les Rochettes | Bassins | 2010 |  |
+| 6485 | Valeyres-sous-Montagny | Valeyres-sous-Montagny | 2010 |  |
+| 6486 | Le Marais | Essertines-sur-Rolle | 2010 |  |
+| 6488 | Le Guenéflin | Château-d’Oex | 2010 |  |
+| 6490 | Les Piauliauses | Croy, Ferreyres, La Sarraz, Moiry, Romainmôtier-Envy | 2010 |  |
+| 6491 | Nidau | Vaulion | 2010 |  |
+| 6492 | Venchellez | Bassins | 2010 |  |
+| 6494 | Salauroz | Corsier-sur-Vevey | 2010 |  |
+| 6495 | Les Linardes | Cossonay | 2010 |  |
+| 6506 | Les Vernes | Gimel | 2010 |  |
+| 6509 | Le Lanciau | Bourg-en-Lavaux | 2010 | 2012 |
+| 6510 | Fenil | Corsier-sur-Vevey | 2010 |  |
+| 6513 | Chemin d’Aubonne | Dizy | 2010 |  |
+| 6519 | Les Vaux | Arnex-sur-Orbe | 2010 |  |
+| 6524 | La Vaux | Aubonne | 2010 | 2012 |
+| 6525 | Le Signal | Blonay | 2010 |  |
+| 6527 | Le Mont | Puidoux | 2010 |  |
+| 6528 | Pré Defour | Cossonay | 2010 |  |
+| 6529 | Sur Crause | Orny | 2010 | 2012 |
+| 6530 | Noches | Aigle | 2010 |  |
+| 6531 | Chamblon | Chamblon | 2010 |  |
+| 6532 | La Bahyse | Bourg-en-Lavaux | 2010 |  |
+| 6533 | La Violette | Trélex | 2010 |  |
+| 6536 | Chermet | Moudon | 2012 |  |
+| 6539 | Maconnex | Jongny | 2010 |  |
+| 6540 | La Condemine | Coinsins | 2010 |  |
+| 6541 | La Scie | Aubonne | 2010 |  |
+| 6546 | Sur le Mont | Orny | 2010 |  |
+| 6547 | Chentres | Essertines-sur-Rolle | 2010 | 2017 |
+| 6552 | La Pièce | Curtilles | 2010 |  |
+| 6553 | Pré du Moulin | Montcherand | 2010 | 2012 |
+| 6558 | Gottettes | Croy, Romainmôtier-Envy | 2010 |  |
+| 6559 | Le Puisoir | Orbe | 2010 |  |
+| 6562 | Le Signal | Puidoux | 2010 | 2017 |
+| 6565 | Sur Pévraz | Eclépens | 2010 |  |
+| 6572 | Les Eterpis | Gollion | 2010 |  |
+| 6575 | Les Allévays | Arzier-Le Muids | 2010 |  |
+| 6577 | Vuichime | Cuarnens | 2010 |  |
+| 6585 | Ondallaz | Blonay | 2010 |  |
+| 6587 | Champ Courbe | Pompaples | 2010 |  |
+| 6591 | Bois Guyot | Bière | 2010 |  |
+| 6592 | Les Guébettes | Eclépens, La Sarraz | 2010 | 2017 |
+| 6595 | Mont Proveire | Les Clées | 2010 |  |
+| 6598 | Colonie de St-Gervais | La Rippe | 2010 |  |
+| 6600 | Sur Crause | Pompaples | 2010 |  |
+| 6601 | Maconnex | Corsier-sur-Vevey | 2010 |  |
+| 6603 | Trembley | Vufflens-la-Ville | 2010 |  |
+| 6605 | Champ Cherdon | Concise | 2010 |  |
+| 6609 | Les Bessonnes | Tévenon | 2010 |  |
+| 6610 | Bochat | Chavornay | 2010 |  |
+| 6611 | Les Râpes | Ollon | 2010 |  |
+| 6612 | Beauregard | Pompaples | 2010 |  |
+| 6620 | Forel | Clarmont, Echichens | 2010 |  |
+| 6622 | Volaille | Saint-Livres | 2010 |  |
+| 6625 | Grenive | Corsier-sur-Vevey | 2010 |  |
+| 6629 | Criblet | Ollon | 2010 |  |
+| 6631 | Chât. | Bioley-Magnoux | 2010 |  |
+| 6632 | Plan | Aubonne | 2010 |  |
+| 6633 | Jugny | Arnex-sur-Orbe | 2010 |  |
+| 6635 | Maupas | Lucens | 2010 |  |
+| 6636 | Oulens-sur-Lucens | Lucens | 2010 |  |
+| 6637 | Givrins | Givrins | 2010 |  |
+| 6638 | Chât. de la Motte | Ecublens | 2010 | 2012 |
+| 6639 | Clin. La Joy | Genolier | 2010 |  |
+| 6651 | La Vaux | Arnex-sur-Orbe, Pompaples | 2010 |  |
+| 6656 | Les Ecaravez | Belmont-sur-Lausanne | 2010 | 2017 |
+| 6675 | La Conversion | Pully | 2010 | 2017 |
+| 6676 | Moille Saulaz | Corsier-sur-Vevey | 2010 |  |
+| 6677 | Les Chaux | Corsier-sur-Vevey | 2010 |  |
+| 6684 | Châtel | Essertines-sur-Rolle | 2017 |  |
+| 6688 | Sur Chaux | Eclépens | 2010 |  |
+| 6691 | Vimont | Vufflens-la-Ville | 2010 |  |
+| 6692 | Brochatton | Croy | 2010 |  |
+| 6697 | Pra Mallon | Lucens | 2010 |  |
+| 6701 | Champ de la Croix | Villars-le-Comte | 2010 |  |
+| 6715 | Sautodoz | Villeneuve | 2010 |  |
+| 6717 | Les Verraux | Montreux | 2010 |  |
+| 6720 | La Mérine | Gryon | 2012 |  |
+| 6722 | Tour de Gourze | Bourg-en-Lavaux | 2012 |  |
+| 6723 | Le Lanciau | Bourg-en-Lavaux | 2012 |  |
+| 6726 | Nant | Corsier-sur-Vevey | 2012 |  |
+| 6729 | Longe Perche | Ollon | 2012 |  |
+| 6731 | Les Moulins | Ollon | 2012 |  |
+| 6733 | Roc à l’Ours | Ollon | 2012 |  |
+| 6734 | Col de la Croix | Ollon | 2012 |  |
+| 6740 | La Crause | Puidoux | 2017 |  |
+| 6741 | Bois de la Glaive | Ollon | 2017 |  |
+|  | Kanton Wallis |  |  |  |
+| 7003 | Suen-Trogne | Saint-Martin | 2010 | 2017 |
+| 7005 | La Crêta | Mont-Noble | 2010 |  |
+| 7006 | La Daille | Mont-Noble | 2010 | 2017 |
+| 7007 | Fontany | Mont-Noble | 2010 | 2017 |
+| 7015 | Tatz | Niedergesteln | 2010 | 2017 |
+| 7016 | Erschmatt | Gampel-Bratsch, Leuk | 2010 |  |
+| 7018 | Milachra | Ausserberg | 2010 |  |
+| 7021 | Warbfliewildi | Naters | 2010 |  |
+| 7022 | Undri Senggalp | Eischoll | 2010 |  |
+| 7023 | Meigge | Eischoll | 2010 |  |
+| 7024 | Eggachra | Eischoll | 2010 |  |
+| 7026 | Ulrichen | Obergoms | 2010 |  |
+| 7029 | Gluringen | Goms | 2010 |  |
+| 7030 | Gerynloibina | Blatten | 2010 |  |
+| 7031 | Chruiterre | Blatten | 2010 |  |
+| 7033 | Riedhalte | Blatten | 2010 |  |
+| 7034 | Turand | Wiler (Lötschen) | 2010 |  |
+| 7035 | Rufinu | Kippel | 2010 |  |
+| 7039 | Biela | Niedergesteln | 2010 |  |
+| 7040 | Niedergesteln | Niedergesteln, Raron, Steg-Hohtenn | 2010 | 2017 |
+| 7042 | Sädol | Ausserberg | 2010 |  |
+| 7046 | Gurru | Steg-Hohtenn | 2010 |  |
+| 7047 | Tännji | Gampel-Bratsch | 2010 |  |
+| 7049 | Mettje | Gampel-Bratsch | 2010 |  |
+| 7050 | Chalchofe | Ausserberg, Raron | 2010 |  |
+| 7051 | Blatt | Raron | 2010 |  |
+| 7054 | Chleis Bärgji | Gampel-Bratsch | 2010 |  |
+| 7057 | Lengmüra | Ausserberg, Baltschieder | 2010 |  |
+| 7058 | Chumma | Naters | 2010 |  |
+| 7060 | Eggen | Eggerberg | 2010 | 2017 |
+| 7063 | Heidnischbiel | Raron | 2010 | 2017 |
+| 7064 | Giblatt | Ausserberg, Baltschieder | 2010 |  |
+| 7065 | Stadelgufer | Eggerberg | 2010 |  |
+| 7066 | Unneri Brich | Brig-Glis, Eggerberg, Naters | 2010 |  |
+| 7068 | Lipbode | Eggerberg, Lalden | 2010 |  |
+| 7069 | Ritsche | Eggerberg, Lalden | 2010 |  |
+| 7071 | Chrizhubel | Ergisch, Turtmann-Unterems | 2010 |  |
+| 7072 | Undri Bächi | Unterbäch | 2010 |  |
+| 7073 | Zum Chriz | Ergisch | 2010 |  |
+| 7075 | Hochastler | Bürchen | 2010 |  |
+| 7076 | Windegge | Bürchen | 2010 |  |
+| 7079 | Obri Hellela | Zeneggen | 2010 |  |
+| 7080 | Hasolfura | Zeneggen | 2010 |  |
+| 7081 | Riedbode | Zeneggen | 2010 |  |
+| 7082 | Widum | Zeneggen | 2010 |  |
+| 7083 | Kapittol | Visperterminen | 2010 |  |
+| 7087 | Märufälli | Zeneggen | 2010 |  |
+| 7089 | Chrachilbode | Visperterminen | 2010 | 2017 |
+| 7091 | Ze Stubjine | Stalden | 2010 |  |
+| 7094 | Burg | Goms | 2010 | 2017 |
+| 7096 | Chumme | Blatten | 2010 |  |
+| 7097 | Ritzmad | Blatten | 2010 |  |
+| 7099 | Arbächnubel | Wiler (Lötschen) | 2010 |  |
+| 7101 | Chumma | Ferden | 2010 |  |
+| 7102 | Rämi | Naters | 2010 |  |
+| 7103 | Obri Matte | Gampel-Bratsch | 2010 |  |
+| 7104 | Mattachra | Niedergesteln | 2010 |  |
+| 7105 | Leiggern | Ausserberg | 2010 |  |
+| 7108 | Obers Filet | Bettmeralp | 2010 |  |
+| 7109 | Vatseret | Icogne | 2010 |  |
+| 7110 | Châteaunie | Crans-Montana | 2010 |  |
+| 7111 | Planitschat | Varen | 2010 |  |
+| 7113 | Pfarschong | Varen | 2010 |  |
+| 7114 | Mondralèche | Icogne | 2010 |  |
+| 7116 | Alpage des Génissons | Crans-Montana | 2010 |  |
+| 7117 | Trämel | Naters | 2010 |  |
+| 7118 | Hori | Naters | 2010 |  |
+| 7119 | L’Aprîli | Crans-Montana | 2010 | 2017 |
+| 7120 | La Comalire | Icogne | 2010 |  |
+| 7121 | Les Caves | Crans-Montana | 2010 |  |
+| 7123 | Groggrü | Salgesch | 2010 |  |
+| 7124 | Biela | Ried-Brig, Termen | 2010 |  |
+| 7126 | Russubrunnu | Varen | 2010 |  |
+| 7127 | Le Samarin | Ayent | 2010 |  |
+| 7128 | Tschanderünu | Salgesch | 2010 |  |
+| 7130 | Ravouire | Veyras | 2010 |  |
+| 7131 | Chalais | Sierre | 2010 |  |
+| 7133 | Crête Longue | Sierre | 2010 |  |
+| 7136 | Granges | Sierre | 2010 |  |
+| 7139 | Chelin | Lens | 2010 |  |
+| 7140 | Crête Longue | Sierre | 2010 |  |
+| 7141 | Lac Souterrain | Lens, Saint-Léonard | 2010 | 2017 |
+| 7144 | Cochetta | Sion | 2010 |  |
+| 7145 | Chât. de la Soie | Savièse | 2010 |  |
+| 7147 | Tourbillon | Sion | 2010 |  |
+| 7149 | Pramilon | Mont-Noble | 2010 |  |
+| 7150 | Mont d’Orge | Sion | 2010 |  |
+| 7151 | Crête des Maladaires | Sion | 2010 | 2017 |
+| 7153 | Saut du Chien | Vex | 2010 |  |
+| 7154 | Plan des Biolles | Mont-Noble | 2010 |  |
+| 7155 | Les Crêtes | Vex | 2010 |  |
+| 7157 | Häüschbiele | Staldenried | 2010 |  |
+| 7158 | Les Bioleys | Vex | 2010 |  |
+| 7159 | Undri Läger | St. Niklaus | 2010 |  |
+| 7160 | Mase | Mont-Noble, Saint-Martin | 2010 | 2017 |
+| 7162 | Siwibode | Eisten | 2010 |  |
+| 7164 | Chalchofe | Saas-Grund | 2010 |  |
+| 7165 | Mayens de Cotter | Evolène | 2010 |  |
+| 7166 | Gufer | Randa | 2010 |  |
+| 7167 | Stn. Hannig | Saas-Fee | 2010 |  |
+| 7168 | Les Lachiores | Evolène | 2010 |  |
+| 7171 | Berter | Saas-Fee | 2010 |  |
+| 7175 | Le Tsaté | Evolène | 2010 |  |
+| 7177 | Motau | Evolène | 2010 |  |
+| 7178 | Bréona | Evolène | 2010 |  |
+| 7179 | Bréona | Evolène | 2010 |  |
+| 7180 | Les Lattes | Evolène | 2010 |  |
+| 7182 | Zermatt | Zermatt | 2010 | 2017 |
+| 7183 | Eggen | Zermatt | 2010 | 2017 |
+| 7184 | Mittelzug | Zermatt | 2010 |  |
+| 7185 | Tschampenmatt | Grengiols | 2010 |  |
+| 7186 | Obers Nussböüm | Bettmeralp | 2010 |  |
+| 7187 | Halte | Mörel-Filet, Riederalp | 2010 | 2017 |
+| 7188 | Egga | Riederalp | 2010 |  |
+| 7190 | Bisterli | Mörel-Filet, Riederalp | 2010 |  |
+| 7192 | Wyde | Riederalp | 2010 |  |
+| 7193 | Salzgäbchnubel | Mörel-Filet, Riederalp | 2010 |  |
+| 7195 | Fure | Bitsch | 2010 |  |
+| 7197 | Sattel | Bitsch | 2010 | 2017 |
+| 7199 | Wasen | Bitsch | 2010 |  |
+| 7201 | Blatte | Crans-Montana, Salgesch | 2010 | 2012 |
+| 7202 | Massegga | Naters | 2010 |  |
+| 7204 | Im undere Schitter | Naters | 2010 |  |
+| 7206 | Bärde | Varen | 2010 | 2017 |
+| 7207 | Comogne | Crans-Montana | 2010 | 2017 |
+| 7209 | Baletscha | Naters | 2010 |  |
+| 7210 | Oberbann | Leuk | 2010 |  |
+| 7211 | Ober Rotafen | Guttet-Feschel, Leuk | 2010 | 2017 |
+| 7213 | Bodma | Naters | 2010 | 2017 |
+| 7215 | Varen | Varen | 2010 |  |
+| 7218 | Tschachtela | Salgesch | 2010 |  |
+| 7222 | Balme | Salgesch, Varen | 2010 |  |
+| 7226 | Hubil | Salgesch | 2010 |  |
+| 7227 | Dorbon | Arbaz | 2010 |  |
+| 7228 | Darnona d’en Haut | Crans-Montana | 2010 |  |
+| 7229 | Milljere | Salgesch | 2010 |  |
+| 7230 | Les Evouettes | Arbaz | 2010 | 2017 |
+| 7231 | Seillon | Arbaz | 2010 |  |
+| 7233 | Les Condémines | Lens | 2010 | 2017 |
+| 7234 | Lens | Lens | 2010 | 2017 |
+| 7235 | Rnes du Chât. d’Ayent | Ayent | 2010 |  |
+| 7239 | Ste-Madeleine | Ayent | 2010 |  |
+| 7240 | Argnoud d’en Haut | Ayent, Grimisuat | 2010 |  |
+| 7241 | Hannig | Törbel | 2010 |  |
+| 7243 | Bode | Törbel | 2010 |  |
+| 7244 | Site | Törbel | 2010 |  |
+| 7245 | Grand’Fin | Savièse | 2010 |  |
+| 7246 | Bina | Törbel | 2010 |  |
+| 7247 | Oberi Site | Visperterminen | 2010 |  |
+| 7248 | Burgachra | Stalden, Törbel | 2010 |  |
+| 7249 | Wasserschloss | Stalden | 2010 | 2017 |
+| 7250 | Hofmatte | Törbel | 2010 |  |
+| 7253 | Coma | Mont-Noble | 2010 |  |
+| 7254 | Wäng | Törbel | 2010 |  |
+| 7257 | Schüfla | Embd, Törbel | 2010 |  |
+| 7259 | Roti Flüe | Embd | 2010 |  |
+| 7260 | Bärgji | Grächen | 2010 |  |
+| 7261 | Ze Zimmeru | Staldenried | 2010 |  |
+| 7263 | Windstadel | Staldenried | 2010 | 2017 |
+| 7264 | La Pirra | Vex | 2010 |  |
+| 7265 | Le Bioley | Mont-Noble | 2010 |  |
+| 7271 | Clèbes | Nendaz | 2010 | 2017 |
+| 7275 | Riedwäng | St. Niklaus | 2010 |  |
+| 7277 | Prarion | Saint-Martin | 2010 | 2017 |
+| 7282 | La Crêta | Saint-Martin | 2010 | 2017 |
+| 7296 | Hannig | Saas-Grund | 2010 |  |
+| 7298 | Volovron | Evolène | 2010 |  |
+| 7300 | Les Flanmayens | Evolène | 2010 |  |
+| 7301 | Les Crouyes | Evolène | 2010 |  |
+| 7309 | La Niva | Evolène | 2010 |  |
+| 7311 | La Giette | Evolène | 2010 |  |
+| 7313 | Schalubärg | Randa | 2010 | 2017 |
+| 7314 | Les Chottes de l’Etoile | Evolène | 2010 |  |
+| 7315 | Les Haudères | Evolène | 2010 |  |
+| 7317 | Les Saulesses | Evolène | 2010 |  |
+| 7320 | Le Légeret | Evolène | 2010 |  |
+| 7322 | Zermettjen | Täsch | 2010 |  |
+| 7325 | Wang | Täsch | 2010 |  |
+| 7326 | Rosswang | Zermatt | 2010 |  |
+| 7333 | Furggegga | Zermatt | 2010 |  |
+| 7340 | Hermetje | Zermatt | 2010 |  |
+| 7341 | Longeraie | Saillon | 2010 |  |
+| 7342 | Corbassières | Saillon | 2010 |  |
+| 7343 | Longeraie | Saillon | 2010 |  |
+| 7345 | La Ravoire | Bovernier | 2010 |  |
+| 7347 | La Theuse | Orsières | 2010 |  |
+| 7348 | Les Combes | Saillon | 2010 |  |
+| 7349 | La Ravoire | Bovernier | 2010 |  |
+| 7353 | Altes Hospiz | Simplon | 2010 |  |
+| 7356 | Saillon | Saillon | 2010 |  |
+| 7371 | Longeraie | Saillon | 2010 |  |
+| 7374 | Le Vernet | Vollèges | 2010 |  |
+| 7375 | Cheller | Zwischbergen | 2010 |  |
+| 7376 | Bord | Zwischbergen | 2010 |  |
+| 7377 | Le Four | Leytron | 2010 |  |
+| 7378 | Chrizstafel | Mörel-Filet | 2010 |  |
+| 7379 | Pirra de Ban | Crans-Montana | 2010 |  |
+| 7380 | Dorbu | Albinen, Inden | 2010 |  |
+| 7381 | Plan de l’Ortie | Vouvry | 2010 |  |
+| 7382 | Isérables | Isérables | 2010 |  |
+| 7383 | Chanlevon | Crans-Montana, Lens | 2010 | 2017 |
+| 7384 | Ze Brunnu | Ried-Brig | 2010 | 2017 |
+| 7386 | Plan Cernet | Conthey | 2010 | 2017 |
+| 7387 | Oberdeisch | Lax | 2010 |  |
+| 7388 | Jaminta | Conthey | 2010 | 2017 |
+| 7389 | Montbas Dessus | Conthey | 2010 |  |
+| 7390 | Engi | Simplon | 2010 |  |
+| 7391 | Oberwald | Guttet-Feschel | 2010 |  |
+| 7392 | Obri Eist | Ried-Brig | 2010 | 2017 |
+| 7393 | Monteiller | Savièse | 2010 | 2017 |
+| 7395 | Dugny | Leytron | 2010 | 2017 |
+| 7396 | Villette | Bagnes | 2010 |  |
+| 7397 | Mittleri Hellela | Zeneggen | 2010 |  |
+| 7399 | Sous Roux | Vouvry | 2010 |  |
+| 7400 | Faldumalp | Ferden | 2010 |  |
+| 7401 | Sengg | Ernen | 2010 |  |
+| 7402 | Rosset | Orsières | 2010 | 2017 |
+| 7403 | Tignousa | Anniviers | 2010 |  |
+| 7405 | Rne du Chât. du Crest | Ardon | 2010 |  |
+| 7406 | Pâturage de Chanso | Troistorrents | 2010 |  |
+| 7407 | Alti Gadme | Ried-Brig | 2010 |  |
+| 7408 | Les Salaux | Fully | 2010 |  |
+| 7409 | Chanton de Reppaz | Orsières | 2010 |  |
+| 7411 | Ruchily | Arbaz, Grimisuat | 2010 | 2017 |
+| 7413 | Trionna | Lens | 2010 |  |
+| 7414 | Hegi | Bettmeralp | 2010 |  |
+| 7415 | Montbas Dessus | Conthey | 2010 |  |
+| 7416 | Wyssus Löüb | Ried-Brig | 2010 |  |
+| 7417 | L’Infloria | Savièse | 2010 |  |
+| 7418 | Sex de Gru | Ardon | 2010 |  |
+| 7419 | Martisbergeralp | Bettmeralp, Lax | 2010 | 2017 |
+| 7420 | Le Châtelard | Vollèges | 2010 |  |
+| 7421 | Les Maretses | Savièse | 2010 | 2017 |
+| 7422 | Combère | Sembrancher | 2010 |  |
+| 7424 | Ritti | Bettmeralp | 2010 |  |
+| 7425 | Alamont | Vouvry | 2010 |  |
+| 7426 | Oberu | Guttet-Feschel | 2010 |  |
+| 7427 | La Tour | Conthey | 2010 | 2017 |
+| 7428 | Meiggera | Lax | 2010 | 2017 |
+| 7429 | Le Nez | Conthey | 2010 |  |
+| 7430 | Pfaffmatte | Goms | 2010 |  |
+| 7434 | Sämsu | Guttet-Feschel | 2010 |  |
+| 7435 | Pro Paron | Chamoson | 2010 |  |
+| 7436 | Glarey | Savièse | 2010 | 2017 |
+| 7437 | Guggina | Simplon | 2010 |  |
+| 7438 | Les Cleives | Chamoson | 2010 |  |
+| 7442 | Fiou | Crans-Montana | 2010 | 2017 |
+| 7443 | Les Troncs | Troistorrents | 2010 |  |
+| 7444 | Nan | Crans-Montana, Lens | 2010 | 2017 |
+| 7446 | Lousine | Fully | 2010 |  |
+| 7447 | Les Cadraux | Troistorrents | 2010 |  |
+| 7448 | L’Aiguille | Saint-Maurice | 2010 |  |
+| 7452 | Buitonnaz | Fully | 2010 |  |
+| 7453 | Hubelti | Zwischbergen | 2010 |  |
+| 7454 | Le Teret | Vérossaz | 2010 |  |
+| 7456 | Chamosentze | Chamoson | 2010 |  |
+| 7457 | Hobiel | Visperterminen | 2010 |  |
+| 7458 | Mayens de Pinsec | Anniviers | 2010 |  |
+| 7462 | Prassurny | Orsières | 2010 |  |
+| 7463 | Erli | Mörel-Filet | 2010 |  |
+| 7465 | Chamoille d’Orsières | Orsières | 2010 |  |
+| 7466 | Sal | Simplon | 2010 |  |
+| 7467 | Heji | Simplon | 2010 |  |
+| 7469 | Cleusette | Saillon | 2010 |  |
+| 7472 | La Lui Dessous | Conthey | 2010 | 2017 |
+| 7473 | Les Fourches | Sembrancher | 2010 |  |
+| 7474 | Bulle | Isérables | 2010 | 2017 |
+| 7475 | Les Foillêts | Orsières | 2010 |  |
+| 7476 | Lirschigrabu | Albinen | 2010 |  |
+| 7477 | Balma | Simplon | 2010 |  |
+| 7480 | Les Creux | Bagnes | 2010 |  |
+| 7481 | Les Vernasses | Icogne | 2010 |  |
+| 7483 | Champlong | Conthey, Vétroz | 2010 |  |
+| 7484 | Holzerehischer | Binn | 2010 |  |
+| 7485 | La Bâtiaz | Martigny, Martigny-Combe | 2010 | 2017 |
+| 7486 | Champroux | Isérables | 2010 | 2017 |
+| 7488 | Unnerfäld | Leuk | 2010 |  |
+| 7489 | Wäng | Guttet-Feschel | 2010 |  |
+| 7490 | Les Planches | Conthey | 2010 |  |
+| 7491 | Binnegga | Ernen | 2010 |  |
+| 7492 | Rudet | Conthey | 2010 | 2017 |
+| 7493 | Commeire | Orsières | 2010 |  |
+| 7495 | La Lui Dessus | Conthey | 2010 | 2017 |
+| 7496 | Randonne | Fully | 2010 |  |
+| 7497 | Montbas Dessous | Conthey | 2010 | 2017 |
+| 7499 | Chälmatta | Binn | 2010 |  |
+| 7502 | Toules | Conthey | 2010 | 2017 |
+| 7505 | Haselleen | Ferden | 2010 |  |
+| 7507 | Et. Lombardon | Ayent | 2010 |  |
+| 7508 | Le Châtelard | Crans-Montana | 2010 | 2017 |
+| 7509 | Sur le Mont | Martigny-Combe | 2010 |  |
+| 7512 | Genièvre | Savièse | 2010 |  |
+| 7515 | Undre Schallberg | Ried-Brig | 2010 | 2017 |
+| 7516 | Les Planches | Saillon | 2010 |  |
+| 7518 | Schwenni | Goms | 2010 |  |
+| 7519 | Châtelard | Isérables | 2010 |  |
+| 7520 | Les Evouettes | Vollèges | 2010 |  |
+| 7521 | Hanschbiel | Binn | 2010 |  |
+| 7522 | Chatzhalte | Zwischbergen | 2010 |  |
+| 7526 | Ponchet | Anniviers | 2010 | 2017 |
+| 7530 | Tsanfleuron | Savièse | 2010 |  |
+| 7531 | La Crêta | Savièse | 2010 |  |
+| 7534 | Niesch | Mörel-Filet | 2010 |  |
+| 7536 | Levron | Vollèges | 2010 |  |
+| 7539 | Rappe | Ernen | 2010 |  |
+| 7541 | Fracette | Vionnaz | 2010 |  |
+| 7542 | Saxonne | Ayent | 2010 | 2017 |
+| 7543 | Cheseule | Vouvry | 2010 |  |
+| 7545 | Les Planches | Liddes | 2010 |  |
+| 7549 | La Couronne | Ardon | 2010 |  |
+| 7550 | Les Follatères | Dorénaz, Fully | 2010 |  |
+| 7551 | Biolly | Chalais | 2010 | 2017 |
+| 7552 | Planches de Mazembroz | Fully, Saillon | 2010 |  |
+| 7553 | Les Fénis | Anniviers | 2017 |  |
+| 7558 | Poyets | Anniviers | 2017 |  |
+| 7559 | Le Tieudray | Liddes | 2010 | 2017 |
+| 7560 | Les Pontis | Anniviers | 2010 |  |
+| 7561 | Les Clèves | Saxon | 2010 |  |
+| 7562 | Le Poyou | Anniviers | 2010 |  |
+| 7565 | Charmex | Dorénaz | 2010 |  |
+| 7566 | Le Sadillon | Dorénaz | 2010 | 2017 |
+| 7569 | Le Clou | Liddes | 2010 | 2017 |
+| 7572 | Plex | Collonges | 2010 |  |
+| 7574 | Les Barmes | Liddes | 2010 |  |
+| 7576 | Miex | Vouvry | 2010 | 2017 |
+| 7578 | Buitonnaz | Fully | 2010 | 2017 |
+| 7579 | Mayen | Vionnaz | 2010 |  |
+| 7581 | Ayer | Anniviers | 2010 |  |
+| 7582 | Palasuit | Liddes | 2010 |  |
+| 7584 | La Gîte | Charrat | 2010 |  |
+| 7585 | Pont de Tsarevesse | Bourg-Saint-Pierre | 2010 |  |
+| 7588 | Charrat Vison | Charrat | 2010 | 2017 |
+| 7601 | Saxé | Fully | 2010 |  |
+| 7614 | Creux Devant | Fully | 2010 |  |
+| 7617 | St-Maurice | Vérossaz | 2010 |  |
+| 7619 | Ormeaux | Chalais | 2010 |  |
+| 7621 | Usser Gornerli | Zermatt | 2010 |  |
+| 7626 | Liggi | Saas-Almagell | 2010 |  |
+| 7627 | Sex Riond | Conthey | 2010 |  |
+| 7629 | Oberdorf | Grengiols | 2010 | 2017 |
+| 7637 | Pas de Braye | Vionnaz | 2010 |  |
+| 7638 | Schipfe | Bitsch | 2010 |  |
+| 7639 | Lovenex | Saint-Gingolph | 2010 |  |
+| 7640 | Flesche | Bitsch | 2010 |  |
+| 7641 | Gappil | Törbel | 2010 |  |
+| 7642 | Les Planches | Bagnes | 2010 |  |
+| 7652 | Blagghalde | Leuk | 2010 |  |
+| 7661 | La Brunière | Saint-Léonard | 2017 |  |
+| 7662 | La Brunière | Saint-Léonard | 2017 |  |
+| 7663 | Les Evouettes | Saint-Martin | 2017 |  |
+| 7671 | Les Tsijeraches | Saint-Martin | 2017 |  |
+| 7676 | Eggelti | Grengiols | 2017 |  |
+| 7700 | Usser Gornerli | Zermatt | 2010 |  |
+|  | Kanton Neuenburg |  |  |  |
+| 2512 | Chuffort | Val-de-Ruz | 2010 |  |
+| 2520 | Chemeneau | Lignières | 2010 |  |
+| 2538 | Bel Air | Cressier, Le Landeron | 2010 |  |
+| 2572 | Petit Som Martel | Les Ponts-de-Martel | 2010 |  |
+| 2614 | Le Ceylard | Milvignes | 2010 |  |
+| 2621 | Le Bredot | La Brévine | 2010 |  |
+| 2627 | Chez Blaiset | La Brévine | 2010 |  |
+| 2655 | Les Prises | Val-de-Travers | 2010 |  |
+| 2685 | Les Replans | Val-de-Travers | 2010 |  |
+| 2697 | Prise Milord | Val-de-Travers | 2010 |  |
+| 2699 | Creux du Van | Gorgier, Montalchez, Saint-Aubin-Sauges | 2010 |  |
+| 2703 | Pât. de Meudon | Les Verrières | 2010 |  |
+| 2724 | Les Charrières | Saint-Aubin-Sauges | 2010 |  |
+| 2760 | Noirvaux | La Côte-aux-Fées | 2010 |  |
+| 2763 | Mét. de Dombresson | Val-de-Ruz | 2010 | 2017 |
+| 2764 | Mét. de Dombresson | Val-de-Ruz | 2010 |  |
+| 2765 | Le Crosat | Val-de-Ruz | 2010 |  |
+| 2767 | La Chaux d’Amin | Val-de-Ruz | 2010 |  |
+| 2773 | Les Monts Orientaux | Le Locle | 2010 |  |
+| 2776 | Monthey du Haut | Le Landeron | 2010 |  |
+| 2778 | Le Chanet | Le Landeron | 2017 |  |
+| 2801 | Combes | Cressier, Le Landeron | 2010 |  |
+| 2806 | Brisecou | Enges | 2010 |  |
+| 2812 | La Serment | Val-de-Ruz | 2010 |  |
+| 2814 | Rochers Bruns | Val-de-Ruz | 2010 |  |
+| 2818 | Grande Racine | Val-de-Ruz | 2010 |  |
+| 2819 | Mont Racine | Rochefort, Val-de-Ruz | 2010 |  |
+| 2821 | Les Rièdes | Cornaux | 2010 |  |
+| 2823 | La Goulette | Saint-Blaise | 2010 |  |
+| 2825 | Pré aux Planes | Neuchâtel | 2010 |  |
+| 2829 | La Goulette | Saint-Blaise | 2010 |  |
+| 2835 | Petite Sagneule | Rochefort | 2010 |  |
+| 2836 | Roches de l’Ermitage | Neuchâtel | 2010 |  |
+| 2839 | Les Grattes de Vent | Rochefort | 2010 | 2017 |
+| 2841 | Les Bornels | La Brévine | 2010 |  |
+| 2843 | L’Armont de Vent | La Brévine | 2010 |  |
+| 2845 | Le Barthélemy | La Brévine | 2010 | 2017 |
+| 2852 | Crêt du Cervelet | La Brévine, Val-de-Travers | 2010 |  |
+| 2853 | Planeyse | Boudry, Milvignes | 2010 |  |
+| 2855 | Les Michel | La Brévine | 2010 |  |
+| 2863 | Petits Michel | La Brévine | 2010 |  |
+| 2872 | Trémalmont | Val-de-Travers | 2010 |  |
+| 2873 | Les Fontenettes Dessus | La Brévine, Val-de-Travers | 2010 |  |
+| 2885 | Petite Charbonnière | Val-de-Travers | 2010 |  |
+| 2886 | Le Loclat | Val-de-Travers | 2010 |  |
+| 2903 | Côte Bertin | Val-de-Travers | 2010 | 2017 |
+| 2904 | Les Replans | Val-de-Travers | 2010 |  |
+| 2905 | Les Replans | Val-de-Travers | 2010 |  |
+| 2911 | La Benette | Gorgier | 2010 |  |
+| 2914 | Bellevue | Val-de-Travers | 2017 |  |
+| 2915 | Les Côtes | Les Verrières | 2010 |  |
+| 2945 | Mont Dar | Val-de-Ruz | 2010 |  |
+| 2957 | Les Charbonnières | Val-de-Travers | 2010 |  |
+| 2958 | Les Fontenettes Dessus | La Brévine | 2017 |  |
+| 2959 | Les Escaberts | Le Landeron | 2017 |  |
+|  | Kanton Genf |  |  |  |
+| 935 | Cologny | Cologny | 2017 |  |
+| 936 | La Meure | Cartigny | 2017 |  |
+| 937 | Le Martinet | Avully | 2017 |  |
+| 939 | Plattières | Avully | 2017 |  |
+| 940 | Punais | Dardagny | 2017 |  |
+| 941 | Aux Pilles | Collex-Bossy | 2017 |  |
+| 942 | Mauregard | Russin | 2017 |  |
+| 943 | En Gottet | Dardagny | 2017 |  |
+| 945 | Narmeux | Cartigny | 2017 |  |
+| 947 | Vers Vaux | Chancy | 2017 |  |
+| 948 | Les Baillets | Russin | 2017 |  |
+| 953 | Sur la Tourne | Dardagny | 2010 |  |
+| 954 | Les Granges | Dardagny | 2010 |  |
+| 955 | Missezon | Dardagny | 2010 |  |
+| 956 | Le Moulin | Vernier | 2010 |  |
+| 957 | Malval | Dardagny | 2010 |  |
+| 958 | Les Îles | Dardagny, Russin | 2010 |  |
+| 959 | Les Baillets | Russin | 2010 |  |
+| 961 | Petite Afrique | Dardagny | 2010 |  |
+| 963 | La Forge | Russin | 2010 |  |
+| 964 | Les Melottes | Russin | 2010 |  |
+| 965 | Moulin de Vert | Cartigny | 2010 |  |
+| 971 | La Coulouvrière | Chancy | 2010 | 2017 |
+| 972 | Racleret | Chancy | 2010 |  |
+| 973 | Verbois | Russin | 2010 |  |
+| 974 | Sous la Côte | Aire-la-Ville | 2010 |  |
+| 975 | Champ Coquet | Avusy, Chancy | 2010 |  |
+| 976 | Crêt Boule | Avusy | 2010 |  |
+| 977 | Crêt de Mandole | Chancy | 2010 |  |
+| 978 | Chânières | Aire-la-Ville | 2010 | 2017 |
+| 979 | Brequanne | Chancy | 2010 |  |
+| 982 | Courtille | Dardagny | 2010 |  |
+| 983 | Bois de la Pesse | Aire-la-Ville | 2010 |  |
+|  | Kanton Jura |  |  |  |
+| 3002 | Beurnevésin | Beurnevésin | 2010 |  |
+| 3005 | Hallen | Ederswiler | 2010 |  |
+| 3006 | Pâturage de Bavelier | Movelier | 2010 |  |
+| 3008 | Vies de Roggenburg | Movelier | 2010 |  |
+| 3012 | La Réselle de Soyhières | Soyhières | 2010 |  |
+| 3014 | En Bouec | Soyhières | 2010 |  |
+| 3015 | Côte de Mai | Bourrignon, Pleigne | 2010 |  |
+| 3016 | La Joux | Soyhières | 2010 |  |
+| 3019 | La Malcôte | La Baroche | 2010 |  |
+| 3020 | Creugenat | Haute-Ajoie | 2010 |  |
+| 3021 | La Grosse Fin | Soyhières | 2010 |  |
+| 3022 | Sur le Pré | Mettembert | 2010 |  |
+| 3027 | La Ferouse | Grandfontaine | 2010 |  |
+| 3030 | Jetti | Soyhières | 2010 |  |
+| 3032 | Grangiéron | La Baroche | 2010 |  |
+| 3033 | Deuxième Vorbourg | Delémont | 2010 |  |
+| 3034 | Montgremay | La Baroche | 2010 |  |
+| 3035 | La Combe | La Baroche | 2010 |  |
+| 3037 | Haut de la Côte | Boécourt | 2010 |  |
+| 3041 | Roc de l’Autel | Clos du Doubs | 2010 |  |
+| 3042 | Combe Chavat Dessus | Clos du Doubs | 2010 |  |
+| 3046 | Le Moulin | Boécourt | 2010 |  |
+| 3048 | Esserts de la Côte | Clos du Doubs | 2010 |  |
+| 3049 | Cras de la Combe | Val Terbi | 2010 |  |
+| 3050 | Beuseraine | Val Terbi | 2010 |  |
+| 3051 | Paquoille | Clos du Doubs | 2010 |  |
+| 3053 | L’Ordon | Boécourt | 2010 |  |
+| 3054 | Ocourt | Clos du Doubs | 2010 |  |
+| 3055 | Les Longennes | Boécourt | 2010 |  |
+| 3057 | St-Jean | Mervelier | 2010 |  |
+| 3058 | La Motte | Clos du Doubs | 2010 |  |
+| 3060 | Grands Prés | Courtételle | 2010 |  |
+| 3062 | La Neuve Vie | Mervelier | 2010 |  |
+| 3063 | Pâturage du Droit | Haute-Sorne | 2010 |  |
+| 3064 | Les Pouches | Mervelier | 2010 |  |
+| 3065 | Châtillon | Clos du Doubs | 2010 |  |
+| 3066 | Pâturage du Droit | Haute-Sorne | 2010 |  |
+| 3067 | Glacenal | Haute-Sorne | 2010 |  |
+| 3068 | Châtillon | Clos du Doubs | 2010 |  |
+| 3072 | La Sarasine | Rebeuvelier | 2010 |  |
+| 3073 | Les Longs Prés | Haute-Sorne | 2010 |  |
+| 3075 | Chervillers | Clos du Doubs | 2010 |  |
+| 3077 | Petit Finage | Soubey | 2010 |  |
+| 3079 | La Sonnenberg | Val Terbi | 2010 |  |
+| 3082 | Schöneberg | Val Terbi | 2010 |  |
+| 3084 | Soubey | Soubey | 2010 |  |
+| 3087 | Chez Renaud | Val Terbi | 2010 |  |
+| 3088 | Grand Finage | Soubey | 2010 |  |
+| 3089 | La Boiraderie | Haute-Sorne | 2010 |  |
+| 3090 | Haut du Droit | Haute-Sorne | 2010 |  |
+| 3092 | Fin de Charrère | Haute-Sorne | 2010 |  |
+| 3093 | Undervelier | Haute-Sorne | 2010 |  |
+| 3094 | La Metteneux | Haute-Sorne | 2010 |  |
+| 3095 | Pâturage du Droit | Haute-Sorne | 2010 |  |
+| 3098 | Pâturage sur Les Rangs | Haute-Sorne | 2010 |  |
+| 3104 | La Belle Etoile | Haute-Sorne | 2010 |  |
+| 3105 | Fin de la Madeleine | Les Genevez | 2010 |  |
+| 3111 | Paquoille | Clos du Doubs | 2010 |  |
+| 3112 | Hint. Rohrberg | Courroux | 2010 |  |
+| 3114 | Le Banné | Fontenais | 2017 |  |
+
+Anhang 2
 
-Lokalität
-
-3527
-3650
-3672
-3725
-3727
-3728
-3730
-3731
-3732
-3733
-3734
-3737
-3738
-3743
-3746
-3747
-3748
-3749
-3750
-3751
-3752
-3753
-3754
-3755
-3757
-3758
-3760
-3761
-3762
-
-Schlatt
-Lindenhof
-Huser
-Stallikon
-Nübrächten
-Gartentobel
-Beschtentobel
-Hörnen
-Hard
-Stampfi
-Schluechtächer
-Matt
-Vogelsang
-Brütten
-Stigenweid
-Brand
-Hard
-Vorder Tobel
-Eglisgrund
-Wolfenzädel
-Weid
-Halden
-Bifig
-Underäntschberg
-Fuchsloch
-Lätten
-Felsen
-Lochacker
-Rüedi
-
-Gemeinde(n)14
-
-Aufnahme Revisionen
-
-Unterstammheim
-Glattfelden
-Glattfelden
-Stallikon
-Dättlikon
-Zell
-Fischenthal
-Bauma
-Bülach
-Eglisau
-Turbenthal
-Bauma
-Bülach
-Fischenthal
-Turbenthal
-Wasterkingen
-Bülach
-Bauma
-Eglisau
-Bauma
-Bauma
-Bäretswil
-Weiach
-Bassersdorf
-Fischenthal
-Bauma
-Embrach
-Kleinandelfingen
-Freienstein-Teufen
-
-2010
-2010
-2017
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Kanton Zürich
-
-13
-14
-
-6
-
-Fassung gemäss Ziff. II der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017
-(AS 2017 5409).
-Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3764
-3765
-3766
-3767
-3771
-3772
-3773
-3774
-3776
-3777
-3778
-3780
-3781
-3782
-3783
-3784
-3785
-3786
-3788
-3790
-3791
-3792
-3794
-3795
-3796
-3797
-3798
-3799
-3800
-3801
-3802
-3803
-3804
-3805
-3806
-3808
-3809
-3810
-
-Auenriet
-Tobel
-Nideltobel
-Oberberg
-Landbüel
-Büel
-Halden
-Berenberg
-Schlossbuck
-Talmüli
-Cheibenacher
-Forbuck
-Edelmann
-Schnäggen
-Beschten
-Frohberg
-Ganeten
-Bleiki
-Widmen
-Froacher
-Blumetshalde
-Lindirain
-Dürrspitz
-Hinter Stig
-Ober Ror
-Rebberg
-Ober Büel
-Stracheren
-Eigental
-Homberg
-Moos
-Letzibode
-Leh
-Oberholz
-Eich Köngistal
-Rüteren
-Hinterfeld
-Bachacker
-
-Rorbas
-Turbenthal
-Bauma
-Fischenthal
-Hüntwangen
-Wasterkingen
-Bauma
-Winterthur
-Rafz
-Bachs
-Dielsdorf
-Oberglatt
-Wasterkingen
-Glattfelden
-Fischenthal
-Dättlikon
-Benken
-Boppelsen
-Stäfa
-Weisslingen
-Dättlikon
-Glattfelden
-Wald
-Adliswil
-Fischenthal
-Schlatt
-Freienstein-Teufen
-Schöfflisdorf, Steinmaur
-Kloten
-Volketswil
-Waltalingen
-Bauma
-Freienstein-Teufen
-Dachsen
-Zell
-Weiach
-Maschwanden
-Dinhard
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-7
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3812
-3813
-3814
-3815
-3817
-3818
-3819
-3821
-3822
-3826
-3828
-3830
-3832
-3834
-3836
-3837
-3838
-3839
-3842
-3845
-3848
-3849
-3850
-3851
-3853
-3859
-3860
-3861
-3862
-3863
-3864
-3867
-3868
-3869
-3870
-3871
-3872
-3874
-
-Tössallmend
-Chöpfi
-Diebis
-Talgrueb
-Stigenweid
-Wigarten
-Hegi
-Ober Emmetschloo
-Klarenwisen
-Leutobel
-Batzenegg
-Rüti
-Stutz
-Zelg
-Ebnet
-Edlibuck
-Chräenbüel
-Burgweid
-Langgraben
-Untergries
-Bahndamm Chrützstrass
-Falletsche
-Büel
-Rotengübel
-Langweid
-Lätten
-Dättnau
-Wydenchlösterli
-Berghof
-Tägerst
-Rotlauben
-Lätten Felsenhof
-Wolfen
-Fröschen
-Alt Landenberg
-Hochwacht
-Streuweid
-Alp
-
-Pfungen
-Winterthur
-Stallikon
-Freienstein-Teufen
-Turbenthal
-Knonau
-Turbenthal
-Wetzikon
-Hochfelden
-Fischenthal
-Bauma
-Birmensdorf
-Elgg
-Oberembrach
-Andelfingen
-Oberembrach
-Elsau
-Zell
-Bülach
-Flaach
-Glattfelden
-Zürich
-Bauma
-Fischenthal
-Adliswil
-Bauma
-Winterthur
-Rüti
-Pfungen
-Stallikon
-Freienstein-Teufen
-Weiach
-Stallikon
-Volketswil
-Bauma
-Trüllikon
-Hirzel
-Oetwil an der Limmat
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-8
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3876
-3877
-3878
-3879
-3880
-3881
-3882
-3883
-3885
-3886
-3887
-3888
-3889
-3890
-3894
-3895
-3897
-3898
-3900
-3922
-3934
-3935
-3936
-3938
-3939
-
-Holberg
-Rossweg
-Brueder
-Heiletsegg
-Langfuri
-Wissen
-Tüfmatt
-Allmend
-Uerchen
-Vorrain
-Hoh Wülflingen
-Gentner
-Rötelibuck
-Schwendli
-Buchenhof
-Tal
-Oberschwendli
-Breiti
-Dübendorf
-Eichhalden
-Linden
-Summerhalden
-Ifang
-Glatt
-Underäntschberg
-
-Kloten
-Adliswil
-Bachenbülach
-Bauma
-Elsau
-Zell
-Oberglatt
-Zürich
-Fischenthal
-Meilen
-Winterthur
-Eglisau, Hüntwangen
-Wasterkingen
-Glattfelden
-Flaach
-Zürich
-Glattfelden
-Wildberg
-Wallisellen
-Eglisau
-Hüntwangen
-Flurlingen
-Kloten
-Glattfelden
-Kloten
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2017
-2017
-2017
-2017
-
-Ringgenberg
-Ringgenberg
-Niederried bei Interlaken,
-Ringgenberg
-Ringgenberg
-Niederried bei Interlaken
-Ringgenberg
-Ringgenberg
-Ringgenberg
-Ringgenberg
-Ringgenberg
-
-2010
-2010
-2010
-
-Kanton Bern
-5004
-5007
-5010
-
-Graggen-Rächtli
-Weidli
-Widi
-
-5016
-5018
-5019
-5029
-5044
-5045
-5048
-
-Rüppi
-Am Hubel
-Schreielberg
-Bärenloch
-Ried
-Forst
-Lochgrabe
-
-2010
-2010
-2010
-2010
-2010
-2017
-2010
-
-2017
-2017
-
-2017
-
-9
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5053
-
-Burstegg
-
-2010
-
-5056
-5057
-5058
-5061
-5064
-5065
-5066
-5068
-5071
-5073
-5075
-5076
-5077
-5078
-5079
-5080
-5081
-5082
-5083
-5084
-5085
-5086
-5087
-5088
-5090
-5091
-5093
-5094
-5095
-5097
-5098
-5099
-5100
-5101
-5102
-5103
-
-Chumi
-Metzli
-Mäggisserenegg
-Spissliegg
-Granti
-Gempelebärgli
-Meise
-Halte
-Wildi
-La Belle Etoile
-Ryschere
-Waachli
-Oberarni
-Gummenalp
-Brüch
-Thierachern-Allmid
-Chratzi
-Reidige
-Underchlusi
-Mittelweid
-Albristhubel
-Obersteinberg
-Biglenalp
-Bunderspitz
-Le Gibet
-Mosbielen
-Matte
-Reckholderli
-Färmelmeder
-Wilervorsess
-Egritz
-Laubwang
-Ällmereweide
-Schilt
-Hintere Walop
-Zind
-
-Frutigen, Reichenbach im
-Kandertal
-Frutigen
-Frutigen
-Frutigen
-Frutigen
-Frutigen
-Frutigen
-Frutigen
-Frutigen
-Frutigen
-Petit-Val
-Reichenbach im Kandertal
-Oberwil im Simmental
-Hasliberg
-Hofstetten bei Brienz
-Lauterbrunnen
-Thierachern, Thun
-Reichenbach im Kandertal
-Boltigen
-Erlenbach im Simmental
-Därstetten
-St. Stephan
-Lauterbrunnen
-Lauterbrunnen
-Adelboden
-La Neuveville
-Hasliberg
-Lauenen, Lenk
-Saanen
-St. Stephan
-Brienzwiler
-Grindelwald
-Hasliberg
-Erlenbach im Simmental
-Lütschental
-Boltigen
-Reichenbach im Kandertal
-
-10
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-
-2017
-
-2017
-2017
-2017
-
-2017
-2017
-2017
-
-2017
-2017
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5104
-5106
-5107
-5108
-5109
-5111
-5112
-5113
-5114
-5116
-5117
-5118
-5120
-5124
-5125
-5127
-5129
-5130
-5131
-
-Underste Gurbs
-Höhi Egg
-Aabeberg
-Räbersegg
-Galm
-Pfaffebergmäder
-Im Aabe
-Grümberg
-Meielsgrund
-Tschingel
-Chuelouenen
-Pavillon
-Tschäggere
-Fangweid
-Riggis
-Weng
-Linterbärgli
-Blankenburg
-Geeristei
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-5132
-5133
-5134
-5137
-5138
-5139
-5140
-5143
-5145
-5147
-5148
-5149
-5152
-5158
-5159
-5163
-5164
-5167
-
-Bächenallmi
-Meniggrund
-Stägeschopf
-Flüemeder
-Halte
-Bort
-Arisberg
-Tüüchtelwengli
-In de Brüche
-Allmi
-Leitereweideni
-Lineboden
-Eggmittelberg
-Gugger
-Gläckmeder
-Wenden
-Muri
-Nüjeberg
-
-Diemtigen
-Ringgenberg
-Reichenbach im Kandertal
-Erlenbach im Simmental
-St. Stephan
-Saanen
-Reichenbach im Kandertal
-Gsteig
-Saanen
-Grindelwald, Lütschental
-Därstetten
-Biel/Bienne
-Reichenbach im Kandertal
-Boltigen
-Frutigen
-Innertkirchen
-Frutigen
-Zweisimmen
-Därstetten, Erlenbach im
-Simmental
-Erlenbach im Simmental
-Diemtigen
-Lauterbrunnen
-Reichenbach im Kandertal
-St. Stephan
-Grindelwald
-Reichenbach im Kandertal
-Sigriswil
-Lenk
-Reichenbach im Kandertal
-Oberwil im Simmental
-Boltigen
-Reichenbach im Kandertal
-Reichenbach im Kandertal
-St. Stephan
-Innertkirchen
-St. Stephan
-Boltigen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-
-2017
-2017
-2017
-2017
-
-2017
-2017
-2017
-2017
-2017
-
-11
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5168
-5170
-5171
-5173
-5175
-5176
-5177
-5179
-5182
-5183
-5186
-5190
-5194
-5195
-5196
-5201
-5207
-5210
-5214
-5215
-5217
-5219
-5224
-5225
-5226
-5229
-5233
-5236
-5237
-5238
-5242
-5243
-5247
-5248
-5249
-5251
-5258
-5262
-
-Unders Gälmi
-Obri Ammerta
-Rieder
-Betelbergmeder
-Wolfsgruebeweid
-Sengg
-Houete
-Tannersgrabe
-Wanne
-Bielenweid
-Albristmeder
-Otteremeder
-Schauenegg
-Chöldrist
-Bärgli
-Loueneweidli
-Innerrüteni
-Teller
-Scharte
-Stafel
-Gütsch
-Chäleweid
-Albristmeder
-Sali
-Chanderbrüggallmi
-Leuggis
-Weid
-Spicherallmi
-Lusseweid
-Linterbärgli
-Buechistock
-Schwanderbärgli
-Schwendi
-Senggi
-Farniweid
-Steinacher
-Im Stutz
-Rosenegg
-
-Reichenbach im Kandertal
-Lauterbrunnen
-Oberried am Brienzersee
-Lenk
-Oberwil im Simmental
-Lütschental
-Oberwil im Simmental
-Reichenbach im Kandertal
-Kandergrund
-Innertkirchen
-St. Stephan
-Adelboden, Frutigen
-Zweisimmen
-Lenk
-Kandersteg
-Lenk
-Kandergrund
-Erlenbach im Simmental
-Gsteigwiler
-Iseltwald
-Sigriswil
-Zweisimmen
-St. Stephan
-Oberwil im Simmental
-Frutigen
-Därstetten
-Oberried am Brienzersee
-Leissigen
-Diemtigen
-Frutigen
-Boltigen
-Schwanden bei Brienz
-Wilderswil
-Kandergrund
-Oberwil im Simmental
-Därstetten
-Erlenbach im Simmental
-Erlenbach im Simmental
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-12
-
-2017
-
-2017
-2017
-
-2017
-
-2017
-
-2017
-2017
-2017
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5265
-5267
-5273
-5274
-
-Undri Hagweid
-Sytiweidleni
-Stäga
-Gstepf
-
-2010
-2010
-2010
-2010
-
-5281
-5282
-5284
-5285
-5291
-5298
-5299
-5301
-5305
-5307
-5309
-5311
-5313
-5318
-5321
-5323
-5324
-5325
-5326
-5328
-5331
-5333
-5334
-5335
-5338
-5340
-5341
-5344
-5351
-5352
-5353
-5355
-5356
-
-Egglimäder
-Hohstand
-Eigen
-Küenzeli
-Leesyten
-Stampach
-Uf de Höfte
-Runtschi
-Preech
-Äbnet
-Am Stalden
-Unterer Ofenbielen
-Oberbürgle
-In de Weidene
-Reckenthal
-Staldiberg
-Raben
-Rohr
-Stuel
-Ried
-Gwand
-Ufem Dirr
-Adelrain
-Ausser Kandergrund
-Am obere Laseberg
-Tripfi
-Vorsess
-Leewald
-Enetgrabe
-Chros
-Raufligrat
-Sattelweid
-Büel
-
-Iseltwald
-Wilderswil
-Lauterbrunnen
-Brienzwiler, Hofstetten bei
-Brienz
-Saanen
-Grindelwald
-Hasliberg
-Kandergrund
-Hasliberg
-Sigriswil
-Kandergrund
-Twann-Tüscherz
-Lauterbrunnen
-Oberwil im Simmental
-Reichenbach im Kandertal
-Brienz
-Gsteigwiler
-Sigriswil
-Kandergrund
-Innertkirchen
-Dotzigen
-Hofstetten bei Brienz
-Erlenbach im Simmental
-Leissigen
-Brienz
-Hofstetten bei Brienz
-Frutigen, Kandergrund
-Kandergrund
-St. Stephan
-Meiringen
-Innertkirchen
-Därligen
-Diemtigen
-Twann-Tüscherz
-St. Stephan
-Innertkirchen
-Wimmis
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-2017
-
-2017
-
-2017
-
-13
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5358
-5359
-5364
-5367
-5369
-5370
-5371
-5381
-5384
-5392
-5397
-5402
-5406
-5407
-5417
-5420
-5424
-5425
-5426
-
-Nessligen
-Vorsess
-Obermad
-Chalberstall
-Rond Bois
-Staldi
-Obwang
-Holestei
-Gwiggi
-Im Moos
-Underbürgle
-Weidboden
-Schwanderbärgli
-Wiler
-Bärenegg
-Ruine Festi
-Chasseral
-Les Prés d’Orvin
-Petit Chasseral
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-
-5427
-
-Pâturage du Droit
-
-2010
-
-2017
-
-5428
-5430
-5433
-5435
-5436
-5437
-5438
-5439
-5440
-5442
-5443
-5445
-5453
-5454
-5456
-5457
-5458
-
-Pâturage du Droit
-Combe Gaumé
-Pré la Patte
-Le Piémont
-Lengachere
-Pâturage des Esserts
-Pâturage aux Vaches
-Le Brahon
-La Citerne
-Grencheberg
-Spiggeweid
-Horemäder
-Les Grands Champs
-Walderalp
-Les Tayes
-Le Crât
-Pré la Patte
-
-Hasliberg
-Innertkirchen
-Brienz
-Krattigen
-Ligerz
-Innertkirchen
-Brienz
-Twann-Tüscherz
-Hasliberg
-Twann-Tüscherz
-Gsteigwiler
-Grindelwald
-Schwanden bei Brienz
-Sigriswil
-Sigriswil
-Oberwil im Simmental
-Nods, Villeret
-Nods, Orvin
-Cormoret, Courtelary,
-Villeret
-Corgémont, SoncebozSombeval
-Crémines, Grandval
-Plateau de Diesse
-Péry-La Heutte, Valbirse
-Courtelary
-Reichenbach im Kandertal
-Sauge
-Péry-La Heutte
-Sonceboz-Sombeval
-Nods
-Guggisberg
-Reichenbach im Kandertal
-Lauenen
-Petit-Val
-Niederbipp
-Romont, Sauge
-Crémines
-Péry-La Heutte
-
-14
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-2017
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5459
-5460
-5463
-5464
-5465
-5468
-5470
-5474
-5476
-5478
-5481
-5485
-5486
-5487
-5488
-5489
-5490
-5492
-5493
-5495
-5498
-5501
-5503
-5504
-5505
-5510
-5511
-5513
-5516
-5522
-5525
-5526
-5530
-5532
-5534
-5536
-5538
-5542
-
-Bälmetsch
-Métairie de St-Jean
-Buechmatt
-Eggebärgli
-Schattwimeder
-I de Wenge
-Eggweid
-Petit Van
-La Baruche
-Schufli
-Esserts vers Moutier
-Ahoreweid
-Les Lavettes
-Ochsewang
-Le Van
-Rüteli
-Ademberg
-Belprahon
-Hoger
-Chli Rohrgrabe
-Schattwimeder
-Äschholz
-Vord. Hofbergli
-Geissbach
-Winteregg
-Le Grimm
-Brenggenmeder
-Louweid
-Schöneberg
-Imihubel
-Brenggenmeder
-Heuberg
-Sillere
-Chli Rohrgrabe
-Tierpark
-Chirschbäumliweid
-Raafliweid
-Le Grimm
-
-Adelboden
-Villeret
-Wolfisberg
-Frutigen
-Lenk
-Adelboden
-Reichenbach im Kandertal
-Péry-La Heutte
-Sonceboz-Sombeval
-Adelboden
-Belprahon
-Frutigen
-Orvin
-Kandersteg
-Péry-La Heutte
-Reichenbach im Kandertal
-Adelboden
-Belprahon
-Bremgarten bei Bern
-Seehof
-Lenk
-Reichenbach im Kandertal
-Farnern
-Eggiwil
-Kandersteg
-Tavannes
-Lenk
-Reichenbach im Kandertal
-Schelten
-Niedermuhlern
-Lenk
-Kandersteg
-Kandersteg
-Seehof
-Biel/Bienne
-Reichenbach im Kandertal
-Reichenbach im Kandertal
-Tavannes
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2010
-
-2017
-2017
-
-2017
-
-2017
-
-15
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5545
-5548
-5554
-5555
-5560
-5562
-5563
-5567
-5571
-5572
-5574
-5576
-5577
-5579
-5582
-5583
-5584
-5585
-5588
-5591
-5592
-5593
-5596
-5597
-5598
-5602
-5603
-5605
-5606
-5607
-5608
-5612
-5615
-5616
-5622
-5624
-5625
-5626
-
-Le Pas
-Aargauerstalden
-Chrüzflue
-Tierpark
-Laupenau
-Gampelen
-Pâturage de Sagne
-Gümmenenau
-Bir länge Stude
-Golsenrainacher
-Blatteree
-Laupenau
-Müligrien
-Blatteree
-Schafberg
-Im Wengen
-Alpligen
-Lüpersberg
-Spicherberg
-Schopf
-Biglera
-Lusbüel
-Oberberg
-Unterniesen
-Undrem Tritt
-Chlus
-Champ Matthieu
-Louweli
-Sandey
-Ladholzgrabe
-Gümmenenau
-Müllersbode
-Tussweid
-Husallmi
-Napf
-Schwand
-Schlossweid
-Schälmegg
-
-Péry-La Heutte
-Bern
-Krauchthal
-Biel/Bienne
-Laupen
-Gampelen
-Sauge
-Ferenbalm, Laupen
-Müntschemier
-Bargen
-Müntschemier
-Laupen
-Lyss
-Müntschemier
-Lenk
-Innertkirchen
-Innertkirchen
-Erlenbach im Simmental
-Sigriswil
-Erlenbach im Simmental
-Reichenbach im Kandertal
-Reichenbach im Kandertal
-Lauterbrunnen
-Reichenbach im Kandertal
-Innertkirchen
-Boltigen
-Nods
-Kandergrund
-Innertkirchen
-Frutigen
-Ferenbalm
-Erlenbach im Simmental
-Frutigen
-Erlenbach im Simmental
-Sumiswald, Trub
-Sigriswil
-Frutigen
-Reichenbach im Kandertal
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-16
-
-2017
-
-2017
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5634
-5636
-
-I de Huble
-Steinig Nacki
-
-2010
-2017
-
-5637
-5638
-5640
-5641
-5642
-5643
-5644
-5645
-5646
-5648
-5649
-5650
-5651
-5652
-5653
-5654
-5655
-5657
-5658
-5659
-5660
-5661
-5663
-5665
-5666
-5667
-5668
-5669
-5670
-5672
-5673
-5675
-5677
-5678
-5680
-
-Sunnig Riprächte
-Alpetli
-Schwand
-Vorderstocke
-Oberematte
-Gmeinewang
-Fuchsallmi
-Feldmöser
-Gsäss
-Jurteteuffi
-Ramsere
-Buufal
-Buechistock
-Geisseggallmi
-Ober Schöriz
-Ufem Grüe
-Ramse
-Mittelberg
-Bärgli
-Pfruendnacki
-Hinderi Site
-Rinderalp
-Blauseeli
-Loueli
-Ramsere
-Stechelberg
-Hinderi Richisalp
-Nidermatti
-Chilchflue
-Alplige
-Äbi
-Geissegg
-Hinderstocke
-Baachegg
-Grabe
-
-Kandersteg
-Erlenbach im Simmental,
-Reutigen
-Oberwil im Simmental
-Diemtigen
-Gündlischwand
-Erlenbach im Simmental
-Diemtigen
-Gündlischwand
-Diemtigen
-Erlenbach im Simmental
-Oberwil im Simmental
-Schangnau
-Boltigen
-Oberwil im Simmental
-Boltigen
-Diemtigen
-Horrenbach-Buchen
-Därstetten
-Diemtigen
-Därstetten
-Diemtigen
-Erlenbach im Simmental
-Oberwil im Simmental
-Erlenbach im Simmental
-Diemtigen
-Erlenbach im Simmental
-Boltigen
-Sigriswil
-Oberwil im Simmental
-Oberwil im Simmental
-Diemtigen
-Oberwil im Simmental
-Boltigen
-Diemtigen
-Erlenbach im Simmental
-Därstetten
-Diemtigen
-
-2017
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-17
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5681
-5683
-5684
-5685
-5688
-5691
-5693
-5694
-5695
-5697
-5698
-5700
-5703
-5704
-5705
-5707
-5708
-5709
-5710
-5711
-5713
-5714
-5716
-5718
-5719
-5720
-5722
-5725
-5728
-5729
-5730
-5731
-5732
-5733
-5734
-5735
-5736
-5737
-
-Ramsli
-Waldersmoos
-Stierehütte
-Gmeinewänge
-Gürtschi
-Rüdli
-Abendmatte
-Chatz u Mus
-Undergestele
-Nessli
-Mursbrunne
-Chasseral
-Tubelfärrich
-Bottigen
-Gurbsbach
-Schnägge
-Heubergtürli
-Grueholz
-Wyssebachgrabe
-Unders Chirgeli
-Bärgli
-Houete
-Oberried
-Flüeschwand
-Schlatti
-Cheibehore
-Buechi
-Eselacher
-Stuel
-Schwarzeflüö
-Waldriedweideni
-Talallmi
-Sunnhalte
-Wanne
-Simmenegg
-Bodenacher
-Vorders Bärgli
-Betelegg
-
-Oberwil im Simmental
-Boltigen
-Därstetten
-Schangnau
-Boltigen
-Därstetten
-Diemtigen
-Därstetten
-Diemtigen
-Diemtigen
-Oberwil im Simmental
-Cormoret, Nods
-Diemtigen
-Boltigen
-Diemtigen
-Oberwil im Simmental
-Oberwil im Simmental
-Boltigen
-Oberwil im Simmental
-Diemtigen
-Boltigen
-Diemtigen
-Boltigen
-Diemtigen
-Diemtigen
-Erlenbach im Simmental
-Diemtigen
-Erlenbach im Simmental
-Erlenbach im Simmental
-Meiringen
-Oberwil im Simmental
-Erlenbach im Simmental
-Därstetten
-Oberwil im Simmental
-Boltigen
-Oberwil im Simmental
-Diemtigen
-Boltigen
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2010
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-18
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5738
-5739
-5744
-5745
-5746
-5749
-5750
-5752
-5753
-5755
-5757
-5758
-5762
-5763
-5764
-5767
-5768
-5769
-5770
-5771
-5772
-5774
-5775
-5776
-5778
-5779
-5780
-5781
-5782
-5783
-5784
-5785
-5786
-5787
-5788
-5789
-5790
-5792
-
-Allmi
-Rämesgrabe
-Schwendi
-Enetgrabe
-Houete
-Underi Schüpfen
-Stockefeld
-Talallmi
-Obers Chemmeriloch
-Flüeli
-Chrützbüel
-Hürliwald
-Dähli
-Aspi
-Schönbüel
-Im Bode
-Blasi
-Grossdorf
-Tschugge
-Eggi
-Bäderberg
-Im undren Loichbiel
-Bim Sprung
-Gridmad
-La Rochalle
-Tierberg
-Spillmatten
-Brüch
-Wyssematti
-Senggi
-Zitbode
-Stierewang
-Höreli
-Mittelberg
-Flue
-Staldeweid
-Roneweid
-Stutz
-
-Erlenbach im Simmental
-Oberwil im Simmental
-Oberwil im Simmental
-Diemtigen
-Diemtigen
-Boltigen
-Erlenbach im Simmental
-Erlenbach im Simmental
-Schangnau
-Därstetten
-Oberwil im Simmental
-Därstetten
-Diemtigen
-Därstetten
-Diemtigen
-Sigriswil
-Gündlischwand
-Erlenbach im Simmental
-Diemtigen
-Zweisimmen
-Boltigen
-Grindelwald
-Innertkirchen
-Innertkirchen
-Plateau de Diesse
-Adelboden
-Grindelwald
-Lauterbrunnen
-Frutigen
-Zweisimmen
-Boltigen
-Kandersteg
-Frutigen
-Saxeten
-Boltigen
-Lenk
-Diemtigen
-Lenk
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-19
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5793
-5796
-5797
-5799
-5800
-5801
-5802
-5803
-5805
-5806
-5807
-5808
-5810
-5811
-5812
-5813
-5814
-5815
-5817
-5819
-5820
-5821
-5822
-5823
-5824
-5825
-5827
-5828
-5830
-5831
-5832
-5833
-5834
-5835
-5836
-5837
-5840
-5841
-
-Alpenrosenhubel
-Ober Müncheberg
-Tossen
-Gummla
-Libige
-Mülischüpfi
-Baumgarten
-Dachbode
-Gstüssi
-Leiti
-Geishalti
-Bödeli
-Hasli
-Underenegg
-Riedbode
-Undere Giesene
-Seiberg
-Erle
-Nüschlete
-Galgebüel
-Gridi
-Weid
-Mattis Vorschess
-Obere Schindelweg
-Reidige
-Einewang
-Underi Trogsite
-Senggi
-Bi de Hörelene
-Sackli
-Schnitte
-Schrind
-Wilde Bode
-Rittmal
-Port
-Tschärzis
-Ischboden
-Spycheren
-
-Brienz
-Boltigen
-Hasliberg, Innertkirchen
-Oberried am Brienzersee
-Kandergrund, Kandersteg
-Gsteig
-Hasliberg
-St. Stephan
-Saanen
-Hasliberg
-Grindelwald
-Beatenberg
-Saanen
-Boltigen
-Zweisimmen
-Kandergrund
-Saanen
-St. Stephan
-Boltigen
-Zweisimmen
-Gsteig
-Grindelwald
-Saanen
-Boltigen, Zweisimmen
-Boltigen
-Brienz
-Boltigen
-Kandergrund
-Kandergrund
-Frutigen
-Frutigen
-Grindelwald
-Saanen
-Saanen
-Boltigen
-Gsteig
-Grindelwald
-Oberried am Brienzersee
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-20
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5842
-5843
-5844
-5846
-5847
-5850
-5852
-5853
-5856
-5857
-5858
-5859
-5860
-5861
-5863
-5864
-5865
-5867
-5868
-5869
-5871
-5874
-5875
-5876
-5877
-5878
-5879
-5881
-5883
-5884
-5885
-5886
-5888
-5889
-5891
-5892
-5893
-5894
-
-Stockiweideni
-Am Undere Bluttlig
-In de Brenden
-Obers Dürri
-Rote Wang
-Rotschalp
-Eggeschwand
-Horlaui
-Loos
-Tristli
-Stotzweid
-Mülisteine
-Chüewengleni
-Ällgäuli
-Undere Stafel
-Schluechtschwand
-Bärgli
-Vordere Walop
-Schatthore
-Halten
-Färmel
-Inneri Meri
-Schlündi
-Bruchgeerenallmi
-Saass
-Schafweidli
-Fürholz
-Obers Holaas
-Gibel
-Moosläger
-Rotschalp
-Winteregg
-Mülleners Vorschess
-Ischlag
-Stutz
-Rossiweid
-Nüwenegg
-Trütharts Vorschess
-
-Boltigen
-St. Stephan
-Lenk
-Saanen
-Innertkirchen
-Brienz
-Kandersteg
-Innertkirchen
-Boltigen
-Kandergrund
-Grindelwald
-Saanen
-Kandergrund
-Habkern
-Schattenhalb
-Hasliberg
-Lenk
-Boltigen
-Lenk
-Saanen
-St. Stephan
-Kandersteg
-Boltigen
-Diemtigen
-Hasliberg
-Lenk
-Saanen
-Zweisimmen
-Saanen
-Boltigen
-Brienz
-Därstetten
-Saanen
-Zweisimmen
-Lenk
-Erlenbach im Simmental
-St. Stephan
-Saanen
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-21
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5895
-5899
-5900
-5902
-5903
-5904
-5907
-5908
-5909
-5912
-5913
-5914
-5915
-5918
-5921
-5927
-5928
-5931
-5933
-5934
-5936
-5940
-5941
-5943
-5946
-5948
-5952
-5955
-5957
-5958
-5963
-5972
-5974
-5975
-5977
-5978
-5981
-5984
-
-Uf der Egge
-Remissere
-Reeji
-Undere Stutz
-Unders Dürri
-Louene
-Ufem Port
-Loch
-Roti Vorschess
-Schwand
-Oberhiisri
-Oberriedallmi
-Honegg
-Äbnet
-Röhrli
-Staldi
-Bi de Hörelene
-Winteregg
-Bleikiwald
-Hemlige
-Underberg
-Mülbe
-Egereschwand
-Rügge
-Voregg
-Ratelsmeder
-Gmürsweid
-Wannegg
-Mederalp
-Marchgrabe
-Schneitböde
-Leiteri
-Underflösch
-Bleiki
-Grüebli
-Äbnet
-Brichli
-Falksmatte
-
-Lenk
-Saanen
-Gsteig
-Saanen
-Saanen
-Aeschi bei Spiez
-Lenk
-Lauenen
-Saanen
-Lenk
-Hasliberg
-Zweisimmen
-Zweisimmen
-Boltigen
-St. Stephan
-Hasliberg
-Kandergrund
-Boltigen
-Interlaken
-Kandergrund
-Diemtigen
-Biel/Bienne
-Adelboden
-St. Stephan
-Boltigen
-Frutigen
-Saanen
-Adelboden
-Lauterbrunnen
-Frutigen
-Kandersteg
-Boltigen
-Lenk
-Saanen
-Saanen
-Boltigen
-Niederried bei Interlaken
-Lauenen
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-22
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-5985
-5988
-5989
-12000
-12004
-12005
-12006
-12010
-12012
-12016
-12018
-12019
-12023
-12024
-12025
-12027
-12031
-12033
-12036
-12038
-12039
-12043
-12044
-12045
-12046
-12048
-12049
-12050
-12054
-12055
-12057
-12059
-12061
-12062
-12064
-12069
-12070
-12071
-
-Weng
-Wysstanne
-Saxeten
-Ufem Ried
-Sunneli
-Im Spis
-Indere Brand
-Horemeder
-Birchegg
-Bleikestafel
-Bättenalpburg
-Sträbhalte
-Bluttliggrabe
-Burgbüel
-Heimersmad
-Oppersgaden
-Olde
-Uf de Pörtlene
-Grabe
-Heimweid
-Twing
-Städla
-Im Land
-Klein Weissenbach
-Gschwend
-Im Hore
-Anggistalden
-Sumeli
-Ausser Schwand
-Örtlimatt
-Riedisegg
-Port
-Hofstatt
-Metschwaldweid
-Brunniweid
-Vorsass
-Tristli
-Hochstalden
-
-Iseltwald
-Hasliberg
-Saxeten
-St. Stephan
-Saanen
-Lenk
-Lenk
-Lenk
-Hasliberg
-Lenk
-Iseltwald
-Boltigen
-St. Stephan
-Lenk
-Zweisimmen
-Hasliberg
-Gsteig
-Adelboden
-Boltigen
-Lauenen
-Hasliberg
-Niederried bei Interlaken
-Schwanden bei Brienz
-Boltigen
-St. Stephan
-Adelboden
-Grindelwald
-Saanen
-Adelboden
-Leissigen
-Grindelwald
-Boltigen
-Lauterbrunnen
-Lenk
-Grindelwald
-Lauenen
-Frutigen
-Frutigen
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-23
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-12072
-12073
-12074
-12076
-12078
-12079
-12080
-12082
-12083
-12084
-12089
-12094
-12097
-12098
-12101
-12112
-12122
-12126
-12127
-12128
-12133
-12134
-12138
-12140
-12150
-12153
-12158
-12161
-12163
-12164
-12165
-12171
-12176
-12177
-12180
-12183
-12184
-12185
-
-Spitzebüel
-Mad
-Chumenegg
-Biitiflüö
-Stockweid
-Schlafeggbergli
-Underi Balme
-Hobiel
-Zimmerböde
-Mannried
-Harderkulm
-Rossweidli
-Innere Schüdelegrabe
-Tal
-Schwendi
-Oberegg
-Buechholz
-Unter Schutz
-Tschore
-Schwarzeflüö
-Egge
-Pfingstegg
-Buechli
-Egerleweid
-Bützi
-Acherli
-Fangmatte
-Egg
-Leiteri
-Under der Flüö
-Port
-Usserfeld
-Husmatta
-Richige Weid
-Dörfli
-Zälg
-Glawematte
-Zwüschebäch
-
-Boltigen
-Zweisimmen
-Frutigen
-Hasliberg
-Frutigen
-Kandergrund
-Kandergrund
-Innertkirchen
-Boltigen
-Zweisimmen
-Unterseen
-Lauenen
-Gsteig
-Frutigen
-Hasliberg
-Hasliberg
-Reichenbach im Kandertal
-Brienz
-Saanen
-Hasliberg
-Lenk
-Grindelwald
-Münsingen, Wichtrach
-Adelboden
-Lauenen
-Oberried am Brienzersee
-Lauenen
-Gsteig
-Boltigen
-Grindelwald
-Lenk
-Saxeten
-Oberried am Brienzersee
-Frutigen
-Reichenbach im Kandertal
-Frutigen
-Gsteig
-Frutigen
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-24
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-12188
-12194
-12196
-12198
-12202
-12203
-12204
-12208
-12211
-12217
-12218
-12220
-12225
-12226
-12227
-12228
-12234
-12238
-12241
-12249
-12250
-12253
-12255
-12259
-12261
-12263
-12264
-12267
-12275
-12278
-12281
-12284
-12285
-12288
-12290
-12291
-12294
-12295
-
-Uf der Seeflue
-Sulwald
-Ratelsgrabe
-Wassoltregg
-Därnisflüö
-Blätzli
-Zügegg
-Schlegeli
-Ussers Saali
-Farneren
-Feldmatt
-Holiebi
-Schwarzeflüö
-Tal
-Alpweg
-Schonegg
-Uf Egg
-Chäle
-Schadauli
-Raufmatte
-Oppersgaden
-Landgrichtsweid
-Schore
-Erle
-Riggisberg
-Grundacher
-Ägerdi
-Egereschwand
-Brüggwald
-Im Cheer
-Inneri Tüüffi
-Faltsche
-Cheisten
-Trüthartsweid
-Biel
-Moosrain
-A der Halte
-Milimatta
-
-Lenk
-Lauterbrunnen
-Frutigen
-St. Stephan
-Hasliberg
-Saanen
-Wilderswil
-Adelboden
-Gsteig
-Brienzwiler
-Münsingen
-Zweisimmen
-Hasliberg
-Brienz
-Lauterbrunnen
-Saxeten
-Wilderswil
-Saanen
-Lenk
-Adelboden
-Hasliberg
-Adelboden
-Beatenberg
-Gsteig
-Riggisberg
-Münsingen
-Schwanden bei Brienz
-Adelboden
-Ringgenberg
-Reichenbach im Kandertal
-Lauenen
-Gsteigwiler
-Innertkirchen
-Lenk
-Oberried am Brienzersee
-Ringgenberg
-Adelboden
-Grindelwald
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-25
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-12298
-12305
-12306
-12311
-12319
-12328
-12329
-12330
-12331
-12360
-12404
-12406
-12438
-12889
-12962
-12964
-12965
-12966
-12967
-12968
-12969
-12970
-12971
-12973
-12975
-12977
-12978
-12979
-12980
-12982
-12983
-12984
-12985
-12988
-12989
-12990
-12991
-12993
-
-Urseni
-In Matten
-Schlüöcht
-Wyler Sunnsyten
-Bürteli
-Rotmoos
-Gertschesvorschess
-Geeren
-Schwendi
-Minachri
-Graben
-Ebligen
-Bergacher
-Brääch
-Gürmschi
-Hohwang
-Pâturage du Raimeux
-Les Coperies
-Les Ordons
-Malvaux
-Rosslaueni
-Lengeberg
-Bergerie de Chavanney
-Seeberg
-La Sceut
-Piémont
-Le Brahon
-Obers Chirgeli
-Blanc Crêt
-Le Graben
-La Cornette
-Rengg
-Fin de Chenaux
-Le Pendant
-Flüeberg
-Fromberg
-Tschingel
-Hengst
-
-Hasliberg
-Grindelwald
-Hasliberg
-Innertkirchen
-Reichenbach im Kandertal
-Grindelwald
-Gsteig
-Brienz
-Frutigen
-Oberried am Brienzersee
-Riggisberg
-Oberried am Brienzersee
-Freimettigen
-Brienzwiler, Meiringen
-Reichenbach im Kandertal
-Kandersteg
-Crémines
-Orvin
-Court
-Tavannes
-Kandergrund
-Reutigen
-Court
-Guggisberg
-Sonvilier
-Courtelary
-Tavannes
-Diemtigen
-Cortébert
-Sonceboz-Sombeval
-Saint-Imier, Villeret
-Reichenbach im Kandertal
-Plateau de Diesse
-Sonceboz-Sombeval
-Därstetten
-Reichenbach im Kandertal
-Reichenbach im Kandertal
-Rüschegg
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-26
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-12994
-12995
-12996
-12998
-12999
-13000
-13001
-13002
-13003
-13004
-13005
-13006
-13011
-13012
-13013
-13014
-13016
-13017
-13018
-13019
-13022
-13023
-13024
-13025
-13027
-13028
-13029
-13030
-13031
-13032
-13034
-13035
-13036
-13037
-13039
-13040
-13041
-13042
-
-Bündiegg
-Chamalle
-La Côte
-Pâturage de la Montagne
-Marchstei
-Le Tacon
-Ritzbode
-Balme
-Au Saraigne
-Chirschigrabe
-Pâturage Dessous
-La Heutte
-Graitery
-Côte des Sauces
-Undere Gumpel
-Les Frasses
-Renggpass
-Pâturage Dessus
-Les Maisonettes
-Mét. de la Werdtberg
-Mürder
-Plain de Prélay
-Gütschnessli
-Pâturage sur l’Envers
-Oberi Lauene
-Pré Guérin
-Graitery
-Les Golats
-Le Raimeux
-Pâturage Dessous
-Furggi
-Stockweid
-Underburg
-Chrindi
-Mét. de la Werdtberg
-Pâturage de Droit
-Eggmatti
-Crêt sor Neuchâtel
-
-Reichenbach im Kandertal
-Péry-La Heutte
-Plateau de Diesse
-Romont, Sauge
-Schelten
-Valbirse
-Guggisberg
-Kandersteg
-Sauge
-Blumenstein
-Grandval
-Péry-La Heutte
-Court
-Saicourt
-Reichenbach im Kandertal
-Villeret
-Reichenbach im Kandertal
-Grandval
-Belprahon
-Péry-La Heutte
-Guggisberg
-Saicourt
-Reichenbach im Kandertal
-Sauge
-Kandergrund
-Grandval
-Court
-Moutier
-Roches
-Grandval
-Reichenbach im Kandertal
-Frutigen
-Reichenbach im Kandertal
-Reutigen
-Péry-La Heutte
-Tramelan
-Reichenbach im Kandertal
-Orvin
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-27
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-13043
-13045
-13046
-13047
-13048
-13049
-13050
-13052
-13053
-13054
-13056
-13059
-13061
-13062
-13063
-13064
-13065
-13066
-13067
-13069
-13071
-13077
-13079
-13086
-13087
-13088
-13092
-13093
-13100
-13102
-13103
-13105
-13111
-13117
-13118
-13123
-13128
-13131
-
-Wandgrabe
-Montoz
-Dos les Creux
-Pâturage aux Bœufs
-Jäggeli
-Ryharts
-Usserhorn
-Envers des Convers
-La Ragie
-Pâturage du Bas
-Schildbergli
-Mutz
-Chatzehubel
-La Bergerie
-Les Joux
-Hundsgrabe
-Prés Fleurets
-Pfaffli
-Oberi Milke
-Schindlere
-Höri
-Hahnenmoos
-Glütsch
-Chaluet
-La Tuilerie
-Rieder
-La Bergerie
-En Sonchal
-Oberi Matte
-Les Ersattes
-Hinderhus
-Pâturage Communal
-Muelte
-Les Places
-Ladholz
-Le Trondai
-La Tuilerie
-Uf Rinters
-
-Seehof
-Péry-La Heutte
-Reconvilier
-Saicourt
-Guggisberg
-Kandersteg
-Kandergrund
-Renan
-Orvin
-Petit-Val
-Guggisberg
-Reichenbach im Kandertal
-Adelboden
-Perrefitte
-Belprahon
-Adelboden
-Belprahon
-Erlenbach im Simmental
-Guggisberg
-Reichenbach im Kandertal
-Reichenbach im Kandertal
-Adelboden
-Reichenbach im Kandertal
-Court
-Sonvilier
-Sauge
-Perrefitte
-Crémines
-Boltigen, Zweisimmen
-Perrefitte
-Schelten
-Romont
-Schelten
-Mont-Tramelan
-Frutigen
-Roches
-Cormoret, Villeret
-Kandergrund
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-28
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-13145
-13156
-13162
-13163
-13167
-13189
-13198
-13201
-13202
-13208
-13220
-
-Fromberg
-Pâturage de la Côte
-Bulle
-Zun
-Golat
-Combe Vaulare
-Sombeval
-Mont Bijou
-Gumme
-Mittleri Hell
-Lochacher
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-13224
-13266
-13270
-13275
-13277
-13283
-13284
-13285
-13286
-
-Chatzehubel
-Hoschbach
-Ober Langenegg
-Äntscherz
-Burghubel
-Mittlere Breitebode
-Chräbsloch
-Hoschbach
-Blaseflue
-
-Reichenbach im Kandertal
-Villeret
-Plateau de Diesse
-Ringgenberg
-Sorvilier
-Sauge
-Sonceboz-Sombeval
-Twann-Tüscherz
-Rumisberg
-Seehof
-Moosseedorf, Münchenbuchsee
-Adelboden
-Walkringen
-Langnau im Emmental
-Tschugg
-Walperswil
-Trub
-Krauchthal
-Walkringen
-Signau
-
-4800
-4801
-4807
-4809
-4812
-4816
-4817
-4818
-4819
-4820
-4824
-4829
-4830
-4832
-4834
-4835
-
-Bachtalen
-Bonsbrig
-Stuck
-Bränte
-Buechen
-Heiligchrüz
-Würzenstock
-Unterstetten
-Chestenenweid
-Dossen
-Träbel
-Gäbetswil
-Chriesbaumberg
-Mülistutz
-Mittel Grämse
-Mülistutz
-
-Schongau
-Dagmersellen
-Weggis
-Ruswil
-Weggis
-Weggis
-Vitznau
-Vitznau
-Weggis
-Vitznau
-Romoos
-Vitznau
-Vitznau
-Romoos
-Romoos
-Romoos
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-Kanton Luzern
-
-29
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-4838
-4841
-4842
-4847
-4851
-4855
-4856
-4857
-4858
-4861
-4862
-4864
-4866
-4867
-4870
-4871
-
-Märis
-Laui
-Farneren
-Chäslistetten
-Hurbelen
-Chragen
-Tällen
-Ober Gummen
-Bodenhütten
-Böli
-Chlus
-Unter Wisstannen
-Ober Wisstannen
-Achs
-Napf
-Napf
-
-Vitznau
-Hasle
-Schüpfheim
-Hasle
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Luthern
-Hergiswil bei Willisau,
-Luthern, Romoos
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Seelisberg
-Sisikon
-Flüelen
-Isenthal
-Spiringen
-Flüelen, Sisikon
-Isenthal
-Isenthal
-Bürglen
-Isenthal
-Altdorf
-Spiringen
-Bürglen
-Bürglen
-Altdorf
-Bürglen
-Isenthal
-Isenthal
-Spiringen
-Spiringen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2010
-
-Kanton Uri
-10012
-10025
-10028
-10033
-10035
-10038
-10042
-10043
-10045
-10046
-10048
-10049
-10050
-10056
-10059
-10060
-10061
-10068
-10072
-10074
-30
-
-Weid
-Hell
-Ober Axen
-Ober Bärchi
-Sulz
-Rophaien
-Gross Zug
-Tannegg
-Hinter Wissenboden
-Windgällen
-Unter Weid
-Hinter Wissenboden
-Vorder Wissenboden
-Hüenderegg
-Chäserberg
-Fruttwald
-Schartihöreli
-Gietisflue
-Läcki
-Obflüeweid
-
-2017
-
-2017
-2017
-2017
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-10082
-10086
-10105
-10107
-10117
-10118
-10124
-10127
-10134
-10138
-10141
-10150
-10151
-10155
-10156
-10157
-10167
-10168
-10171
-10173
-10178
-10181
-10182
-10185
-10186
-10192
-10195
-10197
-10201
-10202
-10211
-10212
-10232
-10233
-10234
-10237
-10240
-10253
-
-Sidenplangg
-Rosegg
-Gorplanggen
-Sassigrat
-Butzlichöpf
-Trudelingen
-Wilischwand
-Schiffnossen
-Platti
-Biwaldalp
-In den Arven
-Hangbaum
-Spälten
-Wettmatt
-Ribi
-Gross Pfaffen
-Rossboden
-Gampelen
-Usser Siten
-Hol
-Hinteren Bänder
-Rüteli
-Oberberg
-Hinteren Bänder
-Frutt
-Gumi
-Elmenstein
-Höch Flue
-Waldegg
-Gross Planggen
-Seechälen
-Fryetal
-Chüenossen
-Rieter
-Langsimatten
-Planggen
-Geren
-Börtli
-
-Spiringen
-Isenthal
-Spiringen
-Isenthal
-Unterschächen
-Bürglen
-Spiringen
-Unterschächen
-Bürglen
-Isenthal
-Unterschächen
-Isenthal
-Attinghausen
-Attinghausen
-Attinghausen
-Seedorf
-Attinghausen
-Unterschächen
-Unterschächen
-Attinghausen
-Erstfeld
-Erstfeld
-Erstfeld
-Erstfeld
-Erstfeld
-Attinghausen
-Attinghausen
-Attinghausen
-Attinghausen
-Attinghausen
-Silenen
-Silenen
-Wassen
-Wassen
-Wassen
-Wassen
-Wassen
-Göschenen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2010
-2010
-2010
-2017
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-2017
-
-2017
-2017
-
-2017
-
-31
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-10254
-10256
-10258
-10259
-10262
-10264
-10265
-10267
-10268
-10272
-10275
-10279
-10283
-10286
-10288
-10289
-10290
-10293
-10295
-10297
-10303
-10308
-10315
-10327
-10338
-10339
-10341
-10342
-10345
-10351
-10353
-10356
-10362
-10366
-10370
-10372
-10374
-10376
-
-Oberer Nätschen
-Unterer Nätschen
-Mettlen
-Gspender
-Laui
-Joggenen
-Börtli
-Haltenen
-Bol
-Hinter Bergli
-Gartli
-Baberg
-Bärchi
-Gandi
-Zur Gand
-Gletti
-Oberen Hütten
-Geissegg
-Chalberegg
-Eggbergen
-Wandelen
-Hinteren Hütten
-Ligmanig
-Horlachen
-Stein
-Chessel
-Uf den Oberschwänden
-Äbnet
-Äbnet
-Schmidigberg
-Razismatt
-Graggi
-Eierschwand
-Gorplanggen
-Rüteli
-Ob den Hegen
-Platten
-Friteren
-
-Andermatt
-Andermatt
-Andermatt
-Hospental
-Realp
-Realp
-Realp
-Seelisberg
-Seelisberg
-Seelisberg
-Bauen
-Isenthal
-Isenthal
-Isenthal
-Bürglen
-Spiringen
-Spiringen
-Isenthal
-Isenthal
-Altdorf
-Isenthal
-Spiringen
-Bürglen
-Isenthal
-Bürglen
-Bürglen
-Bürglen
-Bürglen
-Spiringen
-Spiringen
-Spiringen
-Bürglen
-Bürglen
-Spiringen
-Bürglen
-Unterschächen
-Isenthal
-Unterschächen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-32
-
-2017
-
-2017
-2017
-
-2017
-
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-10377
-10378
-10381
-10389
-10397
-10398
-10399
-10401
-10402
-10403
-10404
-10406
-10407
-10409
-10417
-10427
-10428
-10433
-10436
-10439
-10441
-10442
-10456
-10459
-10462
-10467
-10471
-10478
-10479
-10480
-10485
-10487
-10488
-10489
-10490
-10493
-10494
-10495
-
-Windeggen
-Gitschenberg
-Ahöri
-Honegg
-Vorderen Bänder
-Rimiberg
-Sagerberg
-Uf der Lauwi
-Oberberg
-Wischflüe
-Schützen
-Buechholz
-Oberchäseren
-Hanenspil
-Trätter
-Halten
-Städeli
-Balmen
-Holderen
-Altchilch
-Rotboden
-Tristlen
-Ober Frimseli
-Ober Axen
-Wasserplatten
-Bodmi
-Chilcherbergen
-Saum
-Chlus
-Usser Baberg
-Honegg
-Alt Stafel
-Selezerflue
-Sidenplangg
-Römersbalm
-Läger
-Widderegg
-Schnäbel
-
-Unterschächen
-Seedorf
-Unterschächen
-Seedorf
-Erstfeld
-Erstfeld
-Erstfeld
-Attinghausen
-Erstfeld
-Erstfeld
-Silenen
-Silenen
-Silenen
-Silenen
-Silenen
-Silenen
-Wassen
-Wassen
-Wassen
-Andermatt
-Hospental
-Hospental, Realp
-Flüelen
-Flüelen
-Silenen
-Flüelen
-Silenen
-Isenthal
-Spiringen
-Isenthal
-Schattdorf
-Isenthal
-Bürglen
-Spiringen
-Silenen
-Seelisberg
-Silenen
-Unterschächen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-2017
-
-2017
-2017
-
-2017
-
-2017
-2017
-
-33
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-10496
-10497
-10498
-11833
-
-Scharberg
-Hoftersmatt
-Rotenbalm
-Chälen
-
-Attinghausen
-Isenthal
-Sisikon
-Bürglen, Unterschächen
-
-2017
-2017
-2017
-2017
-
-Arth
-Oberiberg
-Schübelbach
-Ingenbohl
-Riemenstalden
-Gersau, Ingenbohl
-Morschach
-Morschach, Riemenstalden
-Riemenstalden
-Arth
-Oberiberg
-Morschach
-Morschach
-Muotathal
-Gersau
-Riemenstalden
-Muotathal
-Ingenbohl
-Gersau
-Schwyz
-Muotathal
-Riemenstalden
-Riemenstalden
-Morschach
-Innerthal
-Arth
-Ingenbohl
-Muotathal
-Gersau
-Schwyz
-Arth
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2017
-
-Kanton Schwyz
-11500
-11501
-11502
-11503
-11504
-11505
-11506
-11507
-11508
-11510
-11511
-11515
-11518
-11519
-11521
-11523
-11524
-11525
-11526
-11527
-11528
-11529
-11534
-11537
-11539
-11541
-11542
-11550
-11555
-11556
-11558
-
-34
-
-Goldauer Bergsturz
-Steinhüttli
-Stöckplanggen
-Mittler-Brunniberg
-Stapfenplangg
-Fönenbergen
-Fron
-Nollen
-Martschen
-Dossen
-Roggenstock
-Charenstöckli
-Furggeli
-Heubrigsflue
-Mittler-Urmi
-Acherberg
-Steinhüttli
-Timpel
-Rübi
-Masholdern
-Badegg
-Ratzli
-Husen
-Chalberweidli
-Eggenwald
-Härzig
-Struss
-Sperlen
-Märis
-Schlüsselflue
-Gängigerhof
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Alpnach
-Alpnach
-Alpnach
-Alpnach
-Kerns
-Sarnen
-Kerns
-Kerns
-Kerns
-Kerns
-Kerns
-Kerns
-Kerns
-Kerns
-Kerns
-Engelberg
-Sachseln
-Sachseln
-Sachseln
-Sachseln
-Sachseln
-Sachseln
-Giswil
-Sachseln
-Sachseln
-Sachseln
-Sachseln
-Sachseln
-Sachseln
-Sachseln
-Sachseln
-Engelberg
-Engelberg
-Sachseln
-Engelberg
-Giswil
-Lungern
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Kanton Obwalden
-4002
-4003
-4005
-4006
-4007
-4008
-4010
-4011
-4012
-4013
-4014
-4017
-4018
-4019
-4020
-4021
-4024
-4026
-4027
-4028
-4029
-4030
-4033
-4034
-4035
-4036
-4037
-4040
-4042
-4043
-4044
-4047
-4048
-4049
-4050
-4051
-4052
-
-Ämsigenplanggen
-Obere Ruessi
-Rieden
-Laui
-Choleren
-Vorder Schwarzenberg
-Ruedlen
-Gletti
-Arvihütte
-Chueneren
-Aaflue
-Älpeli
-Ei
-Schildberg
-Obheg
-Spissegg
-Unter Büelen
-Müllerenschwand
-Erlimatt
-Grüt
-Grüt
-Musschwändeli
-Hinterbrenden
-Obstocken
-Turrenegg
-Lehberg
-Obstocken
-Mettental
-Stollen
-Birchegg
-Steinmeise
-Gmeinegg
-Unter Zieblen
-Hanen
-Rinderalp
-Alpoglerberg
-Äschligrat
-
-2017
-
-35
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-4053
-4054
-4055
-4056
-4057
-4058
-4063
-4064
-4066
-4067
-4069
-4072
-4073
-4078
-4082
-4083
-4084
-4086
-4088
-4090
-4091
-4092
-4097
-4103
-4105
-
-Vogelsberg
-Chlisterli
-Unter Schinberg
-Ägerten
-Chruteren
-Schwibbalm
-Turnacher
-Obstollen
-Breitmatt
-Tristelderen
-Turren
-Ober Steigli
-Vord. Rengg
-Ober Brand
-Bösendorf
-Churigen
-Unter Lachen
-Turren
-Grüt
-Huggeten
-Hüttmatt
-Walsli
-Rütinen
-Stäbnet
-Lippeten
-
-Lungern
-Sachseln
-Lungern
-Lungern
-Sachseln
-Sachseln
-Lungern
-Lungern
-Lungern
-Lungern
-Lungern
-Alpnach
-Alpnach
-Kerns
-Sarnen
-Sachseln
-Kerns
-Kerns
-Sachseln
-Sachseln
-Sachseln
-Sachseln
-Giswil, Lungern
-Lungern
-Sachseln
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Hergiswil
-Stansstad
-Beckenried
-Beckenried
-Emmetten
-Beckenried
-Dallenwil
-Dallenwil
-Emmetten
-Oberdorf
-Wolfenschiessen
-Wolfenschiessen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-2017
-
-Kanton Nidwalden
-469
-470
-472
-473
-476
-479
-481
-484
-485
-489
-490
-491
-36
-
-Chilchstein
-Acheregg
-Chatzenstrick
-Platten
-Laucheren
-Klewenstock
-Muetergotteswald
-Stanserhorn
-Lang Hütte
-Wigerts
-Plütschgen
-Brüggenhalten
-
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-494
-495
-501
-503
-504
-505
-512
-514
-517
-518
-521
-523
-526
-527
-529
-533
-534
-535
-536
-537
-538
-540
-541
-542
-556
-558
-565
-566
-568
-569
-
-Gigi
-Gibel
-Geren
-Heuwet
-Ronengrat
-Arvigrat
-Ängistafel
-Schwand
-Unterst Geberts
-Vorderer Rossboden
-Ober Alpeli
-Zingeli
-Flüemattli
-Hüethütte
-Rosswang
-Stalden
-Hirtplanggen
-Ächerli
-Vorder Stäckenmatt
-Stöckmatt
-Geissholz
-Schwandenberg
-Ligg
-Niderhusen
-Brändlisweid
-Unteralp
-Oberst Geberts
-Ifängi
-Büelen
-Rotihalten
-
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Dallenwil, Wolfenschiessen 2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Stans
-2010
-Emmetten
-2010
-Stans, Stansstad
-2010
-Oberdorf
-2010
-Oberdorf
-2010
-Oberdorf
-2010
-Ennetmoos
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-Wolfenschiessen
-2010
-
-2017
-2017
-
-2017
-2017
-
-2017
-2017
-
-Kanton Glarus
-1802
-1804
-1805
-1807
-1809
-1811
-1813
-
-Linthkanal
-Tierweg
-Bergli
-Chammteil
-Stäfeli
-Ahornen
-Fachtegg
-
-Glarus Nord
-Glarus Nord
-Glarus Nord
-Glarus Nord
-Glarus Nord
-Glarus Nord
-Glarus Nord
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-37
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1818
-1820
-1822
-1826
-1829
-1830
-1832
-1833
-1835
-1836
-1837
-1838
-1839
-1840
-1841
-1842
-1843
-1844
-1845
-1846
-1847
-1852
-1855
-1856
-1857
-1860
-1861
-1862
-1866
-1869
-1873
-1877
-1882
-1883
-1885
-1890
-1891
-1892
-
-Schafplänggen
-Gumen
-Alpgmach
-Stock
-Rüchi
-Vordere Planggen
-Rigen
-Hintere Planggen
-Helgehüsli
-Schlattberg
-Ober Längenegg
-Schwämmli
-Chängelboden
-Sturmigen
-Chämmenen
-Ober Herberig
-Widen
-Rhodannenberg
-Ober Rueggis
-Unter Herberig
-Ochsenfeld
-Bärenboden
-Glattmatt
-Innerbergli
-Glattmatt
-Holzbort
-Schaft
-Schlattbergli
-Ochsenbüel
-Baumgarten
-Bruch
-Durlaui
-Bleiggen
-Rossboden
-Unter Friteren
-Rufiberg
-Trügglisrus
-Linthkanal
-
-Glarus Nord
-Glarus
-Glarus Nord
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Nord
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-38
-
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1895
-1897
-1898
-1900
-1901
-1904
-1905
-1906
-1910
-1911
-1914
-1915
-1921
-
-Boggenberg
-Hintere Facht
-Mullerenplanggen
-Grund
-Schlatt
-Schletter
-Schilttal
-Stöckli
-Hinter Buchs
-Äschenchöpf
-Geisstal
-Bergguet
-Bischofbach
-
-Glarus Nord
-Glarus Nord
-Glarus Nord
-Glarus Nord
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus
-Glarus Süd
-Glarus Süd
-Glarus Süd
-Glarus Süd
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Menzingen
-Menzingen
-
-2010
-2010
-
-Mont-Vully
-Mont-Vully
-Mont-Vully
-Belmont-Broye
-Fribourg
-Pierrafortscha
-Cheiry
-La Folliaz
-Pont-en-Ogoz
-Corbières
-Corbières
-Val-de-Charmey
-Riaz
-Corbières
-Val-de-Charmey
-Val-de-Charmey
-Bas-Intyamon
-Bas-Intyamon
-Bas-Intyamon
-Val-de-Charmey
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-Kanton Zug
-10503
-10504
-
-Fürholz
-Wösch
-Kanton Freiburg
-
-1002
-1004
-1005
-1010
-1011
-1012
-1013
-1014
-1015
-1016
-1017
-1019
-1020
-1021
-1022
-1023
-1027
-1028
-1029
-1030
-
-Sugiez
-Nant-Dessus
-Champ Ribaud
-Maison de Commune
-Les Neigles
-Montivert
-Neirvaux
-Fayaule
-Vieux Châtel
-Corbières
-La Guille
-La Savoleire
-Joulin
-Venettes
-Les Utsets
-Les Esserts Uldry
-Ciernedon
-La Côte
-Maumochy
-Plan de Tissiniva
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-2017
-39
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1031
-1033
-1034
-1035
-1037
-
-Grande Oudèche
-Petit Croset
-Les Rontins
-La Case
-Belles Raies
-
-2010
-2010
-2010
-2010
-2010
-
-1040
-1041
-1042
-1044
-1048
-1049
-1050
-1052
-1054
-1056
-1057
-1058
-1059
-1064
-1065
-1069
-1070
-1073
-1074
-1076
-1079
-1080
-1081
-1085
-1087
-1089
-1090
-1091
-1096
-1097
-
-Plan Carré
-Les Dovalles
-Les Cressets
-Haut Letron
-Chabloz Derrey
-L’Ombriau d’en Bas
-Vanil Blanc
-Sex d’Amont
-Les Tannes
-Prés d’Albeuve
-Chenalette
-Montbovon
-Grosse Orgevalette
-Orgevaux
-Motélon d’Avau
-Combe d’Allières
-Plan Châtel
-Sous Mussillens
-Le La
-Charmont
-Le Devin
-Cerniat
-Clos Richoz
-Les Lésins
-Brenleire Dessous
-Gros Moléson
-La Challa
-Teysachaux
-Le Roc
-Le Coula
-
-1103
-1104
-
-Cuvigné
-Servan
-
-Val-de-Charmey
-Val-de-Charmey
-Bas-Intyamon
-Val-de-Charmey
-Châtel-Saint-Denis, HautIntyamon
-Haut-Intyamon
-Haut-Intyamon
-Grandvillard
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Mont-Vully
-Lully
-Cugy
-Pont-en-Ogoz
-Val-de-Charmey
-Val-de-Charmey
-Semsales
-Bas-Intyamon
-Val-de-Charmey
-Gruyères, Haut-Intyamon
-Haut-Intyamon
-Châtel-Saint-Denis
-Haut-Intyamon
-Grandvillard, HautIntyamon
-Haut-Intyamon
-Haut-Intyamon
-
-40
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-2017
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1105
-1106
-1107
-1111
-1116
-1117
-1121
-1122
-1123
-1125
-1127
-1128
-1129
-1130
-1131
-1133
-1134
-1135
-1136
-1137
-1139
-1140
-1141
-1143
-1144
-1145
-1146
-1147
-1149
-1151
-1152
-1154
-1155
-1156
-1158
-1159
-1160
-1161
-
-Dent de Lys
-Petit Malessert
-Chaudzerya
-Chenau
-Aveneyre
-Bonaudon du Milieu
-Grand Chalet
-Euschels
-Spitzflue
-Pointe de Balachaux
-Fochsen
-Mittler Chüeboden
-Mittler Chüeboden
-Balachaux
-Ritzlialp
-Pletscha
-Chörbli
-Gerstera
-Ob. Jansegg
-Chaux de Férédetse
-La Jaquetta Dessous
-Vorder Maischüpfen
-Schoresberg
-Les Raveires
-Dürry
-Perlersweide
-Stützli
-Gross Rüggli
-Litemard
-Grands Feniveis d’Amont
-Chaux du Lapé
-Le Liti
-Hochmatt
-Le Rosy d’Amont
-Les Râpes Dessus
-Le Rosy d’Avau
-Vacheresse
-Les Râpes Dessous
-
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Haut-Intyamon
-Val-de-Charmey
-Jaun
-Val-de-Charmey
-Val-de-Charmey
-Jaun
-Jaun
-Jaun
-Val-de-Charmey
-Jaun
-Jaun
-Jaun
-Jaun
-Jaun
-Val-de-Charmey
-Val-de-Charmey
-Jaun
-Jaun
-Val-de-Charmey
-Jaun
-Jaun
-Jaun
-Jaun
-Bas-Intyamon
-Bas-Intyamon
-Jaun, Val-de-Charmey
-Bas-Intyamon
-Val-de-Charmey
-Bas-Intyamon
-Bas-Intyamon
-Bas-Intyamon
-Bas-Intyamon
-Bas-Intyamon
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-2017
-2017
-2017
-2017
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-2017
-
-41
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1163
-1165
-1166
-1168
-1169
-1170
-1171
-1172
-1173
-1177
-1178
-1179
-
-Le Moléson
-Tsuatsaux d’en Haut
-Bounavaux
-Petsernetse
-Petsernetse
-Tsavas
-Joux Verte Dessus
-Les Ontanettes
-Col de Lys
-Les Planeys du Milieu
-Jorat d’Amont
-Pierra Derrey
-
-Gruyères
-Haut-Intyamon
-Grandvillard
-Grandvillard
-Grandvillard
-Grandvillard
-Châtel-Saint-Denis
-Grandvillard
-Châtel-Saint-Denis
-Jaun
-Haut-Intyamon
-Haut-Intyamon
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-
-Kanton Solothurn
-10600
-10601
-
-Vorderer Brandberg
-Matzendörfer Stierenberg
-
-10602
-10603
-
-Oberdörfer
-Balmflue
-
-10604
-10605
-10606
-10608
-10610
-10611
-10612
-10613
-10614
-10616
-10617
-10618
-10619
-10620
-10621
-10624
-10626
-10627
-10631
-
-Holzflue
-Allmend
-Stierenberg
-Allmend
-Hinterflue
-Ober Solterschwang
-Oberbeinwil
-Burgweid
-Rebenfeld
-Bützen
-Rinderweid
-Chellenchöpfli
-Nasenboden
-Unteres Brüggli
-Mausteren
-Gwidem
-Binzberg
-Oberbergweid
-Alte Gipsgrube
-
-42
-
-Herbetswil
-2010
-Aedermannsdorf, Mümlis- 2010
-wil-Ramiswil
-Gänsbrunnen
-2010
-Balm bei Günsberg, Rütte- 2010
-nen
-Balsthal
-2010
-Aedermannsdorf, Herbetswil2010
-Welschenrohr
-2010
-Oberbuchsiten
-2010
-Aedermannsdorf, Herbetswil2010
-Aedermannsdorf
-2010
-Beinwil
-2010
-Lostorf
-2010
-Lostorf, Stüsslingen
-2010
-Bettlach
-2010
-Holderbank
-2010
-Mümliswil-Ramiswil
-2010
-Beinwil
-2010
-Selzach
-2010
-Laupersdorf
-2010
-Hägendorf
-2010
-Gänsbrunnen
-2010
-Balsthal
-2010
-Kienberg
-2010
-
-2017
-
-2017
-
-2017
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-10632
-10633
-10634
-10635
-10636
-10638
-10640
-10641
-10645
-10646
-10647
-10648
-10650
-10651
-10653
-10654
-10657
-10661
-10662
-10665
-10666
-10668
-10669
-10670
-10671
-10672
-10673
-10674
-10676
-10678
-10679
-10680
-10681
-10683
-10684
-10686
-10688
-10689
-
-Wirtshof
-Chüematt
-Niederwiler Stierenberg
-Hasenmatt
-Hintere Schmidematt
-Nieder Äbnet
-Holden
-Ravellen
-Walenmatt
-Buschle
-Sunnenhalb
-Oberer Sennhof
-Hagliweid
-Rumpel
-Allmend
-Sonnenberg
-Dummeten
-Waldenstein
-Schlegel
-Moretchopf
-Unter Möschbach
-Niederwiler Stierenberg
-Müren
-Hasenmatt
-Untere Säge
-Latschgetweid
-Obere Rüti
-Meltingerberg
-Chalm
-Allmend
-Wanne
-Sunnenberg
-Lammet
-Hinter Geissberg
-Mittl. Rotmatt
-Vorder Hofbergli
-Hollenrain
-Allmend
-
-Gänsbrunnen
-Herbetswil
-Balm bei Günsberg
-Selzach
-Herbetswil
-Mümliswil-Ramiswil
-Holderbank
-Oensingen
-Gänsbrunnen
-Kleinlützel
-Beinwil
-Wisen
-Mümliswil-Ramiswil
-Wangen bei Olten
-Oberbuchsiten
-Holderbank
-Seewen
-Beinwil
-Beinwil
-Erschwil
-Beinwil
-Balm bei Günsberg
-Selzach
-Selzach
-Beinwil
-Himmelried
-Mümliswil-Ramiswil
-Meltingen
-Balsthal
-Aedermannsdorf
-Nunningen
-Hägendorf
-Kienberg
-Beinwil
-Beinwil
-Günsberg
-Grindel
-Bettlach
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-2017
-43
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-10691
-10692
-10694
-10695
-10696
-10698
-10699
-10700
-10701
-10703
-10704
-10705
-10708
-10712
-10713
-10714
-10717
-10719
-10720
-10725
-10731
-10732
-10733
-10734
-10737
-10740
-10743
-10747
-10749
-10750
-10751
-10753
-10761
-10763
-10765
-10767
-10768
-10769
-
-Schauenburg
-Kanalbord
-Hübel
-Chlosterweid
-Wisigweid
-Wisshubel-Allmend
-Attisholz
-Mahren
-Wartenfels
-Rämpis
-Summerhalde
-Rutigen
-Gitziberg
-Mahren
-Winzligen
-Bechburg
-Rintel
-Holzbünten
-Schwang
-Mettlen
-Mahren
-Rebenfeld
-Rintel
-Goldloch
-Moosmatt
-Rotenrain
-Wiler
-Stollenbord
-Röselen
-Wilweid
-Hard
-Chatzenstigen
-Engelberg
-Burst
-Hohe Winde
-Hasel
-Ring
-Hohe Winde
-
-Selzach
-Obergösgen
-Mümliswil-Ramiswil
-Beinwil
-Himmelried
-Rickenbach
-Riedholz
-Lostorf
-Lostorf
-Beinwil, Meltingen
-Erlinsbach
-Olten
-Rohr
-Lostorf
-Nuglar-St. Pantaleon
-Oensingen
-Lostorf
-Egerkingen
-Büsserach
-Bärschwil
-Lostorf
-Lostorf
-Lostorf
-Lostorf
-Bärschwil
-Hochwald
-Bärschwil
-Messen
-Nuglar-St. Pantaleon
-Oberbuchsiten
-Nuglar-St. Pantaleon
-Seewen
-Dulliken
-Egerkingen
-Beinwil
-Büren
-Kleinlützel
-Beinwil
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-44
-
-2017
-
-2017
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-10770
-10771
-10772
-10774
-10775
-10777
-10780
-10781
-10782
-10785
-10786
-10787
-10789
-10791
-10794
-10796
-10799
-10800
-10801
-10802
-
-Hohe Winde
-Roti Flue
-Vorder Erzberg
-Luterbrunnen
-Büren
-Hofacher
-Riedenweid
-Chrüzboden
-Disliberg
-Ober Barschwang
-Vogelberg
-Limm
-Rinderweid
-Vordere Hauberg
-Chalm
-Nüselboden
-Chalen
-Höngertüelen
-Alphöchi
-Hinter Beinwilberg
-
-2010
-2010
-2010
-2010
-2010
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-10803
-10804
-10805
-10806
-10807
-10808
-10809
-10810
-10811
-10812
-10813
-10814
-10815
-10816
-10817
-10818
-10820
-
-Schwang
-Grederhof
-Egg
-Siglisberg
-Flüematt
-Bruech
-Gauchrain
-Ober Möschbach
-Hinterfeld
-Atligspor
-Lör
-Pfundhof
-Oberbergmatten
-Lindenhof
-Rechtenberg
-Chäsel
-Stolten
-
-Beinwil
-Bärschwil
-Beinwil
-Büren
-Büren
-Bettlach
-Aedermannsdorf
-Zullwil
-Nuglar-St. Pantaleon
-Mümliswil-Ramiswil
-Mümliswil-Ramiswil
-Kienberg
-Balsthal
-Mümliswil-Ramiswil
-Balsthal
-Beinwil
-Welschenrohr
-Laupersdorf
-Oberbuchsiten
-Beinwil, MümliswilRamiswil
-Herbetswil
-Lostorf
-Oberbuchsiten
-Büsserach
-Egerkingen
-Bettlach, Selzach
-Laupersdorf
-Meltingen
-Grindel
-Oberbuchsiten
-Seewen
-Herbetswil
-Balsthal
-Seewen
-Seewen
-Meltingen
-Mümliswil-Ramiswil
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-45
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-10821
-10823
-10824
-10825
-10826
-10831
-10832
-10833
-10834
-10835
-10836
-10837
-10838
-10839
-10841
-10842
-10843
-10845
-10846
-10847
-10848
-10849
-10850
-
-Morbach
-Juntenloch
-Juntenloch
-Oberbergmatten
-Gross Chasten
-Unter Möschbach
-Morbachweid
-Faichlen
-Chambersberg
-Bergmatten
-Niderfeld
-Winterhus
-Wasserberg
-Schwänglen
-Feld
-Niderfeld
-Schilt
-Leimgruebenhübel
-Bärschwil
-Mettlenmatt
-Lindenmatt
-Meltingerbrücke
-Allmend
-
-Erschwil
-Seewen
-Seewen
-Balsthal
-Beinwil
-Beinwil
-Kienberg
-Laupersdorf
-Hägendorf
-Hofstetten-Flüh
-Metzerlen-Mariastein
-Laupersdorf, Matzendorf
-Bärschwil
-Mümliswil-Ramiswil
-Seewen
-Metzerlen-Mariastein
-Mümliswil-Ramiswil
-Büsserach
-Bärschwil
-Mümliswil-Ramiswil
-Mümliswil-Ramiswil
-Zullwil
-Aedermannsdorf
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-Riehen
-Basel
-Basel
-Basel
-Basel
-Basel
-Bettingen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Nenzlingen
-Blauen
-Blauen
-Blauen
-Langenbruck
-
-2010
-2010
-2010
-2010
-2010
-
-Kanton Basel-Stadt
-222
-224
-225
-226
-227
-228
-231
-
-Wiesengriener
-Elsässer Bahn
-Schwarzpark
-Elsässer Bahn
-Brügglingen
-Zwölf Jucharte
-Tal
-Kanton Basel-Landschaft
-
-1
-8
-13
-26
-27
-46
-
-Nänzligenweid
-Blaue Räbe
-Blauenweide
-Blauenweide
-Helfenbergrütenen
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-30
-33
-34
-36
-39
-51
-57
-61
-67
-68
-70
-74
-78
-90
-92
-100
-103
-106
-112
-118
-119
-121
-124
-128
-133
-135
-136
-148
-150
-154
-160
-161
-168
-172
-174
-177
-182
-186
-
-Rehhagweid
-Wald
-Dürstel
-Mälste
-Bächle
-Bälweid
-Hagnau
-Arten
-Vogelberg
-Bärengraben
-Emlis
-Wasserfallen
-Richtacher
-Häxenblätz
-Rüti
-Rüti
-Löli
-Hard
-Reinacherheide
-Ulmet
-Mittlere Romaiweid
-Chliweidli
-Brügglingen
-Rumpel
-Ried
-Hag
-Dittinger Weide
-Holingen
-Horn
-Leimet
-Dübach
-Fridhag
-Erhollen
-Hell
-Albach
-Oltme
-Liesbergweid
-Moos
-
-Eptingen, Langenbruck
-Langenbruck
-Langenbruck
-Eptingen
-Eptingen
-Tenniken
-Birsfelden
-Oberdorf
-Reigoldswil
-Reigoldswil
-Reigoldswil
-Waldenburg
-Waldenburg
-Bretzwil
-Lausen
-Lausen
-Röschenz
-Zwingen
-Reinach
-Lauwil
-Lauwil
-Lauwil
-Münchenstein
-Oltingen
-Oltingen
-Dittingen
-Dittingen
-Rothenfluh
-Rothenfluh
-Rothenfluh
-Rothenfluh
-Liedertswil
-Liesberg
-Liesberg
-Liesberg
-Liesberg
-Liesberg
-Roggenburg
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-2017
-
-2017
-2017
-2017
-
-2017
-
-2017
-2017
-
-47
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-187
-196
-200
-206
-211
-215
-218
-219
-237
-
-Sägemühle
-Fieleten
-Wildenstein
-Chilpen
-Langenrain
-Rain
-Bogental
-Hinter Geissberg
-Wizleste
-
-Roggenburg
-Bubendorf
-Bubendorf
-Diegten
-Röschenz
-Sissach
-Lauwil
-Lauwil
-Röschenz
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-
-Rüdlingen
-Buchberg
-Löhningen
-Schaffhausen
-Merishausen
-Schaffhausen
-Siblingen
-Schleitheim
-Merishausen
-Schaffhausen, Siblingen
-Schaffhausen
-Büttenhardt
-Merishausen
-Merishausen
-Stein am Rhein
-Merishausen
-Schleitheim
-Merishausen
-Merishausen
-Beggingen
-Schleitheim
-Lohn
-Schaffhausen
-Stetten
-Merishausen
-Schaffhausen
-Bargen
-Schaffhausen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Kanton Schaffhausen
-3211
-3214
-3219
-3220
-3221
-3223
-3225
-3226
-3228
-3229
-3230
-3231
-3232
-3233
-3234
-3239
-3240
-3241
-3242
-3243
-3244
-3245
-3246
-3247
-3250
-3251
-3253
-3254
-48
-
-Ramsen
-Oberriet
-Talhof
-Stig
-Uf der Gräte
-Randen
-Halde
-Hasedel
-Buechberghus
-Hinderranden
-Herbsttal
-Hinter Freudental
-Randenhorn
-Eichhalde
-Chäferstei
-Osterberg
-Uechben
-Hohlgraben
-Leuengründli
-Chälen
-Bachmüli
-Heerenbuck
-Hohberg
-Mooshalde
-Blaasen
-Mösli
-Lattweienacker
-Götzenhalde
-
-2017
-2017
-2017
-2017
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3256
-3257
-3258
-3259
-3260
-3262
-3263
-3264
-3266
-3267
-3268
-3269
-3270
-3272
-3273
-3274
-3275
-3276
-3279
-3280
-3281
-3282
-3283
-3284
-3288
-3291
-3292
-3293
-3296
-3298
-3300
-3304
-3307
-3313
-3314
-3317
-3318
-3319
-
-Buck
-Ägistel
-Seigen
-Vitzboden
-Attenberg
-Dostental
-Barmen
-Chleebuck
-Braaten
-Uf der Tüele
-Geisshalde
-Rietwisen
-Chälen
-Hohrainchäpfli
-Talmüli
-Staufenberg
-Lyten
-Haartel
-Merishausen
-Uf der Stig
-Heidenbomm
-Tenterenberg
-Winkelacker
-Randenhorn
-Pöschen
-Galliwisen
-Schenenbüel
-Haslenacker
-Grätental
-Birbistel
-Heerenbergli
-Gerenbuck
-Hinteres Freudental
-Wangental
-Santiergen
-Chuttler
-Lieblosental
-Hagenturm
-
-Merishausen
-Schleitheim
-Bargen
-Siblingen
-Merishausen
-Merishausen
-Merishausen
-Thayngen
-Merishausen
-Merishausen
-Beringen
-Beringen
-Beggingen
-Schaffhausen
-Schleitheim
-Schleitheim
-Merishausen
-Wilchingen
-Merishausen
-Schaffhausen
-Beggingen, Merishausen
-Siblingen
-Schaffhausen
-Merishausen
-Bargen
-Bargen
-Bargen
-Merishausen
-Merishausen
-Schleitheim
-Beggingen
-Schaffhausen
-Merishausen
-Wilchingen
-Schleitheim
-Thayngen
-Beringen
-Merishausen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-49
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3323
-3327
-
-Staanenbergli
-Hanesbüel
-
-Merishausen
-Thayngen
-
-2010
-2010
-
-Kanton Appenzell Ausserrhoden
-1705
-1708
-
-Giger
-Nusshalden
-
-Gais
-Hundwil
-
-2010
-2010
-
-Kanton Appenzell Innerrhoden
-1743
-1749
-1755
-1756
-
-Hoher Kasten
-Alp Sigel
-Hüslers
-Halten
-
-Rüte
-Schwende
-Schlatt-Haslen
-Schwende
-
-2010
-2010
-2010
-2010
-
-Mels
-Sennwald
-Schänis
-Amden
-Amden
-Amden
-Quarten
-Weesen
-Walenstadt
-Sargans
-Sevelen
-Sevelen
-Wartau
-Wartau
-Wartau
-Wartau
-Wartau
-Mels
-Mels
-Mels
-Mels
-Walenstadt
-Mels
-Bad Ragaz
-Pfäfers
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Kanton St. Gallen
-240
-242
-252
-257
-261
-262
-263
-265
-268
-269
-275
-276
-283
-284
-285
-291
-299
-300
-306
-307
-308
-309
-317
-320
-331
-50
-
-Rüti
-Rheindamm Bendern
-Linthdamm
-Hinterbetlis
-Plättli
-Haslengaden
-Berg
-Grütt
-Hinterer Josen
-Schloss
-Eichbühl
-Portnol
-Verlüls
-Capätsch
-Ruine Wartau
-Sonnenberg
-Lochberg
-Hinterspina
-Älpeli
-Vorderspina
-Heiligkreuz
-Engen
-Bergweid
-Ruine Freudenberg
-Tal
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-340
-354
-356
-359
-361
-363
-364
-365
-372
-375
-377
-381
-383
-384
-386
-387
-395
-396
-398
-399
-405
-409
-417
-418
-422
-425
-428
-429
-432
-434
-435
-602
-626
-630
-631
-639
-640
-647
-
-Valenserberg
-Vättis Pardätsch
-Rofanätschli
-Rheindamm Schwetti
-Rheindamm Trübbach
-Rittersberg
-Cholholz
-Faren
-Buechlet
-Schilt
-Landig
-Major
-Danggabünt
-Plattis-Chopf
-Malin
-Grüt
-Rollibach
-Saxerberg
-Langhalde
-Goodenberg
-Rheindamm Ruggell
-Chrüzboden
-Valenserberg Gletti
-Egg
-Planggen
-Guger
-Rheindamm Sennwald
-Rheindamm Rheinau
-Rheindamm Burgerau
-Rheindamm Sevelen
-Rheindamm Sarganser Au
-Rossfallen
-Oberberg
-Ober Schwendi
-Brand
-Oberstein
-Breiten
-Ruine Neutoggenburg
-
-Pfäfers
-Pfäfers
-Pfäfers
-Wartau
-Wartau
-Weesen
-Schänis
-Amden
-Quarten
-Quarten
-Schänis, Weesen
-Wartau
-Wartau
-Wartau
-Wartau
-Wartau
-Flums
-Wartau
-Sargans, Wartau
-Wartau
-Sennwald
-Bad Ragaz
-Pfäfers
-Pfäfers
-Pfäfers
-Pfäfers
-Altstätten, Sennwald
-Buchs, Sennwald
-Buchs, Sevelen
-Sevelen, Wartau
-Sargans, Wartau
-Bütschwil-Ganterschwil
-Neckertal
-Neckertal
-Neckertal
-Mosnang
-Neckertal
-Oberhelfenschwil
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-51
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-652
-663
-676
-680
-682
-700
-721
-722
-724
-725
-727
-728
-739
-742
-748
-752
-759
-771
-778
-779
-782
-784
-786
-787
-788
-790
-792
-799
-804
-808
-811
-814
-815
-817
-819
-820
-822
-824
-
-Töbeliberg
-Schnebelhorn
-Schwamm
-Chellenspitz
-Schochen
-Flisalp
-Walau
-Obloch
-Stadtner Lüsis
-Breitplangg
-Chegelplatz
-Falggelen
-Halden
-Grund
-Silberbüel
-Neuau
-Rüfenen
-Chapf
-Küeschtewasen
-Vordere Better
-Better
-Eidenen
-Stauberenfirst
-Stelli
-Stoss
-Saxer Heuberge
-Sonnenbüchel
-Planggen
-Alplichopf
-Schwanten
-Ruestelplangg
-Laubegg
-Schlag
-Garadur
-Hoch Chapf
-Bodmen
-Grossweid
-Hofen
-
-Mosnang
-Mosnang
-Mosnang
-Mosnang
-Mosnang
-Wildhaus-Alt St. Johann
-Amden
-Amden
-Walenstadt
-Walenstadt
-Walenstadt
-Walenstadt
-Uzwil
-Jonschwil
-Mosnang
-Oberriet
-Mosnang
-Wattwil
-Altstätten
-Altstätten
-Altstätten, Sennwald
-Sennwald
-Sennwald
-Sennwald
-Sennwald
-Sennwald
-Nesslau
-Wildhaus-Alt St. Johann
-Wildhaus-Alt St. Johann
-Schänis
-Schänis
-Quarten
-Quarten
-Walenstadt
-Eichberg
-Mosnang
-Mosnang
-Mosnang
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-52
-
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-827
-828
-829
-833
-834
-835
-
-Bärenlöcher
-Suulöcher
-Rüssel
-Rheindamm Rheinau
-Rheindamm Alberwald
-Rheindamm Melser Au
-
-2010
-2010
-2010
-2010
-2010
-2010
-
-836
-837
-
-Planggi
-Schären
-
-Rüthi
-Altstätten
-Rapperswil-Jona
-Buchs
-Wartau
-Bad Ragaz, Mels, ViltersWangs
-Rüthi
-Wildhaus-Alt St. Johann
-
-2010
-2010
-
-Maienfeld
-Maienfeld
-Maienfeld
-Maienfeld
-Maienfeld
-Jenins
-Jenins
-Malans
-Malans
-Malans
-Malans
-Landquart
-Landquart
-Landquart
-Landquart
-Landquart
-Landquart
-Landquart, Untervaz
-Landquart
-Untervaz
-Untervaz
-Untervaz
-Untervaz
-Untervaz
-Trimmis
-Trimmis
-Haldenstein
-Trimmis
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Kanton Graubünden
-8002
-8004
-8005
-8006
-8007
-8008
-8013
-8015
-8016
-8017
-8018
-8020
-8025
-8030
-8034
-8037
-8048
-8049
-8051
-8056
-8064
-8066
-8067
-8070
-8071
-8077
-8078
-8079
-
-Bovel
-Magutters
-Hof
-Fuchsenwinkel
-Heidihof
-Böden
-Bofel
-Wineggrüti
-Ruchenberg
-Ruchenberg
-Rohan-Schanze
-Hinter Wals
-Frettis
-Prafieb
-Gissübel
-Unter Vajuoza
-Jerätsch
-Frättis
-Löser
-Mateilis
-Padnal
-Pradardua
-Untervaz
-Michelis Bünten
-Parvaz
-Vorholz
-Scalaripp
-Witenen
-
-53
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-8083
-8087
-8088
-8089
-8090
-8091
-8092
-8097
-8112
-8113
-8114
-8118
-8119
-8125
-8134
-8139
-8149
-8157
-8166
-8169
-8176
-8188
-8189
-8190
-8191
-8192
-8193
-8197
-8200
-8203
-8204
-8208
-8210
-8215
-8220
-8221
-8230
-8231
-
-Böfel
-Unter Kunkels
-Ober Kunkels
-Lärchen
-Parfuoss
-Dürrboden
-Unter Fopp
-Ober Kunkels
-Lusbühel
-Mataun
-Girsch
-Runggaleida
-Laschein
-Muris Halden
-Munt Sut
-Monhämmerli
-Tignuppa
-Fatschis
-Pruls
-Proclis
-Tuma da Zislis
-Plez
-Giufs/Juchs
-Gurgs
-Bot Danisch
-Tadi
-Tadi
-Caumas
-Tuals
-Alp Raguta
-Runcalatsch
-Tit
-Plaun digls-Mats
-Pandatsch
-Tarmuz Ault
-Bles
-Fontaunas
-Ginedas
-
-Haldenstein
-Tamins
-Tamins
-Haldenstein
-Haldenstein
-Haldenstein
-Haldenstein
-Tamins
-Tamins
-Arosa
-Tamins
-Felsberg
-Felsberg
-Tamins
-Tamins, Trin
-Tamins
-Trin
-Tamins, Trin
-Trin
-Trin
-Domat/Ems
-Trin
-Domat/Ems
-Bonaduz
-Bonaduz
-Bonaduz
-Bonaduz
-Bonaduz
-Domleschg
-Domleschg
-Rhäzüns
-Domleschg
-Domleschg
-Domleschg
-Rhäzüns
-Domleschg
-Ilanz/Glion
-Domleschg
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-54
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-8235
-8239
-8245
-8251
-8252
-8270
-8278
-8279
-8289
-8290
-8292
-8300
-8301
-8306
-8311
-8317
-8319
-8328
-8333
-8339
-8343
-8348
-8352
-8353
-8361
-8362
-8364
-8365
-8368
-8369
-8371
-8382
-8383
-8384
-8385
-8387
-8388
-8389
-
-Purz
-Vals
-Pischleras
-Laschignas
-Gitei
-Mulegns
-Dutg da Fontanius
-Meunt
-Sogn Luregn
-Dusch
-Bargia
-Schins
-Pardisla
-Cresta Sut
-Quadra
-Schall Grond
-Luvreu
-Schall Pign
-Culm
-Auareda
-Talegnas
-Carvenna
-Scharans
-Terziel
-Crap la Massa
-Duven
-St. Agata
-Schauenstein
-Schauenstein
-Prodavos Sura
-Prin
-Bostg
-Tuliu
-Flantuosch
-Mangur
-Gravas
-Plaun Rensch
-Prauet
-
-Domleschg
-Ilanz/Glion
-Ilanz/Glion
-Domleschg
-Tamins
-Domleschg
-Domleschg
-Domleschg
-Domleschg
-Domleschg
-Cazis
-Domleschg
-Domleschg
-Domleschg
-Domleschg
-Domleschg
-Cazis
-Domleschg
-Scharans
-Fürstenau
-Scharans
-Scharans
-Scharans
-Vaz/Obervaz
-Scharans
-Scharans
-Scharans
-Masein
-Masein
-Scharans
-Scharans
-Breil/Brigels
-Breil/Brigels
-Breil/Brigels
-Trun
-Trun
-Trun
-Disentis/Mustér
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-55
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-8399
-8403
-8404
-8408
-8413
-8414
-8422
-8424
-8427
-8429
-8430
-8432
-8434
-8438
-8440
-8442
-8449
-8458
-8459
-8460
-8468
-8469
-8472
-8473
-8475
-8477
-8478
-8480
-8488
-8490
-8497
-8498
-8499
-8501
-8502
-8503
-8505
-8506
-
-Balegna
-Fanels
-Sut Crestas
-Sursassa
-Doss Daint
-Scurtaseu
-Ried
-Muschgel
-Ried
-Muschgel
-Unterberg
-Tarnatler-Boden
-Plaunca-Rudera
-Er Davos
-Bregl
-Quadras
-Darpinaus
-Peiden Boger
-Murtès
-Muletg
-Genastga
-Palorgna
-Chischagel
-Genastga
-Planezzas
-Seglias
-Prau da Cuolm
-Schmitten
-Waldmatte
-Tristel
-Foppa
-Valbella
-Ri Dedent
-Cavaionc
-Mondan
-Strec
-Miaddi
-Cant
-
-Poschiavo
-Trun
-Tujetsch
-Poschiavo
-Poschiavo
-Poschiavo
-Arosa
-Arosa
-Arosa
-Arosa
-Felsberg
-Arosa
-Trin
-Trin
-Sagogn
-Schluein
-Ilanz/Glion
-Ilanz/Glion
-Lumnezia
-Ilanz/Glion
-Lumnezia
-Lumnezia
-Lumnezia
-Lumnezia
-Lumnezia
-Lumnezia
-Ilanz/Glion
-Schmitten
-Vals
-Vals
-Lumnezia
-Rossa
-Rossa
-Calanca
-Calanca
-Calanca
-Calanca
-Santa Maria in Calanca
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-56
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-8507
-8508
-8509
-8510
-8512
-8513
-8514
-8516
-8517
-8528
-8540
-8541
-8544
-8545
-8547
-8548
-8550
-8555
-8560
-8563
-8564
-8566
-8567
-8571
-8573
-8577
-8580
-8581
-8584
-8585
-8590
-8594
-8597
-8599
-8600
-8602
-8605
-8615
-
-Scalader
-Fontana
-Stabiüch
-Giova
-Eilisch
-Cunggel
-Cunggel
-Arabühel
-Los
-Sand
-Matroz
-Plongga
-Maliens Sura
-Maliens Sura
-Munt Sura
-Canals
-Munt Sut
-Coma
-Samuns
-Tuora
-Foppas
-Planezzas-Sut
-Planezzas-Sura
-Vitg Dado
-S.Bistgaun
-Scansins
-Sum Bual
-Piz Plauncas
-Mulin da Pitasch
-Scuntras
-Runca
-Trutg
-Scuntras
-Rudiala
-Rampa
-Bual
-Carrera
-Tschanabrels
-
-Santa Maria in Calanca
-Buseno
-Buseno
-Buseno
-Arosa
-Arosa
-Arosa
-Felsberg, Haldenstein
-Arosa
-Felsberg, Haldenstein
-Arosa
-Arosa
-Trin
-Trin
-Tamins, Trin
-Flims, Trin
-Trin
-Trin
-Trin
-Sagogn
-Sagogn
-Sagogn
-Sagogn
-Sagogn
-Ilanz/Glion
-Lumnezia
-Lumnezia
-Lumnezia
-Ilanz/Glion
-Ilanz/Glion
-Ilanz/Glion
-Lumnezia
-Ilanz/Glion
-Lumnezia
-Lumnezia
-Ilanz/Glion
-Lumnezia
-Lumnezia
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-57
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-8616
-8621
-8622
-8623
-8628
-8629
-8631
-8632
-8634
-8636
-8637
-8642
-8643
-8646
-8647
-8649
-8653
-8656
-8658
-8660
-8663
-8664
-8669
-8674
-8675
-8679
-8684
-8686
-8693
-8699
-8715
-8719
-8720
-8721
-8722
-8724
-8734
-8736
-
-Divrein
-La Val
-Tschamiu
-Son Gieri
-Tgolda
-Trestel
-Brienz
-Cistiarna
-Pruel
-Tauf
-Cresta Bernard
-Mariaga
-Igl Plaz
-Mons
-Mittel-Feistenberg
-Montaschg
-Hasagada
-Plansch
-Carnalta
-Camanna
-La Motta
-Boliv
-Mont di Caute
-Refontana
-Monti di San Carlo
-Bald
-Mazzucan
-Monti di San Vittore
-Hinter-Ochsenberg
-Saguein
-Carstolia
-Marola
-Hirzenboden
-Studenberg
-Cyprianspitz
-Pardätsch
-Berg
-La Rusna
-
-Lumnezia
-Albula/Alvra
-Lumnezia
-Albula/Alvra
-Albula/Alvra
-Lumnezia, Vals
-Albula/Alvra
-Lumnezia
-Lumnezia
-Albula/Alvra
-Albula/Alvra
-Vals
-Albula/Alvra
-Lumnezia
-Vals
-Vals
-Vals
-Vals
-Rossa
-Calanca
-Calanca
-Calanca
-Calanca
-Calanca
-Buseno
-Santa Maria in Calanca
-Buseno
-Buseno
-Fläsch
-Seewis im Prättigau
-Schiers
-Landquart
-Landquart
-Untervaz
-Trimmis
-Trimmis
-Haldenstein
-Trin
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-58
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-8737
-8738
-8744
-8745
-8748
-8755
-8761
-8764
-8772
-8773
-8775
-8778
-8782
-8783
-8784
-8789
-8791
-8792
-8798
-8799
-8801
-8802
-8803
-8805
-8806
-8807
-8808
-8809
-8810
-8811
-8812
-8813
-8817
-8821
-8827
-8829
-8832
-8833
-
-Schneca
-Bargis
-Ruine Nieder Juvalta
-La Caglia
-Ogna da Pardiala
-Plattas
-Clesalenz
-Schautschen
-Tgampi
-Vazerol
-Curtins
-Pnez
-Plattas
-Rundandagls
-God Davos
-Studamatt
-Nassel
-Soliva
-Soladro
-Selva
-Giovegna
-Val de Posseira
-Von
-Tec Longh
-Ronch
-Prepianto
-Bellen
-Alva
-Bregnon
-Mont di Prebonella
-Mont di Rodas
-Guscha
-Elltal
-Tanafreida
-Caral
-Patenn
-Stettli
-Pilidetta
-
-Trin
-Trin
-Rothenbrunnen
-Ilanz/Glion
-Waltensburg/Vuorz
-Cazis
-Tschappina
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra
-Filisur
-Bergün/Bravuogn, Filisur
-Albula/Alvra
-Albula/Alvra
-Bergün/Bravuogn
-Vals
-Mesocco
-Mesocco
-Soazza
-Soazza
-Soazza
-Soazza
-Lostallo
-Lostallo
-Grono
-San Vittore
-San Vittore
-San Vittore
-San Vittore
-Roveredo
-Roveredo
-Maienfeld
-Fläsch
-Seewis im Prättigau
-Seewis im Prättigau
-Seewis im Prättigau
-Seewis im Prättigau
-Seewis im Prättigau
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-59
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-8834
-8839
-8840
-8841
-8845
-8846
-8848
-8849
-8850
-8854
-8856
-8857
-8858
-8860
-8862
-8866
-8867
-8869
-8876
-8878
-8882
-8885
-8886
-8888
-8892
-8894
-8896
-8897
-8899
-8900
-8909
-8911
-8912
-8915
-8916
-8918
-8920
-8922
-
-Sponda
-Mundaditsch
-Munts
-Munza
-Saldos
-Pferpfier
-Eraplana
-Valtscharnus
-Vallils
-Oberberge
-Sässlina
-Funtanolja
-Vadres
-Prau Tumasch
-Saledis
-Halda
-Mittelkriz
-Muntatsch
-Conn
-Panadeglias
-Vintgins
-Ogna da Pardiala
-Serenera
-Baria dil Stefen
-Rüs
-Rüs
-Combras
-Glateren
-Combras
-Paliu Mala
-Plaun
-Baria Fritsch
-Pardela
-Auf dem Boden
-Chalberweid
-Börter
-Rofna
-Pargnung
-
-Grüsch, Schiers
-2010
-Schiers
-2010
-Grüsch, Seewis im Prättigau 2010
-Seewis im Prättigau
-2010
-Seewis im Prättigau
-2010
-Schiers
-2010
-Schiers
-2010
-Untervaz
-2010
-Untervaz
-2010
-Untervaz
-2010
-Haldenstein
-2010
-Haldenstein
-2010
-Trin
-2010
-Flims
-2010
-Flims
-2010
-Flims
-2010
-Flims
-2010
-Flims
-2010
-Flims
-2010
-Schluein
-2010
-Schluein
-2010
-Waltensburg/Vuorz
-2010
-Breil/Brigels
-2010
-Cazis
-2010
-Cazis
-2010
-Cazis
-2010
-Cazis
-2010
-Schmitten
-2010
-Cazis
-2010
-Cazis
-2010
-Cazis
-2010
-Flerden
-2010
-Schmitten
-2010
-Tschappina
-2010
-Tschappina
-2010
-Tschappina
-2010
-Lantsch/Lenz
-2010
-Albula/Alvra
-2010
-
-60
-
-Aufnahme Revisionen
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-8923
-8924
-8926
-8929
-8930
-8931
-8938
-8939
-8940
-8942
-8945
-8946
-8948
-8949
-8955
-8959
-8963
-8964
-8971
-8978
-8979
-8982
-8983
-8985
-8986
-8991
-8994
-8995
-8999
-9006
-9007
-9014
-9016
-9018
-9020
-9021
-9022
-9024
-
-Zalaint
-Munter
-Val Meltger
-Baselgia Viglia
-Propissi Sot
-Runchols
-Inner Glas
-Davos Ses
-Nutatsch
-Unter-Rongelen
-Plan Macov
-Bualet
-Sunderas
-Prada
-Sunderas
-Foppa
-Chaclauet
-Blais Torta
-Pro d’Men
-Quedras
-Rischeili
-Güngel
-Dri Tachli
-Peiler Bärga
-Glarr
-Pradatsch
-Balmschli
-Balmatachli
-Giasum
-Druna
-Casella
-Lottan
-Caccior
-Tumbler
-Caccior
-Caccior
-Luvadina
-Chlei Platte
-
-Schmitten
-Lantsch/Lenz
-Lantsch/Lenz
-Lantsch/Lenz
-Albula/Alvra
-Filisur
-Tschappina
-Albula/Alvra
-Lantsch/Lenz
-Rongellen
-Bergün/Bravuogn
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra
-Bergün/Bravuogn
-Bergün/Bravuogn
-Bergün/Bravuogn
-S-chanf, Zuoz
-Vals
-Vals
-Vals
-Vals
-Vals
-Madulain
-Vals
-Vals
-Mesocco
-Soazza
-Soazza
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Seewis im Prättigau
-Grüsch
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-61
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-9025
-9030
-9031
-9033
-9040
-9051
-9056
-9058
-9059
-9061
-9063
-9066
-9067
-9068
-9069
-9080
-9082
-9084
-9088
-9092
-9093
-9095
-9100
-9105
-9107
-9108
-9114
-9123
-9133
-9146
-9147
-9151
-9177
-9181
-9183
-9186
-9189
-9190
-
-Cavadürli
-Eggli
-Vadursch
-Rüti
-Hinter Cant
-Ral
-Stafels
-Casällas
-Terschieb
-Ganschier
-Eggen
-Plonggis
-Foppa
-Börtji
-Calondis
-Plausi
-Nuois
-Börtji
-Schluocht
-Vadrain
-Balsarom
-Plan Grond
-Pra San Peder
-Pradatsch
-Praschan
-Chantata
-Tschardaina
-Naraus
-Marièrs
-Ault la Runca
-Pra da Punt
-Buzzera
-Brinzeuls
-Suronnas
-Furmièrs
-Viluorna
-Paternaus
-Flurius
-
-Grüsch
-Grüsch
-Seewis im Prättigau
-Schiers
-Schiers
-Grüsch
-Schiers
-Grüsch
-Schiers
-Luzein, Schiers
-Grüsch
-Luzein
-Luzein
-Furna, Jenaz
-Luzein
-Luzein
-Luzein
-Luzein
-Grüsch
-Valsot
-Valsot
-Valsot
-Valsot
-Valsot
-Valsot
-Valsot
-Valsot
-Flims
-Scuol
-Flims
-Scuol
-Scuol
-Laax
-Scuol
-Scuol
-Scuol
-Falera
-Falera
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-62
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-9191
-9195
-9197
-9199
-9200
-9203
-9204
-9205
-9206
-9211
-9213
-9220
-9223
-9227
-9228
-9229
-9233
-9236
-9238
-9240
-9244
-9247
-9248
-9251
-9255
-9256
-9260
-9261
-9262
-9264
-9268
-9269
-9271
-9275
-9276
-9277
-9280
-9282
-
-Cavarschons
-Chaposch
-Godplan
-Val Schameala
-Spoina
-Porclas
-Budagnis
-Porclas
-Creusen
-Got da Lareschs
-Bargias
-Rain digl Lai
-Careins
-Teuas
-Mos
-Pas-cheus
-Solas
-Schlasung
-Stavialas
-Summaplaunca
-Mulegn
-Sendas
-Radons
-Planezza
-Pro digl Begl
-Plan digl Bistgat
-Dartschapetta
-Rungs
-Nesch
-Prada
-Motta Vallac
-Ratitsch
-Salez
-Prada Setga
-Motta da Parpi
-Salaschigns
-Glignia
-Pro Barlegn
-
-Falera
-Scuol
-Scuol
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Albula/Alvra
-Lumnezia
-Lumnezia
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra
-Albula/Alvra, Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-63
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-9283
-9285
-9289
-9292
-9293
-9294
-9296
-9299
-9300
-9301
-9302
-9303
-9304
-9306
-9308
-9314
-9316
-9318
-9320
-9321
-9322
-9323
-9325
-9330
-9332
-9334
-9335
-9339
-9342
-9346
-9347
-9349
-9352
-9354
-9356
-9360
-9364
-9366
-
-Crap Barnagn
-Fops
-Pro Lung
-Rudnal
-Monas
-Rudnal
-Senslas
-Crestas da Palpuogna
-Tinizong
-Gioppa
-Fotgs
-Tgant Pensa
-Parseiras da Fotgs
-Proschen-Dafora
-Foppa
-Tigia
-Tscheppa
-Amodeus
-Campsut
-Macsur
-Macsur
-Alp Platta
-Ramsa
-Höjahus
-Suossa
-Fiess
-Caurga
-Ranghei
-Lagüzzon
-Gesc
-Valineu
-Sulegn
-Vündül
-Pei
-Zarera
-Splüga
-Dava
-Prairol
-
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Bergün/Bravuogn
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Surses
-Avers
-Avers
-Avers
-Avers
-Avers
-Avers
-Mesocco
-Mesocco
-Mesocco
-Mesocco
-Poschiavo
-Mesocco
-Mesocco
-Mesocco
-Poschiavo
-Mesocco
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-64
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-9368
-9374
-9377
-9380
-9385
-9396
-9397
-9401
-9403
-9404
-9408
-9409
-9412
-9413
-9414
-9415
-9418
-9419
-9420
-9424
-9427
-9429
-9432
-9433
-9434
-9439
-9443
-9444
-9447
-9450
-9458
-9462
-9464
-9466
-9472
-9473
-9479
-9482
-
-Scelbez
-Stabli da Varuna
-Motta da Cadera
-Cansumé
-Somdoss
-Puntiglia
-La Crota
-La Bosca
-Funtania
-Doss
-Li Gargati
-Barghi
-Scimingot
-Suasar Dafö
-San Romerio
-Predusasc
-Li Murus
-Piaz
-Stavaiun
-Zavena
-Irola
-Val Irola
-Pradel
-Cavaione
-Braga
-Scala
-Mälbereggen
-Aschüel
-Hundmeder
-Meder
-Leidwang
-Arensa
-Rafailis
-Ober Sattel
-Spadlen
-Sattelflue
-Tanail
-Palü
-
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Poschiavo
-Brusio
-Brusio
-Brusio
-Brusio
-Brusio
-Brusio
-Brusio
-Brusio
-Brusio
-Brusio
-Brusio
-Brusio
-Luzein
-Luzein
-Luzein
-Luzein
-Klosters-Serneus
-Klosters-Serneus
-Klosters-Serneus
-Klosters-Serneus
-Klosters-Serneus
-Klosters-Serneus
-Fideris
-Valsot
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-65
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-9484
-9485
-9486
-9487
-9488
-9490
-9494
-9497
-9503
-9504
-9510
-9512
-9513
-9515
-9518
-9520
-9522
-9523
-9524
-9525
-9527
-9528
-9529
-9530
-9532
-9533
-9534
-9535
-9540
-9541
-9542
-9546
-9557
-9562
-9567
-9568
-9569
-9571
-
-Palavrain
-Fazadra
-Fraschmardin
-Schluocht
-Cadieris
-Plan da la Charbunera
-Truois
-Murtaröl
-Sulains
-Suot Duas
-Prasarinun
-Charnadüras
-Arplan
-Carrera
-La Serra
-Bugnaidas
-Walihof
-Hofer-Hütta
-Hütti
-Chadench
-Suransun
-Samest Sut
-Closiras
-Pradatsch
-God Susauna
-Pro da Peadra
-Bächer-Hütta
-Cultira Dafora
-Runtgols
-Rofna
-Tschessa Granda
-Gasslitobel
-Val digl Artegl
-Caritsch
-Boda
-Peidra Grossa
-Proschimun
-Höfli
-
-Valsot
-Klosters-Serneus
-Klosters-Serneus
-Klosters-Serneus
-Fideris
-Valsot
-Scuol
-Scuol
-Scuol
-Scuol
-Scuol
-Zernez
-Scuol
-Safiental
-Zernez
-Zernez
-Safiental
-Safiental
-Safiental
-Zernez
-Zillis-Reischen
-Zillis-Reischen
-Lohn
-S-chanf
-S-chanf
-Mathon
-Safiental
-Zillis-Reischen
-Donat
-Donat
-S-chanf
-Safiental
-Andeer
-Andeer
-Splügen
-Samedan
-Samedan
-Nufenen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-66
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-9572
-9573
-9574
-9575
-9576
-9577
-9579
-9581
-9582
-9583
-9584
-9585
-9586
-9587
-9588
-9589
-9590
-9593
-9594
-9595
-9596
-9597
-9598
-9599
-9600
-9601
-9602
-9603
-9605
-9608
-9609
-9614
-9615
-9616
-9618
-9620
-9622
-9624
-
-Chalchera
-Drosa
-San Gian
-Planca
-Blais Leda
-Giondas
-Mut
-Stavel Veder
-Anzuatsch
-Pradatsch
-Albana
-Campsut
-Sur Ragn
-Alp Platta
-Albanella
-Albanatscha
-Stettlialpa
-Zurstabüel
-Zurstabüel
-Chastè
-Zocca
-Muotta
-Buels
-La Taiäda
-Bleisacia
-Lan Pensa da Rutic
-Plaz
-Nalghen
-Palza
-Dascciun
-Castelmur
-Flin
-Brentan
-Motta
-Casnac
-Pezza d’Munt
-Urezza da Tea
-Vanal
-
-Samedan
-Surses
-Celerina/Schlarigna
-Ferrera
-Pontresina
-Surses
-Ferrera
-Ferrera
-Avers
-Surses
-Silvaplana
-Avers
-Surses
-Avers
-Silvaplana
-Silvaplana
-Avers
-Avers
-Avers
-Sils im Engadin/Segl
-Avers
-Sils im Engadin/Segl
-Sils im Engadin/Segl
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Samnaun
-Samnaun
-Samnaun
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-67
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-9625
-9626
-9627
-9628
-9629
-9630
-9631
-9633
-9634
-9635
-9636
-9638
-9643
-9653
-9654
-9656
-9664
-9669
-9678
-9681
-9682
-9688
-9700
-9705
-9706
-9707
-9708
-9711
-9713
-9715
-9720
-9728
-9735
-9753
-9754
-9761
-9768
-9769
-
-Salaaser-Wisen
-Schlüecht
-Mot Salatsch
-Börtermad
-Urezza Lischa
-Mezpra
-Ravaischa
-Holzboden
-Sunnistafel
-Compradont
-Schluchen
-Fedji
-Oberen Gadenstätt
-Ronggaletz
-Oberberg
-Clavamartsch
-Malfeis
-Bunsarsch
-Tschuggen
-Unter-Planggen
-Flersch
-Tschägi
-Saloms
-Crusch
-Pardätsch
-Spinai
-Zug
-Am Berg
-Mot
-Magnüda Sura
-Palü
-God Sinestra
-Ruina Tschanüff
-Muntnaus
-Funtanivas
-Ruinatscha
-Chastè Steinsberg
-Tarasp
-
-Samnaun
-Luzein
-Samnaun
-Luzein
-Samnaun
-Samnaun
-Samnaun
-Luzein
-Luzein
-Samnaun
-Luzein
-Luzein
-Luzein
-Luzein
-Klosters-Serneus, Küblis
-Küblis
-Küblis
-Klosters-Serneus
-Klosters-Serneus
-Klosters-Serneus
-Klosters-Serneus
-Klosters-Serneus
-Valsot
-Valsot
-Fideris
-Valsot
-Klosters-Serneus
-Klosters-Serneus
-Valsot
-Valsot
-Valsot
-Valsot
-Valsot
-Scuol
-Scuol
-Scuol
-Scuol
-Scuol
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-68
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-9771
-9775
-9780
-9781
-9784
-9788
-9789
-9790
-9798
-9800
-9804
-9805
-9806
-9809
-9811
-9812
-9814
-9815
-9816
-9817
-9819
-9822
-9826
-9827
-9828
-9830
-9832
-9834
-9835
-9837
-9838
-9840
-9841
-9844
-9845
-9848
-9850
-9852
-
-Tulaida
-Teas
-Urezzas
-Valdez
-Flanoua
-Patnal
-Lavuors
-Muraraida
-Lavin
-Nusch Dadaint
-Calörtsch
-Stn Sagliains
-Prada Bella
-Padnal
-Chaschinas
-Ils Chomps
-Plattas
-Gondas
-Umblin
-Muottas
-Muottas
-Prada d’Urezza
-Bord
-Bruschgaläschg
-Muttner Berge
-Spedlas-Vduogn
-Breitenberg
-Samest Sura
-Badér
-Girs
-Dasch
-Carols
-Davos Nodras
-Pardatsch
-Bual
-Zanal
-Chantatsch
-Alp da Stierva
-
-Scuol
-Scuol
-Zernez
-Scuol
-Scuol
-Scuol, Zernez
-Zernez
-Scuol
-Zernez
-Zernez
-Safiental
-Zernez
-Zernez
-Zernez
-Zernez
-Scuol
-Zernez
-Zernez
-Zernez
-Zernez
-Zernez
-Zernez
-Safiental
-Safiental
-Mutten
-Zernez
-Zillis-Reischen
-Zillis-Reischen
-Zillis-Reischen
-Zillis-Reischen
-Lohn
-Albula/Alvra
-Lohn
-Lohn
-Lohn
-Zillis-Reischen
-Donat, Lohn
-Albula/Alvra
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-69
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-9853
-9857
-9858
-9864
-9870
-9872
-9873
-9876
-9877
-9881
-9883
-9885
-9886
-9887
-9890
-9898
-9899
-9900
-9901
-9904
-9909
-9910
-9912
-9917
-9918
-9924
-9925
-9928
-9929
-9930
-9931
-9934
-9941
-
-Mulagn
-Spegna Lunga
-God Nandet
-Valvins
-Teals
-Giavaragns
-Tgoms
-Salvez
-Valleglia
-Cultiras
-Bot Git
-Donath
-Scarvens
-Platta
-Casti
-Cuolm da Pignia
-Promischur
-Crasta
-Promigilli
-Quadrellas
-Spinas
-Gravulesch
-Seeberge
-Igl Tufs
-Gadastatt
-Unter den Bender
-Drigadma
-Eggschi
-Mittelegga
-Bruucheggen
-Brunst
-Treuabärg
-Cristolais
-
-9942
-9943
-9946
-9947
-
-Pale Radonda
-Crap Marsch
-Saruels
-Tgacrest
-
-Lohn, Mathon
-2010
-Zillis-Reischen
-2010
-S-chanf
-2010
-Donat
-2010
-Zillis-Reischen
-2010
-Mathon
-2010
-Mathon
-2010
-Mathon
-2010
-Donat
-2010
-Donat
-2010
-Donat
-2010
-Donat
-2010
-Casti-Wergenstein
-2010
-Casti-Wergenstein
-2010
-Casti-Wergenstein
-2010
-Andeer
-2010
-Andeer
-2010
-Zuoz
-2010
-Andeer
-2010
-Zuoz
-2010
-Madulain
-2010
-La Punt-Chamues-ch
-2010
-Andeer, Sufers
-2010
-Ferrera
-2010
-Splügen
-2010
-Splügen
-2010
-Nufenen
-2010
-Nufenen
-2010
-Nufenen
-2010
-Nufenen
-2010
-Nufenen
-2010
-Hinterrhein
-2010
-Celerina/Schlarigna, Same- 2010
-dan
-Surses
-2010
-Surses
-2010
-Celerina/Schlarigna
-2010
-Surses
-2010
-
-70
-
-Aufnahme Revisionen
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-9951
-9953
-9954
-9961
-9965
-9970
-9976
-9978
-9981
-9983
-9986
-9987
-9988
-9990
-9994
-9996
-9999
-11003
-11004
-11005
-11006
-11007
-11008
-11013
-11021
-11023
-11028
-11030
-11037
-11039
-11046
-11047
-11053
-11055
-11057
-11058
-11060
-11061
-
-Botta Sassella
-Foppa
-Stgavatsch
-Avers
-Mottas
-Pfrunt
-Plaun dal Sel
-Curtins
-L’Äla
-Pisnana
-Bleis
-Roticcio
-Cant
-Durbegia
-Creista
-Muntac
-Duegn
-Unterm Stein
-Im Berg
-Stellitobel
-Listboden
-Inneren Bleisa
-Flies
-Meierhof
-Zianos
-Ober Pirigen
-Pirigen
-Maladers
-Seewer Berg
-Tewald
-Büschalp
-Runcalier
-Strelaberg
-Chämpfenwald
-Mederger Witi
-Valtschamela
-Haupt
-Ufem Joch
-
-Celerina/Schlarigna
-Ferrera
-Ferrera
-Avers
-Surses
-Avers
-Sils im Engadin/Segl
-Sils im Engadin/Segl
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Bregaglia
-Arosa
-Arosa
-Arosa
-Arosa
-Arosa
-Maladers
-Arosa
-Arosa
-Arosa
-Arosa
-Maladers
-Davos
-Arosa
-Davos
-Churwalden
-Davos
-Davos
-Arosa
-Churwalden
-Churwalden
-Churwalden
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-71
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-11062
-11063
-11064
-11065
-11066
-11068
-11071
-11074
-11075
-11076
-11077
-11078
-11079
-11080
-11081
-11083
-11086
-11088
-11089
-11092
-11093
-11097
-11098
-11099
-11100
-11104
-11108
-11110
-11115
-11118
-11120
-11122
-11126
-11127
-11129
-11130
-11131
-11137
-
-Ufem Joch
-Am Berg
-Foppa
-Brüggigerberg
-Meni
-Schäratannen
-Mättjen
-Innerberg
-Gämpimeder
-Witibergmeder
-Sältenüeb
-Tällimeder
-Glaris
-Rieberalp
-Barietta
-Plaun Maria
-Weng
-Munt da la Bescha
-Plaun da l’Aua
-Lü Daint
-Döss dal Schübel
-La Crusch
-Plaunpaschun
-Alp
-Platte
-Parsenn
-Bleisstein
-Falgginis
-Fondei
-Fondei
-Bargs
-Liggboden
-Pardäls
-Vascrestis
-Alat
-Sapün
-Alpwisli
-In den Stöcken
-
-Churwalden
-Davos
-Churwalden
-Churwalden
-Churwalden
-Davos
-Davos
-Churwalden
-Davos
-Davos
-Davos
-Davos
-Davos
-Davos
-Cazis
-Lumnezia
-Davos
-Val Müstair
-Val Müstair
-Val Müstair
-Val Müstair
-Val Müstair
-Val Müstair
-Sils im Engadin/Segl
-Arosa
-Davos
-Arosa
-Maladers
-Arosa
-Arosa
-Maladers
-Arosa
-Maladers
-Arosa
-Arosa
-Arosa
-Davos
-Davos
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-72
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-11138
-11139
-11143
-11144
-11145
-11146
-11147
-11148
-11150
-11151
-11156
-11157
-11160
-11163
-11166
-11167
-11171
-11172
-11173
-11174
-11187
-
-Palüda
-Pfaffenbarga
-Balveins
-Leibachmeder
-Linaus
-Saloms
-Breit Zug
-Linaus
-Sogn Murezi
-Serenera
-Plaun Chamonas
-Chasuras
-Terza
-Costas
-Costeras
-Ob den Bender
-Wang
-Holz
-Cha Noschas
-Pra Vegl
-Funtauna Naira
-
-Davos
-Churwalden
-Cazis
-Davos
-Lumnezia
-Cazis
-Davos
-Lumnezia
-Lumnezia
-Lumnezia
-Val Müstair
-Val Müstair
-Val Müstair
-Val Müstair
-Val Müstair
-Splügen
-Hinterrhein
-Fläsch
-Valsot
-Valsot
-La Punt-Chamues-ch
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Biberstein
-Küttigen
-Küttigen
-Küttigen
-Erlinsbach
-Erlinsbach
-Sarmenstorf
-Reinach
-Klingnau
-Mettauertal
-Mettauertal
-Mettauertal
-Villigen
-Endingen
-Zeiningen
-Mettauertal
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Kanton Aargau
-4502
-4503
-4510
-4513
-4516
-4522
-4523
-4524
-4529
-4530
-4531
-4532
-4539
-4540
-4541
-4542
-
-Gmeirüti
-Acheberg
-Brunneberg
-Acheberg
-Egg
-Egg
-Langenmoos
-Rossweid
-Hönger
-Steigrüti
-Bauertacher
-Müsler
-Nassberg
-Hörndlihau
-Altenberg
-Hasenberg
-
-73
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-4543
-4544
-4545
-4546
-4548
-4551
-4554
-4555
-4556
-4557
-4560
-4562
-4564
-4565
-4566
-4567
-4569
-4573
-4574
-4575
-4579
-4580
-4581
-4583
-4584
-4585
-4586
-4589
-4592
-4593
-4595
-4596
-4599
-4600
-4601
-4602
-4603
-4604
-
-Eikerberg
-Hämmenägerten
-Schemel
-Schlatt
-Stroppel
-Rüteli
-Ärfematt
-Rieden
-Wigarten
-Geissberg
-Sarbe
-Bernau
-Herrenmatt
-Barmelweid
-Egghübel
-Buhalden
-Zetzwil
-Altrüti
-Chilhalde
-Ritterhalde
-Chänebüel
-Eichhalden
-Besseberg
-Nassbergegg
-Besseberg
-Laubberg
-Rotberg
-Unterboden
-Gugeli
-Bützerberg
-Chürzi
-Laubberg
-Bernet
-Bürersteig
-Unterem Berg
-Chatzehalde
-Hüslimatt
-Schlossberg
-
-Obermumpf
-Remigen
-Elfingen
-Untersiggenthal
-Untersiggenthal
-Untersiggenthal
-Wegenstetten
-Ehrendingen
-Wittnau
-Ennetbaden
-Herznach
-Wettingen
-Küttigen
-Erlinsbach
-Küttigen
-Biberstein
-Gontenschwil, Zetzwil
-Mettauertal
-Mettauertal
-Mettauertal
-Böttstein
-Böttstein
-Mandach, Mettauertal
-Villigen
-Mandach
-Gansingen
-Villigen
-Villigen
-Mettauertal
-Laufenburg
-Obermumpf
-Gansingen
-Zeiningen
-Remigen
-Obermumpf
-Zuzgen
-Oeschgen
-Villigen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-74
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-4609
-4610
-4612
-4614
-4615
-4617
-4618
-4620
-4621
-4622
-4623
-4624
-4625
-4628
-4630
-4631
-4632
-4634
-4635
-4636
-4639
-4640
-4642
-4643
-4644
-4645
-4646
-4647
-4650
-4651
-4652
-4654
-4655
-4657
-4659
-4660
-4661
-4664
-
-Grossmatt
-Walledal
-Zelg
-Zelg
-Schönenbüel
-Wolftel
-Langenacher
-Hessenberg
-Nätteberg
-Ruge
-Chrendel
-Chrendel
-Breiten
-Winterholde
-Altenberg
-Lören
-Reben
-Schihalden
-Buessberg
-Schihalden
-Steindler
-Chripfe
-Chneublet
-Ämet
-Eiteberg
-Üselmatt
-Rohregg
-Unterem Hag
-Herzberg
-Staffelegg
-Chli Wolf
-Halden
-Ängi
-Luegeten
-Chüerüti
-Staltenmatt
-Buhalde
-Cholgrueben
-
-Villigen
-Zuzgen
-Hellikon
-Hellikon
-Schupfart
-Hornussen
-Hornussen
-Bözen, Effingen
-Bözen, Effingen
-Effingen
-Riniken
-Riniken
-Wittnau
-Wittnau
-Effingen
-Ueken
-Bözberg
-Villnachern
-Wettingen
-Villnachern
-Wittnau
-Zeihen
-Schinznach
-Densbüren
-Lupfig
-Densbüren
-Densbüren
-Thalheim
-Densbüren
-Densbüren
-Küttigen
-Auenstein
-Auenstein
-Küttigen
-Küttigen
-Erlinsbach
-Biberstein
-Biberstein
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-75
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-4667
-4669
-4671
-4675
-4677
-4680
-4681
-4684
-4689
-4694
-4695
-4697
-4706
-4707
-4719
-4724
-4728
-4730
-4733
-4737
-4740
-4745
-4746
-
-Wermet
-Unteri Au
-Ämmeribuck
-Gugli
-Rüti
-Eich
-Rüti
-Hännen
-Chessler
-Weid
-Rüdle
-Rüdlehöf
-Pilgerhöf
-Hellmatt
-Homberg
-Eggenrain
-Lindebode
-Strihe
-Ufem Rain
-Eichlenen
-Hundruggen
-Tannenhof
-Chessler
-
-Leibstadt
-Klingnau
-Döttingen
-Gansingen
-Villigen
-Hellikon
-Hornussen
-Wittnau
-Villnachern
-Densbüren
-Densbüren
-Densbüren
-Oberhof
-Thalheim
-Auenstein
-Zuzgen
-Densbüren
-Oberhof
-Thalheim
-Biberstein
-Bözberg
-Möhlin
-Villnachern
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Berlingen
-Weinfelden
-Frauenfeld
-Schlatt
-Weinfelden
-Bichelsee-Balterswil
-Stettfurt
-Herdern
-Warth-Weiningen
-Fischingen
-Fischingen
-Lommis
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Kanton Thurgau
-2003
-2004
-2005
-2008
-2009
-2011
-2015
-2016
-2017
-2019
-2022
-2024
-
-76
-
-Funkeblatz
-Hindere-Bärg
-Loo
-Schelmebüel
-Weierste
-Chabishaupt
-Stettfurt
-Spottebärg
-Sandbüel
-Meiersbode
-Tanebööl
-Loch
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Maggia
-Acquarossa
-Centovalli
-Airolo
-Blenio
-Blenio
-Blenio
-Blenio
-Airolo
-Airolo
-Bedretto
-Faido
-Blenio
-Faido
-Acquarossa
-Faido
-Acquarossa
-Acquarossa
-Acquarossa
-Faido
-Personico
-Brione (Verzasca)
-Onsernone
-Monteceneri
-Capriasca
-Lugano
-Alto Malcantone
-Lugano
-Arogno
-Arogno
-Arogno
-Rovio
-Blenio
-Blenio
-Airolo
-Airolo
-Blenio
-
-2017
-2017
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Kanton Tessin
-1394
-1400
-1401
-1402
-1403
-1404
-1405
-1407
-1408
-1409
-1410
-1411
-1412
-1416
-1418
-1419
-1420
-1423
-1425
-1426
-1430
-1433
-1436
-1451
-1454
-1455
-1456
-1457
-1459
-1460
-1462
-1463
-1465
-1467
-1471
-1472
-1473
-
-Da l’Ovi
-Sul Sasso
-Lionza
-Bolla
-Preda di Ganosa
-Fornéi
-Ronchetto
-Camperio
-M. di Vento
-Soz
-Orello
-Predèlp
-Pianezza
-Bidré
-Ticiall
-Tortengo
-Ponto Valentino
-S. Carlo di Negrentino
-Campiroi
-Doro
-Bedrin
-Brione
-Monte
-Canedo
-Canscei
-Colla
-Fescoggia
-Rovadé
-S. Evasio
-Pinca Zuccone
-Berretta
-Lunghi
-Orsàira di Fuori
-Töira
-Cassina
-Croce
-Campra di Qua
-
-2017
-
-2017
-
-2017
-2017
-
-2017
-
-2017
-
-2017
-2017
-2017
-
-2017
-2017
-
-77
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1474
-1476
-1477
-1484
-1486
-1487
-1489
-1491
-1493
-1495
-1498
-1507
-1508
-1511
-1512
-1514
-1515
-1516
-1517
-1521
-1525
-1528
-1531
-1532
-1537
-1538
-1543
-1544
-1548
-1550
-1551
-1553
-1573
-1574
-1582
-1585
-1591
-1594
-
-Fontana
-Soria Sopra
-Nostengo
-Rossinengo
-Gorda di Sotto
-Gorda di Sopra
-Chingéi
-Premesti
-Trascis
-San Lorenzo
-Suréi
-Ciossera
-Ca del Cucco
-Tros
-Pianzei
-Solgone
-Tasbèi
-Tücc nev
-Grotti di Loderio
-Iragna
-Aurigeno
-Torbeccio
-Prou
-Cortone
-Monte di Comino
-Melera
-Carena
-Monte di Comino
-Sasséll
-Castra
-Arogno
-A. Vicania
-Ex Aeroporto
-Guasto
-Acquacalda
-Cassin
-Denti della Vecchia
-Monte Caslano
-
-Airolo
-Bedretto
-Bedretto
-Faido
-Blenio
-Blenio
-Faido
-Acquarossa
-Acquarossa
-Faido
-Acquarossa
-Acquarossa
-Serravalle
-Serravalle
-Serravalle
-Biasca
-Serravalle
-Biasca
-Biasca
-Iragna
-Maggia
-Maggia
-Onsernone
-Onsernone
-Centovalli
-Sant’Antonio
-Sant Antonio
-Centovalli
-Ronco sopra Ascona
-Lugano
-Arogno
-Vico Morcote
-Ascona
-Breggia
-Blenio
-Faido
-Lugano
-Caslano
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2010
-2010
-2010
-2010
-2010
-
-78
-
-2017
-
-2017
-
-2017
-2017
-2017
-
-2017
-2017
-2017
-2017
-2017
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1598
-1599
-1600
-1601
-1603
-1605
-1606
-1608
-1610
-1612
-1613
-1614
-1615
-1616
-1623
-1624
-1634
-1636
-1637
-1638
-1639
-1640
-1642
-1644
-1645
-1646
-1648
-1650
-1652
-1654
-1655
-1656
-1657
-1660
-1665
-1666
-1667
-1669
-
-Monte Generoso
-Corengiole
-Scudellate
-Segoletto
-Roncapiano
-Piancabella
-Dosso d’Arla
-Monte San Giorgio
-Croce
-Sassi
-Poncione d’Arzo
-Loasa
-Perfetta
-Caviano
-Roncaccio
-Peregai
-Pianspessa
-Pree
-Meride
-Roncaia
-Grotto del Lauro
-Pianche
-Coleta
-Ronco
-Liràn
-Grumascòi
-S. Giorgio
-Margonègia
-Selna
-Prato di Ce
-Cima del Bosco
-Busnengo
-Deggio
-Pradóir
-Monte di Cima
-Gropp
-Gerre
-Andirö
-
-Melano, Rovio
-2010
-Breggia
-2010
-Breggia
-2010
-Breggia
-2010
-Breggia
-2010
-Breggia
-2010
-Breggia
-2010
-Mendrisio
-2010
-Breggia
-2010
-Castel San Pietro
-2010
-Mendrisio
-2010
-Breggia
-2010
-Mendrisio
-2010
-Castel San Pietro
-2010
-Breggia
-2010
-Breggia
-2010
-Breggia
-2010
-Mendrisio
-2010
-Mendrisio
-2010
-Castel San Pietro
-2010
-Castel San Pietro
-2010
-Blenio
-2010
-Onsernone
-2010
-Quinto
-2010
-Quinto
-2010
-Blenio
-2010
-Acquarossa
-2010
-Lavizzara
-2010
-Centovalli
-2010
-Airolo
-2010
-Airolo
-2010
-Quinto
-2010
-Quinto
-2010
-Blenio
-2010
-Lavizzara
-2010
-Terre di Pedemonte
-2010
-Losone, Terre di Pedemonte 2010
-Blenio
-2010
-
-2017
-2017
-
-2017
-2017
-
-2017
-2017
-
-2017
-
-79
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1673
-1674
-1675
-1676
-1677
-1680
-1681
-1682
-1685
-1689
-1690
-1692
-1693
-
-Sasso Guidà
-Travorno Maggiore
-Biscia
-Trivelli
-San Salvatore
-Redonda
-Galbis
-Cima di Fojorina
-Posép
-Croce Portera
-Marzanéi
-Anvéuda
-M. Tamaro
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-1694
-1695
-1696
-1697
-1698
-
-Camoghè
-Casone
-Pizzo Leone
-Gaggio
-Alpe Pianascio
-
-Sant’Antonio
-Ponte Capriasca
-Sant’Antonio
-Lugano
-Lugano, Melide, Paradiso
-Gudo
-Monte Carasso, Sementina
-Lugano
-Blenio
-Blenio
-Blenio
-Blenio
-Mezzovico-Vira, Monteceneri
-Quinto
-Lavizzara
-Brissago
-Cevio
-Lavizzara
-
-6002
-6005
-6006
-6009
-6011
-6014
-6015
-6024
-6026
-6027
-6029
-6030
-6031
-6034
-6042
-6046
-6047
-6052
-
-Cht du Grand Essert
-Pièce à Neveu
-Pièce aux Reymond
-Pièce aux Reymond
-Grands Crosets Dessous
-La Perrause
-Petites Chaumilles
-Sèche des Amburnex
-La Baronne
-Les Amburnex
-Pré aux Veaux
-Les Begnines
-Mont Sâla
-La Bullatonne Dessous
-La Pidouse
-La Première
-Les Preisettes
-Chaux Commun
-
-L’Abbaye
-L’Abbaye
-L’Abbaye
-L’Abbaye
-Le Chenit
-Le Chenit
-Le Chenit
-Le Chenit
-Provence
-Le Chenit
-Bassins, Le Chenit
-Arzier-Le Muids
-Arzier-Le Muids
-Bullet
-Tévenon
-Ormont-Dessus
-Fontaines-sur-Grandson
-Bex
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-2010
-2010
-2010
-2010
-2017
-
-Kanton Waadt
-
-80
-
-2017
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-6054
-6055
-6057
-6059
-6061
-6062
-6063
-6064
-6066
-6068
-6070
-6072
-6073
-6074
-6075
-6077
-6078
-6079
-6081
-6082
-6083
-6084
-6086
-6087
-6088
-6091
-6092
-6093
-6095
-6096
-6099
-6101
-6105
-6106
-6111
-6112
-6113
-6114
-
-Col des Etroits
-Les Illars
-Les Etroits
-Champ de Gryonne
-Le Chasseron
-Crêt des Gouilles
-Le Botsa
-Les Chaux
-Montérel
-Les Larzettes
-Chaudet
-La Chaux
-Mont de la Maya
-Combe du Luissel
-La Marnèche
-Petites Roches
-Chaudet
-Longevaux
-Orgevaux
-L’Ecuale
-Chaux Ronde
-Marche de Retaud
-Marnex d’en Haut
-Les Cernets Dessous
-Dru aux Boyards
-La Calame
-Le Vey
-Le Cochet
-Mayen
-L’Abert
-Ste-Croix
-Euzanne
-Joux d’Aï
-La Motte
-Sonna
-Rochers de Naye
-Planachaux
-Planex Dessous
-
-Sainte-Croix
-2010
-Bullet, Fiez
-2010
-Bex
-2010
-Gryon
-2010
-Bullet
-2010
-Bullet
-2010
-Bex
-2010
-Ormont-Dessous
-2010
-Villeneuve
-2010
-Bex
-2010
-Ormont-Dessous
-2010
-Ollon
-2010
-Sainte-Croix
-2010
-Leysin
-2010
-Ormont-Dessus
-2010
-Bullet
-2010
-Ormont-Dessous
-2010
-Villeneuve
-2010
-Ormont-Dessus
-2010
-Ormont-Dessous
-2010
-Ollon
-2010
-Ormont-Dessus
-2010
-Ormont-Dessus
-2010
-Bullet
-2010
-Bex
-2010
-Fontaines-sur-Grandson
-2010
-Ormont-Dessus
-2010
-Sainte-Croix
-2010
-Leysin
-2010
-Ormont-Dessous
-2010
-Sainte-Croix
-2010
-Bex
-2010
-Leysin
-2010
-Bex
-2010
-Ormont-Dessous
-2010
-Villeneuve
-2010
-Château-d’Oex
-2010
-Château-d’Oex, Rougemont 2010
-
-2012
-
-2012
-
-81
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-6115
-6116
-6117
-6118
-6119
-6120
-6122
-6126
-6127
-6128
-6129
-6130
-6132
-6133
-6134
-6135
-6136
-6137
-6138
-6139
-6140
-6143
-6149
-6150
-6151
-6152
-6153
-6154
-6155
-6156
-6158
-6159
-6160
-6161
-6162
-6163
-6164
-6165
-
-Rougemont
-Les Fenils
-Dent de Corjon
-Derrière Forcle
-Paray Dorénaz
-Mont Dessous
-Le Linderrey
-Le Lévanchy
-Les Planards
-Prélan
-Ruble
-Sassalas d’en Bas
-Le Chalotet
-L’Orgeolet
-Les Chenolettes
-Dent des Bimis
-La Videman Dessus
-Les Rayes
-La Chanette d’en Haut
-Veyges
-La Boule de Gomme
-La Forcla
-L’Etivaz
-Mont Derrière
-Sous Jable
-Les Joux
-Les Combettes
-Petites Sauges
-Vers Cort
-Le Pendant
-Sur Pra
-La Laissy
-La Randonnaire
-Les Riz
-Paray Dorénaz
-Plan de l’Etalle
-Les Posses
-Combette
-
-Rougemont
-2010
-Château-d’Oex, Rossinière 2010
-Rossinière
-2010
-Château-d’Oex
-2010
-Château-d’Oex
-2010
-Rossinière
-2010
-Château-d’Oex
-2010
-Rossinière
-2010
-Rossinière
-2010
-Leysin
-2010
-Rougemont
-2010
-Rougemont
-2010
-Château-d’Oex
-2010
-Bex
-2010
-Château-d’Oex
-2010
-Rougemont
-2010
-Château-d’Oex, Rougemont 2010
-Rougemont
-2010
-Château-d’Oex
-2010
-Leysin
-2010
-Leysin
-2010
-Rougemont
-2010
-Château-d’Oex
-2010
-Rossinière
-2010
-Château-d’Oex
-2010
-Corbeyrier
-2010
-Château-d’Oex
-2010
-Rougemont
-2010
-Corbeyrier
-2010
-Rossinière
-2010
-Château-d’Oex
-2010
-Château-d’Oex
-2010
-Rougemont
-2010
-Rossinière
-2010
-Château-d’Oex
-2010
-Château-d’Oex
-2010
-Bex, Gryon
-2010
-Rougemont
-2010
-
-82
-
-Aufnahme Revisionen
-
-2012
-
-2012/17
-
-2012
-
-2012/17
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-6166
-6167
-6168
-6169
-6170
-6175
-6176
-6177
-6178
-6179
-6181
-6182
-6185
-6188
-6189
-6190
-6195
-6198
-6199
-6203
-6204
-6205
-6209
-6210
-6217
-6221
-6223
-6230
-6232
-6238
-6241
-6242
-6243
-6245
-6250
-6252
-6253
-6261
-
-Petit Jable
-Au Devin
-Plans Claude
-Sassalas d’en Haut
-Les Ecoumaudaux
-Le Van
-Le Praude
-La Montagnette
-Sisounette
-Crête d’Auliens
-Paray Charbon
-Pâquier Martin
-La Ville
-Fin de Juret
-Grands Craux
-Les Combes du Milieu
-La Molaire
-La Loune
-Tête du Lévanchy
-Pâquier Burnier
-Vers la Doey
-Le Boura
-Le Marais
-Drapel
-Les Combettes
-Vuargny Dessus
-Velard
-Le Bouet
-Pra Sautier
-Les Torneresses
-Rabou
-La Pontie
-La Saussa
-Les Planards
-Entremouille
-Combe Robert
-Plan d’Essert
-Les Chargiaux
-
-Château-d’Oex
-Rossinière
-Rossinière
-Rougemont
-Rougemont
-Château-d’Oex
-Château-d’Oex
-Château-d’Oex
-Rougemont
-Ollon
-Château-d’Oex
-Château-d’Oex
-Ormont-Dessous
-Ollon
-Rougemont
-Ollon
-Château-d’Oex
-Château-d’Oex
-Château-d’Oex
-Rossinière
-Corbeyrier
-Château-d’Oex
-Ollon
-Aigle, Leysin
-Ollon
-Ormont-Dessous
-Leysin
-Ollon
-Ollon
-Bex
-Gryon
-Ollon
-Rougemont
-Château-d’Oex
-Gryon
-Ollon
-Ollon
-Château-d’Oex
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2012/17
-
-2017
-
-2012
-
-2017
-2012/17
-
-2012
-2012
-2012
-2012
-
-2012
-2012
-
-83
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-6262
-6267
-6279
-6280
-6281
-6284
-6285
-6289
-6291
-6297
-6304
-6305
-6306
-6307
-
-Le Flonzaley
-Huémoz
-Genièvre
-La Combe
-Gotale
-Ponty
-Les Afforets
-Eslex
-Crêt à Tavez
-Ponty
-Goy
-Saurin
-Sur Champagne
-Mont Tendre
-
-6308
-6310
-6311
-6312
-6313
-6314
-6315
-6316
-6317
-6321
-6322
-6323
-6324
-6326
-6329
-6330
-6331
-6333
-6334
-6335
-6336
-6337
-6338
-84
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Puidoux
-2010
-Ollon
-2010
-Bex
-2010
-Bex
-2010
-Villeneuve
-2010
-Leysin
-2010
-Aigle
-2010
-Lavey-Morcles
-2010
-Ollon
-2010
-Aigle, Leysin
-2010
-Puidoux
-2010
-Aigle
-2010
-Bière
-2010
-Berolle, L’Abbaye, Montri- 2010
-cher
-La Dôle
-Chéserex, Gingins, La Rippe2010
-L’Arzière
-Arzier-Le Muids
-2010
-Creux d’Enfer
-Bière, Le Chenit
-2010
-Les Râpes
-Berolle, Mollens
-2010
-Chassagne
-Bonvillars, Onnens
-2010
-Pré de l’Haut Dessous
-L’Abbaye, L’Isle
-2010
-Roche Perrause
-Mollens, Montricher
-2010
-Le Noirmont
-Arzier-Le Muids
-2010
-Col de Jaman
-Montreux
-2010
-Pré Magnin
-Mont-la-Ville
-2010
-Les Croisettes
-L’Abbaye
-2010
-Sous la Roche
-Gimel
-2010
-Petit Cunay
-Bière
-2010
-Chalet Neuf du Mont TendreMontricher
-2010
-Le Suchet
-Baulmes, Rances
-2010
-Dent de Vaulion
-Vaulion
-2010
-Bois de Chênes
-Arzier-Le Muids, Coinsins, 2010
-Genolier, Vich
-L’Etang
-Le Lieu
-2010
-Rochey
-Premier
-2010
-Plaine à Gallay
-Arzier-Le Muids
-2010
-Potraux
-La Rippe
-2010
-Sapelet Dessous
-L’Abbaye
-2010
-Combe du Faoug
-La Rippe
-2010
-
-2017
-2012
-
-2017
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-6340
-6343
-6345
-6346
-6347
-6348
-6349
-6350
-
-Druchaux
-Berolle
-Berge de la Broye
-Lucens, Moudon
-La Thomassette
-Le Chenit
-Grand Essert du Vent
-L’Abbaye
-Sonloup
-Montreux
-Le Planet
-Bassins
-Bugnaux
-Essertines-sur-Rolle
-Chalet du Crêt à Chatron
-Le Lieu
-Vieux
-Les Plainoz
-Le Lieu
-Le Rosset
-Saint-Cergue
-La Fréterette
-Arzier-Le Muids
-Vernant
-Mont-la-Ville
-Sur le Mont
-Orny
-Les Envers
-Sainte-Croix
-La Sauge
-Vaulion
-Mondion
-Bassins
-Les Esserts
-Le Lieu
-Les Bioles
-Arzier-Le Muids
-Communs du Haut des Prés Le Lieu
-Pré aux Biches
-Bière
-Gare de Vallorbe
-Vallorbe
-Gare de Vallorbe
-Vallorbe
-Pralioux Dessous
-Vallorbe
-Champs Neufs
-Corsier-sur-Vevey
-Lally
-Blonay
-Prés de Joux
-Marchissy
-Volaille
-Saint-Livres
-Le Crotet
-Bourg-en-Lavaux
-Le Risel
-Montricher
-Le Chaney
-Novalles, Vugelles-La
-Mothe
-Crêt de Grison
-Bassins
-La Dunanche
-Bassins
-Vieille Morte
-Les Clées
-Les Orgères
-Arzier-Le Muids
-Pré de Denens
-Le Chenit
-Font. Froide
-Le Chenit
-La Coche
-L’Abbaye
-
-6351
-6352
-6356
-6357
-6358
-6359
-6360
-6361
-6362
-6363
-6364
-6365
-6366
-6367
-6368
-6369
-6370
-6371
-6373
-6374
-6375
-6376
-6377
-6378
-6379
-6380
-6381
-6382
-6383
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2012
-
-2017
-2012
-
-2012
-2012
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-85
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-6385
-6386
-6388
-6391
-6393
-6394
-6395
-6396
-6397
-6398
-6399
-6403
-6406
-6407
-6408
-6410
-6411
-6412
-6415
-
-Combe Aubert
-Les Maisons Doubles
-La Biole
-Romainmôtier
-Pré Nouveau
-Le Molaret
-Les Vidies
-Derrière Forel
-Lucens
-Les Baumettes
-L’Aouille
-Cht de la Dôle
-Grands Esserts
-Pré de Ballens
-Pralioux Dessous
-Bugnonet
-Pré de Rolle
-Villas Prangins
-Cht du Communal de
-l’Abbaye
-Arruffens
-Arruffens
-Prévondavaux
-
-Premier
-Mont-la-Ville
-L’Abbaye
-Romainmôtier-Envy
-Arzier-Le Muids
-Bassins
-Mont-sur-Rolle
-Bretonnières
-Lucens
-Bassins
-L’Abbaye
-La Rippe
-Vaulion
-Berolle
-Vallorbe
-Longirod
-Saint-George
-Gland
-L’Abbaye
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Montricher
-Montricher
-Chevilly, La Chaux (Cossonay)
-Ollon
-Champvent
-Gimel, Saint-George
-Puidoux
-Bourg-en-Lavaux
-Essertines-sur-Rolle
-Le Lieu
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Montreux
-L’Isle
-Le Vaud
-Mont-sur-Rolle
-Cuarny
-Arzier-Le Muids
-Baulmes
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-6416
-6417
-6418
-6419
-6421
-6422
-6423
-6425
-6427
-6429
-6431
-6432
-6433
-6434
-6435
-6439
-6440
-86
-
-St-Triphon
-Motte
-Pierre Sanche
-Publoz
-Les Auges
-Les Côtes
-Chalet du Crêt à Chatron
-Neuf
-Les Avants
-La Biole
-Volota
-Mont Dessus
-Montéla
-Petite Enne
-L’Aiguillon
-
-2012
-
-2017
-
-2017
-2012/17
-2017
-2017
-
-2012/17
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-6442
-6444
-6445
-6446
-6447
-6448
-6450
-6451
-6453
-6458
-6459
-6460
-6462
-
-Le Levant
-Grand Puits
-Le Moulin
-Le Sasselet
-Combe au Roc
-Les Grassillières
-La Tiole
-Le Château de Ste-Croix
-Baule
-La Palud
-Vy de Vugelles
-Le Signal
-Les Vaux
-
-6464
-6466
-6467
-6470
-6471
-6472
-6474
-6476
-6479
-6480
-6484
-6485
-6486
-6488
-6490
-
-La Daille
-Bucley
-La Rochette
-Les Chaux
-Les Bordes
-Sur Pévraz
-Moille Saulaz
-La Vaux
-Villard
-Haut de Baume
-Les Rochettes
-Valeyres-sous-Montagny
-Le Marais
-Le Guenéflin
-Les Piauliauses
-
-6491
-6492
-6494
-6495
-6506
-6509
-6510
-6513
-6519
-
-Nidau
-Venchellez
-Salauroz
-Les Linardes
-Les Vernes
-Le Lanciau
-Fenil
-Chemin d’Aubonne
-Les Vaux
-
-Le Lieu
-2010
-Le Lieu
-2010
-Novalles
-2010
-Mont-la-Ville
-2010
-Arzier-Le Muids
-2010
-Fontaines-sur-Grandson
-2010
-Lignerolle
-2010
-Sainte-Croix
-2010
-Mont-la-Ville
-2010
-Montreux
-2010
-Bullet
-2010
-Cossonay
-2010
-Fiez, Fontaines-sur2010
-Grandson
-Bretonnières
-2010
-La Rippe
-2010
-Bonvillars
-2010
-Corsier-sur-Vevey
-2010
-Arnex-sur-Orbe
-2010
-Eclépens, Orny
-2010
-Corsier-sur-Vevey
-2010
-Saint-Livres
-2010
-Montreux
-2010
-Pomy
-2010
-Bassins
-2010
-Valeyres-sous-Montagny
-2010
-Essertines-sur-Rolle
-2010
-Château-d’Oex
-2010
-Croy, Ferreyres, La Sarraz, 2010
-Moiry, Romainmôtier-Envy
-Vaulion
-2010
-Bassins
-2010
-Corsier-sur-Vevey
-2010
-Cossonay
-2010
-Gimel
-2010
-Bourg-en-Lavaux
-2010
-Corsier-sur-Vevey
-2010
-Dizy
-2010
-Arnex-sur-Orbe
-2010
-
-2012
-
-2012
-
-2017
-
-2012
-
-87
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-6524
-6525
-6527
-6528
-6529
-6530
-6531
-6532
-6533
-6536
-6539
-6540
-6541
-6546
-6547
-6552
-6553
-6558
-6559
-6562
-6565
-6572
-6575
-6577
-6585
-6587
-6591
-6592
-6595
-6598
-6600
-6601
-6603
-6605
-6609
-6610
-6611
-6612
-
-La Vaux
-Le Signal
-Le Mont
-Pré Defour
-Sur Crause
-Noches
-Chamblon
-La Bahyse
-La Violette
-Chermet
-Maconnex
-La Condemine
-La Scie
-Sur le Mont
-Chentres
-La Pièce
-Pré du Moulin
-Gottettes
-Le Puisoir
-Le Signal
-Sur Pévraz
-Les Eterpis
-Les Allévays
-Vuichime
-Ondallaz
-Champ Courbe
-Bois Guyot
-Les Guébettes
-Mont Proveire
-Colonie de St-Gervais
-Sur Crause
-Maconnex
-Trembley
-Champ Cherdon
-Les Bessonnes
-Bochat
-Les Râpes
-Beauregard
-
-Aubonne
-Blonay
-Puidoux
-Cossonay
-Orny
-Aigle
-Chamblon
-Bourg-en-Lavaux
-Trélex
-Moudon
-Jongny
-Coinsins
-Aubonne
-Orny
-Essertines-sur-Rolle
-Curtilles
-Montcherand
-Croy, Romainmôtier-Envy
-Orbe
-Puidoux
-Eclépens
-Gollion
-Arzier-Le Muids
-Cuarnens
-Blonay
-Pompaples
-Bière
-Eclépens, La Sarraz
-Les Clées
-La Rippe
-Pompaples
-Corsier-sur-Vevey
-Vufflens-la-Ville
-Concise
-Tévenon
-Chavornay
-Ollon
-Pompaples
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2012
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-88
-
-2012
-
-2012
-
-2017
-2012
-
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-6620
-6622
-6625
-6629
-6631
-6632
-6633
-6635
-6636
-6637
-6638
-6639
-6651
-6656
-6675
-6676
-6677
-6684
-6688
-6691
-6692
-6697
-6701
-6715
-6717
-6720
-6722
-6723
-6726
-6729
-6731
-6733
-6734
-6740
-6741
-
-Forel
-Volaille
-Grenive
-Criblet
-Chât.
-Plan
-Jugny
-Maupas
-Oulens-sur-Lucens
-Givrins
-Chât. de la Motte
-Clin. La Joy
-La Vaux
-Les Ecaravez
-La Conversion
-Moille Saulaz
-Les Chaux
-Châtel
-Sur Chaux
-Vimont
-Brochatton
-Pra Mallon
-Champ de la Croix
-Sautodoz
-Les Verraux
-La Mérine
-Tour de Gourze
-Le Lanciau
-Nant
-Longe Perche
-Les Moulins
-Roc à l’Ours
-Col de la Croix
-La Crause
-Bois de la Glaive
-
-Clarmont, Echichens
-2010
-Saint-Livres
-2010
-Corsier-sur-Vevey
-2010
-Ollon
-2010
-Bioley-Magnoux
-2010
-Aubonne
-2010
-Arnex-sur-Orbe
-2010
-Lucens
-2010
-Lucens
-2010
-Givrins
-2010
-Ecublens
-2010
-Genolier
-2010
-Arnex-sur-Orbe, Pompaples 2010
-Belmont-sur-Lausanne
-2010
-Pully
-2010
-Corsier-sur-Vevey
-2010
-Corsier-sur-Vevey
-2010
-Essertines-sur-Rolle
-2017
-Eclépens
-2010
-Vufflens-la-Ville
-2010
-Croy
-2010
-Lucens
-2010
-Villars-le-Comte
-2010
-Villeneuve
-2010
-Montreux
-2010
-Gryon
-2012
-Bourg-en-Lavaux
-2012
-Bourg-en-Lavaux
-2012
-Corsier-sur-Vevey
-2012
-Ollon
-2012
-Ollon
-2012
-Ollon
-2012
-Ollon
-2012
-Puidoux
-2017
-Ollon
-2017
-
-2012
-
-2017
-2017
-
-Kanton Wallis
-7003
-7005
-
-Suen-Trogne
-La Crêta
-
-Saint-Martin
-Mont-Noble
-
-2010
-2010
-
-2017
-
-89
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-7006
-7007
-7015
-7016
-7018
-7021
-7022
-7023
-7024
-7026
-7029
-7030
-7031
-7033
-7034
-7035
-7039
-7040
-
-La Daille
-Fontany
-Tatz
-Erschmatt
-Milachra
-Warbfliewildi
-Undri Senggalp
-Meigge
-Eggachra
-Ulrichen
-Gluringen
-Gerynloibina
-Chruiterre
-Riedhalte
-Turand
-Rufinu
-Biela
-Niedergesteln
-
-7042
-7046
-7047
-7049
-7050
-7051
-7054
-7057
-7058
-7060
-7063
-7064
-7065
-7066
-7068
-7069
-7071
-
-Sädol
-Gurru
-Tännji
-Mettje
-Chalchofe
-Blatt
-Chleis Bärgji
-Lengmüra
-Chumma
-Eggen
-Heidnischbiel
-Giblatt
-Stadelgufer
-Unneri Brich
-Lipbode
-Ritsche
-Chrizhubel
-
-7072
-7073
-
-Undri Bächi
-Zum Chriz
-
-Mont-Noble
-2010
-Mont-Noble
-2010
-Niedergesteln
-2010
-Gampel-Bratsch, Leuk
-2010
-Ausserberg
-2010
-Naters
-2010
-Eischoll
-2010
-Eischoll
-2010
-Eischoll
-2010
-Obergoms
-2010
-Goms
-2010
-Blatten
-2010
-Blatten
-2010
-Blatten
-2010
-Wiler (Lötschen)
-2010
-Kippel
-2010
-Niedergesteln
-2010
-Niedergesteln, Raron, Steg- 2010
-Hohtenn
-Ausserberg
-2010
-Steg-Hohtenn
-2010
-Gampel-Bratsch
-2010
-Gampel-Bratsch
-2010
-Ausserberg, Raron
-2010
-Raron
-2010
-Gampel-Bratsch
-2010
-Ausserberg, Baltschieder
-2010
-Naters
-2010
-Eggerberg
-2010
-Raron
-2010
-Ausserberg, Baltschieder
-2010
-Eggerberg
-2010
-Brig-Glis, Eggerberg, Naters 2010
-Eggerberg, Lalden
-2010
-Eggerberg, Lalden
-2010
-Ergisch, Turtmann2010
-Unterems
-Unterbäch
-2010
-Ergisch
-2010
-
-90
-
-Aufnahme Revisionen
-
-2017
-2017
-2017
-
-2017
-
-2017
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-7075
-7076
-7079
-7080
-7081
-7082
-7083
-7087
-7089
-7091
-7094
-7096
-7097
-7099
-7101
-7102
-7103
-7104
-7105
-7108
-7109
-7110
-7111
-7113
-7114
-7116
-7117
-7118
-7119
-7120
-7121
-7123
-7124
-7126
-7127
-7128
-7130
-7131
-
-Hochastler
-Windegge
-Obri Hellela
-Hasolfura
-Riedbode
-Widum
-Kapittol
-Märufälli
-Chrachilbode
-Ze Stubjine
-Burg
-Chumme
-Ritzmad
-Arbächnubel
-Chumma
-Rämi
-Obri Matte
-Mattachra
-Leiggern
-Obers Filet
-Vatseret
-Châteaunie
-Planitschat
-Pfarschong
-Mondralèche
-Alpage des Génissons
-Trämel
-Hori
-L’Aprîli
-La Comalire
-Les Caves
-Groggrü
-Biela
-Russubrunnu
-Le Samarin
-Tschanderünu
-Ravouire
-Chalais
-
-Bürchen
-Bürchen
-Zeneggen
-Zeneggen
-Zeneggen
-Zeneggen
-Visperterminen
-Zeneggen
-Visperterminen
-Stalden
-Goms
-Blatten
-Blatten
-Wiler (Lötschen)
-Ferden
-Naters
-Gampel-Bratsch
-Niedergesteln
-Ausserberg
-Bettmeralp
-Icogne
-Crans-Montana
-Varen
-Varen
-Icogne
-Crans-Montana
-Naters
-Naters
-Crans-Montana
-Icogne
-Crans-Montana
-Salgesch
-Ried-Brig, Termen
-Varen
-Ayent
-Salgesch
-Veyras
-Sierre
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-
-2017
-
-91
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-7133
-7136
-7139
-7140
-7141
-7144
-7145
-7147
-7149
-7150
-7151
-7153
-7154
-7155
-7157
-7158
-7159
-7160
-7162
-7164
-7165
-7166
-7167
-7168
-7171
-7175
-7177
-7178
-7179
-7180
-7182
-7183
-7184
-7185
-7186
-7187
-7188
-7190
-
-Crête Longue
-Granges
-Chelin
-Crête Longue
-Lac Souterrain
-Cochetta
-Chât. de la Soie
-Tourbillon
-Pramilon
-Mont d’Orge
-Crête des Maladaires
-Saut du Chien
-Plan des Biolles
-Les Crêtes
-Häüschbiele
-Les Bioleys
-Undri Läger
-Mase
-Siwibode
-Chalchofe
-Mayens de Cotter
-Gufer
-Stn. Hannig
-Les Lachiores
-Berter
-Le Tsaté
-Motau
-Bréona
-Bréona
-Les Lattes
-Zermatt
-Eggen
-Mittelzug
-Tschampenmatt
-Obers Nussböüm
-Halte
-Egga
-Bisterli
-
-Sierre
-Sierre
-Lens
-Sierre
-Lens, Saint-Léonard
-Sion
-Savièse
-Sion
-Mont-Noble
-Sion
-Sion
-Vex
-Mont-Noble
-Vex
-Staldenried
-Vex
-St. Niklaus
-Mont-Noble, Saint-Martin
-Eisten
-Saas-Grund
-Evolène
-Randa
-Saas-Fee
-Evolène
-Saas-Fee
-Evolène
-Evolène
-Evolène
-Evolène
-Evolène
-Zermatt
-Zermatt
-Zermatt
-Grengiols
-Bettmeralp
-Mörel-Filet, Riederalp
-Riederalp
-Mörel-Filet, Riederalp
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-92
-
-2017
-
-2017
-
-2017
-
-2017
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-7192
-7193
-7195
-7197
-7199
-7201
-7202
-7204
-7206
-7207
-7209
-7210
-7211
-7213
-7215
-7218
-7222
-7226
-7227
-7228
-7229
-7230
-7231
-7233
-7234
-7235
-7239
-7240
-7241
-7243
-7244
-7245
-7246
-7247
-7248
-7249
-7250
-7253
-
-Wyde
-Salzgäbchnubel
-Fure
-Sattel
-Wasen
-Blatte
-Massegga
-Im undere Schitter
-Bärde
-Comogne
-Baletscha
-Oberbann
-Ober Rotafen
-Bodma
-Varen
-Tschachtela
-Balme
-Hubil
-Dorbon
-Darnona d’en Haut
-Milljere
-Les Evouettes
-Seillon
-Les Condémines
-Lens
-Rnes du Chât. d’Ayent
-Ste-Madeleine
-Argnoud d’en Haut
-Hannig
-Bode
-Site
-Grand’Fin
-Bina
-Oberi Site
-Burgachra
-Wasserschloss
-Hofmatte
-Coma
-
-Riederalp
-Mörel-Filet, Riederalp
-Bitsch
-Bitsch
-Bitsch
-Crans-Montana, Salgesch
-Naters
-Naters
-Varen
-Crans-Montana
-Naters
-Leuk
-Guttet-Feschel, Leuk
-Naters
-Varen
-Salgesch
-Salgesch, Varen
-Salgesch
-Arbaz
-Crans-Montana
-Salgesch
-Arbaz
-Arbaz
-Lens
-Lens
-Ayent
-Ayent
-Ayent, Grimisuat
-Törbel
-Törbel
-Törbel
-Savièse
-Törbel
-Visperterminen
-Stalden, Törbel
-Stalden
-Törbel
-Mont-Noble
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2012
-
-2017
-2017
-
-2017
-2017
-
-2017
-2017
-2017
-
-2017
-
-93
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-7254
-7257
-7259
-7260
-7261
-7263
-7264
-7265
-7271
-7275
-7277
-7282
-7296
-7298
-7300
-7301
-7309
-7311
-7313
-7314
-7315
-7317
-7320
-7322
-7325
-7326
-7333
-7340
-7341
-7342
-7343
-7345
-7347
-7348
-7349
-7353
-7356
-7371
-
-Wäng
-Schüfla
-Roti Flüe
-Bärgji
-Ze Zimmeru
-Windstadel
-La Pirra
-Le Bioley
-Clèbes
-Riedwäng
-Prarion
-La Crêta
-Hannig
-Volovron
-Les Flanmayens
-Les Crouyes
-La Niva
-La Giette
-Schalubärg
-Les Chottes de l’Etoile
-Les Haudères
-Les Saulesses
-Le Légeret
-Zermettjen
-Wang
-Rosswang
-Furggegga
-Hermetje
-Longeraie
-Corbassières
-Longeraie
-La Ravoire
-La Theuse
-Les Combes
-La Ravoire
-Altes Hospiz
-Saillon
-Longeraie
-
-Törbel
-Embd, Törbel
-Embd
-Grächen
-Staldenried
-Staldenried
-Vex
-Mont-Noble
-Nendaz
-St. Niklaus
-Saint-Martin
-Saint-Martin
-Saas-Grund
-Evolène
-Evolène
-Evolène
-Evolène
-Evolène
-Randa
-Evolène
-Evolène
-Evolène
-Evolène
-Täsch
-Täsch
-Zermatt
-Zermatt
-Zermatt
-Saillon
-Saillon
-Saillon
-Bovernier
-Orsières
-Saillon
-Bovernier
-Simplon
-Saillon
-Saillon
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-94
-
-2017
-
-2017
-2017
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-7374
-7375
-7376
-7377
-7378
-7379
-7380
-7381
-7382
-7383
-7384
-7386
-7387
-7388
-7389
-7390
-7391
-7392
-7393
-7395
-7396
-7397
-7399
-7400
-7401
-7402
-7403
-7405
-7406
-7407
-7408
-7409
-7411
-7413
-7414
-7415
-7416
-7417
-
-Le Vernet
-Cheller
-Bord
-Le Four
-Chrizstafel
-Pirra de Ban
-Dorbu
-Plan de l’Ortie
-Isérables
-Chanlevon
-Ze Brunnu
-Plan Cernet
-Oberdeisch
-Jaminta
-Montbas Dessus
-Engi
-Oberwald
-Obri Eist
-Monteiller
-Dugny
-Villette
-Mittleri Hellela
-Sous Roux
-Faldumalp
-Sengg
-Rosset
-Tignousa
-Rne du Chât. du Crest
-Pâturage de Chanso
-Alti Gadme
-Les Salaux
-Chanton de Reppaz
-Ruchily
-Trionna
-Hegi
-Montbas Dessus
-Wyssus Löüb
-L’Infloria
-
-Vollèges
-Zwischbergen
-Zwischbergen
-Leytron
-Mörel-Filet
-Crans-Montana
-Albinen, Inden
-Vouvry
-Isérables
-Crans-Montana, Lens
-Ried-Brig
-Conthey
-Lax
-Conthey
-Conthey
-Simplon
-Guttet-Feschel
-Ried-Brig
-Savièse
-Leytron
-Bagnes
-Zeneggen
-Vouvry
-Ferden
-Ernen
-Orsières
-Anniviers
-Ardon
-Troistorrents
-Ried-Brig
-Fully
-Orsières
-Arbaz, Grimisuat
-Lens
-Bettmeralp
-Conthey
-Ried-Brig
-Savièse
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-2017
-2017
-2017
-
-2017
-2017
-2017
-
-2017
-
-2017
-
-95
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-7418
-7419
-7420
-7421
-7422
-7424
-7425
-7426
-7427
-7428
-7429
-7430
-7434
-7435
-7436
-7437
-7438
-7442
-7443
-7444
-7446
-7447
-7448
-7452
-7453
-7454
-7456
-7457
-7458
-7462
-7463
-7465
-7466
-7467
-7469
-7472
-7473
-7474
-
-Sex de Gru
-Martisbergeralp
-Le Châtelard
-Les Maretses
-Combère
-Ritti
-Alamont
-Oberu
-La Tour
-Meiggera
-Le Nez
-Pfaffmatte
-Sämsu
-Pro Paron
-Glarey
-Guggina
-Les Cleives
-Fiou
-Les Troncs
-Nan
-Lousine
-Les Cadraux
-L’Aiguille
-Buitonnaz
-Hubelti
-Le Teret
-Chamosentze
-Hobiel
-Mayens de Pinsec
-Prassurny
-Erli
-Chamoille d’Orsières
-Sal
-Heji
-Cleusette
-La Lui Dessous
-Les Fourches
-Bulle
-
-Ardon
-Bettmeralp, Lax
-Vollèges
-Savièse
-Sembrancher
-Bettmeralp
-Vouvry
-Guttet-Feschel
-Conthey
-Lax
-Conthey
-Goms
-Guttet-Feschel
-Chamoson
-Savièse
-Simplon
-Chamoson
-Crans-Montana
-Troistorrents
-Crans-Montana, Lens
-Fully
-Troistorrents
-Saint-Maurice
-Fully
-Zwischbergen
-Vérossaz
-Chamoson
-Visperterminen
-Anniviers
-Orsières
-Mörel-Filet
-Orsières
-Simplon
-Simplon
-Saillon
-Conthey
-Sembrancher
-Isérables
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-96
-
-2017
-2017
-
-2017
-2017
-
-2017
-
-2017
-2017
-
-2017
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-7475
-7476
-7477
-7480
-7481
-7483
-7484
-7485
-7486
-7488
-7489
-7490
-7491
-7492
-7493
-7495
-7496
-7497
-7499
-7502
-7505
-7507
-7508
-7509
-7512
-7515
-7516
-7518
-7519
-7520
-7521
-7522
-7526
-7530
-7531
-7534
-7536
-7539
-
-Les Foillêts
-Lirschigrabu
-Balma
-Les Creux
-Les Vernasses
-Champlong
-Holzerehischer
-La Bâtiaz
-Champroux
-Unnerfäld
-Wäng
-Les Planches
-Binnegga
-Rudet
-Commeire
-La Lui Dessus
-Randonne
-Montbas Dessous
-Chälmatta
-Toules
-Haselleen
-Et. Lombardon
-Le Châtelard
-Sur le Mont
-Genièvre
-Undre Schallberg
-Les Planches
-Schwenni
-Châtelard
-Les Evouettes
-Hanschbiel
-Chatzhalte
-Ponchet
-Tsanfleuron
-La Crêta
-Niesch
-Levron
-Rappe
-
-Orsières
-2010
-Albinen
-2010
-Simplon
-2010
-Bagnes
-2010
-Icogne
-2010
-Conthey, Vétroz
-2010
-Binn
-2010
-Martigny, Martigny-Combe 2010
-Isérables
-2010
-Leuk
-2010
-Guttet-Feschel
-2010
-Conthey
-2010
-Ernen
-2010
-Conthey
-2010
-Orsières
-2010
-Conthey
-2010
-Fully
-2010
-Conthey
-2010
-Binn
-2010
-Conthey
-2010
-Ferden
-2010
-Ayent
-2010
-Crans-Montana
-2010
-Martigny-Combe
-2010
-Savièse
-2010
-Ried-Brig
-2010
-Saillon
-2010
-Goms
-2010
-Isérables
-2010
-Vollèges
-2010
-Binn
-2010
-Zwischbergen
-2010
-Anniviers
-2010
-Savièse
-2010
-Savièse
-2010
-Mörel-Filet
-2010
-Vollèges
-2010
-Ernen
-2010
-
-2017
-2017
-
-2017
-2017
-2017
-2017
-
-2017
-
-2017
-
-2017
-
-97
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-7541
-7542
-7543
-7545
-7549
-7550
-7551
-7552
-7553
-7558
-7559
-7560
-7561
-7562
-7565
-7566
-7569
-7572
-7574
-7576
-7578
-7579
-7581
-7582
-7584
-7585
-7588
-7601
-7614
-7617
-7619
-7621
-7626
-7627
-7629
-7637
-7638
-7639
-
-Fracette
-Saxonne
-Cheseule
-Les Planches
-La Couronne
-Les Follatères
-Biolly
-Planches de Mazembroz
-Les Fénis
-Poyets
-Le Tieudray
-Les Pontis
-Les Clèves
-Le Poyou
-Charmex
-Le Sadillon
-Le Clou
-Plex
-Les Barmes
-Miex
-Buitonnaz
-Mayen
-Ayer
-Palasuit
-La Gîte
-Pont de Tsarevesse
-Charrat Vison
-Saxé
-Creux Devant
-St-Maurice
-Ormeaux
-Usser Gornerli
-Liggi
-Sex Riond
-Oberdorf
-Pas de Braye
-Schipfe
-Lovenex
-
-Vionnaz
-Ayent
-Vouvry
-Liddes
-Ardon
-Dorénaz, Fully
-Chalais
-Fully, Saillon
-Anniviers
-Anniviers
-Liddes
-Anniviers
-Saxon
-Anniviers
-Dorénaz
-Dorénaz
-Liddes
-Collonges
-Liddes
-Vouvry
-Fully
-Vionnaz
-Anniviers
-Liddes
-Charrat
-Bourg-Saint-Pierre
-Charrat
-Fully
-Fully
-Vérossaz
-Chalais
-Zermatt
-Saas-Almagell
-Conthey
-Grengiols
-Vionnaz
-Bitsch
-Saint-Gingolph
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-2017
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-98
-
-2017
-
-2017
-
-2017
-
-2017
-2017
-
-2017
-2017
-
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-7640
-7641
-7642
-7652
-7661
-7662
-7663
-7671
-7676
-7700
-
-Flesche
-Gappil
-Les Planches
-Blagghalde
-La Brunière
-La Brunière
-Les Evouettes
-Les Tsijeraches
-Eggelti
-Usser Gornerli
-
-Bitsch
-Törbel
-Bagnes
-Leuk
-Saint-Léonard
-Saint-Léonard
-Saint-Martin
-Saint-Martin
-Grengiols
-Zermatt
-
-2010
-2010
-2010
-2010
-2017
-2017
-2017
-2017
-2017
-2010
-
-Kanton Neuenburg
-2512
-2520
-2538
-2572
-2614
-2621
-2627
-2655
-2685
-2697
-2699
-
-Chuffort
-Chemeneau
-Bel Air
-Petit Som Martel
-Le Ceylard
-Le Bredot
-Chez Blaiset
-Les Prises
-Les Replans
-Prise Milord
-Creux du Van
-
-2703
-2724
-2760
-2763
-2764
-2765
-2767
-2773
-2776
-2778
-2801
-2806
-2812
-2814
-2818
-
-Pât. de Meudon
-Les Charrières
-Noirvaux
-Mét. de Dombresson
-Mét. de Dombresson
-Le Crosat
-La Chaux d’Amin
-Les Monts Orientaux
-Monthey du Haut
-Le Chanet
-Combes
-Brisecou
-La Serment
-Rochers Bruns
-Grande Racine
-
-Val-de-Ruz
-2010
-Lignières
-2010
-Cressier, Le Landeron
-2010
-Les Ponts-de-Martel
-2010
-Milvignes
-2010
-La Brévine
-2010
-La Brévine
-2010
-Val-de-Travers
-2010
-Val-de-Travers
-2010
-Val-de-Travers
-2010
-Gorgier, Montalchez, Saint- 2010
-Aubin-Sauges
-Les Verrières
-2010
-Saint-Aubin-Sauges
-2010
-La Côte-aux-Fées
-2010
-Val-de-Ruz
-2010
-Val-de-Ruz
-2010
-Val-de-Ruz
-2010
-Val-de-Ruz
-2010
-Le Locle
-2010
-Le Landeron
-2010
-Le Landeron
-2017
-Cressier, Le Landeron
-2010
-Enges
-2010
-Val-de-Ruz
-2010
-Val-de-Ruz
-2010
-Val-de-Ruz
-2010
-
-2017
-
-99
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-2819
-2821
-2823
-2825
-2829
-2835
-2836
-2839
-2841
-2843
-2845
-2852
-2853
-2855
-2863
-2872
-2873
-2885
-2886
-2903
-2904
-2905
-2911
-2914
-2915
-2945
-2957
-2958
-2959
-
-Mont Racine
-Les Rièdes
-La Goulette
-Pré aux Planes
-La Goulette
-Petite Sagneule
-Roches de l’Ermitage
-Les Grattes de Vent
-Les Bornels
-L’Armont de Vent
-Le Barthélemy
-Crêt du Cervelet
-Planeyse
-Les Michel
-Petits Michel
-Trémalmont
-Les Fontenettes Dessus
-Petite Charbonnière
-Le Loclat
-Côte Bertin
-Les Replans
-Les Replans
-La Benette
-Bellevue
-Les Côtes
-Mont Dar
-Les Charbonnières
-Les Fontenettes Dessus
-Les Escaberts
-
-Rochefort, Val-de-Ruz
-2010
-Cornaux
-2010
-Saint-Blaise
-2010
-Neuchâtel
-2010
-Saint-Blaise
-2010
-Rochefort
-2010
-Neuchâtel
-2010
-Rochefort
-2010
-La Brévine
-2010
-La Brévine
-2010
-La Brévine
-2010
-La Brévine, Val-de-Travers 2010
-Boudry, Milvignes
-2010
-La Brévine
-2010
-La Brévine
-2010
-Val-de-Travers
-2010
-La Brévine, Val-de-Travers 2010
-Val-de-Travers
-2010
-Val-de-Travers
-2010
-Val-de-Travers
-2010
-Val-de-Travers
-2010
-Val-de-Travers
-2010
-Gorgier
-2010
-Val-de-Travers
-2017
-Les Verrières
-2010
-Val-de-Ruz
-2010
-Val-de-Travers
-2010
-La Brévine
-2017
-Le Landeron
-2017
-
-Kanton Genf
-935
-936
-937
-939
-940
-941
-942
-943
-100
-
-Cologny
-La Meure
-Le Martinet
-Plattières
-Punais
-Aux Pilles
-Mauregard
-En Gottet
-
-Cologny
-Cartigny
-Avully
-Avully
-Dardagny
-Collex-Bossy
-Russin
-Dardagny
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-2017
-
-2017
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-945
-947
-948
-953
-954
-955
-956
-957
-958
-959
-961
-963
-964
-965
-971
-972
-973
-974
-975
-976
-977
-978
-979
-982
-983
-
-Narmeux
-Vers Vaux
-Les Baillets
-Sur la Tourne
-Les Granges
-Missezon
-Le Moulin
-Malval
-Les Îles
-Les Baillets
-Petite Afrique
-La Forge
-Les Melottes
-Moulin de Vert
-La Coulouvrière
-Racleret
-Verbois
-Sous la Côte
-Champ Coquet
-Crêt Boule
-Crêt de Mandole
-Chânières
-Brequanne
-Courtille
-Bois de la Pesse
-
-Cartigny
-Chancy
-Russin
-Dardagny
-Dardagny
-Dardagny
-Vernier
-Dardagny
-Dardagny, Russin
-Russin
-Dardagny
-Russin
-Russin
-Cartigny
-Chancy
-Chancy
-Russin
-Aire-la-Ville
-Avusy, Chancy
-Avusy
-Chancy
-Aire-la-Ville
-Chancy
-Dardagny
-Aire-la-Ville
-
-2017
-2017
-2017
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Beurnevésin
-Ederswiler
-Movelier
-Movelier
-Soyhières
-Soyhières
-Bourrignon, Pleigne
-Soyhières
-La Baroche
-Haute-Ajoie
-Soyhières
-Mettembert
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-2017
-
-2017
-
-Kanton Jura
-3002
-3005
-3006
-3008
-3012
-3014
-3015
-3016
-3019
-3020
-3021
-3022
-
-Beurnevésin
-Hallen
-Pâturage de Bavelier
-Vies de Roggenburg
-La Réselle de Soyhières
-En Bouec
-Côte de Mai
-La Joux
-La Malcôte
-Creugenat
-La Grosse Fin
-Sur le Pré
-
-101
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3027
-3030
-3032
-3033
-3034
-3035
-3037
-3041
-3042
-3046
-3048
-3049
-3050
-3051
-3053
-3054
-3055
-3057
-3058
-3060
-3062
-3063
-3064
-3065
-3066
-3067
-3068
-3072
-3073
-3075
-3077
-3079
-3082
-3084
-3087
-3088
-3089
-3090
-
-La Ferouse
-Jetti
-Grangiéron
-Deuxième Vorbourg
-Montgremay
-La Combe
-Haut de la Côte
-Roc de l’Autel
-Combe Chavat Dessus
-Le Moulin
-Esserts de la Côte
-Cras de la Combe
-Beuseraine
-Paquoille
-L’Ordon
-Ocourt
-Les Longennes
-St-Jean
-La Motte
-Grands Prés
-La Neuve Vie
-Pâturage du Droit
-Les Pouches
-Châtillon
-Pâturage du Droit
-Glacenal
-Châtillon
-La Sarasine
-Les Longs Prés
-Chervillers
-Petit Finage
-La Sonnenberg
-Schöneberg
-Soubey
-Chez Renaud
-Grand Finage
-La Boiraderie
-Haut du Droit
-
-Grandfontaine
-Soyhières
-La Baroche
-Delémont
-La Baroche
-La Baroche
-Boécourt
-Clos du Doubs
-Clos du Doubs
-Boécourt
-Clos du Doubs
-Val Terbi
-Val Terbi
-Clos du Doubs
-Boécourt
-Clos du Doubs
-Boécourt
-Mervelier
-Clos du Doubs
-Courtételle
-Mervelier
-Haute-Sorne
-Mervelier
-Clos du Doubs
-Haute-Sorne
-Haute-Sorne
-Clos du Doubs
-Rebeuvelier
-Haute-Sorne
-Clos du Doubs
-Soubey
-Val Terbi
-Val Terbi
-Soubey
-Val Terbi
-Soubey
-Haute-Sorne
-Haute-Sorne
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-102
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3092
-3093
-3094
-3095
-3098
-3104
-3105
-3111
-3112
-3114
-
-Fin de Charrère
-Undervelier
-La Metteneux
-Pâturage du Droit
-Pâturage sur Les Rangs
-La Belle Etoile
-Fin de la Madeleine
-Paquoille
-Hint. Rohrberg
-Le Banné
-
-Haute-Sorne
-Haute-Sorne
-Haute-Sorne
-Haute-Sorne
-Haute-Sorne
-Haute-Sorne
-Les Genevez
-Clos du Doubs
-Courroux
-Fontenais
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2017
-
-103
-
-451.37
-
-Schutz von Natur, Landschaft und Tieren
-
-Anhang 215
 (Art. 19 Abs. 1)
 
-Liste der nicht definitiv bereinigten Trockenwiesen und -weiden
-von nationaler Bedeutung
-Nr.
-
-Lokalität
-
-Gemeinde(n)16
-
-Aufnahme Revisionen
-
-St. Stephan
-Orvin, Plateau de Diesse
-
-2010
-2010
-
-Isenthal
-Bürglen
-Attinghausen
-Gurtnellen
-
-2010
-2010
-2010
-2010
-
-Wolfenschiessen
-
-2017
-
-Glarus Süd
-
-2010
-
-Kanton Zürich
-Keine Objekte
-Kanton Bern
-5074
-5434
-
-Rinderberg
-Noire Combe
-Kanton Luzern
-Keine Objekte
-Kanton Uri
-
-10031
-10310
-10396
-10464
-
-Baberger Flue
-Schindleren
-Waldnachter Bergen
-Rauft
-Kanton Schwyz
-Keine Objekte
-Kanton Obwalden
-Keine Objekte
-Kanton Nidwalden
-
-579
-
-Planggen
-Kanton Glarus
-
-1919
-
-Bischof
-Kanton Zug
-Keine Objekte
-
-15
-16
-
-104
-
-Fassung gemäss Ziff. II der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017
-(AS 2017 5409).
-Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016
-
-2017
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Basel
-
-2010
-
-Zwingen
-
-2010
-
-Kanton Freiburg
-Keine Objekte
-Kanton Solothurn
-Keine Objekte
-Kanton Basel-Stadt
-232
-
-Badischer Bahnhof
-Kanton Basel-Landschaft
-
-110
-
-Hard
-Kanton Schaffhausen
-Keine Objekte
-
-Kanton Appenzell Ausserrhoden
-Keine Objekte
-Kanton Appenzell Innerrhoden
-Keine Objekte
-Kanton St. Gallen
-Keine Objekte
-Kanton Graubünden
-8135
-8576
-8651
-8730
-8786
-8977
-8988
-9281
-9286
-9317
-9457
-9831
-9959
-11136
-
-Cartschitscha
-Gadastatt
-Val Tui
-Batänja
-Muntatsch
-Latschs
-Pradatsch Grand
-La Badogna
-Talvangas
-Clavo Soura
-Rufinetia
-Chadench
-Plaz
-Rungs
-
-Tamins
-Safiental
-Lumnezia
-Haldenstein
-Zuoz
-Bergün/Bravuogn
-Zuoz
-Surses
-Surses
-Surses
-Klosters-Serneus
-Zernez
-Surses
-Arosa
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-105
-
-451.37
-
-Nr.
-
-Schutz von Natur, Landschaft und Tieren
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Maggia
-Sant’Antonio
-Brissago
-Faido
-
-2010
-2010
-2010
-2010
-
-Gampel-Bratsch
-Zeneggen
-Wiler (Lötschen)
-Embd
-Grächen
-Evolène
-Zeneggen
-Hérémence
-Hérémence
-Saint-Martin
-Saint-Martin
-Saint-Martin
-Saint-Martin
-Evolène
-Crans-Montana
-Anniviers
-Anniviers
-Anniviers
-Fully
-Anniviers
-Vionnaz
-Anniviers
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-Kanton Aargau
-Keine Objekte
-Kanton Thurgau
-Keine Objekte
-Kanton Tessin
-1434
-1447
-1450
-1494
-
-Giovastia
-Vellano
-Beredo
-Pré
-Kanton Waadt
-Keine Objekte
-Kanton Wallis
-
-7036
-7078
-7100
-7156
-7161
-7170
-7236
-7272
-7280
-7285
-7288
-7289
-7294
-7310
-7455
-7500
-7563
-7586
-7587
-7607
-7608
-7616
-
-106
-
-Oberi Matte
-Alt Zeneggen
-Steinegga
-Rafgarte
-Grächbiel
-Le Prélet
-Guferachra
-La Comba
-Pachiè
-Liez
-Eison-la-Crettaz
-Tsan Plan
-Chandolin
-Plan du Bè
-Loaye
-Chandolin
-Soussillon
-Gillou
-Chiboz d’en Bas
-La Combaz
-Torgon
-Le Pichiou
-
-451.37
-
-Trockenwiesenverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Kanton Neuenburg
-Keine Objekte
-Kanton Genf
-Keine Objekte
-Kanton Jura
-Keine Objekte
-
-107
-
-451.37
-
-108
-
-Schutz von Natur, Landschaft und Tieren
+# Liste der nicht definitiv bereinigten Trockenwiesen und -weiden von nationaler Bedeutung
+
+| Nr. | Lokalität | Gemeinde(n)[^14] | Aufnahme | Revisionen |
+|---|---|---|---|---|
+|  | Kanton Zürich |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Bern |  |  |  |
+| 5074 | Rinderberg | St. Stephan | 2010 |  |
+| 5434 | Noire Combe | Orvin, Plateau de Diesse | 2010 |  |
+|  | Kanton Luzern |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Uri |  |  |  |
+| 10031 | Baberger Flue | Isenthal | 2010 |  |
+| 10310 | Schindleren | Bürglen | 2010 |  |
+| 10396 | Waldnachter Bergen | Attinghausen | 2010 |  |
+| 10464 | Rauft | Gurtnellen | 2010 |  |
+|  | Kanton Schwyz |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Obwalden |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Nidwalden |  |  |  |
+| 579 | Planggen | Wolfenschiessen | 2017 |  |
+|  | Kanton Glarus |  |  |  |
+| 1919 | Bischof | Glarus Süd | 2010 | 2017 |
+|  | Kanton Zug |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+
+| Nr. | Lokalität | Gemeinde(n) | Aufnahme | Revisionen |
+|---|---|---|---|---|
+|  | Kanton Freiburg |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Solothurn |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Basel-Stadt |  |  |  |
+| 232 | Badischer Bahnhof | Basel | 2010 |  |
+|  | Kanton Basel-Landschaft |  |  |  |
+| 110 | Hard | Zwingen | 2010 |  |
+|  | Kanton Schaffhausen |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Appenzell Ausserrhoden |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Appenzell Innerrhoden |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton St. Gallen |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Graubünden |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Aargau |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Thurgau |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Tessin |  |  |  |
+| 1434 | Giovastia | Maggia | 2010 |  |
+| 1447 | Vellano | Sant’Antonio | 2010 |  |
+| 1450 | Beredo | Brissago | 2010 |  |
+| 1494 | Pré | Faido | 2010 |  |
+|  | Kanton Waadt |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Wallis |  |  |  |
+| 7036 | Oberi Matte | Gampel-Bratsch | 2010 |  |
+| 7078 | Alt Zeneggen | Zeneggen | 2010 |  |
+| 7100 | Steinegga | Wiler (Lötschen) | 2010 |  |
+| 7156 | Rafgarte | Embd | 2010 |  |
+| 7161 | Grächbiel | Grächen | 2010 |  |
+| 7170 | Le Prélet | Evolène | 2010 |  |
+| 7236 | Guferachra | Zeneggen | 2010 |  |
+| 7272 | La Comba | Hérémence | 2010 |  |
+| 7280 | Pachiè | Hérémence | 2010 |  |
+| 7285 | Liez | Saint-Martin | 2010 |  |
+| 7288 | Eison-la-Crettaz | Saint-Martin | 2010 |  |
+| 7289 | Tsan Plan | Saint-Martin | 2010 |  |
+| 7294 | Chandolin | Saint-Martin | 2010 |  |
+| 7310 | Plan du Bè | Evolène | 2010 |  |
+| 7455 | Loaye | Crans-Montana | 2010 |  |
+| 7500 | Chandolin | Anniviers | 2010 |  |
+| 7563 | Soussillon | Anniviers | 2010 |  |
+| 7586 | Gillou | Anniviers | 2010 |  |
+| 7587 | Chiboz d’en Bas | Fully | 2010 |  |
+| 7607 | La Combaz | Anniviers | 2010 |  |
+| 7608 | Torgon | Vionnaz | 2010 |  |
+| 7616 | Le Pichiou | Anniviers | 2010 |  |
+|  | Kanton Neuenburg |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Genf |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Jura |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+
+[^1]: SR 451
+[^2]: Eingefügt durch Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5409).
+[^3]: Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5409).
+[^4]: SR 170.512
+[^5]: www.bafu.admin.ch > Themen > Biodiversität > Fachinformationen > Massnahmen > Ökologische Infrastruktur > Biotope von nationaler Bedeutung > Trockenwiesen und -weiden
+[^6]: Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5409).
+[^7]: SR 451.1
+[^8]: SR 910.13
+[^9]: Fassung gemäss Anhang 9 Ziff. 6 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
+[^10]: Die Änderungen können unter AS 2010 283 konsultiert werden.
+[^11]: SR 451.1
+[^12]: www.bafu.admin.ch/tww
+[^13]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016
+[^14]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016
