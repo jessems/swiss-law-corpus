@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VI C/1/2"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/33207/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/219257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6780"
 format: "pdf"
 ---
 
 VI C/1/2
 Verordnung zum Steuergesetz
-Vom 28. Februar 2001 (Stand 1. Juli 2018)
+Vom 28. Februar 2001 (Stand 1. Januar 2021)
 
 Der Landrat,
 gestützt auf Artikel 251 des Steuergesetzes vom 7. Mai 2000 (StG)1),
@@ -44,7 +44,8 @@ Auflage einer Busse wegen Verletzung von Verfahrenspflichten, nur ein:
 1.
 wenn der Adressat zur Erfüllung der Aufforderung gemahnt worden ist;
 2.
-wenn die Rechtsnachteile in der ersten Aufforderung und in der Mahnung ausdrücklich erwähnt worden sind.
+wenn die Rechtsnachteile in der ersten Aufforderung und in der
+Mahnung ausdrücklich erwähnt worden sind.
 1
 
 1)
@@ -137,7 +138,7 @@ von 70'001 bis 140'000 Fr.
 von 140'001 bis 350'000 Fr.
 4'601 bis 8'000 Fr.
 8.
-von 350'001 bis 1'20'000 Fr.
+von 350'001 bis 1'200'000 Fr.
 8'001 bis 11'500 Fr.
 9.
 von über 1'200'000 Fr.
@@ -197,13 +198,14 @@ an.
 2
 In das Register werden eingetragen:
 1.
-natürliche Personen, die zu Beginn der Steuerperiode im Kanton steuerpflichtig sind; später in die Steuerpflicht eintretende natürliche Personen werden nachgetragen;
+natürliche Personen, die zu Beginn der Steuerperiode im Kanton
+steuerpflichtig sind; später in die Steuerpflicht eintretende natürliche Personen werden nachgetragen;
 2.
-juristische Personen, die zu Beginn der Steuerperiode im Kanton steuerpflichtig sind und deren Steuerperiode im Kalenderjahr endet. Nach
-dem 1. Januar in die Steuerpflicht eintretende juristische Personen
-werden nachgetragen; sie werden später jedoch in das Register des
-nachfolgenden Kalenderjahres übertragen, wenn das Geschäftsjahr
-erst im folgenden Kalenderjahr endet.
+juristische Personen, die zu Beginn der Steuerperiode im Kanton
+steuerpflichtig sind und deren Steuerperiode im Kalenderjahr endet. Nach dem 1. Januar in die Steuerpflicht eintretende juristische
+Personen werden nachgetragen; sie werden später jedoch in das
+Register des nachfolgenden Kalenderjahres übertragen, wenn das
+Geschäftsjahr erst im folgenden Kalenderjahr endet.
 1
 
 Art. 15
@@ -378,7 +380,8 @@ Dem Präsidium obliegen insbesondere:
 1.
 die Leitung der Steuerrekurskommission;
 2.
-die Verantwortung für den ordnungsgemässen Geschäftsgang der Rekurskommission;
+die Verantwortung für den ordnungsgemässen Geschäftsgang der
+Rekurskommission;
 3.
 die Bestimmung allfälliger Referenten;
 4.
@@ -392,8 +395,8 @@ die Abfassung der Urteile und deren Zustellung an die Parteien;
 3.
 die Abwicklung und Überwachung des Rechnungswesens;
 4.
-nach Rücksprache mit dem Präsidium der Entscheid über Erlass und
-Abschreibung von Gerichtskosten.
+nach Rücksprache mit dem Präsidium der Entscheid über Erlass
+und Abschreibung von Gerichtskosten.
 1
 
 Art. 31
@@ -519,20 +522,16 @@ Art. 41
 
 Informationspflicht; Sicherstellung
 
-Die Urkundspersonen und das Grundbuchamt machen die Parteien ausdrücklich auf das Bestehen und die Tragweite des gesetzlichen Grundpfandrechts für die Grundstückgewinnsteuern aufmerksam; insbesondere
-erwähnen sie, dass das Grundstück des Erwerbers allenfalls für sämtliche
-noch nicht veranlagten Grundstückgewinnsteuern aus früheren zivilrechtlichen und wirtschaftlichen Handänderungen haftet. Sie machen den Erwerber ferner darauf aufmerksam, dass er mit amtlichem Formular bei der
-kantonalen Steuerverwaltung Auskunft über die noch nicht veranlagten und
-noch nicht bezahlten Grundstückgewinnsteuern verlangen kann.
+Die Urkundspersonen machen die Parteien ausdrücklich auf das Bestehen
+und die Tragweite des gesetzlichen Grundpfandrechts für die Grundstückgewinnsteuern aufmerksam; insbesondere erwähnen sie, dass das Grundstück des Erwerbers allenfalls für sämtliche noch nicht veranlagten Grundstückgewinnsteuern aus früheren zivilrechtlichen und wirtschaftlichen Handänderungen haftet. Sie machen den Erwerber ferner darauf aufmerksam,
+dass er mit amtlichem Formular bei der kantonalen Steuerverwaltung Auskunft über die noch nicht veranlagten und noch nicht bezahlten Grundstück gewinnsteuern verlangen kann. *
 2
 Die Tatsache, dass die Hinweise erfolgt sind, muss in der Urkunde festgehalten werden.
 3
-Die Urkundspersonen und das Grundbuchamt übergeben dem Erwerber
-auf dessen Verlangen das amtliche Formular für Auskünfte. Die kantonale
-Steuerverwaltung ist dem Erwerber zur Auskunft verpflichtet.
+Die Urkundspersonen übergeben dem Erwerber auf dessen Verlangen das
+amtliche Formular für Auskünfte. Die kantonale Steuerverwaltung ist dem Erwerber zur Auskunft verpflichtet. *
 4
-Der Erwerber ist berechtigt, vom Veräusserer für den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung zu verlangen; die Urkundspersonen und das Grundbuchamt sind verpflichtet, eine Sicherstellung auf
-Verlangen entgegenzunehmen.
+Der Erwerber ist berechtigt, vom Veräusserer für den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung zu verlangen; die Urkundspersonen sind verpflichtet, eine Sicherstellung auf Verlangen entgegenzunehmen. *
 1
 
 2. Gemeindesteuern
@@ -586,23 +585,7 @@ Besteht nach den Feststellungen einer Steuerbehörde der begründete Verdacht, d
 Strafuntersuchungsbehörde zu überweisen.
 1
 
-Art. 47 *
-
-……
-
-Art. 48 *
-
-……
-
-Art. 49 *
-
-……
-
-Art. 50 *
-
-……
-
-Art. 51 *
+Art. 47–51 *
 
 ……
 
@@ -615,9 +598,6 @@ Der Bezug der separaten Jahressteuer (Kantons- und Gemeindesteuern)
 gemäss Artikel 257 Absatz 4 StG erfolgt durch die Gemeinden.
 1
 
-10
-
-VI C/1/2
 Art. 53
 
 Rückerstattung bei ausserordentlichen Aufwendungen
@@ -633,13 +613,17 @@ Art. 54
 
 Die im Zeitpunkt des Inkrafttretens des neuen Rechts hängigen Verfahren
 werden verfahrensrechtlich nach den Bestimmungen des neuen Rechts fortgeführt, jedoch materiell nach den Bestimmungen des bisherigen Rechts erledigt.
-2
+1
+
+10
+
+VI C/1/2
 Die Steuerrekurskommission ist zuständig für Beschwerden gegen Einspracheentscheide der Veranlagungsbehörde, die nach dem 31. Dezember
 2000 anhängig gemacht werden. Die vor dem 31. Dezember 2000 eingereichten Beschwerden werden durch das Verwaltungsgericht als einzige
 kantonale Beschwerdeinstanz entschieden.
 3
 Im Übrigen gelten die Übergangsbestimmungen des Steuergesetzes sinngemäss.
-1
+2
 
 Art. 55
 1
@@ -833,6 +817,36 @@ geändert
 
 SBE 2018 14
 
+16.12.2020
+
+01.01.2021
+
+Art. 41 Abs. 1
+
+geändert
+
+SBE 2020 47
+
+16.12.2020
+
+01.01.2021
+
+Art. 41 Abs. 3
+
+geändert
+
+SBE 2020 47
+
+16.12.2020
+
+01.01.2021
+
+Art. 41 Abs. 4
+
+geändert
+
+SBE 2020 47
+
 12
 
 VI C/1/2
@@ -947,6 +961,36 @@ Art. 33
 totalrevidiert
 
 SBE IX/6 295
+
+Art. 41 Abs. 1
+
+16.12.2020
+
+01.01.2021
+
+geändert
+
+SBE 2020 47
+
+Art. 41 Abs. 3
+
+16.12.2020
+
+01.01.2021
+
+geändert
+
+SBE 2020 47
+
+Art. 41 Abs. 4
+
+16.12.2020
+
+01.01.2021
+
+geändert
+
+SBE 2020 47
 
 Art. 47
 
