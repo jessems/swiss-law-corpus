@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.301"
 title: "Ordonnance sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/49344/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/195484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9306"
 format: "pdf"
 ---
@@ -44,25 +44,20 @@ résidant dans un
 appartement
 protégé
 
-Art. 2a13) 1 Au niveau cantonal, les dépenses reconnues pour les personnes
-résidant dans un appartement protégé comprennent le supplément pour loyer
-octroyé conformément à l'article 3a LiLPC.
-2 Le montant annuel maximal reconnu est de :
+Art. 2a13)15) 1 Au niveau cantonal, les dépenses reconnues pour les
+personnes résidant dans un appartement protégé comprennent le supplément
+pour loyer octroyé conformément à l'article 3a LiLPC pour autant que
+l'admission en appartement protégé ait été validée au préalable par le
+dispositif d'orientation cantonal.
+2 Le montant annuel maximal du supplément pour loyer est de :
 
-a) pour les personnes seules :
-1. 7 200 francs pour un studio ou un appartement d'une pièce et demie;
-2. 8 400 francs pour un appartement de deux pièces et plus.
-b) pour les couples et les personnes qui ont des enfants ayant droit à une
-rente d'orphelin ou donnant droit à une rente pour enfant de l'AVS ou de
-l'AI :
-1. 7 200 francs pour un studio ou un appartement d'une pièce et demie;
+a) 5 880 francs pour un studio ou un appartement d'une pièce et demie;
+b) 7 080 francs pour un appartement de deux pièces et plus.
 
 1
 
 831.301
-2. 8 400 francs pour un appartement de deux pièces ou de deux pièces et
-demie;
-3. 9 600 francs pour un appartement de trois pièces et plus.
+
 Personnes
 demeurant dans
 des homes ou
@@ -205,7 +200,7 @@ remboursées par l'assurance obligatoire des soins en vertu de l'article 24
 LAMal est remboursée.
 2 La participation aux coûts des soins prévue aux articles 10, lettre b, et 13,
 
-lettre b, de la loi du 16 juin 2010 sur le financement des soins 6) est
+lettre b, de la loi du 16 juin 2010 sur le financement des soins6) est
 remboursée.
 3
 
@@ -343,14 +338,14 @@ d) engagée par une organisation d’aide et de soins à domicile non reconnue.
 être pris en compte jusqu'à concurrence de 25 francs l'heure au maximum.
 Frais pour le
 personnel
-soignant engagé
-directement
+soignant
+engagé15)
 
-Art. 19 1 Les frais pour le personnel soignant engagé directement peuvent
-être remboursés aux bénéficiaires d'une allocation pour impotent de degré
-moyen ou grave vivant à domicile, à la condition que les soins et les tâches
+Art. 19 1 Les frais pour le personnel soignant engagé peuvent être
+remboursés aux bénéficiaires d'une allocation pour impotent de degré moyen
+ou grave vivant à domicile, à la condition que les soins et les tâches
 d'assistance ne puissent pas être assumés par une organisation d’aide et de
-soins à domicile reconnue au sens de l'article 51 OAMal7).
+soins à domicile reconnue au sens de l'article 51 OAMal7).15)
 2 Un organe désigné par le Département de la Santé et des Affaires sociales
 
 détermine la part des soins et des tâches d'assistance qui ne peut, dans un
@@ -490,7 +485,15 @@ Art. 26 Les autorités fiscales cantonales informent d'une façon appropriée et
 simple les personnes physiques ayant atteint l'âge de la retraite au sujet du
 droit aux prestations complémentaires à l'AVS/AI lors de la remise des
 documents liés à la déclaration d'impôt.
-CHAPITRE VI : Dispositions finales
+CHAPITRE VI : Dispositions transitoire et finales15)
+
+Droit transitoire
+
+Art. 26a16) Pendant une durée de trois ans à compter du 1 er janvier 2021, les
+montants fixés à l'article 2a dans son ancienne teneur demeurent applicables
+aux bénéficiaires de prestations complémentaires visés à l'alinéa 1 des
+dispositions transitoires de la modification du 22 mars 2019 de la loi fédérale
+sur les prestations complémentaires à l'AVS et à l'AI3) (réforme PC).
 
 Abrogation
 
@@ -512,14 +515,20 @@ Le chancelier : Sigismond Jacquod
 Approuvée par le Département fédéral de l'intérieur le 10 janvier 2011
 La modification du 21 octobre 2014 a été approuvée par le Département
 fédéral de l'intérieur le 3 décembre 2014
+9
+
+831.301
+
 La modification du 17 novembre 2015 a été approuvée par le Département
 fédéral de l'intérieur le 11 janvier 2016
 La modification du 22 novembre 2016 a été approuvée par le Département
 fédéral de l'intérieur le 21 décembre 2016
 La modification du 28 novembre 2017 a été approuvée par le Département
 fédéral de l'intérieur le 20 décembre 2017
+La modification du 3 novembre 2020 a été approuvée par le Département
+fédéral de l'intérieur le 1er décembre 2020
 
-9
+10
 
 831.301
 
@@ -592,7 +601,7 @@ l’écriture en voix ou sans un contacteur particulier pour guider la souris.
 
 Tourneurs de page
 
-10
+11
 
 831.301
 5.03.*
@@ -659,14 +668,25 @@ RS 210
 le 1er janvier 2016
 12) Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais
 elle se trouve dans le Journal officiel 2015, n°44, p. 936-945
-13) Introduit par le ch. I de l'ordonnance du 22 novembre 2016, en vigueur depuis le
-1er janvier 2017
-14) Abrogés par le ch. I de l'ordonnance du 28 novembre 2017, en vigueur depuis le
-1er janvier 2018
 2)
 
-11
+12
 
 831.301
 
-12
+13)
+
+Introduit par le ch. I de l'ordonnance du 22 novembre 2016, en vigueur depuis le
+1er janvier 2017
+14) Abrogés par le ch. I de l'ordonnance du 28 novembre 2017, en vigueur depuis le
+1er janvier 2018
+15) Nouvelle teneur selon le ch. I de l'ordonnance du 3 novembre 2020, en vigueur depuis
+le 1er janvier 2021
+16) Introduit par le ch. I de l'ordonnance du 3 novembre 2020, en vigueur depuis le
+1er janvier 2021
+
+13
+
+831.301
+
+14
