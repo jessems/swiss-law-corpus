@@ -3,19 +3,19 @@ jurisdiction: "UR"
 number: "40.3215"
 title: "FISCHEREIREGLEMENT"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/189260/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/247870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17663"
 format: "pdf"
 ---
 
 40.3215
 FISCHEREIREGLEMENT
-(vom 20. Oktober 20091; Stand am 1. Januar 2016)
+(vom 20. Oktober 20091; Stand am 1. Januar 2021)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 5 der Verordnung vom 14. Juni 1978 über die Fischerei2
-und Artikel 94 Absatz 1 der Kantonsverfassung3,
+gestützt auf Artikel 5 der Verordnung über die Fischerei2 und Artikel 94
+Absatz 1 der Kantonsverfassung3,4
 beschliesst:
 1. Abschnitt:
 
@@ -26,12 +26,12 @@ Artikel 1
 Fangzeiten
 
 Die jährlichen Fangzeiten der Fischerei dauern unter Vorbehalt der Schonzeiten und Schongebiete sowie der Bestimmungen der Interkantonalen
-Vereinbarung über die Fischerei im Vierwaldstättersee4:
+Vereinbarung über die Fischerei im Vierwaldstättersee5:
 a) in den Fliessgewässern vom 15. April bis 30. September;
 b) in den Berg- und Stauseen, ausgenommen dem Göscheneralpstausee,
 vom 1. Juni bis 30. September;
-c) im Göscheneralpstausee vom 1. Juni bis 31. Oktober; 5
-d) im Seelisbergersee vom 15. Mai bis 31. Dezember;
+c) im Göscheneralpstausee vom 1. Juni bis 31. Oktober; 6
+d) im Seelisbergersee vom 1. Juni bis 31. Dezember;7
 e) im Urnersee vom 1. Januar bis 31. Dezember.
 Artikel 2
 
@@ -41,16 +41,21 @@ Als Schongebiete gelten:
 a) Urnersee: Südlich der Linie Bootsbetrieb Kaufmann (Flüelen) in gerader
 Richtung bis zur Einfahrt des Bootshafens Bolzbach, in der Zeit vom
 15. März bis 30. April;
-
 AB vom 6. November 2009
 RB 40.3211
 3
 RB 1.1101
 4
-RB 40.3231
+Fassung gemäss RRB vom 12. Mai 2020, in Kraft gesetzt auf den 1. Januar 2021 (AB
+vom 29. Mai 2020).
 5
+RB 40.3231
+6
 Fassung gemäss RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 9. Oktober 2015).
+7
+Fassung gemäss RRB vom 12. Mai 2020, in Kraft gesetzt auf den 1. Januar 2021 (AB
+vom 29. Mai 2020).
 1
 2
 
@@ -67,7 +72,7 @@ entstandenen Inseln und Kiesbänken sowie den künstlich geschaffenen
 Naturschutz- und Badeinseln einzuhalten, in der Zeit vom 15. März bis
 31. Juli;
 d) alle Fliessgewässer und Gräben in den Zonen I (Naturschutzzone) und II
-(Naturschutzumgebungszone) im Reussdeltagebiet nach dem Reglement vom 19. August 1985 über den Schutz des Südufers des Urnersees6 sowie in der Reuss nördlich der Holzbrücke des Weges der
+(Naturschutzumgebungszone) im Reussdeltagebiet nach dem Reglement vom 19. August 1985 über den Schutz des Südufers des Urnersees8 sowie in der Reuss nördlich der Holzbrücke des Weges der
 Schweiz;
 e) Dorfbach: Nördlich der Seilbahntalstation Eggberge;
 f) Giessen, Altdorf: Nördlich der Unterquerung der Bahnhofstrasse,
@@ -96,7 +101,7 @@ Schonzeiten
 1 Die Schonzeiten für die nachstehend aufgeführten Fische dauern:
 
 a)
-6
+8
 
 Forelle, in Fliessgewässern
 
@@ -145,7 +150,7 @@ Balchen
 m) Blaufelchen
 15. Oktober bis 25. Dezember
 2 Für alle Krebsarten, die Äsche und den Edelfisch (sommerlaichender
-Felchen) gilt ein uneingeschränktes ganzjähriges Fangverbot.
+Felchen) sowie den Aal gilt ein uneingeschränktes ganzjähriges Fangverbot.9
 Artikel 4
 
 Fangmindestmasse
@@ -154,104 +159,76 @@ Die nachstehend aufgeführten Fische müssen, gemessen von der Kopfspitze bis zu
 mindestens folgende Länge aufweisen:
 a)
 Bachforelle, in den folgenden Fliessgewässern:
-24
+24 cm
 Reuss vom Urnersee bis Göschenen, Dorfbach, Giessen,
-cm
 Stille Reuss, Walenbrunnen, Gangbach Schattdorf,
 Palanggenbach, Bockibach, Göscheneralpreuss
 b)
 Bachforelle, im Staubecken des Fätschbachwerks
-25
-cm
+25 cm
 c)
 Bachforelle, in allen übrigen Fliessgewässern
-22
-cm
+22 cm
 d)
 Regenbogenforelle, in Fliessgewässern
-24
-cm
+24 cm
 e)
 Seeforelle, in Fliessgewässern
-35
-cm
+35 cm
 f)
 Bach-, Regenbogen- und Seeforelle, im Urnersee
-35
-cm
+35 cm
 g)
 Bach- und Regenbogenforelle, in Bergseen
-24
-cm
+24 cm
 h)
-Namaycush-Forelle
-30
-cm
+Namaycush10
+30 cm
 i)
 Bachsaibling, in der Oberalp- und Gotthardreuss
-22
-cm
+22 cm
 j)
 Bachsaibling, in allen übrigen Gewässern
-24
-cm
+24 cm
 k)
 Seesaibling, im Urnersee
-22
-cm
+22 cm
+l)
+Seesaibling, in Bergseen
+24 cm
+m) Hecht
+50 cm
+n)
+Albeli
+22 cm
+o)
+Balchen
+30 cm
+Fassung gemäss RRB vom 12. Mai 2020, in Kraft gesetzt auf den 1. Januar 2021 (AB
+vom 29. Mai 2020).
+10
+Fassung gemäss RRB vom 1. Oktober 2024, in Kraft gesetzt auf den 1. Dezember 2024
+(AB vom 11. Oktober 2024).
+9
+
 3
 
 40.3215
-l)
-
-Seesaibling, in Bergseen
-
-m)
-
-Hecht
-
-n)
-
-Albeli
-
-o)
-
-Balchen
-
 p)
-
-Blaufelchen
-
 q)
-
-Barsch (Egli)
-
 r)
-
-Zander
-
 s)
 
-Aal
+Blaufelchen
+Barsch (Egli)
+Zander
+...11
 
 Artikel 5
 
-24
-cm
-50
-cm
-22
-cm
-30
-cm
-30
-cm
-15
-cm
-40
-cm
-50
-cm
+30 cm
+15 cm
+40 cm
 
 Tagesfangbeschränkung
 
@@ -271,10 +248,6 @@ nicht mehr als 25 Fische gefangen werden:
 a) Albeli;
 b) Balchen;
 c) Blaufelchen.
-
-4
-
-40.3215
 2. Abschnitt:
 
 Fanggeräte und Fangmethoden
@@ -295,9 +268,16 @@ c) das Spinnfischen.
 3 Das Fischen mit einem Jucker ist nur mit einer Angelrute, mit einem einfa-
 
 chen oder mehrendigen Angelhaken ohne Widerhaken erlaubt. Für die
+
+Aufgehoben durch RRB vom 12. Mai 2020, in Kraft gesetzt auf den 1. Januar 2021 (AB
+vom 29. Mai 2020).
+11
+
+4
+
+40.3215
 Trüschenfischerei ist ein Hegenensystem, mit drei einzelnen Angeln, mit
 oder ohne Widerhaken, mit Beschwerung erlaubt.
-
 4 Die Verwendung des Feumers ist zur Landung gehakter Fische erlaubt.
 5 Das Hältern von Fischen ist nur mit Sachkunde-Nachweis erlaubt.
 6 Folgende Fangmethoden oder -geräte sind verboten:
@@ -323,9 +303,6 @@ Spezielle Bestimmungen für einzelne Gewässer
 
 verboten. Ganz angedrückte Widerhaken sind den widerhakenlosen Angeln
 gleichgestellt.
-5
-
-40.3215
 2 In den Berg- und Stauseen sowie im Seelisbergersee ist das Fischen mit
 
 Seehunden verboten.
@@ -342,41 +319,26 @@ Zusätzlich darf eine einfache Angelrute vom öffentlichen Ufer des Seelisberger
 natürlicher Köder, unter Ausschluss lebender oder toter Fische, verwendet
 werden und die Verwendung von künstlichen Lockfischen sowie von Löffeln
 und Spinnern ist verboten. Die Angelrute ist dauernd zu beaufsichtigen.
+
+5
+
+40.3215
 5 Im Urnersee erlaubt ist das Fischen mit den nachstehend erwähnten
 
 Fanggeräten und Fangmethoden:
 a) Die Flug-, die Spinn-, die Grundangel- und die Zapfenfischerei mit natürlichem oder künstlichem Köder, mit einfachen oder mehrendigen Angelhaken. Es dürfen höchstens zwei Angelruten gleichzeitig verwendet
-werden.7
+werden.12
 b) Die Hegenenfischerei mit zwei Angelruten mit je einer Hegene mit
 höchstens sechs an der Leitschnur angebrachten Seitenschnüren, mit je
-einem einfachen Angelhaken.8
+einem einfachen Angelhaken.13
 c) Die Juckerfischerei mit nur einer Angelrute und nur einem einfachen
-oder mehrendigen Angelhaken.9
+oder mehrendigen Angelhaken.14
 d) Die Schleppfischerei mit von Hand geführten Ködern, mit Ruten,
 Seehunden und Tiefseeschleike, mit einfachen oder mehrendigen Angelhaken. Pro Boot sind zehn Anbissstellen erlaubt und die Gerätschaften
-dürfen kombiniert eingesetzt werden.10
+dürfen kombiniert eingesetzt werden.15
 e) Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und
 Angler, die über einen Sachkundenachweis nach Artikel 10 dieser
-Ausführungsbestimmungen verfügen, zugelassen. 11
-
-Fassung gemäss RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar 2016
-(vom Bund genehmigt am 18. November 2015).
-8
-Fassung gemäss RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar 2016
-(vom Bund genehmigt am 18. November 2015).
-9
-Fassung gemäss RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar 2016
-(vom Bund genehmigt am 18. November 2015).
-10
-Fassung gemäss RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar 2016 (vom Bund genehmigt am 18. November 2015).
-11
-Eingefügt durch RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar 2016
-(AB vom 9. Oktober 2015).
-7
-
-6
-
-40.3215
+Ausführungsbestimmungen verfügen, zugelassen. 16
 6 Bei der Schleppfischerei ist das Fischerboot mit einem weissen Ball zu
 
 kennzeichnen.
@@ -392,6 +354,25 @@ betreten: Dorfbach, Giessen, Stille Reuss, Walenbrunnen.
 9 Beim vorderen und hinteren Gwüestseelein, Göscheneralp, darf das
 
 Gewässer während des Fischens nicht betreten werden.
+
+Fassung gemäss RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar 2016 (vom Bund genehmigt am 18. November 2015).
+13
+Fassung gemäss RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar
+2016 (vom Bund genehmigt am 18. November 2015).
+14
+Fassung gemäss RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar
+2016 (vom Bund genehmigt am 18. November 2015).
+15
+Fassung gemäss RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar
+2016 (vom Bund genehmigt am 18. November 2015).
+16
+Eingefügt durch RRB vom 22. September 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 9. Oktober 2015).
+12
+
+6
+
+40.3215
 3. Abschnitt:
 
 Weitere Bestimmungen
@@ -424,16 +405,8 @@ Sachkunde-Nachweis
 
 1 Als Sachkunde-Nachweis im Sinn von Artikel 5a der Verordnung zum
 
-Bundesgesetz über die Fischerei12 gilt der Sachkunde-Nachweis Standard,
+Bundesgesetz über die Fischerei17 gilt der Sachkunde-Nachweis Standard,
 das Schweizer Sportfischerbrevet oder eine gleichwertige, erfolgreich absolvierte Ausbildung.
-
-12
-
-SR 923.01
-
-7
-
-40.3215
 2 Das Amt für Umweltschutz entscheidet über die Anerkennung gleichwer-
 
 tiger Ausbildungen.
@@ -454,6 +427,13 @@ Depot zugunsten des Fischereifonds.
 
 eingereicht worden ist.
 
+17
+
+SR 923.01
+
+7
+
+40.3215
 4 Die Patentinhaberin oder der Patentinhaber ist verpflichtet, die Fischfang-
 
 statistik auf der Patentrückseite auszufüllen. Dabei ist jeder gefangene
@@ -488,9 +468,6 @@ Schleppfischerei, im Seelisbergersee sowie im Göscheneralpstausee.
 
 Gültigkeitsdauer erlaubt die Fischerei in allen für die Fischerei freigegebenen Gewässern, ab dem ersten Tag, einschliesslich die Schleppfischerei
 im Urnersee.
-8
-
-40.3215
 Artikel 14
 
 Gebühren
@@ -507,6 +484,10 @@ Jahre dauernden Wohnsitz im Kanton Uri ausweisen, richten sich nach dem
 Ansatz für Erwachsene mit Wohnsitz im Kanton, sofern sie bis 2008
 mindestens ein Jahrespatent bezogen und bis zum Jahr 2017 mindestens
 zehn Jahrespatente gelöst haben.
+
+8
+
+40.3215
 4. Abschnitt:
 
 Schlussbestimmungen
@@ -515,7 +496,7 @@ Artikel 15
 
 Aufhebung bisherigen Rechts
 
-Das Fischereireglement vom 1. Dezember 199813 wird aufgehoben.
+Das Fischereireglement vom 1. Dezember 199818 wird aufgehoben.
 Artikel 16
 
 Übergangsbestimmung
@@ -532,32 +513,30 @@ Inkrafttreten
 
 die Fischerei vom 2. September 2009 in Kraft.
 
-2 Es bedarf zu ihrer Gültigkeit der Genehmigung des Bundes 14 15 soweit das
+2 Es bedarf zu ihrer Gültigkeit der Genehmigung des Bundes 19 20 21 soweit
 
-bundesrechtlich vorgesehen ist.
+das bundesrechtlich vorgesehen ist.
 
 Im Namen des Regierungsrats
 Der Landammann: Isidor Baumann
 Der Kanzleidirektor: Dr. Peter Huber
 
-RB 40.3215
-Vom Bund genehmigt am 18. Dezember 2009.
-15
-Änderungen vom 22. September 2015 vom Bund am 18. November 2015 genehmigt.
-13
-14
-
-9
-
-40.3215
 Anhänge:
 – Kategorie Angelfischerpatent
 – Kategorie Berufsfischerpatent
 
-10
+RB 40.3215
+Vom Bund genehmigt am 18. Dezember 2009.
+Änderungen vom 22. September 2015 vom Bund am 18. November 2015 genehmigt.
+21
+Änderungen vom 12. Mai 2020 vom Bund am 29. Juni 2020 genehmigt.
+18
+19
+20
+
+9
 
 40.3215
-Anhang I
 Kategorie Angelfischerpatent
 Gebühren und Beiträge (in Fr.)
 
@@ -567,6 +546,8 @@ Wochenpatent Erwachsene
 Wochenpatent Jugendliche 1 + 2
 Jahrespatent Erwachsene
 Jahrespatent Jugendliche 1 + 2
+
+10
 
 Patentgebühr
 mit
@@ -619,18 +600,13 @@ Depotgebühr
 40.—
 40.—
 
-11
-
 40.3215
-Anhang II
 Kategorie Berufsfischerpatent
 Gebühren und Beiträge (in Fr.)
 
 Berufsfischerpatent
 Gehilfin/Gehilfe
 Schonzeit
-
-12
 
 Patentgebühr
 mit
@@ -667,3 +643,5 @@ Depotgebühr
 0.—
 0.—
 0.—
+
+11
