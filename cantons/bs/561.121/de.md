@@ -3,202 +3,162 @@ jurisdiction: "BS"
 number: "561.121"
 title: "Verordnung über die Swisslos-Sportfonds-Kommission und die Verwendung der Mittel aus dem Swisslos-Sportfonds"
 lang: "de"
-version: "2012-11-11"
-source: "https://www.lexfind.ch/tolv/187171/de"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.121/versions/7211/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3032"
-format: "pdf"
+format: "lexwork"
 ---
 
-Swisslos-Sportfonds: Verordnung
-
 561.121
 
-Verordnung über die Swisslos-Sportfonds-Kommission und die
-Verwendung der Mittel aus dem Swisslos-Sportfonds
+Verordnung über die Swisslos-Sportfonds-Kommission und die Verwendung der Mittel aus dem Swisslos-Sportfonds
+
 (Swisslos-Sportfonds-Verordnung)
-Vom 6. November 2012 (Stand 11. November 2012)
+
+Vom 6. November 2012 (Stand 1. Januar 2021)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 7 Abs. 4 und § 8 Abs. 3 des Sportgesetzes vom 18. Mai 2011 1),
+
+gestützt auf § 7 Abs. 4 und § 8 Abs. 3 des Sportgesetzes vom 18. Mai 2011[^1], auf § 2 des Einführungsgesetzes zum Bundesgesetz über Geldspiele (EG BGS) vom 24. Juni 2020[^2] sowie auf Art. 2 der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020)[^3], \*
+
 beschliesst:
 
-I. Gegenstand
-§ 1
-Diese Verordnung regelt die Verwendung der Mittel aus dem Swisslos-Sportfonds des Kantons Basel-Stadt, dessen Organisation und Verwaltung sowie die Wahl, Zusammensetzung, Kompetenzen und
-Organisation der Swisslos-Sportfonds-Kommission.
-1
+# I. Gegenstand
 
-§ 2
-Die Mittel des Swisslos-Sportfonds bilden einen Fonds mit besonderer Zweckbindung und bestimmten Auflagen gemäss Finanzhaushaltgesetz vom 14. März 2012.
-2
-Die Mittel werden für die Förderung des Breitensports, zur Unterstützung der Tätigkeiten von Verbänden und Vereinen, für Beiträge an Sportanlagen und Sportmaterial sowie für Projekte im Leistungssport verwendet.
-1
+###### § 1
 
-II. Äufnung, Verwendung und Verwaltung der Swisslos-Sportfonds-Mittel
-§ 3
+<sup>1</sup> Diese Verordnung regelt die Verwendung der Mittel aus dem Swisslos-Sportfonds des Kantons Basel-Stadt, dessen Organisation und Verwaltung sowie die Wahl, Zusammensetzung, Kompetenzen und Organisation der Swisslos-Sportfonds-Kommission.
 
-Äufnung
+###### § 2
 
-Der Swisslos-Sportfonds wird aus den Anteilen der dem Kanton Basel-Stadt zufliessenden Gewinne
-aus den Lotterien, dem Schweizerischen Zahlenlotto sowie den Zusatzprodukten und den Sportwetten
-geäufnet.
-2
-Die Höhe des Anteils wird in einer Vereinbarung zwischen dem Justiz- und Sicherheitsdepartement
-und dem Erziehungsdepartement geregelt. Die Vereinbarung ist vom Regierungsrat zu genehmigen.
-1
+<sup>1</sup> Die Mittel des Swisslos-Sportfonds bilden einen Fonds mit besonderer Zweckbindung und bestimmten Auflagen gemäss Finanzhaushaltgesetz vom 14. März 2012.
 
-§ 4
+<sup>2</sup> Die Mittel werden für die Förderung des Breitensports, zur Unterstützung der Tätigkeiten von Verbänden und Vereinen, für Beiträge an Sportanlagen und Sportmaterial sowie für Projekte im Leistungssport verwendet.
 
-Verwendung
+# II. Äufnung, Verwendung und Verwaltung der Swisslos-Sportfonds-Mittel
 
-Die Mittel aus dem Swisslos-Sportfonds werden für die Förderung des Breitensports, zur Unterstützung der Tätigkeiten von Verbänden und Vereinen, für Beiträge an Sportanlagen und Sportmaterial
-sowie für Projekte im Leistungssport verwendet.
-2
-Aus den Mitteln des Swisslos-Sportfonds können Beiträge ausgerichtet werden namentlich für:
-a)
-Die Erstellung, den Ausbau und die Instandsetzung von Bauten und Anlagen, die dem Sport
-dienen, soweit die Bau- und Unterhaltspflicht nicht dem Staat obliegt;
-b) Sportverbände, Sportvereine und andere Organisationen, welche die Interessen des Sports
-und der Gesundheit pflegen und fördern;
-c)
-den Kauf von Sportmaterial;
-d) Projekte im Bereich Leistungssport und
-e)
-Sportveranstaltungen, die keine gewinnorientierten Ziele verfolgen.
-1
+###### § 3 Äufnung
 
-1)
+<sup>1</sup> Der Swisslos-Sportfonds wird aus den Anteilen der dem Kanton Basel-Stadt zufliessenden Gewinne aus den Lotterien, dem Schweizerischen Zahlenlotto sowie den Zusatzprodukten und den Sportwetten geäufnet.
 
-SG 371.100.
+<sup>2</sup> Die Höhe des Anteils wird in einer Vereinbarung zwischen dem Justiz- und Sicherheitsdepartement und dem Erziehungsdepartement geregelt. Die Vereinbarung ist vom Regierungsrat zu genehmigen.
 
-1
+###### § 4 Verwendung
 
-Swisslos-Sportfonds: Verordnung
+<sup>1</sup> Die Mittel aus dem Swisslos-Sportfonds werden für die Förderung des Breitensports, zur Unterstützung der Tätigkeiten von Verbänden und Vereinen, für Beiträge an Sportanlagen und Sportmaterial sowie für Projekte im Leistungssport verwendet.
 
-561.121
+<sup>2</sup> Aus den Mitteln des Swisslos-Sportfonds können Beiträge ausgerichtet werden namentlich für:
 
-§ 5
-Die Mittel sind in der Regel bestimmt zur Verwendung im Kanton Basel-Stadt oder für einen in en gem Bezug zum Kanton Basel-Stadt stehenden sportlichen Zweck.
-2
-Die Mittel können in Absprache mit anderen Kantonen auch für Projekte mit regionaler und/oder na tionaler Bedeutung eingesetzt werden. Eine namhafte Beteiligung des jeweiligen Standortkantons wird
-vorausgesetzt.
-1
+- a) die Erstellung, den Ausbau und die Instandsetzung von Bauten und Anlagen, die dem Sport dienen, soweit die Bau- und Unterhaltspflicht nicht dem Staat obliegt;
+- b) Sportverbände, Sportvereine und andere Organisationen, welche die Interessen des Sports und der Gesundheit pflegen und fördern;
+- c) den Kauf von Sportmaterial;
+- d) Projekte im Bereich Leistungssport und
+- e) Sportveranstaltungen, die keine gewinnorientierten Ziele verfolgen.
 
-§ 6
-1
+###### § 5
 
-Auf Beiträge aus dem Swisslos-Fonds besteht kein Rechtsanspruch.
+<sup>1</sup> Die Mittel sind in der Regel bestimmt zur Verwendung im Kanton Basel-Stadt oder für einen in engem Bezug zum Kanton Basel-Stadt stehenden sportlichen Zweck.
 
-§ 7
+<sup>2</sup> Die Mittel können in Absprache mit anderen Kantonen auch für Projekte mit regionaler und/oder nationaler Bedeutung eingesetzt werden. Eine namhafte Beteiligung des jeweiligen Standortkantons wird vorausgesetzt.
 
-Organisation und Verwaltung
+###### § 6
 
-Organe des Swisslos-Sportfonds sind die Swisslos-Sportfonds-Kommission und die Geschäftsstelle.
-Die Leiterin oder der Leiter der Abteilung Sport des Erziehungsdepartements ist für die Verwaltung
-des Swisslos-Sportfonds verantwortlich. Sie oder er leitet die Geschäftsstelle und wird bei Bedarf
-durch Mitarbeitende der Abteilung Sport unterstützt.
-3
-Die Rechnung des Swisslos-Sportfonds wird von der kantonalen Finanzkontrolle überprüft.
-1
-2
+<sup>1</sup> Auf Beiträge aus dem Swisslos-Sportfonds besteht kein Rechtsanspruch.
 
-§ 8
-1
+###### § 7 Organisation und Verwaltung
 
-Aus den Swisslos-Sportfonds-Mitteln werden jährlich ausgeschieden:
-a)
-Ein Beitrag an den Reservefonds, solange bis dieser mindestens die Höhe eines durchschnittlichen Jahresaufwands erreicht, und
-b) ein Betrag, der von der Vorsteherin oder vom Versteher des Erziehungsdepartements für besondere sportliche Zwecke verwendet werden kann.
+<sup>1</sup> Organe des Swisslos-Sportfonds sind die Swisslos-Sportfonds-Kommission und die Geschäftsstelle.
 
-Der Beitrag an den Reservefonds und der Betrag für besondere sportliche Zwecke werden jährlich
-von der Swisslos-Sportfonds-Kommission in das Budget eingestellt.
-2
+<sup>2</sup> Die Leiterin oder der Leiter der Abteilung Sport des Erziehungsdepartements ist für die Verwaltung des Swisslos-Sportfonds verantwortlich. Sie oder er leitet die Geschäftsstelle und wird bei Bedarf durch Mitarbeitende der Abteilung Sport unterstützt.
 
-III. Wahl, Zusammensetzung, Organistion und Kompetenzen der Swisslos-SportfondsKommission
-§ 9
-Die Swisslos-Sportfonds-Kommission besteht aus acht Mitgliedern und der Präsidentin oder dem
-Präsidenten.
-2
-Der Regierungsrat wählt auf Antrag des Erziehungsdepartements sechs Mitglieder in die SwisslosSportfonds-Kommission, davon vier aus Kreisen der Sportverbände und zwei aus der Verwaltung des
-Kantons oder der Gemeinden.
-3
-Die Leiterin oder der Leiter der Abteilung Sport des Erziehungsdepartements und die Verwalterin
-oder der Verwalter des Swisslos-Fonds gehören der Kommission von Amtes wegen an.
-4
-Die Vorsteherin oder der Vorsteher des Erziehungsdepartements präsidiert die Swisslos-SportfondsKommission.
-5
-Es gilt die Amtsdauer der regierungsrätlichen Kommissionen.
-1
+<sup>3</sup> Die Rechnung des Swisslos-Sportfonds wird von der kantonalen Finanzkontrolle überprüft.
 
-§ 10
-1
+###### § 8
 
-Die Swisslos-Sportfonds-Kommission hat folgende Kompetenzen und Aufgaben:
-a)
-Sie erstellt das Jahresbudget; das Jahresbudget ist dem Erziehungsdepartement zur Vorlage
-an und zur Genehmigung durch den Regierungsrat bis am 1. Dezember des Vorjahrs vorzulegen;
-b) sie erstellt die Jahresrechung und die Bilanz; Jahresrechnung, Bilanz und Jahresrechnung sind
-dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat
-bis am 31. Juni des Folgejahrs vorzulegen;
-2
+<sup>1</sup> Aus den Swisslos-Sportfonds-Mitteln werden jährlich ausgeschieden:
 
-Swisslos-Sportfonds: Verordnung
+- a) Ein Beitrag an den Reservefonds, solange bis dieser mindestens die Höhe eines durchschnittlichen Jahresaufwands erreicht, und
+- b) ein Betrag, der von der Vorsteherin oder vom Vorsteher des Erziehungsdepartements für besondere sportliche Zwecke verwendet werden kann.
 
-c)
-d)
-e)
-f)
+<sup>2</sup> Der Beitrag an den Reservefonds und der Betrag für besondere sportliche Zwecke werden jährlich von der Swisslos-Sportfonds-Kommission in das Budget eingestellt.
 
-g)
-h)
-i)
+# III. Wahl, Zusammensetzung, Organisation und Kompetenzen der Swisslos-Sportfonds-Kommission
 
-561.121
+###### § 9
 
-sie prüft die an den Swisslos-Sportfonds gerichteten Gesuche;
-sie entscheidet über Beiträge im Rahmen des bewilligten Budgets;
-sie beantragt dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den
-Regierungsrat Beiträge ausserhalb des bewilligten Budgets;
-sie kann bei Bedarf Arbeitsgruppen einsetzen, Fachpersonen mit der Vorprüfung von Gesuchen und der Kontrolle über die Verwendung der Beiträge beauftragen oder den Sportbeirat
-in geeigneter Weise einbeziehen;
-sie erlässt eine Wegleitung zur Einreichung von Gesuchen;
-sie veröffentlicht nach Genehmigung des Jahresberichts die ausgeschütteten Beiträge in geeigneter Form und
-sie kontrolliert die gesuchskonforme Verwendung der Beiträge, namentlich die Abrechnungen über unterstützte Vorhaben und ausgerichtete Beiträge.
+<sup>1</sup> Die Swisslos-Sportfonds-Kommission besteht aus acht Mitgliedern und der Präsidentin oder dem Präsidenten.
 
-IV. Beitragsgesuch, Abrechnung und gesuchskonforme Verwendung der Beiträge
-§ 11
-Gesuche um Beiträge sind rechtzeitig und schriftlich bei der Swisslos-Sportfonds-Kommission einzureichen.
-2
-Einzelheiten über die Form und den Inhalt der Gesuche werden in einer Wegleitung geregelt.
-1
+<sup>2</sup> Der Regierungsrat wählt auf Antrag des Erziehungsdepartements sechs Mitglieder in die Swisslos-Sportfonds-Kommission, davon vier aus Kreisen der Sportverbände und zwei aus der Verwaltung des Kantons oder der Gemeinden.
 
-§ 12
-Über die zugesprochenen Beiträge ist in der Regel innerhalb eines Jahres nach Bewilligung des Beitrags eine detaillierte Abrechnung einzureichen.
-2
-Die Auszahlung von Beiträgen kann gestaffelt oder an Bedingungen geknüpft werden.
-1
+<sup>3</sup> Die Leiterin oder der Leiter der Abteilung Sport des Erziehungsdepartements und die Verwalterin oder der Verwalter des Swisslos-Fonds gehören der Kommission von Amtes wegen an.
 
-§ 13
-Wer Beiträge zugesprochen erhält, ist verpflichtet, diese gesuchskonform zu verwenden.
-Bei einer nicht gesuchskonformen Verwendung der Beiträge werden die Beitragszahlungen eingestellt und bereits ausgerichtete Beiträge werden ganz oder teilweise zurückgefordert.
-3
-Zugesprochene Beiträge werden nach Ablauf von zwei Jahren seit der Beitragssprechung nicht mehr
-ausbezahlt, falls das Projekt innert dieser Frist nicht verwirklicht worden ist.
-1
-2
+<sup>4</sup> Die Vorsteherin oder der Vorsteher des Erziehungsdepartements präsidiert die Swisslos-Sportfonds-Kommission.
 
-V. Übergangsbestimmung
-§ 14
-Die bisherigen Mitglieder der Sport-Toto-Kommission übernehmen als Mitglieder der SwisslosSportfonds-Kommission die Aufgaben bis zum Ablauf der Amtsperiode.
-1
+<sup>5</sup> Es gilt die Amtsdauer der regierungsrätlichen Kommissionen.
 
-VI. Schlussbestimmung
+###### § 10
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 2) Auf den gleichen Zeitpunkt wird die
-Verordnung betreffend die Verwendung des dem Kanton Basel-Stadt zufallenden Gewinnanteils aus
-den Sport-Toto-Wettbewerben vom 12. Januar 1987 aufgehoben.
+<sup>1</sup> Die Swisslos-Sportfonds-Kommission hat folgende Kompetenzen und Aufgaben:
 
-2)
+- a) Sie erstellt das Jahresbudget; das Jahresbudget ist dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat bis am 1. Dezember des Vorjahrs vorzulegen;
+- b) sie erstellt die Jahresrechnung und die Bilanz; Jahresrechnung und Bilanz sind dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat bis am 30. Juni des Folgejahrs vorzulegen;
+- c) sie prüft die an den Swisslos-Sportfonds gerichteten Gesuche;
+- d) sie entscheidet über Beiträge im Rahmen des bewilligten Budgets;
+- e) sie beantragt dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat Beiträge ausserhalb des bewilligten Budgets;
+- f) sie kann bei Bedarf Arbeitsgruppen einsetzen, Fachpersonen mit der Vorprüfung von Gesuchen und der Kontrolle über die Verwendung der Beiträge beauftragen oder den Sportbeirat in geeigneter Weise einbeziehen;
+- g) sie erlässt eine Wegleitung zur Einreichung von Gesuchen;
+- h) sie veröffentlicht nach Genehmigung des Jahresberichts die ausgeschütteten Beiträge in geeigneter Form und
+- i) sie kontrolliert die gesuchskonforme Verwendung der Beiträge, namentlich die Abrechnungen über unterstützte Vorhaben und ausgerichtete Beiträge.
 
-Wirksam seit 11. 11. 2012.
+# IV. Beitragsgesuch, Abrechnung und gesuchskonforme Verwendung der Beiträge
 
-3
+###### § 11
+
+<sup>1</sup> Gesuche um Beiträge sind rechtzeitig und schriftlich bei der Swisslos-Sportfonds-Kommission einzureichen.
+
+<sup>2</sup> Einzelheiten über die Form und den Inhalt der Gesuche werden in einer Wegleitung geregelt.
+
+###### § 12
+
+<sup>1</sup> Über die zugesprochenen Beiträge ist in der Regel innerhalb eines Jahres nach Bewilligung des Beitrags eine detaillierte Abrechnung einzureichen.
+
+<sup>2</sup> Die Auszahlung von Beiträgen kann gestaffelt oder an Bedingungen geknüpft werden.
+
+###### § 13
+
+<sup>1</sup> Wer Beiträge zugesprochen erhält, ist verpflichtet, diese gesuchskonform zu verwenden.
+
+<sup>2</sup> Bei einer nicht gesuchskonformen Verwendung der Beiträge werden die Beitragszahlungen eingestellt und bereits ausgerichtete Beiträge werden ganz oder teilweise zurückgefordert.
+
+<sup>3</sup> Zugesprochene Beiträge werden nach Ablauf von zwei Jahren seit der Beitragssprechung nicht mehr ausbezahlt, falls das Projekt innert dieser Frist nicht verwirklicht worden ist.
+
+# V. Übergangsbestimmung
+
+###### § 14
+
+<sup>1</sup> Die bisherigen Mitglieder der Sport-Toto-Kommission übernehmen als Mitglieder der Swisslos-Sportfonds-Kommission die Aufgaben bis zum Ablauf der Amtsperiode.
+
+# VI. Schlussbestimmung
+
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4] Auf den gleichen Zeitpunkt wird die Verordnung betreffend die Verwendung des dem Kanton Basel-Stadt zufallenden Gewinnanteils aus den Sport-Toto-Wettbewerben vom 12. Januar 1987 aufgehoben.
+
+KB 10.11.2012
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.11.2012 | 11.11.2012 | Erlass | Erstfassung | KB 10.11.2012 |
+| 08.12.2020 | 01.01.2021 | Ingress | geändert | KB 12.12.2020 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.11.2012 | 11.11.2012 | Erstfassung | KB 10.11.2012 |
+| Ingress | 08.12.2020 | 01.01.2021 | geändert | KB 12.12.2020 |
+
+[^1]: SG 371.100.
+[^2]: SG 561.100
+[^3]: SG 561.110
+[^4]: Wirksam seit 11. 11. 2012.
