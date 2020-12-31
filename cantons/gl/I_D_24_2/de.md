@@ -3,179 +3,210 @@ jurisdiction: "GL"
 number: "I D/24/2"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2014-08-15"
-source: "https://www.lexfind.ch/tolv/37270/de"
+version: "2021-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/24/2/versions/2198/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7385"
-format: "pdf"
+format: "lexwork"
 ---
 
 I D/24/2
-Publikationsverordnung
-Vom 12. August 2014 (Stand 15. August 2014)
+
+Publikationsverordnung \*
+
+(PubV)
+
+Vom 12.08.2014 (Stand 01.01.2021)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 Buchstabe b der Verfassung des Kantons Glarus 1) und
-das Publikationsgesetz2),
-verordnet:
-Art. 1
 
-Gegenstand
+gestützt auf das Publikationsgesetz[^1], \*
 
-Diese Verordnung enthält die Ausführungsbestimmungen zum Publikationsgesetz. Sie regelt zudem die durch den Kanton zu gewährleistende Einsichtnahme in Rechtsquellen des Bundes.
-1
+erlässt:
 
-Art. 2
+###### Art. 1 Gegenstand
 
-Zusätzliche Inhalte der Gesetzessammlung
+<sup>1</sup> Diese Verordnung enthält die Ausführungsbestimmungen zum Publikationsgesetz. Sie regelt zudem die durch den Kanton zu gewährleistende Einsichtnahme in Rechtsquellen des Bundes.
 
-In der Gesetzessammlung werden ausser den im Gesetz aufgeführten Gegenständen veröffentlicht:
-a.
-die Beschlüsse über kantonale Schutzgebiete;
-b.
-die vom Kanton erteilten Konzessionen, soweit der Inhalt von öffentlichem Interesse ist;
-c.
-die Statuten von Zweckverbänden;
-d.
-die grundlegenden Erlasse der Landeskirchen.
-2
-Die Wirkamkeit des in den Buchstaben c und d aufgeführten Rechtsstoffes
-richtet sich nach der Gemeindegesetzgebung bzw. den kirchlichen Vorschriften.
-3
-Weitere Erlasse können in die Gesetzessammlung aufgenommen werden,
-soweit an deren Publikation ein öffentliches Interesse besteht.
-1
+###### Art. 2 Zusätzliche Inhalte der Gesetzessammlung
 
-Art. 3
+<sup>1</sup> In der Gesetzessammlung werden ausser den im Gesetz aufgeführten Gegenständen veröffentlicht:
 
-Ausnahmen von der Veröffentlichung in der Gesetzessammlung
+- a. die Beschlüsse über kantonale Schutzgebiete;
+- b. die vom Kanton erteilten Konzessionen, soweit der Inhalt von öffentlichem Interesse ist;
+- c. die Statuten von Zweckverbänden;
+- d. die grundlegenden Erlasse der Landeskirchen.
 
-Nicht in der Gesetzessammlung veröffentlicht werden:
-a.
-allgemeinverbindliche Erlasse, die einen konkreten Sachverhalt regeln
-(Allgemeinverfügungen);
-b.
-die Statuten und Reglemente der Glarner Kantonalbank sowie die Erlasse der übrigen juristischen Personen des kantonalen öffentlichen
-Rechts, soweit deren Inhalt keine unmittelbaren Auswirkungen auf die
-Bürgerinnen und Bürger hat.
-2
-Von der Veröffentlichung des interkantonalen Rechts in der Gesetzessammlung kann abgesehen werden, wenn eine gleichwertige Publikation
-des Bundes oder auf interkantonaler Ebene zur Verfügung steht. In diesem
-Fall wird in der Gesetzessammlung auf die ausserkantonale Publikation verwiesen.
-1
+<sup>2</sup> Die Wirkamkeit des in den Buchstaben c und d aufgeführten Rechtsstoffes richtet sich nach der Gemeindegesetzgebung bzw. den kirchlichen Vorschriften.
 
-1)
-2)
+<sup>3</sup> Weitere Erlasse können in die Gesetzessammlung aufgenommen werden, soweit an deren Publikation ein öffentliches Interesse besteht.
 
-GS I A/1/1
-GS I D/24/1
+###### Art. 3 Ausnahmen von der Veröffentlichung in der Gesetzessammlung
+
+<sup>1</sup> Nicht in der Gesetzessammlung veröffentlicht werden:
+
+- a. allgemeinverbindliche Erlasse, die einen konkreten Sachverhalt regeln (Allgemeinverfügungen);
+- b. die Statuten und Reglemente der Glarner Kantonalbank sowie die Erlasse der übrigen juristischen Personen des kantonalen öffentlichen Rechts, soweit deren Inhalt keine unmittelbaren Auswirkungen auf die Bürgerinnen und Bürger hat.
+
+<sup>2</sup> Von der Veröffentlichung des interkantonalen Rechts in der Gesetzessammlung kann abgesehen werden, wenn eine gleichwertige Publikation des Bundes oder auf interkantonaler Ebene zur Verfügung steht. In diesem Fall wird in der Gesetzessammlung auf die ausserkantonale Publikation verwiesen.
+
+<sup>3</sup> Im Übrigen kann von der Veröffentlichung von Erlassen und Vereinbarungen des Kantons und interkantonaler Organe in der Gesetzessammlung abgesehen werden, wenn sie sich an einen begrenzten, abschliessend bestimmbaren Personenkreis richten und dessen Information auf andere Weise sichergestellt wird.
+
+###### Art. 4 Zeitpunkt der Veröffentlichung
+
+<sup>1</sup> Die Veröffentlichung der allgemeinverbindlichen Erlasse und Vereinbarungen erfolgt in der Sammlung Behördlicher Erlasse (SBE) in der Regel mindestens zehn Tage vor dem Inkrafttreten.
+
+###### Art. 5 Ausserordentliche Veröffentlichung des Rechtsstoffes
+
+<sup>1</sup> Die ausserordentliche Veröffentlichung des in die Gesetzessammlung gehörenden Rechtsstoffes erfolgt, wenn die Publikation in der Gesetzessammlung durch aussergewöhnliche Umstände verunmöglicht ist oder die Wirksamkeit auf besondere Weise sichergestellt werden muss.
+
+<sup>2</sup> Die Veröffentlichung erfolgt nach Weisung des Regierungsrates in Radio, Fernsehen, durch Flugblätter oder auf andere Weise.
+
+###### Art. 6 Berichtigung und Aktualisierung von Rechtstexten
+
+<sup>1</sup> Fehler in Rechtstexten, die offensichtlich nicht dem Beschluss des erlassenden Organs entsprechen, werden berichtigt, soweit sich der korrekte Inhalt zweifelsfrei feststellen lässt.
+
+<sup>2</sup> Berichtigungen gemäss Absatz 1 erfolgen namentlich bei Grammatik-, Rechtschreib- und Darstellungsfehlern sowie falschen Verweisen, gesetzgebungstechnischen Fehlern und begrifflichen Unstimmigkeiten.
+
+<sup>3</sup> Angaben in Rechtstexten wie Bezeichnungen von Verwaltungseinheiten, Verweise, Fundstellen oder Abkürzungen, die geändert haben, werden durch Fussnotenhinweise aktualisiert.
+
+###### Art. 7 Verzeichnis des neu veröffentlichten Rechtsstoffes
+
+<sup>1</sup> Im Amtsblatt erscheint regelmässig ein Verzeichnis des neu in der Gesetzessammlung veröffentlichten Rechtsstoffes unter Angabe der Titel sowie der Publikationsdaten.
+
+###### Art. 8 Abgabe von Separatdrucken
+
+<sup>1</sup> Separatdrucke zur Abgabe gegen den Selbstkostenpreis können erstellt werden, wenn dafür eine erhebliche Nachfrage besteht.
+
+###### Art. 9 Kantonale Einsichtstelle für Rechtsquellen des Bundes
+
+<sup>1</sup> Kantonale Einsichtstelle für Rechtsquellen des Bundes im Sinne der eidgenössischen Publikationsgesetzgebung ist die Staatskanzlei.
+
+###### Art. 9a \* Erscheinungsform des Amtsblattes
+
+<sup>1</sup> Das Amtsblatt wird in elektronischer Form veröffentlicht. Die Staatskanzlei macht die Internetseite bekannt, auf welcher das Amtsblatt veröffentlicht wird.
+
+<sup>2</sup> Massgeblich ist die im PDF-Format im Internet veröffentlichte und mit einer elektronischen Signatur versehene Bekanntmachung.
+
+###### Art. 10 Erscheinungsweise des Amtsblattes
+
+<sup>1</sup> Das Amtsblatt erscheint einmal wöchentlich, in der Regel mittwochs. \*
+
+<sup>1a</sup> Ausserordentliche Bekanntmachungen werden an dem Tag veröffentlicht, welchen die publizierende Stelle festgelegt hat. \*
+
+<sup>2</sup> Auf Ersuchen hin kann bei der Staatskanzlei eine gedruckte Ausgabe des Amtsblattes bezogen werden. \*
+
+<sup>3</sup> Lokale Printmedien können das Amtsblatt teilweise oder vollständig in ihren Presseerzeugnissen abdrucken. Beim Abdruck ist auf die Rechtsverbindlichkeit der elektronischen Form hinzuweisen. \*
+
+###### Art. 11 \* …
+
+###### Art. 11a \* Publizierende Stellen
+
+<sup>1</sup> Öffentliche Organe und Private, die Bekanntmachungen zur Veröffentlichung einreichen, werden als publizierende Stellen bezeichnet.
+
+<sup>2</sup> Publizierende Stellen sind insbesondere:
+
+- a. Behörden und Organisationseinheiten des Kantons inklusive der Gerichte;
+- b. Gemeinden;
+- c. juristischen Personen des kantonalen und kommunalen öffentlichen Rechts, die eine öffentliche Aufgabe erfüllen;
+- d. Private, soweit ihnen von Kanton oder Gemeinden die Erfüllung öffentlicher Aufgaben übertragen ist, sie aufgrund gesetzlicher Bestimmungen zur Publikation verpflichtet sind oder die Bekanntmachung im allgemeinen Interesse liegt.
+
+<sup>3</sup> Publizierende Stellen können auch öffentliche Organe anderer Kantone oder des Bundes sein.
+
+<sup>4</sup> Die publizierenden Stellen sind für die inhaltliche und formelle Richtigkeit der Bekanntmachungen verantwortlich.
+
+###### Art. 11b \* Wiedergabesicherheit und Rückverfolgbarkeit
+
+<sup>1</sup> Die Staatskanzlei stellt sicher, dass die im Amtsblatt veröffentlichten Bekanntmachungen:
+
+- a. tatsächlich von den sie veranlassenden publizierenden Stellen stammen;
+- b. nach der Veröffentlichung nicht unberechtigt oder unbeabsichtigt verändert werden.
+
+<sup>2</sup> Sie ergreift die dazu notwendigen technischen und organisatorischen Massnahmen.
+
+###### Art. 11c \* Erschliessbarkeit
+
+<sup>1</sup> Die im Amtsblatt veröffentlichten Bekanntmachungen sind mit einer Suchfunktion erschlossen, die insbesondere eine Suche nach Rubrik, publizierender Stelle, Gebiet, Datum und nach Stichworten ermöglicht.
+
+<sup>2</sup> Der direkte Zugriff auf einzelne Bekanntmachungen mit der Suchfunktion ist für 90 Tage ab deren Veröffentlichung möglich. Danach bleiben die Bekanntmachungen für maximal fünf Jahre in einem Zwischenarchiv für die Öffentlichkeit zugänglich.
+
+<sup>3</sup> Die publizierenden Stellen können bei der Veröffentlichung der Bekanntmachungen in begründeten Fällen eine längere oder kürzere Dauer vorsehen.
+
+<sup>4</sup> Spezialgesetzliche Regelungen bleiben vorbehalten.
+
+###### Art. 11d \* Berichtigung fehlerhafter Bekanntmachungen
+
+<sup>1</sup> Fehler in Bekanntmachungen, die offensichtlich nicht dem Beschluss der publizierenden Stelle entsprechen, werden berichtigt, soweit sich der korrekte Inhalt zweifelsfrei feststellen lässt.
+
+<sup>2</sup> Die berichtigte Bekanntmachung wird als solche gekennzeichnet. Sie ist mit der ursprünglichen, fehlerhaften Bekanntmachung zu verknüpfen.
+
+###### Art. 12 \* …
+
+###### Art. 12a \* Publikationsgebühren
+
+<sup>1</sup> Für die Veröffentlichung von Bekanntmachungen erhebt die Staatskanzlei bei den publizierenden Stellen Gebühren, sofern dies aufgrund gesetzlicher Regelungen nicht ausgeschlossen ist.
+
+<sup>2</sup> Die Staatskanzlei legt die Publikationsgebühren pauschal pro Rubrik fest. Die Pauschalen betragen 20 bis 200 Franken. Für Bekanntmachungen grossen Umfangs oder mit Anhängen kann sie einen Zuschlag erheben.
+
+<sup>3</sup> Für Bekanntmachungen, die nicht über die Amtsblatt-Applikation online erfasst werden, kann die Staatskanzlei einen Erfassungszuschlag von 50 Franken erheben.
+
+###### Art. 12b \* Bezugsgebühren, Abonnement
+
+<sup>1</sup> Die gedruckte Ausgabe des Amtsblattes kann bei der Staatskanzlei einzeln oder als Abonnement bezogen werden.
+
+<sup>2</sup> Die Gebühr beträgt drei Franken pro Ausgabe.
+
+<sup>3</sup> Ein Abonnement kann jederzeit bestellt werden. Die Mindestlaufdauer beträgt drei Monate. Danach kann das Abonnement jederzeit auf die nächstmögliche Ausgabe hin gekündigt werden.
+
+<sup>4</sup> Die Rechnungstellung für das Abonnement erfolgt jeweils Ende Jahr oder bei Kündigung.
+
+###### Art. 13 Zuständigkeit
+
+<sup>1</sup> Der Vollzug des Publikationsgesetzes und dieser Verordnung obliegt der Staatskanzlei.
+
+<sup>2</sup> Sie achtet auf eine verständliche Sprache und sorgt für eine zeitgemässe Präsentation sowie eine bürgerfreundliche Erschliessung der Inhalte.
 
 SBE 2014 58
 
-1
+# Änderungstabelle - Nach Beschluss
 
-I D/24/2
-Im Übrigen kann von der Veröffentlichung von Erlassen und Vereinbarungen des Kantons und interkantonaler Organe in der Gesetzessammlung abgesehen werden, wenn sie sich an einen begrenzten, abschliessend bestimmbaren Personenkreis richten und dessen Information auf andere Weise
-sichergestellt wird.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 12.08.2014 | 15.08.2014 | Erlass | Erstfassung | SBE 2014 58 |
+| 15.12.2020 | 01.01.2021 | Erlasstitel | geändert | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Ingress | geändert | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 9a | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 10 Abs. 1 | geändert | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 10 Abs. 1a | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 10 Abs. 2 | geändert | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 10 Abs. 3 | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 11 | aufgehoben | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 11a | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 11b | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 11c | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 11d | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 12 | aufgehoben | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 12a | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 12b | eingefügt | SBE 2020 41 |
 
-Art. 4
+# Änderungstabelle - Nach Artikel
 
-Zeitpunkt der Veröffentlichung
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.08.2014 | 15.08.2014 | Erstfassung | SBE 2014 58 |
+| Erlasstitel | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 41 |
+| Ingress | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 41 |
+| Art. 9a | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 10 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 41 |
+| Art. 10 Abs. 1a | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 10 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 41 |
+| Art. 10 Abs. 3 | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 11 | 15.12.2020 | 01.01.2021 | aufgehoben | SBE 2020 41 |
+| Art. 11a | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 11b | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 11c | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 11d | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 12 | 15.12.2020 | 01.01.2021 | aufgehoben | SBE 2020 41 |
+| Art. 12a | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 12b | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
 
-Die Veröffentlichung der allgemeinverbindlichen Erlasse und Vereinbarungen erfolgt in der Sammlung Behördlicher Erlasse (SBE) in der Regel mindestens zehn Tage vor dem Inkrafttreten.
-1
-
-Art. 5
-
-Ausserordentliche Veröffentlichung des Rechtsstoffes
-
-Die ausserordentliche Veröffentlichung des in die Gesetzessammlung gehörenden Rechtsstoffes erfolgt, wenn die Publikation in der Gesetzessammlung durch aussergewöhnliche Umstände verunmöglicht ist oder die Wirksamkeit auf besondere Weise sichergestellt werden muss.
-2
-Die Veröffentlichung erfolgt nach Weisung des Regierungsrates in Radio,
-Fernsehen, durch Flugblätter oder auf andere Weise.
-1
-
-Art. 6
-
-Berichtigung und Aktualisierung von Rechtstexten
-
-Fehler in Rechtstexten, die offensichtlich nicht dem Beschluss des erlassenden Organs entsprechen, werden berichtigt, soweit sich der korrekte Inhalt zweifelsfrei feststellen lässt.
-2
-Berichtigungen gemäss Absatz 1 erfolgen namentlich bei Grammatik-,
-Rechtschreib- und Darstellungsfehlern sowie falschen Verweisen, gesetzgebungstechnischen Fehlern und begrifflichen Unstimmigkeiten.
-3
-Angaben in Rechtstexten wie Bezeichnungen von Verwaltungseinheiten,
-Verweise, Fundstellen oder Abkürzungen, die geändert haben, werden durch
-Fussnotenhinweise aktualisiert.
-1
-
-Art. 7
-
-Verzeichnis des neu veröffentlichten Rechtsstoffes
-
-Im Amtsblatt erscheint regelmässig ein Verzeichnis des neu in der Gesetzessammlung veröffentlichten Rechtsstoffes unter Angabe der Titel sowie
-der Publikationsdaten.
-1
-
-Art. 8
-
-Abgabe von Separatdrucken
-
-Separatdrucke zur Abgabe gegen den Selbstkostenpreis können erstellt
-werden, wenn dafür eine erhebliche Nachfrage besteht.
-1
-
-Art. 9
-
-Kantonale Einsichtstelle für Rechtsquellen des Bundes
-
-Kantonale Einsichtstelle für Rechtsquellen des Bundes im Sinne der eidgenössischen Publikationsgesetzgebung ist die Staatskanzlei.
-1
-
-2
-
-I D/24/2
-Art. 10
-
-Erscheinungsweise des Amtsblattes
-
-Das Amtsblatt erscheint in der Regel wöchentlich.
-Der Vertrieb der gedruckten Ausgabe erfolgt durch Beilage zu speziell auf
-das Kantonsgebiet ausgerichteten Presseerzeugnissen, durch Gratisabgabe
-an die Gemeinden sowie durch Zustellung an die Abonnenten.
-1
-2
-
-Art. 11
-
-Bekanntmachungen von Organisationen des Privatrechts
-
-Bekanntmachungen von Organisationen des Privatrechts werden zur Veröffentlichung im Amtsblatt entgegen genommen, wenn es um die Erfüllung
-einer von einem Gemeinwesen übertragenen öffentlichen Aufgabe geht oder
-die Organisation in Erfüllung einer im öffentlichen Interesse liegenden Tätigkeit darum ersucht.
-1
-
-Art. 12
-
-Kostenpflichtige Veröffentlichungen; Abonnementskosten
-
-Für die kostenpflichtigen Veröffentlichungen im Amtsblatt werden 2 Franken pro Millimeterzeile erhoben.
-2
-Für das Jahresabonnement der gedruckten Ausgabe des Amtsblattes werden 80 Franken zuzüglich Porto erhoben.
-3
-Die Preise gemäss den Absätzen 1 und 2 können bei erheblicher Teuerung
-entsprechend angepasst werden.
-1
-
-Art. 13
-
-Zuständigkeit
-
-Der Vollzug des Publikationsgesetzes und dieser Verordnung obliegt der
-Staatskanzlei.
-2
-Sie achtet auf eine verständliche Sprache und sorgt für eine zeitgemässe
-Präsentation sowie eine bürgerfreundliche Erschliessung der Inhalte.
-1
-
-3
+[^1]: GS I D/24/1
