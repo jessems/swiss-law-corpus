@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Multilaterale Vereinbarung vom 29. Oktober 2014 der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (mit Beilage)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2016-759-20200101-de-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-759-20210101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 2015[^1]
 
 In Kraft getreten am 1. Januar 2017
 
-(Stand am 1. Januar 2020)
+(Stand am 1. Januar 2021)
 
 In der Erwägung, dass die Staaten der Unterzeichner der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen beziehungsweise des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll zur Änderung des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen geänderten Fassung («Amtshilfeübereinkommen»)[^2] oder darunter fallende Hoheitsgebiete sind oder das Amtshilfeübereinkommen unterzeichnet oder ihre entsprechende Absicht bekundet haben und anerkennen, dass das Amtshilfeübereinkommen vor dem ersten Austausch von Informationen über Finanzkonten für sie in Kraft und wirksam sein muss;
 
@@ -237,12 +237,12 @@ C. Erweiterte Überprüfungsverfahren für Konten von hohem Wert. Die folgenden 
   - a) Werden bei der in Unterabschnitt C beschriebenen erweiterten Überprüfung von Konten von hohem Wert keine der in Unterabschnitt B Nummer 2 aufgeführten Indizien festgestellt und wird das Konto nicht nach Unterabschnitt C Nummer 4 als Konto einer meldepflichtigen Person identifiziert, sind keine weiteren Massnahmen erforderlich, bis eine Änderung der Gegebenheiten eintritt, die dazu führt, dass dem Konto ein oder mehrere Indizien zugeordnet werden.
   - b) Werden bei der in Unterabschnitt C beschriebenen erweiterten Überprüfung von Konten von hohem Wert Indizien nach Unterabschnitt B Nummer 2 Buchstaben a–e festgestellt oder tritt anschliessend eine Änderung der Gegebenheiten ein, die dazu führt, dass dem Konto ein oder mehrere Indizien zugeordnet werden, so muss das meldende Finanzinstitut das Konto für jeden meldepflichtigen Staat, für den ein Indiz festgestellt wird, als meldepflichtiges Konto betrachten, es sei denn, es entscheidet sich für die Anwendung von Unterabschnitt B Nummer 6 und eine der in jenem Unterabschnitt genannten Ausnahmen trifft auf dieses Konto zu.
   - c) Werden bei der in Unterabschnitt C beschriebenen erweiterten Überprüfung von Konten von hohem Wert ein Postlagerungsauftrag oder eine c/o-Anschrift festgestellt und werden keine andere Anschrift und keine der in Unterabschnitt B Nummer 2 Buchstaben a–e aufgeführten Indizien für den Kontoinhaber festgestellt, muss das meldende Finanzinstitut vom Kontoinhaber eine Selbstauskunft oder Belege beschaffen, um die steuerliche(n) Ansässigkeit(en) des Kontoinhabers festzustellen. Kann das meldende Finanzinstitut keine Selbstauskunft oder Belege beschaffen, muss es das Konto als nicht dokumentiertes Konto melden.
-- 6. Bei einem bestehenden Konto einer natürlichen Person, das zum 31. Dezember […] kein Konto von hohem Wert ist, zum letzten Tag eines darauffolgenden Kalenderjahrs jedoch ein Konto von hohem Wert ist, muss das meldende Finanzinstitut die in diesem Unterabschnitt beschriebenen erweiterten Überprüfungsverfahren für dieses Konto innerhalb des auf das Kalenderjahr, in dem das Konto ein Konto von hohem Wert wird, folgenden Kalenderjahrs abschliessen. Wird das Konto aufgrund dieser Überprüfung als meldepflichtiges Konto identifiziert, so muss das meldende Finanzinstitut die erforderlichen kontobezogenen Informationen für das Jahr, in dem das Konto als meldepflichtiges Konto identifiziert wird, und für die Folgejahre jährlich melden, es sei denn, der Kontoinhaber ist keine meldepflichtige Person mehr.
+- 6. Bei einem bestehenden Konto einer natürlichen Person, das zum 31. Dezember [...] kein Konto von hohem Wert ist, zum letzten Tag eines darauffolgenden Kalenderjahrs jedoch ein Konto von hohem Wert ist, muss das meldende Finanzinstitut die in diesem Unterabschnitt beschriebenen erweiterten Überprüfungsverfahren für dieses Konto innerhalb des auf das Kalenderjahr, in dem das Konto ein Konto von hohem Wert wird, folgenden Kalenderjahrs abschliessen. Wird das Konto aufgrund dieser Überprüfung als meldepflichtiges Konto identifiziert, so muss das meldende Finanzinstitut die erforderlichen kontobezogenen Informationen für das Jahr, in dem das Konto als meldepflichtiges Konto identifiziert wird, und für die Folgejahre jährlich melden, es sei denn, der Kontoinhaber ist keine meldepflichtige Person mehr.
 - 7. Führt ein meldendes Finanzinstitut die in Unterabschnitt C genannten erweiterten Überprüfungsverfahren für ein Konto von hohem Wert durch, so ist es in den Folgejahren nicht verpflichtet, für dasselbe Konto von hohem Wert diese Verfahren erneut durchzuführen, abgesehen von der Nachfrage beim Kundenbetreuer nach Nummer 4, es sei denn, es handelt sich um ein nicht dokumentiertes Konto, bei dem das meldende Finanzinstitut diese Verfahren jährlich erneut durchführen sollte, bis das Konto nicht mehr undokumentiert ist.
 - 8. Tritt bei einem Konto von hohem Wert eine Änderung der Gegebenheiten ein, die dazu führt, dass dem Konto ein oder mehrere in Unterabschnitt B Nummer 2 beschriebene Indizien zugeordnet wird, so muss das meldende Finanzinstitut das Konto für jeden meldepflichtigen Staat, für den ein Indiz festgestellt wird, als meldepflichtiges Konto betrachten, es sei denn, es entscheidet sich für die Anwendung von Unterabschnitt B Nummer 6 und eine der in jenem Unterabschnitt genannten Ausnahmen trifft auf dieses Konto zu.
 - 9. Ein meldendes Finanzinstitut muss Verfahren einrichten, mit denen sichergestellt wird, dass die Kundenbetreuer Änderungen der Gegebenheiten bei einem Konto erkennen. Wird ein Kundenbetreuer beispielsweise benachrichtigt, dass der Kontoinhaber eine neue Postanschrift in einem meldepflichtigen Staat hat, so muss das meldende Finanzinstitut die neue Anschrift als eine Änderung der Gegebenheiten betrachten und ist, sofern es sich für die Anwendung von Unterabschnitt B Nummer 6 entscheidet, dazu verpflichtet, die entsprechenden Unterlagen vom Kontoinhaber zu beschaffen.
 
-D. Die Überprüfung von bestehenden Konten natürlicher Personen muss bis zum […] abgeschlossen sein.
+D. Die Überprüfung von bestehenden Konten natürlicher Personen muss bis zum [...] abgeschlossen sein.
 
 E. Ein bestehendes Konto einer natürlichen Person, das nach diesem Abschnitt als meldepflichtiges Konto identifiziert wurde, gilt in allen Folgejahren als meldepflichtiges Konto, es sei denn, der Kontoinhaber ist keine meldepflichtige Person mehr.
 
@@ -260,9 +260,9 @@ C. Tritt bei einem Neukonto einer natürlichen Person eine Änderung der Gegeben
 
 Die folgenden Verfahren gelten für die Identifizierung meldepflichtiger Konten unter den bestehenden Konten von Rechtsträgern.
 
-A. Nicht überprüfungs-, identifizierungs- oder meldepflichtige Konten von Rechtsträgern. Sofern sich das meldende Finanzinstitut nicht entweder für alle bestehenden Konten von Rechtsträgern oder jeweils für eine eindeutig identifizierte Gruppe dieser Konten anderweitig entscheidet, muss ein bestehendes Konto eines Rechtsträgers, das zum 31. Dezember […] einen Gesamtkontosaldo oder –wert von höchstens 250 000 US-Dollar aufweist, nicht als meldepflichtiges Konto überprüft, identifiziert oder gemeldet werden, bis der Gesamtkontosaldo oder -wert zum letzten Tag eines darauffolgenden Kalenderjahrs diesen Betrag übersteigt.
+A. Nicht überprüfungs-, identifizierungs- oder meldepflichtige Konten von Rechtsträgern. Sofern sich das meldende Finanzinstitut nicht entweder für alle bestehenden Konten von Rechtsträgern oder jeweils für eine eindeutig identifizierte Gruppe dieser Konten anderweitig entscheidet, muss ein bestehendes Konto eines Rechtsträgers, das zum 31. Dezember [...] einen Gesamtkontosaldo oder –wert von höchstens 250 000 US-Dollar aufweist, nicht als meldepflichtiges Konto überprüft, identifiziert oder gemeldet werden, bis der Gesamtkontosaldo oder -wert zum letzten Tag eines darauffolgenden Kalenderjahrs diesen Betrag übersteigt.
 
-B. Überprüfungspflichtige Konten von Rechtsträgern. Ein bestehendes Konto eines Rechtsträgers mit einem Gesamtkontosaldo oder -wert von mehr als 250 000 US-Dollar zum 31. Dezember […] und ein bestehendes Konto eines Rechtsträgers, dessen Gesamtkontosaldo oder ‑wert zum 31. Dezember […] diesen Betrag nicht übersteigt, zum letzten Tag eines darauffolgenden Kalenderjahrs jedoch diesen Betrag übersteigt, muss nach den in Unterabschnitt D festgelegten Verfahren überprüft werden.
+B. Überprüfungspflichtige Konten von Rechtsträgern. Ein bestehendes Konto eines Rechtsträgers mit einem Gesamtkontosaldo oder -wert von mehr als 250 000 US-Dollar zum 31. Dezember [...] und ein bestehendes Konto eines Rechtsträgers, dessen Gesamtkontosaldo oder ‑wert zum 31. Dezember [...] diesen Betrag nicht übersteigt, zum letzten Tag eines darauffolgenden Kalenderjahrs jedoch diesen Betrag übersteigt, muss nach den in Unterabschnitt D festgelegten Verfahren überprüft werden.
 
 C. Meldepflichtige Konten von Rechtsträgern. Von den in Unterabschnitt B beschriebenen bestehenden Konten von Rechtsträgern gelten nur diejenigen Konten als meldepflichtige Konten, die von einem oder mehreren Rechtsträgern gehalten werden, die meldepflichtige Personen sind, oder von passiven NFEs mit einer oder mehreren beherrschenden Personen, die meldepflichtige Personen sind.
 
@@ -281,8 +281,8 @@ D. Überprüfungsverfahren für die Identifizierung meldepflichtiger Konten von 
 
 E. Überprüfungszeitraum und zusätzliche Verfahren für bestehende Konten von Rechtsträgern.
 
-- 1. Die Überprüfung bestehender Konten von Rechtsträgern mit einem Gesamtkontosaldo oder -wert von mehr als 250 000 US-Dollar zum 31. Dezember […] muss bis 31. Dezember […] abgeschlossen sein.
-- 2. Die Überprüfung bestehender Konten von Rechtsträgern, deren Gesamtkontosaldo oder -wert zum 31. Dezember […] 250 000 US-Dollar nicht übersteigt, zum 31. Dezember eines Folgejahres jedoch diesen Betrag übersteigt, muss innerhalb des Kalenderjahrs nach dem Jahr, in dem der Gesamtkontosaldo oder -wert diesen Betrag übersteigt, abgeschlossen sein.
+- 1. Die Überprüfung bestehender Konten von Rechtsträgern mit einem Gesamtkontosaldo oder -wert von mehr als 250 000 US-Dollar zum 31. Dezember [...] muss bis 31. Dezember [...] abgeschlossen sein.
+- 2. Die Überprüfung bestehender Konten von Rechtsträgern, deren Gesamtkontosaldo oder -wert zum 31. Dezember [...] 250 000 US-Dollar nicht übersteigt, zum 31. Dezember eines Folgejahres jedoch diesen Betrag übersteigt, muss innerhalb des Kalenderjahrs nach dem Jahr, in dem der Gesamtkontosaldo oder -wert diesen Betrag übersteigt, abgeschlossen sein.
 - 3. Tritt bei einem bestehenden Konto eines Rechtsträgers eine Änderung der Gegebenheiten ein, aufgrund deren dem meldenden Finanzinstitut bekannt ist oder bekannt sein müsste, dass die Selbstauskunft oder andere kontobezogene Unterlagen nicht zutreffend oder unglaubwürdig sind, so muss es den Status des Kontos nach den in Unterabschnitt D festgelegten Verfahren neu bestimmen.
 
 ## Abschnitt VI: Sorgfaltspflichten bei Neukonten von Rechtsträgern
@@ -379,14 +379,14 @@ B. Nicht meldendes Finanzinstitut
 - 8.
   Der Ausdruck «qualifizierter Kreditkartenanbieter» bedeutet ein Finanzinstitut, das folgende Voraussetzungen erfüllt:
   - a) Das Finanzinstitut gilt nur als Finanzinstitut, weil es ein Kreditkartenanbieter ist, der Einlagen nur akzeptiert, wenn ein Kunde eine Zahlung leistet, die einen in Bezug auf die Karte fälligen Saldo übersteigt, und die Überzahlung nicht unverzüglich an den Kunden zurücküberwiesen wird; und
-  - b) spätestens ab dem […] setzt das Finanzinstitut Massnahmen und Verfahren um, die entweder verhindern, dass ein Kunde eine Überzahlung in Höhe von mehr als 50 000 US-Dollar leistet, oder sicherstellen, dass jede Überzahlung eines Kunden, die über diesem Betrag liegt, dem Kunden innerhalb von 60 Tagen zurückerstattet wird, wobei in beiden Fällen die Vorschriften für die Zusammenfassung von Konten und die Währungsumrechnung nach Abschnitt VII Unterabschnitt C gelten. Überzahlungen von Kunden in diesem Sinne umfassen nicht Guthaben im Zusammenhang mit strittigen Abbuchungen, schliessen jedoch Guthaben infolge der Rückgabe von Waren ein.
+  - b) spätestens ab dem [...] setzt das Finanzinstitut Massnahmen und Verfahren um, die entweder verhindern, dass ein Kunde eine Überzahlung in Höhe von mehr als 50 000 US-Dollar leistet, oder sicherstellen, dass jede Überzahlung eines Kunden, die über diesem Betrag liegt, dem Kunden innerhalb von 60 Tagen zurückerstattet wird, wobei in beiden Fällen die Vorschriften für die Zusammenfassung von Konten und die Währungsumrechnung nach Abschnitt VII Unterabschnitt C gelten. Überzahlungen von Kunden in diesem Sinne umfassen nicht Guthaben im Zusammenhang mit strittigen Abbuchungen, schliessen jedoch Guthaben infolge der Rückgabe von Waren ein.
 - 9. Der Ausdruck «ausgenommener Organismus für gemeinsame Anlagen» bedeutet ein Investmentunternehmen, das als Organismus für gemeinsame Anlagen der Aufsicht untersteht, sofern sämtliche Beteiligungen an dem Organismus für gemeinsame Anlagen von natürlichen Personen oder Rechtsträgern, die keine meldepflichtigen Personen sind, oder über diese gehalten werden, mit Ausnahme eines passiven NFE mit beherrschenden Personen, die meldepflichtige Personen sind.
 -
   Ein Investmentunternehmen, das als Organismus für gemeinsame Anlagen der Aufsicht untersteht, gilt auch dann nach Unterabschnitt B Nummer 9 als ausgenommener Organismus für gemeinsame Anlagen, wenn der Organismus für gemeinsame Anlagen effektive Inhaberanteile ausgibt, sofern:
-  - a) der Organismus für gemeinsame Anlagen nach dem […] keine effektiven Inhaberanteile ausgegeben hat oder ausgibt;
+  - a) der Organismus für gemeinsame Anlagen nach dem [...] keine effektiven Inhaberanteile ausgegeben hat oder ausgibt;
   - b) der Organismus für gemeinsame Anlagen bei Rückkauf alle diese Anteile einzieht;
   - c) der Organismus für gemeinsame Anlagen die in den Abschnitten II–VII aufgeführten Verfahren zur Erfüllung der Sorgfaltspflichten durchführt und alle meldepflichtigen Informationen zu diesen Anteilen meldet, wenn diese zum Einlösen oder zu sonstiger Zahlung vorgelegt werden; und
-  - d) der Organismus für gemeinsame Anlagen über Massnahmen und Verfahren verfügt, um sicherzustellen, dass die betreffenden Anteile so bald wie möglich und auf jeden Fall vor dem […] eingelöst werden oder nicht mehr verkehrsfähig sind.
+  - d) der Organismus für gemeinsame Anlagen über Massnahmen und Verfahren verfügt, um sicherzustellen, dass die betreffenden Anteile so bald wie möglich und auf jeden Fall vor dem [...] eingelöst werden oder nicht mehr verkehrsfähig sind.
 
 C. Finanzkonto
 
@@ -409,13 +409,13 @@ C. Finanzkonto
   - c) in Form einer Rückerstattung einer aufgrund eines Versicherungsvertrags (nicht jedoch eines an Kapitalanlagen gebundenen Lebens- oder Rentenversicherungsvertrags) bereits gezahlten Prämie (abzüglich Versicherungsgebühren unabhängig von deren tatsächlicher Erhebung) bei Vertragsaufhebung oder -kündigung, Verringerung des Risikopotenzials während der Vertragslaufzeit oder Berichtigung einer Fehlbuchung oder eines vergleichbaren Fehlers in Bezug auf die Vertragsprämie;
   - d) in Form einer an den Versicherungsnehmer zahlbaren Dividende (nicht jedoch eines Schlussüberschussanteils), sofern die Dividende aus einem Versicherungsvertrag stammt, bei dem nur Leistungen nach Unterabschnitt C Nummer 8 Buchstabe b zu zahlen sind; oder
   - e) in Form einer Rückerstattung einer Prämienvorauszahlung oder eines Prämiendepots für einen Versicherungsvertrag mit mindestens jährlich fälliger Prämienzahlung, sofern die Höhe der Prämienvorauszahlung oder des Prämiendepots die nächste vertragsgemäss fällige Jahresprämie nicht übersteigt.
-- 9. Der Ausdruck «bestehendes Konto» bedeutet ein Finanzkonto, das zum […] von einem meldenden Finanzinstitut geführt wird.
-- 10. Der Ausdruck «Neukonto» bedeutet ein von einem meldenden Finanzinstitut geführtes Finanzkonto, das am oder nach dem […] eröffnet wird.
+- 9. Der Ausdruck «bestehendes Konto» bedeutet ein Finanzkonto, das zum [...] von einem meldenden Finanzinstitut geführt wird.
+- 10. Der Ausdruck «Neukonto» bedeutet ein von einem meldenden Finanzinstitut geführtes Finanzkonto, das am oder nach dem [...] eröffnet wird.
 - 11. Der Ausdruck «bestehendes» Konto natürlicher Personen» bedeutet ein bestehendes Konto, dessen Inhaber eine oder mehrere natürliche Personen sind.
 - 12. Der Ausdruck «Neukonto natürlicher Personen» bedeutet ein Neukonto, dessen Inhaber eine oder mehrere natürliche Personen sind.
 - 13. Der Ausdruck «bestehendes Konto von Rechtsträgern» bedeutet ein bestehendes Konto, dessen Inhaber ein oder mehrere Rechtsträger sind.
-- 14. Der Ausdruck «Konto von geringerem Wert» bedeutet ein bestehendes Konto natürlicher Personen mit einem Gesamtsaldo oder -wert von höchstens 1 000 000 US-Dollar zum 31. Dezember […].
-- 15. Der Ausdruck «Konto von hohem Wert» bedeutet ein bestehendes Konto natürlicher Personen mit einem Gesamtsaldo oder -wert von mehr als 1 000 000 US-Dollar zum 31. Dezember […] oder 31. Dezember eines Folgejahres.
+- 14. Der Ausdruck «Konto von geringerem Wert» bedeutet ein bestehendes Konto natürlicher Personen mit einem Gesamtsaldo oder -wert von höchstens 1 000 000 US-Dollar zum 31. Dezember [...].
+- 15. Der Ausdruck «Konto von hohem Wert» bedeutet ein bestehendes Konto natürlicher Personen mit einem Gesamtsaldo oder -wert von mehr als 1 000 000 US-Dollar zum 31. Dezember [...] oder 31. Dezember eines Folgejahres.
 - 16. Der Ausdruck «Neukonto von Rechtsträgern» bedeutet ein Neukonto, dessen Inhaber ein oder mehrere Rechtsträger sind.
 - 17.
   Der Ausdruck «ausgenommenes Konto» bedeutet eines der folgenden Konten:
@@ -456,7 +456,7 @@ C. Finanzkonto
   - f)
     Ein Einlagenkonto, das folgende Voraussetzungen erfüllt:
     - i. Das Konto besteht ausschliesslich, weil ein Kunde eine Zahlung leistet, die einen in Bezug auf eine Kreditkarte oder eine sonstige revolvierende Kreditfazilität fälligen Saldo übersteigt, und die Überzahlung nicht unverzüglich an den Kunden zurücküberwiesen wird.
-    - ii. Spätestens ab dem […] setzt das Finanzinstitut Massnahmen und Verfahren um, die entweder verhindern, dass ein Kunde eine Überzahlung in Höhe von mehr als 50 000 US-Dollar leistet, oder sicherstellen, dass jede Überzahlung eines Kunden, die über diesem Betrag liegt, dem Kunden innerhalb von 60 Tagen zurückerstattet wird, wobei in beiden Fällen die Vorschriften für die Währungsumrechnung nach Abschnitt VII Unterabschnitt C gelten. Überzahlungen von Kunden in diesem Sinne umfassen nicht Guthaben im Zusammenhang mit strittigen Abbuchungen, schliessen jedoch Guthaben infolge der Rückgabe von Waren ein.
+    - ii. Spätestens ab dem [...] setzt das Finanzinstitut Massnahmen und Verfahren um, die entweder verhindern, dass ein Kunde eine Überzahlung in Höhe von mehr als 50 000 US-Dollar leistet, oder sicherstellen, dass jede Überzahlung eines Kunden, die über diesem Betrag liegt, dem Kunden innerhalb von 60 Tagen zurückerstattet wird, wobei in beiden Fällen die Vorschriften für die Währungsumrechnung nach Abschnitt VII Unterabschnitt C gelten. Überzahlungen von Kunden in diesem Sinne umfassen nicht Guthaben im Zusammenhang mit strittigen Abbuchungen, schliessen jedoch Guthaben infolge der Rückgabe von Waren ein.
   - g) Ein sonstiges Konto, bei dem ein geringes Risiko besteht, dass es zur Steuerhinterziehung missbraucht wird, das im Wesentlichen ähnliche Eigenschaften wie die unter Unterabschnitt C Nummer 17 Buchstaben a–f beschriebenen Konten aufweist und das nach innerstaatlichem Recht als ausgenommenes Konto gilt, sofern sein Status als ausgenommenes Konto dem Zweck des gemeinsamen Meldestandards nicht entgegensteht.
 
 D. Meldepflichtiges Konto
@@ -554,78 +554,83 @@ Im Sinne dieser Erklärung:
 - www.edoeb.admin.ch/datenschutz/00626/00753/index.html
 - https://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/de/pid/71#adequacy_decision
 
-Geltungsbereich am 1. Januar 2020
+Geltungsbereich am 1. Januar 2021
 
 Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung über den automatischen Informationsaustausch über Finanzkonten in Bezug auf die folgenden Staaten und Gebiete gebunden, gemäss Abschnitt 7 Absatz 2.1 dieser Vereinbarung:
 
 |  | Wirksam ab |
 |---|---|
-| Andorra[^7] | 1. Januar 2018 |
-| Anguilla[^8] | 1. Januar 2019* |
-| Antigua und Barbuda[^9] | 1. Januar 2019 |
-| Argentinien[^10] | 1. Januar 2018 |
-| Aruba[^11] | 1. Januar 2019 |
-| Aserbaidschan[^12] | 1. Januar 2020 |
-| Australien[^13] | 1. Januar 2017 |
-| Bahamas[^14] | 1. Januar 2019* |
-| Bahrain[^15] | 1. Januar 2019* |
-| Barbados[^16] | 1. Januar 2018 |
-| Belize[^17] | 1. Januar 2018 |
-| Bermuda[^18] | 1. Januar 2018* |
-| Brasilien[^19] | 1. Januar 2018 |
-| Britische Jungferninseln[^20] | 1. Januar 2018* |
-| Chile[^21] | 1. Januar 2018 |
-| China[^22] | 1. Januar 2018 |
-| Cookinseln[^23] | 1. Januar 2018 |
-| Costa Rica[^24] | 1. Januar 2018 |
-| Curaçao[^25] | 1. Januar 2018 |
-| Dominica[^26] | 1. Januar 2020 |
-| Färöer-Inseln[^27] | 1. Januar 2018 |
-| Ghana[^28] | 1. Januar 2020 |
-| Grenada[^29] | 1. Januar 2019 |
-| Grönland[^30] | 1. Januar 2018 |
-| Guernsey[^31] | 1. Januar 2017 |
-| Indien[^32] | 1. Januar 2018 |
-| Indonesien[^33] | 1. Januar 2018 |
-| Insel Man[^34] | 1. Januar 2017 |
-| Island[^35] | 1. Januar 2017 |
-| Israel[^36] | 1. Januar 2019 |
-| Japan[^37] | 1. Januar 2017 |
-| Jersey[^38] | 1. Januar 2017 |
-| Kaimaninseln[^39] | 1. Januar 2018* |
-| Kanada[^40] | 1. Januar 2017 |
-| Katar[^41] | 1. Januar 2019 |
-| Kolumbien[^42] | 1. Januar 2018 |
-| Korea[^43] | 1. Januar 2017 |
-| Kuwait[^44] | 1. Januar 2019* |
-| Libanon[^45] | 1. Januar 2020 |
-| Liechtenstein[^46] | 1. Januar 2018 |
-| Macao[^47] | 1. Januar 2020 |
-| Malaysia[^48] | 1. Januar 2018 |
-| Marshallinseln[^49] | 1. Januar 2019* |
-| Mauritius[^50] | 1. Januar 2018 |
-| Mexiko[^51] | 1. Januar 2018 |
-| Monaco[^52] | 1. Januar 2018 |
-| Montserrat[^53] | 1. Januar 2018 |
-| Nauru[^54] | 1. Januar 2019* |
-| Neuseeland[^55] | 1. Januar 2018 |
-| Niederländische Überseegemeinden Bonaire, Saint Eustatius und Saba[^56] | 1. Januar 2019 |
-| Norwegen[^57] | 1. Januar 2017 |
-| Pakistan[^58] | 1. Januar 2020 |
-| Panama[^59] | 1. Januar 2019 |
-| Russland[^60] | 1. Januar 2018 |
-| Saint Kitts und Nevis[^61] | 1. Januar 2018 |
-| Saint Lucia[^62] | 1. Januar 2018 |
-| Saint Vincent und die Grenadinen[^63] | 1. Januar 2018 |
-| Samoa[^64] | 1. Januar 2020 |
-| San Marino[^65] | 1. Januar 2018 |
-| Saudi-Arabien[^66] | 1. Januar 2018 |
-| Seychellen[^67] | 1. Januar 2018 |
-| Südafrika[^68] | 1. Januar 2018 |
-| Turks- und Caicos-Inseln[^69] | 1. Januar 2018* |
-| Uruguay[^70] | 1. Januar 2018 |
-| Vanuatu[^71] | 1. Januar 2020* |
-| Vereinigte Arabische Emirate[^72] | 1. Januar 2019* |
+| Albanien[^7] | 1. Januar 2021 |
+| Andorra[^8] | 1. Januar 2018 |
+| Anguilla[^9] | 1. Januar 2019* |
+| Antigua und Barbuda[^10] | 1. Januar 2019 |
+| Argentinien[^11] | 1. Januar 2018 |
+| Aruba[^12] | 1. Januar 2019 |
+| Aserbaidschan[^13] | 1. Januar 2020 |
+| Australien[^14] | 1. Januar 2017 |
+| Bahamas[^15] | 1. Januar 2019* |
+| Bahrain[^16] | 1. Januar 2019* |
+| Barbados[^17] | 1. Januar 2018 |
+| Belize[^18] | 1. Januar 2018 |
+| Bermuda[^19] | 1. Januar 2018* |
+| Brasilien[^20] | 1. Januar 2018 |
+| Britische Jungferninseln[^21] | 1. Januar 2018* |
+| Brunei Darussalam[^22] | 1. Januar 2021 |
+| Chile[^23] | 1. Januar 2018 |
+| China[^24] | 1. Januar 2018 |
+| Cookinseln[^25] | 1. Januar 2018 |
+| Costa Rica[^26] | 1. Januar 2018 |
+| Curaçao[^27] | 1. Januar 2018 |
+| Dominica[^28] | 1. Januar 2020 |
+| Färöer-Inseln[^29] | 1. Januar 2018 |
+| Ghana[^30] | 1. Januar 2020 |
+| Grenada[^31] | 1. Januar 2019 |
+| Grönland[^32] | 1. Januar 2018 |
+| Guernsey[^33] | 1. Januar 2017 |
+| Indien[^34] | 1. Januar 2018 |
+| Indonesien[^35] | 1. Januar 2018 |
+| Insel Man[^36] | 1. Januar 2017 |
+| Island[^37] | 1. Januar 2017 |
+| Israel[^38] | 1. Januar 2019 |
+| Japan[^39] | 1. Januar 2017 |
+| Jersey[^40] | 1. Januar 2017 |
+| Kaimaninseln[^41] | 1. Januar 2018* |
+| Kanada[^42] | 1. Januar 2017 |
+| Katar[^43] | 1. Januar 2019 |
+| Kolumbien[^44] | 1. Januar 2018 |
+| Korea[^45] | 1. Januar 2017 |
+| Kuwait[^46] | 1. Januar 2019* |
+| Libanon[^47] | 1. Januar 2020 |
+| Liechtenstein[^48] | 1. Januar 2018 |
+| Macao[^49] | 1. Januar 2020 |
+| Malaysia[^50] | 1. Januar 2018 |
+| Marshallinseln[^51] | 1. Januar 2019* |
+| Mauritius[^52] | 1. Januar 2018 |
+| Mexiko[^53] | 1. Januar 2018 |
+| Monaco[^54] | 1. Januar 2018 |
+| Montserrat[^55] | 1. Januar 2018 |
+| Nauru[^56] | 1. Januar 2019* |
+| Neuseeland[^57] | 1. Januar 2018 |
+| Niederländische Überseegemeinden Bonaire, Saint Eustatius und Saba[^58] | 1. Januar 2019 |
+| Nigeria[^59] | 1. Januar 2021 |
+| Norwegen[^60] | 1. Januar 2017 |
+| Pakistan[^61] | 1. Januar 2020 |
+| Panama[^62] | 1. Januar 2019 |
+| Peru[^63] | 1. Januar 2021 |
+| Russland[^64] | 1. Januar 2018 |
+| Saint Kitts und Nevis[^65] | 1. Januar 2018 |
+| Saint Lucia[^66] | 1. Januar 2018 |
+| Saint Vincent und die Grenadinen[^67] | 1. Januar 2018 |
+| Samoa[^68] | 1. Januar 2020 |
+| San Marino[^69] | 1. Januar 2018 |
+| Saudi-Arabien[^70] | 1. Januar 2018 |
+| Seychellen[^71] | 1. Januar 2018 |
+| Südafrika[^72] | 1. Januar 2018 |
+| Türkei[^73] | 1. Januar 2021 |
+| Turks- und Caicos-Inseln[^74] | 1. Januar 2018* |
+| Uruguay[^75] | 1. Januar 2018 |
+| Vanuatu[^76] | 1. Januar 2020* |
+| Vereinigte Arabische Emirate[^77] | 1. Januar 2019* |
 | * Diese Staaten und Territorien wenden den automatischen Informationsaustausch gestützt auf eine Notifikation gemäss Abschnitt 7 (1)(b) der Multilateralen Vereinbarung ständig in nichtreziproker Weise an. Dies bedeutet, dass sie keine Daten über Finanzkonten von der Schweiz erhalten, der Schweiz aber solche Informationen übermitteln werden. |  |
 
 [^1]: AS 2016 4717
@@ -634,69 +639,74 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung über den
 [^4]: AS 2017 3533. Diese Notifikation ersetzt diejenige vom 21. Dez.2016 (in der AS nicht veröffentlicht) und bleibt gültig, bis das Sekretariat des Koordinierungsgremiums über eine Änderung unterrichtet wird.
 [^5]: SR 0.652.1
 [^6]: Die Schweiz verfügt über eine Angemessenheitsentscheidung der Europäischen Kommission gemäss Artikel 25 Absatz 6 der Richtlinie 95/46/EG vom 24. Oktober 1995 des Europäischen Parlaments und des Rates zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr.
-[^7]: BB vom 5. Dez. 2017 (AS 2017 7675)
-[^8]: BB vom 13. Dez. 2018 (AS 2019 89)
-[^9]: BB vom 5. Dez. 2017 (AS 2017 7677)
-[^10]: BB vom 5. Dez. 2017 (AS 2017 7679)
-[^11]: BB vom 5. Dez. 2017 (AS 2017 7681)
-[^12]: BB vom 10. Dez 2019 (AS 2020 231)
-[^13]: BB vom 31. Mai 2016 (AS 2016 4795)
-[^14]: BB vom 13. Dez. 2018 (AS 2019 91)
-[^15]: BB vom 13. Dez. 2018 (AS 2019 93)
-[^16]: BB vom 5. Dez. 2017 (AS 2017 7683)
-[^17]: BB vom 5. Dez. 2017 (AS 2017 7685)
-[^18]: BB vom 5. Dez. 2017 (AS 2017 7687)
-[^19]: BB vom 5. Dez. 2017 (AS 2017 7689)
-[^20]: BB vom 5. Dez. 2017 (AS 2017 7691)
-[^21]: BB vom 5. Dez. 2017 (AS 2017 7695)
-[^22]: BB vom 5. Dez. 2017 (AS 2017 7697)
-[^23]: BB vom 5. Dez. 2017 (AS 2017 7699)
-[^24]: BB vom 5. Dez. 2017 (AS 2017 7701)
-[^25]: BB vom 5. Dez. 2017 (AS 2017 7703)
-[^26]: BB vom 10. Dez 2019 (AS 2020 233)
-[^27]: BB vom 5. Dez. 2017 (AS 2017 7705)
-[^28]: BB vom 10. Dez 2019 (AS 2020 235)
-[^29]: BB vom 5. Dez. 2017 (AS 2017 7707)
-[^30]: BB vom 5. Dez. 2017 (AS 2017 7709)
-[^31]: BB vom 12. Dez. 2016 (AS 2016 5311)
-[^32]: BB vom 5. Dez. 2017 (AS 2017 7711)
-[^33]: BB vom 5. Dez. 2017 (AS 2017 7713)
-[^34]: BB vom 12. Dez. 2016 (AS 2016 5313)
-[^35]: BB vom 12. Dez. 2016 (AS 2016 5315)
-[^36]: BB vom 5. Dez. 2017 (AS 2017 7715, 2019 87)
-[^37]: BB vom 12. Dez. 2016 (AS 2016 5317)
-[^38]: BB vom 12. Dez. 2016 (AS 2016 5319)
-[^39]: BB vom 5. Dez. 2017 (AS 2017 7693)
-[^40]: BB vom 12. Dez. 2016 (AS 2016 5307)
-[^41]: BB vom 13. Dez. 2018 (AS 2019 95)
-[^42]: BB vom 5. Dez. 2017 (AS 2017 7715)
-[^43]: BB vom 12. Dez. 2016 (AS 2016 5309)
-[^44]: BB vom 13. Dez. 2018 (AS 2019 97)
-[^45]: BB vom 10. Dez 2019 (AS 2020 237)
-[^46]: BB vom 5. Dez. 2017 (AS 2017 7719)
-[^47]: BB vom 10. Dez 2019 (AS 2020 239)
-[^48]: BB vom 5. Dez. 2017 (AS 2017 7721)
-[^49]: BB vom 5. Dez. 2017 (AS 2017 7723)
-[^50]: BB vom 5. Dez. 2017 (AS 2017 7725)
-[^51]: BB vom 5. Dez. 2017 (AS 2017 7727)
-[^52]: BB vom 5. Dez. 2017 (AS 2017 7729)
-[^53]: BB vom 5. Dez. 2017 (AS 2017 7731)
-[^54]: BB vom 13. Dez. 2018 (AS 2019 99)
-[^55]: BB vom 12. Dez. 2017 (AS 2017 7733)
-[^56]: BB vom 13. Dez. 2018 (AS 2019 101)
-[^57]: BB vom 12. Dez. 2016 (AS 2016 5321)
-[^58]: BB vom 10. Dez 2019 (AS 2020 241)
-[^59]: BB vom 13. Dez. 2018 (AS 2019 103)
-[^60]: BB vom 5. Dez. 2017 (AS 2017 7735)
-[^61]: BB vom 5. Dez. 2017 (AS 2017 7737)
-[^62]: BB vom 5. Dez. 2017 (AS 2017 7739)
-[^63]: BB vom 5. Dez. 2017 (AS 2017 7741)
-[^64]: BB vom 10. Dez 2019 (AS 2020 243)
-[^65]: BB vom 5. Dez. 2017 (AS 2017 7743)
-[^66]: BB vom 6. Dez. 2017 (AS 2017 7745)
-[^67]: BB vom 5. Dez. 2017 (AS 2017 7747)
-[^68]: BB vom 5. Dez. 2017 (AS 2017 7749)
-[^69]: BB vom 5. Dez. 2017 (AS 2017 7751)
-[^70]: BB vom 5. Dez. 2017 (AS 2017 7753)
-[^71]: BB vom 10. Dez 2019 (AS 2020 245)
-[^72]: BB vom 5. Dez. 2017 (AS 2017 7755)
+[^7]: BB vom 10. Dez. 2019 (AS 2021 764)
+[^8]: BB vom 5. Dez. 2017 (AS 2017 7675)
+[^9]: BB vom 13. Dez. 2018 (AS 2019 89)
+[^10]: BB vom 5. Dez. 2017 (AS 2017 7677)
+[^11]: BB vom 5. Dez. 2017 (AS 2017 7679)
+[^12]: BB vom 5. Dez. 2017 (AS 2017 7681)
+[^13]: BB vom 10. Dez 2019 (AS 2020 231)
+[^14]: BB vom 31. Mai 2016 (AS 2016 4795)
+[^15]: BB vom 13. Dez. 2018 (AS 2019 91)
+[^16]: BB vom 13. Dez. 2018 (AS 2019 93)
+[^17]: BB vom 5. Dez. 2017 (AS 2017 7683)
+[^18]: BB vom 5. Dez. 2017 (AS 2017 7685)
+[^19]: BB vom 5. Dez. 2017 (AS 2017 7687)
+[^20]: BB vom 5. Dez. 2017 (AS 2017 7689)
+[^21]: BB vom 5. Dez. 2017 (AS 2017 7691)
+[^22]: BB vom 10. Dez. 2019 (AS 2021 765)
+[^23]: BB vom 5. Dez. 2017 (AS 2017 7695)
+[^24]: BB vom 5. Dez. 2017 (AS 2017 7697)
+[^25]: BB vom 5. Dez. 2017 (AS 2017 7699)
+[^26]: BB vom 5. Dez. 2017 (AS 2017 7701)
+[^27]: BB vom 5. Dez. 2017 (AS 2017 7703)
+[^28]: BB vom 10. Dez 2019 (AS 2020 233)
+[^29]: BB vom 5. Dez. 2017 (AS 2017 7705)
+[^30]: BB vom 10. Dez 2019 (AS 2020 235)
+[^31]: BB vom 5. Dez. 2017 (AS 2017 7707)
+[^32]: BB vom 5. Dez. 2017 (AS 2017 7709)
+[^33]: BB vom 12. Dez. 2016 (AS 2016 5311)
+[^34]: BB vom 5. Dez. 2017 (AS 2017 7711)
+[^35]: BB vom 5. Dez. 2017 (AS 2017 7713)
+[^36]: BB vom 12. Dez. 2016 (AS 2016 5313)
+[^37]: BB vom 12. Dez. 2016 (AS 2016 5315)
+[^38]: BB vom 5. Dez. 2017 (AS 2017 7715, 2019 87)
+[^39]: BB vom 12. Dez. 2016 (AS 2016 5317)
+[^40]: BB vom 12. Dez. 2016 (AS 2016 5319)
+[^41]: BB vom 5. Dez. 2017 (AS 2017 7693)
+[^42]: BB vom 12. Dez. 2016 (AS 2016 5307)
+[^43]: BB vom 13. Dez. 2018 (AS 2019 95)
+[^44]: BB vom 5. Dez. 2017 (AS 2017 7715)
+[^45]: BB vom 12. Dez. 2016 (AS 2016 5309)
+[^46]: BB vom 13. Dez. 2018 (AS 2019 97)
+[^47]: BB vom 10. Dez 2019 (AS 2020 237)
+[^48]: BB vom 5. Dez. 2017 (AS 2017 7719)
+[^49]: BB vom 10. Dez 2019 (AS 2020 239)
+[^50]: BB vom 5. Dez. 2017 (AS 2017 7721)
+[^51]: BB vom 5. Dez. 2017 (AS 2017 7723)
+[^52]: BB vom 5. Dez. 2017 (AS 2017 7725)
+[^53]: BB vom 5. Dez. 2017 (AS 2017 7727)
+[^54]: BB vom 5. Dez. 2017 (AS 2017 7729)
+[^55]: BB vom 5. Dez. 2017 (AS 2017 7731)
+[^56]: BB vom 13. Dez. 2018 (AS 2019 99)
+[^57]: BB vom 12. Dez. 2017 (AS 2017 7733)
+[^58]: BB vom 13. Dez. 2018 (AS 2019 101)
+[^59]: BB vom 10. Dez. 2019 (AS 2021 766)
+[^60]: BB vom 12. Dez. 2016 (AS 2016 5321)
+[^61]: BB vom 10. Dez 2019 (AS 2020 241)
+[^62]: BB vom 13. Dez. 2018 (AS 2019 103)
+[^63]: BB vom 10. Dez. 2019 (AS 2021 767)
+[^64]: BB vom 5. Dez. 2017 (AS 2017 7735)
+[^65]: BB vom 5. Dez. 2017 (AS 2017 7737)
+[^66]: BB vom 5. Dez. 2017 (AS 2017 7739)
+[^67]: BB vom 5. Dez. 2017 (AS 2017 7741)
+[^68]: BB vom 10. Dez 2019 (AS 2020 243)
+[^69]: BB vom 5. Dez. 2017 (AS 2017 7743)
+[^70]: BB vom 6. Dez. 2017 (AS 2017 7745)
+[^71]: BB vom 5. Dez. 2017 (AS 2017 7747)
+[^72]: BB vom 5. Dez. 2017 (AS 2017 7749)
+[^73]: BB vom 3. März 2020 (AS 2021 768)
+[^74]: BB vom 5. Dez. 2017 (AS 2017 7751)
+[^75]: BB vom 5. Dez. 2017 (AS 2017 7753)
+[^76]: BB vom 10. Dez 2019 (AS 2020 245)
+[^77]: BB vom 5. Dez. 2017 (AS 2017 7755)
