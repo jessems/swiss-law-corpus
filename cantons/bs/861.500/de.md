@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.500"
 title: "Gesetz über die Wohnraumförderung"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188918/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192653/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3956"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Wohnraumfördergesetz
 
 Gesetz über die Wohnraumförderung
 (Wohnraumfördergesetz, WRFG)
-Vom 5. Juni 2013 (Stand 1. Juli 2020)
+Vom 5. Juni 2013 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Basel-Stadt,
 im Sinne eines Gegenvorschlages zur formulierten Volksinitiative «Bezahlbares und sicheres Wohnen für alle!» und nach Einsichtnahme in den Ratschlag und Bericht des Regierungsrates
 Nr. 12.1202.01 vom 20. August 2012 sowie in den Bericht der Wirtschafts- und Abgabekommission
@@ -39,10 +39,13 @@ Fördergrundsätze
 Im Rahmen der Wohnraumförderung sollen insbesondere
 a)
 die Nachhaltigkeit bezüglich Zahl der Einwohnerinnen und Einwohner und eine ausgewogene Gesellschaftsstruktur begünstigt werden,
-b) das verdichtete Bauen gefördert werden,
+b)
+das verdichtete Bauen gefördert werden,
 c)
-eine hohe Flexibilität für mittelfristige Entwicklungen des Wohnraums bewahrt werden und
-d) Ressourcen und Umwelt geschont werden.
+eine hohe Flexibilität für mittelfristige Entwicklungen des Wohnraums bewahrt werden
+und
+d)
+Ressourcen und Umwelt geschont werden.
 
 Der Kanton sorgt primär für gute Rahmenbedingungen, damit der Zweck und die Grundsätze dieses
 Gesetzes durch private Initiativen verwirklicht werden. Daneben fördert er die Wohnraumentwicklung
@@ -109,7 +112,9 @@ behördlichen Verfügung oder im Interesse von öffentlichen Bauten und Anlagen 
 Vorbehältlich der Einhaltung der nutzungsplanerischen Vorschriften zum Wohnanteil wird die Abbruchbewilligung erteilt, wenn in der Folge
 a)
 mindestens gleich viel Wohnraum entsteht oder
-b) das zulässige Mass der baulichen Nutzung in einem städtebaulich sinnvollen Rahmen ausgeschöpft wird und der Anteil der Wohnnutzung gleich bleibt.
+b)
+das zulässige Mass der baulichen Nutzung in einem städtebaulich sinnvollen Rahmen
+ausgeschöpft wird und der Anteil der Wohnnutzung gleich bleibt.
 1
 2
 
@@ -117,9 +122,11 @@ Die Abbruchbewilligung kann erteilt werden, wenn es die Umstände rechtfertigen,
 wenn:
 a)
 die Mehrzahl der Wohnungen dem zeitgemässen Wohnstandard nicht mehr entspricht;
-b) der zum Abbruch vorgesehene Wohnraum mit angemessenem Aufwand nicht erhalten werden kann;
+b)
+der zum Abbruch vorgesehene Wohnraum mit angemessenem Aufwand nicht erhalten
+werden kann;
 c)
-mit der Ersatzbaute mehrheitlich gewerblichen Zwecken dienende Räume oder Verwaltungsräume geschaffen werden sollen und die Voraussetzungen erfüllt sind, eine Zweckentfrem dung der betroffenen Wohnräume zu bewilligen.
+mit der Ersatzbaute mehrheitlich gewerblichen Zwecken dienende Räume oder Verwaltungsräume geschaffen werden sollen und die Voraussetzungen erfüllt sind, eine Zweckentfremdung der betroffenen Wohnräume zu bewilligen.
 4
 
 Die Erteilung einer Bewilligung für den Abbruch kann vom Nachweis der gesicherten Finanzierung
@@ -135,11 +142,12 @@ Zweckentfremdung von Wohnraum
 Jede Zweckentfremdung von bestehendem Wohnraum bedarf einer Bewilligung.
 Keiner Bewilligung gemäss diesem Gesetz bedarf
 a)
-die Nutzung von Wohnraum für wohnverwandte Nutzungen, insbesondere betreutes Wohnen
-und Kindertagesstätten;
-b) die Nutzung eines Teils des Wohnraums durch Bewohnerinnen bzw. Bewohner zur Berufsausübung;
+die Nutzung von Wohnraum für wohnverwandte Nutzungen, insbesondere betreutes
+Wohnen und Kindertagesstätten;
+b)
+die Nutzung eines Teils des Wohnraums durch Bewohnerinnen bzw. Bewohner zur Berufsausübung;
 c)
-die Zweckentfremdung von Wohnraum, wenn dieser in der Vergangenheit bereits rechtmäs sig als Verwaltungsraum oder zu gewerblichen Zwecken genutzt worden ist.
+die Zweckentfremdung von Wohnraum, wenn dieser in der Vergangenheit bereits rechtmässig als Verwaltungsraum oder zu gewerblichen Zwecken genutzt worden ist.
 2
 
 Wohnraumfördergesetz
@@ -150,10 +158,14 @@ Wohnraumfördergesetz
 Die Bewilligung kann erteilt werden, wenn es die Umstände rechtfertigen, insbesondere wenn:
 a)
 die betreffenden Wohnräume nicht mehr zum Wohnen geeignet sind;
-b) die Zweckänderung einem Bedürfnis der Wohnbevölkerung des Quartiers entspricht;
+b)
+die Zweckänderung einem Bedürfnis der Wohnbevölkerung des Quartiers entspricht;
 c)
-die Zweckänderung einem Bedürfnis an der Erweiterung oder Verlegung eines im Kanton bestehenden Betriebs entspricht;
-d) die Zweckänderung der richt- und nutzungsplanerisch angestrebten Entwicklung des Quartiers entspricht.
+die Zweckänderung einem Bedürfnis an der Erweiterung oder Verlegung eines im Kanton
+bestehenden Betriebs entspricht;
+d)
+die Zweckänderung der richt- und nutzungsplanerisch angestrebten Entwicklung des
+Quartiers entspricht.
 
 Die Bewilligungsbehörde berücksichtigt bei ihrem Entscheid das im betroffenen Quartier verträgli che Mass gewerblicher Nutzung.
 5
@@ -259,9 +271,45 @@ Der Kanton kann zu Gunsten von besonders benachteiligten Personen kostengünstig
 mit vergleichsweise geringen Grundflächen, einfachem und nachhaltigem Ausbaustandard sowie geringen Lebenszykluskosten bereitstellen und kostendeckend an diese vermieten. Der Regierungsrat
 kann eine geeignete Institution mit diesen Aufgaben betrauen.
 2
-Als besonders benachteiligt gelten insbesondere Personen, die Anspruch auf Ausrichtung von Familienmietzinsbeiträgen, Sozialhilfe oder Ergänzungsleistungen zur AHV/IV haben und trotz dieser Sozi alleistungen aufgrund ihres soziokulturellen Hintergrunds, der Familiengrösse oder zufolge eingeschränkter bzw. fehlender Wohnkompetenz keine ihren Bedürfnissen entsprechende Wohnung finden.
+Als besonders benachteiligt gelten insbesondere Personen, die Anspruch auf Ausrichtung von Familienmietzinsbeiträgen, Sozialhilfe oder Ergänzungsleistungen zur AHV/IV haben und trotz dieser Sozi alleistungen aufgrund ihres soziokulturellen Hintergrunds, der Familiengrösse, einer Behinderung oder
+zufolge eingeschränkter bzw. fehlender Wohnkompetenz keine ihren Bedürfnissen entsprechende
+Wohnung finden. 1)
 3
 Es besteht kein Rechtsanspruch auf Abschluss eines entsprechenden Mietvertrages.
+1
+
+§ 16a 2)
+
+Beratung und Unterstützung bei der Suche nach geeignetem Wohnraum
+
+Der Kanton kann für Menschen mit Behinderungen Beratung und Unterstützung bei der Suche nach
+geeignetem Wohnraum anbieten.
+2
+Der Regierungsrat kann eine geeignete Institution mit den entsprechenden Aufgaben betrauen.
+1
+
+1)
+2)
+
+Fassung vom 18. September 2019, in Kraft seit 1. Januar 2021 (KB 19.10.2019)
+Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 19.10.2019)
+
+4
+
+Wohnraumfördergesetz
+
+§ 16b 3)
+
+861.500
+
+Beiträge für die Miete einer rollstuhlgängigen Wohnung
+
+Der Kanton gewährt auf Antrag Personen, die auf die Miete einer rollstuhlgängigen Wohnung ange wiesen sind und im Kanton Wohnsitz haben, einkommensabhängige Beiträge an den monatlichen
+Mietzins.
+2
+Der Regierungsrat legt die Höhe der Beiträge fest. Er berücksichtigt dabei die Einkommens- und
+Vermögensverhältnisse sowie die Mietzinsbelastung. Der höchste Beitrag darf den Betrag des Zuschlags für rollstuhlgängige Wohnungen gemäss dem Bundesgesetz über Ergänzungsleistungen zur
+Alters-, Hinterlassenen und Invalidenversicherung (ELG) vom 6. Oktober 2006 nicht übersteigen.
 1
 
 C. Koordination und Steuerung
@@ -273,13 +321,7 @@ Der Kanton beobachtet die Wohnraum- und Wohnumfeldentwicklung, insbesondere die 
 analysiert die entsprechenden Daten.
 1
 
-4
-
-Wohnraumfördergesetz
-
 § 18
-
-861.500
 
 Fachstelle Wohnraumentwicklung
 
@@ -311,14 +353,30 @@ Bürgschaften gekündigt werden.
 Strafbestimmung
 
 Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, wird
-mit Busse bestraft, namentlich wer: 1)
-a) 2) vorsätzlich durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht
-eine Bewilligung bzw. staatliche Leistungen nach diesem Gesetz erwirkt;
-3)
-b) vorsätzlich Bedingungen oder Auflagen missachtet, die mit einer Bewilligung bzw. staatlichen Leistung verbunden sind.
+mit Busse bestraft, namentlich wer: 4)
+a) 5)
+vorsätzlich durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht eine Bewilligung bzw. staatliche Leistungen nach diesem Gesetz erwirkt;
+b) 6)
+vorsätzlich Bedingungen oder Auflagen missachtet, die mit einer Bewilligung bzw. staat lichen Leistung verbunden sind.
 1
 
+3)
+4)
+5)
+6)
+
+Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 19.10.2019)
+Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+
+5
+
+Wohnraumfördergesetz
+
 § 21
+
+861.500
 
 Besondere Bestimmungen zum Abbruch und zur Zweckentfremdung von Wohnraum
 
@@ -338,23 +396,9 @@ Mieterinnen und Mieter wahren, sind im Verfahren betreffend die Bewilligung eine
 § 22
 1
 
-1)
-2)
-3)
-
 Ausführungsbestimmungen
 
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-
-Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-
-5
-
-Wohnraumfördergesetz
-
-861.500
 
 E. Schlussbestimmungen
 § 23
@@ -370,22 +414,23 @@ aufgehoben.
 
 Änderung bisherigen Rechts
 
-Die nachstehenden Erlasse werden wie folgt geändert: 4)
+Die nachstehenden Erlasse werden wie folgt geändert: 7)
 1.
-Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000 5)
+Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000 8)
 2.
-Das Gesetz über die Handänderungssteuer (Handänderungssteuergesetz) vom 26. Juni 1996 6)
+Das Gesetz über die Handänderungssteuer (Handänderungssteuergesetz) vom 26. Juni
+1996 9)
 3.
-Das Übertretungsstrafgesetz vom 15. Juni 1978 7)
+Das Übertretungsstrafgesetz vom 15. Juni 1978 10)
 
 Publikation und Wirksamkeit
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit 8).
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit 11).
 
-4)
-5)
-6)
 7)
 8)
+9)
+10)
+11)
 
 Diese Änderungen werden hier nicht abgedruckt.
 SG 640.100.
