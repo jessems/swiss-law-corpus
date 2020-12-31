@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.310"
 title: "Personalverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/2473/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/824"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Personalverordnung *
 (PeV)
-vom 30. November 1998 (Stand 1. Januar 2017)
+vom 30. November 1998 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872, *
@@ -540,8 +540,14 @@ Nach fünf Dienstjahren hat die Mutter Anspruch auf Verlängerung des Mutterscha
 3
 
 Art. 31a * Vaterschaftsurlaub
-Den Mitarbeitern wird bei Vaterschaft eine Woche bezahlter Urlaub
-gewährt.
+Den Mitarbeitern wird bei Vaterschaft zwei Wochen bezahlter Urlaub
+gewährt. *
+1
+
+Art. 31b * Betreuungsurlaub
+Mitarbeitende haben für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlicher
+Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub,
+höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
 1
 
 Art. 32
@@ -568,6 +574,12 @@ Mitarbeitende erhalten nach mindestens zehnjähriger Anstellung eine
 Treueprämie. Das Nähere regelt die Standeskommission.
 1
 
+10
+
+Kanton Appenzell Innerrhoden
+
+172.310
+
 VI. Weitere Ansprüche
 Art. 33 *
 
@@ -579,12 +591,6 @@ Der Arbeitgeber schliesst für die Mitarbeitenden eine Krankentaggeldversicherun
 Die Mitarbeitenden haben einen Beitrag an die Prämien der Krankentaggeldversicherung zu leisten. Die Standeskommission legt den Prämienanteil
 fest.
 2
-
-10
-
-Kanton Appenzell Innerrhoden
-
-172.310
 
 Entsteht zwischen der Lohnfortzahlung und der Leistung der Krankentaggeldversicherung eine zeitliche Lücke, zahlt der Arbeitgeber während dieser
 Zeit den Lohn zu 80%.
@@ -630,25 +636,22 @@ Vorzeitige Pensionierung
 Erreichen des Rücktrittsalters
 Tod
 
+11
+
+172.310
 Art. 37 *
 
-Altersrücktritt
+Kanton Appenzell Innerrhoden
+Pensionierung *
 
 Das Anstellungsverhältnis gilt mit Ablauf des Monats, in dem das AHVRentenalter erreicht wird, als aufgelöst. In Ausnahmefällen kann die Standeskommission das Anstellungsverhältnis verlängern.
 1
 
-Mit Bewilligung der Standeskommission kann ab vollendetem 60. Altersjahr
-ein Altersrücktritt vorgenommen werden, gegebenenfalls mit einem gestaffelt
-abnehmenden Anstellungsumfang.
+Unter Wahrung der Kündigungsfrist und der Formalien für eine Kündigung
+kann ab dem vollendeten 60. Altersjahr eine vorzeitige Pensionierung vorgenommen werden; die Meldung wirkt wie eine Kündigung. Die Standeskommission kann bei einer vorzeitigen Pensionierung eine Einlage in die Versicherungskasse leisten. *
 2
 
-11
-
-172.310
-
-Kanton Appenzell Innerrhoden
-
-Die Standeskommission kann im Falle einer Frühpensionierung eine Einlage in die Versicherungskasse leisten.
+Sie kann ab dem vollendeten 60. Altersjahr eine Teilpensionierung mit einem gestaffelt abnehmenden Anstellungsumfang bewilligen. *
 3
 
 Die Rentenleistungen werden durch die Kantonale Versicherungskasse geregelt.
@@ -690,15 +693,15 @@ Für besondere Angestelltenkategorien kann sie von der Verordnung abweichendes R
 Sie kann diese Befugnisse teilweise oder ganz an öffentlich-rechtliche Anstalten oder Departemente übertragen.
 3
 
-Sie kann im Falle von Revisionen der Personalverordnung den Übergang
-regeln.
-4
-
 12
 
 Kanton Appenzell Innerrhoden
 
 172.310
+
+Sie kann im Falle von Revisionen der Personalverordnung den Übergang
+regeln.
+4
 
 IX. … *
 Art. 40 *
@@ -1448,6 +1451,56 @@ geändert
 
 -
 
+08.02.2021
+
+01.01.2021
+
+Art. 31a Abs. 1
+
+geändert
+
+2021-2
+
+08.02.2021
+
+01.01.2021
+
+Art. 31b
+
+eingefügt
+
+2021-2
+
+08.02.2021
+
+01.01.2021
+
+Art. 37
+
+Titel geändert
+
+2021-2
+
+08.02.2021
+
+01.01.2021
+
+Art. 37 Abs. 2
+
+geändert
+
+2021-2
+
+08.02.2021
+
+01.01.2021
+
+Art. 37 Abs. 3
+
+geändert
+
+2021-2
+
 16
 
 172.310
@@ -1951,6 +2004,26 @@ eingefügt
 
 -
 
+Art. 31a Abs. 1
+
+08.02.2021
+
+01.01.2021
+
+geändert
+
+2021-2
+
+Art. 31b
+
+08.02.2021
+
+01.01.2021
+
+eingefügt
+
+2021-2
+
 Art. 32 Abs. 1
 
 24.10.2016
@@ -2031,6 +2104,36 @@ geändert
 
 -
 
+Art. 37
+
+08.02.2021
+
+01.01.2021
+
+Titel geändert
+
+2021-2
+
+Art. 37 Abs. 2
+
+08.02.2021
+
+01.01.2021
+
+geändert
+
+2021-2
+
+Art. 37 Abs. 3
+
+08.02.2021
+
+01.01.2021
+
+geändert
+
+2021-2
+
 Art. 38 Abs. 2
 
 24.10.2016
@@ -2081,6 +2184,21 @@ geändert
 
 -
 
+18
+
+172.310
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Titel IX.
 
 24.10.2016
@@ -2130,21 +2248,6 @@ Art. 41
 aufgehoben
 
 -
-
-18
-
-172.310
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 42
 
