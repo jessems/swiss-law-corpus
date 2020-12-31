@@ -5,199 +5,97 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/471"
 title: "Verordnung des EFD vom 3. Oktober 2000 über den Abzug besonderer Berufskosten von Expatriates bei der direkten Bundessteuer (Expatriates-Verordnung, ExpaV)"
 short: "ExpaV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/471/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-471-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/471/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2000-471-20210101-de-xml-6.xml"
+format: "akn"
 ---
 
 642.118.3
-Verordnung des EFD
-über den Abzug besonderer Berufskosten
-von Expatriates bei der direkten Bundessteuer1
+
+Verordnung des EFD<br>über den Abzug besonderer Berufskosten <br>von Expatriates bei der direkten Bundessteuer[^1]
+
 (Expatriates-Verordnung, ExpaV)
-vom 3. Oktober 2000 (Stand am 1. Januar 2016)
+
+vom 3. Oktober 2000 (Stand am 1. Januar 2021)
 
 Das Eidgenössische Finanzdepartement (EFD),
-gestützt auf Artikel 26 des Bundesgesetzes vom 14. Dezember 19902
-über die direkte Bundessteuer (DBG)
-sowie Artikel 1 Buchstabe a der Verordnung vom 18. Dezember 19913
-über Kompetenzzuweisungen bei der direkten Bundessteuer
-an das Finanzdepartement,
+
+gestützt auf Artikel 26 des Bundesgesetzes vom 14. Dezember 1990[^2] <br>über die direkte Bundessteuer (DBG)<br>sowie Artikel 1 Buchstabe a der Verordnung vom 18. Dezember 1991[^3] <br>über Kompetenzzuweisungen bei der direkten Bundessteuer <br>an das Finanzdepartement,
+
 verordnet:
 
-Art. 14
+###### Art. 1[^4] Grundsatz
 
-Grundsatz
+<sup>1</sup> Leitende Angestellte sowie Spezialistinnen und Spezialisten mit besonderer beruflicher Qualifikation, die von ihrem ausländischen Arbeitgeber vorübergehend in die Schweiz entsandt werden (Expatriates), können bei der direkten Bundessteuer zusätzlich zu den Berufskosten nach der Berufskostenverordnung vom 10. Februar 1993[^5] besondere Berufskosten abziehen. Diese besonderen Berufskosten gelten als übrige Berufskosten im Sinne von Artikel 26 Absatz 1 Buchstabe c DBG.
 
-1 Leitende Angestellte sowie Spezialistinnen und Spezialisten mit besonderer beruf-
+<sup>2</sup> Als vorübergehend gilt eine auf höchstens fünf Jahre befristete Erwerbstätigkeit.
 
-licher Qualifikation, die von ihrem ausländischen Arbeitgeber vorübergehend in die
-Schweiz entsandt werden (Expatriates), können bei der direkten Bundessteuer
-zusätzlich zu den Berufskosten nach der Berufskostenverordnung vom 10. Februar
-19935 besondere Berufskosten abziehen. Diese besonderen Berufskosten gelten als
-übrige Berufskosten im Sinne von Artikel 26 Absatz 1 Buchstabe c DBG.
-2 Als vorübergehend gilt eine auf höchstens fünf Jahre befristete Erwerbstätigkeit.
-3 Die
+<sup>3</sup> Die Abziehbarkeit besonderer Berufskosten endet in jedem Fall, wenn die befristete durch eine dauernde Erwerbstätigkeit abgelöst wird.
 
-Abziehbarkeit besonderer Berufskosten endet in jedem Fall, wenn die
-befristete durch eine dauernde Erwerbstätigkeit abgelöst wird.
-Art. 2
+###### Art. 2 Besondere Berufskosten
 
-Besondere Berufskosten
+<sup>1</sup>
 
-1 Besondere Berufskosten von im Ausland wohnhaften Expatriates sind:
+Besondere Berufskosten von im Ausland wohnhaften Expatriates sind:
 
-a.
+- a. die notwendigen Kosten für Reisen zwischen dem ausländischen Wohnsitz und der Schweiz;
+- b. die angemessenen Wohnkosten in der Schweiz bei Beibehaltung einer ständig für den Eigengebrauch zur Verfügung stehenden Wohnung im Ausland.[^6]
 
-die notwendigen Kosten für Reisen zwischen dem ausländischen Wohnsitz
-und der Schweiz;
+<sup>2</sup>
 
-AS 2000 2792
-1
-Fassung gemäss Ziff. I der V des EFD vom 9. Jan. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 311).
-2
-SR 642.11
-3
-SR 642.118
-4
-Fassung gemäss Ziff. I der V des EFD vom 9. Jan. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 311).
-5
-SR 642.118.1
+Besondere Berufskosten von in der Schweiz wohnhaften Expatriates sind:
 
-1
+- a. die notwendigen Kosten für den Umzug in die Schweiz und zurück in den früheren ausländischen Wohnsitzstaat sowie die notwendigen Hin- und Rückreisekosten des Expatriate und seiner Familie bei Beginn und Ende des Arbeitsverhältnisses;
+- b. die angemessenen Wohnkosten in der Schweiz bei Beibehaltung einer ständig für den Eigengebrauch zur Verfügung stehenden Wohnung im Ausland;
+- c. die Kosten für den Unterricht der minderjährigen fremdsprachigen Kinder an fremdsprachigen Privatschulen, sofern die öffentlichen Schulen keinen Unterricht in deren Sprache anbieten.[^7]
 
-642.118.3
-b.
+<sup>3</sup>
 
-Steuern
+Der Abzug besonderer Berufskosten nach den Absätzen 1 und 2 ist zulässig, wenn sie vom Expatriate selbst bezahlt und vom Arbeitgeber:
 
-die angemessenen Wohnkosten in der Schweiz bei Beibehaltung einer ständig für den Eigengebrauch zur Verfügung stehenden Wohnung im Ausland.6
+- a. nicht zurückerstattet werden;
+- b. in Form einer Pauschale zurückerstattet werden. Diese Pauschale ist zum steuerbaren Bruttolohn hinzuzurechnen.
 
-2 Besondere Berufskosten von in der Schweiz wohnhaften Expatriates sind:
+<sup>4</sup>
 
-a.
+Kein Abzug besonderer Berufskosten nach den Absätzen 1 und 2 ist zulässig, wenn sie:
 
-die notwendigen Kosten für den Umzug in die Schweiz und zurück in den
-früheren ausländischen Wohnsitzstaat sowie die notwendigen Hin- und
-Rückreisekosten des Expatriate und seiner Familie bei Beginn und Ende des
-Arbeitsverhältnisses;
+- a. direkt vom Arbeitgeber bezahlt werden;
+- b. vorerst vom Expatriate selbst bezahlt und dann vom Arbeitgeber gegen Vorlage der Belege effektiv zurückerstattet werden.
 
-b.
+<sup>5</sup> Die Abgeltung besonderer Berufskosten durch den Arbeitgeber ist im Lohnausweis zu bescheinigen.
 
-die angemessenen Wohnkosten in der Schweiz bei Beibehaltung einer ständig für den Eigengebrauch zur Verfügung stehenden Wohnung im Ausland;
-
-c.
-
-die Kosten für den Unterricht der minderjährigen fremdsprachigen Kinder an
-fremdsprachigen Privatschulen, sofern die öffentlichen Schulen keinen
-Unterricht in deren Sprache anbieten.7
-
-3 Der Abzug besonderer Berufskosten nach den Absätzen 1 und 2 ist zulässig, wenn
-
-sie vom Expatriate selbst bezahlt und vom Arbeitgeber:
-a.
-
-nicht zurückerstattet werden;
-
-b.
-
-in Form einer Pauschale zurückerstattet werden. Diese Pauschale ist zum
-steuerbaren Bruttolohn hinzuzurechnen.
-
-4 Kein Abzug besonderer Berufskosten nach den Absätzen 1 und 2 ist zulässig, wenn
-
-sie:
-a.
-
-direkt vom Arbeitgeber bezahlt werden;
-
-b.
-
-vorerst vom Expatriate selbst bezahlt und dann vom Arbeitgeber gegen Vorlage der Belege effektiv zurückerstattet werden.
-
-5 Die Abgeltung besonderer Berufskosten durch den Arbeitgeber ist im Lohnausweis
-
-zu bescheinigen.
-Art. 3
-
-Nicht abzugsfähige Kosten
+###### Art. 3 Nicht abzugsfähige Kosten
 
 Nicht als abzugsfähige Berufskosten gelten insbesondere:
 
-6
-7
+- a. die Kosten der ständigen Wohnung im Ausland;
+- b. die Auslagen für die Wohnungseinrichtung und für Wohnnebenkosten in der Schweiz;
+- c. die Mehraufwendungen wegen des höheren Preisniveaus oder der höheren Steuerbelastung in der Schweiz;
+- d. die Kosten für Rechts- und Steuerberatung.
 
-2
+###### Art. 4[^8] Geltendmachung der besonderen Berufskosten
 
-a.
+<sup>1</sup> Besteht ein Anspruch auf Abzug der Wohnkosten nach Artikel 2 Absatz 1 Buchstabe b oder Absatz 2 Buchstabe b, so kann anstelle der Kosten nach Artikel 2 Absatz 1 oder Absatz 2 Buchstaben a und b ein Pauschalbetrag von monatlich 1500 Franken abgezogen werden.
 
-die Kosten der ständigen Wohnung im Ausland;
+<sup>2</sup> Im Quellensteuerverfahren kürzt der Arbeitgeber den für die Steuerberechnung massgebenden Bruttolohn um den Pauschalabzug nach Absatz 1. Höhere tatsächliche Kosten können vom Expatriate mittels einer nachträglichen ordentlichen Veranlagung geltend gemacht werden (Art. 89, 89*a* und 99*a* DBG).[^9]
 
-b.
+###### Art. 4a[^10] Übergangsbestimmung zur Änderung vom 9. Januar 2015
 
-die Auslagen für die Wohnungseinrichtung und für Wohnnebenkosten in der
-Schweiz;
+Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom 9. Januar 2015 als Expatriates nach Artikel 1 Absatz 1 in der Fassung vom 3. Oktober 2000[^11] gelten, behalten diesen Status bis zum Ende der befristeten Erwerbstätigkeit.
 
-c.
-
-die Mehraufwendungen wegen des höheren Preisniveaus oder der höheren
-Steuerbelastung in der Schweiz;
-
-d.
-
-die Kosten für Rechts- und Steuerberatung.
-
-Fassung gemäss Ziff. I der V des EFD vom 9. Jan. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 311).
-Fassung gemäss Ziff. I der V des EFD vom 9. Jan. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 311).
-
-Expatriates-Verordnung.
-
-Art. 48
-
-642.118.3
-
-Geltendmachung der besonderen Berufskosten
-
-1 Besteht ein Anspruch auf Abzug der Wohnkosten nach Artikel 2 Absatz 1 Buch-
-
-stabe b oder Absatz 2 Buchstabe b, so kann anstelle der Kosten nach Artikel 2
-Absatz 1 oder Absatz 2 Buchstaben a und b ein Pauschalbetrag von monatlich
-1500 Franken abgezogen werden.
-2 Im Quellensteuerverfahren kürzt der Arbeitgeber den für die Steuerberechnung
-
-massgebenden Bruttolohn um den Pauschalabzug nach Absatz 1. Höhere tatsächliche Kosten können vom Expatriate im Rahmen der Anwendung von Artikel 90
-Absatz 2 oder 137 DBG geltend gemacht werden.
-Art. 4a9
-
-Übergangsbestimmung zur Änderung vom 9. Januar 2015
-
-Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom 9. Januar 2015 als
-Expatriates nach Artikel 1 Absatz 1 in der Fassung vom 3. Oktober 200010 gelten,
-behalten diesen Status bis zum Ende der befristeten Erwerbstätigkeit.
-Art. 5
-
-Inkrafttreten
+###### Art. 5 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-8
-9
-10
-
-Fassung gemäss Ziff. I der V des EFD vom 9. Jan. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 311).
-Eingefügt durch Ziff. I der V des EFD vom 9. Jan. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 311).
-AS 2000 2792
-
-3
-
-642.118.3
-
-4
-
-Steuern
+[^1]: Fassung gemäss Ziff. I der V des EFD vom 9. Januar 2015, in Kraft seit 1. Januar 2016 (AS 2015 311).
+[^2]: SR 642.11
+[^3]: SR 642.118
+[^4]: Fassung gemäss Ziff. I der V des EFD vom 9. Januar 2015, in Kraft seit 1. Januar 2016 (AS 2015 311).
+[^5]: SR 642.118.1
+[^6]: Fassung gemäss Ziff. I der V des EFD vom 9. Januar 2015, in Kraft seit 1. Januar 2016 (AS 2015 311).
+[^7]: Fassung gemäss Ziff. I der V des EFD vom 9. Januar 2015, in Kraft seit 1. Januar 2016 (AS 2015 311).
+[^8]: Fassung gemäss Ziff. I der V des EFD vom 9. Januar 2015, in Kraft seit 1. Januar 2016 (AS 2015 311).
+[^9]: Fassung des zweiten Satzes gemäss Art. 26 der Quellensteuerverordnung vom 11. April 2018, in Kraft seit 1. Januar 2021 (AS 2018 1829).
+[^10]: Eingefügt durch Ziff. I der V des EFD vom 9. Januar 2015, in Kraft seit 1. Januar 2016 (AS 2015 311).
+[^11]: AS 2000 2792
