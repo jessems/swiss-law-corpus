@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.51_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Anhang: Gebührentarif)"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191825/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32134"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ Betrag in Fr.
 0
 0.1
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 100.–
 100.–
@@ -321,7 +321,7 @@ Anhang 265.51
 
 0.24.7
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 40.–
 
@@ -538,7 +538,7 @@ Wohnsitzbestätigung
 Lebensbestätigung
 10.–
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 9
 
@@ -739,7 +739,7 @@ Tauschgegenstand besonders zu berechnen. In
 Fällen gemäss Art. 103 FusG (SR 221.301) richtet
 sich die die Gebühr nach dem Zeitaufwand.
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 2'000.–
 
@@ -915,7 +915,7 @@ Physisch
 2.6.8 Pauschalgebühr je Jahr für elektronische Auszüge
 mit unbeschränktem Zugriff
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 100.–
 
@@ -1113,7 +1113,7 @@ ausserkantonale Schule
 3.2.2.8
 4 Führer
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 100.–
 75.–
@@ -1281,7 +1281,7 @@ Gebühr bei Ticketverlust
 Parkplätze Wiler Allmend P2/P3/P4,
 ganzer Platz je Anlass
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 Anhang 265.51
 
@@ -1516,24 +1516,6 @@ bis
 
 10'000.–
 
-bis
-
-20'000.–
-
-bis
-
-1'000.–
-
-bis
-bis
-
-400.–
-1'000.–
-
-bis
-
-500.–
-
 BAU, STRASSEN, WASSER, ENERGIE, VERKEHR
 Planungs- und Baugesetzgebung
 6.1.15 Verfügungen und Stellungnahmen
@@ -1572,9 +1554,24 @@ allgemeine Kontrollkosten
 einen Mehraufwand, wird dieser dem
 Betriebsinhaber zum Selbstkostenpreis zusätzlich in Rechnung gestellt.
 
+bis 720'000.–
+bis
+
+1'000.–
+
+bis
+bis
+
+400.–
+1'000.–
+
+bis
+
+500.–
+
 Schifffahrt (NG 654.1)
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 19
 
@@ -1753,7 +1750,7 @@ Tariffestsetzung gemäss KVG
 2'000.–
 7.1.164
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 gebührenfrei
 
@@ -1980,7 +1977,7 @@ im Minimum
 
 Anhang 265.51
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 200.–
 
@@ -2228,7 +2225,7 @@ Anhang 265.51
 
 9.1.5.8
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 35.–
 90.–
@@ -2355,9 +2352,9 @@ Gebührenverordnung
 
 9.3
 
-9.4
+9.46
 
-9.5
+9.56
 
 Anhang 265.51
 
@@ -2456,7 +2453,7 @@ ___________________
 Fassung gemäss Regierungsratsbeschluss vom 12. Dezember 2017, A 2018, 16; in
 Kraft seit 1. März 2018
 
-Stand: 1. November 2020
+Stand: 1. Januar 2021
 
 27
 
@@ -2475,6 +2472,9 @@ Fassung gemäss Regierungsratsbeschluss vom 19. November 2019, 2026; in Kraft se
 5
 Fassung gemäss Regierungsratsbeschluss vom 13. Oktober 2020, A 2020, 2031; in
 Kraft seit 1. November 2020
+6
+Fassung gemäss Regierungsratsbeschluss vom 8. September 2020, A 2020, 1842; in
+Kraft seit 1. Januar 2021
 3
 
 28
