@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.11"
 title: "Loi d'impôt"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182429/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9034"
 format: "pdf"
 ---
@@ -1064,14 +1064,14 @@ a)41)
 
 b)
 
-les montants, primes et cotisations légaux, statutaires,
-réglementaires ou contractuels versés dans le cadre de la
-prévoyance sociale et professionnelle (art. 21);
-les montants, primes et cotisations versés en vue d'acquérir des
-droits contractuels dans une institution reconnue de prévoyance
-individuelle liée au sens de l'article 82 de la loi fédérale sur la
-prévoyance professionnelle vieillesse, survivants et invalidité (LPP)6)
-et dans la mesure prévue par le Conseil fédéral;
+les montants, primes et cotisations légaux, statutaires, réglementaires
+ou contractuels versés dans le cadre de la prévoyance sociale et
+professionnelle (art. 21);
+les montants, primes et cotisations versés en vue d'acquérir des droits
+contractuels dans une institution reconnue de prévoyance individuelle
+liée au sens de l'article 82 de la loi fédérale sur la prévoyance
+professionnelle vieillesse, survivants et invalidité (LPP)6) et dans la
+mesure prévue par le Conseil fédéral;
 
 18
 
@@ -1079,23 +1079,29 @@ et dans la mesure prévue par le Conseil fédéral;
 
 c)27)
 
-les primes et les cotisations versées en vertu de la réglementation
-sur les allocations pour perte de gain, des dispositions sur
-l'assurance-chômage et sur l'assurance en cas d'accidents
-obligatoire;
-d)27)70)76) les versements, les primes et les cotisations d'assurance de capitaux
-et d'assurance en cas de maladie et d'accidents qui ne tombent pas
-sous le coup de la lettre c, de même que les intérêts sur capitaux
-d'épargne jusqu'à concurrence de 5 200 francs* pour les
-contribuables mariés vivant en ménage commun et de la moitié de
-ce montant pour les autres contribuables; ces montants sont
-augmentés, pour les jeunes en formation, dès l'année qui suit leur
-18ème anniversaire, du même montant que celui déterminant pour les
-autres contribuables; de 760 francs* par enfant à charge et de 540
-francs* lorsque le contribuable ou l'un des conjoints vivant en
-ménage commun ne verse pas de cotisations selon les lettres a et b.
+d)111)
+
 b) Autres
 déductions
+
+les primes et les cotisations versées en vertu de la
+réglementation sur les allocations pour perte de gain, des
+dispositions sur l'assurance-chômage et sur l'assurance en cas
+d'accidents obligatoire;
+les versements, les primes et les cotisations d'assurance de
+capitaux et d'assurance en cas de maladie et d'accidents qui ne
+tombent pas sous le coup de la lettre c, de même que les
+intérêts sur capitaux d'épargne jusqu'à concurrence de 6 400
+francs* pour les contribuables mariés vivant en ménage
+commun et de la moitié de ce montant pour les autres
+contribuables; ces montants sont augmentés, pour les jeunes en
+formation, dès l'année qui suit leur 18ème anniversaire, du même
+montant que celui déterminant pour les autres contribuables; de
+1 010 francs* par enfant à charge et de 740 francs* lorsque le
+contribuable ou l'un des conjoints vivant en ménage commun ne
+verse pas de cotisations selon les lettres a et b; ces montants
+sont revus tous les deux ans en fonction de l'évolution des
+primes d'assurance maladie.
 
 Art. 32 1 Sont également déductibles :
 a)27)52)
@@ -1907,9 +1913,8 @@ commandés par les circonstances;
 f)28) les associés d'une société de personnes qui sont domiciliés en Suisse,
 jusqu'à concurrence de leur part sociale, du paiement des impôts dus par
 les associés domiciliés à l'étranger.
-5 L'autorité fiscale fixe le principe et
+5 L'autorité fiscale fixe le principe et l'étendue de la responsabilité solidaire
 
-l'étendue de la responsabilité solidaire
 dans une décision susceptible de réclamation puis de recours.
 Impôt d'après la
 dépense
@@ -3544,31 +3549,32 @@ d'établissement, sont, au regard du droit fiscal, domiciliés ou en séjour dan
 Canton, sont assujettis à un impôt perçu à la source sur le revenu de leur
 activité dépendante. En sont exclus les revenus soumis à l'imposition selon
 l'article 37b.51)
-2 Les époux qui vivent en ménage commun sont imposés selon la procédure
+2 Les époux qui vivent en ménage commun ne sont pas imposés à la source
 
-ordinaire, si l'un d'eux a la citoyenneté suisse ou est au bénéfice d'un permis
-d'établissement.
+si l'un d'eux a la nationalité suisse ou est au bénéfice d'un permis
+d'établissement.108)
 Prestations
 imposables
 
 Art. 119 1 L'impôt est calculé sur le revenu brut.
-2
+2 Sont soumis à l'impôt à la source :
 
-Tous les revenus provenant d'un rapport de travail sont imposables, y
-compris les revenus accessoires tels que les indemnités pour prestations
-spéciales, commissions, allocations, primes pour ancienneté de service,
-gratifications, pourboires, participations de collaborateur et tous autres
-avantages appréciables en argent, de même que les revenus acquis en
-compensation telles que les indemnités journalières découlant d'assurancesmaladie, d'assurances contre les accidents ou de l'assurance-chômage.70)
-3 Les prestations en nature et les pourboires sont évalués, en règle générale,
+les revenus provenant d'une activité lucrative dépendante au sens de
+l'article 118, alinéa 1, les revenus accessoires, tels que les avantages
+appréciables en argent dérivant de participations de collaborateur, ainsi
+que les prestations en nature, exception faite des frais de formation et de
+formation continue à des fins professionnelles assumés par l'employeur au
+sens de l'article 15, alinéa 1bis;
+les revenus acquis en compensation; et
+les prestations au sens de l'article 18, alinéa 3, de la loi fédérale sur
+l'assurance-vieillesse et survivants56).70)108)
+3 …109)
 
-selon les normes de l'assurance-vieillesse et survivants fédérale.
 Barème
 
 Art. 120 1 Le Service des contributions établit le barème des retenues
 d'après les taux de l'impôt sur le revenu des personnes physiques, sous
 réserve des gains accessoires.70)
-
 63
 
 641.11
@@ -3592,33 +3598,83 @@ charges de famille (art. 34, al. 1, lettres d, h et i).22)70)
 des contributions doit restituer l'impôt ecclésiastique retenu si
 une personne soumise à l'impôt à la source en fait la demande en établissant
 qu'elle n'est pas membre d'une Eglise reconnue; l'article 188 est applicable. 48)
-Impôt à la source
-et procédure
-ordinaire
+Substitution à
+l'impôt
+ordinaire108)
 
 Art. 121 1 L'impôt à la source se substitue aux impôts perçus selon la
 procédure ordinaire sur le revenu du travail.
-2
+2 et 3 …109)
 
-Si le revenu brut du contribuable ou de son conjoint qui vit en ménage
-commun avec lui excède par an un montant à fixer par le Gouvernement, une
-taxation est faite ultérieurement selon la procédure ordinaire; l'impôt retenu à
-la source est imputé sur l'impôt perçu selon la procédure ordinaire.22)
-3 Les personnes assujetties à l'impôt à la source sont imposables selon la
+Taxation
+ordinaire
+ultérieure
+obligatoire
 
-procédure ordinaire sur leurs revenus et leur fortune qui ne sont pas soumis à
-l'impôt à la source. L'article 11 s'applique par analogie au calcul du taux de
-l'impôt.23)
-TITRE DEUXIEME : Personnes sans domicile ou séjour en Suisse
+Art. 121a110) 1 Les personnes imposées à la source en vertu de l'article 118,
+alinéa 1, sont soumises à une taxation ordinaire ultérieure :
+si leurs revenus bruts atteignent ou dépassent un certain montant fixé par
+le Département fédéral des finances durant une année fiscale; ou
+si la fortune et les revenus dont elles disposent ne sont pas soumis à
+l'impôt à la source.
+2 Sont également soumis à la taxation ordinaire ultérieure les conjoints des
+
+personnes définies à l'alinéa 1 dans la mesure où les époux vivent en ménage
+commun.
+3 Les personnes qui disposent d'une fortune et de revenus visés à l'alinéa 1,
+
+lettre b, ont jusqu'au 31 mars de l'année suivant l'année fiscale concernée
+pour demander le formulaire de déclaration d'impôt à l'autorité compétente.
+4 La taxation ordinaire ultérieure s'applique jusqu'à la fin de l'assujettissement
+
+à la source. Le montant de l'impôt perçu à la source est imputé sans intérêts.
+
+64
+
+641.11
+
+Taxation
+ordinaire
+ultérieure sur
+demande
+
+Art. 121b110) 1 Les personne imposées à la source en vertu de l'article 118,
+alinéa 1, qui ne remplissent aucune des conditions fixées à l'article 121a
+peuvent, si elle en font la demande, être soumises à une taxation ultérieure
+selon la procédure ordinaire.
+2 La demande s'étend également au conjoint qui vit en ménage commun avec
+
+la personne qui a demandé une taxation ordinaire ultérieure.
+3
+
+La demande doit avoir été déposée au plus tard le 31 mars de l'année
+suivant l'année fiscale concernée. Les personnes qui quittent la Suisse
+doivent avoir demandé la taxation ordinaire ultérieure au moment du dépôt de
+la déclaration de départ.
+4 A défaut d'une taxation ordinaire ultérieure sur demande, l'impôt à la source
+
+se substitue aux impôts cantonal, communal et ecclésiastique sur le revenu
+de l'activité lucrative perçus selon la procédure ordinaire. Aucune déduction
+ultérieure supplémentaire n'est accordée.
+5 L'article 121a, alinéa 4, est applicable.
+
+TITRE DEUXIEME : Personnes physiques qui ne sont ni domiciliées ni
+en séjour en Suisse au regard du droit fiscal et
+personnes morales qui n'ont ni leur siège ni leur
+administration effective en Suisse108)
 Personnes
 soumises à
 l'impôt à la
 source
 
-Art. 122 1 Sont soumis à l'impôt à la source, lorsqu'ils ne sont ni domiciliés ni
-en séjour en Suisse :
+Art. 122 1 Les personnes physiques énumérées ci-après qui ne sont ni
+domiciliées ni en séjour en Suisse au regard du droit fiscal et les personnes
+morales énumérées ci-après qui n'ont ni leur siège ni leur administration
+effective en Suisse sont soumise à l'impôt à la source108) :
 a)70)
 b)22)
+
+c)70)
 
 les travailleurs qui exercent dans le Canton une activité lucrative
 dépendante pendant de courtes périodes, durant la semaine ou
@@ -3627,18 +3683,18 @@ les artistes, sportifs et conférenciers, sur le revenu de leur activité
 personnelle dans le Canton, y compris les revenus et les indemnités
 qui ne sont pas versés à l'artiste, au sportif ou au conférencier luimême, mais au tiers qui a organisé ses activités; l'organisateur du
 spectacle est solidairement responsable du paiement de l'impôt;
-
-64
-
-641.11
-c)70)
-
 les membres de l'administration ou de la direction de personnes
 morales ayant leur siège ou leur administration effective dans le
 Canton, sur les tantièmes, jetons de présence, indemnités fixes,
 participations de collaborateur et autres rémunérations qui leur sont
 versés;
-d)70) les membres de l'administration ou de la direction d'entreprises
+
+65
+
+641.11
+d)70)
+
+les membres de l'administration ou de la direction d'entreprises
 étrangères ayant un établissement stable dans le Canton, sur les
 tantièmes, jetons de présence, indemnités fixes, participations de
 collaborateur et autres rémunérations qui leur sont versés par
@@ -3652,9 +3708,7 @@ les personnes qui, ensuite d'une activité pour le compte d'autrui régie
 par le droit public, reçoivent des pensions, des retraites ou d'autres
 prestations d'un employeur ou d'une caisse de prévoyance qui a son
 siège dans le Canton, sur ces prestations;
-bis)23)
-f)
-les bénéficiaires de revenus provenant d'institutions suisses de
+f)bis)23) les bénéficiaires de revenus provenant d'institutions suisses de
 prévoyance professionnelle de droit privé ou procurés selon des
 formes reconnues de prévoyance individuelle liée, sur ces revenus;
 g)
@@ -3669,29 +3723,59 @@ i)
 les personnes domiciliées à l'étranger au moment où elles perçoivent
 des avantages appréciables en argent provenant d'options de
 collaborateur non négociables (art. 15b, al. 3); ces avantages sont
-imposés proportionnellement conformément à l'article 15d.
+imposés proportionnellement conformément à l'article 15d;
+110)
+j)
+les bénéficiaires de prestations au sens de l'article 18, alinéa 3, de la
+loi fédérale sur l'assurance-vieillesse et survivants56), sur ces
+prestations.
 2
 
-Les contribuables domiciliés à l'étranger, mentionnés à l'alinéa 1,
-comprennent les personnes physiques qui ne sont ni domiciliées, ni en séjour
-en Suisse, et les personnes morales qui n'ont ni leur siège, ni leur
-administration effective en Suisse.
+En sont exclus les revenus soumis à l'imposition selon la procédure
+simplifiée de l'article 37b.108)
 3
 
 Le régime fiscal applicable au travailleur frontalier se fonde sur les
 conventions en vue d'éviter les doubles impositions en matière d'impôts sur le
 revenu et sur la fortune ainsi que sur les accords relatifs à l'imposition des
 rémunérations des travailleurs frontaliers.86)
+Taxation
+ordinaire
+ultérieure sur
+demande
+
+Art. 122a110) 1 Les personnes soumises à l'impôt à la source en vertu de
+l'article 122, alinéa 1, lettres a et g, peuvent demander, au plus tard le
+31 mars de l'année suivant l'année fiscale concernée, une taxation ordinaire
+pour chaque période fiscale dans un des cas suivants :
+une part prépondérante de leurs revenus mondiaux, y compris les revenus
+de leur conjoint, est imposable en Suisse;
+leur situation est comparable à celle d'un contribuable domicilié en Suisse;
+ou
+
+66
+
+641.11
+
+une taxation ordinaire ultérieure est nécessaire pour faire valoir leur droit à
+des déductions prévues par une convention contre les doubles
+impositions.
+2 Le montant perçu à la source est imputé sans intérêts.
+
+Taxation
+ordinaire
+ultérieure d'office
+
+Art. 122b110) En cas de situation problématique manifeste, notamment en ce
+qui concerne les déductions forfaitaires calculées dans le taux d'imposition à
+la source, les autorités cantonales compétentes peuvent demander d'office
+une taxation ordinaire ultérieure en faveur ou en défaveur du contribuable.
+
 Prestations
 imposables
 
 Art. 123 1 Dans les cas prévus à l'article 122, alinéa 1, lettres a et g, l'impôt à
 la source est perçu selon les dispositions des articles 118 à 120.
-
-65
-
-641.11
-
 2 Dans les cas prévus à l'article 122, alinéa 1, lettre b, l'impôt à la source est
 
 perçu sur les recettes brutes, déduction faite des frais d'acquisition, au taux
@@ -3700,6 +3784,10 @@ a) 9 % pour des recettes journalières jusqu'à 220 francs*;
 b) 13,5 % pour des recettes journalières de 221 francs* à 1 100 francs*;
 c) 18 % pour des recettes journalières de 1 101 francs* à 3 300 francs*;
 d) 22,5 % pour des recettes journalières supérieures à 3 300 francs*.22)52)70)
+2bis Les frais d'acquisition s'élèvent à :
+
+à 50 % des revenus bruts pour les artistes;
+à 20 % des revenus bruts pour les sportifs et les conférenciers.110)
 3 Dans les cas prévus à l'article 122, alinéa 1, lettres c à f bis, l'impôt est perçu
 
 sur les recettes brutes au taux de :
@@ -3714,6 +3802,11 @@ lettres f et fbis); pour les prestations en capital, l'impôt s'élève à :
  6,5 % pour les 31 800 francs suivants*;
  7,0 % pour les 31 800 francs suivants*;
  7,5 % au-delà.22)70)
+
+67
+
+641.11
+
 4 Dans les cas prévus à l'article 122, alinéa 1, lettre i, l'impôt à la source est
 
 perçu sur l'avantage appréciable en argent au taux de 20 %.69)
@@ -3726,7 +3819,11 @@ l'impôt ordinaire
 Art. 124 1 L'impôt à la source se substitue à l'impôt cantonal, à l'impôt
 communal et à l'impôt ecclésiastique perçus selon la procédure ordinaire.22)
 2 L'article 120, alinéa 5, est applicable.
+3
 
+Aucune déduction ultérieure supplémentaire n'est accordée. Pour les
+couples mariés à deux revenus, il est possible de prévoir une correction du
+revenu déterminant pour le taux d'imposition du conjoint.110)
 TITRE TROISIEME : Débiteur
 Obligations du
 débiteur des
@@ -3734,24 +3831,25 @@ prestations
 imposables
 
 Art. 125 1 Le débiteur des prestations imposables a l'obligation :
+
+c)22)48)
+
+d)69)
+
 de retenir l'impôt à l'échéance des prestations en espèces et de
 prélever auprès du contribuable l'impôt dû sur les autres prestations,
 en particulier sur les revenus en nature et les pourboires;
 de remettre au contribuable un relevé ou une attestation indiquant le
 montant de l'impôt retenu;
-66
-
-641.11
-c)22)48) de verser périodiquement les impôts au Service des contributions,
+de verser périodiquement les impôts au Service des contributions,
 d'établir à l'intention de celui-ci les relevés correspondants et de lui
 permettre de consulter tous les documents utiles au contrôle de la
 perception;
-69)
-d)
 de verser la part proportionnelle de l'impôt sur les options de
 collaborateur exercées à l'étranger; l'employeur doit la part
 proportionnelle de l'impôt même si l'avantage appréciable en argent
 est versé par une société du groupe à l'étranger.
+
 2
 
 Le débiteur des prestations imposables est responsable du paiement de
@@ -3759,9 +3857,18 @@ l'impôt à la source.
 3 Il doit également retenir l'impôt lorsque le contribuable est assujetti dans un
 
 autre canton.
+
+68
+
+641.11
+
 4 Le débiteur des prestations imposables reçoit une commission de perception
 
-dont le taux est fixé par le Gouvernement.22)
+fixée par le Gouvernement et comprise entre 1 % et 2 % du montant total de
+l'impôt à la source. Pour les prestations en capital, la commission de
+perception s'élève à 1 % du montant total de l'impôt à la source, mais au plus
+à 50 francs par prestation en capital en ce qui concerne l'impôt à la source de
+la Confédération, des cantons et des communes.22)108)
 Taxation par le
 Service des
 contributions
@@ -3774,42 +3881,63 @@ payer.
 Le débiteur des prestations imposables, le contribuable et la commune
 intéressée peuvent former réclamation et recours contre une telle décision
 selon les dispositions de la présente loi (art. 157 et suivants).48)
-TITRE QUATRIEME : Relations intercantonales
-Relations
-intercantonales
+TITRE QUATRIEME : Compétence territoriale et relations
+intercantonales108)
+Compétence
+territoriale
 
-Art. 12722) 1 L'obligation du débiteur de retenir l'impôt à la source est régie
-par la présente loi s'il a son siège ou son établissement stable dans le
-Canton.
-2 Lorsque le contribuable n'est pas assujetti dans le Canton, le Service des
+Art. 12722)108) 1 Le débiteur de la prestation imposable calcule et prélève
+l'impôt à la source selon la présente loi dans les cas suivants :
+pour les travailleurs définis à l'article 118 lorsqu'ils sont domiciliés ou en
+séjour dans le canton au regard du droit fiscal à l'échéance de la
+prestation imposable; il en va de même pour les travailleurs au sens de
+l'article 122 lorsqu'ils sont résidents à la semaine;
+pour les personnes définies à l'article 122, alinéa 1, lettres a et c à i,
+lorsque le débiteur de la prestation imposable est domicilié ou séjourne
+dans le canton au regard du droit fiscal ou y dispose de son siège ou de
+son administration à l'échéance de la prestation imposable; lorsque la
+prestation imposable est versée par un établissement stable situé dans un
+autre canton ou par un établissement stable appartenant à une entreprise
+dont le siège ou l'administration effective ne se situe pas en Suisse, le
+calcul et le prélèvement sont régis par le droit du canton dans lequel
+l'établissement stable se situe;
+pour les personnes définies à l'article 122, alinéa 1, lettre b, lorsqu'elles
+exercent leur activité dans le canton.
+2 Est compétent pour la taxation ordinaire ultérieure :
 
-contributions verse les impôts encaissés à l'autorité compétente du canton
-auquel appartient le droit d'imposer.
-3 Lorsque le contribuable est assujetti dans le Canton et que le débiteur a son
+pour les travailleurs au sens de l'alinéa 1, lettre a : le canton dans lequel le
+contribuable était domicilié ou en séjour au regard du droit fiscal à la fin de
+la période fiscale ou de l'assujettissement;
 
-siège ou son établissement stable dans un autre canton, les impôts retenus et
-versés par le débiteur sont déduits des impôts dus; les impôts perçus en trop
-sont restitués; si les impôts perçus sont insuffisants, la différence est exigée.
-
-67
+69
 
 641.11
 
-4
+pour les personnes au sens de l'alinéa 1, lettre b : le canton dans lequel le
+contribuable exerçait son activité à la fin de la période fiscale ou de
+l'assujettissement;
+pour les travailleurs résidant à la semaine : le canton dans lequel le
+contribuable séjournait à la semaine à la fin de la période fiscale ou de
+l'assujettissement.
+Relations
+intercantonales
 
-Lorsque le contribuable est domicilié ou en séjour dans le Canton, le
-débiteur qui a son siège ou son établissement stable hors canton peut retenir
-l'impôt en appliquant les barèmes déterminants dans le Canton et verser la
-retenue directement au Service des contributions.69)
+3
+
 Dispositions
 d'exécution
 
 Art. 128 Le Gouvernement édicte, par voie d'ordonnance, les dispositions
 d'exécution.
+
+En cas de taxation ordinaire ultérieure, le canton compétent a droit aux
+montants d'impôt à la source retenus par d'autres cantons au cours de l'année
+civile. Si l'impôt perçu est trop élevé, la différence est remboursée au
+travailleur; s'il est insuffisant, la différence est réclamée a posteriori.
+
 QUATRIEME PARTIE : Taxation et perception
 TITRE PREMIER : Procédure de taxation
 CHAPITRE PREMIER : Autorités
-
 Autorités
 
 Art. 129 1 Le Service des contributions et ses sections appliquent la présente
@@ -3834,17 +3962,17 @@ procédure administrative).
 2 Elles agissent en particulier selon les principes de la légalité, de l'égalité, de
 
 la bonne foi et de la diligence.
+70
+
+641.11
+
 b) Secret
 
 Art. 131 1 Les membres des autorités fiscales sont tenus de garder le secret
 sur les faits parvenus à leur connaissance dans l'exercice de leur fonction.
+2 Ils ne fournissent des renseignements à d'autres autorités
 
-68
-
-641.11
-
-2 Ils ne fournissent des renseignements à d'autres autorités que lorsqu'une
-
+que lorsqu'une
 disposition légale expresse le leur enjoint ou en présence d'un intérêt public
 prépondérant.
 3 L'obligation du secret peut être levée par le contribuable.
@@ -3882,17 +4010,17 @@ de l'entendre avant la notification de la décision.
 3 L'autorité invite le contribuable à faire valoir son point de vue verbalement ou
 
 par écrit.
+
+71
+
+641.11
+
 Droit de
 consulter le
 dossier
 
 Art. 135 1 Le contribuable a le droit de consulter son dossier. Les époux qui
 doivent être taxés conjointement ont un droit de consultation réciproque. 27)
-
-69
-
-641.11
-
 2 La consultation des pièces autres que celles que le contribuable a déposées
 
 peut être refusée aussi longtemps que les faits ne sont pas établis, ou lorsque
@@ -3934,18 +4062,17 @@ administrative
 
 Art. 137 Pour le surplus, le Code de procédure administrative 11) est
 applicable par analogie.
-SECTION 2 : Obligations du contribuable
 
+72
+
+641.11
+
+SECTION 2 : Obligations du contribuable
 Collaboration
 
 Art. 138 1 Le contribuable est tenu de remettre à l'autorité une déclaration
 exacte et complète et d'y joindre toutes les pièces qui justifient ses indications
 ou qu'il doit fournir.
-
-70
-
-641.11
-
 2
 
 Il communique à l'autorité, sur demande, tous les renseignements
@@ -3982,16 +4109,16 @@ Art. 140 1 Le contribuable est taxé d'office si, malgré sommation, il n'a pas
 satisfait à ses obligations de procédure ou si ses éléments imposables ne
 peuvent être déterminés avec toute la précision voulue faute de données
 suffisantes.
+
+73
+
+641.11
+
 2
 
 Dans ce cas, l'autorité procède par appréciation en se fondant sur des
 coefficients expérimentaux, sur l'évolution de fortune ou sur la dépense du
 contribuable.
-
-71
-
-641.11
-
 CHAPITRE III : Dispositions générales de procédure
 Instruction
 
@@ -4036,15 +4163,15 @@ de la présente loi, tout renseignement qui peut être important pour son
 application. Les autorités de l'Etat, des districts et des communes signalent
 spontanément à celles-ci les cas qui pourraient avoir fait l’objet d’une
 imposition incomplète.27)41)
+
+74
+
+641.11
+
 3 En particulier, le conservateur du Registre foncier annonce au Service des
 
 contributions dans les 8 jours tout fait parvenu à sa connaissance qui peut
 donner lieu à un gain immobilier.28)
-
-72
-
-641.11
-
 4
 
 Les organes des collectivités et des établissements auxquels ont été
@@ -4090,24 +4217,22 @@ Art. 144 1 Sont tenus de remettre des attestations écrites au contribuable :
 a)27) les créanciers et les débiteurs, sur l'existence, le montant et les intérêts
 des dettes et des créances, ainsi que sur les sûretés dont elles sont
 assorties;
-b)52) les assureurs, sur la valeur fiscale des assurances-vie et sur les
-prestations versées ou dues en vertu d'un contrat d'assurance;
-c)27) les institutions de prévoyance, sur les montants, les primes et les
-cotisations reçus;
-
-73
+75
 
 641.11
+b)52) les assureurs, sur la valeur fiscale des assurances-vie et sur les
+prestations versées ou dues en vertu d'un contrat d'assurance;
+27)
+c)
+les institutions de prévoyance, sur les montants, les primes et les
+cotisations reçus;
 d)
-e)28)
-
 les personnes qui ont ou ont eu des relations contractuelles avec le
 contribuable, sur les prétentions et prestations réciproques qui en
 découlent;
-les fiduciaires, gérants de fortune, créanciers gagistes, mandataires et
+e)28) les fiduciaires, gérants de fortune, créanciers gagistes, mandataires et
 autres personnes qui ont ou avaient la possession ou l'administration de
 la fortune du contribuable, sur cette fortune et les revenus de celle-ci.
-
 2 Les autorités fiscales peuvent exiger ces attestations directement du tiers
 
 lorsque, malgré sommation, le contribuable ne les produit pas. En cas
@@ -4134,7 +4259,9 @@ d)27) les sociétés simples et les sociétés de personnes, sur tous les élém
 qui revêtent de l'importance pour la taxation de leurs associés,
 notamment sur la part de ceux-ci au revenu et à la fortune de la société;
 un double de l'attestation est adressé au contribuable;
-e)52) les placements collectifs de capitaux, sur les éléments déterminants
+52)
+e)
+les placements collectifs de capitaux, sur les éléments déterminants
 pour l'imposition des immeubles détenus en propriété directe et leur
 rendement;
 f)28) les institutions de prévoyance, sur les prestations servies au titre de la
@@ -4143,16 +4270,17 @@ prévoyance professionnelle et de la prévoyance individuelle liée.
 
 l'autorité sur leurs rapports de droit avec le contribuable, notamment sur sa
 part, ses droits et ses revenus.
-Parties
 
-Art. 146 1 Sont parties à la procédure de taxation le Service des
-contributions, agissant le cas échéant par ses sections, la commune et le
-contribuable.
-
-74
+76
 
 641.11
 
+Parties
+
+1 Sont parties à la procédure de taxation le Service des
+Art. 146
+contributions, agissant le cas échéant par ses sections, la commune et le
+contribuable.
 2 La commune collabore à la taxation; elle jouit des droits de réclamation et de
 
 recours. Elle n'est cependant pas partie à la procédure si la réclamation ou le
@@ -4200,13 +4328,12 @@ droit de taxer
 
 Art. 15127) 1 Le droit de procéder à la taxation se prescrit par cinq ans à
 compter de la fin de l'année fiscale.
-2 La prescription ne court pas ou est suspendue :
-
-a) pendant les procédures de réclamation, de recours ou de révision;
-
-75
+77
 
 641.11
+2 La prescription ne court pas ou est suspendue :
+
+pendant les procédures de réclamation, de recours ou de révision;
 aussi longtemps que la créance d'impôt est garantie par des sûretés ou
 que le recouvrement est ajourné;
 aussi longtemps que le contribuable ou une personne solidairement
@@ -4257,6 +4384,11 @@ déterminé par l’endroit où se trouvent les valeurs imposables les plus éle
 cas d'incertitude ou de conflit entre communes (jurassiennes ou hors
 canton), le Service des contributions fixe le lieu de la taxation et procède à
 l'instruction du dossier.52)83)
+
+78
+
+641.11
+
 Remise de la
 déclaration
 d'impôt
@@ -4264,9 +4396,6 @@ d'impôt
 Art. 153 1 Pour les impôts périodiques, la commune et le Service des
 contributions remettent les déclarations d'impôt à tous les contribuables
 jusqu'à la fin du mois de janvier qui suit l'année fiscale.27)
-76
-
-641.11
 2 Les déclarations d'impôt sont établies sur la base du rôle des contribuables
 
 tenu par la commune, conformément au décret qui règle la procédure de
@@ -4279,9 +4408,9 @@ avis public les contribuables à les remplir et à les déposer dans le délai l
 l'impôt sur les gains immobiliers, la déclaration d'impôt est remise au
 contribuable dès que l'autorité a connaissance de l'événement qui déclenche
 l'imposition.
-5 Le
+5
 
-contribuable n'est pas libéré de ses obligations fiscales par le fait de
+Le contribuable n'est pas libéré de ses obligations fiscales par le fait de
 n'avoir reçu aucune déclaration d'impôt. Il est en particulier tenu d'annoncer
 spontanément ses gains immobiliers.
 Dépôt de la
@@ -4310,6 +4439,10 @@ Art. 15570) La commune transmet à bref délai les déclarations d'impôt reçue
 ainsi que les annexes et les autres documents nécessaires au Service des
 contributions.
 
+79
+
+641.11
+
 Décision de
 taxation
 
@@ -4319,9 +4452,6 @@ procède aux investigations nécessaires.
 
 Si les données fournies demeurent insuffisantes, le Service des
 contributions procède à la taxation d'office (art. 140).
-77
-
-641.11
 3 Il communique la décision de taxation au contribuable en lui indiquant les
 
 modifications apportées à sa déclaration ainsi que les voies de droit.
@@ -4342,13 +4472,21 @@ ou la commune contestent la retenue d'impôt, ils peuvent exiger que le
 Service des contributions rende une décision relative à l'existence et à
 l'étendue de l'assujettissement jusqu'à la fin du mois de mars de l'année qui
 suit l'échéance de la prestation.
+1bis Le contribuable peut, au surplus, jusqu'au 31 mars de l'année fiscale qui
+
+suit l'échéance de la prestation, exiger que le Service des contributions rende
+une décision relative à l'existence et l'étendue de l'assujettissement :
+s'il conteste l'impôt à la source indiqué sur l'attestation mentionnée à
+l'article 125, alinéa 1, lettre b; ou
+si l'employeur ne lui a pas remis l'attestation mentionnée à l'article 125,
+alinéa 1, lettre b.110)
 2 Le débiteur de la prestation imposable est tenu de retenir l'impôt jusqu'à
 
 l'entrée en force de la décision.
 3
 
 L'impôt retenu dû par le débiteur de la prestation imposable, après
-sommation, lui est notifié par décision du Service des contributions. 69)
+sommation, lui est notifié par décision du Service des contributions.69)
 Paiement
 complémentaire
 et restitution
@@ -4358,6 +4496,14 @@ Art. 156c23) 1 Lorsque le débiteur de la prestation imposable a opéré une
 retenue insuffisante ou n'en a effectué aucune, le Service des contributions
 l'oblige à s'acquitter de l'impôt qui n'a pas été retenu. Le droit du débiteur de
 se retourner contre le contribuable est réservé.
+
+80
+
+641.11
+1bis Lorsque le Service des contributions n'est pas en mesure de recouvrer
+
+ultérieurement cet impôt auprès du débiteur de la prestation imposable, il peut
+obliger le contribuable à acquitter l'impôt à la source dû. 110)
 2 Lorsque le débiteur de la prestation imposable a opéré une retenue d'impôt
 
 trop élevée, il doit restituer la différence au contribuable.
@@ -4374,13 +4520,9 @@ contestées par le contribuable, le débiteur de la prestation imposable ou la
 commune par voie de réclamation (art. 157 à 159), de recours à la
 Commission cantonale des recours (art. 160 à 164) ou de recours au Tribunal
 cantonal (art. 165 à 168).
-
-78
-
-641.11
-
 TITRE DEUXIEME : Voies de droit
 CHAPITRE PREMIER : Réclamation
+
 Introduction de la
 réclamation
 
@@ -4403,6 +4545,11 @@ preuve.27)
 
 commune intéressée et lui fixe un délai de 30 jours pour formuler ses
 observations.
+
+81
+
+641.11
+
 Nouvelle
 décision
 
@@ -4422,10 +4569,6 @@ voies de recours.
 Frais
 
 Art. 159 1 La procédure de réclamation est en principe gratuite.
-
-79
-
-641.11
 2 Toutefois, les frais d'expertise sont mis à la charge du contribuable dont la
 
 réclamation est rejetée. En cas d'admission partielle de la réclamation,
@@ -4457,6 +4600,9 @@ communication de la décision.
 
 Le mémoire de recours doit contenir les conclusions et les motifs; les
 moyens de preuve y sont joints.
+82
+
+641.11
 3 Toute erreur dans la décision attaquée et tout vice de procédure constituent
 
 des motifs de recours.
@@ -4475,11 +4621,6 @@ administrative sont licites, à l'exception de l'affirmation supplétoire.
 Pour le surplus, la Commission cantonale des recours a les mêmes
 compétences que le Service des contributions dans la procédure de taxation
 et de réclamation.
-
-80
-
-641.11
-
 Décision
 
 Art. 163 1 La Commission cantonale des recours peut se diviser en trois
@@ -4507,6 +4648,11 @@ procédure administrative.
 3 La Commission cantonale des recours n'alloue de dépens que si la nature
 
 particulière de l'affaire le justifie.
+
+83
+
+641.11
+
 CHAPITRE III : Recours au Tribunal cantonal et au Tribunal fédéral27)
 SECTION 1 : Recours au Tribunal cantonal28)
 Droit de recours,
@@ -4525,10 +4671,6 @@ la décision.
 2 Le mémoire de recours doit contenir les conclusions et les motifs et indiquer
 
 les moyens de preuve.
-
-81
-
-641.11
 3 Les motifs suivants peuvent être invoqués :
 
 a)
@@ -4562,6 +4704,11 @@ en matière de droit public devant le Tribunal fédéral en application de l'art
 73, alinéa 1, de la loi fédérale sur l'harmonisation des impôts directs des
 cantons et des communes3). Le contribuable, le Service des contributions et
 l'Administration fédérale des contributions ont qualité pour recourir.52)
+
+84
+
+641.11
+
 2 En matière d'impôt à la source, la qualité pour recourir appartient également
 
 au débiteur de la créance fiscale.
@@ -4583,9 +4730,6 @@ l'article 32, alinéa 1, lettre d;
 d) …71);
 e) dans le cas de déductions dépassant le 10 % du bénéfice net au sens de
 l'article 71, alinéa 1, lettre c.
-82
-
-641.11
 2 Cas échéant, le recours devant le juge administratif et la Cour administrative
 
 n'est pas recevable et le recours devant le Gouvernement est seul ouvert si
@@ -4613,6 +4757,10 @@ Art. 170 La demande de révision doit être déposée dans les 90 jours qui
 suivent la découverte du motif, mais au plus tard dans les dix ans qui suivent
 la notification de la décision.
 
+85
+
+641.11
+
 Procédure de
 révision
 
@@ -4636,10 +4784,6 @@ décisions
 Art. 172 1 Les erreurs de calcul et de transcription figurant dans une décision
 entrée en force peuvent être corrigées par l'autorité qui les a commises, sur
 demande ou d'office, dans les cinq ans qui suivent la notification.
-
-83
-
-641.11
 2 La correction de l'erreur ou le refus d'y procéder peuvent être attaqués par
 
 les mêmes voies de droit que la décision.
@@ -4668,6 +4812,9 @@ tard jusqu'à l'établissement de l'inventaire, chacun des héritiers a droit,
 indépendamment des autres, au rappel d'impôt simplifié sur les éléments de
 la fortune et du revenu soustraits par le défunt, à condition :
 qu'aucune autorité fiscale n'ait connaissance de la soustraction d'impôt;
+86
+
+641.11
 qu'il collabore sans réserve avec l'administration pour déterminer les
 éléments de la fortune et du revenu soustraits;
 qu'il s'efforce d'acquitter le rappel d'impôt dû.
@@ -4675,9 +4822,9 @@ qu'il s'efforce d'acquitter le rappel d'impôt dû.
 
 du décès, conformément aux dispositions sur la taxation ordinaire et perçu
 avec les intérêts moratoires.
-3 Le
+3
 
-rappel d'impôt simplifié est exclu en cas de liquidation officielle de la
+Le rappel d'impôt simplifié est exclu en cas de liquidation officielle de la
 succession ou de liquidation de la succession selon les règles de la faillite.
 4
 
@@ -4687,11 +4834,6 @@ L'exécuteur testamentaire ou l'administrateur de la succession peuvent
 
 Le Gouvernement peut édicter, par voie d'ordonnance, les dispositions
 d'application nécessaires.
-
-84
-
-641.11
-
 Prescription
 
 Art. 174 1 Le droit d'introduire une procédure de rappel d'impôt s'éteint dix
@@ -4711,7 +4853,7 @@ en rappel d'impôt.
 
 procédure pénale pour soustraction d'impôt n'est ouverte ni pendante ni ne
 peut être exclue d'emblée, le contribuable est avisé qu'une procédure pénale
-pour soustraction d'impôt pourra ultérieurement être ouverte contre lui. 54)
+pour soustraction d'impôt pourra ultérieurement être ouverte contre lui.54)
 2 Lorsque la procédure n'est pas encore introduite au décès du contribuable
 
 ou qu'elle n'est pas terminée, elle peut être ouverte ou continuée contre les
@@ -4720,6 +4862,11 @@ héritiers.
 
 Pour le surplus, les dispositions concernant les principes généraux de
 procédure, les procédures de taxation et de recours s'appliquent par analogie.
+
+87
+
+641.11
+
 TITRE TROISIEME : Perception
 CHAPITRE PREMIER : Autorités, modalités de perception
 Autorités de
@@ -4737,10 +4884,6 @@ communes.
 4 Dans ce cas, les communes répondent de l'encaissement et du versement
 
 des impôts cantonaux.
-
-85
-
-641.11
 5 Le Département des Finances peut allouer aux communes une bonification
 
 appropriée pour les impôts cantonaux perçus par elles. De même, il peut
@@ -4768,6 +4911,11 @@ taxation définitive.
 3 Le Parlement fixe les modalités de perception par voie de décret.
 
 Art. 177b84)
+
+88
+
+641.11
+
 d) Décompte
 final
 
@@ -4796,12 +4944,8 @@ séparés
 Lorsque des montants d'impôt perçus auprès de contribuables mariés
 doivent être remboursés après leur divorce ou leur séparation de droit ou de
 fait, le remboursement intervient par moitié à chacun des époux.
-
-86
-
-641.11
-
 CHAPITRE II : Echéances
+
 Termes
 
 Art. 178 1 Les impôts périodiques ordinaires des personnes physiques sont
@@ -4824,6 +4968,11 @@ b)
 l'impôt sur les gains immobiliers;
 c)
 les rappels d'impôt et les amendes fiscales.
+
+89
+
+641.11
+
 4 L'impôt est en outre échu :
 
 a) le jour où le contribuable qui entend quitter durablement le pays prend des
@@ -4844,11 +4993,6 @@ de taxation ou figurant aux décomptes provisoires.
 2 Si le montant définitif de l'impôt est inférieur au montant initialement fixé,
 
 seul ce montant définitif est réputé avoir été échu.
-
-87
-
-641.11
-
 3 Le fait que la taxation n'est pas établie à la date de l'échéance de l'impôt, ou
 
 que la créance fiscale est contestée, ne suspend pas l'échéance de l'impôt. 27)
@@ -4877,9 +5021,12 @@ Art. 180b28) Le décompte final contient le décompte des intérêts
 compensatoires :
 en faveur du contribuable sur les montants d'impôt perçus en trop depuis
 leur paiement jusqu'au décompte final;
+
+90
+
+641.11
 à charge du contribuable sur les montants d'impôt dus sur la base de la
 taxation définitive depuis le terme général d'échéance.
-
 Intérêt moratoire
 et rémunératoire
 a) Intérêt
@@ -4891,7 +5038,7 @@ décompte final.27)
 1bis
 
 Pour les autres impôts dus, les amendes et les frais qui n'ont pas été
-acquittés dans le délai de paiement, ils portent intérêt dès la fin de ce délai.28)
+acquittés dans le délai de paiement, ils portent intérêt dès la fin de ce délai. 28)
 b) Intérêt
 rémunératoire
 
@@ -4900,10 +5047,6 @@ rémunératoire
 rémunératoire dès le jour de leur paiement. L'article 188, alinéa 2, est
 réservé.27)
 3 …29)
-
-88
-
-641.11
 
 Taux
 
@@ -4934,6 +5077,10 @@ Art. 183 1 Le contribuable qui n'a pas payé l'impôt dû dans les délais est
 invité à s'en acquitter par sommation. L'octroi d'un arrangement de paiement
 vaut première sommation.91)
 
+91
+
+641.11
+
 Poursuite
 
 2 Sous réserve de la prise de garanties, une poursuite est introduite contre le
@@ -4947,16 +5094,11 @@ a été ordonné sur des biens lui appartenant, la procédure de poursuite peut
 
 entrés en force qui fixent définitivement une créance fiscale ainsi que les
 demandes de sûretés sont assimilés à un jugement exécutoire au sens de
-l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite 10).
+l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite10).
 4
 
 L'autorité est dispensée de produire les créances d'impôt dans les
 inventaires officiels et lors des appels aux créanciers.
-
-89
-
-641.11
-
 Facilités de
 paiement
 
@@ -4986,6 +5128,11 @@ paiement entraîne pour lui des conséquences très dures.70)
 
 district compétente, laquelle la transmet aux communes concernées en leur
 octroyant un délai de 20 jours pour préavis.70)
+
+92
+
+641.11
+
 3 La procédure de remise est gratuite. Cependant, les frais peuvent être mis à
 
 la charge du requérant, en totalité ou partiellement, si sa demande est
@@ -5000,11 +5147,7 @@ d'impôt.59)70)
 
 poursuite est déclarée irrecevable.69)
 2 La décision de remise peut être assortie de conditions.
-2bis La décision de remise s'applique également aux impôts communaux. 69)
-
-90
-
-641.11
+2bis La décision de remise s'applique également aux impôts communaux.69)
 3 Elle est sujette à réclamation et à recours à la Commission cantonale des
 
 recours et à la Cour administrative du Tribunal cantonal, de la part du
@@ -5033,6 +5176,11 @@ par erreur, qu'il ne devait pas ou ne devait qu'en partie.
 
 d'impôts restitués plus de trente jours après leur paiement
 portent intérêt au taux fixé par le Gouvernement dès la date de leur paiement.
+
+93
+
+641.11
+
 3 La demande en restitution doit être adressée au Service des contributions
 
 dans les cinq ans suivant la fin de l'année civile au cours de laquelle le
@@ -5050,10 +5198,6 @@ les capitaux d'épargne n'excédant pas 50 000 francs et leur rendement.
 
 amendes fiscales.
 3 Le Gouvernement fixe les modalités de l'amnistie par voie d'ordonnance.
-
-91
-
-641.11
 
 CHAPITRE VI : Garanties de la créance fiscale
 SECTION 1 : Garanties directes
@@ -5080,6 +5224,10 @@ mêmes effets qu'un jugement exécutoire.22)
 
 sous la forme du cautionnement d'une banque ou de deux cautions solidaires
 solvables.
+
+94
+
+641.11
 3bis
 
 L'article 136a s'applique à la représentation du contribuable et à la
@@ -5103,11 +5251,6 @@ compétent.
 
 L'opposition à l'ordonnance de séquestre prévue à l'article 278 de la loi
 fédérale sur la poursuite pour dettes et la faillite est irrecevable. 27)
-
-92
-
-641.11
-
 Radiation du
 registre du
 commerce
@@ -5142,6 +5285,11 @@ enfants mineurs sous son autorité parentale.
 
 Les faits qui revêtent de l'importance pour la taxation sont établis et
 mentionnés dans l'inventaire.
+
+95
+
+641.11
+
 Procédure
 
 Art. 194 1 Afin d'assurer l'exactitude de l'inventaire, la succession est mise
@@ -5165,10 +5313,6 @@ c) donner accès à tous les locaux et meubles dont disposait le défunt.
 commun avec le défunt ou avaient la garde ou l'administration de certains de
 ses biens doivent également permettre la visite de leurs propres locaux et
 meubles.
-
-93
-
-641.11
 3
 
 Les héritiers, les représentants légaux d'héritiers, l'administrateur de la
@@ -5192,6 +5336,10 @@ Si des motifs sérieux s'opposent à ce que l'obligation de renseigner soit
 remplie, le tiers peut fournir directement à l'autorité compétente les
 renseignements demandés.
 3 Pour le surplus, les articles 144 et 145 s'appliquent par analogie.
+
+96
+
+641.11
 
 Dispositions
 d'application
@@ -5226,11 +5374,6 @@ ses mesures d'application, est puni d'une amende.
 2 L'amende s'élève à 1 000 francs27) au plus, et à 10 000 francs au plus dans
 
 les cas graves ou de récidive.
-
-94
-
-641.11
-
 Soustraction
 d'impôt
 
@@ -5251,6 +5394,11 @@ a) qu'aucune autorité fiscale n'en ait connaissance;
 b) qu’il collabore sans réserve avec l'administration pour déterminer le
 montant du rappel d'impôt;
 c) qu'il s'efforce d'acquitter le rappel d'impôt dû.60)
+
+97
+
+641.11
+
 4
 
 Pour toute dénonciation spontanée ultérieure, l'amende est réduite au
@@ -5279,11 +5427,6 @@ personne au sens de l'alinéa 1 se dénonce spontanément et
 pour la première fois et que les conditions prévues à l'article 199, alinéa 3,
 lettres a et b, sont remplies, il est renoncé à la poursuite pénale et la
 responsabilité solidaire est supprimée.61)
-
-95
-
-641.11
-
 Dissimulation
 ou distraction
 de biens
@@ -5304,6 +5447,11 @@ procédures (dénonciation spontanée non punissable), à condition :
 a) qu'aucune autorité fiscale n'en ait connaissance;
 b) que la personne concernée collabore sans réserve avec l'administration
 pour corriger l'inventaire.61)
+
+98
+
+641.11
+
 Personnes
 morales
 a) En général60)
@@ -5315,7 +5463,9 @@ morale, les amendes prévues frappent directement celle-ci.
 
 l'exercice de son activité, à la soustraction commise par un tiers, l'article 201
 lui est applicable par analogie.28)
-2 Les peines encourues par les organes ou ses représentants en vertu de
+2 Les peines encourues par les organes ou
+
+ses représentants en vertu de
 
 l'article 201 demeurent réservées.
 3
@@ -5334,10 +5484,6 @@ a) qu'aucune autorité fiscale n'en ait connaissance;
 b) qu'elle collabore sans réserve avec l'administration pour déterminer le
 montant du rappel d'impôt;
 c) qu'elle s'efforce d'acquitter le rappel d'impôt dû.
-
-96
-
-641.11
 2 La dénonciation spontanée non punissable peut également être déposée :
 
 a) après une modification de la raison sociale ou un déplacement du siège à
@@ -5346,7 +5492,7 @@ b) après une transformation au sens des articles 53 à 68 de la loi fédérale 
 3 octobre 2003 sur la fusion62) par la nouvelle personne morale, en ce qui
 concerne les soustractions commises avant la transformation;
 c) après une absorption au sens de l'article 3, alinéa 1, lettre a, de la loi
-fédérale du 3 octobre 2003 sur la fusion 62) ou une scission au sens de
+fédérale du 3 octobre 2003 sur la fusion62) ou une scission au sens de
 l'article 29, lettre b, de ladite loi, par une personne morale qui subsiste, en
 ce qui concerne les soustractions d'impôt commises avant l'absorption ou
 la scission.
@@ -5356,6 +5502,11 @@ La dénonciation spontanée non punissable doit être déposée par les
 organes ou les représentants de la personne morale. La responsabilité
 solidaire de ces organes ou de ces représentants est supprimée et il est
 renoncé à la poursuite pénale.
+
+99
+
+641.11
+
 4
 
 Lorsque d'anciens membres des organes de la personne morale ou
@@ -5389,11 +5540,6 @@ Autorités
 Art. 20534)52) 1 Les cas de soustraction consommée, de tentative de
 soustraction, ainsi que de dissimulation ou de distraction de biens
 successoraux sont traités par le Service des contributions.
-
-97
-
-641.11
-
 2 La violation des obligations de procédure est réprimée par l'autorité devant
 
 laquelle le dossier fiscal est pendant.
@@ -5411,6 +5557,11 @@ son encontre.
 Dans les cas d'ouverture d'une procédure pour soustraction d'impôt,
 l'intéressé est en outre informé de son droit de refuser de déposer et de
 collaborer.
+
+100
+
+641.11
+
 3 Les moyens de preuve rassemblés dans le cadre de la procédure en rappel
 
 d'impôt ne peuvent être utilisés dans la procédure pour soustraction d'impôt
@@ -5437,11 +5588,6 @@ j) de brefs motifs.
 
 Les dispositions concernant les principes généraux de procédure, les
 procédures de taxation et de recours s'appliquent par analogie.
-
-98
-
-641.11
-
 7
 
 Les frais occasionnés par des mesures spéciales d'instruction (expertise
@@ -5463,6 +5609,10 @@ façon incomplète, ou pour laquelle la retenue de l'impôt à la source n'a pas
 été faite conformément à la loi, ou par dix ans à compter de la fin de
 l'année civile au cours de laquelle une restitution d'impôt illégale ou une
 remise d'impôt injustifiée a été obtenue;
+
+101
+
+641.11
 en cas de dissimulation ou de distraction de biens successoraux, par dix
 ans à compter de la fin de l'année civile au cours de laquelle des biens
 successoraux ont été dissimulés ou distraits dans la procédure
@@ -5484,11 +5634,6 @@ alinéas 2 et 3.
 4 La prescription est acquise dans tous les cas dix ans après la fin de l'année
 
 au cours de laquelle les impôts ont été fixés définitivement.
-
-99
-
-641.11
-
 TITRE DEUXIEME : Délits
 Escroquerie
 
@@ -5514,6 +5659,10 @@ Art. 21046) 1 Celui qui, tenu de percevoir l'impôt à la source, détourne les
 montants perçus à son profit ou à celui d'un tiers est puni d'une peine
 privative de liberté de trois ans au plus ou d'une peine pécuniaire. Une peine
 avec sursis peut être assortie d'une amende de 10 000 francs au plus.85)
+
+102
+
+641.11
 2 En cas de dénonciation spontanée au sens des articles 199, alinéa 3, ou
 
 203a, alinéa 1, il est renoncé à la poursuite pénale pour détournement de
@@ -5530,13 +5679,9 @@ La prescription ne court plus si un jugement de première instance a été
 rendu avant l'échéance du délai de prescription.
 Renvois
 
-Art. 212 1 Les dispositions générales du Code pénal suisse13) sont
+Art. 212 1 Les dispositions générales du Code pénal suisse 13) sont
 applicables sous réserve des prescriptions contraires de la présente loi.
 2 La procédure se déroule selon les règles du Code de procédure pénale 14).
-
-100
-
-641.11
 
 SIXIEME PARTIE : Dispositions transitoires et finales
 Evaluation
@@ -5567,6 +5712,10 @@ Art. 214 1 Pour l'année fiscale 1989, les personnes physiques et les
 personnes morales assimilées aux personnes physiques selon l'ancien droit
 peuvent déduire les pertes subies à partir de l'exercice commercial clos en
 1983.
+
+103
+
+641.11
 2 Les sociétés de capitaux et sociétés coopératives peuvent déduire les pertes
 
 subies à partir de l'exercice commercial clos en 1985.
@@ -5589,11 +5738,6 @@ fin de l'assujettissement ou d'une taxation intermédiaire survenue en 1989.
 de manière générale sur les revenus extraordinaires réalisés en 1987 et 1988
 lorsqu'à défaut d'une telle imposition le contribuable réaliserait une économie
 notable d'impôt en raison du passage à l'imposition annuelle.
-
-101
-
-641.11
-
 4
 
 Les revenus extraordinaires comprennent notamment les bénéfices en
@@ -5628,6 +5772,10 @@ revenus extraordinaires provenant d'une activité lucrative indépendante, tels
 que les bénéfices en capital, les réévaluations comptables d'éléments de
 fortune, les provisions dissoutes, ainsi que les provisions et les
 amortissements justifiés par l'usage commercial qui ont été omis.
+
+104
+
+641.11
 4 Les charges extraordinaires supportées pendant la période fiscale précédant
 
 la modification sont déduites du revenu imposable afférent à la période fiscale
@@ -5643,11 +5791,6 @@ professionnelle pour le rachat d'années de cotisation;
 c) les frais de maladie, d'accident, d'invalidité, de perfectionnement et de
 reconversion professionnels, dans la mesure où ils dépassent les frais
 déjà pris en compte.
-
-102
-
-641.11
-
 b) Dépôt d'une
 déclaration
 d'impôt
@@ -5691,6 +5834,10 @@ Art. 217 Le nouveau droit s'applique aux sociétés de capitaux et sociétés
 coopératives pour la première fois lors de la détermination de l'impôt sur le
 bénéfice et de l'impôt sur le capital dus pour l'année fiscale 1989.
 
+105
+
+641.11
+
 Indemnités de
 l'assurancechômage
 
@@ -5713,11 +5860,6 @@ contribution est versée.
 
 Le droit à cette déduction disparaît si la contribution d'entretien a été
 modifiée après le 1er janvier 1994.
-
-103
-
-641.11
-
 Compensation
 des effets de la
 fluctuation de
@@ -5728,7 +5870,7 @@ revenu à l'évolution de l'indice des prix à la consommation (art. 38) est
 supprimée pour l'année fiscale 1994.
 2
 
-L'indice de départ déterminant pour l'adaptation suivante est celui au 1 er
+L'indice de départ déterminant pour l'adaptation suivante est celui au 1er
 janvier 1993. Les reliquats au 1er janvier 1993 restent en compte.
 Frais de maladie,
 accidents ou
@@ -5762,17 +5904,17 @@ réévaluation selon l'article 670 du Code des obligations n'entrent pas dans le
 calcul du rendement net au sens de l'article 78, alinéa 2, si la société de
 capitaux ou la société coopérative détenait les participations concernées
 avant le 1er janvier 2000 et réalise ces bénéfices avant le 1er janvier 2007.
+
+106
+
+641.11
+
 2
 
 Pour les participations détenues avant le 1 er janvier 2000, les valeurs
 déterminantes pour l'impôt sur le bénéfice, au début de l'exercice commercial
 qui est clos pendant l'année civile 2000, sont considérées comme coût
 d'investissement (art. 74a, al. 5, et 78, al. 5, lettre a).
-
-104
-
-641.11
-
 3
 
 Si une société de capitaux ou une société coopérative transfère une
@@ -5820,12 +5962,12 @@ taux
 Art. 217i38)70)78)88) 1 Les taux unitaires de l'impôt sur le revenu (art. 35, al. 1 et
 2) sont réduits, en 2014 et 2016, puis chaque année de 2018 à 2022, de 1 %
 multiplié par 100/95e.
-2 …96)
 
-105
+107
 
 641.11
 
+2 …96)
 3 Les taux de l'impôt à la source perçu sur les recettes brutes dans les cas
 
 prévus à l'article 122, alinéa 1, lettres b à f bis (art. 123, al. 2 et 3), sont réduits,
@@ -5887,7 +6029,7 @@ rapport au Parlement qui décide de l'opportunité de mandater le
 Gouvernement pour entreprendre les démarches adéquates en vue de
 renégocier le taux de rétrocession.
 
-106
+108
 
 641.11
 
@@ -5929,10 +6071,6 @@ Référendum
 
 Art. 220 La présente loi est soumise au référendum facultatif.
 
-107
-
-641.11
-
 Entrée en
 vigueur
 
@@ -5943,6 +6081,10 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Claude Hêche
 Le vice-chancelier : Jean-Claude Montavon
+
+109
+
+641.11
 
 * Montants sujets à adaptation (art. 2a à 2d; voir arrêtés du Gouvernement RSJU
 641.111.12 et suivants)
@@ -5965,32 +6107,23 @@ RS 220
 14) RSJU 321.1
 15) RS 642.11
 16) 1er janvier 1989
-17) Introduit par le ch. l de la loi du 21 décembre 2001, en vigueur depuis le 1er juillet 2002
+17) Introduit par le ch. l de la loi du 21 décembre 2001, en vigueur depuis le 1 er juillet 2002
 20) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
 172.111). Il a été tenu compte de cette modification dans toute la loi d'impôt
 21) Nouvelle teneur selon le ch. I de la loi du 21 juin 1990, en vigueur depuis le 1 er janvier
 1990
-2)
-
-108
-
-641.11
-
 22) Nouvelle teneur selon le ch. I de la loi du 20 octobre 1993, en vigueur depuis le 1 er janvier
-
 1994
 23) Introduit(e)(s) par le ch. I de la loi du 20 octobre 1993, en vigueur depuis le 1 er janvier 1994
 24) Abrogé(e)(s) par le ch. I de la loi du 20 octobre 1993, en vigueur depuis le 1 er janvier 1994
-25) Nouvelle
-
-teneur selon la section 2 de la loi du 22 juin 1994 instituant des mesures
+25) Nouvelle teneur selon la section 2 de la loi du 22 juin 1994 instituant des mesures
 d'économie 1995, en vigueur depuis le 1er janvier 1995
 26) Introduit par le ch. I de la loi du 22 décembre 1995, en vigueur depuis le 1 er janvier 1996
 27) Nouvelle teneur selon le ch. I de la loi du 17 mai 2000, en vigueur depuis le 1 er janvier
 2001
 28) Introduit(e)(s) par le ch. I de la loi du 17 mai 2000, en vigueur depuis le 1 er janvier 2001
-29) Abrogé(e)(s) par le ch. I de la loi du 17 mai 2000, en vigueur depuis le 1er janvier 2001
+29) Abrogé(e)(s) par le ch. I de la loi du 17 mai 2000, en vigueur depuis le 1 er janvier 2001
 30) Nouvelle teneur selon le ch. I de la loi du 17 mai 2000, en vigueur depuis le 1 er janvier
 2001; abrogé par la loi du 4 décembre 2002, en vigueur depuis le 1er janvier 2003
 31) Nouvelle teneur selon le ch. I de la loi du 17 mai 2000, en vigueur depuis le 1 er janvier
@@ -5998,25 +6131,35 @@ d'économie 1995, en vigueur depuis le 1er janvier 1995
 janvier 2004
 32) Nouvelle teneur selon le ch. I de la loi du 28 janvier 2004, en vigueur depuis le 1 er janvier
 2004
-33) Introduit par le ch. l de la loi du 28 janvier 2004, en vigueur depuis le 1 er janvier 2004
+33) Introduit par le ch. l de la loi du 28 janvier 2004, en vigueur depuis le 1er janvier 2004
 34) Nouvelle teneur selon le ch. I de la loi du 18 février 2004, en vigueur depuis le 1 er janvier
 2004
-35) Introduit par le ch. l de la loi du 18 février 2004, en vigueur depuis le 1er janvier 2004
+35) Introduit par le ch. l de la loi du 18 février 2004, en vigueur depuis le 1 er janvier 2004
 36) Nouvelle teneur selon le ch. I de la loi du 17 mai 2000, en vigueur depuis le 1 er janvier
 2001. Nouvelle teneur selon le ch. I de la loi du 18 février 2004, en vigueur depuis le 1 er
 janvier 2005
-37) Nouvelle teneur selon le ch. I de la loi du 18 février 2004, en vigueur depuis le 1 er janvier
+2)
+
+110
+
+641.11
+
+37) Nouvelle teneur selon le ch. I de la loi du 18 février 2004, en vigueur depuis le 1er janvier
+
 2005
 38) Introduit par le ch. I de la loi du 18 février 2004, en vigueur depuis le 1 er janvier 2005
-39) Nouvelle teneur selon le ch. l de la loi du 31 août 2005, en vigueur depuis le 1er janvier
+39) Nouvelle teneur selon le ch. l de la loi du 31 août 2005, en vigueur depuis le 1 er janvier
+
 2006
-40) Introduit par le ch. l de la loi du 31 août 2005, en vigueur depuis le 1 er janvier 2006
+40) Introduit par le ch. l de la loi du 31 août 2005, en vigueur depuis le 1er janvier 2006
 41) Nouvelle teneur selon le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1 er janvier
+
 2006
-42) Abrogé par le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1er janvier 2006
+42) Abrogé par le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1 er janvier 2006
 43) Introduit(e) par le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1 er janvier 2006
 44) RS 151.3
 45) Introduit par le ch. XXVl de l'annexe à la loi du 22 novembre 2006 portant application de la
+
 loi fédérale sur le partenariat enregistré entre personnes du même sexe, en vigueur depuis
 le 1er janvier 2007 (RSJU 211.2)
 46) Nouvelle teneur selon le ch. XlV de la loi du 22 novembre 2006 modifiant les actes
@@ -6034,14 +6177,8 @@ législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 
 53) RS 192.12
 54) Introduit(e) par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1 er janvier 2009
 55) Abrogé(e)(s) par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1 er janvier 2009
-
-109
-
-641.11
 56) RS 831.10
-57) Introduit
-
-par le ch. IV de la modification du 27 mai 2009 du Code de procédure
+57) Introduit par le ch. IV de la modification du 27 mai 2009 du Code de procédure
 administrative, en vigueur depuis le 1er septembre 2009
 58) Titre introduit par le ch. IV de la modification du 27 mai 2009 du Code de procédure
 administrative, en vigueur depuis le 1er septembre 2009
@@ -6062,43 +6199,46 @@ cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueu
 67) RSJU 211.1
 68) Nouvelle teneur selon le ch. XVII de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
-l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
 69) Introduit(e) par le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1 er janvier 2013
-70) Nouvelle teneur selon le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1 er
-janvier 2013
-71) Abrogé(e) par le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1er janvier 2013
-72) RS 161.1
-73) Introduit(e) par l'article 7, alinéa 2, de la loi du 21 novembre 2012 concernant les nouvelles
-entreprises innovantes, en vigueur depuis le 1er février 2013 (RSJU 901.6)
-74) RSJU 901.6
-75) Introduite par le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1er janvier 2014
-76) Nouvelle teneur selon le ch. I de la loi du 27 novembre 2013, en vigueur depuis le
-1er janvier 2014
-77) Introduite par le ch. I de la loi du 27 novembre 2013, en vigueur depuis le 1 er janvier 2014
-78) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le
-1er janvier 2015
-79) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le
-1er janvier 2016
-80) Abrogée par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er janvier 2016
-81) Introduite par le ch. IV de la loi du 9 septembre 2015 portant adaptation de la législation en
-matière de gestion de la zone à bâtir, en vigueur depuis le 1er janvier 2016
-82) Introduit(e) par le ch. I de la loi du 28 octobre 2015, en vigueur depuis le 1er janvier 2016
-83) Nouvelle teneur selon le ch. I de la loi du 28 octobre 2015, en vigueur depuis le 1 er janvier
-2016
-84) Abrogé(e) par le ch. I de la loi du 28 octobre 2015, en vigueur depuis le 1 er janvier 2016
-85) Nouvelle teneur selon le ch. I de la loi du 26 octobre 2016, en vigueur depuis le 1 er janvier
-2017
-86) Introduit par le ch. I de la loi du 26 octobre 2016, en vigueur depuis le 1 er janvier 2017
-87) RSJU 649.751
-88) Nouvelle teneur selon le ch. I de la loi du 21 décembre 2016, en vigueur depuis le
-1er janvier 2017
-89) Introduit par le ch. I de la loi du 28 février 2018, en vigueur depuis le 1 er janvier 2018
-90) Nouvelle teneur selon le ch. I de la loi du 28 février 2018, en vigueur depuis le 1er janvier
-2018
 
-110
+111
 
 641.11
+
+70)
+
+71)
+
+72)
+73)
+
+74)
+75)
+
+76)
+
+77)
+
+78)
+
+79)
+
+80)
+81)
+
+82)
+83)
+
+84)
+85)
+
+86)
+87)
+88)
+
+89)
+90)
 
 91)
 
@@ -6120,9 +6260,40 @@ matière de gestion de la zone à bâtir, en vigueur depuis le 1er janvier 2016
 104)
 105)
 
-106)
-107)
-
+Nouvelle teneur selon le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1 er
+janvier 2013
+Abrogé(e) par le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1 er janvier
+2013
+RS 161.1
+Introduit(e) par l'article 7, alinéa 2, de la loi du 21 novembre 2012 concernant les
+nouvelles entreprises innovantes, en vigueur depuis le 1 er février 2013 (RSJU 901.6)
+RSJU 901.6
+Introduite par le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1 er janvier
+2014
+Nouvelle teneur selon le ch. I de la loi du 27 novembre 2013, en vigueur depuis le
+1er janvier 2014
+Introduite par le ch. I de la loi du 27 novembre 2013, en vigueur depuis le 1 er janvier
+2014
+Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le
+1er janvier 2015
+Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le
+1er janvier 2016
+Abrogée par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er janvier 2016
+Introduite par le ch. IV de la loi du 9 septembre 2015 portant adaptation de la législation
+en matière de gestion de la zone à bâtir, en vigueur depuis le 1 er janvier 2016
+Introduit(e) par le ch. I de la loi du 28 octobre 2015, en vigueur depuis le 1 er janvier 2016
+Nouvelle teneur selon le ch. I de la loi du 28 octobre 2015, en vigueur depuis le 1er
+janvier 2016
+Abrogé(e) par le ch. I de la loi du 28 octobre 2015, en vigueur depuis le 1 er janvier 2016
+Nouvelle teneur selon le ch. I de la loi du 26 octobre 2016, en vigueur depuis le 1 er
+janvier 2017
+Introduit par le ch. I de la loi du 26 octobre 2016, en vigueur depuis le 1er janvier 2017
+RSJU 649.751
+Nouvelle teneur selon le ch. I de la loi du 21 décembre 2016, en vigueur depuis le
+1er janvier 2017
+Introduit par le ch. I de la loi du 28 février 2018, en vigueur depuis le 1er janvier 2018
+Nouvelle teneur selon le ch. I de la loi du 28 février 2018, en vigueur depuis le 1er janvier
+2018
 Nouvelle teneur selon le ch. I de la loi du 24 octobre 2018, en vigueur depuis le
 1er janvier 2019
 Introduite par le ch. I de la loi du 24 octobre 2018, en vigueur depuis le 1er janvier 2019
@@ -6143,11 +6314,35 @@ RS 642.142.1
 RS 420.1
 Nouvelle teneur selon le ch. I de la loi du 30 octobre 2019, en vigueur depuis le
 1er janvier 2020
-Introduit(e) par le ch. I de la loi du 30 octobre 2019, en vigueur depuis le 1er janvier 2020
-Abrogée par le ch. I de la loi du 30 octobre 2019, en vigueur depuis le 1er janvier 2020
 
-111
+112
 
 641.11
 
-112
+106)
+107)
+108)
+
+109)
+110)
+
+111)
+
+Introduit(e) par le ch. I de la loi du 30 octobre 2019, en vigueur depuis le 1er janvier 2020
+Abrogée par le ch. I de la loi du 30 octobre 2019, en vigueur depuis le 1er janvier 2020
+Nouvelle teneur selon le ch. I de la loi du 30 septembre 2020, en vigueur depuis le
+1er janvier 2021
+Abrogé par le ch. I de la loi du 30 septembre 2020, en vigueur depuis le 1er janvier 2021
+Introduit(e) par le ch. I de la loi du 30 septembre 2020, en vigueur depuis le 1er janvier
+2021
+Nouvelle teneur selon le ch. I de la loi du 17 mai 2000, en vigueur depuis le 1er janvier
+2001. Nouvelle teneur selon le ch. I de la loi du 12 décembre 2012, en vigueur depuis le
+1er janvier 2013. Nouvelle teneur selon le ch. I de la loi du 27 novembre 2013, en vigueur
+depuis le 1er janvier 2014. Nouvelle teneur selon le ch. I de la loi du 4 septembre 2019,
+en vigueur depuis le 1er janvier 2021
+
+113
+
+641.11
+
+114
