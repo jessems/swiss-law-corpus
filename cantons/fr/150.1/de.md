@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/27396/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
 
 150.1
 Gesetz über die Verwaltungsrechtspflege (VRG)
-vom 23.05.1991 (Fassung in Kraft getreten am 01.01.2017)
+vom 23.05.1991 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Artikel 52 Abs. 1 Bst. e und 65 der Staatsverfassung;
@@ -905,7 +905,7 @@ Schriftliche Eröffnung
 Die Behörde eröffnet den Parteien den Entscheid schriftlich auf eine der in
 den Artikeln 34 und 35 bestimmten Arten.
 2
-Wählt die Behörde wegen der Zahl der Parteien den Weg der Veröffentlichung (Art. 35 Bst. b), so ist der Entscheid den am Verfahren beteiligten Parteien auch persönlich zu eröffnen.
+Wählt die Behörde wegen der Zahl der Parteien den Weg der Veröffentlichung (Art. 35 Abs. 1 Bst. b), so ist der Entscheid den am Verfahren beteiligten Parteien auch persönlich zu eröffnen.
 3
 Der Entscheid wird zudem den Bundesbehörden eröffnet, falls die Bundesgesetzgebung dies vorschreibt.
 Art. 69
@@ -1406,10 +1406,25 @@ schutzwürdiges Interesse an der Feststellung nachweist.
 3
 Hat eine Partei in gutem Glauben gestützt auf einen Feststellungsentscheid
 gehandelt, so dürfen ihr daraus keine Nachteile erwachsen.
+Art. 110a Entscheid über Realakte
+1
+Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für Handlungen zuständig ist, die sich auf öffentliches Recht des Bundes, des Kantons
+oder einer Gemeinde stützen und Rechte oder Pflichten berühren, verlangen,
+dass sie:
+a) widerrechtliche Handlungen unterlässt, einstellt oder widerruft;
+b) die Folgen widerrechtlicher Handlungen beseitigt;
+c) die Widerrechtlichkeit von Handlungen feststellt.
+2
+Die Behörde fällt einen Entscheid.
 Art. 111 Fehlender Entscheid
 1
 Eine Partei kann jederzeit bei der vorgesetzten Behörde oder der Aufsichtsbehörde Beschwerde führen, wenn eine untere Behörde einen Entscheid verweigert oder verzögert.
-2
+30
+
+Gesetz über die Verwaltungsrechtspflege (VRG)
+
+150.1
+
 Erachtet die obere Behörde die Beschwerde als begründet, so entscheidet sie
 in der Sache anstelle der unteren Behörde. Diese bleibt jedoch für die Entscheidung zuständig, solange sie ihre Bemerkungen zur Beschwerdeschrift
 nicht abgeschickt hat.
@@ -1419,12 +1434,7 @@ unter denselben Voraussetzungen durch Beschwerde anfechtbar wie der Entscheid de
 4
 Verweigert oder verzögert der Staatsrat oder der Grosse Rat unrechtmässig
 einen beim Kantonsgericht anfechtbaren Entscheid, so kann eine Partei jederzeit beim Kantonsgericht dagegen Beschwerde führen.
-
-30
-
-Gesetz über die Verwaltungsrechtspflege (VRG)
-
-150.1
+2
 
 Art. 112 Aufsichtsbeschwerde
 1
@@ -1450,11 +1460,19 @@ Art. 114 Kantonsgericht
 1
 Sofern das Gesetz die Sache nicht in die Zuständigkeit einer anderen Behörde legt, beurteilt das Kantonsgericht als letzte kantonale Instanz Beschwerden
 gegen Entscheide:
-a)
+a) des Staatsrates, seiner Direktionen und der Staatskanzlei sowie der ihnen angegliederten Verwaltungskommissionen;
+bis
+a ) des Generalsekretärs und des Büros des Grossen Rates in den Angelegenheiten, die das Personal des Sekretariats des Grossen Rates betreffen;
 
-des Staatsrates, seiner Direktionen und der Staatskanzlei sowie der ihnen angegliederten Verwaltungskommissionen;
-abis) des Generalsekretärs und des Büros des Grossen Rates in den Angelegenheiten, die das Personal des Sekretariats des Grossen Rates betreffen;
-b) der kantonalen Anstalten mit eigener Rechtspersönlichkeit sowie der
+31
+
+Gesetz über die Verwaltungsrechtspflege (VRG)
+
+150.1
+
+b)
+
+der kantonalen Anstalten mit eigener Rechtspersönlichkeit sowie der
 übrigen einer Direktion administrativ zugewiesenen Verwaltungseinheiten;
 c) der Oberamtmänner;
 d) der Organe der öffentlich-rechtlichen Körperschaften mit Ausnahme
@@ -1463,13 +1481,7 @@ e) der Enteignungskommission;
 f)
 der Organe der mit öffentlich-rechtlichen Aufgaben betrauten privaten
 Institutionen.
-
-31
-
-Gesetz über die Verwaltungsrechtspflege (VRG)
-
-150.1
-
+2
 Das Kantonsgericht beurteilt Beschwerden in den nicht in Absatz 1 genannten Fällen:
 a) wenn ein Gesetz dies vorsieht;
 b) oder wenn die vom Bundesrecht oder vom internationalen Recht verlangte richterliche Überprüfung nicht schon von einer anderen Behörde
@@ -1477,8 +1489,6 @@ wahrgenommen wird; das Kantonsgericht ist in diesen Fällen auch dann
 zuständig, wenn das Gesetz den Entscheid als endgültig bezeichnet.
 3
 Die Organisation des Kantonsgerichts ist im Justizgesetz geregelt.
-2
-
 Art. 115 Staatsrat
 1
 Der Staatsrat entscheidet nur über Beschwerden, wenn ein Gesetz dies vorsieht.
@@ -1497,10 +1507,6 @@ Folgende Kommissionen beurteilen Beschwerden in den im Gesetz vorgesehenen Fäll
 a) die Rekurskommission der Universität;
 b) die Rekurskommission für Bodenverbesserungen;
 c) die Rekurskommission für die Ersterhebung.
-Art. 118 Ausschöpfung der vorgängigen Rechtsmittel
-1
-Die Beschwerde an eine obere Behörde ist erst zulässig, wenn die vorgängigen Rechtsmittel der Einsprache gegen einen Entscheid oder der Beschwerde
-ausgeschöpft sind.
 
 32
 
@@ -1508,6 +1514,10 @@ Gesetz über die Verwaltungsrechtspflege (VRG)
 
 150.1
 
+Art. 118 Ausschöpfung der vorgängigen Rechtsmittel
+1
+Die Beschwerde an eine obere Behörde ist erst zulässig, wenn die vorgängigen Rechtsmittel der Einsprache gegen einen Entscheid oder der Beschwerde
+ausgeschöpft sind.
 Art. 119 Direkte Beschwerde an die obere Behörde
 1
 Hat eine Behörde, die über eine an sie gerichtete Beschwerde nicht endgültig entscheiden würde, in einem Einzelfall eine untere Behörde angewiesen,
@@ -1536,21 +1546,19 @@ Verwaltungsrechtliche Klage
 Art. 121 Fälle
 1
 Die verwaltungsrechtliche Klage steht für Streitigkeiten über öffentlichrechtliche Ansprüche offen, bei denen die Verwaltungsbehörde nicht zum Erlass eines Entscheides berechtigt ist.
-2
-Diese Ansprüche können insbesondere betreffen:
-a) ausservertragliche Entschädigungen, insbesondere solche aufgrund der
-Haftung der Gemeinwesen und ihrer Amtsträger;
-b) Leistungen aus öffentlich-rechtlichen Verträgen oder aus Vertragsbestimmungen einer Konzession;
 
 33
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
 
-c)
-
 150.1
 
-Angelegenheiten, die aufgrund anderer Gesetze durch verwaltungsrechtliche Klage zu erledigen sind.
+Diese Ansprüche können insbesondere betreffen:
+a) ausservertragliche Entschädigungen, insbesondere solche aufgrund der
+Haftung der Gemeinwesen und ihrer Amtsträger;
+b) Leistungen aus öffentlich-rechtlichen Verträgen oder aus Vertragsbestimmungen einer Konzession;
+c) Angelegenheiten, die aufgrund anderer Gesetze durch verwaltungsrechtliche Klage zu erledigen sind.
+2
 
 Art. 122 Parteien
 1
@@ -1579,7 +1587,6 @@ Streitigkeiten, die durch die Bundesgesetze über die Krankenversicherung,
 über die Unfallversicherung und über die Invalidenversicherung in ihre Zuständigkeit gelegt werden.
 2
 Gegen ihre Entscheide ist keine kantonale Beschwerde zulässig.
-
 34
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
@@ -1659,8 +1666,7 @@ werden, wenn sie durch sein Verschulden entstanden sind oder wenn er mutwillig, 
 Bei der Wiedererwägung, der Revision und der Erläuterung werden die
 Kosten unter sinngemässer Anwendung der Artikel 131-133 festgesetzt.
 3
-Bei einem Entscheid, der ein Feststellungsverfahren abschliesst, werden die
-Kosten nach Artikel 130 festgesetzt.
+Bei einem Entscheid, der ein Feststellungsverfahren abschliesst, und bei einem Entscheid über Realakte werden die Kosten nach Artikel 130 festgesetzt.
 Art. 134a Verfahren in Personalangelegenheiten
 1
 Das verwaltungsinterne Beschwerdeverfahren ist kostenlos bei Streitigkeiten über das Arbeitsverhältnis des Staatspersonals und der Anstalten des
@@ -1822,18 +1828,19 @@ werden, werden gemäss den in Zivilverfahren anwendbaren Bestimmungen
 über die unentgeltliche Rechtspflege festgesetzt. Es wird derselbe Stundenansatz angewendet wie bei der unentgeltlichen Rechtspflege in Zivil- und
 Strafsachen.
 2
-Die Entschädigungen, die von den Behörden nach Artikel 2 Bst. a und von
-den Verwaltungsjustizbehörden festgesetzt worden sind, werden von dem für
-die Beziehungen zur richterlichen Gewalt zuständigen Amt 1) ausgezahlt.
+Die Entschädigungen, die von den Behörden nach Artikel 2 Abs. 1 Bst. a
+und von den Verwaltungsjustizbehörden festgesetzt worden sind, werden von
+dem für die Beziehungen zur richterlichen Gewalt zuständigen Amt 1) ausgezahlt.
 3
 Gelangt der Berechtigte später zu hinreichenden Mitteln oder wird nachgewiesen, dass seine Bedürftigkeit nicht bestand, so kann das Gemeinwesen
 von ihm die Vergütung seiner Leistungen verlangen. Der Anspruch ist innert
 zehn Jahren seit Abschluss des Verfahrens geltend zu machen.
 4
 Das für die Beziehungen zur richterlichen Gewalt zuständige Amt entscheidet über die Rückerstattung der Entschädigungen, die von den Behörden nach
-Artikel 2 Bst. a und von den Verwaltungsjustizbehörden festgesetzt worden
-sind. Es erhält zu diesem Zweck eine Kopie aller Entscheide über die Gewährung der unentgeltlichen Rechtspflege und die Festsetzung der Kostenlisten
-der bezeichneten Rechtsbeistände.
+Artikel 2 Abs. 1 Bst. a und von den Verwaltungsjustizbehörden festgesetzt
+worden sind. Es erhält zu diesem Zweck eine Kopie aller Entscheide über die
+Gewährung der unentgeltlichen Rechtspflege und die Festsetzung der
+Kostenlisten der bezeichneten Rechtsbeistände.
 5
 Um periodisch zu überprüfen, ob die Bedingungen für eine solche Rückforderung erfüllt sind, kann das für die Beziehungen zur richterlichen Gewalt
 zuständige Amt im Abrufverfahren auf die Daten des für die direkten Steuern
@@ -2301,6 +2308,8 @@ Beschluss
 02.11.2016
 02.11.2016
 02.11.2016
+15.10.2020
+15.10.2020
 
 Berührtes Element
 Art. 128
@@ -2334,6 +2343,8 @@ Art. A1-3
 Art. A1-4
 Art. A1-5
 Art. A1-6
+Art. 110a
+Art. 134 Abs. 3
 
 Änderungstyp
 geändert
@@ -2367,6 +2378,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 
 Inkrafttreten
 01.01.2011
@@ -2400,6 +2413,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2021
+01.01.2021
 
 Quelle (ASF seit 2002)
 2010_066
@@ -2433,6 +2448,8 @@ Quelle (ASF seit 2002)
 2016_138
 2016_138
 2016_138
+2020_139
+2020_139
 
 Inkrafttreten
 01.01.1992
@@ -2447,8 +2464,6 @@ Inkrafttreten
 01.01.2008
 01.01.2007
 01.01.2013
-01.01.2011
-01.07.2015
 
 Quelle (ASF seit 2002)
 BL/AGS 1991 f 242 / d 244
@@ -2463,8 +2478,6 @@ BL/AGS 1998 f 462 / d 469
 2008_001
 2006_058
 2012_052
-2010_066
-2014_103
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2480,8 +2493,6 @@ Art. 14
 Art. 20
 Art. 21
 Art. 21
-Art. 27
-Art. 29
 
 Änderungstyp
 Grunderlass
@@ -2489,8 +2500,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2512,8 +2521,6 @@ Beschluss
 08.01.2008
 26.06.2006
 15.06.2012
-31.05.2010
-19.12.2014
 
 46
 
@@ -2521,6 +2528,8 @@ Beschluss
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
 Berührtes Element
+Art. 27
+Art. 29
 Art. 30
 Art. 30
 Art. 30
@@ -2548,6 +2557,7 @@ Art. 95
 Art. 96a
 Art. 101
 Art. 102
+Art. 110a
 Art. 111
 Art. 111
 Art. 114
@@ -2563,16 +2573,13 @@ Art. 123
 Art. 128
 Art. 128
 Art. 128
+Art. 134 Abs. 3
 Art. 134a
 Art. 137
 Art. 142
 Art. 142
 Art. 142
 Art. 143
-Art. 143
-Art. 144
-Art. 144
-Art. 145
 
 Änderungstyp
 geändert
@@ -2599,6 +2606,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2616,19 +2628,16 @@ geändert
 geändert
 geändert
 geändert
-geändert
 eingefügt
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
 geändert
 aufgehoben
 
 Beschluss
+31.05.2010
+19.12.2014
 08.01.2008
 09.10.2008
 19.12.2014
@@ -2656,6 +2665,7 @@ Beschluss
 09.10.2008
 08.01.2008
 31.05.2010
+15.10.2020
 08.01.2008
 09.10.2008
 17.09.1998
@@ -2671,20 +2681,19 @@ Beschluss
 04.10.2006
 08.01.2008
 31.05.2010
+15.10.2020
 10.09.2015
 19.12.2014
 04.10.1999
 31.05.2010
 19.12.2014
 04.10.1999
-31.05.2010
-04.10.1999
-31.05.2010
-04.10.1999
 
 47
 
 Inkrafttreten
+01.01.2011
+01.07.2015
 01.01.2008
 01.01.2009
 01.07.2015
@@ -2712,6 +2721,7 @@ Inkrafttreten
 01.01.2009
 01.01.2008
 01.01.2011
+01.01.2021
 01.01.2008
 01.01.2009
 01.01.1999
@@ -2727,18 +2737,17 @@ Inkrafttreten
 01.01.2007
 01.01.2008
 01.01.2011
+01.01.2021
 01.07.2016
 01.07.2015
 01.07.2000
 01.01.2011
 01.07.2015
 01.07.2000
-01.01.2011
-01.07.2000
-01.01.2011
-01.07.2000
 
 Quelle (ASF seit 2002)
+2010_066
+2014_103
 2008_001
 2008_118
 2014_103
@@ -2766,6 +2775,7 @@ BL/AGS 1998 f 462 / d 469
 2008_118
 2008_001
 2010_066
+2020_139
 2008_001
 2008_118
 BL/AGS 1998 f 462 / d 469
@@ -2781,21 +2791,22 @@ BL/AGS 1998 f 462 / d 469
 2006_112
 2008_001
 2010_066
+2020_139
 2015_090
 2014_103
 BL/AGS 1999 f 373 / d 379
 2010_066
 2014_103
 BL/AGS 1999 f 373 / d 379
-2010_066
-BL/AGS 1999 f 373 / d 379
-2010_066
-BL/AGS 1999 f 373 / d 379
 
 150.1
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
 Berührtes Element
+Art. 143
+Art. 144
+Art. 144
+Art. 145
 Art. 145
 Art. 145
 Art. 145a
@@ -2814,6 +2825,10 @@ Art. A1-6
 
 Änderungstyp
 geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2830,6 +2845,10 @@ eingefügt
 eingefügt
 
 Beschluss
+31.05.2010
+04.10.1999
+31.05.2010
+04.10.1999
 31.05.2010
 19.12.2014
 31.05.2010
@@ -2850,6 +2869,10 @@ Beschluss
 
 Inkrafttreten
 01.01.2011
+01.07.2000
+01.01.2011
+01.07.2000
+01.01.2011
 01.07.2015
 01.01.2011
 01.01.2011
@@ -2866,6 +2889,10 @@ Inkrafttreten
 01.01.2017
 
 Quelle (ASF seit 2002)
+2010_066
+BL/AGS 1999 f 373 / d 379
+2010_066
+BL/AGS 1999 f 373 / d 379
 2010_066
 2014_103
 2010_066

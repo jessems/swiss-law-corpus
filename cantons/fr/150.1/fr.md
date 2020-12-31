@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/27396/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206858/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
 
 150.1
 Code de procédure et de juridiction administrative (CPJA)
-du 23.05.1991 (version entrée en vigueur le 01.01.2017)
+du 23.05.1991 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 52 al. 1 let. e et 65 de la Constitution cantonale;
@@ -870,7 +870,8 @@ Notification écrite
 L'autorité notifie sa décision aux parties par écrit, selon un des modes prévus par les articles 34 et 35.
 2
 Lorsque l'autorité procède par voie de publication en raison du nombre de
-parties (art. 35 let. b), la décision est aussi notifiée personnellement aux parties qui ont pris part à la procédure.
+parties (art. 35 al. 1 let. b), la décision est aussi notifiée personnellement aux
+parties qui ont pris part à la procédure.
 3
 La décision est en outre notifiée aux autorités fédérales lorsque la législation
 fédérale le prescrit.
@@ -1367,6 +1368,16 @@ un intérêt digne de protection à la constatation.
 3
 Aucun désavantage ne peut résulter pour la partie du fait qu'elle a agi en se
 fondant de bonne foi sur une décision de constatation.
+Art. 110a Décisions portant sur des actes matériels
+1
+Toute personne qui a un intérêt digne de protection peut exiger que l'autorité
+compétente pour des actes fondés sur le droit public fédéral, cantonal ou
+communal et touchant à des droits ou des obligations:
+a) s'abstienne d'actes illicites, cesse de les accomplir ou les révoque;
+b) élimine les conséquences d'actes illicites;
+c) constate l'illicéité de tels actes.
+2
+L'autorité statue par décision.
 Art. 111 Défaut de décision
 1
 Une partie peut recourir en tout temps auprès de l'autorité hiérarchique ou
@@ -1376,7 +1387,12 @@ prononcer.
 Si elle admet le bien-fondé du recours, l'autorité supérieure statue sur le
 fond en lieu et place de l'autorité inférieure. Toutefois, celle-ci conserve la
 compétence de statuer jusqu'à l'envoi de ses observations au mémoire de recours.
-3
+28
+
+Code de procédure et de juridiction administrative (CPJA)
+
+150.1
+
 Sauf cas où l'autorité supérieure est en même temps autorité de recours, sa
 décision est susceptible d'un recours aux mêmes conditions que la décision de
 l'autorité inférieure.
@@ -1384,12 +1400,7 @@ l'autorité inférieure.
 Une partie peut recourir en tout temps auprès du Tribunal cantonal si, sans
 en avoir le droit, le Conseil d'Etat ou le Grand Conseil s'abstient de rendre
 une décision sujette à recours auprès du Tribunal cantonal ou tarde à le faire.
-
-28
-
-Code de procédure et de juridiction administrative (CPJA)
-
-150.1
+3
 
 Art. 112 Dénonciation ou plainte
 1
@@ -1426,6 +1437,12 @@ c) les préfets;
 d) les organes des corporations de droit public autres que les communes et
 les associations de communes;
 e) la Commission d'expropriation;
+29
+
+Code de procédure et de juridiction administrative (CPJA)
+
+150.1
+
 f)
 les organes des institutions privées chargées de tâches de droit public.
 2
@@ -1434,15 +1451,8 @@ a) si une loi le prévoit;
 b) ou si le contrôle juridictionnel exigé par le droit fédéral ou international
 n'est pas déjà assuré par une autre autorité; le Tribunal cantonal est
 alors compétent même si la loi déclare que la décision est définitive.
-29
-
-Code de procédure et de juridiction administrative (CPJA)
 3
-
-150.1
-
 L'organisation du Tribunal cantonal est régie par la loi sur la justice.
-
 Art. 115 Conseil d'Etat
 1
 Le Conseil d'Etat ne connaît des recours que si une loi le prévoit.
@@ -1470,19 +1480,20 @@ Lorsqu'une autorité qui, si elle était saisie d'un recours, ne statuerait pas 
 prendre une décision déterminée ou lui a donné des instructions sur le contenu d'une décision, le recours doit être interjeté auprès de l'autorité de recours
 immédiatement supérieure; l'attention des parties doit être attirée sur ce point
 dans l'indication des voies de droit.
-2
-En ce cas, l'autorité de recours immédiatement supérieure jouit du même
-pouvoir d'examen que l'autorité inférieure non saisie.
-3
-Les instructions données par une autorité de recours lorsque celle-ci statue
-sur l'affaire et la renvoie à l'autorité inférieure ne sont pas assimilées à des
-instructions au sens de l'alinéa 1.
 
 30
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
+
+En ce cas, l'autorité de recours immédiatement supérieure jouit du même
+pouvoir d'examen que l'autorité inférieure non saisie.
+3
+Les instructions données par une autorité de recours lorsque celle-ci statue
+sur l'affaire et la renvoie à l'autorité inférieure ne sont pas assimilées à des
+instructions au sens de l'alinéa 1.
+2
 
 Art. 120 Recours contre les décisions incidentes
 1
@@ -1517,15 +1528,16 @@ a) une personne physique ou morale de droit privé à une corporation ou
 une autre personne morale de droit public cantonal;
 b) les corporations et autres personnes morales de droit public cantonal
 entre elles.
-2
-Les particuliers et les institutions privées chargés de tâches de droit public
-sont assimilés à des personnes de droit public.
 
 31
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
+
+Les particuliers et les institutions privées chargés de tâches de droit public
+sont assimilés à des personnes de droit public.
+2
 
 Art. 123 Compétence du Tribunal cantonal
 1
@@ -1562,21 +1574,22 @@ Art. 128 Règles générales – Avance de frais
 Hormis le cas visé à l'article 59 al. 3, les autorités administratives ne
 peuvent exiger une avance de frais que si la partie est domiciliée à l'étranger
 ou n'a pas de résidence fixe. Il en va de même pour les autorités de la juridiction administrative visées à l'article 3 al. 2 let. a.
-2
+
+32
+
+Code de procédure et de juridiction administrative (CPJA)
+
+150.1
+
 Dans les affaires portées devant le Tribunal cantonal, la partie est tenue de
 fournir une avance de frais fixée par l'autorité en garantie du paiement des
 frais de procédure présumés. Il en va de même pour les autorités visées à l'article 3 al. 2 let. b et c.
 3
 L'autorité impartit à la partie un délai convenable pour déposer l'avance et
 l'avertit que, à ce défaut, sa requête sera déclarée irrecevable.
-32
-
-Code de procédure et de juridiction administrative (CPJA)
 4
-
-150.1
-
 Les règles sur l'assistance judiciaire sont réservées.
+2
 
 Art. 129 Règles générales – Réduction et remise
 1
@@ -1608,15 +1621,16 @@ Art. 132 Procédures de recours et d'action – Répartition
 Lorsque plusieurs parties à la procédure succombent, les frais sont répartis
 entre elles, compte tenu de leur intérêt à la procédure et du sort fait à leurs
 conclusions.
-2
-Toutefois, les parties qui sont liées entre elles par des droits et obligations
-communs répondent solidairement des frais mis à leur charge.
 
 33
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
+
+Toutefois, les parties qui sont liées entre elles par des droits et obligations
+communs répondent solidairement des frais mis à leur charge.
+2
 
 Art. 133 Procédures de recours et d'action – Collectivités publiques
 1
@@ -1632,7 +1646,8 @@ occasionnés par sa faute ou en cas de procédure téméraire, abusive ou introd
 En cas de reconsidération, de révision et d'interprétation, les frais sont fixés
 conformément aux articles 131 à 133, applicables par analogie.
 3
-Les frais relatifs à une décision rendue à la suite d'une procédure de constatation sont fixés conformément à l'article 130.
+Les frais relatifs à une décision rendue à la suite d'une procédure de constatation et les frais relatifs à une décision portant sur des actes matériels sont
+fixés conformément à l'article 130.
 Art. 134a Procédures en matière de personnel
 1
 La procédure de recours hiérarchique est gratuite lorsqu'elle porte sur les
@@ -1653,7 +1668,6 @@ Lorsqu'un recours devient sans objet parce que l'autorité de première instance
 charge du recourant, sauf si la nouvelle décision repose sur des faits ou des
 moyens de preuve que le recourant aurait déjà pu invoquer dans la procédure
 antérieure.
-
 34
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -1784,9 +1798,8 @@ aux dispositions applicables à l'assistance judiciaire en matière civile. Le t
 horaire est identique à celui qui est appliqué pour l'assistance judiciaire civile
 et pénale.
 2
-Les indemnités fixées par les autorités de l'article 2 let. a et les autorités de
-la juridiction administrative sont versées par le service chargé des relations
-avec le Pouvoir judiciaire 1).
+Les indemnités fixées par les autorités de l'article 2 al. 1 let. a et les autorités
+de la juridiction administrative sont versées par le service chargé des relations avec le Pouvoir judiciaire 1).
 3
 Si le bénéficiaire revient à meilleure fortune ou s'il est démontré que son
 état d'indigence n'existait pas, la collectivité publique peut exiger de lui le
@@ -1795,8 +1808,9 @@ dix ans dès la clôture de la procédure.
 4
 Le service chargé des relations avec le Pouvoir judiciaire est compétent
 pour demander le remboursement des indemnités fixées par les autorités de
-l'article 2 let. a et les autorités de la juridiction administrative. Il reçoit à cet
-effet une copie du dispositif de toutes les décisions d'octroi de l'assistance judiciaire et de fixation des listes de frais des défenseurs désignés.
+l'article 2 al. 1 let. a et les autorités de la juridiction administrative. Il reçoit à
+cet effet une copie du dispositif de toutes les décisions d'octroi de l'assistance
+judiciaire et de fixation des listes de frais des défenseurs désignés.
 1)
 
 Actuellement: Service de la justice.
@@ -2272,6 +2286,8 @@ Elément touché
 02.11.2016
 02.11.2016
 02.11.2016
+15.10.2020
+15.10.2020
 
 Art. 114
 Art. 128
@@ -2305,6 +2321,8 @@ Art. A1-3
 Art. A1-4
 Art. A1-5
 Art. A1-6
+Art. 110a
+Art. 134 al. 3
 
 Type de
 modification
@@ -2340,6 +2358,8 @@ introduit
 introduit
 introduit
 introduit
+introduit
+modifié
 
 Entrée en
 vigueur
@@ -2375,6 +2395,8 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
 
@@ -2389,8 +2411,6 @@ vigueur
 01.01.2011
 01.07.2003
 01.01.2008
-01.01.2008
-01.01.2007
 
 Source (ROF depuis 2002)
 
@@ -2426,6 +2446,8 @@ Source (ROF depuis 2002)
 2016_138
 2016_138
 2016_138
+2020_139
+2020_139
 
 Tableau des modifications – Par article
 Elément touché
@@ -2438,8 +2460,6 @@ Art. 7a
 Art. 8
 Art. 14
 Art. 14
-Art. 20
-Art. 21
 
 Type de
 modification
@@ -2448,8 +2468,6 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -2465,8 +2483,6 @@ Adoption
 31.05.2010
 12.12.2002
 08.01.2008
-08.01.2008
-26.06.2006
 
 43
 
@@ -2479,11 +2495,11 @@ BL/AGS 1998 f 462 / d 469
 2010_066
 2003_005
 2008_001
-2008_001
-2006_058
 
 Code de procédure et de juridiction administrative (CPJA)
 Elément touché
+Art. 20
+Art. 21
 Art. 21
 Art. 27
 Art. 29
@@ -2514,6 +2530,7 @@ Art. 95
 Art. 96a
 Art. 101
 Art. 102
+Art. 110a
 Art. 111
 Art. 111
 Art. 114
@@ -2529,12 +2546,9 @@ Art. 123
 Art. 128
 Art. 128
 Art. 128
+Art. 134 al. 3
 Art. 134a
 Art. 137
-Art. 142
-Art. 142
-Art. 142
-Art. 143
 
 Type de
 modification
@@ -2565,6 +2579,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -2582,15 +2601,12 @@ modifié
 modifié
 modifié
 modifié
-modifié
 introduit
 modifié
-modifié
-modifié
-modifié
-abrogé
 
 Adoption
+08.01.2008
+26.06.2006
 15.06.2012
 31.05.2010
 19.12.2014
@@ -2621,6 +2637,7 @@ Adoption
 09.10.2008
 08.01.2008
 31.05.2010
+15.10.2020
 08.01.2008
 09.10.2008
 17.09.1998
@@ -2636,17 +2653,16 @@ Adoption
 04.10.2006
 08.01.2008
 31.05.2010
+15.10.2020
 10.09.2015
 19.12.2014
-04.10.1999
-31.05.2010
-19.12.2014
-04.10.1999
 
 44
 
 Entrée en
 vigueur
+01.01.2008
+01.01.2007
 01.01.2013
 01.01.2011
 01.07.2015
@@ -2677,6 +2693,7 @@ vigueur
 01.01.2009
 01.01.2008
 01.01.2011
+01.01.2021
 01.01.2008
 01.01.2009
 01.01.1999
@@ -2692,15 +2709,14 @@ vigueur
 01.01.2007
 01.01.2008
 01.01.2011
+01.01.2021
 01.07.2016
 01.07.2015
-01.07.2000
-01.01.2011
-01.07.2015
-01.07.2000
 
 150.1
 Source (ROF depuis 2002)
+2008_001
+2006_058
 2012_052
 2010_066
 2014_103
@@ -2731,6 +2747,7 @@ BL/AGS 1998 f 462 / d 469
 2008_118
 2008_001
 2010_066
+2020_139
 2008_001
 2008_118
 BL/AGS 1998 f 462 / d 469
@@ -2746,15 +2763,16 @@ BL/AGS 1998 f 462 / d 469
 2006_112
 2008_001
 2010_066
+2020_139
 2015_090
 2014_103
-BL/AGS 1999 f 373 / d 379
-2010_066
-2014_103
-BL/AGS 1999 f 373 / d 379
 
 Code de procédure et de juridiction administrative (CPJA)
 Elément touché
+Art. 142
+Art. 142
+Art. 142
+Art. 143
 Art. 143
 Art. 144
 Art. 144
@@ -2778,6 +2796,10 @@ Art. A1-6
 Type de
 modification
 modifié
+modifié
+modifié
+abrogé
+modifié
 abrogé
 modifié
 abrogé
@@ -2798,6 +2820,10 @@ introduit
 introduit
 
 Adoption
+04.10.1999
+31.05.2010
+19.12.2014
+04.10.1999
 31.05.2010
 04.10.1999
 31.05.2010
@@ -2822,6 +2848,10 @@ Adoption
 
 Entrée en
 vigueur
+01.07.2000
+01.01.2011
+01.07.2015
+01.07.2000
 01.01.2011
 01.07.2000
 01.01.2011
@@ -2844,6 +2874,10 @@ vigueur
 
 150.1
 Source (ROF depuis 2002)
+BL/AGS 1999 f 373 / d 379
+2010_066
+2014_103
+BL/AGS 1999 f 373 / d 379
 2010_066
 BL/AGS 1999 f 373 / d 379
 2010_066
