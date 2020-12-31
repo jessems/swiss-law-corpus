@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.11"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/185439/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15054"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Gesetz über die Gebäudeversicherung
-vom 18. September 2001 (Stand 1. Januar 2017)
+vom 18. September 2001 (Stand 1. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -41,28 +41,20 @@ a) Verwaltung
 Die Verwaltung besorgt alle Geschäfte, die nicht einem anderen Organ zugewiesen sind.
 1
 
-Der Verwaltung steht die Direktion vor. Sie vertritt die Gebäudeversicherung
-nach aussen, soweit Gesetz, Verordnung und Geschäftsreglement nichts anderes
-bestimmen.*
+Der Verwaltung steht die Geschäftsleitung vor. Sie vertritt die Gebäudeversicherung nach aussen, soweit Gesetz, Verordnung und Geschäftsreglement nichts
+anderes bestimmen.*
 2
 
 Für das Personal der Gebäudeversicherung gelten die Vorschriften des Personalgesetzes vom 25. Januar 2011.3*
 3
 
-Art. 3
-1
-
-Der Verwaltungsrat besteht aus fünf bis sieben Mitgliedern.*
-
-1bis
+Die Gebäudeversicherung kann für die Schadenermittlung teilzeitlich beschäftigte Fachpersonen nach Privatrecht anstellen oder Aufträge an Dritte erteilen.*
+4
 
 1
 2
 3
 
-b) Verwaltungsrat*
-
-Er kann für bestimmte Aufgaben Ausschüsse einsetzen.*
 sGS 873.1.
 In Vollzug ab 1. Januar 2002.
 sGS 143.1.
@@ -70,12 +62,22 @@ sGS 143.1.
 nGS 36–94
 
 873.11
+Art. 3
+1
+
+Der Verwaltungsrat besteht aus fünf bis sieben Mitgliedern.*
+
+1bis
 2
+
+Er kann für bestimmte Aufgaben Ausschüsse einsetzen.*
 
 …*
 
 Art. 4
 1
+
+b) Verwaltungsrat*
 
 c) Revisionsstelle*
 
@@ -124,6 +126,14 @@ Sind mehrere Personen im Grundbuch als Eigentümer eingetragen, so bezeichnen si
 Vertretung.
 3
 
+4
+
+2
+
+V über die Finanzkontrolle, sGS 831.3.
+
+873.11
+
 II. Versicherungspflicht
 Art. 10
 
@@ -135,13 +145,6 @@ Gebäude ist jede auf Dauer angelegte nichtbewegliche Baute, die ein festes Dach
 aufweist und begehbaren Raum beinhaltet.*
 1
 
-4
-
-2
-
-V über die Finanzkontrolle, sGS 831.3.
-
-873.11
 Nicht versichert sind Strassen- und Eisenbahnunterführungen, Tunnels, Stollen
 und ähnliche Bauten, gedeckte Holzbrücken und Foliengewächshäuser. Gebäudeähnliche Einbauten in solchen Anlagen werden versichert, wenn sie die Voraussetzungen nach Abs. 1 dieser Bestimmung erfüllen. Vorbehalten bleiben Art. 14 bis
 16 dieses Erlasses.*
@@ -183,6 +186,9 @@ b) in gewerblichen und industriellen Gebäuden
 Mit dem gewerblichen und industriellen Gebäude werden Einrichtungen baulicher Art versichert, soweit sie die Voraussetzungen nach Art. 11 dieser Verord nung erfüllen.
 1
 
+3
+
+873.11
 Nicht versichert werden rein betriebliche Einrichtungen, einschliesslich der dafür
 unabdingbaren baulichen Vorkehren wie Fundamente oder Sockel, wenn diese
 mit den betrieblichen Einrichtungen ein zusammenhängendes Ganzes bilden. Die
@@ -190,9 +196,6 @@ Einbauart ist unerheblich. Ausgenommen sind Solarenergieanlagen, die auf dem
 oder am Gebäude angebracht sind.
 2
 
-3
-
-873.11
 Art. 13
 
 Ausnahme von der Versicherung
@@ -248,24 +251,24 @@ Grundpfandberechtigten und dem zuständigen Grundbuchamt wird die Wiederaufnahme
 Art. 19
 1
 
+4
+
 Ausnahmen von der Neuwertversicherung
 
 Gebäude werden grundsätzlich zum Neuwert versichert.
 
+873.11
 Ein Gebäude wird nicht neuwertversichert, wenn:
 a) die rechtsgültige Schätzung den Minderwert des Gebäudes, einschliesslich der
 Gebäudeteile als Ganzes mit mehr als 50 Prozent des Neuwertes festgelegt hat;
 b) sich Versicherte nachweisbar vor Eintritt eines Schadens zum Abbruch des
 Gebäudes entschlossen haben;
 c) der Ausschluss von der Neuwertversicherung verfügt wurde;
-2
-
-4
-
-873.11
 d)* Versicherte glaubhaft machen, dass ein Gebäude nach einem Schadenfall
 nicht wiederhergestellt würde;
 e)* der Versicherungswert in gegenseitigem Einvernehmen festgelegt worden ist. 5
+2
+
 Art. 20
 
 Bauzeitversicherung
@@ -1253,7 +1256,10 @@ Bestimmung
 Erlass
 Art. 1, Abs. 1
 Art. 2, Abs. 2
+Art. 2, Abs. 2
 Art. 2, Abs. 3
+Art. 2, Abs. 4
+Art. 2, Abs. 4
 Art. 3
 Art. 3, Abs. 1
 Art. 3, Abs. 1bis
@@ -1283,15 +1289,15 @@ Art. 17
 Art. 18
 Art. 18, Abs. 1
 Art. 18, Abs. 2
-Art. 19, Abs. 2, d)
-Art. 19, Abs. 2, e)
-Art. 20, Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
 Artikeltitel geändert
 geändert
 eingefügt
@@ -1321,29 +1327,35 @@ aufgehoben
 Artikeltitel geändert
 geändert
 aufgehoben
-geändert
-eingefügt
-geändert
 
 nGS-Fundstelle
 36–94
 2016-021
 2016-021
+2021-037
 2016-021
+2020-080
+2021-037
 2016-021
 
 Erlassdatum
 18.09.2001
 10.11.2015
 10.11.2015
+27.04.2021
 10.11.2015
+13.10.2020
+27.04.2021
 10.11.2015
 
 Vollzugsbeginn
 01.01.2002
 01.01.2016
 01.01.2016
+01.01.2021
 01.01.2016
+01.01.2021
+01.01.2021
 01.06.2016
 
 2016-021
@@ -1438,19 +1450,10 @@ keine Angabe
 
 2016-021
 2016-021
-2016-021
-2016-021
-2016-021
 
 10.11.2015
 10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
 
-01.01.2016
-01.01.2016
-01.01.2016
 01.01.2016
 01.01.2016
 
@@ -1458,6 +1461,9 @@ keine Angabe
 
 873.11
 Bestimmung
+Art. 19, Abs. 2, d)
+Art. 19, Abs. 2, e)
+Art. 20, Abs. 1
 Art. 22, Abs. 1, b)
 Art. 22, Abs. 3
 Art. 23, Abs. 1
@@ -1497,14 +1503,14 @@ Art. 38, Abs. 2
 Art. 38, Abs. 3
 Art. 39
 Art. 41, Abs. 1
-Art. 41, Abs. 2
-Art. 41, Abs. 3
-Art. 42, Abs. 1
 
 22
 
 Änderungstyp
 geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -1542,12 +1548,12 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
+2016-021
+2016-021
+2016-021
 2016-021
 2016-021
 2016-021
@@ -1560,6 +1566,9 @@ Erlassdatum
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
 
 Vollzugsbeginn
 01.01.2016
@@ -1567,39 +1576,6 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
-
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1615,6 +1591,39 @@ Vollzugsbeginn
 2016-021
 2016-021
 2016-021
+
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
 2016-021
 2016-021
 2016-021
@@ -1631,9 +1640,6 @@ Vollzugsbeginn
 2016-021
 2016-021
 
-10.11.2015
-10.11.2015
-10.11.2015
 10.11.2015
 10.11.2015
 10.11.2015
@@ -1658,9 +1664,6 @@ Vollzugsbeginn
 10.11.2015
 10.11.2015
 
-01.01.2016
-01.01.2016
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1687,6 +1690,9 @@ Vollzugsbeginn
 
 873.11
 Bestimmung
+Art. 41, Abs. 2
+Art. 41, Abs. 3
+Art. 42, Abs. 1
 Art. 43, Abs. 1
 Art. 43, Abs. 2
 Art. 43bis
@@ -1724,13 +1730,13 @@ Art. 62
 Art. 62, Abs. 1
 Art. 62, Abs. 2
 Art. 62, Abs. 3
-Art. 63, Abs. 1
-Art. 63, Abs. 2
-Art. 63, Abs. 3
 
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1766,11 +1772,11 @@ Artikeltitel geändert
 geändert
 aufgehoben
 eingefügt
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+2016-021
+2016-021
+2016-021
 2016-021
 2016-021
 2016-021
@@ -1793,6 +1799,9 @@ Erlassdatum
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
 
 Vollzugsbeginn
 01.01.2016
@@ -1805,6 +1814,9 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 2016-021
 2016-021
@@ -1890,20 +1902,11 @@ Vollzugsbeginn
 2016-021
 2016-021
 2016-021
-2016-021
-2016-021
-2016-021
 
 10.11.2015
 10.11.2015
 10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
 
-01.01.2016
-01.01.2016
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1912,6 +1915,9 @@ Vollzugsbeginn
 
 873.11
 Bestimmung
+Art. 63, Abs. 1
+Art. 63, Abs. 2
+Art. 63, Abs. 3
 Art. 64, Abs. 2
 Art. 65, Abs. 1
 Art. 65, Abs. 2
@@ -1933,6 +1939,9 @@ Art. 82
 Art. 83
 
 Änderungstyp
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1954,6 +1963,9 @@ eingefügt
 eingefügt
 
 nGS-Fundstelle
+2016-021
+2016-021
+2016-021
 2016-021
 2016-021
 2016-021
@@ -1986,6 +1998,9 @@ Erlassdatum
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
 28.10.2014
 10.11.2015
 10.11.2015
@@ -1996,6 +2011,9 @@ Erlassdatum
 10.11.2015
 
 Vollzugsbeginn
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2032,8 +2050,6 @@ aufgehoben
 Artikeltitel geändert
 geändert
 aufgehoben
-Artikeltitel geändert
-geändert
 
 nGS-Fundstelle
 36–94
@@ -2097,21 +2113,12 @@ Art. 4
 
 10.11.2015
 10.11.2015
-10.11.2015
 
 01.06.2016
 01.06.2016
-01.01.2016
 
 Art. 4, Abs. 1
 Art. 5
-Art. 6
-
-10.11.2015
-
-01.01.2016
-
-Art. 6, Abs. 1
 
 24
 
@@ -2121,11 +2128,13 @@ Art. 6, Abs. 1
 2016-021
 2016-021
 2016-021
-2016-021
-2016-021
 
 873.11
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+10.11.2015
+01.01.2016
+Art. 6
+10.11.2015
 10.11.2015
 10.11.2015
 10.11.2015
@@ -2138,7 +2147,7 @@ Erlassdatum
 10.11.2015
 10.11.2015
 
-Vollzugsbeginn
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2151,7 +2160,7 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 
-Bestimmung
+Art. 6, Abs. 1
 Art. 7
 Art. 9bis
 Art. 10, Abs. 1
@@ -2250,20 +2259,16 @@ Art. 32
 
 10.11.2015
 10.11.2015
-10.11.2015
-10.11.2015
 
-01.01.2016
-01.01.2016
 01.01.2016
 01.01.2016
 
 Art. 32, Abs. 1
 Art. 32, Abs. 1, a)
-Art. 32, Abs. 1, b)
-Art. 32, Abs. 1, c)
 
 Änderungstyp
+Artikeltitel geändert
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -2301,8 +2306,6 @@ geändert
 eingefügt
 Artikeltitel geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -2383,6 +2386,8 @@ Erlassdatum
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2015
+10.11.2015
 
 Vollzugsbeginn
 01.01.2016
@@ -2417,8 +2422,12 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2016
 
 Bestimmung
+Art. 32, Abs. 1, b)
+Art. 32, Abs. 1, c)
 Art. 32, Abs. 2
 Art. 32, Abs. 3
 Art. 32bis
@@ -2461,7 +2470,6 @@ Art. 51
 10.11.2015
 10.11.2015
 10.11.2015
-10.11.2015
 
 01.01.2016
 01.01.2016
@@ -2471,7 +2479,6 @@ Art. 51
 01.01.2016
 01.01.2016
 01.01.2017
-01.01.2016
 01.01.2016
 
 Art. 51, Abs. 1
@@ -2483,11 +2490,12 @@ Art. 52, Abs. 2, b)
 Art. 52, Abs. 3
 Art. 53bis
 Art. 54, Abs. 1
-Art. 54, Abs. 2
 
 26
 
 Änderungstyp
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2529,9 +2537,9 @@ eingefügt
 geändert
 eingefügt
 geändert
-aufgehoben
 
 nGS-Fundstelle
+2016-021
 2016-021
 2016-021
 2016-021
@@ -2577,6 +2585,9 @@ nGS-Fundstelle
 
 873.11
 Erlassdatum Vollzugsbeginn Bestimmung
+10.11.2015
+01.01.2016
+Art. 54, Abs. 2
 10.11.2015
 01.01.2016
 Art. 55
@@ -2649,6 +2660,8 @@ Art. 62
 10.11.2015
 10.11.2015
 10.11.2015
+13.10.2020
+27.04.2021
 
 01.01.2016
 01.01.2016
@@ -2674,6 +2687,8 @@ Art. 62
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2021
+01.01.2021
 
 Art. 62, Abs. 1
 Art. 62, Abs. 2
@@ -2699,8 +2714,11 @@ Art. 80
 Art. 81
 Art. 82
 Art. 83
+Art. 2, Abs. 4
+Art. 2, Abs. 2
 
 Änderungstyp
+aufgehoben
 Artikeltitel geändert
 geändert
 geändert
@@ -2739,6 +2757,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 
 nGS-Fundstelle
 2016-021
@@ -2779,5 +2799,22 @@ nGS-Fundstelle
 2016-021
 2016-021
 2016-021
+2016-021
+2020-080
+2021-037
 
 27
+
+873.11
+Erlassdatum Vollzugsbeginn Bestimmung
+27.04.2021
+01.01.2021
+Art. 2, Abs. 4
+
+28
+
+Änderungstyp
+geändert
+
+nGS-Fundstelle
+2021-037
