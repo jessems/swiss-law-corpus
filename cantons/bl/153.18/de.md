@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188790/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Vergütung von Mandaten an unselbständig
 Erwerbende
-Vom 12. März 2013 (Stand 1. Januar 2020)
+Vom 12. März 2013 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -193,7 +193,8 @@ CHF 90.– gewährt werden.
 § 18
 Weinlesekontrolle
 1
-Die Kontrolltätigkeit wird im Stundenlohn gemäss Lohnklasse 20, Erfahrungsstufe 9, entschädigt.
+Die Kontrolltätigkeit wird im Stundenlohn im Lohnband 20, Erfahrungswert 9,
+entschädigt. *
 § 19
 Wartungsbeauftragte Lokale Anlagen (ARA)
 1
@@ -220,8 +221,8 @@ Expertinnen und Experten Sekundarstufe II
 Die Expertentätigkeit wird an der Sekundarstufe II nach effektivem Zeitaufwand im Stundenlohn vergütet.
 2
 Für nicht im Dienste des Kantons stehende Expertinnen und Experten bestimmt sich der Stundenlohn bei Maturitätsprüfungen, Diplomprüfungen sowie
-für Berufsmaturitätsprüfungen aufgrund der Lohnklasse der Hauptfunktion für
-wissenschaftliche Fächer und Erfahrungsstufe 7.
+für Berufsmaturitätsprüfungen aufgrund des Lohnbands der Hauptfunktion für
+wissenschaftliche Fächer und Erfahrungswert 7. *
 3
 Für nicht im Dienste des Kantons stehende Expertinnen und Experten bestimmt sich die Vergütung für die Mitarbeit bei den Qualifikationsverfahren
 (Teil- und Lehrabschlussprüfungen) der beruflichen Grundbildung wie folgt: *
@@ -234,7 +235,7 @@ Teilnahme an den Prüfungen, Korrekturen, Besprechung und Konferenzen.
 Spezielle Tätigkeiten Sekundarstufe II
 1
 Die organisatorische Leitung der Orientierungsarbeiten (11. Schuljahr) an den
-Gymnasien des Kantons Basel-Landschaft wird im Stundenlohn gemäss Lohnklasse 13, Erfahrungsstufe 8, vergütet.
+Gymnasien des Kantons Basel-Landschaft wird gemäss Lohnband 13, Erfahrungswert 8, vergütet. *
 § 23
 Referate an Schulen
 1
@@ -290,7 +291,7 @@ Basel-Landschaft 2001 und werden entsprechend der Lohntabelle angepasst.
 § 25
 Fachunterricht Bio-Intensivwoche
 1
-Die Vergütungen von externen Expertinnen und Experten erfolgt im Stundenlohn gemäss Lohnklasse 10, Erfahrungsstufe 10.
+Die Vergütungen von externen Expertinnen und Experten erfolgt im Stundenlohn gemäss Lohnband 10, Erfahrungswert 10. *
 § 26
 Betreuung von Lehrkräften an den Schulen
 1
@@ -652,6 +653,46 @@ geändert
 
 GS 2020.021
 
+10.11.2020
+
+01.01.2021
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 21 Abs. 2
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 22 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 25 Abs. 1
+
+geändert
+
+GS 2020.087
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
@@ -680,6 +721,26 @@ Erlass
 Erstfassung
 
 GS 38.0081
+
+§ 18 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 21 Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 21 Abs. 3
 
@@ -710,6 +771,26 @@ GS 2019.023
 eingefügt
 
 GS 2019.023
+
+§ 22 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 25 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 27
 
