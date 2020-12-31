@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/130090/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/201946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur le statut particulier du Jura bernois et sur la minorité francophone du
 district bilingue de Bienne (Loi sur le statut particulier, LStP)
-du 13.09.2004 (état au 01.06.2014)
+du 13.09.2004 (état au 01.01.2021)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 4 et 5 de la Constitution cantonale 1),
@@ -127,7 +127,7 @@ Le doyen ou la doyenne d’âge assume la présidence de la séance constitutive
 Art. 7
 Majorité
 1
-Le Conseil du Jura bernois prend ses décisions à la majorité des voix exprimées.
+Le Conseil du Jura bernois prend ses décisions à la majorité des voix expri mées.
 2
 
 Le président ou la présidente départage en cas d’égalité des voix.
@@ -273,10 +273,13 @@ Fonds du sport
 Art. 19
 Etendue des compétences
 1
-Le Conseil du Jura bernois statue, à la place de la Direction de la police et
-des affaires militaires, sur les demandes de subventions cantonales à prélever
-sur le Fonds de loterie ou sur le Fonds du sport lorsqu’elles proviennent du
-Jura bernois.
+Le Conseil du Jura bernois statue, à la place de la Direction de la sécurité,
+sur les demandes de subventions cantonales à prélever sur le Fonds de loterie
+ou sur le Fonds du sport lorsqu’elles proviennent du Jura bernois. *
+1a
+
+Les dispositions des articles 50, alinéa 2 et 66, alinéa 1 de la loi cantonale du
+10 juin 2020 sur les jeux d'argent (LCJAr)1) sont réservées. *
 2
 
 Si le montant envisagé de la subvention dépasse les compétences en matière
@@ -287,11 +290,25 @@ Enveloppe financière
 Le Conseil du Jura bernois dispose chaque année d’une part des recettes du
 Fonds de loterie et d’une part des recettes du Fonds du sport équivalant chacune au pourcentage de la population du Jura bernois par rapport à celle de
 l’ensemble du canton.
+1a
+
+Il répartit chaque année librement les moyens dont il dispose entre le Fonds
+de loterie et le Fonds du sport. Il tient compte de l'article 41, alinéa 1 LCJAr et
+consulte préalablement la Direction de la sécurité. *
 2
 
 Les subventions au sens de l’article 19 sont prélevées sur les parts attribuées
 au Conseil du Jura bernois conformément à l’alinéa 1 sauf si en raison de leurs
 montants elles relèvent de la compétence en matière d’autorisation de dépenses du Grand Conseil.
+
+1)
+
+RSB 935.52
+
+7
+
+102.1
+
 Art. 21
 
 Procédure et gestion des
@@ -299,10 +316,6 @@ affaires
 1
 Les articles 16 et 18 s’appliquent par analogie respectivement à la procédure
 et à la gestion administrative des affaires.
-
-7
-
-102.1
 
 3.5.3 Conception de politique culturelle générale
 Art. 22
@@ -338,6 +351,11 @@ bilingue de Bienne traitent les affaires en collaboration avec les services comp
 
 La gestion administrative des affaires incombe aux services compétents de la
 Direction de l’instruction publique.
+
+102.1
+
+8
+
 Art. 25
 
 Relations entre les deux
@@ -346,10 +364,6 @@ conseils
 Le Conseil du Jura bernois et le Conseil des affaires francophones du district
 bilingue de Bienne édictent un règlement commun qui régit leurs relations et
 leur collaboration.
-
-102.1
-
-8
 
 3.5.5 Nomination de représentants et de représentantes du Jura
 bernois
@@ -393,16 +407,16 @@ Devoir d’information
 1
 Le Conseil du Jura bernois informe le Conseil-exécutif au préalable des
 contacts transfrontaliers qu’il établit et le tient au courant de ses démarches.
-2
-
-Il informe de plus le Conseil des affaires francophones du district bilingue de
-Bienne dans les cas où la minorité francophone du district bilingue de Bienne
-est aussi concernée.
 
 9
 
 102.1
 
+2
+
+Il informe de plus le Conseil des affaires francophones du district bilingue de
+Bienne dans les cas où la minorité francophone du district bilingue de Bienne
+est aussi concernée.
 Art. 30
 Pouvoir de décision
 1
@@ -424,6 +438,11 @@ f
 g
 h
 
+1)
+2)
+3)
+4)
+
 les modifications de la Constitution cantonale;
 les actes législatifs au sens des articles 2 à 4 de la loi du 18 janvier 1993
 sur les publications officielles (LPO)1), pour autant qu’ils fassent l’objet
@@ -443,19 +462,6 @@ des agents ou des agentes de l’administration cantonale qui ont, de par la
 législation sur l’organisation, pour tâche principale de traiter à un niveau
 hiérarchique supérieur des affaires concernant le Jura bernois. 4)
 
-Art. 32
-Contenu
-1
-La participation politique comprend le droit du Conseil du Jura bernois de
-donner son avis sur les affaires définies à l’article 31 et d’émettre des propositions.
-2
-
-Le Conseil du Jura bernois peut, de sa propre initiative, émettre des propositions sur toute affaire d’intérêt général pour le Jura bernois.
-1)
-2)
-3)
-4)
-
 RSB 103.1
 Anciennes lettres e à g
 Anciennes lettres e à g
@@ -465,6 +471,14 @@ Anciennes lettres e à g
 
 10
 
+Art. 32
+Contenu
+1
+La participation politique comprend le droit du Conseil du Jura bernois de
+donner son avis sur les affaires définies à l’article 31 et d’émettre des propositions.
+2
+
+Le Conseil du Jura bernois peut, de sa propre initiative, émettre des propositions sur toute affaire d’intérêt général pour le Jura bernois.
 Art. 33
 Exercice
 1
@@ -496,15 +510,6 @@ Election
 Les membres représentant la commune municipale de Bienne sont élus par
 le corps électoral ou par le Conseil de ville. La commune détermine l’organe
 compétent et la procédure électorale dans un règlement.
-2
-
-Les membres représentant la commune municipale d’Evilard sont élus par le
-corps électoral. La commune détermine la procédure électorale dans un règlement.
-Art. 36
-Durée de fonction
-1
-Les membres du Conseil des affaires francophones du district bilingue de
-Bienne sont élus pour la même durée que ceux du Conseil du Jura bernois.
 
 1)
 
@@ -515,6 +520,16 @@ L'application de cet article est suspendue par l'article 2 de l'ordonnance explo
 11
 
 102.1
+
+2
+
+Les membres représentant la commune municipale d’Evilard sont élus par le
+corps électoral. La commune détermine la procédure électorale dans un règlement.
+Art. 36
+Durée de fonction
+1
+Les membres du Conseil des affaires francophones du district bilingue de
+Bienne sont élus pour la même durée que ceux du Conseil du Jura bernois.
 
 4.2 Organisation
 Art. 37
@@ -556,6 +571,11 @@ d’un secrétariat général dont le siège est à Bienne.
 2
 
 Il nomme le secrétaire général ou la secrétaire générale qui est engagée se lon les dispositions de la législation sur le personnel du canton.
+
+102.1
+
+12
+
 3
 
 Le secrétaire général ou la secrétaire générale travaille selon les instructions
@@ -564,10 +584,6 @@ du Conseil des affaires francophones du district bilingue de Bienne et est admin
 
 Le Conseil des affaires francophones du district bilingue de Bienne fixe les
 tâches de son secrétariat général dans un règlement.
-
-102.1
-
-12
 
 4.3 Rapport annuel
 Art. 42
@@ -602,12 +618,6 @@ Coordination scolaire romande et interjurassienne
 1
 Pour les affaires relevant de la coordination scolaire romande et interjurassienne, le Conseil des affaires francophones du district bilingue de Bienne dispose des mêmes compétences que le Conseil du Jura bernois (art. 23) et les
 exerce conjointement avec lui.
-2
-
-Les décisions au sens de l’article 23, alinéa 2 sont prises par les deux
-conseils en séance commune et requièrent la majorité de chacun des conseils.
-En cas de désaccord entre les deux conseils, la décision est prise par la Direction de l’instruction publique.
-
 1)
 2)
 
@@ -618,6 +628,11 @@ L'application de cet article est suspendue par l'article 2 OECAF (ROB 17-031).
 
 102.1
 
+2
+
+Les décisions au sens de l’article 23, alinéa 2 sont prises par les deux
+conseils en séance commune et requièrent la majorité de chacun des conseils.
+En cas de désaccord entre les deux conseils, la décision est prise par la Direction de l’instruction publique.
 Art. 46
 Participation politique au niveau cantonal
 1
@@ -636,7 +651,7 @@ sur les affaires relatives à l’octroi de subventions cantonales prélevées s
 le Fonds de loterie, sur le Fonds d’encouragement des activités culturelles
 ou sur le Fonds du sport, pour autant qu’elles concernent le district bilingue de Bienne;
 d
-sur les décisions de nomination au sens de l’article 31, lettre g, pour autant que la personne à nommer ait pour tâche principale de traiter à un niveau hiérarchique supérieur des affaires concernant le district bilingue de
+sur les décisions de nomination au sens de l’article 31, lettre g, pour autant que la personne à nommer ait pour tâche principale de traiter à un ni veau hiérarchique supérieur des affaires concernant le district bilingue de
 Bienne;
 e
 sur les nominations de personnes provenant du district bilingue chargées
@@ -649,12 +664,11 @@ Le Conseil des affaires francophones du district bilingue de Bienne peut demande
 Les articles 32 et 33 s’appliquent par analogie au contenu et à l’exercice de la
 participation politique par le Conseil des affaires francophones du district bilingue de Bienne.
 Art. 47
-Participation politique au niveau communal 2)
+Participation politique au niveau communal2)
 1
 Les communes municipales de Bienne et d’Evilard peuvent désigner le
 Conseil des affaires francophones du district bilingue de Bienne comme leur interlocuteur représentant la minorité francophone du district bilingue de Bienne
 dans le cadre des consultations et procédures de consultation qu’elles organisent.
-
 1)
 2)
 
@@ -697,7 +711,7 @@ canton.
 Art. 51
 Bilinguisme communal
 1
-Les communes municipales de Bienne et d’Evilard tiennent compte du bilinguisme dans l’accomplissement de leurs tâches et peuvent prendre des mesures pour en assurer la sauvegarde et le développement.
+Les communes municipales de Bienne et d’Evilard tiennent compte du bilin guisme dans l’accomplissement de leurs tâches et peuvent prendre des mesures pour en assurer la sauvegarde et le développement.
 
 7 Attribution de tâches publiques à la Fondation Mémoires d’Ici
 Art. 52
@@ -776,15 +790,7 @@ Dans le cadre de l’examen de la validité de l’initiative (art.59 de la Cons
 n’est pas lié à l’identité ou à la spécificité linguistique ou culturelle du Jura bernois.
 
 9a … *
-Art. 58a *
-
-…
-
-Art. 58b *
-
-…
-
-Art. 58c *
+Art. 58a–58c *
 
 …
 
@@ -815,15 +821,15 @@ communes.
 
 Elle peut demander à être entendue par le Conseil du Jura bernois ou le
 Conseil des affaires francophones du district bilingue de Bienne.
+Art. 61
+Financement et organisation
+1
+Les frais engendrés par la Conférence des maires sont assumés par les communes adhérentes.
 
 17
 
 102.1
 
-Art. 61
-Financement et organisation
-1
-Les frais engendrés par la Conférence des maires sont assumés par les communes adhérentes.
 2
 
 Les modalités de financement et l’organisation de la Conférence des maires
@@ -858,27 +864,26 @@ Conditions d’octroi
 1
 L’aide financière ne peut être octroyée que
 a
-b
-
-1)
 
 si une part importante des communes situées dans la zone de diffusion
 concernée fournissent également une aide financière;
+b
 si les programmes et les émissions proposés contribuent dans une large
 mesure à l’information et à la formation de l’opinion publique, et
+c
+si le contenu informatif des programmes et des émissions revêt un intérêt
+général et porte en particulier sur les affaires publiques du canton et des
+communes.
+2
+L’aide financière est octroyée annuellement.
+1)
+
 RSB 170.11
 
 102.1
 
 18
 
-c
-
-si le contenu informatif des programmes et des émissions revêt un intérêt
-général et porte en particulier sur les affaires publiques du canton et des
-communes.
-2
-L’aide financière est octroyée annuellement.
 3
 
 Les diffuseurs concernés ne peuvent en aucun cas prétendre à l’octroi de
@@ -916,18 +921,19 @@ Art. 68a * Voies de droit
 1
 La procédure et la protection juridique sont régies par la loi du 23 mai 1989
 sur la procédure et la juridiction administratives (LPJA)1).
+2
+
+Les dispositions dérogatoires de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)2) relatives aux voies de droit ne sont pas applicables.
 
 1)
+2)
 
 RSB 155.21
+RSB 641.1
 
 19
 
 102.1
-
-2
-
-Les dispositions dérogatoires de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)2) relatives aux voies de droit ne sont pas applicables.
 
 13 Dispositions transitoires et dispositions finales
 Art. 69
@@ -956,11 +962,11 @@ Les actes législatifs suivants sont modifiés:
 3.
 4.
 
-Loi du 5 mai 1980 sur les droits politiques (LDP):2)
-Loi du 8 novembre 1988 sur le Grand Conseil (LGC):3)
+Loi du 5 mai 1980 sur les droits politiques (LDP):1)
+Loi du 8 novembre 1988 sur le Grand Conseil (LGC):2)
 Loi du 9 avril 2003 sur le Centre interrégional de perfectionnement
-(LCIP):4)
-Loi du 4 mai 1993 sur les loteries:5)
+(LCIP):3)
+Loi du 4 mai 1993 sur les loteries:4)
 
 Art. 72
 Abrogation d’un acte législatif
@@ -973,29 +979,25 @@ Entrée en vigueur
 1
 La présente loi entre en vigueur le 1er janvier 2006.
 
-2)
+Berne, le 13 septembre 2004
+
+1)
 2)
 3)
 4)
-5)
 
-RSB 641.1
+Au nom du Grand Conseil,
+le président: Dätwyler
+le vice-chancelier: Krähenbühl
+
 Abrogée par L du 5. 6. 2012 sur les droits politiques; RSB 141.1
 Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
 RSB 435.311
 RSB 935.52
 
 102.1
-Berne, le 13 septembre 2004
 
 20
-Au nom du Grand Conseil,
-le président: Dätwyler
-le vice-chancelier: Krähenbühl
-
-21
-
-102.1
 
 Tableau des modifications par date de décision
 Décision
@@ -1107,6 +1109,22 @@ Art. 58c
 
 abrogé
 
+10.06.2020
+10.06.2020
+10.06.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 19 al. 1
+Art. 19 al. 1a
+Art. 20 al. 1a
+
+modifié
+introduit
+introduit
+
 05-43
 08-7
 07-103
@@ -1132,10 +1150,13 @@ FOJB no 50 |
 FOJB Nr. 50
 FOJB no 50 |
 FOJB Nr. 50
+20-115
+20-115
+20-115
+
+21
 
 102.1
-
-22
 
 Tableau des modifications par disposition
 Elément
@@ -1151,6 +1172,9 @@ Référence ROB
 12.06.2012
 12.06.2012
 12.06.2012
+10.06.2020
+10.06.2020
+10.06.2020
 27.03.2007
 12.06.2012
 23.09.2012
@@ -1164,6 +1188,9 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
 01.08.2008
 01.01.2013
 01.01.2013
@@ -1176,6 +1203,9 @@ Art. 13 al. 1
 Titre 3.5
 Art. 15
 Art. 17
+Art. 19 al. 1
+Art. 19 al. 1a
+Art. 20 al. 1a
 Art. 26 al. 1, a
 Art. 26 al. 1, b
 Art. 31 al. 1, e
@@ -1188,6 +1218,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -1256,6 +1289,9 @@ introduit
 12-91
 12-91
 12-91
+20-115
+20-115
+20-115
 08-7
 12-91
 12-83
