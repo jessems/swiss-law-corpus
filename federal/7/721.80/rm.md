@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Lescha federala dals 22 da december 1916 davart l'utilisaziun da las forzas d'aua (Lescha davart il dretg da las auas, LDA)"
 short: "LDA"
 lang: "rm"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20200701/rm/xml/fedlex-data-admin-ch-eli-cc-33-189_191_191-20200701-rm-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-33-189_191_191-20210101-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart l’utilisaziun da las forzas d’aua
 
 (Lescha davart il dretg da las auas, LDA)**[^1]**
 
-dals 22 da december 1916 (versiun dal 1. da fanadur 2020)
+dals 22 da december 1916 (versiun dal 1. da schaner 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -724,9 +724,9 @@ Ils dretgs da las auas concedids per almain 30 onns pon vegnir inscrits en il re
 
 <sup>1</sup> Cun surdar la concessiun decida il departament er davart l’approvaziun dals plans ch’èn necessaris per construir u per midar stabiliments.
 
-<sup>2</sup> La procedura da concessiun sa drizza tenor questa lescha e subsidiarmain tenor la LExpr[^97].
+<sup>2</sup> La procedura da concessiun sa drizza tenor la Lescha federala dals 20 da december 1968[^97] davart la procedura administrativa, uschenavant che questa lescha na divergescha betg da tala. Sche expropriaziuns èn necessarias, vegnan ultra da quai applitgadas las prescripziuns da la LExpr[^98].[^99]
 
-<sup>2bis</sup> La concessiun po vegnir surdada senza submissiun. La surdada da la concessiun sto vegnir fatga en ina procedura transparenta ch’è libra da discriminaziun.[^98]
+<sup>2bis</sup> La concessiun po vegnir surdada senza submissiun. La surdada da la concessiun sto vegnir fatga en ina procedura transparenta ch’è libra da discriminaziun.[^100]
 
 <sup>3</sup> Cun la concessiun vegnan surdadas tut las permissiuns ch’èn necessarias tenor il dretg federal.
 
@@ -736,13 +736,13 @@ Ils dretgs da las auas concedids per almain 30 onns pon vegnir inscrits en il re
 
 ##### a. Introducziun
 
-###### Art. 62a[^99]
+###### Art. 62a[^101]
 
 La dumonda da concessiun sto vegnir inoltrada cun ils documents necessaris a l’uffizi federal. Quel examinescha, sch’ils documents èn cumplets, e pretenda eventualmain cumplettaziuns.
 
 ##### b. Stajaziun
 
-###### Art. 62b[^100]
+###### Art. 62b[^102]
 
 <sup>1</sup> Avant l’exposiziun publica da la dumonda sto il petent da la concessiun mussar las midadas, che l’ovra idraulica planisada chaschuna en il terren, cun agid d’ina stajaziun; en cas d’edifizis sto el metter profils.
 
@@ -750,45 +750,43 @@ La dumonda da concessiun sto vegnir inoltrada cun ils documents necessaris a l�
 
 ##### c. Audiziun, publicaziun ed exposiziun publica
 
-###### Art. 62c[^101]
+###### Art. 62c[^103]
 
 <sup>1</sup> L’uffizi federal transmetta la dumonda als chantuns pertutgads ed als supplitgescha da prender posiziun en chaussa entaifer 3 mais. En cas motivads po el prolungar excepziunalmain il termin.
 
 <sup>2</sup> La dumonda sto vegnir publitgada en ils organs uffizials da publicaziun dals chantuns pertutgads e da las vischnancas pertutgadas ed exponida publicamain durant 30 dis.
 
-<sup>3</sup> L’exposiziun publica chaschuna in scumond d’expropriaziun tenor ils artitgels 42–44 LExpr[^102].
+<sup>3</sup> ...[^104]
 
-##### d. Avis persunal
+##### d. ...
 
-###### Art. 62d[^103]
-
-Il pli tard cun l’exposiziun publica da la dumonda sto il petent da la concessiun trametter a las persunas che han il dretg d’ina indemnisaziun tenor l’artitgel 31 LExpr[^104] in avis persunal davart ils dretgs che ston vegnir expropriads.
+###### Art. 62d[^105]
 
 ##### e. Protesta
 
-###### Art. 62e[^105]
+###### Art. 62e[^106]
 
-<sup>1</sup> Tgi ch’è partida tenor las prescripziuns da la Lescha federala dals 20 da december 1968[^106] davart la procedura administrativa u da la LExpr[^107], po far protesta tar l’uffizi federal durant il termin d’exposiziun. Tgi che na fa betg protesta, è exclus da l’ulteriura procedura.
+<sup>1</sup> Tgi ch’è partida tenor las prescripziuns da la Lescha federala dals 20 da december 1968[^107] davart la procedura administrativa, po far protesta tar l’uffizi federal durant il termin d’exposiziun.[^108] Tgi che na fa betg protesta, è exclus da l’ulteriura procedura.
 
-<sup>2</sup> Entaifer il temp d’exposiziun ston er vegnir fatgas valair tut las objecziuns dal dretg d’expropriaziun sco er dumondas d’indemnisaziun u da prestaziuns materialas. Protestas e dumondas posteriuras tenor ils artitgels 39–41 LExpr ston vegnir inoltradas a l’uffizi federal.
+<sup>2</sup> Tgi ch’è partida tenor las prescripziuns da la LExpr[^109], po far valair durant il termin d’exposiziun tut las dumondas tenor l’artitgel 33 LExpr.[^110]
 
 <sup>3</sup> Las vischnancas pertutgadas mantegnan lur interess cun far protesta.
 
 ##### f. Rectificaziun tar l’administraziun federala
 
-###### Art. 62f[^108]
+###### Art. 62f[^111]
 
-La procedura da rectificaziun tar l’administraziun federala sa drizza tenor l’artitgel 62*b* da la Lescha dals 21 da mars 1997[^109] davart l’organisaziun da la regenza e da l’administraziun.
+La procedura da rectificaziun tar l’administraziun federala sa drizza tenor l’artitgel 62*b* da la Lescha dals 21 da mars 1997[^112] davart l’organisaziun da la regenza e da l’administraziun.
 
 #### 3. Decisiun
 
-###### Art. 62g[^110]
+###### Art. 62g[^113]
 
 Cun surdar la concessiun decida il departament il medem mument er davart las protestas tenor il dretg d’expropriaziun.
 
 #### 4. Procedura simplifitgada
 
-###### Art. 62h[^111]
+###### Art. 62h[^114]
 
 <sup>1</sup>
 
@@ -804,19 +802,19 @@ La procedura simplifitgada vegn applitgada tar:
 
 <sup>4</sup> Dal rest valan las disposiziuns davart la procedura ordinaria. En cas da dubi vegn exequida quella.
 
-#### 5. Procedura da stimaziun; enviament anticipà en il possess
+#### 5. Procedura da reconciliaziun e da stimaziun; enviament anticipà en il possess[^115]
 
-###### Art. 62i[^112]
+###### Art. 62i[^116]
 
-<sup>1</sup> Cur che la procedura da concessiun è terminada, vegn fatga, sche necessari, la procedura da stimaziun davant la Cumissiun federala da stimaziun (cumissiun da stimaziun) tenor las disposiziuns da la LExpr[^113]. I vegnan tractadas mo pretensiuns annunziadas.
+<sup>1</sup> Cur che la procedura da concessiun è terminada, vegn fatga, sche necessari, la procedura da reconciliaziun e da stimaziun davant la Cumissiun federala da stimaziun (Cumissiun da stimaziun) tenor las disposiziuns da la LExpr[^117].[^118]
 
-<sup>2</sup> L’uffizi federal transmetta al president da la cumissiun da stimaziun ils plans approvads, il plan d’expropriaziun, la tabella d’acquist da terren e las pretensiuns annunziadas.
+<sup>2</sup> ...[^119]
 
 <sup>3</sup> Sa basond sin ina decisiun da concessiun executabla po il president da la cumissiun da stimaziun permetter l’enviament anticipà en il possess. En quest connex vegni presumà ch’i resultian dischavantatgs essenzials a l’expropriant, sche l’enviament anticipà en il possess n’ha betg lieu. Dal rest vala l’artitgel 76 LExpr.
 
 #### 6. Collavuraziun dals chantuns
 
-###### Art. 62k[^114]
+###### Art. 62k[^120]
 
 <sup>1</sup> Sch’i resultan tar la construcziun da stabiliments, spezialmain da gallarias e da cavernas, quantitads considerablas da material d’exchavaziun u da stgavament che na pon betg vegnir utilisadas u depositadas en vischinanza dal stabiliment, designeschan ils chantuns pertutgads ils lieus necessaris per dismetter il material.
 
@@ -826,7 +824,7 @@ La procedura simplifitgada vegn applitgada tar:
 
 ### I. Tras recumpra
 
-###### Art. 63[^115]
+###### Art. 63[^121]
 
 <sup>1</sup> Cun surdar la concessiun po la communitad autorisada da disponer sa resalvar il dretg da recumpra.
 
@@ -840,14 +838,14 @@ La procedura simplifitgada vegn applitgada tar:
 
 ###### Art. 64
 
-La concessiun extingua automaticamain:[^116]
+La concessiun extingua automaticamain:[^122]
 
 - a. sche sia durada scada;
 - b. en cas d’ina renunzia explicita.
 
 ### III. Tras peremziun
 
-###### Art. 65[^117]
+###### Art. 65[^123]
 
 La concessiun po vegnir declerada da l’autoritad da concessiun sco persa:
 
@@ -859,7 +857,7 @@ La concessiun po vegnir declerada da l’autoritad da concessiun sco persa:
 
 #### 1. En general
 
-###### Art. 66[^118]
+###### Art. 66[^124]
 
 Sche la concessiun na dispona betg insatge auter, è il concessiunari, dal qual ils stabiliments na vegnan betg pli duvrads vinavant perquai che la concessiun è scadida u extinguida, obligà da far las lavurs da segirezza che daventan necessarias, sche l’ovra idraulica chala d’exister.
 
@@ -867,7 +865,7 @@ Sche la concessiun na dispona betg insatge auter, è il concessiunari, dal qual 
 
 ##### a. En cas d’auas chantunalas
 
-###### Art. 67[^119]
+###### Art. 67[^125]
 
 <sup>1</sup>
 
@@ -890,11 +888,11 @@ En cas dal return da las ovras idraulicas ha la communitad concedenta – nun ch
 
 <sup>1</sup> Sch’ils trajects d’aua utilisads èn situads sin il territori da plirs chantuns, daventa l’ovra idraulica en cas dal return, uschenavant ch’ella vegn pertutgada da quest return, cumproprietad da quests chantuns. La quota dals chantuns a la cumproprietad vegn fixada tenor la proporziun, en la quala mintga chantun contribuescha a l’explotaziun da la forza idraulica.
 
-<sup>2</sup> Sch’ils chantuns n’arrivan betg da sa cunvegnir davart l’ulteriura utilisaziun e davart la quota da mintga chantun vi da tala, decida il departament (art. 6).[^120]
+<sup>2</sup> Sch’ils chantuns n’arrivan betg da sa cunvegnir davart l’ulteriura utilisaziun e davart la quota da mintga chantun vi da tala, decida il departament (art. 6).[^126]
 
 #### 3. Pervia da scadenza, peremziun u renunzia
 
-###### Art. 69[^121]
+###### Art. 69[^127]
 
 <sup>1</sup> Sche la concessiun finescha tras scadenza senza return u tras peremziun u tras renunzia, restan – en mancanza d’autras prescripziuns en la concessiun – ils stabiliments construids sin terren privat al proprietari vertent, entant ch’ils stabiliments construids sin terren public van a la communitad concedenta.
 
@@ -904,7 +902,7 @@ En cas dal return da las ovras idraulicas ha la communitad concedenta – nun ch
 
 ### V. Lavurs da midada avant la scadenza da la concessiun
 
-###### Art. 69a[^122]
+###### Art. 69a[^128]
 
 Ils ultims 10 onns avant la scadenza da la concessiun sto il concessiunari far – cunter indemnisaziun cumplaina – tut las lavurs da midada, en spezial talas per modernisar e per engrondir il stabiliment, che vegnan pretendidas da l’autoritad da concessiun u d’approvaziun en vista al transferiment da l’ovra idraulica ad in auter gestiunari.
 
@@ -912,17 +910,17 @@ Ils ultims 10 onns avant la scadenza da la concessiun sto il concessiunari far �
 
 ### I. Tranter ils giudiders
 
-###### Art. 70[^123]
+###### Art. 70[^129]
 
 Sch’i dat dispita tranter il concessiunari ed auters giudiders davart la dimensiun da lur dretgs d’utilisaziun, decidan las dretgiras en chaussa.
 
 ### II. Tranter l’autoritad da concessiun ed il concessiunari
 
-###### Art. 71[^124]
+###### Art. 71[^130]
 
 <sup>1</sup> Sch’i dat dispita tranter il concessiunari e l’autoritad da concessiun davart ils dretgs e davart las obligaziuns che resultan tras la relaziun da concessiun, decida – nua che questa lescha u la concessiun na determinescha betg insatge auter – en emprima instanza l’autoritad giudiziala chantunala cumpetenta ed en segunda instanza il Tribunal federal.
 
-<sup>2</sup> Sche la concessiun è vegnida surdada da plirs chantuns, dal Cussegl federal u dal departament, decretescha il departament ina disposiziun en cas d’ina dispita. Cunter quella poi vegnir fatg recurs tenor las disposiziuns generalas da la giurisdicziun federala.[^125]
+<sup>2</sup> Sche la concessiun è vegnida surdada da plirs chantuns, dal Cussegl federal u dal departament, decretescha il departament ina disposiziun en cas d’ina dispita. Cunter quella poi vegnir fatg recurs tenor las disposiziuns generalas da la giurisdicziun federala.[^131]
 
 # Quart chapitel: Disposiziuns executivas e transitoricas
 
@@ -936,11 +934,11 @@ Sch’i dat dispita tranter il concessiunari ed auters giudiders davart la dimen
 
 <sup>2</sup> El designescha tras in’ordinaziun las disposiziuns da la lescha che na vegnan betg applitgadas per ovras idraulicas pli pitschnas.
 
-<sup>3</sup> ...[^126]
+<sup>3</sup> ...[^132]
 
 ### II. Cumissiun da l’economia d’aua
 
-###### Art. 73[^127]
+###### Art. 73[^133]
 
 Per preparar e per giuditgar dumondas e fatschentas dal sectur da l’economia d’aua nominescha il departament ina cumissiun; sias cumpetenzas e sia organisaziun èn da determinar tras in’ordinaziun.
 
@@ -950,17 +948,17 @@ Per preparar e per giuditgar dumondas e fatschentas dal sectur da l’economia d
 
 ###### Art. 74
 
-<sup>1</sup> Ils artitgels 7*a*, 8, 9 e 12–16 sco er il segund chapitel valan per tut ils dretgs da las auas existents.[^128]
+<sup>1</sup> Ils artitgels 7*a*, 8, 9 e 12–16 sco er il segund chapitel valan per tut ils dretgs da las auas existents.[^134]
 
 <sup>2</sup> Dal terz chapitel valan per dretgs da las auas concedids avant ils 25 d’october 1908 mo las disposiziuns davart il disturbi d’ina ovra idraulica tras edifizis publics (art. 44), davart il dretg d’expropriaziun (art. 46 e 47), davart la cessiun d’aua per intents publics (art. 53) e davart la decisiun en cas da dispitas (art. 70 e 71). Sch’i èn dentant vegnidas u sch’i vegnan però anc concedidas suenter quest termin novas forzas idraulicas ad in possessur d’ina ovra idraulica pli veglia, vala la lescha preschenta er per las prestaziuns periodicas che ston vegnir pajadas per questas forzas idraulicas.
 
-<sup>3</sup> ...[^129]
+<sup>3</sup> ...[^135]
 
-<sup>3bis</sup> L’artitgel 49 alinea 1 vala, uschenavant ch’i na vegnan violads nagins dretgs bain acquistads.[^130]
+<sup>3bis</sup> L’artitgel 49 alinea 1 vala, uschenavant ch’i na vegnan violads nagins dretgs bain acquistads.[^136]
 
 <sup>4</sup> L’artitgel 50 na vegn betg applitgà per dretgs da las auas ch’èn vegnids concedids a partir dals 25 d’october 1908 fin a l’entrada en vigur da questa lescha.
 
-<sup>5</sup> ...[^131]
+<sup>5</sup> ...[^137]
 
 ### II. Mesiras executivas dals chantuns
 
@@ -974,7 +972,7 @@ Per preparar e per giuditgar dumondas e fatschentas dal sectur da l’economia d
 
 ### III. Disposiziuns transitoricas da la midada dals 18 da zercladur 1999
 
-###### Art. 75a[^132]
+###### Art. 75a[^138]
 
 Il dretg da procedura vegl è applitgabel per:
 
@@ -987,7 +985,7 @@ Il dretg da procedura vegl è applitgabel per:
 
 Il Cussegl federal fixescha il termin da l’entrada en vigur da questa lescha.
 
-Data da l’entrada en vigur: 1. da schaner 1918[^133]
+Data da l’entrada en vigur: 1. da schaner 1918[^139]
 
 [^1]: Integrà tras la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^2]: SR 101
@@ -1085,40 +1083,46 @@ Data da l’entrada en vigur: 1. da schaner 1918[^133]
 [^94]: Integrà tras la cifra II 6 da l’agiunta da la L d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 6839; BBl 2013 7561).
 [^95]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^96]: Versiun tenor la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^97]: SR 711
-[^98]: Integrà tras cifra I 1 da la LF dals 23 da dec. 2011, en vigur dapi il 1. da fan. 2012 (AS 2012 3229; BBl 2011 2901 3907).
-[^99]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^100]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
+[^97]: SR 172.021
+[^98]: SR 711
+[^99]: Versiun tenor la cifra 8 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^100]: Integrà tras cifra I 1 da la LF dals 23 da dec. 2011, en vigur dapi il 1. da fan. 2012 (AS 2012 3229; BBl 2011 2901 3907).
 [^101]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^102]: SR 711
+[^102]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
 [^103]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^104]: SR 711
-[^105]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^106]: SR 172.021
-[^107]: SR 711
-[^108]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^109]: SR 172.010
-[^110]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
+[^104]: Abolì tras la cifra 8 da l’agiunta da la LF dals 19 da zer. 2020, cun effect dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^105]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun (AS 1999 3071; BBl 1998 2591). Abolì tras la cifra 8 da l’agiunta da la LF dals 19 da zer. 2020, cun effect dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^106]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
+[^107]: SR 172.021
+[^108]: Versiun tenor la cifra 8 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^109]: SR 711
+[^110]: Versiun tenor la cifra 8 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
 [^111]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^112]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^113]: SR 711
+[^112]: SR 172.010
+[^113]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
 [^114]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^115]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^116]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^117]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^118]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^119]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^120]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^115]: Versiun tenor la cifra 8 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^116]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
+[^117]: SR 711
+[^118]: Versiun tenor la cifra 8 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^119]: Abolì tras la cifra 8 da l’agiunta da la LF dals 19 da zer. 2020, cun effect dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^120]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
 [^121]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^122]: Integrà tras la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^122]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^123]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
 [^124]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^125]: Versiun tenor la cifra 67 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal administrativ federal, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^126]: Abolì tras la cifra 67 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal administrativ federal, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^127]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 22 da mars 2002 davart l’adattaziun da disposiziuns d’organisaziun dal dretg federal, en vigur dapi il 1. da favr. 2003 (AS 2003 187; BBl 2001 3845).
-[^128]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^129]: Abolì tras la cifra I da la LF dals 13 da dec. 1996, cun effect dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^130]: Integrà tras la cifra I da la LF dals 8 d’oct. 1976 (AS 1977 171; BBl 1975 II 2138). Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
-[^131]: Disp. trans. senza object.
-[^132]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
-[^133]: COCF dals 20 d’avr. 1917.
+[^125]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^126]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^127]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^128]: Integrà tras la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^129]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^130]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^131]: Versiun tenor la cifra 67 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal administrativ federal, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^132]: Abolì tras la cifra 67 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal administrativ federal, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^133]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 22 da mars 2002 davart l’adattaziun da disposiziuns d’organisaziun dal dretg federal, en vigur dapi il 1. da favr. 2003 (AS 2003 187; BBl 2001 3845).
+[^134]: Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^135]: Abolì tras la cifra I da la LF dals 13 da dec. 1996, cun effect dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^136]: Integrà tras la cifra I da la LF dals 8 d’oct. 1976 (AS 1977 171; BBl 1975 II 2138). Versiun tenor la cifra I da la LF dals 13 da dec. 1996, en vigur dapi il 1. da matg 1997 (AS 1997 991; BBl 1995 IV 991).
+[^137]: Disp. trans. senza object.
+[^138]: Integrà tras la cifra I 6 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 1999 3071; BBl 1998 2591).
+[^139]: COCF dals 20 d’avr. 1917.
