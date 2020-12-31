@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.516"
 title: "Arrêté concernant les formatrices et formateurs d'adultes des établissements scolaires et institutions formatrices actifs dans la formation professionnelle"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/58057/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194338/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10985"
 format: "pdf"
 ---
@@ -20,26 +20,25 @@ concernant les formatrices et formateurs d'adultes des
 dans la formation professionnelle
 
 Etat au
-er
-1 août 2017
+1er janvier 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle (LFP), du 22 février 20051);
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19952);
 vu le règlement des fonctionnaires (RDF), du 9 mars 20053);
-vu le règlement général d'application de la loi sur le statut de la fonction
-publique dans l'enseignement (RSten), du 21 décembre 20054);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie et
-de la conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
-des sports,
+vu le règlement général d'application de la loi sur le statut de la fonction publique
+dans l'enseignement (RSten), du 21 décembre 20054);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie et de
+la conseillère d'Etat, cheffe du Département de l'éducation, de la culture et des
+sports,
 arrête:
 
 Champ
 d’application
 
 Article premier Le présent arrêté est applicable aux formatrices et aux
-formateurs d'adultes (ci-après: FA) engagés par des établissements scolaires
-et des institutions formatrices de la formation professionnelle.
+formateurs d'adultes (ci-après: FA) engagés par des établissements scolaires et
+des institutions formatrices de la formation professionnelle.
 
 Description de
 fonction
@@ -69,17 +68,11 @@ Nature du contrat
 Art. 3 Les procédures d'engagement sont réglées par application de la
 législation sur le statut de la fonction publique.
 
-o
-
-FO 2007 N 84
-1)
-RSN 414.10
-2)
-RSN 152.510
-3)
-RSN 152.512
-4)
-RSN 152.513
+FO 2007 No 84
+1) RSN 414.10
+2) RSN 152.510
+3) RSN 152.512
+4) RSN 152.513
 
 1
 
@@ -89,10 +82,10 @@ titre requis
 
 Art. 45) 1Le FA doit pouvoir se prévaloir des qualifications professionnelles
 définies dans le cahier des charges relatif à sa fonction.
-2
-
 Il doit également être détenteur d’un titre andragogique reconnu par les
 instances compétentes en matière de formation d’adultes.
+2
+
 Charge globale
 
 Art. 56) 1Les obligations des FA au bénéfice d’un poste à temps complet
@@ -100,8 +93,8 @@ s’inscrivent dans le cadre d’une charge globale équivalant à 41 heures
 hebdomadaires.
 2
 
-Des possibilités de formation continue et de recherche doivent être
-accessibles aux formateurs pendant le temps de travail.
+Des possibilités de formation continue et de recherche doivent être accessibles
+aux formateurs pendant le temps de travail.
 Evaluation
 
 Art. 6 Les prestations fournies par le FA donnent lieu à une évaluation
@@ -112,18 +105,25 @@ c) du degré de satisfaction des différents partenaires.
 
 Vacances
 
-Art. 7 Le droit aux vacances du FA est réglé conformément au chapitre 4 du
+Art. 77) 1Le droit aux vacances du FA est réglé conformément au chapitre 4 du
 règlement des fonctionnaires (RDF).
+2
 
+Les FA travaillant dans les écoles professionnelles sont soumis au chapitre 9
+du règlement général d’application de la loi sur le statut de la fonction publique
+dans l’enseignement (RSten).
 Congés
 compensatoires
 
-Art. 8 Afin de tenir compte des contraintes liées à la fonction, le FA a droit à
+Art. 88) Afin de tenir compte des contraintes liées à la fonction, le FA a droit à
 un congé compensatoire de 10 jours au maximum par année civile.
+2
 
+Les FA travaillant dans les écoles professionnelles ne bénéficient pas des
+congés compensatoires.
 Traitement
 
-Art. 97) 1Le FA est mis au bénéfice des classes des traitements des membres
+Art. 99) 1Le FA est mis au bénéfice des classes des traitements des membres
 du personnel enseignant.
 2
 
@@ -145,79 +145,83 @@ minimum de la classe prévue pour la fonction.
 
 En l'absence d'un ou plusieurs critères mentionnés à l'alinéa 2, une réduction
 peut être appliquée.
-Prévoyance
-professionnelle
 
-Art. 10 Le FA est assuré contre les conséquences économiques de la
-retraite, du décès et de l'invalidité par l'institution de prévoyance qui couvre le
-personnel de la fonction publique.
-Art. 118)
 5)
 6)
 7)
 8)
+9)
 
 2
 
-er
-
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-er
-Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1 janvier 2017
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-er
-Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1 er janvier 2017
+Teneur selon A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1 er janvier 2021
+Teneur selon A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1er janvier 2021
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 
 415.516
+Prévoyance
+professionnelle
+
+Art. 10 Le FA est assuré contre les conséquences économiques de la retraite,
+du décès et de l'invalidité par l'institution de prévoyance qui couvre le personnel
+de la fonction publique.
+
+Frais de
+remplacement
+
+Art. 11 Le FA fait d'office partie de la Caisse cantonale de remplacement du
+personnel des établissements d'enseignement public, du 2 octobre 196810).
+
 Renvoi à d’autres
 dispositions
 
-Art. 12 Sous réserve des dispositions de la loi sur la formation
-professionnelle, des règlements d'application et du présent arrêté, la législation
-et la réglementation sur le statut de la fonction publique sont applicables pour
-le surplus.
+Art. 12 Sous réserve des dispositions de la loi sur la formation professionnelle,
+des règlements d'application et du présent arrêté, la législation et la
+réglementation sur le statut de la fonction publique sont applicables pour le
+surplus.
 
 Disposition
 transitoire
 
-Art. 13 1Les obligations liées au présent arrêté s'appliquent, dès son entrée
-en vigueur, à l'ensemble des collaborateurs et collaboratrices des institutions
+Art. 13 1Les obligations liées au présent arrêté s'appliquent, dès son entrée en
+vigueur, à l'ensemble des collaborateurs et collaboratrices des institutions
 formatrices de la formation professionnelle ayant une mission
 d'accompagnement, ainsi qu'à l'ensemble des FA des établissements scolaires
 de la formation professionnelle.
 2
 
-Le statut antérieur et la progression salariale sont garantis dans les limites
-des nouvelles dispositions.
+Le statut antérieur et la progression salariale sont garantis dans les limites des
+nouvelles dispositions.
 3
 
-Il est, cas échéant, laissé un temps suffisant aux FA qui ne remplissent pas
-les conditions de l'article 4 pour acquérir les compléments de formation et les
-titres requis.
+Il est, cas échéant, laissé un temps suffisant aux FA qui ne remplissent pas les
+conditions de l'article 4 pour acquérir les compléments de formation et les titres
+requis.
 Abrogation
 
 Art. 14 Le présent arrêté abroge l'arrêté concernant l'engagement des
-formateurs d'adultes dans les écoles professionnelles, du 1er décembre 19999).
+formateurs d'adultes dans les écoles professionnelles, du 1er décembre 199911).
 
 Exécution, entrée
 en vigueur et
 publication
 
-Art. 1510) 1Le Département de l'éducation et de la famille est chargé de
+Art. 1512) 1Le Département de l'éducation et de la famille est chargé de
 l'application du présent arrêté qui entre en vigueur le 1er janvier 2008.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
 10)
 
+RSN 410.423.1
 FO 1999 N° 95
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+12) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
+11)
 
 3
