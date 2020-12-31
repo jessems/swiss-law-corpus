@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "910.200"
 title: "Standortförderungsgesetz"
 lang: "de"
-version: "2020-06-07"
-source: "https://www.lexfind.ch/tolv/188623/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/223158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4613"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Standortförderung: Gesetz
 910.200
 
 Standortförderungsgesetz
-Vom 29. Juni 2006 (Stand 7. Juni 2020)
+Vom 29. Juni 2006 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Basel-Stadt,
 in Ausführung von § 29 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 05.1980.01 vom 20. Dezember 2005 sowie in
 den Bericht der Wirtschafts- und Abgabekommission Nr. 05.1980.02 vom 31. Mai 2006,
@@ -104,8 +104,10 @@ Das Fondsvermögen wird auf den Zeitpunkt des Wirksamwerdens dieses Gesetzes auf
 5'000'000 festgesetzt.
 3
 Der Fonds wird aus allgemeinen Staatsmitteln geäufnet durch
-a) 4) eine ordentliche jährliche Zuweisung von CHF 2'000'000,
-b) allfällige ausserordentliche Zuweisungen.
+a) 4)
+eine ordentliche jährliche Zuweisung von CHF 2'000'000,
+b)
+allfällige ausserordentliche Zuweisungen.
 1
 2
 
@@ -149,14 +151,6 @@ Bankgeheimnisses über die gewährten Bürgschaften und die damit erzielten Resu
 Der Regierungsrat regelt das Nähere auf Verordnungsstufe.
 1
 
-§ 6
-
-Zusammenarbeit mit Dritten
-
-Der Regierungsrat arbeitet im Rahmen dieses Gesetzes aktiv mit der Wirtschaft sowie mit dem Bund
-und mit regionalen und lokalen Gemeinwesen im In- und Ausland zusammen. Der Regierungsrat koordiniert Massnahmen im Rahmen der Standortförderung, wo immer sinnvoll, mit dem Kanton BaselLandschaft.
-1
-
 3)
 4)
 5)
@@ -171,10 +165,34 @@ Eingefügt am 3. Juni 2020, in Kraft seit 7. Juni 2020 (KB 06.06.2020)
 
 Standortförderung: Gesetz
 
+§ 5c 7)
+
 910.200
 
-Ia. Übergangsbestimmung zur Änderung vom 14. November 2012 7)
-§ 7 8)
+Stadtbelebung
+
+Zum Zweck der Unterstützung von privaten Projekten und Aktionen, die die Innenstadt als attraktiven Ausgeh-, Shopping- und Tourismusstandort stärken, und sofern sie im Sinne von § 1 Abs. 3 dieses
+Gesetzes wirken, wird für die Jahre 2021-2030 ein Fonds zur Stadtbelebung mit einem Fondsvermögen von 6'000‘000 Franken eingerichtet. Die direkte Unterstützung von Einzelbetrieben ist ausgeschlossen.
+2
+Der Regierungsrat wählt einen Fondsrat. Der Fondsrat besteht aus maximal neun Mitgliedern, die zur
+Mehrheit Fachleute aus Gewerbe, Handel und Tourismus sind. Der Regierungsrat entscheidet auf Antrag des Fondsrats über die Verwendung der Mittel.
+3
+Einzelheiten werden auf dem Verordnungsweg geregelt.
+4
+Die Bestimmungen gemäss § 5c Abs. 1 bis 3 dieses Gesetzes treten am 1. Januar 2021 in Kraft und
+gelten bis zum 31. Dezember 2030.
+1
+
+§ 6
+
+Zusammenarbeit mit Dritten
+
+Der Regierungsrat arbeitet im Rahmen dieses Gesetzes aktiv mit der Wirtschaft sowie mit dem Bund
+und mit regionalen und lokalen Gemeinwesen im In- und Ausland zusammen. Der Regierungsrat koordiniert Massnahmen im Rahmen der Standortförderung, wo immer sinnvoll, mit dem Kanton BaselLandschaft.
+1
+
+Ia. Übergangsbestimmung zur Änderung vom 14. November 2012 8)
+§ 7 9)
 Die Zuweisung von CHF 2'000'000 erfolgt erstmals per Rechnung 2012.
 Die einmalige Zuweisung von CHF 5'000'000 aus dem Fonds zur Bekämpfung der Arbeitslosigkeit
 (Krisenfonds) erfolgt im Jahr 2012.
@@ -182,17 +200,19 @@ Die einmalige Zuweisung von CHF 5'000'000 aus dem Fonds zur Bekämpfung der Arbe
 2
 
 II. Änderung anderer Erlasse:
-Das Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995 9) wird
-wie folgt geändert: 10)
+Das Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995 10) wird
+wie folgt geändert: 11)
 III. Wirksamkeit
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 11)
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 12)
 
 7)
 8)
 9)
 10)
 11)
+12)
 
+Eingefügt am 9. September 2020, in Kraft seit 1. Januar 2021 (KB 12.09.2020)
 Titel eingefügt durch GRB vom 14. 11. 2012 (wirksam seit 30. 12. 2012; Geschäftsnr. 12.1031).
 § 7 eingefügt durch GRB vom 14. 11. 2012 (wirksam seit 30. 12. 2012; Geschäftsnr. 12.1031).
 SG 835.200.
