@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.201"
 title: "Reglement betreffend die Ladenöffnung"
 lang: "de"
-version: "2020-07-17"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/2692/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/2715/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>betreffend die Ladenöffnung
 
-vom 23.10.2002 (Stand 17.07.2020)
+vom 23.10.2002 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -152,7 +152,7 @@ beschliesst:
 
 <sup>13</sup> Bezirk Entremont:
 
-- a) Bagnes;
+- a) \* Val de Bagnes;
 - b) Bourg-St-Pierre;
 - c) \* Orsières;
   -  …
@@ -218,6 +218,7 @@ CSW BO/Abl. 19/2002
 | 13.07.2020 | 17.07.2020 | Art. A1-1 Abs. 13, c), 1. | aufgehoben | RO/AGS 2020-056 |
 | 13.07.2020 | 17.07.2020 | Art. A1-1 Abs. 13, c), 2. | aufgehoben | RO/AGS 2020-056 |
 | 13.07.2020 | 17.07.2020 | Art. A1-1 Abs. 13, d) | eingefügt | RO/AGS 2020-056 |
+| 07.10.2020 | 01.01.2021 | Art. A1-1 Abs. 13, a) | geändert | RO/AGS 2020-077 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -258,6 +259,7 @@ CSW BO/Abl. 19/2002
 | Art. A1-1 Abs. 10, a) | 13.07.2020 | 17.07.2020 | eingefügt | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 10, b) | 13.07.2020 | 17.07.2020 | eingefügt | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 12, b) | 13.07.2020 | 17.07.2020 | geändert | RO/AGS 2020-056 |
+| Art. A1-1 Abs. 13, a) | 07.10.2020 | 01.01.2021 | geändert | RO/AGS 2020-077 |
 | Art. A1-1 Abs. 13, c) | 13.07.2020 | 17.07.2020 | geändert | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 13, c), 1. | 13.07.2020 | 17.07.2020 | aufgehoben | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 13, c), 2. | 13.07.2020 | 17.07.2020 | aufgehoben | RO/AGS 2020-056 |
