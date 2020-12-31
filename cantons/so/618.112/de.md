@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.112"
 title: "Vollzugsverordnung zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/77189/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193522/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15473"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gebäudeversicherung, Brandverhütung,
 Feuerwehr und Elementarschadenhilfe
 (Verordnung zum
 Gebäudeversicherungsgesetz)
-Vom 13. Januar 1987 (Stand 1. Januar 2015)
+Vom 13. Januar 1987 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 93 des Gebäudeversicherungsgesetzes vom 24. September
@@ -32,18 +32,15 @@ Landwirtschaft, Handel und Industrie, die Arbeitnehmerschaft, eine Finanzfachper
 Die Mitgliedschaft kann mehrere Amtsperioden dauern. Sie endet mit der
 Aufgabe der aktiven Tätigkeit des Mitgliedes in der vertretenen Interessengruppe.
 3
-Die Entschädigung der Mitglieder der Verwaltungskommission richtet sich
-nach der Verordnung über die Sitzungsgelder und die Sitzungspauschalen
-vom 23. September 20022).*
+Die Entschädigung der Mitglieder der Verwaltungskommission richtet
+sich nach der Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom 23. September 20022).*
 § 2
 Aufgaben der Verwaltungskommission G § 5
-1
 Die Verwaltungskommission überwacht den gesamten Geschäftsbetrieb.
 Sie hat insbesondere folgende Obliegenheiten:
 a)*
 Einreichung von Wahlvorschlägen für Angestellte mit leitender
-Funktion und für die Mitglieder der Patent-Prüfungskommission für
-Kaminfegermeister;
+Funktion;
 b)
 Aufstellung des Voranschlages und Genehmigung der Jahresrechnung;
 c)
@@ -53,6 +50,11 @@ Abschluss von Rückversicherungsverträgen;
 e)
 Anpassung der Versicherungswerte auf einheitlicher Grundlage an
 einen anerkannten Baukostenindex;
+f)
+Anordnung von Revisionsschätzungen;
+
+1
+
 1)
 2)
 
@@ -64,15 +66,15 @@ GS 90, 761
 1
 
 618.112
-f)
 g)*
+
 h)*
 i)
 k)
 l)*
 
-Anordnung von Revisionsschätzungen;
-Aufstellung aller für die Geschäftsführung notwendigen Reglemente, wie Prämientarif, Kaminfegertarif etc.;
+Aufstellung aller für die Geschäftsführung notwendigen Reglemente, wie Prämientarif, Reglement über die Nachbarhilfe und den Einsatz von Spezialgeräten durch Feuerwehren mit Sonderaufgaben,
+Entschädigungen und Erwerbsersatz bei Feuerwehrkursen etc.;
 Zusicherungen von Beitragsleistungen im Betrag von mehr als
 50'000 Franken;
 Entscheid über Gesuche um Wohnungsentschädigung;
@@ -81,16 +83,18 @@ Limitierung der jährlichen Gesamtbeitragssumme.
 
 § 3*
 Aufgaben des Direktors G § 6
+Der Direktor leitet den gesamten Geschäftsbetrieb und vollzieht die Beschlüsse der Verwaltungskommission. Er stellt Antrag für die in die Zuständigkeit der Verwaltungskommission fallenden Geschäfte und erstattet
+laufend Bericht über den Geschäftsgang.
+
 1
-Der Direktor leitet den gesamten Geschäftsbetrieb und vollzieht die Beschlüsse der Verwaltungskommission. Er stellt Antrag für die in die Zuständigkeit der Verwaltungskommission fallenden Geschäfte und erstattet laufend Bericht über den Geschäftsgang.
+
 § 4*
 Bereich Brandschutz G § 6
-1
 Der Bereich Brandschutz umfasst insbesondere:
 a)
 die Prüfung von Bauten und Anlagen auf Brand- und Elementarschadengefahren sowie die Anordnung von Schutzmassnahmen;
-b)
-die Aufsicht über das Kaminfegerwesen;
+b)*
+…
 c)
 die Überwachung der Kontrolle elektrischer Hausinstallationen, die
 Anordnung und Kontrolle von Blitzschutzanlagen;
@@ -98,9 +102,11 @@ d)
 die Prüfung von Brandmelde- und Löscheinrichtungen sowie Reglementen von Betriebslöschgruppen;
 e)
 die Bearbeitung von Beitragsgesuchen.
+
+1
+
 § 5*
 Bereich Feuerwehr G § 6
-1
 Der Bereich Feuerwehr umfasst insbesondere:
 a)
 die Aufsicht über die Feuerwehren, die Durchführung von Kursen
@@ -110,9 +116,11 @@ die Prüfung von Löschwasserversorgungen, Feuerwehrmagazinen
 und -geräten und Feuerwehrreglementen;
 c)
 die Bearbeitung von Beitragsgesuchen.
+
+1
+
 § 6*
 Bereich Versicherung G § 6
-1
 Der Bereich Versicherung umfasst insbesondere:
 a)
 das Schätzwesen;
@@ -122,13 +130,17 @@ c)
 den Elementarschadenfonds;
 d)
 die Bearbeitung von Beitragsgesuchen.
-§ 6bis* Bereich Verwaltung G § 6
+
 1
+
+§ 6bis* Bereich Verwaltung G § 6
 Die Verwaltung umfasst insbesondere:
 a)
 die Vermögensverwaltung;
 b)
 die Finanzen und die Informatik.
+
+1
 
 2
 
@@ -139,11 +151,12 @@ Die Gebäudeversicherung kann für das Beitragswesen einen internen
 zweckgebundenen Fonds führen.
 § 7
 Anstellung des Personals G § 6*
-1
 Die Anstellung und Besoldung des Personals der Gebäudeversicherung
 richten sich nach den Bestimmungen des Gesetzes über das Staatspersonal1).*
 2
-Raumpflegerinnen werden von der Direktion 2) zu den beim Staate geltenden Bestimmungen3) angestellt.
+Raumpflegerinnen werden von der Direktion2) zu den beim Staate geltenden Bestimmungen3) angestellt.
+1
+
 § 7bis*
 
 …
@@ -191,13 +204,13 @@ Anstellungsbedingungen für Raumpfleger(innen), RRB vom 24. September 1985.
 3
 
 618.112
-2
-
 Als fest verbunden gilt eine Einrichtung, die nicht entfernt werden kann,
 ohne dass sie selbst oder ein Gebäudeteil beschädigt wird (z.B. Wandschränke, feste Bestuhlungen usw., jedoch nicht feste Kinobestuhlungen).
+
+2
+
 § 11
 Versicherte, gebäudevollendende Einrichtungen G § 21
-1
 Mit dem Gebäude sind auch die dem Gebäudeeigentümer gehörenden
 gebäudevollendenden Einrichtungen zu versichern wie:
 a)
@@ -217,12 +230,15 @@ die Zuleitungen für Gas, Dampf, Wasser, Elektrizität usw. im Gebäude.
 In Wohnhäusern werden dem Gebäudeeigentümer gehörende Kochherde, Kühlschränke, Tiefkühlschränke und -truhen, Geschirrwaschmaschinen,
 Waschmaschinen und Tumbler auch dann mit dem Gebäude versichert,
 wenn sie nicht fest mit dem Gebäude verbunden sind.*
+1
+
 § 12
 Nicht versicherte, betriebliche Einrichtungen G § 21
 1
 Nicht mit dem Gebäude zu versichern sind:
 a)
-die betrieblichen Einrichtungen gewerblicher, industrieller und landwirtschaftlicher Anlagen (wie Maschinen, Apparate und Leitungen);
+die betrieblichen Einrichtungen gewerblicher, industrieller und
+landwirtschaftlicher Anlagen (wie Maschinen, Apparate und Leitungen);
 b)
 die dazugehörigen baulichen Einrichtungen (wie Fundamente, Sockel, Fördereinrichtungen und Behälter), die mit den betrieblichen
 Einrichtungen ein zusammenhängendes Ganzes bilden.
@@ -251,25 +267,26 @@ der Bauleitung.
 Nicht zu berücksichtigen sind:
 a)
 die Bauzinsen;
-b)
-die Anschlussgebühren für Kanalisation, Wasser, Elektrizität, Gas,
-usw.
+
 4
 
 618.112
+b)
 c)
 d)
 
+die Anschlussgebühren für Kanalisation, Wasser, Elektrizität, Gas,
+usw.
 ideelle Werte wie Kunst-, Altertums- und Liebhaberwert;
 die Kosten für das Gebäudeareal.
 
 § 15
 2. Zeitwert und Abbruchwert G §§ 24 und 27
-1
 Bei der Schätzung des Zeitwertes wird die Wertverminderung des Gebäudes aufgrund des Zustandes zur Zeit der Schätzung festgelegt.
 2
-Ist ein Gebäude zum Abbruch bestimmt, gilt der Wert der wiederverwendbaren Gebäudeteile abzüglich die Abbruchkosten als Zeitwert im Sinne von § 27 Absatz 3 des Gebäudeversicherungsgesetzes. Der Abbruchwert
-unterliegt der Anpassung der Baukosten nicht.
+Ist ein Gebäude zum Abbruch bestimmt, gilt der Wert der wiederverwendbaren Gebäudeteile abzüglich die Abbruchkosten als Zeitwert im
+Sinne von § 27 Absatz 3 des Gebäudeversicherungsgesetzes. Der Abbruchwert unterliegt der Anpassung der Baukosten nicht.
+1
 
 3. Beitragsordnung
 3.1. Gemeinsame Bestimmungen
@@ -290,35 +307,33 @@ Zeichnet sich ab, dass der jährliche Beitragsbedarf die festgelegte Gesamtsumme
 3
 Die Verwaltungskommission erlässt Richtlinien, die insbesondere die Interessen der Gebäudeeigentümer berücksichtigen.
 4
-Ausserordentliche Beiträge nach § 20 der Verordnung fallen nicht in
-Betracht.
+Ausserordentliche Beiträge nach § 20 der Verordnung fallen nicht in Betracht.
 § 17
 Ersatz bestehender Bauten und Einrichtungen
-1
 Werden bestehende Bauten und Einrichtungen vor Ablauf einer von der
 Verwaltungskommission festgelegten Amortisationsdauer ersetzt, wird der
 Beitrag verhältnismässig reduziert.
+
+1
+
 § 18
 Kürzung, Verwirkung und Rückforderung des Beitrages
-1
 Bei verspätet eingereichten Gesuchen können die Verwaltungskommission oder die Direktion die Beiträge kürzen oder ablehnen.*
-2
-Beiträge werden nicht ausgerichtet und bereits bezahlte Beiträge können
-zurückgefordert werden, wenn die damit verbundenen Bedingungen und
-Auflagen nicht erfüllt sind.
+
+1
 
 5
 
 618.112
+Beiträge werden nicht ausgerichtet und bereits bezahlte Beiträge können
+zurückgefordert werden, wenn die damit verbundenen Bedingungen und
+Auflagen nicht erfüllt sind.
 3
+Werden Bauten und Einrichtungen, die mit Beiträgen der Solothurnischen Gebäudeversicherung finanziert wurden, ohne Ersatz zweckentfremdet, kann die Solothurnische Gebäudeversicherung die bezahlten Beiträge zurückfordern, unter Anrechnung der Amortisationsdauer.
+2
 
-Werden Bauten und Einrichtungen, die mit Beiträgen der Solothurnischen
-Gebäudeversicherung finanziert wurden, ohne Ersatz zweckentfremdet,
-kann die Solothurnische Gebäudeversicherung die bezahlten Beiträge
-zurückfordern, unter Anrechnung der Amortisationsdauer.
 § 19
 Nicht beitragsberechtigte Gebäude und Einrichtungen
-1
 Nicht beitragsberechtigt sind insbesondere:
 a)
 Bauten und Einrichtungen, die nicht versicherten Gebäuden dienen;
@@ -327,20 +342,25 @@ Unterhalt, Reparatur und Betrieb beitragsberechtigter Bauten und
 Einrichtungen;
 c)
 Landerwerb.
+
+1
+
 § 20
 Ausserordentliche Beiträge
-1
 Die Verwaltungskommission kann ausserordentliche Beiträge ausrichten,
 wenn wichtige Gründe es ausnahmsweise rechtfertigen.
 2
 Für besondere Brandschutzmassnahmen im Rahmen befristeter Aktionen
 kann die Verwaltungskommission höhere Beiträge ausrichten.
+1
+
 § 21
 Unterhaltspflicht
-1
 Beiträge verpflichten den Empfänger und dessen Rechtsnachfolge zu
 einwandfreiem Unterhalt und dauernder Betriebsbereitschaft der Bauten
 und Einrichtungen.
+
+1
 
 3.2. Löschwasserversorgungen
 § 22
@@ -349,8 +369,7 @@ Wasserversorgungen
 An die Kosten für die Neuerstellung, Erweiterung und Verbesserung von
 öffentlichen Löschwasserversorgungen, Hydrantenanlagen, Feuerweihern,
 Reservoirs und Schwellvorrichtungen werden an Einwohnergemeinden
-und Zweckverbände nach dem Finanzausgleichsindex Beiträge von 30-50%
-ausgerichtet.
+und Zweckverbände nach dem Steuerkraftindex Beiträge von 30-50% ausgerichtet.*
 2
 Dient die Anlage nebst Löschzwecken noch anderen Zwecken, namentlich
 der Gebrauchs- und Trinkwasserversorgung, wird ein Beitrag von 10-30%
@@ -360,13 +379,13 @@ Schiesst der Bauinteressent die Kosten für eine öffentliche Anlage vor,
 wird ein Beitrag zum Satz der Gemeinde gewährt. Der Beitrag wird der
 Gemeinde ausbezahlt. Die Verrechnung bleibt der Vereinbarung der Parteien überlassen.
 4
-An Bund, Kanton und weitere juristische Personen öffentlichen Rechts sowie an Private werden für reine Löschwasserversorgungen ein Beitrag von
-30%, für gemischte Wasserversorgungen ein Beitrag von 10% gewährt.
+An Bund, Kanton und weitere juristische Personen öffentlichen Rechts
+sowie an Private werden für reine Löschwasserversorgungen ein Beitrag
+von 30%, für gemischte Wasserversorgungen ein Beitrag von 10% gewährt.
 5
 Wo die Bürgergemeinde anstelle der Einwohnergemeinde öffentliche
 Wasserversorgungen erstellt und unterhält, gilt der gleiche Ansatz wie für
 die Einwohnergemeinde. Erstellt sie als Grundeigentümerin eine Wasserversorgung, gilt derselbe Ansatz wie für Private.
-
 6
 
 618.112
@@ -381,9 +400,10 @@ den Beitrag reduzieren, wenn der Grundsatz der Verhältnismässigkeit es
 erfordert.
 § 24
 Beiträge an Wasserbezugsberechtigungen
-1
 Der Erwerb von Wasserbezugsberechtigungen ist nur bei Anlagen, die
 ausschliesslich Löschzwecken dienen, beitragsberechtigt.
+
+1
 
 3.3. Feuerwehren
 § 25* Feuerwehraufwendungen
@@ -397,22 +417,26 @@ c)
 Neuanschaffung und Verbesserung von Gerätschaften und Feuerwehrmaterial: 35%
 d)
 Anschaffung von Feuerwehrfahrzeugen: 35%
+1bis
+An die Kosten für Spezialfahrzeuge und -geräte der Feuerwehren, die
+gemäss Beschluss der Verwaltungskommission für den Einsatz im Kanton
+oder in der Region bestimmt sind, werden Beiträge von 50% ausgerichtet.*
 2
 Anerkannte Betriebsfeuerwehren erhalten die gleichen Beiträge.
 3
-Sofern Gerätschaften und Feuerwehrfahrzeuge nach Anordnung des Feuerwehrinspektors einen erhöhten regionalen Nutzen haben, wird ein Beitrag von 50% ausgerichtet.
-§ 26
-Stützpunktfeuerwehren
+Sofern Gerätschaften und Feuerwehrfahrzeuge nach Anordnung des
+Feuerwehrinspektors einen erhöhten regionalen Nutzen haben, wird ein
+Beitrag von 50% ausgerichtet.
+§ 26*
+
+…
+
+§ 26bis* ABC-Wehren*
+Die Kosten für die ABC-Wehren werden gemäss der Verordnung über den
+kantonalen Schadendienst vom 31. Oktober 20001)geregelt.*
+
 1
-An die Kosten für Spezialfahrzeuge und -geräte der Stützpunktfeuerwehren, die gemäss Beschluss der Verwaltungskommission für den Einsatz in
-der Region bestimmt sind, werden Beiträge von 50% ausgerichtet.
-2
-An die Kosten für die Ausrüstung im Strahlenschutz werden Beiträge von
-20 % ausgerichtet.*
-§ 26bis* Chemie- und Ölwehr
-1
-An die Kosten für die Chemie- und Ölwehrausrüstung des Kantons und
-der Gemeinden werden Beiträge von 20% ausgerichtet.
+
 § 26ter* Kürzungen bei Bestandesabweichungen
 1
 Weicht der Personalbestand einer Feuerwehr im Zeitpunkt der Zusicherung bzw. Auszahlung eines Beitrages um mehr als 10% vom festgelegten
@@ -420,15 +444,20 @@ Sollbestand ab, werden vom elften Abweichungsprozent an die Beiträge
 an die Gemeinden linear gekürzt.
 2
 Beträgt der Unterbestand einer Feuerwehr mehr als 40% des Sollbestandes, verfällt der Beitragsanspruch.
-3
-Ist ein zugesicherter Beitrag gekürzt worden - der Personalbestand bis
-zum Zeitpunkt der Auszahlung aber wieder auf der Höhe des Sollbestandes - kann der abgezogene Beitrag nachbezahlt werden.
+
+1)
+
+BGS 712.922.
+
 7
 
 618.112
+Ist ein zugesicherter Beitrag gekürzt worden - der Personalbestand bis
+zum Zeitpunkt der Auszahlung aber wieder auf der Höhe des Sollbestandes - kann der abgezogene Beitrag nachbezahlt werden.
 4
-
 Beiträge an Feuerwehrmagazine und Wasserversorgungen sind von Kürzungen ausgenommen.
+3
+
 § 26quater*
 
 …
@@ -437,7 +466,8 @@ Beiträge an Feuerwehrmagazine und Wasserversorgungen sind von Kürzungen ausgen
 Alarmanlagen
 1
 An die Kosten für den Betrieb und die Bedienung (inkl. Mutationen) der
-Alarmzentrale der Polizei Kanton Solothurn werden Beiträge von 50% ausgerichtet.*
+Alarmzentrale der Polizei Kanton Solothurn werden Beiträge von 50%
+ausgerichtet.*
 2
 …*
 
@@ -466,8 +496,7 @@ die freiwillige Installation anerkannter automatischer Alarm- und
 Löschanlagen in Neubauten und neuen Anbauten: 20%
 f)
 die Installation anerkannter automatischer Alarm- und Löschanlagen
-in bestehenden Gebäuden, sofern das Risiko durch bauliche oder
-betriebliche Veränderung oder Erweiterung nicht wesentlich erhöht
+in bestehenden Gebäuden, sofern das Risiko durch bauliche oder betriebliche Veränderung oder Erweiterung nicht wesentlich erhöht
 wird: 20%
 g)*
 die Anschaffung anerkannter Innenlöschposten: 30%
@@ -484,14 +513,12 @@ werden.
 
 8
 
-3.5. Weitere Beiträge
-
 618.112
+3.5. Weitere Beiträge
+§ 30*
 
-§ 30
-Kranken- und Unfallversicherung
-1
-An die Kranken- und Unfallversicherung der Feuerwehrleute und Kaminfeger können Beiträge geleistet werden. Die Verwaltungskommission bestimmt die Höhe der Beiträge.
+…
+
 § 31
 Belohnungen
 1
@@ -508,30 +535,37 @@ mit den notwendigen Unterlagen wie Beschrieb, ausführlichen Kostenzusammenstell
 Beiträge werden nur auf Gesuch hin gewährt.*
 3
 Für Anschaffungen der Feuerwehren bis 1000 Franken im Einzelfall gilt
-die Rechnung als Beitragsgesuch. Die Lieferantenrechnungen sind der Gebäudeversicherung innerhalb eines Jahres nach Rechnungsstellung zur Beitragsabrechnung einzureichen. Für später eingereichte Rechnungen verfällt der Beitragsanspruch.*
+die Rechnung als Beitragsgesuch. Die Lieferantenrechnungen sind der Gebäudeversicherung innerhalb eines Jahres nach Rechnungsstellung zur
+Beitragsabrechnung einzureichen. Für später eingereichte Rechnungen
+verfällt der Beitragsanspruch.*
 § 33
 Auskunftspflicht, Akteneinsicht und Zutritt
-1
 Der Gesuchsteller hat der Gebäudeversicherung die erforderlichen Auskünfte zu erteilen. Er hat ihr Einsicht in die Akten und den Zutritt an Ort
-und Stelle zu gewähren. Diese Pflichten bestehen auch nach der
-Gewährung von Beiträgen.
-§ 34* Zuständigkeit zur Beitragsbewilligung
+und Stelle zu gewähren. Diese Pflichten bestehen auch nach der Gewährung von Beiträgen.
+
 1
+
+§ 34* Zuständigkeit zur Beitragsbewilligung
 Der Direktor1) bewilligt Beiträge bis 50'000 Franken; höhere Beiträge bewilligt die Verwaltungskommission.
+
+1
+
 § 35
 Entstehung des Beitragsanspruches
-1
 Der Anspruch auf einen Beitrag entsteht mit der Beitragszusicherung der
 Gebäudeversicherung.
 2
 Beiträge an Kostenüberschreitungen werden nur ausgerichtet, wenn die
-Mehrkosten auf die Teuerung oder auf bewilligte Projektänderungen
-zurückzuführen sind.
+Mehrkosten auf die Teuerung oder auf bewilligte Projektänderungen zurückzuführen sind.
+1
+
 § 36
 Untergang des Beitragsanspruches
-1
 Die Beitragszusicherung verfällt, sofern die beitragsberechtigte Baute
 oder Einrichtung nicht innert zwei Jahren erstellt oder erworben wird.
+2
+Für Löschwasserversorgungen, Feuerwehrgerätelokale und TelefonAlarmanlagen beträgt die Frist fünf Jahre.
+1
 
 1)
 
@@ -540,9 +574,6 @@ Im ganzen Erlass neue Bezeichnung vom 11. Dezember 2000.
 9
 
 618.112
-2
-
-Für Löschwasserversorgungen, Feuerwehrgerätelokale und Telefon-Alarmanlagen beträgt die Frist fünf Jahre.
 3
 Auf begründetes Gesuch hin kann der Direktor die Fristen gemäss den
 Absätzen 1 und 2 um maximal 2 Jahre verlängern. Diese Regelung gilt
@@ -552,9 +583,9 @@ nicht für § 32.*
 § 37
 Höhe des Löschbeitrages G § 3
 1
-Die Löschbeiträge privater Feuerversicherungen gemäss Artikel 48 des
-Bundesgesetzes betreffend die Aufsicht über die privaten Versicherungseinrichtungen vom 23. Januar 19781) betragen 0,05 Promille des im Kanton
-versicherten Kapitals.
+Die Löschbeiträge privater Feuerversicherungen gemäss Artikel 88 Absatz
+3 des Bundesgesetzes betreffend die Aufsicht über Versicherungsunternehmen vom 17. Dezember 20041) betragen 0,05 Promille des im Kanton
+versicherten Kapitals.*
 
 5. Verhütung von Brand- und Elementarschäden
 5.1. Organisation und Aufgaben
@@ -574,7 +605,7 @@ b)*
 die Bewilligung von wärmetechnischen Anlagen, Tankanlagen und
 Biogasanlagen;
 c)*
-die Aufsicht über das Kaminfegerwesen;
+…
 d)
 die ihr übertragene Kontrolle von Gebäuden, Betrieben, Lagern und
 sonstigen Anlagen über die Einhaltung der Brandverhütungsvorschriften;
@@ -583,10 +614,11 @@ die Beratung von Behörden und Privaten und die Stellungnahme zu
 Fragen der Brandverhütung.
 § 40
 Bewilligung zu Baugesuchen G §§ 59-61
-1
 Sind die Brandverhütungsvorschriften eingehalten, erteilt die Gebäudeversicherung die Bewilligung für folgende Bauten:
 a)
 Industrie- und Gewerbebauten, Lagerhäuser und -räume;
+1
+
 1)
 
 10
@@ -618,8 +650,9 @@ f)*
 Parkings mit einer Grundfläche von mehr als 600 m².
 2
 Das kantonale Arbeitsinspektorat, das Bau- und Justizdepartement, das
-Amt für Umwelt sowie die zuständigen Gemeindebehörden stellen der Gebäudeversicherung Baugesuche betreffend Bauten gemäss Absatz 1 zu. Die
-Bewilligung der Gebäudeversicherung ist eine Voraussetzung der Baubewilligung.*
+Amt für Umwelt sowie die zuständigen Gemeindebehörden stellen der
+Gebäudeversicherung Baugesuche betreffend Bauten gemäss Absatz 1 zu.
+Die Bewilligung der Gebäudeversicherung ist eine Voraussetzung der Baubewilligung.*
 3
 Gegen die Auflagen der Gebäudeversicherung kann der Bauherr innert
 10 Tagen schriftlich und begründet Beschwerde an die Verwaltungskommission erheben.
@@ -627,29 +660,32 @@ Gegen die Auflagen der Gebäudeversicherung kann der Bauherr innert
 Für die übrigen Bauten kann die Gebäudeversicherung die Brandschutzmassnahmen beim Abschluss der Bauversicherung festlegen.
 § 41* Bau- und Abnahmekontrolle G §§ 59 und 61
 1
-Bei allen Gebäuden nimmt die Gebäudeversicherung Bau- und Abnahmekontrollen vor. Sie kann für einzelne Gebäude oder Gebäudekategorien sowie für einzelne Komponenten Fachorgane beauftragen.
+Bei allen Gebäuden nimmt die Gebäudeversicherung Bau- und Abnahmekontrollen vor. Sie kann für einzelne Gebäude oder Gebäudekategorien
+sowie für einzelne Komponenten Fachorgane beauftragen.
 2
 Die Verwaltungskommission erlässt die entsprechenden Reglemente.
 3
-Der Bauherr oder der von diesem beauftragte Unternehmer ist verpflichtet, die Erstellung neuer oder den Umbau bestehender wärmetechnischer
-Anlagen oder Teile davon, nach Fertigstellung des Rohbaus, jedoch vor Anbringen von Abdeckungen, direkt dem zuständigen Kreiskaminfeger mitzuteilen.*
+…*
 4
-Ebenso meldet der Bauherr oder Unternehmer das Gebäude gemäss Anweisung der Solothurnischen Gebäudeversicherung zur Gebäudeabnahme.*
+Der Bauherr oder Unternehmer meldet das Gebäude gemäss Anweisung
+der Solothurnischen Gebäudeversicherung zur Gebäudeabnahme.*
 § 42* Zutritt zu Bauten usw.
-1
 Die Eigentümer bzw. Mieter oder Pächter haben den Angestellten der
-Gebäudeversicherung sowie den mit Bau- und Abnahmekontrollen betrauten Fachorganen Zutritt zu Bauten, Lagern und sonstigen Anlagen zu
-gewähren und wahrheitsgetreu Auskunft zu erteilen.
+Gebäudeversicherung sowie den mit Bau- und Abnahmekontrollen betrauten Fachorganen Zutritt zu Bauten, Lagern und sonstigen Anlagen zu gewähren und wahrheitsgetreu Auskunft zu erteilen.
+1
 
-11
-
-618.112
 § 43
 Verhütung von Elementarschäden G §§ 61 und 65
 1
 Die Gebäudeversicherung kann Verfügungen zur Verhütung von Elementarschäden treffen. Sie berücksichtigt dabei den Grundsatz der Verhältnismässigkeit und die anerkannten Regeln der Baukunde.
+
+11
+
+618.112
+Sie stützt sich dabei auf die Vorschriften der Normen des Schweizerischen Ingenieur- und Architektenvereins (SIA).*
 2
 Gegen Verfügungen der Gebäudeversicherung kann der Eigentümer innert 10 Tagen schriftlich und begründet Beschwerde an die Verwaltungskommission erheben.
+1bis
 
 5.2. Sorgfaltspflichten
 § 44
@@ -674,28 +710,31 @@ Stoffen und Waren sowie bei der Verwendung von Maschinen, Apparaten
 und dergleichen die zur Vermeidung eines Brandes oder einer Explosion
 notwendige Vorsicht walten zu lassen.
 2
-Personen, denen die Aufsicht über andere zusteht, haben darüber zu wachen, dass diese instruiert sind und die erforderlichen Vorsichtsmassnahmen anwenden.
+Personen, denen die Aufsicht über andere zusteht, haben darüber zu
+wachen, dass diese instruiert sind und die erforderlichen Vorsichtsmassnahmen anwenden.
 3
 Insbesondere sind folgende Vorsichtsmassnahmen einzuhalten:
 a)
 Brennstoffe und andere brennbare Materialien dürfen nicht zu nahe
 an Feuerstellen und anderen Einrichtungen, an denen sie sich entzünden können, gelagert werden.
 b)
-Mit feuergefährlichen Stoffen und Waren darf nicht in der Nähe eines offenen Feuers, von Feuerungsanlagen, elektrischen Strahlern,
+Mit feuergefährlichen Stoffen und Waren darf nicht in der Nähe
+eines offenen Feuers, von Feuerungsanlagen, elektrischen Strahlern,
 ungeschützten Lampen und funkenerzeugenden Einrichtungen umgegangen werden.
 c)
 In Kellern, Estrichen, Scheunen, Ställen und anderen Orten, wo
 leichtbrennbare Stoffe und Waren vorhanden sind, darf weder geraucht noch mit ungeschützten Flammen umgegangen werden.
 d)
-Feuerarbeiten wie Schweissen, Löten oder das Verflüssigen von Bitumen oder ähnlichen Stoffen sowie funkenbildende Arbeiten dürfen
-nur unter Wahrung der erforderlichen Sicherheitsvorkehrungen ausgeführt werden.
+Feuerarbeiten wie Schweissen, Löten oder das Verflüssigen von Bitumen oder ähnlichen Stoffen sowie funkenbildende Arbeiten dürfen nur unter Wahrung der erforderlichen Sicherheitsvorkehrungen
+ausgeführt werden.
 e)
-Öle, Fette und dergleichen dürfen nicht unbeaufsichtigt erhitzt werden.
-
+Öle, Fette und dergleichen dürfen nicht unbeaufsichtigt erhitzt
+werden.
+f)*
+Kerzenwachs, Paraffin oder ähnliche, leicht entzündbare Stoffe dürfen nicht auf offenem Feuer oder Kochstellen erwärmt werden. Hiezu ist das Wasserbad zu benützen.
 12
 
 618.112
-f)*
 g)
 
 h)
@@ -711,7 +750,6 @@ p)
 
 q)*
 
-Kerzenwachs, Paraffin oder ähnliche, leicht entzündbare Stoffe dürfen nicht auf offenem Feuer oder Kochstellen erwärmt werden. Hiezu ist das Wasserbad zu benützen.
 Ein Feuer darf weder mit einer feuergefährlichen Flüssigkeit entfacht noch übergossen werden. Mit derartigen Flüssigkeiten getränkte Stoffe dürfen nur in dazu bestimmten Feuerungsanlagen
 verbrannt werden.
 Feuerungsrückstände und Rauchzeugresten dürfen nur in nicht
@@ -725,8 +763,7 @@ Sachen keine Gefährdung entsteht.
 Feuerzeuge, Streichhölzer, Feuerwerkkörper und dergleichen dürfen
 nur so aufbewahrt werden, dass sie für Kinder und Unzurechnungsfähige unerreichbar sind.
 Elektrische Sicherheitseinrichtungen wie Sicherungen, Leitungsschutzschalter und dergleichen dürfen nicht überbrückt werden.
-Energieverbraucher aller Art wie Wärmeapparate, Motoren, Leuchten, Radio- und Fernsehgeräte dürfen nicht so aufgestellt, abgedeckt oder eingebaut werden, dass für brennbare Gebäudeteile
-oder andere Gegenstände eine Entzündungsgefahr entsteht.
+Energieverbraucher aller Art wie Wärmeapparate, Motoren, Leuchten, Radio- und Fernsehgeräte dürfen nicht so aufgestellt, abgedeckt oder eingebaut werden, dass für brennbare Gebäudeteile oder andere Gegenstände eine Entzündungsgefahr entsteht.
 Im Freien darf nur gefeuert werden, wenn dadurch keine Gebäude
 gefährdet sind oder sich in der Nähe des Feuers keine leichtentzündlichen Stoffe befinden. Die Feuerstelle ist ständig zu beaufsichtigen.
 In gras- oder waldbrandgefährdeten Zonen ist das Rauchen und
@@ -736,15 +773,12 @@ Kerzen dürfen nicht unbeaufsichtigt abgebrannt werden.
 § 47
 Überwachung von Futterstöcken G § 60
 1
-Heu- und Emdstöcke sind bis mindestens sechs Wochen nach dem Einbringen durch regelmässige Temperaturmessungen zu überwachen. Bei 55° C
-sind erste Massnahmen zu treffen, wie Löcher bohren, Gänge schroten. Erreicht die Temperatur 70° C, ist die Feuerwehr unverzüglich zu benachrichtigen.
+Heu- und Emdstöcke sind bis mindestens sechs Wochen nach dem Einbringen durch regelmässige Temperaturmessungen zu überwachen. Bei
+55° C sind erste Massnahmen zu treffen, wie Löcher bohren, Gänge schroten. Erreicht die Temperatur 70° C, ist die Feuerwehr unverzüglich zu benachrichtigen.
 2
 Strohmehl- und Kurzhäckselstrohstöcke müssen wegen Entzündungsgefahr durch Fremdkörper unmittelbar nach der Verarbeitung sorgfältig
 überwacht werden.
 
-13
-
-618.112
 5.3. Brandschutz
 § 48
 Art und Umfang der Brandschutzmassnahmen G § 61
@@ -755,24 +789,29 @@ Zweckbestimmung und Bauart des Gebäudes, seine Lage und die
 Zugänglichkeit für die Feuerwehr;
 b)
 Grösse, Grundfläche und Höhe des Gebäudes;
+13
+
+618.112
 c)
-Personenbelegung;
 d)
-Brandbelastung, Brennbarkeit der Materialien und Verqualmungsgefahr;
 e)
-Aktivierungsgefahr (Zündquellen);
 f)
-Brandbekämpfungsmöglichkeit.
 2
 …*
+
+Personenbelegung;
+Brandbelastung, Brennbarkeit der Materialien und Verqualmungsgefahr;
+Aktivierungsgefahr (Zündquellen);
+Brandbekämpfungsmöglichkeit.
+
 § 49
 Prüfnachweis G § 61
-1
 Die Gebäudeversicherung kann vom Bauherrn verlangen, Materialien und
 technische Einrichtungen zu verwenden, deren brandschutztechnische
 Qualität durch eine Prüfung oder ein Gutachten einer anerkannten Fachstelle nachgewiesen wurde.*
 2
 Sie kann verlangen, dass mit einem Zeichen auf die Prüfung oder die Begutachtung hingewiesen wird.
+1
 
 5.4. Verbindliche technische Vorschriften
 § 50*
@@ -806,6 +845,22 @@ k)*
 l)*
 …
 m)* …
+n)*
+…
+o)*
+…
+p)*
+…
+q)*
+…
+r)*
+…
+s)*
+…
+t)*
+…
+2
+…*
 1)
 
 14
@@ -814,24 +869,8 @@ Zu beziehen bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse
 20, 3011 Bern.
 
 618.112
-n)*
-o)*
-p)*
-q)*
-r)*
-s)*
-t)*
-2
-…*
 § 51*
 
-…
-…
-…
-…
-…
-…
-…
 …
 
 § 51bis* …
@@ -847,26 +886,42 @@ Schweizerischen Elektrotechnischen Vereins (SEV) Anwendung.
 …
 
 § 54* Blitzschutzpflicht G § 61
-1
 Je nach Personenbelegung, Geschosszahl, Bauart, Lage, Ausdehnung und
 Nutzung sind Bauten und Anlagen mit ausreichend dimensionierten Blitzschutzanlagen auszurüsten.
+
+1
+
 § 55
 
 Verfahren bei Erstellung, Änderung oder Erweiterung einer Blitzschutzanlage G § 63
 1
 Vor Erstellung, Änderung oder Erweiterung einer Blitzschutzanlage ist
-der Gebäudeversicherung ein Projekt mit den Leitungsführungen, den Angaben über den äusseren und inneren Blitzschutz und den Potentialausgleich sowie ein detaillierter Kostenvoranschlag usw. einzureichen.*
+der Gebäudeversicherung ein Projekt mit den Leitungsführungen, den
+Angaben über den äusseren und inneren Blitzschutz und den Potentialausgleich sowie ein detaillierter Kostenvoranschlag usw. einzureichen.*
 2
 Die Fertigstellung von Anlagen ist der Gebäudeversicherung zur Abnahme zu melden.
 3
-Bei neu erstellten oder abgeänderten Anlagen müssen die Erdungen vor
-dem Eindecken und Fundamenterder vor dem Einbetonieren durch die Gebäudeversicherung überprüft werden.*
+…*
 § 56* Kontrolle und Behebung von Mängeln G § 63
-1
 Blitzschutzanlagen an Gebäuden werden durch die Gebäudeversicherung
 kontrolliert.*
 2
 Die Gebäudeversicherung kann für die Kontrollen Fachfirmen beiziehen.
+3
+Weist eine Anlage Mängel auf, verfügt die Gebäudeversicherung deren
+Behebung. Die Behebung von Mängeln ist der Gebäudeversicherung zu
+melden. Die Anlage wird hierauf einer Nachkontrolle unterzogen.
+4
+Die Verwaltungskommission kann ergänzende Weisungen über das Kontrollwesen erlassen.
+1
+
+§ 57
+Konzession G § 63
+Fachkundig im Sinne des § 63 Absatz 2 des Gesetzes ist, wer ein Zertifikat
+der Vereinigung kantonaler Feuerversicherungen (VKF) als Blitzschutzfachperson vorweisen kann und durch die Gebäudeversicherung eine Konzession erhalten hat. Für die Konzession ist eine einmalige Gebühr zu entrichten.*
+
+1
+
 1)
 
 SR 734.0.
@@ -874,20 +929,6 @@ SR 734.0.
 15
 
 618.112
-3
-
-Weist eine Anlage Mängel auf, verfügt die Gebäudeversicherung deren
-Behebung. Die Behebung von Mängeln ist der Gebäudeversicherung zu
-melden. Die Anlage wird hierauf einer Nachkontrolle unterzogen.
-4
-Die Verwaltungskommission kann ergänzende Weisungen über das
-Kontrollwesen erlassen.
-§ 57
-Konzession G § 63
-1
-Fachkundig im Sinne des § 63 Absatz 2 des Gesetzes ist, wer ein Zertifikat
-der Vereinigung kantonaler Feuerversicherungen (VKF) als Blitzschutzfachperson vorweisen kann und durch die Gebäudeversicherung eine Konzession erhalten hat. Für die Konzession ist eine einmalige Gebühr zu entrichten.*
-1bis
 Konzessionsinhaber, denen die Konzession vor Inkrafttreten von Absatz
 1 erteilt wurde, haben denselben Nachweis über die obligatorischen Wiederholungskurse zu erbringen wie die nach VKF zertifizierten Blitzschutzfachpersonen.*
 2
@@ -898,6 +939,8 @@ nach den Vorschriften der Gebäudeversicherung selbst zu erstellen.
 Die Gebäudeversicherung kann Konzessionären, die gegen Vorschriften
 und Anordnungen der Gebäudeversicherung verstossen, nach einmaliger
 Verwarnung die Konzession entziehen.
+1bis
+
 § 58*
 
 …
@@ -918,18 +961,15 @@ Die Feuerschau erstreckt sich auf die Einhaltung der Brandschutzvorschriften.
 § 61* Aufgaben der Feuerschau G § 64
 1
 Die Feuerschau erstreckt sich auf die periodische Kontrolle bestehender
-Gebäude und wärmetechnischer Anlagen.
+Gebäude.*
 2
 Über die periodische Kontrolle bestehender Gebäude erlässt die Verwaltungskommission ergänzende Bestimmungen.
 3
-Alle bestehenden wärmetechnischen Anlagen müssen bei der ordentlichen Reinigung, jedoch höchstens einmal pro Jahr, brandschutztechnisch
-durch den Kaminfeger kontrolliert werden.
+…*
 § 62*
-16
 
 …
 
-618.112
 § 63*
 
 …
@@ -958,6 +998,9 @@ durch den Kaminfeger kontrolliert werden.
 
 …
 
+16
+
+618.112
 § 70*
 
 …
@@ -966,155 +1009,74 @@ durch den Kaminfeger kontrolliert werden.
 
 …
 
-5.7. Kaminfegerwesen
-§ 72
-Kaminfegerkreise G § 67
-1
-Die Grösse der Kaminfegerkreise ist so zu wählen, dass sie den Kreiska minfegern ein ausreichendes Einkommen bietet. Die Kreise können, wenn
-besondere Umstände es rechtfertigen, nach Anhören des Berufsverbandes
-vergrössert oder verkleinert werden.
-§ 73
-Wahl G § 67*
-1
-Die Verwaltungskommission wählt auf öffentliche Ausschreibung hin
-nach Rücksprache mit den Gemeinden für jeden Kreis und auf die gesetzliche Amtsdauer einen Kreiskaminfeger. Diesem steht in der Regel die Befugnis des Kontrollierens und Russens in seinem Kreis ausschliesslich zu.*
-2
-Wählbar sind Inhaber des Kaminfegerpatentes bis zum Ende des Monats,
-in dem sie das 65. Altersjahr vollenden.
-3
-Die Verwaltungskommission macht die Kreisvergabe von der Garantie des
-Kreiskaminfegers abhängig, die Bau- und Abnahmekontrollen durch eine
-autorisierte Person vornehmen zu lassen.*
-§ 73bis* Ausserordentlicher Kreiskaminfeger
-1
-Bei Unstimmigkeiten kann der Gebäudeeigentümer oder dessen Vertreter
-gegen Vergütung der entsprechenden Mehrkosten einen anderen Kreiskaminfeger des Kantons Solothurn mit der ordentlichen Kontrolle und Reinigung der wärmetechnischen Anlagen beauftragen. Der Gebäudeeigentümer hat den ordentlich zuständigen Kreiskaminfeger und die Gebäudeversicherung rechtzeitig schriftlich darüber zu informieren.
-2
-Das Gebäude geht mit der schriftlichen Bestätigung des Auftrages durch
-den ausserordentlichen Kreiskaminfeger in seine Zuständigkeit über. Mit
-Amtsantritt eines neuen Kreiskaminfegers wird wieder der ordentliche
-Kreiskaminfeger zuständig.
+5.7. …*
+§ 72*
+
+…
+
+§ 73*
+
+…*
+
+§ 73bis* …
+§ 74*
+
+…
+
+§ 75*
+
+…
+
+§ 76*
+
+…
+
+§ 77*
+
+…
+
+§ 77bis* …
+§ 78*
+
+…*
+
+§ 79*
+
+…
+
+§ 80*
+
+…
+
+§ 81*
+
+…
+
+§ 82*
+
+…
+
+§ 82bis* …
+§ 82ter* …
+§ 83*
+
+…
+
+§ 84*
+
+…
+
+§ 85*
+
+…
+
+§ 86*
+
+…
 
 17
 
 618.112
-3
-
-Die Verwaltungskommission der Gebäudeversicherung kann ergänzende
-Weisungen erlassen.
-§ 74
-Erwerb des Patentes G § 68
-1
-Der Patentbewerber hat ein Gesuch an die Direktion zu richten.
-2
-Die Direktion ordnet eine Prüfung des Patentbewerbers über die Brandverhütungsvorschriften und wenn nötig eine praktische Fachprüfung an.
-3
-Wird die Prüfung mit Erfolg bestanden, so wird das Patent ausgestellt gegen Bezahlung der im Gebührentarif festgelegten Gebühr.
-§ 75
-Patentprüfungskommission G § 68
-1
-Zur Abnahme der Patentprüfung wählt die Verwaltungskommission eine
-Kommission bestehend aus einem Brandschutzexperten der Gebäudeversicherung und zwei weiteren Mitgliedern.*
-2
-Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom 23. September 20021).*
-§ 76
-Aufsicht G § 59
-1
-Die Kreiskaminfeger und ihre Arbeiter stehen unter der Aufsicht der Gebäudeversicherung. Ihnen ist Kundenwerbung in fremden Kreisen untersagt.*
-§ 77
-Anstellung von Arbeitern
-1
-Ein Kreiskaminfeger darf in der Regel nur Arbeiter einstellen, die eine
-Lehre als Kaminfeger erfolgreich abgeschlossen haben.
-§ 77bis* …
-§ 78
-Aufgaben des Kaminfegers G § 69*
-1
-Dem Kaminfeger obliegt es, alle im Gebrauch stehenden wärmetechnischen Anlagen oder Teile davon so oft als nötig zu kontrollieren und zu
-reinigen.*
-2
-Je nach Art und Gefährlichkeit einer Heizungsanlage haben die Kontrolle
-und die Russung nach kürzeren oder längeren Abständen zu erfolgen.
-Hierüber erlässt die Verwaltungskommission nach Anhören der beteiligten
-Kreise (Kaminfeger, Gebäudeeigentümer usw.) eine Weisung.*
-3
-Bei Anständen über Zeitabstände entscheidet die Direktion.
-4
-Der Kaminfeger hat dem Hauseigentümer bzw. Mieter die vorgenommene Kontrolle und die Russarbeiten in einem speziellen, von der Gebäude versicherung gratis abgegebenen Kontrollheft zu bescheinigen.*
-§ 79* Ausbrennen von Kaminen
-1
-Kamine dürfen nur vom Kreiskaminfeger bzw. von seinen Arbeitern, die
-im Besitz des Fähigkeitsausweises sind, ausgebrannt werden, nur vormittags und unter vorheriger Anzeige an den Feuerwehrkommandanten.
-
-1)
-
-18
-
-BGS 126.511.31.
-
-618.112
-§ 80
-Beratungsdienst
-1
-Der Kaminfeger hat auf Verlangen den Hauseigentümer über brandschutztechnische Fragen aufzuklären.
-§ 81* Voranmeldung
-1
-Der Kaminfeger hat die Hausbewohner mindestens drei Tage vorher zu
-avisieren; in Betrieben kann die Zeit gegenseitig vereinbart werden.
-2
-Kann die Reinigung aus Verschulden des Eigentümers, Pächters oder Mieters nicht vorgenommen werden, ist der Kreiskaminfeger berechtigt,
-gemäss Kaminfegertarif für die daraus entstandenen Umtriebe Rechnung
-zu stellen.
-§ 82*
-
-Verfahren bei Mängeln
-1. im Allgemeinen G § 69
-1
-Von festgestellten vorschriftswidrigen oder feuergefährlichen Zuständen
-hat der Kaminfeger dem Hauseigentümer ohne Verzug schriftlich Kenntnis
-zu geben. Für die Behebung der festgestellten Mängel ist eine Frist anzusetzen. Die Dauer der Frist richtet sich nach dem Grad der Gefährlichkeit
-und nach der Schwierigkeit der Behebung.
-2
-Bei unmittelbar drohender Gefahr ist der Gebäudeversicherung sofort
-Anzeige zu erstatten. Diese trifft die notwendigen Anordnungen.
-§ 82bis* 2. Nachkontrolle und Nachfristen G § 69
-1
-Nach Ablauf der Frist hat der Kaminfeger eine Nachkontrolle durchzuführen.
-2
-Sind die Mängel innert der festgesetzten Frist nicht behoben worden, so
-kann, wenn keine besondere Gefahr besteht, eine Nachfrist gewährt werden. Wird auch diese nicht benützt, so ist der Gebäudeversicherung sofort
-Anzeige zu erstatten.
-§ 82ter* 3. Einwendungen G § 69
-1
-Gegen Feststellungen des Kaminfegers können innert 10 Tagen von deren
-Eröffnung an gerechnet bei der Direktion der Gebäudeversicherung
-schriftlich Einwendungen erhoben werden.
-2
-Für das weitere Verfahren sind die §§ 65 ff. des Gebäudeversicherungsgesetzes massgebend.
-§ 83
-Pflichten der Hausbewohner
-1
-Der Hauseigentümer bzw. die Hausbewohner haben den Anordnungen
-des Kaminfegers nachzukommen.
-§ 84* Kontrolle
-1
-Der Kaminfeger führt über die Verrichtungen in seinem Kreise eine Geschäftskontrolle. Diese kann durch die Gebäudeversicherung geprüft werden.
-§ 85* Kaminfegertarif G § 67
-1
-Die Verwaltungskommission erlässt einen Kaminfegertarif. Dieser ist dem
-Kontrollheft beizufügen.
-
-19
-
-618.112
-§ 86
-Russtaxen G § 67
-1
-Der Kreiskaminfeger erhebt die Taxen für die Reinigungsarbeiten vom
-Gebäudeeigentümer, Pächter oder Mieter direkt.
-2
-Wenn die Taxen vom Pächter oder Mieter nicht erhältlich gemacht werden können, so haftet hiefür der Gebäudeeigentümer.
-
 6. Feuerwehrwesen
 6.1. Aufsicht
 § 87
@@ -1123,29 +1085,29 @@ Aufsicht; Feuerwehrinspektor G § 70
 Die Aufsicht über das Feuerwehrwesen obliegt der Gebäudeversicherung
 und wird durch den kantonalen Feuerwehrinspektor ausgeübt.*
 2
-Die Verwaltungskommission ernennt Kantons- und Kreisexperten, die den
-Feuerwehrinspektor in seinen Funktionen unterstützen. Sie setzt die Entschädigung dieser Experten fest.
+…*
 § 88* Weisungen für Feuerwehren G § 70
-1
 Die Verwaltungskommission erlässt Weisungen über Bestände, Ausbildung und Ausrüstung der Feuerwehren.
 2
 Sie kann für die Ausarbeitung, Ergänzung oder Abänderung der Weisungen sowie zur Lösung allgemeiner Probleme eine Fachkommission bestellen.
+1
 
 6.2. Pflichten
 § 89
 Allgemeine Pflichten G §§ 40 und 74
 1
-Jedermann ist verpflichtet, Brandausbrüche oder Bedrohungen durch Elementarereignisse der Feuermeldestelle unverzüglich zu melden.
+Jedermann ist verpflichtet, Brandausbrüche oder Bedrohungen durch
+Elementarereignisse der Feuermeldestelle unverzüglich zu melden.
 2
 Halter von Motorfahrzeugen sind verpflichtet, Mannschaft oder Material
-zu transportieren oder die Transportmittel zur Verfügung zu stellen, gegen
-angemessene Entschädigung durch die Gemeinde.
+zu transportieren oder die Transportmittel zur Verfügung zu stellen, gegen angemessene Entschädigung durch die Gemeinde.
 § 90
 Pflichten der Feuerwehrleute
-1
 Jeder bei einer Feuerwehr Eingeteilte ist verpflichtet, sich den ihm übertragenen Obliegenheiten zu unterziehen. Pflichtverletzung zieht Bestrafung durch den Friedensrichter nach sich.
 2
 Durch Brand oder Elementarereignisse unmittelbar bedrohte oder betroffene Feuerwehrleute sind vom Dienst befreit.
+1
+
 § 91*
 
 Pflichten der Gemeinden
@@ -1153,23 +1115,32 @@ Pflichten der Gemeinden
 1
 Die Gemeinden sind verpflichtet, den Betrieb einer Feuermeldestelle mitzufinanzieren, die zu jeder Zeit eingehende Meldungen entgegennimmt
 und an die Feuerwehr weiterleitet.
-20
-
-618.112
 2
-
 Bei Schadenereignissen alarmiert die Feuermeldestelle nach Instruktion
 des Kommandanten oder Höchstchargierten die weiteren Mittel.
 § 92
 2. Organisation des Alarmwesens G § 71
+Die Gemeinden und Betriebe sind verpflichtet, das Alarmwesen so zu
+organisieren, dass die Feuerwehren jederzeit und ohne unnötige Verzögerung eingreifen können.
+
 1
-Die Gemeinden und Betriebe sind verpflichtet, das Alarmwesen so zu organisieren, dass die Feuerwehren jederzeit und ohne unnötige Verzögerung eingreifen können.
+
+18
+
+618.112
 § 93
 3. Pikettdienst
 1
 In grösseren Ortschaften oder beim Vorliegen besonderer Verhältnisse ist
 ein Pikettdienst der Feuerwehr zu organisieren, der den raschen Einsatz
 der hauptsächlichsten Geräte gewährleistet. Der Feuerwehrinspektor regelt den Umfang und die Anforderungen an den Pikettdienst.
+§ 93bis* Zentrale Datenverwaltungssoftware
+Die Solothurnische Gebäudeversicherung stellt den Feuerwehren für ihre
+Aufgabenerfüllung und das Kurswesen eine zentrale Datenverwaltungssoftware zur Verfügung. Sie sorgt dafür, dass die Anforderungen des Datenschutzes und der Datensicherheit eingehalten werden.
+2
+Die Solothurnische Gebäudeversicherung hat Zugriff auf die erfassten
+Daten, soweit sie diese für ihre Aufgabenerfüllung benötigt.
+1
 
 6.3. Kurswesen und Übungen
 § 94
@@ -1181,40 +1152,44 @@ welches sich auf die von der Verwaltungskommission erlassene Weisung
 2
 Mit der Durchführung der Kurse wird der Feuerwehrinspektor betraut.
 § 95* Änderung der Kurstätigkeit
-1
 Die Verwaltungskommission kann die Kurstätigkeit den aktuellen Bedürfnissen entsprechend ändern oder ergänzen.
+
+1
+
 § 96
 Kursentschädigungen G §§ 71 Abs. 1, 72 Abs. 1 und 81
-1
 Die Verwaltungskommission erlässt für das Kurswesen die notwendigen
 Weisungen und regelt die Entschädigungen. Die Gebäudeversicherung
 übernimmt die Kosten der Instruktorenausbildungskurse, die Vergütungen
 an die Instruktoren und die Zahlungen von Sold und Nebenauslagen an die
 Teilnehmer der übrigen Kurse unter Einschluss einer besonderen Entschädigung für Teilnahme an Samstagkursen.
 2
-Erwerbsausfallentschädigungen sind Sache der Gemeinden und der
-Betriebe mit Betriebsfeuerwehren. Lohnzahlungen der Arbeitgeber an Angehörige der Ortsfeuerwehren werden durch die Gemeinden zu 80%, im
+Erwerbsausfallentschädigungen sind Sache der Gemeinden und der Betriebe mit Betriebsfeuerwehren. Lohnzahlungen der Arbeitgeber an Angehörige der Ortsfeuerwehren werden durch die Gemeinden zu 80%, im
 Maximum zu den Ansätzen der jeweils geltenden eidgenössischen Erwerbsersatzordnung, rückvergütet. Im gleichen Rahmen wird der Verdienstausfall der Selbständigerwerbenden entschädigt. Im Minimum hat
 jeder Kursteilnehmer pro Arbeitstag auf 40 Franken Erwerbsausfall Anspruch. Das Verfahren wird durch eine Weisung der Direktion geregelt.*
-§ 97* Kurse der Feuerwehrverbände G § 58
 1
-In Ergänzung der amtlichen Ausbildung führen der Solothurnische Kantonal-Feuerwehr-Verband und die Bezirksverbände im Auftrag der Gebäudeversicherung Aus- und Weiterbildungskurse durch. Diese leistet angemessene Beiträge an die Veranstaltungen. Die Kursprogramme unterliegen der
-Genehmigung des Feuerwehrinspektors.
 
-21
+§ 97*
 
-618.112
+…
+
 § 98* Voraussetzungen für Kursbesuche G § 81
-1
 Der Feuerwehrinspektor regelt auf Grund der von der Verwaltungskommission beschlossenen Weisungen die Voraussetzungen für den Besuch
 amtlicher Kurse.
+1
+
+19
+
+618.112
 § 99
 Aufbietung zu Kursen G § 81
-1
 Der Feuerwehrinspektor bietet die von den zuständigen Gemeindebehörden gemeldeten Kursteilnehmer vier Wochen vor Kursbeginn auf. Dem
-Aufgebot kommt amtlicher Charakter zu. Fehlbare können nach § 90 Buchstabe i des Gesetzes bestraft werden.
-§ 100 Zuständigkeiten für Anmeldungen und Ernennungen G § 80
+Aufgebot kommt amtlicher Charakter zu. Fehlbare können nach § 90
+Buchstabe i des Gesetzes bestraft werden.
+
 1
+
+§ 100 Zuständigkeiten für Anmeldungen und Ernennungen G § 80
 Für die Anmeldung zu den Kursen bis und mit Stufe Gruppenführer sind
 die Orts- bzw. Betriebsfeuerwehrkommissionen zuständig, ebenso für die
 Ernennung von Unteroffizieren.*
@@ -1225,19 +1200,21 @@ der Feuerwehrkommission, zuständig.*
 3
 Die erfolgreichen Absolventen des Offizierskurses werden durch die Kursleitung zum Leutnant befördert. Für die Weiterbeförderung der Offiziere
 und Ernennung des Kommandanten ist der Gemeinderat oder die Betriebsdirektion, auf Vorschlag der Feuerwehrkommission, zuständig.*
+1
+
 § 101* Fähigkeitsausweis G § 80
 1
 Für die Ernennung oder Beförderung von Chargierten muss der notwendige Fähigkeitsausweis vorliegen. Die Beförderungen sind nach den Weisungen des Feuerwehrinspektors vorzunehmen.
 § 102 Feuerwehrinstruktoren
-1
 Der kantonale Feuerwehrinspektor sorgt für die Auswahl, Ausbildung
 und Erhaltung einer genügenden Anzahl Feuerwehrinstruktoren.
 2
 Die Verwaltungskommission stellt den Instruktoren den Befähigungsausweis aus.*
 3
 Mit dem Befähigungsausweis übernimmt der Empfänger die Verpflichtung, während 15 Jahren als Feuerwehrinstruktor zu amten.*
-§ 103 Feuerwehrausbildung G § 71
 1
+
+§ 103 Feuerwehrausbildung G § 71
 Die Ausbildung der Orts- und Betriebsfeuerwehren ist Sache der Gemeinden und Betriebe. Sie sind verpflichtet, die nötigen Übungen abzuhalten.
 Die Übungen sind an Werktagen (inkl. Samstag) und soweit möglich ausserhalb der ordentlichen Arbeitszeit anzusetzen.
 2
@@ -1246,40 +1223,39 @@ Anzeigern erfolgen. Die Aufgebote zu ordentlichen Übungen müssen wenigstens 5 
 sein.
 3
 Die Ausbildung der Feuerwehr hat nach den einschlägigen Reglementen
-der Feuerwehrkoordination Schweiz, des Schweizerischen Feuerwehrverbandes und den Weisungen des Feuerwehrinspektors zu erfolgen.*
+und Handbüchern der Feuerwehrkoordination Schweiz und den Weisungen des Feuerwehrinspektors zu erfolgen.*
+1
 
-22
+§ 104* Übungsprogramme
+Die Feuerwehrkommandanten erstellen in der Datenverwaltungssoftware
+der Gebäudeversicherung bis Ende November des laufenden Jahres ein
+detailliertes Übungsprogramm für das kommende Jahr.*
+
+1
+
+20
 
 618.112
-§ 104* Übungsprogramme
-1
-Die Feuerwehrkommandanten haben dem Feuerwehrinspektor bis Ende
-November des laufenden Jahres ein detailliertes Übungsprogramm für das
-kommende Jahr zuzustellen. Auf Ende Jahr ist ein Jahresrapport über die
-Übungstätigkeit, Ernstfalleinsätze, Mutationen und weitere wichtige Vorkommnisse einzureichen.
-
 6.4. Organisation der Feuerwehr
 § 105 Aufsicht der Gemeinde
 1
-In der Gemeinde steht das Feuerwehrwesen unter der Aufsicht des
-Gemeinderates. Er überträgt die unmittelbare Leitung der Feuerwehrkommission.
+In der Gemeinde steht das Feuerwehrwesen unter der Aufsicht des Gemeinderates. Er überträgt die unmittelbare Leitung der Feuerwehrkommission.
 § 106* Feuerwehrreglement G § 92
 1
 Die Gemeinden und Betriebe, die eine eigene Feuerwehr unterhalten
-oder hiezu vom Regierungsrat verpflichtet werden, haben ein Feuerwehrreglement aufzustellen, das vom Volkswirtschaftsdepartement 1) zu genehmigen ist.
+oder hiezu vom Regierungsrat verpflichtet werden, haben ein Feuerwehrreglement aufzustellen, das vom Volkswirtschaftsdepartement1) zu genehmigen ist.
 2
 Die Dienstleistung in Betriebsfeuerwehren ohne ein vom Volkswirtschaftsdepartement genehmigtes Reglement gibt keinen Anspruch auf die
 Befreiung von der Dienstpflicht nach § 72 Absatz 3 des Gesetzes.
 § 107 Befreiung von der Dienstpflicht G § 77bis
-1
 Von der Feuerwehrdienstpflicht (Leistung von persönlichem Dienst und
 von der Ersatzabgabepflicht) werden in Anwendung von § 77bis des Gesetzes als befreit erklärt:
 a)*
 die Staatsanwälte und die Untersuchungsbeamten der Staatsanwaltschaft;
-b)* die Präsidenten der Einwohnergemeinden;
-c)
-der Direktor der Gebäudeversicherung, der Vorsteher des Arbeitsinspektorates, der Feuerwehrinspektor, die Präsidenten der Schätzungskommissionen und die Chefs der Elektroabteilung und der
-Brandverhütung;
+b)*
+die Präsidenten der Einwohnergemeinden;
+c)*
+der Direktor der Gebäudeversicherung, der Vorsteher des Arbeitsinspektorates, der Feuerwehrinspektor, die Präsidenten der Schätzungskommissionen;
 d)
 Angehörige des kantonalen oder eines städtischen Polizeikorps; die
 Mitwirkung der Polizei bei Instruktionen der Feuerwehr und bei
@@ -1288,20 +1264,13 @@ Feuerwehraktionen auf Ansuchen hin bleibt vorbehalten.
 Die Einwohnergemeinden sind befugt, in ihren Feuerwehrreglementen
 weitere Personen von der Leistung persönlichen Dienstes, hingegen nicht
 von der Ersatzabgabepflicht zu befreien.
+1
+
 § 107bis* …
 § 108 Ausrüstung der Feuerwehr G §§ 71 und 72
 1
 Gemeinden und Betriebe haben die Feuerwehr nach den örtlichen Erfordernissen auszurüsten. Die Verwaltungskommission erlässt die notwendigen Weisungen.*
-
-1)
-
-Im ganzen Erlass neue Schreibweise ab 1. August 2000.
-
-23
-
-618.112
 2
-
 Insbesondere haben die Gemeinden dafür zu sorgen, dass die Gerätschaften und weiteres Material der Feuerwehr in einem geeigneten Lokal untergebracht werden können.
 3
 Der Feuerwehrinspektor überwacht die Einsatzbereitschaft und legt die
@@ -1309,24 +1278,34 @@ Anforderungen fest.*
 § 109* Versicherungen
 1
 Die Gemeinden und Betriebe stellen sicher, dass die Feuerwehrangehörigen in genügendem Masse gegen Unfall und Krankheit versichert sind.
+1)
+
+Im ganzen Erlass neue Schreibweise ab 1. August 2000.
+
+21
+
+618.112
 2
-Subsidiär sind die Feuerwehrangehörigen, die dem Schweizerischen Feuerwehrverband angehören bei dessen Hilfskasse gegen Unfall und Krankheit sowie Invalidität und Todesfall versichert. Instruktoren, die nicht mehr
-aktiv einer Feuerwehr angehören, werden dem Schweizerischen Feuerwehrverband durch die Gebäudeversicherung gemeldet.
+Subsidiär gilt die Versicherungslösung der Feuerwehr Koordination
+Schweiz (FKS) für sämtliche Feuerwehrangehörige (inklusive Instruktoren).
+Die Versicherung deckt subsidiär: Unfall, Invalidität, Todesfall, Schäden bei
+Dienstfahrten, Schäden an persönlichen Effekten, Betriebshaftpflicht und
+Betriebs- und Verkehrsrechtsschutz.*
 3
-Die Gebäudeversicherung unterhält für alle Feuerwehrangehörigen eine
-Kapitalabfindungsversicherung für den Invaliditäts- und Todesfall als Ergänzung einer allfälligen Unterversicherung von Selbständigerwerbenden,
-Teilzeitangestellten und Nichtberufstätigen.
+…*
 4
 Die Gemeinden und Betriebe haben für ihre Feuerwehrangehörigen eine
 Haftpflichtversicherung abzuschliessen.
 5
-Die Gebäudeversicherung unterhält eine Haftpflichtversicherung für die
-Instruktoren sowie eine Unfallversicherung für Nichtfeuerwehrleute.
+…*
 6
-Die Gebäudeversicherung schliesst einen Rahmenvertrag für eine Fahrzeug-Flottenversicherung ab, bei der die Feuerwehren alle Feuerwehrfahrzeuge mitversichern können.
+Die Gebäudeversicherung stellt sicher, dass ein Rahmenvertrag für eine
+Fahrzeug-Flottenversicherung abgeschlossen ist, bei der die Feuerwehren
+alle Feuerwehrfahrzeuge mitversichern können.*
+
 § 110 Feuerwehrrechnung
-1
 Die Gemeinden können für die Feuerwehraufgaben einen zweckgebundenen Fonds führen.
+1
 
 6.5. Branddienst
 § 111* Einsatzleitung
@@ -1346,88 +1325,94 @@ Der Einsatzleiter hat die zum Schutz von Personen und Eigentum sowie
 zum Löschen des Feuers oder Abwendung von Elementarschäden geeigneten Massnahmen zu treffen und darauf zu achten, dass direkte oder indirekte Folgeschäden möglichst vermieden werden.
 2
 Dem Brandermittlungsdienst der Polizei Kanton Solothurn ist jede mögliche Unterstützung zu gewähren.
-24
-
-618.112
 § 113 Hilfeleistung G § 73
-1
 Jede Feuerwehr ist zur Hilfeleistung ausserhalb der Gemeinde oder des
 Betriebes verpflichtet. Die Verwaltungskommission regelt die gegenseitige
 Hilfeleistung und die Entschädigungen.
+1
+
 § 114 Absperrung des Schadenplatzes*
 1
-Der Schadenplatz ist im Interesse des ungestörten Einsatzes gegen das Zudrängen des Publikums und zur Verhütung von Schäden an Kulturen und
-Anlagen abzusperren.*
+Der Schadenplatz ist im Interesse des ungestörten Einsatzes gegen das
+Zudrängen des Publikums und zur Verhütung von Schäden an Kulturen
+und Anlagen abzusperren.*
 2
 Die Feuerwehr hat nötigenfalls den Verkehr im Interesse des Einsatzes
 und der Sicherheit der Verkehrsteilnehmer zu beschränken oder umzuleiten.*
-3
+22
+
+618.112
 Nichtbefolgung der Weisungen und Anordnungen der Feuerwehrorgane
 sind gemäss den Strafbestimmungen des Feuerwehrreglementes dem Friedensrichter anzuzeigen.
+3
+
 § 115* Rapporte
 1
 Über jeden Einsatz und seine Anordnungen hat der Feuerwehrkommandant dem Feuerwehrinspektor schriftlich Rapport zu erstatten. Von grösseren Ereignissen ist dem Rapport eine Einsatzskizze beizulegen.
 § 116* Betreten des Schadenplatzes; Änderungen am Ereignisort
-1
-Für Privatpersonen ist das Betreten des Schadenplatzes verboten. Funktionären der Gebäudeversicherung, der Polizei und allfälligen anderen
-Behörden ist der Zutritt unter Einhaltung der nötigen Sicherheitsvorschriften zu ermöglichen.
+Für Privatpersonen ist das Betreten des Schadenplatzes verboten. Funktionären der Gebäudeversicherung, der Polizei und allfälligen anderen Behörden ist der Zutritt unter Einhaltung der nötigen Sicherheitsvorschriften
+zu ermöglichen.
 2
 Hauseigentümern und Privatpersonen ist es untersagt, nach beendetem
 Einsatz am Ereignisort irgendwelche Änderungen vorzunehmen, bevor die
 Untersuchung der Schadenursache und Abschätzung des Schadens stattgefunden haben.
+1
 
 7. Reglement über den Elementarschadenfonds
 § 117 Schadenermittlung G § 88
 1
 Die Elementarschäden und die Vergütungen aus dem Elementarschadenfonds sind nach den Richtlinien über die Beitragsvoraussetzungen und das
 Verfahren bei Schadenfällen des Schweizerischen Fonds für Hilfe bei nicht
-versicherbaren Elementarschäden (Ausgabe 1999 1) zu ermitteln, soweit das
+versicherbaren Elementarschäden (Ausgabe 19991) zu ermitteln, soweit das
 Gebäudeversicherungsgesetz und dieses Reglement nicht Ausnahmen vorsehen.
 § 118 Verfahren G § 87
 1
 Für den Schweizerischen und den Kantonalen Fonds wird nur ein Verfahren durchgeführt.
+2
+Die Schadenermittlung ist Sache der Solothurnischen Gebäudeversicherung und wird von den Schätzungspräsidenten vollzogen. Diese Regelung
+gilt auch für Fälle, in denen ein Anspruch nur gegenüber dem Schweizerischen Fonds geltend gemacht werden kann.
+§ 119 Meldefrist G § 87
+Die Schadenmeldungen sind innert 3 Monaten nach Schadeneintritt bei
+der Gebäudeversicherung in Solothurn einzureichen. Auf Gesuch hin kann
+die Frist von der Direktion verlängert werden. Meldeformulare sind bei der
+Gebäudeversicherung zu beziehen.
+
+1
 
 1)
 
 Zu beziehen beim Schweizerischen Elementarschädenfonds, Mühlemattstrasse
 55, 3000 Bern 14.
 
-25
+23
 
 618.112
-2
-
-Die Schadenermittlung ist Sache der Solothurnischen Gebäudeversicherung und wird von den Schätzungspräsidenten vollzogen. Diese Regelung
-gilt auch für Fälle, in denen ein Anspruch nur gegenüber dem Schweizerischen Fonds geltend gemacht werden kann.
-§ 119 Meldefrist G § 87
-1
-Die Schadenmeldungen sind innert 3 Monaten nach Schadeneintritt bei
-der Gebäudeversicherung in Solothurn einzureichen. Auf Gesuch hin kann
-die Frist von der Direktion verlängert werden. Meldeformulare sind bei der
-Gebäudeversicherung zu beziehen.
 § 120
 
 Anschluss an Beitragsfestsetzung des Schweizerischen Fonds
 G § 88
 1
-Vor der Festsetzung des kantonalen Beitrages durch die Direktion der Gebäudeversicherung ist der Entscheid des Schweizerischen Fonds für die
+Vor der Festsetzung des kantonalen Beitrages durch die Direktion der
+Gebäudeversicherung ist der Entscheid des Schweizerischen Fonds für die
 Höhe der Beiträge abzuwarten.*
 2
 In Fällen, in denen kein Anspruch auf Beiträge aus dem Schweizerischen
 Fonds besteht, ist das kantonale Verfahren ohne Verzug durchzuführen.
 § 121* Selbstbehalte und minimaler Schaden G § 84
+Die Selbstbehalte und der minimale Schadenbetrag sind in den Richtlinien über die Beitragsvoraussetzungen und das Verfahren bei Schadenfällen des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden festgelegt.
+
 1
-Die Selbstbehalte und der minimale Schadenbetrag sind in den Richtlinien über die Beitragsvoraussetzungen und das Verfahren bei Schadenfällen
-des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden festgelegt.
+
 § 122 Beitragshöhe G § 84
-1
-Aus dem Kantonalen Elementarschadenfonds werden 20% des nach § 121
-berechneten anrechenbaren Schadens vergütet.
+Aus dem Kantonalen Elementarschadenfonds werden 20% des nach
+§ 121 berechneten anrechenbaren Schadens vergütet.
 2
 Leistet der Schweizerische Fonds keinen Beitrag, so erhöht sich die Vergütung auf 40%. Ist die Summe des schweizerischen und kantonalen Beitrages kleiner als diese 40%, so wird der kantonale Beitrag ebenfalls entsprechend erhöht.
 3
 Wo besondere Verhältnisse es rechtfertigen, kann die Verwaltungskommission der Gebäudeversicherung von den ordentlichen Beitragsansätzen
 abweichen.
+1
+
 § 123 Voraussetzungen für die Auszahlung
 1
 Die Direktion der Gebäudeversicherung zahlt die Beiträge dem Geschädigten erst aus, wenn die angeordneten Räumungs-, Wiederherstellungsoder Sicherungsarbeiten ausgeführt sind. Nötigenfalls sorgt die Direktion
@@ -1438,29 +1423,29 @@ Die Direktion der Gebäudeversicherung kann Vorschüsse auf den zu erwartenden B
 1
 Zu Unrecht erwirkte Beiträge sind zurückzuerstatten.
 
-26
-
-618.112
-
 8. Übergangs- und Schlussbestimmungen
 8.1. Übergangsbestimmungen
-
 § 125 Hängige Beitragsgesuche
 1
 Die bei Inkrafttreten dieser Verordnung hängigen Beitragsgesuche werden nach altem Recht behandelt. Die Beitragszusicherung verfällt nach
 zwei Jahren.
-2
+24
+
+618.112
 Für Gemeinden, deren Finanzausgleichsindex noch nicht berechnet werden konnte, gilt weiterhin die Schlüsselzahl des Finanzausgleiches.
+2
+
 § 126 Hängige Baugesuche
 1
 Die bei Inkrafttreten dieser Verordnung nicht bewilligten Baugesuche
 gemäss § 40 Absätze 1 und 2 sind der Gebäudeversicherung zur Prüfung
 zuzustellen.
 § 127 Anpassung der Feuerwehrreglemente G § 94
-1
 Bei Widersprüchen zwischen den Feuerwehrreglementen der Gemeinden
 und den neuen gesetzlichen Bestimmungen gelten bis zum Erlass von Reglementsänderungen die gesetzlichen Bestimmungen und die Vorschriften
 der Vollzugsverordnung.
+
+1
 
 8.2. Schlussbestimmungen
 § 128 Aufgehobene und geänderte Erlasse
@@ -1476,8 +1461,9 @@ der Regierungsratsbeschluss vom 28. November 1930 über die Erhöhung der Lösch
 Der Titel des Anhangs der Vollzugsverordnung betreffend die Abgrenzung von Gebäude und Mobiliar3) lautet neu: Anhang zur Vollzugsverordnung vom 13. Januar 1987 zum Gesetz über die Gebäudeversicherung,
 Brandverhütung, Feuerwehr und Elementarschadenhilfe.
 § 129 Inkrafttreten
-1
 Diese Verordnung tritt rückwirkend am 1. Januar 1987 in Kraft.
+
+1
 
 1)
 2)
@@ -1487,7 +1473,7 @@ GS 85,1005.
 GS 71, 480.
 GS 85,1033.
 
-27
+25
 
 618.112
 * Änderungstabelle - Nach Beschluss
@@ -1644,7 +1630,7 @@ Element
 § 65
 § 66
 
-28
+26
 
 Änderung
 geändert
@@ -1928,7 +1914,7 @@ totalrevidiert
 GS Fundstelle
 -
 
-29
+27
 
 618.112
 Beschluss
@@ -2096,7 +2082,7 @@ Element
 § 50 Abs. 1, l)
 § 50 Abs. 1, m)
 
-30
+28
 
 Änderung
 geändert
@@ -2194,6 +2180,13 @@ Beschluss
 24.02.2015
 24.02.2015
 24.02.2015
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
 
 Inkrafttreten
 01.01.2015
@@ -2206,6 +2199,13 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 § 50 Abs. 1, n)
@@ -2218,6 +2218,124 @@ Element
 § 50 Abs. 2
 § 51
 § 51bis
+§ 2 Abs. 1, a)
+§ 2 Abs. 1, g)
+§ 4 Abs. 1, b)
+§ 22 Abs. 1
+§ 25 Abs. 1bis
+§ 26
+§ 26bis
+
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+§ 26bis Abs. 1
+§ 30
+§ 37 Abs. 1
+§ 39 Abs. 1, c)
+§ 41 Abs. 3
+§ 41 Abs. 4
+§ 43 Abs. 1bis
+§ 55 Abs. 3
+§ 61 Abs. 1
+§ 61 Abs. 3
+Titel 5.7.
+§ 72
+§ 73
+§ 73bis
+§ 74
+§ 75
+§ 76
+§ 77
+§ 78
+§ 79
+§ 80
+§ 81
+§ 82
+§ 82bis
+§ 82ter
+§ 83
+§ 84
+§ 85
+§ 86
+§ 87 Abs. 2
+§ 93bis
+§ 97
+§ 103 Abs. 3
+§ 104 Abs. 1
+§ 107 Abs. 1, c)
+§ 109 Abs. 2
 
 Änderung
 aufgehoben
@@ -2230,6 +2348,50 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2015, 8
@@ -2242,8 +2404,79 @@ GS 2015, 8
 GS 2015, 8
 GS 2015, 8
 GS 2015, 8
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
 
-31
+29
+
+618.112
+Beschluss
+27.10.2020
+27.10.2020
+27.10.2020
+
+30
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+§ 109 Abs. 3
+§ 109 Abs. 5
+§ 109 Abs. 6
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
 
 618.112
 * Änderungstabelle - Nach Artikel
@@ -2251,11 +2484,14 @@ Element
 §1
 § 1 Abs. 3
 § 2 Abs. 1, a)
+§ 2 Abs. 1, a)
+§ 2 Abs. 1, g)
 § 2 Abs. 1, g)
 § 2 Abs. 1, h)
 § 2 Abs. 1, l)
 §3
 §4
+§ 4 Abs. 1, b)
 §5
 §6
 § 6bis
@@ -2266,11 +2502,14 @@ Beschluss
 08.04.1997
 23.09.2002
 25.09.2007
+27.10.2020
 25.09.2007
+27.10.2020
 18.10.1994
 05.12.1995
 25.09.2007
 25.09.2007
+27.10.2020
 25.09.2007
 25.09.2007
 25.09.2007
@@ -2281,11 +2520,14 @@ Inkrafttreten
 01.08.1997
 01.01.2003
 01.01.2008
+01.01.2021
 01.01.2008
+01.01.2021
 01.01.1995
 01.01.1996
 01.01.2008
 01.01.2008
+01.01.2021
 01.01.2008
 01.01.2008
 01.01.2008
@@ -2299,34 +2541,14 @@ Inkrafttreten
 § 16bis
 § 18 Abs. 1
 § 19 Abs. 1, b)
+§ 22 Abs. 1
 § 23 Abs. 1
 § 25
+§ 25 Abs. 1bis
+§ 26
 § 26 Abs. 2
 § 26bis
-§ 26ter
-§ 26quater
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 28 Abs. 1, a)
-§ 28 Abs. 1, g)
-§ 32 Abs. 2
-§ 32 Abs. 3
-§ 34
-§ 36 Abs. 3
-§ 39 Abs. 1, a)
-§ 39 Abs. 1, b)
-§ 39 Abs. 1, c)
-§ 40 Abs. 1, b)
-§ 40 Abs. 1, b)
-§ 40 Abs. 1, c)
-§ 40 Abs. 1, c),
-1.
-§ 40 Abs. 1, c),
-2.
-§ 40 Abs. 1, c),
-3.
-§ 40 Abs. 1, e)
-§ 40 Abs. 1, f)
+§ 26bis
 
 25.09.2007
 11.12.2000
@@ -2335,32 +2557,14 @@ Inkrafttreten
 05.12.1995
 05.12.1995
 25.09.2007
+27.10.2020
 09.11.1999
 05.12.1995
+27.10.2020
+27.10.2020
 25.09.2007
 02.03.1993
-05.12.1995
-25.09.2007
-25.09.2007
-25.09.2007
-10.08.1993
-15.06.1999
-25.09.2007
-25.09.2007
-28.09.1993
-25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
-24.02.2015
-24.02.2015
-24.02.2015
-
-32
-
-GS Fundstelle
--
+27.10.2020
 
 01.01.2008
 01.01.2001
@@ -2369,27 +2573,65 @@ GS Fundstelle
 01.01.1996
 01.01.1996
 01.01.2008
+01.01.2021
 01.03.2000
 01.01.1996
+01.01.2021
+01.01.2021
 01.01.2008
 01.07.1993
+01.01.2021
+
+§ 26bis Abs. 1
+§ 26ter
+§ 26quater
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 28 Abs. 1, a)
+§ 28 Abs. 1, g)
+§ 30
+§ 32 Abs. 2
+§ 32 Abs. 3
+§ 34
+§ 36 Abs. 3
+§ 37 Abs. 1
+§ 39 Abs. 1, a)
+§ 39 Abs. 1, b)
+§ 39 Abs. 1, c)
+
+27.10.2020
+05.12.1995
+25.09.2007
+25.09.2007
+25.09.2007
+10.08.1993
+15.06.1999
+27.10.2020
+25.09.2007
+25.09.2007
+28.09.1993
+25.09.2007
+27.10.2020
+25.09.2007
+25.09.2007
+25.09.2007
+
+01.01.2021
 01.01.1996
 01.01.2008
 01.01.2008
 01.01.2008
 01.04.1994
 01.09.1999
+01.01.2021
 01.01.2008
 01.01.2008
 01.01.1994
 01.01.2008
+01.01.2021
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2015
-01.01.2015
-01.01.2015
 
 Änderung
 totalrevidiert
@@ -2397,9 +2639,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 totalrevidiert
 totalrevidiert
+aufgehoben
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -2414,67 +2659,69 @@ eingefügt
 geändert
 geändert
 geändert
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
 geändert
 totalrevidiert
+eingefügt
+aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+Sachüberschrift
 geändert
 geändert
 eingefügt
-
-24.02.2015
-
-01.01.2015
-
-eingefügt
-
-GS 2015, 8
-
-24.02.2015
-
-01.01.2015
-
-eingefügt
-
-GS 2015, 8
-
-24.02.2015
-25.09.2007
-
-01.01.2015
-01.01.2008
-
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
 geändert
 geändert
 
-GS 2015, 8
+GS Fundstelle
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
 -
 
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
+31
 
 618.112
 Element
+§ 39 Abs. 1, c)
+§ 40 Abs. 1, b)
+§ 40 Abs. 1, b)
+§ 40 Abs. 1, c)
+§ 40 Abs. 1, c),
+1.
+§ 40 Abs. 1, c),
+2.
+§ 40 Abs. 1, c),
+3.
+§ 40 Abs. 1, e)
+§ 40 Abs. 1, f)
 § 40 Abs. 1, f)
 § 40 Abs. 2
 § 41
 § 41 Abs. 3
+§ 41 Abs. 3
+§ 41 Abs. 4
 § 41 Abs. 4
 § 42
+§ 43 Abs. 1bis
 § 46 Abs. 3, f)
 § 46 Abs. 3, q)
 § 48 Abs. 2
@@ -2507,12 +2754,223 @@ Element
 § 50 Abs. 2
 § 51
 § 51
+
+32
+
+Beschluss
+27.10.2020
+25.09.2007
+24.02.2015
+24.02.2015
+24.02.2015
+
+Inkrafttreten
+01.01.2021
+01.01.2008
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2020, 66
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+
+24.02.2015
+
+01.01.2015
+
+eingefügt
+
+GS 2015, 8
+
+24.02.2015
+
+01.01.2015
+
+eingefügt
+
+GS 2015, 8
+
+24.02.2015
+25.09.2007
+24.02.2015
+25.09.2007
+01.04.2003
+25.09.2007
+27.10.2020
+25.09.2007
+27.10.2020
+25.09.2007
+27.10.2020
+25.09.2007
+25.09.2007
+24.02.2015
+25.09.2007
+30.11.2004
+24.02.2015
+25.09.2007
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+25.09.2007
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+24.02.2015
+25.09.2007
+24.02.2015
+24.02.2015
+25.09.2007
+24.02.2015
+
+01.01.2015
+01.01.2008
+01.01.2015
+01.01.2008
+01.07.2003
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2008
+01.01.2015
+01.01.2008
+01.04.2005
+01.01.2015
+01.01.2008
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2008
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2008
+01.01.2015
+01.01.2015
+01.01.2008
+01.01.2015
+
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+aufgehoben
+geändert
+geändert
+totalrevidiert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+totalrevidiert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+
+GS 2015, 8
+GS 2015, 8
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+GS 2015, 8
+
+618.112
+Element
 § 51bis
 § 51bis
 § 52
 § 53
 § 54
 § 55 Abs. 1
+§ 55 Abs. 3
 § 55 Abs. 3
 § 56
 § 56 Abs. 1
@@ -2522,209 +2980,9 @@ Element
 § 59
 § 60
 § 61
+§ 61 Abs. 1
+§ 61 Abs. 3
 § 62
-
-Beschluss
-24.02.2015
-25.09.2007
-01.04.2003
-25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
-24.02.2015
-25.09.2007
-30.11.2004
-24.02.2015
-25.09.2007
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-25.09.2007
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-24.02.2015
-25.09.2007
-24.02.2015
-24.02.2015
-25.09.2007
-24.02.2015
-25.09.2007
-24.02.2015
-25.09.2007
-25.09.2007
-25.09.2007
-28.03.1995
-25.09.2007
-28.03.1995
-25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
-19.04.2005
-19.04.2005
-19.04.2005
-19.04.2005
-
-Inkrafttreten
-01.01.2015
-01.01.2008
-01.07.2003
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2015
-01.01.2008
-01.04.2005
-01.01.2015
-01.01.2008
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2008
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2008
-01.01.2015
-01.01.2015
-01.01.2008
-01.01.2015
-01.01.2008
-01.01.2015
-01.01.2008
-01.01.2008
-01.01.2008
-01.07.1995
-01.01.2008
-01.07.1995
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-
-Änderung
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-aufgehoben
-geändert
-totalrevidiert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-
-GS Fundstelle
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
-GS 2015, 8
--
-
-33
-
-618.112
-Element
 § 63
 § 64
 § 65
@@ -2734,9 +2992,30 @@ Element
 § 69
 § 70
 § 71
+Titel 5.7.
+§ 72
 § 73
 
 Beschluss
+25.09.2007
+24.02.2015
+25.09.2007
+25.09.2007
+25.09.2007
+28.03.1995
+25.09.2007
+27.10.2020
+28.03.1995
+25.09.2007
+25.09.2007
+25.09.2007
+25.09.2007
+19.04.2005
+19.04.2005
+19.04.2005
+27.10.2020
+27.10.2020
+19.04.2005
 19.04.2005
 19.04.2005
 19.04.2005
@@ -2746,9 +3025,30 @@ Beschluss
 19.04.2005
 19.04.2005
 02.11.1998
+27.10.2020
+27.10.2020
 01.04.2003
 
 Inkrafttreten
+01.01.2008
+01.01.2015
+01.01.2008
+01.01.2008
+01.01.2008
+01.07.1995
+01.01.2008
+01.01.2021
+01.07.1995
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2021
+01.01.2021
+01.01.2006
 01.01.2006
 01.01.2006
 01.01.2006
@@ -2758,51 +3058,179 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.1999
+01.01.2021
+01.01.2021
 01.07.2003
 
+§ 73
 § 73 Abs. 1
 § 73 Abs. 3
 § 73bis
+§ 73bis
+§ 74
+§ 75
 § 75 Abs. 1
 § 75 Abs. 2
+§ 76
 § 76 Abs. 1
+§ 77
 § 77bis
 § 78
 
+27.10.2020
 26.09.1995
 01.04.2003
 26.09.1995
+27.10.2020
+27.10.2020
+27.10.2020
 25.09.2007
 23.09.2002
+27.10.2020
 26.09.1995
+27.10.2020
 01.04.2003
 01.04.2003
 
+01.01.2021
 01.01.1996
 01.07.2003
 01.01.1996
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2008
 01.01.2003
+01.01.2021
 01.01.1996
+01.01.2021
 01.07.2003
 01.07.2003
 
+§ 78
 § 78 Abs. 1
 § 78 Abs. 2
 § 78 Abs. 4
 § 79
+§ 79
+§ 80
+
+27.10.2020
+01.04.2003
+02.11.1998
+25.09.2007
+01.04.2003
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.07.2003
+01.01.1999
+01.01.2008
+01.07.2003
+01.01.2021
+01.01.2021
+
+Änderung
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+eingefügt
+aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2015, 8
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+
+33
+
+618.112
+Element
+§ 81
 § 81
 § 82
+§ 82
+§ 82bis
 § 82bis
 § 82ter
+§ 82ter
+§ 83
+§ 84
 § 84
 § 85
+§ 85
+§ 86
 § 87 Abs. 1
+§ 87 Abs. 2
 § 88
 § 91
+§ 93bis
 § 94 Abs. 1
 § 95
 § 96 Abs. 2
+§ 97
 § 97
 § 98
 § 100 Abs. 1
@@ -2812,32 +3240,50 @@ Inkrafttreten
 § 102 Abs. 2
 § 102 Abs. 3
 § 103 Abs. 3
+§ 103 Abs. 3
 § 104
+§ 104 Abs. 1
 § 106
 § 107 Abs. 1, a)
 § 107 Abs. 1, b)
+§ 107 Abs. 1, c)
 § 107bis
 § 108 Abs. 1
 § 108 Abs. 3
 § 109
+§ 109 Abs. 2
+§ 109 Abs. 3
+§ 109 Abs. 5
+§ 109 Abs. 6
+§ 111
+§ 112
+§ 114
 
-01.04.2003
+Beschluss
+25.09.2007
+27.10.2020
 02.11.1998
-25.09.2007
-01.04.2003
-25.09.2007
+27.10.2020
 02.11.1998
+27.10.2020
 02.11.1998
-02.11.1998
+27.10.2020
+27.10.2020
+25.09.2007
+27.10.2020
+25.09.2007
+27.10.2020
+27.10.2020
+25.09.2007
+27.10.2020
+25.09.2007
+25.09.2007
+27.10.2020
 25.09.2007
 25.09.2007
 25.09.2007
 25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
+27.10.2020
 25.09.2007
 25.01.1999
 25.09.2007
@@ -2846,32 +3292,50 @@ Inkrafttreten
 28.09.1993
 30.11.2004
 25.09.2007
+27.10.2020
 25.09.2007
+27.10.2020
 25.01.1999
 25.09.2007
 26.09.1995
+27.10.2020
 25.09.2007
+25.09.2007
+25.09.2007
+25.09.2007
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
 25.09.2007
 25.09.2007
 25.09.2007
 
-01.07.2003
+Inkrafttreten
+01.01.2008
+01.01.2021
 01.01.1999
-01.01.2008
-01.07.2003
-01.01.2008
+01.01.2021
 01.01.1999
+01.01.2021
 01.01.1999
-01.01.1999
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2008
+01.01.2021
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
+01.01.2021
 01.01.2008
 01.03.1999
 01.01.2008
@@ -2880,82 +3344,121 @@ Inkrafttreten
 01.01.1994
 01.04.2005
 01.01.2008
+01.01.2021
 01.01.2008
+01.01.2021
 01.03.1999
 01.01.2008
 01.01.1996
+01.01.2021
 01.01.2008
 01.01.2008
+01.01.2008
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2008
+01.01.2008
+
+§ 114 Abs. 1
+§ 114 Abs. 2
+
+25.09.2007
+25.09.2007
+
 01.01.2008
 01.01.2008
 
 34
 
 Änderung
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
 aufgehoben
 aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
 aufgehoben
 aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+eingefügt
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+totalrevidiert
+geändert
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
 Sachüberschrift
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-totalrevidiert
 
 GS Fundstelle
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
+GS 2020, 66
 -
 
 618.112
 Element
-§ 111
-§ 112
-§ 114
+§ 115
+§ 116
+§ 120 Abs. 1
+§ 121
 
 Beschluss
+25.09.2007
 25.09.2007
 25.09.2007
 25.09.2007
@@ -2964,35 +3467,9 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
-
-§ 114 Abs. 1
-§ 114 Abs. 2
-§ 115
-§ 116
-§ 120 Abs. 1
-§ 121
-
-25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
-25.09.2007
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
 01.01.2008
 
 Änderung
-totalrevidiert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
 totalrevidiert
 totalrevidiert
 geändert
