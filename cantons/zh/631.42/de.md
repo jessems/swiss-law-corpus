@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.42"
 title: "Verordnung über die Quellensteuer für natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/631.42-087.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/631.42-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22054"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,13 +22,20 @@ Der Regierungsrat beschliesst:
 
 Im Ausland wohnhafte Künstler, wie Bühnen-, Film-, Rundfunk- oder Fernsehkünstler, Musiker und Artisten, sowie Sportler und Referenten unterliegen für Einkünfte aus ihrer im Kanton ausgeübten persönlichen Tätigkeit einem Steuerabzug an der Quelle.
 
-###### § 2 2. Steuerbare Einkünfte
+###### § 2[^2] 2. Steuerbare Einkünfte
 
-<sup>1</sup> Als steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten. Dazu gehören auch Einkünfte und Entschädigungen, die nicht dem Künstler, Sportler oder Referenten selber, sondern einem Dritten zufliessen, der seine Tätigkeit organisiert hat.
+<sup>1</sup> Als Tageseinkünfte von im Ausland wohnhaften Künstlern, Sportlern und Referenten gelten alle Einkünfte gemäss § 95 des Steuergesetzes vom 8. Juni 1997 (StG)[^3], geteilt durch die Anzahl Auftritts- und Probetage. Tageseinkünfte sind insbesondere:
+
+- a. die Bruttoeinkünfte einschliesslich aller Zulagen, Nebeneinkünfte und Naturalleistungen,
+- b. alle vom Veranstalter übernommenen Spesen, Kosten und Quellensteuern.
 
 <sup>2</sup> Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
-<sup>3</sup> Anstelle der tatsächlichen Gewinnungskosten kann ein Pauschalabzug von 20% der Bruttoeinkünfte geltend gemacht werden. Der Nachweis höherer Kosten bleibt vorbehalten.
+<sup>3</sup> Zu den Tageseinkünften gehören auch Vergütungen, die nicht der quellensteuerpflichtigen Person selber, sondern einem Dritten zufliessen.
+
+<sup>4</sup> Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu ermitteln, sind die durchschnittlichen Tageseinkünfte pro Kopf massgebend.
+
+<sup>5</sup> Als Gewinnungskosten gelten die Pauschalabzüge gemäss § 95 Abs. 3 StG. Die tatsächlichen Gewinnungskosten bleiben unberücksichtigt.
 
 ###### § 3 3. Steuerberechnung
 
@@ -38,10 +45,12 @@ Im Ausland wohnhafte Künstler, wie Bühnen-, Film-, Rundfunk- oder Fernsehküns
 
 ###### § 4 II. Organe juristischer Personen – 1. Quellensteuerpflicht
 
-Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung unterliegen einem Steuerabzug an der Quelle für Tantiemen, Sitzungsgelder, feste Entschädigungen und ähnliche Vergütungen, die ihnen ausgerichtet werden:
+<sup>1</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung unterliegen einem Steuerabzug an der Quelle für Tantiemen, Sitzungsgelder, feste Entschädigungen und ähnliche Vergütungen, die ihnen ausgerichtet werden:
 
 - a. von juristischen Personen mit Sitz oder tatsächlicher Verwaltung im Kanton,
 - b. von ausländischen Unternehmen, die im Kanton Betriebsstätten unterhalten, soweit diese Entschädigungen zulasten dieser Betriebsstätten ausgerichtet werden.
+
+<sup>2</sup> Zusätzliches Einkommen der quellensteuerpflichtigen Person aus unselbstständiger Erwerbstätigkeit ist gemäss § 94 StG quellensteuerpflichtig. Die Entschädigung für das Verwaltungsratsmandat wird bei der Bestimmung des auf dem zusätzlichen Einkommen anwendbaren Quellensteuersatzes nicht berücksichtigt.[^4]
 
 ###### § 5 2. Steuerbare Einkünfte
 
@@ -63,7 +72,7 @@ Als steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zul
 
 Als steuerbare Einkünfte gelten die Bruttoeinkünfte. Dazu gehören auch die Zinsen, die nicht dem Steuerpflichtigen selber, sondern einem Dritten zufliessen.
 
-###### § 9 3. Steuerberechnung
+###### § 9
 
 <sup>1</sup> Die Steuer beträgt 14% der steuerbaren Einkünfte.
 
@@ -86,12 +95,13 @@ Als steuerbare Einkünfte gelten die Bruttoeinkünfte.
 
 <sup>2</sup> Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte im Kalenderjahr eine von der Finanzdirektion festgelegte Limite unterschreiten.
 
-###### § 13 V. Arbeitnehmer
+###### § 13[^2] V. Arbeitnehmer
 
-Gemäss der Quellensteuerverordnung I[^2] werden besteuert:
+Gemäss der Quellensteuerverordnung I vom 2. Februar 1994[^5] werden besteuert:
 
 - a. Arbeitnehmer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die hier für kurze Dauer, als Grenzgänger oder Wochenaufenthalter oder als leitende Angestellte für einen Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erwerbstätig sind,
-- b. Arbeitnehmer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten.
+- b. Arbeitnehmer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten,
+- c. im Ausland ansässige Künstler, Sportler und Referenten, die für einen Arbeitgeber mit Sitz im Kanton für mindestens 30 Tage in unselbstständiger Stellung erwerbstätig sind.
 
 ###### § 14 VI. Bundessteuer
 
@@ -111,6 +121,10 @@ Der Steuerabzug erhöht sich um die entsprechenden Ansätze für die direkte Bun
 
 <sup>2</sup> Zur Kontrolle der Steuererhebung hat der Schuldner der steuerbaren Leistung dem Gemeindesteueramt sowie dem kantonalen Steueramt Einblick in alle Unterlagen zu gewähren und auf Verlangen mündlich oder schriftlich Auskunft zu erteilen.
 
+<sup>3</sup> Der Schuldner der steuerbaren Leistung reicht die Quellensteuerabrechnung innert 30 Tagen ab Fälligkeit der Leistung dem Gemeindesteueramt ein. Er kann innert dieser Frist eine Fristerstreckung verlangen. Für verspätet abgerechnete Quellensteuern können, unabhängig von gewährten Fristerstreckungen, Ausgleichszinsen berechnet werden.[^4]
+
+<sup>4</sup> Bei fehlerhafter Festlegung der quellensteuerpflichtigen Leistung oder fehlerhafter Anwendung des Quellensteuersatzes kann der Schuldner der steuerbaren Leistung dem Gemeindesteueramt bis spätestens Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres eine korrigierte Abrechnung übermitteln.[^4]
+
 ###### § 16 2. Unsicherer Wohnsitz bei Kapitalleistungen aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen der gebundenen Selbstvorsorge
 
 Kapitalleistungen aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen der gebundenen Selbstvorsorge sind auch dann um die Quellensteuer zu kürzen, wenn der Steuerpflichtige keine schlüssigen Angaben darüber macht, ob er seinen steuerrechtlichen Wohnsitz zum Zeitpunkt der Fälligkeit der Kapitalleistung in der Schweiz oder im Ausland hat. § 27 bleibt vorbehalten.
@@ -127,9 +141,9 @@ Kapitalleistungen aus Einrichtungen der beruflichen Vorsorge und aus anerkannten
 
 <sup>2</sup> Der mit der Organisation der Darbietung eines Künstlers, Sportlers oder Referenten im Kanton beauftragte Veranstalter haftet solidarisch für die Entrichtung der Quellensteuer.
 
-###### § 19 II. Pflichten des Steuerpflichtigen – 1. Im Allgemeinen
+###### § 19[^2] II. Pflichten der quellensteuerpflichtigen Person – 1. Im Allgemeinen
 
-Der Steuerpflichtige hat dem Gemeindesteueramt sowie dem Schuldner der steuerbaren Leistung über die für die Erhebung der Quellensteuern massgebenden Verhältnisse mündlich oder schriftlich Auskunft zu erteilen.
+Die quellensteuerpflichtige Person erteilt dem Gemeindesteueramt, dem kantonalen Steueramt und dem Schuldner der steuerbaren Leistung Auskunft über die für die Erhebung der Quellensteuern massgebenden Verhältnisse.
 
 ###### § 20 2. Direktbezug
 
@@ -141,25 +155,19 @@ Den Gemeindesteuerämtern obliegt in Zusammenarbeit mit dem kantonalen Steueramt
 
 # C. Erhebung der Quellensteuern im interkantonalen Verhältnis
 
-###### § 22 I. Ausserkantonale Steuerpflichtige
+###### § 22[^2] I. Ausserkantonale steuerpflichtige Personen
 
-Ist die der Quellensteuer unterliegende Person nicht im Kanton steuerpflichtig, überweist das Gemeindesteueramt die eingegangenen Steuerbeträge der Steuerbehörde des zur Besteuerung befugten Kantons.
+Das Gemeindesteueramt erstattet für nicht im Kanton steuerpflichtige Personen abgerechnete Quellensteuern dem Pflichtigen oder dem Schuldner der steuerbaren Leistung zinslos zurück oder überweist sie dem zur Besteuerung befugten Kanton.
 
-###### § 23 II. Ausserkantonale Schuldner der steuerbaren Leistung
+###### § 23[^2] II. Ausserkantonale Schuldner der steuerbaren Leistung
 
-<sup>1</sup> Steuerpflichtige mit ausserkantonalem Schuldner der steuerbaren Leistung unterliegen der Quellensteuer nach Massgabe dieser Verordnung.
-
-<sup>2</sup> Die vom ausserkantonalen Schuldner abgezogene und überwiesene Steuer wird an die nach Massgabe dieser Verordnung geschuldete Steuer angerechnet.
-
-<sup>3</sup> Dem Steuerpflichtigen werden zu viel bezogene Steuern zinslos zurückerstattet; zuwenig bezogene Steuern werden von diesem zinslos nachgefordert.
-
-<sup>4</sup> Nachbezug und Rückerstattung erfolgen durch das Gemeindesteueramt direkt beim Steuerpflichtigen.
+Ausserkantonale Schuldner der steuerbaren Leistung rechnen die Quellensteuern mit dem zuständigen Gemeindesteueramt ab.
 
 # D. Verfahren
 
 ###### § 24 I. Im Allgemeinen
 
-Die Vorschriften des Steuergesetzes[^3] und der Vollziehungsverordnung zum Steuergesetz[^4] über Verfahrensgrundsätze, Nachsteuer- und Rechtsmittelverfahren sowie Steuerstrafrecht finden auf die Erhebung der Quellensteuern sinngemäss Anwendung.
+Die Vorschriften des Steuergesetzes[^3] und der Vollziehungsverordnung zum Steuergesetz[^6] über Verfahrensgrundsätze, Nachsteuer- und Rechtsmittelverfahren sowie Steuerstrafrecht finden auf die Erhebung der Quellensteuern sinngemäss Anwendung.
 
 ###### § 25 II. Durchführung
 
@@ -176,11 +184,11 @@ Die Durchführung der Quellenbesteuerung obliegt dem Gemeindesteueramt in Zusamm
 
 <sup>3</sup> In Zweifelsfällen bezeichnet das kantonale Steueramt das zuständige Gemeindesteueramt.
 
-###### § 27[^5] IV. Entscheid
+###### § 27[^2] IV. Entscheid
 
-Ist der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, kann jeder von ihnen bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres vom kantonalen Steueramt einen Entscheid über Bestand und Umfang der Steuerpflicht verlangen.
+Verlangt die quellensteuerpflichtige Person oder der Schuldner der steuerbaren Leistung einen Entscheid gemäss § 144 Abs. 1 und 2 StG, ist der Antrag dem zuständigen Gemeindesteueramt einzureichen. Dieses leitet den Antrag mit den Akten an das kantonale Steueramt zum Entscheid weiter. Das kantonale Steueramt kann den Entscheid dem zuständigen Gemeindesteueramt übertragen.
 
-###### § 28[^5] V. Einsprache
+###### § 28[^7] V. Einsprache
 
 Gegen einen Entscheid über die Quellensteuer können der Steuerpflichtige, der Schuldner der steuerbaren Leistung oder die Gemeinde innert 30 Tagen nach Zustellung beim kantonalen Steueramt schriftlich Einsprache erheben.
 
@@ -198,15 +206,24 @@ Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügen
 
 <sup>2</sup> Das Gemeindesteueramt kann dem Steuerpflichtigen zu viel abgezogene und abgerechnete Quellensteuern auch direkt zurückerstatten oder ihm, wenn er weiterhin in der Gemeinde steuerpflichtig ist, den Betrag gutschreiben.
 
-###### § 32 2. Bei Kapitalleistungen aus Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge
+###### § 32[^2] 2. Bei Kapitalleistungen aus Einrichtungen der beruflichen Vorsorge oder anerkannten Formen der gebundenen Selbstvorsorge
 
-Weist ein Abkommen des Bundes zur Vermeidung der Doppelbesteuerung das Besteuerungsrecht an einer Kapitalleistung aus einer Einrichtung der beruflichen Vorsorge oder aus einer anerkannten Form der gebundenen Selbstvorsorge dem Wohnsitzstaat zu, wird die Steuer vom Gemeindesteueramt dem Steuerpflichtigen zurückerstattet, wenn er nachweist, dass die Kapitalleistung der zuständigen Steuerbehörde seines Wohnsitzstaates bekannt ist.
+<sup>1</sup> Weist ein Doppelbesteuerungsabkommen des Bundes das Besteuerungsrecht an einer Kapitalleistung aus einer Einrichtung der beruflichen Vorsorge oder aus einer anerkannten Form der gebundenen Selbstvorsorge dem Wohnsitzstaat zu, kann die quellensteuerpflichtige Person beim zuständigen Gemeindesteueramt eine Rückerstattung beantragen.
 
-###### § 33 IX. Bezugsprovision
+<sup>2</sup> Der Antrag auf Rückerstattung der Quellensteuer auf Kapitalleistungen aus Vorsorge wird gutgeheissen, wenn die quellensteuerpflichtige Person
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 3% des abgelieferten Steuerbetrages.[^6]
+- a. den Antrag innerhalb von drei Jahren seit Auszahlung beim zuständigen Gemeindesteueramt einreicht und
+- b. dem Antrag eine Bestätigung der zuständigen Steuerbehörde des ausländischen Wohnsitzstaates beilegt, wonach
+  - 1. diese von der Kapitalleistung Kenntnis hat oder, wenn dies vom Doppelbesteuerungsabkommen verlangt wird, die Kapitalleistung besteuert hat und
+  - 2. die quellensteuerpflichtige Person eine im Sinne des Doppelbesteuerungsabkommens des Bundes dort ansässige Person ist.
 
-<sup>2</sup> Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann das Gemeindesteueramt die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung eine Schätzung vorgenommen oder gemäss § 30 eine Nachforderung verfügt werden, entfällt die Bezugsprovision.[^5]
+<sup>3</sup> Lehnt das Gemeindesteueramt die Rückerstattung ab, kann innert 30 Tagen ab Mitteilung eine Verfügung über Bestand und Umfang der Quellensteuerpflicht beantragt werden. Der Antrag ist dem zuständigen Gemeindesteueramt einzureichen. Dieses leitet den Antrag samt Akten zum Entscheid an das kantonale Steueramt weiter. Das kantonale Steueramt kann den Entscheid dem zuständigen Gemeindesteueramt übertragen.
+
+###### § 33[^2] IX. Bezugsprovision
+
+<sup>1</sup> Die Finanzdirektion setzt die Bezugsprovision fest.
+
+<sup>2</sup> Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann die Bezugsprovision gekürzt oder gestrichen werden. Muss mangels Einreichung einer Quellensteuerabrechnung eine Ermessenseinschätzung vorgenommen werden, entfällt die Bezugsprovision.
 
 # E. Steuerbezug
 
@@ -226,17 +243,19 @@ Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, Überweisung,
 
 Der Steuerbetrag ist innert 30 Tagen nach Beginn des auf die Fälligkeit folgenden Monats vom Schuldner der steuerbaren Leistung dem Gemeindesteueramt zu überweisen.
 
-###### § 38 V. Verzugszinsen
+###### § 38[^2] V. Ausgleichs- und Verzugszinsen
 
-<sup>1</sup> Für verspätet entrichtete Steuern werden Verzugszinsen berechnet.
+<sup>1</sup> Für verspätet abgerechnete Quellensteuern können Ausgleichszinsen und für verspätet bezahlte Quellensteuern Verzugszinsen berechnet werden.
 
-<sup>2</sup> Der Zinsenlauf beginnt mit Ablauf der Zahlungsfrist.
+<sup>2</sup> Der Regierungsrat legt den Ausgleichs- und den Verzugszins gemäss § 176 StG fest.
 
 # F. Aufteilung des Steuerertrags
 
-###### § 39 I. Aufteilung zwischen Bund, Kanton und Gemeinde
+###### § 39[^2] I. Aufteilung zwischen Bund, Kanton und Gemeinde
 
-Der Steuerbetrag fällt nach Abzug des Anteils für die direkte Bundessteuer zu zwei Fünfteln an den Kanton und zu drei Fünfteln an die politische Gemeinde.
+<sup>1</sup> Die Gemeinden führen die Quellensteuerbuchhaltung nach den massgebenden Bestimmungen der Rechnungslegungsverordnung vom 29. August 2007[^8].
+
+<sup>2</sup> Der Steuerbetrag fällt nach Abzug des Anteils für die direkte Bundessteuer zu zwei Fünfteln an den Kanton und zu drei Fünfteln an die politische Gemeinde.
 
 ###### § 40 II. Abrechnung durch das Gemeindesteueramt
 
@@ -250,12 +269,14 @@ Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem 31. D
 
 ###### § 42 II. Inkrafttreten
 
-Die Verordnung tritt nach Genehmigung[^7] durch den Kantonsrat am 1. Januar 1995 in Kraft.
+Die Verordnung tritt nach Genehmigung[^9] durch den Kantonsrat am 1. Januar 1995 in Kraft.
 
 [^1]: OS 52, 769.
-[^2]: LS 631.41.
+[^2]: Fassung gemäss RRB vom 21. Oktober 2020 (OS 75, 616; ABl 2020-10-30). In Kraft seit 1. Januar 2021.
 [^3]: LS 631.1.
-[^4]: LS 631.11.
-[^5]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 467; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^6]: Fassung gemäss RRB vom 2. Juli 2014 (OS 69, 336; ABl 2014-07-11). In Kraft seit 1. Januar 2015.
-[^7]: Genehmigt am 4. Juli 1994.
+[^4]: Eingefügt durch RRB vom 21. Oktober 2020 (OS 75, 616; ABl 2020-10-30). In Kraft seit 1. Januar 2021.
+[^5]: LS 631.41.
+[^6]: LS 631.11.
+[^7]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 467; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^8]: LS 611.1.
+[^9]: Genehmigt am 4. Juli 1994.
