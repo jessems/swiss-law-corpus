@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.900"
 title: "Gesetz über die Psychiatrischen Dienste Graubünden"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45658/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/244974/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 500.900
 
 Legge sui Servizi psichiatrici dei Grigioni
-del 23 ottobre 2012 (stato 1 gennaio 2018)
+del 23 ottobre 2012 (stato 1 gennaio 2021)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 87 della Costituzione cantonale2),
 visto il messaggio del Governo del 3 luglio 20123),
 decide:
@@ -36,10 +36,9 @@ I Servizi psichiatrici dei Grigioni garantiscono un'assistenza psichiatrica sicu
 Cantone, a livello stazionario e, in via complementare, a livello ambulatoriale, con
 pari opportunità di accedere alle prestazioni. *
 2
-A questo scopo gestiscono cliniche psichiatriche, posti abitativi, lavorativi e in
-strutture diurne protetti per persone con disabilità psichica e forniscono un servizio
-di consulenza destinato agli ospedali pubblici del Cantone.
-
+A questo scopo gestiscono cliniche psichiatriche, una scuola all'interno della clinica, posti abitativi, lavorativi e in strutture diurne protetti per persone con disabilità
+psichica e forniscono un servizio di consulenza destinato agli ospedali pubblici del
+Cantone. *
 1)
 2)
 3)
@@ -182,7 +181,7 @@ compensi per servizi;
 b)
 contributi degli assicuratori malattia e dei Cantoni conformemente alla legislazione in materia di assicurazione malattia e di cura degli ammalati;
 c)
-contributi dei Cantoni e partecipazione ai costi delle persone assistite, confor memente alla legislazione in materia di integrazione dei disabili;
+contributi dei Cantoni e partecipazione ai costi delle persone assistite, conformemente alla legislazione in materia di integrazione dei disabili;
 d)
 contributi del Cantone in qualità di ente responsabile dei Servizi psichiatrici
 dei Grigioni;
@@ -214,7 +213,7 @@ Al capitale di dotazione vanno applicati interessi conformi al mercato.
 Art. 15
 Riserve
 1
-Gli utili annuali vanno attribuiti alle riserve quale copertura per perdite future e uti lizzati a destinazione vincolata per il settore dal quale sono stati generati.
+Gli utili annuali vanno attribuiti alle riserve quale copertura per perdite future e utilizzati a destinazione vincolata per il settore dal quale sono stati generati.
 
 5. Rapporti giuridici
 Art. 16
@@ -235,8 +234,7 @@ centri abitativi e occupazionali Montalin e Rothenbrunnen, nonché dei laborator
 protetti di Coira e Rothenbrunnen necessari per adempiere il mandato loro conferito.
 Il diritto di superficie viene costituito per la durata di 50 anni. Esso può essere prolungato dalle parti contraenti. Il diritto di superficie non va sottoposto a interessi.
 2
-Esso trasferisce in proprietà condizionata ai Servizi psichiatrici, senza diritto a in dennizzo, tutti gli edifici e gli impianti che si trovano sui fondi conformemente al
-capoverso 1 sotto forma di conferimento in natura.
+Esso trasferisce in proprietà condizionata ai Servizi psichiatrici, senza diritto a indennizzo, tutti gli edifici e gli impianti che si trovano sui fondi conformemente al capoverso 1 sotto forma di conferimento in natura.
 3
 Il Governo disciplina contrattualmente con i Servizi psichiatrici dei Grigioni le
 condizioni quadro del diritto di superficie e dell'utilizzo, nonché della manutenzione
@@ -250,12 +248,12 @@ psichici del Cantone dei Grigioni del 10 giugno 2001.
 Art. 19
 Referendum, entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 1).
+La presente legge è soggetta a referendum facoltativo4).
 2
-Il Governo stabilisce la data dell'entrata in vigore 2) della presente legge.
+Il Governo stabilisce la data dell'entrata in vigore5) della presente legge.
 
-1)
-2)
+4)
+5)
 
 Il termine di referendum è scaduto inutilizzato il 30 gennaio 2013
 Posta in vigore con DG dell'11 febbraio 2013 con effetto retroattivo al 1° gennaio 2013
@@ -268,23 +266,28 @@ Tabella modifiche - Secondo decisione
 Decisione
 23.10.2012
 30.08.2017
+26.08.2020
 
 6
 
 Entrata in vigore
 01.01.2013
 01.01.2018
+01.01.2021
 
 Elemento
 atto normativo
 Art. 3 cpv. 1
+Art. 3 cpv. 2
 
 Cambiamento
 prima versione
 modifica
+modifica
 
 Rimando AGS
 2017-050
+2020-060
 
 500.900
 
@@ -292,20 +295,25 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 3 cpv. 1
+Art. 3 cpv. 2
 
 Decisione
 23.10.2012
 30.08.2017
+26.08.2020
 
 Entrata in vigore
 01.01.2013
 01.01.2018
+01.01.2021
 
 Cambiamento
 prima versione
 modifica
+modifica
 
 Rimando AGS
 2017-050
+2020-060
 
 7
