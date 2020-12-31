@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.115"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Fonds"
 lang: "de"
-version: "2020-04-20"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/2843/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/2943/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/400"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Verwendung der Mittel des Swisslos-Fonds \*
 
 (Swisslos-Fonds-Verordnung, SLFV)
 
-Vom 13.09.1999 (Stand 20.04.2020)
+Vom 13.09.1999 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 33 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^1], \*
+gestützt auf § 3 Abs. 3 des Geldspielgesetzes des Kantons Aargau (GSG) vom 30. Juni 2020[^1] und § 33 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^2], \*
 
 beschliesst:
 
@@ -249,6 +249,7 @@ Pfirter
 | 15.04.2020 | 20.04.2020 | § 2 Abs. 2, lit. g) | eingefügt | 2020/5--10 |
 | 15.04.2020 | 20.04.2020 | § 3 Abs. 5 | eingefügt | 2020/5--10 |
 | 15.04.2020 | 20.04.2020 | § 4 Abs. 4 | eingefügt | 2020/5--10 |
+| 11.11.2020 | 01.01.2021 | Ingress | geändert | 2020/15-24 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -259,6 +260,7 @@ Pfirter
 | Erlasstitel | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | Ingress | 29.06.2005 | 01.09.2005 | geändert | 2005 S.344 |
 | Ingress | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| Ingress | 11.11.2020 | 01.01.2021 | geändert | 2020/15-24 |
 | § 1 Abs. 1 | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | § 1 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 1 Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
@@ -313,4 +315,5 @@ Pfirter
 | § 14a | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
 | § 15 Abs. 1 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 
-[^1]: SAR 612.310
+[^1]: SAR 959.300
+[^2]: SAR 612.310
