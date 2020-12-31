@@ -5,241 +5,146 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Verordnung vom 21. November 2012 über das Eidgenössische Institut für Metrologie (EIMV)"
 short: "EIMV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20200701-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2012-832-20210101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über das Eidgenössische Institut für Metrologie
-
 941.272
+
+Verordnung<br>über das Eidgenössische Institut für Metrologie
 
 (EIMV)
-vom 21. November 2012 (Stand am 1. Juli 2020)
+
+vom 21. November 2012 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 1 Absatz 3, 3 Absätze 4 und 5, 4 Absatz 2, 7, 9 Absatz 2
-und 12 Absatz 1 des Bundesgesetzes vom 17. Juni 20111 über das Eidgenössische
-Institut für Metrologie (EIMG),
+
+gestützt auf die Artikel 1 Absatz 3, 3 Absätze 4 und 5, 4 Absatz 2, 7, 9 Absatz 2 <br>und 12 Absatz 1 des Bundesgesetzes vom 17. Juni 2011[^1] über das Eidgenössische <br>Institut für Metrologie (EIMG),
+
 verordnet:
 
-Art. 1
+###### Art. 1 Firma und Sitz
 
-Firma und Sitz
+<sup>1</sup>
 
-1 Das Eidgenössische Institut für Metrologie (METAS) wird im Handelsregister
+Das Eidgenössische Institut für Metrologie (METAS) wird im Handelsregister unter folgender Bezeichnung eingetragen:
 
-unter folgender Bezeichnung eingetragen:
-Eidgenössisches Institut für Metrologie METAS
-Institut fédéral de métrologie METAS
-Istituto federale di metrologia METAS
-Institut federal da metrologia METAS
-2 Es hat seinen Sitz in Köniz.
+- Eidgenössisches Institut für Metrologie METAS
+- Institut fédéral de métrologie METAS
+- Istituto federale di metrologia METAS
+- Institut federal da metrologia METAS
 
-Art. 2
+<sup>2</sup> Es hat seinen Sitz in Köniz.
 
-Vertretung in internationalen Organisationen und Vereinigungen
+###### Art. 2 Vertretung in internationalen Organisationen und Vereinigungen
 
-1 Das METAS vertritt die Schweiz an der Generalkonferenz für Mass und Gewicht
+<sup>1</sup> Das METAS vertritt die Schweiz an der Generalkonferenz für Mass und Gewicht nach dem Vertrag vom 20. Mai 1875[^2] betreffend die Errichtung eines internationalen Mass- und Gewichtsbüros (Metervertrag).
 
-nach dem Vertrag vom 20. Mai 18752 betreffend die Errichtung eines internationalen Mass- und Gewichtsbüros (Metervertrag).
-2 Es vertritt die Schweiz im Komitee der Internationalen Organisation für das gesetz-
+<sup>2</sup> Es vertritt die Schweiz im Komitee der Internationalen Organisation für das gesetzliche Messwesen nach dem Übereinkommen vom 12. Oktober 1955[^3] zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen.
 
-liche Messwesen nach dem Übereinkommen vom 12. Oktober 19553 zur Errichtung
-einer internationalen Organisation für das gesetzliche Messwesen.
-Art. 34
+###### Art. 3[^4] Gegen Abgeltung übertragene Aufgaben
 
-Gegen Abgeltung übertragene Aufgaben
+<sup>1</sup>
 
-1 Das METAS erfüllt folgende gegen Abgeltung übertragenen Aufgaben:
+Das METAS erfüllt folgende gegen Abgeltung übertragenen Aufgaben:
 
-a.
+- a. Es unterhält für das Bundesamt für Umwelt das hydrologische Messnetz der Schweiz.
+- b. Es erbringt wissenschaftlich-technische Dienstleistungen für die Eidgenössische Zollverwaltung; insbesondere führt es chemische Analysen durch.
+- c.[^5] Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Lebensmittelsicherheit und Veterinärwesen; insbesondere ist es unter Vorbehalt von Artikel 60 der Verordnung vom 27. Mai 2020[^6] über den Vollzug der Lebensmittelgesetzgebung als nationales Referenzlaboratorium nach Artikel 43 des Lebensmittelgesetzes vom 20. Juni 2014[^7] tätig.
+- d. Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Gesundheit; insbesondere führt es chemische Analysen durch.
+- e.[^8] Es stellt für die Schweizerische Akkreditierungsstelle des Staatssekretariats für Wirtschaft Fachexpertinnen und Fachexperten.
+- f.[^9] Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Strassen; insbesondere führt es Untersuchungen und Entwicklungsarbeiten für praktisch anwendbare Messmethoden im Strassenverkehr durch.
 
-Es unterhält für das Bundesamt für Umwelt das hydrologische Messnetz der
-Schweiz.
+<sup>2</sup> Die Zusammenarbeit wird in öffentlich-rechtlichen Verträgen geregelt.
 
-AS 2012 6887
-1
-SR 941.27
-2
-SR 0.941.291
-3
-SR 0.941.290
-4
-Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 5877).
+###### Art. 4 Designierte Institute
 
-1
+<sup>1</sup> Das METAS kann nach Konsultation des Institutsrats für einzelne Aufgaben nach Artikel 3 Absatz 2 Buchstaben a–d EIMG Personen des öffentlichen oder privaten Rechts (designierte Institute) beiziehen.
 
-941.272
-b.
+<sup>2</sup> Das designierte Institut muss Gewähr für eine einwandfreie Erfüllung seiner Aufgaben bieten. Für Aufgaben nach Artikel 3 Absatz 2 Buchstaben a und b EIMG muss es insbesondere die Anforderungen des «Arrangement de reconnaissance mutuelle des étalons nationaux de mesure et des certificats d’étalonnage et de mesurage émis par les laboratoires nationaux de métrologie» vom 14. Oktober 1999, revidiert im Oktober 2003[^10], erfüllen.
 
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+<sup>3</sup>
 
-Es erbringt wissenschaftlich-technische Dienstleistungen für die Eidgenössische Zollverwaltung; insbesondere führt es chemische Analysen durch.
+Das METAS schliesst mit dem designierten Institut einen öffentlich-rechtlichen Vertrag ab, der insbesondere folgende Punkte regelt:
 
-c.5 Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt
-für Lebensmittelsicherheit und Veterinärwesen; insbesondere ist es unter
-Vorbehalt von Artikel 60 der Verordnung vom 27. Mai 20206 über den
-Vollzug der Lebensmittelgesetzgebung als nationales Referenzlaboratorium
-nach Artikel 43 des Lebensmittelgesetzes vom 20. Juni 20147 tätig.
-d.
+- a. die Aufgaben des designierten Instituts;
+- b. die Gegenleistung des METAS.
 
-Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt
-für Gesundheit; insbesondere führt es chemische Analysen durch.
+<sup>4</sup>
 
-2 Die Zusammenarbeit wird in öffentlich-rechtlichen Verträgen geregelt.
+Das designierte Institut ist verpflichtet:
 
-Art. 4
+- a. seine Aufgaben entsprechend den Anforderungen nach Absatz 2 zu erfüllen;
+- b. dem METAS darüber Rechenschaft abzulegen.
 
-Designierte Institute
+<sup>5</sup> Es hat Anspruch auf die mit dem METAS vereinbarte Gegenleistung.
 
-1 Das METAS kann nach Konsultation des Institutsrats für einzelne Aufgaben nach
+###### Art. 5 Entschädigung der Mitglieder des Institutsrats
 
-Artikel 3 Absatz 2 Buchstaben a–d EIMG Personen des öffentlichen oder privaten
-Rechts (designierte Institute) beiziehen.
-2 Das designierte Institut muss Gewähr für eine einwandfreie Erfüllung seiner Auf-
+<sup>1</sup>
 
-gaben bieten. Für Aufgaben nach Artikel 3 Absatz 2 Buchstaben a und b EIMG
-muss es insbesondere die Anforderungen des «Arrangement de reconnaissance
-mutuelle des étalons nationaux de mesure et des certificats d’étalonnage et de mesurage émis par les laboratoires nationaux de métrologie» vom 14. Oktober 1999,
-revidiert im Oktober 20038, erfüllen.
-3 Das METAS schliesst mit dem designierten Institut einen öffentlich-rechtlichen
-Vertrag ab, der insbesondere folgende Punkte regelt:
+Die Mitglieder des Institutsrats werden wie folgt entschädigt:
 
-a.
+- a. Sitzungstaggeld der Präsidentin oder des Präsidenten: 2750 Franken;
+- b. Sitzungstaggeld der übrigen Mitglieder: 2200 Franken.
 
-die Aufgaben des designierten Instituts;
+<sup>2</sup> Das Sitzungstaggeld schliesst den Aufwand für die Sitzungsvorbereitung ein.
 
-b.
+<sup>3</sup> Der Ersatz von Auslagen richtet sich nach den entsprechenden Bestimmungen für das Bundespersonal.
 
-die Gegenleistung des METAS.
+###### Art. 6 Arbeitsverhältnis der Direktorin oder des Direktors
 
-4 Das designierte Institut ist verpflichtet:
+<sup>1</sup> Der Arbeitsvertrag mit der Direktorin oder dem Direktor des METAS hält den Wegfall der gedeihlichen Zusammenarbeit mit der Vorsteherin oder dem Vorsteher des Eidgenössischen Justiz- und Polizeidepartements als Grund für eine ordentliche Kündigung wegen Wegfalls einer gesetzlichen oder vertraglichen Anstellungsbedingung im Sinn des Bundespersonalgesetzes vom 24. März 2000[^11] (BPG) fest.
 
-a.
+<sup>2</sup> Bei Kündigung nach Absatz 1 hat die Direktorin oder der Direktor Anspruch auf eine Entschädigung in der Höhe eines Jahreslohns.
 
-seine Aufgaben entsprechend den Anforderungen nach Absatz 2 zu erfüllen;
+<sup>3</sup>
 
-b.
+Keine Entschädigung erhält die Direktorin oder der Direktor, wenn sie oder er:
 
-dem METAS darüber Rechenschaft abzulegen.
+- a. bei einem Arbeitgeber nach Artikel 3 BPG weiterbeschäftigt wird;
+- b. eine ganze Invalidenrente der Invaliden-, der Unfall- oder der Militärversicherung oder der beruflichen Vorsorge bezieht;
+- c. eine Altersrente der beruflichen Vorsorge bezieht.
 
-5 Es hat Anspruch auf die mit dem METAS vereinbarte Gegenleistung.
+<sup>4</sup> Wird die Direktorin oder der Direktor innerhalb eines Jahres nach Auflösung des Arbeitsverhältnisses mit dem METAS bei einem Arbeitgeber nach Artikel 3 BPG angestellt, so muss die Entschädigung entsprechend der in dieses Jahr fallenden Anzahl Anstellungsmonate beim neuen Arbeitgeber dem METAS anteilsmässig zurückerstattet werden.
 
-Art. 5
+###### Art. 6a[^12] Befristete Arbeitsverhältnisse
 
-Entschädigung der Mitglieder des Institutsrats
+Mit Mitarbeitenden in Projekten, die mit zeitlich befristeten Mitteln finanziert werden, darf ein befristetes Arbeitsverhältnis für eine Vertragsdauer von längstens fünf Jahren geschlossen werden.
 
-1 Die Mitglieder des Institutsrats werden wie folgt entschädigt:
-
-5
-6
-7
-8
-
-2
-
-a.
-
-Sitzungstaggeld der Präsidentin oder des Präsidenten: 2750 Franken;
-
-b.
-
-Sitzungstaggeld der übrigen Mitglieder: 2200 Franken.
-
-Fassung gemäss Art. 117 Ziff. 1 der V vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung, in Kraft seit 1. Juli 2020 (AS 2020 2465).
-SR 817.042
-SR 817.0
-Der Text des Arrangements kann auf Französisch und Englisch eingesehen werden beim
-Eidgenössischen Institut für Metrologie, Lindenweg 50, 3003 Bern-Wabern oder unter
-www.bipm.org/fr/cipm-mra/.
-
-Eidgenössisches Institut für Metrologie. V
-
-941.272
-
-2 Das Sitzungstaggeld schliesst den Aufwand für die Sitzungsvorbereitung ein.
-3 Der Ersatz von Auslagen richtet sich nach den entsprechenden Bestimmungen für
-das Bundespersonal.
-
-Art. 6
-
-Arbeitsverhältnis der Direktorin oder des Direktors
-
-1 Der Arbeitsvertrag mit der Direktorin oder dem Direktor des METAS hält den
-
-Wegfall der gedeihlichen Zusammenarbeit mit der Vorsteherin oder dem Vorsteher
-des Eidgenössischen Justiz- und Polizeidepartements als Grund für eine ordentliche
-Kündigung wegen Wegfalls einer gesetzlichen oder vertraglichen Anstellungsbedingung im Sinn des Bundespersonalgesetzes vom 24. März 20009 (BPG) fest.
-2 Bei Kündigung nach Absatz 1 hat die Direktorin oder der Direktor Anspruch auf
-
-eine Entschädigung in der Höhe eines Jahreslohns.
-3 Keine Entschädigung erhält die Direktorin oder der Direktor, wenn sie oder er:
-
-a.
-
-bei einem Arbeitgeber nach Artikel 3 BPG weiterbeschäftigt wird;
-
-b.
-
-eine ganze Invalidenrente der Invaliden-, der Unfall- oder der Militärversicherung oder der beruflichen Vorsorge bezieht;
-
-c.
-
-eine Altersrente der beruflichen Vorsorge bezieht.
-
-4 Wird die Direktorin oder der Direktor innerhalb eines Jahres nach Auflösung des
-
-Arbeitsverhältnisses mit dem METAS bei einem Arbeitgeber nach Artikel 3 BPG
-angestellt, so muss die Entschädigung entsprechend der in dieses Jahr fallenden
-Anzahl Anstellungsmonate beim neuen Arbeitgeber dem METAS anteilsmässig
-zurückerstattet werden.
-Art. 6a10
-
-Befristete Arbeitsverhältnisse
-
-Mit Mitarbeitenden in Projekten, die mit zeitlich befristeten Mitteln finanziert werden, darf ein befristetes Arbeitsverhältnis für eine Vertragsdauer von längstens fünf
-Jahren geschlossen werden.
-Art. 7
-
-Änderung bisherigen Rechts
+###### Art. 7 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 8
 
-Übergangsbestimmung
+###### Art. 8 Übergangsbestimmung
 
-Für bestehende designierte Institute passt das METAS den Beizug zur Erfüllung von
-Aufgaben bis zum 31. Dezember 2013 an Artikel 4 an.
-Art. 9
+Für bestehende designierte Institute passt das METAS den Beizug zur Erfüllung von Aufgaben bis zum 31. Dezember 2013 an Artikel 4 an.
 
-Inkrafttreten
+###### Art. 9 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
-9
-10
-
-SR 172.220.1
-Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 2143).
-
-3
-
-941.272
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang
+
 (Art. 7)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Verordnungen werden wie folgt geändert:
-...11
 
-11
+...[^13]
 
-4
-
-Die Änderungen können unter AS 2012 6887 konsultiert werden.
+[^1]: SR 941.27
+[^2]: SR 0.941.291
+[^3]: SR 0.941.290
+[^4]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5877).
+[^5]: Fassung gemäss Art. 117 Ziff. 1 der V vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung, in Kraft seit 1. Juli 2020 (AS 2020 2465).
+[^6]: SR 817.042
+[^7]: SR 817.0
+[^8]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6347).
+[^9]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6347).
+[^10]: Der Text des Arrangements kann auf Französisch und Englisch eingesehen werden beim Eidgenössischen Institut für Metrologie, Lindenweg 50, 3003 Bern-Wabern oder unter www.bipm.org/fr/cipm-mra/.
+[^11]: SR 172.220.1
+[^12]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2143).
+[^13]: Die Änderungen können unter AS 2012 6887 konsultiert werden.
