@@ -3,817 +3,679 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/64222/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.1/versions/1076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
-format: "pdf"
+format: "lexwork"
 ---
 
 742.1
-Einführungsgesetz
-zum Bundesgesetz über die Krankenversicherung
-(Krankenversicherungsgesetz, kKVG)11
-vom 25. Oktober 20061
 
-Der L a n dr a t v o n Ni d w a ld e n,
-gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des
-Bundesgesetzes vom 18. März 1994 über die Krankenversicherung
-(KVG)2,
-bes c h l ies s t:
+Einführungsgesetz<br>zum Bundesgesetz über die Krankenversicherung \*
 
-I.
-Art. 1
+(Krankenversicherungsgesetz, kKVG)
 
-ALLGEMEINE BESTIMMUNGEN
-Gegenstand
+vom 25.10.2006 (Stand 01.01.2021)
 
-Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG)2 und die kantonale Prämienverbilligung.
-Art. 2
-
-Mitwirkung
-
-1 Wer Leistungen nach diesem Gesetz in Anspruch nehmen will, hat
-über seine persönlichen und wirtschaftlichen Verhältnisse wahrheitsgetreu Auskunft zu geben.
-2 Die Versicherer, die Rechtspflegeorgane sowie die Verwaltungsorgane von Kanton und Gemeinden, insbesondere die Vollzugsorgane für
-direkte Steuern sind verpflichtet, den für den Vollzug zuständigen Instanzen die erforderlichen Auskünfte zu erteilen und Akteneinsicht zu
-gewähren.
-3 Im Bereich der Prämienverbilligung melden die Versicherer der Ausgleichskasse Nidwalden auf Anfrage den Versichertenbestand unter
-Angabe der Personendaten nach Art. 105g der Verordnung über die
-Krankenversicherung (KVV)18.17
+Der Landrat von Nidwalden,
 
-Stand: 1. Januar 2019
+gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)[^1],
 
-1
+beschliesst:
 
-742.1
-Art. 3
+# 1 Allgemeine Bestimmungen
 
-Krankenversicherungsgesetz, kKVG
+###### Art. 1 Gegenstand
 
-Subsidiäres Recht
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG)[^2] und die kantonale Prämienverbilligung.
 
-Soweit dieses Gesetz keine Regelung enthält, finden die Vorschriften
-des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)3 sinngemäss Anwendung.
+###### Art. 2 Mitwirkung
 
-II.
-Art. 4
+<sup>1</sup> Wer Leistungen nach diesem Gesetz in Anspruch nehmen will, hat über seine persönlichen und wirtschaftlichen Verhältnisse wahrheitsgetreu Auskunft zu geben.
 
-ORGANISATION UND ZUSTÄNDIGKEITEN
-Landrat
+<sup>2</sup> Die Versicherer, die Rechtspflegeorgane sowie die Verwaltungsorgane von Kanton und Gemeinden, insbesondere die Vollzugsorgane für direkte Steuern sind verpflichtet, den für den Vollzug zuständigen Instanzen die erforderlichen Auskünfte zu erteilen und Akteneinsicht zu gewähren.
 
-Der Landrat ist zuständig für:
-1. die Festlegung der zusätzlichen Mittel im Rahmen des Voranschlags für die Finanzierung der Prämienverbilligung (Art. 33);
-2.14 …;
-3.11 die Festlegung des kantonalen Anteils an die Abgeltung der Leistungen der Akut- und Übergangspflege und der stationären Leistungen (Art. 25a Abs. 2 und Art. 49a Abs. 2 KVG2).
-Art. 5
+<sup>3</sup> Im Bereich der Prämienverbilligung melden die Versicherer der Ausgleichskasse Nidwalden auf Anfrage den Versichertenbestand unter Angabe der Personendaten nach Art. 105g der Verordnung über die Krankenversicherung (KVV)[^3]. \*
 
-Regierungsrat
+###### Art. 3 Subsidiäres Recht
 
-Der Regierungsrat ist zuständig für:
-1.16 die Festsetzung der Richtprämien (Art. 18) sowie des Selbstbehalts
-und des Anteils des Reinvermögens (Art. 12);
-2.11 die Festlegung der bedarfsgerechten Spital- und Pflegeheimversorgung (Art. 39 Abs. 1 lit. d KVG);
-3. die Festlegung der Liste der Spitäler und der anderen Einrichtungen (Art. 39 KVG);
-4. die Festlegung der Tarife und die Sicherstellung der Behandlung
-der Versicherten (Art. 45 ff. KVG);
-5. die Genehmigung der Tarifverträge zwischen den Leistungserbringern und den Versicherern (Art. 46 KVG);
-6.15 die Bezeichnung der Revisionsstelle (Art. 64a Abs. 3 KVG);
-7.17 die Festlegung der Meldetermine für den Datenaustausch mit den
-Versicherern in der Prämienverbilligung gemäss Art. 106b Abs. 3
-KVV18.
-Art. 6
+<sup>1</sup> Soweit dieses Gesetz keine Regelung enthält, finden die Vorschriften des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^4] sinngemäss Anwendung.
 
-Direktion
+# 2 Organisation und Zuständigkeiten
 
-Die Direktion ist zuständig für:
-1. die Koordination der Erstellung der Statistiken (Art. 23 KVG2);
+###### Art. 4 Landrat
 
-2
+<sup>1</sup> Der Landrat ist zuständig für:
 
-Krankenversicherungsgesetz, kKVG
+- 1. die Festlegung der zusätzlichen Mittel im Rahmen des Voranschlags für die Finanzierung der Prämienverbilligung (Art. 33);
+- 2. \* …
+- 3. \* die Festlegung des kantonalen Anteils an die Abgeltung der Leistungen der Akut- und Übergangspflege und der stationären Leistungen (Art. 25a Abs. 2 und Art. 49a Abs. 2 KVG[^5]).
 
-2.
+###### Art. 5 Regierungsrat
 
-3.
+<sup>1</sup> Der Regierungsrat ist zuständig für:
 
-4.
+- 1. \* die Festsetzung der Richtprämien (Art. 18) sowie des Selbstbehalts und des Anteils des Reinvermögens (Art. 12);
+- 2. \* die Festlegung der bedarfsgerechten Spital- und Pflegeheimversorgung (Art. 39 Abs. 1 lit. d KVG);
+- 3. die Festlegung der Liste der Spitäler und der anderen Einrichtungen (Art. 39 KVG);
+- 4. die Festlegung der Tarife und die Sicherstellung der Behandlung der Versicherten (Art. 45 ff. KVG);
+- 5. die Genehmigung der Tarifverträge zwischen den Leistungserbringern und den Versicherern (Art. 46 KVG);
+- 6. \* die Bezeichnung der Revisionsstelle (Art. 64a Abs. 3 KVG);
+- 7. \* die Festlegung der Meldetermine für den Datenaustausch mit den Versicherern in der Prämienverbilligung gemäss Art. 106b Abs. 3 KVV[^6].
 
-742.1
+###### Art. 6 Direktion
 
-die Entgegennahme der Meldung eines Leistungserbringers, dass
-er seine Leistungen nicht gemäss dem KVG erbringt (Art. 44 Abs. 2
-KVG);
-die Regelung der Mitwirkung des Kantons an der Institution zur
-Förderung der Gesundheit und zur Verhütung von Krankheiten
-(Art. 19 Abs. 2 KVG);
-alle weiteren Aufgaben, die gemäss KVG in die Zuständigkeit der
-Kantone fallen und die nicht durch die Gesetzgebung einer anderen Instanz übertragen sind.
+<sup>1</sup> Die Direktion ist zuständig für:
 
-Art. 6a
-Amt11
-1 Das Amt vollzieht die Bestimmungen über die Restfinanzierung der
-Pflegeleistungen sowie über die Finanzierung der Akut- und Übergangspflege.
-2 Der Regierungsrat kann die Aufgaben des Amtes einer Anstalt des
-Kantons, einer anderen Unternehmung übertragen.
-Art. 7
+- 1. die Koordination der Erstellung der Statistiken (Art. 23 KVG[^7]);
+- 2. die Entgegennahme der Meldung eines Leistungserbringers, dass er seine Leistungen nicht gemäss dem KVG erbringt (Art. 44 Abs. 2 KVG);
+- 3. die Regelung der Mitwirkung des Kantons an der Institution zur Förderung der Gesundheit und zur Verhütung von Krankheiten (Art. 19 Abs. 2 KVG);
+- 4. alle weiteren Aufgaben, die gemäss KVG in die Zuständigkeit der Kantone fallen und die nicht durch die Gesetzgebung einer anderen Instanz übertragen sind.
 
-Ausgleichskasse Nidwalden
+###### Art. 6a \* Amt
 
-Die Ausgleichskasse Nidwalden (Ausgleichskasse) ist zuständig für:
-die Kontrolle der Einhaltung der Versicherungspflicht sowie die
-Zuweisung von versicherungspflichtigen Personen an einen Versicherer (Art. 6 und 6a KVG2);
-2. die Bewilligung von Ausnahmen von der Versicherungspflicht
-(Art. 3 Abs. 2 KVG);
-3.21 die Geltendmachung des Rückgriffsrechts auf Dritte (Art. 25a,
-Art. 41 und 49a in Verbindung mit Art. 79a KVG);
-3a.15 die Vergütung der Anteile an den Forderungen aus Verlustscheinen an die Versicherer (Art. 64a Abs. 4 KVG);
-4. den Vollzug der Prämienverbilligung (Art. 65 ff. KVG);
-5. die Information der Bevölkerung über die Versicherungspflicht und
-die Prämienverbilligung in der Krankenversicherung.
-1
+<sup>1</sup> Das Amt vollzieht die Bestimmungen über die Restfinanzierung der Pflegeleistungen sowie über die Finanzierung der Akut- und Übergangspflege.
 
-1.
+<sup>2</sup> Der Regierungsrat kann die Aufgaben des Amtes einer Anstalt des Kantons, einer anderen Unternehmung übertragen.
 
-2 Die Ausgleichskasse kann zur Erfüllung dieser Aufgaben die AHVZweigstellen beiziehen.
+###### Art. 7 Ausgleichskasse Nidwalden
 
-Stand: 1. Januar 2019
+<sup>1</sup> Die Ausgleichskasse Nidwalden (Ausgleichskasse) ist zuständig für:
 
-3
+- 1. die Kontrolle der Einhaltung der Versicherungspflicht sowie die Zuweisung von versicherungspflichtigen Personen an einen Versicherer (Art. 6 und 6a KVG[^8]);
+- 2. die Bewilligung von Ausnahmen von der Versicherungspflicht (Art. 3 Abs. 2 KVG);
+- 3. \* die Geltendmachung des Rückgriffsrechts auf Dritte (Art. 25a, Art. 41 und 49a in Verbindung mit Art. 79a KVG);
+- 3a. \* die Vergütung der Anteile an den Forderungen aus Verlustscheinen an die Versicherer (Art. 64a Abs. 4 KVG);
+- 4. den Vollzug der Prämienverbilligung (Art. 65 ff. KVG);
+- 5. die Information der Bevölkerung über die Versicherungspflicht und die Prämienverbilligung in der Krankenversicherung.
 
-742.1
+<sup>2</sup> Die Ausgleichskasse kann zur Erfüllung dieser Aufgaben die AHV-Zweigstellen beiziehen.
 
-Krankenversicherungsgesetz, kKVG
+# 3 Obligatorische Krankenpflegeversicherung
 
-III.
+## 3.1 Versicherungspflicht \*
 
-OBLIGATORISCHE KRANKENPFLEGEVERSICHERUNG
+###### Art. 8 Kontrolle, Vereinbarungen mit Versicherern
 
-A.15
+<sup>1</sup> Die Ausgleichskasse sorgt in Zusammenarbeit mit den Einwohnerämtern für die Einhaltung der Versicherungspflicht.
 
-Versicherungspflicht
+<sup>2</sup> Sie kann mit den Versicherern Vereinbarungen treffen, um eine rationelle Kontrolle zu gewährleisten.
 
-Art. 8
-Kontrolle, Vereinbarungen mit Versicherern
-1 Die Ausgleichskasse sorgt in Zusammenarbeit mit den Einwohnerämtern für die Einhaltung der Versicherungspflicht.
-2 Sie kann mit den Versicherern Vereinbarungen treffen, um eine rationelle Kontrolle zu gewährleisten.
-Art. 9
+###### Art. 9 Zuweisung
 
-Zuweisung
+<sup>1</sup> Personen, die der Versicherungspflicht nicht nachkommen, werden durch die Ausgleichskasse einem Versicherer zugewiesen.
 
-1 Personen, die der Versicherungspflicht nicht nachkommen, werden
-durch die Ausgleichskasse einem Versicherer zugewiesen.
-2 Vor dem Erlass der Verfügung ist der betroffenen Person eine angemessene Frist für die Erfüllung der Versicherungspflicht einzuräumen.
+<sup>2</sup> Vor dem Erlass der Verfügung ist der betroffenen Person eine angemessene Frist für die Erfüllung der Versicherungspflicht einzuräumen.
 
-B.15
+## 3.2 Nichtbezahlung von Prämien und Kostenbeteiligungen \*
 
-Nichtbezahlung von Prämien und Kostenbeteiligungen
+###### Art. 9a \* Meldung der Betreibungen
 
-Art. 9a
+<sup>1</sup> Die Versicherer melden der Ausgleichskasse umgehend die Personen mit Ausständen, gegen die sie die Betreibung eingeleitet haben, nachdem sie vom Betreibungsamt das Doppel des Zahlungsbefehls erhalten haben.
 
-Meldung der Betreibungen15
+<sup>2</sup> Die Ausgleichskasse informiert die Sozialbehörde der zuständigen politischen Gemeinde über die Meldung.
 
-1 Die Versicherer melden der Ausgleichskasse umgehend die Personen mit Ausständen, gegen die sie die Betreibung eingeleitet haben,
-nachdem sie vom Betreibungsamt das Doppel des Zahlungsbefehls
-erhalten haben.
-2 Die Ausgleichskasse informiert die Sozialbehörde der zuständigen
-politischen Gemeinde über die Meldung.
-3 Die Sozialbehörde nimmt mit den betroffenen Personen Kontakt auf,
-weist diese dem kantonalen Sozialamt zur Gewährung der persönlichen
-Sozialhilfe gemäss Art. 14 ff. des Gesetzes über die Sozialhilfe (Sozialhilfegesetz)4 zu und sorgt dafür, dass die betroffenen Personen die ihr
-zustehende Prämienverbilligung geltend machen.19
+<sup>3</sup> Die Sozialbehörde nimmt mit den betroffenen Personen Kontakt auf, weist diese dem kantonalen Sozialamt zur Gewährung der persönlichen Sozialhilfe gemäss Art. 14 ff. des Gesetzes über die Sozialhilfe (Sozialhilfegesetz)[^9] zu und sorgt dafür, dass die betroffenen Personen die ihr zustehende Prämienverbilligung geltend machen. \*
 
-4
+# 4 Prämienverbilligung
 
-Krankenversicherungsgesetz, kKVG
+## 4.1 Anspruch
 
-IV.
+###### Art. 10 Zweck
 
-PRÄMIENVERBILLIGUNG
+<sup>1</sup> Die Prämienverbilligung soll bei in wirtschaftlich bescheidenen Verhältnissen lebenden Personen sowie bei Kindern und jungen Erwachsenen in Ausbildung die Belastung durch die Prämien der obligatorischen Krankenpflegeversicherung vermindern.
 
-A.
+###### Art. 11 Grundsatz
 
-Anspruch
+<sup>1</sup> Die Berechnung der Prämienverbilligung erfolgt gestützt auf das Verhältnis zwischen den wirtschaftlichen Verhältnissen und der Belastung durch die Prämien der obligatorischen Krankenpflegeversicherung.
 
-742.1
+<sup>2</sup> Als Grundlage für die Bemessung der wirtschaftlichen Verhältnisse dienen die Steuerwerte.
 
-Art. 10
-Zweck
-Die Prämienverbilligung soll bei in wirtschaftlich bescheidenen Verhältnissen lebenden Personen sowie bei Kindern und jungen Erwachsenen
-in Ausbildung die Belastung durch die Prämien der obligatorischen
-Krankenpflegeversicherung vermindern.
-Art. 11
-Grundsatz
-1 Die Berechnung der Prämienverbilligung erfolgt gestützt auf das Verhältnis zwischen den wirtschaftlichen Verhältnissen und der Belastung
-durch die Prämien der obligatorischen Krankenpflegeversicherung.
-2 Als Grundlage für die Bemessung der wirtschaftlichen Verhältnisse
-dienen die Steuerwerte.
-Art. 12
+###### Art. 12 \* Allgemeine Prämienverbilligung
 
-Allgemeine Prämienverbilligung16
+<sup>1</sup> Die Prämien werden im Rahmen der Richtprämien verbilligt, soweit sie den Selbstbehalt übersteigen.
 
-1 Die Prämien werden im Rahmen der Richtprämien verbilligt, soweit
-sie den Selbstbehalt übersteigen.
-2 Der Selbstbehalt entspricht dem jährlich festgelegten Prozentsatz der
-Summe aus:
-1. dem gesamten Reineinkommen; und
-2. dem jährlich festgelegten Prozentsatz des gesamten Reinvermögens.
-3
+<sup>2</sup> Der Selbstbehalt entspricht dem jährlich festgelegten Prozentsatz der Summe aus den folgenden Steuerwerten: \*
 
-te:
-1.
-2.
+- 1. dem gesamten Reineinkommen;
+- 2. 80 Prozent des im vereinfachten Verfahren abgerechneten Bruttolohns gemäss dem Bundesgesetz gegen die Schwarzarbeit (BGSA)[^10];
+- 3. dem Einkauf in die berufliche Vorsorge;
+- 4. der Aufrechnung der Abzüge aus Teileinkünfteverfahren;
+- 5. der Aufrechnung des Abzugs für Liegenschaftsunterhalt, abzüglich 15 Prozent der Erträge privater Liegenschaften; und
+- 6. dem jährlich festgelegten Prozentsatz des gesamten Reinvermögens.
 
-Der Regierungsrat bestimmt im Rahmen der bewilligten Budgetkrediden Selbstbehalt zwischen 7 bis 12 Prozent; und
-den Anteil des Reinvermögens zwischen 10 bis 20 Prozent.
+<sup>3</sup> Der Regierungsrat bestimmt im Rahmen der bewilligten Budgetkredite:
 
-Art. 13
+- 1. \* den Selbstbehalt zwischen 7 bis 11 Prozent; und
+- 2. den Anteil des Reinvermögens zwischen 10 bis 20 Prozent.
 
-Besondere Prämienverbilligung
-1. Personen mit Hilfe für den Lebensunterhalt oder
-Ergänzungsleistungen
-Die Prämien werden im Rahmen der Richtprämien vollumfänglich vergütet für Personen:
-1. die Ergänzungsleistungen zu AHV/IV beziehen;
-2. die Hilfe für den Lebensunterhalt erhalten, insbesondere gemäss
-dem Sozialhilfegesetz4;
+###### Art. 13 Besondere Prämienverbilligung 1. Personen mit Hilfe für den Lebensunterhalt oder Ergänzungsleistungen
 
-Stand: 1. Januar 2019
+<sup>1</sup> Die Prämien werden im Rahmen der Richtprämien vollumfänglich vergütet für Personen:
 
-5
+- 1. die Ergänzungsleistungen zu AHV/IV beziehen;
+- 2. die Hilfe für den Lebensunterhalt erhalten, insbesondere gemäss dem Sozialhilfegesetz[^11];
+- 3. die ohne Prämienverbilligung Anspruch auf Leistungen für den Lebensunterhalt gemäss dem Sozialhilfegesetz hätten.
 
-742.1
-3.
+###### Art. 14 2. Kinder
 
-Krankenversicherungsgesetz, kKVG
+<sup>1</sup> Die Prämien werden im Rahmen der Richtprämien für Kinder zu 80 Prozent vergütet, sofern die Summe der Steuerwerte der Eltern gemäss Art. 12 Abs. 2 Fr. 100'000.– nicht übersteigt. \*
 
-die ohne Prämienverbilligung Anspruch auf Leistungen für den
-Lebensunterhalt gemäss dem Sozialhilfegesetz hätten.
+<sup>2</sup> Besteht nach Berücksichtigung der besonderen Prämienverbilligung weiterhin ein Anspruch auf allgemeine Prämienverbilligung für die Kinder, wird diese zusätzlich ausgerichtet.
 
-Art. 14
-2. Kinder
-1 Die Prämien werden im Rahmen der Richtprämien für Kinder zur
-Hälfte vergütet, sofern die Steuerwerte der Eltern Fr. 120'000.- nicht
-übersteigen.16
-2 Besteht nach Berücksichtigung der besonderen Prämienverbilligung
-weiterhin ein Anspruch auf allgemeine Prämienverbilligung für die Kinder, wird diese zusätzlich ausgerichtet.
-Art. 15
+###### Art. 15 3. junge Erwachsene in Ausbildung
 
-3. junge Erwachsene in Ausbildung
+<sup>1</sup> Die Prämien werden im Rahmen der Richtprämien für junge Erwachsene in Ausbildung zur Hälfte vergütet.
 
-1 Die Prämien werden im Rahmen der Richtprämien für junge Erwachsene in Ausbildung zur Hälfte vergütet.
-2 Besteht gestützt auf die allgemeinen Bestimmungen ein höherer Anspruch auf allgemeine Prämienverbilligung, wird dieser Betrag ausgerichtet.
-3 Die Anerkennung der Ausbildungen richtet sich nach den Bestimmungen des kantonalen Gesetzes über die Familienzulagen5. Übersteigt das Reineinkommen gemäss Art. 12 den Höchstbetrag der vollen
-AHV-Altersrente, entfällt die Berechtigung.
+<sup>2</sup> Besteht gestützt auf die allgemeinen Bestimmungen ein höherer Anspruch auf allgemeine Prämienverbilligung, wird dieser Betrag ausgerichtet.
 
-Art. 16
+<sup>3</sup> Die Anerkennung der Ausbildungen richtet sich nach den Bestimmungen des kantonalen Gesetzes über die Familienzulagen[^12]. Übersteigt das Reineinkommen gemäss Art. 12 den Höchstbetrag der vollen AHV-Altersrente, entfällt die Berechtigung.
 
-Anspruchsberechtigte Personen
+###### Art. 16 Anspruchsberechtigte Personen
 
-1 Anspruch auf Prämienverbilligung haben Personen mit steuerrechtlichem Wohnsitz im Kanton, wenn:
-1. sie die Voraussetzungen gemäss diesem Gesetz und der Verordnung dazu erfüllen und
-2. einem vom Bund anerkannten Krankenversicherer angeschlossen
-sind.
-2 Gemeinsam besteuerte Personen haben einen Gesamtanspruch, der
-bei getrennter Auszahlung nach Massgabe der berechtigten Einzelpersonen aufgeteilt wird.
+<sup>1</sup> Anspruch auf Prämienverbilligung haben Personen mit steuerrechtlichem Wohnsitz im Kanton, wenn:
 
-Art. 17
+- 1. sie die Voraussetzungen gemäss diesem Gesetz und der Verordnung dazu erfüllen und
+- 2. einem vom Bund anerkannten Krankenversicherer angeschlossen sind.
 
-Stichtag für persönliche und familiäre Verhältnisse
+<sup>2</sup> Gemeinsam besteuerte Personen haben einen Gesamtanspruch, der bei getrennter Auszahlung nach Massgabe der berechtigten Einzelpersonen aufgeteilt wird.
 
-1 Massgebend sind die persönlichen und familiären Verhältnisse am
-1. Januar des Jahres, für das Prämienverbilligung beansprucht wird.
-2 Geburten und Todesfälle werden bis Ende Kalenderjahr berücksichtigt.
+###### Art. 17 Stichtag für persönliche und familiäre Verhältnisse
 
-6
+<sup>1</sup> Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Jahres, für das Prämienverbilligung beansprucht wird.
 
-Krankenversicherungsgesetz, kKVG
+<sup>2</sup> Geburten und Todesfälle werden bis Ende Kalenderjahr berücksichtigt.
 
-742.1
+<sup>3</sup> Für aus dem Ausland zuziehende Personen gelten die persönlichen und familiären Verhältnisse am Tag der Gesuchseinreichung.
 
-3 Für aus dem Ausland zuziehende Personen gelten die persönlichen
-und familiären Verhältnisse am Tag der Gesuchseinreichung.
+<sup>4</sup> Die Ansprüche gemäss Art. 13 bestehen unabhängig von einem Stichtag.. \*
 
-Art. 18
+###### Art. 18 Richtprämien
 
-Richtprämien
+<sup>1</sup> Für die Berechnung des Anspruches auf Prämienverbilligung sind die vom Regierungsrat jährlich festzusetzenden Richtprämien massgebend.
 
-1 Für die Berechnung des Anspruches auf Prämienverbilligung sind die
-vom Regierungsrat jährlich festzusetzenden Richtprämien massgebend.
-2 Der Regierungsrat orientiert sich an den tatsächlichen Prämien für
-die obligatorische Krankenpflegeversicherung.
+<sup>2</sup> Der Regierungsrat orientiert sich an den tatsächlichen Prämien für die obligatorische Krankenpflegeversicherung.
 
-Art. 19
+###### Art. 19 Wirtschaftliche Verhältnisse 1. massgebende Steuerwerte
 
-Wirtschaftliche Verhältnisse
-1. massgebende Steuerwerte
+<sup>1</sup> Massgebend sind die Steuerwerte der Steuerveranlagung gemäss kantonalem Steuergesetz[^13].
 
-1 Massgebend sind die Steuerwerte der Steuerveranlagung gemäss
-kantonalem Steuergesetz6.
-2 Der Regierungsrat legt die massgebende Steuerperiode fest. Ist diese nicht rechtskräftig veranlagt, werden die Steuerwerte der letzten
-rechtskräftigen Steuerveranlagung herangezogen.
-3 Liegt die Steuerveranlagung mehr als drei Jahre zurück, wird das
-Verfahren in der Regel sistiert. Liegen genügend andere zuverlässige
-Grundlagen vor, kann gestützt darauf und ohne rechtskräftige Veranlagung die Prämienverbilligung definitiv festgelegt werden.
-4 Entsprechen die Steuerwerte offensichtlich nicht der wirtschaftlichen
-Leistungsfähigkeit, ist auf diese abzustellen.
+<sup>2</sup> Der Regierungsrat legt die massgebende Steuerperiode fest. Ist diese nicht rechtskräftig veranlagt, werden die Steuerwerte der letzten rechtskräftigen Steuerveranlagung herangezogen.
 
-Art. 20
-2. Quellenbesteuerte
-Bei Personen, die an der Quelle besteuert werden, gilt ein vom Regierungsrat festgelegter Prozentsatz des der Quellensteuer zugrundeliegenden Einkommens als massgebender Steuerwert.
-B.
+<sup>3</sup> Liegt die Steuerveranlagung mehr als drei Jahre zurück, wird das Verfahren in der Regel sistiert. Liegen genügend andere zuverlässige Grundlagen vor, kann gestützt darauf und ohne rechtskräftige Veranlagung die Prämienverbilligung definitiv festgelegt werden.
 
-Verfahren
+<sup>4</sup> Entsprechen die Steuerwerte offensichtlich nicht der wirtschaftlichen Leistungsfähigkeit, ist auf diese abzustellen.
 
-Art. 21
+###### Art. 20 2. Quellenbesteuerte
 
-Information
+<sup>1</sup> Bei Personen, die an der Quelle besteuert werden, gilt ein vom Regierungsrat festgelegter Prozentsatz des der Quellensteuer zugrundeliegenden Einkommens als massgebender Steuerwert.
 
-1 Die Ausgleichskasse informiert die Bevölkerung über die Prämienverbilligung und stellt denjenigen Personen eine Meldung zu, die aufgrund der Vorjahreswerte mutmasslich einen Anspruch auf Prämienverbilligung haben.
-2 Aus der Zustellung oder der Unterlassung der Meldung entstehen
-keine Rechtsansprüche.
+###### Art. 20a \* Plafonierung
 
-Stand: 1. Januar 2019
+<sup>1</sup> Die Höhe der Prämienverbilligung darf die tatsächlich geschuldete Prämie für die obligatorische Krankenpflegeversicherung nicht übersteigen.
 
-7
+## 4.2 Verfahren
 
-742.1
+###### Art. 21 Information
 
-Krankenversicherungsgesetz, kKVG
+<sup>1</sup> Die Ausgleichskasse informiert die Bevölkerung über die Prämienverbilligung und stellt denjenigen Personen eine Meldung zu, die aufgrund der Vorjahreswerte mutmasslich einen Anspruch auf Prämienverbilligung haben.
 
-3 Die Ausgleichskasse kann die Einwohnerämter der Gemeinden und
-das für Ausländerinnen und Ausländer zuständige kantonale Amt anhalten, Informationsmaterial zur Prämienverbilligung abzugeben.
+<sup>2</sup> Aus der Zustellung oder der Unterlassung der Meldung entstehen keine Rechtsansprüche.
 
-Art. 22
+<sup>3</sup> Die Ausgleichskasse kann die Einwohnerämter der Gemeinden und das für Ausländerinnen und Ausländer zuständige kantonale Amt anhalten, Informationsmaterial zur Prämienverbilligung abzugeben.
 
-Gesuch, Frist, Verwirkung
+###### Art. 22 Gesuch, Frist, Verwirkung
 
-1 Personen, die Prämienverbilligung beanspruchen, haben bis zum
-30. April des Kalenderjahres, für das sie Prämienverbilligung geltend
-machen, ein Gesuch einzureichen.17
-2 Aus dem Ausland zuziehende Personen haben das Gesuch binnen
-dreier Monate seit der Einreise einzureichen.
-3 Der Anspruch auf Prämienverbilligung verwirkt, wenn das Gesuch
-nicht rechtzeitig eingereicht wird.
-4 Die Ausgleichskasse kann aus wichtigen Gründen die Frist zur Einreichung eines Gesuchs auf schriftlich begründeten Antrag hin bis zu
-60 Tage erstrecken. In der schriftlichen Fristverlängerung ist darauf
-hinzuweisen, dass der Anspruch verwirkt, wenn das Gesuch nach Ablauf der Nachfrist eingereicht wird.17
-5
+<sup>1</sup> Personen, die Prämienverbilligung beanspruchen, haben bis zum 30. April des Kalenderjahres, für das sie Prämienverbilligung geltend machen, ein Gesuch einzureichen. \*
 
-…16
+<sup>2</sup> Aus dem Ausland zuziehende Personen haben das Gesuch binnen dreier Monate seit der Einreise einzureichen.
 
-Art. 23
+<sup>3</sup> Für Neugeborene ist das Gesuch binnen dreier Monate seit der Geburt einzureichen. \*
 
-Prüfung der Gesuche
+<sup>4</sup> Wer im Verlauf eines Kalenderjahres neu wirtschaftliche Sozialhilfe bezieht, hat das Gesuch binnen dreier Monate seit dem entsprechenden Entscheid einzureichen. \*
 
-1 Die Ausgleichskasse prüft die Gesuche auf Vollständigkeit, kontrolliert die Personalien und veranlasst die notwendigen Ergänzungen und
-Abklärungen.
-2 Sie hat durch Verfügung eine angemessene Frist für die Bekanntgabe der zusätzlichen Angaben oder die Einreichung zusätzlicher Unterlagen anzusetzen.
-3 In der Verfügung ist darauf hinzuweisen, dass bei unbenutztem Ablauf der Frist der Anspruch auf Prämienverbilligung verwirkt.
+<sup>5</sup> Wer im Verlauf eines Kalenderjahres ohne Prämienverbilligung neu Anspruch auf wirtschaftliche Sozialhilfe hätte, hat das Gesuch binnen dreier Monate seit der entsprechenden Mitteilung einzureichen. \*
 
-Art. 24
+<sup>6</sup> Der Anspruch auf Prämienverbilligung verwirkt, wenn das Gesuch nicht rechtzeitig eingereicht wird. \*
 
-Verfügung und Meldung
+<sup>7</sup> Die Ausgleichskasse kann aus wichtigen Gründen die Frist zur Einreichung eines Gesuchs auf schriftlich begründeten Antrag hin bis zu 60 Tage erstrecken. In der schriftlichen Fristverlängerung ist darauf hinzuweisen, dass der Anspruch verwirkt, wenn das Gesuch nach Ablauf der Nachfrist eingereicht wird. \*
 
-1
+###### Art. 23 Prüfung der Gesuche
 
-Die Ausgleichskasse eröffnet ihren Entscheid in Form einer Verfügung.
+<sup>1</sup> Die Ausgleichskasse prüft die Gesuche auf Vollständigkeit, kontrolliert die Personalien und veranlasst die notwendigen Ergänzungen und Abklärungen.
 
-2
+<sup>2</sup> Sie hat durch Verfügung eine angemessene Frist für die Bekanntgabe der zusätzlichen Angaben oder die Einreichung zusätzlicher Unterlagen anzusetzen.
 
-Der Anspruch ist dem Versicherer zu melden.17
+<sup>3</sup> In der Verfügung ist darauf hinzuweisen, dass bei unbenutztem Ablauf der Frist der Anspruch auf Prämienverbilligung verwirkt.
 
-Art. 25
+###### Art. 24 Verfügung und Meldung
 
-Auszahlung
+<sup>1</sup> Die Ausgleichskasse eröffnet ihren Entscheid in Form einer Verfügung.
 
-1 Die Auszahlung der rechtskräftig verfügten Prämienverbilligung erfolgt an den Versicherer.17
+<sup>2</sup> Der Anspruch ist dem Versicherer zu melden. \*
 
-8
+###### Art. 25 Auszahlung
 
-Krankenversicherungsgesetz, kKVG
+<sup>1</sup> Die Auszahlung der rechtskräftig verfügten Prämienverbilligung erfolgt an den Versicherer. \*
 
-742.1
+<sup>2</sup> Auf die Leistung von Prämienverbilligung sind weder Vergütungs- noch Verzugszinsen geschuldet.
 
-2 Auf die Leistung von Prämienverbilligung sind weder Vergütungsnoch Verzugszinsen geschuldet.
-3 Der Regierungsrat kann die Auszahlung geringfügiger Beträge ausschliessen.
+<sup>3</sup> Der Regierungsrat kann die Auszahlung geringfügiger Beträge ausschliessen.
 
-Art. 26
+###### Art. 26–27 \* …
 
-…17
+###### Art. 28 Rückerstattungspflicht
 
-Art. 27
+<sup>1</sup> Zu Unrecht ausgerichtete Leistungen sind von der Ausgleichskasse bei den Personen, welche sie bezogen haben, zurückzufordern. \*
 
-…17
+<sup>2</sup> Der Rückforderungsanspruch verjährt binnen eines Jahres nach dem Zeitpunkt, in dem die Ausgleichskasse vom Sachverhalt Kenntnis erhielt.
 
-Art. 28
+<sup>3</sup> Der Rückforderungsanspruch verwirkt fünf Jahre nach der Auszahlung.
 
-Rückerstattungspflicht
+# 5 Pflegefinanzierung \*
 
-1 Zu Unrecht ausgerichtete Leistungen sind von der Ausgleichskasse
-bei den Personen, welche sie bezogen haben, zurückzufordern.17
-2 Der Rückforderungsanspruch verjährt binnen eines Jahres nach dem
-Zeitpunkt, in dem die Ausgleichskasse vom Sachverhalt Kenntnis erhielt.
-3 Der Rückforderungsanspruch verwirkt fünf Jahre nach der Auszahlung.
+## 5.1 Allgemeine Bestimmungen \*
 
-V.11
+###### Art. 28a \* Grundsatz
 
-PFLEGEFINANZIERUNG
+<sup>1</sup> Der Kanton übernimmt:
 
-A.
+- 1. die Restfinanzierung der Pflegeleistungen bei Krankheit gemäss Art. 25a Abs. 5 KVG[^14];
+- 2. zusammen mit den Krankenversicherern die Finanzierung der Akut- und Übergangspflege gemäss Art. 25a Abs. 2 KVG.
 
-Allgemeine Bestimmungen
+###### Art. 28b \* Koordination
 
-Art. 28a
-Grundsatz
-Der Kanton übernimmt:
-1. die Restfinanzierung der Pflegeleistungen bei Krankheit gemäss
-Art. 25a Abs. 5 KVG2;
-2. zusammen mit den Krankenversicherern die Finanzierung der
-Akut- und Übergangspflege gemäss Art. 25a Abs. 2 KVG.
-Art. 28b
+<sup>1</sup> Alle an der Aufgabenerfüllung Beteiligten haben den Vollzug der Bestimmungen betreffend die Pflegefinanzierung, die Ergänzungsleistungen und die Hilflosenentschädigung zu koordinieren.
 
-Koordination
+###### Art. 28c \* Meldepflicht bei veränderten Verhältnissen
 
-Alle an der Aufgabenerfüllung Beteiligten haben den Vollzug der Bestimmungen betreffend die Pflegefinanzierung, die Ergänzungsleistungen
-und die Hilflosenentschädigung zu koordinieren.
+<sup>1</sup> Die Bezügerinnen und Bezüger von Beiträgen an die Kosten der Pflegeleistungen oder Angehörigen sowie Dritte, denen die Leistung zukommt, haben jede wesentliche Änderung der für die Leistung massgebenden Verhältnisse zu melden.
 
-Stand: 1. Januar 2019
+## 5.2 Pflegeleistungen \*
 
-9
+###### Art. 28d \* Vergütung
 
-742.1
-Art. 28c
+<sup>1</sup> Die Vergütungen für die Pflegeleistungen sind zu tragen durch:
 
-Krankenversicherungsgesetz, kKVG
+- 1. den Krankenversicherer gemäss Art. 11 KVG[^15];
+- 2. die versicherte Person; und
+- 3. den Kanton.
 
-Meldepflicht bei veränderten Verhältnissen
+<sup>2</sup> Der Anteil des Krankenversicherers richtet sich nach den Bestimmungen der KLV[^16].
 
-Die Bezügerinnen und Bezüger von Beiträgen an die Kosten der Pflegeleistungen oder Angehörigen sowie Dritte, denen die Leistung zukommt,
-haben jede wesentliche Änderung der für die Leistung massgebenden
-Verhältnisse zu melden.
-B.
+<sup>3</sup> Versicherte Personen haben nach Vollendung des 18. Lebensjahres von den nicht von Sozialversicherungen gedeckten Pflegekosten neben der Kostenbeteiligung gemäss Art. 64 KVG:
 
-Pflegeleistungen
+- 1. bei Pflegeleistungen der Pflegeheime 20 Prozent des höchsten vom Bundesrat festgelegten Pflegebeitrages zu tragen;
+- 2. bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause je Tag 20 Prozent des höchsten vom Bundesrat festgelegten Pflegebeitrages zu tragen.
 
-Art. 28d
-1
+<sup>4</sup> Der Kanton übernimmt die verbleibenden Restkosten. Sie berechnen sich anhand der Pflegetaxe nach Bedarfsstufe beziehungsweise nach Art der Leistung und der Taxen für zuschlagsberechtigte Leistungen abzüglich der Beiträge des Krankenversicherers und der versicherten Person. \*
 
-1.
-2.
-3.
+###### Art. 28e \* Interkantonale Verhältnisse
 
-Vergütung
+<sup>1</sup> Die Restkosten der Pflegeleistungen, für deren Finanzierung der Kanton Nidwalden zuständig ist und die durch ausserkantonale Leistungserbringer erbracht werden, richten sich grundsätzlich nach der Referenztaxe gemäss Abs. 2 beziehungsweise der Norm-Pflegetaxe gemäss Art. 28i ff.
 
-Die Vergütungen für die Pflegeleistungen sind zu tragen durch:
-den Krankenversicherer gemäss Art. 11 KVG2;
-die versicherte Person; und
-den Kanton.
+<sup>2</sup> Der Regierungsrat legt für Pflegeleistungen ausserkantonaler Pflegeheime je Kalenderjahr eine Referenztaxe fest, die sich auf den Durchschnitt der ausgewiesenen und gewichteten Pflegekosten der letzten drei abgeschlossenen Kalenderjahre gemäss den geprüften Kostenrechnungen aller im Kanton als Leistungserbringer anerkannten Pflegeheime sowie auf die Entwicklung der Löhne gemäss dem aktuellen Nominallohnindex stützt.
 
-2 Der Anteil des Krankenversicherers richtet sich nach den Bestimmungen der KLV12.
-3 Versicherte Personen haben nach Vollendung des 18. Lebensjahres
-von den nicht von Sozialversicherungen gedeckten Pflegekosten neben
-der Kostenbeteiligung gemäss Art. 64 KVG:
-1. bei Pflegeleistungen der Pflegeheime 20 Prozent des höchsten
-vom Bundesrat festgelegten Pflegebeitrages zu tragen;
-2. bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause je Tag 20 Prozent des
-höchsten vom Bundesrat festgelegten Pflegebeitrages zu tragen.
-4 Der Kanton übernimmt die verbleibenden Restkosten. Sie berechnen
-sich anhand der Pflegetaxe nach Bedarfsstufe beziehungsweise nach
-Art der Leistung und der Taxen für zuschlagsberechtigte Leistungen
-abzüglich der Beiträge des Krankenversicherers und der versicherten
-Person.21
+<sup>3</sup> Kann der versicherten Person zum Zeitpunkt des Heimeintritts kein Pflegeheimplatz im Kanton Nidwalden zur Verfügung gestellt werden, so wird die Restfinanzierung nach den Regeln des Standortkantons des Leistungserbringers übernommen.
 
-Art. 28e
+<sup>4</sup> Der Kanton kann die kantonale Referenztaxe übersteigende Pflegekosten ausserkantonaler Pflegeheime zudem übernehmen:
 
-Interkantonale Verhältnisse
+- 1. wenn die versicherte Person auf ein bestimmtes Pflegeangebot angewiesen ist und dieses im Kanton nicht zur Verfügung steht; oder
+- 2. für die palliative Pflege in spezialisierten Einrichtungen.
 
-1 Die Restkosten der Pflegeleistungen ausserkantonaler Leistungserbringer, die für versicherte Personen mit Wohnsitz im Kanton Nidwalden
-erbracht werden, berechnen sich gestützt auf die Pflegetaxe des Kantons Nidwalden.
-2 Der Kanton kann gestützt auf interkantonale Vereinbarungen unter
-Vorbehalt der Genehmigung des Landrates die Restkosten der Pflegeleistungen für Personen mit ausserkantonalem Wohnsitz übernehmen.
+<sup>5</sup> Bei Pflegeleistungen von Pflegefachpersonen sowie von Organisationen der Krankenpflege und Hilfe zu Hause, die ausserhalb des Kantons Nidwalden erbracht werden, gelten die Regeln der Restfinanzierung des Standortkantons des Leistungserbringers.
 
-10
+<sup>6</sup> Der Kanton kann gestützt auf interkantonale Vereinbarungen unter Vorbehalt der Genehmigung des Landrates die Restkosten der Pflegeleistungen für Personen mit ausserkantonalem Wohnsitz übernehmen.
 
-Krankenversicherungsgesetz, kKVG
+###### Art. 28f \* Taxe für Pflegeleistungen 1. Pflegeheime a) individuelle Pflegetaxe
 
-742.1
+<sup>1</sup> Der Regierungsrat legt je Kalenderjahr für jedes Pflegeheim, das als Leistungserbringer anerkannt ist, je eine Taxe für Pflegeleistungen bei Krankheit fest (individuelle Pflegetaxe).
 
-Die Restkosten berechnen sich gestützt auf die Pflegetaxe des Kantons
-Nidwalden.
-3 Kann der versicherten Person zum Zeitpunkt des Heimeintritts kein
-Pflegeheimplatz im Kanton Nidwalden zur Verfügung gestellt werden, so
-wird die Restfinanzierung nach den Regeln des Standortkantons des
-Leistungserbringers übernommen.21
-4 Zusätzlich kann der Kanton bei ausserkantonaler Leistungserbringung Pflegekosten, welche die Pflegetaxe des Kantons Nidwalden übersteigen, übernehmen:
-1. wenn die versicherte Person auf ein bestimmtes Pflegeangebot angewiesen ist und dieses im Kanton nicht zur Verfügung steht; oder
+<sup>2</sup> Die individuelle Pflegetaxe umfasst eine Pflegetaxe für jede Pflegebedarfsstufe gemäss Art. 7a Abs. 3 KLV[^17] und mindestens eine Pflegetaxe für Pflegebedürftige mit einem besonders hohen Pflegebedarf. Die Pflegetaxen werden je Tag und Person festgelegt.
 
-2.
+<sup>3</sup> Die Pflegeheime dürfen für Pflegeleistungen keine die individuelle Pflegetaxe übersteigenden Beträge in Rechnung stellen.
 
-für die palliative Pflege in spezialisierten Einrichtungen.21
+###### Art. 28g \* b) Höhe
 
-Art. 28f
+<sup>1</sup> Für die Höhe der individuellen Pflegetaxen sind die Kosten massgebend, die bei wirksamer, zweckmässiger und wirtschaftlicher Leistungserbringung in der notwendigen Qualität anfallen.
 
-Taxe für Pflegeleistungen
-1. Festlegung
+<sup>2</sup> Bei der Festlegung der individuellen Pflegetaxe sind folgende Kriterien zu berücksichtigen:
 
-1 Der Regierungsrat legt je Kalenderjahr eine für alle als Leistungserbringer anerkannten Pflegeheime, Pflegefachpersonen sowie Organisationen der Krankenpflege und Hilfe zu Hause verbindliche Taxe fest:
-1. für Pflegeleistungen bei Krankheit (Pflegetaxen);
-2. für bestimmte ambulante Pflegeleistungen bei Krankheit, die mit
-einem erheblichen Mehraufwand verbunden sind (Zuschläge). Der
-Regierungsrat legt die zuschlagsberechtigten Leistungen und Leistungserbringer in einer Verordnung fest.21
-2 Die Pflegetaxe und die Zuschläge decken die Kosten für die erbrachten Pflegeleistungen, die durch die KLV22 anerkannt sind.21
+- 1. der Durchschnitt der ausgewiesenen Pflegekosten der letzten drei abgeschlossenen Kalenderjahre gemäss den geprüften Kostenrechnungen des jeweiligen Pflegeheims;
+- 2. der Durchschnitt der ausgewiesenen und gewichteten Pflegekosten der letzten drei abgeschlossenen Kalenderjahre gemäss den geprüften Kostenrechnungen aller im Kanton als Leistungserbringer anerkannten Pflegeheime; und
+- 3. die Entwicklung der Löhne gemäss dem aktuellen Nominallohnindex.
 
-Der Regierungsrat bestimmt:
-bei Pflegeleistungen der Pflegeheime für jede Pflegebedarfsstufe
-gemäss Art. 7a Abs. 3 KLV eine Pflegetaxe und zusätzlich für Pflegebedürftige mit einem besonders hohen Pflegebedarf mindestens
-eine Pflegetaxe. Die Pflegetaxen werden je Tag und Person festgelegt;
-2. bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a-c KLV eine Pflegetaxe. Die Vergütung richtet sich nach dem Zeitaufwand;
-3. bei ambulanten Pflegeleistungen der Pflegeheime, die als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, für
-jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a-c KLV eine Pflege3
+<sup>3</sup> Die Kriterien gemäss Abs. 2 Ziff. 1 und 2 sind bei der Festlegung der individuellen Pflegetaxe gleichwertig zu gewichten.
 
-1.
+<sup>4</sup> Der Regierungsrat kann bei der Berechnung der Pflegetaxen:
 
-Stand: 1. Januar 2019
+- 1. die Kostenrechnungen bereinigen, wenn dies aufgrund nachträglicher Änderungen des Bundesrechts erforderlich ist;
+- 2. weitere Kriterien berücksichtigen, wenn diese sachlich notwendig sind und auf die Berechnung nur einen geringen Einfluss haben. Der Regierungsrat legt die weiteren Kriterien in einer Verordnung fest.
 
-11
+###### Art. 28h \* c) neue Leistungserbringer
 
-742.1
+<sup>1</sup> Werden Leistungserbringer neu als Pflegeheim anerkannt, sind die vor der Neuzulassung ausgewiesenen Pflegekosten gemäss Art. 28g Abs. 2 Ziff. 1 nicht zu berücksichtigen.
 
-4.
+<sup>2</sup> Für die Jahre, in denen es an ausgewiesenen Pflegekosten mangelt, ist der Durchschnitt der ausgewiesenen und gewichteten Pflegekosten aller im Kanton als Leistungserbringer anerkannten Pflegeheime massgebend.
 
-Krankenversicherungsgesetz, kKVG
+###### Art. 28i \* 2. Pflegefachpersonen und Organisationen der Krankenpflege und Hilfe zu Hause a) Norm-Pflegetaxe
 
-taxe, die nicht höher als 90 Prozent derjenigen gemäss Ziff. 2 sein
-darf. Die Vergütung richtet sich nach Zeitaufwand;
-bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für jede zuschlagsberechtigte Leistung eine Taxe.21
+<sup>1</sup> Der Regierungsrat legt je Kalenderjahr eine für alle als Leistungserbringer anerkannten Pflegefachpersonen sowie Organisationen der Krankenpflege und Hilfe zu Hause verbindliche Taxe fest:
 
-4 Die Leistungserbringer dürfen für Pflegeleistungen keine die Taxe
-übersteigenden Vergütungen in Rechnung stellen.
+- 1. für ambulante Pflegeleistungen bei Krankheit (Norm-Pflegetaxe);
+- 2. für bestimmte ambulante Pflegeleistungen bei Krankheit, die mit einem erheblichen Mehraufwand verbunden sind (Zuschläge). Der Regierungsrat legt die zuschlagsberechtigten Leistungen und Leistungserbringer in einer Verordnung fest.
 
-Art. 28g
+<sup>2</sup> Der Regierungsrat bestimmt:
 
-2. Höhe
+- 1. bei ambulanten Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV[^18] eine Norm-Pflegetaxe. Die Vergütung richtet sich nach dem Zeitaufwand;
+- 2. bei ambulanten Pflegeleistungen der Pflegeheime, die als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV eine Norm-Pflegetaxe, die nicht höher als 90 Prozent derjenigen gemäss Ziff. 1 sein darf. Die Vergütung richtet sich nach dem Zeitaufwand;
+- 3. bei ambulanten Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für jede zuschlagsberechtigte Leistung eine Taxe; der Regierungsrat kann in einer Verordnung für bestimmte Leistungen nicht pauschalisierte Vergütungen (Einzelvergütungen) vorsehen, wenn dies sachlich notwendig ist.
 
-1 Für die Höhe der Taxen sind die Kosten massgebend, die bei wirksamer, zweckmässiger und wirtschaftlicher Leistungserbringung in der
-notwendigen Qualität anfallen.
-2 Die Daten der Führungsinstrumente gemäss Art. 28k und des Controllings gemäss Art. 28l bilden die Grundlage für die Festlegung der
-Taxen.21
+<sup>3</sup> Die Pflegefachpersonen sowie Organisationen der Krankenpflege und Hilfe zu Hause dürfen für ambulante Pflegeleistungen keine die Pflegetaxe übersteigenden Vergütungen in Rechnung stellen.
 
-Art. 28h
+###### Art. 28j \* b) Höhe
 
-3. Verfahren
+<sup>1</sup> Für die Höhe der Norm-Pflegetaxe sind die Kosten massgebend, die bei wirksamer, zweckmässiger und wirtschaftlicher Leistungserbringung in der notwendigen Qualität anfallen.
 
-1 Die Leistungserbringer haben jeweils für das Kalenderjahr spätestens
-bis 15. Juni vor dessen Beginn bei der Direktion einen Antrag zur Höhe
-der Pflegetaxe einzureichen.21
-2 Der Regierungsrat legt jeweils für das Kalenderjahr spätestens drei
-Monate vor dessen Beginn die Höhe der Pflegetaxe und der Zuschläge
-mittels Verfügung fest.21
-3 Die Leistungserbringer sind vor der Festlegung der Pflegetaxe anzuhören.13
-4 Die Rechtsmittel gegen den Entscheid über die Höhe der Pflegetaxe
-und der Zuschläge haben keine aufschiebende Wirkung, sofern diese
-durch die Rechtsmittelinstanz oder dessen Präsidium nicht gewährt
-wird.21
+<sup>2</sup> Die Daten der Führungsinstrumente und des Controllings bilden die Grundlage für die Festlegung der Norm-Pflegetaxe.
 
-Art. 28i
+<sup>3</sup> Die Entwicklung der Löhne gemäss dem aktuellen Nominallohnindex ist angemessen zu berücksichtigen.
 
-Beiträge an Pflegeleistungen
-1. Geltendmachung, Erlöschen des Anspruchs
+<sup>4</sup> Der Regierungsrat kann bei der Festlegung der Norm-Pflegetaxe weitere Kriterien berücksichtigen, wenn diese sachlich notwendig sind und auf die Berechnung nur einen geringen Einfluss haben. Der Regierungsrat legt die weiteren Kriterien in einer Verordnung fest.
 
-1 Will die versicherte Person Beiträge an die Kosten der Pflegeleistungen in Anspruch nehmen, hat sie beim Amt einen Antrag zu stellen.
-2 Die Verwirkung des Anspruchs auf Rückvergütung der Pflegeleistungen richtet sich nach den Bestimmungen des ATSG3.
+###### Art. 28k \* 3. Verfahren
 
-12
+<sup>1</sup> Die Leistungserbringer haben der Direktion ihre Kostenrechnung und Leistungsstatistik einzureichen. Die Organisationen der Krankenpflege und Hilfe zu Hause sowie die Pflegefachpersonen können einen Antrag zur Höhe der Norm-Pflegetaxe stellen. Der Regierungsrat legt den Termin für die Einreichung in einer Verordnung fest.
 
-Krankenversicherungsgesetz, kKVG
+<sup>2</sup> Der Regierungsrat legt jeweils spätestens drei Monate vor Beginn des Kalenderjahres die Höhe der Pflegetaxe und der Zuschläge mittels Verfügung fest.
 
-Art. 28j
+<sup>3</sup> Die Leistungserbringer sind vor der Festlegung der Pflegetaxe anzuhören.
 
-742.1
+<sup>4</sup> Die Rechtsmittel gegen den Entscheid über die Höhe der Pflegetaxe und der Zuschläge haben keine aufschiebende Wirkung, sofern diese durch die Rechtsmittelinstanz oder dessen Präsidium nicht gewährt wird.
 
-2. Verfahren
+###### Art. 28l \* Beiträge an Pflegeleistungen 1. Geltendmachung, Erlöschen des Anspruchs
 
-Der Regierungsrat regelt in einer Verordnung insbesondere:
-1. die Antragsstellung durch die versicherte Person;
-2. die Rechnungsstellung und die Abrechnung durch die Leistungserbringer;
-3. den Zeitpunkt und die Form des Entscheids über kantonale Beiträge durch das Amt;
-4. die Auszahlung der kantonalen Beiträge.
-Art. 28k
+<sup>1</sup> Will die versicherte Person Beiträge an die Kosten der Pflegeleistungen in Anspruch nehmen, hat sie beim Amt einen Antrag zu stellen.
 
-Führungsinstrumente
+<sup>2</sup> Die Verwirkung des Anspruchs auf Rückvergütung der Pflegeleistungen richtet sich nach den Bestimmungen des ATSG[^19].
 
-Die Leistungserbringer verfügen über geeignete Führungsinstrumente;
-insbesondere führen sie nach einheitlicher Methode zur Ermittlung ihrer
-Betriebs- und Investitionskosten und zur Erfassung ihrer Leistungen
-eine Kostenrechnung und eine Leistungsstatistik. Diese beinhalten alle
-notwendigen Daten für:
-1. die Beurteilung der Wirtschaftlichkeit der Leistungserbringung;
-2. Betriebsvergleiche mit kantonalen und ausserkantonalen Leistungserbringern;
-3. die Festlegung der Pflegetaxe;
-4. die Pflegeheimplanung.
-Art. 28l
+###### Art. 28m \* 2. Verfahren
 
-Controlling
+<sup>1</sup> Der Regierungsrat regelt in einer Verordnung insbesondere:
 
-1 Die Direktion hat die Einhaltung der bei der Leistungserbringung zu
-beachtenden Grundsätze gemäss Art. 28g Abs. 1 zu überwachen und
-die Wirtschaftlichkeit der Pflegeleistungen zu ermitteln.
-2 Sie kann Überprüfungen selber vornehmen oder durch Dritte ausführen lassen.
-3 Die Leistungserbringer sind verpflichtet, der Direktion alle für das
-Controlling erforderlichen Unterlagen gemäss Art. 28k zur Einsicht vorzulegen. Die Direktion bestimmt diese in einer Richtlinie.
+- 1. die Antragsstellung durch die versicherte Person;
+- 2. die Rechnungsstellung und die Abrechnung durch die Leistungserbringer;
+- 3. den Zeitpunkt und die Form des Entscheids über kantonale Beiträge durch das Amt;
+- 4. die Auszahlung der kantonalen Beiträge.
 
-C.
+###### Art. 28n \* Führungsinstrumente
 
-Akut- und Übergangspflege
+<sup>1</sup> Die Leistungserbringer verfügen über geeignete Führungsinstrumente; insbesondere führen sie nach einheitlicher Methode zur Ermittlung ihrer Betriebs- und Investitionskosten und zur Erfassung ihrer Leistungen eine Kostenrechnung und eine Leistungsstatistik. Diese beinhalten alle notwendigen Daten für:
 
-Art. 28m
+- 1. die Beurteilung der Wirtschaftlichkeit der Leistungserbringung;
+- 2. Betriebsvergleiche mit kantonalen und ausserkantonalen Leistungserbringern;
+- 3. die Festlegung der Pflegetaxe;
+- 4. die Pflegeheimplanung.
 
-Kostentragung, Verfahren
+###### Art. 28o \* Controlling
 
-1 Der Kanton trägt für die Kantonseinwohnerinnen und -einwohner den
-gemäss Art. 4 Ziff. 3 festgelegten Anteil an die Abgeltung der Akut- und
-Übergangspflege.
-2
+<sup>1</sup> Die Direktion hat die Einhaltung der bei der Leistungserbringung zu beachtenden Grundsätze gemäss Art. 28g Abs. 1 und Art. 28j Abs. 1 zu überwachen und die Wirtschaftlichkeit der Pflegeleistungen zu ermitteln.
 
-Der Regierungsrat regelt das Verfahren in einer Verordnung.
+<sup>2</sup> Sie kann Überprüfungen selber vornehmen oder durch Dritte ausführen lassen.
 
-Stand: 1. Januar 2019
+<sup>3</sup> Die Leistungserbringer sind verpflichtet, der Direktion alle für das Controlling erforderlichen Unterlagen gemäss Art. 28n zur Einsicht vorzulegen. Die Direktion bestimmt diese in einer Richtlinie.
 
-13
+### 5.2.3 Akut- und Übergangspflege
 
-742.1
-VI.
+###### Art. 28p \* Kostentragung, Verfahren
 
-Krankenversicherungsgesetz, kKVG
+<sup>1</sup> Der Kanton trägt für die Kantonseinwohnerinnen und ‑einwohner den gemäss Art. 4 Ziff. 3 festgelegten Anteil an die Abgeltung der Akut- und Übergangspflege.
 
-RECHTSSCHUTZ UND SCHIEDSGERICHT11
+<sup>2</sup> Der Regierungsrat regelt das Verfahren in einer Verordnung.
 
-Art. 29
+# 6 Rechtsschutz und Schiedsgericht \*
 
-Einsprache
+###### Art. 29 Einsprache
 
-1 Gegen Verfügungen kann binnen 30 Tagen nach erfolgter Zustellung
-bei der verfügenden Stelle Einsprache erhoben werden.
-2 Das Einspracheverfahren ist kostenlos. Parteientschädigungen werden in der Regel nicht ausgerichtet.
+<sup>1</sup> Gegen Verfügungen kann binnen 30 Tagen nach erfolgter Zustellung bei der verfügenden Stelle Einsprache erhoben werden.
 
-Art. 30
+<sup>2</sup> Das Einspracheverfahren ist kostenlos. Parteientschädigungen werden in der Regel nicht ausgerichtet.
 
-Beschwerde
+###### Art. 30 Beschwerde
 
-1 Einspracheentscheide können binnen 30 Tagen nach erfolgter Zustellung mit Beschwerde beim Versicherungsgericht angefochten werden.
-2 Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen
-Vorschriften nach dem Gesetz über die Sozialversicherungsrechtspflege
-(Sozialversicherungsrechtspflegegesetz, SRG7)20.
+<sup>1</sup> Einspracheentscheide können binnen 30 Tagen nach erfolgter Zustellung mit Beschwerde beim Versicherungsgericht angefochten werden.
 
-Art. 31
+<sup>2</sup> Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Sozialversicherungsrechtspflege (Sozialversicherungsrechtspflegegesetz, SRG[^20]). \*
 
-Schiedsgericht20
+###### Art. 31 \* Schiedsgericht
 
-Die Zusammensetzung des Schiedsgerichts gemäss Art. 89 KVG2 sowie das Verfahren richten sich nach dem Sozialversicherungsrechtspflegegesetz7.
-Art. 32
+<sup>1</sup> Die Zusammensetzung des Schiedsgerichts gemäss Art. 89 KVG[^21] sowie das Verfahren richten sich nach dem Sozialversicherungsrechtspflegegesetz[^22].
 
-VII.
+###### Art. 32 \* …
 
-…20
+# 7 Finanzielle Bestimmungen \*
 
-FINANZIELLE BESTIMMUNGEN11
+###### Art. 33 Finanzierung 1. Prämienverbilligung
 
-Art. 33
+<sup>1</sup> Die Prämienverbilligung wird finanziert durch Beiträge des Bundes und des Kantons.
 
-Finanzierung
-1. Prämienverbilligung
+###### Art. 34 \* …
 
-Die Prämienverbilligung wird finanziert durch Beiträge des Bundes und
-des Kantons.
-Art. 34
+###### Art. 35 3. Verwaltungskosten
 
-…14
+<sup>1</sup> Die Verwaltungskosten der Ausgleichskasse für den Vollzug dieses Gesetzes gehen zu Lasten des Kantons.
 
-Art. 35
+<sup>2</sup> Die Kosten für die Mitwirkung der Gemeinden tragen die politischen Gemeinden.
 
-3. Verwaltungskosten
+###### Art. 35a \* 4. Verlustscheine
 
-1 Die Verwaltungskosten der Ausgleichskasse für den Vollzug dieses
-Gesetzes gehen zu Lasten des Kantons.
-2 Die Kosten für die Mitwirkung der Gemeinden tragen die politischen
-Gemeinden.
+<sup>1</sup> Die Kosten für die Forderungen der Versicherer gemäss Art. 64a Abs. 4 KVG[^23] übernimmt der Kanton.
 
-14
+<sup>2</sup> Die Einnahmen aus Verlustscheinen, welche der Kanton gemäss Art. 64a Abs. 4 KVG bezahlt hat, gehen zu Gunsten des Kantons.
 
-Krankenversicherungsgesetz, kKVG
+###### Art. 36 \* …
 
-Art. 35a
+# 8 Übergangs- und schlussbestimmungen \*
 
-742.1
+###### Art. 37 Vollzug
 
-4. Verlustscheine15
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-1 Die Kosten für die Forderungen der Versicherer gemäss Art. 64a
-Abs. 4 KVG2 übernimmt der Kanton.
-2 Die Einnahmen aus Verlustscheinen, welche der Kanton gemäss
-Art. 64a Abs. 4 KVG bezahlt hat, gehen zu Gunsten des Kantons.
+###### Art. 38 Aufhebung bisherigen Rechts
 
-Art. 36
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-VIII.
+- 1. das Einführungsgesetz vom 28. April 1996 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz)[^24];
+- 2. die Vollziehungsverordnung vom 24. April 1996 zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsverordnung)[^25].
 
-…14
+###### Art. 38a \* Übergangsbestimmung zur Änderung vom 9. Juni 2010
 
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN11
+<sup>1</sup> Der Regierungsrat legt die Pflegetaxe für das Jahr 2011 spätestens bis zum 30. September 2010 oder im Monat des Inkrafttretens dieses Artikels mittels Verfügung fest.
 
-Art. 37
+###### Art. 38b \* Übergangsbestimmung zur Änderung vom 21. Oktober 2020
 
-Vollzug
+<sup>1</sup> Für das erste Jahr nach Inkrafttreten der Änderung vom 21. Oktober 2020 setzt der Regierungsrat die individuellen Pflegetaxen für Pflegeheime zu Jahresbeginn fest.
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 38
+<sup>2</sup> Pflegeleistungen, die vor der Festlegung erbracht werden, sind gestützt auf provisorische Pflegetaxen zu vergüten.
 
-Aufhebung bisherigen Rechts
+###### Art. 39 Inkrafttreten
 
-Folgende Erlasse werden aufgehoben:
-1. das Einführungsgesetz vom 28. April 1996 zum Bundesgesetz über
-die Krankenversicherung (Krankenversicherungsgesetz)9;
-2. die Vollziehungsverordnung vom 24. April 1996 zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsverordnung)10.
-Art. 38a
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Übergangsbestimmung zur Änderung
-vom 9. Juni 201013
-
-Der Regierungsrat legt die Pflegetaxe für das Jahr 2011 spätestens bis
-zum 30. September 2010 oder im Monat des Inkrafttretens dieses Artikels mittels Verfügung fest.
-Art. 39
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-2
-
-Es tritt auf den 1. Januar 2007 in Kraft.
-
-1
+<sup>2</sup> Es tritt auf den 1. Januar 2007 in Kraft.
 
 A 2006, 1761; A 2007, 5
-SR 832.10
-3
-SR 830.1
-4
-NG 761.1
-2
 
-Stand: 1. Januar 2019
+# Änderungstabelle - Nach Beschluss
 
-15
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.10.2006 | 01.01.2007 | Erlass | Erstfassung | A 2006, 1761; A 2007, 5 |
+| 09.06.2010 | 01.01.2011 | Erlasstitel | geändert | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 4 Abs. 1, 3. | geändert | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 5 Abs. 1, 2. | geändert | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 6a | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Titel 5 | geändert | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Titel 5.1 | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28a | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28b | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28c | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Titel 5.2 | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28d | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28f | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28g | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28h | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28i | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28j | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28k | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28l | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 28m | eingefügt | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Titel 6 | geändert | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Titel 7 | geändert | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Titel 8 | geändert | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 38a | eingefügt | A 2010, 1093, 1575 |
+| 19.10.2011 | 31.12.2011 | Art. 4 Abs. 1, 2. | aufgehoben | A 2011, 1357; A 2012, 100 |
+| 19.10.2011 | 31.12.2011 | Art. 34 | aufgehoben | A 2011, 1357; A 2012, 100 |
+| 19.10.2011 | 31.12.2011 | Art. 36 | aufgehoben | A 2011, 1357; A 2012, 100 |
+| 27.06.2012 | 01.01.2012 | Art. 5 Abs. 1, 6. | geändert | A 2012, 1047, 1602 |
+| 27.06.2012 | 01.01.2012 | Art. 7 Abs. 1, 3a. | eingefügt | A 2012, 1047, 1602 |
+| 27.06.2012 | 01.01.2012 | Titel 3.1 | geändert | A 2012, 1047, 1602 |
+| 27.06.2012 | 01.01.2012 | Titel 3.2 | geändert | A 2012, 1047, 1602 |
+| 27.06.2012 | 01.01.2012 | Art. 9a | eingefügt | A 2012, 1047, 1602 |
+| 27.06.2012 | 01.01.2012 | Art. 35a | eingefügt | A 2012, 1047, 1602 |
+| 24.10.2012 | 01.01.2014 | Art. 5 Abs. 1, 1. | geändert | A 2012, 1644; A 2013, 981, 1221; A 2013, 1460, 1931 |
+| 24.10.2012 | 01.01.2014 | Art. 12 | totalrevidiert | A 2012, 1644; A 2013, 981, 1221; A 2013, 1460, 1931 |
+| 04.09.2013 | 01.01.2014 | Art. 2 Abs. 3 | geändert | A 2013, 1462, 1931 |
+| 04.09.2013 | 01.01.2014 | Art. 5 Abs. 1, 7. | geändert | A 2013, 1462, 1931 |
+| 04.09.2013 | 01.01.2014 | Art. 22 Abs. 1 | geändert | A 2013, 1462, 1931 |
+| 04.09.2013 | 01.01.2014 | Art. 24 Abs. 2 | geändert | A 2013, 1462, 1931 |
+| 04.09.2013 | 01.01.2014 | Art. 25 Abs. 1 | geändert | A 2013, 1462, 1931 |
+| 04.09.2013 | 01.01.2014 | Art. 26 | aufgehoben | A 2013, 1462, 1931 |
+| 04.09.2013 | 01.01.2014 | Art. 27 | aufgehoben | A 2013, 1462, 1931 |
+| 04.09.2013 | 01.01.2014 | Art. 28 Abs. 1 | geändert | A 2013, 1462, 1931 |
+| 22.10.2014 | 01.01.2015 | Art. 9a Abs. 3 | geändert | A 2014, 1873; A 2015, 52 |
+| 29.06.2016 | 01.01.2017 | Art. 30 Abs. 2 | geändert | A 2016, 1169, 1604 |
+| 29.06.2016 | 01.01.2017 | Art. 31 | totalrevidiert | A 2016, 1169, 1604 |
+| 29.06.2016 | 01.01.2017 | Art. 32 | aufgehoben | A 2016, 1169, 1604 |
+| 13.12.2017 | 01.01.2019 | Art. 7 Abs. 1, 3. | geändert | A 2017, 2183; 2018, 584 |
+| 13.12.2017 | 01.01.2019 | Art. 28d Abs. 4 | geändert | A 2017, 2183; 2018, 584 |
+| 23.09.2020 | 01.01.2021 | Art. 12 Abs. 2 | geändert | A 2020, 1932, 2456 |
+| 23.09.2020 | 01.01.2021 | Art. 12 Abs. 3, 1. | geändert | A 2020, 1932, 2456 |
+| 23.09.2020 | 01.01.2021 | Art. 14 Abs. 1 | geändert | A 2020, 1932, 2456 |
+| 23.09.2020 | 01.01.2021 | Art. 17 Abs. 4 | geändert | A 2020, 1932, 2456 |
+| 23.09.2020 | 01.01.2021 | Art. 20a | eingefügt | A 2020, 1932, 2456 |
+| 23.09.2020 | 01.01.2021 | Art. 22 Abs. 3 | geändert | A 2020, 1932, 2456 |
+| 23.09.2020 | 01.01.2021 | Art. 22 Abs. 4 | geändert | A 2020, 1932, 2456 |
+| 23.09.2020 | 01.01.2021 | Art. 22 Abs. 5 | geändert | A 2020, 1932, 2456 |
+| 23.09.2020 | 01.01.2021 | Art. 22 Abs. 6 | geändert | A 2020, 1932, 2456 |
+| 23.09.2020 | 01.01.2021 | Art. 22 Abs. 7 | geändert | A 2020, 1932, 2456 |
+| 21.10.2020 | 01.01.2021 | Art. 28e | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28f | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28g | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28h | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28l | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28m | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28n | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28o | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28p | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 38b | eingefügt | A 2020, 2109, 2456; 2021, 124 |
 
-742.1
-5
+# Änderungstabelle - Nach Artikel
 
-Krankenversicherungsgesetz, kKVG
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.10.2006 | 01.01.2007 | Erstfassung | A 2006, 1761; A 2007, 5 |
+| Erlasstitel | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Art. 2 Abs. 3 | 04.09.2013 | 01.01.2014 | geändert | A 2013, 1462, 1931 |
+| Art. 4 Abs. 1, 2. | 19.10.2011 | 31.12.2011 | aufgehoben | A 2011, 1357; A 2012, 100 |
+| Art. 4 Abs. 1, 3. | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Art. 5 Abs. 1, 1. | 24.10.2012 | 01.01.2014 | geändert | A 2012, 1644; A 2013, 981, 1221; A 2013, 1460, 1931 |
+| Art. 5 Abs. 1, 2. | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Art. 5 Abs. 1, 6. | 27.06.2012 | 01.01.2012 | geändert | A 2012, 1047, 1602 |
+| Art. 5 Abs. 1, 7. | 04.09.2013 | 01.01.2014 | geändert | A 2013, 1462, 1931 |
+| Art. 6a | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 7 Abs. 1, 3. | 13.12.2017 | 01.01.2019 | geändert | A 2017, 2183; 2018, 584 |
+| Art. 7 Abs. 1, 3a. | 27.06.2012 | 01.01.2012 | eingefügt | A 2012, 1047, 1602 |
+| Titel 3.1 | 27.06.2012 | 01.01.2012 | geändert | A 2012, 1047, 1602 |
+| Titel 3.2 | 27.06.2012 | 01.01.2012 | geändert | A 2012, 1047, 1602 |
+| Art. 9a | 27.06.2012 | 01.01.2012 | eingefügt | A 2012, 1047, 1602 |
+| Art. 9a Abs. 3 | 22.10.2014 | 01.01.2015 | geändert | A 2014, 1873; A 2015, 52 |
+| Art. 12 | 24.10.2012 | 01.01.2014 | totalrevidiert | A 2012, 1644; A 2013, 981, 1221; A 2013, 1460, 1931 |
+| Art. 12 Abs. 2 | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
+| Art. 12 Abs. 3, 1. | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
+| Art. 14 Abs. 1 | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
+| Art. 17 Abs. 4 | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
+| Art. 20a | 23.09.2020 | 01.01.2021 | eingefügt | A 2020, 1932, 2456 |
+| Art. 22 Abs. 1 | 04.09.2013 | 01.01.2014 | geändert | A 2013, 1462, 1931 |
+| Art. 22 Abs. 3 | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
+| Art. 22 Abs. 4 | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
+| Art. 22 Abs. 5 | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
+| Art. 22 Abs. 6 | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
+| Art. 22 Abs. 7 | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
+| Art. 24 Abs. 2 | 04.09.2013 | 01.01.2014 | geändert | A 2013, 1462, 1931 |
+| Art. 25 Abs. 1 | 04.09.2013 | 01.01.2014 | geändert | A 2013, 1462, 1931 |
+| Art. 26 | 04.09.2013 | 01.01.2014 | aufgehoben | A 2013, 1462, 1931 |
+| Art. 27 | 04.09.2013 | 01.01.2014 | aufgehoben | A 2013, 1462, 1931 |
+| Art. 28 Abs. 1 | 04.09.2013 | 01.01.2014 | geändert | A 2013, 1462, 1931 |
+| Titel 5 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Titel 5.1 | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28a | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28b | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28c | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Titel 5.2 | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28d | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28d Abs. 4 | 13.12.2017 | 01.01.2019 | geändert | A 2017, 2183; 2018, 584 |
+| Art. 28e | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28f | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28f | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28g | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28g | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28h | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28h | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28i | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28j | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28k | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28l | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28l | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28m | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28m | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28n | 21.10.2020 | 01.01.2021 | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28o | 21.10.2020 | 01.01.2021 | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28p | 21.10.2020 | 01.01.2021 | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| Titel 6 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Art. 30 Abs. 2 | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1169, 1604 |
+| Art. 31 | 29.06.2016 | 01.01.2017 | totalrevidiert | A 2016, 1169, 1604 |
+| Art. 32 | 29.06.2016 | 01.01.2017 | aufgehoben | A 2016, 1169, 1604 |
+| Titel 7 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Art. 34 | 19.10.2011 | 31.12.2011 | aufgehoben | A 2011, 1357; A 2012, 100 |
+| Art. 35a | 27.06.2012 | 01.01.2012 | eingefügt | A 2012, 1047, 1602 |
+| Art. 36 | 19.10.2011 | 31.12.2011 | aufgehoben | A 2011, 1357; A 2012, 100 |
+| Titel 8 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Art. 38a | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 38b | 21.10.2020 | 01.01.2021 | eingefügt | A 2020, 2109, 2456; 2021, 124 |
 
-NG 762.1
-NG 521.1
-NG 264.1
-8
-NG 161.3
-9
-A 1996, 557
-10
-A 1996, 903, 1516
-11
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit
-1. Januar 2011
-12
-SR 832.112.31
-13
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit
-16. August 2010
-14
-Fassung gemäss Landratsbeschluss vom 19. Oktober 2011, A 2011, 1357; A 2012, 100;
-in Kraft seit 31. Dezember 2011
-15
-Fassung gemäss Landratsbeschluss vom 27. Juni 2012, A 2012, 1047, 1602, in Kraft
-seit 1. Januar 2012
-16
-Fassung gemäss Landratsbeschluss vom 24. Oktober 2012, A 2012, 1644; A 2013, 981,
-1221; A 2013, 1460, 1931; in Kraft seit 1. Januar 2014
-17
-Fassung gemäss Landratsbeschluss vom 4. September 2013, A 2013, 1462, 1931; in
-Kraft seit 1. Januar 2014
-18
-SR 832.102
-19
-Fassung gemäss Landratsbeschluss vom 22. Oktober 2014, A 2014, 1873; A 2015, 52;
-in Kraft seit 1. Januar 2015
-20
-Fassung gemäss Landratsbeschluss vom 29. Juni 2016, A 2016, 1169, 1604; in Kraft
-seit 1. Januar 2017
-21
-Fassung gemäss Landratsbeschluss vom 13. Dezember 2017, A 2017, 2183; 2018,
-584; in Kraft seit 1. Januar 2019
-22
-SR 832.112.31
-6
-7
-
-16
+[^1]: SR 832.10
+[^2]: SR 832.10
+[^3]: SR 832.102
+[^4]: SR 830.1
+[^5]: SR 832.10
+[^6]: SR 832.102
+[^7]: SR 832.10
+[^8]: SR 832.10
+[^9]: NG 761.1
+[^10]: SR 822.41
+[^11]: NG 761.1
+[^12]: NG 762.1
+[^13]: NG 521.1
+[^14]: SR 832.10
+[^15]: SR 832.10
+[^16]: SR 832.112.31
+[^17]: SR 832.112.31
+[^18]: SR 832.112.31
+[^19]: SR 830.1
+[^20]: NG 264.1
+[^21]: SR 832.10
+[^22]: NG 264.1
+[^23]: SR 832.10
+[^24]: A 1996, 557
+[^25]: A 1996, 903, 1516
