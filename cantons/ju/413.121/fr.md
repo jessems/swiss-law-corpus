@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.121"
 title: "Ordonnance concernant le fonds pour le soutien aux formations professionnelles"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/50746/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9592"
 format: "pdf"
 ---
@@ -61,8 +61,8 @@ les montants facturés, encaissés, ouverts et en contentieux.
 Indemnisation
 
 Art. 4 1 Les caisses perçoivent pour leurs tâches une indemnisation forfaitaire
-correspondant à 3 % de la totalité des montants facturés au titre de la
-contribution du fonds.
+correspondant à 3,5 % de la totalité des montants facturés au titre de la
+contribution du fonds.4)
 2
 
 Le Gouvernement revoit ce taux en cas de modification du taux de
@@ -72,17 +72,7 @@ contribution.
 
 413.121
 
-Contentieux
-
-Art. 5 1 Les caisses remettent semestriellement à l'administration du fonds la
-liste des entreprises en demeure faisant l'objet d'une poursuite.
-2 Le fonds verse une indemnité aux caisses en fonction du nombre de cas
-
-annoncés conformément à l'alinéa 1. Le montant de l'indemnité est de six
-francs par cas annoncé semestriellement.
-3 Le fonds verse aux caisses une indemnité forfaitaire de cinq francs par acte
-
-de défaut de biens, ainsi que l’indemnisation impayée.
+Art. 55)
 CHAPITRE III : Participation aux actions de formation
 Prestations du
 fonds
@@ -117,10 +107,6 @@ cantonales ou les contributions des organisations du monde du travail
 obtenues ou attendues;
 g) les mesures utilisées pour assurer le contrôle de la qualité.
 
-2
-
-413.121
-
 Délai
 
 Art. 8 La requête doit être adressée au plus tard trois mois avant le début de
@@ -130,6 +116,11 @@ Décision
 
 Art. 9 1 Le conseil de direction du fonds statue sur la requête par écrit dans
 les deux mois dès son dépôt.
+
+2
+
+413.121
+
 2 Sauf cas de refus, il arrête la promesse de participation du fonds à la mesure
 
 considérée.
@@ -171,20 +162,19 @@ Collaboration
 
 Art. 14 Le conseil de direction et les caisses d'allocations familiales
 collaborent dans l'application de la présente législation.
-
-3
-
-413.121
-
 CHAPITRE V : Conseil de direction
+
 Composition
 
 Art. 15 1 Le conseil de direction est composé de six membres nommés par le
 Gouvernement et comportant :
-a) deux représentants de l'Etat, dont le chef du Service de la formation des
-niveaux secondaire II et tertiaire;
+a)4) deux représentants de l'Etat, dont le chef du Service de la formation
+postobligatoire;
 b) deux représentants des associations patronales proposés par ces
 dernières;
+3
+
+413.121
 c) deux représentants des syndicats proposés par ces derniers.
 2 Le conseil de direction choisit son président et son vice-président parmi les
 
@@ -224,22 +214,21 @@ prestations;
 b) ratifier le budget général du fonds;
 c) proposer au Gouvernement le taux de la contribution au fonds;
 d) s’assurer de l’affectation correcte des sommes allouées;
-4
-
-413.121
 e) remettre à la fin de chaque exercice son rapport d'activité au
 Gouvernement;
 f) élaborer le cahier des charges de l’administrateur et veiller à son respect;
 g) édicter les directives d’application nécessaires.
-2
+2 Les dispositions sur la responsabilité des employés de l'Etat s'appliquent par
 
-Les dispositions sur la responsabilité des fonctionnaires de l'Etat
-s'appliquent par analogie aux membres du conseil de direction.
+analogie aux membres du conseil de direction.4)
 Groupes de
 travail
 
 Art. 21 1 Le conseil de direction peut constituer des groupes de travail pour
 traiter de sujets particuliers.
+4
+
+413.121
 2 Il peut faire appel à des experts.
 
 Indemnités
@@ -258,8 +247,7 @@ Administrateur
 
 Art. 24 1 L’administration du fonds est assumée par un administrateur.
 L’administrateur est subordonné au conseil de direction. Il est rattaché
-administrativement au Service de la formation des niveaux secondaire II et
-tertiaire.
+administrativement au Service de la formation postobligatoire.4)
 2
 
 Compétences
@@ -276,10 +264,6 @@ d) de tenir la comptabilité générale du fonds;
 e) de préparer le budget annuel et de le soumettre au conseil de direction;
 f) d’obtenir des caisses d’allocations familiales les données relatives à la
 masse salariale totale annoncée par chaque employeur affilié;
-
-5
-
-413.121
 g) de proposer au conseil de direction le taux de la contribution de
 l'employeur;
 h) d’encourager le développement d’actions en faveur des formations
@@ -289,6 +273,11 @@ i) de promouvoir le fonds auprès des entreprises et des associations
 concernées dans diverses manifestations et visites d’entreprises;
 j) d’élaborer le rapport annuel de gestion du fonds;
 k) d’exécuter les autres tâches relatives à la gestion du fonds.
+
+5
+
+413.121
+
 CHAPITRE VII : Fonds existants
 Procédure de
 reconnaissance
@@ -298,8 +287,8 @@ requête écrite dans ce sens au conseil de direction.
 2
 
 Le conseil de direction instruit le dossier et transmet ce dernier au
-Département de la Formation, de la Culture et des Sports pour préavis à
-l'intention du Gouvernement.
+département auquel est rattaché le Service de la formation postobligatoire
+pour préavis à l'intention du Gouvernement.4)
 3 Le Gouvernement statue sur la reconnaissance.
 
 CHAPITRE VIII : Disposition finale
@@ -318,9 +307,17 @@ Le chancelier : Sigismond Jacquod
 2)
 3)
 
+4)
+
+5)
+
 RSJU 413.12
 RS 831.10
 Nouvelle teneur selon le ch. VIII de l'ordonnance du 29 mai 2012 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet 2012
+Nouvelle teneur selon le ch. I de l'ordonnance du 1er décembre 2020, en vigueur depuis le
+1er janvier 2021
+Abrogé par le ch. I de l'ordonnance du 1er décembre 2020, en vigueur depuis le 1er janvier
+2021
 
 6
