@@ -5,2937 +5,1385 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/796"
 title: "Verordnung vom 7. November 2018 über Geldspiele (Geldspielverordnung, VGS)"
 short: "VGS"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-796-20190701-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2018-796-20210101-de-xml-6.xml"
+format: "akn"
 ---
 
-Verordnung
-über Geldspiele
-
 935.511
+
+Verordnung <br>über Geldspiele
 
 (Geldspielverordnung, VGS)
-vom 7. November 2018 (Stand am 1. Juli 2019)
+
+vom 7. November 2018 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf das Geldspielgesetz vom 29. September 20171 (BGS),
+
+gestützt auf das Geldspielgesetz vom 29. September 2017[^1] (BGS),
+
 verordnet:
 
-1. Kapitel: Begriffe
-Art. 1
+# 1. Kapitel: Begriffe
 
-Geldspiele im privaten Kreis
-(Art. 1 Abs. 2 Bst. a BGS)
+###### Art. 1 Geldspiele im privaten Kreis (Art. 1 Abs. 2 Bst. a BGS)
 
 Als Geldspiel im privaten Kreis gilt ein Geldspiel, das die folgenden Voraussetzungen erfüllt:
-a.
 
-Es wird weder gewerbsmässig noch gestützt auf eine öffentliche Bekanntmachung durchgeführt.
+- a. Es wird weder gewerbsmässig noch gestützt auf eine öffentliche Bekanntmachung durchgeführt.
+- b. Die Anzahl Spielerinnen und Spieler ist klein; sie ist sehr klein, sofern zwischen ihnen ausserhalb des Spiels keine Bindung, insbesondere familiärer oder beruflicher Art, besteht.
+- c. Den Spielerinnen und Spielern werden über ihren Einsatz hinaus keinerlei Kosten oder Gebühren auferlegt.
+- d. Die Summe der Spielgewinne ist tief und entspricht der Summe aller Einsätze.
 
-b.
-
-Die Anzahl Spielerinnen und Spieler ist klein; sie ist sehr klein, sofern zwischen ihnen ausserhalb des Spiels keine Bindung, insbesondere familiärer
-oder beruflicher Art, besteht.
-
-c.
-
-Den Spielerinnen und Spielern werden über ihren Einsatz hinaus keinerlei
-Kosten oder Gebühren auferlegt.
-
-d.
-
-Die Summe der Spielgewinne ist tief und entspricht der Summe aller Einsätze.
-
-Art. 2
-
-Geschicklichkeitsspiele
-(Art. 3 Bst. d BGS)
+###### Art. 2 Geschicklichkeitsspiele (Art. 3 Bst. d BGS)
 
 Als Geschicklichkeitsspiel gilt ein Geldspiel, das insbesondere die folgenden Voraussetzungen erfüllt:
-a.
 
-Geschickte Spielerinnen und Spieler können über eine grössere Zahl von
-Spieleinheiten einen höheren Gewinn erzielen als andere Spielerinnen und
-Spieler.
+- a. Geschickte Spielerinnen und Spieler können über eine grössere Zahl von Spieleinheiten einen höheren Gewinn erzielen als andere Spielerinnen und Spieler.
+- b. Beim Blindspiel ist die Wahrscheinlichkeit gering, einen Gewinn zu erzielen.
+- c. Die Spielerinnen und Spieler haben mehrere Optionen zur Beeinflussung des Spielverlaufs.
+- d. Ein erfolgreiches Spiel erfordert Fertigkeiten einer gewissen Komplexität.
 
-b.
+###### Art. 3 Spielbankenspiele (Art. 3 Bst. g BGS)
 
-Beim Blindspiel ist die Wahrscheinlichkeit gering, einen Gewinn zu erzielen.
+An demselben Spielbankenspiel können gleichzeitig höchstens 1000 Spielerinnen und Spieler teilnehmen. Diese maximale Teilnehmerzahl gilt nicht für Jackpots.
 
-c.
+# 2. Kapitel: Spielbanken
 
-Die Spielerinnen und Spieler haben mehrere Optionen zur Beeinflussung des
-Spielverlaufs.
+## 1. Abschnitt: Konzessionen
 
-AS 2018 5155
-1
-SR 935.51
+###### Art. 4 Beurteilung der wirtschaftlichen Überlebensfähigkeit (Art. 8 Abs. 1 Bst. a Ziff. 3 BGS)
 
-1
+Beantragt die Gesuchstellerin eine Erweiterung der Konzession um das Recht, Spiele online durchzuführen, so prüft die Eidgenössische Spielbankenkommission (ESBK) die wirtschaftliche Überlebensfähigkeit separat für das Online-Angebot und das landbasierte Angebot.
 
-935.511
-d.
-Art. 3
+###### Art. 5 Prüfung des volkswirtschaftlichen Nutzens (Art. 8 Abs. 1 Bst. a Ziff. 5 BGS)
 
-Dienstleistungsgewerbe
+Die ESBK prüft den volkswirtschaftlichen Nutzen der Gesuchstellerin für die Standortregion aufgrund der Auswirkungen auf:
 
-Ein erfolgreiches Spiel erfordert Fertigkeiten einer gewissen Komplexität.
-Spielbankenspiele
-(Art. 3 Bst. g BGS)
+- a. Arbeitsmarkt;
+- b. Tourismus;
+- c. öffentliche Hand, insbesondere bezüglich der Steuereinnahmen;
+- d. angestammte Betriebe;
+- e. Kosten im Gesundheits- und Sozialwesen.
 
-An demselben Spielbankenspiel können gleichzeitig höchstens 1000 Spielerinnen
-und Spieler teilnehmen. Diese maximale Teilnehmerzahl gilt nicht für Jackpots.
+###### Art. 6 Wichtigste Geschäftspartnerinnen und Geschäftspartner (Art. 8 Abs. 1 Bst. b und c BGS)
 
-2. Kapitel: Spielbanken
-1. Abschnitt: Konzessionen
-Art. 4
+Als wichtigste Geschäftspartnerinnen und Geschäftspartner gelten natürliche und juristische Personen, die aufgrund ihrer Geschäftsbeziehung den Betrieb der Spielbank beeinflussen können.
 
-Beurteilung der wirtschaftlichen Überlebensfähigkeit
-(Art. 8 Abs. 1 Bst. a Ziff. 3 BGS)
+###### Art. 7 Wirtschaftlich Berechtigte (Art. 8 Abs. 1 Bst. b und c BGS)
 
-Beantragt die Gesuchstellerin eine Erweiterung der Konzession um das Recht,
-Spiele online durchzuführen, so prüft die Eidgenössische Spielbankenkommission
-(ESBK) die wirtschaftliche Überlebensfähigkeit separat für das Online-Angebot und
-das landbasierte Angebot.
-Art. 5
+<sup>1</sup> Als wirtschaftlich Berechtigte gelten Personen, deren direkte oder indirekte Beteiligung am Aktienkapital der Gesuchstellerin mindestens fünf Prozent beträgt, sowie Personen oder stimmrechtsverbundene Personengruppen, die mindestens fünf Prozent aller Stimmrechte besitzen.
 
-Prüfung des volkswirtschaftlichen Nutzens
-(Art. 8 Abs. 1 Bst. a Ziff. 5 BGS)
+<sup>2</sup> Personen, die eine Beteiligung nach Absatz 1 besitzen, müssen der ESBK eine Erklärung abgeben, ob sie die Beteiligung für sich oder treuhänderisch für Dritte besitzen und ob sie anderen für diese Beteiligung Optionen oder ähnliche Rechte eingeräumt haben.
 
-Die ESBK prüft den volkswirtschaftlichen Nutzen der Gesuchstellerin für die
-Standortregion aufgrund der Auswirkungen auf:
-a.
+###### Art. 8 Guter Ruf (Art. 8 Abs. 1 Bst. b Ziff. 1 BGS)
 
-Arbeitsmarkt;
+<sup>1</sup> Die Anforderung des guten Rufs ist insbesondere nicht erfüllt, wenn die Gesuchstellerin, eine ihrer wichtigsten Geschäftspartnerinnen oder einer ihrer wichtigsten Geschäftspartner oder die an der Gesuchstellerin wirtschaftlich Berechtigten ohne die notwendige schweizerische Bewilligung Geldspiele durchführen oder durchgeführt haben. Dies ist insbesondere dann der Fall, wenn sie den Schweizer Markt vom Ausland aus gezielt bearbeitet haben.
 
-b.
+<sup>2</sup> Die Anforderung des guten Rufs ist auch nicht erfüllt, wenn die Gesuchstellerin, eine ihrer wichtigsten Geschäftspartnerinnen oder einer ihrer wichtigsten Geschäftspartner oder die an der Gesuchstellerin wirtschaftlich Berechtigten auf der Sperrliste nach Artikel 86 Absatz 3 BGS stehen oder während mehrerer Monate auf dieser Liste gestanden haben.
 
-Tourismus;
+<sup>3</sup> Die Anforderung des guten Rufs muss während fünf Jahren vor der Einreichung des Gesuchs und bis zum Abschluss des Verfahrens erfüllt sein. Die Prüfung kann sich auf einen Zeitraum von mehr als fünf Jahren beziehen, wenn es aufgrund der Schwere der vorgeworfenen Taten gerechtfertigt ist, ausser in dem Fall nach Absatz 1 zweiter Satz, in dem die Prüfung sich auf keinen Fall auf einen Zeitraum von mehr als fünf Jahre beziehen darf.
 
-c.
+<sup>4</sup> Die Lieferantinnen und Lieferanten von Geldspielen oder Online-Spielplattformen können die Anforderung des guten Rufs erfüllen, auch wenn sie Spiele oder Online-Spielplattformen an Veranstalterinnen liefern oder geliefert haben, die die Anforderung des guten Rufs nicht erfüllen.
 
-öffentliche Hand, insbesondere bezüglich der Steuereinnahmen;
+<sup>5</sup> Die Gesuchstellerin überprüft den guten Ruf ihrer wirtschaftlich Berechtigten sowie ihrer wichtigsten Geschäftspartnerinnen und Geschäftspartner.
 
-d.
+<sup>6</sup> Eine Bankenbewilligung der Eidgenössischen Finanzmarktaufsicht reicht für deren Inhaberin oder Inhaber als Nachweis des guten Rufs.
 
-angestammte Betriebe;
+<sup>7</sup> Die Gesuchstellerin liefert der ESBK die zur Prüfung ihres guten Rufs nötigen Informationen, insbesondere eine umfassende Liste der allfälligen strafrechtlichen Verurteilungen und abgeschlossenen oder hängigen Strafverfahren, die sie betreffen.
 
-e.
+<sup>8</sup> Auf Verlangen der ESBK liefert sie ausserdem die Informationen, die zum Nachweis des guten Rufs ihrer wirtschaftlich Berechtigten und ihrer wichtigsten Geschäftspartnerinnen und Geschäftspartner nötig sind.
 
-Kosten im Gesundheits- und Sozialwesen.
+###### Art. 9 Unabhängige Geschäftsführung (Art. 8 Abs. 1 Bst. b Ziff. 2 und Bst. d BGS)
 
-Art. 6
+<sup>1</sup> Die Anforderung der Gewähr für eine unabhängige Geschäftsführung ist erfüllt, wenn die Gesuchstellerin alle wichtigen Aufgaben im Sinne des BGS selbst ausübt.
 
-Wichtigste Geschäftspartnerinnen und Geschäftspartner
-(Art. 8 Abs. 1 Bst. b und c BGS)
+<sup>2</sup>
 
-Als wichtigste Geschäftspartnerinnen und Geschäftspartner gelten natürliche und
-juristische Personen, die aufgrund ihrer Geschäftsbeziehung den Betrieb der Spielbank beeinflussen können.
-Art. 7
+Sie übt insbesondere bei der Erfüllung der folgenden Aufgaben die zentralen Tätigkeiten selbst aus:
 
-Wirtschaftlich Berechtigte
-(Art. 8 Abs. 1 Bst. b und c BGS)
+- a. Durchführung und Beaufsichtigung der Geldspiele in den landbasierten Spielbanken, mit Ausnahme des Falls nach Artikel 59 BGS;
+- b. Überwachung des Online-Spielbetriebs;
+- c. Führung der Kundenkonten;
+- d. Pflege der Beziehungen mit den Spielerinnen und Spielern;
+- e. Beaufsichtigung der Spielerinnen und Spieler sowie Umsetzung der Sozialschutzmassnahmen und der Sorgfaltspflichten zur Bekämpfung der Geldwäscherei;
+- f. Erstellung der Abrechnungen über den Bruttospielertrag.
 
-1 Als wirtschaftlich Berechtigte gelten Personen, deren direkte oder indirekte Betei-
+<sup>3</sup> Erfüllt die Gesuchstellerin eine Aufgabe nicht selbst, so muss sie gewährleisten, dass die Dritten die gesetzlichen Pflichten einhalten.
 
-ligung am Aktienkapital der Gesuchstellerin mindestens fünf Prozent beträgt, sowie
-Personen oder stimmrechtsverbundene Personengruppen, die mindestens fünf Prozent aller Stimmrechte besitzen.
+###### Art. 10 Einwandfreie Geschäftstätigkeit (Art. 8 Abs. 1 Bst. b Ziff. 2 und Bst. d BGS)
 
-2
+<sup>1</sup>
 
-Geldspielverordnung
+Die Anforderung der Gewähr für eine einwandfreie Geschäftstätigkeit ist erfüllt, wenn die Gesuchstellerin, ihre wichtigsten Geschäftspartnerinnen und Geschäftspartner sowie die an der Gesuchstellerin wirtschaftlich Berechtigten:
 
-935.511
+- a. sich rechtskonform verhalten;
+- b. die Grundsätze der guten Corporate Governance einhalten; und
+- c. in guter wirtschaftlicher Verfassung sind.
 
-2 Personen, die eine Beteiligung nach Absatz 1 besitzen, müssen der ESBK eine
+<sup>2</sup> Die Gesuchstellerin überprüft, ob die einwandfreie Geschäftstätigkeit ihrer wirtschaftlich Berechtigten sowie ihrer wichtigsten Geschäftspartnerinnen und Geschäftspartner gewährleistet ist.
 
-Erklärung abgeben, ob sie die Beteiligung für sich oder treuhänderisch für Dritte
-besitzen und ob sie anderen für diese Beteiligung Optionen oder ähnliche Rechte
-eingeräumt haben.
-Art. 8
+<sup>3</sup> Sie liefert der ESBK die zur Feststellung der Gewähr für eine einwandfreie Geschäftstätigkeit erforderlichen Informationen über sich selbst sowie über die Mitglieder ihrer Direktion und ihrer Organe, einschliesslich der leitenden Revisorin oder des leitenden Revisors.
 
-Guter Ruf
-(Art. 8 Abs. 1 Bst. b Ziff. 1 BGS)
+<sup>4</sup>
 
-1 Die Anforderung des guten Rufs ist insbesondere nicht erfüllt, wenn die Gesuch-
+Die ESBK prüft insbesondere:
 
-stellerin, eine ihrer wichtigsten Geschäftspartnerinnen oder einer ihrer wichtigsten
-Geschäftspartner oder die an der Gesuchstellerin wirtschaftlich Berechtigten ohne
-die notwendige schweizerische Bewilligung Geldspiele durchführen oder durchgeführt haben. Dies ist insbesondere dann der Fall, wenn sie den Schweizer Markt vom
-Ausland aus gezielt bearbeitet haben.
-2 Die Anforderung des guten Rufs ist auch nicht erfüllt, wenn die Gesuchstellerin,
+- a. die Organisation der Gesuchstellerin;
+- b. die Geschäftsbeziehungen der Gesuchstellerin;
+- c. die wirtschaftliche und finanzielle Lage der Gesuchstellerin.
 
-eine ihrer wichtigsten Geschäftspartnerinnen oder einer ihrer wichtigsten Geschäftspartner oder die an der Gesuchstellerin wirtschaftlich Berechtigten auf der Sperrliste
-nach Artikel 86 Absatz 3 BGS stehen oder während mehrerer Monate auf dieser
-Liste gestanden haben.
-3 Die Anforderung des guten Rufs muss während fünf Jahren vor der Einreichung
+<sup>5</sup>
 
-des Gesuchs und bis zum Abschluss des Verfahrens erfüllt sein. Die Prüfung kann
-sich auf einen Zeitraum von mehr als fünf Jahren beziehen, wenn es aufgrund der
-Schwere der vorgeworfenen Taten gerechtfertigt ist, ausser in dem Fall nach Absatz
-1 zweiter Satz, in dem die Prüfung sich auf keinen Fall auf einen Zeitraum von mehr
-als fünf Jahre beziehen darf.
-4 Die Lieferantinnen und Lieferanten von Geldspielen oder Online-Spielplattformen
+Auf Verlangen der ESBK liefert die Gesuchstellerin Informationen über:
 
-können die Anforderung des guten Rufs erfüllen, auch wenn sie Spiele oder OnlineSpielplattformen an Veranstalterinnen liefern oder geliefert haben, die die Anforderung des guten Rufs nicht erfüllen.
-5 Die
+- a. ihr Personal;
+- b. ihre wirtschaftlich Berechtigten sowie die Mitglieder von deren Organen;
+- c. ihre wichtigsten Geschäftspartnerinnen und Geschäftspartner;
+- d. die Personen oder Personengruppen, deren Beteiligung am Aktienkapital der Gesuchstellerin unter fünf Prozent liegt.
 
-Gesuchstellerin überprüft den guten Ruf ihrer wirtschaftlich Berechtigten
-sowie ihrer wichtigsten Geschäftspartnerinnen und Geschäftspartner.
+###### Art. 11 Dokumentationspflichten
 
-6 Eine Bankenbewilligung der Eidgenössischen Finanzmarktaufsicht reicht für deren
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD) legt fest, welche Dokumente die Gesuchstellerin zum Nachweis der wirtschaftlichen Überlebensfähigkeit, des guten Rufs, der unabhängigen Geschäftsführung und der einwandfreien Geschäftstätigkeit einreichen muss.
 
-Inhaberin oder Inhaber als Nachweis des guten Rufs.
-7 Die Gesuchstellerin liefert der ESBK die zur Prüfung ihres guten Rufs nötigen
+###### Art. 12 Genügend Eigenmittel (Art. 8 Abs. 1 Bst. c BGS)
 
-Informationen, insbesondere eine umfassende Liste der allfälligen strafrechtlichen
-Verurteilungen und abgeschlossenen oder hängigen Strafverfahren, die sie betreffen.
-8 Auf Verlangen der ESBK liefert sie ausserdem die Informationen, die zum Nach-
+<sup>1</sup> Ist die Gesuchstellerin direkt oder indirekt mit mehr als der Hälfte des Kapitals oder der Stimmen an einem Unternehmen beteiligt oder übt sie in anderer Weise einen beherrschenden Einfluss aus, so wird anhand des konsolidierten Betrags der Eigenmittel bestimmt, ob genügend Eigenmittel vorhanden sind.
 
-weis des guten Rufs ihrer wirtschaftlich Berechtigten und ihrer wichtigsten Geschäftspartnerinnen und Geschäftspartner nötig sind.
-Art. 9
+<sup>2</sup> Absatz 1 gilt auch, wenn eine Gesuchstellerin mit einem Unternehmen eine wirtschaftliche Einheit bildet oder aufgrund anderer Umstände anzunehmen ist, dass sie rechtlich oder faktisch verpflichtet ist, ein solches Unternehmen finanziell zu unterstützen.
 
-Unabhängige Geschäftsführung
-(Art. 8 Abs. 1 Bst. b Ziff. 2 und Bst. d BGS)
+<sup>3</sup> Die Absätze 1 und 2 sind nicht anwendbar, wenn die Grösse und die Geschäftstätigkeit der Unternehmen nach den Absätzen 1 und 2 für die Beurteilung der Eigenmittel der Gesuchstellerin unwesentlich sind.
 
-1 Die Anforderung der Gewähr für eine unabhängige Geschäftsführung ist erfüllt,
+###### Art. 13 Meldung von Änderungen
 
-wenn die Gesuchstellerin alle wichtigen Aufgaben im Sinne des BGS selbst ausübt.
-3
+Ändern sich während des Konzessionsverfahrens die eingereichten Angaben und Unterlagen wesentlich, so ist die Gesuchstellerin verpflichtet, dies der ESBK unverzüglich zu melden.
 
-935.511
+###### Art. 14 Unvollständiges Gesuch (Art. 10 Abs. 3 BGS)
 
-Dienstleistungsgewerbe
+<sup>1</sup> Ist ein Gesuch unvollständig oder erachtet die ESBK weitere Unterlagen oder Informationen als notwendig, so kann sie eine Nachbesserung oder Ergänzung verlangen und eine Frist setzen.
 
-2 Sie
+<sup>2</sup> Die Frist kann auf ein begründetes Gesuch hin verlängert werden. Verfällt die Frist, so beantragt die ESBK dem Bundesrat, auf das Gesuch nicht einzutreten.
 
-übt insbesondere bei der Erfüllung der folgenden Aufgaben die zentralen
-Tätigkeiten selbst aus:
-a.
-
-Durchführung und Beaufsichtigung der Geldspiele in den landbasierten
-Spielbanken, mit Ausnahme des Falls nach Artikel 59 BGS;
-
-b.
-
-Überwachung des Online-Spielbetriebs;
-
-c.
-
-Führung der Kundenkonten;
-
-d.
-
-Pflege der Beziehungen mit den Spielerinnen und Spielern;
-
-e.
-
-Beaufsichtigung der Spielerinnen und Spieler sowie Umsetzung der Sozialschutzmassnahmen und der Sorgfaltspflichten zur Bekämpfung der Geldwäscherei;
-
-f.
-
-Erstellung der Abrechnungen über den Bruttospielertrag.
-
-3 Erfüllt die Gesuchstellerin eine Aufgabe nicht selbst, so muss sie gewährleisten,
-
-dass die Dritten die gesetzlichen Pflichten einhalten.
-Art. 10
-
-Einwandfreie Geschäftstätigkeit
-(Art. 8 Abs. 1 Bst. b Ziff. 2 und Bst. d BGS)
-
-1 Die Anforderung der Gewähr für eine einwandfreie Geschäftstätigkeit ist erfüllt,
-
-wenn die Gesuchstellerin, ihre wichtigsten Geschäftspartnerinnen und Geschäftspartner sowie die an der Gesuchstellerin wirtschaftlich Berechtigten:
-a.
-
-sich rechtskonform verhalten;
-
-b.
-
-die Grundsätze der guten Corporate Governance einhalten; und
-
-c.
-
-in guter wirtschaftlicher Verfassung sind.
-
-2 Die Gesuchstellerin überprüft, ob die einwandfreie Geschäftstätigkeit ihrer wirt-
-
-schaftlich Berechtigten sowie ihrer wichtigsten Geschäftspartnerinnen und Geschäftspartner gewährleistet ist.
-3 Sie liefert der ESBK die zur Feststellung der Gewähr für eine einwandfreie Ge-
-
-schäftstätigkeit erforderlichen Informationen über sich selbst sowie über die Mitglieder ihrer Direktion und ihrer Organe, einschliesslich der leitenden Revisorin oder
-des leitenden Revisors.
-4 Die ESBK prüft insbesondere:
-
-a.
-
-die Organisation der Gesuchstellerin;
-
-b.
-
-die Geschäftsbeziehungen der Gesuchstellerin;
-
-c.
-
-die wirtschaftliche und finanzielle Lage der Gesuchstellerin.
-
-5 Auf Verlangen der ESBK liefert die Gesuchstellerin Informationen über:
-
-4
-
-a.
-
-ihr Personal;
-
-b.
-
-ihre wirtschaftlich Berechtigten sowie die Mitglieder von deren Organen;
-
-c.
-
-ihre wichtigsten Geschäftspartnerinnen und Geschäftspartner;
-
-Geldspielverordnung
-
-d.
-
-Art. 11
-
-935.511
-
-die Personen oder Personengruppen, deren Beteiligung am Aktienkapital der
-Gesuchstellerin unter fünf Prozent liegt.
-Dokumentationspflichten
-
-Das Eidgenössische Justiz- und Polizeidepartement (EJPD) legt fest, welche Dokumente die Gesuchstellerin zum Nachweis der wirtschaftlichen Überlebensfähigkeit,
-des guten Rufs, der unabhängigen Geschäftsführung und der einwandfreien Geschäftstätigkeit einreichen muss.
-Art. 12
-
-Genügend Eigenmittel
-(Art. 8 Abs. 1 Bst. c BGS)
-
-1 Ist die Gesuchstellerin direkt oder indirekt mit mehr als der Hälfte des Kapitals
-
-oder der Stimmen an einem Unternehmen beteiligt oder übt sie in anderer Weise
-einen beherrschenden Einfluss aus, so wird anhand des konsolidierten Betrags der
-Eigenmittel bestimmt, ob genügend Eigenmittel vorhanden sind.
-2 Absatz 1 gilt auch, wenn eine Gesuchstellerin mit einem Unternehmen eine wirtschaftliche Einheit bildet oder aufgrund anderer Umstände anzunehmen ist, dass sie
-rechtlich oder faktisch verpflichtet ist, ein solches Unternehmen finanziell zu unterstützen.
-3 Die Absätze 1 und 2 sind nicht anwendbar, wenn die Grösse und die Geschäfts-
-
-tätigkeit der Unternehmen nach den Absätzen 1 und 2 für die Beurteilung der Eigenmittel der Gesuchstellerin unwesentlich sind.
-Art. 13
-
-Meldung von Änderungen
-
-Ändern sich während des Konzessionsverfahrens die eingereichten Angaben und
-Unterlagen wesentlich, so ist die Gesuchstellerin verpflichtet, dies der ESBK unverzüglich zu melden.
-Art. 14
-
-Unvollständiges Gesuch
-(Art. 10 Abs. 3 BGS)
-
-1 Ist ein Gesuch unvollständig oder erachtet die ESBK weitere Unterlagen oder
-
-Informationen als notwendig, so kann sie eine Nachbesserung oder Ergänzung
-verlangen und eine Frist setzen.
-2 Die Frist kann auf ein begründetes Gesuch hin verlängert werden. Verfällt die
-
-Frist, so beantragt die ESBK dem Bundesrat, auf das Gesuch nicht einzutreten.
-Art. 15
-
-Betriebsaufnahme
+###### Art. 15 Betriebsaufnahme
 
 Die Spielbank kann den Betrieb aufnehmen, nachdem:
-a.
 
-der Bundesrat die Konzession erteilt hat;
+- a. der Bundesrat die Konzession erteilt hat;
+- b. die ESBK festgestellt hat, dass die gesetzlichen Vorgaben eingehalten werden und die gemachten Angaben korrekt sind;
+- c. sie für jedes der Spiele, die sie anbietet, die Spielbewilligung der ESBK erhalten hat.
 
-b.
+## 2. Abschnitt: Spielangebot
 
-die ESBK festgestellt hat, dass die gesetzlichen Vorgaben eingehalten werden und die gemachten Angaben korrekt sind;
+###### Art. 16 Geldspiele in Spielbanken
 
-5
+<sup>1</sup> Das EJPD kann das Angebot an Spielbankenspielen festlegen.
 
-935.511
-c.
+<sup>2</sup> Es kann Vorschriften über die Durchführung von Spielbankenspielen durch Spielbanken erlassen.
 
-Dienstleistungsgewerbe
+<sup>3</sup> Es kann Vorschriften über die Bewilligung und die Bestimmung des Bruttospielertrags von Geschicklichkeitsspielen nach Artikel 62 Absatz 1 BGS erlassen.
 
-sie für jedes der Spiele, die sie anbietet, die Spielbewilligung der ESBK erhalten hat.
+###### Art. 17 Zusammenarbeit mit inländischen Spielbanken (Art. 16 Abs. 4 BGS)
 
-2. Abschnitt: Spielangebot
-Art. 16
+Die ESBK kann einer Spielbank erlauben, für online durchgeführte Pokerspiele mit einer anderen konzessionierten Spielbank zusammenzuarbeiten, wenn die folgenden Voraussetzungen erfüllt sind:
 
-Geldspiele in Spielbanken
+- a. Eine lückenlose Beaufsichtigung durch die ESBK ist möglich.
+- b. Eine der Spielbanken ist als für das gemeinsame Angebot verantwortlich bestimmt.
+- c. Der Bruttospielertrag wird unter den Spielbanken proportional zu den Einsätzen ihrer jeweiligen Spielerinnen und Spieler aufgeteilt.
 
-1 Das EJPD kann das Angebot an Spielbankenspielen festlegen.
-2 Es kann Vorschriften über die Durchführung von Spielbankenspielen durch Spiel-
+###### Art. 18 Zusammenarbeit mit ausländischen Veranstalterinnen von Spielbankenspielen (Art. 16 Abs. 4 BGS)
 
-banken erlassen.
-3 Es kann Vorschriften über die Bewilligung und die Bestimmung des Bruttospiel-
+<sup>1</sup>
 
-ertrags von Geschicklichkeitsspielen nach Artikel 62 Absatz 1 BGS erlassen.
-Art. 17
+Die ESBK kann einer Spielbank erlauben, für online durchgeführte Pokerspiele mit einer ausländischen Veranstalterin von Spielbankenspielen zusammenzuarbeiten, wenn die ESBK eine hinreichende Aufsicht über das Spiel sicherstellen kann und die Gesuchstellerin nachweist, dass:
 
-Zusammenarbeit mit inländischen Spielbanken
-(Art. 16 Abs. 4 BGS)
+- a. die ausländische Veranstalterin über die notwendigen Bewilligungen verfügt, um das betreffende Pokerspiel in ihrem Sitzstaat oder in anderen Staaten durchzuführen;
+- b. die ausländische Veranstalterin über die notwendige Zuverlässigkeit und fachliche Eignung verfügt;
+- c. die Online-Spielteilnahmen von Spielerinnen und Spielern mit Wohnsitz oder gewöhnlichem Aufenthalt in der Schweiz über ihr Spielerkonto bei der Gesuchstellerin abgewickelt werden;
+- d. sie mit der ausländischen Veranstalterin einen Vertrag abgeschlossen hat, der sicherstellt, dass das Spiel auf sichere und transparente Weise durchgeführt werden kann;
+- e. die ausländische Veranstalterin den Online-Zugang von Spielerinnen und Spielern mit Wohnsitz oder gewöhnlichem Aufenthalt in der Schweiz zu ihren in der Schweiz nicht bewilligten Geldspielen sperrt.
 
-Die ESBK kann einer Spielbank erlauben, für online durchgeführte Pokerspiele mit
-einer anderen konzessionierten Spielbank zusammenzuarbeiten, wenn die folgenden
-Voraussetzungen erfüllt sind:
-a.
+<sup>2</sup> Das Abrechnungsverfahren für die Aufteilung der Bruttospielerträge unter den Spielbanken muss von der ESBK genehmigt werden.
 
-Eine lückenlose Beaufsichtigung durch die ESBK ist möglich.
+<sup>3</sup> Eine Zusammenarbeit ist in jedem Fall ausgeschlossen, wenn die ausländische Veranstalterin ihren Sitz in einem Staat hat, der auf den Listen des Groupe d’action financière der Hochrisikostaaten und nicht kooperativen Staaten (GAFI-Listen) aufgeführt oder von internationalen Sanktionen nach dem Embargogesetz vom 22. März 2002[^2] betroffen ist.
 
-b.
+<sup>4</sup> Die Gesuchstellerin ist gegenüber ihren Spielerinnen und Spielern und der ESBK in gleicher Weise verantwortlich, wie wenn sie das Spiel allein durchführen würde.
 
-Eine der Spielbanken ist als für das gemeinsame Angebot verantwortlich bestimmt.
+<sup>5</sup> Die Spielerinnen und Spieler müssen darüber informiert werden, dass bestimmte Personendaten aus Sicherheitsgründen an die ausländische Veranstalterin weitergegeben werden.
 
-c.
+###### Art. 19 Betriebspflicht für Tischspiele
 
-Der Bruttospielertrag wird unter den Spielbanken proportional zu den Einsätzen ihrer jeweiligen Spielerinnen und Spieler aufgeteilt.
+<sup>1</sup> Jede landbasierte Spielbank muss mindestens zwei verschiedene Tischspiele anbieten.
 
-Art. 18
+<sup>2</sup> Die Tischspiele müssen während mindestens einem Drittel der täglichen Spielbankenöffnungszeiten angeboten werden.
 
-Zusammenarbeit mit ausländischen Veranstalterinnen von
-Spielbankenspielen
-(Art. 16 Abs. 4 BGS)
+<sup>3</sup> Die ESBK kann Spielbanken mit einer Konzession B, deren Standortregion wirtschaftlich von ausgeprägt saisonalem Tourismus abhängig ist und die trotz wirtschaftlicher Unternehmensführung keine angemessene Rentabilität erzielen, während 270 Tagen im Jahr Ausnahmen von den Absätzen 1 und 2 bewilligen.
 
-1 Die ESBK kann einer Spielbank erlauben, für online durchgeführte Pokerspiele mit
+###### Art. 20 Spieltechnische Anforderungen (Art. 17 BGS)
 
-einer ausländischen Veranstalterin von Spielbankenspielen zusammenzuarbeiten,
-wenn die ESBK eine hinreichende Aufsicht über das Spiel sicherstellen kann und
-die Gesuchstellerin nachweist, dass:
+Das EJPD kann spieltechnische Vorschriften für Spiele, Jackpots, Online-Spielplattformen, Jackpotsysteme, das elektronische Abrechnungs- und Kontrollsystem (EAKS), das Datenaufzeichnungssystem (DZS) und Spielutensilien und ‑zubehör erlassen; es berücksichtigt dabei die international gebräuchlichen Vorgaben.
 
-6
+###### Art. 21 Konformitätsprüfung (Art. 17 Abs. 3 BGS)
 
-a.
+<sup>1</sup> Bevor die Spielbank ein Tischspiel, ein automatisiert durchgeführtes Geldspiel, einen Jackpot, eine Online-Spielplattform, ein Jackpotsystem, das EAKS, das DZS oder Spielutensilien und -zubehör in Betrieb nimmt, stellt sie durch geeignete Tests und Prüfungen sicher, dass die spieltechnischen Anforderungen erfüllt sind.
 
-die ausländische Veranstalterin über die notwendigen Bewilligungen verfügt, um das betreffende Pokerspiel in ihrem Sitzstaat oder in anderen Staaten durchzuführen;
+<sup>2</sup> Sie dokumentiert die Ergebnisse der durchgeführten Tests und Prüfungen.
 
-b.
-
-die ausländische Veranstalterin über die notwendige Zuverlässigkeit und
-fachliche Eignung verfügt;
-
-c.
-
-die Online-Spielteilnahmen von Spielerinnen und Spielern mit Wohnsitz oder gewöhnlichem Aufenthalt in der Schweiz über ihr Spielerkonto bei der
-Gesuchstellerin abgewickelt werden;
-
-d.
-
-sie mit der ausländischen Veranstalterin einen Vertrag abgeschlossen hat,
-der sicherstellt, dass das Spiel auf sichere und transparente Weise durchgeführt werden kann;
-
-Geldspielverordnung
-
-e.
-
-935.511
-
-die ausländische Veranstalterin den Online-Zugang von Spielerinnen und
-Spielern mit Wohnsitz oder gewöhnlichem Aufenthalt in der Schweiz zu ihren in der Schweiz nicht bewilligten Geldspielen sperrt.
-
-2 Das Abrechnungsverfahren für die Aufteilung der Bruttospielerträge unter den
-
-Spielbanken muss von der ESBK genehmigt werden.
-3 Eine Zusammenarbeit ist in jedem Fall ausgeschlossen, wenn die ausländische
-
-Veranstalterin ihren Sitz in einem Staat hat, der auf den Listen des Groupe d’action
-financière der Hochrisikostaaten und nicht kooperativen Staaten (GAFI-Listen)
-aufgeführt oder von internationalen Sanktionen nach dem Embargogesetz vom
-22. März 20022 betroffen ist.
-4 Die Gesuchstellerin ist gegenüber ihren Spielerinnen und Spielern und der ESBK
-
-in gleicher Weise verantwortlich, wie wenn sie das Spiel allein durchführen würde.
-5 Die Spielerinnen und Spieler müssen darüber informiert werden, dass bestimmte
-
-Personendaten aus Sicherheitsgründen an die ausländische Veranstalterin weitergegeben werden.
-Art. 19
-
-Betriebspflicht für Tischspiele
-
-1 Jede landbasierte Spielbank muss mindestens zwei verschiedene Tischspiele anbie-
-
-ten.
-2 Die Tischspiele müssen während mindestens einem Drittel der täglichen Spielban-
-
-kenöffnungszeiten angeboten werden.
-3 Die ESBK kann Spielbanken mit einer Konzession B, deren Standortregion wirt-
-
-schaftlich von ausgeprägt saisonalem Tourismus abhängig ist und die trotz wirtschaftlicher Unternehmensführung keine angemessene Rentabilität erzielen, während 270 Tagen im Jahr Ausnahmen von den Absätzen 1 und 2 bewilligen.
-Art. 20
-
-Spieltechnische Anforderungen
-(Art. 17 BGS)
-
-Das EJPD kann spieltechnische Vorschriften für Spiele, Jackpots, Online-Spielplattformen, Jackpotsysteme, das elektronische Abrechnungs- und Kontrollsystem
-(EAKS), das Datenaufzeichnungssystem (DZS) und Spielutensilien und -zubehör
-erlassen; es berücksichtigt dabei die international gebräuchlichen Vorgaben.
-Art. 21
-
-Konformitätsprüfung
-(Art. 17 Abs. 3 BGS)
-
-1 Bevor die Spielbank ein Tischspiel, ein automatisiert durchgeführtes Geldspiel,
-
-einen Jackpot, eine Online-Spielplattform, ein Jackpotsystem, das EAKS, das DZS
-oder Spielutensilien und -zubehör in Betrieb nimmt, stellt sie durch geeignete Tests
-und Prüfungen sicher, dass die spieltechnischen Anforderungen erfüllt sind.
-2 Sie dokumentiert die Ergebnisse der durchgeführten Tests und Prüfungen.
-
-2
-
-SR 946.231
-
-7
-
-935.511
-Art. 22
-
-Dienstleistungsgewerbe
-
-Veränderungen an Informatiksystemen für Online-Spiele
+###### Art. 22 Veränderungen an Informatiksystemen für Online-Spiele
 
 Die Spielbank unterbreitet der ESBK sämtliche Veränderungen an Informatiksystemen, die der Durchführung von Online-Spielen dienen, vorgängig zur Genehmigung, sofern die Veränderungen den Spielverlauf oder die Interaktion mit den Spielerinnen und Spielern beeinflussen.
-Art. 23
 
-Konsultation
-(Art. 20 BGS)
+###### Art. 23 Konsultation (Art. 20 BGS)
 
-1 Der Meinungsaustausch zwischen der ESBK und der interkantonalen Aufsichts-
+<sup>1</sup> Der Meinungsaustausch zwischen der ESBK und der interkantonalen Aufsichts- und Vollzugsbehörde (interkantonale Behörde) zur Beurteilung, ob es sich beim beantragten Spiel um ein Spielbankenspiel handelt, hat innert 30 Tagen nach Eingang des Konsultationsschreibens der ESBK bei der interkantonalen Behörde zu erfolgen.
 
-und Vollzugsbehörde (interkantonale Behörde) zur Beurteilung, ob es sich beim
-beantragten Spiel um ein Spielbankenspiel handelt, hat innert 30 Tagen nach Eingang des Konsultationsschreibens der ESBK bei der interkantonalen Behörde zu
-erfolgen.
-2 Führt der Meinungsaustausch innert dieser Frist nicht zu einem einvernehmlichen
+<sup>2</sup> Führt der Meinungsaustausch innert dieser Frist nicht zu einem einvernehmlichen Ergebnis, so ruft die ESBK das Koordinationsorgan an.
 
-Ergebnis, so ruft die ESBK das Koordinationsorgan an.
-3 Die Frist nach Absatz 1 kann bei gegenseitigem Einverständnis von ESBK und
+<sup>3</sup> Die Frist nach Absatz 1 kann bei gegenseitigem Einverständnis von ESBK und interkantonaler Behörde um bis zu 30 Tage verlängert werden.
 
-interkantonaler Behörde um bis zu 30 Tage verlängert werden.
+# 3. Kapitel: Grossspiele
 
-3. Kapitel: Grossspiele
-1. Abschnitt: Veranstalterbewilligung
-Art. 24
+## 1. Abschnitt: Veranstalterbewilligung
 
-Guter Ruf
-(Art. 22 Abs. 1 Bst. b BGS)
+###### Art. 24 Guter Ruf (Art. 22 Abs. 1 Bst. b BGS)
 
-1 Die Anforderung des guten Rufs ist insbesondere nicht erfüllt, wenn die Gesuch-
+<sup>1</sup> Die Anforderung des guten Rufs ist insbesondere nicht erfüllt, wenn die Gesuchstellerin ohne die notwendige schweizerische Bewilligung Geldspiele durchführt oder durchgeführt hat. Dies ist insbesondere dann der Fall, wenn sie den Schweizer Markt vom Ausland aus gezielt bearbeitet hat.
 
-stellerin ohne die notwendige schweizerische Bewilligung Geldspiele durchführt
-oder durchgeführt hat. Dies ist insbesondere dann der Fall, wenn sie den Schweizer
-Markt vom Ausland aus gezielt bearbeitet hat.
-2 Die Anforderung des guten Rufs ist auch nicht erfüllt, wenn die Gesuchstellerin
+<sup>2</sup> Die Anforderung des guten Rufs ist auch nicht erfüllt, wenn die Gesuchstellerin auf der Sperrliste nach Artikel 86 Absatz 3 BGS steht oder während mehrerer Monate auf dieser Liste gestanden hat.
 
-auf der Sperrliste nach Artikel 86 Absatz 3 BGS steht oder während mehrerer Monate auf dieser Liste gestanden hat.
-3 Die Anforderung des guten Rufs muss während fünf Jahren vor der Einreichung
+<sup>3</sup> Die Anforderung des guten Rufs muss während fünf Jahren vor der Einreichung des Gesuchs und bis zum Abschluss des Verfahrens erfüllt sein. Die Prüfung der Anforderung kann sich auf einen Zeitraum von mehr als fünf Jahren beziehen, wenn es aufgrund der Schwere der vorgeworfenen Taten gerechtfertigt ist, ausser in dem Fall nach Absatz 1 zweiter Satz, in dem die Prüfung sich auf keinen Fall auf einen Zeitraum von mehr als fünf Jahren beziehen darf.
 
-des Gesuchs und bis zum Abschluss des Verfahrens erfüllt sein. Die Prüfung der
-Anforderung kann sich auf einen Zeitraum von mehr als fünf Jahren beziehen, wenn
-es aufgrund der Schwere der vorgeworfenen Taten gerechtfertigt ist, ausser in dem
-Fall nach Absatz 1 zweiter Satz, in dem die Prüfung sich auf keinen Fall auf einen
-Zeitraum von mehr als fünf Jahren beziehen darf.
-4 Die Gesuchstellerin liefert der interkantonalen Behörde die zur Prüfung ihres guten
+<sup>4</sup> Die Gesuchstellerin liefert der interkantonalen Behörde die zur Prüfung ihres guten Rufs nötigen Informationen, insbesondere eine umfassende Liste der allfälligen strafrechtlichen Verurteilungen und abgeschlossenen oder hängigen Strafverfahren, die sie betreffen.
 
-Rufs nötigen Informationen, insbesondere eine umfassende Liste der allfälligen
-strafrechtlichen Verurteilungen und abgeschlossenen oder hängigen Strafverfahren,
-die sie betreffen.
+###### Art. 25 Unabhängige Geschäftsführung (Art. 22 Abs. 1 Bst. f BGS)
 
-8
+<sup>1</sup> Die Anforderung der Gewähr für eine unabhängige Geschäftsführung ist erfüllt, wenn die Gesuchstellerin alle wichtigen Aufgaben im Sinne des BGS selbst ausübt.
 
-Geldspielverordnung
+<sup>2</sup>
 
-Art. 25
+Sie übt insbesondere bei der Erfüllung folgender Aufgaben die zentralen Tätigkeiten selbst aus:
 
-935.511
+- a. Überwachung des Spielbetriebs und Bestimmung der Gewinnerinnen und Gewinner;
+- b. Führung der Kundenkonten;
+- c. Pflege der Beziehungen mit den Spielerinnen und Spielern;
+- d. Beaufsichtigung der Spielerinnen und Spieler sowie Umsetzung der Sozialschutzmassnahmen und der Sorgfaltspflichten zur Bekämpfung der Geldwäscherei.
 
-Unabhängige Geschäftsführung
-(Art. 22 Abs. 1 Bst. f BGS)
+<sup>3</sup> Die Gesuchstellerin kann die Aufgaben nach Absatz 2 Buchstaben c und d teilweise ihren Vertriebspartnern übertragen, sofern sie diese selbst beaufsichtigt.
 
-1 Die Anforderung der Gewähr für eine unabhängige Geschäftsführung ist erfüllt,
+<sup>4</sup> Erfüllt die Gesuchstellerin eine Aufgabe nicht selbst, so muss sie gewährleisten, dass die Dritten die gesetzlichen Pflichten einhalten.
 
-wenn die Gesuchstellerin alle wichtigen Aufgaben im Sinne des BGS selbst ausübt.
-2 Sie übt insbesondere bei der Erfüllung folgender Aufgaben die zentralen Tätigkei-
+<sup>5</sup> Die Gesuchstellerin, die Lotterien und Sportwetten veranstalten will, reicht der Bewilligungsbehörde eine Übersicht über die Interessenbindungen der Mitglieder des Verwaltungsrats und der Geschäftsleitung ein.
 
-ten selbst aus:
-a.
+<sup>6</sup> Die Gesuchstellerin, die Sportwetten veranstalten will, reicht zusätzlich zur Übersicht nach Absatz 5 allfällige Partnerschaftsverträge mit natürlichen oder juristischen Personen ein, die Pferderennen oder andere Sportwettkämpfe und ‑veranstaltungen organisieren oder an solchen teilnehmen.
 
-Überwachung des Spielbetriebs und Bestimmung der Gewinnerinnen und
-Gewinner;
+###### Art. 26 Einwandfreie Geschäftsführung (Art. 22 Abs. 1 Bst. f BGS)
 
-b.
+<sup>1</sup>
 
-Führung der Kundenkonten;
+Die Anforderung der Gewähr für eine einwandfreie Geschäftsführung ist erfüllt, wenn die Gesuchstellerin:
 
-c.
+- a. sich rechtskonform verhält;
+- b. die Grundsätze der guten Corporate Governance einhält; und
+- c. in guter wirtschaftlicher Verfassung ist.
 
-Pflege der Beziehungen mit den Spielerinnen und Spielern;
+<sup>2</sup> Die Gesuchstellerin überprüft, ob die einwandfreie Geschäftsführung ihrer wichtigsten Geschäftspartnerinnen und Geschäftspartner gewährleistet ist, und dokumentiert das Ergebnis.
 
-d.
+<sup>3</sup>
 
-Beaufsichtigung der Spielerinnen und Spieler sowie Umsetzung der Sozialschutzmassnahmen und der Sorgfaltspflichten zur Bekämpfung der Geldwäscherei.
+Die interkantonale Behörde prüft insbesondere:
 
-3 Die Gesuchstellerin kann die Aufgaben nach Absatz 2 Buchstaben c und d teilwei-
+- a. die Organisation der Gesuchstellerin;
+- b. die Geschäftsbeziehungen der Gesuchstellerin;
+- c. die wirtschaftliche und finanzielle Lage der Gesuchstellerin.
 
-se ihren Vertriebspartnern übertragen, sofern sie diese selbst beaufsichtigt.
-4 Erfüllt die Gesuchstellerin eine Aufgabe nicht selbst, so muss sie gewährleisten,
+<sup>4</sup> Sie beachtet dabei die Verhältnisse der betreffenden juristischen Personen und der natürlichen Personen, die Mitglied der Geschäftsleitung und der Organe der Gesuchstellerin sind. Sie kann von der Gesuchstellerin Informationen über deren Personal verlangen.
 
-dass die Dritten die gesetzlichen Pflichten einhalten.
-5 Die Gesuchstellerin, die Lotterien und Sportwetten veranstalten will, reicht der
+<sup>5</sup> Sie kann bei einer Gesuchstellerin, die Geschicklichkeitsspiele veranstalten will, auf die Überprüfung nach Absatz 3 verzichten und die Gesuchstellerin von der Pflicht zur Überprüfung nach Absatz 2 entbinden.
 
-Bewilligungsbehörde eine Übersicht über die Interessenbindungen der Mitglieder
-des Verwaltungsrats und der Geschäftsleitung ein.
-6 Die Gesuchstellerin, die Sportwetten veranstalten will, reicht zusätzlich zur Über-
+###### Art. 27 Angemessenes Verhältnis von Betriebskosten und Mitteln für gemeinnützige Zwecke (Art. 22 Abs. 1 Bst. i BGS)
 
-sicht nach Absatz 5 allfällige Partnerschaftsverträge mit natürlichen oder juristischen
-Personen ein, die Pferderennen oder andere Sportwettkämpfe und -veranstaltungen
-organisieren oder an solchen teilnehmen.
-Art. 26
+<sup>1</sup> Die Gesuchstellerin, die Lotterien oder Sportwetten veranstalten will, reicht der interkantonalen Behörde eine Übersicht ein, aus der das Verhältnis zwischen den Betriebskosten und den Mitteln, die für gemeinnützige Zwecke zur Verfügung gestellt werden, hervorgeht.
 
-Einwandfreie Geschäftsführung
-(Art. 22 Abs. 1 Bst. f BGS)
+<sup>2</sup> Die Kosten für die Werbung und weitere Kommunikationsmassnahmen zu Marketingzwecken sowie für die Löhne sind gesondert und detailliert auszuweisen.
 
-1 Die Anforderung der Gewähr für eine einwandfreie Geschäftsführung ist erfüllt,
+## 2. Abschnitt: Spielbewilligung
 
-wenn die Gesuchstellerin:
-a.
+###### Art. 28 Sichere Spieldurchführung (Art. 25 Abs. 1 Bst. a BGS)
 
-sich rechtskonform verhält;
+<sup>1</sup> Die Veranstalterin überprüft mittels Tests und Kontrollen vor der Inbetriebnahme eines Grossspiels, ob es die spieltechnischen Anforderungen erfüllt und korrekt abläuft.
 
-b.
+<sup>2</sup> Sie hält die entsprechende Dokumentation für die interkantonale Behörde zur Verfügung.
 
-die Grundsätze der guten Corporate Governance einhält; und
+###### Art. 29 Sichere Durchführung von Sportwetten (Art. 25 Abs. 1 Bst. a BGS)
 
-c.
+Sportwetten dürfen nicht auf Ereignisse angeboten werden, die ein erhöhtes Risiko von Sportwettkampfmanipulation beinhalten. Ein erhöhtes Risiko kann insbesondere vorliegen bei Wetten auf:
 
-in guter wirtschaftlicher Verfassung ist.
+- a. Sportwettkämpfe ohne sportlichen Wert;
+- b. Ereignisse, die für den Ausgang des Sportwettkampfs von geringer Bedeutung sind.
 
-2 Die Gesuchstellerin überprüft, ob die einwandfreie Geschäftsführung ihrer wich-
+###### Art. 30 Zusammenarbeit mit inländischen Veranstalterinnen von Grossspielen (Art. 25 Abs. 3 BGS)
 
-tigsten Geschäftspartnerinnen und Geschäftspartner gewährleistet ist, und dokumentiert das Ergebnis.
-3 Die interkantonale Behörde prüft insbesondere:
+Die interkantonale Behörde kann einer Veranstalterin von Grossspielen die Zusammenarbeit mit einer anderen über die entsprechende Bewilligung verfügende Veranstalterin von Grossspielen erlauben, wenn dies mit den Zwecken nach Artikel 2 BGS vereinbar ist.
 
-a.
+###### Art. 31 Zusammenarbeit mit ausländischen Veranstalterinnen von Grossspielen (Art. 25 Abs. 3 BGS)
 
-die Organisation der Gesuchstellerin;
+<sup>1</sup>
 
-b.
+Die interkantonale Behörde kann einer Veranstalterin von Lotterien und Sportwetten erlauben, zur gemeinsamen Durchführung von einzelnen Grossspielen mit einer ausländischen Veranstalterin zusammenzuarbeiten, wenn die interkantonale Behörde eine hinreichende Aufsicht über das Spiel sicherstellen kann und die Gesuchstellerin nachweist, dass:
 
-die Geschäftsbeziehungen der Gesuchstellerin;
+- a. die ausländische Veranstalterin über die notwendigen Bewilligungen verfügt, um das betreffende Grossspiel in ihrem Sitzstaat oder in anderen Staaten durchzuführen;
+- b. die ausländische Veranstalterin einen guten Ruf geniesst;
+- c. sie das Spiel aufgrund seiner Konzeption nicht mit vergleichbarer Attraktivität für die Spielerinnen und Spieler allein durchführen kann, insbesondere weil es auf einer Akkumulation von Spieleinsätzen besonders vieler Personen beruht;
+- d. das Spiel eine strategische und wirtschaftliche Bedeutung für die Weiterentwicklung des Spielangebots hat;
+- e. die Online-Spielteilnahmen von Spielerinnen und Spielern mit Wohnsitz oder gewöhnlichem Aufenthalt in der Schweiz über ihr Spielerkonto bei der Gesuchstellerin abgewickelt werden;
+- f. sie mit der ausländischen Veranstalterin einen Vertrag abgeschlossen hat, der sicherstellt, dass das Spiel auf sichere und transparente Weise durchgeführt werden kann;
+- g. die ausländische Veranstalterin den Online-Zugang von Spielerinnen und Spielern mit Wohnsitz oder gewöhnlichem Aufenthalt in der Schweiz zu ihren in der Schweiz nicht bewilligten Geldspielen sperrt.
 
-c.
+<sup>2</sup> Eine Zusammenarbeit ist in jedem Fall ausgeschlossen, wenn die ausländische Veranstalterin ihren Sitz in einem Staat hat, der auf den GAFI-Listen aufgeführt oder von internationalen Sanktionen nach dem Embargogesetz vom 22. März 2002[^3] betroffen ist.
 
-die wirtschaftliche und finanzielle Lage der Gesuchstellerin.
+<sup>3</sup> Die Gesuchstellerin ist gegenüber ihren Spielerinnen und Spielern und der interkantonalen Behörde in gleicher Weise verantwortlich, wie wenn sie das Spiel allein durchführen würde.
 
-9
+###### Art. 32 Inhalt des Gesuchs (Art. 26 BGS)
 
-935.511
+<sup>1</sup>
 
-Dienstleistungsgewerbe
+Das Gesuch um Erteilung der Bewilligung enthält insbesondere Angaben über:
 
-4 Sie beachtet dabei die Verhältnisse der betreffenden juristischen Personen und der
+- a. Ablauf, Häufigkeit und Dauer des Spiels;
+- b. Art und Weise des Vertriebs;
+- c. die Modalitäten der Ziehung oder jeder anderen Ermittlung eines spielentscheidenden Ergebnisses;
+- d. die Feststellung der Ergebnisse, die Gewinnermittlung und die Gewinnauszahlung;
+- e. das Vorgehen bei unvorhergesehenem Unterbruch oder Nichtdurchführung des Spiels;
+- f. das Vorgehen bei Nichteinlösung von Gewinnen.
 
-natürlichen Personen, die Mitglied der Geschäftsleitung und der Organe der Gesuchstellerin sind. Sie kann von der Gesuchstellerin Informationen über deren Personal
-verlangen.
-5 Sie kann bei einer Gesuchstellerin, die Geschicklichkeitsspiele veranstalten will,
+<sup>2</sup> Das Gesuch um Erteilung der Bewilligung für Lotterien enthält zusätzlich den Nachweis, dass die Lotterie pro Ziehung mindestens 1000 Personen offensteht.
 
-auf die Überprüfung nach Absatz 3 verzichten und die Gesuchstellerin von der
-Pflicht zur Überprüfung nach Absatz 2 entbinden.
-Art. 27
+<sup>3</sup> Das Gesuch um Erteilung der Bewilligung für Geschicklichkeitsspiele enthält zusätzlich die Erläuterung, inwiefern der Spielgewinn ganz oder überwiegend von der Geschicklichkeit der Spielerin oder des Spielers abhängt.
 
-Angemessenes Verhältnis von Betriebskosten und Mitteln
-für gemeinnützige Zwecke
-(Art. 22 Abs. 1 Bst. i BGS)
+###### Art. 33 Konsultation (Art. 27 BGS)
 
-1 Die Gesuchstellerin, die Lotterien oder Sportwetten veranstalten will, reicht der
+<sup>1</sup> Der Meinungsaustausch zwischen der interkantonalen Behörde und der ESBK zur Beurteilung, ob es sich beim beantragten Spiel um ein Grossspiel handelt, hat innert 30 Tagen nach Eingang des Konsultationsschreibens der interkantonalen Behörde bei der ESBK zu erfolgen.
 
-interkantonalen Behörde eine Übersicht ein, aus der das Verhältnis zwischen den
-Betriebskosten und den Mitteln, die für gemeinnützige Zwecke zur Verfügung
-gestellt werden, hervorgeht.
-2 Die Kosten für die Werbung und weitere Kommunikationsmassnahmen zu Marke-
+<sup>2</sup> Führt der Meinungsaustausch innert dieser Frist nicht zu einem einvernehmlichen Ergebnis, so ruft die interkantonale Behörde das Koordinationsorgan an.
 
-tingzwecken sowie für die Löhne sind gesondert und detailliert auszuweisen.
+<sup>3</sup> Die Frist nach Absatz 1 kann bei gegenseitigem Einverständnis von interkantonaler Behörde und ESBK um bis zu 30 Tage verlängert werden.
 
-2. Abschnitt: Spielbewilligung
-Art. 28
+###### Art. 34 Meldung nachträglicher Spielveränderungen
 
-Sichere Spieldurchführung
-(Art. 25 Abs. 1 Bst. a BGS)
+<sup>1</sup> Die Veranstalterin meldet der interkantonalen Behörde jede Spielveränderung, die sie an einem bewilligten Spiel vornehmen will.
 
-1 Die Veranstalterin überprüft mittels Tests und Kontrollen vor der Inbetriebnahme
+<sup>2</sup> Sie kann der interkantonalen Behörde eine Spielveränderung ausnahmenweise nachträglich melden, wenn aus Gründen der Sicherheit oder aus anderen zwingenden Gründen sofortiges Handeln geboten war. Die Meldung ist unverzüglich zu erstatten.
 
-eines Grossspiels, ob es die spieltechnischen Anforderungen erfüllt und korrekt
-abläuft.
-2 Sie
+<sup>3</sup> Die interkantonale Behörde prüft, ob die Spielveränderung im Rahmen der geltenden Spielbewilligung genehmigt werden kann, und teilt das Ergebnis ihrer Prüfung der Veranstalterin mit.
 
-hält die entsprechende Dokumentation für die interkantonale Behörde zur
-Verfügung.
-Art. 29
+## 3. Abschnitt: Qualifikation von Geschicklichkeitsspielen
 
-Sichere Durchführung von Sportwetten
-(Art. 25 Abs. 1 Bst. a BGS)
+###### Art. 35 Testverfahren
 
-Sportwetten dürfen nicht auf Ereignisse angeboten werden, die ein erhöhtes Risiko
-von Sportwettkampfmanipulation beinhalten. Ein erhöhtes Risiko kann insbesondere
-vorliegen bei Wetten auf:
+<sup>1</sup> Zur Beurteilung, ob ein Spiel die Voraussetzungen nach Artikel 2 erfüllt, und zur Prüfung weiterer relevanter Spielmerkmale kann die interkantonale Behörde geeignete statistische Testverfahren durchführen oder durchführen lassen.
 
-10
+<sup>2</sup> Die Kosten gehen zulasten der Gesuchstellerin.
 
-a.
+###### Art. 36 Unterlagen und weitere Elemente
 
-Sportwettkämpfe ohne sportlichen Wert;
+Die interkantonale Behörde kann die Gesuchstellerin auffordern, ihr zusätzlich zu den Angaben nach Artikel 32 insbesondere Folgendes einzureichen oder zur Verfügung zu stellen:
 
-b.
+- a. Name und Adresse der Lieferantin oder des Lieferanten sowie der Herstellerin oder des Herstellers, wenn diese nicht identisch sind;
+- b. Zeichnungen und Pläne der verwendeten Komponenten und Bauteile;
+- c. die technischen Daten und Angaben über die verwendete Hard- und Software;
+- d. Sourcecode;
+- e. Speichermedien;
+- f. ein Gerät oder einen permanenten Zugang zum System, um das Spiel testen zu können;
+- g. einen Beschrieb der Fähigkeiten, welche die Spielerinnen und Spieler für ein erfolgreiches Spiel haben müssen;
+- h. einen Beschrieb der spielbestimmenden und spielentscheidenden Elemente;
+- i. die Ergebnisse einer ausreichenden Zahl von Testspielen, einschliesslich einer Gewinnstatistik.
 
-Ereignisse, die für den Ausgang des Sportwettkampfs von geringer Bedeutung sind.
+# 4. Kapitel: Kleinspiele
 
-Geldspielverordnung
+###### Art. 37 Kleinlotterien (Art. 34 Abs. 3 BGS)
 
-Art. 30
+<sup>1</sup>
 
-935.511
+Für Kleinlotterien gelten folgende Höchstbeträge:
 
-Zusammenarbeit mit inländischen Veranstalterinnen
-von Grossspielen
-(Art. 25 Abs. 3 BGS)
+- a. 10 Franken für einen einzelnen Einsatz;
+- b. 100 000 Franken für die Summe aller Einsätze.
 
-Die interkantonale Behörde kann einer Veranstalterin von Grossspielen die Zusammenarbeit mit einer anderen über die entsprechende Bewilligung verfügende Veranstalterin von Grossspielen erlauben, wenn dies mit den Zwecken nach Artikel 2 BGS
-vereinbar ist.
-Art. 31
+<sup>2</sup> Der Höchstbetrag nach Absatz 1 Buchstabe b liegt bei 500 000 Franken, wenn es sich um eine Kleinlotterie zur Finanzierung eines Anlasses von überregionaler Bedeutung im Sinne von Artikel 34 Absatz 4 BGS handelt.
 
-Zusammenarbeit mit ausländischen Veranstalterinnen
-von Grossspielen
-(Art. 25 Abs. 3 BGS)
+<sup>3</sup> Der Wert der Gewinne beträgt mindestens 50 Prozent der maximalen Summe aller Einsätze. Mindestens jedes zehnte Los weist einen Gewinn auf.
 
-1 Die interkantonale Behörde kann einer Veranstalterin von Lotterien und Sportwet-
+<sup>4</sup> Pro Veranstalterin werden jährlich maximal zwei Kleinlotterien bewilligt.
 
-ten erlauben, zur gemeinsamen Durchführung von einzelnen Grossspielen mit einer
-ausländischen Veranstalterin zusammenzuarbeiten, wenn die interkantonale Behörde
-eine hinreichende Aufsicht über das Spiel sicherstellen kann und die Gesuchstellerin
-nachweist, dass:
-a.
+###### Art. 38 Lokale Sportwetten (Art. 35 Abs. 3 BGS)
 
-die ausländische Veranstalterin über die notwendigen Bewilligungen verfügt, um das betreffende Grossspiel in ihrem Sitzstaat oder in anderen Staaten durchzuführen;
+<sup>1</sup>
 
-b.
+Für lokale Sportwetten gelten folgende Höchstbeträge:
 
-die ausländische Veranstalterin einen guten Ruf geniesst;
+- a. 200 Franken für einen einzelnen Einsatz;
+- b. 200 000 Franken für die Summe aller Einsätze pro Wettkampftag.
 
-c.
+<sup>2</sup> Der Wert der Gewinne beträgt mindestens 50 Prozent der maximalen Summe aller Einsätze.
 
-sie das Spiel aufgrund seiner Konzeption nicht mit vergleichbarer Attraktivität für die Spielerinnen und Spieler allein durchführen kann, insbesondere
-weil es auf einer Akkumulation von Spieleinsätzen besonders vieler Personen beruht;
+<sup>3</sup> Pro Veranstalterin und pro Veranstaltungsort werden Sportwetten an jährlich maximal zehn Tagen bewilligt. Dabei sind Wetten auf maximal zehn Sportereignisse pro Tag zulässig.
 
-d.
+###### Art. 39 Kleine Pokerturniere (Art. 36 Abs. 3 BGS)
 
-das Spiel eine strategische und wirtschaftliche Bedeutung für die Weiterentwicklung des Spielangebots hat;
+<sup>1</sup>
 
-e.
+Pro kleines Pokerturnier gelten folgende Höchstbeträge:
 
-die Online-Spielteilnahmen von Spielerinnen und Spielern mit Wohnsitz oder gewöhnlichem Aufenthalt in der Schweiz über ihr Spielerkonto bei der
-Gesuchstellerin abgewickelt werden;
+- a. 200 Franken für das Startgeld;
+- b. 20 000 Franken für die Summe aller Startgelder.
 
-f.
+<sup>2</sup>
 
-sie mit der ausländischen Veranstalterin einen Vertrag abgeschlossen hat,
-der sicherstellt, dass das Spiel auf sichere und transparente Weise durchgeführt werden kann;
+Pro Tag und Veranstaltungsort gelten folgende Höchstbeträge:
 
-g.
+- a. 300 Franken für die Summe der Startgelder einer Spielerin oder eines Spielers in allen Turnieren;
+- b. 30 000 Franken für die Summe aller Startgelder aller Turniere.
 
-die ausländische Veranstalterin den Online-Zugang von Spielerinnen und
-Spielern mit Wohnsitz oder gewöhnlichem Aufenthalt in der Schweiz zu ihren in der Schweiz nicht bewilligten Geldspielen sperrt.
+<sup>3</sup> Pro Tag und Veranstaltungsort werden maximal vier Pokerturniere bewilligt.
 
-2 Eine Zusammenarbeit ist in jedem Fall ausgeschlossen, wenn die ausländische
+<sup>4</sup> Die minimale Teilnehmerzahl beträgt zehn Personen.
 
-Veranstalterin ihren Sitz in einem Staat hat, der auf den GAFI-Listen aufgeführt
-oder von internationalen Sanktionen nach dem Embargogesetz vom 22. März 20023
-betroffen ist.
+<sup>5</sup> Das Turnier ist auf eine Dauer von mindestens drei Stunden ausgelegt.
 
-3
+<sup>6</sup> Die Veranstalterin verliert ihren guten Ruf im Sinne von Artikel 33 Absatz 1 Buchstabe a Ziffer 2 BGS insbesondere, wenn sie illegale Spiele durchführt oder in ihren Lokalitäten duldet.
 
-SR 946.231
+<sup>7</sup> Wenn sie zwölf oder mehr kleine Pokerturniere pro Jahr am gleichen Ort durchführen will, muss sie ihrem Gesuch ein Konzept beilegen, in dem sie darlegt, welche konkreten Massnahmen sie gegen das exzessive Geldspiel und illegale Spiele in ihrem Lokal ergreift.
 
-11
-
-935.511
-
-Dienstleistungsgewerbe
-
-3 Die Gesuchstellerin ist gegenüber ihren Spielerinnen und Spielern und der inter-
-
-kantonalen Behörde in gleicher Weise verantwortlich, wie wenn sie das Spiel allein
-durchführen würde.
-Art. 32
-
-Inhalt des Gesuchs
-(Art. 26 BGS)
-
-1 Das Gesuch um Erteilung der Bewilligung enthält insbesondere Angaben über:
-
-a.
-
-Ablauf, Häufigkeit und Dauer des Spiels;
-
-b.
-
-Art und Weise des Vertriebs;
-
-c.
-
-die Modalitäten der Ziehung oder jeder anderen Ermittlung eines spielentscheidenden Ergebnisses;
-
-d.
-
-die Feststellung der Ergebnisse, die Gewinnermittlung und die Gewinnauszahlung;
-
-e.
-
-das Vorgehen bei unvorhergesehenem Unterbruch oder Nichtdurchführung
-des Spiels;
-
-f.
-
-das Vorgehen bei Nichteinlösung von Gewinnen.
-
-2 Das Gesuch um Erteilung der Bewilligung für Lotterien enthält zusätzlich den
-
-Nachweis, dass die Lotterie pro Ziehung mindestens 1000 Personen offensteht.
-3 Das
-
-Gesuch um Erteilung der Bewilligung für Geschicklichkeitsspiele enthält
-zusätzlich die Erläuterung, inwiefern der Spielgewinn ganz oder überwiegend von
-der Geschicklichkeit der Spielerin oder des Spielers abhängt.
-Art. 33
-
-Konsultation
-(Art. 27 BGS)
-
-1 Der Meinungsaustausch zwischen der interkantonalen Behörde und der ESBK zur
-
-Beurteilung, ob es sich beim beantragten Spiel um ein Grossspiel handelt, hat innert
-30 Tagen nach Eingang des Konsultationsschreibens der interkantonalen Behörde
-bei der ESBK zu erfolgen.
-2 Führt der Meinungsaustausch innert dieser Frist nicht zu einem einvernehmlichen
-
-Ergebnis, so ruft die interkantonale Behörde das Koordinationsorgan an.
-3 Die Frist nach Absatz 1 kann bei gegenseitigem Einverständnis von interkantonaler
-
-Behörde und ESBK um bis zu 30 Tage verlängert werden.
-Art. 34
-
-Meldung nachträglicher Spielveränderungen
-
-1 Die Veranstalterin meldet der interkantonalen Behörde jede Spielveränderung, die
-
-sie an einem bewilligten Spiel vornehmen will.
-2 Sie
-
-kann der interkantonalen Behörde eine Spielveränderung ausnahmenweise
-nachträglich melden, wenn aus Gründen der Sicherheit oder aus anderen zwingenden Gründen sofortiges Handeln geboten war. Die Meldung ist unverzüglich zu
-erstatten.
-
-12
-
-Geldspielverordnung
-
-935.511
-
-3 Die interkantonale Behörde prüft, ob die Spielveränderung im Rahmen der gelten-
-
-den Spielbewilligung genehmigt werden kann, und teilt das Ergebnis ihrer Prüfung
-der Veranstalterin mit.
-
-3. Abschnitt: Qualifikation von Geschicklichkeitsspielen
-Art. 35
-
-Testverfahren
-
-1 Zur Beurteilung, ob ein Spiel die Voraussetzungen nach Artikel 2 erfüllt, und zur
-
-Prüfung weiterer relevanter Spielmerkmale kann die interkantonale Behörde geeignete statistische Testverfahren durchführen oder durchführen lassen.
-2 Die Kosten gehen zulasten der Gesuchstellerin.
-
-Art. 36
-
-Unterlagen und weitere Elemente
-
-Die interkantonale Behörde kann die Gesuchstellerin auffordern, ihr zusätzlich zu
-den Angaben nach Artikel 32 insbesondere Folgendes einzureichen oder zur Verfügung zu stellen:
-a.
-
-Name und Adresse der Lieferantin oder des Lieferanten sowie der Herstellerin oder des Herstellers, wenn diese nicht identisch sind;
-
-b.
-
-Zeichnungen und Pläne der verwendeten Komponenten und Bauteile;
-
-c.
-
-die technischen Daten und Angaben über die verwendete Hard- und Software;
-
-d.
-
-Sourcecode;
-
-e.
-
-Speichermedien;
-
-f.
-
-ein Gerät oder einen permanenten Zugang zum System, um das Spiel testen
-zu können;
-
-g.
-
-einen Beschrieb der Fähigkeiten, welche die Spielerinnen und Spieler für ein
-erfolgreiches Spiel haben müssen;
-
-h.
-
-einen Beschrieb der spielbestimmenden und spielentscheidenden Elemente;
-
-i.
-
-die Ergebnisse einer ausreichenden Zahl von Testspielen, einschliesslich einer Gewinnstatistik.
-
-4. Kapitel: Kleinspiele
-Art. 37
-
-Kleinlotterien
-(Art. 34 Abs. 3 BGS)
-
-1 Für Kleinlotterien gelten folgende Höchstbeträge:
-
-a.
-
-10 Franken für einen einzelnen Einsatz;
-
-b.
-
-100 000 Franken für die Summe aller Einsätze.
-13
-
-935.511
-
-Dienstleistungsgewerbe
-
-2 Der Höchstbetrag nach Absatz 1 Buchstabe b liegt bei 500 000 Franken, wenn es
-
-sich um eine Kleinlotterie zur Finanzierung eines Anlasses von überregionaler
-Bedeutung im Sinne von Artikel 34 Absatz 4 BGS handelt.
-3 Der Wert der Gewinne beträgt mindestens 50 Prozent der maximalen Summe aller
-
-Einsätze. Mindestens jedes zehnte Los weist einen Gewinn auf.
-4 Pro Veranstalterin werden jährlich maximal zwei Kleinlotterien bewilligt.
-
-Art. 38
-
-Lokale Sportwetten
-(Art. 35 Abs. 3 BGS)
-
-1 Für lokale Sportwetten gelten folgende Höchstbeträge:
-
-a.
-
-200 Franken für einen einzelnen Einsatz;
-
-b.
-
-200 000 Franken für die Summe aller Einsätze pro Wettkampftag.
-
-2 Der Wert der Gewinne beträgt mindestens 50 Prozent der maximalen Summe aller
-
-Einsätze.
-3 Pro
-
-Veranstalterin und pro Veranstaltungsort werden Sportwetten an jährlich
-maximal zehn Tagen bewilligt. Dabei sind Wetten auf maximal zehn Sportereignisse
-pro Tag zulässig.
-Art. 39
-
-Kleine Pokerturniere
-(Art. 36 Abs. 3 BGS)
-
-1 Pro kleines Pokerturnier gelten folgende Höchstbeträge:
-
-a.
-
-200 Franken für das Startgeld;
-
-b.
-
-20 000 Franken für die Summe aller Startgelder.
-
-2 Pro Tag und Veranstaltungsort gelten folgende Höchstbeträge:
-
-a.
-
-300 Franken für die Summe der Startgelder einer Spielerin oder eines Spielers in allen Turnieren;
-
-b.
-
-30 000 Franken für die Summe aller Startgelder aller Turniere.
-
-3 Pro Tag und Veranstaltungsort werden maximal vier Pokerturniere bewilligt.
-4 Die minimale Teilnehmerzahl beträgt zehn Personen.
-5 Das Turnier ist auf eine Dauer von mindestens drei Stunden ausgelegt.
-6 Die Veranstalterin verliert ihren guten Ruf im Sinne von Artikel 33 Absatz 1
-
-Buchstabe a Ziffer 2 BGS insbesondere, wenn sie illegale Spiele durchführt oder in
-ihren Lokalitäten duldet.
-7 Wenn sie zwölf oder mehr kleine Pokerturniere pro Jahr am gleichen Ort durchfüh-
-
-ren will, muss sie ihrem Gesuch ein Konzept beilegen, in dem sie darlegt, welche
-konkreten Massnahmen sie gegen das exzessive Geldspiel und illegale Spiele in
-ihrem Lokal ergreift.
-
-14
-
-Geldspielverordnung
-
-Art. 40
-
-935.511
-
-Tombolas
-(Art. 41 Abs. 3 BGS)
+###### Art. 40 Tombolas (Art. 41 Abs. 3 BGS)
 
 Für Tombolas beträgt die Summe aller Einsätze maximal 50 000 Franken.
 
-5. Kapitel: Betrieb von Spielbankenspielen und Grossspielen
-1. Abschnitt: Gemeinsame Bestimmungen
-Art. 41
+# 5. Kapitel: Betrieb von Spielbankenspielen und Grossspielen
 
-Sicherheitskonzept
-(Art. 42 Abs. 3 BGS)
+## 1. Abschnitt: Gemeinsame Bestimmungen
 
-1 Das Sicherheitskonzept der Spielbank oder der Veranstalterin von Grossspielen ist
+###### Art. 41 Sicherheitskonzept (Art. 42 Abs. 3 BGS)
 
-darauf auszurichten, Risiken zu begrenzen, Fehlern vorzubeugen und die Prozesse
-fortlaufend zu optimieren.
-2 Die Spielbank oder die Veranstalterin von Grossspielen legt im Konzept fest, wie
+<sup>1</sup> Das Sicherheitskonzept der Spielbank oder der Veranstalterin von Grossspielen ist darauf auszurichten, Risiken zu begrenzen, Fehlern vorzubeugen und die Prozesse fortlaufend zu optimieren.
 
-sie die Vorgaben für einen sicheren und transparenten Spielbetrieb sowie die Vorgaben zur Bekämpfung der Kriminalität und der Geldwäscherei unter Berücksichtigung des Gefährdungspotenzials des Spielangebots umsetzt. Sie hält insbesondere
-ihre Organisationsstrukturen, ihre Verfahren und die Aufgaben der verantwortlichen
-Personen fest.
-3 Die Veranstalterin von Sportwetten legt zudem fest, wie sie die Vorgaben zur
+<sup>2</sup> Die Spielbank oder die Veranstalterin von Grossspielen legt im Konzept fest, wie sie die Vorgaben für einen sicheren und transparenten Spielbetrieb sowie die Vorgaben zur Bekämpfung der Kriminalität und der Geldwäscherei unter Berücksichtigung des Gefährdungspotenzials des Spielangebots umsetzt. Sie hält insbesondere ihre Organisationsstrukturen, ihre Verfahren und die Aufgaben der verantwortlichen Personen fest.
 
-Bekämpfung von Wettkampfmanipulation umsetzt.
-Art. 42
+<sup>3</sup> Die Veranstalterin von Sportwetten legt zudem fest, wie sie die Vorgaben zur Bekämpfung von Wettkampfmanipulation umsetzt.
 
-Ausschluss vom Spiel
+###### Art. 42 Ausschluss vom Spiel
 
-1 Die Spielbank oder die Veranstalterin von Grossspielen regelt in ihrem Sicher-
+<sup>1</sup> Die Spielbank oder die Veranstalterin von Grossspielen regelt in ihrem Sicherheitskonzept, wie sie Personen, die durch Täuschung oder auf andere Weise den Spielbetrieb beeinträchtigen, vom Spiel ausschliesst.
 
-heitskonzept, wie sie Personen, die durch Täuschung oder auf andere Weise den
-Spielbetrieb beeinträchtigen, vom Spiel ausschliesst.
-2 Sie kann zu diesem Zweck ein Register dieser Personen führen und die darin
+<sup>2</sup> Sie kann zu diesem Zweck ein Register dieser Personen führen und die darin enthaltenen Informationen mit anderen Spielbanken oder Veranstalterinnen von Grossspielen austauschen.
 
-enthaltenen Informationen mit anderen Spielbanken oder Veranstalterinnen von
-Grossspielen austauschen.
-3 Die Daten in diesem Register werden vier Jahre nach deren Erfassung gelöscht.
-4 Jede Person, die in diesem Register eingetragen wird, wird darüber informiert und
+<sup>3</sup> Die Daten in diesem Register werden vier Jahre nach deren Erfassung gelöscht.
 
-kann ihren Eintrag bei der Spielbank oder Veranstalterin von Grossspielen bestreiten.
-Art. 43
+<sup>4</sup> Jede Person, die in diesem Register eingetragen wird, wird darüber informiert und kann ihren Eintrag bei der Spielbank oder Veranstalterin von Grossspielen bestreiten.
 
-Spielregeln
-(Art. 44 BGS)
+###### Art. 43 Spielregeln (Art. 44 BGS)
 
-1 Die Spielbank oder die Veranstalterin von Grossspielen stellt den Spielerinnen und
+<sup>1</sup> Die Spielbank oder die Veranstalterin von Grossspielen stellt den Spielerinnen und Spielern für jeden Spieltyp die Spielregeln oder eine Kurzfassung der Spielregeln zur Verfügung.
 
-Spielern für jeden Spieltyp die Spielregeln oder eine Kurzfassung der Spielregeln
-zur Verfügung.
-2 Die Spielregeln oder die Kurzfassung der Spielregeln müssen in leicht verständli-
+<sup>2</sup> Die Spielregeln oder die Kurzfassung der Spielregeln müssen in leicht verständlicher Sprache verfasst sein und die Spielerinnen und Spieler müssen dazu einfachen und unmittelbaren Zugang haben.
 
-cher Sprache verfasst sein und die Spielerinnen und Spieler müssen dazu einfachen
-und unmittelbaren Zugang haben.
-15
+<sup>3</sup> Das EJPD legt die Mindestangaben der Spielregeln für die Spielbankenspiele fest.
 
-935.511
+<sup>4</sup> Die Spielbank erlässt die Spielregeln für die von ihr angebotenen Tischspiele und unterbreitet sie der ESBK vorgängig zur Genehmigung.
 
-Dienstleistungsgewerbe
+###### Art. 44 Rechnungslegung (Art. 48 Abs. 2 BGS)
 
-3 Das EJPD legt die Mindestangaben der Spielregeln für die Spielbankenspiele fest.
-4 Die Spielbank erlässt die Spielregeln für die von ihr angebotenen Tischspiele und
+Die Spielbank oder die Veranstalterin von Lotterien und Sportwetten erstellt ihre Jahresrechnung nach den Fachempfehlungen zur Rechnungslegung[^4] der Stiftung für Fachempfehlungen zur Rechnungslegung.
 
-unterbreitet sie der ESBK vorgängig zur Genehmigung.
-Art. 44
+###### Art. 45 Liquidität
 
-Rechnungslegung
-(Art. 48 Abs. 2 BGS)
+Die Spielbank oder die Veranstalterin von Grossspielen legt ihre Liquidität anhand der Risiken fest, die sie aufgrund der entgegengenommenen Spieleinsätze und ihres Spielangebots eingeht.
 
-Die Spielbank oder die Veranstalterin von Lotterien und Sportwetten erstellt ihre
-Jahresrechnung nach den Fachempfehlungen zur Rechnungslegung4 der Stiftung für
-Fachempfehlungen zur Rechnungslegung.
-Art. 45
+###### Art. 46 Datenbearbeitung (Art. 51 BGS)
 
-Liquidität
+<sup>1</sup>
 
-Die Spielbank oder die Veranstalterin von Grossspielen legt ihre Liquidität anhand
-der Risiken fest, die sie aufgrund der entgegengenommenen Spieleinsätze und ihres
-Spielangebots eingeht.
-Art. 46
+Zur Erfüllung ihrer gesetzlichen Pflichten, insbesondere zum Schutz der Spielerinnen und Spieler vor exzessivem Geldspiel und zur Bekämpfung der Kriminalität und der Geldwäscherei, bearbeitet die Spielbank oder die Veranstalterin von Grossspielen folgende Daten:
 
-Datenbearbeitung
-(Art. 51 BGS)
+- a. Daten, die beim Eintritt in eine Spielbank sowie bei der Online-Registrierung der Spielerinnen und Spieler erhoben werden;
+- b. Daten über das Spielverhalten und die Finanztransaktionen der Spielerinnen und Spieler;
+- c. Daten über die persönliche, berufliche und finanzielle Situation der Spielerinnen und Spieler;
+- d. Daten über die Sperre von Spielerinnen und Spielern.
 
-1 Zur Erfüllung ihrer gesetzlichen Pflichten, insbesondere zum Schutz der Spielerin-
+<sup>2</sup> Die Spielbank oder die Veranstalterin von Grossspielen darf diese Daten der Aufsichtsbehörde bekanntgeben.
 
-nen und Spieler vor exzessivem Geldspiel und zur Bekämpfung der Kriminalität und
-der Geldwäscherei, bearbeitet die Spielbank oder die Veranstalterin von Grossspielen folgende Daten:
-a.
+## 2. Abschnitt: Online-Teilnahme an Spielbankenspielen und Grossspielen
 
-Daten, die beim Eintritt in eine Spielbank sowie bei der OnlineRegistrierung der Spielerinnen und Spieler erhoben werden;
+###### Art. 47 Eröffnung des Spielerkontos
 
-b.
+<sup>1</sup> Wer Zugang zu einem Online-Geldspielangebot haben will, braucht ein Spielerkonto bei der Veranstalterin.
 
-Daten über das Spielverhalten und die Finanztransaktionen der Spielerinnen
-und Spieler;
+<sup>2</sup> Die Veranstalterin eröffnet nur ein Konto pro Spielerin oder Spieler.
 
-c.
+<sup>3</sup>
 
-Daten über die persönliche, berufliche und finanzielle Situation der Spielerinnen und Spieler;
+Sie eröffnet das Spielerkonto nur, wenn die Spielerin oder der Spieler:
 
-d.
+- a. volljährig ist;
+- b. über einen Wohnsitz oder gewöhnlichen Aufenthalt in der Schweiz verfügt;
+- c. von keiner Spielsperre betroffen ist (Art. 80 BGS);
+- d. keinem Spielverbot unterliegt (Art. 52 BGS), wenn es sich bei der Veranstalterin um eine Spielbank handelt.
 
-Daten über die Sperre von Spielerinnen und Spielern.
-
-2 Die Spielbank oder die Veranstalterin von Grossspielen darf diese Daten der Auf-
-
-sichtsbehörde bekanntgeben.
-
-2. Abschnitt:
-Online-Teilnahme an Spielbankenspielen und Grossspielen
-Art. 47
-
-Eröffnung des Spielerkontos
-
-1 Wer Zugang zu einem Online-Geldspielangebot haben will, braucht ein Spieler-
-
-konto bei der Veranstalterin.
-
-4
-
-16
-
-www.fer.ch, vgl. die V vom 21. Nov. 2012 über die anerkannten Standards zur Rechnungslegung (SR 221.432).
-
-Geldspielverordnung
-
-935.511
-
-2 Die Veranstalterin eröffnet nur ein Konto pro Spielerin oder Spieler.
-3 Sie eröffnet das Spielerkonto nur, wenn die Spielerin oder der Spieler:
-
-a.
-
-volljährig ist;
-
-b.
-
-über einen Wohnsitz oder gewöhnlichen Aufenthalt in der Schweiz verfügt;
-
-c.
-
-von keiner Spielsperre betroffen ist (Art. 80 BGS);
-
-d.
-
-keinem Spielverbot unterliegt (Art. 52 BGS), wenn es sich bei der Veranstalterin um eine Spielbank handelt.
-
-Art. 48
-
-Mindestangaben für die Eröffnung des Spielerkontos
+###### Art. 48 Mindestangaben für die Eröffnung des Spielerkontos
 
 Zur Eröffnung eines Spielerkontos muss die Spielerin oder der Spieler der Veranstalterin mindestens folgende Informationen angeben:
-a.
 
-Name, Vorname;
+- a. Name, Vorname;
+- b. Geburtsdatum;
+- c. Wohnsitz- oder Aufenthaltsadresse.
 
-b.
+###### Art. 49 Überprüfung der Identität
 
-Geburtsdatum;
+<sup>1</sup> Die Veranstalterin eröffnet das Spielerkonto, wenn sie überprüft hat, ob die Informationen der Spielerin oder des Spielers den Tatsachen entsprechen, und wenn die Anforderungen nach Artikel 47 Absätze 2 und 3 erfüllt sind.
 
-c.
+<sup>2</sup>
 
-Wohnsitz- oder Aufenthaltsadresse.
+Der Identitätsnachweis kann erbracht werden mit:
 
-Art. 49
+- a. der Kopie eines amtlichen Ausweises;
+- b. einer elektronischen Identität; oder
+- c. jedem anderen gleichwertigen Mittel, das von der zuständigen Aufsichtsbehörde zugelassen wird.
 
-Überprüfung der Identität
+###### Art. 50 Verwaltung des Spielerkontos
 
-1 Die Veranstalterin eröffnet das Spielerkonto, wenn sie überprüft hat, ob die Infor-
+<sup>1</sup> Das Spielerkonto wird durch die Einzahlungen der Spielerin oder des Spielers, durch ihre oder seine Gewinne und durch die von der Veranstalterin gewährten Gratisspielguthaben gespeist. Die Einsätze der Spielerin oder des Spielers werden vom Spielerkonto abgebucht.
 
-mationen der Spielerin oder des Spielers den Tatsachen entsprechen, und wenn die
-Anforderungen nach Artikel 47 Absätze 2 und 3 erfüllt sind.
-2 Der Identitätsnachweis kann erbracht werden mit:
+<sup>2</sup> Gewinne und Guthaben auf dem Spielerkonto dürfen ausschliesslich auf ein Zahlungskonto auf den Namen der Inhaberin oder des Inhabers des Spielerkontos überwiesen werden*.*
 
-a.
+<sup>3</sup> Die Spielerin oder der Spieler kann zu jeder Zeit verlangen, dass der Aktivsaldo auf dem Spielerkonto oder ein Teil davon auf ihr oder sein Zahlungskonto überwiesen wird. Die von der Veranstalterin gewährten Gratisspielguthaben gehören nicht zum Aktivsaldo.
 
-der Kopie eines amtlichen Ausweises;
+###### Art. 51 Auflösung des Spielerkontos
 
-b.
+<sup>1</sup>
 
-einer elektronischen Identität; oder
+Die Veranstalterin löst das Spielerkonto auf, wenn:
 
-c.
+- a. die Spielerin oder der Spieler dies verlangt;
+- b. sie feststellt, dass die Spielerin oder der Spieler die Voraussetzungen nach Artikel 47 Absatz 3 nicht mehr erfüllt; oder
+- c. das Spielerkonto während mehr als zwei Jahren inaktiv war.
 
-jedem anderen gleichwertigen Mittel, das von der zuständigen Aufsichtsbehörde zugelassen wird.
+<sup>2</sup> Ein allfälliges Guthaben wird auf ein Zahlungskonto auf den Namen der Inhaberin oder des Inhabers des Spielerkontos überwiesen.
 
-Art. 50
+<sup>3</sup> Sind die Kontoangaben der Spielerin oder des Spielers nicht gültig und gelingt es der Veranstalterin trotz einem zumutbaren und in Bezug auf den betreffenden Betrag verhältnismässigen Aufwand nicht, die Spielerin oder den Spieler zu kontaktieren, so hält sie das Guthaben der Spielerin oder des Spielers während zweier Jahre zur Verfügung. Nach dieser Frist wird das Guthaben dem AHV-Ausgleichsfonds überwiesen, wenn es sich um eine Spielbank handelt, oder zu gemeinnützigen Zwecken zur Verfügung gestellt, wenn es sich um eine Veranstalterin von Grossspielen handelt.
 
-Verwaltung des Spielerkontos
+<sup>4</sup> Die Veranstalterin informiert die Spielerinnen und Spieler transparent über die Folgen ungültiger Kontoangaben und einer längeren Inaktivität des Spielerkontos.
 
-1 Das Spielerkonto wird durch die Einzahlungen der Spielerin oder des Spielers,
+###### Art. 52 Provisorische Eröffnung eines Spielerkontos
 
-durch ihre oder seine Gewinne und durch die von der Veranstalterin gewährten
-Gratisspielguthaben gespeist. Die Einsätze der Spielerin oder des Spielers werden
-vom Spielerkonto abgebucht.
-2 Gewinne und Guthaben auf dem Spielerkonto dürfen ausschliesslich auf ein Zah-
+<sup>1</sup>
 
-lungskonto auf den Namen der Inhaberin oder des Inhabers des Spielerkontos überwiesen werden.
-3 Die Spielerin oder der Spieler kann zu jeder Zeit verlangen, dass der Aktivsaldo
+Die Veranstalterin kann ein Spielerkonto provisorisch eröffnen, wenn sie:
 
-auf dem Spielerkonto oder ein Teil davon auf ihr oder sein Zahlungskonto überwiesen wird. Die von der Veranstalterin gewährten Gratisspielguthaben gehören nicht
-zum Aktivsaldo.
+- a. die Informationen nach Artikel 48 erhalten hat;
+- b. aufgrund der Angaben der Spielerin oder des Spielers festgestellt hat, dass die Anforderungen nach Artikel 47 Absatz 3 erfüllt sind;
+- c. festgestellt hat, dass die Spielerin oder der Spieler nicht im Register der gesperrten Spielerinnen und Spieler aufgeführt ist;
+- d. keine konkreten Anhaltspunkte dafür bestehen, dass die Angaben der Spielerin oder des Spielers nicht den Tatsachen entsprechen.
 
-17
+<sup>2</sup> Spätestens einen Monat nach der provisorischen Eröffnung überprüft die Veranstalterin die Identität nach Artikel 49. Erfüllt die Spielerin oder der Spieler die Voraussetzungen nach Artikel 47 Absatz 3, so wird das Spielerkonto endgültig eröffnet.
 
-935.511
-Art. 51
+<sup>3</sup> Solange das Spielerkonto nicht endgültig eröffnet ist, dürfen die Überweisungen der Spielerin oder des Spielers 1000 Franken nicht übersteigen und darf die Spielerin oder der Spieler ihre oder seine Gewinne nicht beziehen.
 
-Dienstleistungsgewerbe
+<sup>4</sup> Stellt die Veranstalterin fest, dass die Spielerin oder der Spieler die Voraussetzungen nach Artikel 47 Absatz 3 nicht erfüllt, so wird der allfällige Aktivsaldo auf ein Zahlungskonto auf ihren oder seinen Namen überwiesen; überwiesen wird höchstens die Summe der Beträge, die die Spielerin oder der Spieler eingezahlt hat. Ein allfälliger Überschuss wird dem AHV-Ausgleichsfonds überwiesen, wenn es sich bei der Veranstalterin um eine Spielbank handelt, oder zu gemeinnützigen Zwecken zur Verfügung gestellt, wenn es sich um eine Veranstalterin von Grossspielen handelt.
 
-Auflösung des Spielerkontos
+## 3. Abschnitt: Betrieb von Spielbankenspielen
 
-1 Die Veranstalterin löst das Spielerkonto auf, wenn:
+###### Art. 53 Überwachung in landbasierten Spielbanken
 
-a.
+Die landbasierte Spielbank stellt jederzeit die Überwachung des Spielbereichs sicher, insbesondere die Überwachung der Spieltische und der automatisiert durchgeführten Geldspiele, um unerlaubte Handlungen und Vorkommnisse zu verhindern oder frühzeitig zu erfassen.
 
-die Spielerin oder der Spieler dies verlangt;
+###### Art. 54 Höchsteinsatz für automatisiert durchgeführte Geldspiele (Art. 6 Abs. 2 BGS)
 
-b.
+<sup>1</sup> Der Höchsteinsatz für automatisiert durchgeführte Geldspiele in landbasierten Spielbanken mit einer Konzession B ist auf 25 Franken pro Spiel beschränkt.
 
-sie feststellt, dass die Spielerin oder der Spieler die Voraussetzungen nach
-Artikel 47 Absatz 3 nicht mehr erfüllt; oder
+<sup>2</sup> Der Höchsteinsatz nach Absatz 1 gilt nicht für automatisiert durchgeführte Tischspiele, sofern der Spielrhythmus demjenigen des echten Tischspiels entspricht.
 
-c.
+###### Art. 55 Sicherstellung des Jackpots
 
-das Spielerkonto während mehr als zwei Jahren inaktiv war.
+<sup>1</sup> Betreibt die Spielbank einen Jackpot, so stellt sie vor dessen Inbetriebnahme sicher, dass die Jackpotsumme spätestens fünf Werktage nach dem Gewinn an die Gewinnerin oder den Gewinner ausbezahlt oder überwiesen werden kann.
 
-2 Ein allfälliges Guthaben wird auf ein Zahlungskonto auf den Namen der Inhaberin
+<sup>2</sup> Diese Bestimmung gilt auch, wenn die Jackpots verschiedener Spielbanken vernetzt werden.
 
-oder des Inhabers des Spielerkontos überwiesen.
-3 Sind die Kontoangaben der Spielerin oder des Spielers nicht gültig und gelingt es
+<sup>3</sup> Die Gewinnsumme ist von der Spielbank auszubezahlen, in welcher der Jackpot ausgelöst wurde.
 
-der Veranstalterin trotz einem zumutbaren und in Bezug auf den betreffenden Betrag
-verhältnismässigen Aufwand nicht, die Spielerin oder den Spieler zu kontaktieren,
-so hält sie das Guthaben der Spielerin oder des Spielers während zweier Jahre zur
-Verfügung. Nach dieser Frist wird das Guthaben dem AHV-Ausgleichsfonds überwiesen, wenn es sich um eine Spielbank handelt, oder zu gemeinnützigen Zwecken
-zur Verfügung gestellt, wenn es sich um eine Veranstalterin von Grossspielen handelt.
-4 Die Veranstalterin informiert die Spielerinnen und Spieler transparent über die
+###### Art. 56 Identitätskontrolle beim Eintritt in eine landbasierte Spielbank (Art. 54 BGS)
 
-Folgen ungültiger Kontoangaben und einer längeren Inaktivität des Spielerkontos.
-Art. 52
+<sup>1</sup> Bevor die landbasierte Spielbank einer Person Zutritt gewährt, überprüft sie anhand eines gültigen amtlichen Ausweispapiers deren Identität. Sie stellt fest, ob gegen die betreffende Person ein Spielverbot nach Artikel 52 BGS besteht.
 
-Provisorische Eröffnung eines Spielerkontos
+<sup>2</sup> Die ESBK kann andere Identifikationsmittel bewilligen, sofern sie eine eindeutige Identifizierung der Person ermöglichen.
 
-1 Die Veranstalterin kann ein Spielerkonto provisorisch eröffnen, wenn sie:
+###### Art. 57 Kameraüberwachungssystem
 
-a.
+<sup>1</sup> Jede landbasierte Spielbank ist mit einem Kameraüberwachungssystem ausgerüstet und betreibt es.
 
-die Informationen nach Artikel 48 erhalten hat;
+<sup>2</sup> Sie stellt sicher, dass nur Personen Zugriff auf die Kameraaufzeichnungen haben, die diese zur Erfüllung ihrer Aufgaben benötigen.
 
-b.
+<sup>3</sup> Die Kameraaufzeichnungen werden in geeigneter Form gespeichert und mindestens vier Wochen an einem sicheren Ort aufbewahrt.
 
-aufgrund der Angaben der Spielerin oder des Spielers festgestellt hat, dass
-die Anforderungen nach Artikel 47 Absatz 3 erfüllt sind;
+<sup>4</sup> Die Spielbank meldet der ESBK Fehlfunktionen des Kameraüberwachungssystems, wenn aufgrund dieser Störung die Überwachung der Spiele nicht mehr sichergestellt werden kann.
 
-c.
+<sup>5</sup> Werden strafbare Handlungen oder regelwidriges Spiel beobachtet und aufgezeichnet, so wird dies in einem Protokoll festgehalten. Die Spielbank meldet dies der ESBK.
 
-festgestellt hat, dass die Spielerin oder der Spieler nicht im Register der gesperrten Spielerinnen und Spieler aufgeführt ist;
+<sup>6</sup> Die ESBK entscheidet über die weitere Verwendung der Aufzeichnungen für die Fälle nach Absatz 5. Vor diesem Entscheid dürfen keine Aufzeichnungen gelöscht oder vernichtet werden.
 
-d.
+<sup>7</sup> Das EJPD erlässt weitere Bestimmungen über die Anforderungen an das Kameraüberwachungssystem und dessen Betrieb.
 
-keine konkreten Anhaltspunkte dafür bestehen, dass die Angaben der Spielerin oder des Spielers nicht den Tatsachen entsprechen.
+###### Art. 58 Zusätzliche technische Überwachung von Tischspielen
 
-2 Spätestens einen Monat nach der provisorischen Eröffnung überprüft die Veran-
+<sup>1</sup> Die landbasierte Spielbank muss Tischspiele zusätzlich mit einem technischen Überwachungssystem überwachen, wenn die Sicherheit des Spielbetriebs oder dessen Transparenz gefährdet ist.
 
-stalterin die Identität nach Artikel 49. Erfüllt die Spielerin oder der Spieler die
-Voraussetzungen nach Artikel 47 Absatz 3, so wird das Spielerkonto endgültig
-eröffnet.
-3 Solange das Spielerkonto nicht endgültig eröffnet ist, dürfen die Überweisungen
+<sup>2</sup> Die ESBK kann den Betrieb eines solchen Systems anordnen.
 
-der Spielerin oder des Spielers 1000 Franken nicht übersteigen und darf die Spielerin oder der Spieler ihre oder seine Gewinne nicht beziehen.
-4 Stellt die Veranstalterin fest, dass die Spielerin oder der Spieler die Voraussetzun-
+###### Art. 59 Elektronisches Abrechnungs- und Kontrollsystem (Art. 42 BGS)
 
-gen nach Artikel 47 Absatz 3 nicht erfüllt, so wird der allfällige Aktivsaldo auf ein
-Zahlungskonto auf ihren oder seinen Namen überwiesen; überwiesen wird höchstens
-die Summe der Beträge, die die Spielerin oder der Spieler eingezahlt hat. Ein allfälliger Überschuss wird dem AHV-Ausgleichsfonds überwiesen, wenn es sich bei der
+<sup>1</sup> Die landbasierte Spielbank ist mit einem elektronischen Abrechnungs- und Kontrollsystem (EAKS) ausgerüstet.
 
-18
+<sup>2</sup>
 
-Geldspielverordnung
+Die Daten des EAKS müssen Folgendes ermöglichen:
 
-935.511
+- a. Bestimmung des Bruttospielertrags pro Tag, Monat und Jahr;
+- b. Rückverfolgung von Finanztransaktionen;
+- c. Kontrolle der Spielsicherheit und -transparenz.
 
-Veranstalterin um eine Spielbank handelt, oder zu gemeinnützigen Zwecken zur
-Verfügung gestellt, wenn es sich um eine Veranstalterin von Grossspielen handelt.
+<sup>3</sup>
 
-3. Abschnitt: Betrieb von Spielbankenspielen
-Art. 53
+Dem EAKS sind anzuschliessen:
 
-Überwachung in landbasierten Spielbanken
+- a. alle automatisiert durchgeführten Spielbanken- und Geschicklichkeitsspiele;
+- b. alle Jackpots, wenn sie die Anforderungen nach Absatz 2 nicht auf andere Weise erfüllen.
 
-Die landbasierte Spielbank stellt jederzeit die Überwachung des Spielbereichs sicher, insbesondere die Überwachung der Spieltische und der automatisiert durchgeführten Geldspiele, um unerlaubte Handlungen und Vorkommnisse zu verhindern
-oder frühzeitig zu erfassen.
-Art. 54
+<sup>4</sup> Das EJPD bestimmt, welche Daten im EAKS aufgezeichnet werden müssen.
 
-Höchsteinsatz für automatisiert durchgeführte Geldspiele
-(Art. 6 Abs. 2 BGS)
+<sup>5</sup> Vor der Inbetriebnahme und vor jeder Änderung des EAKS übermittelt die Spielbank der ESBK ein Zertifikat oder eine Bescheinigung einer akkreditierten Konformitätsbewertungsstelle, aus dem oder der hervorgeht, dass das System den gesetzlichen Vorschriften entspricht.
 
-1 Der
+###### Art. 60 Datenaufzeichnungssystem (Art. 42 BGS)
 
-Höchsteinsatz für automatisiert durchgeführte Geldspiele in landbasierten
-Spielbanken mit einer Konzession B ist auf 25 Franken pro Spiel beschränkt.
+<sup>1</sup> Die Spielbank, die Online-Spiele durchführt, ist mit einem in der Schweiz liegenden Datenaufzeichnungssystem (DZS) ausgerüstet.
 
-2 Der Höchsteinsatz nach Absatz 1 gilt nicht für automatisiert durchgeführte Tisch-
+<sup>2</sup>
 
-spiele, sofern der Spielrhythmus demjenigen des echten Tischspiels entspricht.
-Art. 55
+Sie registriert im DZS die Daten, die die ESBK braucht, um:
 
-Sicherstellung des Jackpots
+- a. die Bestimmung des Bruttospielertrags und sämtliche Finanztransaktionen zu überprüfen;
+- b. die Spielsicherheit und -transparenz zu kontrollieren;
+- c. die Umsetzung des Sozialkonzepts zu überwachen;
+- d. die Einhaltung der Sorgfaltspflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung zu überwachen.
 
-1 Betreibt
+<sup>3</sup> Das EJPD bestimmt, welche Daten im DZS aufgezeichnet werden müssen.
 
-die Spielbank einen Jackpot, so stellt sie vor dessen Inbetriebnahme
-sicher, dass die Jackpotsumme spätestens fünf Werktage nach dem Gewinn an die
-Gewinnerin oder den Gewinner ausbezahlt oder überwiesen werden kann.
+<sup>4</sup> Das DZS ist vor unberechtigten Zugriffen zu schützen. Jede nachträgliche Änderung der aufbewahrten Daten muss erkennbar sein.
 
-2 Diese Bestimmung gilt auch, wenn die Jackpots verschiedener Spielbanken vernetzt werden.
-3 Die Gewinnsumme ist von der Spielbank auszubezahlen, in welcher der Jackpot
+<sup>5</sup> Vor der Inbetriebnahme und vor jeder Änderung des DZS übermittelt die Spielbank der ESBK ein Zertifikat oder eine Bescheinigung einer akkreditierten Konformitätsbewertungsstelle, aus dem oder der hervorgeht, dass das System den gesetzlichen Vorschriften entspricht.
 
-ausgelöst wurde.
-Art. 56
+###### Art. 61 Aufbewahrung der Daten des EAKS und des DZS
 
-Identitätskontrolle beim Eintritt in eine landbasierte Spielbank
-(Art. 54 BGS)
+<sup>1</sup> Die zur Bestimmung des Bruttospielertrags erforderlichen Daten, insbesondere die Abrechnungen der Spieltische und die Daten des EAKS, sind in geeigneter Form während mindestens fünf Jahren ab Überweisung der Spielbankenabgabe an einem sicheren Ort aufzubewahren.
 
-1 Bevor die landbasierte Spielbank einer Person Zutritt gewährt, überprüft sie an-
+<sup>2</sup> Die Daten des DZS sind während mindestens fünf Jahren ab Überweisung der Spielbankenabgabe auf Ersuchen der ESBK online bereitzustellen.
 
-hand eines gültigen amtlichen Ausweispapiers deren Identität. Sie stellt fest, ob
-gegen die betreffende Person ein Spielverbot nach Artikel 52 BGS besteht.
-2 Die ESBK kann andere Identifikationsmittel bewilligen, sofern sie eine eindeutige
+###### Art. 62 Akkreditierte Konformitätsbewertungsstelle
 
-Identifizierung der Person ermöglichen.
-Art. 57
+<sup>1</sup> Die in den Artikeln 59 und 60 erwähnten Zertifikate oder Bescheinigungen müssen von einer Konformitätsbewertungsstelle ausgestellt werden, die auf der Grundlage der Normen SN EN ISO/IEC 17025 und SN EN ISO/IEC 17020 gemäss der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^5] spezifisch für den Bereich dieser Verordnung akkreditiert ist oder über eine gleichwertige ausländische Akkreditierung verfügt.
 
-Kameraüberwachungssystem
+<sup>2</sup> Die ESBK macht die Liste der akkreditierten Stellen öffentlich zugänglich.
 
-1 Jede landbasierte Spielbank ist mit einem Kameraüberwachungssystem ausgerüstet
+###### Art. 63 Prüfverfahren
 
-und betreibt es.
-2 Sie stellt sicher, dass nur Personen Zugriff auf die Kameraaufzeichnungen haben,
+Die ESBK erlässt Richtlinien über die Prüfverfahren und den Inhalt des Prüfberichts betreffend landbasierte und online durchgeführte Spiele.
 
-die diese zur Erfüllung ihrer Aufgaben benötigen.
+###### Art. 64 Meldepflicht
 
-19
+<sup>1</sup>
 
-935.511
+Die Spielbank meldet der ESBK unverzüglich:
 
-Dienstleistungsgewerbe
+- a. ausserordentliche Vorkommnisse bei einem der angeschlossenen Spiele;
+- b. den Ausfall oder eine namhafte Störung des EAKS oder des DZS.
 
-3 Die Kameraaufzeichnungen werden in geeigneter Form gespeichert und mindes-
+<sup>2</sup> Die ESBK entscheidet über das weitere Vorgehen und die weitere Verwendung der vom Vorfall betroffenen Daten. Vor diesem Entscheid dürfen keine Daten gelöscht oder vernichtet werden.
 
-tens vier Wochen an einem sicheren Ort aufbewahrt.
-4 Die Spielbank meldet der ESBK Fehlfunktionen des Kameraüberwachungssys-
+###### Art. 65 Informatiksicherheit der Online-Spiele
 
-tems, wenn aufgrund dieser Störung die Überwachung der Spiele nicht mehr sichergestellt werden kann.
-5 Werden
+<sup>1</sup> Das Informatiksicherheitsmanagement der Spielbank, die Online-Spiele durchführt, muss nach der Norm ISO/IEC 27001 zertifiziert sein oder durch andere Massnahmen eine vergleichbare Sicherheit gewährleisten.
 
-strafbare Handlungen oder regelwidriges Spiel beobachtet und aufgezeichnet, so wird dies in einem Protokoll festgehalten. Die Spielbank meldet dies der
-ESBK.
+<sup>2</sup> Die Spielbank darf Online-Spiele nur bei Lieferantinnen und Lieferanten beziehen, die die Anforderungen nach Absatz 1 erfüllen.
 
-6 Die ESBK entscheidet über die weitere Verwendung der Aufzeichnungen für die
+###### Art. 66 Weitere Anforderungen
 
-Fälle nach Absatz 5. Vor diesem Entscheid dürfen keine Aufzeichnungen gelöscht
-oder vernichtet werden.
-7 Das EJPD erlässt weitere Bestimmungen über die Anforderungen an das Kamera-
+<sup>1</sup>
 
-überwachungssystem und dessen Betrieb.
-Art. 58
+Das EJPD kann weitere Bestimmungen erlassen über:
 
-Zusätzliche technische Überwachung von Tischspielen
+- a. die Anforderungen an das EAKS und das DZS;
+- b. die Anforderungen an deren Betrieb und Vernetzung.
 
-1 Die landbasierte Spielbank muss Tischspiele zusätzlich mit einem technischen
+<sup>2</sup> Es kann Vorschriften über die Vernetzung von Jackpots erlassen.
 
-Überwachungssystem überwachen, wenn die Sicherheit des Spielbetriebs oder
-dessen Transparenz gefährdet ist.
-2 Die ESBK kann den Betrieb eines solchen Systems anordnen.
+###### Art. 67 Separate Erfolgsrechnung für die Durchführung von Online‑Spielbankenspielen
 
-Art. 59
+Für die Durchführung von Online-Spielbankenspielen führt die Spielbank eine separate Erfolgsrechnung.
 
-Elektronisches Abrechnungs- und Kontrollsystem
-(Art. 42 BGS)
-
-1 Die landbasierte Spielbank ist mit einem elektronischen Abrechnungs- und Kon-
-
-trollsystem (EAKS) ausgerüstet.
-2 Die Daten des EAKS müssen Folgendes ermöglichen:
-
-a.
-
-Bestimmung des Bruttospielertrags pro Tag, Monat und Jahr;
-
-b.
-
-Rückverfolgung von Finanztransaktionen;
-
-c.
-
-Kontrolle der Spielsicherheit und -transparenz.
-
-3 Dem EAKS sind anzuschliessen:
-
-a.
-
-alle automatisiert durchgeführten Spielbanken- und Geschicklichkeitsspiele;
-
-b.
-
-alle Jackpots, wenn sie die Anforderungen nach Absatz 2 nicht auf andere
-Weise erfüllen.
-
-4 Das EJPD bestimmt, welche Daten im EAKS aufgezeichnet werden müssen.
-5 Vor der Inbetriebnahme und vor jeder Änderung des EAKS übermittelt die Spiel-
-
-bank der ESBK ein Zertifikat oder eine Bescheinigung einer akkreditierten Konformitätsbewertungsstelle, aus dem oder der hervorgeht, dass das System den gesetzlichen Vorschriften entspricht.
-
-20
-
-Geldspielverordnung
-
-Art. 60
-
-935.511
-
-Datenaufzeichnungssystem
-(Art. 42 BGS)
-
-1 Die Spielbank, die Online-Spiele durchführt, ist mit einem in der Schweiz liegen-
-
-den Datenaufzeichnungssystem (DZS) ausgerüstet.
-2 Sie registriert im DZS die Daten, die die ESBK braucht, um:
-
-a.
-
-die Bestimmung des Bruttospielertrags und sämtliche Finanztransaktionen
-zu überprüfen;
-
-b.
-
-die Spielsicherheit und -transparenz zu kontrollieren;
-
-c.
-
-die Umsetzung des Sozialkonzepts zu überwachen;
-
-d.
-
-die Einhaltung der Sorgfaltspflichten zur Bekämpfung von Geldwäscherei
-und Terrorismusfinanzierung zu überwachen.
-
-3 Das EJPD bestimmt, welche Daten im DZS aufgezeichnet werden müssen.
-4 Das DZS ist vor unberechtigten Zugriffen zu schützen. Jede nachträgliche Ände-
-
-rung der aufbewahrten Daten muss erkennbar sein.
-5 Vor der Inbetriebnahme und vor jeder Änderung des DZS übermittelt die Spiel-
-
-bank der ESBK ein Zertifikat oder eine Bescheinigung einer akkreditierten Konformitätsbewertungsstelle, aus dem oder der hervorgeht, dass das System den gesetzlichen Vorschriften entspricht.
-Art. 61
-
-Aufbewahrung der Daten des EAKS und des DZS
-
-1 Die zur Bestimmung des Bruttospielertrags erforderlichen Daten, insbesondere die
-
-Abrechnungen der Spieltische und die Daten des EAKS, sind in geeigneter Form
-während mindestens fünf Jahren ab Überweisung der Spielbankenabgabe an einem
-sicheren Ort aufzubewahren.
-2 Die Daten des DZS sind während mindestens fünf Jahren ab Überweisung der
-
-Spielbankenabgabe auf Ersuchen der ESBK online bereitzustellen.
-Art. 62
-
-Akkreditierte Konformitätsbewertungsstelle
-
-1 Die in den Artikeln 59 und 60 erwähnten Zertifikate oder Bescheinigungen müssen
-
-von einer Konformitätsbewertungsstelle ausgestellt werden, die auf der Grundlage
-der Normen SN EN ISO/IEC 17025 und SN EN ISO/IEC 17020 gemäss der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19965 spezifisch für den
-Bereich dieser Verordnung akkreditiert ist oder über eine gleichwertige ausländische
-Akkreditierung verfügt.
-2 Die ESBK macht die Liste der akkreditierten Stellen öffentlich zugänglich.
-
-Art. 63
-
-Prüfverfahren
-
-Die ESBK erlässt Richtlinien über die Prüfverfahren und den Inhalt des Prüfberichts
-betreffend landbasierte und online durchgeführte Spiele.
-5
-
-SR 946.512
-
-21
-
-935.511
-Art. 64
-
-Dienstleistungsgewerbe
-
-Meldepflicht
-
-1 Die Spielbank meldet der ESBK unverzüglich:
-
-a.
-
-ausserordentliche Vorkommnisse bei einem der angeschlossenen Spiele;
-
-b.
-
-den Ausfall oder eine namhafte Störung des EAKS oder des DZS.
-
-2 Die ESBK entscheidet über das weitere Vorgehen und die weitere Verwendung der
-
-vom Vorfall betroffenen Daten. Vor diesem Entscheid dürfen keine Daten gelöscht
-oder vernichtet werden.
-Art. 65
-
-Informatiksicherheit der Online-Spiele
-
-1 Das
-
-Informatiksicherheitsmanagement der Spielbank, die Online-Spiele durchführt, muss nach der Norm ISO/IEC 27001 zertifiziert sein oder durch andere Massnahmen eine vergleichbare Sicherheit gewährleisten.
-
-2 Die Spielbank darf Online-Spiele nur bei Lieferantinnen und Lieferanten beziehen,
-
-die die Anforderungen nach Absatz 1 erfüllen.
-Art. 66
-
-Weitere Anforderungen
-
-1 Das EJPD kann weitere Bestimmungen erlassen über:
-
-a.
-
-die Anforderungen an das EAKS und das DZS;
-
-b.
-
-die Anforderungen an deren Betrieb und Vernetzung.
-
-2 Es kann Vorschriften über die Vernetzung von Jackpots erlassen.
-
-Art. 67
-
-Separate Erfolgsrechnung für die Durchführung
-von Online-Spielbankenspielen
-
-Für die Durchführung von Online-Spielbankenspielen führt die Spielbank eine
-separate Erfolgsrechnung.
-Art. 68
-
-Separate Erfolgsrechnung für Annexbetriebe
+###### Art. 68 Separate Erfolgsrechnung für Annexbetriebe
 
 Die Spielbank führt für jeden ihrer Annexbetriebe eine separate Erfolgsrechnung.
-Art. 69
 
-Erläuterungsbericht im Rahmen der Revision
+###### Art. 69 Erläuterungsbericht im Rahmen der Revision
 
-1 Die Revisionsstelle führt im Auftrag der ESBK aufsichtsrechtliche Prüfungsarbei-
+<sup>1</sup> Die Revisionsstelle führt im Auftrag der ESBK aufsichtsrechtliche Prüfungsarbeiten bei den Spielbanken durch und übermittelt ihr jährlich einen erläuternden Bericht.
 
-ten bei den Spielbanken durch und übermittelt ihr jährlich einen erläuternden Bericht.
-2 Die ESBK kann Mindestanforderungen an den Inhalt des Berichts festlegen.
+<sup>2</sup> Die ESBK kann Mindestanforderungen an den Inhalt des Berichts festlegen.
 
-Art. 70
+###### Art. 70 Verwendung von Jackpotbeiträgen bei Einstellung des Betriebs
 
-Verwendung von Jackpotbeiträgen bei Einstellung des Betriebs
+<sup>1</sup> Stellt eine Spielbank ihren Betrieb oder den Betrieb eines Jackpots, der nicht mit mehreren Spielbanken vernetzt ist, für länger als sechs Monate oder definitiv ein, so werden die betreffenden Jackpotbeiträge der Spielerinnen und Spieler vom Bruttospielertrag abgezogen und dem AHV-Ausgleichsfonds überwiesen.
 
-1 Stellt eine Spielbank ihren Betrieb oder den Betrieb eines Jackpots, der nicht mit
+<sup>2</sup> Stellt eine an einem vernetzten Jackpot beteiligte Spielbank ihren Betrieb oder den Betrieb des vernetzten Jackpots ein, so verbleiben die von ihr geleisteten Beiträge im Jackpot.
 
-mehreren Spielbanken vernetzt ist, für länger als sechs Monate oder definitiv ein, so
+<sup>3</sup> Stellen die an einem vernetzten Jackpot beteiligten Spielbanken ihren Betrieb oder den Betrieb des Jackpots für länger als sechs Monate oder definitiv ein, so wird die Jackpotsumme dem AHV-Ausgleichsfonds überwiesen.
 
-22
+## 4. Abschnitt: Betrieb von Grossspielen
 
-Geldspielverordnung
+###### Art. 71 Automatisiert durchgeführte Grossspiele (Art. 61 BGS)
 
-935.511
+<sup>1</sup>
 
-werden die betreffenden Jackpotbeiträge der Spielerinnen und Spieler vom Bruttospielertrag abgezogen und dem AHV-Ausgleichsfonds überwiesen.
-2 Stellt eine an einem vernetzten Jackpot beteiligte Spielbank ihren Betrieb oder den
-Betrieb des vernetzten Jackpots ein, so verbleiben die von ihr geleisteten Beiträge im
-Jackpot.
-3 Stellen die an einem vernetzten Jackpot beteiligten Spielbanken ihren Betrieb oder
+Die Veranstalterinnen dürfen Grossspielautomaten nur an folgenden Orten aufstellen:
 
-den Betrieb des Jackpots für länger als sechs Monate oder definitiv ein, so wird die
-Jackpotsumme dem AHV-Ausgleichsfonds überwiesen.
+- a. in Spielbanken, die in ihrem Räumlichkeiten Geschicklichkeitsspiele durchführen oder Sportwetten und Lotterien Dritter anbieten;
+- b. an öffentlich zugänglichen Orten, an denen gegen Bezahlung ein Gastronomie- oder Unterhaltungsangebot zur Verfügung gestellt wird; oder
+- c. in Spiellokalen für automatisiert durchgeführte Geschicklichkeitsspiele.
 
-4. Abschnitt: Betrieb von Grossspielen
-Art. 71
+<sup>2</sup> Geräte, mit denen man ein Papierlos beziehen oder eine Teilnahme an einem Spiel, das nicht auf dem Gerät abgewickelt wird, absetzen kann oder mit denen man einen Gewinn feststellen oder auszahlen lassen kann (Selbstbedienungsgeräte), gelten nicht als Grossspielautomaten.
 
-Automatisiert durchgeführte Grossspiele
-(Art. 61 BGS)
+<sup>3</sup> An Orten, die aus Sicht des Sozialschutzes besonders problematisch sind, insbesondere in unmittelbarer Nähe von Schulen oder Jugendzentren, dürfen keine Grossspielautomaten aufgestellt werden.
 
-1 Die Veranstalterinnen dürfen Grossspielautomaten nur an folgenden Orten aufstel-
+<sup>4</sup>
 
-len:
-a.
+Pro Ort nach Absatz 1 Buchstabe b ist folgende Anzahl Grossspielautomaten zulässig:
 
-in Spielbanken, die in ihrem Räumlichkeiten Geschicklichkeitsspiele durchführen oder Sportwetten und Lotterien Dritter anbieten;
+- a. zwei Grossspielautomaten, bei denen der Spielgewinn ganz oder überwiegend von der Geschicklichkeit der Spielerin oder des Spielers abhängig ist (Geschicklichkeitsspielautomaten);
+- b. zwei Grossspielautomaten, die nicht unter Buchstabe a fallen.
 
-b.
+<sup>5</sup> In Spiellokalen nach Absatz 1 Buchstabe c dürfen nur Geschicklichkeitsspielautomaten aufgestellt werden.
 
-an öffentlich zugänglichen Orten, an denen gegen Bezahlung ein Gastronomie- oder Unterhaltungsangebot zur Verfügung gestellt wird; oder
+<sup>6</sup> Pro Spiellokal nach Absatz 1 Buchstabe c sind höchstens 20 Geschicklichkeitsspielautomaten zulässig. Die Kantone können in rechtsetzender Form einen tieferen Höchstwert festlegen.
 
-c.
+<sup>7</sup>
 
-in Spiellokalen für automatisiert durchgeführte Geschicklichkeitsspiele.
+Die Einschränkungen nach diesem Artikel gelten nicht für Geschicklichkeitsspielautomaten, die folgende Voraussetzungen erfüllen:
 
-2 Geräte, mit denen man ein Papierlos beziehen oder eine Teilnahme an einem Spiel,
+- a. Der Einsatz beträgt höchstens fünf Franken.
+- b. Der Gewinn besteht aus Sachpreisen von geringem Wert.
+- c. Der maximale Gewinn entspricht höchstens dem Zwanzigfachen des Einsatzes.
+- d. Eine Spieleinheit dauert mindestens 25 Sekunden.
 
-das nicht auf dem Gerät abgewickelt wird, absetzen kann oder mit denen man einen
-Gewinn feststellen oder auszahlen lassen kann (Selbstbedienungsgeräte), gelten
-nicht als Grossspielautomaten.
-3 An Orten, die aus Sicht des Sozialschutzes besonders problematisch sind, insbe-
+###### Art. 72 Informationspflichten
 
-sondere in unmittelbarer Nähe von Schulen oder Jugendzentren, dürfen keine Grossspielautomaten aufgestellt werden.
-4 Pro
+<sup>1</sup> Die Veranstalterinnen bringen auf ihren Grossspielautomaten den Hinweis an, dass es sich um einen zugelassenen Automaten handelt.
 
-Ort nach Absatz 1 Buchstabe b ist folgende Anzahl Grossspielautomaten
-zulässig:
-a.
+<sup>2</sup> Sie melden der interkantonalen Behörde die Standorte ihrer Grossspielautomaten und die für die Lokale nach Artikel 71 Absatz 1 verantwortlichen Personen. Sie melden überdies jedes Aufstellen, Entfernen und Auswechseln von Grossspielautomaten.
 
-zwei Grossspielautomaten, bei denen der Spielgewinn ganz oder überwiegend von der Geschicklichkeit der Spielerin oder des Spielers abhängig ist
-(Geschicklichkeitsspielautomaten);
+<sup>3</sup> Die für die Lokale, in denen Grossspielautomaten aufgestellt sind, verantwortlichen Personen erteilen der interkantonalen Behörde alle Auskünfte, die sie benötigt, um ihre Aufgaben zu erfüllen.
 
-b.
+###### Art. 73 Weitergabe von Daten über die Manipulation von Sportwettkämpfen durch die interkantonale Behörde (Art. 64 und 65 BGS)
 
-zwei Grossspielautomaten, die nicht unter Buchstabe a fallen.
+<sup>1</sup>
 
-5 In Spiellokalen nach Absatz 1 Buchstabe c dürfen nur Geschicklichkeitsspielauto-
+Die interkantonale Behörde kann, sofern dies für die Bekämpfung und Verfolgung der Manipulation von Sportwettkämpfen nötig ist, Daten, einschliesslich besonders schützenswerter Personendaten, wie folgt weitergeben:
 
-maten aufgestellt werden.
-6 Pro Spiellokal nach Absatz 1 Buchstabe c sind höchstens 20 Geschicklichkeits-
+- a. auf nationaler Ebene: an die Organisationen und Behörden nach Artikel 64 Absätze 2 und 3 BGS;
+- b. auf internationaler Ebene: an die Stellen, die im Ausland als nationale Plattform dienen oder vergleichbare Aufgaben wahrnehmen.
 
-spielautomaten zulässig. Die Kantone können in rechtsetzender Form einen tieferen
-Höchstwert festlegen.
-7 Die Einschränkungen nach diesem Artikel gelten nicht für Geschicklichkeitsspiel-
+<sup>2</sup>
 
-automaten, die folgende Voraussetzungen erfüllen:
-23
+Weitergegeben werden können Daten von:
 
-935.511
+- a. Spielerinnen und Spielern;
+- b. Veranstalterinnen von Sportwetten;
+- c. Sportwettkampfteilnehmerinnen und -teilnehmern und deren Betreuerinnen und Betreuern;
+- d. weiteren natürlichen oder juristischen Personen, die an der Organisation, der Durchführung oder der Überwachung von Sportereignissen beteiligt sind.
 
-Dienstleistungsgewerbe
+<sup>3</sup> Die interkantonale Behörde gibt Organisationen mit Sitz im Ausland nur Daten weiter, wenn die Gesetzgebung des Staates, in dem die Organisation ihren Sitz hat, einen angemessenen Schutz nach Artikel 6 des Bundesgesetzes von 19. Juni 1992[^6] über den Datenschutz gewährleistet.
 
-a.
+###### Art. 74 Weitergabe von Daten über die Manipulation von Sportwettkämpfen an die interkantonale Behörde
 
-Der Einsatz beträgt höchstens fünf Franken.
+Die Organisationen und Behörden nach Artikel 73 Absatz 1 Buchstabe a geben Daten nach Artikel 73 Absatz 2 der interkantonalen Behörde weiter, sofern dies für die Bekämpfung und Verfolgung der Manipulation von Sportwettkämpfen nötig ist.
 
-b.
+###### Art. 75 Weitergabe von Daten über die Manipulation von Sportwettkämpfen durch die Strafverfolgungsbehörde (Art. 25c Sportförderungsgesetz)
 
-Der Gewinn besteht aus Sachpreisen von geringem Wert.
+<sup>1</sup>
 
-c.
+Die für Verstösse nach Artikel 25*a* des Sportförderungsgesetzes vom 17. Juni 2011[^7] zuständigen Strafverfolgungs- und Gerichtsbehörden geben der interkantonalen Behörde die folgenden Informationen weiter:
 
-Der maximale Gewinn entspricht höchstens dem Zwanzigfachen des Einsatzes.
+- a. Angaben zur beschuldigten Person;
+- b. den Grund der Einleitung der Strafuntersuchung;
+- c. Einvernahmeprotokolle;
+- d. Angaben, die geeignet sind, künftige Manipulationen von Sportwettkämpfen zu verhindern.
 
-d.
+<sup>2</sup> Gefährdet die Weitergabe der Informationen den Zweck der Strafverfolgung, so erfolgt sie erst nach Abschluss des Verfahrens.
 
-Eine Spieleinheit dauert mindestens 25 Sekunden.
+# 6. Kapitel: Schutz der Spielerinnen und Spieler vor exzessivem Geldspiel
 
-Art. 72
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-Informationspflichten
+###### Art. 76 Indirekte Werbung (Art. 74 BGS)
 
-1 Die Veranstalterinnen bringen auf ihren Grossspielautomaten den Hinweis an, dass
+Werbung für Spiele, die keinen Einsatz erfordern oder nicht zur Ausschüttung von Gewinnen führen, unterliegt den Einschränkungen und Verboten nach Artikel 74 BGS, wenn:
 
-es sich um einen zugelassenen Automaten handelt.
-2 Sie melden der interkantonalen Behörde die Standorte ihrer Grossspielautomaten
+- a. die Spiele von einer Veranstalterin angeboten werden, deren Hauptangebot aus Geldspielen besteht;
+- b. der Zusammenhang zwischen Spielen ohne Spieleinsatz und -gewinn und Geldspielen derselben Veranstalterin für die Spielerin oder den Spieler ersichtlich ist.
 
-und die für die Lokale nach Artikel 71 Absatz 1 verantwortlichen Personen. Sie
-melden überdies jedes Aufstellen, Entfernen und Auswechseln von Grossspielautomaten.
-3 Die für die Lokale, in denen Grossspielautomaten aufgestellt sind, verantwortli-
+###### Art. 77 Werbeverbot (Art. 74 BGS)
 
-chen Personen erteilen der interkantonalen Behörde alle Auskünfte, die sie benötigt,
-um ihre Aufgaben zu erfüllen.
-Art. 73
+<sup>1</sup>
 
-Weitergabe von Daten über die Manipulation von Sportwettkämpfen
-durch die interkantonale Behörde
-(Art. 64 und 65 BGS)
+Als irreführend gelten insbesondere Werbebotschaften, die verzerrende Angaben zu Gewinnchancen oder möglichen Gewinnen machen oder den Eindruck vermitteln, dass:
 
-1 Die interkantonale Behörde kann, sofern dies für die Bekämpfung und Verfolgung
+- a. Wissen, Fähigkeiten, Geschicklichkeit oder andere Eigenschaften der Spielerin oder des Spielers die Gewinnchance beeinflussen, ohne dass dies aufgrund der Art des Spiels zutrifft;
+- b. die Gewinnchancen durch längeres oder häufigeres Spiel gesteigert werden;
+- c. Geldspiele ein geeignetes Mittel sind, um finanzielle oder persönliche Probleme zu lösen;
+- d. die Teilnahme an Geldspielen eine Alternative zum Erwerbsleben ist;
+- e. die vermehrte Teilnahme an Geldspielen ein geeignetes Mittel ist, um bereits erlittene Spielverluste auszugleichen.
 
-der Manipulation von Sportwettkämpfen nötig ist, Daten, einschliesslich besonders
-schützenswerter Personendaten, wie folgt weitergeben:
-a.
+<sup>2</sup>
 
-auf nationaler Ebene: an die Organisationen und Behörden nach Artikel 64
-Absätze 2 und 3 BGS;
+Als aufdringlich gelten insbesondere:
 
-b.
+- a. Telefonverkaufsaktivitäten;
+- b. Verkaufsaktivitäten in Wohnräumen oder deren unmittelbarer Umgebung, in öffentlichen Verkehrsmitteln sowie an Werbeveranstaltungen, die mit einer Ausflugsfahrt oder einem ähnlichen Anlass verbunden sind;
+- c. persönlich adressierte Werbung über elektronische Kanäle ohne Verzichts- oder Abmeldemöglichkeit;
+- d. Werbung mittels Push-Meldungen auf der Grundlage elektronischer Standorterfassung eines mobilen Geräts der Spielerin oder des Spielers oder andere Formen von persönlich adressierter Werbung über elektronische Kanäle auf der Grundlage solcher Standorterfassungen.
 
-auf internationaler Ebene: an die Stellen, die im Ausland als nationale Plattform dienen oder vergleichbare Aufgaben wahrnehmen.
+<sup>3</sup> Die Verzichts- oder Abmeldemöglichkeit nach Absatz 2 Buchstabe c muss ohne technisch unnötige Hürden und ohne Einschränkung der Spielteilnahmemöglichkeiten angeboten und in angemessener Form kommuniziert werden.
 
-2 Weitergegeben werden können Daten von:
+<sup>4</sup> Die Verknüpfung von Spielangebot und Werbung für Kreditinstitute ist verboten.
 
-a.
+###### Art. 78 Demoversionen von Online-Spielen (Art. 74 und 75 BGS)
 
-Spielerinnen und Spielern;
+Bietet eine Veranstalterin Online-Geldspiele und parallel dazu Spiele zu Werbezwecken an, die in ihrer Form einem Geldspiel entsprechen, für die aber kein Einsatz erforderlich ist, so müssen die Spielmerkmale, insbesondere die simulierte Ausschüttungsquote, mit denjenigen des entsprechenden Geldspiels identisch sein.
 
-b.
+###### Art. 79 Gratisspiele und Gratisspielguthaben (Art. 75 Abs. 2 BGS)
 
-Veranstalterinnen von Sportwetten;
+<sup>1</sup> Gratisspiele und Gratisspielguthaben ermöglichen es den Spielerinnen und Spielern, kostenlos an Geldspielen teilzunehmen.
 
-c.
+<sup>2</sup>
 
-Sportwettkampfteilnehmerinnen und -teilnehmern und deren Betreuerinnen
-und Betreuern;
+Die ESBK erlaubt den Spielbanken und die interkantonale Behörde erlaubt den Veranstalterinnen von Grossspielen die Gewährung von Gratisspielen oder Gratisspielguthaben, wenn die folgenden Voraussetzungen erfüllt sind:
 
-d.
+- a. Die Modalitäten der Werbeaktion sind mit den Zielen des Gesetzes vereinbar.
+- b. Die Gratisspiele oder Gratisspielguthaben richten sich nicht an Minderjährige oder an gefährdete oder gesperrte Personen.
+- c. Die Gratisspiele oder Gratisspielguthaben werden nicht in aufdringlicher oder irreführender Art und Weise angeboten; insbesondere werden die Bedingungen für Gratisspiele und Gratisspielguthaben den Spielerinnen und Spielern auf klare und transparente Weise kommuniziert.
 
-weiteren natürlichen oder juristischen Personen, die an der Organisation, der
-Durchführung oder der Überwachung von Sportereignissen beteiligt sind.
+<sup>3</sup>
 
-3 Die interkantonale Behörde gibt Organisationen mit Sitz im Ausland nur Daten
+Die ESBK erlaubt die Gewährung von Gratisspielguthaben in landbasierten Spielbanken, wenn zusätzlich zu den Voraussetzungen nach Absatz 2 die folgenden Voraussetzungen erfüllt sind:
 
-weiter, wenn die Gesetzgebung des Staates, in dem die Organisation ihren Sitz hat,
-einen angemessenen Schutz nach Artikel 6 des Bundesgesetzes von 19. Juni 19926
-über den Datenschutz gewährleistet.
+- a. Der Gesamtbetrag der finanzierten Einsätze pro Spieltag und Kundin oder Kunde beträgt nicht mehr als 200 Franken.
+- b. Die Gewährung des Guthabens ist nicht mit der Bezahlung eines Eintritts oder einer anderen Gegenleistung verbunden.
 
-6
+<sup>4</sup> Die Spielbanken führen für Gratisspiele und Gratisspielguthaben eine separate Rechnung.
 
-24
+###### Art. 80 Darlehen, Vorschüsse und Zahlungsmittel in den Spielbanken (Art. 75 Abs. 1 BGS)
 
-SR 235.1
+<sup>1</sup> Die gewerbsmässige Gewährung von Darlehen und Vorschüssen durch Dritte ist in der Spielbank verboten.
 
-Geldspielverordnung
+<sup>2</sup> Die ESBK kann bestimmte Zahlungsmittel verbieten, wenn deren Benutzung mit den Zielen des BGS nicht vereinbar ist.
 
-Art. 74
+###### Art. 81 Sozialkonzept von Spielbank und Veranstalterin von Grossspielen (Art. 76 BGS)
 
-935.511
+<sup>1</sup>
 
-Weitergabe von Daten über die Manipulation von Sportwettkämpfen
-an die interkantonale Behörde
+Das Sozialkonzept der Spielbank oder Veranstalterin von Grossspielen umfasst insbesondere:
 
-Die Organisationen und Behörden nach Artikel 73 Absatz 1 Buchstabe a geben
-Daten nach Artikel 73 Absatz 2 der interkantonalen Behörde weiter, sofern dies für
-die Bekämpfung und Verfolgung der Manipulation von Sportwettkämpfen nötig ist.
-Art. 75
+- a. geeignete und sachdienliche Kriterien zur Beobachtung des Spielverhaltens der Spielerinnen und Spieler;
+- b. Anweisungen zum Umgang mit allfälligen Interessenkonflikten der mit dem Vollzug der Schutzmassnahmen betrauten Personen;
+- c. die Regelung der Zusammenarbeit mit den beigezogenen Leistungserbringern.
 
-Weitergabe von Daten über die Manipulation von Sportwettkämpfen
-durch die Strafverfolgungsbehörde
-(Art. 25c Sportförderungsgesetz)
+<sup>2</sup> Die Spielbank oder die Veranstalterin von Grossspielen meldet der Aufsichtsbehörde Änderungen und Anpassungen des Sozialkonzepts. Wesentliche Änderungen bedürfen der vorgängigen Genehmigung durch die Aufsichtsbehörde.
 
-1 Die
+<sup>3</sup> Zur Gewährleistung einer wirksamen Umsetzung der Massnahmen zum Schutz der Spielerinnen und Spieler können die Aufsichtsbehörden Testkundinnen und Testkunden einsetzen.
 
-für Verstösse nach Artikel 25a des Sportförderungsgesetzes vom 17. Juni
-20117 zuständigen Strafverfolgungs- und Gerichtsbehörden geben der interkantonalen Behörde die folgenden Informationen weiter:
-a.
+###### Art. 82 Besondere Anforderungen an das Sozialkonzept der Spielbanken
 
-Angaben zur beschuldigten Person;
+<sup>1</sup> Die Spielbank gibt zu jeder im Sozialkonzept festgelegten Massnahme an, wie, mit welchen Mitteln und welchen Instrumenten sie umgesetzt werden soll.
 
-b.
+<sup>2</sup> Sie gibt im Sozialkonzept den Standort allfälliger Geldbezugsautomaten an und führt aus, wie sie bei auffälligem Geldbezugsverhalten von Spielerinnen und Spielern vorgehen will.
 
-den Grund der Einleitung der Strafuntersuchung;
+<sup>3</sup> Das EJPD erlässt weitere Bestimmungen über das Sozialkonzept sowie die Aus- und Weiterbildung des Personals.
 
-c.
+###### Art. 83 Koordination der Sozialschutzmassnahmen (Art. 76 Abs. 2 und Art. 85 BGS)
 
-Einvernahmeprotokolle;
+<sup>1</sup> Die Spielbank oder die Veranstalterin von Lotterien und Sportwetten achtet auf eine gute Eingliederung ihrer Sozialschutzmassnahmen in die entsprechenden Aktivitäten auf kantonaler und kommunaler Ebene.
 
-d.
+<sup>2</sup> Sie fördert in ihrem Tätigkeitsbereich soweit möglich die Realisierung von kantonalen Massnahmen nach Artikel 85 BGS.
 
-Angaben, die geeignet sind, künftige Manipulationen von Sportwettkämpfen
-zu verhindern.
+###### Art. 84 Aufhebung der freiwilligen Spielsperre (Art. 81 BGS)
 
-2 Gefährdet die Weitergabe der Informationen den Zweck der Strafverfolgung, so
+<sup>1</sup> Freiwillige Spielsperren können erst nach drei Monaten aufgehoben werden.
 
-erfolgt sie erst nach Abschluss des Verfahrens.
+<sup>2</sup> Die Spielbanken und die Veranstalterinnen von Grossspielen können für freiwillige Sperren ein vereinfachtes Aufhebungsverfahren vorsehen.
 
-6. Kapitel:
-Schutz der Spielerinnen und Spieler vor exzessivem Geldspiel
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 76
+###### Art. 85 Daten im Register der gesperrten Personen (Art. 82 BGS)
 
-Indirekte Werbung
-(Art. 74 BGS)
+<sup>1</sup>
 
-Werbung für Spiele, die keinen Einsatz erfordern oder nicht zur Ausschüttung von
-Gewinnen führen, unterliegt den Einschränkungen und Verboten nach Artikel 74
-BGS, wenn:
+Die Spielbank oder die Veranstalterin von Grossspielen trägt folgende Angaben über gesperrte Personen nach Artikel 80 BGS in das Register ein:
 
-7
+- a. Name und Vorname;
+- b. Geburtsdatum;
+- c. Staatsangehörigkeit;
+- d. Art der verhängten Sperre;
+- e. Ausstellungsdatum der Sperre;
+- f. Grund der Sperre.
 
-a.
+<sup>2</sup> Sobald eine Spielsperre aufgehoben wird, dürfen die Daten der betroffenen Person den anderen Spielbanken oder Veranstalterinnen von Grossspielen nicht mehr zugänglich sein.
 
-die Spiele von einer Veranstalterin angeboten werden, deren Hauptangebot
-aus Geldspielen besteht;
+<sup>3</sup> Die Spielbank oder die Veranstalterin von Grossspielen sorgt für die korrekte Führung des Registers.
 
-b.
+<sup>4</sup> Gesperrte Personen können den Eintrag im Register von sie betreffenden Daten bei der Spielbank oder der Veranstalterin von Grossspielen bestreiten.
 
-der Zusammenhang zwischen Spielen ohne Spieleinsatz und -gewinn und
-Geldspielen derselben Veranstalterin für die Spielerin oder den Spieler ersichtlich ist.
+###### Art. 86 Bericht zum Sozialschutz (Art. 84 BGS)
 
-SR 415.0
+<sup>1</sup> Die zuständige Aufsichtsbehörde kontrolliert den Bericht nach Artikel 84 BGS und prüft, ob daraus hervorgeht, dass die von der Spielbank oder der Veranstalterin von Grossspielen getroffenen Massnahmen zum Schutz der Spielerinnen und Spieler wirksam sind. Zu diesem Zweck kann sie externe Fachpersonen beiziehen.
 
-25
+<sup>2</sup> Stellt sie Unzulänglichkeiten fest, so verlangt sie von der betroffenen Spielbank oder Veranstalterin von Grossspielen, dass sie die notwendigen Massnahmen ergreift und das Sozialkonzept anpasst.
 
-935.511
-Art. 77
+<sup>3</sup> Die ESBK stellt den Spielbanken für die Erstellung des Berichts ein Formular zur Verfügung.
 
-Dienstleistungsgewerbe
+<sup>4</sup> Die Spielbank oder die Veranstalterin von Lotterien und Sportwetten beschreibt insbesondere, wie sie ihre Massnahmen zum Sozialschutz abstimmt auf diejenigen der kantonalen Spielerschutz- und Schuldenberatungsstellen sowie der Suchtfachstellen, die in demjenigen Kanton oder denjenigen Kantonen anerkannt sind, in welchem oder welchen sie tätig ist. Sie beschreibt insbesondere die Bestrebungen, mit denen sie im Rahmen ihrer Möglichkeiten eine einvernehmliche Zusammenarbeit gewährleistet.
 
-Werbeverbot
-(Art. 74 BGS)
+## 2. Abschnitt: Besondere Bestimmungen
 
-1 Als irreführend gelten insbesondere Werbebotschaften, die verzerrende Angaben
+###### Art. 87 Spielbeschränkungen und Selbstkontrolle
 
-zu Gewinnchancen oder möglichen Gewinnen machen oder den Eindruck vermitteln, dass:
-a.
+<sup>1</sup>
 
-Wissen, Fähigkeiten, Geschicklichkeit oder andere Eigenschaften der Spielerin oder des Spielers die Gewinnchance beeinflussen, ohne dass dies aufgrund der Art des Spiels zutrifft;
+Ab der Eröffnung des Spielerkontos muss die Spielerin oder der Spieler jederzeit einfach Zugang zu folgenden Informationen über ihre oder seine Spieltätigkeit während eines bestimmten Zeitraums haben:
 
-b.
+- a. Einsätze;
+- b. Gewinne;
+- c. Nettoergebnis der Spieltätigkeit.
 
-die Gewinnchancen durch längeres oder häufigeres Spiel gesteigert werden;
+<sup>2</sup> Ab der Eröffnung des Spielerkontos verlangt die Veranstalterin von der Spielerin oder vom Spieler, einen oder mehrere Höchstwerte festzulegen, auf die sie oder er die täglichen, wöchentlichen oder monatlichen Einsätze oder Verluste beschränken will.
 
-c.
+<sup>3</sup> Bei Grossspielen, die für die Spielerin oder den Spieler ein geringes Gefährdungspotenzial aufweisen, kann die Veranstalterin darauf verzichten, die Festlegung von Höchstwerten zu verlangen. Sie muss der Spielerin oder dem Spieler jedoch die Möglichkeit bieten, jederzeit Höchstwerte festzulegen.
 
-Geldspiele ein geeignetes Mittel sind, um finanzielle oder persönliche Probleme zu lösen;
+<sup>4</sup> Die Spielerin oder der Spieler muss die selbst bestimmten Höchstwerte jederzeit anpassen können. Die Senkung eines Höchstwerts wird unmittelbar wirksam. Eine Erhöhung wird frühestens nach 24 Stunden wirksam.
 
-d.
+###### Art. 88 Information über das exzessive Geldspiel
 
-die Teilnahme an Geldspielen eine Alternative zum Erwerbsleben ist;
+Die Veranstalterin von Online-Spielen stellt der Spielerin oder dem Spieler auf gut sichtbare und leicht zugängliche Weise Informationen über das exzessive Geldspiel zur Verfügung, insbesondere:
 
-e.
+- a. eine Methode zur Selbstbeurteilung des eigenen Spielverhaltens;
+- b. ein oder mehrere Mittel zur Kontrolle und Beschränkung des Spielkonsums;
+- c. die Möglichkeit und das konkrete Vorgehen, um sich für Spiele sperren zu lassen;
+- d. die Angaben der Sozialschutzverantwortlichen der Veranstalterin;
+- e. die Adressen der von den Kantonen anerkannten Spielsuchtberatungsstellen.
 
-die vermehrte Teilnahme an Geldspielen ein geeignetes Mittel ist, um bereits
-erlittene Spielverluste auszugleichen.
+###### Art. 89 Vorübergehender Spielausstieg
 
-2 Als aufdringlich gelten insbesondere:
+<sup>1</sup> Die Veranstalterin von Online-Spielen stellt der Spielerin oder dem Spieler ein Mittel zur Verfügung, mit dem sie oder er vorübergehend für einen selbst festgelegten Zeitraum, höchstens aber für sechs Monate, aus dem Spiel aussteigen kann.
 
-a.
+<sup>2</sup> Die Spielerin oder der Spieler kann auswählen, ob sie oder er aus einer oder mehreren Kategorien von Spielen oder aus allen von der Veranstalterin angebotenen Spielen vorübergehend aussteigen will.
 
-Telefonverkaufsaktivitäten;
+<sup>3</sup> Sie oder er kann die Dauer des vorübergehenden Spielausstiegs vor dessen Ablauf nicht selbst ändern. Auf begründeten Antrag kann die Veranstalterin den vorübergehenden Ausstieg aufheben, sofern sie festgestellt hat, dass die Voraussetzungen für eine Sperre nach Artikel 80 BGS nicht erfüllt sind.
 
-b.
+###### Art. 90 Früherkennung
 
-Verkaufsaktivitäten in Wohnräumen oder deren unmittelbarer Umgebung, in
-öffentlichen Verkehrsmitteln sowie an Werbeveranstaltungen, die mit einer
-Ausflugsfahrt oder einem ähnlichen Anlass verbunden sind;
+<sup>1</sup> Wenn es das Gefährdungspotenzial eines Spiels erfordert, beobachtet die Veranstalterin von Online-Spielen mittels der im Sozialkonzept vorgesehenen geeigneten und sachdienlichen Beobachtungskriterien das Spielverhalten jeder Spielerin und jedes Spielers, damit sie ein risikobehaftetes Spielverhalten frühzeitig erkennen kann*.*
 
-c.
+<sup>2</sup> Erfüllt das beobachtete Spielverhalten eines oder mehrere Kriterien, so trifft die Veranstalterin rasch die erforderlichen Massnahmen. Sie überprüft insbesondere, ob die Spielerin oder der Spieler die Voraussetzungen für eine Sperre nach Artikel 80 BGS erfüllt. Bei Bedarf tritt sie mit ihr oder ihm direkt in Kontakt.
 
-persönlich adressierte Werbung über elektronische Kanäle ohne Verzichtsoder Abmeldemöglichkeit;
+###### Art. 91 Zusätzliche Schutzmassnahmen
 
-d.
+<sup>1</sup> Die Spielbank oder die Veranstalterin von Grossspielen kann der Spielerin oder dem Spieler zur Kontrolle und Einschränkung des Spielkonsums zusätzliche Mittel zur Verfügung stellen.
 
-Werbung mittels Push-Meldungen auf der Grundlage elektronischer Standorterfassung eines mobilen Geräts der Spielerin oder des Spielers oder andere Formen von persönlich adressierter Werbung über elektronische Kanäle
-auf der Grundlage solcher Standorterfassungen.
+<sup>2</sup> Wenn es das Gefährdungspotenzial eines bestimmten Spiels erfordert, können die Aufsichtsbehörden bei der Bewilligung des Spiels zusätzlich zu den Massnahmen nach den Artikeln 87–90 weitere Sozialschutzmassnahmen vorschreiben.
 
-3 Die Verzichts- oder Abmeldemöglichkeit nach Absatz 2 Buchstabe c muss ohne
+# 7. Kapitel: Einschränkung des Zugangs zu in der Schweiz nicht bewilligten Online-Spielangeboten
 
-technisch unnötige Hürden und ohne Einschränkung der Spielteilnahmemöglichkeiten angeboten und in angemessener Form kommuniziert werden.
-4 Die Verknüpfung von Spielangebot und Werbung für Kreditinstitute ist verboten.
+###### Art. 92 Frist für die Sperrung
 
-Art. 78
+Die Anbieterinnen von Internetzugängen[^8] sperren den Zugang zu den von der ESBK und der interkantonalen Behörde gemeldeten Spielangeboten innert höchstens fünf Arbeitstagen.
 
-Demoversionen von Online-Spielen
-(Art. 74 und 75 BGS)
+###### Art. 93 Sperrmethode
 
-Bietet eine Veranstalterin Online-Geldspiele und parallel dazu Spiele zu Werbezwecken an, die in ihrer Form einem Geldspiel entsprechen, für die aber kein Einsatz
-erforderlich ist, so müssen die Spielmerkmale, insbesondere die simulierte Ausschüttungsquote, mit denjenigen des entsprechenden Geldspiels identisch sein.
-Art. 79
+Die Anbieterinnen von Internetzugängen bestimmen die Sperrmethode unter Berücksichtigung des Stands der Technik und des Verhältnismässigkeitsprinzips im Einvernehmen mit der ESBK und der interkantonalen Behörde.
 
-Gratisspiele und Gratisspielguthaben
-(Art. 75 Abs. 2 BGS)
+###### Art. 94 Koordination der Behörden
 
-1 Gratisspiele und Gratisspielguthaben ermöglichen es den Spielerinnen und Spie-
+<sup>1</sup> Die ESBK und die interkantonale Behörde sorgen für eine koordinierte Veröffentlichung ihrer Sperrlisten im Bundesblatt. Beide Behörden können eine Anpassung ihrer Liste auch dann veröffentlichen, wenn die andere Behörde ihre Liste nicht anpasst.
 
-lern, kostenlos an Geldspielen teilzunehmen.
-26
+<sup>2</sup> Die ESBK und die interkantonale Behörde erarbeiten eine gemeinsame Einrichtung zur Information der Benutzerinnen und Benutzer und setzen die Anbieterinnen von Internetzugängen darüber in Kenntnis.
 
-Geldspielverordnung
+###### Art. 95 Entschädigung der Anbieterinnen von Internetzugängen
 
-935.511
+<sup>1</sup> Die zuständige Aufsichtsbehörde bestimmt in Absprache mit den Anbieterinnen von Internetzugängen deren Entschädigung unter Berücksichtigung des Kostendeckungsprinzips. Bei Uneinigkeit entscheidet die Aufsichtsbehörde.
 
-2 Die ESBK erlaubt den Spielbanken und die interkantonale Behörde erlaubt den
+<sup>2</sup> Die Aufsichtsbehörde kann von den Anbieterinnen von Internetzugängen eine detaillierte Kostenabrechnung verlangen. Sie veröffentlicht jährlich den Gesamtbetrag der den Anbieterinnen von Internetzugängen ausbezahlten Entschädigungen.
 
-Veranstalterinnen von Grossspielen die Gewährung von Gratisspielen oder Gratisspielguthaben, wenn die folgenden Voraussetzungen erfüllt sind:
-a.
+# 8. Kapitel: Behörden
 
-Die Modalitäten der Werbeaktion sind mit den Zielen des Gesetzes vereinbar.
+## 1. Abschnitt: Organisation und Betrieb der ESBK
 
-b.
+###### Art. 96 Anstellung des Sekretariatspersonals
 
-Die Gratisspiele oder Gratisspielguthaben richten sich nicht an Minderjährige oder an gefährdete oder gesperrte Personen.
+<sup>1</sup> Die ESBK stellt die Mitarbeiterinnen und Mitarbeiter ihres Sekretariats an.
 
-c.
+<sup>2</sup> Das Arbeitsverhältnis des Personals des Sekretariats richtet sich nach dem Personalrecht des Bundes. Das Personal des Sekretariats wird mit öffentlich-rechtlichen Verträgen angestellt.
 
-Die Gratisspiele oder Gratisspielguthaben werden nicht in aufdringlicher oder irreführender Art und Weise angeboten; insbesondere werden die Bedingungen für Gratisspiele und Gratisspielguthaben den Spielerinnen und Spielern auf klare und transparente Weise kommuniziert.
+###### Art. 97 Von der ESBK bearbeitete Daten (Art. 101 BGS)
 
-3 Die ESBK erlaubt die Gewährung von Gratisspielguthaben in landbasierten Spiel-
+<sup>1</sup>
 
-banken, wenn zusätzlich zu den Voraussetzungen nach Absatz 2 die folgenden
-Voraussetzungen erfüllt sind:
-a.
+Die ESBK bearbeitet die Daten, die ihr bekannt gegeben werden von:
 
-Der Gesamtbetrag der finanzierten Einsätze pro Spieltag und Kundin oder
-Kunde beträgt nicht mehr als 200 Franken.
+- a. den Spielbanken;
+- b. den Veranstalterinnen von Grossspielen;
+- c. den sozialen Einrichtungen;
+- d. jeder Person, die sich freiwillig an sie wendet und ihr Daten über sich selbst oder über eine ihr nahestehende Person weitergibt;
+- e. ausländischen Aufsichtsbehörden;
+- f. eidgenössischen Behörden;
+- g. der interkantonalen Behörde;
+- h. den kantonalen Aufsichtsbehörden im Bereich der Kleinspiele;
+- i. den Strafverfolgungsbehörden und der Polizei;
+- j. anderen kantonalen Behörden.
 
-b.
+<sup>2</sup>
 
-Die Gewährung des Guthabens ist nicht mit der Bezahlung eines Eintritts
-oder einer anderen Gegenleistung verbunden.
+Sie bearbeitet diese Daten zur Erfüllung ihrer gesetzlichen Aufgaben im Rahmen der Aufsicht über:
 
-4 Die Spielbanken führen für Gratisspiele und Gratisspielguthaben eine separate
+- a. die Geschäftsführung der Spielbanken;
+- b. die Transparenz der Spiele;
+- c. die Sicherheit der Spielbanken;
+- d. die Umsetzung der Sozialschutzmassnahmen;
+- e. die Umsetzung der Massnahmen zur Bekämpfung der Geldwäscherei und der Kriminalität;
+- f. die Veranlagung und Erhebung der Spielbankenabgabe.
 
-Rechnung.
-Art. 80
+<sup>3</sup>
 
-Darlehen, Vorschüsse und Zahlungsmittel in den Spielbanken
-(Art. 75 Abs. 1 BGS)
+Sie kann insbesondere folgende Personendaten, einschliesslich besonders schützenswerter Daten, bearbeiten:
 
-1 Die gewerbsmässige Gewährung von Darlehen und Vorschüssen durch Dritte ist in
+- a. Daten zur Spielbank, zu deren Organen und Mitarbeiterinnen und Mitarbeitern;
+- b. Daten zu den Kundinnen und Kunden der Spielbanken;
+- c. Daten zu den Personen, die mit den Spielbanken in Kontakt stehen.
 
-der Spielbank verboten.
-2 Die ESBK kann bestimmte Zahlungsmittel verbieten, wenn deren Benutzung mit
+<sup>4</sup> Sie kann die Daten der interkantonalen Aufsichtsbehörde und den kantonalen Behörden als Rohdaten bekannt geben.
 
-den Zielen des BGS nicht vereinbar ist.
-Art. 81
+<sup>5</sup> Die Mitglieder der ESBK sowie die Mitarbeiterinnen und Mitarbeiter des Sekretariats der ESBK haben zur Erfüllung ihrer Aufgaben Zugang zu den Personendaten, die von der ESBK im Rahmen der Beaufsichtigung der Spielbanken bearbeitet werden.
 
-Sozialkonzept von Spielbank und Veranstalterin von Grossspielen
-(Art. 76 BGS)
+###### Art. 98 Aufbewahrung der Daten
 
-1 Das Sozialkonzept der Spielbank oder Veranstalterin von Grossspielen umfasst
+<sup>1</sup> Die im Rahmen der Aufsicht bearbeiteten Daten werden bis höchstens zehn Jahre nach dem Ende des Ereignisses, das zur Beschaffung der Daten Anlass gegeben hat, aufbewahrt. Für Daten im Zusammenhang mit der Konzessionierung beginnt diese Frist ab Ablauf der Konzession zu laufen.
 
-insbesondere:
-a.
+<sup>2</sup> Wird vor dem Ende der Frist nach Absatz 1 ein Verfahren eingeleitet, so beginnt die Frist mit dem Abschluss des Verfahrens.
 
-geeignete und sachdienliche Kriterien zur Beobachtung des Spielverhaltens
-der Spielerinnen und Spieler;
+<sup>3</sup> Die ESBK gewährleistet, dass die elektronisch oder in Papierform aufbewahrten Daten angemessen gesichert sind.
 
-b.
+<sup>4</sup> Nach Ablauf der Frist nach Absatz 1 stellt die ESBK die Vernichtung der Daten sicher. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 1998[^9] bleiben vorbehalten.
 
-Anweisungen zum Umgang mit allfälligen Interessenkonflikten der mit dem
-Vollzug der Schutzmassnahmen betrauten Personen;
-
-c.
-
-die Regelung der Zusammenarbeit mit den beigezogenen Leistungserbringern.
-
-2 Die Spielbank oder die Veranstalterin von Grossspielen meldet der Aufsichtsbe-
-
-hörde Änderungen und Anpassungen des Sozialkonzepts. Wesentliche Änderungen
-bedürfen der vorgängigen Genehmigung durch die Aufsichtsbehörde.
-27
-
-935.511
-
-Dienstleistungsgewerbe
-
-3 Zur Gewährleistung einer wirksamen Umsetzung der Massnahmen zum Schutz der
-
-Spielerinnen und Spieler können die Aufsichtsbehörden Testkundinnen und Testkunden einsetzen.
-Art. 82
-
-Besondere Anforderungen an das Sozialkonzept der Spielbanken
-
-1 Die Spielbank gibt zu jeder im Sozialkonzept festgelegten Massnahme an, wie, mit
-
-welchen Mitteln und welchen Instrumenten sie umgesetzt werden soll.
-2 Sie gibt im Sozialkonzept den Standort allfälliger Geldbezugsautomaten an und
-
-führt aus, wie sie bei auffälligem Geldbezugsverhalten von Spielerinnen und Spielern vorgehen will.
-3 Das EJPD erlässt weitere Bestimmungen über das Sozialkonzept sowie die Aus-
-
-und Weiterbildung des Personals.
-Art. 83
-
-Koordination der Sozialschutzmassnahmen
-(Art. 76 Abs. 2 und Art. 85 BGS)
-
-1 Die Spielbank oder die Veranstalterin von Lotterien und Sportwetten achtet auf
-
-eine gute Eingliederung ihrer Sozialschutzmassnahmen in die entsprechenden Aktivitäten auf kantonaler und kommunaler Ebene.
-2 Sie fördert in ihrem Tätigkeitsbereich soweit möglich die Realisierung von kanto-
-
-nalen Massnahmen nach Artikel 85 BGS.
-Art. 84
-
-Aufhebung der freiwilligen Spielsperre
-(Art. 81 BGS)
-
-1 Freiwillige Spielsperren können erst nach drei Monaten aufgehoben werden.
-2 Die Spielbanken und die Veranstalterinnen von Grossspielen können für freiwillige
-
-Sperren ein vereinfachtes Aufhebungsverfahren vorsehen.
-Art. 85
-
-Daten im Register der gesperrten Personen
-(Art. 82 BGS)
-
-1 Die Spielbank oder die Veranstalterin von Grossspielen trägt folgende Angaben
-
-über gesperrte Personen nach Artikel 80 BGS in das Register ein:
-a.
-
-Name und Vorname;
-
-b.
-
-Geburtsdatum;
-
-c.
-
-Staatsangehörigkeit;
-
-d.
-
-Art der verhängten Sperre;
-
-e.
-
-Ausstellungsdatum der Sperre;
-
-f.
-
-Grund der Sperre.
-
-2 Sobald eine Spielsperre aufgehoben wird, dürfen die Daten der betroffenen Person
-
-den anderen Spielbanken oder Veranstalterinnen von Grossspielen nicht mehr zugänglich sein.
-28
-
-Geldspielverordnung
-
-935.511
-
-3 Die Spielbank oder die Veranstalterin von Grossspielen sorgt für die korrekte
-
-Führung des Registers.
-4 Gesperrte Personen können den Eintrag im Register von sie betreffenden Daten bei
-
-der Spielbank oder der Veranstalterin von Grossspielen bestreiten.
-Art. 86
-
-Bericht zum Sozialschutz
-(Art. 84 BGS)
-
-1 Die zuständige Aufsichtsbehörde kontrolliert den Bericht nach Artikel 84 BGS und
-
-prüft, ob daraus hervorgeht, dass die von der Spielbank oder der Veranstalterin von
-Grossspielen getroffenen Massnahmen zum Schutz der Spielerinnen und Spieler
-wirksam sind. Zu diesem Zweck kann sie externe Fachpersonen beiziehen.
-2 Stellt sie Unzulänglichkeiten fest, so verlangt sie von der betroffenen Spielbank
-
-oder Veranstalterin von Grossspielen, dass sie die notwendigen Massnahmen ergreift und das Sozialkonzept anpasst.
-3 Die ESBK stellt den Spielbanken für die Erstellung des Berichts ein Formular zur
-
-Verfügung.
-4 Die Spielbank oder die Veranstalterin von Lotterien und Sportwetten beschreibt
-
-insbesondere, wie sie ihre Massnahmen zum Sozialschutz abstimmt auf diejenigen
-der kantonalen Spielerschutz- und Schuldenberatungsstellen sowie der Suchtfachstellen, die in demjenigen Kanton oder denjenigen Kantonen anerkannt sind, in
-welchem oder welchen sie tätig ist. Sie beschreibt insbesondere die Bestrebungen,
-mit denen sie im Rahmen ihrer Möglichkeiten eine einvernehmliche Zusammenarbeit gewährleistet.
-
-2. Abschnitt: Besondere Bestimmungen
-Art. 87
-
-Spielbeschränkungen und Selbstkontrolle
-
-1 Ab der Eröffnung des Spielerkontos muss die Spielerin oder der Spieler jederzeit
-
-einfach Zugang zu folgenden Informationen über ihre oder seine Spieltätigkeit
-während eines bestimmten Zeitraums haben:
-a.
-
-Einsätze;
-
-b.
-
-Gewinne;
-
-c.
-
-Nettoergebnis der Spieltätigkeit.
-
-2 Ab der Eröffnung des Spielerkontos verlangt die Veranstalterin von der Spielerin
-
-oder vom Spieler, einen oder mehrere Höchstwerte festzulegen, auf die sie oder er
-die täglichen, wöchentlichen oder monatlichen Einsätze oder Verluste beschränken
-will.
-3 Bei Grossspielen, die für die Spielerin oder den Spieler ein geringes Gefährdungs-
-
-potenzial aufweisen, kann die Veranstalterin darauf verzichten, die Festlegung von
-Höchstwerten zu verlangen. Sie muss der Spielerin oder dem Spieler jedoch die
-Möglichkeit bieten, jederzeit Höchstwerte festzulegen.
-29
-
-935.511
-
-Dienstleistungsgewerbe
-
-4 Die Spielerin oder der Spieler muss die selbst bestimmten Höchstwerte jederzeit
-
-anpassen können. Die Senkung eines Höchstwerts wird unmittelbar wirksam. Eine
-Erhöhung wird frühestens nach 24 Stunden wirksam.
-Art. 88
-
-Information über das exzessive Geldspiel
-
-Die Veranstalterin von Online-Spielen stellt der Spielerin oder dem Spieler auf gut
-sichtbare und leicht zugängliche Weise Informationen über das exzessive Geldspiel
-zur Verfügung, insbesondere:
-a.
-
-eine Methode zur Selbstbeurteilung des eigenen Spielverhaltens;
-
-b.
-
-ein oder mehrere Mittel zur Kontrolle und Beschränkung des Spielkonsums;
-
-c.
-
-die Möglichkeit und das konkrete Vorgehen, um sich für Spiele sperren zu
-lassen;
-
-d.
-
-die Angaben der Sozialschutzverantwortlichen der Veranstalterin;
-
-e.
-
-die Adressen der von den Kantonen anerkannten Spielsuchtberatungsstellen.
-
-Art. 89
-
-Vorübergehender Spielausstieg
-
-1 Die Veranstalterin von Online-Spielen stellt der Spielerin oder dem Spieler ein
-
-Mittel zur Verfügung, mit dem sie oder er vorübergehend für einen selbst festgelegten Zeitraum, höchstens aber für sechs Monate, aus dem Spiel aussteigen kann.
-2 Die Spielerin oder der Spieler kann auswählen, ob sie oder er aus einer oder meh-
-
-reren Kategorien von Spielen oder aus allen von der Veranstalterin angebotenen
-Spielen vorübergehend aussteigen will.
-3 Sie oder er kann die Dauer des vorübergehenden Spielausstiegs vor dessen Ablauf
-
-nicht selbst ändern. Auf begründeten Antrag kann die Veranstalterin den vorübergehenden Ausstieg aufheben, sofern sie festgestellt hat, dass die Voraussetzungen für
-eine Sperre nach Artikel 80 BGS nicht erfüllt sind.
-Art. 90
-
-Früherkennung
-
-1 Wenn es das Gefährdungspotenzial eines Spiels erfordert, beobachtet die Veran-
-
-stalterin von Online-Spielen mittels der im Sozialkonzept vorgesehenen geeigneten
-und sachdienlichen Beobachtungskriterien das Spielverhalten jeder Spielerin und
-jedes Spielers, damit sie ein risikobehaftetes Spielverhalten frühzeitig erkennen
-kann.
-2 Erfüllt das beobachtete Spielverhalten eines oder mehrere Kriterien, so trifft die
-
-Veranstalterin rasch die erforderlichen Massnahmen. Sie überprüft insbesondere, ob
-die Spielerin oder der Spieler die Voraussetzungen für eine Sperre nach Artikel 80
-BGS erfüllt. Bei Bedarf tritt sie mit ihr oder ihm direkt in Kontakt.
-
-30
-
-Geldspielverordnung
-
-Art. 91
-
-935.511
-
-Zusätzliche Schutzmassnahmen
-
-1 Die Spielbank oder die Veranstalterin von Grossspielen kann der Spielerin oder
-
-dem Spieler zur Kontrolle und Einschränkung des Spielkonsums zusätzliche Mittel
-zur Verfügung stellen.
-2 Wenn es das Gefährdungspotenzial eines bestimmten Spiels erfordert, können die
-
-Aufsichtsbehörden bei der Bewilligung des Spiels zusätzlich zu den Massnahmen
-nach den Artikeln 87–90 weitere Sozialschutzmassnahmen vorschreiben.
-
-7. Kapitel:
-Einschränkung des Zugangs zu in der Schweiz nicht bewilligten
-Online-Spielangeboten
-Art. 92
-
-Frist für die Sperrung
-
-Die Fernmeldedienstanbieterinnen sperren den Zugang zu den von der ESBK und
-der interkantonalen Behörde gemeldeten Spielangeboten innert höchstens fünf
-Arbeitstagen.
-Art. 93
-
-Sperrmethode
-
-Die Fernmeldedienstanbieterinnen bestimmen die Sperrmethode unter Berücksichtigung des Stands der Technik und des Verhältnismässigkeitsprinzips im Einvernehmen mit der ESBK und der interkantonalen Behörde.
-Art. 94
-
-Koordination der Behörden
-
-1 Die ESBK und die interkantonale Behörde sorgen für eine koordinierte Veröffent-
-
-lichung ihrer Sperrlisten im Bundesblatt. Beide Behörden können eine Anpassung
-ihrer Liste auch dann veröffentlichen, wenn die andere Behörde ihre Liste nicht
-anpasst.
-2 Die ESBK und die interkantonale Behörde erarbeiten eine gemeinsame Einrich-
-
-tung zur Information der Benutzerinnen und Benutzer und setzen die Fernmeldedienstanbieterinnen darüber in Kenntnis.
-Art. 95
-
-Entschädigung der Fernmeldedienstanbieterinnen
-
-1 Die zuständige Aufsichtsbehörde bestimmt in Absprache mit den Fernmeldediens-
-
-tanbieterinnen deren Entschädigung unter Berücksichtigung des Kostendeckungsprinzips. Bei Uneinigkeit entscheidet die Aufsichtsbehörde.
-2 Die Aufsichtsbehörde kann von den Fernmeldedienstanbieterinnen eine detaillierte
-
-Kostenabrechnung verlangen. Sie veröffentlicht jährlich den Gesamtbetrag der den
-Fernmeldedienstanbieterinnen ausbezahlten Entschädigungen.
-
-31
-
-935.511
-
-Dienstleistungsgewerbe
-
-8. Kapitel: Behörden
-1. Abschnitt: Organisation und Betrieb der ESBK
-Art. 96
-
-Anstellung des Sekretariatspersonals
-
-1 Die ESBK stellt die Mitarbeiterinnen und Mitarbeiter ihres Sekretariats an.
-2 Das Arbeitsverhältnis des Personals des Sekretariats richtet sich nach dem Perso-
-
-nalrecht des Bundes. Das Personal des Sekretariats wird mit öffentlich-rechtlichen
-Verträgen angestellt.
-Art. 97
-
-Von der ESBK bearbeitete Daten
-(Art. 101 BGS)
-
-1 Die ESBK bearbeitet die Daten, die ihr bekannt gegeben werden von:
-
-a.
-
-den Spielbanken;
-
-b.
-
-den Veranstalterinnen von Grossspielen;
-
-c.
-
-den sozialen Einrichtungen;
-
-d.
-
-jeder Person, die sich freiwillig an sie wendet und ihr Daten über sich selbst
-oder über eine ihr nahestehende Person weitergibt;
-
-e.
-
-ausländischen Aufsichtsbehörden;
-
-f.
-
-eidgenössischen Behörden;
-
-g.
-
-der interkantonalen Behörde;
-
-h.
-
-den kantonalen Aufsichtsbehörden im Bereich der Kleinspiele;
-
-i.
-
-den Strafverfolgungsbehörden und der Polizei;
-
-j.
-
-anderen kantonalen Behörden.
-
-2 Sie bearbeitet diese Daten zur Erfüllung ihrer gesetzlichen Aufgaben im Rahmen
-
-der Aufsicht über:
-a.
-
-die Geschäftsführung der Spielbanken;
-
-b.
-
-die Transparenz der Spiele;
-
-c.
-
-die Sicherheit der Spielbanken;
-
-d.
-
-die Umsetzung der Sozialschutzmassnahmen;
-
-e.
-
-die Umsetzung der Massnahmen zur Bekämpfung der Geldwäscherei und
-der Kriminalität;
-
-f.
-
-die Veranlagung und Erhebung der Spielbankenabgabe.
-
-3 Sie kann insbesondere folgende Personendaten, einschliesslich besonders schüt-
-
-zenswerter Daten, bearbeiten:
-
-32
-
-a.
-
-Daten zur Spielbank, zu deren Organen und Mitarbeiterinnen und Mitarbeitern;
-
-b.
-
-Daten zu den Kundinnen und Kunden der Spielbanken;
-
-Geldspielverordnung
-
-c.
-
-935.511
-
-Daten zu den Personen, die mit den Spielbanken in Kontakt stehen.
-
-4 Sie
-
-kann die Daten der interkantonalen Aufsichtsbehörde und den kantonalen
-Behörden als Rohdaten bekannt geben.
-
-5 Die Mitglieder der ESBK sowie die Mitarbeiterinnen und Mitarbeiter des Sekreta-
-
-riats der ESBK haben zur Erfüllung ihrer Aufgaben Zugang zu den Personendaten,
-die von der ESBK im Rahmen der Beaufsichtigung der Spielbanken bearbeitet
-werden.
-Art. 98
-
-Aufbewahrung der Daten
-
-1 Die im Rahmen der Aufsicht bearbeiteten Daten werden bis höchstens zehn Jahre
-
-nach dem Ende des Ereignisses, das zur Beschaffung der Daten Anlass gegeben hat,
-aufbewahrt. Für Daten im Zusammenhang mit der Konzessionierung beginnt diese
-Frist ab Ablauf der Konzession zu laufen.
-2 Wird vor dem Ende der Frist nach Absatz 1 ein Verfahren eingeleitet, so beginnt
-
-die Frist mit dem Abschluss des Verfahrens.
-3 Die ESBK gewährleistet, dass die elektronisch oder in Papierform aufbewahrten
-
-Daten angemessen gesichert sind.
-4 Nach Ablauf der Frist nach Absatz 1 stellt die ESBK die Vernichtung der Daten
-
-sicher. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 19988 bleiben
-vorbehalten.
-Art. 99
-
-Register
+###### Art. 99 Register
 
 Die ESBK kann die nach Artikel 97 beschafften Daten in einem Register eintragen.
-Art. 100
 
-Weitergabe von Daten zu Forschungszwecken
+###### Art. 100 Weitergabe von Daten zu Forschungszwecken
 
-Die ESBK macht zu Forschungszwecken die im Rahmen ihrer Aufsicht im Bereich
-Sozialschutz erhobenen Daten in anonymisierter Form auf begründetes Gesuch hin
-den Sozial- und Gesundheitsbehörden sowie Wissenschaftskreisen zugänglich. Sie
-berücksichtigt in gebührendem Masse das Geschäftsgeheimnis der Veranstalterinnen.
-Art. 101
+Die ESBK macht zu Forschungszwecken die im Rahmen ihrer Aufsicht im Bereich Sozialschutz erhobenen Daten in anonymisierter Form auf begründetes Gesuch hin den Sozial- und Gesundheitsbehörden sowie Wissenschaftskreisen zugänglich. Sie berücksichtigt in gebührendem Masse das Geschäftsgeheimnis der Veranstalterinnen.
 
-Zusammenarbeit mit den Kantonen
+###### Art. 101 Zusammenarbeit mit den Kantonen
 
-Die ESBK kann mit den Kantonen und der interkantonalen Behörde Vereinbarungen
-abschliessen über den Beizug kantonaler Sachverständiger, insbesondere kantonaler
-Verwaltungs- und Untersuchungsorgane.
+Die ESBK kann mit den Kantonen und der interkantonalen Behörde Vereinbarungen abschliessen über den Beizug kantonaler Sachverständiger, insbesondere kantonaler Verwaltungs- und Untersuchungsorgane.
 
-8
+## 2. Abschnitt: Gebühren der ESBK
 
-SR 152.1
+###### Art. 102 Bemessung
 
-33
+Die Gebühren werden nach Zeitaufwand und der erforderlichen Sachkenntnis bemessen. Die Höhe der Gebühr liegt zwischen 100 und 350 Franken pro Stunde, in Abhängigkeit von der Funktionsstufe des ausführenden Personals und der Tatsache, ob ein Geschäft von der Kommission oder ihrem Sekretariat behandelt wird.
 
-935.511
+###### Art. 103 Auslagen
 
-Dienstleistungsgewerbe
+<sup>1</sup> Als Auslagen gelten insbesondere Reise-, Transport-, Übernachtungs- und Verpflegungskosten.
 
-2. Abschnitt: Gebühren der ESBK
-Art. 102
+<sup>2</sup> Die ESBK kann diese Auslagen den Spielbanken nach einheitlichen Tarifen in Rechnung stellen.
 
-Bemessung
+###### Art. 104 Gebühr für ausserordentliche Untersuchungen
 
-Die Gebühren werden nach Zeitaufwand und der erforderlichen Sachkenntnis bemessen. Die Höhe der Gebühr liegt zwischen 100 und 350 Franken pro Stunde, in
-Abhängigkeit von der Funktionsstufe des ausführenden Personals und der Tatsache,
-ob ein Geschäft von der Kommission oder ihrem Sekretariat behandelt wird.
-Art. 103
+Die ESBK kann für Aufsichtsverfahren, die einen erheblichen Kontrollaufwand verursachen und nicht mit einer Verfügung enden, Gebühren erheben, sofern die Spielbank Anlass zu dieser Untersuchung gegeben hat.
 
-Auslagen
-
-1 Als Auslagen gelten insbesondere Reise-, Transport-, Übernachtungs- und Ver-
-
-pflegungskosten.
-2 Die ESBK kann diese Auslagen den Spielbanken nach einheitlichen Tarifen in
-
-Rechnung stellen.
-Art. 104
-
-Gebühr für ausserordentliche Untersuchungen
-
-Die ESBK kann für Aufsichtsverfahren, die einen erheblichen Kontrollaufwand
-verursachen und nicht mit einer Verfügung enden, Gebühren erheben, sofern die
-Spielbank Anlass zu dieser Untersuchung gegeben hat.
-Art. 105
-
-Gebührenzuschlag
+###### Art. 105 Gebührenzuschlag
 
 Die ESBK kann Zuschläge bis zu 50 Prozent der Gebühren erheben für Dienstleistungen oder Verfügungen:
-a.
 
-die auf Ersuchen hin dringlich erbracht oder erlassen werden; oder
+- a. die auf Ersuchen hin dringlich erbracht oder erlassen werden; oder
+- b. die ausserhalb der normalen Arbeitszeit erbracht oder erlassen werden.
 
-b.
+## 3. Abschnitt: Aufsichtsabgabe für Spielbanken
 
-die ausserhalb der normalen Arbeitszeit erbracht oder erlassen werden.
+###### Art. 106 Aufteilung der Aufsichtskosten (Art. 99 Abs. 4 BGS)
 
-3. Abschnitt: Aufsichtsabgabe für Spielbanken
-Art. 106
+<sup>1</sup> Die Aufsichtskosten setzen sich zusammen aus den Ausgaben der ESBK und denjenigen anderer Dienststellen, welche die ESBK beizieht.
 
-Aufteilung der Aufsichtskosten
-(Art. 99 Abs. 4 BGS)
+<sup>2</sup> Die Kosten, die durch die Beaufsichtigung des landbasierten Angebots der konzessionierten Spielbanken entstehen, werden diesen nach Massgabe ihrer Anteile am gesamthaft in der Bemessungsperiode landbasiert erzielten Bruttospielertrag in Rechnung gestellt.
 
-1 Die Aufsichtskosten setzen sich zusammen aus den Ausgaben der ESBK und
+<sup>3</sup> Die Kosten, die durch die Beaufsichtigung des Online-Angebots entstehen, werden den konzessionierten Spielbanken nach Massgabe ihrer Anteile am gesamthaft in der Bemessungsperiode online erzielten Bruttospielertrag in Rechnung gestellt.
 
-denjenigen anderer Dienststellen, welche die ESBK beizieht.
-2 Die Kosten, die durch die Beaufsichtigung des landbasierten Angebots der konzes-
+###### Art. 107 Bemessung und Erhebung (Art. 99 Abs. 4 Bst. a und c BGS)
 
-sionierten Spielbanken entstehen, werden diesen nach Massgabe ihrer Anteile am
-gesamthaft in der Bemessungsperiode landbasiert erzielten Bruttospielertrag in
-Rechnung gestellt.
-3 Die Kosten, die durch die Beaufsichtigung des Online-Angebots entstehen, werden
+<sup>1</sup> Die Aufsichtsabgabe wird auf der Grundlage der effektiven Aufsichtskosten für das Vorjahr erhoben.
 
-den konzessionierten Spielbanken nach Massgabe ihrer Anteile am gesamthaft in der
-Bemessungsperiode online erzielten Bruttospielertrag in Rechnung gestellt.
+<sup>2</sup> Wird die Konzession nicht auf Beginn eines Kalenderjahrs erteilt, so ist die Aufsichtsabgabe im ersten Jahr *pro rata temporis* geschuldet.
 
-34
+<sup>3</sup> Für die Bemessung der Aufsichtsabgabe im ersten Betriebsjahr ist der budgetierte Bruttospielertrag massgebend.
 
-Geldspielverordnung
+###### Art. 108 Fälligkeit, Zinsen und Verjährung
 
-Art. 107
+Fälligkeit, Zinsen und Verjährung richten sich sinngemäss nach der Allgemeinen Gebührenverordnung vom 8. September 2004[^10].
 
-935.511
+## 4. Abschnitt: Interkantonale Aufsichts- und Vollzugsbehörde
 
-Bemessung und Erhebung
-(Art. 99 Abs. 4 Bst. a und c BGS)
+###### Art. 109 Weitergabe von Daten zu Forschungszwecken
 
-1 Die Aufsichtsabgabe wird auf der Grundlage der effektiven Aufsichtskosten für
+Die interkantonale Behörde macht zu Forschungszwecken die im Rahmen ihrer Aufsicht im Bereich Sozialschutz erhobenen Daten in anonymisierter Form auf begründetes Gesuch hin den Sozial- und Gesundheitsbehörden sowie Wissenschaftskreisen zugänglich. Sie berücksichtigt in gebührendem Masse das Geschäftsgeheimnis der Veranstalterinnen.
 
-das Vorjahr erhoben.
-2 Wird die Konzession nicht auf Beginn eines Kalenderjahrs erteilt, so ist die Auf-
+###### Art. 110 Bekämpfung der Manipulation von Sportwettkämpfen
 
-sichtsabgabe im ersten Jahr pro rata temporis geschuldet.
-3 Für die Bemessung der Aufsichtsabgabe im ersten Betriebsjahr ist der budgetierte
+<sup>1</sup> Die interkantonale Behörde wird als nationale Plattform nach Artikel 13 des Übereinkommens des Europarats vom 18. September 2014[^11] gegen die Manipulation von Sportwettbewerben bezeichnet.
 
-Bruttospielertrag massgebend.
-Art. 108
+<sup>2</sup> Sie nimmt als Informationsdrehscheibe Informationen mit Bezug zur Bekämpfung der Manipulation von Sportwettkämpfen, insbesondere über irreguläre und verdächtige Wetten entgegen, sammelt und bearbeitet sie und gibt sie nach Artikel 73 weiter.
 
-Fälligkeit, Zinsen und Verjährung
+## 5. Abschnitt: Sekretariat des Koordinationsorgans
 
-Fälligkeit, Zinsen und Verjährung richten sich sinngemäss nach der Allgemeinen
-Gebührenverordnung vom 8. September 20049.
+###### Art. 111
 
-4. Abschnitt: Interkantonale Aufsichts- und Vollzugsbehörde
-Art. 109
+<sup>1</sup> Das Sekretariat bereitet die Geschäfte des Koordinationsorgans vor und vollzieht dessen Beschlüsse.
 
-Weitergabe von Daten zu Forschungszwecken
+<sup>2</sup> Es wird von der mit der Oberaufsicht über den Vollzug des BGS betrauten Behörde geführt.
 
-Die interkantonale Behörde macht zu Forschungszwecken die im Rahmen ihrer
-Aufsicht im Bereich Sozialschutz erhobenen Daten in anonymisierter Form auf
-begründetes Gesuch hin den Sozial- und Gesundheitsbehörden sowie Wissenschaftskreisen zugänglich. Sie berücksichtigt in gebührendem Masse das Geschäftsgeheimnis der Veranstalterinnen.
-Art. 110
+<sup>3</sup> Bund und Kantone tragen die Kosten des Sekretariats je zur Hälfte.
 
-Bekämpfung der Manipulation von Sportwettkämpfen
+# 9. Kapitel: Spielbankenabgabe
 
-1 Die interkantonale Behörde wird als nationale Plattform nach Artikel 13 des Über-
+## 1. Abschnitt: Gegenstand und Abgabesatz der Spielbankenabgabe
 
-einkommens des Europarats vom 18. September 201410 gegen die Manipulation von
-Sportwettbewerben bezeichnet.
-2 Sie nimmt als Informationsdrehscheibe Informationen mit Bezug zur Bekämpfung
-
-der Manipulation von Sportwettkämpfen, insbesondere über irreguläre und verdächtige Wetten entgegen, sammelt und bearbeitet sie und gibt sie nach Artikel 73 weiter.
-
-5. Abschnitt: Sekretariat des Koordinationsorgans
-Art. 111
-1 Das Sekretariat bereitet die Geschäfte des Koordinationsorgans vor und vollzieht
-
-dessen Beschlüsse.
-
-9
-10
-
-SR 172.041.1
-SR 0.415.4; BBl 2018 1033
-
-35
-
-935.511
-
-Dienstleistungsgewerbe
-
-2 Es wird von der mit der Oberaufsicht über den Vollzug des BGS betrauten Behör-
-
-de geführt.
-3 Bund und Kantone tragen die Kosten des Sekretariats je zur Hälfte.
-
-9. Kapitel: Spielbankenabgabe
-1. Abschnitt: Gegenstand und Abgabesatz der Spielbankenabgabe
-Art. 112
-
-Rechtmässige Gewinne
-(Art. 119 BGS)
+###### Art. 112 Rechtmässige Gewinne (Art. 119 BGS)
 
 Als rechtmässig gilt ein Gewinn, der unter Einhaltung der Spielregeln, der technischen Vorschriften und der Gewinntabellen erzielt wurde.
-Art. 113
 
-Aussonderung von unentgeltlichen Einsätzen
+###### Art. 113 Aussonderung von unentgeltlichen Einsätzen
 
-1 Einsätze, die für die Spielerinnen und Spieler aufgrund von durch die ESBK ge-
+<sup>1</sup> Einsätze, die für die Spielerinnen und Spieler aufgrund von durch die ESBK genehmigten Gratisspielen oder Gratisspielguthaben unentgeltlich sind, bilden nicht Bestandteil des Bruttospielertrags.
 
-nehmigten Gratisspielen oder Gratisspielguthaben unentgeltlich sind, bilden nicht
-Bestandteil des Bruttospielertrags.
-2 Übersteigt bei den landbasierten Spielen der Wert der Gratisspiele und Gratisspiel-
+<sup>2</sup> Übersteigt bei den landbasierten Spielen der Wert der Gratisspiele und Gratisspielguthaben pro Kalenderjahr 0,3 Prozent des von der Spielbank mit landbasierten Spielen erwirtschafteten Bruttospielertrags, so bildet der die 0,3 Prozent übersteigende Anteil Teil des Bruttospielertrags.
 
-guthaben pro Kalenderjahr 0,3 Prozent des von der Spielbank mit landbasierten
-Spielen erwirtschafteten Bruttospielertrags, so bildet der die 0,3 Prozent übersteigende Anteil Teil des Bruttospielertrags.
-Art. 114
+###### Art. 114 Abgabesatz für die in landbasierten Spielbanken erzielten Bruttospielerträge (Art. 120 BGS)
 
-Abgabesatz für die in landbasierten Spielbanken erzielten
-Bruttospielerträge
-(Art. 120 BGS)
+<sup>1</sup> Der Basisabgabesatz für die in landbasierten Spielbanken erzielten Bruttospielerträge beträgt 40 Prozent. Er wird auf Bruttospielerträgen bis 10 Millionen Franken erhoben.
 
-1 Der Basisabgabesatz für die in landbasierten Spielbanken erzielten Bruttospieler-
+<sup>2</sup> Für jede weitere Million Franken steigt der Grenzabgabesatz um 0,5 Prozent bis zum Höchstsatz von 80 Prozent.
 
-träge beträgt 40 Prozent. Er wird auf Bruttospielerträgen bis 10 Millionen Franken
-erhoben.
-2 Für jede weitere Million Franken steigt der Grenzabgabesatz um 0,5 Prozent bis
+<sup>3</sup> Eine allfällige Abgabeermässigung nach Artikel 120 Absatz 3 BGS wird jährlich vom Bundesrat festgelegt.
 
-zum Höchstsatz von 80 Prozent.
-3 Eine allfällige Abgabeermässigung nach Artikel 120 Absatz 3 BGS wird jährlich
+###### Art. 115 Abgabesatz für die online erzielten Bruttospielerträge (Art. 120 BGS)
 
-vom Bundesrat festgelegt.
-Art. 115
+<sup>1</sup> Der Basisabgabesatz für die online erzielten Bruttospielerträge beträgt 20 Prozent. Er wird auf Bruttospielerträgen bis 3 Millionen Franken erhoben.
 
-Abgabesatz für die online erzielten Bruttospielerträge
-(Art. 120 BGS)
+<sup>2</sup>
 
-1 Der Basisabgabesatz für die online erzielten Bruttospielerträge beträgt 20 Prozent.
+Ab diesem Wert steigt der Grenzabgabesatz um folgende Schritte bis zum Höchstsatz von 80 Prozent:
 
-Er wird auf Bruttospielerträgen bis 3 Millionen Franken erhoben.
-2 Ab diesem Wert steigt der Grenzabgabesatz um folgende Schritte bis zum Höchst-
+- a. 2 Prozent für jede Tranche von 1 Million Franken Bruttospielertrag zwischen 3 und 10 Millionen Franken;
+- b. 1 Prozent für jede Tranche von 1 Million Franken Bruttospielertrag zwischen 10 und 20 Millionen Franken;
+- c. 0,5 Prozent für jede Tranche von 1 Million Franken Bruttospielertrag zwischen 20 und 40 Millionen Franken;
+- d. 0,5 Prozent für jede Tranche von 4 Millionen Franken Bruttospielertrag zwischen 40 und 80 Millionen Franken;
+- e. 0,5 Prozent für jede Tranche von 10 Millionen Franken Bruttospielertrag ab 80 Millionen Franken.
 
-satz von 80 Prozent:
-a.
+<sup>3</sup> Eine allfällige Abgabeermässigung nach Artikel 120 Absatz 3 BGS wird jährlich vom Bundesrat festgelegt.
 
-36
+###### Art. 116 Ermässigung wegen Verwendung des Ertrags für öffentliche Interessen der Region (Art. 121 Abs. 1 BGS)
 
-2 Prozent für jede Tranche von 1 Million Franken Bruttospielertrag zwischen 3 und 10 Millionen Franken;
+<sup>1</sup> Die Spielbanken mit einer Konzession B erhalten die Ermässigung nach Artikel 121 Absatz 1 BGS, wenn sie ihre Erträge in wesentlichem Umfang für öffentliche Interessen der Region verwenden.
 
-Geldspielverordnung
+<sup>2</sup> Die ESBK entscheidet jährlich über die Ermässigung und deren Höhe. Die Höhe der Ermässigung bemisst sich gemäss Anhang 1 am Verhältnis des investierten Betrags für Projekte im öffentlichen Interesse der Region zum Nettospielertrag; dieser ergibt sich aus dem Bruttospielertrag abzüglich der Spielbankenabgabe.
 
-935.511
+<sup>3</sup>
 
-b.
+Als Verwendung des Ertrags im öffentlichen Interesse gilt insbesondere die Unterstützung:
 
-1 Prozent für jede Tranche von 1 Million Franken Bruttospielertrag zwischen 10 und 20 Millionen Franken;
+- a. der Kultur, insbesondere die Unterstützung künstlerischen Schaffens und kultureller Veranstaltungen;
+- b. des Sports und von Sportveranstaltungen;
+- c. von Massnahmen im sozialen Bereich, im Bereich der öffentlichen Gesundheit und der Bildung.
 
-c.
+<sup>4</sup> Vergabungen an politische Parteien sowie freiwillige Leistungen an Aktionärinnen und Aktionäre der Spielbank oder an Institutionen, die von der Spielbank nicht unabhängig sind, führen nicht zu einer Ermässigung der Abgabe.
 
-0,5 Prozent für jede Tranche von 1 Million Franken Bruttospielertrag zwischen 20 und 40 Millionen Franken;
+###### Art. 117 Ermässigung für vom saisonalen Tourismus abhängige Spielbanken mit einer Konzession B (Art. 121 Abs. 2 BGS)
 
-d.
+<sup>1</sup>
 
-0,5 Prozent für jede Tranche von 4 Millionen Franken Bruttospielertrag zwischen 40 und 80 Millionen Franken;
+Die Spielbanken mit einer Konzession B erhalten die Ermässigung nach Artikel 121 Absatz 2 BGS, wenn sie:
 
-e.
+- a. in einer Standortregion angesiedelt sind, in welcher der Tourismus eine wesentliche Rolle spielt und einen ausgeprägt saisonalen Charakter aufweist;
+- b. direkt vom saisonalen Tourismus abhängig sind.
 
-0,5 Prozent für jede Tranche von 10 Millionen Franken Bruttospielertrag ab
-80 Millionen Franken.
+<sup>2</sup> Der Bundesrat legt die Abgabeermässigung in der Konzession fest; er berücksichtigt dabei die Bedeutung sowie die Dauer der Touristensaison.
 
-3 Eine allfällige Abgabeermässigung nach Artikel 120 Absatz 3 BGS wird jährlich
+<sup>3</sup> Er berücksichtigt insbesondere, ob der Bruttospielertrag den gleichen saisonalen Schwankungen wie der Tourismus unterworfen ist.
 
-vom Bundesrat festgelegt.
-Art. 116
+## 2. Abschnitt: Veranlagung und Erhebung der Spielbankenabgabe
 
-Ermässigung wegen Verwendung des Ertrags für öffentliche
-Interessen der Region
-(Art. 121 Abs. 1 BGS)
+###### Art. 118 Abgabeperiode (Art. 123 BGS)
 
-1 Die Spielbanken mit einer Konzession B erhalten die Ermässigung nach Arti-
+<sup>1</sup> Die Spielbankenabgabe wird pro Kalenderjahr erhoben.
 
-kel 121 Absatz 1 BGS, wenn sie ihre Erträge in wesentlichem Umfang für öffentliche Interessen der Region verwenden.
-2 Die ESBK entscheidet jährlich über die Ermässigung und deren Höhe. Die Höhe
+<sup>2</sup> Die Abgabepflicht beginnt mit der Aufnahme des Spielbetriebs und endet mit dessen Aufgabe.
 
-der Ermässigung bemisst sich gemäss Anhang 1 am Verhältnis des investierten
-Betrags für Projekte im öffentlichen Interesse der Region zum Nettospielertrag;
-dieser ergibt sich aus dem Bruttospielertrag abzüglich der Spielbankenabgabe.
-3 Als Verwendung des Ertrags im öffentlichen Interesse gilt insbesondere die Unter-
+<sup>3</sup> Das ordentliche Geschäftsjahr entspricht dem Kalenderjahr.
 
-stützung:
-a.
+<sup>4</sup> Beginnt oder endet die Abgabepflicht im Laufe des Kalenderjahrs, so wird der Bruttospielertrag für die Satzbestimmung auf zwölf Monate umgerechnet.
 
-der Kultur, insbesondere die Unterstützung künstlerischen Schaffens und
-kultureller Veranstaltungen;
+###### Art. 119 Abrechnungen und Abgabeerklärungen (Art. 123 BGS)
 
-b.
+<sup>1</sup> Die Spielbank reicht der ESBK am Anfang jedes Kalendermonats eine Abrechnung über die im vergangenen Monat erzielten Bruttospielerträge ein. Dabei sind die Bruttospielerträge der Tischspiele, der Geldspielautomaten und der Online-Spiele getrennt aufzuführen.
 
-des Sports und von Sportveranstaltungen;
+<sup>2</sup> Die Spielbank reicht der ESBK am Anfang jedes Kalenderquartals und jedes Kalenderjahrs eine Abgabeerklärung über die im vergangenen Quartal beziehungsweise Kalenderjahr erzielten Bruttospielerträge ein.
 
-c.
+<sup>3</sup> Die ESBK stellt die Formulare für die Abrechnungen und Abgabeerklärungen zur Verfügung.
 
-von Massnahmen im sozialen Bereich, im Bereich der öffentlichen Gesundheit und der Bildung.
-
-4 Vergabungen an politische Parteien sowie freiwillige Leistungen an Aktionärinnen
-
-und Aktionäre der Spielbank oder an Institutionen, die von der Spielbank nicht
-unabhängig sind, führen nicht zu einer Ermässigung der Abgabe.
-Art. 117
-
-Ermässigung für vom saisonalen Tourismus abhängige Spielbanken
-mit einer Konzession B
-(Art. 121 Abs. 2 BGS)
-
-1 Die Spielbanken mit einer Konzession B erhalten die Ermässigung nach Arti-
-
-kel 121 Absatz 2 BGS, wenn sie:
-a.
-
-in einer Standortregion angesiedelt sind, in welcher der Tourismus eine wesentliche Rolle spielt und einen ausgeprägt saisonalen Charakter aufweist;
-
-b.
-
-direkt vom saisonalen Tourismus abhängig sind.
-
-37
-
-935.511
-
-Dienstleistungsgewerbe
-
-2 Der Bundesrat legt die Abgabeermässigung in der Konzession fest; er berücksich-
-
-tigt dabei die Bedeutung sowie die Dauer der Touristensaison.
-3 Er berücksichtigt insbesondere, ob der Bruttospielertrag den gleichen saisonalen
-
-Schwankungen wie der Tourismus unterworfen ist.
-
-2. Abschnitt: Veranlagung und Erhebung der Spielbankenabgabe
-Art. 118
-
-Abgabeperiode
-(Art. 123 BGS)
-
-1 Die Spielbankenabgabe wird pro Kalenderjahr erhoben.
-2 Die Abgabepflicht beginnt mit der Aufnahme des Spielbetriebs und endet mit
-
-dessen Aufgabe.
-3 Das ordentliche Geschäftsjahr entspricht dem Kalenderjahr.
-4 Beginnt oder endet die Abgabepflicht im Laufe des Kalenderjahrs, so wird der
-
-Bruttospielertrag für die Satzbestimmung auf zwölf Monate umgerechnet.
-Art. 119
-
-Abrechnungen und Abgabeerklärungen
-(Art. 123 BGS)
-
-1 Die Spielbank reicht der ESBK am Anfang jedes Kalendermonats eine Abrech-
-
-nung über die im vergangenen Monat erzielten Bruttospielerträge ein. Dabei sind die
-Bruttospielerträge der Tischspiele, der Geldspielautomaten und der Online-Spiele
-getrennt aufzuführen.
-2 Die
-
-Spielbank reicht der ESBK am Anfang jedes Kalenderquartals und jedes
-Kalenderjahrs eine Abgabeerklärung über die im vergangenen Quartal beziehungsweise Kalenderjahr erzielten Bruttospielerträge ein.
-
-3 Die ESBK stellt die Formulare für die Abrechnungen und Abgabeerklärungen zur
-
-Verfügung.
-Art. 120
-
-Zusätzliche Belege bei Tischspielen
+###### Art. 120 Zusätzliche Belege bei Tischspielen
 
 Die Spielbanken erstellen tägliche Abrechnungen der Bruttospielerträge der Tischspiele.
-Art. 121
 
-Zusätzliche Belege bei automatisiert durchgeführten Geldspielen
+###### Art. 121 Zusätzliche Belege bei automatisiert durchgeführten Geldspielen
 
-1 Zur Überprüfung des Bruttospielertrags von automatisiert durchgeführten Geld-
+<sup>1</sup> Zur Überprüfung des Bruttospielertrags von automatisiert durchgeführten Geldspielen protokollieren die Spielbanken täglich die gemäss den Vorschriften des EJPD mittels des EAKS zu erhebenden Daten.
 
-spielen protokollieren die Spielbanken täglich die gemäss den Vorschriften des
-EJPD mittels des EAKS zu erhebenden Daten.
-2 Sie protokollieren mindestens einmal pro Monat die Zählerstände. Sie registrieren
+<sup>2</sup> Sie protokollieren mindestens einmal pro Monat die Zählerstände. Sie registrieren allfällige Unregelmässigkeiten und melden sie der ESBK. Zudem ermitteln sie die korrekten Daten und die Ursache für die Unregelmässigkeiten.
 
-allfällige Unregelmässigkeiten und melden sie der ESBK. Zudem ermitteln sie die
-korrekten Daten und die Ursache für die Unregelmässigkeiten.
+###### Art. 122 Zusätzliche Belege bei Onlinespielen
 
-38
+Zur Überprüfung des Bruttospielertrags protokollieren die Spielbanken täglich mittels des DZS die gemäss den Vorschriften des EJPD zu erhebenden Daten.
 
-Geldspielverordnung
+###### Art. 123 Akontozahlung (Art. 123 BGS)
 
-Art. 122
+<sup>1</sup> Die Spielbanken leisten Akontozahlungen aufgrund der Quartalsabgabeerklärungen unter Anwendung des Abgabesatzes der vorangehenden Abgabeperiode. Steht der Abgabesatz der vorangehenden Abgabeperiode nicht fest, so wird auf den von der ESBK geschätzten Satz für die laufende Abgabeperiode abgestellt.
 
-935.511
+<sup>2</sup> Die Akontozahlungen sind 30 Tage nach dem Ende des Kalenderquartals fällig.
 
-Zusätzliche Belege bei Onlinespielen
+<sup>3</sup> Sie werden bei der Berechnung der definitiv geschuldeten Abgabe berücksichtigt. Überschüsse werden zurückerstattet.
 
-Zur Überprüfung des Bruttospielertrags protokollieren die Spielbanken täglich
-mittels des DZS die gemäss den Vorschriften des EJPD zu erhebenden Daten.
-Art. 123
+###### Art. 124 Veranlagung und Fälligkeit (Art. 99 Abs. 1 und 123 BGS)
 
-Akontozahlung
-(Art. 123 BGS)
+<sup>1</sup> Die ESBK veranlagt die Spielbankenabgabe auf der Grundlage der Abrechnungen und Abgabeerklärungen.
 
-1 Die Spielbanken leisten Akontozahlungen aufgrund der Quartalsabgabeerklärun-
+<sup>2</sup> Reicht die Spielbank trotz Mahnung keine Abgabeerklärung ein oder können die Bruttospielerträge mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, so veranlagt die ESBK die Spielbankenabgabe nach pflichtgemässem Ermessen.
 
-gen unter Anwendung des Abgabesatzes der vorangehenden Abgabeperiode. Steht
-der Abgabesatz der vorangehenden Abgabeperiode nicht fest, so wird auf den von
-der ESBK geschätzten Satz für die laufende Abgabeperiode abgestellt.
-2 Die Akontozahlungen sind 30 Tage nach dem Ende des Kalenderquartals fällig.
-3 Sie werden bei der Berechnung der definitiv geschuldeten Abgabe berücksichtigt.
+<sup>3</sup> Die ESBK erhebt für die Veranlagung und die Erhebung der Spielbankenabgabe eine Gebühr.
 
-Überschüsse werden zurückerstattet.
-Art. 124
+<sup>4</sup> Die Abgabe ist 30 Tage nach der Veranlagung fällig.
 
-Veranlagung und Fälligkeit
-(Art. 99 Abs. 1 und 123 BGS)
+###### Art. 125 Zinsen (Art. 123 BGS)
 
-1 Die ESBK veranlagt die Spielbankenabgabe auf der Grundlage der Abrechnungen
+<sup>1</sup> Bei verspäteter Zahlung von Akontozahlungen und Abgaben wird ohne Mahnung ein Verzugszins geschuldet.
 
-und Abgabeerklärungen.
-2 Reicht die Spielbank trotz Mahnung keine Abgabeerklärung ein oder können die
+<sup>2</sup> Auf zu viel bezogenen Akontozahlungen und Abgaben wird ab Fälligkeit der Abgaben ein Rückerstattungszins gewährt.
 
-Bruttospielerträge mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt
-werden, so veranlagt die ESBK die Spielbankenabgabe nach pflichtgemässem
-Ermessen.
-3 Die ESBK erhebt für die Veranlagung und die Erhebung der Spielbankenabgabe
+<sup>3</sup> Die Zinssätze für Verzugs- und Rückerstattungszinsen entsprechen den Sätzen, die das Eidgenössische Finanzdepartement gestützt auf die Artikel 162–164 des Bundesgesetzes vom 14. Dezember 1990[^12] über die direkte Bundessteuer festlegt.
 
-eine Gebühr.
-4 Die Abgabe ist 30 Tage nach der Veranlagung fällig.
+###### Art. 126 Veranlagung und Erhebung der kantonalen Abgabe (Art. 123 Abs. 2 BGS)
 
-Art. 125
+<sup>1</sup> Erhebt die ESBK auf Ersuchen eines Kantons die kantonale Abgabe, so gelten die Bestimmungen zur Veranlagung und Erhebung der Spielbankenabgabe sinngemäss.
 
-Zinsen
-(Art. 123 BGS)
+<sup>2</sup> Die ESBK überweist den erhobenen Betrag direkt dem Kanton.
 
-1 Bei verspäteter Zahlung von Akontozahlungen und Abgaben wird ohne Mahnung
+<sup>3</sup> Der Kanton trägt die Kosten, die der ESBK aus der Veranlagung und Erhebung der Abgabe erwachsen.
 
-ein Verzugszins geschuldet.
-2 Auf zu viel bezogenen Akontozahlungen und Abgaben wird ab Fälligkeit der
+## 3. Abschnitt: Verbuchung und Überweisung der Spielbankenabgabe an die AHV
 
-Abgaben ein Rückerstattungszins gewährt.
-3 Die Zinssätze für Verzugs- und Rückerstattungszinsen entsprechen den Sätzen, die
+###### Art. 127
 
-das Eidgenössische Finanzdepartement gestützt auf die Artikel 162–164 des Bundesgesetzes vom 14. Dezember 199011 über die direkte Bundessteuer festlegt.
+<sup>1</sup> Das während eines Jahrs erhobene Nettosteueraufkommen aus der Spielbankenabgabe wird in der Finanzrechnung des Bundes als zweckgebundene Einnahme zugunsten des AHV-Ausgleichsfonds verbucht.
 
-11
+<sup>2</sup> Das Nettosteueraufkommen bezeichnet den Steuerbetrag abzüglich der Rückerstattungszinse.
 
-SR 642.11
+<sup>3</sup> Der Bund überweist die zweckgebundenen Einnahmen nach Absatz 1 jeweils zu Beginn des übernächsten Jahrs an den AHV-Ausgleichsfonds.
 
-39
+# 10. Kapitel: Schlussbestimmungen
 
-935.511
-Art. 126
-
-Dienstleistungsgewerbe
-
-Veranlagung und Erhebung der kantonalen Abgabe
-(Art. 123 Abs. 2 BGS)
-
-1 Erhebt die ESBK auf Ersuchen eines Kantons die kantonale Abgabe, so gelten die
-
-Bestimmungen zur Veranlagung und Erhebung der Spielbankenabgabe sinngemäss.
-2 Die ESBK überweist den erhobenen Betrag direkt dem Kanton.
-3 Der Kanton trägt die Kosten, die der ESBK aus der Veranlagung und Erhebung der
-
-Abgabe erwachsen.
-
-3. Abschnitt:
-Verbuchung und Überweisung der Spielbankenabgabe an die AHV
-Art. 127
-1 Das während eines Jahrs erhobene Nettosteueraufkommen aus der Spielbankenab-
-
-gabe wird in der Finanzrechnung des Bundes als zweckgebundene Einnahme zugunsten des AHV-Ausgleichsfonds verbucht.
-2 Das Nettosteueraufkommen bezeichnet den Steuerbetrag abzüglich der Rückerstat-
-
-tungszinse.
-3 Der Bund überweist die zweckgebundenen Einnahmen nach Absatz 1 jeweils zu
-
-Beginn des übernächsten Jahrs an den AHV-Ausgleichsfonds.
-
-10. Kapitel: Schlussbestimmungen
-Art. 128
-
-Aufhebung und Änderung anderer Erlasse
+###### Art. 128 Aufhebung und Änderung anderer Erlasse
 
 Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 2 geregelt.
-Art. 129
 
-Altrechtliche Spielsperren
+###### Art. 129 Altrechtliche Spielsperren
 
-Personen, die in Anwendung von Artikel 22 Absatz 1 Buchstaben a und b und
-Absatz 4 des Spielbankengesetzes vom 18. Dezember 199812 (SBG) im Register der
-Spielbanken über die Spielsperren nach Artikel 22 Absatz 5 SBG eingetragen sind,
-werden in das Register der gesperrten Personen nach Artikel 82 BGS eingetragen.
-Art. 130
+Personen, die in Anwendung von Artikel 22 Absatz 1 Buchstaben a und b und Absatz 4 des Spielbankengesetzes vom 18. Dezember 1998[^13] (SBG) im Register der Spielbanken über die Spielsperren nach Artikel 22 Absatz 5 SBG eingetragen sind, werden in das Register der gesperrten Personen nach Artikel 82 BGS eingetragen.
 
-Altrechtlich qualifizierte Geschicklichkeitsspielautomaten
+###### Art. 130 Altrechtlich qualifizierte Geschicklichkeitsspielautomaten
 
-Geschicklichkeitsspielautomaten, die gestützt auf das SBG13 von der ESBK rechtskräftig als solche qualifiziert worden sind, gelten als automatisiert durchgeführte
-Geschicklichkeitsspiele nach dem BGS.
-12
-13
+Geschicklichkeitsspielautomaten, die gestützt auf das SBG[^14] von der ESBK rechtskräftig als solche qualifiziert worden sind, gelten als automatisiert durchgeführte Geschicklichkeitsspiele nach dem BGS.
 
-40
+###### Art. 131 Inkrafttreten
 
-[AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15. AS 2018 5103 Anhang
-Ziff. I 2]
-[AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15. AS 2018 5103 Anhang
-Ziff. I 2]
+<sup>1</sup>
 
-Geldspielverordnung
+Diese Verordnung tritt unter Vorbehalt von Absatz 2 mit folgenden Ausnahmen am 1. Januar 2019 in Kraft:
 
-Art. 131
+- a. Die Artikel 92–95 treten am 1. Juli 2019 in Kraft.
+- b. Die Artikel 41*a* und 41*c* von Anhang 2 Ziffer II 3 treten gleichzeitig mit den Artikeln 11 Absatz 1, 16 Absatz 2<sup>bis</sup> Buchstabe a<sup>bis</sup>, 20*a*, 38 Absatz 3 und 64 Absatz 1 Buchstabe d der Änderung vom 28. September 2018[^15] des Verrechnungssteuergesetzes vom 13. Oktober 1965[^16] in Kraft.
 
-935.511
-
-Inkrafttreten
-
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 mit folgenden Ausnahmen
-
-am 1. Januar 2019 in Kraft:
-a.
-
-Die Artikel 92–95 treten am 1. Juli 2019 in Kraft.
-
-b.
-
-Die Artikel 41a und 41c von Anhang 2 Ziffer II 3 treten gleichzeitig mit den
-Artikeln 11 Absatz 1, 16 Absatz 2bis Buchstabe abis, 20a, 38 Absatz 3 und 64
-Absatz 1 Buchstabe d der Änderung vom 28. September 201814 des Verrechnungssteuergesetzes vom 13. Oktober 196515 in Kraft.
-
-2 Erfolgt die Erwahrung der Ergebnisse der Volksabstimmung vom 10. Juni 2018
-
-erst nach dem 24. Dezember 2018, so tritt diese Verordnung mit folgenden Ausnahmen am 1. Januar 2020 in Kraft: Die Artikel 41a und 41c von Anhang 2 Ziffer II
-3 treten gleichzeitig mit den Artikeln 11 Absatz 1, 16 Absatz 2bis Buchstabe abis, 20a,
-38 Absatz 3 und 64 Absatz 1 Buchstabe d der Änderung des Verrechnungssteuergesetzes vom 28. September 2018 in Kraft.
-
-14
-15
-
-BBl 2018 6047
-SR 642.21
-
-41
-
-935.511
-
-Dienstleistungsgewerbe
+<sup>2</sup> Erfolgt die Erwahrung der Ergebnisse der Volksabstimmung vom 10. Juni 2018 erst nach dem 24. Dezember 2018, so tritt diese Verordnung mit folgenden Ausnahmen am 1. Januar 2020 in Kraft: Die Artikel 41*a* und 41*c* von Anhang 2 Ziffer II 3 treten gleichzeitig mit den Artikeln 11 Absatz 1, 16 Absatz 2<sup>bis</sup> Buchstabe a<sup>bis</sup>, 20*a*, 38 Absatz 3 und 64 Absatz 1 Buchstabe d der Änderung des Verrechnungssteuergesetzes vom 28. September 2018 in Kraft.
 
 Anhang 1
+
 (Art. 116)
 
-Ermässigung des Abgabesatzes wegen Verwendung
-des Ertrags für öffentliche Interessen der Region
-Verhältnis des investierten Betrags
-für Projekte im öffentlichen Interesse
-der Region zum Nettospielertrag
+# Ermässigung des Abgabesatzes wegen Verwendung des Ertrags für öffentliche Interessen der Region
 
-Reduktion des Abgabesatzes
+| Verhältnis des investierten Betrags für Projekte im öffentlichen Interesse der Region zum Nettospielertrag | Reduktion des Abgabesatzes |
+|---|---|
+| < 1/8 | 0 % |
+| < 2/8 | 5 % |
+| < 3/8 | 10 % |
+| < 4/8 | 15 % |
+| < 5/8 | 20 % |
+| ab 5/8 | 25 % |
 
-< 1/8
-< 2/8
-< 3/8
-< 4/8
-< 5/8
-ab 5/8
-
-0%
-5%
-10 %
-15 %
-20 %
-25 %
-
-42
-
-Geldspielverordnung
-
-935.511
 Anhang 2
+
 (Art. 128)
 
-Aufhebung und Änderung anderer Erlasse
+# Aufhebung und Änderung anderer Erlasse
+
 I
+
 Die folgenden Erlasse werden aufgehoben:
-1.
 
-Verordnung vom 27. Mai 192416 zum Bundesgesetz betreffend die Lotterien
-und die gewerbsmässigen Wetten;
-
-2.
-
-Spielbankenverordnung vom 24. September 200417.
+- 1. Verordnung vom 27. Mai 1924[^17] zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten;
+- 2. Spielbankenverordnung vom 24. September 2004[^18].
 
 II
+
 Die nachstehenden Erlasse werden wie folgt geändert:
-…18
 
-16
-17
-18
+…[^19]
 
-[BS 10 267; AS 1948 1173 Art. 1, 1997 2779 Ziff. II 63, 2006 4705 Ziff. II 105,
-2007 4477 Ziff. IV 79, 2011 4913 Art. 4]
-[AS 2004 4395, 2007 3989 Anhang Ziff. II 9 4477 Ziff. IV 80, 2009 5037, 2010 5545,
-2015 4019 Anhang Ziff. 4, 2017 27]
-Die Änderungen können unter AS 2018 5155 konsultiert werden.
-
-43
-
-935.511
-
-44
-
-Dienstleistungsgewerbe
+[^1]: SR 935.51
+[^2]: SR 946.231
+[^3]: SR 946.231
+[^4]: www.fer.ch, vgl. die V vom 21. November 2012 über die anerkannten Standards zur Rechnungslegung (SR 221.432).
+[^5]: SR 946.512
+[^6]: SR 235.1
+[^7]: SR 415.0
+[^8]: Ausdruck gemäss Anhang Ziff. 1 der V vom 18. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 6183). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^9]: SR 152.1
+[^10]: SR 172.041.1
+[^11]: SR 0.415.4
+[^12]: SR 642.11
+[^13]: [AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15. AS 2018 5103 Anhang Ziff. I 2]
+[^14]: [AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15. AS 2018 5103 Anhang Ziff. I 2]
+[^15]: BBl 2018 6047
+[^16]: SR 642.21
+[^17]: [BS 10 267; AS 1948 1173 Art. 1, 1997 2779 Ziff. II 63, 2006 4705 Ziff. II 105, 2007 4477 Ziff. IV 79, 2011 4913 Art. 4]
+[^18]: [AS 2004 4395, 2007 3989 Anhang Ziff. II 9 4477 Ziff. IV 80, 2009 5037, 2010 5545, 2015 4019 Anhang Ziff. 4, 2017 27]
+[^19]: Die Änderungen können unter AS 2018 5155 konsultiert werden.
