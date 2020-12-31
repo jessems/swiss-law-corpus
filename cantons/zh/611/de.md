@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2018-03-01"
-source: "https://zh.odat.ch/cc/611-100.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/611-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,7 +42,7 @@ beschliesst:
 - b. Festlegung der zu erbringenden Leistungen,
 - c. Verbindung von Leistungen und finanziellen Mitteln,
 - d. Globalbudgetierung,
-- e. Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
+- e. Übereinstimmung von Aufgaben, Kompetenzenund Verantwortung.
 
 ###### § 3[^3] b. Verursacherprinzip
 
@@ -548,27 +548,9 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 
 <sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^13]
 
-# F. Lotteriefonds und Sportfonds[^14]
+§§ 61 und 62.[^14]
 
-###### § 61[^14] Lotteriefonds
-
-<sup>1</sup> Der Kanton führt einen Lotteriefonds.
-
-<sup>2</sup> Der Fonds wird aus Erträgen der Genossenschaft Interkantonale Landeslotterie gespiesen.
-
-<sup>3</sup> Der Regierungsrat entscheidet über Ausgaben bis 500 000 Franken pro Vorhaben und insgesamt bis 20 Millionen Franken pro Jahr.
-
-<sup>4</sup> Der Kantonsrat entscheidet über Ausgaben von mehr als 500 000 Franken pro Vorhaben abschliessend.
-
-###### § 62[^3] Sportfonds
-
-<sup>1</sup> Der Kanton führt einen Sportfonds.
-
-<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.[^15]
-
-<sup>3</sup> Die Mittel werden vom Regierungsrat für die Förderung des Jugend-, Breiten- und Amateursports verwendet.
-
-# G. Schlussbestimmungen[^16]
+# F.[^15] Schlussbestimmungen[^16]
 
 ###### § 63[^3] Aufhebung bisherigen Rechts
 
@@ -622,8 +604,8 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^11]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
 [^12]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
 [^13]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-[^14]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-[^15]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
+[^14]: Aufgehoben durch Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
+[^15]: Fassung gemäss Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
 [^16]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
 [^17]: LS 131.1.
 [^18]: Text siehe OS 62, 354.
@@ -634,3 +616,5 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^23]: LS 211.1.
 [^24]: LS 614.
 [^25]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
+[^26]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^27]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
