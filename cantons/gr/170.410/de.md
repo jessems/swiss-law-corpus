@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191200/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.410
 
 Personalverordnung (PV)
-Vom 12. Dezember 2006 (Stand 1. Oktober 2020)
+Vom 12. Dezember 2006 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und auf das Gesetz über das
 Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden (Personalgesetz,
@@ -1396,7 +1396,8 @@ a)
 drei Tage für ihre Heirat;
 b)
 einen Tag für die Heirat eigener Kinder, Geschwister und Eltern;
-c) * fünf Tage für die Geburt eigener Kinder oder für die Adoption;
+c) * zehn Tage innerhalb von sechs Monaten für die Geburt eigener Kinder;
+c)bis * fünf Tage für die Adoption;
 d)
 drei Tage beim Hinschied von Ehegatten, von eigenen Kindern, Eltern und
 Geschwistern;
@@ -1421,7 +1422,6 @@ höchstens fünf Tage für die Leiterausbildung in J+S, bei den Jungschützen
 und bei anderen Jugendorganisationen. Bei der Teilnahme als Kursleiterin
 oder -leiter in diesen Organisationen wird für die Hälfte der ausfallenden
 Arbeitszeit ein bezahlter Urlaub gewährt, pro Kurs jedoch höchstens zweieinhalb Tage;
-
 1)
 2)
 
@@ -2427,6 +2427,8 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
+24.11.2020
+24.11.2020
 
 30
 
@@ -2444,6 +2446,8 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.10.2020
+01.01.2021
+01.01.2021
 
 Element
 Art. 61 Abs. 2, e)
@@ -2459,6 +2463,8 @@ Art. 25 Abs. 1
 Art. 33 Abs. 3
 Art. 33 Abs. 4
 Art. 35a
+Art. 56 Abs. 1, c)
+Art. 56 Abs. 1, c)bis
 
 Änderung
 aufgehoben
@@ -2473,6 +2479,8 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -2489,6 +2497,8 @@ AGS Fundstelle
 2020-040
 2020-040
 2020-040
+2020-055
+2020-055
 
 170.410
 
@@ -2811,6 +2821,8 @@ Art. 47 Abs. 3
 Art. 48 Abs. 1
 Art. 54a
 Art. 56 Abs. 1, c)
+Art. 56 Abs. 1, c)
+Art. 56 Abs. 1, c)bis
 Art. 56 Abs. 2
 Art. 56 Abs. 2, j)
 Art. 56 Abs. 2, k)
@@ -2818,8 +2830,6 @@ Art. 56 Abs. 4
 Art. 57 Abs. 1bis
 Art. 57a
 Art. 60a
-Art. 60b
-Art. 60c
 
 32
 
@@ -2987,14 +2997,14 @@ eingefügt
 20.12.2016
 20.12.2016
 20.12.2016
+24.11.2020
+24.11.2020
 11.11.2014
 11.11.2014
 11.11.2014
 11.11.2014
 20.12.2016
 28.10.2008
-20.12.2016
-20.12.2016
 20.12.2016
 
 01.01.2011
@@ -3005,14 +3015,14 @@ eingefügt
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2021
+01.01.2021
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2017
 01.01.2009
-01.01.2017
-01.01.2017
 01.01.2017
 
 totalrevidiert
@@ -3024,14 +3034,14 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
 
 2016-032
 2016-032
@@ -3039,17 +3049,19 @@ eingefügt
 2016-032
 2016-032
 2016-032
+2020-055
+2020-055
 2014-027
 2014-027
 2014-027
 2014-027
-2016-032
-2016-032
 2016-032
 2016-032
 
 170.410
 Element
+Art. 60b
+Art. 60c
 Art. 61
 Art. 61 Abs. 1
 Art. 61 Abs. 2
@@ -3082,6 +3094,8 @@ Beschluss
 20.12.2016
 20.12.2016
 20.12.2016
+20.12.2016
+20.12.2016
 
 Inkrafttreten
 01.01.2017
@@ -3099,8 +3113,12 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -3118,6 +3136,8 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2016-032
+2016-032
 2016-032
 2016-032
 2016-032

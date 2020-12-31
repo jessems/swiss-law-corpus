@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "it"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191200/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192721/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.410
 
 Ordinanza sul personale (OCPers)
-del 12 dicembre 2006 (stato 1 ottobre 2020)
+del 12 dicembre 2006 (stato 1 gennaio 2021)
 
 emanata dal Governo il 12 dicembre 2006
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e la legge sul rapporto di lavoro
@@ -1411,7 +1411,8 @@ a)
 tre giorni per il proprio matrimonio;
 b)
 un giorno per il matrimonio di propri figli, fratelli, sorelle e genitori;
-c) * cinque giorni per la nascita di propri figli o per l'adozione;
+c) * dieci giorni entro sei mesi per la nascita di figli propri;
+c)bis * cinque giorni per l'adozione;
 d)
 tre giorni in caso di decesso del coniuge, di propri figli, genitori, fratelli e sorelle;
 e)
@@ -1456,7 +1457,7 @@ CSC 170.400
 
 170.410
 k) * il tempo necessario all'allattamento o al tiraggio del latte per i propri figli nel
-primo anno di vita, al massimo tuttavia il tempo concesso dall'articolo 60 capoverso 2 dell'ordinanza federale 1 concernente la legge sul lavoro 3).
+primo anno di vita, al massimo tuttavia il tempo concesso dall'articolo 60 capoverso 2 dell'ordinanza federale 1 concernente la legge sul lavoro 1).
 3
 Le disposizioni dei capoversi 1 e 2 fanno per analogia stato anche per i collaboratori in unione domestica registrata e per i collaboratori in convivenza di fatto.
 4
@@ -1494,7 +1495,7 @@ Obblighi generali di servizio
 1
 I collaboratori adempiono personalmente, in modo mirato, coscienzioso e con iniziativa propria ai compiti loro assegnati.
 
-3)
+1)
 2)
 3)
 
@@ -2452,6 +2453,8 @@ Decisione
 22.09.2020
 22.09.2020
 22.09.2020
+24.11.2020
+24.11.2020
 
 30
 
@@ -2472,6 +2475,8 @@ Entrata in vigore
 01.10.2020
 01.10.2020
 01.10.2020
+01.01.2021
+01.01.2021
 
 Elemento
 Art. 61 cpv. 2, b)
@@ -2490,6 +2495,8 @@ Art. 25 cpv. 1
 Art. 33 cpv. 3
 Art. 33 cpv. 4
 Art. 35a
+Art. 56 cpv. 1, c)
+Art. 56 cpv. 1, c)bis
 
 Cambiamento
 abrogazione
@@ -2507,6 +2514,8 @@ introduzione
 modifica
 abrogazione
 abrogazione
+introduzione
+modifica
 introduzione
 
 Rimando AGS
@@ -2526,6 +2535,8 @@ Rimando AGS
 2020-040
 2020-040
 2020-040
+2020-055
+2020-055
 
 170.410
 
@@ -2864,6 +2875,8 @@ Art. 47 cpv. 3
 Art. 48 cpv. 1
 Art. 54a
 Art. 56 cpv. 1, c)
+Art. 56 cpv. 1, c)
+Art. 56 cpv. 1, c)bis
 Art. 56 cpv. 2
 Art. 56 cpv. 2, j)
 Art. 56 cpv. 2, k)
@@ -2871,8 +2884,6 @@ Art. 56 cpv. 4
 Art. 57 cpv. 1bis
 Art. 57a
 Art. 60a
-Art. 60b
-Art. 60c
 
 32
 
@@ -3040,14 +3051,14 @@ introduzione
 20.12.2016
 20.12.2016
 20.12.2016
+24.11.2020
+24.11.2020
 11.11.2014
 11.11.2014
 11.11.2014
 11.11.2014
 20.12.2016
 28.10.2008
-20.12.2016
-20.12.2016
 20.12.2016
 
 01.01.2011
@@ -3058,14 +3069,14 @@ introduzione
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2021
+01.01.2021
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2017
 01.01.2009
-01.01.2017
-01.01.2017
 01.01.2017
 
 revisione totale
@@ -3077,14 +3088,14 @@ modifica
 introduzione
 modifica
 modifica
+introduzione
+modifica
 modifica
 introduzione
 abrogazione
 introduzione
 introduzione
 introduzione
-introduzione
-introduzione
 
 2016-032
 2016-032
@@ -3092,17 +3103,19 @@ introduzione
 2016-032
 2016-032
 2016-032
+2020-055
+2020-055
 2014-027
 2014-027
 2014-027
 2014-027
-2016-032
-2016-032
 2016-032
 2016-032
 
 170.410
 Elemento
+Art. 60b
+Art. 60c
 Art. 61
 Art. 61 cpv. 1
 Art. 61 cpv. 2
@@ -3135,6 +3148,8 @@ Decisione
 20.12.2016
 20.12.2016
 20.12.2016
+20.12.2016
+20.12.2016
 
 Entrata in vigore
 01.01.2017
@@ -3152,8 +3167,12 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
 
 Cambiamento
+introduzione
+introduzione
 modifica titolo
 modifica
 modifica
@@ -3171,6 +3190,8 @@ introduzione
 introduzione
 
 Rimando AGS
+2016-032
+2016-032
 2016-032
 2016-032
 2016-032
