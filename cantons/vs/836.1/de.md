@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/223546/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ausführungsgesetz zum Bundesgesetz über
 die Familienzulagen
 (AGFamZG)
-vom 11.09.2008 (Stand 01.01.2020)
+vom 11.09.2008 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 3 und 42 Absatz 2 der Kantonsverfassung;
@@ -518,7 +518,8 @@ Der Beitrag an den Familienfonds wird zusätzlich zu den Beiträgen von
 Absatz 2 erhoben.
 7
 
-Die Kassen sind befugt, bei den Arbeitgebern zusätzlich den Ausbildungsbeitrag für den kantonalen Berufsbildungsfonds zu erheben.
+Die Kassen sind befugt, bei den Arbeitgebern und den Arbeitnehmern zusätzlich den Ausbildungsbeitrag für den Kantonalen Berufsbildungsfonds zu
+erheben. *
 8
 
 Die Familienzulagekassen können zugunsten ihrer Berufsverbände weitere Beiträge erheben.
@@ -1450,6 +1451,14 @@ Art. 46 Abs. 2
 
 geändert
 
+13.03.2020
+
+01.01.2021
+
+Art. 25 Abs. 8
+
+geändert
+
 Quelle Publikation
 RO/AGS 2018-062,
 2018-063
@@ -1463,6 +1472,8 @@ RO/AGS 2020-065,
 2020-066
 RO/AGS 2020-065,
 2020-066
+RO/AGS 2020-101,
+2020-102
 
 23
 
@@ -1583,36 +1594,44 @@ Art. 21 Abs. 3, b)
 Art. 21 Abs. 3, c)
 Art. 21 Abs. 3, d)
 Art. 21 Abs. 4
+Art. 25 Abs. 8
+
+06.05.2010
+06.05.2010
+06.05.2010
+06.05.2010
+06.05.2010
+06.05.2010
+06.05.2010
+06.05.2010
+13.03.2020
+
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2021
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
 Art. 30
 
-06.05.2010
-06.05.2010
-06.05.2010
-06.05.2010
-06.05.2010
-06.05.2010
-06.05.2010
-06.05.2010
 13.09.2012
 
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2013
 
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 totalrevidiert
 
 Art. 31
@@ -1671,14 +1690,6 @@ Art. 45a
 
 eingefügt
 
-Art. 45b
-
-15.06.2018
-
-01.01.2019
-
-eingefügt
-
 Art. 9 Abs. 1
 
 24
@@ -1720,6 +1731,8 @@ BO/Abl. 27/2010
 BO/Abl. 27/2010
 BO/Abl. 27/2010
 BO/Abl. 27/2010
+RO/AGS 2020-101,
+2020-102
 BO/Abl. 39/2012,
 3/2013
 BO/Abl. 39/2012,
@@ -1728,8 +1741,6 @@ BO/Abl. 39/2012,
 3/2013
 BO/Abl. 39/2012,
 3/2013
-RO/AGS 2018-062,
-2018-063
 RO/AGS 2018-062,
 2018-063
 RO/AGS 2018-062,
@@ -1741,15 +1752,23 @@ RO/AGS 2018-062,
 
 836.1
 Element
-Art. 46 Abs. 1, a)
+Art. 45b
 
 Beschluss
-13.09.2012
+15.06.2018
 
 Inkrafttreten
-01.01.2013
+01.01.2019
 
 Änderung
+eingefügt
+
+Art. 46 Abs. 1, a)
+
+13.09.2012
+
+01.01.2013
+
 geändert
 
 Art. 46 Abs. 1, b)
@@ -1793,6 +1812,8 @@ Art. 55 Abs. 3
 eingefügt
 
 Quelle Publikation
+RO/AGS 2018-062,
+2018-063
 BO/Abl. 39/2012,
 3/2013
 BO/Abl. 39/2012,

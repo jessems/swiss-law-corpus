@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/223546/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193056/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 d'application de la loi fédérale sur les
 allocations familiales
 (LALAFam)
-du 11.09.2008 (état 01.01.2020)
+du 11.09.2008 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 3 et 42 alinéa 2 de la Constitution cantonale;
@@ -529,8 +529,8 @@ La contribution au Fonds pour la famille est prélevée en plus des contribution
 7
 
 Les caisses sont habilitées à encaisser en sus la contribution de formation
-à prélever auprès des employeurs pour le Fonds cantonal en faveur de la
-formation professionnelle.
+à prélever auprès des employeurs et des employés pour le Fonds cantonal
+en faveur de la formation professionnelle. *
 8
 
 Les caisses d'allocations familiales peuvent encaisser d'autres contributions pour leurs associations professionnelles.
@@ -1493,6 +1493,14 @@ Art. 46 al. 2
 
 modifié
 
+13.03.2020
+
+01.01.2021
+
+Art. 25 al. 8
+
+modifié
+
 RO/AGS 2018-062,
 2018-063
 RO/AGS 2018-062,
@@ -1507,6 +1515,8 @@ RO/AGS 2020-065,
 2020-066
 RO/AGS 2020-065,
 2020-066
+RO/AGS 2020-101,
+2020-102
 
 23
 
@@ -1625,26 +1635,42 @@ Art. 21 al. 3, b)
 Art. 21 al. 3, c)
 Art. 21 al. 3, d)
 Art. 21 al. 4
+Art. 25 al. 8
+
+06.05.2010
+06.05.2010
+06.05.2010
+06.05.2010
+06.05.2010
+06.05.2010
+06.05.2010
+06.05.2010
+13.03.2020
+
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2021
+
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+
 Art. 30
 
-06.05.2010
-06.05.2010
-06.05.2010
-06.05.2010
-06.05.2010
-06.05.2010
-06.05.2010
-06.05.2010
 13.09.2012
 
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2013
 
 Art. 31
@@ -1659,14 +1685,6 @@ Art. 31a
 
 01.01.2013
 
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
 révisé
 totalement
 révisé
@@ -1705,14 +1723,6 @@ Art. 45 al. 1
 
 modifié
 
-Art. 45a
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
 RO/AGS 2009 f 34, 308
 | d 36, 324
 BO/Abl. 39/2012,
@@ -1747,6 +1757,8 @@ BO/Abl. 27/2010
 BO/Abl. 27/2010
 BO/Abl. 27/2010
 BO/Abl. 27/2010
+RO/AGS 2020-101,
+2020-102
 BO/Abl. 39/2012,
 3/2013
 BO/Abl. 39/2012,
@@ -1755,8 +1767,6 @@ BO/Abl. 39/2012,
 3/2013
 BO/Abl. 39/2012,
 3/2013
-RO/AGS 2018-062,
-2018-063
 RO/AGS 2018-062,
 2018-063
 RO/AGS 2018-062,
@@ -1793,10 +1803,18 @@ Entrée en
 vigueur
 01.01.2019
 
+Art. 45a
 Art. 45b
-Art. 46 al. 1, a)
 
 introduit
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 46 al. 1, a)
 
 13.09.2012
 
@@ -1844,6 +1862,8 @@ Art. 55 al. 3
 
 introduit
 
+RO/AGS 2018-062,
+2018-063
 RO/AGS 2018-062,
 2018-063
 BO/Abl. 39/2012,
