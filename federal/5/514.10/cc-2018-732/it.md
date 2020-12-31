@@ -4,823 +4,429 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Ordinanza del 21 novembre 2018 sull'equipaggiamento personale dei militari (OEPM)"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-732-20190101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2018-732-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sull’equipaggiamento personale dei militari
-
 514.10
+
+Ordinanza<br>sull’equipaggiamento personale dei militari
 
 (OEPM)
-del 21 novembre 2018 (Stato 1° gennaio 2019)
+
+del 21 novembre 2018 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-visti gli articoli 110 capoversi 3 e 4, 114 capoverso 3 e 150 capoverso 1
-della legge militare del 3 febbraio 19951 (LM);
-visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20022
-sulla protezione della popolazione e sulla protezione civile,
+
+visti gli articoli 110 capoversi 3 e 4, 114 capoverso 3 e 150 capoverso 1<br>della legge militare del 3 febbraio 1995[^1] (LM);<br>visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 2002[^2] <br>sulla protezione della popolazione e sulla protezione civile,
+
 ordina:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
-La presente ordinanza disciplina la consegna, il controllo, la manutenzione, il deposito, l’uso per scopi privati e la riconsegna dell’equipaggiamento personale dei
-militari e dell’equipaggiamento in prestito.
-Art. 2
+La presente ordinanza disciplina la consegna, il controllo, la manutenzione, il deposito, l’uso per scopi privati e la riconsegna dell’equipaggiamento personale dei militari e dell’equipaggiamento in prestito.
 
-Competenza del DDPS
+###### Art. 2 Competenza del DDPS
 
-1 Il Dipartimento federale della difesa, della protezione della popolazione e dello
+<sup>1</sup>
 
-sport (DDPS) disciplina:
-a.
+Il Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) disciplina:
 
-l’acquisto dell’equipaggiamento personale;
+- a. l’acquisto dell’equipaggiamento personale;
+- b. l’equipaggiamento personale dei militari in servizio di promovimento della pace;
+- c. l’equipaggiamento personale dei militari di professione.
 
-b.
+<sup>2</sup>
 
-l’equipaggiamento personale dei militari in servizio di promovimento della
-pace;
+Il DDPS decide in merito alle domande per:
 
-c.
+- a. portare all’estero oggetti d’equipaggiamento;
+- b. indossare l’uniforme all’estero.
 
-l’equipaggiamento personale dei militari di professione.
+###### Art. 3 Entità
 
-2 Il DDPS decide in merito alle domande per:
+<sup>1</sup>
 
-a.
+L’equipaggiamento personale comprende:
 
-portare all’estero oggetti d’equipaggiamento;
+- a. l’armamento;
+- b. il vestiario;
+- c. il pacchettaggio;
+- d. gli oggetti d’equipaggiamento speciali.
 
-b.
+<sup>2</sup> La Base logistica dell’esercito (BLEs) definisce in tabelle d’equipaggiamento l’entità dettagliata dell’equipaggiamento personale secondo i requisiti della funzione.
 
-indossare l’uniforme all’estero.
+# Capitolo 2: Consegna e custodia
 
-Art. 3
+###### Art. 4 Consegna
 
-Entità
+<sup>1</sup> Il primo equipaggiamento personale è consegnato alle reclute conformemente alle tabelle d’equipaggiamento della BLEs.
 
-1 L’equipaggiamento personale comprende:
+<sup>2</sup> In caso di riequipaggiamento, i militari ricevono gratuitamente oggetti d’equipaggiamento tecnicamente ineccepibili.
 
-a.
+<sup>3</sup> Se sussistono seri segni o indizi ai sensi dell’articolo 113 capoverso 1 LM che impediscono la consegna dell’arma personale, il Comando Istruzione esamina i motivi di tale impedimento.
 
-l’armamento;
+<sup>4</sup> La consegna degli oggetti d’equipaggiamento è iscritta nel libretto di servizio.
 
-b.
-
-il vestiario;
-
-RU 2018 4639
-1
-RS 510.10
-2
-RS 520.1
-
-1
-
-514.10
-
-Equipaggiamento militare
-
-c.
-
-il pacchettaggio;
-
-d.
-
-gli oggetti d’equipaggiamento speciali.
-
-2 La
-
-Base logistica dell’esercito (BLEs) definisce in tabelle d’equipaggiamento
-l’entità dettagliata dell’equipaggiamento personale secondo i requisiti della funzione.
-
-Capitolo 2: Consegna e custodia
-Art. 4
-
-Consegna
-
-1 Il primo equipaggiamento personale è consegnato alle reclute conformemente alle
-
-tabelle d’equipaggiamento della BLEs.
-2 In caso di riequipaggiamento, i militari ricevono gratuitamente oggetti d’equipag-
-
-giamento tecnicamente ineccepibili.
-3 Se sussistono seri segni o indizi ai sensi dell’articolo 113 capoverso 1 LM che
-
-impediscono la consegna dell’arma personale, il Comando Istruzione esamina i
-motivi di tale impedimento.
-4 La consegna degli oggetti d’equipaggiamento è iscritta nel libretto di servizio.
-
-Art. 5
-
-Custodia
+###### Art. 5 Custodia
 
 L’equipaggiamento personale deve essere conservato in un luogo sicuro:
-a.
 
-presso il domicilio del militare;
+- a. presso il domicilio del militare;
+- b. in un punto di ristabilimento (deposito).
 
-b.
+# Capitolo 3: Entrata in servizio
 
-in un punto di ristabilimento (deposito).
+###### Art. 6 Stato ed entità in occasione dell’entrata in servizio
 
-Capitolo 3: Entrata in servizio
-Art. 6
+<sup>1</sup> I militari entrano in servizio con l’equipaggiamento personale completo, pulito e idoneo all’impiego.
 
-Stato ed entità in occasione dell’entrata in servizio
+<sup>2</sup>
 
-1 I militari entrano in servizio con l’equipaggiamento personale completo, pulito e
+Prima di entrare in servizio:
 
-idoneo all’impiego.
-2 Prima di entrare in servizio:
+- a. verificano se l’equipaggiamento personale è completo e in buono stato;
+- b. sostituiscono o fanno riparare gli oggetti d’equipaggiamento mancanti o danneggiati; e
+- c. fanno modificare o cambiare i capi d’uniforme che non sono più della misura giusta.
 
-a.
+<sup>3</sup> Gli organi incaricati della chiamata possono designare singoli articoli dell’equipaggiamento personale che non devono essere portati in servizio militare.
 
-verificano se l’equipaggiamento personale è completo e in buono stato;
+<sup>4</sup> Il materiale civile che viene portato in servizio militare deve soddisfare le prescrizioni tecniche della BLEs.
 
-b.
+###### Art. 7 Adattamento
 
-sostituiscono o fanno riparare gli oggetti d’equipaggiamento mancanti o
-danneggiati; e
+<sup>1</sup> L’equipaggiamento personale dei militari trasferiti, nuovamente incorporati o promossi in un’altra Arma o formazione di professionisti, un altro servizio ausiliario o un’altra funzione dev’essere adattato.
 
-c.
+<sup>2</sup> L’adattamento è iscritto nel libretto di servizio.
 
-fanno modificare o cambiare i capi d’uniforme che non sono più della misura giusta.
+# Capitolo 4: Controllo e ispezione
 
-3 Gli organi incaricati della chiamata possono designare singoli articoli dell’equi-
+###### Art. 8 Controllo in servizio
 
-paggiamento personale che non devono essere portati in servizio militare.
+<sup>1</sup> L’equipaggiamento personale dei militari secondo il libretto di servizio è controllato durante il servizio militare.
 
-2
+<sup>2</sup> Il controllo è eseguito dal comandante con personale proprio della truppa.
 
-Equipaggiamento personale dei militari. O
+###### Art. 9 Ispezione delle armi
 
-514.10
+<sup>1</sup>
 
-4 Il materiale civile che viene portato in servizio militare deve soddisfare le prescri-
+L’ispezione delle armi è eseguita dalla truppa:
 
-zioni tecniche della BLEs.
-Art. 7
+- a. in quanto parte dell’istruzione nelle ultime due settimane della scuola reclute, in ogni caso dopo l’ultimo tiro di combattimento;
+- b. nell’ultima settimana del servizio di perfezionamento della truppa.
 
-Adattamento
+<sup>2</sup> L’ispezione è iscritta nel libretto di servizio.
 
-1 L’equipaggiamento
+# Capitolo 5: Manutenzione e riparazione
 
-personale dei militari trasferiti, nuovamente incorporati o
-promossi in un’altra Arma o formazione di professionisti, un altro servizio ausiliario
-o un’altra funzione dev’essere adattato.
+###### Art. 10 Manutenzione
 
-2 L’adattamento è iscritto nel libretto di servizio.
+<sup>1</sup> La manutenzione degli oggetti d’equipaggiamento personali è effettuata a spese della Confederazione. Sono fatti salvi i capoversi 2 e 3.
 
-Capitolo 4: Controllo e ispezione
-Art. 8
+<sup>2</sup> Nel caso di cambi, riparazioni o sostituzioni di oggetti d’equipaggiamento personali imputabili a una grave negligenza o a un atto intenzionale da parte del militare, a carico di quest’ultimo possono essere fatturati al massimo il valore di sostituzione o i costi di manutenzione ai sensi dell’articolo 139 LM.
 
-Controllo in servizio
+<sup>3</sup> Ai militari che restituiscono oggetti d’equipaggiamento personali sporchi possono essere fatturate le spese di pulizia.
 
-1 L’equipaggiamento personale dei militari secondo il libretto di servizio è controlla-
+###### Art. 11 Riparazione di calzature militari
 
-to durante il servizio militare.
-2 Il controllo è eseguito dal comandante con personale proprio della truppa.
+<sup>1</sup> Le riparazioni di calzature militari (calzature d’ordinanza o calzature civili di qualità equivalente) sono eseguite da calzolerie civili. La BLEs gestisce un elenco delle calzolerie civili idonee ad eseguire questo tipo di riparazioni.
 
-Art. 9
+<sup>2</sup> Quando nel luogo di stazionamento della truppa o in un raggio di 20 chilometri da esso non è disponibile alcuna calzoleria di cui al capoverso 1, possono eccezionalmente essere prese in considerazione altre calzolerie in grado di eseguire un lavoro impeccabile.
 
-Ispezione delle armi
+<sup>3</sup> La BLEs definisce le tariffe di riparazione d’intesa con l’associazione svizzera di categoria «Fuss & Schuh».
 
-1 L’ispezione delle armi è eseguita dalla truppa:
+# Capitolo 6: Deposito, ritiro e recupero
 
-a.
+## Sezione 1: Deposito dell’equipaggiamento personale e dell’arma personale
 
-in quanto parte dell’istruzione nelle ultime due settimane della scuola reclute, in ogni caso dopo l’ultimo tiro di combattimento;
+###### Art. 12 Deposito di oggetti d’equipaggiamento senza arma personale
 
-b.
+<sup>1</sup> I militari che desiderano depositare il loro equipaggiamento personale o parti di esso inoltrano una domanda scritta debitamente motivata, allegando il libretto di servizio, al comandante di circondario competente.
 
-nell’ultima settimana del servizio di perfezionamento della truppa.
+<sup>2</sup> Il comandante di circondario decide sulla base delle motivazioni contenute nella domanda se per il deposito viene riscossa una tassa o se è gratuito.
 
-2 L’ispezione è iscritta nel libretto di servizio.
+<sup>3</sup> L’equipaggiamento personale deve essere depositato presso un punto di ristabilimento della BLEs. Viene eseguito un controllo degli oggetti d’equipaggiamento depositati.
 
-Capitolo 5: Manutenzione e riparazione
-Art. 10
+<sup>4</sup> Le spese di viaggio e di trasporto sono a carico del militare.
 
-Manutenzione
+###### Art. 13 Deposito dell’arma personale
 
-1 La manutenzione degli oggetti d’equipaggiamento personali è effettuata a spese
+<sup>1</sup> L’arma personale può essere depositata gratuitamente, senza indicare motivi, presso un punto di ristabilimento.
 
-della Confederazione. Sono fatti salvi i capoversi 2 e 3.
-2 Nel caso di cambi, riparazioni o sostituzioni di oggetti d’equipaggiamento persona-
+<sup>2</sup> Le spese di viaggio e di trasporto sono a carico del militare.
 
-li imputabili a una grave negligenza o a un atto intenzionale da parte del militare, a
-carico di quest’ultimo possono essere fatturati al massimo il valore di sostituzione o
-i costi di manutenzione ai sensi dell’articolo 139 LM.
-3 Ai militari che restituiscono oggetti d’equipaggiamento personali sporchi possono
+###### Art. 14 Deposito in caso di cambiamento di domicilio
 
-essere fatturate le spese di pulizia.
+Se i depositanti cambiano domicilio, il comandante di circondario competente per il loro nuovo luogo di domicilio fa verificare se i motivi per una partecipazione ai costi sono mutati.
 
-3
+###### Art. 15 Domicilio all’estero in prossimità del confine svizzero
 
-514.10
-Art. 11
+<sup>1</sup> I militari che abitano all’estero in prossimità del confine svizzero e non fruiscono di un congedo per l’estero, devono depositare il loro equipaggiamento personale presso un punto di ristabilimento stabilito dalla BLEs.
 
-Equipaggiamento militare
+<sup>2</sup> La BLEs definisce quali oggetti d’equipaggiamento non devono essere depositati.
 
-Riparazione di calzature militari
+## Sezione 2: Ritiro dell’equipaggiamento personale nonché ritiro e deposito cautelativi dell’arma personale
 
-1 Le riparazioni di calzature militari (calzature d’ordinanza o calzature civili di
+###### Art. 16 Ritiro e deposito dell’equipaggiamento personale in caso di trascuratezza o uso illecito
 
-qualità equivalente) sono eseguite da calzolerie civili. La BLEs gestisce un elenco
-delle calzolerie civili idonee ad eseguire questo tipo di riparazioni.
-2 Quando nel luogo di stazionamento della truppa o in un raggio di 20 chilometri da
-esso non è disponibile alcuna calzoleria di cui al capoverso 1, possono eccezionalmente essere prese in considerazione altre calzolerie in grado di eseguire un lavoro
-impeccabile.
-3 La BLEs definisce le tariffe di riparazione d’intesa con l’associazione svizzera di
+<sup>1</sup> I militari che trascurano o usano in modo illecito l’equipaggiamento personale o parti di esso devono essere notificati al comandante di circondario competente per il luogo di domicilio del colpevole.
 
-categoria «Fuss & Schuh».
+<sup>2</sup> Dopo aver esaminato i fatti, il comandante di circondario ordina, se del caso, il ritiro dell’equipaggiamento personale e il suo deposito.
 
-Capitolo 6: Deposito, ritiro e recupero
-Sezione 1:
-Deposito dell’equipaggiamento personale e dell’arma personale
-Art. 12
+<sup>3</sup> Almeno ogni tre anni la BLEs fa verificare dal comandante di circondario competente se le condizioni per il ritiro sono ancora valide.
 
-Deposito di oggetti d’equipaggiamento senza arma personale
+<sup>4</sup> Il Comando Istruzione decide in merito al ritiro definitivo o alla riconsegna dell’arma personale in caso di trascuratezza o uso illecito.
 
-1 I militari che desiderano depositare il loro equipaggiamento personale o parti di
+<sup>5</sup> Il deposito in caso di trascuratezza o uso illecito avviene a pagamento.
 
-esso inoltrano una domanda scritta debitamente motivata, allegando il libretto di
-servizio, al comandante di circondario competente.
-2 Il comandante di circondario decide sulla base delle motivazioni contenute nella
-domanda se per il deposito viene riscossa una tassa o se è gratuito.
-3 L’equipaggiamento personale deve essere depositato presso un punto di ristabili-
+###### Art. 17 Ritiro cautelativo dell’arma personale
 
-mento della BLEs. Viene eseguito un controllo degli oggetti d’equipaggiamento
-depositati.
-4 Le spese di viaggio e di trasporto sono a carico del militare.
+<sup>1</sup> Se sussistono seri segni o indizi di un impiego pericoloso o abusivo dell’arma personale secondo l’articolo 113 capoverso 1 LM, il comandante di circondario ordina il ritiro cautelativo dell’arma personale. Egli può incaricare il corpo di polizia cantonale di ritirare, alla sua attenzione, l’arma personale.
 
-Art. 13
+<sup>2</sup> Se le autorità della Confederazione, dei Cantoni e dei Comuni nonché i medici o gli psicologi curanti o incaricati di una perizia vengono a conoscenza di segni o indizi giusta il capoverso 1, possono informarne il Comando Istruzione o il Servizio medico militare. I militari possono comunicare le pertinenti informazioni al loro comandante. In casi giustificati, quest’ultimo avvia immediatamente i provvedimenti necessari.
 
-Deposito dell’arma personale
+<sup>3</sup> Se viene a conoscenza di segni o indizi giusta il capoverso 1, il Comando Istruzione deve incaricare il comandante di circondario del ritiro cautelativo dell’arma personale. Deve indicare per scritto i motivi dell’incarico.
 
-1 L’arma
+<sup>4</sup> Se l’arma personale è stata ritirata a titolo cautelativo, l’organo che ha proceduto al ritiro la consegna senza indugio a un punto di ristabilimento.
 
-personale può essere depositata gratuitamente, senza indicare motivi,
-presso un punto di ristabilimento.
+<sup>5</sup>
 
-2 Le spese di viaggio e di trasporto sono a carico del militare.
+L’organo che ha proceduto al ritiro informa senza indugio in merito al ritiro:
 
-Art. 14
+- a. il comandante di circondario; e
+- b. il Comando Istruzione.
 
-Deposito in caso di cambiamento di domicilio
+<sup>6</sup> Il Comando Istruzione decide in merito al ritiro definitivo o alla riconsegna dell’arma personale.
 
-Se i depositanti cambiano domicilio, il comandante di circondario competente per il
-loro nuovo luogo di domicilio fa verificare se i motivi per una partecipazione ai costi
-sono mutati.
+<sup>7</sup> Per il ritiro cautelativo non è riscossa alcuna tassa.
 
-4
+###### Art. 18 Deposito cautelativo dell’arma personale
 
-Equipaggiamento personale dei militari. O
+<sup>1</sup> Indicando i motivi, terzi che hanno accesso all’arma personale possono, in caso di segni o indizi giusta l’articolo 17 capoverso 1, consegnarla alla BLEs oppure alla polizia in vista del deposito cautelativo.
 
-Art. 15
+<sup>2</sup> Se l’arma personale è stata depositata a titolo cautelativo, l’organo ricevente rileva l’identità della persona che consegna l’arma e si fa confermare per scritto i motivi del deposito dell’arma. Se l’arma è stata depositata presso la polizia, essa la consegna senza indugio a un punto di ristabilimento della BLEs.
 
-514.10
+<sup>3</sup>
 
-Domicilio all’estero in prossimità del confine svizzero
+L’organo ricevente informa senza indugio in merito al deposito:
 
-1 I militari che abitano all’estero in prossimità del confine svizzero e non fruiscono
+- a. il militare interessato;
+- b. il comandante di circondario; e
+- c. il Comando Istruzione.
 
-di un congedo per l’estero, devono depositare il loro equipaggiamento personale
-presso un punto di ristabilimento stabilito dalla BLEs.
-2 La BLEs definisce quali oggetti d’equipaggiamento non devono essere depositati.
+<sup>4</sup> Per il deposito cautelativo non è riscossa alcuna tassa.
 
-Sezione 2:
-Ritiro dell’equipaggiamento personale nonché ritiro e deposito
-cautelativi dell’arma personale
-Art. 16
+<sup>5</sup> Il Comando Istruzione decide in merito al ritiro definitivo o alla riconsegna dell’arma personale.
 
-Ritiro e deposito dell’equipaggiamento personale in caso
-di trascuratezza o uso illecito
+## Sezione 3: Recupero dell’equipaggiamento personale depositato
 
-1 I militari che trascurano o usano in modo illecito l’equipaggiamento personale o
-parti di esso devono essere notificati al comandante di circondario competente per il
-luogo di domicilio del colpevole.
-2 Dopo aver esaminato i fatti, il comandante di circondario ordina, se del caso, il
+###### Art. 19
 
-ritiro dell’equipaggiamento personale e il suo deposito.
-3 Almeno ogni tre anni la BLEs fa verificare dal comandante di circondario compe-
+Il militare è responsabile del recupero tempestivo dell’equipaggiamento personale depositato in vista dell’adempimento degli obblighi fuori del servizio o prima dell’entrata in servizio per un servizio militare.
 
-tente se le condizioni per il ritiro sono ancora valide.
-4 Il
+# Capitolo 7: Uso per scopi privati
 
-Comando Istruzione decide in merito al ritiro definitivo o alla riconsegna
-dell’arma personale in caso di trascuratezza o uso illecito.
-
-5 Il deposito in caso di trascuratezza o uso illecito avviene a pagamento.
-
-Art. 17
-
-Ritiro cautelativo dell’arma personale
-
-1 Se sussistono seri segni o indizi di un impiego pericoloso o abusivo dell’arma
-
-personale secondo l’articolo 113 capoverso 1 LM, il comandante di circondario
-ordina il ritiro cautelativo dell’arma personale. Egli può incaricare il corpo di polizia
-cantonale di ritirare, alla sua attenzione, l’arma personale.
-2 Se le autorità della Confederazione, dei Cantoni e dei Comuni nonché i medici o
-
-gli psicologi curanti o incaricati di una perizia vengono a conoscenza di segni o
-indizi giusta il capoverso 1, possono informarne il Comando Istruzione o il Servizio
-medico militare. I militari possono comunicare le pertinenti informazioni al loro
-comandante. In casi giustificati, quest’ultimo avvia immediatamente i provvedimenti
-necessari.
-3 Se viene a conoscenza di segni o indizi giusta il capoverso 1, il Comando Istruzio-
-
-ne deve incaricare il comandante di circondario del ritiro cautelativo dell’arma
-personale. Deve indicare per scritto i motivi dell’incarico.
-4 Se l’arma personale è stata ritirata a titolo cautelativo, l’organo che ha proceduto al
-
-ritiro la consegna senza indugio a un punto di ristabilimento.
-
-5
-
-514.10
-
-Equipaggiamento militare
-
-5 L’organo che ha proceduto al ritiro informa senza indugio in merito al ritiro:
-
-a.
-
-il comandante di circondario; e
-
-b.
-
-il Comando Istruzione.
-
-6 Il
-
-Comando Istruzione decide in merito al ritiro definitivo o alla riconsegna
-dell’arma personale.
-
-7 Per il ritiro cautelativo non è riscossa alcuna tassa.
-
-Art. 18
-
-Deposito cautelativo dell’arma personale
-
-1 Indicando i motivi, terzi che hanno accesso all’arma personale possono, in caso di
-
-segni o indizi giusta l’articolo 17 capoverso 1, consegnarla alla BLEs oppure alla
-polizia in vista del deposito cautelativo.
-2 Se l’arma personale è stata depositata a titolo cautelativo, l’organo ricevente rileva
-
-l’identità della persona che consegna l’arma e si fa confermare per scritto i motivi
-del deposito dell’arma. Se l’arma è stata depositata presso la polizia, essa la consegna senza indugio a un punto di ristabilimento della BLEs.
-3 L’organo ricevente informa senza indugio in merito al deposito:
-
-a.
-
-il militare interessato;
-
-b.
-
-il comandante di circondario; e
-
-c.
-
-il Comando Istruzione.
-
-4 Per il deposito cautelativo non è riscossa alcuna tassa.
-5 Il
-
-Comando Istruzione decide in merito al ritiro definitivo o alla riconsegna
-dell’arma personale.
-
-Sezione 3: Recupero dell’equipaggiamento personale depositato
-Art. 19
-Il militare è responsabile del recupero tempestivo dell’equipaggiamento personale
-depositato in vista dell’adempimento degli obblighi fuori del servizio o prima
-dell’entrata in servizio per un servizio militare.
-
-Capitolo 7: Uso per scopi privati
-Art. 20
-
-Uso dell’arma personale fuori del servizio
+###### Art. 20 Uso dell’arma personale fuori del servizio
 
 L’uso dell’arma personale fuori del servizio è autorizzato nei seguenti casi:
-a.
 
-6
+- a. l’arma personale può essere utilizzata per la partecipazione a esercizi di tiro fuori del servizio negli impianti di tiro riconosciuti dalle autorità militari cantonali competenti o negli impianti di tiro in campagna autorizzati dagli ufficiali federali di tiro competenti, nonché per la partecipazione a gare militari;
+- b. può essere prestata a terzi per la partecipazione a esercizi di tiro fuori del servizio e a gare militari secondo la lettera a.
 
-l’arma personale può essere utilizzata per la partecipazione a esercizi di tiro
-fuori del servizio negli impianti di tiro riconosciuti dalle autorità militari
-cantonali competenti o negli impianti di tiro in campagna autorizzati dagli
+###### Art. 21 Uso dell’uniforme fuori del servizio
 
-Equipaggiamento personale dei militari. O
+<sup>1</sup>
 
-514.10
+L’uso dell’uniforme fuori del servizio è autorizzato nei seguenti casi:
 
-ufficiali federali di tiro competenti, nonché per la partecipazione a gare militari;
-b.
+- a. partecipazione ad attività fuori del servizio secondo l’ordinanza del 26 novembre 2003[^3] sull’attività fuori del servizio nelle società militari e nelle associazioni militari mantello, nonché partecipazione ad attività secondo l’ordinanza del 29 ottobre 2003[^4] sullo sport militare;
+- b. in qualità di impiegato o incaricato dell’esercito o dell’amministrazione militare, se ciò è necessario nel quadro della collaborazione con la truppa o per eventi attinenti al servizio di truppa;
+- c. manifestazioni politiche organizzate dalle autorità;
+- d. eventi privati come balli degli ufficiali, cortei e manifestazioni storiche, fiere, matrimoni o funerali, previa autorizzazione del settore Tiro e attività fuori del servizio (TAFS) dell’Aggruppamento Difesa. La decisione definitiva spetta al settore TAFS, previa consultazione delle autorità militari cantonali.
 
-può essere prestata a terzi per la partecipazione a esercizi di tiro fuori del
-servizio e a gare militari secondo la lettera a.
+<sup>2</sup> Se il porto dell’uniforme è autorizzato, esso deve rispettare le prescrizioni militari.
 
-Art. 21
-
-Uso dell’uniforme fuori del servizio
-
-1 L’uso dell’uniforme fuori del servizio è autorizzato nei seguenti casi:
-
-a.
-
-partecipazione ad attività fuori del servizio secondo l’ordinanza del
-26 novembre 20033 sull’attività fuori del servizio nelle società militari e nelle associazioni militari mantello, nonché partecipazione ad attività secondo
-l’ordinanza del 29 ottobre 20034 sullo sport militare;
-
-b.
-
-in qualità di impiegato o incaricato dell’esercito o dell’amministrazione militare, se ciò è necessario nel quadro della collaborazione con la truppa o per
-eventi attinenti al servizio di truppa;
-
-c.
-
-manifestazioni politiche organizzate dalle autorità;
-
-d.
-
-eventi privati come balli degli ufficiali, cortei e manifestazioni storiche, fiere, matrimoni o funerali, previa autorizzazione del settore Tiro e attività fuori del servizio (TAFS) dell’Aggruppamento Difesa. La decisione definitiva
-spetta al settore TAFS, previa consultazione delle autorità militari cantonali.
-
-2 Se il porto dell’uniforme è autorizzato, esso deve rispettare le prescrizioni militari.
-
-Art. 22
-
-Uso della maschera di protezione fuori del servizio
+###### Art. 22 Uso della maschera di protezione fuori del servizio
 
 L’uso della maschera di protezione per scopi non militari è proibito.
 
-Capitolo 8: Riconsegna e cessione in proprietà
-Sezione 1: Riconsegna
-Art. 23
+# Capitolo 8: Riconsegna e cessione in proprietà
 
-Principio
+## Sezione 1: Riconsegna
 
-1 Sono tenuti a riconsegnare l’equipaggiamento personale i militari:
+###### Art. 23 Principio
 
-3
-4
-5
+<sup>1</sup>
 
-a.
+Sono tenuti a riconsegnare l’equipaggiamento personale i militari:
 
-esentati dall’obbligo di prestare servizio militare in virtù dell’articolo 18
-LM;
+- a. esentati dall’obbligo di prestare servizio militare in virtù dell’articolo 18 LM;
+- b. che sono congedati per un soggiorno all’estero;
+- c. dichiarati inabili al servizio;
+- d. esclusi dal servizio militare in virtù degli articoli 22 e 22*a* LM o dell’articolo 35 del Codice penale militare del 13 giugno 1927[^5] (CPM);
+- e. esclusi dall’esercito in virtù dell’articolo 48 o 49 CPM;
+- f. ammessi al servizio civile in virtù dell’articolo 1 della legge del 6 ottobre 1995[^6] sul servizio civile;
+- g. assegnati ai non incorporati in quanto aventi doppia cittadinanza; o
+- h. prosciolti dall’obbligo di prestare servizio militare.
 
-b.
+<sup>2</sup> L’equipaggiamento personale dei militari deceduti deve essere riconsegnato dagli eredi.
 
-che sono congedati per un soggiorno all’estero;
+<sup>3</sup> L’equipaggiamento personale è riconsegnato presso un punto di ristabilimento.
 
-c.
+<sup>4</sup> La riconsegna è iscritta nel libretto di servizio.
 
-dichiarati inabili al servizio;
+###### Art. 24[^7] Convocazione a riconsegnare l’equipaggiamento personale
 
-d.
+<sup>1</sup> Nel caso di proscioglimento ordinario dall’obbligo militare, i militari di truppa e i sottufficiali vengono convocati dal comandante di circondario competente a riconsegnare l’equipaggiamento personale.
 
-esclusi dal servizio militare in virtù degli articoli 22 e 22a LM o dell’articolo 35 del Codice penale militare del 13 giugno 19275 (CPM);
+<sup>2</sup> In tutti gli altri casi la convocazione a riconsegnare l’equipaggiamento personale è emanata dalla BLEs.
 
-RS 512.30
-RS 512.38
-RS 321.0
+###### Art. 25 Termini e domande di differimento
 
-7
+<sup>1</sup> I termini per la riconsegna dell’equipaggiamento personale sono definiti dalla BLEs.
 
-514.10
+<sup>2</sup> Di regola il termine è di almeno dieci giorni. In casi eccezionali può essere ordinata una riconsegna immediata.
 
-Equipaggiamento militare
+<sup>3</sup> Il comandante di circondario competente o la BLEs decidono in merito alle domande di differimento.
 
-e.
+## Sezione 2: Cessione in proprietà
 
-esclusi dall’esercito in virtù dell’articolo 48 o 49 CPM;
+###### Art. 26 Principio
 
-f.
+<sup>1</sup> Gli oggetti d’equipaggiamento possono essere ceduti in proprietà ai militari prosciolti dall’obbligo militare, dichiarati inabili al servizio, esentati dal servizio, beneficiari di un congedo per l’estero oppure assegnati ai non incorporati aventi doppia cittadinanza.
 
-ammessi al servizio civile in virtù dell’articolo 1 della legge del 6 ottobre 19956 sul servizio civile;
+<sup>2</sup> Per i militari in ferma continuata, le regolamentazioni sono applicabili per analogia alla riconsegna dell’equipaggiamento.
 
-g.
+<sup>3</sup> La cessione dell’equipaggiamento personale è gratuita, fatti salvi gli articoli 29 e 30.
 
-assegnati ai non incorporati in quanto aventi doppia cittadinanza; o
+###### Art. 27 Oggetti esclusi
 
-h.
+<sup>1</sup>
 
-prosciolti dall’obbligo di prestare servizio militare.
+I seguenti oggetti sono esclusi dalla cessione in proprietà:
 
-2 L’equipaggiamento personale dei militari deceduti deve essere riconsegnato dagli
+- a. la maschera di protezione;
+- b. gli equipaggiamenti con colori mimetici.
 
-eredi.
-3 L’equipaggiamento personale è riconsegnato presso un punto di ristabilimento.
-4 La riconsegna è iscritta nel libretto di servizio.
+<sup>2</sup> Il DDPS può escludere ulteriori oggetti dalla cessione in proprietà per motivi legati alle scorte o alla manutenzione.
 
-Art. 24
+###### Art. 28 Persone escluse
 
-Convocazione a riconsegnare l’equipaggiamento personale
+<sup>1</sup>
 
-1 Nel caso di proscioglimento ordinario dall’obbligo militare, i militari di truppa, i
+I militari non ricevono in proprietà alcun oggetto d’equipaggiamento se:
 
-sottufficiali e i sottufficiali superiori vengono convocati dal comandante di circondario competente a riconsegnare l’equipaggiamento personale.
-2 In tutti gli altri casi la convocazione a riconsegnare l’equipaggiamento personale è
+- a. sono stati esclusi dal servizio militare in virtù degli articoli 22 e 22*a* LM o dell’articolo 35 CPM[^8]; se al momento del proscioglimento è pendente una procedura d’esclusione, il Comando Istruzione decide in merito alla cessione in proprietà degli oggetti d’equipaggiamento;
+- b. sono stati esclusi dall’esercito in virtù dell’articolo 48 o 49 CPM; se al momento del proscioglimento è pendente una procedura d’esclusione, il Comando Istruzione decide in merito alla cessione in proprietà degli oggetti d’equipaggiamento; o
+- c. sono ammessi al servizio civile in virtù dell’articolo 1 della legge del 6 ottobre 1995[^9] sul servizio civile.
 
-emanata dalla BLEs.
-Art. 25
+<sup>2</sup> Chi è stato dichiarato inabile al servizio giusta i numeri NM IV (R) o NM <br>2460–2550, 2580–2621, 2691, 2700–2733, 2750, 2770, 2800–2902, 2940–2970, 3060–3074, 3910, 3920 e 3930 della *Nosologia Militaris* (NM), documentazione 59.10, non può diventare proprietario di un’arma personale.
 
-Termini e domande di differimento
+###### Art. 29 Cessione del fucile d’assalto
 
-1I
+<sup>1</sup>
 
-termini per la riconsegna dell’equipaggiamento personale sono definiti dalla
-BLEs.
+Quando lasciano l’esercito, i militari ricevono in proprietà il fucile d’assalto se:
 
-2 Di regola il termine è di almeno dieci giorni. In casi eccezionali può essere ordina-
+- a. hanno diritto all’equipaggiamento personale o a parti di esso (art. 26 e 28);
+- b. negli ultimi tre anni hanno effettuato due volte il programma obbligatorio a 300 m e due volte il tiro in campagna a 300 m e li hanno fatti iscrivere nel libretto di tiro o nel libretto delle prestazioni militari; e
+- c. presentano un permesso d’acquisto di armi valido per il fucile d’assalto giusta l’articolo 8 capoverso 1 della legge del 20 giugno 1997[^10] sulle armi (LArm).
 
-ta una riconsegna immediata.
-3 Il comandante di circondario competente o la BLEs decidono in merito alle do-
+<sup>2</sup> Il fucile d’assalto è ceduto in proprietà ai militari contro pagamento di un contributo di 100 franchi.
 
-mande di differimento.
+<sup>3</sup> Prima della cessione, il fucile d’assalto è trasformato dalla BLEs in un’arma da fuoco semiautomatica per il tiro colpo per colpo.
 
-Sezione 2: Cessione in proprietà
-Art. 26
+<sup>4</sup> Quali tipi di arma possano essere ceduti in proprietà dipende dalle scorte di armi dell’esercito, dall’istruzione del militare nonché dalle scorte dei diversi tipi di arma.
 
-Principio
+###### Art. 30 Cessione della pistola
 
-1 Gli oggetti d’equipaggiamento possono essere ceduti in proprietà ai militari pro-
+<sup>1</sup>
 
-sciolti dall’obbligo militare, dichiarati inabili al servizio, esentati dal servizio, beneficiari di un congedo per l’estero oppure assegnati ai non incorporati aventi doppia
-cittadinanza.
-2 Per i militari in ferma continuata, le regolamentazioni sono applicabili per analogia
+Quando lasciano l’esercito, i militari ricevono in proprietà una pistola, senza attestato di tiro, se:
 
-alla riconsegna dell’equipaggiamento.
-3 La cessione dell’equipaggiamento personale è gratuita, fatti salvi gli articoli 29 e
+- a. hanno diritto all’equipaggiamento personale o a parti di esso (art. 26 e 28); e
+- b. presentano un permesso d’acquisto di armi valido per la pistola giusta l’articolo 8 capoverso 1 LArm[^11].
 
-30.
+<sup>2</sup> La pistola è ceduta in proprietà ai militari contro pagamento di un contributo di 30 franchi.
 
-6
+<sup>3</sup> Quali tipi di arma possano essere ceduti in proprietà dipende dalle scorte di armi dell’esercito, dall’istruzione del militare nonché dalle scorte dei diversi tipi di arma.
 
-8
+###### Art. 31 Registrazione
 
-RS 824.0
+<sup>1</sup>
 
-Equipaggiamento personale dei militari. O
+In caso di cessione in proprietà del fucile d’assalto o della pistola, la BLEs rileva i seguenti dati:
 
-Art. 27
+- a. cognome e nome dell’avente diritto;
+- b. numero d’assicurato AVS;
+- c. indirizzo;
+- d. numero dell’arma; e
+- e. anno della cessione.
 
-514.10
+<sup>2</sup> I dati sono conservati per almeno venti anni.
 
-Oggetti esclusi
+<sup>3</sup> L’arma è contrassegnata come proprietà privata mediante una «P».
 
-1 I seguenti oggetti sono esclusi dalla cessione in proprietà:
+###### Art. 32 Iscrizione nel libretto di servizio
 
-a.
+La cessione degli oggetti d’equipaggiamento personale è iscritta nel libretto di servizio.
 
-la maschera di protezione;
+###### Art. 33 Diritto applicabile
 
-b.
+Dal momento della cessione in proprietà dell’arma personale sono applicabili le disposizioni della legislazione sulle armi. I militari sono informati al riguardo dalla BLEs.
 
-gli equipaggiamenti con colori mimetici.
+# Capitolo 9: Equipaggiamento per membri di altre organizzazioni
 
-2 Il DDPS può escludere ulteriori oggetti dalla cessione in proprietà per motivi legati
+###### Art. 34 Corpo delle guardie di confine
 
-alle scorte o alla manutenzione.
-Art. 28
+I membri del Corpo delle guardie di confine possono ottenere, nella misura in cui lo consentono le scorte, il loro equipaggiamento personale completo o parti di esso dalle scorte dell’esercito.
 
-Persone escluse
+###### Art. 35 Organizzazioni cantonali e comunali della protezione della popolazione
 
-1 I militari non ricevono in proprietà alcun oggetto d’equipaggiamento se:
+<sup>1</sup>
 
-a.
+Le organizzazioni cantonali e comunali della protezione della popolazione e le organizzazioni che esercitano funzioni pubbliche possono ottenere in prestito, nella misura in cui lo consentono le scorte, gli oggetti d’equipaggiamento seguenti:
 
-sono stati esclusi dal servizio militare in virtù degli articoli 22 e 22a LM o
-dell’articolo 35 CPM7; se al momento del proscioglimento è pendente una
-procedura d’esclusione, il Comando Istruzione decide in merito alla cessione
-in proprietà degli oggetti d’equipaggiamento;
+- a. il vestiario;
+- b. il pacchettaggio.
 
-b.
+<sup>2</sup> La BLEs definisce quali oggetti d’equipaggiamento vengono consegnati.
 
-sono stati esclusi dall’esercito in virtù dell’articolo 48 o 49 CPM; se al
-momento del proscioglimento è pendente una procedura d’esclusione, il
-Comando Istruzione decide in merito alla cessione in proprietà degli oggetti
-d’equipaggiamento; o
+###### Art. 36 Protezione civile
 
-c.
+Le persone tenute a prestare servizio di protezione civile possono ottenere, nella misura in cui lo consentono le scorte, le scarpe d’ordinanza definite dalla BLEs dalle scorte dell’esercito.
 
-sono ammessi al servizio civile in virtù dell’articolo 1 della legge del
-6 ottobre 19958 sul servizio civile.
+# Capitolo 10: Disposizioni finali
 
-2 Chi
-
-è stato dichiarato inabile al servizio giusta i numeri NM IV (R) o NM
-2460–2550, 2580–2621, 2691, 2700–2733, 2750, 2770, 2800–2902, 2940–2970,
-3060–3074, 3910, 3920 e 3930 della Nosologia Militaris (NM), documentazione
-59.10, non può diventare proprietario di un’arma personale.
-Art. 29
-
-Cessione del fucile d’assalto
-
-1 Quando lasciano l’esercito, i militari ricevono in proprietà il fucile d’assalto se:
-
-a.
-
-hanno diritto all’equipaggiamento personale o a parti di esso (art. 26 e 28);
-
-b.
-
-negli ultimi tre anni hanno effettuato due volte il programma obbligatorio a
-300 m e due volte il tiro in campagna a 300 m e li hanno fatti iscrivere nel
-libretto di tiro o nel libretto delle prestazioni militari; e
-
-c.
-
-presentano un permesso d’acquisto di armi valido per il fucile d’assalto giusta l’articolo 8 capoverso 1 della legge del 20 giugno 19979 sulle armi
-(LArm).
-
-2 Il fucile d’assalto è ceduto in proprietà ai militari contro pagamento di un contribu-
-
-to di 100 franchi.
-
-7
-8
-9
-
-RS 321.0
-RS 824.0
-RS 514.54
-
-9
-
-514.10
-
-Equipaggiamento militare
-
-3 Prima della cessione, il fucile d’assalto è trasformato dalla BLEs in un’arma da
-
-fuoco semiautomatica per il tiro colpo per colpo.
-4 Quali tipi di arma possano essere ceduti in proprietà dipende dalle scorte di armi
-
-dell’esercito, dall’istruzione del militare nonché dalle scorte dei diversi tipi di arma.
-Art. 30
-
-Cessione della pistola
-
-1 Quando lasciano l’esercito, i militari ricevono in proprietà una pistola, senza atte-
-
-stato di tiro, se:
-a.
-
-hanno diritto all’equipaggiamento personale o a parti di esso (art. 26 e 28); e
-
-b.
-
-presentano un permesso d’acquisto di armi valido per la pistola giusta
-l’articolo 8 capoverso 1 LArm10.
-
-2 La pistola è ceduta in proprietà ai militari contro pagamento di un contributo di
-
-30 franchi.
-3 Quali tipi di arma possano essere ceduti in proprietà dipende dalle scorte di armi
-
-dell’esercito, dall’istruzione del militare nonché dalle scorte dei diversi tipi di arma.
-Art. 31
-
-Registrazione
-
-1 In caso di cessione in proprietà del fucile d’assalto o della pistola, la BLEs rileva i
-
-seguenti dati:
-a.
-
-cognome e nome dell’avente diritto;
-
-b.
-
-numero d’assicurato AVS;
-
-c.
-
-indirizzo;
-
-d.
-
-numero dell’arma; e
-
-e.
-
-anno della cessione.
-
-2 I dati sono conservati per almeno venti anni.
-3 L’arma è contrassegnata come proprietà privata mediante una «P».
-
-Art. 32
-
-Iscrizione nel libretto di servizio
-
-La cessione degli oggetti d’equipaggiamento personale è iscritta nel libretto di
-servizio.
-Art. 33
-
-Diritto applicabile
-
-Dal momento della cessione in proprietà dell’arma personale sono applicabili le
-disposizioni della legislazione sulle armi. I militari sono informati al riguardo dalla
-BLEs.
-
-10
-
-10
-
-RS 514.54
-
-Equipaggiamento personale dei militari. O
-
-514.10
-
-Capitolo 9: Equipaggiamento per membri di altre organizzazioni
-Art. 34
-
-Corpo delle guardie di confine
-
-I membri del Corpo delle guardie di confine possono ottenere, nella misura in cui lo
-consentono le scorte, il loro equipaggiamento personale completo o parti di esso
-dalle scorte dell’esercito.
-Art. 35
-
-Organizzazioni cantonali e comunali della protezione
-della popolazione
-
-1 Le organizzazioni cantonali e comunali della protezione della popolazione e le
-
-organizzazioni che esercitano funzioni pubbliche possono ottenere in prestito, nella
-misura in cui lo consentono le scorte, gli oggetti d’equipaggiamento seguenti:
-a.
-
-il vestiario;
-
-b.
-
-il pacchettaggio.
-
-2 La BLEs definisce quali oggetti d’equipaggiamento vengono consegnati.
-
-Art. 36
-
-Protezione civile
-
-Le persone tenute a prestare servizio di protezione civile possono ottenere, nella
-misura in cui lo consentono le scorte, le scarpe d’ordinanza definite dalla BLEs dalle
-scorte dell’esercito.
-
-Capitolo 10: Disposizioni finali
-Art. 37
-
-Abrogazione di altri atti normativi
+###### Art. 37 Abrogazione di altri atti normativi
 
 Sono abrogate:
-1.
 
-l’ordinanza del 5 dicembre 200311 sull’equipaggiamento personale dei militari,
+- 1. l’ordinanza del 5 dicembre 2003[^12] sull’equipaggiamento personale dei militari,
+- 2. l’ordinanza del DDPS del 9 dicembre 2003[^13] sull’equipaggiamento personale dei militari.
 
-2.
+###### Art. 38 Disposizione transitoria
 
-l’ordinanza del DDPS del 9 dicembre 200312 sull’equipaggiamento personale dei militari.
+Se negli anni 2019–2020 i militari lasciano l’esercito con uno o due anni di anticipo sulla base del diritto militare vigente dal 1° gennaio 2018 e la condizione di cui all’articolo 29 capoverso 1 lettera b non è soddisfatta o non lo è completamente, al momento di lasciare l’esercito ricevono in proprietà un fucile d’assalto unicamente se soddisfano le condizioni di cui all’articolo 29 capoverso 1 lettere a e c e se sono in grado di presentare una domanda approvata dalla BLEs per la cessione del fucile d’assalto.
 
-Art. 38
-
-Disposizione transitoria
-
-Se negli anni 2019–2020 i militari lasciano l’esercito con uno o due anni di anticipo
-sulla base del diritto militare vigente dal 1° gennaio 2018 e la condizione di cui
-all’articolo 29 capoverso 1 lettera b non è soddisfatta o non lo è completamente, al
-momento di lasciare l’esercito ricevono in proprietà un fucile d’assalto unicamente
-se soddisfano le condizioni di cui all’articolo 29 capoverso 1 lettere a e c e se sono
-11
-12
-
-[RU 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 n. I 12, 2014 4493,
-2017 7405 all. 7 n. II 5]
-[RU 2004 69, 2005 1479, 2006 4795, 2007 6801 art. 36, 2008 69, 2009 6735, 2014 4495]
-
-11
-
-514.10
-
-Equipaggiamento militare
-
-in grado di presentare una domanda approvata dalla BLEs per la cessione del fucile
-d’assalto.
-Art. 39
-
-Entrata in vigore
+###### Art. 39 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2019.
 
-12
+[^1]: RS 510.10
+[^2]: RS 520.1
+[^3]: RS 512.30
+[^4]: RS 512.38
+[^5]: RS 321.0
+[^6]: RS 824.0
+[^7]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6075).
+[^8]: RS 321.0
+[^9]: RS 824.0
+[^10]: RS 514.54
+[^11]: RS 514.54
+[^12]: [RU 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 n. I 12, 2014 4493, 2017 7405 all. 7 n. II 5]
+[^13]: [RU 2004 69, 2005 1479, 2006 4795, 2007 6801 art. 36, 2008 69, 2009 6735, 2014 4495]
