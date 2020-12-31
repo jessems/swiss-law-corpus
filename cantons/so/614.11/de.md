@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4900/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/5019/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Staats- und Gemeindesteuern
 
 (Steuergesetz)
 
-Vom 01.12.1985 (Stand 01.01.2020)
+Vom 01.12.1985 (Stand 01.01.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -326,7 +326,7 @@ beschliesst:
 
 ###### § 24<sup>bis</sup>\* b<sup>bis</sup>) Einkünfte aus Beteiligungen des Geschäftsvermögens
 
-<sup>1</sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen sowie Gewinne aus der Veräusserung solcher Beteiligungsrechte sind nach Abzug des zurechenbaren Aufwandes im Umfang von 50 % steuerbar, wenn diese Beteiligungsrechte mindestens 10 % des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.
+<sup>1</sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen sowie Gewinne aus der Veräusserung solcher Beteiligungsrechte sind nach Abzug des zurechenbaren Aufwandes im Umfang von 70% steuerbar, wenn diese Beteiligungsrechte mindestens 10% des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.\*
 
 <sup>2</sup> Die Teilbesteuerung wird auf Veräusserungsgewinnen nur gewährt, wenn die veräusserten Beteiligungsrechte mindestens ein Jahr im Eigentum der steuerpflichtigen Person oder des Personenunternehmens waren.
 
@@ -351,7 +351,7 @@ beschliesst:
 <sup>1</sup> Steuerbar sind die Erträge aus beweglichem Vermögen, insbesondere
 
 - a)\* Zinsen aus Guthaben, inklusive ausbezahlte Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie im Erlebensfall und bei Rückkauf, ausser wenn diese Kapitalversicherungen der Vorsorge dienen. Als der Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60. Altersjahr des Versicherten auf Grund eines mindestens fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres begründet wurde. In diesem Fall ist die Leistung steuerfrei;
-- b)\* Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Beteiligungen aller Art (einschliesslich Gratisaktien, Gratisnennwerterhöhungen und dergleichen). Sie sind im Umfang von 60 % steuerbar, wenn diese Beteiligungsrechte mindestens 10 % des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen. Ein bei der Rückgabe von Beteiligungsrechten im Sinne von Artikel 4a des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965[^6] an die Kapitalgesellschaft oder Genossenschaft erzielter Liquidationsüberschuss gilt in dem Jahr als realisiert, in welchem die Verrechnungssteuerforderung entsteht.
+- b)\* Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Beteiligungen aller Art (einschliesslich Gratisaktien, Gratisnennwerterhöhungen und dergleichen). Sie sind im Umfang von 70% steuerbar, wenn diese Beteiligungsrechte mindestens 10% des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen. Ein bei der Rückgabe von Beteiligungsrechten im Sinne von Artikel 4a des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965[^6] an die Kapitalgesellschaft oder Genossenschaft erzielter Liquidationsüberschuss gilt in dem Jahr als realisiert, in welchem die Verrechnungssteuerforderung entsteht.
 - c) Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung beweglicher Sachen oder nutzbarer Rechte;
 - d) Einkünfte aus immateriellen Gütern;
 - e) Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung (global verzinsliche Obligationen, Diskont-Obligationen), die dem Inhaber anfallen.
@@ -557,8 +557,8 @@ beschliesst:
 - i) Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge im Sinne und im Umfang von Artikel 82 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982[^11];
 - k)\* die nachgewiesenen Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt und diese 5% des Reineinkommens übersteigen;
 - l)\* die freiwilligen Leistungen von Geld und übrigen Vermögenswerten, wenn sie im Jahr insgesamt 100 Franken erreichen, höchstens jedoch 20 % der um die Aufwendungen (§§ 33-41) verminderten Einkünfte,
-  -  an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 90 Absatz 1 Buchstabe i), sowie
-  -  an Bund, Kantone, Gemeinden und ihre Anstalten (§ 90 Absatz 1 Buchstaben a-c);
+  -  an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 90 Abs. 1 Bst. i), sowie
+  -  an Bund, Kantone, Gemeinden und ihre Anstalten, soweit diese von der Steuerpflicht befreit sind (§ 90 Abs. 1 Bst. a-c);
 - m)\* die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit der Steuerpflichtige die Kosten selber trägt.
 - n)\* die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 20'000 Franken an politische Parteien, die im Parteiregister nach Artikel 76a des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976[^12] eingetragen oder in einem kantonalen Parlament vertreten sind oder in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3% der Stimmen erreicht haben;
 - o)\* von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, die nicht nach § 32 Absatz 1 Buchstaben m bis p steuerfrei sind, werden 5%, jedoch höchstens 5'000 Franken, als Einsatzkosten abgezogen;
@@ -689,8 +689,8 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 - a)\* Gewinne aus der Veräusserung von Grundstücken des Privatvermögens, soweit sie nicht nach § 24 Absatz 3 Buchstabe b besteuert werden;
 - b) Gewinne aus der Veräusserung von Grundstücken eines land- oder forstwirtschaftlichen Betriebs, soweit sie nicht nach § 24 Absatz 3 Buchstabe a besteuert werden;
 - c)\* …
-- d)\* Gewinne aus der Veräusserung von Grundstücken von Anstalten und Stiftungen des Staates und der Gemeinden, die wirtschaftliche Zwecke verfolgen;
-- e)\* Gewinne aus der Veräusserung von Grundstücken der in § 90 Absatz 1 Buchstabe e-ibis genannten juristischen Personen und der kollektiven Kapitalanlagen gemäss § 90 Absatz 1 Buchstabe l.
+- d)\* …
+- e)\* Gewinne aus der Veräusserung von Grundstücken der in § 90 Absatz 1 Buchstabe e-i<sup>bis</sup> genannten juristischen Personen und der kollektiven Kapitalanlagen gemäss § 90 Absatz 1 Buchstabe l. Die in der gleichen Steuerperiode erzielten Verluste aus der Veräusserung von Grundstücken sind abziehbar.
 
 <sup>2</sup> Als Grundstücke gelten
 
@@ -723,7 +723,7 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 - c)\* Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung und Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder bei drohender Enteignung, soweit nicht durch Aufzahlung ein Gewinn erzielt wird;
 - d)\* …
 - e)\* …
-- f)\* Veräusserung von Grundstücken des betriebsnotwendigen Anlagevermögens durch die in § 48 Absatz 1 Buchstabe d und e genannten juristischen Personen, soweit sie den Erlös innert angemessener Frist für den Ersatz betriebsnotwendiger Grundstücke in der Schweiz verwenden;
+- f)\* Veräusserung von Grundstücken des betriebsnotwendigen Anlagevermögens durch die in § 48 Absatz 1 Buchstabe e genannten juristischen Personen, soweit sie den Erlös innert angemessener Frist für den Ersatz betriebsnotwendiger Grundstücke in der Schweiz verwenden;
 - g)\* Veräusserungen zufolge Umstrukturierung im Sinne von § 94 von juristischen Personen, die in § 48 Absatz 1 Buchstaben d und e genannt sind. Bei Verletzung der Sperrfrist im Sinne von § 94 Absatz 2 oder 4 wird die Steuer im Verfahren nach den §§ 170-172 nacherhoben.
 
 <sup>2</sup> Die Besteuerung wird ferner aufgeschoben bei vollständiger oder teilweiser Veräusserung eines land- oder forstwirtschaftlichen Grundstückes, soweit der Veräusserungserlös innert angemessener Frist zum Erwerb eines selbstbewirtschafteten Ersatzgrundstückes oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücke verwendet wird.\*
@@ -736,7 +736,7 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 
 <sup>3</sup> Wird die im Kanton gelegene Ersatzliegenschaft veräussert, wird der aufgeschobene Grundstückgewinn von den Anlagekosten des Ersatzobjektes abgezogen; die Ersatzbeschaffung unterbricht die Besitzesdauer für den aufgeschobenen Grundstückgewinn nicht.\*
 
-<sup>4</sup> Sind die Voraussetzungen des Steueraufschubs weggefallen, ohne dass das Ersatzobjekt veräussert wurde, wird der aufgeschobene Grundstückgewinn für sich allein besteuert; die Ersatzbeschaffung unterbricht die Besitzesdauer nicht. Die Besteuerung des aufgeschobenen Grundstückgewinns entfällt nach 30 Jahren seit dem Steueraufschub.\*
+<sup>4</sup> …\*
 
 <sup>5</sup> …\*
 
@@ -946,10 +946,13 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 | Steuer | Vermögen |
 |---|---|
 | 0,75 Promille\* | von den ersten 50'000 Franken; |
-| 1,00 Promille\* | von den nächsten 50'000 Franken; |
+| 1,0 Promille\* | von den nächsten 50'000 Franken; |
 | 1,25 Promille\* | von den nächsten 50'000 Franken; |
+| 1,0 Promille\* | von den nächsten 850'000 Franken; |
+| 1,4 Promille\* | von den nächsten 1'000'000 Franken;\* |
+| 1,5 Promille\* | von den nächsten 1'000'000 Franken. |
 
-Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
+Für Vermögen ab 3'000'000 Franken beträgt die Steuer 1,3 Promille.
 
 ### 2.2.5. Personalsteuer
 
@@ -1091,8 +1094,8 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 <sup>1</sup> Von der Steuerpflicht sind befreit
 
 - a) der Bund und seine Anstalten nach Massgabe des Bundesrechts;
-- b) der Staat Solothurn und seine Anstalten;
-- c) die solothurnischen Gemeinden, Zweckverbände und Synodal- oder kantonalen Organisationen der Landeskirchen sowie ihre Anstalten und Stiftungen;
+- b)\* der Staat Solothurn, ebenso seine Anstalten, soweit diese hoheitliche oder gesetzlich vorgeschriebene Aufgaben erfüllen;
+- c)\* die solothurnischen Gemeinden, Zweckverbände und Synodal- oder kantonalen Organisationen der Landeskirchen, ebenso deren Anstalten und Stiftungen, soweit diese hoheitliche, vom kantonalen Recht oder vom Bundesrecht vorgeschriebene Aufgaben erfüllen;
 - d)\* die vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen, die für diese Tätigkeit Abgeltungen erhalten oder aufgrund ihrer Konzession einen ganzjährigen Betrieb von nationaler Bedeutung aufrecht erhalten müssen; die Steuerbefreiung erstreckt sich auch auf Gewinne aus der konzessionierten Tätigkeit, die frei verfügbar sind; von der Steuerbefreiung ausgenommen sind jedoch Nebenbetriebe und Liegenschaften, die keine notwendige Beziehung zur konzessionierten Tätigkeit haben;
 - e) Einrichtungen der beruflichen Vorsorge von Unternehmen mit Wohnsitz, Sitz oder Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen, soweit die Mittel der Einrichtung dauernd und ausschliesslich der beruflichen Vorsorge dienen;
 - f) inländische Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslosen-, Krankenversicherungs-, Alters-, Invaliden- und Hinterlassenenversicherungskassen, mit Ausnahme der konzessionierten Versicherungsgesellschaften;
@@ -1300,6 +1303,11 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>6</sup> Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Reingewinns oder zu einer Kürzung der Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen im Sinne der §§ 92<sup>bis</sup> und 98 in kausalem Zusammenhang stehen.\*
 
+<sup>7</sup> Bei Konzernobergesellschaften von systemrelevanten Banken nach Artikel 7 Absatz 1 des Bundesgesetzes über die Banken und Sparkassen (Bankengesetz, BankG) vom 8. November 1934[^31] werden für die Berechnung des Nettoertrags nach Absatz 2 der Finanzierungsaufwand und die Forderung in der Bilanz aus konzernintern weitergegebenen Mitteln folgender Anleihen nicht berücksichtigt:\*
+
+- a) Pflichtwandelanleihen und Anleihen mit Forderungsverzicht nach Artikel 11 Absatz 4 BankG; und
+- b) Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen im Sinne der Artikel 28-32 BankG.
+
 ###### § 99\* …
 
 ###### § 100\* …
@@ -1360,7 +1368,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>3</sup> Ein gänzlicher oder teilweiser Erlass der Staatssteuer hat auch einen entsprechenden Nachlass der Finanzausgleichssteuer zur Folge.
 
-<sup>4</sup> Die Aufteilung des Ertrages der Finanzausgleichssteuer auf die einzelnen Konfessionen bei den staatlich anerkannten Kirchgemeinden sowie die Übertragung eines allfälligen Überschusses zuhanden des Finanz- und Lastenausgleichs der Einwohnergemeinden richtet sich nach dem Gesetz über den Finanzausgleich der Kirchgemeinden vom 19. März 2019[^31].\*
+<sup>4</sup> Die Aufteilung des Ertrages der Finanzausgleichssteuer auf die einzelnen Konfessionen bei den staatlich anerkannten Kirchgemeinden sowie die Übertragung eines allfälligen Überschusses zuhanden des Finanz- und Lastenausgleichs der Einwohnergemeinden richtet sich nach dem Gesetz über den Finanzausgleich der Kirchgemeinden vom 19. März 2019[^32].\*
 
 ### 2.3.5. Zeitliche Bemessung
 
@@ -1398,9 +1406,9 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 ###### § 114 I. Der Quellensteuer unterworfene Personen
 
-<sup>1</sup> Ausländische Arbeitnehmer, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, werden für ihr Einkommen im Sinne von § 114<sup>bis</sup> einem Steuerabzug an der Quelle unterworfen. Davon ausgenommen sind Einkünfte, die nach § 47<sup>bis</sup> besteuert werden.\*
+<sup>1</sup> Arbeitnehmer ohne Niederlassungsbewilligung, die im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihr Einkommen aus unselbständiger Erwerbstätigkeit einer Quellensteuer. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 47<sup>bis</sup> unterstehen.\*
 
-<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
+<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, unterliegen nicht der Quellensteuer, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.\*
 
 ###### § 114<sup>bis</sup> II. Steuerbare Leistungen
 
@@ -1408,44 +1416,60 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>2</sup> Steuerbar sind
 
-- a)\* alle Einkünfte aus Arbeitsverhältnis, mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Kinder- und andere Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile;
-- b) alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherungen. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen.
+- a)\* die Einkommen aus unselbständiger Erwerbstätigkeit nach § 114 Absatz 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach § 22 Absatz 1<sup>bis</sup>;
+- b)\* die Ersatzeinkünfte; und
+- c)\* die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^33].
 
 <sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
-###### § 114<sup>ter</sup> III. Steuertarif 1. Grundlage
+###### § 114<sup>ter</sup> III. Steuerabzug 1. Grundlage\*
 
-<sup>1</sup> Das Finanzdepartement[^32] berechnet die Quellensteuertarife entsprechend den für die Einkommenssteuer der natürlichen Personen geltenden Steuersätzen.
+<sup>1</sup> Das Finanzdepartement[^34] berechnet den Quellensteuerabzug auf Grundlage der für die Einkommenssteuer der natürlichen Personen geltenden Steuertarife.\*
 
-<sup>2</sup> Der Steuerabzug umfasst die direkte Bundessteuer, die Steuern des Staates sowie der Einwohner- und Kirchgemeinden, inklusive Feuerwehrersatzabgabe. Die Gemeindesteuern berechnen sich nach ihrem gewogenen Mittel. Im ganzen Kanton ist der gleiche Tarif anwendbar.
+<sup>2</sup> Der Quellensteuerabzug umfasst die direkte Bundessteuer, die Steuern des Staates sowie der Einwohner- und Kirchgemeinden, inklusive Feuerwehrersatzabgabe. Die Gemeindesteuern berechnen sich nach ihrem gewogenen Mittel. Im ganzen Kanton ist der gleiche Tarif anwendbar.\*
 
 ###### § 114<sup>quater</sup> 2. Ausgestaltung
 
-<sup>1</sup> Bei der Festsetzung der Steuertarife werden Pauschalen für Berufskosten (§ 33) und Versicherungsprämien (§ 41 Abs. 1 Buchst. g und h sowie Abs. 2) sowie Abzüge für Familienlasten (§§ 43 und 44) berücksichtigt.
+<sup>1</sup> Bei der Festsetzung des Quellensteuerabzugs werden Pauschalen für Berufskosten (§ 33) und Versicherungsprämien (§ 41 Abs. 1 Bst. g und h sowie Abs. 2) sowie Abzüge für Familienlasten (§§ 43 und 44) berücksichtigt.\*
 
-<sup>2</sup> Der Steuerabzug für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen, die ihrem Gesamteinkommen (§ 14 Abs. 1) Rechnung tragen und die Pauschalen und Abzüge nach Absatz 1 berücksichtigen.
+<sup>2</sup> Der Quellensteuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, die beide erwerbstätig sind, trägt ihrem Gesamteinkommen (§ 14 Abs. 1) Rechnung und berücksichtigt die Pauschalen und Abzüge nach Absatz 1 sowie den Abzug bei Erwerbstätigkeit beider Ehegatten (§ 41 Abs. 1 Bst. c).\*
 
-<sup>3</sup> Für Einkünfte aus Nebenerwerb und für Ersatzeinkünfte, die ein Versicherer nicht nach Massgabe des versicherten Verdienstes oder die er neben einem Erwerbseinkommen ausrichtet, beträgt die Steuer 9%.\*
+<sup>2<sup>bis</sup></sup> Die Pauschalen nach Absätzen 1 und 2 werden veröffentlicht.\*
 
-###### § 114<sup>quinquies</sup> IV. Abgegoltene Steuer
+<sup>3</sup> Die Berücksichtigung des 13. Monatslohns, von Grafitikationen, unregelmässiger Beschäftigung, Stundenlöhnern, Teilzeit- oder Nebenerwerb, Leistungen nach Artikel 18 Absatz 3 AHVG[^35] und satzbestimmenden Elementen erfolgt nach den Vorgaben der Eidgenössischen Steuerverwaltung (ESTV). Dies gilt ebenfalls für das Verfahren bei Tarifwechseln, rückwirkenden Gehaltsanpassungen und -korrekturen sowie Leistungen vor Beginn und nach Beendigung der Anstellung.\*
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern. § 114<sup>sexies</sup> bleibt vorbehalten.
+###### § 114<sup>quinquies</sup> IV. Obligatorische nachträgliche ordentliche Veranlagung\*
 
-###### § 114<sup>sexies</sup> V. Vorbehalt der ordentlichen Veranlagung
+<sup>1</sup> Personen, die nach § 114 Absatz 1 der Quellensteuer unterliegen, werden nachträglich im ordentlichen Verfahren veranlagt, wenn:\*
 
-<sup>1</sup> Die der Quellensteuer unterliegenden Personen werden für ihr Einkommen, das dem Steuerbezug an der Quelle nicht unterworfen ist, sowie für ihr Vermögen im ordentlichen Verfahren veranlagt. Für den Steuersatz gilt § 12 sinngemäss.
+- a)\* ihr Bruttoeinkommen in einem Steuerjahr den vom Eidgenössischen Finanzdepartement festgelegten Betrag erreicht oder übersteigt; oder
+- b)\* sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer unterliegen.
 
-<sup>2</sup> Übersteigen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte des Steuerpflichtigen oder seines Ehegatten, der in rechtlich und tatsächlich ungetrennter Ehe lebt, in einem Kalenderjahr den vom Finanzdepartement festgelegten Betrag, wird eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen durchgeführt. Die an der Quelle abgezogene Steuer wird dabei zinslos angerechnet.
+<sup>2</sup> Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer Person nach Absatz 1 in rechtlich und tatsächlich ungetrennter Ehe lebt.\*
 
-<sup>3</sup> Wenn die quellensteuerpflichtigen Einkünfte den vom Finanzdepartement festgesetzten Betrag in den folgenden Jahren nicht mehr erreichen, wird trotzdem bis zum Ende der Quellensteuerpflicht eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen durchgeführt.
+<sup>3</sup> Personen mit Vermögen und Einkünften nach Absatz 1 Buchstabe b müssen das Formular für die Steuererklärung bis am 31. März des auf das Steuerjahr folgenden Jahres bei der zuständigen Behörde verlangen.\*
 
-<sup>4</sup> In Fällen, in denen ohnehin eine nachträgliche Veranlagung durchzuführen ist, kann auf die Erhebung der Quellensteuer verzichtet werden, wenn der Arbeitgeber hinreichende Sicherheit leistet.
+<sup>4</sup> Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht.\*
 
-### 2.4.2. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+<sup>5</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet.\*
+
+###### § 114<sup>sexies</sup> V. Nachträgliche ordentliche Veranlagung auf Antrag\*
+
+<sup>1</sup> Personen, die nach § 114 Absatz 1 der Quellensteuer unterliegen und keine der Voraussetzungen nach § 114<sup>quinquies</sup> erfüllen, werden auf Antrag hin nachträglich im ordentlichen Verfahren veranlagt.\*
+
+<sup>2</sup> Der Antrag erstreckt sich auch auf den Ehegatten, der mit dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt.\*
+
+<sup>3</sup> Er muss bis am 31. März des auf das Steuerjahr folgenden Jahres eingereicht werden. Für Personen, die die Schweiz verlassen, endet die Frist für die Einreichung des Antrags im Zeitpunkt der Abmeldung.\*
+
+<sup>4</sup> Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des Bundes, des Kantons und der Einwohner- und Kirchgemeinden auf dem Erwerbseinkommen, inklusive Feuerwehrersatzabgabe. Nachträglich werden keine zusätzlichen Abzüge gewährt.\*
+
+<sup>5</sup> § 114<sup>quinquies</sup> Absätze 4 und 5 sind anwendbar.\*
+
+### 2.4.2. Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sowie juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz\*
 
 ###### § 115\* I. Arbeitnehmer
 
-<sup>1</sup> Im Ausland wohnhafte Arbeitnehmer, die hier für kurze Dauer, als Grenzgänger oder Wochenaufenthalter oder als leitende Angestellte für einen Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erwerbstätig sind, entrichten für ihr Einkommen aus unselbständiger Erwerbstätigkeit sowie für die an dessen Stelle tretenden Ersatzeinkünfte die Quellensteuer nach den §§ 114<sup>bis</sup>–114<sup>quater</sup>. Davon ausgenommen sind Einkünfte, die nach § 47<sup>bis</sup> besteuert werden.
+<sup>1</sup> Im Ausland wohnhafte Arbeitnehmer, die hier für kurze Dauer, als Grenzgänger oder Wochenaufenthalter oder als leitende Angestellte für einen Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erwerbstätig sind, entrichten für ihr Einkommen aus unselbständiger Erwerbstätigkeit sowie für die an dessen Stelle tretenden Ersatzeinkünfte die Quellensteuer nach den §§ 114<sup>bis</sup>–114<sup>quater</sup>.\*
 
 ###### § 115<sup>bis</sup> II. Künstler, Sportler und Referenten
 
@@ -1460,11 +1484,14 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 | bei Tageseinkünften von 1001–3000 Franken | 18% |
 | bei Tageseinkünften über 3000 Franken | 25% |
 
-<sup>3</sup> Als Tageseinkünfte gelten die Bruttoeinkünfte einschliesslich aller Zulagen und Nebenbezüge nach Abzug der Gewinnungskosten.
+<sup>3</sup> Als Tageseinkünfte gelten die Bruttoeinkünfte einschliesslich aller Zulagen und Nebenbezüge nach Abzug der Gewinnungskosten. Diese betragen:\*
+
+- a)\* 50% der Bruttoeinkünfte bei Künstlern;
+- b)\* 20% der Bruttoeinkünfte bei Sportlern sowie Referenten.
 
 <sup>4</sup> Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
-<sup>5</sup> Das Finanzdepartement kann für die abzugsfähigen Gewinnungskosten einen Pauschalabzug festlegen.
+<sup>5</sup> …\*
 
 <sup>6</sup> Der mit der Organisation der Darbietung im Kanton beauftragte Veranstalter haftet solidarisch für die Entrichtung der Steuer.
 
@@ -1486,13 +1513,13 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>1</sup> Im Ausland wohnhafte Empfänger von Pensionen, Ruhegehältern oder anderen Vergütungen, die sie aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz oder Betriebsstätte im Kanton erhalten, sind für diese Leistungen steuerpflichtig.\*
 
-<sup>2</sup> Die Steuer auf periodischen Leistungen beträgt 5% der Bruttoeinkünfte; bei Kapitalleistungen legt der Regierungsrat einen einheitlichen Tarif fest. Er berücksichtigt dabei § 47 Absatz 2 und die direkte Bundessteuer.\*
+<sup>2</sup> Die Steuer auf periodischen Leistungen beträgt 5% der Bruttoeinkünfte; der Regierungsrat legt den Tarif für Kapitalleistungen fest. Er berücksichtigt dabei § 47 Absatz 2 und die direkte Bundessteuer.\*
 
 ###### § 115<sup>sexies</sup> VI. Empfänger von privatrechtlichen Vorsorgeleistungen
 
 <sup>1</sup> Im Ausland wohnhafte Empfänger von Leistungen aus privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton sind hierfür steuerpflichtig.
 
-<sup>2</sup> Die Steuer auf periodischen Leistungen beträgt 5% der Bruttoeinkünfte; bei Kapitalleistungen legt der Regierungsrat einen einheitlichen Tarif fest. Er berücksichtigt dabei § 47 Absatz 2 und die direkte Bundessteuer.\*
+<sup>2</sup> Die Steuer auf periodischen Leistungen beträgt 5% der Bruttoeinkünfte; der Regierungsrat legt den Tarif für Kapitalleistungen fest. Er berücksichtigt dabei § 47 Absatz 2 und die direkte Bundessteuer.\*
 
 ###### § 115<sup>septies</sup> VII. Arbeitnehmer bei internationalen Transporten
 
@@ -1506,13 +1533,39 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>3</sup> Die Steuer beträgt 20% der steuerbaren Einkünfte.
 
-###### § 116 VIII. Begriffsbestimmung
+###### § 115<sup>nonies</sup>\* VII<sup>ter</sup>. Empfänger von rückvergüteten AHV-Beiträgen
 
-<sup>1</sup> Als im Ausland wohnhafte Steuerpflichtige nach den §§ 115<sup>bis</sup>-115<sup>octies</sup> gelten natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.\*
+<sup>1</sup> Im Ausland wohnhafte Empfänger, die Leistungen nach Artikel 18 Absatz 3 AHVG[^36] erhalten, werden für diese Leistungen an der Quelle besteuert.
 
-###### § 117 IX. Abgegoltene Steuer
+###### § 115<sup>decies</sup>\* VII<sup>quater</sup>. Nachträgliche ordentliche Veranlagung auf Antrag
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des Staates, der Einwohner- und Kirchgemeinden; er erhöht sich um die entsprechenden Ansätze für die direkte Bundessteuer.
+<sup>1</sup> Personen, die nach § 115 oder § 115<sup>septies</sup> der Quellensteuer unterliegen, können für jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nachträgliche ordentliche Veranlagung beantragen, wenn:
+
+- a) der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der Einkünfte des Ehegatten, in der Schweiz steuerbar ist;
+- b) ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist; oder
+- c) eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in einem Doppelbesteuerungsabkommen vorgesehen sind.
+
+<sup>2</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+
+<sup>3</sup> Die Voraussetzungen nach Absatz 1 und das Verfahren richten sich nach den Vorgaben des Eidgenössischen Finanzdepartements.
+
+<sup>4</sup> Personen, die nach Absatz 1 eine nachträgliche ordentliche Veranlagung beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse bezeichnet oder verliert die Zustelladresse während des Veranlagungsverfahrens ihre Gültigkeit, so gewährt das kantonale Steueramt der steuerpflichtigen Person eine angemessene Frist für die Bezeichnung einer gültigen Zustelladresse. Läuft diese Frist unbenutzt ab, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden direkten Bundessteuern sowie der Staats-, Gemeinde- und Kirchensteuern auf dem Erwerbseinkommen. § 137 Absatz 2 gilt sinngemäss.
+
+###### § 115<sup>undecies</sup>\* VII<sup>quinquies</sup>. Nachträgliche ordentliche Veranlagung von Amtes wegen
+
+<sup>1</sup> Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, kann das kantonale Steueramt von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder zuungunsten der steuerpflichtigen Person verlangen.
+
+<sup>2</sup> Die Voraussetzungen nach Absatz 1 richten sich nach den Vorgaben des Eidgenössischen Finanzdepartements.
+
+###### § 116\* …
+
+###### § 117 VIII. Abgegoltene Steuer\*
+
+<sup>1</sup> Die Quellensteuer tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des Bundes, des Staates und der Einwohner- und Kirchgemeinden auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt.\*
+
+<sup>2</sup> Bei Zweiverdienerehepaaren kann eine Korrektur des steuersatzbestimmenden Erwerbseinkommens für den Ehegatten vorgesehen werden.\*
+
+<sup>3</sup> Von der Quellensteuer ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 47<sup>bis</sup> unterstehen.\*
 
 ## 2.5. Behörden und Verfahren
 
@@ -1702,7 +1755,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>2</sup> Stillstand und Unterbrechung der Verjährung richten sich sinngemäss nach § 138 Absätze 2 und 3.\*
 
-<sup>3</sup> Die Verjährung tritt in jedem Fall 10 Jahre nach Ablauf des Jahres ein, in dem die Steuern rechtskräftig festgesetzt worden sind. Vorbehalten bleiben die längeren Verjährungsfristen gemäss Artikel 149a des Bundesgesetzes über Schuldbetreibung und Konkurs[^33].\*
+<sup>3</sup> Die Verjährung tritt in jedem Fall 10 Jahre nach Ablauf des Jahres ein, in dem die Steuern rechtskräftig festgesetzt worden sind. Vorbehalten bleiben die längeren Verjährungsfristen gemäss Artikel 149a des Bundesgesetzes über Schuldbetreibung und Konkurs[^37].\*
 
 <sup>4</sup> Steuerforderungen, für die ein Grundpfand eingetragen ist, unterliegen keiner Verjährung.\*
 
@@ -1737,7 +1790,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 <sup>2</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen:\*
 
 - a)\* die unterzeichnete Jahresrechnung der Steuerperiode gemäss den Vorschriften des Obligationenrechts über die Rechnungslegung (Bilanz, Erfolgsrechnung, Anhang) oder
-- b)\* bei vereinfachter Buchführung nach Artikel 957 Absatz 2 des Obligationenrechts[^34] (OR): Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode.
+- b)\* bei vereinfachter Buchführung nach Artikel 957 Absatz 2 des Obligationenrechts[^38] (OR): Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode.
 
 <sup>3</sup> Kapitalgesellschaften und Genossenschaften haben zudem das Eigenkapital gemäss § 104 am Ende der Steuerperiode oder der Steuerpflicht auszuweisen.\*
 
@@ -1747,7 +1800,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>2</sup> Auf Verlangen müssen sie insbesondere mündlich oder schriftlich Auskunft erteilen, Geschäftsbücher und Belege vorlegen und weitere Bescheinigungen beibringen. Die Veranlagungsbehörde kann sich vom Steuerpflichtigen auch Urkunden über den Geschäftsverkehr mit Dritten vorlegen lassen; auf ihr Verlangen hat der Steuerpflichtige auch die Namen der Personen zu nennen, mit denen er Rechtsgeschäfte getätigt oder denen er geldwerte Leistungen erbracht hat, und über seine vertraglichen Beziehungen zu diesen Personen und die gegenseitigen Leistungen und Ansprüche Auskunft zu geben. Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
 
-<sup>3</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen Geschäftsbücher und Aufstellungen nach § 141 Absatz 2 und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet sich nach den Artikeln 957-958f OR[^35]. \*
+<sup>3</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen Geschäftsbücher und Aufstellungen nach § 141 Absatz 2 und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet sich nach den Artikeln 957-958f OR[^39]. \*
 
 ###### § 143 2. Bescheinigungspflicht Dritter
 
@@ -1851,14 +1904,14 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 - a) bei Fälligkeit von Geldleistungen die geschuldete Steuer ungeachtet allfälliger Einwände oder Lohnpfändungen zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer vom Steuerpflichtigen einzufordern;
 - b) dem Steuerpflichtigen eine Aufstellung oder Bestätigung über den Steuerabzug sowie auf Verlangen einen Lohnausweis auszustellen;
 - c) die Steuern periodisch dem Kantonalen Steueramt abzuliefern, mit ihr darüber abzurechnen, ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren und ihr auf Verlangen mündlich oder schriftlich Auskunft zu erteilen;
-- d) Steuerpflichtige, die der nachträglichen Veranlagung (§ 114<sup>sexies</sup> Abs. 2) unterliegen, dem Kantonalen Steueramt alljährlich unaufgefordert zu melden.
+- d)\* Steuerpflichtige, die der nachträglichen Veranlagung (§ 114<sup>quinquies</sup> Abs. 1 Bst. a) unterliegen, dem Kantonalen Steueramt alljährlich unaufgefordert zu melden.
 - e)\* die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; der Arbeitgeber schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
 
-<sup>2</sup> Der Steuerabzug ist auch dann vorzunehmen, wenn der Arbeitnehmer in einem anderen Kanton Wohnsitz oder Aufenthalt hat.
+<sup>2</sup> Der Quellensteuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem anderen Kanton steuerpflichtig ist.\*
 
 <sup>3</sup> Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer. Liefert er die Steuer nicht ab, haften bei juristischen Personen die verantwortlichen Organe, wenn dies auf ihr vorsätzliches oder grobfahrlässiges Verhalten zurückzuführen ist.\*
 
-<sup>4</sup> Bei ordnungsgemässer Mitwirkung erhält er eine Bezugsprovision, deren Ansatz das Finanzdepartement festlegt.
+<sup>4</sup> Der Schuldner der steuerbaren Leistung erhält bei ordnungsgemässer Mitwirkung eine Bezugsprovision von 1-2% des gesamten Quellensteuerbetrags; das Kantonale Steueramt setzt die Bezugsprovision innerhalb dieses Rahmens fest. Für Kapitalleistungen beträgt die Bezugsprovision 1% des gesamten Quellensteuerbetrags, jedoch höchstens 50 Franken pro Kapitalleistung für die Quellensteuer der direkten Bundessteuer sowie der Staats-, Gemeinde- und Kirchensteuern.\*
 
 ###### § 154 2. Des Steuerpflichtigen
 
@@ -1866,9 +1919,14 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 ###### § 155 III. Verfügung und Rechtsmittel
 
-<sup>1</sup> Ist der Steuerpflichtige, der Schuldner der steuerbaren Leistung oder die Gemeinde mit dem Steuerabzug nicht einverstanden, können sie bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres von der Veranlagungsbehörde eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
+<sup>1</sup> Die steuerpflichtige Person kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen, wenn sie:\*
 
-<sup>2</sup> Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
+- a)\* mit dem Quellensteuerabzug gemäss Bescheinigung nach § 153 nicht einverstanden ist; oder
+- b)\* die Bescheinigung nach § 153 vom Arbeitgeber nicht erhalten hat.
+
+<sup>1<sup>bis</sup></sup> Der Schuldner der steuerbaren Leistung kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.\*
+
+<sup>2</sup> Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer zu erheben.\*
 
 <sup>3</sup> Verfügungen über Quellensteuern stehen Veranlagungsverfügungen gleich. Der Steuerpflichtige, der Schuldner der steuerbaren Leistung, das Finanzdepartement oder die beteiligte Gemeinde können dagegen bei der Veranlagungsbehörde Einsprache, gegen deren Einspracheentscheid Rekurs beim Kantonalen Steuergericht erheben.
 
@@ -1876,27 +1934,41 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>1</sup> Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, so verpflichtet ihn die Veranlagungsbehörde zur Nachzahlung. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt vorbehalten.
 
-<sup>2</sup> Ist der Nachbezug beim Schuldner der steuerbaren Leistung nicht möglich, kann das Kantonale Steueramt den Steuerpflichtigen zur Nachzahlung der von ihm geschuldeten Quellensteuern verpflichten.
+<sup>2</sup> Die steuerpflichtige Person kann von der Veranlagungsbehörde zur Nachzahlung der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn die ausbezahlte steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt wurde und ein Nachbezug beim Schuldner der steuerbaren Leistung nicht möglich ist.\*
 
 <sup>3</sup> Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen.
 
 <sup>4</sup> Das Kantonale Steueramt kann dem Steuerpflichtigen zuviel abgezogene und abgerechnete Quellensteuern auch direkt zurückerstatten.
 
-###### § 157 V. Verteilung der Quellensteuer 1. Innerkantonal
+###### § 157 V. Örtliche Zuständigkeit und Verteilung der Quellensteuer 1. Örtliche Zuständigkeit\*
 
-<sup>1</sup> Der Regierungsrat bestimmt, in welchem Verhältnis die Quellensteuer nach Abzug des Anteils für die direkte Bundessteuer zwischen dem Staat, den Einwohner- und Kirchgemeinden verteilt wird.
+<sup>1</sup> Der Schuldner der steuerbaren Leistung berechnet und erhebt die Quellensteuer wie folgt:\*
 
-###### § 158 2. Erhebung im interkantonalen Verhältnis; a) Ausserkantonale Steuerpflichtige
+- a)\* für Arbeitnehmer nach § 114: nach dem Recht jenes Kantons, in dem der Arbeitnehmer bei Fälligkeit der steuerbaren Leistung seinen steuerrechtlichen Wohnsitz oder Aufenthalt hat;
+- b)\* für Personen nach § 115 und § 115<sup>ter</sup>-115<sup>octies</sup>: nach dem Recht jenes Kantons, in dem der Schuldner der steuerbaren Leistung bei Fälligkeit der steuerbaren Leistung seinen steuerrechtlichen Wohnsitz oder Aufenthalt oder seinen Sitz oder die Verwaltung hat; wird die steuerbare Leistung von einer Betriebsstätte in einem anderen Kanton oder von der Betriebsstätte eines Unternehmens ohne Sitz oder tatsächliche Verwaltung in der Schweiz ausgerichtet, so richten sich die Berechnung und die Erhebung der Quellensteuer nach dem Recht des Kantons, in dem die Betriebsstätte liegt;
+- c)\* für Personen nach § 115<sup>bis</sup>: nach dem Recht jenes Kantons, in dem der Künstler, Sportler oder Referent seine Tätigkeit ausübt.
 
-<sup>1</sup> Ist der Gläubiger der steuerbaren Leistung nicht im Kanton steuerpflichtig, überweist das Kantonale Steueramt die eingegangenen Steuerbeträge der Steuerbehörde des Kantons, in welchem der Gläubiger steuerpflichtig ist.
+<sup>2</sup> Ist der Arbeitnehmer nach § 115-115<sup>nonies</sup> Wochenaufenthalter, so gilt Absatz 1 Buchstabe a sinngemäss.\*
 
-###### § 159 b) Ausserkantonale Schuldner
+<sup>3</sup> Der Schuldner der steuerbaren Leistung überweist die Quellensteuer an den nach Absatz 1 zuständigen Kanton.\*
 
-<sup>1</sup> Steuerpflichtige mit ausserkantonalen Schuldnern unterliegen der Quellensteuer nach diesem Gesetz.
+<sup>4</sup> Für die nachträgliche ordentliche Veranlagung ist zuständig:\*
 
-<sup>2</sup> Die vom ausserkantonalen Schuldner abgezogene und überwiesene Steuer wird an die nach diesem Gesetz geschuldete Steuer angerechnet.
+- a) für Arbeitnehmer nach Absatz 1 Buchstabe a: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht ihren steuerrechtlichen Wohnsitz oder Aufenthalt hatte;
+- b) für Personen nach Absatz 1 Buchstabe b: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht erwerbstätig war;
+- c) für Arbeitnehmer nach Absatz 2: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht Wochenaufenthalt hatte.
 
-<sup>3</sup> Dem Steuerpflichtigen werden zuviel bezogene Steuern zurückerstattet; zu wenig bezogene Steuern werden von ihm nachgefordert.
+###### § 158 2. Innerkantonales Verhältnis\*
+
+<sup>1</sup> Der Regierungsrat bestimmt, in welchem Verhältnis die Quellensteuer nach Abzug des Anteils für die direkte Bundessteuer zwischen dem Staat, den Einwohner- und Kirchgemeinden verteilt wird.\*
+
+###### § 159 3. Interkantonales Verhältnis\*
+
+<sup>1</sup> Der nach § 157 Absatz 4 zuständige Kanton hat Anspruch auf allfällige im Kalenderjahr an andere Kantone überwiesene Quellensteuerbeträge. Zu viel bezogene Steuern werden dem Arbeitnehmer zurückerstattet, zu wenig bezogene Steuern nachgefordert. \*
+
+<sup>2</sup> Die Kantone leisten einander bei der Erhebung der Quellensteuer unentgeltliche Amts- und Rechtshilfe.\*
+
+<sup>3</sup> …\*
 
 ###### § 159<sup>bis</sup>\* VI. Verfahren bei Erhebung der Steuer auf kleinen Arbeitsentgelten
 
@@ -2135,7 +2207,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>2</sup> Hat der Zahlungspflichtige keinen Wohnsitz in der Schweiz oder sind ihm gehörende Vermögenswerte mit Arrest belegt, so kann die Betreibung ohne vorherige Mahnung eingeleitet werden.
 
-<sup>3</sup> Die rechtskräftigen Veranlagungen, Verfügungen und Entscheide der mit dem Vollzug dieses Gesetzes betrauten Behörden stehen vollstreckbaren Gerichtsurteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^36] gleich.
+<sup>3</sup> Die rechtskräftigen Veranlagungen, Verfügungen und Entscheide der mit dem Vollzug dieses Gesetzes betrauten Behörden stehen vollstreckbaren Gerichtsurteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^40] gleich.
 
 <sup>4</sup> Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
 
@@ -2184,15 +2256,15 @@ Die Veranlagungsbehörde entscheidet endgültig. Vorbehalten bleiben die Absätz
 
 ###### § 184 V. Steuersicherung 1. Sicherstellung
 
-<sup>1</sup> Hat der Steuerpflichtige keinen Wohnsitz in der Schweiz oder erscheinen die von ihm geschuldeten Staats- oder Gemeindesteuern als gefährdet, so können das Kantonale Steueramt, die Veranlagungs- und die Bezugsbehörden auch vor der rechtskräftigen Feststellung des Steuerbetrages jederzeit Sicherstellung verlangen. Die Verfügung gibt den sicherzustellenden Betrag an und ist sofort vollstreckbar. Sie ist einem gerichtlichen Urteil im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^37] gleichgestellt.
+<sup>1</sup> Hat der Steuerpflichtige keinen Wohnsitz in der Schweiz oder erscheinen die von ihm geschuldeten Staats- oder Gemeindesteuern als gefährdet, so können das Kantonale Steueramt, die Veranlagungs- und die Bezugsbehörden auch vor der rechtskräftigen Feststellung des Steuerbetrages jederzeit Sicherstellung verlangen. Die Verfügung gibt den sicherzustellenden Betrag an und ist sofort vollstreckbar. Sie ist einem gerichtlichen Urteil im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^41] gleichgestellt.
 
 <sup>2</sup> Die Sicherstellungsverfügung wird dem Steuerpflichtigen schriftlich eröffnet. Sie kann innert 30 Tagen mit Rekurs an das Kantonale Steuergericht angefochten werden. Der Rekurs hemmt die Vollstreckung der Sicherstellungsverfügung nicht.\*
 
 ###### § 184<sup>bis</sup>\* 1<sup>bis</sup>. Arrest
 
-<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^38]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^42]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 
-<sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes über Schuldbetreibung und Konkurs[^39] ist nicht zulässig.\*
+<sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes über Schuldbetreibung und Konkurs[^43] ist nicht zulässig.\*
 
 ###### § 185 2. Löschung im Handelsregister
 
@@ -2302,7 +2374,7 @@ wird mit Busse bestraft.\*
 <sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden:
 
 - a) nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz,
-- b) nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes (FusG) vom 3. Oktober 2003[^40] (FusG) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
+- b) nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes (FusG) vom 3. Oktober 2003[^44] (FusG) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
 - c) nach einer Absorption (Artikel 3 Absatz 1 Buchstabe a FusG) oder Abspaltung (Artikel 29 Buchstabe b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
@@ -2382,7 +2454,7 @@ wird mit Busse bestraft.\*
 
 ###### § 204 III. Anwendung des Schweizerischen Strafgesetzbuches
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^41] sind anwendbar, soweit dieses Gesetz nichts anderes vorschreibt.
+<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^45] sind anwendbar, soweit dieses Gesetz nichts anderes vorschreibt.
 
 <sup>2</sup> Artikel 49 des Strafgesetzbuches ist nur auf die Freiheitsstrafe anwendbar.\*
 
@@ -2396,8 +2468,8 @@ wird mit Busse bestraft.\*
 
 <sup>2</sup> Als Grundstücke gelten
 
-- a) die Grundstücke im Sinne von Artikel 655 ZGB[^42];
-- b) Rechtsameanteile im Sinne von § 45 des Einführungsgesetzes zum ZGB vom 4. April 1954[^43];
+- a) die Grundstücke im Sinne von Artikel 655 ZGB[^46];
+- b) Rechtsameanteile im Sinne von § 45 des Einführungsgesetzes zum ZGB vom 4. April 1954[^47];
 - c) Bauten auf fremdem Boden, ausgenommen Fahrnisbauten.
 
 <sup>3</sup> Den Grundstücken sind Grundstücksanteile gleichgestellt.
@@ -2445,7 +2517,7 @@ wird mit Busse bestraft.\*
 
 ###### § 211\* 2. Landwirtschaftliche Grundstücke
 
-<sup>1</sup> Beim Erwerb von landwirtschaftlichen Grundstücken, auf die das Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991[^44] anwendbar ist, ist der Übernahmepreis, mindestens aber der Ertragswert, massgebend.
+<sup>1</sup> Beim Erwerb von landwirtschaftlichen Grundstücken, auf die das Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991[^48] anwendbar ist, ist der Übernahmepreis, mindestens aber der Ertragswert, massgebend.
 
 ###### § 212\* V. Steuerberechnung
 
@@ -2463,7 +2535,7 @@ wird mit Busse bestraft.\*
 
 <sup>1</sup> Gegen die Veranlagung können der Steuerpflichtige und das Finanzdepartement beim Kantonalen Steueramt schriftlich Einsprache erheben.
 
-<sup>2</sup> Ist der Verkehrswert streitig, so holt die Veranlagungsbehörde im Einspracheverfahren ein Gutachten ein; die Kosten werden nach dem Ausgang des Verfahrens auferlegt; § 38 Absatz 1 des Verwaltungsrechtspflegegesetzes[^45] ist anwendbar.\*
+<sup>2</sup> Ist der Verkehrswert streitig, so holt die Veranlagungsbehörde im Einspracheverfahren ein Gutachten ein; die Kosten werden nach dem Ausgang des Verfahrens auferlegt; § 38 Absatz 1 des Verwaltungsrechtspflegegesetzes[^49] ist anwendbar.\*
 
 <sup>3</sup> Gegen den Einspracheentscheid können der Steuerpflichtige und das Finanzdepartement Rekurs beim Kantonalen Steuergericht erheben.
 
@@ -2516,7 +2588,7 @@ wird mit Busse bestraft.\*
 
 <sup>2</sup> Nutzungsrechte und Rechte auf wiederkehrende Leistungen werden zum Barwert angerechnet.
 
-<sup>3</sup> Für landwirtschaftliche Grundstücke und Gewerbe, auf die das Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991[^46] anwendbar ist, sowie für das Betriebsinventar ist der Anrechnungswert, mindestens aber der Ertrags- oder Nutzwert, massgebend.\*
+<sup>3</sup> Für landwirtschaftliche Grundstücke und Gewerbe, auf die das Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991[^50] anwendbar ist, sowie für das Betriebsinventar ist der Anrechnungswert, mindestens aber der Ertrags- oder Nutzwert, massgebend.\*
 
 <sup>4</sup> Fällige Kapitalleistungen aus Versicherungen werden mit der ausbezahlten Summe, nicht fällige mit dem Rückkaufswert bewertet.\*
 
@@ -2526,7 +2598,7 @@ wird mit Busse bestraft.\*
 
 - a) die Schulden des Erblassers;
 - b) die Todesfallkosten sowie die Kosten der Willensvollstreckung und der amtlichen Erbschaftsverwaltung;
-- c) die Ansprüche der Hausgenossen nach Artikel 606 ZGB[^47];
+- c) die Ansprüche der Hausgenossen nach Artikel 606 ZGB[^51];
 - d) Vorausbezüge für noch nicht erzogene und gebrechliche Nachkommen nach Artikel 631 Absatz 2 ZGB;
 - e) Entschädigungen an Kinder und Grosskinder nach Artikel 334 und 334<sup>bis</sup> ZGB (Lidlöhne).
 
@@ -2709,7 +2781,7 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 <sup>1</sup> Gegen die Veranlagungsverfügung können der Steuerpflichtige und das Finanzdepartement beim Kantonalen Steueramt Einsprache, gegen deren Einspracheentscheid Rekurs beim Kantonalen Steuergericht erheben.
 
-<sup>2</sup> Ist die Bewertung gemäss § 220 im Einspracheverfahren streitig und holt die Veranlagungsbehörde ein Gutachten ein, werden die Kosten nach dem Ausgang des Verfahrens auferlegt; § 38 Absatz 1 des Verwaltungsrechtspflegegesetzes[^48] ist anwendbar.\*
+<sup>2</sup> Ist die Bewertung gemäss § 220 im Einspracheverfahren streitig und holt die Veranlagungsbehörde ein Gutachten ein, werden die Kosten nach dem Ausgang des Verfahrens auferlegt; § 38 Absatz 1 des Verwaltungsrechtspflegegesetzes[^52] ist anwendbar.\*
 
 ###### § 243 3. Fälligkeit, Bezug und Steuersicherung
 
@@ -2791,7 +2863,7 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 ###### § 249<sup>bis</sup>\* 5. Beginn und Ende der Steuerpflicht
 
-<sup>1</sup> Für die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit im Verhältnis zwischen den Gemeinden werden das Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^49] und die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung sinngemäss angewendet.
+<sup>1</sup> Für die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit im Verhältnis zwischen den Gemeinden werden das Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^53] und die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung sinngemäss angewendet.
 
 ###### § 250 II. Steuerteilung zwischen den Gemeinden 1. Grundsätze
 
@@ -2874,11 +2946,11 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden Erlasse aufgehoben, insbesondere
 
-- a) das Gesetz über die direkte Staats- und Gemeindesteuer vom 29. Januar 1961[^50] mit Ausnahme von § 6bis Absatz l, welcher erst 3 Jahre nach Inkrafttreten des Gesetzes über den direkten Finanzausgleich vom 2. Dezember 1984[^51] ausser Kraft tritt; vorbehalten ist § 261;
-- b) das Gesetz über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919[^52];
-- c) das Gesetz über Sparmassnahmen des Staates vom 12. Februar 1933[^53];
-- d) das Gesetz über Handänderungsgebühren von Erbschaften und Käufen vom 9. Mai 1835[^54];
-- e) die Abänderung des Gesetzes für den Bezug der Handänderungsgebühren von Erbschaften vom 13. Dezember 1848[^55].
+- a) das Gesetz über die direkte Staats- und Gemeindesteuer vom 29. Januar 1961[^54] mit Ausnahme von § 6bis Absatz l, welcher erst 3 Jahre nach Inkrafttreten des Gesetzes über den direkten Finanzausgleich vom 2. Dezember 1984[^55] ausser Kraft tritt; vorbehalten ist § 261;
+- b) das Gesetz über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919[^56];
+- c) das Gesetz über Sparmassnahmen des Staates vom 12. Februar 1933[^57];
+- d) das Gesetz über Handänderungsgebühren von Erbschaften und Käufen vom 9. Mai 1835[^58];
+- e) die Abänderung des Gesetzes für den Bezug der Handänderungsgebühren von Erbschaften vom 13. Dezember 1848[^59].
 
 ###### § 260 II. Änderung bisherigen Rechts
 
@@ -2886,7 +2958,7 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 ###### § 261 III. Übergangsbestimmungen 1. Anwendung alten Rechts
 
-<sup>1</sup> Ausserordentliche, nicht periodisch fliessende Einkünfte, die im letzten Jahr vor Inkrafttreten dieses Gesetzes erzielt werden und nach diesem Gesetz nicht für ein ganzes Steuerjahr der Steuer unterliegen, werden mit einer vollen Jahressteuer für das letzte Jahr vor dem Inkrafttreten dieses Gesetzes erfasst. § 54 des Gesetzes über die direkte Staats- und Gemeindesteuer vom 29. Januar 1961[^56] ist anwendbar. Ausgenommen sind Kapitalgewinne auf beweglichem Privatvermögen.
+<sup>1</sup> Ausserordentliche, nicht periodisch fliessende Einkünfte, die im letzten Jahr vor Inkrafttreten dieses Gesetzes erzielt werden und nach diesem Gesetz nicht für ein ganzes Steuerjahr der Steuer unterliegen, werden mit einer vollen Jahressteuer für das letzte Jahr vor dem Inkrafttreten dieses Gesetzes erfasst. § 54 des Gesetzes über die direkte Staats- und Gemeindesteuer vom 29. Januar 1961[^60] ist anwendbar. Ausgenommen sind Kapitalgewinne auf beweglichem Privatvermögen.
 
 <sup>2</sup> Bürger- und Kirchgemeinden, die bisher auf die im Vorjahr ermittelten Staatssteuerfaktoren abgestellt haben, erfassen die im zweitletzten Jahr vor Inkrafttreten dieses Gesetzes erzielten ausserordentlichen, nicht periodisch fliessenden Einkünfte, unter Berücksichtigung des übrigen Einkommens dieses Jahres, mit einer vollen Jahressteuer für dieses Jahr. Auf die im letzten Jahr vor Inkrafttreten dieses Gesetzes erzielten ausserordentlichen, nicht periodisch fliessenden Einkünfte ist Absatz 1 sinngemäss anwendbar.
 
@@ -2900,13 +2972,13 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 ###### § 264 IV. Inkrafttreten und Vollzug
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk und Publikation im Amtsblatt, § 260 Absätze 1 und 2 nach Genehmigung durch den Bundesrat[^57], am 1. Januar 1986 in Kraft.
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk und Publikation im Amtsblatt, § 260 Absätze 1 und 2 nach Genehmigung durch den Bundesrat[^61], am 1. Januar 1986 in Kraft.
 
 <sup>2</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
 
 <sup>3</sup> Der Kantonsrat bewilligt die zum Vollzug des Gesetzes erforderlichen personellen und technischen Mittel.
 
-<sup>4</sup> Solange Artikel 62 Absatz 3 der Kantonsverfassung vom 23. Oktober 1887 in der Fassung vom 29. Januar 1961[^58] in Kraft steht, werden die Kapitalleistungen, Kapitalzahlungen und Liquidationsgewinne mit Vorsorgecharakter (§ 47) und die Grundstückgewinne (§§ 48-59) zusammen mit den übrigen Einkünften besteuert.
+<sup>4</sup> Solange Artikel 62 Absatz 3 der Kantonsverfassung vom 23. Oktober 1887 in der Fassung vom 29. Januar 1961[^62] in Kraft steht, werden die Kapitalleistungen, Kapitalzahlungen und Liquidationsgewinne mit Vorsorgecharakter (§ 47) und die Grundstückgewinne (§§ 48-59) zusammen mit den übrigen Einkünften besteuert.
 
 # 6. Übergangs- und Schlussbestimmungen zur Teilrevision 1994\*
 
@@ -2914,8 +2986,8 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Gesetzesänderung sind alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere
 
-- a) § 7 des Gesetzes über die Solothurner Kantonalbank vom 11. Juni 1922[^59];
-- b) § 303 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^60].
+- a) § 7 des Gesetzes über die Solothurner Kantonalbank vom 11. Juni 1922[^63];
+- b) § 303 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^64].
 
 ###### § 266 II. Übergangsbestimmungen 1. Kapitalleistungen aus Vorsorge
 
@@ -2957,7 +3029,7 @@ Ab 2’000’000 Franken beträgt die Nachlasstaxe 12 Promille.
 
 ###### § 273 I. Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Gesetzesänderung sind alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere § 105 Absatz 1 Buchstabe e des Gemeindegesetzes vom 16. Februar 1992[^61].
+<sup>1</sup> Mit dem Inkrafttreten dieser Gesetzesänderung sind alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere § 105 Absatz 1 Buchstabe e des Gemeindegesetzes vom 16. Februar 1992[^65].
 
 ###### § 274 II. Übergangsbestimmungen 1. Kapitalversicherungen mit Einmalprämie
 
@@ -3426,7 +3498,7 @@ GS 90, 185
 | 21.10.2007 | 01.01.2008 | § 72 | totalrevidiert | - |
 | 21.10.2007 | 01.01.2012 | § 72 Abs. 1 | geändert | GS 102, 221 |
 | 21.10.2007 | 01.01.2012 | § 72 Abs. 1, Tabelle, "0,75 Promille" | umbenannt | GS 102, 221 |
-| 21.10.2007 | 01.01.2012 | § 72 Abs. 1, Tabelle, "1,00 Promille" | umbenannt | GS 102, 221 |
+| 21.10.2007 | 01.01.2012 | § 72 Abs. 1, Tabelle, "1,0 Promille" | umbenannt | GS 102, 221 |
 | 21.10.2007 | 01.01.2012 | § 72 Abs. 1, Tabelle, "1,25 Promille" | umbenannt | GS 102, 221 |
 | 21.10.2007 | 01.01.2008 | § 84 Abs. 1 | geändert | - |
 | 21.10.2007 | 01.01.2008 | § 86<sup>bis</sup> | Sachüberschrift geändert | - |
@@ -3642,7 +3714,9 @@ GS 90, 185
 | 09.02.2020 | 01.01.2020 | § 9 Abs. 1, c) | geändert | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 10 Abs. 1, e) | geändert | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 10 Abs. 1, h) | geändert | GS 2020, 5 |
+| 09.02.2020 | 01.01.2021 | § 24<sup>bis</sup> Abs. 1 | geändert | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 24<sup>ter</sup> | eingefügt | GS 2020, 5 |
+| 09.02.2020 | 01.01.2021 | § 26 Abs. 1, b) | geändert | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 26 Abs. 3 | geändert | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 26 Abs. 4 | eingefügt | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 26 Abs. 5 | eingefügt | GS 2020, 5 |
@@ -3670,6 +3744,9 @@ GS 90, 185
 | 09.02.2020 | 01.01.2020 | § 49 Abs. 2, d) | geändert | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 49 Abs. 2, e) | eingefügt | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 54 Abs. 4 | eingefügt | GS 2020, 5 |
+| 09.02.2020 | 01.01.2021 | § 72 Abs. 1 | geändert | GS 2020, 5 |
+| 09.02.2020 | 01.01.2021 | § 72 Abs. 1, Tabelle, "1,0 Promille" | eingefügt | GS 2020, 5 |
+| 09.02.2020 | 01.01.2021 | § 72 Abs. 1, Tabelle, "1,4 Promille" | eingefügt | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 85 Abs. 2, c) | geändert | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 85 Abs. 3, b) | geändert | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 86<sup>bis</sup> Abs. 4 | geändert | GS 2020, 5 |
@@ -3730,6 +3807,85 @@ GS 90, 185
 | 09.02.2020 | 01.01.2020 | § 289 | eingefügt | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 290 | eingefügt | GS 2020, 5 |
 | 09.02.2020 | 01.01.2020 | § 291 | eingefügt | GS 2020, 5 |
+| 02.09.2020 | 01.01.2021 | § 41 Abs. 1, l), 1. | geändert | GS 2020, 47 |
+| 02.09.2020 | 01.01.2021 | § 41 Abs. 1, l), 2. | geändert | GS 2020, 47 |
+| 02.09.2020 | 01.01.2021 | § 48 Abs. 1, d) | aufgehoben | GS 2020, 47 |
+| 02.09.2020 | 01.01.2021 | § 48 Abs. 1, e) | geändert | GS 2020, 48 |
+| 02.09.2020 | 01.01.2021 | § 50 Abs. 1, f) | geändert | GS 2020, 47 |
+| 02.09.2020 | 01.01.2021 | § 51 Abs. 4 | aufgehoben | GS 2020, 48 |
+| 02.09.2020 | 01.01.2021 | § 72 Abs. 1, Tabelle, "1,0 Promille" | umbenannt | GS 2020, 48 |
+| 02.09.2020 | 01.01.2021 | § 72 Abs. 1, Tabelle, "1,0 Promille" | umbenannt | GS 2020, 48 |
+| 02.09.2020 | 01.01.2021 | § 72 Abs. 1, Tabelle, "1,4 Promille" | umbenannt | GS 2020, 48 |
+| 02.09.2020 | 01.01.2021 | § 72 Abs. 1, Tabelle, "1,4 Promille" / "Vermögen" | geändert | GS 2020, 48 |
+| 02.09.2020 | 01.01.2021 | § 72 Abs. 1, Tabelle, "1,5 Promille" | eingefügt | GS 2020, 48 |
+| 02.09.2020 | 01.01.2021 | § 90 Abs. 1, b) | geändert | GS 2020, 47 |
+| 02.09.2020 | 01.01.2021 | § 90 Abs. 1, c) | geändert | GS 2020, 47 |
+| 02.09.2020 | 01.01.2021 | § 98 Abs. 7 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114 Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114 Abs. 2 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>bis</sup> Abs. 2, a) | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>bis</sup> Abs. 2, b) | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>bis</sup> Abs. 2, c) | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>ter</sup> | Sachüberschrift geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>ter</sup> Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>ter</sup> Abs. 2 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quater</sup> Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quater</sup> Abs. 2 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quater</sup> Abs. 2<sup>bis</sup> | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quater</sup> Abs. 3 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quinquies</sup> | Sachüberschrift geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quinquies</sup> Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quinquies</sup> Abs. 1, a) | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quinquies</sup> Abs. 1, b) | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quinquies</sup> Abs. 2 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quinquies</sup> Abs. 3 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quinquies</sup> Abs. 4 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>quinquies</sup> Abs. 5 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>sexies</sup> | Sachüberschrift geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>sexies</sup> Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>sexies</sup> Abs. 2 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>sexies</sup> Abs. 3 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>sexies</sup> Abs. 4 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 114<sup>sexies</sup> Abs. 5 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | Titel 2.4.2. | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 115 Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 115<sup>bis</sup> Abs. 3 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 115<sup>bis</sup> Abs. 3, a) | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 115<sup>bis</sup> Abs. 3, b) | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 115<sup>bis</sup> Abs. 5 | aufgehoben | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 115<sup>quinquies</sup> Abs. 2 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 115<sup>sexies</sup> Abs. 2 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 115<sup>nonies</sup> | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 115<sup>decies</sup> | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 115<sup>undecies</sup> | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 116 | aufgehoben | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 117 | Sachüberschrift geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 117 Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 117 Abs. 2 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 117 Abs. 3 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 153 Abs. 1, d) | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 153 Abs. 2 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 153 Abs. 4 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 155 Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 155 Abs. 1, a) | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 155 Abs. 1, b) | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 155 Abs. 1<sup>bis</sup> | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 155 Abs. 2 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 156 Abs. 2 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 157 | Sachüberschrift geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 157 Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 157 Abs. 1, a) | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 157 Abs. 1, b) | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 157 Abs. 1, c) | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 157 Abs. 2 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 157 Abs. 3 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 157 Abs. 4 | eingefügt | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 158 | Sachüberschrift geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 158 Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 159 | Sachüberschrift geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 159 Abs. 1 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 159 Abs. 2 | geändert | GS 2020, 46 |
+| 02.09.2020 | 01.01.2021 | § 159 Abs. 3 | aufgehoben | GS 2020, 46 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3808,12 +3964,14 @@ GS 90, 185
 | § 24 Abs. 4<sup>bis</sup> | 17.03.2010 | 01.01.2011 | eingefügt | - |
 | § 24 Abs. 5 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 24<sup>bis</sup> | 17.03.2010 | 01.01.2011 | eingefügt | - |
+| § 24<sup>bis</sup> Abs. 1 | 09.02.2020 | 01.01.2021 | geändert | GS 2020, 5 |
 | § 24<sup>ter</sup> | 09.02.2020 | 01.01.2020 | eingefügt | GS 2020, 5 |
 | § 25 | 04.05.2005 | 01.01.2006 | totalrevidiert | - |
 | § 25 Abs. 1 | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 26 | 12.06.1994 | 01.01.1995 | totalrevidiert | - |
 | § 26 Abs. 1, a) | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 26 Abs. 1, b) | 17.03.2010 | 01.01.2011 | geändert | - |
+| § 26 Abs. 1, b) | 09.02.2020 | 01.01.2021 | geändert | GS 2020, 5 |
 | § 26 Abs. 2 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 26 Abs. 3 | 17.03.2010 | 01.01.2011 | eingefügt | - |
 | § 26 Abs. 3 | 09.02.2020 | 01.01.2020 | geändert | GS 2020, 5 |
@@ -3890,6 +4048,8 @@ GS 90, 185
 | § 41 Abs. 1, f) | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 41 Abs. 1, k) | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 41 Abs. 1, l) | 17.03.2010 | 01.01.2011 | geändert | - |
+| § 41 Abs. 1, l), 1. | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 47 |
+| § 41 Abs. 1, l), 2. | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 47 |
 | § 41 Abs. 1, m) | 04.05.2005 | 01.01.2006 | eingefügt | - |
 | § 41 Abs. 1, n) | 17.03.2010 | 01.01.2011 | eingefügt | - |
 | § 41 Abs. 1, n) | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
@@ -3934,7 +4094,9 @@ GS 90, 185
 | § 48 Abs. 1, a) | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 48 Abs. 1, c) | 28.08.2012 | 01.01.2013 | aufgehoben | GS 2012, 51 |
 | § 48 Abs. 1, d) | 12.06.1994 | 01.01.1995 | geändert | - |
+| § 48 Abs. 1, d) | 02.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 47 |
 | § 48 Abs. 1, e) | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 48 Abs. 1, e) | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 48 |
 | § 49 Abs. 2, d) | 04.05.2005 | 01.01.2006 | eingefügt | - |
 | § 49 Abs. 2, d) | 09.02.2020 | 01.01.2020 | geändert | GS 2020, 5 |
 | § 49 Abs. 2, e) | 09.02.2020 | 01.01.2020 | eingefügt | GS 2020, 5 |
@@ -3944,11 +4106,13 @@ GS 90, 185
 | § 50 Abs. 1, d) | 30.06.1999 | 01.01.2001 | aufgehoben | - |
 | § 50 Abs. 1, e) | 30.06.1999 | 01.01.2001 | aufgehoben | - |
 | § 50 Abs. 1, f) | 17.03.2010 | 01.01.2011 | geändert | - |
+| § 50 Abs. 1, f) | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 47 |
 | § 50 Abs. 1, g) | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 50 Abs. 2 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 51 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 51 Abs. 3 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 51 Abs. 4 | 30.06.1999 | 01.01.2001 | geändert | - |
+| § 51 Abs. 4 | 02.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 48 |
 | § 51 Abs. 5 | 30.06.1999 | 01.01.2001 | aufgehoben | - |
 | § 52 Abs. 2 | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 52 Abs. 3 | 22.05.2002 | 01.01.2004 | geändert | - |
@@ -3988,9 +4152,17 @@ GS 90, 185
 | § 71 Abs. 3 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 72 | 21.10.2007 | 01.01.2008 | totalrevidiert | - |
 | § 72 Abs. 1 | 21.10.2007 | 01.01.2012 | geändert | GS 102, 221 |
+| § 72 Abs. 1 | 09.02.2020 | 01.01.2021 | geändert | GS 2020, 5 |
 | § 72 Abs. 1, Tabelle, "0,75 Promille" | 21.10.2007 | 01.01.2012 | umbenannt | GS 102, 221 |
-| § 72 Abs. 1, Tabelle, "1,00 Promille" | 21.10.2007 | 01.01.2012 | umbenannt | GS 102, 221 |
+| § 72 Abs. 1, Tabelle, "1,0 Promille" | 21.10.2007 | 01.01.2012 | umbenannt | GS 102, 221 |
+| § 72 Abs. 1, Tabelle, "1,0 Promille" | 02.09.2020 | 01.01.2021 | umbenannt | GS 2020, 48 |
 | § 72 Abs. 1, Tabelle, "1,25 Promille" | 21.10.2007 | 01.01.2012 | umbenannt | GS 102, 221 |
+| § 72 Abs. 1, Tabelle, "1,0 Promille" | 09.02.2020 | 01.01.2021 | eingefügt | GS 2020, 5 |
+| § 72 Abs. 1, Tabelle, "1,0 Promille" | 02.09.2020 | 01.01.2021 | umbenannt | GS 2020, 48 |
+| § 72 Abs. 1, Tabelle, "1,4 Promille" | 09.02.2020 | 01.01.2021 | eingefügt | GS 2020, 5 |
+| § 72 Abs. 1, Tabelle, "1,4 Promille" | 02.09.2020 | 01.01.2021 | umbenannt | GS 2020, 48 |
+| § 72 Abs. 1, Tabelle, "1,4 Promille" / "Vermögen" | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 48 |
+| § 72 Abs. 1, Tabelle, "1,5 Promille" | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 48 |
 | § 73 | 22.05.2002 | 01.01.2004 | totalrevidiert | - |
 | § 73 Abs. 1 | 26.08.2014 | 01.01.2015 | geändert | GS 2014, 33 |
 | § 74 | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
@@ -4021,6 +4193,8 @@ GS 90, 185
 | § 88 Abs. 2<sup>bis</sup> | 13.12.2000 | 01.01.2001 | eingefügt | - |
 | § 88 Abs. 3 | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 89 Abs. 4 | 22.05.2002 | 01.01.2004 | eingefügt | - |
+| § 90 Abs. 1, b) | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 47 |
+| § 90 Abs. 1, c) | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 47 |
 | § 90 Abs. 1, d) | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 90 Abs. 1, g) | 30.06.1999 | 01.01.2001 | aufgehoben | - |
 | § 90 Abs. 1, h) | 30.06.1999 | 01.01.2001 | aufgehoben | - |
@@ -4087,6 +4261,7 @@ GS 90, 185
 | § 98 Abs. 4 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 98 Abs. 5, b) | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 98 Abs. 6 | 22.05.2002 | 01.01.2004 | eingefügt | - |
+| § 98 Abs. 7 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
 | § 99 | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
 | § 99 | 09.02.2020 | 01.01.2020 | aufgehoben | GS 2020, 5 |
 | § 99 Abs. 3 | 22.05.2002 | 01.01.2004 | geändert | - |
@@ -4132,20 +4307,62 @@ GS 90, 185
 | § 113 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 113<sup>bis</sup> | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
 | § 114 Abs. 1 | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 114 Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114 Abs. 2 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
 | § 114<sup>bis</sup> Abs. 2, a) | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
+| § 114<sup>bis</sup> Abs. 2, a) | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>bis</sup> Abs. 2, b) | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>bis</sup> Abs. 2, c) | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 114<sup>ter</sup> | 02.09.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 46 |
+| § 114<sup>ter</sup> Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>ter</sup> Abs. 2 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>quater</sup> Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>quater</sup> Abs. 2 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>quater</sup> Abs. 2<sup>bis</sup> | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
 | § 114<sup>quater</sup> Abs. 3 | 30.06.1999 | 01.01.2001 | geändert | - |
+| § 114<sup>quater</sup> Abs. 3 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>quinquies</sup> | 02.09.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 46 |
+| § 114<sup>quinquies</sup> Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>quinquies</sup> Abs. 1, a) | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 114<sup>quinquies</sup> Abs. 1, b) | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 114<sup>quinquies</sup> Abs. 2 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 114<sup>quinquies</sup> Abs. 3 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 114<sup>quinquies</sup> Abs. 4 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 114<sup>quinquies</sup> Abs. 5 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 114<sup>sexies</sup> | 02.09.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 46 |
+| § 114<sup>sexies</sup> Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>sexies</sup> Abs. 2 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>sexies</sup> Abs. 3 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>sexies</sup> Abs. 4 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 114<sup>sexies</sup> Abs. 5 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| Titel 2.4.2. | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
 | § 115 | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
 | § 115 | 21.10.2007 | 01.01.2008 | totalrevidiert | - |
+| § 115 Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 115<sup>bis</sup> Abs. 3 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 115<sup>bis</sup> Abs. 3, a) | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 115<sup>bis</sup> Abs. 3, b) | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 115<sup>bis</sup> Abs. 5 | 02.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 46 |
 | § 115<sup>ter</sup> Abs. 1 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 115<sup>ter</sup> Abs. 2 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 115<sup>quinquies</sup> Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 115<sup>quinquies</sup> Abs. 2 | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 115<sup>quinquies</sup> Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 115<sup>quinquies</sup> Abs. 2 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
 | § 115<sup>sexies</sup> Abs. 2 | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 115<sup>sexies</sup> Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 115<sup>sexies</sup> Abs. 2 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
 | § 115<sup>septies</sup> Abs. 1 | 09.02.2020 | 01.01.2020 | geändert | GS 2020, 5 |
 | § 115<sup>octies</sup> | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
+| § 115<sup>nonies</sup> | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 115<sup>decies</sup> | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 115<sup>undecies</sup> | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 116 | 02.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 46 |
 | § 116 Abs. 1 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
+| § 117 | 02.09.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 46 |
+| § 117 Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 117 Abs. 2 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 117 Abs. 3 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
 | § 119 Abs. 2 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 121 Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 121 Abs. 3 | 08.11.2000 | 01.08.2001 | geändert | - |
@@ -4196,8 +4413,31 @@ GS 90, 185
 | § 150 Abs. 2 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 150 Abs. 3 | 12.06.1994 | 01.01.1995 | aufgehoben | - |
 | Titel 2.5.4. | 12.06.1994 | 01.01.1995 | geändert | - |
+| § 153 Abs. 1, d) | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
 | § 153 Abs. 1, e) | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
+| § 153 Abs. 2 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
 | § 153 Abs. 3 | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 153 Abs. 4 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 155 Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 155 Abs. 1, a) | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 155 Abs. 1, b) | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 155 Abs. 1<sup>bis</sup> | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 155 Abs. 2 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 156 Abs. 2 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 157 | 02.09.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 46 |
+| § 157 Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 157 Abs. 1, a) | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 157 Abs. 1, b) | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 157 Abs. 1, c) | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 157 Abs. 2 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 157 Abs. 3 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 157 Abs. 4 | 02.09.2020 | 01.01.2021 | eingefügt | GS 2020, 46 |
+| § 158 | 02.09.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 46 |
+| § 158 Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 159 | 02.09.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 46 |
+| § 159 Abs. 1 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 159 Abs. 2 | 02.09.2020 | 01.01.2021 | geändert | GS 2020, 46 |
+| § 159 Abs. 3 | 02.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 46 |
 | § 159<sup>bis</sup> | 21.10.2007 | 01.01.2008 | eingefügt | - |
 | § 164<sup>bis</sup> | 21.10.2007 | 01.01.2008 | Sachüberschrift geändert | - |
 | § 164<sup>bis</sup> Abs. 1 | 21.10.2007 | 01.01.2008 | geändert | - |
@@ -4373,34 +4613,38 @@ GS 90, 185
 [^28]: SR 910.1.
 [^29]: SR 642.14.
 [^30]: SR 420.1.
-[^31]: BGS 131.74.
-[^32]: Im ganzen Erlass neue Schreibweise ab 1. August 2000.
-[^33]: SR 281.1.
-[^34]: SR 220.
-[^35]: SR 220.
-[^36]: SR 281.1.
+[^31]: SR 952.0.
+[^32]: BGS 131.74.
+[^33]: SR 831.10.
+[^34]: Im ganzen Erlass neue Schreibweise ab 1. August 2000.
+[^35]: SR 831.10.
+[^36]: SR 831.10.
 [^37]: SR 281.1.
-[^38]: SR 281.1.
-[^39]: SR 281.1.
-[^40]: SR 221.301.
-[^41]: SR 311.0.
-[^42]: SR 210.
-[^43]: BGS 211.1.
-[^44]: SR 211.412.11.
-[^45]: BGS 124.11.
-[^46]: SR 211.412.11.
-[^47]: SR 210.
-[^48]: BGS 124.11.
-[^49]: SR 642.14.
-[^50]: GS 82, 9.
-[^51]: GS 89, 584.
-[^52]: GS 67,53.
-[^53]: GS 72, 528.
-[^54]: GS 33, 49.
-[^55]: GS 46,107.
-[^56]: GS 82, 9.
-[^57]: Keine Genehmigung durch Bundesrat nötig.
-[^58]: GS 82, 9.
-[^59]: GS 68, 359 (BGS 617.1).
-[^60]: GS 79, 269 (BGS 211.1).
-[^61]: GS 92, 325 (BGS 131.1).
+[^38]: SR 220.
+[^39]: SR 220.
+[^40]: SR 281.1.
+[^41]: SR 281.1.
+[^42]: SR 281.1.
+[^43]: SR 281.1.
+[^44]: SR 221.301.
+[^45]: SR 311.0.
+[^46]: SR 210.
+[^47]: BGS 211.1.
+[^48]: SR 211.412.11.
+[^49]: BGS 124.11.
+[^50]: SR 211.412.11.
+[^51]: SR 210.
+[^52]: BGS 124.11.
+[^53]: SR 642.14.
+[^54]: GS 82, 9.
+[^55]: GS 89, 584.
+[^56]: GS 67,53.
+[^57]: GS 72, 528.
+[^58]: GS 33, 49.
+[^59]: GS 46,107.
+[^60]: GS 82, 9.
+[^61]: Keine Genehmigung durch Bundesrat nötig.
+[^62]: GS 82, 9.
+[^63]: GS 68, 359 (BGS 617.1).
+[^64]: GS 79, 269 (BGS 211.1).
+[^65]: GS 92, 325 (BGS 131.1).
