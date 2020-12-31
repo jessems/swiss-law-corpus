@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "173.12"
 title: "Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/173.12/versions/542/show_as_json"
+version: "2021-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/173.12/versions/2414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18520"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte
 
-vom 18.02.2010 (Stand 01.01.2013)
+vom 18.02.2010 (Stand 01.01.2021)
 
 ###### § 1 Zahl der Richterinnen und Richter
 
@@ -26,9 +26,9 @@ vom 18.02.2010 (Stand 01.01.2013)
 
 <sup>1</sup> Der gesamte Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter einschliesslich Präsidium beträgt:
 
-- 1. für das Bezirksgericht Arbon:
+- 1. \* für das Bezirksgericht Arbon:
 - 2. für das Bezirksgericht Frauenfeld:
-- 3. für das Bezirksgericht Kreuzlingen:
+- 3. \* für das Bezirksgericht Kreuzlingen:
 - 4. für das Bezirksgericht Münchwilen:
 - 5. für das Bezirksgericht Weinfelden:
 
@@ -42,17 +42,17 @@ vom 18.02.2010 (Stand 01.01.2013)
 
 <sup>1</sup> Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte legen ihr Pensum im Rahmen von § 2 in gegenseitiger Absprache fest. Kommt keine Einigung zustande, entscheidet das Obergericht.
 
-<sup>2</sup> Liegt das gesamte von den Berufsrichterinnen und Berufsrichtern eines Bezirksgerichts festgelegte Pensum zu tief, um die Aufgabenerfüllung des Gerichts zu gewährleisten, kann das Obergericht bei geringen Differenzen das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber dieses Bezirksgerichts erhöhen; andernfalls ordnet es Nachwahlen an.
+<sup>2</sup> Liegt das gesamte von den Berufsrichterinnen und Berufsrichtern eines Bezirksgerichts festgelegte Pensum zu tief, um die Aufgabenerfüllung des Gerichts zu gewährleisten, kann es dem Obergericht eine Umwandlung von Pensen beantragen. Das Obergericht kann mit einem Faktor von 1,5 in beschränktem Umfang der Umwandlung von Richterpensen in Gerichtsschreiberpensen zustimmen, sofern es die Verhältnisse zulassen. Andernfalls ordnet das Obergericht Nachwahlen an. \*
 
 ###### § 5 Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber
 
 <sup>1</sup> Das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber des Bezirksgerichts beträgt:
 
-- 1. für das Bezirksgericht Arbon:
-- 2. für das Bezirksgericht Frauenfeld:
-- 3. für das Bezirksgericht Kreuzlingen:
-- 4. für das Bezirksgericht Münchwilen:
-- 5. für das Bezirksgericht Weinfelden:
+- 1. \* für das Bezirksgericht Arbon:
+- 2. \* für das Bezirksgericht Frauenfeld:
+- 3. \* für das Bezirksgericht Kreuzlingen:
+- 4. \* für das Bezirksgericht Münchwilen:
+- 5. \* für das Bezirksgericht Weinfelden:
 
 <sup>2</sup> Der Beschäftigungsgrad der einzelnen Gerichtsschreiberinnen und Gerichtsschreiber wird vom Bezirksgericht festgelegt.
 
@@ -77,5 +77,13 @@ ABl. 9/2010
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 18.02.2010 | 01.01.2011 | Erstfassung | ABl. 9/2010 |
+| § 2 Abs. 1, 1. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 2 Abs. 1, 3. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 4 Abs. 2 | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 1. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 2. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 3. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 4. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 5. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
 | § 5a | 22.10.2012 | 01.01.2013 | eingefügt | 45/2012 |
 | § 5b | 22.10.2012 | 01.01.2013 | eingefügt | 45/2012 |
