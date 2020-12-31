@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Wirtschafts-, Energie- und Umweltdirektion"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/127897/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/201962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Wirtschafts-, Energie- und
 Umweltdirektion * (Organisationsverordnung WEU, OrV WEU)
-vom 18.10.1995 (Stand 01.01.2020)
+vom 18.10.1995 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, Artikel 25 Absatz 2a, Artikel 25a Absatz 2 und
@@ -150,54 +150,39 @@ Kommissionen
 Der Wirtschafts-, Energie- und Umweltdirektion sind die folgenden, durch die
 besondere Gesetzgebung eingesetzten ständigen Kommissionen zugeordnet: *
 a
-b*
-c*
-d*
-e
-f*
-g*
-h
-i
-k*
-l*
-m*
-n*
-o*
-p*
-q*
-r
-s*
-
 Volkswirtschaftskommission,
+b–c *
 …
-Beirat der Wirtschaftsförderung,
-Kantonale Arbeitsmarktkommission,
+d * Kantonale Arbeitsmarktkommission,
+e
 Einigungsämter,
-Kommission für Jagd und Wildtierschutz,
-Berner Jagdprüfungskommission,
+f * Kommission für Jagd und Wildtierschutz,
+g * Berner Jagdprüfungskommission,
+h
 Fischereikommission,
+i
 Fachkommission Naturschutz,
+k–m *
 …
+n * Schulrat für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Bildung und Beratung,
+o * Fachkommission für Obst und Beeren,
+p–q *
 …
-…
-Schulrat für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Bildung und Beratung,
-Fachkommission für Obst und Beeren,
-…
-…
+r
 Pachtkommission,
-…
-
-152.221.111
-
-4
-
-t* …
+s–t * …
 u
 Kommission für Tierschutz,
 v
 Kommission für Tierversuche und
 w* …
+
+152.221.111
+
+4
+
 2
+
 Der Regierungsrat und die Wirtschafts-, Energie- und Umweltdirektion können
 weitere, nichtständige beratende Kommissionen einsetzen. *
 
@@ -325,24 +310,15 @@ Art. 9
 Amt für Wald und Naturgefahren (AWN) *
 1
 Das Amt für Wald und Naturgefahren befasst sich insbesondere mit Fragen *
-a*
-b*
-c*
-d*
-e*
-f*
-g*
-h*
-
-der Erhaltung und des Schutzes des Waldes und seiner Funktionen,
-der Waldwirtschaft und der Waldverbesserung sowie deren Förderung,
-der Staatswaldbewirtschaftung,
+a * der Erhaltung und des Schutzes des Waldes und seiner Funktionen,
+b * der Waldwirtschaft und der Waldverbesserung sowie deren Förderung,
+c * der Staatswaldbewirtschaftung,
+d–e *
 …
-…
-des Schutzes vor Naturgefahren einschliesslich der Erarbeitung und periodischen Aktualisierung des Formulars Erdbebensicherheit für das Baubewilligungsverfahren,
-des Finanz-, Rechnungs- und Personalwesens, des Controllings sowie
+f * des Schutzes vor Naturgefahren einschliesslich der Erarbeitung und periodischen Aktualisierung des Formulars Erdbebensicherheit für das Baubewilligungsverfahren,
+g * des Finanz-, Rechnungs- und Personalwesens, des Controllings sowie
 mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.
-…
+h* …
 
 7
 
@@ -1318,6 +1294,7 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+16.09.2020
 
 152.221.111
 Inkrafttreten
@@ -1355,6 +1332,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
 
 Element
 Art. 3 Abs. 1, b
@@ -1391,6 +1369,7 @@ Art. 12 Abs. 1, c
 Titel T2
 Art. T2-1
 Anhang 1
+Art. 4 Abs. 1, c
 
 Änderung
 geändert
@@ -1427,6 +1406,7 @@ geändert
 eingefügt
 eingefügt
 Inhalt geändert
+aufgehoben
 
 BAG-Fundstelle
 19-059
@@ -1463,6 +1443,7 @@ BAG-Fundstelle
 19-059
 19-059
 19-059
+20-097
 
 152.221.111
 
@@ -1708,6 +1689,7 @@ Art. 3 Abs. 3, b
 Art. 4 Abs. 1
 Art. 4 Abs. 1, b
 Art. 4 Abs. 1, c
+Art. 4 Abs. 1, c
 Art. 4 Abs. 1, d
 Art. 4 Abs. 1, f
 Art. 4 Abs. 1, g
@@ -1735,7 +1717,6 @@ Art. 8
 Art. 8
 Art. 8
 Art. 8 Abs. 1
-Art. 8 Abs. 1
 
 152.221.111
 Beschluss
@@ -1756,6 +1737,7 @@ Beschluss
 23.10.2019
 18.09.2013
 20.09.2000
+16.09.2020
 22.10.2003
 22.10.2003
 22.10.2003
@@ -1783,7 +1765,6 @@ Beschluss
 04.11.2015
 20.03.2019
 08.11.2006
-04.11.2015
 
 Inkrafttreten
 01.02.2007
@@ -1803,6 +1784,7 @@ Inkrafttreten
 01.01.2020
 01.01.2014
 01.12.2000
+01.01.2021
 01.01.2004
 01.01.2004
 01.01.2004
@@ -1830,7 +1812,6 @@ Inkrafttreten
 01.01.2016
 01.05.2019
 01.02.2007
-01.01.2016
 
 Änderung
 geändert
@@ -1850,6 +1831,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1876,7 +1858,6 @@ aufgehoben
 Titel geändert
 Titel geändert
 Titel geändert
-geändert
 geändert
 
 BAG-Fundstelle
@@ -1897,6 +1878,7 @@ BAG-Fundstelle
 19-059
 13-73
 00–85
+20-097
 03-97
 03-97
 03-97
@@ -1924,10 +1906,10 @@ BAG-Fundstelle
 15-91
 19-017
 07-8
-15-91
 
 152.221.111
 Element
+Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, c
@@ -1972,10 +1954,10 @@ Art. 9a
 Art. 10
 Art. 10
 Art. 10 Abs. 1
-Art. 10 Abs. 1
 
 18
 Beschluss
+04.11.2015
 24.01.2018
 18.09.2013
 08.11.2006
@@ -2020,9 +2002,9 @@ Beschluss
 26.02.2003
 20.03.2019
 20.03.2019
-23.10.2019
 
 Inkrafttreten
+01.01.2016
 01.03.2018
 01.01.2014
 01.02.2007
@@ -2067,7 +2049,6 @@ Inkrafttreten
 01.05.2003
 01.05.2019
 01.05.2019
-01.01.2020
 
 Änderung
 geändert
@@ -2087,36 +2068,37 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 geändert
 Titel geändert
-geändert
 geändert
 
 BAG-Fundstelle
+15-91
 18-012
 13-73
 07-8
@@ -2161,10 +2143,10 @@ BAG-Fundstelle
 03-31
 19-017
 19-017
-19-059
 
 19
 Element
+Art. 10 Abs. 1
 Art. 10 Abs. 1, a
 Art. 10 Abs. 1, b
 Art. 10 Abs. 1, c
@@ -2203,6 +2185,7 @@ Anhang 1
 152.221.111
 Beschluss
 23.10.2019
+23.10.2019
 14.05.2008
 20.03.2019
 20.03.2019
@@ -2238,6 +2221,7 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2020
 01.01.2020
 01.08.2008
 01.05.2019
@@ -2283,6 +2267,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2310,6 +2295,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+19-059
 19-059
 08-60
 19-017
