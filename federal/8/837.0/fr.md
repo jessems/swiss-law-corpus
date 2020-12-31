@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Loi sur l'assurance-chômage, LACI)"
 short: "LACI"
 lang: "fr"
-version: "2020-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20200926/fr/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20200926-fr-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20210101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur l’assurance-chômage obligatoire et l’indemnité en c
 
 (Loi sur l’assurance-chômage, LACI)
 
-du 25 juin 1982 (Etat le 26 septembre 2020)
+du 25 juin 1982 (Etat le 1<sup>er</sup> janvier 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1396,7 +1396,7 @@ Les employeurs:
 
 <sup>2</sup> Ils répondent envers la Confédération de tous les dommages qu’eux-mêmes ou des personnes mandatées par eux peuvent causer intentionnellement ou par négligence. L’art. 82, al. 3 et 4, est applicable par analogie.[^329]
 
-<sup>2bis</sup> Si la perception abusive de prestations entraîne des frais supplémentaires au titre du contrôle des employeurs, ces frais sont à la charge de ceux-ci.[^330]
+<sup>2bis</sup> Les frais supplémentaires occasionnés, dans le cadre du contrôle de l’employeur, par la perception abusive ou la tentative de perception abusive de prestations sont à la charge de l’employeur.[^330]
 
 <sup>2ter</sup> Si l’employeur a obtenu abusivement l’indemnité en cas de réduction de l’horaire de travail ou l’indemnité en cas d’intempéries, l’organe de compensation peut décider, en dérogation à l’art. 25, al. 1, LPGA[^331], de lui faire payer un montant pouvant aller jusqu’au double des prestations perçues. La caisse est chargée de l’encaissement.[^332]
 
@@ -2150,7 +2150,7 @@ Une cotisation de 1 % est prélevée sur les tranches de salaires supérieures a
 [^327]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
 [^328]: RS 830.1
 [^329]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
-[^330]: Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
+[^330]: Introduit par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123). Nouvelle teneur selon l’annexe ch. 10 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
 [^331]: RS 830.1
 [^332]: Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
 [^333]: RS 220
