@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.110"
 title: "Verordnung über die Departemente"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/188535/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192500/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1131"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über die Departemente *
 (DepV)
-vom 26. März 2001 (Stand 1. Dezember 2014)
+vom 26. März 2001 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872, *
@@ -67,26 +67,37 @@ Raum-, Richt- und Zonenplanung mit Ortsbildschutz
 172.110
 d)
 e)
-g)
-h)
+g) *
+h) *
 2
 
 Fuss- und Wanderwege
 Wasserbau und Naturgefahren
-Energiewesen
-Seilbahnen und Skilifte
+…
+…
 
 Aufgaben Umwelt *
 
 a)
 b)
 c)
-d)
+d) *
+3
 
 Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
 Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
 Schadendienst
+…
+
+Weitere Aufgaben *
+
+a)
+b)
+c)
+
+Energiewesen
 Jagd und Fischerei
+Seilbahnen und Skilifte
 
 Art. 3
 1
@@ -97,8 +108,8 @@ Aufgaben
 
 a)
 b)
-c)
-d)
+c) *
+d) *
 e)
 f)
 g)
@@ -107,8 +118,8 @@ i) *
 
 Volksschule
 Mittelschule
-Tertiäre Ausbildung (Universitäten, Fachhochschulen ohne Landwirtschaft etc.)
-Berufsbildung (ohne Landwirtschaft)
+Tertiäre Ausbildung
+Berufsbildung
 Berufsberatung
 Stipendien
 Kultur
@@ -125,11 +136,9 @@ Aufgaben
 a)
 b)
 c)
-d)
+d) *
 e)
-f)
-g)
-h)
+
 2
 
 Kanton Appenzell Innerrhoden
@@ -137,17 +146,20 @@ Kanton Appenzell Innerrhoden
 Finanzverwaltung
 Rechnungswesen
 Finanzcontrolling
-Voranschlag, Staatsrechnung, Finanzplanung
+Budget, Staatsrechnung, Finanzplanung
 Finanzausgleich
-Verwaltung des Finanzvermögens, sofern nicht ein anderes Departement zuständig ist.
-Versicherungen für Kanton, einschliesslich Pensionskasse für Staatsangestellte
-Steuerverwaltung
 
 Kanton Appenzell Innerrhoden
+f)
+g)
+h)
 i)
 j)
 k)
 
+Verwaltung des Finanzvermögens, sofern nicht ein anderes Departement zuständig ist.
+Versicherungen für Kanton, einschliesslich Pensionskasse für Staatsangestellte
+Steuerverwaltung
 Grundstückschatzungen
 Informatik und Telefonie
 Personal- und Lohnwesen
@@ -155,39 +167,34 @@ Personal- und Lohnwesen
 Art. 5 *
 1
 
-e)
-f)
-g)
-h)
-i)
-j)
-
-Gesundheitsvorsorge und -aufsicht
-Spitäler, Alters- und Pflegeheime
-Alterspflege
-Zusammenarbeit mit ausserkantonalen Krankenanstalten und Pflegeheimen
-Schularzt- und Schulzahnarztdienst
-Krankentransporte
-SPITEX
-Drogen- und Suchtberatung
-Lebensmittelkontrolle
-Vollzugsaufgaben KVG
+Gesundheitsvorsorge
+Gesundheitsversorgung
+Langzeitpflegeversorgung
+Gesundheitspolizei und -aufsicht
+…
+Kranken- und Rettungstransporte
+…
+…
+Verbraucherschutz
+Vollzugsaufgaben Krankenversicherungswesen
 
 Aufgaben Soziales *
 
 a)
-b)
+b) *
 c)
-d)
-e)
-f)
+d) *
+e) *
+f) *
+g) *
 
 Sozialversicherungen
-Öffentliche Fürsorge
+Sozialhilfe
 Kindes- und Erwachsenenschutz
-Heimaufsicht
-Asylbetreuung inkl. baulicher Unterhalt Asylzentrum
-Flüchtlingsfürsorge
+Behindertenwesen
+Asylbetreuung
+…
+Kinder-, Jugend- und Familienfragen
 
 Art. 6 *
 1
@@ -196,11 +203,16 @@ Gesundheit und Soziales
 
 Aufgaben Gesundheit
 
-a)
-b)
-c)
-d)
-
+a) *
+b) *
+c) *
+d) *
+e) *
+f) *
+g) *
+h) *
+i) *
+j) *
 2
 
 172.110
@@ -210,75 +222,119 @@ Justiz, Polizei und Militär
 Aufgaben Justiz *
 
 a)
-b)
-c)
-d)
-e)
-f)
 
 Administration der Gerichte, Gerichtskanzleien, der Staatsanwaltschaft und der Jugendanwaltschaft, soweit diese nicht selbst zuständig sind.
-Strafvollzug
-Bewährungshilfe
-Opferhilfe
-Eichwesen
-Zivilstandswesen
 3
 
 172.110
-g) *
-2
-
-Bürgerrecht
-
-Aufgaben Polizei *
-
-a)
 b)
 c)
 d)
-3
+e) *
+f) *
+g) *
+2
+
+d)
 
 Kantonspolizei
 Strassenverkehr (ohne Strassenbau und -unterhalt)
-Einwohnerkontrolle / Niederlassung und Aufenthalt / Asylwesen /
-Passwesen / Integration
+Einwohnerkontrolle, Niederlassung und Aufenthalt, Asylwesen, Passwesen, Integration
 Gewerbepolizei
 
 Aufgaben Militär
 
 a)
+b) *
+c)
+4
+
+Strafvollzug
+Bewährungshilfe
+Opferhilfe
+…
+…
+…
+
+Aufgaben Polizei *
+
+a)
+b)
+c) *
+
+3
+
+Militär
+Zivilschutz und Feuerschutzwesen
+Kantonaler Führungsstab
+
+Weitere Aufgaben *
+
+a)
 b)
 c)
 
-Militär
-Zivilschutz
-Kantonaler Führungsstab
+Eichwesen
+Zivilstandswesen
+Bürgerrecht
 
 Art. 7 *
 1
 
-Förderung / Unterstützung
+Land- und Forstwirtschaft
+
+Aufgaben Landwirtschaft
+
+a) *
+b)
+c)
+d)
+e)
+f) *
+g)
+h)
+i)
+j)
+k) *
+l) *
+4
+
+Kanton Appenzell Innerrhoden
+
+Förderung und Unterstützung
 Milchwirtschaft
 Meliorationen
 Betriebsberatung
 Boden- und Pachtrecht
-Veterinärwesen /Tierseuchenbekämpfung
+Veterinärwesen und Tierseuchenbekämpfung
 Tierschutz
 Landwirtschaftliche Berufsschule und -bildung
 Landwirtschaftliche Liegenschaften
 Natur- und Landschaftsschutz
+Reb- und Obstbau
+Pflanzenschutz
+
+Kanton Appenzell Innerrhoden
+2
 
 Aufgaben Forstwirtschaft
 
 a)
 b)
-c)
-d)
+c) *
+d) *
+3
 
 Forstwesen
 Staatswaldungen
-Forstwirtschaftliche Schulen
-Vermessungswesen
+Forstwirtschaftliche Bildung
+…
+
+Weitere Aufgaben *
+
+a)
+
+Geoinformation und Vermessungswesen
 
 Art. 8 *
 1
@@ -289,53 +345,33 @@ Aufgaben
 
 a)
 b)
-4
-
-Land- und Forstwirtschaft
-
-Aufgaben Landwirtschaft
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-2
-
-Kanton Appenzell Innerrhoden
-
-Wirtschaftspolitik und Wirtschaftsförderung
-Handelsregister
-
-Kanton Appenzell Innerrhoden
 c)
 d) *
 e)
 f)
-g)
-h)
-i)
-j)
-k)
+g) *
+h) *
+i) *
+j) *
+k) *
 l)
 m)
+n) *
 
+Wirtschaftspolitik und Wirtschaftsförderung
+Handelsregister
 Neue Regionalpolitik
 Stiftungsaufsicht
 Öffentlicher Verkehr
 Tourismus
-Arbeitsamt und Arbeitsvermittlung
-Konkursamt
-Betreibungsämter
-Grundbuchämter
-Erbschaftsämter
+Arbeit und Arbeitsvermittlung
+Konkurswesen
+Betreibungswesen
+Grundbuch
+Erbschaftswesen
 Wohnbau- und Eigentumsförderung
 Wirtschaftliche Landesversorgung
+Flugwesen
 
 Art. 9 *
 1
@@ -348,26 +384,32 @@ Aufgaben
 
 a)
 b)
-c)
+c) *
 d)
 e)
 f)
 g)
-h)
-i)
-j)
 
 Vorbereitung und Protokollierung der Sitzungen des Grossen Rates,
 des Büros und der Standeskommission
 Rechtsdienst
-Informationsdienst
+Kommunikation
 Abstimmungen und Wahlen
 Gesetzessammlung und Rechtssetzung
 Landesarchiv
 Kantonsbibliothek
+5
+
+172.110
+h)
+i)
+j) *
+
+Kanton Appenzell Innerrhoden
+
 Schlichtungsstelle für Mietverhältnisse
 Organisation von Anlässen
-Weibeldienst und Materialzentrale
+Weibeldienst, Postdienst und Materialzentrale
 
 Art. 10
 Aufgaben, die unter den Art. 2 bis 9 nicht aufgeführt sind, werden von der
@@ -377,9 +419,9 @@ Standeskommission zugewiesen.
 Art. 11 *
 1
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+6
 
-5
+Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
 172.110
 
@@ -586,7 +628,453 @@ geändert
 
 -
 
-6
+19.10.2020
+
+01.01.2021
+
+Art. 2 Abs. 1, g)
+
+aufgehoben
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 2 Abs. 1, h)
+
+aufgehoben
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 2 Abs. 2, d)
+
+aufgehoben
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 2 Abs. 3
+
+eingefügt
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 3 Abs. 1, c)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 3 Abs. 1, d)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 4 Abs. 1, d)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 1, a)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 1, b)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 1, c)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 1, d)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 1, e)
+
+aufgehoben
+
+2020-40
+
+7
+
+172.110
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 1, f)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 1, g)
+
+aufgehoben
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 1, h)
+
+aufgehoben
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 1, i)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 1, j)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 2, b)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 2, d)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 2, e)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 2, f)
+
+aufgehoben
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 5 Abs. 2, g)
+
+eingefügt
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 6 Abs. 1, e)
+
+aufgehoben
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 6 Abs. 1, f)
+
+aufgehoben
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 6 Abs. 1, g)
+
+aufgehoben
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 6 Abs. 2, c)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 6 Abs. 3, b)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 6 Abs. 4
+
+eingefügt
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 7 Abs. 1, a)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 7 Abs. 1, f)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 7 Abs. 1, k)
+
+eingefügt
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 7 Abs. 1, l)
+
+eingefügt
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 7 Abs. 2, c)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 7 Abs. 2, d)
+
+aufgehoben
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 7 Abs. 3
+
+eingefügt
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 8 Abs. 1, g)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 8 Abs. 1, h)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 8 Abs. 1, i)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 8 Abs. 1, j)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 8 Abs. 1, k)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 8 Abs. 1, n)
+
+eingefügt
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 9 Abs. 1, c)
+
+geändert
+
+2020-40
+
+19.10.2020
+
+01.01.2021
+
+Art. 9 Abs. 1, j)
+
+geändert
+
+2020-40
+
+8
 
 172.110
 
@@ -643,6 +1131,26 @@ geändert
 
 -
 
+Art. 2 Abs. 1, g)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
+
+Art. 2 Abs. 1, h)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
+
 Art. 2 Abs. 2
 
 25.03.2013
@@ -652,6 +1160,46 @@ Art. 2 Abs. 2
 geändert
 
 -
+
+Art. 2 Abs. 2, d)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
+
+Art. 2 Abs. 3
+
+19.10.2020
+
+01.01.2021
+
+eingefügt
+
+2020-40
+
+Art. 3 Abs. 1, c)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 3 Abs. 1, d)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
 
 Art. 3 Abs. 1, i)
 
@@ -673,6 +1221,16 @@ geändert
 
 -
 
+Art. 4 Abs. 1, d)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
 Art. 5
 
 03.12.2012
@@ -683,6 +1241,106 @@ geändert
 
 -
 
+Art. 5 Abs. 1, a)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 5 Abs. 1, b)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 5 Abs. 1, c)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 5 Abs. 1, d)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 5 Abs. 1, e)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
+
+Art. 5 Abs. 1, f)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 5 Abs. 1, g)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
+
+Art. 5 Abs. 1, h)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
+
+Art. 5 Abs. 1, i)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 5 Abs. 1, j)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
 Art. 5 Abs. 2
 
 26.11.2007
@@ -692,6 +1350,72 @@ Art. 5 Abs. 2
 geändert
 
 -
+
+Art. 5 Abs. 2, b)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 5 Abs. 2, d)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 5 Abs. 2, e)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 5 Abs. 2, f)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
+
+Art. 5 Abs. 2, g)
+
+19.10.2020
+
+01.01.2021
+
+eingefügt
+
+2020-40
+
+9
+
+172.110
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 6
 
@@ -713,6 +1437,26 @@ geändert
 
 -
 
+Art. 6 Abs. 1, e)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
+
+Art. 6 Abs. 1, f)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
+
 Art. 6 Abs. 1, g)
 
 03.12.2012
@@ -722,6 +1466,16 @@ Art. 6 Abs. 1, g)
 eingefügt
 
 -
+
+Art. 6 Abs. 1, g)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
 
 Art. 6 Abs. 2
 
@@ -733,6 +1487,36 @@ geändert
 
 -
 
+Art. 6 Abs. 2, c)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 6 Abs. 3, b)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 6 Abs. 4
+
+19.10.2020
+
+01.01.2021
+
+eingefügt
+
+2020-40
+
 Art. 7
 
 03.12.2012
@@ -742,6 +1526,76 @@ Art. 7
 geändert
 
 -
+
+Art. 7 Abs. 1, a)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 7 Abs. 1, f)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 7 Abs. 1, k)
+
+19.10.2020
+
+01.01.2021
+
+eingefügt
+
+2020-40
+
+Art. 7 Abs. 1, l)
+
+19.10.2020
+
+01.01.2021
+
+eingefügt
+
+2020-40
+
+Art. 7 Abs. 2, c)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 7 Abs. 2, d)
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-40
+
+Art. 7 Abs. 3
+
+19.10.2020
+
+01.01.2021
+
+eingefügt
+
+2020-40
 
 Art. 8
 
@@ -773,6 +1627,66 @@ geändert
 
 -
 
+Art. 8 Abs. 1, g)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 8 Abs. 1, h)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 8 Abs. 1, i)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 8 Abs. 1, j)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 8 Abs. 1, k)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 8 Abs. 1, n)
+
+19.10.2020
+
+01.01.2021
+
+eingefügt
+
+2020-40
+
 Art. 9
 
 03.12.2012
@@ -782,6 +1696,26 @@ Art. 9
 geändert
 
 -
+
+Art. 9 Abs. 1, c)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
+
+Art. 9 Abs. 1, j)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-40
 
 Art. 11
 
@@ -793,4 +1727,4 @@ geändert
 
 -
 
-7
+10
