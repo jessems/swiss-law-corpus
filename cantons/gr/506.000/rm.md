@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/191369/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/237587/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Lescha per promover la tgira da persunas malsaunas e
 l'assistenza da persunas attempadas e da persunas che
 basegnan tgira (lescha per promover la tgira da persunas
 malsaunas, LTM)
-dals 30-08-2017 (versiun dals 01-01-2018)
+dals 30-08-2017 (versiun dals 01-01-2021)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 87 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 16 da matg 2017 3),
+suenter avair gì invista da la missiva da la regenza dals 16 da matg 20173),
 
 concluda:
 
@@ -127,86 +127,138 @@ a la gestiun pon vegnir publitgadas en furma betg anonimisada.
 Art. 6
 Ospitals publics
 1
-Sco ospitals acutsomatics publics en il senn da questa lescha valan l'ospital
-chantunal dal Grischun a Cuira, l'ospital d'Engiadin'ota a Samedan, l'ospital da
-Tavau a Tavau, l'ospital regiunal da la Surselva a Glion, l'ospital da Tusaun a
-Tusaun, l'ospital d'Engiadina bassa a Scuol, l'ospital Schiers a Schiers, l'ospital
-Surses a Savognin, l'ospital San Sisto a Puschlav, il center da sanadad Bregaglia a
-Promontogno, l'ospital da la Val Müstair a Sta. Maria V.M.
+Sco ospitals acutsomatics publics en il senn da questa lescha valan l'Ospital
+chantunal dal Grischun a Cuira, l'Ospital d'Engiadin'Ota a Samedan, l'Ospital da
+Tavau a Tavau, l'Ospital regiunal Surselva a Glion, l'Ospital da Tusaun a Tusaun,
+l'ospital dal Center da sanadad d'Engiadina Bassa a Scuol, l'Ospital Schiers da la
+Fundaziun Flury a Schiers, l'ospital dal Center da sanadad Savognin a Savognin,
+l'Ospital San Sisto dal Centro sanitario Valposchiavo a Puschlav, il Centro sanitario
+Bregaglia a Promontogno, l'ospital dal Center da sanadad Val Müstair a Sta.
+Maria. *
 2
 Sco ospitals psichiatrics publics en il senn da questa lescha valan las clinicas
-Waldhaus e Beverin dals servetschs psichiatrics dal Grischun e la staziun d'uffants e
-da giuvenils da la psichiatria d'uffants e da giuvenils dal Grischun.
+Waldhaus e Beverin e la staziun da la psichiatria d'uffants e da giuvenils
+Fürstenwald dals Servetschs psichiatrics dal Grischun. *
 Art. 7
-Regiuns d'ospital
+
+Regiuns da provediment da la sanadad
+1. divisiun *
 1
-Il chantun vegn dividì en las suandantas regiuns d'ospital:
-a)
-regiun d'ospital da la Val dal Rain grischuna cun las vischnancas dad Arosa,
-Churwalden, Cuira, Domat, Favugn, Fläsch, Flem, Haldenstein, Jenins,
-Landquart, Lantsch, Maiavilla, Maladers, Malans, Panaduz, Razén, Trimmis,
-Trin, Tumein, Tschiertschen-Praden, Vaz sut, Vaz, Zizers;
-b)
-regiun d'ospital da l'Engiadin'ota cun las vischnancas da Bever, La Punt
-Chamues-ch, Madulain, Puntraschigna, Samedan, San Murezzan, S-chanf,
-Schlarigna, Segl, Silvaplauna, Zuoz;
-c)
-regiun d'ospital da l'Engiadina bassa cun las vischnancas da Samignun, Scuol,
-Valsot, Zernez;
-d)
-regiun d'ospital da Tavau cun las vischnancas da Schmitten, Tavau;
-e)
-regiun d'ospital da la Surselva cun las vischnancas dad Andiast, Breil, Falera,
-Glion, Laax, Lumnezia, Medel (Lucmagn), Mustér, Sagogn, Schluein,
-Sumvitg, Sursaissa Mundaun, Trun, Tujetsch, Val S. Pieder, Val Stussavgia,
-Vuorz;
-f)
-regiun d'ospital da la Mantogna/Tumleastga/Valragn/Alvra cun las
-vischnancas dad Alvra, Andeer, Avras, Bravuogn, Casti-Vargistagn, Cazas,
-Donat, Farera, Farschno, Filisur, Flearda, Giuvaulta, Lon, Masagn, Maton,
-Mut, Nufenen, Runtgaglia, Scharàns, Seglias, Spleia, Sufers, Tschappina,
-Tumleastga, Tusaun, Urmagn, Valragn, Ziràn-Reschen;
-g)
-regiun d'ospital dal Surses cun la vischnanca da Surses;
+Las vischnancas vegnan attribuidas a las suandantas regiuns da provediment da la
+sanadad: *
+a) * regiun da provediment da la sanadad Val dal Rain grischuna cun las
+vischnancas da Domat, Favugn, Flem, Panaduz, Razén, Trin e Tumein en la
+subregiun Plaun, las vischnancas da Fläsch, Jenins, Landquart, Maiavilla,
+Malans, Trimmis, Vaz sut e Zizers en la subregiun Landquart sco er las
+vischnancas dad Arosa, Churwalden, Cuira, Haldenstein e TschiertschenPraden en la subregiun Plessur;
+b) * regiun da provediment da la sanadad Engiadin'Ota cun las vischnancas da
+Bever, La Punt Chamues-ch, Madulain, Puntraschigna, Samedan, San
+Murezzan, S-chanf, Schlarigna, Segl, Silvaplauna, Zuoz;
+c) * regiun da provediment da la sanadad Engiadina Bassa cun las vischnancas da
+Samignun, Scuol, Valsot, Zernez;
+d) * regiun da provediment da la sanadad Tavau cun la vischnanca da Tavau;
+e) * regiun da provediment da la sanadad Surselva cun las vischnancas da Breil,
+Falera, Glion, Laax, Lumnezia, Medel (Lucmagn), Mustér, Sagogn, Schluein,
+Sumvitg, Sursaissa Mundaun, Trun, Tujetsch, Val S. Pieder, Val Stussavgia;
 
 3
 
 506.000
-h)
-i)
-j)
-k)
-l)
+f) *
 
-regiun d'ospital dal Partenz cun las vischnancas da Claustra-Serneus, Cunter
-en il Partenz, Fideris, Furna, Grüsch, Jenaz, Küblis, Luzein, Schiers, Seewis;
-regiun d'ospital da la Val Müstair cun la vischnanca da Val Müstair;
-regiun d'ospital dal Puschlav cun las vischnancas da Brusio, Puschlav;
-regiun d'ospital da la Bregaglia cun la vischnanca da Bregaglia;
-regiun d'ospital da la Val Mesauc-Calanca cun las vischnancas da Buseno,
-Calanca, Cama, Castaneda, Grono, Lostallo, Mesauc, Rossa, Roveredo, San
-Vittore, Soazza, Sta. Maria i.C.
+regiun da provediment da la sanadad Alvra/Viamala cun las vischnancas dad
+Alvra, Andeer, Avras, Bravuogn Filisur, Casti-Vargistagn, Cazas, Donat,
+Farera, Farschno, Flearda, Giuvaulta, Lantsch, Lon, Masagn, Maton,
+Runtgaglia, Scharàns, Schmitten, Seglias, Sufers, Tschappina, Tumleastga,
+Tusaun, Urmagn, Valragn, Vaz, Ziràn-Reschen;
+g) * regiun da provediment da la sanadad Surses cun la vischnanca da Surses;
+h) * regiun da provediment da la sanadad Partenz cun las vischnancas da Claustra,
+Cunter en il Partenz, Fideris, Furna, Grüsch, Jenaz, Küblis, Luzein, Schiers,
+Seewis;
+i) * regiun da provediment da la sanadad Val Müstair cun la vischnanca da Val
+Müstair;
+j) * regiun da provediment da la sanadad Val Puschlav cun las vischnancas da
+Brusio, Puschlav;
+k) * regiun da provediment da la sanadad Bregaglia cun la vischnanca da
+Bregaglia;
+l) * regiun da provediment da la sanadad Mesolcina-Calanca cun las vischnancas
+da Buseno, Calanca, Cama, Castaneda, Grono, Lostallo, Mesauc, Rossa,
+Roveredo, San Vittore, Soazza, Sta. Maria i.C.
+2
+Regiuns da provediment da la sanadad pon fusiunar sin il cumenzament d'in onn
+chalendar. *
+Art. 8 *
 
-Art. 8
-Regiuns da planisaziun
-1
-Suenter avair tadlà las vischnancas po la regenza designar las regiuns da
-planisaziun per purschidas per la tgira ed assistenza staziunara da pazientas e
-pazients da lunga durada e da persunas attempadas e per ils servetschs da la tgira ed
-assistenza a chasa ed attribuir las vischnancas a las regiuns da planisaziun.
+…
+
 Art. 9
-Organisaziun da las regiuns d'ospital e da planisaziun
+2. organisaziun da las regiuns da provediment da la sanadad *
 1
-Las vischnancas da las singulas regiuns d'ospital sco er da las regiuns da
-planisaziun concernent la tgira ed assistenza staziunara da pazientas e pazients da
-lunga durada e da persunas attempadas, sco er concernent la tgira ed assistenza a
-chasa ston s'organisar en moda cunvegnenta.
+Las vischnancas da las singulas regiuns da provediment da la sanadad ston
+s'organisar en moda cunvegnenta. *
 2
 Ils purtaders dals furniturs da prestaziuns ston conceder in dretg da cogestiun
-commensurà a las vischnancas da lur regiun d'ospital respectivamain da lur regiun
-da planisaziun concernent la tgira ed assistenza staziunara da pazientas e pazients da
-lunga durada e da persunas attempadas sco er concernent la tgira ed assistenza a
-chasa.
+commensurà a las vischnancas da lur regiun da provediment da la sanadad. Per quest
+intent fa la regiun da provediment da la sanadad ina cunvegna da prestaziun cun ils
+purtaders dals furniturs da prestaziuns. *
+Art. 9a *
+3. contribuziuns
+1
+La finamira da la politica da sanadad dal chantun è quella che tut ils furniturs da
+prestaziuns tenor l'artitgel 2 alinea 1 literas a fin c da questa lescha en ina regiun da
+provediment da la sanadad respectivamain tut ils furniturs da prestaziuns tenor
+l'artitgel 2 alinea 1 literas b e c da questa lescha en las subregiuns Plaun, Landquart e
+Plessur surdettian la gestiun strategica ed operativa ad in'organisaziun destinada per
+quai e la sviluppeschian vinavant.
+
+4
+
+506.000
+2
+
+Per quest intent po il chantun conceder ina contribuziun da maximalmain
+50 pertschient dals custs imputabels:
+a)
+a projects per surdar ad in'organisaziun destinada per quai la gestiun strategica
+ed
+operativa
+da
+tut
+ils
+furniturs
+da
+prestaziuns
+tenor
+l'artitgel 2 alinea 1 literas a fin c da questa lescha en ina regiun da
+provediment da la sanadad respectivamain da tut ils furniturs da prestaziuns
+tenor l'artitgel 2 alinea 1 literas b e c da questa lescha en las subregiuns Plaun,
+Landquart e Plessur;
+b)
+a
+projects
+per
+fusiunar
+furniturs
+da
+prestaziuns
+tenor
+l'artitgel 2 alinea 1 literas a fin c da questa lescha en ina regiun da
+provediment da la sanadad resepctivamain da furniturs da prestaziuns tenor
+l'artitgel 2 alinea 1 literas b e c da questa lescha en las subregiuns Plaun,
+Landquart e Plessur, sche la fusiun gida ad optimar il provediment da la
+sanadad en la regiun da provediment da la sanadad;
+c)
+a projects per colliar e per coordinar ils furniturs da prestaziuns tenor
+l'artitgel 2 alinea 1 literas a fin c da questa lescha en ina regiun da
+provediment da la sanadad respectivamain ils furniturs da prestaziuns tenor
+l'artitgel 2 alinea 1 literas b e c da questa lescha en las subregiuns Plaun,
+Landquart e Plessur;
+d)
+a projects per sviluppar vinavant, per colliar u per fusiunar las organisaziuns
+ch'èn destinadas tenor l'alinea 1 da surpigliar la gestiun strategica ed operativa
+en ina regiun da provediment da la sanadad.
+3
+La Regenza fixescha las premissas da contribuziun ed ils custs imputabels.
 
 2. Planisaziun dals ospitals e glista dals ospitals
 Art. 10
@@ -231,7 +283,7 @@ a la qualitad da la structura e dals ulteriurs criteris d'evaluaziun;
 e)
 l'evaluaziun dals furniturs da prestaziuns.
 
-4
+5
 
 506.000
 Art. 11
@@ -296,7 +348,7 @@ implementaziun d'in concept per il manaschament d'entrada e da relaschada;
 i)
 cumpilaziun e publicaziun dal quint annual tenor ils standards renconuschids
 en general da far rendaquints per ospitals;
-5
+6
 
 506.000
 j)
@@ -353,7 +405,7 @@ Contribuziuns d'investiziun
 Per investiziuns ch'èn d'in interess surregiunal po il cussegl grond fixar ina
 contribuziun d'investiziun supplementara ad in singul ospital.
 
-6
+7
 
 506.000
 Art. 17
@@ -362,7 +414,7 @@ Cunvegnas da prestaziun
 En cunvegnas da prestaziun cun ils ospitals publics fixescha la regenza:
 a)
 las prestaziuns obligatoricas staziunaras che han il dretg da survegnir
-contribuziuns tenor la lescha federala davart l'assicuranza d'invaliditad 1);
+contribuziuns tenor la lescha federala davart l'assicuranza d'invaliditad1);
 b)
 l'incumbensa en ils secturs da l'instrucziun universitara e da la perscrutaziun;
 c)
@@ -416,9 +468,9 @@ staziunar è inditgà dal puntg da vista medicinal u social.
 
 1)
 
-CS 831.20
+8
 
-7
+CS 831.20
 
 506.000
 Art. 20
@@ -432,14 +484,15 @@ b)
 vischnancas: 10 pertschient.
 2
 Obligadas da pajar las contribuziuns tenor l'artitgel 19 alinea 1 literas a e b èn las
-vischnancas da la regiun d'ospital, nua che la persuna tractada ha ses domicil civil.
-Per lavurantas estras e lavurants esters ch'èn assicurads tenor la LAMal 1), sco er per
-lur confamigliars che n'han betg in domicil da dretg civil en Svizra èn las
-vischnancas da la regiun d'ospital, en la quala la vischnanca da dimora da la
-lavuranta u dal lavurant sa chatta, obligadas da pajar la contribuziun.
+vischnancas da la regiun da provediment da la sanadad, nua che la persuna tractada
+ha ses domicil civil. Per lavurantas estras e lavurants esters ch'èn assicurads tenor la
+LAMal1) sco er per lur confamigliars che n'han betg in domicil civil en Svizra èn las
+vischnancas da la regiun da provediment da la sanadad, en la quala la vischnanca da
+dimora da la lavuranta u dal lavurant sa chatta, obligadas da pajar las
+contribuziuns. *
 3
 Obligadas da pajar las contribuziuns tenor l'artitgel 19 alinea 1 literas c ed e èn las
-vischnancas da la regiun d'ospital respectiva.
+vischnancas da la regiun da provediment da la sanadad respectiva. *
 4
 Las contribuziuns tenor l'artitgel 19 alinea 1 literas d, f e g sco er las contribuziuns
 tenor l'artitgel 19 alinea 1 litera a per persunas dal sectur d'asil, uschenavant ch'ellas
@@ -449,10 +502,9 @@ Art. 21
 Cussegl grond
 1
 Il cussegl grond fixescha annualmain en il preventiv en moda definitiva:
-a)
-il credit global per la part dal chantun vi da las contribuziuns dal chantun e da
+a) * il credit global per la part dal chantun vi da las contribuziuns dal chantun e da
 las vischnancas als servetschs da transport en cas d'urgenza e d'ambulanza
-dals ospitals publics e da la regiun d'ospital da la Val Mesauc-Calanca;
+dals ospitals publics e da la regiun da provediment da la sanadad MesolcinaCalanca;
 b)
 il credit global per las contribuziuns dal chantun als ospitals per l'instrucziun
 universitara e per la perscrutaziun;
@@ -465,18 +517,17 @@ ospitals extrachantunals per garantir il provediment.
 Art. 22
 Servetsch da transport en cas d'urgenza e d'ambulanza
 1
-La regenza reparta il credit global per la part dal chantun a las contribuziuns dal
+La Regenza reparta il credit global per la part dal chantun a las contribuziuns dal
 chantun e da las vischnancas per il servetsch da transport en cas d'urgenza e
-d'ambulanza sin ils ospitals e sin la regiun d'ospital da la Val Mesauc-Calanca, e quai
-resguardond il concept da salvament sco er il grad da la cuvrida dals custs en cas
-ch'il servetsch da salvament vegn manà en moda economica ed ha in equipament
-adequat ed in'organisaziun adattada.
+d'ambulanza sin ils ospitals e sin la regiun da provediment da la sanadad MesolcinaCalanca, e quai resguardond il concept da salvament sco er il grad da la cuvrida dals
+custs en cas ch'il servetsch da salvament vegn manà en moda economica ed ha in
+equipament adequat ed in'organisaziun adattada. *
 
 1)
 
-8
-
 CS 832.10
+
+9
 
 506.000
 Art. 23
@@ -544,13 +595,13 @@ il dumber fixà da la regenza per plazzas da scolaziun e da furmaziun
 supplementara per professiuns en il sectur da sanadad na vegn betg mess a
 disposiziun da l'ospital.
 
-9
+10
 
 506.000
 2
 
 La reducziun na dastga betg esser pli gronda che 50 francs per abitanta u abitant da
-la regiun d'ospital.
+la regiun da provediment da la sanadad. *
 3
 Las contribuziuns che vegnan scursanidas en applicaziun da l'alinea 1 literas d ed e
 ston vegnir consegnadas proporziunalmain a quels ospitals che furneschan dapli
@@ -584,14 +635,15 @@ ina planisaziun per la tgira e per l'assistenza da pazientas e pazients da lunga
 e da persunas attempadas e relascha – sin basa da la planisaziun da las chasas da
 tgira – ina glista da las chasas da tgira.
 2
-Sch'i sa tracta da prender si ina instituziun sin la glista da las chasas da tgira po la
-regenza pretender che quai dependia dal consentiment da las vischnancas da la
-regiun da planisaziun.
+Sch'i sa tracta da prender si ina instituziun sin la glista da las chasas da tgira, po la
+Regenza pretender che quai dependia dal consentiment da la regiun da provediment
+da la sanadad respectivamain da la subregiun cumpetenta da la regiun da
+provediment da la sanadad Val dal Rain grischuna. *
 3
 En quest connex valan las disposiziuns davart la planisaziun dals ospitals e davart
 la glista dals ospitals confurm al senn.
 
-10
+11
 
 506.000
 5. Purschidas per la tgira ed assistenza staziunara da pazientas e
@@ -599,16 +651,23 @@ pazients da lunga durada e da persunas attempadas
 Art. 29
 
 Cumpetenza
-1. vischnancas
+1. regiuns da provediment da la sanadad *
 1
-Las vischnancas procuran per ina purschida suffizienta per la tgira ed assistenza
-parzialmain staziunara e staziunara da pazientas e pazients da lunga durada e da
-persunas attempadas.
+Las regiuns da provediment da la sanadad respectivamain las subregiuns da la
+regiun da provediment da la sanadad Val dal Rain grischuna procuran per ina
+purschida suffizienta per la tgira ed assistenza parzialmain staziunara e staziunara da
+pazientas e pazients da lunga durada e da persunas attempadas. *
 2
 Ellas fan ina planisaziun dal basegn accordada a la regiun.
 3
 La recepziun da persunas cun in domicil extrachantunal premetta ch'il chantun da
 domicil e/u che la vischnanca da domicil dettia ina garanzia per ils custs.
+4
+Las regiuns da provediment da la sanadad reglan la procedura per recepir ina
+persuna che basegna tgira e che ha ses domicil en la regiun da provediment da la
+sanadad, en cas che las chasas da persunas attempadas e da tgira n'èn betg prontas da
+recepir questa persuna, sco er la surpigliada d'eventuals custs che n'èn betg cuvrids
+tras las contribuziuns legalas. *
 Art. 30
 2. chantun
 1
@@ -623,9 +682,11 @@ Art. 31
 Contribuziuns d'investiziun
 1. princip ed autezza
 1
-Per mintga letg da tgira ch'è vegnì stgaffì supplementarmain ed en concordanza cun
-la planisaziun generala chantunala concedan il chantun e las vischnancas a la regiun
-da planisaziun la suandanta contribuziun d'investiziun:
+Per mintga letg da tgira ch'è vegnì stgaffì supplementarmain ed en concordanza
+cun la planisaziun generala chantunala concedan il chantun e las vischnancas da la
+regiun da provediment da la sanadad respectivamain da las subregiuns da la regiun
+da provediment da la sanadad Val dal Rain grischuna als purtaders la suandanta
+contribuziun d'investiziun: *
 a)
 chasas da persunas attempadas e da tgira: 160 000 francs;
 b)
@@ -641,20 +702,21 @@ supplementarmain, e quai en concordanza cun la planisaziun generala chantunala,
 dentant mo fin ad ina quota maximala da chombras d'in letg da 90 pertschient.
 4
 La regenza po adattar las contribuziuns d'investiziun a la chareschia.
+12
+
+506.000
 5
-Mintga vischnanca d'ina regiun da planisaziun è obligada da sa participar a las
-contribuziuns d'investiziun tenor l'alinea 1 per purschidas en sia regiun. La
-repartiziun vegn fatga tenor ina clav che sto vegnir determinada da las vischnancas.
+
+Mintga vischnanca d'ina regiun da provediment da la sanadad è obligada da sa
+participar a las contribuziuns d'investiziun tenor ils alineas 1 e 3 per purschidas en
+sia regiun. La repartiziun da las contribuziuns communalas vegn fatga tenor ina clav
+che sto vegnir determinada da las vischnancas. *
 Art. 32
 2. premissas per las contribuziuns
 1
 La premissa per conceder contribuziuns è la renconuschientscha da la purschida
 tras la regenza.
-11
-
-506.000
 2
-
 La renconuschientscha vegn concedida, sche:
 a)
 la purschida correspunda a la planisaziun generala chantunala;
@@ -701,6 +763,10 @@ tenor l'artitgel 34 alinea 2.
 6
 La regenza fixescha en tge cas ch'ina abitanta u in abitant tenor l'alinea 5 vala sco
 abitanta u abitant che dovra extraordinariamain blera tgira u assistenza.
+
+13
+
+506.000
 Art. 34
 Contribuziuns da gestiun dal maun public
 1
@@ -711,12 +777,7 @@ a)
 las prestaziuns da tgira;
 b)
 las prestaziuns da la tgira acuta e transitorica.
-
-12
-
-506.000
 2
-
 La contribuziun dal chantun e da las vischnancas importa 25 pertschient
 respectivamain 75 pertschient dals custs da tgira renconuschids che n'èn betg cuvrids
 da l'assicuranza obligatorica per la tgira da persunas malsaunas e da la participaziun
@@ -757,6 +818,10 @@ Contribuziuns ad organisaziuns
 Resguardond l'interess public po il chantun conceder contribuziuns ad
 organisaziuns privatas d'utilitad publica ch'èn activas sin plaun chantunal u regiunal
 per promover l'agid a persunas attempadas.
+
+14
+
+506.000
 Art. 37
 Reducziun da las contribuziuns
 1
@@ -767,11 +832,7 @@ structura che la regenza ha fixà;
 b)
 las datas dals custs e da las prestaziuns vegnan inoltradas en moda
 incumpletta, incorrecta u memia tard;
-13
-
-506.000
 c)
-
 i vegnan messas a quint a persunas che basegnan tgira u assistenza
 participaziuns als custs pli autas che quellas ch'èn vegnidas fixadas da la
 regenza sco maximum;
@@ -803,8 +864,9 @@ diplomadas renconuschidas e tgirunzs diplomads renconuschids
 Art. 38
 Cumpetenza
 1
-Las vischnancas procuran per ina purschida suffizienta da servetschs da la tgira ed
-assistenza a chasa.
+Las regiuns da provediment da la sanadad respectivamain las subregiuns da la
+regiun da provediment da la sanadad Val dal Rain grischuna procuran per ina
+purschida suffizienta da servetschs da la tgira ed assistenza a chasa. *
 2
 Ellas fan ina planisaziun dal basegn accordada a la regiun.
 Art. 39
@@ -815,6 +877,10 @@ ch'èn vegnidas concludidas u fixadas uffizialmain tranter las assicuranzas da
 malsauns, ils servetschs da la tgira ed assistenza a chasa e las tgirunzas diplomadas
 renconuschidas ed ils tgirunzs diplomads renconuschids a favur da las prestaziuns da
 la tgira acuta e transitorica.
+
+15
+
+506.000
 Art. 40
 Custs e participaziun als custs tras las clientas ed ils clients
 1
@@ -824,9 +890,6 @@ renconuschids e la participaziun maximala als custs tras las clientas ed ils cli
 per:
 a)
 las prestaziuns da tgira;
-14
-
-506.000
 b)
 las prestaziuns da la tgira acuta e transitorica.
 2
@@ -862,10 +925,10 @@ las prestaziuns da tegnairchasa e d'assistenza;
 d)
 il servetsch da pasts.
 2
-La contribuziun dal chantun e da las vischnancas importa 55 pertschient
-respectivamain 45 pertschient dals custs renconuschids che n'èn betg cuvrids da
-l'assicuranza obligatorica per la tgira da persunas malsaunas e da la participaziun
-maximala als custs tras las clientas ed ils clients.
+La contribuziun dal chantun e da las vischnancas importa per categoria da
+prestaziun 55 pertschient respectivamain 45 pertschient dals custs renconuschids che
+n'èn betg cuvrids da l'assicuranza obligatorica per la tgira da persunas malsaunas e
+da la participaziun maximala als custs tras las clientas ed ils clients. *
 3
 La basa per fixar las contribuziuns che sa drizzan tenor la prestaziun èn las datas
 dals custs e da las prestaziuns da la calculaziun dals custs dals servetschs economics,
@@ -879,7 +942,7 @@ client ha ses domicil.
 La regenza po limitar il temp, durant il qual las prestaziuns da tegnairchasa e
 d'assistenza sco er il servetsch da pasts vegnan furnids.
 
-15
+16
 
 506.000
 Art. 42
@@ -943,7 +1006,7 @@ las datas dals custs e da las prestaziuns vegnan inoltradas en moda
 incumpletta, incorrecta u memia tard;
 c)
 prestaziuns vegnan refusadas a persunas che han il dretg da survegnir talas;
-16
+17
 
 506.000
 d)
@@ -997,7 +1060,7 @@ Custs da l'assistenza da basa
 Las instituziuns pon metter a quint a las abitantas ed als abitants ina taxa da di per
 ils custs da l'assistenza da basa tenor l'artitgel 48 alinea 2 litera c.
 
-17
+18
 
 506.000
 Art. 47
@@ -1051,7 +1114,7 @@ Cun coordinar, cun survegliar e cun conceder contribuziuns garantescha il chantu
 che persunas disgraziadas, malsaunas u en privel vegnian salvadas en moda uschè
 optimala e svelta sco pussaivel.
 
-18
+19
 
 506.000
 Art. 51
@@ -1103,21 +1166,21 @@ localisaziun, il salvament e la deliberaziun da persunas en privel è chaussa da
 instituziuns privatas e publicas dal servetsch da salvament renconuschidas da la
 regenza.
 
-19
+20
 
 506.000
 Art. 55
 Cas spezials
 1
-Sch'i na sa chatta nagin ospital public en ina regiun d'ospital, sto la regiun d'ospital
-incumbensar in auter ospital u in'autra organisaziun da far il servetsch da transport
-sin via en cas d'urgenza e d'ambulanza. Ils artitgels 20 alinea 1 e 54 alinea 1 vegnan
-applitgads confurm al senn.
+Sch'i na sa chatta nagin ospital public en ina regiun da provediment da la sanadad,
+sto quella incumbensar in auter ospital u in'autra organisaziun da far il servetsch da
+transport sin via en cas d'urgenza e d'ambulanza. L'artitgel 20 alinea 1 e
+l'artitgel 54 alinea 1 vegnan applitgads confurm al senn. *
 2
-La regenza po approvar l'access da regiuns d'ospital ad in post da coordinaziun
-extrachantunal, sche quai para d'esser cunvegnent per ademplir la finamira dal
-servetsch da salvament en il chantun. Ils custs correspundents van a quint dal
-chantun.
+La Regenza po far cunvegnas cun posts da coordinaziun extrachantunals, sche quai
+para d'esser cunvegnent per ademplir la finamira dal servetsch da salvament en il
+chantun en tschertas regiuns da provediment da la sanadad. Ils custs correspundents
+van a quint dal chantun. *
 Art. 56
 Assicuranza
 1
@@ -1152,12 +1215,12 @@ Custs nunincassabels
 1
 Sch'ils custs d'in transport en cas d'urgenza e d'ambulanza sin via ch'è vegnì fatg
 d'ina organisaziun renconuschida èn nunincassabels, van els a donn e cust dal quint
-da gestiun da l'ospital da la regiun d'ospital correspundenta.
+da gestiun da l'ospital da la regiun da provediment da la sanadad correspundenta. *
 2
 Il chantun po surpigliar ils custs nunincassabels d'acziuns da tschertga, da
 deliberaziun e da salvament da las ulteriuras organisaziuns participadas.
 
-20
+21
 
 506.000
 10. Disposiziuns finalas
@@ -1172,44 +1235,424 @@ betg pajadas sa drizza tenor l'artitgel 49a da la revisiun parziala dals 26 d'av
 La gulivaziun da las contribuziuns d'investiziun dal chantun als ospitals sa drizza
 tenor l'artitgel 53 da la revisiun parziala dals 16 da zercladur 2011.
 
-21
+22
 
 506.000
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 30-08-2017
-
-22
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
 
 Entrada en vigur
 01-01-2018
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 
 Element
 relasch
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 1, a)
+Art. 7 al. 1, b)
+Art. 7 al. 1, c)
+Art. 7 al. 1, d)
+Art. 7 al. 1, e)
+Art. 7 al. 1, f)
+Art. 7 al. 1, g)
+Art. 7 al. 1, h)
+Art. 7 al. 1, i)
+Art. 7 al. 1, j)
+Art. 7 al. 1, k)
+Art. 7 al. 1, l)
+Art. 7 al. 2
+Art. 8
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9a
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 21 al. 1, a)
+Art. 22 al. 1
+Art. 25 al. 2
+Art. 28 al. 2
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 4
+Art. 31 al. 1
+Art. 31 al. 5
+Art. 38 al. 1
+Art. 41 al. 2
+Art. 55 al. 1
+Art. 55 al. 2
+Art. 60 al. 1
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+aboliziun
+midada dal titel
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2017-050
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+
+23
 
 506.000
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 1, a)
+Art. 7 al. 1, b)
+Art. 7 al. 1, c)
+Art. 7 al. 1, d)
+Art. 7 al. 1, e)
+Art. 7 al. 1, f)
+Art. 7 al. 1, g)
+Art. 7 al. 1, h)
+Art. 7 al. 1, i)
+Art. 7 al. 1, j)
+Art. 7 al. 1, k)
+Art. 7 al. 1, l)
+Art. 7 al. 2
+Art. 8
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9a
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 21 al. 1, a)
+Art. 22 al. 1
+Art. 25 al. 2
+Art. 28 al. 2
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 4
+Art. 31 al. 1
+Art. 31 al. 5
+Art. 38 al. 1
+Art. 41 al. 2
+Art. 55 al. 1
+Art. 55 al. 2
+Art. 60 al. 1
+
+24
 
 Conclus
 30-08-2017
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
+26-08-2020
 
 Entrada en vigur
 01-01-2018
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+aboliziun
+midada dal titel
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2017-050
-
-23
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060

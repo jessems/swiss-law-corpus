@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/191369/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/237587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz über die Förderung der Krankenpflege und der
 Betreuung von betagten und pflegebedürftigen Personen
 (Krankenpflegegesetz, KPG)
-Vom 30. August 2017 (Stand 1. Januar 2018)
+Vom 30. August 2017 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 87 der Kantonsverfassung2),
@@ -40,7 +40,8 @@ a)
 die auf einer Spitalliste aufgeführten Spitäler und Geburtshäuser;
 b)
 die auf einer Pflegeheimliste aufgeführten Alters- und Pflegeheime und Pflegegruppen;
-
+c)
+die Dienste der häuslichen Pflege und Betreuung mit einer Betriebsbewilligung;
 1)
 2)
 3)
@@ -54,10 +55,8 @@ Seite 5
 1
 
 506.000
-c)
-
-die Dienste der häuslichen Pflege und Betreuung mit einer Betriebsbewilligung;
 d)
+
 die zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
 zugelassenen Pflegefachpersonen;
 e)
@@ -66,7 +65,8 @@ die anerkannten Rettungsorganisationen.
 Sofern ein Bedarf nachgewiesen ist, kann die Regierung die Unterstützung auf weitere Leistungserbringer ausdehnen.
 3
 Zur Überprüfung der Beitragspflicht der öffentlichen Hand an Leistungen der beitragsberechtigten Leistungserbringer ist das zuständige Amt (Amt) berechtigt, über
-ein Abrufverfahren im zentralen Einwohnerregister die Niederlassungs- oder Aufenthaltsgemeinde der behandelten beziehungsweise leistungsbeziehenden Person abzufragen.
+ein Abrufverfahren im zentralen Einwohnerregister die Niederlassungs- oder Aufenthaltsgemeinde der behandelten beziehungsweise leistungsbeziehenden Person
+abzufragen.
 Art. 3
 Rückerstattung von Baubeiträgen
 1
@@ -82,8 +82,10 @@ Art. 4
 Betriebsführung und Rechnungslegung
 1
 Die Regierung kann Vorschriften über die Betriebsführung, die Rechnungslegung,
-die Tarifgestaltung, die Stellen- und Einreihungspläne sowie über die Anstellungsbedingungen für das Personal der beitragsberechtigten Leistungserbringer erlassen. Sie
-kann die Bücher jederzeit überprüfen, durch das zuständige Amt Einsicht in die Belege nehmen lassen und die Betriebsführung kontrollieren sowie auf Grund der Erhebungen Vergleiche zwischen den einzelnen Leistungserbringern anstellen.
+die Tarifgestaltung, die Stellen- und Einreihungspläne sowie über die Anstellungsbedingungen für das Personal der beitragsberechtigten Leistungserbringer erlassen.
+Sie kann die Bücher jederzeit überprüfen, durch das zuständige Amt Einsicht in die
+Belege nehmen lassen und die Betriebsführung kontrollieren sowie auf Grund der
+Erhebungen Vergleiche zwischen den einzelnen Leistungserbringern anstellen.
 2
 Sie erlässt Vorgaben über die maximale Höhe der Reserven der beitragsberechtigten Alters- und Pflegeheime und Dienste der häuslichen Pflege und Betreuung.
 Art. 5
@@ -91,6 +93,9 @@ Einzureichende Daten
 1
 Die vom Kanton unterstützten Leistungserbringer sind verpflichtet, dem zuständigen Amt unentgeltlich die zur Ermittlung der Betriebsbeiträge erforderlichen
 betriebs- und patientenbezogenen Kosten- und Leistungsdaten einzureichen. Die Regierung legt die einzureichenden Daten fest. Das Amt bestimmt die Frist, innert welcher die Daten einzureichen sind.
+2
+Der Kanton kann Daten der Leistungserbringer veröffentlichen. Betriebsbezogene
+Daten können in nicht anonymisierter Form veröffentlicht werden.
 1)
 
 2
@@ -98,80 +103,94 @@ betriebs- und patientenbezogenen Kosten- und Leistungsdaten einzureichen. Die Re
 SR 210
 
 506.000
-2
-
-Der Kanton kann Daten der Leistungserbringer veröffentlichen. Betriebsbezogene
-Daten können in nicht anonymisierter Form veröffentlicht werden.
 Art. 6
 Öffentliche Spitäler
 1
 Als öffentliche akutsomatische Spitäler im Sinne dieses Gesetzes gelten das Kantonsspital Graubünden in Chur, das Spital Oberengadin in Samedan, das Spital Davos in Davos, das Regionalspital Surselva in Ilanz, das Spital Thusis in Thusis, das
-Spital Unterengadin in Scuol, das Spital Schiers in Schiers, das Spital Surses in Savognin, das Spital San Sisto in Poschiavo, das Gesundheitszentrum Bergell in Promontogno, das Spital Val Müstair in Sta. Maria.
+Spital des Center da sandà Engiadina Bassa in Scuol, das Spital Schiers der FluryStiftung in Schiers, das Spital des Center da Sanadad Savognin in Savognin, das
+Spital San Sisto des Centro Sanitario Valposchiavo in Poschiavo, das Centro Sanitario Bregaglia in Promontogno, das Spital des Center da sandà Val Müstair in Sta.
+Maria. *
 2
-Als öffentliche psychiatrische Spitäler im Sinne dieses Gesetzes gelten die Kliniken Waldhaus und Beverin der Psychiatrischen Dienste Graubünden und die Kinderund Jugendstation der Kinder- und Jugendpsychiatrie Graubünden.
+Als öffentliche psychiatrische Spitäler im Sinne dieses Gesetzes gelten die Kliniken Waldhaus und Beverin und die kinder- und jugendpsychiatrische Station Fürstenwald der Psychiatrischen Dienste Graubünden. *
 Art. 7
-Spitalregionen
+
+Gesundheitsversorgungsregionen
+1. Einteilung *
 1
-Das Kantonsgebiet wird in folgende Spitalregionen eingeteilt:
-a)
-Spitalregion Churer Rheintal mit den Gemeinden Arosa, Bonaduz, Chur,
-Churwalden, Domat/Ems, Felsberg, Fläsch, Flims, Haldenstein, Jenins, Landquart, Lantsch/Lenz, Maienfeld, Maladers, Malans, Rhäzüns, Tamins, Trimmis, Trin, Tschiertschen-Praden, Untervaz, Vaz/Obervaz, Zizers;
-b)
-Spitalregion Oberengadin mit den Gemeinden Bever, Celerina/Schlarigna, La
-Punt Chamues-ch, Madulain, Pontresina, Samedan, S-chanf, Sils i.E./Segl,
-Silvaplana, St. Moritz, Zuoz;
-c)
-Spitalregion Engiadina Bassa mit den Gemeinden Samnaun, Scuol, Valsot,
-Zernez;
-d)
-Spitalregion Davos mit den Gemeinden Davos, Schmitten;
-e)
-Spitalregion Surselva mit den Gemeinden Andiast, Breil/Brigels,
+Die Gemeinden werden folgenden Gesundheitsversorgungsregionen zugeteilt: *
+a) * Gesundheitsversorgungsregion Churer Rheintal mit den Gemeinden Bonaduz,
+Domat/Ems, Felsberg, Flims, Rhäzüns, Tamins und Trin in der Subregion Imboden, den Gemeinden Fläsch, Jenins, Landquart, Maienfeld, Malans, Trimmis, Untervaz und Zizers in der Subregion Landquart sowie den Gemeinden
+Arosa, Chur, Churwalden, Haldenstein und Tschiertschen-Praden in der
+Subregion Plessur;
+b) * Gesundheitsversorgungsregion Oberengadin mit den Gemeinden Bever, Celerina/Schlarigna, La Punt Chamues-ch, Madulain, Pontresina, Samedan, Schanf, Sils i.E./Segl, Silvaplana, St. Moritz, Zuoz;
+c) * Gesundheitsversorgungsregion Engiadina Bassa mit den Gemeinden
+Samnaun, Scuol, Valsot, Zernez;
+d) * Gesundheitsversorgungsregion Davos mit der Gemeinde Davos;
+e) * Gesundheitsversorgungsregion Surselva mit den Gemeinden Breil/Brigels,
 Disentis/Mustér, Falera, Ilanz/Glion, Laax, Lumnezia, Medel (Lucmagn),
 Obersaxen Mundaun, Safiental, Sagogn, Schluein, Sumvitg, Trun, Tujetsch,
-Vals, Waltensburg/Vuorz;
-f)
-Spitalregion Heinzenberg/Domleschg/Hinterrhein/Albula mit den Gemeinden
-Albula/Alvra, Andeer, Avers, Bergün/Bravuogn, Casti-Wergenstein, Cazis,
-Domleschg, Donat, Ferrera, Filisur, Flerden, Fürstenau, Hinterrhein, Lohn,
-Masein, Mathon, Mutten, Nufenen, Rongellen, Rothenbrunnen, Scharans, Sils
-i.D., Splügen, Sufers, Thusis, Tschappina, Urmein, Zillis-Reischen;
-g)
-Spitalregion Oberhalbstein mit der Gemeinde Surses;
-h)
-Spitalregion Prättigau mit den Gemeinden Conters i.P., Fideris, Furna, Grüsch,
-Jenaz, Klosters-Serneus, Küblis, Luzein, Schiers, Seewis i.P.;
-i)
-Spitalregion Val Müstair mit der Gemeinde Val Müstair;
-j)
-Spitalregion Poschiavo mit den Gemeinden Brusio, Poschiavo;
-k)
-Spitalregion Bergell mit der Gemeinde Bregaglia;
-
+Vals;
+f) * Gesundheitsversorgungsregion Albula/Viamala mit den Gemeinden Albula/
+Alvra, Andeer, Avers, Bergün Filisur, Casti-Wergenstein, Cazis, Domleschg,
+Donat, Ferrera, Flerden, Fürstenau, Lantsch/Lenz, Lohn, Masein, Mathon,
+Rheinwald, Rongellen, Rothenbrunnen, Schmitten, Scharans, Sils i.D., Sufers,
+Thusis, Tschappina, Vaz/Obervaz, Urmein, Zillis-Reischen;
+g) * Gesundheitsversorgungsregion Surses mit der Gemeinde Surses;
+h) * Gesundheitsversorgungsregion Prättigau mit den Gemeinden Conters i.P., Fideris, Furna, Grüsch, Jenaz, Klosters, Küblis, Luzein, Schiers, Seewis i.P.;
+i) * Gesundheitsversorgungsregion Val Müstair mit der Gemeinde Val Müstair;
+j) * Gesundheitsversorgungsregion Valposchiavo mit den Gemeinden Brusio, Poschiavo;
+k) * Gesundheitsversorgungsregion Bregaglia mit der Gemeinde Bregaglia;
 3
 
 506.000
-l)
+l) *
 
-Spitalregion Mesolcina-Calanca mit den Gemeinden Buseno, Calanca, Cama,
-Castaneda, Grono, Lostallo, Mesocco, Rossa, Roveredo, San Vittore, Soazza,
-Sta. Maria i.C.
-
-Art. 8
-Planungsregionen
-1
-Die Regierung kann nach Anhören der Gemeinden für Angebote für die stationäre
-Pflege und Betreuung von Langzeitpatientinnen und -patienten und betagten Personen sowie die Dienste der häuslichen Pflege und Betreuung Planungsregionen bezeichnen und die Gemeinden den Planungsregionen zuteilen.
-Art. 9
-Organisation der Spital- und Planungsregionen
-1
-Die Gemeinden der einzelnen Spitalregionen sowie der Planungsregionen für die
-stationäre Pflege und Betreuung von Langzeitpatientinnen und -patienten und betagten Personen sowie die häusliche Pflege und Betreuung haben sich in zweckmässiger Weise zu organisieren.
+Gesundheitsversorgungsregion Mesolcina-Calanca mit den Gemeinden Buseno, Calanca, Cama, Castaneda, Grono, Lostallo, Mesocco, Rossa, Roveredo,
+San Vittore, Soazza, Sta. Maria i.C.
 2
-Die Trägerschaften der Leistungserbringer haben den Gemeinden ihrer Spitalregion
-beziehungsweise ihrer Planungsregion für die stationäre Pflege und Betreuung von
-Langzeitpatientinnen und -patienten und betagten Personen sowie für die Dienste
-der häuslichen Pflege und Betreuung ein angemessenes Mitspracherecht einzuräumen.
+Gesundheitsversorgungsregionen können sich auf Beginn eines Kalenderjahres zusammenschliessen. *
+Art. 8 *
+
+…
+
+Art. 9
+2. Organisation der Gesundheitsversorgungsregionen *
+1
+Die Gemeinden der einzelnen Gesundheitsversorgungsregionen haben sich in
+zweckmässiger Weise zu organisieren. *
+2
+Die Trägerschaften der Leistungserbringer haben den Gemeinden ihrer Gesundheitsversorgungsregion ein angemessenes Mitspracherecht einzuräumen. Zu diesem
+Zweck schliesst die Gesundheitsversorgungsregion mit den Trägerschaften der Leistungserbringer eine Leistungsvereinbarung ab. *
+Art. 9a *
+3. Beiträge
+1
+Ziel der Gesundheitspolitik des Kantons ist, dass alle Leistungserbringer gemäss
+Artikel 2 Absatz 1 Litera a bis c dieses Gesetzes in einer Gesundheitsversorgungsregion beziehungsweise alle Leistungserbringer gemäss Artikel 2 Absatz 1 Litera b und c dieses Gesetzes in den Subregionen Imboden, Landquart und Plessur die
+strategische und operative Betriebsführung an eine dafür bestimmte Organisation
+übertragen und diese weiterentwickeln.
+2
+Der Kanton kann zu diesem Zweck einen Beitrag bis maximal 50 Prozent der anrechenbaren Kosten gewähren:
+a)
+an Projekte zur Übertragung der strategischen und operativen Betriebsführung
+aller Leistungserbringer gemäss Artikel 2 Absatz 1 Litera a bis c dieses Gesetzes in einer Gesundheitsversorgungsregion beziehungsweise aller Leistungserbringer gemäss Artikel 2 Absatz 1 Litera b und c dieses Gesetzes in den Subregionen Imboden, Landquart und Plessur an eine dafür bestimmte Organisation;
+b)
+an Projekte zum Zusammenschluss von Leistungserbringern gemäss Artikel 2 Absatz 1 Litera a bis c dieses Gesetzes in einer Gesundheitsversorgungsregion beziehungsweise von Leistungserbringern gemäss Artikel 2 Absatz 1 Litera b und c dieses Gesetzes in den Subregionen Imboden, Landquart
+und Plessur, wenn der Zusammenschluss zur Optimierung der Gesundheitsversorgung in der Gesundheitsversorgungsregion beiträgt;
+c)
+an Projekte zur Vernetzung und Koordination der Leistungserbringer gemäss
+Artikel 2 Absatz 1 Litera a bis c dieses Gesetzes in einer Gesundheitsversorgungsregion beziehungsweise der Leistungserbringer gemäss Artikel 2 Absatz 1 Litera b und c dieses Gesetzes in den Subregionen Imboden, Landquart
+und Plessur;
+
+4
+
+506.000
+d)
+
+an Projekte zur Weiterentwicklung, zur Vernetzung oder zum Zusammenschluss der gemäss Absatz 1 zur Übernahme der strategischen und operativen
+Betriebsführung in einer Gesundheitsversorgungsregion bestimmten Organisationen.
+3
+Die Regierung legt die Beitragsvoraussetzungen und die anrechenbaren Kosten
+fest.
 
 2. Spitalplanung und Spitalliste
 Art. 10
@@ -200,12 +219,7 @@ Spitalliste
 1. Zuständigkeit und Inhalt
 1
 Die Regierung erlässt gestützt auf die Spitalplanung eine Spitalliste.
-
-4
-
-506.000
 2
-
 Die Spitalliste enthält:
 a)
 die inner- und ausserkantonalen Spitäler und Geburtshäuser, die notwendig
@@ -222,6 +236,10 @@ Bedarf hinausgehende Leistungsaufträge erteilt werden.
 5
 Den Spitälern ist es nicht gestattet, innerhalb des Leistungsauftrages medizinische
 Leistungen ausserhalb der Spitalräumlichkeiten zu erbringen oder erbringen zu lassen.
+
+5
+
+506.000
 Art. 12
 2. Anforderungen für die Erteilung von Leistungsaufträgen
 1
@@ -249,29 +267,30 @@ behandelten Bündner Patientinnen und Patienten der obligatorischen Krankenpfleg
 h)
 Implementierung eines Konzeptes zum Eintritts- und Entlassungsmanagement;
 i)
-Erstellung und Veröffentlichung der Jahresrechnung gemäss den allgemein anerkannten Rechnungslegungsstandards für Spitäler;
+Erstellung und Veröffentlichung der Jahresrechnung gemäss den allgemein
+anerkannten Rechnungslegungsstandards für Spitäler;
 j)
 branchenübliche Anstellungsbedingungen.
 2
 Die Erteilung von Leistungsaufträgen kann:
 a)
 mit Auflagen und Bedingungen verknüpft werden;
-5
-
-506.000
 b)
-
 von Mindestfallzahlen abhängig gemacht werden, soweit deren Auswirkungen
 auf die Ergebnisqualität wissenschaftlich anerkannt sind.
 3
-Ausnahmsweise können zur Bedarfsdeckung auch Spitäler auf die Spitalliste aufgenommen werden, die nicht sämtliche Anforderungen nach Absatz 1 erfüllen. Ergeben sich daraus für das Spital finanzielle Vorteile, hat es zum Ausgleich Abgaben in
-von der Regierung festgelegter Höhe zu leisten.
+Ausnahmsweise können zur Bedarfsdeckung auch Spitäler auf die Spitalliste aufgenommen werden, die nicht sämtliche Anforderungen nach Absatz 1 erfüllen. Ergeben sich daraus für das Spital finanzielle Vorteile, hat es zum Ausgleich Abgaben
+in von der Regierung festgelegter Höhe zu leisten.
 Art. 13
 3. Verpflichtung zur Leistungserbringung
 1
 Spitäler, die einen Leistungsauftrag erhalten haben, sind verpflichtet, das im Leistungsauftrag enthaltene Leistungsspektrum zu erbringen.
 2
 Die Regierung kann Spitäler im Kanton verpflichten, bestimmte Leistungen zu erbringen, wenn dies zur Sicherstellung der Gesundheitsversorgung notwendig ist.
+
+6
+
+506.000
 Art. 14
 4. Kündigung des Leistungsauftrags
 1
@@ -299,10 +318,6 @@ Investitionsbeiträge
 1
 Der Grosse Rat kann für Investitionen, die im überregionalen Interesse liegen,
 einen zusätzlichen Investitionsbeitrag an ein einzelnes Spital festlegen.
-
-6
-
-506.000
 Art. 17
 Leistungsvereinbarungen
 1
@@ -322,8 +337,16 @@ Anteil der öffentlichen Hand
 1
 Die Regierung legt den Anteil der öffentlichen Hand an den zwischen den Krankenversicherern und den Spitälern und Geburtshäusern vereinbarten oder hoheitlich
 festgelegten Vergütungen für stationäre KVG-Pflichtleistungen fest.
+1)
+
+SR 831.20
+
+7
+
+506.000
 2
-Der festgelegte Anteil der öffentlichen Hand gilt auch für die Tageskliniken der öf fentlichen psychiatrischen Spitäler.
+
+Der festgelegte Anteil der öffentlichen Hand gilt auch für die Tageskliniken der öffentlichen psychiatrischen Spitäler.
 Art. 19
 Betriebsbeiträge der öffentlichen Hand
 1
@@ -338,7 +361,7 @@ aus den Beiträgen an die öffentlichen Spitäler für den Notfall- und Krankent
 d)
 aus den Beiträgen an die Spitäler für die universitäre Lehre und die Forschung;
 e)
-aus den Beiträgen an die öffentlichen akutsomatischen Spitäler für gemein wirtschaftliche Leistungen;
+aus den Beiträgen an die öffentlichen akutsomatischen Spitäler für gemeinwirtschaftliche Leistungen;
 f)
 aus den Beiträgen an die öffentlichen psychiatrischen Spitäler für gemeinwirtschaftliche Leistungen;
 g)
@@ -346,14 +369,6 @@ aus den Beiträgen an private und ausserkantonale Spitäler zur Sicherstellung
 der Versorgung.
 2
 Beiträge an stationäre Leistungen werden nur ausgerichtet, wenn die stationäre Behandlung medizinisch oder sozial indiziert ist.
-
-1)
-
-SR 831.20
-
-7
-
-506.000
 Art. 20
 Aufteilung der Beiträge zwischen Kanton und Gemeinden
 1
@@ -365,24 +380,31 @@ b)
 Gemeinden: 10 Prozent
 2
 Leistungspflichtig für die Beiträge gemäss Artikel 19 Absatz 1 Litera a und b sind
-die Gemeinden der Spitalregion, in welcher die behandelte Person ihren zivilrechtlichen Wohnsitz hat. Für nach KVG1) versicherte ausländische Arbeitnehmerinnen und
-Arbeitnehmer und deren Angehörige ohne zivilrechtlichen Wohnsitz in der Schweiz
-sind die Gemeinden der Spitalregion der Aufenthaltsgemeinde der Arbeitnehmerin
-oder des Arbeitnehmers beitragspflichtig.
+die Gemeinden der Gesundheitsversorgungsregion, in welcher die behandelte Person
+ihren zivilrechtlichen Wohnsitz hat. Für nach KVG1) versicherte ausländische
+Arbeitnehmerinnen und Arbeitnehmer und deren Angehörige ohne zivilrechtlichen
+Wohnsitz in der Schweiz sind die Gemeinden der Gesundheitsversorgungsregion, in
+der sich die Aufenthaltsgemeinde der Arbeitnehmerin oder des Arbeitnehmers befindet, beitragspflichtig. *
 3
 Leistungspflichtig für die Beiträge gemäss Artikel 19 Absatz 1 Litera c und e sind
-die Gemeinden der betreffenden Spitalregion.
+die Gemeinden der betreffenden Gesundheitsversorgungsregion. *
 4
 Zu 100 Prozent zu Lasten des Kantons gehen die Beiträge gemäss Artikel 19 Absatz 1 Litera d, f und g sowie die Beiträge gemäss Artikel 19 Absatz 1 Litera a für
 Personen des Asylbereichs, soweit sie sich in einer Kollektivunterkunft aufhalten
 und keine Erwerbstätigkeit ausüben.
+1)
+
+8
+
+SR 832.10
+
+506.000
 Art. 21
 Grosser Rat
 1
 Der Grosse Rat legt jährlich im Budget abschliessend fest:
-a)
-den Gesamtkredit für den Anteil des Kantons an den Beiträgen des Kantons
-und der Gemeinden an den Notfall- und Krankentransportdienst der öffentlichen Spitäler und der Spitalregion Mesolcina-Calanca;
+a) * den Gesamtkredit für den Anteil des Kantons an den Beiträgen des Kantons
+und der Gemeinden an den Notfall- und Krankentransportdienst der öffentlichen Spitäler und der Gesundheitsversorgungsregion Mesolcina-Calanca;
 b)
 den Gesamtkredit für die Beiträge des Kantons an die Spitäler für die universitäre Lehre und die Forschung;
 c)
@@ -399,15 +421,7 @@ Die Regierung teilt den Gesamtkredit für den Anteil des Kantons an den Beiträg
 des Kantons und der Gemeinden für den Notfall- und Krankentransportdienst unter
 Berücksichtigung des Rettungskonzepts sowie des Kostendeckungsgrades bei
 wirtschaftlicher Führung und angemessener Ausgestaltung und Organisation des
-Rettungsdienstes auf die Spitäler und auf die Spitalregion Mesolcina-Calanca auf.
-
-1)
-
-8
-
-SR 832.10
-
-506.000
+Rettungsdienstes auf die Spitäler und auf die Gesundheitsversorgungsregion Mesolcina-Calanca auf. *
 Art. 23
 Universitäre Lehre und Forschung
 1
@@ -435,16 +449,21 @@ d)
 Sozialdienst;
 e)
 Spitalseelsorge;
+9
+
+506.000
 f)
-Epidemievorsorge;
 g)
-Rechtsmedizin;
 h)
-Betrieb eines geschützten Spitals;
 i)
-medizinische Vorsorge für Notlagen und Katastrophen;
 j)
+
+Epidemievorsorge;
+Rechtsmedizin;
+Betrieb eines geschützten Spitals;
+medizinische Vorsorge für Notlagen und Katastrophen;
 Pflichtleistungen gemäss Artikel 13 Absatz 2, soweit die Betriebs- und Investitionskosten nicht durch die Tarife gedeckt sind.
+
 Art. 25
 Beitragskürzungen
 1
@@ -462,14 +481,8 @@ e)
 die von der Regierung festgelegte Anzahl Aus- und Weiterbildungsplätze für
 Gesundheitsberufe vom Spital nicht zur Verfügung gestellt wird.
 2
-Die Kürzung darf pro Einwohnerin oder Einwohner der Spitalregion nicht mehr als
-50 Franken betragen.
-
-9
-
-506.000
+Die Kürzung darf pro Einwohnerin oder Einwohner der Gesundheitsversorgungsregion nicht mehr als 50 Franken betragen. *
 3
-
 Die Beiträge, die in Anwendung von Absatz 1 Litera d und e gekürzt werden, sind
 anteilmässig denjenigen Spitälern auszurichten, die mehr Ausbildungsleistungen für
 Gesundheitsberufe erbringen als von der Regierung festgelegt.
@@ -489,6 +502,9 @@ Der Kanton kann durch die Tarifverträge nicht abgedeckte betriebswirtschaftlich
 notwendige Mehrkosten neuer wissenschaftlich allgemein anerkannter stationärer
 Untersuchungs- und Behandlungsmethoden während maximal zwei Jahren finanzieren.
 
+10
+
+506.000
 4. Pflegeheimplanung und Pflegeheimliste
 Art. 28
 Pflegeheimplanung und Pflegeheimliste
@@ -497,7 +513,7 @@ Die Regierung erstellt nach den Vorgaben der Krankenversicherungsgesetzgebung
 eine Planung für die Pflege und Betreuung von Langzeitpatientinnen und -patienten
 und betagten Personen und erlässt gestützt auf die Pflegeheimplanung eine Pflegeheimliste.
 2
-Sie kann die Aufnahme einer Institution auf die Pflegeheimliste von der Zustimmung der Gemeinden der Planungsregion abhängig machen.
+Sie kann die Aufnahme einer Institution auf die Pflegeheimliste von der Zustimmung der Gesundheitsversorgungsregion beziehungsweise der zuständigen Subregion der Gesundheitsversorgungsregion Churer Rheintal abhängig machen. *
 3
 Die Bestimmungen zur Spitalplanung und Spitalliste gelten dabei sinngemäss.
 
@@ -506,17 +522,19 @@ Langzeitpatientinnen und -patienten und betagten Personen
 Art. 29
 
 Zuständigkeit
-1. Gemeinden
+1. Gesundheitsversorgungsregionen *
 1
-Die Gemeinden sorgen für ein ausreichendes Angebot für die teilstationäre und die
-stationäre Pflege und Betreuung von Langzeitpatientinnen und -patienten und betagten Personen.
+Die Gesundheitsversorgungsregionen beziehungsweise die Subregionen der Gesundheitsversorgungsregion Churer Rheintal sorgen für ein ausreichendes Angebot
+für die teilstationäre und die stationäre Pflege und Betreuung von Langzeitpatientinnen und -patienten und betagten Personen. *
 2
 Sie erstellen eine regional abgestimmte Bedarfsplanung.
 3
 Die Aufnahme von Personen mit ausserkantonalem Wohnsitz setzt eine Kostengutsprache des Wohnsitzkantons und/oder der Wohnsitzgemeinde voraus.
-10
-
-506.000
+4
+Die Gesundheitsversorgungsregionen regeln das Verfahren für die Aufnahme einer
+pflegebedürftigen Person mit Wohnsitz in der Gesundheitsversorgungsregion bei
+fehlender Aufnahmebereitschaft der Alters- und Pflegeheime und die Kostentragung
+allfälliger durch die gesetzlichen Beiträge nicht gedeckter Aufwendungen. *
 Art. 30
 2. Kanton
 1
@@ -526,12 +544,17 @@ ihrer Erkrankung und Behinderung erfordern.
 2
 Sie leisten Unterstützung bei der klinikexternen Betreuung von pflegebedürftigen
 Personen mit psychischen Störungen.
+
+11
+
+506.000
 Art. 31
 
 Investitionsbeiträge
 1. Grundsatz und Höhe
 1
-Der Kanton und die Gemeinden gewähren der Planungsregion für jedes in Übereinstimmung mit der kantonalen Rahmenplanung zusätzlich geschaffene Pflegebett folgenden Investitionsbeitrag:
+Der Kanton und die Gemeinden der Gesundheitsversorgungsregion beziehungsweise der Subregionen der Gesundheitsversorgungsregion Churer Rheintal gewähren
+den Trägerschaften für jedes in Übereinstimmung mit der kantonalen Rahmenplanung zusätzlich geschaffene Pflegebett folgenden Investitionsbeitrag: *
 a)
 Alters- und Pflegeheime: 160 000 Franken;
 b)
@@ -546,7 +569,10 @@ von 120 000 Franken.
 4
 Die Regierung kann die Investitionsbeiträge der Teuerung anpassen.
 5
-Jede Gemeinde einer Planungsregion ist verpflichtet, sich an den Investitionsbeiträgen gemäss Absatz 1 für Angebote in ihrer Region zu beteiligen. Die Aufteilung erfolgt nach einem von den Gemeinden zu bestimmenden Schlüssel.
+Jede Gemeinde einer Gesundheitsversorgungsregion ist verpflichtet, sich an den
+Investitionsbeiträgen gemäss den Absätzen 1 und 3 für Angebote in ihrer Region zu
+beteiligen. Die Aufteilung der Gemeindebeiträge erfolgt nach einem von den
+Gemeinden zu bestimmenden Schlüssel. *
 Art. 32
 2. Beitragsvoraussetzungen
 1
@@ -562,10 +588,6 @@ bei Pflegegruppen die Unterstützung durch ein Alters- und Pflegeheim oder
 durch einen Dienst der häuslichen Pflege und Betreuung sichergestellt ist;
 d)
 eine zweckmässige und wirtschaftliche Betriebsführung gewährleistet ist.
-
-11
-
-506.000
 Art. 33
 Kosten und Kostenbeteiligung der Bewohnerinnen und Bewohner
 1
@@ -576,7 +598,12 @@ b)
 die Betreuungskosten;
 c)
 die Pflegekosten.
+
+12
+
+506.000
 2
+
 Basis für die Festlegung der anerkannten Kosten und der maximalen Kostenbeteiligung der Bewohnerinnen und Bewohner bilden die durchschnittlichen Kosten der
 wirtschaftlichen Alters- und Pflegeheime und Pflegegruppen gemäss Kostenrechnung des der Beschlussfassung vorangehenden Jahres. Bei der Festlegung berücksichtigt die Regierung die gegenüber dem Basisjahr durch exogene Faktoren und die
 Teuerung verursachten Aufwandänderungen.
@@ -607,20 +634,20 @@ maximale Kostenbeteiligung der Bewohnerinnen und Bewohner gedeckten anerkannten 
 3
 Bei einem Aufenthalt in einem ausserkantonalen Alters- und Pflegeheim oder in einer ausserkantonalen Pflegegruppe werden die ungedeckten Pflegekosten maximal
 in dem Umfang übernommen, der bei einem Aufenthalt in einer kantonalen Einrichtung anfallen würde.
-
-12
-
-506.000
 4
-
 Beitragspflichtig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner
 vor Eintritt in das Alters- und Pflegeheim oder in die Pflegegruppe den zivilrechtlichen Wohnsitz (Wohnsitz) hatte. Die Gemeinden, in denen die Bewohnerin oder der
 Bewohner in den letzten zehn Jahren vor Eintritt in das Alters- und Pflegeheim oder
-in die Pflegegruppe Wohnsitz hatte, haben sich anteilmässig am Beitrag zu beteili gen. Lässt sich bei einer Bewohnerin oder einem Bewohner kein Wohnsitz vor dem
+in die Pflegegruppe Wohnsitz hatte, haben sich anteilmässig am Beitrag zu beteiligen. Lässt sich bei einer Bewohnerin oder einem Bewohner kein Wohnsitz vor dem
 Eintritt in das Alters- und Pflegeheim feststellen, sind die Gemeinden der Planungsregion, in welcher sich das Alters- und Pflegeheim oder die Pflegegruppe befindet,
 anteilmässig im Verhältnis zur Wohnbevölkerung oder gemäss einem von den
 Gemeinden der Planungsregion festgelegten Verteilschlüssel, beitragspflichtig.
+
+13
+
+506.000
 5
+
 Kann eine im Anschluss an einen Spitalaufenthalt der stationären Pflege und
 Betreuung bedürftige Person vom behandelnden Spital nicht an einen Leistungserbringer gemäss Artikel 2 Absatz 1 Litera b überwiesen werden, hat die Wohnsitzgemeinde dem Spital den Differenzbeitrag zwischen dem vom Krankenversicherer geleisteten Beitrag und den von der Regierung für die oberste Pflegebedarfsstufe anerkannten Kosten gemäss Artikel 33 Absatz 1 Litera a bis c zu leisten.
 Art. 35
@@ -650,12 +677,7 @@ zulässigen Reserven führen;
 e)
 die von der Regierung erlassenen Vorschriften über die Betriebsführung und
 Rechnungslegung nicht eingehalten werden;
-
-13
-
-506.000
 f)
-
 die von der Regierung festgelegten Ausbildungsleistungen für Gesundheitsberufe nicht erbracht werden;
 g)
 die von der Regierung festgelegte Anzahl Aus- und Weiterbildungsplätze für
@@ -666,13 +688,16 @@ Personen mit ausserkantonalem Wohnsitz ohne Kostengutsprache aufgenommen werden.
 Die Beiträge, die in Anwendung von Absatz 1 Litera f und g gekürzt werden, sind
 anteilmässig denjenigen Alters- und Pflegeheimen auszurichten, die mehr Ausbildungsleistungen für Gesundheitsberufe erbringen als von der Regierung festgelegt.
 
+14
+
+506.000
 6. Dienste der häuslichen Pflege und Betreuung sowie
 anerkannte Pflegefachpersonen
 Art. 38
 Zuständigkeit
 1
-Die Gemeinden sorgen für ein ausreichendes Angebot an Diensten der häuslichen
-Pflege und Betreuung.
+Die Gesundheitsversorgungsregionen beziehungsweise die Subregionen der Gesundheitsversorgungsregion Churer Rheintal sorgen für ein ausreichendes Angebot
+an Diensten der häuslichen Pflege und Betreuung. *
 2
 Sie erstellen eine regional abgestimmte Bedarfsplanung.
 Art. 39
@@ -689,7 +714,7 @@ die Pflegeleistungen;
 b)
 die Leistungen der Akut- und Übergangspflege.
 2
-Sie legt zusätzlich für die Dienste der häuslichen Pflege und Betreuung mit kommunalem Leistungsauftrag die anerkannten Kosten und die maximale Kostenbeteiligung der Klientinnen und Klienten fest für:
+Sie legt zusätzlich für die Dienste der häuslichen Pflege und Betreuung mit kom munalem Leistungsauftrag die anerkannten Kosten und die maximale Kostenbeteiligung der Klientinnen und Klienten fest für:
 a)
 die hauswirtschaftlichen und betreuerischen Leistungen;
 b)
@@ -697,12 +722,7 @@ den Mahlzeitendienst.
 3
 Für die Festlegung der maximalen Kostenbeteiligung der Klientinnen und Klienten
 an den Pflegekosten sind 50 Prozent des nach Bundesrecht maximal zulässigen Betrages massgebend.
-
-14
-
-506.000
 4
-
 Die beitragsberechtigten Dienste der häuslichen Pflege und Betreuung haben die
 Kostenbeteiligungen der Klientinnen und Klienten derart anzusetzen, dass die gemäss Vorgabe der Regierung maximal zulässigen Reserven nicht überschritten werden.
 Art. 41
@@ -718,13 +738,14 @@ b)
 die Leistungen der Akut- und Übergangspflege;
 c)
 die hauswirtschaftlichen und betreuerischen Leistungen;
+15
+
+506.000
 d)
 den Mahlzeitendienst.
 2
 Der Beitrag des Kantons und der Gemeinden beträgt 55 Prozent beziehungsweise
-45 Prozent der nicht durch die obligatorische Krankenpflegeversicherung und die
-maximale Kostenbeteiligung der Klientinnen und Klienten gedeckten anerkannten
-Kosten.
+45 Prozent pro Leistungskategorie der nicht durch die obligatorische Krankenpflegeversicherung und die maximale Kostenbeteiligung der Klientinnen und Klienten gedeckten anerkannten Kosten. *
 3
 Basis für die Festlegung der leistungsbezogenen Beiträge bilden die Kosten- und
 Leistungsdaten der Kostenrechnung der drei der Beschlussfassung vorangehenden
@@ -753,11 +774,7 @@ Der Beitrag des Kantons und der Gemeinden beträgt 55 Prozent beziehungsweise
 Artikel 41 Absatz 3 gilt sinngemäss.
 4
 Beitragspflichtig ist die Gemeinde, in welcher die Klientin oder der Klient Wohnsitz hat.
-15
-
-506.000
 5
-
 Zugelassen zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
 werden Pflegefachpersonen, wenn:
 a)
@@ -769,6 +786,10 @@ c)
 ihre Stellvertretung während Ferien und anderen Abwesenheiten geregelt ist;
 d)
 sie gewährleisten, dass für Klientinnen und Klienten, bei denen mit dem Eintreten einer Krisensituation gerechnet werden muss, kurzfristig ein Pikettdienst rund um die Uhr bereitgestellt wird.
+
+16
+
+506.000
 Art. 43
 Anspruch auf Leistungen
 1
@@ -807,19 +828,21 @@ Die Beiträge, die in Anwendung von Absatz 1 Litera g und h gekürzt werden, sin
 anteilmässig denjenigen Diensten auszurichten, die mehr Ausbildungsleistungen für
 Gesundheitsberufe erbringen als von der Regierung festgelegt.
 
-16
-
-506.000
 7. Aus- und Weiterbildung
 Art. 45
 Ausbildungsleistungen und Weiterbildungsplätze
 1
 Die beitragsberechtigten Spitäler, Alters- und Pflegeheime sowie Dienste der häuslichen Pflege und Betreuung sind verpflichtet, entsprechend dem Mitarbeitendenbestand Ausbildungsleistungen für Gesundheitsberufe zu erbringen sowie innerkantonalen und im Interesse des Kantons liegenden ausserkantonalen Ausbildungsstätten
 Aus- und Weiterbildungsplätze für Gesundheitsberufe zur Verfügung zu stellen.
+
+17
+
+506.000
 2
+
 Die Regierung legt die von den beitragsberechtigten Leistungserbringern gemäss
-Absatz 1 zu erbringenden Ausbildungsleistungen sowie die Anzahl der von ihnen zur
-Verfügung zu stellenden Aus- und Weiterbildungsplätze fest.
+Absatz 1 zu erbringenden Ausbildungsleistungen sowie die Anzahl der von ihnen
+zur Verfügung zu stellenden Aus- und Weiterbildungsplätze fest.
 3
 Die Regierung kann das System und die Höhe der Abgeltung festlegen.
 
@@ -852,11 +875,8 @@ Die Mindestzahl gemäss Absatz 2 Litera b kann unterschritten werden, wenn die
 Einrichtung an ein Angebot für die stationäre Pflege und Betreuung von Langzeitpatientinnen und -patienten und betagten Personen am gleichen Standort angeschlossen
 ist.
 4
-Bei Einrichtungen, die bereits vor dem 1. Januar 2017 bestanden, kann die Aner kennung auch gewährt werden, wenn die Anforderungen gemäss Absatz 2 Litera a
+Bei Einrichtungen, die bereits vor dem 1. Januar 2017 bestanden, kann die Anerkennung auch gewährt werden, wenn die Anforderungen gemäss Absatz 2 Litera a
 nicht vollständig erfüllt sind.
-17
-
-506.000
 Art. 49
 Vergütung der Tagestaxen durch Ergänzungsleistungen
 1
@@ -864,9 +884,10 @@ Voraussetzung für die Vergütung der anrechenbaren Tagestaxen für die Grundbet
 a)
 die Anerkennung der Einrichtung gemäss Artikel 48;
 b)
-der Bezug von pflegerischen, betreuerischen oder hauswirtschaftlichen Leistungen durch einen Dienst der häuslichen Pflege und Betreuung oder durch
-eine anerkannte Pflegefachperson.
+der Bezug von pflegerischen, betreuerischen oder hauswirtschaftlichen Leistungen durch einen Dienst der häuslichen Pflege und Betreuung oder durch eine anerkannte Pflegefachperson.
+18
 
+506.000
 9. Rettungswesen
 9.1. ALLGEMEINES
 Art. 50
@@ -897,12 +918,7 @@ Die zentrale Koordinationsstelle zeichnet alle Alarmierungsgespräche auf.
 2
 Sie darf die aufgebotsspezifischen Personendaten mit den aufgebotenen Stellen
 austauschen.
-
-18
-
-506.000
 3
-
 Das Amt ist befugt, die von der zentralen Koordinationsstelle aufgezeichneten Gespräche abzuhören und die von ihr übermittelten Personendaten einzusehen.
 4
 Die Regierung regelt die Einzelheiten der Datenbearbeitung, insbesondere bezüglich Art, Umfang, Zugriffsberechtigung, Aufbewahrungsdauer und Weitergabe der
@@ -912,18 +928,24 @@ Transportdienste
 1
 Die öffentlichen Spitäler sind in ihrer Region für einen leistungsfähigen Notfallund Krankentransport auf der Strasse verantwortlich. Sie haben sich dazu mit den regionalen ärztlichen Notfalldiensten abzusprechen und haben Ärztinnen und Ärzte für
 ihre Einbindung in den Notfall- und Krankentransportdienst zu entschädigen.
+19
+
+506.000
 2
+
 Der Notfall- und Krankentransport ausserhalb der Strasse und die Ortung, Rettung
 und Bergung von sich in Gefahr befindenden Personen obliegt den von der Regierung anerkannten privaten und öffentlichen Institutionen des Rettungswesens.
 Art. 55
 Sonderfälle
 1
-Befindet sich in einer Spitalregion kein öffentliches Spital, hat die Spitalregion ein
-anderes Spital oder eine andere Organisation mit dem Notfall- und Krankentransportdienst auf der Strasse in ihrer Region zu beauftragen. Artikel 20 Absatz 1 und
-Artikel 54 Absatz 1 finden sinngemäss Anwendung.
+Befindet sich in einer Gesundheitsversorgungsregion kein öffentliches Spital, hat
+die Gesundheitsversorgungsregion ein anderes Spital oder eine andere Organisation
+mit dem Notfall- und Krankentransportdienst auf der Strasse in ihrer Region zu beauftragen. Artikel 20 Absatz 1 und Artikel 54 Absatz 1 finden sinngemäss Anwendung. *
 2
-Die Regierung kann Spitalregionen den Anschluss an eine ausserkantonale Koordinationsstelle genehmigen, wenn dies zur Erfüllung der Zielsetzung des Rettungswesens im Kanton als zweckmässig erscheint. Die entsprechenden Kosten gehen zu
-Lasten des Kantons.
+Die Regierung kann Vereinbarungen mit ausserkantonalen Koordinationsstellen
+abschliessen, wenn dies zur Erfüllung der Zielsetzung des Rettungswesens im
+Kanton in bestimmten Gesundheitsversorgungsregionen als zweckmässig erscheint.
+Die entsprechenden Kosten gehen zu Lasten des Kantons. *
 Art. 56
 Versicherung
 1
@@ -940,10 +962,6 @@ b)
 die Notwendigkeit einer finanziellen Unterstützung ausgewiesen ist.
 2
 Die Regierung schliesst mit den anerkannten Organisationen eine Leistungsvereinbarung ab, die die Aufgaben und deren Entschädigung regelt.
-
-19
-
-506.000
 Art. 58
 Beitragskürzung
 1
@@ -958,8 +976,12 @@ Uneinbringliche Kosten
 1
 Sind Kosten eines durch eine anerkannte Organisation durchgeführten Notfall- und
 Krankentransportes auf der Strasse uneinbringlich, so gehen diese zu Lasten der
-Betriebsrechnung des Spitals der betreffenden Spitalregion.
+Betriebsrechnung des Spitals der betreffenden Gesundheitsversorgungsregion. *
+20
+
+506.000
 2
+
 Der Kanton kann uneinbringliche Kosten von Such-, Bergungs- und Rettungsaktionen der übrigen beteiligten Organisationen übernehmen.
 
 10. Schlussbestimmungen
@@ -973,44 +995,424 @@ Beiträgen richtet sich nach Artikel 49a der Teilrevision vom 26. August 2004.
 Der Ausgleich der Investitionsbeiträge des Kantons an die Spitäler richtet sich nach
 Artikel 53 der Teilrevision vom 16. Juni 2011.
 
-20
+21
 
 506.000
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 30.08.2017
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+
+22
 
 Inkrafttreten
 01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, b)
+Art. 7 Abs. 1, c)
+Art. 7 Abs. 1, d)
+Art. 7 Abs. 1, e)
+Art. 7 Abs. 1, f)
+Art. 7 Abs. 1, g)
+Art. 7 Abs. 1, h)
+Art. 7 Abs. 1, i)
+Art. 7 Abs. 1, j)
+Art. 7 Abs. 1, k)
+Art. 7 Abs. 1, l)
+Art. 7 Abs. 2
+Art. 8
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9a
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 21 Abs. 1, a)
+Art. 22 Abs. 1
+Art. 25 Abs. 2
+Art. 28 Abs. 2
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 4
+Art. 31 Abs. 1
+Art. 31 Abs. 5
+Art. 38 Abs. 1
+Art. 41 Abs. 2
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 60 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2017-050
-
-21
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
 
 506.000
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-22
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, b)
+Art. 7 Abs. 1, c)
+Art. 7 Abs. 1, d)
+Art. 7 Abs. 1, e)
+Art. 7 Abs. 1, f)
+Art. 7 Abs. 1, g)
+Art. 7 Abs. 1, h)
+Art. 7 Abs. 1, i)
+Art. 7 Abs. 1, j)
+Art. 7 Abs. 1, k)
+Art. 7 Abs. 1, l)
+Art. 7 Abs. 2
+Art. 8
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9a
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 21 Abs. 1, a)
+Art. 22 Abs. 1
+Art. 25 Abs. 2
+Art. 28 Abs. 2
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 4
+Art. 31 Abs. 1
+Art. 31 Abs. 5
+Art. 38 Abs. 1
+Art. 41 Abs. 2
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 60 Abs. 1
 
 Beschluss
 30.08.2017
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
 
 Inkrafttreten
 01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2017-050
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+
+23
