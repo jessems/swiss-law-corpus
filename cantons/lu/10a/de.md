@@ -1,19 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "10a"
-title: "Verordnung zur Regelung der politischen Rechte aufgrund der ausserordentlichen Lage infolge des Coronavirus (Covid-19)"
+title: "Verordnung zur Regelung der politischen Rechte aufgrund der besonderen Lage infolge der Covid-19-Epidemie"
 lang: "de"
-version: "2020-03-28"
-source: "https://srl.lu.ch/api/de/texts_of_law/10a/versions/3562/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/10a/versions/3683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32364"
 format: "lexwork"
 ---
 
 10a
 
-Verordnung<br>zur Regelung der politischen Rechte aufgrund der ausserordentlichen Lage infolge des Coronavirus (Covid-19)
+Verordnung<br>zur Regelung der politischen Rechte aufgrund der besonderen Lage infolge der Covid-19-Epidemie \*
 
-vom 24.03.2020 (Stand 28.03.2020)
+vom 24.03.2020 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -25,39 +25,21 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Die Verordnung gilt für alle Wahlen, Abstimmungen und Volksbegehren der Stimmberechtigten des Kantons, der Gemeinden, der Korporationsgemeinden sowie der Gemeinde- und Zweckverbände aufgrund der ausserordentlichen Lage, die im Zusammenhang mit dem Coronavirus (Covid-19) besteht.
+<sup>1</sup> Die Verordnung gilt für alle Wahlen und Abstimmungen der Gemeinden, der Korporationsgemeinden sowie der Gemeinde- und Zweckverbände. \*
 
 ###### § 2 Zweck
 
-<sup>1</sup> Die Verordnung regelt Abweichungen von Bestimmungen des kantonalen Rechts, um einen geordneten Ablauf bei der Wahrnehmung der politischen Rechte zu ermöglichen.
+<sup>1</sup> Die Verordnung regelt Abweichungen von Bestimmungen des kantonalen Rechts, um einen geordneten Ablauf bei der Wahrnehmung der politischen Rechte zu ermöglichen, solange Einschränkungen aufgrund der besonderen Lage infolge der Covid-19-Epidemie bestehen. \*
 
-# 2 Neuwahlen der Gemeindebehörden im Urnenverfahren
+# 2 … \*
 
-###### § 3 Erwahrung der Ergebnisse
+###### § 3 \* …
 
-<sup>1</sup> Die Urnenbüros in den Gemeinden erwahren die Wahlergebnisse vom 29. März 2020 so rasch als möglich, spätestens bis am Mittwoch, 8. April 2020.
+###### § 4 \* …
 
-<sup>2</sup> Sind Urnenbüros in Gemeinden mit Gemeindeparlament nicht in der Lage, die Resultate bis zum 8. April 2020 zu erwahren, so stellen diese Gemeinden beim Justiz- und Sicherheitsdepartement ein Gesuch um Fristerstreckung.
+# 3 … \*
 
-<sup>3</sup> Sollte es aufgrund der Entwicklung der Lage nicht möglich sein, die Wahlergebnisse innert angesetzter oder erstreckter Frist zu erwahren, so stellen diese Gemeinden beim Justiz- und Sicherheitsdepartement ein Gesuch um Versiegelung der persönlichen und brieflichen Stimmabgaben. Das Justiz- und Sicherheitsdepartement ordnet den Zeitpunkt der Erwahrung an.
-
-###### § 4 Wahlanmeldeschluss und Termin zweiter Wahlgang
-
-<sup>1</sup> Die in der Wahlanordnung vom 15. Oktober 2019 festgelegten Termine betreffend den zweiten Wahlgang werden widerrufen.
-
-<sup>2</sup> Der Wahlanmeldeschluss und der Termin des zweiten Wahlganges werden vom Regierungsrat neu festgelegt.
-
-# 3 Volksbegehren
-
-###### § 5 Volksbegehren auf kantonaler und kommunaler Ebene
-
-<sup>1</sup> Die Fristen zur Einreichung und Behandlung einer Initiative stehen still. Davon ausgenommen ist die Kompetenz der zuständigen Behörde, die Abstimmung über eine Initiative anzuordnen.
-
-<sup>2</sup> Die Fristen zur Einreichung eines Referendums stehen still, wenn der Einreichungsstelle gemäss § 140 des Stimmrechtsgesetzes (StRG) vom 25. Oktober 1998[^2] spätestens fünf Tage nach Veröffentlichung dieser Verordnung die Sammlung von Unterschriften angezeigt wird.
-
-<sup>3</sup> Während des Fristenstillstands dürfen keine Unterschriften gesammelt werden. Es werden keine Stimmrechtsbescheinigungen ausgestellt. Die Behörde fällt keinen Erwahrungsentscheid. Bereits eingereichte Unterschriftenlisten bewahrt die Gemeinde sicher auf.
-
-<sup>4</sup> Im Übrigen gelten die Bestimmungen der Verordnung über den Fristenstillstand bei eidgenössischen Volksbegehren vom 20. März 2020[^3] sinngemäss.
+###### § 5 \* …
 
 # 4 Organisation von Wahlen und Abstimmungen in Gemeinden
 
@@ -69,25 +51,25 @@ beschliesst:
 
 <sup>1</sup> Die Gemeindebehörde kann anordnen, dass Abstimmungen und Wahlen im Urnen- statt im Versammlungsverfahren durchgeführt werden.
 
-<sup>2</sup> Vor Urnenabstimmungen finden keine Orientierungsversammlungen statt. Die Information der Stimmberechtigten erfolgt mit dem erläuternden Bericht der Gemeindebehörde.
+<sup>2</sup> Vor Urnenabstimmungen sind Orientierungsversammlungen erlaubt, soweit auch die Durchführung von Gemeindeversammlungen zulässig ist. Bei Urnenabstimmungen, denen keine Orientierungsversammlungen vorausgehen, erfolgt die Information der Stimmberechtigten mit dem erläuternden Bericht der Gemeindebehörde. \*
 
-<sup>3</sup> Die Verbandsleitung des Gemeinde- und Zweckverbandes kann anordnen, dass die Abstimmungen der Delegiertenversammlung auf dem Zirkularweg oder im Urnenverfahren erfolgen.
+<sup>3</sup> Die Verbandsleitung des Gemeinde- und Zweckverbandes kann anordnen, dass Wahlen und Abstimmungen der Delegiertenversammlung auf dem Zirkularweg oder im Urnenverfahren erfolgen. \*
 
 ###### § 8 Genehmigung der Rechnung
 
-<sup>1</sup> Die Fristen gemäss § 12 der Verordnung zum Gesetz über den Finanzhaushalt der Gemeinden vom 10. Januar 2017[^4] und gemäss § 63 des Gesetzes über die Korporationen vom 9. Dezember 2013[^5] zur Genehmigung der Rechnung der Gemeinden, der Korporationsgemeinden sowie der Gemeinde- und Zweckverbände werden ausgesetzt.
+<sup>1</sup> Die Fristen gemäss § 12 der Verordnung zum Gesetz über den Finanzhaushalt der Gemeinden vom 10. Januar 2017[^2] und gemäss § 63 des Gesetzes über die Korporationen vom 9. Dezember 2013[^3] zur Genehmigung der Rechnung der Gemeinden, der Korporationsgemeinden sowie der Gemeinde- und Zweckverbände werden ausgesetzt.
 
-<sup>2</sup> Die Rechnung ist spätestens bis Ende des laufenden Jahres den Stimmberechtigten, dem Gemeindeparlament oder den Delegierten in den Gemeinde- und Zweckverbänden zur Genehmigung vorzulegen.
+<sup>2</sup> Die Rechnung ist den Stimmberechtigten, dem Gemeindeparlament oder den Delegierten in den Gemeinde- und Zweckverbänden spätestens bis 31. Dezember 2021 zur Genehmigung vorzulegen. \*
 
 ###### § 9 Genehmigung des Voranschlags der Korporationsgemeinden
 
-<sup>1</sup> Die Frist zur Genehmigung des Voranschlags gemäss § 62 des Gesetzes über die Korporationen[^6] wird bis 31. Oktober des laufenden Jahres ausgesetzt.
+<sup>1</sup> Die Frist zur Genehmigung des Voranschlags gemäss § 62 des Gesetzes über die Korporationen[^4] wird bis 31. Oktober 2021 ausgesetzt. \*
 
 ###### § 10 Inkrafttreten und Geltungsdauer
 
 <sup>1</sup> Die Verordnung tritt am 28. März 2020 in Kraft.
 
-<sup>2</sup> Die Anordnung gemäss § 5 gilt bis 31. Mai 2020. Im Übrigen gilt die Verordnung bis 31. Dezember 2020.
+<sup>2</sup> Die Verordnung gilt bis 31. Dezember 2021. \*
 
 <sup>3</sup> Die Verordnung ist zu veröffentlichen.
 
@@ -98,16 +80,40 @@ G 2020-018
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 24.03.2020 | 28.03.2020 | Erstfassung | G 2020-018 |
+| Erlasstitel | 15.12.2020 | 01.01.2021 | geändert | G 2020-101 |
+| § 1 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | G 2020-101 |
+| § 2 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | G 2020-101 |
+| Titel 2 | 15.12.2020 | 01.01.2021 | aufgehoben | G 2020-101 |
+| § 3 | 15.12.2020 | 01.01.2021 | aufgehoben | G 2020-101 |
+| § 4 | 15.12.2020 | 01.01.2021 | aufgehoben | G 2020-101 |
+| Titel 3 | 15.12.2020 | 01.01.2021 | aufgehoben | G 2020-101 |
+| § 5 | 15.12.2020 | 01.01.2021 | aufgehoben | G 2020-101 |
+| § 7 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | G 2020-101 |
+| § 7 Abs. 3 | 15.12.2020 | 01.01.2021 | geändert | G 2020-101 |
+| § 8 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | G 2020-101 |
+| § 9 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | G 2020-101 |
+| § 10 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | G 2020-101 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 24.03.2020 | 28.03.2020 | Erlass | Erstfassung | G 2020-018 |
+| 15.12.2020 | 01.01.2021 | Erlasstitel | geändert | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | § 2 Abs. 1 | geändert | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | Titel 2 | aufgehoben | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | § 3 | aufgehoben | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | § 4 | aufgehoben | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | Titel 3 | aufgehoben | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | § 5 | aufgehoben | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | § 7 Abs. 2 | geändert | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | § 7 Abs. 3 | geändert | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | § 8 Abs. 2 | geändert | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | § 9 Abs. 1 | geändert | G 2020-101 |
+| 15.12.2020 | 01.01.2021 | § 10 Abs. 2 | geändert | G 2020-101 |
 
 [^1]: SRL Nr. 1
-[^2]: SRL Nr. 10
-[^3]: SR 161.16
-[^4]: SRL Nr. 161
-[^5]: SRL Nr. 170
-[^6]: SRL Nr. 170
+[^2]: SRL Nr. 161
+[^3]: SRL Nr. 170
+[^4]: SRL Nr. 170
