@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "543.111"
 title: "Ausführungsbestimmungen über den Zivilschutz"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/68533/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/236828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13368"
 format: "pdf"
 ---
@@ -12,19 +12,20 @@ format: "pdf"
 543.111
 Ausführungsbestimmungen
 über den Zivilschutz
-vom 7. Dezember 2004 (Stand 1. Mai 2017)
+(AB ZSG)
+vom 7. Dezember 2004 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 4 Absatz 1 des Zivilschutzgesetzes (ZSG) vom 22. Oktober 20041),
 beschliesst:
 1. Aufgaben und Organisation
 Art. 1
 
-Sicherheits- und Justizdepartement 2)
+Sicherheits- und Sozialdepartement2)
 
 1
 
 Neben den in Art. 5 ZSG genannten Aufgaben ist das Sicherheits- und
-Justizdepartement zuständig:
+Sozialdepartement zuständig:
 a.
 für die Genehmigung der Zuteilungsquoten nach Art. 6 Abs. 3 dieser
 Ausführungsbestimmungen;
@@ -39,20 +40,22 @@ für den Entscheid über Begehren für Einsätze zu Gunsten der
 Gemeinschaft nach Art. 11 dieser Ausführungsbestimmungen;
 e.
 für den Entscheid über Gesuche um Leistung des Zivilschutzdienstes in der Zivilschutzverwaltung nach Art. 12 dieser Ausführungsbestimmungen;
-f.
-für die Vergabe von Aufträgen zum Erstellen von Schutzanlagen an
-Dritte nach Art. 21 dieser Ausführungsbestimmungen.
 
 1)
 2)
 
 GDB 543.1
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde im
-ganzen Erlass vorgenommen
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2008 (OGS 2008, 49) und auf den 1.
+Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
 
 OGS 2004, 85
 
 543.111
+f.
+
+für die Vergabe von Aufträgen zum Erstellen von Schutzanlagen an
+Dritte nach Art. 21 dieser Ausführungsbestimmungen.
+
 Art. 2
 
 Kantonspolizei *
@@ -71,13 +74,12 @@ regelt die Belegung der Schutzanlagen durch Partnerorganisationen
 d.
 genehmigt die von der Dienststelle Zivilschutz erlassenen Weisungen (Art. 3 Abs. 2 Bst. g dieser Ausführungsbestimmungen);
 e.
-stellt dem Sicherheits- und Justizdepartement Antrag zu Begehren
+stellt dem Sicherheits- und Sozialdepartement Antrag zu Begehren
 um Einsätze zu Gunsten der Gemeinschaft (Art. 11 dieser Ausführungsbestimmungen);
 f. * erlässt Verwarnungen nach Art. 68 Abs. 5 des Bundesgesetzes über
 den Bevölkerungsschutz und den Zivilschutz3);
 g. * entscheidet über die Anordnung von Schutzräumen bei weniger als
-38 Zimmern nach Art. 17 Abs. 6 der Verordnung über den Zivilschutz
-(ZSV)4);
+38 Zimmern nach Art. 17 Abs. 6 der Verordnung über den Zivilschutz (ZSV)4);
 h. * legt ein oder mehrere Beurteilungsgebiete nach Art. 20 Abs. 2 ZSV
 fest;
 i. * entscheidet über die Erneuerung privater Schutzräume.
@@ -87,7 +89,7 @@ Dienststelle Zivilschutz
 
 1
 
-Die Dienststelle Zivilschutz vollzieht die dem Sicherheits- und Justizdepartement durch das Zivilschutzgesetz übertragenen Aufgaben (Art. 5
+Die Dienststelle Zivilschutz vollzieht die dem Sicherheits- und Sozialdepartement durch das Zivilschutzgesetz übertragenen Aufgaben (Art. 5
 ZSG) nach Massgabe dieser Ausführungsbestimmungen.
 2
 
@@ -99,8 +101,6 @@ des Kantons sicher;
 b.
 stellt die Einsatzbereitschaft und den Unterhalt der Schutzanlagen
 und des Materials der ZSO sicher;
-c. * führt die Grund- und Kaderausbildung sowie die Wiederholungs- und
-Weiterbildungskurse nach den Leitlinien des Bundes und in Koordination mit der Arbeitsgemeinschaft Innerschweiz durch;
 3)
 4)
 
@@ -110,13 +110,14 @@ SR 520.1
 SR 520.11
 
 543.111
+c. * führt die Grund- und Kaderausbildung sowie die Wiederholungs- und
+Weiterbildungskurse nach den Leitlinien des Bundes und in Koordination mit der Arbeitsgemeinschaft Innerschweiz durch;
 d.
-
 besorgt die Kontrollführung für Anlagen und Material sowie für das
 Aufgebots- und Dispensationswesen;
 e.
 erstellt die Zuteilungsquoten unter Vorbehalt der Genehmigung
-durch das Sicherheits- und Justizdepartement;
+durch das Sicherheits- und Sozialdepartement;
 f.
 besorgt die Schutzraumbausteuerung und erteilt die erforderlichen
 Bewilligungen nach der Bevölkerungs- und Zivilschutzgesetzgebung
@@ -125,7 +126,7 @@ g. * erlässt Weisungen administrativer und technischer Art unter Vorbehalt der 
 h.
 bestimmt die Vertretung des Zivilschutzes in den Gemeindeführungsorganen;
 i.
-erledigt weitere ihr durch das Sicherheits- und Justizdepartement
+erledigt weitere ihr durch das Sicherheits- und Sozialdepartement
 übertragene Aufgaben.
 2. Kantonale Zivilschutzorganisation
 Art. 4
@@ -151,6 +152,13 @@ h. * Personalreserve.
 2
 
 Die Funktionen und Grade werden nach der Verordnung über die Funktionen, die Grade und den Sold im Zivilschutz 5) durch die Dienststelle Zivilschutz festgelegt.
+
+5)
+
+SR 520.112
+3
+
+543.111
 Art. 5
 
 Personelle Besetzung
@@ -164,12 +172,6 @@ b.
 teilt die Schutzdienstpflichtigen ein;
 c.
 ernennt die Kader bis und mit Stufe Oberleutnant (Zugführer).
-5)
-
-SR 520.112
-3
-
-543.111
 Art. 6
 
 Ausbildung
@@ -184,7 +186,7 @@ b.
 die Zusatzausbildung
 1 Woche
 c.
-die Kaderausbildung für Kommandanten/Kommandantinnen 3–4 Wochen
+die Kaderausbildung für Kommandanten/Kommandantinnen3–4 Wochen
 d.
 die Kaderausbildung für weitere Kaderfunktionäre
 1–2 Wochen
@@ -204,12 +206,11 @@ Innerhalb von vier Jahren dürfen die Weiterbildungskurse insgesamt
 längstens zwei Wochen dauern.
 3
 
-Die Dienststelle Zivilschutz legt jährlich die Zuteilungsquoten für sämtliche Dienstleistungen, unter Vorbehalt der Genehmigung durch das Sicherheits- und Justizdepartement, fest.
+Die Dienststelle Zivilschutz legt jährlich die Zuteilungsquoten für sämtliche Dienstleistungen, unter Vorbehalt der Genehmigung durch das Sicherheits- und Sozialdepartement, fest.
 Art. 7
+1
 
 Ausrüstung, Material, Fahrzeuge
-
-1
 
 Die Dienststelle Zivilschutz:
 a.
@@ -219,11 +220,16 @@ b.
 stellt den Unterhalt und die Einsatzbereitschaft von Material, Gerätschaften und Fahrzeugen sicher;
 c.
 regelt die Verwendung von Zivilschutzmaterial durch Partnerorganisationen.
+
+4
+
+543.111
 Art. 8 *
-1
 
 Aufgebot
 a. Art und Weise
+
+1
 
 Die Dienststelle Zivilschutz erlässt das Aufgebot:
 a.
@@ -231,10 +237,6 @@ bei Ernstfalleinsätzen per Telefon oder über die Alarmierungsanlage
 des Kantons;
 b.
 für weitere Dienstleistungen und Einsätze im Rahmen der ordentlichen Ausbildung schriftlich.
-
-4
-
-543.111
 Art. 9
 
 b. Kompetenzen
@@ -251,12 +253,14 @@ Kanton
 Stabschef/Stabs- gesamte Task
 chefin KFS
 Force
-Kommandant/Ko gesamte ZSO
-mmandantin ZSO
+Kommandant/
+gesamte ZSO
+Kommandantin
+ZSO
 Einsatzleiter/Ein- gesamte Task
 satzleiterin Polizei Force
 Sicherheits- und gesamte ZSO
-Justiz-departement
+Sozial-departement
 Regierungsrat
 gesamte ZSO
 (Art. 4 Abs. 2 Bst.
@@ -281,8 +285,7 @@ höchstens 3 Einsatztage
 höchstens 3 Einsatztage
 höchstens 7 Tage
 
-über 7 bis 20
-Tage
+über 7 bis 20 Tage
 über 20 Tage
 höchstens 3 Einsatztage
 höchstens 3 Einsatztage
@@ -293,6 +296,9 @@ Massnahmen ausserhalb der ordentlich geplanten Dienstleistungen
 1
 
 Instandstellungsarbeiten sind Tätigkeiten zur Behebung von Ereignisschäden, vorbeugende Massnahmen sind Massnahmen, welche die Auswirkungen von Naturkatastrophen mildern sollen.
+5
+
+543.111
 2
 
 Gesuche um Einsätze für Instandstellungsarbeiten und vorbeugende
@@ -300,11 +306,7 @@ Massnahmen ausserhalb der ordentlich geplanten Dienstleistungen sind
 an die Dienststelle Zivilschutz zu richten. Diese stellt eine Musterdisposition zur Verfügung.
 3
 
-Die Dienststelle Zivilschutz erlässt auf Grund des Entscheids des Sicherheits- und Justizdepartementes die nötigen Anordnungen.
-
-5
-
-543.111
+Die Dienststelle Zivilschutz erlässt auf Grund des Entscheids des Sicherheits- und Sozialdepartementes die nötigen Anordnungen.
 Art. 11
 
 Einsatz zu Gunsten der Gemeinschaft
@@ -313,14 +315,14 @@ Einsatz zu Gunsten der Gemeinschaft
 
 Begehren um Einsätze zu Gunsten der Gemeinschaft nach der Verordnung über Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft 6) sind
 an die Kantonspolizei zu richten. Diese stellt eine Musterdisposition zur
-Verfügung und stellt dem Sicherheits- und Justizdepartement Antrag. *
+Verfügung und stellt dem Sicherheits- und Sozialdepartement Antrag. *
 Art. 12
 
 Dienst in der Zivilschutzverwaltung
 
 1
 
-Gesuche um Leistung des Zivilschutzdienstes in der Zivilschutzverwaltung sind an das Sicherheits- und Justizdepartement zu richten.
+Gesuche um Leistung des Zivilschutzdienstes in der Zivilschutzverwaltung sind an das Sicherheits- und Sozialdepartement zu richten.
 2
 
 Die Dienststelle Zivilschutz kann Schutzdienstpflichtige im Rahmen des
@@ -340,18 +342,13 @@ ist zuständig für die Kontrollführung;
 c.
 regelt mit den Einwohnerkontrollen das Meldewesen.
 Art. 14
+1
 
 Dienstverschiebungen, Urlaub
-
-1
 
 Gesuche um Dienstverschiebung und Urlaube sind der aufbietenden
 Stelle (Dienststelle Zivilschutz) spätestens zwei Wochen vor dem Einrücken einzureichen. Sie sind zu begründen und vom Nutzniesser oder
 von der Nutzniesserin (Arbeitgeber/Arbeitgeberin usw.) mit zu unterzeichnen. *
-2
-
-Wer aus gesundheitlichen Gründen nicht einrücken kann, hat die aufbietende Stelle (Zivilschutzkommando) unverzüglich zu orientieren und ihr
-das Dienstbüchlein und ein ärztliches Zeugnis in verschlossenem Umschlag zuzustellen. Die Unterlagen müssen spätestens am Einrückungstag im Besitz der aufbietenden Stelle sein.
 
 6)
 
@@ -360,6 +357,10 @@ das Dienstbüchlein und ein ärztliches Zeugnis in verschlossenem Umschlag zuzus
 SR 520.14
 
 543.111
+2
+
+Wer aus gesundheitlichen Gründen nicht einrücken kann, hat die aufbietende Stelle (Zivilschutzkommando) unverzüglich zu orientieren und ihr
+das Dienstbüchlein und ein ärztliches Zeugnis in verschlossenem Umschlag zuzustellen. Die Unterlagen müssen spätestens am Einrückungstag im Besitz der aufbietenden Stelle sein.
 Art. 15
 
 Freiwillige Übernahme der Schutzdienstleistung
@@ -404,13 +405,13 @@ privaten Schutzräumen;
 c.
 öffentlichen Schutzräumen (Belegung gemäss Zuweisungsplanung)
 in kantonalen und kommunalen Gebäuden sowie in anderen Gebäuden.
+7
+
+543.111
 2
 
 Die Ausrüstung ist integraler Bestandteil der Schutzbauten.
 
-7
-
-543.111
 Art. 20
 
 b. Zuständigkeiten
@@ -436,7 +437,7 @@ Erstellung
 Der Regierungsrat bestimmt nach Absprache mit den Einwohnergemeinden den Standort von Schutzanlagen (Art. 4 Abs. 2 Bst. b ZSG).
 2
 
-Die Dienststelle Zivilschutz bestimmt das Verfahren. Sie holt die Baubewilligung ein und kontrolliert den Bauablauf. Das Sicherheits- und Justizdepartement als ausführendes Organ des Bundes kann den Bau von
+Die Dienststelle Zivilschutz bestimmt das Verfahren. Sie holt die Baubewilligung ein und kontrolliert den Bauablauf. Das Sicherheits- und Sozialdepartement als ausführendes Organ des Bundes kann den Bau von
 Schutzanlagen an Dritte vergeben.
 Art. 22
 
@@ -574,7 +575,7 @@ Ersatzbeiträge
 1
 
 Die von den Hauseigentümern und Hauseigentümerinnen zu leistenden
-Ersatzbeiträge gemäss nachfolgender Auflistung 7) sowie die aufgelaufenen Ersatzbeiträge der Gemeinden gemäss Art. 16 ZSG werden von der
+Ersatzbeiträge gemäss nachfolgender Auflistung7) sowie die aufgelaufenen Ersatzbeiträge der Gemeinden gemäss Art. 16 ZSG werden von der
 Dienststelle Zivilschutz eingezogen und verwaltet. *
 Anzahl Pflicht-Schutzplätze
 1
@@ -756,6 +757,21 @@ Sicherheitsleistungen
 Die von den Hauseigentümern und Hauseigentümerinnen erhobenen Sicherheitsleistungen werden von der Dienststelle Zivilschutz eingezogen,
 verwaltet und zur Verwendung freigegeben.
 4. Schlussbestimmungen
+Art. 32a *
+
+Verlängerung der Schutzdienstpflicht
+
+1
+
+Gestützt auf Art. 99 Abs. 3 BZG wird für Schutzdienstpflichtige, welche
+am 1. Januar 2021 bereits 14 Jahre schutzdienstpflichtig waren oder 245
+Diensttage geleistet haben, die Schutzdienstpflicht bis zum Ende des
+Jahres, in dem sie 40 Jahre alt werden, verlängert.
+2
+
+Die Verlängerung der Schutzdienstpflicht dauert längstens bis am
+31. Dezember 2025. Ist der erforderliche Bestand gesichert, entscheidet das Amt Kantonspolizei im Einzelfall über das vorzeitige Ende der
+Dienstpflicht.
 Art. 33
 
 Aufhebung bisherigen Rechts
@@ -786,7 +802,9 @@ geändert durch
 2010, in Kraft seit 1. Juni 2010 (OGS 2010, 28),
 - Nachtrag vom 13. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS
 2011, 81),
-- Nachtrag zu den Ausführungsbestimmungen über den Bevölkerungsschutz vom 8. November 2016, in Kraft seit 1. Mai 2017 (OGS 2016, 63)
+- Nachtrag zu den Ausführungsbestimmungen über den Bevölkerungsschutz vom 8. November 2016, in Kraft seit 1. Mai 2017 (OGS 2016, 63),
+- Nachtrag vom 24. November 2020, in Kraft seit 1. Januar 2020 (OGS
+2020, 49)
 
 13
 
@@ -826,6 +844,7 @@ Fundstelle
 08.11.2016
 08.11.2016
 08.11.2016
+24.11.2020
 
 01.01.2005
 01.11.2008
@@ -850,6 +869,7 @@ Fundstelle
 01.05.2017
 01.05.2017
 01.05.2017
+01.01.2021
 
 Erlass
 Art. 31 Abs. 1
@@ -874,6 +894,7 @@ Art. 11 Abs. 1
 Art. 16 Abs. 1
 Art. 17 Abs. 1
 Art. 23 Abs. 3
+Art. 32a
 
 Erstfassung
 geändert
@@ -898,6 +919,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 OGS 2004, 85
 OGS 2008, 77
@@ -922,6 +944,7 @@ OGS 2016, 63
 OGS 2016, 63
 OGS 2016, 63
 OGS 2016, 63
+OGS 2020, 49
 
 14
 
@@ -961,6 +984,7 @@ Art. 23 Abs. 3
 Art. 30
 Art. 31 Abs. 1
 Art. 31 Abs. 1
+Art. 32a
 
 07.12.2004
 08.11.2016
@@ -985,6 +1009,7 @@ Art. 31 Abs. 1
 13.12.2011
 14.10.2008
 13.12.2011
+24.11.2020
 
 01.01.2005
 01.05.2017
@@ -1009,6 +1034,7 @@ Art. 31 Abs. 1
 01.01.2012
 01.11.2008
 01.01.2012
+01.01.2021
 
 Erstfassung
 Titel geändert
@@ -1033,6 +1059,7 @@ geändert
 totalrevidiert
 geändert
 geändert
+eingefügt
 
 OGS 2004, 85
 OGS 2016, 63
@@ -1057,5 +1084,6 @@ OGS 2016, 63
 OGS 2011, 81
 OGS 2008, 77
 OGS 2011, 81
+OGS 2020, 49
 
 15
