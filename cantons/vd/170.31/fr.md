@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "170.31"
 title: "LOI sur la médiation administrative"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/183197/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/221546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24218"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2009 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.01.2021 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 11.10.2022
 
 LOI
 sur la médiation administrative
@@ -22,7 +22,6 @@ du 19 mai 2009
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu l'article 43 alinéa premier de la Constitution vaudoise du 14 avril 2003 [A]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 [A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 
@@ -130,7 +129,7 @@ Indépendance
 
 Art. 7
 
-Election
+Election 1
 
 1 Le médiateur est élu pour une durée de cinq ans par le Grand Conseil, à compter du 1er janvier de
 
@@ -144,6 +143,31 @@ cantonal.
 
 majorité relative au second tour, qui se déroule immédiatement ; le Bureau du Grand Conseil fixe les
 modalités de l'élection pour le surplus.
+4 Avant d'entrer en fonctions, le médiateur cantonal solennise devant le Grand Conseil la promesse
+
+suivante :
+-
+
+1
+
+"Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du Canton de Vaud, de
+maintenir et de défendre la liberté et l'indépendance du pays."
+
+Modifié par la loi du 12.01.2021 entrée en vigueur le 01.01.2021
+
+2
+
+-
+
+"Vous promettez de ne pas divulguer les faits dont vous aurez connaissance dans l'exercice de vos
+fonctions et qui ne doivent se révéler, si ce n'est en temps et lieu convenables."
+
+-
+
+"Vous promettez d'exercer vos fonctions avec conscience, diligence et fidélité, d'avoir, dans tout ce
+qui sera discuté, la justice et la vérité devant les yeux, de remplir avec intégrité et exactitude les
+diverses fonctions que la loi et ses dispositions d'application vous attribueront ou pourront vous
+attribuer."
 
 Art. 8
 
@@ -156,8 +180,6 @@ des actes contraires à la probité ou à l'honneur peuvent remplir la charge de
 2 Les personnes candidates à ces postes doivent faire la preuve d'une formation et d'une expérience en
 
 matière de prévention et de règlement des conflits et plus particulièrement de médiation.
-
-2
 
 Art. 9
 
@@ -206,6 +228,8 @@ du 12 novembre 2001 sur le personnel de l'Etat de Vaud [B] .
 2 Le Conseil d'Etat fixe le salaire du médiateur.
 3 Il est affilié à la Caisse de pensions de l'Etat de Vaud.
 
+3
+
 [B] Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
 
 Art. 13
@@ -222,10 +246,7 @@ motifs peuvent seuls mettre fin à la charge du médiateur.
 reçoit une indemnité calculée conformément à l'article 60 alinéa 2 de la loi du 12 novembre 2001 sur le
 personnel de l'Etat de Vaud [B] .
 [B] Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-
 [C] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
-
-3
 
 Art. 14
 
@@ -271,6 +292,8 @@ l'effectif est fixé par le Conseil d'Etat, après consultation du Bureau du Gra
 cantonal.
 2 Il est rattaché administrativement à la Chancellerie d'Etat.
 
+4
+
 Art. 17
 
 b) Statut des collaborateurs
@@ -291,8 +314,6 @@ Adjoint
 
 1 Le médiateur peut déléguer une partie de ses tâches à un ou plusieurs adjoints.
 2 Ils peuvent notamment mener l'entier d'une médiation, sous son contrôle et sa responsabilité.
-
-4
 
 Chapitre III
 
@@ -344,6 +365,8 @@ rapport sur les suites données et motive brièvement sa position.
 
 2 Le médiateur peut prolonger le délai si les circonstances le justifient.
 
+5
+
 Art. 22
 
 Gratuité
@@ -360,9 +383,7 @@ sur toutes les informations dont ils ont eu connaissance dans l'exercice de leur
 2 Cette obligation subsiste après la cessation des fonctions.
 3 La violation de ce secret est sanctionnée par l'article 320 du Code pénal suisse [D] .
 
-[D] Code pénal suisse du 21.12.1937 (RS 311.0)
-
-5
+[D] Code pénal suisse du 21.12.1937, RS 311.0
 
 Art. 24
 
@@ -414,6 +435,9 @@ Accès à l'information
 1 Dès l'entrée en matière, le médiateur peut, sans que lui soient opposables le secret de fonction ou des
 
 intérêts publics ou privés qui ne soient prépondérants:
+
+6
+
 a.
 
 requérir en tout temps des renseignements oraux ou écrits et exiger l'accès aux dossiers faisant
@@ -441,8 +465,6 @@ Résultat de l'examen
 une solution de nature à leur donner satisfaction et à éliminer si nécessaire les dysfonctionnements
 des autorités.
 2 En fonction des résultats de son examen, le médiateur peut, selon sa libre appréciation :
-
-6
 
 a.
 
@@ -494,6 +516,8 @@ exercer une influence sur celles-ci.
 judiciaire et ne suspend pas les effets d'une décision rendue par l'autorité. Elle ne remplace pas les
 actes devant être entrepris par les parties pour sauvegarder leurs droits et obligations.
 
+7
+
 Art. 31
 
 Accès à l'information
@@ -523,8 +547,6 @@ faire une recommandation orale ou écrite à l'intention de la personne et des a
 b.
 
 informer le Tribunal cantonal en faisant des propositions.
-
-7
 
 Chapitre IV
 Art. 33
