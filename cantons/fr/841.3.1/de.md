@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.1"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.1/versions/6351/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.1/versions/6719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6057"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-vom 16.11.1965 (Fassung in Kraft getreten am 01.01.2019)
+vom 16.11.1965 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
-gestützt auf das Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und dessen Vollziehungsbestimmungen;
+gestützt auf das Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (das Bundesgesetz) und die dazugehörigen Vollzugsbestimmungen;
 
-gestützt auf die Botschaft des Staatsrates vom 5. Oktober 1965;
+gestützt auf die Änderung vom 18. September 2020 dieses kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und nach Einsicht in die Botschaft 2020-DSAS-29 des Staatsrats vom 28. April 2020;
 
 auf Antrag dieser Behörde,
 
@@ -41,6 +41,10 @@ beschliesst:
 - b) Nach Artikel 10 Abs. 2 Bst. b des Bundesgesetzes bestimmt er den Betrag für persönliche Auslagen.
 - c) Nach Artikel 11 Abs. 2 des Bundesgesetzes legt er den Vermögensverzehr für Personen fest, die nicht zu Hause leben.
 - d) Nach Artikel 14 Abs. 2 des Bundesgesetzes bezeichnet er die Kosten, die vergütet werden, und nach Absatz 3 dieser Bundesbestimmung kann er Höchstbeträge für die Vergütung von Krankheits- und Behinderungskosten festlegen.
+- e) Nach Artikel 32 Abs. 2 der Verordnung des Bundes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung erlässt er die Regelung über die Vergütung der Verwaltungskosten.
+- f) Er kann der für die Sozialversicherungen zuständigen Direktion[^1] die Festsetzung der Ausführungsbestimmungen von geringfügiger Bedeutung übertragen.
+
+<sup>2</sup> Nach Artikel 10 Abs. 1<sup>quinquies</sup> des Bundesgesetzes kann der Staatsrat beantragen, die Höchstbeträge der anerkannten Mietkosten in einer Gemeinde um bis zu 10 % zu senken oder zu erhöhen.
 
 ###### Art. 2<sup>bis</sup> …
 
@@ -78,13 +82,21 @@ beschliesst:
 
 <sup>2</sup> Die AHV-Kasse fällt und eröffnet den Entscheid. Der Staatsrat legt auf dem Verordnungsweg fest, wer eine Kopie des Entscheids und anderer Teile der Akte bekommen darf.
 
+###### Art. 12a Rückerstattung der Leistungen
+
+<sup>1</sup> Die AHV-Kasse prüft im Sinne von Artikel 16a des Bundesgesetzes nach dem Tod der versicherten Person, ob das Vermögen offensichtlich über oder unter 40'000 Franken liegt.
+
+<sup>2</sup> Die AHV-Kasse informiert eine Person aus der Erbengemeinschaft über die Schliessung des Dossiers oder die Eröffnung des Rückerstattungsverfahrens. Die Person muss die anderen Erbberechtigten darüber informieren.
+
+<sup>3</sup> Im Falle einer Anfechtung der Eigenschaft als Erbin oder Erbe oder wenn der AHV-Kasse keine Erbberechtigten bekannt sind, muss das zuständige Friedensgericht der AHV-Kasse auf Gesuch die Kontaktdaten einer bekannten erbberechtigten Person mitteilen.
+
 ###### Art. 13 Auskunfts- und Schweigepflicht
 
 <sup>1</sup> Wer für sich oder einen andern eine Ergänzungsleistung beansprucht oder eine solche bezieht, hat den mit der Durchführung dieses Gesetzes betrauten Stellen alle Auskünfte zu erteilen und Unterlagen einzureichen, die zur Prüfung des Gesuches notwendig sind. Der Bezüger ist verpflichtet, ihnen jede Änderung in seinen persönlichen und wirtschaftlichen Verhältnissen sofort mitzuteilen. Die gleiche Pflicht besteht für den gesetzlichen Vertreter oder gegebenenfalls den Dritten, dem die Leistung ausbezahlt wird.
 
 <sup>2</sup> Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Gemeinden, die Arbeitgeber und alle öffentlichen und privaten Institutionen sind verpflichtet, den mit der Durchführung dieses Gesetzes betrauten Stellen kostenlos alle notwendigen Auskünfte zu erteilen und die erforderlichen Unterlagen zu verschaffen.
 
-<sup>2<sup>bis</sup></sup> Die AHV-Kasse kann mit einem Abrufverfahren auf die Daten der Kantonalen Steuerverwaltung über die Einkommens- und Vermögensverhältnisse zugreifen, die für die Berechnung des anrechenbaren Einkommens des Gesuchstellers erforderlich sind; dabei hält sie sich an die Regeln des Datenschutzes.
+<sup>2<sup>bis</sup></sup> Die AHV-Kasse kann mit einem Abrufverfahren auf die Daten der Kantonalen Steuerverwaltung über die Einkommens- und Vermögensverhältnisse zugreifen, die für die Berechnung des anrechenbaren Einkommens des Gesuchstellers erforderlich sind; dabei hält sie sich an die Regeln des Datenschutzes. Sie kann diese Daten auch benutzen, um im Sinne von Artikel 16a des Bundesgesetzes die Rückerstattung der Leistungen einzufordern.
 
 <sup>3</sup> Die mit der Durchführung dieses Gesetzes betrauten Stellen haben über ihre Wahrnehmungen Dritten gegenüber Verschwiegenheit zu bewahren.
 
@@ -145,9 +157,11 @@ Dieses Gesetz ist vom Bundesrat am 27.12.1965 genehmigt worden.
 
 Folgende Änderungen sind genehmigt worden:
 
-1. Gesetz vom 11.11.1970, vom Bundesrat genehmigt am 10.12.1970.
+1. Gesetz vom 11.11.1970, vom Bundesrat am 10.12.1970 genehmigt.
 
-2. Gesetz vom 29.11.1974, vom Eidgenössischen Departement des Innern genehmigt am 17.01.1975.
+2. Gesetz vom 29.11.1974, vom Eidgenössischen Departement des Innern am 17.01.1975 genehmigt.
+
+3. Gesetz vom 18.09.2020, vom Eidgenössischen Departement des Innern am 21.12.2020 genehmigt (siehe ASF INFO 2021-02b).
 
 BL/AGS 1965 f 192 / d 195
 
@@ -202,12 +216,19 @@ BL/AGS 1965 f 192 / d 195
 | 17.11.2015 | Art. 13 | geändert | 01.01.2016 | 2015_113 |
 | 17.11.2015 | Art. 22 | geändert | 01.01.2016 | 2015_113 |
 | 13.12.2018 | Art. 22 Abs. 1 | geändert | 01.01.2019 | 2018_123 |
+| 18.09.2020 | Ingress | geändert | 01.01.2021 | 2020_122 |
+| 18.09.2020 | Art. 2 Abs. 1, e) | eingefügt | 01.01.2021 | 2020_122 |
+| 18.09.2020 | Art. 2 Abs. 1, f) | eingefügt | 01.01.2021 | 2020_122 |
+| 18.09.2020 | Art. 2 Abs. 2 | eingefügt | 01.01.2021 | 2020_122 |
+| 18.09.2020 | Art. 12a | eingefügt | 01.01.2021 | 2020_122 |
+| 18.09.2020 | Art. 13 Abs. 2<sup>bis</sup> | geändert | 01.01.2021 | 2020_122 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.11.1965 | 01.01.1966 | BL/AGS 1965 f 192 / d 195 |
+| Ingress | geändert | 18.09.2020 | 01.01.2021 | 2020_122 |
 | Art. 1 | geändert | 11.11.1970 | 01.01.1971 | BL/AGS 1970 f 97 / d 101 |
 | Art. 1 | geändert | 08.11.1972 | 01.01.1973 | BL/AGS 1972 f 275 / d 278 |
 | Art. 1 | geändert | 29.11.1974 | 01.01.1976 | BL/AGS 1974 f 259 / d 264 |
@@ -216,6 +237,9 @@ BL/AGS 1965 f 192 / d 195
 | Art. 1 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 2 | aufgehoben | 11.11.1970 | 01.01.1971 | BL/AGS 1970 f 97 / d 101 |
 | Art. 2 | geändert | 10.10.2007 | 01.01.2008 | 2007_097 |
+| Art. 2 Abs. 1, e) | eingefügt | 18.09.2020 | 01.01.2021 | 2020_122 |
+| Art. 2 Abs. 1, f) | eingefügt | 18.09.2020 | 01.01.2021 | 2020_122 |
+| Art. 2 Abs. 2 | eingefügt | 18.09.2020 | 01.01.2021 | 2020_122 |
 | Art. 2<sup>bis</sup> | eingefügt | 29.11.1974 | 01.01.1976 | BL/AGS 1974 f 259 / d 264 |
 | Art. 2<sup>bis</sup> | aufgehoben | 10.10.2007 | 01.01.2008 | 2007_097 |
 | Art. 3 | aufgehoben | 11.11.1970 | 01.01.1971 | BL/AGS 1970 f 97 / d 101 |
@@ -229,7 +253,9 @@ BL/AGS 1965 f 192 / d 195
 | Art. 12 | geändert | 14.01.1994 | 01.01.1995 | BL/AGS 1994 f 68 / d 70 |
 | Art. 12 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 12 | geändert | 17.11.2015 | 01.01.2016 | 2015_113 |
+| Art. 12a | eingefügt | 18.09.2020 | 01.01.2021 | 2020_122 |
 | Art. 13 | geändert | 17.11.2015 | 01.01.2016 | 2015_113 |
+| Art. 13 Abs. 2<sup>bis</sup> | geändert | 18.09.2020 | 01.01.2021 | 2020_122 |
 | Art. 14 | geändert | 22.11.1989 | 01.01.1991 | BL/AGS 1989 f 421 / d 427 |
 | Art. 14 | geändert | 14.01.1994 | 01.01.1995 | BL/AGS 1994 f 68 / d 70 |
 | Art. 14 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -254,3 +280,5 @@ BL/AGS 1965 f 192 / d 195
 | Art. 22 | geändert | 11.11.2010 | 01.01.2011 | 2010_123 |
 | Art. 22 | geändert | 17.11.2015 | 01.01.2016 | 2015_113 |
 | Art. 22 Abs. 1 | geändert | 13.12.2018 | 01.01.2019 | 2018_123 |
+
+[^1]: Heute: Direktion für Gesundheit und Soziales.
