@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "703a"
 title: "Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/703a/versions/2614/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/703a/versions/3671/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11546"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft
 
-vom 24.03.2015 (Stand 01.01.2016)
+vom 24.03.2015 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -27,6 +27,8 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung bezweckt, die Belastung des Sempachersees und des Baldeggersees sowie des luzernischen Teils des Hallwilersees durch Phosphor aus der Landwirtschaft zu vermindern.
 
+<sup>2</sup> Die mittlere Phosphorkonzentration soll im Sempacher- und im Baldeggersee weniger als 15 mg/m³ und im Hallwilersee weniger als 10 mg/m³ betragen. \*
+
 ###### § 2 Geltungsbereich
 
 <sup>1</sup> Die Verordnung gilt für alle landwirtschaftlichen Betriebe mit landwirtschaftlichen Nutzflächen innerhalb des oberflächlichen Zuströmbereichs des Sempachersees und des Baldeggersees sowie des luzernischen Teils des Hallwilersees.
@@ -38,41 +40,58 @@ beschliesst:
 
 ###### § 3 Bewirtschaftungsvorschrift
 
-<sup>1</sup> Auf den landwirtschaftlichen Betrieben im Geltungsbereich dieser Verordnung darf die abgeschlossene Nährstoffbilanz eine Phosphorbedarfsdeckung von gesamtbetrieblich maximal 100 Prozent erreichen. Es wird kein Fehlerabzug gewährt.
+<sup>1</sup> Auf den landwirtschaftlichen Betrieben im oberflächlichen Zuströmbereich des Baldeggersees darf die abgeschlossene Nährstoffbilanz eine Phosphorbedarfsdeckung von gesamtbetrieblich maximal 80 Prozent erreichen. Auf den landwirtschaftlichen Betrieben im oberflächlichen Zuströmbereich des Hallwiler- und des Sempachersees darf die abgeschlossene Nährstoffbilanz eine Phosphorbedarfsdeckung von gesamtbetrieblich maximal 90 Prozent erreichen. Es wird kein Fehlerabzug gewährt. Auf Antrag kann die Dienststelle Landwirtschaft und Wald eine höhere einzelbetriebliche Bedarfsdeckung von 100 Prozent bewilligen, falls der landwirtschaftliche Betrieb keine Grundstücke umfasst, die sich beim Phosphor in der Versorgungsklasse D oder E befinden. \*
 
 <sup>2</sup> Die Berechnung der Nährstoffbilanz erfolgt nach den Bestimmungen der Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^4].
 
+<sup>3</sup> Führt ein landwirtschaftlicher Betrieb im Geltungsbereich dieser Verordnung Gülle weg, muss für die weggeführte Gülle der betriebsspezifische Gehalt an Phosphor und Stickstoff gemäss der Methode «Suisse-Bilanz» berechnet und der Gehalt in der Internetapplikation Hoduflu nach Artikel 14 der Verordnung über Informationssysteme im Bereich der Landwirtschaft (ISLV)[^5] erfasst werden. Falls die Nährstoffgehalte mit Analysen bestimmt werden, müssen die Proben durch den Kanton oder durch von ihm beauftragte Stellen entnommen werden. \*
+
+<sup>4</sup> Landwirtschaftliche Betriebe im Geltungsbereich dieser Verordnung dürfen auf ihren Kulturen keine phosphorhaltigen mineralischen Dünger ausbringen. Von der Einschränkung ausgenommen sind insbesondere folgende Kulturen gemäss Flächenkatalog des Bundes (Vollzugshilfe Merkblatt Nr. 6 des Bundesamtes für Landwirtschaft): \*
+
+- a. Freilandgemüse (Code 545, 546), Beeren (Code 551), Gewürz- und Medizinalpflanzen (Code 553) und gärtnerische Freilandkulturen (Code 554),
+- b. Dauerkulturen und Kulturen in ganzjährig geschütztem Anbau.
+
+<sup>5</sup> Ackerbaubetriebe mit einem Anteil Ackerfläche von mindestens 80 Prozent der landwirtschaftlichen Nutzfläche können den Phosphorbedarf der Kulturen bis maximal zur Hälfte mit mineralischem Dünger decken. \*
+
 ###### § 3a \* Massnahmen zur Verminderung der Phosphorbelastung
 
-<sup>1</sup> Auf den landwirtschaftlichen Betrieben im Geltungsbereich der Verordnung müssen zur Verminderung der Phosphorbelastung die Anforderungen an den ökologischen Leistungsnachweis nach den Bestimmungen des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^5] erfüllt sein.
+<sup>1</sup> Auf den landwirtschaftlichen Betrieben im Geltungsbereich dieser Verordnung müssen die Anforderungen an den ökologischen Leistungsnachweis nach den Bestimmungen des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^6] erfüllt sein. \*
 
-<sup>2</sup> Zur Verminderung der Phosphorbelastung können auf landwirtschaftlichen Betrieben im Geltungsbereich der Verordnung die folgenden Massnahmen gesamthaft getroffen werden:
+<sup>2</sup> Zur Verminderung der Phosphorbelastung können auf landwirtschaftlichen Betrieben im Geltungsbereich dieser Verordnung folgende Massnahmen gesamthaft getroffen werden: \*
 
-- a. Anlegen eines Pufferstreifens von mindestens 6 m Breite entlang von Gewässern,
+- a. \* reduzierter Phosphoreinsatz,
 - b. keine Winterbrache,
-- c. reduzierter Phosphoraustrag,
-- d. zeitgerechter Hofdüngereinsatz,
-- e. über die generellen gesetzlichen Anforderungen hinausgehende bauliche Anpassungen zum Schutz der Gewässer.
+- c. \* über die generellen gesetzlichen Anforderungen hinausgehende bauliche Anpassungen zum Schutz der Gewässer.
+- d. \* …
+- e. \* …
 
-<sup>3</sup> Zusätzlich zu den Massnahmen gemäss Absatz 2 können die folgenden Massnahmen einzeln getroffen werden:
+<sup>3</sup> Zusätzlich zu den Massnahmen gemäss Absatz 2 können folgende Massnahmen einzeln getroffen werden: \*
 
 - a. Wasserrückhaltemassnahmen (z.B. Weiher),
-- b. Gewährung eines Impulsbeitrags für Einkommensalternativen.
+- b. \* Gewährung eines Impulsbeitrags für Einkommensalternativen,
+- c. \* Aufnahme in den Seevertrag plus; dieser beinhaltet folgende Massnahmen: parzellenscharfe Phosphor-Bilanzierung, Parzellen mit Null-Phosphordüngung und Sanierung von hochbeitragenden Zuleitungen; die Betriebe für den Seevertrag plus werden von der Dienststelle Landwirtschaft und Wald ausgewählt.
 
 ###### § 3b \* Rechtsformen der Massnahmen zur Verminderung der Phosphorbelastung
 
-<sup>1</sup> Massnahmen gemäss § 3a Absätze 2 und 3 können mittels Vereinbarung (Seevertrag) mit den Bewirtschafterinnen und Bewirtschaftern oder, wenn keine Einigung zustande kommt, durch Entscheid getroffen werden.
+<sup>1</sup> Massnahmen gemäss § 3a Absätze 2 und 3 können mittels Vereinbarung (Seevertrag) mit den Bewirtschafterinnen und Bewirtschaftern, welche die Beitragsanforderungen gemäss Direktzahlungsverordnung[^7] erfüllen, getroffen werden. \*
 
 ###### § 3c \* Beiträge für Massnahmen zur Verminderung der Phosphorbelastung
 
 <sup>1</sup> Für Massnahmen gemäss § 3a Absätze 2 und 3 können im Rahmen der verfügbaren Mittel folgende Beiträge gewährt werden:
 
-- a. reduzierter Phosphoraustrag: pro Jahr Fr. 12.–/kg P<sub>2</sub>O<sub>5</sub>,
-- b. über die generellen gesetzlichen Anforderungen hinausgehende bauliche Anpassungen zum Schutz der Gewässer: maximal 50% der Planungskosten,
-- c. Wasserrückhaltemassnahmen: Erstellungskosten,
-- d. Impulsbeitrag für Einkommensalternativen: bis 50% der Umstellungskosten, maximal Fr. 50 000.–.
+- a. \* reduzierter Phosphoreinsatz Baldeggersee:
+  -  pro Jahr Fr. 16.–/kg P<sub>2</sub>O<sub>5</sub> (Bedarfsdeckung 80,0–90,0 %),
+  -  pro Jahr Fr. 20.–/kg P<sub>2</sub>O<sub>5</sub> (Bedarfsdeckung 70,0–79,9 %),
+  -  pro Jahr Fr. 25.–/kg P<sub>2</sub>O<sub>5</sub> (Bedarfsdeckung 60,0–69,9 %),
+- b. \* reduzierter Phosphoreinsatz Hallwiler- und Sempachersee:
+  -  pro Jahr Fr. 16.–/kg P<sub>2</sub>O<sub>5</sub> (Bedarfsdeckung 70,0–90,0 %),
+  -  pro Jahr Fr. 20.–/kg P<sub>2</sub>O<sub>5</sub> (Bedarfsdeckung 60,0–69,9 %),
+- c. \* über die generellen gesetzlichen Anforderungen hinausgehende bauliche Anpassungen zum Schutz der Gewässer: maximal 50 Prozent der Planungskosten,
+- d. \* Wasserrückhaltemassnahmen: Erstellungskosten, Kosten des baulichen Unterhalts,
+- e. \* Impulsbeitrag für Einkommensalternativen: bis 50 Prozent der Umstellungskosten, maximal 50 000 Franken,
+- f. \* im Seevertrag plus: maximal 200 000 Franken pro Jahr.
 
-<sup>2</sup> Werden die Massnahmen mittels Vereinbarung (Seevertrag) getroffen, wird zusätzlich ein Beitrag von jährlich 150 Franken pro Hektare landwirtschaftliche Nutzfläche im oberflächlichen Zuströmbereich des Sees gewährt.
+<sup>2</sup> Werden die Massnahmen mittels Vereinbarung (Seevertrag) getroffen, wird zusätzlich ein Beitrag von maximal 100 Franken pro Hektare landwirtschaftlicher Nutzfläche im oberflächlichen Zuströmbereich des Sees gewährt. \*
 
 ###### § 3d \* Sicherung der Beiträge
 
@@ -82,7 +101,14 @@ beschliesst:
 - b. Kontrollen erschwert,
 - c. die Vorschriften dieser Verordnung oder Auflagen nicht einhält.
 
-<sup>2</sup> Die Rückforderung von Beiträgen im Sinn der §§ 23 ff. des Staatsbeitragsgesetzes vom 17. September 1996[^6] bleibt vorbehalten.
+<sup>2</sup> Die Rückforderung von Beiträgen im Sinn der §§ 23 ff. des Staatsbeitragsgesetzes vom 17. September 1996[^8] bleibt vorbehalten.
+
+###### § 3d<sup>bis</sup> \* Beschränkung des Tierbestands
+
+<sup>1</sup> Im Geltungsbereich der Verordnung darf der Bestand an Tieren (GVE/ha) nicht erhöht werden. Diese Einschränkung gilt nicht für Betriebe, welche ausschliesslich bodenabhängig produzieren. Solche Betriebe können ihren Tierbestand entweder so weit erhöhen, wie der Futterbedarf durch betriebseigenes Futter gedeckt werden kann, oder bis zu folgendem Tierbesatz:
+
+- a. Talzone: 2,0 GVE/ha,
+- b. Hügelzone: 1,6 GVE/ha.
 
 ###### § 3e \* Zuständigkeit
 
@@ -90,7 +116,7 @@ beschliesst:
 
 ###### § 4 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft vom 20. Mai 2014[^7] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft vom 20. Mai 2014[^9] wird aufgehoben.
 
 ###### § 5 Inkrafttreten
 
@@ -103,10 +129,38 @@ G 2015 111
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 24.03.2015 | 01.01.2015 | Erstfassung | G 2015 111 |
+| § 1 Abs. 2 | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
+| § 3 Abs. 1 | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3 Abs. 3 | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
+| § 3 Abs. 4 | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
+| § 3 Abs. 5 | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
 | § 3a | 24.11.2015 | 01.01.2016 | eingefügt | G 2015 343 |
+| § 3a Abs. 1 | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3a Abs. 2 | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3a Abs. 2, a. | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3a Abs. 2, c. | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3a Abs. 2, d. | 16.06.2020 | 01.01.2021 | aufgehoben | G 2020-047 |
+| § 3a Abs. 2, e. | 16.06.2020 | 01.01.2021 | aufgehoben | G 2020-047 |
+| § 3a Abs. 3 | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3a Abs. 3, b. | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3a Abs. 3, c. | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
 | § 3b | 24.11.2015 | 01.01.2016 | eingefügt | G 2015 343 |
+| § 3b Abs. 1 | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
 | § 3c | 24.11.2015 | 01.01.2016 | eingefügt | G 2015 343 |
+| § 3c Abs. 1, a. | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3c Abs. 1, a., 1. | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
+| § 3c Abs. 1, a., 2. | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
+| § 3c Abs. 1, a., 3. | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
+| § 3c Abs. 1, b. | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3c Abs. 1, b., 1. | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
+| § 3c Abs. 1, b., 2. | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
+| § 3c Abs. 1, c. | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3c Abs. 1, d. | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
+| § 3c Abs. 1, e. | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
+| § 3c Abs. 1, f. | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
+| § 3c Abs. 2 | 16.06.2020 | 01.01.2021 | geändert | G 2020-047 |
 | § 3d | 24.11.2015 | 01.01.2016 | eingefügt | G 2015 343 |
+| § 3d<sup>bis</sup> | 16.06.2020 | 01.01.2021 | eingefügt | G 2020-047 |
 | § 3e | 24.11.2015 | 01.01.2016 | eingefügt | G 2015 343 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -119,11 +173,41 @@ G 2015 111
 | 24.11.2015 | 01.01.2016 | § 3c | eingefügt | G 2015 343 |
 | 24.11.2015 | 01.01.2016 | § 3d | eingefügt | G 2015 343 |
 | 24.11.2015 | 01.01.2016 | § 3e | eingefügt | G 2015 343 |
+| 16.06.2020 | 01.01.2021 | § 1 Abs. 2 | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3 Abs. 1 | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3 Abs. 3 | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3 Abs. 4 | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3 Abs. 5 | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3a Abs. 1 | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3a Abs. 2 | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3a Abs. 2, a. | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3a Abs. 2, c. | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3a Abs. 2, d. | aufgehoben | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3a Abs. 2, e. | aufgehoben | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3a Abs. 3 | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3a Abs. 3, b. | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3a Abs. 3, c. | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3b Abs. 1 | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, a. | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, a., 1. | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, a., 2. | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, a., 3. | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, b. | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, b., 1. | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, b., 2. | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, c. | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, d. | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, e. | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 1, f. | eingefügt | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3c Abs. 2 | geändert | G 2020-047 |
+| 16.06.2020 | 01.01.2021 | § 3d<sup>bis</sup> | eingefügt | G 2020-047 |
 
 [^1]: SR 814.20
 [^2]: SR 910.13
 [^3]: SRL Nr. 702
 [^4]: SR 910.13
-[^5]: SR 910.1
-[^6]: SRL Nr. 601
-[^7]: G 2014 253 (SRL Nr. 703a)
+[^5]: SR 919.117.71
+[^6]: SR 910.1
+[^7]: SR 910.13
+[^8]: SRL Nr. 601
+[^9]: G 2014 253 (SRL Nr. 703a)
