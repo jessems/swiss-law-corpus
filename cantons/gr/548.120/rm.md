@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "rm"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/44310/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192730/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha davart ils supplements
 da famiglia (DERtLSF)
-dals 28-10-2008 (versiun dals 01-01-2020)
+dals 28-10-2008 (versiun dals 01-01-2021)
 
 relaschadas da la regenza ils 28 d'october 2008
 
@@ -266,7 +266,7 @@ tschains da retard sin contribuziuns.
 La valitaziun da las activas e da las passivas sa drizza tenor las directivas che valan
 per las cassas da cumpensaziun da la AVS.
 3
-La taxa da gulivaziun importa 0,1 pertschient da las summas dals salaris ch'èn
+La taxa da gulivaziun importa 0,12 pertschient da las summas dals salaris ch'èn
 suttamessas a las contribuziuns respectivamain da las entradas ch'èn suttamessas a
 las contribuziuns da la AVS e ch'èn limitadas tenor l'artitgel 16 alinea 4 LSFam. *
 
@@ -331,6 +331,7 @@ Conclus
 22-04-2014
 24-10-2017
 12-11-2019
+27-10-2020
 
 Entrada en vigur
 01-01-2009
@@ -347,6 +348,7 @@ Entrada en vigur
 01-01-2015
 01-01-2018
 01-01-2020
+01-01-2021
 
 Element
 relasch
@@ -361,6 +363,7 @@ Art. 15 al. 3
 Art. 18
 Art. 13 al. 1
 Art. 13 al. 2
+Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
 
@@ -379,10 +382,12 @@ midada
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2017-036
 2019-023
+2020-045
 
 7
 
@@ -400,6 +405,7 @@ Art. 11
 Art. 13 al. 1
 Art. 13 al. 2
 Art. 14
+Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
@@ -421,6 +427,7 @@ Conclus
 18-12-2012
 24-10-2017
 12-11-2019
+27-10-2020
 18-12-2012
 
 Entrada en vigur
@@ -437,6 +444,7 @@ Entrada en vigur
 01-01-2013
 01-01-2018
 01-01-2020
+01-01-2021
 01-01-2013
 
 Modificaziun
@@ -453,9 +461,11 @@ revisiun totala
 midada
 midada
 midada
+midada
 revisiun totala
 
 Publicaziun en la CUL
 2017-036
 2019-023
+2020-045
 -
