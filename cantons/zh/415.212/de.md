@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.212"
 title: "Reglement über die Arbeitszeit und die Lohnzuschläge der klinisch tätigen Oberärztinnen und Oberärzte und Assistenzärztinnen und Assistenzärzte der Vetsuisse-Fakultät der Universität Zürich"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/415.212-100.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/415.212-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24053"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -63,7 +63,7 @@ Die zuständigen Stellen der Vetsuisse-Fakultät setzen die Regelung der Arbeits
 
 ###### § 6 Wöchentliche Sollarbeitszeit und Höchstarbeitszeit
 
-<sup>1</sup> Die wöchentliche Sollarbeitszeit von Montag bis Sonntag beträgt 50 Stunden.
+<sup>1</sup> Die wöchentliche Sollarbeitszeit von Montag bis Sonntag beträgt 48 Stunden.[^8]
 
 <sup>2</sup> Die wöchentliche Höchstarbeitszeit beträgt 50 Stunden.
 
@@ -143,7 +143,7 @@ Die tägliche Höchstarbeitszeit (im Rahmen der Tages- und Abendarbeit) einschli
 
 <sup>6</sup> Der Lohnzuschlag gemäss Abs. 1–4 wird nur gewährt, wenn er höher ist als die Vergütung gemäss § 25 dieses Reglements. In diesem Fall entfällt die Vergütung gemäss § 25.
 
-<sup>7</sup> § 132 Abs. 1 und 2 der Vollzugsverordnung zum Personalgesetz (VVO) vom 19. Mai 1999[^8] sind nicht anwendbar.
+<sup>7</sup> § 132 Abs. 1 und 2 der Vollzugsverordnung zum Personalgesetz (VVO) vom 19. Mai 1999[^9] sind nicht anwendbar.
 
 ###### § 13 Schichtarbeit
 
@@ -159,7 +159,7 @@ Die tägliche Höchstarbeitszeit (im Rahmen der Tages- und Abendarbeit) einschli
 
 <sup>4</sup> In der regulären Spätschicht wird die Abendarbeit von Montag bis Freitag zwischen 20 Uhr und 23 Uhr mit Fr. 5.75 pro Stunde abgegolten. Weitere Vergütungen für Tages- und Abendarbeit an Wochenenden und Feiertagen richten sich nach den §§ 25 und 26 dieses Reglements.
 
-<sup>5</sup> § 132 Abs. 1 und 2 VVO[^8] sind nicht anwendbar.
+<sup>5</sup> § 132 Abs. 1 und 2 VVO[^9] sind nicht anwendbar.
 
 ###### § 14 Schichten von Teilzeitangestellten
 
@@ -179,7 +179,7 @@ Die tägliche Höchstarbeitszeit (im Rahmen der Tages- und Abendarbeit) einschli
 
 <sup>1</sup> Der wöchentliche Ruhetag ist in der Regel ein Sonntag und dauert grundsätzlich von Samstag 23 Uhr bis Sonntag 23 Uhr.
 
-<sup>2</sup> Die zusätzlichen ganzen Ruhetage sind den Sonntagen gleichgestellt und richten sich nach § 132 Abs. 3 VVO[^8].
+<sup>2</sup> Die zusätzlichen ganzen Ruhetage sind den Sonntagen gleichgestellt und richten sich nach § 132 Abs. 3 VVO[^9].
 
 <sup>3</sup> Sonntagsarbeit von einer Dauer bis zu fünf Stunden ist durch Freizeit auszugleichen. Dauert sie länger als fünf Stunden, so ist während der vorhergehenden oder der nachfolgenden Woche im Anschluss an die tägliche Ruhezeit ein auf einen Arbeitstag fallender Ersatzruhetag von mindestens 24 aufeinanderfolgenden Stunden zu gewähren.
 
@@ -289,7 +289,7 @@ Wurde die Überzeit nach zwölf Monaten seit ihrer Leistung im Sinne von § 20 n
 
 <sup>2</sup> Die Pikettdienstvergütung für einen effektiv geleisteten Piketteinsatz setzt sich aus der Grundvergütung und gegebenenfalls zusätzlich aus der Einsatzvergütung gemäss der Anzahl der für effektive Einsätze aufgewendeten Stunden zusammen.
 
-<sup>3</sup> Die Pikettdienstvergütung wird für die Zeit ab 18 Uhr bis 6 Uhr ausgerichtet sowie zu jeder Zeit an den Wochenenden und Feiertagen. Die Höhe der Einsatzvergütung pro Stunde brutto richtet sich nach der individuell geltenden Lohnklasse.[^9]
+<sup>3</sup> Die Pikettdienstvergütung wird für die Zeit ab 18 Uhr bis 6 Uhr ausgerichtet sowie zu jeder Zeit an den Wochenenden und Feiertagen. Die Höhe der Einsatzvergütung pro Stunde brutto richtet sich nach der individuell geltenden Lohnklasse.[^10]
 
 | Lohnklasse | Einsatzvergütung pro Stunde brutto (einschliesslich 13. Monatslohnanteil sowie Ferien- und Feiertagsentschädigung) |
 |---|---|
@@ -342,5 +342,6 @@ Der Universitätsrat kann die Sollarbeitszeit gemäss § 6 Abs. 1 auf 48 Stunden
 [^5]: SR 822.111.
 [^6]: SR 822.112.
 [^7]: LS 415.21.
-[^8]: LS 177.111.
-[^9]: Fassung gemäss URB vom 29. Januar 2018 (OS 73, 138; ABl 2018-02-16). In Kraft seit 1. Januar 2017.
+[^8]: Fassung gemäss URB vom 21. September 2020 (OS 75, 481; ABl 2020-10-02). In Kraft seit 1. Januar 2021.
+[^9]: LS 177.111.
+[^10]: Fassung gemäss URB vom 29. Januar 2018 (OS 73, 138; ABl 2018-02-16). In Kraft seit 1. Januar 2017.
