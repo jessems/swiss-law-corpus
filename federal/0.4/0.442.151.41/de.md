@@ -4,8 +4,8 @@ sr: "0.442.151.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/98"
 title: "Abkommen vom 25. Mai 2018 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Zusammenarbeit auf dem Gebiet der musikalischen Bildung"
 lang: "de"
-version: "2019-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/98/20190213/de/xml/fedlex-data-admin-ch-eli-cc-2019-98-20190213-de-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/98/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2019-98-20210101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 25. Mai 2018
 
 In Kraft getreten durch Notenaustausch am 13. Februar 2019
 
-(Stand am 13. Februar 2019)
+(Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat <br>(im Folgenden: Schweiz) <br>und <br>die Regierung des Fürstentums Liechtenstein <br>(im Folgenden: Liechtenstein),
 
@@ -105,12 +105,12 @@ Anhang I
 
 ## 1. Gesetzliche Grundlagen
 
-- – Bundesgesetz vom 11. Dezember 2009 über die Kulturförderung (Kulturförderungsgesetz, KFG), SR *442.1*; anwendbar ist Artikel 12
-- – Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 2016–2020 zum Programm «jugend+musik» (Förderungskonzept, EDI-VO), SR *442.131*
+- – Bundesgesetz vom 11. Dezember 2009 über die Kulturförderung (Kulturförderungsgesetz, KFG), SR *442.1*; anwendbar ist Art. 12
+- – Verordnung des EDI vom 29. Oktober 2020 über das Förderungskonzept zum Programm «Jugend und Musik» (Förderungskonzept, EDI-VO), SR *442.131*
 
 ## 2. Weitere Grundlagen
 
-- – Einschlägige Weisungen und Richtlinien gemäss Webseite des Programms: J+M-Entschädigungsreglement, Beitragsregelung an J+M-Kurse und J+M‑Lager sowie an Ausbildungsmodule für J+M-Leitende, Anmelde-Formulare etc.
+- – Einschlägige Weisungen und Richtlinien gemäss Webseite des Programms: J+M-Entschädigungsreglement, Beitragsregelung an J+M-Kurse und J+M–Lager sowie an Ausbildungsmodule für J+M-Leitende, Anmelde-Formulare etc.
 
 Anhang II
 
