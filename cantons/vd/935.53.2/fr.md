@@ -1,436 +1,404 @@
 ---
 jurisdiction: "VD"
 number: "935.53.2"
-title: "RÈGLEMENT sur la répartition des bénéfices d'exploitation des grandes loteries"
+title: "RÈGLEMENT sur la répartition du bénéfice net résiduel des loteries et paris sportifs de grande envergure"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/200396/fr"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2a506bab-9d7f-440d-89ef-f18b2f4ae3f2/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24232"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2020 (Actuelle)
-Document généré le : 25.02.2021
-
 RÈGLEMENT
-935.53.2
-sur la répartition des bénéfices d'exploitation des grandes
-loteries
-(R. RepLo)
-du 18 novembre 2009
+
+sur la répartition du bénéfice net résiduel des loteries et paris sportifs de grande envergure
+
+(RBGE)
+
+du 1 septembre 2021
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 10 de la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels (LLP)
-[A]
 
-vu les articles 24 à 28 de la convention du 7 février 2005 sur la surveillance, l'autorisation et la
-répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble
-de la Suisse (C-LoPar), [B]
-vu l'article 2b de la loi du 17 novembre 1924 relative à la mise en vigueur, dans le canton, de la
-loi fédérale du 8 juin 1923 sur les loteries et paris professionnels (LVLLP) [C]
-vu le préavis du Département de l'économie
+vu l'article 106 de la Constitution fédérale de la Confédération suisse du 18 avril 1999 (Cst.)[^1]
+
+vu la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr)[^2]
+
+vu l'ordonnance du 7 novembre 2018 sur les jeux d'argent (OJAr)[^3]
+
+vu le concordat du 20 mai 2019 sur les jeux d'argent au niveau suisse (CJA)[^4]
+
+vu la convention romande du 25 novembre 2019 sur les jeux d'argent (CORJA)[^5]
+
+vu la loi du 26 janvier 2021 relative à la mise en vigueur, dans le canton, de la loi fédérale du 29 septembre 2017 sur jeux d'argent (LVLJAr)[^6]
+
+vu le préavis du Département de l'économie, de l'innovation et du sport
+
 arrête
-[A] Loi fédérale du 29.09.2017 sur les jeux d’argent (RS 935.51)
-[B] Convention intercantonale du 07.02.2005 sur la surveillance, l'autorisation et la répartition du
 
-bénéfice de loteries et paris exploités sur le plan intercantoanl ou sur l'ensemble de la Suisse (
-BLV 935.95)
-[C] Loi du 17.11.1924 relative à la mise en vigueur, dans le canton, de la loi fédérale du 08.06.1923
+# Titre I Dispositions générales
 
-sur les loteries et paris professionnels (BLV 935.53)
+###### Art. 1 Champ d'application
 
-Titre I
-Art. 1
+<sup>1</sup> Le présent règlement a pour but de définir les modalités de répartition de la part du bénéfice net résiduel des loteries et paris sportifs de grande envergure (ci-après : la part du bénéfice net) attribuée au Canton de Vaud.
 
-Dispositions générales
-Champ d'application
+###### Art. 2 Affectation du bénéfice net
 
-1 Le présent règlement a pour but de définir les modalités de répartition de la part des bénéfices nets
+<sup>1</sup> La part du bénéfice net dévolue au canton est attribuée intégralement à des buts d'utilité publique profitant au canton, notamment dans les domaines culturel, social et sportif. L'attribution de montants à des buts d'utilité publique romands ou nationaux est réservée
 
-d'exploitation des grandes loteries attribuée au Canton de Vaud.
+<sup>2</sup> L'affectation de la part du bénéfice net ne doit servir qu'à permettre ou faciliter des activités d'utilité publique, à l'exclusion d'exécution d'obligation légales de droit public (art. 125, al. 2 LJAr).
 
-Art. 2
+<sup>3</sup> Les contributions à des buts d'utilité publique sont allouées par l'une des commissions de répartition ou directement par le Conseil d'Etat.
 
-Affectation des bénéfices
+<sup>4</sup> Conformément à l'article 17, alinéa 3 LVLJAr[^6], il est institué un Fonds cantonal d'utilité publique (ci-après : le Fonds) destiné à financer les contributions d'utilité publique allouées par le Conseil d'Etat.
 
-1 La part des bénéfices nets d'exploitation des grandes loteries dévolue au canton est attribuée à des
+###### Art. 3 Organes de répartition
 
-institutions d'utilité publique profitant au canton.
+<sup>1</sup> Les organes de répartition de la part du bénéfice net sont :
 
-1
+- a. les deux commissions de répartition ;
+- b. le Conseil d'Etat.
 
-2 Ils ne doivent servir qu'à permettre ou faciliter des activités d'utilité publique.
-3 Ils ne peuvent pas être affectés à l'exécution d'obligations légales de droit public (art. 5 LLP [A] ).
+###### Art. 4 Absence de droit aux contributions
 
-[A] Loi fédérale du 29.09.2017 sur les jeux d’argent (RS 935.51)
+<sup>1</sup> Nul n'a droit à l'obtention de contributions par un des organes de répartition.
 
-Titre II
-Art. 3
+<sup>2</sup> Les décisions des organes de répartition relatives aux contributions sont définitives.
 
-Organes de répartition
-Secteurs 3
+<sup>3</sup> Elles ne peuvent pas faire l'objet d'un recours.
 
-1 Les projets ou activités susceptibles d'être aidés grâce aux bénéfices des grandes loteries ou
+###### Art. 5 Restitution de la contribution
 
-opérations analogues attribués au canton, sont rangés en deux secteurs, selon que leur nature est
-sportive ou relève autrement de l'utilité publique ou de la bienfaisance.
-2 Dans chacun de ces secteurs, les contributions sont allouées par une commission de répartition.
+<sup>1</sup> Les bénéficiaires doivent apporter la preuve qu'ils ont utilisé la contribution qui leur a été octroyée pour le but ayant justifié l'attribution.
 
-Art. 4
+<sup>2</sup> Le bénéficiaire est tenu de restituer la contribution :
 
-Commission du sport
+- a. lorsqu'il ne respecte pas ses devoirs au sens des articles 33 et 38 du présent règlement ;
+- b. lorsque celle-ci a été attribuée de manière infondée, par exemple sur la base de faits inexacts ou incomplets.
 
-1 La Commission du sport reçoit la part de bénéfice d'exploitation des grandes loteries destinée au
+<sup>3</sup> Les organes de répartition peuvent renoncer à exiger la restitution de tout ou partie de la contribution si le comportement du bénéficiaire n'est pas fautif.
 
-sport.
+###### Art. 6 Taxe sur la valeur ajoutée (TVA)
 
-2 Elle procède aux répartitions de ces montants dans le secteur du sport.
+<sup>1</sup> Les contributions versées doivent être considérées comme des subventions sous l'angle de la TVA.
 
-Art. 5
+# Titre II Organes de répartition
 
-Commission sociale et culturelle
+## Chapitre I Commissions de répartition
 
-1 La Commission sociale et culturelle reçoit la part de bénéfice d'exploitation des grandes loteries qui
+### Section I Organisation
 
-n'est pas destinée au sport.
+###### Art. 7 Secteurs
 
-2 Elle procède aux répartitions de ces montants dans les secteurs de toutes les autres activités qui ne
+<sup>1</sup> Les projets ou activités susceptibles d'être aidés grâce à la part du bénéfice net sont rangés en deux secteurs, selon que leur nature est sportive ou relève autrement de l'utilité publique.
 
-relèvent pas du sport.
+###### Art. 8 Commission du sport
 
-Art. 6
+<sup>1</sup> La Commission du sport reçoit la part du bénéfice net destinée au domaine du sport cantonal.
 
-Forme juridique
+<sup>2</sup> Elle procède aux répartitions de ces montants dans le secteur du sport.
 
-1 Les commissions sont constitutées sous forme de fondations au sens des articles 80 et suivants du
+###### Art. 9 Commission sociale et culturelle
 
-Code civil suisse [D] .
+<sup>1</sup> La Commission sociale et culturelle reçoit la part du bénéfice net destinée aux autres domaines de l'utilité publique ainsi qu'au sport handicap.
 
-2 Elles déterminent librement leur nom.
+<sup>2</sup> Elle procède aux répartitions de ces montants dans les secteurs de toutes les autres activités qui ne relèvent pas du sport.
 
-[D] Code civil suisse du 10.12.1907 (RS 210)
+###### Art. 10 Forme juridique
 
-Art. 7
+<sup>1</sup> Les commissions sont constituées sous la forme de fondations au sens des articles 80 et suivants du Code civil suisse[^7].
 
-Concertation
+<sup>2</sup> Elles déterminent librement leur nom.
 
-1 La Commission du sport et la Commission sociale et culturelle se concertent dans les cas où la
+###### Art. 11 Concertation
 
-nature du projet ou de l'activité est discutable.
+<sup>1</sup> La Commission du sport et la Commission sociale et culturelle se concertent dans les cas où la nature du projet ou de l'activité est discutable.
 
-2 Les deux commissions harmonisent leurs pratiques administratives, tout en tenant compte des
+###### Art. 12 Composition
 
-spécificités de leurs secteurs d'activités respectifs.
+<sup>1</sup> Les conseils de fondation sont composés :
 
-3
+- a. de 9 à 11 membres pour la Commission du sport ;
+- b. de 11 à 15 membres pour la Commission sociale et culturelle.
 
-Modifié par le règlement du 18.12.2019 entré en vigueur le 01.01.2020
+<sup>2</sup> Les membres sont choisis en fonction de leurs connaissances des domaines d'activités concernés par l'octroi des contributions ; une représentation adéquate des diverses régions du canton est assurée.
 
-2
+###### Art. 13 Nomination et éligibilité
 
-Art. 8
+<sup>1</sup> Les membres des conseils de fondation et leur président respectif sont nommés par le Conseil d'Etat pour une durée de cinq ans à compter du 1<sup>er</sup> janvier qui suit le renouvellement du Conseil d'Etat.
 
-Composition 2, 3
+<sup>2</sup> Les membres des conseils de fondation sont rééligibles. La durée totale de leurs mandats ne peut, en principe, dépasser 10 ans ; toutefois, le Conseil d'Etat peut accorder une prolongation de mandat, pour une durée totale maximale de 15 ans, sur demande de l'organe dirigeant de la fondation.
 
-1 Les conseils de fondation sont composés :
+<sup>3</sup> Ne peuvent pas être membres des commissions :
 
--
+- a. les membres en fonction du Conseil d'Etat ;
+- b. les membres des services de l'Etat en charge de l'octroi des autorisations d'exploitation et de la surveillance des loteries et des jeux .
+- c. les membres du Conseil d'administration de la Société de la Loterie de la Suisse Romande (LoRo).
 
-de 9 à 11 membres pour la Commission du sport ;
+###### Art. 14 Organisation
 
--
+<sup>1</sup> Sous réserve des dispositions du présent règlement, les commissions s'organisent elles-mêmes.
 
-de 11 à 15 membres pour la Commission sociale et culturelle.
+<sup>2</sup> Elles se dotent d'un acte de fondation et d'un règlement d'organisation qui sont soumis au Conseil d'Etat pour approbation.
 
-2 Les membres sont choisis en fonction de leurs connaissances des domaines d'activité concernés par
+###### Art. 15 Décisions
 
-l'octroi des contributions, et représentant les diverses régions du canton.
+<sup>1</sup> Les commissions prennent leurs décisions si deux tiers au moins des membres sont présents. La représentation est exclue.
 
-Art. 9
+<sup>2</sup> Chaque membre présent possède une voix. Les décisions des commissions sont prises à la majorité des voix des membres présents. En cas d'égalité, la voix du président est prépondérante.
 
-Eligibilité 3
+<sup>3</sup> Les membres des commissions statuent en toute indépendance.
 
-1 Les membres des conseils de fondation et leurs présidents sont nommés par le Conseil d'Etat pour
+<sup>4</sup> Les conseils de fondation sont responsables de l'attribution des contributions.
 
-une durée de cinq ans à compter du 1er janvier qui suit le renouvellement du Conseil d'Etat.
+###### Art. 16 Financement
 
-Les membres des conseils de fondation sont rééligibles. La durée totale de leurs mandats ne peut, en
-principe, dépasser 10 ans ; toutefois une demande justifiée de prolongation de mandat au-delà de cette
-limite peut être accordée par le Conseil d'Etat, pour une durée totale maximale de 15 ans.
-2
+<sup>1</sup> Les indemnisations et le financement des commissions, ainsi que de leurs administrations, s'effectuent sur la part du bénéfice net attribuée au Canton de Vaud.
 
-3 Ne peuvent pas être membres des commissions :
+###### Art. 17 Surveillance
 
-a.
+<sup>1</sup> Le département en charge de la Police cantonale du commerce[^8] veille à ce que l‘activité des commissions soit conforme à la législation sur les jeux d'argent. Les compétences de l'Autorité de surveillance des fondations demeurent réservées.
 
-les membres en fonction du Conseil d'Etat ;
+<sup>2</sup> Les commissions établissent chaque année, à l'attention du Conseil d'Etat, un rapport d'activité détaillé, qui comprend notamment les informations suivantes :
 
-b.
+- a. les noms des bénéficiaires et les montants des contributions versées ;
+- b. la nature des réalisations soutenues ;
+- c. le rapport de l'organe de révision ;
+- d. le montant total des contributions attribuées;
+- e. le détail des rétributions annuelles des conseils de fondation et du personnel des fondations ;
+- f. les contrôles effectués sur l'attribution des contributions.
 
-les membres des services de l'Etat en charge de l'octroi des autorisations d'exploitation et de la
-surveillance des loteries et des jeux[E] .
+###### Art. 18 Contrôle des comptes
 
-4 ...
+<sup>1</sup> La comptabilité de chacune des commissions est contrôlée conformément aux articles 83b et 83c du Code civil suisse[^7].
 
-[E] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+<sup>2</sup> Le Contrôle cantonal des finances est habilité à effectuer des contrôles des comptes des commissions.
 
-Art. 10
+<sup>3</sup> Les commissions sont soumises à un contrôle ordinaire au sens de l'article 728 du Code des obligations[^9].
 
-Organisation
+###### Art. 19 Secret de fonction
 
-1 Sous réserve des dispositions du présent règlement, les commissions s'organisent elles-mêmes.
-2 Elles se dotent d'un acte de fondation et d'un règlement d'organisation qui sont soumis au Conseil
+<sup>1</sup> Les membres des commissions sont tenus au secret de fonction, conformément à l'article 320 du Code pénal suisse[^10].
 
-d'Etat pour approbation.
+<sup>2</sup> Les dispositions de l'article 10 de la CORJA[^5] sont réservées pour le surplus.
 
-Art. 11
+### Section II Octroi des contributions par les commissions
 
-Décisions
+###### Art. 20 Règlements internes
 
-1 Les commissions prennent leurs décisions si deux tiers au moins des membres sont présents. La
+<sup>1</sup> Les commissions de répartition adoptent chacune un règlement interne fixant notamment :
 
-représentation est exclue.
+- a. les procédures de demande et d'attribution des contributions ;
+- b. les critères d'attribution des contributions ;
+- c. les pièces et documents à fournir à l'appui des demandes d'attribution des contributions.
 
-2 Chaque membre présent possède une voix. Les décisions des commissions sont prises à la majorité
+<sup>2</sup> Elles tiennent compte, lors de l'adoption de leur règlement, des conditions cadres arrêtées par les conférences des présidents des organes de répartition des bénéfices de la Loterie Romande (art. 14 al. 1 CORJA).
 
-des voix des membres présents. En cas d'égalité, la voix du président est prépondérante.
+<sup>3</sup> Les règlements des commissions sont soumis à l'approbation du chef du département en charge de la Police cantonale du commerce.
 
-3 Les membres des commissions doivent préserver leur indépendance lors des décisions. Les
+###### Art. 21 Critères d'attribution des contributions
 
-dispositions concernant la récusation de la loi sur la procédure administrative [F] sont applicables par
-analogie.
+<sup>1</sup> Une contribution est octroyée en faveur des actions et des œuvres d'utilité publique conformément aux articles 17 et suivants de la CORJA[^5].
 
-2
-3
+###### Art. 22 Limitation quant aux bénéficiaires
 
-Modifié par le règlement du 16.11.2016 entré en vigueur le 01.07.2017
-Modifié par le règlement du 18.12.2019 entré en vigueur le 01.01.2020
+<sup>1</sup> Les commission octroient des contributions uniquement aux bénéficiaires éligibles au sens des articles 18 et suivants de la CORJA[^5].
 
-3
+###### Art. 23 Limitation quant au nombre
 
-4 Les conseils de fondation sont responsables de l'attribution des dons.
+<sup>1</sup> En principe, aucun bénéficiaire ne peut recevoir plus d'une contribution par année et par projet ou activité.
 
-[F] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+###### Art. 24 Frais d'entretien
 
-Art. 12
+<sup>1</sup> Si l'aide est destinée à l'acquisition d'un bien qui nécessite des frais d'entretien, elle ne peut être accordée que si le financement des frais paraît assuré.
 
-Financement des commissions
+## Chapitre II Fonds cantonal d'utilité publique
 
-1 Les indemnisations et le financement des commissions, ainsi que de leurs administrations,
+### Section I But du Fonds
 
-s'effectuent sur la part des bénéfices d'exploitation des grandes loteries attribués au canton.
+###### Art. 25 But
 
-Art. 13
+<sup>1</sup> Le Fonds a pour but de soutenir financièrement des projets d'utilité publique, notamment dans les domaines culturel (y compris la préservation du patrimoine), social (y compris la santé) et sportif.
 
-Surveillance 3
+<sup>2</sup> Conformément à l'article 17 de la CORJA[^5], le Fonds peut également soutenir des projets d'utilité publique dans les domaines :
 
-1 Les commissions sont soumises à la surveillance de la Police cantonale du commerce, qui veille à ce
+- a. de la promotion, du tourisme et du développement, pour autant que les activités à soutenir soient de nature culturelle, éducative ou promotionnelle (par exemple : les musées et sites historiques, pédagogiques, didactiques non cantonaux ; les centres sportifs et de loisirs ; les centres de congrès ; les remontées mécaniques et télécabines 4 saisons) ;
+- b. de la jeunesse, de l'éducation, de la formation et de la recherche ;
+- c. de l'aide humanitaire et de la promotion des droits humains, prioritairement pour les activités déployées en Suisse.
 
-que leur activité soit conforme à la législation sur les loteries [G] . Les compétences de l'Autorité de
-surveillance des fondations demeurent réservées.
-2 Les commissions établissent chaque année, à l'attention du Conseil d'Etat, un rapport d'activité
+###### Art. 26 Fonds pour la protection de la jeunesse[^11]
 
-détaillé, qui comprend notamment les informations suivantes :
-a.
+<sup>1</sup> Le Fonds accorde une contribution annuelle au Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée institué par l'article 60 de la loi sur la protection des mineurs (LProMin)[^12].
 
-les noms des bénéficiaires et les montants des contributions versées.
+<sup>2</sup> Ce montant est prélevé pour moitié sur la part du Fonds affectée au domaine de l'action sociale, en application de l'article 17, alinéa 4, lettre a de la loi[^6] et pour moitié sur le solde disponible du Fonds après répartition conformément à l'article 17, alinéa 4 de la loi[^6].
 
-b.
+###### Art. 27 Fondation Fonds du sport vaudois
 
-la nature des réalisations soutenues ;
+<sup>1</sup> Le Fonds accorde une contribution annuelle à la Fondation Fonds du sport vaudois.
 
-c.
+<sup>2</sup> Ce montant correspond à la part du Fonds affectée à ladite fondation en application de l'article 17, aliéna 4, lettre d de la loi[^6].
 
-le décompte des fonds ;
+### Section II Alimentation et gestion du Fonds
 
-d.
+###### Art. 28 Alimentation
 
-le montant total des contributions attribuées.
+<sup>1</sup> Le Fonds est alimenté annuellement par un montant correspondant à 25% de la part du bénéfice net résiduel des loteries et paris sportifs de grande envergure attribuée au Canton de Vaud.
 
-e.
+<sup>2</sup> Le Fonds peut être alimenté par tout autre subvention, don ou legs.
 
-le détail des rétributions annuelles des conseils de fondation et du personnel des fondations ;
+###### Art. 29 Gestion du Fonds[^13]
 
-f.
+<sup>1</sup> Dans les comptes de l'Etat, le Fonds est géré séparément et possède sa propre fortune qui figure au bilan. L'article 17, alinéa 5 de la loi[^6] est réservé.
 
-les contrôles effectués sur l'attribution des contributions.
-[G] Voir loi du 17.11.1924 relative à la mise en vigueur dans le canton, de la loi fédérale du
+<sup>2</sup> La gestion du Fonds est assurée par le département en charge de la Police cantonale du commerce.
 
-08.06.1923 sur les loteries et paris professionnel (BLV 935.53) et règlement du 21.06.1955 sur les
-loteries, tombolas et lotos (BLV 935.53.1)
+### Section III Accès au Fonds
 
-Art. 14
+#### Sous-Section I Acteurs
 
-Contrôle des comptes
+###### Art. 30 Bénéficiaires du Fonds[^14]
 
-1 La comptabilité de chacune des commissions est contrôlée conformément aux articles 83b et 83c du
+<sup>1</sup> Peuvent bénéficier d'une contribution du Fonds, toute personne morale dont le projet remplit les conditions prévues dans le présent règlement ainsi qu'aux articles 17 et suivants de la CORJA[^5], d'une part, de même que les fonds culturels institués par la loi sur la vie culturelle et la création artistique (LVCA)[^15], d'autre part.
 
-Code civil suisse [D] .
+<sup>2</sup> A titre exceptionnel, des contributions peuvent également être versées à des personnes physiques, notamment dans le domaine sportif, y compris le sport-handicap. De même, des contributions peuvent exceptionnellement être attribuées à des sociétés ou organisations à but lucratif pour des projets spécifiques qui ne poursuivent pas de but lucratif. L'octroi de la contribution peut être assorti de charges et de conditions.
 
-2 Le Contrôle cantonal des finances est habilité à effectuer des contrôles des comptes des
+###### Art. 31 Services métier[^16]
 
-commissions.
+<sup>1</sup> Les services de l'administration cantonale vaudoise (ci-après : services métier) sélectionnent, dans leur domaine de compétence respectif les projets éligibles pour une contribution du Fonds.
 
-3 Les commissions sont soumises à un contrôle ordinaire au sens de l'article 728 du Code des
+<sup>2</sup> Chaque service métier a notamment pour missions :
 
-obligations [H] .
+- a. de transmettre deux fois par année au Secrétariat du Fonds la liste des projets éligibles, accompagnée d'un argumentaire à l'attention du Conseil d'Etat ;
+- b. d'établir la proposition au Conseil d'Etat pour chaque projet retenu par le Conseil d'Etat en vue de l'attribution d'une contribution du Fonds ;
+- c. d'assurer le contrôle de l'utilisation des contributions, conformément aux dispositions de l'article 39 du présent règlement et aux conditions fixées par le Conseil d'Etat dans sa décision d'octroi.
 
-[D] Code civil suisse du 10.12.1907 (RS 210)
-[H] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+###### Art. 32 Secrétariat du Fonds[^17]
 
-3
+<sup>1</sup> Le Département en charge de la Police cantonale du commerce désigne le Secrétariat du Fonds.
 
-Modifié par le règlement du 18.12.2019 entré en vigueur le 01.01.2020
+<sup>2</sup> Le Secrétariat a notamment pour missions de :
 
-4
+- a. vérifier l'éligibilité à l'octroi d'une contribution des projets soumis par les<br>services métier ;
+- b. soumettre deux fois par année au Conseil d'Etat la liste consolidée des différents projets susceptibles d'obtenir une contribution ;
+- c. assurer le versement de la contribution au projet ou au fonds concerné une fois la décision d'octroi du Conseil d'Etat rendue ;
+- d. préparer le rapport annuel à l'attention de l'autorité intercantonale de surveillance des jeux d'argent (GESPA) instituée par le CJA[^4] ;
+- e. préparer le rapport du Conseil d'Etat à la Commission de gestion conformément à l'article 18 de la loi[^6].
+- f. transmettre au département en charge des finances deux fois par année, la liste des engagements futurs.
 
-Art. 15
+#### Sous-Section II Conditions à l'octroi d'une contribution
 
-Secret de fonction
+###### Art. 33 Conditions de financement
 
-1 Les membres des commissions sont tenus au secret de fonction, conformément à l'article 320 du
+<sup>1</sup> Les bénéficiaires ne peuvent utiliser les contributions que pour l'objet de leur requête et aux conditions fixées dans la décision d'attribution. Tout changement d'affectation doit faire l'objet d'une autorisation expresse accordée par le Conseil d'Etat.
 
-Code pénal suisse [I] .
+<sup>2</sup> Les bénéficiaires doivent fournir spontanément et en temps opportun les pièces justificatives de l'utilisation de la contribution accordée.
 
-[I] Code pénal suisse du 21.12.1937 (RS 311.0)
+<sup>3</sup> Les contributions accordées ne peuvent en principe pas :
 
-Titre III
-Art. 16
+- a. servir à garantir ou à couvrir un déficit ni à assurer la charge de fonctionnement ordinaire du requérant ;
+- b. être accordées à des organisations qui redistribuent une part prépondérante de l'aide sollicitée à d'autres organisations ou à des particuliers ; sont toutefois exceptées les associations faîtières et les fondations créées par l'Etat à cette fin ;
+- c. constituer à elles seules le financement total du projet.
 
-Octroi de contributions 3
-Règlements internes 3
+###### Art. 34 Conditions générales
 
-1 Les commissions adoptent chacune un règlement interne fixant notamment :
+<sup>1</sup> Dans les limites des ressources à disposition du Fonds, le Conseil d'Etat peut accorder une contribution aux projets.
 
-a.
+<sup>2</sup> En principe, aucun bénéficiaire ne peut recevoir plus d'une contribution par année (12 mois entre deux demandes).
 
-les procédures de demande et d'attribution de contributions ;
+###### Art. 35 Cumul des contributions
 
-b.
+<sup>1</sup> Le Conseil d'Etat peut accorder des contributions pour des projets pour lesquels une contribution, une aide ou une subvention aurait déjà été accordée par les autres organes de répartition ou par tout autre organisme privé ou public.
 
-les critères d'attribution des contributions ;
+<sup>2</sup> Le Conseil d'Etat peut obtenir des informations de la part des autres organes de répartition sur les projets qu'ils ont soutenus.
 
-c.
+#### Sous-Section III Procédure
 
-les pièces et documents à fournir à l'appui des demandes d'attribution de contributions.
+###### Art. 36 Procédure[^18]
 
-2 Elles tiennent compte, lors de l'adoption de leur règlement, des conditions cadres arrêtées par la
+<sup>1</sup> Les différents services métier adressent deux fois par an au Secrétariat du Fonds une liste des projets susceptibles d'obtenir une contribution, accompagnée d'un descriptif sommaire de chaque projet.
 
-Conférence des présidents des organes de répartition des bénéfices de la Loterie Romande.
+<sup>2</sup> Le Secrétariat du Fonds examine si chaque projet est éligible à l'octroi d'une contribution.
 
-3 Ces règlements sont soumis à l'approbation du chef du département en charge des autorisations de
+<sup>3</sup> Il transmet deux fois par an au Conseil d'Etat la liste consolidée de tous les projets sélectionnés par les services métier.
 
-loteries[E] .
+<sup>4</sup> Le Conseil d'Etat établit la liste des projets retenus, qu'il communique ensuite au Secrétariat du Fonds et aux services métier.
 
-[E] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+<sup>5</sup> Chaque service métier :
 
-Art. 17
+- a. invite alors chaque bénéficiaire retenu à lui soumettre un dossier complet de demande de contribution ;
+- b. établit à l'attention du Conseil d'Etat la proposition formelle d'attribution d'une contribution du Fonds.
 
-Critères d'attribution des contributions 3
+<sup>6</sup> Le Conseil d'Etat statue alors sur les demandes en accordant ou en refusant la contribution du Fonds. Il en informe directement chaque service métier.
 
-1 En principe, le montant de la part des bénéfices des loteries est octroyé en faveur des actions et des
+###### Art. 37 Contenu de la demande de contribution au Fonds[^19]
 
-oeuvres de bienfaisance et d'utilité publique :
-a.
+<sup>1</sup> La demande comprend :
 
-qui poursuivent des buts d'intérêt public, en particulier à caractère social, culturel, artistique,
-touristique et économique, aux secteurs du sport, du sport handicap, de l'éducation, de la formation
-et de la recherche, de l'environnement, de la recherche scientifique, de la conservation du patrimoine,
-d'intérêt général cantonal ;
+- a. une description précise du projet détaillant notamment les objectifs poursuivis et les impacts attendus ;
+- b. un budget détaillé et un plan de financement ;
+- c. les derniers comptes et bilans révisés de l'organisation demanderesse ;
+- d. cas échéant les statuts de la personne morale soumettant la demande de contribution.
 
-b.
+<sup>2</sup> Le Secrétariat du Fonds peut demander des informations et des documents complémentaires.
 
-qui ne poursuivent aucun but de lucre privé et qui ne représentent pas un caractère politique ou
-religieux prédominant.
+###### Art. 38 Devoirs du bénéficiaire d'une contribution
 
-2 Le bénéfice des loteries ne peut être affecté à l'exécution d'obligations légales incombant aux
+<sup>1</sup> Le Conseil d'Etat accorde une contribution du Fonds à condition que le bénéficiaire s'engage à :
 
-pouvoirs publics (art. 5 LLP [A] ).
+- a. utiliser la contribution accordée pour le projet ayant justifié son attribution ;
+- b. informer immédiatement le service métier de toute modification apportée au projet ;
+- c. sur demande, informer le service métier ou le Secrétariat du Fonds de l'état du projet ;
+- d. mentionner clairement la contribution dans ses comptes ;
+- e. prouver l'utilisation de la contribution au moyen d'une attestation des vérificateurs ou des réviseurs des comptes.
 
-[A] Loi fédérale du 29.09.2017 sur les jeux d’argent (RS 935.51)
+<sup>2</sup> Le service métier peut demander tout autre pièce justificative nécessaire aux contrôles relatifs à l'utilisation d'une contribution du Fonds.
 
-3
+###### Art. 39 Contrôle de l'utilisation des contributions
 
-Modifié par le règlement du 18.12.2019 entré en vigueur le 01.01.2020
+<sup>1</sup> Chaque service métier assure le suivi des demandes de contributions du Fonds qu'il a transmises à destination du Conseil d'Etat.
 
-5
+<sup>2</sup> En particulier, il assure pour chaque projet le contrôle :
 
-Art. 18
+- a. de l'affectation des contributions au projet ;
+- b. du début et de la fin du projet ;
+- c. du respect des conditions et charges posées à l'octroi de la contribution du Fonds.
 
-Limitation quant aux bénéficiaires 3
+<sup>3</sup> Il adresse chaque année au Secrétariat du Fonds, un rapport détaillé sur les contrôles qu'il a effectués.
 
-1 Les commissions octroient des contributions uniquement à des personnes ou institutions
+# Titre III Dispositions finales
 
-poursuivant un but idéal, à l'exclusion de toute finalité de lucre particulier, même partiel.
+###### Art. 40 Dispositions transitoires
 
-Art. 19
+<sup>1</sup> Les membres​​​ des Commissions de répartition et leur président en fonction poursuivent leurs mandats en cours jusqu'à l'échéance prévue en application de l'ancien cadre légal.
 
-Limitation quant au nombre 3
+<sup>2</sup> La première nomination des membres des Commissions qui adviendra en application du présent règlement se fera pour la durée résiduelle de la période ordinaire selon l'article 13, alinéa 1.
 
-1 En principe, aucun bénéficiaire ne peut recevoir plus d'une contribution par année et par projet ou
+<sup>3</sup> Les Commissions ont jusqu'au 31 décembre 2021 pour adapter si besoin est leur règlement d'organisation aux exigences de la loi[^6] et du présent règlement.
 
-activité.
+###### Art. 41 Abrogation
 
-Art. 20
+<sup>1</sup> Le règlement du 18 novembre 2009 sur la répartition des bénéfices d'exploitation des grandes loteries (R. RepLo) est abrogé[^20].
 
-Frais d'entretien
+###### Art. 42 Entrée en vigueur
 
-1 Si l'aide est destinée à l'acquisition d'un bien qui nécessite des frais d'entretien, elle ne peut être
+<sup>1</sup> Le Département de l'économie, de l'innovation et du sport est chargé de l'exécution du présent règlement qui entre en vigueur simultanément avec la loi du 26 janvier 2021 d'application de la loi fédérale du 29 septembre 2017 sur les jeux d'argent, à l'exception des articles 2, alinéa 4 ainsi que 25 à 39 qui entrent en vigueur le 1<sup>er</sup> janvier 2022.
 
-accordée que si le financement des frais paraît assuré.
-
-Art. 21
-
-Absence de droit aux contributions 3
-
-1 Nul n'a droit à l'obtention de contributions par une des commissions.
-2 Les attributions ne constituent pas des décisions au sens de la loi sur la procédure administrative [F] .
-
-Elles ne peuvent pas faire l'objet d'un recours.
-
-[F] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 22
-
-Contrôle de l'utilisation 3
-
-1 Les bénéficiaires doivent apporter la preuve qu'ils ont utilisé la contribution qui leur a été octroyée
-
-pour le but ayant justifié l'attribution.
-
-2 Si cette preuve n'est pas apportée ou s'il apparaît que le but ne peut plus être atteint alors que l'aide
-
-n'a pas été utilisée, le bénéficiaire est tenu de la restituer ou de restituer la part qui n'a pas été utilisée
-conformément au but.
-
-Titre IV
-Art. 23
-
-Dispositions transitoires et finales
-Dispositions transitoires 1
-
-1 Dès l'entrée en vigueur du présent règlement, le Conseil d'Etat nomme les membres et les présidents
-
-des commissions pour la période du 1er janvier 2010 au 31 décembre 2012. Afin de déterminer la
-rééligibilité des membres des commissions, il tient compte à cette occasion de la durée des mandats
-exercés avant l'entrée en vigueur du présent règlement.
-2 Les commissions ont jusqu'au 30 septembre 2010 pour s'organiser et adopter des règlements
-
-d'organisation conformes aux exigences du présent règlement.
-
-3
-1
-
-Modifié par le règlement du 18.12.2019 entré en vigueur le 01.01.2020
-Modifié par le règlement du 21.04.2010 entré en vigueur le 01.05.2010
-
-6
-
-Art. 24
-
-Dispositions finales
-
-1 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur
-
-le 1er janvier 2010.
-
-7
+[^1]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^2]: Loi fédérale du 29 septembre 2017 sur les jeux d'argent, RS 935.51
+[^3]: Ordonnance du 7 novembre 2018 sur les jeux d'argent, RS 935.511
+[^4]: Concordat du 20.05.2019 sur les jeux d’argent au niveau suisse (BLV 935.97)
+[^5]: Convention du 25.11.2019 romande sur les jeux d’argent (BLV 935.98)
+[^6]: Loi du 26.01.2021 d'application de la loi fédérale du 29 septembre 2017 sur les jeux d'argent (BLV 935.51)
+[^7]: Code civil suisse du 10 décembre 1907, RS 210
+[^8]: Voir l'organigramme de l'Etat de Vaud
+[^9]: Code des obligations du 30 mars 1911, RS 220
+[^10]: Code pénal suisse du 21 décembre 1937, RS 311.0
+[^11]: Historique: Modif. 2 du 11.12.2024 (Abrogation tArt; entrée en vigueur au 01.11.2024; Abrogation Al. 1-2; entrée en vigueur au 01.11.2024)
+[^12]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[^13]: Historique: Modif. 1 du 08.06.2022 (Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022)
+[^14]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022)
+[^15]: Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
+[^16]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2022; Abrogation Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022)
+[^17]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 2, b; entrée en vigueur au 01.01.2022; Abrogation Al. 2, c; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022)
+[^18]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Abrogation Al. 2-6; entrée en vigueur au 01.01.2022)
+[^19]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022; Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022)
+[^20]: Règlement du 18.11.2009 sur la répartition des bénéfices d'exploitation des grandes loteries (BLV 935.53.2)
