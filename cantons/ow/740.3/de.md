@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.3"
 title: "Gesetz über die Wasserbaumassnahmen an der Sarneraa Alpnach"
 lang: "de"
-version: "2019-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/740.3/versions/1341/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/740.3/versions/1500/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13929"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Wasserbaumassnahmen an der Sarneraa Alpnach
 
-vom 27.05.2015 (Stand 01.01.2019)
+vom 27.05.2015 (Stand 01.01.2021)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -87,7 +87,7 @@ beschliesst:
 
 ###### Art. 8 Kostentragung Gesamtprojekt Sarneraa Alpnach
 
-<sup>1</sup> Die anrechenbaren Projektkosten des Gesamtprojekts Sarneraa Alpnach werden nach Abzug des Bundesbeitrags, des Beitrags des Kraftwerks Sarneraa und allfälliger Beiträge Dritter durch den Kanton (60%) und die Gemeinde Alpnach (40%) getragen.
+<sup>1</sup> Die anrechenbaren Projektkosten des Gesamtprojekts Sarneraa Alpnach, ausgenommen die Kosten des Wasserbauprojekts Aufwertung Südufer Alpnachersee, Teilprojekt Mündungsbucht, werden nach Abzug des Bundesbeitrags, des Beitrags des Kraftwerks Sarneraa und allfälliger Beiträge Dritter durch den Kanton (60%) und die Gemeinde Alpnach (40%) getragen. \*
 
 <sup>2</sup> Die Höhe des Beitrags des Kraftwerks Sarneraa legt der Kantonsrat fest.
 
@@ -129,7 +129,8 @@ Berichtigung von Art. 1 Abs. 1 und 2 gestützt auf Art. 11b des Publikationsgese
 
 Geändert durch:
 
-- Nachtrag vom 27. Dezember 2018 (OGS 2018, 50), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.12), in Kraft seit 1. Januar 2019 (OGS 2019, 8)
+- Nachtrag vom 27. Dezember 2018 (OGS 2018, 50), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.12), in Kraft seit 1. Januar 2019 (OGS 2019, 8),
+- Nachtrag vom 3. Dezember 2020 (OGS 2020, 52), Botschaft und Vorlage des Regierungsrats vom 24. August 2020, Kantonsratssitzungen vom 22. Oktober und 3. Dezember 2020 (22.20.07), in Kraft seit 1. Januar 2021 (OGS 2021, 7)
 
 OGS 2015, 29
 
@@ -139,12 +140,14 @@ OGS 2015, 29
 |---|---|---|---|---|
 | 27.05.2015 | 01.01.2016 | Erlass | Erstfassung | OGS 2015, 29 |
 | 27.12.2018 | 01.01.2019 | Art. 10a | eingefügt | OGS 2018, 50 |
+| 03.12.2020 | 01.01.2021 | Art. 8 Abs. 1 | geändert | OGS 2020, 52 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.05.2015 | 01.01.2016 | Erstfassung | OGS 2015, 29 |
+| Art. 8 Abs. 1 | 03.12.2020 | 01.01.2021 | geändert | OGS 2020, 52 |
 | Art. 10a | 27.12.2018 | 01.01.2019 | eingefügt | OGS 2018, 50 |
 
 [^1]: GDB 101.0
