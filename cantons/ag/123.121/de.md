@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "123.121"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2012-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/123.121/versions/1257/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/123.121/versions/2916/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/64"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Bundesgesetz über die Ausweise für Schweizer Staats
 
 (VV Ausweisgesetz)
 
-Vom 18.12.2002 (Stand 01.03.2012)
+Vom 18.12.2002 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Ausstellende Behörde ist das Pass- und Patentamt (Art. 4 Abs. 1 AwG).
+<sup>1</sup> Ausstellende Behörde ist das Ausweiszentrum Aargau (Art. 4 Abs. 1 AwG). \*
 
 ###### § 2 \*
 
@@ -79,6 +79,7 @@ Pfirter
 | 16.12.2009 | 01.03.2010 | § 3a | eingefügt | 2010 S. 24 |
 | 21.12.2011 | 01.03.2012 | Ingress | geändert | 2012/1-08 |
 | 21.12.2011 | 01.03.2012 | § 3a Abs. 1 | geändert | 2012/1-08 |
+| 23.09.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | 2020/15-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -87,6 +88,7 @@ Pfirter
 | Erlass | 18.12.2002 | 01.01.2003 | Erstfassung | 2003 S. 11 |
 | Ingress | 16.12.2009 | 01.03.2010 | geändert | 2010 S. 24 |
 | Ingress | 21.12.2011 | 01.03.2012 | geändert | 2012/1-08 |
+| § 1 Abs. 1 | 23.09.2020 | 01.01.2021 | geändert | 2020/15-12 |
 | § 2 | 16.12.2009 | 01.03.2010 | totalrevidiert | 2010 S. 24 |
 | § 2a | 16.12.2009 | 01.03.2010 | eingefügt | 2010 S. 24 |
 | § 3 | 16.12.2009 | 01.03.2010 | totalrevidiert | 2010 S. 24 |
