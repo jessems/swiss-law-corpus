@@ -4,548 +4,244 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20190101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-124-20210101-fr-xml-1.xml"
+format: "akn"
 ---
 
 172.220.11
-Ordonnance-cadre
-relative à la loi sur le personnel de la Confédération
+
+Ordonnance-cadre<br>relative à la loi sur le personnel de la Confédération
+
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 1er janvier 2019)
+
+du 20 décembre 2000 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse,
-vu les art. 32e, al. 3, et 37 de la loi du 24 mars 2000 sur le personnel
-de la Confédération (LPers)1,2
+
+vu les art. 32*e*, al. 3, et 37 de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^1],[^2]
+
 arrête:
 
-Art. 1
-
-Objet et champ d’application
-(art. 37, 38 et 42, al. 2, LPers)
+###### Art. 1 Objet et champ d’application (art. 37, 38 et 42, al. 2, LPers)
 
-1 La présente ordonnance fixe le cadre dans lequel les employeurs édictent des
+<sup>1</sup> La présente ordonnance fixe le cadre dans lequel les employeurs édictent des dispositions d’exécution (art. 37 LPers) ou concluent des conventions collectives de travail (art. 38 LPers).[^3]
 
-dispositions d’exécution (art. 37 LPers) ou concluent des conventions collectives de
-travail (art. 38 LPers).3
-2 La mise en application de la présente ordonnance pour le personnel des différents
-employeurs est déterminée par les dispositions du Conseil fédéral sur la mise en
-vigueur de la LPers.4
-
-Art. 2
-
-Le Conseil des EPF en tant qu’employeur5
-(art. 3, al. 2 et 32e, al. 3, LPers)6
-
-1 Outre les employeurs mentionnés à l’art. 3, al. 1, LPers, le Conseil des EPF a lui
-
-aussi qualité d’employeur.
-2 Le Conseil des EPF édicte pour le personnel du domaine des EPF les dispositions
-
-d’exécution fixant les exigences minimales à remplir en matière de règles sociales et
-
-RO 2001 912
-1
-RS 172.220.1
-2
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la
-caisse de prévoyance de la Confédération, en vigueur depuis le 1er mai 2007
-(RO 2007 2235).
-3
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-4
-Date de l’entrée en vigueur:
-pour les CFF: 1er janv. 2001 (art. 1, al. 1 de l’O du 20 déc. 2000; RO 2001 917);
-pour l’administration fédérale, les unités administratives décentralisées, les commissions
-fédérales de recours et d’arbitrage, le TF et les Services du Parlement: 1er janv. 2002
-(art. 1, al. 1 de l’O du 3 juil. 2001; RO 2001 2197).
-pour la Poste: 1er janv. 2002 (art. 1, al. 1 de l’O du 21 nov. 2001; RO 2001 3292).
-5
-Nouvelle teneur selon le ch. II de l’O du 27 janv. 2016, en vigueur depuis le
-1er mars 2016 (RO 2016 575).
-6
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4289).
+<sup>2</sup> La mise en application de la présente ordonnance pour le personnel des différents employeurs est déterminée par les dispositions du Conseil fédéral sur la mise en vigueur de la LPers.[^4]
 
-1
+###### Art. 2 Le Conseil des EPF en tant qu’employeur[^5] (art. 3, al. 2 et 32e, al. 3, LPers)[^6]
 
-172.220.11
+<sup>1</sup> Outre les employeurs mentionnés à l’art. 3, al. 1, LPers, le Conseil des EPF a lui aussi qualité d’employeur.
 
-Conseil fédéral et administration fédérale
+<sup>2</sup> Le Conseil des EPF édicte pour le personnel du domaine des EPF les dispositions d’exécution fixant les exigences minimales à remplir en matière de règles sociales et de droit du travail. Il peut confier aux directions des EPF et des établissements de recherche le soin de fixer les modalités.
 
-de droit du travail. Il peut confier aux directions des EPF et des établissements de
-recherche le soin de fixer les modalités.
-3 …7
-4 Le Conseil des EPF règle la composition, la procédure d’élection et l’organisation
-de l’organe paritaire de la caisse de prévoyance des EPF. Dans le cas des caisses de
-prévoyance communes, les employeurs doivent se concerter sur leurs réglementations.8
-5 Seules peuvent être élues membres de l’organe paritaire des personnes compé-
+<sup>3</sup> …[^7]
 
-tentes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du
-possible, les sexes et les langues officielles doivent être représentés équitablement.9
-6 Les indemnités versées aux membres de l’organe paritaire sont fixées par la Com-
+<sup>4</sup> Le Conseil des EPF règle la composition, la procédure d’élection et l’organisation de l’organe paritaire de la caisse de prévoyance des EPF. Dans le cas des caisses de prévoyance communes, les employeurs doivent se concerter sur leurs réglementations.[^8]
 
-mission de la caisse de PUBLICA.10
-7 …11
+<sup>5</sup> Seules peuvent être élues membres de l’organe paritaire des personnes compétentes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible, les sexes et les langues officielles doivent être représentés équitablement.[^9]
 
-Art. 2a12
+<sup>6</sup> Les indemnités versées aux membres de l’organe paritaire sont fixées par la Commission de la caisse de PUBLICA.[^10]
 
-PUBLICA en tant qu’employeur
-(art. 3, al. 2 et 32e, al. 3, LPers)
+<sup>7</sup> …[^11]
 
-1 Outre les employeurs mentionnés à l’art. 3, al. 1, LPers, la Caisse fédérale de
+###### Art. 2a[^12] PUBLICA en tant qu’employeur (art. 3, al. 2 et 32e, al. 3, LPers)
 
-pensions PUBLICA a elle aussi qualité d’employeur.
-2 La Commission de la caisse de PUBLICA édicte les dispositions d’exécution de
+<sup>1</sup> Outre les employeurs mentionnés à l’art. 3, al. 1, LPers, la Caisse fédérale de pensions PUBLICA a elle aussi qualité d’employeur.
 
-PUBLICA en matière de droit du personnel. Elle peut confier à la direction de
-PUBLICA le soin de fixer les modalités relatives à ses dispositions d’exécution.13
-3 La Commission de la caisse règle la composition, la procédure de nomination et
+<sup>2</sup> La Commission de la caisse de PUBLICA édicte les dispositions d’exécution de PUBLICA en matière de droit du personnel. Elle peut confier à la direction de PUBLICA le soin de fixer les modalités relatives à ses dispositions d’exécution.[^13]
 
-l’organisation de l’organe paritaire de la caisse de prévoyance PUBLICA. Les
-employeurs affiliés à des caisses de prévoyance communes doivent se concerter sur
-leurs réglementations.
-4 Seules peuvent être élues membres de l’organe paritaire des personnes compé-
+<sup>3</sup> La Commission de la caisse règle la composition, la procédure de nomination et l’organisation de l’organe paritaire de la caisse de prévoyance PUBLICA. Les employeurs affiliés à des caisses de prévoyance communes doivent se concerter sur leurs réglementations.
 
-tentes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du
-possible, les sexes et les langues officielles doivent être représentés équitablement.
+<sup>4</sup> Seules peuvent être élues membres de l’organe paritaire des personnes compétentes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible, les sexes et les langues officielles doivent être représentés équitablement.
 
-7
-8
+<sup>5</sup> Les indemnités versées aux membres de l’organe paritaire sont fixées par la Commission de la caisse.
 
-9
-10
-11
+###### Art. 2b[^14] Employeurs (art. 3, al. 2, et 32e, al. 3, LPers)
 
-12
-13
+<sup>1</sup> Outre les employeurs mentionnés à l’art. 3, al. 1, LPers, le Musée national suisse (MNS) a lui aussi qualité d’employeur.
 
-2
+<sup>2</sup> Le Conseil du Musée règle la composition, la procédure d’élection et l’organisation de l’organe paritaire de la caisse de prévoyance du MNS. Dans les caisses de prévoyance communes, les employeurs doivent se concerter sur leurs réglementations.
 
-Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1511).
-Introduit par le ch. 2 de l’annexe à l’O du 14 sept. 2005 sur l’IFFP (RO 2005 4607).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la
-caisse de prévoyance de la Confédération, en vigueur depuis le 1er mai 2007 (RO 2007
-2235).
-Introduit par le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
-prévoyance de la Confédération, en vigueur depuis le 1er mai 2007 (RO 2007 2235).
-Introduit par le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
-prévoyance de la Confédération, en vigueur depuis le 1er mai 2007 (RO 2007 2235).
-Introduit par le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
-prévoyance de la Confédération (RO 2007 2235). Abrogé par le ch. II de l’O du
-27 janv. 2016, avec effet au 1er mars 2016 (RO 2016 575).
-Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4289).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
+<sup>3</sup> Seules peuvent être élues membres de l’organe paritaire des personnes compétentes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible, les sexes et les langues officielles doivent être représentés équitablement.
 
-172.220.11
+<sup>4</sup> Les indemnités versées aux membres de l’organe paritaire sont fixées par la Commission de la caisse de PUBLICA.
 
-O-cadre LPers
+###### Art. 3 Controlling (art. 4 et 5 LPers)
 
-5 Les
+<sup>1</sup> Les employeurs précisent les objectifs fixés à l’art. 4 LPers dans des dispositions d’exécution (art. 37 LPers) ou des conventions collectives de travail (art. 38 LPers).
 
-indemnités versées aux membres de l’organe paritaire sont fixées par la
-Commission de la caisse.
-Art. 2b14
+<sup>2</sup> À partir de ces objectifs, ils définissent concrètement les mesures et les instruments à même d’assurer une politique du personnel durable, transparente et impérative et d’améliorer leur compétitivité et les chances de leurs collaborateurs sur le marché du travail.
 
-Employeurs
-(art. 3, al. 2, et 32e, al. 3, LPers)
+###### Art. 4 Reporting (art. 4 et 5 LPers)
 
-1 Outre les employeurs mentionnés à l’art. 3, al. 1, LPers, le Musée national suisse
+<sup>1</sup>
 
-(MNS) a lui aussi qualité d’employeur.
-2 Le Conseil du Musée règle la composition, la procédure d’élection et l’organisa-
+Les employeurs font connaître les objectifs, les mesures et les instruments de leur politique du personnel qui ont une portée politique, financière ou économique majeure et rendent compte de leur mise en œuvre (reporting) afin que le Conseil fédéral et l’Assemblée fédérale puissent vérifier:
 
-tion de l’organe paritaire de la caisse de prévoyance du MNS. Dans les caisses de
-prévoyance communes, les employeurs doivent se concerter sur leurs réglementations.
-3 Seules peuvent être élues membres de l’organe paritaire des personnes compé-
+- a. si les objectifs fixés dans la LPers peuvent être atteints;
+- b. dans quelle mesure les objectifs fixés dans la LPers ont été atteints;
+- c. si les moyens mis en œuvre sont adaptés.
 
-tentes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du
-possible, les sexes et les langues officielles doivent être représentés équitablement.
-4 Les indemnités versées aux membres de l’organe paritaire sont fixées par la Com-
+<sup>2</sup>
 
-mission de la caisse de PUBLICA.
-Art. 3
+Les employeurs rendent compte en particulier:
 
-Controlling
-(art. 4 et 5 LPers)
+- a. des aspects quantitatifs et qualitatifs de la gestion des ressources humaines;
+- b. des changements planifiés et des changements effectifs survenus dans le domaine du personnel.
 
-1 Les employeurs précisent les objectifs fixés à l’art. 4 LPers dans des dispositions
-d’exécution (art. 37 LPers) ou des conventions collectives de travail (art. 38 LPers).
-2 A partir de ces objectifs, ils définissent concrètement les mesures et les instruments
+<sup>3</sup> Le Département fédéral des finances (DFF) peut demander que d’autres données concernant la politique du personnel lui soient fournies.
 
-à même d’assurer une politique du personnel durable, transparente et impérative et
-d’améliorer leur compétitivité et les chances de leurs collaborateurs sur le marché du
-travail.
-Art. 4
+<sup>4</sup>
 
-Reporting
-(art. 4 et 5 LPers)
+Le rapport est adressé aux autorités suivantes:
 
-1 Les employeurs font connaître les objectifs, les mesures et les instruments de leur
+- a.[^15] les Chemins de fer fédéraux (CFF) l’adressent au Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC);
+- b. le Conseil des EPF l’adresse au Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^16];
+- c. les unités centralisées et décentralisées de l’administration fédérale l’adressent au département auquel elles sont rattachées ou à la Chancellerie fédérale;
+- d.[^17] …
 
-politique du personnel qui ont une portée politique, financière ou économique
-majeure et rendent compte de leur mise en œuvre (reporting) afin que le Conseil
-fédéral et l’Assemblée fédérale puissent vérifier:
-a.
+<sup>5</sup> Les départements et la Chancellerie fédérale fournissent à l’Office fédéral du personnel les indications nécessaires au reporting. L’office évalue ces indications dans une perspective stratégique et les met en relation avec l’évolution économique et sociale afin que le Conseil fédéral dispose d’éléments lui permettant de mener une politique prospective en matière de personnel.
 
-si les objectifs fixés dans la LPers peuvent être atteints;
+<sup>6</sup> Le Conseil fédéral adresse un rapport à l’Assemblée fédérale dans le cadre de la convention visée à l’art. 5, al. 1, LPers. Il intègre également dans son rapport les indications convenues avec les commissions parlementaires de contrôle concernant le personnel des Tribunaux fédéraux, des Services du Parlement, du Ministère public de la Confédération et de l’Autorité de surveillance du Ministère public de la Confédération.[^18]
 
-b.
+###### Art. 5 Personnel soumis au droit des obligations (art. 6, al. 5 et 6, LPers)
 
-dans quelle mesure les objectifs fixés dans la LPers ont été atteints;
+<sup>1</sup> Les employeurs peuvent soumettre leur personnel auxiliaire, leurs stagiaires et leurs travailleurs à domicile au droit des obligations[^19].
 
-c.
+<sup>2</sup> …[^20]
 
-si les moyens mis en œuvre sont adaptés.
+<sup>3</sup> Pour le personnel soumis au droit des obligations, les CFF conviennent avec les associations du personnel des exigences minimales à respecter en matière de règles sociales et de droit du travail. Ces exigences ne s’appliquent pas aux cadres du plus haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces exigences minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting est régi par l’art. 4.[^21]
 
-2 Les employeurs rendent compte en particulier:
+<sup>3bis</sup>
 
-14
+Les CFF peuvent notamment soumettre le personnel suivant au code des obligations:[^22]
 
-a.
+- a. cadres du plus haut niveau hiérarchique;
+- b. cadres supérieurs;
+- c. cadres moyens pour autant que cela se justifie dans l’optique de l’influence sur le résultat financier, de la responsabilité de gestion et de la responsabilité technique;
+- d. personnes appelées à satisfaire à des exigences spéciales, notamment dans l’informatique et dans d’autres secteurs clés.[^23]
 
-des aspects quantitatifs et qualitatifs de la gestion des ressources humaines;
+<sup>3ter</sup> Ils définissent les conditions d’engagement de ce personnel en tenant compte du marché de l’emploi. Ils impliquent les associations du personnel représentant les employés visés à l’al. 3<sup>bis</sup>, let. b, c et d, dans la définition des conditions d’engagement de ces catégories de personnel.[^24]
 
-b.
+<sup>4</sup>
 
-des changements planifiés et des changements effectifs survenus dans le
-domaine du personnel.
+L’Institut fédéral des hautes études en formation professionnelle peut soumettre le personnel suivant au code des obligations:
 
-Introduit par le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5099).
+- a. doctorants à des postes de promotion scientifique;
+- b. post-doctorants à des postes financés par des fonds de tiers.[^25]
 
-3
+###### Art. 6 Contrats de durée déterminée (art. 9 LPers)<sup>[^26]</sup>
 
-172.220.11
+<sup>1</sup>
 
-Conseil fédéral et administration fédérale
+L’art. 9 LPers sur les contrats de durée déterminée ne vaut pas pour[^27]:
 
-3 Le Département fédéral des finances (DFF) peut demander que d’autres données
+- a. les assistants et les maîtres-assistants des EPF ni pour les autres employés des EPF exerçant des fonctions similaires;
+- a<sup>bis</sup>.[^28] les assistants de l’Académie militaire (ACAMIL) à l’EPF de Zurich; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
+- b. les employés engagés dans des projets d’enseignement ou de recherche et les personnes travaillant à des projets financés par des tiers;
+- b<sup>bis</sup>.[^29] les employés engagés dans des projets dont le financement est de durée limitée;
+- c.[^30] les membres du détachement d’exploration de l’armée: le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
+- c<sup>bis</sup>.[^31] les remplaçants des commandants des divisions territoriales de l’armée; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
+- d.[^32] les militaires contractuels; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
+- e.[^33] les militaires contractuels dans la fonction de sportif d’élite; le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
+- f.[^34] le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme, à l’aide humanitaire et à la formation de troupes étrangères à l’étranger; le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
+- g.[^35] le reste du personnel des départements et de la Chancellerie fédérale affecté à l’étranger; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans.
 
-concernant la politique du personnel lui soient fournies.
-4 Le rapport est adressé aux autorités suivantes:
+<sup>2</sup> Les employeurs établissent une liste des contrats de travail relevant de l’al. 1. Ils rendent compte de ces contrats conformément à l’art. 4.
 
-a.15 les Chemins de fer fédéraux (CFF) l’adressent au Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication
-(DETEC);
-b.
+###### Art. 7 Salaire (art. 15, al. 2, LPers)
 
-le Conseil des EPF l’adresse au Département fédéral de l’économie, de la
-formation et de la recherche (DEFR)16;
+<sup>1</sup> Le salaire brut d’un employé à plein temps âgé de 18 ans qui ne peut justifier d’une formation professionnelle s’élève à 38 000 francs par an au minimum.
 
-c.
+<sup>2</sup>
 
-les unités centralisées et décentralisées de l’administration fédérale l’adressent au département auquel elles sont rattachées ou à la Chancellerie fédérale;
+Les employeurs peuvent réduire ce montant:
 
-d.17 …
-5 Les départements et la Chancellerie fédérale fournissent à l’Office fédéral du per-
+- a. de 20 % au maximum pour les employés de moins de 18 ans;
+- b. de 50 % au maximum pour les employés qui sont formés par la Confédération, pendant la durée de cette formation.
 
-sonnel les indications nécessaires au reporting. L’office évalue ces indications dans
-une perspective stratégique et les met en relation avec l’évolution économique et
-sociale afin que le Conseil fédéral dispose d’éléments lui permettant de mener une
-politique prospective en matière de personnel.
-6 Le Conseil fédéral adresse un rapport à l’Assemblée fédérale dans le cadre de la
+###### Art. 8[^36] Vacances (art. 17a LPers)
 
-convention visée à l’art. 5, al. 1, LPers. Il intègre également dans son rapport les
-indications convenues avec les commissions parlementaires de contrôle concernant
-le personnel des Tribunaux fédéraux, des Services du Parlement, du Ministère public
-de la Confédération et de l’Autorité de surveillance du Ministère public de la Confédération.18
-Art. 5
+La durée de vacances minimale est régie par les art. 329 ss du code des obligations[^37].
 
-Personnel soumis au droit des obligations
-(art. 6, al. 5 et 6, LPers)
+###### Art. 9[^38] Congé parental[^39] (art. 17a, al. 4 LPers)
 
-1 Les employeurs peuvent soumettre leur personnel auxiliaire, leurs stagiaires et
+<sup>1</sup>
 
-leurs travailleurs à domicile au droit des obligations19.
-2 …20
-3 Pour le personnel soumis au droit des obligations, les CFF conviennent avec les
+À la naissance de son enfant, l’employée bénéficie d’un congé payé ou partiellement payé de:
 
-associations du personnel des exigences minimales à respecter en matière de règles
-sociales et de droit du travail. Ces exigences ne s’appliquent pas aux cadres du plus
-haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces exigences mini-
+- a. 98 jours au minimum si elle ne peut justifier d’une année de service le jour de l’accouchement;
+- b. quatre mois au minimum si elle justifie de plus d’une année de service.
 
-15
-16
-17
-18
-19
-20
+<sup>2</sup> Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain[^40] ou des lois cantonales sont réservées.
 
-4
+<sup>3</sup> À la naissance d’un enfant, un congé payé de cinq jours de travail au minimum est accordé au père.[^41]
 
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 24 oct. 2012 relative à la loi sur
-l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-Abrogée par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1511).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-RS 220
-Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1511).
+<sup>4</sup> S’il est absent parce qu’il accueille de jeunes enfants dont il assure l’entretien et l’éducation en vue d’une adoption ultérieure, l’employé bénéficie d’un congé payé de cinq jours de travail au minimum.[^42]
 
-172.220.11
+###### Art. 10[^43] Allocations familiales et allocations complémentaires (art. 31, al. 1, LPers)
 
-O-cadre LPers
+<sup>1</sup> L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^44].
 
-males dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting est
-régi par l’art. 4.21
-3bis Les CFF peuvent notamment soumettre le personnel suivant au code des obligations:22
+<sup>2</sup> Si l’allocation familiale est inférieure au montant correspondant indiqué à l’al. 3, l’employeur verse à l’employé des allocations complémentaires conformément aux dispositions d’exécution de la Lpers. La LAFam est applicable par analogie aux allocations complémentaires.
 
-a.
+<sup>3</sup>
 
-cadres du plus haut niveau hiérarchique;
+L’allocation familiale et les allocations complémentaires correspondent ensemble à un montant annuel minimal de:
 
-b.
+- a. 3800 francs pour le premier enfant donnant droit aux allocations;
+- b. 2400 francs pour tout enfant supplémentaire donnant droit aux allocations;
+- c.[^45] 3000 francs pour tout enfant supplémentaire donnant droit aux allocations qui a atteint l’âge de 15 ans et qui suit une formation.
 
-cadres supérieurs;
+<sup>4</sup> Le droit aux allocations complémentaires s’éteint en même temps que le droit à l’allocation familiale.
 
-c.
+###### Art. 11 Entrée en vigueur (art. 42 LPers)
 
-cadres moyens pour autant que cela se justifie dans l’optique de l’influence
-sur le résultat financier, de la responsabilité de gestion et de la responsabilité
-technique;
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2001.
 
-d.
-
-personnes appelées à satisfaire à des exigences spéciales, notamment dans
-l’informatique et dans d’autres secteurs clés.23
-
-3ter Ils définissent les conditions d’engagement de ce personnel en tenant compte du
-
-marché de l’emploi. Ils impliquent les associations du personnel représentant les
-employés visés à l’al. 3bis, let. b, c et d, dans la définition des conditions d’engagement de ces catégories de personnel.24
-4 L’Institut fédéral des hautes études en formation professionnelle peut soumettre le
-
-personnel suivant au code des obligations:
-a.
-
-doctorants à des postes de promotion scientifique;
-
-b.
-
-post-doctorants à des postes financés par des fonds de tiers.25
-
-Art. 6
-
-Contrats de durée déterminée
-(art. 9 LPers)26
-
-1 L’art. 9 LPers sur les contrats de durée déterminée ne vaut pas pour27:
-
-a.
-
-21
-22
-23
-24
-25
-26
-27
-
-les assistants et les maîtres-assistants des EPF ni pour les autres employés
-des EPF exerçant des fonctions similaires;
-
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 24 oct. 2012 relative à la loi sur
-l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 24 oct. 2012 relative à la loi sur
-l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
-Introduit par le ch. I de l’O du 18 déc. 2002 (RO 2003 240). Nouvelle teneur selon le ch. I
-de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2209).
-Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 2209).
-Nouvelle teneur selon le ch. II de l’O du 27 janv. 2016, en vigueur depuis le
-1er mars 2016 (RO 2016 575).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-
-5
-
-172.220.11
-
-Conseil fédéral et administration fédérale
-
-abis.28 les assistants de l’Académie militaire (ACAMIL) à l’EPF de Zurich; le
-contrat de durée déterminée peut être prolongé pour une durée maximale de
-cinq ans;
-b.
-
-les employés engagés dans des projets d’enseignement ou de recherche et les
-personnes travaillant à des projets financés par des tiers;
-
-bbis.29 les employés engagés dans des projets dont le financement est de durée limitée;
-c.30 les membres du détachement d’exploration de l’armée: le contrat de durée
-déterminée peut être prolongé pour une durée maximale de dix ans;
-d.31 les militaires contractuels; le contrat de durée déterminée peut être prolongé
-pour une durée maximale de cinq ans;
-e.32 les militaires contractuels dans la fonction de sportif d’élite; le contrat de
-durée déterminée peut être prolongé pour une durée maximale de dix ans;
-f.33 le personnel affecté à la promotion de la paix, au renforcement des droits de
-l’homme, à l’aide humanitaire et à la formation de troupes étrangères à
-l’étranger; le contrat de durée déterminée peut être prolongé pour une durée
-maximale de dix ans;
-g.34 le reste du personnel des départements et de la Chancellerie fédérale affecté
-à l’étranger; le contrat de durée déterminée peut être prolongé pour une
-durée maximale de cinq ans.
-2 Les employeurs établissent une liste des contrats de travail relevant de l’al. 1. Ils
-rendent compte de ces contrats conformément à l’art. 4.
-
-Art. 7
-
-Salaire
-(art. 15, al. 2, LPers)
-
-1 Le salaire brut d’un employé à plein temps âgé de 18 ans qui ne peut justifier d’une
-
-formation professionnelle s’élève à 38 000 francs par an au minimum.
-2 Les employeurs peuvent réduire ce montant:
-
-a.
-28
-
-29
-30
-31
-32
-33
-34
-
-6
-
-de 20 % au maximum pour les employés de moins de 18 ans;
-Introduite par l’art. 15 al. 2 de l’O du 6 sept. 2017 concernant l’Académie militaire à
-l’EPF de Zurich et l’instruction des officiers de carrière, en vigueur depuis le 1er oct. 2017
-(RO 2017 4877).
-Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-Introduite par le ch. I de l’O du 18 juin 2010, en vigueur depuis le 1er août 2010
-(RO 2010 2819).
-Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-Introduite par le ch. I de l’O du 1er mai 2013 (RO 2013 1511). Nouvelle teneur selon le
-ch. I de l’O du 24 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4007).
-
-172.220.11
-
-O-cadre LPers
-
-b.
-
-de 50 % au maximum pour les employés qui sont formés par la Confédération, pendant la durée de cette formation.
-
-Art. 835
-
-Vacances
-(art. 17a LPers)
-
-La durée de vacances minimale est régie par les art. 329 ss du code des obligations36.
-Art. 937
-
-Congé parental38
-(art. 17a, al. 4 LPers)
-
-1 A la naissance de son enfant, l’employée bénéficie d’un congé payé ou partielle-
-
-ment payé de:
-a.
-
-98 jours au minimum si elle ne peut justifier d’une année de service le jour
-de l’accouchement;
-
-b.
-
-quatre mois au minimum si elle justifie de plus d’une année de service.
-
-2 Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour
-
-perte de gain39 ou des lois cantonales sont réservées.
-3 A la naissance d’un enfant, un congé payé de cinq jours de travail au minimum est
-accordé au père.40
-4 S’il est absent parce qu’il accueille de jeunes enfants dont il assure l’entretien et
-
-l’éducation en vue d’une adoption ultérieure, l’employé bénéficie d’un congé payé
-de cinq jours de travail au minimum.41
-Art. 1042
-
-Allocations familiales et allocations complémentaires
-(art. 31, al. 1, LPers)
-
-1 L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars
-
-2006 sur les allocations familiales (LAFam)43.
-2 Si l’allocation familiale est inférieure au montant correspondant indiqué à l’al. 3,
-
-l’employeur verse à l’employé des allocations complémentaires conformément aux
-35
-36
-37
-
-38
-39
-40
-41
-42
-43
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-RS 220
-Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation
-de maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le
-1er juil. 2005 (RO 2005 2479).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-RS 834.1
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 31 oct. 2007 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
-RS 836.2
-
-7
-
-172.220.11
-
-Conseil fédéral et administration fédérale
-
-dispositions d’exécution de la Lpers. La LAFam est applicable par analogie aux
-allocations complémentaires.
-3 L’allocation familiale et les allocations complémentaires correspondent ensemble à
-
-un montant annuel minimal de:
-a.
-
-3800 francs pour le premier enfant donnant droit aux allocations;
-
-b.
-
-2400 francs pour tout enfant supplémentaire donnant droit aux allocations;
-
-c.
-
-3000 francs pour tout enfant supplémentaire donnant droit aux allocations
-qui a atteint l’âge de 16 ans et qui suit une formation.
-
-4 Le droit aux allocations complémentaires s’éteint en même temps que le droit à
-
-l’allocation familiale.
-Art. 11
-
-Entrée en vigueur
-(art. 42 LPers)
-
-La présente ordonnance entre en vigueur le 1er janvier 2001.
-
-8
+[^1]: RS 172.220.1
+[^2]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 2 mai 2007 sur l’organe paritaire de la caisse de prévoyance de la Confédération, en vigueur depuis le 1er mai 2007 (RO 2007 2235).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^4]: Date de l’entrée en vigueur: pour les CFF: 1er janv. 2001 (art. 1, al. 1 de l’O du 20 déc. 2000; RO 2001 917); pour l’administration fédérale, les unités administratives décentralisées, les commissions fédérales de recours et d’arbitrage, le TF et les Services du Parlement: 1er janv. 2002 (art. 1, al. 1 de l’O du 3 juil. 2001; RO 2001 2197). pour la Poste: 1er janv. 2002 (art. 1, al. 1 de l’O du 21 nov. 2001; RO 2001 3292).
+[^5]: Nouvelle teneur selon le ch. II de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 575).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4289).
+[^7]: Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1511).
+[^8]: Introduit par l’annexe ch. 2 de l’O du 14 sept. 2005 sur l’IFFP (RO 2005 4607). Nouvelle teneur selon l’annexe ch. 3 de l’O du 2 mai 2007 sur l’organe paritaire de la caisse de prévoyance de la Confédération, en vigueur depuis le 1er mai 2007 (RO 2007 2235).
+[^9]: Introduit par l’annexe ch. 3 de l’O du 2 mai 2007 sur l’organe paritaire de la caisse de prévoyance de la Confédération, en vigueur depuis le 1er mai 2007 (RO 2007 2235).
+[^10]: Introduit par l’annexe ch. 3 de l’O du 2 mai 2007 sur l’organe paritaire de la caisse de prévoyance de la Confédération, en vigueur depuis le 1er mai 2007 (RO 2007 2235).
+[^11]: Introduit par l’annexe ch. 3 de l’O du 2 mai 2007 sur l’organe paritaire de la caisse de prévoyance de la Confédération (RO 2007 2235). Abrogé par le ch. II de l’O du 27 janv. 2016, avec effet au 1er mars 2016 (RO 2016 575).
+[^12]: Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4289).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^14]: Introduit par le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5099).
+[^15]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 oct. 2012 relative à la loi sur l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
+[^16]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^17]: Abrogée par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1511).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^19]: RS 220
+[^20]: Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1511).
+[^21]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 oct. 2012 relative à la loi sur l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
+[^22]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 oct. 2012 relative à la loi sur l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
+[^23]: Introduit par le ch. I de l’O du 18 déc. 2002 (RO 2003 240). Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2209).
+[^24]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2209).
+[^25]: Nouvelle teneur selon le ch. II de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 575).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^28]: Introduite par l’art. 15 al. 2 de l’O du 6 sept. 2017 concernant l’Académie militaire à l’EPF de Zurich et l’instruction des officiers de carrière, en vigueur depuis le 1er oct. 2017 (RO 2017 4877).
+[^29]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^30]: Introduite par le ch. I de l’O du 18 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 2819).
+[^31]: Introduite par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5393).
+[^32]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^33]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^34]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^35]: Introduite par le ch. I de l’O du 1er mai 2013 (RO 2013 1511). Nouvelle teneur selon le ch. I de l’O du 24 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4007).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^37]: RS 220
+[^38]: Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation de maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le 1er juil. 2005 (RO 2005 2479).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^40]: RS 834.1
+[^41]: Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^42]: Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^43]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 31 oct. 2007 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
+[^44]: RS 836.2
+[^45]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5393).
