@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AI"
 number: "442.000"
-title: "Gesetz über die Errichtung einer Stiftung „Pro Innerrhoden“"
+title: "Gesetz über die Errichtung einer Stiftung «Pro Innerrhoden»"
 lang: "de"
-version: "2006-04-30"
-source: "https://ai.clex.ch/api/de/texts_of_law/442.000/versions/1495/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/442.000/versions/2106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/730"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Errichtung einer Stiftung «Pro Innerrhoden»
 
-vom 25.04.1971 (Stand 30.04.2006)
+vom 25.04.1971 (Stand 01.01.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### Art. 3 \* Mittel
 
-<sup>1</sup> Der Stiftung wird ein Anfangsvermögen von Fr. 100'000.-- aus dem Landsäckel zugewendet. Alljährlich werden ihr 3/5 des kantonalen Anteils am Ertrag der Interkantonalen Landeslotterie zugewiesen. Weitere Zuwendungen erfolgen durch Beschluss des Grossen Rates und durch Spenden Dritter.
+<sup>1</sup> Der Stiftung wird ein Anfangsvermögen von Fr. 100'000.-- aus dem Landsäckel zugewendet. Alljährlich werden ihr 48% des kantonalen Anteils am Ertrag aus Grossspielen zugewiesen. Weitere Zuwendungen erfolgen durch Beschluss des Grossen Rates und durch Spenden Dritter. \*
 
 ###### Art. 4 \* Beteiligung Dritter
 
@@ -100,6 +100,7 @@ cGS -
 | 30.04.2006 | 30.04.2006 | Art. 6 Abs. 3 | geändert | - |
 | 30.04.2006 | 30.04.2006 | Art. 8 | aufgehoben | - |
 | 30.04.2006 | 30.04.2006 | Art. 9 | geändert | - |
+| 23.08.2020 | 01.01.2021 | Art. 3 Abs. 1 | geändert | 2020-50 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -112,6 +113,7 @@ cGS -
 | Art. 2 Abs. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
 | Art. 3 | 26.04.1992 | 26.04.1992 | geändert | - |
 | Art. 3 | 25.04.1999 | 25.04.1999 | geändert | - |
+| Art. 3 Abs. 1 | 23.08.2020 | 01.01.2021 | geändert | 2020-50 |
 | Art. 4 | 25.04.1999 | 25.04.1999 | geändert | - |
 | Art. 5 | 25.04.1999 | 25.04.1999 | eingefügt | - |
 | Art. 5 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
