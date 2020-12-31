@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/184512/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/201895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 836.11
 
 Verordnung des Regierungsrates zum Gesetz über die
-Familienzulagen
-vom 11. November 2008 (Stand 1. Januar 2019)
+Familienzulagen * (TG FamZV)
+vom 11. November 2008 (Stand 1. Januar 2021)
 
 § 1
 Pflichten des Arbeitgebers
@@ -45,7 +45,7 @@ Verwendung von Liquidationsüberschüssen
 
 836.11
 
-Familienzulagen - RRV
+TG FamZV
 
 Die Verjährungsfrist muss nicht abgewartet werden, wenn eine ausreichende Sicherheit besteht, insbesondere wenn eine andere Familienausgleichskasse die Deckung von nachträglich geltend gemachten Familienzulagen garantiert.
 3
@@ -59,81 +59,90 @@ Statistik
 bei den zugelassenen Familienausgleichskassen sowie deren Prüfung und Weiterleitung an das Bundesamt für Sozialversicherungen zuständig.
 § 7
 Beiträge an die kantonale Familienausgleichskasse
-1 Die Beiträge der Selbständigerwerbenden, der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber an die kantonale Familienausgleichskasse betragen 1,8 % des AHV-pflichtigen Einkommens. *
+1 Die Beiträge der Selbständigerwerbenden, der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber an die kantonale Familienausgleichskasse betragen 1.5 % des AHV-pflichtigen Einkommens. *
 1bis Die Beiträge der Selbständigerwerbenden einerseits und die Beiträge der Arbeitgeber und der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger
 Arbeitgeber andererseits sind separat auszuweisen. *
 2 Die Verwaltungskosten sind im Beitragssatz enthalten und separat auszuweisen.
 § 7a *
 Finanzierung der Familienzulagen für Nichterwerbstätige
-1 Nichterwerbstätige haben einen Anteil von 42 % ihrer AHV-Beiträge zu leisten,
-sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Altersund Hinterlassenenversicherung1) übersteigen.
+1 Nichterwerbstätige haben einen Anteil von 34 % ihrer AHV-Beiträge zu leisten,
+sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Altersund Hinterlassenenversicherung1) übersteigen. *
 § 8
 Vergütung
 1 Der Kanton vergütet der kantonalen Familienausgleichskasse monatlich die an
 Nichterwerbstätige ausgerichteten Familienzulagen, soweit sie nicht durch deren
 Beiträge abgedeckt sind.
-§ 9
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates zum Gesetz über die Kinder- und Ausbildungszulagen vom 16. Dezember 1986 wird aufgehoben.
+§ 9–10 * …
+
 1)
 
 2
 
 SR 831.10
 
-Familienzulagen - RRV
-
-§ 10
-
 836.11
 
-Inkrafttreten
-
-Diese Verordnung sowie das Gesetz über die Familienzulagen vom 10. September
-2008 treten unter Vorbehalt des unbenützten Ablaufs der Referendumsfrist auf den
-1. Januar 2009 in Kraft.
-1
-
-3
-
-836.11
-
-Familienzulagen - RRV
+TG FamZV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
+§ 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1bis
 § 7a
-
-4
+§ 7a Abs. 1
+§9
+§ 10
 
 Beschluss
 11.11.2008
+19.05.2020
 03.05.2011
 18.12.2012
+19.05.2020
 18.12.2012
 10.04.2018
+19.05.2020
+19.05.2020
+19.05.2020
 
 Inkrafttreten
 01.01.2009
+01.01.2021
 01.01.2012
 01.01.2013
+01.01.2021
 01.01.2013
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
 
 Amtsblatt
 ABl. 47/2008
+22/2020
 18/2011
 51/2012
+22/2020
 51/2012
 15/2018
+22/2020
+22/2020
+22/2020
+
+3
