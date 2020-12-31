@@ -4,863 +4,397 @@ sr: "412.101.222.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/710"
 title: "Ordinanza della SEFRI del 27 luglio 2016 sulla formazione professionale di base Costruttrice di plastici architettonici AFC/Costruttore di plastici architettonici AFC"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-710-20180101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2016-710-20210101-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza della SEFRI
-sulla formazione professionale di base
-
 412.101.222.29
 
-Costruttrice di plastici architettonici AFC/Costruttore di plastici
-architettonici AFC
-del 27 luglio 2016 (Stato 1° gennaio 2018)
+Ordinanza della SEFRI <br>sulla formazione professionale di base
 
-54603
+Costruttrice di plastici architettonici AFC / Costruttore di plastici architettonici AFC
 
-Costruttrice di plastici architettonici AFC/
-Costruttore di plastici architettonici AFC
-Architekturmodellbauerin EFZ/Architekturmodellbauer EFZ
-Maquettiste d’architecture CFC
+del 27 luglio 2016 (Stato 1° gennaio 2021)
+
+| 54603 | Costruttrice di plastici architettonici AFC / <br>Costruttore di plastici architettonici AFC<br>Architekturmodellbauerin EFZ / Architekturmodellbauer EFZ Maquettiste d’architecture CFC |
+|---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
-visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
-professionale (OFPr);
-visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
-dei giovani lavoratori (OLL 5),
-ordina:4
 
-Sezione 1: Oggetto e durata
-Art. 1
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-Profilo professionale
+ordina:*[^4]*
 
-I costruttori di plastici architettonici di livello AFC svolgono, in particolare, le
-seguenti attività e si contraddistinguono per le seguenti conoscenze, capacità e
-comportamenti:
-a.
+# Sezione 1: Oggetto e durata
 
-si occupano della progettazione e della costruzione di plastici architettonici.
-In particolare redigono le offerte dei modelli da realizzare, pianificano le varie fasi di lavoro e progettano e realizzano campioni a scopo di presentazione, formazione e vendita. Visualizzano progetti in tre dimensioni fornendo
-così un importante contributo alla pianificazione e alla comunicazione del
-design e dei progetti architettonici;
+###### Art. 1 Profilo professionale
 
-b.
+I costruttori di plastici architettonici di livello AFC svolgono, in particolare, le seguenti attività e si contraddistinguono per le seguenti conoscenze, capacità e comportamenti:
 
-si distinguono per la loro competenza creativa e la capacità di rappresentazione spaziale. Dispongono di buone doti tecniche, si interessano di informa-
+- a. si occupano della progettazione e della costruzione di plastici architettonici. In particolare redigono le offerte dei modelli da realizzare, pianificano le varie fasi di lavoro e progettano e realizzano campioni a scopo di presentazione, formazione e vendita. Visualizzano progetti in tre dimensioni fornendo così un importante contributo alla pianificazione e alla comunicazione del design e dei progetti architettonici;
+- b. si distinguono per la loro competenza creativa e la capacità di rappresentazione spaziale. Dispongono di buone doti tecniche, si interessano di informatica e lavorano in autonomia. Operano con precisione, garantendo così lavori e processi produttivi di alta qualità;
+- c. sanno risolvere problemi e svolgere compiti con un approccio globale e un impiego efficiente delle risorse. Nel farlo adottano misure adeguate, rispettando i principi di sicurezza sul lavoro, protezione della salute, protezione dell’ambiente e sfruttamento efficiente dell’energia.
 
-RU 2016 4241
-1
-RS 412.10
-2
-RS 412.101
-3
-RS 822.115
-4
-Nuovo testo giusta il n. I 170 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
-pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+###### Art. 2 Durata e inizio
 
-1
+<sup>1</sup> La formazione professionale di base dura quattro anni.
 
-412.101.222.29
+<sup>2</sup> L’inizio della formazione professionale di base segue il calendario della relativa scuola professionale.
 
-Istruzione professionale
+# Sezione 2: Obiettivi ed esigenze
 
-tica e lavorano in autonomia. Operano con precisione, garantendo così lavori
-e processi produttivi di alta qualità;
-c.
+###### Art. 3 Principi
 
-Art. 2
+<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative raggruppate nei relativi campi.
 
-sanno risolvere problemi e svolgere compiti con un approccio globale e un
-impiego efficiente delle risorse. Nel farlo adottano misure adeguate, rispettando i principi di sicurezza sul lavoro, protezione della salute, protezione
-dell’ambiente e sfruttamento efficiente dell’energia.
-Durata e inizio
+<sup>2</sup> Le competenze operative comprendono competenze professionali, metodologiche, sociali e personali.
 
-1 La formazione professionale di base dura quattro anni.
-2 L’inizio della formazione professionale di base segue il calendario della relativa
+<sup>3</sup> Tutti i luoghi di formazione collaborano allo sviluppo delle competenze operative. Essi coordinano i contenuti della formazione e delle procedure di qualificazione.
 
-scuola professionale.
+###### Art. 4 Competenze operative
 
-Sezione 2: Obiettivi ed esigenze
-Art. 3
+La formazione prevede, nei seguenti campi di competenze operative, le competenze operative qui elencate:
 
-Principi
+- a.
+  gestione degli incarichi e organizzazione dei lavori:
+  - 1. esaminare gli incarichi e redigere le offerte,
+  - 2. preparare e organizzare i lavori;
+- b.
+  disegno e realizzazione di plastici architettonici:
+  - 1. lavorare e trasformare materiali,
+  - 2. sviluppare e costruire componenti,
+  - 3. realizzare modelli complessi,
+  - 4. garantire la sicurezza sul lavoro e la protezione della salute,
+  - 5. garantire la protezione dell’ambiente,
+  - 6. tenere in buono stato attrezzi, impianti e apparecchiature.
 
-1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
+# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-sotto forma di competenze operative raggruppate nei relativi campi.
-2 Le competenze operative comprendono competenze professionali, metodologiche,
+###### Art. 5[^5]
 
-sociali e personali.
-3 Tutti i luoghi di formazione collaborano allo sviluppo delle competenze operative.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-Essi coordinano i contenuti della formazione e delle procedure di qualificazione.
-Art. 4
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-Competenze operative
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-La formazione prevede, nei seguenti campi di competenze operative, le competenze
-operative qui elencate:
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-2
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
-a.
+# Sezione 4: Durata della formazione in ciascun luogo di formazione e lingua d’insegnamento
 
-gestione degli incarichi e organizzazione dei lavori:
-1. esaminare gli incarichi e redigere le offerte,
-2. preparare e organizzare i lavori;
+###### Art. 6 Formazione professionale pratica in azienda e in luoghi di formazione equivalenti
 
-b.
+La formazione professionale pratica in azienda comprende in media quattro giornate alla settimana per tutta la durata della formazione professionale di base.
 
-disegno e realizzazione di plastici architettonici:
-1. lavorare e trasformare materiali,
-2. sviluppare e costruire componenti,
-3. realizzare modelli complessi,
-4. garantire la sicurezza sul lavoro e la protezione della salute,
-5. garantire la protezione dell’ambiente,
-6. tenere in buono stato attrezzi, impianti e apparecchiature.
+###### Art. 7 Scuola professionale
 
-412.101.222.29
-Formazione professionale di base Costruttrice di plastici
-architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
+<sup>1</sup> L’insegnamento obbligatorio presso la scuola professionale comprende 1440 lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
 
-Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
-Art. 55
-1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
+| Insegnamento | 1° anno | 2° anno | 3° anno | 4° anno | Totale |
+|---|---|---|---|---|---|
+| a. Conoscenze professionali |  |  |  |  |  |
+| – gestione degli incarichi e organizzazione dei lavori | 120 | 120 | 80 | 80 | 400 |
+| – disegno e realizzazione di plastici architettonici | 80 | 80 | 120 | 120 | 400 |
+| Totale | 200 | 200 | 200 | 200 | 800 |
+| b. Cultura generale | 120 | 120 | 120 | 120 | 480 |
+| c. Educazione fisica | 40 | 40 | 40 | 40 | 160 |
+| Totale delle lezioni | 360 | 360 | 360 | 360 | 1440 |
 
-in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
-e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
-comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
-2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
+<sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-considerate nelle procedure di qualificazione.
-3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
-economici.
-4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
+<sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
-capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
-con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
-5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
+<sup>5</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
 
-persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
-pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
-formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
-lavoro e la protezione della salute.
+<sup>6</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-Sezione 4:
-Durata della formazione in ciascun luogo di formazione e lingua
-d’insegnamento
-Art. 6
+###### Art. 8 Corsi interaziendali
 
-Formazione professionale pratica in azienda e in luoghi
-di formazione equivalenti
+<sup>1</sup> I corsi interaziendali comprendono 29 giornate di otto ore.
 
-La formazione professionale pratica in azienda comprende in media quattro giornate
-alla settimana per tutta la durata della formazione professionale di base.
-Art. 7
+<sup>2</sup>
 
-Scuola professionale
+Le giornate e i contenuti sono ripartiti in cinque corsi come segue:
 
-1 L’insegnamento
+- a.
+  il corso I (macchine) si tiene nel 1° anno di formazione, comprende 12 giornate e verte sulle seguenti competenze operative:
+  - 1. preparare e organizzare i lavori,
+  - 2. lavorare e trasformare materiali,
+  - 3. garantire la sicurezza sul lavoro e la protezione della salute,
+  - 4. tenere in buono stato attrezzi, impianti e apparecchiature;
+- b.
+  il corso II (tecnica di fusione) si tiene nel 2° anno di formazione, comprende tre giornate e verte sulle seguenti competenze operative:
+  - 1. preparare e organizzare i lavori,
+  - 2. lavorare e trasformare materiali,
+  - 3. garantire la sicurezza sul lavoro e la protezione della salute,
+  - 4. garantire la protezione dell’ambiente;
+- c.
+  il corso III (sostanze coloranti) si tiene nel 2° anno di formazione, comprende due giornate e verte sulle seguenti competenze operative:
+  - 1. preparare e organizzare i lavori,
+  - 2. lavorare e trasformare materiali,
+  - 3. sviluppare e costruire componenti,
+  - 4. garantire la sicurezza sul lavoro e la protezione della salute,
+  - 5. garantire la protezione dell’ambiente;
+- d.
+  il corso IV (CAD/2D) si tiene nel 2° anno di formazione, comprende quattro giornate e verte sulle seguenti competenze operative:
+  - 1. esaminare gli incarichi e redigere le offerte,
+  - 2. preparare e organizzare i lavori;
+- e.
+  il corso V (CAD/3D) si tiene nel 3° anno di formazione, comprende otto giornate e verte sulle seguenti competenze operative:
+  - 1. esaminare gli incarichi e redigere le offerte,
+  - 2. preparare e organizzare i lavori,
+  - 3. lavorare e trasformare materiali.
 
-obbligatorio presso la scuola professionale comprende 1440
-lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
+<sup>3</sup> Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
 
-5
+# Sezione 5: Piano di formazione
 
-Nuovo testo giusta il n. II 170 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
-pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+###### Art. 9
 
-3
+<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione, emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
-412.101.222.29
+<sup>2</sup>
 
-Istruzione professionale
+Il piano di formazione:
 
-Insegnamento
+- a.
+  contiene il profilo di qualificazione, che comprende:
+  - 1. il profilo professionale,
+  - 2. la tabella delle competenze operative e dei relativi campi,
+  - 3. il livello richiesto per la professione;
+- b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-1° anno
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^7]
 
-2° anno
+# Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
 
-3° anno
+###### Art. 10 Requisiti professionali minimi richiesti ai formatori
 
-4° anno
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
 
-Totale
+- a. attestato federale di capacità di costruttore di plastici architettonici AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- b. attestato federale di capacità di costruttore di plastici architettonici qualificato e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- c. attestato federale di capacità con le necessarie conoscenze professionali nel campo di attività del costruttore di plastici architettonici AFC e almeno cinque anni di esperienza professionale nel campo d’insegnamento;
+- d. diploma di una scuola universitaria professionale in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
 
-120
+###### Art. 11 Numero massimo di persone in formazione in azienda
 
-120
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
-80
+<sup>2</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
 
-80
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.
 
-400
+<sup>4</sup> Nelle aziende che possono impiegare solo una persona in formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
 
-80
+<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-80
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni
 
-120
+###### Art. 12 Documentazione dell’apprendimento
 
-120
+<sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
-400
+<sup>2</sup> Il formatore controlla e firma la documentazione dell’apprendimento almeno una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
 
-Totale
+###### Art. 13 Rapporto di formazione
 
-200
+<sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
-200
+<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le misure e le decisioni adottate vengono messe per iscritto.
 
-200
+<sup>3</sup> Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concordate e ne riporta l’esito nel successivo rapporto di formazione.
 
-200
+<sup>4</sup> Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-800
+###### Art. 14 Documentazione delle prestazioni nella scuola professionale
 
-b. Cultura generale
-c. Educazione fisica
+Le scuole professionali documentano le prestazioni delle persone in formazione nei campi di competenze operative in cui è svolto l’insegnamento e nella cultura generale e consegnano alle persone in formazione una pagella alla fine di ogni semestre.
 
-120
-40
+# Sezione 8: Procedure di qualificazione
 
-120
-40
-
-120
-40
-
-120
-40
-
-480
-160
-
-Totale delle lezioni
-
-360
-
-360
-
-360
-
-360
-
-1440
-
-a. Conoscenze professionali
-– gestione degli incarichi e organizzazione dei lavori
-– disegno e realizzazione di plastici architettonici
-
-2 D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro compe-
-
-tenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di
-formazione in un campo di competenze operative.
-3 Per
-
-gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
-27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
-4 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
-
-la scuola professionale.
-5 È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra
-
-lingua nazionale o in inglese.
-6 I Cantoni possono autorizzare altre lingue d’insegnamento.
-
-Art. 8
-
-Corsi interaziendali
-
-1 I corsi interaziendali comprendono 29 giornate di otto ore.
-2 Le giornate e i contenuti sono ripartiti in cinque corsi come segue:
-
-6
-
-4
-
-a.
-
-il corso I (macchine) si tiene nel 1° anno di formazione, comprende 12 giornate e verte sulle seguenti competenze operative:
-1. preparare e organizzare i lavori,
-2. lavorare e trasformare materiali,
-3. garantire la sicurezza sul lavoro e la protezione della salute,
-4. tenere in buono stato attrezzi, impianti e apparecchiature;
-
-b.
-
-il corso II (tecnica di fusione) si tiene nel 2° anno di formazione, comprende
-tre giornate e verte sulle seguenti competenze operative:
-1. preparare e organizzare i lavori,
-2. lavorare e trasformare materiali,
-3. garantire la sicurezza sul lavoro e la protezione della salute,
-4. garantire la protezione dell’ambiente;
-
-RS 412.101.241
-
-412.101.222.29
-Formazione professionale di base Costruttrice di plastici
-architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
-c.
-
-il corso III (sostanze coloranti) si tiene nel 2° anno di formazione, comprende due giornate e verte sulle seguenti competenze operative:
-1. preparare e organizzare i lavori,
-2. lavorare e trasformare materiali,
-3. sviluppare e costruire componenti,
-4. garantire la sicurezza sul lavoro e la protezione della salute,
-5. garantire la protezione dell’ambiente;
-
-d.
-
-il corso IV (CAD/2D) si tiene nel 2° anno di formazione, comprende quattro
-giornate e verte sulle seguenti competenze operative:
-1. esaminare gli incarichi e redigere le offerte,
-2. preparare e organizzare i lavori;
-
-e.
-
-il corso V (CAD/3D) si tiene nel 3° anno di formazione, comprende otto
-giornate e verte sulle seguenti competenze operative:
-1. esaminare gli incarichi e redigere le offerte,
-2. preparare e organizzare i lavori,
-3. lavorare e trasformare materiali.
-
-3 Nell’ultimo semestre della formazione professionale di base non si svolgono corsi
-
-interaziendali.
-
-Sezione 5: Piano di formazione
-Art. 9
-1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
-
-di formazione, emanato dalla competente organizzazione del mondo del lavoro e
-approvato dalla SEFRI.
-2 Il piano di formazione:
-
-a.
-
-contiene il profilo di qualificazione, che comprende:
-1. il profilo professionale,
-2. la tabella delle competenze operative e dei relativi campi,
-3. il livello richiesto per la professione;
-
-b.
-
-riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina
-quali competenze operative vengono trasmesse e apprese in ciascun luogo di
-formazione.
-
-5
-
-412.101.222.29
-
-Istruzione professionale
-
-3 Al piano di formazione è allegato l’elenco degli strumenti per la promozione della
-
-qualità della formazione professionale di base con indicazione del centro di distribuzione.7
-
-Sezione 6:
-Requisiti minimi per i formatori e numero massimo di persone
-in formazione in azienda
-Art. 10
-
-Requisiti professionali minimi richiesti ai formatori
-
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
-OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
-a.
-
-attestato federale di capacità di costruttore di plastici architettonici AFC e
-almeno tre anni di esperienza professionale nel campo d’insegnamento;
-
-b.
-
-attestato federale di capacità di costruttore di plastici architettonici qualificato e almeno tre anni di esperienza professionale nel campo d’insegnamento;
-
-c.
-
-attestato federale di capacità con le necessarie conoscenze professionali nel
-campo di attività del costruttore di plastici architettonici AFC e almeno cinque anni di esperienza professionale nel campo d’insegnamento;
-
-d.
-
-diploma di una scuola universitaria professionale in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
-
-Art. 11
-
-Numero massimo di persone in formazione in azienda
-
-1 Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascu-
-
-no almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
-2 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
-
-occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
-formazione in più.
-3 È considerato specialista il titolare di un attestato federale di capacità o di una
-
-qualifica equivalente nel campo della persona in formazione.
-4 Nelle aziende che possono impiegare solo una persona in formazione una seconda
-
-persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
-5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
-
-massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
-
-7
-
-6
-
-Nuovo testo giusta il n. III 40 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
-pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-
-412.101.222.29
-Formazione professionale di base Costruttrice di plastici
-architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
-
-Sezione 7:
-Documentazione dell’apprendimento, rapporto di formazione e
-documentazione delle prestazioni
-Art. 12
-
-Documentazione dell’apprendimento
-
-1 Nel corso della formazione professionale pratica la persona in formazione tiene
-
-una documentazione dell’apprendimento in cui annota regolarmente i principali
-lavori eseguiti in relazione alle competenze operative da acquisire.
-2 Il formatore controlla e firma la documentazione dell’apprendimento almeno una
-
-volta al semestre. La discute con la persona in formazione almeno una volta al
-semestre.
-Art. 13
-
-Rapporto di formazione
-
-1 Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto
-
-dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione
-professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei
-corsi interaziendali. Discute il rapporto con la persona in formazione.
-2 Se necessario, il formatore e la persona in formazione concordano misure per il
-
-raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le misure
-e le decisioni adottate vengono messe per iscritto.
-3 Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concorda-
-
-te e ne riporta l’esito nel successivo rapporto di formazione.
-4 Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della forma-
-
-zione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
-Art. 14
-
-Documentazione delle prestazioni nella scuola professionale
-
-Le scuole professionali documentano le prestazioni delle persone in formazione nei
-campi di competenze operative in cui è svolto l’insegnamento e nella cultura generale e consegnano alle persone in formazione una pagella alla fine di ogni semestre.
-
-Sezione 8:8 Procedure di qualificazione
-Art. 15
-
-Ammissione
+###### Art. 15 Ammissione
 
 È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
 
-8
+- a. secondo le disposizioni della presente ordinanza,
+- b. in un istituto di formazione riconosciuto dal Cantone, o
+- c.
+  al di fuori di un ciclo di formazione regolamentato, se:
+  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
+  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo del costruttore di plastici architettonici AFC, e
+  - 3. rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
-a.
+###### Art. 16 Oggetto
 
-secondo le disposizioni della presente ordinanza,
+Nelle procedure di qualificazione occorre dimostrare di aver acquisito le competenze operative di cui all’articolo 4.
 
-b.
+###### Art. 17 Durata e svolgimento della procedura di qualificazione con esame finale
 
-in un istituto di formazione riconosciuto dal Cantone, o
+<sup>1</sup>
 
-Entra in vigore il 1° gen. 2021.
+Nella procedura di qualificazione con esame finale vengono esaminate, nel modo indicato, le competenze operative dei seguenti campi di qualificazione:
 
-7
+- a.
+  «lavoro pratico». L’autorità cantonale competente decide in quale delle seguenti forme deve essere svolto il lavoro:
+  - 1. sotto forma di lavoro pratico prestabilito (LPP) della durata di 32 ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali. Il campo di qualificazione comprende i campi di competenze operative sottoelencati con le seguenti ponderazioni:
 
-412.101.222.29
-c.
+| Voce | Campi di competenze operative | Ponderazione |
+|---|---|---|
+| 1 | Gestione degli incarichi e organizzazione dei lavori | 30 % |
+| 2 | Disegno e realizzazione di plastici architettonici | 70 % |
 
-Istruzione professionale
+- 2. sotto forma di lavoro pratico individuale (LPI) della durata di 40–120 ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali. Il campo di qualificazione include tutti i campi di competenze operative e comprende le voci sottoelencate con le seguenti ponderazioni:
 
-al di fuori di un ciclo di formazione regolamentato, se:
-1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
-2. di tale esperienza professionale ha svolto almeno tre anni nel campo del
-costruttore di plastici architettonici AFC, e
-3. rende verosimile il possesso dei requisiti per la rispettiva procedura di
-qualificazione.
+| Voce | Campi di competenze operative | Ponderazione |
+|---|---|---|
+| 1 | Svolgimento e risultato del lavoro | 60 % |
+| 2 | Documentazione | 10 % |
+| 3 | Presentazione | 10 % |
+| 4 | Colloquio professionale | 20 % |
 
-Art. 16
+- b. «conoscenze professionali», della durata di quattro ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. Il campo di qualificazione «conoscenze professionali» comprende i campi di competenze operative sottoelencati, valutati tramite un esame scritto della durata sotto indicata con la seguente ponderazione:
 
-Oggetto
+| Voce | Campi di competenze operative | Durata | Ponderazione |
+|---|---|---|---|
+| 1 | Gestione degli incarichi e organizzazione dei lavori | 90 min. | 35 % |
+| 2 | Disegno e realizzazione di plastici architettonici | 150 min. | 65 % |
 
-Nelle procedure di qualificazione occorre dimostrare di aver acquisito le competenze
-operative di cui all’articolo 4.
-Art. 17
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-Durata e svolgimento della procedura di qualificazione
-con esame finale
+<sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
-1 Nella procedura di qualificazione con esame finale vengono esaminate, nel modo
-indicato, le competenze operative dei seguenti campi di qualificazione:
+###### Art. 18 Superamento, calcolo e ponderazione delle note
 
-a.
+<sup>1</sup>
 
-«lavoro pratico». L’autorità cantonale competente decide in quale delle seguenti forme deve essere svolto il lavoro:
-1. sotto forma di lavoro pratico prestabilito (LPP) della durata di 32 ore.
-L’esame per questo campo di qualificazione ha luogo verso la fine della
-formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali. Il campo di qualificazione comprende i campi di competenze operative sottoelencati con le seguenti
-ponderazioni:
+La procedura di qualificazione con esame finale è superata se:
 
-2.
+- a. per il campo di qualificazione «lavoro pratico» viene attribuito almeno il 4; e
+- b. la nota complessiva raggiunge almeno il 4.
 
-8
+<sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, della somma delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento professionale.
 
-Voce
+<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle otto note delle pagelle semestrali relative all’insegnamento delle conoscenze professionali.
 
-Campi di competenze operative
+<sup>4</sup>
 
-Ponderazione
+Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
 
-1
-2
+- a. lavoro pratico: 50 per cento;
+- b. conoscenze professionali: 15 per cento;
+- c. cultura generale: 20 per cento;
+- d. nota relativa all’insegnamento professionale: 15 per cento.
 
-Gestione degli incarichi e organizzazione dei lavori
-Disegno e realizzazione di plastici architettonici
+###### Art. 19 Ripetizioni
 
-30 %
-70 %
+<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr.
 
-sotto forma di lavoro pratico individuale (LPI) della durata di 40–120
-ore. L’esame per questo campo di qualificazione ha luogo verso la fine
-della formazione professionale di base. La persona in formazione deve
-dimostrare di essere in grado di svolgere le attività richieste in modo
-professionalmente corretto e adeguato alle necessità e alla situazione.
-È ammessa come ausilio la consultazione della documentazione
-dell’apprendimento e dei corsi interaziendali. Il campo di qualificazione
-include tutti i campi di competenze operative e comprende le voci sottoelencate con le seguenti ponderazioni:
-Voce
+<sup>2</sup> Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente.
 
-Campi di competenze operative
+<sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento professionale, resta valida la nota relativa all’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota relativa all’insegnamento professionale fanno stato solo le nuove note.
 
-Ponderazione
+###### Art. 20 Caso particolare
 
-1
-2
-3
+<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza viene meno la nota relativa all’insegnamento professionale.
 
-Svolgimento e risultato del lavoro
-Documentazione
-Presentazione
+<sup>2</sup>
 
-60 %
-10 %
-10 %
+Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
 
-412.101.222.29
-Formazione professionale di base Costruttrice di plastici
-architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
+- a. lavoro pratico: 50 per cento;
+- b. conoscenze professionali: 30 per cento;
+- c. cultura generale: 20 per cento.
 
-b.
+# Sezione 9: Attestazioni e titolo
 
-c.
+###### Art. 21
 
-Voce
+<sup>1</sup> Chi ha superato la procedura di qualificazione consegue l’attestato federale di capacità (AFC).
 
-Campi di competenze operative
+<sup>2</sup> L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmente protetto di «costruttrice di plastici architettonici AFC» / «costruttore di plastici architettonici AFC».
 
-Ponderazione
+<sup>3</sup>
 
-4
+Se l’attestato federale di capacità è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
 
-Colloquio professionale
+- a. la nota complessiva;
+- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 20 capoverso 1, la nota relativa all’insegnamento professionale.
 
-20 %
+# Sezione 10: Sviluppo della qualità e organizzazione
 
-«conoscenze professionali», della durata di quattro ore. L’esame per questo
-campo di qualificazione ha luogo verso la fine della formazione professionale di base. Il campo di qualificazione «conoscenze professionali» comprende
-i campi di competenze operative sottoelencati, valutati tramite un esame
-scritto della durata sotto indicata con la seguente ponderazione:
-Voce
+###### Art. 22 Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei costruttori di plastici architettonici
 
-Campi di competenze operative
+<sup>1</sup>
 
-Durata
+La Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei costruttori di plastici architettonici è composta da:
 
-1
-2
+- a. 3–6 rappresentanti dell’Association Romande des Maquettistes Professionnels (ARMP) e del Verband Architekturmodellbau (VAM);
+- b. un rappresentante dei docenti di materie professionali;
+- c. almeno un rappresentante della Confederazione e uno dei Cantoni.
 
-Gestione degli incarichi e organizzazione dei lavori
-Disegno e realizzazione di plastici architettonici
+<sup>2</sup> Le regioni linguistiche sono adeguatamente rappresentate.
 
-90 min. 35 %
-150 min. 65 %
+<sup>3</sup> La Commissione si autocostituisce.
 
-Ponderazione
+<sup>4</sup>
 
-«cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
-della SEFRI del 27 aprile 20069 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Essa svolge in particolare i seguenti compiti:
 
-2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
+- a. verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
+- b. chiede alla competente organizzazione del mondo del lavoro di presentare alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
+- c. chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di formazione, qualora gli sviluppi osservati lo rendano necessario;
+- d. esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
+- e. esprime un parere riguardo agli strumenti per la promozione della qualità della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.
 
-d’esame.
-Art. 18
+###### Art. 23 Organizzazione e responsabili dei corsi interaziendali
 
-Superamento, calcolo e ponderazione delle note
+<sup>1</sup>
 
-1 La procedura di qualificazione con esame finale è superata se:
+Sono responsabili dei corsi interaziendali:
 
-a.
+- a. l’Association Romande des Maquettistes Professionnels (ARMP);
+- b. il Verband Architekturmodellbau (VAM).
+- [tab] <sup>2</sup> In collaborazione con le organizzazioni del mondo del lavoro competenti, i Cantoni possono delegare a un altro ente responsabile lo svolgimento dei corsi interaziendali, in particolare se non sono più garantiti la qualità o lo svolgimento degli stessi.
+- [tab] <sup>3</sup> I Cantoni disciplinano con l’ente responsabile l’organizzazione e lo svolgimento dei corsi interaziendali.
+- [tab] <sup>4</sup> Le autorità cantonali competenti hanno il diritto di accedere ai corsi in qualsiasi momento.
 
-per il campo di qualificazione «lavoro pratico» viene attribuito almeno il 4; e
+# Sezione 11: Disposizioni finali
 
-b.
+###### Art. 24 Abrogazione di altri atti normativi e revoca di un’approvazione
 
-la nota complessiva raggiunge almeno il 4.
+<sup>1</sup> Sono abrogati:
 
-2 La nota complessiva è data dalla media, arrotondata a un decimale, della somma
-delle note ponderate dei singoli campi di qualificazione dell’esame finale e della
-nota ponderata relativa all’insegnamento professionale.
-3 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
+a. il regolamento del 17 gennaio 1995[^9] concernente il tirocinio e l’esame finale di tirocinio – Costruttore di plastici architettonici / Costruttrice di plastici architettonici;
 
-punto o al mezzo punto della somma delle otto note delle pagelle semestrali relative
-all’insegnamento delle conoscenze professionali.
-4 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+- b. il programma d’insegnamento professionale del 17 gennaio 1995[^10] – Costruttore di plastici architettonici / Costruttrice di plastici architettonici.
 
-ponderazione:
+<sup>2</sup> È revocata l’approvazione del regolamento del 9 ottobre 2001 concernente i corsi d’introduzione per apprendisti costruttori di plastici architettonici.
 
-9
+###### Art. 25 Disposizioni transitorie
 
-a.
+<sup>1</sup> Le persone che hanno iniziato la formazione di costruttori di plastici architettonici prima del 1° gennaio 2017 la portano a termine in base al diritto anteriore.
 
-lavoro pratico: 50 per cento;
+<sup>2</sup> Chi ripete la procedura di qualificazione con esame finale per costruttori di plastici architettonici entro il 31 dicembre 2022 viene valutato, su richiesta, in base al diritto anteriore.
 
-b.
+###### Art. 26 Entrata in vigore
 
-conoscenze professionali: 15 per cento;
+<sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2017.
 
-c.
+<sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 15–21) entrano in vigore il 1° gennaio 2021.
 
-cultura generale: 20 per cento;
-
-d.
-
-nota relativa all’insegnamento professionale: 15 per cento.
-
-RS 412.101.241
-
-9
-
-412.101.222.29
-Art. 19
-
-Istruzione professionale
-
-Ripetizioni
-
-1 La
-
-ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
-OFPr.
-
-2 Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente.
-3 Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento
-
-professionale, resta valida la nota relativa all’insegnamento professionale conseguita
-in precedenza. Se si ripetono almeno due semestri di insegnamento professionale,
-per il calcolo della nota relativa all’insegnamento professionale fanno stato solo le
-nuove note.
-Art. 20
-
-Caso particolare
-
-1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
-
-regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza
-viene meno la nota relativa all’insegnamento professionale.
-2 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
-
-ponderazione:
-a.
-
-lavoro pratico: 50 per cento;
-
-b.
-
-conoscenze professionali: 30 per cento;
-
-c.
-
-cultura generale: 20 per cento.
-
-Sezione 9:10 Attestazioni e titolo
-Art. 21
-1 Chi ha superato la procedura di qualificazione consegue l’attestato federale di
-
-capacità (AFC).
-2 L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmen-
-
-te protetto di «costruttrice di plastici architettonici AFC»/«costruttore di plastici
-architettonici AFC».
-3 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualifi-
-
-cazione con esame finale, nel certificato delle note sono riportate:
-
-10
-
-10
-
-a.
-
-la nota complessiva;
-
-b.
-
-le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
-l’articolo 20 capoverso 1, la nota relativa all’insegnamento professionale.
-
-Entra in vigore il 1° gen. 2021.
-
-412.101.222.29
-Formazione professionale di base Costruttrice di plastici
-architettonici AFC/Costruttore di plastici architettonici AFC. O della SEFRI
-
-Sezione 10: Sviluppo della qualità e organizzazione
-Art. 22
-
-Commissione svizzera per lo sviluppo professionale e la qualità della
-formazione dei costruttori di plastici architettonici
-
-1 La Commissione svizzera per lo sviluppo professionale e la qualità della formazio-
-
-ne dei costruttori di plastici architettonici è composta da:
-a.
-
-3–6 rappresentanti dell’Association Romande des Maquettistes Professionnels (ARMP) e del Verband Architekturmodellbau (VAM);
-
-b.
-
-un rappresentante dei docenti di materie professionali;
-
-c.
-
-almeno un rappresentante della Confederazione e uno dei Cantoni.
-
-2 Le regioni linguistiche sono adeguatamente rappresentate.
-3 La Commissione si autocostituisce.
-4 Essa svolge in particolare i seguenti compiti:
-
-a.
-
-verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto
-di eventuali nuovi aspetti organizzativi della formazione professionale di base;
-
-b.
-
-chiede alla competente organizzazione del mondo del lavoro di presentare
-alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
-
-c.
-
-chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di
-formazione, qualora gli sviluppi osservati lo rendano necessario;
-
-d.
-
-esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
-
-e.
-
-esprime un parere riguardo agli strumenti per la promozione della qualità
-della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.
-
-Art. 23
-
-Organizzazione e responsabili dei corsi interaziendali
-
-1 Sono responsabili dei corsi interaziendali:
-
-a.
-
-l’Association Romande des Maquettistes Professionnels (ARMP);
-
-b.
-
-il Verband Architekturmodellbau (VAM).
-
-2 In collaborazione con le organizzazioni del mondo del lavoro competenti, i Canto-
-
-ni possono delegare a un altro ente responsabile lo svolgimento dei corsi interaziendali, in particolare se non sono più garantiti la qualità o lo svolgimento degli stessi.
-3 I Cantoni disciplinano con l’ente responsabile l’organizzazione e lo svolgimento
-
-dei corsi interaziendali.
-
-11
-
-412.101.222.29
-
-Istruzione professionale
-
-4 Le autorità cantonali competenti hanno il diritto di accedere ai corsi in qualsiasi
-
-momento.
-
-Sezione 11: Disposizioni finali
-Art. 24
-
-Abrogazione di altri atti normativi e revoca di un’approvazione
-
-1 Sono abrogati:
-
-a.
-
-il regolamento del 17 gennaio 199511 concernente il tirocinio e l’esame
-finale di tirocinio – Costruttore di plastici architettonici/Costruttrice di plastici architettonici;
-
-b.
-
-il programma d’insegnamento professionale del 17 gennaio 199512 –
-Costruttore di plastici architettonici/Costruttrice di plastici architettonici.
-
-2 È revocata l’approvazione del regolamento del 9 ottobre 2001 concernente i corsi
-
-d’introduzione per apprendisti costruttori di plastici architettonici.
-Art. 25
-
-Disposizioni transitorie
-
-1 Le persone che hanno iniziato la formazione di costruttori di plastici architettonici
-
-prima del 1° gennaio 2017 la portano a termine in base al diritto anteriore.
-2 Chi ripete la procedura di qualificazione con esame finale per costruttori di plastici
-
-architettonici entro il 31 dicembre 2022 viene valutato, su richiesta, in base al diritto
-anteriore.
-Art. 26
-
-Entrata in vigore
-
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2017.
-2 Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo
-
-(art. 15–21) entrano in vigore il 1° gennaio 2021.
-
-11
-12
-
-12
-
-FF 1995 III 423
-FF 1995 III 423
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: Nuovo testo giusta il n. I 170 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 170 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: RS 412.101.241
+[^7]: Nuovo testo giusta il n. III 40 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^8]: RS 412.101.241
+[^9]: FF 1995 III 423
+[^10]: FF 1995 III 423
