@@ -1,21 +1,18 @@
 ---
 jurisdiction: "LU"
 number: "806"
-title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
+title: "Gesundheitsberufeverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185569/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11176"
 format: "pdf"
 ---
 
 Nr. 806
-Verordnung
-über die anderen bewilligungspflichtigen Berufe im
-Gesundheitswesen und über die
-bewilligungspflichtigen Betriebe mit solchen
-Berufsleuten
-vom 28. April 2009 (Stand 1. April 2020)
+Gesundheitsberufeverordnung *
+(GbV)
+vom 28. April 2009 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23
@@ -33,6 +30,9 @@ a. * bestimmt die nichtuniversitären, anderen Berufe im Gesundheitswesen gemäs
 fachlichen Anforderungen für diese Berufsausübungsbewilligungen und legt für
 sie und die nach dem Bundesgesetz über die Gesundheitsberufe (Gesundheitsberufegesetz) vom 30. September 20163 bewilligungspflichtigen Berufe die mit der
 Berufsausübung verbundenen besonderen Rechte und Pflichten fest,
+b.
+regelt die Einzelheiten für die Betriebe im Gesundheitswesen gemäss § 37 Absatz
+1d des Gesundheitsgesetzes.
 1
 
 1
@@ -52,14 +52,9 @@ G 2009 97
 
 Nr. 806
 
-b.
-
-regelt die Einzelheiten für die Betriebe im Gesundheitswesen gemäss § 37 Absatz
-1d des Gesundheitsgesetzes.
 2
-Die fachlich eigenverantwortliche Ausübung der Akupunktur und nicht bewilligungspflichtiger Tätigkeiten durch Personen, die nicht Ärztinnen und Ärzte, Zahnärztinnen
-und -ärzte, Chiropraktorinnen und Chiropraktoren oder Tierärztinnen und -ärzte sind,
-richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 20084. *
+
+Die fachlich eigenverantwortliche Ausübung von nicht bewilligungspflichtigen Tätigkeiten im Gesundheitswesen richtet sich nach der Verordnung über nicht bewilligungspflichtige Tätigkeiten im Gesundheitswesen vom 16. Dezember 2008 4. *
 3
 
 Die fachlich eigenverantwortliche Ausübung der Psychotherapie durch Personen, die
@@ -175,7 +170,8 @@ Nr. 806
 
 Aufzeichnungspflicht
 Über die berufliche Tätigkeit sind Aufzeichnungen zu machen. Diese müssen Angaben
-zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen. *
+zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen und
+mindestens zwanzig Jahre aufzubewahren. *
 1
 
 2
@@ -184,9 +180,7 @@ Die Dokumentation kann in schriftlicher oder elektronischer Form geführt werden
 Aufzeichnungen müssen nachvollziehbar, datiert und jederzeit einsehbar sein; Änderungen müssen rückverfolgbar sein. *
 3
 
-Inhaberinnen und Inhaber einer Bewilligung sorgen dafür, dass die Dokumentationen
-auch im Fall der Aufgabe der Tätigkeit oder des Betriebes für die Patientinnen und Patienten und die Tierhalterinnen und -halter zugänglich bleiben. Dies gilt sinngemäss auch
-für den Fall ihres Todes. *
+…*
 
 § 9
 
@@ -262,9 +256,10 @@ l.
 Physiotherapeut oder -therapeutin,
 m. Podologe oder Podologin,
 n. * Rettungssanitäter oder -sanitäterin,
-o. * Zahntechniker oder -technikerin.
+o. * Zahntechniker oder -technikerin,
+p. * Naturheilpraktiker oder -praktikerin.
 1bis
-Eine Berufsausübungsbewilligung des Veterinärdienstes benötigt, wer die Tierphysiotherapie fachlich selbständig und gewerbsmässig ausübt. *
+Eine Berufsausübungsbewilligung des Veterinärdienstes benötigt, wer die Naturheilpraktik und die Physiotherapie bei Tieren fachlich eigenverantwortlich ausübt. *
 1
 
 1ter
@@ -309,9 +304,7 @@ Das Bewilligungsgesuch ist der gemäss § 11 zuständigen Dienststelle einzureic
 Dem Gesuch sind beizufügen
 a. * der Nachweis des für die Bewilligungserteilung erforderlichen Bildungsabschlusses,
 b. * ein Auszug aus dem Schweizerischen Strafregister oder ein gleichwertiges Dokument des Herkunftsstaates,
-c.
-Unterlagen über eine genügende Berufshaftpflichtversicherung oder über andere,
-gleichwertige Sicherheiten,
+c. * …
 Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 3
 
@@ -334,6 +327,8 @@ der Gesundheitsberufeanerkennungsverordnung (GesBAV) vom 13. Dezember
 201913,
 b. * ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer
 Bildungsabschluss.
+2
+…*
 1
 
 11
@@ -345,15 +340,11 @@ SR 311
 SR 811.214. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 806
-2
-
-…*
 
 § 14
 1
 
 7
-
 Tätigkeitsbereich
 
 …*
@@ -402,16 +393,14 @@ als diplomierte Dentalhygienikerin HF oder einen vom Bundesamt für Berufsbildun
 b.
 das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
+c.
+eine zweijährige unselbständige praktische Tätigkeit als Dentalhygieniker oder
+-hygienikerin bei einem zugelassenen Zahnarzt oder einer zugelassenen Zahnärztin in der Schweiz nachweist.
 1
 
 8
 
 Nr. 806
-
-c.
-
-eine zweijährige unselbständige praktische Tätigkeit als Dentalhygieniker oder
--hygienikerin bei einem zugelassenen Zahnarzt oder einer zugelassenen Zahnärztin in der Schweiz nachweist.
 
 § 17
 
@@ -459,16 +448,15 @@ c.
 Medizinprodukte vorrätig zu halten und an das Publikum abzugeben,
 d.
 Chemikalien und Gifte vorrätig zu halten und an das Publikum abzugeben,
+e.
+im Rahmen der Abgabekompetenz ärztliche Verordnungen auszuführen.
+2
+Die Drogistinnen und Drogisten haben bei ihrer Tätigkeit insbesondere die Heilmittelund Chemikaliengesetzgebung zu beachten.
 1
 
 Nr. 806
 
 9
-
-e.
-im Rahmen der Abgabekompetenz ärztliche Verordnungen auszuführen.
-2
-Die Drogistinnen und Drogisten haben bei ihrer Tätigkeit insbesondere die Heilmittelund Chemikaliengesetzgebung zu beachten.
 
 § 20
 
@@ -522,15 +510,14 @@ a.
 bei Komplikationen während der Schwangerschaft, der Geburt oder des Wochenbetts einen Arzt oder eine Ärztin beizuziehen,
 b.
 Patientinnen und Patienten in Notfällen in ein Spital einzuweisen,
+c. * der Dienststelle Gesundheit und Sport jährlich die betreuten Geburten zu melden.
+3
+Die Dienststelle Gesundheit und Sport kann die Bewilligung auf die Betreuung während der Schwangerschaft und auf die Wochenbettpflege beschränken. *
 1
 
 10
 
 Nr. 806
-
-c. * der Dienststelle Gesundheit und Sport jährlich die betreuten Geburten zu melden.
-3
-Die Dienststelle Gesundheit und Sport kann die Bewilligung auf die Betreuung während der Schwangerschaft und auf die Wochenbettpflege beschränken. *
 
 § 23 *
 
@@ -540,8 +527,7 @@ Die Dienststelle Gesundheit und Sport kann die Bewilligung auf die Betreuung wä
 
 …
 
-2.6 Ergotherapeut oder -therapeutin und Organisationen
-der Ergotherapie
+2.6 Ergotherapeut oder -therapeutin *
 § 25
 
 Bewilligungsvoraussetzungen
@@ -552,9 +538,7 @@ b. * ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländis
 Bildungsabschluss.
 c. * …
 2
-Organisationen der Ergotherapie erhalten eine Betriebsbewilligung, wenn sie durch
-eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das
-Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind.
+…*
 1
 
 § 26
@@ -565,19 +549,15 @@ mit dem Ziel, deren körperliche oder geistige Selbständigkeit zu verbessern od
 1
 
 2
-3
 
 Die Behandlung wird in der Regel nach ärztlicher Anordnung ausgeführt.
+
+3
 
 Die Dienststelle Gesundheit und Sport kann Ergotherapeutinnen und -therapeuten mit
 den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen. *
 
-Nr. 806
-
-11
-
-2.7 Ernährungsberater oder -beraterin und
-Organisationen der Ernährungsberatung *
+2.7 Ernährungsberater oder -beraterin *
 § 27
 
 Bewilligungsvoraussetzungen
@@ -588,11 +568,12 @@ b. * ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländis
 Bildungsabschluss.
 c. * …
 2
-Organisationen der Ernährungsberatung erhalten eine Betriebsbewilligung, wenn sie
-durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über
-das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und
-entsprechend eingerichtet sind. *
+…*
 1
+
+Nr. 806
+
+11
 
 § 28
 
@@ -617,14 +598,6 @@ Eine Bewilligung als Logopäde oder Logopädin erhält, wer die Voraussetzungen 
 Artikel 50 der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
 1
 
-14
-
-SR 832.112.31
-
-12
-
-Nr. 806
-
 § 31
 
 Tätigkeitsbereich
@@ -640,6 +613,14 @@ Eine Bewilligung als medizinischer Masseur oder als medizinische Masseurin erhä
 wer den eidgenössischen Fachausweis als medizinischer Masseur oder als medizinische
 Masseurin oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat.
 1
+
+14
+
+SR 832.112.31
+
+12
+
+Nr. 806
 
 § 33
 
@@ -668,14 +649,6 @@ Die Bewilligung berechtigt, nach ärztlicher Anordnung diagnostische Leistungen 
 Neuropsychologie durchzuführen.
 1
 
-15
-
-SR 935.81.0
-
-Nr. 806
-
-13
-
 2.11 Osteopath oder Osteopathin
 § 34
 
@@ -693,8 +666,15 @@ Tätigkeitsbereich
 Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patientinnen und Patienten im Fachgebiet selbständig oder auf ärztliche Überweisung hin zu behandeln.
 1
 
-2.12 Pflegefachmann oder -fachfrau und Organisationen
-der Krankenpflege und der Hilfe zu Hause (Spitex)
+15
+
+SR 935.81.0
+
+Nr. 806
+
+13
+
+2.12 Pflegefachmann oder -fachfrau *
 § 36
 
 Bewilligungsvoraussetzungen
@@ -710,14 +690,7 @@ Bildungsabschluss.
 
 3
 
-Organisationen der Krankenpflege und der Hilfe zu Hause kann von der Gemeinde, in
-der sie ihren Sitz haben, eine Betriebsbewilligung erteilt werden, wenn sie durch eine
-Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend
-eingerichtet sind. *
-a. * …
-b. * …
-c. * …
-d. * …
+…*
 
 § 37
 1
@@ -725,16 +698,11 @@ d. * …
 Tätigkeitsbereich
 Die Pflegefachleute sorgen für die Gesundheits- und Krankenpflege zu Hause.
 
-14
-
-Nr. 806
-
 2
 
 Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher Anordnung ausführen.
 
-2.13 Physiotherapeut oder -therapeutin und
-Organisationen der Physiotherapie *
+2.13 Physiotherapeut oder -therapeutin *
 § 38
 
 Bewilligungsvoraussetzungen
@@ -746,9 +714,7 @@ b. * ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländis
 Bildungsabschluss.
 c. * …
 2
-Organisationen der Physiotherapie erhalten eine Betriebsbewilligung, wenn sie durch
-eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das
-Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind. *
+…*
 1
 
 § 39
@@ -764,16 +730,16 @@ Die Dienststelle Gesundheit und Sport kann Physiotherapeutinnen und -therapeuten
 mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode
 bewilligen. *
 
+14
+
+Nr. 806
+
 2.13a Tierphysiotherapeut oder -therapeutin *
 § 39a *
 
 Bewilligungsvoraussetzungen
 Eine Bewilligung als Tierphysiotherapeut oder -therapeutin erhält, wer das eidgenössische Diplom der Höheren Fachprüfung des Schweizerischen Verbandes für Tierphysiotherapie oder ein gleichwertiges Diplom erworben hat.
 1
-
-Nr. 806
-
-15
 
 § 39b *
 
@@ -813,17 +779,18 @@ c.
 komplementäre Leistungen bei chirurgischen und physiotherapeutischen Behandlungen des Bewegungsapparates.
 3
 Chirurgische Eingriffe sind untersagt.
+
+Nr. 806
+
+15
+
 4
 
 Das selbständige Erbringen von Leistungen für Risikogruppen, das Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen ist Bewilligungsinhaberinnen und -inhabern vorbehalten, welche über den eidgenössischen Fähigkeitsausweis als diplomierter Podologe
 HF oder als diplomierte Podologin HF oder einen vom Schweizerischen Roten Kreuz als
 gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügen. Der Begriff «Risikogruppen» richtet sich nach der Definition der Risikogruppen des Schweizerischen Podologen-Verbands. *
 
-16
-
-Nr. 806
-
-2.15 Rettungssanitäter oder -sanitäterin und Transportund Rettungsunternehmen *
+2.15 Rettungssanitäter oder -sanitäterin *
 § 42
 
 Bewilligungsvoraussetzungen
@@ -835,22 +802,16 @@ b.
 das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat.
 2
-Transport- und Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die
-Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen (IVR) zur
-Anerkennung von Rettungsdiensten erfüllen. *
+…*
 1
 
 3
 
-Die Dienststelle Gesundheit und Sport kann Transportorganisationen von der Bewilligungspflicht befreien, wenn sie generell keine vital gefährdeten Personen und keine Personen transportieren, bei denen während des Transports eine vitale Gefährdung wahrscheinlich ist. *
+…*
+
 4
 
-Keine Bewilligung benötigen First-Responder-Gruppen, deren Tätigkeit sich auf die
-erste Hilfe bei einem Herz-Kreislauf-Stillstand mittels Herz-Lungen-Wiederbelebung
-(CPR) und automatisierten externen Defibrillatoren (AED) beschränkt. Die Dienststelle
-Gesundheit und Sport bewilligt den Anschluss der Gruppen an die Sanitätsnotrufzentrale, wenn die Betriebskonzepte den Anforderungen des IVR entsprechen. Sie holt dazu
-die Empfehlung eines durch den IVR zertifizierten Rettungsdienstes ein, der über eine
-Bewilligung nach dieser Verordnung verfügt. *
+…*
 
 § 43
 
@@ -863,9 +824,9 @@ im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der
 Dienststelle Gesundheit und Sport bezeichnet werden.
 1
 
-Nr. 806
+16
 
-17
+Nr. 806
 
 2.16 Zahntechniker oder -technikerin
 § 44
@@ -902,13 +863,185 @@ künstliches Gebiss oder für eine Reparatur sowie Bissnahmen und Unterfütterun
 verboten. Zahntechnikerinnen und -techniker können mit dem Einverständnis eines
 Zahnarztes oder einer Zahnärztin Einproben selbständig vornehmen.
 
+2.17 Naturheilpraktiker oder -praktikerin *
+§ 45a *
+
+Bewilligungsvoraussetzungen
+Die Bewilligung als Naturheilpraktiker oder -praktikerin setzt das eidgenössische Diplom als Naturheilpraktiker oder -praktikerin in einer der folgenden Fachrichtungen und
+allfälligen Fachrichtungsschwerpunkten voraus:
+a.
+Ayurveda-Medizin,
+b.
+Homöopathie,
+c.
+Traditioneller Chinesischer Medizin (TCM)
+1.
+Schwerpunkte in Akupunktur/Tuina, Akupunktur oder Tuina,
+2.
+Schwerpunkt in Chinesischer Arzneitherapie,
+d.
+Traditioneller Europäischer Naturheilkunde (TEN).
+Dem eidgenössischen Diplom gleichgestellt ist ein vom Schweizerischen Roten Kreuz
+als gleichwertig anerkannter ausländischer Bildungsabschluss.
+1
+
+Nr. 806
+
+17
+
+2
+
+Die Bewilligung wird für die Fachrichtung mit dem allfälligen Fachrichtungsschwerpunkt erteilt, in der das Diplom erworben oder die Anerkennung erteilt wurde.
+
+§ 45b *
+
+Tätigkeitsbereich
+Die Bewilligung berechtigt zur Ausübung der naturheilpraktischen Methoden, die Teil
+der Fachrichtung und des allfälligen Fachrichtungsschwerpunkts sind.
+1
+
+2
+
+Die Anwendung von nicht verschreibungspflichtigen komplementärmedizinischen Arzneimitteln und von Arzneimitteln der Abgabekategorie E ist im Rahmen der Berufsausübung ohne spezielle Bewilligung erlaubt.
+3
+
+Die Abgabe nicht verschreibungspflichtiger komplementärmedizinischer Arzneimittel
+setzt eine Bewilligung zur Führung einer Privatapotheke der Dienststelle Gesundheit
+und Sport voraus. Nicht unter die Bewilligungspflicht fällt die Abgabe in Notfällen, die
+nicht einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, und bei
+Hausbesuchen.
+
+§ 45c *
+
+Tätigkeit während der Ausbildung
+Die Tätigkeit unter fachlicher Kontrolle eines Naturheilpraktikers oder einer Naturheilpraktikerin mit Berufsausübungsbewilligung im Rahmen der für die Erlangung des eidgenössischen Diploms notwendigen praktischen Ausbildung erfordert keine Bewilligung.
+1
+
+2
+
+Personen, die im Hinblick auf die Erlangung des eidgenössischen Diploms die erforderliche Berufspraxis unter Mentorat absolvieren, benötigen eine Sonderbewilligung der
+Dienststelle Gesundheit und Sport. Die Sonderbewilligung wird erteilt, wenn
+a.
+der Gesuchsteller oder die Gesuchstellerin über das Zertifikat der Organisation der
+Arbeitswelt Alternativmedizin Schweiz (OdA AM) verfügt und
+b.
+das Mentorat bei einem von der Oda AM akkreditierten Mentor oder einer akkreditierten Mentorin durchgeführt wird.
+Die Sonderbewilligung ist auf fünf Jahre befristet. Eine Verlängerung ist in begründeten
+Fällen einmalig möglich.
+
+§ 45d *
+
+Akupunktur bei Tieren
+Der Veterinärdienst legt Richtlinien für die fachlichen Mindestanforderungen zur Erteilung der Berufsausübungsbewilligung an Personen fest, die Akupunktur bei Tieren anwenden.
+1
+
+18
+
+Nr. 806
+
+2a Bewilligungspflichtige Betriebe *
+2a.1 Allgemeines *
+§ 45e *
+
+Bewilligungspflichtige Betriebe
+Eine Bewilligung der Dienststelle Gesundheit und Sport benötigen:
+a.
+Organisationen der Ergotherapie,
+b.
+Organisationen der Ernährungsberatung,
+c.
+Organisationen der Hebammen,
+d.
+Organisationen der Logopädie,
+e.
+Organisationen der Physiotherapie,
+f.
+Transport und Rettungsunternehmen.
+2
+Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex) benötigen eine
+Betriebsbewilligung der Gemeinde, in der sie ihren Sitz haben. Spitex-Organisationen
+die ihren Sitz nicht im Kanton Luzern haben, müssen für eine Tätigkeit im Kanton Luzern nach dem Recht ihres Sitzkantons zum Betrieb zugelassen sein.
+1
+
+3
+
+Die in einem bewilligungspflichtigen Betrieb fachlich eigenverantwortlich tätigen Gesundheitsfachpersonen benötigen eine Berufsausübungsbewilligung.
+
+§ 45f *
+
+Bewilligungsgesuch
+Die Gesuchstellerinnen und Gesuchsteller haben in ihrem Gesuch eine verantwortliche
+Fachperson zu bezeichnen, die über die Bewilligung zur fachlich eigenverantwortlichen
+Ausübung desjenigen Gesundheitsberufes im Kanton Luzern verfügt, in dem der Betrieb
+Leistungen erbringt.
+1
+
+2
+
+Dem Gesuch beizufügen sind:
+a.
+ein Betriebskonzept, das Auskunft gibt über Angebot, Personal und Einrichtung
+sowie über Qualitätssicherungs- und Hygienemassnahmen,
+b.
+ein Betreibungsregisterauszug des Gesuchstellers oder der Gesuchstellerin,
+c.
+eine Erklärung des Gesuchstellers oder der Gesuchstellerin, dass die therapeutische Unabhängigkeit der für die Einrichtung fachlich eigenverantwortlich tätigen
+Gesundheitsfachpersonen gewährleistet ist.
+3
+Die für die Bewilligungserteilung zuständige Behörde kann zur Prüfung der betrieblichen Bewilligungsvoraussetzungen
+a.
+weitere erforderliche Unterlagen einverlangen; diese sind auf Verlangen auf
+Deutsch zu übersetzen und amtlich zu beglaubigen,
+b.
+eine Inspektion des Betriebs vornehmen.
+
+§ 45g *
+
+Tätigkeitsbereich
+Der für den Betrieb zulässige Tätigkeitsbereich richtet sich nach dem Gesundheitsberuf, in dem er Leistungen erbringt.
+1
+
+Nr. 806
+
+19
+
+§ 45h *
+
+Rechtsverweis
+Die §§ 2, 3 Absätze 1–3, 7, 8 und 10 gelten für bewilligungspflichtige Betriebe sinngemäss.
+1
+
+2a.2 Besondere Bestimmungen *
+§ 45i *
+
+Transport- und Rettungsunternehmen
+Transport- und Rettungsorganisationen haben zusätzlich zu § 45f nachzuweisen, dass
+sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen
+(IVR) zur Anerkennung von Rettungsdiensten erfüllen.
+1
+
+2
+
+Die Dienststelle Gesundheit und Sport kann Transportorganisationen von der Bewilligungspflicht befreien, wenn sie generell keine vital gefährdeten Personen und keine Personen transportieren, bei denen während des Transports eine vitale Gefährdung wahrscheinlich ist.
+
+§ 45j *
+
+First-Responder-Gruppen
+Keine Bewilligung benötigen First-Responder-Gruppen, deren Tätigkeit sich auf die
+erste Hilfe bei einem Herz-Kreislauf-Stillstand mittels Herz-Lungen-Wiederbelebung
+(CPR) und automatisierter externer Defibrillatoren (AED) beschränkt. Die Dienststelle
+Gesundheit und Sport bewilligt den Anschluss der Gruppen an die Sanitätsnotrufzentrale, wenn die Betriebskonzepte den Anforderungen des IVR entsprechen. Sie holt dazu
+die Empfehlung eines durch den IVR zertifizierten Rettungsdienstes ein, der über eine
+Bewilligung nach dieser Verordnung verfügt.
+1
+
 3 Schlussbestimmungen
 § 46
 
 Strafbestimmungen
-Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 33b, 35, 37, 39, 39b, 41, 43
-und 45 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere
-Strafbestimmungen anwendbar sind, mit Busse bestraft. *
+Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 33b, 35, 37, 39, 39b, 41, 43,
+45, 45b, 45c, 45e, 45g und 45j übertritt oder bei deren Übertretung Hilfe leistet, wird,
+soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. *
 1
 
 § 47
@@ -918,7 +1051,7 @@ Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben in K
 soweit die Gesetzgebung nichts anderes vorsieht.
 1
 
-18
+20
 
 Nr. 806
 
@@ -927,6 +1060,34 @@ Nr. 806
 Rettungsorganisationen, die bereits vor dem Inkrafttreten dieser Verordnung im Kanton
 Luzern tätig waren, haben die Voraussetzungen von § 42 Absatz 2 innert fünf Jahren seit
 Inkrafttreten dieser Verordnung zu erfüllen.
+
+§ 47a *
+
+Übergangsbestimmung zur Änderung vom 5. Januar 2021
+Die vor dem Inkrafttreten der Änderung dieser Verordnung vom 5. Januar 2021 erteilten Bewilligungen zur fachlich eigenverantwortlichen Ausübung der Akupunktur bleiben in Kraft. Die Inhaberinnen und Inhaber
+a.
+unbefristeter Bewilligungen erhalten auf Antrag eine Bewilligung als Naturheilpraktiker oder -praktikerin in Traditioneller Chinesischer Medizin (TCM) mit
+Schwerpunkt Akupunktur,
+b.
+befristeter Bewilligungen können längstens bis sechs Monate nach Ablauf der Befristung eine Bewilligung als Naturheilpraktiker oder -praktikerin in Traditioneller
+Chinesischer Medizin (TCM) mit Schwerpunkt Akupunktur beantragen.
+2
+Personen, die vor dem Inkrafttreten der Änderung dieser Verordnung vom 5. Januar
+2021 mit folgenden Methoden und Methodengruppen im Erfahrungsmedizinischen Register (EMR) verzeichnet und im Kanton Luzern tätig waren, können bis spätestens
+sechs Monate nach dem Inkrafttreten der Änderung wie folgt eine ihrer Registrierung
+entsprechende Bewilligung als Naturheilpraktiker oder -praktikerin beantragen:
+a.
+Ayurveda (EMR Nr. 22): Naturheilpraktiker/-praktikerin in Ayurveda-Medizin,
+b.
+klassische Homöopathie (EMR Nr. 91): Naturheilpraktiker/-praktikerin in Homöopathie,
+c.
+Naturheilkundliche Praktiken (EMR Nr. 131): Naturheilpraktiker/-praktikerin in
+Traditioneller Europäischer Medizin (TEN),
+d.
+TCM (EMR Nr. 185) Bereich Ammo/Tuina (EMR Nr. 9): Naturheilpraktiker/praktikerin in Traditioneller Chinesischer Medizin (TCM) mit Schwerpunkt Tuina,
+e.
+TCM (EMR Nr. 185) Bereich Phytotherapie (EMR Nr. 146): Naturheilpraktiker/praktikerin in Traditioneller Chinesischer Medizin (TCM) mit Schwerpunkt Chinesische Arzneitherapie.
+1
 
 § 48
 
@@ -940,15 +1101,9 @@ c.
 Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember 200818.
 1
 
-§ 49
-1
-
 16
 17
 18
-
-Inkrafttreten
-Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
 
 G 1985 203 (SRL Nr. 806)
 V XVII 840 (SRL Nr. 813)
@@ -956,12 +1111,24 @@ G 2008 451 (SRL Nr. 801)
 
 Nr. 806
 
-19
+§ 49
+1
+
+Inkrafttreten
+Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
+
+21
+
+22
+
+Nr. 806
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Erlasstitel
 § 1 Abs. 1, a.
+§ 1 Abs. 2
 § 1 Abs. 2
 § 1 Abs. 2
 § 1 Abs. 3
@@ -976,7 +1143,9 @@ Erlass
 § 6 Abs. 1
 § 7 Abs. 1
 § 8 Abs. 1
+§ 8 Abs. 1
 § 8 Abs. 2
+§ 8 Abs. 3
 § 8 Abs. 3
 § 9 Abs. 1
 § 9 Abs. 2
@@ -992,6 +1161,9 @@ Erlass
 § 11 Abs. 1, ibis.
 § 11 Abs. 1, n.
 § 11 Abs. 1, o.
+§ 11 Abs. 1, o.
+§ 11 Abs. 1, p.
+§ 11 Abs. 1bis
 § 11 Abs. 1bis
 § 11 Abs. 1ter
 § 11 Abs. 2
@@ -1000,6 +1172,7 @@ Erlass
 § 12 Abs. 1
 § 12 Abs. 2, a.
 § 12 Abs. 2, b.
+§ 12 Abs. 2, c.
 § 12 Abs. 3
 § 12 Abs. 3
 § 12 Abs. 3bis
@@ -1012,20 +1185,14 @@ Titel 2.2
 § 14 Abs. 1
 § 14 Abs. 2
 § 15
-§ 15 Abs. 1
-Titel 2.5
-§ 21 Abs. 1
-§ 21 Abs. 1, a.
-§ 21 Abs. 1, b.
-§ 21 Abs. 1, c.
-§ 21 Abs. 2
-§ 21 Abs. 3
 
 Beschlussdatum
 28.04.2009
+05.01.2021
 03.03.2020
 17.11.2015
 03.03.2020
+05.01.2021
 03.03.2020
 17.11.2015
 03.03.2020
@@ -1038,8 +1205,10 @@ Beschlussdatum
 17.11.2015
 17.11.2015
 17.11.2015
+05.01.2021
 17.11.2015
 17.11.2015
+05.01.2021
 03.03.2020
 17.11.2015
 17.11.2015
@@ -1054,7 +1223,10 @@ Beschlussdatum
 03.03.2020
 17.11.2015
 17.11.2015
+05.01.2021
+05.01.2021
 17.11.2015
+05.01.2021
 17.11.2015
 17.11.2015
 03.03.2020
@@ -1062,6 +1234,7 @@ Beschlussdatum
 17.11.2015
 03.03.2020
 03.03.2020
+05.01.2021
 18.01.2011
 17.11.2015
 17.11.2015
@@ -1074,20 +1247,14 @@ Beschlussdatum
 03.03.2020
 03.03.2020
 16.04.2013
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-17.11.2015
-03.03.2020
 
 Inkrafttreten
 01.06.2009
+01.01.2021
 01.04.2020
 01.01.2016
 01.04.2020
+01.01.2021
 01.04.2020
 01.01.2016
 01.04.2020
@@ -1100,8 +1267,10 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2021
 01.01.2016
 01.01.2016
+01.01.2021
 01.04.2020
 01.01.2016
 01.01.2016
@@ -1116,7 +1285,10 @@ Inkrafttreten
 01.04.2020
 01.01.2016
 01.01.2016
+01.01.2021
+01.01.2021
 01.01.2016
+01.01.2021
 01.01.2016
 01.01.2016
 01.04.2020
@@ -1124,6 +1296,7 @@ Inkrafttreten
 01.01.2016
 01.04.2020
 01.04.2020
+01.01.2021
 01.02.2011
 01.01.2016
 01.01.2016
@@ -1136,14 +1309,6 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.05.2013
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.01.2016
-01.04.2020
 
 Änderung
 Erstfassung
@@ -1153,17 +1318,21 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
 geändert
 geändert
 Titel geändert
@@ -1178,40 +1347,38 @@ geändert
 eingefügt
 geändert
 eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
+eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 Fundstelle G
 G 2009 97
+G 2021-005
 G 2020-015
 G 2015 334
 G 2020-015
+G 2021-005
 G 2020-015
 G 2015 334
 G 2020-015
@@ -1224,8 +1391,10 @@ G 2015 334
 G 2015 334
 G 2015 334
 G 2015 334
+G 2021-005
 G 2015 334
 G 2015 334
+G 2021-005
 G 2020-015
 G 2015 334
 G 2015 334
@@ -1240,7 +1409,10 @@ G 2020-015
 G 2020-015
 G 2015 334
 G 2015 334
+G 2021-005
+G 2021-005
 G 2015 334
+G 2021-005
 G 2015 334
 G 2015 334
 G 2020-015
@@ -1248,6 +1420,7 @@ G 2011 34
 G 2015 334
 G 2020-015
 G 2020-015
+G 2021-005
 G 2011 34
 G 2015 334
 G 2015 334
@@ -1260,32 +1433,36 @@ G 2020-015
 G 2020-015
 G 2020-015
 G 2013 162
-G 2020-015
-G 2020-015
-G 2020-015
-G 2020-015
-G 2020-015
-G 2020-015
-G 2015 334
-G 2020-015
 
-20
+Nr. 806
 Element
+§ 15 Abs. 1
+Titel 2.5
+§ 21 Abs. 1
+§ 21 Abs. 1, a.
+§ 21 Abs. 1, b.
+§ 21 Abs. 1, c.
+§ 21 Abs. 2
+§ 21 Abs. 3
 § 22 Abs. 2
 § 22 Abs. 2, c.
 § 22 Abs. 3
 § 23
 § 24
+Titel 2.6
 § 25 Abs. 1
 § 25 Abs. 1, a.
 § 25 Abs. 1, b.
 § 25 Abs. 1, c.
+§ 25 Abs. 2
 § 26 Abs. 3
+Titel 2.7
 Titel 2.7
 § 27 Abs. 1
 § 27 Abs. 1, a.
 § 27 Abs. 1, b.
 § 27 Abs. 1, c.
+§ 27 Abs. 2
 § 27 Abs. 2
 § 32
 Titel 2.10a
@@ -1294,20 +1471,24 @@ Titel 2.10a
 § 34 Abs. 1
 § 34 Abs. 1, a.
 § 34 Abs. 1, b.
+Titel 2.12
 § 36 Abs. 1
 § 36 Abs. 1, a.
 § 36 Abs. 1, b.
 § 36 Abs. 2
+§ 36 Abs. 3
 § 36 Abs. 3
 § 36 Abs. 3, a.
 § 36 Abs. 3, b.
 § 36 Abs. 3, c.
 § 36 Abs. 3, d.
 Titel 2.13
+Titel 2.13
 § 38 Abs. 1
 § 38 Abs. 1, a.
 § 38 Abs. 1, b.
 § 38 Abs. 1, c.
+§ 38 Abs. 2
 § 38 Abs. 2
 § 39 Abs. 2
 Titel 2.13a
@@ -1320,30 +1501,37 @@ Titel 2.13a
 § 40 Abs. 1, b.
 § 41 Abs. 4
 Titel 2.15
-§ 42 Abs. 2
-§ 42 Abs. 3
-§ 42 Abs. 4
-§ 46 Abs. 1
-§ 46 Abs. 1
 
-Nr. 806
+23
 Beschlussdatum
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+17.11.2015
+03.03.2020
 03.03.2020
 18.01.2011
 03.03.2020
 17.11.2015
 03.03.2020
+05.01.2021
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+05.01.2021
+17.11.2015
+17.11.2015
+05.01.2021
 03.03.2020
 03.03.2020
 03.03.2020
 03.03.2020
 17.11.2015
-17.11.2015
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-17.11.2015
+05.01.2021
 13.03.2012
 03.03.2020
 03.03.2020
@@ -1351,21 +1539,25 @@ Beschlussdatum
 03.03.2020
 03.03.2020
 03.03.2020
+05.01.2021
 03.03.2020
 03.03.2020
 03.03.2020
 03.03.2020
 17.11.2015
+05.01.2021
 17.11.2015
 17.11.2015
 17.11.2015
 17.11.2015
 17.11.2015
+05.01.2021
 03.03.2020
 03.03.2020
 03.03.2020
 03.03.2020
 17.11.2015
+05.01.2021
 09.12.2011
 17.11.2015
 17.11.2015
@@ -1377,29 +1569,36 @@ Beschlussdatum
 03.03.2020
 17.11.2015
 17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-03.03.2020
 
 Inkrafttreten
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.01.2016
+01.04.2020
 01.04.2020
 01.02.2011
 01.04.2020
 01.01.2016
 01.04.2020
+01.01.2021
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.01.2021
+01.01.2016
+01.01.2016
+01.01.2021
 01.04.2020
 01.04.2020
 01.04.2020
 01.04.2020
 01.01.2016
-01.01.2016
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.01.2016
+01.01.2021
 01.04.2012
 01.04.2020
 01.04.2020
@@ -1407,21 +1606,25 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
+01.01.2021
 01.04.2020
 01.04.2020
 01.04.2020
 01.04.2020
 01.01.2016
+01.01.2021
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2021
 01.04.2020
 01.04.2020
 01.04.2020
 01.04.2020
 01.01.2016
+01.01.2021
 01.01.2012
 01.01.2016
 01.01.2016
@@ -1433,43 +1636,19 @@ Inkrafttreten
 01.04.2020
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.04.2020
 
 Änderung
 geändert
 geändert
-eingefügt
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -1477,7 +1656,42 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1488,30 +1702,37 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 geändert
 
 Fundstelle G
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2015 334
+G 2020-015
 G 2020-015
 G 2011 34
 G 2020-015
 G 2015 334
 G 2020-015
+G 2021-005
+G 2020-015
+G 2020-015
+G 2020-015
+G 2020-015
+G 2021-005
+G 2015 334
+G 2015 334
+G 2021-005
 G 2020-015
 G 2020-015
 G 2020-015
 G 2020-015
 G 2015 334
-G 2015 334
-G 2020-015
-G 2020-015
-G 2020-015
-G 2020-015
-G 2015 334
+G 2021-005
 G 2012 81
 G 2020-015
 G 2020-015
@@ -1519,21 +1740,25 @@ G 2020-015
 G 2020-015
 G 2020-015
 G 2020-015
+G 2021-005
 G 2020-015
 G 2020-015
 G 2020-015
 G 2020-015
 G 2015 334
+G 2021-005
 G 2015 334
 G 2015 334
 G 2015 334
 G 2015 334
 G 2015 334
+G 2021-005
 G 2020-015
 G 2020-015
 G 2020-015
 G 2020-015
 G 2015 334
+G 2021-005
 G 2011 398
 G 2015 334
 G 2015 334
@@ -1545,15 +1770,147 @@ G 2015 334
 G 2020-015
 G 2015 334
 G 2015 334
+
+24
+Element
+Titel 2.15
+§ 42 Abs. 2
+§ 42 Abs. 2
+§ 42 Abs. 3
+§ 42 Abs. 3
+§ 42 Abs. 4
+§ 42 Abs. 4
+Titel 2.17
+§ 45a
+§ 45b
+§ 45c
+§ 45d
+Titel 2a
+Titel 2a.1
+§ 45e
+§ 45f
+§ 45g
+§ 45h
+Titel 2a.2
+§ 45i
+§ 45j
+§ 46 Abs. 1
+§ 46 Abs. 1
+§ 46 Abs. 1
+§ 47a
+
+Nr. 806
+Beschlussdatum
+05.01.2021
+17.11.2015
+05.01.2021
+17.11.2015
+05.01.2021
+17.11.2015
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+17.11.2015
+03.03.2020
+05.01.2021
+05.01.2021
+
+Inkrafttreten
+01.01.2021
+01.01.2016
+01.01.2021
+01.01.2016
+01.01.2021
+01.01.2016
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2016
+01.04.2020
+01.01.2021
+01.01.2021
+
+Änderung
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+
+Fundstelle G
+G 2021-005
 G 2015 334
+G 2021-005
 G 2015 334
+G 2021-005
 G 2015 334
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
 G 2015 334
 G 2020-015
+G 2021-005
+G 2021-005
 
 Nr. 806
 
-21
+25
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1866,7 +2223,7 @@ G 2020-015
 G 2020-015
 G 2020-015
 
-22
+26
 Beschlussdatum
 03.03.2020
 03.03.2020
@@ -1922,6 +2279,17 @@ Beschlussdatum
 03.03.2020
 03.03.2020
 03.03.2020
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
 
 Nr. 806
 Inkrafttreten
@@ -1979,6 +2347,17 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 § 3 Abs. 1
@@ -2035,6 +2414,17 @@ Titel 2.10a
 § 40 Abs. 1, a.
 § 40 Abs. 1, b.
 § 46 Abs. 1
+Erlasstitel
+§ 1 Abs. 2
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 11 Abs. 1, o.
+§ 11 Abs. 1, p.
+§ 11 Abs. 1bis
+§ 12 Abs. 2, c.
+Titel 2.6
+§ 25 Abs. 2
+Titel 2.7
 
 Änderung
 geändert
@@ -2090,6 +2480,17 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
 geändert
 
 Fundstelle G
@@ -2147,3 +2548,151 @@ G 2020-015
 G 2020-015
 G 2020-015
 G 2020-015
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+
+Nr. 806
+Beschlussdatum
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+
+27
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+§ 27 Abs. 2
+Titel 2.12
+§ 36 Abs. 3
+Titel 2.13
+§ 38 Abs. 2
+Titel 2.15
+§ 42 Abs. 2
+§ 42 Abs. 3
+§ 42 Abs. 4
+Titel 2.17
+§ 45a
+§ 45b
+§ 45c
+§ 45d
+Titel 2a
+Titel 2a.1
+§ 45e
+§ 45f
+§ 45g
+§ 45h
+Titel 2a.2
+§ 45i
+§ 45j
+§ 46 Abs. 1
+§ 47a
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+Fundstelle G
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
