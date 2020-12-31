@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2020-12-10"
-source: "https://www.lexfind.ch/tolv/192236/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/195149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
 format: "pdf"
 ---
@@ -19,9 +19,8 @@ Der R e g ier u ngs r a t v on N i d wa ld e n,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 40
 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung
 übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)2,
-Art. 8 der Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)3 und Art. 74 Ziff. 3 des Gesetzes vom 30. Mai
-2007 zur Erhaltung und Förderung der Gesundheit (Gesundheitsgesetz,
-GesG)4,
+Art. 8 der Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)3 und Art. 74 Ziff. 3 des Gesetzes vom
+30. Mai 2007 zur Erhaltung und Förderung der Gesundheit (Gesundheitsgesetz, GesG)4,
 bes c h l ies s t:
 §1
 
@@ -41,14 +40,24 @@ diesen Schulen tätiges Personal müssen bei Präsenzunterricht eine Gesichtsmas
 2 Für Aktivitäten in den Bereichen Sport und Kultur in Klassen der Sekundarstufe I gelten die Vorgaben für den nichtprofessionellen Bereich
 der Art. 6e und 6f der Covid-19-Verordnung besondere Lage3 mit Ausnahme der Beschränkung der Gruppengrösse.
 
-Stand: 10. Dezember 2020
+Stand: 1. Januar 2021
 
 1
 
 711.13
-§3
+§ 2a
 
 Kantonale Covid-19-Verordnung
+
+Ferienverlängerung und Fernunterricht an Schulen7
+
+1 An der Volksschule und den 1. bis 3. Klassen der Mittelschule werden
+die Weihnachtsferien 2020 um drei Tage bis zum 6. Januar 2021 verlängert.
+2 An der Sekundarstufe II der Mittelschule und der Berufsfachschule
+wird in den ersten beiden Schulwochen vom 4. bis zum 15. Januar 2021
+Fernunterricht erteilt.
+
+§3
 
 Besondere Bestimmungen für Veranstaltungen
 
@@ -61,12 +70,9 @@ mithelfen.
 
 Für das Publikum geschlossene Einrichtungen
 und Betriebe
-
 Erotik- und Sexbetriebe sind für das Publikum geschlossen.
 §5
-
 Evaluation
-
 Der Regierungsrat überprüft die Erforderlichkeit der Massnahmen gemäss dieser Verordnung regelmässig, mindestens alle zwei Wochen.
 §6
 1
@@ -78,7 +84,13 @@ Diese Verordnung tritt am 4. November 2020 in Kraft.
 2 Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)5 ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
 3
 
+2
+
 Die ordentliche Publikation ist sobald als möglich nachzuholen.
+
+Kantonale Covid-19-Verordnung
+
+711.13
 
 ____________________
 1
@@ -92,8 +104,13 @@ NG 711.1
 5
 NG 141.1
 6
-Fassung gemäss Regierungsratsbeschluss vom 7. Dezember 2020, A 2020, 2404, in
+Fassung gemäss Regierungsratsbeschluss vom 7. Dezember 2020, A 2020, 2404; in
 Kraft seit 10. Dezember 2020
+7
+Fassung gemäss Regierungsratsbeschluss vom 15. Dezember 2020, A 2021, 6; in Kraft
+seit 1. Januar 2021
 2
 
-2
+Stand: 1. Januar 2021
+
+3
