@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "561.121"
 title: "Verordnung über die Swisslos-Sportfonds-Kommission und die Verwendung der Mittel aus dem Swisslos-Sportfonds"
 lang: "de"
-version: "2012-11-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.121/versions/2330/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.121/versions/7211/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3032"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über die Swisslos-Sportfonds-Kommission und die Verwendung der Mitte
 
 (Swisslos-Sportfonds-Verordnung)
 
-Vom 6. November 2012 (Stand 11. November 2012)
+Vom 6. November 2012 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 7 Abs. 4 und § 8 Abs. 3 des Sportgesetzes vom 18. Mai 2011[^1],
+gestützt auf § 7 Abs. 4 und § 8 Abs. 3 des Sportgesetzes vom 18. Mai 2011[^1], auf § 2 des Einführungsgesetzes zum Bundesgesetz über Geldspiele (EG BGS) vom 24. Juni 2020[^2] sowie auf Art. 2 der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020)[^3], \*
 
 beschliesst:
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>2</sup> Aus den Mitteln des Swisslos-Sportfonds können Beiträge ausgerichtet werden namentlich für:
 
-- a) Die Erstellung, den Ausbau und die Instandsetzung von Bauten und Anlagen, die dem Sport dienen, soweit die Bau- und Unterhaltspflicht nicht dem Staat obliegt;
+- a) die Erstellung, den Ausbau und die Instandsetzung von Bauten und Anlagen, die dem Sport dienen, soweit die Bau- und Unterhaltspflicht nicht dem Staat obliegt;
 - b) Sportverbände, Sportvereine und andere Organisationen, welche die Interessen des Sports und der Gesundheit pflegen und fördern;
 - c) den Kauf von Sportmaterial;
 - d) Projekte im Bereich Leistungssport und
@@ -63,7 +63,7 @@ beschliesst:
 
 ###### § 6
 
-<sup>1</sup> Auf Beiträge aus dem Swisslos-Fonds besteht kein Rechtsanspruch.
+<sup>1</sup> Auf Beiträge aus dem Swisslos-Sportfonds besteht kein Rechtsanspruch.
 
 ###### § 7 Organisation und Verwaltung
 
@@ -78,11 +78,11 @@ beschliesst:
 <sup>1</sup> Aus den Swisslos-Sportfonds-Mitteln werden jährlich ausgeschieden:
 
 - a) Ein Beitrag an den Reservefonds, solange bis dieser mindestens die Höhe eines durchschnittlichen Jahresaufwands erreicht, und
-- b) ein Betrag, der von der Vorsteherin oder vom Versteher des Erziehungsdepartements für besondere sportliche Zwecke verwendet werden kann.
+- b) ein Betrag, der von der Vorsteherin oder vom Vorsteher des Erziehungsdepartements für besondere sportliche Zwecke verwendet werden kann.
 
 <sup>2</sup> Der Beitrag an den Reservefonds und der Betrag für besondere sportliche Zwecke werden jährlich von der Swisslos-Sportfonds-Kommission in das Budget eingestellt.
 
-# III. Wahl, Zusammensetzung, Organistion und Kompetenzen der Swisslos-Sportfonds-Kommission
+# III. Wahl, Zusammensetzung, Organisation und Kompetenzen der Swisslos-Sportfonds-Kommission
 
 ###### § 9
 
@@ -101,7 +101,7 @@ beschliesst:
 <sup>1</sup> Die Swisslos-Sportfonds-Kommission hat folgende Kompetenzen und Aufgaben:
 
 - a) Sie erstellt das Jahresbudget; das Jahresbudget ist dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat bis am 1. Dezember des Vorjahrs vorzulegen;
-- b) sie erstellt die Jahresrechung und die Bilanz; Jahresrechnung, Bilanz und Jahresrechnung sind dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat bis am 31. Juni des Folgejahrs vorzulegen;
+- b) sie erstellt die Jahresrechnung und die Bilanz; Jahresrechnung und Bilanz sind dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat bis am 30. Juni des Folgejahrs vorzulegen;
 - c) sie prüft die an den Swisslos-Sportfonds gerichteten Gesuche;
 - d) sie entscheidet über Beiträge im Rahmen des bewilligten Budgets;
 - e) sie beantragt dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat Beiträge ausserhalb des bewilligten Budgets;
@@ -140,7 +140,7 @@ beschliesst:
 
 # VI. Schlussbestimmung
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2] Auf den gleichen Zeitpunkt wird die Verordnung betreffend die Verwendung des dem Kanton Basel-Stadt zufallenden Gewinnanteils aus den Sport-Toto-Wettbewerben vom 12. Januar 1987 aufgehoben.
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4] Auf den gleichen Zeitpunkt wird die Verordnung betreffend die Verwendung des dem Kanton Basel-Stadt zufallenden Gewinnanteils aus den Sport-Toto-Wettbewerben vom 12. Januar 1987 aufgehoben.
 
 KB 10.11.2012
 
@@ -149,12 +149,16 @@ KB 10.11.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 06.11.2012 | 11.11.2012 | Erlass | Erstfassung | KB 10.11.2012 |
+| 08.12.2020 | 01.01.2021 | Ingress | geändert | KB 12.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.11.2012 | 11.11.2012 | Erstfassung | KB 10.11.2012 |
+| Ingress | 08.12.2020 | 01.01.2021 | geändert | KB 12.12.2020 |
 
 [^1]: SG 371.100.
-[^2]: Wirksam seit 11. 11. 2012.
+[^2]: SG 561.100
+[^3]: SG 561.110
+[^4]: Wirksam seit 11. 11. 2012.
