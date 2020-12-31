@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.300"
 title: "Gesetz über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2017-12-31"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.300/versions/2480/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.300/versions/2911/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die wirkungsorientierte Steuerung von Aufgaben und Finanzen
 
 (GAF)
 
-Vom 05.06.2012 (Stand 31.12.2017)
+Vom 05.06.2012 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -357,6 +357,16 @@ beschliesst:
 
 <sup>4</sup> Über Vorhaben mit neuen Ausgaben, die der Grosse Rat beschlossen hat, wird eine Abrechnung erstellt. Diese wird mit dem Jahresbericht mit Jahresrechnung ausgewiesen.
 
+###### § 31a \* Verpflichtungskredit für Bauten
+
+<sup>1</sup> Ein separater Verpflichtungskredit für die Ausführung bei Bauten entfällt, wenn der geplante Aufwand für Projektierung und Ausführung feststeht und der gesamte Verpflichtungskredit vom Grossen Rat beschlossen wurde.
+
+<sup>2</sup> Der Regierungsrat gibt nach Vorliegen der Projektierung die Ausführung frei.
+
+<sup>3</sup> Übersteigt der Aufwand für Projektierung und Ausführung den vom Grossen Rat beschlossenen Verpflichtungskredit, beschliesst der Grosse Rat den Zusatzkredit. Der Beschluss unterliegt ab Fr. 5 Mio. dem Ausgabenreferendum gemäss § 31 Abs. 3.
+
+<sup>4</sup> Der Grosse Rat kann mit dem Beschluss über den Verpflichtungskredit gemäss Absatz 1 beschliessen, dass ihm die Freigabe der Ausführung unterbreitet wird. Dieser Beschluss unterliegt nicht dem Ausgabenreferendum.
+
 ###### § 32 Ausgabenbremse
 
 <sup>1</sup> Neue Ausgaben, die dem Ausgabenreferendum unterstehen, unterliegen der Zustimmung der absoluten Mehrheit aller Mitglieder des Grossen Rats.
@@ -424,7 +434,7 @@ beschliesst:
 
 <sup>3</sup> Spezialfinanzierungen werden nicht verzinst. Ausnahmen bedürfen einer gesetzlichen Grundlage.
 
-<sup>4</sup> Swisslos-Fonds und Swisslos-Sportfonds werden als Spezialfinanzierungen geführt.
+<sup>4</sup> … \*
 
 ### 4.2. Bewertung
 
@@ -512,6 +522,18 @@ beschliesst:
 
 <sup>2</sup> Soweit die Kompetenzen des Regierungsrats dafür nicht ausreichen, legt der Grosse Rat durch befristete Gesetze oder Dekrete die inhaltlichen Ziele, die Rahmenbedingungen, die Dauer und seine Mitwirkung fest.
 
+###### § 47a \* Grundsätze für die Führung von Immobilien
+
+<sup>1</sup> Die Immobilienstandorte werden optimiert und konzentriert.
+
+<sup>2</sup> Bei der Beschaffung der Immobilien ist das beste Kosten-Nutzen-Verhältnis unter Berücksichtigung der wirtschaftlichen, sozialen und ökologischen Entwicklung sicherzustellen.
+
+<sup>3</sup> Immobilien für eine dauerhafte öffentliche Aufgabenerfüllung werden in der Regel im Eigenbestand geführt.
+
+<sup>4</sup> Bei Immobilien für eine nicht dauerhafte öffentliche Aufgabenerfüllung, wenn eine kurzfristige oder Übergangsnutzung vorliegt sowie bei kleinen Flächen, ist die Führung im Fremdbestand möglich.
+
+<sup>5</sup> Der absehbare Immobilienbedarf für die öffentliche Aufgabenerfüllung soll mit geeigneten Grundstücken gesichert werden.
+
 # 6. Übergangs- und Schlussbestimmungen
 
 ###### § 48 Neubewertung
@@ -578,6 +600,9 @@ Schmid
 | 01.03.2016 | 31.12.2017 | § 5 Abs. 4 | eingefügt | 2017/9-02 |
 | 01.03.2016 | 31.12.2017 | § 5 Abs. 5 | eingefügt | 2017/9-02 |
 | 01.03.2016 | 31.12.2017 | § 5 Abs. 6 | eingefügt | 2017/9-02 |
+| 16.06.2020 | 01.01.2021 | § 31a | eingefügt | 2020/15-02 |
+| 16.06.2020 | 01.01.2021 | § 47a | eingefügt | 2020/15-02 |
+| 30.06.2020 | 01.01.2021 | § 37 Abs. 4 | aufgehoben | 2020/15-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -587,5 +612,8 @@ Schmid
 | § 5 Abs. 4 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
 | § 5 Abs. 5 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
 | § 5 Abs. 6 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
+| § 31a | 16.06.2020 | 01.01.2021 | eingefügt | 2020/15-02 |
+| § 37 Abs. 4 | 30.06.2020 | 01.01.2021 | aufgehoben | 2020/15-07 |
+| § 47a | 16.06.2020 | 01.01.2021 | eingefügt | 2020/15-02 |
 
 [^1]: SAR 612.100
