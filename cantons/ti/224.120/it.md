@@ -1,119 +1,54 @@
 ---
 jurisdiction: "TI"
 number: "224.120"
-title: "Regolamento concernente le tasse per le prestazioni del registro di commercio"
+title: "Regolamento concernente gli emolumenti per le prestazioni dell’Ufficio del registro di commercio"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/131489/it"
+version: "2021-01-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/727"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23394"
-format: "pdf"
+format: "portal-html"
 ---
 
-224.120
-
 Regolamento
-concernente le tasse per le prestazioni del registro di commercio
-(del 21 ottobre 2014)
+
+concernente gli emolumenti per le prestazioni dell’Ufficio del registro di commercio
+
+(del 16 dicembre 2020)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-visti l’articolo 9 dell’ordinanza sulle tasse in materia di registro di commercio del 3 dicembre 1954
-e l’articolo 10 della legge cantonale sul registro di commercio del 12 marzo 1997
+
+visti l’ordinanza sugli emolumenti in materia di registro di commercio del 6 marzo 2020 (OEmol-RC) e l’articolo 10 della legge cantonale sul registro di commercio del 12 marzo 1997,
+
 decreta:
-Art. 1
-1.
 
-Il Registro di commercio applica le seguenti tasse:
+###### Art. 1
 
-3.
-4.
-5.
+L’Ufficio del registro di commercio riscuote i seguenti emolumenti:
 
-rilascio di un estratto di ditta individuale, società in nome collettivo
-e società in accomandita
-rilascio di un estratto di società anonima, società in accomandita
-per azioni, società a garanzia limitata, società cooperativa,
-associazione, fondazione e succursale
-rilascio di un estratto di società in via telegrafica
-rilascio di estratti speciali (proprietà intellettuale)
-rilascio di dichiarazioni
+| 1. | Allestimento di un estratto legalizzato di un ente giuridico | fr. 50.– |
+|---|---|---|
+| 2. | Allestimento di un estratto legalizzato di un ente giuridico prima della pubblicazione dell’iscrizione nel FUSC | fr. 100.– |
+| 3. | Allestimento di esemplare di statuto legalizzato di un ente giuridico | fr. 50.– |
+| 4. | Allestimento di altre attestazioni | fr. 80.– |
+| 5. | Allestimento di copie semplici di notificazioni e documenti giustificativi (per singola iscrizione) | fr. 1.– per pagina min. fr. 10.– max. fr. 120.– |
+| 6. | Legalizzazione di notificazioni e documenti giustificativi (per singola iscrizione), supplemento alla cifra 5 | fr. 50.– |
+| 7. | Legalizzazione di una firma | fr. 20.-- |
+| 8. | Visione di notificazioni e documenti giustificativi | fr. 100.– all’ora |
+| 9. | Compilazione di notificazioni | fr. 150.– all’ora |
+| 10. | Avviso di rifiuto dell’iscrizione, esame preliminare di notificazioni e documenti giustificativi, e informazioni e pareri giuridici | fr. 250.– all’ora |
 
-6.
-7.
+###### Art. 2
 
-rilascio di una copia di istanza autenticata
-rilascio di una copia di documenti giustificativi
+L’importo degli emolumenti per le prestazioni precedenti l’entrata in vigore del presente regolamento è retto dal diritto anteriore.
 
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
+###### Art. 3
 
-rilascio dell’attestazione di copia autentica su documento
-rilascio di una copia dello statuto senza autentica
-rilascio di una copia dello statuto con autentica
-ricerca di documenti (costo per documento)
-visione di documenti (costo per documento)
-invio di documenti all’estero costo effettivo dell’invio, min.
-autentica di una firma
-esame dell’ammissibilità di ditte o di nomi
-esame dell’ammissibilità di ditte o di nomi che richiedono ricerche
-speciali
-esame preliminare di atti pubblici, statuti o documenti
+Il regolamento concernente le tasse per le prestazioni del registro di commercio del 21 ottobre 2014 è abrogato.
 
-2.
+###### Art. 4
 
-17.
-18.
-19.
-20.
-21.
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il 1° gennaio 2021.
 
-stesura istanza per ditta individuale, società in nome collettivo e
-società in accomandita
-stesura istanza per tutti gli altri enti giuridici
-avviso di rigetto max. fino all’importo della tassa di iscrizione
-dell’ente giuridico secondo gli articoli 1-8 dell’ordinanza sulle tasse
-in materia di registro di commercio del 3 dicembre 1954
-rinvio atti
-
-fr. 20.–
-fr. 50.–
-fr. 100.–
-fr. 100.–
-da fr. 10.– a
-fr. 100.–
-fr. 10.–
-fr. 2.– per
-foglio, min. fr.
-10.–
-fr. 10.–
-fr. 30.–
-fr. 40.–
-fr. 10.–
-fr. 10.–
-fr. 10.–
-fr. 10.–
-fr. 50.–
-da fr. 100.– a
-fr. 500.–
-fr. 250.–
-all’ora, min.
-fr. 200.–
-fr. 20.–
-da fr. 50.– a
-fr. 100.–
-min. fr. 50.–,
-da fr. 10.– a
-fr. 50.–
-
-Art. 2
-Il regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed
-entra in vigore il 1° gennaio 2015.
-Pubblicato nel BU 2014, 477.
-
-1
+Pubblicato nel BU **2020**, 395.
