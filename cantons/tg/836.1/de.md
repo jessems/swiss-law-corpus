@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.1/versions/1558/show_as_json"
+version: "2021-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.1/versions/2285/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17874"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über die Familienzulagen
 
-vom 10.09.2008 (Stand 01.01.2019)
+(Familienzulagengesetz, TG FamZG)
+
+vom 10.09.2008 (Stand 01.01.2021)
 
 # 1. Allgemeine Bestimmungen
 
@@ -21,9 +23,13 @@ vom 10.09.2008 (Stand 01.01.2019)
 
 <sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Familienzulagen[^1].
 
+###### § 1a \* Höhe der Ausbildungszulage
+
+<sup>1</sup> Die Ausbildungszulage beträgt Fr. 280 pro Monat.
+
 ###### § 2 Anerkennung von Familienausgleichskassen
 
-<sup>1</sup> Berufliche und zwischenberufliche Familienausgleichskassen werden anerkannt, wenn ihnen mindestens fünf Arbeitgeber angehören, welche insgesamt mindestens 1 000 Arbeitnehmerinnen oder Arbeitnehmer beschäftigen.
+<sup>1</sup> Berufliche und zwischenberufliche Familienausgleichskassen werden anerkannt, wenn ihnen mindestens fünf Arbeitgeber angehören, welche insgesamt mindestens 1'000 Arbeitnehmerinnen oder Arbeitnehmer beschäftigen.
 
 <sup>2</sup> Das Departement für Finanzen und Soziales ist für die Anerkennung zuständig. \*
 
@@ -100,12 +106,12 @@ vom 10.09.2008 (Stand 01.01.2019)
 
 <sup>1</sup> Den Bestimmungen über die Familienzulagen für Nichterwerbstätige sind zusätzlich unterstellt:
 
-- 1. Arbeitnehmerinnen und Arbeitnehmer, die nach Artikel 13 Absatz 3 Satz 2 des Bundesgesetzes[^2] keinen Anspruch auf Familienzulagen haben;
+- 1. Arbeitnehmerinnen und Arbeitnehmer, die nach Art. 13 Abs. 3 Satz 2 des Bundesgesetzes[^2] keinen Anspruch auf Familienzulagen haben;
 - 2. nichterwerbstätige Versicherte, die vor dem 1. Januar nach Vollendung des 20. Altersjahres keine Beiträge an die AHV schulden.
 
 ###### § 15 Finanzierung
 
-<sup>1</sup> Nichterwerbstätige haben einen Anteil von höchstens 50 Prozent ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^3] übersteigen. \*
+<sup>1</sup> Nichterwerbstätige haben einen Anteil von höchstens 50 Prozent ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^3] übersteigen. \*
 
 <sup>2</sup> Der Regierungsrat legt den Beitragssatz fest. \*
 
@@ -115,7 +121,7 @@ vom 10.09.2008 (Stand 01.01.2019)
 
 ###### § 16 Übergangsbestimmung
 
-<sup>1</sup> Die Anerkennung bestehender beruflicher oder zwischenberuflicher Familienausgleichskassen wird widerrufen, wenn sie die Voraussetzungen gemäss § 2 Absatz 1 nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes erfüllen.
+<sup>1</sup> Die Anerkennung bestehender beruflicher oder zwischenberuflicher Familienausgleichskassen wird widerrufen, wenn sie die Voraussetzungen gemäss § 2 Abs. 1 nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes erfüllen.
 
 ###### § 17 Aufhebung bisherigen Rechtes
 
@@ -132,6 +138,7 @@ ABl. 38/2008
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 10.09.2008 | 01.01.2009 | Erstfassung | ABl. 38/2008 |
+| § 1a | 11.09.2019 | 01.01.2021 | eingefügt | 38/2019 |
 | § 2 Abs. 2 | 06.12.2017 | 01.01.2019 | geändert | 50/2017 |
 | § 5 Abs. 2, 2. | 29.06.2012 | 01.01.2013 | geändert | 36/2012 |
 | Titel 2. | 29.06.2012 | 01.01.2013 | geändert | 36/2012 |
