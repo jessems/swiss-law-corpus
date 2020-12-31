@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien und die Präventions- und Interventionsbeiträge"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/9681/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/221999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Reglement über die Versicherungsprämien und die
 Präventions- und Interventionsbeiträge *
-Vom 18. Februar 2015 (Stand 1. Januar 2020)
-
+Vom 18. Februar 2015 (Stand 1. Januar 2021)
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 gestützt auf § 6 Absatz 3 des Sachversicherungsgesetzes vom 12. Januar
 19811),
@@ -34,6 +33,8 @@ Der lndex der Versicherungswerte für das Jahr 2018 beträgt 137 Punkte. *
 Der lndex der Versicherungswerte für das Jahr 2019 beträgt 137 Punkte. *
 6
 Der lndex der Versicherungswerte für das Jahr 2020 beträgt 137 Punkte. *
+7
+Der lndex der Versicherungswerte für das Jahr 2021 beträgt 137 Punkte. *
 
 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung,
 Tarifsätze (Versicherungsprämie, Präventions- und Interventionsbeitrag)
@@ -64,9 +65,6 @@ CHF --.07
 b.
 Gebäudeklasse 2:
 CHF --.12
-c.
-Gebäudeklasse 3:
-CHF --.17
 1) GS 27.690, SGS 350
 
 * Änderungstabellen am Schluss des Erlasses
@@ -77,11 +75,14 @@ GS 2015.020
 
 350.115
 
+c.
+Gebäudeklasse 3:
 d.
 Minimalbetrag pro Objekt:
 3
 Während der Bauzeit gilt Gebäudeklasse 1.
 
+CHF --.17
 CHF 3.35
 
 § 3
@@ -115,7 +116,8 @@ h.
 Betriebsklasse 8
 CHF 4.54
 3
-Präventions- und Interventionsbeitragssatz: *
+*
+Präventions- und Interventionsbeitragssatz:
 a.
 Betriebsklasse 1
 -b.
@@ -147,11 +149,6 @@ Gebäudeklassen, Betriebszuschläge und allfällige Rabatte für schadenverhüte
 Gebäude, die ausschliesslich Wohnzwecken dienen, werden wie bisher nicht
 höher als in Gebäudeklasse 2 eingestuft.
 
-2 Grundstückversicherung und Gebäude-Wasserschadenversicherung
-§ 6
-Grundstückversicherung
-1bis
-Der Index der Prämien für das Jahr 2020 beträgt 137 Punkte. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.020
@@ -159,8 +156,13 @@ GS 2015.020
 350.115
 
 3
-1
 
+2 Grundstückversicherung und Gebäude-Wasserschadenversicherung
+§ 6
+Grundstückversicherung
+1bis
+Der Index der Prämien für das Jahr 2021 beträgt 137 Punkte. *
+1
 Die Prämien der Grundstückversicherung betragen:
 a. * Grundtaxe pro Grundstück (für Eigentümer mit mehreren
 Grundstücken werden die Grundtaxen bis zu 6 Grundstücken voll verrechnet, für weitere Grundstücke werden die
@@ -232,6 +234,15 @@ CHF --.06,
 8.
 Jahresminimalprämie pro Objekt
 CHF 34.50.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2015.020
+
+4
+
+350.115
+
 § 8
 Mahngebühren
 1
@@ -243,10 +254,10 @@ GS 2015.020
 
 350.115
 
-4
+5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -466,18 +477,38 @@ geändert
 
 GS 2019.064
 
+16.09.2020
+
+01.01.2021
+
+§ 1 Abs. 7
+
+eingefügt
+
+GS 2020.106
+
+16.09.2020
+
+01.01.2021
+
+§ 6 Abs. 1bis
+
+geändert
+
+GS 2020.106
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.020
 
 350.115
 
-5
+6
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -565,6 +596,16 @@ eingefügt
 
 GS 2019.064
 
+§ 1 Abs. 7
+
+16.09.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.106
+
 Titel 1
 
 20.09.2017
@@ -634,6 +675,16 @@ GS 2018.086
 geändert
 
 GS 2019.064
+
+§ 6 Abs. 1bis
+
+16.09.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.106
 
 § 6 Abs. 1, lit. a.
 
