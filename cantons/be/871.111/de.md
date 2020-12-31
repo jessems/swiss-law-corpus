@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.111"
 title: "Feuerschutz- und Feuerwehrverordnung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/101668/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/242339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19786"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 871.111
 
 Feuerschutz- und Feuerwehrverordnung * (FFV)
-vom 11.05.1994 (Stand 01.09.2014)
+vom 11.05.1994 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 44 Absätze 3 und 4 sowie auf Artikel 46 des Feuerschutzund Feuerwehrgesetzes vom 20. Januar 19941)(FFG),
@@ -24,16 +24,18 @@ beschliesst:
 1 Geltungsbereich
 Art. 1
 1
-Diese Verordnung regelt die Bereiche Feuerschutz, Kaminfegerwesen, Feuerwehr und Löschwasserversorgung. *
+Diese Verordnung regelt die Bereiche Feuerschutz, Reinigung und Kontrolle
+von Feuerungs- und Abgasanlagen, Feuerwehr und Löschwasserversorgung. *
 
 2 Feuerschutz
 2.1 Baulicher Feuerschutz *
 Art. 2 *
 Anforderungen an den Feuerschutz
 1
-Bauten und Anlagen im Kanton Bern sind so zu erstellen und zu betreiben,
-dass sie nach den anerkannten Regeln der Baukunde und der Technik gegen
-Feuer geschützt sind, der Entstehung und Ausbreitung von Bränden und Explosionen vorgebeugt wird und die Sicherheit von Personen und Tieren im Brandfall sowie der Rettungskräfte im Interventionsfall gewährleistet ist.
+Bauten und Anlagen im Kanton sind so zu erstellen und zu betreiben, dass
+sie nach den anerkannten Regeln der Baukunde und der Technik gegen Feuer
+geschützt sind, der Entstehung und Ausbreitung von Bränden und Explosionen
+vorgebeugt wird und die Sicherheit von Personen und Tieren im Brandfall sowie der Rettungskräfte im Interventionsfall gewährleistet ist. *
 2
 
 Die anerkannten Regeln der Baukunde und der Technik hält in jedem Fall ein,
@@ -89,35 +91,44 @@ Art. 4
 Feuerschutzauflagen
 1
 Die GVB setzt die Feuerschutzauflagen und Bedingungen folgender Gebäudekategorien fest:
-a
-b
-
-Industrie- und Gewerbebauten,
-Beherbergungs- und Gastgewerbebetriebe, einschliesslich Spitäler, Alters- und Pflegeheime,
+a * Industrie- und grosse Gewerbebauten,
+b * Bauten für die Beherbergung oder Pflege von mehr als 19 Personen sowie Gastgewerbebetriebe,
 c * Gebäude, in denen sich vorübergehend oder ständig viele Menschen aufhalten, wie beispielsweise Geschäfte mit über 1200 m² Verkaufsfläche,
-Schulanlagen, grössere Bürobauten, Theater, Kinos und Tanzbetriebe,
-d
-Anlagen zur Lagerung und zum Umschlag von feuergefährlichen Stoffen
-und Waren,
+Schulanlagen, grosse Bürobauten, Theater, Kinos und Tanzbetriebe,
+d * Gebäude und Anlagen mit erhöhtem Brandrisiko,
 e
 Hochhäuser und
-f
-Einstellhallen für mehr als 50 Fahrzeuge.
+f * Einstellhallen für 50 oder mehr Fahrzeuge.
 2
-Bei allen anderen Gebäuden ist die Gemeinde hiefür zuständig.
+Bei allen anderen Gebäuden ist die Gemeinde unter Vorbehalt von Artikel 4a
+hierfür zuständig. *
 3
 
-Die Feuerschutzauflagen und Bedingungen werden im Baubewilligungsverfahren oder, wo ein Plan- oder Anlagegenehmigungsverfahren nach dem Gesetz vom 4. November 1992 über Arbeit, Betriebe und Anlagen 1) durchgeführt
-werden muss, im Rahmen dieses Verfahrens festgelegt.
+Die Feuerschutzauflagen und Bedingungen werden im Baubewilligungsverfahren oder, wo keine Baubewilligung erforderlich ist, im Plangenehmigungsverfahren nach Artikel 7 des Bundesgesetzes vom 13. März 1964 über die
+Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG)2) festgelegt. *
 
-1)
+2)
 
-BSG 832.01
+SR 822.11
 
 3
 
 871.111
 
+Art. 4a *
+Brandschutznachweis
+1
+Die Bauherrin oder der Bauherr kann bei in die Zuständigkeit der Gemeinde
+fallenden Gebäuden der Qualitätssicherungsstufe 1 im Bewilligungsverfahren
+einen Brandschutznachweis einreichen.
+2
+
+Der Brandschutznachweis umfasst die baulichen, technischen, organisatorischen und abwehrenden Brandschutzmassnahmen und ist nach den Vorgaben
+der GVB zu erstellen.
+3
+
+Die Brandschutzmassnahmen werden in Anwendung von Artikel 4 Absatz 3 in
+die Bewilligung aufgenommen.
 Art. 5
 Baukontrollen
 1
@@ -150,6 +161,10 @@ Nachkontrollen
 Die zuständige Behörde kann nach der Mängelbehebung eine Nachkontrolle
 durchführen.
 
+871.111
+
+4
+
 2.3 Periodische Feuerschutzkontrollen (Feuerschau)
 Art. 9 *
 Zuständigkeiten
@@ -164,10 +179,6 @@ gewerblicher Mischnutzung und in Hochhäusern durch. *
 3
 
 Alle übrigen Gebäude fallen unter die Eigenkontrolle.
-
-871.111
-
-4
 
 4
 
@@ -197,21 +208,31 @@ Festgestellte Mängel sind ohne Verzug zu beheben.
 
 3
 
-Die Feuerschutzkontrollen von Feuerungs- und Rauchgasabzugsanlagen im
-Rahmen ihrer Reinigung bleiben vorbehalten.
+Die Feuerschutzkontrollen von Feuerungs- und Abgasanlagen im Rahmen ihrer Reinigung bleiben vorbehalten. *
+Art. 11a * 1a. Technische Brandschutzmassnahmen
+1
+Technische Brandschutzmassnahmen wie Brandmeldeanlagen und Sprinkleranlagen, die in einem Bewilligungsverfahren festgelegt wurden, müssen gemäss den anerkannten Regeln der Technik durch eine akkreditierte Stelle
+kontrolliert werden.
+
+5
+
+871.111
+
+2
+
+Nach Durchführung der Kontrolle ist der GVB innert Monatsfrist eine Bestätigung einzureichen.
 Art. 12 *
 2. Aufsicht
 1
 Für die feuerschutztechnische Aufsicht über die der Eigenkontrolle zugeordneten Gebäude sind zuständig:
-a
+a * die GVB für Gebäude nach Artikel 4 Absatz 1, für technische Brandschutzmassnahmen nach Artikel 11a und für die Reinigung von
+Feuerungs- und Abgasanlagen nach Artikel 21 bis 23,
 b
-
-die GVB für Gebäude nach Artikel 4 Absatz 1,
 die Gemeinden für alle übrigen Objekte.
 2
 Die Aufsicht besteht namentlich darin, erhebliche Feuerschutzmängel durch
 die Gebäudeeigentümerin oder den Gebäudeeigentümer beheben zu lassen
-(Art. 39 und 40 FFG1)).
+(Art. 39 und 40 FFG3)).
 
 2.4 Feueraufsicht der Gemeinden
 Art. 13
@@ -219,15 +240,6 @@ Art. 13
 Die Gemeinden wählen zur Erfüllung ihrer Feuerschutzaufgaben eine oder
 mehrere Feueraufseherinnen bzw. einen oder mehrere Feueraufseher und
 gewährleisten ihre Stellvertretung.
-
-1)
-
-BSG 871.11
-
-5
-
-871.111
-
 2
 
 Als Feueraufseherin bzw. als Feueraufseher können nur Personen gewählt
@@ -236,156 +248,215 @@ werden, welche die von der GVB festgelegten Anforderungen erfüllen.
 
 Die Wahl der Feueraufseherin bzw. des Feueraufsehers ist der GVB mitzuteilen.
 
-3 Kaminfegerwesen
-3.1 Voraussetzungen für die Ausübung des Kaminfegermeisterberufs
+3 Reinigung und Kontrolle von Feuerungs- und Abgasanlagen *
+3.1 Konzession für Kaminfegerinnen und Kaminfeger *
 Art. 14
-Patentpflicht
+Konzessionspflicht und Aufsicht *
 1
-Für die Ausübung des Berufs einer Kaminfegermeisterin bzw. eines Kaminfegermeisters ist ein Patent erforderlich.
+Für die Reinigung und Kontrolle von Feuerungs- und Abgasanlagen im
+Kanton ist eine Konzession zur Berufsausübung als Kaminfegerin oder Kaminfeger erforderlich. *
 2
 
-Das Patent wird von der GVB erteilt.
-
-Art. 15 *
-Patentierungsverfahren
-1
-Die Bewerberin oder der Bewerber um ein Kaminfegermeisterpatent hat ein
-schriftliches Gesuch mit folgenden Unterlagen an die GVB zu richten:
-a
-b
-c
-
-Zeugnis über die bestandene Kaminfegerlehrabschlussprüfung,
-Ausweis über die bestandene eidgenössische Meisterprüfung,
-Strafregisterauszug.
-2
-Die GVB kann weitere gleichwertige Zeugnisse und Ausweise anerkennen.
-
-3.2 Kaminfegerkreise
-Art. 16
-Kreiseinteilung
-1
-Der Regierungsrat hat bei der Kaminfegerkreiseinteilung darauf zu achten,
-dass die zu verrichtende Arbeit auf die verschiedenen Kreise möglichst gleichmässig verteilt wird.
-2
-
-Grössere Gemeinden können in mehrere Kaminfegerkreise eingeteilt werden.
-
+Die GVB ist Konzessions- und Aufsichtsbehörde für die Kaminfegerinnen und
+Kaminfeger. *
 3
 
-Die Volkswirtschaftsdirektion ist ermächtigt, kleinere Kreisänderungen vorzunehmen.
+Sie führt über alle konzessionierten Kaminfegerinnen und Kaminfeger eine öffentlich zugängliche Liste. *
+3)
 
-3.3 Wahl der Kreisinhaberin bzw. des Kreisinhabers
-Art. 17
-Wahl
-1
-Die GVB schreibt die Neubesetzung eines Kaminfegerkreises öffentlich aus. *
+BSG 871.11
 
 871.111
 
 6
 
+4
+
+Das öffentliche Beschaffungsrecht ist auf die Konzessionsvergabe nicht anwendbar. *
+Art. 15 *
+Konzessionsvoraussetzungen *
+1
+Die Bewerberin oder der Bewerber um eine Konzession hat ein schriftliches
+Gesuch mit folgenden Unterlagen an die GVB zu richten: *
+a*
+b*
+c*
+d*
+e*
+f*
+g*
+
+Eidgenössisches Meisterdiplom als Kaminfegerin oder Kaminfeger,
+Wohnsitzbescheinigung,
+Strafregisterauszug,
+Handlungsfähigkeitszeugnis,
+Handelsregisterauszug,
+Betreibungsregisterauszug,
+Nachweis über eine Berufs- oder Betriebshaftpflichtversicherung mit einer
+Deckungssumme von mindestens fünf Millionen Franken,
+h * Selbstdeklaration über die Einhaltung der Qualitätsstandards der Branche, insbesondere für die umweltgerechte Abfallentsorgung,
+i * Selbstdeklaration über die Einhaltung der Arbeitsschutzbestimmungen,
+die orts- und branchenüblichen Arbeitsbedingungen sowie die Lohngleichheit von Frau und Mann.
+2
+Die GVB kann weitere gleichwertige Ausbildungen anerkennen. Sie richtet
+sich dabei nach den vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) anerkannten Berufen. *
+3
+
+a
+b
+
+Die Konzession *
+kann mit der Auflage verbunden werden, Weiterbildungskurse zu besuchen,
+legt nötigenfalls alle weiteren Bedingungen und Auflagen fest.
+
+3.2 Konzessionsgebühr und -dauer *
+Art. 15a * Gebühr
+1
+Für die erstmalige Erteilung der Konzession erhebt die GVB eine pauschale
+Gebühr von 400 Franken.
+Art. 16
+Dauer und Einhaltung der Konzession *
+1
+Die Konzession wird unbefristet erteilt. *
 2
 
-Sie wählt im Anschluss an die öffentliche Ausschreibung und nach Rücksprache mit den betroffenen Gemeinden für jeden Kaminfegerkreis je eine patentierte Kaminfegermeisterin zur Kreisinhaberin oder einen patentierten Kaminfegermeister zum Kreisinhaber. *
+Die Einhaltung der Konzession wird von der GVB durch Selbstdeklaration periodisch überprüft, mindestens alle drei Jahre. *
 3
 
 …*
-
-4
-
-Die Wahl erfolgt für eine Amtsdauer von vier Jahren; die Kreisinhaberin bzw.
-der Kreisinhaber ist nach Rücksprache mit den betroffenen Gemeinden wiederwählbar, längstens bis zum Ende des Monats, in dem sie bzw. er das 65. Altersjahr zurückgelegt hat. *
-Art. 18
-Wohnsitz
-1
-Die Ernennung zur Kreisinhaberin bzw. zum Kreisinhaber beinhaltet grundsätzlich die Wohnsitzpflicht im Kreisgebiet.
-2
-
-Die Wahlbehörde kann in begründeten Fällen Ausnahmen gestatten.
-
-Art. 19 *
-Vorzeitiger Rücktritt
-1
-Will eine Kreisinhaberin oder ein Kreisinhaber vorzeitig zurücktreten, hat sie
-oder er dies der GVB wenigstens neun Monate vorher schriftlich mitzuteilen.
-Art. 20
-Mitarbeiterinnen und Mitarbeiter
-1
-Die Kreiskaminfegermeisterin bzw. der Kreiskaminfegermeister darf nur Mitarbeiterinnen und Mitarbeiter anstellen, die die Kaminfegerlehrabschlussprüfung
-erfolgreich bestanden haben.
-2
-
-Die Kreiskaminfegermeisterin bzw. der Kreiskaminfegermeister ist für die
-beruflichen Verrichtungen seiner Mitarbeiterinnen und Mitarbeiter sowie der
-Lehrlinge nach den Bestimmungen des Obligationenrechts verantwortlich.
-
-3.4 Reinigung von Feuerungsanlagen
-Art. 21
-Reinigungsturnus
-1
-Die Kaminfegermeisterin bzw. der Kaminfegermeister hat die Feuerungs- und
-Rauchabzugsanlagen in ihrem bzw. seinem Kreis nach den in den Erläuterungen KFE 2 (Anhang 2) festgelegten Russfristen zu reinigen.
-Art. 22 *
-Reinigungsanzeige
-1
-Der Zeitpunkt der Kontrolle oder Reinigung ist den Betroffenen rechtzeitig, in
-der Regel jedoch mindestens drei Tage vorher, in geeigneter Weise anzukündigen.
 
 7
 
 871.111
 
-2
-
-Ist der Zugang zum betroffenen Gebäude am angekündigten Termin nicht
-möglich, so ist die zuständige Kaminfegermeisterin oder der zuständige Kaminfegermeister mindestens 24 Stunden vor der Kontrolle oder Reinigung zu benachrichtigen. Nicht eingehaltene Termine können in Rechnung gestellt werden.
-Art. 23
-Mängel
+3.3 Gewähr und Konzessionsverletzungen *
+Art. 17
+Gewähr für die einwandfreie Berufsausübung *
 1
-Nicht fristgerecht behobene Mängel, die die Kaminfegermeisterin bzw. der
-Kaminfegermeister im Rahmen der Reinigung gerügt hat, sind der Feueraufseherin bzw. dem Feueraufseher der Gemeinde zu melden.
+Gewähr für die einwandfreie Ausübung des Berufs als Kaminfegerin oder als
+Kaminfeger bietet, wer *
+a * über einen guten Ruf verfügt,
+b * ausreichende Kenntnisse der geltenden Brandschutzvorschriften nachweisen kann,
+c * den Betrieb zweckmässig, umweltgerecht und gemäss dem aktuellen
+Stand der Technik organisiert.
 2
-
-Die Feueraufseherin bzw. der Feueraufseher hat für die Mängelbehebung
-nach Artikel 7 und 8 zu sorgen.
-Art. 24 *
-Vorgehen bei Anständen
+Die Konzessionsinhaberin oder der Konzessionsinhaber *
+a * darf nur Mitarbeiterinnen und Mitarbeiter beschäftigen, welche die Kaminfegerlehrabschlussprüfung erfolgreich bestanden haben oder über eine
+gleichwertige Ausbildung verfügen, wobei sich die Gleichwertigkeit nach
+den vom SBFI anerkannten Berufen richtet,
+b * ist für die beruflichen Verrichtungen seiner Mitarbeiterinnen und Mitarbeiter sowie der Lernenden nach den Bestimmungen des Obligationenrechts
+(OR)4) verantwortlich.
+3–4
+…*
+Art. 17a * Konzessionsverletzung, Sanktionen und Rechtsweg
 1
-Bei berechtigten Beanstandungen der Berufsausübung oder der Rechnungsstellung kann die Hauseigentümerin oder der Hauseigentümer im Einvernehmen mit der Stammkaminfegermeisterin oder dem Stammkaminfegermeister
-die Inhaberin oder den Inhaber eines anderen Kreises beauftragen.
-2
-
-Im Streitfall entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter nach Rücksprache mit der GVB über die Zulässigkeit des Wechsels. *
-3
-
-Die neu beauftragte Kaminfegermeisterin oder der neu beauftragte Kaminfegermeister ist verpflichtet
-a*
-
-den Auftrag unter gleichzeitiger Meldung an das zuständige Regierungsstatthalteramt und an die GVB, zu übernehmen,
-b
-die entsprechenden Feuerungsanlagen bis zum Widerruf des Auftrags gemäss den geltenden Reinigungsfristen zu reinigen,
-c
-der zuständigen Stammkaminfegermeisterin oder dem zuständigen
-Stammkaminfegermeister jede ausgeführte Reinigung zu melden.
-4
-Für die Führung der administrativen Reinigungskontrolle bleibt die Stammkaminfegermeisterin bzw. der Stammkaminfegermeister verantwortlich.
-Art. 25
-Reinigungs- und Mängelkontrollen
-1
-Jede Kaminfegermeisterin bzw. jeder Kaminfegermeister führt
+Eine konzessionierte Kaminfegerin oder ein konzessionierter Kaminfeger übt
+ihren oder seinen Beruf nicht einwandfrei aus, wenn sie oder er
 a
 b
+c
 
-eine Reinigungskontrolle über alle Feuerungseinrichtungen und Rauchabzugsanlagen und
-je Gemeinde eine Kontrolle über festgestellte Mängel.
+keine Gewähr mehr dafür bietet,
+die Konzessionsvoraussetzungen nicht mehr erfüllt,
+die Konzessionsvoraussetzungen wiederholt verletzt.
+2
+Bei einer Zuwiderhandlung nach Absatz 1 kann die GVB
+a
+b
+c
+
+eine Verwarnung erteilen,
+die Konzession einschränken,
+die Konzession bei groben Konzessionsverletzungen widerrufen.
+3
+Das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 5) ist
+anwendbar. Verfügungen der GVB sind mit Beschwerde bei der Wirtschafts-,
+Energie- und Umweltdirektion anfechtbar.
+Art. 18–20 *
+4)
+5)
+
+SR 220
+BSG 155.21
+
+…
 
 871.111
 
 8
 
+3.4 Reinigung von Feuerungs- und Abgasanlagen *
+Art. 21
+
+Pflichten der Gebäudeeigentümerin oder des Gebäudeeigentümers *
+1
+Die Gebäudeeigentümerin oder der Gebäudeeigentümer ist für den Unterhalt
+und die Einhaltung der sicherheitstechnischen Wartung der Anlagen verantwortlich. *
 2
 
+Die Zeitabstände zwischen den sicherheitstechnischen Wartungen werden
+von der GVB in ihren Weisungen festgelegt. *
+3
+
+Die Unterhaltspflicht gilt als erfüllt, wenn die sicherheitstechnische Wartung
+erfolgt und allfällige Mängel fachgerecht behoben sind. *
+4
+
+Der Nachweis der Kontrollen und Reinigungen ist zu belegen, namentlich
+durch Rechnungen oder visierter Eintragungen im Service-Heft der Feuerungsund Abgasanlage. Die für die feuerschutztechnische Aufsicht zuständige Stelle
+nach Artikel 12 kann jederzeit Einsicht in diese Unterlagen nehmen. *
+Art. 22 *
+Mängel und Meldung *
+1
+Die für die feuerschutztechnische Aufsicht zuständige Stelle nach Artikel 12
+kann die Einhaltung der Unterhaltspflicht jederzeit prüfen und im Unterlassungsfall die erforderlichen Massnahmen anordnen. *
+2
+
+Festgestellte Mängel oder zu wenig oft gereinigte Anlagen sind der Gebäudeeigentümerin bzw. dem Gebäudeeigentümer durch die Kaminfegerin oder den
+Kaminfeger umgehend schriftlich zu melden. *
+3
+
+Bei grosser Gefahr oder wenn Mängel trotz wiederholter Aufforderung nicht
+behoben werden, hat die Kaminfegerin oder der Kaminfeger der für die feuerschutztechnische Aufsicht zuständigen Stelle nach Artikel 12 umgehend schriftlich Meldung zu erstatten. *
+Art. 23
+Ersatzvornahme *
+1
+Die für die feuerschutztechnische Aufsicht zuständige Stelle nach Artikel 12
+ordnet die umgehende Reinigung oder die Mängelbehebung durch eine Kaminfegerin bzw. einen Kaminfeger oder eine andere Fachperson ersatzweise an,
+wenn die Gebäudeeigentümerin bzw. der Gebäudeeigentümer ihrer Unterhaltspflicht nach Artikel 21 nicht nachkommt. *
+2
+
+Die Gebäudeeigentümerin oder der Gebäudeeigentümer trägt die Kosten einer Ersatzvornahme. *
+3
+
+Das VRPG ist anwendbar. *
+
+9
+
+871.111
+
+Art. 24 *
+Selbstreinigung und andere Ausnahmen *
+1
+Die Selbstreinigung von einfachen Feuerungs- und Abgasanlagen durch die
+Gebäudeeigentümerinnen und Gebäudeeigentümer ist zulässig, sofern keine
+besonderen Fachkenntnisse erforderlich sind. *
+2
+
+Die GVB regelt die Selbstreinigung und allfällige andere Ausnahmen in ihren
+Weisungen. *
+3–4
+
+…*
+
+Art. 25
+Reinigungs- und Mängelkontrollen
+1
+Jede Kaminfegermeisterin oder jeder Kaminfegermeister führt *
+a * eine Reinigungskontrolle über alle durch dessen Betrieb gereinigte
+Feuerungs- und Abgasanlagen und
+b * je Gemeinde eine Kontrolle über durch dessen Betrieb festgestellte Mängel.
+2
 Die GVB erlässt Weisungen zur Qualitätssicherung und kontrolliert deren Umsetzung. *
 3
 
@@ -394,8 +465,8 @@ Die GVB erlässt Weisungen zur Qualitätssicherung und kontrolliert deren Umsetz
 3.5 Leistungsvereinbarung *
 Art. 25a * Abschluss, Inhalt
 1
-Die Volkswirtschaftsdirektion schliesst mit der GVB eine Leistungsvereinbarung über die Aufgabenerfüllung gemäss Artikel 41 FFG sowie deren Abgeltung
-ab.
+Die Wirtschafts-, Energie- und Umweltdirektion schliesst mit der GVB eine
+Leistungsvereinbarung über die Aufgabenerfüllung gemäss Artikel 41 FFG sowie deren Abgeltung ab. *
 
 4 Feuerwehren *
 Art. 26 *
@@ -409,6 +480,11 @@ Die Trägerinnen und Träger der Feuerwehr legen die Organisation der Feuerwehr 
 2
 
 Sie setzen insbesondere den Bestand und die Gliederung fest und umschreiben die Pflichten der Feuerwehrangehörigen.
+
+871.111
+
+10
+
 Art. 28 *
 Aufsichtsorgane
 1
@@ -428,17 +504,6 @@ b
 c
 d
 e
-
-Feuerwehrkategorien und -stufen,
-Gliederung, Gradzuteilung und Uniformierung,
-Ernennung der Kader und Fachleute,
-Ausrüstung,
-Ausbildung,
-
-9
-
-871.111
-
 f
 g
 h
@@ -446,6 +511,11 @@ i
 k
 l
 
+Feuerwehrkategorien und -stufen,
+Gliederung, Gradzuteilung und Uniformierung,
+Ernennung der Kader und Fachleute,
+Ausrüstung,
+Ausbildung,
 Alarmierung der Feuerwehren,
 Übungstätigkeit,
 Führung,
@@ -475,7 +545,10 @@ Der Besuch der Übungen ist obligatorisch.
 
 Entschuldigungsgesuche sind beim Feuerwehrkommando einzureichen. *
 
+11
 3
+
+871.111
 
 Als Entschuldigungsgründe gelten
 
@@ -500,11 +573,6 @@ zu versichern.
 
 Sie entscheiden nach Ermessen über die Versicherung gegen Krankheit und
 Unfall und deren Folgen ausserhalb des Anwendungsbereichs der obligatorischen Kranken- und Unfallversicherung.
-
-871.111
-
-10
-
 Art. 33
 Feuerwehrkommandantin oder Feuerwehrkommandant *
 1
@@ -535,6 +603,10 @@ Grundsätzlich steht das Kommando in Feuerwehrbelangen der örtlich zuständigen
 
 Das Kommandorecht kann delegiert werden.
 
+871.111
+
+12
+
 3
 
 Kommt ein Sonderstützpunkt im Sinne von Artikel 17 FFG zum Einsatz, so
@@ -554,11 +626,6 @@ Art. 37 *
 Nachbarschaftshilfe *
 1
 Nachbarfeuerwehren sind aufzubieten, wenn eine erfolgreiche Schadenbekämpfung durch die zuständige Feuerwehrorganisation nicht mehr gewährleistet ist. *
-
-11
-
-871.111
-
 Art. 38
 Entschädigung
 1
@@ -588,9 +655,16 @@ weiter. *
 3
 
 Sie verfügt allfällige Rückforderungen der Kosten für Einsätze der Sonderstützpunkte im Sinne von Absatz 1 und der diese unterstützenden Ortsfeuerwehren. *
+
+13
+
+871.111
+
 4
 
-Die Volkswirtschaftsdirektion schliesst mit der GVB eine Leistungsvereinbarung über die Aufgabenerfüllung nach den Absätzen 1 bis 3 sowie deren Abgeltung ab.1)
+Die Wirtschafts-, Energie- und Umweltdirektion schliesst mit der GVB eine
+Leistungsvereinbarung über die Aufgabenerfüllung nach den Absätzen 1 bis 3
+sowie deren Abgeltung ab. *
 
 5 Löschwasserversorgung
 Art. 39 *
@@ -601,15 +675,6 @@ Im Versorgungsgebiet der öffentlichen Wasserversorgung ist der Löschschutz
 mit Hydranten sicherzustellen. Die Löschreserven, die Betriebsdrücke, die
 Leistung und die Dotation der Hydranten richten sich nach dem Brandrisiko in
 den einzelnen Siedlungsgebieten.
-
-1)
-
-Entspricht dem bisherigen Absatz 3
-
-871.111
-
-12
-
 2
 
 Mehrkosten gegenüber dem zonen- oder siedlungskonformen Hydrantenlöschschutz, die durch die Mehrdimensionierung der Löschreserven, Sprinkleranlagen oder zusätzliche Hydranten entstehen, tragen die Verursachenden.
@@ -642,6 +707,10 @@ b).
 
 Die Kosten für Löschposten im Gebäudeinnern tragen die Grundeigentümerinnen und Grundeigentümer.
 
+871.111
+
+14
+
 6 Aufsicht und Schlussbestimmungen
 Art. 42 *
 Aufsicht
@@ -655,12 +724,7 @@ Die Kreisfeuerwehrinspektorinnen und Kreisfeuerwehrinspektoren, die Fachexpertin
 3
 
 Die kantonale Feuerwehrinspektorin oder der kantonale Feuerwehrinspektor
-wird auf Vorschlag der GVB von der Volkswirtschaftsdirektion ernannt.
-
-13
-
-871.111
-
+wird auf Vorschlag der GVB von der Wirtschafts-, Energie- und Umweltdirektion ernannt. *
 4
 
 Sie oder er übt mit dem ihr oder ihm unterstellten Feuerwehrinspektorat die
@@ -685,6 +749,21 @@ Diese Verordnung tritt zusammen mit dem FWG in Kraft.
 A1 … *
 A2 … *
 A3 … *
+T1 Übergangsbestimmungen der Änderung vom 18.11.2020 *
+Art. T1-1 * Inhaberinnen und Inhaber bisheriger Kaminfegerkreise
+1
+Bisherige Inhaberinnen und Inhaber eines Kaminfegerkreises sind ohne Gebietsexklusivität berechtigt, ihre Tätigkeit bis zum 31. Dezember 2021 weiterhin
+auszuüben. Danach müssen sie über eine Konzession verfügen.
+
+15
+
+871.111
+
+Art. T1-2 * Öffentliche Ausschreibung für die neuen Konzessionen
+1
+Die GVB schreibt innert eines Monats nach Inkrafttreten dieser Änderung die
+Konzessionen öffentlich aus.
+
 Bern, 11. Mai 1994
 
 Im Namen des Regierungsrates
@@ -693,7 +772,7 @@ Der Staatsschreiber: Nuspliger
 
 871.111
 
-14
+16
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -916,7 +995,7 @@ BAG-Fundstelle
 09-119
 09-119
 
-15
+17
 Beschluss
 14.10.2009
 14.10.2009
@@ -954,6 +1033,15 @@ Beschluss
 11.06.2014
 11.06.2014
 11.06.2014
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 
 871.111
 Inkrafttreten
@@ -993,6 +1081,15 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.09.2014
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Art. 25 Abs. 3
@@ -1031,6 +1128,15 @@ Art. 42 Abs. 4
 Titel A1
 Titel A2
 Titel A3
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 4 Abs. 1, a
+Art. 4 Abs. 1, b
+Art. 4 Abs. 1, c
+Art. 4 Abs. 1, d
+Art. 4 Abs. 1, f
+Art. 4 Abs. 2
+Art. 4 Abs. 3
 
 Änderung
 aufgehoben
@@ -1069,6 +1175,15 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 09-119
@@ -1107,10 +1222,403 @@ BAG-Fundstelle
 14-60
 14-60
 14-60
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+
+871.111
+Beschluss
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+
+18
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+Art. 4a
+Art. 11 Abs. 3
+Art. 11a
+Art. 12 Abs. 1, a
+Titel 3
+Titel 3.1
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 1, a
+Art. 15 Abs. 1, b
+Art. 15 Abs. 1, c
+Art. 15 Abs. 1, d
+Art. 15 Abs. 1, e
+Art. 15 Abs. 1, f
+Art. 15 Abs. 1, g
+Art. 15 Abs. 1, h
+Art. 15 Abs. 1, i
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Titel 3.2
+Art. 15a
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Titel 3.3
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 1, a
+Art. 17 Abs. 1, b
+Art. 17 Abs. 1, c
+Art. 17 Abs. 2
+Art. 17 Abs. 2, a
+Art. 17 Abs. 2, b
+Art. 17 Abs. 4
+Art. 17a
+Art. 18
+Art. 19
+Art. 20
+Titel 3.4
+
+Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+BAG-Fundstelle
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+
+19
+Beschluss
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+
+871.111
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 23
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 24 Abs. 4
+Art. 25 Abs. 1
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
+Art. 25a Abs. 1
+Art. 38a Abs. 4
+Art. 42 Abs. 3
+Titel T1
+Art. T1-1
+Art. T1-2
+
+Änderung
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
 
 871.111
 
-16
+20
 
 Änderungstabelle - nach Artikel
 Element
@@ -1118,29 +1626,476 @@ Erlass
 Erlasstitel
 Ingress
 Art. 1 Abs. 1
+Art. 1 Abs. 1
 Titel 2.1
 Art. 2
+Art. 2 Abs. 1
 Art. 2 Abs. 3
+Art. 4 Abs. 1, a
+Art. 4 Abs. 1, b
 Art. 4 Abs. 1, c
+Art. 4 Abs. 1, c
+Art. 4 Abs. 1, d
+Art. 4 Abs. 1, f
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4a
 Art. 9
 Art. 9 Abs. 2
 Art. 9 Abs. 4
 Art. 11 Abs. 1
+Art. 11 Abs. 3
+Art. 11a
 Art. 12
+Art. 12 Abs. 1, a
+Titel 3
+Titel 3.1
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
 Art. 15
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 1, a
+Art. 15 Abs. 1, b
+Art. 15 Abs. 1, c
+Art. 15 Abs. 1, d
+Art. 15 Abs. 1, e
+Art. 15 Abs. 1, f
+
+Beschluss
+11.05.1994
+18.09.2002
+18.09.2002
+18.09.2002
+18.11.2020
+11.06.2014
+11.06.2014
+18.11.2020
+20.10.2004
+18.11.2020
+18.11.2020
+08.08.2007
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.09.2002
+08.08.2007
+11.06.2014
+11.06.2014
+18.11.2020
+18.11.2020
+18.09.2002
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.09.2002
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+
+Inkrafttreten
+01.01.1995
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2021
+01.09.2014
+01.09.2014
+01.01.2021
+01.01.2005
+01.01.2021
+01.01.2021
+01.11.2007
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2003
+01.11.2007
+01.09.2014
+01.09.2014
+01.01.2021
+01.01.2021
+01.01.2003
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2003
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+94-49
+02-64
+02-64
+02-64
+20-122
+14-60
+14-60
+20-122
+04-78
+20-122
+20-122
+07-81
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+02-64
+07-81
+14-60
+14-60
+20-122
+20-122
+02-64
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+02-64
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+
+21
+Element
+Art. 15 Abs. 1, g
+Art. 15 Abs. 1, h
+Art. 15 Abs. 1, i
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Titel 3.2
+Art. 15a
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Titel 3.3
+Art. 17
 Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 1, a
+Art. 17 Abs. 1, b
+Art. 17 Abs. 1, c
 Art. 17 Abs. 2
+Art. 17 Abs. 2
+Art. 17 Abs. 2, a
+Art. 17 Abs. 2, b
 Art. 17 Abs. 3
 Art. 17 Abs. 4
+Art. 17 Abs. 4
+Art. 17a
+Art. 18
 Art. 19
+Art. 19
+Art. 20
+Titel 3.4
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 21 Abs. 4
 Art. 22
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 23
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+
+871.111
+Beschluss
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+14.10.2009
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+14.10.2009
+18.11.2020
+18.11.2020
+18.11.2020
+14.10.2009
+18.09.2002
+18.11.2020
+18.11.2020
+18.11.2020
+14.10.2009
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.09.2002
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2010
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2010
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2010
+01.01.2003
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2010
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2003
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+09-119
+20-122
+20-122
+20-122
+20-122
+09-119
+20-122
+20-122
+20-122
+09-119
+02-64
+20-122
+20-122
+20-122
+09-119
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+02-64
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+20-122
+
+871.111
+Element
 Art. 24
+Art. 24
+Art. 24 Abs. 1
 Art. 24 Abs. 2
+Art. 24 Abs. 2
+Art. 24 Abs. 3
 Art. 24 Abs. 3, a
+Art. 24 Abs. 4
+Art. 25 Abs. 1
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
 Art. 25 Abs. 2
 Art. 25 Abs. 3
 Titel 3.5
 Art. 25a
+Art. 25a Abs. 1
 Titel 4
 Art. 26
 Art. 26
@@ -1156,35 +2111,39 @@ Art. 30 Abs. 1
 Art. 30 Abs. 2
 Art. 31 Abs. 2
 Art. 31 Abs. 3, e
+Art. 32
+Art. 33
+Art. 33 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 3
+Art. 33 Abs. 4
+Art. 34
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 36 Abs. 1
+Art. 37
+Art. 37
 
+22
 Beschluss
-11.05.1994
 18.09.2002
-18.09.2002
-18.09.2002
-11.06.2014
-11.06.2014
-20.10.2004
-08.08.2007
-18.09.2002
-08.08.2007
-11.06.2014
-11.06.2014
-18.09.2002
-18.09.2002
+18.11.2020
+18.11.2020
 14.10.2009
+18.11.2020
+18.11.2020
 14.10.2009
-14.10.2009
-18.09.2002
-14.10.2009
-18.09.2002
-18.09.2002
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 14.10.2009
 14.10.2009
 14.10.2009
 14.10.2009
-14.10.2009
-14.10.2009
+18.11.2020
 18.09.2002
 18.09.2002
 11.06.2014
@@ -1200,35 +2159,38 @@ Beschluss
 11.06.2014
 11.06.2014
 11.06.2014
+11.06.2014
+18.09.2002
+18.09.2002
+11.06.2014
+11.06.2014
+11.06.2014
+18.09.2002
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+18.09.2002
+20.10.2010
 
 Inkrafttreten
-01.01.1995
 01.01.2003
-01.01.2003
-01.01.2003
-01.09.2014
-01.09.2014
-01.01.2005
-01.11.2007
-01.01.2003
-01.11.2007
-01.09.2014
-01.09.2014
-01.01.2003
-01.01.2003
+01.01.2021
+01.01.2021
 01.01.2010
+01.01.2021
+01.01.2021
 01.01.2010
-01.01.2010
-01.01.2003
-01.01.2010
-01.01.2003
-01.01.2003
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
-01.01.2010
-01.01.2010
+01.01.2021
 01.01.2003
 01.01.2003
 01.09.2014
@@ -1244,28 +2206,30 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.09.2014
+01.09.2014
+01.01.2003
+01.01.2003
+01.09.2014
+01.09.2014
+01.09.2014
+01.01.2003
+01.09.2014
+01.09.2014
+01.09.2014
+01.09.2014
+01.09.2014
+01.01.2003
+01.01.2011
 
 Änderung
-Erstfassung
 geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+Titel geändert
 geändert
 geändert
 geändert
 aufgehoben
 geändert
-geändert
-geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1273,6 +2237,7 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 Titel geändert
@@ -1288,35 +2253,38 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
 
 BAG-Fundstelle
-94-49
 02-64
-02-64
-02-64
-14-60
-14-60
-04-78
-07-81
-02-64
-07-81
-14-60
-14-60
-02-64
-02-64
+20-122
+20-122
 09-119
+20-122
+20-122
 09-119
-09-119
-02-64
-09-119
-02-64
-02-64
+20-122
+20-122
+20-122
+20-122
 09-119
 09-119
 09-119
 09-119
-09-119
-09-119
+20-122
 02-64
 02-64
 14-60
@@ -1332,23 +2300,23 @@ BAG-Fundstelle
 14-60
 14-60
 14-60
+14-60
+02-64
+02-64
+14-60
+14-60
+14-60
+02-64
+14-60
+14-60
+14-60
+14-60
+14-60
+02-64
+10-83
 
-17
+23
 Element
-Art. 32
-Art. 33
-Art. 33 Abs. 1
-Art. 33 Abs. 1
-Art. 33 Abs. 3
-Art. 33 Abs. 4
-Art. 34
-Art. 35
-Art. 35 Abs. 1
-Art. 35 Abs. 3
-Art. 35 Abs. 4
-Art. 36 Abs. 1
-Art. 37
-Art. 37
 Art. 37 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1, a
@@ -1358,12 +2326,14 @@ Art. 38a
 Art. 38a Abs. 2
 Art. 38a Abs. 3
 Art. 38a Abs. 3
+Art. 38a Abs. 4
 Art. 39
 Art. 40
 Art. 40 Abs. 1, c
 Art. 40 Abs. 2
 Art. 41
 Art. 42
+Art. 42 Abs. 3
 Art. 42 Abs. 4
 Titel A1
 Titel A1
@@ -1371,23 +2341,12 @@ Titel A2
 Titel A2
 Titel A3
 Titel A3
+Titel T1
+Art. T1-1
+Art. T1-2
 
 871.111
 Beschluss
-11.06.2014
-18.09.2002
-18.09.2002
-11.06.2014
-11.06.2014
-11.06.2014
-18.09.2002
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-18.09.2002
-20.10.2010
 20.10.2010
 20.10.2010
 11.06.2014
@@ -1397,12 +2356,14 @@ Beschluss
 11.06.2014
 22.10.2003
 11.06.2014
+18.11.2020
 18.09.2002
 18.09.2002
 11.06.2014
 11.06.2014
 18.09.2002
 20.10.2010
+18.11.2020
 11.06.2014
 20.10.2004
 11.06.2014
@@ -1410,22 +2371,11 @@ Beschluss
 11.06.2014
 20.10.2004
 11.06.2014
+18.11.2020
+18.11.2020
+18.11.2020
 
 Inkrafttreten
-01.09.2014
-01.01.2003
-01.01.2003
-01.09.2014
-01.09.2014
-01.09.2014
-01.01.2003
-01.09.2014
-01.09.2014
-01.09.2014
-01.09.2014
-01.09.2014
-01.01.2003
-01.01.2011
 01.01.2011
 01.01.2011
 01.09.2014
@@ -1435,12 +2385,14 @@ Inkrafttreten
 01.09.2014
 01.01.2004
 01.09.2014
+01.01.2021
 01.01.2003
 01.01.2003
 01.09.2014
 01.09.2014
 01.01.2003
 01.01.2011
+01.01.2021
 01.09.2014
 01.01.2005
 01.09.2014
@@ -1448,28 +2400,18 @@ Inkrafttreten
 01.09.2014
 01.01.2005
 01.09.2014
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1481,27 +2423,17 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
-14-60
-02-64
-02-64
-14-60
-14-60
-14-60
-02-64
-14-60
-14-60
-14-60
-14-60
-14-60
-02-64
-10-83
 10-83
 10-83
 14-60
@@ -1511,12 +2443,14 @@ BAG-Fundstelle
 14-60
 03-96
 14-60
+20-122
 02-64
 02-64
 14-60
 14-60
 02-64
 10-83
+20-122
 14-60
 04-78
 14-60
@@ -1524,3 +2458,6 @@ BAG-Fundstelle
 14-60
 04-78
 14-60
+20-122
+20-122
+20-122
