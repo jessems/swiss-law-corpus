@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "831.21.1"
 title: "RÈGLEMENT d'application de la loi du 13 novembre 2007 sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité et sur le remboursement des frais de maladie et d'invalidité en matière de prestations complémentaires"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/183861/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/195069/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21494"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.01.2021 (Actuelle)
+Document généré le : 28.01.2021
 
 RÈGLEMENT
 831.21.1
@@ -21,19 +21,41 @@ d'invalidité en matière de prestations complémentaires
 (RLVPC-RFM)
 du 1 mai 2019
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS/AI (LPC) ;
-vu l'ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'AVS et à l'AI (OPCAVS/AI) ;
+vu la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS/AI (LPC) [A] ;
+vu l'ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'AVS et à l'AI (OPCAVS/AI) [B] ;
 vu la loi du 13 novembre 2007 sur les prestations complémentaires à l'assurance-vieillesse,
-survivants et invalidité (LVPC) ;
+survivants et invalidité (LVPC) [C] ;
 vu la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale
-(LAPRAMS) et son règlement d'application ;
+(LAPRAMS) [D] et son règlement d'application [E] ;
 vu la loi du 5 décembre 1978 sur la planification et le financement des établissements
-sanitaires d'intérêt public (LPFES) et ses règlements d'application ;
+sanitaires d'intérêt public (LPFES) [F] et ses règlements d'application ;
 vu la loi du 10 février 2004 sur les mesures d'aide et d'intégration pour personnes handicapées
-(LAIH) et son règlement d'application ;
+(LAIH) [G] et son règlement d'application [H] ;
 vu le préavis du Département de la santé et de l'action sociale
-
 arrête
+
+1
+
+[A] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[B] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
+
+survivants et invalidité (RS 831.301)
+[C] Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
+
+invalidité (BLV 831.21)
+[D] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[E] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
+
+l'action médico-sociale (BLV 850.11.1)
+[F] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
+
+public et des réseaux de soins (BLV 810.01)
+[G] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes handicapées (BLV
+
+417.51)
+[H] Règlement du 13.03.1992 d'application de la loi du 26 novembre 1990 sur le financement des
+
+institutions et organismes pour personnes handicapées adultes (BLV 417.51.1)
 
 Titre I
 Art. 1
@@ -45,8 +67,6 @@ But du règlement
 
 après les PC AVS/AI), soit la prestation complémentaire annuelle et le remboursement des frais de
 maladie et d'invalidité.
-
-1
 
 Art. 2
 
@@ -79,10 +99,13 @@ Contrôle et surveillance des homes
 
 1 Conformément à l'article 4
 
-LVPC, dans les délais fixés par le Département, les homes fournissent, sur
-des formules adéquates, toutes les informations utiles à l'élaboration de leur budget et à la justification
-des taxes journalières. Ils fournissent notamment les comptes d'exploitation, de pertes et profits et de
-bilan, ainsi que les données statistiques relatives à l'exploitation.
+LVPC[C], dans les délais fixés par le Département, les homes fournissent,
+sur des formules adéquates, toutes les informations utiles à l'élaboration de leur budget et à la
+justification des taxes journalières. Ils fournissent notamment les comptes d'exploitation, de pertes et
+profits et de bilan, ainsi que les données statistiques relatives à l'exploitation.
+
+2
+
 2 Sur demande du Département, les homes fournissent tous renseignements et pièces permettant de
 
 vérifier l'affectation conforme des PC AVS/AI allouées aux titres des taxes journalières et des dépenses
@@ -91,11 +114,19 @@ personnelles.
 
 surveillance des homes.
 
+[C] Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
+
+invalidité (BLV 831.21)
+
 Art. 4
 
 Définition du home
 
-1 Est considéré comme home, toute institution telle que définie par l'article 2 LVPC.
+1 Est considéré comme home, toute institution telle que définie par l'article 2 LVPC[C].
+
+[C] Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
+
+invalidité (BLV 831.21)
 
 Titre II
 
@@ -116,8 +147,6 @@ formule officielle de demande, la signer et lui joindre les justificatifs néces
 2 La Caisse peut, au besoin, exiger du requérant la présentation de ses dernières déclarations fiscales
 
 ou de ses dernières décisions de taxation.
-
-2
 
 Art. 6
 
@@ -146,6 +175,8 @@ remplissent une formule de demande.
 
 en s'assurant qu'aucune omission n'a été faite dans la description des éléments nécessaires au calcul
 de la prestation complémentaire annuelle.
+3
+
 3 Les requérants séjournant dans un home peuvent obtenir de la direction du home les
 
 mêmes prestations que celles indiquées aux alinéas 1 et 2.
@@ -156,10 +187,12 @@ Commissions d'enquêtes AVS
 
 1 La commission d'enquête AVS concernée, conformément aux articles 17 et suivants du règlement du
 
-28 janvier 2004 sur les agences d'assurances sociales, vérifie et atteste l'exactitude des
+28 janvier 2004 sur les agences d'assurances sociales[I], vérifie et atteste l'exactitude des
 renseignements donnés.
 
 2 Le préavis de la commission d'enquête AVS n'est pas demandé si le requérant réside dans un home.
+
+[I] Règlement du 28.10.2004 sur les agences d'assurances sociales ( BLV 831.15.1)
 
 Art. 9
 
@@ -174,6 +207,18 @@ calcul des PC AVS/AI (état de famille, état civil, domicile, montant du revenu
 
 sur la situation personnelle et financière du requérant.
 
+Art. 9a
+
+Communication entre l'OVAM et la Caisse 2
+
+1 Dans le cadre de la communication des primes d'assurance-maladie faite par l'Office vaudois de
+
+l'assurance-maladie (ci-après l'OVAM) à la Caisse, les données communiquées en fin d'année sont
+prises en considération dès le 1er janvier suivant, soit dès leur entrée en vigueur.
+2 Les modalités et les processus d'échange de données concernant les primes d'assurance-maladie
+
+des bénéficiaires PC entre l'OVAM et la Caisse pourront être précisés par voie de directive.
+
 Chapitre II
 Art. 10
 
@@ -185,13 +230,14 @@ Fixation de la prestation complémentaire annuelle
 
 payable par mensualités.
 
-3
-
 Art. 11
 
 Communication de la décision 1
 
 1 La décision est communiquée :
+
+2
+1
 
 a.
 
@@ -206,13 +252,18 @@ c.
 
 à l'agence concernée ;
 
+Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 11.09.2019 entré en vigueur le 01.01.2020
+
+4
+
 d.
 
 ...
 
 Art. 12
 
-Versement de la prestation complémentaire annuelle
+Versement de la prestation complémentaire annuelle 2
 
 1 Le versement de la prestation complémentaire annuelle est en principe effectué sur le compte
 
@@ -221,31 +272,39 @@ bancaire ou postal du bénéficiaire.
 2 Lorsque la Caisse est aussi compétente pour le versement de la rente AVS ou AI ou de l'allocation
 
 pour impotent, elle réunit ces rentes et la prestation complémentaire annuelle en un seul versement.
-3 Pour des personnes séjournant en home, le Département encourage le versement des prestations
+3 Pour des personnes séjournant en home ou en hôpital, moyennant cession par le bénéficiaire, le
 
-sociales aux homes, conformément aux possibilités prévues dans les contrats d'hébergement. Le
-Département peut imposer ce mode de versement lorsque les conditions de l'article 20 de la loi
-fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (ci-après LPGA) sont
-réalisées. Dans ces cas, le home tient un compte spécifique et propre à chaque bénéficiaire afin de
-permettre aux services compétents du Département de vérifier l'affectation conforme des montants
-reçus.
+montant de la prestation complémentaire annuelle peut être versé directement au fournisseur des
+prestations. Ce versement se fait selon l'ordre établi par l'article 21c OPC AVS-AI[B].
 4 L'allocation de Noël est versée au bénéficiaire lui-même ou à son représentant légal. Le versement à
 
 une tierce personne ou à d'autres institutions, à la demande et pour le compte du bénéficiaire, n'est pas
 autorisé ; sont réservées les décisions prises par la Caisse en raison de circonstances particulières.
-5 Le versement du montant pour dépenses personnelles (ci-après MDP) se fait conformément à la
+5 Le versement du montant pour dépenses personnelles (ci-après MDP) se fait conformément à
 
-directive édictée par le Département en la matière.
+la circulaire édictée par le Département en la matière.
+
+[B] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
+
+survivants et invalidité (RS 831.301)
 
 Art. 13
 
-Relation avec l'assurance-maladie
+Relation avec l'assurance-maladie 2
 
 1 Conformément à l'article 18 de la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur
 
-l'assurance-maladie (ci-après LVLAMal), les primes de l'assurance obligatoire des soins dues par les
+l'assurance-maladie (ci-après LVLAMal)[J], les primes de l'assurance obligatoire des soins dues par les
 bénéficiaires de PC AVS/AI sont subsidiées par le budget ressortissant à la LVLAMal, jusqu'à
 concurrence de la prime cantonale de référence.
+2 Le versement du montant reconnu à l'assurance-maladie se fait par l'OVAM conformément à l'article
+
+21a LPC[A].
+
+[A] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[J] Loi du 25.06.1996 d'application vaudoise de la loi fédérale du 18.03.1994 sur l'assurance-
+
+maladie (BLV 832.01)
 
 Chapitre III
 Art. 14
@@ -254,15 +313,19 @@ Modalités de calcul
 
 Montant de fortune pris en compte
 
-1 Conformément à l'article 3, alinéa 1, lettre e LVPC, le montant de fortune pris en compte pour les
+1 Conformément à l'article 3, alinéa 1, lettre e LVPC[C], le montant de fortune pris en compte pour les
 
 bénéficiaires d'une rente de vieillesse vivant dans un home est fixé à un cinquième.
 
-1
+[C] Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
 
-Modifié par le règlement du 11.09.2019 entré en vigueur le 01.01.2020
+invalidité (BLV 831.21)
 
-4
+2
+
+Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
+
+5
 
 Art. 15
 
@@ -270,7 +333,7 @@ Estimation de la valeur vénale des immeubles
 
 1 Conformément à l'article 17, alinéas 4 et 5
 
-OPC – AVS/AI, la valeur vénale des immeubles qui ne
+OPC – AVS/AI[B], la valeur vénale des immeubles qui ne
 servent pas d'habitation principale au requérant ou à une personne comprise dans le calcul de la
 prestation complémentaire annuelle, ou qui ont fait l'objet d'un dessaisissement à titre onéreux ou
 gratuit, est estimée par le Département.
@@ -283,6 +346,10 @@ l'avis d'une institution compétente.
 
 réglementation de ce canton.
 
+[B] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
+
+survivants et invalidité (RS 831.301)
+
 Chapitre IV
 Art. 16
 
@@ -290,7 +357,7 @@ Taxe journalière en home
 
 Fixation de la taxe journalière
 
-1 Conformément aux articles 2 et 3, alinéa 1, lettre d LVPC, la taxe journalière en home prise en
+1 Conformément aux articles 2 et 3, alinéa 1, lettre d LVPC[C], la taxe journalière en home prise en
 
 considération est fixée en application des législations relatives à l'aide aux personnes recourant à
 l'action médico-sociale, aux mesures d'aide et d'intégration pour personnes handicapées ainsi qu'à la
@@ -298,6 +365,10 @@ protection des mineurs.
 2 Les taxes journalières fixées conformément à l'alinéa précédent sont communiquées à la Caisse par
 
 le Département.
+
+[C] Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
+
+invalidité (BLV 831.21)
 
 Art. 17
 
@@ -307,6 +378,8 @@ Décompte complémentaire
 
 changement de statut du bénéficiaire des PC AVS/AI, etc.), la Caisse peut établir un décompte
 complémentaire pour le mois en cause.
+
+6
 
 Titre III
 
@@ -323,27 +396,26 @@ Principes
 
 Art. 18
 
-Champ d'application
+Champ d'application 2
 
-1 Conformément à l'article 3, alinéa 1, lettre f LVPC, le présent règlement fixe les limites du
+1 Conformément à l'article 3, alinéa 1, lettre f LVPC[C], le présent règlement fixe les limites du
 
 remboursement des frais de maladie et d'invalidité, dûment établis, aux bénéficiaires de PC AVS/AI.
-2 Le bénéficiaire d'une prestation complémentaire annuelle qui présente un excédent de revenu
+2 Le bénéficiaire d'une prestation complémentaire annuelle a droit à la prise en charge, au sens du
 
-déterminant égal ou inférieur à la prime moyenne cantonale de l'assurance-maladie obligatoire des
-soins a droit à la prise en charge, au sens du présent règlement, des frais de maladie et d'invalidité.
-5
+présent règlement, des frais de maladie et d'invalidité.
 
-3 Le bénéficiaire d'une prestation complémentaire qui présente un excédent de revenu déterminant
+3 Les personnes qui, en raison de revenus excédentaires, n'ont pas droit à une prestation
 
-supérieur à la prime moyenne cantonale de l'assurance-maladie obligatoire des soins a droit à la prise
-en charge, au sens du présent règlement, des frais de maladie et d'invalidité ainsi que des moyens
-auxiliaires dès qu'il a assumé lui-même une part équivalente à cet excédent réduit d'un montant égal à
-la prime moyenne cantonale de l'assurance-maladie.
+complémentaire annuelle, ont droit au remboursement des frais de maladie et d'invalidité qui
+dépassent la part des revenus excédentaires.
+[C] Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
+
+invalidité (BLV 831.21)
 
 Art. 19
 
-Catalogue des prestations
+Catalogue des prestations 2
 
 1 Les frais de maladie et d'invalidité suivants sont remboursés par la Caisse dans les limites d'une
 
@@ -375,12 +447,24 @@ frais de moyens dentaires;
 
 g.
 
-frais payés au titre de la participation aux coûts selon l'article 64 LAMal (quote-part et franchise).
+frais payés au titre de la participation aux coûts selon l'article 64 LAMal[K] (quote-part et franchise).
+
+h.
+
+les frais de séjours courts ou temporaires dans un home ou dans un hôpital, pour une durée
+maximale de 3 mois.
 
 2 Le Département peut faire examiner le caractère économique et adéquat des prestations.
 3 Le Département précise les modalités d'application par voie de directive (ci-après la directive
 
 départementale).
+2
+
+Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
+
+7
+
+[K] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 20
 
@@ -412,19 +496,21 @@ d'un contrat d'entretien viager ou d'une obligation d'entretien.
 
 d'utilité publique, par des parents ou des connaissances sans obligation juridique, sont remboursés.
 
-6
-
 Art. 22
 
 Montants maximaux
 
 1 Les montants totaux maximaux des frais de maladie et d'invalidité remboursés correspondent à ceux
 
-fixés à l'article 14, alinéas 3 à 5 LPC.
+fixés à l'article 14, alinéas 3 à 5 LPC[L].
 
 2 Des remboursements maximaux par catégorie de prestations sont en outre précisés dans la directive
 
 départementale, notamment en l'absence de conventions avec les fournisseurs.
+
+[L] Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse,
+
+survivants et invalidité (RS 831.30)
 
 Art. 23
 
@@ -443,17 +529,23 @@ déterminante.
 d'invalidité peuvent être ultérieurement remboursés pour autant que le traitement ou l'achat ait eu lieu
 à un moment où le droit à la prestation complémentaire annuelle existait encore.
 
+8
+
 Art. 24
 
 Délai de dépôt de la demande de remboursement
 
 1 Les frais de maladie et d'invalidité au sens du présent règlement sont remboursés aux conditions de
 
-l'article 15 LPC. En particulier, le remboursement doit être demandé dans les quinze mois à compter de
-la facturation.
+l'article 15 LPC[L]. En particulier, le remboursement doit être demandé dans les quinze mois à compter
+de la facturation.
 2 Le remboursement est en principe effectué sur le compte bancaire ou postal du bénéficiaire, sous
 
 réserve de l'article 27.
+
+[L] Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse,
+
+survivants et invalidité (RS 831.30)
 
 Art. 25
 
@@ -463,17 +555,23 @@ Rapport avec les prestations d'autres assurances
 
 l'assurance-invalidité, de l'assurance-accidents ou de l'assurance militaire n'est pas assimilé à une
 prise en charge par d'autres assurances.
-2 Le montant remboursable peut être augmenté, conformément à l'article 14, alinéa 4 LPC ou à l'article
+2 Le montant remboursable peut être augmenté, conformément à l'article 14, alinéa 4 LPC[L] ou à l'article
 
-19b OPC-AVS/AI. Cette augmentation est subsidiaire au versement de l'allocation pour impotent de
+19b OPC-AVS/AI[B]. Cette augmentation est subsidiaire au versement de l'allocation pour impotent de
 l'assurance-invalidité ou de l'assurance-accidents ou de la contribution d'assistance de l'assuranceinvalidité.
-
 3 Dans la mesure où l'assurance-maladie a pris en compte l'allocation pour impotent de l'assurance-
 
 invalidité ou de l'assurance-accidents, ou la contribution d'assistance de l'assurance-invalidité, pour
 fixer le montant des frais de soins et d'aide à domicile qu'elle est tenue de rembourser, l'allocation pour
 impotent ou la contribution d'assistance ne sont pas portées en déduction des frais considérés.
 4 Dans les cas visés à l'article 14, alinéa 5 LPC, les alinéas 2 et 3 sont applicables par analogie.
+
+[B] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
+
+survivants et invalidité (RS 831.301)
+[L] Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse,
+
+survivants et invalidité (RS 831.30)
 
 Art. 26
 
@@ -482,8 +580,6 @@ Remboursement après le décès du bénéficiaire
 1 Lorsque le bénéficiaire des PC AVS/AI est décédé, les frais de maladie et d'invalidité sont remboursés
 
 à ses ayants cause s'ils en font la demande dans les douze mois à compter du décès.
-
-7
 
 Art. 27
 
@@ -498,6 +594,9 @@ lieu en Suisse.
 sont révélées indispensables pendant un séjour hors de Suisse.
 
 3 Les frais des cures balnéaires et des séjours de convalescence à l'étranger ne sont pas remboursés.
+
+9
+
 4 Lorsqu'un moyen auxiliaire qui ne peut être obtenu en prêt ou en location en Suisse est acheté à
 
 l'étranger, son prix peut être remboursé s'il est inférieur à celui pratiqué en Suisse.
@@ -506,7 +605,7 @@ Art. 28
 
 Remboursement en tiers-payant
 
-1 En application de l'article 14, alinéa 7 LPC, la Caisse rembourse directement le fournisseur de
+1 En application de l'article 14, alinéa 7 LPC[L], la Caisse rembourse directement le fournisseur de
 
 prestations si cela est prévu dans le cadre d'une convention.
 
@@ -515,6 +614,9 @@ prestations si cela est prévu dans le cadre d'une convention.
 la Caisse directement au fournisseur de prestations, notamment pour garantir une affectation
 conforme ou si des circonstances particulières le justifient. Le fournisseur de prestations adresse une
 demande écrite à la Caisse.
+[L] Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse,
+
+survivants et invalidité (RS 831.30)
 
 Chapitre II
 
@@ -558,7 +660,6 @@ peut prétendre à l'obtention d'un équipement neuf.
 
 prescriptions de la législation en matière d'assurance-invalidité, par les conventions conclues par la
 Caisse avec les fournisseurs ou par les prescriptions fixées dans la directive départementale.
-8
 
 Art. 32
 
@@ -567,6 +668,8 @@ Frais se rapportant à des appareils d'appel à l'aide
 1 Les bénéficiaires de PC AVS/AI ont droit à une participation au remboursement des frais d'installation
 
 et de location découlant d'appareils d'appel à l'aide.
+
+10
 
 2 La directive départementale fixe les conditions de prise en charge et les montants maximaux des
 
@@ -592,18 +695,30 @@ Définition de la structure intermédiaire
 
 1 Est considérée comme structure intermédiaire, toute structure ainsi que les prestations délivrées par
 
-celle-ci, telles que définies par la LAPRAMS et la LAIH, permettant de favoriser le maintien à domicile.
+celle-ci, telles que définies par la LAPRAMS[D] et la LAIH[M], permettant de favoriser le maintien à
+domicile.
+
+[D] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[M] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
 
 Art. 35
 
-Frais se rapportant aux courts séjours, aux séjours à temps partiel et aux séjours
-de transition
+Frais se rapportant aux courts séjours, aux séjours à temps partiel, aux séjours de
+transition et aux séjours temporaires limités à 3 mois 2
 
-1 Une participation journalière au coût de la prestation, non prise en charge par la LAPRAMS ou par
+1 Une participation journalière au coût de la prestation, non prise en charge par d'autres régimes
 
-d'autres régimes sociaux, est remboursée en cas de court séjour, de séjour à temps partiel et de séjour
-de transition, au sens de la LAPRAMS ou de la LAIH.
+sociaux, est remboursée en cas de court séjour, de séjour à temps partiel, de séjour de transition, au
+sens de la LAPRAMS[D] ou de la LAIH[M] et, de séjour courts ou temporaire, limité à 3 mois au sens du
+présent règlement.
 2 La directive départementale fixe les modalités et les montants maximaux de cette participation.
+
+[D] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[M] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
 
 Art. 36
 
@@ -611,17 +726,27 @@ Accueil temporaire
 
 1 Les prestations dispensées dans les centres d'accueil temporaire (ci-après CAT) au sens de l'article
 
-13 LAPRAMS sont remboursées au titre de frais de maladie et d'invalidité, selon les modalités définies
-dans une convention conclue par le Département avec les exploitants de CAT.
+13 LAPRAMS[D] sont remboursées au titre de frais de maladie et d'invalidité, selon les modalités
+définies dans une convention conclue par le Département avec les exploitants de CAT.
+
+2
+
+Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
+
+11
+
 2 Les frais d'aide, de soins et d'assistance afférents à des personnes accueillies dans un centre de jour
 
 ou une structure d'accueil de jour analogue, sont remboursés si la personne y séjourne plus d'une demijournée et si la structure de jour relève d'une institution publique ou d'une institution privée reconnue
-d'utilité publique au sens de la LPFES.
+d'utilité publique au sens de la LPFES[F].
 3 En l'absence de convention, le Département fixe dans la directive départementale les conditions, les
 
 modalités et les montants maximaux des remboursements.
 
-9
+[D] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[F] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
+
+public et des réseaux de soins (BLV 810.01)
 
 Art. 37
 
@@ -629,7 +754,7 @@ Prestations socio-éducatives dans les logements supervisés
 
 1 Les prestations socio-éducatives fournies dans les logements supervisés au sens de l'article 16
 
-LAPRAMS ont pour but d'assurer l'accompagnement de personnes souffrant d'un handicap mental ou
+LAPRAMS[D] ont pour but d'assurer l'accompagnement de personnes souffrant d'un handicap mental ou
 de troubles psychiques pour effectuer les actes nécessaires à leur réhabilitation sociale à domicile par
 du personnel formé.
 2 Elles sont remboursées selon les modalités prévues dans les conventions conclues par le
@@ -640,13 +765,15 @@ Département avec les fournisseurs de prestations socio-éducatives.
 
 prises en charge, les conditions et les montants maximaux des remboursements.
 
+[D] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+
 Art. 38
 
 Prestations fournies dans les logements protégés
 
 1 Une participation est accordée au titre de frais de maladie et d'invalidité pour les frais inhérents aux
 
-prestations fournies dans les logements protégés au sens de l'article 16 LAPRAMS, notamment
+prestations fournies dans les logements protégés au sens de l'article 16 LAPRAMS[D], notamment
 l'animation, la jouissance des locaux communs, l'encadrement sécurisant, avec lesquels le
 Département a conclu une convention et aux modalités prévues par celle-ci.
 
@@ -654,18 +781,25 @@ Département a conclu une convention et aux modalités prévues par celle-ci.
 
 modalités et les montants maximaux des remboursements.
 
+[D] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+
 Art. 39
 
 Colocations Alzheimer
 
 1 Les PC AVS/AI remboursent les prestations fournies dans les colocations Alzheimer, qui sont un type
 
-de logement protégé au sens de l'article 16 LAPRAMS, selon les tarifs et les modalités prévus dans les
-conventions conclues par le Département avec les exploitants de ces colocations.
+de logement protégé au sens de l'article 16 LAPRAMS[D], selon les tarifs et les modalités prévus dans
+les conventions conclues par le Département avec les exploitants de ces colocations.
 2 Le montant pris en charge ne doit pas dépasser le coût journalier d'un séjour en EMS.
+
 3 En l'absence de convention, le Département fixe dans la directive départementale les conditions, les
 
 modalités et les montants maximaux des remboursements.
+
+[D] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+
+12
 
 Art. 40
 
@@ -683,11 +817,13 @@ Participation aux coûts des soins dans les structures de soins de jour ou de nu
 
 1 La participation aux coûts des soins dans une structure de soins de jour ou de nuit (ci-après SSJN) au
 
-sens de l'article 26h, alinéa 2 LPFES autre qu'un CAT, est remboursée aux bénéficiaires de PC AVS/AI
+sens de l'article 26h, alinéa 2 LPFES[F] autre qu'un CAT, est remboursée aux bénéficiaires de PC AVS/AI
 vivant à domicile.
 2 La directive départementale fixe les conditions et les modalités de remboursement.
 
-10
+[F] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
+
+public et des réseaux de soins (BLV 810.01)
 
 Section III
 Art. 42
@@ -705,7 +841,7 @@ de l'assurance obligatoire des soins, lorsque ces prestations sont fournies à t
 membres de la famille qui ne sont pas pris en compte dans le calcul de la prestation complémentaire
 annuelle et qui subissent, en raison de l'aide fournie, une perte de gain notable durant une période
 prolongée.
-3 Les montants maximaux reconnus sont ceux fixés à l'article 14, alinéas 3 à 5 LPC. Par ailleurs, le
+3 Les montants maximaux reconnus sont ceux fixés à l'article 14, alinéas 3 à 5 LPC[A]. Par ailleurs, le
 
 montant maximal reconnu, par année et par personne, est de :
 a.
@@ -725,6 +861,10 @@ dans les frais visés par l'article 42.
 5 La directive départementale établit la liste des prestations remboursées; elle fixe les modalités
 
 d'évaluation, les tarifs et les conditions des remboursements.
+
+[A] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+
+13
 
 Art. 43
 
@@ -758,8 +898,6 @@ les modalités de remboursement.
 
 montants maximaux des remboursements.
 
-11
-
 Art. 45
 
 Frais de régime alimentaire
@@ -792,6 +930,8 @@ transport, les frais correspondants sont remboursés, subsidiairement à l'assur
 soins.
 5 La directive départementale fixe les conditions, les modalités et les limites au remboursement.
 
+14
+
 Section V
 Art. 47
 
@@ -821,8 +961,6 @@ aux conditions fixées dans la directive départementale.
 
 validée. La procédure d'estimation et de remboursement est fixée dans la directive départementale.
 
-12
-
 6 Exceptionnellement, des traitements débutés avant l'issue de la procédure d'estimation mentionnée à
 
 l'alinéa 2 peuvent faire l'objet d'une prise en charge totale ou partielle si le médecin-dentiste conseil
@@ -838,8 +976,8 @@ Assurance obligatoire des soins
 
 a.
 
-la participation prévue par l'article 64 LAMal aux coûts des prestations remboursées par l'assurance
-obligatoire des soins, soit la franchise et la quote-part, (sans le frais de séjour en cas
+la participation prévue par l'article 64 LAMal[K] aux coûts des prestations remboursées par
+l'assurance obligatoire des soins, soit la franchise et la quote-part, (sans le frais de séjour en cas
 d'hospitalisation) en vertu de l'article 24 LAMal;
 
 b.
@@ -848,9 +986,14 @@ les coûts des soins répercutés sur le bénéficiaire en application de l'arti
 
 2 Si une personne opte pour une assurance avec une franchise plus élevée au sens de l'article 93
 
-OAMal, la participation aux coûts mentionnée à l'alinéa premier, lettre a), est remboursée à hauteur d'un
-montant annuel maximum fixé dans la directive départementale.
+OAMal[N], la participation aux coûts mentionnée à l'alinéa premier, lettre a), est remboursée à hauteur
+d'un montant annuel maximum fixé dans la directive départementale.
 3 Le Département fixe dans la directive départementale les montants maximaux des remboursements.
+
+[K] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[N] Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
+
+15
 
 Art. 49
 
@@ -890,8 +1033,6 @@ Abrogation
 
 complémentaires à l'assurance-vieillesse, survivants et invalidité est abrogé.
 
-13
-
 Art. 52
 
 Dispositions transitoires concernant le remboursement de frais de maladie et
@@ -918,4 +1059,4 @@ Exécution et entrée en vigueur
 
 entre en vigueur le 1er janvier 2020.
 
-14
+16
