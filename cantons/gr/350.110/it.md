@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/52253/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192724/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione del Codice di diritto
 processuale penale svizzero (OLACPP)
-del 21 dicembre 2010 (stato 1 gennaio 2020)
+del 21 dicembre 2010 (stato 1 gennaio 2021)
 
 emanata dal Governo il 21 dicembre 2010
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1), nonché l'art. 7 cpv. 4,
@@ -128,7 +128,7 @@ RS 331
 Art. 6
 Comunicazione di decisioni penali
 1
-Alla Procura pubblica vanno comunicate tutte le decisioni in cui hanno trovato applicazione le disposizioni del Codice di procedura penale 2).
+Alla Procura pubblica vanno comunicate tutte le decisioni in cui hanno trovato applicazione le disposizioni del Codice di procedura penale 1).
 2
 All'Ufficio per l'esecuzione giudiziaria vanno comunicate le decisioni in cause penali di cui è competente per l'esecuzione.
 3
@@ -137,7 +137,7 @@ Se l'incasso compete all'Amministrazione delle finanze, le vanno comunicate le d
 Le decisioni in cui viene concesso il gratuito patrocinio vanno comunicate
 all'Amministrazione delle imposte nel dispositivo.
 5
-All'Ufficio della migrazione e del diritto civile vanno comunicate le decisioni passate in giudicato di cui è competente per l'esecuzione. *
+All'Ufficio della migrazione e del diritto civile devono essere comunicate le decisioni passate in giudicato la cui esecuzione è di sua competenza e le decisioni passate in giudicato che riguardano il diritto in materia di giochi in denaro. *
 6
 Condanne, assoluzioni, abbandoni e decreti di non luogo a procedere devono essere
 comunicati alla Polizia cantonale. *
@@ -146,7 +146,7 @@ Art. 7
 Notifica di procedimento penale e di sentenze alle autorità
 1. In generale
 1
-Sono considerate misure estranee al diritto penale ai sensi della legge d'applicazione3) in particolare:
+Sono considerate misure estranee al diritto penale ai sensi della legge d'applicazione2) in particolare:
 a)
 la revoca o il rifiuto di un'autorizzazione all'esercizio della professione;
 b)
@@ -169,8 +169,8 @@ La notifica avviene di regola a destinazione della corrispondente autorità di v
 4
 Sono fatti salvi obblighi di notifica di leggi speciali.
 
+1)
 2)
-3)
 
 RS 312.0
 Art. 29 LACPP, CSC 350.100
@@ -453,6 +453,7 @@ Decisione
 12.11.2019
 12.11.2019
 12.11.2019
+15.12.2020
 
 Entrata in vigore
 01.01.2011
@@ -467,6 +468,7 @@ Entrata in vigore
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
 
 Elemento
 atto normativo
@@ -481,6 +483,7 @@ Art. 6 cpv. 6
 Art. 1 cpv. 1, d)
 Art. 9 cpv. 1, b)
 Art. 10a
+Art. 6 cpv. 5
 
 Cambiamento
 prima versione
@@ -495,6 +498,7 @@ introduzione
 modifica
 modifica
 introduzione
+modifica
 
 Rimando AGS
 2015-019
@@ -507,6 +511,7 @@ Rimando AGS
 2019-025
 2019-025
 2019-025
+2020-063
 
 9
 
@@ -517,6 +522,7 @@ Elemento
 atto normativo
 Art. 1 cpv. 1, d)
 Art. 2 cpv. 2
+Art. 6 cpv. 5
 Art. 6 cpv. 5
 Art. 6 cpv. 6
 Art. 9 cpv. 1, b)
@@ -534,6 +540,7 @@ Decisione
 12.11.2019
 26.11.2013
 20.09.2016
+15.12.2020
 18.12.2018
 12.11.2019
 23.06.2015
@@ -548,6 +555,7 @@ Entrata in vigore
 01.01.2020
 01.01.2014
 01.10.2016
+01.01.2021
 01.01.2019
 01.01.2020
 01.01.2016
@@ -562,6 +570,7 @@ prima versione
 modifica
 modifica
 introduzione
+modifica
 introduzione
 modifica
 modifica
@@ -574,6 +583,7 @@ modifica
 Rimando AGS
 2019-025
 2016-021
+2020-063
 2018-024
 2019-025
 2015-019
