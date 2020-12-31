@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.13"
 title: "Verordnung über den Elternurlaub"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/192287/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3039"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Elternurlaub
-Vom 11. Januar 2011 (Stand 1. Mai 2011)
+Vom 11. Januar 2011 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 32 Abs. 2 Bst. b und c des Gesetzes vom 25. September 19971)
@@ -146,15 +146,14 @@ Es besteht kein Anspruch auf Weiterbeschäftigung nach Reduktion des Beschäftig
 § 11
 Bezahlter Vaterschaftsurlaub
 1
-Bei der Geburt eines eigenen Kindes wird dem Vater ein bezahlter Urlaub von
-5 Tagen gewährt.
+Bei der Geburt eines eigenen Kindes wird dem Vater ein bezahlter Urlaub
+von 10 Arbeitstagen gewährt. *
 2
-Bei einer Mehrlingsgeburt besteht ebenfalls nur ein Anspruch auf 5 Tage bezahlten Urlaubs.
+Bei einer Mehrlingsgeburt besteht ebenfalls nur ein Anspruch auf 10 Arbeitstage bezahlten Urlaubs. *
 3
-Der Urlaub ist innerhalb von 3 Monaten ab dem Tag der Geburt zu beziehen.
+Der Urlaub ist innerhalb von 6 Monaten ab dem Tag der Geburt zu beziehen. *
 4
 Die Urlaubstage können aneinander oder einzeln bezogen werden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0370
@@ -163,6 +162,9 @@ GS 37.0370
 
 153.13
 
+5
+
+Während der Dauer der Lohnfortzahlung fällt die Erwerbsausfallentschädigung des Bundes an den Arbeitgeber. *
 § 12
 Unbezahlter Vaterschaftsurlaub
 1
@@ -204,10 +206,6 @@ Die Verordnung vom 24. März 20091) über die Vergütung während der Ausbildung
 Aufhebung bisherigen Rechts
 1
 Die Verordnung vom 13. Mai 1997 3) über den Schwangerschafts-, Mutterschafts-, Vaterschafts- und Adoptionsurlaub wird aufgehoben.
-§ 17
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Mai 2011 in Kraft.
 1) GS 36.1044, SGS 155.11
 2) GS 37.373
 3) GS 32.816
@@ -216,9 +214,22 @@ Diese Verordnung tritt am 1. Mai 2011 in Kraft.
 
 GS 37.0370
 
+5
+
 153.13
 
-5
+§ 17
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Mai 2011 in Kraft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0370
+
+153.13
+
+6
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -241,13 +252,53 @@ Erstfassung
 
 GS 37.0370
 
+15.12.2020
+
+01.01.2021
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2020.116
+
+15.12.2020
+
+01.01.2021
+
+§ 11 Abs. 2
+
+geändert
+
+GS 2020.116
+
+15.12.2020
+
+01.01.2021
+
+§ 11 Abs. 3
+
+geändert
+
+GS 2020.116
+
+15.12.2020
+
+01.01.2021
+
+§ 11 Abs. 5
+
+eingefügt
+
+GS 2020.116
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0370
 
 153.13
 
-6
+7
 
 Änderungstabelle - Nach Artikel
 Element
@@ -269,6 +320,46 @@ Erlass
 Erstfassung
 
 GS 37.0370
+
+§ 11 Abs. 1
+
+15.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.116
+
+§ 11 Abs. 2
+
+15.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.116
+
+§ 11 Abs. 3
+
+15.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.116
+
+§ 11 Abs. 5
+
+15.12.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.116
 
 * Änderungstabellen am Schluss des Erlasses
 
