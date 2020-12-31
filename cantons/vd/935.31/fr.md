@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.31"
 title: "LOI sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2020-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/dbfd7e66-ea52-4aac-af38-b9e9f460e3f3/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b68944ab-09ed-4958-b5a9-61260875ca25/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32165"
 format: "portal-html"
 ---
@@ -422,15 +422,15 @@ décrète
 
 ###### Art. 52 Jeux de hasard et autres jeux[^52]
 
-<sup>1</sup> Les jeux de hasard, à l'exclusion des jeux de loterie exploités dans un but d'utilité publique ou de bienfaisance, sont interdits dans tous les établissements. Les dispositions concernant les casinos[^53] sont réservées.
+<sup>1</sup> Les dispositions légales fédérales en matière de jeux d'argent sont également applicables aux établissements soumis à la présente loi.
 
 <sup>2</sup> Les autres jeux ne sont autorisés que pour autant que l'enjeu soit minime au sens du règlement.
 
-###### Art. 52a Consommation sur l'espace public[^54]
+###### Art. 52a Consommation sur l'espace public[^53]
 
 <sup>1</sup> Les règlements communaux peuvent interdire la consommation de boissons alcooliques sur tout ou partie du domaine public ou des lieux accessibles au public, à l'exception des établissements et leurs terrasses.
 
-###### Art. 53 Maintien de l'ordre[^55]
+###### Art. 53 Maintien de l'ordre[^54]
 
 <sup>1</sup> Les règlements communaux prescrivent les mesures de police nécessaires pour empêcher, dans les établissements, tous actes de nature à troubler le voisinage ou à porter atteinte à l'ordre ou à la tranquillité publics. Ils peuvent imposer des prescriptions destinées à assurer la sécurité, la tranquillité et la salubrité publiques tant à l'intérieur qu'aux abords immédiats de l'établissement.
 
@@ -442,31 +442,31 @@ décrète
 
 <sup>5</sup> L'exploitation des établissements ne doit pas être de nature à troubler l'ordre et la tranquillité publics. Les titulaires de la licence doivent veiller au respect de ceux-ci dans l'établissement et à ses abords immédiats.
 
-# Titre X Taxes, émoluments et contributions[^56]
+# Titre X Taxes, émoluments et contributions[^55]
 
-## Chapitre I Dispositions générales[^57]
+## Chapitre I Dispositions générales[^56]
 
-###### Art. 53a Débiteur[^58]
+###### Art. 53a Débiteur[^57]
 
 <sup>1</sup> La taxe d'exploitation, les émoluments et les contributions perçus en application de la présente loi sont dus par les titulaires de licence.
 
-###### Art. 53b Intérêts de retard[^59]
+###### Art. 53b Intérêts de retard[^58]
 
 <sup>1</sup> Des intérêts de retard sont dus dès l'échéance mentionnée sur la facture.
 
 <sup>2</sup> Leur taux correspond à celui qui est fixé par le Conseil d'Etat pour les dettes fiscales.
 
-###### Art. 53c Force exécutoire des décisions de taxation[^60]
+###### Art. 53c Force exécutoire des décisions de taxation[^59]
 
-<sup>1</sup> Les décisions relatives aux taxes, émoluments et contributions qui n'ont pas fait l'objet d'un recours, de même que les décisions cantonales de dernière instance ont force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^61] .
+<sup>1</sup> Les décisions relatives aux taxes, émoluments et contributions qui n'ont pas fait l'objet d'un recours, de même que les décisions cantonales de dernière instance ont force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^60] .
 
-###### Art. 53d Exception[^62]
+###### Art. 53d Exception[^61]
 
 <sup>1</sup> La contribution pour la fondation de la formation professionnelle sera prélevée auprès des titulaires de licence de débit de boissons alcooliques à l'emporter dont le chiffre d'affaires réalisé sur les boissons alcooliques au sens de l'article 53e est supérieur à un montant minimum fixé par le règlement.
 
-## Chapitre II Taxe d'exploitation sur les débits de boissons alcooliques à l'emporter{1}[^63]
+## Chapitre II Taxe d'exploitation sur les débits de boissons alcooliques à l'emporter{1}[^62]
 
-###### Art. 53e Taxe d'exploitation[^64]
+###### Art. 53e Taxe d'exploitation[^63]
 
 <sup>1</sup> Le département prélève une taxe d'exploitation auprès des magasins au bénéfice d'une licence de débit de boissons alcooliques à l'emporter.
 
@@ -476,27 +476,27 @@ décrète
 
 <sup>4</sup> Le Conseil d'Etat fixe, par voie réglementaire, le calcul et les modalités de perception de la taxe.
 
-###### Art. 53f Régime spécial[^65]
+###### Art. 53f Régime spécial[^64]
 
 <sup>1</sup> Les producteurs de vin du canton sont autorisés à vendre le produit de leur propre récolte sans être soumis à l'octroi d'une licence de débit de boissons alcooliques à l'emporter et au paiement d'une taxe d'exploitation.
 
 <sup>2</sup> Les autres dispositions de la présente loi sont réservées, notamment celles relatives à la licence de caveau.
 
-###### Art. 53g Procédure de taxation[^66]
+###### Art. 53g Procédure de taxation[^65]
 
 <sup>1</sup> Les intéressés sont tenus de fournir aux autorités les renseignements nécessaires à la fixation des taxes d'exploitation.
 
-###### Art. 53h Taxation d'office[^67]
+###### Art. 53h Taxation d'office[^66]
 
 <sup>1</sup> Le département taxe d'office des titulaires de licences de débits de boissons alcooliques à l'emporter qui ne fournissent pas les renseignements demandés ou qui donnent sciemment des renseignements inexacts.
 
-###### Art. 53i Répartition[^68]
+###### Art. 53i Répartition[^67]
 
 <sup>1</sup> Le produit de la taxe d'exploitation, après déduction des frais de taxation et de perception qui incombent à l'Etat, est réparti par moitié entre l'Etat et les communes selon le lieu d'exploitation des débits de boissons alcooliques à l'emporter.
 
-## Chapitre III Emoluments et contributions[^69]
+## Chapitre III Emoluments et contributions[^68]
 
-###### Art. 54 Emolument de délivrance de la licence[^70]
+###### Art. 54 Emolument de délivrance de la licence[^69]
 
 <sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire le tarif des émoluments destinés à couvrir les frais effectifs relatifs au travail de l'administration occasionné par la délivrance des licences au sens de l'article 4.
 
@@ -508,7 +508,7 @@ décrète
 
 <sup>2</sup> Les communes peuvent percevoir selon leurs règlements des émoluments permettant de couvrir les frais effectifs relatifs au travail administratif ainsi engendré.
 
-###### Art. 55a Taxe d'ouverture anticipée ou de prolongation d'ouverture[^71]
+###### Art. 55a Taxe d'ouverture anticipée ou de prolongation d'ouverture[^70]
 
 <sup>1</sup> La commune est autorisée à percevoir auprès des établissements et des magasins une taxe en cas de dérogation aux heures d'exploitation fixées par le règlement communal.
 
@@ -528,13 +528,13 @@ décrète
 
 <sup>1</sup> Lors de la délivrance d'un permis temporaire, la commune peut percevoir un émolument destiné à couvrir le travail effectif de l'administration en fonction de son règlement. Celui-ci peut prévoir une exonération de l'émolument.
 
-###### Art. 58a Affectation de l'émolument ou de la taxe[^72]
+###### Art. 58a Affectation de l'émolument ou de la taxe[^71]
 
 <sup>1</sup> Le Conseil d'Etat peut prévoir l'affectation de toute ou partie des émoluments cantonaux ou de la taxe cantonale au développement ou à la maintenance des outils informatiques destinés à la gestion des autorisations.
 
-# Titre Xbis Protection des données[^73]
+# Titre Xbis Protection des données[^72]
 
-###### Art. 58b Protection des données[^74]
+###### Art. 58b Protection des données[^73]
 
 <sup>1</sup> Pour accomplir les tâches qui leur incombent de par la présente loi, les autorités cantonales et communales compétentes peuvent traiter des données personnelles nécessaires à l'accomplissement de leurs tâches de délivrance d'autorisation ou de surveillance, y compris des données sensibles et des profils de personnalité.
 
@@ -547,7 +547,7 @@ décrète
 
 <sup>4</sup> Les autorités cantonales et communales compétentes sont autorisées à s'échanger les données collectées en application de la présente loi, y compris les données sensibles, dans le cadre de l'accomplissement de leurs tâches.
 
-###### Art. 58c Transmission des données[^75]
+###### Art. 58c Transmission des données[^74]
 
 <sup>1</sup> Les autorités chargées de l'exécution de la présente loi s'assistent mutuellement dans l'accomplissement de leurs tâches. Elles se communiquent les données personnelles, y compris sensibles, dont elles ont besoin et s'accordent, sur demande, le droit de consulter les dossiers.
 
@@ -555,7 +555,7 @@ décrète
 
 <sup>3</sup> Les autorités tierces peuvent, sur demande, se voir communiquer des données personnelles, y compris sensibles, nécessaires à l'accomplissement de leurs tâches légales.
 
-###### Art. 58d Dispositions d'exécution[^76]
+###### Art. 58d Dispositions d'exécution[^75]
 
 <sup>1</sup> Le règlement d'application[^6] de la présente loi fixe des dispositions d'exécution. Il définit en particulier :
 
@@ -568,15 +568,15 @@ décrète
 
 # Titre XI Mesures administratives
 
-###### Art. 59 Annulation[^77]
+###### Art. 59 Annulation[^76]
 
 <sup>1</sup> Le département annule une licence, une autorisation d'exercer ou une autorisation d'exploiter, soit à la demande écrite de son titulaire, soit d'office, lorsqu'elle n'est pas ou plus effectivement utilisée.
 
-###### Art. 59a Refus des autorisations d'exercer ou d'exploiter[^78]
+###### Art. 59a Refus des autorisations d'exercer ou d'exploiter[^77]
 
 <sup>1</sup> La demande d'autorisation d'exercer ou d'exploiter est refusée lorsque les conditions légales ne sont pas remplies.
 
-###### Art. 60 Fermeture temporaire ou définitive d'établissement[^79]
+###### Art. 60 Fermeture temporaire ou définitive d'établissement[^78]
 
 <sup>1</sup> Le département retire la licence au sens de l'article 4 et peut ordonner la fermeture temporaire ou définitive d'un établissement lorsque :
 
@@ -589,7 +589,7 @@ décrète
 
 <sup>3</sup> …
 
-###### Art. 60a Retrait des autorisations d'exercer ou d'exploiter[^80]
+###### Art. 60a Retrait des autorisations d'exercer ou d'exploiter[^79]
 
 <sup>1</sup> Le département retire, pour une durée maximale de cinq ans, l'autorisation d'exercer ou l'autorisation d'exploiter lorsque :
 
@@ -599,19 +599,19 @@ décrète
 - d. le titulaire n'a pas payé les contributions aux assurances sociales qu'il est tenu de régler ;
 - e. il apparaît ultérieurement que le titulaire a fourni intentionnellement des renseignements et pièces inexacts dans le but d'obtenir une licence, une autorisation d'exercer ou d'exploiter.
 
-###### Art. 60b Effet suspensif[^81]
+###### Art. 60b Effet suspensif[^80]
 
 <sup>1</sup> Les sanctions administratives prises par les autorités cantonale et communales sont directement exécutoires. Les recours n'ont pas d'effet suspensif, sauf décision contraire de l'autorité de recours, sur requête de la partie recourante.
 
-###### Art. 61 Interdiction[^82]
+###### Art. 61 Interdiction[^81]
 
 <sup>1</sup> Le département peut prononcer une interdiction, temporaire ou définitive, de vendre et de servir des boissons alcooliques en cas d'infraction aux dispositions de la présente loi ou de la législation fédérale en rapport avec la vente et le service de boissons alcooliques ou la lutte contre l'abus d'alcool.
 
-###### Art. 62 Avertissement[^83]
+###### Art. 62 Avertissement[^82]
 
 <sup>1</sup> Dans les cas d'infractions de peu de gravité, le département peut adresser un avertissement aux titulaires de la licence, de l'autorisation d'exercer ou de l'autorisation d'exploiter au sens de l'article 4.
 
-###### Art. 62a Obligation de suivre une formation complémentaire[^84]
+###### Art. 62a Obligation de suivre une formation complémentaire[^83]
 
 <sup>1</sup> Le département peut imposer une formation complémentaire aux titulaires d'autorisations d'exercer ou d'exploiter, auteurs ou responsables de manquements graves en matière sanitaire et d'hygiène alimentaire, de police du feu, de droit du travail et en rapport avec le service de boissons alcooliques ou de lutte contre l'abus de consommation d'alcool.
 
@@ -623,7 +623,7 @@ décrète
 
 <sup>2</sup> Les sentences municipales sont communiquées au département. En cas de délégation des compétences à la commune en vertu de l'article 6, elles ne sont communiquées au département que lorsqu'il est saisi d'un recours.
 
-<sup>3</sup> Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution[^6], ainsi que les contraventions aux décisions prises et aux ordres donnés par les autorités compétentes en application de la présente loi ou de ses règlements d'exécution, sont punies de l'amende jusqu'à vingt mille francs, conformément à la loi sur les contraventions[^85] .
+<sup>3</sup> Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution[^6], ainsi que les contraventions aux décisions prises et aux ordres donnés par les autorités compétentes en application de la présente loi ou de ses règlements d'exécution, sont punies de l'amende jusqu'à vingt mille francs, conformément à la loi sur les contraventions[^84] .
 
 # Titre XIII Dispositions finales et transitoires
 
@@ -703,42 +703,42 @@ décrète
 [^50]: Loi scolaire du 12.06.1984 (BLV 400.01)
 [^51]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1-3; entrée en vigueur au 01.07.2015; Introduction Al. 4; entrée en vigueur au 01.07.2015)
 [^52]: Historique: Modif. 4 du 26.01.2021 (Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^53]: Loi du 30.01.2001 d'application de la loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (BLV 935.51)
-[^54]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 52a; entrée en vigueur au 01.07.2015)
-[^55]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015; Introduction Al. 3-5; entrée en vigueur au 01.07.2015)
-[^56]: Historique: Modif. 1 du 24.10.2006 (Modification ; entrée en vigueur au 01.01.2007)
-[^57]: Historique: Modif. 1 du 24.10.2006 (Introduction ; entrée en vigueur au 01.01.2007)
-[^58]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53a; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^59]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53b; entrée en vigueur au 01.01.2007)
-[^60]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53c; entrée en vigueur au 01.01.2007)
-[^61]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^62]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53d; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^63]: Historique: Modif. 1 du 24.10.2006 (Modification ; entrée en vigueur au 01.01.2007)
-[^64]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53e; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1-4; entrée en vigueur au 01.01.2016)
-[^65]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53f; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015)
-[^66]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53g; entrée en vigueur au 01.01.2007)
-[^67]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53h; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^68]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53i; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Art. 53i; entrée en vigueur au 01.01.2016)
-[^69]: Historique: Modif. 1 du 24.10.2006 (Modification ; entrée en vigueur au 01.01.2007)
-[^70]: Historique: Modif. 2 du 13.01.2015 (Modification Al. t,1; entrée en vigueur au 01.07.2015)
-[^71]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 55a; entrée en vigueur au 01.07.2015)
-[^72]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 58a; entrée en vigueur au 01.07.2015)
-[^73]: Historique: Modif. 3 du 11.12.2019 (Introduction ; entrée en vigueur au 01.03.2020)
-[^74]: Historique: Modif. 3 du 11.12.2019 (Introduction Art. 58b; entrée en vigueur au 01.03.2020)
-[^75]: Historique: Modif. 3 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1-3; entrée en vigueur au 01.03.2020; Introduction Art. 58c; entrée en vigueur au 01.03.2020)
-[^76]: Historique: Modif. 3 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1; entrée en vigueur au 01.03.2020; Introduction Art. 58d; entrée en vigueur au 01.03.2020)
-[^77]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^78]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 59a; entrée en vigueur au 01.07.2015)
-[^79]: Historique: Modif. 2 du 13.01.2015 (Modification Al. t,1 b,c; entrée en vigueur au 01.07.2015; Abrogation Al. 2,3; entrée en vigueur au 01.07.2015)
+[^53]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 52a; entrée en vigueur au 01.07.2015)
+[^54]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015; Introduction Al. 3-5; entrée en vigueur au 01.07.2015)
+[^55]: Historique: Modif. 1 du 24.10.2006 (Modification ; entrée en vigueur au 01.01.2007)
+[^56]: Historique: Modif. 1 du 24.10.2006 (Introduction ; entrée en vigueur au 01.01.2007)
+[^57]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53a; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^58]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53b; entrée en vigueur au 01.01.2007)
+[^59]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53c; entrée en vigueur au 01.01.2007)
+[^60]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^61]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53d; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^62]: Historique: Modif. 1 du 24.10.2006 (Modification ; entrée en vigueur au 01.01.2007)
+[^63]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53e; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1-4; entrée en vigueur au 01.01.2016)
+[^64]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53f; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015)
+[^65]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53g; entrée en vigueur au 01.01.2007)
+[^66]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53h; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^67]: Historique: Modif. 1 du 24.10.2006 (Introduction Art. 53i; entrée en vigueur au 01.01.2007) / Modif. 2 du 13.01.2015 (Modification Art. 53i; entrée en vigueur au 01.01.2016)
+[^68]: Historique: Modif. 1 du 24.10.2006 (Modification ; entrée en vigueur au 01.01.2007)
+[^69]: Historique: Modif. 2 du 13.01.2015 (Modification Al. t,1; entrée en vigueur au 01.07.2015)
+[^70]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 55a; entrée en vigueur au 01.07.2015)
+[^71]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 58a; entrée en vigueur au 01.07.2015)
+[^72]: Historique: Modif. 3 du 11.12.2019 (Introduction ; entrée en vigueur au 01.03.2020)
+[^73]: Historique: Modif. 3 du 11.12.2019 (Introduction Art. 58b; entrée en vigueur au 01.03.2020)
+[^74]: Historique: Modif. 3 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1-3; entrée en vigueur au 01.03.2020; Introduction Art. 58c; entrée en vigueur au 01.03.2020)
+[^75]: Historique: Modif. 3 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1; entrée en vigueur au 01.03.2020; Introduction Art. 58d; entrée en vigueur au 01.03.2020)
+[^76]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^77]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 59a; entrée en vigueur au 01.07.2015)
+[^78]: Historique: Modif. 2 du 13.01.2015 (Modification Al. t,1 b,c; entrée en vigueur au 01.07.2015; Abrogation Al. 2,3; entrée en vigueur au 01.07.2015)
+[^79]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
 [^80]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
 [^81]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
 [^82]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^83]: Historique: Modif. 2 du 13.01.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^84]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 62a; entrée en vigueur au 01.07.2015)
-[^85]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^86]: R 1997 580
+[^83]: Historique: Modif. 2 du 13.01.2015 (Introduction Art. 62a; entrée en vigueur au 01.07.2015)
+[^84]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^85]: R 1997 580
+[^86]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 [^87]: Voir loi du 30.01.2001 d'application de la loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (BLV 935.51)
 [^88]: Abrogée et remplacée par la loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
 [^89]: Loi du 11.02.1970 sur le tourisme ( BLV 935.11). Abrogé le 01.01.2008 par loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
 [^90]: Loi du 11.12.1985 sur les auberges et les débits de boissons (R 1985 560)
-[^91]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^91]: Loi du 30.01.2001 d'application de la loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (BLV 935.51)
