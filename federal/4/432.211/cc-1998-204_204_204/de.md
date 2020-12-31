@@ -5,754 +5,361 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/204_204_204"
 title: "Verordnung vom 14. Januar 1998 über die Schweizerische Nationalbibliothek (Nationalbibliotheksverordnung, NBibV)"
 short: "NBibV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/204_204_204/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-204_204_204-20000301-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/204_204_204/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1998-204_204_204-20210101-de-xml-8.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Schweizerische Nationalbibliothek1
-
 432.211
+
+Verordnung über die Schweizerische Nationalbibliothek[^1]
 
 (Nationalbibliotheksverordnung, NBibV)
-vom 14. Januar 1998 (Stand am 1. März 2000)
+
+vom 14. Januar 1998 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4 Absatz 1 und 15 Absatz 1 des Bundesgesetzes vom
-18. Dezember 19922 über die Schweizerische Nationalbibliothek (NBibG),
+
+gestützt auf die Artikel 4 Absatz 1 und 15 Absatz 1 des Bundesgesetzes vom 18. Dezember 1992[^2] über die Schweizerische Nationalbibliothek (NBibG),
+
 verordnet:
 
-1. Abschnitt: Gegenstand
-Art. 1
-Diese Verordnung regelt den Sammel- und Dienstleistungsauftrag sowie den
-Betrieb der Schweizerischen Nationalbibliothek.
+# 1. Abschnitt: Gegenstand
 
-1
+###### Art. 1[^3]
 
-2 Die Schweizerische Nationalbibliothek (Nationalbibliothek) umfasst die Bibliothek, das Schweizerische Literaturarchiv und die Grafische Sammlung. Alle Sammlungen und Einrichtungen, die nicht dem Schweizerischen Literaturarchiv oder der
-Grafischen Sammlung zugeordnet sind, bilden zusammen die Bibliothek (Allgemeine Sammlung).3
+<sup>1</sup> Diese Verordnung regelt den Sammel- und Dienstleistungsauftrag sowie den Betrieb der Schweizerischen Nationalbibliothek (Nationalbibliothek).
 
-2. Abschnitt: Sammelauftrag
-Art. 2
+<sup>2</sup> Die Nationalbibliothek umfasst die Bibliothek, das Schweizerische Literaturarchiv, die Grafische Sammlung, das Centre Dürrenmatt Neuchâtel und die Schweizerische Nationalphonothek. Alle Sammlungen und Einrichtungen, die nicht dem Schweizerischen Literaturarchiv, der Grafischen Sammlung, dem Centre Dürrenmatt Neuchâtel und der Schweizerischen Nationalphonothek zugeordnet sind, bilden zusammen die Bibliothek (Allgemeine Sammlung).
 
-Helvetica
+# 2. Abschnitt: Sammelauftrag
 
-1 Die Nationalbibliothek sammelt Informationsträger, die die Eigenschaften als Hel-
+###### Art. 2 Helvetica
 
-vetica nach Artikel 3 Absatz 1 NBibG erfüllen. Sie sammelt umfassend insbesondere
-folgende Informationsträger:
-a.
+<sup>1</sup>
 
-Druckerzeugnisse wie Bücher, Broschüren, Zeitschriften, Zeitungen, Partituren;
+Die Nationalbibliothek sammelt Informationsträger, die die Eigenschaften als Helvetica nach Artikel 3 Absatz 1 NBibG erfüllen. Sie sammelt umfassend insbesondere folgende Informationsträger:
 
-b.
+- a. Druckerzeugnisse wie Bücher, Broschüren, Zeitschriften, Zeitungen, Partituren;
+- b. graphische oder photographische Dokumente wie Karten, Pläne, Atlanten, Stiche, Photographien, Diapositive;
+- c. Ton- und Bildaufzeichnungen wie Magnetbänder, Filme, Compact Discs;
+- d. auf digitalisiertem Träger festgehaltene Texte, Bilder und Tondokumente, die über Multimedia-Verfahren wahrnehmbar gemacht werden können.
 
-graphische oder photographische Dokumente wie Karten, Pläne, Atlanten,
-Stiche, Photographien, Diapositive;
+<sup>2</sup>
 
-c.
+Punktuell gesammelt werden können:
 
-Ton- und Bildaufzeichnungen wie Magnetbänder, Filme, Compact Discs;
+- a. Informationsträger, die sich nur teilweise auf die Schweiz oder auf Personen mit schweizerischem Bürgerrecht beziehen;
+- b. Informationsträger, deren Inhalt für die Kenntnis der Schweiz von geringer Bedeutung ist oder bereits in anderer Form zum Bestand der Nationalbibliothek gehört;
+- c. unveränderte Neuauflagen;
+- d. Sonderausgaben in aufwendiger Ausstattung, wenn eine einfache Ausgabe erhältlich ist;
+- e. Übersetzungen von Werken, die ausländische Staatsangehörige in der Schweiz geschaffen haben, in andere als die Landessprachen;
+- f. Amtsdruckschriften der Gemeinden;
+- g. Publikationen von Kirchgemeinden und religiösen Gemeinschaften;
+- h. Publikationen von Unternehmen und Gesellschaften;
+- i. Software-Produkte wie EDV-Programme, Lernspiele, Expertensysteme und elektronische Spiele;
+- k. Fahrpläne, Telephonbücher und ähnliche Personen- oder Adressverzeichnisse;
+- l. Flugschriften, Veranstaltungsprogramme.
 
-AS 1998 204
-1
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-2
-SR 432.21
-3
-Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. März 2000
-(AS 2000 268).
+<sup>3</sup> Mit Ausnahme magnetischer oder digitalisierter Informationsträger werden, sofern die Konservierungskosten es zulassen, grundsätzlich die Originalträger aufbewahrt.
 
-1
+<sup>4</sup>
 
-432.211
-d.
+Nicht gesammelt werden:
 
-Archiven. Bibliotheken. Museen
+- a. vervielfältigtes Lehrmaterial von Bildungs- und Unterrichtsanstalten;
+- b. Lizentiats- und Seminararbeiten;
+- c. Patentschriften;
+- d. Wertpapiere und Zahlungsmittel;
+- e. Informationsträger, deren Benutzung besondere Geräte erfordert;
+- f. Informationsträger, die in der Schweiz hergestellt wurden, aber für den ausländischen Markt bestimmt sind, sofern sie für die Schweiz nicht besonderes Interesse aufweisen;
+- g. Drucksachen von Unternehmen und der Verwaltung wie Formulare, Preislisten, Prospekte und andere Werbeschriften; Akzidenzdrucksachen;
+- h. Informationsträger ohne ausreichend einheitliche physische Erscheinungsform.
 
-auf digitalisiertem Träger festgehaltene Texte, Bilder und Tondokumente,
-die über Multimedia-Verfahren wahrnehmbar gemacht werden können.
+<sup>5</sup> Unterlagen des Bundes, welche unter die Archivierungspflicht fallen, werden gemäss den gesetzlichen Grundlagen für die Archivierung durch das Bundesarchiv archiviert.
 
-2 Punktuell gesammelt werden können:
+###### Art. 3 Sonderbestände
 
-a.
+<sup>1</sup>
 
-Informationsträger, die sich nur teilweise auf die Schweiz oder auf Personen
-mit schweizerischem Bürgerrecht beziehen;
+Die Nationalbibliothek sammelt als Sonderbestände die Veröffentlichungen internationaler Organisationen, wenn:
 
-b.
+- a. sie ihren Sitz in der Schweiz haben;
+- b. die Nationalbibliothek ihre vertragliche Depositarin für die Schweiz ist.
 
-Informationsträger, deren Inhalt für die Kenntnis der Schweiz von geringer
-Bedeutung ist oder bereits in anderer Form zum Bestand der Nationalbibliothek gehört;
+<sup>2</sup> Über Aufbau, Betreuung und Erschliessung weiterer Sonderbestände entscheidet die Nationalbibliothek entsprechend ihren Aufgaben und nach Absprache mit anderen Institutionen des Bundes, insbesondere dem Schweizerischen Bundesarchiv. Vorbehalten bleibt Artikel 13 NBibG.
 
-c.
+###### Art. 4[^4] Sammlung durch andere Institutionen
 
-unveränderte Neuauflagen;
+<sup>1</sup> Die Nationalbibliothek kann auf das Sammeln von *Helvetica* in bestimmten Bereichen verzichten, wenn sie von einer anderen Institution umfassend gesammelt, aufbewahrt, dokumentiert und zugänglich gemacht werden.
 
-d.
+<sup>2</sup> Sie stimmt ihre Sammeltätigkeit mit solchen Institutionen ab, insbesondere mit der Schweizerischen Bibliothek für Blinde, Seh- und Lesebehinderte, der Cinémathèque suisse und dem Schweizerischen Bundesarchiv.
 
-Sonderausgaben in aufwendiger Ausstattung, wenn eine einfache Ausgabe
-erhältlich ist;
+###### Art. 5 Erwerb
 
-e.
+<sup>1</sup> Die Nationalbibliothek schliesst mit Verbänden und Einzelunternehmen, die im Bereich der Herstellung und Verbreitung von Helvetica tätig sind, nach Möglichkeit Vereinbarungen über die unentgeltliche Abgabe unmittelbar nach deren Erscheinen.
 
-Übersetzungen von Werken, die ausländische Staatsangehörige in der
-Schweiz geschaffen haben, in andere als die Landessprachen;
+<sup>2</sup> Sie verpflichtet sich, unentgeltlich überlassene Helvetica aufzubewahren, zu erhalten, über ihre Kataloge und gegebenenfalls über die Nationalbibliographie zu erschliessen.
 
-f.
+# 3. Abschnitt: Graphische Sammlung
 
-Amtsdruckschriften der Gemeinden;
+###### Art. 6
 
-g.
+<sup>1</sup> Im Rahmen des Sammelauftrags der Nationalbibliothek sammelt die Graphische Sammlung graphische Informationsträger, die das kulturelle, soziale, politische, wirtschaftliche und wissenschaftliche Leben der Schweiz dokumentieren, insbesondere Druckgraphik, Zeichnungen und Skizzen, Photographien, Ansichtskarten und Plakate.
 
-Publikationen von Kirchgemeinden und religiösen Gemeinschaften;
+<sup>2</sup> Schwerpunkt der Sammeltätigkeit bilden die Druckgraphik in der Form von Editionen und Mappenwerken sowie bibliophile Ausgaben.
 
-h.
+<sup>3</sup> Zum Ausbau der Sammlungen werden insbesondere Werke angeschafft, die nach 1900 erschienen sind.
 
-Publikationen von Unternehmen und Gesellschaften;
+# 4. Abschnitt: Schweizerisches Literaturarchiv
 
-i.
+###### Art. 7 Auftrag
 
-Software-Produkte wie EDV-Programme, Lernspiele, Expertensysteme und
-elektronische Spiele;
+<sup>1</sup>
 
-k.
+Das Schweizerische Literaturarchiv (Literaturarchiv) sammelt Dokumente, die sich auf das literarische Schaffen in der Schweiz vor allem in den vier Landessprachen beziehen; dazu gehören namentlich:
 
-Fahrpläne, Telephonbücher und ähnliche Personen- oder Adressverzeichnisse;
+- a. Manuskripte von Werken und Dokumente zur Werkentstehung wie Notizen, Skizzen, Entwürfe;
+- b. Druckfassungen von Werken;
+- c. persönliche Dokumente wie Briefe und Tagebücher;
+- d. weitere Dokumente oder Gegenstände, die für das literarische Schaffen einer Autorin oder eines Autors von Bedeutung sind.
 
-l.
+<sup>2</sup> Schwerpunkt der Sammeltätigkeit bilden Autorinnen und Autoren, deren Werk von Bedeutung oder für die Schweiz von besonderem kulturellem Interesse ist.
 
-Flugschriften, Veranstaltungsprogramme.
-
-3 Mit Ausnahme magnetischer oder digitalisierter Informationsträger werden, sofern
-
-die Konservierungskosten es zulassen, grundsätzlich die Originalträger aufbewahrt.
-4 Nicht gesammelt werden:
-
-2
-
-a.
-
-vervielfältigtes Lehrmaterial von Bildungs- und Unterrichtsanstalten;
-
-b.
-
-Lizentiats- und Seminararbeiten;
-
-c.
-
-Patentschriften;
-
-d.
-
-Wertpapiere und Zahlungsmittel;
-
-e.
-
-Informationsträger, deren Benutzung besondere Geräte erfordert;
-
-f.
-
-Informationsträger, die in der Schweiz hergestellt wurden, aber für den ausländischen Markt bestimmt sind, sofern sie für die Schweiz nicht besonderes
-Interesse aufweisen;
-
-g.
-
-Drucksachen von Unternehmen und der Verwaltung wie Formulare, Preislisten, Prospekte und andere Werbeschriften; Akzidenzdrucksachen;
-
-h.
-
-Informationsträger ohne ausreichend einheitliche physische Erscheinungsform.
-
-Nationalbibliothekverordnung
-
-432.211
-
-5 Unterlagen des Bundes, welche unter die Archivierungspflicht fallen, werden ge-
-
-mäss den gesetzlichen Grundlagen für die Archivierung durch das Bundesarchiv archiviert.
-Art. 3
-
-Sonderbestände
-
-1 Die Nationalbibliothek sammelt als Sonderbestände die Veröffentlichungen inter-
-
-nationaler Organisationen, wenn:
-a.
-
-sie ihren Sitz in der Schweiz haben;
-
-b.
-
-die Nationalbibliothek ihre vertragliche Depositarin für die Schweiz ist.
-
-2 Über Aufbau, Betreuung und Erschliessung weiterer Sonderbestände entscheidet
-
-die Nationalbibliothek entsprechend ihren Aufgaben und nach Absprache mit anderen Institutionen des Bundes, insbesondere dem Schweizerischen Bundesarchiv.
-Vorbehalten bleibt Artikel 13 NBibG.
-Art. 4
-
-Sammlung durch andere Institutionen
-
-1 Die Nationalbibliothek kann auf das Sammeln von Helvetica in bestimmten Berei-
-
-chen verzichten, wenn sie von einer anderen Institution umfassend gesammelt, aufbewahrt, dokumentiert und zugänglich gemacht werden.
-2 Sie stimmt ihre Sammeltätigkeit mit solchen Institutionen ab, insbesondere mit der
-
-Schweizerischen Landesphonothek, der Cinémathèque suisse und dem Schweizerischen Bundesarchiv.
-Art. 5
-
-Erwerb
-
-1 Die Nationalbibliothek schliesst mit Verbänden und Einzelunternehmen, die im
-
-Bereich der Herstellung und Verbreitung von Helvetica tätig sind, nach Möglichkeit
-Vereinbarungen über die unentgeltliche Abgabe unmittelbar nach deren Erscheinen.
-2 Sie verpflichtet sich, unentgeltlich überlassene Helvetica aufzubewahren, zu erhalten, über ihre Kataloge und gegebenenfalls über die Nationalbibliographie zu erschliessen.
-
-3. Abschnitt: Graphische Sammlung
-Art. 6
-1 Im Rahmen des Sammelauftrags der Nationalbibliothek sammelt die Graphische
-
-Sammlung graphische Informationsträger, die das kulturelle, soziale, politische,
-wirtschaftliche und wissenschaftliche Leben der Schweiz dokumentieren, insbesondere Druckgraphik, Zeichnungen und Skizzen, Photographien, Ansichtskarten und
-Plakate.
-2 Schwerpunkt der Sammeltätigkeit bilden die Druckgraphik in der Form von Edi-
-
-tionen und Mappenwerken sowie bibliophile Ausgaben.
-
-3
-
-432.211
-
-Archiven. Bibliotheken. Museen
-
-3 Zum Ausbau der Sammlungen werden insbesondere Werke angeschafft, die nach
-
-1900 erschienen sind.
-
-4. Abschnitt: Schweizerisches Literaturarchiv
-Art. 7
-
-Auftrag
-
-1 Das Schweizerische Literaturarchiv (Literaturarchiv) sammelt Dokumente, die sich
-
-auf das literarische Schaffen in der Schweiz vor allem in den vier Landessprachen
-beziehen; dazu gehören namentlich:
-a.
-
-Manuskripte von Werken und Dokumente zur Werkentstehung wie Notizen,
-Skizzen, Entwürfe;
-
-b.
-
-Druckfassungen von Werken;
-
-c.
-
-persönliche Dokumente wie Briefe und Tagebücher;
-
-d.
-
-weitere Dokumente oder Gegenstände, die für das literarische Schaffen einer
-Autorin oder eines Autors von Bedeutung sind.
-
-2 Schwerpunkt der Sammeltätigkeit bilden Autorinnen und Autoren, deren Werk von
-
-Bedeutung oder für die Schweiz von besonderem kulturellem Interesse ist.
-Art. 8
-
-Externe Erschliessung
+###### Art. 8 Externe Erschliessung
 
 Das Literaturarchiv kann Dritte mit der Erschliessung von Teilbeständen beauftragen.
-Art. 9
 
-Verwertung von Urheberrechten
+###### Art. 9 Verwertung von Urheberrechten
 
-1 Das Literaturarchiv kann Urheber- und Nutzungsrechte annehmen oder erwerben.
-2 Es kann solche Rechte selber verwerten oder die Verwertung Dritten übertragen.
+<sup>1</sup> Das Literaturarchiv kann Urheber- und Nutzungsrechte annehmen oder erwerben.
 
-5. Abschnitt: Dienstleistungen
-Art. 10
+<sup>2</sup> Es kann solche Rechte selber verwerten oder die Verwertung Dritten übertragen.
 
-Grundsätze
+# 4a. Abschnitt:[^5] Centre Dürrenmatt Neuchâtel
 
-1 Die Nationalbibliothek macht der Öffentlichkeit ihre Sammlungen so umfassend
+###### Art. 9a
 
-zugänglich, wie es die Erhaltung der Werke erlaubt.
-2 Sie sorgt für die Erhaltung der Werke.
-3 Sie fördert das kulturelle Verständnis in der Öffentlichkeit für die Helvetica.
-4
+<sup>1</sup> Das Centre Dürrenmatt Neuchâtel sammelt, erschliesst, erhält und vermittelt das Bildwerk des Schriftstellers und Malers Friedrich Dürrenmatt (1921−1990).
 
-Das Eidgenössische Departement des Innern (Departement) erlässt Reglemente
-über:
-a.
+<sup>2</sup> Neben den Ausstellungen und Veranstaltungen ist das Centre Dürrenmatt Neuchâtel auch Forschungsort und fördert so die Auseinandersetzung mit dem literarischen und bildnerischen Werk von Friedrich Dürrenmatt.
 
-4
+# 4b. Abschnitt:[^6] Schweizerische Nationalphonothek
 
-die Benutzung der Bestände und Einrichtungen der Nationalbibliothek;
+###### Art. 9b
 
-Nationalbibliothekverordnung
+Die Schweizerische Nationalphonothek sammelt, erschliesst, erhält und vermittelt musikalische und gesprochene Tonträger, deren Inhalte einen Bezug zur Geschichte und Kultur der Schweiz haben; dazu gehören namentlich:
 
-432.211
+- a. kommerzielle Tondokumente, die in der Schweiz hergestellt wurden;
+- b. kommerzielle Tondokumente, die im Ausland hergestellt wurden und deren Inhalt für das kulturelle Leben der Schweiz bedeutend ist;
+- c. nicht kommerzielle Tondokumente, die sich aus der wissenschaftlichen Forschung ergeben;
+- d. nicht kommerzielle Tondokumente, insbesondere die *Helvetica*-Aufzeichnungen von Rundfunkanstalten.
 
-b.
+# 5. Abschnitt: Dienstleistungen
 
-die Benutzung der Bestände und Einrichtungen der Sondersammlungen, insbesondere des Literaturarchivs und der Graphischen Sammlung;
+###### Art. 10 Grundsätze
 
-c.
+<sup>1</sup> Die Nationalbibliothek macht der Öffentlichkeit ihre Sammlungen so umfassend zugänglich, wie es die Erhaltung der Werke erlaubt.
 
-die Nutzung der Informationen und Informationsmittel.
+<sup>2</sup> Sie sorgt für die Erhaltung der Werke.
 
-Art. 10a4
+<sup>3</sup> Sie fördert das kulturelle Verständnis in der Öffentlichkeit für die Helvetica.
 
-Zuständigkeiten der Direktion
+<sup>4</sup>
+
+Das Eidgenössische Departement des Innern (Departement) erlässt Reglemente über:
+
+- a. die Benutzung der Bestände und Einrichtungen der Nationalbibliothek;
+- b.[^7] die Benutzung der Bestände und Einrichtungen der Sondersammlungen, insbesondere des Literaturarchivs, der Graphischen Sammlung, des Centre Dürrenmatt Neuchâtel und der Schweizerischen Nationalphonothek;
+- c. die Nutzung der Informationen und Informationsmittel.
+
+###### Art. 10a[^8] Zuständigkeiten der Direktion
 
 Die Direktion der Nationalbibliothek erlässt Weisungen zur Benutzung ihrer Sammlungen und Einrichtungen und gibt sie der Öffentlichkeit in geeigneter Weise bekannt.
-Art. 11
 
-Erschliessung
+###### Art. 11 Erschliessung
 
-1 Die Nationalbibliothek führt einen informatisierten Katalog ihrer Bestände. Sie
+<sup>1</sup> Die Nationalbibliothek führt einen informatisierten Katalog ihrer Bestände. Sie richtet die erforderlichen Spezialkataloge ein.
 
-richtet die erforderlichen Spezialkataloge ein.
-2 Sie macht ihre Kataloge in den eigenen Räumen und über Telekommunikations-
+<sup>2</sup> Sie macht ihre Kataloge in den eigenen Räumen und über Telekommunikationsmittel zugänglich.
 
-mittel zugänglich.
-3 Sie stellt weitere Hilfsmittel zur Verfügung, insbesondere Grundlagen- und Nach-
+<sup>3</sup> Sie stellt weitere Hilfsmittel zur Verfügung, insbesondere Grundlagen- und Nachschlagewerke sowie Bibliographien.
 
-schlagewerke sowie Bibliographien.
-Art. 12
+###### Art. 12 Nutzung und Erhaltung
 
-Nutzung und Erhaltung
+<sup>1</sup> Die Bestände der Nationalbibliothek können in deren Räumen eingesehen und nach Massgabe der Benutzungsreglemente ausgeliehen werden.
 
-1 Die Bestände der Nationalbibliothek können in deren Räumen eingesehen und
+<sup>2</sup> Sie stellt die erforderliche Infrastruktur zur Nutzung der Bestände zur Verfügung oder vermittelt ihren Benutzerinnen und Benutzern den Zugang zu entsprechenden Einrichtungen externer Institutionen und Unternehmen.
 
-nach Massgabe der Benutzungsreglemente ausgeliehen werden.
-2 Sie stellt die erforderliche Infrastruktur zur Nutzung der Bestände zur Verfügung
+<sup>3</sup> Die Nutzung kann eingeschränkt werden, wenn die Erhaltung des Werks dies erfordert.
 
-oder vermittelt ihren Benutzerinnen und Benutzern den Zugang zu entsprechenden
-Einrichtungen externer Institutionen und Unternehmen.
-3 Die Nutzung kann eingeschränkt werden, wenn die Erhaltung des Werks dies er-
+<sup>4</sup> Zur Schonung und Erhaltung der Originale überträgt die Nationalbibliothek Teile ihrer Sammlung auf andere Träger und Medien.
 
-fordert.
-4 Zur Schonung und Erhaltung der Originale überträgt die Nationalbibliothek Teile
+###### Art. 13[^9] Auskünfte, Recherchen, Forschung und Vermittlung
 
-ihrer Sammlung auf andere Träger und Medien.
-Art. 13
+<sup>1</sup>
 
-Auskünfte und Recherchen
+Im Bereich der *Helvetica* erfüllt die Nationalbibliothek folgende Aufgaben:
 
-1 Im Bereich der Helvetica erfüllt die Nationalbibliothek folgende Aufgaben:
+- a. Sie informiert über ihre eigenen Bestände.
+- b. Sie unterstützt ihre Benutzerinnen und Benutzer bei weiterführenden Recherchen.
+- c. Sie führt Recherchen zugunsten des Bundes durch.
+- d. Sie betreibt und unterstützt die Erforschung und Vermittlung ihrer Sammlungen.
 
-4
+<sup>2</sup> Sie nimmt diese Aufgaben, soweit sie sich nicht auf ihre eigenen Sammlungen beschränken, in Zusammenarbeit mit anderen an der Informations- und Dokumentationsversorgung beteiligten Institutionen wahr.
 
-a.
+###### Art. 14 Herausgabe von Bibliographien und Statistiken
 
-Sie informiert über ihre eigenen Bestände.
+<sup>1</sup>
 
-b.
+Die Nationalbibliothek veröffentlicht bibliographische Informationen über Helvetica. Sie erfüllt insbesondere folgende Aufgaben:
 
-Sie weist den Standort von Informationsträgern in der Schweiz und im Ausland nach.
+- a. Sie gibt die Nationalbibliographie heraus.
+- b.[^10] …
+- c. Sie veröffentlicht Fachbibliographien von gesamtschweizerischer Bedeutung.
+- d. Sie erstellt jährlich eine Statistik über die literarische Produktion der Schweiz.
 
-c.
+<sup>2</sup> Das Departement regelt die Bedingungen für die Verwertung von Informationen, die die Nationalbibliothek veröffentlicht.
 
-Sie unterstützt ihre Benutzerinnen und Benutzer bei weiterführenden Recherchen.
+###### Art. 14a[^11] Haftung und Bussen
 
-d.
+<sup>1</sup> Wer den Sammlungen oder Einrichtungen der Nationalbibliothek Schaden zufügt, ist in vollem Umfang ersatzpflichtig; bei Verlust gilt die Haftung auch für die Kosten und Aufwändungen einer Ersatzanschaffung.
 
-Sie führt Recherchen zugunsten des Bundes durch.
+<sup>2</sup> Personen, die den Weisungen zuwiderhandeln, können von der Direktion der Nationalbibliothek mit einer Busse von 50.– bis 500.– Franken belegt und bis zu höchstens drei Jahren von den Dienstleistungen der Nationalbibliothek ausgeschlossen werden.
 
-Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. März 2000
-(AS 2000 268).
+# 6. Abschnitt: Zusammenarbeit und Koordination
 
-5
+###### Art. 15[^12] Grundsätze
 
-432.211
-e.
+<sup>1</sup>
 
-Archiven. Bibliotheken. Museen
+Bei der Erfüllung ihres Auftrags arbeitet die Nationalbibliothek mit anderen Institutionen der Schweiz zusammen und stimmt ihre Tätigkeit mit ihnen ab. Die Zusammenarbeit erstreckt sich vor allem auf:
 
-Sie betreibt Forschung im Bereich der Erschliessung und Nutzung von Helvetica.
+- a. die Teilnahme am interbibliothekarischen Leihverkehr und dessen Koordination;
+- b. die Mitarbeit bei der Entwicklung des schweizerischen Bibliothekswesens;
+- c. die Entwicklung und Anwendung von Methoden und Massnahmen der analogen und digitalen Bestandserhaltung.
 
-2 Sie nimmt diese Aufgaben, soweit sie sich nicht auf ihre eigenen Sammlungen be-
+<sup>2</sup> Die Nationalbibliothek kann Dritte mit der Erfüllung dieser Aufgaben beauftragen.
 
-schränken, in Zusammenarbeit mit anderen an der Informations- und Dokumentationsversorgung beteiligten Institutionen wahr.
-Art. 14
+###### Art. 16 und 17[^13]
 
-Herausgabe von Bibliographien und Statistiken
+###### Art. 18[^14] Schweizerisches Bibliotheksnetz
 
-1 Die Nationalbibliothek veröffentlicht bibliographische Informationen über Helve-
+<sup>1</sup> Die Nationalbibliothek beteiligt sich am Netzwerk der Schweizer Bibliotheken.
 
-tica. Sie erfüllt insbesondere folgende Aufgaben:
-a.
+<sup>2</sup> Sie bemüht sich insbesondere um die Harmonisierung von Normen und Standards.
 
-Sie gibt die Nationalbibliographie heraus.
+###### Art. 19[^15] Interbibliothekarischer Leihverkehr
 
-b.
+<sup>1</sup> Die Nationalbibliothek wirkt beim interbibliothekarischen Leihverkehr mit.
 
-Sie erstellt, aktualisiert und verbreitet ein Verzeichnis der öffentlich zugänglichen schweizerischen und ausländischen Datenbanken mit besonders wichtigen Informationen über die Schweiz.
+<sup>2</sup> Sie stellt anderen Bibliotheken ihre Sammlungen zur Verfügung und beschafft bei diesen für ihre Benutzerinnen und Benutzer Werke, die sie nicht in den eigenen Sammlungen hat.
 
-c.
+###### Art. 20 Planung und Entwicklung
 
-Sie veröffentlicht Fachbibliographien von gesamtschweizerischer Bedeutung.
+Die Nationalbibliothek regt Forschungsprogramme zur Prüfung und Anwendung neuer Technologien im Bereich des Bibliotheks- und Informationswesens an und beteiligt sich an entsprechenden Projekten.
 
-d.
+###### Art. 21 Internationale Zusammenarbeit
 
-Sie erstellt jährlich eine Statistik über die literarische Produktion der
-Schweiz.
+<sup>1</sup> Vereinbarungen nach Artikel 10 NBibG werden vom Bundesamt für Kultur (Bundesamt) geschlossen.
 
-2 Das Departement regelt die Bedingungen für die Verwertung von Informationen,
+<sup>2</sup> Die Nationalbibliothek fördert die Beziehungen zu ausländischen Institutionen mit vergleichbaren Aufgaben, insbesondere zu den europäischen Nationalbibliotheken.
 
-die die Nationalbibliothek veröffentlicht.
-Art. 14a5
+# 7. Abschnitt: …
 
-Haftung und Bussen
+###### Art. 22–24[^16]
 
-1 Wer den Sammlungen oder Einrichtungen der Nationalbibliothek Schaden zufügt,
+# 8. Abschnitt: Finanzielle Bestimmungen
 
-ist in vollem Umfang ersatzpflichtig; bei Verlust gilt die Haftung auch für die Kosten und Aufwändungen einer Ersatzanschaffung.
-Personen, die den Weisungen zuwiderhandeln, können von der Direktion der
-Nationalbibliothek mit einer Busse von 50.– bis 500.– Franken belegt und bis zu
-höchstens drei Jahren von den Dienstleistungen der Nationalbibliothek ausgeschlossen werden.
+###### Art. 25 Unterstützung bei wichtigen Anschaffungen
 
-2
+<sup>1</sup> Für den Ankauf von Sammlungen oder von besonders wichtigen Einzelobjekten kann die Nationalbibliothek die finanzielle Unterstützung anderer Dienststellen des Bundes oder von Kantonen annehmen.
 
-6. Abschnitt: Zusammenarbeit und Koordination
-Art. 15
+<sup>2</sup> Sie kann in solchen Fällen auch an eine weitere Öffentlichkeit gelangen, namentlich durch die Vermittlung von Fördervereinigungen (Art. 29).
 
-Grundsätze
+###### Art. 26 Zuwendungen
 
-1 Bei der Erfüllung ihres Auftrags arbeitet die Nationalbibliothek mit anderen Insti-
+<sup>1</sup> Die Nationalbibliothek kann anstelle der Eidgenössischen Finanzverwaltung bzw. des Bundesrates Zuwendungen annehmen, soweit ihre Annahme nicht nach Artikel 14 der Finanzhaushaltverordnung vom 11. Juni 1990[^17] in die Kompetenz des Eidgenössischen Finanzdepartements fällt.
 
-tutionen der Schweiz zusammen und stimmt ihre Tätigkeit mit ihnen ab. Die Zusammenarbeit erstreckt sich vor allem auf:
+<sup>2</sup> Insbesondere entscheidet sie frei über die Annahme oder Ablehnung von Informationsträgern oder anderen beweglichen Objekten sowie ganzer Sammlungen, die ihr angeboten werden.
 
-5
+###### Art. 27 Bibliotheksfonds
 
-6
+<sup>1</sup>
 
-a.
+Der Bibliotheksfonds ist ein Spezialfonds nach Artikel 52 des Finanzhaushaltgesetzes vom 7. Oktober 2005[^18]; er wird geäufnet:[^19]
 
-das Führen des Schweizerischen Gesamtkatalogs;
+- a. durch die Zuweisung eingesparter oder nicht verwendeter Beträge aus den jährlich zur Erwerbung und Erhaltung der Sammlungen der Nationalbibliothek eingestellten ordentlichen Krediten;
+- b. aus Zuwendungen Dritter, welche der Nationalbibliothek als Einlage in den Fonds oder zur freien Verwendung zugewiesen werden;
+- c. aus dem Erlös von verkauften Doubletten;
+- d. aus dem Ertrag von Benutzungsgebühren, Bussen, Mahngebühren und nicht zurückgeforderten Kautionen;
+- e. aus dem Verkauf von Dokumenten oder Gegenständen, die die Nationalbibliothek herstellt oder über die sie verfügen kann;
+- f. aus den Zinsen auf dem Guthaben des Bibliotheksfonds;
+- g. aus dem Erlös der Verwertung von urheberrechtlichen Nutzungsrechten und von Veröffentlichungs- und Verbreitungsrechten (Verbreitungsgebühren), die mit den Beständen der Nationalbibliothek verbunden sind.
 
-b.
+<sup>2</sup> Wird mit Zuwendungen ein besonderer Verwendungszweck oder eine Auflage verknüpft, können sie einer speziellen Rubrik des Bibliotheksfonds zugewiesen werden.
 
-das Führen des Schweizerischen Zeitschriftengesamtkatalogs;
+###### Art. 28 Verwendung der Mittel
 
-Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. März 2000
-(AS 2000 268).
+<sup>1</sup> Der Bibliotheksfonds kann für die Finanzierung aller Erwerbungen, die dem Sammelauftrag der Nationalbibliothek entsprechen, und für besondere Projekte in ihrem Aufgabenbereich verwendet werden. Er darf nicht zur Finanzierung der laufenden Tätigkeit eingesetzt werden.
 
-Nationalbibliothekverordnung
+<sup>2</sup> Die Direktion der Nationalbibliothek kann über den Bibliotheksfonds bis zu einem Betrag von 100 000 Franken jährlich verfügen. Für höhere Ausgaben ist die Zustimmung des Bundesamtes erforderlich. Die Nationalbibliothek erstattet dem Bundesamt über die Verwendung des Bibliotheksfonds jährlich Bericht.
 
-432.211
+# 9. Abschnitt: Unterstützung Dritter
 
-c.
+###### Art. 29 Fördervereinigungen
 
-den Aufbau des schweizerischen Bibliotheksnetzes;
+Die Nationalbibliothek kann mit Vereinigungen zusammenarbeiten, die sie bei der Erfüllung ihrer Aufgaben unterstützen. Insbesondere kann sie:
 
-d.
+- a. an der Gründung und Leitung solcher Vereinigungen und an ihrer Tätigkeit mitwirken;
+- b. ihnen Einrichtungen der Nationalbibliothek vorübergehend zur Verfügung stellen;
+- c. den Mitgliedern von Fördervereinigungen bei der Benutzung ihrer Sammlungen oder Dienstleistungen Vergünstigungen einräumen.
 
-die Teilnahme am interbibliothekarischen Leihverkehr und dessen Koordination;
+###### Art. 30 Partnerschaft
 
-e.
+<sup>1</sup> Die Nationalbibliothek kann mit Institutionen zusammenarbeiten, die ähnliche oder ergänzende Aufgaben erfüllen.
 
-den Aufbau und den Betrieb eines Planungs- und Entwicklungszentrums für
-das Bibliothekswesen;
+<sup>2</sup> Den Mitgliedern und dem Publikum solcher Institutionen kann die Nationalbibliothek für die Benutzung der Sammlungen und die Inanspruchnahme ihrer Dienstleistungen Vergünstigungen einräumen.
 
-f.
+<sup>3</sup> Für einzelne Vorhaben wie die Durchführung von Veranstaltungen oder die Herausgabe von Publikationen kann die Nationalbibliothek mit Dritten zusammenarbeiten, soweit keine öffentlichen Interessen entgegenstehen.
 
-die Entwicklung und Anwendung von Methoden und Massnahmen der Bestandserhaltung.
+<sup>4</sup> Solche Unterstützungen dürfen nicht angenommen werden von natürlichen und juristischen Personen, die sich hauptsächlich mit der Herstellung oder dem Verkauf von Produkten oder mit Dienstleistungen befassen, für welche Werbung verboten oder eingeschränkt ist.
 
-2 Die Nationalbibliothek kann Dritte mit der Erfüllung dieser Aufgaben beauftragen.
+###### Art. 31 Finanzhilfe
 
-Art. 16
+Über Finanzhilfen nach Artikel 12 NBibG entscheidet im Rahmen der bewilligten Kredite die Nationalbibliothek anhand begründeter Gesuche.
 
-Schweizerischer Gesamtkatalog
+# 10. Abschnitt: Schlussbestimmungen
 
-1 Die Nationalbibliothek führt gemeinsam mit den Schweizer Bibliotheken einen Ka-
-
-talog, der die von diesen erworbenen ausländischen und vor 1900 erschienenen
-schweizerischen Publikationen nachweist.
-2 Zum gleichen Zweck setzt sie Abfrageverbindungen zu Katalogen schweizerischer
-
-und ausländischer Bibliotheken sowie zu Bibliotheksnetzen ein.
-Art. 17
-
-Schweizerischer Zeitschriftengesamtkatalog
-
-Die Nationalbibliothek erstellt und veröffentlicht ein Verzeichnis der ausländischen
-Zeitschriften und Serien in Schweizer Bibliotheken.
-Art. 18
-
-Schweizerisches Bibliotheksnetz
-
-1 Die Nationalbibliothek wirkt am Aufbau eines Netzwerks der Schweizer Bibliothe-
-
-ken mit.
-2 Sie bemüht sich insbesondere um die technische Harmonisierung von Bibliotheks-
-
-systemen.
-Art. 19
-
-Interbibliothekarischer Leihverkehr
-
-1 Die Nationalbibliothek wirkt im Verbund des interbibliothekarischen Leihverkehrs
-
-mit.
-2 Sie stellt den Bibliotheken des Verbundes ihre Sammlungen zur Verfügung und
-
-beschafft bei diesen für ihre Benutzerinnen und Benutzer Werke, die sie nicht in den
-eigenen Sammlungen hat.
-Art. 20
-
-Planung und Entwicklung
-
-Die Nationalbibliothek regt Forschungsprogramme zur Prüfung und Anwendung
-neuer Technologien im Bereich des Bibliotheks- und Informationswesens an und
-beteiligt sich an entsprechenden Projekten.
-
-7
-
-432.211
-Art. 21
-
-Archiven. Bibliotheken. Museen
-
-Internationale Zusammenarbeit
-
-1 Vereinbarungen nach Artikel 10 NBibG werden vom Bundesamt für Kultur (Bun-
-
-desamt) geschlossen.
-2 Die Nationalbibliothek fördert die Beziehungen zu ausländischen Institutionen mit
-
-vergleichbaren Aufgaben, insbesondere zu den europäischen Nationalbibliotheken.
-
-7. Abschnitt: Kommission der Nationalbibliothek
-Art. 22
-
-Zusammensetzung
-
-1 In der Kommission der Nationalbibliothek (Kommission) sollen die an der Infor-
-
-mationsproduktion, -vermittlung und -nutzung beteiligten Kreise und die entsprechenden Fach- und Berufsverbände angemessen vertreten sein.
-2 Der Bundesrat wählt die Mitglieder sowie die Präsidentin oder den Präsidenten der
-
-Kommission. Im übrigen konstituiert sich die Kommission selbst.
-Art. 23
-
-Tätigkeit
-
-1 Im Rahmen ihres gesetzlichen Auftrags begleitet die Kommission insbesondere die
-
-Tätigkeit der Nationalbibliothek und bearbeitet Fragen der gesamtschweizerischen
-Politik auf dem Gebiet der wissenschaftlichen Information und Dokumentation unter
-Berücksichtigung der allgemeinen Wissenschaftspolitik.
-2 Sie arbeitet eng mit den zuständigen Organen und Fachgremien von Bund, Wis-
-
-senschaft, Forschung und Wirtschaft zusammen.
-3 Das Departement erteilt nötigenfalls die erforderlichen Aufträge.
-
-Art. 24
-
-Bestimmungen zur Geschäftsordnung
-
-1 Die Kommission hält jährlich mindestens eine Sitzung ab.
-2 Die Kommission kann Subkommissionen einsetzen. Kommission und Subkommis-
-
-sionen können nötigenfalls Fachleute beiziehen.
-3 Die Nationalbibliothek führt das Sekretariat der Kommission.
-4 Nötigenfalls erlässt die Kommission ein Reglement, welches dem Departement zur
-
-Genehmigung vorzulegen ist.
-
-8. Abschnitt: Finanzielle Bestimmungen
-Art. 25
-
-Unterstützung bei wichtigen Anschaffungen
-
-1 Für den Ankauf von Sammlungen oder von besonders wichtigen Einzelobjekten
-
-kann die Nationalbibliothek die finanzielle Unterstützung anderer Dienststellen des
-Bundes oder von Kantonen annehmen.
-
-8
-
-Nationalbibliothekverordnung
-
-432.211
-
-2 Sie kann in solchen Fällen auch an eine weitere Öffentlichkeit gelangen, nament-
-
-lich durch die Vermittlung von Fördervereinigungen (Art. 29).
-Art. 26
-
-Zuwendungen
-
-1 Die Nationalbibliothek kann anstelle der Eidgenössischen Finanzverwaltung bzw.
-
-des Bundesrates Zuwendungen annehmen, soweit ihre Annahme nicht nach Artikel
-14 der Finanzhaushaltverordnung vom 11. Juni 19906 in die Kompetenz des Eidgenössischen Finanzdepartements fällt.
-2 Insbesondere entscheidet sie frei über die Annahme oder Ablehnung von Informa-
-
-tionsträgern oder anderen beweglichen Objekten sowie ganzer Sammlungen, die ihr
-angeboten werden.
-Art. 27
-
-Bibliotheksfonds
-
-1 Der Bibliotheksfonds ist ein Spezialfonds nach Artikel 12 des Finanzhaushaltge-
-
-setzes7; er wird geäufnet:
-a.
-
-durch die Zuweisung eingesparter oder nicht verwendeter Beträge aus den
-jährlich zur Erwerbung und Erhaltung der Sammlungen der Nationalbibliothek eingestellten ordentlichen Krediten;
-
-b.
-
-aus Zuwendungen Dritter, welche der Nationalbibliothek als Einlage in den
-Fonds oder zur freien Verwendung zugewiesen werden;
-
-c.
-
-aus dem Erlös von verkauften Doubletten;
-
-d.
-
-aus dem Ertrag von Benutzungsgebühren, Bussen, Mahngebühren und nicht
-zurückgeforderten Kautionen;
-
-e.
-
-aus dem Verkauf von Dokumenten oder Gegenständen, die die Nationalbibliothek herstellt oder über die sie verfügen kann;
-
-f.
-
-aus den Zinsen auf dem Guthaben des Bibliotheksfonds;
-
-g.
-
-aus dem Erlös der Verwertung von urheberrechtlichen Nutzungsrechten und
-von Veröffentlichungs- und Verbreitungsrechten (Verbreitungsgebühren),
-die mit den Beständen der Nationalbibliothek verbunden sind.
-
-2
-
-Wird mit Zuwendungen ein besonderer Verwendungszweck oder eine Auflage
-verknüpft, können sie einer speziellen Rubrik des Bibliotheksfonds zugewiesen
-werden.
-Art. 28
-
-Verwendung der Mittel
-
-1 Der Bibliotheksfonds kann für die Finanzierung aller Erwerbungen, die dem Sam-
-
-melauftrag der Nationalbibliothek entsprechen, und für besondere Projekte in ihrem
-Aufgabenbereich verwendet werden. Er darf nicht zur Finanzierung der laufenden
-Tätigkeit eingesetzt werden.
-6
-7
-
-SR 611.01
-SR 611.0
-
-9
-
-432.211
-
-Archiven. Bibliotheken. Museen
-
-2 Die Direktion der Nationalbibliothek kann über den Bibliotheksfonds bis zu einem
-
-Betrag von 100 000 Franken jährlich verfügen. Für höhere Ausgaben ist die Zustimmung des Bundesamtes erforderlich. Die Nationalbibliothek erstattet dem Bundesamt über die Verwendung des Bibliotheksfonds jährlich Bericht.
-
-9. Abschnitt: Unterstützung Dritter
-Art. 29
-
-Fördervereinigungen
-
-Die Nationalbibliothek kann mit Vereinigungen zusammenarbeiten, die sie bei der
-Erfüllung ihrer Aufgaben unterstützen. Insbesondere kann sie:
-a.
-
-an der Gründung und Leitung solcher Vereinigungen und an ihrer Tätigkeit
-mitwirken;
-
-b.
-
-ihnen Einrichtungen der Nationalbibliothek vorübergehend zur Verfügung
-stellen;
-
-c.
-
-den Mitgliedern von Fördervereinigungen bei der Benutzung ihrer Sammlungen oder Dienstleistungen Vergünstigungen einräumen.
-
-Art. 30
-
-Partnerschaft
-
-1 Die Nationalbibliothek kann mit Institutionen zusammenarbeiten, die ähnliche oder
-
-ergänzende Aufgaben erfüllen.
-2 Den Mitgliedern und dem Publikum solcher Institutionen kann die Nationalbiblio-
-
-thek für die Benutzung der Sammlungen und die Inanspruchnahme ihrer Dienstleistungen Vergünstigungen einräumen.
-3 Für einzelne Vorhaben wie die Durchführung von Veranstaltungen oder die Her-
-
-ausgabe von Publikationen kann die Nationalbibliothek mit Dritten zusammenarbeiten, soweit keine öffentlichen Interessen entgegenstehen.
-4 Solche Unterstützungen dürfen nicht angenommen werden von natürlichen und ju-
-
-ristischen Personen, die sich hauptsächlich mit der Herstellung oder dem Verkauf
-von Produkten oder mit Dienstleistungen befassen, für welche Werbung verboten
-oder eingeschränkt ist.
-Art. 31
-
-Finanzhilfe
-
-Über Finanzhilfen nach Artikel 12 NBibG entscheidet im Rahmen der bewilligten
-Kredite die Nationalbibliothek anhand begründeter Gesuche.
-
-10
-
-Nationalbibliothekverordnung
-
-432.211
-
-10. Abschnitt: Schlussbestimmungen
-Art. 32
-
-Aufhebung bisherigen Rechts
+###### Art. 32 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a.
 
-die Verordnung vom 7. September 19128 betreffend Leitung und Verwaltung der Schweizerischen Nationalbibliothek;
+- a. die Verordnung vom 7. September 1912[^20] betreffend Leitung und Verwaltung der Schweizerischen Nationalbibliothek;
+- b. der Bundesratsbeschluss vom 26. Oktober 1945[^21] betreffend die Errichtung eines Bibliotheksfonds bei der Schweizerischen Nationalbibliothek.
 
-b.
-
-der Bundesratsbeschluss vom 26. Oktober 19459 betreffend die Errichtung
-eines Bibliotheksfonds bei der Schweizerischen Nationalbibliothek.
-
-Art. 33
-
-Inkrafttreten
+###### Art. 33 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 1998 in Kraft.
 
-8
-9
-
-[BS 4 187]
-[BS 4 191]
-
-11
-
-432.211
-
-12
-
-Archiven. Bibliotheken. Museen
+[^1]: AS 1998 204 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^2]: SR 432.21
+[^3]: Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4585).
+[^4]: Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4585).
+[^5]: Eingefügt durch Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4585).
+[^6]: Eingefügt durch Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4585).
+[^7]: Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4585).
+[^8]: Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. März 2000 (AS 2000 268).
+[^9]: Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4585).
+[^10]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4585).
+[^11]: Eingefügt durch Ziff. I der V vom 20. Dez. 1999, in Kraft seit 1. März 2000 (AS 2000 268).
+[^12]: Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4585).
+[^13]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4585).
+[^14]: Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4585).
+[^15]: Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4585).
+[^16]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4585).
+[^17]: [AS 1990 996; 1993 820 Anhang Ziff. 4; 1995 3204; 1996 2243 Ziff. I 42, 3043; 1999 1167 Anhang Ziff. 5; 2000 198 Art. 32 Ziff. 1; 2001 267 Art. 33 Ziff. 2; 2003 537; 2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute: die V vom vom 5. April 2006 (SR 611.01).
+[^18]: SR 611.0
+[^19]: Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4585).
+[^20]: [BS 4 187]
+[^21]: [BS 4 191]
