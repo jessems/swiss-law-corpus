@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2211"
 title: "GESETZ über die direkten Steuern im Kanton Uri"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/189249/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/195020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18010"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 GESETZ
 über die direkten Steuern im Kanton Uri
 (Steuergesetz; StG)
-(vom 26. September 20101; Stand am 1. Januar 2020)
+(vom 26. September 20101; Stand am 1. Januar 2021)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 59 Absatz 1 Buchstabe a und Artikel 90 Absatz 1 der
@@ -951,10 +951,9 @@ h) die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zu
 i) die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden,
 die nach dem Geldspielgesetz34 zugelassen sind, sofern diese Gewinne
 nicht aus selbstständiger Erwerbstätigkeit stammen; 35
-ibis) die einzelnen Gewinne bis zu einem Betrag von 1 Million Franken aus
+ia) die einzelnen Gewinne bis zu einem Betrag von 1 Million Franken aus
 der Teilnahme an Grossspielen, die nach dem Geldspielgesetz 36 zugelassen sind;37
-iter) die Gewinne aus Kleinspielen, die nach dem Geldspielgesetz 38 zugelassen sind;39
-k) die Kapitalgewinne auf beweglichem Privatvermögen;
+ib) die Gewinne aus Kleinspielen, die nach dem Geldspielgesetz 38 zugelassen sind;39
 Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
 34
@@ -969,11 +968,15 @@ Eingefügt durch VA vom 20. Oktober 2019, in Kraft gesetzt auf den 1. Januar 202
 vom 28. Juni 2019).
 38
 SR 935.51
+39
+Eingefügt durch VA vom 20. Oktober 2019, in Kraft gesetzt auf den 1. Januar 2020 (AB
+vom 28. Juni 2019).
 33
 
 19
 
 3.2211
+k) die Kapitalgewinne auf beweglichem Privatvermögen;
 l) der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich
 5 000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung
 der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse,
@@ -1007,9 +1010,6 @@ Artikel 38 Absatz 1 Buchstabe i bleibt vorbehalten;43
 d) die notwendigen Mehrkosten für auswärtige Unterkunft;
 e) ...44
 
-Eingefügt durch VA vom 20. Oktober 2019, in Kraft gesetzt auf den 1. Januar 2020 (AB
-vom 28. Juni 2019).
-40
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
 41
@@ -1023,7 +1023,7 @@ vom 5. Juni 2015).
 44
 Aufgehoben durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 5. Juni 2015).
-39
+40
 
 20
 
@@ -1153,7 +1153,7 @@ durch Dritte und die weder rückforderbaren noch anrechenbaren ausländischen Qu
 
 Kosten der Instandstellung von neu erworbenen Grundstücken, die
 Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden.48
-2bis Den Unterhaltskosten sind Investitionen gleichgestellt, die dem Energie-
+2a Den Unterhaltskosten sind Investitionen gleichgestellt, die dem Energie-
 
 sparen und dem Umweltschutz dienen, soweit sie bei der direkten Bundessteuer abziehbar sind, sowie die Rückbaukosten im Hinblick auf einen
 Ersatzneubau. Diese Investitionen sind in den zwei nachfolgenden Steuerperioden abziehbar, soweit sie in der laufenden Steuerperiode, in der die
@@ -2506,7 +2506,7 @@ Steuersätze
 
 1 Die einfache Steuer für Kapitalgesellschaften, Genossenschaften,
 
-Vereine, Stiftungen und übrige juristische Personen beträgt96:
+Vereine, Stiftungen und übrige juristische Personen beträgt: 96
 a) für den Kanton 2,8 Prozent des steuerbaren Reingewinns;
 b) für die Einwohnergemeinden 2,8 Prozent des steuerbaren Reingewinns;
 c) für die Landeskirchen oder deren Kirchgemeinden 0,6 Prozent des steuerbaren Reingewinns.
@@ -2775,105 +2775,149 @@ JURISTISCHE PERSONEN
 NATÜRLICHE PERSONEN MIT STEUERRECHTLICHEM
 WOHNSITZ ODER AUFENTHALT IM KANTON
 
-Artikel 100
+Artikel 100108 Der Quellensteuer unterworfene Arbeitnehmerinnen und
+Arbeitnehmer
+1 Arbeitnehmerinnen und Arbeitnehmer ohne Niederlassungsbewilligung,
 
-Der Quellensteuer unterworfene Personen
+die im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben,
+unterliegen für ihr Einkommen aus unselbstständiger Erwerbstätigkeit einer
+Quellensteuer. Davon ausgenommen sind Einkommen, die der Besteuerung
+im vereinfachten Abrechnungsverfahren nach Artikel 43 unterstehen.
+2 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, unter-
 
-1 Ausländische Arbeitnehmerinnen und Arbeitnehmer, welche die fremden-
+liegen nicht der Quellensteuer, wenn einer der Ehegatten das Schweizer
+Bürgerrecht oder die Niederlassungsbewilligung besitzt.
+Artikel 101109 Steuerbare Leistungen
+1 Die Quellensteuer wird von den Bruttoeinkünften berechnet.
 
-polizeiliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch
-steuerrechtlichen Wohnsitz oder Aufenthalt haben, werden für ihr
-Einkommen aus unselbstständiger Erwerbstätigkeit einem Steuerabzug an
-der Quelle unterworfen. Davon ausgenommen sind Einkünfte, die der
-Besteuerung nach Artikel 43 unterstehen.
-
-2 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden
-
-im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das
-Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
-Artikel 101
-
-Steuerbare Leistungen
-
-1 Die Steuer wird von den Bruttoeinkünften berechnet.
-2 Steuerbar sind alle Einkünfte aus Arbeitsverhältnis, einschliesslich der
-
-Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen,
-Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+109
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+108
 
 54
 
 3.2211
-andere geldwerte Vorteile sowie die Ersatzeinkünfte wie Taggelder aus
-Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. 108
-3 Naturalleistungen und Trinkgelder werden in der Regel nach den für die
+2 Steuerbar sind:
 
-eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen
-bewertet.
-Artikel 102
+a) die Einkommen aus unselbstständiger Erwerbstätigkeit nach Artikel 100
+Absatz 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die von der Arbeitgeberin oder vom Arbeitgeber getragenen Kosten der berufsorientierten
+Aus- und Weiterbildung nach Artikel 19 Absatz 1bis;
+b) die Ersatzeinkünfte; und
+c) die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über die
+Alters- und Hinterlassenenversicherung110.
+Artikel 102111 Grundlage des Quellensteuerabzugs
+Die zuständige Direktion112 berechnet die Höhe des Quellensteuerabzugs
+auf der Grundlage der für die Einkommenssteuer natürlicher Personen
+geltenden Steuersätze und Steuerfüsse für den Kanton, die Einwohnergemeinden und die Landeskirchen oder deren Kirchgemeinden. Der Quellensteuerabzug beinhaltet auch die direkte Bundessteuer.
+Artikel 103113 Ausgestaltung des Quellensteuerabzugs
+1 Bei der Berechnung des Quellensteuerabzugs werden Pauschalen für
 
-Grundlage des Steuertarifs
+Berufskosten nach Artikel 31 und für Versicherungsprämien nach Artikel 38
+Absatz 1 Buchstaben d, f und g sowie die Sozialabzüge nach Artikel 41
+Absatz 1 Buchstaben a, e, f und g berücksichtigt. Die zuständige Direktion 114
+veröffentlicht die einzelnen Pauschalen.
+2 Der Quellensteuerabzug für die in rechtlich und tatsächlich ungetrennter
 
-Die zuständige Direktion109 bestimmt die Höhe des Steuerabzugs für den
-Kanton, die Einwohnergemeinden und die Landeskirchen oder deren Kirchgemeinden entsprechend den für die Einkommenssteuer natürlicher
-Personen geltenden Steuersätzen und Steuerfüssen.
-Artikel 103
+Ehe lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach
+Tarifen, die ihrem Gesamteinkommen nach Artikel 9 Absatz 1 Rechnung
+tragen und die Pauschalen und Abzüge nach Absatz 1 sowie den Abzug bei
+Erwerbstätigkeit beider Ehegatten nach Artikel 38 Absatz 2 berücksichtigen.
+3 Die Berücksichtigung von weiteren Einkünften wie dem 13. Monatslohn,
 
-Ausgestaltung des Steuertarifs
-
-1 Bei der Festsetzung der Steuertarife werden Pauschalen für Berufskosten
-
-nach Artikel 31 und Versicherungsprämien nach Artikel 38 Absatz 1 Buchstaben d, f und g sowie die Sozialabzüge nach Artikel 41 Absatz 1 Buchstaben a, e, f und g berücksichtigt. Die direkte Bundessteuer wird in den
-Tarif eingebaut.
-2 Der Steuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe
-
-lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen,
-die ihrem Gesamteinkommen nach Artikel 9 Absatz 1 Rechnung tragen und
-die Pauschalen und Abzüge nach Absatz 1 sowie den Abzug bei Erwerbstätigkeit beider Ehegatten nach Artikel 38 Absatz 2 berücksichtigen.
-Artikel 104
-
-Abgegoltene Steuern
-
-Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern. Vorbehalten bleibt die ordentliche Veranlagung.
-Artikel 105
-
-Vorbehalt der ordentlichen Veranlagung
-
-1 Die der Quellensteuer unterliegenden Personen werden für ihr
-
-Einkommen, das dem Steuerabzug an der Quelle nicht unterworfen ist, und
-für ihr Vermögen im ordentlichen Verfahren veranlagt. Für die Steuerberechnung bei teilweiser Steuerpflicht gilt Artikel 7 Absatz 5 sinngemäss.
-2 Übersteigen die dem Steuerabzug an der Quelle unterworfenen Bruttoein-
-
-künfte der steuerpflichtigen Person in einem Kalenderjahr den gemäss
-
-Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
-(AB vom 5. Juni 2015).
-109
+Gratifikationen oder Einkünften aus unregelmässiger Beschäftigung, Stundenlohn, Teilzeit- oder Nebenerwerb sowie Leistungen nach Artikel 18
+Absatz 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung115 und das Verfahren beim Tarifwechsel, rückwirkenden GehaltsanpasSR 831.10).
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+112
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-108
+113
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+114
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+115
+SR 831.10).
+110
+111
 
 55
 
 3.2211
-entsprechender Bundesgesetzgebung festgelegten Betrag, so wird eine
-nachträgliche Veranlagung für das gesamte Einkommen und Vermögen
-durchgeführt. Die an der Quelle abgezogene Steuer wird dabei
-angerechnet.
+sungen und -korrekturen sowie bei Leistungen vor Beginn und nach Beendigung der Anstellung richten sich nach den Regelungen der Eidgenössischen Steuerverwaltung.
+Artikel 104116 Nachträgliche ordentliche Veranlagung
+1. Von Amtes wegen
+1 Personen, die nach Artikel 100 Absatz 1 der Quellensteuer unterliegen,
+
+werden nachträglich im ordentlichen Verfahren veranlagt, wenn:
+a) ihr Bruttoeinkommen in einem Steuerjahr den vom Eidgenössischen
+Finanzdepartement festgelegten Betrag erreicht oder übersteigt; oder
+b) sie über Einkünfte und Vermögen verfügen, die nicht der Quellensteuer
+unterliegen. Für die Steuerberechnung bei teilweiser Steuerpflicht gilt
+Artikel 7 Absatz 5 sinngemäss.
+2 Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit
+
+einer Person nach Absatz 1 in rechtlich und tatsächlich ungetrennter Ehe
+lebt.
+3 Personen mit Einkünften und Vermögen nach Absatz 1 Buchstabe b
+
+müssen das Formular für die Steuererklärung bis am 31. März des auf das
+Steuerjahr folgenden Jahrs bei der zuständigen Steuerbehörde 117 verlangen.
+Artikel 105118 2. Auf Antrag
+1 Personen, die nach Artikel 100 Absatz 1 der Quellensteuer unterliegen
+
+und keine der Voraussetzungen nach Artikel 104 Absatz 1 erfüllen, werden
+auf Antrag nachträglich im ordentlichen Verfahren veranlagt.
+2 Der Antrag erstreckt sich auch auf den Ehegatten, der mit der antragstel-
+
+lenden Person in rechtlich und tatsächlich ungetrennter Ehe lebt.
+
+3 Der Antrag muss bis am 31. März des auf das Steuerjahr folgenden Jahrs
+
+eingereicht werden. Für Personen, die die Schweiz verlassen, endet die
+Frist für die Einreichung des Antrags im Zeitpunkt der Abmeldung.
+
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+117
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+118
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+116
+
+56
+
+3.2211
+Artikel 105a119
+
+3. Verhältnis zur Quellensteuer
+
+1 Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellen-
+
+steuerpflicht.
+
+2 Erfolgt keine nachträgliche ordentliche Veranlagung, tritt die Quellensteuer
+
+an die Stelle der im ordentlichen Verfahren zu veranlagenden direkten
+Bundessteuer sowie der Kantons-, Gemeinde- und Kirchensteuern. Nachträglich werden keine zusätzlichen Abzüge gewährt.
+3 Die an der Quelle bezogene Steuer wird zinslos angerechnet.
+
 2. Kapitel:
 
-NATÜRLICHE UND JURISTISCHE PERSONEN
-OHNE STEUERRECHTLICHEN WOHNSITZ ODER
-AUFENTHALT IN DER SCHWEIZ
+NATÜRLICHE PERSONEN OHNE STEUERRECHTLICHEN WOHNSITZ ODER AUFENTHALT IN
+DER SCHWEIZ SOWIE JURISTISCHE PERSONEN OHNE
+SITZ ODER TATSÄCHLICHE VERWALTUNG IN DER
+SCHWEIZ120
 
-Artikel 106
-
-Arbeitnehmerinnen und Arbeitnehmer
-
-Arbeitnehmerinnen und Arbeitnehmer ohne steuerrechtlichen Wohnsitz oder
-Aufenthalt in der Schweiz, die für kurze Dauer oder als Wochenaufenthalterinnen bzw. Wochenaufenthalter in unselbstständiger Stellung im Kanton
-erwerbstätig sind, entrichten für ihr Erwerbseinkommen die Quellensteuer
-nach den Artikeln 100 bis 103.
+Artikel 106121 Der Quellensteuer unterworfene Arbeitnehmerinnen und
+Arbeitnehmer
+Im Ausland wohnhafte Grenzgängerinnen und Grenzgänger, Wochenaufenthalterinnen und Wochenaufenthalter, Kurzaufenthalterinnen und Kurzaufenthalter unterliegen für ihr im Kanton erzieltes Einkommen aus
+unselbstständiger Erwerbstätigkeit der Quellensteuer nach den Artikeln 101
+bis 103. Davon ausgenommen sind Einkommen, die der Besteuerung im
+vereinfachten Abrechnungsverfahren nach Artikel 43 unterstehen.
 Artikel 107
 
 Künstlerinnen, Künstler, Sportlerinnen, Sportler,
@@ -2881,37 +2925,45 @@ Referentinnen und Referenten
 
 1 Im Ausland wohnhafte Künstlerinnen und Künstler, wie Bühnen-, Film-,
 
-Rundfunk-, Fernsehkünstlerinnen oder -künstler, Musikerinnen, Musiker,
-Artistinnen, Artisten, Sportlerinnen, Sportler, Referentinnen oder Referenten
-sind für Einkünfte aus ihrer im Kanton ausgeübten persönlichen Tätigkeit
-und für weitere damit verbundene Entschädigungen steuerpflichtig. Dies gilt
-auch für Einkünfte und Entschädigungen, die nicht der steuerpflichtigen
-Person selber, sondern einer Drittperson zufliessen, die deren Tätigkeit
-organisiert hat.
-2 Als Tageseinkünfte gelten die Bruttoeinkünfte einschliesslich aller Zulagen
+Rundfunk-, Fernsehkünstlerinnen oder -künstler, Musikerinnen und Musiker,
+Artistinnen und Artisten, Sportlerinnen und Sportler sowie Referentinnen
+und Referenten sind für Einkünfte aus ihrer im Kanton ausgeübten persönlichen Tätigkeit und für weitere damit verbundene Entschädigungen steuerpflichtig. Dies gilt auch für Einkünfte und Entschädigungen, die nicht der
+steuerpflichtigen Person selber, sondern einer Drittperson zufliessen, die
+deren Tätigkeit organisiert hat.122
 
-und Nebenbezüge nach Abzug der Gewinnungskosten, die entweder nachgewiesen oder im Umfang der bei der direkten Bundessteuer festgesetzten
-Pauschalen geltend gemacht werden können.
+Eingefügt durch VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+120
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+121
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+119
+
+57
+
+3.2211
+2 Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller
+
+Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten. Diese
+betragen:123
+a) 50 Prozent der Bruttoeinkünfte bei Künstlerinnen und Künstlern;
+b) 20 Prozent der Bruttoeinkünfte bei Sportlerinnen und Sportlern sowie
+Referentinnen und Referenten.
 3 Die Steuer beträgt 15 Prozent der Tageseinkünfte.
 4 Die mit der Organisation der Darbietung im Kanton beauftragten Veran-
 
 stalterinnen oder Veranstalter sind für die Steuer solidarisch haftbar.
-Artikel 108110 Mitglieder des Verwaltungsrats
+Artikel 108124 Mitglieder des Verwaltungsrats
 
 1 Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsfüh-
 
 rung von juristischen Personen mit Sitz oder tatsächlicher Verwaltung im
-
-Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
-(AB vom 5. Juni 2015).
-110
-
-56
-
-3.2211
 Kanton sind für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen
 Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen
-steuerpflichtig.
+steuerpflichtig. Dies gilt auch, wenn diese Vergütungen einem Dritten
+zufliessen.125
 2 Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsfüh-
 
 rung ausländischer Unternehmungen, welche im Kanton Betriebsstätten
@@ -2929,6 +2981,22 @@ Grundstücken im Kanton gesichert sind, sind für die ihnen ausgerichteten
 Zinsen steuerpflichtig.
 2 Die Steuer beträgt 15 Prozent der Bruttoeinkünfte.
 
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+123
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+124
+Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 5. Juni 2015).
+125
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+122
+
+58
+
+3.2211
 Artikel 110
 
 Empfängerinnen und Empfänger von Vorsorgeleistungen
@@ -2956,19 +3024,35 @@ Selbstvorsorge mit Sitz im Kanton sind für diese Leistungen steuerpflichtig.
 2 Die Steuer beträgt bei Renten 15 Prozent der Bruttoeinkünfte. Bei Kapital-
 
 leistungen wird sie gemäss Artikel 45 Absatz 2 berechnet.
+Artikel 111a126
 
-57
+Bezugsminima
 
-3.2211
-Artikel 112111
+Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte
+der Personen nach Artikel 107 bis 111 weniger als die in der Quellensteuerverordnung127 festgelegten Beträge ausmachen.
+Artikel 112128 Arbeitnehmerinnen und Arbeitnehmer bei internationalen
+Transporten
 Im Ausland wohnhafte Arbeitnehmerinnen und Arbeitnehmer, die für Arbeit
 im internationalen Verkehr an Bord eines Schiffs oder eines Luftfahrzeugs
 oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen
 von einer Arbeitgeberin oder einem Arbeitgeber mit Sitz oder Betriebsstätte
-im Kanton erhalten, werden für diese Leistungen nach den Artikeln 100 bis
-103 besteuert; davon ausgenommen bleibt die Besteuerung der Seeleute
-für Arbeit an Bord eines Hochseeschiffs.
-Artikel 112a112
+im Kanton erhalten, unterliegen für diese Leistungen der Quellensteuer
+nach den Artikeln 101 bis 103. Davon ausgenommen bleibt die Besteuerung
+der Seeleute für Arbeit an Bord eines Hochseeschiffs.
+
+Eingefügt durch VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+127
+SR 642.118.2
+128
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+126
+
+59
+
+3.2211
+Artikel 112a129
 Empfängerinnen und Empfänger
 von Mitarbeiterbeteiligungen
 1 Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus
@@ -2978,29 +3062,50 @@ wohnhaft sind, werden für den geldwerten Vorteil anteilsmässig nach
 Artikel 19d steuerpflichtig.
 2 Die Steuer beträgt 15 Prozent des geldwerten Vorteils.
 
-Artikel 113113 Begriffsbestimmung
-Als im Ausland wohnhafte steuerpflichtige Personen nach den Artikeln 107
-bis 112a gelten natürliche Personen ohne steuerrechtlichen Wohnsitz oder
-Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.
-Artikel 114
+Artikel 113130 Nachträgliche ordentliche Veranlagung
+1. Von Amtes wegen
+Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, kann unter den vom Eidgenössischen Finanzdepartement festgelegten Voraussetzungen von Amtes wegen
+eine nachträgliche ordentliche Veranlagung zugunsten oder zuungunsten
+der steuerpflichtigen Person durchgeführt werden.
+Artikel 113a131
 
-Abgegoltene Steuern
+2. Auf Antrag
 
-Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern. Er erhöht sich um die Ansätze für die direkte Bundessteuer.
+Personen, die nach Artikel 106 der Quellensteuer unterliegen, können unter
+den vom Eidgenössischen Finanzdepartement festgelegten Voraussetzungen für jede Steuerperiode bis am 31. März des auf das Steuerjahr
+folgenden Jahrs eine nachträgliche ordentliche Veranlagung beantragen,
+wenn:
+a) der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der
+Einkünfte des Ehegatten, in der Schweiz steuerbar ist;
+b) ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist; oder
+c) eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen,
+die in einem Doppelbesteuerungsabkommen vorgesehen sind.
 
-Fassung gemäss VA vom 20. Oktober 2019, in Kraft gesetzt auf den 1. Januar 2020
-(AB vom 28. Juni 2019).
-112
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
-113
-Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
-(AB vom 5. Juni 2015).
-111
+130
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+131
+Eingefügt durch VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+129
 
-58
+60
 
 3.2211
+Artikel 114132 3. Verhältnis zur Quellensteuer
+1 Erfolgt keine nachträgliche ordentliche Veranlagung, tritt die Quellensteuer
+
+an die Stelle der im ordentlichen Verfahren zu veranlagenden direkten
+Bundessteuer sowie der Kantons-, Gemeinde- und Kirchensteuern. Nachträglich werden keine zusätzlichen Abzüge gewährt.
+
+2 Bei Zweiverdienerehepaaren kann auf Antrag eine Korrektur des anwend-
+
+baren Tarifs vorgesehen werden.
+
+3 Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+
 3. Kapitel:
 
 BESONDERE VERFAHRENSBESTIMMUNGEN
@@ -3020,6 +3125,31 @@ Die steuerpflichtige Person und die Schuldnerin oder der Schuldner der
 steuerbaren Leistung müssen den Steuerbehörden auf Verlangen über die
 für die Erhebung der Quellensteuer massgebenden Verhältnisse mündlich
 oder schriftlich Auskunft erteilen.
+Artikel 116a133
+
+Notwendige Vertretung
+
+Personen, die nach Artikel 113a eine nachträgliche ordentliche Veranlagung
+beantragen, müssen die erforderlichen Unterlagen einreichen und eine
+Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse
+bezeichnet oder verliert die Zustelladresse während des Veranlagungsverfahrens ihre Gültigkeit, so gewährt die zuständige Steuerbehörde 134 der
+steuerpflichtigen Person eine angemessene Frist für die Bezeichnung einer
+gültigen Zustelladresse. Läuft diese Frist unbenutzt ab, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden
+direkten Bundessteuer sowie der Kantons-, Gemeinde- und Kirchensteuern.
+Artikel 200 Absatz 3 gilt sinngemäss.
+
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+133
+Eingefügt durch VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+134
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+132
+
+61
+
+3.2211
 Artikel 117
 
 Pflichten der Schuldnerin oder des Schuldners
@@ -3027,89 +3157,123 @@ der steuerbaren Leistung
 
 1 Die Schuldnerin oder der Schuldner der steuerbaren Leistung ist
 
-verpflichtet:
+verpflichtet135:
 a) bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und
 Trinkgeldern) die geschuldete Steuer von der steuerpflichtigen Person
 einzufordern;
 b) der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung über
 den Steuerabzug auszustellen;
-c) die Steuern periodisch der Verwaltung der zuständigen Steuerbehörde 114
+c) die Steuern periodisch der Verwaltung der zuständigen Steuerbehörde 136
 abzuliefern, mit ihr darüber auf dem amtlichen Formular abzurechnen
 und den Steuerbehörden zur Kontrolle der Steuererhebung Einblick in
 alle Unterlagen zu gewähren.
-d) die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; die Arbeitgeberin schuldet die anteilsmässige
-Steuer auch, wenn der geldwerte Vorteil von einer ausländischen
-Konzerngesellschaft ausgerichtet wird. 115
-2 Der Steuerabzug ist auch vorzunehmen, wenn die steuerpflichtige Person
+d) die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; die Arbeitgeberin oder der Arbeitgeber schuldet
+die anteilsmässige Steuer auch, wenn der geldwerte Vorteil von einer
+ausländischen Konzerngesellschaft ausgerichtet wird.
+2 Der Quellensteuerabzug ist auch vorzunehmen, wenn die steuerpflichtige
 
-in einem anderen Kanton steuerpflichtig ist.
+Person in einem anderen Kanton steuerpflichtig ist.137
 
 3 Die Schuldnerin oder der Schuldner der steuerbaren Leistung haftet für die
 
 Entrichtung der Quellensteuer.
 
-Verwaltung der Einwohnergemeinde
-Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
-(AB vom 5. Juni 2015).
-114
-115
-
-59
-
-3.2211
 4 Die Schuldnerin oder der Schuldner der steuerbaren Leistung erhält eine
 
-vom Regierungsrat festgelegte Bezugsprovision.
-Artikel 118
+Bezugsprovision von 1 bis 2 Prozent des gesamten Quellensteuerbetrags.
+Der Regierungsrat legt den anwendbaren Prozentsatz innerhalb dieses
+Rahmens fest. Für Kapitalleistungen beträgt die Bezugsprovision 1 Prozent
+des gesamten Quellensteuerbetrags, jedoch höchstens 50 Franken pro
+Kapitalleistung für die Quellensteuer der direkten Bundessteuer sowie der
+Kantons-, Gemeinde- und Kirchensteuern.138
 
-Ausserkantonale Schuldnerinnen und Schuldner
-
-1 Steuerpflichtige Personen mit ausserkantonalen Schuldnerinnen oder
-
-Schuldnern der steuerbaren Leistung unterliegen der Quellensteuer nach
-diesem Gesetz.
-2 Die von der ausserkantonalen Schuldnerin oder vom ausserkantonalen
-
-Schuldner abgezogene und überwiesene Steuer wird an die geschuldete
-Steuer angerechnet.
-3 Zu viel bezogene Steuern werden der steuerpflichtigen Person zinslos
-
-zurückerstattet, soweit nicht eine Verrechnung mit anderen offenen Steuerforderungen, Zinsen, Bussen oder Gebühren erfolgt, und zu wenig bezogene Steuern werden zinslos nachgefordert.116
-Artikel 119
-
-Ausserkantonale steuerpflichtige Personen
-
-1 Bei steuerpflichtigen Personen mit Wohnsitz oder Aufenthalt in einem
-
-anderen Kanton überweist die Steuerbehörde die eingegangenen Steuerbeträge der zuständigen Steuerbehörde des Wohnsitz- oder Aufenthaltskantons.
-2 Verlegt eine nach den Artikeln 100 bis 104 und 105 Absatz 2 steuer-
-
-pflichtige Person innerhalb der Schweiz ihren Wohnsitz oder Aufenthalt, so
-steht dem Wohnsitz- oder Aufenthaltskanton das Besteuerungsrecht im
-Verhältnis zur Dauer der Steuerpflicht zu.
-Artikel 120
-
-Verfügung
-
-1 Ist die steuerpflichtige Person, die Schuldnerin oder der Schuldner der
-
-steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, so kann bis
-Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres von
-der zuständigen Steuerbehörde117 eine Verfügung über Bestand und
-Umfang der Steuerpflicht verlangt werden.
-2 Die Schuldnerin oder der Schuldner der steuerbaren Leistung bleibt bis
-
-zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
-
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
-(AB vom 1. Juni 2018).
-117
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+136
 Verwaltung der Einwohnergemeinde
-116
+137
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+138
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+135
 
-60
+62
 
 3.2211
+Artikel 118139 Örtliche Zuständigkeit
+1 Die Schuldnerin oder der Schuldner der steuerbaren Leistung berechnet
+
+und erhebt die Quellensteuer nach diesem Gesetz in folgenden Fällen:
+a) für Arbeitnehmerinnen oder Arbeitnehmer nach Artikel 100, die bei
+Fälligkeit der steuerbaren Leistung ihren steuerrechtlichen Wohnsicht
+oder Aufenthalt im Kanton haben;
+b) für Personen nach Artikel 106 und den Artikeln 108 bis 112a, wenn sie
+oder er bei Fälligkeit der steuerbaren Leistung den steuerrechtlichen
+Wohnsitz oder Aufenthalt oder den Sitz oder die Verwaltung im Kanton
+hat; wird die steuerbare Leistung von einer Betriebsstätte in einem
+anderen Kanton oder von der Betriebsstätte eines Unternehmens ohne
+Sitz oder tatsächliche Verwaltung in der Schweiz ausgerichtet, richten
+sich die Berechnung und die Erhebung der Quellensteuer nach dem
+Recht des Kantons, in dem die Betriebsstätte liegt;
+c) für Personen nach Artikel 107, die ihre Tätigkeit im Kanton ausüben.
+2 Ist die Arbeitnehmerin oder der Arbeitnehmer ohne steuerrechtlichen
+
+Wohnsitz oder Aufenthalt in der Schweiz Wochenaufenthalterin oder
+Wochenaufenthalter, gilt Absatz 1 Buchstabe a sinngemäss.
+
+3 Die Schuldnerin oder der Schuldner der steuerbaren Leistung überweist
+
+die Quellensteuer an den nach Absatz 1 zuständigen Kanton.
+
+4 Für die nachträgliche ordentliche Veranlagung ist die Veranlagungsbe-
+
+hörde nach diesem Gesetz in folgenden Fällen zuständig:
+a) für Arbeitnehmerinnen oder Arbeitnehmer nach Absatz 1 Buchstabe a,
+die am Ende der Steuerperiode oder der Steuerpflicht ihren steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton hatten;
+b) für Personen nach Absatz 1 Buchstabe b, die am Ende der Steuerperiode oder der Steuerpflicht erwerbstätig waren;
+c) für Personen nach Absatz 2, die am Ende der Steuerperiode oder der
+Steuerpflicht Wochenaufenthalt hatten.
+Artikel 119140 Interkantonales Verhältnis
+1 Der Kanton Uri hat in den Fällen nach Artikel 118 Absatz 1 Anspruch auf
+
+allfällige im Kalenderjahr an andere Kantone überwiesene Quellensteuerbeträge. Zu viel bezogene Steuern werden der Arbeitnehmerin oder dem
+Arbeitnehmer zinslos zurückerstattet, soweit nicht eine Verrechnung mit
+
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+140
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+139
+
+63
+
+3.2211
+anderen offenen Steuerforderungen, Zinsen, Bussen oder Gebühren erfolgt,
+und zu wenig bezogene Steuern werden zinslos nachgefordert.
+2 Der Kanton Uri leistet den anderen Kantonen bei der Erhebung der Quel-
+
+lensteuer unentgeltliche Amts- und Rechtshilfe.
+Artikel 120141 Verfügung
+
+1 Die steuerpflichtige Person kann von der zuständigen Steuerbehörde 142 bis
+
+am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahrs eine
+Verfügung über Bestand und Umfang der Steuerpflicht verlangen, wenn sie:
+a) mit dem Quellensteuerabzug gemäss Bescheinigung nach Artikel 117
+Absatz 1 Buchstabe b nicht einverstanden ist; oder
+b) die Bescheinigung nach Artikel 117 Absatz 1 Buchstabe b von der
+Arbeitgeberin oder dem Arbeitgeber nicht erhalten hat.
+2 Die Schuldnerin oder der Schuldner der steuerbaren Leistung kann von
+
+der zuständigen Steuerbehörde143 bis am 31. März des auf die Fälligkeit der
+Leistung folgenden Steuerjahrs eine Verfügung über Bestand und Umfang
+der Steuerpflicht verlangen.
+3 Die Schuldnerin oder der Schuldner der steuerbaren Leistung bleibt bis
+
+zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer zu erheben.
 Artikel 121
 
 Einsprache
@@ -3117,17 +3281,41 @@ Einsprache
 Gegen eine Verfügung über die Quellensteuern kann die steuerpflichtige
 Person, die Schuldnerin oder der Schuldner der steuerbaren Leistung
 Einsprache erheben.
-118
+144
 
 1 Hat die Schuldnerin oder der Schuldner der steuerbaren Leistung den
 
 Steuerabzug nicht oder ungenügend vorgenommen, so verpflichtet sie oder
-ihn die zuständige Steuerbehörde119 zur Nachzahlung. Der Rückgriff der
+ihn die zuständige Steuerbehörde145 zur Nachzahlung. Der Rückgriff der
 Schuldnerin oder des Schuldners auf die steuerpflichtige Person bleibt
 vorbehalten.
+
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+142
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+143
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+144
+Fassung gemäss VA vom 20. Oktober 2019, in Kraft gesetzt auf den 1. Januar 2020
+(AB vom 28. Juni 2019).
+145
+Verwaltung der Einwohnergemeinde
+141
+
+64
+
+3.2211
 2 Hat die Schuldnerin oder der Schuldner der steuerbaren Leistung einen zu
 
 hohen Steuerabzug vorgenommen, so muss sie oder er der steuerpflichtigen Person die Differenz zurückzahlen.
+
+3 Die steuerpflichtige Person kann von der zuständigen Steuerbehörde 146zur
+
+Nachzahlung der von ihr geschuldeten Quellensteuer verpflichtet werden,
+wenn die ausbezahlte steuerbare Leistung nicht oder nicht vollständig um
+die Quellensteuer gekürzt wurde und ein Nachbezug bei der Schuldnerin
+oder dem Schuldner der steuerbaren Leistung nicht möglich ist. 147
 Artikel 123
 
 Steueraufteilung bei Grossbaustellen
@@ -3152,16 +3340,6 @@ ein Vorausanteil an der Quellensteuer von 20 Prozent zu.
 
 Grossbaustellen, sofern unter den betroffenen Gemeinden keine Einigung
 zustande kommt.
-
-Fassung gemäss VA vom 20. Oktober 2019, in Kraft gesetzt auf den 1. Januar 2020
-(AB vom 28. Juni 2019).
-119
-Verwaltung der Einwohnergemeinde
-118
-
-61
-
-3.2211
 Artikel 124
 
 Abrechnung mit dem Kanton und den Landeskirchen
@@ -3169,11 +3347,24 @@ oder deren Kirchgemeinden
 
 1 Die Bezugsbehörde erstellt jährlich eine Abrechnung über die an der
 
-Quelle erhobenen Steuern.120
+Quelle erhobenen Steuern.148
 
 2 Die Quellensteuern werden im Verhältnis der einfachen Steuern der natür-
 
 lichen Personen und der Steuerfüsse auf den Kanton, die Einwohnergemeinde und die Landeskirchen oder deren Kirchgemeinde aufgeteilt.
+
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+Eingefügt durch VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+148
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
+(AB vom 1. Juni 2018).
+146
+147
+
+65
+
+3.2211
 Artikel 125
 
 Vollzug
@@ -3208,13 +3399,6 @@ c) die Bergwerke;
 d) die Miteigentumsanteile an Grundstücken.
 2 Zugehör fällt ausser Betracht.
 
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
-(AB vom 1. Juni 2018).
-120
-
-62
-
-3.2211
 2. Kapitel:
 
 STEUERPFLICHT
@@ -3235,7 +3419,10 @@ Grundstück wirtschaftlich wie eine Veräusserung wirken (Kettenhandel,
 usw.);
 b) die Belastung von Grundstücken mit privatrechtlichen Dienstbarkeiten
 oder öffentlich-rechtlichen Eigentumsbeschränkungen, wenn diese die
-unbeschränkte Bewirtschaftung oder den Veräusserungswert der Grundstücke dauernd und wesentlich beeinträchtigen und dafür ein Entgelt
+unbeschränkte Bewirtschaftung oder den Veräusserungswert der Grund66
+
+3.2211
+stücke dauernd und wesentlich beeinträchtigen und dafür ein Entgelt
 entrichtet wird.
 Artikel 129
 
@@ -3245,7 +3432,7 @@ Die Besteuerung wird aufgeschoben bei:
 a) Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis),
 Erbvorbezug oder Schenkung;
 b) Eigentumswechsel unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge eines Ehegatten
-an den Unterhalt der Familie (Art. 165 ZGB121) und zur Abgeltung scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind;
+an den Unterhalt der Familie (Art. 165 ZGB149) und zur Abgeltung scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind;
 c) Eigentumswechsel infolge Umstrukturierung im Sinne von Artikel 23
 Absatz 1 sowie von Artikel 80 Absätze 1 und 3. Die aufgeschobene
 Besteuerung wird bei einer Verletzung der Sperrfrist in analoger Anwendung von Artikel 23 Absatz 2 sowie von Artikel 80 Absätze 2 und 4 nachgeholt, wobei sich die Steuerbemessung nach den Artikeln 133 ff. und
@@ -3253,14 +3440,6 @@ die Besitzesdauer nach Artikel 143 richtet;
 d) Landumlegungen zwecks Güterzusammenlegung, Quartierplanung,
 Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei
 Landumlegungen im Enteignungsverfahren oder drohender Enteignung.
-
-121
-
-SR 210
-
-63
-
-3.2211
 Artikel 130
 
 3. Ersatzbeschaffung
@@ -3280,6 +3459,14 @@ Ersatzgrundstücks in der Schweiz verwendet wird;
 c) bei Veräusserung einer dauernd und ausschliesslich selbstgenutzten
 Wohnliegenschaft, soweit der dabei erzielte Erlös innert angemessener
 Frist zum Erwerb oder zum Bau einer gleichgenutzten Ersatzliegenschaft
+
+149
+
+SR 210
+
+67
+
+3.2211
 in der Schweiz verwendet wird. Diese Bestimmung ist für Ferien- und
 Zweitliegenschaften nicht anwendbar.
 2 Bei Vorausbeschaffung wird der Aufschub gemäss Absatz 1 sinngemäss
@@ -3308,11 +3495,8 @@ a) der Bund und seine Anstalten nach Massgabe des Bundesrechts;
 b) der Kanton, die Einwohnergemeinden, die Ortsbürgergemeinden, die
 Korporationen Uri und Ursern, die Korporationsbürgergemeinden sowie
 die Landeskirchen oder deren Kirchgemeinden. Ebenfalls von der
-64
-
-3.2211
 Grundstückgewinnsteuer befreit sind deren Anstalten und Zweckverbände für jene Grundstücke, die unmittelbar gemeinnützigen oder öffentlichen Zwecken oder Kultuszwecken gedient haben;
-c) die nach Artikel 2 Gaststaatgesetz122 begünstigten natürlichen Personen
+c) die nach Artikel 2 Gaststaatgesetz150 begünstigten natürlichen Personen
 und institutionellen Begünstigten, soweit das Bundesrecht eine Steuerbefreiung vorsieht.
 Artikel 133
 
@@ -3326,6 +3510,14 @@ Anlagekosten (Erwerbspreis und Aufwendungen) übersteigt.
 2 Massgebend für die Ermittlung des Grundstückgewinns ist die letzte steu-
 
 erbegründende Veräusserung ohne Steueraufschub.
+
+150
+
+SR 192.12
+
+68
+
+3.2211
 Artikel 134
 
 2. Veräusserungserlös
@@ -3336,7 +3528,7 @@ weiteren Leistungen der Erwerberin oder des Erwerbers.
 
 2 Wird kein Verkaufspreis festgelegt oder liegt ein Tausch vor, gilt die
 
-Verkehrswertschätzung des zuständigen Amtes 123 im Zeitpunkt der Veräusserung als Verkaufspreis.
+Verkehrswertschätzung des zuständigen Amtes 151 im Zeitpunkt der Veräusserung als Verkaufspreis.
 Artikel 135
 
 3. Anlagekosten
@@ -3354,22 +3546,11 @@ wird.
 3 Hat die veräussernde Person das Grundstück im Zwangsverwertungsver-
 
 fahren erworben und ist sie dabei als Pfandgläubigerin oder als Pfandbürgin
-zu Verlust gekommen, so kann sie als Erwerbspreis anstelle des Zuschlagspreises die Verkehrswertschätzung des zuständigen Amtes 124 auf den für
+zu Verlust gekommen, so kann sie als Erwerbspreis anstelle des Zuschlagspreises die Verkehrswertschätzung des zuständigen Amtes 152 auf den für
 die Gewinnermittlung massgebenden Zeitpunkt in Anrechnung bringen.
-
-SR 192.12
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-124
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-122
-123
-
-65
-
-3.2211
 4 Ist der Erwerbspreis nicht feststellbar, so gilt als solcher die Verkehrswert-
 
-schätzung des zuständigen Amtes125 auf den für die Gewinnermittlung
+schätzung des zuständigen Amtes153 auf den für die Gewinnermittlung
 massgebenden Zeitpunkt.
 Artikel 136
 
@@ -3382,9 +3563,22 @@ a) die Ausgaben, die eine Werterhöhung des Grundstücks bewirkt haben,
 wie Kosten für Bauten, Umbauten und Meliorationen;
 b) die Mehrwertabgaben und die Grundeigentümerbeiträge an Bau und
 Korrektion von Strassen, Kanalisationen, Bodenverbesserungen,
-Wasserbau sowie für Werk- und Erschliessungsleitungen; 126
+Wasserbau sowie für Werk- und Erschliessungsleitungen; 154
 c) die Kosten und Abgaben, die unmittelbar mit dem Erwerb und der
 Veräusserung des Grundstücks verbunden sind, mit Einschluss der üblichen Provisionen an Dritte;
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+153
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+154
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+9. September 2016).
+151
+152
+
+69
+
+3.2211
 d) die Eigenleistungen, soweit sie als Einkommen oder Ertrag in der
 Schweiz versteuert worden sind oder werden.
 2 Bei der Einkommenssteuer bereits abgezogene Aufwendungen werden
@@ -3410,16 +3604,6 @@ Gesamtveräusserung
 Werden zu verschiedenen Zeiten erworbene Grundstücke oder Anteile an
 solchen zusammen veräussert, so ist der Gewinn und die Eigentumsdauer
 je gesondert zu ermitteln.
-
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-9. September 2016).
-125
-126
-
-66
-
-3.2211
 Artikel 139
 
 Teilveräusserung
@@ -3446,7 +3630,11 @@ verzinst.
 2 Die weitergehenden Verlustverrechnungsmöglichkeiten nach interkanto-
 
 nalem Recht bleiben vorbehalten und gelten auch innerkantonal. Das
-zuständige Amt127 nimmt auf Antrag der steuerpflichtigen Person eine Revision der rechtskräftigen Grundstückgewinnsteuerveranlagung nach den Artikeln 210 ff. vor.
+
+70
+
+3.2211
+zuständige Amt155 nimmt auf Antrag der steuerpflichtigen Person eine Revision der rechtskräftigen Grundstückgewinnsteuerveranlagung nach den Artikeln 210 ff. vor.
 3. Kapitel:
 
 STEUERBERECHNUNG
@@ -3470,23 +3658,15 @@ Steuersätze
 
 beträgt:
 Besitzesdauer
-bis 1 Jahr
-bis 2 Jahre
-bis 3 Jahre
-bis 4 Jahre
-127
-
 Steuersatz
+bis 1 Jahr
 31 Prozent
+bis 2 Jahre
 30 Prozent
+bis 3 Jahre
 29 Prozent
+bis 4 Jahre
 28 Prozent
-
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-
-67
-
-3.2211
 bis 5 Jahre
 27 Prozent
 bis 6 Jahre
@@ -3522,6 +3702,14 @@ bis 20 Jahre
 mehr als 20 Jahre
 11 Prozent
 2 Der Steuerfreibetrag nach Absatz 1 wird bei Veräusserungen einschliesslich Teilveräusserungen im Kalenderjahr nur einmal gewährt.
+
+155
+
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+
+71
+
+3.2211
 Artikel 143
 
 Besitzesdauer
@@ -3551,12 +3739,9 @@ die Besitzesdauer des bei der Ersatzbeschaffung veräusserten Grundstücks
 zur Anrechnung.
 4. Kapitel:
 
-68
-
 BESONDERE VERFAHRENSBESTIMMUNGEN
 BEI DER GRUNDSTÜCKGEWINNSTEUER
 
-3.2211
 Artikel 144
 
 Allgemeine Bestimmung
@@ -3568,13 +3753,21 @@ Artikel 145
 Mitwirkung
 
 Die steuerpflichtige Person hat jede Veräusserung, die nicht durch Eintrag
-in das Grundbuch erfolgt, dem zuständigen Amt128 innert 30 Tagen schriftlich zu melden.
+in das Grundbuch erfolgt, dem zuständigen Amt156 innert 30 Tagen schriftlich zu melden.
 Artikel 146
 
 Veranlagung bei Ersatzbeschaffung
 
 Die Veranlagungsbehörde stellt den nicht besteuerten Gewinn bei einer
 Ersatzbeschaffung im Sinne von Artikel 130 durch Verfügung fest.
+
+156
+
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+
+72
+
+3.2211
 Artikel 147
 
 Sicherung
@@ -3582,7 +3775,7 @@ Sicherung
 1 Zur Sicherstellung der Grundstückgewinnsteuern sowie allfälliger Verzugs-
 
 zinsen und Betreibungskosten steht dem Kanton an den betreffenden
-Grundstücken ein gesetzliches Pfandrecht nach Artikel 836 ZGB129 zu.
+Grundstücken ein gesetzliches Pfandrecht nach Artikel 836 ZGB157 zu.
 
 2 Das gesetzliche Pfandrecht entsteht mit der steuerbegründenden Veräus-
 
@@ -3591,30 +3784,18 @@ Veräusserung bereits eingetragenen Pfandrechte gehen im Rang vor.
 
 3 Es erlischt nach Ablauf von zwölf Monaten seit der rechtskräftigen Veran-
 
-lagung, wenn das zuständige Amt130 innert dieser Frist keinen Eintrag im
+lagung, wenn das zuständige Amt158 innert dieser Frist keinen Eintrag im
 Grundbuch verlangt.
 
 4 Die Urkundsperson hat die Parteien auf die Tragweite des gesetzlichen
 
 Pfandrechts aufmerksam zu machen und dies in der Urkunde festzuhalten.
-5 Das zuständige Amt131 ist verpflichtet, auf Verlangen der Erwerberin oder
+5 Das zuständige Amt159 ist verpflichtet, auf Verlangen der Erwerberin oder
 
 dem Erwerber eines Grundstücks über Steuerausstände aus früheren
 Handänderungen Auskunft zu geben.
+Artikel 148160 Steueraufteilung
 
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-SR 210
-Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
-131
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-128
-129
-130
-
-69
-
-3.2211
-Artikel 148132 Steueraufteilung
 Die bezahlten Grundstückgewinnsteuern einschliesslich Zinsen und Bussen
 werden wie folgt aufgeteilt:
 a) 50 Prozent fallen dem Kanton zu;
@@ -3626,12 +3807,26 @@ Steuerausscheidung
 
 Liegt das im Zusammenhang mit einer Landumlegung oder einer Ersatzbeschaffung veräusserte Grundstück in einer anderen Gemeinde, wird mit
 dieser Gemeinde keine Steuerausscheidung vorgenommen.
+
+SR 210
+Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
+159
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+160
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
+(AB vom 1. Juni 2018).
+157
+158
+
+73
+
+3.2211
 Artikel 150
 
 Revisionsgründe bei Ersatzbeschaffungstatbeständen
 und Verlustverrechnung
 
-Das zuständige Amt133 nimmt auf Antrag der steuerpflichtigen Person eine
+Das zuständige Amt161 nimmt auf Antrag der steuerpflichtigen Person eine
 Anpassung einer rechtskräftigen Grundstückgewinnsteuerveranlagung vor:
 a) bei nachträglicher Ersatzbeschaffung im Sinne von Artikel 130, wenn der
 Antrag spätestens innert 90 Tagen nach Erwerb des Ersatzgrundstücks
@@ -3658,16 +3853,6 @@ und Zuwendungen) kraft gesetzlichen Erbrechts oder aufgrund einer Verfügung von
 2 Zu den steuerbaren Vermögensübergängen gehören insbesondere solche
 
 aufgrund von Erbeinsetzung und Nacherbeneinsetzung, Vermächtnis,
-
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
-(AB vom 1. Juni 2018).
-133
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-132
-
-70
-
-3.2211
 Erbvertrag, Schenkung auf den Todesfall und Errichtung einer Stiftung auf
 den Todesfall.
 3 Zuwendungen von Versicherungsbeträgen, die mit oder nach dem Tode
@@ -3688,6 +3873,14 @@ anderen Person ohne entsprechende Gegenleistung bereichert wird.
 Anrechnung an die künftige Erbschaft, Schenkungen unter Lebenden an
 Erben oder Nichterben und Zuwendungen zum Zweck der Errichtung einer
 Stiftung zu Lebzeiten oder Zuwendungen an eine bestehende Stiftung.
+
+161
+
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+
+74
+
+3.2211
 3 Zuwendungen von Versicherungsbeträgen, die zu Lebzeiten der Schen-
 
 kerin oder des Schenkers fällig werden, sind der Schenkungssteuer unterworfen, soweit sie nicht als Einkommen besteuert werden.
@@ -3718,9 +3911,6 @@ oder der Erbgang im Kanton eröffnet worden ist;
 b) die Schenkerin oder der Schenker im Zeitpunkt der Zuwendungen
 Wohnsitz im Kanton hat;
 c) im Kanton gelegene Grundstücke oder Rechte an solchen übergehen.
-71
-
-3.2211
 2 Im internationalen Verhältnis besteht die Steuerpflicht ferner, wenn im
 
 Kanton gelegenes bewegliches Vermögen übergeht, das nach Doppelbesteuerungsabkommen dem Betriebsstätte- oder dem Belegenheitsstaat zur
@@ -3739,6 +3929,9 @@ empfängt (Erbschaft, Vermächtnis, Schenkung, Berechtigung, Begünstigung).
 
 Nutzniesserin, der Nutzniesser, die Leistungsempfängerin oder der Leistungsempfänger steuerpflichtig.
 
+75
+
+3.2211
 3 Bei Nacherbeneinsetzung sind sowohl die Vor- als auch die Nacherben
 
 steuerpflichtig.
@@ -3762,19 +3955,19 @@ b) an Verwandte in auf- und absteigender Linie, eingeschlossen Adoptivund Stiefk
 c) an Personen, die im Zeitpunkt der Zuwendung oder des Todestags
 zusammen mit minderjährigen Kindern oder seit mindestens fünf Jahren
 in einem gemeinsamen Haushalt mit gleichem steuerrechtlichem Wohnsitz mit der Erblasserin, dem Erblasser, der Schenkerin oder dem
-Schenker in einem eheähnlichen Verhältnis gelebt haben; 134
-
-Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
-(AB vom 5. Juni 2015).
-134
-
-72
-
-3.2211
+Schenker in einem eheähnlichen Verhältnis gelebt haben; 162
 d) an juristische Personen mit Sitz in der Schweiz, soweit sie von der Steuerpflicht befreit sind.
 2 Zuwendungen an ausserkantonale juristische Personen für öffentliche
 
 oder ausschliesslich gemeinnützige Zwecke sind gemäss Absatz 1 Buchstabe d steuerfrei, wenn Gegenrecht gehalten wird.
+
+Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 5. Juni 2015).
+162
+
+76
+
+3.2211
 2. Kapitel:
 
 STEUERBEMESSUNG
@@ -3787,7 +3980,7 @@ Das übergehende Vermögen wird zum Verkehrswert im Zeitpunkt der
 Entstehung des Steueranspruchs bewertet. Für die Bewertung sind die
 Artikel 47 ff. sinngemäss anwendbar. Vorbehalten bleiben folgende Bestimmungen:
 a) Grundstücke werden aufgrund der Verordnung über die steueramtliche
-Schätzung der Grundstücke135 im Zeitpunkt der Entstehung des Steueranspruchs bewertet;
+Schätzung der Grundstücke163 im Zeitpunkt der Entstehung des Steueranspruchs bewertet;
 b) Beim Übergang von noch nicht fälligen Versicherungen ist der Rückkaufswert der Versicherung im Zeitpunkt der Entstehung des Steueranspruchs massgebend;
 c) Für Nutzniessungen, Renten oder andere periodische Leistungen ist der
 Kapitalwert massgebend;
@@ -3806,14 +3999,6 @@ c) die Grabunterhaltskosten und die Kosten der Testamentsvollstreckung.
 2 Vom Anteil der Erben, Vermächtnisnehmerinnen oder Vermächtnisnehmer
 
 werden die Gerichts- und Anwaltskosten für Ungültigkeits-, Herabsetzungsund Erbschaftsklagen abgezogen.
-
-135
-
-RB 3.2215
-
-73
-
-3.2211
 Artikel 161
 
 Steuerberechnung
@@ -3826,6 +4011,13 @@ die nächsten 100 Franken abgerundet.
 3 Die Steuer beträgt:
 
 a) 8 Prozent für Geschwister und Stiefgeschwister;
+163
+
+RB 3.2215
+
+77
+
+3.2211
 b) 12 Prozent für Onkel, Tanten und Nachkommen von Geschwistern;
 c) 24 Prozent für übrige erbberechtigte Personen und Nichtverwandte.
 Steuerbeträge unter 100 Franken werden nicht erhoben.
@@ -3867,13 +4059,14 @@ Vermögenssteuer unter Angabe des Wertes und der verwandtschaftlichen
 Beziehung anzeigen.
 2 Die Erben oder deren Vertretung haben der Inventarbehörde nach
 
-Artikel 223 innert 14 Tagen seit dem Tod der Erblasserin oder des Erblas74
-
-3.2211
-sers alle notwendigen Unterlagen zur Feststellung der Steuerpflicht wie
+Artikel 223 innert 14 Tagen seit dem Tod der Erblasserin oder des Erblassers alle notwendigen Unterlagen zur Feststellung der Steuerpflicht wie
 Erbbescheinigung, Ehe- und Erbverträge, letztwillige Verfügungen usw.
 einzureichen.
-Artikel 166136 Steuernachfolge und Haftung
+
+78
+
+3.2211
+Artikel 166164 Steuernachfolge und Haftung
 1 In die Rechte und Pflichten einer verstorbenen steuerpflichtigen Person
 
 treten ihre Erben ein.
@@ -3885,7 +4078,7 @@ solidarisch im Umfang ihrer bzw. seiner Bereicherung.
 3 Für die Schenkungssteuer haftet die Schenkerin oder der Schenker solida-
 
 risch mit der beschenkten Person.
-Artikel 167137 Steueraufteilung
+Artikel 167165 Steueraufteilung
 
 Die bezahlten Erbschafts- und Schenkungssteuern einschliesslich Zinsen
 und Bussen werden wie folgt aufgeteilt:
@@ -3911,23 +4104,26 @@ Steuerbehörden
 
 Als Steuerbehörden gelten:
 a) der Regierungsrat;
-b) die zuständige Direktion138;
+b) die zuständige Direktion166;
 c) das Obergericht;
 d) die kantonale Steuerkommission;
+e) das zuständige Amt167;
+f) die zuständige Verwaltung der Einwohnergemeinden.
+
 Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 5. Juni 2015).
-137
+165
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-138
+166
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-136
+167
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+164
 
-75
+79
 
 3.2211
-e) das zuständige Amt139;
-f) die zuständige Verwaltung der Einwohnergemeinden.
 Artikel 169
 
 Aufsicht
@@ -3938,9 +4134,9 @@ Artikel 170
 
 2. Zuständige Direktion
 
-Die zuständige Direktion140 ist die unmittelbare Aufsichtsbehörde. Sie erlässt
+Die zuständige Direktion168 ist die unmittelbare Aufsichtsbehörde. Sie erlässt
 die erforderlichen Weisungen und regelt insbesondere den elektronischen
-Datenaustausch zwischen den Steuerbezugsbehörden und dem zuständigen Amt141.
+Datenaustausch zwischen den Steuerbezugsbehörden und dem zuständigen Amt169.
 Artikel 171
 
 Rechtspflege
@@ -3953,7 +4149,7 @@ Artikel 172
 
 1 Die kantonale Steuerkommission entscheidet über Einsprachen gegen die
 
-Verfügungen des zuständigen Amtes142 und der Einwohnergemeinden.
+Verfügungen des zuständigen Amtes170 und der Einwohnergemeinden.
 
 2 Sie setzt sich aus der Präsidentin oder dem Präsidenten und vier weiteren
 
@@ -3968,22 +4164,20 @@ Gruppen nach Möglichkeit zu berücksichtigen.
 
 Mitglieder anwesend sind.
 
-5 Das zuständige Amt143 führt das Sekretariat der Steuerkommission. Es
+5 Das zuständige Amt171 führt das Sekretariat der Steuerkommission. Es
 
 bereitet insbesondere die Einspracheentscheide vor und stellt der kantonalen Steuerkommission Antrag.
 
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-141
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-142
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-143
+171
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-139
-140
+168
+169
+170
 
-76
+80
 
 3.2211
 Artikel 173
@@ -3991,22 +4185,22 @@ Artikel 173
 Vollzug
 1. Zuständiges Amt
 
-1 Das zuständige Amt144 ist die Vollzugs- und Veranlagungsbehörde, soweit
+1 Das zuständige Amt172 ist die Vollzugs- und Veranlagungsbehörde, soweit
 
 nichts anderes vorgesehen ist. Es sorgt für die richtige und einheitliche
 Veranlagung der in diesem Gesetz geregelten Steuern und trifft die hierfür
 erforderlichen Weisungen.
-2 Das zuständige Amt145 führt ein Verzeichnis der steuerpflichtigen juris-
+2 Das zuständige Amt173 führt ein Verzeichnis der steuerpflichtigen juris-
 
 tischen Personen, ergänzt dieses fortlaufend und erlässt Verfügungen zur
 Feststellung des Steuerdomizils dieser Personen.
-Artikel 174146 2. Verwaltung der Einwohnergemeinden
+Artikel 174174 2. Verwaltung der Einwohnergemeinden
 1 Die zuständige Verwaltung der Einwohnergemeinden ist verpflichtet, ein
 
 Verzeichnis der steuerpflichtigen natürlichen Personen zu erstellen und fortlaufend zu ergänzen. Sie erlässt Verfügungen zur Feststellung des Steuerdomizils der natürlichen Personen.
 2 Der Einwohnergemeinderat bestimmt die zuständige Stelle. Die Einwoh-
 
-nergemeinde kann mit Zustimmung der zuständigen Direktion 147 ihre
+nergemeinde kann mit Zustimmung der zuständigen Direktion 175 ihre
 Aufgaben gemeinsam mit anderen Gemeinden lösen.
 
 3 Der Regierungsrat regelt die Entschädigung und die Kostenbeteiligung der
@@ -4022,28 +4216,27 @@ Anwendbares Recht
 
 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren
 vor den Steuerbehörden nach der Verordnung vom 23. März 1994 über die
-Verwaltungsrechtspflege148.
-
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-146
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
-(AB vom 1. Juni 2018).
-147
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-148
-RB 2.2345
-144
-145
-
-77
-
-3.2211
+Verwaltungsrechtspflege176.
 Artikel 176
 
 Amtspflichten
 1. Ausstand
 
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+174
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
+(AB vom 1. Juni 2018).
+175
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+176
+RB 2.2345
+172
+173
+
+81
+
+3.2211
 1 Wer beim Vollzug dieses Gesetzes in einer Sache zu entscheiden oder an
 
 einer Verfügung oder Entscheidung in massgeblicher Stellung mitzuwirken
@@ -4060,7 +4253,7 @@ angerufen werden.
 3 Ist ein Ausstandsgrund streitig, entscheidet die vorgesetzte Stelle. Bei
 
 Mitgliedern von Kollegialbehörden entscheidet die Kollegialbehörde.
-Artikel 177149 2. Geheimhaltungspflicht
+Artikel 177177 2. Geheimhaltungspflicht
 
 1 Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen
 
@@ -4081,15 +4274,15 @@ c) den inländischen Gerichten zur Abklärung betreffend Nachzahlung
 gestundeter oder Rückerstattung erlassener Prozesskosten zufolge
 Gewährung der unentgeltlichen Rechtspflege;
 d) den Organen der AHV, IV, EO, ALV und EL zur Abklärung der Beitragspflicht und der Leistungsansprüche;
+e) den Behörden für die Festsetzung und Erhebung der Militärpflichtersatzabgabe;
 
 Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 5. Juni 2015).
-149
+177
 
-78
+82
 
 3.2211
-e) den Behörden für die Festsetzung und Erhebung der Militärpflichtersatzabgabe;
 f) den Behörden für die Prämienverbilligung in der Krankenpflegeversicherung zur Abklärung der Beitragspflicht und der Leistungsansprüche;
 g) den Behörden des Grundbuchs für die vollständige Erfassung der
 Grundstückbeschreibung.
@@ -4131,32 +4324,33 @@ Tätigkeit eine unvollständige Versteuerung wahrscheinlich ist.
 2 Die gleiche Pflicht zur Amtshilfe haben Organe von Körperschaften und
 
 Anstalten, soweit sie Aufgaben der öffentlichen Verwaltung wahrnehmen.
-3 Das Amt für Grundbuch hat dem zuständigen Amt 150 von jeder Eigentums-
+3 Das Amt für Grundbuch hat dem zuständigen Amt 178 von jeder Eigentums-
 
 übertragung unentgeltlich Meldung zu erstatten.
-150
+
+178
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 
-79
+83
 
 3.2211
 Artikel 180
 
 Datenbearbeitung
 
-1 Das zuständige Amt151 betreibt zur Erfüllung der Aufgaben nach diesem
+1 Das zuständige Amt179 betreibt zur Erfüllung der Aufgaben nach diesem
 
 Gesetz ein Informationssystem. Dieses kann auch besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen
 enthalten, die steuerrechtlich wesentlich sind.
 
-2 Das zuständige Amt152 und die Behörden nach Artikel 178 sind berechtigt,
+2 Das zuständige Amt180 und die Behörden nach Artikel 178 sind berechtigt,
 
 die Versichertennummer der Alters- und Hinterlassenenversicherung nach
 den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946 über die
-Alters- und Hinterlassenenversicherung153 für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
+Alters- und Hinterlassenenversicherung181 für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
 
-3 Das zuständige Amt154 und die Behörden nach Artikel 178 geben einander
+3 Das zuständige Amt182 und die Behörden nach Artikel 178 geben einander
 
 die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können.
 Die Behörden nach Artikel 179 geben den mit dem Vollzug dieses Gesetzes
@@ -4190,16 +4384,16 @@ einigen, so entscheidet der Regierungsrat.
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 SR 831.10
-154
+182
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-151
-152
-153
+179
+180
+181
 
-80
+84
 
 3.2211
-Artikel 180a155
+Artikel 180a183
 
 Elektronischer Verkehr mit Steuerbehörden
 
@@ -4212,7 +4406,7 @@ ist.
 
 erbehörden Verfügungen elektronisch eröffnen.
 
-3 Die Vorschriften der Verordnung über die Verwaltungsrechtspflege 156 über
+3 Die Vorschriften der Verordnung über die Verwaltungsrechtspflege 184 über
 
 die elektronische Übermittlung sind sinngemäss anwendbar.
 
@@ -4258,11 +4452,11 @@ sofern die Ermittlung des Sachverhaltes abgeschlossen ist und soweit nicht
 öffentliche oder private Interessen entgegenstehen.
 Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-156
+184
 RB 2.2345
-155
+183
 
-81
+85
 
 3.2211
 3 Wird einer steuerpflichtigen Person die Einsichtnahme in ein Aktenstück
@@ -4287,7 +4481,7 @@ Eröffnung von Verfügungen und Entscheiden
 
 schriftlich eröffnet und müssen eine Rechtsmittelbelehrung enthalten.
 Vorbehalten bleibt Artikel 202 Absatz 3. Veranlagungen, Rechnungen,
-Mahnungen und Bussen tragen keine Unterschriften.157
+Mahnungen und Bussen tragen keine Unterschriften.185
 
 2 Ist der Aufenthalt einer steuerpflichtigen Person unbekannt oder befindet
 
@@ -4309,9 +4503,9 @@ ergehen sämtliche Zustellungen an die Ehegatten gemeinsam.
 
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-157
+185
 
-82
+86
 
 3.2211
 Artikel 186
@@ -4357,14 +4551,14 @@ b) jeder ausdrücklichen Anerkennung der Steuerforderung durch die steuerpflicht
 c) der Einreichung eines Erlassgesuchs;
 d) der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung oder wegen Steuervergehens.
 
-83
+87
 
 3.2211
 5 Das Recht, die periodischen Steuern zu veranlagen, verjährt auf jeden Fall
 
 15 Jahre nach Ablauf der Steuerperiode und bei den übrigen Steuern 15
 Jahre nach Eintritt des steuerbaren Ereignisses.
-Artikel 189158 2. Bezugsverjährung
+Artikel 189186 2. Bezugsverjährung
 
 1 Steuerforderungen, Zinsen, Bussen, Kosten und Gebühren verjähren fünf
 
@@ -4412,16 +4606,16 @@ der zuständigen Behörde verlangen.
 
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-158
+186
 
-84
+88
 
 3.2211
 2 Die steuerpflichtige Person muss das Formular für die Steuererklärung
 
 wahrheitsgemäss und vollständig ausfüllen, persönlich unterzeichnen und
 samt den vorgeschriebenen Beilagen fristgemäss der zuständigen Behörde
-einreichen. Vorbehalten bleiben abweichende Vorschriften zur elektronischen Einreichung gemäss Artikel 180a.159
+einreichen. Vorbehalten bleiben abweichende Vorschriften zur elektronischen Einreichung gemäss Artikel 180a.187
 3 Die steuerpflichtige Person, welche die Steuererklärung nicht oder
 
 mangelhaft ausgefüllt einreicht, wird aufgefordert, das Versäumte innert
@@ -4448,21 +4642,21 @@ e) Bescheinigungen über geleistete Beiträge an Einrichtungen der beruflichen V
 sofern diese nicht mit dem Lohnausweis bescheinigt sind.
 2 Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit
 
-und juristische Personen müssen der Steuererklärung beilegen: 160
+und juristische Personen müssen der Steuererklärung beilegen: 188
 f) die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen)
 der Steuerperiode; oder
-g) bei vereinfachter Buchführung nach Artikel 957 Absatz 2 des Obligationenrechts161 Aufstellungen über Einnahmen und Ausgaben, über die
+g) bei vereinfachter Buchführung nach Artikel 957 Absatz 2 des Obligationenrechts189 Aufstellungen über Einnahmen und Ausgaben, über die
 Vermögensanlage sowie über Privatentnahmen und -einlagen der Steuerperiode.
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-160
+188
 Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 5. Juni 2015).
-161
+189
 SR 220
-159
+187
 
-85
+89
 
 3.2211
 3 Kapitalgesellschaften und Genossenschaften haben das ihrer Veranla-
@@ -4472,7 +4666,7 @@ oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten
 Grundkapital, den in der Handelsbilanz ausgewiesenen Reserven aus Kapitaleinlagen im Sinne von Artikel 24 Absätze 4 bis 8, den offenen und den
 aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil
 des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital
-zukommt.162
+zukommt.190
 Artikel 193
 
 3. Weitere Mitwirkungspflichten
@@ -4490,7 +4684,7 @@ und juristische Personen müssen Geschäftsbücher, Aufstellungen nach
 Artikel 192 Absatz 2 und sonstige Belege, die mit ihrer Tätigkeit in
 Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und
 Weise der Führung und der Aufbewahrung richtet sich nach den Artikeln
-957, 957a, 958 und 958a bis 958f des Obligationenrechts 163.164
+957, 957a, 958 und 958a bis 958f des Obligationenrechts 191.192
 Artikel 194
 
 Bescheinigungspflicht Dritter
@@ -4507,14 +4701,14 @@ d) Treuhänderinnen, Treuhänder, Vermögensverwalterinnen, Vermögensverwalter,
 Personen, die Vermögen der steuerpflichtigen Person in Besitz oder in
 Fassung gemäss VA vom 20. Oktober 2019, in Kraft gesetzt auf den 1. Januar 2020
 (AB vom 28. Juni 2019).
-163
+191
 SR 220
-164
+192
 Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 5. Juni 2015).
-162
+190
 
-86
+90
 
 3.2211
 Verwaltung haben oder hatten, über dieses Vermögen und seine
@@ -4548,7 +4742,7 @@ Vermögen der Gesellschaft.
 d) die Arbeitgeberinnen und Arbeitgeber, über alle notwendigen Angaben
 für die Veranlagung von Mitarbeiterbeteiligungen; die vom Bundesrat
 gestützt auf Artikel 129 Absatz 1 Buchstabe d des Bundesgesetzes über
-die direkte Bundessteuer165 erlassenen Bestimmungen gelten sinngemäss.166
+die direkte Bundessteuer193 erlassenen Bestimmungen gelten sinngemäss.194
 
 2 Der steuerpflichtigen Person ist ein Doppel der Bescheinigung zuzustellen.
 3 Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen den
@@ -4557,10 +4751,10 @@ Veranlagungsbehörden für jede Steuerperiode eine Bescheinigung über alle
 SR 642.11
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 1. Juni 2015).
-165
-166
+193
+194
 
-87
+91
 
 3.2211
 Verhältnisse einreichen, die für die Besteuerung des direkten Grundbesitzes
@@ -4573,7 +4767,7 @@ Artikel 197
 
 Durchführung
 
-1 Das zuständige Amt167 prüft die Steuererklärung und nimmt die erforderli-
+1 Das zuständige Amt195 prüft die Steuererklärung und nimmt die erforderli-
 
 chen Untersuchungen vor.
 
@@ -4615,11 +4809,11 @@ zur Einsprache befugt, soweit es sich um eine Streitigkeit über ihre Steuerhohe
 
 gungsverfügung, so kann sie mit Zustimmung der am Einspracheverfahren
 Beteiligten als Beschwerde an das Obergericht weitergeleitet werden.
-167
+195
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 
-88
+92
 
 3.2211
 4 Eine Veranlagung nach pflichtgemässem Ermessen kann die steuer-
@@ -4672,7 +4866,7 @@ Anhörung eingeräumt.
 hörde die berichtigten Steuerfaktoren, den Steuerbetrag und, soweit
 notwendig, die Steuerausscheidung schriftlich fest. Diese werden mit der
 
-89
+93
 
 3.2211
 Unterzeichnung durch die Steuerbehörde und die steuerpflichtige Person
@@ -4725,7 +4919,7 @@ fochtenen Entscheids und des vorangegangenen Verfahrens gerügt
 werden.
 4 Artikel 200 gilt sinngemäss.
 
-90
+94
 
 3.2211
 Artikel 206
@@ -4771,13 +4965,13 @@ Beschwerde an das Bundesgericht
 
 1 Gegen den Entscheid des Obergerichts können die steuerpflichtigen
 
-Personen, das zuständige Amt168, die kantonale Steuerkommission und die
-Eidgenössische Steuerverwaltung gestützt auf Artikel 73 Absatz 1 StHG169
+Personen, das zuständige Amt196, die kantonale Steuerkommission und die
+Eidgenössische Steuerverwaltung gestützt auf Artikel 73 Absatz 1 StHG197
 Beschwerde in öffentlich-rechtlichen Angelegenheiten beim Bundesgericht
 erheben.
 1bis In Steuerdomizilverfahren steht dieses Beschwerderecht bei interkanto-
 
-nalen Sachverhalten auch der zuständigen Verwaltung der Einwohnergemeinde nach Artikel 174 Absatz 1 zu.170
+nalen Sachverhalten auch der zuständigen Verwaltung der Einwohnergemeinde nach Artikel 174 Absatz 1 zu.198
 
 2 Im Quellensteuerverfahren steht das Beschwerderecht auch der Schuld-
 
@@ -4787,11 +4981,11 @@ Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 SR 642.14
 Eingefügt durch VA vom 20. Oktober 2019, in Kraft gesetzt auf den 1. Januar 2020 (AB
 vom 28. Juni 2019).
-168
-169
-170
+196
+197
+198
 
-91
+95
 
 3.2211
 Artikel 209
@@ -4817,11 +5011,11 @@ lage abgesehen werden.
 Entschädigung für ihr erwachsene notwendige Kosten zuzusprechen.
 5 Die Höhe der Kosten und die Zusprechung der Parteientschädigung
 
-bestimmt sich nach der Verordnung über die Gebühren und Entschädigungen vor Gerichtsbehörden vom 16. Dezember 1987171 und dem Reglement über die Gebühren und Entschädigungen vor Gerichtsbehörden vom
-29. November 2005172.
+bestimmt sich nach der Verordnung über die Gebühren und Entschädigungen vor Gerichtsbehörden vom 16. Dezember 1987199 und dem Reglement über die Gebühren und Entschädigungen vor Gerichtsbehörden vom
+29. November 2005200.
 6 Im Übrigen richtet sich das Verfahren nach der Verordnung über die
 
-Verwaltungsrechtspflege173.
+Verwaltungsrechtspflege201.
 5. Kapitel:
 
 ÄNDERUNG RECHTSKRÄFTIGER VERFÜGUNGEN
@@ -4842,12 +5036,12 @@ ausser Acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze ver
 
 RB 2.3231
 RB 2.3232
-173
+201
 RB 2.2345
-171
-172
+199
+200
 
-92
+96
 
 3.2211
 c) wenn ein Verbrechen oder ein Vergehen die Verfügung oder den
@@ -4899,7 +5093,7 @@ oder eine rechtskräftige Veranlagung unvollständig ist, oder ist eine unterbli
 Vergehen gegen die Steuerbehörde zurückzuführen, so werden die nicht
 erhobenen Steuern samt Zinsen als Nachsteuern erhoben.
 
-93
+97
 
 3.2211
 2 Hat die steuerpflichtige Person Einkommen, Vermögen, Reingewinn,
@@ -4953,7 +5147,7 @@ Vereinfachte Nachbesteuerung von Erben
 Nachbesteuerung der von der Erblasserin oder vom Erblasser hinterzogenen Bestandteile von Einkommen und Vermögen, wenn
 a) die unversteuerten Einkommens- und Vermögensbestandteile keiner
 Steuerbehörde bekannt sind;
-94
+98
 
 3.2211
 b) sie die Steuerbehörden bei der Feststellung der unversteuerten
@@ -5008,7 +5202,7 @@ verwahren, dürfen über dieses vor Aufnahme des Inventars nur mit Zustimmung de
 
 lung vornehmen.
 
-95
+99
 
 3.2211
 Artikel 221
@@ -5039,7 +5233,7 @@ der Inventarbehörde bekannt geben.
 4 Der Inventaraufnahme müssen mindestens eine handlungsfähige Erbin
 
 oder ein handlungsfähiger Erbe und die gesetzliche Vertretung minderjähriger oder unter umfassender Beistandschaft stehender Erbinnen und Erben
-oder die vorsorgebeauftragte Person beiwohnen. 174
+oder die vorsorgebeauftragte Person beiwohnen. 202
 Artikel 222
 
 3. Auskunfts- und Bescheinigungspflichten
@@ -5058,9 +5252,9 @@ machen.
 
 Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 5. Juni 2015).
-174
+202
 
-96
+100
 
 3.2211
 Artikel 223
@@ -5075,12 +5269,12 @@ gehabt oder steuerbare Werte besessen hat.
 2 Ordnet die Kindes- und Erwachsenenschutzbehörde oder das Gericht eine
 
 Inventaraufnahme an, so wird eine Ausfertigung des Inventars der Inventarbehörde zugestellt. Diese kann es übernehmen oder nötigenfalls
-ergänzen.175
-3 Das zuständige Amt176 informiert bei einem Todesfall unverzüglich die
+ergänzen.203
+3 Das zuständige Amt204 informiert bei einem Todesfall unverzüglich die
 
 Steuerbehörde am letzten steuerrechtlichen Wohnsitz oder Aufenthalt der
 verstorbenen Person.
-4 Die zuständige Direktion177 erlässt die erforderlichen Weisungen.
+4 Die zuständige Direktion205 erlässt die erforderlichen Weisungen.
 
 7. Kapitel:
 
@@ -5090,7 +5284,7 @@ BEZUG UND SICHERUNG DER STEUERN
 
 Steuerbezug
 
-Artikel 224178 Steuerbezugsbehörde
+Artikel 224206 Steuerbezugsbehörde
 Der Bezug der Steuern, Zinsen, Bussen, Gebühren und Kosten obliegt dem
 Kanton und den Einwohnergemeinden. Der Regierungsrat regelt die Einzelheiten in einem Reglement.
 Artikel 225
@@ -5108,16 +5302,16 @@ Zahlungen usw. sowie die Bussen und die Gebühren werden mit der Zustellung der 
 
 Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 5. Juni 2015).
-176
+204
 Amt für Justiz; siehe Organisationsreglement (RB 2.3322).
-177
+205
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-178
+206
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-175
+203
 
-97
+101
 
 3.2211
 3 In jedem Fall werden die Steuern fällig:
@@ -5134,7 +5328,7 @@ d) bei der Konkurseröffnung über die steuerpflichtige Person;
 e) beim Tod der steuerpflichtigen Person.
 4 Die Steuern, Zinsen, Bussen und die Gebühren sind innerhalb von 30
 
-Tagen nach Fälligkeit zu entrichten.179
+Tagen nach Fälligkeit zu entrichten.207
 Artikel 226
 
 Steuerbezug
@@ -5167,9 +5361,9 @@ Rechnung gestellte Steuerforderung.
 
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-179
+207
 
-98
+102
 
 3.2211
 Artikel 228
@@ -5186,7 +5380,7 @@ gung geschuldeten Steuern angerechnet.
 3 Zu wenig bezahlte Beträge werden nachgefordert, zu viel bezahlte
 
 Beträge zurückerstattet, soweit nicht eine Verrechnung mit anderen offenen
-Steuerforderungen, Zinsen, Bussen oder Gebühren erfolgt. 180 Sind Steuerbeträge, die für beide Ehegatten geleistet wurden, nach deren Scheidung,
+Steuerforderungen, Zinsen, Bussen oder Gebühren erfolgt. 208 Sind Steuerbeträge, die für beide Ehegatten geleistet wurden, nach deren Scheidung,
 rechtlicher oder tatsächlicher Trennung zurückzuerstatten, erfolgt die Rückerstattung je zur Hälfte an jeden der beiden Ehegatten, sofern der Steuerbezugsbehörde keine abweichende, zwischen den Ehegatten getroffene
 Vereinbarung oder gerichtliche Regelung bekannt ist.
 4 Bei geringfügigen Steuerbeträgen und Zinsen zugunsten oder zuun-
@@ -5219,9 +5413,9 @@ die sie nicht fristgemäss entrichtet, einen Verzugszins zu bezahlen.
 
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-180
+208
 
-99
+103
 
 3.2211
 Artikel 230
@@ -5261,7 +5455,7 @@ leistung abhängig gemacht werden.
 
 setzungen wegfallen oder wenn die Bedingungen, an die sie geknüpft sind,
 nicht erfüllt werden.
-Artikel 232181 Erlass der Steuern
+Artikel 232209 Erlass der Steuern
 1. Voraussetzungen
 
 1 Bedeutet für eine steuerpflichtige Person infolge einer Notlage die Zahlung
@@ -5276,9 +5470,9 @@ zugutezukommen.
 
 Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 5. Juni 2015).
-181
+209
 
-100
+104
 
 3.2211
 3 Die Bussen und Nachsteuern werden nur in besonders begründeten
@@ -5288,12 +5482,12 @@ Ausnahmefällen erlassen.
 4 Die Erlassbehörde tritt nur auf Erlassgesuche ein, die vor Zustellung des
 
 Zahlungsbefehls (Art. 38 Abs. 2 des Bundesgesetzes vom 11. April 1889
-über Schuldbetreibung und Konkurs182) eingereicht werden.
+über Schuldbetreibung und Konkurs210) eingereicht werden.
 
 5 In Quellensteuerfällen kann nur die steuerpflichtige Person selbst oder die
 
 von ihr bestimmte vertragliche Vertretung ein Erlassgesuch einreichen.
-Artikel 232a183
+Artikel 232a211
 
 2. Ablehnungsgründe
 
@@ -5310,29 +5504,29 @@ d) die mangelnde Leistungsfähigkeit durch freiwilligen Verzicht auf
 Einkommen oder Vermögen ohne wichtigen Grund, durch übersetzte
 Lebenshaltung oder dergleichen leichtsinnig oder grobfahrlässig herbeigeführt hat;
 e) während des Beurteilungszeitraums andere Gläubigerinnen oder Gläubiger bevorzugt behandelt hat.
-Artikel 232b184
+Artikel 232b212
 
 3. Erlassbehörde
 
 Die zuständige Direktion bestimmt in einer Weisung die für den Erlass von
-Kantons-, Gemeinde- und Kirchensteuern zuständige Behörde. 185
+Kantons-, Gemeinde- und Kirchensteuern zuständige Behörde. 213
 
 SR 281.1
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
-184
+212
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
-185
+213
 Fassung gemäss VA vom 20. Oktober 2019, in Kraft gesetzt auf den 1. Januar 2020
 (AB vom 28. Juni 2019).
-182
-183
+210
+211
 
-101
+105
 
 3.2211
-Artikel 232c186
+Artikel 232c214
 
 4. Inhalt des Erlassgesuchs
 
@@ -5340,7 +5534,7 @@ Das Erlassgesuch muss schriftlich und begründet sein und die nötigen
 Beweismittel enthalten. Im Gesuch ist die Notlage darzulegen, derzufolge
 die Zahlung der Steuer, des Zinses oder der Busse eine grosse Härte
 bedeuten würde.
-Artikel 232d187
+Artikel 232d215
 
 5. Verfahrensrechte und -pflichten
 der gesuchstellenden Person
@@ -5358,34 +5552,34 @@ beschliessen, nicht auf das Gesuch einzutreten.
 
 sind kostenfrei. Der gesuchstellenden Person können jedoch die Kosten
 ganz oder teilweise auferlegt werden, wenn sie ein offensichtlich unbegründetes Gesuch eingereicht hat.
-Artikel 232e188
+Artikel 232e216
 
 6. Untersuchungsmittel der Erlassbehörde
 
 Die Erlassbehörde verfügt über sämtliche Untersuchungsmittel nach diesem
 Gesetz.
-Artikel 232f189 7. Ausführungsbestimmungen
-Die zuständige Direktion190 erlässt die erforderlichen Weisungen.
+Artikel 232f217 7. Ausführungsbestimmungen
+Die zuständige Direktion218 erlässt die erforderlichen Weisungen.
 
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
-187
+215
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
-188
+216
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
-189
+217
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
-190
+218
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-186
+214
 
-102
+106
 
 3.2211
-Artikel 232g191
+Artikel 232g219
 
 8. Rechtsmittelverfahren
 
@@ -5396,11 +5590,11 @@ Veranlagungsverfügung oder einen Einspracheentscheid.
 2 Gegen den Entscheid des Obergerichts können die gesuchstellende
 
 Person, die zuständige Erlassbehörde, die kantonale Steuerkommission
-und die Eidgenössische Steuerverwaltung nach Massgabe des Bundesgesetzes über das Bundesgericht192 Beschwerde in öffentlich rechtlichen
+und die Eidgenössische Steuerverwaltung nach Massgabe des Bundesgesetzes über das Bundesgericht220 Beschwerde in öffentlich rechtlichen
 Angelegenheiten beim Bundesgericht erheben.
 Artikel 233
 
-Rückforderung bezahlter Steuern und Verrechnung 193
+Rückforderung bezahlter Steuern und Verrechnung 221
 
 1 Die steuerpflichtige Person kann einen von ihr bezahlten Steuerbetrag
 
@@ -5414,7 +5608,7 @@ eine Veranlagungsverfügung nach Artikel 199. Der Anspruch erlischt zehn
 Jahre nach Ablauf des Zahlungsjahres.
 3 Die Steuerrückerstattung kann auch durch Verrechnung mit anderen
 
-offenen Steuerforderungen, Zinsen, Bussen und Gebühren erfolgen, unabhängig von der Steuerperiode, der Steuerhoheit und der Steuerart. 194
+offenen Steuerforderungen, Zinsen, Bussen und Gebühren erfolgen, unabhängig von der Steuerperiode, der Steuerhoheit und der Steuerart. 222
 2. Abschnitt:
 
 Steuersicherung
@@ -5430,17 +5624,17 @@ können die Steuerbezugsbehörden auch vor der rechtskräftigen Feststellung des
 vollstreckbares Gerichtsurteil.
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
-192
+220
 SR 173.110
-193
+221
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-194
+222
 Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-191
+219
 
-103
+107
 
 3.2211
 2 Die Sicherstellung muss in Geld, durch Hinterlegung sicherer, marktgän-
@@ -5461,8 +5655,8 @@ Arrest
 1 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des
 
 Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs
-(SchKG)195. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
-2 Die Einsprache gegen den Arrestbefehl nach Artikel 278 SchKG196 ist nicht
+(SchKG)223. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+2 Die Einsprache gegen den Arrestbefehl nach Artikel 278 SchKG224 ist nicht
 
 zulässig.
 
@@ -5471,7 +5665,7 @@ Artikel 236
 Zustimmung zur Löschung im Handelsregister
 
 Eine juristische Person darf im Handelsregister erst gelöscht werden, wenn
-das zuständige Amt197 dem Handelsregisteramt angezeigt hat, dass die
+das zuständige Amt225 dem Handelsregisteramt angezeigt hat, dass die
 geschuldeten Steuern bezahlt oder sichergestellt sind.
 Artikel 237
 
@@ -5482,9 +5676,9 @@ Eintrag im Grundbuch
 bzw. domiziliert ist und im Kanton ausschliesslich aufgrund von Grundbesitz
 nach Artikel 5 Absatz 1 Buchstabe c bzw. Artikel 70 Absatz 1 Buchstabe c
 steuerpflichtig ist, ein im Kanton gelegenes Grundstück, so darf die Erwerberin oder der Erwerber im Grundbuch nur mit schriftlicher Zustimmung des
-zuständigen Amtes198 als Eigentümerin oder Eigentümer eingetragen
+zuständigen Amtes226 als Eigentümerin oder Eigentümer eingetragen
 werden.
-2 Das zuständige Amt199 bescheinigt der veräussernden Person zuhanden
+2 Das zuständige Amt227 bescheinigt der veräussernden Person zuhanden
 
 des Amtes für das Grundbuch seine Zustimmung zum Eintrag, wenn die mit
 dem Besitz und der Veräusserung des Grundstücks in Zusammenhang
@@ -5492,20 +5686,20 @@ stehenden Steuern bezahlt oder sichergestellt sind oder wenn feststeht,
 
 SR 281.1
 SR 281.1
-197
+225
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-198
+226
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-199
+227
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-195
-196
+223
+224
 
-104
+108
 
 3.2211
 dass keine Steuern geschuldet sind oder die veräussernde Person hinreichend Gewähr für die Erfüllung der Steuerpflicht bietet.
-3 Verweigert das zuständige Amt 200 die Bescheinigung, so kann dagegen
+3 Verweigert das zuständige Amt 228 die Bescheinigung, so kann dagegen
 
 innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde beim
 Obergericht erhoben werden.
@@ -5524,7 +5718,7 @@ für die Vermittlungstätigkeit geschuldeten Steuerbetrags zu hinterlegen.
 Steuerabrechnung und Steuerablieferung
 
 Artikel 239
-Für die Steuerabrechnung und Steuerablieferung zwischen den Steuerhoheiten erlässt die zuständige Direktion201 die erforderlichen Weisungen.
+Für die Steuerabrechnung und Steuerablieferung zwischen den Steuerhoheiten erlässt die zuständige Direktion229 die erforderlichen Weisungen.
 8. Titel:
 
 STEUERSTRAFRECHT
@@ -5549,13 +5743,13 @@ c) Pflichten verletzt, die ihr als Erbin, ihm als Erben oder Dritten im Inventar
 
 fall bis zu 10 000 Franken.
 
-200
-201
+228
+229
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 
-105
+109
 
 3.2211
 Artikel 241
@@ -5609,7 +5803,7 @@ für die hinterzogenen Steuern.
 2 Die Busse beträgt bis zu 10 000 Franken, in schweren Fällen oder bei
 
 Rückfall bis zu 50 000 Franken.
-106
+110
 
 3.2211
 3 Zeigt sich eine Person nach Absatz 1 erstmals selbst an und sind die
@@ -5658,7 +5852,7 @@ Juristische Personen
 
 verletzt, Steuern hinterzogen oder Steuern zu hinterziehen versucht, so wird
 die juristische Person gebüsst.
-107
+111
 
 3.2211
 2 Werden im Geschäftsbereich einer juristischen Person Teilnahmehand-
@@ -5690,10 +5884,10 @@ bemüht.
 
 a) nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
 b) nach einer Umwandlung nach den Artikeln 53 bis 68 des Bundesgesetzes vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und
-Vermögensübertragung (FusG)202 durch die neue juristische Person für
+Vermögensübertragung (FusG)230 durch die neue juristische Person für
 die vor der Umwandlung begangenen Steuerhinterziehungen;
-c) nach einer Absorption nach Artikel 3 Absatz 1 Buchstabe a FusG203 oder
-Abspaltung nach Artikel 29 Buchstabe b FusG204 durch die weiter bestehende juristische Person für die vor der Absorption oder Abspaltung
+c) nach einer Absorption nach Artikel 3 Absatz 1 Buchstabe a FusG231 oder
+Abspaltung nach Artikel 29 Buchstabe b FusG232 durch die weiter bestehende juristische Person für die vor der Absorption oder Abspaltung
 begangenen Steuerhinterziehungen.
 3 Die straflose Selbstanzeige muss von den Organen oder der Vertretung
 
@@ -5704,12 +5898,12 @@ gegen diese Organe oder Vertretung wird abgesehen und ihre Solidarhaftung entfä
 Vertretung der juristischen Person diese wegen Steuerhinterziehung erstmals an und ist die Steuerhinterziehung keiner Steuerbehörde bekannt, so
 SR 221.301
 SR 221.301
-204
+232
 SR 221.301
-202
-203
+230
+231
 
-108
+112
 
 3.2211
 wird von einer Strafverfolgung der juristischen Person, sämtlicher aktueller
@@ -5755,11 +5949,11 @@ Person auferlegt, die wegen Hinterziehung bestraft wird. Sie können ihr
 auch bei Einstellung der Untersuchung auferlegt werden, wenn sie die Strafverfolgung durch schuldhaftes Verhalten verursacht oder die Untersuchung
 wesentlich erschwert oder verzögert hat.
 
-109
+113
 
 3.2211
-Artikel 250205 3. Verfügung
-Nach Abschluss der Untersuchung erlässt das zuständige Amt 206 eine Verfügung und eröffnet sie der betroffenen Person schriftlich.
+Artikel 250233 3. Verfügung
+Nach Abschluss der Untersuchung erlässt das zuständige Amt 234 eine Verfügung und eröffnet sie der betroffenen Person schriftlich.
 Artikel 251
 
 4. Beschwerdeverfahren
@@ -5772,7 +5966,7 @@ Verhandlungen ganz oder teilweise ausschliessen. Nach Anhörung der
 Parteien kann das Gericht auch ein Steuerstrafverfahren schriftlich durchführen.
 2 Gegen Entscheide des Obergerichts können die verurteilte Person, das
 
-zuständige Amt207, die kantonale Steuerkommission und die Eidgenössische
+zuständige Amt235, die kantonale Steuerkommission und die Eidgenössische
 Steuerverwaltung beim Bundesgericht Beschwerde in öffentlich-rechtlichen
 Angelegenheiten erheben. Die Strafgerichtsbarkeit ist ausgeschlossen.
 Artikel 252
@@ -5784,7 +5978,7 @@ Verjährung der Strafverfolgung
 a) bei Verletzung von Verfahrenspflichten drei Jahre und bei versuchter
 Steuerhinterziehung sechs Jahre nach dem rechtskräftigen Abschluss
 des Verfahrens, in dem die Verfahrenspflichten verletzt oder die
-versuchte Steuerhinterziehung begangen wurde; 208
+versuchte Steuerhinterziehung begangen wurde; 236
 b) bei vollendeter Steuerhinterziehung von periodischen Steuern zehn
 Jahre nach dem Ablauf der Steuerperiode, für welche die steuerpflichtige
 Person nicht oder unvollständig veranlagt wurde oder der Steuerabzug
@@ -5796,21 +5990,21 @@ ungerechtfertigter Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahre
 
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-206
+234
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-207
+235
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-208
+236
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-205
+233
 
-110
+114
 
 3.2211
-2 Die Verjährung tritt nicht mehr ein, wenn das zuständige Amt 209 vor Ablauf
+2 Die Verjährung tritt nicht mehr ein, wenn das zuständige Amt 237 vor Ablauf
 
-der Verjährungsfrist eine Verfügung nach Artikel 250 erlassen hat.210
+der Verjährungsfrist eine Verfügung nach Artikel 250 erlassen hat.238
 3. Kapitel:
 
 STEUERVERGEHEN
@@ -5824,7 +6018,7 @@ Steuerbetrug
 243 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie
 Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und
 andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe
-kann mit Busse bis zu 10 000 Franken verbunden werden.211
+kann mit Busse bis zu 10 000 Franken verbunden werden.239
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 3 Liegt eine straflose Selbstanzeige einer steuerpflichtigen Person nach
 
@@ -5838,7 +6032,7 @@ Veruntreuung von Quellensteuern
 
 Steuern zu ihrem oder zum Nutzen einer anderen Person verwendet, wird
 mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte
-Strafe kann mit Busse bis zu 10 000 Franken verbunden werden. 212
+Strafe kann mit Busse bis zu 10 000 Franken verbunden werden. 240
 2 Werden Quellensteuern im Geschäftsbereich einer juristischen Person,
 
 eines Personenunternehmens, einer Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Absatz 1 auf die Personen anwendbar, die für
@@ -5852,16 +6046,16 @@ wird bei ihr auch für alle anderen Straftaten, die sie zum Zweck der Verun-
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-211
+239
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-212
+240
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-209
-210
+237
+238
 
-111
+115
 
 3.2211
 treuung von Quellensteuern begangen hat, von einer Strafverfolgung abgesehen.
@@ -5869,19 +6063,19 @@ Artikel 255
 
 Verfahren
 
-1 Vermutet das zuständige Amt213, es sei ein Vergehen nach den Artikeln
+1 Vermutet das zuständige Amt241, es sei ein Vergehen nach den Artikeln
 
 253 und 254 begangen worden, so erstattet es der für die Verfolgung des
-Steuervergehens zuständigen Behörde214 Anzeige.
+Steuervergehens zuständigen Behörde242 Anzeige.
 2 Das Verfahren richtet sich nach den Bestimmungen der Schweizerischen
 
-Strafprozessordnung215.216
+Strafprozessordnung243.244
 
 3 Letztinstanzliche Entscheide unterliegen der Beschwerde in Strafsachen
 
 an das Bundesgericht.
 
-Artikel 256217 Verjährung der Strafverfolgung
+Artikel 256245 Verjährung der Strafverfolgung
 1 Die Strafverfolgung der Steuervergehen verjährt 15 Jahre nachdem die
 
 Täterin oder der Täter die letzte strafbare Tätigkeit ausgeführt hat.
@@ -5899,31 +6093,31 @@ Aufhebung bisherigen Rechts
 
 Folgende Gesetze werden aufgehoben:
 1. das Gesetz vom 17. Mai 1992 über die direkten Steuern im Kanton Uri
-(Steuergesetz, StG)218,
+(Steuergesetz, StG)246,
 2. das Gesetz vom 1. Dezember 1996 über die Grundstückgewinnsteuer
-(GStG)219,
-3. das Gesetz vom 2. Juni 1991 über die Erbschafts- und Schenkungssteuer (ESchG)220.
+(GStG)247,
+3. das Gesetz vom 2. Juni 1991 über die Erbschafts- und Schenkungssteuer (ESchG)248.
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 RB 2.3221; RB 3.9222
-215
+243
 SR 312.0
-216
+244
 Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 5. Juni 2015).
-217
+245
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-218
+246
 RB 3.2211
-219
+247
 RB 3.2231
-220
+248
 RB 3.2221
-213
-214
+241
+242
 
-112
+116
 
 3.2211
 Artikel 258
@@ -5976,7 +6170,7 @@ Die unversteuerten stillen Reserven bei Teilen des Geschäftsvermögens,
 die als Folge der nach Artikel 20 Absatz 2 geltenden Vorschrift bei Inkrafttreten dieses Gesetzes dem Privatvermögen zuzurechnen sind, werden
 steuerlich erst im Zeitpunkt der Realisierung erfasst.
 
-113
+117
 
 3.2211
 Artikel 263
@@ -6021,7 +6215,7 @@ Kapitalgewinne bei Beteiligungsgesellschaften
 Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte
 zu Beginn des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten.
 
-114
+118
 
 3.2211
 Artikel 267
@@ -6095,16 +6289,16 @@ Wassen
 4 Der Kanton leistet den anspruchsberechtigten Gemeinden in den Jahren
 2009 und 2010 Akontozahlungen. Die definitive Abrechnung erfolgt auf der
 Basis der rechtskräftigen Veranlagungen per 31. Dezember 2012. Die
-zuständige Direktion221 regelt die Einzelheiten.
+zuständige Direktion249 regelt die Einzelheiten.
 
-221
+249
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 
-115
+119
 
 3.2211
-Artikel 269a222
+Artikel 269a250
 
 Übergangsbestimmungen der Teilrevision
 per 1. Januar 2016
@@ -6118,14 +6312,14 @@ Kalenderjahr 2016 zu Ende gehende Steuerperiode.
 gungen (Art. 6 Abs. 1 Bst. b, 19 Abs. 1, 19a bis 19d, 50a, 101 Abs. 2, 108
 Abs. 1 und 2, 112a, 113, 117 Abs. 1 Bst. d, 196 Abs. 1 Bst. d) richtet sich
 nach den bundesrechtlichen Bestimmungen der Verordnung vom
-27. Juni 2012 über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen223.
+27. Juni 2012 über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen251.
 
 3 Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung
 
 von Artikel 14 nach dem Aufwand besteuert werden, gilt während fünf
 Jahren weiterhin das bisherige Recht.
 
-Artikel 269b224
+Artikel 269b252
 Übergangsbestimmungen der Teilrevision per
 1. Januar 2019
 1 Die Steueraufteilung nach den Artikeln 148 und 167 richtet sich nach
@@ -6135,7 +6329,7 @@ neuem Recht, ohne Rücksicht auf den Zeitpunkt der erfolgten Veräusserungen, Er
 
 begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist
 als das bisherige Recht.
-Artikel 269c225
+Artikel 269c253
 Übergangsbestimmungen der Teilrevision per
 1. Januar 2020
 1 Die geänderten Bestimmungen finden erstmals Anwendung auf die im
@@ -6144,17 +6338,17 @@ Kalenderjahr 2020 zu Ende gehende Steuerperiode.
 
 Eingefügt durch VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016 (AB
 vom 5. Juni 2015).
-223
+251
 SR 642.115.325.1
-224
+252
 Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2019
 (AB vom 1. Juni 2018).
-225
+253
 Eingefügt durch VA vom 20. Oktober 2019, in Kraft gesetzt auf den 1. Januar 2020 (AB
 vom 28. Juni 2019).
-222
+250
 
-116
+120
 
 3.2211
 2 Gesellschaften, die bei Inkrafttreten dieser Teilrevision nach den bishe-
@@ -6194,10 +6388,16 @@ wird im ersten Übergangsjahr ein Beitrag von 10 Prozent ausbezahlt. Der
 Beitragssatz wird in der Folge jeweils um zwei Prozentpunkte pro Jahr
 gekürzt.
 
-117
+121
 
 3.2211
-Artikel 270226 Vollzug
+Artikel 269d254
+Übergangsbestimmungen der Teilrevision per
+1. Januar 2021
+Die nachträglich ordentliche Veranlagung und die Neuberechnung der
+ordentlichen Steuer kann erstmals für die Steuerperiode 2021 beantragt
+werden.
+Artikel 270255 Vollzug
 Der Regierungsrat vollzieht dieses Gesetz. Er erlässt die erforderlichen
 Ausführungsbestimmungen und ist befugt, zwingende Anpassungen an das
 Bundesrecht zu erlassen. Insbesondere kann er bei Änderungen der interkantonalen Doppelbesteuerungsregeln durch Reglement eine vom Gesetz
@@ -6213,8 +6413,11 @@ Im Namen des Volkes
 Der Landammann: Markus Züst
 Der Kanzleidirektor: Dr. Peter Huber
 
+Eingefügt durch VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 7. Februar 2020).
+255
 Fassung gemäss VA vom 18. Oktober 2015, in Kraft gesetzt auf den 1. Januar 2016
 (AB vom 5. Juni 2015).
-226
+254
 
-118
+122
