@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Immobilienbewertungen"
 lang: "rm"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188423/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192737/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart las valitaziuns uffizialas d'immobiglias
 (OVI)
-dals 26-09-2017 (versiun dals 01-06-2020)
+dals 26-09-2017 (versiun dals 01-01-2021)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1)
 relaschada da la regenza ils 26 da settember 2017
@@ -660,8 +660,9 @@ b)
 1,4 promils da l'import impundì en cas da:
 1.
 investiziuns tar dumondas cun obligaziun da valitaziun;
-2.
-valitaziuns da revisiun cun investiziuns da 100 000 francs e dapli.
+2. * valitaziuns da revisiun cun investiziuns da 100 000 francs e dapli u
+emprima renovaziun da proprietad en condomini sco er da
+cumproprietad cun urden d'utilisaziun e d'administraziun.
 c)
 1,1 promils da la valur da nov en cas da:
 1.
@@ -701,18 +702,19 @@ la mesadad da la taxa a partir dal quart bain immobigliar. Sch'i vegnan pretendi
 valitaziuns ultra d'in bain immobigliar principal er da bains immobigliars
 accessorics, sco per exempel da hallas da parcar en proprietad en condomini,
 scrodan las taxas per ils bains immobigliars accessorics.
-3
-L'uffizi n'incassescha betg taxas da las autoritads chantunalas u communalas.
-
 12
 
 850.110
+3
+
+L'uffizi n'incassescha betg taxas da las autoritads chantunalas u communalas.
+
 Art. 39
 Taxas e parts dals custs per ulteriurs retschaviders da prestaziuns
 1
 En cas da valitaziuns da revisiun incassescha l'uffizi da las vischnancas ina taxa da
-0,1475 promils da la valur da nov. Las taxas vegnan messas a quint a las vischnancas
-quartal per quartal. Sin dumonda po il quint er vegnir tramess mintga mais.
+0,125 promils da la valur da nov. Las taxas vegnan messas a quint a las vischnancas
+quartal per quartal. Sin dumonda po il quint er vegnir tramess mintga mais. *
 1bis
 Las parts dals custs per la valitaziun da las valurs da nov e da las valurs actualas
 tenor l'artitgel 20 alinea 2 incassescha l'uffizi cumplainamain da l'Assicuranza
@@ -746,6 +748,9 @@ Conclus
 12-05-2020
 12-05-2020
 12-05-2020
+10-11-2020
+10-11-2020
+10-11-2020
 
 14
 
@@ -763,6 +768,9 @@ Entrada en vigur
 01-06-2020
 01-06-2020
 01-06-2020
+01-01-2021
+01-01-2021
+01-01-2021
 
 Element
 relasch
@@ -778,6 +786,9 @@ Art. 37 al. 1, d), 4.
 Art. 38 al. 1, b)
 Art. 39 al. 1bis
 Art. 39 al. 1ter
+Art. 37 al. 1, b), 2.
+Art. 37 al. 1, c), 3.
+Art. 39 al. 1
 
 Modificaziun
 emprima versiun
@@ -793,6 +804,9 @@ integraziun
 aboliziun
 integraziun
 integraziun
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2017-035
@@ -808,6 +822,9 @@ Publicaziun en la CUL
 2020-026
 2020-026
 2020-026
+2020-052
+2020-052
+2020-052
 
 850.110
 
@@ -816,7 +833,9 @@ Element
 relasch
 Art. 6 al. 2
 Art. 6 al. 3
+Art. 37 al. 1, b), 2.
 Art. 37 al. 1, c), 2.
+Art. 37 al. 1, c), 3.
 Art. 37 al. 1, c), 3.
 Art. 37 al. 1, d)
 Art. 37 al. 1, d), 1.
@@ -824,6 +843,7 @@ Art. 37 al. 1, d), 2.
 Art. 37 al. 1, d), 3.
 Art. 37 al. 1, d), 4.
 Art. 38 al. 1, b)
+Art. 39 al. 1
 Art. 39 al. 1bis
 Art. 39 al. 1ter
 
@@ -831,14 +851,17 @@ Conclus
 26-09-2017
 12-05-2020
 12-05-2020
+10-11-2020
+12-05-2020
+12-05-2020
+10-11-2020
 12-05-2020
 12-05-2020
 12-05-2020
 12-05-2020
 12-05-2020
 12-05-2020
-12-05-2020
-12-05-2020
+10-11-2020
 12-05-2020
 12-05-2020
 
@@ -846,14 +869,17 @@ Entrada en vigur
 01-01-2018
 01-06-2020
 01-06-2020
+01-01-2021
+01-06-2020
+01-06-2020
+01-01-2021
 01-06-2020
 01-06-2020
 01-06-2020
 01-06-2020
 01-06-2020
 01-06-2020
-01-06-2020
-01-06-2020
+01-01-2021
 01-06-2020
 01-06-2020
 
@@ -862,13 +888,16 @@ emprima versiun
 midada
 integraziun
 midada
+midada
 integraziun
+midada
 midada
 midada
 midada
 midada
 integraziun
 aboliziun
+midada
 integraziun
 integraziun
 
@@ -876,14 +905,17 @@ Publicaziun en la CUL
 2017-035
 2020-026
 2020-026
+2020-052
+2020-026
+2020-026
+2020-052
 2020-026
 2020-026
 2020-026
 2020-026
 2020-026
 2020-026
-2020-026
-2020-026
+2020-052
 2020-026
 2020-026
 
