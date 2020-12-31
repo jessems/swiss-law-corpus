@@ -3,737 +3,451 @@ jurisdiction: "BS"
 number: "323.100"
 title: "Gesetz über Behandlung und Einweisung psychisch kranker Personen"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/186168/de"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/323.100/versions/5147/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4430"
-format: "pdf"
+format: "lexwork"
 ---
 
 323.100
 
-Psychiatriegesetz
+Gesetz über Behandlung und Einweisung psychisch kranker Personen \*
 
-Gesetz über Behandlung und Einweisung psychisch kranker Personen
 (Psychiatriegesetz)
-1)
 
-Vom 18. September 1996 (Stand 1. Juli 2016)
+Vom 18. September 1996 (Stand 1. Januar 2021)
+
 Der Grosse Rat des Kantons Basel-Stadt,
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
 
-A. Allgemeines
-§ 1
+# A. Allgemeines
 
-Geltungsbereich und Zweck
+###### § 1 Geltungsbereich und Zweck
 
-Dieses Gesetz regelt die Voraussetzungen, unter denen psychisch kranke Personen ambulant oder stationär psychiatrisch behandelt und in eine Behandlungsinstitution eingewiesen werden können.
-2
-Es bezweckt, eine angemessene Therapie oder Pflege unter Achtung der persönlichen Freiheit und
-Würde zu ermöglichen und die Rechte psychiatrischer Patientinnen und Patienten zu schützen.
-3
-… 2)
-1
+<sup>1</sup> Dieses Gesetz regelt die Voraussetzungen, unter denen psychisch kranke Personen ambulant oder stationär psychiatrisch behandelt und in eine Behandlungsinstitution eingewiesen werden können.
 
-§ 2
+<sup>2</sup> Es bezweckt, eine angemessene Therapie oder Pflege unter Achtung der persönlichen Freiheit und Würde zu ermöglichen und die Rechte psychiatrischer Patientinnen und Patienten zu schützen.
 
-Behandlungsinstitutionen
+<sup>3</sup> … \*
 
-Als Behandlungsinstitutionen gelten staatliche oder private Spitäler, Kliniken, Therapiestationen,
-Pflegeheime oder ähnliche Institutionen, die psychisch kranke Personen stationär aufnehmen und psychiatrisch versorgen können.
-2
-Der Regierungsrat regelt die Voraussetzungen, unter denen Institutionen als Behandlungsinstitutionen im Sinne dieses Gesetzes anerkannt werden. Bei nichtstaatlichen Institutionen sorgt das zuständige Departement für sinngemässe Einhaltung der in diesem Gesetz enthaltenen Bestimmungen.
-1
+###### § 2 Behandlungsinstitutionen
 
-§ 3
+<sup>1</sup> Als Behandlungsinstitutionen gelten staatliche oder private Spitäler, Kliniken, Therapiestationen, Pflegeheime oder ähnliche Institutionen, die psychisch kranke Personen stationär aufnehmen und psychiatrisch versorgen können.
 
-Rechtsmedizinischer Dienst
+<sup>2</sup> Der Regierungsrat regelt die Voraussetzungen, unter denen Institutionen als Behandlungsinstitutionen im Sinne dieses Gesetzes anerkannt werden. Bei nichtstaatlichen Institutionen sorgt das zuständige Departement für sinngemässe Einhaltung der in diesem Gesetz enthaltenen Bestimmungen.
 
-Vom zuständigen Departement bezeichnete Ärztinnen und Ärzte überprüfen in den in diesem Gesetz
-genannten Fällen die Voraussetzungen einer Einweisung und bestimmt die geeignete Behandlungsinstitution unter Berücksichtigung der vorhandenen Möglichkeiten. 3)
-2
-Vom zuständigen Departement bezeichnete Ärztinnen und Ärzte gewährleisten einen 24-StundenBetrieb, auch an Sonn- und Feiertagen. 4)
-1
+###### § 3 Rechtsmedizinischer Dienst
 
-§ 4 5)
+<sup>1</sup> Vom zuständigen Departement bezeichnete Ärztinnen und Ärzte überprüfen in den in diesem Gesetz genannten Fällen die Voraussetzungen einer Einweisung und bestimmt die geeignete Behandlungsinstitution unter Berücksichtigung der vorhandenen Möglichkeiten. \*
 
-Die Psychiatrie-Rekurskommission
+<sup>2</sup> Vom zuständigen Departement bezeichnete Ärztinnen und Ärzte gewährleisten einen 24-Stunden-Betrieb, auch an Sonn- und Feiertagen. \*
 
-B. Freiwilliger Eintritt in eine Behandlungsinstitution
-§ 5
+###### § 4 \* …
 
-Aufnahme auf eigenes Begehren
+# B. Freiwilliger Eintritt in eine Behandlungsinstitution
 
-Auf eigenes Begehren wird eine Person in eine Behandlungsinstitution aufgenommen, sofern sie stationärer psychiatrischer Hilfe bedarf und diese ihr dort erwiesen werden kann.
-1
+###### § 5 Aufnahme auf eigenes Begehren
 
-1)
-2)
-3)
-4)
-5)
+<sup>1</sup> Auf eigenes Begehren wird eine Person in eine Behandlungsinstitution aufgenommen, sofern sie stationärer psychiatrischer Hilfe bedarf und diese ihr dort erwiesen werden kann.
 
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 25. 3. 1997.
-§ 1 Abs. 3 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 3 Abs. 1 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 3 Abs. 2 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 4 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Ge schäftsnr. 11.0811).
+<sup>2</sup> Die aufnehmende Ärztin oder der aufnehmende Arzt hält die Umstände der Aufnahme schriftlich fest.
 
-1
+<sup>3</sup> Individuelle Aufnahmevereinbarungen, welche die persönliche Freiheit über die Hausordnung hinausgehend einschränken, müssen schriftlich festgehalten und von der eintretenden Person mitunterschrieben werden.
 
-323.100
+# C. Einweisung in eine Behandlungsinstitution
 
-Psychiatriegesetz
+###### § 6 Einweisungsgründe
 
-Die aufnehmende Ärztin oder der aufnehmende Arzt hält die Umstände der Aufnahme schriftlich
-fest.
-3
-Individuelle Aufnahmevereinbarungen, welche die persönliche Freiheit über die Hausordnung hinausgehend einschränken, müssen schriftlich festgehalten und von der eintretenden Person mitunter schrieben werden.
-2
+<sup>1</sup> Bedarf eine Person dringend psychiatrischer Behandlung oder Pflege und kann ihr diese nur in einer Behandlungsinstitution erwiesen werden, kann sie ohne ihre Zustimmung in eine solche eingewiesen und dort zurückbehalten werden, wenn die Voraussetzungen fürsorgerischer Unterbringung gemäss Art. 426 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (nachfolgend: Zivilgesetzbuch) erfüllt sind. \*
 
-C. Einweisung in eine Behandlungsinstitution
-§ 6
+<sup>2</sup> … \*
 
-Einweisungsgründe
+###### § 7 \* Zuständigkeit
 
-Bedarf eine Person dringend psychiatrischer Behandlung oder Pflege und kann ihr diese nur in einer
-Behandlungsinstitution erwiesen werden, kann sie ohne ihre Zustimmung in eine solche eingewiesen
-und dort zurückbehalten werden, wenn die Voraussetzungen fürsorgerischer Unterbringung gemäss
-Art. 426 des Zivilgesetzbuches erfüllt sind, namentlich wenn die Unterlassung der gebotenen Hilfe
-voraussichtlich einen erheblichen Schaden für die Person selbst oder eine unzumutbare Belastung ihrer
-Umgebung zur Folge hätte. 6)
-2
-Gefährdet eine psychisch kranke Person Leib und Leben Dritter ernstlich oder bedroht sie die öffent liche Sicherheit schwer und unmittelbar, so kann sie ohne ihre Zustimmung in eine geeignete Behandlungsinstitution eingewiesen und dort zurückbehalten werden, wenn die drohende Gefahr nicht anders
-abgewendet werden kann.
-1
+<sup>1</sup> Für die Einweisung gemäss § 13 des Kindes- und Erwachsenenschutzgesetzes (KESG) in Verbindung mit Art. 429 des Zivilgesetzbuches sind die vom zuständigen Departement bezeichneten Ärztinnen und Ärzte befugt.
 
-§ 7 7)
+<sup>2</sup> Das Verfahren, die maximale Dauer der Einweisung und die Rechtsmittel richten sich nach den Bestimmungen des Zivilgesetzbuches sowie des KESG.
 
-Zuständigkeit
+###### § 8 \* …
 
-Für die Einweisung gemäss § 13 des Kindes- und Erwachsenenschutzgesetzes (KESG) in Verbindung mit Art. 429 des Zivilgesetzbuches sind die vom zuständigen Departement bezeichneten Ärztinnen und Ärzte befugt.
-2
-Das Verfahren, die maximale Dauer der Einweisung und die Rechtsmittel richten sich nach den Bestimmungen des Zivilgesetzbuches sowie des KESG.
-1
+###### § 9 Notaufnahme
 
-§ 8 8)
+<sup>1</sup> In dringenden Fällen kann eine Behandlungsinstitution eine Person vorläufig aufnehmen und notfalls zurückbehalten, wenn die Einweisungsgründe gemäss § 6 vorliegen und durch die Verzögerung der Aufnahme eine schwere und unmittelbare Gefahr für die Person selbst, ihre Umgebung oder die öffentliche Sicherheit entstünde.
 
-Das ärztliche Zeugnis
+<sup>2</sup> Die Behandlungsinstitution hat dafür zu sorgen, dass die Einweisungsbedingungen gemäss § 7 innert 24 Stunden erfüllt werden. \*
 
-§ 9
-
-Notaufnahme
-
-In dringenden Fällen kann eine Behandlungsinstitution eine Person vorläufig aufnehmen und notfalls
-zurückbehalten, wenn die Einweisungsgründe gemäss § 6 vorliegen und durch die Verzögerung der
-Aufnahme eine schwere und unmittelbare Gefahr für die Person selbst, ihre Umgebung oder die öf fentliche Sicherheit entstünde.
-2
-Die Behandlungsinstitution hat dafür zu sorgen, dass die Einweisungsbedingungen gemäss § 7 innert
-24 Stunden erfüllt werden. 9)
-1
-
-§ 10 10)
-
-Befreiung von der Geheimhaltungs- und Schweigepflicht
+###### § 10 \* Befreiung von der Geheimhaltungs- und Schweigepflicht
 
-Ärztinnen und Ärzte sind im Rahmen des Einweisungsverfahrens ermächtigt, von sich aus oder auf
-Anfrage, den vom zuständigen Departement bezeichneten Ärztinnen und Ärzte die nötigen Angaben
-zu machen. Sie sind insoweit von der Geheimhaltungs- und Schweigepflicht im Sinne der Art. 320
-und 321 des Strafgesetzbuches entbunden.
-1
+<sup>1</sup> Ärztinnen und Ärzte sind im Rahmen des Einweisungsverfahrens ermächtigt, von sich aus oder auf Anfrage, den vom zuständigen Departement bezeichneten Ärztinnen und Ärzte die nötigen Angaben zu machen. Sie sind insoweit von der Geheimhaltungs- und Schweigepflicht im Sinne der Art. 320 und 321 des Strafgesetzbuches entbunden.
 
-6)
-7)
-8)
-9)
-10)
+# D. Allgemeine Rechte der Patientinnen und Patienten (mit Geltung im ambulanten und stationären Bereich)
 
-§ 6 Abs. 1 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 7 in der Fassung von § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 8 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Ge schäftsnr. 11.0811).
-§ 9 Abs. 2 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 10 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Ge schäftsnr. 11.0811).
-
-2
-
-323.100
-
-Psychiatriegesetz
-
-D. Allgemeine Rechte der Patientinnen und Patienten (mit Geltung im ambulanten und
-stationären Bereich)
-§ 11
-
-Behandlung, Pflege, Fürsorge
-
-Die Patientinnen und Patienten haben Anspruch auf eine Behandlung, die ihrem Leiden angemessen
-ist, ihre Menschenwürde achtet, dem aktuellen Stand des psychiatrischen Wissens entspricht und ein
-konkret zu umschreibendes Ziel verfolgt. Sie haben das Recht auf die erforderliche Pflege und Fürsorge.
-1
-
-§ 12
-
-Aufklärung
-
-Die Patientinnen und Patienten werden durch die behandelnde Ärztin oder den behandelnden Arzt
-über die Art der Erkrankung und deren voraussichtliche Entwicklung, über die vorgesehenen Untersuchungen und Behandlungen sowie die damit verbundenen Vor- und Nachteile, Risiken und Folgen sowie über mögliche Alternativen aufgeklärt.
-2
-Die Information hat in geeigneter und verständlicher Form zu erfolgen. Sie ist mit der gebotenen
-Schonung zu vermitteln, wenn zu befürchten ist, dass sie Patientinnen oder Patienten übermässig be lastet oder den Krankheitsverlauf ungünstig beeinflusst.
-3
-Eine Aufklärung kann unterbleiben, wenn sofortiges Handeln unerlässlich ist; die Patientinnen und
-Patienten sind in diesem Fall nachträglich aufzuklären.
-1
-
-§ 13
-
-Einwilligung
-
-Untersuchungen, Behandlungen und individuelle Rehabilitations- oder Pflegemassnahmen bedürfen
-der Einwilligung der Patientinnen und Patienten.
-2
-Ist eine Person urteilsunfähig und innert nützlicher Frist nicht in der Lage einzuwilligen, entscheidet
-die behandelnde Ärztin oder der behandelnde Arzt nach deren mutmasslichem Willen. Vorhandene
-Willenserklärungen (Patientenverfügungen) sind mitzuberücksichtigen. Nach Möglichkeit sind der Patientin oder dem Patienten nahestehende Personen zu befragen.
-3
-Besteht für die urteilsunfähige Person eine gesetzliche Vertretung, ist deren Einwilligung erforderlich. Wird diese Einwilligung verweigert und kann dies für die betroffene Person schwerwiegende Folgen haben, ist die Kindes- und Erwachsenenschutzbehörde zu benachrichtigen. 11)
-4
-Von der Einwilligung kann in Notfällen abgesehen werden, wenn eine sofortige Intervention dringlich und unerlässlich ist, um das Leben der Patientinnen und Patienten zu erhalten oder die unmittelba re Gefahr einer schweren Gesundheitsschädigung abzuwenden.
-5
-Vorbehalten bleiben die in § 14 geregelten Fälle.
-1
-
-§ 14
-
-Besondere Therapien
-
-Bei Therapien, die in der Wissenschaft oder in der Praxis umstritten sind (besondere Therapien),
-müssen Aufklärung und Einwilligung von der Patientin oder vom Patienten unterschriftlich bestätigt
-werden. Bei Unmündigen ist zusätzlich die Einwilligung der gesetzlichen Vertretung erforderlich.
-2
-Bei Urteilsunfähigen ist § 13 Abs. 2 und 3 anwendbar. Zusätzlich ist der Entscheid der Kindes- und
-Erwachsenenschutzbehörde einzuholen. 12)
-3
-Die zuständige Ethische Kommission bezeichnet die besonderen Therapien unter Berücksichtigung
-des jeweiligen medizinischen Erkenntnisstandes. Das zuständige Departement erklärt das entsprechende Verzeichnis für verbindlich.
-1
-
-11)
-12)
-
-§ 13 Abs. 3 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 14 Abs. 2 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-
-3
-
-323.100
-
-Psychiatriegesetz
-
-§ 15
-
-Einsicht
-
-Den Patientinnen und Patienten und den von ihnen bevollmächtigten Personen ist auf Verlangen Einsicht in alle sie betreffenden Unterlagen zu geben. Gesetzlichen Vertreterinnen und Vertretern von Urteilsunfähigen wird auf Verlangen Einsicht gewährt, soweit die Interessen der Patientinnen oder Patienten nicht entgegenstehen. Die Eintragungen sind bei Bedarf zu erläutern.
-2
-Das Einsichtsrecht wird insoweit eingeschränkt, als besonders schützenswerte Interessen Dritter dies
-erfordern.
-3
-Droht einer Patientin oder einem Patienten durch die Einsicht offensichtlich ein schwerer gesundheitlicher Schaden, so kann das Einsichtsrecht eingeschränkt werden.
-1
-
-§ 16
-
-Lehre und Forschung
-
-Die Patientinnen und Patienten dürfen nur mit ihrer ausdrücklichen Einwilligung in Forschungsprojekte einbezogen werden. Dabei sind die Weisungen der zuständigen Ethischen Kommission zu beachten. Vorbehalten bleiben besondere gesetzliche Bestimmungen betreffend Datenschutz und Forschung.
-2
-Forschungsprojekte mit urteilsunfähigen Patientinnen und Patienten dürfen nur durchgeführt werden,
-wenn
-a)
-sie mit ihrer Krankheit direkt zusammenhängen und vom Forschungsziel her ausschliesslich
-an solchen Personengruppen angewandt werden können,
-b) die gesetzliche Vertreterin oder der Vertreter bzw. eine der Patientin oder dem Patienten na hestehende Person schriftlich zugestimmt hat und
-c)
-die Genehmigung der zuständigen Ethischen Kommission vorliegt.
-1
-
-In Unterrichtsveranstaltungen dürfen Patientinnen und Patienten nur mit ihrem Einverständnis und
-mit besonderer Schonung einbezogen werden.
-4
-Ton- und Bildaufnahmen von Patientinnen und Patienten bedürfen ihrer Zustimmung. Die Weiterverwendung von Aufnahmen zu andern Zwecken als der eigenen Behandlung bedarf ausdrücklicher Zustimmung.
-3
-
-E. Rechte und Pflichten in der Behandlungsinstitution
-§ 17
-
-Eintritt
-
-Unmittelbar nach dem Eintritt in eine Behandlungsinstitution wird die Patientin oder der Patient ärztlich untersucht.
-2
-Auf Wunsch der Patientin oder des Patienten kann während der Eintrittsphase eine ihr oder ihm nahestehende Person anwesend sein. Diese Person kann von der Behandlungsinstitution abgelehnt werden,
-wenn die Aufnahme durch ihr Verhalten erheblich erschwert wird.
-3
-Die Behandlungsinstitution klärt unverzüglich ab, inwieweit der Patientin oder dem Patienten nahestehende Personen zu benachrichtigen sind. Gesetzlichen Vertreterinnen und Vertretern ist der Eintritt
-in jedem Fall mitzuteilen.
-4
-Den eintretenden Patientinnen und Patienten wird eine Informationsschrift ausgehändigt, die sie über
-ihre Rechte und Pflichten aufklärt. Die wichtigsten Punkte, insbesondere die Rechtsmittel, sind zudem
-mündlich zu erläutern, sobald dies der Gesundheitszustand als sinnvoll erscheinen lässt.
-1
-
-§ 18
-
-Therapieplan
-
-In den ersten Tagen nach der Aufnahme wird ein Therapieplan erarbeitet und schriftlich festgehalten.
-Dieser enthält namentlich Angaben über die Probleme und Bedürfnisse der Patientin oder des Patienten, die mittel- und langfristigen Behandlungs-, Pflege- und Rehabilitationsziele, die vorgesehenen
-Therapien, Pflege- und Rehabilitationsmassnahmen, sowie besondere Umstände des Aufenthaltes, die
-für die Patientin oder den Patienten wichtig sind.
-1
-
-4
-
-323.100
-
-Psychiatriegesetz
-
-Im Therapieplan wird so bald als möglich der Einbezug des psychosozialen Umfeldes, insbesondere
-von nahestehenden Personen und ambulanten Behandlungs- und Hilfsangeboten sowie Planung und
-Vorbereitung des Austritts festgehalten.
-3
-Der Therapieplan wird zusammen mit der Patientin oder dem Patienten erarbeitet, auf Wunsch unter
-Beizug einer ihr oder ihm nahestehenden Person.
-4
-Der Therapieplan wird der laufenden Entwicklung angepasst.
-2
-
-§ 19
-
-Aufenthalt in einer Behandlungsinstitution
-
-Der Aufenthalt in einer Behandlungsinstitution soll soweit möglich der Vorbereitung auf eine selb ständige Lebensführung dienen. Fähigkeiten und Voraussetzungen, die eine solche erleichtern, sind zu
-fördern. Die Patientinnen und Patienten sind in ihrer Eigenverantwortung zu bestärken.
-2
-Beschränkungen der persönlichen Freiheit sind nur zulässig, soweit und solange sie für eine ange messene Behandlung oder zum Schutz von Leib oder Leben oder für das Zusammenleben in der Behandlungsinstitution unerlässlich sind. Sie müssen zum angestrebten Zweck in einem vertretbaren
-Verhältnis stehen und sind durch weniger einschränkende Mittel zu ersetzen, wenn diese einen ähnlichen Erfolg versprechen. Für Massnahmen zur Einschränkung der Bewegungsfreiheit finden die Bestimmungen von Art. 438 des Zivilgesetzbuches entsprechend Anwendung. 13)
-3
-Die Patientinnen und Patienten haben sich an die in der Behandlungsinstitution geltende Hausordnung zu halten; diese wird in schriftlicher Form ausgehändigt.
-4
-Im Rahmen der Hausordnung haben Patientinnen und Patienten Anspruch auf eine geschützte Privatsphäre. Es ist ihnen unbenommen, eigene Kleider zu tragen, wenn nicht zwingende Gründe dagegen
-sprechen.
-1
-
-§ 20
-
-Kontakte zur Aussenwelt
-
-Die Behandlungsinstitution fördert Kontakte zur Aussenwelt. Sie legt ausreichende Besuchszeiten
-fest und gewährleistet den Zugang zu Telephon, Post und Medien.
-2
-Kontakte zur Aussenwelt dürfen nur soweit eingeschränkt werden, als dies im Interesse der Behandlung unumgänglich ist. Umfang und Gründe werden in den Krankenunterlagen festgehalten.
-3
-Die Behandlungsinstitution ermöglicht die Teilnahme an Wahlen oder Abstimmungen.
-1
-
-§ 21
-
-Physischer Zwang, Isolation
-
-Physischer Zwang darf nicht angewendet werden, ausser wenn er unerlässlich ist, um das Leben der
-Patientin oder des Patienten zu erhalten, eine nach § 22 zulässige Behandlung durchzuführen, eine un mittelbare Gefahr für Leib oder Leben Dritter abzuwenden oder eine schwerwiegende Störung des Zu sammenlebens zu beseitigen. Es sind alle Vorkehrungen zu treffen, durch die physischer Zwang ver mieden werden kann. Die Bestimmungen über die Einschränkung der Bewegungsfreiheit gemäss Art.
-438 des Zivilgesetzbuches gelten sinngemäss. 14)
-2
-Insbesondere hat Isolation in einem geschlossenen Raum zu unterbleiben, solange sie sich durch verstärkte persönliche Betreuung oder durch andere geeignete Massnahmen verhindern lässt. Ist die Isolation in einem geschlossenen Raum unabwendbar, ist die Patientin oder der Patient laufend persönlich
-zu überwachen.
-3
-Physischer Zwang und Isolation dürfen nur so lange angewendet werden, als die Notsituation andauert, die sie veranlasst.
-1
-
-13)
-14)
-
-§ 19 Abs. 2 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 21 Abs. 1 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-
-5
-
-323.100
-
-Psychiatriegesetz
-
-Physischer Zwang und Isolation müssen in den Krankenunterlagen festgehalten werden. Zu protokollieren sind insbesondere Art und Dauer der Massnahme, Gründe und verantwortliche Personen. Die
-Patientin oder der Patient kann die für die Behandlungsinstitution zuständige Aufsichtsinstanz um eine
-nachträgliche Überprüfung der Angemessenheit ersuchen. Dieses Recht steht auch einer nahestehen den Person sowie allfälligen gesetzlichen Vertreterinnen oder Vertretern zu.
-5
-Die Behandlungsinstitution regelt die Einzelheiten, insbesondere die Höchstdauer der Isolation und
-die Anforderungen an die persönliche Überwachung in einem Reglement. Dieses bedarf der Genehmigung durch die zuständige Aufsichtsinstanz.
-4
-
-§ 22
-
-Widerstand gegen Behandlung
-
-Widersetzt sich eine nach § 6 eingewiesene, urteilsunfähige Person einer dringend notwendigen Behandlung, kann diese dennoch durchgeführt werden, wenn die Voraussetzungen von Art. 434 des Zivilgesetzbuches erfüllt sind und die persönliche Freiheit eindeutig weniger eingeschränkt wird als
-durch die sonst erforderlichen Ersatzmassnahmen. Über die Durchführung entscheidet die zuständige
-Chefärztin oder der Chefarzt bzw. deren oder dessen Vertretung. 15)
-2
-Gegen die Durchführung der Behandlung kann gemäss Art. 439 des Zivilgesetzbuches und § 17 Abs.
-2 KESG beim Gericht für fürsorgerische Unterbringungen (FU-Gericht) Beschwerde erhoben werden. Die oder der Vorsitzende kann der Beschwerde aufschiebende Wirkung erteilen. 16)
-3
-Betrifft der Widerstand eine besondere Therapie gemäss § 14, entscheidet in jedem Fall die Kindesund Erwachsenenschutzbehörde auf Antrag der Behandlungsinstitution. 17)
-4
-Die Behandlung ist mit einer eingehenden Begründung in den Krankenunterlagen festzuhalten.
-5
-Diese Bestimmung gilt sinngemäss für Jugendliche, die das 16. Altersjahr zurückgelegt haben und
-gemäss Art. 314b des Zivilgesetzbuches eingewiesen sind. 18)
-1
-
-§ 23
-
-Geheimhaltung
-
-Zum Schutze der Persönlichkeit der Patientin oder des Patienten untersteht das Personal der Behandlungsinstitution den gesetzlichen Geheimhaltungs- und Schweigepflichten.
-2
-Auskünfte an Dritte bedürfen der Zustimmung der betroffenen Person. Ist diese zur Willensäusserung
-nicht imstande, können in ihrem Interesse ihr nahestehenden Personen sowie einem allfälligen Beistand die notwendigen Auskünfte erteilt werden. Gesetzliche Vertreterinnen oder Vertreter werden informiert, soweit nicht schutzwürdige Interessen der Patientin oder des Patienten dagegen sprechen.
-3
-Ohne anderslautende Willenserklärung der Patientin oder des Patienten wird vermutet, dass nachbehandelnden Ärztinnen und Ärzten die notwendigen Auskünfte erteilt werden können.
-4
-Bei Einweisungen gemäss § 6 informiert die Behandlungsinstitution die vom zuständigen Departement bezeichneten Ärztinnen und Ärzte sowie die KESB auf deren Ersuchen im Rahmen der periodischen Überprüfung gemäss Art. 431 des Zivilgesetzbuches periodisch über Dauer und Ergebnis der
-Behandlung. 19)
-5
-Vorbehalten bleiben besondere gesetzliche Melde- und Auskunftspflichten und -rechte.
-1
-
-§ 24
-
-Anlaufstelle
-
-Das zuständige Departement sorgt dafür, dass die Patientinnen und Patienten sich mit Anliegen, Reklamationen und Klagen an eine dafür bezeichnete Anlaufstelle wenden können.
-1
-
-15)
-16)
-17)
-18)
-19)
-
-§ 22 Abs. 1 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-§ 22 Abs. 3 in der Fassung von § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 22 Abs. 5 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 23 Abs. 4 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-
-6
-
-323.100
-
-Psychiatriegesetz
-
-§ 25
-
-Rechtsschutz
-
-Der Rechtsschutz richtet sich nach den Bestimmungen des Zivilgesetzbuches sowie des KESG. 20)
-… 21)
-3
-… 22)
-4
-Die Behandlungsinstitution sorgt dafür, dass Patientinnen und Patienten bei einer Anhörung vor dem
-FU-Gericht möglichst nicht durch Medikamente oder andere Behandlungsmassnahmen in ihren geistigen Fähigkeiten beeinträchtigt sind. 23)
-1
-2
-
-§ 26
-
-Aufsicht
-
-Die für die Behandlungsinstitution zuständige Aufsichtsinstanz überwacht und fördert die Einhaltung
-der Rechte von Patientinnen und Patienten.
-1
-
-F. Austritt und Verlegung
-§ 27
-
-Austritt
-
-Patientinnen und Patienten, die nicht oder nicht mehr stationärer psychiatrischer Behandlung oder
-Pflege bedürfen, sind zu entlassen.
-2
-Der Austritt ist so früh wie möglich und in Übereinstimmung mit dem Therapieplan vorzubereiten.
-Die Behandlungsinstitution arbeitet dabei mit dem psychosozialen Umfeld der austretenden Person zusammen, insbesondere mit nahestehenden Personen und ambulanten Behandlungs- und Hilfsangeboten.
-3
-Individuelle Austrittsvereinbarungen, in denen sich die austretende Person zu einer Nachbehandlung
-oder einem bestimmten Verhalten verpflichtet, müssen von ihr mitunterschrieben werden.
-4
-Eine nach § 6 eingewiesene Person kann jederzeit ein Entlassungsgesuch stellen. Wird es abgelehnt,
-kann an das FU-Gericht rekurriert werden. 24)
-1
-
-§ 28
-
-Zurückbehaltung
-
-Eine freiwillig eingetretene Person kann unter den Voraussetzungen von Art. 427 Abs. 1 des Zivilgesetzbuches für höchstens drei Tage in der Behandlungsinstitution zurückbehalten werden. Nach Ablauf dieser Frist ist die Person aus der Behandlungsinstitution zu entlassen, wenn nicht ein vollstreckbarer Unterbringungsentscheid der KESB oder der vom zuständigen Departement bezeichneten Ärztinnen und Ärzte vorliegt. 25)
-2
-… 26)
-1
-
-§ 29
-
-Freiwilliges Verbleiben
-
-Verbleibt eine nach § 6 eingewiesene Person freiwillig über die gesetzliche oder vom FU-Gericht
-festgelegte Frist hinaus in der Behandlungsinstitution, ist § 5 sinngemäss anwendbar. 27)
-1
-
-20)
-21)
-22)
-23)
-24)
-25)
-26)
-27)
-
-§ 25 Abs. 1 in der Fassung von § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 25 Abs. 2 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 25 Abs. 3 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-§ 28 Abs. 1 in der Fassung von § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 28 Abs. 2 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-
-7
-
-323.100
-
-Psychiatriegesetz
-
-§ 30
-
-Verlegung
-
-Patientinnen und Patienten, die nach § 6 eingewiesen sind, können ein Verlegungsgesuch an die Behandlungsinstitution richten, sofern sie geltend machen, diese sei nicht geeignet. Wird es abgelehnt,
-kann an das FU-Gericht rekurriert werden. 28)
-2
-Patientinnen und Patienten, die nach § 6 eingewiesen sind, können in eine andere geeignete Behandlungsinstitution verlegt werden, wenn triftige Gründe vorliegen. Gegen die Verlegung kann an das
-FU-Gericht rekurriert werden. 29)
-1
-
-G. Rechtsmittel, Organisation und Verfahren
-§ 31
-
-Rekurse
-
-Mit Rekurs kann eine gerichtliche Überprüfung bei folgenden Entscheiden verlangt werden:
+###### § 11 Behandlung, Pflege, Fürsorge
+
+<sup>1</sup> Die Patientinnen und Patienten haben Anspruch auf eine Behandlung, die ihrem Leiden angemessen ist, ihre Menschenwürde achtet, dem aktuellen Stand des psychiatrischen Wissens entspricht und ein konkret zu umschreibendes Ziel verfolgt. Sie haben das Recht auf die erforderliche Pflege und Fürsorge.
+
+###### § 12 Aufklärung
+
+<sup>1</sup> Die Patientinnen und Patienten werden durch die behandelnde Ärztin oder den behandelnden Arzt über die Art der Erkrankung und deren voraussichtliche Entwicklung, über die vorgesehenen Untersuchungen und Behandlungen sowie die damit verbundenen Vor- und Nachteile, Risiken und Folgen sowie über mögliche Alternativen aufgeklärt.
+
+<sup>2</sup> Die Information hat in geeigneter und verständlicher Form zu erfolgen. Sie ist mit der gebotenen Schonung zu vermitteln, wenn zu befürchten ist, dass sie Patientinnen oder Patienten übermässig belastet oder den Krankheitsverlauf ungünstig beeinflusst.
+
+<sup>3</sup> Eine Aufklärung kann unterbleiben, wenn sofortiges Handeln unerlässlich ist; die Patientinnen und Patienten sind in diesem Fall nachträglich aufzuklären.
+
+###### § 13 Einwilligung
+
+<sup>1</sup> Untersuchungen, Behandlungen und individuelle Rehabilitations- oder Pflegemassnahmen bedürfen der Einwilligung der Patientinnen und Patienten.
+
+<sup>2</sup> Ist eine Person urteilsunfähig und innert nützlicher Frist nicht in der Lage einzuwilligen, entscheidet die behandelnde Ärztin oder der behandelnde Arzt nach deren mutmasslichem Willen. Vorhandene Willenserklärungen (Patientenverfügungen) sind mitzuberücksichtigen. Nach Möglichkeit sind der Patientin oder dem Patienten nahestehende Personen zu befragen.
+
+<sup>3</sup> Besteht für die urteilsunfähige Person eine gesetzliche Vertretung, ist deren Einwilligung erforderlich. Wird diese Einwilligung verweigert und kann dies für die betroffene Person schwerwiegende Folgen haben, ist die Kindes- und Erwachsenenschutzbehörde zu benachrichtigen. \*
+
+<sup>4</sup> Von der Einwilligung kann in Notfällen abgesehen werden, wenn eine sofortige Intervention dringlich und unerlässlich ist, um das Leben der Patientinnen und Patienten zu erhalten oder die unmittelbare Gefahr einer schweren Gesundheitsschädigung abzuwenden.
+
+<sup>5</sup> Vorbehalten bleiben die in § 14 geregelten Fälle.
+
+###### § 14 Besondere Therapien
+
+<sup>1</sup> Bei Therapien, die in der Wissenschaft oder in der Praxis umstritten sind (besondere Therapien), müssen Aufklärung und Einwilligung von der Patientin oder vom Patienten unterschriftlich bestätigt werden. Bei Unmündigen ist zusätzlich die Einwilligung der gesetzlichen Vertretung erforderlich.
+
+<sup>2</sup> Bei Urteilsunfähigen ist § 13 Abs. 2 und 3 anwendbar. Zusätzlich ist der Entscheid der Kindes- und Erwachsenenschutzbehörde einzuholen. \*
+
+<sup>3</sup> Die zuständige Ethische Kommission bezeichnet die besonderen Therapien unter Berücksichtigung des jeweiligen medizinischen Erkenntnisstandes. Das zuständige Departement erklärt das entsprechende Verzeichnis für verbindlich.
+
+###### § 15 Einsicht
+
+<sup>1</sup> Den Patientinnen und Patienten und den von ihnen bevollmächtigten Personen ist auf Verlangen Einsicht in alle sie betreffenden Unterlagen zu geben. Gesetzlichen Vertreterinnen und Vertretern von Urteilsunfähigen wird auf Verlangen Einsicht gewährt, soweit die Interessen der Patientinnen oder Patienten nicht entgegenstehen. Die Eintragungen sind bei Bedarf zu erläutern.
+
+<sup>2</sup> Das Einsichtsrecht wird insoweit eingeschränkt, als besonders schützenswerte Interessen Dritter dies erfordern.
+
+<sup>3</sup> Droht einer Patientin oder einem Patienten durch die Einsicht offensichtlich ein schwerer gesundheitlicher Schaden, so kann das Einsichtsrecht eingeschränkt werden.
+
+###### § 16 Lehre und Forschung
+
+<sup>1</sup> Die Patientinnen und Patienten dürfen nur mit ihrer ausdrücklichen Einwilligung in Forschungsprojekte einbezogen werden. Dabei sind die Weisungen der zuständigen Ethischen Kommission zu beachten. Vorbehalten bleiben besondere gesetzliche Bestimmungen betreffend Datenschutz und Forschung.
+
+<sup>2</sup> Forschungsprojekte mit urteilsunfähigen Patientinnen und Patienten dürfen nur durchgeführt werden, wenn
+
+- a) sie mit ihrer Krankheit direkt zusammenhängen und vom Forschungsziel her ausschliesslich an solchen Personengruppen angewandt werden können,
+- b) die gesetzliche Vertreterin oder der Vertreter bzw. eine der Patientin oder dem Patienten nahestehende Person schriftlich zugestimmt hat und
+- c) die Genehmigung der zuständigen Ethischen Kommission vorliegt.
+
+<sup>3</sup> In Unterrichtsveranstaltungen dürfen Patientinnen und Patienten nur mit ihrem Einverständnis und mit besonderer Schonung einbezogen werden.
+
+<sup>4</sup> Ton- und Bildaufnahmen von Patientinnen und Patienten bedürfen ihrer Zustimmung. Die Weiterverwendung von Aufnahmen zu andern Zwecken als der eigenen Behandlung bedarf ausdrücklicher Zustimmung.
+
+# E. Rechte und Pflichten in der Behandlungsinstitution
+
+###### § 17 Eintritt
+
+<sup>1</sup> Unmittelbar nach dem Eintritt in eine Behandlungsinstitution wird die Patientin oder der Patient ärztlich untersucht.
+
+<sup>2</sup> Auf Wunsch der Patientin oder des Patienten kann während der Eintrittsphase eine ihr oder ihm nahestehende Person anwesend sein. Diese Person kann von der Behandlungsinstitution abgelehnt werden, wenn die Aufnahme durch ihr Verhalten erheblich erschwert wird.
+
+<sup>3</sup> Die Behandlungsinstitution klärt unverzüglich ab, inwieweit der Patientin oder dem Patienten nahestehende Personen zu benachrichtigen sind. Gesetzlichen Vertreterinnen und Vertretern ist der Eintritt in jedem Fall mitzuteilen.
+
+<sup>4</sup> Den eintretenden Patientinnen und Patienten wird eine Informationsschrift ausgehändigt, die sie über ihre Rechte und Pflichten aufklärt. Die wichtigsten Punkte, insbesondere die Rechtsmittel, sind zudem mündlich zu erläutern, sobald dies der Gesundheitszustand als sinnvoll erscheinen lässt.
+
+###### § 18 Therapieplan
+
+<sup>1</sup> In den ersten Tagen nach der Aufnahme wird ein Therapieplan erarbeitet und schriftlich festgehalten. Dieser enthält namentlich Angaben über die Probleme und Bedürfnisse der Patientin oder des Patienten, die mittel- und langfristigen Behandlungs-, Pflege- und Rehabilitationsziele, die vorgesehenen Therapien, Pflege- und Rehabilitationsmassnahmen, sowie besondere Umstände des Aufenthaltes, die für die Patientin oder den Patienten wichtig sind.
+
+<sup>2</sup> Im Therapieplan wird so bald als möglich der Einbezug des psychosozialen Umfeldes, insbesondere von nahestehenden Personen und ambulanten Behandlungs- und Hilfsangeboten sowie Planung und Vorbereitung des Austritts festgehalten.
+
+<sup>3</sup> Der Therapieplan wird zusammen mit der Patientin oder dem Patienten erarbeitet, auf Wunsch unter Beizug einer ihr oder ihm nahestehenden Person.
+
+<sup>4</sup> Der Therapieplan wird der laufenden Entwicklung angepasst.
+
+###### § 19 Aufenthalt in einer Behandlungsinstitution
+
+<sup>1</sup> Der Aufenthalt in einer Behandlungsinstitution soll soweit möglich der Vorbereitung auf eine selbständige Lebensführung dienen. Fähigkeiten und Voraussetzungen, die eine solche erleichtern, sind zu fördern. Die Patientinnen und Patienten sind in ihrer Eigenverantwortung zu bestärken.
+
+<sup>2</sup> Beschränkungen der persönlichen Freiheit sind nur zulässig, soweit und solange sie für eine angemessene Behandlung oder zum Schutz von Leib oder Leben oder für das Zusammenleben in der Behandlungsinstitution unerlässlich sind. Sie müssen zum angestrebten Zweck in einem vertretbaren Verhältnis stehen und sind durch weniger einschränkende Mittel zu ersetzen, wenn diese einen ähnlichen Erfolg versprechen. Für Massnahmen zur Einschränkung der Bewegungsfreiheit finden die Bestimmungen von Art. 438 des Zivilgesetzbuches entsprechend Anwendung. \*
+
+<sup>3</sup> Die Patientinnen und Patienten haben sich an die in der Behandlungsinstitution geltende Hausordnung zu halten; diese wird in schriftlicher Form ausgehändigt.
+
+<sup>4</sup> Im Rahmen der Hausordnung haben Patientinnen und Patienten Anspruch auf eine geschützte Privatsphäre. Es ist ihnen unbenommen, eigene Kleider zu tragen, wenn nicht zwingende Gründe dagegen sprechen.
+
+###### § 20 Kontakte zur Aussenwelt
+
+<sup>1</sup> Die Behandlungsinstitution fördert Kontakte zur Aussenwelt. Sie legt ausreichende Besuchszeiten fest und gewährleistet den Zugang zu Telephon, Post und Medien.
+
+<sup>2</sup> Kontakte zur Aussenwelt dürfen nur soweit eingeschränkt werden, als dies im Interesse der Behandlung unumgänglich ist. Umfang und Gründe werden in den Krankenunterlagen festgehalten.
+
+<sup>3</sup> Die Behandlungsinstitution ermöglicht die Teilnahme an Wahlen oder Abstimmungen.
+
+###### § 21 Physischer Zwang, Isolation
+
+<sup>1</sup> Physischer Zwang darf nicht angewendet werden, ausser wenn er unerlässlich ist, um das Leben der Patientin oder des Patienten zu erhalten, eine nach § 22 zulässige Behandlung durchzuführen, eine unmittelbare Gefahr für Leib oder Leben Dritter abzuwenden oder eine schwerwiegende Störung des Zusammenlebens zu beseitigen. Es sind alle Vorkehrungen zu treffen, durch die physischer Zwang vermieden werden kann. Die Bestimmungen über die Einschränkung der Bewegungsfreiheit gemäss Art. 438 des Zivilgesetzbuches gelten sinngemäss. \*
+
+<sup>2</sup> Insbesondere hat Isolation in einem geschlossenen Raum zu unterbleiben, solange sie sich durch verstärkte persönliche Betreuung oder durch andere geeignete Massnahmen verhindern lässt. Ist die Isolation in einem geschlossenen Raum unabwendbar, ist die Patientin oder der Patient laufend persönlich zu überwachen.
+
+<sup>3</sup> Physischer Zwang und Isolation dürfen nur so lange angewendet werden, als die Notsituation andauert, die sie veranlasst.
+
+<sup>4</sup> Physischer Zwang und Isolation müssen in den Krankenunterlagen festgehalten werden. Zu protokollieren sind insbesondere Art und Dauer der Massnahme, Gründe und verantwortliche Personen. Die Patientin oder der Patient kann die für die Behandlungsinstitution zuständige Aufsichtsinstanz um eine nachträgliche Überprüfung der Angemessenheit ersuchen. Dieses Recht steht auch einer nahestehenden Person sowie allfälligen gesetzlichen Vertreterinnen oder Vertretern zu.
+
+<sup>5</sup> Die Behandlungsinstitution regelt die Einzelheiten, insbesondere die Höchstdauer der Isolation und die Anforderungen an die persönliche Überwachung in einem Reglement. Dieses bedarf der Genehmigung durch die zuständige Aufsichtsinstanz.
+
+###### § 22 Widerstand gegen Behandlung
+
+<sup>1</sup> Widersetzt sich eine nach § 6 eingewiesene, urteilsunfähige Person einer dringend notwendigen Behandlung, kann diese dennoch durchgeführt werden, wenn die Voraussetzungen von Art. 434 des Zivilgesetzbuches erfüllt sind und die persönliche Freiheit eindeutig weniger eingeschränkt wird als durch die sonst erforderlichen Ersatzmassnahmen. Über die Durchführung entscheidet die zuständige Chefärztin oder der Chefarzt bzw. deren oder dessen Vertretung. \*
+
+<sup>2</sup> Gegen die Durchführung der Behandlung kann gemäss Art. 439 des Zivilgesetzbuches und § 17 Abs. 2 KESG beim Gericht für fürsorgerische Unterbringungen (FU-Gericht) Beschwerde erhoben werden. Die oder der Vorsitzende kann der Beschwerde aufschiebende Wirkung erteilen. \*
+
+<sup>3</sup> Betrifft der Widerstand eine besondere Therapie gemäss § 14, entscheidet in jedem Fall die Kindes- und Erwachsenenschutzbehörde auf Antrag der Behandlungsinstitution. \*
+
+<sup>4</sup> Die Behandlung ist mit einer eingehenden Begründung in den Krankenunterlagen festzuhalten.
+
+<sup>5</sup> Diese Bestimmung gilt sinngemäss für Jugendliche, die das 16. Altersjahr zurückgelegt haben und gemäss Art. 314b des Zivilgesetzbuches eingewiesen sind. \*
+
+###### § 23 Geheimhaltung
+
+<sup>1</sup> Zum Schutze der Persönlichkeit der Patientin oder des Patienten untersteht das Personal der Behandlungsinstitution den gesetzlichen Geheimhaltungs- und Schweigepflichten.
+
+<sup>2</sup> Auskünfte an Dritte bedürfen der Zustimmung der betroffenen Person. Ist diese zur Willensäusserung nicht imstande, können in ihrem Interesse ihr nahestehenden Personen sowie einem allfälligen Beistand die notwendigen Auskünfte erteilt werden. Gesetzliche Vertreterinnen oder Vertreter werden informiert, soweit nicht schutzwürdige Interessen der Patientin oder des Patienten dagegen sprechen.
+
+<sup>3</sup> Ohne anderslautende Willenserklärung der Patientin oder des Patienten wird vermutet, dass nachbehandelnden Ärztinnen und Ärzten die notwendigen Auskünfte erteilt werden können.
+
+<sup>4</sup> Bei Einweisungen gemäss § 6 informiert die Behandlungsinstitution die vom zuständigen Departement bezeichneten Ärztinnen und Ärzte sowie die KESB auf deren Ersuchen im Rahmen der periodischen Überprüfung gemäss Art. 431 des Zivilgesetzbuches periodisch über Dauer und Ergebnis der Behandlung. \*
+
+<sup>5</sup> Vorbehalten bleiben besondere gesetzliche Melde- und Auskunftspflichten und -rechte.
+
+###### § 24 Anlaufstelle
+
+<sup>1</sup> Das zuständige Departement sorgt dafür, dass die Patientinnen und Patienten sich mit Anliegen, Reklamationen und Klagen an eine dafür bezeichnete Anlaufstelle wenden können.
+
+###### § 25 Rechtsschutz
+
+<sup>1</sup> Der Rechtsschutz richtet sich nach den Bestimmungen des Zivilgesetzbuches sowie des KESG. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Die Behandlungsinstitution sorgt dafür, dass Patientinnen und Patienten bei einer Anhörung vor dem FU-Gericht möglichst nicht durch Medikamente oder andere Behandlungsmassnahmen in ihren geistigen Fähigkeiten beeinträchtigt sind. \*
+
+###### § 26 Aufsicht
+
+<sup>1</sup> Die für die Behandlungsinstitution zuständige Aufsichtsinstanz überwacht und fördert die Einhaltung der Rechte von Patientinnen und Patienten.
+
+# F. Austritt und Verlegung
+
+###### § 27 Austritt
+
+<sup>1</sup> Patientinnen und Patienten, die nicht oder nicht mehr stationärer psychiatrischer Behandlung oder Pflege bedürfen, sind zu entlassen.
+
+<sup>2</sup> Der Austritt ist so früh wie möglich und in Übereinstimmung mit dem Therapieplan vorzubereiten. Die Behandlungsinstitution arbeitet dabei mit dem psychosozialen Umfeld der austretenden Person zusammen, insbesondere mit nahestehenden Personen und ambulanten Behandlungs- und Hilfsangeboten.
+
+<sup>3</sup> Individuelle Austrittsvereinbarungen, in denen sich die austretende Person zu einer Nachbehandlung oder einem bestimmten Verhalten verpflichtet, müssen von ihr mitunterschrieben werden.
+
+<sup>4</sup> Eine nach § 6 eingewiesene Person kann jederzeit ein Entlassungsgesuch stellen. Wird es abgelehnt, kann an das FU-Gericht rekurriert werden. \*
+
+###### § 28 Zurückbehaltung
+
+<sup>1</sup> Eine freiwillig eingetretene Person kann unter den Voraussetzungen von Art. 427 Abs. 1 des Zivilgesetzbuches für höchstens drei Tage in der Behandlungsinstitution zurückbehalten werden. Nach Ablauf dieser Frist ist die Person aus der Behandlungsinstitution zu entlassen, wenn nicht ein vollstreckbarer Unterbringungsentscheid der KESB oder der vom zuständigen Departement bezeichneten Ärztinnen und Ärzte vorliegt. \*
+
+<sup>2</sup> … \*
+
+###### § 29 Freiwilliges Verbleiben
+
+<sup>1</sup> Verbleibt eine nach § 6 eingewiesene Person freiwillig über die gesetzliche oder vom FU-Gericht festgelegte Frist hinaus in der Behandlungsinstitution, ist § 5 sinngemäss anwendbar. \*
+
+###### § 30 Verlegung
+
+<sup>1</sup> Patientinnen und Patienten, die nach § 6 eingewiesen sind, können ein Verlegungsgesuch an die Behandlungsinstitution richten, sofern sie geltend machen, diese sei nicht geeignet. Wird es abgelehnt, kann an das FU-Gericht rekurriert werden. \*
+
+<sup>2</sup> Patientinnen und Patienten, die nach § 6 eingewiesen sind, können in eine andere geeignete Behandlungsinstitution verlegt werden, wenn triftige Gründe vorliegen. Gegen die Verlegung kann an das FU-Gericht rekurriert werden. \*
+
+# G. Rechtsmittel, Organisation und Verfahren
+
+###### § 31 Rekurse
+
+<sup>1</sup> Mit Rekurs kann eine gerichtliche Überprüfung bei folgenden Entscheiden verlangt werden:
+
 – Einweisung gemäss § 6,
+
 – Ablehnung eines Entlassungsgesuchs gemäss § 27 Abs. 4,
+
 – Zurückbehaltung gemäss § 28 Abs. 1,
+
 – Verlegung und Ablehnung eines Verlegungsgesuchs gemäss § 30.
-2
-Zur Beschwerde berechtigt sind die in Art. 450 Abs. 2 des Zivilgesetzbuches genannten Personen.
-Die Beschwerdefrist beträgt zehn Tage seit Mitteilung des Entscheids. 30)
-3
-… 31)
-1
 
-§ 32
+<sup>2</sup> Zur Beschwerde berechtigt sind die in Art. 450 Abs. 2 des Zivilgesetzbuches genannten Personen. Die Beschwerdefrist beträgt zehn Tage seit Mitteilung des Entscheids. \*
 
-Andere Verfahren
+<sup>3</sup> … \*
 
-Gemäss Art. 439 des Zivilgesetzbuchs und § 17 Abs. 2 KESG kann die betroffene oder eine ihr nahestehende Person in den genannten Fällen schriftlich das FU-Gericht anrufen. Das Verfahren richtet
-sich nach den Bestimmungen über das Verfahren vor der gerichtlichen Beschwerdeinstanz gemäss Zivilgesetzbuch und KESG. 32)
-2
-… 33)
-3
-… 34)
-1
+###### § 32 Andere Verfahren
 
-§ 33 35)
+<sup>1</sup> Gemäss Art. 439 des Zivilgesetzbuchs und § 17 Abs. 2 KESG kann die betroffene oder eine ihr nahestehende Person in den genannten Fällen schriftlich das FU-Gericht anrufen. Das Verfahren richtet sich nach den Bestimmungen über das Verfahren vor der gerichtlichen Beschwerdeinstanz gemäss Zivilgesetzbuch und KESG. \*
 
-Wahl der Rekurskommission
+<sup>2</sup> … \*
 
-§ 34 36)
+<sup>3</sup> … \*
 
-Spruchkammern
+###### § 33 \* …
 
-§ 35 37)
+###### § 34 \* …
 
-Einreichung des Rekurses
+###### § 35 \* …
 
-§ 36 38)
+###### § 36 \* …
 
-Einleitung des Rekursverfahrens
+###### § 37 \* …
 
-§ 37 39)
+###### § 38 \* …
 
-Ärztliche Stellungnahmen
+###### § 39 \* …
 
-28)
-29)
-30)
-31)
-32)
-33)
-34)
-35)
-36)
-37)
-38)
+###### § 40 \* …
 
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-§ 31 Abs. 2 in der Fassung von § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 31 Abs. 3 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-§ 32 Abs. 2 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 32 Abs. 3 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 33 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 34 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 35 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 36 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
+###### § 41 \* …
 
-8
+###### § 42 \* …
 
-323.100
+# H. Schadenersatz
 
-Psychiatriegesetz
+###### § 43
 
-§ 38 40)
+<sup>1</sup> Wird einer Person die Freiheit in einer gegen dieses Gesetz verstossenden Weise entzogen oder erheblich beschränkt, hat sie Anspruch auf Schadenersatz und, wenn die Schwere der Verletzung es rechtfertigt, auf Genugtuung
 
-Anhörung und Rekursentscheid
+# I. Anwendbares Recht
 
-§ 39 41)
+###### § 44 \*
 
-Befristung
+<sup>1</sup> Wird eine psychisch kranke Person, die im Kanton Basel-Stadt Wohnsitz hat, nach Art. 422 Abs. 2 ZGB in einem andern Kanton in eine Behandlungsinstitution eingewiesen, ist das Verfahren jenes Kantons anwendbar. Erfolgt eine Verlegung in eine Behandlungsinstitution des Kantons Basel-Stadt, kommt dieses Gesetz zur Anwendung.
 
-§ 40 42)
+# J. Übergangs- und Schlussbestimmungen
 
-Besondere Bestimmungen zu den andern Verfahren
+###### § 45 Vollzug
 
-§ 41 43)
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
 
-Kosten
+###### § 46 Aufhebung und Änderung bisherigen Rechts
 
-§ 42 44)
+<sup>1</sup> Das Gesetz über die Hospitalisierung seelisch kranker Personen vom 21. Dezember 1961 wird aufgehoben.
 
-Vorbehalt anderen Rechts
+<sup>2</sup> Das Gesetz über die Verwaltungsrechtspflege vom 14. Juni 1928[^1] wird wie folgt geändert:
 
-H. Schadenersatz
-§ 43
-Wird einer Person die Freiheit in einer gegen dieses Gesetz verstossenden Weise entzogen oder er heblich beschränkt, hat sie Anspruch auf Schadenersatz und, wenn die Schwere der Verletzung es
-rechtfertigt, auf Genugtuung
-1
+###### § 47 Übergangsbestimmungen
 
-I. Anwendbares Recht
-§ 44 45)
-Wird eine psychisch kranke Person, die im Kanton Basel-Stadt Wohnsitz hat, nach Art. 422 Abs. 2
-ZGB in einem andern Kanton in eine Behandlungsinstitution eingewiesen, ist das Verfahren jenes
-Kantons anwendbar. Erfolgt eine Verlegung in eine Behandlungsinstitution des Kantons Basel-Stadt,
-kommt dieses Gesetz zur Anwendung.
-1
+<sup>1</sup> Verfahren, welche bei Eintritt der Wirksamkeit dieses Gesetzes bei der Psychiatrischen Kommission hängig sind, werden nach neuem Recht weitergeführt.
 
-J. Übergangs- und Schlussbestimmungen
-§ 45
+<sup>2</sup> Rekurse gegen den Entscheid der Psychiatrischen Kommission, über die bei Eintritt der Wirksamkeit dieses Gesetzes nicht rechtskräftig entschieden ist, werden nach altem Recht beurteilt.
 
-Vollzug
+###### § 48 Schlussbestimmungen
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
-1
+<sup>1</sup> Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^2]
 
-§ 46
+KB 21.09.1996
 
-Aufhebung und Änderung bisherigen Rechts
+# Änderungstabelle - Nach Beschluss
 
-Das Gesetz über die Hospitalisierung seelisch kranker Personen vom 21. Dezember 1961 wird aufgehoben.
-2
-Das Gesetz über die Verwaltungsrechtspflege vom 14. Juni 1928 46) wird wie folgt geändert: 47)
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.09.1996 | 01.05.1997 | Erlass | Erstfassung | KB 21.09.1996 |
+| 25.03.1997 | *keine Angabe* | Erlasstitel | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 1 Abs. 3 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 3 Abs. 1 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 3 Abs. 2 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 4 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 7 | totalrevidiert | - |
+| 12.09.2012 | 01.01.2013 | § 8 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 9 Abs. 2 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 10 | totalrevidiert | - |
+| 12.09.2012 | 01.01.2013 | § 13 Abs. 3 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 14 Abs. 2 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 19 Abs. 2 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 21 Abs. 1 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 22 Abs. 1 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 22 Abs. 3 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 22 Abs. 5 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 23 Abs. 4 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 25 Abs. 1 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 25 Abs. 2 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 25 Abs. 3 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 28 Abs. 1 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 28 Abs. 2 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 31 Abs. 2 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 31 Abs. 3 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 32 Abs. 2 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 32 Abs. 3 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 33 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 34 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 35 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 36 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 37 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 38 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 39 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 40 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 41 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 42 | aufgehoben | - |
+| 12.09.2012 | 01.01.2013 | § 44 | totalrevidiert | - |
+| 03.06.2015 | 01.07.2016 | § 22 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 25 Abs. 4 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 27 Abs. 4 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 29 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 30 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 30 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 32 Abs. 1 | geändert | KB 06.06.2015 |
+| 18.09.2019 | 01.01.2021 | § 6 Abs. 1 | geändert | KB 19.10.2019 |
+| 18.09.2019 | 01.01.2021 | § 6 Abs. 2 | aufgehoben | KB 19.10.2019 |
 
-§ 47
+# Änderungstabelle - Nach Artikel
 
-Übergangsbestimmungen
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.09.1996 | 01.05.1997 | Erstfassung | KB 21.09.1996 |
+| Erlasstitel | 25.03.1997 | *keine Angabe* | geändert | - |
+| § 1 Abs. 3 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 3 Abs. 1 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 3 Abs. 2 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 4 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 6 Abs. 1 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 6 Abs. 1 | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
+| § 6 Abs. 2 | 18.09.2019 | 01.01.2021 | aufgehoben | KB 19.10.2019 |
+| § 7 | 12.09.2012 | 01.01.2013 | totalrevidiert | - |
+| § 8 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 9 Abs. 2 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 10 | 12.09.2012 | 01.01.2013 | totalrevidiert | - |
+| § 13 Abs. 3 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 14 Abs. 2 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 19 Abs. 2 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 21 Abs. 1 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 22 Abs. 1 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 22 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 22 Abs. 3 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 22 Abs. 5 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 23 Abs. 4 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 25 Abs. 1 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 25 Abs. 2 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 25 Abs. 3 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 25 Abs. 4 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 27 Abs. 4 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 28 Abs. 1 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 28 Abs. 2 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 29 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 30 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 30 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 31 Abs. 2 | 12.09.2012 | 01.01.2013 | geändert | - |
+| § 31 Abs. 3 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 32 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 32 Abs. 2 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 32 Abs. 3 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 33 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 34 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 35 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 36 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 37 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 38 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 39 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 40 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 41 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 42 | 12.09.2012 | 01.01.2013 | aufgehoben | - |
+| § 44 | 12.09.2012 | 01.01.2013 | totalrevidiert | - |
 
-Verfahren, welche bei Eintritt der Wirksamkeit dieses Gesetzes bei der Psychiatrischen Kommission
-hängig sind, werden nach neuem Recht weitergeführt.
-1
-
-39)
-40)
-41)
-42)
-43)
-44)
-45)
-46)
-47)
-
-§ 37 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 38 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 39 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 40 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 41 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 42 aufgehoben durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400;
-Geschäftsnr. 11.0811).
-§ 44 geändert durch § 27 Abs. 2 lit. k des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Ge schäftsnr. 11.0811).
-SG 270.100.
-§ 46 Abs 2: Die Änderungen werden hier nicht abgedruckt.
-
-9
-
-323.100
-
-Psychiatriegesetz
-
-Rekurse gegen den Entscheid der Psychiatrischen Kommission, über die bei Eintritt der Wirksamkeit
-dieses Gesetzes nicht rechtskräftig entschieden ist, werden nach altem Recht beurteilt.
-2
-
-§ 48
-
-Schlussbestimmungen
-
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Der Regierungsrat bestimmt nach
-Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 48)
-1
-
-48)
-
-Wirksam seit 1. 5. 1997.
-
-10
+[^1]: SG 270.100.
+[^2]: Wirksam seit 1. 5. 1997.
