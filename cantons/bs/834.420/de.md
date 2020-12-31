@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/186383/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Pflegeheimliste: RRB
 
 Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den
 Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Januar 2020)
+Vom 12. Dezember 1995 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversi cherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im
 Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime für den Kanton BaselStadt gemäss Anhang.
@@ -49,9 +49,9 @@ Pflegeheimliste: RRB
 Zürcherstrasse 143
 4052 Basel
 
-83
+82
 
-75
+74
 
 8
 
@@ -93,11 +93,11 @@ Alterszentrum Alban-Breite
 
 Entlastungsplätze
 
-62
+60
 
 Suchtplätze
 
-72
+70
 
 Plätze für Schwerstpflegebedürftige
 
@@ -112,14 +112,14 @@ Adullam Pflegezentrum Riehen
 
 Plätze in Demenzabteilungen
 
-160
+150
 
 Plätze in psychogeriatrischen
 Pflegewohngruppen
 
 allgemeine Pflegeheimplätze
 
-200
+190
 
 psychogeriatrische Plätze
 
@@ -130,7 +130,7 @@ Mittlere Strasse 15
 
 Adresse
 
-Adullam Pflegezentrum Basel2)
+Adullam Pflegezentrum Basel 2)
 
 Pflegeheim
 1)
@@ -138,7 +138,7 @@ Pflegeheim
 Plätze in Pflegewohngruppen
 
 Anhang 1)
-Liste der Pflegeheime für den Kanton Basel-Stadt 2020
+Liste der Pflegeheime für den Kanton Basel-Stadt 2021
 
 15
 
@@ -148,7 +148,7 @@ Liste der Pflegeheime für den Kanton Basel-Stadt 2020
 
 2
 
-Anhang in der Fassung des RRB vom 17. 12. 2019 (in Kraft seit 1. 1. 2020).
+Anhang in der Fassung des RRB vom 12. 1. 2021 (in Kraft seit 1. 1. 2021; publiziert am 16. 1. 2021).
 Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
 
 1
@@ -189,7 +189,7 @@ Rudolfstrasse 43
 85
 
 Bürgerspital Basel
-Alterszentrum zum Lamm3
+Alterszentrum zum Lamm 3)
 
 Rebgasse 16
 4058 Basel
@@ -224,7 +224,7 @@ Plätze Total
 Adresse
 
 Pflegeheim
-3
+3)
 
 Bürgerspital Basel
 Alterszentrum am Bruderholz
@@ -275,7 +275,7 @@ Riehen
 Schützengasse 51
 4125 Riehen
 
-12
+10
 
 60
 
@@ -331,7 +331,7 @@ Pflegeheimliste: RRB
 
 2
 
-12
+10
 
 3
 
@@ -373,9 +373,9 @@ Alterspflegeheim Humanitas
 Rauracherstrasse 111
 4125 Riehen
 
-111
+115
 
-107
+111
 
 4
 
@@ -510,9 +510,9 @@ Pflegeheimliste: RRB
 
 5
 
-81
+97
 
-79
+94
 
 Pflegeheim St. Chrischona
 
@@ -556,6 +556,8 @@ Plätze für Schwerstpflegebedürftige
 
 56
 
+23
+
 Psychiatrie
 
 56
@@ -573,7 +575,7 @@ Senevita Erlenmatt
 psychogeriatrische Plätze
 
 allgemeine Pflegeheimplätze
-87
+85
 
 Plätze in Pflegewohngruppen
 
@@ -593,9 +595,9 @@ Anhang 834.420
 
 Pflegeheimliste: RRB
 
-23
-
 2
+
+3
 
 10
 
@@ -641,7 +643,7 @@ Plätze für Schwerstpflegebedürftige
 
 Psychiatrie
 
-70
+58
 
 Plätze in Demenzabteilungen
 
@@ -675,8 +677,6 @@ Suchtplätze
 Anhang 834.420
 
 Pflegeheimliste: RRB
-
-12
 
 24
 
@@ -718,11 +718,11 @@ Alterszentrum Zum Wasserturm
 Giornicostrasse 144
 4059 Basel
 
-47
+45
 
-47
+45
 
-3103
+3094
 
 2375
 
@@ -767,11 +767,11 @@ Pflegeheimliste: RRB
 
 9
 
-179
+167
 
-200
+193
 
-20
+27
 
 164
 
@@ -781,8 +781,8 @@ Pflegeheimliste: RRB
 
 24
 
-8
+10
 
-105
+106
 
 8
