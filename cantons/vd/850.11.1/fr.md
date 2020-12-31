@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.11.1"
 title: "RÈGLEMENT d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/011ddb66-146e-43aa-8dfd-40671e3a5fe0/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0f0aa85f-4a35-4664-916f-404f14e4ec3c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18372"
 format: "portal-html"
 ---
@@ -29,17 +29,17 @@ arrête
 
 ###### Art. 1 Autorités compétentes (Art. 4 loi)
 
-<sup>1</sup> La loi d'aide aux personnes recourant à l'action médico-sociale (ci-après : la loi)[^1] est appliquée par le Département de la santé et de l'action sociale (ci-après : le département), par son Service des assurances sociales et de l'hébergement (ci-après : le SASH), conformément aux dispositions qui suivent.
+<sup>1</sup> La loi d'aide aux personnes recourant à l'action médico-sociale (ci-après : la loi)[^1] est appliquée par le Département de la santé et de l'action sociale (ci-après : le département)[^2], par son Service des assurances sociales et de l'hébergement (ci-après : le SASH)[^2], conformément aux dispositions qui suivent.
 
-<sup>2</sup> Elle est également appliquée par le Service de prévoyance et d'aide sociales (ci-après : le SPAS) pour les prestations d'accueil temporaire et les logements protégés en faveur des personnes handicapées.
+<sup>2</sup> Elle est également appliquée par le Service de prévoyance et d'aide sociales (ci-après : le SPAS)[^2] pour les prestations d'accueil temporaire et les logements protégés en faveur des personnes handicapées.
 
-<sup>3</sup> En collaboration étroite avec le SPAS et le Service de la santé publique (ci-après : le SSP), le SASH veille notamment :
+<sup>3</sup> En collaboration étroite avec le SPAS et le Service de la santé publique (ci-après : le SSP)[^2], le SASH veille notamment :
 
 - a. à la cohérence des objectifs et la complémentarité des prestations;
 - b. à la promotion de l'égalité de traitement entre les usagers handicapés ou âgés dans le domaine de l'aide au maintien à domicile;
 - c. à l'adaptation des prestations à l'évolution des besoins.
 
-###### Art. 2 Conventions tarifaires (Art. 5 loi)[^2]
+###### Art. 2 Conventions tarifaires (Art. 5 loi)[^3]
 
 <sup>1</sup> Les conventions tarifaires définissent notamment :
 
@@ -50,7 +50,7 @@ arrête
 - e. les éléments constitutifs du contrôle et de la surveillance;
 - f. les modalités de facturation et de remboursement.
 
-###### Art. 3 Objet et exercice du contrôle (Art. 7 loi)[^3]
+###### Art. 3 Objet et exercice du contrôle (Art. 7 loi)[^4]
 
 <sup>1</sup> Le SASH contrôle que les aides individuelles octroyées aux bénéficiaires des régimes sociaux, notamment les prestations complémentaires à l'AVS/AI (ci-après : PC AVS/AI) et les aides individuelles versées au titre de la loi[^1] , soient bien affectées à leurs destinations, soit en cas de maintien à domicile, en Centre d'accueil temporaire (ci-après : CAT), en logements protégés ou supervisés, lors de courts séjours ou d'hébergement.
 
@@ -60,7 +60,7 @@ arrête
 
 <sup>4</sup> Il peut contrôler la gestion des biens propres et des montants pour dépenses personnelles des résidents, lorsqu'elle est effectuée par les établissements. Il peut procéder à des contrôles ponctuels et plus approfondis auprès des établissements, ou mandater des organismes compétents.
 
-###### Art. 4 Objet et exercice de la surveillance (Art. 7 loi)[^4]
+###### Art. 4 Objet et exercice de la surveillance (Art. 7 loi)[^5]
 
 <sup>1</sup> La surveillance des EMS, des HNM, des PPS et des CAT est exercée par la Coordination interservices des visites en EMS (ci-après : CIVEMS), en collaboration avec le SSP.
 
@@ -80,12 +80,12 @@ arrête
 
 <sup>1</sup> Constituent des prestations d'aide au maintien à domicile :
 
-- a. les prestations fournies par les organisations de soins à domiciles autorisées au sens de la législation fixant les conditions d'exploitation des organisations de soins à domicile[^5] (ci-après : OSAD);
+- a. les prestations fournies par les organisations de soins à domiciles autorisées au sens de la législation fixant les conditions d'exploitation des organisations de soins à domicile (ci-après : OSAD)[^6];
 - b. les prestations au sens de l'article 10, alinéa 2, lettres b) à d) et 20, alinéa 1 de la loi[^1] , définies ci-dessous. Elles peuvent être précisées par des directives édictées par le SASH.
 
-###### Art. 5a Modalités de calcul[^6]
+###### Art. 5a Modalités de calcul[^7]
 
-<sup>1</sup> Le calcul du revenu déterminant pour l'octroi de la prestation s'effectue selon les principes établis par la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[^7] et par le règlement d'application y relatif (ci-après : RLHPS)[^8] .
+<sup>1</sup> Le calcul du revenu déterminant pour l'octroi de la prestation s'effectue selon les principes établis par la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[^8] et par le règlement d'application y relatif (ci-après : RLHPS)[^9] .
 
 <sup>2</sup> En présence d'une situation financière réelle s'écartant de 20 % de la dernière décision de taxation définitive disponible ou des déclarations précédentes du requérant et/ou en présence d'éléments personnels ou financiers (séparation, divorce notamment) qui sont intervenus depuis la même décision de taxation ou les mêmes déclarations, l'AVASAD se fonde sur cette situation et calcule le revenu déterminant sur la base des pièces justificatives, conformément à l'article 6 du RLHPS.
 
@@ -95,9 +95,9 @@ arrête
 
 <sup>1</sup> Les prestations d'aide et de soutien à domicile concernent en particulier l'aide au ménage.
 
-<sup>2</sup> Elles peuvent, aux conditions de la législation sur les PC AVS/AI[^9] , être offertes par du personnel privé.
+<sup>2</sup> Elles peuvent, aux conditions de la législation sur les PC AVS/AI[^10] , être offertes par du personnel privé.
 
-###### Art. 7 L'accompagnement[^10]
+###### Art. 7 L'accompagnement[^11]
 
 <sup>1</sup> L'accompagnement est destiné aux personnes souffrant d'une déficience intellectuelle, qui s'installent dans un appartement, ainsi qu'aux personnes souffrant d'une lésion cérébrale de retour à domicile. Il consiste en un soutien et une stimulation adéquate pour la gestion des activités de la vie quotidienne et sociale, pour permettre aux personnes de vivre à domicile ou dans une communauté d'habitation sans encadrement.
 
@@ -114,26 +114,26 @@ arrête
 - a. les prestations fournies par les bureaux régionaux de coordination, dont la gestion des procédures d'évaluation des clients et l'attribution des fournisseurs de transports de la région;
 - b. les prestations des fournisseurs, au bénéfice d'une convention ou d'un accord de collaboration avec le SASH.
 
-###### Art. 10 L'information et le conseil social[^11]
+###### Art. 10 L'information et le conseil social[^12]
 
 <sup>1</sup> Les prestations d'information et de conseil social en faveur des personnes âgées, handicapées ou souffrant de troubles psychiques sont offertes par les services sociaux privés reconnus. Sont réservées les prestations offertes par les centres médico-sociaux (ci-après : CMS) à leurs propres clients.
 
-###### Art. 11 Les mesures favorisant l'intégration sociale et l'entraide[^12]
+###### Art. 11 Les mesures favorisant l'intégration sociale et l'entraide[^13]
 
 <sup>1</sup> Ces mesures peuvent comprendre :
 
 - a. les prestations d'animation en faveur des personnes âgées ou handicapées ou souffrant de troubles psychiques et celles visant la promotion de la vie associative ;
 - b. l'organisation et les procédures mises en place pour promouvoir le recrutement, ainsi que l'encadrement et la formation des bénévoles.
 
-###### Art. 12 Le conseil spécialisé[^13]
+###### Art. 12 Le conseil spécialisé[^14]
 
 <sup>1</sup> Le conseil spécialisé est fourni aux personnes handicapées ou souffrant de troubles psychiques qui emploient directement du personnel privé leur permettant de vivre à domicile. Il veille à promouvoir le respect des obligations légales en matière de droit du travail et à orienter le bénéficiaire en matière financière.
 
 ###### Art. 13 Prestations d'auxiliaires de vie
 
-<sup>1</sup> Les prestations d'auxiliaire de vie au sens de l'article 10, alinéa 2, lettre d) de la loi[^1] , seront déterminées à l'échéance du projet pilote "budget d'assistance" défini dans l'ordonnance fédérale du 10 juin 2005 en matière d'assurance-invalidité[^14] , et après décision des instances fédérales compétentes sur la base des résultats.
+<sup>1</sup> Les prestations d'auxiliaire de vie au sens de l'article 10, alinéa 2, lettre d) de la loi[^1] , seront déterminées à l'échéance du projet pilote "budget d'assistance" défini dans l'ordonnance fédérale du 10 juin 2005 en matière d'assurance-invalidité[^15] , et après décision des instances fédérales compétentes sur la base des résultats.
 
-###### Art. 14 Aide individuelle pour cas de rigueur (Art. 11 loi)[^15]
+###### Art. 14 Aide individuelle pour cas de rigueur (Art. 11 loi)[^16]
 
 <sup>1</sup> L'aide individuelle est subsidiaire aux assurances sociales et aux aides fédérales et cantonales en vigueur.
 
@@ -153,16 +153,16 @@ arrête
 
 - a. en principe, vivre en ménage commun;
 - b. le bénéficiaire du soutien doit disposer d'une allocation pour impotent de l'AVS/AI;
-- c. les ressources du ménage doivent être égales ou inférieures aux limites de revenu et de fortune fixées par la législation sur les PC AVS/AI;
+- c. les ressources du ménage doivent être égales ou inférieures aux limites de revenu et de fortune fixées par la législation sur les PC AVS/AI[^10];
 - d. fournir une attestation d'un centre médico-social ou d'un organisme reconnu. Cette attestation évalue la situation financière et détermine les prestations et le volume d'heures fournies par le parent ou le proche ainsi que par les services officiels d'aide au maintien à domicile.
 
 <sup>4</sup> L'aide s'élève à un montant mensuel maximum de Fr. 550.- en cas d'allocation pour impotent de l'AVS/AI grave.
 
 <sup>5</sup> La demande d'aide, munie des pièces nécessaires, est remise au SASH par les organismes reconnus.
 
-### Section II Centre d'accueil temporaire[^16]
+### Section II Centre d'accueil temporaire[^17]
 
-###### Art. 16 Prestations des CAT (Art. 14 loi)[^17]
+###### Art. 16 Prestations des CAT (Art. 14 loi)[^18]
 
 <sup>1</sup> Les prestations dispensées en CAT sont de nature ambulatoire et ne s'apparentent pas à un hébergement.
 
@@ -172,7 +172,7 @@ arrête
 
 <sup>3</sup> La liste des CAT fait l'objet d'une directive édictée par le SASH, d'entente avec le SSP.
 
-###### Art. 17 Modalités de financement (Art. 15 loi)[^18]
+###### Art. 17 Modalités de financement (Art. 15 loi)[^19]
 
 <sup>1</sup> Les prestations dispensées en CAT sont financées par un subventionnement cantonal ainsi que par les personnes accueillies, sous réserve de l'alinéa 3.
 
@@ -182,15 +182,15 @@ arrête
 
 <sup>2ter</sup> Le montant de la participation financière de l'Etat pour les prestations socio-hôtelières est défini dans la Convention relative aux tarifs mis à la charge des résidents et des régimes sociaux, lors d'hébergement dans les établissements médico-sociaux et les divisions pour malades chroniques des hôpitaux et des centres de traitement et de réadaptation, reconnus d'intérêt public (ci-après : convention socio-hôtelière), ou, à défaut, par le Conseil d'Etat.
 
-<sup>3</sup> La participation financière des personnes bénéficiaires des PC AVS/AI, du revenu d'insertion au sens de la législation sur l'action sociale vaudoise, ainsi que la participation financière de ces régimes sociaux et les modalités de la participation financière par le SASH, font l'objet d'une convention entre l'Etat - le département- et les établissements ou les organisations qui les représentent. A défaut, le Conseil d'Etat fixe ces participations par voie d'arrêté.
+<sup>3</sup> La participation financière des personnes bénéficiaires des PC AVS/AI, du revenu d'insertion au sens de la législation sur l'action sociale vaudoise[^20], ainsi que la participation financière de ces régimes sociaux et les modalités de la participation financière par le SASH, font l'objet d'une convention entre l'Etat - le département- et les établissements ou les organisations qui les représentent. A défaut, le Conseil d'Etat fixe ces participations par voie d'arrêté.
 
-### Section III Logement protégé et supervisé[^19]
+### Section III Logement protégé et supervisé[^21]
 
-###### Art. 18 Bénéficiaires de logements protégés (Art. 16 loi)[^20]
+###### Art. 18 Bénéficiaires de logements protégés (Art. 16 loi)[^22]
 
 <sup>1</sup> Le logement protégé est en principe réservé aux personnes dépendantes, qui le nécessitent, sur la base d'une évaluation de leur situation par une commission d'attribution et de suivi des locataires composée des partenaires concernés de la région, parmi lesquels le Bureau régional d'information et d'orientation (ci-après : BRIO) ou le CMS.
 
-###### Art. 19 Prestations spécifiques au logement protégé (Art. 16 loi)[^21]
+###### Art. 19 Prestations spécifiques au logement protégé (Art. 16 loi)[^23]
 
 <sup>1</sup> Les prestations spécifiques au logement protégé sont la mise à disposition d'un encadrement sécuritaire ou socio-éducatif de proximité, de locaux communautaires, l'accompagnement social et l'animation, ainsi que les prestations courantes à domicile (aide au ménage, repas).
 
@@ -198,7 +198,7 @@ arrête
 
 <sup>3</sup> Un contrat entre l'OSAD, le locataire et, le cas échéant, le bailleur, précise les modalités de fourniture des prestations ainsi que les droits et les devoirs des parties.
 
-###### Art. 19a Bénéficiaires et responsables de logements supervisés[^22]
+###### Art. 19a Bénéficiaires et responsables de logements supervisés[^24]
 
 <sup>1</sup> Le logement supervisé est en principe réservé aux personnes souffrant de troubles psychiques qui le nécessitent.
 
@@ -206,27 +206,27 @@ arrête
 
 <sup>3</sup> Le bail d'un logement supervisé est conclu par le bénéficiaire et l'EPSM.
 
-###### Art. 19b Prestations spécifiques au logement supervisé[^23]
+###### Art. 19b Prestations spécifiques au logement supervisé[^25]
 
 <sup>1</sup> Les prestations spécifiques au logement supervisé sont notamment la mise à disposition d'un accompagnement et d'un soutien socio-éducatif ainsi que les prestations courantes à domicile (aide au ménage, repas).
 
 <sup>2</sup> En plus des EPSM signataires de la convention PSE, une OSAD peut dispenser une partie de l'aide et des soins fournis aux bénéficiaires.
 
-###### Art. 20 L'encadrement socio-éducatif[^24]
+###### Art. 20 L'encadrement socio-éducatif[^26]
 
 <sup>1</sup> Les prestations socio-éducatives ont pour but d'assurer l'accompagnement de personnes souffrant d'un handicap mental ou de troubles psychiques pour effectuer les actes nécessaires à leur réhabilitation sociale à domicile par du personnel formé à ce mode de prise en charge.
 
-###### Art. 21 L'encadrement sécuritaire[^25]
+###### Art. 21 L'encadrement sécuritaire[^27]
 
 <sup>1</sup> Les prestations d'encadrement sécuritaire consistent principalement en un équipement adéquat et une surveillance régulière assurée par une personne de référence, responsable de mobiliser le service compétent en cas de besoin.
 
-###### Art. 22 Aide individuelle (Art. 17 loi)[^26]
+###### Art. 22 Aide individuelle (Art. 17 loi)[^28]
 
 <sup>1</sup> L'octroi de l'aide individuelle par les PC AVS/AI ou au titre de la loi[^1] , s'effectue sur la base d'une convention dans laquelle sont précisées les tarifs des prestations reconnues au sens des articles 19 et suivants.
 
 ### Section IV Court séjour
 
-###### Art. 23 Champ d'application (Art. 18 loi)[^27]
+###### Art. 23 Champ d'application (Art. 18 loi)[^29]
 
 <sup>1</sup> Le court séjour doit être prescrit par un certificat médical. Il est effectué uniquement dans les EMS reconnus d'intérêt public et dans les divisions pour malades chroniques des hôpitaux (divisions C).
 
@@ -242,13 +242,13 @@ arrête
 
 <sup>2</sup> Les personnes ne répondant pas aux conditions de l'article 23 et qui effectuent un séjour dans un établissement se voient facturer le tarif long séjour.
 
-###### Art. 25 Modalités d'application (Art. 18 loi)[^28]
+###### Art. 25 Modalités d'application (Art. 18 loi)[^30]
 
 <sup>1</sup> La durée du court séjour, qu'il soit effectué en une ou plusieurs fois, est en principe limitée à 30 jours par an ou, dans les EPSM, à 60 jours par an. Le SASH est compétent pour statuer sur les demandes de prolongation.
 
 <sup>2</sup> Le court séjour doit aboutir au retour à domicile de la personne. Lorsqu'un retour à domicile n'est pas réalisé et qu'un hébergement de longue durée est décidé, le séjour de la personne est considéré comme long séjour, rétroactivement au premier jour du séjour.
 
-###### Art. 26 Financement du court séjour (Art. 19 loi)[^29]
+###### Art. 26 Financement du court séjour (Art. 19 loi)[^31]
 
 <sup>1</sup> Pour favoriser le maintien à domicile des personnes et encourager les établissements à mettre à disposition des lits de court séjour, l'Etat contribue à son financement.
 
@@ -266,9 +266,9 @@ arrête
 
 <sup>5</sup> Le BRIO ou l'organisme d'orientation reconnu par l'Etat et l'établissement informent clairement la personne en court séjour, ou son répondant, des modalités de facturation du court séjour, en particulier sur la disposition de l'article 25, alinéa 2.
 
-## Chapitre II Subvention aux organismes favorisant l'aide et le maintien à domicile et aux établissements médico-sociaux pour les prestations de maintien à domicile[^30]
+## Chapitre II Subvention aux organismes favorisant l'aide et le maintien à domicile et aux établissements médico-sociaux pour les prestations de maintien à domicile[^32]
 
-###### Art. 27 Conditions (Art. 20 loi)[^31]
+###### Art. 27 Conditions (Art. 20 loi)[^33]
 
 <sup>1</sup> Tout organisme fournissant des prestations reconnues au sens de l'article 10 de la loi[^1] et au bénéfice d'une subvention cantonale, doit passer une convention avec l'Etat qui définit clairement :
 
@@ -285,11 +285,11 @@ arrête
 
 <sup>2</sup> Les sanctions en cas de non-respect des obligations incombant aux bénéficiaires de la subvention, figurent aux articles 36, 39 et 40 de la loi.
 
-# Titre III Hébergement en établissement médico-social, en home non médicalisé et en pension psycho-sociale[^32]
+# Titre III Hébergement en établissement médico-social, en home non médicalisé et en pension psycho-sociale[^34]
 
 ## Chapitre I Dispositions générales
 
-###### Art. 28 Autorisation d'exploiter un home non médicalisé et une pension psycho-sociale (Art.23 loi)[^33]
+###### Art. 28 Autorisation d'exploiter un home non médicalisé et une pension psycho-sociale (Art.23 loi)[^35]
 
 <sup>1</sup> Conformément à l'article 23 de la loi[^1] , l'autorisation d'exploiter délivrée par le département, par le SASH, tient compte du genre de résidents, du nombre maximum de lits exploitables, des mesures de sécurité à respecter ainsi que de l'équipement.
 
@@ -301,7 +301,7 @@ arrête
 
 <sup>5</sup> L'octroi de l'autorisation d'exploiter est soumise à des émoluments fixés conformément au règlement fixant les émoluments en matière administrative.
 
-###### Art. 28a Conditions minimales de travail (art. 23 loi)[^34]
+###### Art. 28a Conditions minimales de travail (art. 23 loi)[^36]
 
 <sup>1</sup> Le HNM et la PPS appliquent à leur personnel les dispositions de la convention collective de travail du secteur sanitaire parapublic vaudois (ci-après : CCT-San) ou de la convention collective de travail dans le secteur social parapublic vaudois (ci-après : CCT-Sociale), liées à la rémunération (chiffre 3 CCT-San et CCT-Sociale), ainsi qu'à la formation continue et au développement des compétences (chiffre 5 CCT-San et CCT-Sociale).
 
@@ -311,13 +311,13 @@ arrête
 
 ## Chapitre II Prestations
 
-###### Art. 29 Prestations socio-hôtelières (Art. 26 loi)[^35]
+###### Art. 29 Prestations socio-hôtelières (Art. 26 loi)[^37]
 
 <sup>1</sup> Les prestations socio-hôtelières fournies par les EMS, les HNM et les PPS doivent répondre aux besoins physiques, psychiques et sociaux du résident. Elles sont comprises dans un standard socio-hôtelier qui concerne les secteurs d'activité des établissements relatifs à l'administration et aux frais généraux, à la buanderie, à la cuisine, au service et à l'intendance, aux services techniques ainsi qu'à l'animation.
 
 <sup>2</sup> Le standard socio-hôtelier des EMS est distinct de celui des HNM et des PPS ; il constitue la base du tarif journalier. A cet effet, le SASH édicte une directive qui distingue les prestations comprises dans le standard socio-hôtelier et celles qui en sont exclues.
 
-###### Art. 29a Prestations socio-éducatives (Art. 26a loi)[^36]
+###### Art. 29a Prestations socio-éducatives (Art. 26a loi)[^38]
 
 <sup>1</sup> Les prestations socio-éducatives fournies par les EPSM de même que celles fournies par les PPS doivent répondre aux besoins psychiques et sociaux du résident. Il s'agit de mesures d'accompagnement en vue de maintenir ou de retrouver une autonomie, une vie sociale ou professionnelle, et formalisées dans un standard édicté par le département.
 
@@ -332,7 +332,7 @@ arrête
 
 <sup>4</sup> Le standard socio-éducatif des EPSM est distinct de celui des PPS.
 
-###### Art. 30 Appui social (Art. 27 loi)[^37]
+###### Art. 30 Appui social (Art. 27 loi)[^39]
 
 <sup>1</sup> Au sens de l'article 27 de la loi[^1] , le SASH est en particulier compétent pour :
 
@@ -346,21 +346,21 @@ arrête
 
 ### Section I Tarifs journaliers
 
-###### Art. 31 Tarifs journaliers en EMS (Art. 5 loi)[^38]
+###### Art. 31 Tarifs journaliers en EMS (Art. 5 loi)[^40]
 
-<sup>1</sup> Les tarifs journaliers des prestations socio-hôtelières fournies par les EMS sont fixés dans le cadre de la convention socio-hôtelière, passée entre le département et les associations représentant les établissements[^39] .
+<sup>1</sup> Les tarifs journaliers des prestations socio-hôtelières fournies par les EMS sont fixés dans le cadre de la convention socio-hôtelière, passée entre le département et les associations représentant les établissements[^41] .
 
 <sup>2</sup> Dans les EMS non partie à la convention socio-hôtelière, les tarifs journaliers sont fixés par convention entre ceux-ci et le département, par l'intermédiaire du SASH, selon des règles identiques à celles appliquées dans le cadre de la convention socio-hôtelière.
 
 <sup>3</sup> Les tarifs journaliers des prestations socio-éducatives fournies par les EPSM sont fixés dans le cadre d'une convention passée entre le département et les associations représentant les établissements.
 
-###### Art. 32 Tarifs journaliers en HNM et en PPS[^40]
+###### Art. 32 Tarifs journaliers en HNM et en PPS[^42]
 
 <sup>1</sup> Les tarifs journaliers des prestations socio-hôtelières fournies par les HNM et les PPS ainsi que les tarifs journaliers des prestations socio-éducatives fournies par les PPS sont fixés par convention entre ceux-ci, ou leur association faîtière, et le département, par l'intermédiaire du SASH. Ces tarifs comprennent les coûts d'investissement et d'exploitation et sont calculés selon des règles analogues à celles appliquées dans le cadre de la convention socio-hôtelière.
 
 ###### Art. 33 Absence de conventions
 
-<sup>1</sup> Lorsque les conventions au sens des articles 31 et 32 ne peuvent être conclues, les tarifs journaliers sont fixés par le Conseil d'Etat par voie d'arrêté[^39] .
+<sup>1</sup> Lorsque les conventions au sens des articles 31 et 32 ne peuvent être conclues, les tarifs journaliers sont fixés par le Conseil d'Etat par voie d'arrêté[^41] .
 
 ### Section II Aide financière individuelle
 
@@ -368,7 +368,7 @@ arrête
 
 <sup>1</sup> Les montants des aides individuelles sont calculés sur la base des prix journaliers des établissements mentionnés aux articles 31 à 33. Le SASH publie la liste des tarifs journaliers des établissements.
 
-###### Art. 35 Montant affecté aux dépenses personnelles[^41]
+###### Art. 35 Montant affecté aux dépenses personnelles[^43]
 
 <sup>1</sup> Conformément à l'article 5 de la loi[^1] , un montant mensuel de CHF 275.- par personne est pris en compte dans le calcul du revenu déterminant des bénéficiaires séjournant dans un EMS (hors EPSM) ou un HNM, afin de leur permettre de faire face à leurs dépenses personnelles.
 
@@ -378,13 +378,13 @@ arrête
 
 <sup>1</sup> Le revenu déterminant le droit à une aide individuelle est égal à la différence entre les charges et les ressources.
 
-<sup>2</sup> En règle générale, les ressources sont déterminées par analogie aux critères retenus par la législation sur les PC AVS ou AI[^9] . En particulier, lors de situation de couple hébergé ou dont un membre demeure à domicile, il est tenu compte de l'ensemble des ressources du couple; l'article 40 est réservé.
+<sup>2</sup> En règle générale, les ressources sont déterminées par analogie aux critères retenus par la législation sur les PC AVS ou AI[^10] . En particulier, lors de situation de couple hébergé ou dont un membre demeure à domicile, il est tenu compte de l'ensemble des ressources du couple; l'article 40 est réservé.
 
 <sup>3</sup> En principe, les charges sont déterminées selon leur montant réel.
 
 <sup>4</sup> Dans les cas dignes d'intérêt ou pour des motifs d'équité, le calcul du revenu déterminant tient compte d'éléments financiers et personnels réels qui peuvent s'écarter des critères des alinéas 2 et 3.
 
-###### Art. 37 Aide individuelle couvrant les frais d'hébergement[^42]
+###### Art. 37 Aide individuelle couvrant les frais d'hébergement[^44]
 
 <sup>1</sup> L'aide individuelle est versée dans le but de couvrir les frais d'hébergement, subsidiairement à toutes autres prestations des assurances sociales ou des régimes sociaux, au sens de l'article 6 de la loi[^1] .
 
@@ -392,15 +392,15 @@ arrête
 
 <sup>3</sup> N'ont pas droit à l'aide individuelle les requérants dont la fortune nette mobilière et immobilière, pour cette dernière selon son estimation vénale, est supérieure à :
 
-- a. CHF 37'500.- pour les personnes seules ;
-- b. CHF 60'000.- pour un couple ;
+- a. CHF 30'000.- pour les personnes seules;
+- b. CHF 50'000.- pour un couple;
 - c. CHF 15'000.- pour les orphelins et pour les enfants donnant droit à des rentes pour enfants de l'AVS ou de l'AI.
 
 ###### Art. 38 Affectation conforme
 
 <sup>1</sup> Les résidents ou leur représentant doivent affecter les prestations des assurances sociales et, en particulier des PC AVS/AI, au paiement de leurs frais d'hébergement.
 
-###### Art. 39 Aide individuelle sous forme de garantie particulière[^43]
+###### Art. 39 Aide individuelle sous forme de garantie particulière[^45]
 
 <sup>1</sup> Peuvent bénéficier d'une aide particulière, non comprise dans les frais journaliers de séjour, les personnes qui ne sont pas à même d'assumer les frais nécessaires à leur entretien personnel, à condition que leur montant pour dépenses personnelles au sens de l'article 35 soit insuffisant et que leur fortune nette soit inférieure à :
 
@@ -409,7 +409,7 @@ arrête
 
 <sup>2</sup> Dans le cadre de l'examen d'une demande de garantie particulière, le SASH peut contrôler l'affectation du montant pour dépenses personnelles, qu'il soit géré par l'établissement, le résident ou son représentant.
 
-###### Art. 39a Aide individuelle sous forme de garantie particulière pour les personnes séjournant en EPSM et en PPS[^44]
+###### Art. 39a Aide individuelle sous forme de garantie particulière pour les personnes séjournant en EPSM et en PPS[^46]
 
 <sup>1</sup> Pour les bénéficiaires séjournant en EPSM ou en PPS, la garantie particulière accordée conformément à l'article 39, est en outre conditionnée au fait que la prime d'assurance-maladie du requérant doit être égale ou inférieure à la prime de référence cantonale, fixée annuellement par le Conseil d'Etat.
 
@@ -423,21 +423,21 @@ arrête
 
 <sup>1</sup> En cas de requête par un couple au sens de l'article 30 de la loi[^1] , dont l'un des membres demeure à domicile, le calcul du revenu déterminant tient compte dans une mesure raisonnable et par des références comparatives, du niveau de vie antérieur ainsi que du lieu de domicile de ce dernier. L'article 37 est applicable.
 
-###### Art. 41 Dessaisissement (Art. 31 loi)[^45]
+###### Art. 41 Dessaisissement (art. 6c loi)[^47]
 
-<sup>1</sup> Le calcul du revenu déterminant prend en compte le montant de la fortune dessaisie conformément aux modalités de la législation sur les PC AVS/AI.
+<sup>1</sup> Le calcul du revenu déterminant prend en compte le montant de la fortune dessaisie conformément aux modalités de la législation sur les PC AVS/AI[^10].
 
 <sup>2</sup> L'aide individuelle peut être accordée à titre d'avance, pour autant que le remboursement soit garanti par reconnaissance de dette ou titre hypothécaire. Les documents doivent notamment indiquer le montant dû et le débiteur ; leur réalisation ne doit, en principe, pas excéder une année.
 
 <sup>3</sup> Dans les cas de rigueur, en tenant compte des principes de proportionnalité et d'égalité de traitement, une aide individuelle peut être accordée nonobstant l'absence de garantie au sens de l'alinéa 2. Cette aide est considérée comme avance et est remboursable par les héritiers du bénéficiaire pour autant qu'ils tirent profit de la succession.
 
-###### Art. 42 Avance en attente de prestations (Art. 32 loi)[^46]
+###### Art. 42 Avances en attente de prestations (art. 6a loi)[^48]
 
-<sup>1</sup> L'avance accordée au titre de l'article 32 de la loi[^1] ne peut excéder le montant mensuel de la prestation d'assurance sociale attendue.
+<sup>1</sup> L'avance accordée au titre de l'article 6a de la loi[^1] ne peut excéder le montant mensuel de la prestation d'assurance sociale attendue..
 
-###### Art. 43 Avance à des propriétaires d'avoirs non réalisables (Art. 33 loi)[^47]
+###### Art. 43 Avances à des propriétaires d'avoirs non réalisables (art. 6b loi)[^49]
 
-<sup>1</sup> Conformément à l'article 33 de la loi[^1] , l'aide individuelle à des personnes propriétaires de biens immobiliers n'est octroyée que lorsqu'une personne, membre d'un couple au sens de l'article 30 de la loi, demeure dans l'immeuble ou, pour les personnes seules, lorsqu'il y a réelle possibilité de retour dans l'immeuble.
+<sup>1</sup> Conformément à l'article 6b de la loi[^1], l'aide individuelle à des personnes propriétaires de biens immobiliers n'est octroyée que lorsqu'une personne, membre d'un couple au sens de l'article 30 de la loi, demeure dans l'immeuble ou, pour les personnes seules, lorsqu'il y a réelle possibilité de retour dans l'immeuble.
 
 <sup>2</sup> Cette aide, considérée comme une avance ne portant pas à intérêt, est remboursable dès la vente du bien mais au plus tard au décès du requérant ou au décès de la personne survivante demeurant dans l'immeuble.
 
@@ -469,7 +469,7 @@ arrête
 
 <sup>1</sup> Le SASH prend pour chaque requérant une décision fixant l'aide individuelle, payable par mensualités aux établissements.
 
-###### Art. 48 Notification de la décision[^48]
+###### Art. 48 Notification de la décision[^50]
 
 <sup>1</sup> La décision est communiquée au requérant ou à son représentant légal en l'informant que faute de réclamation écrite adressée dans les 30 jours au SASH, sa décision sera définitive. La décision est également communiquée à l'établissement dans lequel séjourne le requérant.
 
@@ -481,7 +481,7 @@ arrête
 
 # Titre IV Recours et dispositions finales
 
-###### Art. 50 …[^49]
+###### Art. 50 …[^51]
 
 ###### Art. 51 Abrogation
 
@@ -492,54 +492,54 @@ arrête
 <sup>1</sup> Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2006.
 
 [^1]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
-[^2]: Historique: Modif. 8 du 12.11.2025 (Modification Al. 1, a; entrée en vigueur au 01.11.2025; Introduction Art. 3, Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Introduction Art. 18, Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Introduction Art. 19, Al. 4-6; entrée en vigueur au 01.11.2025; Introduction Art. 22, Al. 2; entrée en vigueur au 01.11.2025)
-[^3]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 2; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. 1,2,3; entrée en vigueur au 01.01.2018) / Modif. 8 du 12.11.2025 (Modification Al. 1; entrée en vigueur au 01.11.2025; Introduction Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Introduction Art. 18, Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Introduction Art. 19, Al. 4-6; entrée en vigueur au 01.11.2025; Introduction Art. 22, Al. 2; entrée en vigueur au 01.11.2025)
-[^4]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1,3; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. 1,3; entrée en vigueur au 01.01.2018)
-[^5]: Voir règlement du 08.01.2001 fixant les conditions d'exploitation des organisations de soins à domicile (BLV 801.15.1)
-[^6]: Historique: Modif. 3 du 30.05.2012 (Introduction Art. 5a; entrée en vigueur au 01.01.2013)
-[^7]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-[^8]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
-[^9]: Voir RSV section 831.200, Préstations complémentaires à l'AVS/AI
-[^10]: Historique: Modif. 6 du 27.06.2018 (Introduction Al. 2; entrée en vigueur au 01.01.2018)
-[^11]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 8 du 12.11.2025 (Modification Al. 1, a; entrée en vigueur au 01.11.2025; Introduction Art. 3, Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Introduction Art. 18, Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Introduction Art. 19, Al. 4-6; entrée en vigueur au 01.11.2025; Introduction Art. 22, Al. 2; entrée en vigueur au 01.11.2025)
+[^4]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 2; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. 1,2,3; entrée en vigueur au 01.01.2018) / Modif. 8 du 12.11.2025 (Modification Al. 1; entrée en vigueur au 01.11.2025; Introduction Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Introduction Art. 18, Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Introduction Art. 19, Al. 4-6; entrée en vigueur au 01.11.2025; Introduction Art. 22, Al. 2; entrée en vigueur au 01.11.2025)
+[^5]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1,3; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. 1,3; entrée en vigueur au 01.01.2018)
+[^6]: Voir règlement du 08.01.2001 fixant les conditions d'exploitation des organisations de soins à domicile (BLV 801.15.1)
+[^7]: Historique: Modif. 3 du 30.05.2012 (Introduction Art. 5a; entrée en vigueur au 01.01.2013)
+[^8]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^9]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
+[^10]: Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
+[^11]: Historique: Modif. 6 du 27.06.2018 (Introduction Al. 2; entrée en vigueur au 01.01.2018)
 [^12]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
 [^13]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^14]: Ordonnance du 10.06.2005 sur le projet pilote «Budget d’assistance» (RS 831.203)
-[^15]: Historique: Modif. 1 du 16.12.2009 (Modification Al. 2-3; entrée en vigueur au 01.01.2010)
-[^16]: Historique: Modif. 6 du 27.06.2018 (Modification ; entrée en vigueur au 01.01.2018)
-[^17]: Historique: Modif. 6 du 27.06.2018 (Modification Al. t,1,3; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
-[^18]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011; Introduction Al. 2bis,ter; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. 1,2bis; entrée en vigueur au 01.01.2018)
-[^19]: Historique: Modif. 6 du 27.06.2018 (Modification ; entrée en vigueur au 01.01.2018) / Modif. 8 du 12.11.2025 (Modification ; entrée en vigueur au 01.11.2025)
-[^20]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. t,1; entrée en vigueur au 01.01.2018) / Modif. 8 du 12.11.2025 (Introduction Art. 3, Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Modification tArt; entrée en vigueur au 01.11.2025; Modification Al. 1; entrée en vigueur au 01.11.2025; Introduction Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Introduction Art. 19, Al. 4-6; entrée en vigueur au 01.11.2025; Introduction Art. 22, Al. 2; entrée en vigueur au 01.11.2025)
-[^21]: Historique: Modif. 6 du 27.06.2018 (Modification Al. t; entrée en vigueur au 01.01.2018) / Modif. 8 du 12.11.2025 (Introduction Art. 3, Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Introduction Art. 18, Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Modification tArt; entrée en vigueur au 01.11.2025; Modification Al. 1-3; entrée en vigueur au 01.11.2025; Introduction Al. 4-6; entrée en vigueur au 01.11.2025; Introduction Art. 22, Al. 2; entrée en vigueur au 01.11.2025)
-[^22]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 19a; entrée en vigueur au 01.01.2018)
-[^23]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 19b; entrée en vigueur au 01.01.2018)
-[^24]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^25]: Historique: Modif. 8 du 12.11.2025 (Introduction Art. 3, Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Introduction Art. 18, Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Introduction Art. 19, Al. 4-6; entrée en vigueur au 01.11.2025; Abrogation tArt; entrée en vigueur au 01.11.2025; Abrogation Al. 1; entrée en vigueur au 01.11.2025; Introduction Art. 22, Al. 2; entrée en vigueur au 01.11.2025)
-[^26]: Historique: Modif. 8 du 12.11.2025 (Introduction Art. 3, Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Introduction Art. 18, Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Introduction Art. 19, Al. 4-6; entrée en vigueur au 01.11.2025; Introduction Al. 2; entrée en vigueur au 01.11.2025)
-[^27]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1,2; entrée en vigueur au 01.01.2018)
-[^28]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^29]: Historique: Modif. 2 du 12.10.2011 (Modification Al. t,2-5; entrée en vigueur au 01.11.2011; Introduction Al. 2bis; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. 2,2bis,4,5; entrée en vigueur au 01.01.2018)
-[^30]: Historique: Modif. 2 du 12.10.2011 (Modification ; entrée en vigueur au 01.11.2011)
-[^31]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011)
-[^32]: Historique: Modif. 6 du 27.06.2018 (Modification ; entrée en vigueur au 01.01.2018)
-[^33]: Historique: Modif. 6 du 27.06.2018 (Modification Al. t,2,4; entrée en vigueur au 01.01.2018)
-[^34]: Historique: Modif. 5 du 08.06.2016 (Introduction Art. 28a; entrée en vigueur au 01.05.2016) / Modif. 6 du 27.06.2018 (Modification Al. 1-3; entrée en vigueur au 01.01.2018)
-[^35]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 3; entrée en vigueur au 01.01.2018)
-[^36]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 29a; entrée en vigueur au 01.01.2018)
-[^37]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1a; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^38]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. t,1,2; entrée en vigueur au 01.01.2018; Introduction Al. 3; entrée en vigueur au 01.01.2018)
-[^39]: Voir arrêté du 27.06.2018 fixant pour 2018 les tarifs socio-hôteliers mis à la charge des résidents et des régimes sociaux, lors d'hébergement dans les établissements médico-sociaux, les homes non médicalisés et les pensions psycho-sociales (RI 810.00.270618.1)
-[^40]: Historique: Modif. 6 du 27.06.2018 (Modification Al. t,1; entrée en vigueur au 01.01.2018)
-[^41]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2; entrée en vigueur au 01.01.2018)
-[^42]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 3; entrée en vigueur au 01.11.2011) / Modif. 7 du 16.12.2020 (Modification Al. 3, a-b; entrée en vigueur au 01.01.2021)
-[^43]: Historique: Modif. 9 du 18.11.2026 (Modification Al. 1, Tiret 1-2; entrée en vigueur au 01.01.2027; Modification Al. 2; entrée en vigueur au 01.01.2027; Introduction Al. 3; entrée en vigueur au 01.01.2027)
-[^44]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 39a; entrée en vigueur au 01.01.2018)
-[^45]: Historique: Modif. 4 du 07.05.2014 (Modification Art. 41; entrée en vigueur au 01.01.2014) / Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021)
-[^46]: Historique: Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^47]: Historique: Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^48]: Historique: Modif. 2 du 12.10.2011 (Modification Art. 48; entrée en vigueur au 01.11.2011)
-[^49]: Historique: Modif. 2 du 12.10.2011 (Abrogation Art. 50; entrée en vigueur au 01.11.2011)
-[^50]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^51]: Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
-[^52]: Voir l'organigramme de l'Etat de Vaud
+[^14]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^15]: Ordonnance du 10.06.2005 sur le projet pilote «Budget d’assistance» (RS 831.203)
+[^16]: Historique: Modif. 1 du 16.12.2009 (Modification Al. 2-3; entrée en vigueur au 01.01.2010)
+[^17]: Historique: Modif. 6 du 27.06.2018 (Modification ; entrée en vigueur au 01.01.2018)
+[^18]: Historique: Modif. 6 du 27.06.2018 (Modification Al. t,1,3; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
+[^19]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011; Introduction Al. 2bis,ter; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. 1,2bis; entrée en vigueur au 01.01.2018)
+[^20]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^21]: Historique: Modif. 6 du 27.06.2018 (Modification ; entrée en vigueur au 01.01.2018) / Modif. 8 du 12.11.2025 (Modification ; entrée en vigueur au 01.11.2025)
+[^22]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. t,1; entrée en vigueur au 01.01.2018) / Modif. 8 du 12.11.2025 (Introduction Art. 3, Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Modification tArt; entrée en vigueur au 01.11.2025; Modification Al. 1; entrée en vigueur au 01.11.2025; Introduction Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Introduction Art. 19, Al. 4-6; entrée en vigueur au 01.11.2025; Introduction Art. 22, Al. 2; entrée en vigueur au 01.11.2025)
+[^23]: Historique: Modif. 6 du 27.06.2018 (Modification Al. t; entrée en vigueur au 01.01.2018) / Modif. 8 du 12.11.2025 (Introduction Art. 3, Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Introduction Art. 18, Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Modification tArt; entrée en vigueur au 01.11.2025; Modification Al. 1-3; entrée en vigueur au 01.11.2025; Introduction Al. 4-6; entrée en vigueur au 01.11.2025; Introduction Art. 22, Al. 2; entrée en vigueur au 01.11.2025)
+[^24]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 19a; entrée en vigueur au 01.01.2018)
+[^25]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 19b; entrée en vigueur au 01.01.2018)
+[^26]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^27]: Historique: Modif. 8 du 12.11.2025 (Introduction Art. 3, Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Introduction Art. 18, Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Introduction Art. 19, Al. 4-6; entrée en vigueur au 01.11.2025; Abrogation tArt; entrée en vigueur au 01.11.2025; Abrogation Al. 1; entrée en vigueur au 01.11.2025; Introduction Art. 22, Al. 2; entrée en vigueur au 01.11.2025)
+[^28]: Historique: Modif. 8 du 12.11.2025 (Introduction Art. 3, Al. 5; entrée en vigueur au 01.11.2025; Introduction Art. 15a; entrée en vigueur au 01.07.2026; Introduction Art. 18, Al. 2; entrée en vigueur au 01.11.2025; Introduction Art. 18a; entrée en vigueur au 01.11.2025; Introduction Art. 18b; entrée en vigueur au 01.11.2025; Introduction Art. 18c; entrée en vigueur au 01.11.2025; Introduction Art. 19, Al. 4-6; entrée en vigueur au 01.11.2025; Introduction Al. 2; entrée en vigueur au 01.11.2025)
+[^29]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1,2; entrée en vigueur au 01.01.2018)
+[^30]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^31]: Historique: Modif. 2 du 12.10.2011 (Modification Al. t,2-5; entrée en vigueur au 01.11.2011; Introduction Al. 2bis; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. 2,2bis,4,5; entrée en vigueur au 01.01.2018)
+[^32]: Historique: Modif. 2 du 12.10.2011 (Modification ; entrée en vigueur au 01.11.2011)
+[^33]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011)
+[^34]: Historique: Modif. 6 du 27.06.2018 (Modification ; entrée en vigueur au 01.01.2018)
+[^35]: Historique: Modif. 6 du 27.06.2018 (Modification Al. t,2,4; entrée en vigueur au 01.01.2018)
+[^36]: Historique: Modif. 5 du 08.06.2016 (Introduction Art. 28a; entrée en vigueur au 01.05.2016) / Modif. 6 du 27.06.2018 (Modification Al. 1-3; entrée en vigueur au 01.01.2018)
+[^37]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 3; entrée en vigueur au 01.01.2018)
+[^38]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 29a; entrée en vigueur au 01.01.2018)
+[^39]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1a; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^40]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Modification Al. t,1,2; entrée en vigueur au 01.01.2018; Introduction Al. 3; entrée en vigueur au 01.01.2018)
+[^41]: Voir arrêté du 27.06.2018 fixant pour 2018 les tarifs socio-hôteliers mis à la charge des résidents et des régimes sociaux, lors d'hébergement dans les établissements médico-sociaux, les homes non médicalisés et les pensions psycho-sociales (RI 810.00.270618.1)
+[^42]: Historique: Modif. 6 du 27.06.2018 (Modification Al. t,1; entrée en vigueur au 01.01.2018)
+[^43]: Historique: Modif. 6 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2; entrée en vigueur au 01.01.2018)
+[^44]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 3; entrée en vigueur au 01.11.2011) / Modif. 7 du 16.12.2020 (Modification Al. 3, a-b; entrée en vigueur au 01.01.2021)
+[^45]: Historique: Modif. 9 du 18.11.2026 (Modification Al. 1, Tiret 1-2; entrée en vigueur au 01.01.2027; Modification Al. 2; entrée en vigueur au 01.01.2027; Introduction Al. 3; entrée en vigueur au 01.01.2027)
+[^46]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 39a; entrée en vigueur au 01.01.2018)
+[^47]: Historique: Modif. 4 du 07.05.2014 (Modification Art. 41; entrée en vigueur au 01.01.2014) / Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021)
+[^48]: Historique: Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^49]: Historique: Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^50]: Historique: Modif. 2 du 12.10.2011 (Modification Art. 48; entrée en vigueur au 01.11.2011)
+[^51]: Historique: Modif. 2 du 12.10.2011 (Abrogation Art. 50; entrée en vigueur au 01.11.2011)
+[^52]: Voir RSV section 831.200, Préstations complémentaires à l'AVS/AI
