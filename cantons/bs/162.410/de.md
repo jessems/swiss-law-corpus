@@ -3,20 +3,22 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/187199/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "pdf"
 ---
 
-Ferien- und Urlaubsverordnung
-
 162.410
+
+Ferien- und Urlaubsverordnung
 
 Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und
 Mitarbeiter des Kantons Basel-Stadt
-(Ferien- und Urlaubsverordnung)
-Vom 6. Juli 2004 (Stand 1. Januar 2016)
+(Ferien- und Urlaubsverordnung, FUV)
+1)
+
+Vom 6. Juli 2004 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt
 beschliesst:
 
@@ -37,7 +39,7 @@ Für besondere Berufsgruppen, namentlich für Mitarbeitende, deren Arbeitszeit v
 1
 
 II. Ferien
-§ 2a 1)
+§ 2a 2)
 
 Ferienregelung
 
@@ -80,7 +82,9 @@ Die Ferien sind in der Regel im Verlauf des betreffenden Jahres zu beziehen; wen
 1
 
 1)
+2)
 
+Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
 § 2a eingefügt durch RRB vom 24. 6. 2008 (wirksam seit 1. 1. 2012).
 
 1
@@ -177,7 +181,7 @@ Samstag oder Sonntag, so wird der Urlaub nicht vor- oder nachgewährt.
 Ebenso begründet freiwillig nicht bezogener Urlaub keinen Anspruch auf Ersatz.
 1
 
-§ 15 2)
+§ 15 3)
 
 Bezahlter Urlaub während der Erbringung von entschädigungspflichtigen Dienstleistungen gemäss dem Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei
 Mutterschaft (Erwerbsersatzgesetz).
@@ -196,14 +200,14 @@ Für die Erfüllung gesetzlicher Pflichten eines Wohnsitzstaates der Europäisch
 EFTA wird bezahlter Urlaub gemäss Abs. 1 und 2 gewährt. Abs. 3 findet sinngemäss Anwendung.
 1
 
-§ 15a 3)
+§ 15a 4)
 
 Bezahlter Urlaub bei Dienstjubiläum
 
 Mitarbeiterinnen und Mitarbeiter haben ab 20 Dienstjahren mit jedem Dienstaltersgeschenk Anspruch auf einen Tag bezahlten Urlaub.
 1
 
-§ 15b 4)
+§ 15b 5)
 
 Bezahlter Urlaub für ausserschulische Jugendarbeit
 
@@ -224,13 +228,17 @@ Bezahlter Urlaub für die Ausübung eines öffentlichen Amtes
 Als öffentliches Amt gemäss § 20 Abs. 1 des Personalgesetzes gilt die:
 a)
 Mitgliedschaft in einem kantonalen Parlament,
-b) Mitgliedschaft im eidgenössischen Parlament,
+b)
+Mitgliedschaft im eidgenössischen Parlament,
 c)
-Mitgliedschaft in einer anderen eidgenössischen, kantonalen oder kommunalen Behörde oder
-Kommission,
-d) Mitgliedschaft in einer gesamtschweizerischen, kantonalen oder kommunalen kirchlichen Behörde,
+Mitgliedschaft in einer anderen eidgenössischen, kantonalen oder kommunalen Behörde
+oder Kommission,
+d)
+Mitgliedschaft in einer gesamtschweizerischen, kantonalen oder kommunalen kirchlichen
+Behörde,
 e)
-Funktion eines Examinators bzw. einer Examinatorin oder Experte bzw. Expertin an staatlichen oder staatlich anerkannten Prüfungen.
+Funktion eines Examinators bzw. einer Examinatorin oder Experte bzw. Expertin an
+staatlichen oder staatlich anerkannten Prüfungen.
 
 Für Abwesenheiten infolge Ausübung eines öffentlichen Amtes gemäss Abs. 1 lit. a können im erforderlichen Ausmass jedoch maximal 20 Arbeitstage pro Jahr bezahlter Urlaub bewilligt werden.
 3
@@ -238,9 +246,9 @@ Für Abwesenheiten infolge Ausübung eines öffentlichen Amtes gemäss Abs. 1 li
 erforderlichen Ausmass jedoch maximal 15 Arbeitstage pro Jahr bezahlter Urlaub bewilligt werden.
 2
 
-2)
 3)
 4)
+5)
 
 § 15 samt Titel in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 1. 1. 2008).
 § 15a eingefügt durch RRB vom 2. 9. 2008 (wirksam seit 1. 1. 2008, publiziert am 6. 9. 2008).
@@ -274,20 +282,27 @@ Die in Abs. 2 in unterschiedlicher Höhe gewährten Arbeitstage können nicht ku
 Bezahlter Urlaub für persönliche Angelegenheiten
 
 Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen, haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten Urlaub in folgendem Umfang:
-1. 5) Heirat oder Eintragung der Partnerschaft der Mitarbeiterin bzw. des Mitarbeiters 2 Arbeitstage
-6)
+1. 6)
+Heirat oder Eintragung der Partnerschaft der Mitarbeiterin bzw. des Mitarbeiters 2
+Arbeitstage
+7)
 2.
 Heirat oder Eintragung der Partnerschaft von nahen Angehörigen 1 Arbeitstag
-3. 7) Geburt des Kindes der Partnerin zehn Arbeitstage. Der Bezug dieser zehn Arbeitstage hat innert zwölf Monaten zu erfolgen. Der Anspruch besteht auch bei Totgeburt, sofern die
+3. 8)
+Geburt des Kindes der Partnerin zehn Arbeitstage. Der Bezug dieser zehn Arbeitstage hat
+innert zwölf Monaten zu erfolgen. Der Anspruch besteht auch bei Totgeburt, sofern die
 Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
-4. 8) Bei unvorhergesehenen Betreuungsengpässen von eigenen Kindern bzw. nahen Angehörigen
-können Mitarbeiterinnen und Mitarbeiter, sofern es an der notwendigen Betreuung fehlt, bezahlten Urlaub beanspruchen. Pro Jahr wird hierfür bezahlter Urlaub im Umfang von maximal sechs Arbeitstagen, davon maximal zwei Tage pro Ereignis, gewährt.
-5. 9) …
+4. 9)
+Bei unvorhergesehenen Betreuungsengpässen von eigenen Kindern bzw. nahen Angehörigen können Mitarbeiterinnen und Mitarbeiter, sofern es an der notwendigen Betreuung
+fehlt, bezahlten Urlaub beanspruchen. Pro Jahr wird hierfür bezahlter Urlaub im Umfang
+von maximal zehn Arbeitstagen, davon maximal drei Tage pro Ereignis, gewährt.
+5. 10)
+…
 6.
 Todesfall von nahen Angehörigen bis 5 Arbeitstage
 7.
-Bestattung von anderen Verwandten oder nahe stehenden Personen: Bestattung in Basel und
-Umgebung bis ½ Arbeitstag bei grösserer Entfernung bis 1 Arbeitstag
+Bestattung von anderen Verwandten oder nahe stehenden Personen: Bestattung in Basel
+und Umgebung bis ½ Arbeitstag bei grösserer Entfernung bis 1 Arbeitstag
 8.
 Wohnungswechsel 1 Arbeitstag
 9.
@@ -299,24 +314,24 @@ Als nahe Angehörige im Sinne dieser Verordnung gelten alle im gleichen Haushalt
 und die Person, mit welcher eine faktische Lebensgemeinschaft geführt wird, die Kinder, die Eltern,
 die Geschwister, Stiefeltern und Stiefgeschwister sowie die Eltern und Kinder der Ehegattin bzw. des
 Ehegatten, der eingetragenen Partnerin bzw. des eingetragenen Partners und der Person, mit welcher
-eine faktische Lebensgemeinschaft geführt wird. 10)
+eine faktische Lebensgemeinschaft geführt wird. 11)
 3
 In begründeten Fällen kann die Anstellungsbehörde ausnahmsweise von der Mitarbeiterin bzw. dem
-Mitarbeiter einen Nachweis für den Urlaubsgrund verlangen. 11)
+Mitarbeiter einen Nachweis für den Urlaubsgrund verlangen. 12)
 2
 
-5)
 6)
 7)
 8)
 9)
 10)
 11)
+12)
 
 § 18 Abs. 1 Ziff. 1 in der Fassung des RRB vom 11. 7. 2006 (wirksam sesit 10. 12. 2006).
 § 18 Abs. 1 Ziff. 2 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
 § 18 Abs. 1 Ziff. 3 in der Fassung des RRB vom 14. 1. 2014 (wirksam seit 1. 1. 2014, publiziert am 18. 1. 2014).
-§ 18 Abs. 1 Ziff. 4 in der Fassung des RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
+Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
 § 18 Abs. 1 Ziff. 5 aufgehoben durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
 § 18 Abs. 2 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
 § 18 Abs. 3 beifügt durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
@@ -325,7 +340,7 @@ Mitarbeiter einen Nachweis für den Urlaubsgrund verlangen. 11)
 
 Ferien- und Urlaubsverordnung
 
-§ 18a 12)
+§ 18a 13)
 
 162.410
 
@@ -361,18 +376,18 @@ Mitarbeiterin bzw. der betroffene Mitarbeiter über die pensionskassenrechtliche
 4
 Bei unbezahltem Urlaub bis zu 30 Tagen Dauer wird der Pensionskassenbeitrag des Arbeitgebers
 weiterhin von diesem übernommen, wobei die in den letzten 12 Monaten vor Urlaubsbeginn bereits
-bezogenen unbezahlten Urlaubstage angerechnet werden. Der Pensionskassenbeitrag der Arbeitnehmenden ist durch diese zu übernehmen. 13)
+bezogenen unbezahlten Urlaubstage angerechnet werden. Der Pensionskassenbeitrag der Arbeitnehmenden ist durch diese zu übernehmen. 14)
 5
 Dauert der Urlaub länger als 30 Tage, so steht der Mitarbeiterin bzw. dem Mitarbeiter bezüglich der
 Pensionskassenversicherung das Wahlrecht zu, für die Dauer des unbezahlten Urlaubs bzw. im Maximum für 12 Monate entweder die Vollversicherung unter Übernahme sowohl der Beiträge der Arbeitnehmenden als auch des Arbeitgebers für die Dauer des gesamten unbezahlten Urlaubs weiterzuführen
 oder aber nur eine Risikoversicherung für Tod und Invalidität unter Übernahme des Risikobeitrags abzuschliessen. Die Weiterversicherung setzt voraus, dass die Mitarbeiterin oder der Mitarbeiter bei der
-Schweizerischen Unfallversicherungsanstalt (SUVA) für die Dauer des unbezahlten Urlaubs, im Maximum aber für 180 Tage, eine Abredeversicherung abgeschlossen hat. 14)
+Schweizerischen Unfallversicherungsanstalt (SUVA) für die Dauer des unbezahlten Urlaubs, im Maximum aber für 180 Tage, eine Abredeversicherung abgeschlossen hat. 15)
 6
 Unbezahlter Urlaub kann erst bewilligt werden, wenn vorgängig allfällige Ferienrestanzen bezogen
-und Überstundenguthaben kompensiert worden sind. 15)
+und Überstundenguthaben kompensiert worden sind. 16)
 1
 
-§ 20a 16)
+§ 20a 17)
 
 Vorbezug des 13. Monatslohnes während unbezahltem Urlaub
 
@@ -381,11 +396,11 @@ Unbefristet angestellte Mitarbeiterinnen und Mitarbeiter können nach Ablauf der
 Bei einem vorzeitigen Austritt findet eine Verrechnung mit der letzten Lohnzahlung statt.
 1
 
-12)
 13)
 14)
 15)
 16)
+17)
 
 § 18a eingefügt durch RRB vom 2. 6. 2009 (wirkam seit 7. 6. 2009).
 Fassung vom 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB 30.12.2015)
@@ -397,7 +412,7 @@ Fassung vom 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB 30.12.2015)
 
 Ferien- und Urlaubsverordnung
 
-§ 20b 17)
+§ 20b 18)
 
 162.410
 
@@ -441,7 +456,7 @@ Urlaub der Beamten und Angestellten des Kantons Basel-Stadt vom 15. September 19
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2005 wirksam.
 
-17)
+18)
 
 § 20b eingefügt durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
 
