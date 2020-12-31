@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "418.1"
 title: "Sportförderungsgesetz"
 lang: "de"
-version: "2011-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/418.1/versions/205/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/418.1/versions/1460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13854"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Sportförderungsgesetz
 
-vom 27.01.2011 (Stand 01.08.2011)
+vom 27.01.2011 (Stand 01.01.2021)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -72,6 +72,10 @@ beschliesst:
 <sup>1</sup> Kanton und Einwohnergemeinden fördern begabte Sportlerinnen und Sportler durch Beratung und Beiträge.
 
 <sup>2</sup> Als begabte Sportlerinnen und Sportler gelten Jugendliche und junge Erwachsene, die in der Regel einem Nachwuchskader eines von Swiss Olympic Association oder vom Kanton anerkannten Sportverbandes angehören.
+
+###### Art. 6a \* Leistungssportförderung
+
+<sup>1</sup> Der Kanton kann Obwaldner Leistungssportlerinnen und Leistungssportler nach Beendigung der obligatorischen Schulzeit mit Beiträgen aus dem Swisslos-Fonds fördern. Es muss ein finanzieller Bedarf ausgewiesen sein.
 
 # 2. Sport in der Schule
 
@@ -154,7 +158,7 @@ beschliesst:
 
 ###### Art. 21 Ausführungsbestimmungen
 
-<sup>1</sup> Der Regierungsrat regelt die Einzelheiten der Beitragsleistung, insbesondere die Zuständigkeiten, die Beitragsberechtigung, die Mittel sowie die Gesuchseinreichung in Ausführungsbestimmungen.
+<sup>1</sup> Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen. \*
 
 # 6. Finanzielles
 
@@ -191,6 +195,15 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. Es unterliegt dem fakultativen Referendum.[^4]
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2011, 11
+
+geändert durch:
+
+- Nachtrag vom 26. Juni 2020 (OGS 2020, 28), Vorlage und Botschaft des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 28. Mai und 26. Juni 2020 (22.20.03), in Kraft seit 1. Januar 2021 (OGS 2020, 32),
+- Einführungsgesetz zum Geldspielgesetz vom 10. September 2020 (OGS 2020, 39, 41)
+
 OGS 2011, 11
 
 # Änderungstabelle - Nach Beschluss
@@ -198,12 +211,16 @@ OGS 2011, 11
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.01.2011 | 01.08.2011 | Erlass | Erstfassung | OGS 2011, 11 |
+| 26.06.2020 | 01.01.2021 | Art. 6a | eingefügt | OGS 2020, 28 |
+| 10.09.2020 | 01.01.2021 | Art. 21 Abs. 1 | geändert | OGS 2020, 39 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.01.2011 | 01.08.2011 | Erstfassung | OGS 2011, 11 |
+| Art. 6a | 26.06.2020 | 01.01.2021 | eingefügt | OGS 2020, 28 |
+| Art. 21 Abs. 1 | 10.09.2020 | 01.01.2021 | geändert | OGS 2020, 39 |
 
 [^1]: SR 415.0
 [^2]: GDB 101.0
