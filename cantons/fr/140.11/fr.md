@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "fr"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/6551/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/6646/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur les communes
 
 (RELCo)
 
-du 28.12.1981 (version entrée en vigueur le 01.07.2020)
+du 28.12.1981 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -74,15 +74,7 @@ Arrête:
 
 ###### Art. 4 …
 
-###### Art. 5 Délégation de compétence financière relative aux ententes intercommunales (art. 10 al. 4 LCo)
-
-<sup>1</sup> Les limites financières de la délégation de compétence au sens de l'article 10 al. 4 LCo consistent, en principe, en un montant maximal pouvant être engagé pour une entente intercommunale.
-
-<sup>2</sup> Si l'entente intercommunale engendre des dépenses périodiques, le montant prévu à l'alinéa 1 est déterminé par les dépenses prévisibles des cinq premières années. Toutefois, si l'entente prévoit une durée de plus de cinq ans, les dépenses prévisibles jusqu'au premier terme de résiliation sont prises en considération.
-
-<sup>3</sup> Une entente intercommunale continue de déployer ses effets après la fin de la législature si elle reposait sur une délégation de compétence valable au moment de sa conclusion.
-
-<sup>4</sup> Les dépenses prévisibles engendrées par les ententes intercommunales et reposant sur une délégation de compétence sont des dépenses liées. Elles doivent être portées chaque année au budget.
+###### Art. 5 …
 
 ###### Art. 5a Documents accompagnant les objets à traiter (art. 12 al. 2 LCo)
 
@@ -288,9 +280,7 @@ Arrête:
 
 <sup>2</sup> Les tâches dévolues au conseil communal par l'article 13 sont exercées par le bureau.
 
-###### Art. 23 Referendum (art. 52 LCo)
-
-<sup>1</sup> Lorsque la totalité des dépenses d'investissement ne peut pas être couverte par le bénéfice du budget de fonctionnement, chacune des décisions d'investissement est soumise au referendum facultatif.
+###### Art. 23 …
 
 ###### Art. 23a Suppression du conseil général (art. 53 LCo)
 
@@ -302,7 +292,7 @@ Arrête:
 
 ###### Art. 24a Règlement d'organisation (art. 61 LCo)
 
-<sup>1</sup> Le règlement d'organisation régit au moins les questions suivantes, en accord avec la loi sur la protection des données:
+<sup>1</sup> Le règlement d'organisation régit au moins les questions suivantes, en accord avec la législation sur les finances communales et la loi sur la protection des données:
 
 - a) délibérations du conseil communal: présentation des dossiers, communication d'informations sur toutes les affaires en cours;
 - b) consultation des dossiers: lieu de consultation, autorisation d'emporter des dossiers hors des locaux communaux, prise de photocopies;
@@ -311,9 +301,9 @@ Arrête:
 - e) répartition des affaires: constitution et attribution des dicastères, délégations de compétences;
 - f) rétribution des membres du conseil communal (vacations, jetons de présence, défraiement);
 - g) prévention des conflits internes et procédure de règlement;
-- h) conditions de retrait d'avoirs bancaires et de remboursement des placements (art. 40);
-- i) mesures d'organisation du travail et mesures préventives en matière de sécurité financière;
-- j) supports admis et processus essentiels applicables aux pièces comptables, y compris les compétences en matière de visa (art. 43b);
+- h) …
+- i) …
+- j) …
 - k) remise des affaires à la fin du mandat (information aux successeurs, destruction de documents personnels).
 
 ###### Art. 25 Récusation (art. 65 LCo) – Intérêt spécial
@@ -374,56 +364,29 @@ Arrête:
 
 <sup>1</sup> Le secrétaire sortant remet à son successeur les documents commis à sa garde et l'informe sur le classement des dossiers et la tenue des archives.
 
-###### Art. 35 Entrée en fonction (art. 77 LCo) – Caissier
+###### Art. 35 …
 
-<sup>1</sup> Lorsque le caissier quitte sa fonction, le conseil communal procède ou fait procéder à une remise de caisse et fait dresser un inventaire des documents qui sont remis au nouveau caissier.
+###### Art. 35a Entrée en fonction (art. 77 LCo) – Administration des finances
 
-<sup>2</sup> Les documents non remis au successeur sont répertoriés et intégrés aux archives communales.
+<sup>1</sup> L'entrée en fonction de l'administrateur des finances est régie par la législation sur les finances communales.
 
-###### Art. 36 Entrée en fonction (art. 77 LCo) – Remise de caisse
-
-<sup>1</sup> Toute remise de caisse fait l'objet d'un procès-verbal, lequel mentionne au moins:
-
-- a) les noms des personnes présentes, le lieu et la date de la remise;
-- b) le solde en caisse et celui du compte de chèques postaux;
-- c) l'état détaillé des créances et des dettes;
-- d) la balance intermédiaire.
-
-L'inventaire des documents est joint au procès-verbal.
-
-<sup>2</sup> Le procès-verbal signé est communiqué au caissier sortant, au nouveau caissier, au Service des communes (ci-après: le Service) et au préfet.
+###### Art. 36 …
 
 ###### Art. 37 Entrée en fonction (art. 77 LCo) – Avis d'entrée en fonction
 
-<sup>1</sup> La commune avise le Service et le préfet de l'entrée en fonction du secrétaire et du caissier.
+<sup>1</sup> La commune avise le Service et le préfet de l'entrée en fonction du secrétaire.
 
 ###### Art. 38 Récusation du secrétaire (art. 79 LCo)
 
 <sup>1</sup> Les dispositions du présent règlement au sujet de la récusation au conseil communal sont applicables au secrétaire communal.
 
-###### Art. 39 Attributions du caissier (art. 80 LCo) – Liquidités
+###### Art. 39 …
 
-<sup>1</sup> Lorsqu'il reçoit un paiement en espèces, le caissier est tenu de passer immédiatement l'écriture comptable correspondante.
+###### Art. 40 …
 
-<sup>2</sup> Les liquidités excédant les besoins courants doivent être versées sur un compte de chèques postaux ou bancaire, ouvert au nom de la commune.
+###### Art. 41 …
 
-<sup>3</sup> Le caissier ne peut ni employer pour son propre usage l'argent de la commune ni faire d'avances de liquidités.
-
-###### Art. 40 Attributions du caissier (art. 80 LCo) – Retraits de fonds
-
-<sup>1</sup> La commune détermine, dans son règlement d'organisation, les conditions de retrait d'avoirs bancaires et de remboursement de placements. Dans tous les cas, l'ordre de retrait ou de remboursement doit porter la signature d'un membre du conseil communal et d'un collaborateur de l'administration; pour des montants de minime importance, dont le seuil est fixé dans le règlement d'organisation, la double signature peut être le fait de deux collaborateurs de l'administration. L'établissement d'ordres en blanc est interdit.
-
-<sup>2</sup> A défaut de précision dans le règlement d'organisation, les demandes de retrait d'avoirs bancaires ou de remboursement de placements doivent être signées par le syndic ou son remplaçant et par le caissier ou le secrétaire.
-
-###### Art. 41 Attributions du caissier (art. 80 LCo) – Renseignements
-
-<sup>1</sup> Le caissier communique au conseil communal, d'office ou sur requête, les renseignements utiles à une saine gestion.
-
-<sup>2</sup> Il peut demander à être entendu par le conseil communal.
-
-###### Art. 42 Attributions du caissier (art. 80 LCo) – Directives du conseil communal
-
-<sup>1</sup> Pour le reste, le conseil communal fixe pour le caissier, au début de chaque législature, les directives en matière de perceptions et de paiements.
+###### Art. 42 …
 
 # 4 Administration de la commune
 
@@ -515,204 +478,53 @@ L'inventaire des documents est joint au procès-verbal.
 
 <sup>3</sup> Le registre et les documents doivent être tenus à jour.
 
-###### Art. 43a Comptabilité publique (art. 86c LCo) – Principes
+###### Art. 43a …
 
-<sup>1</sup> La comptabilité publique est établie selon les principes généraux suivants:
+###### Art. 43b …
 
-- a) annualité: le budget et les comptes sont établis pour l'année civile;
-- b) antériorité du vote: le budget doit être adopté avant l'exercice qu'il concerne;
-- c) universalité: toute opération financière ou comptable doit figurer dans la comptabilité;
-- d) publicité: le budget et les comptes sont publiés;
-- e) unité: un seul budget et un seul compte doivent consigner toutes les dépenses et toutes les recettes de la commune;
-- f) clarté: chaque rubrique de la comptabilité doit être libellée de façon intelligible et non équivoque;
-- g) exactitude: les montants inscrits au budget doivent être estimés rigoureusement. La comptabilisation doit se faire sur les positions comptables adéquates et conformément au budget;
-- h) sincérité: la comptabilité ne doit contenir aucune donnée fictive ou dénaturée;
-- i) produit brut: les dépenses et les recettes doivent figurer au budget et dans les comptes à leur montant brut. Les opérations de compensation entre les dépenses et les recettes sont interdites;
-- j) échéance: les dépenses doivent être comptabilisées à la date où elles sont échues. Les recettes doivent être comptabilisées à la date où elles sont facturées, à l'exception des subventions qui peuvent être comptabilisées au moment de la réception de la somme;
-- k) spécialité qualitative: un crédit ne peut être affecté qu'au but pour lequel il est octroyé;
-- l) spécialité quantitative: une dépense ne peut être engagée que jusqu'à concurrence du montant arrêté dans le budget;
-- m) spécialité temporelle: un crédit budgétaire non utilisé est périmé à la fin de l'exercice comptable.
-
-###### Art. 43b Comptabilité publique (art. 86c LCo) – Pièces comptables
-
-<sup>1</sup> Chaque opération comptable doit être fondée sur une pièce comptable, munie du visa de contrôle de la personne compétente.
-
-<sup>2</sup> Les pièces comptables revêtent la forme écrite. Toutefois, le règlement d'organisation peut prévoir l'usage de la seule forme électronique.
-
-<sup>3</sup> A défaut de précision dans le règlement d'organisation, la pièce doit être visée par le conseiller communal chargé du dicastère concerné.
-
-<sup>4</sup> Pour le surplus, les articles 2 al. 2 ainsi que 3 à 10 de l'ordonnance fédérale du 24 avril 2002 concernant la tenue et la conservation des livres de comptes (Olico; RS 221.431) s'appliquent par analogie.
-
-###### Art. 43c Plan financier (art. 86d LCo)
-
-<sup>1</sup> Le conseil communal établit un plan financier sur cinq ans, prenant notamment en compte l'évolution des chiffres des cinq dernières années comptables. Ce plan doit répertorier:
-
-- a) les comptes par nature ou les chapitres du compte de fonctionnement. Pour ce dernier, le plan financier précise, pour les charges:
-  -  les participations communales aux dépenses cantonales;
-  -  les participations communales aux dépenses régionales;
-  -  les propres charges communales;
-- b) les rendements fiscaux, en tenant compte des dernières statistiques fiscales disponibles;
-- c) les investissements et leurs conséquences financières sur le compte de fonctionnement pour la période considérée, à savoir les intérêts, les amortissements et les éventuelles charges d'exploitation;
-- d) les apurements effectués des charges et produits uniques ou qui n'ont pas de caractère structurel.
-
-<sup>1<sup>bis</sup></sup> Les autres planifications pluriannuelles sont prises en compte.
-
-<sup>2</sup> Le plan financier est mis à jour en fonction des dernières informations connues, mais au moins une fois par année.
-
-<sup>3</sup> Les services de l'Etat et les associations de communes communiquent régulièrement aux communes les données pouvant avoir une influence sur les plans financiers de ces dernières, notamment les mises à jour du plan financier de l'Etat et des éventuels plans financiers des associations de communes.
+###### Art. 43c …
 
 ###### Art. 44 …
 
-###### Art. 45 Budget (art. 87 et 88 LCo) – Procédure en cas de refus
+###### Art. 45 …
 
-<sup>1</sup> En cas de refus du budget, le conseil communal prépare un nouveau projet qu'il soumet à l'assemblée communale ou au conseil général dans un délai de soixante jours à partir du refus.
+###### Art. 46 …
 
-<sup>2</sup> Le conseil communal avise du refus le Service et le préfet.
+###### Art. 47 …
 
-###### Art. 46 Budget (art. 87 et 88 LCo) – Transmission (art. 88 al. 5 LCo)
+###### Art. 48 …
 
-<sup>1</sup> Le budget est transmis au Service et au préfet au plus tard quinze jours après son adoption par l'assemblée communale ou le conseil général.
-
-###### Art. 47 Dépenses (art. 89 LCo) – En cas de refus du budget
-
-<sup>1</sup> En cas de refus du budget, le conseil communal ne peut engager que les dépenses indispensables à la bonne marche de l'administration.
-
-###### Art. 48 Dépenses (art. 89 LCo) – Rapport sur les projets d'investissement
-
-<sup>1</sup> Tout projet d'investissement soumis à l'assemblée communale ou au conseil général fait l'objet d'un rapport indiquant:
-
-- a) le but de la dépense;
-- b) le plan de financement (couverture financière et montant annuel du crédit);
-- c) le cas échéant, la durée et le montant annuel des charges financières (amortissements et intérêts) ainsi qu'une estimation des charges d'exploitation qu'il entraîne.
-
-<sup>2</sup> Ces indications, préavisées par la commission financière, sont inscrites au procès-verbal de l'assemblée communale ou du conseil général qui a décidé la dépense.
-
-<sup>3</sup> Si l'une des indications ci-dessus fait défaut, la décision de l'assemblée communale ou du conseil général équivaut à une simple décision de principe.
-
-###### Art. 49 Dépenses (art. 89 LCo) – Décision spéciale
-
-<sup>1</sup> Si le budget des investissements prévoit plusieurs dépenses dont une partie seulement peut être couverte par le bénéfice du budget de fonctionnement, chacune de ces dépenses doit faire l'objet d'une décision séparée de l'assemblée communale ou du conseil général.
+###### Art. 49 …
 
 ###### Art. 50 …
 
 ###### Art. 51 …
 
-###### Art. 52 Amortissements (art. 93 LCo) – Principe
+###### Art. 52 …
 
-<sup>1</sup> Le taux d'amortissement d'un emprunt doit correspondre au moins à la durée de vie présumée de l'investissement qu'il concerne.
+###### Art. 53 …
 
-<sup>2</sup> L'amortissement annuel minimal est égal à un montant fixe, calculé sur l'emprunt initial, toutefois au plus sur la dépense nette à la charge de la commune, participations de tiers et subventions éventuelles déduites.
+###### Art. 54 …
 
-###### Art. 53 Amortissements (art. 93 LCo) – Taux minimaux annuels
+###### Art. 55 …
 
-<sup>1</sup> Les taux minimaux d'amortissement annuel des emprunts ainsi que des limites de cautionnements accordés par la commune à des tiers sont les suivants:
+###### Art. 56 …
 
-- a) 1% bâtiment appartenant au patrimoine financier;
-- b) 2% endiguement, réservoir d'eau potable;
-- c) 3% bâtiment administratif ou scolaire, salle de sport, bâtiment édilitaire, centre de loisirs et de culture, autre bâtiment appartenant au patrimoine administratif;
-- d) 4% réseau de distribution d'eau potable, canalisation d'évacuation des eaux usées et des eaux de surface, station d'épuration des eaux, décharge contrôlée, aménagement routier complet, trottoir, chemin pédestre, orgue;
-- e) 7% renouvellement ou renforcement de la couche d'usure d'une route;
-- f) 10% aménagement routier sommaire;
-- g) 15% mobilier, équipement et installation techniques, machine, véhicule, études de projet, participations (pour ces dernières, sous réserve de l'alinéa 1<sup>ter</sup>).
+###### Art. 57 …
 
-<sup>1<sup>bis</sup></sup> Les emprunts ayant servi au financement de l'achat de forêt ou de terrains non équipés ne sont pas soumis à un amortissement obligatoire. En revanche, le produit des ventes de terrains que la commune a achetés et financés par emprunt est à verser en remboursement de cet emprunt; il en est de même des emprunts ayant servi au financement des équipements de ces terrains (zones résidentielles et zones d'activités).
+###### Art. 58 …
 
-<sup>1<sup>ter</sup></sup> Les participations des communes aux dépenses d'investissement des associations de communes sont amorties selon le taux mentionné à l'alinéa 1 relatif à l'objet de la dépense.
-
-<sup>2</sup> Les taux ci-dessus ne sont toutefois pas applicables au remboursement des prêts octroyés en vertu de la législation fédérale et cantonale sur l'aide en matière d'investissements dans les régions de montagne ou celle qui institue des mesures de promotion économique régionale. La durée d'amortissement de ces prêts est celle qui est fixée par les organes de prêt fédéraux et cantonaux.
-
-###### Art. 54 Contrôle périodique des valeurs au bilan (art. 94 LCo)
-
-<sup>1</sup> Le contrôle périodique porte au moins sur les points suivants:
-
-- a) mise à jour régulière de la comptabilité;
-- b) concordance physique et comptable des comptes de liquidités, de trésorerie et d'emprunts;
-- c) vérification de l'extourne des actifs et passifs transitoires ainsi que des provisions;
-- d) vérification du suivi des comptes débiteurs et créanciers;
-- e) concordance physique et comptable des autres actifs et passifs;
-- f) attestation par les personnes responsables de la comptabilité qu'il n'existe pas d'autres espèces, comptes postaux, comptes bancaires ou autres.
-
-<sup>2</sup> Les résultats détaillés du contrôle des valeurs au bilan sont consignés dans le formulaire établi par le Service.
-
-###### Art. 55 Comptes (art. 95 LCo) – Plan comptable
-
-<sup>1</sup> Les communes appliquent le plan comptable et la classification fonctionnelle arrêtés par le Service.
-
-###### Art. 56 Comptes (art. 95 LCo) – Contenu
-
-<sup>1</sup> Les comptes communaux se composent:
-
-- a) du compte de fonctionnement;
-- b) du compte des investissements;
-- c) du bilan;
-- d) de la liste des engagements hors bilan représentés par les cautionnements, les autres garanties et la part de la commune aux dettes des associations dont elle est membre.
-
-###### Art. 57 Comptes (art. 95 LCo) – Transmission (art. 95 al. 6 LCo)
-
-<sup>1</sup> Les comptes sont transmis au Service et au préfet au plus tard quinze jours après leur approbation par l'assemblée communale ou le conseil général.
-
-###### Art. 58 Comptes (art. 95 LCo) – Comptabilité des établissements communaux
-
-<sup>1</sup> Les établissements communaux dotés de la personnalité morale tiennent une comptabilité séparée de celle de la commune. La comptabilité des autres établissements fait partie intégrante des comptes communaux.
-
-<sup>2</sup> Sous réserve de la législation spéciale et des éventuelles dispositions dérogatoires du règlement d'organisation de l'établissement, le plan comptable et les règles comptables sont ceux qui valent pour la commune.
-
-<sup>3</sup> Les comptes des établissements sont vérifiés par l'organe de révision de la commune. Pour les établissements dotés de la personnalité morale, l'assemblée communale ou le conseil général peut toutefois désigner un autre organe de révision.
-
-###### Art. 59 Commission financière (art. 96 et 97 LCo) – Secrétaire
-
-<sup>1</sup> Le caissier de la commune ne peut pas être le secrétaire de la commission financière.
+###### Art. 59 …
 
 ###### Art. 60 …
 
-###### Art. 60a Organe de révision – Qualifications (art. 98a LCo)
+###### Art. 60a …
 
-<sup>1</sup> Pour être désignée en qualité d'organe de révision, une personne physique ou une entreprise de révision doit être agréée en qualité de réviseur par l'Autorité fédérale de surveillance en matière de révision.
+###### Art. 60b …
 
-###### Art. 60b Organe de révision – Indépendance (art. 98b LCo)
+###### Art. 60c …
 
-<sup>1</sup> L'indépendance de l'organe de révision ne doit être restreinte ni dans les faits, ni en apparence.
-
-<sup>2</sup> L'indépendance de l'organe de révision est, en particulier, incompatible avec:
-
-- a) l'appartenance au conseil communal, à la commission financière ou des rapports de service avec la commune;
-- b) une relation étroite entre la personne qui dirige la révision et l'un des membres du conseil communal, de la commission financière ou le caissier;
-- c) la collaboration à la tenue de la comptabilité ainsi que la fourniture d'autres prestations qui entraînent le risque de devoir contrôler son propre travail en tant qu'organe de révision;
-- d) l'acceptation d'un mandat qui entraîne une dépendance économique;
-- e) la conclusion d'un contrat à des conditions non conformes aux règles du marché ou d'un contrat par lequel l'organe de révision acquiert un intérêt au résultat du contrôle;
-- f) l'acceptation de cadeaux de valeur ou d'avantages particuliers.
-
-<sup>3</sup> Les dispositions relatives à l'indépendance s'appliquent à toutes les personnes participant à la révision. Si l'organe de révision est une société de personnes ou une personne morale, ces dispositions s'appliquent également aux membres de l'organe supérieur de direction ou d'administration et aux autres personnes qui exercent des fonctions décisionnelles.
-
-<sup>4</sup> Même s'il ne participe pas à la révision, un employé de l'organe de révision ne peut être membre du conseil communal ou de la commission financière de la commune soumise au contrôle.
-
-<sup>5</sup> L'indépendance n'est pas non plus garantie lorsque des personnes proches de l'organe de révision, de personnes participant à la révision, de membres de l'organe supérieur de direction ou d'administration ou d'autres personnes qui exercent des fonctions décisionnelles ne remplissent pas les exigences relatives à l'indépendance.
-
-###### Art. 60c Organe de révision – Vérification des comptes (art. 98d LCo)
-
-<sup>1</sup> L'organe de révision exerce son activité notamment en s'assurant de l'application correcte du droit, de l'exactitude et du bien-fondé des écritures comptables.
-
-<sup>2</sup> L'organe de révision a pour tâches de vérifier:
-
-- a) la comptabilité et les situations de caisse;
-- b) les livres tenus par les services de la commune;
-- c) l'existence des valeurs patrimoniales et des inventaires;
-- d) les décomptes finals des investissements;
-- e) les facturations et les encaissements;
-- f) l'exercice, par le conseil communal, des éventuelles délégations de compétence;
-- g) la tenue du contrôle des engagements;
-- h) l'organisation du travail et l'efficacité des mesures préventives en matière de sécurité financière;
-- i) les sécurités liées aux systèmes comptables informatisés.
-
-<sup>3</sup> Le Service peut édicter des directives concrétisant les tâches de vérification énumérées à l'alinéa 2.
-
-<sup>4</sup> Pour effectuer ses tâches, l'organe de révision a accès à l'ensemble des pièces comptables ainsi que, notamment, aux dispositifs des taxations fiscales, aux registres des autres contributions publiques, aux dispositifs des décisions des commissions sociales et au registre du contrôle des habitants.
-
-###### Art. 60d Organe de révision – Formulaire de vérification des comptes et remarques complémentaires (art. 98e LCo)
-
-<sup>1</sup> Les résultats détaillés de la vérification des comptes sont consignés dans le formulaire de vérification des comptes établi par le Service; l'organe de révision le transmet au conseil communal et à la commission financière.
-
-<sup>2</sup> Lorsque l'organe de révision constate des lacunes ou erreurs, il invite le conseil communal à y remédier; il peut formuler des propositions. Ces remarques et ces propositions ne figurent pas dans le rapport de révision. Elles sont également communiquées à la commission financière.
+###### Art. 60d …
 
 ###### Art. 61 …
 
@@ -742,7 +554,7 @@ L'inventaire des documents est joint au procès-verbal.
 
 <sup>1</sup> Dans les communes où l'assemblée bourgeoisiale peut être convoquée en vertu de l'article 104<sup>bis</sup> de la loi, la liste des bourgeois est adressée en temps opportun, sur la base du registre électoral, au minimum chaque fois qu'il le faut pour respecter le délai de convocation prévu à l'article 12 de la loi.
 
-###### Art. 69 Procédure et organisation (art. 106 LCo)
+###### Art. 69 Procédure et organisation (art. 106a LCo)
 
 <sup>1</sup> Les articles 2 et 3, 5a à 8, 11 à 15, 42a al. 1 et 42c al. 1 du présent règlement sont applicables par analogie à l'assemblée bourgeoisiale; la publication du procès-verbal de l'assemblée bourgeoisiale peut avoir lieu sur le site de la commune.
 
@@ -753,11 +565,7 @@ L'inventaire des documents est joint au procès-verbal.
 
 # 5a Collaboration intercommunale
 
-###### Art. 69a Associations de communes – Finances
-
-<sup>1</sup> Les articles 43a, 43b, 46, 54, 57 ainsi que 60a à 60d sont applicables par analogie aux associations de communes.
-
-<sup>2</sup> Chaque association détermine les conditions de retrait d'avoirs bancaires et, le cas échéant, de remboursement de placements. Dans tous les cas, l'ordre de retrait ou de remboursement doit porter la signature d'un membre du comité de direction et d'un collaborateur de l'administration; pour des montants de minime importance, dont le seuil est fixé par le comité de direction, la double signature peut être le fait de deux collaborateurs de l'administration. Il est interdit d'établir des ordres en blanc.
+###### Art. 69a …
 
 ###### Art. 69b Associations de communes – Information du public
 
@@ -1074,6 +882,41 @@ BL/AGS 1981 f 395 / d 401
 | 04.06.2019 | Art. 64 al. 2 | introduit | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 al. 3 | introduit | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 al. 4 | introduit | 01.07.2019 | 2019_043 |
+| 14.10.2019 | Art. 5 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 23 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 24a al. 1 | modifié | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 24a al. 1, h) | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 24a al. 1, i) | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 24a al. 1, j) | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 35 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 35a | introduit | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 36 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 37 al. 1 | modifié | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 39 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 40 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 41 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 42 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 43a | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 43b | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 43c | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 45 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 46 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 47 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 48 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 49 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 52 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 53 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 54 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 55 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 56 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 57 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 58 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 59 | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 60a | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 60b | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 60c | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 60d | abrogé | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 69a | abrogé | 01.01.2021 | 2019_080 |
 | 16.06.2020 | Art. 77a | introduit | 01.07.2020 | 2020_077 |
 
 # Tableau des modifications – Par article
@@ -1096,6 +939,7 @@ BL/AGS 1981 f 395 / d 401
 | Art. 5 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 5 | modifié | 24.10.1995 | 01.11.1995 | BL/AGS 1995 f 501 / d 505 |
 | Art. 5 | modifié | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 5 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 5a | introduit | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 6 | modifié | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 7 | modifié | 14.12.2010 | 01.01.2011 | 2010_146 |
@@ -1135,17 +979,30 @@ BL/AGS 1981 f 395 / d 401
 | Art. 22 | modifié | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 22 | modifié | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 22 | modifié | 27.05.2015 | 01.07.2015 | 2015_051 |
+| Art. 23 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 23a | introduit | 27.05.2015 | 01.07.2015 | 2015_051 |
 | Art. 24 | abrogé | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 24a | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 24a | modifié | 09.05.2016 | 01.01.2017 | 2016_068 |
+| Art. 24a al. 1 | modifié | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 24a al. 1, h) | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 24a al. 1, i) | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 24a al. 1, j) | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 28 | modifié | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 29 | modifié | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 30 | modifié | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
+| Art. 35 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 35a | introduit | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 36 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 36 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 37 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 37 al. 1 | modifié | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 39 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 40 | modifié | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 40 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 41 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 42 | modifié | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 42 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 42a | introduit | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 42b | introduit | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 42c | introduit | 14.12.2010 | 01.01.2011 | 2010_146 |
@@ -1158,33 +1015,53 @@ BL/AGS 1981 f 395 / d 401
 | Art. 43 | modifié | 24.10.1995 | 01.11.1995 | BL/AGS 1995 f 501 / d 505 |
 | Art. 43 | modifié | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 43a | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 43a | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 43b | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 43b | modifié | 09.05.2016 | 01.01.2017 | 2016_068 |
+| Art. 43b | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 43c | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 43c | modifié | 01.12.2009 | 01.01.2010 | 2009_133 |
+| Art. 43c | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 44 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 45 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 45 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 46 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 46 | modifié | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 46 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 47 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 48 | modifié | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 48 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 49 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 50 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 51 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
+| Art. 52 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 53 | modifié | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
+| Art. 53 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 54 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 54 | modifié | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 54 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 55 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 55 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 56 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 57 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 57 | modifié | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 57 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 58 | modifié | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 58 | modifié | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 58 | modifié | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 58 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 59 | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 60 | modifié | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 60 | abrogé | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 60a | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 60a | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 60b | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 60b | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 60c | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 60c | modifié | 09.05.2016 | 01.01.2017 | 2016_068 |
+| Art. 60c | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 60d | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 60d | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 61 | abrogé | 28.04.1998 | 01.07.1998 | BL/AGS 1998 f 199 / d 199 |
 | Art. 62 | abrogé | 28.04.1998 | 01.07.1998 | BL/AGS 1998 f 199 / d 199 |
 | Art. 63 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
@@ -1204,6 +1081,7 @@ BL/AGS 1981 f 395 / d 401
 | Section 5a | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 69a | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 69a | modifié | 14.12.2010 | 01.01.2011 | 2010_146 |
+| Art. 69a | abrogé | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 69b | introduit | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 70 | modifié | 20.10.1998 | 01.11.1998 | BL/AGS 1998 f 490 / d 497 |
 | Art. 70 | abrogé | 30.10.2001 | 01.01.2002 | BL/AGS 2001 f 508 / d 516 |
