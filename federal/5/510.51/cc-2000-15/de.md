@@ -5,710 +5,370 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/15"
 title: "Verordnung vom 13. Dezember 1999 über das Plangenehmigungsverfahren für militärische Bauten und Anlagen (Militärische Plangenehmigungsverordnung, MPV)"
 short: "MPV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-15-20080701-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2000-15-20210101-de-xml-3.xml"
+format: "akn"
 ---
 
 510.51
-Verordnung
-über das Plangenehmigungsverfahren für militärische
-Bauten und Anlagen
+
+Verordnung<br>über das Plangenehmigungsverfahren für militärische<br>Bauten und Anlagen
+
 (Militärische Plangenehmigungsverordnung, MPV)
-vom 13. Dezember 1999 (Stand am 1. Juli 2008)
+
+vom 13. Dezember 1999 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 126–130 und 151 Absatz 4 des Militärgesetzes vom
-3. Februar 19951 (MG),
+
+gestützt auf die Artikel 126–130 und 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^1] (MG),[^2]
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Zweck und Geltungsbereich
+###### Art. 1 Zweck und Geltungsbereich
 
-1 Diese Verordnung regelt das Plangenehmigungsverfahren für Bauten und Anlagen,
+<sup>1</sup> Diese Verordnung regelt das Plangenehmigungsverfahren für Bauten und Anlagen, die aus vorwiegend militärischen Gründen errichtet, geändert oder umgenutzt werden.
 
-die aus vorwiegend militärischen Gründen errichtet, geändert oder umgenutzt werden.
-2 Dabei handelt es sich insbesondere um Bauten und Anlagen:
+<sup>2</sup>
 
-a.
+Dabei handelt es sich insbesondere um Bauten und Anlagen:
 
-die unmittelbar dem Einsatz beziehungsweise der Kampfführung der Armee
-dienen;
+- a. die unmittelbar dem Einsatz beziehungsweise der Kampfführung der Armee dienen;
+- b. durch die der Einsatz beziehungsweise die Kampfführung der Armee vorbereitet, ermöglicht und unterstützt werden, das heisst alle Bauten und Anlagen, die namentlich zum Zweck der Versorgung, des Sanitätsdienstes, der Übermittlung, des Transportwesens und des Territorialdienstes der Armee betrieben werden;
+- c. die der militärischen Ausbildung dienen;
+- d. die für den gesetzeskonformen und ordnungsgemässen Betrieb der Bauten und Anlagen nach den Buchstaben a–c unmittelbar notwendig sind.
 
-b.
+###### Art. 2[^3] Genehmigungsbehörde
 
-durch die der Einsatz beziehungsweise die Kampfführung der Armee vorbereitet, ermöglicht und unterstützt werden, das heisst alle Bauten und Anlagen, die namentlich zum Zweck der Versorgung, des Sanitätsdienstes, der
-Übermittlung, des Transportwesens und des Territorialdienstes der Armee
-betrieben werden;
+Für die Durchführung des militärischen Plangenehmigungsverfahrens ist das Generalsekretariat des Eidgenössischen Departementes für Verteidigung, Bevölkerungsschutz und Sport (VBS) zuständig.
 
-c.
+###### Art. 3 Verfahrensarten und anwendbares Recht
 
-die der militärischen Ausbildung dienen;
+<sup>1</sup> In der Regel wird das ordentliche Plangenehmigungsverfahren angewendet.[^4]
 
-d.
+<sup>2</sup> Das vereinfachte Plangenehmigungsverfahren wird in den in Artikel 128 Absätze 1 und 2 MG vorgesehenen Fällen angewendet.
 
-die für den gesetzeskonformen und ordnungsgemässen Betrieb der Bauten
-und Anlagen nach den Buchstaben a–c unmittelbar notwendig sind.
+<sup>3</sup> Sind Enteignungen notwendig, finden zudem die Vorschriften des Bundesgesetzes vom 20. Juni 1930[^5] über die Enteignung (EntG) Anwendung.[^6]
 
-Art. 2
+<sup>4</sup> Soweit zivile Nutzungen dem militärischen Plangenehmigungsverfahren unterliegen, gelten die materiellen Bestimmungen des Raumplanungsrechts, insbesondere die Artikel 22 und 24 des Raumplanungsgesetzes vom 22. Juni 1979[^7].
 
-Genehmigungsbehörde
+###### Art. 4 Schutz militärischer Anlagen
 
-Genehmigungsbehörde ist das Eidgenössische Departement für Verteidigung,
-Bevölkerungsschutz und Sport (VBS).
-Art. 3
+<sup>1</sup> Das vereinfachte Plangenehmigungsverfahren (Art. 128*a* MG) ist unter Vorbehalt der Geheimhaltungsvorschriften sinngemäss anwendbar. Kantone, Gemeinden und Dritte werden nur soweit nötig angehört.
 
-Verfahrensarten und anwendbares Recht
+<sup>2</sup> Die Genehmigungsbehörde kann Auflagen und Bedingungen festlegen.
 
-1 In der Regel wird das ordentliche Plangenehmigungsverfahren angewendet. Es
+###### Art. 5 Genehmigungsfreie Vorhaben
 
-kann auch Teile des Enteignungsverfahrens umfassen (kombiniertes Verfahren).
-AS 2000 69
-1
-SR 510.10
+<sup>1</sup>
 
-1
+Sofern keine schutzwürdigen Interessen der Raumordnung, der Umwelt oder Dritter berührt werden, sind genehmigungsfrei:
 
-510.51
+- a. gewöhnliche Unterhaltsarbeiten an Gebäuden und Anlagen;
+- b. geringfügige bauliche Änderungen oder Umnutzungen;
+- c. kleine Nebenanlagen;
+- d. Fahrnisbauten bis zu einer Dauer von 18 Monaten.
 
-Organisation und Verwaltung
+<sup>2</sup> Zweifelsfälle nach Absatz 1 entscheidet die Genehmigungsbehörde.
 
-2 Das vereinfachte Plangenehmigungsverfahren wird in den in Artikel 128 Absätze 1
+###### Art. 6 Sachplan Militär
 
-und 2 MG vorgesehenen Fällen angewendet.
-3 Subsidiär
+<sup>1</sup> Das VBS stellt die Grobplanung und -abstimmung von militärischen Vorhaben, die sich erheblich auf Raumordnung und Umwelt auswirken, mittels Sachplan Militär sicher. Ausgenommen sind Vorhaben, auf die das Bundesgesetz vom 23. Juni 1950[^8] über den Schutz militärischer Anlagen anwendbar ist.
 
-gelten die Vorschriften des Verwaltungsverfahrensgesetzes vom
-20. Dezember 19682.
-4 Soweit zivile Nutzungen dem militärischen Plangenehmigungsverfahren unterlie-
+<sup>2</sup> Die Festsetzung eines Vorhabens im Sachplan Militär hat grundsätzlich vor Einreichung des Plangenehmigungsgesuchs zu erfolgen.
 
-gen, gelten die materiellen Bestimmungen des Raumplanungsrechts, insbesondere
-die Artikel 22 und 24 des Raumplanungsgesetzes vom 22. Juni 19793.
-Art. 4
+<sup>3</sup> Die Plangenehmigung eines sachplanrelevanten Vorhabens setzt dessen Festsetzung im Sachplan Militär voraus.
 
-Schutz militärischer Anlagen
+<sup>4</sup> Bei Sachplanvorhaben, für die gleichzeitig eine Umweltverträglichkeitsprüfung durchgeführt wird, ist das Sachplanverfahren grundsätzlich erst nach Vorliegen der Voruntersuchungsergebnisse gemäss Artikel 8 der Verordnung vom 19. Oktober 1988[^9] über die Umweltverträglichkeitsprüfung einzuleiten.
 
-1 Das vereinfachte Plangenehmigungsverfahren (Art. 128a MG) ist unter Vorbehalt
+<sup>5</sup> Die Genehmigungsbehörde sorgt für die Koordination von Sachplan- und Plangenehmigungsverfahren.
 
-der Geheimhaltungsvorschriften sinngemäss anwendbar. Kantone, Gemeinden und
-Dritte werden nur soweit nötig angehört.
-2 Die Genehmigungsbehörde kann Auflagen und Bedingungen festlegen.
+# 2. Kapitel: Ordentliches Plangenehmigungsverfahren
 
-Art. 5
+## 1. Abschnitt: Vorprüfung
 
-Genehmigungsfreie Vorhaben
+###### Art. 7
 
-1 Sofern keine schutzwürdigen Interessen der Raumordnung, der Umwelt oder Drit-
+<sup>1</sup>
 
-ter berührt werden, sind genehmigungsfrei:
-a.
+Die Bedürfnisformulierung ist der Genehmigungsbehörde frühzeitig einzureichen. Sie umfasst insbesondere:
 
-gewöhnliche Unterhaltsarbeiten an Gebäuden und Anlagen;
+- a. einen groben Projektbeschrieb mit Begründung des Bedürfnisses und der Standortgebundenheit;
+- b. einen Kartenausschnitt mit Projektstandort im Massstab 1:25 000;
+- c. Situationspläne über den Ist-Zustand;
+- d. Vorstudien und Projektgrundlagen;
+- e. Angaben darüber, welche Interessen durch den Bau und den Betrieb möglicherweise berührt werden könnten;
+- f. Angaben darüber, ob Massnahmen zum Arbeitnehmerschutz notwendig sein könnten.
 
-b.
+<sup>2</sup>
 
-geringfügige bauliche Änderungen oder Umnutzungen;
+Auf Grund der eingereichten Unterlagen befindet die Genehmigungsbehörde insbesondere über:
 
-c.
+- a. das anwendbare Verfahren;
+- b. die Notwendigkeit einer Umweltverträglichkeitsprüfung;
+- c. die Sachplanrelevanz;
+- d. weitere erforderliche Untersuchungen.
 
-kleine Nebenanlagen;
+<sup>3</sup> Die Genehmigungsbehörde kann andere Bundesbehörden anhören oder den vorzeitigen Einbezug der betroffenen Bevölkerung oder weiterer betroffener Kreise anordnen.
 
-d.
+<sup>4</sup> Die Genehmigungsbehörde kann verlangen, dass die Unterlagen ergänzt oder überarbeitet werden.
 
-Fahrnisbauten bis zu einer Dauer von 18 Monaten.
+## 2. Abschnitt: Gesuch
 
-2 Zweifelsfälle nach Absatz 1 entscheidet die Genehmigungsbehörde.
+###### Art. 8 Einreichung des Gesuchs
 
-Art. 6
+<sup>1</sup> Das Gesuch mit sämtlichen erforderlichen Unterlagen ist der Genehmigungsbehörde in der Regel in dreifacher Ausfertigung sowie in elektronischer Form einzureichen.[^10]
 
-Sachplan Militär
+<sup>2</sup> Die Genehmigungsbehörde kann verlangen, dass die Unterlagen ergänzt oder überarbeitet werden.
 
-1 Das VBS stellt die Grobplanung und -abstimmung von militärischen Vorhaben, die
-
-sich erheblich auf Raumordnung und Umwelt auswirken, mittels Sachplan Militär
-sicher. Ausgenommen sind Vorhaben, auf die das Bundesgesetz vom 23. Juni 19504
-über den Schutz militärischer Anlagen anwendbar ist.
-2 Die Festsetzung eines Vorhabens im Sachplan Militär hat grundsätzlich vor Ein-
-
-reichung des Plangenehmigungsgesuchs zu erfolgen.
-3 Die
-
-Plangenehmigung eines sachplanrelevanten Vorhabens setzt dessen Festsetzung im Sachplan Militär voraus.
-
-4 Bei
-
-Sachplanvorhaben, für die gleichzeitig eine Umweltverträglichkeitsprüfung
-durchgeführt wird, ist das Sachplanverfahren grundsätzlich erst nach Vorliegen der
-Voruntersuchungsergebnisse gemäss Artikel 8 der Verordnung vom 19. Oktober
-19885 über die Umweltverträglichkeitsprüfung einzuleiten.
-
-2
-3
-4
-5
-
-2
-
-SR 172.021
-SR 700
-SR 510.518
-SR 814.011
-
-Militärische Plangenehmigungsverordnung
-
-510.51
-
-5 Die Genehmigungsbehörde sorgt für die Koordination von Sachplan- und Plan-
-
-genehmigungsverfahren.
-
-2. Kapitel: Ordentliches Plangenehmigungsverfahren
-1. Abschnitt: Vorprüfung
-Art. 7
-1 Die Bedürfnisformulierung ist der Genehmigungsbehörde frühzeitig einzureichen.
-
-Sie umfasst insbesondere:
-a.
-
-einen groben Projektbeschrieb mit Begründung des Bedürfnisses und der
-Standortgebundenheit;
-
-b.
-
-einen Kartenausschnitt mit Projektstandort im Massstab 1:25 000;
-
-c.
-
-Situationspläne über den Ist-Zustand;
-
-d.
-
-Vorstudien und Projektgrundlagen;
-
-e.
-
-Angaben darüber, welche Interessen durch den Bau und den Betrieb möglicherweise berührt werden könnten;
-
-f.
-
-Angaben darüber, ob Massnahmen zum Arbeitnehmerschutz notwendig sein
-könnten.
-
-2 Auf Grund der eingereichten Unterlagen befindet die Genehmigungsbehörde insbe-
-
-sondere über:
-a.
-
-das anwendbare Verfahren;
-
-b.
-
-die Notwendigkeit einer Umweltverträglichkeitsprüfung;
-
-c.
-
-die Sachplanrelevanz;
-
-d.
-
-weitere erforderliche Untersuchungen.
-
-3 Die Genehmigungsbehörde kann andere Bundesbehörden anhören oder den vor-
-
-zeitigen Einbezug der betroffenen Bevölkerung oder weiterer betroffener Kreise
-anordnen.
-4 Die
-
-Genehmigungsbehörde kann verlangen, dass die Unterlagen ergänzt oder
-überarbeitet werden.
-
-2. Abschnitt: Gesuch
-Art. 8
-
-Einreichung des Gesuchs
-
-1 Das
-
-Gesuch mit sämtlichen erforderlichen Unterlagen ist der Genehmigungsbehörde in der Regel in achtfacher Ausfertigung frühzeitig einzureichen.
-
-2 Die Genehmigungsbehörde kann verlangen, dass die Unterlagen ergänzt oder über-
-
-arbeitet werden.
-
-3
-
-510.51
-
-Organisation und Verwaltung
-
-Art. 9
-
-Inhalt des Gesuchs
+###### Art. 9 Inhalt des Gesuchs
 
 Das Gesuch muss insbesondere folgende Angaben und Unterlagen enthalten:
-a.
 
-Namen und Adressen der Grundeigentümer, der Bau- und Liegenschaftsorgane, der Benutzerorganisation sowie des Projektverfassers;
+- a. Namen und Adressen der Grundeigentümer, der Bau- und Liegenschaftsorgane, der Benutzerorganisation sowie des Projektverfassers;
+- b. detaillierter Projektbeschrieb mit Begründung des Bedürfnisses und der Standortgebundenheit und mit Angaben zur Konstruktionsart und zu den wichtigsten Baustoffen;
+- c. Kartenausschnitt im Massstab 1:25 000 mit Projektstandort und -koordinaten;
+- d. Situationsplan (Ist- und Soll-Zustand) mit Bezeichnung der benachbarten Parzellen;
+- e. Nennung der betroffenen Gemeinden und Grundstücke mit Grundbuchblattnummern;
+- f. nummerierte, unterzeichnete und datierte Projektpläne, in der Regel im Massstab 1:100;
+- g. Umweltverträglichkeitsbericht im Sinne der Verordnung vom 19. Oktober 1988[^11] über die Umweltverträglichkeitsprüfung oder Bericht über die Auswirkungen von Bau und Betrieb auf Raumordnung und Umwelt sowie diesbezüglich vorgesehene Massnahmen, einschliesslich allfälliger Untersuchungsergebnisse über Altlasten, Lärm-, Boden-, Luft-, Gewässerbelastungen und Risikoanalysen nach der Störfallverordnung vom 27. Februar 1991[^12];
+- h. Auswirkungen von Bau und Betrieb auf Dritte sowie diesbezüglich vorgesehene Massnahmen;
+- i. Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerinnen und Arbeitnehmer;
+- j. Erschliessungssituation und erforderliche Zuleitungen und Anschlüsse;
+- k. Umgebungsgestaltung;
+- l*.* Energie-, Abwasser- und Entsorgungskonzepte;
+- m. Rodungsbegehren mit Angaben gemäss den Richtlinien nach Artikel 5 der Waldverordnung vom 30. November 1992[^13];
+- n*.* Festlegung im Sachplan Militär;
+- o.[^14] Bericht über die Ergebnisse sowie die schriftlichen Anregungen eines allenfalls schon durchgeführten Mitwirkungsverfahrens (Art. 13 Abs. 2);
+- p. notwendige Nutzungsregelungen bei sachplanrelevanten Vorhaben.
 
-b.
+###### Art. 10 Aussteckung und Profile
 
-detaillierter Projektbeschrieb mit Begründung des Bedürfnisses und der
-Standortgebundenheit und mit Angaben zur Konstruktionsart und zu den
-wichtigsten Baustoffen;
+<sup>1</sup> Die äusseren Umrisse der geplanten Hoch- und Tiefbauten, Terrainveränderungen und Rodungen sind abzustecken.
 
-c.
+<sup>2</sup> Die Profile für Hochbauten haben namentlich in den Gebäudeecken die Höhe der Fassaden (Schnittpunkte mit oberkant Dachsparren) und die Neigung der Dachlinien, bei Flachdächern die Höhe der Dachbrüstung anzugeben. Die Höhe von oberkant Erdgeschossböden ist mit einer Querlatte zu markieren.
 
-Kartenausschnitt im Massstab 1:25 000 mit Projektstandort und -koordinaten;
+<sup>3</sup> Gesuche um Erleichterungen betreffend die Aussteckung oder die Profilierung sind spätestens mit den Gesuchsunterlagen einzureichen.
 
-d.
+<sup>4</sup> Aussteckung und Profile sind bis zum Abschluss der öffentlichen Auflage des Gesuchs stehen zu lassen.
 
-Situationsplan (Ist- und Soll-Zustand) mit Bezeichnung der benachbarten
-Parzellen;
+## 3. Abschnitt: Auflage und Mitwirkungsverfahren
 
-e.
+###### Art. 11 Einleitung der Anhörung
 
-Nennung der betroffenen Gemeinden und Grundstücke mit Grundbuchblattnummern;
+Die Genehmigungsbehörde stellt den betroffenen Fachbehörden des Bundes, den Kantonen und den Gemeinden gleichzeitig die Gesuchsunterlagen zu.
 
-f.
+###### Art. 12 Öffentliche Auflage
 
-nummerierte, unterzeichnete und datierte Projektpläne, in der Regel im
-Massstab 1:100;
+<sup>1</sup> Die Gemeinde legt die Gesuchsunterlagen öffentlich auf*.*
 
-g.
+<sup>2</sup> Die Auflage wird von der Genehmigungsbehörde im amtlichen Publikationsorgan des Kantons und der Gemeinde sowie im Bundesblatt angezeigt. Auf die während der Auflage gegebene Mitwirkungsmöglichkeit ist ausdrücklich hinzuweisen.
 
-Umweltverträglichkeitsbericht im Sinne der Verordnung vom 19. Oktober
-19886 über die Umweltverträglichkeitsprüfung oder Bericht über die Auswirkungen von Bau und Betrieb auf Raumordnung und Umwelt sowie diesbezüglich vorgesehene Massnahmen, einschliesslich allfälliger Untersuchungsergebnisse über Altlasten, Lärm-, Boden-, Luft-, Gewässerbelastungen und Risikoanalysen nach der Störfallverordnung vom 27. Februar 19917;
+<sup>3</sup> Die Kosten der Publikation gehen zu Lasten des VBS.
 
-h.
+###### Art. 13 Mitwirkung der betroffenen Bevölkerung
 
-Auswirkungen von Bau und Betrieb auf Dritte sowie diesbezüglich vorgesehene Massnahmen;
+<sup>1</sup> Während der Auflagefrist hat die betroffene Bevölkerung Gelegenheit, bei der Genehmigungsbehörde schriftliche Anregungen einzureichen.[^15]
 
-i.
+<sup>2</sup> Die Genehmigungsbehörde kann von der Durchführung eines Mitwirkungsverfahrens absehen, wenn der Gesuchsteller nachweist, dass die betroffene Bevölkerung schon früher in geeigneter Weise mitwirken konnte und sich die Voraussetzungen in der Zwischenzeit nicht erheblich verändert haben.
 
-Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerinnen und Arbeitnehmer;
+<sup>3</sup> Im vereinfachten Plangenehmigungsverfahren findet keine Mitwirkung statt.
 
-j.
+###### Art. 14 Einsprachen
 
-Erschliessungssituation und erforderliche Zuleitungen und Anschlüsse;
+<sup>1</sup> Innerhalb der Auflagefrist kann bei der Genehmigungsbehörde Einsprache erhoben werden.[^16]
 
-k.
+<sup>2</sup> Die Einsprachen haben schriftlich zu erfolgen und müssen Antrag und Begründung enthalten.
 
-Umgebungsgestaltung;
+<sup>3</sup> Die Genehmigungsbehörde übermittelt der Gemeinde nach Ablauf der Auflagefrist allfällige Einsprachen und Anregungen aus der Bevölkerung und setzt der Gemeinde eine Frist zur Stellungnahme.[^17]
 
-l.
+###### Art. 15 Stellungnahmen der betroffenen Gemeinden
 
-Energie-, Abwasser- und Entsorgungskonzepte;
+<sup>1</sup> Die Gemeinde übermittelt ihre Stellungnahme zusammen mit den eingegangenen Einsprachen und Anregungen innerhalb der angezeigten Frist dem Kanton.
 
-m. Rodungsbegehren mit Angaben gemäss den Richtlinien nach Artikel 5 der
-Waldverordnung vom 30. November 19928;
+<sup>2</sup> Sie äussert sich darin zum Gesuch, zu den Einsprachen sowie zu den Anregungen aus der Bevölkerung.
 
-6
-7
-8
+<sup>3</sup> ...[^18]
 
-4
+###### Art. 16 Stellungnahmen der betroffenen Kantone
 
-n.
+<sup>1</sup> Der Kanton äussert sich in seiner Stellungnahme zum Gesuch, zur Stellungnahme der Gemeinde sowie zu den Einsprachen und den Anregungen aus der Bevölkerung.
 
-Festlegung im Sachplan Militär;
+<sup>2</sup> Seine Stellungnahme übermittelt er zusammen mit den von der Gemeinde erhaltenen Unterlagen innerhalb von drei Monaten nach Erhalt der Gesuchsunterlagen der Genehmigungsbehörde.
 
-o.
+###### Art. 17 Anhörung des Gesuchstellers
 
-Bericht über die Ergebnisse sowie die schriftlichen Anregungen eines allenfalls schon durchgeführten Mitwirkungsverfahrens (Art. 13);
+Die Genehmigungsbehörde unterbreitet dem Gesuchsteller die Stellungnahmen und Einsprachen sowie die Anregungen aus der Bevölkerung und hört ihn an.
 
-p.
+###### Art. 18 Anhörung der Fachbehörden des Bundes
 
-notwendige Nutzungsregelungen bei sachplanrelevanten Vorhaben.
+<sup>1</sup> Das Anhörungs- und das Bereinigungsverfahren richten sich nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^19].
 
-SR 814.011
-SR 814.012
-SR 921.01
+<sup>2</sup> Die Genehmigungsbehörde unterbreitet den Fachbehörden des Bundes die Stellungnahmen der Kantone und Gemeinden sowie die Einsprachen und Anregungen aus der Bevölkerung. Die Fachbehörden nehmen innert Monatsfrist abschliessend Stellung.
 
-Militärische Plangenehmigungsverordnung
+###### Art. 19 Fristen
 
-Art. 10
+<sup>1</sup> Aus wichtigen Gründen kann die Genehmigungsbehörde die Anhörungsfristen verlängern.
 
-510.51
+<sup>2</sup> Abweichende Fristen nach der Verordnung vom 19. Oktober 1988[^20] über die Umweltverträglichkeitsprüfung bleiben vorbehalten.
 
-Aussteckung und Profile
+## 4. Abschnitt: Instruktions- und Einigungsverfahren
 
-1 Die äusseren Umrisse der geplanten Hoch- und Tiefbauten, Terrainveränderungen
+###### Art. 20
 
-und Rodungen sind abzustecken.
-2 Die Profile für Hochbauten haben namentlich in den Gebäudeecken die Höhe der
+<sup>1</sup> Die Genehmigungsbehörde stellt den Sachverhalt fest. Sie kann insbesondere Augenscheine anordnen.
 
-Fassaden (Schnittpunkte mit oberkant Dachsparren) und die Neigung der Dachlinien, bei Flachdächern die Höhe der Dachbrüstung anzugeben. Die Höhe von oberkant Erdgeschossböden ist mit einer Querlatte zu markieren.
-3 Gesuche um Erleichterungen betreffend die Aussteckung oder die Profilierung sind
+<sup>2</sup> Sie kann Einigungsverhandlungen einberufen. Sie vermittelt zwischen den Parteien.
 
-spätestens mit den Gesuchsunterlagen einzureichen.
-4 Aussteckung und Profile sind bis zum Abschluss der öffentlichen Auflage des
+## 5. Abschnitt: Projektanpassungen
 
-Gesuchs stehen zu lassen.
+###### Art. 21
 
-3. Abschnitt: Auflage und Mitwirkungsverfahren
-Art. 11
+<sup>1</sup> Projektanpassungen während des Plangenehmigungsverfahrens sind der Genehmigungsbehörde unverzüglichanzuzeigen.
 
-Einleitung der Anhörung
+<sup>2</sup> Diese ordnet bei wesentlichen Anpassungen eine öffentliche Auflage an. Für die Anhörung der betroffenen Gemeinden, Kantone und Fachbehörden des Bundes können kürzere Fristen angesetzt werden.
 
-Die Genehmigungsbehörde stellt den betroffenen Fachbehörden des Bundes, den
-Kantonen und den Gemeinden gleichzeitig die Gesuchsunterlagen zu.
-Art. 12
+<sup>3</sup> Unwesentliche Anpassungen sind den Verfahrensbeteiligten, soweit diese davon betroffen sind, spätestens mit der Eröffnung des Plangenehmigungsentscheids anzuzeigen.
 
-Öffentliche Auflage
+# 3. Kapitel: Vereinfachtes Plangenehmigungsverfahren
 
-1 Die Gemeinde legt die Gesuchsunterlagen öffentlich auf.
-2 Die Auflage wird von der Genehmigungsbehörde im amtlichen Publikationsorgan
+###### Art. 22
 
-des Kantons und der Gemeinde sowie im Bundesblatt angezeigt. Auf die während
-der Auflage gegebene Mitwirkungsmöglichkeit ist ausdrücklich hinzuweisen.
-3 Die Kosten der Publikation gehen zu Lasten des VBS.
+<sup>1</sup> Das vereinfachte Plangenehmigungsverfahren richtet sich nach Artikel 128 MG.
 
-Art. 13
+<sup>2</sup> Wesentliche Projektanpassungen während des Genehmigungsverfahrens sind den Betroffenen vor dem Plangenehmigungsentscheid anzuzeigen.
 
-Mitwirkung der betroffenen Bevölkerung
+# 4. Kapitel:[^21] Enteignungsverfahren
 
-1 Während der Dauer der öffentlichen Auflage hat die betroffene Bevölkerung Gele-
+## 1. Abschnitt: Kombiniertes Enteignungsverfahren
 
-genheit, bei der bezeichneten Gemeinde schriftliche Anregungen zu machen.
-2 Die Genehmigungsbehörde kann von der Durchführung eines Mitwirkungsverfah-
+###### Art. 23
 
-rens absehen, wenn der Gesuchsteller nachweist, dass die betroffene Bevölkerung
-schon früher in geeigneter Weise mitwirken konnte und sich die Voraussetzungen in
-der Zwischenzeit nicht erheblich verändert haben.
-3 Im vereinfachten Plangenehmigungsverfahren findet keine Mitwirkung statt.
+<sup>1</sup> Das kombinierte Enteignungsverfahren richtet sich nach den Artikeln 28–35 EntG[^22].
 
-Art. 14
+<sup>2</sup> Der Gesuchsteller reicht die nach Artikel 28 EntG erforderlichen Unterlagen der Genehmigungsbehörde ein. Diese verlangt nach durchgeführter Prüfung allenfalls noch Ergänzungen.
 
-Einsprachen
+###### Art. 24–26
 
-1 Innerhalb von 30 Tagen nach der Publikation der öffentlichen Auflage im Bundes-
+Aufgehoben
 
-blatt kann bei der dort bezeichneten Gemeinde Einsprache erhoben werden.
-2 Die Einsprachen haben schriftlich zu erfolgen und müssen Antrag und Begründung
+## 2. Abschnitt: Selbständiges Enteignungsverfahren
 
-enthalten.
+###### Art. 26a
 
-5
+Sollen Enteignungen ohne Plangenehmigung bewilligt werden, so führt die Genehmigungsbehörde das selbständige Enteignungsverfahren nach den Artikeln 36–41 EntG[^23] durch.
 
-510.51
-Art. 15
+## 3. Abschnitt: Einigungs- und Schätzungsverfahren
 
-Organisation und Verwaltung
+###### Art. 27
 
-Stellungnahmen der betroffenen Gemeinden
+Nach Vorliegen einer rechtskräftigen Plangenehmigung wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission nach den Artikeln 45–54 beziehungsweise 64–75 des EntG[^24] durchgeführt.
 
-1 Die Gemeinde übermittelt ihre Stellungnahme zusammen mit den eingegangenen
+###### Art. 28
 
-Einsprachen und Anregungen innerhalb der angezeigten Frist dem Kanton.
-2 Sie äussert sich darin zum Gesuch, zu den Einsprachen sowie zu den Anregungen
+Aufgehoben
 
-aus der Bevölkerung.
-3 Sie teilt der Genehmigungsbehörde nach Ablauf der Einsprachefrist mit, ob Ein-
+# 5. Kapitel: Plangenehmigung
 
-sprachen eingegangen sind.
-Art. 16
+###### Art. 29 Plangenehmigungsentscheid
 
-Stellungnahmen der betroffenen Kantone
+<sup>1</sup> Das Gesuch wird nach dem im Zeitpunkt des Entscheids geltenden Recht beurteilt.
 
-1 Der Kanton äussert sich in seiner Stellungnahme zum Gesuch, zur Stellungnahme
+<sup>2</sup> Genügt das Vorhaben der anwendbaren Gesetzgebung, so ergeht der Plangenehmigungsentscheid in Form einer Verfügung.
 
-der Gemeinde sowie zu den Einsprachen und den Anregungen aus der Bevölkerung.
-2 Seine Stellungnahme übermittelt er zusammen mit den von der Gemeinde erhalte-
+<sup>3</sup>
 
-nen Unterlagen innerhalb von drei Monaten nach Erhalt der Gesuchsunterlagen der
-Genehmigungsbehörde.
-Art. 17
+Diese Verfügung enthält insbesondere:
 
-Anhörung des Gesuchstellers
+- a. die Entscheide über die Begehren aus Anhörungen und Einsprachen sowie allenfalls den Entscheid über die Umweltverträglichkeit;
+- b.[^25] ...
+- c. Bedingungen und Auflagen, die aus Anhörungen oder Einigungsverhandlungen hervorgehen, insbesondere über die technische Ausgestaltung, die Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerinnen und Arbeitnehmer, die Bauausführung, Schutzmassnahmen während der Bautätigkeit und Wiederinstandstellungsarbeiten;
+- d. Auflagen hinsichtlich der Baukontrolle und des Betriebs;
+- e. Ausführungen dazu, wie den Anregungen aus der Bevölkerung Rechnung getragen worden ist.
 
-Die Genehmigungsbehörde unterbreitet dem Gesuchsteller die Stellungnahmen und
-Einsprachen sowie die Anregungen aus der Bevölkerung und hört ihn an.
-Art. 18
+<sup>4</sup> Der Plangenehmigungsentscheid wird in der Regel innerhalb von drei Monaten nach Abschluss des Bereinigungsverfahrens getroffen. Kann diese Frist nicht eingehalten werden, so teilt die Genehmigungsbehörde dem Gesuchsteller unter Angabe der Gründe mit, wann der Entscheid getroffen wird.
 
-Anhörung der Fachbehörden des Bundes
+###### Art. 30 Eröffnung
 
-1 Das Anhörungs- und das Bereinigungsverfahren richten sich nach den Artikeln 62a
+<sup>1</sup>
 
-und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März
-19979.
-2 Die Genehmigungsbehörde unterbreitet den Fachbehörden des Bundes die Stel-
+Verfügungen werden eingeschrieben zugestellt:
 
-lungnahmen der Kantone und Gemeinden sowie die Einsprachen und Anregungen
-aus der Bevölkerung. Die Fachbehörden nehmen innert Monatsfrist abschliessend
-Stellung.
-Art. 19
+- a. dem Gesuchsteller;
+- b. den betroffenen Kantonen und Gemeinden;
+- c. den Einsprechern.
 
-Fristen
+<sup>2</sup> Den betroffenen Fachbehörden des Bundes teilt die Genehmigungsbehörde ihre Entscheide schriftlich mit.
 
-1 Aus wichtigen Gründen kann die Genehmigungsbehörde die Anhörungsfristen ver-
+<sup>3</sup> Die Plangenehmigungsentscheide werden im Bundesblatt angezeigt.
 
-längern.
-2 Abweichende
+###### Art. 31 Baubeginn
 
-Fristen nach der Verordnung vom 19. Oktober 198810 über die
-Umweltverträglichkeitsprüfung bleiben vorbehalten.
+<sup>1</sup> Mit der Ausführung eines genehmigungspflichtigen Vorhabens darf erst begonnen werden, wenn die Plangenehmigung rechtskräftig ist.[^26]
 
-9
-10
+<sup>2</sup>
 
-6
+Die Genehmigungsbehörde kann mit der Plangenehmigung Ausnahmen gewähren, wenn:[^27]
 
-SR 172.010
-SR 814.011
+- a. die Betroffenen einem vorzeitigen Baubeginn zugestimmt haben;
+- b. die Einsprachen aussichtslos erscheinen und der Gesuchsteller die Wiederherstellung zusichern kann; oder
+- c. die besondere Dringlichkeit nachgewiesen wird.
 
-Militärische Plangenehmigungsverordnung
+###### Art. 32 Nachträgliche Projektanpassungen
 
-510.51
+Nachträgliche Projektanpassungen sind der Genehmigungsbehörde anzuzeigen. Bei wesentlichen Anpassungen ordnet sie ein neues Plangenehmigungsverfahren an.
 
-4. Abschnitt: Instruktions- und Einigungsverfahren
-Art. 20
-1 Die
+###### Art. 32a[^28] Nachführung der amtlichen Vermessung[^29]
 
-Genehmigungsbehörde stellt den Sachverhalt fest. Sie kann insbesondere
-Augenscheine anordnen.
+Die zuständige Stelle des VBS orientiert die für die Aufsicht über die amtliche Vermessung zuständige kantonale Stelle innert 30 Tagen nach Abschluss der Bauarbeiten über Veränderungen, die eine Nachführung der amtlichen Vermessung notwendig machen.
 
-2 Sie kann Einigungsverhandlungen einberufen. Sie vermittelt zwischen den Par-
+# 6. Kapitel: Schlussbestimmungen
 
-teien.
+###### Art. 33 Aufhebung bisherigen Rechts
 
-5. Abschnitt: Projektanpassungen
-Art. 21
-1 Projektanpassungen während des Plangenehmigungsverfahrens sind der Genehmi-
+Die Verordnung vom 25. September 1995[^30] über das Bewilligungsverfahren für militärische Bauten und Anlagen wird aufgehoben.
 
-gungsbehörde unverzüglich anzuzeigen.
-2 Diese ordnet bei wesentlichen Anpassungen eine öffentliche Auflage an. Für die
+###### Art. 34 Übergangsbestimmung
 
-Anhörung der betroffenen Gemeinden, Kantone und Fachbehörden des Bundes können kürzere Fristen angesetzt werden.
-3 Unwesentliche Anpassungen sind den Verfahrensbeteiligten, soweit diese davon
+Auf Abschnitte von Verfahren, die beim Inkrafttreten dieser Verordnung hängig sind, findet das neue Recht Anwendung, wenn diese Verfahrensabschnitte nach altem Recht notwendig sind, aber noch nicht begonnen haben.
 
-betroffen sind, spätestens mit der Eröffnung des Plangenehmigungsentscheids anzuzeigen.
+###### Art. 34a[^31] Übergangsbestimmung zur Änderung vom 19. August 2020
 
-3. Kapitel: Vereinfachtes Plangenehmigungsverfahren
-Art. 22
-1 Das vereinfachte Plangenehmigungsverfahren richtet sich nach Artikel 128 MG.
-2 Wesentliche Projektanpassungen während des Genehmigungsverfahrens sind den
+Enteignungsverfahren, die vor dem Inkrafttreten dieser Änderung eingeleitet und bei Inkrafttreten noch hängig sind, werden nach bisherigem Recht zu Ende geführt.
 
-Betroffenen vor dem Plangenehmigungsentscheid anzuzeigen.
-
-4. Kapitel: Kombiniertes Verfahren
-Art. 23
-
-Einleitung des Verfahrens
-
-1 Ist für die Realisierung eines Projektes eine Enteignung notwendig, so führt die
-
-Genehmigungsbehörde das enteignungsrechtliche Verfahren bis und mit Einspracheentscheid nach Artikel 55 des Enteignungsgesetzes vom 20. Juni 193011 (EntG)
-im Rahmen des Plangenehmigungsverfahrens durch.
-2 Der Gesuchsteller reicht die nach Artikel 27 EntG erforderlichen Unterlagen der
-
-Genehmigungsbehörde ein. Diese verlangt nach durchgeführter Prüfung allenfalls
-noch Ergänzungen.
-11
-
-SR 711
-
-7
-
-510.51
-
-Organisation und Verwaltung
-
-Art. 24
-
-Aussteckung
-
-Die Aussteckung wird vom Gesuchsteller vorgenommen und richtet sich nach Artikel 126c MG. Bei Hochbauten oder wenn die Einwirkungen auf die nicht enteigneten Grundstücksteile und Nachbargrundstücke sowie auf die öffentlichen Wege und
-Einrichtungen anders nicht leicht beurteilt werden können, hat er Profile aufzustellen.
-Art. 25
-
-Einsprachen, Begehren und Forderungen
-
-Innerhalb der Eingabefrist sind bei der Gemeinde schriftlich und mit Begründung
-einzureichen:
-a.
-
-Einsprachen gegen die Enteignung;
-
-b.
-
-Begehren, die eine Planänderung bezwecken;
-
-c.
-
-Begehren nach den Artikeln 7–10 EntG12;
-
-d.
-
-die Forderungen für die zu enteignenden Rechte.
-
-Art. 26
-
-Abgekürztes Verfahren
-
-Die Genehmigungsbehörde kann die Durchführung des abgekürzten Verfahrens
-nach den Artikeln 33 und 34 EntG13 bewilligen.
-Art. 27
-
-Einigungsverfahren
-
-Das Einigungsverfahren nach Artikel 45 EntG14 wird von der Genehmigungsbehörde durchgeführt.
-Art. 28
-
-Forderungen
-
-Nach Vorliegen einer rechtskräftigen Plangenehmigung mit Enteignungsfolgen
-übermittelt die Genehmigungsbehörde die Unterlagen nach Artikel 129 Absatz 2
-MG an die Eidgenössische Schätzungskommission, die die vermögensrechtlichen
-Folgen entscheidet.
-
-5. Kapitel: Plangenehmigung
-Art. 29
-
-Plangenehmigungsentscheid
-
-1 Das Gesuch wird nach dem im Zeitpunkt des Entscheids geltenden Recht beurteilt.
-2 Genügt das Vorhaben der anwendbaren Gesetzgebung, so ergeht der Plangenehmi-
-
-gungsentscheid in Form einer Verfügung.
-
-12
-13
-14
-
-8
-
-SR 711
-SR 711
-SR 711
-
-Militärische Plangenehmigungsverordnung
-
-510.51
-
-3 Diese Verfügung enthält insbesondere:
-
-a.
-
-die Entscheide über die Begehren aus Anhörungen und Einsprachen sowie
-allenfalls den Entscheid über die Umweltverträglichkeit;
-
-b.
-
-die Entscheide über die im Einigungsverfahren streitig gebliebenen Einsprachen gegen Enteignungen sowie über Planänderungsbegehren und Begehren
-nach den Artikeln 7–10 EntG15;
-
-c.
-
-Bedingungen und Auflagen, die aus Anhörungen oder Einigungsverhandlungen hervorgehen, insbesondere über die technische Ausgestaltung, die
-Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerinnen und Arbeitnehmer, die Bauausführung, Schutzmassnahmen während der Bautätigkeit und Wiederinstandstellungsarbeiten;
-
-d.
-
-Auflagen hinsichtlich der Baukontrolle und des Betriebs;
-
-e.
-
-Ausführungen dazu, wie den Anregungen aus der Bevölkerung Rechnung
-getragen worden ist.
-
-4 Der Plangenehmigungsentscheid wird in der Regel innerhalb von drei Monaten
-
-nach Abschluss des Bereinigungsverfahrens getroffen. Kann diese Frist nicht eingehalten werden, so teilt die Genehmigungsbehörde dem Gesuchsteller unter Angabe
-der Gründe mit, wann der Entscheid getroffen wird.
-Art. 30
-
-Eröffnung
-
-1 Verfügungen werden eingeschrieben zugestellt:
-
-a.
-
-dem Gesuchsteller;
-
-b.
-
-den betroffenen Kantonen und Gemeinden;
-
-c.
-
-den Einsprechern.
-
-2 Den betroffenen Fachbehörden des Bundes teilt die Genehmigungsbehörde ihre
-
-Entscheide schriftlich mit.
-3 Die Plangenehmigungsentscheide werden im Bundesblatt angezeigt.
-
-Art. 31
-
-Baubeginn
-
-1 Mit der Ausführung eines genehmigungspflichtigen Vorhabens darf erst begonnen
-
-werden, wenn die Plangenehmigungsverfügung vollstreckbar ist.
-2 Die Genehmigungsbehörde kann Ausnahmen gewähren, wenn:
-
-15
-
-a.
-
-die Betroffenen einem vorzeitigen Baubeginn zugestimmt haben;
-
-b.
-
-die Einsprachen aussichtslos erscheinen und der Gesuchsteller die Wiederherstellung zusichern kann; oder
-
-c.
-
-die besondere Dringlichkeit nachgewiesen wird.
-
-SR 711
-
-9
-
-510.51
-Art. 32
-
-Organisation und Verwaltung
-
-Nachträgliche Projektanpassungen
-
-Nachträgliche Projektanpassungen sind der Genehmigungsbehörde anzuzeigen. Bei
-wesentlichen Anpassungen ordnet sie ein neues Plangenehmigungsverfahren an.
-Art. 32a16
-
-Meldung des Bauabschlusses
-
-Die zuständige Stelle des VBS orientiert die für die Aufsicht über die amtliche
-Vermessung zuständige kantonale Stelle innert 30 Tagen nach Abschluss der Bauarbeiten über Veränderungen, die eine Nachführung der amtlichen Vermessung
-notwendig machen.
-
-6. Kapitel: Schlussbestimmungen
-Art. 33
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 25. September 199517 über das Bewilligungsverfahren für
-militärische Bauten und Anlagen wird aufgehoben.
-Art. 34
-
-Übergangsbestimmung
-
-Auf Abschnitte von Verfahren, die beim Inkrafttreten dieser Verordnung hängig
-sind, findet das neue Recht Anwendung, wenn diese Verfahrensabschnitte nach
-altem Recht notwendig sind, aber noch nicht begonnen haben.
-Art. 35
-
-Inkrafttreten
+###### Art. 35 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-16
-17
-
-10
-
-Eingefügt gemäss Anhang Ziff. 2 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2745).
-[AS 1995 4784]
+[^1]: SR 510.10
+[^2]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^3]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^4]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^5]: SR 711
+[^6]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^7]: SR 700
+[^8]: SR 510.518
+[^9]: SR 814.011
+[^10]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^11]: SR 814.011
+[^12]: SR 814.012
+[^13]: SR 921.01
+[^14]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^15]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^16]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^17]: Eingefügt durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^18]: Aufgehoben durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
+[^19]: SR 172.010
+[^20]: SR 814.011
+[^21]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^22]: SR 711
+[^23]: SR 711
+[^24]: SR 711
+[^25]: Aufgehoben durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
+[^26]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^27]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^28]: Eingefügt gemäss Anhang Ziff. 2 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
+[^29]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^30]: [AS 1995 4784]
+[^31]: Eingefügt durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
