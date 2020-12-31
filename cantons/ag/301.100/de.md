@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-12-29"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/2663/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/2910/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 20.01.2009 (Stand 29.12.2018)
+Vom 20.01.2009 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -395,7 +395,15 @@ beschliesst:
 - b) der Ausstieg Betroffener aus der Suchtmittelabhängigkeit unterstützt und
 - c) der Schutz Dritter vor gesundheitsschädigenden Auswirkungen durch Suchtmittelkonsum gewährleistet werden.
 
-<sup>2</sup> Der Kanton ist verantwortlich für die Suchtprävention, die ambulante Suchtberatung sowie den Zugang zur stationären Suchtmitteltherapie. Er sorgt zudem für die Koordination und Vernetzung der Angebote der Suchthilfe.
+<sup>2</sup> Der Kanton ist bezogen auf substanzgebundene sowie substanzungebundene Suchtverhalten verantwortlich für die Suchtprävention, die ambulante Suchtberatung sowie den Zugang zur stationären Suchttherapie. Er sorgt zudem für die Koordination und Vernetzung der Angebote der Suchthilfe. \*
+
+###### § 36a \* Verwendung des Alkoholzehntels
+
+<sup>1</sup> Der vom Bund erhaltene Anteil am Reinertrag aus der Besteuerung der gebrannten Wasser (Alkoholzehntel) gemäss Art. 131 Abs. 3 der Bundesverfassung und gemäss Art. 45 Abs. 2 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz, AlkG) vom 21. Juni 1932[^6], wird zur Bekämpfung der Ursachen und Wirkungen von Suchtproblemen verwendet.
+
+<sup>2</sup> Das zuständige Departement entscheidet über die Verwendung der Mittel des Alkoholzehntels.
+
+<sup>3</sup> Der Regierungsrat regelt das Verfahren durch Verordnung.
 
 ###### § 37 Tabak- und Alkoholprävention; Jugendschutz
 
@@ -403,7 +411,7 @@ beschliesst:
 
 <sup>2</sup> Der Verkauf von Tabakwaren durch Automaten ist zulässig, wenn deren Betreiber durch geeignete Massnahmen den Verkauf an Kinder und Jugendliche unter 16 Jahren verunmöglichen.
 
-<sup>3</sup> Die Gemeinden können zur Kontrolle der Einhaltung der Abgabevorschriften gemäss Absatz 1 und 2 beziehungsweise § 1 Abs. 2 lit. a und b des Gesetzes über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^6] Testkäufe durch Minderjährige vornehmen. Sie können den Vollzug mittels Leistungsvereinbarung Dritten übertragen. Der Regierungsrat legt zur Sicherstellung eines einheitlichen Vollzugs Rahmenbedingungen für die Durchführung der Testkäufe fest.
+<sup>3</sup> Die Gemeinden können zur Kontrolle der Einhaltung der Abgabevorschriften gemäss Absatz 1 und 2 beziehungsweise § 1 Abs. 2 lit. a und b des Gesetzes über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^7] Testkäufe durch Minderjährige vornehmen. Sie können den Vollzug mittels Leistungsvereinbarung Dritten übertragen. Der Regierungsrat legt zur Sicherstellung eines einheitlichen Vollzugs Rahmenbedingungen für die Durchführung der Testkäufe fest.
 
 <sup>4</sup> Die Abgabe von Tabakwaren und alkoholischen Getränken an Kinder und Jugendliche unter 16 Jahren oder von Spirituosen an Kinder und Jugendliche unter 18 Jahren ist verboten. Davon ausgenommen ist die Abgabe durch die Eltern. Vorbehalten bleiben die Bestimmungen des Gastgewerbegesetzes.
 
@@ -436,6 +444,16 @@ beschliesst:
 
 <sup>3</sup> Die sanitätsdienstlichen Transporte werden durch die kantonale Notrufzentrale koordiniert.
 
+###### § 39a \* Pilotprojekte
+
+<sup>1</sup> Der Kanton fördert die Erprobung, Durchführung und Evaluierung neuer Versorgungsmodelle (Pilotprojekte), wenn diese der Erzielung medizinischer, versorgungstechnischer oder wirtschaftlicher Verbesserungen dienen.
+
+<sup>2</sup> Die Pilotprojekte haben die Rechte und Bedürfnisse der Patientinnen und Patienten zu berücksichtigen und dürfen die Versorgungssicherheit sowie die notwendige Qualität der Leistungserbringung nicht beeinträchtigen.
+
+<sup>3</sup> Für eine definierte Dauer kann der Regierungsrat den Trägern von Pilotprojekten durch befristete Verordnung bewilligen, im Rahmen der bundesrechtlichen Vorgaben von bestimmten kantonalen Bestimmungen abzuweichen.
+
+<sup>4</sup> Gesuche zwecks Förderung von Pilotprojekten sind vorgängig unter Darlegung des Finanzbedarfs dem zuständigen Departement einzureichen. Es regelt mit den Trägern von Pilotprojekten die Modalitäten von Pilotprojekten, namentlich die Evaluation und das Controlling, durch Leistungsvertrag.
+
 ###### § 40 Förderung der ärztlichen Grundversorgung
 
 <sup>1</sup> Der Kanton trifft geeignete Massnahmen zur Sicherstellung einer angemessenen ärztlichen Grundversorgung im ambulanten Bereich.
@@ -445,6 +463,10 @@ beschliesst:
 - a) Massnahmen im Bereich Aus-, Weiter- und Fortbildung von Ärztinnen und Ärzten,
 - b) die Organisation des Notfalldiensts,
 - c) weitere Anreizmassnahmen, die der Förderung der ärztlichen Grundversorgung dienen.
+
+<sup>2<sup>bis</sup></sup> Der Kanton fördert psychiatrische gemeindenahe personenzentrierte Angebote. Er kann namentlich mit Leistungserbringenden entsprechender Angebote Leistungsverträge abschliessen. \*
+
+<sup>2<sup>ter</sup></sup> Für die Leistung eines kantonalen Finanzierungsbeitrags gelten die Voraussetzungen gemäss § 17a Abs. 2 Spitalgesetz (SpiG) vom 25. Februar 2003[^8]. \*
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
@@ -519,7 +541,7 @@ beschliesst:
 
 ###### § 40f \* Spezialfinanzierung Ausbildungsverpflichtung
 
-<sup>1</sup> Es wird eine Spezialfinanzierung gemäss § 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^7] mit der Bezeichnung Ausbildungsverpflichtung geführt.
+<sup>1</sup> Es wird eine Spezialfinanzierung gemäss § 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^9] mit der Bezeichnung Ausbildungsverpflichtung geführt.
 
 <sup>2</sup> Erträge der Spezialfinanzierung Ausbildungsverpflichtung sind die geleisteten Ersatzabgaben (Malus) gemäss § 40d Abs. 1.
 
@@ -538,7 +560,7 @@ beschliesst:
 
 ###### § 40h \* Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide der zuständigen kantonalen Behörde gemäss den §§ 40b–g kann innert 30 Tagen seit Zustellung Einsprache erhoben werden. Die allgemeinen Bestimmungen zum Beschwerdeverfahren gemäss §§ 41 ff. des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^8] sind sinngemäss anwendbar, ausgenommen die §§ 45 und 48 Abs. 1 Satz 2 VRPG.
+<sup>1</sup> Gegen Entscheide der zuständigen kantonalen Behörde gemäss den §§ 40b–g kann innert 30 Tagen seit Zustellung Einsprache erhoben werden. Die allgemeinen Bestimmungen zum Beschwerdeverfahren gemäss §§ 41 ff. des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^10] sind sinngemäss anwendbar, ausgenommen die §§ 45 und 48 Abs. 1 Satz 2 VRPG.
 
 <sup>2</sup> Einspracheentscheide können mit Beschwerde ans Verwaltungsgericht angefochten werden.
 
@@ -749,7 +771,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 6. Juli 2009*
 
-*Inkrafttreten: 1. Januar 2010*[^9]
+*Inkrafttreten: 1. Januar 2010*[^11]
 
 2009 S. 194
 
@@ -787,6 +809,11 @@ Schmid
 | 27.06.2017 | 01.01.2018 | § 29 Abs. 2 | geändert | 2017/9-09 |
 | 27.06.2017 | 01.01.2018 | § 31 Abs. 4<sup>bis</sup> | aufgehoben | 2017/9-09 |
 | 05.06.2018 | 29.12.2018 | § 48 Abs. 2 | eingefügt | 2018/7-04 |
+| 30.06.2020 | 01.01.2021 | § 36 Abs. 2 | geändert | 2020/15-07 |
+| 30.06.2020 | 01.01.2021 | § 36a | eingefügt | 2020/15-07 |
+| 30.06.2020 | 01.01.2021 | § 39a | eingefügt | 2020/15-05 |
+| 30.06.2020 | 01.01.2021 | § 40 Abs. 2<sup>bis</sup> | eingefügt | 2020/15-05 |
+| 30.06.2020 | 01.01.2021 | § 40 Abs. 2<sup>ter</sup> | eingefügt | 2020/15-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -806,10 +833,15 @@ Schmid
 | § 31 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 31 Abs. 4<sup>bis</sup> | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-07 |
 | § 31 Abs. 4<sup>bis</sup> | 27.06.2017 | 01.01.2018 | aufgehoben | 2017/9-09 |
+| § 36 Abs. 2 | 30.06.2020 | 01.01.2021 | geändert | 2020/15-07 |
+| § 36a | 30.06.2020 | 01.01.2021 | eingefügt | 2020/15-07 |
 | § 38 Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | 2015/6-04 |
 | § 38 Abs. 2, lit. b) | 23.06.2015 | 01.01.2016 | geändert | 2015/6-04 |
 | § 38 Abs. 2<sup>bis</sup> | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-04 |
 | § 38 Abs. 2<sup>ter</sup> | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-04 |
+| § 39a | 30.06.2020 | 01.01.2021 | eingefügt | 2020/15-05 |
+| § 40 Abs. 2<sup>bis</sup> | 30.06.2020 | 01.01.2021 | eingefügt | 2020/15-05 |
+| § 40 Abs. 2<sup>ter</sup> | 30.06.2020 | 01.01.2021 | eingefügt | 2020/15-05 |
 | § 40a | 04.11.2014 | 01.07.2015 | eingefügt | 2015/3-04 |
 | § 40b | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
 | § 40c | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
@@ -828,7 +860,9 @@ Schmid
 [^3]: SR 832.10
 [^4]: SR 210
 [^5]: SAR 210.300
-[^6]: SAR 970.100
-[^7]: SAR 612.300
-[^8]: SAR 271.200
-[^9]: RRB vom 11. November 2009
+[^6]: SR 680
+[^7]: SAR 970.100
+[^8]: SAR 331.200
+[^9]: SAR 612.300
+[^10]: SAR 271.200
+[^11]: RRB vom 11. November 2009
