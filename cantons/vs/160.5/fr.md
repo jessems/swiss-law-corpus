@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.5"
 title: "Gesetz über die Unvereinbarkeiten"
 lang: "fr"
-version: "2016-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/1586/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/2684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18703"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur les incompatibilités
 
-du 11.02.1998 (état 01.07.2016)
+du 11.02.1998 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -93,7 +93,8 @@ ordonne:
 - b) les membres du Conseil d'Etat;
 - c) les membres des Chambres fédérales;
 - d) les préfets et leurs substituts;
-- e) les membres d'une autorité municipale.
+- e) \* les membres d'une autorité municipale;
+- f) \* les représentants à plein temps du ministère public.
 
 ## 2.2 Incompatibilités tenant à la subordination d'une fonction à une autre fonction
 
@@ -240,6 +241,8 @@ RCV RO/AGS 1998 f 21, 338 | d 22, 366
 | 11.09.2014 | 01.07.2016 | Art. 7 al. 1, e) | modifié | BO/Abl. 40/2014, 27/2016 |
 | 11.09.2014 | 01.07.2016 | Art. 7 al. 1, f) | introduit | BO/Abl. 40/2014, 27/2016 |
 | 11.09.2014 | 01.07.2016 | Art. 9 al. 1 | modifié | BO/Abl. 40/2014, 27/2016 |
+| 13.09.2019 | 01.01.2021 | Art. 9 al. 1, e) | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 9 al. 1, f) | introduit | RO/AGS 2020-054 |
 
 # Tableau des modifications par disposition
 
@@ -253,3 +256,5 @@ RCV RO/AGS 1998 f 21, 338 | d 22, 366
 | Art. 7 al. 1, e) | 11.09.2014 | 01.07.2016 | modifié | BO/Abl. 40/2014, 27/2016 |
 | Art. 7 al. 1, f) | 11.09.2014 | 01.07.2016 | introduit | BO/Abl. 40/2014, 27/2016 |
 | Art. 9 al. 1 | 11.09.2014 | 01.07.2016 | modifié | BO/Abl. 40/2014, 27/2016 |
+| Art. 9 al. 1, e) | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 9 al. 1, f) | 13.09.2019 | 01.01.2021 | introduit | RO/AGS 2020-054 |
