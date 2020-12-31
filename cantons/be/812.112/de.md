@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/105477/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/202026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 812.112
 
 Spitalversorgungsverordnung (SpVV)
-vom 23.10.2013 (Stand 01.07.2018)
+vom 23.10.2013 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4, Artikel 5, Artikel 39 Absatz 2, Artikel 54 Absatz 3, Artikel
@@ -30,9 +30,8 @@ beschliesst:
 Art. 1
 Wahl
 1
-Der Regierungsrat wählt auf Antrag der Gesundheits- und Fürsorgedirektion
-die Präsidentinnen oder Präsidenten der Kommissionen. Die Direktorin oder
-der Direktor der Gesundheits- und Fürsorgedirektion wählt die weiteren Mitglieder.
+Der Regierungsrat wählt auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion die Präsidentinnen oder Präsidenten der Kommissionen. Die Direktorin oder der Direktor der Gesundheits-, Sozial- und Integrationsdirektion
+wählt die weiteren Mitglieder. *
 1a
 
 Der Bernjurassische Rat und der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel werden vorgängig zu den Mitgliedern
@@ -76,9 +75,10 @@ Die Entschädigung richtet sich nach der Verordnung vom 2. Juli 1980 über die
 Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1).
 2
 
-Die Entschädigung für beigezogene Sachverständige wird von der Gesundheits- und Fürsorgedirektion auf Antrag der Kommission festgesetzt und getragen.
+Die Entschädigung für beigezogene Sachverständige wird von der Gesundheits-, Sozial- und Integrationsdirektion auf Antrag der Kommission festgesetzt
+und getragen. *
 Art. 4
-Fachausschüsse
+Fachausschüsse *
 1
 Die Kommissionen können Fachausschüsse zur Beratung bestimmter Fragestellungen aus ihrem Fachbereich einsetzen.
 
@@ -90,7 +90,8 @@ Mitgliedern.
 2
 
 Ihr gehören insbesondere Vertreterinnen und Vertreter der Leistungserbringer,
-der Versicherer, der Patientenorganisationen, weiterer Organisationen des Gesundheitswesens, eine Vertretung der Gesundheits- und Fürsorgedirektion sowie je ein Mitglied der Kommission Psychiatrie und der Kommission Rettungswesen an.
+der Versicherer, der Patientenorganisationen, weiterer Organisationen des Gesundheitswesens, eine Vertretung der Gesundheits-, Sozial- und Integrationsdirektion sowie je ein Mitglied der Kommission Psychiatrie und der Kommission
+Rettungswesen an. *
 3
 
 Die verschiedenen Fachbereiche sind angemessen vertreten.
@@ -115,7 +116,7 @@ BSG 152.256
 2
 
 Ihr gehören insbesondere Vertreterinnen und Vertreter der Institutionen der
-Psychiatrieversorgung, der Patientenorganisationen, weiterer Fachbereiche sowie der Gesundheits- und Fürsorgedirektion an.
+Psychiatrieversorgung, der Patientenorganisationen, weiterer Fachbereiche sowie der Gesundheits-, Sozial- und Integrationsdirektion an. *
 3
 
 Die Kommission Psychiatrie nimmt Stellung zu Fragen der Psychiatrieversorgung, insbesondere betreffend gesamtschweizerischen und internationalen
@@ -129,7 +130,7 @@ Mitgliedern.
 2
 
 Ihr gehören insbesondere Vertreterinnen und Vertreter der Institutionen der
-Rettungsversorgung, der Patientenorganisationen, weiterer Fachbereiche sowie der Gesundheits- und Fürsorgedirektion an.
+Rettungsversorgung, der Patientenorganisationen, weiterer Fachbereiche sowie der Gesundheits-, Sozial- und Integrationsdirektion an. *
 3
 
 Die Kommission Rettungswesen nimmt Stellung zu Fragen der Versorgung
@@ -145,8 +146,7 @@ einen Leistungsvertrag zur Führung einer Ombudsstelle ab.
 Art. 9
 Aufgaben
 1
-Die Ombudsstelle vermittelt zwischen den Beteiligten, schlägt einvernehmliche Lösungen vor, kann Empfehlungen aussprechen und informiert die Gesundheits- und Fürsorgedirektion, wenn sie behördliche Massnahmen als
-angezeigt erachtet.
+Die Ombudsstelle vermittelt zwischen den Beteiligten, schlägt einvernehmliche Lösungen vor, kann Empfehlungen aussprechen und informiert die Gesundheits-, Sozial- und Integrationsdirektion, wenn sie behördliche Massnahmen als angezeigt erachtet. *
 2
 
 Sie kann mit dem Einverständnis der Patientin oder des Patienten Einblick in
@@ -240,8 +240,8 @@ Grund- und Notfallversorgung gilt Absatz 1 Buchstabe a sinngemäss.
 Art. 12
 Vorbereitung der Beschlüsse
 1
-Die Gesundheits- und Fürsorgedirektion bereitet unter Einbezug der Finanzdirektion die im Rahmen der Eigentümerstrategie erforderlichen Beschlüsse des
-Regierungsrates vor.
+Die Gesundheits-, Sozial- und Integrationsdirektion bereitet unter Einbezug
+der Finanzdirektion die im Rahmen der Eigentümerstrategie erforderlichen Beschlüsse des Regierungsrates vor. *
 Art. 13
 Inhalt
 1
@@ -250,7 +250,7 @@ die Versorgung der Bevölkerung mit Spital- und Rettungsleistungen vorrangig
 durch folgende Instrumente gewährleistet:
 a
 b
-c
+c*
 d
 
 1)
@@ -286,20 +286,12 @@ die Anforderungen an die Organisation der Aktiengesellschaft, insbesondere betre
 3.3 Administrative Zuordnung der Universitätsspitäler *
 Art. 14
 1
-Die beiden Universitätsspitäler sind hinsichtlich der nach KVG und SpVG geregelten Leistungserbringung administrativ der Gesundheits- und Fürsorgedirektion zugeordnet. *
+Die beiden Universitätsspitäler sind hinsichtlich der nach KVG und SpVG geregelten Leistungserbringung administrativ der Gesundheits-, Sozial- und Integrationsdirektion zugeordnet. *
 
 3.4 Verhältnis der Universitätsspitäler zur Universität
 Art. 15
-1
+1–3
 …*
-2
-
-…*
-
-3
-
-…*
-
 4
 
 Die Rektorin oder der Rektor der Universität ist Mitglied des jeweiligen Verwaltungsrats der beiden Universitätsspitäler. *
@@ -316,21 +308,21 @@ die beiden Direktorinnen oder Direktoren Lehre und Forschung der Universitätssp
 Im Fakultätskollegium der medizinischen Fakultät sitzen als Mitglieder ein *
 a
 b
+c
+d
 
 die beiden Vorsitzenden der Geschäftsleitung der Universitätsspitäler,
 die beiden ärztlichen Direktorinnen oder Direktoren der Universitätsspitäler,
+die beiden Direktorinnen oder Direktoren Lehre und Forschung der Universitätsspitäler,
+ein Mitglied des jeweiligen Verwaltungsrats der Universitätsspitäler, wobei
+das Wahlrecht dem jeweiligen Verwaltungsrat zusteht und
 
 7
 
 812.112
 
-c
-
-die beiden Direktorinnen oder Direktoren Lehre und Forschung der Universitätsspitäler,
-d
-ein Mitglied des jeweiligen Verwaltungsrats der Universitätsspitäler, wobei
-das Wahlrecht dem jeweiligen Verwaltungsrat zusteht und
 e
+
 zwei an den Universitätsspitälern tätige Assistenzärztinnen oder Assistenzärzte sowie zwei an den Universitätsspitälern tätige Oberärztinnen
 oder Oberärzte, wobei das Wahlrecht den Universitätsspitälern zusteht.
 7
@@ -350,23 +342,50 @@ an diesen Sitzungen teil. *
 Art. 15a *
 
 Spitalseelsorge
-1. Anzahl Stellen
+1. Konzept und Tätigkeitsbericht *
 1
-Die Listenspitäler stellen pro 33 Vollzeitstellen im Pflegebereich mindestens
-zehn Stellenprozent in der Seelsorge sicher.
-2
+Das im Kanton Bern gelegene Listenspital *
+a*
 
-Sie können die Spitalseelsorge gemeinsam mit einem in der Nähe gelegenen
-Listenspital sicherstellen, wenn sie in ihrem Betrieb weniger als 1,5 Vollzeitstellen in der Seelsorge erreichen.
-Art. 15b * 2. Massnahmen
-1
-Die Listenspitäler gewährleisten durch geeignete Massnahmen allen Patientinnen und Patienten sowie ihren Angehörigen unabhängig von ihrer Religion
-den Zugang zu seelsorglichen Leistungen.
+legt dem Spitalamt in einem Konzept dar, wie es die Spitalseelsorge für
+alle Patientinnen und Patienten sowie deren Angehörige sicherstellt,
+b * reicht dem Spitalamt jährlich einen Tätigkeitsbericht ein.
+2
+Das Konzept zeigt auf: *
+a*
+b*
+c*
+d*
+e*
+f*
+
+die spezialisierte spirituelle und die individuelle ethische Begleitung der
+Patientinnen und Patienten sowie derer Angehörigen, insbesondere auch
+in Krisensituationen,
+das Angebot von religiösen Feiern und Ritualen,
+die reguläre Anwesenheit und Erreichbarkeit der spitalseelsorgerischen
+Ansprechperson, insbesondere auch in existentiellen Krisen, und die Vermittlung von geeigneten weiteren seelsorgerischen Ansprechpersonen,
+die Einbindung der spitalseelsorgerischen Ansprechperson in das Behandlungsteam, den betrieblichen Alltag und die interne Kommunikation
+des Listenspitals,
+den Rückzugsort für Patientinnen und Patienten sowie deren Angehörige,
+die Bekanntmachung des seelsorgerischen Angebots,
 
 812.112
+g*
 
 8
 
+die Schulung des Spitalpersonals über die Angebote und Prozesse der
+Spitalseelsorge.
+
+Art. 15b * 2. Spitalseelsorgerische Ansprechperson *
+1
+Die spitalseelsorgerische Ansprechperson des Listenspitals verfügt über
+einen Masterabschluss in Theologie oder über eine gleichwertige Ausbildung
+und hat eine Spezialausbildung abgeschlossen, die zur begleitenden und beratenden Praxis qualifiziert. *
+2
+
+Das Listenspital stellt ihr einen geeigneten Arbeitsplatz im Betrieb zur Verfügung. *
 Art. 16
 Rechnungslegungsstandard
 1
@@ -394,15 +413,7 @@ umfasst die Gebäude und die weitere Infrastruktur. *
 2
 
 Die weitere Infrastruktur umfasst insbesondere die Medizinaltechnik, die Informatik, das Mobiliar und die Fahrzeuge. *
-3
-
-…*
-
-4
-
-…*
-
-5
+3–5
 
 …*
 
@@ -410,8 +421,11 @@ Art. 18a * 2. Erhebung und Lieferung der Daten
 1
 Die Listenspitäler und Listengeburtshäuser erheben die Daten gemäss Anhang 5 über den Zustand, die Massnahmenplanung und die Finanzierung der
 in ihrem Eigentum stehenden Gebäude.
+
+9
 2
 
+812.112
 Sie erheben die Daten gemäss Anhang 5 über die gemieteten Gebäude.
 
 3
@@ -419,16 +433,11 @@ Sie erheben die Daten gemäss Anhang 5 über die gemieteten Gebäude.
 Sie erheben mit geeigneten Methoden den Finanzbedarf, um ihre weitere Infrastruktur zu refinanzieren.
 4
 
-Sie liefern die nach den Absätzen 1 bis 3 erhobenen Daten innert der in Anhang 5 genannten Fristen an die Gesundheits- und Fürsorgedirektion.
+Sie liefern die nach den Absätzen 1 bis 3 erhobenen Daten innert der in Anhang 5 genannten Fristen an die Gesundheits-, Sozial- und Integrationsdirektion. *
 5
 
 Das Spitalamt organisiert und finanziert die Ersterhebung der Daten über den
 Zustand der Gebäude.
-
-9
-
-812.112
-
 Art. 19
 3. Auswertung *
 1
@@ -436,7 +445,8 @@ Das Spitalamt wertet die von den Listenspitälern und Listengeburtshäusern
 erhaltenen Daten aus.
 2
 
-Die Gesundheits- und Fürsorgedirektion fasst ihre Erkenntnisse aus der Auswertung in einem Bericht zusammen.
+Die Gesundheits-, Sozial- und Integrationsdirektion fasst ihre Erkenntnisse
+aus der Auswertung in einem Bericht zusammen. *
 3
 
 Sie bringt diesen Bericht dem Regierungsrat zur Kenntnis und pflegt auf dessen Grundlage mit den einzelnen Listenspitälern und Listengeburtshäusern
@@ -452,8 +462,8 @@ Das Spitalamt rechnet die pauschale Abgeltung nach Artikel 58 SpVG im Folgejahr 
 3.6.2 Ambulante psychiatrische Spitalversorgungsleistungen *
 Art. 20a * Leistungskategorien und einzelne Leistungen
 1
-Die Gesundheits- und Fürsorgedirektion kann den Listenspitälern Pauschalen
-für die folgenden Leistungskategorien entrichten:
+Die Gesundheits-, Sozial- und Integrationsdirektion kann den Listenspitälern
+Pauschalen für die folgenden Leistungskategorien entrichten: *
 a
 b
 c
@@ -466,29 +476,30 @@ Vorhalteleistungen.
 2
 Der Leistungsvertrag legt die einzelnen psychiatrischen Leistungen einer
 Leistungskategorie fest.
-Art. 20b *
-
-Pauschalen
-1. Bestandteile
-1
-Die Gesundheits- und Fürsorgedirektion kann den Listenspitälern für jede einzelne Leistung nach Artikel 20a Absatz 2 eine Pauschale pro Stunde entrichten.
-2
-
-a
-b
-c
-
-Die Pauschale wird berechnet aus
-den Lohnkosten,
-dem standardisierten prozentualen Zuschlag,
-dem Zuschlag für Support- und Managementkosten,
 
 812.112
 
 10
 
+Art. 20b *
+
+Pauschalen
+1. Bestandteile
+1
+Die Gesundheits-, Sozial- und Integrationsdirektion kann den Listenspitälern
+für jede einzelne Leistung nach Artikel 20a Absatz 2 eine Pauschale pro Stunde entrichten. *
+2
+
+Die Pauschale wird berechnet aus
+
+a
+b
+c
 d
 
+den Lohnkosten,
+dem standardisierten prozentualen Zuschlag,
+dem Zuschlag für Support- und Managementkosten,
 dem Zuschlag für Aus- und Weiterbildungskosten, die im Zusammenhang
 mit einem anerkannten Lehrgang entstehen.
 3
@@ -517,19 +528,21 @@ Der standardisierte prozentuale Zuschlag wird in folgenden Schritten berechnet:
 a
 b
 c
-d
 
 Die Kosten für Sozialleistungen, die Sachkosten und die Gemeinkosten
 einschliesslich Anlagenutzungskosten werden für jedes Listenspital anhand der Kostenrechnung ermittelt.
 Die Kosten nach Buchstabe a werden für jedes Listenspital als prozentualer Anteil seiner Lohnkosten ermittelt.
 Aus den Anteilen aller Listenspitäler nach Buchstabe b wird der Mittelwert
 innerhalb einer Standardabweichung ermittelt.
-Die Lohnkosten pro Stunde für eine einzelne Leistung werden um den
-Mittelwert nach Buchstabe c erhöht.
 
 11
 
 812.112
+
+d
+
+Die Lohnkosten pro Stunde für eine einzelne Leistung werden um den
+Mittelwert nach Buchstabe c erhöht.
 
 Art. 20e * 4. Zuschlag für Support- und Managementkosten
 1
@@ -572,26 +585,24 @@ Art. 20g * 6. Neuberechnung
 1
 Die Pauschalen werden in der Regel alle drei Jahre neu berechnet.
 
-3.6.3 Besondere ambulante psychiatrische
-Spitalversorgungsleistungen *
-Art. 20h *
-1
-Die Gesundheits- und Fürsorgedirektion kann den Listenspitälern Pauschalen
-für folgende Leistungen entrichten:
-a
-b
-
-von Dritten erbrachte Übersetzungsleistungen,
-Schultransportleistungen,
-
 812.112
 
 12
 
+3.6.3 Besondere ambulante psychiatrische
+Spitalversorgungsleistungen *
+Art. 20h *
+1
+Die Gesundheits-, Sozial- und Integrationsdirektion kann den Listenspitälern
+Pauschalen für folgende Leistungen entrichten: *
+a
+b
 c
 d
 e
 
+von Dritten erbrachte Übersetzungsleistungen,
+Schultransportleistungen,
 Notfall- und Bereitschaftsdienste,
 von einer Patientin oder einem Patienten nicht bezogene Leistungen,
 innerhalb der Tagesklinik erbrachte Rapportleistungen.
@@ -615,43 +626,42 @@ Pflegetage dividiert, die das Listenspital während des Vorjahres im Rahmen
 des KVG leistete.
 4
 
-Die Pauschale pro Jahr für Notfall- und Bereitschaftsdienste beträgt
-
 a
+b
+c
+d
 
+Die Pauschale pro Jahr für Notfall- und Bereitschaftsdienste beträgt
 40‘000 Franken pro versorgter Bevölkerungseinheit von 50‘000 Personen,
 wenn im Listenspital rund um die Uhr eine qualifizierte Fachperson telefonisch erreichbar ist,
-b
 80‘000 Franken pro versorgter Bevölkerungseinheit von 50‘000 Personen,
 wenn das Listenspital mit mobilen Kriseninterventionsteams täglich von 8
 bis 22 Uhr einsatzbereit ist,
-c
 40‘000 Franken pro versorgter Bevölkerungseinheit von 50‘000 Personen,
 wenn das Listenspital mit mobilen Kriseninterventionsteams täglich von 8
 bis 18 Uhr einsatzbereit ist,
-d
 100‘000 Franken pro beteiligtes Spital, wenn ein Bereitschaftsdienst für
 Notfälle sowie ein fachärztlicher psychiatrischer Hintergrunddienst im
 Spital und am Wohnort rund um die Uhr einsatzbereit sind,
+
+13
+
+812.112
+
 e
+
 50‘000 Franken pro beteiligtes Spital, wenn ein Bereitschaftsdienst für
 Notfälle sowie ein fachärztlicher psychiatrischer Hintergrunddienst im
 Spital rund um die Uhr einsatzbereit sind.
 5
 Die Pauschale für nicht bezogene Leistungen beträgt
 a
-b
 
 einen Viertel der nach Artikel 20b bis 20f berechneten Pauschale für die
 bereitgestellte ambulante Leistung,
+b
 die Hälfte der nach Artikel 20b bis 20f berechneten Pauschale für die bereitgestellte tagesklinische Leistung.
-
-13
-
-812.112
-
 6
-
 Die Pauschale, die der Kanton pro Pflegetag in der Tagesklinik für Rapportleistungen entrichtet, berechnet sich analog nach Artikel 20b bis 20f aus den
 durchschnittlichen Kosten aller Listenspitäler pro Pflegetag.
 7
@@ -675,8 +685,8 @@ Hypotheken gesichert wird.
 Art. 22
 Laufzeit *
 1
-Die Gesundheits- und Fürsorgedirektion gewährt die Darlehen in der Regel
-für maximal zehn Jahre.
+Die Gesundheits-, Sozial- und Integrationsdirektion gewährt die Darlehen in
+der Regel für maximal zehn Jahre. *
 2
 
 Sie kann insbesondere bei Bauvorhaben längere Laufzeiten festlegen.
@@ -684,17 +694,22 @@ Sie kann insbesondere bei Bauvorhaben längere Laufzeiten festlegen.
 Art. 23
 Berichterstattung *
 1
-Die Listenspitäler und Listengeburtshäuser erstatten der Gesundheits- und
-Fürsorgedirektion mindestens jährlich Bericht über den Stand der Restrukturierungen oder der Investitionsvorhaben, die mit den Darlehen finanziert werden.
+Die Listenspitäler und Listengeburtshäuser erstatten der Gesundheits-,
+Sozial- und Integrationsdirektion mindestens jährlich Bericht über den Stand
+der Restrukturierungen oder der Investitionsvorhaben, die mit den Darlehen finanziert werden. *
+
+812.112
+
+14
+
 2
 
-Die Gesundheits- und Fürsorgedirektion bestimmt in der Verfügung, mit der
-das Darlehen gewährt wird, den Zeitpunkt und den näheren Inhalt der Berichterstattung.
+Die Gesundheits-, Sozial- und Integrationsdirektion bestimmt in der Verfügung, mit der das Darlehen gewährt wird, den Zeitpunkt und den näheren Inhalt der Berichterstattung. *
 Art. 24
 Rückerstattung *
 1
-Die Gesundheits- und Fürsorgedirektion legt die jährliche Rückerstattungsrate
-des Darlehens für die ganze Dauer der Darlehensgewährung im Voraus fest.
+Die Gesundheits-, Sozial- und Integrationsdirektion legt die jährliche Rückerstattungsrate des Darlehens für die ganze Dauer der Darlehensgewährung im
+Voraus fest. *
 2
 
 Sie berücksichtigt die finanziellen Möglichkeiten des Listenspitals oder des
@@ -702,11 +717,6 @@ Listengeburtshauses sowie die Art des finanzierten Vorhabens.
 3
 
 Vorzeitige Rückzahlungen des gesamten Darlehens oder der jährlichen Rückerstattungsrate sind zulässig.
-
-812.112
-
-14
-
 Art. 24a * Endabrechnung aus Leistungsverträgen
 1
 Das Spitalamt verfügt die Endabrechnungen aus den Leistungsverträgen spätestens ein Jahr nach Vertragsende.
@@ -732,9 +742,12 @@ betreibt das Informations- und Einsatzsystem Sanität (IES).
 Art. 26
 Mittelbewirtschaftung
 1
-Die Gesundheits- und Fürsorgedirektion kann die einheitliche Beschaffung
-und den einheitlichen Einsatz der Infrastruktur von Leistungserbringern durch
-Verordnung regeln.
+Die Gesundheits-, Sozial- und Integrationsdirektion kann die einheitliche Beschaffung und den einheitlichen Einsatz der Infrastruktur von Leistungserbringern durch Verordnung regeln. *
+
+15
+
+812.112
+
 Art. 26a * Anwendbare Bestimmungen
 1
 Artikel 18 bis 19 und 24a sind für Leistungserbringer nach Artikel 84, 87 und
@@ -748,17 +761,12 @@ Art. 27a *
 Finanzierung
 1. Abgeltung für die Aufrechterhaltung der Einsatzbereitschaft
 1
-Der Kanton entrichtet den Rettungsdiensten eine Abgeltung für die Aufrechterhaltung der Einsatzbereitschaft. Sie entspricht höchstens der Differenz zwischen dem genormten Betriebsaufwand und den Erträgen.
+Der Kanton entrichtet den Rettungsdiensten eine Abgeltung für die Aufrechterhaltung der Einsatzbereitschaft. Sie entspricht höchstens der Differenz zwischen dem genormten Betriebsaufwand und den Erträgen. *
 2
 
 Der genormte Betriebsaufwand beträgt 1‘754‘572 Franken pro Rettungsteam
 und Jahr mit elf Vollzeitstellen, wobei die notärztlichen Stellen darin enthalten
 sind.
-
-15
-
-812.112
-
 3
 
 Sofern der Rettungsdienst den Versicherten oder deren Versicherern die geleisteten Einsätze nicht kostendeckend in Rechnung gestellt hat, wird die Abgeltung um den nicht in Rechnung gestellten Betrag gekürzt.
@@ -772,8 +780,8 @@ wird die Abgeltung um diese Erträge gekürzt.
 Art. 27b * 2. Änderung des genormten Betriebsaufwands
 1
 Der genormte Betriebsaufwand wird alle drei Jahre zwischen den Kosten des
-zweit- und drittgünstigsten Rettungsdienstes, mit denen die Gesundheits- und
-Fürsorgedirektion in den vorangehenden drei Jahren Leistungsverträge abgeschlossen hat, neu festgelegt.
+zweit- und drittgünstigsten Rettungsdienstes, mit denen die Gesundheits-,
+Sozial- und Integrationsdirektion in den vorangehenden drei Jahren Leistungsverträge abgeschlossen hat, neu festgelegt. *
 2
 
 Er kann im Leistungsvertrag erhöht werden, wenn die regionale Versorgung
@@ -788,6 +796,11 @@ Art. 29
 1
 Der Kanton schliesst mit den Leistungserbringern einen Mietvertrag ab, wenn
 sie im Eigentum des Kantons stehende Bauten und Einrichtungen nutzen.
+
+812.112
+
+16
+
 Art. 30
 5. Verzinsung und Rückerstattung von Darlehen *
 1
@@ -797,14 +810,9 @@ Die Modalitäten von Darlehen an die Erbringer von Rettungsleistungen richten si
 5.1 Ärztliche und pharmazeutische Weiterbildung
 Art. 31
 1
-Die Gesundheits- und Fürsorgedirektion entrichtet den Leistungserbringern
-für die ärztliche und pharmazeutische Weiterbildung eine Pauschale von
-15'000 Franken pro Jahr und Vollzeitäquivalent. *
-
-812.112
+Die Gesundheits-, Sozial- und Integrationsdirektion entrichtet den Leistungserbringern für die ärztliche und pharmazeutische Weiterbildung eine Pauschale
+von 15'000 Franken pro Jahr und Vollzeitäquivalent. *
 2
-
-16
 
 Die Pauschale wird gewährt für
 
@@ -840,6 +848,10 @@ Der Standard legt fest, wie viele Aus- oder Weiterbildungswochen ein Leistungser
 
 Anhang 2 enthält die Standards für die einzelnen Gesundheitsberufe.
 
+17
+
+812.112
+
 Art. 34
 Gewichtung der Aus- und Weiterbildungen
 1
@@ -860,11 +872,6 @@ Weiterbildung stehende Person verursacht.
 3
 
 Anhang 4 enthält die Abgeltungen für die einzelnen Aus- und Weiterbildungen.
-
-17
-
-812.112
-
 Art. 36
 
 Aus- und Weiterbildungsleistung
@@ -896,10 +903,15 @@ aus der Summe der Frankenbeträge gemäss Absatz 2.
 
 Sie ergibt sich für die einzelne von einem Leistungserbringer erbrachte Ausoder Weiterbildung aus der Multiplikation von
 a
+
+Anzahl Vollzeitstellen des Leistungserbringers im betreffenden Gesundheitsberuf,
+
+812.112
 b
 c
 
-Anzahl Vollzeitstellen des Leistungserbringers im betreffenden Gesundheitsberuf,
+18
+
 Abgeltung gemäss Artikel 35 Absatz 3,
 Standard gemäss Artikel 33 Absatz 3.
 
@@ -907,16 +919,11 @@ Art. 39
 Abgeltung der Aus- und Weiterbildungsleistung
 1
 Das Spitalamt entrichtet für die durch den Leistungserbringer erbrachte Ausund Weiterbildungsleistung die Abgeltung gemäss Anhang 4, abzüglich der
-Vergütungen für die Aus- und Weiterbildungsleistung, die der Leistungserbringer gemäss KVG erhält.
+Vergütungen für die Aus- und Weiterbildungsleistung, die der Leistungserbringer gemäss KVG erhält. *
 2
 
 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und
 Weiterbildungsleistung unter der Summe, die der Leistungserbringer nach Artikel 38 Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt der Leistungserbringer die Differenz an das Spitalamt.
-
-812.112
-
-18
-
 3
 
 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und
@@ -924,8 +931,8 @@ Weiterbildungsleistung über der Summe, die der Leistungserbringer nach Artikel 
 Art. 40
 Ausgleichszahlung
 1
-Der Leistungserbringer hat eine Ausgleichszahlung an die Gesundheits- und
-Fürsorgedirektion zu leisten, wenn die erbrachte Aus- und Weiterbildungsleistung mehr als zehn Prozent unter der geforderten Aus- und Weiterbildungsleistung gemäss Artikel 37 Absatz 1 liegt.
+Der Leistungserbringer hat eine Ausgleichszahlung an die Gesundheits-,
+Sozial- und Integrationsdirektion zu leisten, wenn die erbrachte Aus- und Weiterbildungsleistung mehr als zehn Prozent unter der geforderten Aus- und Weiterbildungsleistung nach Artikel 37 Absatz 1 liegt. *
 2
 
 Die Höhe der Ausgleichszahlung entspricht der dreifachen Differenz nach Artikel 39 Absatz 2.
@@ -938,6 +945,10 @@ dem dreifachen Betrag, der sich aus der Multiplikation der prozentualen Abweichu
 
 Das Spitalamt legt die Ausgleichszahlung durch Verfügung fest.
 
+19
+
+812.112
+
 5a Beirat für medizinische Innovationen *
 Art. 40a * Zusammensetzung
 1
@@ -949,8 +960,8 @@ b
 je zwei Vertretungen der beiden Universitätsspitäler,
 je zwei Vertretungen der beiden grössten Verbände bernischer Listenspitäler.
 2
-Die Gesundheits- und Fürsorgedirektion ernennt die Mitglieder auf Antrag der
-Universitätsspitäler und Verbände.
+Die Gesundheits-, Sozial- und Integrationsdirektion ernennt die Mitglieder auf
+Antrag der Universitätsspitäler und Verbände. *
 3
 
 Die Amtsdauer beträgt vier Jahre. Die Mitglieder sind wiederwählbar.
@@ -959,11 +970,6 @@ Art. 40b * Beschlussfähigkeit
 1
 Der Beirat ist beschlussfähig, wenn mindestens sechs Mitglieder anwesend
 sind.
-
-19
-
-812.112
-
 Art. 40c * Aufgaben
 1
 Der Beirat prüft, ob die Beitragsgesuche die Voraussetzungen für Beiträge
@@ -985,13 +991,16 @@ Art. 40e * Vorsitz und Sekretariat
 Die Vorsteherin oder der Vorsteher des Spitalamts führt von Amtes wegen
 den Vorsitz des Beirats und hat kein Stimmrecht.
 2
+3
 
 Das Spitalamt führt das Sekretariat des Beirats.
 
-3
-
 Es holt bei den Gesuchstellerinnen und Gesuchstellern insbesondere die Zustimmung ein, die beim Spitalamt eingereichten Beitragsgesuche dem Beirat
 zur Prüfung zu unterbreiten.
+
+812.112
+
+20
 
 6 Aufsicht und Betriebsbewilligung
 6.1 Allgemeine Bewilligungsvoraussetzung
@@ -1012,16 +1021,11 @@ b
 im medizinischen Bereich über eine ärztliche Leitung,
 über genügend und angemessen qualifiziertes Personal entsprechend
 dem Behandlungs- und Pflegebedarf der Patientinnen und Patienten
-
-812.112
 2
-
-a
+Ein Geburtshaus verfügt
+a*
 b
 
-20
-
-Ein Geburtshaus verfügt
 über eine Leitung durch Hebammen oder Entbindungspfleger,
 über genügend und angemessen qualifiziertes Personal entsprechend
 dem Behandlungs- und Pflegebedarf der Patientinnen.
@@ -1052,6 +1056,11 @@ Pharmazeutische Versorgung
 1
 Die pharmazeutische Versorgung in einem Spital wird durch eine betriebsinterne Spitalapotheke und in einem Geburtshaus oder einem Leistungserbringer
 der übrigen institutionellen akutmedizinischen Versorgung durch eine betriebsinterne Privatapotheke gewährleistet.
+
+21
+
+812.112
+
 2
 
 Wenn das Führen einer eigenen Spital- oder Privatapotheke aus betrieblichen
@@ -1070,11 +1079,6 @@ Art. 46
 Ärztliche Leitung und pharmazeutische Betreuung
 1
 Der Rettungsdienst verfügt im medizinischen Bereich über eine ärztliche Leitung.
-
-21
-
-812.112
-
 2
 
 Eine Leiterin oder ein Leiter muss im Besitz eines Fähigkeitsausweises in
@@ -1102,14 +1106,24 @@ die Anzahl Transportmittel sowie deren Ausrüstung.
 7 Datenlieferung
 Art. 48
 1
-Die Erbringer von Spitalleistungen und die Geburtshäuser liefern der Gesundheits- und Fürsorgedirektion die Daten gemäss Anhang 5.
+Die Erbringer von Spitalleistungen und die Geburtshäuser liefern der Gesundheits-, Sozial- und Integrationsdirektion die Daten gemäss Anhang 5. *
 2
 
-Die Erbringer von Rettungsleistungen liefern der Gesundheits- und Fürsorgedirektion die Daten gemäss Anhang 6.
+Die Erbringer von Rettungsleistungen liefern der Gesundheits-, Sozial- und
+Integrationsdirektion die Daten gemäss Anhang 6. *
+
+812.112
+
+22
+
 3
 
 Das Spitalamt kann weitere Daten erheben, die für die Aufsichtstätigkeit erforderlich sind. Die Daten sind so weit zu anonymisieren, dass Rückschlüsse auf
 andere Personen als die Leistungserbringer ausgeschlossen sind.
+4
+
+Die Leistungserbringer übermitteln dem Spitalamt die Daten gemäss den Ziffern 1, 5, 5a sowie 6 bis 6b des Anhangs 5 auf der elektronischen Plattform, die
+ihnen das Spitalamt zur Verfügung stellt. *
 
 8 Übergangsbestimmungen
 Art. 49 *
@@ -1122,11 +1136,6 @@ Kostenrechnungsstandard
 Die im Kanton Bern gelegenen Listenspitäler weisen bis am 31. Dezember
 2015 gegenüber dem Spitalamt nach, dass ihre nach Artikel 17 erstellte
 Kostenrechnung zertifiziert ist.
-
-812.112
-
-22
-
 Art. 50a * Ambulante psychiatrische Spitalversorgungsleistungen
 1
 Die Abgeltung, die der Kanton einem Listenspital für die Erbringung von ambulanten psychiatrischen Spitalversorgungsleistungen entrichtet, darf von der
@@ -1157,6 +1166,10 @@ Art. 53 *
 
 …
 
+23
+
+812.112
+
 9 Schlussbestimmungen
 Art. 54
 Änderung eines Erlasses
@@ -1171,23 +1184,18 @@ Aufhebung eines Erlasses
 1
 Die Spitalversorgungsverordnung vom 30. November 2005 (SpVV) (BSG
 812.112) wird aufgehoben.
-
-1)
-2)
-
-BSG 860.111
-BSG 842.111.2
-
-23
-
-812.112
-
 Art. 57
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 Bern, 23. Oktober 2013
+
+1)
+2)
+
+BSG 860.111
+BSG 842.111.2
 
 Im Namen des Regierungsrates
 Der Präsident: Neuhaus
@@ -1546,12 +1554,18 @@ Anhang 5
 
 09.11.2016
 23.05.2018
+18.11.2020
+18.11.2020
 
 01.01.2017
 01.07.2018
+01.01.2021
+01.01.2021
 
 Anhang 6
 Art. 1 Abs. 1a
+Art. 1 Abs. 1
+Art. 3 Abs. 2
 
 Änderung
 eingefügt
@@ -1597,6 +1611,8 @@ Name und Inhalt
 geändert
 Inhalt geändert
 eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 16-070
@@ -1641,21 +1657,270 @@ BAG-Fundstelle
 16-077
 16-077
 18-043
+20-126
+20-126
 
 812.112
+Beschluss
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 
 26
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+Art. 4
+Art. 5 Abs. 2
+Art. 6 Abs. 2
+Art. 7 Abs. 2
+Art. 9 Abs. 1
+Art. 12 Abs. 1
+Art. 13 Abs. 1, c
+Art. 14 Abs. 1
+Art. 15a
+Art. 15a Abs. 1
+Art. 15a Abs. 1, a
+Art. 15a Abs. 1, b
+Art. 15a Abs. 2
+Art. 15a Abs. 2, a
+Art. 15a Abs. 2, b
+Art. 15a Abs. 2, c
+Art. 15a Abs. 2, d
+Art. 15a Abs. 2, e
+Art. 15a Abs. 2, f
+Art. 15a Abs. 2, g
+Art. 15b
+Art. 15b Abs. 1
+Art. 15b Abs. 2
+Art. 18a Abs. 4
+Art. 19 Abs. 2
+Art. 20a Abs. 1
+Art. 20b Abs. 1
+Art. 20h Abs. 1
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 24 Abs. 1
+Art. 26 Abs. 1
+Art. 27a Abs. 1
+Art. 27b Abs. 1
+Art. 31 Abs. 1
+Art. 39 Abs. 1
+Art. 40 Abs. 1
+Art. 40a Abs. 2
+Art. 42 Abs. 2, a
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 4
+Anhang 5
+Anhang 6
+
+Änderung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+
+27
+
+812.112
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
 Art. 1 Abs. 1a
+Art. 3 Abs. 2
+Art. 4
+Art. 5 Abs. 2
+Art. 6 Abs. 2
+Art. 7 Abs. 2
+Art. 9 Abs. 1
 Titel 3.1a
 Art. 11a
 Art. 11b
 Art. 11c
 Art. 11d
+Art. 12 Abs. 1
+Art. 13 Abs. 1, c
 Titel 3.3
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 15 Abs. 1
 Art. 15 Abs. 2
@@ -1667,7 +1932,201 @@ Art. 15 Abs. 7
 Art. 15 Abs. 8
 Art. 15 Abs. 9
 Art. 15a
+Art. 15a
+Art. 15a Abs. 1
+Art. 15a Abs. 1, a
+Art. 15a Abs. 1, b
+Art. 15a Abs. 2
+Art. 15a Abs. 2, a
+Art. 15a Abs. 2, b
+Art. 15a Abs. 2, c
+Art. 15a Abs. 2, d
+Art. 15a Abs. 2, e
+Art. 15a Abs. 2, f
+Art. 15a Abs. 2, g
 Art. 15b
+
+Beschluss
+23.10.2013
+18.11.2020
+23.05.2018
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+18.11.2020
+18.11.2020
+26.10.2016
+26.10.2016
+18.11.2020
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+16.09.2015
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+16.09.2015
+
+Inkrafttreten
+01.01.2014
+01.01.2021
+01.07.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.01.2021
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.12.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.12.2015
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+13-91
+20-126
+18-043
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+15-69
+15-69
+15-69
+15-69
+15-69
+20-126
+20-126
+16-070
+16-070
+20-126
+16-070
+16-070
+16-070
+16-070
+16-070
+16-070
+16-070
+16-070
+16-070
+15-69
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+15-69
+
+812.112
+Element
+Art. 15b
+Art. 15b Abs. 1
+Art. 15b Abs. 2
 Art. 18
 Art. 18 Abs. 1
 Art. 18 Abs. 2
@@ -1675,12 +2134,16 @@ Art. 18 Abs. 3
 Art. 18 Abs. 4
 Art. 18 Abs. 5
 Art. 18a
+Art. 18a Abs. 4
 Art. 19
+Art. 19 Abs. 2
 Titel 3.6.1
 Art. 20
 Titel 3.6.2
 Art. 20a
+Art. 20a Abs. 1
 Art. 20b
+Art. 20b Abs. 1
 Art. 20c
 Art. 20d
 Art. 20e
@@ -1688,213 +2151,242 @@ Art. 20f
 Art. 20g
 Titel 3.6.3
 Art. 20h
+Art. 20h Abs. 1
 Titel 3.6.4
 Art. 21
-
-Beschluss
-23.10.2013
-23.05.2018
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-
-Inkrafttreten
-01.01.2014
-01.07.2018
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-
-BAG-Fundstelle
-13-91
-18-043
-15-69
-15-69
-15-69
-15-69
-15-69
-16-070
-16-070
-16-070
-16-070
-16-070
-16-070
-16-070
-16-070
-16-070
-16-070
-16-070
-15-69
-15-69
-15-69
-15-69
-15-69
-15-69
-15-69
-15-69
-15-69
-15-69
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-
-27
-
-812.112
-
-Element
 Art. 21 Abs. 2
 Art. 22
+Art. 22 Abs. 1
 Art. 23
+Art. 23 Abs. 1
+Art. 23 Abs. 2
 Art. 24
+Art. 24 Abs. 1
 Art. 24a
+Art. 26 Abs. 1
 Art. 26a
 Art. 26a Abs. 1
 Art. 27
 Art. 27 Abs. 2, b
 Art. 27a
+
+28
+Beschluss
+18.11.2020
+18.11.2020
+18.11.2020
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+18.11.2020
+16.09.2015
+18.11.2020
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+18.11.2020
+09.11.2016
+18.11.2020
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+18.11.2020
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+18.11.2020
+09.11.2016
+18.11.2020
+18.11.2020
+09.11.2016
+18.11.2020
+16.09.2015
+18.11.2020
+16.09.2015
+09.11.2016
+09.11.2016
+04.12.2013
+09.11.2016
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.01.2021
+01.12.2015
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2021
+01.01.2021
+01.01.2017
+01.01.2021
+01.12.2015
+01.01.2021
+01.12.2015
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+
+Änderung
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+
+BAG-Fundstelle
+20-126
+20-126
+20-126
+15-69
+15-69
+15-69
+15-69
+15-69
+15-69
+15-69
+20-126
+15-69
+20-126
+16-077
+16-077
+16-077
+16-077
+20-126
+16-077
+20-126
+16-077
+16-077
+16-077
+16-077
+16-077
+16-077
+16-077
+20-126
+16-077
+16-077
+16-077
+16-077
+20-126
+16-077
+20-126
+20-126
+16-077
+20-126
+15-69
+20-126
+15-69
+16-077
+16-077
+14-8
+16-077
+
+29
+
+812.112
+
+Element
+Art. 27a Abs. 1
 Art. 27b
+Art. 27b Abs. 1
 Art. 28
 Art. 28 Abs. 1
 Art. 29
 Art. 30
 Art. 31 Abs. 1
+Art. 31 Abs. 1
 Art. 31 Abs. 2, b
+Art. 39 Abs. 1
+Art. 40 Abs. 1
 Titel 5a
 Art. 40a
+Art. 40a Abs. 2
 Art. 40b
 Art. 40c
 Art. 40d
 Art. 40e
+Art. 42 Abs. 2, a
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 4
 Art. 49
 Art. 50a
 Art. 53
@@ -1903,29 +2395,29 @@ Anhang 1
 Anhang 2
 
 Beschluss
+18.11.2020
+09.11.2016
+18.11.2020
 09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
 16.09.2015
+18.11.2020
 16.09.2015
-09.11.2016
-09.11.2016
-04.12.2013
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
+18.11.2020
+18.11.2020
+16.09.2015
+16.09.2015
+18.11.2020
 16.09.2015
 16.09.2015
 16.09.2015
 16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 26.10.2016
 09.11.2016
 26.10.2016
@@ -1934,29 +2426,29 @@ Beschluss
 16.09.2015
 
 Inkrafttreten
+01.01.2021
+01.01.2017
+01.01.2021
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.12.2015
+01.01.2021
 01.12.2015
-01.01.2017
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2021
+01.01.2021
+01.12.2015
+01.12.2015
+01.01.2021
 01.12.2015
 01.12.2015
 01.12.2015
 01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1997,42 +2489,48 @@ Anhang 5
 
 01.01.2017
 
+Anhang 5
+Anhang 6
 Anhang 6
 Anhang 6
 
+18.11.2020
 16.09.2015
 09.11.2016
+18.11.2020
 
+01.01.2021
 01.12.2015
 01.01.2017
+01.01.2021
 
 Änderung
 geändert
-Titel geändert
-Titel geändert
-Titel geändert
-eingefügt
 eingefügt
 geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
 Titel geändert
 geändert
 Titel geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-aufgehoben
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
+eingefügt
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt
@@ -2048,33 +2546,35 @@ Name und Inhalt
 geändert
 Name und Inhalt
 geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+20-126
+16-077
+20-126
 16-077
 16-077
 16-077
 16-077
 15-69
+20-126
 15-69
-16-077
-16-077
-14-8
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
+20-126
+20-126
+15-69
+15-69
+20-126
 15-69
 15-69
 15-69
 15-69
-15-69
-15-69
-15-69
-15-69
+20-126
+20-126
+20-126
+20-126
 16-070
 16-077
 16-070
@@ -2088,8 +2588,14 @@ BAG-Fundstelle
 16-077
 15-69
 16-077
+20-126
 15-69
 16-077
+20-126
+
+812.112
+
+30
 
 1
 
@@ -2449,24 +2955,22 @@ in CHF
 812.112-A5
 
 Anhang 5 zu Artikel 18a Absätze 1, 2 und 4 sowie Artikel 48 Absatz 1
-(Stand 01.01.2017)
-Die Leistungserbringer liefern der Gesundheits- und Fürsorgedirektion insbesondere
-folgende Daten:
+(Stand 01.01.2021)
+Die Leistungserbringer liefern der Gesundheits-, Sozial- und Integrationsdirektion insbesondere folgende Daten:
 Leistungserbringer
 
 Spitalversorgung
 
-1 Erbringer von
-Krankenhausstatistik
-Spitalleistungen (BFS)
-und Geburtshäuser
-
 Periodizität und Art der Erhebung RechtsgrundFrist
 und Lieferung
 lage
-jährlich, drei Mo- elektronisch
+
+1 Erbringer von
+Krankenhausstatistik nach jährlich, drei Mo- elektronisch
+Spitalleistungen Vorgaben der GSI
 nate nach Ende
-des Kalenderjahres
+und Geburtsdes Kalenderhäuser
+jahres
 
 Art. 84a Abs. 1
 Bst. f KVG
@@ -2508,31 +3012,24 @@ Art. 127 SpVG
 5 Erbringer von
 Medizinische Statistik der
 Spitalleistungen Krankenhäuser nach
-und GeburtsStandort sowie Zusatzdahäuser
-tensatz Psychiatrie
+und GeburtsVorgaben der GSI
+häuser
 
-vierteljährlich,
-einen Monat
-nach Quartalsende
-
-elektronisch
+halbjährlich, drei elektronisch
+Monate nach Semesterende
 
 Art. 84a Abs. 1
 Bst. f KVG
 
 5a Erbringer von
-Medizinische Statistik der
+Medizinische Statistik der halbjährlich, drei elektronisch
 ambulanten Spi- Krankenhäuser nach
-talleistungen in Standort sowie Zusatzdader Psychiatrie tensatz für ambulante und
+Monate nach
+talleistungen in Standort sowie Zusatzda- Semesterende
+der Psychiatrie tensatz für ambulante und
 ambulant-tagesklinische
 Fälle nach Vorgaben der
-GEF
-
-vierteljährlich,
-einen Monat
-nach Quartalsende
-
-elektronisch
+GSI
 
 Art. 127 SpVG
 
@@ -2552,38 +3049,34 @@ und Lieferung
 lage
 
 6 Erbringer von
-Kostenträger Datensatz
-Spitalleistungen nach Vorgaben der
-und GeburtsSwissDRG AG
-häuser
-
-jährlich, zwei
+Kostenträgerrechnung mit jährlich, drei
 elektronisch
-Monate nach
-Ende des Kalenderjahres
+Spitalleistungen fallbezogenen und fallun- Monate nach
+und Geburtsabhängigen Kosten- und Ende des Kalenhäuser
+Erlösdaten nach Vorgaben derjahres
+der GSI
 
 Art. 127 SpVG
 
 6a Erbringer von
-Fallkosten- und Fallerambulanten Spi- tragsdatensätze für ambutalleistungen in lante und ambulantder Psychiatrie tagesklinische Fälle nach
-Vorgaben der GEF
-
-jährlich, vier Mo- elektronisch
-nate nach Ende
-des Kalenderjahres
+Kostenträgerrechnung mit jährlich, drei Mo- elektronisch
+ambulanten Spi- fallbezogenen und fallun- nate nach Ende
+talleistungen in abhängigen Kosten- und des Kalenderjahder Psychiatrie Erlösdaten nach Vorgaben res
+der GSI
 
 Art. 127 SpVG
 
-6b Erbringer von
-Ambulante Spitalversorambulanten Spi- gungsleistungen nach
-talleistungen in Leistungsvertrag und Vorder Psychiatrie gaben der GEF
+Ambulante Spitalversor6b Erbringer von
+ambulanten Spi- gungsleistungen nach
+talleistungen in Leistungsvertrag und
+der Psychiatrie Vorgaben der GSI
 
-jährlich, einen
+Art. 127 SpVG
+
+jährlich, drei
 elektronisch
-Monat nach
+Monate nach
 Ende des Kalenderjahres
-
-Art. 127 SpVG
 
 7 Erbringer von
 Daten zur Qualitätssiche- gemäss Auftrag in Papierform und Art. 127 SpVG
@@ -2592,9 +3085,6 @@ elektronisch
 und GeburtsAngaben zur Struktur-,
 häuser
 Prozess- und Ergebnisqualität)
-8 Listenspitäler
-und Listengeburtshäuser
-
 ITAR_K-Modell
 
 9 Listenspitäler
@@ -2604,6 +3094,18 @@ Daten zur Ausübung des vierteljährlich,
 Rückgriffrechts des Kan- einen Monat
 tons nach Artikel 79a KVG nach Quartalsende
 
+9a Listenspitäler
+
+Konzept zur Sicherstellung 1. Oktober 2021 in Papierform oder Art. 127 SpVG
+der Spitalseelsorge
+sowie sofort
+elektronisch
+nach Änderungen des Konzepts
+
+9b Listenspitäler
+
+Tätigkeitsbericht zur Spitalseelsorge
+
 (integriertes Tarifmodell
 Kostenträgerrechnung
 nach Rekole®)
@@ -2612,14 +3114,19 @@ jährlich, vier Mo- elektronisch
 nate nach Ende
 des Kalenderjahres
 
-Art. 15 VKL 1,
+Art. 15 VKL1,
 Art. 127 SpVG
+
+8 Listenspitäler
+und Listengeburtshäuser
+
+jährlich am 1.
+Oktober
 
 elektronisch
 
-Art. 127 SpVG
-und Art. 79a
-KVG
+in Papierform oder Art. 127 SpVG
+elektronisch
 
 10 Erbringer von
 Statistik der Sozialmedizi- jährlich, drei Mo- elektronisch
@@ -2627,10 +3134,14 @@ Spitalleistungen nischen Institutionen (BFS) nate nach Ende
 und Geburtsdes Kalenderjahhäuser
 res
 
+1
+
+Art. 127 SpVG
+und Art. 79a
+KVG
+
 Art. 84a Abs. 1
 Bst. f KVG
-
-1
 
 Verordnung des Bundesrates vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (SR 832.104)
 
@@ -2649,14 +3160,21 @@ und Lieferung
 lage
 
 Zustand der Gebäude, die jedes dritte Jahr, Erhebung nach
-Art. 56 SpVG
 im Eigentum des Listenbeginnend am
-Methode Stratus, und Art. 18a
-spitals oder Listengeburts- 1. Oktober 2019 Lieferung als Ex- Abs. 1 SpVV
+Methode Stratus,
+spitals oder Listengeburts- 1. Oktober 2019 Lieferung als
+Exportdatei aus
 hauses stehen:
-portdatei aus Stratus oder als Excel- Gebäudebezeichnung
-Tabelle
-- Gebäudenummer (eindeutig)
+Stratus oder als
+- Gebäudebezeichnung
+Excel-Tabelle
+- Gebäudenummer (ein-
+
+Art. 56 SpVG
+und Art. 18a
+Abs. 1 SpVV
+
+deutig)
 - Baujahr
 - Volumen
 - Neuwert
@@ -2668,11 +3186,11 @@ pro Jahr
 - Instandhaltung Annuität
 pro Jahr
 - Rückstände Unterhalt
-
 12 Listenspitäler
 und Listengeburtshäuser
 
-Massnahmenplanung zu jährlich am
+Massnahmenplanung zu
+jährlich am
 den Gebäuden (bei gemie- 1. Oktober
 teten Gebäuden soweit
 von der Vermieterin oder
@@ -2740,7 +3258,10 @@ Gebäude:
 jedes dritte Jahr, Erhebung nach
 beginnend am
 Methode Stratus,
-1. Oktober 2019 Lieferung als Exportdatei aus Stratus oder als ExcelTabelle
+1. Oktober 2019 Lieferung als
+Exportdatei aus
+Stratus oder als
+Excel-Tabelle
 
 Soweit von der Vermieterin
 oder vom Vermieter erhältlich zusätzlich:
@@ -2801,14 +3322,15 @@ Leistungserbringer
 
 Spitalversorgung
 
+18 Erbringer von
+Höhe der tatsächlich
+Spitalleistungen erbrachten Ausbildungsleistung
+
 Periodizität und Art der Erhebung RechtsgrundFrist
 und Lieferung
 lage
-
-18 Erbringer von
-Höhe der tatsächlich erjährlich, zwei
-Spitalleistungen brachten Ausbildungsleis- Monate nach
-tung
+jährlich, zwei
+Monate nach
 Ende des Kalenderjahres
 
 elektronisch
@@ -2820,21 +3342,13 @@ Art. 127 SpVG
 812.112-A6
 
 Anhang 6 zu Artikel 48 Absatz 2
-(Stand 01.01.2017)
+(Stand 01.01.2021)
 
-Die Erbringer von Rettungsleistungen liefern der Gesundheits- und Fürsorgedirektion insbesondere folgende Daten:
-Rettungswesen
-
-Periodizität Zeitpunkt
-
+Die Erbringer von Rettungsleistungen liefern der Gesundheits-, Sozial- und Integrationsdirektion insbesondere folgende Daten:
 Art der
 Lieferung
 
 Rechtsgrundlage
-
-Geschäftsbericht bestehend aus Jahresrechnung (Bilanz, Erfolgsrechnung,
-jährlich
-Geldflussrechnung, Eigenkapitalnachweis, Anhang) und Jahresbericht
 
 sechs Monate
 nach Jahresabschluss
@@ -2843,8 +3357,6 @@ in Papierform
 und elektronisch
 
 Art. 127 SpVG
-
-Kostenstellenrechnung
 
 jährlich
 
@@ -2855,8 +3367,6 @@ elektronisch
 
 Art. 127 SpVG
 
-Kostendaten der letzten drei Jahre
-
 alle drei
 Jahre
 
@@ -2866,48 +3376,61 @@ elektronisch
 
 Art. 127 SpVG
 
-Daten zur Qualitätssicherung (Qualitätsindikatoren, Angaben zur Struktur-,
-gemäss Auftrag
-Prozess- und Ergebnisqualität)
-Einsatzzahlen (gem. Definition im Leis- vierteljährlich einen Monat nach
-tungsvertrag), sofern sie nicht im SysQuartalsabschluss
+Rettungswesen
+
+Periodizität Zeitpunkt
+
+Geschäftsbericht bestehend aus Jahresrechnung (Bilanz, Erfolgsrechnung,
+Geldflussrechnung, Eigenkapitalnachweis, Anhang) und Jahresbericht
+
+jährlich
+
+Kostenstellenrechnung
+Kostendaten der letzten drei Jahre
+
+Daten zur Qualitätssicherung (Qualitätsindikatoren, Angaben zur Struktur-, Prozess- und Ergebnisqualität)
+Einsatzzahlen (gem. Definition im Leis- vierteljährtungsvertrag), sofern sie nicht im Sys- lich
 tem AVANTI erfasst sind
-Information zu Personal, Standorten und jährlich
-drei Monate nach
-Fahrzeugen (gem. Definition im LeisJahresabschluss
-tungsvertrag)
-Controllingdatei (inkl. Personalstatistik) vierteljährlich einen Monat nach
-und Stellenplan für den Vollzug von Art.
-Quartalsabschluss
+Information zu Personal, Standorten
+jährlich
+und Fahrzeugen (gem. Definition im
+Leistungsvertrag)
+Controllingdatei (inkl. Personalstatistik) vierteljährund Stellenplan für den Vollzug von Art. lich
 31 bis 40
 
 Aus- und Weiterbildungsleistungen
 
+in Papierform
+und elektronisch
+einen Monat nach elektronisch
+Quartalsabschluss
+gemäss Auftrag
+
+drei Monate nach
+Jahresabschluss
+
+Art. 127 SpVG
+
+elektronisch
+
+Art. 127 SpVG
+
+einen Monat nach elektronisch
+Quartalsabschluss
+
+Art. 127 SpVG
+
 Periodizität Zeitpunkt
 
 Ist-Stellenplan für Pflege und Betreuung jährlich
-sowie für medizin-technische und medizin-therapeutische nichtuniversitäre
-Gesundheitsberufe
+sowie für medizin-technische und medizin-therapeutische nichtuniversitäre Gesundheitsberufe
 Höhe der tatsächlich erbrachten Ausbil- jährlich
 dungsleistung
 
+Art. 127 SpVG
+
 vier Monate vor
 Jahresende
-
-in Papierform
-und elektronisch
-elektronisch
-
-Art. 127 SpVG
-Art. 127 SpVG
-
-elektronisch
-
-Art. 127 SpVG
-
-elektronisch
-
-Art. 127 SpVG
 
 Art der
 Lieferung
