@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/101615/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la protection contre le feu et sur les sapeurs-pompiers * (LPFSP)
-du 20.01.1994 (état au 01.01.2020)
+du 20.01.1994 (état au 01.01.2021)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -60,8 +60,6 @@ les possibilités d'accès pour les sapeurs-pompiers ,
 b
 c
 d
-e
-f
 
 2
 
@@ -72,6 +70,9 @@ de fumée et le danger de corrosion,
 le danger d'activation (sources d'allumage) et
 les possibilités de lutte contre le feu.
 
+e
+f
+
 2.2 Organisation de la protection contre le feu
 Art. 5
 Tâches de protection contre le feu
@@ -79,7 +80,7 @@ Tâches de protection contre le feu
 La protection contre le feu comprend notamment les tâches suivantes:
 a
 b
-c
+c*
 d
 e
 
@@ -87,8 +88,8 @@ la fixation de charges en matière de protection contre le feu, dans le cadre
 de procédures d'octroi de permis de construire, d'approbation de plans,
 d'autorisation d'exploiter et d'autorisation d'industrie,
 le contrôle périodique de la protection contre le feu de bâtiments, d'installations et d'aménagements existants,
-le nettoyage et le contrôle d'installations de chauffage et d'évacuation de
-la fumée,
+le nettoyage et le contrôle d'installations de combustion et de conduits de
+fumée,
 la formation des organes chargés de l'exécution et
 l'information du public sur la protection contre le feu.
 
@@ -144,32 +145,33 @@ de la propriétaire ou de son représentant ou de sa représentante.
 Pour remédier aux défectuosités, il faut impartir des délais raisonnables et
 prendre immédiatement les mesures d'urgence requises, si le danger d'incendie est particulièrement grand.
 
-2.3 Nettoyage des installations de chauffage
+2.3 Nettoyage et contrôle des installations de combustion et des
+conduits de fumée *
 Art. 10
 Principe
 1
-Les installations de chauffage et d'évacuation de la fumée fonctionnant à
-l'aide de combustibles liquides ou solides seront nettoyées périodiquement,
-conformément aux exigences techniques de la protection contre le feu, de la
-protection de l'air et compte tenu des exigences du point de vue énergétique.
+Les propriétaires d'immeubles feront nettoyer périodiquement les installations
+de combustion et les conduits de fumée fonctionnant à l'aide de combustibles
+liquides ou solides, conformément aux exigences techniques de la protection
+contre le feu, de la protection de l'air et compte tenu des exigences du point de
+vue énergétique. *
 2
 
-Le nettoyage des installations de chauffage et d'évacuation de la fumée est
-en principe la tâche du ramoneur ou de la ramoneuse.
+Pour ce nettoyage, ils ne peuvent en principe mandater que des ramoneurs
+ou ramoneuses qui disposent d'une concession pour exercer leur profession. *
 3
 
-Le Conseil-exécutif fixe les exceptions par voie d'ordonnance. Il peut notamment autoriser le nettoyage de chauffages et d'installations d'évacuation de la
-fumée par le ou la propriétaire, si aucune connaissance technique particulière
-n'est nécessaire.
+Le Conseil-exécutif fixe les exceptions par voie d'ordonnance. Il peut notamment autoriser le nettoyage par le ou la propriétaire si aucune connaissance
+technique particulière n'est nécessaire. *
 Art. 11
-Organisation
+Concession *
 1
-Le Conseil-exécutif subdivise le canton en arrondissements de ramonage
-dans lesquels le ou la titulaire de l'arrondissement respectif a en principe le
-droit exclusif de nettoyage.
+Seuls les ramoneurs et ramoneuses titulaires du diplôme fédéral de maître ramoneur ou pouvant justifier d'une formation reconnue comme équivalente
+peuvent obtenir une concession. *
 2
 
-En cas de contestations concernant les travaux de ramonage, le ou la pro priétaire d'un immeuble peut confier ces travaux au ou à la titulaire d'un arrondissement voisin.
+Le Conseil-exécutif peut assujettir par voie d'ordonnance l'exercice de cette
+profession à d'autres conditions personnelles et à des obligations de perfectionnement. *
 
 871.11
 
@@ -177,15 +179,21 @@ En cas de contestations concernant les travaux de ramonage, le ou la pro priéta
 
 3
 
-Le Conseil-exécutif fixe les conditions de nomination, ainsi que les tâches du
-ou de la titulaire de l'arrondissement et édicte un tarif des ramoneurs.
+Les ramoneurs et ramoneuses exerçant dans le cadre d'un système monopolistique hors du canton ne peuvent pas obtenir de concession. *
+4
+
+Les travaux de nettoyage et les contrôles de protection contre le feu ne
+peuvent être confiés à des ramoneurs et ramoneuses dépourvus de concession, à des personnes au bénéfice d'une formation équivalente ou à des apprentis et apprenties que si des ramoneurs et ramoneuses concessionnaires
+en assument la surveillance. *
 Art. 12
-Nettoyage et contrôle obligatoires
+Nettoyage, contrôle et communication obligatoires *
 1
-Lors du nettoyage, le ramoneur ou la ramoneuse s'assure que les installations de chauffage et d'évacuation de la fumée sont conformes aux prescriptions sur la protection contre le feu.
+Lors du nettoyage, le ramoneur ou la ramoneuse s'assure que les installations de combustion et les conduits de fumée sont conformes aux prescriptions
+sur la protection contre le feu. *
 2
 
-Les défectuosités constatées sont communiquées par écrit au ou à la propriétaire de l'immeuble et à la commune.
+Les défectuosités constatées sont communiquées par écrit au ou à la propriétaire de l'immeuble et au service responsable de la surveillance en matière de
+protection contre le feu. *
 
 3 Lutte contre les dommages
 3.1 Tâches des sapeurs-pompiers *
@@ -217,6 +225,11 @@ Art. 14
 Tâches supplémentaires
 1
 Les sapeurs-pompiers portent également secours dans d'autres cas d'urgence, notamment lorsque des personnes sont en danger. *
+
+5
+
+871.11
+
 2
 
 Les sapeurs-pompiers ne sont pas tenus d'accomplir des tâches plus étendues. *
@@ -225,11 +238,6 @@ Secours par des sapeurs-pompiers voisins
 1
 Sur demande, tous les sapeurs-pompiers soutiennent les sapeurs-pompiers
 voisins qui ne peuvent pas maîtriser seuls un événement dommageable.
-
-5
-
-871.11
-
 Art. 16 *
 Centres de renfort
 1
@@ -265,21 +273,20 @@ remboursement des coûts d'intervention, ainsi que les besoins des communes
 concernées.
 3
 
-Les dispositions de la loi sur l'utilisation des eaux sont réservées.
-
-4
-
-Le service compétent de la Direction de l'économie publique perçoit auprès
-des collectivités publiques responsables des sapeurs-pompiers une contribution appropriée calculée en fonction de la population résidante en vue de l'indemnisation des frais visée à l'article 17a. Le Conseil-exécutif en fixe le montant par voie d'ordonnance, en tenant en particulier compte des avantages pour
-le canton et des contributions de tiers. *
 1)
 
+Les dispositions de la loi sur l'utilisation des eaux sont réservées.
 RSB 551.1
 
 871.11
 
 6
 
+4
+
+Le service compétent de la Direction de l'économie publique perçoit auprès
+des collectivités publiques responsables des sapeurs-pompiers une contribution appropriée calculée en fonction de la population résidante en vue de l'indemnisation des frais visée à l'article 17a. Le Conseil-exécutif en fixe le montant par voie d'ordonnance, en tenant en particulier compte des avantages pour
+le canton et des contributions de tiers. *
 Art. 19
 Sapeurs-pompiers d'entreprise *
 1
@@ -318,6 +325,11 @@ Art. 22 *
 Corps de sapeurs-pompiers communs
 1
 Plusieurs communes peuvent constituer un corps de sapeurs-pompiers commun dans la mesure où la sécurité demeure garantie.
+
+7
+
+871.11
+
 Art. 23 *
 Règlement
 1
@@ -327,10 +339,6 @@ Assurance des sapeurs-pompiers
 1
 Les communes assurent de manière appropriée tous leurs sapeurs-pompiers
 contre la maladie et les accidents et en responsabilité civile.
-
-7
-
-871.11
 
 3.3 Accomplissement du service dans les corps de sapeurs-pompiers *
 Art. 25
@@ -366,16 +374,16 @@ Les communes qui connaissent le service obligatoire dans les corps de sapeurs-po
 
 Elles déterminent le montant de la taxe d'exemption, qui n'excédera pas 450
 francs par personne assujettie et par année. Le Conseil-exécutif adapte périodiquement ce montant à l'indice national des prix à la consommation. *
-3
-
-La taxe d'exemption est échelonnée en fonction du revenu et de la fortune de
-la personne assujettie, affectée uniquement aux sapeurs-pompiers et fixée
-dans le cadre d'une procédure d'imposition simplifiée.
 
 871.11
 
 8
 
+3
+
+La taxe d'exemption est échelonnée en fonction du revenu et de la fortune de
+la personne assujettie, affectée uniquement aux sapeurs-pompiers et fixée
+dans le cadre d'une procédure d'imposition simplifiée.
 Art. 29 *
 Exemption du service actif
 1
@@ -417,7 +425,6 @@ commune. *
 
 Les prescriptions de financement de la loi du 11 novembre 1996 sur l'alimen tation en eau (LAEE)2) sont réservées pour les frais de protection contre le feu
 par des hydrants. *
-
 1)
 2)
 
@@ -455,7 +462,7 @@ le cadre d'accidents de la circulation de tout genre, le ou la responsable peut
 faute.
 3
 
-Les dispositions régissant la responsabilité civile (art. 41 ss CO 1)) sont applicables par analogie.
+Les dispositions régissant la responsabilité civile (art. 41 ss CO 2)) sont applicables par analogie.
 Art. 33
 Dédommagements
 1
@@ -467,7 +474,7 @@ commune ayant prêté assistance peut exiger de la commune voisine
 a
 b
 
-1)
+2)
 
 en cas de secours selon l'article 15 ou
 lors d'une intervention d'un centre de renfort selon les articles 16 et 17.
@@ -568,42 +575,35 @@ patrimoine immobilier. *
 
 Des délais suffisants seront impartis pour l'adaptation de constructions existantes aux exigences techniques de la protection contre le feu.
 
-4.3 Nettoyage des installations de chauffage
+4.3 Autorité concédante et autorité de surveillance des ramoneurs et
+ramoneuses *
 Art. 41
-Autorité de nomination et de surveillance des ramoneurs
+*
 1
-L’assurance immobilière du canton de Berne est l’autorité de nomination et de
-surveillance des ramoneurs et ramoneuses. *
-
+L’Assurance immobilière est l'autorité concédante et l'autorité de surveillance
+des ramoneurs et ramoneuses. *
 1)
 
 RSB 155.21
 
 871.11
+2
 
 12
 
-2
+Elle peut *
 
-L'autorité de surveillance peut donner un avertissement aux ramoneurs et ramoneuses, en cas de violations réitérées du devoir de fonction, ou reconduire
-leur nomination à titre provisoire. En cas de violations graves du devoir de
-fonction, elle peut décider leur licenciement avant la fin de la période de fonction.
+a*
+
+donner un avertissement aux ramoneurs et ramoneuses ou restreindre
+leur concession en cas de violations réitérées de cette dernière;
+b * révoquer la concession en cas de violations graves.
 3
+Le Conseil-exécutif règle les tâches selon l’alinéa 1 ainsi que leur rétribution
+par voie d’ordonnance. La Direction de l’économie publique conclut avec l’Assurance immobilière une convention de prestations avec des objectifs correspondants. *
+Art. 42 *
 
-Le Conseil-exécutif règle les tâches selon l’alinéa 1 ainsi que leur indemnisation par voie d’ordonnance. La Direction de l’économie publique conclut avec
-l’AIB une convention de prestations avec des objectifs correspondants. *
-Art. 42
-Voies de droit
-1
-Le préfet ou la préfète connaît des actions portant sur des litiges de nature
-pécuniaire opposant un ou une propriétaire et un ramoneur ou une ramoneuse.
-2
-
-Dans les autres cas de litiges, le préfet ou la préfète rend une décision qui
-peut faire l'objet d'un recours auprès de la Direction de l'économie publique. *
-3
-
-Au surplus, la procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives. *
+…
 
 4.4 Lutte contre les dommages
 Art. 43
@@ -627,11 +627,6 @@ Le Conseil-exécutif confie à l’Assurance immobilière par voie d’ordonnanc
 les tâches cantonales concernant la lutte contre les dégâts dus aux hydrocarbures, aux gaz, aux produits chimiques et aux radiations, la lutte contre les
 agents biologiques ainsi que les interventions en cas d’accidents de la route,
 sur des installations ferroviaires, sur des bateaux ou dans des tunnels. *
-
-13
-
-871.11
-
 4
 
 Il peut lui conférer d'autres tâches par voie d'ordonnance dans les domaines
@@ -642,6 +637,11 @@ Voies de droit
 1
 Les décisions des préfets et des préfètes selon l’article 43, alinéa 2 peuvent
 faire l’objet d’un recours devant le Conseil-exécutif. *
+
+13
+
+871.11
+
 2
 
 Les décisions de la commune concernant le service obligatoire dans le corps
@@ -664,22 +664,31 @@ Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 
 Il peut déclarer obligatoires tout ou partie des normes techniques édictées par
 des organisations reconnues.
+3
+
+Il peut prévoir que les autorités chargées du nettoyage des installations de
+combustion et des conduits de fumée soient habilitées à ordonner des mesures
+d'exécution par substitution. *
 
 5 Peines
 Art. 47
 Dispositions pénales
 1
 Sera puni d'une amende de 20 à 20'000 francs, quiconque
-a
+a*
 
-agit sans être en possession de l'autorisation requise en vertu de la présente loi;
-b
-transgresse une autorisation;
+agit sans être en possession de la concession ou de l'autorisation requise
+en vertu de la présente loi;
+b * transgresse une concession ou une autorisation;
 c
 ne se conforme pas à des dispositions entrées en force ou
 d * n'accomplit pas les obligations qu'implique un bon fonctionnement des sapeurs-pompiers.
 2
 Dans les cas graves, l’amende peut aller jusqu’à 50'000 francs. *
+3
+
+Dans les cas de très peu de gravité, l'auteur peut être exempté de toute
+peine.
 
 1)
 
@@ -689,10 +698,6 @@ RSB 155.21
 
 14
 
-3
-
-Dans les cas de très peu de gravité, l'auteur peut être exempté de toute
-peine.
 Art. 48
 Infraction dans la gestion
 1
@@ -734,12 +739,18 @@ Les actes législatifs ci-après sont modifiés:
 1.
 2.
 
-1)
-2)
-
 Loi du 6 juin 1971 sur l'assurance immobilière 1):
 Loi du 23 mai 1989 sur la procédure et la juridiction administratives 2):
 
+Art. 53
+Abrogation d'actes législatifs
+1
+Les actes législatifs ci-après sont abrogés:
+1.
+1)
+2)
+
+loi du 6 juillet 1952 sur la défense contre le feu et autres dommages;
 Abrogée par L du 9. 6. 2010 sur l'assurance immobilière(LAlm); RSB 873.11
 RSB 155.21
 
@@ -747,23 +758,24 @@ RSB 155.21
 
 871.11
 
-Art. 53
-Abrogation d'actes législatifs
-1
-Les actes législatifs ci-après sont abrogés:
-1.
 2.
-3.
 
-loi du 6 juillet 1952 sur la défense contre le feu et autres dommages;
 décret du 26 mai 1953 relatif à la défense contre le feu et la lutte contre
 les dommages dus aux éléments;
 décret du 13 novembre 1986 concernant la police du feu.
+
+3.
 
 Art. 54
 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+
+T1 Disposition transitoire de la modification du 05.12.2019 *
+Art. T1-1 * Transmission des données
+1
+Les titulaires actuels des arrondissements de ramonage ont un mois à compter de l'entrée en vigueur de la présente modification pour transmettre gratuitement à l'Assurance immobilière les adresses des propriétaires d'immeubles
+avec installations de combustion ou conduits de fumée classées par commune.
 
 Berne, le 20 janvier 1994
 
@@ -1024,6 +1036,24 @@ Décision
 20.02.2013
 10.02.2019
 10.02.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
 
 871.11
 Entrée en vigueur
@@ -1053,6 +1083,24 @@ Entrée en vigueur
 01.01.2014
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -1086,6 +1134,24 @@ Art. 45 al. 3
 Art. 28 al. 2
 Art. 17a
 Art. 18 al. 4
+Art. 5 al. 1, c
+Titre 2.3
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 3
+Art. 11 al. 4
+Art. 12
+Art. 12 al. 1
+Art. 12 al. 2
+Titre 4.3
+Art. 41
+Art. 41 al. 1
+Art. 41 al. 2
+Art. 41 al. 2, a
 
 modifié
 modifié
@@ -1112,6 +1178,24 @@ modifié
 modifié
 modifié
 introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
 introduit
 
 02-67
@@ -1140,10 +1224,83 @@ introduit
 13-17
 19-077
 19-077
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
 
 871.11
+Décision
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
 
 18
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 41 al. 2, b
+Art. 41 al. 3
+Art. 42
+Art. 46 al. 3
+Art. 47 al. 1, a
+Art. 47 al. 1, b
+Titre T1
+Art. T1-1
+
+introduit
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+introduit
+
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+
+19
+
+871.11
 
 Tableau des modifications par disposition
 Elément
@@ -1164,6 +1321,19 @@ Entrée en vigueur
 Texte législatif
 Titre de l'acte législatif
 Art. 4 al. 2, a
+Art. 5 al. 1, c
+Titre 2.3
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 3
+Art. 11 al. 4
+Art. 12
+Art. 12 al. 1
+Art. 12 al. 2
 Titre 3.1
 Art. 13 al. 1
 Art. 13 al. 2, d
@@ -1188,19 +1358,6 @@ Art. 24
 Titre 3.3
 Art. 25 al. 1
 Art. 25 al. 2
-Art. 26 al. 1
-Art. 27
-Art. 28
-Art. 28 al. 2
-Art. 29
-Titre 3.4
-Art. 30 al. 1
-Art. 30 al. 2
-Art. 30 al. 3
-Art. 31
-Art. 33 al. 1
-Titre 3.5
-Art. 34
 
 première version
 modifié
@@ -1209,6 +1366,19 @@ modifié
 02-67
 
 25.03.2002
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
 25.03.2002
 25.03.2002
 24.06.2004
@@ -1233,21 +1403,21 @@ modifié
 25.03.2002
 25.03.2002
 25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-20.02.2013
-25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-07.06.2001
-07.06.2001
 
 01.01.2003
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2003
 01.01.2003
 01.01.2005
@@ -1272,20 +1442,20 @@ modifié
 01.01.2003
 01.01.2003
 01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2014
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2002
-01.01.2002
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1311,21 +1481,21 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
 
 02-67
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
+20-121
 02-67
 02-67
 04-100
@@ -1350,34 +1520,42 @@ modifié
 02-67
 02-67
 02-67
-02-67
-02-67
-02-67
-13-17
-02-67
-02-67
-02-67
-02-67
-02-67
-02-67
-02-67
-01-91
-01-91
-
-19
 
 871.11
+
+20
 
 Elément
 
 Décision
 
+Art. 26 al. 1
+Art. 27
+Art. 28
+Art. 28 al. 2
+Art. 29
+Titre 3.4
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 31
+Art. 33 al. 1
+Titre 3.5
+Art. 34
 Art. 37 al. 1
 Art. 37 al. 2
 Art. 39 al. 1
 Art. 40 al. 2
+Titre 4.3
+Art. 41
 Art. 41 al. 1
+Art. 41 al. 1
+Art. 41 al. 2
+Art. 41 al. 2, a
+Art. 41 al. 2, b
 Art. 41 al. 3
+Art. 41 al. 3
+Art. 42
 Art. 42 al. 2
 Art. 42 al. 3
 Art. 43 al. 1
@@ -1394,17 +1572,35 @@ Art. 45 al. 3
 Art. 45 al. 3
 Art. 45 al. 3
 Art. 45 al. 4
-Art. 47 al. 1, d
-Art. 47 al. 2
-Art. 50 al. 1
-Art. 50 al. 2
+Art. 46 al. 3
 
+25.03.2002
+25.03.2002
+25.03.2002
+20.02.2013
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+07.06.2001
+07.06.2001
 29.10.2008
 29.10.2008
 25.03.2002
 25.03.2002
+05.12.2019
+05.12.2019
 28.03.2006
+05.12.2019
+05.12.2019
+05.12.2019
+05.12.2019
 09.06.2010
+05.12.2019
+05.12.2019
 29.10.2008
 29.10.2008
 25.03.2002
@@ -1421,38 +1617,53 @@ Art. 50 al. 2
 29.10.2008
 09.06.2010
 29.10.2008
-25.03.2002
-14.12.2004
-25.03.2002
-25.03.2002
+05.12.2019
 
 Entrée en vigueur
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2014
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2002
+01.01.2002
 01.01.2009
 01.01.2009
 01.01.2003
 01.01.2003
+01.01.2021
+01.01.2021
 01.01.2010
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2011
+01.01.2021
+01.01.2021
+01.01.2009
+01.01.2009
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2011
+01.01.2003
 01.01.2011
 01.01.2009
-01.01.2009
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2011
-01.01.2003
-01.01.2011
-01.01.2009
 01.01.2003
 01.01.2009
 01.01.2003
 01.01.2009
 01.01.2011
 01.01.2009
-01.01.2003
-01.01.2007
-01.01.2003
-01.01.2003
+01.01.2021
 
 Modification
 
@@ -1463,11 +1674,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1481,16 +1687,60 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
+02-67
+02-67
+02-67
+13-17
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+01-91
+01-91
 08-123
 08-123
 02-67
 02-67
+20-121
+20-121
 08-134
+20-121
+20-121
+20-121
+20-121
 10-114
+20-121
+20-121
 08-123
 08-123
 02-67
@@ -1507,7 +1757,62 @@ modifié
 08-123
 10-114
 08-123
+20-121
+
+21
+
+871.11
+
+Elément
+
+Décision
+
+Art. 47 al. 1, a
+Art. 47 al. 1, b
+Art. 47 al. 1, d
+Art. 47 al. 2
+Art. 50 al. 1
+Art. 50 al. 2
+Titre T1
+Art. T1-1
+
+05.12.2019
+05.12.2019
+25.03.2002
+14.12.2004
+25.03.2002
+25.03.2002
+05.12.2019
+05.12.2019
+
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2003
+01.01.2007
+01.01.2003
+01.01.2003
+01.01.2021
+01.01.2021
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+
+20-121
+20-121
 02-67
 06-129
 02-67
 02-67
+20-121
+20-121
