@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.155"
 title: "Verordnung über den Fischereibetrieb"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/52823/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/210309/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9930"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinanza relativa all'esercizio della pesca (Prescrizioni
 per l'esercizio della pesca, PEP)
-del 10 dicembre 2019 (stato 1 gennaio 2020)
+del 10 dicembre 2019 (stato 1 gennaio 2021)
 
 emanata dal Governo il 10 dicembre 2019
-visto l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 5, l'art. 12, l'art. 14, l'art.
+visto l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 5, l'art. 12, l'art. 14, l'art.
 15a, l'art. 29, l'art. 30 cpv. 1 e l'art. 36 segg. della legge cantonale sulla pesca2)
 
 1. Disposizioni generali
@@ -105,7 +105,7 @@ pressi della struttura "Rothornblick", Comune di Arosa;
 k)
 Renggliweiher (impianto per la ghiaia Untervaz), Comune di Untervaz (3012);
 l)
-Laghetti "Im Bad" e "Cholplatz", Comune di Klosters-Serneus (393);
+Laghetti "Im Bad" e "Cholplatz", Comune di Klosters (393);
 m) Lej Nair e Lej Pitschen, Comune di Pontresina (4020 e 4021);
 n)
 Lai Nair e Lai da Tarasp, Comune di Scuol (4036 e 4037);
@@ -189,7 +189,7 @@ a partire da 50 centimetri vige un periodo di protezione a partire dal 15 luglio
 Art. 16
 3. Divieto di pesca notturna
 1
-Tra le ore 23.00 e le ore 05.00 è vietato pescare e catturare pesci da esca e organi smi per la nutrizione dei pesci.
+Tra le ore 23.00 e le ore 05.00 è vietato pescare e catturare pesci da esca e organismi per la nutrizione dei pesci.
 Art. 17
 4. Corpi d'acqua all'interno di campi da golf
 1
@@ -334,7 +334,10 @@ Occorre tenere conto di regolamenti relativi all'uso di imbarcazioni sui laghi i
 Art. 29
 Pesca a mosca
 1
-Sul tratto dell'Inn al di sopra dello sbocco del Brancla fino a Punt da la Resgia (frazione del tratto 412) è ammesso esclusivamente l'esercizio della pesca a mosca (allegato 3 lett. D n. 10). Occorre tenere conto delle tavole di demarcazione.
+Sul tratto dell'Inn al di sopra dello sbocco del Brancla fino a Punt da la Resgia (frazione del tratto 412F) è ammesso esclusivamente l'esercizio della pesca a mosca (allegato 3 lett. D n. 10). Occorre tenere conto delle tavole di demarcazione. *
+2
+La pesca a mosca è ammessa solamente con una canna da mosca, un mulinello cor rispondente e una coda di topo. Possono essere utilizzate soltanto mosche artificiali.
+Non è permesso appesantire il filo della lenza. *
 Art. 30
 Metodi di cattura vietati
 1
@@ -362,15 +365,16 @@ I pesci non vanno inutilmente feriti o sottoposti a stress durante la cattura.
 I pesci catturati di cui è ammessa la cattura devono essere tirati a riva con le mani
 bagnate, devono essere storditi con un colpo sulla testa, in seguito devono essere uccisi con il taglio dell'arteria branchiale oppure eviscerati e solo allora devono essere
 staccati dall'amo.
-3
-I pesci catturati di cui non è ammessa la cattura che i pescatori giudicano non più
-in grado di sopravvivere devono essere uccisi immediatamente e rimessi in acqua.
-Se questi pesci sono ritenuti in grado di sopravvivere, non vanno uccisi, ma devono
-essere rimessi in acqua immediatamente.
 
 7
 
 760.155
+3
+
+I pesci catturati di cui non è ammessa la cattura che i pescatori giudicano non più
+in grado di sopravvivere devono essere uccisi immediatamente e rimessi in acqua.
+Se questi pesci sono ritenuti in grado di sopravvivere, non vanno uccisi, ma devono
+essere rimessi in acqua immediatamente.
 Art. 32
 Stabulazione
 1
@@ -409,15 +413,15 @@ Recupero di nasse e bottiglie per pesci da esca
 1
 Le nasse e le bottiglie per pesci da esca possono essere recuperate solo dai proprietari e dagli organi di vigilanza della pesca. È vietato il recupero non autorizzato o il
 danneggiamento di tali attrezzi.
+
+8
+
+760.155
 Art. 36
 Stagni per anfibi
 1
 L'immissione e il prelievo di pesci da esca sono vietati in tutti gli stagni per anfibi
 provvisti di una corrispondente segnalazione.
-
-8
-
-760.155
 Art. 37
 Divieto di utilizzare esche naturali
 1
@@ -444,8 +448,8 @@ alla pesca da un'imbarcazione.
 2
 Ogni pesce catturato deve essere iscritto nella statistica sulle catture. Pesci di cui è
 ammessa la cattura devono essere inseriti nella statistica sulle catture immediata mente dopo la cattura, mentre pesci di cui non è ammessa la cattura devono essere
-iscritti al più tardi dopo aver lasciato il corpo d'acqua. Le iscrizioni devono essere
-complete e corrette.
+iscritti al più tardi prima di lasciare il corpo d'acqua. Le iscrizioni devono essere
+complete e corrette. *
 3
 Se la statistica sulle catture viene tenuta in forma elettronica, occorre rispettare i
 passi stabiliti. Con il salvataggio delle indicazioni fornite il pescatore ne conferma la
@@ -458,12 +462,7 @@ deve confermare con la propria firma la correttezza delle indicazioni fornite.
 6
 Le istruzioni relative alla tenuta della statistica sulle catture in forma elettronica o
 cartacea sono pubblicate sul sito web dell'Ufficio per la caccia e la pesca 1).
-Art. 40
-Restituzione della statistica sulle catture
-1
-Il foglio della statistica ricevuto deve essere inviato per posta A Plus entro sette
-giorni dalla fine dell'ultimo giorno di pesca all'ufficio di rilascio delle licenze presso
-il quale la licenza di pesca è stata acquistata.
+
 1)
 
 http://www.ajf.gr.ch
@@ -471,8 +470,13 @@ http://www.ajf.gr.ch
 9
 
 760.155
+Art. 40
+Restituzione della statistica sulle catture
+1
+Il foglio della statistica ricevuto deve essere inviato per posta A Plus entro sette
+giorni dalla fine dell'ultimo giorno di pesca all'ufficio di rilascio delle licenze presso
+il quale la licenza di pesca è stata acquistata.
 2
-
 Il libretto della statistica ricevuto deve essere inviato entro il 15 novembre (data del
 timbro postale) per posta A Plus all'ufficio di rilascio delle licenze presso il quale la
 licenza di pesca è stata acquistata.
@@ -484,8 +488,8 @@ non sono stati catturati pesci o se non si è andati a pescare.
 Art. 41
 Eccezioni in casi singoli
 1
-In caso di imminenti spurghi e svuotamenti di bacini di ritenzione, di altri impor tanti interventi tecnici nelle acque o in caso di regolazioni degli effettivi mirate e li mitate nel tempo che sono nell'interesse della pesca e della salvaguardia della varietà
-delle specie, il Dipartimento costruzioni, trasporti e foreste può decidere eccezioni
+In caso di imminenti spurghi e svuotamenti di bacini di ritenzione, di altri importanti interventi tecnici nelle acque o in caso di regolazioni degli effettivi mirate e li mitate nel tempo che sono nell'interesse della pesca e della salvaguardia della varietà
+delle specie, il Dipartimento infrastrutture, energia e mobilità può decidere eccezioni
 relative agli attrezzi di cattura, ai metodi di cattura, ai periodi di pesca, nonché alle
 lunghezze di cattura e al numero delle catture.
 2
@@ -504,7 +508,6 @@ Disposizioni penali
 Infrazioni alle disposizioni previste dalla presente ordinanza vengono punite conformemente all'articolo 36 segg. della legge cantonale sulla pesca1).
 2
 Le contravvenzioni sono punite con multe disciplinari conformemente all'allegato 4. La procedura si conforma alle disposizioni determinanti dell'ordinanza sulla riscossione di multe disciplinari per contravvenzioni alla legislazione sulla pesca 2).
-
 1)
 2)
 
@@ -518,18 +521,53 @@ CSC 760.160
 Tabella modifiche - Secondo decisione
 Decisione
 10.12.2019
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
 
 Entrata in vigore
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
+Art. 29 cpv. 1
+Art. 29 cpv. 2
+Art. 39 cpv. 2
+Allegato 1
+Allegato 2
+Allegato 3
+Allegato 4
 
 Cambiamento
 prima versione
+modifica
+introduzione
+modifica
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2019-031
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
 
 11
 
@@ -538,26 +576,61 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 29 cpv. 1
+Art. 29 cpv. 2
+Art. 39 cpv. 2
+Allegato 1
+Allegato 2
+Allegato 3
+Allegato 4
 
 12
 
 Decisione
 10.12.2019
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
 
 Entrata in vigore
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Cambiamento
 prima versione
+modifica
+introduzione
+modifica
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2019-031
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
 
 760.155-A1
 
 Allegato 1: Numerazione dei corpi d'acqua e lunghezze di
 cattura (art. 2, art. 19 e art. 20)
-(Stato 1° gennaio 2020)
+(Stato 1° gennaio 2021)
 
 I. Osservazioni preliminari
 
@@ -739,7 +812,7 @@ Altri corpi d'acqua nella regione A1
 24
 24
 
-A2. Val Lumnezia/Valsertal
+A2. Val Lumnezia/valle di Vals
 N.
 
 Designazione del tratto
@@ -819,7 +892,8 @@ Designazione del tratto
 
 Reno anteriore: punto di restituzione centrale idroelettrica
 Ilanz – sbocco Rabiusa (Safien)
-Reno anteriore: sbocco Rabiusa (Safien) – sbocco Reno posteriore
+Reno anteriore: sbocco Rabiusa (Safien) – ponte in acciaio
+che porta al castello di Reichenau
 Ual Val da Schluein/Ual da Falera
 Ual da Mulin compresi gli affluenti (Ual da Draus/Ual Val
 Buglina)
@@ -864,20 +938,23 @@ Altri corpi d'acqua nella regione A3
 
 Laghi nel bacino imbrifero del Reno anteriore
 N.
+
 Nome
-1001 Lai da Tuma
-1002 Lai da Maighels
-4
 
 Altitudine slm (m)
-2345
-2244
 
-Lunghezza (cm)
-24
+1001 Lai da Tuma
+
+2345
+
+4
+
+Lunghezza di
+cattura (cm)
 24
 
 760.155-A1
+1002
 1003
 1004
 1005
@@ -901,6 +978,7 @@ Lunghezza (cm)
 
 B.
 
+Lai da Maighels
 Lai Urlaun
 Lai Carin
 Lai da Curnera
@@ -923,6 +1001,7 @@ Lago artificiale Egschi
 Lag da Barcuns
 Lag da Runcahez
 
+2244
 2248
 2255
 1956
@@ -936,6 +1015,7 @@ Lag da Runcahez
 1452
 1862
 
+24
 24
 24
 24
@@ -965,9 +1045,7 @@ privato
 privato
 24
 24
-nessuna
-lunghezza
-di cattura
+nessuna lunghezza di cattura
 
 BACINO IMBRIFERO DEL RENO POSTERIORE
 
@@ -979,10 +1057,12 @@ Designazione del tratto
 201
 202
 
-Hinterrhein: sorgente – Alte Landbrugg, Hinterrhein
-Hinterrhein: Alte Landbrugg, Hinterrhein – sbocco Areuabach
-Hinterrhein: sbocco Areuabach – lago artificiale Sufers
-Hinterrhein: lago artificiale Sufers – lago artificiale Bärenburg
+Reno posteriore: sorgente – Alte Landbrugg, Hinterrhein
+Reno posteriore: Alte Landbrugg, Hinterrhein – sbocco
+Areuabach
+Reno posteriore: sbocco Areuabach – lago artificiale Sufers
+Reno posteriore: lago artificiale Sufers – lago artificiale
+Bärenburg
 Areuabach
 Prascherbach
 
@@ -999,7 +1079,6 @@ cattura (cm)
 26
 26
 24
-
 5
 
 760.155-A1
@@ -1088,8 +1167,8 @@ Designazione del tratto
 236
 237
 
-Hinterrhein: lago artificiale Bärenburg – IDA Rania
-Hinterrhein: IDA Rania – presa d'acqua Rongellen
+Reno posteriore: lago artificiale Bärenburg – IDA Rania
+Reno posteriore: IDA Rania – presa d'acqua Rongellen
 Ual da Pignia
 Fundognbach
 Valtschielbach
@@ -1117,7 +1196,7 @@ Altri corpi d'acqua nella regione B3
 24
 24
 
-B4. Albula-/Landwassertal
+B4. Valle dell'Albula/della Landwasser
 N.
 
 Designazione del tratto
@@ -1204,7 +1283,7 @@ cattura (cm)
 7
 
 760.155-A1
-B5. Surses/Oberhalbstein
+B5. Surses/Val Sursette
 N.
 
 Designazione del tratto
@@ -1271,14 +1350,14 @@ Designazione del tratto
 
 207
 
-Hinterrhein: presa d'acqua Rongellen – sbocco Albula
+Reno posteriore: presa d'acqua Rongellen – sbocco Albula
 
 208
 
-Hinterrhein: sbocco Albula – punto di restituzione EWZ
-Rothenbrunnen
-Hinterrhein: punto di restituzione EWZ Rothenbrunnen –
-sbocco Reno anteriore
+Reno posteriore: sbocco Albula – punto di restituzione
+EWZ Rothenbrunnen
+Reno posteriore: Punto di restituzione EWZ Rothenbrunnen
+– ponte in acciaio che porta al castello di Reichenau
 Albula: punto di restituzione ALK Tiefencastel – lago artificiale Solis
 Albula: lago artificiale Solis – punto di restituzione
 KHR/EWZ Sils i.D.
@@ -1361,7 +1440,7 @@ Ober Surettasee (privato)
 Unter Surettasee (privato)
 Sufnersee
 Lai da Vons
-Flüessee
+Flüesee
 Foppasee
 Bandsee parte superiore
 lago artificiale Preda, Val Madris
@@ -1442,7 +1521,7 @@ privato
 Bergün/Bravuogn
 2032 Lai Negr parte inferiore,
 Bergün/Bravuogn
-2033
+2033 Lai da Ravais-ch Suot
 2034 Murtel da Lai
 2035 Schwarzsee
 2036 Schottensee
@@ -1549,7 +1628,7 @@ privato
 760.155-A1
 C.
 
-BACINO IMBRIFERO ALPENRHEIN
+BACINO IMBRIFERO DEL RENO ALPINO
 
 C1. Valle grigione del Reno
 N.
@@ -1560,8 +1639,7 @@ Designazione del tratto
 
 303
 
-Reno alpino: confluenza Reno anteriore/posteriore – punto
-di restituzione centrale idroelettrica Reichenau, Domat/Ems
+Reno alpino: ponte in acciaio che porta al castello di Reichenau – punto di restituzione centrale idroelettrica Reichenau, Domat/Ems
 Reno alpino: punto di restituzione centrale idroelettrica Reichenau, Domat/Ems – sbocco Plessur
 Reno alpino: sbocco Plessur – Oleodottobrücke Untervaz
 
@@ -1590,6 +1668,7 @@ Altri corpi d'acqua nella regione C1
 Lunghezza di
 cattura (cm)
 26
+
 26
 26
 26
@@ -1622,14 +1701,12 @@ Plessur: sbocco Fondeierbach – presa d'acqua Molinis
 316
 317
 318
-319
 
 Plessur: presa d'acqua Molinis – presa d'acqua Lüen
 Plessur: presa d'acqua Lüen – punto di restituzione Sand,
 Coira
 Plessur: punto di restituzione Sand, Coira – sbocco Reno alpino
 Hauptertäli/Sapünerbach
-Fondeierbach
 
 Lunghezza di
 cattura (cm)
@@ -1642,20 +1719,23 @@ cattura (cm)
 
 26
 24
-26
+
 11
 
 760.155-A1
+319
 320
 321
 322
 392
 
+Fondeierbach
 Urdenbach/Sagenbach
 Stätzerbach/Camiezerbach compresi gli affluenti
 Rabiusa: confluenza Stätzer-/Camiezerbach – sbocco Plessur
 Altri corpi d'acqua nella regione C2
 
+26
 24
 24
 24
@@ -1708,7 +1788,7 @@ Schanielabach: presa d'acqua Frösch – sbocco Landquart
 12
 
 Furnerbach
-Valser Bach
+Valser Bach (compresi gli affluenti)
 Ijesbach/Canibach – sbocco Valser Bach
 Taschinasbach: confluenza Canibach/Valserbach – centrale
 idroelettrica Lietha
@@ -1757,8 +1837,6 @@ Nome
 3008
 3009
 3010
-3011
-3012
 
 Schwellisee
 Obersee, Arosa (privato)
@@ -1769,7 +1847,7 @@ Unterer Prätschsee
 Urdensee
 Oldis
 Saysersee
-Caluoriweiher Bahnhof Trimmis
+Caluoriweiher stazione di Trimmis
 Zizerser Weiher
 Renggliweiher Kieswerk Untervaz (privato)
 Jörisee parte superiore
@@ -1791,6 +1869,8 @@ Oberst See (Fläschersee)
 Stutzsee Klosters
 Jörisee ovest
 
+3011
+3012
 3014
 3015
 3016
@@ -1821,6 +1901,20 @@ Altitudine slm (m)
 546
 2055
 540
+
+Lunghezza di
+cattura (cm)
+24
+privato
+privato
+26
+24
+24
+24
+24
+24
+24
+
 536
 534
 2557
@@ -1841,19 +1935,6 @@ Altitudine slm (m)
 2028
 1837
 2639
-
-Lunghezza di
-cattura (cm)
-24
-privato
-privato
-26
-24
-24
-24
-24
-24
-24
 
 privato
 24
@@ -2014,52 +2095,31 @@ Designazione del tratto
 En/Inn: sbocco Spöl – sbocco Clozza, Val Tuoi
 En/Inn: sbocco Clozza, Val Tuoi – sbocco Tasnan
 
-411
-412
-413
-453
-455
-456
-461
-462
-463
-464
-465
-466
-467
-468
-469
-471
-472
-
-En/Inn: sbocco Tasnan – presa d'acqua Pradella
-En/Inn: presa d'acqua Pradella – punto di confine Martina
-En/Inn: punto di confine Martina – confine di Stato
-Spöl: lago artificiale Ova Spin – sbocco Cluozza
-Aua da Val Mora
-Ova da Jufplaun: sorgente – confine del Parco nazionale
-Susasca
-Ova da Grialetsch
-Ova da Fless
-Lavinuoz
-Aua da Zeznina
-Clozza Val Tuoi
-Aua da Nuna
-Tasnan
-Aua da Plavna
-Clemgia: sorgente – sbocco Aua da Sesvenna
-Clemgia: Aua da Sesvenna – presa d'acqua centrale idroelettrica S-charl
-Clemgia: presa d'acqua centrale idroelettrica S-charl –
+411 En/Inn: sbocco Tasnan – presa d'acqua Pradella
+412 En/Inn: presa d'acqua Pradella – punto di confine Martina
+412F En/Inn: al di sopra dello sbocco del Brancla fino a Punt da
+la Resgia (vedi estratto carta 2 allegato 3)
+413 En/Inn: punto di confine Martina – confine di Stato
+453 Spöl: lago artificiale Ova Spin – sbocco Cluozza
+455 Aua da Val Mora
+456 Ova da Jufplaun: sorgente – confine del Parco nazionale
+461 Susasca
+462 Ova da Grialetsch
+463 Ova da Fless
+464 Lavinuoz
+465 Aua da Zeznina
+466 Clozza Val Tuoi
+467 Aua da Nuna
+468 Tasnan
+469 Aua da Plavna
+471 Clemgia: sorgente – sbocco Aua da Sesvenna
+472 Clemgia: Aua da Sesvenna – presa d'acqua centrale idroelettrica S-charl
+473 Clemgia: presa d'acqua centrale idroelettrica S-charl –
 sbocco Inn
-Aua da Plazèr
-Aua da Sesvenna
-
-473
-474
-475
 
 Lunghezza di
 cattura (cm)
+26 – 34
 26 – 34
 26 – 34
 26 – 34
@@ -2081,11 +2141,12 @@ cattura (cm)
 24
 
 24
-24
-24
+
 15
 
 760.155-A1
+474
+475
 476
 481
 482
@@ -2098,6 +2159,8 @@ cattura (cm)
 489
 499
 
+Aua da Plazèr
+Aua da Sesvenna
 Aua Val da Muglins
 Aua da Val d'Uina: Alp Sursass – sbocco Val da Gliasen,
 incl. Val da Gliasen
@@ -2112,6 +2175,8 @@ Mühlbach
 Zandersbach
 Altri corpi d'acqua nella regione D2
 
+24
+24
 24
 24
 24
@@ -2146,8 +2211,6 @@ Lej Giazöl
 4013 Lej Nair, Silvaplana
 4014 Lej Marsch
 4015 Lej dals Chöds/Hahnensee
-4016 Lej Suvretta
-4017 Lej dal Rosatsch
 
 16
 
@@ -2176,8 +2239,6 @@ cattura (cm)
 1864
 1813
 2153
-2602
-2823
 
 26
 24
@@ -2191,10 +2252,10 @@ cattura (cm)
 24
 24
 24
-24
-24
 
 760.155-A1
+4016
+4017
 4018
 4019
 4020
@@ -2215,8 +2276,10 @@ cattura (cm)
 4037
 4038
 4039
-4040
+4043
 
+Lej Suvretta
+Lej dal Rosatsch
 Lej da Staz/Stazersee
 Lej Alv
 Lej Nair, Pontresina (privato)
@@ -2240,6 +2303,8 @@ Lai d'Immez, Sent
 Davo Lais
 Lej Grand, Val da Fain
 
+2602
+2823
 1809
 2525
 2223
@@ -2247,6 +2312,8 @@ Lej Grand, Val da Fain
 2573
 2361
 
+24
+24
 24
 24
 privato
@@ -2311,6 +2378,9 @@ cattura (cm)
 24
 24
 
+17
+
+760.155-A1
 Laghi nel bacino imbrifero del Rom
 N.
 
@@ -2326,9 +2396,6 @@ Altitudine slm (m)
 Lunghezza di
 cattura (cm)
 privato
-17
-
-760.155-A1
 
 F. BACINO IMBRIFERO DEL POSCHIAVINO
 (VALPOSCHIAVO)
@@ -2382,6 +2449,8 @@ Altri corpi d'acqua nella regione F
 607
 611
 
+18
+
 Lunghezza di
 cattura (cm)
 24
@@ -2404,6 +2473,7 @@ cattura (cm)
 24
 24
 
+760.155-A1
 Laghi nel bacino imbrifero del Poschiavino
 N.
 
@@ -2413,28 +2483,6 @@ Nome
 6002
 6003
 6004
-
-Lago Campascio
-Lago Braita
-Lago Dügüral
-Lago Viola
-
-18
-
-Altitudine slm (m)
-1935
-1700
-2490
-2159
-
-Lunghezza di
-cattura (cm)
-24
-24
-24
-24
-
-760.155-A1
 6005
 6006
 6007
@@ -2445,6 +2493,10 @@ cattura (cm)
 6012
 6013
 
+Lago Campascio
+Lago Braita
+Lago Dügüral
+Lago Viola
 Lago Saoseo
 Lago Roan
 Lago Bianco
@@ -2455,6 +2507,11 @@ Lago di Poschiavo
 Lago Matt
 Lago Palü
 
+Altitudine slm (m)
+1935
+1700
+2490
+2159
 2028
 2533
 2181
@@ -2465,6 +2522,12 @@ Lago Palü
 2523
 1923
 
+Lunghezza di
+cattura (cm)
+24
+24
+24
+24
 24
 24
 24
@@ -2516,6 +2579,9 @@ cattura (cm)
 26
 24
 
+19
+
+760.155-A1
 Laghi nel bacino imbrifero della Maira
 N.
 
@@ -2539,9 +2605,6 @@ cattura (cm)
 
 24
 
-19
-
-760.155-A1
 H. BACINO IMBRIFERO DELLA MOESA
 H1. Moesano
 N.
@@ -2653,15 +2716,11 @@ cattura (cm)
 24
 24
 24
-nessuna
-lunghezza
-di cattura
+nessuna lunghezza di cattura
 24
 24
 24
-nessuna
-lunghezza
-di cattura
+nessuna lunghezza di cattura
 24
 24
 
@@ -2733,17 +2792,13 @@ Specie ittica
 Salmerino alpino
 (SS)
 
-Trota canadese/Namaycush (NC)
-
 Lunghezza di
 cattura
 24 cm
 
 Corpo d'acqua
 
-nessuna
-lunghezza
-di cattura
+nessuna lunghezza di cattura
 24 cm
 
 30 cm
@@ -2763,50 +2818,45 @@ Champfèr/Champfèrersee (4003), Lej da S.
 Murezzan/St. Moritzersee (4004)
 In tutti gli altri corpi d'acqua
 
-24 cm
-
-in tutte le acque stagnanti
-
-nessuna
-lunghezza
-di cattura
-
 Trota iridea (RB)
 
+24 cm
+
+In tutte le acque stagnanti
+
+26 cm
+
+Reno alpino (301 – 305)
+In tutti gli altri corpi d'acqua
+
 Temolo (AE)
+
+nessuna lunghezza di cattura
+35 cm
+32 cm
+
+In tutti gli altri corpi d'acqua
+
+nessuna lunghezza di cattura
+
+In tutti i corpi d'acqua
+
+Trota canadese/Namaycush (NC)
+
+nessuna lunghezza di cattura
+
 altre specie ammesse
 alla cattura
 
 22
 
-26 cm
-
 Reno alpino (301 – 305)
-
-nessuna
-lunghezza
-di cattura
-35 cm
-
-In tutti gli altri corpi d'acqua
-
-Reno alpino (301 – 305)
-
-32 cm
-
-In tutti gli altri corpi d'acqua
-
-nessuna
-lunghezza
-di cattura
-
-in tutti i corpi d'acqua
 
 760.155-A2
 
-Allegato 2: corpi d'acqua con periodi di pesca annuali
+Allegato 2: Corpi d'acqua con periodi di pesca annuali
 divergenti (art. 12)
-(Stato 1° gennaio 2020)
+(Stato 1° gennaio 2021)
 
 Nei corpi d'acqua indicati di seguito la pesca si apre il 1° febbraio:
 -
@@ -2820,15 +2870,16 @@ Domat/Ems fino al confine cantonale (302 – 305) con un'interruzione dal 1° al
 
 -
 
-Reno anteriore: punto di restituzione centrale idroelettrica Ilanz fino alla
-confluenza con il Reno posteriore (107 – 108) con un'interruzione dal 1° al
-30 aprile per il seguente tratto:
+Reno anteriore: punto di restituzione centrale idroelettrica Ilanz fino al ponte in
+acciaio che porta al castello di Reichenau (107 – 108) con un'interruzione dal 1°
+al 30 aprile per il seguente tratto:
  dallo sbocco del Ual Val da Schluein fino allo sbocco del Rabiusa
 
 -
 
-Reno posteriore: dallo sbocco dell'Albula fino allo sbocco del Reno anteriore (207
-– 209) con un'interruzione dal 1° al 30 aprile per il seguente tratto:
+Reno posteriore: dallo sbocco dell'Albula fino al ponte in acciaio che porta al
+castello di Reichenau (208 – 209) con un'interruzione dal 1° al 30 aprile per il
+seguente tratto:
  dal torrente Val da Pedra (all'altezza del portale sud della galleria Isla Bella)
 fino al ponte della A13 tra le gallerie Isla Bella e Plazzas (vedi estratto carta)
 
@@ -2844,25 +2895,23 @@ Laghi: Oldis (3008), Caluoriweiher (3010), Zizerser Weiher (3011)
 Nei corpi d'acqua indicati di seguito la pesca si apre il 1° giugno:
 -
 
-Inn: tra i laghi di fondovalle dell'Engadina Alta (402 e 403, senza Lej Giazöl),
-presso il ponte di Surlej (tra le tavole di demarcazione) e dallo scarico del Lej da
-S. Murezzan/St. Moritzersees fino allo sbocco del Flaz compresi il Lej da
-Spuondas e il Lej Gravatscha/Gravatschasee (405)
+Inn: tra i laghi di fondovalle dell'Engadina Alta (402 – 403, senza il Lej Giazöl),
+presso il ponte Surlej (tra le tavole di demarcazione) e dall'uscita del lago di St.
+Moritz fino allo sbocco dell'Ova Chamuera (405 – 406), compresi il Lej da
+Spuondas e il Lej Gravatscha.
 
 -
 
-Corsi d'acqua laterali dell'Inn: Ova Brattas/Brattasbach (426), Ova
-Schlattein/Schlattainbach (427), Ova Cristansains/Ovel illas Islas/Bach in Islas
-(442)
+Corsi d'acqua laterali dell'Inn: Ova Brattas (426), Ova Schlattein (427), Ova
+Cristansains/Ovel illas Islas (442)
 
 1
 
 760.155-A2
 Nei corpi d'acqua indicati di seguito la pesca si chiude il 15 settembre:
 Lai da Palpuogna (2030), lago artificiale Solis (2054), lago artificiale Isel, Arosa
-(3004), Lej da Segl/Silsersee (4001), Lej da Silvaplauna/Silvaplanersee (4002), Lej
-da Champfèr/ Champfèrersee (4003), Lej da S. Murezzan/St. Moritzersee (4004),
-Lago di Poschiavo (6011)
+(3004), lago di Sils/Lej da Segl (4001), lago di Silvaplana (4002), lago di Champfèr
+(4003), lago di St. Moritz (4004), lago di Poschiavo (6011)
 Nei corpi d'acqua indicati di seguito la pesca si chiude il 30 settembre:
 Reno alpino: punto di restituzione centrale idroelettrica Reichenau a Domat/Ems fino
 al confine cantonale (302 –305)
@@ -2877,7 +2926,7 @@ Estratto della carta Rhäzünser Auen (osservare la segnaletica in loco):
 760.155-A3
 
 Allegato 3: Zone di protezione (art. 13)
-(Stato 1° gennaio 2020)
+(Stato 1° gennaio 2021)
 
 La rappresentazione cartografica del perimetro delle zone di protezione è pubblicata
 in forma elettronica sul sito internet dell'Ufficio per la caccia e la pesca (UCP)
@@ -2981,12 +3030,12 @@ BACINO IMBRIFERO DEL RENO ALPINO
 Reno alpino dalla Oleodotto-Brücke presso Domat/Ems fino ai cartelli di
 divieto al di sotto della centrale idroelettrica Reichenau Domat/Ems nonché
 canale della AXPO Hydro Surselva AG;
-Quellbach Friewies, Untervaz;
+Ruscello di sorgente Friewies, Untervaz;
 Reno alpino su entrambi i lati nel settore Friewies (vedi estratto carta 1)
 Lago artificiale Herti, Untervaz;
 Schwarzsee presso Arosa;
 Plessur dal ponte Prätschwald fino al Walkabrücke (Palätsch), Langwies;
-Landquart, dai ponti Gulfia fino al ponte Serneus, Klosters-Serneus;
+Landquart, dai ponti Gulfia fino al ponte Serneus, Serneus;
 Sponda destra della Landquart dallo sbocco dell'Arieschbach fino a Fideris
 Station (solo dal 1° febrraio al 30 aprile);
 I piccoli corpi d'acqua seguenti:
@@ -2996,7 +3045,7 @@ I piccoli corpi d'acqua seguenti:
  Garfiunerbächli, Klosters;
  Rohrbächli, Klosters;
  Seewässerli, Klosters;
- Parzelvabächli, Klosters-Serneus;
+ Parzelvabächli, Serneus;
  Schanännbächli, Fideris;
  Stelsersee, Schiers;
  Krebsengraben, Grüsch;
@@ -3004,7 +3053,7 @@ I piccoli corpi d'acqua seguenti:
  Islabach e Ried, Seewis-Valzeina;
  Gätziloch, Seewis-Valzeina;
  Sagabach, Seewis-Valzeina;
- Hellbächli, Davosersee;
+ Hellbächli, lago di Davos;
  Schwelldämmer (Neugüeter Maienfeld);
  Siechastuda, Jenins;
  laghi del campo da golf Domat/Ems, permessa la cattura di pesci da
@@ -3028,7 +3077,7 @@ D. BACINO IMBRIFERO DELL'INN
 
 Inn dallo scarico del Silsersee fino al Lej Giazöl;
 Sponda destra dell'area della foce del Fedacla nel Silvaplanersee;
-Inn presso la diga nella Buocha d'Sela;
+Inn presso la diga nella Buocha d'Sela (osservare la segnaletica in loco);
 Inn presso lo sbocco nel St. Moritzersee;
 Inn dalla Charnadüraschlucht fino accanto alla centrale Islas;
 
@@ -3046,8 +3095,8 @@ I laghetti nelle Islas presso Samedan;
 Wiesenbach Palüds Süd fino al Lej da Saletschas;
 Inn a Zernez dal Punt Nova fino allo sbocco dello Spöl;
 Ansa dell'Inn al di sopra dello sbocco del Brancla fino al Punt da la Resgia
-(tratto del corpo d'acqua numero 412, vedi estratto carta 2), permessa la pesca
-a mosca;
+(corpo d'acqua numero 412F, vedi estratto carta 2), permessa la pesca a
+mosca;
 Spöl dallo sbocco dell'Ova da Cluozza in giù;
 Spöl al di sopra del bacino d'accumulazione Ova Spin;
 Bacino d'accumulazione Ova Spin;
@@ -3145,15 +3194,15 @@ Estratto carta 1: zona di protezione C3 (osservare la segnaletica in loco):
 6
 
 760.155-A3
-Estratto carta 2: tratto per la pesca a mosca lungo l'Inn D10 (osservare la segnaletica
-in loco):
+Estratto carta 2: tratto per la pesca a mosca lungo l'Inn D10; corpo d'acqua numero
+412F (osservare la segnaletica in loco):
 
 7
 
 760.155-A4
 
 Allegato 4: Multe disciplinari (art. 43 cpv. 2)
-(Stato 1° gennaio 2020)
+(Stato 1° gennaio 2021)
 
 I.
 
@@ -3164,7 +3213,8 @@ Esercizio della pesca
 Pescare senza essere in possesso di una licenza valida
 (art. 5 cpv. 1 LCP; art. 6 cpv. 1 PEP)
 Cattura di specie ittiche e di gamberi protette secondo
-il diritto cantonale (art. 3 PEP)
+il diritto cantonale o federale (art. 3 PEP, art. 2a
+OLFP), per pesce
 Infrazioni nell'esercizio del diritto di pescare sotto
 sorveglianza (art. 6 LCP, art. 10 PEP)
 Omissione di portare con sé o mancata esibizione
@@ -3176,6 +3226,7 @@ Inosservanza delle disposizioni relative all'entrata in
 acqua per esercitare la pesca (art. 8 PEP)
 
 2.
+
 3.
 4.
 
@@ -3191,7 +3242,17 @@ Divieti di pesca
 
 1.
 
-Inosservanza dei periodi di pesca e dei periodi di protezione (art. 11, art. 12, art. 14 e art. 15 PEP)
+Inosservanza dei periodi di pesca (art. 11, art. 12
+PEP)
+Cattura di pesci durante il periodo di protezione
+(art. 14 e art. 15 PEP), per pesce
+
+2.
+3.
+4.
+
+5.
+
 Inosservanza del divieto di pesca notturna (art. 16
 PEP)
 Inosservanza della limitazione temporale della pesca
@@ -3199,17 +3260,6 @@ in corpi d'acqua all'interno di campi da golf (art. 17
 PEP)
 Infrazione al divieto di esercitare la pesca in corpi
 d'acqua privati (art. 7 PEP)
-Pesca in bacini di allevamento e di stabulazione
-(art. 4 PEP)
-Pesca nelle aree d'influenza di sistemi che consentono
-la migrazione dei pesci (art. 5 PEP)
-
-2.
-3.
-
-4.
-5.
-6.
 
 fr.
 
@@ -3217,7 +3267,7 @@ fr.
 
 fr.
 
-250.–
+150.–
 
 fr.
 
@@ -3240,9 +3290,11 @@ fr.
 100.–
 
 fr.
+
+100.–
+
 fr.
 
-200.–
 100.–
 
 fr.
@@ -3251,7 +3303,26 @@ fr.
 
 fr.
 
+100.–
+
+fr.
+
 200.–
+
+1
+
+760.155-A4
+6.
+7.
+8.
+
+III.
+
+Pesca in bacini di allevamento e di stabulazione
+(art. 4 PEP)
+Pesca nelle aree d'influenza di sistemi che consentono
+la migrazione dei pesci (art. 5 PEP)
+Cattura di pesci e di pesci da esca in zone di protezione (art. 13 PEP)
 
 fr.
 
@@ -3261,24 +3332,63 @@ fr.
 
 200.–
 
-1
+fr.
 
-760.155-A4
-7.
+200.–
 
-III.
+fr.
+
+100.–
+
+fr.
+
+100.–
+
+fr.
+
+100.–
+
+fr.
+
+250.–
+
+fr.
+
+100.–
+
+fr.
+
+150.–
+
+fr.
+
+150.–
+
+fr.
+fr.
+fr.
+
+300.–
+50.–
+250.–
+
+fr.
+
+150.–
+
+fr.
+
+250.–
+
+fr.
+
+100.–
 
 Lunghezza di cattura
 Infrazioni alle prescrizioni sulla lunghezza di cattura
 per:
 
 1.
-
-Trota fario e trota di lago (art. 18 cpv. 1 e art. 19 PEP),
-per pesce
-Salmerino alpino, trota canadese, trota iridea e temolo
-(art. 18 cpv. 1 e art. 20 PEP), per pesce
-
 2.
 
 IV.
@@ -3324,82 +3434,25 @@ Infrazione alla pesca da un'imbarcazione (art. 28 PEP)
 
 Impiego di attrezzi non ammessi in tratti destinati alla
 pesca a mosca (art. 29 PEP)
-Applicazione di metodi non ammessi per la pesca
-(art. 30 cpv. 1 lett. a–d PEP)
-Pesca con l'intenzione di rilasciare i pesci catturati
-(art. 30 cpv. 2 PEP)
 
 3.
 4.
 
+2
+
+Trota fario e trota di lago (art. 18 cpv. 1 e art. 19 PEP),
+per pesce
+Salmerino alpino, trota canadese, trota iridea e temolo
+(art. 18 cpv. 1 e art. 20 PEP), per pesce
+
+760.155-A4
 10.
 11.
 
-2
-
-Cattura di pesci e di pesci da esca in zone di protezione (art. 13 PEP)
-
-fr.
-
-200.–
-
-fr.
-
-150.–
-
-fr.
-
-150.–
-
-fr.
-
-100.–
-
-fr.
-
-250.–
-
-fr.
-
-100.–
-
-fr.
-
-150.–
-
-fr.
-
-150.–
-
-fr.
-fr.
-fr.
-
-300.–
-50.–
-250.–
-
-fr.
-
-150.–
-
-fr.
-
-250.–
-
-fr.
-
-100.–
-
-fr.
-
-150.–
-
-fr.
-
-150.–
-
-760.155-A4
+Applicazione di metodi non ammessi per la pesca
+(art. 30 cpv. 1 lett. a–d PEP)
+Pesca con l'intenzione di rilasciare i pesci catturati
+(art. 30 cpv. 2 PEP)
 
 VI.
 
@@ -3456,6 +3509,14 @@ anfibi provvisti di una corrispondente segnalazione
 (art. 36 PEP)
 Inosservanza del divieto di utilizzare esche naturali
 (art. 37 PEP)
+
+fr.
+
+150.–
+
+fr.
+
+150.–
 
 fr.
 

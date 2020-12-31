@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.155"
 title: "Verordnung über den Fischereibetrieb"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/52823/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/210309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9930"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über den Fischereibetrieb
 (Fischereibetriebsvorschriften, FBV)
-Vom 10. Dezember 2019 (Stand 1. Januar 2020)
+Vom 10. Dezember 2019 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 5, Art. 12, Art. 14, Art.
 15a, Art. 29, Art. 30 Abs. 1 und Art. 36 ff. des kantonalen Fischereigesetzes 2)
@@ -62,8 +62,7 @@ In Aufzucht- und Hälterungsbecken ist die Ausübung der Fischerei verboten.
 Art. 5
 2. Fischwanderhilfen
 1
-Im Einflussbereich von Fischwanderhilfen ist die Ausübung der Fischerei verboten.
-Die betroffenen Bereiche sind zu kennzeichnen.
+Im Einflussbereich von Fischwanderhilfen ist die Ausübung der Fischerei verboten. Die betroffenen Bereiche sind zu kennzeichnen.
 Art. 6
 
 Berechtigung zur Ausübung der Fischerei
@@ -103,7 +102,7 @@ beim Haus "Rothornblick", Gemeinde Arosa;
 k)
 Renggliweiher (Kieswerk Untervaz), Gemeinde Untervaz (3012);
 l)
-Weiher "Im Bad" und "Cholplatz", Gemeinde Klosters-Serneus (393);
+Weiher "Im Bad" und "Cholplatz", Gemeinde Klosters (393);
 m) Lej Nair und Lej Pitschen, Gemeinde Pontresina (4020 und 4021);
 n)
 Lai Nair und Lai da Tarasp, Gemeinde Scuol (4036 und 4037);
@@ -122,7 +121,7 @@ Betreten der Gewässer zur Ausübung der Fischerei
 Das Betreten der Gewässer zur Ausübung der Fischerei ist ab 1. Juni bis zum Ende
 der Fischereisaison grundsätzlich gestattet.
 2
-Im Inn oberhalb von S-chanf auf den Abschnitten 401 bis 407 (inkl. Lej da Gravat scha) sowie im Alpenrhein auf dem Abschnitt 305 gilt ein generelles Watverbot.
+Im Inn oberhalb von S-chanf auf den Abschnitten 401 bis 407 (inkl. Lej da Gravatscha) sowie im Alpenrhein auf dem Abschnitt 305 gilt ein generelles Watverbot.
 3
 Fischereiberechtigte dürfen das Flussbett jederzeit watend betreten, um es zu
 durchqueren oder Hänger zu lösen. Dabei darf nicht gefischt werden.
@@ -252,18 +251,15 @@ Seesaibling: Lai da Tuma (1001), Lai Blau (1008), Blausee (1012), Flüesee
 oben (2012), Foppasee (2013), Lai da Ravais-ch suot (2033);
 c)
 Amerikanischer Seesaibling (Namaycush): Lai dil Hirli (2024), Lai Negr oben
-und unten (2031 und 2032), Lej da Segl/Silsersee (4001), Lej da
-Silvaplauna/Silvaplanersee (4002), Lej da Champfér/Champfèrersee (4003),
-Lej da S. Murezzan/St. Moritzersee (4004);
+und unten (2031 und 2032), Lej da Segl/Silsersee (4001), Lej da Silvaplauna/
+Silvaplanersee (4002), Lej da Champfér/Champfèrersee (4003), Lej da S. Murezzan/St. Moritzersee (4004);
 d)
 Bachsaibling: alle Seen.
-
+2
+Edelfische, die in Gewässern ohne Fangzahlbeschränkung gefangen werden, zählen nicht zum Tages- und Saisonkontingent.
 5
 
 760.155
-2
-
-Edelfische, die in Gewässern ohne Fangzahlbeschränkung gefangen werden, zählen nicht zum Tages- und Saisonkontingent.
 Art. 24
 Andere Fischarten
 1
@@ -314,25 +310,27 @@ a)
 Davosersee (3020);
 b)
 Lej da Segl/Silsersee (4001);
-6
-
-760.155
 c)
 Lej da Silvaplauna/Silvaplanersee (4002);
 d)
 Lej da Champfér/Champfèrersee (4003);
 e)
 Lej da S. Murezzan/St. Moritzersee (4004);
+6
+
+760.155
 f)
 Lago di Poschiavo (6011).
 4
-Reglemente über die Bootbenutzung auf den in Absatz 2 und Absatz 3 aufgeführten
-Seen sind zu beachten.
+Reglemente über die Bootbenutzung auf den in Absatz 2 und Absatz 3 aufgeführten Seen sind zu beachten.
 Art. 29
 Fliegenfischerei
 1
 Auf dem Gewässerabschnitt des Inns oberhalb der Einmündung Brancla bis Punt
-da la Resgia (Teilstrecke von 412) ist ausschliesslich die Ausübung der Fliegenfischerei erlaubt (Anhang 3 Lit. D Ziff. 10). Die Markierungstafeln sind zu beachten.
+da la Resgia (Teilstrecke von 412F) ist ausschliesslich die Ausübung der Fliegenfischerei erlaubt (Anhang 3 Lit. D Ziff. 10). Die Markierungstafeln sind zu beachten. *
+2
+Die Fliegenfischerei ist nur mit einer Fliegenrute, entsprechender Rolle und Fliegenschnur erlaubt. Es dürfen nur Kunstfliegen verwendet werden. Das Beschweren
+der Angelschnur ist nicht erlaubt. *
 Art. 30
 Unerlaubte Fangmethoden
 1
@@ -378,7 +376,7 @@ Inhaberinnen und Inhabern eines Sachkundeausweises gestattet. Durch regelmässig
 2
 Bereits gehälterte Fische dürfen nicht im Austausch wieder ins Wasser zurückversetzt werden.
 3
-Gehege, in denen Fische gehalten oder in die Fische vorübergehend eingesetzt werden, müssen eine Wasserqualität aufweisen, die den Ansprüchen der jeweiligen
+Gehege, in denen Fische gehalten oder in die Fische vorübergehend eingesetzt wer den, müssen eine Wasserqualität aufweisen, die den Ansprüchen der jeweiligen
 Fischarten genügt. Diese Gehege müssen mit einer gut sichtbaren Eigentumsmarke
 versehen sein und sind bis spätestens am 31. Oktober zu entleeren und danach offen
 zu halten.
@@ -435,8 +433,9 @@ Führen der Fangstatistik
 Vor Beginn der Fischerei müssen in der Fangstatistik das Datum, das Gewässer mit
 der entsprechenden Nummer und gegebenenfalls die Angaben über die Bootsfischerei eingetragen werden.
 2
-Jeder gefangene Fisch muss in die Fangstatistik eingetragen werden. Erlaubte Fische sind unmittelbar nach dem Fang, nicht erlaubte Fische spätestens nach Verlassen des Gewässers in die Fangstatistik einzutragen. Die Einträge müssen vollständig
-und fehlerfrei sein.
+Jeder gefangene Fisch muss in die Fangstatistik eingetragen werden. Erlaubte Fische sind unmittelbar nach dem Fang, nicht erlaubte Fische spätestens vor Verlassen
+des Gewässers in die Fangstatistik einzutragen. Die Einträge müssen vollständig und
+fehlerfrei sein. *
 3
 Bei der elektronischen Führung der Fangstatistik sind die vorgegebenen Eingabeschritte einzuhalten. Mit dem Speichern der gemachten Angaben bestätigt die Fischerin oder der Fischer deren Richtigkeit.
 4
@@ -474,8 +473,9 @@ Art. 41
 Ausnahmen im Einzelfall
 1
 Bei bevorstehenden Spülungen und Entleerungen von Stauhaltungen, anderen grösseren technischen Gewässereingriffen oder gezielten und befristeten Bestandesregulierungen im Interesse der Fischerei und der Erhaltung der Artenvielfalt kann das
-Bau-, Verkehrs- und Forstdepartement für die betreffenden Gewässer Ausnahmen
-bezüglich Fanggeräte, Fangmethoden, Fangzeiten, Fangmasse und Fangzahlen beschliessen.
+Departement für Infrastruktur, Energie und Mobilität für die betreffenden Gewässer
+Ausnahmen bezüglich Fanggeräte, Fangmethoden, Fangzeiten, Fangmasse und
+Fangzahlen beschliessen.
 2
 Die entsprechenden Regelungen sind im Kantonsamtsblatt zu publizieren.
 Art. 42
@@ -506,18 +506,53 @@ BR 760.160
 Änderungstabelle - Nach Beschluss
 Beschluss
 10.12.2019
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
 
 Inkrafttreten
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 39 Abs. 2
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 4
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2019-031
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
 
 11
 
@@ -526,26 +561,61 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 39 Abs. 2
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 4
 
 12
 
 Beschluss
 10.12.2019
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
 
 Inkrafttreten
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2019-031
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
+2020-056
 
 760.155-A1
 
 Anhang 1: Nummerierung der Gewässer und Fangmasse
 (Art. 2, Art. 19 und Art. 20)
-(Stand 1. Januar 2020)
+(Stand 1. Januar 2021)
 
 I. Einleitende Bemerkungen
 
@@ -796,8 +866,8 @@ Abschnittsbezeichnung
 Vorderrhein: Wasserrückgabe EW Ilanz – Einmündung
 Rabiusa (Safien)
 26 – 34
-Vorderrhein: Einmündung Rabiusa (Safien) – Einmündung
-Hinterrhein
+Vorderrhein: Einmündung Rabiusa (Safien) – Stahlbrücke
+zum Schloss Reichenau
 26 – 34
 24
 Ual Val da Schluein/Ual da Falera
@@ -1216,7 +1286,7 @@ Abschnittsbezeichnung
 Hinterrhein: Wasserfassung Rongellen – Einmündung Albula
 Hinterrhein: Einmündung Albula – Wasserrückgabe EWZ
 Rothenbrunnen
-Hinterrhein: Wasserrückgabe EWZ Rothenbrunnen – Einmündung Vorderrhein
+Hinterrhein: Wasserrückgabe EWZ Rothenbrunnen – Stahlbrücke zum Schloss Reichenau
 Albula: Wasserrückgabe ALK Tiefencastel – Stausee Solis
 Albula: Stausee Solis – Wasserrückgabe KHR/EWZ Sils
 i.D.
@@ -1308,7 +1378,7 @@ privat
 Unter Surettasee (privat)
 Sufnersee
 Lai da Vons
-Flüessee
+Flüesee
 Foppasee
 Bandsee oben
 Stausee Preda, Val Madris
@@ -1503,7 +1573,7 @@ Nr.
 10
 
 Abschnittsbezeichnung
-Alpenrhein: Zusammenfluss Vorder-/Hinterrhein – Wasserrückgabe KW Reichenau, Domat/Ems
+Alpenrhein: Stahlbrücke zum Schloss Reichenau – Wasserrückgabe KW Reichenau, Domat/Ems
 Alpenrhein: Wasserrückgabe KW Reichenau, Domat/Ems –
 Einmündung Plessur
 Alpenrhein: Einmündung Plessur – Oleodottobrücke Untervaz
@@ -1639,7 +1709,7 @@ Schanielabach: Partnunsee – Wasserfassung Frösch, inkl.
 Zuflüsse
 Schanielabach: Wasserfassung Frösch – Einmündung Landquart
 Furnerbach
-Valser Bach
+Valser Bach (inkl. Zuflüsse)
 Ijesbach/Canibach – Einmündung Valser Bach
 Taschinasbach: Zusammenfluss Canibach/Valserbach –
 KW Lietha
@@ -1916,36 +1986,26 @@ D2. Unterengadin
 Nr.
 409
 410
-411
-412
-413
-453
-455
-456
-461
-462
-463
-464
-465
-
-14
 
 Abschnittsbezeichnung
 En/Inn: Einmündung Spöl – Einmündung Clozza, Val Tuoi
 En/Inn: Einmündung Clozza, Val Tuoi – Einmündung Tasnan
-En/Inn: Einmündung Tasnan – Wasserfassung Pradella
-En/Inn: Wasserfassung Pradella – Grenzpunkt Martina
-En/Inn: Grenzpunkt Martina – Landesgrenze
-Spöl: Stausee Ova Spin – Einmündung Cluozza
-Aua da Val Mora
-Ova da Jufplaun: Quelle – Grenze Nationalpark
-Susasca
-Ova da Grialetsch
-Ova da Fless
-Lavinuoz
-Aua da Zeznina
+411 En/Inn: Einmündung Tasnan – Wasserfassung Pradella
+412 En/Inn: Wasserfassung Pradella – Grenzpunkt Martina
+412F En/Inn: Oberhalb Einmündung Brancla bis Punt da la Resgia (siehe Kartenausschnitt 2 Anhang 3)
+413 En/Inn: Grenzpunkt Martina – Landesgrenze
+453 Spöl: Stausee Ova Spin – Einmündung Cluozza
+455 Aua da Val Mora
+456 Ova da Jufplaun: Quelle – Grenze Nationalpark
+461 Susasca
+462 Ova da Grialetsch
+463 Ova da Fless
+464 Lavinuoz
+
+14
 
 Fangmass (cm)
+26 – 34
 26 – 34
 26 – 34
 26 – 34
@@ -1958,9 +2018,9 @@ Fangmass (cm)
 24
 24
 24
-24
 
 760.155-A1
+465
 466
 467
 468
@@ -1982,6 +2042,7 @@ Fangmass (cm)
 489
 499
 
+Aua da Zeznina
 Clozza Val Tuoi
 Aua da Nuna
 Tasnan
@@ -1998,13 +2059,13 @@ Aua da Val d'Uina: Einmündung Val da Gliasen – Einmündung En/Inn
 Brancla
 Aual da Guschnai
 Schergenbach: Quelle – Wasserfassung EW Samnaun
-Schergenbach: Wasserfassung EW Samnaun – Einmündung
-Zandersbach
+Schergenbach: Wasserfassung EW Samnaun – Einmündung Zandersbach
 Schergenbach: Einmündung Zandersbach – En/Inn
 Mühlbach
 Zandersbach
 übrige Gewässer in der Region D2
 
+24
 24
 24
 24
@@ -2037,7 +2098,6 @@ Giazöl
 4006 Lej Nair, Segl/Sils i.E.
 4007 Lej Sgrischus
 4008 Ils Lejins
-4009 Lej da la Tscheppa
 
 Höhe über Meer (m)
 
@@ -2056,10 +2116,8 @@ Fangmass (cm)
 2456
 2618
 2526
-2616
 
 26
-24
 24
 24
 24
@@ -2067,6 +2125,7 @@ Fangmass (cm)
 15
 
 760.155-A1
+4009
 4010
 4011
 4012
@@ -2095,8 +2154,9 @@ Fangmass (cm)
 4037
 4038
 4039
-4040
+4043
 
+Lej da la Tscheppa
 Lej dal Güglia
 Lej da la Fuorcla
 Lej Ovis-chel
@@ -2128,6 +2188,7 @@ Lai d'Immez, Sent
 Davo Lais
 Lej Grand, Val da Fain
 
+2616
 2270
 2489
 1793
@@ -2143,6 +2204,7 @@ Lej Grand, Val da Fain
 2573
 2361
 
+24
 24
 24
 24
@@ -2183,11 +2245,9 @@ EINZUGSGEBIET ROM (MÜNSTERTAL)
 
 Nr.
 501
-502
 
 Abschnittsbezeichnung
 Rom: Quelle – Brücke nach Chaunt, Valchava
-Rom: Brücke nach Chaunt, Valchava – Landesgrenze
 
 16
 
@@ -2206,17 +2266,19 @@ privat
 
 Fangmass (cm)
 28
-28
 
 760.155-A1
+502
 503
 599
 
-24
-24
-
+Rom: Brücke nach Chaunt, Valchava – Landesgrenze
 Aua da Vau
 übrige Gewässer in der Region E
+
+28
+24
+24
 
 Seen im Einzugsgebiet Rom
 Nr.
@@ -2652,7 +2714,7 @@ alle Gewässer
 
 Anhang 2: Gewässer mit abweichenden jährlichen
 Fangzeiten (Art. 12)
-(Stand 1. Januar 2020)
+(Stand 1. Januar 2021)
 
 In den nachfolgenden Gewässern wird die Fischerei am 1. Februar eröffnet:
 -
@@ -2666,14 +2728,15 @@ folgenden Abschnitten:
 
 -
 
-Vorderrhein: Wasserrückgabe EW Ilanz bis Zusammenfluss Hinterrhein (107 und
-108) mit einem Unterbruch vom 1. bis zum 30. April auf folgendem Abschnitt:
+Vorderrhein: Wasserrückgabe EW Ilanz bis Stahlbrücke zum Schloss Reichenau
+(107 und 108) mit einem Unterbruch vom 1. bis zum 30. April auf folgendem
+Abschnitt:
  Einmündung Ual Val da Schluein bis Einmündung Rabiusa
 
 -
 
-Hinterrhein: Einmündung Albula bis Einmündung Vorderrhein (207 bis 209) mit
-einem Unterbruch vom 1. bis zum 30. April auf folgendem Abschnitt:
+Hinterrhein: Einmündung Albula bis Stahlbrücke zum Schloss Reichenau (208
+bis 209) mit einem Unterbruch vom 1. bis zum 30. April auf folgendem Abschnitt:
  Bächlein Val da Pedra (Höhe Südportal Isla Bella Tunnel) bis Brücke A13
 zwischen Tunnel Isla Bella und Plazzas (siehe Kartenausschnitt)
 
@@ -2691,8 +2754,8 @@ In den nachfolgenden Gewässern wird die Fischerei am 1. Juni eröffnet:
 
 Inn: zwischen den Oberengadiner Talseen (402 und 403, ohne Lej Giazöl), bei der
 Brücke Surlej (zwischen den Markierungstafeln) und vom Auslauf des Lej da
-S. Murezzan/St. Moritzersees bis zur Einmündung des Flaz inkl. Lej da Spuondas
-und Lej Gravatscha/Gravatschasee (405)
+S. Murezzan/St. Moritzersees bis zur Einmündung der Ova Chamuera (405 und
+406), inkl. Lej da Spuondas und Lej Gravatscha/Gravatschasee.
 
 -
 
@@ -2720,7 +2783,7 @@ Kartenausschnitt Rhäzünser Auen (Signalisierung vor Ort beachten):
 760.155-A3
 
 Anhang 3: Schongebiete (Art. 13)
-(Stand 1. Januar 2020)
+(Stand 1. Januar 2021)
 
 Die kartografische Darstellung des Perimeters der Schongebiete ist in elektronischer
 Form auf der Internetseite des Amts für Jagd und Fischerei (AJF) veröffentlicht
@@ -2839,7 +2902,7 @@ Baggersee Herti, Untervaz;
 Schwarzsee bei Arosa;
 Plessur von der Brücke Prätschwald bis zur Walkabrücke (Palätsch),
 Langwies;
-Landquart von den Gulfia-Brücken bis zur Serneuser Brücke, KlostersSerneus;
+Landquart von den Gulfia-Brücken bis zur Serneuser Brücke, Serneus;
 Landquart rechtsufrig von der Mündung des Arieschbachs bis Fideris Station
 (nur vom 1. Februar – 30. April);
 Folgende Kleingewässer:
@@ -2849,7 +2912,7 @@ Folgende Kleingewässer:
  Garfiunerbächli, Klosters;
  Rohrbächli, Klosters;
  Seewässerli, Klosters;
- Parzelvabächli, Klosters-Serneus;
+ Parzelvabächli, Serneus;
  Schanännbächli, Fideris;
  Stelsersee, Schiers;
  Krebsengraben, Grüsch;
@@ -2875,7 +2938,7 @@ D. EINZUGSGEBIET INN
 
 Inn vom Auslauf des Silsersees bis zum Lej Giazöl;
 Rechte Seite des Mündungsbereichs der Fedacla in den Silvaplanersee;
-Inn beim Wehr in der Buocha d'Sela;
+Inn beim Wehr in der Buocha d'Sela (Signalisierung vor Ort beachten);
 Inn beim Einlauf in den St. Moritzersee;
 Inn von der Charnadüraschlucht bis neben der Zentrale Islas;
 Ova da Chasellas von der Via Somplaz, ganzes Gebiet "Pros da God", bis zum
@@ -2883,6 +2946,7 @@ Zusammenfluss der Ova da Suvretta;
 die Weiher in den Islas bei Samedan;
 Wiesenbach Palüds Süd bis zum Lej da Saletschas;
 Inn in Zernez von der Punt Nova bis zur Einmündung des Spöls;
+
 3
 
 760.155-A3
@@ -2892,8 +2956,7 @@ Inn in Zernez von der Punt Nova bis zur Einmündung des Spöls;
 16.
 
 Innbogen oberhalb der Einmündung der Brancla bis Punt da la Resgia
-(Teilstrecke von Gewässernummer 412, siehe Kartenausschnitt 2),
-Fliegenfischerei erlaubt;
+(Gewässernummer 412F, siehe Kartenausschnitt 2), Fliegenfischerei erlaubt;
 Spöl von der Einmündung der Ova da Cluozza abwärts;
 Spöl oberhalb Staubecken Ova Spin;
 Staubecken Ova Spin;
@@ -2982,15 +3045,15 @@ Kartenausschnitt 1: Schongebiet C3 (Signalisierung vor Ort beachten):
 6
 
 760.155-A3
-Kartenausschnitt 2: Fliegenfischereistrecke am Inn D10 (Signalisierung vor Ort
-beachten):
+Kartenausschnitt 2: Fliegenfischereistrecke am Inn D10, Gewässernummer 412F
+(Signalisierung vor Ort beachten):
 
 7
 
 760.155-A4
 
 Anhang 4: Ordnungsbussen (Art. 43 Abs. 2)
-(Stand 1. Januar 2020)
+(Stand 1. Januar 2021)
 
 I.
 
@@ -3000,7 +3063,8 @@ Ausübung der Fischerei
 
 Fischen ohne gültiges Patent (Art. 5 Abs. 1 KFG; Art.
 6 Abs. 1 FBV)
-Fang von Fisch- und Krebsarten, die nach kantonalem Recht geschützt sind (Art. 3 FBV)
+Fang von Fisch- und Krebsarten, die nach kantonalem oder eidgenössischem Recht geschützt sind (Art.
+3 FBV, Art. 2a VBGF), pro Fisch
 Widerhandlungen bei der Ausübung des Mitangelrechts (Art. 6 KFG, Art. 10 FBV)
 Nichtmitführen bzw. Nichtvorweisen des Fischereipatents, des Personalausweises oder des Sachkundeausweises (Art. 6 Abs. 2 FBV)
 Nichtmitführen bzw. Nichtvorweisen der Fangstatistik (Art. 6 Abs. 2 FBV)
@@ -3011,6 +3075,7 @@ Ausübung der Übungsfischerei ohne Bewilligung
 (Art. 9 FBV)
 
 2.
+
 3.
 4.
 
@@ -3025,23 +3090,23 @@ Fischereiverbote
 
 1.
 
-Nichteinhalten der jährlichen Fangzeiten und Schonzeiten (Art. 11, Art. 12, Art. 14 und Art. 15 FBV)
-Nichteinhalten des Nachtfangverbots (Art. 16 FBV)
-Nichteinhalten der zeitlichen Einschränkung der Fischerei in Gewässern auf Golfanlagen (Art. 17 FBV)
-Widerhandlung gegen das Fischereiverbot in privaten
-Gewässern (Art. 7 FBV)
-Fischen in Aufzucht- und Hälterungsbecken (Art. 4
-FBV)
-Fischen im Einflussbereich von Fischwanderhilfen
-(Art. 5 FBV)
-Fang von Fischen und Köderfischen in Schongebieten (Art. 13 FBV)
+Nichteinhalten der jährlichen Fangzeiten (Art. 11,
+Art. 12 FBV)
+Fangen von Fischen während der Schonzeit (Art. 14
+und Art. 15 FBV), pro Fisch
 
 2.
 3.
 4.
 5.
 6.
-7.
+
+Nichteinhalten des Nachtfangverbots (Art. 16 FBV)
+Nichteinhalten der zeitlichen Einschränkung der Fischerei in Gewässern auf Golfanlagen (Art. 17 FBV)
+Widerhandlung gegen das Fischereiverbot in privaten
+Gewässern (Art. 7 FBV)
+Fischen in Aufzucht- und Hälterungsbecken (Art. 4
+FBV)
 
 Fr.
 
@@ -3049,7 +3114,7 @@ Fr.
 
 Fr.
 
-250.–
+150.–
 
 Fr.
 
@@ -3072,9 +3137,15 @@ Fr.
 100.–
 
 Fr.
+
+100.–
+
 Fr.
 
-200.–
+100.–
+
+Fr.
+
 100.–
 
 Fr.
@@ -3089,89 +3160,33 @@ Fr.
 
 500.–
 
-Fr.
-
-200.–
-
-Fr.
-
-200.–
 1
 
 760.155-A4
+7.
+8.
 
 III.
 
-Fangmass
-Widerhandlungen gegen die Vorschriften über das
-Fangmass für:
-
-1.
-
-Bach- und Seeforelle (Art. 18 Abs. 1 und Art. 19
-FBV), pro Fisch
-Seesaibling, Amerikanischer Seesaibling, Regenbogenforelle und Äsche (Art. 18 Abs. 1 und Art. 20 FBV),
-pro Fisch
-
-2.
-
-IV.
-
-Fangzahl
-
-1.
-
-Nichteinhalten des Tagesfanglimits (Art. 22 Abs. 1 bis
-4 FBV), pro Fisch
-Nichteinhalten des Saisonfanglimits (Art. 22 Abs. 5
-FBV)
-
-2.
-
-V.
-
-Fanggeräte und Fangmethoden
-
-1.
-2.
-
-Fischen ohne Angelgerät (Art. 25 FBV)
-Gleichzeitiges Fischen mit mehreren Angelgeräten
-(Art. 26 Abs. 1 FBV)
-Nichtbeaufsichtigen von Angelgeräten bei der Ausübung der Fischerei (Art. 26 Abs. 2 FBV)
-Beschweren der Angelschnur im Inn (Art. 26 Abs. 3
-FBV)
-Mitführen von Widerhaken (Art. 27 Abs. 1 FBV)
-Verwenden von Widerhaken (Art. 27 Abs. 1 FBV)
-Fischen mit mehr als drei Angelspitzen (Art. 27 Abs. 2
-FBV)
-Widerhandlung gegen die Bootsfischerei (Art. 28 FBV)
-
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-
-2
-
-Einsatz nicht erlaubter Gerätschaften in Fliegenfischereistrecken (Art. 29 FBV)
-Anwendung unerlaubter Methoden für den Fischfang
-(Art. 30 Abs. 1 lit. a–d FBV)
-Angeln mit der Absicht, die Fische wieder freizulassen
-(Art. 30 Abs. 2 FBV)
+Fischen im Einflussbereich von Fischwanderhilfen
+(Art. 5 FBV)
+Fang von Fischen und Köderfischen in Schongebieten (Art. 13 FBV)
 
 Fr.
 
-150.–
+200.–
 
 Fr.
 
-150.–
+200.–
+
+Fr.
+
+100.–
+
+Fr.
+
+100.–
 
 Fr.
 
@@ -3217,11 +3232,71 @@ Fr.
 
 150.–
 
-Fr.
+Fangmass
+Widerhandlungen gegen die Vorschriften über das
+Fangmass für:
 
-150.–
+1.
+2.
+
+IV.
+
+Fangzahl
+
+1.
+
+Nichteinhalten des Tagesfanglimits (Art. 22 Abs. 1 bis
+4 FBV), pro Fisch
+Nichteinhalten des Saisonfanglimits (Art. 22 Abs. 5
+FBV)
+
+2.
+
+V.
+
+Fanggeräte und Fangmethoden
+
+1.
+2.
+
+Fischen ohne Angelgerät (Art. 25 FBV)
+Gleichzeitiges Fischen mit mehreren Angelgeräten
+(Art. 26 Abs. 1 FBV)
+Nichtbeaufsichtigen von Angelgeräten bei der Ausübung der Fischerei (Art. 26 Abs. 2 FBV)
+Beschweren der Angelschnur im Inn (Art. 26 Abs. 3
+FBV)
+Mitführen von Widerhaken (Art. 27 Abs. 1 FBV)
+Verwenden von Widerhaken (Art. 27 Abs. 1 FBV)
+Fischen mit mehr als drei Angelspitzen (Art. 27 Abs. 2
+FBV)
+Widerhandlung gegen die Bootsfischerei (Art. 28 FBV)
+
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
+2
+
+Bach- und Seeforelle (Art. 18 Abs. 1 und Art. 19
+FBV), pro Fisch
+Seesaibling, Amerikanischer Seesaibling, Regenbogenforelle und Äsche (Art. 18 Abs. 1 und Art. 20 FBV),
+pro Fisch
+
+Einsatz nicht erlaubter Gerätschaften in Fliegenfischereistrecken (Art. 29 FBV)
+Anwendung unerlaubter Methoden für den Fischfang
+(Art. 30 Abs. 1 lit. a–d FBV)
 
 760.155-A4
+11.
+
+Angeln mit der Absicht, die Fische wieder freizulassen
+(Art. 30 Abs. 2 FBV)
+
 VI.
 
 Umgang mit gefangenen Fischen
@@ -3272,6 +3347,10 @@ Missachtung des Naturköderverbotes (Art. 37 FBV)
 9.
 
 10.
+
+Fr.
+
+150.–
 
 Fr.
 
