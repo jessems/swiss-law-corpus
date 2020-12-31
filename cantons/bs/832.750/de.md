@@ -1,256 +1,122 @@
 ---
 jurisdiction: "BS"
 number: "832.750"
-title: "Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Riehen betreffend die Aufgabenteilung im Bereich Ergänzungsleistungen und Beihilfen bei Personen mit Wohnsitz in Riehen oder Bettingen"
+title: "Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Riehen betreffend den Vollzug im Bereich Ergänzungsleistungen und Beihilfen bei Personen mit Wohnsitz in Riehen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/186746/de"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.750/versions/5155/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5159"
-format: "pdf"
+format: "lexwork"
 ---
 
 832.750
 
-Aufgabenteilung im Bereich EL: Vertrag mit Riehen
+Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Riehen betreffend den Vollzug im Bereich Ergänzungsleistungen und Beihilfen bei Personen mit Wohnsitz in Riehen[^1]
 
-Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde
-Riehen betreffend die Aufgabenteilung im Bereich Ergänzungsleistungen
-und Beihilfen bei Personen mit Wohnsitz in Riehen oder Bettingen
-1)
+Vom 15. Dezember 2020 (Stand 1. Januar 2021)
 
-Vom 19. Oktober 2012 (Stand 1. Januar 2013)
 Der Kanton Basel-Stadt,
-vertreten durch das Departement für Wirtschaft, Soziales und Umwelt, handelnd unter dem Vorbehalt der Genehmigung durch den Regierungsrat, und die Einwohnergemeinde Riehen, vertreten durch
-den Gemeinderat, vereinbaren bezüglich der Aufgabenteilung im Bereich Ergänzungsleistungen und
-Beihilfen
-was folgt:
 
-I. Allgemeines
-§ 1
+vertreten durch das Departement für Wirtschaft, Soziales und Umwelt, handelnd unter dem Vorbehalt der Genehmigung durch den Regierungsrat, und die Einwohnergemeinde Riehen, vertreten durch den Gemeinderat,
 
-Zweck
+vereinbaren bezüglich der Leistungserbringung im Bereich Ergänzungsleistungen und Beihilfen was folgt:
 
-Der Vertrag regelt die durch das kantonale Recht nicht abschliessend formulierte Aufgabenteilung
-zwischen dem Kanton Basel-Stadt und den Einwohnergemeinden Riehen und Bettingen für die Fälle,
-in denen Personen Wohnsitz in Riehen oder Bettingen haben.
-2
-Aufgrund des Vertrages zwischen der Einwohnergemeinde Riehen und der Einwohnergemeinde Bettingen vom 30. April 2002, mit dem die Aufgaben der Einwohnergemeinde Bettingen im Bereich Ergänzungsleistungen und Beihilfen auf die Einwohnergemeinde Riehen übertragen wurden 2), wird der
-vorliegende Vertrag nur von der Einwohnergemeinde Riehen unterzeichnet.
-3
-Nicht Gegenstand dieses Vertrages ist die Regelung der Finanzierung der Ergänzungsleistungen und
-Beihilfen zwischen dem Kanton Basel-Stadt und den Einwohnergemeinden Riehen und Bettingen. Die
-Finanzierung wird in § 11 des Gesetzes über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von
-kantonalen Beihilfen (EG/ELG) 3) abschliessend geregelt.
-1
+# I. Allgemeines
 
-§ 2
+###### § 1 Zweck
 
-Gesetzliche Grundlagen
+<sup>1</sup> Der Vertrag regelt die durch das kantonale Recht nicht abschliessend formulierte Aufgabenteilung zwischen dem Kanton Basel-Stadt und den Einwohnergemeinden Riehen und Bettingen für die Fälle, in denen Personen Wohnsitz in Riehen haben.
 
-Gemäss § 15 Abs. 1 der Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur
-Alters-, Hinterlassenen- und Invalidenversicherung (VELG) 4) wird das Amt für Sozialbeiträge (ASB)
-mit dem Vollzug der Ergänzungsleistungen und Beihilfen im Kanton Basel-Stadt betraut, soweit Gesetz oder Verordnung keine andere Stelle vorsehen. § 18 Abs. 2 VELG sieht vor, dass sich Personen
-mit Wohnsitz in der Stadt Basel beim ASB und Personen mit Wohnsitz in den Gemeinden Riehen oder
-Bettingen bei der Gemeindekanzlei Riehen (heute: EL-Stelle der Gemeindeverwaltung Riehen) für Ergänzungsleistungen und Beihilfen anmelden. Bei Anspruchsberechtigten auf Beihilfen mit Wohnsitz
-in Riehen oder Bettingen ordnen die Einwohnergemeinden gemäss § 11 Abs. 2 EG/ELG das Verfah ren und das Rekursrecht.
-1
+<sup>2</sup> Nicht Gegenstand dieses Vertrages ist die Regelung der Finanzierung der Ergänzungsleistungen und Beihilfen zwischen dem Kanton Basel-Stadt und den Einwohnergemeinden Riehen und Bettingen. Die Finanzierung wird in § 11 des Gesetzes über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987 abschliessend geregelt.
 
-1)
-2)
-3)
-4)
+###### § 2 Gesetzliche Grundlagen
 
-Dieser Vertrag trägt ein Doppeldatum und zwar 19. / 24. 10. 2012. Systembedingt kann nur ein Datum angezeigt werden.
-§ 1 Abs. 2: Vertrag zwischen der Einwohnergemeinde Riehen und der Einwohnergemeinde Bettingen betreffend Leistungserbringungen im Bereich Ergänzungsleistungen und Beihilfen sowie Pflegeberatung vom 30. 4. 2002 (BeE 832.680/RiE 832.680).
-SG 832.700.
-SG 832.710.
+<sup>1</sup> Gemäss Art. 21 Abs. 1 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 ist der Kanton, in dem die Bezügerin oder der Bezüger Wohnsitz hat, zuständig für die Festsetzung und die Auszahlung der Ergänzungsleistungen. Der Kanton bezeichnet gemäss Art. 21 Abs. 2 ELG die Organe, die für die Entgegennahme der Gesuche und für die Festsetzung und die Auszahlung der Ergänzungsleistungen zuständig sind.
 
-1
+<sup>2</sup> Gemäss § 15 Abs. 1 der kantonalen Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung (VELG) vom 12. Dezember 1989 wird das Amt für Sozialbeiträge (ASB) mit dem Vollzug der Ergänzungsleistungen und Beihilfen im Kanton Basel-Stadt betraut, soweit Gesetz oder Verordnung keine andere Stelle vorsehen. Bei Anspruchsberechtigten auf Beihilfen mit Wohnsitz in Riehen oder Bettingen ordnen die Einwohnergemeinden gemäss § 11 Abs. 2 EG/ELG das Verfahren und das Rekursrecht.
 
-Aufgabenteilung im Bereich EL: Vertrag mit Riehen
+# II. Eingliederung in das ASB
 
-§ 3
+###### § 3 Durchführung durch das ASB
 
-832.750
+<sup>1</sup> Die Gemeinde Riehen überträgt dem ASB alle ihre hoheitlichen Aufgaben im Bereich der Anmeldung, Beratung, Anspruchsermittlung, wirtschaftlichen Überprüfung, Dokumentation und Archivierung im Zusammenhang mit den Ergänzungsleistungen und Beihilfen zur AHV und IV bei Personen mit Wohnsitz in der Gemeinde Riehen.
 
-Anhänge 5)
+<sup>2</sup> Das ASB berichtet der Gemeinde Riehen jährlich über die Fallzahlen, die erbrachten Leistungen, das Qualitätsmanagement und die Verwaltungskosten im Zusammenhang mit der Durchführung der Ergänzungsleistungen und Beihilfen für Personen mit Wohnsitz in der Gemeinde Riehen.
 
-Das Dokument «Ausgangslage und bisheriger Umfang der Dienstleistungen des ASB für die
-Gemeindeverwaltung Riehen – Bereich Ergänzungsleistungen und kantonale Beihilfen» gemäss Anhang 1 und das Dokument «Konzept Qualitätsmanagement für das Amt für Sozialbeiträge und die
-Gemeinden Riehen und Bettingen – Bereich Ergänzungsleistungen und kantonale Beihilfen » (QMKonzept) gemäss Anhang 2 sind weitere Grundlagen dieses Vertrags.
-1
+###### § 4 Modalitäten der Eingliederung
 
-II. Aufgabenteilung
-§ 4
+<sup>1</sup> Das ASB unterbreitet allen Mitarbeitenden der EL-Stelle Riehen per 1. Januar 2021 ein Vertragsangebot zur Anstellung im ASB als EL-Fachperson in der Abteilung EL, PV, FAMI.
 
-Gesamtverantwortung und Aufsicht
+###### § 5
 
-Das ASB trägt die Gesamtverantwortung für den Vollzug der Ergänzungsleistungen und Beihilfen im
-Kanton Basel-Stadt. Es nimmt eine Aufsichtsfunktion gegenüber der Gemeindeverwaltung Riehen
-wahr, welche durch das gemeinsame QM-Konzept und fachliche Weisungen gewährleistet wird.
-2
-In folgenden Bereichen hat sich die Gemeindeverwaltung nach den Vorgaben des ASB zu richten,
-resp. sich mit dem ASB abzusprechen: 6)
-a)
-Fachliche Weisungen des ASB für die Fallbearbeitung, Erteilung von Bearbeitungsaufträgen
-sowie Anweisungen im Einzelfall;
-b) Arbeitsprozesse gemäss QM-Konzept;
-c)
-Fachliche Weiterbildungen gemäss QM-Konzept;
-d) Wahl der Fachapplikationen sowie deren Anpassungen und Erneuerungen;
-e)
-Finanzielle Befugnisse und Unterschrifts-Kompetenzregelungen der Mitarbeitenden.
-1
+<sup>1</sup> Die zu übergebenden Dossiers in elektronischer Form werden mit den dazu gehörenden Originalunterlagen in Papierform bis spätestens am 31. Dezember 2020 an das ASB übergeben. Die Details zur Übergabe regeln die beiden Dienststellen untereinander.
 
-3
+###### § 6
 
-In folgenden Bereichen ist die Gemeindeverwaltung in ihren Entscheidungen frei:
-a)
-Personalselektion, Personalführung und Personalentwicklung;
-b) Ausgestaltung der Arbeitsorganisation und des Kundenservices (Öffnungs-, Sprech- und
-Arbeitszeiten, Aufteilung des Arbeitsgebiets unter den Mitarbeitenden, Stellvertretungsregelung etc.);
-c)
-operative Umsetzung der Arbeitsprozesse im Rahmen der übergeordneten Vorgaben;
-d) Ausstattung der Büroräumlichkeiten.
+<sup>1</sup> Die Gemeindeverwaltung Riehen informiert die betroffenen Bezügerinnen und Bezüger persönlich über die neue Ansprechstelle.
 
-§ 5
+###### § 7 Kosten und Finanzierung
 
-Aufgaben der Gemeindeverwaltung Riehen
+<sup>1</sup> Zur Deckung der Verwaltungskosten des ASB für die Durchführung der Aufgaben gemäss § 4 entrichtet die Gemeinde Riehen eine Fallpauschale pro aktiven Fall und Kalenderjahr. Diese berechnet sich nach den Vollkosten und beträgt für das erste Vertragsjahr 609 Franken. Die Fallpauschale wird per 1. Januar 2022 überprüft und an die ausgewiesenen Durchführungskosten des ASB angepasst. Über die definitive Festlegung der Fallpauschale sowie allfällige zukünftigen Anpassungen verständigen sich das ASB und die Gemeindeverwaltung Riehen direkt.
 
-Die Gemeindeverwaltung Riehen übernimmt folgende Aufgaben bei Antragstellenden von Ergänzungsleistungen und Beihilfen mit Wohnsitz in Riehen oder Bettingen:
-a)
-Entgegennahme der Anträge betreffend Ergänzungsleistungen und Beihilfen;
-b) Abklärung der Anspruchsberechtigung der Antragstellenden;
-c)
-Berechnung und Festsetzung der Höhe des Anspruchs;
-d) Erlass der Verfügungen zu Ergänzungsleistungen und Beihilfen sowie Zustellung an die Antragstellenden;
-e)
-Veranlassung der Auszahlung der Ergänzungsleistungen und Beihilfen inkl. Krankheits- und
-Behinderungskosten;
-f)
-Wiederkehrende Arbeiten im Zusammenhang mit der Fallbearbeitung;
-g) Periodische Überprüfung der wirtschaftlichen Verhältnisse (Revisionen);
-h) Entgegennahme von Einsprachen und Erstellen von Stellungnahmen zuhanden des ASB;
-i)
-Bearbeitung von Erlassgesuchen betreffend zurückgeforderten Ergänzungsleistungen und
-Beihilfen und von damit verbundenen Abschreibungen.
-1
+<sup>2</sup> Das ASB rechnet jährlich mit der Gemeinde Riehen ab. Massgebend für die Fallzahlen ist die Anzahl im EL-Register des Bundes erfassten Geschäftsfälle im Monat Mai des betreffenden Kalenderjahres mit Wohnsitz in der Gemeinde Riehen.
 
-5)
-6)
+###### § 8 Datenschutz
 
-§ 3: Die Anhänge werden hier nicht abgedruckt. Sie können sowohl beim Amt für Sozialbeiträge wie auch bei der Gemeindeverwaltung Riehen
-eingesehen werden.
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+<sup>1</sup> Dem Schutz der persönlichen Daten der Bezügerinnen und Bezüger von Ergänzungsleistungen und Beihilfen ist besondere Sorgfalt zu widmen (Bundesgesetz über den Datenschutz [DSG] vom 19. Juni 1992; kantonales Gesetz über die Information und den Datenschutz [Informations- und Datenschutzgesetz, IDG] vom 9. Juni 2010).
 
-2
+###### § 9 Einsprachen gegen Verfügungen des ASB
 
-Aufgabenteilung im Bereich EL: Vertrag mit Riehen
+<sup>1</sup> Einsprachen gegen Verfügungen des ASB werden vom Rechtsdienst des ASB bearbeitet und entschieden.
 
-§ 6
+<sup>2</sup> Im Übrigen gelten die Bestimmungen betreffend Einsprache und kantonale Rechtsmittel gemäss §§ 12 und 12a EG/ELG.
 
-832.750
+# III. Schlussbestimmungen
 
-Aufgaben des ASB
+###### § 10 Beilegung von Streitigkeiten
 
-Das ASB erfüllt folgende Aufgaben bei der Fallbearbeitung für Bezügerinnen und Bezüger von Ergänzungsleistungen und Beihilfen mit Wohnsitz in Riehen oder Bettingen:
-a)
-Rechtsdienst (Verfassen von Einspracheentscheiden, Rechtsvertretung bei Gerichtsfällen,
-Schlussbeurteilung von Erlassgesuchen betreffend zurückgeforderte Ergänzungsleistungen
-und Beihilfen, Rechtsberatung);
-b) Informatik im Bereich der Fachapplikationen;
-c)
-Rechnungswesen (gesamter Zahlungsverkehr einschliesslich Auszahlung der Prämienbeiträge
-an die Krankenversicherungen sowie Abwicklung der Beiträge an die U-Abos, Mahnwesen,
-Abwicklung von Todesfällen);
-d) Fachlicher Support, Beratung und fachliche Ausbildung der Mitarbeitenden;
-e)
-Informationsveranstaltungen.
-1
+<sup>1</sup> Streitigkeiten aus diesem Vertrag sollen möglichst einvernehmlich beigelegt werden. Ist eine Verständigung nicht möglich, so entscheidet ein aus drei Personen bestehendes Schiedsgericht. Jede Partei bezeichnet von Fall zu Fall eine Richterin oder einen Richter, die zusammen ihre Vorsitzende bzw. ihren Vorsitzenden bestimmen. Können sie sich hierüber nicht einigen, so wird das Präsidium durch die Präsidentin bzw. den Präsidenten des baselstädtischen Verwaltungsgerichts bezeichnet.
 
-§ 7
+###### § 11 Beginn und Dauer des Vertrages
 
-Koordination und Information
+<sup>1</sup> Dieser Vertrag tritt am 1. Januar 2021 in Kraft und kann von jeder Partei unter Einhaltung einer Frist von zwölf Monaten auf Ende eines Kalenderjahres schriftlich gekündigt werden.
 
-Das ASB und die Gemeindeverwaltung Riehen stehen miteinander im Kontakt und koordinieren ihre
-Arbeit. Sie informieren einander frühzeitig über Veränderungen.
-2
-Die gemeinsamen Sitzungen erfolgen gemäss QM-Konzept.
-1
+*Schlussbestimmung*
 
-§ 8
+Dieser Vertrag ist zu publizieren; er tritt am 1. Januar 2021 in Kraft. Dieser Vertrag ersetzt den Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Riehen betreffend die Aufgabenteilung im Bereich Ergänzungsleistungen und Beihilfen bei Personen mit Wohnsitz in Riehen oder Bettingen vom 19. Oktober 2012.
 
-Kosten und Finanzierung
+Basel, den 15. Dezember 2020
 
-Das ASB und die Gemeindeverwaltung Riehen kommen jeweils für diejenigen Kosten auf, die vor
-Ort anfallen. Dies bedeutet für die Gemeindeverwaltung Riehen:
-a)
-Personalkosten der EL-Stelle;
-b) externe Liegenschaftsschätzungen und Übersetzungen;
-c)
-Strukturkosten (Raumkosten, Overhead, Hausdienst, interner EDV-Support, Büroeinrichtung,
-Büromaterial etc.);
-d) EDV-Lizenzen pro User.
-1
+Im Namen des Regierungsrates des Kantons Basel-Stadt
 
-§ 9
-
-Datenschutz
-
-Dem Schutz der persönlichen Daten der Bezügerinnen und Bezüger von Ergänzungsleistungen und
-Beihilfen ist besondere Sorgfalt zu widmen (Bundesgesetz über den Datenschutz vom 19. Juni 1992,
-SR 235.1; kantonales Gesetz über die Information und den Datenschutz vom 9. Juni 2010, SG
-153.260).
-2
-Das ASB und die Gemeindeverwaltung Riehen greifen auf dieselben Personendaten zu.
-3
-Dossiers können zwecks Bearbeitung zwischen dem ASB und der Gemeindeverwaltung Riehen ausgetauscht werden, ohne Einwilligung der Kundinnen und Kunden.
-1
-
-§ 10
-
-Einsprachen gegen Verfügungen der EL-Stelle Riehen
-
-Einsprachen gegen Verfügungen der EL-Stelle der Gemeindeverwaltung Riehen werden vom Rechtsdienst des ASB bearbeitet und entschieden. Die EL-Stelle gibt den Einsprechenden davon Kenntnis
-und leitet die Einsprache mit einer dazu verfassten Stellungnahme beförderlich an den Rechtsdienst
-weiter.
-2
-Im Übrigen gelten die Bestimmungen betreffend Einsprache und kantonale Rechtsmittel gemäss §§
-12 und 12a EG/ELG.
-1
-
-3
-
-Aufgabenteilung im Bereich EL: Vertrag mit Riehen
-
-832.750
-
-III. Schlussbestimmungen
-§ 11
-
-Beilegung von Streitigkeiten
-
-Streitigkeiten aus diesem Vertrag sollen möglichst einvernehmlich beigelegt werden. Ist eine Verständigung nicht möglich, so entscheidet ein aus drei Personen bestehendes Schiedsgericht. Jede Partei
-bezeichnet von Fall zu Fall eine Richterin oder einen Richter, die zusammen ihre Vorsitzende bzw. ihren Vorsitzenden bestimmen. Können sie sich hierüber nicht einigen, so wird das Präsidium durch die
-Präsidentin bzw. den Präsidenten des baselstädtischen Verwaltungsgerichts bezeichnet.
-1
-
-§ 12
-
-Beginn und Dauer des Vertrages
-
-Dieser Vertrag tritt am 1. Januar 2013 in Kraft und wird fest abgeschlossen bis zum 31. Dezember
-2015. Er erneuert sich jeweils stillschweigend um ein Jahr, wenn er nicht von einer Partei unter Ein haltung einer Frist von zwölf Monaten auf Ende eines Kalenderjahres schriftlich gekündigt wird.
-1
-
-Basel, 19. Oktober 2012
-Namens des Kantons Basel-Stadt
 Departement für Wirtschaft, Soziales und Umwelt
-Der Vorsteher: Christoph Brutschin
-Vom Regierungsrat des Kantons Basel-Stadt genehmigt am 16. 10. 2012.
-Riehen, 24. Oktober 2012
-Namens des Gemeinderats Riehen
-Der Präsident: Urs Denzler
-Der Gemeindeverwalter-Stellvertreter: Willi Fischer
 
-4
+Der Vorsteher: Christoph Brutschin
+
+Vom Regierungsrat genehmigt am 15. Dezember 2020.
+
+Riehen, den 22. Dezember 2020
+
+Im Namen der Einwohnergemeinde Riehen
+
+Der Gemeindepräsident: Hansjörg Wilde
+
+Die Generalsekretärin: Sandra Tessarini
+
+Vom Gemeinderat der Einwohnergemeinde Riehen genehmigt am 8. Dezember 2020.
+
+KB 06.01.2021
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.12.2020 | 01.01.2021 | Erlass | Erstfassung | KB 06.01.2021 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.12.2020 | 01.01.2021 | Erstfassung | KB 06.01.2021 |
+
+[^1]: Dieser Vetrag trägt ein Doppeldatum: 15. 12. 2020 und 22. 12. 2020. Aus softwaretechnischen Gründen kann hier nur ein Datum wiedergegeben werden.
