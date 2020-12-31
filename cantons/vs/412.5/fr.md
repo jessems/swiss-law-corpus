@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.5"
 title: "Gesetz über den kantonalen Berufsbildungsfonds"
 lang: "fr"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.5/versions/1736/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.5/versions/2738/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18845"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur le fonds cantonal en faveur de la formation professionnelle
 
 (LFFP)
 
-du 17.06.2005 (état 01.01.2013)
+du 17.06.2005 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -43,7 +43,8 @@ ordonne:
 
 - a) répartir la charge liée à la formation professionnelle entre toutes les entreprises du canton de toutes les branches;
 - b) encourager les entreprises qui forment des apprentis par la prise en charge des frais de formation en application des dispositions légales;
-- c) encourager les actions innovatrices dans le domaine de la formation professionnelle, du perfectionnement professionnel et du recrutement professionnel.
+- c) \* encourager les actions innovatrices dans le domaine de la formation professionnelle, du perfectionnement professionnel et du recrutement professionnel;
+- d) \* soutenir la formation continue conformément à la loi sur la formation continue des adultes (LFCA).
 
 <sup>2</sup> Le fonds ne se substitue pas:
 
@@ -63,7 +64,8 @@ ordonne:
 - f) \* …
 - g) les stages en entreprise homologués par l'autorité cantonale;
 - h) les actions collectives de promotion en faveur de la formation et du recrutement professionnels;
-- i) les autres mesures liées à la formation, au perfectionnement, au recrutement et au placement des jeunes.
+- i) \* les autres mesures liées à la formation, au perfectionnement, au recrutement et au placement des jeunes;
+- j) \* la formation continue des adultes.
 
 <sup>2</sup> Dans le cas où un fonds de branche se substitue au fonds cantonal pour la perception de la contribution, cet organisme doit fournir des prestations au moins équivalentes à celles offertes par le fonds cantonal, en particulier en ce qui concerne la prise en charge des frais relatifs aux cours interentreprises. \*
 
@@ -106,6 +108,8 @@ ordonne:
 <sup>1</sup> La contribution est fixée chaque année par le Conseil d'Etat sur proposition de la commission de gestion du fonds en pour mille de la masse salariale déclarée à l'AVS.
 
 <sup>2</sup> Le taux de la contribution ne peut dépasser un pour mille de la masse salariale.
+
+<sup>3</sup> La part allouée au Fonds cantonal en faveur de la formation continue varie entre 0,03 et 0,06 pour mille en fonction des besoins de ce fonds. La part employeurs s’élève entre 0,02 et 0,04 pour mille et la part employés entre 0,01 et 0,02 pour mille. \*
 
 ###### Art. 10 Organes chargés de la perception
 
@@ -208,16 +212,26 @@ RCV BO/Abl. 27/2005
 | 13.12.2012 | 01.01.2013 | Art. 11 | abrogé | BO/Abl. 10/2013, 37/2013 |
 | 13.12.2012 | 01.01.2013 | Art. 14 al. 2 | modifié | BO/Abl. 10/2013, 37/2013 |
 | 13.12.2012 | 01.01.2013 | Art. 18 al. 2 | introduit | BO/Abl. 10/2013, 37/2013 |
+| 13.03.2020 | 01.01.2021 | Art. 3 al. 1, c) | modifié | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 3 al. 1, d) | introduit | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 4 al. 1, i) | modifié | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 4 al. 1, j) | introduit | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 9 al. 3 | introduit | RO/AGS 2020-101, 2020-102 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 17.06.2005 | 01.01.2006 | première version | BO/Abl. 27/2005 |
+| Art. 3 al. 1, c) | 13.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-101, 2020-102 |
+| Art. 3 al. 1, d) | 13.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-101, 2020-102 |
 | Art. 4 al. 1, c) | 13.12.2012 | 01.01.2013 | abrogé | BO/Abl. 10/2013, 37/2013 |
 | Art. 4 al. 1, f) | 13.12.2012 | 01.01.2013 | abrogé | BO/Abl. 10/2013, 37/2013 |
+| Art. 4 al. 1, i) | 13.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-101, 2020-102 |
+| Art. 4 al. 1, j) | 13.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-101, 2020-102 |
 | Art. 4 al. 2 | 13.12.2012 | 01.01.2013 | introduit | BO/Abl. 10/2013, 37/2013 |
 | Art. 8 al. 1 | 13.12.2012 | 01.01.2013 | modifié | BO/Abl. 10/2013, 37/2013 |
+| Art. 9 al. 3 | 13.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-101, 2020-102 |
 | Art. 10 al. 1 | 13.12.2012 | 01.01.2013 | modifié | BO/Abl. 10/2013, 37/2013 |
 | Art. 11 | 13.12.2012 | 01.01.2013 | abrogé | BO/Abl. 10/2013, 37/2013 |
 | Art. 14 al. 2 | 13.12.2012 | 01.01.2013 | modifié | BO/Abl. 10/2013, 37/2013 |
