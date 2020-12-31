@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.17"
 title: "Verordnung über die Staatsratssitzungen"
 lang: "fr"
-version: "2014-04-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/4997/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/6706/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4836"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la gestion des séances du Conseil d'Etat
 
 (OGSCE)
 
-du 08.04.2014 (version entrée en vigueur le 08.04.2014)
+du 08.04.2014 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -101,7 +101,8 @@ Arrête:
 - b) la Délégation des travaux publics et de l'environnement;
 - c) la Délégation des affaires du personnel;
 - d) la Délégation de la santé et des affaires sociales;
-- e) la Délégation pour les structures territoriales.
+- e) la Délégation pour les structures territoriales;
+- f) la Délégation en matière de digitalisation et de systèmes d'information.
 
 ###### Art. 8 Délégations temporaires
 
@@ -391,9 +392,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 08.04.2014 | Acte | acte de base | 08.04.2014 | 2014_042 |
+| 14.12.2020 | Art. 7 al. 2, f) | introduit | 01.01.2021 | 2020_185 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 08.04.2014 | 08.04.2014 | 2014_042 |
+| Art. 7 al. 2, f) | introduit | 14.12.2020 | 01.01.2021 | 2020_185 |

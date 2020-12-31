@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.17"
 title: "Verordnung über die Staatsratssitzungen"
 lang: "de"
-version: "2014-04-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/4997/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/6706/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4836"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Staatsratssitzungen
 
 (SRSVV)
 
-vom 08.04.2014 (Fassung in Kraft getreten am 08.04.2014)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -101,7 +101,8 @@ beschliesst:
 - b) die Delegation für öffentliche Bauten und Umweltschutz;
 - c) die Delegation für das Personalwesen;
 - d) die Delegation für das Gesundheits- und Sozialwesen;
-- e) die Delegation für die territorialen Strukturen.
+- e) die Delegation für die territorialen Strukturen;
+- f) die Delegation für die Digitalisierung und die Informationssysteme.
 
 ###### Art. 8 Befristete Delegationen
 
@@ -391,9 +392,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 08.04.2014 | Erlass | Grunderlass | 08.04.2014 | 2014_042 |
+| 14.12.2020 | Art. 7 Abs. 2, f) | eingefügt | 01.01.2021 | 2020_185 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 08.04.2014 | 08.04.2014 | 2014_042 |
+| Art. 7 Abs. 2, f) | eingefügt | 14.12.2020 | 01.01.2021 | 2020_185 |
