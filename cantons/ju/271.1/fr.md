@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "271.1"
 title: "Loi d'introduction du Code de procédure civile suisse"
 lang: "fr"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/45734/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199246/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8536"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ du Code de procédure civile suisse (LiCPC)
 du 16 juin 2010
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 4, alinéa 1, du Code de procédure civile du 19 décembre 2008 1),
+vu l'article 4, alinéa 1, du Code de procédure civile du 19 décembre 20081),
 arrête :
 
 CHAPITRE PREMIER : Dispositions générales
@@ -145,9 +145,9 @@ personnes éligibles selon l'article 7 de la loi d'organisation judiciaire11).
 Tribunal de première instance ou, au besoin, par un juge extraordinaire
 désigné par le président du Tribunal de première instance parmi les
 personnes éligibles à cette fonction.
-3 La demande de récusation d'un greffier ou d'un
+3 La demande de
 
-autre fonctionnaire de
+récusation d'un greffier ou d'un autre fonctionnaire de
 l'ordre judiciaire est tranchée par le président de la cour ou du tribunal ou
 par le juge auprès duquel il exerce.
 b) Jugement de
@@ -196,17 +196,69 @@ remboursés par l'Etat.14)
 
 Sous réserve du droit fédéral, les médiateurs rétribués par l'Etat sont
 soumis au secret de fonction.13)
+Cession de
+créance
+
+Art. 1216) 1 Dans les affaires de nature patrimoniale ou présentant un
+aspect patrimonial, la personne qui requiert l'assistance judiciaire remet au
+tribunal, sous peine d'irrecevabilité de sa requête, une cession de créance
+en faveur de l'Etat portant sur le gain éventuel du procès, à l'exception des
+prétentions en matière de tort moral, jusqu'à concurrence du montant de
+l'assistance judiciaire dont elle aura bénéficié. L'article 12c, alinéa 6, est
+réservé.
+2 L'exercice de la cession de créance est soumis aux conditions prévues
+
+par l'article 123 du Code de procédure civile1) et fait l'objet d'une décision.
 Remboursement
 de l'assistance
 judiciaire
+a) Autorité de
+recouvrement
 
-Art. 12 1 La Recette et Administration de district procède au
-remboursement de l'assistance judiciaire aux conditions prévues à l'article
-123 du Code de procédure civile.
-2 Une copie de la partie du jugement qui accorde l'assistance judiciaire est,
+Art. 12a17) Le Gouvernement désigne, par voie d'ordonnance, l'unité
+administrative chargée de procéder au recouvrement de l'assistance
+judiciaire (ci-après : "l'autorité de recouvrement") aux conditions prévues
+par l'article 123 du Code de procédure civile1).
 
-dès l'entrée en force de ce dernier, notifiée à la Recette et Administration
-de district.
+b) Remboursement anticipé
+
+1 Dès l'octroi de l'assistance judiciaire, l'autorité de
+Art. 12b17)
+recouvrement peut exiger du bénéficiaire le versement d'acomptes à valoir
+sur les prestations de l'Etat.
+2 Elle tient compte notamment des charges prises en considération pour
+
+l'octroi de l'assistance judiciaire, ainsi que de la situation personnelle et
+familiale du bénéficiaire.
+4
+
+271.1
+
+c) Procédure
+
+Art. 12c17) 1 Dès l’entrée en force du jugement, le tribunal transmet à
+l'autorité de recouvrement une copie de la partie du dispositif qui accorde
+l'assistance judiciaire, ainsi que des autres points du dispositif pouvant
+avoir des effets sur la situation patrimoniale du bénéficiaire et, dans les cas
+prévus par l’article 122, alinéa 2, du Code de procédure civile1), également
+sur celle de la partie adverse.
+2
+
+Le bénéficiaire est tenu de collaborer, de façon régulière, à
+l’établissement de sa situation financière.
+3 L'autorité de recouvrement a accès aux données fiscales concernant le
+
+bénéficiaire.
+4 Elle peut exiger des remboursements partiels périodiques.
+5 En cas de contestation, elle rend une décision en application du Code de
+
+procédure administrative18). Cette décision est sujette à opposition, puis à
+recours à la Cour administrative.
+6 Le Gouvernement peut pour le surplus régler, par voie d’ordonnance, les
+
+dispositions d’exécution en matière de remboursement de l’assistance
+judiciaire. Il fixe un montant en deçà duquel la cession de créance ne peut
+être ni exigée ni exercée.
 Exécution du
 jugement par un
 tiers (art. 343, al.
@@ -223,12 +275,8 @@ internationale
 Art. 13a13) Le Tribunal de première instance est l'autorité cantonale
 compétente dans le domaine de l'entraide judiciaire internationale en
 matière civile.
-
-4
-
-271.1
-
 CHAPITRE IV : Dispositions transitoires
+
 Recours (art.
 405, al. 1, CPC)
 
@@ -237,6 +285,10 @@ la Cour civile, après l'entrée en vigueur du Code de procédure civile, dans
 les causes qui sont du ressort du juge civil en vertu de l'article 6 de la
 présente loi sont jugés par une Cour civile composée d'autres juges et d'un
 autre greffier.
+
+5
+
+271.1
 
 Mises à ban
 prononcées sous
@@ -275,17 +327,17 @@ Art. 17 Les lois mentionnées ci-après sont modifiées comme il suit :
 1. Loi d'introduction du Code civil suisse du 9 novembre 19782) :
 Article premier
 …3)
-
-5
-
-271.1
-
 Article 2
 …3)
 Article 7a
 …3)
 Article 11
 Abrogé
+
+6
+
+271.1
+
 Articles 94 à 96
 Abrogés
 2. Loi du 30 juin 1983 instituant le Conseil de prud'hommes4):
@@ -307,17 +359,17 @@ Article 21
 …3)
 Article 21a
 Abrogé
-
-6
-
-271.1
-
 Article 22
 …3)
 Articles 23 à 25a
 Abrogés
 Article 26
 …3)
+
+7
+
+271.1
+
 Articles 27 à 38
 Abrogés
 Article 40
@@ -340,17 +392,17 @@ Article 23
 …3)
 Articles 24 à 28
 Abrogés
-
-7
-
-271.1
-
 Article 29
 …3)
 Article 30, alinéa 1
 …3)
 Articles 31 et 31a
 Abrogés
+
+8
+
+271.1
+
 Article 32
 …3)
 Articles 33 à 41
@@ -372,14 +424,13 @@ Abrogé
 7. Loi du 26 septembre 2007 sur les activités économiques9) :
 Article 38
 Abrogé
-
-8
-
-271.1
-
 Référendum
 
 Art. 18 La présente loi est soumise au référendum facultatif.
+
+9
+
+271.1
 
 Entrée en
 vigueur
@@ -411,10 +462,10 @@ RSJU 211.1
 14) Nouvelle teneur selon le ch. I de la loi du 9 décembre 2015, en vigueur depuis le
 1er avril 2016
 15) RS 220
+16) Nouvelle teneur selon le ch. I de la loi du 29 janvier 2020, en vigueur depuis le
+1er janvier 2021
+17) Introduit par le ch. I de la loi du 29 janvier 2020, en vigueur depuis le 1 er janvier 2021
+18) RSJU 175.1
 2)
-
-9
-
-271.1
 
 10
