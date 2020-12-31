@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.100"
 title: "Gesetz über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/39891/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/245102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7760"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Gesetz über die Förderung der wirtschaftlichen
 Entwicklung in Graubünden (GWE,
 Wirtschaftsentwicklungsgesetz)
-Vom 27. August 2015 (Stand 1. Januar 2016)
+Vom 27. August 2015 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 84 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 12. Mai 2015 3),
+nach Einsicht in die Botschaft der Regierung vom 12. Mai 20153),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -61,7 +61,7 @@ Zur Förderung können Beiträge und Darlehen gewährt, Mitgliedschaften und Bet
 Art. 4
 Beiträge und Darlehen
 1
-Beiträge und Darlehen gemäss diesem Gesetz belaufen sich vorbehältlich abwei chender Bestimmungen auf maximal 25 Prozent der anrechenbaren Aufwendungen.
+Beiträge und Darlehen gemäss diesem Gesetz belaufen sich vorbehältlich abweichender Bestimmungen auf maximal 25 Prozent der anrechenbaren Aufwendungen.
 2
 Die in diesem Gesetz festgelegten Höchstgrenzen für Beiträge und Darlehen können auf das Doppelte erhöht werden, wenn es sich um ein Vorhaben handelt, das:
 a)
@@ -146,8 +146,7 @@ Der Kanton kann:
 a)
 zur Stärkung des Wissens- und Technologietransfers sowie des Wissensaufbaus projektbezogene Aus- und Weiterbildungen fördern;
 b)
-Vorhaben im Rahmen der Strategie des Bundes zur Stärkung des Wissens- und
-Technologietransfers fördern.
+Vorhaben im Rahmen der Strategie des Bundes zur Stärkung des Wissensund Technologietransfers fördern.
 Art. 15
 Forschungsinstitutionen
 1
@@ -159,7 +158,7 @@ b)
 3
 
 932.100
-3. Standortentwicklung
+3. Regional- und Standortentwicklung *
 Art. 16
 Regionale Entwicklung
 1
@@ -173,10 +172,22 @@ Regionale Trägerschaften
 1
 Der Kanton kann regionale Trägerschaften bei der Umsetzung von Massnahmen
 zur Unterstützung der Wirtschaft fördern.
+2
+Der Kanton leistet an jede regionale Trägerschaft für den Grundbetrieb der Regionalentwicklung einen jährlichen Sockelbeitrag von mindestens 20 000 Franken. *
+3
+Der Kanton kann an den Personalaufwand einer regionalen Trägerschaft für die
+Regionalentwicklung Beiträge bis zu 50 Prozent gewähren, wenn eine genehmigte
+regionale Standortentwicklungsstrategie vorliegt. *
+4
+Der Kanton kann die Erarbeitung von Studien und Konzepten zur Umsetzung von
+Vorhaben, die in der regionalen Standortentwicklungsstrategie enthalten sind, mit
+Beiträgen bis höchstens 50 Prozent des Aufwands fördern. *
+5
+Der Kanton nimmt die von den regionalen Trägerschaften zu erlassenden regionalen Standortentwicklungsstrategien zur Kenntnis. *
 Art. 18
 Systemrelevante Infrastrukturen
 1
-Der Grosse Rat gewährt einen bis ins Jahr 2023 befristeten Rahmenverpflichtungskredit zur Förderung systemrelevanter Infrastrukturen.
+Der Grosse Rat gewährt einen bis ins Jahr 2030 befristeten Rahmenverpflichtungskredit zur Förderung systemrelevanter Infrastrukturen. *
 2
 Der Kanton kann basierend auf regionalen Standortentwicklungsstrategien systemrelevante Infrastrukturvorhaben fördern, wenn sie:
 a)
@@ -190,6 +201,9 @@ Sportanlagen
 Der Kanton kann den Bau und die Erneuerung von Sportanlagen fördern, die von
 nationaler, kantonaler oder regionaler Bedeutung sind.
 
+4
+
+932.100
 4. Tourismus
 Art. 20
 
@@ -206,10 +220,6 @@ Art. 21
 1
 Der Kanton kann basierend auf regionalen Standortentwicklungsstrategien den
 Bau, die Erneuerung und die Weiterentwicklung von Transportanlagen und Schneeanlagen fördern.
-
-4
-
-932.100
 Art. 22
 3. Andere touristische Infrastrukturen
 1
@@ -228,7 +238,7 @@ Der Kanton kann Veranstaltungen fördern.
 Art. 24
 Graubünden Ferien
 1
-Der Kanton kann die Tätigkeiten von Graubünden Ferien mit Beiträgen bis höchs tens 80 Prozent des Aufwands fördern.
+Der Kanton kann die Tätigkeiten von Graubünden Ferien mit Beiträgen bis höchstens 80 Prozent des Aufwands fördern.
 2
 Die Förderung erfolgt verbunden mit einem Leistungsauftrag.
 
@@ -243,12 +253,16 @@ Standortpromotion
 1
 Der Kanton fördert die Standortpromotion für den Wirtschafts- und Wohnstandort
 Graubünden.
+5
+
+932.100
 Art. 27
 Regionenmarke
 1
 Der Kanton führt eine eigene Regionenmarke. Er kann die damit zusammenhängenden Aufgaben Dritten übertragen.
 2
-Er kann Vorhaben zur Bekanntmachung und Weiterentwicklung der Marke mit Beiträgen bis höchstens 80 Prozent des Aufwands fördern.
+Er kann Vorhaben zur Bekanntmachung und Weiterentwicklung der Marke mit
+Beiträgen bis höchstens 80 Prozent des Aufwands fördern.
 3
 Förderleistungen gemäss diesem Gesetz können von der Verwendung der Regionenmarke abhängig gemacht werden.
 Art. 28
@@ -259,9 +273,6 @@ Art. 29
 Studien und Konzepte
 1
 Der Kanton kann die Erarbeitung von Studien und Konzepten fördern.
-5
-
-932.100
 Art. 30
 Informations- und Kommunikationstechnologie
 1
@@ -292,41 +303,131 @@ endgültig.
 6
 
 932.100
+7. Schlussbestimmung *
+Art. 34 *
+Übergangsbestimmung
+1
+Bis Ende des Jahres 2023 kann der Kanton in den entsprechenden Fällen Förderleistungen auch gewähren, wenn die regionale Standortentwicklungsstrategie nicht
+genehmigt ist.
+
+7
+
+932.100
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 27.08.2015
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+18.06.2020
+
+8
 
 Inkrafttreten
 01.01.2016
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
+Titel 3.
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Titel 7.
+Art. 34
+Art. 18 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 AGS Fundstelle
 2015-056
-
-7
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-066
 
 932.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-8
+Titel 3.
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 18 Abs. 1
+Titel 7.
+Art. 34
 
 Beschluss
 27.08.2015
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+18.06.2020
+17.06.2020
+17.06.2020
 
 Inkrafttreten
 01.01.2016
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-056
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-066
+2020-064
+2020-064
+
+9
