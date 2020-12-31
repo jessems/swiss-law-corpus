@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183093/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 892a
 Sozialhilfeverordnung
 (SHV)
-vom 24. November 2015 (Stand 1. März 2020)
+vom 24. November 2015 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 18 Absatz 2, 30 Absatz 1, 31 Absätze 1 und 2, 32 und 45 Unterabsatz
@@ -277,8 +277,7 @@ Lebensunterhalt sanktionsweise um 5 bis höchstens 35 Prozent gekürzt werden. K
 
 Der Sozialdienst hat vor Ablauf der festgesetzten Frist gemäss Absatz 1 zu prüfen, ob
 die Voraussetzungen für eine Kürzung oder Streichung weiterhin gegeben sind. Trifft
-dies zu, kann erneut eine Massnahme nach Absatz 1 getroffen werden.
-
+dies zu, kann erneut eine Massnahme nach Absatz 1 getroffen werden. Werden die Auflagen und Weisungen inzwischen befolgt, werden die Kürzungen und Streichungen aufgehoben, abweichend von den Skos-Richtlinien jedoch erst nach Ablauf der festgesetzten Frist gemäss Absatz 1. Vorbehalten bleibt § 5 des Sozialhilfegesetzes. *
 9
 10
 11
@@ -689,6 +688,7 @@ Nr. 892a
 Element
 Erlass
 § 3 Abs. 1
+§ 14 Abs. 2
 § 29 Abs. 1
 § 29 Abs. 1, b.
 § 29 Abs. 1, c.
@@ -705,6 +705,7 @@ Erlass
 Beschlussdatum
 24.11.2015
 30.08.2016
+24.11.2020
 11.02.2020
 11.02.2020
 11.02.2020
@@ -721,6 +722,7 @@ Beschlussdatum
 Inkrafttreten
 01.01.2016
 01.01.2017
+01.01.2021
 01.03.2020
 01.03.2020
 01.03.2020
@@ -740,6 +742,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -753,6 +756,7 @@ geändert
 Fundstelle G
 G 2015 273
 G 2016-38
+G 2020-091
 G 2020-009
 G 2020-009
 G 2020-009
@@ -786,6 +790,7 @@ Beschlussdatum
 11.02.2020
 11.02.2020
 11.02.2020
+24.11.2020
 
 Inkrafttreten
 01.01.2016
@@ -802,6 +807,7 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 01.03.2020
+01.01.2021
 
 Element
 Erlass
@@ -818,6 +824,7 @@ Erlass
 § 32 Abs. 1, c.
 § 32 Abs. 1, d.
 § 32 Abs. 1, e.
+§ 14 Abs. 2
 
 Änderung
 Erstfassung
@@ -831,6 +838,7 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -850,3 +858,4 @@ G 2020-009
 G 2020-009
 G 2020-009
 G 2020-009
+G 2020-091
