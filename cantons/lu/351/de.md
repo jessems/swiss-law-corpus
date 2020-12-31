@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/3492/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/3689/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Luzerner Polizei \*
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.01.2020)
+vom 06.04.2004 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -122,9 +122,9 @@ beschliesst:
 
 - a. \* Polizeiregion Stadt Luzern
 - b. \* Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  -  Adligenswil: Adligenswil, Meierskappel, Udligenswil
+  -  …
   -  Ebikon: Ebikon, Buchrain, Dierikon
-  -  Meggen: Meggen
+  -  Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
   -  Root: Root, Gisikon, Honau
   -  Weggis: Weggis, Greppen, Vitznau
 - c. \* Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
@@ -138,7 +138,7 @@ beschliesst:
 - e. Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
   -  Hochdorf: Hochdorf, Ballwil, Hohenrain, Römerswil
   -  Eschenbach: Eschenbach, Inwil, Rain
-  -  Hitzkirch: Hitzkirch, Aesch, Altwis, Ermensee, Schongau
+  -  Hitzkirch: Hitzkirch, Aesch, Ermensee, Schongau
 - f. Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
   -  Sursee: Sursee, Geuensee, Knutwil, Mauensee, Nottwil, Oberkirch, Schenkon
   -  Beromünster: Beromünster, Rickenbach
@@ -147,7 +147,7 @@ beschliesst:
   -  Dagmersellen: Dagmersellen, Altishofen
   -  Reiden: Reiden, Wikon
 - g. Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  -  Willisau: Willisau, Gettnau, Hergiswil, Menznau
+  -  Willisau: Willisau, Hergiswil, Menznau
   -  Pfaffnau: Pfaffnau, Roggliswil
   -  Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
   -  Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
@@ -281,6 +281,8 @@ G 2004 293
 | § 8a Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | G 2018-097 |
 | § 9 Abs. 1, a. | 10.11.2009 | 01.01.2010 | eingefügt | G 2009 369 |
 | § 9 Abs. 1, b. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
+| § 9 Abs. 1, b., 1. | 10.11.2020 | 01.01.2021 | aufgehoben | G 2020-085 |
+| § 9 Abs. 1, b., 3. | 10.11.2020 | 01.01.2021 | geändert | G 2020-085 |
 | § 9 Abs. 1, c. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 9 Abs. 1, c., 3. | 15.12.2009 | 01.01.2010 | geändert | G 2009 460 |
 | § 9 Abs. 1, c., 3. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
@@ -288,8 +290,10 @@ G 2004 293
 | § 9 Abs. 1, e., 1. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 9 Abs. 1, e., 2. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 9 Abs. 1, e., 3. | 09.12.2008 | 01.01.2009 | geändert | G 2008 476 |
+| § 9 Abs. 1, e., 3. | 09.12.2020 | 01.01.2021 | geändert | G 2020-099 |
 | § 9 Abs. 1, f., 2. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
 | § 9 Abs. 1, f., 6. | 09.12.2008 | 01.01.2009 | geändert | G 2008 476 |
+| § 9 Abs. 1, g., 1. | 09.12.2020 | 01.01.2021 | geändert | G 2020-099 |
 | § 9 Abs. 1, g., 3. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
 | § 9 Abs. 1, g., 3. | 20.08.2019 | 01.01.2020 | geändert | G 2019-036 |
 | § 9 Abs. 1, g., 6. | 13.12.2005 | 01.01.2006 | geändert | G 2005 501 |
@@ -355,6 +359,10 @@ G 2004 293
 | 27.11.2018 | 01.01.2019 | § 8a | Titel geändert | G 2018-097 |
 | 27.11.2018 | 01.01.2019 | § 8a Abs. 1 | geändert | G 2018-097 |
 | 20.08.2019 | 01.01.2020 | § 9 Abs. 1, g., 3. | geändert | G 2019-036 |
+| 10.11.2020 | 01.01.2021 | § 9 Abs. 1, b., 1. | aufgehoben | G 2020-085 |
+| 10.11.2020 | 01.01.2021 | § 9 Abs. 1, b., 3. | geändert | G 2020-085 |
+| 09.12.2020 | 01.01.2021 | § 9 Abs. 1, e., 3. | geändert | G 2020-099 |
+| 09.12.2020 | 01.01.2021 | § 9 Abs. 1, g., 1. | geändert | G 2020-099 |
 
 [^1]: SRL Nr. 350
 [^2]: SRL Nr. 51
