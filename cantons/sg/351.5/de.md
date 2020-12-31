@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.5"
 title: "Ergänzungsleistungsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.5/versions/1950/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.5/versions/3092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14601"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ergänzungsleistungsgesetz
 
 (ELG)
 
-vom 22.09.1991 (Stand 01.01.2016)
+vom 22.09.1991 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -35,7 +35,7 @@ als Gesetz:[^3]
 
 ###### Art. 2\* …
 
-###### Art. 3\* b) besondere Fälle
+###### Art. 3\* Persönliche Auslagen\*
 
 <sup>1</sup> An persönliche Auslagen werden als Jahrespauschale angerechnet:
 
@@ -44,21 +44,35 @@ als Gesetz:[^3]
 
 <sup>2</sup> Dem Bezüger in Heim oder Spital wird der anrechenbare Vermögensverzehr auf einen Fünftel erhöht.\*
 
-###### Art. 4\* c) Verordnung
+###### Art. 4\* Anrechenbare Tagespauschale\*
 
 <sup>1</sup> Die Regierung legt durch Verordnung die bei Aufenthalt in Heim oder Spital anrechenbare Tagespauschale fest.
 
-###### Art. 4<sup>bis</sup>\* d) Krankheits- und Behinderungskosten
+###### Art. 4<sup>bis</sup>\* Krankheits- und Behinderungskosten a) Grundsatz\*
 
-<sup>1</sup> Der Anspruch auf Vergütung der ausgewiesenen Krankheits- und Behinderungskosten nach Art. 14 Abs. 1 Bst. a bis g des Bundesgesetzes über Ergänzungsleistungen[^7] beschränkt sich auf die im Rahmen einer wirtschaftlichen und zweckmässigen Leistungserbringung erforderlichen Ausgaben, soweit diese nicht Versicherer oder Dritte decken.
+<sup>1</sup> Der Anspruch auf Vergütung der ausgewiesenen Krankheits- und Behinderungskosten nach Art. 14 Abs. 1 Bst. a bis g des Bundesgesetzes über Ergänzungsleistungen vom 6. Oktober 2006[^7] beschränkt sich auf die im Rahmen einer wirtschaftlichen und zweckmässigen Leistungserbringung erforderlichen Ausgaben, soweit diese nicht Versicherer oder Dritte decken.\*
 
-<sup>2</sup> Pflichtleistungen, die von Versicherern der obligatorischen Sozialversicherungen angerechnet wurden, gelten als wirtschaftlich und zweckmässig. Kosten, die den Leistungskatalog einer obligatorischen Sozialversicherung übersteigen, werden in der Regel nicht vergütet.
+<sup>2</sup> Pflichtleistungen, die von Versicherern der obligatorischen Sozialversicherungen angerechnet wurden, gelten als wirtschaftlich und zweckmässig. Kosten, die den Leistungskatalog einer obligatorischen Sozialversicherung übersteigen, werden nicht vergütet.\*
 
-<sup>3</sup> Kosten für Leistungen, die ausserhalb des Geltungsbereichs der obligatorischen Sozialversicherungen erbracht wurden, werden ausnahmsweise vergütet, wenn die medizinische Notwendigkeit, die Wirtschaftlichkeit und Zweckmässigkeit nachgewiesen sind.
+<sup>3</sup> …\*
 
-<sup>4</sup> Als Höchstbeträge gelten die in Art. 14 Abs. 3 bis 5 des Bundesgesetzes über Ergänzungsleistungen[^8] festgelegten Ansätze.
+<sup>4</sup> Als Höchstbeträge gelten die in Art. 14 Abs. 3 bis 5 des Bundesgesetzes über Ergänzungsleistungen vom 6. Oktober 2006[^8] festgelegten Ansätze.\*
 
 <sup>5</sup> Die Regierung regelt die Einzelheiten durch Verordnung.
+
+###### Art. 4<sup>ter</sup>\* b) Mietzins für betreutes Wohnen
+
+<sup>1</sup> Der Mietzins für ein anerkanntes Angebot des betreuten Wohnens, der den Höchstbetrag nach Art. 10 Abs. 1 Bst. b des Bundesgesetzes über die Ergänzungsleistungen vom 6. Oktober 2006[^9] übersteigt, wird im Rahmen der Krankheits- und Behinderungskosten nach Art. 14 Abs. 1 Bst. b des Bundesgesetzes über die Ergänzungsleistungen vom 6. Oktober 2006[^10] vergütet.
+
+<sup>2</sup> Die Regierung legt durch Verordnung den anrechenbaren Mietzins nach Abs. 1 dieser Bestimmung fest.
+
+<sup>3</sup> Das zuständige Departement anerkennt Anbieter des betreuten Wohnens, wenn:
+
+- a) der Bedarf ausgewiesen ist. Bei Angeboten für Betagte ist die Standortgemeinde für den Bedarfsausweis zuständig;
+- b) die Wohnungen grundsätzlich barrierefrei ausgestaltet sind;
+- c) ein Bereitschaftsdienst und ein angemessenes Angebot an Grundbetreuung sichergestellt sind.
+
+<sup>4</sup> Die zuständige Stelle überprüft die Erfüllung der Anerkennungsvoraussetzungen regelmässig. Bei Angeboten für Betagte hört sie zum Bedarfsausweis nach Abs. 3 Bst. a dieser Bestimmung die Standortgemeinde an.
 
 # (2.) II. Ausserordentliche Ergänzungsleistungen
 
@@ -101,20 +115,20 @@ als Gesetz:[^3]
 
 <sup>1</sup> Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen Einsprache erhoben werden.
 
-###### Art. 12\* c) Rückerstattung[^9]
+###### Art. 12\* c) Rückerstattung[^11]
 
 <sup>1</sup> Die in den letzten fünf Jahren an Alleinstehende oder an Ehepaare ausgerichteten ausserordentlichen Ergänzungsleistungen werden aus dem Nachlass des Bezügers zurückerstattet, soweit der Nachlass nach Abzug der Todesfallkosten den halben Betrag des für Alleinstehende und für Ehepaare massgebenden Reinvermögens nach Art. 5 lit. b dieses Gesetzes übersteigt.
 
 ###### Art. 13\* d) ergänzendes Recht
 
-<sup>1</sup> Soweit dieses Gesetz keine Regelung enthält, werden die Bestimmungen der Bundesgesetzgebung über die Ergänzungsleistungen[^10] und über den Allgemeinen Teil des Sozialversicherungsrechts[^11] sachgemäss angewendet, insbesondere für:
+<sup>1</sup> Soweit dieses Gesetz keine Regelung enthält, werden die Bestimmungen der Bundesgesetzgebung über die Ergänzungsleistungen[^12] und über den Allgemeinen Teil des Sozialversicherungsrechts[^13] sachgemäss angewendet, insbesondere für:
 
-- a) Auszahlung der Geldleistungen[^12] und Vergütungszinsen;[^13]
-- b) Gewährleistung zweckgemässer Verwendung der Leistungen[^14] sowie Verrechnung;[^15]
-- c) Rückforderung und Erlass der Rückerstattung unrechtmässig bezogener Leistungen;[^16]
-- d) Berechnung und Stillstand sowie Wiederherstellung der Fristen;[^17]
-- e) Kosten und Parteientschädigung;[^18]
-- f) Amts- und Verwaltungshilfe.[^19]
+- a) Auszahlung der Geldleistungen[^14] und Vergütungszinsen;[^15]
+- b) Gewährleistung zweckgemässer Verwendung der Leistungen[^16] sowie Verrechnung;[^17]
+- c) Rückforderung und Erlass der Rückerstattung unrechtmässig bezogener Leistungen;[^18]
+- d) Berechnung und Stillstand sowie Wiederherstellung der Fristen;[^19]
+- e) Kosten und Parteientschädigung;[^20]
+- f) Amts- und Verwaltungshilfe.[^21]
 
 ###### Art. 14 Auskunftspflicht
 
@@ -130,7 +144,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die Gemeindezweigstelle leitet die Mitteilung und eigene Wahrnehmungen an die Sozialversicherungsanstalt des Kantons St.Gallen.\*
 
-<sup>3</sup> Die Sozialversicherungsanstalt des Kantons St.Gallen meldet der kantonalen Steuerverwaltung jährlich die Bezüger von ausserordentlichen Ergänzungsleistungen.[^20]\*
+<sup>3</sup> …\*
 
 ###### Art. 15a\* Mitwirkungspflicht
 
@@ -154,17 +168,17 @@ als Gesetz:[^3]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 19 [^21]
+###### Art. 19 [^22]
 
-###### Art. 20 [^22]
+###### Art. 20 [^23]
 
 ###### Art. 21 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 20. März 1966[^23] wird aufgehoben.
+<sup>1</sup> Das Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 20. März 1966[^24] wird aufgehoben.
 
 ###### Art. 22 Übergangsbestimmung
 
-<sup>1</sup> Die Anrechnung der Krankheitskosten, die vor Vollzugsbeginn dieses Gesetzes in Rechnung gestellt wurden, richtet sich nach dem Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 20. März 1966.[^24]
+<sup>1</sup> Die Anrechnung der Krankheitskosten, die vor Vollzugsbeginn dieses Gesetzes in Rechnung gestellt wurden, richtet sich nach dem Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 20. März 1966.[^25]
 
 ###### Art. 23 Vollzugsbeginn
 
@@ -172,11 +186,11 @@ als Gesetz:[^3]
 
 ###### Art. 24 Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^25] dem obligatorischen Finanzreferendum.
+<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^26] dem obligatorischen Finanzreferendum.
 
-###### Art. 25\* Übergangsbestimmung des VIII. Nachtrags vom 28. April 2015[^26]
+###### Art. 25\* Übergangsbestimmung des VIII. Nachtrags vom 28. April 2015[^27]
 
-<sup>1</sup> Personen, die bei Vollzugsbeginn des VIII. Nachtrags vom 28. April 2015 ausserordentliche Ergänzungsleistungen beziehen, werden bis zu einer Erhöhung der als anrechenbar geltenden Mietzinsmaxima nach Art. 10 Abs. 1 Bst. b des eidgenössischen Ergänzungsleistungsgesetzes vom 6. Oktober 2006[^27] höchstens folgende Beträge als Ausgaben für den Mietzins einer Wohnung und die damit zusammenhängenden Nebenkosten angerechnet:
+<sup>1</sup> Personen, die bei Vollzugsbeginn des VIII. Nachtrags vom 28. April 2015 ausserordentliche Ergänzungsleistungen beziehen, werden bis zu einer Erhöhung der als anrechenbar geltenden Mietzinsmaxima nach Art. 10 Abs. 1 Bst. b des eidgenössischen Ergänzungsleistungsgesetzes vom 6. Oktober 2006[^28] höchstens folgende Beträge als Ausgaben für den Mietzins einer Wohnung und die damit zusammenhängenden Nebenkosten angerechnet:
 
 - a) Fr. 17 600.– je Jahr für Alleinstehende;
 - b) Fr. 20 000.– je Jahr für Ehepaare und Personen mit rentenberechtigten Waisen oder mit Kindern, die einen Anspruch auf eine Kinderrente der AHV oder IV begründen.
@@ -190,11 +204,19 @@ nGS 34–30
 | Erlass | Grunderlass | 34–30 | 22.09.1991 | 01.01.1992 |
 | Art. 2 | aufgehoben | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 3 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
+| Art. 3 | Artikeltitel geändert | 2020-069 | 21.07.2020 | 01.01.2021 |
 | Art. 3, Abs. 1, a) | geändert | 2014-069 | 05.08.2014 | 01.01.2015 |
 | Art. 3, Abs. 1, b) | geändert | 2014-069 | 05.08.2014 | 01.01.2015 |
 | Art. 3, Abs. 2 | geändert | 2014-069 | 05.08.2014 | 01.01.2015 |
 | Art. 4 | geändert | 39–114 | 26.09.2004 | *keine Angabe* |
+| Art. 4 | Artikeltitel geändert | 2020-069 | 21.07.2020 | 01.01.2021 |
 | Art. 4<sup>bis</sup> | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
+| Art. 4<sup>bis</sup> | Artikeltitel geändert | 2020-069 | 21.07.2020 | 01.01.2021 |
+| Art. 4<sup>bis</sup>, Abs. 1 | geändert | 2020-069 | 21.07.2020 | 01.01.2021 |
+| Art. 4<sup>bis</sup>, Abs. 2 | geändert | 2020-069 | 21.07.2020 | 01.01.2021 |
+| Art. 4<sup>bis</sup>, Abs. 3 | aufgehoben | 2020-069 | 21.07.2020 | 01.01.2021 |
+| Art. 4<sup>bis</sup>, Abs. 4 | geändert | 2020-069 | 21.07.2020 | 01.01.2021 |
+| Art. 4<sup>ter</sup> | eingefügt | 2020-069 | 21.07.2020 | 01.01.2021 |
 | Art. 5 | geändert | 39–114 | 26.09.2004 | *keine Angabe* |
 | Art. 5 | aufgehoben | nGS 2015-086 | 28.04.2015 | 01.01.2016 |
 | Art. 5<sup>bis</sup> | eingefügt | 39–114 | 26.09.2004 | *keine Angabe* |
@@ -216,6 +238,7 @@ nGS 34–30
 | Art. 15, Abs. 1 | geändert | 29–84 | 13.01.1994 | *keine Angabe* |
 | Art. 15, Abs. 2 | geändert | 29–84 | 13.01.1994 | *keine Angabe* |
 | Art. 15, Abs. 3 | eingefügt | 34–29 | 14.01.1999 | *keine Angabe* |
+| Art. 15, Abs. 3 | aufgehoben | 2015-086 | 28.04.2015 | 01.01.2021 |
 | Art. 15a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 16 | geändert | 44–108 | 27.09.2009 | *keine Angabe* |
 | Art. 17 | aufgehoben | 32–94 | 06.11.1997 | *keine Angabe* |
@@ -257,7 +280,16 @@ nGS 34–30
 | 28.04.2015 | 01.01.2016 | Art. 5<sup>bis</sup> | aufgehoben | nGS 2015-086 |
 | 28.04.2015 | 01.01.2016 | Art. 6 | aufgehoben | nGS 2015-086 |
 | 28.04.2015 | 01.01.2016 | Art. 7 | aufgehoben | nGS 2015-086 |
+| 28.04.2015 | 01.01.2021 | Art. 15, Abs. 3 | aufgehoben | 2015-086 |
 | 28.04.2015 | 01.01.2016 | Art. 25 | eingefügt | nGS 2015-086 |
+| 21.07.2020 | 01.01.2021 | Art. 3 | Artikeltitel geändert | 2020-069 |
+| 21.07.2020 | 01.01.2021 | Art. 4 | Artikeltitel geändert | 2020-069 |
+| 21.07.2020 | 01.01.2021 | Art. 4<sup>bis</sup> | Artikeltitel geändert | 2020-069 |
+| 21.07.2020 | 01.01.2021 | Art. 4<sup>bis</sup>, Abs. 1 | geändert | 2020-069 |
+| 21.07.2020 | 01.01.2021 | Art. 4<sup>bis</sup>, Abs. 2 | geändert | 2020-069 |
+| 21.07.2020 | 01.01.2021 | Art. 4<sup>bis</sup>, Abs. 3 | aufgehoben | 2020-069 |
+| 21.07.2020 | 01.01.2021 | Art. 4<sup>bis</sup>, Abs. 4 | geändert | 2020-069 |
+| 21.07.2020 | 01.01.2021 | Art. 4<sup>ter</sup> | eingefügt | 2020-069 |
 
 [^1]: ABl 1991, 305.
 [^2]: Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
@@ -265,24 +297,25 @@ nGS 34–30
 [^4]: Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
 [^5]: SR 831.30.
 [^6]: SR 831.30.
-[^7]: Referendumsvorlage siehe BBl 2006, 8389.
-[^8]: Referendumsvorlage siehe BBl 2006, 8389.
-[^9]: Die Aufhebung von Art. 15 Abs. 3 durch den VIII. Nachtrag zum Ergänzungsleistungsgesetz vom 28. April 2015, nGS 2015-086, wird ab der Erhöhung der anrechenbaren Mietzinsmaxima durch den Bund angewendet, jene von Art. 12 drei Jahre später.
-[^10]: Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30. Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
-[^11]: SR 830.1.
-[^12]: Art. 19 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^13]: Art. 26 Abs. 2 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^14]: Art. 20 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^15]: Art. 27 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
-[^16]: Art. 25 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 2 bis 5 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
-[^17]: Art. 38 ff. des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^18]: Art. 52 Abs. 3 und Art. 61 Bst. a und g des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^19]: Art. 32 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^20]: Die Aufhebung von Art. 15 Abs. 3 durch den VIII. Nachtrag zum Ergänzungsleistungsgesetz vom 28. April 2015, nGS 2015-086, wird ab der Erhöhung der anrechenbaren Mietzinsmaxima durch den Bund angewendet, jene von Art. 12 drei Jahre später.
-[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^7]: SR 831.30.
+[^8]: SR 831.30.
+[^9]: SR 831.30 und sGS 351.5.
+[^10]: SR 831.30.
+[^11]: Die Aufhebung von Art. 15 Abs. 3 durch den VIII. Nachtrag zum Ergänzungsleistungsgesetz vom 28. April 2015, nGS 2015-086, wird ab der Erhöhung der anrechenbaren Mietzinsmaxima durch den Bund angewendet, jene von Art. 12 drei Jahre später.
+[^12]: Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30. Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
+[^13]: SR 830.1.
+[^14]: Art. 19 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^15]: Art. 26 Abs. 2 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^16]: Art. 20 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^17]: Art. 27 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
+[^18]: Art. 25 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 2 bis 5 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
+[^19]: Art. 38 ff. des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^20]: Art. 52 Abs. 3 und Art. 61 Bst. a und g des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^21]: Art. 32 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
 [^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^23]: nGS 23–24 (sGS 351.5).
+[^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^24]: nGS 23–24 (sGS 351.5).
-[^25]: sGS 125.1.
-[^26]: nGS 2015-086.
-[^27]: SR 831.30.
+[^25]: nGS 23–24 (sGS 351.5).
+[^26]: sGS 125.1.
+[^27]: nGS 2015-086.
+[^28]: SR 831.30.
