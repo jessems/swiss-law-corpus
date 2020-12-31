@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "940.100"
 title: "Gesetz über die Standortförderung"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/940.100/versions/2042/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/940.100/versions/2901/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1451"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Standortförderung
 
 (Standortförderungsgesetz, SFG)
 
-Vom 31.03.2009 (Stand 01.01.2015)
+Vom 31.03.2009 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -106,7 +106,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-<sup>2</sup> Das Gesetz ist befristet bis 31. Dezember 2020. Der Grosse Rat kann die Aufhebung der Befristung beschliessen. \*
+<sup>2</sup> … \*
 
 Aarau, 31. März 2009
 
@@ -132,6 +132,7 @@ Schmid
 |---|---|---|---|---|
 | 31.03.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 309 |
 | 04.11.2014 | 01.01.2015 | § 11 Abs. 2 | geändert | 2014/6-13 |
+| 17.09.2019 | 01.01.2021 | § 11 Abs. 2 | aufgehoben | 2020/15-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -139,5 +140,6 @@ Schmid
 |---|---|---|---|---|
 | Erlass | 31.03.2009 | 01.01.2010 | Erstfassung | 2009 S. 309 |
 | § 11 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | 2014/6-13 |
+| § 11 Abs. 2 | 17.09.2019 | 01.01.2021 | aufgehoben | 2020/15-01 |
 
 [^1]: RRB vom 11. November 2009
