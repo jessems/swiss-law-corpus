@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung"
 lang: "fr"
-version: "2019-02-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5946/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/6703/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la gestion de l'informatique et des télécommunications dans l'administration cantonale
 
-du 03.11.2015 (version entrée en vigueur le 12.02.2019)
+du 03.11.2015 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,7 +49,31 @@ Arrête:
 - d) il approuve le schéma directeur informatique cantonal;
 - e) il décide, dans le cadre du processus budgétaire, de l'enveloppe budgétaire informatique;
 - f) il nomme les membres de la Commission informatique de l'Etat (ci-après: la CIE);
-- g) il institue les commissions proposées par la CIE.
+- g) il institue les commissions spécialisées et en nomme les membres.
+
+###### Art. 3a Délégation du Conseil d'Etat – Mission et attributions
+
+<sup>1</sup> La Délégation du Conseil d'Etat en matière de digitalisation et de systèmes d'information (ci-après: la DSI) a pour mission:
+
+- a) de faciliter la gouvernance de la digitalisation et des systèmes d'information;
+- b) d'assurer la conduite opérationnelle de la transformation digitale de l'Etat de Fribourg;
+- c) de proposer au Conseil d'Etat les mesures nécessaires à la transformation digitale de l'Etat de Fribourg et de veiller à leur mise en œuvre.
+
+<sup>2</sup> Elle a en particulier les attributions suivantes:
+
+- a) elle valide les documents à soumettre au Conseil d'Etat pour approbation;
+- b) elle supervise la planification et le suivi budgétaire dans le domaine informatique;
+- c) elle décide des projets informatiques importants et suit le portefeuille de projets, en particulier sous les aspects de la conduite, des finances et du respect des priorités fixées par le Conseil d'Etat;
+- d) elle assure l'arbitrage dans le domaine informatique;
+- e) elle donne son préavis sur les ordonnances et directives, sur les concepts et sur toutes les questions importantes en matière d'informatique, notamment celles qui nécessitent une décision du Conseil d'Etat.
+
+###### Art. 3b Délégation du Conseil d'Etat – Fonctionnement
+
+<sup>1</sup> La DSI siège, sur convocation de son président ou de sa présidente, aussi souvent que les affaires l'exigent.
+
+<sup>2</sup> Son secrétariat est assumé par le Service de l'informatique et des télécommunications.
+
+<sup>3</sup> Le chancelier d'Etat ou la chancelière d'Etat et le directeur ou la directrice du Service de l'informatique et des télécommunications assistent aux réunions de la DSI et disposent d'une voix consultative.
 
 ###### Art. 4 Direction des finances
 
@@ -61,7 +85,7 @@ Arrête:
 
 <sup>2</sup> Il assume en particulier les tâches suivantes:
 
-- a) il propose à l'intention de la CIE, par domaine d'activité et conjointement avec les unités administratives, les orientations stratégiques et les schémas directeurs et veille à leur mise en œuvre;
+- a) il propose à l'intention de la DSI, par domaine d'activité et conjointement avec les unités administratives, les orientations stratégiques et les schémas directeurs et veille à leur mise en œuvre;
 - b) il fournit des prestations informatiques en conformité avec les orientations et les objectifs définis;
 - c) il propose les critères de priorisation des projets et leur déclenchement en fonction des ressources disponibles;
 - d) il gère les portefeuilles de projets informatiques en veillant à une affectation du budget informatique entre les domaines d'activité en conformité avec les priorités fixées par le Conseil d'Etat;
@@ -79,7 +103,7 @@ Arrête:
 
 ###### Art. 6 Service de l'informatique et des télécommunications – Collaboration
 
-<sup>1</sup> Le SITel accomplit ses tâches en étroite collaboration avec les Directions du Conseil d'Etat, les unités administratives et toutes les entités bénéficiant de ses prestations. Celles-ci transmettent au SITel toutes les informations utiles à l'exercice de ses tâches, de celles de la CIE et des commissions spécialisées.
+<sup>1</sup> Le SITel accomplit ses tâches en étroite collaboration avec les Directions du Conseil d'Etat, les unités administratives et toutes les entités bénéficiant de ses prestations. Celles-ci transmettent au SITel toutes les informations utiles à l'exercice de ses tâches, de celles de la DSI, de la CIE et des commissions spécialisées.
 
 <sup>2</sup> Le SITel conseille et assiste les unités administratives dans la définition, l'organisation et la conduite de projets. Il collabore à l'engagement de leur personnel informatique.
 
@@ -87,7 +111,7 @@ Arrête:
 
 ###### Art. 7 Commission informatique de l'Etat (CIE) – Institution et composition
 
-<sup>1</sup> La Commission informatique de l'Etat (CIE) est l'organe du Conseil d'Etat pour les questions informatiques. Elle est rattachée administrativement à la Direction des finances.
+<sup>1</sup> La Commission informatique de l'Etat (CIE) est l'organe consultatif du Conseil d'Etat pour les questions informatiques. Elle est rattachée administrativement à la Direction des finances.
 
 <sup>2</sup> Elle est présidée par le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice des finances et comprend, en outre, six à dix membres nommés par le Conseil d'Etat, à savoir:
 
@@ -100,28 +124,17 @@ Arrête:
 
 ###### Art. 8 Commission informatique de l'Etat (CIE) – Attributions
 
-<sup>1</sup> La CIE dispose de pouvoirs décisionnels. Elle a en particulier les attributions suivantes:
+<sup>1</sup> La CIE est l'organe de liaison entre la DSI et les commissions spécialisées.
 
-- a) elle valide les documents à soumettre au Conseil d'Etat pour approbation;
-- b) elle définit la notion de projets informatiques importants;
-- c) elle décide des projets informatiques importants et suit le portefeuille de projets, en particulier sous les aspects de la conduite, des finances et du respect des priorités fixées par le Conseil d'Etat;
-- d) elle assure l'arbitrage en cas de désaccord entre le SITel et une unité administrative;
-- e) elle donne son préavis sur les ordonnances et directives, sur les concepts et sur toutes les questions importantes en matière d'informatique, notamment celles qui nécessitent une décision du Conseil d'Etat.
+- a) …
+- b) …
+- c) …
+- d) …
+- e) …
 
-###### Art. 9 Commission informatique de l'Etat (CIE) – Fonctionnement / Bureau
+<sup>2</sup> Elle préavise les projets importants à l'intention de la DSI.
 
-<sup>1</sup> Le Bureau de la CIE est le lien entre le Conseil d'Etat et la CIE. Sa tâche est d'assurer la conduite opérationnelle de la transformation digitale de l'Etat de Fribourg. Il est chargé de proposer à l'attention de la CIE et/ou du Conseil d'Etat les mesures nécessaires à la transformation digitale de l'Etat de Fribourg et de veiller à leur mise en œuvre.
-
-<sup>2</sup> Il est présidé par le conseiller d'Etat-Directeur des finances ou la conseillère d'Etat-Directrice des finances et comprend en outre les membres suivants:
-
-- a) un membre du Conseil d'Etat;
-- b) le chancelier d'Etat ou la chancelière d'Etat;
-- c) le ou la chef– fe du Service du personnel et d'organisation;
-- d) le directeur ou la directrice du SITel.
-
-<sup>3</sup> Le secrétariat de la CIE est assumé par le SITel.
-
-<sup>4</sup> Pour le surplus, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat sont applicables à la CIE.
+###### Art. 9 …
 
 ###### Art. 10 Commission informatique de l'Etat (CIE) – Indemnités
 
@@ -133,7 +146,7 @@ Arrête:
 
 <sup>2</sup> Chaque commission spécialisée est présidée par le membre de la CIE représentant le domaine d'activité concerné.
 
-<sup>3</sup> Les commissions spécialisées reçoivent leurs instructions de la CIE, qui en désigne les membres.
+<sup>3</sup> …
 
 <sup>4</sup> La composition, les compétences, les attributions et le fonctionnement des commissions spécialisées sont réglés dans les annexes de la présente ordonnance.
 
@@ -193,24 +206,24 @@ Arrête:
 
 <sup>1</sup> Il est institué une Commission informatique dans le domaine de l'enseignement (ci-après: CIEns).
 
-<sup>2</sup> Cette Commission est l'organe de la Commission informatique de l'Etat (ci-après: CIE) pour les questions relevant de ce domaine d'activité.
+<sup>2</sup> …
 
 ###### Art. A1-2 Composition
 
-<sup>1</sup> La CIEns est composée de sept à dix membres, dont la personne responsable du domaine d'activité au sein du SITel ainsi que la personne responsable du Centre fri-tic. Les autres membres sont nommés par la CIE.
+<sup>1</sup> La CIEns est composée de sept à dix membres, dont la personne responsable du domaine d'activité au sein du SITel ainsi que la personne responsable du Centre de compétences Fritic. Les autres membres sont nommés par le Conseil d'Etat.
 
 ###### Art. A1-3 Attributions – En général
 
 <sup>1</sup> La CIEns a les attributions suivantes:
 
 - a) elle préavise le concept général se rapportant aux technologies de l'information et de la communication dans l'enseignement, en veillant à supprimer les incompatibilités et à promouvoir toutes les synergies possibles, et veille à sa mise en œuvre;
-- b) elle élabore les orientations et propose à la CIE le portefeuille des projets pédagogiques, administratifs et techniques relevant de son domaine de compétence;
-- c) elle préavise, à l'intention de la CIE, les directives techniques et d'organisation élaborées par le SITel en collaboration avec le Centre fri-tic;
+- b) elle élabore les orientations et propose à la DSI le portefeuille des projets pédagogiques, administratifs et techniques relevant de son domaine de compétence;
+- c) elle préavise, à l'intention de la DSI, les directives techniques et d'organisation élaborées par le SITel en collaboration avec le Centre de compétences Fritic;
 - d) elle harmonise le choix des outils informatiques utilisés dans les écoles;
 - e) elle coordonne les demandes budgétaires des écoles cantonales;
 - f) elle arbitre les éventuels différends entre les écoles cantonales;
-- g) elle organise des groupes de travail et propose à la CIE la constitution de comités de pilotage des projets;
-- h) elle soutient le Centre fri-tic dans ses tâches de coordination.
+- g) elle organise des groupes de travail et propose à la DSI la constitution de comités de pilotage des projets;
+- h) elle soutient le Centre de compétences Fritic dans ses tâches de coordination.
 
 ###### Art. A1-4 Attributions – Domaine de compétence
 
@@ -225,7 +238,7 @@ Arrête:
 
 <sup>1</sup> La CIEns désigne en son sein les membres qui constituent son Bureau. Le Bureau est chargé de préparer les séances de la CIEns, de traiter et de suivre les affaires courantes. Il procède par ailleurs à une analyse des projets qu'il transmet ensuite à la CIEns avec, le cas échéant, un préavis.
 
-<sup>2</sup> Le secrétariat de la CIEns est assumé par le Centre fri-tic.
+<sup>2</sup> Le secrétariat de la CIEns est assumé par le Centre de compétences Fritic.
 
 <sup>3</sup> Pour le surplus, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat lui sont applicables.
 
@@ -235,7 +248,7 @@ Arrête:
 
 <sup>1</sup> Il est institué une commission spécialisée dans le domaine de la cyberadministration (Commission de la cyberadministration, CoCyb).
 
-<sup>2</sup> Cette Commission est l'organe de la Commission informatique de l'Etat (ci-après: CIE) pour les questions relevant de ce domaine d'activité.
+<sup>2</sup> …
 
 ###### Art. A2-2 Composition
 
@@ -269,11 +282,11 @@ Arrête:
 
 <sup>1</sup> Il est institué une commission informatique spécialisée dans le domaine judiciaire dénommée Commission informatique des autorités judiciaires (CIAJ).
 
-<sup>2</sup> Cette Commission est l'organe de la Commission informatique de l'Etat (ci-après: CIE) pour les questions relevant de ce domaine d'activité.
+<sup>2</sup> …
 
 ###### Art. A3-2 Composition
 
-<sup>1</sup> La CIAJ est composée des personnes suivantes, nommées par la CIE:
+<sup>1</sup> La CIAJ est composée des personnes suivantes, nommées par le Conseil d'Etat:
 
 - a) un ou une juge cantonal e qui la préside;
 - b) le ou la secrétaire général–e du Tribunal cantonal qui en assume le secrétariat;
@@ -290,13 +303,13 @@ Arrête:
 <sup>1</sup> La CIAJ a les attributions suivantes:
 
 - a) établir les besoins, définir les orientations générales du système d'information des autorités judiciaires et veiller à leur mise en œuvre;
-- b) adopter, si nécessaire et après les avoir fait valider par la CIE, les dispositions sur l'équipement informatique spécifiquement applicables aux autorités judiciaires;
-- c) proposer à la CIE le portefeuille de projets relevant de son domaine de compétence et lui soumettre toute autre demande;
-- d) préaviser, à l'intention de la CIE, les directives élaborées par le SITel et se prononcer lors de consultations ayant trait à l'informatique et aux télécommunications;
-- e) choisir, sous réserve des compétences de la CIE, les applications logicielles utilisées par les autorités judiciaires;
+- b) adopter, si nécessaire et après les avoir fait valider par la DSI, les dispositions sur l'équipement informatique spécifiquement applicables aux autorités judiciaires;
+- c) proposer à la DSI le portefeuille de projets relevant de son domaine de compétence et lui soumettre toute autre demande;
+- d) préaviser, à l'intention de la DSI, les directives élaborées par le SITel et se prononcer lors de consultations ayant trait à l'informatique et aux télécommunications;
+- e) choisir, sous réserve des compétences de la DSI, les applications logicielles utilisées par les autorités judiciaires;
 - f) préaviser les demandes budgétaires des autorités judiciaires;
 - g) arbitrer les éventuels différends en matière informatique entre les autorités judiciaires;
-- h) organiser des groupes de travail et proposer à la CIE la constitution de comités de pilotage des projets.
+- h) organiser des groupes de travail et proposer à la DSI la constitution de comités de pilotage des projets.
 
 ###### Art. A3-4 Domaine de compétence
 
@@ -316,7 +329,7 @@ Arrête:
 
 <sup>1</sup> Il est institué une Commission des secrétaires généraux pour l'informatique (ci-après: CSGI) afin que l'équilibre entre les objectifs fixés et les moyens alloués à l'informatique pour les domaines qui ne sont pas couverts par d'autres commissions spécialisées soit assuré.
 
-<sup>2</sup> La CSGI est l'organe de la Commission informatique de l'Etat (ci-après: CIE) pour tous les projets relevant de ces domaines.
+<sup>2</sup> …
 
 ###### Art. A4-2 Composition
 
@@ -331,7 +344,7 @@ Arrête:
 <sup>1</sup> La CSGI a les attributions suivantes:
 
 - a) elle coordonne et préavise les demandes de budget en rapport avec les projets relevant de son domaine de compétence;
-- b) elle assure l'alignement du portefeuille de projets par rapport aux orientations stratégiques fixées par le Conseil d'Etat (programme gouvernemental et plan financier), le priorise et le propose à la CIE;
+- b) elle assure la conformité du portefeuille de projets avec les orientations stratégiques fixées par le Conseil d'Etat (programme gouvernemental et plan financier), le priorise et le propose à la DSI;
 - c) elle supervise le déroulement général des projets du portefeuille.
 
 ###### Art. A4-4 Fonctionnement et indemnisation
@@ -367,15 +380,61 @@ Arrête:
 | 12.02.2019 | Art. A4-2 | introduit | 12.02.2019 | 2019_012 |
 | 12.02.2019 | Art. A4-3 | introduit | 12.02.2019 | 2019_012 |
 | 12.02.2019 | Art. A4-4 | introduit | 12.02.2019 | 2019_012 |
+| 14.12.2020 | Art. 3 al. 1, g) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 3a | introduit | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 3b | introduit | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 5 al. 2, a) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 6 al. 1 | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 7 al. 1 | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 al. 1 | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 al. 1, a) | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 al. 1, b) | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 al. 1, c) | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 al. 1, d) | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 al. 1, e) | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 al. 2 | introduit | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 9 | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 11 al. 3 | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-1 al. 2 | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-2 al. 1 | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-3 al. 1, b) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-3 al. 1, c) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-3 al. 1, g) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-3 al. 1, h) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-5 al. 2 | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A2-1 al. 2 | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-1 al. 2 | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-2 al. 1 | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-3 al. 1, b) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-3 al. 1, c) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-3 al. 1, d) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-3 al. 1, e) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-3 al. 1, h) | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A4-1 al. 2 | abrogé | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A4-3 al. 1, b) | modifié | 01.01.2021 | 2020_185 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 03.11.2015 | 03.11.2015 | 2015_111 |
+| Art. 3 al. 1, g) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 3a | introduit | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 3b | introduit | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. 4 | modifié | 22.08.2017 | 01.10.2017 | 2017_072 |
 | Art. 4 | modifié | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Art. 5 al. 2, a) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 6 al. 1 | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 7 al. 1 | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 al. 1 | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 al. 1, a) | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 al. 1, b) | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 al. 1, c) | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 al. 1, d) | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 al. 1, e) | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 al. 2 | introduit | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. 9 | titre modifié | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. 9 al. 1 | modifié | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. 9 al. 2 | modifié | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. 9 al. 2, a) | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
@@ -384,10 +443,28 @@ Arrête:
 | Art. 9 al. 2, d) | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. 9 al. 3 | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. 9 al. 4 | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 11 al. 3 | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-1 al. 2 | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-2 al. 1 | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. A1-3 | modifié | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Art. A1-3 al. 1, b) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-3 al. 1, c) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-3 al. 1, g) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-3 al. 1, h) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-5 al. 2 | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A2-1 al. 2 | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Section A3 | introduit | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Art. A3-1 al. 2 | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-2 al. 1 | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-3 al. 1, b) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-3 al. 1, c) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-3 al. 1, d) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-3 al. 1, e) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-3 al. 1, h) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Section A4 | introduit | 12.02.2019 | 12.02.2019 | 2019_012 |
 | Art. A4-1 | introduit | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-1 al. 2 | abrogé | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. A4-2 | introduit | 12.02.2019 | 12.02.2019 | 2019_012 |
 | Art. A4-3 | introduit | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-3 al. 1, b) | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. A4-4 | introduit | 12.02.2019 | 12.02.2019 | 2019_012 |
