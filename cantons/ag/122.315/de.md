@@ -1,25 +1,25 @@
 ---
 jurisdiction: "AG"
 number: "122.315"
-title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 und seinen Ausführungsbestimmungen"
+title: "Vollziehungsverordnung zum Ausländer- und Integrationsrecht"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.315/versions/1281/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.315/versions/2892/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1344"
 format: "lexwork"
 ---
 
 122.315
 
-Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 und seinen Ausführungsbestimmungen
+Vollziehungsverordnung zum Ausländer- und Integrationsrecht \*
 
-(VAuG)
+(VAIR)
 
-Vom 14.11.2007 (Stand 01.08.2011)
+Vom 14.11.2007 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 98 Abs. 3 und 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^1] sowie § 3 Abs. 4 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom 25. November 2008[^2], \*
+gestützt auf Art. 98 Abs. 3 und 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) vom 16. Dezember 2005[^1] sowie § 3 Abs. 4 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom 25. November 2008[^2], \*
 
 beschliesst:
 
@@ -58,11 +58,27 @@ beschliesst:
 
 <sup>2</sup> Das MIKA kann nach vorgängiger Anhörung der Gemeinden Weisungen erlassen. \*
 
-###### § 6 Meldungen
+###### § 6 Meldungen (Art. 97 AIG) \*
 
-<sup>1</sup> Die Kontrollstelle ist Meldestelle für die meldepflichtigen Daten gemäss Art. 97 AuG und Art. 82 VZAE.
+<sup>1</sup> Die Zivilstands- und Gerichtsbehörden melden der Kontrollstelle die meldepflichtigen Daten im Zusammenhang mit dem Zivilstand (Art. 82a VZAE). \*
 
-<sup>2</sup> Die Polizei-, Gerichts- und Strafuntersuchungsbehörden melden die Anhebung und die Einstellung von Strafuntersuchungen, Verhaftungen und Entlassungen sowie strafrechtliche Urteile im Sinne von Art. 82 Abs. 1 VZAE direkt dem MIKA. \*
+<sup>2</sup> Die zuständigen Behörden melden dem MIKA die meldepflichtigen Daten im Zusammenhang mit den übrigen Meldepflichten (Art. 82, 82b–82f VZAE). \*
+
+<sup>3</sup> Der Gemeinderat ist zuständig für die Meldungen im Zusammenhang mit dem Bezug von Sozialhilfe (Art. 82b VZAE). Das MIKA erlässt eine Weisung zu den Einzelheiten der Meldepflicht, namentlich betreffend \*
+
+- a) die Meldepflicht bei Erstausrichtung von Sozialhilfe, bei wiederkehrendem Bezug von Sozialhilfe und bei Einstellung von Sozialhilfe,
+- b) die elektronische Übermittlung der Meldungen,
+- c) die Periodizität der Meldungen,
+- d) den Meldeinhalt.
+
+<sup>4</sup> Die eine Prüfung ausländerrechtlicher Massnahmen auslösenden Schwellenwerte betragen pro sozialhilferechtlicher Unterstützungseinheit für Ausländerinnen und Ausländer \*
+
+- a) mit Aufenthaltsbewilligung und Kurzaufenthaltsbewilligung Fr. 25'000.– (Verwarnung) und Fr. 50'000.– (Bewilligungsentzug),
+- b) mit Niederlassungsbewilligung Fr. 40'000.– (Verwarnung) und Fr. 80'000.– (Bewilligungsentzug).
+
+<sup>5</sup> Das MIKA erstellt eine statistische Auswertung über den Meldeprozess gemäss den Absätzen 3 und 4. \*
+
+<sup>6</sup> Die Gemeinden sind vor Erlass oder Änderung der Weisung gemäss Absatz 3 anzuhören. \*
 
 # 2. Besondere Vorschriften
 
@@ -92,7 +108,7 @@ beschliesst:
 
 ###### § 11 Allgemeines
 
-<sup>1</sup> Das MIKA erhebt die Gebühren gemäss der Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG, GebV-AuG) vom 24. Oktober 2007[^4]. \*
+<sup>1</sup> Das MIKA erhebt die Gebühren gemäss der Verordnung über die Gebühren zum Ausländer- und Integrationsgesetz (Gebührenverordnung AIG, GebV-AIG) vom 24. Oktober 2007[^4]. \*
 
 <sup>2</sup> Das MIKA kann in begründeten Fällen, insbesondere bei Bedürftigkeit der Ausländerin oder des Ausländers, bei Rückzug des Gesuchs, oder bei Gesuchen von öffentlichen oder gemeinnützigen Institutionen, die Gebühren teilweise oder ganz erlassen. \*
 
@@ -103,7 +119,7 @@ beschliesst:
 
 ###### § 12 Kantonale Gebühren
 
-<sup>1</sup> Für Verfügungen und Dienstleistungen gemäss Art. 8 GebV-AuG gilt die Höchstgebühr des Bundes.
+<sup>1</sup> Für Verfügungen und Dienstleistungen gemäss Art. 8 GebV-AIG gilt die Höchstgebühr des Bundes. \*
 
 <sup>2</sup> Die Gebühr für ablehnende Verfügungen richtet sich nach dem Aufwand, wobei die Höchstgebühr derjenigen von Absatz 1 entspricht. Vorbehalten bleibt für
 
@@ -112,7 +128,7 @@ beschliesst:
 
 <sup>3</sup> Erhoben werden ausserdem für
 
-- a) den Widerruf der Bewilligung, die ordentliche Wegweisung und die administrative Sanktion gemäss Art. 122 AuG eine Höchstgebühr von Fr. 600.–,
+- a) \* den Widerruf der Bewilligung, die ordentliche Wegweisung und die administrative Sanktion gemäss Art. 122 AIG eine Höchstgebühr von Fr. 600.–,
 - b) \* die Verwarnung eine Höchstgebühr von Fr. 400.–,
 - c) die Verlängerung der Ausreisefrist die für die Aufenthaltsbewilligung vorgesehene Gebühr,
 - d) Bestätigungen und Verpflichtungserklärungen Fr. 40.–.
@@ -125,7 +141,7 @@ beschliesst:
 
 - a) eine Jahresaufenthaltsbewilligung Fr. 500.–,
 - b) eine Kurzaufenthaltsbewilligung Fr. 250.–,
-- c) eine Bewilligung, bei der von den Zulassungsvoraussetzungen gemäss AuG abgewichen werden kann, Fr. 250.–,
+- c) \* eine Bewilligung, bei der von den Zulassungsvoraussetzungen gemäss AIG abgewichen werden kann, Fr. 250.–,
 - d) eine unbefristete Grenzgängerbewilligung Fr. 500.–,
 - e) eine befristete Grenzgängerbewilligung Fr. 250.–,
 - f) eine Bewilligung des Wechsels der Stelle oder des Wechsels von der unselbständigen zur selbständigen Erwerbstätigkeit bis Fr. 250.–.
@@ -142,7 +158,7 @@ beschliesst:
 
 ###### § 16 Übergangsbestimmung
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Verfahren richten sich nach den Bestimmungen dieser Verordnung, soweit Art. 126 AuG keine abweichende Regelung vorsieht.
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Verfahren richten sich nach den Bestimmungen dieser Verordnung, soweit Art. 126 AIG keine abweichende Regelung vorsieht. \*
 
 ###### § 17 Publikation und Inkrafttreten
 
@@ -192,13 +208,29 @@ Dr. Grünenfelder
 | 11.05.2011 | 01.08.2011 | § 11 Abs. 2 | geändert | 2011/3-28 |
 | 11.05.2011 | 01.08.2011 | § 11 Abs. 3 | geändert | 2011/3-28 |
 | 11.05.2011 | 01.08.2011 | § 15 Abs. 2 | geändert | 2011/3-28 |
+| 24.06.2020 | 01.01.2021 | Erlasstitel | geändert | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | Ingress | geändert | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 6 | Titel geändert | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 6 Abs. 1 | geändert | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 6 Abs. 2 | geändert | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 6 Abs. 3 | eingefügt | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 6 Abs. 4 | eingefügt | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 6 Abs. 5 | eingefügt | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 6 Abs. 6 | eingefügt | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 11 Abs. 1 | geändert | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 12 Abs. 1 | geändert | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 12 Abs. 3, lit. a) | geändert | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 13 Abs. 1, lit. c) | geändert | 2020/14-03 |
+| 24.06.2020 | 01.01.2021 | § 16 Abs. 1 | geändert | 2020/14-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 488 |
+| Erlasstitel | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 | Ingress | 11.03.2009 | 01.05.2009 | geändert | 2009 S.89 |
+| Ingress | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 | § 3 | 11.05.2011 | 01.08.2011 | Titel geändert | 2011/3-28 |
 | § 3 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 4 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
@@ -209,20 +241,32 @@ Dr. Grünenfelder
 | § 5 Abs. 1, lit. f) | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 5 Abs. 1, lit. g) | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 5 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 6 | 24.06.2020 | 01.01.2021 | Titel geändert | 2020/14-03 |
+| § 6 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 | § 6 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 6 Abs. 2 | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
+| § 6 Abs. 3 | 24.06.2020 | 01.01.2021 | eingefügt | 2020/14-03 |
+| § 6 Abs. 4 | 24.06.2020 | 01.01.2021 | eingefügt | 2020/14-03 |
+| § 6 Abs. 5 | 24.06.2020 | 01.01.2021 | eingefügt | 2020/14-03 |
+| § 6 Abs. 6 | 24.06.2020 | 01.01.2021 | eingefügt | 2020/14-03 |
 | § 7 | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
 | § 8 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 9 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 11 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 11 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 | § 11 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 11 Abs. 3 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 12 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
+| § 12 Abs. 3, lit. a) | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 | § 12 Abs. 3, lit. b) | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
+| § 13 Abs. 1, lit. c) | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 | § 14 | 17.11.2010 | 24.01.2011 | aufgehoben | 2010/5-28 |
 | § 14 Abs. 1, lit. a) | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
 | § 14 Abs. 1, lit. b) | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
 | § 15 Abs. 1 | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
 | § 15 Abs. 2 | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
 | § 15 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 16 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 
 [^1]: SR 142.20
 [^2]: SAR 122.600
