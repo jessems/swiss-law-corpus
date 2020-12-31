@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.30"
 title: "Statut der Spitalverbunde des Kantons St.Gallen"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.30/versions/2334/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.30/versions/3050/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16694"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut<br>der Spitalverbunde des Kantons St.Gallen
 
 (SSV)
 
-vom 11.05.2006 (Stand 01.10.2017)
+vom 11.05.2006 (Stand 01.01.2021)
 
 Der Verwaltungsrat der Spitalverbunde des Kantons St.Gallen
 
@@ -50,9 +50,9 @@ als Statut:[^2]
 
 ###### Art. 4\* …
 
-###### Art. 4a\* Eigentümerstrategie und Grundvereinbarung
+###### Art. 4a\* Eigentümerstrategie\*
 
-<sup>1</sup> Das Handeln des Verwaltungsrates richtet sich an der Eigentümerstrategie und der Grundvereinbarung mit dem Kanton St.Gallen je Spitalverbund aus.
+<sup>1</sup> Das Handeln des Verwaltungsrates richtet sich an der Eigentümerstrategie des Kantons St.Gallen aus.\*
 
 ###### Art. 4b\* Informationsaustausch zwischen Gesundheitsdepartement und Spitalverbunden
 
@@ -71,15 +71,18 @@ als Statut:[^2]
 - a) der Verwaltungsrat, das Koordinationsorgan und die Finanzkontrolle für die Spitalverbunde gemeinsam;
 - b) die Geschäftsleitung je Spitalverbund.
 
-###### Art. 5a\* Ausschlüsse
+###### Art. 5a\* Aufgabenübertragung\*
 
-<sup>1</sup> Die Organe können zur Vorbereitung und Ausführung von Geschäften oder zur Überwachung und/oder die Entscheidung von Beschlüssen befristete oder ständige Ausschüsse einsetzen oder diese Aufgaben einzelnen Mitgliedern übertragen.
+<sup>1</sup> Die Organe können befristete oder ständige Ausschüsse einsetzen oder Aufgaben einzelnen Mitgliedern übertragen für:\*
 
-<sup>2</sup> Der Verwaltungsrat setzt insbesondere folgende ständige Ausschüsse ein:
+- a)\* die Vorbereitung von Geschäften sowie die Ausführung und Überwachung von Beschlüssen;
+- b)\* die Beschlussfassung zu Geschäften, soweit die Zuständigkeit nicht durch Gesetz oder diesen Erlass den Organen selber vorbehalten ist.
+
+<sup>2</sup> Der Verwaltungsrat kann insbesondere folgende ständige Ausschüsse einsetzen:\*
 
 - a) Finanzausschuss;
 - b) Personalausschuss;
-- c) Immobilienausschuss.
+- c)\* …
 
 <sup>3</sup> Sie sorgen für eine angemessene Berichterstattung der Ausschüsse zu Handen des jeweiligen Organs.
 
@@ -87,7 +90,7 @@ als Statut:[^2]
 
 <sup>1</sup> Der Verwaltungsrat wird unterstützt:
 
-- a)\* bei Bedarf durch den pflegerischen und den medizinischen Beirat sowie weitere Beiräte als unterstützende Gremien mit Beratungsfunktionen;
+- a)\* bei Bedarf durch einen pflegerischen und einen medizinischen Beirat sowie weitere Beiräte als unterstützende Gremien mit Beratungsfunktionen;
 - b) durch die Geschäftsstelle des Verwaltungsrates.
 
 ###### Art. 7 Finanzierung
@@ -191,39 +194,19 @@ als Statut:[^2]
 
 <sup>2</sup> Die Vertreterin oder der Vertreter des Gesundheitsdepartementes im Verwaltungsrat stellt zudem sicher, dass der Verwaltungsrat zeitgerecht über die für die Spitalverbunde relevanten Themen aus dem Gesundheitsdepartement informiert wird.
 
-###### Art. 15 Ausschüsse a) Finanzausschuss
+###### Art. 15\* …
 
-<sup>1</sup> Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Finanzausschuss und bestimmt dessen Vorsitz.\*
+###### Art. 15a\* …
 
-<sup>2</sup> Der Finanzausschuss prüft und stellt Antrag an den Verwaltungsrat zu:
+###### Art. 15b\* …
 
-- a)\* Budget einschliesslich Investitionen;
-- b) Rechnungslegung;
-- c) Gewinn- und Verlustverteilung.
-
-<sup>3</sup> Er macht Vorschläge zur Ausgestaltung des Rechnungswesens.
-
-<sup>4</sup> Der Verwaltungsrat kann ihm weitere Aufgaben zuweisen.
-
-###### Art. 15a\* b) Personalausschuss
-
-<sup>1</sup> Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Personalausschuss und bestimmt dessen Vorsitz.\*
-
-<sup>2</sup> Der Verwaltungsrat weist ihm die Aufgaben zu.
-
-###### Art. 15b\* c) Immobilienausschuss
-
-<sup>1</sup> Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Immobilienausschuss und bestimmt dessen Vorsitz.\*
-
-<sup>2</sup> Der Verwaltungsrat weist ihm die Aufgaben zu.
-
-###### Art. 15c\* d) gemeinsame Bestimmungen
+###### Art. 15c\* Ausschüsse\*
 
 <sup>1</sup> Der Verwaltungsrat regelt im Geschäftsreglement insbesondere:
 
 - a)\* die Zahl der Mitglieder und die Zusammensetzung der Ausschüsse;
 - b) den Beizug von Personen mit beratender Stimme und von externen Fachpersonen;
-- c) die Aufgaben, Kompetenzen und Verantwortlichkeiten sowie die Entschädigungen.
+- c)\* die Aufgaben, Kompetenzen und Verantwortlichkeiten.
 
 ###### Art. 16\* …
 
@@ -237,15 +220,24 @@ als Statut:[^2]
   -  der oder dem Vorsitzenden der Geschäftsleitung;
   -  der Stellvertreterin oder dem Stellvertreter der oder des Vorsitzenden der Geschäftsleitung;
 - b)\* der Vertretung der drei weiteren Spitalverbunde, bestehend aus den Vorsitzenden der Geschäftsleitungen;
-- c)\* der Leiterin oder dem Leiter der Geschäftsstelle des Verwaltungsrates, mit beratender Stimme.
+- c)\* der Leiterin oder dem Leiter der Geschäftsstelle des Verwaltungsrates, mit beratender Stimme;
+- d)\* folgenden ständigen Mitgliedern mit beratender Stimme:
+  -  der Finanzchefin oder dem Finanzchef des Spitalverbundes Kantonsspital St.Gallen;
+  -  der Personalleiterin oder dem Personalleiter des Spitalverbundes Kantonsspital St.Gallen;
+  -  der Leiterin oder dem Leiter der Unternehmensentwicklung des Spitalverbundes Kantonsspital St.Gallen;
+  -  der Leiterin oder dem Leiter der Unternehmenskommunikation des Spitalverbundes Kantonsspital St.Gallen.
 
 <sup>1<sup>bis</sup></sup> Der Verwaltungsrat bezeichnet die Vorsitzende oder den Vorsitzenden und die Stellvertreterin oder den Stellvertreter.\*
 
+<sup>1<sup>ter</sup></sup> Der Verwaltungsrat wählt auf Antrag des Koordinationsorgans die Finanzchefin oder den Finanzchef einer weiteren Geschäftsleitung der Spitalverbunde als ständiges beratendes Mitglied.\*
+
 <sup>2</sup> Die Vorsitzende oder der Vorsitzende kann bei Bedarf weitere Personen beiziehen.\*
+
+<sup>3</sup> Die Vertretungen der Spitalverbunde nach Abs. 1 Bst. a und b dieser Bestimmung können sich insbesondere bei Geschäften, die das Kerngeschäft betreffen, nach Rücksprache mit der oder dem Vorsitzenden durch weitere Personen aus den Spitalverbunden begleiten lassen. Die Begleitung erfolgt in der Regel durch Personen aus der Medizin oder der Pflege.\*
 
 ###### Art. 17a\* Zweck
 
-<sup>1</sup> Das Koordinationsorgan berät Geschäfte und fasst Beschlüsse von Relevanz für mehrere Spitalverbunde oder die Gruppe.\*
+<sup>1</sup> Das Koordinationsorgan berät Geschäfte und fasst Beschlüsse von Relevanz für mehrere Spitalverbunde oder die Gruppe nach Massgabe des Geschäftsreglements des Verwaltungsrates.\*
 
 <sup>2</sup> Es führt und koordiniert verbundübergreifende Geschäfte für mehrere Spitalverbunde oder die Gruppe, soweit diese nicht durch Gesetz und Statut dem Verwaltungsrat vorbehalten sind. Es kann dem Verwaltungsrat Anträge stellen.\*
 
@@ -265,7 +257,7 @@ als Statut:[^2]
 
 <sup>3</sup> …\*
 
-<sup>4</sup> Der Verwaltungsrat weist dem Koordinationsorgan im Geschäftsreglement weitere Aufgaben zu und legt in einem Funktionendiagramm die Detailkompetenzen fest.\*
+<sup>4</sup> Der Verwaltungsrat weist dem Koordinationsorgan im Geschäftsreglement weitere Aufgaben zu und legt darin und in den Organisationsreglementen der Spitalverbunde die Detailkompetenzen fest.\*
 
 ###### Art. 18b\* Sitzungsordnung a) Einberufung
 
@@ -288,18 +280,20 @@ als Statut:[^2]
 
 ###### Art. 18d\* c) Beschlussfassung
 
-<sup>1</sup> Beschlüsse werden, soweit möglich, im Konsens gefasst. Im Fall einer Abstimmung kommt ein Beschluss zustande, wenn alle Spitalverbunde zustimmen. Stimmenthaltung ist unzulässig.
+<sup>1</sup> Beschlüsse werden, soweit möglich, im Konsens gefasst. Im Fall einer Abstimmung kommt ein Beschluss zustande, wenn wenigstens vier Mitglieder nach Art. 17 Abs. 1 Bst. a und b dieses Erlasses zustimmen. Stimmenthaltung ist unzulässig.\*
 
-<sup>2</sup> Kommt ein Beschluss infolge Ablehnung durch lediglich einen einzigen Spitalverbund nicht zustande, können die drei zustimmenden Spitalverbunde gemeinsam das Geschäft dem Verwaltungsrat zur Beschlussfassung unterbreiten.
+<sup>2</sup> Kommt ein Beschluss durch Abstimmung zustande, kann das Mitglied, das den Beschluss abgelehnt hat, das Geschäft dem Verwaltungsrat bis zu dessen übernächsten ordentlichen Sitzung zur abschliessenden Beschlussfassung unterbreiten.\*
 
 ###### Art. 18e\* d) Teilnahme der Verwaltungsratspräsidentin oder des Verwaltungsratspräsidenten
 
 <sup>1</sup> Die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident nimmt an den Sitzungen des Koordinationsorgans teil:
 
 - a) aus eigenem Entschluss;
-- b) auf Beschluss des Verwaltungsrates.
+- b)\* auf Beschluss des Verwaltungsrates;
+- c)\* auf Einladung der oder des Vorsitzenden;
+- d)\* auf Ersuchen der oder des Vorsitzenden der Geschäftsleitung eines Spitalverbundes.
 
-<sup>2</sup> Sie oder er kann auf Ersuchen der oder des Vorsitzenden der Geschäftsleitung eines Spitalverbundes teilnehmen.
+<sup>2</sup> …\*
 
 <sup>3</sup> Sie oder er nimmt mit beratender Stimme teil.
 
@@ -344,7 +338,7 @@ als Statut:[^2]
 
 ###### Art. 20a\* Aufgaben
 
-<sup>1</sup> Die Geschäftsleitungen sind zuständig für die operative Führung eines Spitalverbundes, soweit diese Kompetenz nicht nach Gesetz, Statut oder Geschäftsreglement einem anderen Organ zusteht.
+<sup>1</sup> Die Geschäftsleitungen sind zuständig für die operative Führung eines Spitalverbundes, soweit diese Kompetenz nicht nach Gesetz, Statut, Geschäftsreglement oder Organisationsreglement einem anderen Organ zusteht.\*
 
 <sup>2</sup> In den Organisationsreglementen der Spitalverbunde wird festgehalten:
 
@@ -494,11 +488,20 @@ nGS 41-52
 | Art. 3, Abs. 3 | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 4 | aufgehoben | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 4a | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
+| Art. 4a | Artikeltitel geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 4a, Abs. 1 | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 4b | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 4b, Abs. 2 | aufgehoben | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 5a | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
+| Art. 5a | Artikeltitel geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 5a, Abs. 1 | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 5a, Abs. 1, a) | eingefügt | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 5a, Abs. 1, b) | eingefügt | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 5a, Abs. 2 | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 5a, Abs. 2, c) | aufgehoben | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 6 | geändert | 45–46 | 18.02.2010 | *keine Angabe* |
 | Art. 6, Abs. 1, a) | geändert | 2016-078 | 27.05.2016 | 01.06.2016 |
+| Art. 6, Abs. 1, a) | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 9, Abs. 2, a<sup>bis</sup>) | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 9, Abs. 2, a<sup>ter</sup>) | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 9, Abs. 2, c) | geändert | 2016-078 | 27.05.2016 | 01.06.2016 |
@@ -519,15 +522,20 @@ nGS 41-52
 | Art. 14, Abs. 2 | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 14, Abs. 3 | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 14a | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
+| Art. 15 | aufgehoben | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 15, Abs. 1 | geändert | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 15, Abs. 1 | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 15, Abs. 2, a) | geändert | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 15a | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
+| Art. 15a | aufgehoben | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 15a, Abs. 1 | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 15b | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
+| Art. 15b | aufgehoben | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 15b, Abs. 1 | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 15c | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
+| Art. 15c | Artikeltitel geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 15c, Abs. 1, a) | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
+| Art. 15c, Abs. 1, c) | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 16 | aufgehoben | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 17, Abs. 1, a) | geändert | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 17, Abs. 1, a) | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
@@ -536,10 +544,15 @@ nGS 41-52
 | Art. 17, Abs. 1, b) | geändert | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 17, Abs. 1, b) | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 17, Abs. 1, c) | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
+| Art. 17, Abs. 1, c) | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 17, Abs. 1, d) | eingefügt | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 17, Abs. 1<sup>bis</sup> | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
+| Art. 17, Abs. 1<sup>ter</sup> | eingefügt | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 17, Abs. 2 | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
+| Art. 17, Abs. 3 | eingefügt | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 17a | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 17a, Abs. 1 | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
+| Art. 17a, Abs. 1 | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 17a, Abs. 2 | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 17a, Abs. 4 | aufgehoben | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 18 | aufgehoben | 2016-078 | 27.05.2016 | 01.06.2016 |
@@ -549,10 +562,17 @@ nGS 41-52
 | Art. 18a, Abs. 2<sup>bis</sup> | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 18a, Abs. 3 | aufgehoben | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 18a, Abs. 4 | geändert | 2017-061 | 06.04.2017 | 01.10.2017 |
+| Art. 18a, Abs. 4 | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 18b | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 18c | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 18d | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
+| Art. 18d, Abs. 1 | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 18d, Abs. 2 | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 18e | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
+| Art. 18e, Abs. 1, b) | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 18e, Abs. 1, c) | eingefügt | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 18e, Abs. 1, d) | eingefügt | 2020-096 | 24.09.2020 | 01.01.2021 |
+| Art. 18e, Abs. 2 | aufgehoben | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 19 | aufgehoben | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Gliederungstitel 2.2.2<sup>bis</sup>. | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 19a | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
@@ -560,6 +580,7 @@ nGS 41-52
 | Art. 20 | Artikeltitel geändert | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 20, Abs. 1 | geändert | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 20a | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
+| Art. 20a, Abs. 1 | geändert | 2020-096 | 24.09.2020 | 01.01.2021 |
 | Art. 21, Abs. 2 | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 25, Abs. 1 | geändert | 2016-078 | 27.05.2016 | 01.06.2016 |
 | Art. 25, Abs. 2 | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
@@ -689,6 +710,33 @@ nGS 41-52
 | 06.04.2017 | 01.10.2017 | Art. 31, Abs. 2 | geändert | 2017-061 |
 | 06.04.2017 | 01.10.2017 | Art. 31, Abs. 3 | geändert | 2017-061 |
 | 06.04.2017 | 01.10.2017 | Art. 31, Abs. 5 | eingefügt | 2017-061 |
+| 24.09.2020 | 01.01.2021 | Art. 4a | Artikeltitel geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 4a, Abs. 1 | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 5a | Artikeltitel geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 5a, Abs. 1 | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 5a, Abs. 1, a) | eingefügt | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 5a, Abs. 1, b) | eingefügt | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 5a, Abs. 2 | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 5a, Abs. 2, c) | aufgehoben | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 6, Abs. 1, a) | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 15 | aufgehoben | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 15a | aufgehoben | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 15b | aufgehoben | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 15c | Artikeltitel geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 15c, Abs. 1, c) | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 17, Abs. 1, c) | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 17, Abs. 1, d) | eingefügt | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 17, Abs. 1<sup>ter</sup> | eingefügt | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 17, Abs. 3 | eingefügt | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 17a, Abs. 1 | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 18a, Abs. 4 | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 18d, Abs. 1 | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 18d, Abs. 2 | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 18e, Abs. 1, b) | geändert | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 18e, Abs. 1, c) | eingefügt | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 18e, Abs. 1, d) | eingefügt | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 18e, Abs. 2 | aufgehoben | 2020-096 |
+| 24.09.2020 | 01.01.2021 | Art. 20a, Abs. 1 | geändert | 2020-096 |
 
 [^1]: sGS 320.2.
 [^2]: Abgekürzt SSV. Von der Regierung genehmigt am 23. Mai 2006; in Vollzug ab 1. Januar 2006.
