@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2020"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2021"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/4876/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5015/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "lexwork"
 ---
 
 131.732
 
-Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2020\*
+Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2021\*
 
-Vom 01.09.2015 (Stand 01.01.2020)
+Vom 01.09.2015 (Stand 01.01.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -59,9 +59,19 @@ beschliesst:
 
 <sup>1</sup> Die Prozentanteile der einzelnen Städte betragen:
 
-- a)\* für Solothurn: 56.50 Prozent;
-- b)\* für Grenchen: 5.50 Prozent;
-- c)\* für Olten: 38.00 Prozent.
+- a)\* für Solothurn: 55.08 Prozent;
+- b)\* für Grenchen: 8.99 Prozent;
+- c)\* für Olten: 35.93 Prozent.
+
+###### § 5<sup>bis</sup>\* Arbeitsmarktlicher Lastenausgleich
+
+<sup>1</sup> Die minimale Abweichung vom Medianwert (mAM) für die Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors pro Einwohner pro Gemeinde beträgt 1.25.
+
+<sup>2</sup> Die maximale Abweichung vom Medianwert (maxAM) für die Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors pro Einwohner pro Gemeinde beträgt 3.00.
+
+<sup>3</sup> Die minimale Abweichung vom Medianwert (mAM) für die steuerpflichtigen Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit Sitz in der betreffenden Gemeinde pro Einwohner pro Gemeinde beträgt 1.25.
+
+<sup>4</sup> Die maximale Abweichung vom Medianwert (maxAM) für die steuerpflichtigen Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit Sitz in der betreffenden Gemeinde pro Einwohner pro Gemeinde beträgt 2.00.
 
 ###### § 6 Dotation der Mittel
 
@@ -71,7 +81,9 @@ beschliesst:
 - b) für die Fläche pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'000'000 Franken;
 - c) für die EL-Quote beim soziodemografischen Lastenausgleich: 4'500'000 Franken;
 - d) für die Ausländerquote beim soziodemografischen Lastenausgleich: 4'500'000 Franken;
-- e) für die Zentrumslastenabgeltung: 1'000'000 Franken.
+- e)\* für die Zentrumslastenabgeltung: 1'150'000 Franken;
+- f)\* für eine überdurchschnittliche Anzahl an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors pro Einwohner beim arbeitsmarktlichen Lastenausgleich: 16’965’000 Franken;
+- g)\* für eine überdurchschnittliche Anzahl an Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit Sitz in der betreffenden Gemeinde pro Einwohner beim arbeitsmarktlichen Lastenausgleich: 1’885’000 Franken.
 
 # 2. …\*
 
@@ -131,6 +143,14 @@ GS 2015, 44
 | 03.09.2019 | 01.01.2020 | Titel 2. | aufgehoben | GS 2019, 29 |
 | 03.09.2019 | 01.01.2020 | § 7 | aufgehoben | GS 2019, 29 |
 | 03.09.2019 | 01.01.2020 | Titel 3. | geändert | GS 2019, 29 |
+| 08.09.2020 | 01.01.2021 | Erlasstitel | geändert | GS 2020, 51 |
+| 08.09.2020 | 01.01.2021 | § 5 Abs. 1, a) | geändert | GS 2020, 51 |
+| 08.09.2020 | 01.01.2021 | § 5 Abs. 1, b) | geändert | GS 2020, 51 |
+| 08.09.2020 | 01.01.2021 | § 5 Abs. 1, c) | geändert | GS 2020, 51 |
+| 08.09.2020 | 01.01.2021 | § 5<sup>bis</sup> | eingefügt | GS 2020, 51 |
+| 08.09.2020 | 01.01.2021 | § 6 Abs. 1, e) | geändert | GS 2020, 51 |
+| 08.09.2020 | 01.01.2021 | § 6 Abs. 1, f) | eingefügt | GS 2020, 51 |
+| 08.09.2020 | 01.01.2021 | § 6 Abs. 1, g) | eingefügt | GS 2020, 51 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -141,6 +161,7 @@ GS 2015, 44
 | Erlasstitel | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | Erlasstitel | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
 | Erlasstitel | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
+| Erlasstitel | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
 | § 1 Abs. 1 | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 2 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 2 Abs. 1 | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
@@ -152,13 +173,20 @@ GS 2015, 44
 | § 5 Abs. 1, a) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, a) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
 | § 5 Abs. 1, a) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
+| § 5 Abs. 1, a) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
 | § 5 Abs. 1, b) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, b) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
 | § 5 Abs. 1, b) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
+| § 5 Abs. 1, b) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
 | § 5 Abs. 1, c) | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 5 Abs. 1, c) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, c) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
 | § 5 Abs. 1, c) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
+| § 5 Abs. 1, c) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
+| § 5<sup>bis</sup> | 08.09.2020 | 01.01.2021 | eingefügt | GS 2020, 51 |
+| § 6 Abs. 1, e) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
+| § 6 Abs. 1, f) | 08.09.2020 | 01.01.2021 | eingefügt | GS 2020, 51 |
+| § 6 Abs. 1, g) | 08.09.2020 | 01.01.2021 | eingefügt | GS 2020, 51 |
 | Titel 2. | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 29 |
 | § 7 | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 29 |
 | Titel 3. | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
