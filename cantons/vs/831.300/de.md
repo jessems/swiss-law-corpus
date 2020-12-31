@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.300"
 title: "Reglement über die Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/831.300/versions/1417/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/831.300/versions/2893/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Ergänzungsleistungen zur AHV/IV
 
 (ELR)
 
-vom 09.12.1998 (Stand 01.01.2015)
+vom 09.12.1998 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -93,7 +93,7 @@ beschliesst:
 
 ###### Art. 12 Verpflichtungen der Gemeinden
 
-<sup>1</sup> Die Gemeindebehörde des Wohnsitzes hat kostenlos auf dem von der Kasse eigens dafür ausgehändigten Formular eine detaillierte Aufstellung der Liegenschaften des Gesuchstellers, seines Ehegatten und seiner an der AHV- oder IV-Rente beteiligten Kinder zu erstellen. Dasselbe gilt auch für jene Güter, auf die die obgenannten Personen verzichtet haben. Sie hat kostenlos den Verkehrswert von Liegenschaften, die in der EL-Berechnung angerechnet werden, festzusetzen.
+<sup>1</sup> Die Gemeindebehörde des Wohnsitzes hat kostenlos auf dem von der Kasse eigens dafür ausgehändigten Formular eine detaillierte Aufstellung der Liegenschaften des Gesuchstellers, seines Ehegatten und seiner an der AHV- oder IV-Rente beteiligten Kinder zu erstellen. Dasselbe gilt auch für jene Güter, auf die die obgenannten Personen verzichtet haben. Sie hat kostenlos den Verkehrswert von Liegenschaften, die in der EL-Berechnung angerechnet werden, sowie solche, die bei der Ermittlung des Wertes des rückerstattungspflichtigen Nachlasses unter den Voraussetzungen des Artikels 16a ELG zu berücksichtigen sind,festzusetzen. \*
 
 <sup>2</sup> Die Gemeindebehörde bestätigt mit ihrer Unterschrift die Richtigkeit sämtlicher Auskünfte und anerkennt somit den Wohnsitz des Gesuchstellers in der Gemeinde.
 
@@ -196,6 +196,7 @@ CSW RO/AGS 1998 f 292 | d 320
 | 27.02.2008 | 01.01.2008 | Art. 22 | aufgehoben | BO/Abl. 15/2008 |
 | 27.02.2008 | 01.01.2008 | Art. 23 Abs. 2 | geändert | BO/Abl. 15/2008 |
 | 17.09.2014 | 01.01.2015 | Art. 9 | totalrevidiert | BO/Abl. 39/2014 |
+| 28.04.2021 | 01.01.2021 | Art. 12 Abs. 1 | geändert | RO/AGS 2021-059 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -214,6 +215,7 @@ CSW RO/AGS 1998 f 292 | d 320
 | Art. 8 Abs. 2 | 27.02.2008 | 01.01.2008 | geändert | BO/Abl. 15/2008 |
 | Art. 9 | 17.09.2014 | 01.01.2015 | totalrevidiert | BO/Abl. 39/2014 |
 | Art. 9 Abs. 1 | 27.02.2008 | 01.01.2008 | geändert | BO/Abl. 15/2008 |
+| Art. 12 Abs. 1 | 28.04.2021 | 01.01.2021 | geändert | RO/AGS 2021-059 |
 | Art. 15 Abs. 1 | 27.02.2008 | 01.01.2008 | geändert | BO/Abl. 15/2008 |
 | Art. 17 Abs. 1 | 27.02.2008 | 01.01.2008 | geändert | BO/Abl. 15/2008 |
 | Art. 17 Abs. 3 | 17.12.2003 | 01.01.2004 | eingefügt | BO/Abl. 52/2003 |
