@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.111"
 title: "Verordnung über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/5946/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1559"
 format: "pdf"
 ---
@@ -14,20 +14,20 @@ format: "pdf"
 Verordnung
 über die Geoinformation im Kanton Aargau (Kantonale
 Geoinformationsverordnung, KGeoIV)
-Vom 16. November 2011 (Stand 1. Januar 2020)
+Vom 16. November 2011 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 5, 7, 8 Abs. 3, 9 Abs. 3 und 4, 11 Abs. 2, 13, 16 Abs. 3,
-17, 19 Abs. 3, 20 Abs. 5, 21 Abs. 4, 23 und 30 Abs. 3 des Gesetzes über die Geoinformation im Kanton Aargau (Kantonales Geoinformationsgesetz, KGeoIG) vom
-24. Mai 2011 1) und auf die §§ 13 und 27 des Gesetzes über die Organisation des
-Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom
-26. März 1985 2), *
+17, 19 Abs. 3, 20 Abs. 5, 21 Abs. 4, 23 und 30 Abs. 3 des Gesetzes über die Geoinformation im Kanton Aargau (Kantonales Geoinformationsgesetz, KGeoIG) vom 24.
+Mai 2011 1) und auf die §§ 13 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März
+1985 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 Gegenstand
-1 Diese Verordnung regelt
+1
+Diese Verordnung regelt
 a)
 den Vollzug des Geoinformationsrechts des Bundes, mit Ausnahme der Entschädigung der Nachführungsgeometerinnen und Nachführungsgeometer,
 b)
@@ -41,7 +41,7 @@ SAR 740.100
 SAR 153.100
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2011/6-27
+2011/6-27
 
 1
 
@@ -50,7 +50,8 @@ AGS 2011/6-27
 2.1 Inhalt und Qualität
 § 2
 Geobasisdaten
-1 Anhang 1 bezeichnet die Geobasisdaten des kantonalen Rechts mit den folgenden
+1
+Anhang 1 bezeichnet die Geobasisdaten des kantonalen Rechts mit den folgenden
 Informationen:
 a)
 Angaben zu den Rechtsgrundlagen,
@@ -62,27 +63,33 @@ d)
 Zugangsberechtigungsstufen,
 e)
 Download-Dienst.
-2 Allen Geobasisdaten des kantonalen Rechts wird ein eindeutiger alphanumerischer
+2
+Allen Geobasisdaten des kantonalen Rechts wird ein eindeutiger alphanumerischer
 Identifikator zugeordnet. Der Identifikator wird im Anhang festgehalten.
 § 3
 Bezugssystem, Bezugsrahmen
-1 Der Lage- und Höhenbezug der Geobasisdaten des kantonalen Rechts richtet sich
+1
+Der Lage- und Höhenbezug der Geobasisdaten des kantonalen Rechts richtet sich
 nach den für die Geobasisdaten des Bundesrechts geltenden Vorschriften und technischen Normen.
-2 Die Verwendung eines anderen Bezugssystems oder Bezugsrahmens bedarf einer
+2
+Die Verwendung eines anderen Bezugssystems oder Bezugsrahmens bedarf einer
 ausdrücklichen Ermächtigung in einer Verordnung.
-3 Wer für Geobasisdaten räumliche Bezugssysteme im Sinne von Absatz 2 verwendet, muss die Transformation in die Bezugssysteme und Bezugsrahmen gemäss
-Absatz 1 gewährleisten.
+3
+Wer für Geobasisdaten räumliche Bezugssysteme im Sinne von Absatz 2 verwendet, muss die Transformation in die Bezugssysteme und Bezugsrahmen gemäss Absatz 1 gewährleisten.
 § 4
 Geodatenmodelle
-1 Den Geobasisdaten des kantonalen Rechts ist mindestens ein Geodatenmodell
-zugeordnet.
-2 Die zuständige Fachstelle bestimmt das Geodatenmodell. Sie legt darin die Struktur und den Detaillierungsgrad des Inhalts fest.
-3 Ein Geodatenmodell wird innerhalb des fachgesetzlichen Rahmens bestimmt durch
+1
+Den Geobasisdaten des kantonalen Rechts ist mindestens ein Geodatenmodell zugeordnet.
+2
+Die zuständige Fachstelle bestimmt das Geodatenmodell. Sie legt darin die Struktur und den Detaillierungsgrad des Inhalts fest.
+3
+Ein Geodatenmodell wird innerhalb des fachgesetzlichen Rahmens bestimmt durch
 a)
 die fachlichen Anforderungen,
 b)
 den Stand der Technik.
-4 Die allgemeine Beschreibungssprache für Geodatenmodelle entspricht der Norm
+4
+Die allgemeine Beschreibungssprache für Geodatenmodelle entspricht der Norm
 SN 612030 (Ausgabe 1998, Vermessung und Geoinformation – INTERLIS 1 Modellierungssprache und Datentransfermethode) oder der Norm SN 612031 (Ausgabe
 2006-05, Vermessung und Geoinformation – INTERLIS 2 Modellierungssprache
 und Datentransfermethode).
@@ -92,12 +99,14 @@ und Datentransfermethode).
 740.111
 § 5
 Darstellungsmodelle
-1 Die zuständige Fachstelle kann für die Geobasisdaten des kantonalen Rechts ein
+1
+Die zuständige Fachstelle kann für die Geobasisdaten des kantonalen Rechts ein
 oder mehrere Darstellungsmodelle vorgeben und beschreibt diese. Die Beschreibung
 legt insbesondere den Detaillierungsgrad, die Signaturen und die Legenden fest.
 § 6
 Nachführung
-1 Enthalten die fachgesetzlichen Vorschriften keine Bestimmungen über Zeitpunkt
+1
+Enthalten die fachgesetzlichen Vorschriften keine Bestimmungen über Zeitpunkt
 und Art der Nachführung der Geobasisdaten des kantonalen Rechts, gibt die zuständige Fachstelle ein Nachführungskonzept vor. Dieses berücksichtigt
 a)
 die fachlichen Anforderungen,
@@ -109,20 +118,26 @@ d)
 die Kosten der Nachführung.
 § 7
 Historisierung
-1 Geobasisdaten des kantonalen Rechts, die eigentümer- oder behördenverbindliche
+1
+Geobasisdaten des kantonalen Rechts, die eigentümer- oder behördenverbindliche
 Beschlüsse abbilden, werden so historisiert, dass jeder Rechtszustand mit hinreichender Sicherheit und vertretbarem Aufwand innert nützlicher Frist rekonstruiert
 werden kann.
-2 Die Methode der Historisierung wird dokumentiert.
+2
+Die Methode der Historisierung wird dokumentiert.
 § 8
 Archivierung
-1 Das Staatsarchiv erarbeitet zusammen mit den Fachstellen ein Archivierungskonzept für die Geobasisdaten des kantonalen Rechts.
+1
+Das Staatsarchiv erarbeitet zusammen mit den Fachstellen ein Archivierungskonzept für die Geobasisdaten des kantonalen Rechts.
 § 9
 Geometadaten
-1 Alle Geobasisdaten des kantonalen Rechts werden durch Geometadaten beschrieben.
-2 Für die Geometadaten gilt die Norm SN 612050 (Ausgabe 2005-05, Vermessung
+1
+Alle Geobasisdaten des kantonalen Rechts werden durch Geometadaten beschrieben.
+2
+Für die Geometadaten gilt die Norm SN 612050 (Ausgabe 2005-05, Vermessung
 und Geoinformation – GM03-Metadatenmodell – Schweizer Metadatenmodell für
 Geodaten).
-3 Geometadaten werden zusammen mit den Geobasisdaten, die sie beschreiben,
+3
+Geometadaten werden zusammen mit den Geobasisdaten, die sie beschreiben,
 a)
 öffentlich zugänglich gemacht,
 b)
@@ -131,20 +146,22 @@ nachgeführt und archiviert.
 3
 
 740.111
-
 2.2 Zugang
 § 10
 Grundsatz
-1 Zugang zu den Geobasisdaten des kantonalen Rechts wird gewährt, wenn
+1
+Zugang zu den Geobasisdaten des kantonalen Rechts wird gewährt, wenn
 a)
 dies auf Grund der Zugangsberechtigungsstufe zulässig ist und
 b)
 diese Verordnung im Einzelfall keine Ausnahme vorsieht.
-2 Der Zugang zu den übrigen Geodaten richtet sich nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
+2
+Der Zugang zu den übrigen Geodaten richtet sich nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
 24. Oktober 2006 1).
 § 11
 Zugangsberechtigungsstufen
-1 Die Geobasisdaten des kantonalen Rechts werden folgenden Zugangsberechtigungsstufen zugewiesen:
+1
+Die Geobasisdaten des kantonalen Rechts werden folgenden Zugangsberechtigungsstufen zugewiesen:
 a)
 öffentlich zugängliche Geobasisdaten: Zugangsberechtigungsstufe A,
 b)
@@ -154,13 +171,16 @@ c)
 nicht öffentlich zugängliche Geobasisdaten: Zugangsberechtigungsstufe C.
 § 12
 Zugangsberechtigungsstufe A
-1 Zu Geobasisdaten der Zugangsberechtigungsstufe A wird grundsätzlich Zugang
+1
+Zu Geobasisdaten der Zugangsberechtigungsstufe A wird grundsätzlich Zugang
 gewährt.
-2 Der Zugang wird im Einzelfall oder generell für Teile des Datensatzes eingeschränkt, aufgeschoben oder verweigert, wenn
+2
+Der Zugang wird im Einzelfall oder generell für Teile des Datensatzes einge schränkt, aufgeschoben oder verweigert, wenn
 a)
 die zielkonforme Durchführung konkreter behördlicher Massnahmen beeinträchtigt würde,
 b)
-die innere oder äussere Sicherheit der Schweiz, des Kantons oder einer Gemeinde gefährdet werden kann,
+die innere oder äussere Sicherheit der Schweiz, des Kantons oder einer
+Gemeinde gefährdet werden kann,
 c)
 aussenpolitische Interessen oder die internationalen Beziehungen der Schweiz
 oder eines Kantons beeinträchtigt werden können,
@@ -173,7 +193,10 @@ f)
 Berufs-, Geschäfts- oder Fabrikationsgeheimnisse offenbart werden können,
 g)
 spezialgesetzliche Geheimhaltungspflichten verletzt werden können.
-
+§ 13
+Zugangsberechtigungsstufe B
+1
+Zu Geobasisdaten der Zugangsberechtigungsstufe B wird grundsätzlich kein Zugang gewährt.
 1)
 
 4
@@ -181,10 +204,9 @@ spezialgesetzliche Geheimhaltungspflichten verletzt werden können.
 SAR 150.700
 
 740.111
-§ 13
-Zugangsberechtigungsstufe B
-1 Zu Geobasisdaten der Zugangsberechtigungsstufe B wird grundsätzlich kein Zugang gewährt.
-2 Der Zugang wird im Einzelfall oder generell ganz oder für Teile des Datensatzes
+2
+
+Der Zugang wird im Einzelfall oder generell ganz oder für Teile des Datensatzes
 gewährt, wenn
 a)
 er den Geheimhaltungsinteressen nicht widerspricht, oder
@@ -192,19 +214,21 @@ b)
 die Geheimhaltungsinteressen durch rechtliche, organisatorische oder technische Massnahmen gewahrt werden können.
 § 14
 Zugangsberechtigungsstufe C
-1 Zu Geobasisdaten der Zugangsberechtigungsstufe C wird kein Zugang gewährt.
-2 Vorbehalten bleibt der Austausch unter berechtigten Behörden.
+1
+Zu Geobasisdaten der Zugangsberechtigungsstufe C wird kein Zugang gewährt.
+2
+Vorbehalten bleibt der Austausch unter berechtigten Behörden.
 § 15
 Verfahren
-1 Der Zugang zu den Geobasisdaten des kantonalen Rechts kann durch ein technisches Verfahren gewährt werden, wenn
+1
+Der Zugang zu den Geobasisdaten des kantonalen Rechts kann durch ein technisches Verfahren gewährt werden, wenn
 a)
 es sich um Geobasisdaten der Zugangsberechtigungsstufe A handelt, und
 b)
-bei Personendaten zudem die automatische Abfrage durch technische oder
-organisatorische Massnahmen verhindert wird.
-2 Für Geobasisdaten der Zugangsberechtigungsstufe B kann der Zugang in gleicher
-Weise gewährt werden, wenn zusätzlich die Voraussetzungen gemäss § 13 Abs. 2
-erfüllt sind.
+bei Personendaten zudem die automatische Abfrage durch technische oder organisatorische Massnahmen verhindert wird.
+2
+Für Geobasisdaten der Zugangsberechtigungsstufe B kann der Zugang in gleicher
+Weise gewährt werden, wenn zusätzlich die Voraussetzungen gemäss § 13 Abs. 2 erfüllt sind.
 3
 Im Übrigen finden die §§ 35 ff. IDAG auf das Verfahren betreffend Zugang zu
 Geobasisdaten des kantonalen Rechts Anwendung.
@@ -212,8 +236,8 @@ Geobasisdaten des kantonalen Rechts Anwendung.
 2.3 Nutzung
 § 16
 Einwilligung
-1 Die Einwilligung zur Nutzung von Geobasisdaten des kantonalen Rechts wird
-erteilt, wenn
+1
+Die Einwilligung zur Nutzung von Geobasisdaten des kantonalen Rechts wird erteilt, wenn
 a)
 der Zugang gemäss § 10 gewährt werden kann,
 b)
@@ -224,46 +248,54 @@ d)
 die Gebühr durch Entscheid oder Vertrag festgelegt oder vorab bezogen wird,
 e)
 Daten der Zugangsberechtigungsstufe B auch jenen Dritten zugänglich gemacht werden dürfen, an welche die Weitergabe vorgesehen ist.
-2 Unter den gleichen Voraussetzungen kann die Einwilligung für die Nutzung der
-übrigen Geodaten gewährt werden.
-3 Die Einwilligung zur Nutzung kann befristet werden, wenn der Verlust der Aktualität der Daten zu einer Gefährdung führen kann.
+2
+Unter den gleichen Voraussetzungen kann die Einwilligung für die Nutzung der übrigen Geodaten gewährt werden.
+3
+Die Einwilligung zur Nutzung kann befristet werden, wenn der Verlust der Aktualität der Daten zu einer Gefährdung führen kann.
+4
+Die Einwilligung kann hinsichtlich Zweck, Intensität oder Dauer der Nutzung beschränkt werden, wenn die Höhe der Gebühr von diesen Faktoren abhängt.
 
 5
 
 740.111
-4 Die Einwilligung kann hinsichtlich Zweck, Intensität oder Dauer der Nutzung be-
+5
 
-schränkt werden, wenn die Höhe der Gebühr von diesen Faktoren abhängt.
-5 Die zuständige Fachstelle kann für bestimmte Geodaten die Nutzung ohne Einwilligung generell zulassen.
+Die zuständige Fachstelle kann für bestimmte Geodaten die Nutzung ohne Einwilligung generell zulassen.
 § 17
 Verfahren
-1 Die Einwilligung zur Nutzung von Geobasisdaten des kantonalen Rechts und von
-übrigen Geodaten kann durch ein technisches Verfahren, durch öffentlichrechtlichen Vertrag oder durch Entscheid gewährt werden.
-2 Die Verweigerung der Einwilligung erfolgt mit Entscheid. Wird der Vertragsabschluss oder die Einwilligung mittels organisatorischer oder technischer Zugangskontrollen verweigert, kann die betroffene Person einen Entscheid verlangen.
-3 Werden Geobasisdaten widerrechtlich genutzt, wird das Verfahren zur Erteilung
+1
+Die Einwilligung zur Nutzung von Geobasisdaten des kantonalen Rechts und von
+übrigen Geodaten kann durch ein technisches Verfahren, durch öffentlich-rechtlichen Vertrag oder durch Entscheid gewährt werden.
+2
+Die Verweigerung der Einwilligung erfolgt mit Entscheid. Wird der Vertragsabschluss oder die Einwilligung mittels organisatorischer oder technischer Zugangskontrollen verweigert, kann die betroffene Person einen Entscheid verlangen.
+3
+Werden Geobasisdaten widerrechtlich genutzt, wird das Verfahren zur Erteilung
 der Einwilligung nachträglich von Amtes wegen durchgeführt.
 § 18
 Pflichten der Nutzerinnen und Nutzer
-1 Nutzerinnen und Nutzer der Geobasisdaten des kantonalen Rechts und der übrigen
+1
+Nutzerinnen und Nutzer der Geobasisdaten des kantonalen Rechts und der übrigen
 Geobasisdaten
 a)
 sind für die Einhaltung der Vorschriften über den Datenschutz verantwortlich,
 b)
 dürfen Daten nur mit Angabe der Quelle wiedergeben.
-2 Werden Geobasisdaten des kantonalen Rechts und übrige Geodaten weitergegeben, gelten die Pflichten der Nutzerinnen und Nutzer auch für die empfangenden
+2
+Werden Geobasisdaten des kantonalen Rechts und übrige Geodaten weitergegeben, gelten die Pflichten der Nutzerinnen und Nutzer auch für die empfangenden
 Dritten. Ausgenommen ist die Gebührenpflicht.
 
 2.4 Geodienste
 § 19
 Grundversorgung
-1 Die Geobasisdaten werden durch folgende Geodienste zugänglich und nutzbar
-gemacht:
+1
+Die Geobasisdaten werden durch folgende Geodienste zugänglich und nutzbar gemacht:
 a)
 durch Darstellungsdienste: alle Geobasisdaten der Zugangsberechtigungsstufe
 A,
 b)
 durch Download-Dienste: die im Anhang 1 entsprechend bezeichneten Geobasisdaten.
-2 Die Geodienste entsprechen mindestens dem Standard eCH-0056 Anwendungsprofil Geodienste (Stand 15. Dezember 2006).
+2
+Die Geodienste entsprechen mindestens dem Standard eCH-0056 Anwendungsprofil Geodienste (Stand 15. Dezember 2006).
 
 6
 
@@ -271,15 +303,17 @@ durch Download-Dienste: die im Anhang 1 entsprechend bezeichneten Geobasisdaten.
 2.5 Datenaustausch unter Behörden
 § 20
 Art und Weise
-1 Für den erleichterten Austausch der Geobasisdaten des kantonalen Rechts und der
-übrigen Geodaten unter Behörden gelten die Art. 37–42a der Verordnung über
-Geoinformation (Geoinformationsverordnung, GeoIV) vom 21. Mai 2008 1) sinngemäss.
-2 Gegenüber Behörden anderer Kantone kommt der erleichterte Austausch zur Anwendung, soweit diese Gegenrecht gewähren.
+1
+Für den erleichterten Austausch der Geobasisdaten des kantonalen Rechts und der
+übrigen Geodaten unter Behörden gelten die Art. 37–42a der Verordnung über Geoinformation (Geoinformationsverordnung, GeoIV) vom 21. Mai 2008 1) sinngemäss.
+2
+Gegenüber Behörden anderer Kantone kommt der erleichterte Austausch zur Anwendung, soweit diese Gegenrecht gewähren.
 
 2.6 Organisation
 § 21
 AGIS-Organe
-1 Organe des Aargauischen Geografischen Informationssystems (AGIS) sind
+1
+Organe des Aargauischen Geografischen Informationssystems (AGIS) sind
 a)
 die Fachstellen gemäss § 11 KGeoIG,
 b) * das AGIS-Servicecenter,
@@ -287,10 +321,12 @@ c) * die AGIS-Konferenz,
 d) * das AGIS-Board.
 § 22
 Fachstellen
-1 Die zuständigen Fachstellen werden im Anhang 1 bezeichnet.
+1
+Die zuständigen Fachstellen werden im Anhang 1 bezeichnet.
 § 23
 AGIS-Servicecenter *
-1 Das AGIS-Servicecenter ist als Organisationseinheit des Departements Finanzen
+1
+Das AGIS-Servicecenter ist als Organisationseinheit des Departements Finanzen
 und Ressourcen zuständig für den Aufbau, Unterhalt und Betrieb der zentralen
 Dienstleistungen des AGIS, namentlich *
 a)
@@ -307,9 +343,11 @@ f)
 des Schulungsangebots.
 § 24
 AGIS-Konferenz *
-1 Die AGIS-Konferenz besteht aus Vertretungen der gemäss den Anhängen 1 und 2
+1
+Die AGIS-Konferenz besteht aus Vertretungen der gemäss den Anhängen 1 und 2
 zuständigen Fachstellen und des AGIS-Servicecenters. *
-
+1bis
+Die Kantonsgeometerin beziehungsweise der Kantonsgeometer leitet die AGISKonferenz. *
 1)
 
 SR 510.620
@@ -317,21 +355,24 @@ SR 510.620
 7
 
 740.111
-1bis Die Kantonsgeometerin beziehungsweise der Kantonsgeometer leitet die AGIS-
+2
 
-Konferenz. *
-2 Die AGIS-Konferenz dient der Koordination und dem Informationsaustausch. Sie
+Die AGIS-Konferenz dient der Koordination und dem Informationsaustausch. Sie
 unterbreitet dem AGIS-Board Vorschläge sowie Anträge und erfüllt dessen Aufträge. *
-3…*
+3
+…*
 § 25
 AGIS-Board *
-1 Das AGIS-Board besteht aus je einer Vertretung jedes Departements und der
+1
+Das AGIS-Board besteht aus je einer Vertretung jedes Departements und der
 Staatskanzlei. *
-1bis Die Leitung des AGIS-Boards mit Stichentscheidbefugnis obliegt einer Generalsekretärin beziehungsweise einem Generalsekretär. Die Kantonsgeometerin beziehungsweise der Kantonsgeometer sowie die Leiterin beziehungsweise der Leiter der
+1bis
+Die Leitung des AGIS-Boards mit Stichentscheidbefugnis obliegt einer Generalsekretärin beziehungsweise einem Generalsekretär. Die Kantonsgeometerin beziehungsweise der Kantonsgeometer sowie die Leiterin beziehungsweise der Leiter der
 Sektion, der das AGIS-Servicecenter unterstellt ist, nehmen von Amtes wegen Einsitz. *
-1ter Die Generalsekretärenkonferenz (GSK) wählt die Leitung sowie, auf deren jeweiligen Vorschlag, die Vertretungen der zwei anderen Departemente und der
-Staatskanzlei auf eine Amtsperiode von vier Jahren. Eine Wiederwahl ist zulässig. *
-2 Das AGIS-Board ist insbesondere zuständig für *
+1ter
+Die Generalsekretärenkonferenz (GSK) wählt die Leitung sowie, auf deren jeweiligen Vorschlag, die Vertretungen der zwei anderen Departemente und der Staatskanzlei auf eine Amtsperiode von vier Jahren. Eine Wiederwahl ist zulässig. *
+2
+Das AGIS-Board ist insbesondere zuständig für *
 a)
 die Genehmigung der Geodatenmodelle,
 b)
@@ -344,8 +385,10 @@ e) * den Beschluss der departementsübergreifenden Beschaffung von Geodaten,
 wie Orthofotos und LiDAR-Daten.
 f) * …
 § 25a * Controlling und Reporting
-1 Das AGIS-Board erstattet der GSK den Jahresbericht zur Genehmigung.
-2 Der Bericht beinhaltet
+1
+Das AGIS-Board erstattet der GSK den Jahresbericht zur Genehmigung.
+2
+Der Bericht beinhaltet
 a)
 eine rollende Vierjahresplanung zur Weiterentwicklung der AGIS-Projekte
 und -Services inklusive Angabe der finanziellen und personellen Ressourcen,
@@ -357,110 +400,140 @@ d)
 den Bestand und die Änderungen der Datensätze sowie Angaben zur Nutzung
 und Nachführung.
 
-8
-
-740.111
 3. Vollzug des Bundesrechts
 § 26
 Zuständige Stelle
-1 Anhang 2 bezeichnet die zuständige Stelle für die Geobasisdaten des Bundesrechts.
+1
+Anhang 2 bezeichnet die zuständige Stelle für die Geobasisdaten des Bundesrechts.
+
+8
+
+740.111
 § 27
 Geodienste
-1 Die Zugänglichmachung der Geobasisdaten mittels Geodienst erfolgt durch das
+1
+Die Zugänglichmachung der Geobasisdaten mittels Geodienst erfolgt durch das
 AGIS-Servicecenter. *
 § 28
 Archivierung
 1
 Das Staatsarchiv ist zuständig für die Archivierung der Geobasisdaten des Bundesrechts.
-2 Es erstellt die Archivierungskonzepte in Zusammenarbeit mit den Fachstellen.
+2
+Es erstellt die Archivierungskonzepte in Zusammenarbeit mit den Fachstellen.
 § 29
 Meldung von Luftaufnahmen
-1 Das AGIS-Servicecenter koordiniert die Flüge für Luftaufnahmen des Kantons und
+1
+Das AGIS-Servicecenter koordiniert die Flüge für Luftaufnahmen des Kantons und
 der Gemeinden und meldet diese dem Bundesamt für Landestopografie. *
 
 3bis. Kataster der öffentlich-rechtlichen
 Eigentumsbeschränkungen *
 § 29a * Für den Kataster verantwortliche Stelle
-1 Das Vermessungsamt ist die für den Kataster verantwortliche Stelle.
-2 Das Vermessungsamt erlässt unter Beizug des AGIS-Servicecenters und der zuständigen Fachstellen des Kantons verbindliche technische und organisatorische
-Weisungen für den Betrieb des Katasters.
+1
+Das Vermessungsamt ist die für den Kataster verantwortliche Stelle.
+2
+Das Vermessungsamt erlässt unter Beizug des AGIS-Servicecenters und der zuständigen Fachstellen des Kantons verbindliche technische und organisatorische Weisungen für den Betrieb des Katasters.
 § 29b * Kataster-Infrastruktur
-1 Das AGIS-Servicecenter stellt die Kataster-Infrastruktur bereit, gewährleistet die
+1
+Das AGIS-Servicecenter stellt die Kataster-Infrastruktur bereit, gewährleistet die
 Verfügbarkeit der Daten und macht den Kataster zugänglich.
 § 29c * Informationstiefe
-1 Die zuständigen Fachstellen des Kantons legen unter Beizug des Vermessungsamts
+1
+Die zuständigen Fachstellen des Kantons legen unter Beizug des Vermessungsamts
 die Informationstiefe des Inhalts des Katasters fest und ergänzen die gemäss den
 §§ 4 und 5 vorgegebenen Daten- und Darstellungsmodelle bezüglich der Katasteranforderungen.
+§ 29d * Aufnahmeverfahren
+1
+Das Vermessungsamt legt unter Beizug des AGIS-Servicecenters und der zuständigen Fachstellen des Kantons den Bearbeitungsablauf für die Aufnahme von Daten in
+den Kataster fest.
 
 9
 
 740.111
-§ 29d * Aufnahmeverfahren
-1 Das Vermessungsamt legt unter Beizug des AGIS-Servicecenters und der zuständigen Fachstellen des Kantons den Bearbeitungsablauf für die Aufnahme von Daten
-in den Kataster fest.
 § 29e * Nachführung
-1 Die zuständige Fachstelle hat umgehend nach Erlass einer öffentlich-rechtlichen
+1
+Die zuständige Fachstelle hat umgehend nach Erlass einer öffentlich-rechtlichen
 Eigentumsbeschränkung beim Vermessungsamt deren Eintrag in den Kataster zu
 veranlassen.
 § 29f * Auszüge und Beglaubigungen
-1 Auszüge aus dem Kataster werden mittels Darstellungsdienst zugänglich gemacht.
-2 Die Nachführungsgeometerinnen und Nachführungsgeometer sind in ihrem Nachführungskreis zuständig für die Erstellung und Abgabe beglaubigter Auszüge aus
+1
+Auszüge aus dem Kataster werden mittels Darstellungsdienst zugänglich gemacht.
+2
+Die Nachführungsgeometerinnen und Nachführungsgeometer sind in ihrem Nachführungskreis zuständig für die Erstellung und Abgabe beglaubigter Auszüge aus
 dem Kataster. Das Verfahren richtet sich nach § 39.
 
 4. Amtliche Vermessung
 4.1 Ergänzendes kantonales Vermessungsrecht
 § 30
 Grenzfeststellung
-1 Die Grenzen können bei einer Nachführung statt an Ort und Stelle gestützt auf
-Pläne oder andere geeignete Grundlagen festgestellt werden, wenn die betroffenen
+1
+Die Grenzen können bei einer Nachführung statt an Ort und Stelle gestützt auf Pläne oder andere geeignete Grundlagen festgestellt werden, wenn die betroffenen
 Grundeigentümerinnen und Grundeigentümer damit einverstanden sind.
 § 31
 Grenzen in öffentlichen Gewässern
-1 Als Grenze der nicht vermarkten und nicht durch Uferschutzbauten eingefassten
+1
+Als Grenze der nicht vermarkten und nicht durch Uferschutzbauten eingefassten
 öffentlichen Gewässer gilt die Uferlinie des mittleren Sommerwasserstands beziehungsweise die Vegetationsgrenze.
 § 32
 Neueintragung öffentlicher Gewässer
-1 Oberirdische öffentliche Gewässer sind als selbstständiges Grundstück auszuscheiden, wenn sie von gewisser Bedeutung sind und eine Breite aufweisen, die im Plan
+1
+Oberirdische öffentliche Gewässer sind als selbstständiges Grundstück auszuscheiden, wenn sie von gewisser Bedeutung sind und eine Breite aufweisen, die im Plan
 für das Grundbuch dargestellt werden kann.
-2 Vor Beginn der Aufnahme ist das Vermessungsamt anzufragen. Dieses entscheidet
+2
+Vor Beginn der Aufnahme ist das Vermessungsamt anzufragen. Dieses entscheidet
 gemeinsam mit der Abteilung Landschaft und Gewässer über die Ausscheidung als
 selbstständiges Grundstück.
-
-10
-
-740.111
-3 Für den Neueintrag eines unkorrigierten Gewässers als Grundstück im Grundbuch
-
+3
+Für den Neueintrag eines unkorrigierten Gewässers als Grundstück im Grundbuch
 und die Nachführung der Grenzen gilt das rechtskräftige Vermessungswerk als
 Rechtstitel.
 § 33
 Gemeindegrenzen
-1 Gemeindegrenzen werden bei einer Verlegung in der Regel auf Grundstücksgrenzen gelegt.
-2 Die betroffenen Gemeinden sind zur Mitwirkung verpflichtet.
-3 Können sich die betroffenen Gemeinden nicht auf den Grenzverlauf einigen, entscheidet der Regierungsrat auf Antrag einer Gemeinde.
+1
+Gemeindegrenzen werden bei einer Verlegung in der Regel auf Grundstücksgrenzen gelegt.
+10
+
+740.111
+2
+
+Die betroffenen Gemeinden sind zur Mitwirkung verpflichtet.
+Können sich die betroffenen Gemeinden nicht auf den Grenzverlauf einigen, entscheidet der Regierungsrat auf Antrag einer Gemeinde.
+3
+
 § 34
 Grenzzeichen
-1 Bei Liegenschaften sowie flächenmässig ausgeschiedenen selbstständigen und
-dauernden Rechten, auf denen Grenzzeichen durch landwirtschaftliche Nutzung
-dauernd gefährdet wären, entscheidet das Vermessungsamt über den Verzicht auf
-Grenzzeichen.
-2 Der Kanton und die Gemeinden sind Eigentümer der Grenzsteine ihrer Gebietsgrenzen. Sie tragen die Kosten für deren Beschaffung, Unterhalt und Ersatz.
+1
+Bei Liegenschaften sowie flächenmässig ausgeschiedenen selbstständigen und dauernden Rechten, auf denen Grenzzeichen durch landwirtschaftliche Nutzung dauernd
+gefährdet wären, entscheidet das Vermessungsamt über den Verzicht auf Grenzzeichen.
+2
+Der Kanton und die Gemeinden sind Eigentümer der Grenzsteine ihrer Gebietsgrenzen. Sie tragen die Kosten für deren Beschaffung, Unterhalt und Ersatz.
 § 35
 Archivierung und Historisierung der Auszüge
-1 Das Vermessungsamt erlässt in Zusammenarbeit mit dem Staatsarchiv Weisungen
+1
+Das Vermessungsamt erlässt in Zusammenarbeit mit dem Staatsarchiv Weisungen
 über Archivierung und Historisierung der Auszüge gemäss Art. 65–67 der Technischen Verordnung des VBS über die amtliche Vermessung (TVAV) vom 10. Juni
 1994 1).
 § 36
 Übersichtsplan
-1 Das Vermessungsamt führt den Übersichtsplan als Geobasisdaten des kantonalen
+1
+Das Vermessungsamt führt den Übersichtsplan als Geobasisdaten des kantonalen
 Rechts weiter.
 
 4.2 Öffentliche Auflage, Genehmigung
 § 37
 Öffentliche Auflage
-1 Die öffentliche Auflage gemäss Art. 28 der Verordnung über die amtliche Vermessung (VAV) vom 18. November 1992 2) erfolgt bei der Gemeinde.
-2 Sie wird durch einmalige Publikation im Amtsblatt bekannt gemacht. In der Publikation wird auf die Rechte der Betroffenen gemäss Absatz 5 und 6 hingewiesen.
-
+1
+Die öffentliche Auflage gemäss Art. 28 der Verordnung über die amtliche Vermessung (VAV) vom 18. November 1992 2) erfolgt bei der Gemeinde.
+2
+Sie wird durch einmalige Publikation im Amtsblatt bekannt gemacht. In der Publikation wird auf die Rechte der Betroffenen gemäss Absatz 5 und 6 hingewiesen.
+3
+Grundeigentümerinnen und Grundeigentümer, deren Adressen bekannt sind, werden zusätzlich mit normaler Post über die Auflage und die ihnen zustehenden
+Rechtsmittel informiert.
+4
+Die öffentliche Auflage erfolgt während 30 Tagen; die Frist beginnt mit der Publi kation im Amtsblatt zu laufen.
+5
+Betroffenen Grundeigentümerinnen und Grundeigentümern wird auf schriftliche
+Anfrage beim Vermessungsamt eine Ausschnittskopie aus dem Plan für das Grundbuch zugestellt.
 1)
 2)
 
@@ -470,28 +543,27 @@ SR 211.432.2
 11
 
 740.111
-3 Grundeigentümerinnen und Grundeigentümer, deren Adressen bekannt sind, wer-
+6
 
-den zusätzlich mit normaler Post über die Auflage und die ihnen zustehenden
-Rechtsmittel informiert.
-4 Die öffentliche Auflage erfolgt während 30 Tagen; die Frist beginnt mit der Publikation im Amtsblatt zu laufen.
-5 Betroffenen Grundeigentümerinnen und Grundeigentümern wird auf schriftliche
-Anfrage beim Vermessungsamt eine Ausschnittskopie aus dem Plan für das Grundbuch zugestellt.
-6 Einsprachen sind innert der Auflagefrist schriftlich und begründet an das Vermessungsamt zu richten.
+Einsprachen sind innert der Auflagefrist schriftlich und begründet an das Vermessungsamt zu richten.
 § 38
 Genehmigung
-1 Die Genehmigung wird im Amtsblatt bekannt gemacht.
+1
+Die Genehmigung wird im Amtsblatt bekannt gemacht.
 § 39
 Beglaubigung
-1 Die Beglaubigung in Papierform erfolgt dadurch, dass das Vermessungsamt, die
+1
+Die Beglaubigung in Papierform erfolgt dadurch, dass das Vermessungsamt, die
 Nachführungsgeometerin oder der Nachführungsgeometer auf dem Auszug den
 Stempel „Beglaubigt“, das Datum, den Amtsstempel und die eigenhändige Unterschrift anbringt.
-2 Die Beglaubigung in elektronischer Form erfolgt nach den Vorschriften des Bundesrechts.
+2
+Die Beglaubigung in elektronischer Form erfolgt nach den Vorschriften des Bundesrechts.
 
 4.3 Organisation
 § 40
 Departement
-1 Das Departement Volkswirtschaft und Inneres ist zuständig für
+1
+Das Departement Volkswirtschaft und Inneres ist zuständig für
 a)
 die öffentliche Auflage und die Erledigung der Einsprachen gemäss Art. 28
 VAV,
@@ -512,23 +584,26 @@ den Abschluss der Leistungsvereinbarungen mit den Nachführungsgeometerinnen und
 h)
 den Abschluss von Vereinbarungen mit Bahnunternehmungen im Sinne von
 Art. 46 Abs. 3 VAV.
+§ 41
+Vermessungsamt
+1
+Das Vermessungsamt ist dem Departement Volkswirtschaft und Inneres zugeteilt.
+Es wird von der Kantonsgeometerin oder vom Kantonsgeometer geleitet.
+2
+Es erfüllt die Aufgabe der kantonalen Vermessungsaufsicht unabhängig.
+3
+Es ist für alle Arbeiten und Entscheidungen in der amtlichen Vermessung zuständig, für die das Gesetz oder eine Verordnung nicht eine andere zuständige Behörde
+oder Stelle bezeichnet.
 
 12
 
 740.111
-§ 41
-Vermessungsamt
-1 Das Vermessungsamt ist dem Departement Volkswirtschaft und Inneres zugeteilt.
-Es wird von der Kantonsgeometerin oder vom Kantonsgeometer geleitet.
-2 Es erfüllt die Aufgabe der kantonalen Vermessungsaufsicht unabhängig.
-3 Es ist für alle Arbeiten und Entscheidungen in der amtlichen Vermessung zuständig, für die das Gesetz oder eine Verordnung nicht eine andere zuständige Behörde
-oder Stelle bezeichnet.
 § 42
 Nachführungsgeometerinnen und Nachführungsgeometer
-1 Die Nachführungsgeometerinnen und Nachführungsgeometer sind in ihrem Nachführungskreis zuständig für
+1
+Die Nachführungsgeometerinnen und Nachführungsgeometer sind in ihrem Nachführungskreis zuständig für
 a)
-die laufende Nachführung der amtlichen Vermessung, einschliesslich der
-Vermarkungs- und Vermessungsarbeiten,
+die laufende Nachführung der amtlichen Vermessung, einschliesslich der Vermarkungs- und Vermessungsarbeiten,
 b)
 die Nachführung und Verwaltung des originalen und massgeblichen Datenbestands gemäss Art. 43 Abs. 2 VAV,
 c)
@@ -544,41 +619,41 @@ das Ausstellen von Auszügen,
 h)
 die Beglaubigung von Auszügen,
 i) * die nachträgliche Beglaubigung,
-j) * die Nachführung des Waldgrenzenplans und die Erstellung von Plänen für
-Rodungsgesuche.
-2 Für die Arbeiten gemäss Absatz 1 lit. e – h bleibt das Vermessungsamt neben den
+j) * die Nachführung des Waldgrenzenplans und die Erstellung von Plänen für Rodungsgesuche.
+2
+Für die Arbeiten gemäss Absatz 1 lit. e – h bleibt das Vermessungsamt neben den
 Nachführungsgeometerinnen und Nachführungsgeometern zuständig.
-3 Für die Arbeiten als Nachführungsgeometerin beziehungsweise Nachführungsgeometer verwendet die vom Regierungsrat eingesetzte Person einen vom Vermessungsamt vorgegebenen öffentlichen Auftritt und vorgegebenes Briefpapier, die sich
-vom Erscheinungsbild des gewerblichen Auftritts unterscheiden.
+3
+Für die Arbeiten als Nachführungsgeometerin beziehungsweise Nachführungsgeometer verwendet die vom Regierungsrat eingesetzte Person einen vom Vermessungsamt vorgegebenen öffentlichen Auftritt und vorgegebenes Briefpapier, die sich vom
+Erscheinungsbild des gewerblichen Auftritts unterscheiden.
 § 43
 Vergabe der Nachführungskreise
-1 Die Vergabe der Nachführungskreise wird durch das Vermessungsamt jeweils
-mindestens ein Jahr vor Ablauf der Amtsdauer durch Publikation im Amtsblatt bekannt gemacht.
+1
+Die Vergabe der Nachführungskreise wird durch das Vermessungsamt jeweils mindestens ein Jahr vor Ablauf der Amtsdauer durch Publikation im Amtsblatt bekannt
+gemacht.
 2
-Mit der Bekanntmachung wird eine Frist von mindestens zwei Monaten zur Einreichung von Bewerbungen angesetzt und über den Ablauf des Vergabeverfahrens
-informiert.
-3 Das Vermessungsamt gibt den Inhalt der Bewerbungen vor.
-
-13
-
-740.111
-4 Der Zuschlag erfolgt nach folgenden Kriterien:
-
+Mit der Bekanntmachung wird eine Frist von mindestens zwei Monaten zur Einreichung von Bewerbungen angesetzt und über den Ablauf des Vergabeverfahrens informiert.
+3
+Das Vermessungsamt gibt den Inhalt der Bewerbungen vor.
+4
+Der Zuschlag erfolgt nach folgenden Kriterien:
 a)
+Qualifikation der Ingenieur-Geometerinnen beziehungsweise Ingenieur-Geometer: 50 %,
 b)
-
-Qualifikation der Ingenieur-Geometerinnen beziehungsweise IngenieurGeometer: 50 %,
 Unternehmenskonzept: 50 %.
-
 § 44
 Leistungsvereinbarung
-1 Die öffentlich-rechtliche Leistungsvereinbarung regelt mindestens
+1
+Die öffentlich-rechtliche Leistungsvereinbarung regelt mindestens
 a)
 die Bezeichnung der Person, welche die Funktion der Nachführungsgeometerin beziehungsweise des Nachführungsgeometers wahrnimmt,
 b)
 die Stellvertretung,
 c)
 die allfällige Stellvertretungsfunktion für einen anderen Nachführungskreis,
+13
+
+740.111
 d)
 den Leistungskatalog mit den Leistungsvorgaben,
 e)
@@ -591,34 +666,33 @@ h)
 das Controlling,
 i)
 die Sanktionen bei Schlecht- und Nichterfüllung.
-2 Das Departement Volkswirtschaft und Inneres schliesst die Leistungsvereinbarung
+2
+Das Departement Volkswirtschaft und Inneres schliesst die Leistungsvereinbarung
 namens des Kantons ab.
 § 45
 Meldewesen
-1 Die für die Bewilligung von Bauten, Strassenbauten und Infrastruktureinrichtungen
+1
+Die für die Bewilligung von Bauten, Strassenbauten und Infrastruktureinrichtungen
 zuständigen Stellen des Kantons und der Gemeinden melden der zuständigen Nachführungsgeometerin beziehungsweise dem zuständigen Nachführungsgeometer innert 10 Tagen
 a)
-die rechtskräftigen Bewilligungen von Vorhaben, die zu Veränderungen in
-einer oder mehreren Informationsebenen der amtlichen Vermessung führen
-und
+die rechtskräftigen Bewilligungen von Vorhaben, die zu Veränderungen in einer oder mehreren Informationsebenen der amtlichen Vermessung führen und
 b)
 die Abnahme solcher Vorhaben.
 
 4.4 Kosten
 § 46
 Ersterhebung
-1 Die Kosten der Ersterhebung sowie die Kosten der Vermessungen als Folge einer
-land- oder forstwirtschaftlichen Güterzusammenlegung werden nach Abzug der
-Beiträge des Bundes zu 70 % vom Kanton und zu 30 % von den Grundeigentümerinnen und Grundeigentümern getragen.
-2 Der Anteil der Grundeigentümerinnen und Grundeigentümer wird diesen je zur
+1
+Die Kosten der Ersterhebung sowie die Kosten der Vermessungen als Folge einer
+land- oder forstwirtschaftlichen Güterzusammenlegung werden nach Abzug der Beiträge des Bundes zu 70 % vom Kanton und zu 30 % von den Grundeigentümerinnen
+und Grundeigentümern getragen.
+2
+Der Anteil der Grundeigentümerinnen und Grundeigentümer wird diesen je zur
 Hälfte nach der Fläche und nach der Steuerschatzung der Liegenschaften beziehungsweise mangels einer solchen nach dem um 40 % reduzierten Versicherungswert der Aargauischen Gebäudeversicherung auferlegt.
-
-14
-
-740.111
 § 47
 Nachführung
-1 Der Kanton trägt die Kosten der Nachführung
+1
+Der Kanton trägt die Kosten der Nachführung
 a)
 der übergeordneten Fixpunkte (Lage- und Höhenfixpunkte der Kategorie 2)
 sowie der Fixpunkte der amtlichen Vermessung (Lage- und Höhenfixpunkte
@@ -633,49 +707,68 @@ e)
 der Gemeindepläne,
 f)
 der allgemeinen Auskunftserteilung,
+
+14
+
+740.111
 g)
-der vermessungstechnischen Arbeiten, die ausschliesslich die Vereinigung
-von Grundstücken ausserhalb des Baugebiets betreffen.
-2 Das ausführende Unternehmen trägt die Kosten der Nachführung, soweit es um
+
+der vermessungstechnischen Arbeiten, die ausschliesslich die Vereinigung von
+Grundstücken ausserhalb des Baugebiets betreffen.
+2
+Das ausführende Unternehmen trägt die Kosten der Nachführung, soweit es um
 Arbeiten im Zusammenhang mit Landumlegungen, Grenzbereinigungen sowie
 Strassen- und Gewässerkorrektionen geht.
-3 Die zum Zeitpunkt der Rechnungsstellung im Grundbuch eingetragenen Grundeigentümerinnen und Grundeigentümer tragen alle übrigen Nachführungskosten.
+3
+Die zum Zeitpunkt der Rechnungsstellung im Grundbuch eingetragenen Grundeigentümerinnen und Grundeigentümer tragen alle übrigen Nachführungskosten.
 § 48
 Vermarkung
-1 Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten der Vermarkung.
+1
+Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten der Vermarkung.
 § 49
 Kostenentscheid
-1 Die Nachführungsgeometerin beziehungsweise der Nachführungsgeometer entscheidet über die Kostenverteilung gemäss § 47 Abs. 2 und 3 sowie § 48.
-2 Gegen den Kostenentscheid der Nachführungsgeometerin beziehungsweise des
-Nachführungsgeometers kann innert 30 Tagen von der Zustellung beim Departement Volkswirtschaft und Inneres Beschwerde geführt werden.
+1
+Die Nachführungsgeometerin beziehungsweise der Nachführungsgeometer entscheidet über die Kostenverteilung gemäss § 47 Abs. 2 und 3 sowie § 48.
+2
+Gegen den Kostenentscheid der Nachführungsgeometerin beziehungsweise des
+Nachführungsgeometers kann innert 30 Tagen von der Zustellung beim Departement
+Volkswirtschaft und Inneres Beschwerde geführt werden.
 § 50
 Prozentsatz gemäss § 21 KGeoIG
-1 Der Satz der Abgabe gemäss § 21 Abs. 3 KGeoIG beträgt 5 %.
+1
+Der Satz der Abgabe gemäss § 21 Abs. 3 KGeoIG beträgt 5 %.
 
 5. Schluss- und Übergangsbestimmungen
 § 51
 Lagebezug
-1 Für die amtliche Vermessung gilt für das ganze Kantonsgebiet bis zum 31. Dezember 2015 das Lagebezugssystem CH1903 mit Lagebezugsrahmen LV03, ab dem
-1. Januar 2016 das Lagebezugssystem CH1903+ mit Lagebezugsrahmen LV95.
+1
+Für die amtliche Vermessung gilt für das ganze Kantonsgebiet bis zum 31. Dezem ber 2015 das Lagebezugssystem CH1903 mit Lagebezugsrahmen LV03, ab dem 1.
+Januar 2016 das Lagebezugssystem CH1903+ mit Lagebezugsrahmen LV95.
+§ 52
+Übergangsbestimmungen
+1
+Die Geobasisdaten des kantonalen Rechts entsprechen ab 1. Januar 2022 vollumfänglich den qualitativen und technischen Anforderungen des KGeoIG und dieser
+Verordnung. *
+2
+Das AGIS-Board beschliesst innert 12 Monaten nach Inkrafttreten dieser Verordnung einen verbindlichen Umsetzungsplan. *
+3
+An die Kosten, die den Gemeinden auf der Grundlage des Umsetzungsplans wegen
+zwingender Anpassungen der IT-Infrastruktur, der Software und der Modellierungen
+an die neuen qualitativen und technischen Anforderungen entstehen, bezahlt der
+Kanton 20 %.
 
 15
 
 740.111
-§ 52
-Übergangsbestimmungen
-1 Die Geobasisdaten des kantonalen Rechts entsprechen ab dem 1. Januar 2021 vollumfänglich den qualitativen und technischen Anforderungen des KGeoIG und dieser
-Verordnung.
-2 Das AGIS-Board beschliesst innert 12 Monaten nach Inkrafttreten dieser Verordnung einen verbindlichen Umsetzungsplan. *
-3 An die Kosten, die den Gemeinden auf der Grundlage des Umsetzungsplans wegen
-zwingender Anpassungen der IT-Infrastruktur, der Software und der Modellierungen
-an die neuen qualitativen und technischen Anforderungen entstehen, bezahlt der
-Kanton 20 %.
-4 Die Gemeinden reichen ein Gesuch um Kostenerstattung mit einer Schlussabrechnung und den Belegen bis spätestens zum 31. Dezember 2021 beim AGISServicecenter ein. *
-5 Die Tragung der Kosten der amtlichen Vermessung richtet sich nach dem beim
-Beginn der Vermessungsvorhaben geltenden Recht.
+4
+
+Die Gemeinden reichen ein Gesuch um Kostenerstattung mit einer Schlussabrechnung und den Belegen bis spätestens zum 31. Dezember 2021 beim AGIS-Servicecenter ein. *
+5
+Die Tragung der Kosten der amtlichen Vermessung richtet sich nach dem beim Beginn der Vermessungsvorhaben geltenden Recht.
 § 53
 Inkrafttreten
-1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2012 in Kraft.
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2012 in Kraft.
 
 Aarau, 16. November 2011
 
@@ -797,6 +890,7 @@ Anhang 01
 10.04.2019
 10.04.2019
 04.09.2019
+16.09.2020
 
 01.01.2014
 01.01.2015
@@ -836,6 +930,7 @@ Anhang 01
 01.07.2019
 01.07.2019
 01.01.2020
+01.01.2021
 
 Anhang 03
 Anhang 01
@@ -875,6 +970,7 @@ Anhang 02
 § 25 Abs. 2, lit. f)
 § 25a
 Anhang 01
+§ 52 Abs. 1
 
 Änderung
 geändert
@@ -893,12 +989,10 @@ geändert
 geändert
 geändert
 geändert
-Name und Inhalt
-geändert
+Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name und Inhalt
-geändert
+Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -936,69 +1030,99 @@ geändert
 geändert
 aufgehoben
 eingefügt
+Inhalt geändert
+geändert
+
+AGS Fundstelle
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2013/7-27
+2013/7-27
+2014/6-16
+2014/6-16
+2016/7-24
+2016/7-24
+2016/7-24
+2016/7-35
+2017/5-30
+2017/8-05
+2017/8-05
+2017/8-05
+2017/8-05
+2017/8-05
+2017/8-05
+2017/8-05
+2017/8-05
+2017/9-18
+2017/9-18
+2018/6-05
+2018/6-05
+2018/6-05
+2018/7-08
+2018/7-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2019/6-06
+2020/14-08
+
+17
+
+740.111
+Beschluss
+16.09.2020
+16.09.2020
+16.09.2020
+
+18
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+Anhang 01
+Anhang 02
+Anhang 03
+
+Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2013/7-27
-AGS 2013/7-27
-AGS 2014/6-16
-AGS 2014/6-16
-AGS 2016/7-24
-AGS 2016/7-24
-AGS 2016/7-24
-AGS 2016/7-35
-AGS 2017/5-30
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/9-18
-AGS 2017/9-18
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/7-8
-AGS 2018/7-8
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/6-06
-
-17
+2020/14-08
+2020/14-08
+2020/14-08
 
 740.111
 
@@ -1042,6 +1166,7 @@ Titel 3bis.
 § 29f
 § 42 Abs. 1, lit. i)
 § 42 Abs. 1, lit. j)
+§ 52 Abs. 1
 § 52 Abs. 2
 § 52 Abs. 4
 Anhang 01
@@ -1085,6 +1210,7 @@ Beschluss
 13.09.2017
 22.08.2018
 22.08.2018
+16.09.2020
 31.10.2012
 31.10.2012
 31.10.2012
@@ -1128,6 +1254,7 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2019
+01.01.2021
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1146,13 +1273,13 @@ Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
+Anhang 01
 Anhang 02
 Anhang 02
 Anhang 02
 Anhang 02
 Anhang 02
-Anhang 03
-Anhang 03
+Anhang 02
 Anhang 03
 
 05.11.2014
@@ -1163,14 +1290,14 @@ Anhang 03
 22.08.2018
 26.09.2018
 04.09.2019
+16.09.2020
 31.10.2012
 05.11.2014
 19.10.2016
 18.10.2017
 26.09.2018
+16.09.2020
 31.10.2012
-06.11.2013
-19.10.2016
 
 01.01.2015
 01.01.2017
@@ -1180,16 +1307,14 @@ Anhang 03
 01.01.2019
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2013
 01.01.2015
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2021
 01.01.2013
-01.01.2014
-01.01.2017
-
-18
 
 Änderung
 geändert
@@ -1232,10 +1357,9 @@ geändert
 eingefügt
 geändert
 geändert
-Name und Inhalt
 geändert
-Name und Inhalt
-geändert
+Name und Inhalt geändert
+Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1254,76 +1378,99 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
-AGS 2017/8-5
-AGS 2012/7-27
-AGS 2019/3-08
-AGS 2012/7-27
-AGS 2019/3-08
-AGS 2012/7-27
-AGS 2019/3-08
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2012/7-27
-AGS 2019/3-08
-AGS 2012/7-27
-AGS 2019/3-08
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2012/7-27
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2019/3-08
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2017/8-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2012/7-27
-AGS 2013/7-27
-AGS 2014/6-16
-AGS 2016/7-24
-AGS 2016/7-35
-AGS 2017/5-30
-AGS 2017/9-18
-AGS 2018/6-5
-AGS 2018/7-8
-AGS 2019/6-06
-AGS 2012/7-27
-AGS 2014/6-16
-AGS 2016/7-24
-AGS 2017/9-18
-AGS 2018/7-8
-AGS 2012/7-27
-AGS 2013/7-27
-AGS 2016/7-24
+2017/8-05
+2012/7-27
+2019/3-08
+2012/7-27
+2019/3-08
+2012/7-27
+2019/3-08
+2012/7-27
+2012/7-27
+2012/7-27
+2012/7-27
+2019/3-08
+2019/3-08
+2012/7-27
+2019/3-08
+2012/7-27
+2019/3-08
+2012/7-27
+2012/7-27
+2019/3-08
+2019/3-08
+2019/3-08
+2012/7-27
+2019/3-08
+2019/3-08
+2019/3-08
+2019/3-08
+2012/7-27
+2012/7-27
+2017/8-05
+2017/8-05
+2017/8-05
+2017/8-05
+2017/8-05
+2017/8-05
+2017/8-05
+2018/6-05
+2018/6-05
+2020/14-08
+2012/7-27
+2012/7-27
+2012/7-27
+2013/7-27
+2014/6-16
+2016/7-24
+2016/7-35
+2017/5-30
+2017/9-18
+2018/6-05
+2018/7-08
+2019/6-06
+2020/14-08
+2012/7-27
+2014/6-16
+2016/7-24
+2017/9-18
+2018/7-08
+2020/14-08
+2012/7-27
+
+19
 
 740.111
-Anhang 1 1 (Stand 1. Januar 2020)
+Element
+Anhang 03
+Anhang 03
+Anhang 03
+
+20
+
+Beschluss
+06.11.2013
+19.10.2016
+16.09.2020
+
+Inkrafttreten
+01.01.2014
+01.01.2017
+01.01.2021
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+AGS Fundstelle
+2013/7-27
+2016/7-24
+2020/14-08
+
+740.111
+Anhang 1 1 (Stand 1. Januar 2021)
 Katalog der Geobasisdaten nach kantonalem Recht
-
-1-AG Bezirke
-
-2-AG Kreise des Kantons Aargau
-
-Kanton
-[zuständige
-Fachstelle]
 
 Kanton
 
@@ -1336,12 +1483,21 @@ SAR 117.110 § 2
 
 Gemeinde
 
-Zugangsberechtigungsstufe
+ÖREB-Kataster
+
+Kanton
+[zuständige
+Fachstelle]
+
 Download-Dienst
+
+2-AG Kreise des Kantons Aargau
 
 Zuständige Stelle
 
-ÖREB-Kataster
+Zugangsberechtigungsstufe
+
+1-AG Bezirke
 
 Rechtsgrundlage
 
@@ -1409,18 +1565,6 @@ BKS VS
 
 A
 
-8-AG Aufgehoben.
-9-AG Aufgehoben.
-
-12-AG Aufgehoben.
-
-2
-
-740.111
-13-AG Inventare der
-Baudenkmäler und
-Kulturobjekte
-
 SAR 495.200 §§ 23 lit. a,
 24 lit. a, 26
 SAR 495.211 §§ 23
@@ -1430,6 +1574,18 @@ BKS AK DP
 
 A
 
+8-AG Aufgehoben.
+9-AG Aufgehoben.
+
+12-AG Aufgehoben.
+13-AG Inventare der
+Baudenkmäler und
+Kulturobjekte
+
+2
+
+740.111
+14-AG Aufgehoben.
 SAR 495.200 §§ 23 lit. c,
 24 lit. b, 40
 SAR 495.211 §§ 23
@@ -1464,20 +1620,6 @@ DVI KAPO
 
 A
 
-14-AG Aufgehoben.
-15-AG Archäologische
-Fundstellen
-
-16-AG Bevölkerungsschutzregionen
-
-17-AG Schutzbautenkataster
-(Zivilschutz)
-18-AG Aufgehoben.
-19-AG Polizeiregionen
-
-3
-
-740.111
 20-AG Rayonverbot anlässlich von SAR 533.100 § 5 Abs. 1
 Sportveranstaltungen
 
@@ -1490,6 +1632,30 @@ C
 AGV
 
 A
+
+15-AG Archäologische
+Fundstellen
+
+16-AG Bevölkerungsschutzregionen
+
+17-AG Schutzbautenkataster
+(Zivilschutz)
+18-AG Aufgehoben.
+19-AG Polizeiregionen
+
+SAR 581.100 § 4
+
+•
+
+SAR 581.111 § 3
+22-AG Aufgehoben.
+
+3
+
+740.111
+23-AG Inspektionskreise
+Aargauische Gebäudeversicherung
+24-AG Aufgehoben.
 
 SAR 581.111 § 24 Abs. 1
 SAR 581.100 § 23
@@ -1504,41 +1670,7 @@ DFR IMAG
 
 A
 
-SAR 673.100 §§ 7-10
-
-AGV
-
-B
-
-SAR 581.100 § 4
-
 •
-
-SAR 581.111 § 3
-22-AG Aufgehoben.
-23-AG Inspektionskreise
-Aargauische Gebäudeversicherung
-24-AG Aufgehoben.
-25-AG Aufgehoben.
-26-AG Liegenschaften des
-Kantons
-27-AG Aufgehoben.
-28-AG Gebäudebestand AGV
-
-4
-
-•
-
-740.111
-29-AG Landschaftsschutzdekrete
-(kantonale
-Nutzungsplanung, Teil
-ALG)
-30-AG Fahrende (kantonale
-Nutzungsplanung, Teil
-ARE)
-31-AG Nutzungsplanung (kommunal), Erweiterungen
-nach Kantonsrecht
 
 SAR 713.100 §§ 10, 27
 
@@ -1560,12 +1692,30 @@ SAR 713.100 §§ 13-15a
 
 [BVU ARE]
 
-•
-
 A
 
 •
 
+25-AG Aufgehoben.
+26-AG Liegenschaften des
+Kantons
+27-AG Aufgehoben.
+28-AG Aufgehoben.
+29-AG Landschaftsschutzdekrete
+(kantonale
+Nutzungsplanung, Teil
+ALG)
+30-AG Fahrende (kantonale
+Nutzungsplanung, Teil
+ARE)
+31-AG Nutzungsplanung (kommunal), Erweiterungen
+nach Kantonsrecht
+
+4
+
+•
+
+740.111
 32-AG Regionale Sachpläne
 
 SAR 713.100 § 12a
@@ -1613,23 +1763,15 @@ A
 
 •
 
-35-AG Inventar der Natur-,
-Heimat- und
-Ortsbildschutzobjekte
-(kantonal)
+SAR 713.100 § 40
 
-5
-
-740.111
-36-AG Inventar der Natur-,
-Heimat- und
-Ortsbildschutzobjekte
-(kommunal)
-37-AG Materialabbau
+[BVU ALG NL]
 
 A
 
 •
+
+SAR 713.100 § 63
 
 BVU AfU
 
@@ -1637,25 +1779,32 @@ A
 
 •
 
+SAR 713.100 § 63
+
 BVU AfB
 
 B
 
 •
 
-SAR 713.100 § 40
-
-[BVU ALG NL]
-
-SAR 713.100 § 63
-
-SAR 713.100 § 63
+35-AG Inventar der Natur-,
+Heimat- und
+Ortsbildschutzobjekte
+(kantonal)
+36-AG Inventar der Natur-,
+Heimat- und
+Ortsbildschutzobjekte
+(kommunal)
+37-AG Materialabbau
 
 •
 
 38-AG Aufgehoben.
 39-AG Baugesuche (kantonal)
 
+5
+
+740.111
 40-AG Basisdaten Kantonsstrassen SAR 713.100 §§ 80, 81,
 83, 86 Abs. 1 lit. a
 SAR 751.100 § 2
@@ -1663,12 +1812,7 @@ SAR 751.100 § 2
 SAR 713.100 §§ 80, 81,
 83, 86 Abs. 1 lit. a
 SAR 751.100 § 2
-42-AG Basisdaten GemeindeSAR 713.100 §§ 80, 81,
-strassen
-84, 86 Abs. 1 lit. b
-43-AG Aufgehoben.
-
-6
+42-AG Aufgehoben.
 
 BVU ATB
 
@@ -1686,19 +1830,17 @@ A
 
 •
 
-A
-
-•
-
-BVU ATB
-
-740.111
+43-AG Aufgehoben.
 44-AG Rechtsgültige Projekte
 Kantonsstrassen
 45-AG Baulinien Kantonsstrassen
 (kantonale
 Nutzungsplanung)
 46-AG Gewässernetz
+47-AG Aufgehoben.
+48-AG Aufgehoben.
+
+6
 
 SAR 713.100 §§ 93
 Abs. 1, 94, 95
@@ -1726,41 +1868,45 @@ A
 
 •
 
-SAR 713.100 § 83 Abs. 3
-
-BVU ATB
+740.111
+49-AG Aufgehoben.
+50-AG Innerortsstrecken an
+Kantonsstrassen
 
 A
 
 •
+
+•
+
+A
+
+•
+
+•
+
+A
+
+•
+
+SAR 713.100 § 83 Abs. 3
+
+BVU ATB
 
 SAR 751.125 § 1,
 Anhang
 SAR 740.100 § 19
 
-DVI ARP VA
-
-A
-
-•
-
-47-AG Aufgehoben.
-48-AG Aufgehoben.
-49-AG Aufgehoben.
-50-AG Innerortsstrecken an
-Kantonsstrassen
 51-AG Bodenbedeckung (Erweiterungen und Mehranforderungen gemäss DM.01-AVAG)
 (Erweiterung von 55)
+52-AG Einzelobjekte (ErweiteSAR 740.100 § 19
+rungen und Mehranforderungen gemäss DM.01-AVAG)
+(Erweiterung von 56)
+53-AG Nachführungskreise der
+SAR 740.100 § 20
+amtlichen Vermessung
 
-•
-
-7
-
-740.111
-
-8
-
-•
+DVI ARP VA
 
 DVI ARP VA
 
@@ -1788,6 +1934,13 @@ A
 
 •
 
+DVI ARP VA
+
+A
+
+7
+
+740.111
 56-AG Luftbilder (kantonal)
 
 SAR 740.111 §§ 23, 25
@@ -1813,6 +1966,11 @@ Thermalwasser
 59-AG Energieversorgungsgebiete
 (Erschliessung durch
 bestimmte Energieträger)
+60-AG Anlagen mit
+Erstellungspflicht von
+Einsatzplänen für
+Schadendienste
+61-AG Bohrkataster
 
 SAR 764.100 §§ 6, 7
 
@@ -1824,47 +1982,11 @@ SAR 773.200 § 14 Abs. 1
 
 [BVU AE]
 
-DVI ARP VA
-
-A
-
-•
-
-52-AG Einzelobjekte (ErweiteSAR 740.100 § 19
-rungen und Mehranforderungen gemäss DM.01-AVAG)
-(Erweiterung von 56)
-53-AG Nachführungskreise der
-SAR 740.100 § 20
-amtlichen Vermessung
-
-A
-
-•
-
-A
-
-•
-
-•
-
-740.111
-60-AG Anlagen mit
-Erstellungspflicht von
-Einsatzplänen für
-Schadendienste
-61-AG Bohrkataster
-62-AG Erdwärmenutzungen
-(Bewilligungen)
-63-AG Eignungskarte
-Erdwärmenutzung
-
-•
-
 SAR 781.200 § 12
 
 DGS AVS
 
-A
+B
 
 SAR 781.200 § 15
 SAR 781.211 § 30
@@ -1884,30 +2006,43 @@ BVU AfU
 
 A
 
+62-AG Erdwärmenutzungen
+(Bewilligungen)
+63-AG Eignungskarte
+Erdwärmenutzung
+
+8
+
+SAR 781.211 § 30
+
 •
 
 A
 
 •
+
 •
 
+•
+
+740.111
 64-AG Abwasserkataster
 
-SAR 781.211 § 30
 SAR 781.200 §§ 19, 22
 
 [BVU AfU]
 
-65-AG Lichtemissionen
+•
 
-SAR 781.211 § 33 Abs. 1
-SAR 781.200 § 27
-
-BVU ALG NL
+•
 
 A
 
-SAR 781.211 § 56
+SAR 781.211 § 33 Abs. 1
+65-AG Aufgehoben.
+66-AG Kataster der bewilligten
+Tankanlagen
+
 SAR 781.211 § 28 Abs. 3
 
 BVU AfU
@@ -1927,6 +2062,7 @@ A
 68-AG Gebiete mit übermässigen
 Immissionen von
 Stickstoffdioxid
+69-AG Aufgehoben.
 
 SAR 781.211 Anhang 3
 
@@ -1936,15 +2072,11 @@ A
 
 •
 
-66-AG Kataster der bewilligten
-Tankanlagen
+70-AG Strukturverbesserungen
+Land- und Forstwirtschaft
 
-•
+SAR 910.200 §§ 7-30
 
-9
-
-740.111
-69-AG Aufgehoben.
 DFR LWAG
 SSR
 
@@ -1960,21 +2092,26 @@ A
 •
 
 DFR LWAG
-SDB
-
-A
-
-•
-
-SAR 915.712 §§ 13-14
-
-DFR LWAG
 LZL
 
 A
 
 •
 
+71-AG Bewirtschaftungsvereinbarungen (Abgeltung
+ökologischer Leistungen)
+72-AG Aufgehoben.
+73-AG Kontrollierte Ursprungsbezeichnungen Weinbau
+
+SAR 913.761 §§ 3-26
+SAR 910.200 § 41
+SAR 914.111 § 13
+
+SAR 915.712 §§ 13-14
+
+9
+
+740.111
 74-AG Rodungen
 
 SAR 931.100 § 7
@@ -1998,61 +2135,25 @@ BVU AW
 
 A
 
-70-AG Strukturverbesserungen
-Land- und Forstwirtschaft
-71-AG Bewirtschaftungsvereinbarungen (Abgeltung
-ökologischer Leistungen)
-72-AG Massnahmenpläne zur
-qualitativen Verbesserung
-von Trinkwasservorkommen, Gewässern oder
-Böden
-73-AG Kontrollierte Ursprungsbezeichnungen Weinbau
-
-76-AG Forstkreise und Forstreviere
-
-10
-
-SAR 910.200 §§ 7-30
-SAR 913.761 §§ 3-26
-SAR 910.200 § 41
-SAR 910.131 § 6
-SAR 910.200 § 44
-SAR 910.131 § 7
-
-SAR 931.111 § 31 Abs. 3
-
 •
-
-740.111
-A
-
-•
-
-A
-
-•
-
-BVU AW SJF
-
-A
-
-•
-
-BVU AW SJF
-
-A
-
-•
-
-BVU ATB
-
-B
-
-77-AG Kantonales Waldareal
-
-SAR 931.100 § 30
 
 BVU AW
+
+A
+
+•
+
+A
+
+•
+
+76-AG Forstkreise und Forstreviere
+77-AG Kantonales Waldareal
+
+SAR 931.111 § 31 Abs. 3
+SAR 931.100 § 30
+
+•
 
 78-AG Plan der Waldstrassen und
 Waldwege
@@ -2065,8 +2166,25 @@ KFA]
 79-AG Jagdreviere
 
 SAR 933.200 § 3
+
+BVU AW SJF
+
+A
+
+•
+
 SAR 933.211 § 2
 SAR 935.200 § 5
+
+BVU AW SJF
+
+A
+
+•
+
+BVU ATB
+
+B
 
 80-AG Fischereireviere
 (Fischenzen)
@@ -2074,6 +2192,15 @@ SAR 935.200 § 5
 Signalisationen im
 Strassenverkehr
 (Kantonsstrassen)
+
+10
+
+SAR 935.211 § 3 Abs. 1
+SAR 991.100 §§ 1, 4
+SAR 991.111 §§ 6 Abs. 1
+lit. a, d, 9
+
+740.111
 82-AG Verkehrsanordnungen
 und Signalisationen im
 Strassenverkehr
@@ -2081,103 +2208,46 @@ Strassenverkehr
 Privatstrassen)
 83-AG Aufgehoben.
 
-SAR 935.211 § 3 Abs. 1
-SAR 991.100 §§ 1, 4
-SAR 991.111 §§ 6 Abs. 1
-lit. a, d, 9
+•
+
 SAR 991.100 §§ 1, 4
 SAR 991.111 §§ 6 Abs. 1
 lit. c, 7 Abs. 1 lit. a, 9
 
 [BVU ATB]
 
-•
-
-•
-
 B
-
-84-AG Aufgehoben.
-
-11
-
-740.111
-85-AG Linien und Haltestellen
-Öffentlicher Verkehr
 
 SAR 995.100 § 2
 
 BVU AVK
 
-86-AG Parkierungsanlagen und
-Anlagen der kombinierten
-Mobilität
-
-SAR 995.100 § 2 Abs. 3
-
-[BVU AVK]
-
-•
-
 A
 
 •
-
-A
-
-•
-
-SAR 713.100 §§ 54b, 56,
-58
-
-87-AG Aufgehoben.
-88-AG Rheinstrecke zwischen
-SAR 997.010 §§ 9, 10
-Basel und Rheinfelden
-(Schifffahrtsrecht der
-Rheinschifffahrtsdirektion)
-89-AG Schifffahrtsbeschränkungen SAR 997.111 §§ 10 ff.
-
-BVU ALG GN
-
-A
-
-•
-
-BVU ALG GN
-
-A
-
-•
-
-90-AG Standplätze Schifffahrt
-
-SAR 997.111 § 37
-
-BVU ALG GN
-
-A
-
-•
-
-91-AG Geotope
-92-AG Netzgebiete: Elektrizitätsversorgung
 
 SAR 785.110 § 4
-SAR 773.200 § 23 Abs. 3
 
 BVU AfU
-BVU AE
 
 A
 
 •
 
-12
+84-AG Aufgehoben.
+85-AG Linien und Haltestellen
+Öffentlicher Verkehr
+86-AG Aufgehoben.
+87-AG Aufgehoben.
+88-AG Aufgehoben.
+89-AG Aufgehoben.
+90-AG Aufgehoben.
+91-AG Geotope
 
-A
+11
 
 740.111
+92-AG Netzgebiete: Elektrizitätsversorgung
 93-AG Energieleitungen
 Stromversorgung
 94-AG Energieleitungen
@@ -2185,6 +2255,10 @@ Erdgasversorgung
 95-AG Energieleitungen
 Wärme
 
+SAR 773.200 § 23 Abs. 3
+
+BVU AE
+
 SAR 773.200 §§ 21
 Abs. 4, 23 Abs. 3
 SAR 773.211 § 31 Abs. 1
@@ -2195,7 +2269,10 @@ SAR 773.200 §§ 21
 Abs. 4, 23 Abs. 3
 
 BVU AE
+
+A
 B
+
 BVU AE
 B
 BVU AE
@@ -2203,6 +2280,8 @@ B
 
 SAR 773.211 § 31 Abs. 1
 96-AG
+
+12
 
 Genereller Entwässerungsplan (GEP)
 
@@ -2216,10 +2295,8 @@ A
 
 •
 
-13
-
 740.111
-Anhang 2 1 (Stand 1. Januar 2019)
+Anhang 2 1 (Stand 1. Januar 2021)
 Kantonale Zuständigkeiten für die Geobasisdaten nach Bundesrecht
 
 Identifikator
@@ -2250,11 +2327,11 @@ Fachstelle]
 
 Gemeinde
 
-Grundbuch: GrundstücksDVI ARP GN
+Grundbuch: GrundstücksDVI ARP GF
 bezeichnung, Grundstücksbeschreibung, Eigentümer,
 Eigentumsform, Erwerbsdatum
 Grundbuch: übrige Daten gemäss
-DVI ARP GN
+DVI ARP GF
 eGRISDM
 Strassenverkehrszählung regionales BVU AVK
 und lokales Netz
@@ -2603,62 +2680,68 @@ BVU ALG WB
 199
 210
 
-Gefahrenkataster: Prozesse Sturz, BVU AW
+Gefahrenkataster: Prozesse Sturz,
 Rutschung (Ereigniskataster)
 Gefahrenkataster: Prozess
-BVU ALG WB
 Hochwasser (Ereigniskataster)
 Jagdbanngebiete kantonal
-BVU AW SJF
 Vogelreservate kantonal
-BVU AW SJF
 Aufgehoben.
 Fischschongebiete
-BVU AW SJF
 Radondatenbank
-DGS AVS
 Stromversorgungssicherheit:
-BVU AE
 Netzgebiete
 Kantonale
-BVU AVK
 Ausnahmetransportrouten
 Rodungen und Rodungsersatz
-BVU AW
 Pärke von nationaler Bedeutung
-BVU ALG NL
-Kantonales Inventar der Kultur[BKS AK DP]
-güter von regionaler und lokaler
+Kantonales Inventar der Kulturgüter von regionaler und lokaler
 Bedeutung
-Kantonales Inventar der Trocken- BVU ALG NL
-wiesen und -weiden von nationaler,
+Kantonales Inventar der Trockenwiesen und -weiden von nationaler,
 regionaler und lokaler Bedeutung
 Gewässerraum
-BVU ALG WB
-Planung der Revitalisierungen von BVU ALG WB
+Planung der Revitalisierungen von
 Gewässern
-Planung und Berichterstattung der BVU ALG WB
+Planung und Berichterstattung der
 Sanierung Wasserkraft
 Stauanlagen unter kantonaler
-BVU ALG WB
 Aufsicht
 Ruhezonen für Wildtiere (inkl.
-BVU AW
 Routennetz)
 Nutzungseinschränkungen bei
-BVU AfU
 belasteten Böden
 Lage und angrenzende Bereiche
-DGS AVS
 gemäss Störfallverordnung
 (Erhebungen der Kantone)
 
+BVU AW
+BVU ALG WB
+BVU AW SJF
+BVU AW SJF
+BVU AW SJF
+DGS AVS
+BVU AE
+BVU AVK
+BVU AW
+BVU ALG NL
+[BKS AK DP]
+
 •
+
+BVU ALG NL
+
+BVU ALG WB
+BVU ALG WB
+BVU ALG WB
+BVU ALG WB
+BVU AW
+BVU AfU
+DGS AVS
 
 5
 
 740.111
-Anhang 3 1 (Stand 1. Januar 2017)
+Anhang 3 1 (Stand 1. Januar 2021)
 Abkürzungsverzeichnis zu den Anhängen 1 und 2
 
 Abkürzung
@@ -2679,14 +2762,14 @@ AVS
 AW
 BKS
 BVU
-CS
 DFR
 DGS
 DP
 DVI
-GA
 GN
-GN
+GF
+IMAG
+ITAG
 
 Organisationseinheit
 
@@ -2706,24 +2789,22 @@ Amt für Verbraucherschutz
 Abteilung Wald
 Departement Bildung, Kultur und Sport
 Departement Bau, Verkehr und Umwelt
-Chemiesicherheit
 Departement Finanzen und Ressourcen
 Departement Gesundheit und Soziales
 Kantonale Denkmalpflege
 Departement Volkswirtschaft und Inneres
-Gemeindeabteilung
 Gewässernutzung (BVU)
-Grundbuch und Notariat (DVI)
+Grundbuchführung Aargau (DVI)
+Immobilien Aargau
+Informatik Aargau
 
-1
+1 Anhang 3 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinfor-
 
-Anhang 3 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November 2011 (SAR 740.111)
+mationsverordnung, KGeoIV) vom 16. November 2011 (SAR 740.111)
 
 1
 
 740.111
-IMAG
-ITAG
 JB
 JV
 KA
@@ -2736,14 +2817,11 @@ SDB
 SJF
 SSR
 VA
-VED
 VS
 WB
 
 2
 
-Immobilien Aargau
-Informatik Aargau
 Justizbehörden
 Justizverwaltung
 Kantonsarchäologie
@@ -2756,6 +2834,5 @@ Direktzahlungen und Beiträge
 Jagd und Fischerei
 Strukturverbesserungen und Raumnutzung
 Kantonales Vermessungsamt
-Unterabteilung Veterinärdienst
 Abteilung Volksschule
 Wasserbau
