@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.600"
 title: "Verordnung über die Stellung, Besoldung und das Rechnungswesen der Schlichtungsbehörden"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/52222/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/245134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9836"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Verordnung über die Stellung, Besoldung und das
 Rechnungswesen der Schlichtungsbehörden
 (Schlichtungsbehördenverordnung, SBV)
-Vom 14. Dezember 2010 (Stand 1. Januar 2017)
+Vom 14. Dezember 2010 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 51a Abs. 3 der Kantonsverfassung1), Art. 8a Abs. 3 und
-Art. 71 Abs. 3 des Gerichtsorganisationsgesetzes 2) sowie Art. 39a des Finanzhaushaltgesetzes3) *
+Art. 71 Abs. 3 des Gerichtsorganisationsgesetzes2) sowie Art. 39a des Finanzhaushaltgesetzes3) *
 vom Kantonsgericht erlassen am 14. Dezember 2010
 
 1. Vermittleramt
@@ -25,8 +25,7 @@ Art. 1
 Beschäftigungsgrad
 1
 Der Beschäftigungsgrad der Vermittlerinnen und Vermittler einschliesslich ihres
-Aufwandes für die Tätigkeit als Vorsitzende der Schlichtungsbehörde für Mietsachen
-beträgt:
+Aufwandes für die Tätigkeit als Vorsitzende der Schlichtungsbehörde für Mietsachen beträgt:
 a) * Region Albula
 10 %
 b) * Region Bernina
@@ -36,17 +35,17 @@ c) * Region Engiadina Bassa/Val Müstair
 d) * Region Imboden
 15 %
 e) * Region Landquart
-25 %
+20 %
 f) * Region Maloja
-30 %
+25 %
 g) * Region Moesa
 15 %
 h) * Region Plessur
-40 %
+35 %
 i) * Region Prättigau/Davos
 20 %
 j) * Region Surselva
-15 %
+20 %
 k) * Region Viamala
 15 %
 2
@@ -66,8 +65,7 @@ BR 710.100
 173.600
 3
 
-Bei ausserordentlichen Veränderungen der Fallzahlen kann das Kantonsgericht eine
-Anpassung des Beschäftigungsgrades auch während der Amtsperiode bewilligen. *
+Bei ausserordentlichen Veränderungen der Fallzahlen kann das Kantonsgericht eine Anpassung des Beschäftigungsgrades auch während der Amtsperiode bewilligen. *
 Art. 2
 Stellvertretung
 1
@@ -75,7 +73,7 @@ Die Stellvertreterinnen und Stellvertreter werden bei Verhinderung der Vermittle
 Art. 3
 Besoldung der Vermittlerinnen und Vermittler *
 1
-Die Vermittlerinnen und Vermittler werden in folgende Funktionsklassen (FK) gemäss kantonalem Personalrecht1) eingereiht: *
+Die Vermittlerinnen und Vermittler werden in folgende Funktionsklassen (FK) gemäss kantonalem Personalrecht4) eingereiht: *
 a) * mit juristischer Ausbildung (Lizentiat oder Master)
 FK 22
 b)
@@ -84,11 +82,11 @@ FK 20
 2
 Die konkrete Festsetzung der Entschädigung innerhalb der betreffenden Funktionsklasse erfolgt durch die Verwaltungskommission des jeweiligen Regionalgerichts
 vor Amtsantritt und anschliessend jedes Jahr im Rahmen des Budgetverfahrens nach
-Massgabe des kantonalen Personalrechts2). *
+Massgabe des kantonalen Personalrechts5). *
 Art. 4
 Entschädigung der Stellvertreterinnen und Stellvertreter *
 1
-Die Stellvertreterinnen und Stellvertreter beziehen ihre Entschädigung grundsätzlich in Form eines Taggeldes in gleicher Höhe wie jenes der nebenamtlichen Richterinnen und Richter des jeweiligen Regionalgerichts (Art. 6 Abs. 1 RGV3)). *
+Die Stellvertreterinnen und Stellvertreter beziehen ihre Entschädigung grundsätzlich in Form eines Taggeldes in gleicher Höhe wie jenes der nebenamtlichen Richterinnen und Richter des jeweiligen Regionalgerichts (Art. 6 Abs. 1 RGV6)). *
 2
 In Ausnahmefällen, namentlich bei zeitaufwändigen Verrichtungen wie die Vorbereitung von Urteilsvorschlägen und die Redaktion von Entscheiden, können die
 Stellvertreterinnen und Stellvertreter in gleicher Weise wie die Vermittlerinnen und
@@ -101,9 +99,9 @@ Entschädigung der Mieter- und Vermietervertretungen *
 Die Vertreterinnen und Vertreter der Mieter und Vermieter sowie deren Stellvertreterinnen und Stellvertreter werden mit einem Taggeld in gleicher Höhe wie jenes der
 nebenamtlichen Richterinnen und Richter des jeweiligen Regionalgerichts entschädigt. *
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 2
 
@@ -121,12 +119,12 @@ darf nicht beim Regionalgericht angesiedelt oder von Mitgliedern und Mitarbeiten
 Der Beschäftigungsgrad der Beraterin oder des Beraters wird nach Anhörung der
 Vermittlerin oder des Vermittlers aufgrund von Arbeitsrapporten des Beratungsdienstes von der Verwaltungskommission des jeweiligen Regionalgerichts festgelegt. *
 3
-Die Beraterinnen und Berater mit juristischer Ausbildung werden in die Funktions klasse 20, jene ohne juristische Ausbildung in die Funktionsklasse 18 gemäss kantonalem Personalrecht1) eingereiht. Übernimmt die Beraterin oder der Berater gleichzeitig die Ausführung der Sekretariatsarbeiten der Schlichtungsbehörde für Mietsachen, erfolgt für beide Tätigkeiten die Einreihung in die Funktionsklasse 16.
+Die Beraterinnen und Berater mit juristischer Ausbildung werden in die Funktionsklasse 20, jene ohne juristische Ausbildung in die Funktionsklasse 18 gemäss kantonalem Personalrecht7) eingereiht. Übernimmt die Beraterin oder der Berater gleichzeitig die Ausführung der Sekretariatsarbeiten der Schlichtungsbehörde für Mietsachen, erfolgt für beide Tätigkeiten die Einreihung in die Funktionsklasse 16.
 4
 Die konkrete Lohnfestsetzung innerhalb der betreffenden Funktionsklasse erfolgt
 durch die Verwaltungskommission des jeweiligen Regionalgerichts nach Anhörung
 des Vermittlers oder der Vermittlerin vor Stellenantritt und anschliessend jedes Jahr
-im Rahmen des Budgetverfahrens nach Massgabe des kantonalen Personalrechts 2). *
+im Rahmen des Budgetverfahrens nach Massgabe des kantonalen Personalrechts8). *
 5
 Wird nicht eine bestimmte natürliche Person mit dem Beratungsdienst betraut, gelten im Rahmen der Funktionsklassen gemäss Absatz 3 die vom Departement für Finanzen und Gemeinden festgelegten Verrechnungsansätze für Dienstleistungen der
 kantonalen Verwaltung an Dritte. Die Leistungserbringer und die Leistungen sind
@@ -137,7 +135,7 @@ Art. 7
 Entschädigung der/des Vorsitzenden
 1
 Die oder der Vorsitzende der Schlichtungsbehörde für Gleichstellungssachen erhält
-die gleiche Entschädigung wie die Vermittlerstellvertreterin oder der Vermittlerstellvertreter der Region Plessur3). *
+die gleiche Entschädigung wie die Vermittlerstellvertreterin oder der Vermittlerstellvertreter der Region Plessur9). *
 Art. 8
 Entschädigung der Arbeitgeber- und Arbeitnehmervertretungen *
 1
@@ -146,9 +144,9 @@ deren Stellvertreterin oder Stellvertreter werden mit einem Taggeld in gleicher 
 wie jenes der nebenamtlichen Richterinnen und Richter des Regionalgerichts Plessur
 entschädigt. *
 
-1)
-2)
-3)
+7)
+8)
+9)
 
 Art. 18 PG, BR 170.400, Art. 12 ff. PV, BR 170.410
 Art. 18, 22 PG, BR 170.400
@@ -161,16 +159,16 @@ Vgl. Art. 4
 Art. 9
 Kanzlei
 1
-Werden die Sekretariatsarbeiten der Schlichtungsbehörden nicht durch die Regionalgerichtskanzlei erledigt, hat die Verwaltungskommission des jeweiligen Regionalgerichts nach Anhörung der oder des Vorsitzenden der Schlichtungsbehörde aufgrund von Leistungserfassungen den Anstellungsumfang in Prozenten eines Arbeitsverhältnisses gemäss kantonalem Personalgesetz 1) festzulegen. Das Kantonsgericht
+Werden die Sekretariatsarbeiten der Schlichtungsbehörden nicht durch die Regionalgerichtskanzlei erledigt, hat die Verwaltungskommission des jeweiligen Regionalgerichts nach Anhörung der oder des Vorsitzenden der Schlichtungsbehörde aufgrund von Leistungserfassungen den Anstellungsumfang in Prozenten eines Arbeitsverhältnisses gemäss kantonalem Personalgesetz10) festzulegen. Das Kantonsgericht
 prüft die Angemessenheit im Rahmen der Budgetgenehmigung. *
 2
 Die oder der Verantwortliche für die Führung der Kanzlei der Schlichtungsbehörde
-wird in die Funktionsklasse 14 gemäss kantonalem Personalrecht2) eingereiht.
+wird in die Funktionsklasse 14 gemäss kantonalem Personalrecht11) eingereiht.
 3
 Die konkrete Lohnfestsetzung innerhalb dieser Funktionsklasse erfolgt durch die
 Verwaltungskommission des jeweiligen Regionalgerichts nach Anhörung der oder
 des Vorsitzenden der Schlichtungsbehörde vor Stellenantritt und anschliessend jedes
-Jahr im Rahmen des Budgetverfahrens nach Massgabe des kantonalen Personalrechts3). *
+Jahr im Rahmen des Budgetverfahrens nach Massgabe des kantonalen Personalrechts12). *
 4
 Wird nicht eine bestimmte natürliche Person mit den Sekretariatsarbeiten betraut,
 gilt Artikel 6 Absatz 5 sinngemäss.
@@ -182,7 +180,7 @@ und das kantonale Personalamt abgewickelt. *
 Art. 11
 Spesen
 1
-Den Mitgliedern und Mitarbeitenden der Schlichtungsbehörden werden Spesen gemäss kantonalem Personalrecht ausgerichtet 4).
+Den Mitgliedern und Mitarbeitenden der Schlichtungsbehörden werden Spesen gemäss kantonalem Personalrecht ausgerichtet13).
 Art. 12
 Infrastruktur
 1
@@ -190,17 +188,17 @@ Verfügen die Schlichtungsbehörden über eigene Einrichtungen oder werden solch
 gemietet (Büroräumlichkeiten, Mobiliar, Informatik etc.) dürfen deren Kosten nicht
 höher zu stehen kommen als bei administrativer Angliederung an die Regionalgerichtskanzlei. *
 
-1)
-2)
-3)
-4)
-
-4
+10)
 
 Art. 49 PG, BR 170.400
 Art. 18 PG, BR 170.400, Art. 12 ff. PV, BR 170.410
+12)
 Art. 18, 22 PG, BR 170.400
+13)
 Vgl. Art. 34 PG, BR 170.400 und Art. 25 ff. PV, BR 170.410
+11)
+
+4
 
 173.600
 5. Rechnungswesen
@@ -213,12 +211,12 @@ von der Regionalgerichtskanzlei erstellt. *
 2
 …*
 3
-Die Bestimmungen der Regionalgerichtsverordnung 1) über das Rechnungswesen
+Die Bestimmungen der Regionalgerichtsverordnung14) über das Rechnungswesen
 gelten für die Schlichtungsbehörden sinngemäss. *
 Art. 14
 Budget
 1
-Die Regionalgerichtskanzlei gibt der Schlichtungsbehörde gestützt auf die Weisungen des Kantonsgerichts die Termine bekannt, bis zu welchen die Schlichtungsbe hörde ihr die Budgetzahlen mitzuteilen hat. Die Regionalgerichtskanzlei prüft diese
+Die Regionalgerichtskanzlei gibt der Schlichtungsbehörde gestützt auf die Weisungen des Kantonsgerichts die Termine bekannt, bis zu welchen die Schlichtungsbehörde ihr die Budgetzahlen mitzuteilen hat. Die Regionalgerichtskanzlei prüft diese
 Angaben auf ihre formelle Richtigkeit. *
 2
 Die Verwaltungskommission des jeweiligen Regionalgerichts verabschiedet das
@@ -246,7 +244,7 @@ Die Vermittlerämter und die Schlichtungsbehörde für Gleichstellungssachen mel
 Die Schlichtungsbehörden für Mietsachen melden jeweils bis Ende Januar beziehungsweise Ende Juli die Fallzahlen des Vorsemesters. *
 3
 Die Statistiken sind dem Kantonsgericht in elektronischer Form zu übermitteln. *
-1)
+14)
 
 BR 173.500
 
@@ -318,6 +316,10 @@ Beschluss
 01.12.2016
 01.12.2016
 01.12.2016
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
 
 Inkrafttreten
 01.01.2011
@@ -368,6 +370,10 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -418,6 +424,10 @@ Art. 17 Abs. 1
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 17 Abs. 4
+Art. 1 Abs. 1, e)
+Art. 1 Abs. 1, f)
+Art. 1 Abs. 1, h)
+Art. 1 Abs. 1, j)
 
 Änderung
 Erstfassung
@@ -468,6 +478,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2016-033
@@ -517,6 +531,10 @@ AGS Fundstelle
 2016-033
 2016-033
 2016-033
+2020-059
+2020-059
+2020-059
+2020-059
 
 7
 
@@ -531,10 +549,14 @@ Art. 1 Abs. 1, b)
 Art. 1 Abs. 1, c)
 Art. 1 Abs. 1, d)
 Art. 1 Abs. 1, e)
+Art. 1 Abs. 1, e)
+Art. 1 Abs. 1, f)
 Art. 1 Abs. 1, f)
 Art. 1 Abs. 1, g)
 Art. 1 Abs. 1, h)
+Art. 1 Abs. 1, h)
 Art. 1 Abs. 1, i)
+Art. 1 Abs. 1, j)
 Art. 1 Abs. 1, j)
 Art. 1 Abs. 1, k)
 Art. 1 Abs. 2
@@ -583,11 +605,15 @@ Beschluss
 01.12.2016
 01.12.2016
 01.12.2016
+22.10.2020
+01.12.2016
+22.10.2020
 01.12.2016
 01.12.2016
+22.10.2020
 01.12.2016
 01.12.2016
-01.12.2016
+22.10.2020
 01.12.2016
 01.12.2016
 01.12.2016
@@ -633,11 +659,15 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2021
+01.01.2017
+01.01.2021
 01.01.2017
 01.01.2017
+01.01.2021
 01.01.2017
 01.01.2017
-01.01.2017
+01.01.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -677,6 +707,10 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -732,11 +766,15 @@ AGS Fundstelle
 2016-033
 2016-033
 2016-033
+2020-059
+2016-033
+2020-059
 2016-033
 2016-033
+2020-059
 2016-033
 2016-033
-2016-033
+2020-059
 2016-033
 2016-033
 2016-033
