@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2572/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2784/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant l'assurance-maladie obligatoire et les réductions indi
 
 (OcRIP)
 
-du 16.11.2011 (état 01.01.2020)
+du 16.11.2011 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -80,7 +80,7 @@ ordonne:
 
 <sup>1</sup> Les taux de réduction individuelle des primes sont calculés sur les primes de référence, selon une échelle dégressive établie par le Conseil d'Etat en fonction des revenus. \*
 
-<sup>2</sup> Pour les familles au bénéfice d'une réduction des primes, le subside attribué aux enfants et aux jeunes adultes jusqu'à 20 ans ne peut pas être inférieur à 80 pour cent de la prime moyenne de référence. \*
+<sup>2</sup> La réduction des primes des enfants et des jeunes adultes jusqu’à 20 ans des familles de bas et moyens revenus ne peut pas être inférieure à 80 pour cent de la prime moyenne de référence. \*
 
 <sup>3</sup> Les jeunes adultes encore en formation, âgés de 21 à 25 ans, au bénéfice d’une réduction des primes inférieure à 50 pour cent, peuvent demander un subside complémentaire à la Caisse de compensation du canton du Valais (ci-après: la Caisse de compensation), jusqu’à concurrence de 50 pour cent de la prime moyenne de référence. \*
 
@@ -106,6 +106,8 @@ ordonne:
 - b) \* se déduisent les pensions alimentaires versées en vertu du droit de la famille ou d'une convention ainsi que les prestations en capital reçues.
 
 <sup>1<sup>bis</sup></sup> … \*
+
+<sup>1<sup>ter</sup></sup> Les revenus des enfants et des jeunes adultes jusqu’à 20 ans ayant le même domicile légal que leurs parents ne sont pas pris en compte dans le revenu déterminant le droit à la réduction des primes de la famille. \*
 
 <sup>2</sup> La fortune revalorisée nette correspond à la fortune fiscale revalorisée brute diminuée des dettes et des déductions forfaitaires. La valeur des bâtiments et des biens-fonds est réévaluée sur la base d'un coefficient fixé par le Conseil d'Etat. \*
 
@@ -153,7 +155,7 @@ ordonne:
 
 <sup>5</sup> Lorsque la situation financière de l'année précédant le subside a diminué de façon essentielle et durable de 30 pour cent ou plus du revenu déterminant au sens de l'article 8, il est possible, pour des motifs d'équité, sur demande motivée, de se fonder sur cette situation en calculant le revenu déterminant sur la base de la déclaration fiscale établie par le requérant l'année précédant l'année pour laquelle une réduction individuelle des primes est envisagée. \*
 
-<sup>5<sup>bis</sup></sup> Est considéré comme diminution essentielle et durable: le changement de profession, le passage d'une activité à plein temps à une activité à temps partiel, le passage d'une activité dépendante à une activité indépendante (ou vice versa), la cessation d'activité, la mise à la retraite, la cessation du versement des rentes AVS/AI, la fin de droit aux indemnités de chômage, le début ou la fin de l’obligation du versement des pensions alimentaires. \*
+<sup>5<sup>bis</sup></sup> Est considéré comme diminution essentielle et durable: le changement de profession, le passage d'une activité à plein temps à une activité à temps partiel, le passage d'une activité dépendante à une activité indépendante (ou vice versa), la cessation d'activité, la mise à la retraite, la cessation du versement des rentes AVS/AI, la fin de droit aux indemnités de chômage, la fin de droit aux prestations complémentaires à l’AVS/AI, la fin de droit à l’aide sociale, le début ou la fin de l’obligation du versement des pensions alimentaires. \*
 
 <sup>6</sup> Lorsque la situation financière s’est fortement dégradée durant l’année du subside, l’autorité communale statue sur le droit à l’aide sociale. Pour ces personnes, le subside est octroyé sur la base de cette décision.
 
@@ -357,6 +359,9 @@ RCV BO/Abl. 48/2011
 | 13.11.2019 | 01.01.2020 | Art. 8 al. 1, a) | modifié | RO/AGS 2019-093 |
 | 13.11.2019 | 01.01.2020 | Art. 10 al. 2<sup>bis</sup> | introduit | RO/AGS 2019-093 |
 | 13.11.2019 | 01.01.2020 | Art. 10 al. 3 | modifié | RO/AGS 2019-093 |
+| 09.12.2020 | 01.01.2021 | Art. 6 al. 2 | modifié | RO/AGS 2020-128 |
+| 09.12.2020 | 01.01.2021 | Art. 8 al. 1<sup>ter</sup> | introduit | RO/AGS 2020-128 |
+| 09.12.2020 | 01.01.2021 | Art. 10 al. 5<sup>bis</sup> | modifié | RO/AGS 2020-128 |
 
 # Tableau des modifications par disposition
 
@@ -373,6 +378,7 @@ RCV BO/Abl. 48/2011
 | Art. 6 al. 2 | 19.02.2014 | 01.01.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 6 al. 2 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 6 al. 2 | 13.11.2019 | 01.01.2020 | modifié | RO/AGS 2019-093 |
+| Art. 6 al. 2 | 09.12.2020 | 01.01.2021 | modifié | RO/AGS 2020-128 |
 | Art. 6 al. 3 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 6 al. 3 | 13.11.2019 | 01.01.2020 | modifié | RO/AGS 2019-093 |
 | Art. 6 al. 5 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
@@ -384,6 +390,7 @@ RCV BO/Abl. 48/2011
 | Art. 8 al. 1, b) | 18.09.2013 | 01.01.2014 | introduit | BO/Abl. 39/2013 |
 | Art. 8 al. 1<sup>bis</sup> | 22.10.2014 | 01.01.2015 | introduit | BO/Abl. 44/2014 |
 | Art. 8 al. 1<sup>bis</sup> | 02.11.2016 | 01.01.2017 | abrogé | BO/Abl. 46/2016 |
+| Art. 8 al. 1<sup>ter</sup> | 09.12.2020 | 01.01.2021 | introduit | RO/AGS 2020-128 |
 | Art. 8 al. 2 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 8 al. 2 | 02.11.2016 | 01.01.2017 | modifié | BO/Abl. 46/2016 |
 | Art. 8 al. 3 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
@@ -402,6 +409,7 @@ RCV BO/Abl. 48/2011
 | Art. 10 al. 5 | 22.10.2014 | 01.01.2015 | modifié | BO/Abl. 44/2014 |
 | Art. 10 al. 5<sup>bis</sup> | 22.10.2014 | 01.01.2015 | introduit | BO/Abl. 44/2014 |
 | Art. 10 al. 5<sup>bis</sup> | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
+| Art. 10 al. 5<sup>bis</sup> | 09.12.2020 | 01.01.2021 | modifié | RO/AGS 2020-128 |
 | Art. 11 al. 2 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 14 al. 4, c) | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 19 al. 3 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |

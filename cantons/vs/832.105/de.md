@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2572/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2784/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die obligatorische Krankenversicherung und die individuellen
 
 (VüIPV)
 
-vom 16.11.2011 (Stand 01.01.2020)
+vom 16.11.2011 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -80,7 +80,7 @@ verordnet:
 
 <sup>1</sup> Die Prozentsätze der individuellen Prämienverbilligung werden auf Grundlage der Referenzprämie gemäss einer vom Staatsrat festgelegten degressiven Einkommensskala berechnet. \*
 
-<sup>2</sup> Für Familien, denen eine Prämienverbilligung gewährt wird, liegt die finanzielle Unterstützung an Kinder und junge Erwachsene bis 20 Jahren nicht unter 80 Prozent der durchschnittlichen Referenzprämie. \*
+<sup>2</sup> Die Prämienverbilligung für Kinder und junge Erwachsene bis zum Alter von 20 Jahren aus Familien mit unterem und mittlerem Einkommen darf nicht weniger als 80 Prozent der durchschnittlichen Referenzprämie betragen. \*
 
 <sup>3</sup> Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung befinden und denen eine Prämienverbilligung von weniger als 50 Prozent gewährt wird, können bei der Ausgleichskasse des Kantons Wallis (nachfolgend: Ausgleichskasse) zusätzliche finanzielle Unterstützung bis zu 50 Prozent der durchschnittlichen Referenzprämie beantragen. \*
 
@@ -106,6 +106,8 @@ verordnet:
 - b) \* die aufgrund des Familienrechts oder einer Vereinbarung bezahlten Unterhaltsbeiträge sowie die erhaltenen Kapitalleistungen abgezogen.
 
 <sup>1<sup>bis</sup></sup> … \*
+
+<sup>1<sup>ter</sup></sup> Die Einkommen von Kindern und jungen Erwachsenen bis zum Alter von 20 Jahren, die den gleichen rechtlichen Wohnsitz wie ihre Eltern haben, werden bei dem massgebende Einkommen für den Anspruch auf Prämienverbilligungen der Familie nicht berücksichtigt. \*
 
 <sup>2</sup> Das eingeschätzte Nettovermögen entspricht dem eingeschätzten Bruttovermögen abzüglich Schulden und Pauschalabzüge. Der Wert der Gebäude und der Grundgüter wird auf der Grundlage eines durch den Staatsrat festgelegten Koeffizienten eingeschätzt. \*
 
@@ -153,7 +155,7 @@ verordnet:
 
 <sup>5</sup> Wenn die finanzielle Situation im Jahr vor der finanziellen Unterstützung im Sinne von Artikel 8 um 30 Prozent oder mehr vom massgebenden Einkommen wesentlich und dauernd gesunken ist, kann aus Billigkeitsgründen auf begründetes Gesuch hin das massgebende Einkommen auf der Grundlage der vom Gesuchsteller ausgefüllten Steuererklärung des Jahres vor der angestrebten individuellen Prämienverbilligung berechnet werden. \*
 
-<sup>5<sup>bis</sup></sup> Als wesentliche und dauerhafte Senkung wird angesehen: die Berufsänderung, der Übergang von einer Vollzeit- zu einer Teilzeittätigkeit, der Übergang von einer unselbständigen zu einer selbständigen Tätigkeit (oder umgekehrt), die Aufgabe einer Tätigkeit, die Pensionierung, die Einstellung von AHV/IV-Rentenzahlungen, das Ende des Bezugsrechts für Arbeitslosenentschädigungen, der Beginn oder die Einstellung von Alimentenzahlungen. \*
+<sup>5<sup>bis</sup></sup> Als wesentliche und dauerhafte Senkung wird angesehen: die Berufsänderung, der Übergang von einer Vollzeit- zu einer Teilzeittätigkeit, der Übergang von einer unselbständigen zu einer selbständigen Tätigkeit (oder umgekehrt), die Aufgabe einer Tätigkeit, die Pensionierung, die Einstellung von AHV/IV-Rentenzahlungen, das Ende des Bezugsrechts für Arbeitslosenentschädigungen, das Ende des Anrechts auf AHV/IV-Ergänzungsleistungen, das Ende des Anrechts auf Sozialhilfe, der Beginn oder die Einstellung von Alimentenzahlungen. \*
 
 <sup>6</sup> Wenn sich die finanzielle Situation während des Jahres, für das eine finanzielle Unterstützung gewährt wurde, stark verschlechtert, befindet die Gemeindebehörde über den Anspruch auf Sozialhilfe. Für diese Personen wird die finanzielle Unterstützung aufgrund dieses Entscheids gewährt.
 
@@ -357,6 +359,9 @@ CSW BO/Abl. 48/2011
 | 13.11.2019 | 01.01.2020 | Art. 8 Abs. 1, a) | geändert | RO/AGS 2019-093 |
 | 13.11.2019 | 01.01.2020 | Art. 10 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2019-093 |
 | 13.11.2019 | 01.01.2020 | Art. 10 Abs. 3 | geändert | RO/AGS 2019-093 |
+| 09.12.2020 | 01.01.2021 | Art. 6 Abs. 2 | geändert | RO/AGS 2020-128 |
+| 09.12.2020 | 01.01.2021 | Art. 8 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2020-128 |
+| 09.12.2020 | 01.01.2021 | Art. 10 Abs. 5<sup>bis</sup> | geändert | RO/AGS 2020-128 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -373,6 +378,7 @@ CSW BO/Abl. 48/2011
 | Art. 6 Abs. 2 | 19.02.2014 | 01.01.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 6 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 6 Abs. 2 | 13.11.2019 | 01.01.2020 | geändert | RO/AGS 2019-093 |
+| Art. 6 Abs. 2 | 09.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-128 |
 | Art. 6 Abs. 3 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 6 Abs. 3 | 13.11.2019 | 01.01.2020 | geändert | RO/AGS 2019-093 |
 | Art. 6 Abs. 5 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
@@ -384,6 +390,7 @@ CSW BO/Abl. 48/2011
 | Art. 8 Abs. 1, b) | 18.09.2013 | 01.01.2014 | eingefügt | BO/Abl. 39/2013 |
 | Art. 8 Abs. 1<sup>bis</sup> | 22.10.2014 | 01.01.2015 | eingefügt | BO/Abl. 44/2014 |
 | Art. 8 Abs. 1<sup>bis</sup> | 02.11.2016 | 01.01.2017 | aufgehoben | BO/Abl. 46/2016 |
+| Art. 8 Abs. 1<sup>ter</sup> | 09.12.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-128 |
 | Art. 8 Abs. 2 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 8 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | BO/Abl. 46/2016 |
 | Art. 8 Abs. 3 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
@@ -402,6 +409,7 @@ CSW BO/Abl. 48/2011
 | Art. 10 Abs. 5 | 22.10.2014 | 01.01.2015 | geändert | BO/Abl. 44/2014 |
 | Art. 10 Abs. 5<sup>bis</sup> | 22.10.2014 | 01.01.2015 | eingefügt | BO/Abl. 44/2014 |
 | Art. 10 Abs. 5<sup>bis</sup> | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
+| Art. 10 Abs. 5<sup>bis</sup> | 09.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-128 |
 | Art. 11 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 14 Abs. 4, c) | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 19 Abs. 3 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
