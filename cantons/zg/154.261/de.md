@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.261"
 title: "Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/116327/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21235"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Regierungsratsbeschluss über die Ausrichtung einer
 Teuerungszulage an das Staatspersonal
-Vom 22. Oktober 2013 (Stand 1. Januar 2020)
+Vom 22. Oktober 2013 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 5 Abs. 2 des Gesetzes über die Rechtsstellung der Mitglieder
@@ -25,7 +25,7 @@ die Besoldung der Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz)
 beschliesst:
 § 1
 1
-Im 2020 wird auf die Jahresgehälter gemäss Gesetz über das Arbeitsverhältnis des Staatspersonals vom 1. September 19944) eine gegenüber dem
+Im 2021 wird auf die Jahresgehälter gemäss Gesetz über das Arbeitsverhältnis des Staatspersonals vom 1. September 19944) eine gegenüber dem
 Vorjahr unveränderte Teuerungszulage ausgerichtet. *
 
 1)
@@ -53,6 +53,7 @@ Beschluss
 31.10.2017
 30.10.2018
 05.11.2019
+03.11.2020
 
 2
 
@@ -64,9 +65,11 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 
 Element
 Erlass
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
@@ -82,6 +85,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 GS Fundstelle
 GS 2013/060
@@ -91,12 +95,14 @@ GS 2016/042
 GS 2017/040
 GS 2018/034
 GS 2019/058
+GS 2020/068
 
 154.261
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
@@ -112,6 +118,7 @@ Beschluss
 31.10.2017
 30.10.2018
 05.11.2019
+03.11.2020
 
 Inkrafttreten
 01.01.2014
@@ -121,9 +128,11 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -139,5 +148,6 @@ GS 2016/042
 GS 2017/040
 GS 2018/034
 GS 2019/058
+GS 2020/068
 
 3
