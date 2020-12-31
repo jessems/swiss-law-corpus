@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189532/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.08.2020)
+vom 22.02.1995 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -1243,8 +1243,8 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2002
 01.01.2001
+01.01.2002
 01.08.2001
 01.01.2002
 01.01.2002
@@ -1557,8 +1557,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-aufgehoben
 Inhalt geändert
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2726,18 +2726,21 @@ Anhang 05A
 20.11.2019
 20.11.2019
 24.06.2020
+02.12.2020
 
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
 01.08.2020
+01.01.2021
 
 Anhang 05B
 Anhang 05C
 Anhang 05A
 Anhang 05C
 Anhang 04B
+Anhang 05A
 
 Änderung
 Inhalt geändert
@@ -2769,6 +2772,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
 18-086
@@ -2792,6 +2797,7 @@ BAG-Fundstelle
 19-084
 19-084
 20-066
+20-133
 
 27
 
@@ -3418,9 +3424,9 @@ Anhang 02C
 01.01.2000
 01.08.2000
 01.01.2001
-01.01.2001
 01.08.2001
 01.01.2002
+01.01.2001
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3437,8 +3443,8 @@ Anhang 02C
 01.01.2013
 01.01.2013
 01.01.2014
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2019
@@ -4072,6 +4078,14 @@ Anhang 05A
 01.01.2020
 
 Anhang 05A
+Anhang 05A
+
+20.11.2019
+02.12.2020
+
+01.01.2020
+01.01.2021
+
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -4090,8 +4104,6 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
-Anhang 05C
-Anhang 05C
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -4101,7 +4113,6 @@ Anhang 05C
 Anhang 05C
 Anhang 05C
 
-20.11.2019
 20.12.1995
 24.04.1996
 20.11.1996
@@ -4128,10 +4139,7 @@ Anhang 05C
 23.12.2009
 27.10.2010
 03.12.2014
-23.10.2019
-20.11.2019
 
-01.01.2020
 01.03.1996
 01.07.1996
 01.01.1997
@@ -4158,8 +4166,6 @@ Anhang 05C
 01.03.2010
 01.01.2011
 01.02.2015
-01.01.2020
-01.01.2020
 
 Änderung
 Inhalt geändert
@@ -4179,6 +4185,8 @@ geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+Name und Inhalt
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4205,8 +4213,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
 00-2
@@ -4224,6 +4230,7 @@ BAG-Fundstelle
 19-062
 19-076
 19-084
+20-133
 96-10
 96-35
 97-1
@@ -4250,14 +4257,14 @@ BAG-Fundstelle
 10-10
 10-108
 15-4
-19-062
-19-078
 
 154.21
 
 34
 
 Element
+Anhang 05C
+Anhang 05C
 Anhang 05C
 Anhang 06
 Anhang 06
@@ -4289,6 +4296,8 @@ Anhang 07
 Anhang 07
 
 Beschluss
+23.10.2019
+20.11.2019
 20.11.2019
 18.10.1995
 27.11.2002
@@ -4320,6 +4329,8 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2020
+01.01.2020
 01.01.2020
 01.01.1996
 01.01.2003
@@ -4363,8 +4374,6 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
-Anhang 08
-Anhang 08
 
 17.09.1997
 21.01.1998
@@ -4379,8 +4388,6 @@ Anhang 08
 20.06.2007
 29.10.2008
 29.10.2008
-14.10.2009
-22.09.2010
 
 01.01.1998
 01.04.1998
@@ -4395,10 +4402,10 @@ Anhang 08
 01.09.2007
 01.01.2009
 01.01.2009
-01.01.2010
-01.01.2011
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4442,10 +4449,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+19-062
+19-078
 19-084
 95-86
 03-4
@@ -4488,11 +4495,11 @@ BAG-Fundstelle
 07-75
 08-124
 08-125
-09-118
-10-76
 
 35
 Element
+Anhang 08
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4525,6 +4532,8 @@ Anhang 10
 
 154.21
 Beschluss
+14.10.2009
+22.09.2010
 24.11.2010
 04.05.2011
 26.10.2011
@@ -4556,6 +4565,8 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.01.2010
+01.01.2011
 01.02.2011
 01.08.2011
 01.01.2012
@@ -4600,6 +4611,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -4618,6 +4631,8 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+09-118
+10-76
 10-104
 11-44
 11-125
@@ -7449,22 +7464,23 @@ BSG 215.326.2
 
 Anhang 5A: Gebührentarif der Sicherheitsdirektion
 (ohne SVSA und Kapo)
-(Stand 01.01.2020)
+(Stand 01.01.2021)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
 1.1–1.6
-2. – 2.1
-3.
-3.1
-3.1.1
+1.7
+1.8
 
 3.1.1.8
 3.1.1.9
 
 Generalsekretariat
 ...
+Prüfung eines Gesuchs um Bewilligung von Kleinspielen
+Kontrolle auf den Grundstücken und in den Räumlichkeiten, die für die Durchführung
+von Kleinspielen bestimmt sind oder damit im Zusammenhang stehen
 ...
 Amt für Bevölkerungsdienste
 Abteilung Zivilstands- und Bürgerrechtsdienst
@@ -7474,7 +7490,8 @@ Erteilung des Kantonsbürgerrechts an Schweizerinnen und Schweizer pro Gesuch
 Prüfung und Beurkundung des kommunalen Einbürgerungsentscheids bei bestehendem Kantonsbürgerrecht pro Gesuch (Art. 8 Abs. 1 KBüG)
 Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Einzelpersonen mit oder ohne minderjährige Kinder pro Gesuch (Art. 16
 KBüG)
-Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, mit oder ohne minderjährige Kinder pro Gesuch (Art. 16 KBüG)
+Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft
+leben, mit oder ohne minderjährige Kinder pro Gesuch (Art. 16 KBüG)
 Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an minderjährige Ausländerinnen und Ausländer, die sich ohne ihre Eltern einbürgern lassen
 (Art. 16 KBüG)
 Nichtigerklärung der ordentlichen Einbürgerung (Art. 36 Abs. 3 BüG2)
@@ -7490,8 +7507,11 @@ Abweisung des Einbürgerungsgesuchs
 3.1.1.11
 
 Sistierung oder Trennung des Einbürgerungsgesuchs
-Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens bei Gesuchen von ausländischen Einzelpersonen mit oder ohne minderjährige Kinder
 
+2. – 2.1
+3.
+3.1
+3.1.1
 3.1.1.1
 3.1.1.2
 3.1.1.3
@@ -7502,13 +7522,14 @@ Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungs
 3.1.1.6
 3.1.1.7
 
-3.1.1.12
-
 1
 2
 
 BSG 121.1
 SR 141.0
+
+50 bis 400
+50 bis 200
 
 120
 80
@@ -7521,17 +7542,16 @@ SR 141.0
 120
 120
 bis 480
-Gleiche
-Gebühr wie
-Ziff. 3.1.1.1
-bis 3.1.1.5
+Gleiche Gebühr wie Ziff.
+3.1.1.1 bis
+3.1.1.5
 kostenfrei
-240 bis 1000
 
 2
 
 154.21-A5A
 Taxpunkte
+3.1.1.12
 
 3.1.1.13
 
@@ -7548,6 +7568,7 @@ Taxpunkte
 5.
 5.1
 
+Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens bei Gesuchen von ausländischen Einzelpersonen mit oder ohne minderjährige Kinder
 Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens bei Gesuchen von ausländischen Personen, die miteinander verheiratet
 sind oder in eingetragener Partnerschaft leben, mit oder ohne minderjährige Kinder
 Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens bei Gesuchen von minderjährigen Ausländerinnen und Ausländern, die
@@ -7598,10 +7619,6 @@ pro Schutzraum über 101 SP
 Abnahme der fertiggestellten Schutzräume nach den «Technischen Weisungen für
 5.4
 spezielle Schutzräume, TWS 1982», pro Schutzraum
-5.4.1
-...
-5.4.2
-...
 
 1
 2
@@ -7612,6 +7629,8 @@ SR 210
 SR 211.112.2
 BSG 212.121
 BSG 123.22
+
+240 bis 1000
 
 240 bis 1500
 
@@ -7643,7 +7662,8 @@ kostenfrei
 
 154.21-A5A
 Taxpunkte
-
+5.4.1
+5.4.2
 5.5
 5.6
 5.7
@@ -7653,6 +7673,8 @@ Taxpunkte
 5.11
 5.12
 
+...
+...
 Bei nachträglichen Projektänderungen und Änderungsgesuchen von bestehenden
 Schutzräumen bzw. für ausserordentliche Abnahmen können die Tarife gemäss 5.1
 bis 5.4 bis zum zweifachen erhöht werden.
