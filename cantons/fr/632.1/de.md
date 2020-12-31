@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/18527/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/220368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
 
 632.1
 Gesetz über die Gemeindesteuern (GStG)
-vom 10.05.1963 (Fassung in Kraft getreten am 01.01.2018)
+vom 10.05.1963 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Botschaft des Staatsrates vom 9. November 1962;
@@ -28,7 +28,7 @@ Steuerautonomie
 Die politischen Gemeinden besitzen von sich aus das Recht, Personen und
 Güter zu besteuern.
 2
-Den gemäss den Gesetzen über das Erziehungswesen errichteten Schulkreisen wird das Besteuerungsrecht zuerkannt.
+…
 3
 Es gibt ordentliche und besondere Steuern.
 4
@@ -61,7 +61,7 @@ Die juristischen Personen im Sinne der Absätze 2–5 entrichten überdies die
 in Artikel 25 vorgesehenen öffentlich-rechtlichen Abgaben.
 7
 Die vom Staatsrat gewährten Steuererleichterungen für Unternehmen, die
-neu eröffnet werden, erstrecken sich auf die Gemeinde- und Schulgemeindesteuern.
+neu eröffnet werden, erstrecken sich auf die Gemeindesteuern.
 5
 
 2
@@ -251,11 +251,10 @@ Vergnügungssteuer, Handelssteuer, Hundesteuer
 1
 Die Gemeinden können folgende Steuern erheben:
 a) eine Steuer auf Vorstellungen und Vergnügungsanlässen;
-b) eine Steuer auf Spielapparaten, die jährlich und je Apparat 400 Franken
-nicht übersteigen darf;
-c) eine Steuer auf automatischen Warenverteilern, die jährlich und pro
-Apparat 200 Franken nicht übersteigen darf;
-d) eine Steuer auf dem Wander- oder zeitweiligen Gewerbe;
+b) eine Steuer auf Geschicklichkeitsgrossspielen, die jährlich und pro Apparat 100 Franken nicht übersteigen darf;
+c) eine Steuer auf Verteilautomaten, die jährlich und pro Apparat 200
+Franken nicht übersteigen darf;
+d) eine Steuer auf dem zeitweiligen Gewerbe;
 e) eine Hundesteuer.
 2
 Der Staatsrat kann ihnen die Befugnis zur Erhebung weiterer Abgaben erteilen.
@@ -319,7 +318,11 @@ Art. 33a
 
 …
 
+5 Schulsteuern
+Art. 34
 1)
+
+…
 
 Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
@@ -329,20 +332,6 @@ Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 Gemeindesteuern – G
 
-5 Schulsteuern
-Art. 34
-Steuermasse und Steuersatz
-1
-Die Gemeinden und die öffentlichen Schulkreise können Steuern in der in
-den Artikeln 27, 28 und 29 vorgesehenen Form zur Erfüllung folgender Aufgaben erheben:
-a) zum Bau, zum Umbau und zum Unterhalt der Schulhäuser,
-b) für die Besoldung der Lehrer und Lehrerinnen.
-2
-...
-3
-Alle übrigen Schulauslagen, die nicht durch Erträge besonderer Stiftungen
-gedeckt werden, sind aus der Gemeindekasse zu bestreiten und dürfen unter
-keinen Umständen Gegenstand einer besonderen Steuer bilden.
 Art. 35
 
 …
@@ -360,44 +349,30 @@ Art. 37
 Gemeinsame Bestimmungen
 
 Art. 38
-
-Zuständigkeit und verschiedene Bestimmungen
-
-Für die Beschlussfassung über die Erhebung einer Steuer und die Festsetzung des Steuerfusses oder Steuersatzes sind die Gemeindeversammlung
-oder der Generalrat und die Versammlung des Schulkreises zuständig.
+Zuständigkeiten und verschiedene Bestimmungen
+1
+Die Zuständigkeiten und Verfahren im Bereich der Gemeindesteuern werden in der Gesetzgebung über den Finanzhaushalt der Gemeinden geregelt.
 2
-Die Einberufung der Versammlung oder des Generalrates enthält den Steuervorschlag.
+…
 3
-Der Beschluss der Versammlung oder des Generalrates wird für eine unbestimmte Dauer gefasst.
+…
 4
-Vorbehalten bleibt das in Artikel 52 des Gemeindegesetzes vorgesehene Referendum.
-1
-
+…
 Art. 39
-Mitteilung an das Amt für Gemeinden
-1
-Beschlüsse der Versammlungen oder des Generalrates betreffend die
-Gemeinde- oder Schulsteuern sind dem Amt für Gemeinden mitzuteilen.
 
-7
-
-632.1
-
-Gemeindesteuern – G
+…
 
 Art. 40
-Steuerzwang
-1
-Weigern sich eine Gemeinde oder ein Schulkreis, die durch ihre finanzielle
-Lage erforderte Steuererhebung vorzunehmen, so kann der Staatsrat sie dazu
-anhalten und nötigenfalls selber beschliessen, welche Steuern zu erheben sind
-und zu welchen Ansätzen.
+
+…
+
 Art. 41
 Einschätzung und Bezug
 1
-Die Gemeinden und Schulkreise können die Einschätzung für ihre besonderen Steuern selbst vornehmen . Die Gemeinden bestimmen den Steuerwert
-von Liegenschaften, die in Anwendung des Gesetzes über die Kantonssteuern
-von den Steuern befreit, jedoch aufgrund des vorliegenden Gesetzes der Steuerpflicht unterstellt sind.
+Die Gemeinden können die Einschätzung für ihre besonderen Steuern selbst
+vornehmen . Die Gemeinden bestimmen den Steuerwert von Liegenschaften,
+die in Anwendung des Gesetzes über die Kantonssteuern von den Steuern befreit, jedoch aufgrund des vorliegenden Gesetzes der Steuerpflicht unterstellt
+sind.
 2
 Sie erstellen alljährlich das Bezugsrodel und stellen den Steuerpflichtigen
 die Steuerrechnung zu.
@@ -412,7 +387,13 @@ Rechtsmittel
 Unter Vorbehalt von Absatz 1bis kann die steuerpflichtige Person innert 30
 Tagen seit Eröffnung der Veranlagung oder der Steuerrechnung bei der
 Gemeindebehörde Einsprache erheben.
-1bis
+
+7
+
+632.1
+
+Gemeindesteuern – G
+
 Werden die Gemeindesteuern durch die Kantonale Steuerverwaltung bezogen, so sind die Rechtsmittel anwendbar, die für die entsprechenden
 Kantonssteuern gelten.
 2
@@ -423,18 +404,13 @@ Rechtsmittelbestimmungen des Gesetzes über die Kantonssteuern und im übrigen n
 4
 Entscheide über Einregistrierungsgebühren sind nach dem Gesetz betreffend
 die Einregistrierungsgebühren anfechtbar.
+1bis
+
 Art. 43
 Streitigkeiten über die Ausübung der Steuerhoheit
 1
-Streitigkeiten über die Ausübung der Steuerhoheit unter Gemeinden und
-Schulkreisen werden vom Kantonsgericht entschieden.
-
-8
-
-632.1
-
-Gemeindesteuern – G
-
+Streitigkeiten über die Ausübung der Steuerhoheit unter Gemeinden werden
+vom Kantonsgericht entschieden.
 Art. 44
 Inkasso – Grundsatz
 1
@@ -463,6 +439,13 @@ Kantonssteuern.
 2
 Die Bezahlung der Liegenschaftssteuer wird für die zwei vorangehenden
 Steuerjahre und für das laufende Steuerjahr durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB).
+
+8
+
+632.1
+
+Gemeindesteuern – G
+
 Art. 47a Übergangsbestimmungen – Wechsel zur jährlichen Besteuerung
 1
 Der massgebende Steuerwert für die Erhebung der von den natürlichen Personen für das Jahr 2001 geschuldeten Liegenschaftssteuer entspricht dem für
@@ -476,6 +459,27 @@ Aufhebung bisheriger Bestimmungen
 1
 Es sind sämtliche diesem Gesetz zuwiderlaufenden Bestimmungen aufgehoben und insbesondere:
 a) der Artikel 56 des Gesetzes vom 17. Mai 1884 über den Primarschulunterricht;
+b) das Gesetz vom 2. Mai 1922 über die Gemeinde- und Pfarreisteuern,
+abgeändert durch Gesetz vom 7. Mai 1926;
+c) das Gesetz vom 8. Mai 1930 zur Revision des Artikels 14 des revidierten Gesetzes vom 2. Mai 1922 über die Gemeinde- und Pfarreisteuern;
+d) das Gesetz vom 8. Mai 1945 zur Abänderung der Artikel 5 und 20 des
+Gesetzes vom 7. Mai 1926 über die Gemeinde- und Pfarreisteuern;
+e) das Gesetz vom 9. Mai 1946 betreffend Ergänzung des Gesetzes vom
+7. Mai 1926 über die Gemeinde- und Pfarreisteuern;
+f)
+der Artikel 93 des Gesetzes vom 11. Mai 1950 über die Staatssteuern;
+g) der Artikel 9 Abs. 3 und 4 des Tarifs über die Einregistrierungsgebühren vom 4. Mai 1934.
+Art. 49
+1
+Der Staatsrat ist mit der Veröffentlichung und der Promulgierung dieses Gesetzes beauftragt. 2)
+2
+Das Gesetz kann rückwirkend in Kraft gesetzt werden.
+
+2)
+
+Datum des Inkrafttretens: 1. Januar 1964; ausgenommen sind die Artikel 1 bis 11 und 34 bis
+37, die am 1. Januar 1963 in Kraft getreten sind (StRB 26.7.1963). Für den Artikel 4 Abs. 3,
+Datum auf den 1.1.1964 verschoben (StRB 18.10.1963).
 
 9
 
@@ -483,37 +487,8 @@ a) der Artikel 56 des Gesetzes vom 17. Mai 1884 über den Primarschulunterricht;
 
 Gemeindesteuern – G
 
-b)
-c)
-d)
-e)
-f)
-g)
-
-das Gesetz vom 2. Mai 1922 über die Gemeinde- und Pfarreisteuern,
-abgeändert durch Gesetz vom 7. Mai 1926;
-das Gesetz vom 8. Mai 1930 zur Revision des Artikels 14 des revidierten Gesetzes vom 2. Mai 1922 über die Gemeinde- und Pfarreisteuern;
-das Gesetz vom 8. Mai 1945 zur Abänderung der Artikel 5 und 20 des
-Gesetzes vom 7. Mai 1926 über die Gemeinde- und Pfarreisteuern;
-das Gesetz vom 9. Mai 1946 betreffend Ergänzung des Gesetzes vom
-7. Mai 1926 über die Gemeinde- und Pfarreisteuern;
-der Artikel 93 des Gesetzes vom 11. Mai 1950 über die Staatssteuern;
-der Artikel 9 Abs. 3 und 4 des Tarifs über die Einregistrierungsgebühren vom 4. Mai 1934.
-
-Art. 49
-1
-Der Staatsrat ist mit der Veröffentlichung und der Promulgierung dieses Gesetzes beauftragt. 2)
-2
-Das Gesetz kann rückwirkend in Kraft gesetzt werden.
-
 Genehmigung
 Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
-
-2)
-
-Datum des Inkrafttretens: 1. Januar 1964; ausgenommen sind die Artikel 1 bis 11 und 34 bis
-37, die am 1. Januar 1963 in Kraft getreten sind (StRB 26.7.1963). Für den Artikel 4 Abs. 3,
-Datum auf den 1.1.1964 verschoben (StRB 18.10.1963).
 
 10
 
@@ -1075,6 +1050,21 @@ Beschluss
 10.02.2012
 15.06.2012
 11.10.2017
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+17.09.2020
 
 Berührtes Element
 Art. 2
@@ -1094,6 +1084,21 @@ Art. 47
 Art. 47
 Art. 15
 Art. 9
+Art. 1 Abs. 2
+Art. 2 Abs. 7
+Art. 23 Abs. 1, c)
+Art. 23 Abs. 1, d)
+Art. 34
+Art. 38
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 39
+Art. 40
+Art. 41 Abs. 1
+Art. 43 Abs. 1
+Art. 23 Abs. 1, b)
 
 Änderungstyp
 geändert
@@ -1110,6 +1115,21 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1132,6 +1152,21 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Quelle (ASF seit 2002)
 2002_120
@@ -1151,6 +1186,21 @@ Quelle (ASF seit 2002)
 2012_016
 2012_052
 2017_085
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2020_120
 
 Inkrafttreten
 01.01.1964
@@ -1161,25 +1211,10 @@ Inkrafttreten
 01.01.1998
 01.01.1992
 01.01.2001
+01.01.2021
 01.01.1963
 01.01.1998
 01.01.1995
-01.01.2001
-01.01.2002
-01.01.2003
-01.01.2007
-01.01.2009
-01.01.1963
-01.01.1995
-01.01.2001
-01.01.1964
-01.01.2001
-01.01.1963
-01.01.1963
-01.01.1963
-01.01.1995
-01.01.2001
-01.01.1963
 01.01.2001
 
 Quelle (ASF seit 2002)
@@ -1191,25 +1226,10 @@ BL/AGS 1984 f 144 / d 148
 BL/AGS 1990 f 413 / d 419
 BL/AGS 1991 f 448 / d 455
 BL/AGS 2000 f 267 / d 259
+2018_021
 BL/AGS 1963 f 46 / d 46
 BL/AGS 1990 f 413 / d 419
 BL/AGS 1994 f 340 / d 344
-BL/AGS 2000 f 267 / d 259
-BL/AGS 2000 f 665 / d 643
-2002_120
-2006_127
-2008_101
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1994 f 340 / d 344
-BL/AGS 2000 f 267 / d 259
-BL/AGS 1963 f 46 / d 46
-BL/AGS 2000 f 267 / d 259
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1994 f 340 / d 344
-BL/AGS 2000 f 267 / d 259
-BL/AGS 1963 f 46 / d 46
 BL/AGS 2000 f 267 / d 259
 
 Änderungstabelle – Nach Artikel
@@ -1222,14 +1242,53 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 2
 Art. 2
 Art. 2
 Art. 2
 Art. 2
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+
+Beschluss
+10.05.1963
+26.09.1990
+10.05.1963
+07.07.1972
+18.06.1984
+26.09.1990
+25.09.1991
+06.06.2000
+22.03.2018
+10.05.1963
+26.09.1990
+21.06.1994
+06.06.2000
+
+13
+
+632.1
+
+Gemeindesteuern – G
+Berührtes Element
 Art. 2
 Art. 2
 Art. 2
 Art. 2
+Art. 2 Abs. 7
 Art. 3
 Art. 3
 Art. 3
@@ -1242,73 +1301,6 @@ Art. 5
 Art. 5
 Art. 6
 Art. 6
-
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-
-Beschluss
-10.05.1963
-26.09.1990
-10.05.1963
-07.07.1972
-18.06.1984
-26.09.1990
-25.09.1991
-06.06.2000
-10.05.1963
-26.09.1990
-21.06.1994
-06.06.2000
-19.10.2000
-14.11.2002
-31.10.2006
-05.09.2008
-10.05.1963
-21.06.1994
-06.06.2000
-10.05.1963
-06.06.2000
-10.05.1963
-10.05.1963
-10.05.1963
-21.06.1994
-06.06.2000
-10.05.1963
-06.06.2000
-
-13
-
-632.1
-
-Gemeindesteuern – G
-Berührtes Element
 Art. 7
 Art. 7
 Art. 7
@@ -1339,23 +1331,30 @@ Art. 19
 Art. 20
 Art. 22
 Art. 23
+Art. 23 Abs. 1, b)
+Art. 23 Abs. 1, c)
+Art. 23 Abs. 1, d)
 Art. 24
 Art. 24
-Art. 24
-Art. 27
-Art. 27
-Art. 28
-Art. 29
-Art. 29
-Art. 30
-Art. 30
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 33a
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
 eingefügt
 geändert
 aufgehoben
@@ -1389,20 +1388,27 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 geändert
-aufgehoben
 geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 Beschluss
+19.10.2000
+14.11.2002
+31.10.2006
+05.09.2008
+22.03.2018
+10.05.1963
+21.06.1994
+06.06.2000
+10.05.1963
+06.06.2000
+10.05.1963
+10.05.1963
+10.05.1963
+21.06.1994
+06.06.2000
+10.05.1963
+06.06.2000
 10.05.1963
 21.06.1994
 06.06.2000
@@ -1433,23 +1439,32 @@ Beschluss
 07.07.1972
 14.12.1967
 25.09.1997
+17.09.2020
+22.03.2018
+22.03.2018
 25.09.1980
 14.11.2002
-08.10.2008
-26.09.1990
-21.06.1994
-26.09.1990
-10.05.1979
-26.09.1990
-14.02.1974
-26.09.1990
-25.09.1991
-26.09.1990
-26.09.1990
-26.09.1990
-25.11.1994
+
+14
 
 Inkrafttreten
+01.01.2002
+01.01.2003
+01.01.2007
+01.01.2009
+01.01.2021
+01.01.1963
+01.01.1995
+01.01.2001
+01.01.1964
+01.01.2001
+01.01.1963
+01.01.1963
+01.01.1963
+01.01.1995
+01.01.2001
+01.01.1963
+01.01.2001
 01.01.1963
 01.01.1995
 01.01.2001
@@ -1480,49 +1495,30 @@ Inkrafttreten
 01.01.1973
 01.01.1968
 01.01.1999
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.1982
 01.01.2003
-01.01.2009
-01.01.1998
-01.01.1995
-01.01.1998
-01.01.1980
-01.01.1998
-18.03.1974
-01.01.1998
-01.01.1992
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-
-Art. 33a
-Art. 34
-Art. 34
-Art. 34
-Art. 35
-
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-
-25.11.1994
-10.05.1963
-10.05.1972
-25.09.1980
-10.05.1963
-
-01.07.1995
-01.01.1963
-01.01.1973
-01.01.1982
-01.01.1963
-
-14
 
 Quelle (ASF seit 2002)
+BL/AGS 2000 f 665 / d 643
+2002_120
+2006_127
+2008_101
+2018_021
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1994 f 340 / d 344
+BL/AGS 2000 f 267 / d 259
+BL/AGS 1963 f 46 / d 46
+BL/AGS 2000 f 267 / d 259
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1994 f 340 / d 344
+BL/AGS 2000 f 267 / d 259
+BL/AGS 1963 f 46 / d 46
+BL/AGS 2000 f 267 / d 259
 BL/AGS 1963 f 46 / d 46
 BL/AGS 1994 f 340 / d 344
 BL/AGS 2000 f 267 / d 259
@@ -1553,8 +1549,230 @@ BL/AGS 1972 f 160 / d 161
 BL/AGS 1972 f 160 / d 161
 BL/AGS 1967 f 114 / d 117
 BL/AGS 1997 f 450 / d 457
+2020_120
+2018_021
+2018_021
 BL/AGS 1980 f 163 / d 165
 2002_120
+
+632.1
+
+Gemeindesteuern – G
+Berührtes Element
+Art. 24
+Art. 27
+Art. 27
+Art. 28
+Art. 29
+Art. 29
+Art. 30
+Art. 30
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 33a
+Art. 33a
+
+Änderungstyp
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+
+Beschluss
+08.10.2008
+26.09.1990
+21.06.1994
+26.09.1990
+10.05.1979
+26.09.1990
+14.02.1974
+26.09.1990
+25.09.1991
+26.09.1990
+26.09.1990
+26.09.1990
+25.11.1994
+25.11.1994
+
+Inkrafttreten
+01.01.2009
+01.01.1998
+01.01.1995
+01.01.1998
+01.01.1980
+01.01.1998
+18.03.1974
+01.01.1998
+01.01.1992
+01.01.1998
+01.01.1998
+01.01.1998
+01.07.1995
+01.01.1998
+
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 35
+Art. 35
+Art. 36
+Art. 36
+Art. 37
+Art. 37
+Art. 38
+Art. 38
+Art. 38
+Art. 38
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 39
+Art. 39
+Art. 39
+Art. 39
+Art. 40
+Art. 40
+Art. 40
+Art. 41
+Art. 41
+Art. 41
+Art. 41
+Art. 41 Abs. 1
+Art. 42
+Art. 42
+Art. 42
+Art. 43
+Art. 43
+Art. 43
+
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+10.05.1963
+10.05.1972
+25.09.1980
+22.03.2018
+10.05.1963
+10.05.1972
+10.05.1963
+10.05.1972
+10.05.1963
+10.05.1972
+25.09.1980
+26.09.1990
+06.06.2000
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+25.09.1980
+26.09.1990
+14.11.2002
+22.03.2018
+25.09.1980
+26.09.1990
+22.03.2018
+26.09.1990
+21.06.1994
+01.05.1996
+06.06.2000
+22.03.2018
+25.09.1991
+06.06.2000
+08.01.2008
+26.09.1990
+25.09.1991
+08.01.2008
+
+01.01.1963
+01.01.1973
+01.01.1982
+01.01.2021
+01.01.1963
+01.01.1973
+01.01.1963
+01.01.1973
+01.01.1963
+01.01.1973
+01.01.1982
+01.01.1998
+01.01.2001
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.1982
+01.01.1998
+01.01.2003
+01.01.2021
+01.01.1982
+01.01.1998
+01.01.2021
+01.01.1998
+01.01.1995
+01.01.1997
+01.01.2001
+01.01.2021
+01.01.1992
+01.01.2001
+01.01.2008
+01.01.1998
+01.01.1992
+01.01.2008
+
+15
+
+Quelle (ASF seit 2002)
 2008_115
 BL/AGS 1990 f 413 / d 419
 BL/AGS 1994 f 340 / d 344
@@ -1568,41 +1786,51 @@ BL/AGS 1990 f 413 / d 419
 BL/AGS 1990 f 413 / d 419
 BL/AGS 1990 f 413 / d 419
 BL/AGS 1994 f 599 / d 604
+BL/AGS 1994 f 599 / d 604
 (+ BL/AGS 1990 f 413 / d
 419)
-BL/AGS 1994 f 599 / d 604
 BL/AGS 1963 f 46 / d 46
 BL/AGS 1972 f 101 / d 102
 BL/AGS 1980 f 163 / d 165
+2018_021
 BL/AGS 1963 f 46 / d 46
+BL/AGS 1972 f 101 / d 102
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1972 f 101 / d 102
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1972 f 101 / d 102
+BL/AGS 1980 f 163 / d 165
+BL/AGS 1990 f 413 / d 419
+BL/AGS 2000 f 267 / d 259
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+BL/AGS 1980 f 163 / d 165
+BL/AGS 1990 f 413 / d 419
+2002_120
+2018_021
+BL/AGS 1980 f 163 / d 165
+BL/AGS 1990 f 413 / d 419
+2018_021
+BL/AGS 1990 f 413 / d 419
+BL/AGS 1994 f 340 / d 344
+BL/AGS 1996 f 185 / d 187
+BL/AGS 2000 f 267 / d 259
+2018_021
+BL/AGS 1991 f 448 / d 455
+BL/AGS 2000 f 267 / d 259
+2008_001
+BL/AGS 1990 f 413 / d 419
+BL/AGS 1991 f 448 / d 455
+2008_001
 
 632.1
 
 Gemeindesteuern – G
 Berührtes Element
-Art. 35
-Art. 36
-Art. 36
-Art. 37
-Art. 37
-Art. 38
-Art. 38
-Art. 38
-Art. 39
-Art. 39
-Art. 39
-Art. 40
-Art. 40
-Art. 41
-Art. 41
-Art. 41
-Art. 41
-Art. 42
-Art. 42
-Art. 42
-Art. 43
-Art. 43
-Art. 43
+Art. 43 Abs. 1
 Art. 44
 Art. 45
 Art. 45
@@ -1621,28 +1849,6 @@ Art. 47b
 Art. 49
 
 Änderungstyp
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1662,29 +1868,7 @@ eingefügt
 eingefügt
 
 Beschluss
-10.05.1972
-10.05.1963
-10.05.1972
-10.05.1963
-10.05.1972
-25.09.1980
-26.09.1990
-06.06.2000
-25.09.1980
-26.09.1990
-14.11.2002
-25.09.1980
-26.09.1990
-26.09.1990
-21.06.1994
-01.05.1996
-06.06.2000
-25.09.1991
-06.06.2000
-08.01.2008
-26.09.1990
-25.09.1991
-08.01.2008
+22.03.2018
 06.06.2000
 25.09.1991
 21.06.1994
@@ -1702,32 +1886,10 @@ Beschluss
 17.10.2001
 10.05.1963
 
-15
+16
 
 Inkrafttreten
-01.01.1973
-01.01.1963
-01.01.1973
-01.01.1963
-01.01.1973
-01.01.1982
-01.01.1998
-01.01.2001
-01.01.1982
-01.01.1998
-01.01.2003
-01.01.1982
-01.01.1998
-01.01.1998
-01.01.1995
-01.01.1997
-01.01.2001
-01.01.1992
-01.01.2001
-01.01.2008
-01.01.1998
-01.01.1992
-01.01.2008
+01.01.2021
 01.01.2001
 01.01.1992
 01.01.1995
@@ -1746,29 +1908,7 @@ Inkrafttreten
 01.01.1963
 
 Quelle (ASF seit 2002)
-BL/AGS 1972 f 101 / d 102
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1972 f 101 / d 102
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1972 f 101 / d 102
-BL/AGS 1980 f 163 / d 165
-BL/AGS 1990 f 413 / d 419
-BL/AGS 2000 f 267 / d 259
-BL/AGS 1980 f 163 / d 165
-BL/AGS 1990 f 413 / d 419
-2002_120
-BL/AGS 1980 f 163 / d 165
-BL/AGS 1990 f 413 / d 419
-BL/AGS 1990 f 413 / d 419
-BL/AGS 1994 f 340 / d 344
-BL/AGS 1996 f 185 / d 187
-BL/AGS 2000 f 267 / d 259
-BL/AGS 1991 f 448 / d 455
-BL/AGS 2000 f 267 / d 259
-2008_001
-BL/AGS 1990 f 413 / d 419
-BL/AGS 1991 f 448 / d 455
-2008_001
+2018_021
 BL/AGS 2000 f 267 / d 259
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1994 f 340 / d 344

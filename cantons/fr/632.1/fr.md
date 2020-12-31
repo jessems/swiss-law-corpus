@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/18527/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/220368/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
 
 632.1
 Loi sur les impôts communaux (LICo)
-du 10.05.1963 (version entrée en vigueur le 01.01.2018)
+du 10.05.1963 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d'Etat, du 9 novembre 1962;
@@ -28,8 +28,7 @@ Autonomie fiscale
 Les communes politiques ont en propre la faculté d'imposer les personnes et
 les biens.
 2
-Le droit d'imposition est reconnu aux cercles scolaires créés en conformité
-des lois sur l'instruction.
+…
 3
 Les impôts sont appelés ordinaires ou spéciaux.
 4
@@ -61,7 +60,7 @@ dans le canton ou sur le plan suisse sont assujetties à la contribution immobil
 6
 Les personnes morales visées aux alinéas 2 à 5 paient en outre les contributions de droit public prévues à l'article 25.
 7
-Les allégements fiscaux accordés par le Conseil d'Etat aux entreprises nouvellement créées s'étendent aux impôts communaux et des cercles scolaires.
+Les allégements fiscaux accordés par le Conseil d'Etat aux entreprises nouvellement créées s'étendent aux impôts communaux.
 5
 
 2
@@ -100,7 +99,6 @@ Art. 5
 Coefficients de l'impôt sur le bénéfice et sur le capital
 1
 Le coefficient de l'impôt sur le bénéfice et sur le capital est fixé dans les li mites de l'article 4 al. 1.
-
 2
 
 632.1
@@ -255,11 +253,11 @@ Impôts sur divertissements, commerce, chiens
 1
 Les communes sont autorisées à prélever:
 a) un impôt sur les spectacles et divertissements;
-b) un impôt sur les appareils de jeu, dont le montant ne peut dépasser 400
-francs par an et par appareil;
+b) un impôt sur les jeux d'adresse de grande envergure, dont le montant ne
+peut dépasser 100 francs par an et par appareil;
 c) un impôt sur les appareils automatiques de distribution, dont le montant
 ne peut dépasser 200 francs par an et par appareil;
-d) un impôt sur le commerce ambulant ou temporaire;
+d) un impôt sur le commerce temporaire;
 e) un impôt sur les chiens.
 2
 Le Conseil d'Etat peut les autoriser à prélever d'autres taxes.
@@ -324,6 +322,18 @@ Art. 33a
 
 …
 
+5
+
+Impôts scolaires
+
+Art. 34
+
+…
+
+Art. 35
+
+…
+
 1)
 
 Actuellement: Direction des institutions, de l'agriculture et des forêts.
@@ -333,25 +343,6 @@ Actuellement: Direction des institutions, de l'agriculture et des forêts.
 632.1
 
 Impôts communaux – L
-
-5
-
-Impôts scolaires
-
-Art. 34
-Assiette et taux
-1
-Les communes et les cercles scolaires publics peuvent prélever des impôts,
-dans la forme prévue aux articles 27, 28 et 29 pour subvenir:
-a) à l'établissement, à la reconstruction ou à l'entretien des bâtiments scolaires;
-b) au paiement du traitement des instituteurs et institutrices.
-2
-...
-3
-Toutes les autres dépenses scolaires non couvertes par les revenus de fondations spéciales sont prélevées sur la caisse communale et ne peuvent, en aucun cas, faire l'objet d'un impôt spécial.
-Art. 35
-
-…
 
 Art. 36
 
@@ -366,46 +357,31 @@ Art. 37
 Dispositions communes
 
 Art. 38
-
 Compétence et règles diverses
-
-Il appartient à l'assemblée communale ou au conseil général et à l'assemblée
-du cercle scolaire de décider le prélèvement d'un impôt et d'en fixer le coeffi cient ou le taux.
+1
+Les compétences et procédures en matière d'impôts communaux sont régies
+par la législation sur les finances communales.
 2
-La convocation de l'assemblée ou du conseil général contient le projet d'imposition.
+…
 3
-La décision de l'assemblée ou du conseil général est prise pour une durée indéterminée.
+…
 4
-Le référendum prévu à l'article 52 de la loi sur les communes est réservé.
-1
-
+…
 Art. 39
-Communication au Service des communes
-1
-Les décisions des assemblées ou du conseil général relatives aux impôts
-communaux ou scolaires sont communiquées au Service des communes.
+
+…
+
 Art. 40
 
-Contrainte à l'imposition
-
-Si une commune ou un cercle scolaire refusent de recourir à l'imposition
-qu'exige leur situation financière, le Conseil d'Etat peut les y contraindre et,
-au besoin, décider quels impôts devront être perçus et à quels taux.
-1
-
-7
-
-632.1
-
-Impôts communaux – L
+…
 
 Art. 41
 Taxation et perception
 1
-Les communes et les cercles scolaires peuvent procéder à la taxation pour
-leurs impôts spéciaux. Les communes fixent la valeur fiscale des immeubles,
-exonérés selon la loi sur les impôts cantonaux, mais qui sont imposables en
-vertu de la présente loi.
+Les communes peuvent procéder à la taxation pour leurs impôts spéciaux.
+Les communes fixent la valeur fiscale des immeubles, exonérés selon la loi
+sur les impôts cantonaux, mais qui sont imposables en vertu de la présente
+loi.
 2
 Ils établissent chaque année le rôle de perception et notifient les bordereaux
 d'impôts.
@@ -426,17 +402,24 @@ En cas de perception des impôts communaux par le Service cantonal des
 contributions, les voies de droit sont celles qui s'appliquent aux impôts cantonaux correspondants.
 2
 La décision sur réclamation est sujette à recours au Tribunal cantonal.
-3
+7
+
+632.1
+
+Impôts communaux – L
+
 La procédure est régie par l'application analogique des dispositions de la loi
 sur les impôts cantonaux relatives aux voies de droit et, pour le surplus, par le
 code de procédure et de juridiction administrative.
 4
 Les décisions concernant les droits d'enregistrement sont attaquables
 conformément à la loi sur les droits d'enregistrement.
+3
+
 Art. 43
 Conflits de souveraineté
 1
-Le Tribunal cantonal connaît des conflits de souveraineté fiscale qui surgissent entre communes ou cercles scolaires.
+Le Tribunal cantonal connaît des conflits de souveraineté fiscale qui surgissent entre communes.
 Art. 44
 Encaissement – Principe
 1
@@ -445,16 +428,9 @@ fixe le terme général d'échéance et le nombre d'acomptes, à moins que la pe
 2
 En cas de perception par le Service cantonal des contributions, la perception
 est régie exclusivement par les prescriptions relatives à l'impôt cantonal correspondant.
-8
-
-632.1
-
-Impôts communaux – L
-
+3
 Pour le surplus, les règles relatives à l'impôt cantonal de même nature sont
 applicables par analogie.
-3
-
 Art. 45
 Encaissement – Exception
 1
@@ -475,6 +451,13 @@ Art. 47a Dispositions transitoires – Passage à la taxation annuelle
 1
 La valeur fiscale déterminante pour la perception de la contribution immobilière de l'année 2001 due par les personnes physiques correspond à celle qui
 a été fixée pour la période fiscale 1999/2000.
+
+8
+
+632.1
+
+Impôts communaux – L
+
 Art. 47b Dispositions transitoires – Perception de l'impôt
 1
 Le conseil communal peut décider que les règles concernant la perception
@@ -495,16 +478,7 @@ e) la loi du 9 mai 1946 complétant celle du 7 mai 1926 sur les impôts
 communaux et paroissiaux;
 f)
 l'article 93 de la loi du 11 mai 1950 sur les impôts cantonaux;
-9
-
-632.1
-
-Impôts communaux – L
-
-g)
-
-l'article 9, al. 3 et 4, du tarif des droits d'enregistrement du 4 mai 1934.
-
+g) l'article 9, al. 3 et 4, du tarif des droits d'enregistrement du 4 mai 1934.
 Art. 49
 1
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente
@@ -513,8 +487,8 @@ loi; il fixera la date de son entrée en vigueur. 2)
 L'entrée en vigueur peut être munie d'effet rétroactif.
 
 Approbation
-La modification du 08.09.2011 a été approuvée par le Département fédéral
-de justice et police le 21.12.2011.
+La modification du 08.09.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
 2)
 
@@ -522,7 +496,7 @@ Date d'entrée en vigueur: 1er janvier 1964, à l'exception des articles 1 à 11
 entrés en vigueur le 1er janvier 1963 (ACE 26.7.1963); pour l'article 4 al. 3, date reportée au
 1.1.1964 (ACE 18.10.1963).
 
-10
+9
 
 632.1
 
@@ -684,7 +658,7 @@ abrogé
 modifié
 modifié
 
-11
+10
 
 Entrée en
 vigueur
@@ -1002,7 +976,7 @@ modifié
 01.01.2002
 01.01.2001
 
-12
+11
 
 Source (ROF depuis 2002)
 BL/AGS 1990 f 413 / d 419
@@ -1083,6 +1057,21 @@ Elément touché
 10.02.2012
 15.06.2012
 11.10.2017
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+17.09.2020
 
 Art. 47a
 Art. 47b
@@ -1103,6 +1092,21 @@ Art. 47
 Art. 47
 Art. 15
 Art. 9
+Art. 1 al. 2
+Art. 2 al. 7
+Art. 23 al. 1, c)
+Art. 23 al. 1, d)
+Art. 34
+Art. 38
+Art. 38 al. 1
+Art. 38 al. 2
+Art. 38 al. 3
+Art. 38 al. 4
+Art. 39
+Art. 40
+Art. 41 al. 1
+Art. 43 al. 1
+Art. 23 al. 1, b)
 
 Type de
 modification
@@ -1122,6 +1126,21 @@ modifié
 abrogé
 abrogé
 modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -1147,6 +1166,21 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
 
@@ -1160,22 +1194,7 @@ vigueur
 01.01.1998
 01.01.1992
 01.01.2001
-01.01.1963
-01.01.1998
-01.01.1995
-01.01.2001
-01.01.2002
-01.01.2003
-01.01.2007
-01.01.2009
-01.01.1963
-01.01.1995
-01.01.2001
-01.01.1964
-01.01.2001
-01.01.1963
-01.01.1963
-01.01.1963
+01.01.2021
 
 Source (ROF depuis 2002)
 
@@ -1198,6 +1217,21 @@ BL/AGS 2001 f 505 / d 513
 2012_016
 2012_052
 2017_085
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+2020_120
 
 Tableau des modifications – Par article
 Elément touché
@@ -1209,22 +1243,7 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 3
-Art. 3
-Art. 3
-Art. 4
-Art. 4
-Art. 4 al. 1
-Art. 4 al. 2
-Art. 5
+Art. 1 al. 2
 
 Type de
 modification
@@ -1236,22 +1255,7 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
+abrogé
 
 Adoption
 10.05.1963
@@ -1262,24 +1266,9 @@ Adoption
 26.09.1990
 25.09.1991
 06.06.2000
-10.05.1963
-26.09.1990
-21.06.1994
-06.06.2000
-19.10.2000
-14.11.2002
-31.10.2006
-05.09.2008
-10.05.1963
-21.06.1994
-06.06.2000
-10.05.1963
-06.06.2000
-10.05.1963
-10.05.1963
-10.05.1963
+22.03.2018
 
-13
+12
 
 BL/AGS 1963 f 46 / d 46
 BL/AGS 1990 f 413 / d 419
@@ -1289,27 +1278,29 @@ BL/AGS 1984 f 144 / d 148
 BL/AGS 1990 f 413 / d 419
 BL/AGS 1991 f 448 / d 455
 BL/AGS 2000 f 267 / d 259
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1990 f 413 / d 419
-BL/AGS 1994 f 340 / d 344
-BL/AGS 2000 f 267 / d 259
-BL/AGS 2000 f 665 / d 643
-2002_120
-2006_127
-2008_101
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1994 f 340 / d 344
-BL/AGS 2000 f 267 / d 259
-BL/AGS 1963 f 46 / d 46
-BL/AGS 2000 f 267 / d 259
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1963 f 46 / d 46
+2018_021
 
 632.1
 
 Impôts communaux – L
 Elément touché
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2 al. 7
+Art. 3
+Art. 3
+Art. 3
+Art. 4
+Art. 4
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 5
 Art. 5
 Art. 5
 Art. 6
@@ -1344,24 +1335,26 @@ Art. 19
 Art. 20
 Art. 22
 Art. 23
-Art. 24
-Art. 24
-Art. 24
-Art. 27
-Art. 27
-Art. 28
-Art. 29
-Art. 29
-Art. 30
-Art. 30
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 33a
 
 Type de
 modification
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 modifié
 modifié
 introduit
@@ -1396,23 +1389,25 @@ abrogé
 abrogé
 abrogé
 modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
 
 Adoption
+10.05.1963
+26.09.1990
+21.06.1994
+06.06.2000
+19.10.2000
+14.11.2002
+31.10.2006
+05.09.2008
+22.03.2018
+10.05.1963
+21.06.1994
+06.06.2000
+10.05.1963
+06.06.2000
+10.05.1963
+10.05.1963
+10.05.1963
 21.06.1994
 06.06.2000
 10.05.1963
@@ -1447,26 +1442,28 @@ Adoption
 07.07.1972
 14.12.1967
 25.09.1997
-25.09.1980
-14.11.2002
-08.10.2008
-26.09.1990
-21.06.1994
-26.09.1990
-10.05.1979
-26.09.1990
-14.02.1974
-26.09.1990
-25.09.1991
-26.09.1990
-26.09.1990
-26.09.1990
-25.11.1994
 
-14
+13
 
 Entrée en
 vigueur
+01.01.1963
+01.01.1998
+01.01.1995
+01.01.2001
+01.01.2002
+01.01.2003
+01.01.2007
+01.01.2009
+01.01.2021
+01.01.1963
+01.01.1995
+01.01.2001
+01.01.1964
+01.01.2001
+01.01.1963
+01.01.1963
+01.01.1963
 01.01.1995
 01.01.2001
 01.01.1963
@@ -1501,23 +1498,25 @@ vigueur
 01.01.1973
 01.01.1968
 01.01.1999
-01.01.1982
-01.01.2003
-01.01.2009
-01.01.1998
-01.01.1995
-01.01.1998
-01.01.1980
-01.01.1998
-18.03.1974
-01.01.1998
-01.01.1992
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
 
 Source (ROF depuis 2002)
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1990 f 413 / d 419
+BL/AGS 1994 f 340 / d 344
+BL/AGS 2000 f 267 / d 259
+BL/AGS 2000 f 665 / d 643
+2002_120
+2006_127
+2008_101
+2018_021
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1994 f 340 / d 344
+BL/AGS 2000 f 267 / d 259
+BL/AGS 1963 f 46 / d 46
+BL/AGS 2000 f 267 / d 259
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1963 f 46 / d 46
 BL/AGS 1994 f 340 / d 344
 BL/AGS 2000 f 267 / d 259
 BL/AGS 1963 f 46 / d 46
@@ -1552,6 +1551,228 @@ BL/AGS 1972 f 160 / d 161
 BL/AGS 1972 f 160 / d 161
 BL/AGS 1967 f 114 / d 117
 BL/AGS 1997 f 450 / d 457
+
+632.1
+
+Impôts communaux – L
+Elément touché
+
+Adoption
+
+Art. 23 al. 1, b)
+Art. 23 al. 1, c)
+Art. 23 al. 1, d)
+Art. 24
+Art. 24
+Art. 24
+Art. 27
+Art. 27
+Art. 28
+Art. 29
+Art. 29
+Art. 30
+Art. 30
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 33a
+Art. 33a
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+abrogé
+
+17.09.2020
+22.03.2018
+22.03.2018
+25.09.1980
+14.11.2002
+08.10.2008
+26.09.1990
+21.06.1994
+26.09.1990
+10.05.1979
+26.09.1990
+14.02.1974
+26.09.1990
+25.09.1991
+26.09.1990
+26.09.1990
+26.09.1990
+25.11.1994
+25.11.1994
+
+Entrée en
+vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.1982
+01.01.2003
+01.01.2009
+01.01.1998
+01.01.1995
+01.01.1998
+01.01.1980
+01.01.1998
+18.03.1974
+01.01.1998
+01.01.1992
+01.01.1998
+01.01.1998
+01.01.1998
+01.07.1995
+01.01.1998
+
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 35
+Art. 35
+Art. 36
+Art. 36
+Art. 37
+Art. 37
+Art. 38
+Art. 38
+Art. 38
+Art. 38
+Art. 38 al. 1
+Art. 38 al. 2
+Art. 38 al. 3
+Art. 38 al. 4
+Art. 39
+Art. 39
+Art. 39
+Art. 39
+Art. 40
+Art. 40
+Art. 40
+Art. 41
+Art. 41
+Art. 41
+Art. 41
+Art. 41 al. 1
+
+introduit
+modifié
+modifié
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+
+10.05.1963
+10.05.1972
+25.09.1980
+22.03.2018
+10.05.1963
+10.05.1972
+10.05.1963
+10.05.1972
+10.05.1963
+10.05.1972
+25.09.1980
+26.09.1990
+06.06.2000
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
+25.09.1980
+26.09.1990
+14.11.2002
+22.03.2018
+25.09.1980
+26.09.1990
+22.03.2018
+26.09.1990
+21.06.1994
+01.05.1996
+06.06.2000
+22.03.2018
+
+01.01.1963
+01.01.1973
+01.01.1982
+01.01.2021
+01.01.1963
+01.01.1973
+01.01.1963
+01.01.1973
+01.01.1963
+01.01.1973
+01.01.1982
+01.01.1998
+01.01.2001
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.1982
+01.01.1998
+01.01.2003
+01.01.2021
+01.01.1982
+01.01.1998
+01.01.2021
+01.01.1998
+01.01.1995
+01.01.1997
+01.01.2001
+01.01.2021
+
+14
+
+Source (ROF depuis 2002)
+2020_120
+2018_021
+2018_021
 BL/AGS 1980 f 163 / d 165
 2002_120
 2008_115
@@ -1567,41 +1788,51 @@ BL/AGS 1990 f 413 / d 419
 BL/AGS 1990 f 413 / d 419
 BL/AGS 1990 f 413 / d 419
 BL/AGS 1994 f 599 / d 604
+BL/AGS 1994 f 599 / d 604
 (+ BL/AGS 1990 f 413 / d
 419)
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1972 f 101 / d 102
+BL/AGS 1980 f 163 / d 165
+2018_021
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1972 f 101 / d 102
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1972 f 101 / d 102
+BL/AGS 1963 f 46 / d 46
+BL/AGS 1972 f 101 / d 102
+BL/AGS 1980 f 163 / d 165
+BL/AGS 1990 f 413 / d 419
+BL/AGS 2000 f 267 / d 259
+2018_021
+2018_021
+2018_021
+2018_021
+2018_021
+BL/AGS 1980 f 163 / d 165
+BL/AGS 1990 f 413 / d 419
+2002_120
+2018_021
+BL/AGS 1980 f 163 / d 165
+BL/AGS 1990 f 413 / d 419
+2018_021
+BL/AGS 1990 f 413 / d 419
+BL/AGS 1994 f 340 / d 344
+BL/AGS 1996 f 185 / d 187
+BL/AGS 2000 f 267 / d 259
+2018_021
 
 632.1
 
 Impôts communaux – L
 Elément touché
-Art. 33a
-Art. 34
-Art. 34
-Art. 34
-Art. 35
-Art. 35
-Art. 36
-Art. 36
-Art. 37
-Art. 37
-Art. 38
-Art. 38
-Art. 38
-Art. 39
-Art. 39
-Art. 39
-Art. 40
-Art. 40
-Art. 41
-Art. 41
-Art. 41
-Art. 41
 Art. 42
 Art. 42
 Art. 42
 Art. 43
 Art. 43
 Art. 43
+Art. 43 al. 1
 Art. 44
 Art. 45
 Art. 45
@@ -1621,27 +1852,6 @@ Art. 49
 
 Type de
 modification
-introduit
-introduit
-modifié
-modifié
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1667,34 +1877,13 @@ introduit
 introduit
 
 Adoption
-25.11.1994
-10.05.1963
-10.05.1972
-25.09.1980
-10.05.1963
-10.05.1972
-10.05.1963
-10.05.1972
-10.05.1963
-10.05.1972
-25.09.1980
-26.09.1990
-06.06.2000
-25.09.1980
-26.09.1990
-14.11.2002
-25.09.1980
-26.09.1990
-26.09.1990
-21.06.1994
-01.05.1996
-06.06.2000
 25.09.1991
 06.06.2000
 08.01.2008
 26.09.1990
 25.09.1991
 08.01.2008
+22.03.2018
 06.06.2000
 25.09.1991
 21.06.1994
@@ -1716,34 +1905,13 @@ Adoption
 
 Entrée en
 vigueur
-01.07.1995
-01.01.1963
-01.01.1973
-01.01.1982
-01.01.1963
-01.01.1973
-01.01.1963
-01.01.1973
-01.01.1963
-01.01.1973
-01.01.1982
-01.01.1998
-01.01.2001
-01.01.1982
-01.01.1998
-01.01.2003
-01.01.1982
-01.01.1998
-01.01.1998
-01.01.1995
-01.01.1997
-01.01.2001
 01.01.1992
 01.01.2001
 01.01.2008
 01.01.1998
 01.01.1992
 01.01.2008
+01.01.2021
 01.01.2001
 01.01.1992
 01.01.1995
@@ -1762,34 +1930,13 @@ vigueur
 01.01.1963
 
 Source (ROF depuis 2002)
-BL/AGS 1994 f 599 / d 604
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1972 f 101 / d 102
-BL/AGS 1980 f 163 / d 165
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1972 f 101 / d 102
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1972 f 101 / d 102
-BL/AGS 1963 f 46 / d 46
-BL/AGS 1972 f 101 / d 102
-BL/AGS 1980 f 163 / d 165
-BL/AGS 1990 f 413 / d 419
-BL/AGS 2000 f 267 / d 259
-BL/AGS 1980 f 163 / d 165
-BL/AGS 1990 f 413 / d 419
-2002_120
-BL/AGS 1980 f 163 / d 165
-BL/AGS 1990 f 413 / d 419
-BL/AGS 1990 f 413 / d 419
-BL/AGS 1994 f 340 / d 344
-BL/AGS 1996 f 185 / d 187
-BL/AGS 2000 f 267 / d 259
 BL/AGS 1991 f 448 / d 455
 BL/AGS 2000 f 267 / d 259
 2008_001
 BL/AGS 1990 f 413 / d 419
 BL/AGS 1991 f 448 / d 455
 2008_001
+2018_021
 BL/AGS 2000 f 267 / d 259
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1994 f 340 / d 344
