@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.15"
 title: "Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2018-07-01"
-source: "https://zh.odat.ch/cc/182.15-101.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/182.15-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,11 +24,15 @@ beschliesst folgendes Entschädigungsreglement:
 
 ## I. Entschädigung und Spesen der Synodalen
 
-###### Art. 1 Bezugsberechtigung – Grundentschädigung
+###### Art. 1 Bezugsberechtigung
 
 <sup>1</sup> Die Synodalen erhalten für die Teilnahme an den Sitzungen der Synode, der Geschäftsleitung, der Kommissionen und der Fraktionen eine Grundentschädigung und ein Sitzungsgeld.
 
-| <sup>2</sup>Die Geschäftsleitung regelt den Auszahlungsmodus der Entschädigungen. Art. 2 Es werden folgende Grundentschädigungen ausgerichtet: |  |
+<sup>2</sup> Die Geschäftsleitung regelt den Auszahlungsmodus der Entschädigungen.
+
+*Grundentschädigung*
+
+| Art. 2 Es werden folgende Grundentschädigungen ausgerichtet: |  |
 |---|---|
 | a. für die Synodalen | Fr. 500 pro Jahr |
 | b. für die Präsidentin oder den Präsidenten der ständigen Kommissionen | Fr. 1000 pro Jahr |
@@ -66,6 +70,10 @@ Der oder dem Vorsitzenden der Sitzungen der Synode, der Geschäftsleitung und de
 
 <sup>3</sup> Finden am gleichen Tag mehrere Sitzungen statt, wird der Zuschlag nur einmal ausgerichtet.
 
+###### Art. 6a[^5] IT-Entschädigung
+
+Für die Bereitstellung der IT-Infrastruktur wird den Synodalen eine jährliche Entschädigung von Fr. 250 ausgerichtet.
+
 ###### Art. 7 Weitere Spesen
 
 <sup>1</sup> Reisen zu den Sitzungen der Synode, der Geschäftsleitung und der Kommissionen werden nach dem Tarif des öffentlichen Verkehrsmittels 2. Klasse entschädigt.
@@ -96,7 +104,7 @@ Den ständigen Kommissionen steht für besondere Auslagen ein freier Kredit von 
 
 # B. Synodalrat und Kommissionen[^1]
 
-## I. Entschädigung Synodalrat[^5]
+## I. Entschädigung Synodalrat[^6]
 
 ###### Art. 12 Präsidentin oder Präsident
 
@@ -114,9 +122,9 @@ Die übrigen Mitglieder des Synodalrates erhalten eine Jahresentschädigung in d
 
 Der Spesenersatz der Mitglieder des Synodalrates richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
-## II. Entschädigung Kommissionen[^5]
+## II. Entschädigung Kommissionen[^6]
 
-###### Art. 15a[^5] Grundentschädigung
+###### Art. 15a[^6] Grundentschädigung
 
 Den Mitgliedern der Aufsichtskommission über Kirchgemeinden und Zweckverbände wird folgende Grundentschädigung ausgerichtet:
 
@@ -124,14 +132,14 @@ Den Mitgliedern der Aufsichtskommission über Kirchgemeinden und Zweckverbände 
 - b. für die Vizepräsidentin oder den Vizepräsidenten Fr. 4500 pro Jahr,
 - c. für die Präsidentin oder den Präsidenten Fr. 6000 pro Jahr.
 
-###### Art. 15b[^5] Entschädigung für Visitationen und Sitzungen
+###### Art. 15b[^6] Entschädigung für Visitationen und Sitzungen
 
 Die Entschädigung für die Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände für Visitationen und Sitzungen beträgt:
 
 - a. für Visitationen pauschal Fr. 240,
 - b. für Sitzungen Fr. 60 pro Stunde.
 
-###### Art. 15c[^5] Spesenersatz
+###### Art. 15c[^6] Spesenersatz
 
 Der Spesenersatz richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
@@ -165,4 +173,5 @@ Für den Synodalrat beträgt die Jahresentschädigung ab dem 1. Januar 2010 bis 
 [^2]: OS 64, 811.
 [^3]: LS 182.10.
 [^4]: Fassung gemäss Berichtigung vom 2. Juli 2010 (OS 65, 479).
-[^5]: Eingefügt durch B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft seit 1. Juli 2018.
+[^5]: Eingefügt durch B vom 10. September 2020 (OS 75, 479; ABl 2020-09-25). In Kraft seit 1. Januar 2021.
+[^6]: Eingefügt durch B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft seit 1. Juli 2018.
