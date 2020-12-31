@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/5031/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/5037/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialgesetz
 
 (SG)
 
-Vom 31.01.2007 (Stand 01.01.2020)
+Vom 31.01.2007 (Stand 01.01.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -534,6 +534,12 @@ beschliesst:
 
 <sup>3</sup> Die Familienausgleichskassen sind von kantonalen und kommunalen Steuern befreit.
 
+###### § 37<sup>bis</sup>\* Weitere Aufgaben
+
+<sup>1</sup> Die Familienausgleichskassen haben die Beiträge zur Finanzierung der Ergänzungsleistungen für Familien bei den Beitragspflichtigen zu erheben.
+
+<sup>2</sup> Die Familienausgleichskassen stellen die erhobenen Beiträge nach Abzug der ausgewiesenen Verwaltungskosten der jeweiligen Vollzugsbehörde zur Verfügung.
+
 ###### § 38 Private Familienausgleichskassen
 
 <sup>1</sup> Als private Familienausgleichskassen werden Familienausgleichskassen schweizerischer und kantonaler Berufsverbände von Arbeitgebenden sowie kantonaler zwischenberuflicher Verbände von Arbeitgebenden anerkannt, sofern sie folgenden Bedingungen entsprechen:
@@ -1032,6 +1038,14 @@ beschliesst:
 ###### § 85<sup>septies</sup>\* Anmeldung und Verfahren\*
 
 <sup>1</sup> Der Regierungsrat bestimmt, wo die Anmeldung zum Bezug von Ergänzungsleistungen für Familien einzureichen ist und wer den Vollzug leistet. Das Verfahren richtet sich sinngemäss nach § 84 dieses Gesetzes.\*
+
+###### § 85<sup>octies</sup>\* Finanzierung
+
+<sup>1</sup> Ergänzungsleistungen für Familien werden einschliesslich der Vollzugskosten aus Beiträgen von steuerpflichtigen juristischen Personen finanziert, die der Beitragspflicht an die Familienausgleichskassen unterstehen.
+
+<sup>2</sup> Für die Beiträge gilt ein separater Beitragssatz von maximal 0.15% der für die Familienzulagen verbindlichen Lohnsummen. Der Regierungsrat legt den effektiven Beitragssatz jährlich fest.
+
+<sup>3</sup> Verfahren und Vollzug zum Erheben der Beiträge richten sich analog nach den bundesrechtlichen und kantonalen Bestimmungen zu den Familienzulagen und den Familienausgleichskassen; davon ausgenommen sind die Bestimmung betreffend die Lastenausgleiche gemäss § 73 bis § 76.
 
 ## 3.4. Prämienverbilligung in der Krankenversicherung
 
@@ -2168,6 +2182,8 @@ GS 102, 14
 | 11.09.2019 | 01.01.2020 | § 164 Abs. 2<sup>quinquies</sup> | eingefügt | GS 2019, 33 |
 | 11.09.2019 | 01.01.2020 | § 164 Abs. 4 | geändert | GS 2019, 33 |
 | 11.09.2019 | 01.01.2020 | § 164 Abs. 5 | eingefügt | GS 2019, 33 |
+| 09.02.2020 | 01.01.2021 | § 37<sup>bis</sup> | eingefügt | GS 2020, 5 |
+| 09.02.2020 | 01.01.2021 | § 85<sup>octies</sup> | eingefügt | GS 2020, 5 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2232,6 +2248,7 @@ GS 102, 14
 | § 37 Abs. 1 | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 37 Abs. 2, a) | 27.08.2008 | 01.01.2009 | geändert | - |
 | § 37 Abs. 2, b) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 37<sup>bis</sup> | 09.02.2020 | 01.01.2021 | eingefügt | GS 2020, 5 |
 | § 38 Abs. 1, b) | 27.08.2008 | 01.01.2009 | geändert | - |
 | § 38 Abs. 2 | 27.08.2008 | 01.01.2009 | geändert | - |
 | § 38 Abs. 3 | 27.08.2008 | 01.01.2009 | eingefügt | - |
@@ -2300,6 +2317,7 @@ GS 102, 14
 | § 85<sup>septies</sup> | 28.06.2016 | 01.01.2018 | Sachüberschrift geändert | GS 2016, 24 |
 | § 85<sup>septies</sup> Abs. 1 | 24.06.2014 | 01.01.2015 | geändert | GS 2014, 26 |
 | § 85<sup>septies</sup> Abs. 1 | 28.06.2016 | 01.01.2018 | geändert | GS 2016, 24 |
+| § 85<sup>octies</sup> | 09.02.2020 | 01.01.2021 | eingefügt | GS 2020, 5 |
 | § 89 Abs. 3 | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
 | § 91 Abs. 1 | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
 | § 91 Abs. 2 | 09.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 30 |
