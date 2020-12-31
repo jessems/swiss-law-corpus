@@ -4,89 +4,58 @@ sr: "711.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/931_941_1102"
 title: "Verordnung vom 17. Mai 1972 über die eidgenössischen Schätzungskreise"
 lang: "de"
-version: "1997-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/931_941_1102/19970101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-931_941_1102-19970101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/931_941_1102/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1972-931_941_1102-20210101-de-xml-9.xml"
+format: "akn"
 ---
 
-Verordnung
-über die eidgenössischen Schätzungskreise
-
 711.11
 
-vom 17. Mai 1972 (Stand am 1. Januar 1997)
+Verordnung <br>über die eidgenössischen Schätzungskreise
+
+vom 17. Mai 1972 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 58 des Enteignungsgesetzes1,
+
+gestützt auf Artikel 58 des Enteignungsgesetzes[^1],
+
 verordnet:
 
-Art. 1
+###### Art. 1
+
 Das Gebiet der Eidgenossenschaft zerfällt in folgende Schätzungskreise:
-1.
 
-Kreis: Kantone Genf und Waadt (Nyon, Rolle, Aubonne, Morges, Lausanne,
-La Vallée);
+- 1.[^2] Kreis: Kanton Genf und die folgenden Bezirke des Kantons Waadt: Nyon, Morges, Lausanne, Ouest lausannois;
+- 2.[^3] Kreis: die folgenden Bezirke des Kantons Waadt: Jura-Nord vaudois, Gros-de-Vaud, Broye-Vully, Lavaux-Oron, Riviera-Pays-d’Enhaut sowie die französischsprachigen Gemeinden des Kantons Freiburg;
+- 3.[^4] Kreis: der Bezirk Aigle des Kantons Waadt sowie die französischsprachigen Gemeinden des Wallis;
+- 4.[^5] Kreis: die deutschsprachigen Gemeinden des Kantons Wallis;
+- 5.[^6] Kreis: Kanton Neuenburg, die französischsprachigen Gemeinden des Kantons Bern sowie der Kanton Jura (ohne Ederswiler);
+- 6.[^7] Kreis: die deutschsprachigen Gemeinden der Kantone Bern und Freiburg;
+- 7.[^8] Kreis: Kantone Basel-Stadt, Basel-Landschaft, Solothurn (ohne Olten-Gösgen) und die folgende Gemeinde des Kantons Jura: Ederswiler;
+- 8.[^9] Kreis: Kanton Aargau und Olten-Gösgen im Kanton Solothurn;
+- 9.[^10] Kreis: Kantone Luzern, Obwalden, Nidwalden, Uri, Zug, Glarus und Schwyz;
+- 10. Kreis: Kanton Zürich;
+- 11. Kreis: Kantone Schaffhausen, Thurgau, St. Gallen, Appenzell A.Rh. und Appenzell I.Rh.;
+- 12. Kreis: Kanton Graubünden (ohne Misox, Bergell und Puschlav);
+- 13.[^11] Kreis: Kanton Tessin und die folgenden Kreise des Kantons Graubünden: Misox, Bergell und Puschlav.
 
-2.
+###### Art. 2
 
-Kreis: Kantone Waadt (Avenches, Cossonay, Echallens, Grandson, Lavaux,
-Moudon, Orbe, Oron, Payerne, Pays-d’Enhaut, Vevey, Yverdon) und Freiburg (französischsprachige Gemeinden);
-
-3.
-
-Kreis: Kantone Waadt (Aigle) und Wallis (französischsprachige Gemeinden);
-
-4.
-
-Kreis: Kanton Wallis (deutschsprachige Gemeinden);
-
-5.
-
-Kreis: Kantone Neuenburg, Bern (französischsprachige Gemeinden) und Jura (ohne Ederswiler);2
-
-6.
-
-Kreis: Kantone Bern (deutschsprachige Gemeinden) und Freiburg (deutschsprachige Gemeinden);3
-
-7.
-
-Kreis: Kantone Basel-Stadt, Basel-Landschaft, Solothurn (ohne Olten-Gösgen) und Jura (Ederswiler);4
-
-8.
-
-Kreis: Kantone Aargau und Solothurn (Olten-Gösgen);
-
-9.
-
-Kreis: Kantone Luzern, Unterwalden ob dem Wald, Unterwalden nid dem
-Wald, Uri, Zug, Glarus und Schwyz;
-
-10. Kreis: Kanton Zürich;
-11. Kreis: Kantone Schaffhausen, Thurgau, St. Gallen, Appenzell A.Rh. und
-Appenzell I.Rh.;
-
-AS 1972 931
-1
-SR 711
-2
-Fassung gemäss Ziff. I der V vom 15. Nov. 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 1803).
-3
-Fassung gemäss Ziff. I der V vom 25. Sept. 1995, in Kraft seit 1. Jan. 1997
-(AS 1995 4888).
-4
-Fassung gemäss Ziff. I der V vom 25. Sept. 1995, in Kraft seit 1. Jan. 1997
-(AS 1995 4888).
-
-1
-
-711.11
-
-Enteignung
-
-12. Kreis: Kanton Graubünden (ohne Misox, Bergell und Puschlav);
-13. Kreis: Kantone Tessin und Graubünden (Misox, Bergell und Puschlav).
-Art. 2
 Diese Verordnung tritt am 1. August 1972 in Kraft.
 
-2
+# Übergangsbestimmung zur Änderung vom 19. August 2020[^12]
+
+Enteignungsverfahren, die vor Inkrafttreten dieser Änderung eingeleitet und noch hängig sind, werden vom Schätzungskreis nach bisherigem Recht zu Ende geführt.
+
+[^1]: SR 711
+[^2]: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^3]: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^4]: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^5]: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^6]: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^7]: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^8]: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^9]: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^10]: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^11]: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^12]: AS 2020 3995
