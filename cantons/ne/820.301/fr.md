@@ -3,183 +3,94 @@ jurisdiction: "NE"
 number: "820.301"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/60990/fr"
+version: "2021-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/820.301.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11539"
-format: "pdf"
+format: "portal-html"
 ---
 
-820.301
-10
-décembre
-2007
+10 décembre 2007
 
-Règlement d'exécution
-de la loi d'introduction de la loi fédérale sur les
-prestations complémentaires à l'AVS et à l'AI (RLCPC)
+Règlement d'exécution de la loi d'introduction de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (RLCPC)
 
-Etat au
-er
-1 mars 2017
+[^1]
+
+Etat au 1<sup>er</sup> janvier 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
-du 6 octobre 20061), et ses dispositions d'exécution;
-vu la loi d'introduction de la loi fédérale sur les prestations complémentaires à
-l'AVS et à l'AI, du 6 novembre 20072);
+
+vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC), du 6 octobre 2006[^2], et ses dispositions d'exécution;
+
+vu la loi d'introduction de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI, du 6 novembre 2007[^3];
+
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
+
 arrête:
 
-Montants
-reconnus
-a) établissements
-pour personnes
-âgées
+###### Article premier[^4] Montants reconnus – a) établissements pour personnes âgées
 
-Article premier3) 1En application de l’article 4, alinéa 1, lettres a et b, LCPC,
-le Conseil d’Etat fixe, par voie d'arrêtés séparés, la taxe d’hébergement et le
-montant des dépenses personnelles applicables aux personnes vivant en
-permanence ou pour une longue période dans un EMS autorisé au sens de la
-loi de santé (LS), du 6 février 19954).
-2
+<sup>1</sup> En application de l’article 4, alinéa 1, lettres *a* et *b*, LCPC, le Conseil d’Etat fixe, par voie d'arrêtés séparés, la taxe d’hébergement et le montant des dépenses personnelles applicables aux personnes vivant en permanence ou pour une longue période dans un EMS autorisé au sens de la loi de santé (LS), du 6 février 1995[^5].
 
-Pour les personnes séjournant hors canton dans des institutions similaires à
-celles visées par l'alinéa 1, les taxes journalières fixées par le canton du lieu
-de séjour sont applicables. Pour ces personnes, le montant des dépenses
-personnelles est équivalent à celui fixé en vertu de l'alinéa 1.
-b) autres
-établissements
-spécialisés
+<sup>2</sup> Pour les personnes séjournant hors canton dans des institutions similaires à celles visées par l'alinéa 1, les taxes journalières fixées par le canton du lieu de séjour sont applicables pour autant que le placement ait préalablement été accepté par le service de la santé publique conformément à l'article 25a, alinéa 5, de la loi fédérale sur l'assurance-maladie (LAMal)[^6]. Dans le cas contraire, la taxe journalière maximale prise en compte est égale à la taxe d'hébergement indiquée dans l'arrêté fixant la taxe d'hébergement applicable aux personnes bénéficiant de PC/AVS/AI et séjournant dans un établissement médico-social ou une pension, du 19 juin 2019[^7]. Pour ces personnes, le montant des dépenses personnelles est équivalent à celui fixé en vertu de l'alinéa 1.
 
-Art. 2 1En application de l’article 4, alinéa 1, lettres a et b, LCPC, le Conseil
-d’Etat fixe, par arrêté séparé, les taxes journalières et le montant des
-dépenses personnelles applicables aux personnes vivant en permanence ou
-pour une longue période dans les établissements spécialisés reconnus au
-sens de la loi sur l’aide financière aux établissements spécialisés pour enfants
-et adolescents du canton (LESEA), du 22 novembre 19675), ou de la loi sur les
-mesures en faveur des invalides, du 11 décembre 19726).
-2
+###### Art. 2[^8] b) institutions sociales
 
-Pour les personnes séjournant hors canton dans des institutions similaires à
-celles visées par l'alinéa 1 et reconnues par arrêté du Conseil d'Etat ou par la
-Convention intercantonale des institutions spécialisées (CIIS), le Conseil d'Etat
-fixe, par arrêté séparé, les taxes journalières applicables. Pour ces personnes,
-le montant des dépenses personnelles est équivalent à celui fixé en vertu de
-l'alinéa 1.
+<sup>1</sup> En application de l’article 4, alinéa 1, lettres *a* et *b*, LCPC, le Conseil d’Etat fixe, par arrêté séparé, les taxes journalières et le montant des dépenses personnelles applicables aux personnes vivant en permanence ou pour une période de plus de trois mois dans les institutions sociales reconnues par le Conseil d'Etat ou par la Convention intercantonale des institutions sociales (CIIS).
 
-o
+<sup>2</sup> Pour les personnes séjournant hors canton dans des institutions similaires à celles visées par l'alinéa 1 et reconnues par arrêté du Conseil d'Etat ou par la Convention intercantonale des institutions sociales (CIIS), le Conseil d'Etat fixe, par arrêté séparé, les taxes journalières applicables. Pour ces personnes, le montant des dépenses personnelles est équivalent à celui fixé en vertu de l'alinéa 1.
 
-FO 2014 N 39
-1)
-RS 831.30
-2)
-RSN 820.30
-3)
-er
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-4)
-RSN 800.1
-5)
-RSN 832.10
-6)
-RSN 820.22
+###### Art. 3[^9] Imputation de fortune déterminante pour le calcul du revenu
 
-1
+<sup>1</sup> Pour les bénéficiaires de rentes de vieillesse qui séjournent durablement dans un EMS, une institution sociale ou un hôpital, un cinquième de la fortune nette, après déduction de la franchise prévue à l’article 11, alinéa 1, lettre *c*, LPC, est pris en compte pour le calcul des revenus déterminants.
 
-820.301
-Fortune
-Art. 37) 1Pour les bénéficiaires de rentes de vieillesse qui séjournent
-déterminante pour durablement dans un EMS, un autre établissement spécialisé ou un hôpital, un
-le calcul du revenu
+<sup>2</sup> Pour les bénéficiaires de rentes d'invalidité qui séjournent durablement dans un EMS, une institution sociale ou un hôpital, un dixième de la fortune nette, après déduction de la franchise prévue à l'article 11, alinéa 1, lettre *c*, LPC.
 
-cinquième de la fortune nette, après déduction de la franchise prévue à l’article
-11, alinéa 1, lettre c, LPC, est pris en compte pour le calcul des revenus
-déterminants.
-2
+###### Art. 4[^10]
 
-Pour les bénéficiaires de rentes d'invalidité qui séjournent durablement dans
-un EMS, un autre établissement spécialisé ou un hôpital, un dixième de la
-fortune nette, après déduction de la franchise prévue à l'article 11, alinéa 1,
-lettre c, LPC, est pris en compte pour le calcul des revenus déterminants.
-Art. 48)
-Frais médicaux
+###### Art. 5[^11] Frais médicaux
 
-Art. 59)
+<sup>1</sup> *Abrogé*.
 
-1
+<sup>2</sup> Les personnes vivant en permanence pour une longue période dans un EMS autorisé au sens de la loi de santé (LS), du 6 février 1995, dont la part des revenus déterminants est supérieure aux dépenses reconnues mais sont au bénéfice d’une aide individuelle, au sens de l’article 23 de la loi sur le financement des établissements médicaux-sociaux (LFinEMS), du 28 septembre 2010[^12], sont en droit de se faire rembourser les frais médicaux établis selon l’article 14 LPC.
 
-Abrogé.
+###### Art. 6 Information
 
-2
+L'information est assurée de manière adéquate aux ayants droit potentiels:
 
-Les personnes vivant en permanence pour une longue période dans un EMS
-autorisé au sens de la loi de santé (LS), du 6 février 1995, dont la part des
-revenus déterminants est supérieure aux dépenses reconnues mais sont au
-bénéfice d’une aide individuelle, au sens de l’article 23 de la loi sur le
-financement des établissements médicaux-sociaux (LFinEMS), du 28
-septembre 201010), sont en droit de se faire rembourser les frais médicaux
-établis selon l’article 14 LPC.
-Information
+- a) au moyen d'avis officiels publiés chaque année dans la Feuille officielle;
+- b) ainsi que par l'envoi régulier, par le biais des caisses de compensation, d'une information à tous les rentiers.
 
-Art. 6 L'information est assurée de manière adéquate aux ayants droit
-potentiels:
-a) au moyen d'avis officiels publiés chaque année dans la Feuille officielle;
-b) ainsi que par l'envoi régulier, par le biais des caisses de compensation,
-d'une information à tous les rentiers.
+###### Art. 7[^13] Demande de prestations complémentaires
 
-Demande de
-prestations
-complémentaires
+<sup>1</sup> La demande de prestations complémentaires est présentée auprès de l'Agence régionale AVS (ARAVS) de la commune de domicile.
 
-Art. 7 La demande de prestations complémentaires est présentée auprès de
-l'agence communale AVS de la commune de domicile.
+<sup>2</sup> Les ARAVS sont tenues de respecter les directives émises par la Caisse cantonale neuchâteloise de compensation à leur intention et collaborent à l'exécution des tâches liées à la LPC.
 
-Exécution
+###### Art. 8 Exécution
 
-Art. 8 La Caisse cantonale neuchâteloise de compensation est chargée de
-l'exécution du présent règlement.
+La Caisse cantonale neuchâteloise de compensation est chargée de l'exécution du présent règlement.
 
-Abrogation
+###### Art. 9 Abrogation
 
-Art. 9 Le règlement d'exécution de la loi d'introduction de la loi fédérale sur
-les prestations complémentaires à l'assurance-vieillesse, survivants et
-invalidité (RLCPC), du 13 décembre 200011), est abrogé.
+Le règlement d'exécution de la loi d'introduction de la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (RLCPC), du 13 décembre 2000[^14], est abrogé.
 
-Entrée en vigueur
-et publication
+###### Art. 10 Entrée en vigueur et publication
 
-Art. 10
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2008.
 
-1
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Le présent règlement entre en vigueur le 1er janvier 2008.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-7)
-
-er
-
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013, A du
-er
-24 septembre 2014 (FO 2014 N° 39) avec effet au 1 janvier 2015 et A du 17 décembre
-er
-2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
-8)
-er
-Abrogé par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 mars 2017; approbation
-fédérale le 13 mars 2017
-9)
-er
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et
-er
-modifié par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 mars 2017; approbation
-fédérale le 13 mars 2017
-10)
-RSN 832.30
-11)
-FO 2000 N° 97
-
-2
+[^1]: FO 2014 No 39
+[^2]: RS 831.30
+[^3]: RSN 820.30
+[^4]: Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1<sup>er</sup> janvier 2013 et A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1<sup>er</sup> janvier 2021 et approuvé par le DFI en date du 27 janvier 2021
+[^5]: RSN 800.1
+[^6]: RS 832.10
+[^7]: RSN 820.301.03
+[^8]: Teneur selon A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1<sup>er</sup> janvier 2021 et approuvé par le DFI en date du 27 janvier 2021
+[^9]: Teneur selon A du 24 septembre 2014 (FO 2014 N° 39) avec effet au 1<sup>er</sup> janvier 2015, A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1<sup>er</sup> janvier 2015 et A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1<sup>er</sup> janvier 2021 et approuvé par le DFI en date du 27 janvier 2021
+[^10]: Abrogé par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1<sup>er</sup> mars 2017; approbation fédérale le 13 mars 2017
+[^11]: Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1<sup>er</sup> janvier 2013 et modifié par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1<sup>er</sup> mars 2017; approbation fédérale le 13 mars 2017
+[^12]: RSN 832.30
+[^13]: Teneur selon A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1<sup>er</sup> janvier 2021 et approuvé par le DFI en date du 27 janvier 2021
+[^14]: FO 2000 N° 97
