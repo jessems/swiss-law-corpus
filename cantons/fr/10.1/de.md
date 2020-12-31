@@ -3,22 +3,22 @@ jurisdiction: "FR"
 number: "10.1"
 title: "Verfassung des Kantons Freiburg"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/25732/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/247485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5674"
 format: "pdf"
 ---
 
 10.1
 Verfassung des Kantons Freiburg (KV)
-vom 16.05.2004 (Fassung in Kraft getreten am 01.01.2009)
+vom 16.05.2004 (Fassung in Kraft getreten am 01.01.2021)
 
 Wir, das Volk des Kantons Freiburg,
 die wir an Gott glauben oder unsere Werte aus anderen Quellen schöpfen,
-im Bewusstsein unserer Verantwortung gegenüber den zukünftigen Genera tionen,
+im Bewusstsein unserer Verantwortung gegenüber den zukünftigen Generationen,
 im Willen, unsere kulturelle Vielfalt im gegenseitigen Verständnis zu leben,
-im Bestreben, an einer offenen, dem Wohlergehen und der Solidarität ver pflichteten Gesellschaft zu bauen, welche die Grundrechte garantiert und
-die Umwelt achtet,
+im Bestreben, an einer offenen, dem Wohlergehen und der Solidarität verpflichteten Gesellschaft zu bauen, welche die Grundrechte garantiert und die
+Umwelt achtet,
 
 geben uns folgende Verfassung:
 1
@@ -40,16 +40,7 @@ gewährleistet ist.
 2
 Die Hauptstadt ist Freiburg, auf Französisch Fribourg.
 3
-Das Wappen ist: Von Schwarz und Weiss geteilt. 1)
-Art. 3
-Staatsziele
-1
-Die Staatsziele sind:
-a) die Förderung des Gemeinwohls;
-b) der Schutz der Bevölkerung;
-1)
-
-Grafische Darstellung: siehe Anhang 1.
+Das Wappen ist: Von Schwarz und Weiss geteilt.
 
 1
 
@@ -57,9 +48,13 @@ Grafische Darstellung: siehe Anhang 1.
 
 Verfassung des Kantons Freiburg
 
-c)
-
-die Anerkennung und Unterstützung der Familien als Grundgemeinschaften der Gesellschaft;
+Art. 3
+Staatsziele
+1
+Die Staatsziele sind:
+a) die Förderung des Gemeinwohls;
+b) der Schutz der Bevölkerung;
+c) die Anerkennung und Unterstützung der Familien als Grundgemeinschaften der Gesellschaft;
 d) die Gerechtigkeit;
 e) die soziale Sicherheit;
 f)
@@ -72,11 +67,12 @@ des Menschen sowie des Subsidiaritätsprinzips.
 Art. 4
 Grundsätze staatlichen Handelns
 1
-Jedes staatliche Handeln beruht auf dem Recht, liegt im öffentlichen Inter esse und ist verhältnismässig.
+Jedes staatliche Handeln beruht auf dem Recht, liegt im öffentlichen Interesse und ist verhältnismässig.
 Art. 5
 Beziehungen nach aussen
 1
-Der Kanton Freiburg arbeitet mit Bund und Kantonen sowie mit regionalen, nationalen und internationalen Organisationen zusammen.
+Der Kanton Freiburg arbeitet mit Bund und Kantonen sowie mit regionalen,
+nationalen und internationalen Organisationen zusammen.
 2
 Er fördert die interkantonale und interregionale Zusammenarbeit.
 Art. 6
@@ -85,8 +81,8 @@ Sprachen
 Französisch und Deutsch sind die Amtssprachen des Kantons.
 2
 Ihr Gebrauch wird in Achtung des Territorialitätsprinzips geregelt: Staat
-und Gemeinden achten auf die herkömmliche sprachliche Zusammenset zung der Gebiete und nehmen Rücksicht auf die angestammten sprachlichen
-Minderheiten.
+und Gemeinden achten auf die herkömmliche sprachliche Zusammensetzung
+der Gebiete und nehmen Rücksicht auf die angestammten sprachlichen Minderheiten.
 3
 Die Amtssprache der Gemeinden ist Französisch oder Deutsch. In Gemeinden mit einer bedeutenden angestammten sprachlichen Minderheit können
 Französisch und Deutsch Amtssprachen sein.
@@ -97,19 +93,19 @@ die Zweisprachigkeit.
 5
 Der Kanton fördert die Beziehungen zwischen den Sprachgemeinschaften
 der Schweiz.
-Art. 7
-Pflichten
-1
-Jede Person hat die Pflichten zu erfüllen, die ihr Verfassung und Gesetzgebung auferlegen.
-
 2
 
 10.1
 
 Verfassung des Kantons Freiburg
-2
 
-Sie nimmt ihre Mitverantwortung gegenüber sich selbst, anderen Menschen, der Gemeinschaft und den zukünftigen Generationen wahr.
+Art. 7
+Pflichten
+1
+Jede Person hat die Pflichten zu erfüllen, die ihr Verfassung und Gesetzgebung auferlegen.
+2
+Sie nimmt ihre Mitverantwortung gegenüber sich selbst, anderen Menschen,
+der Gemeinschaft und den zukünftigen Generationen wahr.
 3
 Das Gemeinwesen wird zugunsten des Individuums in Ergänzung seiner
 eigenen Fähigkeiten tätig.
@@ -129,17 +125,18 @@ Rechtsgleichheit
 Alle Menschen sind vor dem Gesetz gleich. Niemand darf diskriminiert
 werden.
 2
-Frau und Mann sind gleichberechtigt. Sie haben insbesondere Anspruch
-auf gleichen Lohn für gleichwertige Arbeit. Staat und Gemeinden achten
-auf ihre rechtliche und tatsächliche Gleichstellung, namentlich in Familie,
-Ausbildung, Arbeit und soweit möglich beim Zugang zu öffentlichen Ämtern.
-3
+Frau und Mann sind gleichberechtigt. Sie haben insbesondere Anspruch auf
+gleichen Lohn für gleichwertige Arbeit. Staat und Gemeinden achten auf ihre
+rechtliche und tatsächliche Gleichstellung, namentlich in Familie, Ausbildung, Arbeit und soweit möglich beim Zugang zu öffentlichen Ämtern.
 Staat und Gemeinden sehen Massnahmen vor zur Beseitigung von Benachteiligungen der Behinderten und zur Förderung ihrer Unabhängigkeit sowie
 ihrer wirtschaftlichen und gesellschaftlichen Integration.
+3
+
 Art. 10
 Willkürverbot, Treu und Glauben
 1
-Jede Person hat Anspruch darauf, von den staatlichen Organen ohne Willkür und nach Treu und Glauben behandelt zu werden.
+Jede Person hat Anspruch darauf, von den staatlichen Organen ohne Willkür
+und nach Treu und Glauben behandelt zu werden.
 Art. 11
 Recht auf Leben und persönliche Freiheit
 1
@@ -147,18 +144,20 @@ Jeder Mensch hat das Recht auf Leben.
 2
 Jede Person hat das Recht auf persönliche Freiheit, insbesondere auf körperliche und geistige Unversehrtheit sowie Bewegungsfreiheit.
 Art. 12
+
 Privatsphäre
+
+Jede Person hat Anspruch auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihres Schrift- und Fernmeldeverkehrs.
 1
-Jede Person hat Anspruch auf Achtung ihres Privat- und Familienlebens,
-ihrer Wohnung sowie ihres Schrift- und Fernmeldeverkehrs.
-2
-Sie hat Anspruch auf Schutz vor Missbrauch der sie betreffenden Daten.
 
 3
 
 10.1
 
 Verfassung des Kantons Freiburg
+2
+
+Sie hat Anspruch auf Schutz vor Missbrauch der sie betreffenden Daten.
 
 Art. 13
 Ehe und Familie
@@ -167,11 +166,9 @@ Das Recht auf Ehe und Familie ist gewährleistet.
 Art. 14
 Andere Lebensgemeinschaften
 1
-Die Freiheit, eine andere gemeinschaftliche Lebensform als die Ehe zu
-wählen, ist anerkannt.
+Die Freiheit, eine andere gemeinschaftliche Lebensform als die Ehe zu wählen, ist anerkannt.
 2
-Das Recht zur Eintragung einer Partnerschaft für gleichgeschlechtliche
-Paare ist gewährleistet.
+Das Recht zur Eintragung einer Partnerschaft für gleichgeschlechtliche Paare ist gewährleistet.
 Art. 15
 Glauben und Gewissen
 1
@@ -179,8 +176,7 @@ Die Glaubens- und Gewissensfreiheit ist gewährleistet.
 2
 Jede Person hat das Recht, ihre Religion und ihre weltanschauliche Überzeugung frei zu wählen und allein oder in Gemeinschaft mit anderen zu bekennen.
 3
-Jede Person hat das Recht, einer Religionsgemeinschaft beizutreten, ihr
-anzugehören oder sie zu verlassen, und religiösem Unterricht zu folgen.
+Jede Person hat das Recht, einer Religionsgemeinschaft beizutreten, ihr anzugehören oder sie zu verlassen, und religiösem Unterricht zu folgen.
 4
 Zwang, Machtmissbrauch und Manipulation sind verboten.
 Art. 16
@@ -204,22 +200,20 @@ Meinung und Information
 1
 Die Meinungsfreiheit und die Informationsfreiheit sind gewährleistet.
 2
-Das Recht auf Information ist gewährleistet. Jede Person kann amtliche
-Dokumente einsehen, sofern kein überwiegendes öffentliches oder privates
-Interesse entgegensteht.
-Art. 20
-Medien
-1
-Die Medienfreiheit und das Redaktionsgeheimnis sind gewährleistet.
+Das Recht auf Information ist gewährleistet. Jede Person kann amtliche Dokumente einsehen, sofern kein überwiegendes öffentliches oder privates Interesse entgegensteht.
+
 4
 
 10.1
 
 Verfassung des Kantons Freiburg
+
+Art. 20
+Medien
+1
+Die Medienfreiheit und das Redaktionsgeheimnis sind gewährleistet.
 2
-
 Zensur ist verboten.
-
 Art. 21
 Kunst
 1
@@ -233,9 +227,8 @@ Wissenschafterinnen und Wissenschafter nehmen ihre Verantwortung gegenüber Mens
 Art. 23
 Vereinigungen
 1
-Jede Person hat das Recht, Vereinigungen zu bilden, ihnen anzugehören
-und sich an deren Tätigkeiten zu beteiligen. Niemand darf dazu gezwungen
-werden.
+Jede Person hat das Recht, Vereinigungen zu bilden, ihnen anzugehören und
+sich an deren Tätigkeiten zu beteiligen. Niemand darf dazu gezwungen werden.
 Art. 24
 Versammlungen und Demonstrationen
 1
@@ -257,19 +250,20 @@ Die Wirtschaftsfreiheit ist gewährleistet.
 2
 Sie umfasst insbesondere die freie Berufswahl sowie den freien Zugang zu
 einer privatwirtschaftlichen Erwerbstätigkeit und deren freie Ausübung.
-Art. 27
-Koalitionsfreiheit
-1
-Die Arbeitnehmerinnen und Arbeitnehmer, die Arbeitgeberinnen und
-Arbeitgeber sowie ihre Organisationen haben das Recht, sich zum Schutz
-ihrer Interessen zusammen zu schliessen, Vereinigungen zu bilden und solchen beizutreten oder fernzubleiben.
+
 5
 
 10.1
 
 Verfassung des Kantons Freiburg
-2
 
+Art. 27
+Koalitionsfreiheit
+1
+Die Arbeitnehmerinnen und Arbeitnehmer, die Arbeitgeberinnen und
+Arbeitgeber sowie ihre Organisationen haben das Recht, sich zum Schutz ihrer Interessen zusammen zu schliessen, Vereinigungen zu bilden und solchen
+beizutreten oder fernzubleiben.
+2
 Streitigkeiten sind nach Möglichkeit durch Verhandlung oder Vermittlung
 beizulegen.
 3
@@ -282,8 +276,7 @@ Eigentum
 1
 Das Eigentum ist gewährleistet.
 2
-Enteignungen und Eigentumsbeschränkungen, die einer Enteignung
-gleichkommen, werden voll entschädigt.
+Enteignungen und Eigentumsbeschränkungen, die einer Enteignung gleichkommen, werden voll entschädigt.
 Art. 29
 Verfahren – Im Allgemeinen
 1
@@ -302,16 +295,13 @@ Auf die besondere Situation von Kindern, Jugendlichen und jungen Erwachsenen ist
 Art. 30
 Verfahren – Rechtsweg
 1
-Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch
-eine richterliche Behörde. Durch Gesetz kann die richterliche Beurteilung in
+Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine richterliche Behörde. Durch Gesetz kann die richterliche Beurteilung in
 Ausnahmefällen ausgeschlossen werden.
 Art. 31
 Verfahren – Gerichtsverfahren
 1
-Jede Person, deren Sache in einem gerichtlichen Verfahren beurteilt werden muss, hat Anspruch auf ein durch Gesetz geschaffenes, zuständiges, unabhängiges und unparteiisches Gericht. Ausnahmegerichte sind untersagt.
-2
-Gerichtsverhandlung und Urteilsverkündung sind öffentlich. Das Gesetz
-kann Ausnahmen vorsehen.
+Jede Person, deren Sache in einem gerichtlichen Verfahren beurteilt werden
+muss, hat Anspruch auf ein durch Gesetz geschaffenes, zuständiges, unabhängiges und unparteiisches Gericht. Ausnahmegerichte sind untersagt.
 
 6
 
@@ -319,16 +309,21 @@ kann Ausnahmen vorsehen.
 
 Verfassung des Kantons Freiburg
 
+Gerichtsverhandlung und Urteilsverkündung sind öffentlich. Das Gesetz
+kann Ausnahmen vorsehen.
+2
+
 Art. 32
 Verfahren – Strafverfahren
 1
 Jede Person gilt als unschuldig, solange sie nicht rechtskräftig verurteilt
 worden ist.
 2
-Jede beschuldigte Person hat Anspruch darauf, innert kürzester Frist um fassend über die gegen sie erhobenen Vorwürfe unterrichtet zu werden. Sie
+Jede beschuldigte Person hat Anspruch darauf, innert kürzester Frist umfassend über die gegen sie erhobenen Vorwürfe unterrichtet zu werden. Sie
 muss die Möglichkeit haben, die ihr zustehenden Verteidigungsrechte wahrzunehmen.
 3
-Jede verurteilte Person hat das Recht, das Urteil von einem höheren Ge richt überprüfen zu lassen.
+Jede verurteilte Person hat das Recht, das Urteil von einem höheren Gericht
+überprüfen zu lassen.
 2.2
 
 Sozialrechte
@@ -341,40 +336,41 @@ und nach der Geburt gewährleisten.
 2
 Eine Mutterschaftsversicherung deckt den Erwerbsausfall.
 3
-Nicht erwerbstätige Mütter erhalten Leistungen, die mindestens dem
-Grundbetrag des Existenzminimums entsprechen; jene, die teilzeitlich erwerbstätig sind, haben proportional darauf Anspruch.
+Nicht erwerbstätige Mütter erhalten Leistungen, die mindestens dem Grundbetrag des Existenzminimums entsprechen; jene, die teilzeitlich erwerbstätig
+sind, haben proportional darauf Anspruch.
 4
 Die Adoption ist der Geburt gleichgestellt, sofern das adoptierte Kind nicht
 dasjenige des Ehegatten ist und soweit das Alter oder die Situation des Kindes es rechtfertigen.
 Art. 34
 Kinder und Jugendliche
 1
-Kinder und Jugendliche haben subsidiär zur Rolle der Familie Anspruch
-auf Hilfe, Ermutigung und Betreuung auf ihrem Weg zu verantwortungsbewussten Menschen.
+Kinder und Jugendliche haben subsidiär zur Rolle der Familie Anspruch auf
+Hilfe, Ermutigung und Betreuung auf ihrem Weg zu verantwortungsbewussten Menschen.
 2
-Sie haben Anspruch auf besonderen Schutz ihrer körperlichen und geistigen Unversehrtheit, auch innerhalb ihrer Familie.
+Sie haben Anspruch auf besonderen Schutz ihrer körperlichen und geistigen
+Unversehrtheit, auch innerhalb ihrer Familie.
 3
 Sie üben ihre Rechte nach Massgabe ihrer Urteilsfähigkeit selber aus.
 Art. 35
 Ältere Menschen
 1
 Ältere Menschen haben Anspruch auf Mitwirkung, Autonomie, Lebensqualität und Achtung ihrer Persönlichkeit.
-Art. 36
-Notlagen
-1
-Wer in Not ist, hat Anspruch auf angemessene Unterkunft, medizinische
-Grundversorgung und weitere für ein menschenwürdiges Dasein unerlässliche Mittel.
+
 7
 
 10.1
 
 Verfassung des Kantons Freiburg
-2
 
-Wer als Opfer einer schweren Straftat, einer Naturkatastrophe oder ähnli cher Ereignisse in Not ist, hat Anspruch auf angemessene Unterstützung.
+Art. 36
+Notlagen
+1
+Wer in Not ist, hat Anspruch auf angemessene Unterkunft, medizinische
+Grundversorgung und weitere für ein menschenwürdiges Dasein unerlässliche Mittel.
+2
+Wer als Opfer einer schweren Straftat, einer Naturkatastrophe oder ähnlicher Ereignisse in Not ist, hat Anspruch auf angemessene Unterstützung.
 3
-Kinder und Jugendliche haben Anspruch auf besondere Hilfe, wenn sie
-Opfer von Straftaten sind.
+Kinder und Jugendliche haben Anspruch auf besondere Hilfe, wenn sie Opfer von Straftaten sind.
 2.3
 
 Geltung und Einschränkungen
@@ -387,9 +383,9 @@ sich dazu eignen, auch unter Privaten wirksam werden.
 Art. 38
 Einschränkungen
 1
-Einschränkungen von Grund- und Sozialrechten bedürfen einer gesetzlichen Grundlage. Schwerwiegende Einschränkungen müssen im Gesetz
-selbst vorgesehen sein. Ausgenommen sind Fälle ernster, unmittelbarer und
-nicht anders abwendbarer Gefahr.
+Einschränkungen von Grund- und Sozialrechten bedürfen einer gesetzlichen
+Grundlage. Schwerwiegende Einschränkungen müssen im Gesetz selbst vorgesehen sein. Ausgenommen sind Fälle ernster, unmittelbarer und nicht
+anders abwendbarer Gefahr.
 2
 Einschränkungen von Grund- und Sozialrechten müssen durch ein öffentliches Interesse oder durch den Schutz von Grund- und Sozialrechten Dritter
 gerechtfertigt sein.
@@ -412,19 +408,19 @@ a) Schweizerinnen und Schweizer, die im Kanton Wohnsitz haben;
 b) Auslandschweizerinnen und Auslandschweizer, die über das freiburgische Bürgerrecht verfügen oder im Kanton Wohnsitz hatten.
 2
 Das Gesetz regelt den Ausschluss vom Stimm- und Wahlrecht.
-Art. 40
-Wahlen
-1
-Das Volk wählt die Mitglieder des Grossen Rates und des Staatsrats, die
-Oberamtspersonen und die freiburgischen Abgeordneten in den Ständerat.
 
 8
 
 10.1
 
 Verfassung des Kantons Freiburg
-2
 
+Art. 40
+Wahlen
+1
+Das Volk wählt die Mitglieder des Grossen Rates und des Staatsrats, die
+Oberamtspersonen und die freiburgischen Abgeordneten in den Ständerat.
+2
 Die Mitglieder des Ständerats werden im Majorzverfahren gleichzeitig mit
 jenen des Nationalrats und für die gleiche Dauer gewählt. Wählbar sind in
 kantonalen Angelegenheiten Stimmberechtigte, die im Kanton Wohnsitz haben.
@@ -439,12 +435,13 @@ b) Erlass, Änderung oder Aufhebung eines Gesetzes.
 Art. 42
 Volksinitiative – Form und Frist
 1
-Volksinitiativen können die Form eines ausgearbeiteten Entwurfs oder einer allgemeinen Anregung haben.
+Volksinitiativen können die Form eines ausgearbeiteten Entwurfs oder einer
+allgemeinen Anregung haben.
 2
 6000 Stimmberechtigte müssen sie unterzeichnen. Die Unterschriften sind
 innert 90 Tagen zu sammeln.
 Art. 43
-Volksinitiative – Gültigkei
+Volksinitiative – Gültigkeit
 1
 Der Grosse Rat erklärt Volksinitiativen ganz oder teilweise ungültig, wenn
 sie gegen übergeordnetes Recht verstossen, die Einheit der Form oder der
@@ -459,12 +456,9 @@ Referendum – Obligatorische Volksabstimmung
 1
 Obligatorisch der Volksabstimmung unterliegen:
 a) Teil- oder Totalrevision der Verfassung;
-b) Erlasse des Grossen Rates, die eine neue Nettoausgabe zur Folge haben, die 1% der Gesamtausgaben der letzten vom Grossen Rat genehmigten Staatsrechnung übersteigt.
-Art. 46
-Referendum – Fakultative Volksabstimmung
-1
-6000 Stimmberechtigte können eine Volksabstimmung verlangen über:
-a) Gesetze;
+b) Erlasse des Grossen Rates, die eine neue Nettoausgabe zur Folge haben,
+die 1% der Gesamtausgaben der letzten vom Grossen Rat genehmigten
+Staatsrechnung übersteigt.
 
 9
 
@@ -472,16 +466,21 @@ a) Gesetze;
 
 Verfassung des Kantons Freiburg
 
-b)
-
-Erlasse des Grossen Rates, die eine neue Nettoausgabe zur Folge haben, die ¼% der Gesamtausgaben der letzten vom Grossen Rat geneh migten Staatsrechnung übersteigt, oder die Studienkredite von regionaler oder kantonaler Bedeutung betreffen.
+Art. 46
+Referendum – Fakultative Volksabstimmung
+1
+6000 Stimmberechtigte können eine Volksabstimmung verlangen über:
+a) Gesetze;
+b) Erlasse des Grossen Rates, die eine neue Nettoausgabe zur Folge haben,
+die ¼% der Gesamtausgaben der letzten vom Grossen Rat genehmigten
+Staatsrechnung übersteigt, oder die Studienkredite von regionaler oder
+kantonaler Bedeutung betreffen.
 2
 Die Unterschriften sind innert 90 Tagen zu sammeln.
 Art. 47
 Volksmotion
 1
-300 Stimmberechtigte können eine Motion zuhanden des Grossen Rates
-einreichen.
+300 Stimmberechtigte können eine Motion zuhanden des Grossen Rates einreichen.
 2
 Der Grosse Rat behandelt sie wie eine Motion eines seiner Mitglieder.
 3.2
@@ -505,7 +504,8 @@ Die Stimmberechtigten wählen die Mitglieder des Gemeinderats sowie gegebenenfal
 Art. 50
 Gemeinde – Weitere politische Rechte
 1
-In Gemeinden ohne Generalrat üben die Stimmberechtigten ihre politischen Rechte in der Gemeindeversammlung aus.
+In Gemeinden ohne Generalrat üben die Stimmberechtigten ihre politischen
+Rechte in der Gemeindeversammlung aus.
 2
 In Gemeinden mit Generalrat verfügen die Stimmberechtigten über das Initiativ- und Referendumsrecht.
 Art. 51
@@ -514,15 +514,15 @@ Gemeindeverbände
 Die Stimmberechtigten der in einem Verband zusammengeschlossenen
 Gemeinden verfügen über das Initiativ- und Referendumsrecht. Das Gesetz
 bestimmt den Gegenstand des obligatorischen Finanzreferendums.
-2
-Die Verbände und die Mitgliedgemeinden konsultieren und informieren
-die Bevölkerung.
-
 10
 
 10.1
 
 Verfassung des Kantons Freiburg
+
+Die Verbände und die Mitgliedgemeinden konsultieren und informieren die
+Bevölkerung.
+2
 
 4
 
@@ -547,8 +547,8 @@ Grundsätze – Aufgabenerfüllung durch Dritte
 Staat und Gemeinden können Aufgaben Dritten übertragen, wenn ein Gesetz oder Gemeindereglement dies vorsieht, ein überwiegendes öffentliches
 Interesse besteht und der Rechtsschutz gewährleistet ist.
 2
-Die betreffenden Organisationen und Personen unterstehen der Aufsicht
-der bevollmächtigenden Körperschaft.
+Die betreffenden Organisationen und Personen unterstehen der Aufsicht der
+bevollmächtigenden Körperschaft.
 3
 Staat und Gemeinden können sich an Unternehmen beteiligen oder solche
 gründen.
@@ -556,8 +556,8 @@ Art. 55
 
 Materielle Sicherheit – Armut, Arbeitslosigkeit und Ausgrenzung
 1
-Staat und Gemeinden ergreifen Massnahmen zur Verhütung von Armut
-und stellen eine Sozialhilfe bereit.
+Staat und Gemeinden ergreifen Massnahmen zur Verhütung von Armut und
+stellen eine Sozialhilfe bereit.
 2
 Staat und Gemeinden ergreifen Massnahmen, um die Folgen der Arbeitslosigkeit zu lindern, der sozialen oder beruflichen Ausgrenzung vorzubeugen
 und die Wiedereingliederung zu fördern.
@@ -578,7 +578,7 @@ Verfassung des Kantons Freiburg
 Art. 57
 Wirtschaft – Förderung
 1
-Der Staat schafft Rahmenbedingungen zur Förderung der Vollbeschäfti gung, der Vielfalt der Tätigkeiten und des regionalen Ausgleichs in Achtung
+Der Staat schafft Rahmenbedingungen zur Förderung der Vollbeschäftigung, der Vielfalt der Tätigkeiten und des regionalen Ausgleichs in Achtung
 des Grundsatzes der Wirtschaftsfreiheit.
 2
 Er fördert die Innovation und die Gründung von Unternehmen.
@@ -590,7 +590,7 @@ Interesse dies erfordert. Kantonale Regale bleiben vorbehalten.
 Art. 59
 Familien – Grundsätze
 1
-Staat und Gemeinden schützen und unterstützen die Familien in ihrer Viel falt.
+Staat und Gemeinden schützen und unterstützen die Familien in ihrer Vielfalt.
 2
 Der Staat betreibt eine umfassende Familienpolitik. Er schafft Rahmenbedingungen, die es ermöglichen, Arbeits- und Familienleben in Einklang zu
 bringen.
@@ -601,10 +601,10 @@ Familien – Massnahmen
 1
 Der Staat sieht eine Zulagenordnung vor, die jedem Kind Leistungen ausrichtet.
 2
-Er richtet Familien mit Kleinkindern ergänzende Leistungen aus, sofern
-ihre finanziellen Verhältnisse es erfordern.
+Er richtet Familien mit Kleinkindern ergänzende Leistungen aus, sofern ihre
+finanziellen Verhältnisse es erfordern.
 3
-Der Staat bietet in Zusammenarbeit mit Gemeinden und Privaten Betreu ungsmöglichkeiten für nichtschulpflichtige Kinder an und kann Betreuungsmöglichkeiten für Schulkinder einrichten. Diese müssen für alle finanziell
+Der Staat bietet in Zusammenarbeit mit Gemeinden und Privaten Betreuungsmöglichkeiten für nichtschulpflichtige Kinder an und kann Betreuungsmöglichkeiten für Schulkinder einrichten. Diese müssen für alle finanziell
 tragbar sein.
 Art. 61
 Jugend
@@ -618,30 +618,31 @@ den Generationen.
 Art. 63
 Verletzliche und abhängige Personen
 1
-Staat und Gemeinden schenken verletzlichen oder abhängigen Personen
-besondere Aufmerksamkeit.
+Staat und Gemeinden schenken verletzlichen oder abhängigen Personen besondere Aufmerksamkeit.
 12
 
 10.1
 
 Verfassung des Kantons Freiburg
-2
 
 Ihre ausgewogene Entwicklung ist zu unterstützen und ihre soziale Integration zu fördern.
+2
+
 Art. 64
 Bildung – Grundschulunterricht
 1
-Staat und Gemeinden sorgen für einen obligatorischen und kostenlosen,
-den Fähigkeiten der einzelnen Kinder entsprechenden Grundschulunterricht,
-der allen Kindern offen steht.
+Staat und Gemeinden sorgen für einen obligatorischen und kostenlosen, den
+Fähigkeiten der einzelnen Kinder entsprechenden Grundschulunterricht, der
+allen Kindern offen steht.
 2
-Die Schule stellt die Bildung der Kinder in Zusammenarbeit mit den El tern sicher und unterstützt diese bei der Erziehung. Sie fördert die persönliche Entwicklung und soziale Integration der Kinder und schärft ihr Verantwortungsgefühl gegenüber sich selbst, den Mitmenschen, der Gesellschaft
-und der Umwelt.
+Die Schule stellt die Bildung der Kinder in Zusammenarbeit mit den Eltern
+sicher und unterstützt diese bei der Erziehung. Sie fördert die persönliche
+Entwicklung und soziale Integration der Kinder und schärft ihr Verantwortungsgefühl gegenüber sich selbst, den Mitmenschen, der Gesellschaft und
+der Umwelt.
 3
 Die erste unterrichtete Fremdsprache ist die andere Amtssprache.
 4
-Der Unterricht achtet die konfessionelle und politische Neutralität. Die anerkannten Kirchen und Religionsgemeinschaften können im Rahmen der
-obligatorischen Schulzeit Religionsunterricht erteilen.
+Der Unterricht achtet die konfessionelle und politische Neutralität. Die anerkannten Kirchen und Religionsgemeinschaften können im Rahmen der obligatorischen Schulzeit Religionsunterricht erteilen.
 Art. 65
 Bildung – Weiterführende Schulen und Forschung
 1
@@ -652,8 +653,7 @@ Er gewährleistet die Bildung an der Universität und den Fachhochschulen.
 3
 Er fördert die wissenschaftliche Forschung.
 4
-Der Staat gewährt finanzielle Unterstützung an Personen in Ausbildung,
-sofern ihre wirtschaftlichen Verhältnisse es erfordern.
+Der Staat gewährt finanzielle Unterstützung an Personen in Ausbildung, sofern ihre wirtschaftlichen Verhältnisse es erfordern.
 Art. 66
 Bildung – Erwachsenenbildung
 1
@@ -676,17 +676,19 @@ jeder Person die gleichen Pflegeleistungen zugänglich sind.
 10.1
 
 Verfassung des Kantons Freiburg
-2
 
 Er ergreift Massnahmen zum Schutz der Bevölkerung vor dem Passivrauchen.
+2
+
 Art. 69
 Ausländerinnen und Ausländer
 1
-Staat und Gemeinden ergreifen Massnahmen zur Aufnahme und Integrati on der Ausländerinnen und Ausländer in gegenseitiger Achtung der Identitä ten und in Wahrung der grundlegenden, rechtsstaatlichen Werte.
+Staat und Gemeinden ergreifen Massnahmen zur Aufnahme und Integration
+der Ausländerinnen und Ausländer in gegenseitiger Achtung der Identitäten
+und in Wahrung der grundlegenden, rechtsstaatlichen Werte.
 2
-Staat und Gemeinden erleichtern die Einbürgerung von Ausländerinnen
-und Ausländern. Das Gesetz sieht ein Beschwerderecht gegen abweisende
-Einbürgerungsentscheide vor.
+Staat und Gemeinden erleichtern die Einbürgerung von Ausländerinnen und
+Ausländern. Das Gesetz sieht ein Beschwerderecht gegen abweisende Einbürgerungsentscheide vor.
 3
 Für die Verleihung des Bürgerrechts erheben sie nur die Verwaltungsgebühren.
 Art. 70
@@ -709,13 +711,13 @@ Nutzung des Bodens und eine geordnete Besiedlung des Landes.
 Art. 73
 Umwelt und Raum – Natur- und Heimatschutz
 1
-Staat und Gemeinden sorgen für den Natur- und Heimatschutz und schützen die Tier- und Pflanzenvielfalt sowie deren natürliche Lebensräume.
+Staat und Gemeinden sorgen für den Natur- und Heimatschutz und schützen
+die Tier- und Pflanzenvielfalt sowie deren natürliche Lebensräume.
 2
-Bei der Raumplanung achten sie auf den Schutz der Landschaften und
-Ortsbilder.
+Bei der Raumplanung achten sie auf den Schutz der Landschaften und Ortsbilder.
 3
-Sie fördern das Bewusstsein für Natur- und Kulturgüter, insbesondere
-durch Bildung, Forschung und Information.
+Sie fördern das Bewusstsein für Natur- und Kulturgüter, insbesondere durch
+Bildung, Forschung und Information.
 Art. 74
 Umwelt und Raum – Land- und Forstwirtschaft
 1
@@ -734,7 +736,8 @@ Staat und Gemeinden treffen die notwendigen Massnahmen, um Katastrophen und Nots
 Art. 76
 Öffentliche Ordnung und Sicherheit
 1
-Staat und Gemeinden gewährleisten die öffentliche Ordnung und Sicher heit unter Wahrung der Grundrechte.
+Staat und Gemeinden gewährleisten die öffentliche Ordnung und Sicherheit
+unter Wahrung der Grundrechte.
 2
 Das Gewaltmonopol liegt beim Staat.
 Art. 77
@@ -744,8 +747,7 @@ Staat und Gemeinden stellen die Wasser- und Energieversorgung sicher.
 Art. 78
 Verkehr und Kommunikation
 1
-Der Staat führt eine koordinierte Verkehrs- und Kommunikationspolitik
-unter Berücksichtigung der abgelegenen Gebiete.
+Der Staat führt eine koordinierte Verkehrs- und Kommunikationspolitik unter Berücksichtigung der abgelegenen Gebiete.
 2
 Er schenkt der Sicherheit besondere Aufmerksamkeit.
 3
@@ -760,7 +762,8 @@ den Regionen des Kantons und darüber hinaus.
 Art. 80
 Sport und Freizeit
 1
-Staat und Gemeinden fördern Freizeitbeschäftigungen, die zur persönlichen Ausgeglichenheit und Entfaltung beitragen, sowie Sport und Erholungsmöglichkeiten.
+Staat und Gemeinden fördern Freizeitbeschäftigungen, die zur persönlichen
+Ausgeglichenheit und Entfaltung beitragen, sowie Sport und Erholungsmöglichkeiten.
 5
 
 Finanzordnung
@@ -768,7 +771,7 @@ Finanzordnung
 Art. 81
 Steuern
 1
-Staat und Gemeinden erheben die zur Erfüllung ihrer Aufgaben notwendi gen Steuern und anderen Abgaben.
+Staat und Gemeinden erheben die zur Erfüllung ihrer Aufgaben notwendigen Steuern und anderen Abgaben.
 2
 Sie beachten das Legalitätsprinzip, die Grundsätze der Allgemeinheit und
 Gleichmässigkeit der Besteuerung sowie die wirtschaftliche Leistungsfähigkeit.
@@ -785,21 +788,22 @@ Haushaltführung – Wirtschaftlichkeit
 1
 Staat und Gemeinden haben sparsam mit ihren Finanzen umzugehen.
 2
-Sie überprüfen die Staatsaufgaben und die gewährten Subventionen regel mässig auf ihre Wirksamkeit, Notwendigkeit und Finanzierbarkeit.
+Sie überprüfen die Staatsaufgaben und die gewährten Subventionen regelmässig auf ihre Wirksamkeit, Notwendigkeit und Finanzierbarkeit.
 Art. 83
 Haushaltführung – Ausgeglichener Haushalt
 1
 Der Voranschlag der Laufenden Rechnung des Staates ist ausgeglichen.
 2
-Die konjunkturelle Lage und allfällige ausserordentliche Finanzbedürfnisse sind indessen zu berücksichtigen.
+Die konjunkturelle Lage und allfällige ausserordentliche Finanzbedürfnisse
+sind indessen zu berücksichtigen.
 3
 Die infolge dieser Situationen entstandenen Verluste sind in den folgenden
 Jahren auszugleichen.
 Art. 84
 Haushaltführung – Öffentlichkeit und Aufsicht
 1
-Jede Person kann den Voranschlag und die Rechnungen der öffentlichrechtlichen Körperschaften und ihrer Anstalten sowie die Rechnungen
-der anderen staatlichen Einrichtungen einsehen.
+Jede Person kann den Voranschlag und die Rechnungen der öffentlichrechtlichen Körperschaften und ihrer Anstalten sowie die Rechnungen der anderen
+staatlichen Einrichtungen einsehen.
 2
 Ein Kontrollorgan, dessen Unabhängigkeit gewährleistet ist, übt die Aufsicht über die Staats- und Gemeindefinanzen aus.
 6
@@ -811,8 +815,7 @@ Allgemeine Bestimmungen
 Art. 85
 Gewaltenteilung
 1
-Die Organisation der Behörden richtet sich nach dem Grundsatz der
-Gewaltenteilung.
+Die Organisation der Behörden richtet sich nach dem Grundsatz der Gewaltenteilung.
 Art. 86
 Wählbarkeit
 1
@@ -824,8 +827,11 @@ Art. 87
 Unvereinbarkeiten
 1
 Unvereinbar sind folgende Mandate:
-a) Mitglied des Grossen Rates;
-b) Mitglied des Staatsrats;
+a)
+b)
+
+Mitglied des Grossen Rates;
+Mitglied des Staatsrats;
 16
 
 10.1
@@ -835,10 +841,9 @@ Verfassung des Kantons Freiburg
 c) Berufsrichterin bzw. Berufsrichter.
 2
 Die Mitglieder des Staatsrats und die Oberamtspersonen können nicht der
-Bundesversammlung angehören. Die gleichzeitige Wahrnehmung des eidgenössischen Mandats ist indes während der laufenden kantonalen Amtszeit
-zulässig.
+Bundesversammlung angehören. Die gleichzeitige Wahrnehmung des eidgenössischen Mandats ist indes während der laufenden kantonalen Amtszeit zulässig.
 3
-Die Mitglieder des Staatsrats dürfen weder einer zusätzlichen Erwerbstä tigkeit noch einer anderen mit ihrem Amt unvereinbaren Tätigkeit nachge hen.
+Die Mitglieder des Staatsrats dürfen weder einer zusätzlichen Erwerbstätigkeit noch einer anderen mit ihrem Amt unvereinbaren Tätigkeit nachgehen.
 4
 Das Gesetz kann weitere Unvereinbarkeiten vorsehen.
 Art. 88
@@ -846,12 +851,12 @@ Information
 1
 Die Behörden informieren die Öffentlichkeit über ihre Tätigkeit.
 2
-Die Mitglieder des Grossen Rates und des Staatsrats sowie die Oberamts personen legen alle ihre privaten und öffentlichen Interessenbindungen offen.
+Die Mitglieder des Grossen Rates und des Staatsrats sowie die Oberamtspersonen legen alle ihre privaten und öffentlichen Interessenbindungen offen.
 Art. 89
 Äusserungsfreiheit und Immunität
 1
-Die Mitglieder des Grossen Rates und des Staatsrats können für ihre Äusserungen im Parlament und vor seinen Organen rechtlich grundsätzlich
-nicht zur Verantwortung gezogen werden.
+Die Mitglieder des Grossen Rates und des Staatsrats können für ihre Äusserungen im Parlament und vor seinen Organen rechtlich grundsätzlich nicht
+zur Verantwortung gezogen werden.
 2
 Das Gesetz umschreibt die Voraussetzungen für die Aufhebung der Immunität.
 Art. 90
@@ -859,8 +864,7 @@ Haftung
 1
 Die Gemeinwesen haften für den Schaden, den ihre Amtsträger bei der Erfüllung öffentlicher Aufgaben widerrechtlich verursachen.
 2
-Die Voraussetzungen der Haftung für rechtmässig verursachten Schaden
-regelt das Gesetz.
+Die Voraussetzungen der Haftung für rechtmässig verursachten Schaden regelt das Gesetz.
 Art. 91
 Erlasse – Formen
 1
@@ -868,6 +872,11 @@ Der Grosse Rat erlässt rechtsetzende Bestimmungen in Form des Gesetzes
 oder der Parlamentsverordnung; die übrigen Erlasse ergehen in Form des referendumspflichtigen oder einfachen Beschlusses.
 2
 Rechtsetzende Erlasse der anderen Behörden ergehen in Form der Verordnung oder des Reglements.
+Art. 92
+Erlasse – Dringlichkeit
+1
+Erlasse des Grossen Rates, deren Inkrafttreten keinen Aufschub duldet, können von der Mehrheit seiner Mitglieder dringlich erklärt und sofort in Kraft
+gesetzt werden. Sie sind zu befristen.
 
 17
 
@@ -875,17 +884,12 @@ Rechtsetzende Erlasse der anderen Behörden ergehen in Form der Verordnung oder 
 
 Verfassung des Kantons Freiburg
 
-Art. 92
-Erlasse – Dringlichkeit
-1
-Erlasse des Grossen Rates, deren Inkrafttreten keinen Aufschub duldet,
-können von der Mehrheit seiner Mitglieder dringlich erklärt und sofort in
-Kraft gesetzt werden. Sie sind zu befristen.
-2
 Unterliegt ein solcher Erlass der obligatorischen Volksabstimmung oder
 wird diese verlangt, so tritt der Erlass ein Jahr nach Annahme durch den
 Grossen Rat ausser Kraft, wenn er nicht innerhalb dieser Frist vom Volk
 angenommen worden ist.
+2
+
 Art. 93
 Erlasse – Delegation
 1
@@ -922,20 +926,19 @@ c) auf Begehren des Staatsrats.
 Die Plenarsitzungen sind öffentlich. Das Gesetz bestimmt die Ausnahmen.
 3
 Die Abgeordneten stimmen ohne Instruktionen.
+4
+Der Grosse Rat kann nur gültig beraten, wenn die Mehrheit seiner Mitglieder anwesend ist.
 
 18
 
 10.1
 
 Verfassung des Kantons Freiburg
-4
 
-Der Grosse Rat kann nur gültig beraten, wenn die Mehrheit seiner Mitglie der anwesend ist.
 Art. 97
 Sekretariat
 1
-Der Grosse Rat verfügt über ein eigenes Sekretariat, das von der Generalsekretärin oder dem Generalsekretär geleitet wird. Er kann die Dienste der
-Verwaltung in Anspruch nehmen.
+Der Grosse Rat verfügt über ein eigenes Sekretariat, das von der Generalsekretärin oder dem Generalsekretär geleitet wird. Er kann die Dienste der Verwaltung in Anspruch nehmen.
 Art. 98
 Beziehungen zum Staatsrat
 1
@@ -955,8 +958,8 @@ Der Grosse Rat ist die gesetzgebende Gewalt.
 2
 Er kann die Revision der Verfassung vorschlagen.
 3
-Ein Viertel der Abgeordneten kann das Finanzreferendum erwirken (Art.
-46 Abs. 1 Bst. b). Das Gesetz regelt die Einreichungsfrist.
+Ein Viertel der Abgeordneten kann das Finanzreferendum erwirken (Art. 46
+Abs. 1 Bst. b). Das Gesetz regelt die Einreichungsfrist.
 Art. 100
 
 Kompetenzen – Rechtsetzung
@@ -978,15 +981,16 @@ Art. 102 Kompetenzen – Finanzen
 1
 Der Grosse Rat genehmigt den Voranschlag und die Jahresrechnung des
 Staates.
+2
+Er beschliesst die Kantonssteuern und bestimmt die Voraussetzungen und
+Grenzen einer Neuverschuldung.
+
 19
 
 10.1
 
 Verfassung des Kantons Freiburg
-2
 
-Er beschliesst die Kantonssteuern und bestimmt die Voraussetzungen und
-Grenzen einer Neuverschuldung.
 Art. 103 Kompetenzen – Wahlen
 1
 Der Grosse Rat wählt:
@@ -1018,8 +1022,8 @@ c) gewährt Amnestie und Begnadigungen;
 d) erteilt das Kantonsbürgerrecht;
 e) übt die vom Bundesrecht den Kantonen eingeräumten Mitwirkungsrechte aus;
 f)
-nimmt alle anderen Aufgaben wahr, die ihm durch Verfassung oder
-Gesetz übertragen werden oder nicht einer anderen Behörde zugewiesen sind.
+nimmt alle anderen Aufgaben wahr, die ihm durch Verfassung oder Gesetz übertragen werden oder nicht einer anderen Behörde zugewiesen
+sind.
 
 20
 
@@ -1038,26 +1042,24 @@ Der Staatsrat besteht aus sieben Mitgliedern.
 Er wird gleichzeitig mit dem Grossen Rat vom Volk im Majorzverfahren
 gewählt. Wahlkreis ist der Kanton.
 3
-Die Mitglieder des Staatsrats werden für fünf Jahre gewählt und können
-ihm nicht während mehr als drei ganzen Legislaturperioden angehören.
+Die Mitglieder des Staatsrats werden für fünf Jahre gewählt und können ihm
+nicht während mehr als drei ganzen Legislaturperioden angehören.
 Art. 107 Vorsitz
 1
 Die Präsidentin oder der Präsident des Staatsrats wird vom Grossen Rat für
 ein Jahr gewählt. Sie oder er ist nicht sofort wieder wählbar.
 Art. 108 Staatskanzlei
 1
-Der Staatsrat verfügt über ein eigenes Sekretariat, das von der Staatskanz lerin oder dem Staatskanzler geleitet wird.
+Der Staatsrat verfügt über ein eigenes Sekretariat, das von der Staatskanzlerin oder dem Staatskanzler geleitet wird.
 Art. 109 Beziehungen zum Grossen Rat
 1
-Der Staatsrat unterrichtet den Grossen Rat jährlich, und so oft dieser es
-verlangt, über seine Tätigkeiten und den Stand des Legislaturprogramms.
+Der Staatsrat unterrichtet den Grossen Rat jährlich, und so oft dieser es verlangt, über seine Tätigkeiten und den Stand des Legislaturprogramms.
 2
-Die Mitglieder des Staatsrats sind dem Grossen Rat gegenüber verantwortlich für ihre Geschäftsführung und für die Handlungen der ihrer Aufsicht
-unterstehenden Personen.
+Die Mitglieder des Staatsrats sind dem Grossen Rat gegenüber verantwortlich für ihre Geschäftsführung und für die Handlungen der ihrer Aufsicht unterstehenden Personen.
 3
-Die Staatskanzlei gewährleistet in Zusammenarbeit mit dem Sekretariat
-des Grossen Rates die Beziehungen zwischen dem Staatsrat und dem
-Grossen Rat.
+Die Staatskanzlei gewährleistet in Zusammenarbeit mit dem Sekretariat des
+Grossen Rates die Beziehungen zwischen dem Staatsrat und dem Grossen
+Rat.
 Art. 110 Kompetenzen – Im Allgemeinen
 1
 Der Staatsrat übt die vollziehende Gewalt aus, leitet die Verwaltung und
@@ -1067,9 +1069,8 @@ Art. 111 Kompetenzen – Rechtsetzung
 Der Staatsrat bereitet die Gesetzgebungsentwürfe zuhanden des Grossen
 Rates vor.
 2
-Er setzt Recht, soweit er durch Verfassung oder Gesetz dazu ermächtigt
-ist, und erlässt Vollzugsbestimmungen zu kantonalen und eidgenössischen
-Erlassen, soweit dafür nicht die Gesetzesform vorgeschrieben ist.
+Er setzt Recht, soweit er durch Verfassung oder Gesetz dazu ermächtigt ist,
+und erlässt Vollzugsbestimmungen zu kantonalen und eidgenössischen Erlassen, soweit dafür nicht die Gesetzesform vorgeschrieben ist.
 
 21
 
@@ -1083,8 +1084,7 @@ Der Staatsrat unterbreitet dem Grossen Rat das Legislaturprogramm und
 den Finanzplan.
 Art. 113 Kompetenzen – Finanzen
 1
-Der Staatsrat unterbreitet dem Grossen Rat den Voranschlag und die
-Jahresrechnung des Staates.
+Der Staatsrat unterbreitet dem Grossen Rat den Voranschlag und die Jahresrechnung des Staates.
 2
 Er beschliesst über die Ausgaben sowie den Erwerb und die Veräusserung
 öffentlicher Güter in den vom Gesetz vorgesehenen Grenzen.
@@ -1092,9 +1092,9 @@ Art. 114 Kompetenzen – Beziehungen nach aussen
 1
 Der Staatsrat vertritt den Kanton.
 2
-Er handelt unter Vorbehalt der Rechte des Grossen Rates interkantonale
-und internationale Verträge aus und unterzeichnet sie. Er informiert den
-Grossen Rat regelmässig über die laufenden Vertragsverhandlungen.
+Er handelt unter Vorbehalt der Rechte des Grossen Rates interkantonale und
+internationale Verträge aus und unterzeichnet sie. Er informiert den Grossen
+Rat regelmässig über die laufenden Vertragsverhandlungen.
 3
 Er nimmt Stellung zu den Vorlagen der Bundesbehörden.
 Art. 115 Kompetenzen – Aufsicht über die Gemeinden
@@ -1108,7 +1108,7 @@ Art. 117 Kompetenzen – Ausserordentliche Umstände
 1
 Der Staatsrat ergreift Massnahmen zur Abwendung ernster und unmittelbar
 drohender Gefahr. Diese Massnahmen werden wirkungslos mit dem Wegfall
-der Gefahr oder ein Jahr nach ihrem Erlass, sofern sie der Grosse Rat bis dahin nicht genehmigt hat.
+der Gefahr oder ein Jahr nach ihrem Erlass, sofern sie der Grosse Rat bis da hin nicht genehmigt hat.
 Art. 118 Verwaltung
 1
 Der Staatsrat bestimmt die zweckmässige Organisation der Verwaltung.
@@ -1134,8 +1134,7 @@ Die Rechtspflege wird von den dazu durch Verfassung und Gesetz bestimmten Behör
 2
 Das Gesetz kann aussergerichtliche Streitbeilegungsverfahren vorsehen.
 3
-Der Grosse Rat stellt der richterlichen Gewalt die notwendigen Mittel für
-eine rasche und hochwertige Rechtspflege zur Verfügung.
+Der Grosse Rat stellt der richterlichen Gewalt die notwendigen Mittel für eine rasche und hochwertige Rechtspflege zur Verfügung.
 Art. 121 Grundsätze – Unabhängigkeit
 1
 Die Unabhängigkeit der richterlichen Gewalt ist gewährleistet.
@@ -1145,8 +1144,8 @@ auf unbestimmte Zeit gewählt. Sie können ausschliesslich in den gesetzlich
 vorgesehenen Fällen von der Wahlbehörde abberufen werden.
 Art. 122 Grundsätze – Beachtung übergeordneten Rechts
 1
-Zivil-, Straf- und Verwaltungsgerichtsbehörden wenden Bestimmungen,
-die gegen übergeordnetes Recht verstossen, nicht an.
+Zivil-, Straf- und Verwaltungsgerichtsbehörden wenden Bestimmungen, die
+gegen übergeordnetes Recht verstossen, nicht an.
 Art. 123 Zivil-, Straf- und Verwaltungsrechtspflege
 1
 Die Zivilrechtspflege wird ausgeübt durch:
@@ -1175,10 +1174,11 @@ Verfassung des Kantons Freiburg
 
 Art. 124 Kantonsgericht
 1
-Das Kantonsgericht ist die oberste Behörde in Zivil-, Straf- und Verwal tungssachen.
+Das Kantonsgericht ist die oberste Behörde in Zivil-, Straf- und Verwaltungssachen.
 2
-Es beurteilt als letzte kantonale Instanz verwaltungsrechtliche Streitigkeiten, soweit sie nicht durch Gesetz in die endgültige Zuständigkeit einer
-anderen Behörde gelegt werden.
+Es beurteilt als letzte kantonale Instanz verwaltungsrechtliche Streitigkeiten,
+soweit sie nicht durch Gesetz in die endgültige Zuständigkeit einer anderen
+Behörde gelegt werden.
 3
 Die Präsidentin oder der Präsident des Kantonsgerichts wird vom Grossen
 Rat für ein Jahr gewählt. Sie oder er ist nicht sofort wieder wählbar.
@@ -1204,9 +1204,9 @@ Die Mitglieder des Justizrats werden vom Grossen Rat bezeichnet, die sieben erst
 Sie werden für fünf Jahre gewählt und können nicht mehr als zwei Amtsperioden nacheinander Mitglied des Justizrats sein.
 Art. 127 Justizrat – Aufsicht
 1
-Der Justizrat übt die Administrativ- und Disziplinaraufsicht über die rich terliche Gewalt sowie die Staatsanwaltschaft aus.
+Der Justizrat übt die Administrativ- und Disziplinaraufsicht über die richterliche Gewalt sowie die Staatsanwaltschaft aus.
 2
-Er kann die Administrativaufsicht über die erstinstanzlichen Gerichtsbe hörden dem Kantonsgericht übertragen.
+Er kann die Administrativaufsicht über die erstinstanzlichen Gerichtsbehörden dem Kantonsgericht übertragen.
 3
 Er informiert den Grossen Rat jährlich, und so oft dieser es verlangt, über
 seine Tätigkeit.
@@ -1237,7 +1237,7 @@ Art. 130 Gemeinden – Aufgaben
 1
 Die Gemeinden erfüllen die ihnen durch Verfassung und Gesetz übertragenen Aufgaben.
 2
-Sie achten auf das Wohlergehen der Bevölkerung, gewährleisten eine dau erhafte Lebensqualität und verfügen über bürgernahe Dienste.
+Sie achten auf das Wohlergehen der Bevölkerung, gewährleisten eine dauerhafte Lebensqualität und verfügen über bürgernahe Dienste.
 Art. 131 Gemeinden – Organe
 1
 Den Gemeindeorganen können alle in kommunalen Angelegenheiten
@@ -1265,7 +1265,7 @@ Art. 134 Interkommunale Zusammenarbeit
 1
 Der Staat fördert die interkommunale Zusammenarbeit.
 2
-Die Gemeinden können sich für die Erfüllung einer oder mehrerer Aufga ben zusammenschliessen. Sie müssen sich an sämtlichen Aufgaben des
+Die Gemeinden können sich für die Erfüllung einer oder mehrerer Aufgaben zusammenschliessen. Sie müssen sich an sämtlichen Aufgaben des
 Gemeindeverbands beteiligen.
 3
 Der Staat kann Gemeinden verpflichten, einem Gemeindeverband beizutreten oder einen solchen zu gründen.
@@ -1275,19 +1275,19 @@ Art. 135 Fusionen
 1
 Der Staat fördert und begünstigt Gemeindefusionen.
 2
-Die Gemeindebehörden, die Stimmberechtigten sowie der Staat können
-eine Gemeindefusion vorschlagen.
+Die Gemeindebehörden, die Stimmberechtigten sowie der Staat können eine
+Gemeindefusion vorschlagen.
 3
 Die Stimmberechtigten der betroffenen Gemeinden entscheiden über die
 Fusion. Abs. 4 bleibt vorbehalten.
 4
-Wenn es die kommunalen, regionalen oder kantonalen Interessen erfordern, kann der Staat nach Anhörung der betroffenen Gemeinden die Fusion
-anordnen.
+Wenn es die kommunalen, regionalen oder kantonalen Interessen erfordern,
+kann der Staat nach Anhörung der betroffenen Gemeinden die Fusion anordnen.
 Art. 136 Bezirke
 1
 Das Kantonsgebiet ist in Verwaltungsbezirke aufgeteilt.
 2
-Eine von den Stimmberechtigten gewählte Oberamtsperson leitet den Be zirk und erfüllt die ihr durch Gesetz übertragenen Aufgaben.
+Eine von den Stimmberechtigten gewählte Oberamtsperson leitet den Bezirk und erfüllt die ihr durch Gesetz übertragenen Aufgaben.
 8
 
 Zivile Gesellschaft
@@ -1315,6 +1315,23 @@ Art. 139 Politische Parteien
 1
 Die politischen Parteien stellen eine bedeutende demokratische Kraft dar;
 Staat und Gemeinden können sie finanziell unterstützen.
+Art. 139a Verpflichtung zur Transparenz
+1
+Politische Parteien, politische Gruppierungen, Kampagnenkomitees und Organisationen, die sich an Wahl- oder Abstimmungskampagnen beteiligen,
+müssen ihre Rechnung offenlegen. Insbesondere müssen offengelegt werden:
+a) bei Wahl- und Abstimmungskampagnen die Finanzierungsquellen und
+das Gesamtbudget der entsprechenden Kampagne;
+b) für die Finanzierung der obgenannten Organisationen, der Firmenname
+der juristischen Personen, die sich an der Finanzierung dieser Organisationen beteiligen, sowie der Betrag der Zahlungen;
+c) die Identität der natürlichen Personen, die sich an der Finanzierung dieser Organisationen beteiligen; ausgenommen sind Personen, deren Zahlungen pro Kalenderjahr 5000 Franken nicht übersteigen.
+2
+Die gewählten Mitglieder der kantonalen Behörden veröffentlichen zu Beginn des Kalenderjahres die Einkommen, die sie mit ihrem Mandat und im
+Zusammenhang mit diesem erzielen.
+3
+Die veröffentlichten Daten gemäss den Absätzen 1 und 2 werden von der
+Verwaltung oder einer unabhängigen Stelle geprüft. Sobald diese Daten geprüft worden sind, werden sie online und auf Papier zur Verfügung gestellt.
+4
+Im Übrigen regelt das Gesetz die Anwendung. Es berücksichtigt insbesondere das Berufsgeheimnis.
 9
 
 Kirchen und Religionsgemeinschaften
@@ -1329,12 +1346,22 @@ Art. 141 Anerkannte Kirchen
 1
 Die römisch-katholische und die evangelisch-reformierte Kirche sind öffentlichrechtlich anerkannt.
 2
-Die anerkannten Kirchen sind autonom. Ihr Statut untersteht der staatli chen Genehmigung.
+Die anerkannten Kirchen sind autonom. Ihr Statut untersteht der staatlichen
+Genehmigung.
+
+27
+
+10.1
+
+Verfassung des Kantons Freiburg
+
 Art. 142 Andere Kirchen und Religionsgemeinschaften
 1
 Die anderen Kirchen und Religionsgemeinschaften unterstehen dem Privatrecht.
 2
-Sie können öffentlichrechtliche Befugnisse erhalten oder öffentlichrecht lich anerkannt werden, wenn ihre gesellschaftliche Bedeutung es rechtfertigt und wenn sie die Grundrechte beachten.
+Sie können öffentlichrechtliche Befugnisse erhalten oder öffentlichrechtlich
+anerkannt werden, wenn ihre gesellschaftliche Bedeutung es rechtfertigt und
+wenn sie die Grundrechte beachten.
 Art. 143 Steuern
 1
 Die Erhebung von Kirchensteuern wird durch das Gesetz geregelt.
@@ -1349,19 +1376,11 @@ Die Totalrevision der Verfassung kann vom Grossen Rat oder durch Volksinitiative
 Wird die Totalrevision verlangt, entscheidet das Volk:
 a) ob sie durchzuführen ist;
 b) ob der Grosse Rat oder ein Verfassungsrat damit zu betrauen ist.
-
-27
-
-10.1
-
-Verfassung des Kantons Freiburg
 3
-
 Wird ein Verfassungsrat mit der Durchführung betraut, so wird er im gleichen Verfahren wie der Grosse Rat für fünf Jahre gewählt. Es bestehen indessen keine Unvereinbarkeiten.
 4
-Lehnt das Volk den Entwurf ab, erarbeitet das mit der Revision betraute
-Organ einen zweiten. Wurde ein Verfassungsrat eingesetzt, so verlängern
-sich seine Befugnisse um zwei Jahre.
+Lehnt das Volk den Entwurf ab, erarbeitet das mit der Revision betraute Organ einen zweiten. Wurde ein Verfassungsrat eingesetzt, so verlängern sich
+seine Befugnisse um zwei Jahre.
 Art. 145 Teilrevision
 1
 Die Teilrevision der Verfassung kann vom Grossen Rat und durch Volksinitiative verlangt werden.
@@ -1376,13 +1395,20 @@ Art. 146 Inkrafttreten und Aufhebung bisherigen Rechts
 1
 Vorliegende Verfassung tritt am 1. Januar 2005 in Kraft. Zu diesem Zeitpunkt wird die Staatsverfassung des Kantons Freiburg vom 7. Mai 1857
 (SGF 10.1) aufgehoben. Nachfolgende Bestimmungen bleiben vorbehalten.
+
+28
+
+10.1
+
+Verfassung des Kantons Freiburg
+
 Art. 147 Übergangsrecht – Grundsätze
 1
-Die Rechtsordnung ist ohne Verzug an die vorliegende Verfassung anzu passen. Die entsprechenden Änderungen müssen spätestens am 1. Januar
-2009 in Kraft treten.
+Die Rechtsordnung ist ohne Verzug an die vorliegende Verfassung anzupassen. Die entsprechenden Änderungen müssen spätestens am 1. Januar 2009 in
+Kraft treten.
 2
-Wo die vorliegende Verfassung Ausführungsbestimmungen erfordert,
-bleibt bis zu deren Erlass das bisherige Recht in Kraft.
+Wo die vorliegende Verfassung Ausführungsbestimmungen erfordert, bleibt
+bis zu deren Erlass das bisherige Recht in Kraft.
 Art. 148
 
 Übergangsrecht – Besondere Bestimmungen
@@ -1392,20 +1418,13 @@ Die bei Geburt und Adoption zu entrichtenden kantonalen Leistungen werden währe
 2
 Sie sind spätestens ab 1. Januar 2008 auszuzahlen.
 3
-Sollte eine Mutterschaftsversicherung auf Bundesebene eingerichtet werden, wird die Zahlung in den vom Bundesrecht vorgesehenen Leistungska tegorien eingestellt (Mütter mit [Art. 33 Abs. 2] oder ohne Erwerbstätigkeit
+Sollte eine Mutterschaftsversicherung auf Bundesebene eingerichtet werden, wird die Zahlung in den vom Bundesrecht vorgesehenen Leistungskategorien eingestellt (Mütter mit [Art. 33 Abs. 2] oder ohne Erwerbstätigkeit
 [Art. 33 Abs. 3], Adoption [Art. 33 Abs. 4]).
-
-28
-
-10.1
-
-Verfassung des Kantons Freiburg
-
 Art. 149
 
 Übergangsrecht – Besondere Bestimmungen
-2. Ausübung der politischen Rechte und Wählbarkeit (Art. 39,
-48 und 131)
+2. Ausübung der politischen Rechte und Wählbarkeit (Art. 39, 48
+und 131)
 1
 Auslandschweizerinnen und Auslandschweizer sowie Ausländerinnen und
 Ausländer können ihre politischen Rechte ab dem 1. Januar 2006 ausüben.
@@ -1423,10 +1442,16 @@ Art. 151
 Übergangsrecht – Besondere Bestimmungen
 4. Grosser Rat und Staatsrat
 1
-Die neuen Regeln über den Grossen Rat, insbesondere jene über sein Sekretariat (Art. 97), finden im Hinblick auf die Legislaturperiode 2007–2011
-Anwendung.
+Die neuen Regeln über den Grossen Rat, insbesondere jene über sein Sekretariat (Art. 97), finden im Hinblick auf die Legislaturperiode 2007–2011 Anwendung.
 2
 Für die neuen Regeln über den Staatsrat gilt dasselbe.
+
+29
+
+10.1
+
+Verfassung des Kantons Freiburg
+
 Art. 152
 
 Übergangsrecht – Besondere Bestimmungen
@@ -1434,8 +1459,7 @@ Art. 152
 1
 Der Justizrat nimmt seine Tätigkeit am 1. Juli 2007 auf. Seine Aufsichtstätigkeit beginnt indes erst am 1. Januar 2008.
 2
-Das vereinigte Kantonsgericht nimmt seine Tätigkeit am 1. Januar 2008
-auf.
+Das vereinigte Kantonsgericht nimmt seine Tätigkeit am 1. Januar 2008 auf.
 3
 Für die Wahl und die Amtsdauer der Mitglieder der richterlichen Gewalt
 und der Staatsanwaltschaft gilt Folgendes:
@@ -1451,22 +1475,19 @@ Art. 153
 1
 Die neuen Regeln über die Gemeinden mit Ausnahme des Artikels 133 (Finanzausgleich) finden im Hinblick auf die Verwaltungsperiode 2006–2011
 Anwendung.
-29
-
-10.1
-
-Verfassung des Kantons Freiburg
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 
-Wappen (Art. 2)
+…
 
 Gewährleistung des Bundes
 Die Staatsverfassung ist am 08.06.2005 vom Ständerat und am 13.06.2005
 vom Nationalrat gewährleistet worden.
 Die Änderung vom 20.06.2008 ist am 01.06.2010 vom Ständerat und am
 08.06.2010 vom Nationalrat gewährleistet worden.
+Die Änderung vom 09.02.2017 ist am 12.03.2019 vom Ständerat und am
+22.03.2019 vom Nationalrat gewährleistet worden.
 
 30
 
@@ -1477,47 +1498,52 @@ Verfassung des Kantons Freiburg
 Beschluss
 16.05.2004
 20.06.2008
+09.02.2017
 
 Berührtes Element
 Erlass
 Art. 68
+Art. 139a
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2005
-2004_035
 01.01.2009
+01.01.2021
+
+Quelle (ASF seit 2002)
+2004_035
 2008_073
+2017_011
+
+Inkrafttreten
+01.01.2005
+01.01.2009
+01.01.2021
+
+Quelle (ASF seit 2002)
+2004_035
+2008_073
+2017_011
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 68
+Art. 139a
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
 
 Beschluss
 16.05.2004
 20.06.2008
+09.02.2017
 
 31
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2005
-2004_035
-01.01.2009
-2008_073
-
-10.1
-
-Verfassung des Kantons Freiburg
-
-ANHANG 1
-Wappen (Art. 2)
-
-1
