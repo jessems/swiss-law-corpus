@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "785.111"
 title: "Verordnung über die Zuständigkeitsordnung des Kantons Schwyz zum Luftfahrtgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83912/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206640/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16993"
 format: "pdf-layout"
 ---
@@ -44,26 +44,26 @@ Der Regierungsrat ist zuständig:
 
 ###### § 4[^8]
 
-<sup>1</sup> Die Kantonspolizei und die zuständige Staatsanwaltschaft der Bezirke wirken bei der administrativen Untersuchung von Flugunfällen durch die Untersuchungsstelle mit (Art. 24ff. LFG).
+<sup>1</sup> Die Kantonspolizei und die Staatsanwaltschaft wirken bei der administrativen Untersuchung von Flugunfällen durch die Untersuchungsstelle mit (Art. 24 ff. LFG).
 
 <sup>2</sup> Für das zivil- und strafrechtliche Verfahren gelten die Bestimmungen der Schweizerischen Zivilprozessordnung[^9] und der Schweizerischen Strafprozessordnung.[^10]
 
-###### § 5 bis 8[^11]
+###### §§ 5 bis 8[^11]
 
 ###### § 9[^12]
 
 Diese Verordnung tritt sofort in Rechtskraft. Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.[^13]
 
-[^1]: GS 13-272 mit Änderungen vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131v) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 13-272 mit Änderungen vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131v), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 10. November 2020 (VOSta, GS 26-25i).
 [^2]: SR 748.0.
 [^3]: SR 748.01.
 [^4]: Fassung vom 7. Dezember 2010.
 [^5]: Aufgehoben am 7. Dezember 2010.
 [^6]: Fassung vom 7. Dezember 2010.
 [^7]: SR 748.131.1.
-[^8]: Fassung vom 7. Dezember 2010.
+[^8]: Abs. 2 in der Fassung vom 7. Dezember 2010; Abs. 1 in der Fassung vom 10. November 2020.
 [^9]: SR 272.
 [^10]: SR 312.
 [^11]: Aufgehoben am 7. Dezember 2010.
 [^12]: Fassung vom 17. Dezember 2013.
-[^13]: Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^13]: Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850) in Kraft getreten.
