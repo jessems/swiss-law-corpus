@@ -1,96 +1,66 @@
 ---
 jurisdiction: "GE"
 number: "J 3 05.10"
-title: "Règlement fixant les tarifs des prestations fournies par les Hôpitaux universitaires de Genève dans le domaine des soins subaigus, de la réadaptation médicale et des soins palliatifs (régime sans convention)"
+title: "Règlement fixant les tarifs provisoires des prestations de soins de réadaptation stationnaire fournies par les Hôpitaux universitaires de Genève, en l'absence de convention tarifaire"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/201597/fr"
+version: "2021-01-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_j3_05p10.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31981"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE J 3 05.10: Règlement fixant les tarifs des prestations fournies par les Hôpitaux ...
+**Refonte**
 
-Texte en vigueur
-Nouveau règlement
+Règlement fixant les tarifs provisoires des prestations de soins de réadaptation stationnaire fournies par les Hôpitaux universitaires de Genève, en l'absence de convention tarifaire<br>(RTPSRS-HUG)
 
-Règlement fixant les tarifs des
-prestations fournies par les
-Hôpitaux universitaires de
-Genève dans le domaine des
-soins subaigus, de la
-réadaptation médicale et des
-soins palliatifs (régime sans
-convention)
-(RTHUG-SRS)
+du 2 juin 2021
 
-J 3 05.10
-
-du 8 octobre 2014
-(Entrée en vigueur : 1er janvier 2014)
+(Entrée en vigueur : 1<sup>er</sup> janvier 2021)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 41, alinéa 1bis, 43 et 47, alinéa 1, de la loi fédérale sur l'assurance-maladie, du 18 mars 1994;
-vu l'article 3, alinéa 2, lettre d, de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997;
-vu l'article 5, alinéa 4, de la loi sur les établissements publics médicaux, du 19 septembre 1980;
-vu les consultations menées auprès des partenaires concernés;
-vu la lettre du surveillant des prix du 8 avril 2014;
-en l'absence de convention tarifaire,
+
+vu les articles 41, alinéas 1bis et 1ter, 43, alinéa 4, 46, alinéa 4, et 47, alinéa 1, de la loi fédérale sur l'assurance-maladie, du 18 mars 1994;
+
+vu l'article 3, alinéa 2, lettres c et d, de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997,
+
 arrête :
-Art. 1
-Objet
-1 Le présent règlement a pour objet de fixer les tarifs des prestations fournies par les Hôpitaux universitaires de
-Genève (HUG), dans le domaine des soins subaigus, de la réadaptation médicale et des soins palliatifs en
-l'absence de convention tarifaire, dès 2014.
-2 Il fixe également le tarif de référence de ces mêmes prestations effectuées dans les autres hôpitaux
-universitaires de Suisse, pour les patients domiciliés dans le canton de Genève, dès 2014.
-Art. 2
-Tarifs
-1 Les tarifs au sens de l'article 1, fixés en francs par jour, sont les suivants :
-a) Soins subaigus
-765 francs
-b) Soins de réadaptation
-647 francs
-médicale
-c) Soins palliatifs
-736 francs
-2 Les prestations définies selon le contrat entre « H+ Les hôpitaux de Suisse » et la « Fédération suisse pour
-tâches communes des assureurs-maladie (SVK) » ainsi que Helsana Assurances SA et les HUG, à l'instar des
-dialyses et des transplantations, peuvent être facturées en sus du tarif mentionné ci-dessus.
-Art. 3
-Recours
-1 Le présent règlement peut faire l'objet d'un recours au Tribunal administratif fédéral dans un délai de 30 jours
-à partir de sa publication, conformément à l'article 53 de la loi fédérale sur l'assurance-maladie, du
-18 mars 1994.
-2 Le présent règlement est exécutoire nonobstant recours.
-Art. 4
-Entrée en vigueur
-Le présent règlement entre en vigueur avec effet au 1er janvier 2014.
 
-silgeneve, 1
+###### Art. 1 Objet
 
-rsGE J 3 05.10: Règlement fixant les tarifs des prestations fournies par les Hôpitaux ...
+<sup>1</sup> Le présent règlement fixe les tarifs provisoires des prestations de soins de réadaptation stationnaire fournies par les Hôpitaux universitaires de Genève à compter du 1<sup>er</sup> janvier 2021, en l'absence de convention tarifaire.
 
-RSG
+<sup>2</sup> Il fixe également les tarifs provisoires de référence de ces mêmes prestations effectuées dans les autres hôpitaux universitaires de Suisse pour les patients domiciliés dans le canton de Genève, dès 2021.
 
-Intitulé
+###### Art. 2 Tarifs
 
-J 3 05.10 R fixant les tarifs des prestations
-fournies par les Hôpitaux
-universitaires de Genève dans le
-domaine des soins subaigus, de la
-réadaptation médicale et des soins
-palliatifs (régime sans convention)
-Modification : néant
+Les tarifs provisoires au sens de l'article 1, fixés en francs par jour, sont les suivants :
 
-Date
-d'adoption
+| **Type de soins** | **Type de tarif** | **Valeur du tarif provisoire** |
+|---|---|---|
+| Réadaptation gériatrique | Forfait journalier | 730 fr. |
+| Réadaptation musculo-squelettique | Forfait journalier | 610 fr. |
+| Réadaptation neurologique | Forfait journalier | 865 fr. |
+| Réadaptation médecine interne et oncologique | Forfait journalier | 731 fr. |
+| Réadaptation psychosomatique | Forfait journalier | 630 fr. |
+| Réadaptation cardio‑vasculaire | Forfait journalier | 590 fr. |
 
-Entrée en
-vigueur
+###### Art. 3 Recours
 
-08.10.2014
+<sup>1</sup> Le présent règlement peut faire l'objet d'un recours au Tribunal administratif fédéral dans un délai de 30 jours à partir de sa publication, conformément à l'article 53 de la loi fédérale sur l'assurance-maladie, du 18 mars 1994.
 
-01.01.2014
+<sup>2</sup> Le présent règlement est exécutoire nonobstant recours.
 
-silgeneve, 2
+###### Art. 4 Clause abrogatoire
+
+Le règlement fixant les tarifs des prestations fournies par les Hôpitaux universitaires de Genève dans le domaine des soins subaigus, de la réadaptation médicale et des soins palliatifs (régime sans convention), du 8 octobre 2014, est abrogé.
+
+###### Art. 5 Entrée en vigueur
+
+Le présent règlement entre en vigueur avec effet au 1<sup>er</sup> janvier 2021.
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| J 3 05.10 R fixant les tarifs provisoires des prestations de soins de réadaptation stationnaire fournies par les Hôpitaux universitaires de Genève, en l'absence de convention tarifaire | 02.06.2021 | 01.01.2021 |
+| Modification : néant |  |  |
