@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/94044/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die obligatorische Krankenversicherung
 und die individuellen Prämienverbilligungen *
 (VüIPV)
-vom 16.11.2011 (Stand 01.01.2020)
+vom 16.11.2011 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 17 des kantonalen Gesetzes über die Krankenversicherung vom 22. Juni 1995 (KGKV);
@@ -155,8 +155,9 @@ Berechnung
 Die Prozentsätze der individuellen Prämienverbilligung werden auf Grundlage der Referenzprämie gemäss einer vom Staatsrat festgelegten degressiven Einkommensskala berechnet. *
 1
 
-Für Familien, denen eine Prämienverbilligung gewährt wird, liegt die finanzielle Unterstützung an Kinder und junge Erwachsene bis 20 Jahren nicht
-unter 80 Prozent der durchschnittlichen Referenzprämie. *
+Die Prämienverbilligung für Kinder und junge Erwachsene bis zum Alter
+von 20 Jahren aus Familien mit unterem und mittlerem Einkommen darf
+nicht weniger als 80 Prozent der durchschnittlichen Referenzprämie betragen. *
 2
 
 Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung befinden und denen eine Prämienverbilligung von weniger als 50 Prozent gewährt wird, können bei der Ausgleichskasse des Kantons Wallis
@@ -217,6 +218,11 @@ Unterhaltsbeiträge sowie die erhaltenen Kapitalleistungen abgezogen.
 
 …*
 
+Die Einkommen von Kindern und jungen Erwachsenen bis zum Alter von
+20 Jahren, die den gleichen rechtlichen Wohnsitz wie ihre Eltern haben,
+werden bei dem massgebende Einkommen für den Anspruch auf Prämienverbilligungen der Familie nicht berücksichtigt. *
+1ter
+
 Das eingeschätzte Nettovermögen entspricht dem eingeschätzten Bruttovermögen abzüglich Schulden und Pauschalabzüge. Der Wert der Gebäude und der Grundgüter wird auf der Grundlage eines durch den Staatsrat
 festgelegten Koeffizienten eingeschätzt. *
 2
@@ -241,6 +247,9 @@ gemäss Artikel 12 der vorliegenden Verordnung oder für Personen, die gemäss A
 
 …*
 
+5
+
+832.105
 Art. 9
 
 Berücksichtigte Personen
@@ -249,9 +258,6 @@ Zur Berechnung der finanziellen Unterstützung der Eltern werden Kinder
 bis zum 20. Altersjahr mit einbezogen.
 1
 
-5
-
-832.105
 Personen zwischen 18 und 20 Jahren, die nicht denselben gesetzlichen
 und steuerlichen Wohnort wie die Eltern haben, können eine individuelle
 Prämienverbilligung beantragen.
@@ -300,15 +306,15 @@ Monats, in dem ein Kind geboren oder adoptiert wird, berücksichtigt. *
 Während des Jahres eingetretene Änderungen der familiären oder persönlichen Verhältnisse werden im folgenden Jahr berücksichtigt. Vorbehalten bleibt Absatz 2bis. *
 3
 
+6
+
+832.105
 Wenn sich seit der Mitteilung der Gewährung der individuellen Prämienverbilligung das massgebende Einkommen gegenüber dem vorangegangenen Jahr wesentlich und dauernd erhöht hat, beispielsweise bei Personen,
 die nach einer Ausbildung erwerbstätig werden, wird die Gewährung einer
 Prämienverbilligung aufgrund der Steuerperiode berechnet, die dem Jahr
 der finanziellen Unterstützung vorangeht (Jahr X - 1 Jahr). *
 4
 
-6
-
-832.105
 Wenn die finanzielle Situation im Jahr vor der finanziellen Unterstützung
 im Sinne von Artikel 8 um 30 Prozent oder mehr vom massgebenden Einkommen wesentlich und dauernd gesunken ist, kann aus Billigkeitsgründen
 auf begründetes Gesuch hin das massgebende Einkommen auf der Grundlage der vom Gesuchsteller ausgefüllten Steuererklärung des Jahres vor
@@ -316,7 +322,9 @@ der angestrebten individuellen Prämienverbilligung berechnet werden. *
 5
 
 Als wesentliche und dauerhafte Senkung wird angesehen: die Berufsänderung, der Übergang von einer Vollzeit- zu einer Teilzeittätigkeit, der Übergang von einer unselbständigen zu einer selbständigen Tätigkeit (oder umgekehrt), die Aufgabe einer Tätigkeit, die Pensionierung, die Einstellung von
-AHV/IV-Rentenzahlungen, das Ende des Bezugsrechts für Arbeitslosenentschädigungen, der Beginn oder die Einstellung von Alimentenzahlungen. *
+AHV/IV-Rentenzahlungen, das Ende des Bezugsrechts für Arbeitslosenentschädigungen, das Ende des Anrechts auf AHV/IV-Ergänzungsleistungen,
+das Ende des Anrechts auf Sozialhilfe, der Beginn oder die Einstellung von
+Alimentenzahlungen. *
 5bis
 
 Wenn sich die finanzielle Situation während des Jahres, für das eine finanzielle Unterstützung gewährt wurde, stark verschlechtert, befindet die
@@ -340,13 +348,13 @@ Personen, die die Bedingungen für eine Gewährung der individuellen Prämienver
 Steuerdaten ausgestellten Entscheid. Die betroffenen Personen können ihren Anspruch innerhalb der zwingenden Frist von fünf Jahren nach der Mitteilung des Entscheids bei der Ausgleichskasse geltend machen.
 1
 
+7
+
+832.105
 Personen, welche davon ausgehen, die Subventionsbedingungen zu erfüllen und keinen Entscheid über die Gewährung einer individuellen Prämienverbilligung erhalten, müssen bei der Ausgleichskasse innerhalb der zwingenden Frist von fünf Jahren ab dem 31. Dezember des Jahres, in dem
 eine finanzielle Unterstützung gewährt werden könnte, ein begründetes Gesuch einreichen. *
 2
 
-7
-
-832.105
 Art. 12
 
 Sondergesuche
@@ -395,6 +403,9 @@ Bestimmungen der Verordnung über die Krankenversicherung vom 27. Juni
 1995 (KVV).
 1
 
+8
+
+832.105
 Beteiligt sich der Arbeitgeber an der Bezahlung der Prämie der obligatorischen Krankenpflegeversicherung, muss der Versicherer die tatsächliche,
 zu Lasten des Versicherten gehende Prämie mitteilen.
 2
@@ -402,9 +413,6 @@ zu Lasten des Versicherten gehende Prämie mitteilen.
 Die gewährte finanzielle Unterstützung für Versicherte wird von den geschuldeten Prämien abgezogen.
 3
 
-8
-
-832.105
 Die Versicherer nehmen folgende in vorliegender Verordnung auferlegten
 Aufgaben unentgeltlich wahr:
 4
@@ -450,13 +458,13 @@ Gemeindeverwaltungen;
 sie erstellt eine Abrechnung über die Verwaltungskosten;
 sie stellt der Dienststelle für Gesundheitswesen alle nötigen Informationen für die Erstellung eines jährlichen Tätigkeitsberichts zu.
 
+9
+
+832.105
 Für die Ausführung der übertragenen Aufgaben im Sinne von Artikel 63
 Absatz 4 des AHVG vergütet der Kanton der Ausgleichskasse die verursachten Ausgaben.
 2
 
-9
-
-832.105
 Art. 16
 
 Aufgaben des Departements
@@ -700,6 +708,9 @@ Beschluss
 13.11.2019
 13.11.2019
 13.11.2019
+09.12.2020
+09.12.2020
+09.12.2020
 
 14
 
@@ -751,6 +762,9 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -800,6 +814,9 @@ Art. 6 Abs. 5
 Art. 8 Abs. 1, a)
 Art. 10 Abs. 2bis
 Art. 10 Abs. 3
+Art. 6 Abs. 2
+Art. 8 Abs. 1ter
+Art. 10 Abs. 5bis
 
 Änderung
 Erstfassung
@@ -845,6 +862,9 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -898,6 +918,9 @@ RO/AGS 2019-093
 RO/AGS 2019-093
 RO/AGS 2019-093
 RO/AGS 2019-093
+RO/AGS 2020-128
+RO/AGS 2020-128
+RO/AGS 2020-128
 
 832.105
 
@@ -914,6 +937,7 @@ Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 6 Abs. 2
 Art. 6 Abs. 2
+Art. 6 Abs. 2
 Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 5
@@ -925,6 +949,7 @@ Art. 8 Abs. 1, a)
 Art. 8 Abs. 1, b)
 Art. 8 Abs. 1bis
 Art. 8 Abs. 1bis
+Art. 8 Abs. 1ter
 Art. 8 Abs. 2
 Art. 8 Abs. 2
 Art. 8 Abs. 3
@@ -941,6 +966,7 @@ Art. 10 Abs. 3
 Art. 10 Abs. 4
 Art. 10 Abs. 5
 Art. 10 Abs. 5
+Art. 10 Abs. 5bis
 Art. 10 Abs. 5bis
 Art. 10 Abs. 5bis
 Art. 11 Abs. 2
@@ -963,6 +989,7 @@ Beschluss
 19.02.2014
 07.11.2018
 13.11.2019
+09.12.2020
 07.11.2018
 13.11.2019
 18.09.2013
@@ -974,6 +1001,7 @@ Beschluss
 18.09.2013
 22.10.2014
 02.11.2016
+09.12.2020
 18.09.2013
 02.11.2016
 18.09.2013
@@ -992,6 +1020,7 @@ Beschluss
 22.10.2014
 22.10.2014
 07.11.2018
+09.12.2020
 07.11.2018
 18.09.2013
 18.09.2013
@@ -1012,6 +1041,7 @@ Inkrafttreten
 01.01.2014
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2019
 01.01.2020
 01.01.2014
@@ -1023,6 +1053,7 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2017
+01.01.2021
 01.01.2014
 01.01.2017
 01.01.2014
@@ -1041,6 +1072,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2019
+01.01.2021
 01.01.2019
 01.01.2014
 01.01.2014
@@ -1067,11 +1099,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -1089,6 +1123,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1110,6 +1145,7 @@ BO/Abl. 9/2014
 BO/Abl. 9/2014
 RO/AGS 2018-065
 RO/AGS 2019-093
+RO/AGS 2020-128
 RO/AGS 2018-065
 RO/AGS 2019-093
 BO/Abl. 39/2013
@@ -1121,6 +1157,7 @@ RO/AGS 2019-093
 BO/Abl. 39/2013
 BO/Abl. 44/2014
 BO/Abl. 46/2016
+RO/AGS 2020-128
 BO/Abl. 39/2013
 BO/Abl. 46/2016
 BO/Abl. 39/2013
@@ -1139,6 +1176,7 @@ BO/Abl. 39/2013
 BO/Abl. 44/2014
 BO/Abl. 44/2014
 RO/AGS 2018-065
+RO/AGS 2020-128
 RO/AGS 2018-065
 BO/Abl. 39/2013
 BO/Abl. 39/2013

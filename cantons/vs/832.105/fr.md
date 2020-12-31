@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/94044/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordonnance
 concernant l'assurance-maladie obligatoire et
 les réductions individuelles des primes *
 (OcRIP)
-du 16.11.2011 (état 01.01.2020)
+du 16.11.2011 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 17 de la loi cantonale sur l'assurance-maladie du 22 juin 1995
@@ -158,7 +158,9 @@ de référence, selon une échelle dégressive établie par le Conseil d'Etat en
 fonction des revenus. *
 1
 
-Pour les familles au bénéfice d'une réduction des primes, le subside attribué aux enfants et aux jeunes adultes jusqu'à 20 ans ne peut pas être inférieur à 80 pour cent de la prime moyenne de référence. *
+La réduction des primes des enfants et des jeunes adultes jusqu’à 20 ans
+des familles de bas et moyens revenus ne peut pas être inférieure à 80
+pour cent de la prime moyenne de référence. *
 2
 
 3
@@ -228,6 +230,11 @@ famille ou d'une convention ainsi que les prestations en capital reçues.
 
 …*
 
+Les revenus des enfants et des jeunes adultes jusqu’à 20 ans ayant le
+même domicile légal que leurs parents ne sont pas pris en compte dans le
+revenu déterminant le droit à la réduction des primes de la famille. *
+1ter
+
 La fortune revalorisée nette correspond à la fortune fiscale revalorisée
 brute diminuée des dettes et des déductions forfaitaires. La valeur des bâtiments et des biens-fonds est réévaluée sur la base d'un coefficient fixé par
 le Conseil d'Etat. *
@@ -254,6 +261,9 @@ entamant une activité lucrative à l'issue d'une formation au sens de l'article
 
 …*
 
+5
+
+832.105
 Art. 9
 
 Personnes prises en compte
@@ -261,9 +271,6 @@ Personnes prises en compte
 Sont inclus dans le calcul du droit des parents au subside les enfants jusqu'à l'âge de 20 ans.
 1
 
-5
-
-832.105
 Lorsque des personnes âgées de 18 à 20 ans n’ont pas le même domicile
 légal et fiscal que leurs parents, une demande de réduction individuelle des
 primes peut être déposée.
@@ -331,7 +338,9 @@ est envisagée. *
 
 Est considéré comme diminution essentielle et durable: le changement
 de profession, le passage d'une activité à plein temps à une activité à
-temps partiel, le passage d'une activité dépendante à une activité indépendante (ou vice versa), la cessation d'activité, la mise à la retraite, la cessation du versement des rentes AVS/AI, la fin de droit aux indemnités de chô mage, le début ou la fin de l’obligation du versement des pensions alimentaires. *
+temps partiel, le passage d'une activité dépendante à une activité indépendante (ou vice versa), la cessation d'activité, la mise à la retraite, la cessation du versement des rentes AVS/AI, la fin de droit aux indemnités de chô mage, la fin de droit aux prestations complémentaires à l’AVS/AI, la fin de
+droit à l’aide sociale, le début ou la fin de l’obligation du versement des
+pensions alimentaires. *
 5bis
 
 Lorsque la situation financière s’est fortement dégradée durant l’année du
@@ -772,6 +781,7 @@ BO/Abl. 48/2011
 13.11.2019
 13.11.2019
 13.11.2019
+09.12.2020
 
 01.01.2019
 01.01.2019
@@ -788,6 +798,7 @@ BO/Abl. 48/2011
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
 
 Art. 5 al. 1
 Art. 5 al. 2
@@ -836,6 +847,7 @@ Art. 6 al. 5
 Art. 8 al. 1, a)
 Art. 10 al. 2bis
 Art. 10 al. 3
+Art. 6 al. 2
 
 première
 version
@@ -885,6 +897,7 @@ modifié
 modifié
 introduit
 modifié
+modifié
 
 RO/AGS 2018-065
 RO/AGS 2018-065
@@ -901,6 +914,7 @@ RO/AGS 2019-093
 RO/AGS 2019-093
 RO/AGS 2019-093
 RO/AGS 2019-093
+RO/AGS 2020-128
 
 14
 
@@ -937,6 +951,33 @@ BO/Abl. 46/2016
 RO/AGS 2018-065
 
 832.105
+Décision
+09.12.2020
+09.12.2020
+
+Entrée en
+vigueur
+01.01.2021
+01.01.2021
+
+Elément
+Art. 8 al. 1
+Art. 10 al. 5bis
+ter
+
+Modification
+
+Source publication
+
+introduit
+modifié
+
+RO/AGS 2020-128
+RO/AGS 2020-128
+
+15
+
+832.105
 
 Tableau des modifications par disposition
 Elément
@@ -951,17 +992,6 @@ Entrée en
 vigueur
 01.01.2012
 
-Modification
-
-Source publication
-BO/Abl. 48/2011
-
-01.01.2019
-
-première
-version
-modifié
-
 Titre de l'acte
 législatif
 Art. 2 al. 2
@@ -970,6 +1000,7 @@ Art. 5 al. 1
 Art. 5 al. 2
 Art. 5 al. 2
 Art. 6 al. 1
+Art. 6 al. 2
 Art. 6 al. 2
 Art. 6 al. 2
 Art. 6 al. 2
@@ -984,6 +1015,7 @@ Art. 8 al. 1, a)
 Art. 8 al. 1, b)
 Art. 8 al. 1bis
 Art. 8 al. 1bis
+Art. 8 al. 1ter
 Art. 8 al. 2
 Art. 8 al. 2
 Art. 8 al. 3
@@ -1002,199 +1034,241 @@ Art. 10 al. 5
 Art. 10 al. 5
 Art. 10 al. 5bis
 Art. 10 al. 5bis
+Art. 10 al. 5bis
 Art. 11 al. 2
 Art. 14 al. 4, c)
 Art. 19 al. 3
 Art. 19 al. 3
 Art. 19 al. 4
+
+07.11.2018
+07.11.2018
+18.09.2013
+22.10.2014
+18.09.2013
+22.10.2014
+19.02.2014
+19.02.2014
+07.11.2018
+13.11.2019
+09.12.2020
+07.11.2018
+13.11.2019
+18.09.2013
+13.11.2019
+18.09.2013
+07.11.2018
+18.09.2013
+13.11.2019
+18.09.2013
+22.10.2014
+02.11.2016
+09.12.2020
+18.09.2013
+02.11.2016
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+13.11.2019
+13.11.2019
+18.09.2013
+18.09.2013
+22.10.2014
+22.10.2014
+07.11.2018
+09.12.2020
+07.11.2018
+18.09.2013
+18.09.2013
+07.11.2018
+18.09.2013
+
+16
+
+Modification
+
+Source publication
+BO/Abl. 48/2011
+
+01.01.2019
+
+première
+version
+modifié
+
+01.01.2019
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2014
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2019
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2019
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2015
+01.01.2017
+01.01.2021
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2015
+01.01.2019
+01.01.2021
+01.01.2019
+01.01.2014
+01.01.2014
+01.01.2019
+01.01.2014
+
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+
+RO/AGS 2018-065
+BO/Abl. 39/2013
+BO/Abl. 44/2014
+BO/Abl. 39/2013
+BO/Abl. 44/2014
+BO/Abl. 9/2014
+BO/Abl. 9/2014
+RO/AGS 2018-065
+RO/AGS 2019-093
+RO/AGS 2020-128
+RO/AGS 2018-065
+RO/AGS 2019-093
+BO/Abl. 39/2013
+RO/AGS 2019-093
+BO/Abl. 39/2013
+RO/AGS 2018-065
+BO/Abl. 39/2013
+RO/AGS 2019-093
+BO/Abl. 39/2013
+BO/Abl. 44/2014
+BO/Abl. 46/2016
+RO/AGS 2020-128
+BO/Abl. 39/2013
+BO/Abl. 46/2016
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 46/2016
+BO/Abl. 46/2016
+BO/Abl. 46/2016
+BO/Abl. 46/2016
+RO/AGS 2019-093
+RO/AGS 2019-093
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 44/2014
+BO/Abl. 44/2014
+RO/AGS 2018-065
+RO/AGS 2020-128
+RO/AGS 2018-065
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+RO/AGS 2018-065
+BO/Abl. 39/2013
+
+RO/AGS 2018-065
+
+832.105
+Elément
+
+Décision
+
 Art. 19 al. 4
 Art. 19 al. 5
 
 07.11.2018
 07.11.2018
-18.09.2013
-22.10.2014
-18.09.2013
-22.10.2014
-19.02.2014
-19.02.2014
-07.11.2018
-13.11.2019
-07.11.2018
-13.11.2019
-18.09.2013
-13.11.2019
-18.09.2013
-07.11.2018
-18.09.2013
-13.11.2019
-18.09.2013
-22.10.2014
-02.11.2016
-18.09.2013
-02.11.2016
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-02.11.2016
-02.11.2016
-02.11.2016
-02.11.2016
-13.11.2019
-13.11.2019
-18.09.2013
-18.09.2013
-22.10.2014
-22.10.2014
-07.11.2018
-07.11.2018
-18.09.2013
-18.09.2013
-07.11.2018
-18.09.2013
-07.11.2018
-07.11.2018
 
-01.01.2019
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2014
-01.01.2019
-01.01.2020
-01.01.2019
-01.01.2020
-01.01.2014
-01.01.2020
-01.01.2014
-01.01.2019
-01.01.2014
-01.01.2020
-01.01.2014
-01.01.2015
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2020
-01.01.2020
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2019
-01.01.2019
-01.01.2014
-01.01.2014
-01.01.2019
-01.01.2014
+Entrée en
+vigueur
 01.01.2019
 01.01.2019
 
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
+Modification
+
+Source publication
+
 modifié
 introduit
 
 RO/AGS 2018-065
-BO/Abl. 39/2013
-BO/Abl. 44/2014
-BO/Abl. 39/2013
-BO/Abl. 44/2014
-BO/Abl. 9/2014
-BO/Abl. 9/2014
-RO/AGS 2018-065
-RO/AGS 2019-093
-RO/AGS 2018-065
-RO/AGS 2019-093
-BO/Abl. 39/2013
-RO/AGS 2019-093
-BO/Abl. 39/2013
-RO/AGS 2018-065
-BO/Abl. 39/2013
-RO/AGS 2019-093
-BO/Abl. 39/2013
-BO/Abl. 44/2014
-BO/Abl. 46/2016
-BO/Abl. 39/2013
-BO/Abl. 46/2016
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 46/2016
-BO/Abl. 46/2016
-BO/Abl. 46/2016
-BO/Abl. 46/2016
-RO/AGS 2019-093
-RO/AGS 2019-093
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 44/2014
-BO/Abl. 44/2014
-RO/AGS 2018-065
-RO/AGS 2018-065
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-RO/AGS 2018-065
-BO/Abl. 39/2013
-RO/AGS 2018-065
 RO/AGS 2018-065
 
-RO/AGS 2018-065
-
-15
+17
