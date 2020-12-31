@@ -2,2213 +2,943 @@
 jurisdiction: "CH"
 sr: "172.220.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
-title: "Bundespersonalgesetz vom 24. März 2000 (BPG)"
+title: "Lescha dals 24 da mars 2000 davart il persunal da la Confederaziun (LPers)"
+short: "LPers"
 lang: "rm"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20180101-rm-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-2001-123-20210101-rm-xml-2.xml"
+format: "akn"
 ---
 
 172.220.1
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
-La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Lescha davart il persunal da la Confederaziun
+
 (LPers)
-dals 24 da mars 2000 (versiun dal 1. da schaner 2018)
+
+dals 24 da mars 2000 (versiun dal 1. da schaner 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
-sa basond sin l’artitgel 173 alinea 2 da la Constituziun federala1,
-suenter avair gì invista da la missiva dal Cussegl federal dals 14 da december 19982,
+
+sa basond sin l’artitgel 173 alinea 2 da la Constituziun federala[^1],<br>suenter avair gì invista da la missiva dal Cussegl federal dals 14 da december 1998[^2],
+
 concluda:
 
-1. chapitel
+# 1. chapitel Disposiziuns generalas
 
-Disposiziuns generalas
-
-Art. 1
-
-Object
+###### Art. 1 Object
 
 Questa lescha regla la relaziun da lavur dal persunal da la Confederaziun.
-Art. 2
-1
 
-Champ d’applicaziun
+###### Art. 2 Champ d’applicaziun
+
+<sup>1</sup>
 
 Questa lescha vala per il persunal:
-a.
-
-da l’administraziun federala tenor l’artitgel 2 alineas 1 e 2 da la Lescha dals
-21 da mars 19973 davart l’organisaziun da la regenza e da l’administraziun
-(LORA);
-
-b.4 dals Servetschs dal parlament tenor la Lescha dal parlament dals 13 da
-december 20025;
-c.6 …
-d.
-
-da las Viafiers federalas svizras tenor la Lescha federala dals 20 da mars
-19987 davart las Viafiers federalas;
-
-AS 2001 894
-1
-SR 101
-2
-BBl 1999 1597
-3
-SR 172.010
-4
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-5
-SR 171.10
-6
-Abolì tras la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2010 davart l’organisaziun
-da la Posta, cun effect dapi il 1. d’oct. 2012 (AS 2012 5043; BBl 2009 5265).
-7
-SR 742.31
 
-1
+- a. da l’administraziun federala tenor l’artitgel 2 alineas 1 e 2 da la Lescha dals 21 da mars 1997[^3] davart l’organisaziun da la regenza e da l’administraziun (LORA);
+- b.[^4] dals Servetschs dal parlament tenor la Lescha dal parlament dals 13 da december 2002[^5];
+- c.[^6] ...
+- d. da las Viafiers federalas svizras tenor la Lescha federala dals 20 da mars 1998[^7] davart las Viafiers federalas;
+- e. da las unitads decentralisadas da l’administraziun tenor l’artitgel 2 alinea 3 LORA, uschenavant che las disposiziuns legalas spezialas na prevedan nagut auter;
+- f.[^8] dal Tribunal administrativ federal, dal Tribunal penal federal e dal Tribunal federal da patentas, uschenavant che la Lescha dals 17 da zercladur 2005[^9] davart il Tribunal administrativ federal, la Lescha dals 19 da mars 2010[^10] davart l'organisaziun da las autoritads penalas e la Lescha dals 20 da mars 2009[^11] davart il Tribunal federal da patentas na prevedan nagut auter;
+- g.[^12] dal Tribunal federal tenor la Lescha federala dals 17 da zercladur 2005[^13] davart il Tribunal federal;
+- h.[^14] dal secretariat da l’Autoritad da surveglianza da la Procura publica federala;
+- i.[^15] da la Procura publica federala tenor l’artitgel 22 alinea 2 da la Lescha dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas;
+- <sup>j.</sup>[^16] da las cumissiuns federalas da stimaziun, uschenavant ch’el è activ en uffizi principal (commembers da la cumissiun e persunal dals secretariats permanents).
 
-172.220.1
+<sup>2</sup>
 
-Cussegl federal ed administriaziun federala
+Ella na vala betg:
 
-e.
+- a. per las persunas elegidas da l’Assamblea federala tenor l’artitgel 168 da la Constituziun federala;
+- b.[^17] per ils emprendists ch’èn suttamess a la Lescha federala dals 13 da december 2002[^18] davart la furmaziun professiunala;
+- c.[^19] per il persunal recrutà ed engaschà a l’exteriur;
+- d.[^20] per il persunal da las organisaziuns e da las persunas da dretg public u privat ordaifer l’administraziun federala che adempleschan incumbensas administrativas, cun excepziun da las Viafiers federalas svizras.
 
-las unitads decentralisadas da l’administraziun tenor l’artitgel 2 alinea 3
-LORA, uschenavant che las disposiziuns legalas spezialas na prevedan nagut
-auter;
+###### Art. 3 Patruns
 
-f.8
-
-dal Tribunal administrativ federal, dal Tribunal penal federal e dal Tribunal
-federal da patentas, uschenavant che la Lescha dals 17 da zercladur 20059
-davart il Tribunal administrativ federal, la Lescha dals 19 da mars 201010
-davart l'organisaziun da las autoritads penalas e la Lescha dals 20 da mars
-200911 davart il Tribunal federal da patentas na prevedan nagut auter;
+<sup>1</sup>
 
-g.12 dal Tribunal federal tenor la Lescha federala dals 17 da zercladur 200513
-davart il Tribunal federal;
-h.14 dal secretariat da l’Autoritad da surveglianza da la Procura publica federala;
-i.15 da la Procura publica federala tenor l’artitgel 22 alinea 2 da la Lescha dals
-19 da mars 2010 davart l’organisaziun da las autoritads penalas.
-2 Ella na vala betg:
+Patruns tenor questa lescha èn:
 
-a.
+- a. il Cussegl federal sco organ directiv suprem da l’administraziun federala;
+- b. l’Assamblea federala per ils Servetschs dal parlament;
+- c.[^21] ...
+- d. las Viafiers federalas svizras;
+- e. il Tribunal federal;
+- f.[^22] la Procura publica federala;
+- g.[^23] l’Autoritad da surveglianza da la Procura publica federala.
 
-per las persunas elegidas da l’Assamblea federala tenor l’artitgel 168 da la
-Constituziun federala;
+<sup>2</sup> Ils departaments, la Chanzlia federala, las gruppas ed ils uffizis sco er las unitads administrativas decentralisadas valan sco patruns, sch’il Cussegl federal als surdat las cumpetenzas correspundentas.[^24]
 
-b.16 per ils emprendists ch’èn suttamess a la Lescha federala dals 13 da december
-200217 davart la furmaziun professiunala;
-c.18 per il persunal recrutà ed engaschà a l’exteriur;
-d.19 per il persunal da las organisaziuns e da las persunas da dretg public u privat
-ordaifer l’administraziun federala che adempleschan incumbensas administrativas, cun excepziun da las Viafiers federalas svizras.
+<sup>3</sup> Il Tribunal administrativ federal, il Tribunal penal federal ed il Tribunal federal da patentas valan sco patruns, uschenavant che las leschas respectivas u il Cussegl federal als surdattan las cumpetenzas correspundentas.[^25]
 
-8
+###### Art. 4 Politica dal persunal
 
-9
-10
-11
-12
-13
-14
+<sup>1</sup> Las disposiziuns executivas (art. 37 e 38), ils contracts da lavur (art. 8) sco er las mesiras e las decisiuns èn da furmar uschia ch’els contribueschan a la cumpetitivitad da la Confederaziun sin il martgà da lavur e gidan a cuntanscher las finamiras menziunadas en ils alineas 2 e 3.
 
-15
-16
-17
-18
-19
+<sup>2</sup>
 
-2
+Ils patruns engaschan lur persunal en moda cunvegnenta, raschunaivla e socialmain giustificabla; els prendan mesiras adattadas:
 
-Versiun tenor la cifra II 4 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267;
-BBl 2008 8125).
-SR 173.32
-SR 173.71
-SR 173.41
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 173.110
-Integrà tras la cifra II 4 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267;
-BBl 2008 8125).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 412.10
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
+- a. per gudagnar e per mantegnair persunal adattà;
+- b.<sup>[^26]</sup> per il svilup persunal e professiunal, per la scolaziun e la furmaziun supplementara e per la motivaziun da ses persunal sco er per l’utilisabladad multifara da quel;
+- c. per promover il cader e per sviluppar la gestiun;
+- d. per schanzas egualas da dunna ed um e per lur egualitad;
+- e.[^27] per garantir che las cuminanzas linguisticas sajan represchentadas entaifer il persunal confurm a lur quota vi da la populaziun residenta;
+- e<sup>bis</sup>.[^28] per promover las enconuschientschas linguisticas da las linguas uffizialas ch’èn necessarias per exequir la funcziun, en spezial per promover las enconuschientschas activas d’ina segunda lingua uffiziala e las enconuschientschas passivas d’ina terza lingua uffiziala tar il cader superiur;
+- f. per l’egualitad da schanzas da persunas impedidas sco er per lur occupaziun ed integraziun;
+- g. per proteger la persunalitad e la sanadad sco er per segirar la lavur da lur persunal;
+- h. per promover in cumportament conscient da l’ambient al post da lavur;
+- i. per crear cundiziuns da lavur che permettan al persunal d’ademplir sia responsabladad en la famiglia ed en la societad;
+- j. per crear plazzas d’emprendissadi e posts da furmaziun;
+- k. per ina infurmaziun cumplessiva da lur persunal.
 
-Lescha davart il persunal da la Confederaziun
+<sup>3</sup> Els procuran che l’arbitrariadad en la relaziun da lavur vegnia impedida ed introduceschan in sistem da giudicat che sa basa sin discurs cun ils collavuraturs; quai furma la basa per ina salarisaziun confurma a la prestaziun e per in svilup cun finamira dals emploiads.
 
-Art. 3
+###### Art. 5 Coordinaziun e controlling
 
-172.220.1
+<sup>1</sup> Il Cussegl federal coordinescha e dirigia la realisaziun da la politica da persunal. El examinescha periodicamain, sche las finamiras da questa lescha vegnan cuntanschidas; el rapporta a l’Assamblea federala e propona a temp las mesiras necessarias. El sa metta d’accord cun las cumissiuns parlamentaras da surveglianza davart la furma ed il cuntegn dals rapports.
 
-Patruns
+<sup>2</sup> El procura ch’ils patruns fetschian diever d’in sistem da controlling adattà.
 
-1 Patruns tenor questa lescha èn:
+<sup>3</sup> e <sup>4</sup> ...[^29]
 
-a.
+###### Art. 6 Dretg applitgabel
 
-il Cussegl federal sco organ directiv suprem da l’administraziun federala;
+<sup>1</sup> Il persunal ha ils dretgs e las obligaziuns regladas da la Constituziun federala e da la legislaziun.
 
-b.
+<sup>2</sup> Uschenavant che questa lescha ed autras leschas federalas na fixeschan betg insatge divergent, valan per la relaziun da lavur las disposiziuns respectivas dal Dretg d’obligaziuns (DO)[^30] confurm al senn.[^31]
 
-l’Assamblea federala per ils Servetschs dal parlament;
+<sup>3</sup> La relaziun da lavur vegn reglada pli detagliadamain en il rom da las disposiziuns tenor l’alinea 2 tras disposiziuns executivas (art. 37), oravant tut tras il contract da lavur collectiv (art. 38) e tras il contract da lavur (art. 8).
 
-c.20
+<sup>4</sup> En cas da cuntradicziuns tranter las disposiziuns executivas resp. il contract da lavur collectiv ed il contract da lavur è applitgabla la disposiziun ch’è pli favuraivla per l’emploià.
 
-…
+<sup>5</sup> En cas motivads po il Cussegl federal subordinar tschertas categorias da persunal al DO, en spezial persunal auxiliar sco praticants. El po decretar prescripziuns minimalas per questas relaziuns da lavur.[^32]
 
-d.
+<sup>6</sup> En singuls cas motivads pon ils patruns suttametter emploiads al DO.
 
-las Viafiers federalas svizras;
+<sup>7</sup> En cas da dispitas concernent la relaziun da lavur dal persunal suttamess al DO èn cumpetentas las dretgiras civilas.
 
-e.
+###### Art. 6a[^33] Salarisaziun ed ulteriuras cundiziuns contractualas dal cader superiur e dals commembers dals organs directivs d’interpresas e da stabiliments da la Confederaziun
 
-il Tribunal federal;
+<sup>1</sup>
 
-f.21 la Procura publica federala;
-g.22 l’Autoritad da surveglianza da la Procura publica federala.
-2 Ils departaments, la Chanzlia federala, las gruppas ed ils uffizis sco er las unitads
-administrativas decentralisadas valan sco patruns, sch’il Cussegl federal als surdat
-las cumpetenzas correspundentas.23
-3 Il Tribunal administrativ federal, il Tribunal penal federal ed il Tribunal federal da
-patentas valan sco patruns, uschenavant che las leschas respectivas u il Cussegl
-federal als surdattan las cumpetenzas correspundentas.24
+Il Cussegl federal decretescha princips davart:
 
-Art. 4
+- a.
+  il salari (inclusiv las prestaziuns accessoricas) dal cader superiur sco er dal persunal che vegn salarisà cun in import cumparegliabel:
+  - 1.[^34] da las Viafiers federalas svizras (VFF);
+  - 2. d’autras interpresas e d’auters stabiliments da la Confederaziun ch’èn suttamess a questa lescha sco unitads administrativas decentralisadas;
+- b. l’onurari (inclusiv las prestaziuns accessoricas) dals commembers dal cussegl administrativ u d’in organ directiv suprem cumparegliabel d’interpresas e da stabiliments tenor la litera a;
+- c.[^35] la represchentanza equilibrada da las cuminanzas linguisticas en il cussegl d’administraziun u en in organ directiv suprem cumparegliabel d’interpresas e da stabiliments tenor la litera a.
 
-Politica dal persunal
+<sup>2</sup> El decretescha ils princips ch’èn applitgabels per las ulteriuras cundiziuns contractualas, las qualas èn vegnidas fixadas cun las persunas tenor l’alinea 1, en spezial cundiziuns davart il provediment professiunal e davart las indemnisaziuns da partenza.
 
-1
+<sup>3</sup> El decretescha ils princips ch’èn applitgabels per las occupaziuns accessoricas da las persunas tenor l’alinea 1 litera a. Las occupaziuns accessoricas pajadas che cumpromettan las prestaziuns en la relaziun da lavur cun l’interpresa u cun il stabiliment ubain che pon chaschunar in conflict cun ils interess da quels basegnan il consentiment dal Cussegl federal. El regla l’obligaziun da consegnar las entradas che resultan da questas occupaziuns accessoricas.
 
-Las disposiziuns executivas (art. 37 e 38), ils contracts da lavur (art. 8) sco er las
-mesiras e las decisiuns èn da furmar uschia ch’els contribueschan a la cumpetitivitad
-da la Confederaziun sin il martgà da lavur e gidan a cuntanscher las finamiras menziunadas en ils alineas 2 e 3.
-2 Ils patruns engaschan lur persunal en moda cunvegnenta, raschunaivla e socialmain
+<sup>4</sup> La summa totala dals salaris respectivamain dals onuraris pajads (inclusiv las prestaziuns accessoricas) da las persunas tenor l’alinea 1 sco er las ulteriuras cundiziuns contractualas stipuladas cun questas persunas èn accessiblas al public. Per il parsura da la direcziun e dal cussegl d’administraziun respectivamain per il parsura d’in organ directiv suprem cumparegliabel vegn cumprovà il salari respectivamain l’onurari (inclusiv las prestaziuns accessoricas) mintgamai individualmain.
 
-giustificabla; els prendan mesiras adattadas:
+<sup>5</sup> Ils princips tenor ils alineas 1 fin 4 valan er per interpresas che vegnan dominadas – areguard il chapital ed areguard las vuschs – d’interpresas e da stabiliments ch’èn suttamess a questa lescha e che han lur sedia en Svizra.
 
-20
-21
+<sup>6</sup> Il Cussegl federal procura ch’ils princips tenor ils alineas 1 fin 5 vegnian applitgads confurm al senn per tut las interpresas da dretg privat che vegnan dominadas – areguard il chapital ed areguard las vuschs – da la Confederaziun e che han lur sedia en Svizra. Exceptadas èn societads, da las qualas las aczias èn quotadas ad ina bursa. Per questas aczias valan ils artitgels 663*b*<sup>bis</sup> e 663*c* alinea 3 dal DO[^36].[^37]
 
-22
+###### Art. 7 Publicaziun
 
-23
-24
+Plazzas libras vegnan scrittas or publicamain. Las disposiziuns executivas reglan las excepziuns.
 
-25
+# 2. chapitel Furmaziun, terminaziun e schliaziun da la relaziun da lavur
 
-a.
+###### Art. 8 Furmaziun e cundiziuns d’engaschament
 
-per gudagnar e per mantegnair persunal adattà;
+<sup>1</sup> La relaziun da lavur cumenza tras la conclusiun d’in contract da dretg public en scrit.[^38]
 
-b.25
+<sup>2</sup> Las disposiziuns executivas reglan la durada dal temp d’emprova. Per funcziuns spezialas pon ellas prevair ina durada maximala dal temp d’emprova da 6 mais.[^39]
 
-per il svilup persunal e professiunal, per la scolaziun e la furmaziun supplementara e per la motivaziun da ses persunal sco er per l’utilisabladad
-multifara da quel;
+<sup>3</sup>
 
-Abolì tras la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2010 davart l’organisaziun
-da la Posta, cun effect dapi il 1. d’oct. 2012 (AS 2012 5043; BBl 2009 5265).
-Integrà tras la cifra II 4 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun
-da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267;
-BBl 2008 8125).
-Integrà tras la cifra II 4 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun
-da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267;
-BBl 2008 8125).
-Versiun tenor la cifra 12 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-Integrà tras la cifra 5 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TPF
-(AS 2003 2133; BBl 2001 4202). Versiun tenor la cifra 1 da l’agiunta da la LF
-dals 20 da mars 2009 davart il TFP, en vigur dapi il 1. da mars 2010 (AS 2010 513;
-BBl 2008 455).
-Versiun tenor la cifra 4 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
+Sche quai è necessari per ademplir incumbensas suveranas, regla il Cussegl federal sin via d’ordinaziun:
 
-3
+- a. tge relaziuns da lavur ch’èn mo accessiblas a persunas cun dretg da burgais svizzer;
+- b. tge relaziuns da lavur ch’èn mo accessiblas a persunas che han exclusivamain il dretg da burgais svizzer.
 
-172.220.1
+###### Art. 9[^40] Durada
 
-Cussegl federal ed administriaziun federala
+<sup>1</sup> Ina relaziun da lavur d’ina durada limitada dastga vegnir concludida per ina durada contractuala da maximalmain 3 onns; sche la relaziun da lavur dura pli ditg, vala ella sco relaziun da durada illimitada. Relaziuns da lavur d’ina durada limitada che sa succedan senza interrupziun valan suenter 3 onns medemamain sco relaziuns da durada illimitada.
 
-c.
+<sup>2</sup> Il Cussegl federal po prevair excepziuns per tschertas categorias professiunalas.
 
-per promover il cader e per sviluppar la gestiun;
+###### Art. 10[^41] Terminaziun
 
-d.
+<sup>1</sup> La relaziun da lavur da durada illimitada finescha senza disditga, cur che la limita da vegliadetgna tenor l’artitgel 21 da la Lescha federala dals 20 da december 1946[^42] davart l’assicuranza per vegls e survivents (LAVS) vegn cuntanschida.
 
-per schanzas egualas da dunna ed um e per lur egualitad;
+<sup>2</sup>
 
-e.26
+Las disposiziuns executivas pon:
 
-per garantir che las cuminanzas linguisticas sajan represchentadas entaifer il
-persunal confurm a lur quota vi da la populaziun residenta;
+- a. fixar per tschertas categorias da persunal in pensiunament avant che la limita da vegliadetgna tenor l’artitgel 21 LAVS è cuntanschida;
+- b. prevair in’occupaziun suror la vegliadetgna ordinaria da pensiun.
 
-ebis.27 per promover las enconuschientschas linguisticas da las linguas uffizialas
-ch’èn necessarias per exequir la funcziun, en spezial per promover las enconuschientschas activas d’ina segunda lingua uffiziala e las enconuschientschas passivas d’ina terza lingua uffiziala tar il cader superiur;
-f.
+<sup>3</sup>
 
-per l’egualitad da schanzas da persunas impedidas sco er per lur occupaziun
-ed integraziun;
+Il patrun po disdir en moda ordinaria la relaziun da lavur da durada illimitada per motivs objectivs suffizients, en spezial pervia dals suandants motivs:
 
-g.
+- a. violaziun d’obligaziuns legalas u contractualas relevantas;
+- b. mancanzas da prestaziun u da cumportament;
+- c. mancanza da qualificaziun, d’abilitad u da prontezza da far la lavur fixada en il contract da lavur;
+- d. mancanza da prontezza d’exequir in’autra lavur pretendibla;
+- e. motivs economics u motivs da manaschi gravants, premess ch’il patrun na possia betg porscher a l’emploià ina lavur pretendibla;
+- f. perdita d’ina cundiziun d’engaschament legala u contractuala.
 
-per proteger la persunalitad e la sanadad sco er per segirar la lavur da lur
-persunal;
+<sup>4</sup> Per motivs relevants pon las parts contractantas disdir immediatamain relaziuns da lavur da durada limitada sco er da durada illimitada.
 
-h.
+###### Art. 11[^43]
 
-per promover in cumportament conscient da l’ambient al post da lavur;
+###### Art. 12[^44] Termins da disditga
 
-i.
+<sup>1</sup> Suenter la scadenza dal temp d’emprova importa il termin per la disditga ordinaria da la relaziun da lavur maximalmain 6 mais.
 
-per crear cundiziuns da lavur che permettan al persunal d’ademplir sia
-responsabladad en la famiglia ed en la societad;
+<sup>2</sup> Las disposiziuns executivas reglan la durada dals termins da disditga.
 
-j.
+###### Art. 13[^45] Prescripziuns formalas
 
-per crear plazzas d’emprendissadi e posts da furmaziun;
+La prolungaziun, la limitaziun e la terminaziun da la relaziun da lavur sco er mintga midada dal contract da lavur ston vegnir concludidas en scrit per esser valaivlas.
 
-k.
+###### Art. 14[^46] Persunas elegidas per ina perioda d’uffizi
 
-per ina infurmaziun cumplessiva da lur persunal.
+<sup>1</sup> Per persunas che vegnan elegidas per ina perioda d’uffizi valan las regulaziuns da las leschas spezialas e las disposiziuns executivas decretadas sin basa da talas.
 
-3 Els procuran che l’arbitrariadad en la relaziun da lavur vegnia impedida ed intro-
+<sup>2</sup>
 
-duceschan in sistem da giudicat che sa basa sin discurs cun ils collavuraturs; quai
-furma la basa per ina salarisaziun confurma a la prestaziun e per in svilup cun finamira dals emploiads.
-Art. 5
+Sche regulaziuns da leschas spezialas mancan, valan las disposiziuns da questa lescha cun resalva da las suandantas divergenzas:
 
-Coordinaziun e controlling
+- a. La relaziun da lavur vegn constituida tras ina disposiziun che dovra il consentiment da la persuna elegida.
+- b. Las disposiziuns da questa lescha e dal DO[^47] davart la disditga ordinaria n’èn betg applitgablas.
+- c. L’autoritad electorala po desister d’ina reelecziun, sche motivs objectivs suffizients giustifitgeschan quai; sch’ella na dispona betg almain 6 mais avant la scadenza da la perioda d’uffizi la nunreelecziun, vala la persuna respectiva sco reelegida; en la procedura da recurs èn applitgabels l’artitgel 34*b* alinea 1 litera a ed alinea 2 sco er l’artitgel 34*c* alinea 1 literas a, b e d ed alinea 2.
+- d. La persuna elegida po dumandar da schliar la relaziun da lavur per la fin da mintga mais, observond in termin da 3 mais.
 
-1 Il Cussegl federal coordinescha e dirigia la realisaziun da la politica da persunal. El
+<sup>3</sup> Per motivs relevants po la relaziun da lavur vegnir disditga immediatamain.
 
-examinescha periodicamain, sche las finamiras da questa lescha vegnan cuntanschidas; el rapporta a l’Assamblea federala e propona a temp las mesiras necessarias. El
-sa metta d’accord cun las cumissiuns parlamentaras da surveglianza davart la furma
-ed il cuntegn dals rapports.
-2 El procura ch’ils patruns fetschian diever d’in sistem da controlling adattà.
+# 3. chapitel Dretgs ed obligaziuns or da la relaziun da lavur
 
-3 e 4 …28
+###### Art. 15 Paja
 
-Art. 6
+<sup>1</sup> Il patrun dat ina paja als emploiads. Questa vegn fixada tenor la funcziun, l’experientscha e la prestaziun.
 
-Dretg applitgabel
+<sup>2</sup> Il Cussegl federal regla las pajas minimalas.
 
-1 Il persunal ha ils dretgs e las obligaziuns regladas da la Constituziun federala e da
+<sup>3</sup> Las disposiziuns executivas reglan ils princips da fixar las pajas.
 
-la legislaziun.
+<sup>4</sup> Ellas pon prevair supplements da paja per adattar quella a la situaziun sin il martgà da lavur regiunal, a l’infrastructura locala u als basegns specifics da la branscha.[^48]
 
-26
-27
-28
+<sup>5</sup> Els pon adattar singulas parts da la paja dal persunal engaschà a l’exteriur a la capacitad d’acquist.
 
-4
+<sup>6</sup> Las summas dals salaris maximals che ston vegnir pajads (inclusiv las prestaziuns accessoricas) a las funcziuns da cader superiuras da l’administraziun federala sco er las ulteriuras cundiziuns contractualas stipuladas cun questas persunas èn publicas.[^49]
 
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Abolì tras la cifra I da la LF dals 14 da dec. 2012, cun effect dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
+###### Art. 16 Cumpensaziun da chareschia
 
-Lescha davart il persunal da la Confederaziun
+<sup>1</sup> Il patrun paja als emploiads ina cumpensaziun da chareschia commensurada sin la paja u sin singulas parts da questa sco er sin ulteriuras prestaziuns. El resguarda latiers sia situaziun economica e finanziala sco er las relaziuns sin il martgà da lavur.
 
-172.220.1
+<sup>2</sup> Las disposiziuns executivas reglan ils princips.
 
-2 Uschenavant che questa lescha ed autras leschas federalas na fixeschan betg in-
+<sup>3</sup> Là nua che la relaziun da lavur vegn reglada tras il contract da lavur collectiv (art. 38), cuntegna quel disposiziuns davart la cumpensaziun da chareschia. Sche las parts contractantas na van betg d’accord davart la dimensiun da questa, vegn ella fixada da la dretgira da cumpromiss (art. 38 al. 3).
 
-satge divergent, valan per la relaziun da lavur las disposiziuns respectivas dal Dretg
-d’obligaziuns (DO)29 confurm al senn.30
+###### Art. 17[^50] Temp da lavur maximal
 
-3 La relaziun da lavur vegn reglada pli detagliadamain en il rom da las disposiziuns
+Per il temp da lavur maximal per emna valan las disposiziuns da la Lescha da lavur dals 13 da mars 1964[^51] confurm al senn. Resalvada resta la Lescha dals 8 d’october 1971[^52] davart il temp da lavur.
 
-tenor l’alinea 2 tras disposiziuns executivas (art. 37), oravant tut tras il contract da
-lavur collectiv (art. 38) e tras il contract da lavur (art. 8).
-4 En cas da cuntradicziuns tranter las disposiziuns executivas resp. il contract da la-
+###### Art. 17a[^53] Temp da lavur, vacanzas e congedis
 
-vur collectiv ed il contract da lavur è applitgabla la disposiziun ch’è pli favuraivla
-per l’emploià.
+<sup>1</sup> Las disposiziuns executivas reglan il temp da lavur sco er las vacanzas ed ils congedis; plinavant reglan ellas la dimensiun e la cumpensaziun da lavur supplementara e da sururas.
 
-5 En cas motivads po il Cussegl federal subordinar tschertas categorias da persunal
+<sup>2</sup> La lavur supplementara e las sururas vegnan mo indemnisadas, sch’ellas èn vegnidas ordinadas u sch’ellas èn vegnidas renconuschidas posteriuramain.
 
-al DO, en spezial persunal auxiliar sco praticants. El po decretar prescripziuns minimalas per questas relaziuns da lavur.31
-6
+<sup>3</sup> Dis da vacanzas suranneschan suenter 5 onns tenor l’artitgel 128 cifra 3 DO[^54].
 
-En singuls cas motivads pon ils patruns suttametter emploiads al DO.
+<sup>4</sup> Il Cussegl federal regla il dumber minimal da dis da vacanzas e la durada minimala dal congedi dals geniturs en cas da naschientscha e d’adopziun.
 
-7 En cas da dispitas concernent la relaziun da lavur dal persunal suttamess al DO èn
+###### Art. 18 Ulteriuras prestaziuns dal patrun
 
-cumpetentas las dretgiras civilas.
-Art. 6a32
+<sup>1</sup> Las disposiziuns executivas reglan l’equipament dal persunal cun ils utensils, la vestgadira da lavur ed il material ch’è necessari per ademplir las incumbensas.
 
-Salarisaziun ed ulteriuras cundiziuns contractualas dal cader superiur
-e dals commembers dals organs directivs d’interpresas e da
-stabiliments da la Confederaziun
+<sup>2</sup> Ellas reglan ultra da quai la cumpensaziun da las expensas e l’indemnisaziun per malempernaivladads.
 
-1 Il Cussegl federal decretescha princips davart:
+###### Art. 19[^55] Mesiras en cas da schliaziun da la relaziun da lavur
 
-a.
+<sup>1</sup> Avant che disdir il contract da lavur senza culpa da l’emploià, fa il patrun diever da tut las pussaivladads d’ina ulteriura occupaziun pretendibla.
 
-il salari (inclusiv las prestaziuns accessoricas) dal cader superiur sco er dal
-persunal che vegn salarisà cun in import cumparegliabel:
-1.33 da las Viafiers federalas svizras (VFF);
-2. d’autras interpresas e d’auters stabiliments da la Confederaziun ch’èn
-suttamess a questa lescha sco unitads administrativas decentralisadas;
+<sup>2</sup> Sch’il patrun disdi il contract da lavur senza culpa da l’emploià, sustegna el sia carriera professiunala.
 
-b.
+<sup>3</sup>
 
-l’onurari (inclusiv las prestaziuns accessoricas) dals commembers dal cussegl administrativ u d’in organ directiv suprem cumparegliabel d’interpresas
-e da stabiliments tenor la litera a;
+El paja mo ina indemnisaziun a l’emploià, sche:
 
-c.34 la represchentanza equilibrada da las cuminanzas linguisticas en il cussegl
-d’administraziun u en in organ directiv suprem cumparegliabel d’interpresas
-e da stabiliments tenor la litera a.
-29
-30
-31
-32
+- a. quel lavura en ina professiun, nua che la dumonda è debla u inexistenta;
+- b. la relaziun da lavur ha durà ditg u l’emploià ha cuntanschì in tscherta vegliadetgna.
 
-33
-34
+<sup>4</sup> Las disposiziuns executivas pon prevair ina indemnisaziun per ulteriur persunal u per il cas che la relaziun da lavur è vegnida schliada en enclegientscha vicendaivla.
 
-SR 220
-La rectificaziun da la Cumissiun da redacziun da l’Assamblea federala dals 18 da mars 2015,
-publitgada ils 9 d’avr. 2015, concerna mo la lingua taliana (AS 2015 1021).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tras la cifra I 2 da la LF dals 20 da zer. 2003 davart la salarisaziun ed ulteriuras
-cundiziuns contractualas dal cader superiur e da las commembras e dals commembers
-dals organs directivs d’interpresas e da stabiliments da la Confederaziun, en vigur dapi
-il 1. da favr. 2004 (AS 2004 297; BBl 2002 7496 7514).
-Versiun tenor la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2010 davart l’organisaziun
-da la Posta, en vigur dapi il 1. d’oct. 2012 (AS 2012 5043; BBl 2009 5265).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
+<sup>5</sup> L’autezza da l’indemnisaziun correspunda almain ad ina paja mensila e maximalmain ad ina paja annuala.
 
-5
+<sup>6</sup>
 
-172.220.1
+Las disposiziuns executivas:
 
-Cussegl federal ed administriaziun federala
+- a. fixeschan il rom per las indemnisaziuns;
+- b. reglan la reducziun, l’aboliziun u la restituziun da l’indemnisaziun, sche la persuna pertutgada surpiglia in’autra relaziun da lavur.
 
-2 El decretescha ils princips ch’èn applitgabels per las ulteriuras cundiziuns contrac-
+<sup>7</sup> Il patrun po pajar l’indemnisaziun en ina giada u en ratas.
 
-tualas, las qualas èn vegnidas fixadas cun las persunas tenor l’alinea 1, en spezial
-cundiziuns davart la prevenziun professiunala e davart las indemnisaziuns da partenza.
+###### Art. 20 Protecziun dals interess dals patruns
 
-3 El decretescha ils princips ch’èn applitgabels per las occupaziuns accessoricas da
+<sup>1</sup> Ils emploiads han da realisar conscienziusamain lur lavur e da proteger ils interess giustifitgads da la Confederaziun resp. da lur patrun.
 
-las persunas tenor l’alinea 1 litera a. Las occupaziuns accessoricas pajadas che cumpromettan las prestaziuns en la relaziun da lavur cun l’interpresa u cun il stabiliment
-ubain che pon chaschunar in conflict cun ils interess da quels basegnan il consentiment dal Cussegl federal. El regla l’obligaziun da consegnar las entradas che resultan da questas occupaziuns accessoricas.
+<sup>2</sup> Durant la relaziun da lavur na dastgan ils emploiads far nagina lavur cunter pajament per terzas persunas, sch’els violeschan tras quai lur obligaziun da fidaivladad.
 
-4 La summa totala dals salaris respectivamain dals onuraris pajads (inclusiv las prestaziuns accessoricas) da las persunas tenor l’alinea 1 sco er las ulteriuras cundiziuns
-contractualas stipuladas cun questas persunas èn accessiblas al public. Per il parsura
-da la direcziun e dal cussegl d’administraziun respectivamain per il parsura d’in organ
-directiv suprem cumparegliabel vegn cumprovà il salari respectivamain l’onurari
-(inclusiv las prestaziuns accessoricas) mintgamai individualmain.
-5 Ils princips tenor ils alineas 1 fin 4 valan er per interpresas che vegnan dominadas
-– areguard il chapital ed areguard las vuschs – d’interpresas e da stabiliments ch’èn
-suttamess a questa lescha e che han lur sedia en Svizra.
-6 Il Cussegl federal procura ch’ils princips tenor ils alineas 1 fin 5 vegnian appli-
+###### Art. 21 Obligaziuns dal persunal
 
-tgads confurm al senn per tut las interpresas da dretg privat che vegnan dominadas –
-areguard il chapital ed areguard las vuschs – da la Confederaziun e che han lur sedia
-en Svizra. Exceptadas èn societads, da las qualas las aczias èn quotadas ad ina bursa.
-Per questas aczias valan ils artitgels 663bbis e 663c alinea 3 dal DO35.36
+<sup>1</sup>
 
-Art. 7
+Per quant che quai è necessari per ademplir las incumbensas, pon las disposiziuns executivas prevair per il persunal l’obligaziun:
 
-Publicaziun
+- a.[^56] d’abitar en in tschert lieu e da sa laschar transferir en auters lieus la lavur;
+- b. d’abitar en l’abitaziun attribuida; las disposiziuns executivas pon reglar la relaziun giudiziala en moda divergenta da la legislaziun davart il dretg da locaziun;
+- c. da duvrar tscherts utensils, vestgadira da lavur e mesiras da segirezza;
+- c<sup>bis</sup>.[^57] da sa laschar transferir en autras funcziuns respectivamain champs da lavur, uschenavant ch’il persunal è suttamess ad in’obligaziun da transferiment tenor la litera a;
+- d.[^58] da sa participar a mesiras che han la finamira da sa reintegrar en il process da lavur suenter in’absenza per motivs da malsogna u d’accident.
 
-Plazzas libras vegnan scrittas or publicamain. Las disposiziuns executivas reglan las
-excepziuns.
+<sup>2</sup> Las disposiziuns executivas pon obligar il persunal da consegnar al patrun cumplettamain u per part las entradas or d’activitads en favur da terzas persunas, sch’el ademplescha quest’activitad a basa da la relaziun da lavur.
 
-2. chapitel
-Furmaziun, terminaziun e schliaziun da la relaziun da lavur
-Art. 8
+<sup>3</sup> Il persunal na dastga betg acceptar regals, ni per el ni per auters, u pretender, acceptar u la laschar empermetter auters avantatgs, sche quai succeda en il rom da la relaziun da lavur.
 
-Furmaziun e cundiziuns d’engaschament
+<sup>4</sup> Al persunal èsi scumandà d’exercitar ina funcziun uffiziala per in stadi ester sco er d’acceptar titels e distincziuns d’autoritads estras.
 
-1 La relaziun da lavur cumenza tras la conclusiun d’in contract da dretg public en
+###### Art. 22 Secret da professiun, da fatschenta e d’uffizi
 
-scrit.37
+<sup>1</sup> Ils emploiads èn suttamess al secret da professiun, da fatschenta e d’uffizi.
 
-35
-36
-37
+<sup>2</sup> Las disposiziuns executivas reglan l’obligaziun da discreziun en cumplettaziun da la legislaziun speziala.
 
-6
+###### Art. 22a[^59] Obligaziuns da denunzia, dretgs da denunzia e protecziun
 
-SR 220
-Versiun tenor la cifra II da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da schan. 2007
-(AS 2006 2629; BBl 2004 4471).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
+<sup>1</sup> Ils emploiads èn obligads d’uffizi da denunziar a las autoritads da persecuziun penala, a lur schefs u a Controlla federala da finanzas (CDF) tut ils crims e delicts ch’els constattan durant lur lavur uffiziala u ch’als vegnan annunziads.
 
-Lescha davart il persunal da la Confederaziun
+<sup>2</sup> Obligaziuns da denunzia tras autras leschas federalas restan resalvadas.
 
-172.220.1
+<sup>3</sup> L’obligaziun da denunzia na vala betg per persunas che han il dretg da refusar da dar perditga tenor ils artitgels 113 al. 1, 168 e 169 da la Procedura penala dals 5 d’october 2007[^60].
 
-2 Las disposiziuns executivas reglan la durada dal temp d’emprova. Per funcziuns
+<sup>4</sup> Ils emploiads han il dretg d’annunziar a la CDF er autras irregularitads ch’els constattan durant lur lavur uffiziala u ch’als vegnan annunziadas. La CDF investighescha il cas ed instradescha las mesiras necessarias.
 
-spezialas pon ellas prevair ina durada maximala dal temp d’emprova da 6 mais.38
+<sup>5</sup> Tgi che fa ina denunzia u ina annunzia en buna fai u tgi che ha da perditga na dastga betg vegnir discriminà pervia da quai en sia posiziun professiunala.
 
-3 Sche quai è necessari per ademplir incumbensas suveranas, regla il Cussegl federal
+###### Art. 23 Occupaziun accessorica
 
-sin via d’ordinaziun:
-a.
+Las disposiziuns executivas pon decider ina obligaziun da permissiun per tschertas activitads e tscherts uffizis publics, sche quels pudessan pregiuditgar l’adempliment da las incumbensas.
 
-tge relaziuns da lavur ch’èn mo accessiblas a persunas cun dretg da burgais
-svizzer;
+###### Art. 24 Restricziun dals dretgs dal persunal
 
-b.
+<sup>1</sup> Per quant che quai è necessari per la segirezza dal stadi, per garantir interess impurtants en affars a l’exteriur u per la garanzia dal provediment dal pajais cun bains e servetschs necessaris per viver, po il Cussegl federal limitar u abrogar il dretg da chauma per tschertas categorias d’emploiads.
 
-tge relaziuns da lavur ch’èn mo accessiblas a persunas che han exclusivamain il dretg da burgais svizzer.
+<sup>2</sup>
 
-Art. 939
+Per ils medems motivs po el:
 
-Durada
+- a. restrenscher la libertad da sa domiciliar e la libertad d’economia ultra da las restricziuns previsas en la lescha;
+- b. adossar al persunal obligaziuns che surpassan il contract da lavur.
 
-1 Ina relaziun da lavur d’ina durada limitada dastga vegnir concludida per ina durada
+###### Art. 25[^61] Garanzia da l’execuziun correcta da las incumbensas
 
-contractuala da maximalmain 3 onns; sche la relaziun da lavur dura pli ditg, vala ella
-sco relaziun da durada illimitada. Relaziuns da lavur d’ina durada limitada che sa
-succedan senza interrupziun valan suenter 3 onns medemamain sco relaziuns da
-durada illimitada.
-2 Il Cussegl federal po prevair excepziuns per tschertas categorias professiunalas.
+<sup>1</sup> Il patrun prenda las mesiras ch’èn necessarias per in’execuziun correcta da las incumbensas.
 
-Art. 1040
+<sup>2</sup>
 
-Terminaziun
+En spezial po el prender las suandantas mesiras:
 
-1 La relaziun da lavur da durada illimitada finescha senza desditga, cur che la limita
+- a. mesiras da sustegn e da svilup;
+- b. avertiment, reducziun da la paja, multa e dispensaziun; sco er
+- c. midada dal champ d’incumbensas, dal temp da lavur e dal lieu la lavur.
 
-da vegliadetgna tenor l’artitgel 21 da la Lescha federala dals 20 da december 194641
-davart l’assicuranza per vegls e survivents (LAVS) vegn cuntanschida.
-2 Las disposiziuns executivas pon:
+<sup>3</sup> Uschenavant che las mesiras concernan il contract da lavur, fixescha il patrun quellas en scrit ensemen cun l’emploià. En cas da dischaccord sa drizza la procedura tenor ils artitgels 34 e 36.
 
-a.
+###### Art. 26[^62]
 
-fixar per tschertas categorias da persunal in pensiunament avant che la limita
-da vegliadetgna tenor l’artitgel 21 LAVS è cuntanschida;
+# 3a. chapitel Elavuraziun da datas[^63]
 
-b.
+###### Art. 27[^64] Administraziun dal persunal
 
-prevair in’occupaziun suror la vegliadetgna ordinaria da pensiun.
+<sup>1</sup>
 
-3 Il patrun po desdir en moda ordinaria la relaziun da lavur da durada illimitada per
+Sin palpiri ed en in u plirs sistems d’infurmaziun elavura il patrun las datas da ses emploiads per ademplir las incumbensas tenor questa lescha, en spezial per:
 
-motivs objectivs suffizients, en spezial pervia dals suandants motivs:
-a.
+- a. eruir il basegn da persunal necessari;
+- b. segirar il dumber da persunal necessari tras la recrutaziun da collavuraturs;
+- c. far il rendaquint dals salaris, endrizzar actas persunalas e far las annunzias a las assicuranzas socialas;
+- d. promover sco er mantegnair a lunga vista ils collavuraturs;
+- e. mantegnair e meglierar la qualificaziun dals collavuraturs;
+- f. garantir la planisaziun, la regulaziun e la controlla cun agid d’analisas da las datas, da cumparegliaziuns, da rapports e da planisaziuns da mesiras.
 
-38
-39
-40
-41
+<sup>2</sup>
 
-violaziun d’obligaziuns legalas u contractualas relevantas;
+El po elavurar las suandantas datas da ses persunal ch’èn necessarias per ademplir sias incumbensas tenor l’alinea 1, inclusiv datas persunalas spezialmain sensiblas e profils da persunalitad:
 
-b.
+- a. indicaziuns davart la persuna;
+- b. indicaziuns davart la situaziun da la sanadad areguard la capacitad da lavurar;
+- c. indicaziuns davart la prestaziun e davart il potenzial sco er davart il svilup persunal e professiunal;
+- d. datas ch’èn necessarias en il rom da la cooperaziun tar l’execuziun dal dretg d’assicuranza sociala;
+- e. actas da proceduras e decisiuns d’autoritads en connex cun la lavur.
 
-mancanzas da prestaziun u da cumportament;
+<sup>3</sup> El è responsabel per la protecziun e per la segirezza da las datas.
 
-c.
+<sup>4</sup> El dastga dar vinavant datas a terzas persunas, sch’igl exista ina basa giuridica correspundenta u sche la persuna pertutgada ha dà ses consentiment en scrit en chaussa.
 
-mancanza da qualificaziun, d’abilitad u da prontezza da far la lavur fixada en
-il contract da lavur;
+<sup>5</sup>
 
-d.
+El decretescha disposiziuns executivas davart:
 
-mancanza da prontezza d’exequir in’autra lavur pretendibla;
+- a. l’architectura, l’organisaziun e la gestiun dal sistem u dals sistems d’infurmaziun;
+- b. l’elavuraziun da las datas, en spezial l’acquisiziun, la conservaziun, l’archivaziun e la destrucziun;
+- c. las autorisaziuns d’elavurar las datas;
+- d. las categorias da datas tenor l’alinea 2;
+- e. la protecziun e la segirezza da las datas.
 
-e.
+<sup>6</sup> El po prevair che datas betg spezialmain sensiblas pon vegnir communitgadas tras ina procedura d’invista. El decretescha las disposiziuns executivas necessarias.
 
-motivs economics u motivs da manaschi gravants, premess ch’il patrun na
-possia betg porscher a l’emploià ina lavur pretendibla;
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 831.10
+###### Art. 27a–27c[^65]
 
-7
+###### Art. 27d[^66] Dossier da la Cussegliaziun sociala dal persunal
 
-172.220.1
-f.
+<sup>1</sup>
 
-Cussegl federal ed administriaziun federala
+La Cussegliaziun sociala dal persunal da l’administraziun federala (CSPers) elavura sin palpiri ed en in sistem d’infurmaziun las datas da las persunas che sa drizzan ad ella (clientella) per:
 
-perdita d’ina cundiziun d’engaschament legala u contractuala.
+- a. cussegliar e sustegnair la clientella en ils secturs lavur, fatgs socials, sanadad e finanzas;
+- b. decider davart dumondas da prestaziun tenor l’Ordinaziun dals 18 da december 2002[^67] davart il fond da sustegn dal persunal da la Confederaziun;
+- c. attribuir ils meds finanzials per l’integraziun professiunala da persunas cun impediments en l’administraziun federala;
+- d. manar ils cas (*case management*).
 
-4 Per motivs relevants pon las parts contractantas desdir immediatamain relaziuns da
+<sup>2</sup>
 
-lavur da durada limitada sco er da durada illimitada.
-Art. 1142
-Art. 1243
+Per ademplir sias incumbensas po la CSPers elavurar las suandantas datas persunalas spezialmain sensiblas sco er ils suandants profils da la persunalitad da la clientella:
 
-Termins da desditga
+- a. la situaziun privata;
+- b. la situaziun da la sanadad;
+- c. la capacitad da prestaziun;
+- d. il motiv ed il grad da l’invaliditad.
 
-1 Suenter la scadenza dal temp d’emprova importa il termin per la desditga ordinaria
+<sup>3</sup> Ils emploiads da la CSPers ed ils uffizis responsabels per il support tecnic survegnan access al sistem d’infurmaziun, uschenavant che quai è necessari per ademplir lur incumbensas.
 
-da la relaziun da lavur maximalmain 6 mais.
+<sup>4</sup>
 
-2 Las disposiziuns executivas reglan la durada dals termins da desditga.
+La CSPers po render accessiblas las datas persunalas ed ils profils da la persunalitad tenor l’alinea 2 a las suandantas persunas ed als suandants uffizis, uschenavant che talas e tals dovran questas infurmaziuns per ademplir lur incumbensas:
 
-Art. 1344
+- a. als superiurs directs;
+- b. als servetschs da persunal;
+- c. als posts cumpetents da la AI, da la SUVA e da l’assicuranza militara;
+- d. al Servetsch medical da l’administraziun generala da la Confederaziun;
+- e. a l’Uffizi federal da persunal en il rom da l’attribuziun dals meds finanzials per l’integraziun professiunala da persunas cun impediments;
+- f. als commembers dal cussegl dal fond da sustegn dal persunal da la Confederaziun.
 
-Prescripziuns formalas
+<sup>5</sup> La CSPers è responsabla per la protecziun da las datas e per la segirezza dal sistem d’infurmaziun.
 
-La prolungaziun, la limitaziun e la terminaziun da la relaziun da lavur sco er mintga
-midada dal contract da lavur ston vegnir concludidas en scrit per esser valaivlas.
-Art. 1445
+<sup>6</sup>
 
-Persunas elegidas per ina perioda d’uffizi
+Il Cussegl federal decretescha disposiziuns executivas davart:
 
-1 Per persunas che vegnan elegidas per ina perioda d’uffizi valan las regulaziuns da
+- a. l’organisaziun e la gestiun dal sistem d’infurmaziun;
+- b. l’elavuraziun da las datas, en spezial l’acquisiziun, la conservaziun, la communicaziun, l’archivaziun e la destrucziun;
+- c. las autorisaziuns d’elavurar las datas;
+- d. ils catalogs da datas.
 
-las leschas spezialas e las disposiziuns executivas decretadas sin basa da talas.
-2 Sche regulaziuns da leschas spezialas mancan, valan las disposiziuns da questa
+###### Art. 27e<sup>[^68]</sup>
 
-lescha cun resalva da las suandantas divergenzas:
-a.
+###### Art. 28 Datas da sanadad
 
-La relaziun da lavur vegn constituida tras ina disposiziun che dovra il consentiment da la persuna elegida.
+<sup>1</sup>
 
-b.
+Il servetsch medical cumpetent elavura quellas datas persunalas spezialmain sensiblas davart la sanadad ch’èn necessarias per:
 
-Las disposiziuns da questa lescha e dal DO46 davart la desditga ordinaria
-n’èn betg applitgablas.
+- a. giuditgar las qualificaziuns dals candidats cur ch’els vegnan engaschads;
+- b. giuditgar las qualificaziuns dals emploiads durant la relaziun da lavur;
+- c. giuditgar las ristgas d’invaliditad e da morbiditad dals candidats cur ch’els vegnan engaschads per funcziuns relevantas per la segirezza.[^69]
 
-c.
+<sup>1bis</sup> El po elavurar questas datas en in sistem d’infurmaziun.[^70]
 
-L’autoritad electorala po desister d’ina reelecziun, sche motivs objectivs suffizients giustifitgeschan quai; sch’ella na dispona betg almain 6 mais avant
-la scadenza da la perioda d’uffizi la nunreelecziun, vala la persuna respectiva sco reelegida; en la procedura da recurs èn applitgabels l’artitgel 34b
-alinea 1 litera a ed alinea 2 sco er l’artitgel 34c alinea 1 literas a, b e d ed alinea 2.
+<sup>1ter</sup> Ils emploiads dal servetsch medical ed ils uffizis responsabels per il support tecnic survegnan access al sistem d’infurmaziun, uschenavant che quai è necessari per ademplir lur incumbensas.[^71]
 
-d.
+<sup>1quater</sup>
 
-La persuna elegida po dumandar da schliar la relaziun da lavur per la fin da
-mintga mais, observond in termin da 3 mais.
+Il Cussegl federal decretescha disposiziuns executivas davart:
 
-3 Per motivs relevants po la relaziun da lavur vegnir desditga immediatamain.
-42
-43
-44
-45
-46
+- a. l’organisaziun e la gestiun dal sistem d’infurmaziun;
+- b. l’elavuraziun da las datas, en spezial l’acquisiziun, la conservaziun, la communicaziun, l’archivaziun e la destrucziun;
+- c. ils catalogs da datas;
+- d. las mesiras tecnicas ed organisatoricas per impedir che terzas persunas betg autorisadas possian elavurar datas persunalas.[^72]
 
-8
+<sup>2</sup> El dastga infurmar ils posts interessads davart las conclusiuns finalas da constataziuns medicalas mo per quant che quai è necessari per giuditgar l’abilitad da vegnir engaschà ed assicurà e l’abilitad da lavurar da candidats u per prender posiziun en cas da pretaisas or da la relaziun da lavur.
 
-Abolì tras la cifra I da la LF dals 14 da dec. 2012, cun effect dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 220
+<sup>3</sup> Dal rest dastga el dar vinavant datas da sanadad ed actas medicinalas mo cun l’approvaziun en scrit da la persuna pertutgada; sche l’approvaziun vegn refusada, po ins mo dar vinavant datas u actas cun l’autorisaziun dal post inditgà en las disposiziuns executivas.
 
-Lescha davart il persunal da la Confederaziun
+<sup>4</sup>
 
-3. chapitel
+L’autorisaziun tenor l’alinea 3 vegn refusada, sche:
 
-Dretgs ed obligaziuns or da la relaziun da lavur
+- a. la persuna, davart la quala i vegn pretendì infurmaziuns, ha in interess dominant da discreziun;
+- b. questa pregiuditgass essenzialmain il patrun en la realisaziun da sias incumbensas;
+- c. interess publics pretendan quai.
 
-Art. 15
+# 4. chapitel Mesiras en favur dal persunal
 
-Paja
+###### Art. 29 Impediment da lavur e mort
 
-172.220.1
+<sup>1</sup> Las disposiziuns executivas reglan las prestaziuns dals patruns als emploiads en cas che quels èn impedids da lavurar pervia da malsogna, accident, invaliditad, servetsch militar, servetsch da protecziun civila e servetsch civil sco er en cas da maternitad.
 
-1 Il patrun dat ina paja als emploiads. Questa vegn fixada tenor la funcziun, l’expe-
+<sup>2</sup> Ellas reglan las prestaziuns als survivents en cas da mort d’in emploià.
 
-rientscha e la prestaziun.
-2 Il Cussegl federal regla las pajas minimalas.
-3 Las disposiziuns executivas reglan ils princips da fixar las pajas.
+<sup>3</sup> Ellas reglan ultra da quai l’imputaziun da las prestaziuns d’assicuranzas socialas obligatoricas en Svizra ed a l’exteriur vi da la paja sco er ulteriuras prestaziuns.
 
-4 Ellas pon prevair supplements da paja per adattar quella a la situaziun sin il martgà
+###### Art. 30 Responsabladad per ils dretgs dal persunal
 
-da lavur regiunal, a l’infrastructura locala u als basegns specifics da la branscha.47
+<sup>1</sup> Visavi terzas persunas ch’èn responsablas per la malsogna, l’accident, l’invaliditad u la mort surpiglia il patrun la responsabladad per ils dretgs da l’emploià e da ses survivents al mument da l’eveniment fin a l’autezza da sias prestaziuns.
 
-5 Els pon adattar singulas parts da la paja dal persunal engaschà a l’exteriur a la
-capacitad d’acquist.
+<sup>2</sup> Il patrun ha in dretg da regress sin il consort da l’emploià, sin il partenari registrà, sin ses parents en lingia ascendenta e descendenta u sin persunas che vivan cun ella en cuminanza sulettamain, sch’els han provocà l’impediment da lavur cun intenziun u tras greva negligientscha.[^73]
 
-6 Las summas dals salaris maximals che ston vegnir pajads (inclusiv las prestaziuns
-accessoricas) a las funcziuns da cader superiuras da l’administraziun federala sco er
-las ulteriuras cundiziuns contractualas stipuladas cun questas persunas èn publicas.48
+###### Art. 31 Mesiras e prestaziuns socialas
 
-Art. 16
+<sup>1</sup> Il Cussegl federal regla las prestaziuns che vegnan pajadas als emploiads per il mantegniment da lur uffants sco cumplettaziun dals supplements da famiglia tenor ils urdens da supplements da famiglia dals chantuns.[^74]
 
-Cumpensaziun da chareschia
+<sup>2</sup> Las disposiziuns executivas pon prevair mesiras che faciliteschan la tgira dals uffants. Ellas pon prevair mesiras che faciliteschan la tgira sco er prestaziuns en favur d’emploiads che tgiran persunas dependentas impedidas d’acquistar in gudogn u che pajan per talas persunas.
 
-1 Il patrun paja als emploiads ina cumpensaziun da chareschia commensurada sin la
+<sup>3</sup> Las disposiziuns executivas pon prevair mesiras e prestaziuns per mitigiar las consequenzas da direzzas socialas.
 
-paja u sin singulas parts da questa sco er sin ulteriuras prestaziuns. El resguarda latiers sia situaziun economica e finanziala sco er las relaziuns sin il martgà da lavur.
+<sup>4</sup> Sch’ins sto visar la plazza a pli gronds effectivs da persunal per motivs economics u da manaschi, decretescha il patrun in plan social. Là nua che la relaziun da lavur è reglada tras in contract da lavur collectiv (art. 38), fixeschan las parts contractantas il plan social tenor il contract da lavur collectiv. Sch’ellas na van betg d’accord, fixescha la dretgira da cumpromiss (art. 38 al. 3) il plan social.
 
-2 Las disposiziuns executivas reglan ils princips.
-3 Là nua che la relaziun da lavur vegn reglada tras il contract da lavur collectiv
+<sup>5</sup> Las disposiziuns executivas pon prevair ulteriuras mesiras e prestaziuns per la segirezza sociala dal persunal, surtut il sustegn en cas da reorientaziun professiunala u prestaziuns en cas da pensiunament anticipà.
 
-(art. 38), cuntegna quel disposiziuns davart la cumpensaziun da chareschia. Sche las
-parts contractantas na van betg d’accord davart la dimensiun da questa, vegn ella
-fixada da la dretgira da cumpromiss (art. 38 al. 3).
-Art. 1749
-
-Temp da lavur maximal
-
-Per il temp da lavur maximal per emna valan las disposiziuns da la Lescha da lavur
-dals 13 da mars 196450 confurm al senn. Resalvada resta la Lescha dals 8 d’october
-197151 davart il temp da lavur.
-
-47
-48
-
-49
-50
-51
-
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tras la cifra I 2 da la LF dals 20 da zer. 2003 davart la salarisaziun ed ulteriuras
-cundiziuns contractualas dal cader superiur e da las commembras e dals commembers
-dals organs directivs d’interpresas e da stabiliments da la Confederaziun, en vigur dapi
-il 1. da favr. 2004 (AS 2004 297; BBl 2002 7496 7514).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 822.11
-SR 822.21
-
-9
-
-172.220.1
-Art. 17a52
-
-Cussegl federal ed administriaziun federala
-
-Temp da lavur, vacanzas e congedis
-
-1 Las disposiziuns executivas reglan il temp da lavur sco er las vacanzas ed ils con-
-
-gedis; plinavant reglan ellas la dimensiun e la cumpensaziun da lavur supplementara
-e da sururas.
-2 La lavur supplementara e las sururas vegnan mo indemnisadas, sch’ellas èn vegni-
-
-das ordinadas u sch’ellas èn vegnidas renconuschidas posteriuramain.
-
-3 Dis da vacanzas suranneschan suenter 5 onns tenor l’artitgel 128 cifra 3 DO53.
-4 Il Cussegl federal regla il dumber minimal da dis da vacanzas e la durada minimala
-
-dal congedi dals geniturs en cas da naschientscha e d’adopziun.
-Art. 18
-
-Ulteriuras prestaziuns dal patrun
-
-1 Las disposiziuns executivas reglan l’equipament dal persunal cun ils utensils, la ve-
-
-stgadira da lavur ed il material ch’è necessari per ademplir las incumbensas.
-
-2 Ellas reglan ultra da quai la cumpensaziun da las expensas e l’indemnisaziun per
-
-malempernaivladads.
-Art. 1954
-
-Mesiras en cas da schliaziun da la relaziun da lavur
-
-1 Avant che desdir il contract da lavur senza culpa da l’emploià, fa il patrun diever
-
-da tut las pussaivladads d’ina ulteriura occupaziun pretendibla.
-
-2 Sch’il patrun desdi il contract da lavur senza culpa da l’emploià, sustegna el sia
-
-carriera professiunala.
-
-3 El paja mo ina indemnisaziun a l’emploià, sche:
-
-a.
-
-quel lavura en ina professiun, nua che la dumonda è debla u inexistenta;
-
-b.
-
-la relaziun da lavur ha durà ditg u l’emploià ha cuntanschì in tscherta vegliadetgna.
-
-4 Las disposiziuns executivas pon prevair ina indemnisaziun per ulteriur persunal u
-
-per il cas che la relaziun da lavur è vegnida schliada en enclegientscha vicendaivla.
-
-5 L’autezza da l’indemnisaziun correspunda almain ad ina paja mensila e maximal-
-
-main ad ina paja annuala.
-
-6 Las disposiziuns executivas:
-
-a.
-
-fixeschan il rom per las indemnisaziuns;
-
-b.
-
-reglan la reducziun, l’aboliziun u la restituziun da l’indemnisaziun, sche la
-persuna pertutgada surpiglia in’autra relaziun da lavur.
-
-7 Il patrun po pajar l’indemnisaziun en ina giada u en ratas.
-
-52
-53
-54
-
-10
-
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 220
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-
-Lescha davart il persunal da la Confederaziun
-
-Art. 20
-
-172.220.1
-
-Protecziun dals interess dals patruns
-
-1 Ils emploiads han da realisar conscienziusamain lur lavur e da proteger ils interess
-
-giustifitgads da la Confederaziun resp. da lur patrun.
-
-2 Durant la relaziun da lavur na dastgan ils emploiads far nagina lavur cunter paja-
-
-ment per terzas persunas, sch’els violeschan tras quai lur obligaziun da fidaivladad.
-Art. 21
-
-Obligaziuns dal persunal
-
-1 Per quant che quai è necessari per ademplir las incumbensas, pon las disposiziuns
-
-executivas prevair per il persunal l’obligaziun:
-
-a.55 d’abitar en in tschert lieu e da sa laschar transferir en auters lieus la lavur;
-b.
-
-d’abitar en l’abitaziun attribuida; las disposiziuns executivas pon reglar la
-relaziun giudiziala en moda divergenta da la legislaziun davart il dretg da
-locaziun;
-
-c.
-
-da duvrar tscherts utensils, vestgadira da lavur e mesiras da segirezz;
-
-cbis.56 da
-
-sa laschar transferir en autras funcziuns respectivamain champs da
-lavur, uschenavant ch’il persunal è suttamess ad in’obligaziun da transferiment tenor la litera a;
-
-d.57 da sa participar a mesiras che han la finamira da sa reintegrar en il process
-da lavur suenter in’absenza per motivs da malsogna u d’accident.
-2 Las disposiziuns executivas pon obligar il persunal da consegnar al patrun cum-
-
-plettamain u per part las entradas or d’activitads en favur da terzas persunas, sch’el
-ademplescha quest’activitad a basa da la relaziun da lavur.
-
-3 Il persunal na dastga betg acceptar regals, ni per el ni per auters, u pretender, acceptar u la laschar empermetter auters avantatgs, sche quai succeda en il rom da la
-relaziun da lavur.
-4 Al persunal èsi scumandà d’exercitar ina funcziun uffiziala per in stadi ester sco er
-
-d’acceptar titels e distincziuns d’autoritads estras.
-Art. 22
-
-Secret da professiun, da fatschenta e d’uffizi
-
-1 Ils emploiads èn suttamess al secret da professiun, da fatschenta e d’uffizi.
-2 Las disposiziuns executivas reglan l’obligaziun da discreziun en cumplettaziun da
-
-la legislaziun speziala.
-
-55
-56
-57
-
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-
-11
-
-172.220.1
-Art. 22a58
-
-Cussegl federal ed administriaziun federala
-
-Obligaziuns da denunzia, dretgs da denunzia e protecziun
-
-1 Ils emploiads èn obligads d’uffizi da denunziar a las autoritads da persecuziun
-
-penala, a lur schefs u a Controlla federala da finanzas (CDF) tut ils crims e delicts
-ch’els constattan durant lur lavur uffiziala u ch’als vegnan annunziads.
-
-2 Obligaziuns da denunzia tras autras leschas federalas restan resalvadas.
-3 L’obligaziun da denunzia na vala betg per persunas che han il dretg da refusar da
-
-dar perditga tenor ils artitgels 113 al. 1, 168 e 169 da la Procedura penala dals 5
-d’october 200759.
-
-4 Ils emploiads han il dretg d’annunziar a la CDF er autras irregularitads ch’els con-
-
-stattan durant lur lavur uffiziala u ch’als vegnan annunziadas. La CDF investighescha il cas ed instradescha las mesiras necessarias.
-
-5 Tgi che fa ina denunzia u ina annunzia en buna fai u tgi che ha da perditga na
-dastga betg vegnir discriminà pervia da quai en sia posiziun professiunala.
-
-Art. 23
-
-Occupaziun accessorica
-
-Las disposiziuns executivas pon decider ina obligaziun da permissiun per tschertas
-activitads e tscherts uffizis publics, sche quels pudessan pregiuditgar l’adempliment
-da las incumbensas.
-Art. 24
-
-Restricziun dals dretgs dal persunal
-
-1 Per quant che quai è necessari per la segirezza dal stadi, per garantir interess im-
-
-purtants en affars a l’exteriur u per la garanzia dal provediment dal pajais cun bains
-e servetschs necessaris per viver, po il Cussegl federal limitar u abrogar il dretg da
-chauma per tschertas categorias d’emploiads.
-2 Per ils medems motivs po el:
-
-a.
-
-restrenscher la libertad da sa domiciliar e la libertad d’economia ultra da las
-restricziuns previsas en la lescha;
-
-b.
-
-adossar al persunal obligaziuns che surpassan il contract da lavur.
-
-Art. 2560
-
-Garanzia da l’execuziun correcta da las incumbensas
-
-1 Il patrun prenda las mesiras ch’èn necessarias per in’execuziun correcta da las
-
-incumbensas.
-
-2 En spezial po el prender las suandantas mesiras:
-
-58
-
-59
-60
-
-12
-
-a.
-
-mesiras da sustegn e da svilup;
-
-b.
-
-avertiment, reducziun da la paja, multa e dispensaziun; sco er
-
-Integrà tras la cifra II 4 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun
-da las autoritads da persecuziun penala, en vigur dapi il 1. da schan. 2011 (AS 2010 3267;
-BBl 2008 8125).
-SR 312.0
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-
-Lescha davart il persunal da la Confederaziun
-
-c.
-
-172.220.1
-
-midada dal champ d’incumbensas, dal temp da lavur e dal lieu la lavur.
-
-3 Uschenavant che las mesiras concernan il contract da lavur, fixescha il patrun quel-
-
-las en scrit ensemen cun l’emploià. En cas da dischaccord sa drizza la procedura
-tenor ils artitgels 34 e 36.
-Art. 2661
-
-3a. chapitel Elavuraziun da datas62
-Art. 2763
-
-Administraziun dal persunal
-
-1 Sin palpiri ed en in u plirs sistems d’infurmaziun elavura il patrun las datas da ses
-
-emploiads per ademplir las incumbensas tenor questa lescha, en spezial per:
-a.
-
-eruir il basegn da persunal necessari;
-
-b.
-
-segirar il dumber da persunal necessari tras la recrutaziun da collavuraturs;
-
-c.
-
-far il rendaquint dals salaris, endrizzar actas persunalas e far las annunzias a
-las assicuranzas socialas;
-
-d.
-
-promover sco er mantegnair a lunga vista ils collavuraturs;
-
-e.
-
-mantegnair e meglierar la qualificaziun dals collavuraturs;
-
-f.
-
-garantir la planisaziun, la regulaziun e la controlla cun agid d’analisas da las
-datas, da cumparegliaziuns, da rapports e da planisaziuns da mesiras.
-
-2 El po elavurar las suandantas datas da ses persunal ch’èn necessarias per ademplir
-
-sias incumbensas tenor l’alinea 1, inclusiv datas persunalas spezialmain sensiblas e
-profils da persunalitad:
-a.
-
-indicaziuns davart la persuna;
-
-b.
-
-indicaziuns davart la situaziun da la sanadad areguard la capacitad da
-lavurar;
-
-c.
-
-indicaziuns davart la prestaziun e davart il potenzial sco er davart il svilup
-persunal e professiunal;
-
-d.
-
-datas ch’èn necessarias en il rom da la cooperaziun tar l’execuziun dal dretg
-d’assicuranza sociala;
-
-e.
-
-actas da proceduras e decisiuns d’autoritads en connex cun la lavur.
-
-3 El è responsabel per la protecziun e per la segirezza da las datas.
-
-61
-62
-63
-
-Abolì tras la cifra I da la LF dals 14 da dec. 2012, cun effect dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tenor la cifra I 1 da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012
-(AS 2011 5583; BBl 2010 7059).
-Versiun tenor la cifra II 2 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2018 (AS 2017 7563; BBl 2016 311).
-
-13
-
-172.220.1
-
-Cussegl federal ed administriaziun federala
-
-4 El dastga dar vinavant datas a terzas persunas, sch’igl exista ina basa giuridica cor-
-
-respundenta u sche la persuna pertutgada ha dà ses consentiment en scrit en chaussa.
-
-5 El decretescha disposiziuns executivas davart:
-
-a.
-
-l’architectura, l’organisaziun e la gestiun dal sistem u dals sistems d’infurmaziun;
-
-b.
-
-l’elavuraziun da las datas, en spezial l’acquisiziun, la conservaziun, l’archivaziun e la destrucziun;
-
-c.
-
-las autorisaziuns d’elavurar las datas;
-
-d.
-
-las categorias da datas tenor l’alinea 2;
-
-e.
-
-la protecziun e la segirezza da las datas.
-
-6 El po prevair che datas betg spezialmain sensiblas pon vegnir communitgadas tras
-
-ina procedura d’invista. El decretescha las disposiziuns executivas necessarias.
-
-Art. 27a–27c64
-Art. 27d65
-
-Dossier da la Cussegliaziun sociala dal persunal
-
-1 La Cussegliaziun sociala dal persunal da l’administraziun federala (CSPers) elavu-
-
-ra sin palpiri ed en in sistem d’infurmaziun las datas da las persunas che sa drizzan
-ad ella (clientella) per:
-a.
-
-cussegliar e sustegnair la clientella en ils secturs lavur, fatgs socials, sanadad
-e finanzas;
-
-b.
-
-decider davart dumondas da prestaziun tenor l’Ordinaziun dals 18 da december 200266 davart il fond da sustegn dal persunal da la Confederaziun;
-
-c.
-
-attribuir ils meds finanzials per l’integraziun professiunala da persunas cun
-impediments en l’administraziun federala;
-
-d.
-
-manar ils cas (case management).
-
-2 Per ademplir sias incumbensas po la CSPers elavurar las suandantas datas persuna-
-
-las spezialmain sensiblas sco er ils suandants profils da la persunalitad da la clientella:
-a.
-
-64
-
-65
-66
-
-14
-
-la situaziun privata;
-
-b.
-
-la situaziun da la sanadad;
-
-c.
-
-la capacitad da prestaziun;
-
-d.
-
-il motiv ed il grad da l’invaliditad.
-
-Integrà tras la cifra I 1 da la LF dals 17 da zer. 2011 (AS 2011 5583; BBl 2010 7059).
-Abolì tras la cifra II 2 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, cun effect dapi il 1. da schan. 2018 (AS 2017 7563; BBl 2016 311).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 172.222.023
-
-Lescha davart il persunal da la Confederaziun
-
-172.220.1
-
-3 Ils emploiads da la CSPers ed ils uffizis responsabels per il support tecnic surve-
-
-gnan access al sistem d’infurmaziun, uschenavant che quai è necessari per ademplir
-lur incumbensas.
-4 La CSPers po render accessiblas las datas persunalas ed ils profils da la persunali-
-
-tad tenor l’alinea 2 a las suandantas persunas ed als suandants uffizis, uschenavant
-che talas e tals dovran questas infurmaziuns per ademplir lur incumbensas:
-a.
-
-als superiurs directs;
-
-b.
-
-als servetschs da persunal;
-
-c.
-
-als posts cumpetents da la AI, da la SUVA e da l’assicuranza militara;
-
-d.
-
-al Servetsch medical da l’administraziun generala da la Confederaziun;
-
-e.
-
-a l’Uffizi federal da persunal en il rom da l’attribuziun dals meds finanzials
-per l’integraziun professiunala da persunas cun impediments;
-
-f.
-
-als commembers dal cussegl dal fond da sustegn dal persunal da la Confederaziun.
-
-5 La CSPers è responsabla per la protecziun da las datas e per la segirezza dal sistem
-
-d’infurmaziun.
-6 Il Cussegl federal decretescha disposiziuns executivas davart:
-
-a.
-
-l’organisaziun e la gestiun dal sistem d’infurmaziun;
-
-b.
-
-l’elavuraziun da las datas, en spezial l’acquisiziun, la conservaziun, la communicaziun, l’archivaziun e la destrucziun;
-
-c.
-
-las autorisaziuns d’elavurar las datas;
-
-d.
-
-ils catalogs da datas.
-
-Art. 27e67
-Art. 28
-
-Datas da sanadad
-
-1 Il servetsch medical cumpetent elavura quellas datas persunalas spezialmain sensi-
-
-blas davart la sanadad ch’èn necessarias per:
-a.
-
-giuditgar las qualificaziuns dals candidats cur ch’els vegnan engaschads;
-
-b.
-
-giuditgar las qualificaziuns dals emploiads durant la relaziun da lavur;
-
-c.
-
-giuditgar las ristgas d’invaliditad e da morbiditad dals candidats cur ch’els
-vegnan engaschads per funcziuns relevantas per la segirezza.68
-
-1bis El po elavurar questas datas en in sistem d’infurmaziun.69
-67
-
-68
-69
-
-Integrà tras la cifra I da la LF dals 14 da dec. 2012 (AS 2013 1493; BBl 2011 6703).
-Abolì tras la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (optimaziun dal nov model
-da contabilitad), cun effect dapi il 1. da schan. 2016 (AS 2015 4009; BBl 2014 9329).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-
-15
-
-172.220.1
-
-Cussegl federal ed administriaziun federala
-
-1ter Ils emploiads dal servetsch medical ed ils uffizis responsabels per il support tec-
-
-nic survegnan access al sistem d’infurmaziun, uschenavant che quai è necessari per
-ademplir lur incumbensas.70
-
-1quater Il Cussegl federal decretescha disposiziuns executivas davart:
-
-a.
-
-l’organisaziun e la gestiun dal sistem d’infurmaziun;
-
-b.
-
-l’elavuraziun da las datas, en spezial l’acquisiziun, la conservaziun, la communicaziun, l’archivaziun e la destrucziun;
-
-c.
-
-ils catalogs da datas;
-
-d.
-
-las mesiras tecnicas ed organisatoricas per impedir che terzas persunas betg
-autorisadas possian elavurar datas persunalas.71
-
-2 El dastga infurmar ils posts interessads davart las conclusiuns finalas da constata-
-
-ziuns medicalas mo per quant che quai è necessari per giuditgar l’abilitad da vegnir
-engaschà ed assicurà e l’abilitad da lavurar da candidats u per prender posiziun en
-cas da pretaisas or da la relaziun da lavur.
-3 Dal rest dastga el dar vinavant datas da sanadad ed actas medicinalas mo cun l’ap-
-
-provaziun en scrit da la persuna pertutgada; sche l’approvaziun vegn refusada, po ins
-mo dar vinavant datas u actas cun l’autorisaziun dal post inditgà en las disposiziuns
-executivas.
-
-4 L’autorisaziun tenor l’alinea 3 vegn refusada, sche:
-
-a.
-
-la persuna, davart la quala i vegn pretendì infurmaziuns, ha in interess dominant da discreziun;
-
-b.
-
-questa pregiuditgass essenzialmain il patrun en la realisaziun da sias incumbensas;
-
-c.
-
-interess publics pretendan quai.
-
-4. chapitel
-
-Mesiras en favur dal persunal
-
-Art. 29
-
-Impediment da lavur e mort
-
-1 Las disposiziuns executivas reglan las prestaziuns dals patruns als emploiads en
-
-cas che quels èn impedids da lavurar pervia da malsogna, accident, invaliditad, servetsch militar, servetsch da protecziun civila e servetsch civil sco er en cas da maternitad.
-
-2 Ellas reglan las prestaziuns als survivents en cas da mort d’in emploià.
-3 Ellas reglan ultra da quai l’imputaziun da las prestaziuns d’assicuranzas socialas
-
-obligatoricas en Svizra ed a l’exteriur vi da la paja sco er ulteriuras prestaziuns.
-
-70
-71
-
-16
-
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-
-Lescha davart il persunal da la Confederaziun
-
-Art. 30
-
-172.220.1
-
-Responsabladad per ils dretgs dal persunal
-
-1 Visavi terzas persunas ch’èn responsablas per la malsogna, l’accident, l’invaliditad
-
-u la mort surpiglia il patrun la responsabladad per ils dretgs da l’emploià e da ses
-survivents al mument da l’eveniment fin a l’autezza da sias prestaziuns.
-2 Il patrun ha in dretg da regress sin il consort da l’emploià, sin il partenari registrà,
-
-sin ses parents en lingia ascendenta e descendenta u sin persunas che vivan cun ella
-en cuminanza sulettamain, sch’els han provocà l’impediment da lavur cun intenziun
-u tras greva negligientscha.72
-Art. 31
-
-Mesiras e prestaziuns socialas
-
-1 Il Cussegl federal regla las prestaziuns che vegnan pajadas als emploiads per il
-
-mantegniment da lur uffants sco cumplettaziun dals supplements da famiglia tenor
-ils urdens da supplements da famiglia dals chantuns.73
-2 Las disposiziuns executivas pon prevair mesiras che faciliteschan la tgira dals uf-
-
-fants. Ellas pon prevair mesiras che faciliteschan la tgira sco er prestaziuns en favur
-d’emploiads che tgiran persunas dependentas impedidas d’acquistar in gudogn u che
-pajan per talas persunas.
-3 Las disposiziuns executivas pon prevair mesiras e prestaziuns per mitigiar las con-
-
-sequenzas da direzzas socialas.
-
-4 Sch’ins sto visar la plazza a pli gronds effectivs da persunal per motivs economics
-
-u da manaschi, decretescha il patrun in plan social. Là nua che la relaziun da lavur è
-reglada tras in contract da lavur collectiv (art. 38), fixeschan las parts contractantas il
-plan social tenor il contract da lavur collectiv. Sch’ellas na van betg d’accord, fixescha la dretgira da cumpromiss (art. 38 al. 3) il plan social.
-
-5 Las
-
-disposiziuns executivas pon prevair ulteriuras mesiras e prestaziuns per la
-segirezza sociala dal persunal, surtut il sustegn en cas da reorientaziun professiunala
-u prestaziuns en cas da pensiunament anticipà.
-Art. 32
-
-Ulteriuras mesiras e prestaziuns
+###### Art. 32 Ulteriuras mesiras e prestaziuns
 
 Las disposiziuns executivas pon prevair ultra da quai:
 
-72
-73
+- a. mesiras e prestaziuns per gudagnar, mantegnair e distinguer persunal;
+- b. premias da fidaivladad;
+- c. mesiras e prestaziuns per promover invenziuns e per distinguer propostas da meglieraziun;
+- d. mesiras e prestaziuns en favur d’in cumportament ecologic, conscient da la sanadad e che promova la segirezza durant la lavur;
+- e. il manaschi u il sustegn d’indrizs en favur dal persunal;
+- f. la procuraziun d’alloschis als lieus da lavur nua che la purschida d’abitaziuns è insuffizienta u là nua che circumstanzas da lavur particularas pretendan quai sco er il sustegn tar la cumpra u la locaziun da spazi d’abitar;
+- g. reducziuns sin prestaziuns e products da la Confederaziun.
 
-a.
+# 4b. chapitel[^75] Provediment professiunal
 
-mesiras e prestaziuns per gudagnar, mantegnair e distinguer persunal;
+###### Art. 32a[^76] Persunal assicurà
 
-b.
+<sup>1</sup> Ils emploiads dals patruns tenor l’artitgel 2 alinea 1 literas a, b ed e–i èn assicurads tar PUBLICA cunter las consequenzas economicas da la vegliadetgna, da l’invaliditad e da la mort.
 
-premias da fidaivladad;
+<sup>2</sup> Las unitads administrativas da l’administraziun federala decentrala cun atgna persunalitad giuridica e cun atgna contabilitad, che han in statut da persunal che divergescha da questa lescha sin fundament d’ina lescha speziala u che han atgnas cumpetenzas da patrun tenor ils artitgels 3 alinea 2 e 37 alinea 3 areguard il dretg da persunal, assicureschan lur emploiads medemamain tar PUBLICA.
 
-c.
+###### Art. 32b Patruns
 
-mesiras e prestaziuns per promover invenziuns e per distinguer propostas da
-meglieraziun;
+<sup>1</sup> Il Cussegl federal vala sco patrun en il senn da la Lescha dals 20 da december 2006[^77] davart la PUBLICA per ils emploiads tenor l’artitgel 32*a*; l’alinea 2 resta resalvà.
 
-d.
+<sup>2</sup> Las unitads administrativas da l’administraziun federala decentrala cun atgna persunalitad giuridica e cun atgna contabilitad vegnan consideradas sco patrunas da lur persunal.
 
-mesiras e prestaziuns en favur d’in cumportament ecologic, conscient da la
-sanadad e che promova la segirezza durant la lavur;
+<sup>3</sup> Il Cussegl federal designescha ils represchentants da las lavurantas e dals lavurants en la cumissiun da la cassa da provediment da la Confederaziun (art. 32*d* al. 2).
 
-Versiun tenor la cifra 6 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004,
-en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 24 da mars 2006 davart ils supplements
-da famiglia, en vigur dapi il 1. da schan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784,
-2004 6887 6941).
+###### Art. 32c Affiliaziun a PUBLICA
 
-17
+<sup>1</sup> L’affiliaziun dals patruns a PUBLICA tenor l’artitgel 4 alinea 1 da la Lescha dals 20 da december 2006[^78] davart la PUBLICA vegn realisada tras in contract d’affiliaziun da dretg public. Il DFF suttascriva il contract per il Cussegl federal.[^79]
 
-172.220.1
+<sup>2</sup> Ils reglaments da provediment èn ina part dal contract d’affiliaziun.
 
-Cussegl federal ed administriaziun federala
+<sup>3</sup> La conclusiun e la midada d’in contract d’affiliaziun basegnan la cooperaziun ed il consentiment da l’organ paritetic. Contracts d’affiliaziun d’auters patruns ch’il Cussegl federal basegnan – per esser giuridicamain liants – ultra da quai l’approvaziun da quest ultim.
 
-e.
+<sup>4</sup> Midadas da contracts d’affiliaziun ston vegnir approvadas dal Cussegl federal, sche quellas han consequenzas finanzialas per il patrun, per ils emploiads, per las persunas che retiran rentas u per la cassa da provediment.[^80]
 
-il manaschi u il sustegn d’indrizs en favur dal persunal;
+###### Art. 32d Cassas da provediment
 
-f.
+<sup>1</sup> Ils patruns constitueschan ensemen cun lur persunal e cun las persunas che retiran rentas mintgamai in’atgna cassa da provediment. Cun il consentiment dal Cussegl federal pon plirs patruns constituir ina cassa da provediment communabla. Il Cussegl federal po prescriver che plirs patruns stoppian fusiunar ad ina cassa da provediment communabla.[^81]
 
-la procuraziun d’alloschis als lieus da lavur nua che la purschida d’abitaziuns è insuffizienta u là nua che circumstanzas da lavur particularas pretendan quai sco er il sustegn tar la cumpra u la locaziun da spazi d’abitar;
+<sup>2</sup> Las unitads administrativas da l’administraziun federala decentrala cun atgna persunalitad giuridica e cun atgna contabilitad ch’èn suttamessas a questa lescha senza las divergenzas pervia d’ina lescha speziala e senza las cumpetenzas dal dretg da persunal d’in patrun tenor ils artitgels 3 alinea 2 e 37 alinea 3, constitueschan – cun il Cussegl federal sco patrun – ina cassa da provediment communabla (cassa da provediment da la Confederaziun), sche las prescripziuns da la lescha speziala na prevesan betg insatge auter. Cun il consentiment dal Cussegl federal pon er las unitads administrativas da l’administraziun federala decentrala tenor l’artitgel 32*a* alinea 2 s’affiliar a la cassa da provediment da la Confederaziun.[^82] Mintga patrun che fa part da la cassa da provediment da la Confederaziun è ina part dal contract communabel d’affiliaziun.[^83]
 
-g.
+<sup>2bis</sup> Sch’ina fusiun tenor l’alinea 1 u in’affiliaziun a la cassa da provediment da la Confederaziun para inditgada per motivs d’assicuranza u da provediment, cunzunt pervia da la grondezza, pervia da la structura e pervia da las incumbensas d’in patrun, po il Cussegl federal ordinar la fusiun u acceptar ina dumonda d’affiliaziun.[^84]
 
-reducziuns sin prestaziuns e products da la Confederaziun.
+<sup>3</sup> Las cassas da provediment surpiglian lur agens custs. En cas da cassas da provediment communablas maina PUBLICA ina contabilitad separada per patrun.
 
-4b. chapitel74 Prevenziun professiunala
-Art. 32a75
+###### Art. 32e Organ paritetic
 
-Persunal assicurà
+<sup>1</sup> Mintga cassa da provediment cumpiglia in organ paritetic che sa cumpona da represchentants dal patrun e dals emploiads.
 
-1 Ils emploiads dals patruns tenor l’artitgel 2 alinea 1 literas a, b ed e–i èn assicurads
+<sup>2</sup> Sche plirs patruns constitueschan ina cassa da provediment communabla, sa drizza la represchentanza en l’organ paritetic dals patruns e dals emploiads tenor la part da mintga singul patrun vi da l’entir chapital da garanzia da la cassa da provediment.
 
-tar PUBLICA cunter las consequenzas economicas da la vegliadetgna, da l’invaliditad e da la mort.
-2 Las
+<sup>3</sup> Il Cussegl federal regla en in’ordinaziun l’elecziun dals organs paritetics da las singulas cassas da provediment. El po delegar questa cumpetenza als patruns che na fan betg part da la cassa da provediment da la Confederaziun.
 
-unitads administrativas da l’administraziun federala decentrala cun atgna
-persunalitad giuridica e cun atgna contabilitad, che han in statut da persunal che
-divergescha da questa lescha sin fundament d’ina lescha speziala u che han atgnas
-cumpetenzas da patrun tenor ils artitgels 3 alinea 2 e 37 alinea 3 areguard il dretg da
-persunal, assicureschan lur emploiads medemamain tar PUBLICA.
-Art. 32b
+###### Art. 32f Annullaziun da contracts d’affiliaziun, sortida d’unitads administrativas e midada da status
 
-Patruns
+<sup>1</sup> Sch’in patrun ubain ina unitad administrativa sorta da PUBLICA u d’ina cassa da provediment ubain mida il status giuridic, vegnan transferidas las persunas assicuradas activas e las persunas pensiunadas ch’èn suttamessas a quest patrun ubain a questa unitad administrativa en il nov institut da provediment respectivamain en la nova cassa da provediment.
 
-1 Il Cussegl federal vala sco patrun en il senn da la Lescha dals 20 da december
+<sup>2</sup> Sche l’interess da la Confederaziun per l’extrada u per ina midada dal status pretenda quai, pon las persunas pensiunadas restar tar PUBLICA respectivamain tar la cassa da provediment precedenta.
 
-200676 davart la PUBLICA per ils emploiads tenor l’artitgel 32a; l’alinea 2 resta resalvà.
-2 Las unitads administrativas da l’administraziun federala decentrala cun atgna per-
+<sup>3</sup> Il patrun ch’è cumpetent – suenter l’extrada u suenter la midada dal status – per las persunas assicuradas activas sto er surpigliar la finanziaziun da las obligaziuns dal patrun per las persunas pensiunadas ch’èn restadas tar PUBLICA respectivamain tar la cassa da provediment precedenta. El gulivescha l’eventuala perdita che na vegn betg garantida tras la facultad avant maun e che resulta cun laschar restar las persunas pensiunadas tar PUBLICA.
 
-sunalitad giuridica e cun atgna contabilitad vegnan consideradas sco patrunas da lur
-persunal.
+<sup>4</sup> La Confederaziun po surpigliar la finanziaziun da questas obligaziuns, sch’il Cussegl federal è stà il patrun precedent e sch’ina lescha na prevesa betg insatge auter.
 
-3 Il Cussegl federal designescha ils represchentants da las lavurantas e dals lavurants
-en la cumissiun da la cassa da prevenziun da la Confederaziun (art. 32d al. 2).
+###### Art. 32g Finanziaziun dal provediment
 
-Art. 32c
+<sup>1</sup> Las contribuziuns dals patruns per il provediment per la vegliadetgna, per l’assicuranza da ristga e per la renta transitorica importan en tut almain 11 e maximalmain 13,5 pertschient da la summa dal salari assicurabla. Lur import sa drizza tenor la structura da ristga e da vegliadetgna da las persunas assicuradas tar la cassa da provediment, tenor ils retgavs ch’èn da spetgar a lunga vista, tenor la midada dal tschains tecnic e tenor la situaziun economica dal patrun.
 
-Affiliaziun a PUBLICA
+<sup>2</sup> Ils patruns fixeschan lur contribuziuns suenter avair tadlà l’organ paritetic da las cassas da provediment.
 
-1 L’affiliaziun dals patruns a PUBLICA tenor l’artitgel 4 alinea 1 da la Lescha dals
+<sup>3</sup> Las contribuziuns da las lavurantas e dals lavurants vegnan graduadas tenor la vegliadetgna da las persunas assicuradas.
 
-20 da december 200677 davart la PUBLICA vegn realisada tras in contract d’affiliaziun da dretg public. Il DFF suttascriva il contract per il Cussegl federal.78
+<sup>4</sup> En il rom da l’artitgel 66 alinea 1 da la Lescha federala dals 25 da zercladur 1982[^85] davart il provediment professiunal per vegls, survivents ed invaliditad (LPP) e da l’artitgel 331 alinea 3 DO[^86] pon ils reglaments da provediment prevair divergenzas da la finanziaziun paritetica da las prestaziuns da ristga e da las prestaziuns da vegliadetgna.[^87]
 
-74
+<sup>5</sup> Sco salari assicurabel valan il salari suttamess a la AVS ed ils supplements tenor l’artitgel 15. Dal salari assicurabel na fan betg part l’indemnisaziun d’expensas e da remuneraziuns per prestaziuns sco lavur supplementara e sururas, il servetsch da pichet, la lavur da notg u la lavur da squadra.
 
-75
-76
-77
-78
+<sup>6</sup> La determinaziun dal salari coordinà vegn fatga resguardond il grad d’occupaziun da l’emploià. L’import da coordinaziun po vegnir fixà sco procentuala dal salari suttamess a la AVS.
 
-18
+<sup>7</sup> Il gudogn assicurà correspunda al salari annual assicurabel, main l’import da coordinaziun.
 
-Integrà tras l’agiunta da la LF dals 20 da dec. 2006 davart la PUBLICA, en vigur
-dapi il 1. da matg 2007 per l’art. 32e al. 3 e dapi il 1. da fan. 2008 per las ulteriuras
-disposiziuns (AS 2007 2239, 2008 577; BBl 2005 5829).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 172.222.1
-SR 172.222.1
-Versiun da l’ultima frasa tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il
-1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+###### Art. 32h Incassament da las contribuziuns dals patruns
 
-Lescha davart il persunal da la Confederaziun
+Ils patruns incassan las contribuziuns dals patruns debitadas a PUBLICA tar lur unitads administrativas, e quai sin la summa dals gudogns assicurads, en la furma d’ina contribuziun independenta da la vegliadetgna da l’emploià. Quai na vala betg per patruns tenor l’artitgel 32*a* alinea 2.
 
-172.220.1
+###### Art. 32i Provediment per la vegliadetgna
 
-2 Ils reglaments da prevenziun èn ina part dal contract d’affiliaziun.
-3 La conclusiun e la midada d’in contract d’affiliaziun basegnan la cooperaziun ed il
-consentiment da l’organ paritetic. Contracts d’affiliaziun d’auters patruns ch’il Cussegl federal basegnan – per esser giuridicamain liants – ultra da quai l’approvaziun
-da quest ultim.
-4 Midadas da contracts d’affiliaziun ston vegnir approvadas dal Cussegl federal, sche
+<sup>1</sup> L’obligaziun da pajar contribuziuns al provediment per la vegliadetgna en la prioritad da contribuziuns cumenza il 1. da schaner da l’onn che suonda il 21. onn da vegliadetgna cumplenì e dura fin cur che l’obligaziun da pajar contribuziuns tenor la LAVS[^88] chala.
 
-quellas han consequenzas finanzialas per il patrun, per ils emploiads, per las persunas che retiran rentas u per la cassa da prevenziun.79
-Art. 32d
+<sup>2</sup> Ils reglaments da provediment pon fixar che las contribuziuns al provediment per la vegliadetgna èn constitutivas per la renta fin al 70. onn da vegliadetgna cumplenì.
 
-Cassas da prevenziun
+<sup>3</sup> Sche la persuna assicurada finescha la relaziun da lavur tranter il 60. ed il 70. onn da vegliadetgna u sch’ella reducescha il grad d’occupaziun, po ella pretender ch’i vegnia pajada la renta da vegliadetgna correspundenta u in renta da vegliadetgna parziala.
 
-1 Ils patruns constitueschan ensemen cun lur persunal e cun las persunas che retiran
+<sup>4</sup> La prestaziun da vegliadetgna tenor reglament dependa da las contribuziuns pajadas e dals retgavs da facultad. Las tariffas da conversiun vegnan fixadas tenor la matematica d’assicuranza. Il reglament da provediment regla la retratga da la prestaziun da vegliadetgna, e quai ubain en la furma d’ina cumpensaziun en chapital, ubain en la furma d’ina renta che cumenza suenter la fin da l’obligaziun da pajar contribuziuns tenor la LAVS.
 
-rentas mintgamai in’atgna cassa da prevenziun. Cun il consentiment dal Cussegl federal pon plirs patruns constituir ina cassa da prevenziun communabla. Il Cussegl
-federal po prescriver che plirs patruns stoppian fusiunar ad ina cassa da prevenziun
-communabla.80
-2 Las unitads administrativas da l’administraziun federala decentrala cun atgna per-
+###### Art. 32j Provediment per invaliditad e mort
 
-sunalitad giuridica e cun atgna contabilitad ch’èn suttamessas a questa lescha senza
-las divergenzas pervia d’ina lescha speziala e senza las cumpetenzas dal dretg da
-persunal d’in patrun tenor ils artitgels 3 alinea 2 e 37 alinea 3, constitueschan – cun
-il Cussegl federal sco patrun – ina cassa da prevenziun communabla (cassa da prevenziun da la Confederaziun), sche las prescripziuns da la lescha speziala na prevesan betg insatge auter. Cun il consentiment dal Cussegl federal pon er las unitads
-administrativas da l’administraziun federala decentrala tenor l’artitgel 32a alinea 2
-s’affiliar a la cassa da prevenziun da la Confederaziun.81 Mintga patrun che fa part
-da la cassa da prevenziun da la Confederaziun è ina part dal contract communabel
-d’affiliaziun.82
-2bis Sch’ina fusiun tenor l’alinea 1 u in’affiliaziun a la cassa da prevenziun da la Con-
+<sup>1</sup> L’obligaziun da pajar contribuziuns per las ristgas da mort e d’invaliditad cumenza il 1. da schaner da l’onn che suonda il 17. onn da vegliadetgna cumplenì.
 
-federaziun para inditgada per motivs d’assicuranza u da prevenziun, cunzunt pervia
-da la grondezza, pervia da la structura e pervia da las incumbensas d’in patrun, po il
-Cussegl federal ordinar la fusiun u acceptar ina dumonda d’affiliaziun.83
-3 Las cassas da prevenziun surpiglian lur agens custs. En cas da cassas da preven-
+<sup>2</sup> Las prestaziuns d’invaliditad vegnan pajadas, cur che la persuna assicurada survegn il dretg da talas tenor l’artitgel 23 LPP[^89] e cur ch’ella na survegn betg pli in salari da ses patrun, perquai che la relaziun da lavur finescha, respectivamain cur ch’ella na survegn betg pli las prestaziuns d’assicuranza che remplazzan il salari.[^90]
 
-ziun communablas maina PUBLICA ina contabilitad separada per patrun.
+<sup>2bis</sup> Sch’i n’è betg avant maun ina invaliditad tenor l’alinea 2 e sch’ina controlla medicala tras il servetsch medical cumpetent mussa ch’igl è mo avant maun ina invaliditad professiunala, po PUBLICA pajar prestaziuns d’invaliditad sin dumonda dal patrun, sche las mesiras d’integraziun n’han gì nagin success. Il patrun paja a PUBLICA il chapital da garanzia necessari.[^91]
 
-79
-80
-81
+<sup>3</sup> Las prestaziuns en cas d’invaliditad e da mort sa basan sin il dabun da vegliadetgna che po vegnir acquirì fin a la fin da l’obligaziun da pajar contribuziuns tenor la LAVS[^92]. Ils reglaments da provediment pon prevair in tschains da projecziun per eruir quest dabun.[^93]
 
-82
-83
+###### Art. 32k[^94] Rentas transitoricas
 
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà la terza frasa tras la cifra II 2 da l’agiunta da la LF dals 16 da zer. 2017 davart il
-fond da cumpensaziun, en vigur dapi il 1. da schan. 2018 (AS 2017 7563; BBl 2016 311).
-Integrà la segunda frasa tras la cifra II 2 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2018 (AS 2017 7563;
-BBl 2016 311).
-Oriundamain: 2. frasa.
-Integrà tras la cifra II 2 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2018 (AS 2017 7563; BBl 2016 311).
+<sup>1</sup> Las disposiziuns executivas pon prevair ina renta transitorica per ils cas ch’il pensiunament ha lieu avant la vegliadetgna da renta tenor l’artitgel 21 LAVS[^95]. La renta transitorica vegn da princip finanziada dals emploiads. En il cas singul pon ils patruns sa participar a la finanziaziun da maximalmain 50 pertschient da la renta transitorica.
 
-19
+<sup>2</sup> Per tschertas categorias da persunal u per motivs socials po la participaziun dal patrun a la finanziaziun da la renta transitorica importar dapli che 50 pertschient.
 
-172.220.1
-Art. 32e
+###### Art. 32l Adattaziun da las rentas a la chareschia pervia dals retgavs da facultad da PUBLICA
 
-Cussegl federal ed administriaziun federala
+<sup>1</sup> L’organ paritetic da la cassa da provediment fixescha l’adattaziun da las rentas a la chareschia tenor il retgav da la facultad che stat a disposiziun per quest intent. In’adattaziun da las rentas a la chareschia po avair lieu pir suenter ch’igl è vegnì constituì ina reserva da fluctuaziun d’almain 15 pertschient.
 
-Organ paritetic
+<sup>2</sup> En la cassa da provediment da la Confederaziun vala la decisiun da l’organ paritetic per tut ils patruns. Ella n’ha naginas consequenzas per ils anteriurs emploiads da la Confederaziun che retiran – il mument da l’adattaziun – lur renta d’ina autra instituziun da provediment che PUBLICA u d’ina autra cassa da provediment che tutga tar PUBLICA. La decisiun n’ha medemamain naginas consequenzas per las persunas pensiunadas, las qualas fan part d’in effectiv serrà (art. 23 al. 2 segunda frasa da la Lescha dals 20 da december 2006[^96] davart la PUBLICA), uschè ditg che questas persunas n’èn betg vegnidas transferidas – tenor l’artitgel 24 alinea 4 da la Lescha dals 20 da december 2006 davart PUBLICA – en la cassa da provediment da la Confederaziun.
 
-1 Mintga cassa da prevenziun cumpiglia in organ paritetic che sa cumpona da repre-
+###### Art. 32m[^97] Adattaziun extraordinaria da las rentas a la chareschia e supplements unics tras ils patruns
 
-schentants dal patrun e dals emploiads.
+<sup>1</sup> Sch’ils retgavs da facultad da la cassa da provediment na permettan betg in’adattaziun da las rentas a la chareschia u permettan mo in’adattaziun insuffizienta, pon ils patruns concluder in’adattaziun extraordinaria adequata da las rentas da lur anteriurs emploiads a la chareschia u il pajament d’in supplement unic. Per ils patruns che fan part da la cassa da provediment da la Confederaziun decida il Cussegl federal.
 
-2 Sche plirs patruns constitueschan ina cassa da prevenziun communabla, sa drizza
+<sup>2</sup>
 
-la represchentanza en l’organ paritetic dals patruns e dals emploiads tenor la part da
-mintga singul patrun vi da l’entir chapital da garanzia da la cassa da prevenziun.
+Il conclus dals patruns tenor l’alinea 1 n’ha naginas consequenzas per:
 
-3 Il Cussegl federal regla en in’ordinaziun l’elecziun dals organs paritetics da las sin-
+- a. ils anteriurs emploiads che retiran – il mument ch’ina mesira tenor l’alinea 1 entra en vigur – lur renta d’ina autra instituziun da provediment che PUBLICA u d’ina autra cassa da provediment che tutga tar PUBLICA ubain ch’èn assegnads – entaifer ina cassa da provediment cuminaivla tenor l’artitgel 32*d* alineas 1 e 2 – ad in auter patrun affilià a PUBLICA; e
+- b. las persunas che retiran ina renta e che fan part d’in effectiv serrà (art. 23 al. 2 segunda frasa da la Lescha federala dals 20 da december 2006[^98] davart la PUBLICA).
 
-gulas cassas da prevenziun. El po delegar questa cumpetenza als patruns che na fan
-betg part da la cassa da prevenziun da la Confederaziun.
-Art. 32f
+<sup>3</sup> Ils patruns indemniseschan a PUBLICA il chapital da garanzia ch’è necessari per finanziar las mesiras tenor l’alinea 1.
 
-Annullaziun da contracts d’affiliaziun, sortida d’unitads
-administrativas e midada da status
+# 5. chapitel Cooperaziun e partenadi social
 
-1 Sch’in patrun ubain ina unitad administrativa sorta da PUBLICA u d’ina cassa da
+###### Art. 33
 
-prevenziun ubain mida il status giuridic, vegnan transferidas las persunas assicuradas activas e las persunas pensiunadas ch’èn suttamessas a quest patrun ubain a
-questa unitad administrativa en il nov institut da prevenziun respectivamain en la
-nova cassa da prevenziun.
+<sup>1</sup> Ils patruns infurmeschan il persunal e sias organisaziuns a temp e cumplainamain davart tut las fatschentas da persunal impurtantas.
 
-2 Sche l’interess da la Confederaziun per l’extrada u per ina midada dal status pre-
+<sup>2</sup>
 
-tenda quai, pon las persunas pensiunadas restar tar PUBLICA respectivamain tar la
-cassa da prevenziun precedenta.
+Els consulteschan il persunal e sias organisaziuns surtut:
 
-3 Il patrun ch’è cumpetent – suenter l’extrada u suenter la midada dal status – per las
+- a. avant midadas intenziunadas da questa lescha;
+- b. avant la decretaziun da disposiziuns executivas tar questa lescha;
+- c. avant la creaziun u la midada da sistems per elavurar datas che pertutgan il persunal;
+- d. avant il transferiment da parts da l’administraziun u d’in manaschi u d’ina part d’in tal sin ina terza persuna;
+- e. en connex cun dumondas da la segirezza da lavur e dal provediment da sanadad tenor l’artitgel 6 alinea 3 da la Lescha da lavur dals 13 da mars 1964[^99].
 
-persunas assicuradas activas sto er surpigliar la finanziaziun da las obligaziuns dal
-patrun per las persunas pensiunadas ch’èn restadas tar PUBLICA respectivamain tar
-la cassa da prevenziun precedenta. El gulivescha l’eventuala perdita che na vegn
-betg garantida tras la facultad avant maun e che resulta cun laschar restar las persunas pensiunadas tar PUBLICA.
+<sup>3</sup> Els tractan cun las organisaziuns dal persunal.
 
-4 La Confederaziun po surpigliar la finanziaziun da questas obligaziuns, sch’il Cus-
+<sup>4</sup> Las disposiziuns executivas reglan la cooperaziun dal persunal e da sias organisaziuns. Ellas pon prevair organs da consultaziun, da mediaziun e da decisiun che pon sa cumponer en moda paritetica.
 
-segl federal è stà il patrun precedent e sch’ina lescha na prevesa betg insatge auter.
-Art. 32g
+# 6. chapitel Procedura
 
-Finanziaziun da la prevenziun
+###### Art. 34 Dispitas or da la relaziun da lavur
 
-1 Las contribuziuns dals patruns per la prevenziun per la vegliadetgna, per l’assicu-
+<sup>1</sup> Sch’i na dat nagin accord en cas da dispitas or da la relaziun da lavur, decretescha il patrun ina disposiziun.
 
-ranza da ristga e per la renta transitorica importan en tut almain 11 e maximalmain
-13,5 pertschient da la summa dal salari assicurabla. Lur import sa drizza tenor la
-structura da ristga e da vegliadetgna da las persunas assicuradas tar la cassa da prevenziun, tenor ils retgavs ch’èn da spetgar a lunga vista, tenor la midada dal tschains
-tecnic e tenor la situaziun economica dal patrun.
-2 Ils patruns fixeschan lur contribuziuns suenter avair tadlà l’organ paritetic da las
+<sup>1bis</sup> Decisiuns da transferiment u autras ordinaziuns da servetsch al persunal ch’è suttamess ad in’obligaziun da transferiment tenor l’artitgel 21 alinea 1 literas a e c<sup>bis</sup> n’èn betg contestablas.[^100]
 
-cassas da prevenziun.
+<sup>2</sup> La procedura d’emprima instanza sco er la procedura da recurs tenor l’artitgel 36 èn gratuitas, cun excepziun da cas da levsenn.[^101]
 
-3 Las contribuziuns da las lavurantas e dals lavurants vegnan graduadas tenor la ve-
+<sup>3</sup> Persunas che han candidà per in post e ch’èn vegnidas refusadas n’han betg il dretg ch’i vegnia decretada ina disposiziun contestabla.[^102]
 
-gliadetgna da las persunas assicuradas.
+###### Art. 34a[^103] Effect suspensiv
 
-20
+Ils recurs han mo in effect suspensiv, sche l’instanza da recurs ordinescha in tal d’uffizi u sin dumonda d’ina partida.
 
-Lescha davart il persunal da la Confederaziun
+###### Art. 34b[^104] Decisiun da recurs en cas da disditgas
 
-172.220.1
+<sup>1</sup>
 
-4 En il rom da l’artitgel 66 alinea 1 da la Lescha federala dals 25 da zercladur 198284
+Sche l’instanza da recurs approvescha il recurs cunter ina disposiziun davart la disditga da la relaziun da lavur tras il patrun e sch’ella na returna excepziunalmain betg il cas a l’instanza precedenta, sto ella:
 
-davart la prevenziun professiunala per vegls, survivents ed invaliditad (LPP) e da
-l’artitgel 331 alinea 3 DO85 pon ils reglaments da prevenziun prevair divergenzas da
-la finanziaziun paritetica da las prestaziuns da ristga e da las prestaziuns da vegliadetgna.86
-5 Sco salari assicurabel valan il salari suttamess a la AVS ed ils supplements tenor
+- a. conceder ina indemnisaziun al recurrent, sch’i mancan motivs objectivs suffizients per la disditga ordinaria u motivs relevants per la disditga immediata u sche prescripziuns da procedura èn vegnidas violadas;
+- b. ordinar ch’il salari vegnia pajà vinavant fin a la scadenza dal termin da disditga ordinari u dal contract da lavur da durada limitada, sch’i mancan motivs relevants per ina disditga immediata;
+- c. prolungar la relaziun da lavur fin a la scadenza dal termin da disditga ordinari, sche prescripziuns davart ils termins da disditga èn vegnids violadas.
 
-l’artitgel 15. Dal salari assicurabel na fan betg part l’indemnisaziun d’expensas e da
-remuneraziuns per prestaziuns sco lavur supplementara e sururas, il servetsch da
-pichet, la lavur da notg u la lavur da squadra.
-6 La determinaziun dal salari coordinà vegn fatga resguardond il grad d’occupaziun
+<sup>2</sup> L’indemnisaziun tenor l’alinea 1 litera a vegn fixada da l’instanza da recurs considerond tut las circumstanzas. Ella importa per regla almain sis pajas mensilas e maximalmain ina paja annuala.
 
-da l’emploià. L’import da coordinaziun po vegnir fixà sco procentuala dal salari
-suttamess a la AVS.
-7 Il gudogn assicurà correspunda al salari annual assicurabel, main l’import da coor-
+###### Art 34c[^105] Occupar vinavant l’emploià
 
-dinaziun.
-Art. 32h
+<sup>1</sup>
 
-Incassament da las contribuziuns dals patruns
+Il patrun porscha a l’emploià la lavur ch’el aveva u – sche quai n’è betg pussaivel – in’autra lavur pretendibla, sche l’instanza da recurs ha approvà il recurs cunter ina disposiziun davart la disditga da la relaziun da lavur per in dals suandants motivs:
 
-Ils patruns incassan las contribuziuns dals patruns debitadas a PUBLICA tar lur
-unitads administrativas, e quai sin la summa dals gudogns assicurads, en la furma
-d’ina contribuziun independenta da la vegliadetgna da l’emploià. Quai na vala betg
-per patruns tenor l’artitgel 32a alinea 2.
-Art. 32i
+- a. la disditga era vegnida pronunziada, perquai che l’emploià aveva fatg en buna fai ina denunzia tenor l’artitgel 22*a* alinea 1 u ina annunzia tenor l’artitgel 22*a* alinea 4 u perquai ch’el aveva dà perditga;
+- b. la disditga è abusiva tenor l’artitgel 336 DO[^106];
+- c. la disditga era vegnida pronunziada durant ina perioda numnada en l’artitgel 336*c* alinea 1 DO;
+- d. la disditga è discriminanta tenor l’artitgel 3 u 4 da la Lescha d’egualitad dals 24 da mars 1995[^107].
 
-Prevenziun per la vegliadetgna
+<sup>2</sup> Sch’il recurs vegn approvà e sche l’emploià dumonda quai, al conceda l’instanza da recurs ina indemnisaziun che importa per regla almain sis pajas mensilas e maximalmain ina paja annuala, empè d’ordinar la cuntinuaziun da l’engaschament tenor l’alinea 1.
 
-1 L’obligaziun da pajar contribuziuns a la prevenziun per la vegliadetgna en la prio-
+###### Art. 35[^108]
 
-ritad da contribuziuns cumenza il 1. da schaner da l’onn che suonda il 21. onn da vegliadetgna cumplenì e dura fin cur che l’obligaziun da pajar contribuziuns tenor la
-LAVS87 chala.
-2 Ils reglaments da prevenziun pon fixar che las contribuziuns a la prevenziun per la
+###### Art. 36[^109] Instanzas da recurs giudizialas
 
-vegliadetgna èn constitutivas per la renta fin al 70. onn da vegliadetgna cumplenì.
-3 Sche la persuna assicurada finescha la relaziun da lavur tranter il 60. ed il 70. onn
+<sup>1</sup> Cunter las disposiziuns dal patrun poi vegnir fatg recurs tar il Tribunal administrativ federal.[^110]
 
-da vegliadetgna u sch’ella reducescha il grad d’occupaziun, po ella pretender ch’i
-vegnia pajada la renta da vegliadetgna correspundenta u in renta da vegliadetgna
-parziala.
-4 La prestaziun da vegliadetgna tenor reglament dependa da las contribuziuns paja-
+<sup>2</sup> Recurs cunter disposiziuns che pertutgan ina relaziun da lavur tar il Tribunal federal giuditgescha ina cumissiun da recurs che consista da las presidentas u dals presidents da las dretgiras administrativas dals chantuns Vad, Lucerna e Tessin. En cas d’impediment vegnan applitgadas las reglas che valan per la dretgira administrativa, a la quala lavura la commembra u il commember pertutgà. La procedura sa drizza tenor la Lescha dals 17 da zercladur 2005<sup>[^111]</sup> davart il Tribunal administrativ federal. La cumissiun vegn presidiada da quella commembra u da quel commember, da la quala u dal qual la lingua da lavur è la lingua dal process.
 
-das e dals retgavs da facultad. Las tariffas da conversiun vegnan fixadas tenor la matematica d’assicuranza. Il reglament da prevenziun regla la retratga da la prestaziun
-da vegliadetgna, e quai ubain en la furma d’ina cumpensaziun en chapital, ubain en
-la furma d’ina renta che cumenza suenter la fin da l’obligaziun da pajar contribuziuns tenor la LAVS.
-84
-85
-86
-87
+<sup>3</sup> Recurs cunter disposiziuns che pertutgan ina relaziun da lavur tar il Tribunal penal federal giuditgescha il Tribunal administrativ federal.
 
-SR 831.40
-SR 220
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 831.10
+<sup>4</sup> Recurs cunter disposiziuns che pertutgan ina relaziun da lavur tar il Tribunal administrativ federal giuditgescha il Tribunal penal federal.
 
-21
+###### Art. 36a[^112] Dispitas davart las parts dal salari che dependan da la prestaziun
 
-172.220.1
-Art. 32j
+En dispitas davart las parts dal salari che dependan da la prestaziun vegn admess in recurs tar ina instanza giudiziala (art. 36) mo, sch’el pertutga l’egualitad da las schlattainas.
 
-Cussegl federal ed administriaziun federala
+# 7. chapitel Disposiziuns executivas
 
-Prevenziun per invaliditad e mort
+###### Art. 37 Disposiziuns executivas
 
-1 L’obligaziun da pajar contribuziuns per las ristgas da mort e d’invaliditad cumenza
+<sup>1</sup> Il Cussegl federal decretescha las disposiziuns executivas. El prenda resguard che quellas na restrenschan betg ils patruns en lur autonomia necessaria per ademplir lur pensums.
 
-il 1. da schaner da l’onn che suonda il 17. onn da vegliadetgna cumplenì.
+<sup>2</sup> Las disposiziuns executivas tenor l’alinea 1 valan er per il persunal dals Servetschs dal parlament e dal Tribunal federal, per quant che l’Assamblea federala u il Tribunal federal na decreteschan betg disposiziuns cumplettantas u divergentas per lur persunal.
 
-2 Las prestaziuns d’invaliditad vegnan pajadas, cur che la persuna assicurada sur-
+<sup>3</sup> Ils auters patruns decreteschan las disposiziuns executivas, nun che questa lescha attribueschia questa cumpetenza unicamain al Cussegl federal.[^113]
 
-vegn il dretg da talas tenor l’artitgel 23 LPP88 e cur ch’ella na survegn betg pli in
-salari da ses patrun, perquai che la relaziun da lavur finescha, respectivamain cur
-ch’ella na survegn betg pli las prestaziuns d’assicuranza che remplazzan il salari.89
-2bis Sch’i n’è betg avant maun ina invaliditad tenor l’alinea 2 e sch’ina controlla
+<sup>3bis</sup> Las unitads administrativas, a las qualas il Cussegl federal ha concedì cumpetenzas da patrun tenor l’artitgel 3 alinea 2, decreteschan las disposiziuns executivas cun resalva da l’approvaziun tras il Cussegl federal.[^114]
 
-medicala tras il servetsch medical cumpetent mussa ch’igl è mo avant maun ina
-invaliditad professiunala, po PUBLICA pajar prestaziuns d’invaliditad sin dumonda
-dal patrun, sche las mesiras d’integraziun n’han gì nagin success. Il patrun paja a
-PUBLICA il chapital da garanzia necessari.90
-3 Las prestaziuns en cas d’invaliditad e da mort sa basan sin il dabun da vegliadetgna
-che po vegnir acquirì fin a la fin da l’obligaziun da pajar contribuziuns tenor la
-LAVS91. Ils reglaments da prevenziun pon prevair in tschains da projecziun per eruir
-quest dabun.92
+<sup>4</sup>
 
-Art. 32k93
+Uschenavant ch’il DO[^115] vala confurm al senn tenor l’artitgel 6 alinea 2, pon ils patruns divergiar en lur disposiziuns executivas:
 
-Rentas transitoricas
+- a. da las disposiziuns betg obligatoricas dal DO;
+- b. da las disposiziuns obligatoricas dal DO mo a favur dal persunal.[^116]
 
-1 Las disposiziuns executivas pon prevair ina renta transitorica per ils cas ch’il pen-
+###### Art. 38 Contract da lavur collectiv
 
-siunament ha lieu avant la vegliadetgna da renta tenor l’artitgel 21 LAVS94. La renta
-transitorica vegn da princip finanziada dals emploiads. En il cas singul pon ils patruns
-sa participar a la finanziaziun da maximalmain 50 pertschient da la renta transitorica.
-2 Per tschertas categorias da persunal u per motivs socials po la participaziun dal
+<sup>1</sup> Las Viafiers federalas svizras sco er ils ulteriurs patruns autorisads dal Cussegl federal concludan per lur sectur contracts da lavur collectivs (CLC) cun lur federaziuns da persunal.[^117]
 
-patrun a la finanziaziun da la renta transitorica importar dapli che 50 pertschient.
-Art. 32l
+<sup>2</sup> Il CLC vala da princip per tut il persunal dal patrun respectiv.
 
-Adattaziun da las rentas a la chareschia pervia dals retgavs da
-facultad da PUBLICA
+<sup>3</sup> Il CLC prevesa ina dretgira da cumpromiss. Questa decida en cas che las parts contractantas na van betg d’accord davart la dimensiun d’ina cumpensaziun da chareschia e davart la reglamentaziun tenor il contract da lavur collectiv dal plan social. Las parts contractantas pon transferir a la dretgira da cumpromiss las cumpetenzas da decider en ulteriurs cas da discordia.
 
-1 L’organ paritetic da la cassa da prevenziun fixescha l’adattaziun da las rentas a la
+<sup>4</sup>
 
-chareschia tenor il retgav da la facultad che stat a disposiziun per quest intent.
-In’adattaziun da las rentas a la chareschia po avair lieu pir suenter ch’igl è vegnì
-constituì ina reserva da fluctuaziun d’almain 15 pertschient.
+Las parts contractantas pon prevair tranter auter en il CLC:
 
-88
-89
-90
-91
-92
-93
-94
+- a organs che decidan en il lieu dals organs ordinaris dal stadi davart dispitas tranter las parts dal CLC; sch’il CLC na prevesa betg da surdar ad in organ contractual da reglar las dispitas, decida il Tribunal administrativ federal definitivamain davart dispitas tranter las partidas dal CLC;[^118]
+- b. l’incassament da contribuziuns per l’execuziun dal CLC.
 
-22
+<sup>5</sup> Sch’i na dat nagin CLC tranter ils partenaris socials, convocheschan els ina cumissiun da mediaziun concernent las dumondas dispitaivlas. Questa suttametta propostas da soluziuns.
 
-SR 831.40
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 831.10
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Versiun tenor la cifra I 2 da la LF dals 17 da mars 2017 davart il program da stabilisaziun
-2017–2019, en vigur dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
-SR 831.10
+# 8. chapitel Disposiziuns finalas
 
-Lescha davart il persunal da la Confederaziun
+###### Art. 39 Abrogaziun dal dretg vertent
 
-172.220.1
+<sup>1</sup> La Lescha dals 30 da zercladur 1927[^119] davart ils funcziunaris vegn abrogada.
 
-2 En la cassa da prevenziun da la Confederaziun vala la decisiun da l’organ paritetic
-per tut ils patruns. Ella n’ha naginas consequenzas per ils anteriurs emploiads da la
-Confederaziun che retiran – il mument da l’adattaziun – lur renta d’ina autra instituziun da prevenziun che PUBLICA u d’ina autra cassa da prevenziun che tutga tar
-PUBLICA. La decisiun n’ha medemamain naginas consequenzas per las persunas
-pensiunadas, las qualas fan part d’in effectiv serrà (art. 23 al. 2 segunda frasa da la
-Lescha dals 20 da december 200695 davart la PUBLICA), uschè ditg che questas
-persunas n’èn betg vegnidas transferidas – tenor l’artitgel 24 alinea 4 da la Lescha
-dals 20 da december 2006 davart PUBLICA – en la cassa da prevenziun da la Confederaziun.
+<sup>2</sup> L’artitgel 48 alineas 1 fin 5<sup>ter</sup> da la Lescha dals 30 da zercladur 1927 davart ils funcziunaris resta vinavant en vigur.
 
-Art. 32m96
+<sup>3</sup> Il Cussegl federal po prevair che ulteriuras disposiziuns da la Lescha dals 30 da zercladur 1927 da funcziunaris restan anc en vigur per in temp limità.
 
-Adattaziun extraordinaria da las rentas a la chareschia e supplements
-unics tras ils patruns
+###### Art. 40 Midadas dal dretg vertent
 
-1 Sch’ils retgavs da facultad da la cassa da prevenziun na permettan betg in’adatta-
+...[^120]
 
-ziun da las rentas a la chareschia u permettan mo in’adattaziun insuffizienta, pon ils
-patruns concluder in’adattaziun extraordinaria adequata da las rentas da lur anteriurs
-emploiads a la chareschia u il pajament d’in supplement unic. Per ils patruns che fan
-part da la cassa da prevenziun da la Confederaziun decida il Cussegl federal.
-2 Il conclus dals patruns tenor l’alinea 1 n’ha naginas consequenzas per:
+###### Art. 41 Disposiziuns transitoricas
 
-a.
+<sup>1</sup>
 
-ils anteriurs emploiads che retiran – il mument ch’ina mesira tenor l’alinea 1
-entra en vigur – lur renta d’ina autra instituziun da prevenziun che PUBLICA u d’ina autra cassa da prevenziun che tutga tar PUBLICA ubain ch’èn
-assegnads – entaifer ina cassa da prevenziun cuminaivla tenor l’artitgel 32d
-alineas 1 e 2 – ad in auter patrun affilià a PUBLICA; e
+Fin a l’entrada en vigur da las disposiziuns executivas necessarias per l’execuziun da questa lescha tenor l’artitgel 37 u dal CLC tenor l’artitgel 38 sa drizza la relaziun da lavur:
 
-b.
+- a. tar ils departaments, tar la Chanzlia federala, tar las cumissiuns federalas da cumpromiss e da recurs, tar il Tribunal federal sco er tar ils Servetschs dal parlament tenor l’Ordinaziun dals 10 da november 1959[^121] davart ils emploiads;
+- b. tar las Viafiers federalas svizras tenor l’Urden d’emploiads da las VFF dals 2 da fanadur 1993[^122];
+- c. tar la Posta svizra tenor l’Urden dals emploiads da la Posta[^123].
 
-las persunas che retiran ina renta e che fan part d’in effectiv serrà (art. 23
-al. 2 segunda frasa da la Lescha federala dals 20 da december 200697 davart
-la PUBLICA).
+<sup>2</sup> Il Cussegl federal po declerar per applitgabels per in temp limità ulteriurs decrets executivs che sa basan sin la Lescha dals 30 da zercladur 1927[^124] davart ils funcziunaris.
 
-3 Ils patruns indemniseschan a PUBLICA il chapital da garanzia ch’è necessari per
+<sup>3</sup> Sch’ins ha decretà ina disposiziun en connex cun ina dispita davart pretensiuns or da la relaziun da lavur avant l’entrada en vigur da questa lescha, sa drizza la procedura da recurs tenor il dretg vegl.
 
-finanziar las mesiras tenor l’alinea 1.
+<sup>4</sup> Relaziuns da lavur ch’existan gia avant l’entrada en vigur da questa lescha tenor la Lescha dals 30 da zercladur 1927 davart ils funcziunaris, valan automaticamain tenor il dretg nov, sch’ellas n’èn betg vegnids schliads tras disditga ordinaria u nunelecziun tenor il dretg vegl.
 
-5. chapitel
+###### Art. 41a[^125] Disposiziuns transitoricas da la midada dals 20 da december 2006
 
-Cooperaziun e partenadi social
+<sup>1</sup> Las preparativas per midar a la prioritad da contribuziuns sa drizzan tenor l’artitgel 26 da la Lescha dals 20 da december 2006[^126] davart la PUBLICA. L’organ paritetic propona a temp al DFF, per mauns dal Cussegl federal, da laschar entrar en vigur las mesiras necessarias per ch’il contract d’affiliaziun inclusiv ils reglaments da provediment valian il mument da l’entrada en vigur da questa lescha.
 
-Art. 33
-1 Ils patruns infurmeschan il persunal e sias organisaziuns a temp e cumplainamain
+<sup>2</sup>
 
-davart tut las fatschentas da persunal impurtantas.
+Uschè ditg che la vegliadetgna da la AVS è pli bassa per las dunnas che per ils umens, prevesan ils reglaments da provediment:
 
-2 Els consulteschan il persunal e sias organisaziuns surtut:
+- a. d’applitgar la medema tariffa da conversiun per las dunnas che van en pensiun tranter il 64. ed il 65. onn da vegliadetgna sco per las persunas che van en pensiun a la vegliadetgna da 65 onns;
+- b. da calcular il dabun da vegliadetgna per ils umens e per las dunnas fin al 65. onn da vegliadetgna cumplenì per eruir las prestaziuns en cas d’invaliditad e da mort.
 
-95
-96
-97
+<sup>3</sup> ...[^127]
 
-SR 172.222.1
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 172.222.1
+###### Art. 42 Vigur
 
-23
+<sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
-172.220.1
+<sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur; el po metter en vigur la lescha en moda graduada temporalmain e tenor categorias da persunal.
 
-Cussegl federal ed administriaziun federala
+Entrada en vigur:<br>per las Viafiers federalas: 1. da schaner 2001[^128]<br>per l’administraziun federala, las unitads decentralisadas da l’administraziun, il Tribunal federal, ils Servetschs dal parlament[^129] e la Posta svizra[^130]: 1. da schaner 2002
 
-a.
-
-avant midadas intenziunadas da questa lescha;
-
-b.
-
-avant la decretaziun da disposiziuns executivas tar questa lescha;
-
-c.
-
-avant la creaziun u la midada da sistems per elavurar datas che pertutgan il
-persunal;
-
-d.
-
-avant il transferiment da parts da l’administraziun u d’in manaschi u d’ina
-part d’in tal sin ina terza persuna;
-
-e.
-
-en connex cun dumondas da la segirezza da lavur e da la prevenziun da sanadad tenor l’artitgel 6 alinea 3 da la Lescha da lavur dals 13 da mars 196498.
-
-3 Els tractan cun las organisaziuns dal persunal.
-4 Las disposiziuns executivas reglan la cooperaziun dal persunal e da sias organisa-
-
-ziuns. Ellas pon prevair organs da consultaziun, da mediaziun e da decisiun che pon
-sa cumponer en moda paritetica.
-
-6. chapitel
-
-Procedura
-
-Art. 34
-
-Dispitas or da la relaziun da lavur
-
-1 Sch’i na dat nagin accord en cas da dispitas or da la relaziun da lavur, decretescha
-
-il patrun ina disposiziun.
-
-1bis Decisiuns da transferiment u autras ordinaziuns da servetsch al persunal ch’è
-
-suttamess ad in’obligaziun da transferiment tenor l’artitgel 21 alinea 1 literas a e cbis
-n’èn betg contestablas.99
-
-2 La procedura d’emprima instanza sco er la procedura da recurs tenor l’artitgel 36
-
-èn gratuitas, cun excepziun da cas da levsenn.100
-3 Persunas che han candidà per in post e ch’èn vegnidas refusadas n’han betg il dretg
-
-ch’i vegnia decretada ina disposiziun contestabla.101
-Art. 34a102
-
-Effect suspensiv
-
-Ils recurs han mo in effect suspensiv, sche l’instanza da recurs ordinescha in tal
-d’uffizi u sin dumonda d’ina partida.
-
-98
-99
-
-SR 822.11
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-100 Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-101 Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-102 Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-
-24
-
-Lescha davart il persunal da la Confederaziun
-
-Art. 34b103
-
-172.220.1
-
-Decisiun da recurs en cas da desditgas
-
-1 Sche l’instanza da recurs approvescha il recurs cunter ina disposiziun davart la
-
-desditga da la relaziun da lavur tras il patrun e sch’ella na returna excepziunalmain
-betg il cas a l’instanza precedenta, sto ella:
-a.
-
-conceder ina indemnisaziun al recurrent, sch’i mancan motivs objectivs
-suffizients per la desditga ordinaria u motivs relevants per la desditga immediata u sche prescripziuns da procedura èn vegnidas violadas;
-
-b.
-
-ordinar ch’il salari vegnia pajà vinavant fin a la scadenza dal termin da
-desditga ordinari u dal contract da lavur da durada limitada, sch’i mancan
-motivs relevants per ina desditga immediata;
-
-c.
-
-prolungar la relaziun da lavur fin a la scadenza dal termin da desditga ordinari, sche prescripziuns davart ils termins da desditga èn vegnids violadas.
-
-2 L’indemnisaziun tenor l’alinea 1 litera a vegn fixada da l’instanza da recurs consi-
-
-derond tut las circumstanzas. Ella importa per regla almain sis pajas mensilas e maximalmain ina paja annuala.
-Art 34c104
-
-Occupar vinavant l’emploià
-
-1 Il patrun porscha a l’emploià la lavur ch’el aveva u – sche quai n’è betg pussaivel –
-
-in’autra lavur pretendibla, sche l’instanza da recurs ha approvà il recurs cunter ina
-disposiziun davart la desditga da la relaziun da lavur per in dals suandants motivs:
-a.
-
-la desditga era vegnida pronunziada, perquai che l’emploià aveva fatg en
-buna fai ina denunzia tenor l’artitgel 22a alinea 1 u ina annunzia tenor l’artitgel 22a alinea 4 u perquai ch’el aveva dà perditga;
-
-b.
-
-la desditga è abusiva tenor l’artitgel 336 DO105;
-
-c.
-
-la desditga era vegnida pronunziada durant ina perioda numnada en l’artitgel
-336c alinea 1 DO;
-
-d.
-
-la desditga è discriminanta tenor l’artitgel 3 u 4 da la Lescha d’egualitad dals
-24 da mars 1995106.
-
-2 Sch’il recurs vegn approvà e sche l’emploià dumonda quai, al conceda l’instanza
-
-da recurs ina indemnisaziun che importa per regla almain sis pajas mensilas e maximalmain ina paja annuala, empè d’ordinar la cuntinuaziun da l’engaschament tenor
-l’alinea 1.
-Art. 35107
-103
-104
-105
-106
-107
-
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 220
-SR 151.1
-Abolì tras la cifra I da la LF dals 14 da dec. 2012, cun effect dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-
-25
-
-172.220.1
-Art. 36108
-
-Cussegl federal ed administriaziun federala
-
-Instanzas da recurs giudizialas
-
-1 Cunter las disposiziuns dal patrun poi vegnir fatg recurs tar il Tribunal administra-
-
-tiv federal.109
-
-2 Recurs cunter disposiziuns che pertutgan ina relaziun da lavur tar il Tribunal fede-
-
-ral giuditgescha ina cumissiun da recurs che consista da las presidentas u dals presidents da las dretgiras administrativas dals chantuns Vad, Lucerna e Tessin. En cas
-d’impediment vegnan applitgadas las reglas che valan per la dretgira administrativa,
-a la quala lavura la commembra u il commember pertutgà. La procedura sa drizza
-tenor la Lescha dals 17 da zercladur 2005110 davart il Tribunal administrativ federal.
-La cumissiun vegn presidiada da quella commembra u da quel commember, da la
-quala u dal qual la lingua da lavur è la lingua dal process.
-3 Recurs cunter disposiziuns che pertutgan ina relaziun da lavur tar il Tribunal penal
-
-federal giuditgescha il Tribunal administrativ federal.
-
-4 Recurs cunter disposiziuns che pertutgan ina relaziun da lavur tar il Tribunal admi-
-
-nistrativ federal giuditgescha il Tribunal penal federal.
-Art. 36a111
-
-Dispitas davart las parts dal salari che dependan da la prestaziun
-
-En dispitas davart las parts dal salari che dependan da la prestaziun vegn admess in
-recurs tar ina instanza giudiziala (art. 36) mo, sch’el pertutga l’egualitad da las
-schlattainas.
-
-7. chapitel
-
-Disposiziuns executivas
-
-Art. 37
-
-Disposiziuns executivas
-
-1 Il Cussegl federal decretescha las disposiziuns executivas. El prenda resguard che
-
-quellas na restrenschan betg ils patruns en lur autonomia necessaria per ademplir lur
-pensums.
-
-2 Las disposiziuns executivas tenor l’alinea 1 valan er per il persunal dals Servetschs
-
-dal parlament e dal Tribunal federal, per quant che l’Assamblea federala u il Tribunal federal na decreteschan betg disposiziuns cumplettantas u divergentas per lur
-persunal.
-
-3 Ils auters patruns decreteschan las disposiziuns executivas, nun che questa lescha
-attribueschia questa cumpetenza unicamain al Cussegl federal.112
-
-108
-109
-110
-111
-112
-
-26
-
-Versiun tenor la cifra 12 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 173.32
-Integrà tenor la cifra 12 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-
-Lescha davart il persunal da la Confederaziun
-
-172.220.1
-
-3bis Las unitads administrativas, a las qualas il Cussegl federal ha concedì cumpe-
-
-tenzas da patrun tenor l’artitgel 3 alinea 2, decreteschan las disposiziuns executivas
-cun resalva da l’approvaziun tras il Cussegl federal.113
-4 Uschenavant ch’il DO114 vala confurm al senn tenor l’artitgel 6 alinea 2, pon ils
-
-patruns divergiar en lur disposiziuns executivas:
-a.
-
-da las disposiziuns betg obligatoricas dal DO;
-
-b.
-
-da las disposiziuns obligatoricas dal DO mo a favur dal persunal.115
-
-Art. 38
-
-Contract da lavur collectiv
-
-1 Las Viafiers federalas svizras sco er ils ulteriurs patruns autorisads dal Cussegl
-
-federal concludan per lur sectur contracts da lavur collectivs (CLC) cun lur
-federaziuns da persunal.116
-
-2 Il CLC vala da princip per tut il persunal dal patrun respectiv.
-3 Il CLC prevesa ina dretgira da cumpromiss. Questa decida en cas che las parts con-
-
-tractantas na van betg d’accord davart la dimensiun d’ina cumpensaziun da chareschia e davart la reglamentaziun tenor il contract da lavur collectiv dal plan social.
-Las parts contractantas pon transferir a la dretgira da cumpromiss las cumpetenzas
-da decider en ulteriurs cas da discordia.
-
-4 Las parts contractantas pon prevair tranter auter en il CLC:
-
-a
-
-organs che decidan en il lieu dals organs ordinaris dal stadi davart dispitas
-tranter las parts dal CLC; sch’il CLC na prevesa betg da surdar ad in organ
-contractual da reglar las dispitas, decida il Tribunal administrativ federal definitivamain davart dispitas tranter las partidas dal CLC;117
-
-b.
-
-l’incassament da contribuziuns per l’execuziun dal CLC.
-
-5 Sch’i na dat nagin CLC tranter ils partenaris socials, convocheschan els ina cumis-
-
-siun da mediaziun concernent las dumondas dispitaivlas. Questa suttametta propostas da soluziuns.
-
-113
-114
-115
-116
-117
-
-Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 220
-Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013
-(AS 2013 1493; BBl 2011 6703).
-Versiun tenor la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2010 davart l’organisaziun
-da la Posta, en vigur dapi il 1. d’oct. 2012 (AS 2012 5043; BBl 2009 5265).
-Versiun da la segunda part da la frasa tenor la cifra 12 da l’agiunta da la LF dals
-17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197;
-BBl 2001 4202).
-
-27
-
-172.220.1
-
-Cussegl federal ed administriaziun federala
-
-8. chapitel
-
-Disposiziuns finalas
-
-Art. 39
-
-Abrogaziun dal dretg vertent
-
-1 La Lescha dals 30 da zercladur 1927118 davart ils funcziunaris vegn abrogada.
-2 L’artitgel 48 alineas 1 fin 5ter da la Lescha dals 30 da zercladur 1927 davart ils
-funcziunaris resta vinavant en vigur.
-3 Il Cussegl federal po prevair che ulteriuras disposiziuns da la Lescha dals 30 da
-
-zercladur 1927 da funcziunaris restan anc en vigur per in temp limità.
-Art. 40
-
-Midadas dal dretg vertent
-
-…119
-Art. 41
-
-Disposiziuns transitoricas
-
-1 Fin a l’entrada en vigur da las disposiziuns executivas necessarias per l’execuziun
-
-da questa lescha tenor l’artitgel 37 u dal CLC tenor l’artitgel 38 sa drizza la relaziun
-da lavur:
-a.
-
-tar ils departaments, tar la Chanzlia federala, tar las cumissiuns federalas da
-cumpromiss e da recurs, tar il Tribunal federal sco er tar ils Servetschs dal
-parlament tenor l’Ordinaziun dals 10 da november 1959120 davart ils emploiads;
-
-b.
-
-tar las Viafiers federalas svizras tenor l’Urden d’emploiads da las VFF dals
-2 da fanadur 1993121;
-
-c.
-
-tar la Posta svizra tenor l’Urden dals emploiads da la Posta122.
-
-2 Il Cussegl federal po declerar per applitgabels per in temp limità ulteriurs decrets
-
-executivs che sa basan sin la Lescha dals 30 da zercladur 1927123 davart ils funcziunaris.
-
-3 Sch’ins ha decretà ina disposiziun en connex cun ina dispita davart pretensiuns or
-
-da la relaziun da lavur avant l’entrada en vigur da questa lescha, sa drizza la procedura da recurs tenor il dretg vegl.
-
-118
-119
-120
-
-121
-122
-123
-
-28
-
-[BS 1 489; AS 1958 1413 art. 27 lit. c, 1997 2465 agiunta cifra 4, 2000 411 cifra II 1853,
-2001 2197 art. 2 3292 art. 2. AS 2008 3437 cifra I 1]
-Las midadas pon vegnir consultadas en il AS 2001 894.
-[AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157,
-1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
-1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
-1992 6, 1993 820 agiunta cifra 2 1565 art. 13 al. 3 2819 2936, 1994 6 279 366, 1995 9
-3867 agiunta cifra 10 5099, 1997 237 305 804, 1998 732, 2000 457 agiunta 2958.
-AS 2001 2197 agiunta cifra I 4]
-[AS 1993 2915. AS 2003 4209]
-[AS 1996 2127. AS 2007 4477 cifra III 6-22]
-[BS 1 489; AS 1958 1413 art. 27 lit. c, 1997 2465 agiunta cifra 4, 2000 411 cifra II 1853,
-2001 2197 art. 2 3292 art. 2. AS 2008 3437 cifra I 1]
-
-Lescha davart il persunal da la Confederaziun
-
-172.220.1
-
-4 Relaziuns da lavur ch’existan gia avant l’entrada en vigur da questa lescha tenor la
-
-Lescha dals 30 da zercladur 1927 davart ils funcziunaris, valan automaticamain
-tenor il dretg nov, sch’ellas n’èn betg vegnids schliads tras desditga ordinaria u nunelecziun tenor il dretg vegl.
-Art. 41a124
-
-Disposiziuns transitoricas da la midada dals 20 da december 2006
-
-1 Las preparativas per midar a la prioritad da contribuziuns sa drizzan tenor l’artitgel
-
-26 da la Lescha dals 20 da december 2006125 davart la PUBLICA. L’organ paritetic
-propona a temp al DFF, per mauns dal Cussegl federal, da laschar entrar en vigur las
-mesiras necessarias per ch’il contract d’affiliaziun inclusiv ils reglaments da prevenziun valian il mument da l’entrada en vigur da questa lescha.
-2 Uschè ditg che la vegliadetgna da la AVS è pli bassa per las dunnas che per ils
-umens, prevesan ils reglaments da prevenziun:
-
-a.
-
-d’applitgar la medema tariffa da conversiun per las dunnas che van en pensiun tranter il 64. ed il 65. onn da vegliadetgna sco per las persunas che van
-en pensiun a la vegliadetgna da 65 onns;
-
-b.
-
-da calcular il dabun da vegliadetgna per ils umens e per las dunnas fin al 65.
-onn da vegliadetgna cumplenì per eruir las prestaziuns en cas d’invaliditad e
-da mort.
-
-3 …126
-
-Art. 42
-
-Vigur
-
-1 Questa lescha è suttamessa al referendum facultativ.
-2 Il Cussegl federal fixescha l’entrada en vigur; el po metter en vigur la lescha en
-
-moda graduada temporalmain e tenor categorias da persunal.
-
-Entrada en vigur:
-per las Viafiers federalas: 1. da schaner 2001127
-per l’administraziun federala, las unitads decentralisadas da l’administraziun, il Tribunal
-federal, ils Servetschs dal parlament128 e la Posta svizra129: 1. da schaner 2002
-
-124
-
-125
-126
-127
-128
-129
-
-Integrà tras l’agiunta da la LF dals 20 da dec. 2006 davart la PUBLICA, en vigur dapi
-il 1. da matg 2007 per l’al. 1 e dapi il 1. da fan. 2008 per las ulteriuras disposiziuns
-(AS 2007 2239 2008 577; BBl 2005 5829).
-SR 172.222.1
-Abolì tras la cifra I 2 da la LF dals 17 da mars 2017 davart il program da stabilisaziun
-2017–2019, cun effect dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
-Art. 1 al. 1 da l’O dals 20 da dec. 2000 (AS 2001 917).
-Art. 1 al. 1 da l’O dals 3 da fan. 2001 (AS 2001 2197).
-Art. 1 al. 1 da l’O dals 21 da nov. 2001 (AS 2001 3292).
-
-29
-
-172.220.1
-
-30
-
-Cussegl federal ed administriaziun federala
+[^1]: SR 101
+[^2]: BBl 1999 1597
+[^3]: SR 172.010
+[^4]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^5]: SR 171.10
+[^6]: Abolì tras la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2010 davart l’organisaziun da la Posta, cun effect dapi il 1. d’oct. 2012 (AS 2012 5043; BBl 2009 5265).
+[^7]: SR 742.31
+[^8]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^9]: SR 173.32
+[^10]: SR 173.71
+[^11]: SR 173.41
+[^12]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^13]: SR 173.110
+[^14]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^15]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^16]: Integrà tras la cifra 3 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^17]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^18]: SR 412.10
+[^19]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^20]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^21]: Abolì tras la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2010 davart l’organisaziun da la Posta, cun effect dapi il 1. d’oct. 2012 (AS 2012 5043; BBl 2009 5265).
+[^22]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^23]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^24]: Versiun tenor la cifra 12 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^25]: Integrà tras la cifra 5 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TPF (AS 2003 2133; BBl 2001 4202). Versiun tenor la cifra 1 da l’agiunta da la LF dals 20 da mars 2009 davart il TFP, en vigur dapi il 1. da mars 2010 (AS 2010 513; BBl 2008 455).
+[^26]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
+[^27]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^28]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^29]: Abolì tras la cifra I da la LF dals 14 da dec. 2012, cun effect dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^30]: SR 220
+[^31]: La rectificaziun da la Cumissiun da redacziun da l’AF dals 18 da mars 2015, publitgada ils 9 d’avr. 2015, concerna mo la lingua taliana (AS 2015 1021).
+[^32]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^33]: Integrà tras la cifra I 2 da la LF dals 20 da zer. 2003 davart la salarisaziun ed ulteriuras cundiziuns contractualas dal cader superiur e da las commembras e dals commembers dals organs directivs d’interpresas e da stabiliments da la Confederaziun, en vigur dapi il 1. da favr. 2004 (AS 2004 297; BBl 2002 7496 7514).
+[^34]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2010 davart l’organisaziun da la Posta, en vigur dapi il 1. d’oct. 2012 (AS 2012 5043; BBl 2009 5265).
+[^35]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^36]: SR 220
+[^37]: Versiun tenor la cifra II da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da schan. 2007 (AS 2006 2629; BBl 2004 4471).
+[^38]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^39]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^40]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^41]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^42]: SR 831.10
+[^43]: Abolì tras la cifra I da la LF dals 14 da dec. 2012, cun effect dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^44]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^45]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^46]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^47]: SR 220
+[^48]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^49]: Integrà tras la cifra I 2 da la LF dals 20 da zer. 2003 davart la salarisaziun ed ulteriuras cundiziuns contractualas dal cader superiur e da las commembras e dals commembers dals organs directivs d’interpresas e da stabiliments da la Confederaziun, en vigur dapi il 1. da favr. 2004 (AS 2004 297; BBl 2002 7496 7514).
+[^50]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^51]: SR 822.11
+[^52]: SR 822.21
+[^53]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^54]: SR 220
+[^55]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^56]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^57]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^58]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^59]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads da persecuziun penala, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^60]: SR 312.0
+[^61]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^62]: Abolì tras la cifra I da la LF dals 14 da dec. 2012, cun effect dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^63]: Integrà tenor la cifra I 1 da la LF dals 17 da zer. 2011, en vigur dapi il 1. da schan. 2012 (AS 2011 5583; BBl 2010 7059).
+[^64]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2018 (AS 2017 7563; BBl 2016 311).
+[^65]: Integrà tras la cifra I 1 da la LF dals 17 da zer. 2011 (AS 2011 5583; BBl 2010 7059). Abolì tras la cifra II 2 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, cun effect dapi il 1. da schan. 2018 (AS 2017 7563; BBl 2016 311).
+[^66]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^67]: SR 172.222.023
+[^68]: Integrà tras la cifra I da la LF dals 14 da dec. 2012 (AS 2013 1493; BBl 2011 6703). Abolì tras la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (optimaziun dal nov model da contabilitad), cun effect dapi il 1. da schan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^69]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^70]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^71]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^72]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^73]: Versiun tenor la cifra 6 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^74]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 24 da mars 2006 davart ils supplements da famiglia, en vigur dapi il 1. da schan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
+[^75]: Integrà tras l’agiunta da la LF dals 20 da dec. 2006 davart la PUBLICA, en vigur dapi il 1. da matg 2007 per l’art. 32e al. 3 e dapi il 1. da fan. 2008 per las ulteriuras disposiziuns (AS 2007 2239, 2008 577; BBl 2005 5829).
+[^76]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^77]: SR 172.222.1
+[^78]: SR 172.222.1
+[^79]: Versiun da l’ultima frasa tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^80]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^81]: Integrà la terza frasa tras la cifra II 2 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2018 (AS 2017 7563; BBl 2016 311).
+[^82]: Integrà la segunda frasa tras la cifra II 2 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2018 (AS 2017 7563; BBl 2016 311).
+[^83]: Oriundamain: 2. frasa.
+[^84]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2018 (AS 2017 7563; BBl 2016 311).
+[^85]: SR 831.40
+[^86]: SR 220
+[^87]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^88]: SR 831.10
+[^89]: SR 831.40
+[^90]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^91]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^92]: SR 831.10
+[^93]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^94]: Versiun tenor la cifra I 2 da la LF dals 17 da mars 2017 davart il program da stabilisaziun 2017–2019, en vigur dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^95]: SR 831.10
+[^96]: SR 172.222.1
+[^97]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^98]: SR 172.222.1
+[^99]: SR 822.11
+[^100]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^101]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^102]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^103]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^104]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^105]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^106]: SR 220
+[^107]: SR 151.1
+[^108]: Abolì tras la cifra I da la LF dals 14 da dec. 2012, cun effect dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^109]: Versiun tenor la cifra 12 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^110]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^111]: SR 173.32
+[^112]: Integrà tenor la cifra 12 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^113]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^114]: Integrà tras la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^115]: SR 220
+[^116]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012, en vigur dapi il 1. da fan. 2013 (AS 2013 1493; BBl 2011 6703).
+[^117]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2010 davart l’organisaziun da la Posta, en vigur dapi il 1. d’oct. 2012 (AS 2012 5043; BBl 2009 5265).
+[^118]: Versiun da la segunda part da la frasa tenor la cifra 12 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^119]: [BS 1 489; AS 1958 1413 art. 27 lit. c, 1997 2465 agiunta cifra 4, 2000 411 cifra II 1853, 2001 2197 art. 2 3292 art. 2. AS 2008 3437 cifra I 1]
+[^120]: Las midadas pon vegnir consultadas en il AS 2001 894.
+[^121]: [AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157, 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097, 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642, 1992 6, 1993 820 agiunta cifra 2 1565 art. 13 al. 3 2819 2936, 1994 6 279 366, 1995 9 3867 agiunta cifra 10 5099, 1997 237 305 804, 1998 732, 2000 457 agiunta 2958. AS 2001 2197 agiunta cifra I 4]
+[^122]: [AS 1993 2915. AS 2003 4209]
+[^123]: [AS 1996 2127. AS 2007 4477 cifra III 6-22]
+[^124]: [BS 1 489; AS 1958 1413 art. 27 lit. c, 1997 2465 agiunta cifra 4, 2000 411 cifra II 1853, 2001 2197 art. 2 3292 art. 2. AS 2008 3437 cifra I 1]
+[^125]: Integrà tras l’agiunta da la LF dals 20 da dec. 2006 davart la PUBLICA, en vigur dapi il 1. da matg 2007 per l’al. 1 e dapi il 1. da fan. 2008 per las ulteriuras disposiziuns (AS 2007 2239 2008 577; BBl 2005 5829).
+[^126]: SR 172.222.1
+[^127]: Abolì tras la cifra I 2 da la LF dals 17 da mars 2017 davart il program da stabilisaziun 2017–2019, cun effect dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^128]: Art. 1 al. 1 da l’O dals 20 da dec. 2000 (AS 2001 917).
+[^129]: Art. 1 al. 1 da l’O dals 3 da fan. 2001 (AS 2001 2197).
+[^130]: Art. 1 al. 1 da l’O dals 21 da nov. 2001 (AS 2001 3292).
