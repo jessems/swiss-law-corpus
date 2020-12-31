@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.1"
 title: "Kantonales Arbeitsgesetz"
 lang: "fr"
-version: "2016-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.1/versions/2102/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.1/versions/2907/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19148"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>cantonale sur le travail
 
 (LcTr)
 
-du 12.05.2016 (état 01.10.2016)
+du 12.05.2016 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -342,6 +342,12 @@ ordonne:[^1]
 
 <sup>3</sup> Les renseignements nécessaires à la pré-qualification des aptitudes professionnelles et au contrôle du respect des exigences sociales et économiques des soumissionnaires sont obtenus dans le cadre des contrôles menés par l'inspection cantonale de l'emploi et l'inspection cantonale du travail, voire d'autres institutions sociales. Ils sont portés à la connaissance des listes permanentes. Les dispositions de la loi sur l'information du public, la protection des données et l'archivage (LIPDA) doivent être respectées.
 
+<sup>4</sup> Sont tenus de transmettre au Service, sans frais ni émolument, les informations nécessaires au contrôle des entreprises figurant ou souhaitant figurer sur les listes permanentes: \*
+
+- a) les Offices des poursuites et faillites compétents en raison du siège de l’entreprise ou du domicile de la personne;
+- b) les autorités en charge du prélèvement des contributions publiques;
+- c) les commissions professionnelles paritaires concernées par la branche économique en cas de convention collective de travail étendue et les institutions d’assurances sociales obligatoires ou surobligatoires, dont la Caisse nationale suisse d’assurance en cas d’accidents et les caisses de compensation.
+
 ###### Art. 28 Sous-traitance et responsabilité solidaire
 
 <sup>1</sup> Les listes permanentes relatives à l'accès aux marchés publics sont reconnues comme registre professionnel, au sens de l'article 8b alinéa 1 lettre d de l'ordonnance fédérale sur les travailleurs détachés. Elles sont portées à la connaissance du public par le biais du Bulletin officiel et d'internet.
@@ -491,9 +497,9 @@ ordonne:[^1]
 
 <sup>1</sup> Les mandataires professionnellement qualifiés agissant au nom d'une association de défense des travailleurs ou d'une association patronale sont autorisés à assister les parties à titre professionnel devant les juridictions spéciales en matière de contrat de travail (art. 68 al. 2 let. d CPC).
 
-###### Art. 46 Computation des délais
+###### Art. 46 Computation des délais et publication \*
 
-<sup>1</sup> La loi sur l'organisation de la justice est applicable pour la computation des délais.
+<sup>1</sup> La loi sur l'organisation de la justice est applicable pour la computation des délais et la publication. \*
 
 ###### Art. 47 Indemnités
 
@@ -713,11 +719,17 @@ RCV BO/Abl. 23/2016, 39/2016
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 12.05.2016 | 01.10.2016 | Acte législatif | première version | BO/Abl. 23/2016, 39/2016 |
+| 12.12.2019 | 01.01.2021 | Art. 46 | titre modifié | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 46 al. 1 | modifié | RO/AGS 2020-074, 2020-075 |
+| 12.03.2020 | 01.01.2021 | Art. 27 al. 4 | introduit | RO/AGS 2020-133 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 12.05.2016 | 01.10.2016 | première version | BO/Abl. 23/2016, 39/2016 |
+| Art. 27 al. 4 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 46 | 12.12.2019 | 01.01.2021 | titre modifié | RO/AGS 2020-074, 2020-075 |
+| Art. 46 al. 1 | 12.12.2019 | 01.01.2021 | modifié | RO/AGS 2020-074, 2020-075 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
