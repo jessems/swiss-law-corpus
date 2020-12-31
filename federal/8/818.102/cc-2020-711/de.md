@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)"
 lang: "de"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20201219/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20201219-de-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über die gesetzlichen Grundlagen <br>für Verordnungen des Bund
 
 (Covid-19-Gesetz)
 
-vom 25. September 2020 (Stand am 19. Dezember 2020)
+vom 25. September 2020 (Stand am 1. Januar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -208,22 +208,24 @@ Der Bund unterstützt mit A-Fonds-perdu-Beiträgen von insgesamt höchstens 115 
 
 <sup>4</sup> Sie betragen je Spiel höchstens zwei Drittel der durchschnittlichen Ticketeinnahmen, die der Klub an Spielen der nationalen Meisterschaft in der Saison 2018/2019 erzielt hat. Vom Betrag werden die effektiven Einnahmen aus allfälligen Ticketverkäufen ab dem 29. Oktober 2020 abgezogen.
 
-<sup>5</sup> Hat ein Klub nach Absatz 1 Buchstabe b sowohl Anspruch auf Beiträge nach diesem Artikel als auch auf Geldleistungen aus dem Hilfspaket, das der Bund Swiss Olympic zur Stabilisierung des Sportsystems gewährt hat, so kann er nur einen der beiden Ansprüche geltend machen.
+<sup>5</sup> ...[^30]
 
 <sup>6</sup>
 
 Die Beiträge sind an folgende Bedingungen geknüpft:
 
 - a. Während einer Dauer von fünf Jahren nach Erhalt der Beiträge darf der Klub keine Dividenden und Tantiemen ausschütten und keine Kapitaleinlagen zurückerstatten.
-- b. Auf den Zeitpunkt der Auszahlung der Beiträge muss der Klub das durchschnittliche Einkommen einschliesslich Prämien, Boni und weiteren geldwerten Vergünstigungen aus den Einkommen, welche den Höchstbetrag des versicherten Verdienstes in der obligatorischen Unfallversicherung übersteigen, auf diesen Höchstbetrag oder um mindestens 20 Prozent senken. Für die Berechnung dieses durchschnittlichen Einkommens sind die Einkommen der Angestellten in der Saison 2018/2019 massgebend. Der Bundesrat kann auf Gesuch hin auch die Einkommen der Angestellten mit Stichtag am 13. März 2020 berücksichtigen. Lohnsenkungen, die im Zusammenhang mit den Massnahmen des Bundes aufgrund der Covid-19-Epidemie bereits vorgenommen wurden, werden angerechnet. Der Bundesrat kann Ausnahmen für Klubs vorsehen, deren Gesamtlohnsumme erheblich tiefer ist als der Ligadurchschnitt.
-- c. Das Durchschnittseinkommen nach Buchstabe b darf während fünf Jahren nach Erhalt der Beiträge höchstens im Umfang der Erhöhung des Landesindexes der Konsumentenpreise steigen. Der Bundesrat kann Ausnahmen für Klubs vorsehen, die in eine höhere Liga aufsteigen.
+- b. Auf den Zeitpunkt der Auszahlung der Beiträge muss der Klub das durchschnittliche Einkommen einschliesslich Prämien, Boni und weiteren geldwerten Vergünstigungen aus den Einkommen, welche den Höchstbetrag des versicherten Verdienstes in der obligatorischen Unfallversicherung übersteigen, auf diesen Höchstbetrag oder um mindestens 20 Prozent senken. Für die Berechnung dieses durchschnittlichen Einkommens sind die Einkommen der Angestellten in der Saison 2018/2019 massgebend. Der Bundesrat kann auf Gesuch hin auch die Einkommen der Angestellten mit Stichtag am 13. März 2020 berücksichtigen. Lohnsenkungen, die im Zusammenhang mit den Massnahmen des Bundes aufgrund der Covid-19-Epidemie bereits vorgenommen wurden, werden angerechnet. Der Bundesrat kann Ausnahmen für Klubs vorsehen, deren Gesamtlohnsumme erheblich tiefer ist als der Ligadurchschnitt. Senkt der Club die Löhne nicht oder nicht im erforderlichen Umfang, so erhält er einen Beitrag, der höchstens 50 Prozent der entgangenen Ticketeinnahmen gemäss Absatz 4 beträgt.[^31]
+- c.[^32] Die Gesamtlohnsumme aller Mitarbeitenden und aller Spielerinnen und Spieler nach Massgabe der Saison 2019/2020 darf während fünf Jahren nach Erhalt der Beiträge höchstens im Umfang der Erhöhung des Landesindexes der Konsumentenpreise steigen; der Bundesrat kann Ausnahmen für Klubs vorsehen, die in eine höhere Liga aufsteigen.
 - d. Die Nachwuchsförderung sowie die Frauenförderung im Klub sind während fünf Jahren mindestens im gleichen Umfang weiterzuführen wie in der Saison 2018/2019.
 
-<sup>7</sup> Der Klub berichtet dem Bund jährlich über die Einhaltung der Bedingungen nach Absatz 6. Der Bundesrat legt die Einzelheiten der Berichterstattung und ihrer Veröffentlichung fest.
+<sup>7</sup> Der Klub berichtet dem Bund jährlich über die Einhaltung der Bedingungen nach Absatz 6. Der Bundesrat legt die Einzelheiten der Berichterstattung und ihrer Veröffentlichung fest. Er kann Bestimmungen zur Verhinderung von Missbräuchen erlassen.[^33]
 
-<sup>8</sup> Werden Bedingungen nach Absatz 6 oder die Pflicht nach Absatz 7 erster Satz nicht eingehalten, so richtet sich die Rückforderung der Beiträge nach dem Subventionsgesetz vom 5. Oktober 1990[^30].
+<sup>8</sup> Werden Bedingungen nach Absatz 6 oder die Pflicht nach Absatz 7 erster Satz nicht eingehalten, so richtet sich die Rückforderung der Beiträge nach dem Subventionsgesetz vom 5. Oktober 1990[^34].
 
-###### Art. 13[^31] Massnahmen im Sportbereich: Darlehen für Klubs des professionellen und semiprofessionellen Mannschaftssports
+<sup>9</sup> Gesuche für Spiele zwischen dem 29. Oktober 2020 und dem 31. Dezember 2020 können bis zum 30. April 2021 eingereicht werden.[^35]
+
+###### Art. 13[^36] Massnahmen im Sportbereich: Darlehen für Klubs des professionellen und semiprofessionellen Mannschaftssports
 
 <sup>1</sup> Der Bund kann Klubs nach Artikel 12*b* Absatz 1, die grundsätzlich solvent sind, die aber auch nach Gewährung der Beiträge nach Artikel 12*b* von Liquiditätsengpässen bedroht sind, mit zinslosen Darlehen von insgesamt höchstens 235 Millionen Franken unterstützen. Diese sind innerhalb von höchstens zehn Jahren zurückzuzahlen. Die Darlehensnehmer bringen vom Bund anerkannte Sicherheiten im Umfang von mindestens 25 Prozent bei.
 
@@ -237,7 +239,7 @@ Die Beiträge sind an folgende Bedingungen geknüpft:
 
 Der Bundesrat ergreift im Medienbereich die folgenden Massnahmen:
 
-- a. Der Bund trägt die vollen Kosten für die Tageszustellung von abonnierten Tages- und Wochenzeitungen der Regional- und Lokalpresse (Art. 16 Abs. 4 Bst. a des Postgesetzes vom 17. Dez. 2010[^32]) durch die Schweizerische Post im Umfang der am 1. Juni 2020 geltenden Tarife.
+- a. Der Bund trägt die vollen Kosten für die Tageszustellung von abonnierten Tages- und Wochenzeitungen der Regional- und Lokalpresse (Art. 16 Abs. 4 Bst. a des Postgesetzes vom 17. Dez. 2010[^37]) durch die Schweizerische Post im Umfang der am 1. Juni 2020 geltenden Tarife.
 - b. Er beteiligt sich an den Kosten für die Tageszustellung von abonnierten Tages- und Wochenzeitungen der überregionalen und nationalen Presse durch die Schweizerische Post mit 27 Rappen pro Exemplar.
 - c. Die Abonnementskosten der Basisdienste Text der Nachrichtenagentur Keystone-SDA werden in Bezug auf die Nutzungsrechte für elektronische Medien im Umfang der am 1. Juni 2020 geltenden Tarife aus bisher nicht verwendetem Ertrag aus der Abgabe für Radio und Fernsehen getragen; es ist ein Kostendach von 10 Millionen Franken einzuhalten.
 
@@ -251,9 +253,9 @@ Der Bundesrat ergreift im Medienbereich die folgenden Massnahmen:
 
 ###### Art. 15 Massnahmen zur Entschädigung des Erwerbsausfalls
 
-<sup>1</sup> Der Bundesrat kann die Ausrichtung von Entschädigungen des Erwerbsausfalls bei Personen vorsehen, die ihre Erwerbstätigkeit aufgrund von Massnahmen im Zusammenhang mit der Bewältigung der Covid-19-Epidemie unterbrechen oder massgeblich einschränken müssen. Nur Personen mit einem Erwerbs- oder Lohnausfall, die in ihrer Unternehmung eine Umsatzeinbusse von mindestens 40 Prozent im Vergleich zum durchschnittlichen Umsatz in den Jahren 2015–2019 haben, gelten in ihrer Erwerbstätigkeit als massgeblich eingeschränkt.[^33]
+<sup>1</sup> Der Bundesrat kann die Ausrichtung von Entschädigungen des Erwerbsausfalls bei Personen vorsehen, die ihre Erwerbstätigkeit aufgrund von Massnahmen im Zusammenhang mit der Bewältigung der Covid-19-Epidemie unterbrechen oder massgeblich einschränken müssen. Nur Personen mit einem Erwerbs- oder Lohnausfall, die in ihrer Unternehmung eine Umsatzeinbusse von mindestens 40 Prozent im Vergleich zum durchschnittlichen Umsatz in den Jahren 2015–2019 haben, gelten in ihrer Erwerbstätigkeit als massgeblich eingeschränkt.[^38]
 
-<sup>2</sup> Zu den Anspruchsberechtigten gehören insbesondere auch Selbstständige nach Artikel 12 des Bundesgesetzes vom 6. Oktober 2000[^34] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sowie Personen in arbeitgeberähnlicher Stellung.
+<sup>2</sup> Zu den Anspruchsberechtigten gehören insbesondere auch Selbstständige nach Artikel 12 des Bundesgesetzes vom 6. Oktober 2000[^39] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sowie Personen in arbeitgeberähnlicher Stellung.
 
 <sup>3</sup>
 
@@ -275,19 +277,19 @@ Der Bundesrat kann zur Überbrückung von Liquiditätsengpässen vorsehen, dass 
 
 ###### Art. 17 Massnahmen im Bereich der Arbeitslosenversicherung
 
-Der Bundesrat kann vom Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^35] (AVIG) abweichende Bestimmungen erlassen über:
+Der Bundesrat kann vom Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^40] (AVIG) abweichende Bestimmungen erlassen über:
 
 - a. den Anspruch und die Auszahlung der Kurzarbeitsentschädigung für Berufsbildnerinnen und Berufsbildner, die sich um Lernende kümmern;
-- b.[^36] die Nichtberücksichtigung der Abrechnungsperioden ab dem 1. März 2020, für die der Arbeitsausfall 85 Prozent der betrieblichen Arbeitszeit (Art. 35 Abs. 1<sup>bis</sup> AVIG) überschritten hat;
+- b.[^41] die Nichtberücksichtigung der Abrechnungsperioden ab dem 1. März 2020, für die der Arbeitsausfall 85 Prozent der betrieblichen Arbeitszeit (Art. 35 Abs. 1<sup>bis</sup> AVIG) überschritten hat;
 - c. die Verlängerung der Rahmenfrist für den Leistungsbezug und für die Beitragszeit für Versicherte, die zwischen dem 1. März 2020 und dem 31. August 2020 Anspruch auf maximal 120 zusätzliche Taggelder gehabt haben;
 - d. den Ablauf des Verfahrens zur Voranmeldung von Kurzarbeit und zur Ausrichtung der Kurzarbeitsentschädigung sowie die Form von deren Auszahlung;
 - e. Anspruch und Auszahlung von Kurzarbeitsentschädigung für Mitarbeiterinnen und Mitarbeiter auf Abruf in unbefristeten Arbeitsverhältnissen;
-- f.[^37] Anspruch und Auszahlung von Kurzarbeitsentschädigung für Personen nach Artikel 33 Absatz 1 Buchstabe e AVIG;
-- g.[^38] die Karenzzeit nach Artikel 32 Absatz 2 AVIG.
+- f.[^42] Anspruch und Auszahlung von Kurzarbeitsentschädigung für Personen nach Artikel 33 Absatz 1 Buchstabe e AVIG;
+- g.[^43] die Karenzzeit nach Artikel 32 Absatz 2 AVIG.
 
-###### Art. 17a[^39] Bemessung der Kurzarbeitsentschädigung bei tiefen Einkommen
+###### Art. 17a[^44] Bemessung der Kurzarbeitsentschädigung bei tiefen Einkommen
 
-In Abweichung des AVIG[^40] bemisst sich die Kurzarbeitsentschädigung wie folgt:
+In Abweichung des AVIG[^45] bemisst sich die Kurzarbeitsentschädigung wie folgt:
 
 - a.
   bei einem monatlichen Einkommen für ein Vollzeitpensum:
@@ -296,9 +298,9 @@ In Abweichung des AVIG[^40] bemisst sich die Kurzarbeitsentschädigung wie folgt
   - 3. ab 4340 Franken ist Artikel 34 Absatz 1 AVIG unverändert anwendbar;
 - b. bei einem Teilzeitpensum werden das Einkommen und der Mindestbetrag für die Kurzarbeitsentschädigung gemäss Buchstabe a im Verhältnis zum Arbeitspensum berechnet.
 
-###### Art. 17b[^41] Voranmeldung, Dauer und rückwirkende Gewährung der Kurzarbeit
+###### Art. 17b[^46] Voranmeldung, Dauer und rückwirkende Gewährung der Kurzarbeit
 
-<sup>1</sup> In Abweichung von Artikel 36 Absatz 1 AVIG[^42] ist keine Voranmeldefrist für Kurzarbeit einzuhalten. Die Voranmeldung ist zu erneuern, wenn die Kurzarbeit länger als sechs Monate dauert. Ab dem 1. Juli 2021 darf Kurzarbeit mit einer Dauer von mehr als drei Monaten längstens bis zum 31. Dezember 2021 bewilligt werden. Für rückwirkende Anpassungen einer bestehenden Voranmeldung ist ein entsprechendes Gesuch bis am 30. April 2021 bei der kantonalen Amtsstelle einzureichen.
+<sup>1</sup> In Abweichung von Artikel 36 Absatz 1 AVIG[^47] ist keine Voranmeldefrist für Kurzarbeit einzuhalten. Die Voranmeldung ist zu erneuern, wenn die Kurzarbeit länger als sechs Monate dauert. Ab dem 1. Juli 2021 darf Kurzarbeit mit einer Dauer von mehr als drei Monaten längstens bis zum 31. Dezember 2021 bewilligt werden. Für rückwirkende Anpassungen einer bestehenden Voranmeldung ist ein entsprechendes Gesuch bis am 30. April 2021 bei der kantonalen Amtsstelle einzureichen.
 
 <sup>2</sup> und <sup>3</sup> ...
 
@@ -314,7 +316,7 @@ Der Bundesrat regelt den Vollzug der Massnahmen nach diesem Gesetz.
 
 ###### Art. 20 Änderung eines anderen Erlasses
 
-...[^43]
+...[^48]
 
 ###### Art. 21 Referendum, Inkrafttreten und Geltungsdauer
 
@@ -328,13 +330,13 @@ Der Bundesrat regelt den Vollzug der Massnahmen nach diesem Gesetz.
 
 <sup>5</sup> Artikel 15 gilt bis zum 30. Juni 2021.
 
-<sup>6</sup> Die Geltungsdauer von Artikel 1 nach Absatz 4 wird bis zum 31. Dezember 2031 verlängert.[^44]
+<sup>6</sup> Die Geltungsdauer von Artikel 1 nach Absatz 4 wird bis zum 31. Dezember 2031 verlängert.[^49]
 
-<sup>7</sup> Die Geltungsdauer von Artikel 17 Buchstaben a und c nach Absatz 4 wird bis zum 31. Dezember 2023 verlängert.[^45]
+<sup>7</sup> Die Geltungsdauer von Artikel 17 Buchstaben a und c nach Absatz 4 wird bis zum 31. Dezember 2023 verlängert.[^50]
 
-<sup>8</sup> Die Geltungsdauer von Artikel 9 Buchstabe c wird bis zum 31. Dezember 2031 verlängert.[^46]
+<sup>8</sup> Die Geltungsdauer von Artikel 9 Buchstabe c wird bis zum 31. Dezember 2031 verlängert.[^51]
 
-<sup>9</sup> In Abweichung von Absatz 2 tritt Artikel 17 Buchstabe e rückwirkend auf den 1. September 2020 in Kraft und gilt bis zum 31. Dezember 2021.[^47]
+<sup>9</sup> In Abweichung von Absatz 2 tritt Artikel 17 Buchstabe e rückwirkend auf den 1. September 2020 in Kraft und gilt bis zum 31. Dezember 2021.[^52]
 
 [^1]: SR 101
 [^2]: BBl 2020 6563
@@ -365,21 +367,26 @@ Der Bundesrat regelt den Vollzug der Massnahmen nach diesem Gesetz.
 [^27]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2031 (AS 2020 5821; BBl 2020 8819).
 [^28]: SR 831.10
 [^29]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^30]: SR 616.1
-[^31]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^32]: SR 783.0
-[^33]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^34]: SR 830.1
-[^35]: SR 837.0
-[^36]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2023 (AS 2020 5821; BBl 2020 8819).
-[^37]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^38]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^39]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Dez. 2020 bis zum 30. Juni 2021 (AS 2020 5821, 2021 153; BBl 2020 8819, 2021 285).
+[^30]: Aufgehoben durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), mit Wirkung vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^31]: Sechster Satz eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^32]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^33]: Dritter Satz eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^34]: SR 616.1
+[^35]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^36]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^37]: SR 783.0
+[^38]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^39]: SR 830.1
 [^40]: SR 837.0
-[^41]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021, Abs. 2 und 3 in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^42]: SR 837.0
-[^43]: Die Änd. kann unter AS 2020 3835 konsultiert werden.
-[^44]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^45]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^46]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^47]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^41]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2023 (AS 2020 5821; BBl 2020 8819).
+[^42]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^43]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^44]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Dez. 2020 bis zum 30. Juni 2021 (AS 2020 5821, 2021 153; BBl 2020 8819, 2021 285).
+[^45]: SR 837.0
+[^46]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021, Abs. 2 und 3 in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^47]: SR 837.0
+[^48]: Die Änd. kann unter AS 2020 3835 konsultiert werden.
+[^49]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^50]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^51]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^52]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
