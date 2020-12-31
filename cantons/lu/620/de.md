@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3529/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 22.11.1999 (Stand 01.01.2020)
+vom 22.11.1999 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1190,11 +1190,11 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 ### 1.4.1 Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton Luzern
 
-###### § 101 Quellensteuerpflichtige Personen
+###### § 101 Der Quellensteuer unterworfene Arbeitnehmerinnen und Arbeitnehmer \*
 
-<sup>1</sup> Ausländische Arbeitnehmerinnen und Arbeitnehmer, welche die ausländerrechtliche Niederlassung nicht besitzen, im Kanton Luzern jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für Einkünfte im Sinn von § 102 einem Steuerabzug an der Quelle. Dieser tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern. Davon ausgenommen sind Einkünfte, die der Besteuerung nach § 59a unterstehen. Vorbehalten bleibt die ordentliche Veranlagung nach § 122. \*
+<sup>1</sup> Arbeitnehmerinnen und Arbeitnehmer ohne Niederlassungsbeweilligung, die im Kanton Luzern jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihr Einkommen aus unselbständiger Erwerbstätigkeit einer Quellensteuer. \*
 
-<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
+<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, unterliegen nicht der Quellensteuer, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt. \*
 
 ###### § 102 Steuerbare Leistungen
 
@@ -1202,14 +1202,15 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Steuerbar sind
 
-- a. \* alle Einkünfte aus einem Arbeitsverhältnis mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile,
-- b. alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus einem Arbeitsverhältnis sowie aus einer Kranken-, Unfall-, Haftpflicht-, Invaliden- und Arbeitslosenversicherung; dazu gehören insbesondere Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen.
+- a. \* die Einkommen aus unselbständiger Erwerbstätigkeit nach § 101 Absatz 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die von der Arbeitgeberin oder dem Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach § 24 Absatz 3,
+- b. \* die Ersatzeinkünfte,
+- c. \* die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^25].
 
 <sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die Eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
-###### § 103 Grundlage des Steuertarifs
+###### § 103 Grundlage des Quellensteuerabzugs \*
 
-<sup>1</sup> Der Regierungsrat bestimmt die Höhe des Steuerabzugs entsprechend den für die Einkommenssteuer natürlicher Personen geltenden Steuersätzen.
+<sup>1</sup> Die Dienststelle Steuern des Kantons berechnet die Höhe des Quellensteuerabzugs auf der Grundlage der für die Einkommenssteuer natürlicher Personen geltenden Steuertarife. \*
 
 <sup>2</sup> Für Einkommen aus Nebenerwerb beträgt der Steuersatz 9 Prozent.
 
@@ -1217,27 +1218,52 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>4</sup> Der Steuerabzug umfasst die Staats- und Gemeindesteuern. Massgebend für die Staatssteuern sind die Steuereinheiten im Kalenderjahr, das dem Steuerjahr vorausgeht. Die Gemeindesteuern berechnen sich nach dem gewogenen Mittel der Gemeindesteuern im Kalenderjahr, das dem Steuerjahr vorausgeht. \*
 
-###### § 104 Ausgestaltung der Steuertarife
+###### § 104 Ausgestaltung des Quellensteuerabzugs \*
 
-<sup>1</sup> Bei der Festsetzung der Steuertarife werden Pauschalen für Berufskosten und Versicherungsprämien sowie Abzüge für Familienlasten berücksichtigt.
+<sup>1</sup> Bei der Berechnung des Quellensteuerabzugs werden Pauschalen für Berufskosten (§ 33) und für Versicherungsprämien (§ 40 Abs. 1d, f und g) sowie Abzüge für Familienlasten (§ 42 Abs. 1a) berücksichtigt. Die Dienststelle Steuern des Kantons veröffentlicht die einzelnen Pauschalen. \*
 
-<sup>2</sup> Sofern sich durch die Nichtberücksichtigung von Abzügen in den Steuertarifen insgesamt eine wesentliche Abweichung von der bei einer ordentlichen Steuerveranlagung resultierenden Steuerbelastung ergibt, werden nachträglich die entsprechenden Abzüge vorgenommen. Entsprechende Gesuche sind bis Ende März des folgenden Jahres bei der zuständigen Veranlagungsbehörde einzureichen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Steuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen, die ihrem Gesamteinkommen Rechnung tragen und die Pauschalen und Abzüge nach Absatz 1 sowie den Abzug bei Erwerbstätigkeit beider Ehegatten berücksichtigen.
+<sup>3</sup> Der Quellensteuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen, die ihr Gesamteinkommen (§ 16 Abs. 1), die Pauschalen und Abzüge nach Absatz 1 sowie den Abzug bei Erwerbstätigkeit beider Ehegatten (§ 40 Abs. 2) berücksichtigen. \*
 
-###### § 105 Abgegoltene Steuer
+###### § 105 Obligatorische nachträgliche ordentliche Veranlagung \*
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren veranlagten und bezahlten Steuern. Er erhöht sich um die entsprechenden Ansätze für die direkte Bundessteuer. § 122 bleibt vorbehalten.
+<sup>1</sup> Personen, die gemäss § 101 Absatz 1 der Quellensteuer unterliegen, werden nachträglich im ordentlichen Verfahren veranlagt, wenn \*
 
-### 1.4.2 Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+- a. \* ihr Bruttoeinkommen in einem Steuerjahr einen bestimmten Betrag erreicht oder übersteigt oder
+- b. \* sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer unterliegen.
+
+<sup>2</sup> Das Eidgenössische Finanzdepartement legt den Betrag nach Absatz 1a in Zusammenarbeit mit den Kantonen fest. \*
+
+<sup>3</sup> Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer Person nach Absatz 1 in rechtlich und tatsächlich ungetrennter Ehe lebt. \*
+
+<sup>4</sup> Personen mit Vermögen und Einkünften nach Absatz 1b müssen das Formular für die Steuererklärung bis am 31. März des auf das Steuerjahr folgenden Jahres bei der zuständigen Behörde verlangen. \*
+
+<sup>5</sup> Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht. \*
+
+<sup>6</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet. \*
+
+###### § 105a \* Nachträgliche ordentliche Veranlagung auf Antrag
+
+<sup>1</sup> Personen, die nach § 101 Absatz 1 der Quellensteuer unterliegen und keine der Voraussetzungen gemäss § 105 Absatz 1 erfüllen, werden auf Antrag nachträglich im ordentlichen Verfahren veranlagt.
+
+<sup>2</sup> Der Antrag erstreckt sich auch auf den Ehegatten, der mit der Antragstellerin oder dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt.
+
+<sup>3</sup> Der Antrag muss bis am 31. März des auf das Steuerjahr folgenden Jahres eingereicht werden. Für Personen, welche die Schweiz verlassen, endet die Frist für die Einreichung des Antrags im Zeitpunkt der Abmeldung.
+
+<sup>4</sup> Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden direkten Bundesteuer sowie der Staats- und Gemeindesteuern auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt.
+
+<sup>5</sup> § 105 Absätze 5 und 6 ist anwendbar.
+
+### 1.4.2 Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton Luzern und juristische Personen ohne Sitz oder tatsächliche Verwaltung im Kanton Luzern \*
 
 ###### § 106 Arbeitnehmerinnen und Arbeitnehmer
 
-<sup>1</sup> Im Ausland wohnhafte Arbeitnehmerinnen und Arbeitnehmer, die hier für kurze Dauer, als Grenzgängerinnen, Grenzgänger, Wochenaufenthalterinnen, Wochenaufenthalter oder als leitende Angestellte für eine Arbeitgeberin oder einen Arbeitgeber mit Sitz oder Betriebsstätte im Kanton Luzern erwerbstätig sind, unterliegen für ihr Einkommen aus unselbständiger Erwerbstätigkeit sowie für die an dessen Stelle tretenden Ersatzeinkünfte einem Steuerabzug an der Quelle nach Massgabe der §§ 101–105. \*
+<sup>1</sup> Im Ausland wohnhafte Grenzgängerinnen und Grenzgänger, Wochenaufenthalterinnen und Wochenaufenthalter, Kurzaufenthalterinnen und Kurzaufenthalter unterliegen für ihr im Kanton Luzern erzieltes Einkommen aus unselbständiger Erwerbstätigkeit der Quellensteuer nach den §§ 102–104. \*
 
 ###### § 107 Arbeitnehmerinnen und Arbeitnehmer bei internationalen Transporten
 
-<sup>1</sup> Im Ausland wohnhafte Arbeitnehmerinnen und Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einer Arbeitgeberin oder einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton Luzern erhalten, unterliegen für diese Leistungen sowie für die an deren Stelle tretenden Ersatzeinkünfte einem Steuerabzug an der Quelle nach Massgabe der §§ 101–105.
+<sup>1</sup> Im Ausland wohnhafte Arbeitnehmerinnen und Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einer Arbeitgeberin oder einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton Luzern erhalten, unterliegen für diese Leistungen der Quellensteuer nach den §§ 102–104. Davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffes. \*
 
 ###### § 108 Künstlerinnen, Künstler, Sportlerinnen, Sportler, Referentinnen und Referenten
 
@@ -1250,7 +1276,10 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 - c. bei Tageseinkünften von 1001–3000 Franken:
 - d. bei Tageseinkünften über 3000 Franken:
 
-<sup>3</sup> Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten. Der Regierungsrat kann anstelle der tatsächlichen Gewinnungskosten Pauschalabzüge festsetzen.
+<sup>3</sup> Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten. Diese betragen \*
+
+- a. \* 50 Prozent der Bruttoeinkünfte bei Künstlerinnen und Künstlern,
+- b. \* 20 Prozent der Bruttoeinkünfte bei Sportlerinnen und Sportlern sowie Referentinnen und Referenten.
 
 <sup>4</sup> Naturalleistungen werden in der Regel nach den für die Eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
@@ -1291,13 +1320,27 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Die Steuer beträgt 20 Prozent des geldwerten Vorteils.
 
-###### § 112 Begriffsbestimmung
+###### § 112 Nachträgliche ordentliche Veranlagung auf Antrag \*
 
-<sup>1</sup> Als im Ausland wohnhafte Steuerpflichtige nach den §§ 106–111a gelten natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz. \*
+<sup>1</sup> Personen, die nach § 106 oder § 107 der Quellensteuer unterliegen, können für jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nachträgliche ordentliche Veranlagung beantragen, wenn \*
 
-###### § 113 Abgegoltene Steuer
+- a. \* der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der Einkünfte des Ehegatten, in der Schweiz steuerbar ist,
+- b. \* ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist oder
+- c. \* eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in einem Doppelbesteuerungsabkommen vorgesehen sind.
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren veranlagten und bezahlten Staats- und Gemeindesteuern. Er erhöht sich um die entsprechenden Ansätze für die direkte Bundessteuer.
+<sup>2</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet. \*
+
+<sup>3</sup> Personen, die eine nachträgliche ordentliche Veranlagung beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse bezeichnet oder verliert die Zustelladresse während des Veranlagungsverfahrens ihre Gültigkeit, gewährt die Veranlagungsbehörde der steuerpflichtigen Person eine angemessene Frist für die Bezeichnung einer gültigen Zustelladresse. Läuft diese Frist unbenutzt ab, tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Staats- und Gemeindesteuern auf dem Erwerbseinkommen. \*
+
+###### § 112a \* Nachträgliche ordentliche Veranlagung von Amtes wegen
+
+<sup>1</sup> Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, können die zuständigen kantonalen Steuerbehörden von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder zuungunsten der steuerpflichtigen Person verlangen.
+
+<sup>2</sup> Das Eidgenössische Finanzdepartement legt in Zusammenarbeit mit den Kantonen die Voraussetzungen fest.
+
+###### § 113 Abgegoltene Steuern \*
+
+<sup>1</sup> Die Quellensteuer tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Staats- und Gemeindesteuern auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt. \*
 
 ### 1.4.3 Gemeinsame Bestimmungen
 
@@ -1307,43 +1350,62 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 - a. bei Fälligkeit von Geldleistungen, ungeachtet allfälliger Einwände oder Lohnpfändungen, die geschuldete Steuer zurückzubehalten und bei andern Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer von der steuerpflichtigen Person einzufordern,
 - b. der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung über die Höhe des Steuerabzugs sowie auf Verlangen einen Lohnausweis auszustellen,
-- c. die Steuern der Dienststelle Steuern des Kantons[^25] abzuliefern, mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren sowie auf Verlangen mündlich oder schriftlich Auskunft zu erteilen,
-- d. \* Personen, die nach § 122 Absatz 2 der nachträglichen ordentlichen Veranlagung unterliegen, der Dienststelle Steuern des Kantons unaufgefordert zu melden,
+- c. die Steuern der Dienststelle Steuern des Kantons[^26] abzuliefern, mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren sowie auf Verlangen mündlich oder schriftlich Auskunft zu erteilen,
+- d. \* Personen, die der nachträglichen ordentlichen Veranlagung unterliegen, der Dienststelle Steuern des Kantons unaufgefordert zu melden,
 - e. \* die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; die Arbeitgeberin oder der Arbeitgeber schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
 
-<sup>2</sup> Der Steuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem andern Kanton der Besteuerung unterliegt.
+<sup>2</sup> Der Quellensteuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem andern Kanton der Besteuerung unterliegt. \*
 
 <sup>3</sup> Die Schuldnerinnen und Schuldner der steuerbaren Leistung haften für die Entrichtung der Quellensteuer.
 
-<sup>4</sup> Sie erhalten eine Bezugsprovision, deren Ansatz der Regierungsrat festlegt.
+<sup>4</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von 1 bis 2 Prozent des gesamten Quellensteuerbetrags. Der Regierungsrat bestimmt den anwendbaren Prozentsatz innerhalb dieses Rahmens. Für Kapitalleistungen beträgt die Bezugsprovision 1 Prozent des gesamten Quellensteuerbetrags, jedoch höchstens 50 Franken pro Kapitalleistung für die Quellensteuer der direkten Bundessteuer sowie der Staats- und Gemeindesteuern. \*
 
 ###### § 115 Steuerpflichtige Person
 
 <sup>1</sup> Die steuerpflichtige Person hat der Dienststelle Steuern des Kantons sowie der Schuldnerin oder dem Schuldner der steuerbaren Leistung über die für die Erhebung der Quellensteuer massgebenden Verhältnisse mündlich oder schriftlich Auskunft zu erteilen.
 
-<sup>2</sup> Bei einer ordentlichen Veranlagung gemäss § 122 Absatz 1 hat die steuerpflichtige Person fristgerecht eine Steuererklärung einzureichen.
+<sup>2</sup> Bei einer ordentlichen Veranlagung hat die steuerpflichtige Person fristgerecht eine Steuererklärung einzureichen. \*
 
-<sup>3</sup> Die steuerpflichtige Person kann von der Dienststelle Steuern des Kantons zur Nachzahlung verpflichtet werden, wenn die steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt ausbezahlt worden ist und ein Nachbezug bei der Schuldnerin oder beim Schuldner der steuerbaren Leistung nicht möglich ist.
+<sup>3</sup> Die steuerpflichtige Person kann von der Dienststelle Steuern des Kantons zur Nachzahlung der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn die ausbezahlte steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt wurde und ein Nachbezug bei der Schuldnerin oder beim Schuldner der steuerbaren Leistung nicht möglich ist. \*
 
 <sup>4</sup> Im Übrigen gelten die §§ 144–149 sinngemäss.
 
-###### § 116 Ausserkantonale Steuerpflicht
+###### § 116 Örtliche Zuständigkeit \*
 
-<sup>1</sup> Ist die der Quellensteuer unterliegende Person nicht im Kanton Luzern steuerpflichtig, überweist die Dienststelle Steuern des Kantons die eingegangenen Steuerbeträge der Steuerbehörde des zur Besteuerung befugten Kantons.
+<sup>1</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung berechnet und erhebt die Quellensteuer wie folgt: \*
 
-###### § 117 Ausserkantonale Schuldnerinnen und Schuldner
+- a. \* für Arbeitnehmerinnen und Arbeitnehmer gemäss § 101: nach dem Recht jenes Kantons, in dem diese Personen bei Fälligkeit der steuerbaren Leistung ihren steuerrechtlichen Wohnsitz oder Aufenthalt haben,
+- b. \* für Personen gemäss den §§ 106 und 107 sowie den §§ 109–111a: nach dem Recht jenes Kantons, in dem die Schuldnerin oder der Schuldner der steuerbaren Leistung bei Fälligkeit der steuerbaren Leistung den steuerrechtlichen Wohnsitz oder Aufenthalt oder den Sitz oder die Verwaltung hat; wird die steuerbare Leistung von einer Betriebsstätte in einem anderen Kanton oder von der Betriebsstätte eines Unternehmens ohne Sitz oder tatsächliche Verwaltung in der Schweiz ausgerichtet, richten sich die Berechnung und die Erhebung der Quellensteuer nach dem Recht des Kantons, in dem die Betriebsstätte liegt,
+- c. \* für Personen gemäss § 108: nach dem Recht jenes Kantons, in dem diese Personen die Tätigkeit ausüben.
 
-<sup>1</sup> Steuerpflichtige mit ausserkantonalen Schuldnerinnen oder Schuldnern der steuerbaren Leistung unterliegen der Quellensteuer nach diesem Gesetz.
+<sup>2</sup> Ist die Arbeitnehmerin oder der Arbeitnehmer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz Wochenaufenthalterin oder Wochenaufenthalter, gilt Absatz 1a sinngemäss. \*
 
-<sup>2</sup> Die von ausserkantonalen Schuldnerinnen und Schuldnern abgezogene und überwiesene Steuer wird an die nach diesem Gesetz geschuldete Steuer angerechnet.
+<sup>3</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung überweist die Quellensteuer an den nach Absatz 1 zuständigen Kanton. \*
 
-<sup>3</sup> Der steuerpflichtigen Person werden zuviel bezogene Steuern zinslos zurückerstattet; zu wenig bezogene Steuern werden von ihr zinslos nachgefordert.
+<sup>4</sup> Für die nachträgliche ordentliche Veranlagung ist zuständig: \*
 
-<sup>4</sup> Den Nachbezug und die Rückerstattung vollzieht die Dienststelle Steuern des Kantons direkt bei der steuerpflichtigen Person.
+- a. für Personen gemäss Absatz 1a: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht ihren steuerrechtlichen Wohnsitz oder Aufenthalt hatte,
+- b. für Personen gemäss Absatz 1b: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht erwerbstätig war,
+- c. für Personen gemässs Absatz 2: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht Wochenaufenthalt hatte.
+
+###### § 117 Interkantonales Verhältnis \*
+
+<sup>1</sup> Der nach § 116 Absatz 4 zuständige Kanton hat Anspruch auf allfällige im Kalenderjahr an andere Kantone überwiesene Quellensteuerbeträge. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Zu viel bezogene Steuern werden der Arbeitnehmerin oder dem Arbeitnehmer zinslos zurückerstattet, zu wenig bezogene Steuern zinslos nachgefordert. \*
+
+<sup>4</sup> … \*
 
 ###### § 118 Verfügung
 
-<sup>1</sup> Ist die steuerpflichtige Person, die Schuldnerin oder der Schuldner der steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, kann unter Verwirkungsfolge bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres von der Veranlagungsbehörde eine Verfügung über Bestand und Umfang der Steuerpflicht verlangt werden.
+<sup>1</sup> Die steuerpflichtige Person kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen, wenn sie \*
+
+- a. \* mit dem Quellensteuerabzug gemäss Bescheinigung nach § 114 Absatz 1b nicht einverstanden ist oder
+- b. \* die Bescheinigung nach § 114 Absatz 1b von der Arbeitgeberin oder dem Arbeitgeber nicht erhalten hat.
+
+<sup>1<sup>bis</sup></sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen. \*
 
 <sup>2</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung bleibt bis zu einem anderslautenden rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
 
@@ -1359,7 +1421,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Haben die Schuldnerin oder der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, müssen sie der steuerpflichtigen Person die Differenz zurückzahlen. Die Bezugsbehörde kann der steuerpflichtigen Person zu viel abgezogene und abgerechnete Quellensteuern auch direkt zurückerstatten.
 
-<sup>3</sup> Eine Rückerstattung ist nur möglich, solange noch keine Verwirkung nach § 118 Absatz 1 eingetreten ist.
+<sup>3</sup> Eine Rückerstattung ist nur möglich, solange noch keine Verwirkung nach § 118 Absätze 1 und 1<sup>bis</sup> eingetreten ist. \*
 
 ###### § 121 Steuerveranlagung und -bezug
 
@@ -1373,15 +1435,15 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>5</sup> Im Übrigen finden die Vorschriften über den Steuerbezug sinngemäss Anwendung.
 
-###### § 122 Vorbehalt der ordentlichen Veranlagung
+###### § 122 Vorbehalt des vereinfachten Abrechnungsverfahrens \*
 
-<sup>1</sup> Die der Quellensteuer unterliegenden Personen werden für ihr Einkommen, das dem Steuerabzug an der Quelle nicht unterworfen ist, sowie für ihr Vermögen im ordentlichen Verfahren veranlagt. Für den Steuersatz gilt § 14 Absatz 1 sinngemäss.
+<sup>1</sup> Von der Quellensteuer ausgenommen sind Einkünfte, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 59a unterstehen. \*
 
-<sup>2</sup> Übersteigen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte einer steuerpflichtigen Person in einem Kalenderjahr einen durch den Regierungsrat festgelegten Betrag, wird eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen durchgeführt. Die an der Quelle abgezogene Steuer wird dabei zinslos angerechnet; zuviel bezogene Steuern werden zinslos zurückbezahlt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Wird eine nachträgliche Veranlagung gemäss Absatz 2 durchgeführt, unterliegt die steuerpflichtige Person ab deren Einleitung der ordentlichen Besteuerung.
+<sup>3</sup> … \*
 
-<sup>4</sup> In besonderen Fällen kann die Dienststelle Steuern des Kantons die nachträgliche ordentliche Veranlagung einleiten.
+<sup>4</sup> … \*
 
 ###### § 123 Ausführungsbestimmungen
 
@@ -1425,7 +1487,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>1</sup> Die Dienststelle Steuern des Kantons steht unter der Aufsicht des Finanzdepartementes.
 
-#### 1.5.1.3 Kantonsgericht[^26]
+#### 1.5.1.3 Kantonsgericht[^27]
 
 ###### § 128
 
@@ -1469,7 +1531,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Für Beweiserhebungen und das Beschwerdeverfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes, soweit dieses Gesetz nichts Abweichendes vorschreibt.
 
-<sup>3</sup> Für Aufsichtsbeschwerden gelten die §§ 180 ff. des Verwaltungsrechtspflegegesetzes[^27]. \*
+<sup>3</sup> Für Aufsichtsbeschwerden gelten die §§ 180 ff. des Verwaltungsrechtspflegegesetzes[^28]. \*
 
 #### 1.5.2.2 Amtspflichten
 
@@ -2070,7 +2132,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Hat die zahlungspflichtige Person keinen Wohnsitz in der Schweiz oder sind ihr gehörende Vermögenswerte mit Arrest belegt, kann die Betreibung ohne vorherige Mahnung eingeleitet werden.
 
-<sup>3</sup> Rechtskräftige Verfügungen und Entscheide der Steuerbehörden und des Kantonsgerichtes sind vollstreckbaren gerichtlichen Urteilen im Sinn von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^28] gleichgestellt.
+<sup>3</sup> Rechtskräftige Verfügungen und Entscheide der Steuerbehörden und des Kantonsgerichtes sind vollstreckbaren gerichtlichen Urteilen im Sinn von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^29] gleichgestellt.
 
 <sup>4</sup> Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
 
@@ -2090,7 +2152,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Soweit eine Notlage, die zu einem vollständigen Erlass berechtigt, schon bei der Veranlagung offensichtlich gegeben ist, kann sie im Veranlagungsverfahren berücksichtigt werden.
 
-<sup>3</sup> Soweit dieses Gesetz nichts Abweichendes regelt, sind für den Erlass die Artikel 167–167e des Bundesgesetzes über die direkte Bundessteuer[^29] sinngemäss anzuwenden. \*
+<sup>3</sup> Soweit dieses Gesetz nichts Abweichendes regelt, sind für den Erlass die Artikel 167–167e des Bundesgesetzes über die direkte Bundessteuer[^30] sinngemäss anzuwenden. \*
 
 ###### § 201 Verfahren
 
@@ -2130,13 +2192,13 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 ###### § 204 Arrest
 
-<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^30]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^31]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 
 <sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes über Schuldbetreibung und Konkurs ist nicht zulässig.
 
 ###### § 205 Löschung im Handelsregister
 
-<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv[^31] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. \*
+<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv[^32] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. \*
 
 ###### § 206 Gesetzliches Grundpfandrecht
 
@@ -2274,7 +2336,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 <sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden:
 
 - a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz,
-- b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^32] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
+- b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^33] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
 - c. nach einer Absorption (Art. 3 Abs. 1a FusG) oder Abspaltung (Art. 29 Unterabs. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretungen der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertretungen wird abgesehen und ihre Solidarhaftung entfällt.
@@ -2367,7 +2429,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 228 Verfahren
 
-<sup>1</sup> Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^33]. \*
+<sup>1</sup> Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^34]. \*
 
 <sup>2</sup> Entscheide der letzten kantonalen Instanz unterliegen der Beschwerde in Strafsachen an das Bundesgericht. \*
 
@@ -2503,26 +2565,26 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Steuergesetz vom 27. Mai 1946[^34],
-- b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928[^35].
+- a. Steuergesetz vom 27. Mai 1946[^35],
+- b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928[^36].
 
 ###### § 249 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^36] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^37] geändert:
 
-- a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911[^37],
-- b. Übertretungsstrafgesetz vom 14. September 1976[^38],
-- c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908[^39],
-- d. Gesetz über die Handänderungssteuer vom 28. Juni 1983[^40],
-- e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961[^41],
-- f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988[^42],
-- g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987[^43],
-- h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996[^44],
-- i. Gesetz über den Feuerschutz vom 5. November 1957[^45],
-- k. Energiegesetz vom 7. März 1989[^46],
-- l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^47],
-- m. Gesetz über die Familienzulagen vom 10. März 1981[^48],
-- n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961[^49].
+- a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911[^38],
+- b. Übertretungsstrafgesetz vom 14. September 1976[^39],
+- c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908[^40],
+- d. Gesetz über die Handänderungssteuer vom 28. Juni 1983[^41],
+- e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961[^42],
+- f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988[^43],
+- g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987[^44],
+- h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996[^45],
+- i. Gesetz über den Feuerschutz vom 5. November 1957[^46],
+- k. Energiegesetz vom 7. März 1989[^47],
+- l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^48],
+- m. Gesetz über die Familienzulagen vom 10. März 1981[^49],
+- n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961[^50].
 
 ## 4.3 Übergangsbestimmungen
 
@@ -2582,7 +2644,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 258b \* Anpassung des Steuerstrafrechts an die Allgemeinen Bestimmungen des StGB
 
-<sup>1</sup> Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten des Bundesgesetzes über eine Anpassung des DBG und des StHG an die Allgemeinen Bestimmungen des StGB vom 26. September 2014[^50] begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
+<sup>1</sup> Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten des Bundesgesetzes über eine Anpassung des DBG und des StHG an die Allgemeinen Bestimmungen des StGB vom 26. September 2014[^51] begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
 
 ### 4.3.7 Kapitalgewinne von Beteiligungsgesellschaften
 
@@ -2600,7 +2662,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 259a \*
 
-<sup>1</sup> Für natürliche Personen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes über die Besteuerung nach dem Aufwand vom 28. September 2012[^51] nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin § 21 Absätze 1, 2 und 6 des bisherigen Rechts.
+<sup>1</sup> Für natürliche Personen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes über die Besteuerung nach dem Aufwand vom 28. September 2012[^52] nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin § 21 Absätze 1, 2 und 6 des bisherigen Rechts.
 
 ### 4.3.9 Besteuerung stiller Reserven bei Wechsel zur ordentlichen Steuerpflicht \*
 
@@ -2640,7 +2702,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 263
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum[^52].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum[^53].
 
 K 1999 3078 | G 2000 1
 
@@ -2828,18 +2890,84 @@ K 1999 3078 | G 2000 1
 | § 95 Abs. 3 | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-029 |
 | § 95 Abs. 4 | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-029 |
 | § 100 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
+| § 101 | 17.06.2019 | 01.01.2021 | Titel geändert | G 2019-042 |
 | § 101 Abs. 1 | 14.09.2009 | 01.01.2010 | geändert | G 2009 349 |
+| § 101 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 101 Abs. 2 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
 | § 102 Abs. 2, a. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 102 Abs. 2, a. | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 102 Abs. 2, b. | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 102 Abs. 2, c. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 103 | 17.06.2019 | 01.01.2021 | Titel geändert | G 2019-042 |
+| § 103 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
 | § 103 Abs. 4 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 104 | 17.06.2019 | 01.01.2021 | Titel geändert | G 2019-042 |
+| § 104 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 104 Abs. 2 | 17.06.2019 | 01.01.2021 | aufgehoben | G 2019-042 |
+| § 104 Abs. 3 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 105 | 17.06.2019 | 01.01.2021 | Titel geändert | G 2019-042 |
+| § 105 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 105 Abs. 1, a. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 105 Abs. 1, b. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 105 Abs. 2 | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 105 Abs. 3 | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 105 Abs. 4 | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 105 Abs. 5 | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 105 Abs. 6 | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 105a | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| Titel 1.4.2 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
 | § 106 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 106 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 107 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 108 Abs. 3 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 108 Abs. 3, a. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 108 Abs. 3, b. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
 | § 109 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 109 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 109 Abs. 3 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 110 Abs. 3 | 09.03.2009 | 01.01.2009 | geändert | G 2009 321 |
 | § 111a | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 112 | 17.06.2019 | 01.01.2021 | Titel geändert | G 2019-042 |
 | § 112 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 112 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 112 Abs. 1, a. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 112 Abs. 1, b. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 112 Abs. 1, c. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 112 Abs. 2 | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 112 Abs. 3 | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 112a | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 113 | 17.06.2019 | 01.01.2021 | Titel geändert | G 2019-042 |
+| § 113 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
 | § 114 Abs. 1, d. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 114 Abs. 1, d. | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
 | § 114 Abs. 1, e. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 114 Abs. 2 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 114 Abs. 4 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 115 Abs. 2 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 115 Abs. 3 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 116 | 17.06.2019 | 01.01.2021 | Titel geändert | G 2019-042 |
+| § 116 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 116 Abs. 1, a. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 116 Abs. 1, b. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 116 Abs. 1, c. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 116 Abs. 2 | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 116 Abs. 3 | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 116 Abs. 4 | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 117 | 17.06.2019 | 01.01.2021 | Titel geändert | G 2019-042 |
+| § 117 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 117 Abs. 2 | 17.06.2019 | 01.01.2021 | aufgehoben | G 2019-042 |
+| § 117 Abs. 3 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 117 Abs. 4 | 17.06.2019 | 01.01.2021 | aufgehoben | G 2019-042 |
+| § 118 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 118 Abs. 1, a. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 118 Abs. 1, b. | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 118 Abs. 1<sup>bis</sup> | 17.06.2019 | 01.01.2021 | eingefügt | G 2019-042 |
+| § 120 Abs. 3 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 122 | 17.06.2019 | 01.01.2021 | Titel geändert | G 2019-042 |
+| § 122 Abs. 1 | 17.06.2019 | 01.01.2021 | geändert | G 2019-042 |
+| § 122 Abs. 2 | 17.06.2019 | 01.01.2021 | aufgehoben | G 2019-042 |
+| § 122 Abs. 3 | 17.06.2019 | 01.01.2021 | aufgehoben | G 2019-042 |
+| § 122 Abs. 4 | 17.06.2019 | 01.01.2021 | aufgehoben | G 2019-042 |
 | § 124 Abs. 2 | 25.01.2010 | 01.01.2013 | geändert | G 2010 57 |
 | § 125 | 25.01.2010 | 01.01.2013 | geändert | G 2010 57 |
 | § 126 Abs. 2 | 17.06.2019 | 01.01.2020 | geändert | G 2019-042 |
@@ -3239,6 +3367,72 @@ K 1999 3078 | G 2000 1
 | 17.06.2019 | 01.01.2020 | § 93 Abs. 4 | eingefügt | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | § 94 | aufgehoben | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | § 95 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 101 | Titel geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 101 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 101 Abs. 2 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 102 Abs. 2, a. | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 102 Abs. 2, b. | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 102 Abs. 2, c. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 103 | Titel geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 103 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 104 | Titel geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 104 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 104 Abs. 2 | aufgehoben | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 104 Abs. 3 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 105 | Titel geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 105 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 105 Abs. 1, a. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 105 Abs. 1, b. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 105 Abs. 2 | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 105 Abs. 3 | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 105 Abs. 4 | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 105 Abs. 5 | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 105 Abs. 6 | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 105a | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | Titel 1.4.2 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 106 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 107 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 108 Abs. 3 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 108 Abs. 3, a. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 108 Abs. 3, b. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 112 | Titel geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 112 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 112 Abs. 1, a. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 112 Abs. 1, b. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 112 Abs. 1, c. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 112 Abs. 2 | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 112 Abs. 3 | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 112a | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 113 | Titel geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 113 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 114 Abs. 1, d. | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 114 Abs. 2 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 114 Abs. 4 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 115 Abs. 2 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 115 Abs. 3 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 116 | Titel geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 116 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 116 Abs. 1, a. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 116 Abs. 1, b. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 116 Abs. 1, c. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 116 Abs. 2 | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 116 Abs. 3 | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 116 Abs. 4 | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 117 | Titel geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 117 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 117 Abs. 2 | aufgehoben | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 117 Abs. 3 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 117 Abs. 4 | aufgehoben | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 118 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 118 Abs. 1, a. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 118 Abs. 1, b. | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 118 Abs. 1<sup>bis</sup> | eingefügt | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 120 Abs. 3 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 122 | Titel geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 122 Abs. 1 | geändert | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 122 Abs. 2 | aufgehoben | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 122 Abs. 3 | aufgehoben | G 2019-042 |
+| 17.06.2019 | 01.01.2021 | § 122 Abs. 4 | aufgehoben | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | § 126 Abs. 2 | geändert | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | § 146 Abs. 3 | geändert | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | Titel 4.3.9 | eingefügt | G 2019-042 |
@@ -3270,31 +3464,32 @@ K 1999 3078 | G 2000 1
 [^22]: AS 2017 2745; SR 812.21
 [^23]: SR 910.1
 [^24]: Gemäss Gesetz über die Korporationen vom 9. Dezember 2013, in Kraft seit dem 1. Juli 2014 (G 2014 53), wurde im Titel sowie in § 100 die Bezeichnung «Korporationsgemeinden» durch «Korporationen» ersetzt.
-[^25]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 114–117, 119, 120, 122, 124–127, 131, 133, 134, 150, 158–161, 164–167, 170, 175, 178, 181, 189, 202, 203, 205, 207, 209, 218, 220 und 222 die Bezeichnungen «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
-[^26]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den Zwischentiteln vor den §§ 128 und 164 sowie in den §§ 128, 137, 154, 165–167, 198, 209, 220 und 222 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^27]: SRL Nr. 40
-[^28]: SR 281.1
-[^29]: SR 642.11
-[^30]: SR 281.1
-[^31]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
-[^32]: SR 221.301
-[^33]: SR 312.0
-[^34]: G XIII 243 (SRL Nr. 620)
-[^35]: G XI 117 (SRL Nr. 186)
-[^36]: Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
-[^37]: SRL Nr. 200
-[^38]: SRL Nr. 300
-[^39]: SRL Nr. 630
-[^40]: SRL Nr. 645
-[^41]: SRL Nr. 647
-[^42]: SRL Nr. 861
-[^43]: SRL Nr. 610
-[^44]: SRL Nr. 650
-[^45]: SRL Nr. 740
-[^46]: SRL Nr. 773
-[^47]: SRL Nr. 866
-[^48]: SRL Nr. 885
-[^49]: SRL Nr. 626
-[^50]: AS 2015 779
-[^51]: AS 2013 779
-[^52]: Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).
+[^25]: SR 831.10
+[^26]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 114–117, 119, 120, 122, 124–127, 131, 133, 134, 150, 158–161, 164–167, 170, 175, 178, 181, 189, 202, 203, 205, 207, 209, 218, 220 und 222 die Bezeichnungen «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
+[^27]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den Zwischentiteln vor den §§ 128 und 164 sowie in den §§ 128, 137, 154, 165–167, 198, 209, 220 und 222 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^28]: SRL Nr. 40
+[^29]: SR 281.1
+[^30]: SR 642.11
+[^31]: SR 281.1
+[^32]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
+[^33]: SR 221.301
+[^34]: SR 312.0
+[^35]: G XIII 243 (SRL Nr. 620)
+[^36]: G XI 117 (SRL Nr. 186)
+[^37]: Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
+[^38]: SRL Nr. 200
+[^39]: SRL Nr. 300
+[^40]: SRL Nr. 630
+[^41]: SRL Nr. 645
+[^42]: SRL Nr. 647
+[^43]: SRL Nr. 861
+[^44]: SRL Nr. 610
+[^45]: SRL Nr. 650
+[^46]: SRL Nr. 740
+[^47]: SRL Nr. 773
+[^48]: SRL Nr. 866
+[^49]: SRL Nr. 885
+[^50]: SRL Nr. 626
+[^51]: AS 2015 779
+[^52]: AS 2013 779
+[^53]: Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).
