@@ -1,0 +1,553 @@
+---
+jurisdiction: "AI"
+number: "810.014"
+title: "Arbeitszeitreglement"
+lang: "de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193872/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/33289"
+format: "pdf"
+---
+
+Kanton Appenzell Innerrhoden
+
+810.014
+
+Arbeitszeitreglement
+vom 7. Januar 2021 (Stand 1. Januar 2021)
+Der Verwaltungsrat des Gesundheitszentrums Appenzell
+erlässt gestützt auf Art. 7 Abs. 2 des Gesetzes über das Gesundheitszentrum Appenzell vom 29. April 2018 (abgekürzt GGZ) das folgende Arbeitszeitreglement:
+
+I. Allgemeines
+Art. 1
+
+Geltungsbereich und Grundsatz
+
+Die nachfolgenden Regelungen zur Arbeitszeit gelten für alle Mitarbeitenden der vom Gesundheitszentrum Appenzell betriebenen Institutionen
+(nachfolgend "Arbeitgeber").
+1
+
+Die Arbeitszeitregelungen für die Kantonsangestellten, insbesondere
+Art. 21 PeV und Art. 33b, Art. 52 bis Art. 62b des Standeskommissionsbeschlusses zur Personalverordnung des Kantons Appenzell Innerhoden (abgekürzt StKB PeV) sowie die Arbeits- und Ruhezeitvorschriften des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel vom 13. März
+1964 (Arbeitsgesetz) sind nicht anwendbar.
+2
+
+3
+
+Die Mitarbeitenden arbeiten in einem Jahresarbeitszeitmodell.
+
+Die Jahresarbeitszeit bezweckt eine optimale Anpassung der Arbeitszeit an
+variable Arbeitsvolumen und eine flexiblere Arbeitsplanung und -organisation.
+4
+
+Für die Mitarbeitenden im Stundenlohn gelangen Art. 2, Art. 9, Art. 17
+Abs. 3 und Art. 19 bis Art. 22 nicht zur Anwendung.
+5
+
+Art. 2
+
+Jahressollarbeitszeit
+
+Die Berechnungsperiode für die Jahressollarbeitszeit dauert 12 Monate,
+vom 1. Januar bis 31. Dezember.
+1
+
+Die Jahressollarbeitszeit basiert auf folgenden durchschnittlichen wöchentlichen Sollarbeitszeiten:
+2
+
+a)
+
+Ärztinnen und Ärzte
+
+48 Stunden
+1
+
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+810.014
+b)
+
+Kanton Appenzell Innerrhoden
+
+Übrige Mitarbeitende
+
+42.5 Stunden
+
+Die durchschnittliche tägliche Sollarbeitszeit beträgt ein Fünftel der durchschnittlichen wöchentlichen Sollarbeitszeit.
+3
+
+Die massgebende Jahressollarbeitszeit unter Berücksichtigung der Feiertage im jeweiligen Kalenderjahr wird den Mitarbeitenden zu Beginn des Kalenderjahrs bekannt gegeben.
+4
+
+Bei Teilzeitmitarbeitenden erfolgt eine Reduktion der Jahressollarbeitszeit
+entsprechend dem vereinbarten Beschäftigungsgrad. Bei Ein- und Austritten
+innerhalb der Berechnungsperiode wird die Jahressollarbeitszeit anteilsmässig berechnet.
+5
+
+Aufgrund der Jahresarbeitszeit können unterschiedliche Arbeitszeiten innerhalb der Berechnungsperiode ausgeglichen werden. Die monatlichen
+Lohnzahlungen an die Mitarbeitenden erfolgen gleichmässig und unabhängig von Arbeitszeitschwankungen.
+6
+
+Art. 3
+1
+
+Pausen
+
+Die Arbeit ist durch Pausen von folgender Mindestdauer zu unterbrechen:
+
+Bei Arbeitspensen von
+a)
+b)
+c)
+
+mehr als 5.5 Stunden/Tag
+mehr als 7 Stunden/Tag
+mehr als 9 Stunden/Tag
+
+Mindestpause: 15 Minuten
+Mindestpause: 30 Minuten
+Mindestpause: 60 Minuten
+
+Für die Bemessung der Pause ist die durchschnittliche tägliche Arbeitszeit
+massgebend. Die Pausen sind um die Mitte der Arbeitszeit anzusetzen.
+Pausen von mehr als einer halben Stunde dürfen aufgeteilt werden. Entsteht
+vor oder nach einer Pause eine Teilarbeitsperiode von mehr als 5.5 Stunden, ist für diese eine zusätzliche Pause nach Abs. 1 zu beziehen. Die Mindestpausen nach Abs. 1 sind zwingend zu beziehen und werden in jedem
+Fall in diesem Umfang von der Arbeitszeit abgezogen.
+2
+
+Die Mitarbeitenden haben zusätzlich zu den Mindestpausen nach Abs. 1
+pro Arbeitsperiode von 4.8 Stunden (Ärzte) bzw. 4.25 Stunden (übrige Mitarbeitende) Anspruch auf 15 Minuten bezahlte Pause. Bei Nichtbezug dieser
+Pausen besteht kein Anspruch auf Nachbezug oder Zeitgutschrift. Müssen
+die Mitarbeitenden auf Anordnung des Arbeitgebers die Pause am Arbeitsplatz verbringen, werden die Pausen bezahlt.
+3
+
+Die übrigen Pausen sind nicht bezahlt und werden nicht an die Arbeitszeit
+angerechnet.
+4
+
+2
+
+Kanton Appenzell Innerrhoden
+Art. 4
+
+810.014
+
+Geschäftsreisen
+
+Geschäftsreisen werden mit der effektiven Reise- und Arbeitszeit an die
+Arbeitszeit angerechnet, höchstens jedoch mit 9.6 Stunden (Ärztinnen und
+Ärzte) bzw. 8.5 Stunden (übrige Mitarbeitende) pro Tag. Zeit, die die Mitarbeitenden während der Geschäftsreise zur freien Verfügung haben (bspw.
+Pausen), wird pro Zeitperiode von 4.8 Stunden (Ärztinnen und Ärzte) bzw.
+4.25 Stunden (übrige Mitarbeitende) im Umfang von 15 Minuten an die bezahlte Arbeitszeit angerechnet; im Übrigen ist die frei zur Verfügung stehende Zeit nicht bezahlt.
+1
+
+Bei Reisen vom Wohnort der Mitarbeitenden an den Einsatzort (bzw. von
+dort zurück an den Wohnort) gilt nur der den üblichen Arbeitsweg überschreitende Teil der Reise als Arbeitszeit.
+2
+
+Art. 5
+
+Fort- und Weiterbildungen
+
+Die Anrechnung der für Fort- und Weiterbildungen aufgewendeten Zeit an
+die Arbeitszeit wird im Weiterbildungsreglement geregelt.
+1
+
+Art. 6
+
+Umkleidezeit
+
+Die Zeit, die die Mitarbeitenden benötigen, um in den Räumlichkeiten des
+Arbeitgebers die Dienstkleider zu wechseln, wird pauschal mit insgesamt
+10 Minuten (2 x 5 Minuten) pro Tag an die Arbeitszeit angerechnet.
+1
+
+Art. 7
+
+Stillzeit
+
+Den stillenden Mitarbeiterinnen werden die für das Stillen oder für das Abpumpen der Milch erforderlichen Zeit frei gegeben. Davon wird im
+1. Lebensjahr des Kindes als Arbeitszeit angerechnet:
+1
+
+a)
+b)
+c)
+Art. 8
+
+bei einer täglichen Arbeitszeit von 4 Stunden:
+bei einer täglichen Arbeitszeit von mehr als 4 Stunden:
+bei einer täglichen Arbeitszeit von mehr als 7 Stunden:
+
+30 Minuten
+60 Minuten
+90 Minuten
+
+Anrechnung bezahlte Absenzen
+
+Bezahlte Absenzen (bspw. krankheits- und unfallbedingte Arbeitsverhinderungen, Ferien, bezahlter Urlaub) werden während maximal 30 Kalendertagen mit der im Einsatzplan eingeplanten Zeit an die Arbeitszeit angerechnet.
+1
+
+3
+
+810.014
+
+Kanton Appenzell Innerrhoden
+
+Sind die Arbeitszeiten nicht eingeplant oder dauert die bezahlte Absenz
+länger als 30 Kalendertage, wird diese entsprechend dem vereinbarten Beschäftigungsgrad an die Arbeitszeit angerechnet.
+2
+
+Art. 9
+
+Zeitsaldo und allgemeine Ausgleichsregeln
+
+Der Zeitsaldo ist die positive (Mehrstunden) oder negative (Minusstunden)
+Differenz zwischen der Soll- und der Ist-Arbeitszeit.
+1
+
+Mehrstunden sind mit Freizeit von gleicher Dauer auszugleichen und Minusstunden sind nachzuarbeiten.
+2
+
+Der Arbeitgeber ist jederzeit - auch kurzfristig - berechtigt, den Ausgleich
+von Mehrstunden anzuordnen. Der Arbeitgeber ist jederzeit - auch kurzfristig
+- berechtigt, Minusstunden oder- soweit für den Mitarbeitenden zumutbar,
+das Nacharbeiten von Minusstunden anzuordnen.
+3
+
+II. Besondere Arbeitszeiten, Lohnzulagen und Zeitzuschläge
+Art. 10
+
+Allgemeines
+
+Die Mitarbeitenden haben entsprechend ihrer Funktion gemäss Einsatzplanung oder auf Anordnung des Arbeitgebers Arbeit in der Nacht, an Samstagen, Sonntagen und Feiertagen sowie Pikettdienste zu leisten. Im Notfallund im Rettungsdienst ist Arbeit im 2 x 12-Stunden- bzw. 24-Stundenbetrieb
+zu leisten.
+1
+
+Lohnzulagen und Zeitzuschläge werden nur für vorgängig eingeplante bzw.
+vom Arbeitgeber angeordnete oder nachträglich genehmigte besondere
+Arbeitszeiten ausgerichtet.
+2
+
+Art. 11
+
+Arbeit während besonderen Arbeitszeiten
+
+Es werden folgende Lohnzulagen pro Arbeitsstunde, bzw. Zeitzuschläge
+für Arbeit während den nachfolgend definierten besonderen Arbeitszeiten
+ausgerichtet:
+1
+
+Besondere Arbeitszeiten
+(Arbeitszeitkategorien)
+
+Lohnzulage pro Arbeitsstun- Zeitzuschlag
+de (CHF brutto)
+
+Nacht (19:00 bis 7:00 Uhr)
+
+6.20
+
+-
+
+Nacht (22:30 bis 7:00 Uhr)
+
+-
+
+10%
+
+4
+
+810.014
+
+Kanton Appenzell Innerrhoden
+Besondere Arbeitszeiten
+(Arbeitszeitkategorien)
+
+Lohnzulage pro Arbeitsstun- Zeitzuschlag
+de (CHF brutto)
+
+Samstag, Sonntag, Feiertag
+(7:00 bis 19:00 Uhr)
+
+6.20
+
+-
+
+Eine Kumulation einer Lohnzulage einer Arbeitszeitkategorie mit einer
+Lohnzulage einer anderen Arbeitszeitkategorie ist ausgeschlossen.
+2
+
+Art. 12
+
+Pikettdienst ausserhalb der Räumlichkeiten des Arbeitgebers
+
+Beim Pikettdienst ausserhalb der Räumlichkeiten des Arbeitgebers halten
+sich die Mitarbeitenden in ihrer Freizeit jederzeit für allfällige Piketteinsätze
+für Hilfeleistung in Notsituationen, die Behebung von Störungen oder für
+ähnliche Sonderereignisse bereit.
+1
+
+Der Pikettdienst richtet sich nach den jeweiligen Piketteinsatzplänen, die
+den Mitarbeitenden rechtzeitig bekannt gegeben werden.
+2
+
+Art. 13
+
+Pikettbereitschaft und -einsatz
+
+Die Pikettbereitschaft, das heisst die Bereitschaft, in der Freizeit und ausserhalb der Räumlichkeiten des Arbeitgebers während eines bestimmten
+Zeitraums für den Arbeitgeber erreichbar zu sein, um Piketteinsätze zu leisten, wird mit einer Lohnzulage von brutto CHF 3.20 pro Stunde, in der Pikettbereitschaft geleistet wird, vergütet.
+1
+
+Die im Rahmen des Pikettdienstes ausserhalb der Räumlichkeiten des
+Arbeitgebers zur Verfügung gestellte Zeit wird soweit an die Arbeitszeit
+angerechnet, als die Mitarbeitenden tatsächlich zur Arbeit herangezogen
+werden und einen Piketteinsatz zu leisten haben. Eine allfällige Wegzeit zu
+und von der Arbeit ist in diesem Fall an die Arbeitszeit anzurechnen. Die Interventionszeit (Zeitspanne zwischen dem Einsatzaufruf an die Mitarbeitenden und ihrem Eintreffen am Arbeitsort) wird vom Arbeitgeber angeordnet.
+2
+
+Die Lohnzulagen und Zeitzuschläge für tatsächliche geleistete Piketteinsätze während besonderen Arbeitszeiten richten sich nach Art. 11.
+3
+
+Die Lohnzulage für die Pikettbereitschaft nach Art. 13 Abs. 1 ist während
+des Piketteinsatzes nicht geschuldet.
+4
+
+5
+
+810.014
+Art. 14
+
+Kanton Appenzell Innerrhoden
+2 x 12-Stunden- und 24-Stundenbetrieb des Notfall- und Rettungsdiensts
+
+Die Mitarbeitenden im Notfall- und Rettungsdienst können in einem 2 x 12Stunden- oder in einem 24-Stundenbetrieb eingesetzt werden.
+1
+
+Beim 2 x 12-Stundenbetrieb werden pro Dienst 11 Stunden, beim 24-Stundenbetrieb werden 22 Stunden an die Arbeitszeit angerechnet.
+2
+
+Die Lohnzulagen und die Zeitzuschläge für die Arbeit oder Einsatzbereitschaft während besonderen Arbeitszeiten richten sich nach Art. 11.
+3
+
+4
+
+Die Pausenregelung nach Art. 3 gelangt nicht zur Anwendung.
+
+Art. 15
+
+Lohnzulagen bei bezahlten Absenzen und besonderen Vergütungen
+
+Die Ausrichtung der Lohnzulagen bei unverschuldeten Arbeitsverhinderungen zufolge Krankheit, Schwangerschaft und Unfall dauert für die Zeit der
+Lohnfortzahlung fort. Der Betrag der Lohnzulagen entspricht dem Durchschnitt der in den vorhergehenden 12 Monaten ausgerichteten Lohnzulagen
+oder, bei kürzerem Arbeitsverhältnis, dem Durchschnitt der während des
+Arbeitsverhältnisses ausgerichteten Lohnzulagen.
+1
+
+Auf den regelmässigen Lohnzulagen nach Art. 11 und Art. 13 Abs. 1 wird
+als Ausgleich für den Wegfall der Lohnzulagen während der Ferien ein Ferienzuschlag aufgerechnet. Dieser beträgt 10.64% der regelmässigen Lohnzulagen bei einem Ferienanspruch von fünf Wochen und 13.04% der regelmässigen Lohnzulagen bei einem Ferienanspruch von sechs Wochen.
+2
+
+Im Übrigen werden die Lohnzulagen nur für tatsächlich geleistete Arbeit
+ausgerichtet. Keine Lohnzulagen werden insbesondere bezahlt während des
+Mutterschafts- und Vaterschaftsurlaubs, obligatorischen Diensten und bezahltem Urlaub.
+3
+
+Bei besonderen Vergütungen, wie Entschädigung von Mehrstunden,
+Treueprämien oder Lohnnachgenuss beim Tod der Mitarbeiterin oder des
+Mitarbeitenden, werden die Lohnzulagen nicht berücksichtigt.
+4
+
+Art. 16
+
+Auszahlung der Lohnzulagen
+
+Die Lohnzulagen werden aufgrund der im Vormonat geleisteten bzw. bei
+unverschuldeter Arbeitsverhinderung nach Art. 15 Abs. 1 im Vormonat anzurechnenden Lohnzulagen per Monatsende ausbezahlt.
+1
+
+6
+
+Kanton Appenzell Innerrhoden
+
+810.014
+
+Der Ferienzuschlag auf den Lohnzulagen nach Art. 15 Abs. 2 wird separat
+ausgewiesen und zusammen mit den Lohnzulagen laufend ausbezahlt. Für
+den Ferienbezug werden keine Lohnzulagen ausbezahlt.
+2
+
+III. Einsatzpläne, Anordnung der Arbeitszeit und
+Arbeitszeiterfassung
+Art. 17
+
+Einsatzpläne und Anordnung der Arbeitszeit
+
+Die Arbeitszeiten der Mitarbeitenden richten sich nach den vom Arbeitgeber vorgegebenen Einsatzplänen bzw. nach dessen Anordnungen.
+1
+
+Die tägliche Arbeitszeit wird über die Einsatzplanung bzw. nach den Anordnungen des Arbeitgebers dem Arbeitsvolumen angepasst. Entsprechend
+richten sich die Arbeitszeiten der Mitarbeitenden nach den Einsatzplänen,
+die ihm so früh wie möglich zur Verfügung gestellt werden bzw. den Anordnungen des Arbeitgebers.
+2
+
+Die Kompensation von Mehrstunden mit Freizeit von gleicher Dauer, die
+Anordnung von Minusstunden und das Nacharbeiten von Minusstunden erfolgt über die Einsatzplanung bzw. nach den Anordnungen des Arbeitgebers.
+3
+
+Art. 18
+
+Arbeitszeiterfassung
+
+Die Mitarbeitenden erfassen die Arbeitszeit nach den Weisungen des
+Arbeitgebers.
+1
+
+Die Mitglieder der Geschäftsleitung und der ärztlichen Leitung sind nicht
+verpflichtet, die Arbeitszeit zu erfassen.
+2
+
+IV. Zeitsaldi
+A. Geschäftsleitung und ärztliche Leitung
+Art. 19
+
+Zeitsaldo per 31. Dezember
+
+Per 31. Dezember bestehende Mehrstunden verfallen entschädigungslos
+zulasten der Mitarbeitenden; sie sind mit dem Lohn abgegolten.
+1
+
+7
+
+810.014
+
+Kanton Appenzell Innerrhoden
+
+Per 31. Dezember bestehende Minusstunden werden auf das Folgejahr
+übertragen und sind so rasch wie möglich nachzuarbeiten.
+2
+
+Art. 20
+
+Zeitsaldo per Beendigung des Arbeitsverhältnisses
+
+Per Beendigung des Arbeitsverhältnisses nicht ausgeglichene Mehrstunden verfallen entschädigungslos zulasten der Mitarbeitenden; sie sind mit
+dem Lohn abgegolten.
+1
+
+Per Beendigung des Arbeitsverhältnisses ausgewiesene Minusstunden
+werden vom Lohn abgezogen, sofern die Minusstunden von den Mitarbeitenden zu verantworten sind. Sind die Minusstunden nicht von den Mitarbeitenden zu verantworten, verfallen sie zulasten des Arbeitgebers.
+2
+
+B. Mitarbeitende (ohne Geschäftsleitung und ärztliche Leitung)
+Art. 21
+
+Zeitsaldo per 31. Dezember
+
+Per 31. Dezember bestehende Mehrstunden werden im Umfang von maximal 50 Mehrstunden auf das Folgejahr übertragen und sind so rasch wie
+möglich durch Freizeit von gleicher Dauer zu auszugleichen. Die 50 Mehrstunden übersteigenden Mehrstunden werden auf der Basis des Monatsgrundlohnes (brutto), ohne Anteil 13. Monatslohn, ohne Lohnzulagen und
+ohne Zuschlag im Januar des Folgejahrs ausbezahlt. Die Auszahlung muss
+vorgängig durch die Geschäftsleitung genehmigt werden.
+1
+
+Per 31. Dezember bestehende Minusstunden werden im Umfang von maximal 50 Minusstunden auf das Folgejahr übertragen und sind so rasch wie
+möglich nachzuarbeiten. Die 50 Minusstunden übersteigenden Minusstunden werden vom Lohn abgezogen, sofern sie von den Mitarbeitenden zu
+verantworten sind. Sind die 50 Minusstunden übersteigenden Minusstunden
+nicht von den Mitarbeitenden zu verantworten, verfallen sie zulasten des
+Arbeitgebers.
+2
+
+Bei Teilzeitmitarbeitenden reduzieren sich die ins Folgejahr zu übertragenden Mehr- und Minusstunden entsprechend dem vereinbarten Beschäftigungsgrad.
+3
+
+8
+
+Kanton Appenzell Innerrhoden
+Art. 22
+
+810.014
+
+Zeitsaldo per Beendigung des Arbeitsverhältnisses
+
+Per Beendigung des Arbeitsverhältnisses bestehende Mehrstunden werden auf der Basis des Monatsgrundlohns (brutto) ohne Anteil 13. Monatslohn, ohne Lohnzulagen und ohne Zuschlag im Folgemonat nach Beendigung des Arbeitsverhältnisses ausbezahlt.
+1
+
+Per Beendigung des Arbeitsverhältnisses bestehende Minusstunden werden vom Lohn abgezogen, sofern die Minusstunden von den Mitarbeitenden
+zu verantworten sind. Sind die Minusstunden nicht von den Mitarbeitenden
+zu verantworten, verfallen sie zulasten des Arbeitgebers.
+2
+
+V. Schlussbestimmungen
+Art. 23
+
+Aufhebung bisherigen Rechts
+
+Das vorliegende Arbeitszeitreglement hebt alle früheren personalrechtlichen Arbeitszeitbestimmungen und Regelungen zu den Lohnzulagen, den
+Zeitzuschlägen sowie zur Zeitkompensation auf. Es werden insbesondere
+die Art. 3 bis Art. 7 und Art. 11 der Personalregelungen für das Kantonale
+Spital und das Pflegeheim Appenzell vom 26. Januar 2010 aufgehoben.
+1
+
+Art. 24
+
+Inkrafttreten
+
+Dieser Beschluss tritt unter Vorbehalt der Genehmigung durch die Standeskommission am 1. Januar 2021 in Kraft.
+1
+
+9
+
+810.014
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+07.01.2021
+
+01.01.2021
+
+Erlass
+
+Erstfassung
+
+2020-59
+
+10
+
+810.014
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+07.01.2021
+
+01.01.2021
+
+Erstfassung
+
+2020-59
+
+11
