@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/25923/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192680/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 635.1.1
 Loi sur les droits de mutation et les droits sur les gages
 immobiliers (LDMG)
-du 01.05.1996 (version entrée en vigueur le 01.04.2019)
+du 01.05.1996 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 15 al. 1 de la Constitution du canton de Fribourg du 7 mai 1857;
@@ -55,24 +55,26 @@ Droits de mutation et droits sur les gages immobiliers – L
 Art. 3
 Transferts immobiliers – En général
 1
-Sont considérés comme transferts immobiliers:
+Sont considérées comme transferts immobiliers:
 a) toute acquisition de la propriété juridique d'un immeuble, y compris la
 constitution de droits distincts et permanents immatriculés au registre
 foncier;
-b) la constitution de droits d'usufruit ou d'habitation ainsi que la constitution et la cession de droits de superficie;
-c) la constitution et la cession d'un droit d'exploitation de la substance d'un
-immeuble, notamment les mines, les carrières, les gravières, les tourbières.
+b) la constitution de droits d'usufruit ou d'habitation ainsi que la constitution et la cession de droits de superficie et de droits d'usage de places de
+parc, de terrasses, de balcons et de locaux annexes;
+c) …
 2
 Le renouvellement ou la prolongation de droits visés à l'alinéa 1 valent
 constitution.
 Art. 4
 Transferts immobiliers – Cas particuliers
 1
-Sont assimilées à des transferts immobiliers:
+Sont assimilés à des transferts immobiliers:
 a) l'acquisition résultant d'un changement des personnes au sein d'une
 communauté en main commune ou d'une modification des parts des
 personnes composant cette communauté, notamment à l'occasion d'un
 partage;
+a1) l'exercice d'un droit préalablement acquis portant sur l'exploitation de la
+substance d'un immeuble, notamment les mines, les carrières, les gravières, les tourbières;
 b) l'acquisition d'une construction consécutive à l'extinction ou au retour
 relatifs à un droit de superficie;
 c) la cession du droit d'acquérir un immeuble ou une part d'immeuble ainsi
@@ -86,25 +88,22 @@ majorité;
 f)
 toute opération juridique effectuée pour éluder le prélèvement de droits
 ou de centimes additionnels.
+
+2
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 5
 Gages immobiliers
 1
 Les droits sur les gages immobiliers sont prélevés lors:
 a) de la constitution d'une hypothèque, d'une cédule hypothécaire ou d'une
 lettre de rente;
-2
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-b)
-c)
-
-635.1.1
-
-de l'augmentation du montant du gage;
-de la cession d'un gage immobilier servant à garantir des prêts consentis
+b) de l'augmentation du montant du gage;
+c) de la cession d'un gage immobilier servant à garantir des prêts consentis
 par la Confédération en application de la législation sur l'encouragement de la construction et de l'accession à la propriété.
-
 Art. 6
 Immeubles
 1
@@ -131,34 +130,37 @@ Exonérations – Transferts immobiliers
 Sont exonérés des droits de mutation:
 a) les transferts immobiliers à des établissements ou corporations de droit
 public cantonal, ou à des groupements de telles corporations, dans la
-mesure où les immeubles sont affectés à un but d'éducation, d'instruction et de santé publiques ou d'aide et de prévoyance sociales;
-b) les transferts immobiliers aux corporations ecclésiastiques et aux personnes juridiques canoniques reconnues de droit public, dans la mesure
-où les immeubles sont directement et irrévocablement affectés à un but
-religieux, éducatif ou social;
+mesure où les immeubles sont directement et durablement affectés à un
+but d'éducation, d'instruction et de santé publiques ou d'aide et de prévoyance sociales;
 
 3
 
 Droits de mutation et droits sur les gages immobiliers – L
 
-c)
-
 635.1.1
 
-les transferts immobiliers à des institutions privées, dans la mesure où
+a1) les transferts immobiliers aux communes, aux associations de communes, aux bourgeoisies et aux agglomérations, dans la mesure où les
+immeubles sont directement et durablement affectés à des fins publiques;
+b) les transferts immobiliers aux corporations ecclésiastiques et aux personnes juridiques canoniques reconnues de droit public, dans la mesure
+où les immeubles sont directement et irrévocablement affectés à un but
+religieux, éducatif ou social;
+c) les transferts immobiliers à des institutions privées, dans la mesure où
 les immeubles sont directement et irrévocablement affectés à un but
 d'utilité publique dans le domaine de l'instruction et de la santé publiques ou de l'aide et de la prévoyance sociales et aident ainsi les collectivités publiques du canton dans leurs tâches légalement prescrites;
 d) les transferts immobiliers effectués à titre de dotation d'institutions de
 prévoyance professionnelle conformes à la législation spéciale, pour autant qu'ils portent sur des objets destinés à être affectés durablement et
 exclusivement à la prévoyance en faveur du personnel;
-e) les transferts immobiliers en cas de restructuration au sens des articles 8
-al. 3 et 24 al. 3 et 3quater de la loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes;
-bis
-e ) les transferts immobiliers au sens de l'article 4 let. e dans une société
+e) les transferts immobiliers en cas de restructuration au sens des articles
+20 al. 1 et 103 al. 1 et 4 de la loi du 6 juin 2000 sur les impôts cantonaux directs; les droits de mutation sont prélevés en cas de réalisation
+des conditions d'un rappel d'impôt au sens des articles 20 al. 2 et 103 al.
+3 et 5 de la loi du 6 juin 2000 sur les impôts cantonaux directs;
+ebis) les transferts immobiliers au sens de l'article 4 let. e dans une société
 immobilière dont les immeubles représentent le principal actif, dans la
 mesure où la société les affecte en tout ou en partie à l'exploitation de
 son commerce ou de son industrie;
 f)
 les transferts immobiliers entre parents en ligne directe ou entre époux;
+f1) les transferts immobiliers tenant lieu de partage entre ex-époux, lorsqu'ils portent sur le logement familial occupé par l'un ou l'autre des exépoux;
 g) les transferts immobiliers dans la mesure où ces derniers éteignent une
 obligation d'entretien ou d'aliments fondée sur le droit de la famille ou
 une obligation d'indemnisation fondée sur le droit du divorce;
@@ -166,7 +168,14 @@ h) les transferts immobiliers tenant lieu de partage total ou partiel entre pare
 lorsqu'ils sont opérés entre ces parents et le conjoint survivant; ils sont
 également exonérés s'ils sont opérés entre ces parents et le conjoint divorcé lorsqu'ils portent sur des objets acquis sur la base d'un jugement
 de divorce;
+4
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 i)
+
 la transformation d'une forme de propriété collective immobilière en
 une autre forme, sans que les personnes ni les parts changent;
 j)
@@ -177,14 +186,7 @@ dans la mesure où, pour les personnes physiques qui en détiennent directement 
 par ailleurs exonérés les transferts juridiques d'immeubles d'une société
 immobilière à un détenteur de droits de participation revêtant la qualité
 de personne physique, en proportion de ses droits et en cas de liquidation totale de la société;
-4
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 l)
-
 les transferts immobiliers déterminés par des opérations d'améliorations
 foncières et visés par le service en charge des améliorations foncières 1)
 ou le Service des forêts et de la nature ainsi que les transferts de propriétés réalisés en vue d'une régularisation peu importante de limites
@@ -210,7 +212,19 @@ Débiteurs
 1
 Les droits et les centimes additionnels sont dus:
 a) par l'acquéreur en cas de transfert immobilier;
-b) par les copermutants en cas d'échange; pour la soulte éventuelle, par le
+1)
+
+Actuellement: Service de l'agriculture.
+
+5
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
+b)
+
+par les copermutants en cas d'échange; pour la soulte éventuelle, par le
 débiteur de cette dernière;
 c) par le bénéficiaire en cas de constitution de droits réels limités ou de
 mise à disposition du droit d'exploitation d'un immeuble et par le cessionnaire en cas de cession de tels droits;
@@ -222,16 +236,6 @@ e) par le propriétaire de l'objet du gage en matière de gage immobilier.
 S'il y a plusieurs débiteurs, ils sont solidairement responsables du paiement.
 3
 Les héritiers répondent solidairement, jusqu'à concurrence de leur part héréditaire, du paiement des droits et des centimes additionnels dus par le défunt.
-1)
-
-Actuellement: Service de l'agriculture.
-
-5
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 2 Bases de calcul des droits
 Art. 12
 Transferts immobiliers – Principes
@@ -263,19 +267,18 @@ b) Vente clés en main ou liée à un contrat d'entreprise
 En cas de vente d'un immeuble clés en main, ou de vente liée à un contrat
 d'entreprise, les droits sont calculés sur le prix global, à savoir le prix du ter rain et le prix de l'ouvrage terminé. La réquisition d'inscription au registre
 foncier doit être accompagnée du contrat d'entreprise lié à l'acte de transfert.
-Art. 15
-
-Transferts immobiliers – Cas particuliers
-c) Participation aux frais
-1
-En cas de participation de l'acquéreur aux frais d'infrastructure ou d'équipement d'un terrain à bâtir, la base de calcul est donnée par la totalité de la valeur des travaux à la charge de l'acquéreur.
-
 6
 
 Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
 
+Art. 15
+
+Transferts immobiliers – Cas particuliers
+c) Participation aux frais
+1
+En cas de participation de l'acquéreur aux frais d'infrastructure ou d'équipement d'un terrain à bâtir, la base de calcul est donnée par la totalité de la valeur des travaux à la charge de l'acquéreur.
 Art. 16
 
 Transferts immobiliers – Cas particuliers
@@ -291,6 +294,20 @@ durée de vingt ans.
 2
 Les taux nécessaires pour opérer la capitalisation sont fixés par le Conseil
 d'Etat.
+Art. 16a
+
+Transferts immobiliers – Cas particuliers
+d1) Exploitation de la substance d'un immeuble
+1
+Pour l'exploitation de la substance d'un immeuble, notamment les mines, les
+carrières, les gravières, les tourbières, la base de calcul est donnée par la prestation due pour l'acquisition du droit et par la prestation due pour l'exercice
+du droit.
+2
+Lorsque les prestations dues pour l'acquisition ou l'exercice du droit
+consistent en des prestations périodiques, les droits sont prélevés annuellement pour chaque période fiscale.
+3
+La période fiscale correspond à l'année civile ou, le cas échéant, à l'exercice
+commercial.
 Art. 17
 
 Transferts immobiliers – Cas particuliers
@@ -299,6 +316,13 @@ e) Acte mixte
 Si la valeur de la prestation de l'acquéreur est disproportionnée par rapport à
 la valeur de l'objet acquis, l'opération est assimilée à un transfert à titre oné reux dans sa totalité, à moins que les circonstances ne permettent de retenir
 qu'une telle différence de valeur correspond à l'intention d'effectuer une libéralité.
+
+7
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 18
 
 Transferts immobiliers – Cas particuliers
@@ -320,13 +344,6 @@ Gages immobiliers
 1
 Les droits sur les gages immobiliers sont prélevés sur le montant inscrit au
 registre foncier, respectivement sur son augmentation.
-
-7
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 3 Taux
 Art. 21
 Transferts immobiliers – Droits de mutation
@@ -352,7 +369,14 @@ sur l'encouragement de la construction et de l'accession à la propriété.
 3
 Ils sont prélevés au taux de 0,35 % pour les cessions des gages immobiliers
 visés à l'alinéa 2.
+
+8
+
+Droits de mutation et droits sur les gages immobiliers – L
+
 4
+
+635.1.1
 
 Autorités d'application
 
@@ -365,21 +389,16 @@ b) la Direction dont relève l'impôt sur les mutations immobilières 2) (ciapr�
 c) les Registres fonciers;
 d) le service chargé de l'encaissement 3).
 2
-Le Service cantonal des contributions communique sur demande les éléments nécessaires à l'application de la présente loi. Ces données peuvent être
+Le Service chargé des impôts directs 4) communique sur demande les éléments nécessaires à l'application de la présente loi. Ces données peuvent être
 rendues accessibles au moyen d'une procédure d'appel électronique.
-
-2)
-3)
-
-Actuellement: Direction des finances.
-Actuellement: Service financier cantonal.
-
-8
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
+3
+Le Service chargé des impôts directs communique d'office au Registre foncier compétent les cas de transfert d'actions ou de parts sociales au sens de
+l'article 4 al. 1 let. e qui sont parvenus à sa connaissance ainsi que les cas de
+rappel d'impôt au sens des articles 20 al. 2 et 103 al. 3 et 5 de la loi du 6 juin
+2000 sur les impôts cantonaux directs.
+4
+La Direction chargée de l'aménagement du territoire et des constructions 5)
+communique d'office au Registre foncier compétent les autorisations d'exploitation de la substance d'un immeuble qu'elle délivre.
 Art. 25
 Attributions – Conseil d'Etat
 1
@@ -395,6 +414,22 @@ Elle statue:
 a) sur les réclamations dans les cas prévus par la présente loi;
 b) sur les cas d'exonération prévus à l'article 9 al. 1 let. a à e bis; ces cas
 peuvent faire l'objet d'une demande d'exonération préalable à l'opération de transfert immobilier;
+2)
+3)
+4)
+5)
+
+Actuellement: Direction des finances.
+Actuellement: Service financier cantonal.
+Actuellement: Service cantonal des contributions.
+Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
+
+9
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 c) sur les cas de remise.
 3
 Elle prononce les amendes prévues par la présente loi pour les contraventions et dénonce au juge pénal ordinaire les cas d'infraction visés à l'article 58
@@ -422,13 +457,6 @@ des centimes additionnels dus et dont le taux est fixé par le Conseil d'Etat.
 3
 Il est compétent pour accorder un sursis ou autoriser un versement par
 acomptes et requérir l'inscription de l'hypothèque légale.
-
-9
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 5 Taxation
 Art. 29
 Eléments – avec inscription au registre foncier
@@ -443,10 +471,18 @@ Les parties et leurs représentants à l'acte, l'officier public instrumentant e
 commune concernée doivent fournir les indications complémentaires qui leur
 sont demandées; les articles 142, 149, 159, 160 et 162 de la loi du 6 juin 2000
 sur les impôts cantonaux directs sont au surplus applicables.
-4
+
+10
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Si les prestations convenues ne sont pas chiffrées ou ne paraissent pas correspondre à la valeur vénale ou réelle, ou si des éléments suffisants font défaut, les Registres fonciers peuvent fixer les droits par appréciation sur la
 base des données dont ils disposent, au besoin après avoir soumis le cas à une
 commission d'estimation.
+4
+
 Art. 30
 Eléments – sans inscription au registre foncier
 1
@@ -460,6 +496,10 @@ Les transferts d'actions ou de parts sociales au sens de l'article 4 let. e
 doivent être annoncés au Registre foncier dans les trente jours dès la première
 opération imposable, puis, le cas échéant, dans les trente jours à compter de
 chaque opération ultérieure.
+2a
+L'exercice du droit d'exploiter la substance d'un immeuble doit être annoncé au Registre foncier dans les trente jours. Lorsque la taxation est annuelle,
+le bénéficiaire du droit communique chaque année, dans les trois mois dès la
+fin de la période fiscale, les pièces nécessaires à la fixation de la base de calcul, tel le décompte des mètres cubes extraits.
 3
 La personne instrumentant l'opération est tenue d'informer le débiteur ou
 son représentant à l'acte de son obligation d'en faire l'annonce dans les délais.
@@ -471,18 +511,18 @@ Forme
 La taxation fait l'objet d'un bordereau daté et signé contenant la base d'imposition, le montant des droits et des centimes additionnels. Lorsque l'autorité
 de taxation s'écarte de la base de calcul résultant des éléments fournis par les
 parties, elle en indique les motifs essentiels.
-10
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
+2
 Le bordereau est adressé au débiteur avec l'indication d'un délai de paiement
 de trente jours, des conséquences prévues aux articles 42 et 43 et de la voie
 de droit utilisable.
-2
+
+11
+
+Droits de mutation et droits sur les gages immobiliers – L
 
 6
+
+635.1.1
 
 Voies de droit
 
@@ -518,13 +558,7 @@ Réclamation – Instruction et décision
 1
 L'autorité de réclamation dispose des mêmes compétences que lors de la
 prise de la décision attaquée.
-
-11
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
+2
 Elle vérifie la décision dans son ensemble, sans être liée par les conclusions
 du réclamant, même au désavantage de celui-ci et sans égard à un éventuel
 retrait de réclamation. Lorsque l'autorité envisage une modification de la décision au détriment du réclamant, elle l'en avise et lui fixe un délai pour présenter ses observations et produire éventuellement de nouveaux moyens de
@@ -532,7 +566,12 @@ preuve.
 3
 Les décisions sur réclamation doivent être motivées et indiquer la voie de
 droit utilisable.
-2
+
+12
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
 
 Art. 37
 Recours – Décisions sujettes à recours
@@ -573,14 +612,7 @@ Révision
 Les décisions passées en force peuvent être révisées pour les motifs et selon
 la procédure prévus par les articles 188, 189 et 190 de la loi du 6 juin 2000
 sur les impôts cantonaux directs applicables par analogie.
-
-12
-
-Droits de mutation et droits sur les gages immobiliers – L
-
 7
-
-635.1.1
 
 Perception
 
@@ -592,6 +624,13 @@ de l'encaissement dans un délai de trente jours.
 2
 Pour les droits et les centimes additionnels non payés dans le délai, il est dû
 dès l'échéance un intérêt moratoire aux conditions fixées par la Direction.
+
+13
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 43
 Sommation - Poursuite
 1
@@ -627,26 +666,25 @@ trouve dans une situation telle que le paiement aurait pour lui des conséquence
 2
 La demande en remise doit être écrite, motivée et accompagnée des preuves
 nécessaires.
-
-13
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
+3
 La Direction statue, au besoin après avoir requis le préavis de la commune
 créancière des centimes additionnels.
 4
 La demande en remise ne suspend pas le délai de réclamation.
-3
-
 Art. 47
 Rappel
 1
 Lorsque, en raison de faits ou de moyens de preuve que l'autorité compétente ne pouvait pas connaître, une taxation définitive est restée incomplète,
 même en l'absence de faute du débiteur, l'autorité de taxation procède au rappel des droits et des centimes additionnels.
+14
+
+Droits de mutation et droits sur les gages immobiliers – L
 2
+
+635.1.1
+
 L'application des dispositions pénales est réservée.
+
 Art. 48
 Demande en restitution de l'indu – Conditions
 1
@@ -672,16 +710,9 @@ Demande en restitution de l'indu – Forme - autorité
 La demande doit être formulée par écrit, motivée et adressée à l'autorité de
 taxation.
 Art. 50
-
-…
-
-14
-
-Droits de mutation et droits sur les gages immobiliers – L
-
 8
 
-635.1.1
+…
 
 Dispositions pénales
 
@@ -693,6 +724,13 @@ de soustraction, enfreint intentionnellement ou par négligence une obligation
 qui lui incombe en vertu de la présente loi ou d'une mesure prise en application de celle-ci est passible d'une amende de 1000 francs au plus.
 2
 Dans les cas graves ou de récidive, l'amende est de 10'000 francs au plus.
+
+15
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 52
 
 Contraventions – Inobservation du devoir d'informer et du devoir
@@ -729,13 +767,6 @@ b) Tentative
 1
 Le débiteur qui aura intentionnellement tenté de commettre une soustraction
 est passible d'une amende allant jusqu'aux deux tiers de la peine qui serait infligée si la soustraction avait été consommée.
-
-15
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 Art. 55
 
 Contraventions – Soustraction
@@ -748,10 +779,17 @@ amende de 10'000 francs au plus. Dans les cas graves ou de récidive,
 l'amende est de 20'000 francs au plus.
 2
 En outre, le paiement solidaire des droits et des centimes additionnels soustraits pourra être exigé de l'instigateur ou du complice.
-3
+16
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 La présente disposition est également applicable, par analogie, à la personne
 morale qui aura incité, prêté son assistance ou participé, dans l'exercice de
 son activité, à la soustraction commise par un tiers.
+3
+
 Art. 56
 Contraventions – Contravention au profit d'une personne morale
 1
@@ -781,17 +819,9 @@ Art. 59
 Délit – Autorité et règles applicables
 1
 L'infraction visée à l'article 58 al. 1 est de la compétence du juge pénal ordinaire.
-
-16
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
+2
 Les dispositions générales du code pénal suisse et la loi sur la justice sont
 applicables sous réserve des règles spéciales figurant aux articles 65 et 66.
-2
-
 9
 
 Prescription et péremption
@@ -802,9 +832,19 @@ Droits et centimes additionnels – Taxation
 Le droit de taxer se prescrit par cinq ans à compter du jour de la conclusion
 de l'acte soumis à prélèvement ou de la réalisation d'une condition fondant le
 prélèvement.
-2
+
+17
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Il se périme par dix ans à compter de ce jour, sous réserve d'un délai plus
 long du droit de sanctionner.
+3
+En matière d'exploitation de la substance d'un immeuble, le droit de procéder à la taxation annuelle se prescrit par cinq ans à compter de la fin de la période fiscale. La péremption est acquise dix ans après la fin de la période fiscale, sous réserve d'un délai plus long du droit de sanctionner.
+2
+
 Art. 61
 Droits et centimes additionnels – Rappel
 1
@@ -834,13 +874,6 @@ Infractions – Droit de sanctionner
 Le droit de sanctionner les infractions prévues aux articles 51 et 52 se périme par cinq ans à compter de la commission de l'infraction.
 2
 Il se périme par quinze ans pour les infractions prévues aux articles 53 à 59.
-
-17
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 Art. 66
 Infractions – Amendes
 1
@@ -850,15 +883,26 @@ est applicable.
 2
 La péremption est acquise par dix ans à compter du jour où le prononcé est
 devenu définitif.
+
+18
+
+Droits de mutation et droits sur les gages immobiliers – L
+
 10
+
+635.1.1
 
 Dispositions transitoires et finales
 
 Art. 67
-Droit transitoire
+Droit transitoire relatif à la modification du 8 octobre 2013
 1
 Les modifications introduites par la loi du 8 octobre 2013 s'appliquent aux
 actes donnant lieu au transfert conclus dès le 1er janvier 2014.
+Art. 67a Droit transitoire relatif à la modification du 16 octobre 2020
+1
+L'article 9 al. 1 let. a1, de même que les articles 16a, 30 al. 2a et 60 al. 3
+s'appliquent aux opérations passées avant l'entrée en vigueur de la modification du 16 octobre 2020 de la présente loi et ne faisant pas l'objet d'une taxation entrée en force.
 Art. 68
 Modifications – Loi sur les droits d'enregistrement
 1
@@ -886,7 +930,7 @@ La loi du 10 mai 1963 sur les impôts communaux et paroissiaux (RSF
 632.1) est modifiée comme il suit:
 ...
 
-18
+19
 
 Droits de mutation et droits sur les gages immobiliers – L
 
@@ -936,12 +980,12 @@ Art. 78
 Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la
-date d'entrée en vigueur. 4)
-4)
+date d'entrée en vigueur. 6)
+6)
 
 Date d'entrée en vigueur: 1er janvier 1997 (ACE 10.09.1996).
 
-19
+20
 
 Droits de mutation et droits sur les gages immobiliers – L
 
@@ -951,7 +995,7 @@ Approbation
 La modification du 08.09.2011 a été approuvée par le Département fédéral
 de justice et police le 21.12.2011.
 
-20
+21
 
 Droits de mutation et droits sur les gages immobiliers – L
 
@@ -1009,6 +1053,8 @@ Elément touché
 15.12.2015
 15.12.2015
 02.04.2019
+16.10.2020
+16.10.2020
 
 Acte
 Art. 29
@@ -1057,6 +1103,8 @@ Art. 67
 Art. 37
 Art. 46
 Art. 9 al. 1, l)
+Art. 3 al. 1
+Art. 3 al. 1, b)
 
 Type de
 modification
@@ -1107,8 +1155,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
-21
+22
 
 Entrée en
 vigueur
@@ -1159,6 +1209,8 @@ vigueur
 01.01.2016
 01.01.2016
 01.04.2019
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
 BL/AGS 1996 f 185 / d 187
@@ -1208,28 +1260,260 @@ BL/AGS 2000 f 267 / d 259
 2015_147
 2015_147
 2019_023
-
-Droits de mutation et droits sur les gages immobiliers – L
+2020_141
+2020_141
 
 635.1.1
+
+Droits de mutation et droits sur les gages immobiliers – L
+Adoption
+
+Elément touché
+
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+
+Art. 3 al. 1, c)
+Art. 4 al. 1
+Art. 4 al. 1, a1)
+Art. 9 al. 1, a)
+Art. 9 al. 1, a1)
+Art. 9 al. 1, e)
+Art. 9 al. 1, f1)
+Art. 16a
+Art. 24 al. 2
+Art. 24 al. 3
+Art. 24 al. 4
+Art. 30 al. 2a
+Art. 60 al. 3
+Art. 67
+Art. 67a
+
+Type de
+modification
+abrogé
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+introduit
+
+Entrée en
+vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.1997
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2003
+01.01.2005
+01.01.2007
+01.03.2007
+01.01.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.04.2019
+01.01.2014
+01.01.2005
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2001
+01.01.2003
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+
+Source (ROF depuis 2002)
+
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 3 al. 1
+Art. 3 al. 1, b)
+Art. 3 al. 1, c)
+Art. 4 al. 1
+Art. 4 al. 1, a1)
 Art. 9
 Art. 9
 Art. 9
 Art. 9
 Art. 9
+Art. 9 al. 1, a)
+Art. 9 al. 1, a1)
+Art. 9 al. 1, e)
+Art. 9 al. 1, f1)
 Art. 9 al. 1, l)
 Art. 11
 Art. 12
 Art. 12
 Art. 14
 Art. 15
+Art. 16a
 Art. 24
 Art. 24
 Art. 24
+Art. 24 al. 2
+Art. 24 al. 3
+Art. 24 al. 4
+
+Type de
+modification
+acte de base
+modifié
+modifié
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+
+Adoption
+01.05.1996
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+14.11.2002
+18.11.2004
+26.06.2006
+27.03.2007
+09.10.2008
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+02.04.2019
+08.10.2013
+18.11.2004
+08.10.2013
+08.10.2013
+08.10.2013
+16.10.2020
+06.06.2000
+14.11.2002
+14.09.2007
+16.10.2020
+16.10.2020
+16.10.2020
+
+23
+
+BL/AGS 1996 f 185 / d 187
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2002_120
+2004_140
+2006_058
+2007_044
+2008_120
+2020_141
+2020_141
+2020_141
+2020_141
+2019_023
+2013_084
+2004_140
+2013_084
+2013_084
+2013_084
+2020_141
+BL/AGS 2000 f 267 / d 259
+2002_120
+2007_090
+2020_141
+2020_141
+2020_141
+
+Droits de mutation et droits sur les gages immobiliers – L
+Elément touché
 Art. 26
 Art. 27
 Art. 28
@@ -1238,6 +1522,7 @@ Art. 29
 Art. 29
 Art. 29
 Art. 30
+Art. 30 al. 2a
 Art. 32
 Art. 32
 Art. 33
@@ -1259,13 +1544,15 @@ Art. 46
 Art. 50
 Art. 58
 Art. 59
+Art. 60 al. 3
 Art. 63
 Art. 64
 Art. 67
+Art. 67
+Art. 67a
 
 Type de
 modification
-acte de base
 modifié
 modifié
 modifié
@@ -1274,20 +1561,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 modifié
 modifié
 modifié
@@ -1309,26 +1583,14 @@ modifié
 abrogé
 modifié
 modifié
+introduit
 modifié
 modifié
 modifié
+titre modifié
+introduit
 
 Adoption
-01.05.1996
-14.11.2002
-18.11.2004
-26.06.2006
-27.03.2007
-09.10.2008
-02.04.2019
-08.10.2013
-18.11.2004
-08.10.2013
-08.10.2013
-08.10.2013
-06.06.2000
-14.11.2002
-14.09.2007
 09.10.2008
 05.11.2003
 14.11.2002
@@ -1337,6 +1599,7 @@ Adoption
 06.06.2000
 14.11.2002
 14.11.2002
+16.10.2020
 14.09.2007
 09.10.2008
 14.09.2007
@@ -1358,29 +1621,17 @@ Adoption
 31.05.2010
 06.10.2006
 31.05.2010
+16.10.2020
 14.09.2007
 06.06.2000
 08.10.2013
+16.10.2020
+16.10.2020
 
-22
+24
 
 Entrée en
 vigueur
-01.01.1997
-01.01.2003
-01.01.2005
-01.01.2007
-01.03.2007
-01.01.2009
-01.04.2019
-01.01.2014
-01.01.2005
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2001
-01.01.2003
-01.01.2008
 01.01.2009
 01.01.2003
 01.01.2003
@@ -1389,6 +1640,7 @@ vigueur
 01.01.2001
 01.01.2003
 01.01.2003
+01.01.2021
 01.01.2008
 01.01.2009
 01.01.2008
@@ -1410,26 +1662,15 @@ vigueur
 01.01.2011
 01.01.2007
 01.01.2011
+01.01.2021
 01.01.2008
 01.01.2001
 01.01.2014
+01.01.2021
+01.01.2021
 
+635.1.1
 Source (ROF depuis 2002)
-BL/AGS 1996 f 185 / d 187
-2002_120
-2004_140
-2006_058
-2007_044
-2008_120
-2019_023
-2013_084
-2004_140
-2013_084
-2013_084
-2013_084
-BL/AGS 2000 f 267 / d 259
-2002_120
-2007_090
 2008_120
 2003_156
 2002_120
@@ -1438,6 +1679,7 @@ FO/ABl 1999/7
 BL/AGS 2000 f 267 / d 259
 2002_120
 2002_120
+2020_141
 2007_090
 2008_120
 2007_090
@@ -1459,6 +1701,9 @@ BL/AGS 2000 f 267 / d 259
 2010_066
 2006_120
 2010_066
+2020_141
 2007_090
 BL/AGS 2000 f 267 / d 259
 2013_084
+2020_141
+2020_141

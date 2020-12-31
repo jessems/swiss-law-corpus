@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/25923/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 635.1.1
 Gesetz über die Handänderungs- und
 Grundpfandrechtssteuern (HGStG)
-vom 01.05.1996 (Fassung in Kraft getreten am 01.04.2019)
+vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf den Artikel 15 Abs. 1 der Staatsverfassung des Kantons Freiburg
@@ -56,10 +56,9 @@ Grundstücksübertragungen – Im Allgemeinen
 Als Grundstücksübertragungen gelten:
 a) jeder rechtliche Erwerb von Eigentum an einem Grundstück, einschliesslich der Begründung von selbständigen und dauernden Rechten,
 die im Grundbuch als Grundstücke aufgenommen werden;
-b) die Begründung von Nutzniessungs- oder Wohnrechten sowie die Begründung und die Abtretung von Baurechten;
-c) die Begründung und die Abtretung eines Rechts auf Ausbeutung eines
-Grundstücks, namentlich für Bergwerke, Steinbrüche, Kiesgruben und
-Torfland.
+b) die Begründung von Nutzniessungs- oder Wohnrechten sowie die Begründung und die Abtretung von Baurechten und von Nutzungsrechten
+an Parkplätzen, Terrassen, Balkonen und Nebenräumen;
+c) …
 2
 Die Erneuerung oder Verlängerung der Rechte nach Absatz 1 gilt als Begründung.
 Art. 4
@@ -69,6 +68,9 @@ Den Grundstücksübertragungen werden gleichgestellt:
 a) der Erwerb durch eine Veränderung in der personellen Zusammensetzung einer Gemeinschaft zur gesamten Hand oder durch eine Änderung
 der Anteile der Personen, die diese Gemeinschaft bilden, namentlich bei
 einer Teilung;
+a1) die Ausübung eines zuvor erworbenen Rechts auf Ausbeutung eines
+Grundstücks, namentlich für Bergwerke, Steinbrüche, Kiesgruben und
+Torfland;
 b) der Erwerb eines Bauwerks infolge Untergangs eines Baurechts oder
 durch Heimfall;
 c) die Abtretung des Rechts zum Erwerb eines Grundstücks oder eines
@@ -82,23 +84,21 @@ eines Minderheitsanteils seine Mehrheitsbeteiligung erhöht;
 f)
 jedes Rechtsgeschäft, das zwecks Umgehung der Erhebung der Steuern
 und der Zusatzabgaben durchgeführt wird.
+
+2
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
 Art. 5
 Grundpfandrechte
 1
 Die Grundpfandrechtssteuern werden erhoben:
 a) bei der Begründung einer Grundpfandverschreibung, eines Schuldbriefes oder einer Gült;
 b) bei der Erhöhung des Pfandbetrages;
-2
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-c)
-
-635.1.1
-
-bei der Abtretung eines Grundpfandrechts, das der Sicherung eines vom
+c) bei der Abtretung eines Grundpfandrechts, das der Sicherung eines vom
 Bund in Anwendung der Gesetzgebung des Bundes über die Wohnbauund Eigentumsförderung gewährten Darlehens dient.
-
 Art. 6
 Grundstücke
 1
@@ -122,41 +122,38 @@ Befreiung von der objektiven Steuerpflicht – Grundstücksübertragungen
 1
 Von den Handänderungssteuern befreit sind:
 a) Grundstücksübertragungen an kantonale Anstalten oder kantonale Körperschaften des öffentlichen Rechts oder an Vereinigungen solcher
-Körperschaften, sofern diese Grundstücke für Zwecke des Erziehungs-,
-des Gesundheits- oder des Sozialhilfe- und Sozialvorsorgewesens bestimmt sind;
-b) Grundstücksübertragungen an kirchliche Körperschaften und öffentlichrechtlich anerkannte juristische Personen des Kirchenrechts, soweit die
-Grundstücke unmittelbar und unwiderruflich für einen religiösen, erzieherischen oder sozialen Zweck bestimmt sind;
-
+Körperschaften, sofern diese Grundstücke unmittelbar und dauernd für
+Zwecke des Erziehungs-, des Gesundheits- oder des Sozialhilfe- und
+Sozialvorsorgewesens bestimmt sind;
 3
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
-c)
-
 635.1.1
 
-Grundstücksübertragungen an private Institutionen, soweit die Grundstücke unmittelbar und unwiderruflich für einen gemeinnützigen Zweck
+a1) Grundstücksübertragungen an Gemeinden, Gemeindeverbände, Bürgergemeinden und Agglomerationen, sofern diese Grundstücke unmittelbar
+und dauernd für öffentliche Zwecke bestimmt sind;
+b) Grundstücksübertragungen an kirchliche Körperschaften und öffentlichrechtlich anerkannte juristische Personen des Kirchenrechts, soweit die
+Grundstücke unmittelbar und unwiderruflich für einen religiösen, erzieherischen oder sozialen Zweck bestimmt sind;
+c) Grundstücksübertragungen an private Institutionen, soweit die Grundstücke unmittelbar und unwiderruflich für einen gemeinnützigen Zweck
 im Erziehungs-, im Gesundheits- oder im Sozialhilfe- und Sozialvorsorgewesen bestimmt sind und somit die öffentlichen Körperschaften des
 Kantons bei der Erfüllung ihrer gesetzlichen Aufgaben unterstützt werden;
 d) Grundstücksübertragungen als Dotation an eine Einrichtung der beruflichen Vorsorge im Sinne der Spezialgesetzgebung, sofern die betreffenden Objekte dauernd und ausschliesslich für Vorsorgezwecke zugunsten des Personals bestimmt sind;
 e) Grundstücksübertragungen bei einer Umstrukturierung im Sinne der
-Artikel 8 Abs. 3 und 24 Abs. 3 und 3 quater des Bundesgesetzes vom 14.
-Dezember 1990 über die Harmonisierung der direkten Steuern der
-Kantone und Gemeinden;
-ebis) Grundstücksübertragungen im Sinne von Artikel 4 Bst. e, die Immobiliengesellschaften betreffen, deren Aktiven hauptsächlich aus Grundstücken bestehen, sofern diese Grundstücke ganz oder teilweise dem
+Artikel 20 Abs. 1 und 103 Abs. 1 und 4 des Gesetzes vom 6. Juni 2000
+über die direkten Kantonssteuern; die Handänderungssteuern werden
+erhoben, wenn die Voraussetzungen für eine nachträgliche Besteuerung
+nach den Artikeln 20 Abs. 2 und 103 Abs. 3 und 5 des Gesetzes vom 6.
+Juni 2000 über die direkten Kantonssteuern erfüllt sind;
+bis
+e ) Grundstücksübertragungen im Sinne von Artikel 4 Bst. e, die Immobiliengesellschaften betreffen, deren Aktiven hauptsächlich aus Grundstücken bestehen, sofern diese Grundstücke ganz oder teilweise dem
 Handels oder Fabrikationszweck dieser Gesellschaften dienen;
 f)
 Grundstücksübertragungen zwischen Verwandten in gerader Linie und
 zwischen Ehegatten;
+f1) Grundstücksübertragungen, die einer Teilung zwischen ehemaligen
+Ehegatten gleichkommen, wenn es dabei um die von einem der geschiedenen Ehegatten bewohnte Wohnung der Familie geht;
 g) Grundstücksübertragungen, durch die eine Unterhalts- oder Unterstützungspflicht gemäss Familienrecht oder eine Entschädigungspflicht gemäss Scheidungsrecht erfüllt wird;
-h) Grundstücksübertragungen, die einer vollständigen oder teilweisen Teilung unter Verwandten gleichkommen oder als Folge solcher Operationen vorgenommen werden, sofern Grundstücke aus gerader Linie übertragen werden; diese Übertragungen sind auch von der Steuerpflicht befreit, wenn sie zwischen diesen Verwandten und dem überlebenden
-Ehegatten vorgenommen werden; sie sind auch befreit, wenn Grundstücke, die aufgrund eines Scheidungsurteils erworben wurden, zwischen diesen Verwandten und dem geschiedenen Ehegatten übertragen
-werden;
-i)
-die Umwandlung von einer Form von gemeinschaftlichem Grundeigentum in eine andere, sofern die Personen und die Anteile nicht ändern;
-j)
-die Umwandlung eines Nutzniessungsrechts in ein gleichwertiges
-Wohnrecht oder umgekehrt;
 
 4
 
@@ -164,9 +161,17 @@ Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
-k)
+h)
 
-die rechtliche Übertragung von Grundstücken einer Immobiliengesellschaft, wenn und soweit eine weitere Steuererhebung für die natürlichen Personen, die direkt oder indirekt die Beteiligungsrechte innehaben, aufgrund einer bereits erfolgten Erhebung nach Artikel 4 Bst. e
+Grundstücksübertragungen, die einer vollständigen oder teilweisen Teilung unter Verwandten gleichkommen oder als Folge solcher Operationen vorgenommen werden, sofern Grundstücke aus gerader Linie übertragen werden; diese Übertragungen sind auch von der Steuerpflicht befreit, wenn sie zwischen diesen Verwandten und dem überlebenden
+Ehegatten vorgenommen werden; sie sind auch befreit, wenn Grundstücke, die aufgrund eines Scheidungsurteils erworben wurden, zwischen diesen Verwandten und dem geschiedenen Ehegatten übertragen
+werden;
+i)
+die Umwandlung von einer Form von gemeinschaftlichem Grundeigentum in eine andere, sofern die Personen und die Anteile nicht ändern;
+j)
+die Umwandlung eines Nutzniessungsrechts in ein gleichwertiges
+Wohnrecht oder umgekehrt;
+k) die rechtliche Übertragung von Grundstücken einer Immobiliengesellschaft, wenn und soweit eine weitere Steuererhebung für die natürlichen Personen, die direkt oder indirekt die Beteiligungsrechte innehaben, aufgrund einer bereits erfolgten Erhebung nach Artikel 4 Bst. e
 wirtschaftlich einer Doppelbesteuerung gleichkäme; ferner sind von der
 Steuerpflicht befreit die rechtlichen Übertragungen von Grundstücken
 von einer Immobiliengesellschaft an einen Inhaber von Beteiligungsrechten, dem die Eigenschaft einer natürlichen Person zukommt, im
@@ -184,20 +189,6 @@ Befreiung von der objektiven Steuerpflicht – Grundpfandrechte
 1
 Von den Grundpfandrechtssteuern sind befreit:
 a) die gesetzlichen Grundpfandrechte mit oder ohne Eintragung;
-b) die vertragliche Grundpfandverschreibung zugunsten des Verkäufers,
-der Miterben oder Gemeinder, sofern die durch Grundpfand sichergestellte Forderung als nicht abtretbar verurkundet worden ist und das
-Pfand die Bezahlung des Kaufpreises beziehungsweise den Aufpreis
-oder die Teilung sicherstellt;
-c) die Pfandausdehnung und die Aufteilung oder Vereinigung gleichartiger Grundpfandrechte ohne Erhöhung des Gesamtbetrags, sofern das
-ursprüngliche Pfandrecht auf einem im Kanton gelegenen Grundstück
-errichtet wurde;
-d) die in anderen gesetzlichen Bestimmungen ausdrücklich vorgesehenen
-Fälle.
-Art. 11
-Schuldner
-1
-Die Steuern und Zusatzabgaben schulden:
-a) der Erwerber bei Grundstücksübertragungen;
 
 1)
 
@@ -207,11 +198,30 @@ Heute: Amt für Landwirtschaft.
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
-635.1.1
-
 b)
 
-die am Tausch beteiligten Parteien; bei einem Aufpreis die Partei, die
+c)
+
+d)
+
+635.1.1
+
+die vertragliche Grundpfandverschreibung zugunsten des Verkäufers,
+der Miterben oder Gemeinder, sofern die durch Grundpfand sichergestellte Forderung als nicht abtretbar verurkundet worden ist und das
+Pfand die Bezahlung des Kaufpreises beziehungsweise den Aufpreis
+oder die Teilung sicherstellt;
+die Pfandausdehnung und die Aufteilung oder Vereinigung gleichartiger Grundpfandrechte ohne Erhöhung des Gesamtbetrags, sofern das
+ursprüngliche Pfandrecht auf einem im Kanton gelegenen Grundstück
+errichtet wurde;
+die in anderen gesetzlichen Bestimmungen ausdrücklich vorgesehenen
+Fälle.
+
+Art. 11
+Schuldner
+1
+Die Steuern und Zusatzabgaben schulden:
+a) der Erwerber bei Grundstücksübertragungen;
+b) die am Tausch beteiligten Parteien; bei einem Aufpreis die Partei, die
 diesen schuldet;
 c) der Begünstigte bei der Begründung beschränkter dinglicher Rechte
 oder eines Rechts zur Ausbeutung eines Grundstücks sowie der Übernehmer bei der Abtretung solcher Rechte;
@@ -231,11 +241,19 @@ Grundstücksübertragungen – Grundsätze
 Die Handänderungssteuern berechnen sich auf der Grundlage der vereinbarten Leistungen, sofern sie mindestens dem Verkehrswert des Grundstücks
 und seiner Bestandteile oder bei Übertragung eines beschränkten dinglichen
 Rechts dem Realwert entsprechen; vorbehalten sind die Artikel 14 und 15.
-2
+
+6
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
 Die vereinbarten Leistungen werden als diesen Werten entsprechend vermutet. Dazu werden alle Leistungen gezählt, zu denen sich der Erwerber gegenüber der anderen Partei oder Dritten verpflichtet; auch das Erlöschen einer
 unvollkommenen Obligation gilt als Leistung.
 3
 Bei Zwangsverwertung eines Grundstücks berechnen sich die Handänderungssteuern auf der Grundlage der vereinbarten Leistungen.
+2
+
 Art. 13
 
 Grundstücksübertragungen – Besondere Fälle
@@ -244,13 +262,6 @@ a) Recht zum Erwerb eines Grundstücks und Vorkaufsrecht
 Für die Abtretung oder den Verzicht auf ein Recht zum Erwerb eines
 Grundstücks oder auf ein Vorkaufsrecht gilt als Bemessungsgrundlage die
 Leistung für den Erwerb des Rechts.
-
-6
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 Art. 14
 
 Grundstücksübertragungen – Besondere Fälle
@@ -282,6 +293,25 @@ Rechte an eine juristische Person übertragen, so erfolgt die Kapitalisierung
 wie für eine Rente auf zwanzig Jahre.
 2
 Die für die Kapitalisierung erforderlichen Sätze werden vom Staatsrat festgesetzt.
+
+7
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
+Art. 16a
+
+Grundstücksübertragungen – Besondere Fälle
+d1) Ausbeutung eines Grundstücks
+1
+Für die Ausbeutung eines Grundstücks, namentlich für Bergwerke, Steinbrüche, Kiesgruben und Torfland, gilt als Bemessungsgrundlage die Leistung
+für den Erwerb des Rechts und die Leistung für die Ausübung des Rechts.
+2
+Sind die Leistungen für den Erwerb oder die Ausübung des Rechts in periodischen Zahlungen zu erbringen, so werden die Steuern jährlich für jede
+Steuerperiode erhoben.
+3
+Als Steuerperiode gilt das Kalenderjahr oder allenfalls das Geschäftsjahr.
 Art. 17
 
 Grundstücksübertragungen – Besondere Fälle
@@ -298,12 +328,6 @@ Werden gleichwertige Objekte getauscht, so gilt als Bemessungsgrundlage
 der Wert eines Tauschobjekts. Bei unterschiedlichen Werten gilt der höhere
 Wert als Bemessungsgrundlage. Bei einem Aufpreis werden der tiefere Wert
 sowie der Aufpreis als Bemessungsgrundlage berücksichtigt.
-7
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 Art. 19
 
 Grundstücksübertragungen – Besondere Fälle
@@ -320,6 +344,13 @@ Art. 21
 Grundstücksübertragungen – Handänderungssteuern
 1
 Die Handänderungssteuern werden zum Satz von 1,5 % erhoben.
+
+8
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
 Art. 22
 Grundstücksübertragungen – Zusatzabgaben der Gemeinden
 1
@@ -346,23 +377,35 @@ Behörden
 Die Vollzugsbehörden sind:
 a) der Staatsrat;
 b) die für die Handänderungssteuer zuständige Direktion 2) (die Direktion);
-c)
+c) die Grundbuchämter;
+d) der mit dem Inkasso beauftragte Dienst 3).
+2
+Das für die direkten Steuern zuständige Amt 4) teilt auf Ersuchen die für die
+Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten können durch ein elektronisches Abrufverfahren zugänglich gemacht werden.
+3
+Das für die direkten Steuern zuständige Amt meldet den zuständigen
+Grundbuchämtern von Amtes wegen die ihm zur Kenntnis gelangten Fälle
+von Aktienübertragungen oder Übertragungen von Gesellschaftsanteilen im
+Sinne von Artikel 4 Abs. 1 Bst. e sowie die Fälle der nachträglichen Besteuerung nach den Artikeln 20 Abs. 2 und 103 Abs. 3 und 5 des Gesetzes vom 6.
+Juni 2000 über die direkten Kantonssteuern.
+4
+Die für die Bau- und Raumplanung zuständige Direktion 5) teilt dem zuständigen Grundbuchamt von Amtes wegen die von ihr ausgestellten Abbaubewilligungen für die Ausbeutung eines Grundstücks mit.
 2)
+3)
+4)
+5)
 
-die Grundbuchämter;
 Heute: Finanzdirektion.
+Heute: kantonaler Finanzdienst.
+Heute: Kantonale Steuerverwaltung.
+Heute: Raumplanungs-, Umwelt- und Baudirektion.
 
-8
+9
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
-d) der mit dem Inkasso beauftragte Dienst 3).
-2
-Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die Anwendung
-dieses Gesetzes erforderlichen Elemente mit. Diese Daten können durch ein
-elektronisches Abrufverfahren zugänglich gemacht werden.
 Art. 25
 Befugnisse – Staatsrat
 1
@@ -398,23 +441,18 @@ Art. 28
 Befugnisse – Mit dem Inkasso beauftragter Dienst
 1
 Der mit dem Inkasso beauftragte Dienst zieht die Steuern, die Zusatzabgaben, die Verzugszinsen und die Bussen ein und führt darüber Buch.
-3)
-
-Heute: kantonaler Finanzdienst.
-
-9
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
+2
 Er erhebt für den Staat eine Inkassoprovision, die auf dem Betrag der geschuldeten Zusatzabgabe zu einem vom Staatsrat festgesetzten Satz berechnet
 wird.
 3
 Er ist für die Gewährung einer Stundung oder die Bewilligung von Ratenzahlungen sowie die Grundbuchanmeldung des gesetzlichen Grundpfands zuständig.
-2
+10
+
+Handänderungs- und Grundpfandrechtssteuern – G
 
 5
+
+635.1.1
 
 Veranlagung
 
@@ -448,10 +486,16 @@ Meldung muss innert dreissig Tagen nach Erhalt der Bewilligung erfolgen.
 4 Bst. e müssen dem Grundbuchamt innert dreissig Tagen nach dem ersten
 steuerpflichtigen Geschäft gemeldet werden; jedes spätere Geschäft muss
 ebenfalls innert dreissig Tagen gemeldet werden.
+2a
+Die Ausübung des Rechts auf Ausbeutung eines Grundstücks ist dem
+Grundbuchamt innert dreissig Tagen zu melden. Bei jährlicher Veranlagung
+reicht die Rechtsinhaberin oder der Rechtsinhaber jedes Jahr innerhalb von
+drei Monaten nach Ende der Steuerperiode die für die Festlegung der Bemessungsgrundlage erforderlichen Belege, wie etwa die Abrechnung der abgebauten Kubikmeter, ein.
 3
 Die Urkundsperson muss den Schuldner oder seinen Vertreter über seine
 Pflicht zur fristgerechten Meldung in Kenntnis setzen.
-10
+
+11
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -500,7 +544,7 @@ Die Einsprachebehörde kann eine zusätzliche Frist zur Ergänzung der Begründu
 Auf Einsprachen, die weder Anträge noch eine Begründung enthalten, wird
 nicht eingetreten.
 
-11
+12
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -549,7 +593,7 @@ Mitglied der Beschwerdeinstanz oder an einen Gerichtsschreiber-Berichterstatter 
 2
 Die Instruktionsbehörde verfügt über dieselben Befugnisse wie die erstinstanzliche Behörde.
 
-12
+13
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -595,7 +639,7 @@ Sicherung
 Die Bezahlung der Steuern, der Zusatzabgabe und der Verzugszinsen wird
 durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB).
 
-13
+14
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -645,7 +689,7 @@ Einsprache, einer Beschwerde oder einer Revision aufgehoben oder abgeändert wir
 d) er irrtümlicherweise einen nicht geschuldeten Betrag oder mehr als den
 geschuldeten Betrag bezahlt hat;
 
-14
+15
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -692,7 +736,7 @@ Die Absätze 1 und 2 sind auch auf die Urkundsperson anwendbar, die die
 besonderen gesetzlichen Bestimmungen über Fristen oder die Sorgfaltspflicht
 bei einer Grundbuchanmeldung eines steuerpflichtigen Geschäftes nicht einhält.
 
-15
+16
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -743,7 +787,7 @@ wird diese mit Busse bestraft.
 2
 Der Artikel 55 bleibt im übrigen den Organen oder Vertretern der juristischen Person gegenüber vorbehalten.
 
-16
+17
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
@@ -786,18 +830,22 @@ Das Recht auf Veranlagung verjährt fünf Jahre, nachdem das steuerpflichtige Re
 2
 Dieses Recht ist zehn Jahre nach diesem Zeitpunkt verwirkt. Vorbehalten
 bleibt eine längere Frist für die Strafverfolgung.
-Art. 61
-Steuern und Zusatzabgaben – Nachsteuer
-1
-Das Recht auf Einforderung der Nachsteuer für Steuern und Zusatzabgaben
-ist zehn Jahre, nachdem die Veranlagung rechtskräftig geworden ist, verwirkt. Vorbehalten bleibt eine längere Frist für die Strafverfolgung.
+3
+Bei der Ausbeutung eines Grundstücks verjährt das Recht auf jährliche Veranlagung fünf Jahre nach Ende der Steuerperiode. Dieses Recht ist zehn Jahre
+nach Ende der Steuerperiode verwirkt. Vorbehalten bleibt eine längere Frist
+für die Strafverfolgung.
 
-17
+18
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+Art. 61
+Steuern und Zusatzabgaben – Nachsteuer
+1
+Das Recht auf Einforderung der Nachsteuer für Steuern und Zusatzabgaben
+ist zehn Jahre, nachdem die Veranlagung rechtskräftig geworden ist, verwirkt. Vorbehalten bleibt eine längere Frist für die Strafverfolgung.
 Art. 62
 Steuern und Zusatzabgaben – Forderungen
 1
@@ -835,17 +883,22 @@ ist, verwirkt.
 Übergangs- und Schlussbestimmungen
 
 Art. 67
-Übergangsrecht
+Übergangsrecht zur Änderung vom 8. Oktober 2013
 1
 Die mit dem Gesetz vom 8. Oktober 2013 eingeführten Änderungen gelten
 für die ab 1. Januar 2014 abgeschlossenen Rechtsgeschäfte, die die Übertragung begründen.
 
-18
+19
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+Art. 67a Übergangsrecht zur Änderung vom 16. Oktober 2020
+1
+Artikel 9 Abs. 1 Bst. a1 sowie die Artikel 16a, 30 Abs. 2a und 60 Abs. 3
+gelten für die vor dem Inkrafttreten der Änderung vom 16. Oktober 2020 dieses Gesetzes abgeschlossenen und noch nicht rechtskräftig veranlagten
+Rechtsgeschäfte.
 Art. 68
 Änderungen – Gesetz betreffend die Einregistrierungsgebühren
 1
@@ -880,19 +933,19 @@ Art. 72
 Das Gesetz vom 23. Mai 1957 betreffend besondere Besteuerung der Immobilien von Gesellschaften, Vereinen und Stiftungen (SGF 635.3.1) wird wie
 folgt geändert:
 ...
+
+20
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
 Art. 73
 Änderungen – Dekret betreffend die Baulandreserven
 1
 Das Dekret vom 11. Mai 1977 betreffend die Baulandreserven (SGF 900.4)
 wird wie folgt geändert:
 ...
-
-19
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 Art. 74
 Änderungen – Raumplanungs- und Baugesetz
 1
@@ -922,16 +975,16 @@ Art. 78
 Inkrafttreten
 1
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt
-das Datum des Inkrafttretens. 4)
+das Datum des Inkrafttretens. 6)
 
 Genehmigung
 Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
 
-4)
+6)
 
 Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.09.1996).
 
-20
+21
 
 635.1.1
 
@@ -985,6 +1038,9 @@ Beschluss
 15.12.2015
 15.12.2015
 02.04.2019
+16.10.2020
+16.10.2020
+16.10.2020
 
 Berührtes Element
 Erlass
@@ -1034,6 +1090,9 @@ Art. 67
 Art. 37
 Art. 46
 Art. 9 Abs. 1, l)
+Art. 3 Abs. 1
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
 
 Änderungstyp
 Grunderlass
@@ -1083,8 +1142,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 
-21
+22
 
 Inkrafttreten
 01.01.1997
@@ -1134,6 +1196,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.04.2019
+01.01.2021
+01.01.2021
+01.01.2021
 
 Quelle (ASF seit 2002)
 BL/AGS 1996 f 185 / d 187
@@ -1183,35 +1248,271 @@ BL/AGS 2000 f 267 / d 259
 2015_147
 2015_147
 2019_023
+2020_141
+2020_141
+2020_141
 
 635.1.1
 
 Handänderungs- und Grundpfandrechtssteuern – G
+Beschluss
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+
+Berührtes Element
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a1)
+Art. 9 Abs. 1, a)
+Art. 9 Abs. 1, a1)
+Art. 9 Abs. 1, e)
+Art. 9 Abs. 1, f1)
+Art. 16a
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 24 Abs. 4
+Art. 30 Abs. 2a
+Art. 60 Abs. 3
+Art. 67
+Art. 67a
+
+Änderungstyp
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Quelle (ASF seit 2002)
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+
+Inkrafttreten
+01.01.1997
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2003
+01.01.2005
+01.01.2007
+01.03.2007
+01.01.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.04.2019
+01.01.2014
+01.01.2005
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2001
+01.01.2003
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2009
+01.01.2003
+01.01.2003
+
+Quelle (ASF seit 2002)
+BL/AGS 1996 f 185 / d 187
+2020_141
+2020_141
+2020_141
+2020_141
+2020_141
+2002_120
+2004_140
+2006_058
+2007_044
+2008_120
+2020_141
+2020_141
+2020_141
+2020_141
+2019_023
+2013_084
+2004_140
+2013_084
+2013_084
+2013_084
+2020_141
+BL/AGS 2000 f 267 / d 259
+2002_120
+2007_090
+2020_141
+2020_141
+2020_141
+2008_120
+2003_156
+2002_120
+
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a1)
 Art. 9
 Art. 9
 Art. 9
 Art. 9
 Art. 9
+Art. 9 Abs. 1, a)
+Art. 9 Abs. 1, a1)
+Art. 9 Abs. 1, e)
+Art. 9 Abs. 1, f1)
 Art. 9 Abs. 1, l)
 Art. 11
 Art. 12
 Art. 12
 Art. 14
 Art. 15
+Art. 16a
 Art. 24
 Art. 24
 Art. 24
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 24 Abs. 4
 Art. 26
 Art. 27
 Art. 28
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+Beschluss
+01.05.1996
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+14.11.2002
+18.11.2004
+26.06.2006
+27.03.2007
+09.10.2008
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+02.04.2019
+08.10.2013
+18.11.2004
+08.10.2013
+08.10.2013
+08.10.2013
+16.10.2020
+06.06.2000
+14.11.2002
+14.09.2007
+16.10.2020
+16.10.2020
+16.10.2020
+09.10.2008
+05.11.2003
+14.11.2002
+
+23
+
+635.1.1
+
+Handänderungs- und Grundpfandrechtssteuern – G
+Berührtes Element
 Art. 28
 Art. 29
 Art. 29
 Art. 29
 Art. 30
+Art. 30 Abs. 2a
 Art. 32
 Art. 32
 Art. 33
@@ -1233,34 +1534,20 @@ Art. 46
 Art. 50
 Art. 58
 Art. 59
+Art. 60 Abs. 3
 Art. 63
 Art. 64
 Art. 67
+Art. 67
+Art. 67a
 
 Änderungstyp
-Grunderlass
 geändert
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1282,34 +1569,20 @@ geändert
 aufgehoben
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
+Titel geändert
+eingefügt
 
 Beschluss
-01.05.1996
-14.11.2002
-18.11.2004
-26.06.2006
-27.03.2007
-09.10.2008
-02.04.2019
-08.10.2013
-18.11.2004
-08.10.2013
-08.10.2013
-08.10.2013
-06.06.2000
-14.11.2002
-14.09.2007
-09.10.2008
-05.11.2003
-14.11.2002
 14.09.2007
 10.02.1999
 06.06.2000
 14.11.2002
 14.11.2002
+16.10.2020
 14.09.2007
 09.10.2008
 14.09.2007
@@ -1331,36 +1604,22 @@ Beschluss
 31.05.2010
 06.10.2006
 31.05.2010
+16.10.2020
 14.09.2007
 06.06.2000
 08.10.2013
+16.10.2020
+16.10.2020
 
-22
+24
 
 Inkrafttreten
-01.01.1997
-01.01.2003
-01.01.2005
-01.01.2007
-01.03.2007
-01.01.2009
-01.04.2019
-01.01.2014
-01.01.2005
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2001
-01.01.2003
-01.01.2008
-01.01.2009
-01.01.2003
-01.01.2003
 01.01.2008
 01.01.1997
 01.01.2001
 01.01.2003
 01.01.2003
+01.01.2021
 01.01.2008
 01.01.2009
 01.01.2008
@@ -1382,34 +1641,20 @@ Inkrafttreten
 01.01.2011
 01.01.2007
 01.01.2011
+01.01.2021
 01.01.2008
 01.01.2001
 01.01.2014
+01.01.2021
+01.01.2021
 
 Quelle (ASF seit 2002)
-BL/AGS 1996 f 185 / d 187
-2002_120
-2004_140
-2006_058
-2007_044
-2008_120
-2019_023
-2013_084
-2004_140
-2013_084
-2013_084
-2013_084
-BL/AGS 2000 f 267 / d 259
-2002_120
-2007_090
-2008_120
-2003_156
-2002_120
 2007_090
 FO/ABl 1999/7
 BL/AGS 2000 f 267 / d 259
 2002_120
 2002_120
+2020_141
 2007_090
 2008_120
 2007_090
@@ -1431,6 +1676,9 @@ BL/AGS 2000 f 267 / d 259
 2010_066
 2006_120
 2010_066
+2020_141
 2007_090
 BL/AGS 2000 f 267 / d 259
 2013_084
+2020_141
+2020_141
