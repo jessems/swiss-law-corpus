@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "224"
 title: "Kantonsratsbeschluss über die Grundbuchkreise"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/224/versions/3510/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/224/versions/3656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11880"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Grundbuchkreise
 
-vom 03.11.2014 (Stand 01.01.2020)
+vom 03.11.2014 (Stand 01.01.2021)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -25,13 +25,13 @@ beschliesst:
 
 ###### § 1 Grundbuchkreis Luzern West
 
-<sup>1</sup> Der Grundbuchkreis Luzern West umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell. \*
+<sup>1</sup> Der Grundbuchkreis Luzern West umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell. \*
 
 <sup>2</sup> Die Grundbuchverwaltung des Grundbuchkreises hat ihren Sitz in Schüpfheim.
 
 ###### § 2 Grundbuchkreis Luzern Ost
 
-<sup>1</sup> Der Grundbuchkreis Luzern Ost umfasst die Gemeinden Aesch, Adligenswil, Altwis, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Luzern, Malters, Meggen, Meierskappel, Rain, Römerswil, Rothenburg, Root, Schongau, Schwarzenberg, Udligenswil, Vitznau und Weggis.
+<sup>1</sup> Der Grundbuchkreis Luzern Ost umfasst die Gemeinden Aesch, Adligenswil, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Luzern, Malters, Meggen, Meierskappel, Rain, Römerswil, Rothenburg, Root, Schongau, Schwarzenberg, Udligenswil, Vitznau und Weggis. \*
 
 <sup>2</sup> Die Grundbuchverwaltung des Grundbuchkreises hat ihren Sitz im Raum Luzern.
 
@@ -47,6 +47,8 @@ K 2014 3131 | G 2015 12
 |---|---|---|---|---|
 | Erlass | 03.11.2014 | 01.06.2015 | Erstfassung | K 2014 3131 \| G 2015 12 |
 | § 1 Abs. 1 | 18.06.2019 | 01.01.2020 | geändert | G 2019-026 |
+| § 1 Abs. 1 | 22.06.2020 | 01.01.2021 | geändert | G 2020-058 |
+| § 2 Abs. 1 | 22.06.2020 | 01.01.2021 | geändert | G 2020-056 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -54,6 +56,8 @@ K 2014 3131 | G 2015 12
 |---|---|---|---|---|
 | 03.11.2014 | 01.06.2015 | Erlass | Erstfassung | K 2014 3131 \| G 2015 12 |
 | 18.06.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | G 2019-026 |
+| 22.06.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | G 2020-058 |
+| 22.06.2020 | 01.01.2021 | § 2 Abs. 1 | geändert | G 2020-056 |
 
 [^1]: SRL Nr. 200 (G 2015 1)
 [^2]: KR 2015 1301
