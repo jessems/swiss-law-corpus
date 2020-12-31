@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "131.100"
 title: "Gesetz betreffend Initiative und Referendum"
 lang: "de"
-version: "2012-06-03"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/131.100/versions/2174/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/131.100/versions/5110/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3775"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend Initiative und Referendum
 
 (IRG)
 
-Vom 16. Januar 1991 (Stand 3. Juni 2012)
+Vom 16. Januar 1991 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -79,9 +79,15 @@ beschliesst:
 
 <sup>1</sup> Die Stimmberechtigten müssen ihren Namen und Vornamen handschriftlich und leserlich sowie ihre eigenhändige Unterschrift auf die Unterschriftenliste setzen. \*
 
+<sup>1<sup>bis</sup></sup> Schreibunfähige Stimmberechtigte können die Eintragung ihres Namenszuges durch eine stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über den Inhalt der empfangenen Anweisungen Stillschweigen. \*
+
 <sup>2</sup> Sie müssen gleichzeitig Tag, Monat und Jahr ihrer Geburt sowie ihre Adresse angeben. \*
 
 <sup>3</sup> Sie dürfen die gleiche Initiative nur einmal unterschreiben.
+
+###### § 5a \* Elektronische Unterzeichnung von Initiativen und Referenden
+
+<sup>1</sup> Der Regierungsrat kann Versuche zur Unterzeichnung von Initiativen und Referenden auf elektronischem Wege fördern. Er genehmigt diese unter der Voraussetzung, dass alle wirksamen und angemessenen Massnahmen ergriffen werden, um die Kontrolle der Stimmberechtigung, das Stimmgeheimnis und die korrekte Zuordnung aller Unterschriften zu gewährleisten und um die Gefahr gezielten oder systematischen Missbrauchs ausschliessen zu können.
 
 ###### § 6 Einreichung
 
@@ -324,7 +330,7 @@ beschliesst:
 
 ###### § 34 Zusätzliche Bestimmungen
 
-<sup>1</sup> Die für die Initiative aufgestellten Bestimmungen über Unterschrift (§ 5), Stimmrechtsbescheinigung (§ 7 Abs. 1, 3–5), Verweigerung der Stimmrechtsbescheinigung (§ 8) und Behebung von Mängeln der Bescheinigung (§ 9 Abs. 2) gelten sinngemäss auch für das Referendum.
+<sup>1</sup> Die für die Initiative aufgestellten Bestimmungen über Unterschrift (§ 5), elektronische Unterzeichnung von Initiativen und Referenden (§ 5a), Stimmrechtsbescheinigung (§ 7 Abs. 1, 3–5), Verweigerung der Stimmrechtsbescheinigung (§ 8) und Behebung von Mängeln der Bescheinigung (§ 9 Abs. 2) gelten sinngemäss auch für das Referendum. \*
 
 ###### § 35 Einreichung
 
@@ -412,6 +418,9 @@ KB 08.06.1991
 | 23.09.2007 | 24.09.2007 | § 26 Abs. 2 | eingefügt | - |
 | 23.09.2007 | 24.09.2007 | § 27 Abs. 2 | aufgehoben | - |
 | 18.04.2012 | 03.06.2012 | § 18 | totalrevidiert | - |
+| 18.09.2019 | 01.01.2021 | § 5 Abs. 1<sup>bis</sup> | eingefügt | KB 19.10.2019 |
+| 18.09.2019 | 01.01.2021 | § 5a | eingefügt | KB 19.10.2019 |
+| 18.09.2019 | 01.01.2021 | § 34 Abs. 1 | geändert | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -424,7 +433,9 @@ KB 08.06.1991
 | § 2b | 15.11.2006 | 13.07.2006 | eingefügt | - |
 | § 4 Abs. 4 | 11.09.1996 | 27.10.1996 | eingefügt | - |
 | § 5 Abs. 1 | 15.11.2006 | 13.07.2006 | eingefügt | - |
+| § 5 Abs. 1<sup>bis</sup> | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
 | § 5 Abs. 2 | 15.11.2006 | 13.07.2006 | geändert | - |
+| § 5a | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
 | § 6 Abs. 1 | 15.11.2006 | 13.07.2006 | geändert | - |
 | § 10 | 15.11.2006 | 13.07.2006 | totalrevidiert | - |
 | § 12 Abs. 2 | 15.11.2006 | 13.07.2006 | geändert | - |
@@ -444,6 +455,7 @@ KB 08.06.1991
 | § 25 Abs. 2 | 23.09.2007 | 24.09.2007 | eingefügt | - |
 | § 26 Abs. 2 | 23.09.2007 | 24.09.2007 | eingefügt | - |
 | § 27 Abs. 2 | 23.09.2007 | 24.09.2007 | aufgehoben | - |
+| § 34 Abs. 1 | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
 
 [^1]: SG 111.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
