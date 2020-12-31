@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/180893/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "pdf"
 ---
 
 631.1
 Gesetz über die direkten Kantonssteuern (DStG)
-vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2020)
+vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf den Artikel 15 der Staatsverfassung des Kantons Freiburg vom
@@ -924,10 +924,12 @@ vom Erwerbseinkommen, das ein Ehegatte unabhängig vom Beruf, Geschäft
 oder Gewerbe des andern Ehegatten erzielt, 500 Franken abgezogen; ein gleicher Abzug ist zulässig bei erheblicher Mitarbeit eines Ehegatten im Beruf,
 Geschäft oder Gewerbe des andern Ehegatten.
 3
-Von den Einkünften werden abgezogen die nachgewiesenen Kosten, jedoch
-höchstens 6000 Franken, für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für
-seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder
-Erwerbsunfähigkeit der steuerpflichtigen Person stehen.
+Von den Einkünften werden die nachgewiesenen Kosten abgezogen, jedoch
+höchstens 12'000 Franken, für die Drittbetreuung jedes Kindes, das das
+14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person,
+die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten
+in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung
+oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen.
 4
 Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, die nach
 Artikel 25 Abs. 1 Bst. i–j nicht steuerfrei sind, werden 5 %, jedoch höchstens
@@ -1008,9 +1010,9 @@ j)
 die effektiv erhaltenen Pauschalentschädigungen für die Hilfe und Pflege zu Hause, bis zum Betrag von jährlich 9000 Franken.
 2
 Zusätzlich werden abgezogen:
-a) ein Betrag von 2500 Franken für jede steuerpflichtige Person ohne Unterhaltslast, mit Ausnahme der Empfänger von AHV/IV-Leistungen,
-deren Einkommen, nach Abzug der Beträge nach Absatz 1, 12'000
-Franken nicht übersteigt. Der Abzug wird um 200 Franken für jedes zusätzliche Einkommen von 1000 Franken gekürzt;
+a) ein Betrag von 4000 Franken für jede steuerpflichtige Person ohne Unterhaltslast, mit Ausnahme der Empfänger von AHV/IV-Leistungen,
+deren Einkommen, nach Abzug der Beträge nach Absatz 1, 20'000
+Franken nicht übersteigt. Der Abzug wird für jedes zusätzliche Einkommen von 1000 Franken um 200 Franken gekürzt;
 b) ein Betrag von 5000 Franken für jede steuerpflichtige Person mit Unterhaltslast, mit Ausnahme der Empfänger von AHV/IV-Leistungen, deren
 Einkommen, nach Abzug der Beträge nach Absatz 1, 24'000 Franken
 nicht übersteigt. Der Abzug wird um 200 Franken für jedes zusätzliche
@@ -1509,104 +1511,61 @@ Sozialabzüge
 Für Verheiratete, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene
 und ledige Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen
 Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur
-Hauptsache bestreiten, wird ein Betrag von 70'000 Franken abgezogen, wenn
-das Reinvermögen nicht 125'000 Franken übersteigt. Dieser Abzug wird für
-jedes zusätzliche Reinvermögen von 35'000 Franken um 20'000 Franken gekürzt.
+Hauptsache bestreiten, wird ein Betrag von 105'000 Franken abgezogen,
+wenn das Reinvermögen 125'000 Franken nicht übersteigt. Dieser Abzug
+wird für jedes zusätzliche Reinvermögen von 35'000 Franken um
+20'000 Franken gekürzt.
 2
-Für alleinstehende Personen wird ein Betrag von 35'000 Franken abgezogen, wenn das Reinvermögen nicht 75'000 Franken übersteigt. Dieser Abzug
-wird für jedes zusätzliche Reinvermögen von 25'000 Franken um 10'000
-Franken gekürzt.
+Für alleinstehende Personen wird ein Betrag von 55'000 Franken abgezogen, wenn das Reinvermögen 75'000 Franken nicht übersteigt. Dieser Abzug
+wird für jedes zusätzliche Reinvermögen von 25'000 Franken um
+10'000 Franken gekürzt.
 3
-Die Steuerpflicht beginnt bei einem steuerbaren Vermögen von
-20'000 Franken für die steuerpflichtige Person und bei einem solchen von
-35'000 Franken für das Ehepaar oder eine steuerpflichtige Person mit Familienunterhaltslast.
+…
 2.4.4
 
 Steuerberechnung
 
 Art. 62
 1
-Die Vermögenssteuer wird gemäss nachstehender Abstufung berechnet, wobei sich der Steuersatz nach dem gesamten steuerbaren Vermögen richtet:
-Fr.
+…
+1a
+Die Vermögenssteuer wird gemäss nachstehender Abstufung berechnet,
+wobei sich der Steuersatz nach dem gesamten steuerbaren Vermögen richtet:
+a) für die erste Vermögenstranche bis 50'000 Franken:
+0,5 ‰
+b) für die Vermögenstranche von 50'001 bis 100'000
+Franken:
+1,1 ‰
+c) für die Vermögenstranche von 100'001 bis 200'000
+Franken:
+1,8 ‰
+d) für die Vermögenstranche von 200'001 bis 400'000
+Franken:
+2,5 ‰
+e) für die Vermögenstranche von 400'001 bis 700'000
+Franken:
+3,1 ‰
+f)
 
-‰
-
-von 20'000 bis 25'099
-
-0,90 ‰
-
-von 25'100 bis 35'099
-
-1,14 ‰
-
-von 35'100 bis 55'099
-
-1,38 ‰
-
-von 55'100 bis 85'099
-
-1,62 ‰
-
-von 85'100 bis 125'099
-
-1,86 ‰
-
-von 125'100 bis 175'099
-
-2,10 ‰
-
-von 175'100 bis 225'099
-
-2,30 ‰
-
+für die Vermögenstranche von 700'001 bis 1'000'000
+Franken:
 35
+
+3,5 ‰
 
 631.1
 
 Direkte Kantonssteuern – G
-Fr.
 
-‰
+g)
 
-von 225'100 bis 325'099
-
-2,40 ‰
-
-von 325'100 bis 450'099
-
-2,50 ‰
-
-von 450'100 bis 550'099
-
-2,60 ‰
-
-von 550'100 bis 650'099
-
-2,80 ‰
-
-von 650'100 bis 775'099
-
-2,90 ‰
-
-von 775'100 bis 875'099
-
-3,00 ‰
-
-von 875'100 bis 975'099
-
-3,10 ‰
-
-von 975'100 bis 1'100'099
-
-3,20 ‰
-
-ab 1'100'100
-
-3,30 ‰
-
-Vermögensbruchteile werden auf den nächst tieferen Betrag von 100 Franken abgerundet.
+für die Vermögenstranche von 1'000'000 bis 1'200'000
+Franken:
+3,7 ‰
+h) für die Vermögensbeträge über 1'200'000 Franken:
+2,9 ‰
 2
-
+Vermögensbruchteile werden auf den nächst tieferen Betrag von 1000 Franken abgerundet.
 Art. 62a Ausgleich der Folgen der kalten Progression
 1
 Bei der Vermögenssteuer der natürlichen Personen werden die Folgen der
@@ -1621,15 +1580,7 @@ Steuerperiode, Steuerjahr
 Art. 63
 1
 Die Steuern auf dem Einkommen und dem Vermögen werden für jede Steuerperiode festgesetzt und erhoben.
-2
 Als Steuerperiode gilt das Kalenderjahr.
-
-36
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, wird
 die Steuer auf den in diesem Zeitraum erzielten Einkünften erhoben. Dabei
 bestimmt sich der Steuersatz für regelmässig fliessende Einkünfte nach dem
@@ -1640,6 +1591,7 @@ ein Jahreseinkommen für die Satzbestimmung umgerechnet. Artikel 39 über
 Kapitalleistungen aus Vorsorge bleibt vorbehalten.
 4
 Für die Abzüge gilt Absatz 3 sinngemäss.
+2
 3
 
 2.5.2
@@ -1650,7 +1602,12 @@ Art. 64
 Bemessungsperiode
 1
 Das steuerbare Einkommen bemisst sich nach den Einkünften in der Steuerperiode.
-2
+36
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Für die Ermittlung des Einkommens aus selbstständiger Erwerbstätigkeit ist
 das Ergebnis der in die Steuerperiode fallenden Geschäftsabschlüsse massgebend.
 3
@@ -1672,12 +1629,7 @@ umfasst, werden für die Satzbestimmung auch bei unterjähriger Steuerpflicht
 nicht umgerechnet.
 7
 Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und buchmässig realisierte Wertvermehrungen) werden für die Satzbestimmung nie umgerechnet.
-
-37
-
-631.1
-
-Direkte Kantonssteuern – G
+2
 
 Art. 65
 Verfahrenspflicht bei selbstständiger Erwerbstätigkeit
@@ -1696,7 +1648,12 @@ Ehegatten; Kinder unter elterlicher Sorge
 1
 Einkommen der Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben, werden ohne Rücksicht auf den Güterstand zusammengerechnet.
-2
+37
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Bei Heirat werden die Ehegatten für die ganze Steuerperiode gemeinsam
 besteuert.
 3
@@ -1707,6 +1664,8 @@ Ehegatte für die ganze Steuerperiode getrennt besteuert.
 5
 Einkommen und Vermögen von Kindern unter elterlicher Sorge werden bis
 zum Ende des dem Eintritt der Volljährigkeit vorangehenden Jahres dem Inhaber der elterlichen Sorge zugerechnet. Vorbehalten bleibt das Erwerbseinkommen, für welches das minderjährige Kind selbstständig besteuert wird.
+2
+
 2.5.3
 
 Bemessung des Vermögens
@@ -1718,13 +1677,6 @@ Das steuerbare Vermögen bemisst sich nach dem Stand am Ende der Steuerperiode o
 2
 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, wird
 die diesem Zeitraum entsprechende Steuer erhoben.
-
-38
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 68
 Im Besonderen
 1
@@ -1744,6 +1696,13 @@ Art. 69
 Steuersätze
 1
 Für die Steuern auf dem Einkommen und dem Vermögen sind die Steuersätze am Ende der Steuerperiode massgebend.
+
+38
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 70
 Veranlagung der Grundstückgewinnsteuer
 1
@@ -1757,76 +1716,113 @@ Natürliche Personen mit steuerrechtlichem Wohnsitz oder
 Aufenthalt im Kanton
 
 Art. 71
-Der Quellensteuer unterworfene Personen
+Der Quellensteuer unterworfene Arbeitnehmer
 1
-Ausländische Arbeitnehmer, die die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder
-Aufenthalt haben, werden für ihr Einkommen aus unselbstständiger Erwerbstätigkeit einem Steuerabzug an der Quelle unterworfen. Davon ausgenommen
-sind Einkünfte, die der Besteuerung nach Artikel 38a unterstehen.
+Arbeitnehmer ohne Niederlassungsbewilligung, die im Kanton steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihr Einkommen aus
+unselbstständiger Erwerbstätigkeit einer Quellensteuer. Davon ausgenommen
+sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach Artikel 38a unterstehen.
 2
-Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden
-im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
+Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, unterliegen nicht der Quellensteuer, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
 Art. 72
 Steuerbare Leistungen
 1
 Die Quellensteuer wird von den Bruttoeinkünften berechnet.
+2
+Steuerbar sind insbesondere:
+a) die Einkommen aus unselbstständiger Erwerbstätigkeit nach Artikel 71
+Abs. 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die vom Arbeitgeber
+getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach
+Artikel 18 Abs. 1bis;
+b) die Ersatzeinkünfte.
+3
+…
+Art. 73
+Quellensteuerabzug
+1
+Der Quellensteuerabzug wird auf der Grundlage der für die Einkommenssteuer natürlicher Personen geltenden Steuertarife festgesetzt; er gilt für die
+Kantons-, Gemeinde- und Kirchensteuern sowie für die direkte Bundessteuer.
+2
+Die Gemeinde- und Kirchensteuern entsprechen der durchschnittlichen
+Steuerbelastung der Gemeinden und Pfarreien (Kirchgemeinden) des
+Kantons; es werden im ganzen Kanton dieselben Tarife angewandt.
+
 39
 
 631.1
 
 Direkte Kantonssteuern – G
 
-Steuerbar sind insbesondere:
-a) alle Einkünfte aus einem Arbeitsverhältnis, wie die Gehälter und
-Arbeitslöhne mit sämtlichen Zulagen, die Sporteln und alle weiteren
-Leistungen, die sich aus dem Arbeitsverhältnis ergeben, sowie die
-Nebenbezüge, Gratifikationen, Provisionen, Kommissionen, Trinkgelder, Tantiemen, Mitarbeiterbeteiligungen, Dienstaltersgeschenke,
-Treueprämien und Entschädigungen für Sonderleistungen;
-b) alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte
-aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und
-Arbeitslosenversicherung; dazu gehören insbesondere Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen.
+Der Steuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen, die ihrem Gesamteinkommen Rechnung tragen.
+4
+Berufskosten, Versicherungsprämien sowie der Abzug für Familienlasten
+und bei Erwerbstätigkeit beider Ehegatten werden pauschal berücksichtigt.
+Die Kantonale Steuerverwaltung veröffentlicht die Beträge der verschiedenen
+Pauschalen.
+5
+Der Staatsrat setzt die Quellensteuertarife entsprechend den Grundsätzen
+nach den Absätzen 1–4 fest. Er bestimmt auch die Vorschriften in Einhaltung
+der Bestimmungen der Eidgenössischen Steuerverwaltung nach Artikel 33
+Abs. 4 des Bundesgesetzes vom 14. Dezember 1990 über die Harmonisierung
+der direkten Steuern der Kantone und Gemeinden.
 3
-Naturalleistungen und Trinkgelder werden in der Regel nach den für die
-eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen
-bewertet.
-2
 
-Art. 73
-Grundlage der Steuertarife
+Art. 73a Obligatorische nachträgliche ordentliche Veranlagung
 1
-Der Staatsrat setzt die Quellensteuertarife entsprechend den für die Einkommenssteuer natürlicher Personen geltenden Steuersätzen fest und erlässt die
-notwendigen Vorschriften.
+Personen, die nach Artikel 71 der Quellensteuer unterliegen, werden nachträglich im ordentlichen Verfahren veranlagt, wenn:
+a) ihr Bruttoeinkommen in einem Steuerjahr einen bestimmten Betrag erreicht oder übersteigt; oder
+b) sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer
+unterliegen.
 2
-Diese Tarife umfassen die Kantons-, Gemeinde- und Kirchensteuern sowie
-die direkte Bundessteuer.
+Der Betrag nach Absatz 1 Bst. a wird vom Eidgenössischen Finanzdepartement festgelegt und vom Staatsrat übernommen.
 3
-Die Gemeinde- und Kirchensteuern entsprechen der durchschnittlichen
-Steuerbelastung der Gemeinden und Pfarreien (Kirchgemeinden) des
-Kantons; es werden im ganzen Kanton dieselben Tarife angewandt.
-Art. 74
-Ausgestaltung der Steuertarife
+Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer
+Person nach Absatz 1 in rechtlich und tatsächlich ungetrennter Ehe lebt.
+4
+Personen mit Vermögen und Einkünften nach Absatz 1 Bst. b müssen das
+Formular für die Steuererklärung bis am 31. März des auf das Steuerjahr folgenden Jahres bei der zuständigen Behörde verlangen.
+5
+Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht.
+6
+Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+Art. 73b Nachträgliche ordentliche Veranlagung auf Antrag
 1
-Bei der Festsetzung der Steuertarife werden Pauschalen für Berufskosten
-und Versicherungsprämien, Abzüge für Familienlasten und bei Erwerbstätigkeit beider Ehegatten berücksichtigt.
+Personen, die nach Artikel 71 der Quellensteuer unterliegen und keine der
+Voraussetzungen nach Artikel 73a Abs.1 erfüllen, werden auf Antrag hin
+nachträglich im ordentlichen Verfahren veranlagt.
 2
-Der Steuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen, die ihrem Gesamteinkommen Rechnung tragen und die Pauschalen und Abzüge
-nach Absatz 1 berücksichtigen.
-Art. 75
-Abgegoltene Steuern
-1
-Der Quellensteuerabzug tritt an die Stelle der im ordentlichen Verfahren zu
-veranlagenden Kantons-, Gemeinde- und Kirchensteuern; er erhöht sich um
-die entsprechenden Ansätze für die direkte Bundessteuer. Die Besteuerung
-im ordentlichen Verfahren nach Artikel 78 bleibt vorbehalten.
+Der Antrag erstreckt sich auch auf den Ehegatten, der mit dem Antragsteller
+in rechtlich und tatsächlich ungetrennter Ehe lebt.
+
 40
 
 631.1
 
 Direkte Kantonssteuern – G
 
-Die Kantonale Steuerverwaltung teilt den vom Schuldner der steuerbaren
-Leistung bezahlten Betrag nach Abzug der direkten Bundessteuer unter
-Kanton, Gemeinde und Pfarrei beziehungsweise Kirchgemeinde auf.
-2
+Er muss bis am 31. März des auf das Steuerjahr folgenden Jahres eingereicht werden. Für Personen, welche die Schweiz verlassen, endet die Frist
+für die Einreichung des Antrags zum Zeitpunkt der Abmeldung.
+4
+Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, so tritt die
+Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden
+Kantons-, Gemeinde- und Kirchensteuer sowie direkten Bundessteuer auf
+dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge
+gewährt.
+5
+Artikel 73a Abs. 5 und 6 ist anwendbar.
+3
+
+Art. 73c Örtliche Zuständigkeit
+1
+Die Kantonale Steuerverwaltung ist für die Bearbeitung der nachträglichen
+ordentlichen Veranlagungen zuständig, wenn die steuerpflichtige Person am
+Ende der Steuerperiode oder der Steuerpflicht im Kanton Freiburg steuerrechtlichen Wohnsitz oder Aufenthalt hatte.
+Art. 74
+
+…
+
+Art. 75
+
+…
 
 Art. 76
 Pflichten des Schuldners der steuerbaren Leistung
@@ -1844,22 +1840,9 @@ d) der steuerpflichtigen Person einen Lohnausweis, eine Aufstellung oder
 eine Bestätigung über die Höhe des Steuerabzuges auszustellen und ihr
 alle zweckdienlichen Auskünfte, die sie verlangt oder die notwendig
 sind, auszuhändigen;
-e) Steuerpflichtige, die der nachträglichen ordentlichen Veranlagung unterliegen, der Kantonalen Steuerverwaltung alljährlich unaufgefordert
-zu melden.
+e) …
 2
-Der Steuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem anderen Kanton steuerpflichtig ist.
-3
-Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer.
-4
-Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine
-Bezugsprovision, deren Satz der Staatsrat festlegt. Verletzt der Schuldner der
-steuerbaren Leistung seine Verfahrenspflichten, so kann die Kantonale Steuerverwaltung die Bezugsprovision herabsetzen. Muss die Kantonale Steuerverwaltung eine Schätzung vornehmen, da der Schuldner keine Abrechnung
-eingereicht hat, so entfällt die Bezugsprovision.
-Art. 77
-Abrechnung
-1
-Die Kantonale Steuerverwaltung erstellt jedes Jahr die Abrechnung der
-Bundes-, Kantons-, Gemeinde- und Pfarreianteile.
+Er muss den Quellensteuerabzug auch dann vornehmen, wenn die steuerpflichtige Person in einem anderen Kanton steuerpflichtig ist.
 
 41
 
@@ -1867,39 +1850,52 @@ Bundes-, Kantons-, Gemeinde- und Pfarreianteile.
 
 Direkte Kantonssteuern – G
 
+Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer.
+4
+Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine
+Bezugsprovision von 1–2 % des gesamten Quellensteuerbetrags. Für Kapitalleistungen beträgt die Bezugsprovision 1 % des gesamten Quellensteuerbetrags, jedoch höchstens 50 Franken pro Kapitalleistung. Der Staatsrat setzt
+den Provisionssatz und die Bezugsmodalitäten fest. Er kann die Bezugsprovision je nach dem vom Schuldner der steuerbaren Leistung gewählten Abrechnungsverfahren abstufen. Verletzt der Schuldner der steuerbaren Leistung
+seine Verfahrenspflichten, so kann die Kantonale Steuerverwaltung die Bezugsprovision herabsetzen. Muss die Kantonale Steuerverwaltung eine Schätzung vornehmen, weil der Schuldner keine Abrechnung eingereicht hat, so
+entfällt die Bezugsprovision.
+3
+
+Art. 77
+
+…
+
 Art. 78
-Vorbehalt der ordentlichen Veranlagung
-1
-Die der Quellensteuer unterliegenden Personen werden für ihr Einkommen,
-das dem Steuerabzug an der Quelle nicht unterworfen ist, sowie für ihr Vermögen im ordentlichen Verfahren veranlagt. Der anwendbare Steuersatz richtet sich nach dem gesamten Einkommen und Vermögen der steuerpflichtigen
-Person.
-2
-Betragen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte
-der steuerpflichtigen Person oder ihres Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe lebt und im Kanton Wohnsitz oder Aufenthalt hat,
-in einem Kalenderjahr mehr als den vom Staatsrat festgelegten Betrag, so
-wird eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen durchgeführt. Die an der Quelle abgezogene Steuer wird dabei zinslos
-angerechnet.
+
+…
+
 3.2
 
-Natürliche und juristische Personen ohne steuerrechtlichen
-Wohnsitz oder Aufenthalt in der Schweiz
+Natürliche Personen ohne steuerrechtlichen Wohnsitz oder
+Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder
+tatsächliche Verwaltung in der Schweiz
 
 Art. 79
-Begriffsbestimmung
-1
-Als im Ausland wohnhafte Steuerpflichtige gelten natürliche Personen ohne
-steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische
-Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.
+
+…
+
 Art. 80
-
-Arbeitnehmer
-
-Im Ausland wohnhafte Arbeitnehmer, die im Kanton für kurze Dauer, als
-Grenzgänger oder Wochenaufenthalter oder als leitende Angestellte für einen
-Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erwerbstätig sind, unterliegen für ihr Einkommen aus unselbstständiger Erwerbstätigkeit sowie für
-die an dessen Stelle tretenden Ersatzeinkünfte einem Steuerabzug an der
-Quelle nach Massgabe der Bestimmungen über die Quellensteuer für natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton.
+Der Quellensteuer unterworfene Arbeitnehmer
 1
+Im Kanton unselbstständig erwerbstätige Grenzgänger sowie in der Schweiz
+erwerbstätige im Ausland wohnhafte Wochenaufenthalter und Kurzaufenthalter unterliegen für ihr in der Schweiz erzieltes Einkommen aus dieser Erwerbstätigkeit sowie für die an dessen Stelle tretenden Ersatzeinkünfte der
+Quellensteuer nach den Artikeln 71 und 72. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach
+Artikel 38a unterstehen.
+2
+Ebenfalls der Quellensteuer nach den Artikeln 71 und 72 unterworfen sind
+Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse für
+diese Leistungen Lohn oder andere Vergütungen von einem Arbeitgeber mit
+Sitz oder Betriebsstätte im Kanton erhalten; davon ausgenommen bleibt die
+Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffes.
+
+42
+
+631.1
+
+Direkte Kantonssteuern – G
 
 Art. 81
 Künstler, Sportler und Referenten
@@ -1908,13 +1904,7 @@ Im Ausland wohnhafte Künstler, wie Bühnen-, Film-, Rundfunk- oder Fernsehküns
 diese beschäftigen, unterliegen für Einkünfte aus ihrer im Kanton ausgeübten
 persönlichen Tätigkeit einem Steuerabzug an der Quelle. Dies gilt auch für
 Einkünfte und Entschädigungen, die nicht dem Künstler, Sportler oder Referenten selber, sondern einem Dritten zufliessen, der seine Tätigkeit organisiert hat.
-
-42
-
-631.1
-
-Direkte Kantonssteuern – G
-
+2
 Die Steuer beträgt:
 a) 9 % bei Tageseinkünften bis 200 Franken;
 b) 13 % bei Tageseinkünften von 201 bis 1000 Franken;
@@ -1922,12 +1912,12 @@ c) 18 % bei Tageseinkünften von 1001 bis 3000 Franken;
 d) 22 % bei Tageseinkünften über 3000 Franken.
 3
 Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen
-und Nebenbezüge, nach Abzug der Gewinnungskosten.
+und Nebenbezüge, nach Abzug der Gewinnungskosten. Letztere betragen:
+a) 50 % der Bruttoeinkünfte bei Künstlern;
+b) 20 % der Bruttoeinkünfte bei Sportlern sowie Referenten.
 4
 Der mit der Organisation der Darbietung beauftragte Veranstalter ist für die
 Steuer solidarisch haftbar.
-2
-
 Art. 82
 Organe juristischer Personen
 1
@@ -1936,13 +1926,20 @@ a) von juristischen Personen mit Sitz oder tatsächlicher Verwaltung im
 Kanton,
 b) von ausländischen Unternehmen, die im Kanton Betriebsstätten unterhalten,
 unterliegen für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen
-Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen einem Steuerabzug an der Quelle.
+Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen einem Steuerabzug an der Quelle. Dies gilt auch, wenn diese Vergütungen einem Dritten zufliessen.
 2
 Als steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller
 Zulagen und Nebenbezüge. Dazu gehören auch die Entschädigungen, die
 nicht der steuerpflichtigen Person selber, sondern einem Dritten zufliessen.
 3
 Die Steuer beträgt 20 % der steuerbaren Einkünfte.
+
+43
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 83
 Hypothekargläubiger
 1
@@ -1956,13 +1953,6 @@ Zinsen, die nicht der steuerpflichtigen Person selber, sondern einem Dritten
 zufliessen.
 3
 Die Steuer beträgt 18 % der steuerbaren Einkünfte.
-
-43
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 84
 Empfänger von Vorsorgeleistungen
 1
@@ -1994,20 +1984,16 @@ Hauptsache bestreiten, ausgezahlt werden.
 Der Staatsrat setzt die Bedingungen für die Rückerstattung der Steuer fest,
 wenn ein Doppelbesteuerungsabkommen die Befugnis zur Besteuerung der
 Personen nach Absatz 1 dem Ansässigkeitsstaat zuweist.
-Art. 85
-Arbeitnehmer bei internationalen Transporten
-1
-Im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber
-mit Sitz oder Betriebsstätte im Kanton erhalten, unterliegen für diese Leistungen und für die an deren Stelle tretenden Ersatzeinkünfte einem Steuerabzug
-an der Quelle nach Massgabe der Bestimmungen über die Quellensteuer für
-natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im
-Kanton.
 
 44
 
 631.1
 
 Direkte Kantonssteuern – G
+
+Art. 85
+
+…
 
 Art. 86
 Liegenschaftsvermittler
@@ -2028,31 +2014,57 @@ Abgegoltene Steuer
 1
 Der Quellensteuerabzug tritt an die Stelle der im ordentlichen Verfahren zu
 veranlagenden Kantons-, Gemeinde- und Kirchensteuern; er erhöht sich um
-die entsprechenden Sätze für die direkte Bundessteuer.
+die entsprechenden Sätze für die direkte Bundessteuer. Nachträglich werden
+keine zusätzlichen Abzüge gewährt.
 2
-Die Kantonale Steuerverwaltung teilt den vom Schuldner der steuerbaren
-Leistung bezahlten Betrag nach Abzug der direkten Bundessteuer unter
-Kanton, Gemeinde und Pfarrei beziehungsweise Kirchgemeinde auf.
-Art. 88
-Pflichten des Schuldners der steuerbaren Leistung
+…
+3
+Bei Zweiverdienerehepaaren kann eine Korrektur des steuersatzbestimmenden Erwerbseinkommens für den Ehegatten vorgesehen werden.
+Art. 87a Nachträgliche ordentliche Veranlagung auf Antrag
 1
-Der mit der Organisation der Darbietung eines Künstlers, Sportlers oder Referenten in der Schweiz beauftragte Veranstalter haftet solidarisch für die
-Entrichtung der Quellensteuer. Zudem gilt Artikel 76 sinngemäss.
+Personen, die nach Artikel 80 der Quellensteuer unterliegen, können für
+jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres
+eine nachträgliche ordentliche Veranlagung beantragen, wenn:
+a) der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der
+Einkünfte des Ehegatten, in der Schweiz steuerbar ist;
+b) ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist; oder
+c) eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in einem Doppelbesteuerungsabkommen vorgesehen sind.
 2
-Der Schuldner der steuerbaren Leistung ist verpflichtet, die anteilsmässigen
-Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten. Der
-Arbeitgeber schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
-Art. 89
-Abrechnung
-1
-Die Kantonale Steuerverwaltung erstellt jedes Jahr die Abrechnung der
-Bundes-, Kantons-, Gemeinde- und Pfarreianteile.
-
+Die Kantonale Steuerverwaltung ist zuständig für die Bearbeitung der Anträge auf nachträgliche ordentliche Veranlagung:
+a) für im Ausland wohnhafte Arbeitnehmer: wenn sie am Ende der Steuerperiode oder der Steuerpflicht im Kanton erwerbstätig waren;
 45
 
 631.1
 
 Direkte Kantonssteuern – G
+
+b)
+
+für Wochenaufenthalter: wenn sie am Ende der Steuerperiode oder der
+Steuerpflicht im Kanton Wochenaufenthalt hatten.
+3
+Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+4
+Der Staatsrat erlässt die Ausführungsbestimmungen gestützt auf die Verordnung des Eidgenössischen Finanzdepartements.
+Art. 87b Nachträgliche ordentliche Veranlagung von Amtes wegen
+1
+Unter den vom Eidgenössischen Finanzdepartement festgelegten Voraussetzungen kann die Kantonale Steuerverwaltung bei stossenden Verhältnissen,
+insbesondere bei den im Quellensteuersatz einberechneten Pauschalabzügen,
+von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten
+oder zuungunsten der steuerpflichtigen Person verlangen.
+Art. 88
+Pflichten des Schuldners der steuerbaren Leistung
+1
+Dem Schuldner der steuerbaren Leistungen obliegen die Pflichten gemäss
+Artikel 76 Abs.1 und 3, und er erhält eine Bezugsprovision. Artikel 76 Abs. 4
+gilt sinngemäss.
+2
+Er ist ausserdem verpflichtet, die anteilsmässigen Steuern auf im Ausland
+ausgeübten Mitarbeiteroptionen zu entrichten. Der Arbeitgeber schuldet die
+anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
+Art. 89
+
+…
 
 4 Besteuerung der juristischen Personen
 4.1 Steuerpflicht für die Gewinn-, Kapital- und Minimalsteuer
@@ -2064,13 +2076,21 @@ a) die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschafte
 b) die Vereine, die Stiftungen und die übrigen juristischen Personen;
 c) die juristischen Personen des öffentlichen Rechts, die Bankgeschäfte tätigen, namentlich die Kantonalbank und die Gemeindesparkassen. Sie
 werden wie Kapitalgesellschaften besteuert.
-2
+
+46
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Artikel 58 des Bundesgesetzes
 vom 23. Juni 2006 über die kollektiven Kapitalanlagen (KAG). Die Investmentgesellschaften mit festem Kapital nach Artikel 110 KAG werden wie
 Kapitalgesellschaften besteuert.
 3
 Ausländische juristische Personen sowie ausländische Handelsgesellschaften und Personengesamtheiten, die auf Grund wirtschaftlicher Zugehörigkeit
 steuerpflichtig sind, werden den inländischen juristischen Personen gleichgestellt, denen sie rechtlich oder tatsächlich am ähnlichsten sind.
+2
+
 Art. 91
 Steuerliche Zugehörigkeit – Persönliche Zugehörigkeit
 1
@@ -2084,16 +2104,8 @@ a) Teilhaber an Geschäftsbetrieben im Kanton sind;
 b) im Kanton Betriebsstätten unterhalten;
 c) an Grundstücken im Kanton Eigentum, dingliche oder diesen
 wirtschaftlich gleichkommende persönliche Nutzungsrechte haben;
-d)
-
-mit im Kanton gelegenen Liegenschaften handeln.
-
-46
-
-631.1
-
-Direkte Kantonssteuern – G
-
+d) mit im Kanton gelegenen Liegenschaften handeln.
+2
 Juristische Personen mit Sitz und tatsächlicher Verwaltung im Ausland sind
 ausserdem steuerpflichtig, wenn sie:
 a) Gläubiger oder Nutzniesser von Forderungen sind, die durch Grundpfand auf Grundstücken im Kanton gesichert sind;
@@ -2106,7 +2118,11 @@ Betriebsstätten sind insbesondere Zweigniederlassungen, Fabrikationsstätten,
 Werkstätten, Verkaufsstellen, ständige Vertretungen, Bergwerke und andere
 Stätten der Ausbeutung von Bodenschätzen sowie Bau- oder Montagestellen
 von mindestens 12 Monaten Dauer.
-2
+47
+
+631.1
+
+Direkte Kantonssteuern – G
 
 Art. 93
 Umfang der Steuerpflicht
@@ -2134,17 +2150,10 @@ Steuerberechnung bei teilweiser Steuerpflicht
 Juristische Personen, die nur für einen Teil ihres Gewinns und Kapitals im
 Kanton steuerpflichtig sind, entrichten die Steuern für die im Kanton steuerbaren Werte nach dem Steuersatz, der ihrem gesamten Gewinn und Kapital
 entspricht.
-47
-
-631.1
-
-Direkte Kantonssteuern – G
-
+2
 Steuerpflichtige mit Sitz und tatsächlicher Verwaltung im Ausland entrichten die Steuern für Geschäftsbetriebe, Betriebsstätten und Grundstücke im
 Kanton mindestens zu dem Steuersatz, der dem im Kanton erzielten Gewinn
 und dem im Kanton gelegenen Kapital entspricht.
-2
-
 Art. 95
 Beginn und Ende der Steuerpflicht
 1
@@ -2155,8 +2164,16 @@ bleibt vorbehalten.
 2
 Die Steuerpflicht endet mit dem Abschluss der Liquidation, mit der Verlegung des Sitzes oder der tatsächlichen Verwaltung aus dem Kanton oder mit
 dem Wegfall der im Kanton steuerbaren Werte. Der Artikel 236 bleibt vorbehalten.
-3
+
+48
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Überträgt eine juristische Person Aktiven und Passiven auf eine andere juristische Person, so sind die von ihr geschuldeten Steuern von der übernehmenden juristischen Person zu entrichten.
+3
+
 Art. 96
 Mithaftung
 1
@@ -2178,13 +2195,6 @@ der Provision, wenn die die Liegenschaft vermittelnde juristische Person in
 der Schweiz weder ihren Sitz noch ihre tatsächliche Verwaltung hat.
 4
 Für die Steuern ausländischer Handelsgesellschaften und anderer ausländischer Personengesamtheiten ohne juristische Persönlichkeit haften die Teilhaber solidarisch.
-
-48
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 97
 Ausnahmen von der Steuerpflicht
 1
@@ -2200,7 +2210,15 @@ Gewinne aus der konzessionierten Tätigkeit, die frei verfügbar sind;
 von der Steuerbefreiung ausgenommen sind jedoch Nebenbetriebe und
 Liegenschaften, die keine notwendige Beziehung zur konzessionierten
 Tätigkeit haben.
-e) Einrichtungen der beruflichen Vorsorge von Unternehmen mit Wohnsitz, Sitz oder Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen, sofern die Mittel der Einrichtung dauernd und ausschliesslich der Personalvorsorge dienen;
+49
+
+631.1
+
+Direkte Kantonssteuern – G
+
+e)
+
+Einrichtungen der beruflichen Vorsorge von Unternehmen mit Wohnsitz, Sitz oder Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen, sofern die Mittel der Einrichtung dauernd und ausschliesslich der Personalvorsorge dienen;
 f)
 inländische Sozialversicherungs- und Ausgleichskassen, insbesondere
 Arbeitslosen-, Krankenversicherungs-, Alters-, Invaliden- und Hinterlassenenversicherungskassen, mit Ausnahme der konzessionierten Versicherungsgesellschaften;
@@ -2209,15 +2227,7 @@ grundsätzlich nicht gemeinnützig. Der Erwerb und die Verwaltung von
 wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und keine geschäftsleitenden Tätigkeiten ausgeübt werden;
 h) juristische Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich
 und unwiderruflich diesen Zwecken gewidmet sind;
-
-49
-
-631.1
-
-Direkte Kantonssteuern – G
-
 i)
-
 die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Abs. 1 des eidgenössischen Gaststaatgesetzes vom 22. Juni 2007 für die Liegenschaften,
 die Eigentum der institutionellen Begünstigten sind und die von deren
 Dienststellen benützt werden;
@@ -2237,6 +2247,12 @@ dem Gewinn und Kapital für das Gründungsjahr und für die 9 folgenden Jahre ge
 einer Neugründung gleichgestellt.
 2
 Der Staatsrat entscheidet nach Anhören der Gemeinde endgültig über Steuererleichterungsgesuche.
+50
+
+631.1
+
+Direkte Kantonssteuern – G
+
 4.2
 
 Gewinnsteuer
@@ -2256,17 +2272,9 @@ a) dem Saldo der Erfolgsrechnung unter Berücksichtigung des Saldovortrages des 
 b) allen vor Berechnung des Saldos der Erfolgsrechnung ausgeschiedenen
 Teilen des Geschäftsergebnisses, die nicht zur Deckung von geschäftsmässig begründetem Aufwand verwendet werden, wie insbesondere:
 1.
-
 Kosten für die Anschaffung, Herstellung oder Wertvermehrung
 von Gegenständen des Anlagevermögens;
-50
-
-631.1
-
-Direkte Kantonssteuern – G
-
 2.
-
 geschäftsmässig nicht begründete Abschreibungen und Rückstellungen;
 3.
 Einlagen in die Reserven;
@@ -2274,6 +2282,7 @@ Einlagen in die Reserven;
 Einzahlungen auf das Eigenkapital aus Mitteln der juristischen
 Person, soweit sie nicht aus als Gewinn versteuerten Reserven erfolgen;
 5.
+
 offene und verdeckte Gewinnausschüttungen und geschäftsmässig
 nicht begründete Zuwendungen an Dritte;
 c) den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Aufwertungs- und Liquidationsgewinne, vorbehältlich Ersatzbeschaffungen. ...
@@ -2283,6 +2292,13 @@ Unternehmen überwiegend an nahestehende Personen erbringen, sind zum jeweiligen
 angemessenen Aufschlages oder zum jeweiligen Endverkaufspreis abzüglich
 einer angemessenen Gewinnmarge zu bewerten; das Ergebnis eines jeden
 Unternehmens ist entsprechend zu berichtigen.
+
+51
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 101
 
 Berechnung des Reingewinns – Geschäftsmässig begründeter
@@ -2304,17 +2320,9 @@ d) die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf
 dem Entgelt für Lieferungen und Leistungen sowie zur Verteilung an
 die Versicherten bestimmte Überschüsse von Versicherungsgesellschaften;
 e) die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
-
-51
-
-631.1
-
-Direkte Kantonssteuern – G
-
+2
 Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von
 Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
-2
-
 Art. 101a Berechnung des Reingewinns – Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
 1
 Forschungs- und Entwicklungsaufwand, welcher der steuerpflichtigen Person direkt oder durch Dritte im Inland indirekt entstanden ist, kann auf Antrag um höchstens 50 % über den geschäftsmässig begründeten Forschungsund Entwicklungsaufwand hinaus zum Abzug gebracht werden.
@@ -2326,7 +2334,16 @@ vom 14. Dezember 2012 über die Förderung der Forschung und Innovation.
 Ein erhöhter Abzug ist zulässig auf:
 a) dem direkt zurechenbaren Personalaufwand für Forschung und Entwicklung, zuzüglich eines Zuschlags von 35 % dieses Personalaufwands, höchstens aber bis zum gesamten Aufwand der steuerpflichtigen
 Person;
-b) 80 % des Aufwands für durch Dritte in Rechnung gestellte Forschung
+
+52
+
+631.1
+
+Direkte Kantonssteuern – G
+
+b)
+
+80 % des Aufwands für durch Dritte in Rechnung gestellte Forschung
 und Entwicklung.
 4
 Ist der Auftraggeber der Forschung und Entwicklung abzugsberechtigt, so
@@ -2339,13 +2356,6 @@ b) vorhandene stille Reserven bei Verlegung des Sitzes, der Verwaltung,
 eines Geschäftsbetriebes oder einer Betriebsstätte in einen anderen
 Kanton, soweit keine Veräusserungen oder buchmässigen Aufwertungen vorgenommen werden;
 c) Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
-
-52
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 103 Berechnung des Reingewinns – Umstrukturierungen
 1
 Stille Reserven einer juristischen Person werden bei Umstrukturierungen,
@@ -2360,7 +2370,13 @@ c) beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von 
 d) bei der Übertragung von Betrieben oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische
 Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft
 oder Genossenschaft zu mindestens 20 Prozent am Grund- oder Stammkapital beteiligt ist.
-2
+
+53
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung auf
 eine ausländische Konzerngesellschaft, so wird für die Differenz zwischen
 dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung die Besteuerung aufgeschoben. Der Steueraufschub entfällt, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird.
@@ -2369,13 +2385,7 @@ Bei einer Übertragung auf eine Tochtergesellschaft nach Absatz 1 Bst. d
 werden die übertragenen stillen Reserven im Verfahren nach den Artikeln
 192–194 nachträglich besteuert, soweit während der auf die Umstrukturierung folgenden fünf Jahre die übertragenen Vermögenswerte oder Beteiligungs- oder Mitgliedschaftsrechte an der Tochtergesellschaft veräussert werden; die Tochtergesellschaft kann in diesem Fall entsprechende, als Gewinn
 versteuerte stille Reserven geltend machen.
-
-53
-
-631.1
-
-Direkte Kantonssteuern – G
-
+4
 Zwischen inländischen Kapitalgesellschaften und Genossenschaften, welche
 nach dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit
 oder auf andere Weise unter einheitlicher Leitung einer Kapitalgesellschaft
@@ -2396,7 +2406,13 @@ solidarisch.
 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust
 auf der Beteiligung, so kann dieser steuerlich nicht abgezogen werden; ein
 allfälliger Buchgewinn auf der Beteiligung wird besteuert.
-4
+2
+
+54
+
+631.1
+
+Direkte Kantonssteuern – G
 
 Art. 103a Berechnung des Reingewinns – Patente und vergleichbare Rechte: Begriffe
 1
@@ -2412,24 +2428,12 @@ a) ergänzende Schutzzertifikate nach dem Patentgesetz des Bundes vom
 25. Juni 1954 und deren Verlängerung;
 b) Topographien, die nach dem Topographiengesetz des Bundes vom 9.
 Oktober 1992 geschützt sind;
-54
-
-631.1
-
-Direkte Kantonssteuern – G
-
-c)
-d)
-e)
-
-f)
-
-Pflanzensorten, die nach dem Sortenschutzgesetz des Bundes vom 20.
+c) Pflanzensorten, die nach dem Sortenschutzgesetz des Bundes vom 20.
 März 1975 geschützt sind;
-Unterlagen, die nach dem Heilmittelgesetz des Bundes vom 15. Dezember 2000 geschützt sind;
-Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz des Bundes vom 29. April 1998 ein Berichtschutz besteht;
+d) Unterlagen, die nach dem Heilmittelgesetz des Bundes vom 15. Dezember 2000 geschützt sind;
+e) Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz des Bundes vom 29. April 1998 ein Berichtschutz besteht;
+f)
 ausländische Rechte, die den Rechten nach den Buchstaben a–e entsprechen.
-
 Art. 103b Berechnung des Reingewinns – Patente und vergleichbare Rechte: Besteuerung
 1
 Der Reingewinn aus Patenten und vergleichbaren Rechten wird auf Antrag
@@ -2437,7 +2441,13 @@ der steuerpflichtigen Person im Verhältnis des qualifizierenden Forschungsund E
 2
 Der Reingewinn aus Patenten und vergleichbaren Rechten, die in Produkten
 enthalten sind, ermittelt sich, indem der Reingewinn aus diesen Produkten jeweils um 6 % der diesen Produkten zugewiesenen Kosten sowie um das Markenentgelt vermindert wird.
-3
+
+55
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals ermässigt besteuert, so werden der in vergangenen Steuerperioden bereits berücksichtigte Forschungs- und Entwicklungsaufwand sowie ein allfälliger
 Abzug nach Artikel 101a zum steuerbaren Reingewinn hinzugerechnet. Im
 Umfang des hinzugerechneten Betrags ist eine versteuerte stille Reserve zu
@@ -2446,12 +2456,7 @@ bilden.
 Die Ausführungsbestimmungen des Bundesrats insbesondere zur Berechnung des ermässigt steuerbaren Reingewinns aus Patenten und vergleichbaren Rechten, namentlich zum Nexusquotienten, zur Anwendung der Regelung auf Produkte, die nur geringe Abweichungen voneinander aufweisen
 und denen dieselben Patente und vergleichbaren Rechte zugrunde liegen, zu
 den Dokumentationspflichten, zum Beginn und Ende der ermässigten Besteuerung und zur Behandlung der Verluste aus Patenten sind anwendbar.
-
-55
-
-631.1
-
-Direkte Kantonssteuern – G
+3
 
 Art. 103c Berechnung des Reingewinns – Aufdeckung stiller Reserven bei
 Beginn der Steuerpflicht
@@ -2476,9 +2481,17 @@ Ende der Steuerpflicht
 Endet die Steuerpflicht, so werden die in diesem Zeitpunkt vorhandenen,
 nicht versteuerten stillen Reserven einschliesslich des selbst geschaffenen
 Mehrwerts besteuert.
-2
+
+56
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Als Ende der Steuerpflicht gelten die Verlegung von Vermögenswerten,
 Betrieben, Teilbetrieben oder Funktionen aus dem Inland in einen ausländischen Geschäftsbetrieb oder in eine ausländische Betriebsstätte, der Übergang zu einer Steuerbefreiung nach Artikel 97 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung ins Ausland.
+2
+
 Art. 103e Berechnung des Reingewinns – Entlastungsbegrenzung
 1
 Die gesamte steuerliche Ermässigung nach den Artikeln 101a, 103a und
@@ -2487,13 +2500,6 @@ ausgeklammert wird, und vor Abzug der vorgenommenen Ermässigungen.
 2
 Es dürfen weder aus den Ermässigungen nach den Artikeln 101a und 103b
 noch aus der gesamten steuerlichen Ermässigung Verlustvorträge resultieren.
-
-56
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 104 Berechnung des Reingewinns – Abschreibungen
 1
 Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, bei vereinfachter Buchführung nach Artikel 957
@@ -2509,7 +2515,23 @@ Wertberichtigungen und Abschreibungen auf den Gestehungskosten von
 Beteiligungen, die die Voraussetzungen nach Artikel 112 Abs. 5 Bst. b erfüllen, werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht mehr begründet sind.
 Art. 105 Berechnung des Reingewinns – Rückstellungen
 1
-…
+Rückstellungen zu Lasten der Erfolgsrechnung sind zulässig für:
+a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch unbestimmt ist;
+b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere
+mit Waren und Debitoren, verbunden sind;
+c) andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen;
+
+57
+
+631.1
+
+Direkte Kantonssteuern – G
+
+d)
+
+künftige Forschungs- und Entwicklungsaufträge an Dritte bis zu 10 %
+des steuerbaren Gewinns, insgesamt jedoch höchstens bis zu 1 Million
+Franken.
 2
 Bisherige Rückstellungen werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht mehr begründet sind.
 Art. 106 Berechnung des Reingewinns – Ersatzbeschaffungen
@@ -2529,12 +2551,6 @@ im Umfang der stillen Reserven eine Rückstellung gebildet werden. Diese
 Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden oder zu Gunsten der Erfolgsrechnung aufzulösen.
 3
 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind insbesondere Vermögensobjekte, die dem Unternehmen nur als Vermögensanlage oder nur durch ihren Ertrag dienen.
-57
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 107
 
 Berechnung des Reingewinns – Zinsen auf verdecktem Eigenkapital
@@ -2550,13 +2566,21 @@ Gewinne von Vereinen, Stiftungen und kollektiven Kapitalanlagen
 1
 Die Mitgliederbeiträge an die Vereine und die Einlagen in das Vermögen
 der Stiftungen werden nicht zum steuerbaren Gewinn gerechnet.
-2
+
+58
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Von den steuerbaren Erträgen der Vereine können die zur Erzielung dieser
 Erträge erforderlichen Aufwendungen in vollem Umfang abgezogen werden,
 andere Aufwendungen nur insoweit, als sie die Mitgliederbeiträge übersteigen.
 3
 Die kollektiven Kapitalanlagen mit direktem Grundbesitz unterliegen der
 Gewinnsteuer für den Ertrag aus direktem Grundbesitz.
+2
+
 Art. 108a Berechnung des Reingewinns – Juristische Personen mit ideellen
 Zwecken
 1
@@ -2573,13 +2597,6 @@ Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden und
 noch nicht mit Gewinnen verrechnet werden konnten.
 3
 Bei Zuzug aus einem anderen Kanton gehören zu den abziehbaren Verlustüberschüssen auch solche, die vor dem Zuzug in den Kanton Freiburg realisiert worden sind.
-
-58
-
-631.1
-
-Direkte Kantonssteuern – G
-
 4.2.2
 
 Steuerberechnung
@@ -2595,6 +2612,12 @@ Art. 111 Ermässigung für Beteiligungen – Grundsatz
 Ist eine Kapitalgesellschaft oder eine Genossenschaft zu mindestens 10 %
 am Grund- oder Stammkapital oder am Gewinn und an den Reserven einer
 anderen Gesellschaft beteiligt oder haben ihre Beteiligungsrechte einen Verkehrswert von mindestens 1 Million Franken, so ermässigt sich die Gewinnsteuer im Verhältnis des Nettoertrags aus den Beteiligungsrechten zum gesamten Reingewinn.
+59
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 112 Ermässigung für Beteiligungen – Nettoertrag aus Beteiligungen
 1
 Der Nettoertrag aus Beteiligungen entspricht dem Ertrag dieser Beteiligungen abzüglich des darauf entfallenden Finanzierungsaufwandes und eines
@@ -2616,16 +2639,7 @@ Ertrag im Zusammenhang steht.
 5
 Kapitalgewinne werden bei der Berechnung der Ermässigung nur berücksichtigt:
 a) soweit der Veräusserungserlös die Gestehungskosten übersteigt;
-
-59
-
-631.1
-
-Direkte Kantonssteuern – G
-
-b)
-
-wenn die veräusserte Beteiligung mindestens 10 % des Grund- oder
+b) wenn die veräusserte Beteiligung mindestens 10 % des Grund- oder
 Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch
 auf mindestens 10 % des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz
 der veräussernden Kapitalgesellschaft oder Genossenschaft war. Fällt
@@ -2636,13 +2650,21 @@ vor dem Verkauf einen Verkehrswert von mindestens 1 Million Franken hatten.
 Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Reingewinns oder zu
 einer Kürzung der Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt
 vor, wenn Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen im Sinne der Artikel 104, 111 und 112 in kausalem Zusammenhang stehen.
-7
+
+60
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Bei Konzernobergesellschaften von systemrelevanten Banken nach Artikel
 7 Abs. 1 des eidgenössischen Bankengesetzes vom 8. November 1934
 (BankG) werden für die Berechnung des Nettoertrags nach Absatz 1 der Finanzierungsaufwand und die Forderung in der Bilanz aus konzernintern weitergegebenen Mitteln folgender Anleihen nicht berücksichtigt:
 a) Pflichtwandelanleihen und Anleihen mit Forderungsverzicht nach Artikel 11 Abs. 4 BankG, und
 b) Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen im
 Sinne der Artikel 28–32 BankG.
+7
+
 Art. 113 Vereine, Stiftungen und übrige juristische Personen
 1
 Die Gewinnsteuer der Vereine, Stiftungen und übrigen juristischen Personen beträgt 4 % des Reingewinns.
@@ -2659,13 +2681,6 @@ Art. 114 Kollektive Kapitalanlagen
 1
 Die Gewinnsteuer der kollektiven Kapitalanlagen mit direktem Grundbesitz
 beträgt 4 % des Reingewinns.
-
-60
-
-631.1
-
-Direkte Kantonssteuern – G
-
 4.3
 
 Kapitalsteuer
@@ -2687,6 +2702,12 @@ Art. 117
 
 …
 
+61
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 118
 
 Kapitalgesellschaften und Genossenschaften – Verdecktes
@@ -2696,27 +2717,18 @@ Das steuerbare Eigenkapital von Kapitalgesellschaften und Genossenschaften wird 
 Art. 119
 
 Kapitalgesellschaften und Genossenschaften – Kapitalgesellschaften und Genossenschaften in Liquidation
-
+1
 Als steuerbares Eigenkapital von Kapitalgesellschaften und Genossenschaften, die sich am Ende einer Steuerperiode in Liquidation befinden, gilt das
 Reinvermögen.
 2
 Die Ermittlung des Reinvermögens richtet sich nach den für die natürlichen
 Personen geltenden Vorschriften.
-1
-
 Art. 120 Vereine, Stiftungen und übrige juristische Personen
 1
 Als steuerbares Eigenkapital der Vereine, Stiftungen und übrigen juristischen Personen gilt das Reinvermögen, das nach den für die natürlichen Personen geltenden Vorschriften ermittelt wird.
 Art. 120a Juristische Personen mit ideellen Zwecken
 1
 Kapital von juristischen Personen mit ideellen Zwecken wird nicht besteuert, sofern es 200'000 Franken nicht übersteigt und ausschliesslich und unwiderruflich diesen Zwecken gewidmet ist.
-
-61
-
-631.1
-
-Direkte Kantonssteuern – G
-
 4.3.2
 
 Steuerberechnung
@@ -2737,21 +2749,24 @@ Die Kapitalsteuer der Vereine, Stiftungen und übrigen juristischen Personen
 wird zum unveränderlichen Satz von 1 ‰ berechnet.
 2
 Eigenkapital unter 100'000 Franken wird nicht besteuert.
-3
+62
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Die von den Vereinen, Stiftungen und übrigen juristischen Personen geschuldete Gewinnsteuer wird an die Kapitalsteuer angerechnet, maximal bis
 zur Höhe des Kapitalsteuerbetrags.
+3
+
 4.4
 
 Minimalsteuer
 
-Art. 123
-
-Gegenstand der Steuer
-
+Art. 123 Gegenstand der Steuer
+1
 Die Kapitalgesellschaften und Genossenschaften, die ein Unternehmen betreiben, entrichten eine Minimalsteuer auf ihren Bruttoeinnahmen, wenn diese höher ist als die ordentliche Steuer auf dem Reingewinn und dem Kapital
 (Art. 90, 99 ff. und 115 ff.).
-1
-
 Art. 124 Voraussetzungen
 1
 Neugegründete Gesellschaften, die nicht aus Umwandlungen hervorgegangen sind, entrichten für das Gründungsjahr und die 2 folgenden Jahre die Minimalsteuer nicht.
@@ -2763,12 +2778,6 @@ Steuer auf dem Reingewinn und dem Kapital.
 3
 Befinden sich diese Gesellschaften in ernsthaften finanziellen Schwierigkeiten, so sind sie von der Minimalsteuer befreit; sie entrichten aber jedenfalls
 die ordentliche Steuer auf dem Reingewinn und dem Kapital.
-62
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 125 Steuerbare Bruttoeinnahmen
 1
 Die steuerbaren Bruttoeinnahmen umfassen alle Einnahmen aus der Tätigkeit der Unternehmung mit Einschluss der Kapitalerträge und vermindert um
@@ -2781,6 +2790,13 @@ Bei Versicherungsgesellschaften zählen nur drei Viertel der aus Lebensversicher
 4
 Zu den Bruttoeinnahmen der Banken gehören insbesondere auch die Aktivzinsen, die Provisionen, die Maklergebühren und die aus Wechseln und
 Wertpapieren herrührenden Erträge.
+
+63
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 126 Steuersatz
 1
 Die Minimalsteuer beträgt 0,25 ‰ für die steuerbaren Bruttoeinnahmen aus
@@ -2815,13 +2831,6 @@ Art. 131 Steuerperiode
 Die Steuern vom Reingewinn und vom Eigenkapital werden für jede Steuerperiode festgesetzt und erhoben.
 2
 Als Steuerperiode gilt das Geschäftsjahr.
-
-63
-
-631.1
-
-Direkte Kantonssteuern – G
-
 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden. Ausserdem
 ist ein Geschäftsabschluss erforderlich bei Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte in einen anderen
 Kanton sowie bei Abschluss der Liquidation.
@@ -2835,6 +2844,13 @@ Umfasst ein Geschäftsjahr mehr oder weniger als 12 Monate, so bestimmt
 sich der Steuersatz nach dem auf 12 Monate berechneten Reingewinn.
 3
 Wird eine juristische Person aufgelöst oder verlegt sie ihren Sitz, die Verwaltung, einen Geschäftsbetrieb oder eine Betriebsstätte ins Ausland, so werden die aus nicht versteuertem Gewinn gebildeten stillen Reserven zusammen mit dem Reingewinn des letzten Geschäftsjahres besteuert.
+
+64
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 133 Bemessung des Eigenkapitals
 1
 Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der
@@ -2856,19 +2872,10 @@ Steuerverwaltung des Kantons und erteilt den mit der Anwendung des Gesetzes beau
 Art. 136 Veranlagungsbehörde – Bezeichnung
 1
 Die Kantonale Steuerverwaltung ist Veranlagungsbehörde für die durch dieses Gesetz eingeführten Steuern.
+Art. 137
 
-4)
+Veranlagungsbehörde – Befugnisse
 
-Heute: Finanzdirektion.
-
-64
-
-631.1
-
-Direkte Kantonssteuern – G
-
-Art. 137 Veranlagungsbehörde – Befugnisse
-1
 Die Kantonale Steuerverwaltung sorgt für gerechte und einheitliche Steuerveranlagungen und trifft die dazu erforderlichen Anordnungen.
 2
 Sie erstellt und führt in Zusammenarbeit mit jeder Gemeinde das Register
@@ -2881,6 +2888,18 @@ Steuerverwaltung die Daten der kantonalen Informatikplattform des
 Einwohnerregisters nach Artikel 16 des Gesetzes vom 23. Mai 1986 über die
 Einwohnerkontrolle im Abrufverfahren mit den Daten ihres Steuerregisters
 abgleichen. Dieser Abgleich kann zur Prüfung der Vollständigkeit des Steuerregisters sowie zu Steuerprüfungszwecken erfolgen.
+1
+
+4)
+
+Heute: Finanzdirektion.
+
+65
+
+631.1
+
+Direkte Kantonssteuern – G
+
 5.2
 5.2.1
 
@@ -2891,10 +2910,8 @@ Art. 138 Pflicht der Veranlagungsbehörde
 1
 Die Veranlagungsbehörde trifft von Amtes wegen die für die Veranlagung
 der einzelnen steuerpflichtigen Person geeigneten Massnahmen.
-Art. 139
-
-Geheimhaltungspflicht
-
+Art. 139 Geheimhaltungspflicht
+1
 Wer mit dem Vollzug dieses Gesetzes beauftragt ist oder dazu beigezogen
 wird, muss über Tatsachen, die ihm in Ausübung seines Amtes bekannt werden, und über die Verhandlungen in den Behörden Stillschweigen bewahren
 und Dritten den Einblick in amtliche Akten verweigern.
@@ -2907,14 +2924,6 @@ besteht;
 c) eine Strafbehörde es verlangt;
 d) ein von der Direktion anerkanntes überwiegendes öffentliches Interesse
 dies verlangt.
-1
-
-65
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 140 Öffentlichkeit der Steuerregister
 1
 Die Register der ordentlichen Steuern, die den Steuerbetrag des Einkommens und des Vermögens enthalten, werden in den Gemeinden aufgelegt, wo
@@ -2933,11 +2942,19 @@ Einkommens- und Vermögenssteuerregister eingesehen haben.
 6
 Der Staatsrat setzt die übrigen Bestimmungen für die Einsichtnahme und
 die erhobene Gebühr fest.
-7
+
+66
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Die Kantonale Steuerverwaltung veröffentlicht ein Verzeichnis der juristischen Personen mit Sitz im Kanton Freiburg, die wegen Verfolgung öffentlicher oder gemeinnütziger Zwecke von der Steuerpflicht befreit sind (Art. 97
 Abs. 1 Bst. g). Jede betroffene juristische Person kann mit einem Schreiben
 an die Kantonale Steuerverwaltung verlangen, nicht in diesem Verzeichnis
 aufgeführt zu werden.
+7
+
 Art. 141 Amtshilfe unter Steuerbehörden
 1
 Die mit dem Vollzug dieses Gesetzes betrauten Steuerbehörden unterstützen
@@ -2949,13 +2966,6 @@ Ist eine Person mit Wohnsitz oder Sitz im Kanton auf Grund der Steuererklärung 
 Die mit dem Vollzug dieses Gesetzes betrauten Behörden erteilen auf Ersuchen der zuständigen Behörden die für den Vollzug anderer kantonaler Steuerbestimmungen erforderlichen Auskünfte. Sie können ebenfalls von sich aus
 Mitteilung machen, wenn sie vermuten, dass eine Veranlagung unvollständig
 ist.
-
-66
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 142 Amtshilfe anderer Behörden
 1
 Unter Vorbehalt des Berufsgeheimnisses erteilen die Verwaltungs- und Gerichtsbehörden des Staates und der Gemeinden kostenlos den mit dem
@@ -2968,6 +2978,13 @@ die Behörden nach Absatz 1.
 Von der Auskunfts- und Mitteilungspflicht ausgenommen sind die Organe
 der Schweizerischen Post und der öffentlichen Kreditinstitute für Tatsachen,
 die einer besonderen, gesetzlich auferlegten Geheimhaltung unterstehen.
+
+67
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 143 Datenbearbeitung
 1
 Die Kantonale Steuerverwaltung betreibt zur Erfüllung ihrer Aufgaben nach
@@ -2989,16 +3006,8 @@ b) Angaben über den Zivilstand, den Wohn- oder Aufenthaltsort, die Aufenthaltsb
 c) Rechtsgeschäfte.
 5
 Die Personendaten und die zu deren Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen müssen vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl geschützt werden.
-
-67
-
-631.1
-
-Direkte Kantonssteuern – G
-
-Der Staatsrat erlässt Ausführungsbestimmungen über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten. Er beschliesst ausserdem die Umsetzungsmodalitäten für die Weitergabe elektronischer Daten mit dem Abrufverfahren.
 6
-
+Der Staatsrat erlässt Ausführungsbestimmungen über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten. Er beschliesst ausserdem die Umsetzungsmodalitäten für die Weitergabe elektronischer Daten mit dem Abrufverfahren.
 Art. 143a Datenspeicherung auf digitalen Datenträgern
 1
 Die Kantonale Steuerverwaltung kann die Steuererklärung mit den Anhängen, die Bestätigungen Dritter und die Belege elektronisch aufbewahren. Die
@@ -3009,6 +3018,12 @@ Unterlagen in Papierform.
 3
 Der Staatsrat regelt die Einzelheiten, insbesondere die Zugriffsberechtigung,
 die Aufbewahrungsdauer und die Archivierung der Daten.
+68
+
+631.1
+
+Direkte Kantonssteuern – G
+
 5.2.2
 
 Verfahrensrechtliche Stellung der Ehegatten
@@ -3031,13 +3046,6 @@ die in rechtlich und tatsächlich ungetrennter Ehe leben, werden an die Ehegatte
 Die getrennten oder geschiedenen Ehegatten bewahren ihre Rechte und
 Pflichten als Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben, für die der Trennung oder Scheidung vorangehenden Steuerperioden.
-
-68
-
-631.1
-
-Direkte Kantonssteuern – G
-
 5.2.3
 
 Verfahrensrechte der steuerpflichtigen Person
@@ -3056,6 +3064,13 @@ Inhalt mündlich oder schriftlich Kenntnis und ausserdem Gelegenheit gegeben hat
 4
 Auf Verlangen der steuerpflichtigen Person bestätigt die Behörde die Verweigerung der Akteneinsicht durch eine Verfügung, die durch Beschwerde
 angefochten werden kann.
+
+69
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 146 Beweisabnahme: Aufzeichnungen auf Bild- oder Datenträgern
 1
 Die von der steuerpflichtigen Person angebotenen Beweise müssen abgenommen werden, soweit sie geeignet sind, die für die Veranlagung erheblichen Tatsachen festzustellen.
@@ -3075,13 +3090,6 @@ Ist der Aufenthalt einer steuerpflichtigen Person unbekannt oder befindet sie
 sich im Ausland, ohne in der Schweiz einen Vertreter zu haben, so wird ihr
 eine Verfügung oder ein Entscheid rechtswirksam durch Publikation im
 Amtsblatt eröffnet.
-
-69
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 148 Vertragliche Vertretung
 1
 Die steuerpflichtige Person kann sich vor den mit dem Vollzug dieses Gesetzes beauftragten Behörden vertraglich vertreten lassen, soweit ihre persönliche Mitwirkung nicht notwendig ist.
@@ -3097,6 +3105,13 @@ keinen gemeinsamen Vertreter oder Zustellungsberechtigten bestellt, so ergehen s
 5
 Zustellungen an Ehegatten, die in gerichtlich oder tatsächlich getrennter Ehe
 leben, erfolgen an jeden Ehegatten gesondert.
+
+70
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 149 Notwendige Vertretung und Eintritt ins Verfahren
 1
 Die Steuerbehörden können von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland verlangen, dass sie einen Vertreter in der Schweiz
@@ -3120,13 +3135,7 @@ Eine von einer Behörde angesetzte Frist wird erstreckt, wenn zureichende
 Gründe vorliegen und das Erstreckungsgesuch innert der Frist gestellt worden ist. Fristen können nicht mehr als zweimal verlängert werden. Artikel
 157 Abs. 3bis und 4 gilt ausserdem für die Fristerstreckung für das Einreichen
 der Steuererklärung.
-
-70
-
-631.1
-
-Direkte Kantonssteuern – G
-
+3
 Ein Fristversäumnis wird entschuldigt, wenn die steuerpflichtige Person die
 versäumte Handlung innert 30 Tagen seit Wegfall des Hinderungsgrundes
 nachholt und gleichzeitig nachweist, dass sie durch Militärdienst, Zivildienst,
@@ -3136,8 +3145,6 @@ der rechtzeitigen Handlung verhindert war.
 Die vom Gesetz oder durch die Behörde bestimmten Fristen stehen während
 den Gerichtsferien nach Artikel 30 des Gesetzes vom 23. Mai 1991 über die
 Verwaltungsrechtspflege (VRG) nicht still.
-3
-
 4.2.5
 
 Verjährung
@@ -3149,8 +3156,19 @@ Steuerperiode. Vorbehalten bleiben die Artikel 169, 193 und 229.
 2
 Die Verjährung beginnt nicht oder steht still:
 a) während eines Einsprache-, Beschwerde- oder Revisionsverfahrens;
-b) solange die Steuerforderung sichergestellt oder gestundet ist;
-c) solange weder die steuerpflichtige Person noch der Mithaftende in der
+b)
+
+solange die Steuerforderung sichergestellt oder gestundet ist;
+
+71
+
+631.1
+
+Direkte Kantonssteuern – G
+
+c)
+
+solange weder die steuerpflichtige Person noch der Mithaftende in der
 Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt haben.
 3
 Die Verjährung beginnt neu mit:
@@ -3170,12 +3188,6 @@ Abs. 2 und 3.
 3
 Die Verjährung tritt in jedem Fall 10 Jahre nach Ablauf des Jahres ein, in
 dem die Steuern rechtskräftig festgesetzt worden sind.
-71
-
-631.1
-
-Direkte Kantonssteuern – G
-
 5.3
 5.3.1
 
@@ -3193,12 +3205,20 @@ Sitz oder ihre tatsächliche Verwaltung befindet.
 Ist die steuerpflichtige Person auf Grund der wirtschaftlichen Zugehörigkeit
 im Kanton steuerpflichtig, so ist jene Gemeinde zuständig, in der die Voraussetzungen der Steuerpflicht erfüllt sind. Ist dies in mehreren Gemeinden der
 Fall, so ist jene Gemeinde zuständig, in der sich der grösste Anteil der steuerbaren Werte befindet.
-4
 Massgebend sind die Verhältnisse am Ende der Steuerperiode oder der
 Steuerpflicht.
-5
+4
+
+72
+
+631.1
+
+Direkte Kantonssteuern – G
+
 In Zweifelsfällen bestimmt die Kantonale Steuerverwaltung die zuständige
 Gemeinde. Ihr Entscheid kann mit den ordentlichen Rechtsmitteln angefochten werden.
+5
+
 5.3.2
 
 Verfahrenspflichten
@@ -3219,13 +3239,6 @@ Die Kantonale Steuerverwaltung setzt den Termin für die Einreichung der
 Steuererklärung fest.
 2
 Mindestens 30 Tage vor diesem Zeitpunkt wird jeder mutmasslichen steuerpflichtigen Person das amtliche Erklärungsformular zugestellt.
-
-72
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 157 Pflichten der steuerpflichtigen Person – Steuererklärung
 1
 Die Steuerpflichtigen werden durch Zustellung des Formulars oder durch
@@ -3243,7 +3256,13 @@ Einreichung der Steuererklärung genauer fest.
 Die steuerpflichtige Person, die die Steuererklärung nicht oder mangelhaft
 ausgefüllt einreicht, wird aufgefordert, das Versäumte innert angemessener
 Frist nachzuholen.
-3bis
+
+73
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Die Frist für das Einreichen der Steuererklärung kann gegen Bezahlung einer Gebühr unter den Voraussetzungen nach Artikel 150 Abs. 2, 1. Satz, verlängert werden. Der steuerpflichtigen Person können gegen Bezahlung einer
 Gebühr auch bis zu vier Fristerstreckungen gewährt werden. In diesem Fall
 richtet sich die Gebührenhöhe nach der Anzahl der beantragten Fristerstreckungen.
@@ -3252,6 +3271,8 @@ Bei verspäteter Einreichung und bei verspäteter Rückgabe eines der steuerpfli
 Krankheit oder andere erhebliche Gründe an der rechtzeitigen Einreichung
 oder Rückgabe verhindert war und dass sie das Versäumte innert 30 Tagen
 nach Wegfall der Hinderungsgründe nachgeholt hat.
+3bis
+
 Art. 158
 
 Pflichten der steuerpflichtigen Person – Beilagen zur Steuererklärung
@@ -3261,13 +3282,7 @@ a) Lohnausweise über alle Einkünfte aus unselbstständiger Erwerbstätigkeit;
 b) Ausweise über Bezüge als Mitglied der Verwaltung oder eines anderen
 Organs einer juristischen Person;
 c) Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden.
-
-73
-
-631.1
-
-Direkte Kantonssteuern – G
-
+1bis
 Die steuerpflichtigen Personen, die ihre Steuererklärung elektronisch einreichen, übermitteln die von der Kantonalen Steuerverwaltung vorgeschriebenen Beilagen ebenfalls elektronisch.
 2
 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und
@@ -3275,7 +3290,13 @@ juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrech
 und -einlagen der Steuerperiode beilegen. Zudem haben die juristischen Personen das dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder
 Stammkapital, den in der Handelsbilanz ausgewiesenen Reserven aus Kapitaleinlage im Sinne von Artikel 21 Abs. 3–7, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil des
 Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.
-1bis
+3
+Immobiliengesellschaften füllen ausserdem die Rubrik über die Zusammensetzung und allfällige Änderungen ihres Aktionariats aus.
+74
+
+631.1
+
+Direkte Kantonssteuern – G
 
 Art. 159
 
@@ -3298,15 +3319,7 @@ a) Arbeitgeber über ihre Leistungen an Arbeitnehmer;
 b) Gläubiger und Schuldner über Bestand, Höhe, Verzinsung und Sicherstellung von Forderungen;
 c) Versicherer über den Rückkaufswert von Versicherungen und über die
 aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen;
-74
-
-631.1
-
-Direkte Kantonssteuern – G
-
-d)
-
-Treuhänder, Vermögensverwalter, Pfandgläubiger, Beauftragte und
+d) Treuhänder, Vermögensverwalter, Pfandgläubiger, Beauftragte und
 andere Personen, die Vermögen der steuerpflichtigen Person in Besitz
 oder in Verwaltung haben oder hatten, über dieses Vermögen und seine
 Erträgnisse;
@@ -3319,6 +3332,13 @@ Spesenvergütungen verpflichtet.
 3
 Reicht die steuerpflichtige Person trotz Mahnung die nötigen Bescheinigungen nicht ein, so kann die Veranlagungsbehörde sie vom Dritten einfordern.
 Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
+
+75
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 161 Auskunftspflicht Dritter
 1
 Gesellschafter, Miteigentümer und Gesamteigentümer müssen auf Verlangen den Steuerbehörden über ihr Rechtsverhältnis zur steuerpflichtigen Person Auskunft erteilen, insbesondere über deren Anteile, Ansprüche und Bezüge.
@@ -3336,22 +3356,20 @@ von der kantonalen Steuerverwaltung genehmigten Form einzureichen;
 e) Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben.
 2
 Der steuerpflichtigen Person ist ein Doppel der Bescheinigung zuzustellen.
-
-75
-
-631.1
-
-Direkte Kantonssteuern – G
-
-Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen den Veranlagungsbehörden für jede Steuerperiode eine Bescheinigung über alle Verhältnisse einreichen, die für die Besteuerung dieses Grundbesitzes massgeblich sind.
 3
-
+Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen den Veranlagungsbehörden für jede Steuerperiode eine Bescheinigung über alle Verhältnisse einreichen, die für die Besteuerung dieses Grundbesitzes massgeblich sind.
 Art. 163 Mitwirkungspflicht der Gemeinden
 1
 Der Gemeinderat kann der Kantonalen Steuerverwaltung Steuererklärungen
 einverlangen, für die er einen Antrag stellen möchte. Die Kantonale Steuerverwaltung kann auch den Gemeinderat ersuchen, einen Antrag zu einer
 Steuererklärung einer steuerpflichtigen Person oder zu jedem anderen Element des Steuerverfahrens abzugeben.
-2
+
+76
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Der Gemeindeantrag bezieht sich auf die von der steuerpflichtigen Person
 angegebenen Steuerelemente und enthält alle zweckdienlichen Angaben zu
 deren Bemessung. Der Gemeinderat muss seinen Antrag oder andere für die
@@ -3367,6 +3385,8 @@ der steuerpflichtigen Person notwendigen Angaben.
 Der Gemeinderat kann seine Befugnisse für den Gemeindeantrag einer
 Steuerkommission übertragen. Er kann diese auch um eine Stellungnahme im
 Rahmen eines Einsprache- oder Beschwerdeverfahrens über ein Gemeindesteuerkapitel ersuchen.
+2
+
 5.3.3
 
 Veranlagung
@@ -3378,13 +3398,6 @@ und bestimmt die steuerbaren Faktoren.
 2
 Hat die steuerpflichtige Person trotz Mahnung ihre Verfahrenspflichten
 nicht erfüllt oder können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, so nimmt die Kantonale Steuerverwaltung die Veranlagung nach pflichtgemässem Ermessen vor. Sie kann dabei Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand der steuerpflichtigen Person berücksichtigen.
-
-76
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 165 Eröffnung
 1
 Die Kantonale Steuerverwaltung setzt in der Veranlagungsverfügung die
@@ -3395,6 +3408,13 @@ Abweichungen von der Steuererklärung gibt sie der steuerpflichtigen Person
 spätestens bei der Eröffnung der Veranlagungsverfügung bekannt.
 3
 Die Veranlagungsverfügung wird der steuerpflichtigen Person und der zuständigen Gemeinde eröffnet.
+
+77
+
+631.1
+
+Direkte Kantonssteuern – G
+
 5.4
 
 Veranlagungsverfahren der Grundstückgewinnsteuer
@@ -3419,13 +3439,6 @@ Sobald die Kantonale Steuerverwaltung Kenntnis einer steuerbaren Veräusserung e
 Die steuerpflichtige Person muss ihre Erklärung samt allen Belegen innerhalb der angesetzten Frist der Kantonalen Steuerverwaltung einreichen.
 3
 Die Bestimmungen über das ordentliche Veranlagungs- und das Einspracheverfahren, mit Ausnahme von Artikel 140, gelten sinngemäss.
-
-77
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 169 Veranlagung, Berichtigung der Veranlagung
 1
 Die Kantonale Steuerverwaltung veranlagt die Grundstückgewinne und
@@ -3436,6 +3449,13 @@ oder nach dem Zeitpunkt, in dem die Veräusserung ihre Rechtswirkungen zu
 entfalten begann.
 3
 Die Veranlagung wird berichtigt, wenn nachträglich ein Verlust anzurechnen ist.
+
+78
+
+631.1
+
+Direkte Kantonssteuern – G
+
 5.5
 
 Verfahren bei Erhebung der Quellensteuer
@@ -3459,20 +3479,48 @@ steuerbaren Leistung nicht möglich ist.
 5
 Die Bestimmungen über die Pflichten der Veranlagungsbehörde und die
 Meldepflicht gelten sinngemäss.
-Art. 171 Verfügung
+Art. 170a Notwendige Vertretung
 1
-Ist die steuerpflichtige Person oder der Schuldner der steuerbaren Leistung
-mit dem Steuerabzug nicht einverstanden, so können sie bis Ende Juni des
-auf die Fälligkeit der Leistung folgenden Kalenderjahres von der Kantonalen
-Steuerverwaltung eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
+Die Steuerbehörden können von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland verlangen, dass sie einen Vertreter in der Schweiz
+bezeichnet.
 2
-Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
-78
+Personen, die nach Artikel 87a eine nachträgliche ordentliche Veranlagung
+beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse bezeichnet
+oder verliert die Zustelladresse während des Veranlagungsverfahrens ihre
+Gültigkeit, so gewährt die zuständige Behörde der steuerpflichtigen Person
+eine angemessene Frist für die Bezeichnung einer gültigen Zustelladresse.
+Läuft diese Frist unbenutzt ab, so tritt die Quellensteuer an die Stelle der im
+ordentlichen Verfahren zu veranlagenden Steuer auf dem Erwerbseinkommen.
+Art. 170b Abrechnung
+1
+Die Kantonale Steuerverwaltung erstellt jedes Jahr die Abrechnung der
+Bundes-, Kantons-, Gemeinde- und Pfarreianteile.
+
+79
 
 631.1
 
 Direkte Kantonssteuern – G
 
+Sie teilt den vom Schuldner der steuerbaren Leistung bezahlten Betrag nach
+Abzug der direkten Bundessteuer unter Kanton, Gemeinde und Pfarrei beziehungsweise Kirchgemeinde auf.
+2
+
+Art. 171 Verfügung
+1
+Die steuerpflichtige Person kann von der Veranlagungsbehörde bis am
+31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen, wenn sie:
+a) mit dem Quellensteuerabzug gemäss Bescheinigung nach Artikel 76
+Abs. 1 Bst. d oder 88 Abs.1 nicht einverstanden ist; oder
+b) vom Arbeitgeber die Bescheinigung nach Artikel 76 Abs. 1 Bst. d oder
+88 Abs. 1 nicht erhalten hat.
+2
+Der Schuldner der steuerbaren Leistung kann von der Veranlagungsbehörde
+bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres
+eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
+3
+Er bleibt bis zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer
+zu erheben.
 Art. 172 Nachforderung und Rückerstattung
 1
 Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, so verpflichtet ihn die Kantonale Steuerverwaltung
@@ -3481,6 +3529,10 @@ zur Nachzahlung. Der Rückgriff des Schuldners auf die steuerpflichtige Person b
 Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug
 vorgenommen, so muss er der steuerpflichtigen Person die Differenz zurückzahlen. Die Kantonale Steuerverwaltung kann der steuerpflichtigen Person
 zuviel abgezogene und abgerechnete Quellensteuern auch direkt zurückerstatten.
+3
+Die steuerpflichtige Person kann von der Veranlagungsbehörde zur Nachzahlung der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn
+die ausbezahlte steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt wurde und ein Nachbezug beim Schuldner der steuerbaren
+Leistung nicht möglich ist.
 Art. 173 Rechtsmittel
 1
 Die steuerpflichtige Person oder der Schuldner der steuerbaren Leistung
@@ -3488,6 +3540,13 @@ kann gegen eine Verfügung über die Quellensteuer Einsprache erheben.
 2
 Gegen einen Einspracheentscheid kann beim Kantonsgericht Beschwerde
 nach den Artikeln 180 ff. geführt werden.
+
+80
+
+631.1
+
+Direkte Kantonssteuern – G
+
 5.6 Einsprache
 Art. 174 Grundsatz
 1
@@ -3510,13 +3569,6 @@ Der Gemeinderat kann seine Einsprache innert 60 Tagen nach Zustellung
 der Veranlagungsverfügung an die steuerpflichtige Person erheben. Die
 Kantonale Steuerverwaltung stellt der steuerpflichtigen Person eine Kopie zu;
 diese kann innert der gesetzten Frist ihre Bemerkungen einreichen.
-
-79
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 176 Einsprache gegen eine Veranlagungsverfügung – Inhalt
 1
 Die steuerpflichtige Person kann gegen die Veranlagungsverfügung bei der
@@ -3531,6 +3583,13 @@ Einsprache gegen eine Veranlagungsverfügung – Aufschiebende
 Wirkung
 1
 Die Einsprache der steuerpflichtigen Person schiebt die Fälligkeit der Steuerforderung auf, hemmt aber den Lauf der Zinsen nicht.
+
+81
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 178
 
 Einsprache gegen eine Veranlagungsverfügung – Einspracheverfahren
@@ -3553,16 +3612,8 @@ Sie kann alle Steuerfaktoren neu festsetzen und, nach Anhören der steuerpflicht
 3
 Der Entscheid wird kurz begründet und mit einer Rechtsmittelbelehrung der
 steuerpflichtigen Person und dem betroffenen Gemeinderat schriftlich eröffnet.
-
-80
-
-631.1
-
-Direkte Kantonssteuern – G
 4
-
 Das Einspracheverfahren ist kostenfrei. Artikel 155 Abs. 2 gilt sinngemäss.
-
 5.7 Beschwerdeverfahren
 Art. 180
 
@@ -3577,6 +3628,13 @@ Nichteintretens eine angemessene Frist zur Verbesserung gesetzt.
 3
 Mit der Beschwerde können alle Mängel des angefochtenen Entscheids und
 des vorangegangenen Verfahrens gerügt werden.
+
+82
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 181 Beschwerde des Gemeinderates
 1
 Der Gemeinderat ist zur Beschwerde beim Kantonsgericht berechtigt.
@@ -3597,20 +3655,12 @@ Art. 184 Instruktion
 Der Präsident der Beschwerdeinstanz instruiert die Beschwerdesache. Er
 kann seine Befugnisse durch General- oder Spezialvollmacht an ein anderes
 Mitglied der Beschwerdeinstanz oder an einen Gerichtsschreiber-Berichterstatter delegieren.
-
-81
-
-631.1
-
-Direkte Kantonssteuern – G
-
+2
 Die Instruktionsbehörde verfügt über die gleichen Befugnisse wie die Veranlagungsbehörde im Veranlagungsverfahren.
 3
 Beabsichtigt die Behörde, den Entscheid zum Nachteil des Beschwerdeführers zu ändern, so teilt sie dies dem Beschwerdeführer und der Behörde, deren Entscheid angefochten wird, mit und setzt ihnen eine Frist, während der
 sie ihre Bemerkungen einreichen und allenfalls neue Beweismittel vorlegen
 können.
-2
-
 Art. 185 Rückzug der Beschwerde
 1
 Die Behörde ist an einen allfälligen Rückzug der Beschwerde nicht gebunden.
@@ -3619,6 +3669,12 @@ Art. 186 Präsidialentscheid
 Zusätzlich zu den Fällen, die in den allgemeinen Verfahrensvorschriften
 vorgesehen sind, ist der Präsident der Beschwerdeinstanz zuständig, über Beschwerden zu entscheiden, deren Streitwert, berechnet auf Grund der jährlichen Kantonssteuer, 1000 Franken nicht überschreitet oder bei denen die
 angefochtene Busse höchstens 600 Franken beträgt.
+83
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 187 Eröffnung
 1
 Der Beschwerdeentscheid des Kantonsgerichts wird schriftlich begründet
@@ -3636,21 +3692,11 @@ a) erhebliche Tatsachen oder entscheidende Beweismittel entdeckt werden;
 b) die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismittel, die ihr bekannt waren oder bekannt sein mussten, ausser
 Acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze
 verletzt hat;
-c)
-
-ein Verbrechen oder ein Vergehen die Verfügung beeinflusst hat.
-
-82
-
-631.1
-
-Direkte Kantonssteuern – G
-
+c) ein Verbrechen oder ein Vergehen die Verfügung beeinflusst hat.
+2
 Die Revision ist ausgeschlossen, wenn der Antragsteller als Revisionsgrund
 vorbringt, was er bei der ihm zumutbaren Sorgfalt schon im ordentlichen
 Verfahren hätte geltend machen können.
-2
-
 Art. 189 Frist
 1
 Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes, spätestens aber innert 10 Jahren nach Eröffnung der Verfügung
@@ -3663,11 +3709,19 @@ Ist ein Revisionsgrund gegeben, so hebt die Behörde ihre frühere Verfügung
 auf und verfügt oder entscheidet von neuem.
 3
 Gegen die Abweisung des Revisionsbegehrens und gegen die neue Verfügung können die gleichen Rechtsmittel wie gegen die frühere Verfügung ergriffen werden.
-4
 Im Übrigen sind die Vorschriften über das Verfahren anwendbar, in dem die
 frühere Verfügung ergangen ist.
+4
+
+84
+
+631.1
+
+Direkte Kantonssteuern – G
+
+Der Revisionsentscheid ist in gleichem Mass für die Gemeinde- und Kirchensteuern verbindlich.
 5
-Der Revisionsentscheid ist in gleichem Mass für die Gemeinde-, Kirchenund Schulsteuern verbindlich.
+
 5.8.2
 
 Berichtigung von Rechnungsfehlern und Schreibversehen
@@ -3678,13 +3732,6 @@ Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen können inn
 der Behörde, der sie unterlaufen sind, berichtigt werden.
 2
 Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen die Verfügung ergriffen werden.
-
-83
-
-631.1
-
-Direkte Kantonssteuern – G
-
 5.8.3 Nachsteuer
 Art. 192 Ordentliche Nachsteuer
 1
@@ -3704,10 +3751,19 @@ Die Eröffnung der Strafverfolgung wegen Steuerhinterziehung oder Steuervergehen
 3
 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der
 Steuerperiode, auf die sie sich bezieht.
-Art. 194 Nachsteuerverfahren
-1
+Art. 194
+
+Nachsteuerverfahren
+
 Die Einleitung eines Nachsteuerverfahrens wird der steuerpflichtigen Person schriftlich mitgeteilt.
-1bis
+1
+
+85
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Wenn bei Einleitung des Verfahrens ein Strafverfahren wegen Steuerhinterziehung weder eingeleitet wird noch hängig ist, noch von vornherein ausgeschlossen werden kann, wird die steuerpflichtige Person auf die Möglichkeit der späteren Einleitung eines solchen Strafverfahrens aufmerksam gemacht.
 2
 Das Verfahren, das beim Tod der steuerpflichtigen Person noch nicht eingeleitet oder noch nicht abgeschlossen ist, wird gegenüber den Erben eingeleitet
@@ -3717,16 +3773,10 @@ Die Kosten von Untersuchungsmassnahmen können der steuerpflichtigen
 Person in Anwendung von Artikel 155 Abs. 2 auferlegt werden.
 4
 Im Übrigen gelten die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und das Beschwerdeverfahren sinngemäss.
-
-84
-
-631.1
-
-Direkte Kantonssteuern – G
-
-Der Entscheid ist in demselben Masse für die Gemeinde-, Kirchen- und
-Schulsteuern verbindlich.
 5
+Der Entscheid ist in gleichem Mass für die Gemeinde- und Kirchensteuern
+verbindlich.
+1bis
 
 Art. 194a Vereinfachte Nachbesteuerung von Erben
 1
@@ -3752,9 +3802,17 @@ Art. 195 Inventarpflicht
 1
 Nach dem Tod einer steuerpflichtigen Person wird innert 2 Wochen ein
 amtliches Inventar aufgenommen.
-2
+
+86
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Die Inventaraufnahme kann unterbleiben, wenn anzunehmen ist, dass kein
 Vermögen vorhanden ist.
+2
+
 Art. 196 Gegenstand
 1
 In das Inventar wird das am Todestag bestehende Vermögen des Erblassers,
@@ -3764,15 +3822,8 @@ Tatsachen, die für die Steuerveranlagung von Bedeutung sind, werden festgestell
 Art. 197 Verfahren – Sicherung der Inventaraufnahme
 1
 Die Erben und die Personen, die das Nachlassvermögen verwalten oder verwahren, dürfen über dieses vor Aufnahme des Inventars nur mit der Zustimmung der Inventarbehörde verfügen.
-85
-
-631.1
-
-Direkte Kantonssteuern – G
-
-Zur Sicherung des Inventars kann die Inventarbehörde die sofortige Siegelung vornehmen.
 2
-
+Zur Sicherung des Inventars kann die Inventarbehörde die sofortige Siegelung vornehmen.
 Art. 198 Verfahren – Mitwirkungspflichten
 1
 Die Erben, die gesetzlichen Vertreter von Erben, die Erbschaftsverwalter
@@ -3793,6 +3844,13 @@ muss er diese innert 10 Tagen der Inventarbehörde bekanntgeben.
 4
 Der Inventaraufnahme müssen mindestens ein handlungsfähiger Erbe und
 der gesetzliche Vertreter minderjähriger oder unter umfassender Beistandschaft stehender Erben oder die vorsorgebeauftragte Person beiwohnen.
+
+87
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 199 Verfahren – Auskunfts- und Bescheinigungspflicht
 1
 Dritte, die Vermögenswerte des Erblassers verwahrten oder verwalteten
@@ -3809,12 +3867,7 @@ Art. 200 Behörden
 1
 Für die Inventaraufnahme und die Siegelung ist die Behörde des Ortes zuständig, an dem der Erblasser seinen letzten steuerrechtlichen Wohnsitz oder
 Aufenthalt gehabt oder steuerbare Werte besessen hat.
-86
-
-631.1
-
-Direkte Kantonssteuern – G
-
+2
 Ordnet die Erwachsenenschutzbehörde oder der Richter eine Inventaraufnahme an, so wird eine Ausfertigung des Inventars der Inventarbehörde zugestellt. Diese kann es übernehmen oder nötigenfalls ergänzen.
 3
 Die Zivilstandsämter informieren bei einem Todesfall unverzüglich die
@@ -3823,8 +3876,6 @@ Verstorbenen.
 4
 Der Staatsrat erlässt zum vorliegenden Abschnitt die nötigen Ausführungsbestimmungen, insbesondere über die für die Aufnahme des Inventars zuständige Inventarbehörde, das Verfahren sowie das Verhältnis zwischen einem
 Steuerinventar und dem Inventar gemäss Zivilrecht.
-2
-
 5.10 Bezug und Sicherung der Steuer
 5.10.1
 
@@ -3838,7 +3889,16 @@ die Befugnis übertragen, gewisse Fälligkeitstermine festzusetzen. Der allgemei
 2
 Mit der Zustellung der Veranlagungsverfügung werden namentlich fällig:
 a) die Steuer auf Kapitalleistungen aus Vorsorge;
-b) die Grundstückgewinnsteuer;
+b)
+
+die Grundstückgewinnsteuer;
+
+88
+
+631.1
+
+Direkte Kantonssteuern – G
+
 c) die Nachsteuer und die Bussen;
 d) die Kosten.
 3
@@ -3848,25 +3908,15 @@ b) mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen
 Person im Handelsregister;
 c) im Zeitpunkt, in dem die steuerpflichtige Person ohne Wohnsitz in der
 Schweiz ihren Geschäftsbetrieb oder ihre Beteiligung an einem Geschäftsbetrieb im Kanton, ihre Betriebsstätte im Kanton, ihren Grundbesitz im Kanton oder ihre durch im Kanton gelegene Grundstücke gesicherten Forderungen aufgibt;
-d)
-e)
-
-bei der Konkurseröffnung über die steuerpflichtige Person;
-beim Tode der steuerpflichtigen Person.
-87
-
-631.1
-
-Direkte Kantonssteuern – G
-
+d) bei der Konkurseröffnung über die steuerpflichtige Person;
+e) beim Tode der steuerpflichtigen Person.
+4
 Die Fälligkeitstermine bleiben unverändert, auch wenn der steuerpflichtigen
 Person lediglich eine provisorische Rechnung zugestellt worden ist oder
 wenn sie gegen die Veranlagung oder die Schlussabrechnung Einsprache
 oder Beschwerde erhoben hat.
 5
 Der Staatsrat erlässt zum vorliegenden Abschnitt die nötigen Ausführungsvorschriften.
-4
-
 Art. 202 Bedeutung der Fälligkeit
 1
 Die Fälligkeit bezieht sich auf Steuerbeträge, die durch die Veranlagungsverfügungen oder provisorische Abrechnungen festgelegt werden.
@@ -3884,6 +3934,13 @@ Art. 203 Bezugsbehörde
 1
 Die Kantonale Steuerverwaltung ist mit dem Bezug aller Kantonssteuern,
 der Bussen und der Kosten, die in Anwendung dieses Gesetzes erhoben werden, beauftragt.
+
+89
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 204
 
 Bezug der periodischen Steuern – Pflicht zur Entrichtung von
@@ -3904,16 +3961,9 @@ ihre definitive jährliche Steuer erheblich tiefer ausfallen wird als die faktur
 5
 Auf den nicht bezahlten oder zu spät bezahlten Akontozahlungen wird ein
 Verzugszins zugunsten des Staates geschuldet.
-88
-
-631.1
-
-Direkte Kantonssteuern – G
-
+6
 Auf den im Voraus bezahlten Akontozahlungen wird der steuerpflichtigen
 Person ein Vergütungszins gutgeschrieben.
-6
-
 Art. 205 Bezug der periodischen Steuern – Schlussabrechnung
 1
 Nach Vornahme der Veranlagung wird der steuerpflichtigen Person die
@@ -3935,7 +3985,16 @@ Art. 206 Zinsen
 1
 Die Direktion setzt folgende Zinssätze fest:
 a) Vergütungszinsen für im Voraus bezahlte Akontozahlungen;
-b) Verzugszinsen für nicht bezahlte oder zu spät bezahlte Akontozahlungen;
+
+90
+
+631.1
+
+Direkte Kantonssteuern – G
+
+b)
+
+Verzugszinsen für nicht bezahlte oder zu spät bezahlte Akontozahlungen;
 c) Vergütungszinsen für zuviel bezahlte Beträge;
 d) Ausgleichszinsen für beim allgemeinen Fälligkeitstermin der Steuer
 nicht bezahlte Steuern;
@@ -3948,19 +4007,11 @@ Art. 207 Bezug der nicht periodischen Steuern, Bussen und Kosten
 Die Steuer auf Kapitalleistungen aus Vorsorge, die Grundstückgewinnsteuer, die Nachsteuer, die Bussen und die Kosten werden auf Grund einer Verfügung erhoben.
 2
 Die Beträge müssen innert 30 Tagen nach Fälligkeit entrichtet werden.
-
-89
-
-631.1
-
-Direkte Kantonssteuern – G
-
+3
 Für die Beträge, die nicht fristgemäss bezahlt werden, wird ab dem Verfalltag zu den von der Direktion festgelegten Bedingungen ein Verzugszins geschuldet.
 4
 Bezahlte Beträge, die gemäss rechtskräftiger Veranlagung oder rechtskräftigem Entscheid nicht geschuldet sind, werden der steuerpflichtigen Person mit
 Zins, dessen Bedingungen von der Direktion festgelegt werden, zurückerstattet.
-3
-
 Art. 208 Bezug der Quellensteuer
 1
 Die Quellensteuer ist an dem vom Staatsrat festgelegten Fälligkeitstermin
@@ -3975,9 +4026,17 @@ Art. 209 Steuerrückerstattung
 1
 Müssen Steuerbeträge, die auf Grund einer gemeinsamen Veranlagung erhoben werden, an Ehegatten, die in tatsächlich und rechtlich ungetrennter
 Ehe leben, zurückerstattet werden, so gilt jeder Ehegatte als berechtigt, Zahlungen entgegenzunehmen.
-2
+
+91
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Müssen Steuerbeträge, die von Ehegatten bezogen wurden, die in tatsächlich und rechtlich ungetrennter Ehe lebten, nach ihrer Scheidung oder rechtlichen oder tatsächlichen Trennung zurückerstattet werden, so erfolgt die
 Rückerstattung je zur Hälfte an jeden der beiden Ehegatten.
+2
+
 5.10.3
 
 Eintreibung von Steuern
@@ -3994,15 +4053,8 @@ gehörende Vermögenswerte mit Arrest belegt, so kann die Betreibung ohne
 vorherige Mahnung eingeleitet werden.
 3
 …
-90
-
-631.1
-
-Direkte Kantonssteuern – G
 4
-
 Die Kosten der Eintreibung gehen zu Lasten des Zahlungspflichtigen.
-
 Art. 211 Zahlungserleichterungen
 1
 Ist die Zahlung der Steuer, Zinsen und Kosten oder einer Busse wegen
@@ -4024,13 +4076,21 @@ Art. 212
 Art. 213 Rückforderung bezahlter Steuern
 1
 Die steuerpflichtige Person kann einen von ihr bezahlten Steuerbetrag zurückfordern, wenn sie irrtümlicherweise eine ganz oder teilweise nicht geschuldete Steuer bezahlt hat.
-2
+
+92
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Zuviel bezahlte Steuerbeträge werden, wenn seit der Zahlung mehr als 30
 Tage verflossen sind, zu den von der Direktion festgelegten Bedingungen mit
 einem Vergütungszins zurückerstattet.
 3
 Der Rückerstattungsanspruch muss innert 5 Jahren nach Ablauf des Kalenderjahres, in dem die Zahlung geleistet worden ist, bei der Kantonalen Steuerverwaltung geltend gemacht werden. Weist diese den Antrag ab, so stehen
 dem Betroffenen die gleichen Rechtsmittel zu wie gegen eine Veranlagungsverfügung. Der Anspruch erlischt 10 Jahre nach Ablauf des Zahlungsjahres.
+2
+
 5.10.3a
 
 Erlass der Steuer
@@ -4041,13 +4101,7 @@ Bedeutet für eine steuerpflichtige Person infolge einer Notlage die Zahlung
 der Steuer, eines Zinses oder einer Busse wegen einer Übertretung eine
 grosse Härte, so können die geschuldeten Beträge auf Gesuch hin ganz oder
 teilweise erlassen werden.
-
-91
-
-631.1
-
-Direkte Kantonssteuern – G
-
+2
 Der Steuererlass bezweckt, zur dauerhaften Sanierung der wirtschaftlichen
 Lage der steuerpflichtigen Person beizutragen. Er hat der steuerpflichtigen
 Person selbst und nicht ihren Gläubigerinnen oder Gläubigern zugutezukommen.
@@ -4060,15 +4114,21 @@ Zahlungsbefehls (Art. 38 Abs. 2 des Bundesgesetzes vom 11. April 1889
 5
 In Quellensteuerfällen kann nur die steuerpflichtige Person selbst oder die
 von ihr bestimmte vertragliche Vertretung ein Erlassgesuch einreichen.
-2
-
 Art. 213b Erlassbehörde und Inhalt des Erlassgesuchs
 1
-Die Direktion ist die zuständige Behörde für den Erlass der direkten Bundessteuern, der Kantons-, Gemeinde-, Kirchen- und Schulsteuern. Sie entscheidet nach Stellungnahme der Gemeindebehörde.
+Die Direktion ist die zuständige Behörde für den Erlass der direkten Bundessteuern, der Kantons-, Gemeinde- und Kirchensteuern. Sie entscheidet
+nach Stellungnahme der Gemeindebehörde.
 2
 Das Erlassgesuch muss schriftlich und begründet sein und die nötigen Beweismittel enthalten. Im Gesuch ist die Notlage darzulegen, derzufolge die
 Zahlung der Steuer, des Zinses oder der Busse eine grosse Härte bedeuten
 würde.
+
+93
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 213c Geltendes Recht
 1
 Die Vorschriften des Bundesgesetzes vom 14. Dezember 1990 über die direkte Bundessteuer und der dazugehörigen Vollzugsbestimmungen über die
@@ -4081,13 +4141,6 @@ Die steuerpflichtige Person, die Eidgenössische Steuerverwaltung und der
 betroffene Gemeinderat können die Steuererlassentscheide innert 30 Tagen
 nach ihrer Eröffnung beim Kantonsgericht mit Beschwerde anfechten. Die
 Artikel 180–187 gelten sinngemäss.
-
-92
-
-631.1
-
-Direkte Kantonssteuern – G
-
 5.10.4
 
 Steuersicherung
@@ -4112,6 +4165,13 @@ Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs.
 Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 2
 Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs ist nicht zulässig.
+
+94
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 216 Löschung im Handelsregister
 1
 Eine juristische Person darf im Handelsregister erst dann gelöscht werden,
@@ -4124,13 +4184,6 @@ Grundpfandrecht (Art. 73 EGZGB) für die Grundstückgewinnsteuer und die
 Liegenschaftsgewinne, die innert 3 Jahren seit dem Tag erzielt wurden, an
 dem die Veräusserung rechtswirksam geworden ist. Dieses Pfandrecht garantiert auch die Zahlung der auf die Grundstücke entfallenden Einkommens-,
 Vermögens- und Gewinnsteuer des laufenden und der letzten 2 Jahre.
-
-93
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 218
 
 Sicherstellung der für die Vermittlungstätigkeit an Grundstücken
@@ -4159,6 +4212,13 @@ der Gemeinde- und der Kirchensteuern.
 Der Staatsrat legt den Gebührentarif der Kantonalen Steuerverwaltung fest.
 5
 Die Verfahrenskosten sind im Übrigen im Gesetz über die Verwaltungsrechtspflege (VRG) geregelt.
+
+95
+
+631.1
+
+Direkte Kantonssteuern – G
+
 6 Steuerstrafrecht
 6.1
 6.1.1
@@ -4172,16 +4232,7 @@ Wer einer Pflicht, die ihm nach den Vorschriften dieses Gesetzes oder nach
 einer auf Grund dieses Gesetzes getroffenen Anordnung obliegt, trotz Mahnung vorsätzlich oder fahrlässig nicht nachkommt, insbesondere:
 a) die Steuererklärung oder die dazu verlangten Beilagen nicht einreicht;
 b) eine Bescheinigungs-, Auskunfts- oder Meldepflicht nicht erfüllt;
-
-94
-
-631.1
-
-Direkte Kantonssteuern – G
-
-c)
-
-Pflichten verletzt, die ihm als Erben oder Dritten im Inventarverfahren
+c) Pflichten verletzt, die ihm als Erben oder Dritten im Inventarverfahren
 obliegen,
 wird mit Busse bestraft.
 2
@@ -4206,7 +4257,12 @@ wird mit Busse bestraft.
 Die Busse beträgt in der Regel das Einfache der hinterzogenen Steuer. Sie
 kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem
 Verschulden bis auf das Dreifache erhöht werden.
-3
+96
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Zeigt die steuerpflichtige Person erstmals eine Steuerhinterziehung selbst
 an, so wird von einer Strafverfolgung abgesehen (straflose Selbstanzeige),
 wenn:
@@ -4216,12 +4272,7 @@ c) sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
 4
 Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen
 nach Absatz 3 auf einen Fünftel der hinterzogenen Steuer ermässigt.
-
-95
-
-631.1
-
-Direkte Kantonssteuern – G
+3
 
 Art. 221 Versuchte Steuerhinterziehung
 1
@@ -4251,18 +4302,18 @@ Die Busse beträgt bis zu 10'000 Franken, in schweren Fällen oder bei Rückfall
 3
 Der Versuch einer Verheimlichung oder Beiseiteschaffung von Nachlasswerten ist ebenfalls strafbar. Die Strafe kann milder sein als bei vollendeter
 Begehung.
-4
+97
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Zeigt sich eine Person nach Absatz 1 erstmals selbst an, so wird von einer
 Strafverfolgung wegen Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren und wegen allfälliger anderer in diesem Zusammenhang begangener Straftaten abgesehen (straflose Selbstanzeige),
 wenn:
 a) die Widerhandlung keiner Steuerbehörde bekannt ist, und
 b) die Person die Verwaltung bei der Berichtigung des Inventars vorbehaltlos unterstützt.
-
-96
-
-631.1
-
-Direkte Kantonssteuern – G
+4
 
 Art. 224 Erbenhaftung
 1
@@ -4291,13 +4342,7 @@ Art. 226a Selbstanzeige
 Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Geschäftsbetrieb begangene Steuerhinterziehung selbst an, so wird von einer
 Strafverfolgung abgesehen (straflose Selbstanzeige), wenn:
 a) die Hinterziehung keiner Steuerbehörde bekannt ist;
-b) sie die Verwaltung bei der Festsetzung der Nachsteuer vorbehaltlos unterstützt, und
-c) sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
-2
-Die straflose Selbstanzeige kann auch eingereicht werden:
-a) nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
-
-97
+98
 
 631.1
 
@@ -4305,7 +4350,12 @@ Direkte Kantonssteuern – G
 
 b)
 
-nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes
+sie die Verwaltung bei der Festsetzung der Nachsteuer vorbehaltlos unterstützt, und
+c) sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
+2
+Die straflose Selbstanzeige kann auch eingereicht werden:
+a) nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
+b) nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes
 vom 3. Oktober 2003 (FusG) von der neuen juristischen Person für die
 vor der Umwandlung begangenen Steuerhinterziehungen;
 c) nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung
@@ -4335,6 +4385,13 @@ Nach Abschluss der Untersuchung trifft die zuständige Behörde eine Strafoder E
 2
 Die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und
 Bezugsverfahren und die Rechtsmittel gelten sinngemäss.
+
+99
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 228 Bei Steuerhinterziehung
 1
 Die Einleitung eines Strafverfahrens wegen Steuerhinterziehung wird der
@@ -4347,18 +4404,11 @@ unter Androhung einer Veranlagung nach pflichtgemässem Ermessen (Art.
 164 Abs. 2) mit Umkehr der Beweislast nach Artikel 176 Abs. 3 noch unter
 Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft
 wurden.CS
-98
-
-631.1
-
-Direkte Kantonssteuern – G
-
+2
 Die Kosten besonderer Untersuchungsmassnahmen (Buchprüfung, Gutachten Sachverständiger usw.) werden in der Regel demjenigen auferlegt, der
 wegen Hinterziehung bestraft wird; sie können ihm auch bei Einstellung der
 Untersuchung auferlegt werden, wenn er die Strafverfolgung durch schuldhaftes Verhalten verursacht oder die Untersuchung wesentlich erschwert oder
 verzögert hat.
-2
-
 6.1.5
 
 Verjährung der Strafverfolgung
@@ -4376,6 +4426,13 @@ erfolgte, oder 10 Jahre nach Ablauf des Kalenderjahres für die Grundstückgewin
 2
 Die Verjährung tritt nicht mehr ein, wenn die zuständige kantonale Behörde
 vor Ablauf der Verjährungsfrist eine Verfügung erlassen hat.
+
+100
+
+631.1
+
+Direkte Kantonssteuern – G
+
 6.1.6
 
 Bezug und Verjährung der Bussen und Kosten
@@ -4392,13 +4449,6 @@ Abs. 2 und 3.
 4
 Die Verjährung tritt in jedem Fall 10 Jahre nach Ablauf des Jahres ein, in
 dem die Steuern rechtskräftig festgesetzt worden sind.
-
-99
-
-631.1
-
-Direkte Kantonssteuern – G
-
 6.2 Steuervergehen
 Art. 231 Gebrauch falscher Urkunden
 1
@@ -4407,11 +4457,12 @@ gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher
 Freiheitsstrafe von bis zu drei Jahren oder einer Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10'000 Franken verbunden werden.
 2
 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
-3
 Liegt eine Selbstanzeige nach den Artikeln 220 Abs. 3 oder 226a Abs. 1
 vor, so wird von einer Strafverfolgung wegen allen anderen Straftaten abgesehen, die zum Zweck dieser Steuerhinterziehung begangen wurden. Diese
 Bestimmung ist auch in den Fällen nach den Artikeln 222 Abs. 3 und 226a
 Abs. 3 und 4 anwendbar.
+3
+
 Art. 232 Veruntreuung von Quellensteuern
 1
 Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern
@@ -4421,6 +4472,13 @@ kann mit Busse bis zu 10'000 Franken verbunden werden.
 2
 Liegt eine Selbstanzeige nach den Artikeln 220 Abs. 3 oder 226a Abs. 1
 vor, so wird von einer Strafverfolgung wegen Veruntreuung von Quellensteuern und anderen Straftaten, die zum Zweck der Veruntreuung von Quellensteuern begangen wurden, abgesehen. Diese Bestimmung ist auch in den Fällen nach den Artikeln 222 Abs. 3 und 226a Abs. 3 und 4 anwendbar.
+
+101
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 233 Verfahren
 1
 Steuervergehen werden nach dem Justizgesetz verfolgt und beurteilt.
@@ -4434,16 +4492,8 @@ Art. 235 Schweizerisches Strafgesetzbuch
 1
 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches
 sind anwendbar, soweit das Gesetz nichts anderes vorschreibt.
-
-100
-
-631.1
-
-Direkte Kantonssteuern – G
-
-Artikel 49 des Schweizerischen Strafgesetzbuches ist nur für die Freiheitsstrafen anwendbar.
 2
-
+Artikel 49 des Schweizerischen Strafgesetzbuches ist nur für die Freiheitsstrafen anwendbar.
 7
 
 Interkantonales Verhältnis
@@ -4464,6 +4514,13 @@ Art. 237 Grundsatz
 Das neue Recht findet erstmals Anwendung für die Steuerperiode 2001. Die
 Veranlagung und der Bezug von Steuerforderungen werden bis und mit dem
 Steuerjahr 2000 nach altem Recht vorgenommen.
+
+102
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 238
 
 Wechsel zur einjährigen Veranlagung der natürlichen Personen –
@@ -4479,13 +4536,6 @@ Einkommens- und Vermögenssteuern
 Die Einkommenssteuer der Steuerperiode 2001 wird nach neuem Recht veranlagt.
 2
 Die Vermögenssteuer wird nach neuem Recht erhoben.
-
-101
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 240
 
 Wechsel zur einjährigen Veranlagung der natürlichen Personen –
@@ -4509,7 +4559,13 @@ Veranlagungsverfahren für die ausserordentlichen Einkünfte
 1
 Ausserordentliche Einkünfte, die im Verlaufe eines einzigen Jahres erzielt
 werden, werden zusammengerechnet und unterliegen gesamthaft einer separaten Jahressteuer.
-2
+
+103
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Die gesamte Jahressteuer für die ausserordentlichen Einkünfte wird gemäss
 den Artikeln 47 und 47bis des alten Gesetzes über die Kantonssteuern erhoben. Massgebend sind die persönlichen Verhältnisse am 1. Januar eines jeden
 Jahres.
@@ -4520,12 +4576,7 @@ unmittelbar zusammenhängen, können abgezogen werden.
 4
 Bei Zwischenveranlagung oder Beginn der Steuerpflicht während der Jahre
 1999 und 2000 werden die ausserordentlichen Einkünfte im Sinne von Artikel 240 besteuert. Ausserordentliche Aufwendungen hingegen werden gemäss Artikel 242 in Abzug gebracht.
-
-102
-
-631.1
-
-Direkte Kantonssteuern – G
+2
 
 Art. 242
 
@@ -4552,22 +4603,24 @@ Steuererklärung
 Die steuerpflichtige Person hat im Jahre 2001 ein nach dem alten System
 der zweijährigen Vergangenheitsbesteuerung ausgefülltes Steuererklärungsformular einzureichen. Dieses hat insbesondere den Zweck, die ausserordentlichen Einkünfte und Aufwendungen der Artikel 240 und 242 zu bestimmen,
 die Rückerstattung der Verrechnungssteuer zu verlangen, die AHV-Mitteilungen für die Selbstständigerwerbenden und die Personen ohne Erwerbstätigkeit vorzunehmen und die Fälle von Zwischenveranlagungen zu ermitteln.
-2
-Bei dieser Gelegenheit muss die steuerpflichtige Person ihre ausserordentlichen Einkünfte angeben.
-3
-Im Allgemeinen muss das Steuererklärungsformular für die Steuerperiode
-des Übergangsjahrs zur einjährigen Veranlagung (2001) im Jahre 2002 eingereicht werden.
-Art. 244 Kapitalgewinne von Beteiligungsgesellschaften
-1
-Kapitalgewinne auf Beteiligungen, der Erlös aus dem Verkauf von zugehörigen Bezugsrechten sowie Aufwertungsgewinne gemäss Artikel 670 des Obligationenrechts werden bei der Berechnung des Nettoertrages nach Artikel
-112 Abs. 1 nicht berücksichtigt, wenn die betreffenden Beteiligungen schon
-vor dem 1. Januar 2000 im Besitz der Kapitalgesellschaft oder Genossenschaft waren und diese Gewinne vor dem 1. Januar 2007 erzielt werden.
-103
+104
 
 631.1
 
 Direkte Kantonssteuern – G
 
+Bei dieser Gelegenheit muss die steuerpflichtige Person ihre ausserordentlichen Einkünfte angeben.
+3
+Im Allgemeinen muss das Steuererklärungsformular für die Steuerperiode
+des Übergangsjahrs zur einjährigen Veranlagung (2001) im Jahre 2002 eingereicht werden.
+2
+
+Art. 244 Kapitalgewinne von Beteiligungsgesellschaften
+1
+Kapitalgewinne auf Beteiligungen, der Erlös aus dem Verkauf von zugehörigen Bezugsrechten sowie Aufwertungsgewinne gemäss Artikel 670 des Obligationenrechts werden bei der Berechnung des Nettoertrages nach Artikel
+112 Abs. 1 nicht berücksichtigt, wenn die betreffenden Beteiligungen schon
+vor dem 1. Januar 2000 im Besitz der Kapitalgesellschaft oder Genossenschaft waren und diese Gewinne vor dem 1. Januar 2007 erzielt werden.
+2
 Für Beteiligungen, die vor dem 1. Januar 2000 im Besitz der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn
 des Geschäftsjahres, das im Kalenderjahr 2000 endet, als Gestehungskosten
 (Art. 104 Abs. 4 und 112 Abs. 5 Bst. a).
@@ -4586,10 +4639,16 @@ aufgelöst.
 Als ausländische Konzerngesellschaften im Sinne von Absatz 3 gelten solche, die direkt oder indirekt von der steuerpflichtigen Kapitalgesellschaft
 oder Genossenschaft oder von der gemeinsamen schweizerischen Muttergesellschaft (Zwischen- oder Obergesellschaft) beherrscht werden. Eine Beherrschung wird angenommen, wenn die schweizerische Kapitalgesellschaft oder
 Genossenschaft über 50 % oder mehr der Stimmrechte der ausländischen Kapitalgesellschaft verfügt.
-5
+
+105
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet, wird
 die Gewinnsteuer für dieses Geschäftsjahr nach neuem Recht festgesetzt.
-2
+5
 
 Art. 245 Liquidation von Immobiliengesellschaften
 1
@@ -4598,19 +4657,11 @@ Aktionär erzielt, wird um 75 % gekürzt, wenn die Gesellschaft aufgelöst
 wird.
 2
 Die Steuer auf dem Liquidationsergebnis, das dem Aktionär bei Überführung einer Liegenschaft von einer Immobiliengesellschaft, die vor dem 1. Januar 1995 gegründet wurde, zufliesst, wird um 75 % gekürzt, wenn die Gesellschaft aufgelöst wird.
-
-104
-
-631.1
-
-Direkte Kantonssteuern – G
-
+3
 Liquidation und Löschung der Immobiliengesellschaft müssen spätestens
 am 31. Dezember 2003 vorgenommen werden.
 4
 Wird die Liegenschaft innert 2 Jahren nach ihrer Überführung auf den Aktionär weiter veräussert, so wird die auf Grund von Absatz 2 gewährte Steuerermässigung in Anwendung der Artikel 192 ff. nachbesteuert.
-3
-
 Art. 246 Interkantonales Gegenrecht
 1
 Bis nach Ablauf der Frist von 5 Jahren gemäss Artikel 72a des Bundesgesetzes vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern
@@ -4630,6 +4681,13 @@ Bussen wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung
 werden für Steuerperioden, die vor dem 1. Januar 2001 enden, nach altem
 Recht festgesetzt, sofern das neue Recht für die betroffene Person nicht milder ist. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn
 sie am 1. Januar 2001 nach altem Recht noch nicht eingetreten ist.
+
+106
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 248a Übergangsbestimmung zur Änderung vom 6. Oktober 2009
 1
 Auf Erbgängen, die vor Inkrafttreten der Änderung vom 6. Oktober 2009 eröffnet wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem
@@ -4639,13 +4697,6 @@ Art. 248b Übergangsbestimmung zur Änderung vom 8. Oktober 2013
 Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung
 vom 8. Oktober 2013 nach dem Aufwand besteuert wurden, gilt bis zum
 31. Dezember 2020 weiter der bisherige Wortlaut von Artikel 14.
-
-105
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 248c Übergangsbestimmung zur Änderung vom 15. Dezember 2015
 1
 Über Gesuche um Erlass der direkten Bundessteuer, die im Zeitpunkt des
@@ -4672,6 +4723,13 @@ Art. 249 Aufhebung bisherigen Rechts
 1
 Das Gesetz vom 7. Juli 1972 über die Kantonssteuern (SGF 631.1) wird
 aufgehoben.
+
+107
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 250 Änderungen – Gesetz über die Gemeinden
 1
 Das Gesetz vom 25. September 1980 über die Gemeinden (SGF 140.1) wird
@@ -4684,12 +4742,6 @@ Art. 251
 Das Gesetz vom 26. September 1990 über die Beziehungen zwischen den
 Kirchen und dem Staat (SGF 190.1) wird wie folgt geändert:
 ...
-106
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 252 Änderungen – Gesetz über das Grundbuch
 1
 Das Gesetz vom 28. Februar 1986 über das Grundbuch (SGF 214.5.1) wird
@@ -4716,6 +4768,13 @@ Art. 256 Änderungen – Gesetz betreffend die Einregistrierungsgebühren
 Das Gesetz vom 4. Mai 1934 betreffend die Einregistrierungsgebühren
 (SGF 635.2.1) wird wie folgt geändert:
 ...
+
+108
+
+631.1
+
+Direkte Kantonssteuern – G
+
 Art. 257
 
 Änderungen – Gesetz betreffend besondere Besteuerung der Immobilien von Gesellschaften, Vereinen und Stiftungen
@@ -4728,13 +4787,6 @@ Art. 258 Änderungen – Gesetz betreffend die Besteuerung der Schiffe
 Das Gesetz vom 25. September 1974 betreffend die Besteuerung der Schiffe
 (SGF 635.4.2) wird wie folgt geändert:
 ...
-
-107
-
-631.1
-
-Direkte Kantonssteuern – G
-
 Art. 259
 
 Änderungen – Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes
@@ -4762,8 +4814,7 @@ Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt, das am
 
 Genehmigung
 Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
-
-108
+109
 
 631.1
 
@@ -4773,6 +4824,8 @@ Beschluss
 06.06.2000
 22.08.2000
 12.06.2002
+14.11.2002
+14.11.2002
 14.11.2002
 14.11.2002
 14.11.2002
@@ -4811,15 +4864,13 @@ Beschluss
 03.11.2006
 03.11.2006
 03.11.2006
-08.01.2008
-08.01.2008
-08.01.2008
-08.01.2008
-08.01.2008
-08.01.2008
-05.09.2008
-05.09.2008
-05.09.2008
+03.11.2006
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
 
 Berührtes Element
 Erlass
@@ -4834,6 +4885,8 @@ Art. 208
 Art. 212
 Art. 213
 Art. 216
+Art. 216
+Art. 135
 Art. 34
 Art. 36
 Art. 37
@@ -4863,15 +4916,13 @@ Art. 36
 Art. 97
 Art. 101
 Art. 150
+Art. 97
 Art. 173
 Art. 176
 Art. 180
 Art. 181
 Art. 187
 Art. 214
-Art. 10
-Art. 16
-Art. 19
 
 Änderungstyp
 Grunderlass
@@ -4890,16 +4941,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -4908,11 +4949,21 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -4925,7 +4976,7 @@ geändert
 geändert
 geändert
 
-109
+110
 
 Inkrafttreten
 01.01.2001
@@ -4940,6 +4991,8 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2003
+01.01.2003
 01.01.2004
 01.01.2004
 01.01.2004
@@ -4969,15 +5022,13 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2007
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2009
-01.01.2009
-01.01.2009
 
 Quelle (ASF seit 2002)
 BL/AGS 2000 f 267 / d 259
@@ -4992,6 +5043,8 @@ FO/ABl 2000/34
 2002_120
 2002_120
 2002_120
+2002_120 (f)
+2002_120 + 2003_156
 2003_112
 2003_112
 2003_112
@@ -5021,20 +5074,33 @@ FO/ABl 2000/34
 2006_138
 2006_138
 2006_138
-2008_001
-2008_001
-2008_001
-2008_001
-2008_001
-2008_001
-2008_101
-2008_101
-2008_101
+2006_138 (f)
+2007_107 + 2008_001
+2007_107 + 2008_001
+2007_107 + 2008_001
+2007_107 + 2008_001
+2007_107 + 2008_001
+2007_107 + 2008_001
 
 631.1
 
 Direkte Kantonssteuern – G
 Beschluss
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+05.09.2008
+05.09.2008
+05.09.2008
 05.09.2008
 05.09.2008
 05.09.2008
@@ -5072,23 +5138,23 @@ Beschluss
 06.10.2009
 06.10.2009
 06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-31.05.2010
-31.05.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
 
 Berührtes Element
+Art. 173
+Art. 176
+Art. 180
+Art. 181
+Art. 187
+Art. 214
+Art. 173
+Art. 176
+Art. 180
+Art. 181
+Art. 187
+Art. 214
+Art. 10
+Art. 16
+Art. 19
 Art. 19a
 Art. 19b
 Art. 20
@@ -5126,42 +5192,8 @@ Art. 192
 Art. 194a
 Art. 220
 Art. 222
-Art. 223
-Art. 226
-Art. 226a
-Art. 231
-Art. 232
-Art. 248a
-Art. 210
-Art. 233
-Art. 21
-Art. 31
-Art. 34
-Art. 36
-Art. 37
-Art. 40
-Art. 62
 
 Änderungstyp
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -5178,27 +5210,61 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 
-110
+111
 
 Inkrafttreten
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -5236,23 +5302,23 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 
 Quelle (ASF seit 2002)
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_101
+2008_101
+2008_101
 2008_101
 2008_101
 2008_101
@@ -5290,26 +5356,26 @@ Quelle (ASF seit 2002)
 2009_110
 2009_110
 2009_110
-2009_110
-2009_110
-2009_110
-2009_110
-2009_110
-2009_110
-2010_066
-2010_066
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
 
 631.1
 
 Direkte Kantonssteuern – G
 Beschluss
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+31.05.2010
+31.05.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
 09.11.2010
 09.11.2010
 09.11.2010
@@ -5329,6 +5395,8 @@ Beschluss
 15.06.2012
 15.06.2012
 15.06.2012
+15.06.2012
+06.07.2012
 06.07.2012
 08.11.2012
 08.11.2012
@@ -5345,25 +5413,23 @@ Beschluss
 08.11.2012
 08.10.2013
 08.10.2013
-08.10.2013
-14.11.2013
-14.11.2013
-14.11.2013
-14.11.2013
-14.11.2013
-19.11.2014
-19.11.2014
-19.11.2014
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
 
 Berührtes Element
+Art. 223
+Art. 226
+Art. 226a
+Art. 231
+Art. 232
+Art. 248a
+Art. 210
+Art. 233
+Art. 21
+Art. 31
+Art. 34
+Art. 36
+Art. 37
+Art. 40
+Art. 62
 Art. 62a
 Art. 97
 Art. 104
@@ -5383,6 +5449,8 @@ Art. 66
 Art. 149
 Art. 198
 Art. 200
+Art. 66
+Art. 198
 Art. 198
 Art. 5
 Art. 18
@@ -5399,27 +5467,27 @@ Art. 88
 Art. 162
 Art. 14
 Art. 37
-Art. 248b
-Art. 24
-Art. 25
-Art. 34
-Art. 41
-Art. 97
-Art. 25
-Art. 157
-Art. 158
-Art. 18
-Art. 27
-Art. 28
-Art. 29
-Art. 34
-Art. 35
-Art. 36
-Art. 101
 
 Änderungstyp
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -5449,31 +5517,29 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 geändert
 
-111
+112
 
 Inkrafttreten
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -5507,27 +5573,27 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2013
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
 
 Quelle (ASF seit 2002)
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2010_066
+2010_066
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
 2010_120
 2010_120
 2010_120
@@ -5547,7 +5613,9 @@ Quelle (ASF seit 2002)
 2012_052
 2012_052
 2012_052
+2012_052 (d)
 2012_052a
+2012_052a (f)
 2012_105
 2012_105
 2012_105
@@ -5563,28 +5631,28 @@ Quelle (ASF seit 2002)
 2012_105
 2013_083
 2013_083
-2013_083
-2013_111
-2013_111
-2013_111
-2013_111
-2013_111
-2014_084
-2014_084
-2014_084
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
 
 631.1
 
 Direkte Kantonssteuern – G
 Beschluss
+08.10.2013
+14.11.2013
+14.11.2013
+14.11.2013
+14.11.2013
+14.11.2013
+19.11.2014
+19.11.2014
+19.11.2014
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 15.12.2015
 15.12.2015
 15.12.2015
@@ -5613,32 +5681,32 @@ Beschluss
 11.10.2017
 11.10.2017
 11.10.2017
+22.03.2018
+22.03.2018
+22.03.2018
+22.03.2018
 07.11.2018
 07.11.2018
 07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
 
 Berührtes Element
+Art. 248b
+Art. 24
+Art. 25
+Art. 34
+Art. 41
+Art. 97
+Art. 25
+Art. 157
+Art. 158
+Art. 18
+Art. 27
+Art. 28
+Art. 29
+Art. 34
+Art. 35
+Art. 36
+Art. 101
 Art. 104
 Art. 158
 Art. 159
@@ -5667,9 +5735,236 @@ Art. 155
 Art. 157
 Abschnitt 5.11
 Art. 218a
+Art. 35 Abs. 1, e)
+Art. 190 Abs. 5
+Art. 194 Abs. 5
+Art. 213b Abs. 1
 Art. 4 Abs. 1, d)
 Art. 5 Abs. 1, g)
 Art. 24 Abs. 1, e)
+
+Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+113
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2018
+01.01.2018
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2019
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2013_083
+2013_111
+2013_111
+2013_111
+2013_111
+2013_111
+2014_084
+2014_084
+2014_084
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2016_050
+2016_050
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2018_021
+2018_021
+2018_021
+2018_021
+2018_099
+2018_099
+2018_099
+
+631.1
+
+Direkte Kantonssteuern – G
+Beschluss
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+
+Berührtes Element
 Art. 25 Abs. 1
 Art. 25 Abs. 1, i)
 Art. 25 Abs. 1, ibis)
@@ -5691,215 +5986,6 @@ Art. 21 Abs. 1bis
 Art. 21 Abs. 3
 Art. 21 Abs. 4
 Art. 21 Abs. 5
-
-Änderungstyp
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-
-112
-
-Inkrafttreten
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2018
-01.01.2018
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-Quelle (ASF seit 2002)
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2016_050
-2016_050
-2016_119
-2016_119
-2016_119
-2016_119
-2016_119
-2016_119
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-
-631.1
-
-Direkte Kantonssteuern – G
-Beschluss
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-21.11.2019
-21.11.2019
-21.11.2019
-21.11.2019
-21.11.2019
-21.11.2019
-
-Berührtes Element
 Art. 21 Abs. 6
 Art. 21 Abs. 7
 Art. 21a Abs. 1, b)
@@ -5931,15 +6017,29 @@ Art. 128
 Art. 129
 Art. 130
 Art. 158 Abs. 2
-Art. 248e
-Art. 33 Abs. 2
-Art. 33 Abs. 2a
-Art. 33 Abs. 4
-Art. 33 Abs. 5
-Art. 36 Abs. 1, d)
-Art. 112 Abs. 7
 
 Änderungstyp
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -5971,16 +6071,25 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
+
+114
 
 Inkrafttreten
-01.01.2020
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2020
 01.01.2020
 01.01.2020
@@ -6020,6 +6129,21 @@ Inkrafttreten
 01.01.2020
 
 Quelle (ASF seit 2002)
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
 2018_124
 2018_124
 2018_124
@@ -6051,6 +6175,235 @@ Quelle (ASF seit 2002)
 2018_124
 2018_124
 2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+
+631.1
+
+Direkte Kantonssteuern – G
+Beschluss
+13.12.2018
+21.11.2019
+21.11.2019
+21.11.2019
+21.11.2019
+21.11.2019
+21.11.2019
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+
+Berührtes Element
+Art. 248e
+Art. 33 Abs. 2
+Art. 33 Abs. 2a
+Art. 33 Abs. 4
+Art. 33 Abs. 5
+Art. 36 Abs. 1, d)
+Art. 112 Abs. 7
+Art. 34 Abs. 3
+Art. 36 Abs. 2, a)
+Art. 61 Abs. 1
+Art. 61 Abs. 2
+Art. 62 Abs. 1
+Art. 62 Abs. 1a
+Art. 62 Abs. 2
+Art. 71
+Art. 71 Abs. 1
+Art. 71 Abs. 2
+Art. 72 Abs. 2, a)
+Art. 72 Abs. 2, b)
+Art. 72 Abs. 3
+Art. 73
+Art. 73 Abs. 1
+Art. 73 Abs. 2
+Art. 73 Abs. 3
+Art. 73 Abs. 4
+Art. 73 Abs. 5
+Art. 73a
+Art. 73b
+Art. 73c
+Art. 74
+Art. 75
+Art. 76 Abs. 1, e)
+Art. 76 Abs. 2
+Art. 76 Abs. 4
+Art. 77
+Art. 78
+Abschnitt 3.2
+Art. 79
+Art. 80
+Art. 80 Abs. 1
+Art. 80 Abs. 2
+Art. 81 Abs. 3
+Art. 81 Abs. 3, a)
+Art. 81 Abs. 3, b)
+Art. 82 Abs. 1
+Art. 85
+Art. 87 Abs. 1
+Art. 87 Abs. 2
+Art. 87 Abs. 3
+Art. 87a
+Art. 87b
+Art. 88 Abs. 1
+
+Änderungstyp
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+115
+
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Quelle (ASF seit 2002)
 2018_124
 2019_091
 2019_091
@@ -6058,6 +6411,124 @@ Quelle (ASF seit 2002)
 2019_091
 2019_091
 2019_091
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+
+631.1
+
+Direkte Kantonssteuern – G
+Beschluss
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+12.03.2021
+
+Berührtes Element
+Art. 88 Abs. 2
+Art. 89
+Art. 170a
+Art. 170b
+Art. 171 Abs. 1
+Art. 171 Abs. 1, a)
+Art. 171 Abs. 1, b)
+Art. 171 Abs. 2
+Art. 171 Abs. 3
+Art. 172 Abs. 3
+Art. 158 Abs. 3
+Art. 61 Abs. 3
+
+Änderungstyp
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Quelle (ASF seit 2002)
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_141
+2021_036
 
 Inkrafttreten
 01.01.2001
@@ -6067,6 +6538,32 @@ Inkrafttreten
 01.01.2019
 01.01.2009
 01.01.2007
+01.01.2014
+01.01.2009
+01.01.2013
+01.01.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2020
+01.01.2005
+01.01.2009
+01.01.2020
+01.01.2007
+01.01.2009
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2007
+01.01.2020
 
 Quelle (ASF seit 2002)
 BL/AGS 2000 f 267 / d 259
@@ -6076,6 +6573,32 @@ BL/AGS 2000 f 267 / d 259
 2018_099
 2008_101
 2006_058
+2013_083
+2008_101
+2012_105
+2015_147
+2012_105
+2012_105
+2012_105
+2012_105
+2008_101
+2008_101
+2008_101
+2018_124
+2004_140
+2008_101
+2018_124
+2006_138
+2008_101
+2010_120
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2006_138
+2018_124
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -6086,31 +6609,6 @@ Art. 5
 Art. 5 Abs. 1, g)
 Art. 10
 Art. 12
-
-Änderungstyp
-Grunderlass
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-06.06.2000
-26.06.2006
-07.11.2018
-08.11.2012
-07.11.2018
-05.09.2008
-26.06.2006
-
-113
-
-631.1
-
-Direkte Kantonssteuern – G
-Berührtes Element
 Art. 14
 Art. 16
 Art. 18
@@ -6137,6 +6635,83 @@ Art. 21 Abs. 6
 Art. 21 Abs. 7
 Art. 21a
 Art. 21a Abs. 1, b)
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+Beschluss
+06.06.2000
+26.06.2006
+07.11.2018
+08.11.2012
+07.11.2018
+05.09.2008
+26.06.2006
+08.10.2013
+05.09.2008
+08.11.2012
+15.12.2015
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+05.09.2008
+05.09.2008
+05.09.2008
+13.12.2018
+18.11.2004
+05.09.2008
+13.12.2018
+03.11.2006
+05.09.2008
+09.11.2010
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+03.11.2006
+13.12.2018
+
+116
+
+631.1
+
+Direkte Kantonssteuern – G
+Berührtes Element
 Art. 24
 Art. 24 Abs. 1, e)
 Art. 25
@@ -6163,34 +6738,34 @@ Art. 34
 Art. 34
 Art. 34
 Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34 Abs. 3
+Art. 34 Abs. 4
+Art. 34a
+Art. 35
+Art. 35 Abs. 1, e)
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36 Abs. 1, d)
+Art. 36 Abs. 2, a)
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 38a
+Art. 38b
 
 Änderungstyp
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
 geändert
 aufgehoben
 geändert
@@ -6217,34 +6792,34 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Beschluss
-08.10.2013
-05.09.2008
-08.11.2012
-15.12.2015
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
-05.09.2008
-05.09.2008
-05.09.2008
-13.12.2018
-18.11.2004
-05.09.2008
-13.12.2018
-03.11.2006
-05.09.2008
-09.11.2010
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-03.11.2006
-13.12.2018
 14.11.2013
 07.11.2018
 08.11.2012
@@ -6271,36 +6846,36 @@ Beschluss
 18.11.2004
 03.11.2006
 05.09.2008
+09.11.2010
+14.11.2013
+15.12.2015
+16.10.2020
+07.11.2018
+03.11.2006
+15.12.2015
+22.03.2018
+11.09.2003
+21.06.2005
+03.11.2006
+05.09.2008
+06.10.2009
+09.11.2010
+15.12.2015
+21.11.2019
+16.10.2020
+12.06.2002
+11.09.2003
+21.06.2005
+15.11.2005
+05.09.2008
+09.11.2010
+08.10.2013
+05.09.2008
+05.09.2008
 
-114
+117
 
 Inkrafttreten
-01.01.2014
-01.01.2009
-01.01.2013
-01.01.2016
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2020
-01.01.2005
-01.01.2009
-01.01.2020
-01.01.2007
-01.01.2009
-01.01.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2007
-01.01.2020
 01.01.2014
 01.01.2019
 01.01.2013
@@ -6327,34 +6902,34 @@ Inkrafttreten
 01.01.2005
 01.01.2007
 01.01.2009
+01.01.2011
+01.01.2014
+01.01.2016
+01.01.2021
+01.01.2019
+01.01.2007
+01.01.2016
+01.01.2021
+01.01.2004
+01.01.2006
+01.01.2007
+01.01.2009
+01.01.2010
+01.01.2011
+01.01.2016
+01.01.2020
+01.01.2021
+01.01.2003
+01.01.2004
+01.01.2006
+01.01.2006
+01.01.2009
+01.01.2011
+01.01.2014
+01.01.2009
+01.01.2009
 
 Quelle (ASF seit 2002)
-2013_083
-2008_101
-2012_105
-2015_147
-2012_105
-2012_105
-2012_105
-2012_105
-2008_101
-2008_101
-2008_101
-2018_124
-2004_140
-2008_101
-2018_124
-2006_138
-2008_101
-2010_120
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2006_138
-2018_124
 2013_111
 2018_099
 2012_105
@@ -6381,34 +6956,37 @@ Quelle (ASF seit 2002)
 2004_140
 2006_138
 2008_101
+2010_120
+2013_111
+2015_147
+2020_140
+2018_099
+2006_138
+2015_147
+2018_021
+2003_112
+2005_066
+2006_138
+2008_101
+2009_110
+2010_120
+2015_147
+2019_091
+2020_140
+2002_050
+2003_112
+2005_066
+2005_115
+2008_101
+2010_120
+2013_083
+2008_101
+2008_101
 
 631.1
 
 Direkte Kantonssteuern – G
 Berührtes Element
-Art. 34
-Art. 34
-Art. 34
-Art. 34 Abs. 4
-Art. 34a
-Art. 35
-Art. 36
-Art. 36
-Art. 36
-Art. 36
-Art. 36
-Art. 36
-Art. 36
-Art. 36 Abs. 1, d)
-Art. 37
-Art. 37
-Art. 37
-Art. 37
-Art. 37
-Art. 37
-Art. 37
-Art. 38a
-Art. 38b
 Art. 39
 Art. 39
 Art. 40
@@ -6420,53 +6998,53 @@ Art. 49
 Art. 59
 Art. 59a
 Art. 61
+Art. 61 Abs. 1
+Art. 61 Abs. 2
+Art. 61 Abs. 3
 Art. 62
 Art. 62
 Art. 62
+Art. 62 Abs. 1
+Art. 62 Abs. 1a
+Art. 62 Abs. 2
 Art. 62a
 Art. 62a
 Art. 66
+Art. 66
 Art. 68
 Art. 71
+Art. 71
+Art. 71 Abs. 1
+Art. 71 Abs. 2
 Art. 72
+Art. 72 Abs. 2, a)
+Art. 72 Abs. 2, b)
+Art. 72 Abs. 3
+Art. 73
+Art. 73 Abs. 1
+Art. 73 Abs. 2
+Art. 73 Abs. 3
+Art. 73 Abs. 4
+Art. 73 Abs. 5
+Art. 73a
+Art. 73b
+Art. 73c
+Art. 74
 Art. 75
-Art. 82
-Art. 84
-Art. 86a
-Art. 87
-Art. 88
-Art. 90
-Art. 90
-Art. 97
+Art. 75
+Art. 76 Abs. 1, e)
+Art. 76 Abs. 2
+Art. 76 Abs. 4
+Art. 77
+Art. 78
+Abschnitt 3.2
+Art. 79
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -6476,6 +7054,12 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 geändert
 eingefügt
 geändert
@@ -6483,40 +7067,34 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
+aufgehoben
+aufgehoben
 geändert
-geändert
-geändert
+aufgehoben
 
 Beschluss
-09.11.2010
-14.11.2013
-15.12.2015
-07.11.2018
-03.11.2006
-15.12.2015
-11.09.2003
-21.06.2005
-03.11.2006
-05.09.2008
-06.10.2009
-09.11.2010
-15.12.2015
-21.11.2019
-12.06.2002
-11.09.2003
-21.06.2005
-15.11.2005
-05.09.2008
-09.11.2010
-08.10.2013
-05.09.2008
-05.09.2008
 05.09.2008
 06.10.2009
 09.11.2010
@@ -6528,51 +7106,51 @@ Beschluss
 11.09.2003
 08.11.2012
 05.09.2008
+16.10.2020
+16.10.2020
+12.03.2021
 22.08.2000
 05.09.2008
 09.11.2010
+16.10.2020
+16.10.2020
+16.10.2020
 11.09.2003
 09.11.2010
 15.06.2012
+15.06.2012
 11.09.2003
 05.09.2008
+16.10.2020
+16.10.2020
+16.10.2020
 08.11.2012
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
 11.10.2017
-08.11.2012
-06.10.2009
-08.11.2012
-11.10.2017
-08.11.2012
-11.09.2003
-05.09.2008
-03.11.2006
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
 
-115
+118
 
 Inkrafttreten
-01.01.2011
-01.01.2014
-01.01.2016
-01.01.2019
-01.01.2007
-01.01.2016
-01.01.2004
-01.01.2006
-01.01.2007
-01.01.2009
-01.01.2010
-01.01.2011
-01.01.2016
-01.01.2020
-01.01.2003
-01.01.2004
-01.01.2006
-01.01.2006
-01.01.2009
-01.01.2011
-01.01.2014
-01.01.2009
-01.01.2009
 01.01.2009
 01.01.2010
 01.01.2011
@@ -6584,49 +7162,49 @@ Inkrafttreten
 01.01.2004
 01.01.2013
 01.01.2009
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2001
 01.01.2009
 01.01.2011
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2004
 01.01.2011
 01.01.2013
-01.01.2004
-01.01.2009
-01.01.2013
-01.01.2018
-01.01.2013
-01.01.2010
-01.01.2013
-01.01.2018
 01.01.2013
 01.01.2004
 01.01.2009
-01.01.2007
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Quelle (ASF seit 2002)
-2010_120
-2013_111
-2015_147
-2018_099
-2006_138
-2015_147
-2003_112
-2005_066
-2006_138
-2008_101
-2009_110
-2010_120
-2015_147
-2019_091
-2002_050
-2003_112
-2005_066
-2005_115
-2008_101
-2010_120
-2013_083
-2008_101
-2008_101
 2008_101
 2009_110
 2010_120
@@ -6638,29 +7216,77 @@ Quelle (ASF seit 2002)
 2003_112
 2012_105
 2008_101
+2020_140
+2020_140
+2021_036
 FO/ABl 2000/34
 2008_101
 2010_120
+2020_140
+2020_140
+2020_140
 2003_112
 2010_120
 2012_052
+2012_052 (d)
 2003_112
 2008_101
+2020_140
+2020_140
+2020_140
 2012_105
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
 2017_085
-2012_105
-2009_110
-2012_105
-2017_085
-2012_105
-2003_112
-2008_101
-2006_138
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
 
 631.1
 
 Direkte Kantonssteuern – G
 Berührtes Element
+Art. 80
+Art. 80 Abs. 1
+Art. 80 Abs. 2
+Art. 81 Abs. 3
+Art. 81 Abs. 3, a)
+Art. 81 Abs. 3, b)
+Art. 82
+Art. 82 Abs. 1
+Art. 84
+Art. 85
+Art. 86a
+Art. 87
+Art. 87 Abs. 1
+Art. 87 Abs. 2
+Art. 87 Abs. 3
+Art. 87a
+Art. 87b
+Art. 88
+Art. 88 Abs. 1
+Art. 88 Abs. 2
+Art. 89
+Art. 90
+Art. 90
+Art. 97
+Art. 97
 Art. 97
 Art. 97
 Art. 97
@@ -6688,33 +7314,33 @@ Art. 110
 Art. 110 Abs. 1
 Art. 110 Abs. 2
 Art. 111
-Art. 112
-Art. 112 Abs. 7
-Art. 113
-Art. 113
-Art. 113 Abs. 1
-Art. 113 Abs. 2
-Art. 114
-Art. 114
-Art. 114
-Art. 114 Abs. 1
-Art. 117
-Art. 120a
-Art. 121
-Art. 121
-Art. 121 Abs. 1
-Art. 121 Abs. 2
-Art. 121 Abs. 3
-Art. 122
-Art. 122
-Art. 122 Abs. 1
-Art. 122 Abs. 3
-Art. 126 Abs. 1
-Abschnitt 4.5
-Art. 127
-Art. 128
 
 Änderungstyp
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -6742,33 +7368,33 @@ geändert
 geändert
 aufgehoben
 geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 Beschluss
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+08.11.2012
+16.10.2020
+06.10.2009
+16.10.2020
+08.11.2012
+11.10.2017
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+08.11.2012
+16.10.2020
+16.10.2020
+16.10.2020
+11.09.2003
+05.09.2008
+03.11.2006
+03.11.2006
 05.09.2008
 09.11.2010
 14.11.2013
@@ -6796,35 +7422,35 @@ Beschluss
 13.12.2018
 13.12.2018
 09.11.2010
-09.11.2010
-21.11.2019
-06.10.2009
-09.11.2010
-13.12.2018
-13.12.2018
-05.09.2008
-06.10.2009
-09.11.2010
-13.12.2018
-13.12.2018
-11.10.2017
-06.10.2009
-09.11.2010
-13.12.2018
-13.12.2018
-13.12.2018
-06.10.2009
-09.11.2010
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
 
-116
+119
 
 Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2013
+01.01.2021
+01.01.2010
+01.01.2021
+01.01.2013
+01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2004
+01.01.2009
+01.01.2007
+01.01.2007
 01.01.2009
 01.01.2011
 01.01.2014
@@ -6852,33 +7478,33 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2011
-01.01.2011
-01.01.2020
-01.01.2010
-01.01.2011
-01.01.2020
-01.01.2020
-01.01.2009
-01.01.2010
-01.01.2011
-01.01.2020
-01.01.2020
-01.01.2018
-01.01.2010
-01.01.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2010
-01.01.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
 
 Quelle (ASF seit 2002)
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2012_105
+2020_140
+2009_110
+2020_140
+2012_105
+2017_085
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2012_105
+2020_140
+2020_140
+2020_140
+2003_112
+2008_101
+2006_138
+2006_138 (f)
 2008_101
 2010_120
 2013_111
@@ -6906,6 +7532,229 @@ Quelle (ASF seit 2002)
 2018_124
 2018_124
 2010_120
+
+631.1
+
+Direkte Kantonssteuern – G
+Berührtes Element
+Art. 112
+Art. 112 Abs. 7
+Art. 113
+Art. 113
+Art. 113 Abs. 1
+Art. 113 Abs. 2
+Art. 114
+Art. 114
+Art. 114
+Art. 114 Abs. 1
+Art. 117
+Art. 120a
+Art. 121
+Art. 121
+Art. 121 Abs. 1
+Art. 121 Abs. 2
+Art. 121 Abs. 3
+Art. 122
+Art. 122
+Art. 122 Abs. 1
+Art. 122 Abs. 3
+Art. 126 Abs. 1
+Abschnitt 4.5
+Art. 127
+Art. 128
+Art. 129
+Art. 130
+Art. 130
+Art. 130
+Art. 135
+Art. 135
+Art. 137
+Art. 137
+Art. 139
+Art. 140 Abs. 7
+Art. 143
+Art. 143 Abs. 1
+Art. 143 Abs. 2
+Art. 143 Abs. 3
+Art. 143 Abs. 4
+Art. 143 Abs. 5
+Art. 143 Abs. 6
+Art. 143a
+Art. 149
+Art. 150
+Art. 150
+Art. 155
+Art. 157
+Art. 157
+Art. 158
+Art. 158
+Art. 158 Abs. 2
+
+Änderungstyp
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+09.11.2010
+21.11.2019
+06.10.2009
+09.11.2010
+13.12.2018
+13.12.2018
+05.09.2008
+06.10.2009
+09.11.2010
+13.12.2018
+13.12.2018
+11.10.2017
+06.10.2009
+09.11.2010
+13.12.2018
+13.12.2018
+13.12.2018
+06.10.2009
+09.11.2010
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+06.10.2009
+09.11.2010
+13.12.2018
+14.11.2002
+05.11.2003
+16.11.2010
+11.10.2017
+14.11.2002
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+15.06.2012
+03.11.2006
+11.10.2017
+11.10.2017
+19.11.2014
+11.10.2017
+19.11.2014
+15.12.2015
+13.12.2018
+
+120
+
+Inkrafttreten
+01.01.2011
+01.01.2020
+01.01.2010
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2009
+01.01.2010
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2018
+01.01.2010
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2010
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2010
+01.01.2011
+01.01.2020
+01.01.2003
+01.01.2003
+01.07.2010
+01.01.2018
+01.01.2003
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2013
+01.01.2007
+01.01.2018
+01.01.2018
+01.01.2015
+01.01.2018
+01.01.2015
+01.01.2016
+01.01.2020
+
+Quelle (ASF seit 2002)
 2010_120
 2019_091
 2009_110
@@ -6931,233 +7780,11 @@ Quelle (ASF seit 2002)
 2018_124
 2018_124
 2018_124
-
-631.1
-
-Direkte Kantonssteuern – G
-Berührtes Element
-Art. 129
-Art. 130
-Art. 130
-Art. 130
-Art. 135
-Art. 137
-Art. 137
-Art. 139
-Art. 140 Abs. 7
-Art. 143
-Art. 143 Abs. 1
-Art. 143 Abs. 2
-Art. 143 Abs. 3
-Art. 143 Abs. 4
-Art. 143 Abs. 5
-Art. 143 Abs. 6
-Art. 143a
-Art. 149
-Art. 150
-Art. 150
-Art. 155
-Art. 157
-Art. 157
-Art. 158
-Art. 158
-Art. 158 Abs. 2
-Art. 159
-Art. 162
-Art. 162
-Art. 173
-Art. 176
-Art. 180
-Art. 181
-Art. 187
-Art. 192
-Art. 194
-Art. 194a
-Art. 198
-Art. 198
-Art. 200
-Art. 206
-Art. 207
-Art. 208
-Art. 210
-Art. 212
-Art. 212
-Art. 213
-Abschnitt 5.10.3a
-Art. 213a
-Art. 213b
-Art. 213c
-Art. 213d
-
-Änderungstyp
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Beschluss
-13.12.2018
-06.10.2009
-09.11.2010
-13.12.2018
-05.11.2003
-16.11.2010
-11.10.2017
-14.11.2002
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-15.06.2012
-03.11.2006
-11.10.2017
-11.10.2017
-19.11.2014
-11.10.2017
-19.11.2014
-15.12.2015
-13.12.2018
-15.12.2015
-05.09.2008
-08.11.2012
-08.01.2008
-08.01.2008
-08.01.2008
-08.01.2008
-08.01.2008
-06.10.2009
-05.09.2008
-06.10.2009
-15.06.2012
-06.07.2012
-15.06.2012
-14.11.2002
-14.11.2002
-14.11.2002
-31.05.2010
-14.11.2002
-15.12.2015
-14.11.2002
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-
-117
-
-Inkrafttreten
-01.01.2020
-01.01.2010
-01.01.2011
-01.01.2020
-01.01.2003
-01.07.2010
-01.01.2018
-01.01.2003
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2013
-01.01.2007
-01.01.2018
-01.01.2018
-01.01.2015
-01.01.2018
-01.01.2015
-01.01.2016
-01.01.2020
-01.01.2016
-01.01.2009
-01.01.2013
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2010
-01.01.2009
-01.01.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2011
-01.01.2003
-01.01.2016
-01.01.2003
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Quelle (ASF seit 2002)
 2018_124
 2009_110
 2010_120
 2018_124
+2002_120 + 2003_156
 2003_156
 2009_121
 2017_085
@@ -7180,19 +7807,264 @@ Quelle (ASF seit 2002)
 2014_084
 2015_147
 2018_124
+
+631.1
+
+Direkte Kantonssteuern – G
+Berührtes Element
+Art. 158 Abs. 3
+Art. 159
+Art. 162
+Art. 162
+Art. 170a
+Art. 170b
+Art. 171 Abs. 1
+Art. 171 Abs. 1, a)
+Art. 171 Abs. 1, b)
+Art. 171 Abs. 2
+Art. 171 Abs. 3
+Art. 172 Abs. 3
+Art. 173
+Art. 173
+Art. 173
+Art. 176
+Art. 176
+Art. 176
+Art. 180
+Art. 180
+Art. 180
+Art. 181
+Art. 181
+Art. 181
+Art. 187
+Art. 187
+Art. 187
+Art. 190 Abs. 5
+Art. 192
+Art. 194
+Art. 194 Abs. 5
+Art. 194a
+Art. 198
+Art. 198
+Art. 198
+Art. 200
+Art. 206
+Art. 207
+Art. 208
+Art. 210
+Art. 212
+Art. 212
+Art. 213
+Abschnitt 5.10.3a
+Art. 213a
+Art. 213b
+Art. 213b Abs. 1
+Art. 213c
+Art. 213d
+Art. 214
+Art. 214
+Art. 214
+
+Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+Beschluss
+16.10.2020
+15.12.2015
+05.09.2008
+08.11.2012
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+14.11.2007
+14.11.2007
+08.01.2008
+14.11.2007
+14.11.2007
+08.01.2008
+14.11.2007
+14.11.2007
+08.01.2008
+14.11.2007
+14.11.2007
+08.01.2008
+14.11.2007
+14.11.2007
+08.01.2008
+22.03.2018
+06.10.2009
+05.09.2008
+22.03.2018
+06.10.2009
+15.06.2012
+06.07.2012
+06.07.2012
+15.06.2012
+14.11.2002
+14.11.2002
+14.11.2002
+31.05.2010
+14.11.2002
+15.12.2015
+14.11.2002
+15.12.2015
+15.12.2015
+15.12.2015
+22.03.2018
+15.12.2015
+15.12.2015
+14.11.2007
+14.11.2007
+08.01.2008
+
+121
+
+Inkrafttreten
+01.01.2021
+01.01.2016
+01.01.2009
+01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2021
+01.01.2010
+01.01.2009
+01.01.2021
+01.01.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2011
+01.01.2003
+01.01.2016
+01.01.2003
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2021
+01.01.2016
+01.01.2016
+01.01.2008
+01.01.2008
+01.01.2008
+
+Quelle (ASF seit 2002)
+2020_141
 2015_147
 2008_101
 2012_105
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2007_107 + 2008_001
 2008_001
 2008_001
+2007_107 + 2008_001
 2008_001
 2008_001
+2007_107 + 2008_001
 2008_001
+2008_001
+2007_107 + 2008_001
+2008_001
+2008_001
+2007_107 + 2008_001
+2008_001
+2008_001
+2018_021
 2009_110
 2008_101
+2018_021
 2009_110
 2012_052
 2012_052a
+2012_052a (f)
 2012_052
 2002_120
 2002_120
@@ -7204,14 +8076,18 @@ Quelle (ASF seit 2002)
 2015_147
 2015_147
 2015_147
+2018_021
 2015_147
 2015_147
+2007_107 + 2008_001
+2008_001
+2008_001
 
 631.1
 
 Direkte Kantonssteuern – G
 Berührtes Element
-Art. 214
+Art. 216
 Art. 216
 Art. 217
 Art. 217
@@ -7273,7 +8149,7 @@ eingefügt
 eingefügt
 
 Beschluss
-08.01.2008
+14.11.2002
 14.11.2002
 08.09.2011
 10.02.2012
@@ -7303,10 +8179,10 @@ Beschluss
 09.09.2016
 13.12.2018
 
-118
+122
 
 Inkrafttreten
-01.01.2008
+01.01.2003
 01.01.2003
 01.01.2012
 01.01.2013
@@ -7337,8 +8213,8 @@ Inkrafttreten
 01.01.2020
 
 Quelle (ASF seit 2002)
-2008_001
 2002_120
+2002_120 (f)
 2011_107
 2012_016
 2017_085
