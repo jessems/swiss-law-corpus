@@ -1,156 +1,143 @@
 ---
 jurisdiction: "AI"
 number: "935.500"
-title: "Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten"
+title: "Einführungsgesetz zum Bundesgesetz über Geldspiele"
 lang: "de"
-version: "2008-04-27"
-source: "https://ai.clex.ch/api/de/texts_of_law/935.500/versions/1669/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/935.500/versions/2109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1487"
 format: "lexwork"
 ---
 
 935.500
 
-Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten
+Einführungsgesetz zum Bundesgesetz über Geldspiele
 
-(Lotteriegesetz, LG)
+(EG BGS)
 
-vom 27.04.2008 (Stand 27.04.2008)
+vom 23.08.2020 (Stand 01.01.2021)
 
-Die Landsgemeinde des Kantons Appenzell I.Rh.,
+Die Landsgemeinde des Kantons Appenzell I.Rh.
 
-in Ausführung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923, der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937, der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7. Januar 2005 sowie gestützt auf Art. 2 Abs. 3 und Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+In Ausführung des Bundesgesetzes über Geldspiele vom 29. September 2017 und gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### Art. 1 Geltung
+###### Art. 1 Zweck
 
-<sup>1</sup> Dieses Gesetz regelt die Durchführung der nach der Bundesgesetzgebung erlaubten Lotterien und Wetten sowie die Verwendung der dem Kanton zufliessenden Erträge aus Lotterien.
+<sup>1</sup> Dieses Gesetz regelt:
 
-###### Art. 2 Zuständigkeit, Bewilligungen
+- a) die Zulässigkeit, Durchführung und Beaufsichtigung von Geldspielen, soweit das Bundesrecht innerkantonale Regelungen zulässt;
+- b) die kantonalen Massnahmen zur Bekämpfung und Behandlung des exzessiven Geldspiels;
+- c) die Verwendung des kantonalen Anteils der Erträge aus Grossspielen.
 
-<sup>1</sup> Das Justiz-, Polizei- und Militärdepartement (nachfolgend Departement genannt) vollzieht alle dem Kanton zufallenden Aufgaben, soweit diese nicht einer anderen Behörde übertragen sind. Es kann seine Aufgaben an eine Amtsstelle delegieren.
+###### Art. 2 Begriffe
 
-<sup>2</sup> Das Departement erteilt insbesondere die notwendigen Bewilligungen.
+<sup>1</sup> Die im Bundesgesetz über Geldspiele enthaltenen Begriffe sind anwendbar.
 
-###### Art. 3 Aufsicht
+<sup>2</sup> Als Unterhaltungslotterien gelten Kleinlotterien wie Tombolas oder Lottos,
 
-<sup>1</sup> Das Departement überwacht die Einhaltung des Lotterierechts und ergreift bei Verstössen die notwendigen Massnahmen.
+- a) die an einem Unterhaltungsanlass veranstaltet werden,
+- b) deren Gewinne ausschliesslich aus Sachpreisen bestehen,
+- c) bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne im unmittelbaren Zusammenhang mit dem Unterhaltungsanlass erfolgen und
+- d) bei denen die maximale Summe aller Einsätze den vom Bundesrat festgelegten Grenzbetrag nicht übersteigt.
 
-<sup>2</sup> Es beaufsichtigt insbesondere die Durchführung der bewilligten Lotterien, das Ziehungsverfahren, die Ausrichtung der Gewinne und die Verwendung des den Veranstaltern zufliessenden Ertrages. Bei Unregelmässigkeiten kann es den Unterbruch des Verkaufs von Losen und den Abbruch der Lotterie verfügen.
+###### Art. 3 Aufsichts- und Vollzugsbehörde
 
-# II. Tombola bei Unterhaltungsanlässen
+<sup>1</sup> Die Standeskommission bezeichnet die Aufsichts- und Vollzugsbehörde für die Aufgaben, die dem Kanton nach dem Geldspielgesetz zufallen.
 
-###### Art. 4 Tombola
+<sup>2</sup> Die Aufsichts- und Vollzugsbehörde prüft, ob Kleinspiele bewilligungspflichtig sind, erteilt die notwendigen Bewilligungen und beaufsichtigt die Durchführung von bewilligungspflichtigen Kleinspielen.
 
-<sup>1</sup> Bei Unterhaltungsanlässen können Verlosungen veranstaltet werden, deren Gewinne nicht in Geldbeträgen bestehen und bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne in unmittelbarem Zusammenhang mit dem Unterhaltungsanlass erfolgen (Tombola).
+<sup>3</sup> Sie kann für die Wahrnehmung ihrer Aufsichts- und Vollzugsaufgaben der Kantonspolizei Aufträge erteilen.
 
-###### Art. 5 Zugelassene Veranstalter[^1]
+<sup>4</sup> Sie ist berechtigt, Personendaten aus Strafentscheiden zu bearbeiten. Sie darf Strafentscheide anderen mit dem Vollzug des Geldspielrechts betrauten Behörden zustellen.
 
-<sup>1</sup> Die Durchführung von Tombolas ist nur Vereinen, Genossenschaften, Stiftungen, öffentlichrechtlichen Körperschaften oder Anstalten mit Sitz im Kanton gestattet.
+# II. Unterhaltungslotterien
 
-<sup>2</sup> Die Durchführung und die Bewilligung für Tombolas sind nicht übertragbar.
+###### Art. 4 Ausschluss
 
-###### Art. 6 Losverkauf
+<sup>1</sup> Unterhaltungslotterien, die gewerbsmässig oder von Personen mit Wohnsitz oder Sitz ausserhalb des Kantons organisiert oder geleitet werden, sind nicht erlaubt.
 
-<sup>1</sup> Der Preis des einzelnen Loses darf Fr. 5.-- nicht übersteigen.
+###### Art. 5 Losverkauf
 
-<sup>2</sup> Die Lose dürfen nur am Unterhaltungsanlass verkauft werden. Die Bewilligungsbehörde kann einen Vorverkauf von höchstens vier Wochen gestatten.
+<sup>1</sup> Der Preis des einzelnen Loses darf Fr. 10.-- nicht übersteigen.
 
-###### Art. 7 Gewinne
+<sup>2</sup> Die Lose dürfen nur am Unterhaltungsanlass verkauft werden. Die Aufsichts- und Vollzugsbehörde kann einen Vorverkauf von höchstens vier Wochen gestatten.
+
+###### Art. 6 Gewinne
 
 <sup>1</sup> Der Wert der bereitgestellten Gewinne muss mindestens 40% der Plansumme entsprechen.
 
 <sup>2</sup> Als Gewinne sind ausschliesslich Waren sowie Gutscheine für nach Art und Wert genau bezeichnete Waren und Dienstleistungen zugelassen.
 
-###### Art. 8 Bewilligung / Gesuch
+###### Art. 7 Bewilligung
 
-<sup>1</sup> Die Durchführung von Tombolas mit einer Plansumme über Fr. 10'000.-- ist bewilligungspflichtig.
+<sup>1</sup> Die Durchführung von Unterhaltungslotterien mit einer Plansumme über Fr. 10'000.-- bedarf einer Bewilligung der Aufsichts- und Vollzugsbehörde.
 
-<sup>2</sup> Das Gesuch um Bewilligung einer Tombola hat zu enthalten:
+<sup>2</sup> Die Bewilligung wird der Veranstalterin oder dem Veranstalter erteilt. Die Bewilligung ist nicht übertragbar.
 
-- 1. die Angaben über den Veranstalter sowie der Personen, welche die Verantwortung für die richtige Durchführung der Tombola übernehmen;
-- 2. die Angabe des Zwecks, für den der Ertrag der Tombola verwendet werden soll;
-- 3. die Anzahl Lose, den Lospreis, den Gesamtwert der Gewinne sowie die Anzahl der Treffer;
-- 4. den Ort und den Zeitpunkt und die Bezeichnung des Unterhaltungsanlasses, an dem die Tombola durchgeführt werden soll;
-- 5. die Art, den Ort und Zeitpunkt der Durchführung der Ziehung;
-- 6. den Ort, das Datum und den Zeitpunkt der Ausgabe der Gewinne.
+<sup>3</sup> Das Gesuch um Bewilligung einer Unterhaltungslotterie hat zu enthalten:
 
-<sup>3</sup> Das Gesuch ist spätestens einen Monat vor der Veranstaltung einzureichen.
+- a) die Angaben über die Veranstalterin oder den Veranstalter sowie der Personen, welche die Verantwortung für die Durchführung der Unterhaltungslotterie übernehmen;
+- b) die Angabe des Zwecks, für den der Ertrag der Unterhaltungslotterie verwendet werden soll;
+- c) die Anzahl Lose, den Lospreis, den Gesamtwert der Gewinne sowie die Anzahl der Treffer;
+- d) den Ort und den Zeitpunkt und die Bezeichnung des Unterhaltungsanlasses, an dem die Unterhaltungslotterie durchgeführt werden soll;
+- e) die Art, den Ort und Zeitpunkt der Durchführung der Ziehung;
+- f) den Ort, das Datum und den Zeitpunkt der Ausgabe der Gewinne.
 
-###### Art. 9 Abrechnung
+<sup>4</sup> Das Gesuch ist spätestens einen Monat vor der Veranstaltung einzureichen.
 
-<sup>1</sup> Der Veranstalter hat der Bewilligungsbehörde innert 30 Tagen nach durchgeführter Tombola eine detaillierte Abrechnung einzureichen.
+###### Art. 8 Abrechnung
 
-# III. Lotterien zu gemeinnützigen und wohltätigen Zwecken
+<sup>1</sup> Die Veranstalterin oder der Veranstalter hat der Aufsichts- und Vollzugsbehörde innert 30 Tagen nach Durchführung der Unterhaltungslotterie eine detaillierte Abrechnung einzureichen.
 
-###### Art. 10 Bewilligung
+# III. Bekämpfung der Gefahren des exzessiven Geldspiels
 
-<sup>1</sup> Lotterien zu gemeinnützigen und wohltätigen Zwecken gemäss Art. 5-16 Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten werden im Rahmen der Interkantonalen Vereinbarungen bewilligt.
+###### Art. 9 Zuständigkeit und Aufgaben
 
-###### Art. 11 Gewinnanteil
+<sup>1</sup> Die Standeskommission bezeichnet die Behörde, die Präventionsmassnahmen gegen exzessives Geldspiel ergreift und ein angemessenes Beratungs- und Behandlungsangebot für spielsuchtgefährdete und spielsüchtige Personen und ihr Umfeld sicherstellt.
 
-<sup>1</sup> Der Wert der bereitgestellten Gewinne muss mindestens 40% der Plansumme entsprechen.
+<sup>2</sup> Die Behörde kann zu diesem Zweck mit anderen Kantonen zusammenarbeiten und Verträge mit öffentlichen oder privaten Anbieterinnen und Anbietern abschliessen.
 
-# IV. Verteilung der Mittel
+<sup>3</sup> Sie entscheidet über die Verwendung der Mittel, die dem Kanton zur Bekämpfung des exzessiven Geldspiels nach Massgabe interkantonaler Vereinbarungen aus dem Ertrag aus Grossspielen zufliessen.
 
-###### Art. 12 Verteilung
+# IV. Verwendung der Reingewinne von Grossspielen
 
-<sup>1</sup> Die dem Kanton zufliessenden Lotteriemittel, soweit nicht bereits gesetzlich gebunden, werden an folgende Fonds verteilt:
+###### Art. 10 Zuständigkeit und Zuweisungen
 
-- 1. Swisslos-Sportfonds: 20%;
-- 2. Swisslos-Fonds: 10%.
+<sup>1</sup> Die Standeskommission bestimmt über die Verwendung des kantonalen Anteils des Ertrags aus Grossspielen; vorbehalten bleiben die gesetzlich vorgesehenen Zuweisungen an die Stiftung Pro Innerrhoden und an die Innerrhoder Kunststiftung sowie zur Bekämpfung des exzessiven Geldspiels.
 
-<sup>2</sup> Über die Verwendung der Fondsmittel entscheidet die Standeskommission.
+<sup>2</sup> Sie setzt vom gesamten kantonalen Anteil aus Grossspielen ein:
 
-<sup>3</sup> Die Mittel aus dem Swisslos-Sportfonds werden für sportliche Zwecke und jene aus dem Swisslos-Fonds für gemeinnützige, wohltätige und kulturelle Zwecke eingesetzt. Bei der Unterstützung von Projekten mit regionaler oder nationaler Bedeutung wird eine namhafte Beteiligung des Standortkantons zwingend vorausgesetzt. Es werden nur konkrete und kontrollierbare Projekte unterstützt.
+- a) 20% zur Förderung des Sports;
+- b) 24% zu kulturellen und sozialen Zwecken, abzüglich der Mittel, die dem Kanton zur Bekämpfung des exzessiven Geldspiels zufliessen.
+
+<sup>3</sup> Sie kann von den Fondsmitteln für den Sport und jenen für kulturelle und soziale Zwecke je höchstens einen Viertel für den anderen Zweck einsetzen, sofern für die Erfüllung dieses Zwecks Mittel fehlen und es der jeweilige Fondsbestand erlaubt.
 
 <sup>4</sup> Auf Beitragsleistungen besteht kein Rechtsanspruch.
 
-###### Art. 13 Bericht
+# V. Schlussbestimmungen
 
-<sup>1</sup> Die Standeskommission veröffentlicht jährlich einen Bericht gemäss Art. 28 der Interkantonalen Vereinbarung vom 7. Januar 2005.
+###### Art. 11 Ausführungsbestimmungen
 
-###### Art. 14 Spielsuchtabgabe
+<sup>1</sup> Die Standeskommission erlässt die zum Vollzug dieses Erlasses erforderlichen Ausführungsbestimmungen.
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement entscheidet über die zweckgebundene Verwendung der dem Kanton zufliessenden Spielsuchtabgabe gemäss Art. 18 der Interkantonalen Vereinbarung vom 7. Januar 2005.
+###### Art. 12 Inkraftsetzung
 
-# V. Gebühren und Strafbestimmung
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2021 in Kraft.
 
-###### Art. 15 Gebühren
-
-<sup>1</sup> Die Erhebung amtlicher Kosten für das Bewilligungsverfahren richtet sich nach der Gebührenverordnung.
-
-<sup>2</sup> Für Tombolas und Lotterien, deren Erträge gemeinnützigen oder wohltätigen Zwecken dienen, kann die Gebühr teilweise oder ganz erlassen werden.
-
-###### Art. 16 Strafbestimmung
-
-<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse, Massnahmen und Verfügungen werden mit Busse bestraft.
-
-# VI. Schlussbestimmungen
-
-###### Art. 17 Vollzug
-
-<sup>1</sup> Der Grosse Rat erlässt die zu diesem Gesetz erforderlichen Ausführungsbestimmungen.
-
-###### Art. 18 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
-
-cGS -
+cGS 2020-49
 
 # Änderungstabelle – Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| 27.04.2008 | 27.04.2008 | Erlass | Erstfassung | - |
+| 23.08.2020 | 01.01.2021 | Erlass | Erstfassung | 2020-49 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| Erlass | 27.04.2008 | 27.04.2008 | Erstfassung | - |
-
-[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+| Erlass | 23.08.2020 | 01.01.2021 | Erstfassung | 2020-49 |
