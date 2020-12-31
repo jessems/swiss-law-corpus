@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/2838/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/2839/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Finanz- und Kirchendirektion
 
-Vom 21.12.1999 (Stand 01.01.2018)
+Vom 21.12.1999 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -74,10 +74,7 @@ beschliesst:
 - n. \* im Bereich der Beteiligungen:
   -  Steuerung und Koordination des Beteiligungsportfolio,
   -  Beratung und Unterstützung des Regierungsrates und der Fachdirektionen;
-- o. \* im Bereich des Sammlungs- und Lotteriewesens sowie der Spielautomaten:
-
-  -
-
+- o. \* …
 - p. \* im Bereich des Registerwesens:
   -  Aufsicht über die Einwohnerregister,
   -  Betrieb des kantonalen Personenregisters.
@@ -348,6 +345,7 @@ GS 33.0996
 | 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. f. | aufgehoben | GS 2017.086 |
 | 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. g. | aufgehoben | GS 2017.086 |
 | 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. h. | aufgehoben | GS 2017.086 |
+| 15.12.2020 | 01.01.2021 | § 1 Abs. 1, Bst. o. | aufgehoben | GS 2020.119 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -369,6 +367,7 @@ GS 33.0996
 | § 1 Abs. 1, Bst. m. | 19.06.2012 | 01.07.2012 | aufgehoben | GS 37.969 |
 | § 1 Abs. 1, Bst. n. | 02.06.2009 | 01.07.2009 | eingefügt | GS 36.1140 |
 | § 1 Abs. 1, Bst. o. | 02.11.2010 | 01.12.2010 | geändert | GS 37.238 |
+| § 1 Abs. 1, Bst. o. | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020.119 |
 | § 1 Abs. 1, Bst. p. | 19.06.2012 | 01.07.2012 | eingefügt | GS 37.969 |
 | § 2 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 2 Abs. 1, Bst. a. | 20.08.2002 | 01.10.2002 | geändert | GS 34.587 |
