@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.100"
 title: "Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt"
 lang: "de"
-version: "2013-04-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.100/versions/3189/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.100/versions/5112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3050"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Ka
 
 (Organisationsgesetz, OG)
 
-Vom 22. April 1976 (Stand 28. April 2013)
+Vom 22. April 1976 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -425,6 +425,10 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Eine Frist gilt als eingehalten, wenn eine Eingabe zwar fristgemäss einer unzuständigen kantonalen Verwaltungsbehörde eingereicht, von dieser jedoch nicht mehr innert der Frist an die zuständige kantonale Verwaltungsbehörde weitergeleitet wurde.
 
+###### § 52a \* Barrierefreie Kommunikation
+
+<sup>1</sup> Die Behörden verwenden eine für alle Parteien verständliche Sprache, insbesondere werden die besonderen Bedürfnisse von Personen mit einer Sinnesbeeinträchtigung sowie Personen mit kognitiven Beeinträchtigungen berücksichtigt. Soweit die schriftliche Eröffnung von Verfügungen oder Rekursen vorgesehen ist, können die Parteien mit Behinderungen bei Bedarf eine kurze mündliche Erklärung beantragen.
+
 # 5. Abschnitt: Abänderung anderer Gesetze, Übergangs- und Schlussbestimmungen
 
 ###### § 53 Änderung anderer Gesetze[^4]
@@ -509,6 +513,7 @@ KB 24.04.1976
 | 09.06.2010 | 01.01.2012 | § 8 | totalrevidiert | - |
 | 14.03.2012 | 01.04.2012 | § 3a Abs. 1 | geändert | - |
 | 13.03.2013 | 28.04.2013 | § 41 Abs. 2 | geändert | - |
+| 18.09.2019 | 01.01.2021 | § 52a | eingefügt | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -541,6 +546,7 @@ KB 24.04.1976
 | § 38a | 14.10.2009 | 29.11.2009 | eingefügt | - |
 | § 41 Abs. 2 | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 42 | 20.11.1996 | 01.02.1997 | totalrevidiert | - |
+| § 52a | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
 
 [^1]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
 [^2]: § 34: Bezüglich der Ausrichtung von Sitzungsgeldern vgl. Weisung betreffend Ausrichtung von Sitzungsgeldern vom 5. 2. 2002 (SG 153.115).
