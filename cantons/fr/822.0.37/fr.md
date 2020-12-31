@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185543/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 822.0.37
 Ordonnance fixant les tarifs de référence des hôpitaux
 et des maisons de naissance
-du 07.01.2020 (version entrée en vigueur le 01.04.2020)
+du 09.12.2020 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal);
@@ -21,10 +21,9 @@ L'article 41 al. 1bis, 2e phr., LAMal dispose que, en cas de traitement hospital
 de rémunération au sens de l'article 49a LAMal, jusqu'à concurrence du tarif
 applicable pour ce traitement dans un hôpital répertorié du canton de résidence.
 Les tarifs de référence doivent dès lors être fixés.
-A la suite de l'adaptation des tarifs servant de base pour le calcul des tarifs de
-référence, le tarif de référence (baserate) pour les prestations qui peuvent être
-fournies par un hôpital ou une maison de naissance du canton de Fribourg répertoriés dans la liste hospitalière fribourgeoise ainsi que les forfaits journaliers pour la réadaptation cardio-vasculaire et la réadaptation en paraplégie
-sont adaptés.
+A la suite de l'adaptation des paramètres servant de base pour le calcul des tarifs de référence, le tarif de référence (baserate) pour les prestations qui
+peuvent être fournies par un hôpital ou une maison de naissance du canton de
+Fribourg répertoriés dans la liste hospitalière fribourgeoise, le forfait journalier pour la réadaptation en paraplégie ainsi que le baserate pour les hospitalisations psychiatriques sont adaptés.
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
@@ -34,7 +33,7 @@ Les tarifs de référence (baserates) selon l'article 41 al. 1bis, 2e phr., LAMa
 pour les hospitalisations somatiques aiguës sont fixés comme il suit:
 a) prestations qui peuvent être fournies par un hôpital ou
 une maison de naissance du canton de Fribourg répertoriés dans la liste hospitalière fribourgeoise
-Fr. 9'092.–
+Fr. 9'100.–
 b) autres prestations
 Fr. 10'650.–
 
@@ -43,7 +42,7 @@ Fr. 10'650.–
 822.0.37
 Art. 2
 1
-Les tarifs de référence selon l'article 41 al. 1bis, 2e phr., LAMal pour les hospitalisations somatiques non aiguës sont des forfaits journaliers et sont fixés
+Les tarifs de référence selon l'article 41 al. 1 bis, 2e phr., LAMal pour les hospitalisations somatiques non aiguës sont des forfaits journaliers et sont fixés
 comme il suit:
 a) réadaptation générale, générale de type neurologique
 et pulmonaire
@@ -53,7 +52,7 @@ Fr. 675.–
 c) réadaptation cardio-vasculaire
 Fr. 550.–
 d) réadaptation en paraplégie
-Fr. 1'369.–
+Fr. 1'380.–
 e) neuroréhabilitation intensive
 Fr. 763.–
 f)
@@ -64,7 +63,7 @@ Art. 3
 Le tarif de référence (baserate) selon l'article 41 al. 1bis, 2e phr., LAMal pour
 les hospitalisations psychiatriques est fixé comme il suit:
 a) psychiatrie
-Fr. 700.–
+Fr. 680.–
 Art. 4
 1
 Le tarif de référence est un tarif maximal. Il est appliqué uniquement
@@ -83,7 +82,7 @@ Adoption
 
 Elément touché
 
-07.01.2020
+09.12.2020
 
 Acte
 
@@ -93,17 +92,17 @@ acte de base
 
 Entrée en
 vigueur
-01.04.2020
+01.01.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.04.2020
+01.01.2021
 
 Source (ROF depuis 2002)
 
-2020_005
+2020_176
 
 Tableau des modifications – Par article
 Elément touché
@@ -114,8 +113,8 @@ modification
 acte de base
 
 Adoption
-07.01.2020
+09.12.2020
 
 3
 
-2020_005
+2020_176
