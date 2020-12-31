@@ -3,691 +3,285 @@ jurisdiction: "NW"
 number: "714.1"
 title: "Gesetz über das Kantonsspital"
 lang: "de"
-version: "2011-12-31"
-source: "https://www.lexfind.ch/tolv/64688/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/714.1/versions/912/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12439"
-format: "pdf"
+format: "lexwork"
 ---
 
 714.1
-Gesetz
-über das Kantonsspital
-(Spitalgesetz, SpitG)17
-vom 24. Mai 20001
 
-De r Landrat vo n Nid wa ld en,
+Gesetz<br>über das Kantonsspital
+
+(Spitalgesetz, SpitG)
+
+vom 23.10.2019 (Stand 01.01.2021)
+
+Der Landrat von Nidwalden,
+
 gestützt auf Art. 28 und 60 der Kantonsverfassung,
-b e sch li e s st:
 
-I.
+beschliesst:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Art. 1
+###### Art. 1 Zweck
 
-Gegenstand
+<sup>1</sup> Der Kanton stellt durch die Spital Nidwalden AG und die Spital Nidwalden Immobilien-Gesellschaft sicher, dass in Nidwalden eine wirksame, zweckmässige und wirtschaftliche Spitalversorgung gewährleistet werden kann.
 
-Dieses Gesetz regelt Rechtsform, Aufgaben und Organisation des Kantonsspitals.
-Art. 2
+###### Art. 2 Aufgaben
 
-Rechtsform
+<sup>1</sup> Als Akutspital der erweiterten Grundversorgung erfüllt die Spital Nidwalden AG zusammen mit der Spital Nidwalden Immobilien-Gesellschaft folgende Aufgaben, welche mit dem Leistungsauftrag näher festgelegt werden:
 
-Das Kantonsspital Nidwalden (Kantonsspital) ist eine selbstständige
-Anstalt des kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit und Sitz in Stans.
-Art. 3
+- 1. Sicherstellung der stationären medizinischen Grundversorgung;
+- 2. Behandlung von ambulanten Patientinnen und Patienten;
+- 3. Sicherstellung einer ständigen Notfallversorgung sowie des Ambulanzdienstes mit Strassenfahrzeugen;
+- 4. Aus- und Weiterbildung in pflegerischen, medizinischen und medizinisch-technischen Berufen.
 
-Aufgaben
+<sup>2</sup> Mit dem Leistungsauftrag können weitere Aufgaben übertragen werden.
 
-Das Kantonsspital als Akutspital der erweiterten Grundversorgung
-hat folgende Aufgaben, welche mit dem Leistungsauftrag näher festgelegt werden:
-1. Sicherstellung der stationären medizinischen Grundversorgung;
-2.17 Behandlung von ambulanten Patientinnen und Patienten;
-3. Sicherstellung einer ständigen Notfallversorgung sowie des Ambulanzdienstes mit Strassenfahrzeugen;
-4. Ausbildung in pflegerischen, medizinischen und medizinisch-technischen Berufen;
-15
-5. Aufrechterhaltung eines geschützten Spitals einschliesslich des
-betrieblichen und baulichen Unterhalts.
-1
+# 2 Spital Nidwalden AG
 
-Stand: 1. Januar 2012
+###### Art. 3 Rechtsform
 
-1
+<sup>1</sup> Unter der Firma «Spital Nidwalden AG» besteht eine Aktiengesellschaft gemäss Art. 620 ff. OR[^1] mit Sitz in Stans.
 
-714.1
+###### Art. 4 Beteiligung des Kantons
 
-Spitalgesetz, SpitG
+<sup>1</sup> Der Kanton ist am Aktienkapital der Spital Nidwalden AG beteiligt.
 
-Mit dem Leistungsauftrag können dem Kantonsspital weitere Aufgaben übertragen werden.
-2
+<sup>2</sup> Zum Zeitpunkt der Gründung der Aktiengesellschaft ist er alleiniger Aktionär. Der Regierungsrat kann höchstens 60 Prozent der Aktien der Spital Nidwalden AG auf einen anderen Kanton oder ein Unternehmen, das von einem anderen Kanton mit der Mehrheit beherrscht wird, übertragen.
 
-Art. 4
+<sup>3</sup> Bei der Übertragung der Aktien hat der Regierungsrat folgende Rechte zu sichern:
 
-Unternehmerische Tätigkeit
+- 1. Verbot der freien beziehungsweise Einschränkung der Weiterveräusserung;
+- 2. Ausübung des Rückkaufsrechts;
+- 3. Vertretungsrecht im Verwaltungsrat;
+- 4. Unterstellung des Personals unter die kantonale Pensionskassengesetzgebung[^2]; Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte können davon ausgenommen werden.
 
-Das Kantonsspital ist in seiner unternehmerischen Tätigkeit frei, soweit diese mit den Aufgaben und dem Leistungsauftrag nach diesem
-Gesetz zu vereinbaren ist.
-1
+###### Art. 5 Aktionärsrechte des Kantons
 
-Das Kantonsspital kann namentlich:
-1. in allen Bereichen Dienstleistungen für Dritte erbringen;
-2. mit andern Leistungserbringern zusammenarbeiten und gemeinsame Dienstleistungsbetriebe führen;
-3. sich an Unternehmungen beteiligen.
-4.17 einzelne Aufgaben gemäss Art. 3 und gemäss dem Leistungsauftrag durch andere Leistungserbringer erfüllen lassen.
-2
+<sup>1</sup> Der Regierungsrat übt die Aktionärsrechte des Kantons aus.
 
-II.
+<sup>2</sup> Ein Mitglied des Regierungsrates kann dem Verwaltungsrat angehören. Das Präsidium des Verwaltungsrates und das Mandat als Regierungsrat sind nicht vereinbar.
 
-ORGANISATION
+###### Art. 6 Statuten
 
-A.
+<sup>1</sup> Der Regierungsrat bestimmt in den Statuten den Gesellschaftszweck derart, dass die Spital Nidwalden AG im Rahmen des Leistungsauftrages und der Leistungsvereinbarung des Kantons gemäss Art. 20 und 21 ihre Aufgaben wirksam, zweckmässig und wirtschaftlich sicherstellt und dazu ein Spital der Akutmedizin am Standort Stans betreibt.
 
-Politische Behörden
+<sup>2</sup> Die Statuten sehen vor, dass:
 
-Art. 5
+- 1. die Gesellschaft einen gemeinnützigen Zweck verfolgt;
+- 2. für die Verlegung des Standortes des Spitals ein Beschluss der Generalversammlung erforderlich ist, der mindestens zwei Drittel der Aktienwerte benötigt;
+- 3. Statutenbestimmungen, die für die Fassung bestimmter Beschlüsse grössere Mehrheiten festlegen als die durch das Schweizerische Obligationenrecht[^3] vorgeschriebenen, nur mit dem erhöhten Mehr eingeführt und aufgehoben werden können.
 
-Landrat17
+###### Art. 7 Geschäftsbericht
 
-Der Landrat ist zuständig für:
-1. die Bewilligung der Beiträge gemäss Art. 18;
-2. die Genehmigung des Jahresberichtes und der Jahresrechnung
-sowie die Entlastung der Organe;
-3. den Beschluss über die Höhe des Dotationskapitals.
-Art. 6
+<sup>1</sup> Der Landrat nimmt auf Antrag des Regierungsrates vom Geschäftsbericht Kenntnis.
 
-Regierungsrat
+# 3 Spital Nidwalden Immobilien-Gesellschaft
 
-Der Regierungsrat:
-1. wählt das Präsidium sowie die Mitglieder des Spitalrates und legt
-die Entschädigung fest;
-17
-2. legt den Leistungsauftrag fest;
-3.17 beantragt dem Landrat die Beiträge gemäss Art. 18;
-4.17 …
-5.17 …
-6. stellt dem Landrat Antrag für die Festlegung des Dotationskapitals;
-7. regelt die Gewährung von Unterstützungen aus den Fonds des
-Kantonsspitals2.
+## 3.1 Allgemein
 
-2
+###### Art. 8 Rechtsform und Sitz
 
-Spitalgesetz, SpitG
+<sup>1</sup> Die «Spital Nidwalden Immobilien-Gesellschaft» ist eine selbständige Anstalt des kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit und Sitz in Stans.
 
-714.1
+###### Art. 9 Aufgaben
 
-Gesundheits- und Sozialdirektion17
+<sup>1</sup> Die Spital Nidwalden Immobilien-Gesellschaft stellt der Spital Nidwalden AG die zur Erfüllung deren Gesellschaftszwecks erforderlichen Gebäude und Einrichtungen entgeltlich zur Verfügung.
 
-Art. 7
+<sup>2</sup> Sie ist in ihrer unternehmerischen Tätigkeit frei, soweit diese mit den Aufgaben nach diesem Gesetz zu vereinbaren ist.
 
-Die Gesundheits- und Sozialdirektion:
-1. erarbeitet unter Einbezug des Spitalrates und der Spitaldirektion
-den Leistungsauftrag, die Leistungsvereinbarung und die Beiträge
-gemäss Art. 18;
-2. schliesst mit dem Kantonsspital die Leistungsvereinbarung ab;
-3. stellt das strategische Controlling sicher;
-4. erfüllt alle Aufgaben im Zusammenhang mit den vom Kanton beim
-Kantonsspital bestellten Leistungen, soweit die Gesetzgebung nicht
-ausdrücklich etwas Anderes bestimmt.
-B.
-
-Organe des Kantonsspitals
-
-Art. 8
+###### Art. 10 Dotationskapital
 
-Spitalorgane
+<sup>1</sup> Der Kanton stellt der Spital Nidwalden Immobilien-Gesellschaft das Dotationskapital zur Verfügung.
 
-Die Organe des Kantonsspitals sind:
-1. der Spitalrat;
-2. die Spitaldirektion;
-3. die Revisionsstelle.
-Art. 9
+<sup>2</sup> Der Landrat setzt die Höhe des Dotationskapitals fest; er ist nicht an die verfassungsmässigen Finanzkompetenzen gebunden.
 
-Spitalrat
-1. Zusammensetzung17
+<sup>3</sup> Die Verzinsung des Dotationskapitals wird durch Vereinbarung zwischen der Spital Nidwalden Immobilien-Gesellschaft und dem Regierungsrat geregelt.
 
-Der Spitalrat besteht aus fünf bis neun Mitgliedern mit wirtschaftlicher
-oder fachorientierter Führungserfahrung. Die Amtsdauer muss nicht mit
-jener des Landrates zusammenfallen.
-1
+###### Art. 11 Sicherheiten, Rechnungslegung
 
-Die Spitaldirektion und eine Vertretung der Gesundheits- und Sozialdirektion nehmen in der Regel an den Sitzungen des Spitalrates mit
-beratender Stimme und Antragsrecht teil. Vorbehalten bleiben die Bestimmungen über den Ausstand.
-2
+<sup>1</sup> Die Spital Nidwalden Immobilien-Gesellschaft hat ausreichende Sicherheiten in Form von Rückstellungen und Reserven zu bilden.
 
-Art. 10
-1
+<sup>2</sup> Die Rechnungslegung richtet sich nach allgemein anerkannten Standards.
 
-2. Aufgaben
+###### Art. 12 Haftung
 
-Der Spitalrat ist das strategische Führungsorgan des Kantonsspitals.
+<sup>1</sup> Die Haftung der Spital Nidwalden Immobilien-Gesellschaft richtet sich nach dem Haftungsgesetz[^4].
 
-Er ist zuständig:
-1. den Leistungsauftrag des Regierungsrates umzusetzen und die
-nötigen Weisungen zu erlassen;
-2. die unternehmerischen Tätigkeiten gemäss Art. 4 zu beschliessen;
-3. die Organisation und die Führungsstrukturen in einem Reglement
-festzulegen sowie für den Erlass weiterer Reglemente;
-2
+<sup>2</sup> Die Mitglieder des Verwaltungsrates haften der Spital Nidwalden Immobilien-Gesellschaft für den Schaden, den sie durch vorsätzliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche aus dieser Haftung sind vom Regierungsrat beim Verwaltungsgericht geltend zu machen.
 
-Stand: 1. Januar 2012
+###### Art. 13 Ausschluss der Staatshaftung
 
-3
+<sup>1</sup> Die Spital Nidwalden Immobilien-Gesellschaft haftet für ihre Verbindlichkeiten ausschliesslich mit dem eigenen Vermögen.
 
-714.1
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
+## 3.2 Organisation
 
-Spitalgesetz, SpitG
+###### Art. 14 Organe
 
-die Vizepräsidentin oder den Vizepräsidenten sowie die Sekretärin
-oder den Sekretär des Spitalrates zu wählen;
-die Direktorin oder den Direktor sowie die Chefärztinnen und Chefärzte anzustellen;
-die Leistungsvereinbarung mit dem Kanton abzuschliessen;
-die Reglemente im Rahmen des Personalgesetzes zu erlassen;
-die Zeichnungsberechtigungen zu erteilen;
-die Aufsicht über die mit der Geschäftsführung betrauten Personen
-auszuüben;
-die Aufnahmebedingungen und die Tarife des Kantonsspitals zu
-bestimmen;
-die Finanzplanung und die Grundsätze der Rechnungslegung festzulegen;
-das Budget zu beschliessen;
-den Jahresbericht und die Jahresrechnung zuhanden des Landrates zu verabschieden.17
+<sup>1</sup> Die Organe der Spital Nidwalden Immobilien-Gesellschaft sind:
 
-Der Spitalrat kann die Vorbereitung und die Ausführung seiner Beschlüsse und die Überwachung von Geschäften Ausschüssen oder
-einzelnen Mitgliedern zuweisen. Er sorgt für eine vollständige Berichterstattung an seine Mitglieder.17
-3
+- 1. der Verwaltungsrat;
+- 2. die Geschäftsleitung;
+- 3. die Revisionsstelle.
 
-Art. 11
+###### Art. 15 Verwaltungsrat
 
-Spitaldirektion
-1. Aufgaben
+<sup>1</sup> Der Verwaltungsrat besteht aus fünf Mitgliedern. Die Amtsdauer muss nicht mit jener des Landrates zusammenfallen.
 
-Die Direktorin oder der Direktor ist das operative Führungsorgan des
-Kantonsspitals und vertritt dieses nach aussen.
-1
+<sup>2</sup> Der Regierungsrat wählt das Präsidium und die weiteren Mitglieder des Verwaltungsrates und legt deren Entschädigung fest. Im Übrigen konstituiert sich der Verwaltungsrat selber.
 
-Die Spitaldirektion:
-1. schliesst nach schriftlicher Rücksprache mit der Gesundheits- und
-Sozialdirektion Tarifverträge ab;
-2. ist für alle Geschäfte zuständig, die nicht einer andern Behörde
-oder einem andern Organ zugewiesen sind.17
-2
+<sup>3</sup> Dem Verwaltungsrat obliegt die oberste Unternehmensleitung. Er hat insbesondere folgende Aufgaben:
 
-3
+- 1. Festlegung der Grundsätze der Geschäftspolitik mit den nötigen Weisungen;
+- 2. Wahl der Geschäftsleitung und Aufsicht über ihre Geschäftsführung sowie Bezeichnung der zur Unterschrift berechtigten Personen;
+- 3. Festlegung der Organisation und Führungsstrukturen in einem Geschäftsreglement sowie Erlass weiterer Reglemente;
+- 4. Festlegung der Unternehmensstrategie und die wirtschaftliche Führung des Unternehmens;
+- 5. Ausgestaltung der Rechnungslegung, der Finanzkontrolle und der Finanzplanung;
+- 6. Verabschiedung des Geschäftsberichts und der Jahresrechnung an den Regierungsrat zuhanden des Landrates.
 
-Sie bereitet die Geschäfte zuhanden des Spitalrates vor.
+<sup>4</sup> Der Verwaltungsrat kann die Vorbereitung und die Ausführung seiner Beschlüsse und die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Er sorgt für eine vollständige Berichterstattung an seine Mitglieder.
 
-Art. 12
+###### Art. 16 Geschäftsleitung
 
-…17
+<sup>1</sup> Die Geschäftsleitung besteht aus einer oder mehreren Personen.
 
-Art. 13
+<sup>2</sup> Sie besorgt nach Massgabe des Geschäftsreglements die gesamte Geschäftsführung.
 
-Revisionsstelle
+###### Art. 17 Revisionsstelle
 
-1
+<sup>1</sup> Der Regierungsrat wählt für die Dauer von einem Jahr eine qualifizierte externe Revisionsstelle. Die Wiederwahl ist zulässig.
 
-Revisionsstelle des Kantonsspitals ist die Aufsichtskommission.16
+<sup>2</sup> Aufgaben und Verantwortlichkeiten richten sich sinngemäss nach den Vorschriften des Schweizerischen Obligationenrechts für Revisionsstellen von Aktiengesellschaften.
 
-Diese hat für die Rechnungs- und Geschäftsprüfung ein zugelassenes Revisionsunternehmen beizuziehen.17
-2
+<sup>3</sup> Die Berichterstattung erfolgt an den Verwaltungsrat und den Regierungsrat.
 
-4
+<sup>4</sup> Der Regierungsrat kann der Revisionsstelle zusätzliche Aufträge zur Prüfung der Anstalt erteilen.
 
-Spitalgesetz, SpitG
+###### Art. 18 Personal
 
-III.
+<sup>1</sup> Das Personal steht in einem privatrechtlichen Anstellungsverhältnis.
 
-714.1
+###### Art. 19 Aufsicht
 
-LEISTUNGSAUFTRAG UND BETRIEBSFÜHRUNG
+<sup>1</sup> Die Spital Nidwalden Immobilien-Gesellschaft untersteht der Aufsicht des Regierungsrates.
 
-Art. 14
+<sup>2</sup> Der Landrat übt die Oberaufsicht aus. Er genehmigt den Geschäftsbericht und die Jahresrechnung.
 
-Leistungsauftrag17
+# 4 Leistungsauftrag
 
-Der Regierungsrat legt mit dem Leistungsauftrag fest, welche medizinische Versorgung sicherzustellen ist, welche gemeinwirtschaftlichen
-Leistungen zu erbringen und welche weiteren Aufgaben durch das Kantonsspital zu erfüllen sind.
-1
+###### Art. 20 Leistungsauftrag
 
-Die gemeinwirtschaftlichen Leistungen richten sich nach Art. 49
-Abs. 3 KVG18.
-2
+<sup>1</sup> Der Regierungsrat legt mit dem Leistungsauftrag fest, welche medizinische Versorgung sicherzustellen ist, welche gemeinwirtschaftlichen Leistungen zu erbringen und welche weiteren Aufgaben durch die Spital Nidwalden AG zu erfüllen sind.
 
-Art. 14a
+<sup>2</sup> Leistungsaufträge können erteilt werden, wenn diese durch einen wirtschaftlichen Betrieb und gegebenenfalls mit Beiträgen für die gemeinwirtschaftlichen Leistungen finanziert sind sowie die erforderlichen Fachkräfte verfügbar sind. Die wirtschaftliche Leistungserbringung im Rahmen eines Spitalverbundes ist zu berücksichtigen.
 
-Leistungsvereinbarung17
+<sup>3</sup> Die gemeinwirtschaftlichen Leistungen richten sich nach Art. 49 Abs. 3 KVG[^5].
 
-Die Gesundheits- und Sozialdirektion schliesst mit dem Spitalrat auf
-der Grundlage des Leistungsauftrages jährlich eine Leistungsvereinbarung ab. Darin werden die Aufgaben und Bedingungen des Leistungsauftrages konkretisiert.
-1
+###### Art. 21 Leistungsvereinbarung
 
-Kommt keine Einigung zustande, setzt der Regierungsrat nach Anhörung der Vereinbarungsparteien die Leistungen und die Einzelheiten der
-Leistungserfüllung mit Entscheid fest.
-2
+<sup>1</sup> Die Gesundheits- und Sozialdirektion schliesst mit dem Verwaltungsrat auf der Grundlage des Leistungsauftrages jährlich eine Leistungsvereinbarung ab. Darin werden die Aufgaben und Bedingungen des Leistungsauftrages konkretisiert.
 
-Art. 15
+###### Art. 22 Beiträge
 
-Betriebsführung und Organisation
+<sup>1</sup> Der Landrat bewilligt auf Antrag des Regierungsrates Beiträge zur Abgeltung von gemeinwirtschaftlichen Leistungen.
 
-Das Kantonsspital ist in seiner Betriebsführung und Organisation im
-Rahmen dieses Gesetzes selbstständig.
-1
+<sup>2</sup> Er kann Beiträge für Investitionen, insbesondere zur Erbringung von gemeinwirtschaftlichen Leistungen, bewilligen; er ist nicht an die verfassungsmässigen Finanzkompetenzen gebunden.
 
-Das Kantonsspital ist unter Wahrung einer ständigen Qualitätssicherung nach betriebswirtschaftlichen Grundsätzen zu führen. Dabei ist der
-Wirksamkeit, Zweckmässigkeit und der Wirtschaftlichkeit des Handelns
-Rechnung zu tragen.
-2
+###### Art. 23 Strategisches Controlling
 
-3
+<sup>1</sup> Die Gesundheits- und Sozialdirektion hat die Einhaltung des vereinbarten Leistungsauftrages und der Leistungsvereinbarung zu überwachen und auszuwerten.
 
-Das Kantonsspital führt ein operatives Controlling.17
+<sup>2</sup> Die Unternehmen sind verpflichtet, alle erforderlichen Unterlagen für das strategische Controlling vorzulegen.
 
-Art. 16
+<sup>3</sup> Die Gesundheits- und Sozialdirektion kann Überprüfungen selber vornehmen oder durch Dritte ausführen lassen.
 
-Strategisches Controlling
+<sup>4</sup> Eine Vertretung der Gesundheits- und Sozialdirektion nimmt in der Regel an den Sitzungen der Verwaltungsräte der beiden Unternehmen mit beratender Stimme teil.
 
-Die Gesundheits- und Sozialdirektion hat die Einhaltung des vereinbarten Leistungsauftrages und der Leistungsvereinbarung zu überwachen und auszuwerten.17
-1
+###### Art. 24 Fonds des Kantonsspitals
 
-Sie kann Überprüfungen selber vornehmen oder durch Dritte ausführen lassen.
-2
+<sup>1</sup> Der Regierungsrat regelt in einer Verordnung die Gewährung von Unterstützungen aus dem Patientenfonds des Kantonsspitals[^6].
 
-Das Kantonsspital ist verpflichtet, alle erforderlichen Unterlagen für
-das strategische Controlling vorzulegen.
-3
+# 5 Übergangs- und Schlussbestimmungen
 
-Stand: 1. Januar 2012
+###### Art. 25 Errichtung der Spital Nidwalden Immobilien-Gesellschaft
 
-5
+<sup>1</sup> Die Spital Nidwalden Immobilien-Gesellschaft übernimmt die für den Betrieb des Kantonsspitals benötigten Gebäude und technischen Einrichtungen von der öffentlich-rechtlichen Anstalt «Kantonsspital Nidwalden».
 
-714.1
-IV.
+<sup>2</sup> Auf den Zeitpunkt der Errichtung sind folgende Vorkehren zu treffen: \*
 
-Spitalgesetz, SpitG
+- 1. der Landrat bestimmt das Dotationskapital der Spital Nidwalden Immobilien-Gesellschaft und setzt das Dotationskapital des Kantonsspitals Nidwalden entsprechend herab;
+- 2. der Regierungsrat legt die Eröffnungsbilanz fest;
+- 3. der Regierungsrat wählt den Verwaltungsrat und bezeichnet dessen Präsidentin oder Präsidenten;
+- 4. das Kantonsspital Nidwalden veräussert das Baurecht gemäss öffentlicher Urkunde vom 31. August 2011 (GB-Nr. 7741, Grundbuch Stans), einschliesslich der Nutzniessung an den Einstellplätzen KSN 1–110 an GB-Nr. 7646, Grundbuch Stans, an die Spital Nidwalden Immobilien-Gesellschaft; die Genehmigung dieser Veräusserung durch den Landrat gilt als erteilt;
+- 5. die Verwaltungsräte der beiden Unternehmen schliessen Mietverträge über die Benutzung und den Unterhalt der zur Verfügung gestellten Gebäude und technischen Einrichtungen ab;
+- 6. der Verwaltungsrat ernennt die Geschäftsleitung und erlässt das Organisationsreglement.
 
-FINANZIERUNG
+###### Art. 26 Umwandlung der öffentlich-rechtlichen Anstalt
 
-Art. 17
+<sup>1</sup> Die selbständige, öffentlich-rechtliche Anstalt «Kantonsspital Nidwalden» wird gemäss Art. 99 ff. des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^7] mit Aktiven und Passiven in eine Aktiengesellschaft umgewandelt. Das Dotationskapital wird in voll liberiertes Aktienkapital umgewandelt. Der Regierungsrat trifft die notwendigen Vorkehrungen.
 
-Dotationskapital
+<sup>2</sup> Der Regierungsrat:
 
-Der Kanton stellt dem Kantonsspital das Dotationskapital zu den
-Selbstkosten zur Verfügung.
-1
+- 1. erstellt den Umwandlungsplan mit den dazugehörigen Belegen;
+- 2. beschliesst die Umwandlung gemäss Art. 100 Abs. 3 FusG[^8];
+- 3. wählt die Präsidentin oder den Präsidenten und die übrigen Mitglieder des ersten Verwaltungsrates.
 
-Der Landrat setzt die Höhe fest; er ist nicht an die verfassungsmässigen Finanzkompetenzen gebunden.
-2
+<sup>3</sup> Im Zeitpunkt der Umwandlung werden die Arbeitsverhältnisse in privatrechtliche Arbeitsverhältnisse überführt. Für das im Zeitpunkt der Umwandlung bei der selbständigen, öffentlich-rechtlichen Anstalt «Kantonsspital Nidwalden» angestellte Personal sehen die Statuten folgende Regelung vor: Die bisherigen Bestimmungen betreffend Lohn, Kündigung und Lohnfortzahlung bei Arbeitsverhinderung dürfen während mindestens zweier Jahre nach der Gründung der Aktiengesellschaft nicht zuungunsten der Personen, die am Gründungstag bei der öffentlich-rechtlichen Anstalt angestellt gewesen sind, verändert werden.
 
-Art. 17a
+###### Art. 27 Übergangsregelungen
 
-Eigenkapitalquote17
+<sup>1</sup> Bis zur Umwandlung der öffentlich-rechtlichen Anstalt gemäss Art. 26 gelten die bisherigen Regelungen weiter.
 
-Das Kantonsspital verfügt über eine Eigenkapitalquote, die im Durchschnitt von vier Jahren mindestens ein Drittel der Bilanzsumme beträgt.
-Art. 17b
+<sup>2</sup> Die Spital Nidwalden Immobilien-Gesellschaft stellt bis zur Umwandlung dem «Kantonsspital Nidwalden» die zur Erfüllung seiner Aufgaben erforderlichen Gebäude und Einrichtungen entgeltlich zur Verfügung.
 
-Fremdkapital17
+<sup>3</sup> Die Genehmigung des letzten Jahresberichts und der letzten Jahresrechnung der bisherigen selbständigen Anstalt erfolgt auf Antrag der Aufsichtskommission durch den Landrat.
 
-Das Kantonsspital kann auf dem freien Markt Fremdkapital aufnehmen.
-1
+###### Art. 28 Auflösung der Vorfinanzierung für das Kantonsspital
 
-Der Kanton kann aus seinem Finanzvermögen dem Kantonsspital
-marktüblich zu verzinsendes Fremdkapital zur Verfügung stellen.
-2
+<sup>1</sup> Die in der Bilanz der Staatsrechnung ausgewiesene Vorfinanzierung für das Kantonsspital wird aufgelöst und wie folgt verwendet:
 
-Art. 18
+- 1. der Betrag von 8'728'400 Franken wird der Spital Nidwalden Immobilien-Gesellschaft als Gewinnreserve zur Verfügung gestellt;
+- 2. der Betrag von 13'092'600 Franken wird der finanzpolitischen Reserve 2 der Staatsrechnung zugewiesen.
 
-Beiträge17
+###### Art. 29 Aufhebung bisherigen Rechts
 
-Der Landrat bewilligt dem Kantonsspital Beiträge zur Abgeltung von
-gemeinwirtschaftlichen Leistungen.
-1
+<sup>1</sup> Das Gesetz vom 24. Mai 2000 über das Kantonsspital (Spitalgesetz, SpitG)[^9] wird aufgehoben.
 
-Er kann Beiträge für Investitionen, insbesondere zur Erbringung von
-gemeinwirtschaftlichen Leistungen, bewilligen; er ist nicht an die verfassungsmässigen Finanzkompetenzen gebunden.
-2
+###### Art. 30 Inkrafttreten
 
-Art. 19
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Ertrag
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^10]. Er kann einzelne Bestimmungen vorzeitig in Kraft setzen.
 
-Der Ertrag des Kantonsspitals setzt sich zusammen aus:
-1.17 den Fallpauschalen und den übrigen Betriebserträgen;
-2.17 den Beiträgen gemäss Art. 18;
-3. den Erträgen aus der Privatpraxistätigkeit der berechtigten Ärztinnen und Ärzte;
-4. den Erträgen für Leistungen der medizinisch-technischen Betriebe
-und der gemeinsamen Dienste, die für andere Leistungserbringer
-erbracht werden;
-5. den betriebsfremden Erträgen.
+<sup>3</sup> Art. 25 Abs. 2 tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes[^11] in Kraft.
 
-6
+A 2019, 1815; 2020, 119, 2456
 
-Spitalgesetz, SpitG
+# Änderungstabelle - Nach Beschluss
 
-Art. 20
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.10.2019 | 31.12.2019 | Erlass | Erstfassung | A 2019, 1815; 2020, 119, 2456 |
+| 23.10.2019 | 31.12.2019 | Art. 25 Abs. 2 | eingefügt | A 2019, 1815; 2020, 119, 2456 |
 
-714.1
+# Änderungstabelle - Nach Artikel
 
-Rechnungslegung
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.10.2019 | 31.12.2019 | Erstfassung | A 2019, 1815; 2020, 119, 2456 |
+| Art. 25 Abs. 2 | 23.10.2019 | 31.12.2019 | eingefügt | A 2019, 1815; 2020, 119, 2456 |
 
-Das Kantonsspital führt eine Jahresrechnung und eine Kostenrechnung.
-Es befolgt dabei die Grundsätze ordnungsgemässer Rechnungslegung
-und nimmt Abschreibungen und Wertberichtigungen nach kaufmännischen Grundsätzen vor.
-Art. 21
-
-Budgetabweichungen bei gemeinwirschaftlichen
-Leistungen17
-
-Die Spitaldirektion ermittelt die Faktoren, die zu Budgetabweichungen
-bei den Beiträgen für gemeinwirtschaftliche Leistungen führten. Budgetabweichungen aufgrund von Umständen, die vom Kantonsspital nicht
-beeinflusst werden konnten, sind vom Kanton zu tragen beziehungsweise dem Kanton zu vergüten. Der Regierungsrat entscheidet über die
-Anerkennung solcher Umstände.
-Art. 22
-
-Pflichtreserven, Gewinn- und Verlustverwendung17
-
-Das Kantonsspital weist mindestens zwei Drittel des Betriebsgewinns
-den Pflichtreserven zu, bis diese einen Fünftel des Dotationskapitals,
-mindestens jedoch 10 Millionen Franken erreichen.
-1
-
-2
-
-Die Pflichtreserven dienen der Deckung von Verlusten.
-
-Betriebsverluste, die nicht durch die Pflichtreserven gedeckt werden
-können, sind in der Bilanz des Kantonsspitals auszuweisen und werden
-nicht auf die nächste Rechnung vorgetragen. Solange Betriebsverluste
-ausgewiesen werden, sind künftige Betriebsgewinne vollumfänglich für
-die Reduktion der Betriebsverluste zu verwenden.
-3
-
-Der verbleibende Betriebsgewinn nach Zuweisung in die Pflichtreserven steht unter Vorbehalt von Abs. 3 dem Kantonsspital im Rahmen
-seiner Aufgabenerfüllung zur freien Verfügung.
-4
-
-V.
-
-…17
-
-Art. 23-25
-
-…17
-
-Stand: 1. Januar 2012
-
-7
-
-714.1
-VI.
-
-Spitalgesetz, SpitG
-
-PERSONAL
-
-Art. 26
-
-Arbeitsverhältnis
-
-Das Personal des Kantonsspitals untersteht unter Vorbehalt von abweichenden Bestimmungen dieses Gesetzes dem Personalgesetz3.
-1
-
-Der Spitalrat nimmt die Aufgaben und Befugnisse des Landrates und
-des Regierungsrates gemäss dem Personalgesetz wahr.
-2
-
-Art. 27
-
-Privatärztliche Tätigkeiten
-
-Ärztinnen und Ärzte können berechtigt werden, im Kantonsspital privatärztliche Tätigkeiten auszuüben.17
-1
-
-Der Anstellungsvertrag hat den Umfang der privatärztlichen Tätigkeit
-sowie die Entschädigung an das Kantonsspital für die Inanspruchnahme
-von Personal, Räumlichkeiten, Einrichtungen und Verbrauchsmaterial
-und dergleichen zu regeln.
-2
-
-Art. 28
-
-Berufliche Vorsorge
-
-Das Spitalpersonal untersteht grundsätzlich der kantonalen Pensionskassengesetzgebung4.
-1
-
-Mit den Oberärztinnen und Oberärzten sowie den Assistenzärztinnen
-und Assistenzärzten kann beim erstmaligen Abschluss des Arbeitsvertrages vereinbart werden, dass sie die Mitgliedschaft in einer VerbandsVorsorgeversicherung beibehalten. Das Kantonsspital leistet in diesem
-Fall an die ausgewiesenen Aufwendungen an die Vorsorgeversicherung
-einen Beitrag, dessen Höhe im Maximum die Leistung erreicht, die das
-Kantonsspital für die versicherte Person als Mitglied der kantonalen
-Pensionskasse zu erbringen hätte.
-2
-
-VII.
-
-RECHTSBEZIEHUNGEN, HAFTUNG UND RECHTSSCHUTZ
-
-Art. 29
-
-Rechtsbeziehungen
-
-Die Rechtsbeziehungen zwischen dem Kantonsspital und Dritten
-richten sich nach der Gesundheits-5 und Spitalgesetzgebung.
-1
-
-Kann diesen Erlassen keine Regelung entnommen werden, sind die
-Bestimmungen des Privatrechts anzuwenden.
-2
-
-8
-
-Spitalgesetz, SpitG
-
-714.1
-
-Die Rechtsbeziehungen zwischen den Privatpatientinnen und Patienten und den Ärztinnen und Ärzten richten sich nach dem Privatrecht.
-3
-
-Art. 30
-
-Haftung
-
-Die Haftung des Kantonsspitals richtet sich nach dem Haftungsgesetz6.
-1
-
-Das Kantonsspital haftet für seine Verbindlichkeiten ausschliesslich
-mit dem eigenen Vermögen.
-2
-
-Die Mitglieder des Spitalrates haften dem Kantonsspital für den
-Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer
-Pflichten verursachen. Ansprüche aus dieser Haftung sind vom Regierungsrat beim Verwaltungsgericht geltend zu machen.
-3
-
-Art. 31
-
-Rechtsschutz
-
-Verfügungen der Spitaldirektion können binnen 20 Tagen nach erfolgter Zustellung beim Spitalrat angefochten werden.
-1
-
-Verfügungen und Entscheide des Spitalrates oder des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht angefochten werden.17
-2
-
-Das Verfahren richtet sich nach der Verwaltungsrechtspflegegesetzgebung7.
-3
-
-VIII.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 32
-
-Errichtung des Kantonsspitals
-
-Mit seiner Errichtung führt das Kantonsspital den Betrieb der bisherigen unselbstständigen Anstalt „Kantonsspital Nidwalden“ weiter.
-1
-
-Das Kantonsspital übernimmt die Rechte und Pflichten der bisherigen
-unselbstständigen Anstalt. Es führt insbesondere die bestehenden Arbeitsverhältnisse weiter.
-2
-
-Auf den Zeitpunkt der Errichtung sind folgende Vorkehren zu treffen:
-1. der Landrat bestimmt das Dotationskapital;
-2. der Landrat legt den Leistungsauftrag fest und bewilligt den leistungsbezogenen Gesamtbeitrag für das erste Betriebsjahr;
-3. der Regierungsrat legt die Eröffnungsbilanz fest;
-3
-
-Stand: 1. Januar 2012
-
-9
-
-714.1
-4.
-5.
-
-6.
-
-Spitalgesetz, SpitG
-
-der Regierungsrat wählt den Spitalrat und bezeichnet dessen Präsidentin oder Präsidenten;
-der Regierungsrat schliesst mit dem Spitalrat Mietverträge über die
-Benutzung und den Unterhalt der zur Verfügung gestellten Gebäude und technischen Einrichtungen ab;
-der Spitalrat ernennt die Spitaldirektion und erlässt das Organisationsreglement.
-
-Die Genehmigung der letzten Jahresrechnung und des Rechenschaftsberichts der bisherigen unselbstständigen Anstalt erfolgt mit der
-ordentlichen Genehmigung der Jahresrechnung und des Rechenschaftsberichts des Regierungsrates für die allgemeine Verwaltung.
-4
-
-Art. 32a
-
-Übergangsbestimmungen zur Änderung
-vom 19. Oktober 2011
-1. Betriebseinrichtungen17
-
-Die für den Betrieb des Kantonsspitals benötigten Gebäude und Einrichtungen des Kantons auf Parzelle 357, Gemeinde Stans, werden auf
-den 1. Januar 2012 ins Eigentum des Kantonsspitals übertragen. Für
-die Beanspruchung von Grundstücken des Kantons sind Baurechtsverträge abzuschliessen.
-1
-
-Die Verträge zur Übertragung des Eigentums an Gebäuden und Einrichtungen sowie zur Errichtung der Baurechte werden durch den Regierungsrat unter dem Vorbehalt der Genehmigung durch den Landrat
-mit dem Spitalrat abgeschlossen. Kommt bis Ende 2011 keine Einigung
-zustande, legt der Landrat auf Antrag des Regierungsrates die Bedingungen der Übertragung fest.
-2
-
-Die vom Landrat am 16. Dezember 2009 beschlossenen Investitionen für die Realisierung der baulichen Optimierungs- und Ergänzungsmassnahmen, die Sanierung des Personalhauses 2 sowie die Beschaffung eines Magnetresonanztomographen werden durch den Kanton
-fertig erstellt.
-3
-
-Art. 32b
-
-2. Wahl des neuen Spitalrates17
-
-Auf den Zeitpunkt des Inkrafttretens wird der Spitalrat gemäss Art. 9
-Abs. 1 durch den Regierungsrat auf den Rest der Amtsdauer neu gewählt.
-
-10
-
-Spitalgesetz, SpitG
-
-Art. 32c
-
-714.1
-
-3. Reservefonds17
-
-Auf den Zeitpunkt des Inkrafttretens wird der Reservefonds in die
-Pflichtreserven überführt.
-Art. 33
-
-Änderung des Landsteuerfussgesetzes
-
-Das Gesetz vom 1. Oktober 1967 über die Festsetzung des Landsteuerfusses8 wird wie folgt geändert: ...
-Art. 34
-
-Änderung des Behördengesetzes
-
-Das Gesetz vom 25. April 1971 über die kantonalen und kommunalen
-Behörden (Behördengesetz)9 wird wie folgt geändert: ...
-Art. 35
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1. das Gesetz vom 30. April 1995 über das Kantonsspital (Spitalgesetz)10;
-2. die Paragrafen 1-45, 47, 49-57, 65, 67 und 86-90 der Vollziehungsverordnung vom 27. März 1981 zum Gesetz über das Kantonsspital (Spitalverordnung)11.
-Art. 36
-
-Inkrafttreten
-
-Dieses Gesetz untersteht dem fakultativen Referendum; es ist im
-Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-1
-
-2
-
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens12.
-
-Art. 32 Abs. 3 tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes13 in Kraft14.
-___________________
-3
-
-1
-
-A 2000, 897, 1250
-NG 714.13
-3
-NG 165.1
-4
-NG 165.2
-5
-NG 711
-6
-NG 161.2
-7
-NG 265
-8
-NG 521.2
-9
-NG 161.1
-10
-A 1993, 587
-11
-NG 714.11; A 1981, 394, 730
-12
-Datum des Inkrafttretens: 1. Januar 2001
-2
-
-Stand: 1. Januar 2012
-
-11
-
-714.1
-13
-
-Spitalgesetz, SpitG
-
-NG 132.2
-Datum des Inkrafttretens: 3. August 2000
-15
-Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1377, A 2004, 56;
-in Kraft seit 1. Januar 2004
-16
-Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1461, A 2004, 56;
-in Kraft seit 1. Juli 2004
-17
-Fassung gemäss Landratsbeschluss vom 19. Oktober 2011, A 2011, 1357; A 2012, 100;
-in Kraft seit 31. Dezember 2011
-18
-SR 832.10
-14
-
-12
+[^1]: SR 220
+[^2]: NG 165.2
+[^3]: SR 220
+[^4]: NG 161.2
+[^5]: SR 832.10
+[^6]: NG 714.13
+[^7]: SR 221.301
+[^8]: SR 221.301
+[^9]: A 2000, 897, 1250
+[^10]: In Kraft seit 1. Januar 2021 beziehungsweise 31. Dezember 2019 (Art. 25 Abs. 2)
+[^11]: NG 132.2
