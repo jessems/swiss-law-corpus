@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "942.010"
 title: "Verordnung über die Bekanntgabe von Preisen"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/942.010/versions/1436/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/942.010/versions/1866/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1233"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Bekanntgabe von Preisen \*
 
-vom 15.06.1981 (Stand 01.12.2014)
+vom 15.06.1981 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>2</sup> Auf Antrag eines Bezirkes kann das Departement diese Aufgaben an die Kantonspolizei delegieren.
 
-<sup>3</sup> Die Überwachung der vorschriftsgemässen Bekanntgabe von Grundpreisen messbarer Waren obliegt dem kantonalen Eichamt.
+<sup>3</sup> Die Überwachung der vorschriftsgemässen Bekanntgabe von Grundpreisen messbarer Waren obliegt der für das Eichwesen zuständigen kantonalen Stelle. \*
 
 ###### Art. 3 \* Auskunftspflicht
 
@@ -60,6 +60,7 @@ cGS -
 | 23.10.2006 | 23.10.2006 | Art. 4 | aufgehoben | - |
 | 23.10.2006 | 23.10.2006 | Art. 5 | aufgehoben | - |
 | 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 19.10.2020 | 01.01.2021 | Art. 2 Abs. 3 | geändert | 2020-41 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -71,6 +72,7 @@ cGS -
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 1 | 23.10.2006 | 23.10.2006 | geändert | - |
 | Art. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 2 Abs. 3 | 19.10.2020 | 01.01.2021 | geändert | 2020-41 |
 | Art. 3 | 23.10.2006 | 23.10.2006 | geändert | - |
 | Art. 4 | 23.10.2006 | 23.10.2006 | aufgehoben | - |
 | Art. 5 | 23.10.2006 | 23.10.2006 | aufgehoben | - |
