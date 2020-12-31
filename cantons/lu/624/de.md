@@ -3,884 +3,274 @@ jurisdiction: "LU"
 number: "624"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/184764/de"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/624/versions/3670/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9792"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 624
-Verordnung
-über die Quellensteuer
+624
+
+Verordnung<br>über die Quellensteuer
+
 (QStV)
-vom 8. November 1994 (Stand 1. Januar 2015)
+
+vom 30.06.2020 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 103 Absatz 1, 108 Absatz 3, 114 Absatz 4, 121 Absatz 1, 122 Absatz
-2, 123 und 137 Absatz 2 des Steuergesetzes (StG) vom 22. November 19991,
-auf Antrag des Finanzdepartementes, *
+
+gestützt auf die §§ 114 Absatz 4, 121 Absatz 1, 123 und 137 Absatz 2 des Steuergesetzes (StG) vom 22. November 1999[^1],
+
+auf Antrag des Finanzdepartementes,
+
 beschliesst:
 
-1 Natürliche Personen mit steuerrechtlichem
-Wohnsitz oder Aufenthalt im Kanton Luzern
-§ 1*
-
-Tarifarten
-Für den Steuerabzug an der Quelle werden die folgenden Tarifcodes den nachstehend
-aufgeführten Arbeitnehmerinnen und Arbeitnehmern zugewiesen: *
-a.
-Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden
-und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen
-Personen im gleichen Haushalt zusammenleben,
-b.
-Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei
-welchen nur ein Ehegatte erwerbstätig ist,
-c.
-Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei
-welchen beide Ehegatten erwerbstätig sind,
-d.
-Tarifcode D:
-1.
-Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte,
-1
-
-1
-
-*
-
-SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
-
-G 1994 374
-
-2
-
-Nr. 624
-2.
-
-Personen, die von Versicherungen Ersatzeinkünfte nach § 3 beziehen, für
-diese Einkünfte,
-e.
-Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren nach den
-§§ 22a–22e besteuert werden,
-f.
-Tarifcode F: Grenzgängerinnen und Grenzgängern nach der Vereinbarung vom
-3. Oktober 19742 zwischen der Schweiz und Italien über die Besteuerung der
-Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen Grenzgemeinde leben und deren Ehemann oder
-Ehefrau ausserhalb der Schweiz erwerbstätig ist,
-g.
-Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden
-und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache
-bestreiten,
-h.
-Tarifcode L: Grenzgängerinnen und Grenzgängern nach dem Abkommen vom
-11. August 19713 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete
-der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen,
-i.
-Tarifcode M: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
-Voraussetzungen für den Tarifcode B erfüllen,
-j.
-Tarifcode N: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
-Voraussetzungen für den Tarifcode C erfüllen,
-k.
-Tarifcode O: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
-Voraussetzungen für den Tarifcode D erfüllen,
-l.
-Tarifcode P: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
-Voraussetzungen für den Tarifcode H erfüllen.
-2
-Die Steuerabzüge gemäss Absatz 1a–c sowie g werden je nach den Verhältnissen entweder mit der Kirchensteuer oder ohne die Kirchensteuer vorgenommen. *
-3
-
-Für die Steuerabzüge gemäss Absatz 1 sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung massgebend.
-
-§ 2*
-
-Tarifberechnung
-Die Dienststelle Steuern des Kantons berechnet innerhalb der Tarifcodes die einzelnen
-Tarife entsprechend den für die Einkommenssteuer anwendbaren Abzügen und Tarifen.
-Für die Satzbestimmung werden die regelmässig fliessenden Einkünfte auf ein Jahr umgerechnet.
-1
-
-2
-3
-
-SR 0.642.045.43
-SR 0.672.913.62
-
-Nr. 624
-
-3
-
-§ 3
-
-Ersatzeinkünfte
-Als Ersatzeinkünfte im Sinn von § 102 Absatz 2b StG gelten insbesondere Taggelder,
-Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung sowie beruflicher Vorsorge. *
-1
-
-2
+# 1 Allgemeine Bestimmungen
 
-Taggelder und übrige Ersatzeinkünfte, die der Arbeitgeber ausbezahlt, werden zusammen mit allfälligen Arbeitseinkünften nach dem entsprechenden Tarif gemäss § 1 Absatz
-1 besteuert.
-3
+###### § 1 Anwendbare Quellensteuertarife
 
-Kapitalleistungen werden gemäss § 58 StG besteuert. *
+<sup>1</sup> Die folgenden Tarifcodes werden bei den folgenden Personen und Einkünften für den Quellensteuerabzug angewendet:
 
-§ 4*
+- a. Tarifcode A: bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben,
+- b. Tarifcode B: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei welchen nur der Ehemann oder die Ehefrau erwerbstätig ist,
+- c. Tarifcode C: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei welchen beide Eheleute erwerbstätig sind,
+- d. Tarifcode D: bei Personen, die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^2] erhalten,
+- e. Tarifcode E: bei Personen, die im vereinfachten Abrechnungsverfahren nach den §§ 25–28 besteuert werden,
+- f. Tarifcode F: bei Grenzgängerinnen und Grenzgängern nach der Vereinbarung zwischen der Schweiz und Italien über die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden vom 3. Oktober 1974[^3], welche in einer italienischen Grenzgemeinde leben und deren Ehemann oder Ehefrau ausserhalb der Schweiz erwerbstätig ist,
+- g. Tarifcode G: bei Ersatzeinkünften nach § 3, die nicht über die Arbeitgeberinnen und Arbeitgeber an die quellensteuerpflichtigen Personen ausbezahlt werden,
+- h. Tarifcode H: bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten,
+- i. Tarifcode L: bei Grenzgängerinnen und Grenzgängern nach dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D) vom 11. August 1971[^4], welche die Voraussetzungen für den Tarifcode A erfüllen,
+- j. Tarifcode M: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen,
+- k. Tarifcode N: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen,
+- l. Tarifcode P: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen,
+- m. Tarifcode Q: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode G erfüllen.
 
-Nebenerwerb
-Als Nebenerwerb im Sinn von § 1 Absatz 1d gelten sämtliche Erwerbstätigkeiten, welche eine quellensteuerpflichtige Person neben ihrer Haupterwerbstätigkeit ausübt. Als
-Haupterwerb gilt die Tätigkeit, bei welcher das grösste Bruttoeinkommen erzielt wird.
-1
+<sup>2</sup> Die Steuerabzüge gemäss Absatz 1a–c sowie h werden je nach den Verhältnissen entweder mit der Kirchensteuer oder ohne die Kirchensteuer vorgenommen.
 
-§ 4a *
+###### § 2 Fälligkeit und Berechnung der Quellensteuer
 
-Deutsche Grenzgängerinnen und Grenzgänger
-Die Quellensteuer für deutsche Grenzgängerinnen und Grenzgänger beträgt für die Tarifcodes L, M, N, O und P je 4,5 Prozent der steuerbaren Bruttoeinkünfte. Darin ist ein
-Bundessteueranteil von 0,5 Prozent, aber kein Kirchensteueranteil enthalten.
-1
+<sup>1</sup> Der Quellensteuerabzug ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig. Die Schuldnerinnen und Schuldner der steuerbaren Leistung müssen die Quellensteuer ungeachtet allfälliger Einwände (§ 118 StG) oder Lohnpfändungen abziehen.
 
-§ 5
+<sup>2</sup> Die Dienststelle Steuern des Kantons berechnet die einzelnen Tarife innerhalb der Tarifcodes entsprechend den für die Einkommenssteuer anwendbaren Abzügen und Tarifen.
 
-Nachträgliche ordentliche Veranlagung
-Betragen die an der Quelle besteuerten Bruttoeinkünfte einer steuerpflichtigen Person
-mehr als 120 000 Franken im Kalenderjahr, wird eine nachträgliche ordentliche Veranlagung für das gesamte Einkommen und Vermögen gemäss § 122 Absatz 2 StG durchgeführt. *
-1
+<sup>3</sup> Für die Berechnung der Quellensteuer gilt § 54 Absatz 4 StG sinngemäss.
 
-2
+###### § 3 Ersatzeinkünfte
 
-Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, sind die an der Quelle besteuerten, auf zwölf Monate umgerechneten Bruttoeinkünfte massgebend.
-3
+<sup>1</sup> Der Quellensteuer unterworfen sind alle Ersatzeinkünfte aus Arbeitsverhältnissen sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen.
 
-Auf die Erhebung der Quellensteuer nach Absatz 1 kann verzichtet werden, wenn der
-Schuldner der steuerbaren Leistung oder die quellensteuerpflichtige Person hinreichend
-Sicherheit leistet. *
+<sup>2</sup> Taggelder und übrige Ersatzeinkünfte, die Arbeitgeberinnen und Arbeitgeber ausbezahlen, werden zusammen mit allfälligen Arbeitseinkünften nach dem entsprechenden Tarif gemäss § 1 Absatz 1 besteuert.
 
-§ 6
+<sup>3</sup> Kapitalleistungen werden gemäss § 58 StG besteuert.
 
-Wechsel von der Quellenbesteuerung zur ordentlichen Veranlagung
-Erhält eine bisher an der Quelle besteuerte Person die Niederlassungsbewilligung oder
-heiratet sie eine Person mit Schweizer Bürgerrecht oder Niederlassungsbewilligung, unterliegt sie ab Beginn des folgenden Monats der ordentlichen Veranlagung.
-1
+###### § 4 Deutsche Grenzgängerinnen und Grenzgänger
 
-2
+<sup>1</sup> Die Quellensteuer für deutsche Grenzgängerinnen und Grenzgänger beträgt für die Tarifcodes L, M, N, P und Q je 4,5 Prozent der steuerbaren Bruttoeinkünfte. Darin ist ein Bundessteueranteil von 0,5 Prozent, aber kein Kirchensteueranteil enthalten.
 
-Absatz 1 gilt sinngemäss für Personen, die eine Partnerschaft mit einer Person mit
-Schweizer Bürgerrecht oder Niederlassungsbewilligung eintragen lassen. *
+###### § 5 Ordentliche Veranlagung bei Vergütungen aus dem Ausland
 
-4
+<sup>1</sup> Erhält eine steuerpflichtige Person die Vergütungen von nicht in der Schweiz ansässigen Schuldnerinnen oder Schuldnern der steuerbaren Leistung, wird sie im ordentlichen Verfahren veranlagt.
 
-Nr. 624
+<sup>2</sup> Sie wird jedoch in der Schweiz an der Quelle besteuert, wenn
 
-§ 7*
+- a. die Vergütung der Leistung von einer in der Schweiz gelegenen Betriebsstätte oder festen Einrichtung der Arbeitgeberin oder des Arbeitgebers getragen wird,
+- b. eine Arbeitnehmerentsendung unter verbundenen Gesellschaften vorliegt und die Gesellschaft mit Sitz in der Schweiz als faktische Arbeitgeberin zu qualifizieren ist oder
+- c. eine ausländische Personalverleihung im Widerspruch zu Artikel 12 Absatz 2 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989[^5] Personal an einen Einsatzbetrieb in der Schweiz verleiht und die Vergütung der Leistung von diesem Einsatzbetrieb getragen wird.
 
-Wechsel von der ordentlichen Veranlagung zur Quellenbesteuerung
-Bei tatsächlicher oder rechtlicher Trennung oder Scheidung von einem Ehegatten, der
-das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen Personen, welche die Niederlassungsbewilligung nicht besitzen, ab Beginn des folgenden
-Monats wieder dem Steuerabzug an der Quelle.
-1
+###### § 6 Meldepflichten
 
-2
+<sup>1</sup> Die Arbeitgeberinnen und Arbeitgeber müssen die Beschäftigung von Personen, die nach den §§ 101, 106 oder 107 StG quellensteuerpflichtig sind, der zuständigen Steuerbehörde innert acht Tagen ab Stellenantritt auf dem dafür vorgesehenen Formular melden. Übermitteln Arbeitgeberinnen und Arbeitgeber die Quellensteuerabrechnung elektronisch, können sie Neuanstellungen mittels monatlicher Abrechnung melden.
 
-Absatz 1 gilt sinngemäss für Personen, die in tatsächlich oder rechtlich getrennter oder
-aufgelöster Partnerschaft leben. *
+<sup>2</sup> Die Arbeitnehmerinnen und Arbeitnehmer müssen den Arbeitgeberinnen und Arbeitgebern Änderungen von Sachverhalten melden, die für die Erhebung der Quellensteuer massgebend sind. Die Arbeitgeberinnen und Arbeitgeber melden die Änderungen innerhalb der Fristen nach Absatz 1 der zuständigen Steuerbehörde.
 
-§ 8
+<sup>3</sup> Verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Eheleute, die beide hauptberuflich in der Schweiz erwerbstätig sind, sind verpflichtet, ihren Arbeitgeberinnen und Arbeitgebern Kenntnis von der Erwerbstätigkeit ihres Ehegatten zu geben. Dies gilt sinngemäss auch für Personen, die in rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft leben.
 
-Vergütungen aus dem Ausland
-Erhält eine steuerpflichtige Person Vergütungen von einem Leistungsschuldner im Ausland und werden diese nicht von einer Betriebsstätte oder festen Einrichtung in der
-Schweiz getragen, wird sie dafür im ordentlichen Verfahren veranlagt.
-1
+<sup>4</sup> Das Amt für Migration hat der Dienststelle Steuern des Kantons neu zugezogene erwerbstätige ausländische Personen zu melden.
 
-2 Natürliche und juristische Personen ohne
-steuerrechtlichen Wohnsitz oder Aufenthalt in der
-Schweiz
-§ 9
+<sup>5</sup> Die Gemeinden haben der Dienststelle Steuern des Kantons An- und Abmeldungen sowie Zivilstandsänderungen erwerbstätiger ausländischer Personen ohne Niederlassungsbewilligung zu melden.
 
-Künstler, Sportler und Referenten
-Anstelle der tatsächlichen Gewinnungskosten kann ein Pauschalabzug von 20 Prozent
-der Bruttoeinkünfte geltend gemacht werden. Der Nachweis höherer Kosten bleibt vorbehalten.
-1
+###### § 7 Veranlagungsbehörde
 
-2
+<sup>1</sup> Die Durchführung der Quellenbesteuerung obliegt unter Vorbehalt der Absätze 2 und 3 der Dienststelle Steuern des Kantons in Zusammenarbeit mit den Schuldnerinnen und Schuldnern der steuerbaren Leistung.
 
-Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte insgesamt weniger als
-300 Franken betragen.
+<sup>2</sup> Die Veranlagung der Quellensteuer gemäss § 110 StG obliegt der ordentlichen Veranlagungsbehörde.
 
-§ 10
+<sup>3</sup> Die Veranlagungen gemäss den §§ 105, 105a, 112 und 112a StG werden von den ordentlichen Veranlagungsbehörden vorgenommen.
 
-Organe juristischer Personen
-Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte im Kalenderjahr weniger als 300 Franken betragen.
-1
+###### § 8 Steuerbezug
 
-§ 11
+<sup>1</sup> Die Dienststelle Steuern des Kantons bezieht die von ihr gemäss § 7 Absatz 1 veranlagten Steuern.
 
-Hypothekargläubiger
-Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte im Kalenderjahr weniger als 300 Franken betragen.
-1
+<sup>2</sup> Die Bezugsbehörde gemäss § 189 StG bezieht die Quellensteuer gemäss § 110 StG.
 
-§ 12
+###### § 9 Erlass
 
-Periodische Vorsorgeleistungen
-Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen Vorsorgeleistungen gemäss § 111 Absatz 1 StG, die nicht in Form von Kapitalzahlungen ausgerichtet werden, der Quellensteuer. *
-1
+<sup>1</sup> Die Dienststelle Steuern des Kantons kann Schuldnerinnen und Schuldnern der steuerbaren Leistung, die den Steuerabzug gutgläubig nicht oder nicht richtig vorgenommen haben, die Nachzahlung der Steuer ganz oder teilweise erlassen, wenn deren Überwälzung auf die Steuerpflichtigen nicht mehr möglich ist.
 
-Nr. 624
+###### § 10 Bezugsprovision
 
-5
+<sup>1</sup> Die Schuldnerinnen und Schuldner der steuerbaren Leistung erhalten für ihre Mitwirkung eine Bezugsprovision von 1 Prozent des abgelieferten Steuerbetrags. Übermitteln sie die Quellensteuerabrechnung mit dem elektronischen Lohnmeldewesen (ELM), beträgt die Bezugsprovision 2 Prozent des abgelieferten Steuerbetrags. Bei Ablieferung von Quellensteuern auf Kapitalleistungen beträgt die Bezugsprovision ungeachtet der Art der Übermittlung der Quellensteuerabrechnung 1 Prozent des abgelieferten Steuerbetrags, jedoch höchstens 50 Franken pro Kapitalleistung für die Quellensteuer von Bund, Kanton und Gemeinde.
 
-2
+<sup>2</sup> Verletzen Schuldnerinnen oder Schuldner der steuerbaren Leistung ihre Verfahrenspflichten, kann die Dienststelle Steuern des Kantons die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung von der Dienststelle Steuern des Kantons eine Schätzung vorgenommen werden, entfällt die Bezugsprovision.
 
-Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte im Kalenderjahr weniger als 1000 Franken betragen.
-3
+###### § 11 Rückerstattung
 
-Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern Vertragsstaat
-zusteht, hat sich der Schuldner der steuerbaren Leistung den ausländischen Wohnsitz der
-steuerpflichtigen Person schriftlich bestätigen zu lassen und diesen periodisch zu überprüfen.
+<sup>1</sup> Haben Schuldnerinnen oder Schuldner der steuerbaren Leistung einen zu hohen Quellensteuerabzug vorgenommen und hierüber bereits mit der zuständigen Steuerbehörde abgerechnet, kann diese den Differenzbetrag direkt der steuerpflichtigen Person zurückerstatten. § 118 Absatz 1 StG gilt sinngemäss.
 
-§ 13
+<sup>2</sup> Die Rückerstattung der Kirchensteuer bei Familien, deren Mitglieder verschiedenen Konfessionen angehören, richtet sich nach § 240 Absatz 2 StG. Bei Austritten aus der Religionsgemeinschaft richtet sie sich nach § 240 Absatz 3 StG.
 
-Kapitalleistungen aus Vorsorge
-Kapitalleistungen aus Vorsorge gemäss § 111 Absatz 1 StG unterliegen ungeachtet der
-staatsvertraglichen Regelung der Quellensteuer. *
-1
+###### § 12 Abrechnung
 
-2
+<sup>1</sup> Die Dienststelle Steuern des Kantons erstellt auf das Ende jedes Kalenderjahres eine Abrechnung über die Quellensteuererträge und setzt die Höhe des Anteils jedes anspruchsberechtigten Gemeinwesens gemäss den folgenden Richtlinien fest:
 
-Die Steuer wird nicht erhoben, wenn die Kapitalleistung weniger als 5000 Franken beträgt.
-3
+- a. Für die Ausscheidung der Gemeindesteueranteile ist die jeweilige Wohnsitzdauer der Arbeitnehmenden massgebend.
+- b. Vom Rohertrag werden vorab die Verwaltungskosten in Abzug gebracht.
+- c. Vom Reinertrag wird vorerst der auf die volle Personalsteuer entfallende Betrag ausgesondert und nach den Vorschriften der §§ 230 ff. StG verteilt.
+- d. Der Fehlbetrag derjenigen Gemeinden, deren Gesamtsteuerfuss für Staatssteuer, Einwohner- und Kirchgemeindesteuer über dem für die Tarife berechneten Durchschnitt liegt, wird aus dem Überschuss derjenigen Gemeinden gedeckt, deren Gesamtsteuerfuss unter der mittleren Belastung durch Staatssteuer, Einwohner- und Kirchgemeindesteuer liegt. Die Deckung des Fehlbetrags erfolgt im gleichen Verhältnis, wie die Gemeinden am Überschuss beteiligt sind.
+- e. Im Übrigen werden die Anteile der einzelnen Gemeinwesen untereinander im Verhältnis der beschlossenen Steuereinheiten festgelegt.
 
-Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn die steuerpflichtige Person
-a.
-innerhalb von drei Jahren seit deren Fälligkeit bei der Veranlagungsbehörde einen
-entsprechenden Antrag stellt und
-b.
-dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat.
+<sup>2</sup> Die Dienststelle Steuern des Kantons leistet quartalsweise provisorische Akontozahlungen an die anspruchsberechtigten Gemeinwesen.
 
-3 Gemeinsame Bestimmungen
-§ 14
+# 2 Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton Luzern
 
-Meldepflichten
-Verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, die beide
-hauptberuflich in der Schweiz erwerbstätig sind, sind verpflichtet, ihren Arbeitgebern
-Kenntnis von der Erwerbstätigkeit ihres Ehegatten zu geben. Dies gilt sinngemäss auch
-für Personen, die in rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft
-leben. *
-1
+###### § 13 Obligatorische nachträgliche ordentliche Veranlagung
 
-Das Amt für Migration hat der Dienststelle Steuern4 neu zugezogene erwerbstätige ausländische Personen zu melden. *
-2
+<sup>1</sup> Eine Person wird nach § 105 Absatz 1a StG nachträglich ordentlich veranlagt, wenn ihr Bruttoeinkommen aus unselbständiger Erwerbstätigkeit in einem Steuerjahr mindestens 120 000 Franken beträgt.
 
-3
+<sup>2</sup> Als Bruttoeinkommen aus unselbständiger Erwerbstätigkeit gelten die Einkünfte nach § 102 Absatz 2a und b StG.
 
-Die Gemeinden haben der Steuerverwaltung An- und Abmeldung sowie Zivilstandsänderungen erwerbstätiger ausländischer Personen ohne Niederlassungsbewilligung zu
-melden. *
+<sup>3</sup> Zweiverdienerehepaare werden nachträglich ordentlich veranlagt, wenn das Bruttoeinkommen von Ehemann oder Ehefrau in einem Steuerjahr mindestens 120 000 Franken beträgt.
 
-4
+<sup>4</sup> Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpflicht beibehalten, und zwar unabhängig davon, ob das Bruttoeinkommen vorübergehend oder dauernd unter den Mindestbetrag von 120 000 Franken fällt, Eheleute sich scheiden lassen oder sich tatsächlich oder rechtlich trennen.
 
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
-2007 (G 2007 33), wurden in den §§ 14–22 die Bezeichnungen «kantonale Steuerverwaltung» bzw.
-«Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
+<sup>5</sup> Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, sind für die Berechnung des Mindestbetrages die an der Quelle besteuerten, auf zwölf Monate umgerechneten Bruttoeinkünfte massgebend.
 
-6
+<sup>6</sup> Auf die Erhebung der Quellensteuer nach Absatz 1 kann verzichtet werden, wenn die Schuldnerin oder der Schuldner der steuerbaren Leistung oder die quellensteuerpflichtige Person hinreichend Sicherheit leistet.
 
-Nr. 624
+###### § 14 Nachträgliche ordentliche Veranlagung auf Antrag
 
-4
+<sup>1</sup> Die quellensteuerpflichtige Person kann bei der zuständigen Steuerbehörde bis zum 31. März des auf das Steuerjahr folgenden Jahres schriftlich einen Antrag um Durchführung einer nachträglichen ordentlichen Veranlagung einreichen. Ein gestellter Antrag kann nicht zurückgezogen werden.
 
-Arbeitgeberinnen und Arbeitgeber müssen die Beschäftigung von Personen, die nach
-den §§ 101, 106 und 107 StG quellensteuerpflichtig sind, der zuständigen Steuerbehörde
-innert acht Tagen ab Stellenantritt auf dem dafür vorgesehenen Formular melden. Erfolgt die Übermittlung der Quellensteuerabrechnung mittels elektronischem Lohnmeldewesen ELM/QSt, kann die Meldung mit der monatlichen Abrechnung vorgenommen
-werden. *
+<sup>2</sup> Geschiedene sowie tatsächlich oder rechtlich getrennte Eheleute, die nach § 105a StG auf Antrag nachträglich ordentlich veranlagt wurden, werden bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
 
-§ 15
+###### § 15 Regelung von Härtefällen
 
-Veranlagungsbehörde
-Die Durchführung der Quellenbesteuerung obliegt unter Vorbehalt von Absatz 2 der
-Dienststelle Steuern des Kantons in Zusammenarbeit mit dem Schuldner der steuerbaren
-Leistung.
-1
+<sup>1</sup> Auf Gesuch von quellensteuerpflichtigen Personen, die Unterhaltsbeiträge nach § 40 Absatz 1c StG leisten und bei denen der Tarifcode A, B, C oder H angewendet wird, kann die Steuerbehörde zur Milderung von Härtefällen bei der Berechnung der Quellensteuer Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen.
 
-2
+<sup>2</sup> Wurden Unterhaltsbeiträge bei der Anwendung eines dieser Tarifcodes berücksichtigt, wird die nachträgliche ordentliche Veranlagung nur auf Antrag der quellensteuerpflichtigen Personen durchgeführt. Wird die nachträgliche ordentliche Veranlagung beantragt, wird diese bis zum Ende der Quellensteuerpflicht durchgeführt.
 
-Die Veranlagung der Quellensteuer gemäss § 110 StG obliegt der ordentlichen Veranlagungsbehörde. *
-3
+###### § 16 Wechsel von der Quellenbesteuerung zur ordentlichen Besteuerung
 
-Die Veranlagung gemäss § 122 Absatz 1 StG wird von der Dienststelle Steuern des
-Kantons vorgenommen. *
+<sup>1</sup> Eine bisher an der Quelle besteuerte Person wird für die ganze Steuerperiode im ordentlichen Verfahren veranlagt, wenn sie
 
-§ 16
+- a. die Niederlassungsbewilligung erhält,
+- b. eine Person mit Schweizer Bürgerrecht oder mit Niederlassungsbewilligung heiratet.
 
-Steuerbezug
-Die Dienststelle Steuern des Kantons bezieht die von ihr gemäss § 15 Absätze 1 und 3
-veranlagten Steuern.
-1
+<sup>2</sup> Die Quellensteuer ist ab dem Folgemonat nach der Erteilung der Niederlassungsbewilligung oder der Heirat nicht mehr geschuldet. Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
 
-2
+<sup>3</sup> Die Absätze 1 und 2 gelten sinngemäss für Personen, die eine Partnerschaft mit einer Person mit Schweizer Bürgerrecht oder Niederlassungsbewilligung eintragen lassen.
 
-Die Bezugsbehörde gemäss § 189 StG bezieht die Quellensteuer gemäss § 110 StG. *
+###### § 17 Wechsel von der ordentlichen Besteuerung zur Quellenbesteuerung
 
-§ 17
+<sup>1</sup> Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der ordentlichen Besteuerung und dann der Quellensteuer, wird die steuerpflichtige Person für das gesamte Jahr und bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
 
-Erlass
-Die Dienststelle Steuern kann Schuldnern der steuerbaren Leistung, die den Steuerabzug gutgläubig nicht oder nicht richtig vorgenommen haben, die Nachzahlung der Steuer
-ganz oder teilweise erlassen, wenn deren Überwälzung auf die Steuerpflichtigen nicht
-mehr möglich ist.
-1
+<sup>2</sup> Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehemann oder einer Ehefrau mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen für eine ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des Folgemonats wieder den Steuerabzug an der Quelle aus. Dies gilt sinngemäss für Personen, die in tatsächlich oder rechtlich getrennter oder aufgelöster Partnerschaft leben.
 
-§ 18 *
+<sup>3</sup> Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung sowie an der Quelle abgezogene Steuern sind anzurechnen.
 
-Rückerstattung der Kirchensteuer
-Gehört die steuerpflichtige Person keiner staatlich anerkannten Kirchgemeinde an und
-erfolgte der Steuerabzug versehentlich mit der Kirchensteuer, erstattet die Dienststelle
-Steuern des Kantons auf Gesuch hin die im Steuerabzug enthaltene Kirchensteuer zurück. § 118 Absatz 1 StG gilt sinngemäss.
-1
+# 3 Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton Luzern sowie juristische Personen ohne Sitz oder tatsächliche Verwaltung im Kanton Luzern
 
-2
+###### § 18 Nachträgliche ordentliche Veranlagung bei Quasi-Ansässigkeit
 
-Die Rückerstattung bei Familien, deren Mitglieder verschiedenen Konfessionen angehören, richtet sich nach § 240 Absatz 2 StG.
-3
+<sup>1</sup> Eine Person, die nach § 10 Absatz 1 StG steuerpflichtig ist und in der Regel mindestens 90 Prozent ihrer weltweiten Bruttoeinkünfte, einschliesslich der Bruttoeinkünfte des Ehemanns oder der Ehefrau, in der Schweiz versteuert (Quasi-Ansässigkeit), kann bei der Dienststelle Steuern des Kantons bis zum 31. März des auf das Steuerjahr folgenden Jahres schriftlich einen Antrag auf Durchführung einer nachträglichen ordentlichen Veranlagung einreichen. Ein gestellter Antrag kann nicht zurückgezogen werden.
 
-Die Rückerstattung bei Austritten aus der Religionsgemeinschaft richtet sich nach
-§ 240 Absatz 3 StG.
+<sup>2</sup> Die Steuerbehörde prüft im Veranlagungsverfahren, ob die steuerpflichtige Person im Steuerjahr die Voraussetzungen der Quasi-Ansässigkeit erfüllt. Massgebend ist der Anteil der in der Schweiz steuerbaren Bruttoeinkünfte an den weltweiten Bruttoeinkünften in der jeweiligen Steuerperiode. Die Höhe der Bruttoeinkünfte ist nach den §§ 23–25 und 27–30 StG zu ermitteln.
 
-Nr. 624
+###### § 19 Nachträgliche ordentliche Veranlagung von Amtes wegen
 
-7
+<sup>1</sup> Die zuständigen kantonalen Steuerbehörden können von Amtes wegen eine nachträgliche ordentliche Veranlagung durchführen, wenn sich aus der Aktenlage der begründete Verdacht ergibt, dass stossende Verhältnisse zugunsten oder zuungunsten der steuerpflichtigen Person vorliegen.
 
-§ 19
+<sup>2</sup> Für die Einleitung einer nachträglichen ordentlichen Veranlagung von Amtes wegen gilt § 142 StG über die Veranlagungsverjährung.
 
-Bezugsprovision
-Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 2 Prozent des abgelieferten Steuerbetrags. Bei Ablieferung von Quellensteuern
-auf Kapitalleistungen beträgt die Bezugsprovision 1 Prozent. *
-1
+###### § 20 Künstlerinnen und Künstler, Sportlerinnen und Sportler, Referentinnen und Referenten
 
-2
+<sup>1</sup> Als Tageseinkünfte von im Ausland wohnhaften Künstlerinnen und Künstlern, Sportlerinnen und Sportlern sowie Referentinnen und Referenten gelten die Einkünfte nach § 108 Absatz 3 StG dividiert durch die Zahl der Auftritts- und Probetage. Zu den Tageseinkünften zählen insbesondere
 
-Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann die
-Dienststelle Steuern des Kantons die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung von der Dienststelle Steuern des Kantons eine Schätzung
-vorgenommen werden, entfällt die Bezugsprovision.
-3
+- a. die Bruttoeinkünfte einschliesslich aller Zulagen und Nebeneinkünfte sowie Naturalleistungen und
+- b. alle von den Veranstalterinnen und Veranstaltern übernommenen Spesen, Kosten und Quellensteuern.
 
-…*
+<sup>2</sup> Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu ermitteln, wird für dessen Bestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
 
-§ 20 *
+<sup>3</sup> Zu den Tageseinkünften gehören auch Vergütungen, die nicht der quellensteuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
 
-Ausserkantonale Steuerpflicht
-Die Dienststelle Steuern des Kantons kann dem Schuldner oder der Schuldnerin der
-steuerbaren Leistung im Einvernehmen mit dem gemäss § 116 StG berechtigten Kanton
-gestatten, für nicht im Kanton Luzern steuerpflichtige Personen die Steuer nach den Bestimmungen des berechtigten Kantons zu erheben und sie diesem direkt zu überweisen.
-1
+###### § 21 Hypothekargläubigerinnen und Hypothekargläubiger
 
-§ 21
+<sup>1</sup> Als steuerbare Einkünfte von im Ausland ansässigen Hypothekargläubigerinnen und Hypothekargläubigern gelten die Bruttoeinkünfte aus Forderungen nach § 110 StG. Dazu gehören auch Zinsen, die nicht der quellensteuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
 
-Ausserkantonale Steuerschuldner
-Erhebt ein ausserkantonaler Schuldner der steuerbaren Leistung die Steuer gemäss dieser Verordnung und überweist er die Steuer direkt der Dienststelle Steuern des Kantons,
-kann er eine Bezugsprovision gemäss dem Ansatz des betreffenden Kantons geltend machen.
-1
+###### § 22 Im Ausland wohnhafte Empfängerinnen und Empfänger von Renten aus Vorsorge
 
-2
+<sup>1</sup> Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen die Renten von im Ausland wohnhaften Empfängerinnen und Empfängern gemäss § 111 Absatz 1 StG der Quellensteuer.
 
-Verletzt er seine Verfahrenspflichten, kann die Dienststelle Steuern des Kantons die
-Bezugsprovision herabsetzen.
+<sup>2</sup> Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern Vertragsstaat zusteht, hat sich die Schuldnerin oder der Schuldner der steuerbaren Leistung den ausländischen Wohnsitz der Empfängerin oder des Empfängers schriftlich bestätigen zu lassen und diesen periodisch zu überprüfen.
 
-§ 22 *
+###### § 23 Im Ausland wohnhafte Empfängerinnen und Empfänger von Kapitalleistungen aus Vorsorge
 
-Abrechnung
-Die Dienststelle Steuern des Kantons erstellt auf das Ende jedes Kalenderjahres eine
-Abrechnung über die Quellensteuererträge und setzt die Höhe des Anteils jedes anspruchsberechtigten Gemeinwesens gemäss den folgenden Richtlinien fest:
-1.
-Für die Ausscheidung der Gemeindesteueranteile ist die jeweilige Wohnsitzdauer
-des Arbeitnehmers massgebend.
-2.
-Vom Rohertrag werden vorab die Verwaltungskosten in Abzug gebracht.
-3.
-Vom Reinertrag wird vorerst der auf die volle Personalsteuer entfallende Betrag
-ausgesondert und nach den Vorschriften der §§ 230 ff. StG verteilt.
-4. * Der Fehlbetrag derjenigen Gemeinden, deren Gesamtsteuerfuss für Staatssteuer,
-Einwohner- und Kirchgemeindesteuer über dem für die Tarife berechneten Durchschnitt liegt, wird aus dem Überschuss derjenigen Gemeinden gedeckt, deren Gesamtsteuerfuss unter der mittleren Belastung durch die Staatssteuer sowie die
-Einwohner- und Kirchgemeindesteuer liegt. Die Deckung des Fehlbetrags erfolgt
-im gleichen Verhältnis, wie die Gemeinden am Überschuss beteiligt sind.
-1
+<sup>1</sup> Kapitalleistungen aus Vorsorge gemäss § 111 Absatz 1 StG unterliegen ungeachtet der staatsvertraglichen Regelung der Quellensteuer.
 
-8
+<sup>2</sup> Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn die Empfängerin oder der Empfänger der Kapitalleistung
 
-Nr. 624
+- a. innerhalb von drei Jahren seit Auszahlung einen entsprechenden Antrag bei der Dienststelle Steuern des Kantons stellt, und
+- b. dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Wohnsitzstaates beilegt, wonach
+  -  diese von der Kapitalleistung Kenntnis genommen hat und
+  -  die Empfängerin oder der Empfänger der Kapitalleistung eine im Sinne des Doppelbesteuerungsabkommens mit der Schweiz dort ansässige Person ist.
 
-5.
+###### § 24 Bezugsminima
 
-Im Übrigen werden die Anteile der einzelnen Gemeinwesen untereinander im Verhältnis der beschlossenen Steuereinheiten festgelegt.
-2
-Die Dienststelle Steuern des Kantons leistet quartalsweise provisorische Akontozahlungen an die anspruchsberechtigten Gemeinwesen.
+<sup>1</sup> Die Quellensteuer wird nicht erhoben, wenn die von der steuerpflichtigen Person erzielten Bruttoeinkünfte weniger betragen als
 
-4 Vereinfachtes Abrechnungsverfahren *
-§ 22a *
+- a. 300 Franken pro Veranstaltung bei Künstlerinnen und Künstlern, Sportlerinnen und Sportlern, Referentinnen und Referenten,
+- b. 300 Franken gesamthaft in einem Steuerjahr bei Organen juristischer Personen,
+- c. 300 Franken gesamthaft in einem Steuerjahr bei Hypothekargläubigerinnen und -gläubigern,
+- d. 1000 Franken gesamthaft in einem Steuerjahr bei Empfängerinnen und Empfängern von Renten,
+- e. 5000 Franken pro Kapitalleistung bei Empfängerinnen und Empfängern von Kapitalleistungen aus Vorsorge.
 
-Anwendbares Recht
-Sofern sich aus den §§ 59a und 101 Absatz 1 StG sowie aus den §§ 22a–22e dieser
-Verordnung nichts anderes ergibt, gelten die Bestimmungen des Steuergesetzes über die
-Quellensteuer und die Bestimmungen dieser Verordnung sinngemäss auch für das vereinfachte Abrechnungsverfahren.
-1
+# 4 Vereinfachtes Abrechnungsverfahren
 
-§ 22b *
+###### § 25 Anwendbares Recht
 
-Besteuerungsgrundlage
-Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHV-Ausgleichskasse gemeldeten Bruttolohns erhoben.
-1
+<sup>1</sup> Sofern sich aus § 59a StG sowie aus den §§ 26–28 nichts anderes ergibt, gelten die Bestimmungen des Steuergesetzes über die Quellensteuer und die Bestimmungen dieser Verordnung sinngemäss auch für das vereinfachte Abrechnungsverfahren.
 
-§ 22c *
+###### § 26 Besteuerungsgrundlage
 
-Ablieferung der Quellensteuer durch den Arbeitgeber
-Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHVAusgleichskasse gelten die Bestimmungen der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 19475 über das vereinfachte Abrechnungsverfahren sinngemäss.
-1
+<sup>1</sup> Die Steuer wird auf der Grundlage des Bruttolohns erhoben, der vom Arbeitgeber oder von der Arbeitgeberin der AHV-Ausgleichskasse gemeldet wurde.
 
-2
+###### § 27 Ablieferung der Quellensteuer durch die Arbeitgeberinnen und Arbeitgeber
 
-Wird die Steuer auf die Mahnung der AHV-Ausgleichskasse hin nicht bezahlt, erstattet
-diese der Steuerbehörde des Kantons Meldung, in welchem der Arbeitgeber den Sitz
-oder Wohnsitz hat. Die Steuerbehörde bezieht die Steuer nach den Bestimmungen des
-Steuergesetzes.
+<sup>1</sup> Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947[^6] über das vereinfachte Abrechnungsverfahren sinngemäss.
 
-§ 22d *
+<sup>2</sup> Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht abgeliefert, erstattet diese der Steuerbehörde desjenigen Kantons Meldung, in dem der Arbeitgeber oder die Arbeitgeberin Sitz oder Wohnsitz hat. Die Steuerbehörde bezieht die Steuer nach den Vorschriften der Steuergesetzgebung.
 
-Ablieferung der Quellensteuer durch die AHV-Ausgleichskassen
-Die AHV-Ausgleichskassen haben die im vereinfachten Abrechnungsverfahren eingegangenen Quellensteuern an die Steuerbehörde des Kantons abzuliefern, in welchem die
-steuerpflichtige Person Ende Jahr der massgebenden Abrechnungsperiode ihren Wohnsitz hatte.
-1
+###### § 28 Überweisung der Quellensteuer an die Steuerbehörden
 
-2
+<sup>1</sup> Die AHV-Ausgleichskasse überweist die einkassierten Steuerzahlungen nach Abzug der ihr zustehenden Bezugsprovision an die Steuerbehörde des Kantons, in dem die quellensteuerpflichtige Person ihren Wohnsitz hat.
 
-Hat die steuerpflichtige Person Wohnsitz oder Aufenthalt im Ausland, haben die AHVAusgleichskassen die im vereinfachten Abrechnungsverfahren eingegangenen Quellensteuern an die Steuerbehörde des Kantons abzuliefern, in welchem die steuerpflichtige
-Person Ende Jahr der massgebenden Abrechnungsperiode ihren Arbeitsort hatte.
-5
+G 2020-050
 
-SR 831.101; AS 2007 359
+# Änderungstabelle - nach Paragraf
 
-Nr. 624
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 30.06.2020 | 01.01.2021 | Erstfassung | G 2020-050 |
 
-9
+# Änderungstabelle - nach Beschlussdatum
 
-3
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 30.06.2020 | 01.01.2021 | Erlass | Erstfassung | G 2020-050 |
 
-Sind der AHV-Ausgleichskasse weder Wohnsitz noch Arbeitsort der steuerpflichtigen
-Person bekannt, sind die Quellensteuern mit der Steuerbehörde am Sitz oder Wohnsitz
-des Arbeitgebers abzurechnen und dieser abzuliefern.
-4
-
-Die Quellensteuern sind jährlich bis spätestens Ende März des Folgejahres abzurechnen und abzuliefern.
-
-§ 22e *
-
-Bezugsprovision der AHV-Ausgleichskassen
-Den AHV-Ausgleichskassen wird eine Bezugsprovision von 10 Prozent der abgelieferten Quellensteuern gewährt.
-1
-
-5 Schlussbestimmungen
-§ 23
-
-Aufhebung eines Erlasses
-Die Verordnung über das an der Quelle besteuerte Erwerbseinkommen ausländischer
-Aufenthalter (Quellensteuerverordnung) vom 29. Dezember 19566 wird aufgehoben.
-1
-
-§ 24
-1
-
-6
-
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 1995 in Kraft. Sie ist zu veröffentlichen.
-
-V XV 363 (SRL Nr. 624)
-
-10
-
-Nr. 624
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-Ingress
-§1
-§ 1 Abs. 1
-§ 1 Abs. 2
-§2
-§ 3 Abs. 1
-§ 3 Abs. 3
-§4
-§ 4a
-§ 5 Abs. 1
-§ 5 Abs. 3
-§ 6 Abs. 2
-§7
-§ 7 Abs. 2
-§ 12 Abs. 1
-§ 13 Abs. 1
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 3
-§ 14 Abs. 4
-§ 15 Abs. 2
-§ 15 Abs. 3
-§ 16 Abs. 2
-§ 18
-§ 19 Abs. 1
-§ 19 Abs. 3
-§ 20
-§ 22
-§ 22 Abs. 1, 4.
-Titel 4
-§ 22a
-§ 22b
-§ 22c
-§ 22d
-§ 22e
-
-Beschlussdatum
-08.11.1994
-08.09.2000
-08.09.2000
-14.06.2013
-14.06.2013
-14.06.2013
-08.09.2000
-08.09.2000
-14.06.2013
-14.06.2013
-08.09.2000
-28.09.1999
-01.12.2006
-08.09.2000
-01.12.2006
-08.09.2000
-08.09.2000
-01.12.2006
-08.09.2000
-11.12.2007
-14.06.2013
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-16.09.2014
-28.09.1999
-08.09.2000
-08.09.2000
-19.08.2008
-21.08.2007
-21.08.2007
-21.08.2007
-21.08.2007
-21.08.2007
-21.08.2007
-
-Inkrafttreten
-01.01.1995
-01.01.2001
-01.01.2001
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2001
-01.01.2001
-01.01.2014
-01.01.2014
-01.01.2001
-01.01.2000
-01.01.2007
-01.01.2001
-01.01.2007
-01.01.2001
-01.01.2001
-01.01.2007
-01.01.2001
-01.01.2008
-01.01.2014
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2015
-01.01.2000
-01.01.2001
-01.01.2001
-01.08.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Fundstelle G
-G 1994 374
-G 2000 297
-G 2000 297
-G 2013 283
-G 2013 283
-G 2013 283
-G 2000 297
-G 2000 297
-G 2013 283
-G 2013 283
-G 2000 297
-G 1999 289
-G 2006 377
-G 2000 297
-G 2006 377
-G 2000 297
-G 2000 297
-G 2006 377
-G 2000 297
-G 2007 445
-G 2013 283
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2014 351
-G 1999 289
-G 2000 297
-G 2000 297
-G 2008 356
-G 2007 286
-G 2007 286
-G 2007 286
-G 2007 286
-G 2007 286
-G 2007 286
-
-Nr. 624
-
-11
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-08.11.1994
-28.09.1999
-28.09.1999
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-08.09.2000
-01.12.2006
-01.12.2006
-01.12.2006
-21.08.2007
-21.08.2007
-21.08.2007
-21.08.2007
-21.08.2007
-21.08.2007
-11.12.2007
-19.08.2008
-14.06.2013
-14.06.2013
-14.06.2013
-14.06.2013
-14.06.2013
-14.06.2013
-16.09.2014
-
-Inkrafttreten
-01.01.1995
-01.01.2000
-01.01.2000
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.08.2008
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-
-Element
-Erlass
-§ 5 Abs. 3
-§ 19 Abs. 3
-Ingress
-§1
-§ 3 Abs. 1
-§ 3 Abs. 3
-§ 5 Abs. 1
-§7
-§ 12 Abs. 1
-§ 13 Abs. 1
-§ 14 Abs. 2
-§ 15 Abs. 2
-§ 15 Abs. 3
-§ 16 Abs. 2
-§ 18
-§ 20
-§ 22
-§ 6 Abs. 2
-§ 7 Abs. 2
-§ 14 Abs. 1
-Titel 4
-§ 22a
-§ 22b
-§ 22c
-§ 22d
-§ 22e
-§ 14 Abs. 3
-§ 22 Abs. 1, 4.
-§ 1 Abs. 1
-§ 1 Abs. 2
-§2
-§4
-§ 4a
-§ 14 Abs. 4
-§ 19 Abs. 1
-
-Änderung
-Erstfassung
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-
-Fundstelle G
-G 1994 374
-G 1999 289
-G 1999 289
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2000 297
-G 2006 377
-G 2006 377
-G 2006 377
-G 2007 286
-G 2007 286
-G 2007 286
-G 2007 286
-G 2007 286
-G 2007 286
-G 2007 445
-G 2008 356
-G 2013 283
-G 2013 283
-G 2013 283
-G 2013 283
-G 2013 283
-G 2013 283
-G 2014 351
+[^1]: SRL Nr. 620
+[^2]: SR 831.10
+[^3]: SR 0.642.045.43
+[^4]: SR 0.672.913.62
+[^5]: SR 823.11
+[^6]: SR 831.101
