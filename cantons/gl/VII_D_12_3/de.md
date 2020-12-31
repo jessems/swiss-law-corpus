@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/12/3"
 title: "Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/36502/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7272"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII D/12/3
 Verordnung über die Gebühren im Strassenverkehr und
 in der Schifffahrt
 (Strassen- und Schifffahrtsgebührenverordnung, StrGebV)
-Vom 17. November 2015 (Stand 1. Januar 2017)
+Vom 17. November 2015 (Stand 1. Januar 2021)
 
 Der Regierungsrat,
 gestützt auf Artikel 11 Absatz 2 des Einführungsgesetzes zum Bundesgesetz
@@ -145,7 +145,8 @@ e.
 Internationaler Führerausweis:
 40 Fr.
 f.
-Umschreiben ausländischer Führerausweis inklusive Gesuchs- und Ausweisprüfung:
+Umschreiben ausländischer Führerausweis inklusive
+Gesuchs- und Ausweisprüfung:
 100 bis 400 Fr.
 1
 
@@ -229,14 +230,14 @@ b.
 Zuschlag dezentrale Fahrzeugprüfung:
 15 Fr.
 c.
-Ermitteln Berechtigung für einen ökologischen Rabatt
-bei fehlender Energieeffizienzkategorie für Personenwagen:
+Ermitteln Berechtigung für einen ökologischen Rabatt bei fehlender Energieeffizienzkategorie für Personenwagen:
 30 Fr.
 d.
 Kontrolle und Erfassung Prüfbericht bei Selbstabnahme:
 25 Fr.
 e.
-Kontrolle und Erfassung Anhängerkupplung bei Selbstabnahme:
+Kontrolle und Erfassung Anhängerkupplung bei
+Selbstabnahme:
 20 Fr.
 2
 Für Amtshandlungen ausserhalb der üblichen Bearbeitungsfristen oder
@@ -283,8 +284,8 @@ Verlängerung Deponierung um ein Jahr:
 f.
 Übertragung weisser Kontrollschilder von Motorfahrzeugen:
 1.
-unter Ehepartnern oder innerhalb eingetragener
-Partnerschaften, ausgenommen bei Todesfall:
+unter Ehepartnern oder innerhalb eingetragener Partnerschaften, ausgenommen bei
+Todesfall:
 100 Fr.
 2.
 ein- bis dreistellige Kontrollschilder:
@@ -292,26 +293,27 @@ ein- bis dreistellige Kontrollschilder:
 3.
 übrige Kontrollschilder:
 200 Fr.
-4.
-Motorradschilder:
-100 Fr.
-g.
-Kontrollschilder Spezialserie:
-50 bis 10 000 Fr.
 1
 
 4
 
 VII D/12/3
+4.
+Motorradschilder:
+Kontrollschilder Spezialserie:
+Kaution für Tagesschilder:
+Ausschreibung im automatisierten
+dungssystem (RIPOL):
+
+g.
 h.
 i.
-
-Kaution für Tagesschilder:
-100 bis 500 Fr.
-Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL):
-30 Fr.
-
 Art. 13
+
+100 Fr.
+50 bis 10 000 Fr.
+100 bis 500 Fr.
+Polizeifahn30 Fr.
 
 Entscheide
 
@@ -323,7 +325,8 @@ b.
 Verwarnung wegen missbräuchlicher Verwendung:
 120 Fr.
 c.
-Verwendungsverbote nach Artikel 110 Absatz 1 VZV1):
+Verwendungsverbote nach Artikel 110 Absatz 1
+VZV1):
 120 Fr.
 d.
 Entzug von Ausweisen und Kontrollschildern:
@@ -338,8 +341,7 @@ Für Bewilligungen werden folgende Gebühren erhoben:
 a.
 Sonderbewilligungen:
 1.
-Einzelbewilligung nach Artikel 78 ff. VRV 2)
-50 bis 2000 Fr.
+Einzelbewilligung nach Artikel 78 ff. VRV 2) 50 bis 2000 Fr.
 2.
 Jahresbewilligung:
 100 bis 2000 Fr.
@@ -389,9 +391,6 @@ Es werden folgende Gebühren für anderweitige Dienstleistungen erhoben:
 a.
 Bestätigung Prüfbericht:
 10 Fr.
-b.
-Zustellung Verfügung, Einzug Ausweis und Kontrollschilder durch Polizei:
-170 Fr.
 1
 
 1)
@@ -405,11 +404,13 @@ Chauffeurverordnung, SR 822.221.
 5
 
 VII D/12/3
+b.
 c.
 d.
 
-Bearbeitung Betreibung, Pfändung, Pfandverwertung
-und Konkurs, je ohne Verfahrenskosten:
+Zustellung Verfügung, Einzug Ausweis und Kontrollschilder durch Polizei:
+170 Fr.
+Bearbeitung Betreibung, Pfändung, Pfandverwertung und Konkurs, je ohne Verfahrenskosten:
 50 Fr.
 Kanzlei:
 nach Aufwand
@@ -430,7 +431,8 @@ c.
 Internationaler Führerausweis:
 60 Fr.
 d.
-Umschreiben ausländischer Führerausweis inklusive Gesuchs- und Ausweisprüfung:
+Umschreiben ausländischer Führerausweis inklusive
+Gesuchs- und Ausweisprüfung:
 100 Fr.
 e.
 Schiffsausweis:
@@ -486,8 +488,6 @@ Schiffe zum Gütertransport:
 Motorlastschiffe bis 100 Tonnen Fassungsvermögen:
 2.
 Motorlastschiffe bis 200 Tonnen Fassungsvermögen:
-3.
-Motorlastschiffe über 200 Tonnen Fassungsvermögen:
 1
 
 6
@@ -500,12 +500,16 @@ Motorlastschiffe über 200 Tonnen Fassungsvermögen:
 156 Fr.
 240 Fr.
 300 Fr.
-360 Fr.
 
 VII D/12/3
+Motorlastschiffe über 200 Tonnen Fassungsvermögen:
+360 Fr.
+4.
 Lastschiffe ohne Motor:
 72 Fr.
-Motorschiffe zum Schleppen oder für Spezialtransporte:
+5.
+Motorschiffe zum Schleppen oder für
+Spezialtransporte:
 120 Fr.
 c.
 Segelschiffe mit einer Segelfläche bis 10 Quadratmeter:
@@ -548,7 +552,8 @@ ohne Motor:
 2.
 mit Aussenbordmotor:
 120 Fr.
-3. * mit Innenbordmotor:
+3. *
+mit Innenbordmotor:
 132 Fr.
 g.
 Ruderschiffe:
@@ -563,8 +568,7 @@ zur vollen Grundgebühr berechnet.
 4
 Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende
 Gebühr als Ausbleibegebühr zu entrichten.
-4.
-5.
+3.
 
 Art. 20
 
@@ -574,7 +578,8 @@ Für Bewilligungen werden folgende Gebühren erhoben:
 a.
 Sonderbewilligungen:
 1.
-Versuchsfahrten und nautische Veranstaltungen: 85 bis 360 Fr.
+Versuchsfahrten und nautische Veranstaltungen:
+85 bis 360 Fr.
 2.
 Sondertransporte:
 60 bis 720 Fr.
@@ -590,29 +595,28 @@ Kollektivbewilligungen:
 b.
 Ausnahmebewilligungen:
 1.
-Schleppen von mehr als zwei Wasserskifahrern
-und von Flugkörpern:
+Schleppen von mehr als zwei Wasserskifahrern und von Flugkörpern:
 60 Fr.
 2.
-Transport wassergefährdender Flüssigkeiten und
-Güter:
+Transport wassergefährdender Flüssigkeiten und Güter:
 300 Fr.
-3.
-Herabsetzung des Mindestalters zur Schiffsführerprüfung:
-60 Fr.
 1
 
 7
 
 VII D/12/3
-Zulassung von Teilnehmern ohne Ausweis an nautischen Veranstaltungen:
+Herabsetzung des Mindestalters zur
+Schiffsführerprüfung:
+60 Fr.
+4.
+Zulassung von Teilnehmern ohne Ausweis
+an nautischen Veranstaltungen:
 36 Fr.
 anderweitige Bewilligungen:
 72 bis 420 Fr.
+3.
 
-4.
 c.
-
 Art. 21
 
 Anderweitige Dienstleistungen
@@ -622,30 +626,34 @@ Für anderweitige Dienstleistungen werden sinngemäss die in Artikel 16 genannte
 
 4. Administrativmassnahmen
 Art. 22
-Für das Anordnen von Administrativmassnahmen im Strassenverkehr und
-der Schifffahrt werden folgende Gebühren erhoben:
-a.
-Verweigerung, Entzug oder Aberkennung von Ausweisen
-sowie Fahrverbot:
-200 Fr.
-b.
+
+Anordnung, Änderung und Aufhebung *
+
+Für die Anordnung, Änderung und Aufhebung von Administrativmassnahmen im Strassenverkehr werden folgende Gebühren erhoben: *
+a. *
+Verweigerung, Entzug oder Aberkennung von Ausweisen sowie Fahrverbot:
+160 bis 400 Fr.
+b. *
 Verwarnung:
-100 Fr.
-c.
-Änderung Massnahme:
-100 bis 200 Fr.
-d.
-Überprüfung Fahrtauglichkeit, Anordnung Auflage:
-100 Fr.
-e.
+160 bis 200 Fr.
+c. *
+Änderung einer Massnahme:
+160 bis 400 Fr.
+d. *
+Überprüfung der Fahrtauglichkeit, Anordnung eines
+medizinischen oder verkehrspsychologischen Gutachtens:
+160 bis 400 Fr.
+e. *
+Wiedererteilung des Führerausweises, Anordnung
+von Auflagen:
+160 bis 400 Fr.
+f. *
 Verkehrsunterricht zur Nachschulung:
-180 bis 300 Fr.
-f.
-Anordnung medizinisches oder verkehrspsychologisches Gutachten:
-60 Fr.
-g.
-Kanzlei und Ausfertigung:
-nach Aufwand
+190 bis 400 Fr.
+g. *
+……
+2
+Bei aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit kann der Gebührenrahmen um 50 Prozent überschritten werden. *
 1
 
 8
@@ -673,6 +681,106 @@ geändert
 
 SBE 2017 03
 
+22.12.2020
+
+01.01.2021
+
+Art. 22
+
+Sachüberschrift geänd.
+
+SBE 2020 48
+
+22.12.2020
+
+01.01.2021
+
+Art. 22 Abs. 1
+
+geändert
+
+SBE 2020 48
+
+22.12.2020
+
+01.01.2021
+
+Art. 22 Abs. 1, a.
+
+geändert
+
+SBE 2020 48
+
+22.12.2020
+
+01.01.2021
+
+Art. 22 Abs. 1, b.
+
+geändert
+
+SBE 2020 48
+
+22.12.2020
+
+01.01.2021
+
+Art. 22 Abs. 1, c.
+
+geändert
+
+SBE 2020 48
+
+22.12.2020
+
+01.01.2021
+
+Art. 22 Abs. 1, d.
+
+geändert
+
+SBE 2020 48
+
+22.12.2020
+
+01.01.2021
+
+Art. 22 Abs. 1, e.
+
+geändert
+
+SBE 2020 48
+
+22.12.2020
+
+01.01.2021
+
+Art. 22 Abs. 1, f.
+
+geändert
+
+SBE 2020 48
+
+22.12.2020
+
+01.01.2021
+
+Art. 22 Abs. 1, g.
+
+aufgehoben
+
+SBE 2020 48
+
+22.12.2020
+
+01.01.2021
+
+Art. 22 Abs. 2
+
+eingefügt
+
+SBE 2020 48
+
 9
 
 VII D/12/3
@@ -697,5 +805,105 @@ Art. 19 Abs. 1, f., 3.
 geändert
 
 SBE 2017 03
+
+Art. 22
+
+22.12.2020
+
+01.01.2021
+
+Sachüberschrift geänd.
+
+SBE 2020 48
+
+Art. 22 Abs. 1
+
+22.12.2020
+
+01.01.2021
+
+geändert
+
+SBE 2020 48
+
+Art. 22 Abs. 1, a.
+
+22.12.2020
+
+01.01.2021
+
+geändert
+
+SBE 2020 48
+
+Art. 22 Abs. 1, b.
+
+22.12.2020
+
+01.01.2021
+
+geändert
+
+SBE 2020 48
+
+Art. 22 Abs. 1, c.
+
+22.12.2020
+
+01.01.2021
+
+geändert
+
+SBE 2020 48
+
+Art. 22 Abs. 1, d.
+
+22.12.2020
+
+01.01.2021
+
+geändert
+
+SBE 2020 48
+
+Art. 22 Abs. 1, e.
+
+22.12.2020
+
+01.01.2021
+
+geändert
+
+SBE 2020 48
+
+Art. 22 Abs. 1, f.
+
+22.12.2020
+
+01.01.2021
+
+geändert
+
+SBE 2020 48
+
+Art. 22 Abs. 1, g.
+
+22.12.2020
+
+01.01.2021
+
+aufgehoben
+
+SBE 2020 48
+
+Art. 22 Abs. 2
+
+22.12.2020
+
+01.01.2021
+
+eingefügt
+
+SBE 2020 48
 
 10
