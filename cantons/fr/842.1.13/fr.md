@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/23917/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/207440/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 842.1.13
 Ordonnance concernant la réduction des primes
 d'assurance-maladie (ORP)
-du 08.11.2011 (version entrée en vigueur le 01.01.2020)
+du 08.11.2011 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 24 novembre 1995 d'application de la loi fédérale sur l'assurance-maladie (LALAMal);
@@ -206,8 +206,10 @@ Etendue de la réduction (art. 15 LALAMal)
 Les taux de la réduction des primes figurent dans le tableau 1 annexé à la
 présente ordonnance.
 2
-Pour les enfants et les jeunes adultes en formation jusqu'à 25 ans, le taux de
-la réduction s'élève au minimum à 50 % de la prime moyenne régionale.
+Pour les enfants, le taux de la réduction s'élève au minimum à 80 % de la
+prime moyenne régionale et, pour les jeunes adultes en formation jusqu'à 25
+ans, le taux de la réduction s'élève au minimum à 50 % de la prime moyenne
+régionale.
 3
 Le montant de la prime moyenne pris en compte équivaut à 93 % de celui
 qui est fixé par le Département fédéral de l'intérieur pour le calcul des prestations complémentaires à l'AVS et à l'AI, arrondi au franc supérieur.
@@ -329,6 +331,11 @@ Elément touché
 11.10.2016
 11.10.2016
 14.10.2019
+12.10.2020
+28.06.2021
+28.06.2021
+28.06.2021
+28.06.2021
 
 Acte
 Art. 5
@@ -351,6 +358,11 @@ Art. 5
 Art. 6
 Annexe 1
 Art. 3 al. 1, c)
+Art. 6 al. 2
+Art. 3 al. 4
+Art. 5 al. 5
+Art. 5 al. 6, a)
+Art. 5 al. 6, b)
 
 Type de
 modification
@@ -375,6 +387,11 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -399,6 +416,11 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2020
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Source (ROF depuis 2002)
 
@@ -409,6 +431,7 @@ vigueur
 01.01.2015
 01.01.2017
 01.01.2020
+01.01.2017
 01.01.2014
 01.01.2015
 01.01.2017
@@ -416,14 +439,8 @@ vigueur
 01.01.2014
 01.01.2015
 01.01.2017
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
 01.01.2017
-01.01.2013
-01.01.2014
-01.01.2015
+01.01.2017
 
 Source (ROF depuis 2002)
 
@@ -448,6 +465,11 @@ Source (ROF depuis 2002)
 2016_129
 2016_129
 2019_081
+2020_133
+2021_077
+2021_077
+2021_077
+2021_077
 
 Tableau des modifications – Par article
 Elément touché
@@ -456,6 +478,7 @@ Art. 2
 Art. 3
 Art. 3
 Art. 3 al. 1, c)
+Art. 3 al. 4
 Art. 4
 Art. 4
 Art. 4
@@ -463,14 +486,8 @@ Art. 5
 Art. 5
 Art. 5
 Art. 5
-Art. 6
-Art. 6
-Art. 6
-Art. 6
-Art. 6
-Art. 7a
-Art. 7a
-Art. 7a
+Art. 5 al. 5
+Art. 5 al. 6, a)
 
 Type de
 modification
@@ -487,11 +504,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 
@@ -501,6 +513,7 @@ Adoption
 04.11.2014
 11.10.2016
 14.10.2019
+28.06.2021
 27.08.2013
 04.11.2014
 11.10.2016
@@ -508,14 +521,8 @@ Adoption
 27.08.2013
 04.11.2014
 11.10.2016
-20.11.2012
-27.08.2013
-04.11.2014
-06.10.2015
-11.10.2016
-20.11.2012
-27.08.2013
-04.11.2014
+28.06.2021
+28.06.2021
 
 8
 
@@ -524,6 +531,7 @@ Adoption
 2014_083
 2016_129
 2019_081
+2021_077
 2013_067
 2014_083
 2016_129
@@ -531,26 +539,50 @@ Adoption
 2013_067
 2014_083
 2016_129
-2012_109
-2013_067
-2014_083
-2015_100
-2016_129
-2012_109
-2013_067
-2014_083
+2021_077
+2021_077
 
 842.1.13
 
 Assurance-maladie, réduction des primes – O
 Elément touché
+Art. 5 al. 6, b)
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6 al. 2
+Art. 7a
+Art. 7a
+Art. 7a
 Annexe 1
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 introduit
 
 Adoption
+28.06.2021
+20.11.2012
+27.08.2013
+04.11.2014
+06.10.2015
+11.10.2016
+12.10.2020
+20.11.2012
+27.08.2013
+04.11.2014
 11.10.2016
 
 9
@@ -558,8 +590,28 @@ Adoption
 Entrée en
 vigueur
 01.01.2017
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2021
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2017
 
 Source (ROF depuis 2002)
+2021_077
+2012_109
+2013_067
+2014_083
+2015_100
+2016_129
+2020_133
+2012_109
+2013_067
+2014_083
 2016_129
 
 842.1.13

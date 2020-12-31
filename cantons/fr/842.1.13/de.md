@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/23917/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/207440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 842.1.13
 Verordnung über die Verbilligung der
 Krankenkassenprämien (VKP)
-vom 08.11.2011 (Fassung in Kraft getreten am 01.01.2020)
+vom 08.11.2011 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Ausführungsgesetz vom 24. November 1995 zum Bundesgesetz über die Krankenversicherung (KVGG);
@@ -63,7 +63,7 @@ Unterhaltspflichtige Kinder können, unabhängig davon, ob sie mit einem
 Elternteil oder beiden Elternteilen in einem gemeinsamen Haushalt leben, nur
 einmal in der Berechnung der Einkommensgrenze der Mutter oder des Vaters
 berücksichtigt werden; dabei gilt die Bestimmung von Artikel 5 Abs. 6, und
-im Falle einer Umteilung der elterlichen Sorge bleibt Artikel 5 Abs. 5 vorbehalten.
+im Falle einer Umteilung der Obhut bleibt Artikel 5 Abs. 5 vorbehalten.
 5
 Auf schriftlichen Antrag können junge Erwachsene zwischen 18 und 25
 Jahren die individuelle Prüfung ihres Dossiers beantragen, wenn sie beweisen
@@ -165,18 +165,18 @@ Veränderungen in der Anzahl der unterhaltspflichtigen Kinder werden ab
 dem 1. Tag des Monats berücksichtigt, in dem das Ereignis eintritt, frühestens aber ab dem 1. Januar des Jahres, in dem es der AHV-Kasse gemeldet
 wurde.
 5
-Bei einer Umteilung der elterlichen Sorge auf die Mutter oder den Vater
-wird der Anspruch des Kindes auf der Basis der entsprechenden Steuerveranlagung einer der vorgenannten Personen, die für die Berechnung des anrechenbaren Einkommens verwendet wird, geprüft.
+Bei einer Umteilung der Obhut auf die Mutter oder den Vater wird der Anspruch des Kindes auf der Basis der entsprechenden Steuerveranlagung einer
+der vorgenannten Personen, die für die Berechnung des anrechenbaren Einkommens verwendet wird, geprüft.
 6
 Unterhaltspflichtige Kinder werden, unabhängig davon, ob sie mit einem
 Elternteil oder beiden Elternteilen in einem gemeinsamen Haushalt leben, bei
 der Berechnung der Einkommensgrenze nur einmal berücksichtigt, sei es bei
 der Mutter oder beim Vater; dabei gelten folgende Bestimmungen:
-a) Bei geteiltem Sorgerecht für getrennte oder geschiedene Eltern wird das
-Kind bei der Berechnung der Einkommensgrenze dem Elternteil angerechnet, der das höhere anrechenbare Einkommen hat.
-b) Bei ungeteiltem Sorgerecht für getrennte oder geschiedene Eltern wird
-das Kind bei der Berechnung der Einkommensgrenze dem Elternteil
-angerechnet, der das alleinige Sorgerecht hat.
+a) Bei geteilter Obhut für getrennte oder geschiedene Eltern wird das Kind
+bei der Berechnung der Einkommensgrenze dem Elternteil angerechnet,
+der das höhere anrechenbare Einkommen hat.
+b) Bei ungeteilter Obhut für getrennte oder geschiedene Eltern wird das
+Kind bei der Berechnung der Einkommensgrenze dem Elternteil angerechnet, der die alleinige Obhut hat.
 c) Bei unverheirateten Paaren wird das Kind bei der Berechnung der Einkommensgrenze dem Elternteil angerechnet, der das höhere anrechenbare Einkommen hat.
 
 4
@@ -214,7 +214,8 @@ Höhe der Prämienverbilligung (Art. 15 KVGG)
 Die Ansätze der Prämienverbilligung werden in der Tabelle im Anhang
 festgesetzt.
 2
-Für Kinder und junge Erwachsene in Ausbildung bis zum 25. Altersjahr beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen Durchschnittsprämie.
+Für Kinder beträgt der Ansatz der Verbilligung mindestens 80 % der regionalen Durchschnittsprämie, und für junge Erwachsene in Ausbildung bis zum
+25. Altersjahr beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen Durchschnittsprämie.
 3
 Der massgebende Betrag der Durchschnittsprämie entspricht 93 % des vom
 Eidgenössischen Departement des Innern für die Berechnung der Ergänzungsleistungen zur AHV und IV festgelegten Betrags, aufgerundet auf den
@@ -324,6 +325,11 @@ Beschluss
 11.10.2016
 11.10.2016
 14.10.2019
+12.10.2020
+28.06.2021
+28.06.2021
+28.06.2021
+28.06.2021
 
 Berührtes Element
 Erlass
@@ -347,6 +353,11 @@ Art. 5
 Art. 6
 Anhang 1
 Art. 3 Abs. 1, c)
+Art. 6 Abs. 2
+Art. 3 Abs. 4
+Art. 5 Abs. 5
+Art. 5 Abs. 6, a)
+Art. 5 Abs. 6, b)
 
 Änderungstyp
 Grunderlass
@@ -370,6 +381,11 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2012
@@ -393,6 +409,11 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2020
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Quelle (ASF seit 2002)
 2011_111
@@ -416,6 +437,11 @@ Quelle (ASF seit 2002)
 2016_129
 2016_129
 2019_081
+2020_133
+2021_077
+2021_077
+2021_077
+2021_077
 
 Inkrafttreten
 01.01.2012
@@ -423,6 +449,7 @@ Inkrafttreten
 01.01.2015
 01.01.2017
 01.01.2020
+01.01.2017
 01.01.2014
 01.01.2015
 01.01.2017
@@ -430,15 +457,10 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2017
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2013
-01.01.2014
-01.01.2015
-01.01.2017
 
 Quelle (ASF seit 2002)
 2011_111
@@ -446,6 +468,7 @@ Quelle (ASF seit 2002)
 2014_083
 2016_129
 2019_081
+2021_077
 2013_067
 2014_083
 2016_129
@@ -453,15 +476,10 @@ Quelle (ASF seit 2002)
 2013_067
 2014_083
 2016_129
+2021_077
+2021_077
+2021_077
 2012_109
-2013_067
-2014_083
-2015_100
-2016_129
-2012_109
-2013_067
-2014_083
-2016_129
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -470,6 +488,7 @@ Art. 2
 Art. 3
 Art. 3
 Art. 3 Abs. 1, c)
+Art. 3 Abs. 4
 Art. 4
 Art. 4
 Art. 4
@@ -477,15 +496,10 @@ Art. 5
 Art. 5
 Art. 5
 Art. 5
+Art. 5 Abs. 5
+Art. 5 Abs. 6, a)
+Art. 5 Abs. 6, b)
 Art. 6
-Art. 6
-Art. 6
-Art. 6
-Art. 6
-Art. 7a
-Art. 7a
-Art. 7a
-Anhang 1
 
 Änderungstyp
 Grunderlass
@@ -500,6 +514,48 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+08.11.2011
+27.08.2013
+04.11.2014
+11.10.2016
+14.10.2019
+28.06.2021
+27.08.2013
+04.11.2014
+11.10.2016
+20.11.2012
+27.08.2013
+04.11.2014
+11.10.2016
+28.06.2021
+28.06.2021
+28.06.2021
+20.11.2012
+
+8
+
+842.1.13
+
+Krankenversicherung, Prämienverbilligung – V
+Berührtes Element
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 6 Abs. 2
+Art. 7a
+Art. 7a
+Art. 7a
+Anhang 1
+
+Änderungstyp
 geändert
 geändert
 geändert
@@ -511,35 +567,39 @@ geändert
 eingefügt
 
 Beschluss
-08.11.2011
-27.08.2013
-04.11.2014
-11.10.2016
-14.10.2019
-27.08.2013
-04.11.2014
-11.10.2016
-20.11.2012
-27.08.2013
-04.11.2014
-11.10.2016
-20.11.2012
 27.08.2013
 04.11.2014
 06.10.2015
 11.10.2016
+12.10.2020
 20.11.2012
 27.08.2013
 04.11.2014
 11.10.2016
 
-8
-
-842.1.13
-
-Krankenversicherung, Prämienverbilligung – V
-
 9
+
+Inkrafttreten
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2021
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2017
+
+Quelle (ASF seit 2002)
+2013_067
+2014_083
+2015_100
+2016_129
+2020_133
+2012_109
+2013_067
+2014_083
+2016_129
 
 842.1.13
 
