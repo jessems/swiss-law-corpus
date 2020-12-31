@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.100"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/890.100/versions/3148/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/890.100/versions/5128/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4483"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Sozialhilfegesetz
 
-Vom 29. Juni 2000 (Stand 1. Januar 2009)
+Vom 29. Juni 2000 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -38,6 +38,14 @@ erlässt auf Antrag des Regierungsrates folgendes Gesetz:
 <sup>4</sup> Die Organe der öffentlichen Sozialhilfe koordinieren ihre Tätigkeit mit anderen öffentlichen und privaten Institutionen und arbeiten mit diesen zusammen.
 
 <sup>5</sup> Personen, die ein Unterstützungsgesuch stellen, sind vor Unterstützungsaufnahme über ihre Rechte und Pflichten sowie über die Konsequenzen von Pflichtverletzungen zu informieren.
+
+###### § 2a \* Besondere Bedürfnisse von Menschen mit Behinderungen
+
+<sup>1</sup> Den besonderen Bedürfnissen von Menschen mit Behinderungen ist Rechnung zu tragen.
+
+<sup>2</sup> Zu berücksichtigen sind dabei insbesondere behinderungsspezifische Mehrbedarfe und deren Auswirkung auf mitbetroffene Angehörige sowie die Anpassung der Pflichten auf die individuellen Fähigkeiten.
+
+<sup>3</sup> Behinderungsspezifische Leistungen werden weder gestützt auf § 17 noch § 18 zurückgefordert.
 
 # B. Unterstützung bedürftiger Personen
 
@@ -114,6 +122,8 @@ erlässt auf Antrag des Regierungsrates folgendes Gesetz:
 <sup>4</sup> Wenn die Sozialhilfe unterstützungsberechtigte Personen kurzfristig in einem Einsatzbetrieb beschäftigt, ohne dass mit diesem Arbeitsverträge abgeschlossen werden, tritt sie selber als Arbeitgeberin auf. Sie schliesst in diesen Fällen mit der einzusetzenden Person einen Vertrag ab. Darin werden Leistung, Gegenleistung und Dauer umschrieben. Vom Einsatzbetrieb hat sie eine Vergütung zu verlangen, die den ortsund berufsüblichen Lohnansätzen unter Berücksichtigung der Leistungsfähigkeit entspricht.
 
 <sup>5</sup> Zur gezielten Förderung der individuellen Fähigkeiten unterstützter Personen können Massnahmen wie Schulungen oder Praktika angeboten werden. Diese sind zeitlich zu begrenzen und in ihrer Wirkung zu überprüfen.
+
+<sup>4<sup>bis</sup></sup> Werden unterstützungsberechtigte Personen mit Leistungsbeeinträchtigungen im Rahmen der sozialen Integration längerfristig beschäftigt, so hat der Einsatzbetrieb mit ihnen Arbeitsverträge abzuschliessen. Erfolgt die Beschäftigung innerhalb der kantonalen Verwaltung oder bei Unternehmen des Kantons, dessen Personal nach den Bestimmungen des Personalgesetzes vom 17. November 1999 und des Gesetzes betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt vom 18. Januar 1995 angestellt ist, ist ein privatrechtlicher Arbeitsvertrag nach den Vorschriften des Schweizerischen Obligationenrechts (OR) vom 30. März 1911 abzuschliessen. \*
 
 ###### § 14 Pflichten der unterstützten Person
 
@@ -261,13 +271,19 @@ KB 01.07.2000
 | 18.10.2006 | 01.01.2007 | § 17 Abs. 1 | geändert | - |
 | 28.09.2008 | 31.12.2008 | § 25 | aufgehoben | - |
 | 10.12.2008 | 01.01.2009 | § 6 | aufgehoben | - |
+| 18.09.2019 | 01.01.2021 | § 2a | eingefügt | KB 19.10.2019 |
+| 18.09.2019 | 01.01.2021 | § 13 Abs. 4<sup>bis</sup> | eingefügt | KB 19.10.2019 |
+| 24.06.2020 | 01.01.2021 | § 13 Abs. 4<sup>bis</sup> | geändert | KB 27.06.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2000 | 01.07.2001 | Erstfassung | KB 01.07.2000 |
+| § 2a | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
 | § 6 | 10.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 13 Abs. 4<sup>bis</sup> | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
+| § 13 Abs. 4<sup>bis</sup> | 24.06.2020 | 01.01.2021 | geändert | KB 27.06.2020 |
 | § 17 Abs. 1 | 18.10.2006 | 01.01.2007 | geändert | - |
 | § 25 | 28.09.2008 | 31.12.2008 | aufgehoben | - |
 
