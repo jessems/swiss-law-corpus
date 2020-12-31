@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2020-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4896/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/5022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 
-Vom 04.04.1954 (Stand 01.03.2020)
+Vom 04.04.1954 (Stand 01.01.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -2407,13 +2407,9 @@ beschliesst:
 - a) zum Entscheid darüber, ob bestehende Faustpfand- und Forderungspfandrechte voraussichtlich Deckung bieten;
 - b) zur Einstellung der Betreibung gegen einen Bürgen auf dessen Verlangen.
 
-### 6.2.11. Elfter Abschnitt: Spiel und Wette (Einundzwanzigster Titel des OR)
+### 6.2.11. …\*
 
-###### § 352 Lotterien, Ausspielgeschäfte und gewerbsmässige Wetten Art. 515 OR und BG über die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923
-
-<sup>1</sup> Die Bewilligung zur Veranstaltung von Lotterie- und Ausspielgeschäften sowie von gewerbsmässigen Wetten im Sinne des Bundesgesetzes über die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923 steht dem Regierungsrat zu.
-
-<sup>2</sup> Der Regierungsrat ist zuständig zum Erlass von Bestimmungen im Sinne von Artikel 2 Absatz 2 des Bundesgesetzes über die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923 (Tombola) sowie eines Verbotes der Errichtung und des Betriebes von Spielsalons und dergleichen.
+###### § 352\* …
 
 ### 6.2.12. Zwölfter Abschnitt: Der Leibrentenvertrag und die Verpfründung (Zweiundzwanzigster Titel des OR)
 
@@ -3238,6 +3234,8 @@ GS 79, 186
 | 05.11.2019 | 01.03.2020 | § 24 Abs. 1 | geändert | GS 2019, 45 |
 | 05.11.2019 | 01.03.2020 | § 26 Abs. 1 | geändert | GS 2019, 45 |
 | 05.11.2019 | 01.03.2020 | § 331 Abs. 1 | geändert | GS 2019, 45 |
+| 09.09.2020 | 01.01.2021 | Titel 6.2.11. | aufgehoben | GS 2020, 53 |
+| 09.09.2020 | 01.01.2021 | § 352 | aufgehoben | GS 2020, 53 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3801,6 +3799,8 @@ GS 79, 186
 | § 346 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
 | § 347 Abs. 1 | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 349 Abs. 2, f) | 28.06.2006 | 01.01.2007 | geändert | - |
+| Titel 6.2.11. | 09.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 53 |
+| § 352 | 09.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 53 |
 | § 355 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 355 Abs. 1, a) | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 355 Abs. 1, c) | 10.03.2010 | 01.01.2011 | geändert | - |
