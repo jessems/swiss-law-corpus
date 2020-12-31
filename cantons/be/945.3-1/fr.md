@@ -1,216 +1,113 @@
 ---
 jurisdiction: "BE"
 number: "945.3-1"
-title: "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien"
+title: "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/134081/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/253677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23966"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Convention intercantonale sur l'organisation commune des jeux d'argent (IKV 2020)
 
-945.3-1
+du 20.05.2019 (état au 01.01.2021)
 
-Convention intercantonale du 26 mai 1937 sur l'organisation des loteries
-du 26.05.1937 (état au 01.01.2003)
+Les cantons signataires de la présente convention,
 
-modifiée les 18 janvier 1944 / 4 septembre 1976 / 3 février 1984
-Art. 1
-1
-Les cantons signataires (ci-après les cantons) fondent sous le nom
-d'Interkantonale Landeslotterie une société coopérative visant l'organisation
-commune de loteries.
-Les statuts adoptés lors de la conférence du 26 mai 1937 à Aarau sont
-déterminants pour la fondation de la société coopérative. D'autres cantons
-peuvent adhérer à la société coopérative, aux mêmes conditions statutaires,
-s'ils adoptent les dispositions de la présente convention.
-Art. 2
-1
-Les cantons s'engagent à délivrer sur demande à l'Interkantonale
-Landeslotterie, pour les loteries qu'elle organise,
-a
-b
+en vue de poursuivre sous le nouveau droit (loi fédérale sur les jeux d'argent) la coopération établie par la Convention intercantonale du 26 mai 1937 sur l'organisation des loteries (IKV 1937),
 
-l'autorisation d'organiser et d'exploiter ces loteries au sens des articles 5 à
-13 de la loi fédérale du 8 juin 1923 sur les loteries et les paris
-professionnels1), et
-l'autorisation d'exploiter ces loteries au sens de l'article 14 de ladite loi, et
-de mettre sur pied des agences et points de vente, de vendre (à
-l'exclusion du colportage), d'envoyer et de publier des annonces dans la
-presse écrite.
+vu
 
-Art. 3
-1
-Les cantons s'engagent à ne délivrer des autorisations au sens de l'article 2
-pour leur canton qu'à des loteries organisées par l'Interkantonale
-Landeslotterie. Les articles 8 et 10 sont réservés.
-Art. 4
-1
-Le plan de tirage des loteries organisées par l'Interkantonale Landeslotterie
-doit respecter les critères suivants:
-a
+- l'article 48 de la Constitution fédérale de la Confédération suisse du 18 avril 1999 (Cst.)[^1],
+- la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr)[^2],
+- le concordat du 20 mai 2019 sur les jeux d'argent au niveau suisse (CJA),
 
-1)
+conviennent de ce qui suit:
 
-un dixième au moins des billets doivent s'avérer gagnants;
+###### Art. 1 Mandat de prestations attribué à Swisslos
 
-RS 935.51
-* Tableaux des modifications à la fin du document
-03-20
+<sup>1</sup> Les cantons signataires de la présente convention (ci-après «les cantons signataires») gèrent la société coopérative Swisslos Loterie Intercantonale (ci-après «Swisslos»).
 
-945.3-1
-b
+<sup>2</sup> Swisslos exploite des jeux d'argent sur mandat des cantons signataires conformément à la LJAr, au CJA et à la présente convention.
 
-2
+<sup>3</sup> Swisslos est le seul exploitant de loteries et de paris sportifs de grande envergure sur le territoire des cantons signataires, en application de l'article 23, alinéa 2 LJAr.
 
-la valeur totale des lots doit représenter au moins 50 pour cent de la
-valeur d'émission.
+###### Art. 2 Versement et affectation des bénéfices nets
 
-Art. 5
-1
-Le bénéfice net de la loterie est réparti entre les cantons au prorata de la
-population établie, d'après les chiffres du dernier recensement fédéral.
-Art. 6
-1
-Le canton où est organisée la loterie perçoit pour l'autorisation d'organisation
-et l'autorisation d'exploitation au sens de l'article 2, lettre a, pour la surveillance
-de l'exploitation, la vente des billets, le tirage, la vérification du décompte ainsi
-que pour les autorisations d'exploitation au sens de l'article 2, lettre b, un
-émolument qui se monte à un pour cent de la valeur d'émission et qui est
-réparti entre les cantons selon la même clé que le bénéfice net.
-La société qui organise la loterie doit prendre en charge la présence de tiers
-pour authentification (notaire, police); l'émolument perçu revient au canton ou à
-la commune qui a mis le personnel à disposition.
-Art. 7
-1
-Les cantons s'engagent à employer leur part au bénéfice net provenant des
-loteries exclusivement au profit de buts d'utilité publique ou de bienfaisance au
-sens de l'article 3 de la loi fédérale sur les loteries et les paris professionnels 1);
-la promotion du sport est considérée comme étant d'utilité publique. Les
-recettes provenant des paris sur les courses de chevaux ne peuvent être
-utilisées que pour la promotion du sport.
-La décision concernant l'affectation de la part au bénéfice incombe à l'autorité
-compétente du canton concerné. L'affectation à des obligations de droit public
-est exclue.
+<sup>1</sup> Les cantons signataires reçoivent l'intégralité des bénéfices nets de Swisslos. Ils les affectent à des buts d'utilité publique, notamment dans les domaines culturel, social et sportif (art. 125, al. 1 LJAr).
 
-1)
+<sup>2</sup> Ils affectent une part des bénéfices nets à l'encouragement du sport national. Le montant en est fixé par la Conférence spécialisée des membres de gouvernements concernés par les jeux d'argent selon la procédure prévue à l'article 34 CJA et versé chaque année à la Fondation suisse pour l'encouragement du sport (art. 32 ss CJA).
 
-RS 935.51
+<sup>3</sup> Après déduction de la part définie à l'alinéa 2, le solde des bénéfices nets est réparti chaque année entre les cantons signataires selon les modalités décrites ci-après:
 
-3
+- a Bénéfices nets de la vente de billets: un montant fixe de 70 000 francs est versé à chaque canton, le solde est réparti en proportion de la population. Les chiffres du dernier recensement fédéral font foi.
+- b Bénéfices nets des autres jeux: 50 pour cent sont versés en proportion des mises des joueurs et 50 pour cent, en proportion de la population. Les chiffres du dernier recensement fédéral font foi.
 
-945.3-1
+<sup>4</sup> Un canton n'a droit à une part des bénéfices nets provenant d'un type de jeux que s'il ne l'a pas interdit sur son territoire en vertu de l'article 28 LJAr.
 
-Art. 8
-1
-La présente convention ne porte que sur les grandes loteries, soit celles dont
-la valeur d'émission est supérieure à 1 franc 50 par habitant du canton
-organisateur.
-Quant aux autres loteries, les cantons peuvent en autoriser l'organisation et
-l'exploitation au sens des articles 5 à 13 de la loi fédérale sur les loteries et les
-paris professionnels1), à condition
-a
-b
-c
+###### Art. 3 Représentation des cantons signataires au sein de la société coopérative
 
-de limiter l'exploitation de ces loteries au canton qui les organise;
-d'autoriser la publicité correspondante dans les quotidiens uniquement, et
-non dans les autres périodiques de la presse écrite, et
-de limiter à 1 franc 50 par habitant l'ensemble des petites loteries
-organisées au cours d'une année par le canton.
+<sup>1</sup> Chaque canton signataire délègue un membre de son gouvernement à l'assemblée générale de Swisslos.
 
-Art. 9
-1
-Pour les loteries qui se déroulent en Suisse romande, la publicité est
-autorisée dans les journaux et revues rédigés en français ou en italien, édités
-ou imprimés sur le territoire d'un canton signataire.
-Les opérations dépassant la capacité d'absorption de la région pour laquelle la
-distribution de billets a été autorisée doivent être exclues de l'autorisation.
-Art. 10
-1
-Les cantons se réservent le droit de déroger aux principes de la présente
-convention dans des cas déterminés, au profit de projets d'importance
-nationale, si les trois quarts des cantons, représentant au moins les trois quarts
-de la population globale des cantons membres, donnent leur accord.
-L'Interkantonale Landeslotterie peut constituer, à partir des gains non
-réclamés, un fonds de 100'000 francs au plus, qui sera mis à profit pour
-soutenir des actions à caractère intercantonal poursuivant des buts d'utilité
-publique.
-Pour les loteries autorisées avant l'entrée en vigueur de la présente
-convention, il est possible d'autoriser la publication dans la presse écrite des
-territoires des cantons, aux conditions fixées par la conférence des cantons
-fondateurs.
+###### Art. 4 Dispositions communes pour les petites loteries
 
-1)
+<sup>1</sup> La somme totale (contingent) des petites loteries autorisées dans un canton signataire en une année civile conformément à l'article 34 LJAr ne doit pas dépasser l'équivalent de 2,50 francs par habitant. Chaque canton a droit à un montant minimal de 100 000 francs, indépendamment de sa population.
 
-RS 935.51
+<sup>2</sup> Les parts inutilisées du contingent ne peuvent pas être transférées d'une année civile à la suivante.
 
-945.3-1
+<sup>3</sup> Elles peuvent être transférées d'un canton signataire à un autre.
 
-4
+###### Art. 5 Communication de l'utilité publique
 
-Art. 11
-1
-La présente convention entre en vigueur au moment où elle est signée par
-quatre au moins des huit cantons présents aux négociations; parmi les
-signataires doivent figurer Argovie, Bâle-Ville et Zurich. Après l'entrée en
-vigueur, les autres cantons sont invités à adhérer.
-Art. 12
-1
-Chaque canton peut dénoncer la convention pour le jour du tirage d'une
-loterie, en observant un délai de trois mois.
+<sup>1</sup> Les cantons signataires s'engagent à communiquer l'origine des subventions lors de l'octroi et à astreindre les bénéficiaires à rendre public le soutien reçu, au moins en utilisant le logo de Swisslos.
 
-(Traduction de la version de juin 1977; les 19 cantons signataires étaient alors
-Argovie, Appenzell Rhodes-Extérieures, Appenzell Rhodes-Intérieures, BâleCampagne, Bâle-Ville, Glaris, Grisons, Lucerne, Nidwald, Obwald, Saint-Gall,
-Schaffhouse, Schwytz, Soleure, Tessin, Thurgovie, Uri, Zoug et Zurich).
+###### Art. 6 Modification de la convention
 
-5
+<sup>1</sup> Toute proposition de modification doit être déposée auprès de l'assemblée générale de Swisslos. Cette dernière engage la procédure si les personnes déléguées de trois quarts des cantons signataires donnent leur accord.
 
-945.3-1
+<sup>2</sup> La modification entre en vigueur dès que tous les cantons signataires l'ont approuvée.
+
+<sup>3</sup> L'assemblée générale de Swisslos peut adopter les modifications mineures selon une procédure simplifiée, par une décision prise à l'unanimité. Elle informe préalablement les cantons de la teneur de la décision envisagée.
+
+###### Art. 7 Résiliation de la convention
+
+<sup>1</sup> La présente convention peut être résiliée par annonce à l'assemblée générale de Swisslos pour la fin d'une année civile moyennant un préavis de deux ans, mais au plus tôt pour la fin de la dixième année suivant son entrée en vigueur.
+
+<sup>2</sup> Le canton qui résilie la convention la rend caduque sur son territoire.
+
+###### Art. 8 Rapport avec le concordat sur les jeux d'argent au niveau suisse
+
+<sup>1</sup> En cas de contradiction, les dispositions du CJA priment celles de la présente convention.
+
+###### Art. 9 Entrée en vigueur de la convention
+
+<sup>1</sup> La présente convention entre en vigueur dès que tous les cantons signataires de l'IKV 1937 y ont adhéré.[^3]
+
+<sup>2</sup> L'adhésion doit être déclarée auprès de l'assemblée générale de Swisslos. Cette dernière annonce l'entrée en vigueur aux cantons et à la Confédération.
+
+###### Art. 10 Abrogation de l'IKV 1937
+
+<sup>1</sup> L'entrée en vigueur de la présente convention entraîne l'abrogation de toutes les dispositions de l'IKV 1937.
+
+###### Art. 11 Disposition finale
+
+<sup>1</sup> Swisslos révise ses statuts dans un délai de six mois à compter de l'entrée en vigueur de la présente convention.
+
+Le 20 mai 2019 Pour la CDCM (cantons alémaniques et Tessin), Andrea Bettiga, Landammann Président de la CDCM
 
 Tableau des modifications par date de décision
-Décision
-26.05.1937
 
-Entrée en
-vigueur
-01.01.2003
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-03-20
-
-945.3-1
-
-6
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 20.05.2019 | 01.01.2021 | Texte législatif | première version | 20-081 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 20.05.2019 | 01.01.2021 | première version | 20-081 |
 
-Texte législatif
-
-26.05.1937
-
-Entrée en
-vigueur
-01.01.2003
-
-Modification
-
-Référence ROB
-
-première version
-
-03-20
+[^1]: RS 101
+[^2]: RS 935.51
+[^3]: Communication de la Conférence spécialisée des membres de gouvernements concernés par la loi sur les loteries et le marché des loteries du 17 décembre 2020 (ROB 20-142 )
