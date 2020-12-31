@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "rm"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191200/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192721/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.410
 
 Ordinaziun dal persunal (OP)
-dals 12-12-2006 (versiun dals 01-10-2020)
+dals 12-12-2006 (versiun dals 01-01-2021)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin la lescha davart la
 relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun Grischun
@@ -1589,7 +1589,8 @@ a)
 trais dis per lur nozzas;
 b)
 in di per las nozzas d'agens uffants, d'agens fragliuns e dals agens geniturs;
-c) * tschintg dis per la naschientscha d'agens uffants u per l'adopziun;
+c) * diesch dis entaifer sis mais per la naschientscha d'agens uffants;
+c)bis * tschintg dis per l'adopziun;
 d)
 trais dis tar la mort da la conjugala u dal conjugal, d'agens uffants, dals agens
 geniturs u d'agens fragliuns;
@@ -2687,6 +2688,8 @@ Conclus
 22-09-2020
 22-09-2020
 22-09-2020
+24-11-2020
+24-11-2020
 
 32
 
@@ -2719,6 +2722,8 @@ Entrada en vigur
 01-10-2020
 01-10-2020
 01-10-2020
+01-01-2021
+01-01-2021
 
 Element
 Art. 47 al. 3
@@ -2749,6 +2754,8 @@ Art. 25 al. 1
 Art. 33 al. 3
 Art. 33 al. 4
 Art. 35a
+Art. 56 al. 1, c)
+Art. 56 al. 1, c)bis
 
 Modificaziun
 midada
@@ -2778,6 +2785,8 @@ integraziun
 midada
 aboliziun
 aboliziun
+integraziun
+midada
 integraziun
 
 Publicaziun en la CUL
@@ -2809,6 +2818,8 @@ Publicaziun en la CUL
 2020-040
 2020-040
 2020-040
+2020-055
+2020-055
 
 170.410
 
@@ -3338,6 +3349,8 @@ Art. 47 al. 3
 Art. 48 al. 1
 Art. 54a
 Art. 56 al. 1, c)
+Art. 56 al. 1, c)
+Art. 56 al. 1, c)bis
 Art. 56 al. 2
 Art. 56 al. 2, j)
 Art. 56 al. 2, k)
@@ -3369,6 +3382,8 @@ Conclus
 20-12-2016
 20-12-2016
 20-12-2016
+24-11-2020
+24-11-2020
 11-11-2014
 11-11-2014
 11-11-2014
@@ -3400,6 +3415,8 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
+01-01-2021
+01-01-2021
 01-01-2015
 01-01-2015
 01-01-2015
@@ -3432,6 +3449,8 @@ midada
 integraziun
 midada
 midada
+integraziun
+midada
 midada
 integraziun
 aboliziun
@@ -3462,6 +3481,8 @@ Publicaziun en la CUL
 2016-032
 2016-032
 2016-032
+2020-055
+2020-055
 2014-027
 2014-027
 2014-027
