@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.7"
 title: "Gesetz über den Datenschutz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.7/versions/902/show_as_json"
+version: "2021-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.7/versions/2019/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17664"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über den Datenschutz
 
-vom 09.11.1987 (Stand 01.07.2012)
+(TG DSG)
+
+vom 09.11.1987 (Stand 01.01.2021)
 
 # 1. Allgemeine Bestimmungen
 
@@ -103,7 +105,7 @@ vom 09.11.1987 (Stand 01.07.2012)
 
 <sup>1</sup> Personendaten dürfen an Empfänger, welche der Rechtshoheit von Staaten oder Organisationen unterliegen, die nicht Vertragspartei des Übereinkommens zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten sind, nur übermittelt werden, wenn diese Staaten oder Organisationen einen angemessenen Schutz für die beabsichtigte Datenübermittlung bieten.
 
-<sup>2</sup> Vorbehalten bleiben die Zustimmung der betroffenen Person im Einzelfall und Artikel 2 Absatz 2 des Zusatzprotokolls vom 8. November 2001 zum Abkommen gemäss Absatz 1.
+<sup>2</sup> Vorbehalten bleiben die Zustimmung der betroffenen Person im Einzelfall und Art. 2 Abs. 2 des Zusatzprotokolls vom 8. November 2001 zum Abkommen gemäss Abs. 1.
 
 ###### § 10 Weitere Einschränkungen
 
@@ -115,7 +117,7 @@ vom 09.11.1987 (Stand 01.07.2012)
 
 <sup>2</sup> Das verantwortliche Organ darf Personendaten an Private bekanntgeben, sofern zusätzlich gewährleistet ist, dass sie nicht an Dritte weitergegeben werden und dass für die Datensicherung gesorgt ist.
 
-<sup>3</sup> Werden die Personendaten ausschliesslich für nicht personenbezogene Zwecke bearbeitet, sind die §§ 4 Absatz 3 sowie 8 und 9 nicht anwendbar.
+<sup>3</sup> Werden die Personendaten ausschliesslich für nicht personenbezogene Zwecke bearbeitet, sind § 4 Abs. 3 sowie § 8 und § 9 nicht anwendbar.
 
 ###### § 12 Bearbeitung durch Dritte
 
@@ -164,7 +166,7 @@ vom 09.11.1987 (Stand 01.07.2012)
 
 <sup>1</sup> Das verantwortliche Organ legt für jede Datensammlung fest, wann Personendaten zu vernichten sind.
 
-<sup>2</sup> Vorbehalten bleiben Vorschriften des Regierungsrates über die Ablieferungspflicht an das Staatsarchiv oder an andere öffentliche Archive.
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Gesetzes über Aktenführung und Archivierung[^1]. \*
 
 # 4. Aufsicht
 
@@ -266,11 +268,11 @@ vom 09.11.1987 (Stand 01.07.2012)
 
 <sup>1</sup> Wer Personendaten im Auftrag bearbeitet und sie vorsätzlich auftragswidrig verwendet oder bekannt gibt, wird auf Antrag mit Busse bestraft.
 
-###### § 25 ...[^1]
+###### § 25 ...[^2]
 
 ###### § 26 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^2]
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^3]
 
 ABl. 49/1988
 
@@ -282,6 +284,7 @@ ABl. 49/1988
 | § 7a | 19.12.2007 | 05.12.2008 | eingefügt | 52/2007 |
 | § 9a | 19.12.2007 | 05.12.2008 | eingefügt | 52/2007 |
 | § 13a | 09.01.2012 | 01.07.2012 | geändert | 46/2011 |
+| § 16 Abs. 2 | 20.05.2020 | 01.01.2021 | geändert | 23/2020 |
 | § 17 Abs. 1 | 19.12.2007 | 05.12.2008 | geändert | 52/2007 |
 | § 17 Abs. 3 | 19.12.2007 | 05.12.2008 | geändert | 52/2007 |
 | § 18 Abs. 2 | 19.12.2007 | 05.12.2008 | geändert | 52/2007 |
@@ -296,5 +299,6 @@ ABl. 49/1988
 | Titel 6. | 19.12.2007 | 05.12.2008 | geändert | 52/2007 |
 | § 24a | 19.12.2007 | 05.12.2008 | eingefügt | 52/2007 |
 
-[^1]: Änderung bisherigen Rechtes, ABl. 1988, Seite 54.
-[^2]: In Kraft gesetzt auf den 1. Januar 1989.
+[^1]: RB 432.10
+[^2]: Änderung bisherigen Rechtes, ABl. 1988, Seite 54.
+[^3]: In Kraft gesetzt auf den 1. Januar 1989.
