@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.053.1"
 title: "RÈGLEMENT d'application de la loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/183897/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/209494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24271"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.01.2021 (Actuelle)
+Document généré le : 05.10.2021
 
 RÈGLEMENT
 850.053.1
@@ -23,7 +23,6 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu la loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles
 et les prestations cantonales de la rente-pont (LPCFam) [A]
 vu le préavis du Département de la santé et de l'action sociale
-
 arrête
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
@@ -60,13 +59,13 @@ a.
 dans un établissement médico-social, un home non médicalisé, une institution, un hôpital, ou tout
 autre établissement sanitaire ou apparenté, situé dans le canton ou hors canton ;
 
+1
+
 b.
 
 hors canton, pour accomplir une formation au sens de l'article 25, alinéa 5 de la loi fédérale
 du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS) [C] et de ses dispositions
 d'application, jusqu'à la fin de celle-ci ;
-
-1
 
 c.
 
@@ -76,7 +75,6 @@ qu'il conserve son domicile et le centre de ses intérêts au lieu où résident
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
-
 [C] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 3
@@ -130,13 +128,16 @@ reconnaître la qualité d'ayant droit aux PC Familles.
 2 Dans le calcul de la prestation complémentaire annuelle pour familles (ci-après : la PC Familles
 
 annuelle), pour chacun des enfants dont la garde est partagée de façon équivalente :
+a.
 
 3
 
-a.
-
 le montant destiné à la couverture des besoins vitaux est pris en compte par moitié sur la base du
 forfait pour le 1er enfant de la famille ;
+
+Modifié par le règlement du 10.09.2014 entré en vigueur le 01.07.2014
+
+2
 
 b.
 
@@ -146,10 +147,6 @@ c.
 
 les revenus, les frais d'obtention du revenu et la fortune personnelle de l'enfant sont pris en compte
 par moitié.
-
-Modifié par le règlement du 10.09.2014 entré en vigueur le 01.07.2014
-
-2
 
 Art. 6
 
@@ -163,9 +160,11 @@ n'excédant pas une année.
 
 Service des assurances sociales et de l'hébergement (ci-après : le SASH).
 
-3 Le Département en charge de l'action sociale (ci-après : le département) fixe par voie de directive les
+3 Le Département en charge de l'action sociale (ci-après : le département)[D] fixe par voie de directive les
 
 modalités d'application.
+
+[D] Voir l'organigramme de l'Etat de Vaud
 
 Art. 7
 
@@ -179,7 +178,6 @@ enfants recueillis au sens de l'article 3, alinéa 3, lettre c LPCFam.
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
-
 [C] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Section II
@@ -190,16 +188,21 @@ Dispositions applicables
 
 1 Les dispositions du chapitre I, lettre A, section II de l'ordonnance du 15 janvier 1971 sur les
 
-prestations complémentaires à l'assurance-vieillesse, survivant et invalidité (ci-après : OPC-AVS/AI) [D]
+prestations complémentaires à l'assurance-vieillesse, survivant et invalidité (ci-après : OPC-AVS/AI) [E]
 sont, sauf dispositions contraires de la LPCFam [A] ou du présent règlement, applicables par analogie à
 la fixation des dépenses reconnues et du revenu déterminant.
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
-
-[D] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
+[E] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
 
 survivants et invalidité (RS 831.301)
+
+4
+
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+
+3
 
 Art. 8a
 
@@ -214,15 +217,6 @@ prestation est servie.
 
 à l'aide d'une taxation fiscale, la période de calcul est celle sur laquelle se fonde la dernière taxation
 fiscale, si aucune modification de la situation économique de l'assuré n'est intervenue entre-temps.
-
-4
-6
-
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-3
-
 3 Si la personne qui sollicite l'octroi de PC Familles peut rendre vraisemblable que, durant la période
 
 pour laquelle elle demande la prestation, ses revenus déterminants seront notablement inférieurs à
@@ -255,16 +249,26 @@ Frais de loyer (art. 10, al. 1, let. b loi) 2, 6
 1 Le montant annuel des frais de logement (charges exceptées) est fixé conformément à l'article 22,
 
 alinéa 1, lettre e du règlement d'application du 26 octobre 2005 de la loi du 2 décembre 2003 sur
-l'action sociale vaudoise (ci-après : RLASV[E] ).
+l'action sociale vaudoise (ci-après : RLASV[F] ).
 2 Le parent seul avec enfant(s) est assimilé à un couple avec enfant(s).
 
 3 Lorsque le taux de vacance cantonal est inférieur à 1,5%, le département en charge de l'action sociale
 
-(ci-après : le département) peut fixer un taux de majoration des frais de loyer d'au maximum 20%.
-
-[E] Règlement du 26.10.2005 d'application de la loi du 02.12.2003 sur l'action sociale vaudoise
+(ci-après : le département)[D] peut fixer un taux de majoration des frais de loyer d'au maximum 20%.
+[D] Voir l'organigramme de l'Etat de Vaud
+[F] Règlement du 26.10.2005 d'application de la loi du 02.12.2003 sur l'action sociale vaudoise
 
 (BLV 850.051.1)
+
+6
+1
+2
+
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
+Modifié par le règlement du 02.05.2012 entré en vigueur le 01.05.2012
+Modifié par le règlement du 03.07.2013 entré en vigueur le 01.08.2013
+
+4
 
 Art. 11
 
@@ -286,18 +290,8 @@ Frais d'obtention du revenu (art. 10, al. 1, let. c loi)
 
 a.
 
-1
-2
-6
-
 les frais de repas pris à l'extérieur. Ils sont fixés à hauteur de montants forfaitaires établis par le
 département et alloués en principe au prorata de l'activité lucrative ;
-
-Modifié par le règlement du 02.05.2012 entré en vigueur le 01.05.2012
-Modifié par le règlement du 03.07.2013 entré en vigueur le 01.08.2013
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-4
 
 b.
 
@@ -342,7 +336,15 @@ majeure, respectivement CHF 29'170.- si la famille compte deux personnes majeure
 franchise est calculée en additionnant les éléments suivants :
 a.
 
+2
+4
+
 montant plafond de la franchise, soit CHF 2'400.- ;
+
+Modifié par le règlement du 03.07.2013 entré en vigueur le 01.08.2013
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+
+5
 
 b.
 
@@ -354,21 +356,15 @@ prestations cantonales de la rente-pont (BLV 850.053)
 
 Art. 14a
 
-Dessaisissement (art. 11 loi) 6
+Dessaisissement (art. 11 loi) 6, 7
 
 1 Se dessaisit la personne qui renonce à des éléments de revenus ou de fortune sans obligation
 
-juridique et sans avoir reçu en échange une contre-prestation équivalente.
+juridique et sans avoir reçu en échange une contre-prestation équivalente, selon les modalités des
+articles 15 et 17b à 17e OPC –AVS/AI[E].
+[E] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
 
-2
-4
-6
-
-Modifié par le règlement du 03.07.2013 entré en vigueur le 01.08.2013
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-5
+survivants et invalidité (RS 831.301)
 
 Art. 15
 
@@ -386,7 +382,9 @@ Aides individuelles au logement (art. 11, al. 1, let. c loi)
 
 1 Les aides financières au logement sont prises en compte lorsqu'elles sont versées sur la base du
 
-règlement cantonal du 5 septembre 2007 sur l'aide individuelle au logement.
+règlement cantonal du 5 septembre 2007 sur l'aide individuelle au logement[G].
+
+[G] Règlement du 05.09.2007 sur l'aide individuelle au logement ( BLV 840.11.3)
 
 Art. 17
 
@@ -395,9 +393,10 @@ Pensions alimentaires et avances sur pensions (art. 11, al. 1, let. d loi)
 1 Le revenu déterminant comprend les prestations d'entretien, fondées sur le droit de la famille, ainsi
 
 que les avances sur pensions dues en vertu de la loi du 10 février 2004 sur le recouvrement et les
-avances sur pensions alimentaires, à moins que le bénéficiaire ne démontre que le débiteur n'est pas
+avances sur pensions alimentaires[H], à moins que le bénéficiaire ne démontre que le débiteur n'est pas
 en mesure de verser la pension alimentaire et qu'il n'existe aucun droit à obtenir des avances sur
 pension.
+[H] Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
 
 Art. 17a
 
@@ -407,17 +406,34 @@ Allocation cantonale de maternité ou d'adoption 4
 
 déterminant, à l'exception du montant minimum de l'allocation complémentaire octroyée
 conformément à l'article 20, alinéa 4 de la loi du 23 septembre 2008 d'application de la loi fédérale sur
-les allocations familiales et sur des prestations cantonales en faveur de la famille (LVLAFam) et du
+les allocations familiales et sur des prestations cantonales en faveur de la famille (LVLAFam)[I] et du
 montant forfaitaire alloué conformément à l'article 21 LVLAFam.
+6
+7
+4
+
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
+Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+
+6
+
+[I] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+
+prestations cantonales en faveur de la famille ( BLV 836.01)
 
 Art. 17b
 
 Allocation cantonale en faveur des familles s'occupant d'un mineur handicapé à
 domicile 4
 
-1 L'allocation d'un montant mensuel variable, au sens de l'article 26, alinéa 1, lettre b) LVLAFam est
+1 L'allocation d'un montant mensuel variable, au sens de l'article 26, alinéa 1, lettre b) LVLAFam[I] est
 
 seule prise en compte à titre de revenu.
+
+[I] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+
+prestations cantonales en faveur de la famille ( BLV 836.01)
 
 Art. 18
 
@@ -425,22 +441,15 @@ Aide aux études et à la formation (art. 11, al. 1, let. f loi) 4
 
 1 Les bourses d'études versées conformément à la loi du 1 juillet 2014 sur l'aide aux études et à la
 
-formation professionnelle (LAEF)[F] et les autres subsides à la formation sont pris en compte au titre de
+formation professionnelle (LAEF)[J] et les autres subsides à la formation sont pris en compte au titre de
 revenu.
 2 Les frais liés directement aux études au sens de l'article 35 du règlement
 
-du 11 novembre 2015 d'application de la LAEF (RLAEF)[G] ne sont pas pris en compte.
-[F] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-
-[G] Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la
+du 11 novembre 2015 d'application de la LAEF (RLAEF)[K] ne sont pas pris en compte.
+[J] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
+[K] Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la
 
 formation professionnelle (BLV 416.11.1)
-
-4
-
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-
-6
 
 Art. 19
 
@@ -465,42 +474,47 @@ Allocations familiales (art. 11, al. 1, let. i loi)
 
 1 Les allocations familiales versées au titre de la loi fédérale du 24 mars 2006 sur les allocations
 
-familiales [H] , de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture [I] ou
-d'une loi cantonale correspondante [J] , pour les enfants inclus dans le calcul de la prestation
+familiales [L] , de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture [M] ou
+d'une loi cantonale correspondante[I] , pour les enfants inclus dans le calcul de la prestation
 complémentaire cantonale, sont prises en compte à titre de revenu.
 2 Les allocations de naissance ou d'adoption octroyées sur la base d'une réglementation cantonale ou
 
 communale ne sont pas prises en compte.
 
-[H] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+4
 
-[I] Loi fédérale du 20.06.1952 sur les allocations familiales dans l'agriculture (RS 836.1)
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
 
-[J] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+7
 
-prestations cantonales en faveur de la famille (RSV 836.01)
+[I] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+
+prestations cantonales en faveur de la famille ( BLV 836.01)
+[L] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[M] Loi fédérale du 20.06.1952 sur les allocations familiales dans l'agriculture (RS 836.1)
 
 Art. 22
 
-Revenu hypothétique et revenu de substitution (art. 11, al. 2 loi)
+Revenu hypothétique et revenu de substitution (art. 11, al. 2 loi) 7
 
 1 Les revenus de substitution assimilés au revenu de l'activité lucrative sont constitués des indemnités
 
 journalières au sens de l'article 19 du présent règlement, des allocations versées au titre de la loi
-du 25 septembre 1952 sur les allocations pour perte de gain en cas de service et de maternité [K] , ainsi
+du 25 septembre 1952 sur les allocations pour perte de gain en cas de service et de maternité[N] , ainsi
 que des allocations versées conformément à l'article 20 de la loi du 23 septembre 2008 d'application
 de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille
-(LVLAFam) [J] . La franchise au sens de l'article 11, alinéa 1, lettre a LPCFam [A] n'est pas appliquée à
-ces revenus de substitution.
+(LVLAFam)[I] . La franchise au sens de l'article 11, alinéa 1, lettre a LPCFam[A] n'est pas appliquée à ces
+revenus de substitution, à l'exception de ceux versés en cas de maternité et de paternité sur la base de
+la LAPG[N].
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
-[J] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
-[K] Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de
-maternité (RS 834.1)
+[I] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
 
-7
+prestations cantonales en faveur de la famille ( BLV 836.01)
+[N] Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de
+
+maternité (RS 834.1)
 
 Art. 23
 
@@ -520,8 +534,15 @@ alinéa 2, lettre b LPCFam lors de la détermination du revenu hypothétique.
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
-
 [B] Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
+
+7
+4
+
+Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+
+8
 
 Art. 24
 
@@ -563,15 +584,9 @@ Revenus et fortune déterminants (art. 12 loi)
 
 1 Les revenus et fortune déterminants sont pris en compte pour le calcul de la PC Familles annuelle
 
-selon les modalités de l'article 23 OPC-AVS/AI [D] .
+selon les modalités de l'article 23 OPC-AVS/AI [E] .
 
-4
-
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-
-8
-
-[D] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
+[E] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
 
 survivants et invalidité (RS 831.301)
 
@@ -589,6 +604,12 @@ Révision périodique (art. 12, al. 3 loi)
 1 Une révision périodique est effectuée après 12 mois depuis la notification de la décision ou depuis la
 
 notification de la dernière révision périodique.
+
+4
+
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+
+9
 
 Art. 29
 
@@ -628,14 +649,6 @@ situation est intervenu.
 revenus pris en compte dans le calcul du revenu déterminant, notamment de la part d'une assurance
 sociale cantonale ou fédérale ou de régimes sociaux.
 
-4
-6
-
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-9
-
 Section IV
 Art. 31
 
@@ -654,15 +667,25 @@ Modalités d'octroi du remboursement des frais de garde (art. 14, al. 3 et al.5 
 
 1 Pour être remboursée, la garde doit en principe être accomplie:
 
+6
+2
+4
+
 a.
 
 dans un milieu d'accueil de jour au sens de l'article 2 de la loi du 20 juin 2006 sur l'accueil de jour des
-enfants et soumis au régime d'autorisation et de surveillance de la dite loi;
+enfants[O] et soumis au régime d'autorisation et de surveillance de la dite loi;
 
 b.
 
 dans le cadre de devoirs accompagnés ou surveillés organisés par l'école, une commune ou un
 organisme reconnu d'utilité publique ;
+
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
+Modifié par le règlement du 03.07.2013 entré en vigueur le 01.08.2013
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+
+10
 
 c.
 
@@ -690,16 +713,7 @@ droit. Pour garantir une affectation conforme, il peut être versé directement 
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
-
-2
-4
-6
-
-Modifié par le règlement du 03.07.2013 entré en vigueur le 01.08.2013
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-10
+[O] Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
 
 Art. 33
 
@@ -709,6 +723,11 @@ Frais de maladie et d'invalidité (art. 15, al. 2 loi) 2, 4, 5, 6
 
 charge par d'autres assurances :
 a.
+
+2
+4
+5
+6
 
 les frais de traitements dentaire et orthodontique. Les frais de traitement dentaire sont soumis à une
 procédure d'estimation et de remboursement fixée par le département, sur la base d'une convention
@@ -721,6 +740,13 @@ sur la base de l'acceptation préalable d'une estimation d'honoraires par le mé
 exceptionnellement, des traitements commencés sans présentation d'une estimation d'honoraires
 préalable peuvent faire l'objet d'une prise en charge partielle ou totale sous réserve d'une
 acceptation du traitement effectué et de la facture par le médecin-dentiste conseil.
+
+Modifié par le règlement du 03.07.2013 entré en vigueur le 01.08.2013
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+Modifié par le règlement du 27.03.2019 entré en vigueur le 01.01.2019
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
+
+11
 
 b.
 
@@ -751,12 +777,6 @@ I. en ambulance s'ils sont intervenus en Suisse et ont notamment été occasionn
 transfert indispensable ;
 II. en transports publics au lieu de traitement médical le plus proche ou en autre moyen de transport
 lorsque la situation de handicap de la personne l'exige ;
-
-2
-4
-5
-6
-
 f.
 
 les frais liés à l'acquisition et à la location de moyens auxiliaires, pour autant qu'il s'agisse de
@@ -765,23 +785,16 @@ modèles simples et adéquats, ainsi que leur réparation ;
 g.
 
 la participation prévue par l'article 64 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie
-(LAMal) [L] aux coûts des prestations remboursées par l'assurance obligatoire des soins en vertu de
+(LAMal) [P] aux coûts des prestations remboursées par l'assurance obligatoire des soins en vertu de
 l'article 24 LAMal ;
 
 h.
 
 les coûts des soins répercutés sur le bénéficiaire en application de l'article 25a, alinéa 5 LAMal.
 
-Modifié par le règlement du 03.07.2013 entré en vigueur le 01.08.2013
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-Modifié par le règlement du 27.03.2019 entré en vigueur le 01.01.2019
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-11
-
 2 Pour chacun des membres de la famille au sens de l'article 15, alinéa 1 LPCFam [A] , le montant
 
-maximal remboursé par année correspond au montant fixé à l'article 14, alinéa 3, lettre a, ch. 3 LPC [M] .
+maximal remboursé par année correspond au montant fixé à l'article 14, alinéa 3, lettre a, ch. 3 LPC [Q] .
 3 Le remboursement doit être demandé au CRD, ou à l'agence délégataire au sens de l'article 41g, alinéa
 
 1, lettre b), dans les quinze mois à compter de la facturation, et pour autant que les frais soient
@@ -797,8 +810,10 @@ droit. Pour garantir une affectation conforme, il peut être versé directement 
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
-[L] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[M] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[P] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[Q] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+
+12
 
 Chapitre II
 Art. 34
@@ -807,7 +822,7 @@ PRESTATIONS CANTONALES DE LA RENTE-PONT
 
 Dispositions applicables 4
 
-1 Les dispositions du chapitre I, lettre A, section II de l'OPC-AVS/AI [D] sont, sauf dispositions contraires
+1 Les dispositions du chapitre I, lettre A, section II de l'OPC-AVS/AI [E] sont, sauf dispositions contraires
 
 de la LPCFam [A] ou du présent règlement, applicables par analogie à la fixation des dépenses
 reconnues et du revenu déterminant.
@@ -816,8 +831,7 @@ reconnues et du revenu déterminant.
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
-
-[D] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
+[E] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
 
 survivants et invalidité (RS 831.301)
 
@@ -826,8 +840,6 @@ Art. 35
 Composante de la rente-pont 4
 
 1 La rente-pont se compose :
-
-4
 
 a.
 
@@ -840,21 +852,18 @@ du remboursement des frais de maladie et d'invalidité, lequel s'opère conform�
 réglementation cantonale sur les prestations complémentaires à l'assurance-vieillesse, survivants et
 invalidité, applicable par analogie.
 
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-
-12
-
 Art. 35a
 
-Calcul de la rente-pont 4, 6
+Calcul de la rente-pont 4, 6, 7
 
 1 Les dépenses reconnues pour le calcul de la prestation financière de la rente-pont au sens de
 
-l'article 35, alinéa 1, lettre a), sont calculées par analogie à l'article 10 LPC. Ne sont toutefois pas pris
-en compte les montants forfaitaires pour l'assurance obligatoire des soins.
+l'article 35, alinéa 1, lettre a), sont calculées par analogie à l'article 10 LPC[R]. Ne sont toutefois pas pris
+en compte les montants pour l'assurance obligatoire des soins. au sens de l'article 10, alinéa 3, lettre d
+et frais de garde au sens de l'article 10, alinéa 3, lettre f, LPC.
 2 Le revenu déterminant pour le calcul de la prestation financière de la rente-pont au sens de l'article 35,
 
-alinéa 1, lettre a), est calculé par analogie à l'article 11 LPC. Sont en outre pris en compte :
+alinéa 1, lettre a), est calculé par analogie aux articles 11 et 11a LPC. Sont en outre pris en compte :
 a.
 
 les aides aux études et à la formation professionnelle, à l'exception des frais d'étude, d'écolage et de
@@ -867,7 +876,7 @@ la valeur de rachat des assurances sur la vie ;
 c.
 
 les capitaux relevant de la prévoyance individuelle liée et ceux déposés sous forme d'un compte
-bloqué jusqu'à l'âge ordinaire de la retraite au sens de la LAVS ;
+bloqué jusqu'à l'âge ordinaire de la retraite au sens de la LAVS[C] ;
 
 d.
 
@@ -877,7 +886,22 @@ les capitaux du 2ème pilier.
 
 CHF 500'000.-.
 
+4
+6
+7
+
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
+Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
+
+13
+
 3 Toute libération du capital entraîne un nouveau calcul.
+
+[C] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[R] Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse,
+
+survivants et invalidité (RS 831.30)
 
 Art. 36
 
@@ -913,14 +937,6 @@ aux personnes susceptibles de bénéficier de la rente-pont.
 
 solliciter l'appui de Retraites Populaires, conformément au mandat attribué par le département.
 
-4
-6
-
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-13
-
 Art. 39
 
 Cas de rigueur (art. 17 loi) 4
@@ -942,8 +958,15 @@ notification de la dernière révision périodique.
 2 Une révision extraordinaire peut être effectuée avant cette échéance en cas de modification des
 
 conditions personnelles ou financières ; les conditions et les effets de la nouvelle décision sont
-déterminés conformément à l'article 25 OPC-AVS/AI [D] , sauf dispositions contraires de la LPCFam [A]
+déterminés conformément à l'article 25 OPC-AVS/AI [E] , sauf dispositions contraires de la LPCFam [A]
 ou du présent règlement.
+
+4
+
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+
+14
+
 3 Est réservée la restitution lorsque l'obligation de renseigner a été violée, ou la révision de la décision
 
 lorsque le bénéficiaire reçoit rétroactivement des revenus pris en compte dans le calcul du revenu
@@ -952,8 +975,7 @@ régimes sociaux.
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
-
-[D] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
+[E] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
 
 survivants et invalidité (RS 831.301)
 
@@ -975,7 +997,7 @@ Centres Régionaux de Décision (CRD) (art. 1b loi) 4, 6
 
 1 Les Centres Régionaux de Décision sont les organes décisionnels décentralisés compétents pour
 
-exécuter les tâches relatives aux prestations régies par la loi et rendre les décisions y relatives, à
+exécuter les tâches relatives aux prestations régies par la loi[A] et rendre les décisions y relatives, à
 l'exception de celles prévues par l'article 27b de la loi.
 
 2 Ils peuvent déléguer, par voie conventionnelle, les tâches énumérées à l'article 41g à des agences. Les
@@ -983,13 +1005,9 @@ l'exception de celles prévues par l'article 27b de la loi.
 conventions sont soumises pour approbation au SASH.
 3 Le SASH tient à jour la liste des agences délégataires.
 
-4
-6
+[A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-14
+prestations cantonales de la rente-pont (BLV 850.053)
 
 Art. 41b
 
@@ -1005,9 +1023,17 @@ Art. 41c
 Tâches des CRD (art. 20a, 22b loi) 4, 6
 
 1 Le CRD accueille et informe le public. Il instruit les dossiers et rend les décisions.
-2 Il renseigne le requérant sur les prestations prévues par la loi et sur les prestations d'assurances
+2 Il renseigne le requérant sur les prestations prévues par la loi[A] et sur les prestations d'assurances
 
 sociales fédérales ou cantonales ou des régimes sociaux auxquelles il pourrait prétendre.
+
+4
+6
+
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
+
+15
 
 3 Il s'assure que ces demandes ont été déposées, et fait signer, cas échéant, un acte de cession pour
 
@@ -1016,14 +1042,19 @@ restitués en cas d'octroi rétroactif des aides précitées.
 4 Le CRD, en particulier dans le cadre de l'analyse ou de la révision de la demande, peut mandater le
 
 dispositif d'enquête constitué au sens de la loi du 26 mai 1965 sur l'organisation de la Caisse cantonale
-de compensation (LOCC) et conformément au règlement du 28 janvier 2004 sur les agences
-d'assurances sociales (RAAS), ou ordonner une enquête au sens de l'article 22b de la loi.
+de compensation (LOCC)[S] et conformément au règlement du 28 janvier 2004 sur les agences
+d'assurances sociales (RAAS)[T], ou ordonner une enquête au sens de l'article 22b de la loi[A].
+[A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
+
+prestations cantonales de la rente-pont (BLV 850.053)
+[S] Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (BLV 831.11)
+[T] Règlement du 28.10.2004 sur les agences d'assurances sociales ( BLV 831.15.1)
 
 Art. 41d
 
 Tâches générales des agences d'assurances sociales 4
 
-1 En plus des tâches qui leur sont assignées par l'article 4 RAAS, les agences ont les attributions
+1 En plus des tâches qui leur sont assignées par l'article 4 RAAS[T], les agences ont les attributions
 
 suivantes :
 a.
@@ -1040,7 +1071,9 @@ pourraient prétendre ;
 c.
 
 dans le cadre des tâches déléguées conformément à l'article 41g, elles peuvent faire appel au
-dispositif d'enquête constitué au sens de la LOCC et du RAAS.
+dispositif d'enquête constitué au sens de la LOCC[S] et du RAAS.
+[S] Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (BLV 831.11)
+[T] Règlement du 28.10.2004 sur les agences d'assurances sociales ( BLV 831.15.1)
 
 Art. 41e
 
@@ -1050,14 +1083,6 @@ Tâches spécifiques des agences en matière de PC Familles 4
 
 énumérées à l'article 41d, remettent au requérant, à sa demande, une attestation de passage et
 prennent rendez-vous avec le CRD.
-
-4
-6
-
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-15
 
 Art. 41f
 
@@ -1071,6 +1096,12 @@ qu'aucune omission n'a été faite dans la description des éléments nécessair
 
 pourrait prétendre au sens de l'article 41d, alinéa 3, à concurrence des montants des prestations de la
 rente-pont, qui devront être restitués en cas d'octroi rétroactif des aides précitées.
+
+4
+
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+
+16
 
 Art. 41g
 
@@ -1095,7 +1126,7 @@ Versement à la Caisse (art. 20b loi) 4, 6
 
 mois suivant pour les prestations complémentaires cantonales pour familles, pour les prestations de la
 rente-pont, pour les frais de maladie et d'invalidité et les frais de garde, déduction faite des cotisations
-prélevées au sens de l'article 23 de la loi, ainsi que pour les prestations du Comité pour l'octroi de
+prélevées au sens de l'article 23 de la loi[A], ainsi que pour les prestations du Comité pour l'octroi de
 prestations ponctuelles (ci-après : le Comité) au sens des articles 27b et 27c de la loi.
 1bis La Caisse encaisse les cotisations des employeurs, des salariés et des indépendants au sens de
 
@@ -1108,11 +1139,16 @@ l'alinéa 1bis, l'Etat peut avancer ce montant à la Caisse.
 2 La Caisse est indemnisée pour les tâches de recouvrement et les frais informatiques ainsi que pour
 
 toutes les tâches de comptabilité. Le montant et les modalités sont fixés par voie conventionnelle
-entre l'Etat, par le service en charge des assurances sociales, et la Caisse.
+entre l'Etat, par le service en charge des assurances sociales[D], et la Caisse.
 2bis Les entités informatiques chargées de l'organisation et des activités informatiques, sont
 
 indemnisées selon la convention signée avec le service en charge des assurances sociales.
 3 Abrogé.
+
+[A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
+
+prestations cantonales de la rente-pont (BLV 850.053)
+[D] Voir l'organigramme de l'Etat de Vaud
 
 Art. 42a
 
@@ -1121,14 +1157,6 @@ Versement au CRD (art. 20a, al. 5 loi) 4
 1 Chaque CRD reçoit un montant forfaitaire par équivalent plein temps, dont le montant et la dotation
 
 sont admis par le SASH.
-
-4
-6
-
-Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-16
 
 2 Ce montant indemnise le CRD pour les frais administratifs engendrés par l'application du régime, y
 
@@ -1139,6 +1167,14 @@ par voie de directive départementale.
 
 à la RAS dont dépend le CRD.
 
+4
+6
+
+Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
+
+17
+
 4 Le SASH peut conclure des conventions réglant le financement de tâches spécifiques, ainsi que les
 
 frais de formation qu'entraîne l'application du régime.
@@ -1147,7 +1183,7 @@ Art. 43
 
 Modalités relatives à la surveillance et au contrôle (art. 21 loi) 4
 
-1 Conformément à l'article 21 de la loi, le SASH peut confier à la Caisse le mandat de lui fournir,
+1 Conformément à l'article 21 de la loi[A], le SASH peut confier à la Caisse le mandat de lui fournir,
 
 notamment, l'ensemble des informations financières et relatives à la comptabilité.
 
@@ -1156,9 +1192,13 @@ notamment, l'ensemble des informations financières et relatives à la comptabil
 gestion, ainsi qu'à l'application conforme des dispositions légales.
 
 1ter Les CRD doivent en outre livrer au SASH un rapport d'activité annuel.
-2 Le département peut fixer par voie de directive les modalités d'application de la LPCFam et du présent
+2 Le département peut fixer par voie de directive les modalités d'application de la LPCFam[A] et du
 
-règlement.
+présent règlement.
+
+[A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
+
+prestations cantonales de la rente-pont (BLV 850.053)
 
 Art. 44
 
@@ -1182,9 +1222,9 @@ dans le délai imparti, ils peuvent retenir que le droit aux prestations n'est p
 4 En cas de suspicion de fraude, le CRD peut se baser, notamment, sur les renseignements du RI,
 
 conformément à l'article 3c du règlement du 26 octobre 2005 d'application de la loi du 2 décembre
-2003 sur l'action sociale vaudoise ; le CRD ou le Comité peuvent ordonner une enquête au sens de
-l'article 22b de la loi.
-5 Le service en charge des assurances sociales peut attribuer des mandats pour effectuer des
+2003 sur l'action sociale vaudoise[F] ; le CRD ou le Comité peuvent ordonner une enquête au sens de
+l'article 22b de la loi[A].
+5 Le service en charge des assurances sociales[D] peut attribuer des mandats pour effectuer des
 
 enquêtes ponctuelles.
 
@@ -1194,7 +1234,15 @@ enquêtes ponctuelles.
 Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
 Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
 
-17
+18
+
+[A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
+
+prestations cantonales de la rente-pont (BLV 850.053)
+[D] Voir l'organigramme de l'Etat de Vaud
+[F] Règlement du 26.10.2005 d'application de la loi du 02.12.2003 sur l'action sociale vaudoise
+
+(BLV 850.051.1)
 
 Art. 44a
 
@@ -1204,9 +1252,13 @@ Transmission d'informations (art. 20c loi) 4
 
 unifié (SI-RDU), au sens de l'article 12 de la loi du 9 novembre 2010 sur l'harmonisation et la
 coordination de l'octroi des prestations sociales et d'aide à la formation et logement cantonales
-vaudoises (LHPS).
+vaudoises (LHPS)[U].
 
 2 Les données peuvent être transmises aux autorités d'application des régimes sociaux cantonaux.
+
+[U] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+
+d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 
 Art. 45
 
@@ -1239,28 +1291,6 @@ prestations cantonales de la rente-pont (BLV 850.053)
 [B] Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
 [C] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
-Section II
-Art. 46
-
-Commission d'évaluation
-Commission permanente (art. 27, al.1 loi)
-
-1 La Commission d'évaluation de la LPCFam [A] (ci-après : Commission) est une commission
-
-permanente au sens de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat [N] .
-
-[A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-
-prestations cantonales de la rente-pont (BLV 850.053)
-
-[N] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-
-Art. 47
-
-Composition (art. 27, al. 2 et 3 loi)
-
-1 La Commission est composée :
-
 4
 2
 6
@@ -1269,7 +1299,28 @@ Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
 Modifié par le règlement du 03.07.2013 entré en vigueur le 01.08.2013
 Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
 
-18
+19
+
+Section II
+Art. 46
+
+Commission d'évaluation
+Commission permanente (art. 27, al.1 loi)
+
+1 La Commission d'évaluation de la LPCFam [A] (ci-après : Commission) est une commission
+
+permanente au sens de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat [V] .
+
+[A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
+
+prestations cantonales de la rente-pont (BLV 850.053)
+[V] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+
+Art. 47
+
+Composition (art. 27, al. 2 et 3 loi)
+
+1 La Commission est composée :
 
 a.
 
@@ -1323,6 +1374,8 @@ Association et information des autorités (art. 27, al. 6 loi)
 1 La Commission associe les autorités d'application de la LPCFam [A] à ses travaux selon ses besoins.
 2 Elle est renseignée par ces autorités sur toute donnée utile à son travail.
 
+20
+
 [A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
@@ -1346,8 +1399,6 @@ président est déterminante.
 4 En cas d'urgence, le président peut recourir à une procédure de décision par voie écrite.
 5 Pour ses délibérations, la Commission peut accorder aux mandataires une voix consultative.
 
-19
-
 Art. 52
 
 Rattachement (art. 27, al. 6 loi)
@@ -1366,9 +1417,9 @@ communes. Ces coûts sont imputés au budget du SASH.
 
 2 Les membres de la Commission sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les
 
-commissions [O] .
+commissions [W] .
 
-[O] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
+[W] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
 
 Section III
 Art. 53a
@@ -1389,6 +1440,12 @@ Attributions du Comité 6
 
 l'article 27b de la loi.
 
+6
+
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
+
+21
+
 2 Il décide de l'octroi et du montant des prestations mentionnées à l'article 53c, après examen des
 
 dossiers préparés par le secrétariat.
@@ -1404,13 +1461,10 @@ Conditions d'octroi (art. 27b loi) 6
 1 Dans les cas dignes d'intérêt une aide, sous la forme d'allocations ou d'indemnités, est accordée aux
 
 familles de condition modeste disposant d'un faible revenu effectif, notamment :
-
-6
-
 a.
 
 lorsque l'ayant droit ne remplit pas toutes les conditions ouvrant le droit aux prestations au sens de
-la LPCFam ou de la LVLAFam ;
+la LPCFam[A] ou de la LVLAFam[I] ;
 
 b.
 
@@ -1421,10 +1475,6 @@ c.
 
 lors d'hospitalisation ou de maladie d'un parent entraînant une perte de salaire, des frais de garde
 d'enfants ou d'autres frais analogues ;
-
-Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
-
-20
 
 d.
 
@@ -1441,6 +1491,12 @@ amélioration de leurs revenus, à cause d'un effet de seuil.
 survie de la personne est menacée ou sa qualité de vie grandement altérée, en raison de problèmes de
 santé graves et chroniques ou de maladies orphelines. Les coûts des soins ou des médicaments
 nécessaires doivent être de nature à mettre l'intéressé dans une situation difficile.
+[A] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
+
+prestations cantonales de la rente-pont (BLV 850.053)
+[I] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+
+prestations cantonales en faveur de la famille ( BLV 836.01)
 
 Art. 53d
 
@@ -1462,6 +1518,12 @@ d'allocations familiales.
 
 a à d et renseigne le Comité quant aux tâches accomplies au sens de l'alinéa 1.
 
+6
+
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
+
+22
+
 Art. 53f
 
 Tâches du secrétariat 6
@@ -1481,7 +1543,11 @@ Disposition transitoire
 1 Un arrêté du Conseil d'Etat règle, pour la période du 1er octobre au 31 décembre 2011, l'assiette et le
 
 taux des cotisations à charge des employeurs, des salariés et des indépendants au sens de
-l'article 23 LPCFam.
+l'article 23 LPCFam[I].
+
+[I] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+
+prestations cantonales en faveur de la famille ( BLV 836.01)
 
 Art. 55
 
@@ -1492,6 +1558,9 @@ Entrée en vigueur
 entre en vigueur le 1er octobre 2011.
 
 Annexes 1, 4
+1. Bareme PC Famille
+2. RLPCFam_Annexe
+
 6
 1
 4
@@ -1500,12 +1569,7 @@ Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
 Modifié par le règlement du 02.05.2012 entré en vigueur le 01.05.2012
 Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
 
-21
-
-1. Bareme PC Famille
-2. RLPCFam_Annexe
-
-22
+23
 
 Bareme PC Famille
 
