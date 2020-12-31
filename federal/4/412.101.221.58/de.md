@@ -4,743 +4,404 @@ sr: "412.101.221.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/102"
 title: "Verordnung des SBFI vom 1. Februar 2011 über die berufliche Grundbildung Veranstaltungsfachfrau/Veranstaltungsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/102/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-102-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/102/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2011-102-20210101-de-xml-2.xml"
+format: "akn"
 ---
 
 412.101.221.58
-Verordnung des SBFI
-über die berufliche Grundbildung
-Veranstaltungsfachfrau/Veranstaltungsfachmann
-mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 1. Februar 2011 (Stand am 1. Januar 2018)
 
-66500
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Veranstaltungsfachfrau/Veranstaltungsfachmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-Veranstaltungsfachfrau EFZ/
-Veranstaltungsfachmann EFZ
-Techniscéniste CFC
-Operatrice di palcoscenico AFC/
-Operatore di palcoscenico AFC
+vom 1. Februar 2011 (Stand am 1. Januar 2021)
+
+| 66500 | Veranstaltungsfachfrau EFZ/ Veranstaltungsfachmann EFZ Techniscéniste CFC Operatrice di palcoscenico AFC/ Operatore di palcoscenico AFC |
+|---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
-auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
-vom 28. September 20073 (ArGV 5),
-verordnet:4
 
-1. Abschnitt: Gegenstand und Dauer
-Art. 1
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-Berufsbild
+verordnet:*[^4]*
 
-Veranstaltungsfachfrauen auf Stufe EFZ/Veranstaltungsfachmänner auf Stufe EFZ
-beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende
-Haltungen aus:
-a.
+# 1. Abschnitt: Gegenstand und Dauer
 
-Sie bauen ton-, video- und beleuchtungstechnische Anlagen auf, richten sie
-ein und bedienen sie in bestimmten Teilen.
+###### Art. 1 Berufsbild
 
-b.
+Veranstaltungsfachfrauen auf Stufe EFZ/Veranstaltungsfachmänner auf Stufe EFZ beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
 
-Sie montieren und demontieren fachgerecht Bühnenbauten und bedienen
-bühnen- und szenentechnische Einrichtungen.
+- a.[^5] Sie installieren ton-, video-, beleuchtungs- und bühnentechnische Anlagen, richten sie ein und bedienen sie.
+- b.[^6] ...
+- c. Sie integrieren neue Medien und deren Steuerungen im Veranstaltungsbereich und setzen diese bei Bedarf in einfacherem Umfang ein.
+- d. Sie beurteilen und bewerten den Einsatz von Spezialeffekten während der Veranstaltung oder Produktion und setzen sie in Teilen ein.
+- e. Sie beurteilen die sicherheitstechnischen Einrichtungen sowie die Sicherheit der räumlichen Gegebenheiten. Ausserdem setzen sie die einschlägigen Vorschriften zur Sicherheit und zum Gesundheitsschutz in ihrer täglichen Arbeit um.
+- f. Sie arbeiten strukturiert, gewährleisten wirtschaftliche Arbeitsabläufe und einen schonenden Umgang mit allen ihnen zu Verfügung stehenden Ressourcen als auch einen aktiven Umweltschutz im Sinn eines nachhaltigen Veranstaltungsmanagements.
 
-c.
+###### Art. 2 Dauer und Beginn
 
-Sie integrieren neue Medien und deren Steuerungen im Veranstaltungsbereich und setzen diese bei Bedarf in einfacherem Umfang ein.
+<sup>1</sup> Die berufliche Grundbildung dauert 4 Jahre.
 
-d.
+<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
 
-Sie beurteilen und bewerten den Einsatz von Spezialeffekten während der
-Veranstaltung oder Produktion und setzen sie in Teilen ein.
+# 2. Abschnitt: Ziele und Anforderungen
 
-AS 2011 647
-1
-SR 412.10
-2
-SR 412.101
-3
-SR 822.115
-4
-Fassung gemäss Ziff. I 112 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+###### Art. 3 Bildungsinhalte
 
-1
+<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden, basierend auf dem Qualifikationsprofil, in Form von Handlungskompetenzen beschrieben.
 
-412.101.221.58
+<sup>2</sup> Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte eng zusammen. Sie koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
 
-Berufsbildung
-
-e.
-
-Sie beurteilen die sicherheitstechnischen Einrichtungen sowie die Sicherheit
-der räumlichen Gegebenheiten. Ausserdem setzen sie die einschlägigen Vorschriften zur Sicherheit und zum Gesundheitsschutz in ihrer täglichen Arbeit
-um.
-
-f.
-
-Sie arbeiten strukturiert, gewährleisten wirtschaftliche Arbeitsabläufe und
-einen schonenden Umgang mit allen ihnen zu Verfügung stehenden Ressourcen als auch einen aktiven Umweltschutz im Sinn eines nachhaltigen
-Veranstaltungsmanagements.
-
-Art. 2
-
-Dauer und Beginn
-
-1 Die berufliche Grundbildung dauert 4 Jahre.
-2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
-
-zuständigen Berufsfachschule.
-
-2. Abschnitt: Ziele und Anforderungen
-Art. 3
-
-Bildungsinhalte
-
-1 Die Ziele und Anforderungen der beruflichen Grundbildung werden, basierend auf
-
-dem Qualifikationsprofil, in Form von Handlungskompetenzen beschrieben.
-2 Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte eng zusammen.
-
-Sie koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
-Art. 4
-
-Handlungskompetenzen
+###### Art. 4 Handlungskompetenzen
 
 Die Ausbildung umfasst nachfolgende Handlungskompetenzbereiche mit den jeweiligen Handlungskompetenzen:
 
-2
-
-a.
-
-Aufbauen, Einrichten und Bedienen der Beleuchtungstechnik
-1. Beleuchtungspläne verstehen und anwenden;
-2. Scheinwerfer auswählen und einrichten;
-3. lichttechnische Grössen messen;
-4. Lastkomponenten auswählen, einrichten und konfigurieren;
-5. beleuchtungstechnische Zusatzgeräte auswählen und einrichten;
-6. einfache Lichtstellpulte einrichten und konfigurieren;
-7. lichttechnische Signale und Signalleiter überprüfen;
-8. Projektoren einsetzen;
-9. einfache Szenen ausleuchten und Ausleuchtungen einordnen.
-
-b.
-
-Aufbauen, Einrichten und Bedienen der Tontechnik
-1. Beschallungspläne verstehen und anwenden;
-2. Beschallungsanlage auswählen und einrichten;
-3. Funktion der Beschallungsanlage prüfen und Soundcheck durchführen;
-
-Berufliche Grundbildung Veranstaltungsfachfrau/
-Veranstaltungsfachmann mit EFZ. V des SBFI
-
-412.101.221.58
-
-4.
-5.
-6.
-7.
-8.
-
-Mikrofone auswählen und positionieren;
-Signalbearbeitungsgeräte auswählen und in die Tonanlage integrieren;
-Richtlinien für die Sprachbeschallung verstehen und anwenden;
-einfache Ton-Mischpulte einrichten, konfigurieren und bedienen;
-tontechnische Signale und Signalleiter überprüfen. Zuspieler und ihre
-Schnittstellen kennen;
-9. Toneinspielungen mit Rücksicht auf Pegel bereitstellen;
-10. mit Besonderheiten bei der Aufnahme und Nachbearbeitung von Filmund Videoton umgehen.
-c.
-
-Aufnehmen, Übertragen und Projizieren der Videotechnik
-1. Signallaufpläne von videotechnischen Einrichtungen verstehen und anwenden;
-2. grundlegende videotechnische Geräte nach Anforderungen beurteilen,
-auswählen und bereitstellen;
-3. einfache Kamerainstallationen gemäss Vorgaben einrichten, verbinden
-und testen;
-4. Datensignale mit Projektoren und Displays nach Vorgaben visualisieren;
-5. Videomaterial beurteilen, sichten und für die Veranstaltung bereitstellen;
-6. Videoregie bei Kleinproduktion einrichten und bedienen;
-7. Fehler bei verschiedenen Signalarten erkennen und beheben.
-
-d.
-
-Aufstellen, Montieren, Demontieren und Bedienen der Bühnenbauten
-1. Pläne für Bühnen- und Szenenflächen, sowie Dekorationen verstehen
-und anwenden;
-2. Pläne für temporäre Bauten verstehen und anwenden;
-3. Metall-, Kunststoff- und Holzteile bearbeiten, verbinden und sichern;
-4. Leitern, Hebezeuge und Gerüste auswählen und einsetzen;
-5. Gerüste, Tragkonstruktionen und temporäre Bauten aufbauen, sichern
-und abbauen;
-6. Bühnenaufbauten und Dekorationen aufstellen und anbringen;
-7. Stand- und Tragfähigkeit von temporären Bauten bzw. Tragwerken,
-bühnentechnischen Anlagen und Aufbauten beurteilen und Prüfungen
-veranlassen;
-8. bühnen- und szenentechnische Einrichtungen bedienen.
-
-e.
-
-Bearbeiten, Verwalten und Übertragen der Medienintegration
-1. Computer und ihre Peripherie in Betrieb nehmen;
-2. Computer an interne und externe Netze anschliessen und in Betrieb
-nehmen;
-3. Bild- und Tonaufnahmen übertragen. Norm- und Formatwandlungen
-durchführen;
-3
-
-412.101.221.58
-4.
-
-4
-
-Berufsbildung
-
-vorhandene Medien über einen Medienserver abspielen.
-
-f.
-
-Bewerten und Einsetzen der Spezialeffekte
-1. Spezialeffekte wie Rauch- oder Nebeleffekte auswählen und einsetzen;
-2. Einsatzmöglichkeiten pyrotechnischer Effekte gemäss Vorschriften
-bewerten;
-3. Einsatzmöglichkeiten für Lasereffekte gemäss Vorschriften bewerten
-4. Aufbau einer Laseranlage beurteilen.
-
-g.
-
-Beurteilen und Umsetzen der Sicherheitstechnik
-1. räumliche Gegebenheiten und Infrastruktur auf die Durchführbarkeit
-von Veranstaltungen und eingesetzter Technik bewerten;
-2. Emissionsvorschriften in der Veranstaltungsbranche anwenden;
-3. vorbeugende Massnahmen gegen Unfälle, Brände oder sonstige Gefahren umsetzen;
-4. sicherheitstechnische Einrichtungen von Veranstaltungsstätten und temporären Bauten beurteilen;
-5. Genehmigungen, Anzeigen und Rechtsgrundlagen benennen;
-6. Vorschriften des Brandschutzes anwenden, Regeln für das Verhalten
-bei Bränden formulieren und Brandbekämpfung einleiten;
-7. Arbeitssicherheits- und Unfallverhütungsvorschriften verstehen und
-anwenden;
-8. Regeln für das Verhalten bei Unfällen beschreiben und erste Massnahmen einleiten.
-
-h.
-
-Organisieren, Bereitstellen und Prüfen der Energieversorgung
-1. Bestimmungen und Sicherheitsregeln im Umgang mit elektrischen Betriebsmitteln anwenden;
-2. Schaltungsunterlagen, Blockschaltbilder und Anschlusspläne verstehen
-und anwenden;
-3. Stromkreise dimensionieren;
-4. Leitungen und Verteileinrichtungen auswählen und verlegen, Potentialausgleich herstellen;
-5. Geräte unter Beachtung der elektromagnetischen Verträglichkeit an die
-Energieversorgung anschliessen;
-6. Wirksamkeit der Schutzmassnahmen bei direktem bzw. indirektem Berühren prüfen;
-7. Energieversorgung in Bezug auf anzuschliessende Geräte sicherheitstechnisch beurteilen;
-8. Stromaggregate prüfen und in Betrieb nehmen.
+- a. Aufbauen, Einrichten und Bedienen der Beleuchtungstechnik
+  - 1. Beleuchtungspläne verstehen und anwenden;
+  - 2. Scheinwerfer auswählen und einrichten;
+  - 3. lichttechnische Grössen messen;
+  - 4. Lastkomponenten auswählen, einrichten und konfigurieren;
+  - 5. beleuchtungstechnische Zusatzgeräte auswählen und einrichten;
+  - 6. einfache Lichtstellpulte einrichten und konfigurieren;
+  - 7. lichttechnische Signale und Signalleiter überprüfen;
+  - 8. Projektoren einsetzen;
+  - 9. einfache Szenen ausleuchten und Ausleuchtungen einordnen.
+- b. Aufbauen, Einrichten und Bedienen der Tontechnik
+  - 1. Beschallungspläne verstehen und anwenden;
+  - 2. Beschallungsanlage auswählen und einrichten;
+  - 3. Funktion der Beschallungsanlage prüfen und Soundcheck durchführen;
+  - 4. Mikrofone auswählen und positionieren;
+  - 5. Signalbearbeitungsgeräte auswählen und in die Tonanlage integrieren;
+  - 6. Richtlinien für die Sprachbeschallung verstehen und anwenden;
+  - 7. einfache Ton-Mischpulte einrichten, konfigurieren und bedienen;
+  - 8. tontechnische Signale und Signalleiter überprüfen. Zuspieler und ihre Schnittstellen kennen;
+  - 9. Toneinspielungen mit Rücksicht auf Pegel bereitstellen;
+  - 10. mit Besonderheiten bei der Aufnahme und Nachbearbeitung von Film- und Videoton umgehen.
+- c. Aufnehmen, Übertragen und Projizieren der Videotechnik
+  - 1. Signallaufpläne von videotechnischen Einrichtungen verstehen und anwenden;
+  - 2. grundlegende videotechnische Geräte nach Anforderungen beurteilen, auswählen und bereitstellen;
+  - 3. einfache Kamerainstallationen gemäss Vorgaben einrichten, verbinden und testen;
+  - 4. Datensignale mit Projektoren und Displays nach Vorgaben visualisieren;
+  - 5. Videomaterial beurteilen, sichten und für die Veranstaltung bereitstellen;
+  - 6. Videoregie bei Kleinproduktion einrichten und bedienen;
+  - 7. Fehler bei verschiedenen Signalarten erkennen und beheben.
+- d. Aufstellen, Montieren, Demontieren und Bedienen der Bühnenbauten
+  - 1. Pläne für Bühnen- und Szenenflächen, sowie Dekorationen verstehen und anwenden;
+  - 2. Pläne für temporäre Bauten verstehen und anwenden;
+  - 3. Metall-, Kunststoff- und Holzteile bearbeiten, verbinden und sichern;
+  - 4. Leitern, Hebezeuge und Gerüste auswählen und einsetzen;
+  - 5. Gerüste, Tragkonstruktionen und temporäre Bauten aufbauen, sichern und abbauen;
+  - 6. Bühnenaufbauten und Dekorationen aufstellen und anbringen;
+  - 7. Stand- und Tragfähigkeit von temporären Bauten bzw. Tragwerken, bühnentechnischen Anlagen und Aufbauten beurteilen und Prüfungen veranlassen;
+  - 8. bühnen- und szenentechnische Einrichtungen bedienen.
+- e.[^7] Verwalten der Medien, Computer und Datennetze
+  - 1. einfache Computersysteme in Betrieb nehmen;
+  - 2. die Vernetzung von Computern durch einfache Netzwerkkomponenten implementieren und betreiben;
+  - 3. medienspezifische Software auf dem Computer installieren, konfigurieren und betreiben;
+  - 4. Software und Hardware für externe Daten- und Mediensteuerung auswählen und einsetzen.
+- f. Bewerten und Einsetzen der Spezialeffekte
+  - 1. Spezialeffekte wie Rauch- oder Nebeleffekte auswählen und einsetzen;
+  - 2.[^8] ...
+  - 3. Einsatzmöglichkeiten für Lasereffekte gemäss Vorschriften bewerten
+  - 4. Aufbau einer Laseranlage beurteilen.
+- g. Beurteilen und Umsetzen der Sicherheitstechnik
+  - 1. räumliche Gegebenheiten und Infrastruktur auf die Durchführbarkeit von Veranstaltungen und eingesetzter Technik bewerten;
+  - 2. Emissionsvorschriften in der Veranstaltungsbranche anwenden;
+  - 3. vorbeugende Massnahmen gegen Unfälle, Brände oder sonstige Gefahren umsetzen;
+  - 4. sicherheitstechnische Einrichtungen von Veranstaltungsstätten und temporären Bauten beurteilen;
+  - 5. Genehmigungen, Anzeigen und Rechtsgrundlagen benennen;
+  - 6. Vorschriften des Brandschutzes anwenden, Regeln für das Verhalten bei Bränden formulieren und Brandbekämpfung einleiten;
+  - 7. Arbeitssicherheits- und Unfallverhütungsvorschriften verstehen und anwenden;
+  - 8. Regeln für das Verhalten bei Unfällen beschreiben und erste Massnahmen einleiten.
+- h. Organisieren, Bereitstellen und Prüfen der Energieversorgung
+  - 1. Bestimmungen und Sicherheitsregeln im Umgang mit elektrischen Betriebsmitteln anwenden;
+  - 2. Schaltungsunterlagen, Blockschaltbilder und Anschlusspläne verstehen und anwenden;
+  - 3. Stromkreise dimensionieren;
+  - 4. Leitungen und Verteileinrichtungen auswählen und verlegen, Potentialausgleich herstellen;
+  - 5. Geräte unter Beachtung der elektromagnetischen Verträglichkeit an die Energieversorgung anschliessen;
+  - 6. Wirksamkeit der Schutzmassnahmen bei direktem bzw. indirektem Berühren prüfen;
+  - 7. Energieversorgung in Bezug auf anzuschliessende Geräte sicherheitstechnisch beurteilen;
+  - 8. Stromaggregate prüfen und in Betrieb nehmen.
+- i. Planen und Durchführen der Produktionsabläufe
+  - 1. technischen Ablauf der Veranstaltung dokumentieren;
+  - 2. Veranstaltungsorganisation mit den Beteiligten abstimmen;
+  - 3. Havariekonzepte planen und abstimmen;
+  - 4. Aufbauten an Kundinnen und Kunden übergeben und Benutzerinnen und Benutzer einweisen, Abnahmeprotokolle anfertigen;
+  - 5. Preise, Leistungen und Konditionen vergleichen;
+  - 6.[^9] einfache Ressourcenplanung vornehmen und umsetzen;
+  - 7. Urheber-, Nutzungs- und Persönlichkeitsrechte sowie Regelungen zum Datenschutz beachten.
+- j. Sicherstellen der Materialbewirtschaftung
+  - 1. Geräte und Anlagenteile auf Schäden prüfen, lagern und verwalten;
+  - 2. Geräte und Anlagenteile verpacken und transportieren;
+  - 3. Geräte und Anlagenteile gegen Witterungseinflüsse und Diebstahl sichern;
+  - 4. Reststofflogistik organisieren;
+  - 5. Werkzeuge und Hilfsmittel auswählen, bereitstellen, pflegen und prüfen.
 
-i.
+# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-Planen und Durchführen der Produktionsabläufe
-1. technischen Ablauf der Veranstaltung dokumentieren;
-2. Veranstaltungsorganisation mit den Beteiligten abstimmen;
-3. Havariekonzepte planen und abstimmen;
+###### Art. 5[^10]
 
-Berufliche Grundbildung Veranstaltungsfachfrau/
-Veranstaltungsfachmann mit EFZ. V des SBFI
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
-4.
-5.
-6.
-7.
-j.
+<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-412.101.221.58
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-Aufbauten an Kundinnen und Kunden übergeben und Benutzerinnen
-und Benutzer einweisen, Abnahmeprotokolle anfertigen;
-Preise, Leistungen und Konditionen vergleichen;
-Personaleinsatzplanung, Sachmittelplanung, Terminplanung und Kostenplanung verstehen;
-Urheber-, Nutzungs- und Persönlichkeitsrechte sowie Regelungen zum
-Datenschutz beachten.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-Sicherstellen der Materialbewirtschaftung
-1. Geräte und Anlagenteile auf Schäden prüfen, lagern und verwalten;
-2. Geräte und Anlagenteile verpacken und transportieren;
-3. Geräte und Anlagenteile gegen Witterungseinflüsse und Diebstahl sichern;
-4. Reststofflogistik organisieren;
-5. Werkzeuge und Hilfsmittel auswählen, bereitstellen, pflegen und prüfen.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 55
-1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
+# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
-dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
-und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
-ihnen.
-2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
+###### Art. 6 Anteile der Lernorte
 
-den Qualifikationsverfahren berücksichtigt.
-3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
+<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt in den beiden ersten Jahren an 3 Tagen, in den folgenden zwei Jahren an 4 Tagen pro Woche.
 
-insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen, vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
+<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 2160 Lektionen. Davon entfallen auf den Sportunterricht 240 Lektionen.
 
-Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
-werden.
-5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 38 und höchstens 41 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
 
-chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
-5
+###### Art. 7 Unterrichtssprache
 
-Fassung gemäss Ziff. II 112 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
-5
+<sup>2</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
 
-412.101.221.58
+<sup>3</sup> Die Kantone können andere Unterrichtssprachen zulassen.
 
-Berufsbildung
+# 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
-Art. 6
+###### Art. 8[^11] Bildungsplan
 
-Anteile der Lernorte
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^12] der zuständigen Organisationen der Arbeitswelt vor.
 
-1 Die Bildung in beruflicher Praxis erfolgt in den beiden ersten Jahren an 3 Tagen, in
+<sup>2</sup>
 
-den folgenden zwei Jahren an 4 Tagen pro Woche.
-2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 2160 Lektionen.
+Der Bildungsplan hat folgenden Inhalt:
 
-Davon entfallen auf den Sportunterricht 240 Lektionen.
-3 Die
+- a. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
+- b. Er beinhaltet die Lektionentafel der Berufsfachschule.
+- c. Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren Organisation und Aufteilung über die Dauer der beruflichen Grundbildung fest.
+- d. Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-überbetrieblichen Kurse umfassen insgesamt mindestens 38 und höchstens
-41 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
-keine überbetrieblichen Kurse mehr statt.
-Art. 7
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
 
-Unterrichtssprache
+###### Art. 9 Allgemeinbildung
 
-1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
-2 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer wei-
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^13] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-teren Landessprache oder in Englisch ist empfohlen.
-3 Die Kantone können andere Unterrichtssprachen zulassen.
+# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^14]
 
-5. Abschnitt: Bildungsplan und Allgemeinbildung
-Art. 8
+###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^15]
 
-Bildungsplan
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^16]
 
-1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
+- a. Veranstaltungsfachfrau EFZ/Veranstaltungsfachmann EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
+- b. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Veranstaltungsfachfrau EFZ/des Veranstaltungsfachmannes EFZ und mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet;
+- c. einschlägiger Abschluss der höheren Berufsbildung;
+- d. einschlägiger Abschluss einer Fachhochschule oder universitären Hochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
 
-verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt
-ist.
-2 Der Bildungsplan führt die Handlungskompetenzen nach Artikel 4 wie folgt näher
+###### Art. 11[^17] Höchstzahl der Lernenden
 
-aus:
-a.
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
-Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-b.
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
 
-Er bestimmt die Kenntnisse, Fähigkeiten und Haltungen (Ressourcen), welche notwendig sind, um in den verschiedenen Situationen am Arbeitsplatz
-kompetent zu handeln.
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
-c.
+<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen[^18]
 
-3 Der Bildungsplan legt überdies fest:
+###### Art. 12[^19] Lerndokumentation
 
-6
+<sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
-a.
+<sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.
 
-die curriculare Gliederung der beruflichen Grundbildung;
+###### Art. 12a[^20] Bildungsbericht
 
-b.
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
-die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
-und ihre Organisation;
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.
 
-c.
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
 
-die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+<sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-Berufliche Grundbildung Veranstaltungsfachfrau/
-Veranstaltungsfachmann mit EFZ. V des SBFI
+###### Art. 13 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^21]
 
-412.101.221.58
+<sup>1</sup> Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
+###### Art. 14 Leistungsdokumentation in den überbetrieblichen Kursen[^22]
 
-lichen Grundbildung mit Titel, Datum und Bezugsquelle.
-Art. 9
+<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
 
-Allgemeinbildung
+<sup>2</sup> Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 18 Absatz 3.
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
-20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
-Grundbildung.
+# 8. Abschnitt: Qualifikationsverfahren
 
-6. Abschnitt:
-Anforderungen an die Anbieter der betrieblich organisierten
-Grundbildung
-Art. 10
+###### Art. 15 Zulassung
 
-Fachliche Mindestanforderungen an Berufsbildnerinnen
-und Berufsbildner
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
-eine der folgenden Qualifikationen verfügt:
-a.
+- a. nach den Bestimmungen dieser Verordnung;
+- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+- c.
+  ausserhalb eines geregelten Bildungsganges und:
+  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+  - 2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der Veranstaltungsfachfrau EFZ/des Veranstaltungsfachmannes EFZ erworben hat,
+  - 3.[^23] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
-Veranstaltungsfachfrau EFZ/Veranstaltungsfachmann EFZ mit mindestens
-3 Jahren beruflicher Praxis im Lehrgebiet;
+###### Art. 16 Gegenstand der Qualifikationsverfahren
 
-b.
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach Artikel 4 erworben worden sind.
 
-eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Veranstaltungsfachfrau
-EFZ/des Veranstaltungsfachmannes EFZ und mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet;
+###### Art. 17 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
 
-c.
+<sup>1</sup>
 
-einschlägiger Abschluss der höheren Berufsbildung;
+Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-d.
+- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 8 Stunden oder als individuelle praktische Arbeit (IPA) im Umfang von 16–40 Stunden. Die zuständige kantonale Behörde entscheidet in Absprache mit der zuständigen Organisation der Arbeitswelt über die Prüfungsform. Der Qualifikationsbereich praktische Arbeit wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation, die Fachliteratur und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+- b. Berufskenntnisse, im Umfang von 3–4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1/2 Stunde.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^24] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-einschlägiger Abschluss einer Fachhochschule oder universitären Hochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
+<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
-Art. 11
+###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
 
-Höchstzahl der Lernenden
+<sup>1</sup>
 
-1 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-a.
+- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
+- b. die Gesamtnote 4 oder höher erreicht wird.
 
-eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
+<sup>2</sup>
 
-b.
+Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten aus der Summe der Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
 
-zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+- a. praktische Arbeit: 30 %;
+- b. Berufskenntnisse: 20 %;
+- c. Allgemeinbildung: 20 %;
+- d. Erfahrungsnote: 30 %.
 
-2 Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so
+<sup>3</sup>
 
-kann eine weitere lernende Person ihre Bildung beginnen.
-3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
+Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der Noten für:
 
-2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
-Betrieb ausgebildet werden.
-6
+- a. den berufskundlichen Unterricht;
+- b. die überbetrieblichen Kurse.
 
-SR 412.101.241
+<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten des berufskundlichen Unterrichts.[^25]
 
-7
+<sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
 
-412.101.221.58
+###### Art. 19 Wiederholungen
 
-Berufsbildung
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
 
-4 Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich
+<sup>2</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Note beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
-5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
+<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+###### Art. 20 Spezialfall
 
-7. Abschnitt: Lern- und Leistungsdokumentation
-Art. 12
+<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
 
-Im Betrieb
+<sup>2</sup>
 
-1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
-2 Die
+- a. praktische Arbeit: 50 %
+- b. Berufskenntnisse: 30 %;
+- c. Allgemeinbildung: 20 %.
 
-Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
-Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+# 9. Abschnitt: Ausweise und Titel
 
-3 Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person
+###### Art. 21
 
-in einem Bildungsbericht fest.
-Art. 13
+<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-In der schulischen Bildung und in der schulisch organisierten
-Grundbildung
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Veranstaltungsfachfrau EFZ» oder «Veranstaltungsfachmann EFZ» zu führen.[^26]
 
-1 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
+<sup>3</sup>
 
-Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
-Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
-Art. 14
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so wird im Notenausweis aufgeführt:
 
-Im überbetrieblichen Kurs
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 20 Absatz 1, die Erfahrungsnote.
 
-1 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Ler-
+# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
 
-nenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
-2 Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die
+###### Art. 22[^27]
 
-Berechnung der Erfahrungsnote nach Artikel 18 Absatz 3.
+<sup>1</sup>
 
-8. Abschnitt: Qualifikationsverfahren
-Art. 15
+Die Schweizerische Kommission für Berufsentwicklung und Qualität fürVeranstaltungsfachfrau und Veranstaltungsfachmann EFZ setzt sich zusammen aus:
 
-Zulassung
+- a. fünf bis neun Vertreterinnen und Vertretern des Schweizer Verbands technischer Bühnen- und Veranstaltungsberufe (svtb/astt), des Verbands «Association romande technique organisation spectacle» (artos) und von branchennahen Organisationen der Arbeitswelt;
+- b. zwei Vertreterinnen oder Vertretern der Fachlehrerschaft;
+- c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
-erworben hat:
+<sup>2</sup> Für die Zusammensetzung gilt überdies:
 
-8
+a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
 
-a.
+b. Die Sprachregionen müssen gebührend vertreten sein.
 
-nach den Bestimmungen dieser Verordnung;
+<sup>3</sup> Die Kommission konstituiert sich selbst.
 
-b.
+<sup>4</sup>
 
-in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+Sie hat insbesondere folgende Aufgaben:
 
-Berufliche Grundbildung Veranstaltungsfachfrau/
-Veranstaltungsfachmann mit EFZ. V des SBFI
+- a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
+- c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
+- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.
 
-c.
+# 11. Abschnitt: Schlussbestimmungen
 
-412.101.221.58
+###### Art. 22a[^28] Übergangsbestimmungen zur Änderung vom 16. November 2020 und erstmalige Anwendung einzelner geänderter Bestimmungen
 
-ausserhalb eines geregelten Bildungsganges und:
-1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der
-Veranstaltungsfachfrau EFZ/des Veranstaltungsfachmannes EFZ erworben hat,
-3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Art. 16)
-gewachsen zu sein.
+<sup>1</sup> Lernende, die ihre Bildung als Veranstaltungsfachfrau oder Veranstaltungsfachmann EFZ vor dem Inkrafttreten der Änderung vom 16. November 2020 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2026.
 
-Art. 16
+<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Veranstaltungsfachfrau und Veranstaltungsfachmann EFZ bis zum 31. Dezember 2026 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
 
-Gegenstand der Qualifikationsverfahren
+###### Art. 23 Inkrafttreten
 
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
-nach Artikel 4 erworben worden sind.
-Art. 17
+<sup>1</sup> Diese Verordnung tritt am 1. März 2011 in Kraft.
 
-Umfang und Durchführung des Qualifikationsverfahrens
-mit Abschlussprüfung
+<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21) treten am 1. Januar 2015 in Kraft.
 
-1 Im
-
-Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden
-Qualifikationsbereiche wie folgt geprüft:
-a.
-
-Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang
-von 8 Stunden oder als individuelle praktische Arbeit (IPA) im Umfang von
-16–40 Stunden. Die zuständige kantonale Behörde entscheidet in Absprache
-mit der zuständigen Organisation der Arbeitswelt über die Prüfungsform.
-Der Qualifikationsbereich praktische Arbeit wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig
-ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation, die Fachliteratur und die
-Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet
-werden.
-
-b.
-
-Berufskenntnisse, im Umfang von 3–4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende
-Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird
-eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1/2 Stunde.
-
-c.
-
-Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20067 über die Mindestvorschriften für die
-Allgemeinbildung in der beruflichen Grundbildung.
-
-2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
-
-oder -experten die Leistungen.
-
-7
-
-SR 412.101.241
-
-9
-
-412.101.221.58
-Art. 18
-
-Berufsbildung
-
-Bestehen, Notenberechnung, Notengewichtung
-
-1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
-
-a.
-
-der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
-bewertet wird; und
-
-b.
-
-die Gesamtnote 4 oder höher erreicht wird.
-
-2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
-
-Noten aus der Summe der Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
-a.
-
-praktische Arbeit: 30 %;
-
-b.
-
-Berufskenntnisse: 20 %;
-
-c.
-
-Allgemeinbildung: 20 %;
-
-d.
-
-Erfahrungsnote: 30 %.
-
-3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
-
-der Noten für:
-a.
-
-den berufskundlichen Unterricht;
-
-b.
-
-die überbetrieblichen Kurse.
-
-4 Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe
-
-Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
-5 Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note
-
-gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
-Art. 19
-
-Wiederholungen
-
-1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
-
-Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
-wiederholen.
-2 Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wieder-
-
-holt, so wird die bisherige Note beibehalten. Wird der berufskundliche Unterricht
-während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der
-Erfahrungsnote nur die neuen Noten.
-3 Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen
-
-wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
-
-10
-
-Berufliche Grundbildung Veranstaltungsfachfrau/
-Veranstaltungsfachmann mit EFZ. V des SBFI
-
-Art. 20
-
-412.101.221.58
-
-Spezialfall
-
-1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
-
-Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
-2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
-
-tet:
-a.
-
-praktische Arbeit: 50 %
-
-b.
-
-Berufskenntnisse: 30 %;
-
-c.
-
-Allgemeinbildung: 20 %.
-
-9. Abschnitt: Ausweise und Titel
-Art. 21
-1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
-2 Das
-
-Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Veranstaltungsfachfrau EFZ/Veranstaltungsfachmann EFZ» zu führen.
-
-3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
-
-erworben worden, so wird im Notenausweis aufgeführt:
-a.
-
-die Gesamtnote;
-
-b.
-
-die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
-dem Vorbehalt von Artikel 20 Absatz 1, die Erfahrungsnote.
-
-10. Abschnitt:
-Schweizerische Kommission für Berufsentwicklung und Qualität
-Art. 22
-1 Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich
-
-zusammen aus:
-a.
-
-5–9 Vertreterinnen oder Vertretern des Schweizer Verband technischer
-Bühnen- und Veranstaltungsberufe (SVTB/ASTT), l’association Artos und
-branchennahen Organisationen der Arbeitswelt;
-
-b.
-
-2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
-
-c.
-
-je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
-
-2 Die Sprachregionen müssen gebührend vertreten sein.
-3 Die Kommission konstituiert sich selbst.
-
-11
-
-412.101.221.58
-
-Berufsbildung
-
-4 Die Kommission hat folgende Aufgaben:
-
-a.
-
-Sie passt den Bildungsplan nach Artikel 8 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens
-aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen
-der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
-
-b.
-
-Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die
-Handlungskompetenzen nach Artikel 4, betreffen.
-
-11. Abschnitt: Schlussbestimmungen
-Art. 23
-
-Inkrafttreten
-
-1 Diese Verordnung tritt am 1. März 2011 in Kraft.
-2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21)
-
-treten am 1. Januar 2015 in Kraft.
-
-12
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 112 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^6]: Aufgehoben durch Ziff. I der V des SBFI vom 16. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5211).
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^8]: Aufgehoben durch Ziff. I der V des SBFI vom 16. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5211).
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^10]: Fassung gemäss Ziff. II 112 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^12]: Der Bildungsplan vom 1. Febr. 2011 (Stand 1. Jan. 2021) ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^13]: SR 412.101.241
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^15]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^18]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^20]: Eingefügt durch Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^21]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^22]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^23]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^24]: SR 412.101.241
+[^25]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^26]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^27]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
+[^28]: Eingefügt durch Ziff. I der V des SBFI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5211).
