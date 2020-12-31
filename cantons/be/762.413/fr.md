@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/131171/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192545/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales des transports (OCRT)
-du 24.10.2007 (état au 01.01.2020)
+du 24.10.2007 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéas 1 et 3 de la loi du 16 mars 1998 sur les communes
@@ -179,9 +179,8 @@ Art. A1-2 * Conférence régionale des transports de la Haute-Argovie (CRT
 Communes de la CRT 2 / Conférence régionale de la Haute-Argovie:
 Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
 Busswil bei Melchnau, Dürrenroth (au plus tard jusqu'au 31.12.2009), Eriswil,
-Farnern, Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil, Inkwill, Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE),
-Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei
-Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wynau, Wyssachen. *
+Farnern, Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil, Inkwill, Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen,
+Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wynau, Wyssachen. *
 Art. A1-3 * Conférence régionale des transports de l'Emmental (CRT 3) /
 Conférence régionale de l'Emmental
 1
@@ -206,8 +205,7 @@ Grosshöchstetten (au plus tard jusqu'au 31.12.2009), Hasle bei Burgdorf, Häutl
 tard jusqu'au 31.12.2009), Hindelbank (au plus tard dès le 1.1.2010) 3), Höchstetten, Kernenried (au plus tard dès le 1.1.2010) 4), Kirchberg (BE), Konolfingen
 (au plus tard jusqu'au 31.12.2009), Koppigen, Krauchthal (au plus tard dès le
 1.1.2010)5), Landiswil (au plus tard jusqu'au 31.12.2009), Langnau im Emmental, Lauperswil, Linden (au plus tard jusqu'au 31.12.2009), Lützelflüh, Lyssach,
-Mirchel (au plus tard jusqu'au 31.12.2009), Mötschwil, Niederhünigen (au plus
-tard jusqu'au 31.12.2009), Oberburg, Oberdiessbach (au plus tard jusqu'au
+Mirchel (au plus tard jusqu'au 31.12.2009), Niederhünigen (au plus tard jusqu'au 31.12.2009), Oberburg, Oberdiessbach (au plus tard jusqu'au
 31.12.2009), Oberhünigen (au plus tard jusqu'au 31.12.2009), Oberthal (au
 plus tard jusqu'au 31.12.2009), Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei Lyssach, Schangnau,
 Schlosswil (au plus tard jusqu'au 31.12.2009), Signau, Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Walkringen (au plus tard jusqu'au
@@ -250,10 +248,10 @@ tard dès le 1.1.2010)11), Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwil
 1.1.2010)12), Niedermuhlern, Oberbalm, Oberdiessbach (au plus tard dès le
 1.1.2010)13), Oberhünigen (au plus tard dès le 1.1.2010) 14), Oberthal (au plus
 tard dès le 1.1.2010)15), Oppligen, Ostermundigen, Rapperswil (BE) (au plus
-tard jusqu'au 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schüpfen (au plus tard jusqu'au 31.12.2009), Schwarzenburg, Stettlen,
-Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (au
-plus tard dès le 1.1.2010)16), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei
-Bern, Worb, Zäziwil (au plus tard dès le 1.1.2010)17), Zollikofen, Zuzwil (BE). *
+tard jusqu'au 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rüschegg,
+Schüpfen (au plus tard jusqu'au 31.12.2009), Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (au plus
+tard dès le 1.1.2010)16), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern,
+Worb, Zäziwil (au plus tard dès le 1.1.2010)17), Zollikofen, Zuzwil (BE). *
 1)
 
 auparavant: CRT Emmental
@@ -350,6 +348,9 @@ Décision
 06.11.2019
 06.11.2019
 06.11.2019
+14.10.2020
+14.10.2020
+16.12.2020
 
 Entrée en vigueur
 01.01.2008
@@ -378,6 +379,9 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -411,8 +415,14 @@ Art. A1-4 al. 1
 Art. A1-2 al. 1
 Art. A1-4 al. 1
 Art. A1-5 al. 1
+Art. A1-2 al. 1
+Art. A1-3 al. 1
+Art. A1-4 al. 1
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -465,6 +475,9 @@ modifié
 19-068
 19-068
 19-068
+20-104
+20-104
+20-141
 
 9
 
@@ -486,10 +499,13 @@ Art. A1-2 al. 1
 Art. A1-2 al. 1
 Art. A1-2 al. 1
 Art. A1-2 al. 1
+Art. A1-2 al. 1
 Art. A1-3
 Art. A1-3 al. 1
 Art. A1-3 al. 1
+Art. A1-3 al. 1
 Art. A1-4
+Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
@@ -513,9 +529,11 @@ Art. A1-6
 11.11.2009
 28.10.2015
 06.11.2019
+14.10.2020
 06.11.2013
 15.10.2008
 28.10.2015
+14.10.2020
 13.11.2013
 15.10.2008
 11.11.2009
@@ -525,6 +543,7 @@ Art. A1-6
 22.11.2017
 28.11.2018
 06.11.2019
+16.12.2020
 06.11.2013
 06.11.2019
 06.11.2013
@@ -541,9 +560,11 @@ Entrée en vigueur
 01.01.2010
 01.01.2016
 01.01.2020
+01.01.2021
 01.01.2014
 01.01.2010
 01.01.2016
+01.01.2021
 01.01.2014
 01.01.2010
 01.01.2010
@@ -553,6 +574,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2014
 01.01.2020
 01.01.2014
@@ -562,6 +584,9 @@ Modification
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -599,9 +624,11 @@ modifié
 09-142
 15-89
 19-068
+20-104
 13-98
 08-115
 15-89
+20-104
 13-101
 08-115
 09-142
@@ -611,6 +638,7 @@ modifié
 17-063
 18-101
 19-068
+20-141
 13-98
 19-068
 13-98

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/131171/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die regionalen Verkehrskonferenzen (RVKV)
-vom 24.10.2007 (Stand 01.01.2020)
+vom 24.10.2007 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absätze 1 und 3 des Gemeindegesetzes vom 16. März
@@ -175,10 +175,8 @@ Gemeinden der RVK 2 / Regionalkonferenz Oberaargau:
 Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
 Busswil bei Melchnau, Dürrenroth (bis spätestens 31.12.2009), Eriswil, Farnern, Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil, Inkwill,
 Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp,
-Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach,
-Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei Wangen,
-Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wynau,
-Wyssachen. *
+Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei Wangen, Walterswil
+(BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wynau, Wyssachen. *
 Art. A1-3 * Regionale Verkehrskonferenz Emmental (RVK 3) / Regionalkonferenz Emmental
 1
 Gemeinden der RVK 3 / Regionalkonferenz Emmental:
@@ -201,7 +199,7 @@ Freimettigen (bis spätestens 31.12.2009), Grosshöchstetten (bis spätestens
 31.12.2009), Hasle bei Burgdorf, Häutligen (bis spätestens 31.12.2009), Heimiswil, Hellsau, Herbligen (bis spätestens 31.12.2009), Hindelbank (spätestens
 ab 1.1.2010)3), Höchstetten, Kernenried (spätestens ab 1.1.2010) 4), Kirchberg
 (BE), Konolfingen (bis spätestens 31.12.2009), Koppigen, Krauchthal (spätestens ab 1.1.2010)5), Landiswil (bis spätestens 31.12.2009), Langnau im Emmental, Lauperswil, Linden (bis spätestens 31.12.2009), Lützelflüh, Lyssach,
-Mirchel (bis spätestens 31.12.2009), Mötschwil, Niederhünigen (bis spätestens
+Mirchel (bis spätestens 31.12.2009), Niederhünigen (bis spätestens
 31.12.2009), Oberburg, Oberdiessbach (bis spätestens 31.12.2009), Oberhünigen (bis spätestens 31.12.2009), Oberthal (bis spätestens 31.12.2009), Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei Lyssach, Schangnau, Schlosswil (bis spätestens 31.12.2009), Signau, Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Walkringen
 (bis spätestens 31.12.2009), Wiler bei Utzenstorf, Willadingen, Wynigen, Zäziwil (bis spätestens 31.12.2009), Zielebach. *
 Art. A1-4 * Regionale Verkehrskonferenz Bern-Mittelland (RVK 4) / Regionalkonferenz Bern-Mittelland
@@ -236,10 +234,8 @@ Kriechenwil, Landiswil (spätestens ab 1.1.2010)10), Laupen, Linden (spätestens
 ab 1.1.2010)11), Mattstetten, Meikirch, Mirchel (spätestens ab 1.1.2010) 12),
 Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri
 bei Bern, Neuenegg, Niederhünigen (spätestens ab 1.1.2010) 13), Niedermuhlern, Oberbalm, Oberdiessbach (spätestens ab 1.1.2010) 14), Oberhünigen (spätestens ab 1.1.2010)15), Oberthal (spätestens ab 1.1.2010) 16), Oppligen, Ostermundigen, Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg, Rubigen,
-Rüeggisberg, Rümligen, Rüschegg, Schüpfen (bis spätestens 31.12.2009),
-Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald
-(BE), Walkringen (spätestens ab 1.1.2010) 17), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil (spätestens ab 1.1.2010) 18), Zollikofen,
-Zuzwil (BE). *
+Rüeggisberg, Rüschegg, Schüpfen (bis spätestens 31.12.2009), Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (spätestens ab 1.1.2010)17), Wichtrach, Wiggiswil, Wileroltigen, Wohlen
+bei Bern, Worb, Zäziwil (spätestens ab 1.1.2010)18), Zollikofen, Zuzwil (BE). *
 
 1)
 
@@ -337,6 +333,9 @@ Beschluss
 06.11.2019
 06.11.2019
 06.11.2019
+14.10.2020
+14.10.2020
+16.12.2020
 
 Inkrafttreten
 01.01.2008
@@ -365,6 +364,9 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -393,9 +395,15 @@ Art. A1-4 Abs. 1
 Art. A1-2 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-5 Abs. 1
+Art. A1-2 Abs. 1
+Art. A1-3 Abs. 1
+Art. A1-4 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -449,6 +457,9 @@ BAG-Fundstelle
 19-068
 19-068
 19-068
+20-104
+20-104
+20-141
 
 9
 
@@ -467,10 +478,13 @@ Art. A1-2 Abs. 1
 Art. A1-2 Abs. 1
 Art. A1-2 Abs. 1
 Art. A1-2 Abs. 1
+Art. A1-2 Abs. 1
 Art. A1-3
 Art. A1-3 Abs. 1
 Art. A1-3 Abs. 1
+Art. A1-3 Abs. 1
 Art. A1-4
+Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
@@ -495,9 +509,11 @@ Beschluss
 11.11.2009
 28.10.2015
 06.11.2019
+14.10.2020
 06.11.2013
 15.10.2008
 28.10.2015
+14.10.2020
 13.11.2013
 15.10.2008
 11.11.2009
@@ -507,6 +523,7 @@ Beschluss
 22.11.2017
 28.11.2018
 06.11.2019
+16.12.2020
 06.11.2013
 06.11.2019
 06.11.2013
@@ -523,9 +540,11 @@ Inkrafttreten
 01.01.2010
 01.01.2016
 01.01.2020
+01.01.2021
 01.01.2014
 01.01.2010
 01.01.2016
+01.01.2021
 01.01.2014
 01.01.2010
 01.01.2010
@@ -535,12 +554,16 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2014
 01.01.2020
 01.01.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -579,9 +602,11 @@ BAG-Fundstelle
 09-142
 15-89
 19-068
+20-104
 13-98
 08-115
 15-89
+20-104
 13-101
 08-115
 09-142
@@ -591,6 +616,7 @@ BAG-Fundstelle
 17-063
 18-101
 19-068
+20-141
 13-98
 19-068
 13-98
