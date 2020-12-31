@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "421.100"
 title: "Legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli istituti di ricerca"
 lang: "it"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183104/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192948/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22915"
 format: "pdf"
 ---
@@ -301,21 +301,20 @@ Art. 1335 1L’USI è costituita:36
 a) dall’Accademia di architettura;
 b) dalla Facoltà di scienze economiche;
 c) dalla Facoltà di comunicazione, cultura e società;37
-d) dalla Facoltà di scienze informatiche;
+d) dalla Facoltà di scienze informatiche e dall’affiliato Istituto Ricerche Solari;38
 e) dalla Facoltà di scienze biomediche e dagli affiliati Istituto di ricerca in biomedicina e Istituto
-oncologico di ricerca.38
-2La SUPSI è costituita di dipartimenti con cicli di studio nei settori:39
+oncologico di ricerca.39
+2La SUPSI è costituita di dipartimenti con cicli di studio nei settori:40
 a) della costruzione e del territorio;
 b) dell’informatica, dell’elettronica e delle tecnologie di produzione;
 c) dell’arte applicata;
 d) dell’economia;
 e) del lavoro sociale;
-f) del teatro;40
-g) della musica;41
-h) delle formazioni sanitarie;42
+f) del teatro;41
+g) della musica;42
+h) delle formazioni sanitarie;43
 i)
-della formazione dei docenti (Alta scuola pedagogica).43
-
+della formazione dei docenti (Alta scuola pedagogica).44
 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2006,
 14.
 32 Cpv. introdotto dalla L 24.11.2014; in vigore dal 1.2.2015 - BU 2015, 9.
@@ -325,13 +324,14 @@ Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; preced
 2002, 501.
 36 Frase introduttiva modificata dalla L 9.12.2019; in vigore dal 1.3.2020 - BU 2020, 50.
 37 Lett. modificata dalla L 9.12.2019; in vigore dal 1.3.2020 - BU 2020, 50.
-38 Cpv. modificato dalla L 10.10.2016; in vigore dal 1.1.2017 - BU 2016, 484; precedenti modifiche: BU
+38 Lett. modificata dalla L 18.2.2020; in vigore dal 1.1.2021 - BU 2020, 147.
+39 Cpv. modificato dalla L 10.10.2016; in vigore dal 1.1.2017 - BU 2016, 484; precedenti modifiche: BU
 2010, 208; BU 2015, 9.
-39 Cpv. introdotto dalla lett. a) alla lett. e) dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14.
-40 Lett. introdotta dalla L 21.3.2006; in vigore dal 12.5.2006 - BU 2006, 161.
-41 Lett. introdotta dalla L 21.3.2006; in vigore dal 12.5.2006 - BU 2006, 162.
-42 Lett. introdotta dalla L 19.6.2006; in vigore dal 18.8.2006 - BU 2006, 297 e 309.
-43 Lett. introdotta dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 201.
+40 Cpv. introdotto dalla lett. a) alla lett. e) dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14.
+41 Lett. introdotta dalla L 21.3.2006; in vigore dal 12.5.2006 - BU 2006, 161.
+42 Lett. introdotta dalla L 21.3.2006; in vigore dal 12.5.2006 - BU 2006, 162.
+43 Lett. introdotta dalla L 19.6.2006; in vigore dal 18.8.2006 - BU 2006, 297 e 309.
+44 Lett. introdotta dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 201.
 31
 
 5
@@ -345,10 +345,10 @@ a) svolgimento delle pratiche professionali e della parte applicativa della form
 b) accesso a dati, classi e docenti per la ricerca;
 c) sviluppo della formazione continua e aggiornamento per i docenti delle scuole;
 d) coordinamento fra domanda e offerta per le abilitazioni all’insegnamento in materie specifiche.
-44
+45
 
-Protezione della denominazione45
-Art. 1446 1Nessun altro ente, pubblico o privato, può assumere nel Cantone le denominazioni
+Protezione della denominazione46
+Art. 1447 1Nessun altro ente, pubblico o privato, può assumere nel Cantone le denominazioni
 «Università della Svizzera italiana» e «Scuola universitaria professionale della Svizzera italiana».
 2È necessaria l’autorizzazione del Consiglio di Stato per usare le denominazioni «università»,
 «scuola universitaria professionale», «alta scuola pedagogica» ed altri nomi derivati o affini da parte
@@ -360,22 +360,22 @@ d’applicazione.
 5L’autorizzazione alla denominazione universitaria è concessa unicamente a scuole di livello
 terziario che dispongono di un accreditamento istituzionale da parte del Consiglio svizzero di
 accreditamento su proposta dell’Agenzia svizzera di accreditamento o di un’altra agenzia svizzera
-o estera da esso riconosciuta.47
+o estera da esso riconosciuta.48
 6Per le scuole che hanno iniziato la procedura di accreditamento può venire concessa
 un’autorizzazione alla denominazione universitaria provvisoria di una durata massima di due anni a
 condizione che l’autorità di accreditamento sia entrata in materia. Ulteriori criteri per l’ottenimento,
 l’utilizzo e i limiti di rinnovo dell’autorizzazione provvisoria sono stabiliti dal regolamento
-d’applicazione.48
+d’applicazione.49
 7La scuola autorizzata in via provvisoria o definitiva è tenuta a informare compiutamente i terzi
 sull’effettivo valore dell’autorizzazione alla denominazione universitaria. Il Consiglio di Stato adotta
 i necessari provvedimenti in caso d’inadempienza, fino alla revoca dell’autorizzazione.
 8Il Cantone pubblica un elenco aggiornato e completo delle scuole residenti sul territorio che
 erogano titoli accademici, specificandone lo status di accreditamento.
-9…49
+9…50
 10In caso di abuso della denominazione sono applicabili le sanzioni penali previste dalla legge
-federale. L’azione penale compete al Ministero pubblico.50
+federale. L’azione penale compete al Ministero pubblico.51
 Proprietà intellettuale
-Art. 14a51 1L’USI e la SUPSI sono titolari dei diritti di proprietà intellettuali di tutte le creazioni
+Art. 14a52 1L’USI e la SUPSI sono titolari dei diritti di proprietà intellettuali di tutte le creazioni
 intellettuali tecniche e di risultati di ricerca ottenuti da dipendenti nell’esercizio della loro attività.
 2L’USI e la SUPSI prendono provvedimenti per valorizzare i risultati delle ricerche, segnatamente
 per la loro commercializzazione. Se vi rinunciano il diritto ritorna all’inventore.
@@ -386,29 +386,29 @@ assume in proprio, l’università beneficia in modo appropriato delle entrate g
 i dettagli.
 Art. 15
 
-…52
+…53
 
 Cpv. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU
 2009, 201.
-45 Nota marginale modificata dalla L 16.12.2013; in vigore dal 1.3.2014 - BU 2014, 107.
-46 Art. modificato dalla L 16.12.2013; in vigore dal 1.3.2014 - BU 2014, 107; precedenti modifiche: BU
+46 Nota marginale modificata dalla L 16.12.2013; in vigore dal 1.3.2014 - BU 2014, 107.
+47 Art. modificato dalla L 16.12.2013; in vigore dal 1.3.2014 - BU 2014, 107; precedenti modifiche: BU
 2002, 247; BU 2006, 14; BU 2009, 27.
-47 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
 48 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
-49 Cpv. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
-50 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
-51 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2006,
+49 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
+50 Cpv. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
+51 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
+52 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2006,
 14.
-52 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14 e 134.
-44
+53 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14 e 134.
+45
 
 6
 
 421.100
-TITOLO II53
-Istituti di ricerca54
+TITOLO II54
 Istituti di ricerca55
-Art. 1656 1Nell’ambito della politica universitaria il Cantone promuove la ricerca scientifica in
+Istituti di ricerca56
+Art. 1657 1Nell’ambito della politica universitaria il Cantone promuove la ricerca scientifica in
 discipline non presenti all’USI o alla SUPSI sostenendo istituti pubblici o privati di riconosciuta
 qualità scientifica.
 2La qualità scientifica è data per acquisita se l’istituto:
@@ -417,21 +417,21 @@ a) è riconosciuto in base alla legge federale sulla promozione della ricerca e 
 b) ha una convenzione di collaborazione istituzionale con un’università istituzionalmente
 riconosciuta e riceve da essa in questo ambito contributi finanziari;
 c) si vede approvare in maniera regolare il finanziamento di progetti da parte di enti nazionali o
-internazionali preposti al sostegno della ricerca.57
+internazionali preposti al sostegno della ricerca.58
 3Il Cantone può contribuire mettendo a disposizione servizi e infrastrutture, partecipando al capitale
 di fondazione o con contributi annuali, di regola con un contratto di prestazioni.
 4Il regolamento d’applicazione definisce i dettagli.
-5È applicabile per analogia l’art. 10a cpv. 3.58
-Valorizzazione dei risultati della ricerca59
-Art. 1760 Il Cantone può vincolare il proprio contributo alla condizione che:
+5È applicabile per analogia l’art. 10a cpv. 3.59
+Valorizzazione dei risultati della ricerca60
+Art. 1761 Il Cantone può vincolare il proprio contributo alla condizione che:
 a) la proprietà intellettuale o i diritti di godimento sui risultati di ricerche finanziate con fondi pubblici
 siano trasferiti all’istituto per il quale il beneficiario lavora;
 b) l’istituto prenda provvedimenti in vista della valorizzazione di questi risultati e faccia partecipi in
 modo equo gli inventori ai redditi che ne derivano.
-TITOLO III61
+TITOLO III62
 Contestazioni
 Ricorso al Tribunale cantonale amministrativo
-Art. 1862 1È data facoltà di ricorso al Tribunale cantonale amministrativo:
+Art. 1863 1È data facoltà di ricorso al Tribunale cantonale amministrativo:
 a) contro tutte le decisioni rese dal Consiglio di Stato in applicazione della legge e del
 regolamento;
 b) contro le decisioni relative ai rapporti con gli studenti, gli uditori e gli altri utenti, ivi comprese
@@ -444,29 +444,29 @@ stabiliti dalla legge o fissati dal giudice non sono sospesi dalle ferie giudizi
 Art. 19
 Art. 20
 
-...63
 ...64
+...65
 
 Titolo introdotto dalla L 11.3.1997; in vigore dal 1.5.1997 - BU 1997, 223.
 Sottotitolo modificato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14.
-55 Nota marginale modificata dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedente
+56 Nota marginale modificata dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedente
 modifica: BU 1997, 223.
-56 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedenti modifiche: BU 1997,
+57 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedenti modifiche: BU 1997,
 223; BU 2002, 247; BU 2006, 14; BU 2015, 90.
-57 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
-58 Cpv. introdotto dalla L 21.2.2018; in vigore dal 1.7.2018 - BU 2018, 137.
-59 Nota marginale modificata dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14.
-60 Art. modificato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
+58 Cpv. modificato dalla L 26.1.2015; in vigore dal 1.4.2015 - BU 2015, 90.
+59 Cpv. introdotto dalla L 21.2.2018; in vigore dal 1.7.2018 - BU 2018, 137.
+60 Nota marginale modificata dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14.
+61 Art. modificato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
 223; BU 2002, 247.
-61 Titolo introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
-62 Art. reintrodotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedenti modifiche: BU
+62 Titolo introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251.
+63 Art. reintrodotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedenti modifiche: BU
 1997, 223; BU 2002, 247; BU 2006, 14; BU 2006, 134.
-63 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
+64 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
 223; BU 2002, 247.
-64 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; introdotto dalla L 11.3.1997: BU
+65 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; introdotto dalla L 11.3.1997: BU
 1997, 223.
-53
 54
+55
 
 7
 
@@ -476,39 +476,39 @@ Art. 22-25
 Art. 26
 Art. 26a
 
-...65
 ...66
 ...67
-…68
+...68
+…69
 
 Norma transitoria riguardante la modifica dell'art. 14
-Art. 26b69 1Le autorizzazioni alla denominazione universitaria già concesse in base alle precedenti
+Art. 26b70 1Le autorizzazioni alla denominazione universitaria già concesse in base alle precedenti
 normative a scuole non ancora accreditate dalle autorità nazionali o intercantonali competenti
 decadono automaticamente dopo 3 mesi dall’entrata in vigore del nuovo art. 14.
 2Alle procedure pendenti al momento dell’entrata in vigore del medesimo articolo si applica il nuovo
 diritto.
 Art. 26c
 
-…70
+…71
 
 Entrata in vigore
-Art. 2771 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
-nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.72
+Art. 2772 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
+nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.73
 Pubblicata nel BU 1995, 545.
 
 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
 223; BU 2002, 247.
-66 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; introdotto dalla L 11.3.1997: BU
+67 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; introdotto dalla L 11.3.1997: BU
 1997, 223.
-67 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
+68 Art. abrogato dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14; precedenti modifiche: BU 1997,
 223; BU 1999, 299; BU 2002, 247.
-68 Art. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2009,
+69 Art. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2009,
 201.
-69 Art. introdotto dalla L 16.12.2013; in vigore dal 1.3.2014 - BU 2014, 107.
-70 Art. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2014,
+70 Art. introdotto dalla L 16.12.2013; in vigore dal 1.3.2014 - BU 2014, 107.
+71 Art. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 251; precedente modifica: BU 2014,
 107.
-71 Art. modificato dalla L 11.3.1997; in vigore dal 1.5.1997 - BU 1997, 223.
-72 Entrata in vigore: 10 novembre 1995 - BU 1995, 545.
-65
+72 Art. modificato dalla L 11.3.1997; in vigore dal 1.5.1997 - BU 1997, 223.
+73 Entrata in vigore: 10 novembre 1995 - BU 1995, 545.
+66
 
 8
