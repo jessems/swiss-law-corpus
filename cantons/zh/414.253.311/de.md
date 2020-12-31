@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.311"
 title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185634/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "pdf"
 ---
@@ -27,21 +27,20 @@ A. Allgemeine Bestimmungen
 Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
 der ZHAW vom 29. Januar 2008 (RPO)2 die Bachelorstudiengänge des
 Departements Life Sciences und Facility Management.
-§ 2. Einzelheiten zu den Studiengängen, insbesondere zu den zu Anhang
-belegenden Modulen, den Modulgruppen, den Modultypen und der
-Anzahl Credits pro Modul, werden in einem Anhang geregelt.
+§ 2.15 Einzelheiten zu den Studiengängen, zu den zu belegenden Anhang
+Modulen, den Modulgruppen, den Modultypen und der Anzahl ECTSCredits pro Modul, werden in einem Anhang geregelt.
 § 3. 1 Am Departement Life Sciences und Facility Management Studiengänge
-der ZHAW können in den Bachelorstudiengängen folgende Vertiefun- und Studienform
-gen studiert werden:
-4
+der ZHAW können in den aufgeführten Bachelorstudiengängen fol- und Studienform
+gende Vertiefungen angeboten werden:
+15
 a. Biotechnologie
-– Biotechnologie,
-– Pharmazeutische Technologie,
+– Bioprozessentwicklung und Bioengineering,
+– Molekular-, Mikro- und Zellbiologie,
 b. Chemie
 – Chemie,
 – Biologische Chemie,
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 1
 
@@ -66,11 +65,10 @@ e.8 Umweltingenieurwesen
 – Urbane Ökosysteme.
 2 Die Bachelorstudiengänge können als Vollzeit- und als Teilzeitstudium angeboten werden.
 Anrechnung
-von Credits
+von ECTSCredits15
 
-§ 4. An der ZHAW oder andernorts erworbene Credits können
-höchstens zehn Jahre ab dem Semester ihres Erwerbs angerechnet
-werden. Über Ausnahmen entscheidet die Studienleitung.
+§ 4. An der ZHAW oder andernorts erworbene ECTS-Credits15
+können höchstens zehn Jahre ab dem Semester ihres Erwerbs angerechnet werden. Über Ausnahmen entscheidet die Studienleitung.
 
 B. Zulassung zum Studium
 Aufnahmeprüfung
@@ -83,7 +81,7 @@ C. Eintritt ins dritte Semester
 Eintrittsbedingungen
 
 § 7. 1 Für einen Eintritt ins dritte Semester müssen mindestens
-40 Credits in den für den Studiengang im Anhang vorgegebenen Modulen erworben sein.
+40 ECTS-Credits15 in den für den Studiengang im Anhang vorgegebenen Modulen erworben sein.
 2 Für Teilzeitstudierende gelten grundsätzlich die gleichen Eintrittsbedingungen. Über Ausnahmen entscheidet die Studienleitung.
 
 2
@@ -128,7 +126,7 @@ und
 b. keine Kursnote unter 2,5 liegt und
 c. alle Kurse, die nicht benotet werden, bestanden sind.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 3
 
@@ -137,8 +135,8 @@ c. alle Kurse, die nicht benotet werden, bestanden sind.
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
 Überzählige
-Credits aus
-Wahlpflichtmodulen
+ECTS-Credits15
+aus Wahlpflichtmodulen
 
 § 14.13 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 2 Die Studienleitung regelt,
@@ -160,7 +158,7 @@ Bewertungen der Leistungsnachweise während des Semesters werden für die Notenb
 F. Studienabschluss und Bachelordiplom
 Titel
 
-§ 16.10 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
+§ 16.15 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 – Bachelor of Science ZFH in Biotechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
 – Bachelor of Science ZFH in Chemie mit Vertiefung in [gewählte
 Vertiefungsrichtung],
@@ -171,7 +169,8 @@ in [gewählte Vertiefungsrichtung],
 
 Bestehensvoraussetzungen
 
-§ 17. Das Studium ist bestanden, wenn aus Pflicht- und Wahlpflichtmodulen des Studienganges gemäss Anhang 180 Credits erworben oder anerkannt wurden.
+§ 17. Das Studium ist bestanden, wenn aus Pflicht- und Wahlpflichtmodulen des Studienganges gemäss Anhang 180 ECTS-Credits15
+erworben oder anerkannt wurden.
 
 4
 
@@ -180,7 +179,8 @@ Studienordnung für Bachelorstudiengänge an der ZHAW
 414.253.311
 
 § 18.13 Die Abschlussnote setzt sich aus den Noten aller promo- Abschlussnote
-tionsrelevanten Module zusammen. Die Modulnoten werden nach Credits gewichtet.
+tionsrelevanten Module zusammen. Die Modulnoten werden nach
+ECTS-Credits15 gewichtet.
 
 G. Schluss- und Übergangsbestimmungen
 § 19. 1 Diese Studienordnung tritt nach Genehmigung durch den Genehmigung
@@ -204,7 +204,7 @@ I. Übergangsbestimmung zur Änderung vom 10. Mai 20167
 2016/2017 aufgenommen haben, richten sich die Vertiefungstitel nach Umweltingenieurwesen
 den Übergangsbestimmungen gemäss Anhang zur Studienordnung.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 5
 
@@ -243,6 +243,30 @@ vom 22. August 2019 geltenden Regelung ab.
 Vertiefungstiteln gemäss der nach der Änderung vom 22. August 2019
 geltenden Regelung ab.
 
+L. Übergangsbestimmungen zur Änderung vom 20. August 202014
+Studiengang
+Biotechnologie
+
+§ 25.14 1 Studierende im Vollzeitstudium, die ihr Studium vor dem
+Herbstsemester 2021/2022 aufgenommen haben, und Studierende im
+Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2019/2020
+aufgenommen und dieses bis Ende Frühlingssemester 2023 nicht beendet haben, schliessen mit den Vertiefungstiteln gemäss der nach der
+Änderung vom 20. August 2020 geltenden Regelung ab. Ausgenommen
+sind jene Studierende, die im Herbstsemester 2023/2024 lediglich noch
+die Bachelorarbeit bestehen müssen. Diese Studierenden schliessen
+6
+
+Studienordnung für Bachelorstudiengänge an der ZHAW
+
+414.253.311
+
+erst dann, wenn sie das Studium auf Ende Herbstsemester 2023/2024
+nicht beendet haben, mit den Vertiefungstiteln gemäss der nach der
+Änderung vom 20. August 2020 geltenden Regelung ab.
+2 Studierende im Teilzeitstudium, die ihr Studium auf Herbstsemester 2019/2020 oder 2020/2021 aufgenommen haben, schliessen mit den
+Vertiefungstiteln gemäss der nach der Änderung vom 20. August 2020
+geltenden Regelung ab.
+
 1
 
 OS 65, 31. Vom Fachhochschulrat genehmigt am 15. Dezember 2009.
@@ -251,17 +275,7 @@ LS 414.252.3.
 seit 1. August 2014.
 4 Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft
 seit 1. August 2014.
-2
-
-6
-
-Studienordnung für Bachelorstudiengänge an der ZHAW
-
-414.253.311
-
-5
-
-Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft
+5 Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft
 seit 1. August 2015.
 6 Fassung gemäss B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft
 seit 1. August 2015.
@@ -279,7 +293,13 @@ seit 1. Februar 2019.
 seit 1. April 2020.
 13 Fassung gemäss B vom 22. August 2019 (OS 75, 32; ABl 2019-11-01). In Kraft
 seit 1. April 2020.
-1. 4. 20 - 108
+14 Eingefügt durch B vom 20. August 2020 (OS 75, 574; ABl 2020-10-23). In Kraft
+seit 1. Januar 2021.
+15 Fassung gemäss B vom 20. August 2020 (OS 75, 574; ABl 2020-10-23). In Kraft
+seit 1. Januar 2021.
+2
+
+1. 1. 21 - 111
 
 7
 
@@ -287,21 +307,21 @@ seit 1. April 2020.
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
-Anhänge3
+Anhang15
 zur Studienordnung für die Bachelorstudiengänge
-Biotechnologie, Chemie, Lebensmitteltechnologie,
-Umweltingenieurwesen und Facility Management an der
-Zürcher Hochschule für Angewandte Wissenschaften
-Die Anhänge zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen
-und Facility Management an der Zürcher Hochschule für Angewandte
-Wissenschaften werden weder in die Offizielle Gesetzessammlung
-(OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie
-können bei der
+Biotechnologie, Chemie, Facility Management,
+Lebensmitteltechnologie und Umweltingenieurwesen an
+der Zürcher Hochschule für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie
+und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte
+Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS)
+noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann
+bei der
 Zürcher Hochschule für Angewandte Wissenschaften
 Ressort Lehre
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
-bezogen oder unter www.zhaw.ch eingesehen werden.
+bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
 8
