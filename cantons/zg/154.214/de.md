@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.214"
 title: "Verordnung über die Arbeitszeit"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.214/versions/1367/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.214/versions/2201/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20547"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Arbeitszeit
 
 (Arbeitszeitverordnung)
 
-Vom 4. Oktober 2011 (Stand 1. Januar 2015)
+Vom 4. Oktober 2011 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -199,7 +199,13 @@ beschliesst:
 
 <sup>3</sup> Der altersabhängige höhere Ferienanspruch beginnt mit dem Kalenderjahr, in welchem die Mitarbeitenden das 50. Altersjahr erfüllen. Jugendlichen steht der höhere Ferienanspruch bis zum Ende des Kalenderjahres zu, in welchem sie das 20. Altersjahr erfüllen.
 
-<sup>4</sup> Beträgt der Arbeitsausfall einer Mitarbeiterin oder eines Mitarbeiters wegen Krankheit, Unfall oder freiwilliger gemeinnütziger Dienstleistung mehr als drei Monate im Kalenderjahr, so kürzt die zuständige Direktion die Ferien für jeden vollen Monat der Verhinderung um einen Zwölftel bis auf maximal die Hälfte des Anspruchs. Mutterschaftsurlaub, obligatorische Dienstleistungen und Beförderungsdienste haben keine Kürzung der Ferien zur Folge.
+<sup>4</sup> Beträgt der Arbeitsausfall einer Mitarbeiterin oder eines Mitarbeiters wegen Krankheit, Unfall oder freiwilliger gemeinnütziger Dienstleistung mehr als drei Monate im Kalenderjahr, so kürzt die zuständige Stelle unter Vorbehalt von Abs. 5 die Ferien für jeden vollen Monat der Verhinderung um einen Zwölftel bis auf maximal die Hälfte des Anspruchs. \*
+
+<sup>5</sup> Folgende Arbeitsausfälle haben keine Kürzung der Ferien zur Folge: \*
+
+- a) obligatorische Dienstleistungen und Beförderungsdienste;
+- b) Mutterschaftsurlaub;
+- c) Vaterschaftsurlaub.
 
 ###### § 21 Bezug
 
@@ -231,14 +237,22 @@ beschliesst:
 - d) im Zusammenhang mit dem Tod von Geschwistern, Grosseltern, Schwiegereltern, Schwägerin oder Schwager, Tante oder Onkel: 1 Tag;
 - e) für die Teilnahme an der Trauerfeier von Arbeitskolleginnen und -kollegen oder anderen sehr nahestehenden Personen: 1/2 Tag;
 - f) für den eigenen Wohnungsumzug: 1 Tag;
-- g) als Vater bei der Geburt seines Kindes: 5 Tage;
+- g) \* …
 - h) als Mutter oder Vater im Zusammenhang mit der Adoption eines Kindes: 5 Tage.
 
 <sup>2</sup> Die bezahlte Zeit bemisst sich jeweils nach der dem Beschäftigungsgrad entsprechenden täglichen Sollarbeitszeit gemäss § 5.
 
+###### § 24a \* Vaterschaftsurlaub
+
+<sup>1</sup> Der Mitarbeiter, der im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird, hat Anspruch auf einen bezahlten Vaterschaftsurlaub von zwei Wochen.
+
+<sup>2</sup> Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden.
+
+<sup>3</sup> Er kann wochen- oder tageweise bezogen werden.
+
 ###### § 25 Bewilligung von Urlaub
 
-<sup>1</sup> Soweit kein Anspruch auf bezahlten Urlaub besteht, können die Amtsleitung bzw. das Ober- und das Verwaltungsgericht beim Vorliegen besonderer Umstände Urlaub bis zu höchstens 10 Arbeitstagen pro Kalenderjahr bewilligen.
+<sup>1</sup> Soweit kein Anspruch auf bezahlten Urlaub besteht, können die Amtsleitung bzw. das Ober- oder das Verwaltungsgericht beim Vorliegen besonderer Umstände, namentlich zum Zwecke der Betreuung kranker oder verunfallter Angehöriger, Urlaub bis zu höchstens 10 Arbeitstagen pro Kalenderjahr bewilligen. \*
 
 <sup>2</sup> Über die Gewährung eines Urlaubes von längerer Dauer entscheiden die Direktionen bzw. das Ober- und das Verwaltungsgericht. Der Entscheid ist dem Personalamt mitzuteilen.
 
@@ -268,20 +282,13 @@ beschliesst:
 
 <sup>3</sup> Das Personalamt kann die für das Personalcontrolling erforderlichen Daten auswerten und stichprobenweise Kontrollen bezüglich der Einhaltung der Arbeitszeitbestimmungen durchführen.
 
-# 9. Schlussbestimmungen
+# 9. … \*
 
-###### § 29 Änderung bisherigen Rechts[^2]
+###### § 29 \* …
 
-###### § 30 Aufhebung bisherigen Rechts
+###### § 30 \* …
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden Vorschriften aufgehoben, insbesondere die folgenden Erlasse:
-
-- a) Reglement über die Arbeitszeit vom 26. November 1996[^3];
-- b) Reglement über die Jahresarbeitszeit vom 29. November 2005[^4].
-
-###### § 31 Inkrafttreten
-
-<sup>1</sup> Die Verordnung tritt am 1. Januar 2012 in Kraft.
+###### § 31 \* …
 
 GS 31, 301
 
@@ -291,6 +298,15 @@ GS 31, 301
 |---|---|---|---|---|
 | 04.10.2011 | 01.01.2012 | Erlass | Erstfassung | GS 31, 301 |
 | 26.08.2014 | 01.01.2015 | § 3 Abs. 3 | geändert | GS 2014/047 |
+| 15.12.2020 | 01.01.2021 | § 20 Abs. 4 | geändert | GS 2020/088 |
+| 15.12.2020 | 01.01.2021 | § 20 Abs. 5 | eingefügt | GS 2020/088 |
+| 15.12.2020 | 01.01.2021 | § 24 Abs. 1, g) | aufgehoben | GS 2020/088 |
+| 15.12.2020 | 01.01.2021 | § 24a | eingefügt | GS 2020/088 |
+| 15.12.2020 | 01.01.2021 | § 25 Abs. 1 | geändert | GS 2020/088 |
+| 15.12.2020 | 01.01.2021 | Titel 9. | aufgehoben | GS 2020/088 |
+| 15.12.2020 | 01.01.2021 | § 29 | aufgehoben | GS 2020/088 |
+| 15.12.2020 | 01.01.2021 | § 30 | aufgehoben | GS 2020/088 |
+| 15.12.2020 | 01.01.2021 | § 31 | aufgehoben | GS 2020/088 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -298,8 +314,14 @@ GS 31, 301
 |---|---|---|---|---|
 | Erlass | 04.10.2011 | 01.01.2012 | Erstfassung | GS 31, 301 |
 | § 3 Abs. 3 | 26.08.2014 | 01.01.2015 | geändert | GS 2014/047 |
+| § 20 Abs. 4 | 15.12.2020 | 01.01.2021 | geändert | GS 2020/088 |
+| § 20 Abs. 5 | 15.12.2020 | 01.01.2021 | eingefügt | GS 2020/088 |
+| § 24 Abs. 1, g) | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
+| § 24a | 15.12.2020 | 01.01.2021 | eingefügt | GS 2020/088 |
+| § 25 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | GS 2020/088 |
+| Titel 9. | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
+| § 29 | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
+| § 30 | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
+| § 31 | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
 
 [^1]: BGS 154.21
-[^2]: Die Änderungen sind in den betreffenden Erlassen publiziert.
-[^3]: GS 25, 431
-[^4]: GS 28, 549
