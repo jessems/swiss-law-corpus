@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 162.110"
 title: "Reglement zur Anstellungsordnung"
 lang: "de"
-version: "2019-08-29"
-source: "https://www.lexfind.ch/tolv/186592/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5129"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Anstellungsordnung: Reglement
 BaB 162.110
 
 Reglement zur Anstellungsordnung
-Vom 12. Januar 1999 (Stand 29. August 2019)
+Vom 12. Januar 1999 (Stand 1. Januar 2021)
 Der Bürgerrat der Stadt Basel erlässt in Ausführung von § 28 der Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stadt Basel (Anstellungsordnung, AO) vom 28. April
 1998 1) folgendes Reglement:
 
@@ -25,12 +25,12 @@ Der Bürgerrat der Stadt Basel erlässt in Ausführung von § 28 der Ordnung bet
 Besondere Kategorien von Beschäftigten 4)
 
 Den allgemeinen Regeln der Anstellungsordnung gehen die folgenden Spezialbestimmungen vor:
-a) 5) Der Leitungsausschuss des Bürgerspitals erlässt für im Bürgerspital tätige Mitarbeiterinnen
-und Mitarbeiter mit einer IV-Rente spezielle Regelungen. Diese sind dem Bürgerrat zur
-Kenntnis zu bringen;
+a) 5)
+Der Leitungsausschuss des Bürgerspitals erlässt für im Bürgerspital tätige Mitarbeiterinnen und Mitarbeiter mit einer IV-Rente spezielle Regelungen. Diese sind dem Bürgerrat
+zur Kenntnis zu bringen;
 6)
-b) Der Bürgerrat erlässt für Sozialpädagoginnen und Sozialpädagogen in Ausbildung spezielle
-Regelungen;
+b)
+Der Bürgerrat erlässt für Sozialpädagoginnen und Sozialpädagogen in Ausbildung spezielle Regelungen;
 7)
 c)
 Die Bestimmungen des Schweizerischen Obligationenrechts sowie andere eidgenössische
@@ -128,7 +128,8 @@ Interessenlage
 Bei Aus-, Fort- und Weiterbildungen ist zu unterscheiden, ob diese
 a)
 im vorwiegenden Interesse des Arbeitgebers,
-b) im beidseitigen Interesse oder
+b)
+im beidseitigen Interesse oder
 c)
 im vorwiegenden Interesse der Mitarbeiterinnen und Mitarbeiter liegen.
 
@@ -184,7 +185,9 @@ Rückzahlungsverpflichtung
 Eine allfällige Rückzahlungsverpflichtung hat folgende Minimalanforderungen zu erfüllen:
 a)
 Die Rückzahlungsverpflichtung erlischt spätestens 24 Monate nach Beendigung der Ausbildung.
-b) Innerhalb dieser 24 Monate verringert sich der zurückzuerstattende Anspruch monatlich an teilsmässig.
+b)
+Innerhalb dieser 24 Monate verringert sich der zurückzuerstattende Anspruch monatlich
+anteilsmässig.
 
 Die Nicht-Einhaltung der Rückzahlungsverpflichtung kann die volle Rückerstattungspflicht zur Folge
 haben.
@@ -204,13 +207,16 @@ Privatrechtliche Anstellungsverhältnisse
 Zu den ausnahmsweise privatrechtlich angestellten Mitarbeiterinnen und Mitarbeitern zählen insbesondere:
 a)
 Praktikantinnnen und Praktikanten;
-b) Auszubildende;
+b)
+Auszubildende;
 c)
 Vorübergehend eingestellte Aushilfen;
-d) Befristet angestellte Mitarbeiterinnen und Mitarbeiter;
+d)
+Befristet angestellte Mitarbeiterinnen und Mitarbeiter;
 e)
 Mitarbeiterinnen und Mitarbeiter im Stundenlohn.
-f) 22) …
+f) 22)
+…
 1
 
 Ein Teilzeitpensum allein bildet keinen Grund für den Abschluss eines privatrechtlichen Anstellungsverhältnisses, ausser es liegt zusätzlich einer der in Abs. 1 genannten Fälle vor.
@@ -575,15 +581,15 @@ bezahlte Absenzen: 49)
 a)
 Eigene Heirat
 3 Tage
-b) Heirat von Töchtern, Söhnen, Geschwistern oder Grosskindern
+b)
+Heirat von Töchtern, Söhnen, Geschwistern oder Grosskindern
 bis 2 Tage
-c) 50) Niederkunft der Lebenspartnerin (Vaterschaftsurlaub)
+c) 50)
+Niederkunft der Lebenspartnerin (Vaterschaftsurlaub)
 10 Tage
-d) Adoptionsurlaub
+d)
+Adoptionsurlaub
 5 Tage
-e)
-Erkrankung von Angehörigen, sofern es an der notwendigen Betreuung fehlt
-bis 2 Tage
 1
 
 44)
@@ -606,12 +612,16 @@ Fassung vom 13. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 17.11.2018)
 
 Anstellungsordnung: Reglement
 
+e) 51)
+
 f)
+
 g)
 h)
 i)
 j)
 k)
+
 l)
 m)
 n)
@@ -620,12 +630,17 @@ p)
 
 BaB 162.110
 
-Todesfall von Lebenspartnerin oder Lebenspartner, Kindern, Eltern, Schwiegereltern, Geschwistern oder von Personen, die im gleichen Haushalt gelebt haben
+unvorhergesehene Betreuungsengpässe von nahen Angehörigen oder eines
+Familienmitglieds mit gesundheitlicher Beeinträchtigung, sofern es an der
+notwendigen Betreuung fehlt
+max. 3 Tage pro Ereignis, max. 10 Tage pro Jahr
+Todesfall von Lebenspartnerin oder Lebenspartner, Kindern, Eltern, Schwiegereltern, Geschwistern oder von Personen, die im gleichen Haushalt gelebt
+haben
 bis 4 Tage
 und gegebenenfalls für die Zeit der Aufnahme des Nachlassinventars
 1/2 bis 1 Tag
-Bestattung von anderen Verwandten oder nahestehenden Personen in Basel und
-Umgebung
+Bestattung von anderen Verwandten oder nahestehenden Personen in Basel
+und Umgebung
 bis 1/2 Tag
 bei grösserer Entfernung
 bis 1 Tag
@@ -637,17 +652,18 @@ Tätigkeit als gewählte Personalvertretung
 max.8 Tage pro Jahr
 Tätigkeit in einem Berufsverband
 max.4 Tage pro Jahr
-Zunftanlässe für Mitglieder oder Gäste der E. Zünfte und E. Gesellschaften
-max.1 Tag pro
+Zunftanlässe für Mitglieder oder Gäste der E. Zünfte und E. Gesellschaften max.1 Tag pro
 Jahr
 Aktive Teilnahme an Wettkämpfen von überregionaler Bedeutung
 max.1 Tag pro Jahr
 
 Fällt der Urlaubsgrund in die Ferien oder auf einen dienstfreien Tag, so wird der Urlaub nicht voroder nachgewährt. Über Ausnahmen entscheiden die von den Institutionen bezeichneten Stellen.
+3
+Für Abwesenheiten gemäss Abs. 1 lit. e kann ein Arztzeugnis verlangt werden. 52)
 2
 
 13. Unbezahlter Urlaub (§ 19 AO)
-§ 32 51)
+§ 32 53)
 
 Grundsatz
 
@@ -675,19 +691,22 @@ Für die gesamte Dauer des unbezahlten Urlaubs tragen die Mitarbeiterinnen und M
 Soweit die Nichtberufsunfallversicherung ruht, kann sie durch Abredeversicherung weitergeführt
 werden.
 3
-Für den Vorsorgeschutz bestehen folgende drei Möglichkeiten: 52)
+Für den Vorsorgeschutz bestehen folgende drei Möglichkeiten: 54)
 a)
 Beibehaltung der vollen Versicherungsdeckung durch Übernahme der Arbeitnehmer- und
 Arbeitgeberbeiträge.
-b) Zeitlich beschränkter Verzicht auf die Altersvorsorge unter Beibehaltung des Schutzes für die
-Risiken Tod und Invalidität durch Abschluss einer freiwilligen Zusatzversicherung.
-c)
-Vollständiger Verzicht auf jegliche Versicherungsdeckung.
+b)
+Zeitlich beschränkter Verzicht auf die Altersvorsorge unter Beibehaltung des Schutzes für
+die Risiken Tod und Invalidität durch Abschluss einer freiwilligen Zusatzversicherung.
 1
 
 51)
 52)
+53)
+54)
 
+Fassung vom 4. Mai 2021, in Kraft seit 1. Januar 2021 (KB 08.05.2021)
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Januar 2021 (KB 08.05.2021)
 § 32 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 34 Abs. 3 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 
@@ -695,7 +714,11 @@ Vollständiger Verzicht auf jegliche Versicherungsdeckung.
 
 Anstellungsordnung: Reglement
 
+c)
+
 BaB 162.110
+
+Vollständiger Verzicht auf jegliche Versicherungsdeckung.
 
 14. Lohnfortzahlung bei öffentlichen Dienstleistungen (§ 20 AO)
 § 35
@@ -705,27 +728,27 @@ Nicht obligatorische Beförderungsdienste
 Bei nicht obligatorischen Beförderungsdiensten sind die Bedingungen für eine Lohnfortzahlung mit
 den betreffenden Mitarbeiterinnen und Mitarbeitern im gegenseitigen Einvernehmen schriftlich festzulegen.
 2
-… 53)
+… 55)
 1
 
 15. Alters- und Hinterlassenenvorsorge sowie andere Versicherungen (§ 22 AO)
 § 36
 
-Leistung und Prämie bei den Personalversicherungen 54)
+Leistung und Prämie bei den Personalversicherungen 56)
 
 Das Leistungsniveau der beruflichen Vorsorge innerhalb der Bürgergemeinde ist einheitlich. Über
-Veränderungen entscheidet der Bürgerrat. 55)
+Veränderungen entscheidet der Bürgerrat. 57)
 2
-… 56)
+… 58)
 2bis
-Bei der beruflichen Vorsorge gelten die Prämiensätze der Reglemente der jeweiligen Vorsorgeeinrichtung. 57)
+Bei der beruflichen Vorsorge gelten die Prämiensätze der Reglemente der jeweiligen Vorsorgeeinrichtung. 59)
 3
 Bei der Krankentaggeldversicherung und der Nichtberufsunfallversicherung legt der Bürgerrat die
-Prämiensätze des Personals jährlich einheitlich fest. 58)
+Prämiensätze des Personals jährlich einheitlich fest. 60)
 1
 
 16. Öffentliche Ämter (§ 24 AO)
-§ 37 59)
+§ 37 61)
 
 Urlaubsgewährung
 
@@ -761,13 +784,13 @@ Dritte sind in geeigneter Form darauf hinzuweisen, dass der Umfang und die Quali
 keinesfalls von Geschenken oder Trinkgeldern abhängig sind.
 1
 
-53)
-54)
 55)
 56)
 57)
 58)
 59)
+60)
+61)
 
 § 35 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
@@ -784,7 +807,7 @@ Anstellungsordnung: Reglement
 BaB 162.110
 
 18. Haftbarkeit des Personals (§ 26 AO)
-§ 40 60)
+§ 40 62)
 
 Haftbarkeit des Personals
 
@@ -798,10 +821,10 @@ die Haftung des Staates und seines Personals (Haftungsgesetz, HG) vom 17. Novemb
 
 Wirksamkeit
 
-Dieses Reglement ist zu publizieren; es wird rückwirkend per 1. Januar 1999 wirksam. 61)
+Dieses Reglement ist zu publizieren; es wird rückwirkend per 1. Januar 1999 wirksam. 63)
 
-60)
-61)
+62)
+63)
 
 § 40 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 Publiziert am 17. 2. 1999.
