@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.2"
 title: "Gesetz über die Pflegefinanzierung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.2/versions/1558/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.2/versions/3118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17000"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Pflegefinanzierung
 
 (PFG)
 
-vom 13.02.2011 (Stand 01.01.2014)
+vom 13.02.2011 (Stand 01.01.2021)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -54,13 +54,15 @@ als Gesetz:[^3]
 
 ###### Art. 4 Zuständige politische Gemeinde
 
-<sup>1</sup> Als zuständige politische Gemeinde nach diesem Erlass gilt die politische Gemeinde, in der die versicherte Person beim erstmaligen Heimeintritt wohnte oder beim Bezug von Leistungen einer Organisation der Hilfe und Pflege zu Hause wohnt. Der Eintritt in ein Pflegeheim begründet keine neue Zuständigkeit.
+<sup>1</sup> Als zuständige politische Gemeinde nach diesem Erlass gilt die politische Gemeinde, in der die versicherte Person beim erstmaligen Heimeintritt wohnte oder beim Bezug von Leistungen einer Organisation der Hilfe und Pflege zu Hause wohnt. Der Eintritt in ein Pflegeheim oder die Nutzung eines Angebots des betreuten Wohnens nach Art. 4<sup>ter</sup> des Ergänzungsleistungsgesetzes vom 22. September 1991[^7] begründet keine neue Zuständigkeit.\*
 
 <sup>2</sup> Die versicherte Person reicht dem Pflegeheim beim erstmaligen Heimeintritt eine Wohnsitzbescheinigung der politischen Gemeinde ein, in der sie beim Heimeintritt wohnte.\*
 
+<sup>3</sup> Nutzt die versicherte Person ein Angebot des betreuten Wohnens nach Art. 4<sup>ter</sup> des Ergänzungsleistungsgesetzes vom 22. September 1991[^8], reicht sie der Gemeindezweigstelle eine Wohnsitzbescheinigung der Gemeinde ein, aus der sie zuzieht.\*
+
 ###### Art. 4a\* Verfahren
 
-<sup>1</sup> Verfahren nach diesem Erlass richten sich nach dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^7]. Vorbehalten bleiben besondere Bestimmungen nach diesem Erlass.
+<sup>1</sup> Verfahren nach diesem Erlass richten sich nach dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^9]. Vorbehalten bleiben besondere Bestimmungen nach diesem Erlass.
 
 # (2.) II. Finanzierung
 
@@ -68,9 +70,9 @@ als Gesetz:[^3]
 
 ###### Art. 5 Kosten a) Arten
 
-<sup>1</sup> Das Pflegeheim stellt in Rechnung:[^8]
+<sup>1</sup> Das Pflegeheim stellt in Rechnung:[^10]
 
-- a) die Kosten der nach Bundesrecht zu erbringenden Pflegeleistungen (Pflegekosten);[^9]
+- a) die Kosten der nach Bundesrecht zu erbringenden Pflegeleistungen (Pflegekosten);[^11]
 - b) die Kosten der nicht-pflegerischen Leistungen:
   -  für die Betreuung;
   -  von Unterkunft und Verpflegung;
@@ -88,27 +90,29 @@ als Gesetz:[^3]
 
 ###### Art. 8 Finanzierung a) durch die versicherte Person
 
-<sup>1</sup> Die versicherte Person leistet einen Beitrag an die nicht durch die obligatorische Krankenpflegeversicherung gedeckten Pflegekosten. Der Beitrag übersteigt 20 Prozent des höchsten nach Massgabe des Bundesrechts von der Versicherung zu übernehmenden Pflegebeitrags[^10] nicht.
+<sup>1</sup> Die versicherte Person leistet einen Beitrag an die nicht durch die obligatorische Krankenpflegeversicherung gedeckten Pflegekosten, wobei Leistungsnutzende einer beitragsberechtigten Einrichtung nach Art. 14 des Gesetzes über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7. August 2012[^12] davon ausgenommen sind. Der Beitrag übersteigt 20 Prozent des höchsten nach Massgabe des Bundesrechts von der Versicherung zu übernehmenden Pflegebeitrags[^13] nicht.\*
 
 <sup>2</sup> Die versicherte Person trägt die Kosten der nicht-pflegerischen Leistungen.
 
-###### Art. 9 b) durch die zuständige politische Gemeinde\*
+###### Art. 9 b) durch das zuständige Gemeinwesen\*
 
 <sup>1</sup> …\*
 
-<sup>1<sup>bis</sup></sup> Die zuständige politische Gemeinde trägt die Pflegekosten, soweit diese nicht von Sozialversicherungen und dem Beitrag der versicherten Person gedeckt sind.\*
+<sup>1<sup>bis</sup></sup> Die zuständige politische Gemeinde trägt die Pflegekosten, soweit diese nicht von Sozialversicherungen und dem Beitrag der versicherten Person gedeckt sind und das Pflegeheim nicht als beitragsberechtigte Einrichtung nach Art. 14 des Gesetzes über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7. August 2012[^14] anerkannt ist.\*
 
 <sup>2</sup> …\*
+
+<sup>3</sup> Der Kanton trägt die Pflegekosten, soweit diese nicht von Sozialversicherungen gedeckt sind und das Pflegeheim als beitragsberechtigte Einrichtung nach Art. 14 des Gesetzes über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7. August 2012[^15] anerkannt ist.\*
 
 ###### Art. 10 c) Durchführung
 
 <sup>1</sup> Die Sozialversicherungsanstalt ist Durchführungsstelle für das Abrechnungsverfahren.
 
-<sup>2</sup> Sie erstattet der versicherten Person die Pflegekosten zurück, soweit sie nicht von dieser und der obligatorischen Krankenpflegeversicherung zu übernehmen sind.
+<sup>2</sup> Sie erstattet dem Leistungserbringer den Pflegekostenbeitrag nach Art. 9 Abs. 1<sup>bis</sup> dieses Erlasses. Dies gilt auch, wenn die Zuständigkeit von der politischen Gemeinde bestritten ist.\*
 
-<sup>3</sup> Die politische Gemeinde trägt die Verwaltungskosten der Gemeindezweigstelle. Die übrigen Verwaltungskosten tragen Kanton und politische Gemeinden gemeinsam.\*
+<sup>3</sup> Die politischen Gemeinden tragen die Verwaltungskosten der Gemeindezweigstelle und der Sozialversicherungsanstalt.\*
 
-<sup>4</sup> Die Regierung legt nach Anhörung der politischen Gemeinden durch Verordnung die Beteiligung der politischen Gemeinde an den übrigen Verwaltungskosten fest.\*
+<sup>4</sup> Die Regierung legt nach Anhörung der politischen Gemeinden durch Verordnung die Aufteilung der Verwaltungskosten der Sozialversicherungsanstalt unter den Gemeinden fest.\*
 
 ###### Art. 10a\* Pflegekostenbeitrag a) Dauer
 
@@ -133,6 +137,8 @@ als Gesetz:[^3]
 ###### Art. 10d\* Rückerstattung bei bestrittener Zuständigkeit
 
 <sup>1</sup> Die Sozialversicherungsanstalt erstattet der versicherten Person die Pflegekosten nach Art. 10 Abs. 2 dieses Erlasses auch zurück, wenn die Zuständigkeit durch die politische Gemeinde bestritten wird.
+
+<sup>2</sup> Der Leistungserbringer erstattet zu Unrecht bezogene Pflegekostenbeiträge der Sozialversicherungsanstalt zurück. Er kann sich nicht auf das Vorliegen einer grossen Härte berufen.\*
 
 ###### Art. 11 Kostenrechnung
 
@@ -188,13 +194,13 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Leistungserbringer stellt der zuständigen politischen Gemeinde und dem Krankenversicherer die Kosten anteilmässig in Rechnung.
 
-<sup>2</sup> Politische Gemeinde und Krankenversicherer können vereinbaren, dass die politische Gemeinde ihren Anteil dem Krankenversicherer vergütet und dieser dem Leistungserbringer die gesamten Kosten entschädigt.[^11]
+<sup>2</sup> Politische Gemeinde und Krankenversicherer können vereinbaren, dass die politische Gemeinde ihren Anteil dem Krankenversicherer vergütet und dieser dem Leistungserbringer die gesamten Kosten entschädigt.[^16]
 
 # (3.) III. Schlussbestimmungen
 
-###### Art. 20 [^12]
+###### Art. 20 [^17]
 
-###### Art. 21 [^13]
+###### Art. 21 [^18]
 
 ###### Art. 22 Übergangsbestimmungen a) Zulassung von Tages- und Nachtstrukturen
 
@@ -210,7 +216,7 @@ als Gesetz:[^3]
 
 ###### Art. 25 Referendum
 
-<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^14]
+<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^19]
 
 nGS 46–71
 
@@ -219,19 +225,29 @@ nGS 46–71
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–71 | 13.02.2011 | 01.01.2011 |
+| Art. 4, Abs. 1 | geändert | 2020-069 | 21.07.2020 | 01.01.2021 |
 | Art. 4, Abs. 2 | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 4, Abs. 3 | eingefügt | 2020-069 | 21.07.2020 | 01.01.2021 |
 | Art. 4a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 6, Abs. 1 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 8, Abs. 1 | geändert | 2020-071 | 21.07.2020 | 01.01.2021 |
 | Art. 9 | Artikeltitel geändert | 2014-037 | 28.01.2014 | 01.01.2014 |
+| Art. 9 | Artikeltitel geändert | 2020-071 | 21.07.2020 | 01.01.2021 |
 | Art. 9, Abs. 1 | aufgehoben | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 9, Abs. 1<sup>bis</sup> | eingefügt | 2014-037 | 28.01.2014 | 01.01.2014 |
+| Art. 9, Abs. 1<sup>bis</sup> | geändert | 2020-071 | 21.07.2020 | 01.01.2021 |
 | Art. 9, Abs. 2 | aufgehoben | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 9, Abs. 3 | eingefügt | 2020-071 | 21.07.2020 | 01.01.2021 |
+| Art. 10, Abs. 2 | geändert | 2021-019 | 02.02.2021 | 01.01.2021 |
 | Art. 10, Abs. 3 | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 10, Abs. 3 | geändert | 2020-072 | 21.07.2020 | 01.01.2021 |
 | Art. 10, Abs. 4 | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 10, Abs. 4 | geändert | 2020-072 | 21.07.2020 | 01.01.2021 |
 | Art. 10a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 10b | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 10c | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 10d | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 10d, Abs. 2 | eingefügt | 2021-019 | 02.02.2021 | 01.01.2021 |
 | Art. 14, Abs. 1 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 15, Abs. 1 | geändert | 2014-037 | 28.01.2014 | 01.01.2014 |
 | Art. 15, Abs. 2 | geändert | 2014-037 | 28.01.2014 | 01.01.2014 |
@@ -257,6 +273,16 @@ nGS 46–71
 | 28.01.2014 | 01.01.2014 | Art. 14, Abs. 1 | geändert | 2014-028 |
 | 28.01.2014 | 01.01.2014 | Art. 15, Abs. 1 | geändert | 2014-037 |
 | 28.01.2014 | 01.01.2014 | Art. 15, Abs. 2 | geändert | 2014-037 |
+| 21.07.2020 | 01.01.2021 | Art. 4, Abs. 1 | geändert | 2020-069 |
+| 21.07.2020 | 01.01.2021 | Art. 4, Abs. 3 | eingefügt | 2020-069 |
+| 21.07.2020 | 01.01.2021 | Art. 8, Abs. 1 | geändert | 2020-071 |
+| 21.07.2020 | 01.01.2021 | Art. 9 | Artikeltitel geändert | 2020-071 |
+| 21.07.2020 | 01.01.2021 | Art. 9, Abs. 1<sup>bis</sup> | geändert | 2020-071 |
+| 21.07.2020 | 01.01.2021 | Art. 9, Abs. 3 | eingefügt | 2020-071 |
+| 21.07.2020 | 01.01.2021 | Art. 10, Abs. 3 | geändert | 2020-072 |
+| 21.07.2020 | 01.01.2021 | Art. 10, Abs. 4 | geändert | 2020-072 |
+| 02.02.2021 | 01.01.2021 | Art. 10, Abs. 2 | geändert | 2021-019 |
+| 02.02.2021 | 01.01.2021 | Art. 10d, Abs. 2 | eingefügt | 2021-019 |
 
 [^1]: ABl 2010, 2213 ff.
 [^2]: SR 832.10; abgekürzt KVG.
@@ -264,11 +290,16 @@ nGS 46–71
 [^4]: SR 832.10; abgekürzt KVG.
 [^5]: SR 832.10; abgekürzt KVG.
 [^6]: SR 832.102; abgekürzt KVV.
-[^7]: SR 830.1; abgekürzt ATSG.
-[^8]: Art. 25 a Abs. 3 und 4 KVG, SR 832.10, in Verbindung mit Art. 7 Abs. 2 der eidgenössischen Krankenpflege-Leistungsverordnung (SR 832.112.31; abgekürzt KLV).
-[^9]: Art. 25 a Abs. 3 und 4 KVG, SR 832.10, in Verbindung mit Art. 7 Abs. 2 der eidgenössischen Krankenpflege-Leistungsverordnung (SR 832.112.31; abgekürzt KLV).
-[^10]: Art. 7 a Abs. 3 KLV, SR 832.112.31.
-[^11]: Art. 7 b Abs. 2 KLV, SR 832.112.31.
-[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^14]: Art. 6 des Gesetzes über Referendum und Initiative, sGS 125.1.
+[^7]: sGS 351.5.
+[^8]: sGS 351.5.
+[^9]: SR 830.1; abgekürzt ATSG.
+[^10]: Art. 25 a Abs. 3 und 4 KVG, SR 832.10, in Verbindung mit Art. 7 Abs. 2 der eidgenössischen Krankenpflege-Leistungsverordnung (SR 832.112.31; abgekürzt KLV).
+[^11]: Art. 25 a Abs. 3 und 4 KVG, SR 832.10, in Verbindung mit Art. 7 Abs. 2 der eidgenössischen Krankenpflege-Leistungsverordnung (SR 832.112.31; abgekürzt KLV).
+[^12]: sGS 381.4.
+[^13]: Art. 7 a Abs. 3 KLV, SR 832.112.31.
+[^14]: sGS 381.4.
+[^15]: sGS 381.4.
+[^16]: Art. 7 b Abs. 2 KLV, SR 832.112.31.
+[^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^19]: Art. 6 des Gesetzes über Referendum und Initiative, sGS 125.1.
