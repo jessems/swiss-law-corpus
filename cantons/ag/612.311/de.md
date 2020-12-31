@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192378/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Dezember 2020)
+Vom 5. Dezember 2012 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die
@@ -147,17 +147,17 @@ Vorgaben für die Führung der Kosten- und Leistungsrechnung inklusive Berechnun
 c)
 Liquiditätsbewirtschaftung und die Vornahme des Zahlungsverkehrs mit den
 Finanzinstituten,
-d)
-Herausgabe von Handbüchern zur Rechnungslegung und zum Rechnungswesen inklusive der Überwachung deren Anwendung,
 
 4
 
 612.311
+d)
 e)
 f)
 
 g)
 
+Herausgabe von Handbüchern zur Rechnungslegung und zum Rechnungswesen inklusive der Überwachung deren Anwendung,
 Koordination und Unterstützung der zuständigen Instanzen in den Bereichen
 Rechnungslegung und Rechnungswesen,
 Eröffnung von Post- und Bankkonten der Bilanz sowie Verfügung über diese
@@ -182,8 +182,7 @@ g)
 Verbuchung und Auslösung der Bezahlung.
 2 Die zuständige Instanz kann diese Aufgaben delegieren. Bei einer Delegation
 überwacht die zentrale Stelle für das Rechnungswesen die Aufgabenerfüllung.
-3
-Die zentrale Stelle für das Rechnungswesen ist die Ansprechstelle gegenüber dem
+3 Die zentrale Stelle für das Rechnungswesen ist die Ansprechstelle gegenüber dem
 DFR und der Finanzkontrolle.
 § 13
 Vergaben und Ausgaben *
@@ -576,6 +575,7 @@ Anhang 02
 22.04.2020
 04.11.2020
 04.11.2020
+11.11.2020
 
 01.01.2015
 01.01.2015
@@ -634,6 +634,7 @@ Anhang 02
 01.07.2020
 01.12.2020
 01.12.2020
+01.01.2021
 
 Anhang 03
 Anhang 03
@@ -692,6 +693,7 @@ Anhang 02
 Anhang 03
 § 30 Abs. 2
 Anhang 04
+Anhang 03
 
 14
 
@@ -756,6 +758,7 @@ Inhalt geändert
 Inhalt geändert
 geändert
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/1-2
@@ -817,6 +820,7 @@ AGS 2020/9-06
 AGS 2020/9-06
 AGS 2020/15-18
 AGS 2020/15-18
+AGS 2020/15-21
 
 612.311
 
@@ -971,6 +975,7 @@ Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
+Anhang 03
 Anhang 04
 
 22.06.2016
@@ -988,6 +993,7 @@ Anhang 04
 23.01.2019
 06.11.2019
 22.04.2020
+11.11.2020
 04.11.2020
 
 01.01.2017
@@ -1005,6 +1011,7 @@ Anhang 04
 01.01.2019
 01.01.2020
 01.07.2020
+01.01.2021
 01.12.2020
 
 Änderung
@@ -1052,6 +1059,7 @@ Inhalt geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1128,9 +1136,14 @@ AGS 2018/1-11
 AGS 2019/1-07
 AGS 2020/1-07
 AGS 2020/9-06
+AGS 2020/15-21
 AGS 2020/15-18
 
 15
+
+612.311
+
+16
 
 612.311
 Anhang 1 1 (Stand 1. Januar 2020)
@@ -1716,11 +1729,8 @@ Rechnung
 7
 
 612.311
-Anhang 3 1 (Stand 1. Juli 2020)
+Anhang 3 1 (Stand 1. Januar 2021)
 Liste der intern verrechneten Leistungen (§ 3 Abs. 2 VAF)
-
-1
-
 Leistungsbezüger
 
 Leistungserbringer Leistung
@@ -1741,13 +1751,22 @@ Tiefbau
 
 Benützung Staatswagen
 
-DVI;
-AWA Vollzug
-Arbeitslosenversicherungsgesetz
-(AVIG)
+SK;
+Regierungsrat
+
+DFR;
+Informatik Aargau
+
+Projektstellen SmartAargau
 
 DVI;
-AWA Amtsleitung
+DVI;
+Amt für Wirtschaft
+AWA Leitung
+und Arbeit (AWA),
+Vollzug Arbeitslosenversicherungsgesetz (AVIG)
+
+1
 
 Verrechnung Dienstleistungen
 
@@ -1785,9 +1804,15 @@ Integrationskurs
 Grundkompetenzen 1
 
 DVI;
-AWA Amt für
-Wirtschaft und
-Arbeit
+AWA
+
+SK;
+Staatskanzlei
+
+Frankaturkosten AWA
+
+DVI;
+AWA
 
 DFR;
 Informatik Aargau
@@ -1795,24 +1820,13 @@ Informatik Aargau
 Netzwerk KOMKA, Telefoninfrastruktur, Fernzugriffe
 
 DVI;
-AWA Amt für
-Wirtschaft und
-Arbeit
+AWA
 
 DFR;
 Immobilien Aargau
 
 Raumaufwand im Bereich der
 Umsetzung des Arbeitslosenversicherungsgesetz
-
-DVI;
-Strassenverkehrsamt
-
-BVU;
-Tiefbau
-
-Verrechnung Nettoertrag der
-Verkehrssteuern an Strassenrechnung
 
 Anhang 3 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
@@ -1824,6 +1838,12 @@ Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
 Leistungsbezüger
 
 Leistungserbringer Leistung
+
+DVI;
+Strassenverkehrsamt
+
+BVU;
+Tiefbau
 
 BKS;
 Berufsbildung und
@@ -1896,7 +1916,8 @@ Steueramt
 DFR;
 Informatik Aargau
 
-Servicelösung Steuerbezug
+IT-Leistungen Betrieb
+Steuerapplikationen
 
 DFR;
 Steueramt
@@ -1905,7 +1926,7 @@ DFR;
 Steueramt
 
 Personalaufwand Betrieb
-Steuerapplikation
+Steuerapplikationen
 
 DFR;
 Steueramt
@@ -1947,6 +1968,17 @@ Kantonspolizei
 Kantonale Notrufzentrale
 (KNZ)
 
+2
+
+Verrechnung Nettoertrag der
+Verkehrssteuern an Strassenrechnung
+
+612.311
+
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
 DGS
 Verbraucherschutz
 
@@ -1956,14 +1988,6 @@ Verbraucherschutz
 Gesetzlicher Kantonsanteil an
 Spezialfinanzierung
 Tierseuchen
-
-2
-
-612.311
-
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 BVU;
 Energie
@@ -2069,6 +2093,14 @@ Verkehr
 Ein Viertel der Kantonsanteile
 am Ertrag LSVA z. G. Spezialfinanzierung öV-Infrastruktur
 
+3
+
+612.311
+
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
 BVU;
 Verkehr
 
@@ -2079,14 +2111,6 @@ Pauschalabgeltung aus
 Spezialfinanzierung öVInfrastruktur für Unterhalt
 Busspuren und Haltestellen
 sowie Investitionen Haltestellen Kantonsstrassen
-
-3
-
-612.311
-
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 BVU;
 Verkehr
