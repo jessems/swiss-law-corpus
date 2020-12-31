@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Wirtschafts-, Energie- und Umweltdirektion"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/127897/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/201962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'économie, de l'énergie
 et de l'environnement * (Ordonnance d'organisation DEEE, OO DEEE)
-du 18.10.1995 (état au 01.01.2020)
+du 18.10.1995 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2 et 50, alinéa 1, lettre b
@@ -145,52 +145,37 @@ Commissions
 Les commissions permanentes suivantes instituées par la législation spéciale
 sont attribuées à la Direction de l'économie, de l'énergie et de l'environnement: *
 a
-b*
-c*
-d*
-e
-f*
-g*
-h
-i
-k*
-l*
-m*
-n*
-o*
-p*
-q*
-
 Commission d'économie générale,
+b–c *
 …
-Collège de la promotion économique,
-Commission cantonale du marché du travail,
+d * Commission cantonale du marché du travail,
+e
 Chambres de conciliation,
-Commission de la chasse et de la protection de la faune sauvage,
-Commission bernoise pour les examens de chasse,
+f * Commission de la chasse et de la protection de la faune sauvage,
+g * Commission bernoise pour les examens de chasse,
+h
 Commission de la pêche,
+i
 Commission pour la protection de la nature,
+k–m *
 …
-…
-…
-Conseil d’école pour la formation en agriculture et en économie familiale
+n * Conseil d’école pour la formation en agriculture et en économie familiale
 rurale et la vulgarisation agricole,
-Commission spécialisée des cultures fruitières,
+o * Commission spécialisée des cultures fruitières,
+p–q *
 …
-…
+r
+Commission des fermages,
+s–t * …
+u
+Commission pour la protection des animaux,
+v
+Commission des expériences sur animaux,
 
 152.221.111
 
 4
 
-r
-Commission des fermages,
-s* …
-t* …
-u
-Commission pour la protection des animaux,
-v
-Commission des expériences sur animaux,
 w* …
 2
 Le Conseil-exécutif et la Direction de l'économie, de l'énergie et de l'environnement peuvent instituer d'autres commissions consultatives non permanentes. *
@@ -228,14 +213,13 @@ l'accomplissement des tâches attribuées à leur unité administrative. Ils col
 Ils fixent les tâches, les compétences et les responsabilités de leurs collaborateurs et collaboratrices par écrit et définissent l'organisation et la marche des
 affaires de leur unité administrative dans un règlement qui complète dans la
 mesure requise celui de la Direction.
+3
+
+Les présentes dispositions s'appliquent par analogie aux chefs des états-majors, divisions et bureaux décentralisés.
 
 5
 
 152.221.111
-
-3
-
-Les présentes dispositions s'appliquent par analogie aux chefs des états-majors, divisions et bureaux décentralisés.
 
 4 Tâches des unités administratives
 Art. 7
@@ -279,23 +263,24 @@ L’Office de l’agriculture et de la nature s’occupe notamment *
 a
 b*
 c*
+d
+e
 
 de l'exécution des mesures de politique agricole,
 des améliorations structurelles agricoles ainsi que de la promotion de l’innovation et des ventes,
 du perfectionnement et de la vulgarisation en matière d'agriculture et
 d'économie ménagère rurale,
+de la culture des champs, de l'arboriculture, de la culture maraîchère et de
+la viticulture ainsi que des mesures phytosanitaires agricoles,
+du contrôle et de la consultation en matière d'économie laitière,
 
 152.221.111
 
 6
 
-d
+f*
 
-de la culture des champs, de l'arboriculture, de la culture maraîchère et de
-la viticulture ainsi que des mesures phytosanitaires agricoles,
-e
-du contrôle et de la consultation en matière d'économie laitière,
-f * de la production animale, de la santé et de la protection des animaux, de
+de la production animale, de la santé et de la protection des animaux, de
 l’exercice de la profession vétérinaire, des médicaments vétérinaires, des
 affaires canines, de l’assurance et du commerce du bétail,
 g * de l’exécution de la législation fédérale sur les denrées alimentaires dans
@@ -326,24 +311,20 @@ Office des forêts et des dangers naturels (OFDN) *
 1
 L'Office des forêts et des dangers naturels s'occupe notamment *
 a*
-b*
-c*
 
 de la conservation et de la protection des forêts et des fonctions de celleci,
-de l'économie forestière et des améliorations forestières ainsi que de leur
+b * de l'économie forestière et des améliorations forestières ainsi que de leur
 promotion,
-de la gestion des forêts domaniales,
+c * de la gestion des forêts domaniales,
+d–e *
+…
 
 7
 
 152.221.111
 
-d*
-e*
 f*
 
-…
-…
 de la protection contre les dangers naturels, y compris l'élaboration et l'actualisation périodique du formulaire concernant la sécurité sismique requis
 dans la procédure d'octroi du permis de construire,
 des activités ayant trait aux finances, à la comptabilité, au personnel, au
@@ -373,6 +354,7 @@ f*
 g*
 h*
 i*
+k*
 
 du développement économique sous les aspects régional et structurel
 ainsi que de la promotion de l'économie et de l'innovation;
@@ -393,18 +375,18 @@ de la surveillance du travail, à savoir de l'exécution du droit du travail, de
 la sécurité et de la santé sur le lieu de travail, de la sécurité des installations et appareils techniques ainsi que du travail à domicile;
 de la statistique et de l'observation des développements relevant de sa
 compétence;
+des activités ayant trait aux finances, à la comptabilité, au personnel, au
+contrôle de gestion, ainsi que d'autres tâches interoffices relevant de sa
+compétence.
 
 152.221.111
 
 8
 
-k*
-
-des activités ayant trait aux finances, à la comptabilité, au personnel, au
-contrôle de gestion, ainsi que d'autres tâches interoffices relevant de sa
-compétence.
 2
+
 …*
+
 3
 
 Il gère le Bureau de contrôle des chronomètres. *
@@ -447,45 +429,47 @@ de l'article 42 de la loi fédérale du 7 octobre 1983 sur la protection de l'en
 3
 
 a
+b
 
 1)
+2)
 
 Il est en particulier compétent pour
 l’exécution de la législation fédérale sur les denrées alimentaires, à l'exception des domaines de la production primaire de denrées alimentaires
 d'origine animale et de l'abattage;
+l'exécution de la législation fédérale sur les produits chimiques conformément aux dispositions de l'ordonnance du 24 mai 2006 portant introduction à la loi fédérale sur les produits chimiques (OiLChim) 2);
 
 RS 814.01
+RSB 813.151
 
 9
 
 152.221.111
 
-b
-
-l'exécution de la législation fédérale sur les produits chimiques conformément aux dispositions de l'ordonnance du 24 mai 2006 portant introduction à la loi fédérale sur les produits chimiques (OiLChim) 1);
 c
+
 l'exécution de l'ordonnance fédérale du 27 février 1991 sur la protection
 contre les accidents majeurs (ordonnance sur les accidents majeurs,
-OPAM)2), conformément aux dispositions de l'ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM)3);
+OPAM)1), conformément aux dispositions de l'ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM)2);
 d
 l'exécution de la législation fédérale sur la radioprotection, pour autant
 qu'elle ne relève pas de la Confédération;
 e
 l’exécution de l’ordonnance fédérale du 5 juillet 2000 sur les emballages
-pour boissons (OEB)4), de l’ordonnance fédérale du 15 juin 2001 sur les
+pour boissons (OEB)3), de l’ordonnance fédérale du 15 juin 2001 sur les
 conseillers à la sécurité pour le transport de marchandises dangereuses
 par route, par rail ou par voie navigable (ordonnance sur les conseillers à
-la sécurité, OCS)5), de l’ordonnance fédérale du 9 mai 2012 sur l’utilisation
+la sécurité, OCS)4), de l’ordonnance fédérale du 9 mai 2012 sur l’utilisation
 des organismes en milieu confiné (ordonnance sur l’utilisation confinée,
-OUC)6) ainsi que de l’ordonnance fédérale du 10 septembre 2008 sur l’utilisation d’organismes dans l’environnement (ordonnance sur la dissémination dans l’environnement, ODE)7);
+OUC)5) ainsi que de l’ordonnance fédérale du 10 septembre 2008 sur l’utilisation d’organismes dans l’environnement (ordonnance sur la dissémination dans l’environnement, ODE)6);
 f
 l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
 déclaration de produits agricoles issus de modes de production interdits
-en Suisse (ordonnance agricole sur la déclaration, OAgrD) 8);
+en Suisse (ordonnance agricole sur la déclaration, OAgrD) 7);
 g
 l'exécution de la surveillance du marché en vertu de l'ordonnance fédérale
 du 10 janvier 2001 sur la mise en circulation des engrais (ordonnance sur
-les engrais, OEng)9);
+les engrais, OEng)8);
 h
 les autorisations relevant de son domaine.
 4
@@ -495,6 +479,7 @@ Le chimiste cantonal ou la chimiste cantonale doit être titulaire du diplôme f
 Les collaborateurs et les collaboratrices du Laboratoire cantonal chargés du
 contrôle des denrées alimentaires exercent leur fonction en qualité d’organes
 de la police judiciaire.
+
 1)
 2)
 3)
@@ -503,9 +488,7 @@ de la police judiciaire.
 6)
 7)
 8)
-9)
 
-RSB 813.151
 RS 814.012
 RSB 820.131
 RS 814.621
@@ -1348,6 +1331,7 @@ Décision
 23.10.2019
 23.10.2019
 23.10.2019
+16.09.2020
 
 152.221.111
 Entrée en vigueur
@@ -1389,6 +1373,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
 
 Elément
 
@@ -1434,6 +1419,7 @@ Art. 12 al. 1, c
 Titre T2
 Art. T2-1
 Annexe 1
+Art. 4 al. 1, c
 
 modifié
 modifié
@@ -1473,6 +1459,7 @@ modifié
 introduit
 introduit
 Contenu modifié
+abrogé
 
 19-059
 19-059
@@ -1512,6 +1499,7 @@ Contenu modifié
 19-059
 19-059
 19-059
+20-097
 
 152.221.111
 
@@ -1763,6 +1751,7 @@ Art. 3 al. 3, b
 Art. 4 al. 1
 Art. 4 al. 1, b
 Art. 4 al. 1, c
+Art. 4 al. 1, c
 Art. 4 al. 1, d
 Art. 4 al. 1, f
 Art. 4 al. 1, g
@@ -1787,7 +1776,6 @@ Art. 7 al. 1, k
 Art. 7 al. 1, l
 Art. 7 al. 2
 Art. 8
-Art. 8
 
 20.03.2019
 23.10.2019
@@ -1808,6 +1796,7 @@ Art. 8
 23.10.2019
 18.09.2013
 20.09.2000
+16.09.2020
 22.10.2003
 22.10.2003
 22.10.2003
@@ -1832,7 +1821,6 @@ Art. 8
 23.10.2019
 22.12.1999
 22.10.2003
-04.11.2015
 
 Entrée en vigueur
 01.05.2019
@@ -1854,6 +1842,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2014
 01.12.2000
+01.01.2021
 01.01.2004
 01.01.2004
 01.01.2004
@@ -1878,7 +1867,6 @@ Entrée en vigueur
 01.01.2020
 01.03.2000
 01.01.2004
-01.01.2016
 
 Modification
 
@@ -1903,6 +1891,7 @@ introduit
 modifié
 abrogé
 modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1927,7 +1916,6 @@ modifié
 introduit
 abrogé
 titre modifié
-titre modifié
 
 19-017
 19-059
@@ -1948,6 +1936,7 @@ titre modifié
 19-059
 13-73
 00–85
+20-097
 03-97
 03-97
 03-97
@@ -1972,7 +1961,6 @@ titre modifié
 19-059
 00-10
 03-97
-15-91
 
 152.221.111
 
@@ -1982,6 +1970,7 @@ Elément
 
 Décision
 
+Art. 8
 Art. 8
 Art. 8 al. 1
 Art. 8 al. 1
@@ -2025,8 +2014,8 @@ Art. 9 al. 1, g
 Art. 9 al. 1, g
 Art. 9 al. 1, h
 Art. 9 al. 1, h
-Art. 9a
 
+04.11.2015
 20.03.2019
 08.11.2006
 04.11.2015
@@ -2070,9 +2059,9 @@ Art. 9a
 23.10.2019
 20.03.2019
 23.10.2019
-22.10.2003
 
 Entrée en vigueur
+01.01.2016
 01.05.2019
 01.02.2007
 01.01.2016
@@ -2116,13 +2105,13 @@ Entrée en vigueur
 01.01.2020
 01.05.2019
 01.01.2020
-01.01.2004
 
 Modification
 
 Référence ROB
 
 titre modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -2164,9 +2153,9 @@ modifié
 modifié
 modifié
 introduit
-abrogé
 abrogé
 
+15-91
 19-017
 07-8
 15-91
@@ -2210,7 +2199,6 @@ abrogé
 19-059
 19-017
 19-059
-03-97
 
 19
 
@@ -2220,6 +2208,7 @@ Elément
 
 Décision
 
+Art. 9a
 Art. 10
 Art. 10
 Art. 10 al. 1
@@ -2259,6 +2248,7 @@ Annexe 1
 Annexe 1
 Annexe 1
 
+22.10.2003
 26.02.2003
 20.03.2019
 20.03.2019
@@ -2299,6 +2289,7 @@ Annexe 1
 23.10.2019
 
 Entrée en vigueur
+01.01.2004
 01.05.2003
 01.05.2019
 01.05.2019
@@ -2342,6 +2333,7 @@ Modification
 
 Référence ROB
 
+abrogé
 modifié
 titre modifié
 modifié
@@ -2381,6 +2373,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+03-97
 03-31
 19-017
 19-017
