@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185535/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur le statut particulier du Jura bernois et sur la minorité francophone du
 district bilingue de Bienne (Ordonnance sur le statut particulier, OStP)
-du 02.11.2005 (état au 01.04.2020)
+du 02.11.2005 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, lettres f et g, 33, alinéa 3 et 68 de la loi du 13 septembre
@@ -83,18 +83,17 @@ CAF dans le cadre des consultations communales. *
 La Chancellerie d’Etat calcule la contribution de chaque commune une fois
 par an et la leur facture.
 
-3 Subventions cantonales prélevées sur le Fonds de loterie et sur
-le Fonds du sport
+3 Subventions cantonales prélevées sur le Fonds de loterie et le
+Fonds du sport *
 Art. 6
 Dépôt des demandes et gestion des affaires
 1
-Les demandes de subventions à prélever sur le Fonds de loterie ou sur le
-Fonds du sport provenant du Jura bernois doivent être déposées auprès de
-l’Office de la population et des migrations.
+Les demandes de subventions à charge du Fonds de loterie ou du Fonds du
+sport provenant du Jura bernois doivent être déposées auprès du Secrétariat
+général de la Direction de la sécurité. *
 2
 
-L’Office de la population et des migrations enregistre et gère les demandes et
-les transmet au Conseil du Jura bernois.
+Le Secrétariat général de la Direction de la sécurité enregistre et gère les demandes et les transmet au CJB. *
 
 1)
 
@@ -788,6 +787,9 @@ Décision
 27.11.2019
 27.11.2019
 27.11.2019
+02.12.2020
+02.12.2020
+02.12.2020
 
 102.111
 Entrée en vigueur
@@ -831,6 +833,9 @@ Entrée en vigueur
 01.04.2020
 01.04.2020
 01.04.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -878,6 +883,9 @@ Art. 20 al. 3, b
 Art. 20 al. 3, c
 Art. 20 al. 3, e
 Art. 20 al. 3, k
+Titre 3
+Art. 6 al. 1
+Art. 6 al. 2
 
 modifié
 modifié
@@ -919,6 +927,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 17-002
 17-002
@@ -960,6 +971,9 @@ modifié
 20-001
 20-001
 20-001
+20-133
+20-133
+20-133
 
 102.111
 
@@ -974,6 +988,9 @@ Texte législatif
 Art. 5 al. 1
 Art. 5 al. 2
 Art. 5 al. 3
+Titre 3
+Art. 6 al. 1
+Art. 6 al. 2
 Titre 4
 Art. 9
 Art. 9 al. 1
@@ -1008,14 +1025,14 @@ Art. 19 al. 2, m
 Art. 19 al. 2, m
 Art. 19 al. 2, m
 Art. 19 al. 2, n
-Art. 19 al. 2, o
-Art. 19 al. 2, p
-Art. 19 al. 2, q
 
 02.11.2005
 21.06.2017
 21.06.2017
 21.06.2017
+02.12.2020
+02.12.2020
+02.12.2020
 07.11.2012
 07.11.2012
 21.12.2016
@@ -1050,15 +1067,15 @@ Art. 19 al. 2, q
 21.12.2016
 27.11.2019
 03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
 
 Entrée en vigueur
 01.01.2006
 01.08.2017
 01.08.2017
 01.08.2017
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2013
 01.01.2013
 01.01.2017
@@ -1092,9 +1109,6 @@ Entrée en vigueur
 01.09.2013
 01.01.2017
 01.04.2020
-01.09.2013
-01.09.2013
-01.09.2013
 01.09.2013
 
 Modification
@@ -1102,6 +1116,9 @@ Modification
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1139,14 +1156,14 @@ introduit
 modifié
 modifié
 introduit
-introduit
-introduit
-introduit
 
 05-130
 17-031
 17-031
 17-031
+20-133
+20-133
+20-133
 12-105
 12-105
 17-002
@@ -1181,9 +1198,6 @@ introduit
 17-002
 20-001
 13-62
-13-62
-13-62
-13-62
 
 15
 
@@ -1193,6 +1207,9 @@ Elément
 
 Décision
 
+Art. 19 al. 2, o
+Art. 19 al. 2, p
+Art. 19 al. 2, q
 Art. 19 al. 2, r
 Art. 19 al. 2, r
 Art. 19 al. 2, s
@@ -1235,6 +1252,9 @@ Art. 21 al. 1a
 Art. 21 al. 2
 
 03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
 23.05.2018
 03.07.2013
 03.07.2013
@@ -1276,6 +1296,9 @@ Art. 21 al. 2
 23.05.2018
 
 Entrée en vigueur
+01.09.2013
+01.09.2013
+01.09.2013
 01.09.2013
 01.07.2018
 01.09.2013
@@ -1322,6 +1345,9 @@ Modification
 Référence ROB
 
 introduit
+introduit
+introduit
+introduit
 modifié
 introduit
 introduit
@@ -1362,6 +1388,9 @@ introduit
 introduit
 modifié
 
+13-62
+13-62
+13-62
 13-62
 18-043
 13-62
