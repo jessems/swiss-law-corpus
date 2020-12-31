@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/611.2-108.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/611.2-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -128,13 +128,11 @@ Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 <sup>5</sup> Reicht ein Budgetkredit der Erfolgsrechnung nicht aus, weil Erträge tiefer als budgetiert ausfallen, ist kein Nachtragskredit erforderlich.
 
-###### § 13 b. Verfahren
+###### § 13[^6] Nachtragskredite (§ 21 CRG) – b. Verfahren
 
 <sup>1</sup> Der Regierungsrat beantragt dem Kantonsrat Nachtragskredite grundsätzlich mit zwei Sammelvorlagen.
 
-<sup>2</sup> Die Anträge für die Sammelvorlagen sind der Finanzdirektion auf den 15. April oder den 31. Juli einzureichen.
-
-<sup>3</sup> Der Regierungsrat stellt spätestens sechs Wochen nach den Einreichungsdaten Antrag.
+<sup>2</sup> Die Meldungen für die Sammelvorlagen sind der Finanzdirektion einzureichen. Der Regierungsrat legt den Termin durch Beschluss fest.
 
 ###### § 14 Kreditüberschreitungen, Bewilligung (§ 22 CRG)
 
@@ -216,19 +214,13 @@ Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 ## F. Berichterstattung
 
-###### § 22 Zwischenbericht (§ 26 Abs. 1 CRG)
+###### § 22[^6] Zwischenbericht (§ 26 Abs. 1 CRG)
 
-<sup>1</sup> Die Finanzdirektion stellt per 30. April und 31. August (Stichtage) das voraussichtliche Ergebnis der konsolidierten Erfolgsrechnung und der Investitionsrechnung dar. Bedeutende Abweichungen gegenüber dem Budget werden begründet.
+<sup>1</sup> Im Zwischenbericht stellt der Regierungsrat das voraussichtliche Ergebnis der konsolidierten Erfolgsrechnung und der Investitionsrechnung dar. Bedeutende Abweichungen gegenüber dem Budget werden begründet.
 
-<sup>2</sup> Der Regierungsrat beschliesst die Zwischenberichte auf Antrag der Finanzdirektion spätestens innert sechs Wochen nach den Stichtagen. Auf Antrag der Finanzdirektion kann er Aufträge für Korrekturmassnahmen erteilen.
+<sup>2</sup> Die Meldungen zum Zwischenbericht sind der Finanzdirektion einzureichen. Der Regierungsrat legt den Termin durch Beschluss fest.
 
-###### § 23 Senkung des Aufwandes (§ 26 Abs. 2 CRG)
-
-<sup>1</sup> Zeigt die erste Zwischenberichterstattung bedeutende Verschlechterungen gegenüber dem Budget auf, trifft der Regierungsrat auf Antrag der Finanzdirektion Massnahmen zur nachhaltigen Senkung des Aufwandes.
-
-<sup>2</sup> Die Finanzdirektion holt entsprechende Vorschläge bei den Direktionen und der Staatskanzlei ein.
-
-<sup>3</sup> Mit der zweiten Zwischenberichterstattung wird der Kantonsrat über die getroffenen oder vorgesehenen Massnahmen orientiert. Soweit erforderlich, werden dem Kantonsrat gleichzeitig Massnahmen in seiner Zuständigkeit beantragt.
+###### § 23[^7]
 
 ###### § 24 Geschäftsbericht (§ 27 CRG)
 
@@ -249,7 +241,7 @@ Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 ## G. Kosten-Leistungs-Rechnung
 
-###### § 25[^6] Kosten-Leistungs-Rechnung (§ 28 CRG)
+###### § 25[^8] Kosten-Leistungs-Rechnung (§ 28 CRG)
 
 <sup>1</sup> Die Kosten-Leistungs-Rechnung wird im Sinne einer Leistungserfassung mit Aufwandausweis (LEA) als Ist-Rechnung geführt. Die Ergebnisse werden für das vergangene Jahr nach dem Rechnungsabschluss bereitgestellt.
 
@@ -284,7 +276,7 @@ Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 <sup>4</sup> Die Finanzdirektion kann Fonds, die sich in Auflösung befinden, von der Verzinsung ausnehmen.
 
-<sup>5</sup> Die selbstständigen Anstalten des Gesundheitswesens sind von der internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.[^7]
+<sup>5</sup> Die selbstständigen Anstalten des Gesundheitswesens sind von der internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.[^9]
 
 ###### § 28[^3] Andere Zinsen
 
@@ -352,7 +344,7 @@ Die Verzinsung von Kontokorrenten für Dritte, Fonds im Fremdkapital sowie der l
 
 <sup>2</sup> In den Erläuterungen zu einem Verpflichtungskredit des Kantonsrates wird zudem darauf hingewiesen, dass der Verpflichtungskredit der Zustimmung der Mehrheit aller Kantonsratsmitglieder bedarf.
 
-###### § 34[^8] Vergabe
+###### § 34[^10] Vergabe
 
 <sup>1</sup> Die Zuständigkeit für den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
 
@@ -380,17 +372,17 @@ Die zuständige Verwaltungseinheit führt für jede Ausgabenbewilligung eine Obj
 
 <sup>4</sup> Für Ausgaben der Direktionen, die durch Unterzeichnung des Rechnungsbelegs durch die berechtigte Person bewilligt werden, ist keine Kreditabrechnung erforderlich.
 
-###### § 37[^9]
+###### § 37[^11]
 
-## B.[^10] Ausgabenbewilligungen des Regierungsrates und der Direktionen
+## B.[^12] Ausgabenbewilligungen des Regierungsrates und der Direktionen
 
 ###### § 38[^3] Allgemeines
 
 <sup>1</sup> Für Ausgabenbewilligungen im Zuständigkeitsbereich des Regierungsrates gemäss § 36 lit. b CRG gelten §§ 38–43 CRG sinngemäss, sofern nachfolgend nichts anders geregelt wird.
 
-<sup>2</sup> Beschliesst der Regierungsrat einen Rahmenkredit, legt er gleichzeitig fest, wer über dessen Aufteilung entscheidet.[^11]
+<sup>2</sup> Beschliesst der Regierungsrat einen Rahmenkredit, legt er gleichzeitig fest, wer über dessen Aufteilung entscheidet.[^13]
 
-<sup>3</sup> Über einen Zusatzkredit entscheidet das Organ, das für den Gesamtkredit zuständig wäre. Überschreitet der Gesamtkredit die Grenzen von Art. 33 Abs. 1 lit. d KV[^12], entscheidet der Kantonsrat abschliessend.
+<sup>3</sup> Über einen Zusatzkredit entscheidet das Organ, das für den Gesamtkredit zuständig wäre. Überschreitet der Gesamtkredit die Grenzen von Art. 33 Abs. 1 lit. d KV[^14], entscheidet der Kantonsrat abschliessend.
 
 <sup>4</sup> Das Organ, das die Ausgabe bewilligt hat,
 
@@ -454,7 +446,7 @@ Die Direktionen und die Staatskanzlei können ihre Kompetenzen gemäss §§ 34, 
 
 <sup>2</sup> Die Baudirektion führt ein Mitberichtsverfahren durch.
 
-<sup>3</sup> Für den Erwerb und die Veräusserung von Grundstücken bis 1 Mio. Franken ist die Baudirektion zuständig.[^8]
+<sup>3</sup> Für den Erwerb und die Veräusserung von Grundstücken bis 1 Mio. Franken ist die Baudirektion zuständig.[^10]
 
 ###### § 47 Prozesse und Vergleiche
 
@@ -532,13 +524,13 @@ Konten des kantonalen Kontenplans gemäss § 39 lit. c[^3]
 | 39 | Interne Verrechnungen |
 | 57 | Durchlaufende Investitionsbeiträge |
 
-# Anhang 2[^11]
+# Anhang 2[^13]
 
 Bestimmungen gemäss § 39 lit. d
 
 | Nr. | Erlass | Bestimmungen |
 |---|---|---|
-| LS 131.1<sup>[^13]</sup> | Gemeindegesetz – Beitrag an die Projektkosten (i.V. m. §§ 41f. Gemeindeverordnung) | § 156 |
+| LS 131.1<sup>[^15]</sup> | Gemeindegesetz – Beitrag an die Projektkosten (i.V. m. §§ 41f. Gemeindeverordnung) | § 156 |
 | – Zusammenschlussbeitrag (i.V. m. § 43 Gemeindeverordnung) | § 157 |  |
 | – Entschuldungsbeitrag (i.V. m. § 44 Gemeindeverordnung) | § 158 |  |
 | – Beitrag zum Ausgleich von Einbussen beim Finanzausgleich (i.V. m. § 46 Gemeindeverordnung) | § 159 |  |
@@ -558,7 +550,7 @@ Bestimmungen gemäss § 39 lit. d
 | SR 613.2 | Bundesgesetz über den Finanz- und Lastenausgleich – Ressourcenausgleich (i.V. m. Anhang 8 der Verordnung über den Finanz- und Lastenausgleich [FiLaV]) – Härteausgleich (i.V. m. Anhang 18 FiLaV) | Art. 4 Art. 19 |
 | LS 722.1 | Strassengesetz – Beitrag an den geografisch-topografischen Sonderlastenausgleich (i.V. m. § 43 Finanzausgleichsverordnung) – Staatsbeiträge an die Städte Zürich und Winterthur für den Bau und Unterhalt von Strassen mit überkommunaler Bedeutung | § 29 §§ 46 und 47 |
 | SR 742.101 | Eisenbahngesetz – Einlage in den Bahninfrastruktur-Fonds Art. (i.V. m. Art. 23 Verordnung über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur) | 57 |
-| LS 832.01<sup>[^14]</sup> | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für Prämienübernahme für Personen unter dem Existenzminimum – Entschädigung für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | § 14 Abs. 1 § 15 Abs. 1 § 27 Abs. 1 |
+| LS 832.01<sup>[^16]</sup> | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für Prämienübernahme für Personen unter dem Existenzminimum – Entschädigung für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | § 14 Abs. 1 § 15 Abs. 1 § 27 Abs. 1 |
 | SR 836.1 | Bundesgesetz über die Familienzulagen in der Landwirtschaft – Beitrag an den Bund für Familienzulagen in der Landwirtschaft | Art. 21 |
 | SR 837.0 | Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung – Kantonsbeitrag an den Bund für Leistungen an Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind – Kantonsbeitrag an den Bund für den Vollzug | Art. 59d Art. 92 Abs. 7<sup>bis</sup> |
 | LS 851.1 | Sozialhilfegesetz – Wirtschaftliche Hilfe (i.V. m. § 17 Sozial-hilfeverordnung) | § 44 |
@@ -570,19 +562,21 @@ Bestimmungen gemäss § 39 lit. d
 [^3]: Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
 [^4]: LS 172.11.
 [^5]: Aufgehoben durch RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In Kraft seit 1. August 2017.
-[^6]: Fassung gemäss RRB vom 19. September 2012 (OS 67, 561; ABl 2012-10-05). In Kraft seit 1. Januar 2013.
-[^7]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 908; ABl 2011, 3036). In Kraft seit 1. Januar 2012.
-[^8]: Fassung gemäss RRB vom 20. Juni 2018 (OS 74, 140; ABl 2018-06-29). In Kraft seit 1. Januar 2019 (ABl 2019-02-01).
-[^9]: Aufgehoben durch RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
-[^10]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
-[^11]: Fassung gemäss RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In Kraft seit 1. August 2017.
-[^12]: LS 101.
-[^13]: Eingefügt durch RRB vom 9. Januar 2018 (OS 73, 144; ABl 2018-01-19). In Kraft seit 1. April 2018.
-[^14]: Fassung gemäss RRB vom 25. März 2020 (OS 75, 224; ABl 2020-04-03). In Kraft seit 1. April 2020.
-[^15]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^16]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
-[^17]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
-[^18]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^19]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^20]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
-[^21]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^6]: Fassung gemäss RRB vom 22. April 2020 (OS 75, 307; ABl 2020-04-24). In Kraft seit 1. Januar 2021.
+[^7]: Aufgehoben durch RRB vom 22. April 2020 (OS 75, 307; ABl 2020-04-24). In Kraft seit 1. Januar 2021.
+[^8]: Fassung gemäss RRB vom 19. September 2012 (OS 67, 561; ABl 2012-10-05). In Kraft seit 1. Januar 2013.
+[^9]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 908; ABl 2011, 3036). In Kraft seit 1. Januar 2012.
+[^10]: Fassung gemäss RRB vom 20. Juni 2018 (OS 74, 140; ABl 2018-06-29). In Kraft seit 1. Januar 2019 (ABl 2019-02-01).
+[^11]: Aufgehoben durch RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^12]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^13]: Fassung gemäss RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In Kraft seit 1. August 2017.
+[^14]: LS 101.
+[^15]: Eingefügt durch RRB vom 9. Januar 2018 (OS 73, 144; ABl 2018-01-19). In Kraft seit 1. April 2018.
+[^16]: Fassung gemäss RRB vom 25. März 2020 (OS 75, 224; ABl 2020-04-03). In Kraft seit 1. April 2020.
+[^17]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^18]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
+[^19]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
+[^20]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^21]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^22]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^23]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
