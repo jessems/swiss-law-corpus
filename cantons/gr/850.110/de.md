@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Immobilienbewertungen"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188423/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die amtlichen Immobilienbewertungen
 (VAIB)
-Vom 26. September 2017 (Stand 1. Juni 2020)
+Vom 26. September 2017 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. September 2017
@@ -544,9 +544,8 @@ b)
 1,4 Promille des aufgewendeten Betrages bei:
 1.
 Investitionen im Falle von Anträgen mit Bewertungspflicht;
-2.
-Revisionsbewertungen mit Investitionen von 100 000 Franken und
-mehr.
+2. * Revisionsbewertungen mit Investitionen von 100 000 Franken und
+mehr oder erstmaligem Ausbau von Stockwerkeigentum sowie von Miteigentum mit Nutzungs- und Verwaltungsordnung.
 c)
 1,1 Promille des Neuwerts bei:
 1.
@@ -554,16 +553,17 @@ einer erstmaligen Bewertung und Anträgen ohne Bewertungspflicht,
 wenn nur der Neu- und Zeitwert bewertet werden;
 2. * Grundstücksteilungen mit Bewertungspflicht, wenn die letzte Bewertung mehr als 3 Jahre zurückliegt und/oder seither massgebliche Veränderungen eingetreten sind;
 3. * Anträgen ohne Bewertungspflicht bei einem landwirtschaftlichen
-Gewerbe.
+Betrieb.
 d) * 0,3 Promille des Neuwerts bei:
 1. * Umwandlung in Stockwerkeigentum;
-2. * Umwandlung in Miteigentum mit Nutzungs- und Verwaltungsordnung;
 11
 
 850.110
+2. *
 3. *
 4. *
 
+Umwandlung in Miteigentum mit Nutzungs- und Verwaltungsordnung;
 Umwandlung in Baurecht;
 Grundstücksteilungen mit Bewertungspflicht, wenn die letzte Bewertung 3 Jahre oder weniger zurückliegt und seither keine massgeblichen
 Veränderungen eingetreten sind.
@@ -592,8 +592,8 @@ Art. 39
 Gebühren und Kostenanteile für weitere Leistungsempfänger
 1
 Das Amt erhebt von den Gemeinden bei Revisionsbewertungen eine Gebühr von
-0,1475 Promille des Neuwerts. Die Gebühren werden den Gemeinden quartalsweise
-in Rechnung gestellt. Auf Anfrage kann die Rechnungsstellung auch monatlich erfolgen.
+0,125 Promille des Neuwerts. Die Gebühren werden den Gemeinden quartalsweise
+in Rechnung gestellt. Auf Anfrage kann die Rechnungsstellung auch monatlich erfolgen. *
 1bis
 Die Kostenanteile für die Bewertung der Neu- und Zeitwerte gemäss Artikel 20 Absatz 2 erhebt das Amt vollumfänglich von der Gebäudeversicherung Graubünden. *
 1ter
@@ -622,6 +622,9 @@ Beschluss
 12.05.2020
 12.05.2020
 12.05.2020
+10.11.2020
+10.11.2020
+10.11.2020
 
 Inkrafttreten
 01.01.2018
@@ -637,6 +640,9 @@ Inkrafttreten
 01.06.2020
 01.06.2020
 01.06.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -652,6 +658,9 @@ Art. 37 Abs. 1, d), 4.
 Art. 38 Abs. 1, b)
 Art. 39 Abs. 1bis
 Art. 39 Abs. 1ter
+Art. 37 Abs. 1, b), 2.
+Art. 37 Abs. 1, c), 3.
+Art. 39 Abs. 1
 
 Änderung
 Erstfassung
@@ -667,6 +676,9 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2017-035
@@ -682,6 +694,9 @@ AGS Fundstelle
 2020-026
 2020-026
 2020-026
+2020-052
+2020-052
+2020-052
 
 13
 
@@ -692,7 +707,9 @@ Element
 Erlass
 Art. 6 Abs. 2
 Art. 6 Abs. 3
+Art. 37 Abs. 1, b), 2.
 Art. 37 Abs. 1, c), 2.
+Art. 37 Abs. 1, c), 3.
 Art. 37 Abs. 1, c), 3.
 Art. 37 Abs. 1, d)
 Art. 37 Abs. 1, d), 1.
@@ -700,6 +717,7 @@ Art. 37 Abs. 1, d), 2.
 Art. 37 Abs. 1, d), 3.
 Art. 37 Abs. 1, d), 4.
 Art. 38 Abs. 1, b)
+Art. 39 Abs. 1
 Art. 39 Abs. 1bis
 Art. 39 Abs. 1ter
 
@@ -709,14 +727,17 @@ Beschluss
 26.09.2017
 12.05.2020
 12.05.2020
+10.11.2020
+12.05.2020
+12.05.2020
+10.11.2020
 12.05.2020
 12.05.2020
 12.05.2020
 12.05.2020
 12.05.2020
 12.05.2020
-12.05.2020
-12.05.2020
+10.11.2020
 12.05.2020
 12.05.2020
 
@@ -724,14 +745,17 @@ Inkrafttreten
 01.01.2018
 01.06.2020
 01.06.2020
+01.01.2021
+01.06.2020
+01.06.2020
+01.01.2021
 01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
-01.06.2020
-01.06.2020
+01.01.2021
 01.06.2020
 01.06.2020
 
@@ -740,13 +764,16 @@ Erstfassung
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
 aufgehoben
+geändert
 eingefügt
 eingefügt
 
@@ -754,13 +781,16 @@ AGS Fundstelle
 2017-035
 2020-026
 2020-026
+2020-052
+2020-026
+2020-026
+2020-052
 2020-026
 2020-026
 2020-026
 2020-026
 2020-026
 2020-026
-2020-026
-2020-026
+2020-052
 2020-026
 2020-026

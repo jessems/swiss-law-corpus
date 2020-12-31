@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Immobilienbewertungen"
 lang: "it"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188423/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192737/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 850.110
 
 Ordinanza sulle valutazioni immobiliari ufficiali (OVI)
-del 26 settembre 2017 (stato 1 giugno 2020)
+del 26 settembre 2017 (stato 1 gennaio 2021)
 
 emanata dal Governo il 26 settembre 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -580,8 +580,7 @@ b)
 1,4 per mille dell'importo impiegato per:
 1.
 investimenti nel caso di richieste con obbligo di valutazione;
-2.
-valutazioni di revisione con investimenti di 100 000 franchi e più.
+2. * valutazioni di revisione con investimenti di 100 000 franchi e più o primo ampliamento di proprietà per piani nonché comproprietà con regolamento per l'uso e l'amministrazione.
 c)
 1,1 per mille del valore a nuovo per:
 1.
@@ -589,11 +588,10 @@ una prima valutazione e richieste senza obbligo di valutazione, se vengono valut
 2. * ripartizioni di fondi con obbligo di valutazione, se l'ultima valutazione
 risale a più di 3 anni prima e/o da allora si sono verificati cambiamenti
 sostanziali;
-3. * richieste senza obbligo di valutazione in caso di azienda agricola.
-
 11
 
 850.110
+3. * richieste senza obbligo di valutazione in caso di azienda agricola.
 d) * 0,3 per mille del valore a nuovo per:
 1. * trasformazione in proprietà per piani;
 2. * trasformazione in comproprietà con regolamento per l'uso e l'amministrazione;
@@ -626,8 +624,7 @@ Art. 39
 Tasse e partecipazioni ai costi per altri beneficiari di prestazioni
 1
 In caso di valutazioni di revisione, l'Ufficio riscuote dai comuni una tassa pari allo
-0,1475 per mille del valore a nuovo. Le tasse vengono fatturate ai comuni su base
-trimestrale. Su richiesta la fatturazione può avvenire anche su base mensile.
+0,125 per mille del valore a nuovo. Le tasse vengono fatturate ai comuni su base trimestrale. Su richiesta la fatturazione può avvenire anche su base mensile. *
 1bis
 L'Ufficio riscuote le partecipazioni ai costi per la valutazione del valore a nuovo e
 del valore attuale conformemente all'articolo 20 capoverso 2 integralmente dall'Assicurazione fabbricati dei Grigioni. *
@@ -657,6 +654,9 @@ Decisione
 12.05.2020
 12.05.2020
 12.05.2020
+10.11.2020
+10.11.2020
+10.11.2020
 
 Entrata in vigore
 01.01.2018
@@ -672,6 +672,9 @@ Entrata in vigore
 01.06.2020
 01.06.2020
 01.06.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
@@ -687,6 +690,9 @@ Art. 37 cpv. 1, d), 4.
 Art. 38 cpv. 1, b)
 Art. 39 cpv. 1bis
 Art. 39 cpv. 1ter
+Art. 37 cpv. 1, b), 2.
+Art. 37 cpv. 1, c), 3.
+Art. 39 cpv. 1
 
 Cambiamento
 prima versione
@@ -702,6 +708,9 @@ introduzione
 abrogazione
 introduzione
 introduzione
+modifica
+modifica
+modifica
 
 Rimando AGS
 2017-035
@@ -717,6 +726,9 @@ Rimando AGS
 2020-026
 2020-026
 2020-026
+2020-052
+2020-052
+2020-052
 
 13
 
@@ -727,7 +739,9 @@ Elemento
 atto normativo
 Art. 6 cpv. 2
 Art. 6 cpv. 3
+Art. 37 cpv. 1, b), 2.
 Art. 37 cpv. 1, c), 2.
+Art. 37 cpv. 1, c), 3.
 Art. 37 cpv. 1, c), 3.
 Art. 37 cpv. 1, d)
 Art. 37 cpv. 1, d), 1.
@@ -735,6 +749,7 @@ Art. 37 cpv. 1, d), 2.
 Art. 37 cpv. 1, d), 3.
 Art. 37 cpv. 1, d), 4.
 Art. 38 cpv. 1, b)
+Art. 39 cpv. 1
 Art. 39 cpv. 1bis
 Art. 39 cpv. 1ter
 
@@ -744,14 +759,17 @@ Decisione
 26.09.2017
 12.05.2020
 12.05.2020
+10.11.2020
+12.05.2020
+12.05.2020
+10.11.2020
 12.05.2020
 12.05.2020
 12.05.2020
 12.05.2020
 12.05.2020
 12.05.2020
-12.05.2020
-12.05.2020
+10.11.2020
 12.05.2020
 12.05.2020
 
@@ -759,14 +777,17 @@ Entrata in vigore
 01.01.2018
 01.06.2020
 01.06.2020
+01.01.2021
+01.06.2020
+01.06.2020
+01.01.2021
 01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
-01.06.2020
-01.06.2020
+01.01.2021
 01.06.2020
 01.06.2020
 
@@ -775,13 +796,16 @@ prima versione
 modifica
 introduzione
 modifica
+modifica
 introduzione
+modifica
 modifica
 modifica
 modifica
 modifica
 introduzione
 abrogazione
+modifica
 introduzione
 introduzione
 
@@ -789,13 +813,16 @@ Rimando AGS
 2017-035
 2020-026
 2020-026
+2020-052
+2020-026
+2020-026
+2020-052
 2020-026
 2020-026
 2020-026
 2020-026
 2020-026
 2020-026
-2020-026
-2020-026
+2020-052
 2020-026
 2020-026
