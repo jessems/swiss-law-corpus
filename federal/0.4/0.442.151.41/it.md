@@ -4,14 +4,14 @@ sr: "0.442.151.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/98"
 title: "Accordo del 25 maggio 2018 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sulla collaborazione nel settore della formazione musicale"
 lang: "it"
-version: "2019-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/98/20190213/it/xml/fedlex-data-admin-ch-eli-cc-2019-98-20190213-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/98/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2019-98-20210101-it-xml-2.xml"
 format: "akn"
 ---
 
 0.442.151.41
 
-<sup></sup>RU **2019** 579
+RU **2019** 579
 
 Traduzione
 
@@ -21,7 +21,7 @@ Concluso il 25 maggio 2018
 
 Entrato in vigore mediante scambio di note il 13 febbraio 2019
 
-(Stato 13 febbraio 2019)
+(Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero<br>(di seguito: Svizzera)<br>e<br>il Governo del Principato del Liechtenstein<br>(di seguito: Liechtenstein),
 
@@ -105,12 +105,14 @@ Allegato I
 
 ## 1. Atti normativi
 
-- – Legge federale dell’11 dicembre 2009 sulla promozione della cultura (legge sulla promozione della cultura, LPCu), RS *442.1*; è applicabile l’articolo 12
-- – Ordinanza del DFI del 25 novembre 2015 concernente il regime di promozione 2016-2020 in favore del programma Gioventù e Musica (regime di promozione, O-DFI ), RS *442.131*
+- – Legge federale dell’11 dicembre 2009 sulla promozione della cultura (Legge sulla promozione della cultura, LPCu), RS *442.1*; è applicabile l’articolo 12
+- – Ordinanza del DFI del 29 ottobre 2020 concernente il regime di promozione in favore del programma Gioventù e Musica (Regime di promozione, O-DFI), RS *442.131*
 
 ## 2. Altre disposizioni
 
-- – Istruzioni e regolamenti in materia sul sito Internet del programma: regolamento per le indennità G+M, regolamento per i contributi a corsi e campi G+M e a moduli di formazione per monitori G+M, formulari ecc.
+- – Istruzioni e regolamenti in materia sul sito Internet del programma: regolamento per le indennità G+M, regolamento per i contributi a corsi e campi G+M e a moduli di formazione per monitori G+M, moduli di iscrizione ecc.
+
+Se le autorità del Principato del Liechtenstein approvano quanto precede, la presente nota e la nota di risposta del Liechtenstein costituiscono un Accordo tra le autorità svizzere e le autorità del Liechtenstein, che entra in vigore retroattivamente il 1° gennaio 2021.
 
 Allegato II
 

@@ -4,8 +4,8 @@ sr: "0.442.151.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/98"
 title: "Accord du 25 mai 2018 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein sur la collaboration dans le domaine de la formation musicale"
 lang: "fr"
-version: "2019-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/98/20190213/fr/xml/fedlex-data-admin-ch-eli-cc-2019-98-20190213-fr-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/98/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-98-20210101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 25 mai 2018
 
 Entré en vigueur par échange de notes le 13 février 2019
 
-(Etat le 13 février 2019)
+(Etat le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse<br>(ci-dessous: la Suisse)<br>et<br>le Gouvernement de la Principauté de Liechtenstein<br>(ci-dessous: le Liechtenstein),
 
@@ -29,7 +29,7 @@ désignés ci-dessous comme «les Parties»,
 
 animés du désir de consolider les liens étroits noués entre la Suisse et le Liechtenstein dans le domaine culturel,
 
-convaincus que la collaboration en cette matière contribue au renforcement des relations amicales entre les populations des deux Etats,
+convaincus que la collaboration en cette matière contribue au renforcement des relations amicales entre les populations des deux États,
 
 conscients du fait que la formation musicale contribue de façon essentielle au développement de la personnalité et qu’elle renforce la participation à la vie culturelle,
 
@@ -67,7 +67,7 @@ Les offres J+M des organisations de Suisse ou du Liechtenstein sont ouvertes aux
 
 ###### Art. 3.4 Contributions
 
-Des contributions sont accordées aux organisateurs d’offres J+M dans les deux Etats, sur la base des mêmes principes. L’organe d’exécution du programme est responsable du versement de ces contributions.
+Des contributions sont accordées aux organisateurs d’offres J+M dans les deux États, sur la base des mêmes principes. L’organe d’exécution du programme est responsable du versement de ces contributions.
 
 ###### Art. 4 Indemnisation des prestations pour la participation au programme
 
@@ -106,7 +106,7 @@ Annexe I
 ## 1. Dispositions légales
 
 - – Loi fédérale du 11 décembre 2009 sur l’encouragement de la culture (loi sur l’encouragement de la culture, LEC), RS *442.1*; seul l’art. 12 s’applique
-- – Ordonnance du DFI du 25 novembre 2015 instituant un régime d’encouragement relatif au programme «jeunesse et musique» pour les années 2016 à 2020 (O-DFI Régime d’encouragement), RS *442.131*
+- – Ordonnance du Département fédéral de l’intérieur du 29 octobre 2020 instituant un régime d’encouragement relatif au programme «Jeunesse et Musique» (O-DFI Régime d’encouragement), RS *442.131*
 
 ## 2. Dispositions réglementaires
 
@@ -132,4 +132,4 @@ Annexe II
 
 <sup>1</sup> Le Liechtenstein participe aux frais administratifs de la Suisse occasionnés par le programme. Il s’agit des frais liés à la gestion et au développement du programme par l’organe d’exécution ainsi qu’au développement et à l’exploitation de la banque de données J+M nécessaire à la gestion du programme.
 
-<sup>2</sup> La participation aux frais est fixée sur la base du calcul des coûts complets de l’organe d’exécution. La participation du Liechtenstein est proportionnelle au nombre d’enfants et de jeunes remplissant les conditions fixées qui participent au programme dans les deux Etats.
+<sup>2</sup> La participation aux frais est fixée sur la base du calcul des coûts complets de l’organe d’exécution. La participation du Liechtenstein est proportionnelle au nombre d’enfants et de jeunes remplissant les conditions fixées qui participent au programme dans les deux États.
