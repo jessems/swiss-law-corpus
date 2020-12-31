@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.12"
 title: "Verordnung zur Bewilligung des Kredits für die kantonale Verwaltung und die Gerichte zur Bewältigung der Auswirkungen des Coronavirus"
 lang: "de"
-version: "2020-09-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.12/versions/2135/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.12/versions/2205/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32417"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zur Bewilligung des Kredits für die kantonale Verwaltung und die 
 
 (COVID-19-Kreditverordnung)
 
-Vom 7. April 2020 (Stand 5. September 2020)
+Vom 7. April 2020 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -29,13 +29,15 @@ beschliesst:
 
 ###### § 2 Höhe des Kredits
 
-<sup>1</sup> Der Regierungsrat stellt für die zusätzlichen Aufgaben der Verwaltung und Gerichte zur Bewältigung der Auswirkungen des Coronavirus ergänzend zu den im Budget 2020 eingestellten Beträgen maximal eine Million Franken zur Verfügung.
+<sup>1</sup> Der Regierungsrat stellt für die zusätzlichen Aufgaben der Verwaltung und Gerichte zur Bewältigung der Auswirkungen des Coronavirus ergänzend zu den im Budget 2020 eingestellten Beträgen maximal 2,5 Millionen Franken zur Verfügung. \*
+
+<sup>2</sup> Im Budget 2021 stellt er dafür maximal 2,5 Millionen Franken zur Verfügung. \*
 
 ###### § 3 Verwendung des Kredits
 
 <sup>1</sup> Die vom Regierungsrat zusätzlich zur Verfügung gestellten Mittel sind primär für die Deckung des Sachaufwands vorgesehen.
 
-<sup>2</sup> Der zusätzlich anfallende Personalaufwand wird in der ordentlichen Rechnung 2020 der Dienststellen verbucht. Wesentliche Abweichungen gegenüber dem Budget sind zu kommentieren.
+<sup>2</sup> Der zusätzlich anfallende Personalaufwand wird in den ordentlichen Rechnungen 2020 und 2021 der Dienststellen verbucht. Wesentliche Abweichungen gegenüber den Budgets sind zu kommentieren. \*
 
 ###### § 4 Vollzug
 
@@ -48,7 +50,7 @@ beschliesst:
 
 ###### § 5 \* Geltungsdauer
 
-<sup>1</sup> Diese Verordnung gilt bis am 31. Dezember 2020.
+<sup>1</sup> Diese Verordnung gilt bis am 31. Dezember 2021. \*
 
 GS 2020/013
 
@@ -58,13 +60,21 @@ GS 2020/013
 |---|---|---|---|---|
 | 07.04.2020 | 01.03.2020 | Erlass | Erstfassung | GS 2020/013 |
 | 01.09.2020 | 05.09.2020 | § 5 | eingefügt | GS 2020/050 |
+| 12.01.2021 | 01.01.2021 | § 2 Abs. 1 | geändert | GS 2021/001 |
+| 12.01.2021 | 01.01.2021 | § 2 Abs. 2 | eingefügt | GS 2021/001 |
+| 12.01.2021 | 01.01.2021 | § 3 Abs. 2 | geändert | GS 2021/001 |
+| 12.01.2021 | 01.01.2021 | § 5 Abs. 1 | geändert | GS 2021/001 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.04.2020 | 01.03.2020 | Erstfassung | GS 2020/013 |
+| § 2 Abs. 1 | 12.01.2021 | 01.01.2021 | geändert | GS 2021/001 |
+| § 2 Abs. 2 | 12.01.2021 | 01.01.2021 | eingefügt | GS 2021/001 |
+| § 3 Abs. 2 | 12.01.2021 | 01.01.2021 | geändert | GS 2021/001 |
 | § 5 | 01.09.2020 | 05.09.2020 | eingefügt | GS 2020/050 |
+| § 5 Abs. 1 | 12.01.2021 | 01.01.2021 | geändert | GS 2021/001 |
 
 [^1]: BGS 611.1
 [^2]: BGS 153.1
