@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/881/versions/3504/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/881/versions/3702/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11001"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Ergänzungsleistungen zur AHV/IV
 
-vom 10.09.2007 (Stand 01.01.2020)
+vom 10.09.2007 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -85,6 +85,8 @@ beschliesst:
 
 <sup>3</sup> Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern. \*
 
+<sup>3<sup>bis</sup></sup> Für den Zeitraum vom 1. Januar 2021 bis zum 31. Dezember 2022 trägt in Abweichung von Absatz 3 die Wohnsitzgemeinde den Aufwand für Ergänzungsleistungen zu einer AHV-Rente für die anrechenbare Tagestaxe von Personen, die dauernd oder längere Zeit in einem Heim leben, soweit diese 165 Franken übersteigt. Massgebend ist der Durchschnitt der Kosten der betreffenden Wohnsitzgemeinde an den Stichtagen 31. März, 30. Juni, 30. September und 31. Dezember. \*
+
 <sup>4</sup> Die Ausgleichskasse Luzern stellt den Gemeinden deren Anteil am Aufwand in Rechnung. \*
 
 # 4 Schlussbestimmungen
@@ -124,6 +126,7 @@ K 2007 2497 | G 2007 372
 | § 12 Abs. 2 | 12.12.2016 | 01.03.2017 | geändert | G 2017-034 |
 | § 12 Abs. 2 | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
 | § 12 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 12 Abs. 3<sup>bis</sup> | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-006 |
 | § 12 Abs. 4 | 18.02.2019 | 01.01.2020 | eingefügt | G 2019-017 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -148,6 +151,7 @@ K 2007 2497 | G 2007 372
 | 18.02.2019 | 01.01.2020 | § 12 Abs. 1 | geändert | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 12 Abs. 2 | geändert | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 12 Abs. 4 | eingefügt | G 2019-017 |
+| 26.10.2020 | 01.01.2021 | § 12 Abs. 3<sup>bis</sup> | eingefügt | G 2021-006 |
 
 [^1]: GR 2007 1155
 [^2]: SR 831.30. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
