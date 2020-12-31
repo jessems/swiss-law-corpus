@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/185883/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. Januar 2020)
+Vom 8. Juni 2000 (Stand 1. Januar 2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft
@@ -227,8 +227,7 @@ Einreihungsplan
 1
 Der Einreihungsplan bildet als Anhang I einen integrierenden Bestandteil dieses Dekrets.
 2
-Er listet nach Funktionsbereichen, Funktionsketten und Lohnklassen geordnet
-die einzelnen Richtpositionen auf. *
+Er listet nach Funktionsbereichen, Funktionsketten und Lohnbändern geordnet die einzelnen Richtpositionen auf. *
 § 10
 Modellumschreibungen
 1
@@ -237,18 +236,23 @@ den einzelnen Richtpositionen.
 2
 Er passt die Modellumschreibungen veränderten Verhältnissen an, insbesondere bei der Änderung von Berufsbildern und der Einführung neuer Funktionen.
 3
-Der Regierungsrat legt mittels Arbeitsbewertung die zutreffende Lohnklasse
+Der Regierungsrat legt mittels Arbeitsbewertung das zutreffende Lohnband
 einer Modellumschreibung fest. *
 4
 Die Einreihung der Stellen erfolgt durch ihre Zuordnung auf die Richtpositionen anhand der Modellumschreibungen. *
 § 11
-Lohnklassen
+Lohnbänder *
 1
-Für die Einreihung der Mitarbeiterinnen und Mitarbeiter stehen 28 Lohnklassen zur Verfügung.
+Für die Einreihung der Mitarbeiterinnen und Mitarbeiter stehen 28 Lohnbänder zur Verfügung. *
+1bis
+Das Lohnband bildet den Rahmen für die individuelle Lohnentwicklung aufgrund der Mitarbeitendenbeurteilung sowie der Position im Lohnband. *
 2
-Jede Lohnklasse gliedert sich in 3 Anlaufstufen und 27 Erfahrungsstufen.
+Jedes Lohnband ist durch einen Minimal- und Maximallohn begrenzt und enthält einen Funktionslohn. *
 3
-Für die Lohnansätze ist Anhang II massgebend, der integrierender Bestandteil dieses Dekrets ist. Die Beträge sind Jahreslöhne bei vollem Beschäftigungsgrad und schliessen das 13. Monatsgehalt ein.
+Die Höhe der Minimal-, Maximal- sowie der Funktionslöhne der Lohnbänder
+ist in Anhang II geregelt, der einen integrierenden Bestandteil dieses Dekrets
+bildet. Die Beträge sind Jahreslöhne bei vollem Beschäftigungsgrad und
+schliessen das 13. Monatsgehalt ein. *
 4
 Für Mitarbeiterinnen und Mitarbeiter in Ausbildung, für Praktikantinnen und
 Praktikanten, für Volontärinnen und Volontäre sowie für Jugendliche bis zum
@@ -256,26 +260,25 @@ zurückgelegten 18. Altersjahr legt der Regierungsrat die Löhne fest.
 § 12
 Einreihungskompetenz
 1
-Der Regierungsrat reiht jede Mitarbeiterin und jeden Mitarbeiter in eine Lohnklasse ein und weist ihnen eine Anlauf- oder Erfahrungsstufe zu. Er kann diese
-Kompetenz an die zuständige Anstellungsbehörde delegieren.
-2
-Für Lehrpersonen ist die Bildungs-, Kultur- und Sportdirektion zuständig. *
-3
-Für die Mitarbeitenden der Gerichte ist das Kantonsgericht zuständig. *
-
+Der Regierungsrat reiht jede Mitarbeiterin und jeden Mitarbeiter in ein Lohnband ein und weist ihnen eine Position im Lohnband zu. Er kann diese Kompetenz an die zuständige Anstellungsbehörde delegieren. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
 
-6
-
 150.1
 
+6
+2
+3
+
+Für Lehrpersonen ist die Bildungs-, Kultur- und Sportdirektion zuständig. *
+Für die Mitarbeitenden der Gerichte ist das Kantonsgericht zuständig. *
+
 § 13 *
-Einreihung in eine Lohnklasse
+Einreihung in ein Lohnband *
 1
-Die Einreihung in eine Lohnklasse basiert auf dem Einreihungsplan (Anhang
-I), der Modellumschreibung und dem Stelleninhalt.
+Die Einreihung in ein Lohnband basiert auf dem Einreihungsplan (Anhang I),
+der Modellumschreibung und dem Stelleninhalt. *
 2
 Die in der Modellumschreibung umschriebenen formellen Anforderungen an
 die Ausbildung geben an, welches Fähigkeits- und Wissensniveau erforderlich
@@ -285,60 +288,59 @@ Die Ausbildungsanforderungen stellen keine formelle Voraussetzung zur
 Übernahme der Funktion dar, soweit nicht durch Gesetz, Verordnung oder stellenspezifische Anstellungsbedingungen anderes vorgeschrieben ist.
 4
 Wird das zur Ausübung der Funktion erforderliche Fähigkeits- und Wissensniveau zum Zeitpunkt des Beginns des Arbeitsverhältnisses nicht erreicht, erfolgt
-eine tieferwertige Lohnklasseneinreihung als es für die Funktion vorgesehen
-ist.
+eine tieferwertige Lohnbandeinreihung, als es für die Funktion vorgesehen ist. *
 5
 Sobald das erforderliche Fähigkeits- und Wissensniveau erreicht ist, wird die
-Mitarbeiterin oder der Mitarbeiter in die für die Funktion vorgesehene Lohnklasse eingereiht.
+Mitarbeiterin oder der Mitarbeiter in das für die Funktion vorgesehene Lohnband eingereiht. *
 § 14 *
-Zuweisung einer Anlauf- oder Erfahrungsstufe
+Zuweisung einer Position im Lohnband *
 1
-Bei der Zuweisung einer Anlauf- und Erfahrungsstufe ist der beruflich wie
-auch der ausserberuflich, insbesondere der bei Familienarbeit und in sozialen
-Institutionen, erworbenen Erfahrung angemessen Rechnung zu tragen.
+Bei der Zuweisung einer Position im Lohnband ist der beruflich wie auch der
+ausserberuflich, insbesondere der bei Familienarbeit und in sozialen Institutionen, erworbenen Erfahrung angemessen Rechnung zu tragen. *
 2
 Hat die Mitarbeiterin oder der Mitarbeiter das erforderliche Fähigkeits- und
 Wissensniveau ohne formellen Ausbildungsabschluss erreicht, vermindern sich
 die Erfahrungsjahre der Mitarbeiterin oder des Mitarbeiters.
 3
-Die Zuweisung einer Anlaufstufe kann nur erfolgen, wenn eine Mitarbeiterin
-oder ein Mitarbeiter die an ihre Funktion gestellten Anforderungen in Bezug auf
-die Erfahrung noch nicht erfüllt. Absatz 2 bleibt vorbehalten.
+Wenn eine Mitarbeiterin oder ein Mitarbeiter die an ihre oder seine Funktion
+gestellten Anforderungen in Bezug auf die Erfahrung noch nicht erfüllt, kann ihr
+oder ihm für eine befristete Zeit eine Position unterhalb des Funktionslohns innerhalb des Lohnbandes zugewiesen werden. Abs. 2 bleibt vorbehalten. *
 4
 Das Nähere regelt die Verordnung.
 § 15 *
-Stufenanstieg
+Individuelle Lohnentwicklung *
 1
-Der Anstieg in den Anlauf- oder Erfahrungsstufen erfolgt jährlich per 1. Januar, wenn die Mitarbeiterin oder der Mitarbeiter den Stellenauftrag und die Stellenanforderungen erfüllt hat.
-2
-Beginnt ein Arbeitsverhältnis vor dem 2. Juli eines Jahres erfolgt per 1. Januar des folgenden Kalenderjahres ein Anstieg in den Anlauf- oder Erfahrungsstufen nach Massgabe des Abs. 1.
-3
-Unbezahlter Urlaub ist für die Berechnung der Erfahrungsstufen angemessen
-zu berücksichtigen.
-4
-Das Nähere regelt die Verordnung.
-
+Der Regierungsrat beschliesst jährlich die individuelle Lohnentwicklung der
+Mitarbeitenden gemäss § 1 Personalgesetz per 1. Januar auf Grundlage der
+jährlichen Mitarbeitendenbeurteilung, der Position im Lohnband sowie der zur
+Verfügung stehenden Mittel. *
+1bis
+Für die Mitarbeitenden der Gerichte fasst die Geschäftsleitung des Kantonsgerichts den Beschluss gemäss Abs. 1, wobei sie die Vorgaben des Regierungsrats in dessen Beschluss über die individuelle Lohnentwicklung unverändert übernimmt. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
 
-7
-
 150.1
 
-§ 16 *
-Beschleunigter Stufenanstieg
-1
-Der Stufenanstieg kann beschleunigt erfolgen, wenn die Mitarbeiterin oder
-der Mitarbeiter nachgewiesen eine ausserordentlich gute Leistung erbracht hat.
+7
 2
+
+Beginnt ein Arbeitsverhältnis nach dem 1. Juli eines Jahres, erfolgt per 1. Januar des folgenden Kalenderjahres keine individuelle Lohnentwicklung. *
+3
+Längere Absenzen sind für die Gewährung der individuellen Lohnentwicklung
+angemessen zu berücksichtigen. *
+4
 Das Nähere regelt die Verordnung.
+§ 16 *
+
+…
+
 § 17
 Funktionsänderung
 1
 Ändert die Funktion einer Mitarbeiterin oder eines Mitarbeiters, erfolgt eine
-Überprüfung und gegebenenfalls Anpassung der Lohnklasseneinreihung und
-der Erfahrungsstufenzuweisung.
+Überprüfung und gegebenenfalls Anpassung der Lohnbandeinreihung und der
+Zuweisung einer Position im Lohnband. *
 § 17a * Periodische Überprüfung des Lohnsystems
 1
 Der Regierungsrat schafft die notwendigen Instrumente zur Überprüfung der
@@ -347,16 +349,13 @@ ordnungsgemässen Anwendung des Lohnsystems und nimmt periodisch Überprüfungen
 § 18
 Einreihungsfehler
 1
-Wird ein offensichtlicher Fehler bei der Einreihung in eine Lohnklasse oder
-bei der Zuweisung einer Anlauf- oder Erfahrungsstufe festgestellt, ist wie folgt
-zu verfahren:
-a.
-Liegt ein Einreihungsfehler vor, der sich zugunsten der Mitarbeiterin oder
-des Mitarbeiters auswirkt, ist sie oder er nach Ablauf der Kündigungsfrist
-in die richtige Lohnklasse und/oder Anlauf- bzw. Erfahrungsstufe einzuweisen. Bei auf Amtsperiode gewählten Mitarbeiterinnen und Mitarbeitern
-muss das Ende der laufenden Amtsperiode nicht abgewartet werden.
+Wird ein offensichtlicher Fehler bei der Einreihung in ein Lohnband oder bei
+der Zuweisung einer Position im Lohnband festgestellt, ist wie folgt zu verfahren: *
+a. * Wirkt sich der Einreihungsfehler zugunsten der Mitarbeiterin oder des Mitarbeiters aus, ist sie oder er nach Ablauf der Kündigungsfrist in das richti ge Lohnband einzureihen und/oder der richtigen Position im Lohnband
+zuzuweisen. Bei auf Amtsperiode gewählten Mitarbeiterinnen und Mitarbeitern muss das Ende der laufenden Amtsperiode nicht abgewartet werden.
+*
 b.
-Wirkt sich der Einreihungsfehler zu Ungunsten der Mitarbeiterin oder des
+Wirkt sich der Einreihungsfehler zuungunsten der Mitarbeiterin oder des
 Mitarbeiters aus, ist die Korrektur sofort vorzunehmen und die Lohndifferenz seit Beginn des Arbeitsverhältnisses, jedoch längstens für 5 Jahre
 nachzuzahlen.
 § 19
@@ -367,7 +366,6 @@ Arbeitsverhältnisses und erlischt am Tag seiner Beendigung. Für auf Amtsperiod
 2
 Nach Beendigung des Arbeitsverhältnisses bleiben die Bestimmungen der
 Lohnzahlung bei Krankheit und Unfall vorbehalten.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -1211,9 +1209,10 @@ Dekrets vom 5. Februar 19981) zum Personalgesetz.
 
 GS 33.1248
 
+24
+
 150.1
 
-24
 3
 
 Diese Regelung gilt für alle Folgejahre ab Inkraftsetzung, bis der Jahreslohn
@@ -1245,6 +1244,28 @@ Einspracheverfahren bei der Neueinreihung
 Zur Behandlung von Einsprachen gegen die Einreihung im Rahmen der Überführung wird eine paritätische Kommission eingesetzt.
 2
 Das Nähere regelt die Verordnung.
+5.1.1 Verfahren für die Überführung von Lohnklassen in Lohnbänder *
+§ 75a * Überführung in Lohnbandsystematik
+1
+Per 1. Januar 2021 wird der Lohn gemäss der jeweiligen Lohnklasse und Erfahrungsstufe sämtlicher in Lohnklassen eingereihten Mitarbeitenden in die
+Lohnbandsystematik überführt.
+2
+Für den Stufenanstieg per 1. Januar 2021 gilt das Dekret in der Fassung vom
+12. Dezember 2018.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+25
+
+§ 75b * Verweisende Gemeinden
+1
+Für die Einwohner-, Bürger- und Burgergemeinden, die für ihr Lohnsystem
+auf dasjenige des kantonalen Personalrechts verweisen, gilt ihr Verweis auf
+das bisherige Lohnsystem. Für ihren Verweis auf das am 14. Februar 2019 geänderte kantonale Lohnsystem bedarf es ihres ausdrücklichen Beschlusses.
 5.2 *
 § 76 *
 
@@ -1254,14 +1275,6 @@ Das Nähere regelt die Verordnung.
 § 77 *
 
 …
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-25
-
-150.1
 
 5.4 Schlussbestimmungen
 § 78
@@ -1292,11 +1305,6 @@ Regelung der Erbringung der Jahresarbeitszeit durch die Lehrpersonen ersetzt. *
 5
 Erfolgt keine Neuregelung der in § 5 verankerten Bestimmungen, treten die in
 § 78 Abs. 3 angeführten Bestimmungen wieder in Kraft.
-6
-Die Bestimmung von § 54 Bst. b tritt am 1. Juli 2000 in Kraft.
-7
-... *
-
 1) GS 33.17, SGS 150.1
 2) GS 27.245, SGS 640.1
 
@@ -1304,9 +1312,22 @@ Die Bestimmung von § 54 Bst. b tritt am 1. Juli 2000 in Kraft.
 
 GS 33.1248
 
+26
+6
+7
+
 150.1
 
-26
+Die Bestimmung von § 54 Bst. b tritt am 1. Juli 2000 in Kraft.
+... *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+27
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1705,7 +1726,7 @@ GS 33.1248
 
 150.1
 
-27
+28
 Beschluss
 
 Inkraft seit
@@ -2132,7 +2153,7 @@ GS 33.1248
 
 150.1
 
-28
+29
 Beschluss
 
 Inkraft seit
@@ -2559,7 +2580,7 @@ GS 33.1248
 
 150.1
 
-29
+30
 Beschluss
 
 Inkraft seit
@@ -2670,6 +2691,296 @@ Inhalt geändert
 
 GS 2018.090
 
+14.02.2019
+
+01.01.2021
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 11
+
+Titel geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 11 Abs. 1bis
+
+eingefügt
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 11 Abs. 2
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 11 Abs. 3
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 12 Abs. 1
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 13
+
+Titel geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 13 Abs. 1
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 13 Abs. 4
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 13 Abs. 5
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 14
+
+Titel geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 14 Abs. 3
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 15
+
+Titel geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 15 Abs. 1bis
+
+eingefügt
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 15 Abs. 2
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 15 Abs. 3
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 16
+
+aufgehoben
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 18 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 18 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+Titel 5.1.1
+
+eingefügt
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 75a
+
+eingefügt
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+§ 75b
+
+eingefügt
+
+GS 2019.008
+
+14.02.2019
+
+01.01.2021
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2019.008
+
 12.12.2019
 
 01.01.2020
@@ -2689,6 +3000,23 @@ Anhang 2
 Name und Inhalt geändert
 
 GS 2019.078
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+31
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 12.12.2019
 
@@ -2730,13 +3058,33 @@ Inhalt geändert
 
 GS 2020.006
 
+03.12.2020
+
+01.01.2021
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2020.122
+
+03.12.2020
+
+01.01.2021
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2020.122
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
 
 150.1
 
-30
+32
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3119,15 +3467,15 @@ geändert
 
 GS 37.710
 
-§ 10 Abs. 3
+§ 9 Abs. 2
 
-17.11.2011
+14.02.2019
 
-01.01.2012
+01.01.2021
 
-eingefügt
+geändert
 
-GS 37.710
+GS 2019.008
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3135,7 +3483,7 @@ GS 33.1248
 
 150.1
 
-31
+33
 Element
 
 Beschluss
@@ -3146,6 +3494,26 @@ Wirkung
 
 Publiziert mit
 
+§ 10 Abs. 3
+
+17.11.2011
+
+01.01.2012
+
+eingefügt
+
+GS 37.710
+
+§ 10 Abs. 3
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
 § 10 Abs. 4
 
 17.11.2011
@@ -3155,6 +3523,66 @@ Publiziert mit
 eingefügt
 
 GS 37.710
+
+§ 11
+
+14.02.2019
+
+01.01.2021
+
+Titel geändert
+
+GS 2019.008
+
+§ 11 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 11 Abs. 1bis
+
+14.02.2019
+
+01.01.2021
+
+eingefügt
+
+GS 2019.008
+
+§ 11 Abs. 2
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 11 Abs. 3
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 12 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
 
 § 12 Abs. 2
 
@@ -3186,6 +3614,46 @@ totalrevidiert
 
 GS 37.710
 
+§ 13
+
+14.02.2019
+
+01.01.2021
+
+Titel geändert
+
+GS 2019.008
+
+§ 13 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 13 Abs. 4
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 13 Abs. 5
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
 § 14
 
 17.11.2011
@@ -3195,6 +3663,36 @@ GS 37.710
 totalrevidiert
 
 GS 37.710
+
+§ 14
+
+14.02.2019
+
+01.01.2021
+
+Titel geändert
+
+GS 2019.008
+
+§ 14 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 14 Abs. 3
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
 
 § 15
 
@@ -3206,6 +3704,56 @@ totalrevidiert
 
 GS 37.710
 
+§ 15
+
+14.02.2019
+
+01.01.2021
+
+Titel geändert
+
+GS 2019.008
+
+§ 15 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 15 Abs. 1bis
+
+14.02.2019
+
+01.01.2021
+
+eingefügt
+
+GS 2019.008
+
+§ 15 Abs. 2
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 15 Abs. 3
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
 § 16
 
 17.11.2011
@@ -3216,6 +3764,26 @@ totalrevidiert
 
 GS 37.710
 
+§ 16
+
+14.02.2019
+
+01.01.2021
+
+aufgehoben
+
+GS 2019.008
+
+§ 17 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
 § 17a
 
 17.11.2011
@@ -3225,6 +3793,36 @@ GS 37.710
 eingefügt
 
 GS 37.710
+
+§ 18 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 18 Abs. 1, lit. a.
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 18 Abs. 1, lit. b.
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
 
 § 21a
 
@@ -3305,6 +3903,23 @@ GS 36.68
 aufgehoben
 
 GS 36.68
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+34
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 29
 
@@ -3556,23 +4171,6 @@ geändert
 
 GS 38.43
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-32
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 35
 
 20.02.2003
@@ -3732,6 +4330,23 @@ GS 35.665
 totalrevidiert
 
 GS 38.315
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+35
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 49 Abs. 2
 
@@ -3893,6 +4508,36 @@ eingefügt
 
 GS 38.315
 
+Titel 5.1.1
+
+14.02.2019
+
+01.01.2021
+
+eingefügt
+
+GS 2019.008
+
+§ 75a
+
+14.02.2019
+
+01.01.2021
+
+eingefügt
+
+GS 2019.008
+
+§ 75b
+
+14.02.2019
+
+01.01.2021
+
+eingefügt
+
+GS 2019.008
+
 Titel 5.2
 
 22.03.2007
@@ -3983,23 +4628,6 @@ Name und Inhalt geändert
 
 GS 2015.059
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-33
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang 2
 
 14.12.2016
@@ -4029,6 +4657,16 @@ Anhang 2
 Name und Inhalt geändert
 
 GS 2019.078
+
+Anhang 2
+
+03.12.2020
+
+01.01.2021
+
+Name und Inhalt geändert
+
+GS 2020.122
 
 Anhang 3
 
@@ -4120,6 +4758,23 @@ Inhalt geändert
 
 GS 2016.042
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+36
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 3
 
 14.12.2016
@@ -4142,6 +4797,16 @@ GS 2018.090
 
 Anhang 3
 
+14.02.2019
+
+01.01.2021
+
+Inhalt geändert
+
+GS 2019.008
+
+Anhang 3
+
 12.12.2019
 
 01.01.2020
@@ -4160,6 +4825,16 @@ Inhalt geändert
 
 GS 2020.006
 
+Anhang 3
+
+03.12.2020
+
+01.01.2021
+
+Inhalt geändert
+
+GS 2020.122
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -4168,7 +4843,7 @@ Anhang I (Personaldekret): Einreihungsplan
 Administrative Funktionen
 
 Funktionsbereich 1
-LK von bis
+LB von bis
 
 101 Administrative Angestellte
 
@@ -4238,22 +4913,22 @@ LK von bis
 
 7
 
-Handwerklich-Technische und Hauswirtschaftliche Funktionen
-LK von bis
+Handwerklich-technische und hauswirtschaftliche Funktionen
+LB von bis
 201 Betriebsangestellte
 
 28
 
 20
 
-202 Handwerklich-Technische und
-Hauswirtschaftliche Angestellte
+202 Handwerklich-technische und
+hauswirtschaftliche Angestellte
 
 20
 
 13
 
-203 Technisch-Wissenschaftliche Angestellte
+203 Technisch-wissenschaftliche Angestellte
 
 14
 
@@ -4314,7 +4989,7 @@ Funktionsbereich 2
 Gesundheit und Soziales
 
 Funktionsbereich 3
-LK von bis
+LB von bis
 
 301 Pflege- und Betreuungsmitarbeit
 
@@ -4469,7 +5144,7 @@ LK von bis
 
 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10
 
-01/2014
+01/2021
 
 9
 
@@ -4498,7 +5173,7 @@ Anhang I (Personaldekret): Einreihungsplan
 Bildungswesen
 
 Funktionsbereich 4
-LK von bis
+LB von bis
 
 401 Kindergarten
 
@@ -4632,7 +5307,7 @@ LK von bis
 Justiz
 
 Funktionsbereich 5
-LK von bis
+LB von bis
 
 501 Untersuchungsfunktion
 
@@ -4702,13 +5377,13 @@ LK von bis
 
 3
 
-* Lohnklasse 6 kommt nur zur Anwendung, wenn der Regierungsrat eine entsprechende, durch die Bewertungskommission bewertete
+* Lohnband 6 kommt nur zur Anwendung, wenn der Regierungsrat eine entsprechende, durch die Bewertungskommission bewertete
 Modellumschreibung beschliesst.
 
 Polizei
 
 Funktionsbereich 6
-LK von bis
+LB von bis
 
 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10
 
@@ -4778,7 +5453,7 @@ Allgemeine Führungsfunktionen
 
 Funktionsbereich 7
 
-LK von bis
+LB von bis
 711 Allgemeine Führungsfunktion 2
 
 12
@@ -4813,7 +5488,7 @@ LK von bis
  
 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10
 
-01/2014
+01/2021
 
 9
 
@@ -4837,14 +5512,14 @@ LK von bis
 
 1
 
-Lohntabelle 2020
+Lohntabelle 2021
 Anhang II zum Personaldekret (SGS 150.1)
 
 Inhalt
 - Gewährter Teuerungsgleich und Berechnungsgrundlagen
-- Lohntabellen für die Lohnklassen 1 bis 28
+- Lohntabelle für die Lohnbänder 1–28
 - Familien- und Erziehungszulagen
-- Ansätze für Ausnahmen vom System der Lohnklassen
+- Ansätze für Ausnahmen vom System der Lohnbänder
 
 Gewährter Teuerungsausgleich
 
@@ -4856,6 +5531,7 @@ Gewährter Teuerungsausgleich
 2018
 2019
 2020
+2021
 
 100.0
 100.0
@@ -4863,6 +5539,7 @@ Gewährter Teuerungsausgleich
 100.0
 101.4
 101.9
+101.2
 
 0.0%
 0.0%
@@ -4870,6 +5547,7 @@ Gewährter Teuerungsausgleich
 0.0%
 1.4%
 0.5%
+0.0%
 
 Berechnungsgrundlage
 Jahresstunden
@@ -4883,7 +5561,7 @@ x
 
 2'192.4 Stunden
 
-2'192.4 Jahresstunden
+2'192.40 Jahresstunden
 
 :
 
@@ -4903,5891 +5581,254 @@ Stunden pro Woche
 
 Personalamt Kanton Basel-Landschaft
 
-Januar 2020
+Januar 2021
 
-Lohntabelle 2020
+Lohntabelle 2021
 
-(Anhang II zum Personaldekret)
+(Jahreslohn inkl. 13. Monatslohn)
 
-Lohnklasse 1
+Lohnband
 
-Lohnklasse 2
+Minimum
 
-Lohn
-Stufe
+Funktionslohn Maximum
+Erfahrungswert 1
 
-Jahr inkl. 13
+Erfahrungswert 27
 
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+1
 
 172'028.35
 
-13'232.95
-
-72.43
-
-162'739.20
-
-12'518.40
-
-68.52
-
-C
-
-B
-
-179'957.05
-
-13'842.85
-
-75.77
-
-170'224.60
-
-13'094.20
-
-71.67
-
-B
-
-A
-
-187'887.70
-
-14'452.90
-
-79.11
-
-177'711.30
-
-13'670.10
-
-74.82
-
-A
-
-1
-
 195'817.05
-
-15'062.85
-
-82.45
-
-185'198.00
-
-14'246.00
-
-77.97
-
-1
-
-2
-
-203'468.85
-
-15'651.45
-
-85.67
-
-192'422.10
-
-14'801.70
-
-81.02
-
-2
-
-3
-
-211'121.30
-
-16'240.10
-
-88.89
-
-199'647.50
-
-15'357.50
-
-84.06
-
-3
-
-4
-
-218'773.75
-
-16'828.75
-
-92.11
-
-206'871.60
-
-15'913.20
-
-87.10
-
-4
-
-5
-
-226'426.20
-
-17'417.40
-
-95.33
-
-214'096.35
-
-16'468.95
-
-90.14
-
-5
-
-6
-
-229'774.35
-
-17'674.95
-
-96.74
-
-217'258.60
-
-16'712.20
-
-91.47
-
-6
-
-7
-
-233'126.40
-
-17'932.80
-
-98.15
-
-220'422.80
-
-16'955.60
-
-92.81
-
-7
-
-8
-
-236'475.85
-
-18'190.45
-
-99.56
-
-223'585.70
-
-17'198.90
-
-94.14
-
-8
-
-9
-
-239'826.60
-
-18'448.20
-
-100.98
-
-226'747.95
-
-17'442.15
-
-95.47
-
-9
-
-10
-
-242'143.85
-
-18'626.45
-
-101.95
-
-229'030.10
-
-17'617.70
-
-96.43
-
-10
-
-11
-
-244'461.75
-
-18'804.75
-
-102.93
-
-231'312.90
-
-17'793.30
-
-97.39
-
-11
-
-12
-
-246'779.00
-
-18'983.00
-
-103.90
-
-233'595.70
-
-17'968.90
-
-98.35
-
-12
-
-13
-
-249'096.25
-
-19'161.25
-
-104.88
-
-235'876.55
-
-18'144.35
-
-99.31
-
-13
-
-14
-
-251'412.85
-
-19'339.45
-
-105.85
-
-238'160.65
-
-18'320.05
-
-100.27
-
-14
-
-15
-
-253'730.75
-
-19'517.75
-
-106.83
-
-240'440.85
-
-18'495.45
-
-101.23
-
-15
-
-16
-
-256'049.30
-
-19'696.10
-
-107.81
-
-242'726.90
-
-18'671.30
-
-102.20
-
-16
-
-17 + 18
-
-258'366.55
-
-19'874.35
-
-108.78
-
-245'006.45
-
-18'846.65
-
-103.16 17 + 18
-
-19 + 20
-
-259'611.95
-
-19'970.15
-
-109.31
-
-246'181.65
-
-18'937.05
-
-103.65 19 + 20
-
-21 + 22
-
-260'858.65
-
-20'066.05
-
-109.83
-
-247'357.50
-
-19'027.50
-
-104.15 21 + 22
-
-23 + 24
-
-262'107.30
-
-20'162.10
-
-110.36
-
-248'530.75
-
-19'117.75
-
-104.64 23 + 24
-
-25 + 26
-
-263'354.65
-
-20'258.05
-
-110.88
-
-249'705.30
-
-19'208.10
-
-105.13 25 + 26
-
-27
 
 264'602.00
 
-20'354.00
+2
 
-111.41
+162'739.20
+
+185'198.00
 
 250'879.85
 
-19'298.45
-
-105.63
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 3
-
-Lohnklasse 4
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+3
 
 153'445.50
 
-11'803.50
-
-64.61
-
-144'155.70
-
-11'088.90
-
-60.69
-
-C
-
-B
-
-160'489.55
-
-12'345.35
-
-67.57
-
-150'755.80
-
-11'596.60
-
-63.47
-
-B
-
-A
-
-167'533.60
-
-12'887.20
-
-70.54
-
-157'357.20
-
-12'104.40
-
-66.25
-
-A
-
-1
-
 174'578.95
-
-13'429.15
-
-73.50
-
-163'957.95
-
-12'612.15
-
-69.03
-
-1
-
-2
-
-181'374.05
-
-13'951.85
-
-76.36
-
-170'329.90
-
-13'102.30
-
-71.71
-
-2
-
-3
-
-188'172.40
-
-14'474.80
-
-79.23
-
-176'698.60
-
-13'592.20
-
-74.40
-
-3
-
-4
-
-194'970.10
-
-14'997.70
-
-82.09
-
-183'069.90
-
-14'082.30
-
-77.08
-
-4
-
-5
-
-201'764.55
-
-15'520.35
-
-84.95
-
-189'441.20
-
-14'572.40
-
-79.76
-
-5
-
-6
-
-204'740.90
-
-15'749.30
-
-86.20
-
-192'231.00
-
-14'787.00
-
-80.94
-
-6
-
-7
-
-207'718.55
-
-15'978.35
-
-87.46
-
-195'020.80
-
-15'001.60
-
-82.11
-
-7
-
-8
-
-210'694.25
-
-16'207.25
-
-88.71
-
-197'810.60
-
-15'216.20
-
-83.29
-
-8
-
-9
-
-213'669.95
-
-16'436.15
-
-89.96
-
-200'598.45
-
-15'430.65
-
-84.46
-
-9
-
-10
-
-215'918.30
-
-16'609.10
-
-90.91
-
-202'810.40
-
-15'600.80
-
-85.39
-
-10
-
-11
-
-218'166.00
-
-16'782.00
-
-91.86
-
-205'023.00
-
-15'771.00
-
-86.32
-
-11
-
-12
-
-220'413.70
-
-16'954.90
-
-92.80
-
-207'236.25
-
-15'941.25
-
-87.25
-
-12
-
-13
-
-222'662.05
-
-17'127.85
-
-93.75
-
-209'448.85
-
-16'111.45
-
-88.19
-
-13
-
-14
-
-224'909.10
-
-17'300.70
-
-94.69
-
-211'659.50
-
-16'281.50
-
-89.12
-
-14
-
-15
-
-227'157.45
-
-17'473.65
-
-95.64
-
-213'872.75
-
-16'451.75
-
-90.05
-
-15
-
-16
-
-229'405.80
-
-17'646.60
-
-96.59
-
-216'085.35
-
-16'621.95
-
-90.98
-
-16
-
-17 + 18
-
-231'652.20
-
-17'819.40
-
-97.53
-
-218'297.95
-
-16'792.15
-
-91.91 17 + 18
-
-19 + 20
-
-232'754.60
-
-17'904.20
-
-98.00
-
-219'327.55
-
-16'871.35
-
-92.34 19 + 20
-
-21 + 22
-
-233'855.70
-
-17'988.90
-
-98.46
-
-220'355.85
-
-16'950.45
-
-92.78 21 + 22
-
-23 + 24
-
-234'958.75
-
-18'073.75
-
-98.93
-
-221'386.75
-
-17'029.75
-
-93.21 23 + 24
-
-25 + 26
-
-236'060.50
-
-18'158.50
-
-99.39
-
-222'414.40
-
-17'108.80
-
-93.64 25 + 26
-
-27
 
 237'162.25
 
-18'243.25
+4
 
-99.85
+144'155.70
+
+163'957.95
 
 223'445.95
 
-17'188.15
-
-94.08
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 5
-
-Lohnklasse 6
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+5
 
 134'858.10
 
-10'373.70
-
-56.78
-
-125'567.00
-
-9'659.00
-
-52.87
-
-C
-
-B
-
-141'016.85
-
-10'847.45
-
-59.37
-
-131'283.10
-
-10'098.70
-
-55.27
-
-B
-
-A
-
-147'176.25
-
-11'321.25
-
-61.97
-
-137'001.80
-
-10'538.60
-
-57.68
-
-A
-
-1
-
 153'336.30
-
-11'795.10
-
-64.56
-
-142'716.60
-
-10'978.20
-
-60.09
-
-1
-
-2
-
-159'279.25
-
-12'252.25
-
-67.06
-
-148'234.45
-
-11'402.65
-
-62.41
-
-2
-
-3
-
-165'224.15
-
-12'709.55
-
-69.57
-
-153'751.65
-
-11'827.05
-
-64.73
-
-3
-
-4
-
-171'167.75
-
-13'166.75
-
-72.07
-
-159'267.55
-
-12'251.35
-
-67.06
-
-4
-
-5
-
-177'112.65
-
-13'624.05
-
-74.57
-
-164'784.75
-
-12'675.75
-
-69.38
-
-5
-
-6
-
-179'715.25
-
-13'824.25
-
-75.67
-
-167'199.50
-
-12'861.50
-
-70.40
-
-6
-
-7
-
-182'317.20
-
-14'024.40
-
-76.76
-
-169'615.55
-
-13'047.35
-
-71.41
-
-7
-
-8
-
-184'920.45
-
-14'224.65
-
-77.86
-
-172'030.95
-
-13'233.15
-
-72.43
-
-8
-
-9
-
-187'523.05
-
-14'424.85
-
-78.95
-
-174'445.70
-
-13'418.90
-
-73.45
-
-9
-
-10
-
-189'683.00
-
-14'591.00
-
-79.86
-
-176'557.55
-
-13'581.35
-
-74.34
-
-10
-
-11
-
-191'843.60
-
-14'757.20
-
-80.77
-
-178'667.45
-
-13'743.65
-
-75.23
-
-11
-
-12
-
-194'002.25
-
-14'923.25
-
-81.68
-
-180'778.00
-
-13'906.00
-
-76.11
-
-12
-
-13
-
-196'163.50
-
-15'089.50
-
-82.59
-
-182'888.55
-
-14'068.35
-
-77.00
-
-13
-
-14
-
-198'324.10
-
-15'255.70
-
-83.50
-
-185'000.40
-
-14'230.80
-
-77.89
-
-14
-
-15
-
-200'484.70
-
-15'421.90
-
-84.41
-
-187'110.95
-
-14'393.15
-
-78.78
-
-15
-
-16
-
-202'645.30
-
-15'588.10
-
-85.32
-
-189'220.20
-
-14'555.40
-
-79.67
-
-16
-
-17 + 18
-
-204'805.25
-
-15'754.25
-
-86.23
-
-191'331.40
-
-14'717.80
-
-80.56 17 + 18
-
-19 + 20
-
-205'788.70
-
-15'829.90
-
-86.64
-
-192'268.70
-
-14'789.90
-
-80.95 19 + 20
-
-21 + 22
-
-206'774.10
-
-15'905.70
-
-87.06
-
-193'204.70
-
-14'861.90
-
-81.35 21 + 22
-
-23 + 24
-
-207'757.55
-
-15'981.35
-
-87.47
-
-194'141.35
-
-14'933.95
-
-81.74 23 + 24
-
-25 + 26
-
-208'741.65
-
-16'057.05
-
-87.89
-
-195'077.35
-
-15'005.95
-
-82.13 25 + 26
-
-27
 
 209'728.35
 
-16'132.95
+6
 
-88.30
+125'567.00
+
+142'716.60
 
 196'014.65
 
-15'078.05
-
-82.53
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 7
-
-Lohnklasse 8
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+7
 
 116'174.50
 
-8'936.50
-
-48.91
-
-107'613.35
-
-8'277.95
-
-45.31
-
-C
-
-B
-
-121'482.40
-
-9'344.80
-
-51.15
-
-112'581.95
-
-8'660.15
-
-47.40
-
-B
-
-A
-
-126'789.00
-
-9'753.00
-
-53.38
-
-117'551.20
-
-9'042.40
-
-49.49
-
-A
-
-1
-
 132'097.55
-
-10'161.35
-
-55.62
-
-122'519.15
-
-9'424.55
-
-51.58
-
-1
-
-2
-
-137'186.40
-
-10'552.80
-
-57.76
-
-127'220.60
-
-9'786.20
-
-53.56
-
-2
-
-3
-
-142'276.55
-
-10'944.35
-
-59.90
-
-131'922.05
-
-10'147.85
-
-55.54
-
-3
-
-4
-
-147'367.35
-
-11'335.95
-
-62.05
-
-136'626.75
-
-10'509.75
-
-57.52
-
-4
-
-5
-
-152'455.55
-
-11'727.35
-
-64.19
-
-141'327.55
-
-10'871.35
-
-59.50
-
-5
-
-6
-
-154'684.40
-
-11'898.80
-
-65.13
-
-143'383.50
-
-11'029.50
-
-60.37
-
-6
-
-7
-
-156'912.60
-
-12'070.20
-
-66.07
-
-145'440.75
-
-11'187.75
-
-61.24
-
-7
-
-8
-
-159'139.50
-
-12'241.50
-
-67.00
-
-147'498.65
-
-11'346.05
-
-62.10
-
-8
-
-9
-
-161'368.35
-
-12'412.95
-
-67.94
-
-149'555.90
-
-11'504.30
-
-62.97
-
-9
-
-10
-
-163'421.70
-
-12'570.90
-
-68.81
-
-151'427.90
-
-11'648.30
-
-63.76
-
-10
-
-11
-
-165'478.30
-
-12'729.10
-
-69.67
-
-153'299.25
-
-11'792.25
-
-64.54
-
-11
-
-12
-
-167'532.30
-
-12'887.10
-
-70.54
-
-155'171.25
-
-11'936.25
-
-65.33
-
-12
-
-13
-
-169'587.60
-
-13'045.20
-
-71.40
-
-157'042.60
-
-12'080.20
-
-66.12
-
-13
-
-14
-
-171'644.20
-
-13'203.40
-
-72.27
-
-158'914.60
-
-12'224.20
-
-66.91
-
-14
-
-15
-
-173'697.55
-
-13'361.35
-
-73.13
-
-160'786.60
-
-12'368.20
-
-67.70
-
-15
-
-16
-
-175'752.20
-
-13'519.40
-
-74.00
-
-162'657.95
-
-12'512.15
-
-68.48
-
-16
-
-17 + 18
-
-177'808.15
-
-13'677.55
-
-74.86
-
-164'528.65
-
-12'656.05
-
-69.27 17 + 18
-
-19 + 20
-
-178'704.50
-
-13'746.50
-
-75.24
-
-165'348.95
-
-12'719.15
-
-69.62 19 + 20
-
-21 + 22
-
-179'601.50
-
-13'815.50
-
-75.62
-
-166'164.70
-
-12'781.90
-
-69.96 21 + 22
-
-23 + 24
-
-180'499.15
-
-13'884.55
-
-76.00
-
-166'983.70
-
-12'844.90
-
-70.31 23 + 24
-
-25 + 26
-
-181'394.20
-
-13'953.40
-
-76.37
-
-167'800.75
-
-12'907.75
-
-70.65 25 + 26
-
-27
 
 182'290.55
 
-14'022.35
+8
 
-76.75
+107'613.35
+
+122'519.15
 
 168'619.75
 
-12'970.75
-
-70.99
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 9
-
-Lohnklasse 10
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+9
 
 99'979.10
 
-7'690.70
-
-42.09
-
-93'300.35
-
-7'176.95
-
-39.28
-
-C
-
-B
-
-104'596.05
-
-8'045.85
-
-44.04
-
-97'602.05
-
-7'507.85
-
-41.09
-
-B
-
-A
-
-109'213.00
-
-8'401.00
-
-45.98
-
-101'903.10
-
-7'838.70
-
-42.90
-
-A
-
-1
-
 113'831.90
-
-8'756.30
-
-47.93
-
-106'204.15
-
-8'169.55
-
-44.72
-
-1
-
-2
-
-118'212.90
-
-9'093.30
-
-49.77
-
-110'315.40
-
-8'485.80
-
-46.45
-
-2
-
-3
-
-122'595.20
-
-9'430.40
-
-51.62
-
-114'426.65
-
-8'802.05
-
-48.18
-
-3
-
-4
-
-126'978.80
-
-9'767.60
-
-53.46
-
-118'537.25
-
-9'118.25
-
-49.91
-
-4
-
-5
-
-131'360.45
-
-10'104.65
-
-55.31
-
-122'649.15
-
-9'434.55
-
-51.64
-
-5
-
-6
-
-133'278.60
-
-10'252.20
-
-56.11
-
-124'448.35
-
-9'572.95
-
-52.40
-
-6
-
-7
-
-135'195.45
-
-10'399.65
-
-56.92
-
-126'248.20
-
-9'711.40
-
-53.15
-
-7
-
-8
-
-137'113.60
-
-10'547.20
-
-57.73
-
-128'046.75
-
-9'849.75
-
-53.91
-
-8
-
-9
-
-139'031.10
-
-10'694.70
-
-58.54
-
-129'847.25
-
-9'988.25
-
-54.67
-
-9
-
-10
-
-140'720.45
-
-10'824.65
-
-59.25
-
-131'359.15
-
-10'104.55
-
-55.31
-
-10
-
-11
-
-142'407.85
-
-10'954.45
-
-59.96
-
-132'872.35
-
-10'220.95
-
-55.94
-
-11
-
-12
-
-144'096.55
-
-11'084.35
-
-60.67
-
-134'384.90
-
-10'337.30
-
-56.58
-
-12
-
-13
-
-145'785.90
-
-11'214.30
-
-61.38
-
-135'897.45
-
-10'453.65
-
-57.22
-
-13
-
-14
-
-147'473.95
-
-11'344.15
-
-62.09
-
-137'410.65
-
-10'570.05
-
-57.85
-
-14
-
-15
-
-149'162.00
-
-11'474.00
-
-62.80
-
-138'922.55
-
-10'686.35
-
-58.49
-
-15
-
-16
-
-150'849.40
-
-11'603.80
-
-63.51
-
-140'435.10
-
-10'802.70
-
-59.13
-
-16
-
-17 + 18
-
-152'538.75
-
-11'733.75
-
-64.22
-
-141'947.00
-
-10'919.00
-
-59.76 17 + 18
-
-19 + 20
-
-153'287.55
-
-11'791.35
-
-64.54
-
-142'617.80
-
-10'970.60
-
-60.05 19 + 20
-
-21 + 22
-
-154'035.05
-
-11'848.85
-
-64.85
-
-143'287.30
-
-11'022.10
-
-60.33 21 + 22
-
-23 + 24
-
-154'783.20
-
-11'906.40
-
-65.17
-
-143'958.75
-
-11'073.75
-
-60.61 23 + 24
-
-25 + 26
-
-155'531.35
-
-11'963.95
-
-65.48
-
-144'630.20
-
-11'125.40
-
-60.89 25 + 26
-
-27
 
 156'280.15
 
-12'021.55
+10
 
-65.80
+93'300.35
+
+106'204.15
 
 145'297.75
 
-11'176.75
-
-61.18
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 11
-
-Lohnklasse 12
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+11
 
 87'107.15
 
-6'700.55
-
-36.68
-
-81'396.25
-
-6'261.25
-
-34.27
-
-C
-
-B
-
-91'115.05
-
-7'008.85
-
-38.36
-
-85'133.10
-
-6'548.70
-
-35.84
-
-B
-
-A
-
-95'121.00
-
-7'317.00
-
-40.05
-
-88'866.70
-
-6'835.90
-
-37.42
-
-A
-
-1
-
 99'129.55
-
-7'625.35
-
-41.74
-
-92'599.65
-
-7'123.05
-
-38.99
-
-1
-
-2
-
-102'987.30
-
-7'922.10
-
-43.36
-
-96'202.60
-
-7'400.20
-
-40.50
-
-2
-
-3
-
-106'843.75
-
-8'218.75
-
-44.98
-
-99'807.50
-
-7'677.50
-
-42.02
-
-3
-
-4
-
-110'700.85
-
-8'515.45
-
-46.61
-
-103'409.80
-
-7'954.60
-
-43.54
-
-4
-
-5
-
-114'558.60
-
-8'812.20
-
-48.23
-
-107'012.75
-
-8'231.75
-
-45.06
-
-5
-
-6
-
-116'247.30
-
-8'942.10
-
-48.94
-
-108'590.30
-
-8'353.10
-
-45.72
-
-6
-
-7
-
-117'936.65
-
-9'072.05
-
-49.66
-
-110'166.55
-
-8'474.35
-
-46.38
-
-7
-
-8
-
-119'626.00
-
-9'202.00
-
-50.37
-
-111'744.75
-
-8'595.75
-
-47.05
-
-8
-
-9
-
-121'312.75
-
-9'331.75
-
-51.08
-
-113'321.65
-
-8'717.05
-
-47.71
-
-9
-
-10
-
-122'727.80
-
-9'440.60
-
-51.67
-
-114'650.90
-
-8'819.30
-
-48.27
-
-10
-
-11
-
-124'139.60
-
-9'549.20
-
-52.27
-
-115'979.50
-
-8'921.50
-
-48.83
-
-11
-
-12
-
-125'552.70
-
-9'657.90
-
-52.86
-
-117'306.80
-
-9'023.60
-
-49.39
-
-12
-
-13
-
-126'964.50
-
-9'766.50
-
-53.46
-
-118'636.70
-
-9'125.90
-
-49.95
-
-13
-
-14
-
-128'376.95
-
-9'875.15
-
-54.05
-
-119'965.30
-
-9'228.10
-
-50.51
-
-14
-
-15
-
-129'790.70
-
-9'983.90
-
-54.65
-
-121'293.25
-
-9'330.25
-
-51.07
-
-15
-
-16
-
-131'202.50
-
-10'092.50
-
-55.24
-
-122'622.50
-
-9'432.50
-
-51.63
-
-16
-
-17 + 18
-
-132'615.60
-
-10'201.20
-
-55.84
-
-123'950.45
-
-9'534.65
-
-52.19 17 + 18
-
-19 + 20
-
-133'229.85
-
-10'248.45
-
-56.09
-
-124'514.65
-
-9'578.05
-
-52.43 19 + 20
-
-21 + 22
-
-133'844.10
-
-10'295.70
-
-56.35
-
-125'078.20
-
-9'621.40
-
-52.66 21 + 22
-
-23 + 24
-
-134'459.00
-
-10'343.00
-
-56.61
-
-125'641.75
-
-9'664.75
-
-52.90 23 + 24
-
-25 + 26
-
-135'070.65
-
-10'390.05
-
-56.87
-
-126'205.95
-
-9'708.15
-
-53.14 25 + 26
-
-27
 
 135'684.90
 
-10'437.30
+12
 
-57.13
+81'396.25
+
+92'599.65
 
 126'770.15
 
-9'751.55
-
-53.37
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 13
-
-Lohnklasse 14
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+13
 
 76'133.85
 
-5'856.45
-
-32.06
-
-71'390.80
-
-5'491.60
-
-30.06
-
-C
-
-B
-
-79'618.50
-
-6'124.50
-
-33.52
-
-74'648.60
-
-5'742.20
-
-31.43
-
-B
-
-A
-
-83'103.80
-
-6'392.60
-
-34.99
-
-77'903.15
-
-5'992.55
-
-32.80
-
-A
-
-1
-
 86'587.80
-
-6'660.60
-
-36.46
-
-81'160.95
-
-6'243.15
-
-34.17
-
-1
-
-2
-
-89'950.25
-
-6'919.25
-
-37.87
-
-84'304.35
-
-6'484.95
-
-35.50
-
-2
-
-3
-
-93'312.05
-
-7'177.85
-
-39.29
-
-87'447.10
-
-6'726.70
-
-36.82
-
-3
-
-4
-
-96'674.50
-
-7'436.50
-
-40.70
-
-90'591.15
-
-6'968.55
-
-38.14
-
-4
-
-5
-
-100'037.60
-
-7'695.20
-
-42.12
-
-93'733.25
-
-7'210.25
-
-39.46
-
-5
-
-6
-
-101'510.50
-
-7'808.50
-
-42.74
-
-95'109.30
-
-7'316.10
-
-40.04
-
-6
-
-7
-
-102'983.40
-
-7'921.80
-
-43.36
-
-96'484.05
-
-7'421.85
-
-40.62
-
-7
-
-8
-
-104'453.70
-
-8'034.90
-
-43.98
-
-97'862.05
-
-7'527.85
-
-41.20
-
-8
-
-9
-
-105'927.25
-
-8'148.25
-
-44.60
-
-99'239.40
-
-7'633.80
-
-41.78
-
-9
-
-10
-
-107'158.35
-
-8'242.95
-
-45.12
-
-100'360.65
-
-7'720.05
-
-42.26
-
-10
-
-11
-
-108'390.10
-
-8'337.70
-
-45.64
-
-101'483.85
-
-7'806.45
-
-42.73
-
-11
-
-12
-
-109'622.50
-
-8'432.50
-
-46.15
-
-102'605.75
-
-7'892.75
-
-43.20
-
-12
-
-13
-
-110'853.60
-
-8'527.20
-
-46.67
-
-103'727.65
-
-7'979.05
-
-43.67
-
-13
-
-14
-
-112'086.65
-
-8'622.05
-
-47.19
-
-104'851.50
-
-8'065.50
-
-44.15
-
-14
-
-15
-
-113'317.10
-
-8'716.70
-
-47.71
-
-105'973.40
-
-8'151.80
-
-44.62
-
-15
-
-16
-
-114'550.80
-
-8'811.60
-
-48.23
-
-107'096.60
-
-8'238.20
-
-45.09
-
-16
-
-17 + 18
-
-115'780.60
-
-8'906.20
-
-48.75
-
-108'217.85
-
-8'324.45
-
-45.56 17 + 18
-
-19 + 20
-
-116'323.35
-
-8'947.95
-
-48.98
-
-108'724.85
-
-8'363.45
-
-45.78 19 + 20
-
-21 + 22
-
-116'865.45
-
-8'989.65
-
-49.20
-
-109'231.20
-
-8'402.40
-
-45.99 21 + 22
-
-23 + 24
-
-117'406.25
-
-9'031.25
-
-49.43
-
-109'739.50
-
-8'441.50
-
-46.20 23 + 24
-
-25 + 26
-
-117'949.00
-
-9'073.00
-
-49.66
-
-110'246.50
-
-8'480.50
-
-46.42 25 + 26
-
-27
 
 118'490.45
 
-9'114.65
+14
 
-49.89
+71'390.80
+
+81'160.95
 
 110'754.15
 
-8'519.55
-
-46.63
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 15
-
-Lohnklasse 16
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+15
 
 67'091.70
 
-5'160.90
-
-28.25
-
-63'272.30
-
-4'867.10
-
-26.64
-
-C
-
-B
-
-70'143.45
-
-5'395.65
-
-29.53
-
-66'142.05
-
-5'087.85
-
-27.85
-
-B
-
-A
-
-73'194.55
-
-5'630.35
-
-30.82
-
-69'013.75
-
-5'308.75
-
-29.06
-
-A
-
-1
-
 76'246.30
-
-5'865.10
-
-32.10
-
-71'884.15
-
-5'529.55
-
-30.27
-
-1
-
-2
-
-79'191.45
-
-6'091.65
-
-33.34
-
-74'655.10
-
-5'742.70
-
-31.43
-
-2
-
-3
-
-82'137.90
-
-6'318.30
-
-34.58
-
-77'425.40
-
-5'955.80
-
-32.60
-
-3
-
-4
-
-85'083.05
-
-6'544.85
-
-35.82
-
-80'196.35
-
-6'168.95
-
-33.77
-
-4
-
-5
-
-88'028.85
-
-6'771.45
-
-37.06
-
-82'966.00
-
-6'382.00
-
-34.93
-
-5
-
-6
-
-89'318.45
-
-6'870.65
-
-37.61
-
-84'178.90
-
-6'475.30
-
-35.44
-
-6
-
-7
-
-90'607.40
-
-6'969.80
-
-38.15
-
-85'393.10
-
-6'568.70
-
-35.95
-
-7
-
-8
-
-91'896.35
-
-7'068.95
-
-38.69
-
-86'604.70
-
-6'661.90
-
-36.46
-
-8
-
-9
-
-93'185.95
-
-7'168.15
-
-39.23
-
-87'818.25
-
-6'755.25
-
-36.97
-
-9
-
-10
-
-94'209.70
-
-7'246.90
-
-39.67
-
-88'738.00
-
-6'826.00
-
-37.36
-
-10
-
-11
-
-95'233.45
-
-7'325.65
-
-40.10
-
-89'658.40
-
-6'896.80
-
-37.75
-
-11
-
-12
-
-96'256.55
-
-7'404.35
-
-40.53
-
-90'580.10
-
-6'967.70
-
-38.14
-
-12
-
-13
-
-97'279.65
-
-7'483.05
-
-40.96
-
-91'500.50
-
-7'038.50
-
-38.52
-
-13
-
-14
-
-98'302.75
-
-7'561.75
-
-41.39
-
-92'420.25
-
-7'109.25
-
-38.91
-
-14
-
-15
-
-99'325.85
-
-7'640.45
-
-41.82
-
-93'342.60
-
-7'180.20
-
-39.30
-
-15
-
-16
-
-100'349.60
-
-7'719.20
-
-42.25
-
-94'262.35
-
-7'250.95
-
-39.69
-
-16
-
-17 + 18
-
-101'374.00
-
-7'798.00
-
-42.68
-
-95'182.75
-
-7'321.75
-
-40.08 17 + 18
-
-19 + 20
-
-101'850.45
-
-7'834.65
-
-42.88
-
-95'631.90
-
-7'356.30
-
-40.26 19 + 20
-
-21 + 22
-
-102'326.25
-
-7'871.25
-
-43.08
-
-96'081.05
-
-7'390.85
-
-40.45 21 + 22
-
-23 + 24
-
-102'800.75
-
-7'907.75
-
-43.28
-
-96'529.55
-
-7'425.35
-
-40.64 23 + 24
-
-25 + 26
-
-103'276.55
-
-7'944.35
-
-43.48
-
-96'978.05
-
-7'459.85
-
-40.83 25 + 26
-
-27
 
 103'753.00
 
-7'981.00
+16
 
-43.68
+63'272.30
+
+71'884.15
 
 97'426.55
 
-7'494.35
-
-41.02
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 17
-
-Lohnklasse 18
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+17
 
 59'925.45
 
-4'609.65
-
-25.23
-
-57'019.30
-
-4'386.10
-
-24.01
-
-C
-
-B
-
-62'641.15
-
-4'818.55
-
-26.37
-
-59'616.05
-
-4'585.85
-
-25.10
-
-B
-
-A
-
-65'357.50
-
-5'027.50
-
-27.52
-
-62'212.80
-
-4'785.60
-
-26.19
-
-A
-
-1
-
 68'071.25
-
-5'236.25
-
-28.66
-
-64'808.25
-
-4'985.25
-
-27.29
-
-1
-
-2
-
-70'688.80
-
-5'437.60
-
-29.76
-
-67'293.20
-
-5'176.40
-
-28.33
-
-2
-
-3
-
-73'305.05
-
-5'638.85
-
-30.86
-
-69'778.15
-
-5'367.55
-
-29.38
-
-3
-
-4
-
-75'921.30
-
-5'840.10
-
-31.97
-
-72'261.80
-
-5'558.60
-
-30.42
-
-4
-
-5
-
-78'540.15
-
-6'041.55
-
-33.07
-
-74'747.40
-
-5'749.80
-
-31.47
-
-5
-
-6
-
-79'685.45
-
-6'129.65
-
-33.55
-
-75'835.50
-
-5'833.50
-
-31.93
-
-6
-
-7
-
-80'830.75
-
-6'217.75
-
-34.03
-
-76'924.90
-
-5'917.30
-
-32.39
-
-7
-
-8
-
-81'978.00
-
-6'306.00
-
-34.52
-
-78'011.05
-
-6'000.85
-
-32.85
-
-8
-
-9
-
-83'122.00
-
-6'394.00
-
-35.00
-
-79'097.85
-
-6'084.45
-
-33.30
-
-9
-
-10
-
-83'944.90
-
-6'457.30
-
-35.34
-
-79'821.95
-
-6'140.15
-
-33.61
-
-10
-
-11
-
-84'765.85
-
-6'520.45
-
-35.69
-
-80'546.05
-
-6'195.85
-
-33.91
-
-11
-
-12
-
-85'586.80
-
-6'583.60
-
-36.04
-
-81'270.15
-
-6'251.55
-
-34.22
-
-12
-
-13
-
-86'407.10
-
-6'646.70
-
-36.38
-
-81'992.95
-
-6'307.15
-
-34.52
-
-13
-
-14
-
-87'231.30
-
-6'710.10
-
-36.73
-
-82'715.75
-
-6'362.75
-
-34.83
-
-14
-
-15
-
-88'050.30
-
-6'773.10
-
-37.07
-
-83'439.20
-
-6'418.40
-
-35.13
-
-15
-
-16
-
-88'872.55
-
-6'836.35
-
-37.42
-
-84'163.30
-
-6'474.10
-
-35.44
-
-16
-
-17 + 18
-
-89'694.15
-
-6'899.55
-
-37.76
-
-84'888.70
-
-6'529.90
-
-35.74 17 + 18
-
-19 + 20
-
-90'119.25
-
-6'932.25
-
-37.94
-
-85'292.35
-
-6'560.95
-
-35.91 19 + 20
-
-21 + 22
-
-90'545.00
-
-6'965.00
-
-38.12
-
-85'699.25
-
-6'592.25
-
-36.08 21 + 22
-
-23 + 24
-
-90'970.10
-
-6'997.70
-
-38.30
-
-86'104.20
-
-6'623.40
-
-36.25 23 + 24
-
-25 + 26
-
-91'396.50
-
-7'030.50
-
-38.48
-
-86'509.15
-
-6'654.55
-
-36.42 25 + 26
-
-27
 
 91'822.25
 
-7'063.25
+18
 
-38.66
+57'019.30
+
+64'808.25
 
 86'915.40
 
-6'685.80
-
-36.59
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 19
-
-Lohnklasse 20
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+19
 
 54'454.40
 
-4'188.80
-
-22.93
-
-51'936.95
-
-3'995.15
-
-21.87
-
-C
-
-B
-
-56'953.00
-
-4'381.00
-
-23.98
-
-54'325.70
-
-4'178.90
-
-22.87
-
-B
-
-A
-
-59'449.00
-
-4'573.00
-
-25.03
-
-56'715.10
-
-4'362.70
-
-23.88
-
-A
-
-1
-
 61'947.60
-
-4'765.20
-
-26.08
-
-59'104.50
-
-4'546.50
-
-24.89
-
-1
-
-2
-
-64'319.45
-
-4'947.65
-
-27.08
-
-61'363.90
-
-4'720.30
-
-25.84
-
-2
-
-3
-
-66'689.35
-
-5'129.95
-
-28.08
-
-63'624.60
-
-4'894.20
-
-26.79
-
-3
-
-4
-
-69'059.90
-
-5'312.30
-
-29.08
-
-65'882.70
-
-5'067.90
-
-27.74
-
-4
-
-5
-
-71'429.80
-
-5'494.60
-
-30.07
-
-68'142.75
-
-5'241.75
-
-28.69
-
-5
-
-6
-
-72'467.85
-
-5'574.45
-
-30.51
-
-69'131.40
-
-5'317.80
-
-29.11
-
-6
-
-7
-
-73'506.55
-
-5'654.35
-
-30.95
-
-70'120.70
-
-5'393.90
-
-29.52
-
-7
-
-8
-
-74'543.95
-
-5'734.15
-
-31.39
-
-71'109.35
-
-5'469.95
-
-29.94
-
-8
-
-9
-
-75'579.40
-
-5'813.80
-
-31.82
-
-72'097.35
-
-5'545.95
-
-30.36
-
-9
-
-10
-
-76'230.05
-
-5'863.85
-
-32.10
-
-72'733.05
-
-5'594.85
-
-30.62
-
-10
-
-11
-
-76'880.05
-
-5'913.85
-
-32.37
-
-73'368.75
-
-5'643.75
-
-30.89
-
-11
-
-12
-
-77'529.40
-
-5'963.80
-
-32.64
-
-74'004.45
-
-5'692.65
-
-31.16
-
-12
-
-13
-
-78'178.75
-
-6'013.75
-
-32.92
-
-74'641.45
-
-5'741.65
-
-31.43
-
-13
-
-14
-
-78'830.05
-
-6'063.85
-
-33.19
-
-75'275.85
-
-5'790.45
-
-31.69
-
-14
-
-15
-
-79'479.40
-
-6'113.80
-
-33.46
-
-75'910.90
-
-5'839.30
-
-31.96
-
-15
-
-16
-
-80'129.40
-
-6'163.80
-
-33.74
-
-76'548.55
-
-5'888.35
-
-32.23
-
-16
-
-17 + 18
-
-80'779.40
-
-6'213.80
-
-34.01
-
-77'183.60
-
-5'937.20
-
-32.50 17 + 18
-
-19 + 20
-
-81'168.10
-
-6'243.70
-
-34.17
-
-77'551.50
-
-5'965.50
-
-32.65 19 + 20
-
-21 + 22
-
-81'557.45
-
-6'273.65
-
-34.34
-
-77'920.70
-
-5'993.90
-
-32.81 21 + 22
-
-23 + 24
-
-81'945.50
-
-6'303.50
-
-34.50
-
-78'289.90
-
-6'022.30
-
-32.96 23 + 24
-
-25 + 26
-
-82'332.90
-
-6'333.30
-
-34.67
-
-78'658.45
-
-6'050.65
-
-33.12 25 + 26
-
-27
 
 82'721.60
 
-6'363.20
+20
 
-34.83
+51'936.95
+
+59'104.50
 
 79'026.35
 
-6'078.95
-
-33.27
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 21
-
-Lohnklasse 22
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+21
 
 49'729.55
 
-3'825.35
-
-20.94
-
-47'700.90
-
-3'669.30
-
-20.08
-
-C
-
-B
-
-52'031.85
-
-4'002.45
-
-21.91
-
-49'924.55
-
-3'840.35
-
-21.02
-
-B
-
-A
-
-54'334.80
-
-4'179.60
-
-22.88
-
-52'148.85
-
-4'011.45
-
-21.96
-
-A
-
-1
-
 56'638.40
-
-4'356.80
-
-23.85
-
-54'373.15
-
-4'182.55
-
-22.89
-
-1
-
-2
-
-58'824.35
-
-4'524.95
-
-24.77
-
-56'493.45
-
-4'345.65
-
-23.79
-
-2
-
-3
-
-61'012.90
-
-4'693.30
-
-25.69
-
-58'611.80
-
-4'508.60
-
-24.68
-
-3
-
-4
-
-63'197.55
-
-4'861.35
-
-26.61
-
-60'732.75
-
-4'671.75
-
-25.57
-
-4
-
-5
-
-65'384.15
-
-5'029.55
-
-27.53
-
-62'852.40
-
-4'834.80
-
-26.46
-
-5
-
-6
-
-66'340.95
-
-5'103.15
-
-27.93
-
-63'779.95
-
-4'906.15
-
-26.85
-
-6
-
-7
-
-67'297.10
-
-5'176.70
-
-28.33
-
-64'706.20
-
-4'977.40
-
-27.24
-
-7
-
-8
-
-68'254.55
-
-5'250.35
-
-28.74
-
-65'634.40
-
-5'048.80
-
-27.63
-
-8
-
-9
-
-69'212.00
-
-5'324.00
-
-29.14
-
-66'563.25
-
-5'120.25
-
-28.03
-
-9
-
-10
-
-69'778.15
-
-5'367.55
-
-29.38
-
-67'107.30
-
-5'162.10
-
-28.25
-
-10
-
-11
-
-70'344.95
-
-5'411.15
-
-29.62
-
-67'650.05
-
-5'203.85
-
-28.48
-
-11
-
-12
-
-70'913.05
-
-5'454.85
-
-29.86
-
-68'194.75
-
-5'245.75
-
-28.71
-
-12
-
-13
-
-71'479.20
-
-5'498.40
-
-30.10
-
-68'738.80
-
-5'287.60
-
-28.94
-
-13
-
-14
-
-72'046.00
-
-5'542.00
-
-30.33
-
-69'282.20
-
-5'329.40
-
-29.17
-
-14
-
-15
-
-72'613.45
-
-5'585.65
-
-30.57
-
-69'826.90
-
-5'371.30
-
-29.40
-
-15
-
-16
-
-73'180.25
-
-5'629.25
-
-30.81
-
-70'371.60
-
-5'413.20
-
-29.63
-
-16
-
-17 + 18
-
-73'746.40
-
-5'672.80
-
-31.05
-
-70'916.30
-
-5'455.10
-
-29.86 17 + 18
-
-19 + 20
-
-74'080.50
-
-5'698.50
-
-31.19
-
-71'214.65
-
-5'478.05
-
-29.98 19 + 20
-
-21 + 22
-
-74'414.60
-
-5'724.20
-
-31.33
-
-71'515.60
-
-5'501.20
-
-30.11 21 + 22
-
-23 + 24
-
-74'746.75
-
-5'749.75
-
-31.47
-
-71'815.90
-
-5'524.30
-
-30.24 23 + 24
-
-25 + 26
-
-75'080.85
-
-5'775.45
-
-31.61
-
-72'113.60
-
-5'547.20
-
-30.36 25 + 26
-
-27
 
 75'414.30
 
-5'801.10
+22
 
-31.75
+47'700.90
+
+54'373.15
 
 72'414.55
 
-5'570.35
-
-30.49
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 23
-
-Lohnklasse 24
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+23
 
 45'852.95
 
-3'527.15
-
-19.31
-
-44'174.65
-
-3'398.05
-
-18.60
-
-C
-
-B
-
-48'004.45
-
-3'692.65
-
-20.21
-
-46'262.45
-
-3'558.65
-
-19.48
-
-B
-
-A
-
-50'155.95
-
-3'858.15
-
-21.12
-
-48'350.25
-
-3'719.25
-
-20.36
-
-A
-
-1
-
 52'308.10
-
-4'023.70
-
-22.02
-
-50'440.00
-
-3'880.00
-
-21.24
-
-1
-
-2
-
-54'367.30
-
-4'182.10
-
-22.89
-
-52'445.90
-
-4'034.30
-
-22.08
-
-2
-
-3
-
-56'427.80
-
-4'340.60
-
-23.76
-
-54'453.75
-
-4'188.75
-
-22.93
-
-3
-
-4
-
-58'487.00
-
-4'499.00
-
-24.63
-
-56'459.65
-
-4'343.05
-
-23.77
-
-4
-
-5
-
-60'545.55
-
-4'657.35
-
-25.49
-
-58'466.20
-
-4'497.40
-
-24.62
-
-5
-
-6
-
-61'447.10
-
-4'726.70
-
-25.87
-
-59'345.00
-
-4'565.00
-
-24.99
-
-6
-
-7
-
-62'348.00
-
-4'796.00
-
-26.25
-
-60'223.15
-
-4'632.55
-
-25.36
-
-7
-
-8
-
-63'248.90
-
-4'865.30
-
-26.63
-
-61'100.00
-
-4'700.00
-
-25.73
-
-8
-
-9
-
-64'151.10
-
-4'934.70
-
-27.01
-
-61'979.45
-
-4'767.65
-
-26.10
-
-9
-
-10
-
-64'671.75
-
-4'974.75
-
-27.23
-
-62'476.05
-
-4'805.85
-
-26.30
-
-10
-
-11
-
-65'190.45
-
-5'014.65
-
-27.45
-
-62'972.65
-
-4'844.05
-
-26.51
-
-11
-
-12
-
-65'711.75
-
-5'054.75
-
-27.67
-
-63'470.55
-
-4'882.35
-
-26.72
-
-12
-
-13
-
-66'231.75
-
-5'094.75
-
-27.89
-
-63'967.80
-
-4'920.60
-
-26.93
-
-13
-
-14
-
-66'753.70
-
-5'134.90
-
-28.11
-
-64'462.45
-
-4'958.65
-
-27.14
-
-14
-
-15
-
-67'273.05
-
-5'174.85
-
-28.32
-
-64'959.05
-
-4'996.85
-
-27.35
-
-15
-
-16
-
-67'793.70
-
-5'214.90
-
-28.54
-
-65'423.80
-
-5'032.60
-
-27.55
-
-16
-
-17 + 18
-
-68'211.00
-
-5'247.00
-
-28.72
-
-65'712.40
-
-5'054.80
-
-27.67 17 + 18
-
-19 + 20
-
-68'499.60
-
-5'269.20
-
-28.84
-
-66'002.30
-
-5'077.10
-
-27.79 19 + 20
-
-21 + 22
-
-68'790.15
-
-5'291.55
-
-28.96
-
-66'291.55
-
-5'099.35
-
-27.91 21 + 22
-
-23 + 24
-
-69'080.05
-
-5'313.85
-
-29.09
-
-66'580.80
-
-5'121.60
-
-28.03 23 + 24
-
-25 + 26
-
-69'368.65
-
-5'336.05
-
-29.21
-
-66'868.75
-
-5'143.75
-
-28.15 25 + 26
-
-27
 
 69'658.55
 
-5'358.35
+24
 
-29.33
+44'174.65
+
+50'440.00
 
 67'159.30
 
-5'166.10
-
-28.28
-
-Personalamt Kanton Basel-Landschaft
-
-27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 25
-
-Lohnklasse 26
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
+25
 
 42'669.90
 
-3'282.30
-
-17.97
-
-41'379.00
-
-3'183.00
-
-17.42
-
-C
-
-B
-
-44'703.10
-
-3'438.70
-
-18.82
-
-43'360.85
-
-3'335.45
-
-18.26
-
-B
-
-A
-
-46'737.60
-
-3'595.20
-
-19.68
-
-45'344.00
-
-3'488.00
-
-19.09
-
-A
-
-1
-
 48'771.45
-
-3'751.65
-
-20.53
-
-47'326.50
-
-3'640.50
-
-19.93
-
-1
-
-2
-
-50'730.55
-
-3'902.35
-
-21.36
-
-49'240.75
-
-3'787.75
-
-20.73
-
-2
-
-3
-
-52'690.95
-
-4'053.15
-
-22.18
-
-51'153.05
-
-3'934.85
-
-21.54
-
-3
-
-4
-
-54'650.05
-
-4'203.85
-
-23.01
-
-53'066.00
-
-4'082.00
-
-22.34
-
-4
-
-5
-
-56'609.15
-
-4'354.55
-
-23.83
-
-54'978.95
-
-4'229.15
-
-23.15
-
-5
-
-6
-
-57'468.45
-
-4'420.65
-
-24.20
-
-55'817.45
-
-4'293.65
-
-23.50
-
-6
-
-7
-
-58'325.80
-
-4'486.60
-
-24.56
-
-56'655.30
-
-4'358.10
-
-23.85
-
-7
-
-8
-
-59'183.80
-
-4'552.60
-
-24.92
-
-57'491.85
-
-4'422.45
-
-24.21
-
-8
-
-9
-
-60'041.15
-
-4'618.55
-
-25.28
-
-58'329.05
-
-4'486.85
-
-24.56
-
-9
-
-10
-
-60'515.65
-
-4'655.05
-
-25.48
-
-58'780.15
-
-4'521.55
-
-24.75
-
-10
-
-11
-
-60'988.85
-
-4'691.45
-
-25.68
-
-59'231.90
-
-4'556.30
-
-24.94
-
-11
-
-12
-
-61'462.05
-
-4'727.85
-
-25.88
-
-59'681.70
-
-4'590.90
-
-25.13
-
-12
-
-13
-
-61'935.25
-
-4'764.25
-
-26.08
-
-60'133.45
-
-4'625.65
-
-25.32
-
-13
-
-14
-
-62'409.75
-
-4'800.75
-
-26.28
-
-60'585.20
-
-4'660.40
-
-25.51
-
-14
-
-15
-
-62'880.35
-
-4'836.95
-
-26.47
-
-60'875.10
-
-4'682.70
-
-25.63
-
-15
-
-16
-
-63'170.25
-
-4'859.25
-
-26.60
-
-61'163.70
-
-4'704.90
-
-25.75
-
-16
-
-17 + 18
-
-63'459.50
-
-4'881.50
-
-26.72
-
-61'452.95
-
-4'727.15
-
-25.87 17 + 18
-
-19 + 20
-
-63'748.75
-
-4'903.75
-
-26.84
-
-61'742.85
-
-4'749.45
-
-26.00 19 + 20
-
-21 + 22
-
-64'037.35
-
-4'925.95
-
-26.96
-
-62'030.80
-
-4'771.60
-
-26.12 21 + 22
-
-23 + 24
-
-64'327.90
-
-4'948.30
-
-27.08
-
-62'321.35
-
-4'793.95
-
-26.24 23 + 24
-
-25 + 26
-
-64'617.15
-
-4'970.55
-
-27.21
-
-62'609.30
-
-4'816.10
-
-26.36 25 + 26
-
-27
 
 64'907.05
 
-4'992.85
+26
 
-27.33
+41'379.00
+
+47'326.50
 
 62'899.85
 
-4'838.45
-
-26.48
-
-Personalamt Kanton Basel-Landschaft
-
 27
-
-Januar 2020
-
-Lohntabelle 2020
-
-(Anhang II zum Personaldekret)
-
-Lohnklasse 27
-
-Lohnklasse 28
-
-Lohn
-Stufe
-
-Jahr inkl. 13
-
-Monat
-
-Lohn
-Stunde
-
-Jahr inkl. 13
-
-Monat
-
-Stunde
-
-Stufe
-
-C
 
 40'188.20
 
-3'091.40
-
-16.92
-
-39'212.55
-
-3'016.35
-
-16.51
-
-C
-
-B
-
-42'135.60
-
-3'241.20
-
-17.74
-
-41'127.45
-
-3'163.65
-
-17.32
-
-B
-
-A
-
-44'084.30
-
-3'391.10
-
-18.56
-
-43'044.95
-
-3'311.15
-
-18.12
-
-A
-
-1
-
 46'031.05
-
-3'540.85
-
-19.38
-
-44'959.20
-
-3'458.40
-
-18.93
-
-1
-
-2
-
-47'910.85
-
-3'685.45
-
-20.17
-
-46'807.80
-
-3'600.60
-
-19.71
-
-2
-
-3
-
-49'791.30
-
-3'830.10
-
-20.96
-
-48'657.70
-
-3'742.90
-
-20.49
-
-3
-
-4
-
-51'670.45
-
-3'974.65
-
-21.76
-
-50'506.30
-
-3'885.10
-
-21.26
-
-4
-
-5
-
-53'548.95
-
-4'119.15
-
-22.55
-
-52'355.55
-
-4'027.35
-
-22.04
-
-5
-
-6
-
-54'372.50
-
-4'182.50
-
-22.89
-
-53'184.95
-
-4'091.15
-
-22.39
-
-6
-
-7
-
-55'196.05
-
-4'245.85
-
-23.24
-
-54'015.65
-
-4'155.05
-
-22.74
-
-7
-
-8
-
-56'018.30
-
-4'309.10
-
-23.59
-
-54'848.95
-
-4'219.15
-
-23.09
-
-8
-
-9
-
-56'840.55
-
-4'372.35
-
-23.93
-
-55'678.35
-
-4'282.95
-
-23.44
-
-9
-
-10
-
-57'268.90
-
-4'405.30
-
-24.11
-
-56'071.60
-
-4'313.20
-
-23.61
-
-10
-
-11
-
-57'698.55
-
-4'438.35
-
-24.29
-
-56'443.40
-
-4'341.80
-
-23.76
-
-11
-
-12
-
-58'126.25
-
-4'471.25
-
-24.47
-
-56'732.00
-
-4'364.00
-
-23.89
-
-12
-
-13
-
-58'539.65
-
-4'503.05
-
-24.65
-
-57'021.90
-
-4'386.30
-
-24.01
-
-13
-
-14
-
-58'828.90
-
-4'525.30
-
-24.77
-
-57'311.15
-
-4'408.55
-
-24.13
-
-14
-
-15
-
-59'119.45
-
-4'547.65
-
-24.89
-
-57'601.05
-
-4'430.85
-
-24.25
-
-15
-
-16
-
-59'408.70
-
-4'569.90
-
-25.01
-
-57'889.65
-
-4'453.05
-
-24.37
-
-16
-
-17 + 18
-
-59'698.60
-
-4'592.20
-
-25.14
-
-58'178.90
-
-4'475.30
-
-24.50 17 + 18
-
-19 + 20
-
-59'985.90
-
-4'614.30
-
-25.26
-
-58'468.15
-
-4'497.55
-
-24.62 19 + 20
-
-21 + 22
-
-60'275.80
-
-4'636.60
-
-25.38
-
-58'759.35
-
-4'519.95
-
-24.74 21 + 22
-
-23 + 24
-
-60'565.05
-
-4'658.85
-
-25.50
-
-59'047.95
-
-4'542.15
-
-24.86 23 + 24
-
-25 + 26
-
-60'854.30
-
-4'681.10
-
-25.62
-
-59'336.55
-
-4'564.35
-
-24.98 25 + 26
-
-27
 
 61'144.20
 
-4'703.40
+28
 
-25.74
+39'212.55
+
+44'959.20
 
 59'626.45
 
-4'586.65
-
-25.10
+Erfahrungswert C
 
 Personalamt Kanton Basel-Landschaft
 
-27
+Januar 2021
 
-Januar 2020
+Familien- und Erziehungszulagen 2021
 
-Familien- und Erziehungszulagen 2020
-
-in Fr.
+in CHF
 
 Erziehungszulage bei einer Vollzeitbeschäftigung, monatlich*
 a. bis
@@ -10830,10 +5871,10 @@ bis
 
 d. über
 
-* Die Grenzbeträge beziehen sich auf den Monatslohn gemäss Lohntabelle bei einer 100%-Beschäftigung.
-Die Erziehungszulage wird im Verhältnis zum Beschäftigungsgrad ausgerichtet (SGS 150.1, § 29, Abs. 4).
-Wird der Jahreslohn in zwölf Monatslöhnen und nicht in 13 Monatslöhnen ausgerichtet, beziehen sich
-die Grenzbeträge auf den Dreizehntel des Jahreslohnes.
+* Die Grenzbeträge beziehen sich auf den Monatslohn gemäss Lohntabelle bei einer 100-%-Beschäftigung.
+Die Erziehungszulage wird im Verhältnis zum Beschäftigungsgrad ausgerichtet (§ 29 Abs. 4 Personaldekret).
+Wird der Jahreslohn in 12 Monatslöhnen und nicht in 13 Monatslöhnen ausgerichtet, beziehen sich
+die Grenzbeträge auf den Dreizehntel des Jahreslohns.
 
 Familienzulagen (Kinder- und Ausbildungszulage)
 Die monatliche Kinderzulage beträgt pro Kind
@@ -10846,11 +5887,11 @@ Die monatliche Ausbildungszulage beträgt pro Kind
 
 Familien- und Erziehungszulagen
 
-Januar 2020
+Januar 2021
 
-Ausnahmen vom System der Lohnklassen
+Ausnahmen vom System der Lohnbänder
 
-(Ansätze mit Verweis auf Anhang II, Ziffer 2, alle Werte in Fr.)
+(Ansätze mit Verweis auf Anhang II, Ziffer 2, alle Werte in CHF)
 
 Gruppe A:
 Ansatz A 1
@@ -10960,7 +6001,7 @@ Die Ansätze für die Vergütung von unselbständig Erwerbenden, die für den Ka
 Vergütung von Mandaten an unselbständig Erwerbende (SGS 153.18) festgelegt.
 Ausnahmen
 
-Januar 2020
+Januar 2021
 
 Erlasstitel
 
@@ -10976,11 +6017,11 @@ GS-Nr.
 
 Erlassdatum
 
-8. Juni 2000 (LRV 2000-002)
+08.06.2000 (2000/002, Teilrevision kant. Besoldungswesen)
 
 In Kraft seit
 
-1. Januar 2001
+01.01.2001
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
@@ -10993,182 +6034,253 @@ GS-Nr.
 
 In Kraft seit Bemerkungen
 
+03.12.2020 2020.122
+
+01.01.2021 2020/561, Teuerungsausgleich 2021
+
 16.01.2020 2020.006
 
-01.01.2020 2019/545
+01.01.2020 2019/545, Erstinstanzliche Gerichtspräsidien
 
 12.12.2019 2019.078
 
-01.01.2020 2019-712
+01.01.2020 2019/712, Teuerungsausgleich 2020
 
 14.02.2019 2019.008
 
-01.01.2021 2018-811
+01.01.2021 2018/811, Teilrevision Lohnsystem
 
 12.12.2018 2018.090
 
-01.01.2019 2018-898
+01.01.2019 2018/898, Teuerungsausgleich 2019
 
 14.12.2016 2016.086
 
-01.01.2017 2016-373
+01.01.2017 2016/373, Teuerungsausgleich 2017
 
 08.09.2016 2016.042
 
-01.08.2017 2015-429
+01.08.2017 2015/429, Aufhebung Unterrichtsentlastung
 
 16.06.2016 2016.022
 
-01.01.2017 2016-085
+01.01.2017 2016/085, Vergütung aus Abordnung etc.
 
 02.06.2016 2016.017
 
-01.08.2016 2015-430
+01.08.2016 2015/430, Weiterführung Pensenerhöhung
 
 22.10.2015 2015.059
 
-01.01.2016 2015/355
+01.01.2016 2015/355, Lohnanpassungen
 
 17.06.2010 2015.035
 
-01.08.2015 2009/351
+01.08.2015 2009/351, Harmonisierung Bildungswesen
 
 10.12.2014 2014.127
 
-01.01.2015 2014/390
+01.01.2015 2014/390, Teuerungsausgleich 2015
 
 16.01.2014 2014.048
 
-01.01.2015 2012/227
+01.01.2015 2012/227, Revision Polizeigesetz
 
-28.11.2013 38.315
+28.11.2013
 
-01.01.2014 $
+38.315
 
-16.05.2013 38.0281
+01.01.2014 2013/291, Jahresarbeitszeit, Lohnwesen etc.
 
-01.01.2015 2012/176
+16.05.2013
 
-16.05.2013 38.227
+38.0281
 
-01.07.2013 wg. Personalpolitik, -strategie
+01.01.2015 2012/176, Durchführung berufliche Vorsorge
+durch BLPK
 
-07.02.2013 38.0060
+16.05.2013
 
-01.08.2015 2012/225
+38.227
 
-29.03.2012 37.885
+01.07.2013 2012/312, Personalpolitik, -strategie
+
+07.02.2013
+
+38.0060
+
+01.08.2015 2012/225, Bildungsharmonisierung Primar
+
+29.03.2012
+
+37.885
 
 01.08.2013 wg. Entlastungspaket
 
-22.03.2012 38.43
+22.03.2012
+
+38.43
 
 01.04.2014 Landratsbeschluss Ziffer 4
 
-22.03.2012 37.884
+22.03.2012
+
+37.884
 
 01.08.2012 Landratsbeschluss Ziffer 14
 
-09.02.2012 37.888
+09.02.2012
 
-01.07.2012 2011/293
+37.888
 
-17.11.2011 37.883
+01.07.2012 2011/293, Landratsvorlage
+
+17.11.2011
+
+37.883
 
 01.01.2013 wg. Verselbständigung Spitäler
 
-17.11.2011 37.710
+17.11.2011
+
+37.710
 
 01/01/2012 wg. Bestimmungen zum Lohnwesen
 
-25.11.2010 37.391
+25.11.2010
+
+37.391
 
 01/07/2011 wg. Erziehungszulage
 
-13.01.2011 37.374
+13.01.2011
+
+37.374
 
 01/01/2011 wg. Jugendanwaltschaft
 
-09.12.2010 37.299
+09.12.2010
+
+37.299
 
 01/01/2012 5 Wochen Ferien
 
-15.04.2010 37.209
+15.04.2010
+
+37.209
 
 01/01/2011 Sonderregelung Staatsanwaltschaft
 
-12.03.2009 37.85
+12.03.2009
+
+37.85
 
 01.01.2011 mit EG StPO
 
-15.04.2010 37.57
+15.04.2010
 
-01.04.2010 Traktandum 6; LRV 2009-220
+37.57
 
-07.05.2009 36.1222
+01.04.2010 2009/220, LRV
+
+07.05.2009
+
+36.1222
 
 01.01.2010 $
 
-23.04.2009 36.1131
+23.04.2009
+
+36.1131
 
 01.07.2009 $
 
-05.06.2008 36.672
+05.06.2008
+
+36.672
 
 01.01.2008 $
 
-29.11.2007 36.532
+29.11.2007
+
+36.532
 
 01.01.2008 $
 
-22.03.2007 36.68
+22.03.2007
+
+36.68
 
 01.04.2007 $
 
-08.03.2007 36.32
+08.03.2007
+
+36.32
 
 01.01.2007 $
 
-13.12.2006 35.1081
+13.12.2006
+
+35.1081
 
 01.01.2007 $
 
-14.12.2005 35.818
+14.12.2005
+
+35.818
 
 01.01.2005 $
 
-03.11.2005 35.882
+03.11.2005
+
+35.882
 
 01.01.2006 $
 
-23.06.2005 35.665
+23.06.2005
 
-01.01.2006 2005-076
+35.665
 
-11.11.2004 35.310
+01.01.2006 2005-076, Landratsvorlage
 
-01.08.2005 2004-098
+11.11.2004
 
-10.06.2004 35.168
+35.310
 
-01.08.2004 2004-098
+01.08.2005 2004-098, Landratsvorlage
 
-05.02.2004 35.37
+10.06.2004
 
-01.01.2004 2003-288
+35.168
 
-10.12.2003 34.1302
+01.08.2004 2004-098, Landratsvorlage
 
-01.01.2004 2003-273
+05.02.2004
 
-12.06.2003 34.1085
+35.37
 
-01.08.2003 2003-071
+01.01.2004 2003-288, Landratsvorlage
 
-20.02.2003 34.871
+10.12.2003
 
-01.04.2002 2002-222
+34.1302
 
-25.01.2001 34.28
+01.01.2004 2003-273, Landratsvorlage
 
-01.01.2001 2001-001
+12.06.2003
+
+34.1085
+
+01.08.2003 2003-071, Landratsvorlage
+
+20.02.2003
+
+34.871
+
+01.04.2002 2002-222, Landratsvorlage
+
+25.01.2001
+
+34.28
+
+01.01.2001 2001-001, Landratsvorlage
