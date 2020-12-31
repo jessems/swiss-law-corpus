@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.112"
 title: "Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.112/versions/2024/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.112/versions/2199/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20847"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)
 
-Vom 30. Mai 2008 (Stand 1. Januar 2020)
+Vom 30. Mai 2008 (Stand 1. Januar 2021)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
@@ -125,15 +125,15 @@ verfügt:
 
 ###### § 21 Materialkosten
 
-<sup>1</sup> Das der Kandidatin oder dem Kandidaten von der Prüfungsorganisation zur Verfügung gestellte Prüfungsmaterial wird den Lehrbetrieben in Rechnung gestellt, sofern ein Betrag von Fr. 20.– überschritten wird. \*
+<sup>1</sup> Die Kosten des von der Prüfungsorganisation und den Lehrbetrieben zur Verfügung gestellten Materials werden durch das Amt für Berufsbildung übernommen. \*
 
-<sup>2</sup> Personen ohne Lehrvertrag werden die Materialkosten gemäss Abs. 1 direkt in Rechnung gestellt.
+<sup>2</sup> … \*
 
 <sup>3</sup> Wenn die Administration von Qualifikationsverfahren über elektronische Plattformen abgewickelt wird, übernimmt das Amt die entsprechenden Kosten. \*
 
 ###### § 21a \* Mietkosten
 
-<sup>1</sup> Die der Prüfungsorganisation für die Benutzung von Räumlichkeiten in Rechnung gestellten Mietkosten werden den Lehrbetrieben weiterverrechnet, sofern ein Betrag von Fr. 20.– pro Kandidatin/Kandidat überschritten wird.
+<sup>1</sup> Die der Prüfungsorganisation für die Benutzung von Räumlichkeiten in Rechnung gestellten Mietkosten übernimmt das Amt für Berufsbildung. \*
 
 ###### § 22 Wiederholung des Qualifikationsverfahrens
 
@@ -167,6 +167,9 @@ GS 29, 763
 | 28.11.2019 | 01.01.2020 | § 21 Abs. 3 | eingefügt | GS 2019/065 |
 | 28.11.2019 | 01.01.2020 | § 25 | aufgehoben | GS 2019/065 |
 | 28.11.2019 | 01.01.2020 | § 26 | aufgehoben | GS 2019/065 |
+| 14.12.2020 | 01.01.2021 | § 21 Abs. 1 | geändert | GS 2020/096 |
+| 14.12.2020 | 01.01.2021 | § 21 Abs. 2 | aufgehoben | GS 2020/096 |
+| 14.12.2020 | 01.01.2021 | § 21a Abs. 1 | geändert | GS 2020/096 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -176,8 +179,11 @@ GS 29, 763
 | § 2 Abs. 1 | 28.11.2019 | 01.01.2020 | aufgehoben | GS 2019/065 |
 | § 6 Abs. 1 | 28.11.2019 | 01.01.2020 | geändert | GS 2019/065 |
 | § 21 Abs. 1 | 28.05.2015 | 01.08.2016 | geändert | GS 2015/023 |
+| § 21 Abs. 1 | 14.12.2020 | 01.01.2021 | geändert | GS 2020/096 |
+| § 21 Abs. 2 | 14.12.2020 | 01.01.2021 | aufgehoben | GS 2020/096 |
 | § 21 Abs. 3 | 28.11.2019 | 01.01.2020 | eingefügt | GS 2019/065 |
 | § 21a | 28.05.2015 | 01.08.2016 | eingefügt | GS 2015/023 |
+| § 21a Abs. 1 | 14.12.2020 | 01.01.2021 | geändert | GS 2020/096 |
 | § 25 | 28.11.2019 | 01.01.2020 | aufgehoben | GS 2019/065 |
 | § 26 | 28.11.2019 | 01.01.2020 | aufgehoben | GS 2019/065 |
 
