@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/79639/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,13 +12,14 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-Vom 23. September 2002 (Stand 1. August 2017)
+Vom 23. September 2002 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 45 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 19921)
 beschliesst:
 § 1
 Geltungsbereich
+1
 Diese Verordnung regelt die Entschädigung
 a)
 der Mitglieder von Kommissionen;
@@ -30,10 +31,9 @@ der nebenamtlichen Sekretäre oder Sekretärinnen, der nebenamtlichen Aktuare od
 durch Sitzungsgelder und/oder Sitzungspauschalen.
 2
 …*
-1
-
 § 2
 Sitzungsgelder
+1
 Die Sitzungsgelder betragen:
 a)
 1. Kategorie: 80 Franken;
@@ -45,27 +45,22 @@ d)
 4. Kategorie: 140 Franken;
 e)
 5. Kategorie: 160 Franken.
-
-1
-
 § 3
 Kriterien zur Einteilung in die Entschädigungskategorien
-Die Kommissionen und Gerichte werden aufgrund folgender Kriterien
-einer Entschädigungskategorie nach § 2 zugeteilt:
+1
+Die Kommissionen und Gerichte werden aufgrund folgender Kriterien einer Entschädigungskategorie nach § 2 zugeteilt:
 a)
 üblicher Arbeitsaufwand für die Sitzungsvorbereitung;
 b)
 Verantwortung, welche sich aus den Anforderungen und den Belastungen für die jeweilige Sitzungstätigkeit ergeben.
 2
-Die Einteilung der Kommissionen und der Gerichte in die Entschädigungskategorien 2-5 ergibt sich aus Anhang 1. Soweit eine Kommission
-oder ein Gericht im Anhang 1 nicht aufgeführt ist, werden ihre Mitglieder
-nach der Kategorie 1 entschädigt.
+Die Einteilung der Kommissionen und der Gerichte in die Entschädigungskategorien 2-5 ergibt sich aus Anhang 1. Soweit eine Kommission oder ein
+Gericht im Anhang 1 nicht aufgeführt ist, werden ihre Mitglieder nach der
+Kategorie 1 entschädigt.
 3
 Neuzuweisungen in die Entschädigungskategorien 2-5 (Ergänzung von
 Anhang 1) beschliesst der Regierungsrat auf Vorschlag des Personalamtes
 und auf Antrag des Finanzdepartementes.
-1
-
 1)
 
 BGS 126.1.
@@ -77,12 +72,10 @@ GS 97, 227
 126.511.31
 § 4
 Doppeltes Sitzungsgeld
+1
 Für eine Sitzung wird in der Regel ein Sitzungsgeld ausbezahlt.
 2
 Dauert die Sitzung mehr als vier Stunden und wird sie durch eine Hauptmahlzeit unterbrochen, werden zwei Sitzungsgelder ausgerichtet.
-
-1
-
 § 5
 Zuschläge
 1
@@ -101,35 +94,29 @@ angehören.
 § 7
 Beizug von Sachverständigen
 1
-Die Kommissionen können im Rahmen der bewilligten Voranschlagskredite mit Bewilligung des zuständigen Departementes Sachverständige beiziehen. Das Personalamt setzt die Entschädigung fest, soweit sie sich nicht
-aus Vereinbarungen ergibt.
+Die Kommissionen können im Rahmen der bewilligten Voranschlagskredite mit Bewilligung des zuständigen Departementes Sachverständige beiziehen. Das Personalamt setzt die Entschädigung fest, soweit sie sich nicht aus
+Vereinbarungen ergibt.
 § 8*
 Reise- und andere Spesen
 1
-Die Reiseentschädigung und die Entschädigung für auswärtige Verpflegung richten sich nach dem Gesamtarbeitsvertrag vom 25. Oktober 20041).
+Die Reiseentschädigung und die Entschädigung für auswärtige Verpflegung richten sich nach dem Gesamtarbeitsvertrag vom 25. Oktober 2004 1).
 § 9
 Sitzungspauschalen
+1
 Für die Ausarbeitung von Berichten und für andere besondere Bemühungen, welche durch das Sitzungsgeld nicht abgegolten sind, werden Sitzungspauschalen ausgerichtet. Die jeweiligen Pauschalen sind in Anhang 2
 aufgeführt.
 2
 Das Personalamt setzt die Sitzungspauschalen auf Antrag des Präsidenten
 oder der Präsidentin einer Kommission oder eines Gerichtes fest, soweit die
 Höhe der Sitzungspauschale im Anhang 2 nicht genau bestimmt wird und
-soweit dazu nicht der Präsident oder die Präsidentin eines Gerichtes im
-Einzelfall zuständig ist.
+soweit dazu nicht der Präsident oder die Präsidentin eines Gerichtes im Einzelfall zuständig ist.
 3
 Neue Sitzungspauschalen (Ergänzung von Anhang 2) beschliesst der Regierungsrat auf Vorschlag des Personalamtes und auf Antrag des Finanzdepartementes.
-
-1
-
 § 10
 Anstände aus der Anwendung der Verordnung
-Über Anstände, die sich aus der Anwendung dieser Verordnung ergeben,
-entscheidet der Regierungsrat beziehungsweise im Gerichtsbereich die
-Gerichtsverwaltungskommission.*
-
 1
-
+Über Anstände, die sich aus der Anwendung dieser Verordnung ergeben,
+entscheidet der Regierungsrat beziehungsweise im Gerichtsbereich die Gerichtsverwaltungskommission.*
 1)
 
 2
@@ -152,7 +139,7 @@ Verordnung über die Entschädigung der Amtsrichter und der Ersatzrichter vom 12
 c)
 Verordnung über die Entschädigung der Mitglieder, der Ersatzrichter und des Stellvertreters des Sekretärs des Kantonalen Steuergerichts vom 12. April 19883);
 d)
-Verordnung über die Entschädigung der Mitglieder und des Sekretärs der Finanzausgleichsrekurskommission vom 12. April 19884);
+Verordnung über die Entschädigung der Mitglieder und des Sekretärs der Finanzausgleichsrekurskommission vom 12. April 1988 4);
 e)
 Verordnung über die Entschädigung der Ersatzrichter des Obergerichts, der Richter und Ersatzrichter des Kassationsgerichts, der Laienrichter des Kriminalgerichts und der Ersatzrichter des Kantonalen
 Versicherungsgerichts vom 12. April 19885);
@@ -160,7 +147,7 @@ f)
 Verordnung über die Entschädigung der Mitglieder, der Ersatzmitglieder und des Stellvertreters des Aktuars der Kantonalen Schätzungskommission vom 12. April 19886);
 g)
 Verordnung über die Entschädigung der Verwaltungskommission
-der Solothurnischen Gebäudeversicherung vom 12. April 19887);
+der Solothurnischen Gebäudeversicherung vom 12. April 1988 7);
 h)
 Verordnung über die Entschädigung der Mitglieder und des Sekretärs der Rekurs-Schätzungskommission der Solothurnischen Gebäudeversicherung vom 12. April 19888);
 i)
@@ -216,24 +203,21 @@ Verordnung über die Entschädigung der Mitglieder und der Ersatzmitglieder der 
 19821);
 Verordnung über die Entschädigung für die Funktionäre der Steuerkommission vom 15. Januar 19912);
 Verordnung über die Entschädigung der Mitglieder der Organe der
-Kantonalen Pensionskasse Solothurn, RRB vom 9. November 19933);
-Verordnung über die Entschädigung des Präsidenten der Beschwerdekommission in Sachen der Berufsbildung vom 4. März 19974);
+Kantonalen Pensionskasse Solothurn, RRB vom 9. November 1993 3);
+Verordnung über die Entschädigung des Präsidenten der Beschwerdekommission in Sachen der Berufsbildung vom 4. März 1997 4);
 Verordnung über die Entschädigungen für Experten bzw. Expertinnen der kaufmännischen und der gewerblichen-industriellen Lehrabschlussprüfungen vom 21. Juni 19935);
 Verordnung über die Entschädigung der Mitglieder der Prüfungskommission für Verwaltungsbeamte der Amtschreibereien und der
 Amtsgerichte vom 10. März 19926).
 
 § 12
 Änderung von Verordnungen
-Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
-
 1
-
+Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 § 13
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 2003 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
-1
-
 Die Einspruchsfrist ist am 5. Dezember 2002 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 13. Dezember 2002.
 
@@ -339,10 +323,17 @@ Anhang 2
 
 Anhang 1
 
+22.06.2020
+
+01.01.2021
+
+Anhang 2
+
 Änderung
 geändert
 aufgehoben
 totalrevidiert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -369,6 +360,7 @@ GS 2015, 59
 GS 2016, 29
 GS 2016, 29
 GS 2017, 17
+GS 2020, 34
 
 5
 
@@ -458,12 +450,19 @@ Anhang 2
 
 01.12.2016
 
+Anhang 2
+
+22.06.2020
+
+01.01.2021
+
 6
 
 Änderung
 aufgehoben
 totalrevidiert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -490,6 +489,7 @@ GS 2013, 5
 GS 2015, 7
 GS 2015, 59
 GS 2016, 29
+GS 2020, 34
 
 126.511.31
 Anhang 11)
@@ -886,7 +886,7 @@ Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Paus
 
 100
 
-Anhang 2 Fassung vom 13. September 2016.
+Anhang 2 Fassung vom 22. Juni 2020.
 Abschnitt Obergericht aufgehoben am 27. Januar 2009.
 Abschnitt Versicherungsgericht aufgehoben am 27. Januar 2009.
 Abschnitt Amtsgericht aufgehoben am 27. Januar 2009.
@@ -924,8 +924,8 @@ von Kandidaten und Kandidatinnen:
 Ab 101
 Sofern die Vorbereitung auf Grund zusätzlicher Aufwendungen, insbesondere für die Erstellung von Prüfungsaufgaben besonders zeitintensiv ist, kann die Prüfungsleitung je nach Dauer der Prüfung auf
 Gesuch hin eine höhere Entschädigung festlegen;
-Für die Expertensitzung: Pauschale pro Prüfungsrunde
-Für die Teilnahme am obligatorischen Expertenkurs
+Für die Expertensitzung: Pauschale pro Prüfungsrunde (Taggeld)
+Für die Teilnahme am obligatorischen Expertenkurs (Taggeld)
 Für das Sammeln und Verwalten von Kompetenznachweisen;
 pro Kompetenznachweis aus dem Lehrbetrieb
 pro Kompetenznachweis aus einem überbetrieblichen Kurs
@@ -933,23 +933,11 @@ Experten und Expertinnen: für Aufsicht, Korrektur, Bewertung der
 Prüfungen, Betreuung bei der Einsichtnahme in die Prüfungsakten,
 Ausarbeitung von Stellungnahmen; pro Stunde
 Maximum pro Tag (Taggeld)
-Sofern die Anreisezeit zum Prüfungsort länger als 2 Stunden dauert,
-kann die Prüfungsleitung auf Antrag die Reisezeit entschädigen;
-pro Stunde
-Für die Vorbereitung der Prüfungen: höchstens
-Für die Expertensitzung: Pauschale pro Prüfungsrunde
-Für die Teilnahme am obligatorischen Expertenkurs
 
-)
+452)
+3803)
 
-1
-
-2
-
-30
-250
-
-30
+454)
 20
 
 500
@@ -960,57 +948,125 @@ Für die Teilnahme am obligatorischen Expertenkurs
 2000
 
 bis 5000
-250
-250
+3805)
+3806)
 5
 2.50
 
-30
-250
+457)
+3808)
 
-30
-250
-125
-250
+Sofern die Anreisezeit zum Prüfungsort länger als 2 Stunden dauert,
+kann die Prüfungsleitung auf Antrag die Reisezeit entschädigen;
+)
+
+1
+
+)
+)
+)
+5
+)
+6
+)
+7
+)
+8
+)
+2
+3
+4
+
+2
 
 Abschnitt Qualifikationsverfahren der beruflichen Grundbildung eingefügt am
 24. Februar 2015.
+Fassung vom 22. Juni 2020.
+Fassung vom 22. Juni 2020.
+Fassung vom 22. Juni 2020.
+Fassung vom 22. Juni 2020.
+Fassung vom 22. Juni 2020.
+Fassung vom 22. Juni 2020.
+Fassung vom 22. Juni 2020.
 
 126.511.31
+pro Stunde
+Für die Vorbereitung der Prüfungen: höchstens
+Für die Expertensitzung: Pauschale pro Prüfungsrunde (1/2 Taggeld)
+Für die Teilnahme am obligatorischen Expertenkurs (Taggeld)
+
+451)
+3802)
+1903)
+3804)
+
 Beschwerdekommission der Berufsbildung
 Präsident oder Präsidentin: pro Beschwerdefall
 
-Franken
 105
 
 Berufsmaturitätsprüfungen
 Experten oder Expertinnen: für Genehmigung der Prüfungsaufgaben,
 Überwachung Prüfungsorganisation, Beiwohnung der Prüfung, Bericht verfassen über Prüfungsverlauf, Prüfungsevaluation; pro Stunde
+
+40
+
 Maturitätsprüfungen
 Ressortleitende der Maturitätskommission: für Arbeiten ausserhalb
-der Sitzungen; pauschal jährlich1)
+der Sitzungen; pauschal jährlich5)
 Fachexperten oder Fachexpertinnen: insbesondere für Genehmigung
 der mündlichen und mündlich-praktischen Prüfungsaufgaben, Überwachung Prüfungsorganisation, Beiwohnung der Prüfung, Bericht
 verfassen über Prüfungsverlauf, Prüfungsevaluation, Schulbesuche
-und Besprechungen; pro Stunde2)
-
-40
+und Besprechungen; pro Stunde6)
 
 2‘000
 
 40
 
-…3 )
+…7 )
 
 Finanzdepartement
-...4)
+...8)
 Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
 Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
 Mitglieder: für die Vorbereitung der mündlichen Prüfung
 
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+1
+2
+3
+
+)
+
+8
+
+Franken
+
 320
 75
 
+Fassung vom 22. Juni 2020.
+Fassung vom 22. Juni 2020.
+Fassung vom 22. Juni 2020.
+Fassung vom 22. Juni 2020.
+Eingefügt am 25. Februar 2013.
+Fassung vom 25. Februar 2013.
+Abschnitt Schulrat der Pädagogischen Fachhochschule aufgehoben am 25. Februar 2013.
+Abschnitt Pensionskasse aufgehoben am 13. September 2016.
+
+3
+
+126.511.31
 Departement des Innern
 Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
 Mitglieder: für das Aktenstudium, pro Sitzung
@@ -1029,33 +1085,11 @@ Mitglieder: für das Aktenstudium, pro Sitzung
 200
 
 Kantonale Ethikkommission
-)
-)
-)
-
-1
-2
-3
-
-)
-
-4
-
-Eingefügt am 25. Februar 2013.
-Fassung vom 25. Februar 2013.
-Abschnitt Schulrat der Pädagogischen Fachhochschule aufgehoben am 25. Februar 2013.
-Abschnitt Pensionskasse aufgehoben am 13. September 2016.
-
-3
-
-126.511.31
 Mitglieder: für das Aktenstudium; pro Sitzung
 
 130
 
-... )
-1
-
+...1)
 Kindes- und Erwachsenenschutzbehörde2)
 Mitglieder: für das Aktenstudium und Abklärungen; pro Sitzung,
 unabhängig von der Anzahl Fälle
@@ -1070,6 +1104,7 @@ Verwaltungskommission der Solothurnischen Gebäudeversicherung
 Präsident: für das Aktenstudium (zahlbar an die Staatskasse)
 Mitglieder: für das Aktenstudium, pro Jahr
 
+Franken
 5'000
 3'000
 
@@ -1080,11 +1115,8 @@ pro Halbtag
 
 Fachkommission Bürgerrecht4)
 Mitglieder: für Zirkularbeschlüsse pro Sendung
-Verwaltungsrat der Ausgleichskasse des Kantons Solothurn
-und der Invalidenversicherungs-Stelle des Kantons Solothurn5)
-Präsident oder Präsidentin: für das Aktenstudium,
-pro Jahr (zahlbar an die Staatskasse)
-Mitglieder: für das Aktenstudium, pro Jahr
+
+100
 
 )
 )
@@ -1095,31 +1127,29 @@ Mitglieder: für das Aktenstudium, pro Jahr
 
 )
 )
-)
 
 3
 4
-5
 
 4
-
-100
-Franken
-
-5'000
-3‘000
 
 Abschnitt Einbürgerungskommission aufgehoben am 12. Juli 2005.
 Abschnitt Kindes- und Erwachsenenschutzbehörde angefügt am 3. September
 2012.
 Fassung vom 29. Mai 2012.
 Abschnitt Fachkommission Bürgerrecht angefügt am 12. Juli 2005.
-Abschnitt Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der
-Invalidenversicherungs-Stelle des Kantons Solothurn angefügt am 20. April
-2010.
 
 126.511.31
-Staatskanzlei1)
+Verwaltungsrat der Ausgleichskasse des Kantons Solothurn
+und der Invalidenversicherungs-Stelle des Kantons Solothurn1)
+Präsident oder Präsidentin: für das Aktenstudium,
+pro Jahr (zahlbar an die Staatskasse)
+Mitglieder: für das Aktenstudium, pro Jahr
+
+5'000
+3‘000
+
+Staatskanzlei2)
 Anwaltskammer
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen,
 jährlich
@@ -1129,6 +1159,16 @@ Mitglieder und Ersatzmitglieder: für die Übernahme eines Normalreferates, vom 
 Referat
 Mitglieder und Ersatzmitglieder: für die Übernahme eines besonders
 aufwändigen Referates; vom Präsident oder von der Präsidentin zugesprochen; pro Referat
+
+Franken
+1'500
+
+130
+
+350
+
+bis 700
+
 Juristische Prüfungskommission
 Mitglieder oder Ersatzmitglieder: für das Stellen einer schriftlichen
 Aufgabe; pro Aufgabe
@@ -1142,13 +1182,9 @@ Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerd
 
 1
 
-1'500
+)
 
-130
-
-350
-
-bis 700
+2
 
 250
 70
@@ -1156,6 +1192,9 @@ bis 700
 105
 180
 
+Abschnitt Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der
+Invalidenversicherungs-Stelle des Kantons Solothurn angefügt am 20. April
+2010.
 Abschnitt Staatskanzlei eingefügt am 28. September 2010.
 
 5
@@ -1228,7 +1267,6 @@ Vizepräsident oder Vizepräsidentin, Mitglieder, Ersatzrichter oder
 Ersatz-Richterin und Stellvertretungen des Sekretärs oder der Sekretärin: für das Aktenstudium; pro Sitzung, unabhängig von deren Dauer und der Anzahl Fälle
 
 130
-Franken
 
 Präsident oder Präsidentin, Vizepräsident oder Vizepräsidentin, Mitglieder und Ersatzrichter oder Ersatzrichterin: bei Übernahme von
 Referaten wird die Entschädigung nach dem Arbeitsaufwand durch
@@ -1236,6 +1274,9 @@ den Präsidenten oder die Präsidentin festgesetzt. Es kommt der gleiche Stunden
 –richtern des Obergerichts
 Stellvertreter oder Stellvertreterin des Sekretärs oder der Sekretärin:
 für die Formulierung der an der Sitzung gefällten Urteile; pro Sitzung, unabhängig von deren Dauer und der Anzahl Fälle
+
+450
+
 Kantonale Schätzungskommission
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 pauschal jährlich
@@ -1255,8 +1296,6 @@ Schiedsgericht in der Kranken- und Unfallversicherung
 Mitglieder: für das Aktenstudium; pro Sitzung, unabhängig
 von deren Dauer und der Anzahl Fälle
 Selbständigerwerbende: pro Sitzung zusätzlich
-
-450
 
 10‘000
 4‘000
