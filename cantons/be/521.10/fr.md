@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "521.10"
-title: "Kantonale Verordnung über den Bevölkerungsschutz"
+title: "Kantonale Bevölkerungsschutzverordnung"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/111960/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/202069/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20784"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ format: "pdf"
 521.10
 
 Ordonnance
-cantonale sur la protection de la population (OCPP)
-du 22.10.2014 (état au 01.01.2019)
+cantonale sur la protection de la population * (OCPP)
+du 22.10.2014 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 90 de la loi cantonale du 19 mars 2014 sur la protection de la popu lation et sur la protection civile (LCPPCi)1),
@@ -35,8 +35,7 @@ c
 les tâches et les compétences pendant les phases de préparation, d’intervention et de remise en état et durant l’instruction,
 d
 la technique et l’infrastructure, et
-e
-les tâches et les compétences dans le domaine des ouvrages de protection et dans celui de l’approvisionnement économique.
+e * les tâches et les compétences dans le domaine des ouvrages de protection et dans celui de l’approvisionnement économique (AE).
 2
 Elle règle le fonctionnement des institutions publiques et privées du système
 de santé, services de sauvetage sanitaires compris, ainsi que l’assistance et
@@ -61,7 +60,7 @@ RSB 521.1
 14-97
 
 521.10
-c
+c*
 d
 e
 f
@@ -69,7 +68,7 @@ g
 
 2
 
-des membres des organes de conduite cantonaux,
+des membres de l'organe de conduite cantonal (OCCant),
 des institutions publiques et privées du système de santé et des services
 de sauvetage,
 du personnel astreint appartenant à des collectivités de droit public ou de
@@ -128,37 +127,35 @@ chaque fonction doit être assurée.
 3.2 Canton
 Art. 6
 1
-L’organe de conduite cantonal (OCCant) est composé d’un groupe de base,
-d’un état-major de planification et d’un état-major de conduite. Le chef ou la
-cheffe de l’OCCant peut demander la constitution d’états-majors supplémentaires à la Direction de la police et des affaires militaires (POM). La POM définit
-les tâches principales des états-majors et des unités de l’OCCant dans un règlement.
+L'OCCant est composé d'un groupe de base, d'un état-major de planification
+et d'un état-major de conduite. Le groupe de base de l'OCCant peut ordonner
+la constitution d'états-majors supplémentaires, d'états-majors sectoriels ou de
+cellules. *
 2
 
 Les fonctions suivantes sont obligatoirement représentées au sein du groupe
 de base de l’OCCant:
 a
-b
-c
-d
-e
-
 chef ou cheffe de l’état-major de planification,
-chef ou cheffe de l’état-major de conduite,
+b * chef ou cheffe de l’état-major de conduite,
+c
 chef ou cheffe de l’instruction et des exercices,
+d
 chef ou cheffe de la communication,
+e
 chef ou cheffe du secrétariat de l’OCCant.
 3
-Le chef ou la cheffe de l’état-major cantonal de liaison territoriale est membre
-du groupe de base de l’OCCant avec une voix consultative. Il ou elle est nommée par le commandant ou la commandante de la région territoriale 1.
+Le chef ou la cheffe de l'état-major cantonal de liaison territoriale est membre
+du groupe de base de l'OCCant avec une voix consultative. Il ou elle est nommée par le commandant ou la commandante de la division territoriale 1. *
 4
 
 Le chef ou la cheffe de l’OCCant dirige le groupe de base et nomme les
 membres de l’état-major de planification, d’entente avec les offices concernés.
 5
 
-La fonction de chef ou cheffe de l’état-major de planification peut être occupée par le chef ou la cheffe de l’OCCant. Les organisations partenaires de la
-protection de la population sont obligatoirement représentées au sein de l’étatmajor de planification; d’autres représentants et représentantes de partenaires,
-de domaines spécialisés et de tiers y siègent, en fonction du mandat de planification.
+La fonction de chef ou cheffe de l'état-major de planification peut être occupée par le chef ou la cheffe de l'OCCant. Les organisations partenaires de la
+protection de la population sont obligatoirement représentées au sein de l'étatmajor de planification; d'autres spécialistes issus de l'administration, d'organisations partenaires ou de domaines tiers y siègent, en fonction du mandat de
+planification. *
 
 521.10
 
@@ -181,58 +178,43 @@ et des affaires militaires (OSSM).
 3.3 Arrondissements administratifs
 Art. 7
 1
-En leur qualité de responsables politiques, les préfets et les préfètes assurent
-la conduite et la coordination en cas de catastrophes, de situations d’urgence
-et d’événements majeurs, dont ils assument la responsabilité générale de la
-maîtrise au sein de leur arrondissement administratif. Ils assurent le lien avec
-le gouvernement cantonal et l’information de la population.
+Les préfets et les préfètes assistent les autorités communales dans la maîtrise de catastrophes, de situations d'urgence et d'événements majeurs. *
+1a
+
+Ils assument des tâches de coordination *
+
+a
+
+lorsque plusieurs organes de conduite sont en intervention ou que l'ensemble de l'arrondissement administratif est concerné et
+b
+lorsque l'événement ne relève pas de la compétence du canton en vertu
+de l'article 9 LCPPCi.
+1b
+Ils assurent le lien avec le gouvernement cantonal par l'intermédiaire de
+l'OSSM, ou de l'OCCant si ce dernier est en intervention; ils assurent en outre
+l'information de la population au sein de l'arrondissement administratif. *
 2
 
-Ils disposent d’un organe de conduite d’arrondissement administratif (OCAA),
-placé sous la direction d’un chef ou d’une cheffe. Le chef ou la cheffe est sou tenu par un chef ou une cheffe d’état-major.
-3
+Ils peuvent constituer un organe de conduite d'arrondissement administratif
+(OCAA) pour accomplir leurs tâches. Ils en déterminent la composition et l'organisation. *
+3–4
 
-Les responsables des domaines spécialisés suivants sont obligatoirement représentés au sein de l’OCAA:
-a
-b
-c
-d
-e
-f
-g
-h
+…*
 
-soutien à la conduite,
-information,
-sécurité publique,
-protection et sauvetage,
-santé,
-logistique,
-infrastructures,
-dangers naturels.
-4
-Les préfets et les préfètes nomment le chef ou la cheffe de l’OCAA et le chef
-ou la cheffe d’état-major. Ils nomment les responsables des domaines spécialisés sur proposition du chef ou de la cheffe de l’OCAA.
 5
 
-Le chef ou la cheffe de l’OCAA affecte au soutien à la conduite les personnes
-astreintes au service issues de la formation cantonale et qui lui sont attribuées.
+L'OSSM met des éléments de la formation cantonale de protection civile à
+disposition des OCAA pour le soutien à la conduite. *
+6–7
+8
+
+…*
+
+Les OCAA figurent sur la plate-forme d’alarme cantonale.
 
 5
 
 521.10
-
-6
-
-Les responsables des domaines spécialisés nomment d’autres spécialistes
-après avoir consulté le chef ou la cheffe de l’OCAA.
-7
-
-Les activités relatives aux préparatifs, à la préparation et à l’instruction des
-OCAA sont régies par les prescriptions matérielles et financières de l’OSSM.
-8
-
-Les OCAA figurent sur la plate-forme d’alarme cantonale.
 
 3.4 Communes
 Art. 8
@@ -252,10 +234,16 @@ nominations, les responsabilités, les compétences et les finances dans le resp
 Art. 10
 Organisation des OCCne et des OCRég
 1
-Les responsables des domaines spécialisés énumérés à l’article 7, alinéa 3
-sont obligatoirement représentés au sein des OCCne et des OCRég.
+Les responsables des domaines spécialisés suivants sont obligatoirement représentés au sein des OCCne et des OCRég: *
+a * soutien à la conduite,
+b * information,
+c * sécurité publique,
+d * protection et sauvetage,
+e * santé,
+f * logistique,
+g * infrastructures,
+h * dangers naturels.
 2
-
 Les communes nomment le chef ou la cheffe de l’OCCne ou de l’OCRég et le
 chef ou la cheffe d’état-major. Elles nomment les responsables des domaines
 spécialisés sur proposition du chef ou de la cheffe de l’OCCne ou de l’OCRég.
@@ -285,9 +273,10 @@ Les OCCne et les OCRég figurent sur la plate-forme d’alarme cantonale.
 Art. 11
 Analyse des dangers
 1
-Les communes établissent et révisent périodiquement l’analyse des dangers
-en tenant compte de l’évolution des dangers potentiels et des prescriptions de
-l’OSSM. Elles la tiennent à jour en permanence. Elles informent l’OCAA compétent et l’OSSM de toutes les adaptations auxquelles elles procèdent.
+Les communes établissent et révisent périodiquement l'analyse des dangers
+en tenant compte de l'évolution des dangers potentiels et des prescriptions de
+l'OSSM. Elles informent le préfet ou la préfète compétente et l'OSSM de toutes
+les adaptations auxquelles elles procèdent. *
 Art. 12
 Planifications des mesures d’urgence
 1
@@ -313,18 +302,22 @@ Les Directions et la Chancellerie d’État sont responsables de l’état de pr
 Elles désignent des responsables de domaine chargés de préparer et d’exécuter des mesures visant à maîtriser des catastrophes et des situations d’urgence et à élaborer des bases de décision à l’attention du Conseil-exécutif.
 3
 
-Elles font part au délégué ou à la déléguée du Conseil-exécutif pour les catastrophes et les situations d’urgence des demandes et des besoins découlant
-d’une catastrophe ou d’une situation d’urgence lorsqu’ils ne relèvent pas du domaine de compétence de la POM mais nécessitent une coordination générale.
+Elles font part à l'OCCant des demandes et des besoins découlant d'une ca tastrophe ou d'une situation d'urgence lorsqu'ils ne relèvent pas du domaine de
+compétence de la Direction de la sécurité (DSE) mais nécessitent une coordination générale. *
 Art. 15
 Coordination des mesures préparatoires
 1
-La POM recense, en collaboration avec l’OCCant, les Directions et la Chancellerie d’État, les mesures préparatoires qui doivent être prises au sein de
-l’administration cantonale et soumet les propositions correspondantes au
-Conseil-exécutif pour décision.
+La DSE recense, en collaboration avec l'OCCant, les Directions et la Chancellerie d'État, les mesures préparatoires qui doivent être prises au sein de
+l'administration cantonale et soumet les propositions correspondantes au
+Conseil-exécutif pour décision. *
 
 7
 
 521.10
+
+2
+
+Elle rend compte régulièrement au gouvernement cantonal de l'état des mesures préparatoires. *
 
 4.2 Alarme et communication
 Art. 16
@@ -349,60 +342,49 @@ les médias électroniques,
 le système de sécurité Polycom,
 les moyens d’information supplémentaires.
 2
-Les moyens d’alarme sont soumis aux prescriptions de la Confédération, de
-la Police cantonale et de l’OSSM.
+Les moyens d'alarme sont soumis aux prescriptions de la Confédération, de
+la Police cantonale (POCA) et de l'OSSM. *
 Art. 17
 Réseaux de communication
 1
 Les réseaux ordinaires de communication doivent être utilisés aussi longtemps que possible lors de catastrophes, de situations d’urgence et d’événements majeurs.
 2
 
-L’OCCant et les OCAA utilisent en premier lieu les installations de transmission de la Police cantonale.
+L'OCCant utilise en premier lieu les installations de transmission de la
+POCA. *
 3
 
-L’OSSM assure les flux de communication techniques nécessaires, en collaboration avec la Police cantonale. Il coordonne en particulier
+L'OSSM assure les flux de communication techniques nécessaires, en collaboration avec la POCA. Il coordonne en particulier *
 a
 b
-c
+c*
 d
 e
 
 l’installation à titre préventif des moyens de liaison,
 les réseaux supérieurs avec les organismes fédéraux,
-l’utilisation des réseaux, d’entente avec les partenaires de la protection de
-la population,
+…
 le contrôle périodique de la disponibilité des installations de transmission,
 l’information périodique du public au sujet de l’alarme et du comportement
 à adopter.
 
-Art. 18
-Réseaux de transmission particuliers
-1
-L’OCCant peut demander la mise en service de réseaux de transmission existants, en particulier pour les liaisons vocales.
+Art. 18–19 *
+
+…
 
 521.10
 
 8
 
-2
-
-Il peut mettre en service des réseaux spéciaux pour assurer des liaisons supplémentaires et redondantes en cas de catastrophe, de situation d’urgence ou
-d’événement majeur. Par mesure de précaution, ces réseaux doivent être reliés, aux endroits appropriés, à ceux de la Confédération.
-Art. 19
-Système de courrier
-1
-Les Directions, la Chancellerie d’Etat, l’OCCant et les OCAA préparent un
-système de courrier à même d’être utilisé en cas de défaillance des systèmes
-techniques.
 Art. 20
 
 Compétence
-1 POM
+1 DSE *
 1
-Les services compétents de la POM sont responsables, en collaboration avec
+Les services compétents de la DSE sont responsables, en collaboration avec
 les services concernés de la Confédération et des communes, des systèmes
-d’alarme et de transmission cantonaux, en particulier de la mise en place, de
-l’exploitation et de la modernisation de la plate-forme d’alarme cantonale.
+d'alarme et de transmission cantonaux, en particulier de la mise en place, de
+l'exploitation et de la modernisation de la plate-forme d'alarme cantonale. *
 2
 
 Ils édictent, d’entente avec les organisations partenaires directement concernées et dans le cadre des articles 27, 44 et 46 LCPPCi, des prescriptions portant sur
@@ -422,36 +404,32 @@ Art. 21
 L’OSSM est l’organe cantonal de coordination pour les systèmes de déclenchement des sirènes de la Confédération.
 2
 
-Il édicte, en collaboration avec la Police cantonale, les prescriptions applicables au schéma directeur, à l’acquisition, à l’entretien, au stationnement, au
-regroupement et au déclenchement des sirènes, ainsi qu’au poste d’alarme de
-la commune.
+Il édicte, en collaboration avec la POCA, les prescriptions applicables au déclenchement des sirènes et au poste d'alarme de la commune. *
 3
 
-D’entente avec la Police cantonale, il est responsable de l’inspection de l’état
-des sirènes commandées à distance et de leurs réseaux de déclenchement et
-informe les communes et les partenaires en cas de panne ou de défaillance.
-
-9
-
-521.10
+…*
 
 Art. 22
-3 Police cantonale
+3 POCA *
 1
-La Police cantonale édicte, d’entente avec les services cantonaux compétents pour les organisations d’intervention, les prescriptions techniques nécessaires applicables à la convocation et à l’alarme des forces d’intervention et
-des organes de conduite, à la transmission sécurisée et au système de sécurité.
-Art. 23
-Deuxième liaison pour les appels d’urgence
-1
-Le Conseil-exécutif désigne par voie d’arrêté les infrastructures et installations critiques présentant un important potentiel de danger qui doivent disposer
-d’une deuxième liaison pour les appels d’urgence. Il contrôle et actualise la
-liste correspondante.
+La POCA édicte, d'entente avec les services cantonaux compétents pour les
+organisations d'intervention, les prescriptions techniques nécessaires applicables à la convocation et à l'alarme des forces d'intervention et des organes
+de conduite, à la transmission sécurisée et au système de sécurité. *
+Art. 23 *
+
+…
+
 Art. 24
 Raccordement aux installations d’alarme et de communication
 1
 Les unités administratives, les organes de conduite, les organisations partenaires de la protection de la population et les autres organisations liées par une
 convention de prestations sont tenus, dans le cadre des tâches qui leur in combent de par la loi et à leurs frais, de se raccorder aux installations d’alarme
 et de communication.
+
+9
+
+521.10
+
 Art. 25
 Alarme de la population
 1
@@ -462,31 +440,24 @@ b
 
 les organes fédéraux (Centrale nationale d’alarme),
 les ouvrages spéciaux, en application de leur dispositif (ouvrages d’accumulation, centrale nucléaire),
-c
-les organes de conduite,
-d
-la Police cantonale,
+c * les autorités communales et les organes de conduite,
+d * la POCA,
 e
 les sapeurs-pompiers.
 2
-Le déclenchement de l’alarme est en principe effectué par l’intermédiaire de
-la centrale d’engagement de la Police cantonale. Dans des cas exceptionnels,
-il peut aussi avoir lieu localement.
+Le déclenchement de l'alarme est en principe effectué par l'intermédiaire de la
+centrale d'engagement de la POCA. Celle-ci doit recevoir les données nécessaires à l'établissement d'une annonce ICARO dans les meilleurs délais. *
 3
 
-Après le déclenchement de l’alarme, une annonce ICARO doit parvenir sans
-délai à la centrale d’engagement de la Police cantonale, dans le respect des
-prescriptions de la Confédération.
-
-521.10
-
-10
-
+Dans des cas exceptionnels, le déclenchement peut aussi avoir lieu localement. Le cas échéant, la centrale d'engagement de la POCA doit être informée
+dans les meilleurs délais et recevoir les données nécessaires à l'établissement
+d'une annonce ICARO. *
 Art. 26
 Liaisons spéciales
 1
-La Police cantonale entretient des liaisons spéciales pour les communications
-de la Centrale nationale d’alarme, des autres cantons et des ouvrages présentant un important potentiel de danger.
+La POCA entretient des liaisons spéciales pour les communications de la
+Centrale nationale d'alarme, des autres cantons et des ouvrages présentant un
+important potentiel de danger. *
 
 4.3 Instruction, capacité d’engagement et collaboration
 Art. 27
@@ -505,33 +476,35 @@ Instruction à la conduite
 1
 L’OCCant coordonne, en collaboration avec les organisations partenaires de
 la protection de la population et les organes fédéraux compétents, les instructions à la conduite données dans le cadre de la présente ordonnance.
-Art. 29
-OCCant et OCAA
-1
-L’OSSM assure l’instruction de l’OCCant et des OCAA et coordonne celle du
-personnel de la protection de la population au sens de l’article 1, alinéa 4.
-2
-
-Il soutient les OCAA lors de la préparation de leurs exercices. Il évalue leur
-capacité d’engagement, en collaboration avec les préfets et les préfètes.
-3
-
-Il est l’autorité chargée d’accorder les autorisations pour les instructions de
-l’OCAA.
-Art. 30
-OCRég et OCCne
-1
-L’OSSM établit une offre de cours à l’attention des OCRég et des OCCne.
-2
-
-Il soutient les préfets et les préfètes dans le cadre de l’évaluation périodique
-de la capacité d’engagement des OCRég et des OCCne et formule à cet effet
-les prescriptions nécessaires.
-
-11
 
 521.10
 
+10
+
+Art. 29
+OCCant et OCAA
+1
+L'OSSM assure l'instruction de l'OCCant et coordonne celle du personnel de
+la protection de la population au sens de l'article 1, alinéa 4. *
+2
+
+Il propose gratuitement des instructions et des exercices aux OCAA. *
+
+3
+
+…*
+
+Art. 30
+OCCne et OCRég *
+1
+L'OSSM établit une offre de cours à l'attention des OCCne et des OCRég. *
+2
+
+Il effectue l'évaluation périodique de la capacité d'engagement des OCCne et
+des OCRég et formule à cet effet les prescriptions techniques nécessaires. *
+3
+
+Il fait part des résultats de l'évaluation aux communes et aux préfets ou préfètes et propose des mesures pour combler les éventuelles lacunes. *
 Art. 31
 Prestations au profit de tiers
 1
@@ -560,6 +533,11 @@ au moyen de forces locales, il est possible de renoncer à l’intervention de l
 
 Si la maîtrise d’événements locaux ou régionaux nécessite l’utilisation de
 moyens cantonaux ou fédéraux, l’OCCant gère la coordination de façon autonome et informe le Conseil-exécutif dès qu’il en a l’occasion.
+
+11
+
+521.10
+
 Art. 33
 Compétences avant l’intervention de l’OCCant
 1
@@ -573,26 +551,22 @@ c
 l’Assurance immobilière Berne (AIB) coordonne les moyens des sapeurspompiers.
 2
 A cet égard, l’OSSM assume les tâches suivantes:
-a
+a*
 b
 c
 
-il soutient la Police cantonale dans l’exploitation de la cellule d’urgence;
+il soutient la POCA dans l'exploitation de la cellule d'urgence;
 il examine, dans le cadre du suivi des catastrophes et des situations d’urgence, si les objectifs fixés pour les moyens d’intervention et la conduite
 ont été atteints;
 il coordonne l’aide au niveau supralocal des moyens de la protection civile.
 
-521.10
-
-12
-
 Art. 34
 Catastrophes et événements majeurs
 1
-En cas de catastrophe ou d’événement majeur, la Police cantonale assume la
-direction générale de l’intervention et la coordination de l’intervention «front»
-jusqu’à ce que cette responsabilité puisse être confiée, après accord préalable,
-à l’organe de conduite compétent.
+En cas de catastrophe ou d'événement majeur, la POCA assume la direction
+générale de l'intervention et la coordination de l'intervention «front» jusqu'à ce
+que cette responsabilité puisse être confiée, après accord préalable, à l'organe
+de conduite compétent. *
 2
 
 Elle assure l’information primaire et adopte les mesures immédiates pour la
@@ -618,6 +592,11 @@ conduite de l’OCCant établit l’organisation de la conduite pour ce qui est 
 canton, en tenant compte de la situation actuelle dans ce dernier et d’entente
 avec les services cantonaux compétents pour l’organisation de l’intervention. Il
 ou elle en informe le Conseil-exécutif.
+
+521.10
+
+12
+
 2
 
 Si une catastrophe ou un événement majeur se produit au cours d’une
@@ -635,11 +614,6 @@ Art. 37
 Information
 1
 Le Conseil-exécutif définit les compétences en cas de catastrophe, de situation d’urgence et d’événement majeur relevant du champ d’activités de plusieurs Directions et règle la communication.
-
-13
-
-521.10
-
 Art. 38
 Délégué ou déléguée du Conseil-exécutif
 1
@@ -660,10 +634,17 @@ Principes
 Les institutions compétentes selon la loi du 13 juin 2013 sur les soins hospitaliers (LSH)1) créent les conditions nécessaires pour que les patients et les patientes puissent, même en cas de catastrophe ou en situation d’urgence, selon
 les possibilités,
 a
+
+1)
+
+être traités, soignés et assistés selon les principes de la médecine individuelle;
+RSB 812.11
+
+13
 b
 c
 
-être traités, soignés et assistés selon les principes de la médecine individuelle;
+521.10
 être envoyés dans un hôpital dans un délai de six heures au plus;
 être traités dans un hôpital dans les 24 heures.
 
@@ -679,17 +660,12 @@ Service sanitaire coordonné
 L’Office du médecin cantonal planifie et dirige le Service sanitaire coordonné.
 2
 
-Avec le concours de la centrale d’appels sanitaires urgents, il coordonne l’occupation des lits d’hôpitaux en cas de catastrophe, de situation d’urgence et
-d’événement majeur.
+Avec le concours de la centrale d'appels sanitaires urgents (CASU), il coordonne l'occupation des lits d'hôpitaux et des places de prise en charge en cas
+de catastrophe, de situation d'urgence et d'événement majeur. *
+3
 
-1)
-
-RSB 812.11
-
-521.10
-
-14
-
+Il planifie et coordonne la direction d'intervention des services sanitaires, en
+collaboration avec les services de sauvetage. *
 Art. 42
 
 Représentant ou représentante du système de santé au sein de
@@ -703,9 +679,8 @@ Il ou elle propose au Conseil-exécutif de limiter ou de suspendre le libre choi
 du médecin et de l’hôpital.
 3
 
-Le personnel de la Direction de la santé publique et de la prévoyance sociale
-(SAP) et la centrale d’appels sanitaires urgents (CASU) sont à sa disposition
-pour l’accomplissement de ses tâches.
+Le personnel de la Direction de la santé, des affaires sociales et de l'intégration (DSSI) et la CASU sont à sa disposition pour l'accomplissement de ses
+tâches. *
 Art. 43
 Formation
 1
@@ -716,12 +691,17 @@ d’événement majeur.
 
 Il oblige les services de sauvetage, les hôpitaux, les cliniques et les foyers à
 collaborer.
+
+521.10
+
+14
+
 Art. 44
-SAP
+DSSI *
 1
-Afin d’assurer la sécurité de l’assistance, la SAP veille à la préparation des
-moyens requis en personnel, à l’organisation médicale d’intervention en cas
-d’urgence et à l’organisation des services de sauvetage.
+Afin d'assurer la sécurité de l'assistance, la DSSI veille à la préparation des
+moyens requis en personnel, à l'organisation médicale d'intervention en cas
+d'urgence et à l'organisation des services de sauvetage. *
 2
 
 Afin d’assurer la sécurité de l’assistance, elle veille à l’organisation du stockage et de l’approvisionnement des hôpitaux en médicaments et en matériel
@@ -730,6 +710,10 @@ sanitaire de consommation.
 
 Elle détermine le type et la quantité des médicaments et du matériel sanitaire
 de consommation.
+4
+
+Elle planifie et coordonne les prestations de base fixes des services de sauvetage en vue de la maîtrise de catastrophes, de situations d'urgence et d'événements majeurs. Elle conclut des conventions de prestations en conséquence
+avec les services de sauvetage régionaux. *
 Art. 45
 Hôpitaux, cliniques et services de sauvetage
 1
@@ -737,11 +721,7 @@ Les hôpitaux, cliniques et services de sauvetage élaborent un plan d’urgence
 et de catastrophe en vue de la maîtrise de catastrophes, de situations d’urgence ou d’événements majeurs; ils préparent à cet effet les moyens et infra structures requis.
 2
 
-La SAP édicte les prescriptions nécessaires.
-
-15
-
-521.10
+La DSSI édicte les prescriptions nécessaires. *
 
 6.2 Sapeurs-pompiers
 Art. 46
@@ -754,6 +734,10 @@ par la protection civile et d’autres moyens communaux et cantonaux.
 
 L’AIB règle d’entente avec l’OSSM les domaines d’intervention communs et le
 passage de relais.
+
+15
+
+521.10
 
 6.3 Assistance et aide d’urgence psychologiques et spirituelles (Care
 Team)
@@ -787,17 +771,10 @@ Prestations du Care Team
 1
 En règle générale, les membres du Care Team accomplissent leur service
 dans le cadre du service militaire ou de la protection civile.
-
-521.10
-
-16
-
 2
 
-Ceux d’entre eux qui ne sont pas astreints au service sont incorporés dans la
-protection civile en tant que volontaires, sous réserve des dispositions de l’article 15 de la loi fédérale du 4 octobre 2002 sur la protection de la population et
-sur la protection civile (LPPCi)1) et de l’article 3 de l’ordonnance cantonale du 3
-décembre 2014 sur la protection civile (OCPCi) 2).
+Ceux d'entre eux qui ne sont pas astreints au service sont incorporés dans la
+protection civile en tant que volontaires, sous réserve des dispositions de l'article 33 de la loi fédérale du 20 décembre 2019 sur la protection de la population et sur la protection civile (LPPCi) 1) et de l'article 3 de l'ordonnance cantonale du 3 décembre 2014 sur la protection civile (OCPCi)2). *
 
 6.4 Assistance aux personnes en quête de protection
 Art. 50
@@ -805,6 +782,16 @@ Personnes en quête de protection
 1
 Les personnes en quête de protection sont des civils qui, à la suite d’une catastrophe, d’une situation d’urgence ou d’un événement majeur, ont perdu leur
 logis et doivent être assistés.
+1)
+2)
+
+RS 520.1
+RSB 521.11
+
+521.10
+
+16
+
 Art. 51
 Mandat
 1
@@ -830,20 +817,10 @@ des moyens attribués par la Confédération,
 d
 de tiers.
 2
-La POM est responsable de l’élaboration et de l’exécution des programmes
-d’assistance aux personnes en quête de protection à l’échelon cantonal et
+La DSE est responsable de l'élaboration et de l'exécution des programmes
+d'assistance aux personnes en quête de protection à l'échelon cantonal et
 édicte les instructions correspondantes. Elle collabore, à cet égard, avec la
-SAP.
-1)
-2)
-
-RS 520.1
-RSB 521.11
-
-17
-
-521.10
-
+DSSI. *
 3
 
 Elle conseille les organes d’exécution et soutient la formation des cadres et
@@ -854,6 +831,10 @@ Préparation
 L’enregistrement et l’hébergement des personnes en quête de protection se
 fondent essentiellement sur les structures et sur les installations existantes et
 doivent être planifiés à tous les échelons.
+
+17
+
+521.10
 
 6.5 Service vétérinaire
 Art. 55
@@ -885,108 +866,112 @@ concernés. A cet effet, il peut formuler des recommandations pour les détenteu
 7.1 Organes
 Art. 56
 1
-Les organes de l’approvisionnement économique sont
-a
-b
-
-la POM,
-le secrétariat rattaché à l’OSSM de l’Office cantonal de l’approvisionnement économique (OCAE),
-
-521.10
+Les organes de l'AE sont *
+a*
+b*
 c
 d
-e
-f
+e*
+f*
 
-18
-
+la DSE,
+le délégué cantonal ou la déléguée cantonale à l'approvisionnement économique (DCAE) auprès de l'OSSM,
 les Directions et les unités organisationnelles de l’administration cantonale compétentes en la matière,
 les institutions privées et les particuliers liés par un contrat,
-les préfets et les préfètes,
-les autorités communales compétentes et leur office communal de l’approvisionnement économique (OAE).
+…
+les OCRég compétents et leurs délégués régionaux à l'approvisionnement
+économique (DRAE).
+
+521.10
+
+18
 
 7.2 Organisation, tâches et compétences des organes à l’échelon du
 canton
 Art. 57
-Organisation de l’OCAE
+Organisation de l'AE *
 1
-L’OCAE répartit son champ d’activités en secteurs déterminés.
+L'AE fait partie des tâches de l'OCCant. *
 2
 
-Il réunit dans un organe de conduite tous les responsables de domaine ou
-certains d’entre eux en fonction de la situation et selon le principe du système
-modulaire.
-Art. 58
-Tâches de l’OCAE
+Il réunit dans une unité d'organisation de l'OCCant tous les responsables de
+domaine ou certains d'entre eux en fonction de la situation et selon le principe
+du système modulaire. *
+Art. 57a * DCAE
 1
-Il incombe à l’OCAE
-a
+La DSE désigne un ou une DCAE.
+2
 
-b
-c
+Cette personne est membre de l'OCCant.
 
-de veiller à la planification, à la préparation, à la décision et à l’exécution
-de l’ensemble des mesures et des tâches dans tous les domaines de l’approvisionnement économique, sous réserve de l’attribution des tâches indiquées ci-après à d’autres services administratifs;
-de coordonner l’activité des organes de l’approvisionnement économique
-en leur donnant d’éventuelles instructions, sous réserve de la compétence
-spécifique des Directions;
-d’instruire les cadres à tous les échelons, le cas échéant en faisant appel
-à des instructeurs et instructrices externes.
+Art. 58
+Tâches du ou de la DCAE *
+1
+Il incombe au ou à la DCAE *
+a*
+
+b*
+c*
+
+de veiller à la planification, à la préparation, à la décision et à l'exécution
+de l'ensemble des mesures et des tâches dans tous les domaines de l'AE
+relevant de la compétence du canton ou sur mandat de la Confédération,
+sous réserve de l'attribution des tâches indiquées ci-après à d'autres services administratifs;
+de coordonner l'activité des organes de l'AE en leur donnant d'éventuelles
+instructions, sous réserve de la compétence spécifique des Directions;
+d'instruire et d'informer les DRAE, le cas échéant en faisant appel à des
+instructeurs et instructrices externes.
 
 Art. 59
 Directions, Chancellerie d’État
 1
-Les Directions et la Chancellerie d’Etat désignent les responsables pour
-chaque domaine de l’approvisionnement économique, lesquels veillent à la
-mise en oeuvre des mesures d’approvisionnement économique selon les prescriptions de l’OCAE.
-Art. 60
-Préfets et préfètes
-1
-Les préfets et les préfètes assument les tâches de coordination et reprennent
-les tâches de direction lorsque les communes ne sont plus en mesure de les
-accomplir.
+Les Directions et la Chancellerie d'État désignent les responsables pour
+chaque domaine de l'AE, lesquels veillent à la mise en œuvre des mesures
+d'AE selon les prescriptions du ou de la DCAE. *
+Art. 60 *
 
-19
-
-521.10
-
-2
-
-Ils vérifient périodiquement les travaux préparatoires des OAE selon les prescriptions de l’OCAE.
+…
 
 7.3 Organisation, tâches et compétences des organes à l’échelon
 communal
 Art. 61
-Organisation de l’OAE
+Organisation de l'AE à l'échelon régional *
 1
-La commune nomme l’OAE et en assure l’organisation selon les prescriptions
-de l’OCAE.
+Les OCRég désignent des DRAE et déterminent leurs tâches selon les prescriptions du ou de la DCAE. *
+
+19
 2
 
-Elle informe périodiquement l’OCAE de l’organisation de son OAE et des
-changements intervenus.
+521.10
+
+…*
+
 Art. 62
-Tâches de l’OAE
+Tâches des DRAE *
 1
-L’OAE prend les mesures préparatoires pour assurer l’approvisionnement de
-la commune en biens et services d’importance vitale conformément aux instructions de l’OCAE.
+Les DRAE exécutent les mesures ordonnées par le ou la DCAE dans leurs
+domaines de compétences. *
 2
 
-Il exécute, dans son domaine de compétence, les mesures ordonnées par
-l’OCAE.
+…*
 
 7.4 Instruction
 Art. 63
-OCAE
+DCAE *
 1
-Les membres de l’OCAE suivent l’instruction de base dispensée par la Confédération dans l’année qui suit leur prise de fonction.
+Le ou la DCAE et les personnes qui assurent sa suppléance suivent les cours
+spécialisés d'instruction et de perfectionnement dispensés par la Confédération. *
 2
 
-Ils suivent les cours de perfectionnement spécifiques dispensés par la Confédération.
+…*
+
 Art. 64
-OAE
+DRAE *
 1
-L’OCAE forme les membres des OAE en fonction des besoins.
+L'OSSM instruit les DRAE aussi bien pendant la phase préparatoire que préalablement à une phase d'intervention. *
+2
+
+Il forme les DRAE lors des perfectionnements ordinaires, des exercices destinés aux organes de conduite civils et de manifestations spécifiques à leur domaine de spécialité. *
 
 8 Ouvrages de protection, contributions de remplacement et fonds
 des contributions de remplacement
@@ -997,11 +982,6 @@ Demandes de construction d’abris
 Les maîtres d’ouvrage déposent les demandes de construction d’abris ou
 d’exemption de l’obligation de construire lors de la procédure d’octroi du permis
 de construire, conformément aux prescriptions de l’OSSM.
-
-521.10
-
-20
-
 2
 
 Les communes annoncent dans un délai de 30 jours à l’OSSM, selon ses
@@ -1013,17 +993,37 @@ la fin de la réception du banquetage,
 la personne propriétaire du nouvel immeuble au moment de la réception
 du banquetage.
 
+521.10
+
+20
+
+Art. 65a *
+
+Gestion de la construction des abris et planification de l'affectation
+de la population
+1
+Des zones d'appréciation sont définies en vue de la gestion de la construction
+des abris. En règle générale, chaque commune correspond à une zone d'appréciation.
+2
+
+Une zone d'appréciation peut être étendue au-delà d'un territoire communal
+sur demande des communes. L'OSSM approuve l'extension en se fondant sur
+les prescriptions de la Confédération.
+3
+
+Une zone d'appréciation est réputée avoir un excédent de places protégées
+lorsque l'inventaire des places atteint ou dépasse 120 pour cent.
 Art. 66
 Appréciation concernant l’obligation de construire un abri
 1
-L’appréciation concernant l’obligation de construire un abri est déterminée par
+L'appréciation concernant l'obligation de construire un abri est déterminée par
 le nombre total des pièces inscrit dans la demande de permis de construire et
-par l’inventaire des abris établi par les communes.
+par l'inventaire des places protégées établi par les zones d'appréciation. *
 2
 
-Les communes de moins de 1000 habitants et habitantes peuvent obliger les
-maîtres d’ouvrage à équiper d’abris les bâtiments d’habitation de moins de 38
-pièces.
+Dans les communes de moins de 1000 habitants et habitantes, l'obligation de
+construire des abris s'applique également aux bâtiments d'habitation de moins
+de 38 pièces lorsque l'inventaire des places protégées de la zone d'appréciation est inférieur à 120 pour cent. *
 Art. 67
 Protection des biens culturels
 1
@@ -1045,11 +1045,7 @@ L’OSSM statue conformément aux prescriptions de la Confédération et sur
 proposition de la commune.
 3
 
-En cas de désaffectation d’abris publics ou de constructions protégées, le calcul de la contribution cantonale à rembourser tient compte de manière appropriée des amortissements, conformément à l’article 39a de l’ordonnance fédérale du 5 décembre 2003 sur la protection civile (OPCi) 1).
-
-1)
-
-RS 520.11
+…*
 
 21
 
@@ -1057,9 +1053,10 @@ RS 520.11
 
 8.2 Contrôle final et contrôle périodique des abris (CPA)
 Art. 70
-Contrôle final des nouveaux abris et des abris modernisés
+Contrôle final des nouveaux abris et des abris rénovés *
 1
-La commune procède au contrôle final des abris privés nouveaux ou modernisés et ordonne l’élimination des défauts.
+La commune procède au contrôle final des abris privés nouveaux ou rénovés
+et ordonne l’élimination des défauts. *
 2
 
 Elle informe l’OSSM de l’exécution du contrôle.
@@ -1083,8 +1080,8 @@ des abris et des constructions protégées.
 Art. 72
 Contrôle périodique des abris (CPA)
 1
-Les communes procèdent au CPA selon les prescriptions de la Confédération
-et de l’OSSM; elles font part du résultat à l’OSSM.
+Les communes préparent le CPA, l'effectuent selon les prescriptions de la
+Confédération et de l'OSSM et font part du résultat à l'OSSM. *
 2
 
 L’OSSM coordonne la réalisation des contrôles périodiques dans le canton et
@@ -1097,14 +1094,15 @@ Seul le personnel de contrôle formé par l’OSSM est habilité à intervenir.
 Art. 73
 Principe
 1
-La commune affecte la population résidante permanente à des abris au minimum tous les cinq ans, dans le respect des prescriptions de la Confédération
-et de l’OSSM.
+Les communes mettent à jour continuellement les bases de la planification
+d'affectation et veillent à pouvoir mettre cette dernière à disposition de l'OSSM
+dans un délai de trois mois. *
 2
-
-L’affectation peut dépasser les frontières communales, dans la limite du territoire de l’organisation de protection civile.
 3
 
-Elle ne peut porter que sur des abris en parfait état.
+L’affectation est effectuée au sein des zones d'appréciation définies. *
+
+Elle ne peut porter que sur des abris de pleine valeur et aptes à être rénovés. *
 
 521.10
 
@@ -1120,12 +1118,11 @@ Art. 75
 Maisons et appartements de vacances
 1
 Les maisons de vacances et les bâtiments comprenant des appartements de
-vacances sont soumis à la même obligation de construction d’abris ou de versement de contributions de remplacement que les maisons d’habitation normales, conformément à l’article 46, alinéa 2 LPPCi.
+vacances sont soumis à la même obligation de construction d'abris ou de versement de contributions de remplacement que les maisons d'habitation normales, conformément à l'article 61, alinéa 2 LPPCi. *
 2
 
-L’abri d’une maison de vacances ou d’un bâtiment comprenant des appartements de vacances qui contient plus de cinq places peut être inscrit à l’inventaire des abris établi par la commune, sous déduction d’un minimum de deux
-places pour les propriétaires de chaque maison ou appartement de vacances,
-et utilisé pour l’affectation de la population résidante permanente.
+L'abri d'une maison de vacances ou d'un bâtiment comprenant des appartements de vacances qui contient plus de cinq places peut être inscrit à l'inventaire des places protégées établi par la commune, sous déduction d'un minimum de deux places pour les propriétaires de chaque maison ou appartement
+de vacances, et utilisé pour l'affectation de la population résidante permanente. *
 3
 
 La commune n’est pas tenue de réserver une place dans un abri pour les propriétaires de maisons de vacances ne disposant pas d’abri.
@@ -1147,52 +1144,53 @@ c
 Elle est encaissée par l’OSSM, qui la verse dans un fonds des contributions
 de remplacement.
 
+8.4.2 Administration du fonds des contributions de remplacement
+Art. 77 *
+
+…
+
 23
 
 521.10
 
-8.4.2 Administration du fonds des contributions de remplacement
-Art. 77
-Principe
-1
-Le fonds des contributions de remplacement se compose comme suit:
-a
-b
-
-les parts versées avant l’entrée en vigueur de la révision du 17 juin 2011
-de la LPPCi restent aux mains des communes jusqu’au 31 décembre
-2019;
-les parts versées après l’entrée en vigueur de la révision du 17 juin 2011
-de la LPPCi sont aux mains du canton et sont administrées par l’OSSM.
-
 Art. 78
-Administration par le canton de Berne
+Principe *
 1
-Le fonds des contributions de remplacement administré par le canton de
-Berne constitue un financement spécial au sens de l’article 14 de la loi du 26
-mars 2002 sur le pilotage des finances et des prestations (LFP) 1). Son administration incombe à l’OSSM.
+Le fonds des contributions de remplacement constitue un financement spécial
+au sens de l'article 14 de la loi du 26 mars 2002 sur le pilotage des finances et
+des prestations (LFP)1). Son administration incombe à l'OSSM. *
 2
 
-La budgétisation est effectuée dans le cadre du plan intégré mission- financement et du budget. La présentation des comptes respecte les principes énumérés à l’article 5 LFP. Le financement spécial est détaillé dans le rapport de gestion.
+La budgétisation est effectuée dans le cadre du plan intégré mission-financement et du budget. La présentation des comptes respecte les principes énumérés à l'article 5 LFP. Le financement spécial est détaillé dans le rapport de gestion. *
 3
 
 Les frais occasionnés au canton par l’administration du fonds des contributions de remplacement sont imputés à ce dernier. Le Conseil-exécutif arrête un
 montant forfaitaire par voie d’arrêté, conformément à l’article 14, alinéa 5 LFP.
 Art. 79
-Règlement du fonds
+Ordonnance de Direction *
 1
-La POM définit les détails du fonds des contributions de remplacement dans
-un règlement. Ce dernier contient des dispositions complémentaires portant
-notamment sur
+La DSE définit les détails du fonds des contributions de remplacement dans
+une ordonnance de Direction. Cette dernière contient des dispositions complémentaires portant notamment sur *
 a
 b
 c
 
-1)
-
 l’administration du fonds des contributions de remplacement,
 les prélèvements sur le fonds des contributions de remplacement,
 l’utilisation des contributions de remplacement.
+
+8.4.3 Prélèvements sur le fonds des contributions de remplacement
+Art. 80
+Approbation des prélèvements
+1
+Les prélèvements sur le fonds des contributions de remplacement en faveur
+des communes, des organisations de protection civile et des particuliers requièrent l’approbation préalable de l’OSSM par voie de décision et l’autorisation du service compétent en matière d’autorisation de dépenses. *
+2
+
+Les prélèvements sur le fonds des contributions de remplacement par l'OSSM
+requièrent l'autorisation de la DSE par voie de décision. *
+
+1)
 
 RSB 620.0
 
@@ -1200,76 +1198,65 @@ RSB 620.0
 
 24
 
-8.4.3 Prélèvements sur le fonds des contributions de remplacement
-Art. 80
-Approbation des prélèvements
-1
-Les prélèvements sur le fonds des contributions de remplacement en faveur
-des communes, des organisations de protection civile et des particuliers requièrent l’approbation préalable de l’OSSM par voie de décision et l’autorisation du service compétent en matière d’autorisation de dépenses.
-2
-
-Les prélèvements sur le fonds des contributions de remplacement par
-l’OSSM requièrent l’autorisation de la POM par voie de décision.
 Art. 81
 
 Compétences en matière d’autorisation
 de dépenses
 1
-Les compétences en matière d’autorisation de dépenses pour des prélèvements sur la part du fonds des contributions de remplacement administrée par
-le canton sont régies par les articles 81 LCPPCi et 152 de l’ordonnance du 3
-décembre 2003 sur le pilotage des finances et des prestations (OFP) 1). Les
-compétences du Conseil-exécutif sont déléguées à la POM. Cette dernière
-peut les déléguer à l’OSSM, en vertu de l’article 153 OFP.
+Les compétences en matière d'autorisation de dépenses pour des prélèvements sur le fonds des contributions de remplacement sont régies par les articles 81 LCPPCi et 152 de l'ordonnance du 3 décembre 2003 sur le pilotage
+des finances et des prestations (OFP) 1). Les compétences du Conseil-exécutif
+sont déléguées à la DSE. Cette dernière peut les déléguer à l'OSSM, en vertu
+de l'article 153 OFP. *
 2
 
-Les prélèvements sur la part du fonds des contributions de remplacement administrée par le canton ne sont autorisés que lorsque le solde est suffisant. Les
-avances sur le compte de fonctionnement sont exclues.
+Les prélèvements sur le fonds des contributions de remplacement ne sont autorisés que lorsque le solde est suffisant. Les avances sur le compte de fonctionnement sont exclues. *
 3
 
-Les compétences en matière d’autorisation de dépenses pour des prélèvements sur la part du fonds des contributions de remplacement appartenant aux
-communes sont régies par les dispositions des communes concernées.
+…*
+
 Art. 82
 
 Entités habilitées à déposer une demande et forme de la demande
 1
 Les demandes de prélèvement sur le fonds des contributions de remplacement peuvent être déposées par
-a
-b
-c
-d
+a*
 
-une commune,
-une organisation de protection civile,
-des particuliers,
-l’OSSM.
+une commune, en vue du financement et de la rénovation de ses abris
+publics et à d'autres fins visées à l'article 62, alinéa 3, lettres a, b et d
+LPPCi,
+b * une organisation de protection civile, à des fins visées à l'article 62, alinéa 3, lettres c et f LPPCi,
+c * des particuliers, en vue de la rénovation d'abris privés,
+d * des centres d'instruction, à des fins visées à l'article 62, alinéa 3, lettre f
+LPPCi,
+e * l'OSSM, à des fins visées à l'article 62, alinéa 3 LPPCi.
 2
 Les demandes sont déposées par écrit et dans le respect des prescriptions
 de l’OSSM; elles sont motivées et sont accompagnées
 a
-1)
-
-de devis ou de budgets, si elles portent sur des mesures de construction;
-RSB 621.1
-
-25
-
-521.10
-
 b
 c
 
+de devis ou de budgets, si elles portent sur des mesures de construction;
 d’offres d’achat, si elles portent sur des acquisitions;
 de décomptes, si elles portent sur des prestations.
 3
 Une fois les mesures de construction achevées, un décompte est adressé à
 l’OSSM.
-Art. 83
-Communes
-1
-Les communes sont habilitées à soumettre des demandes écrites de prélèvement sur le fonds des contributions de remplacement directement à l’OSSM.
-2
+4
 
-Elles peuvent autoriser par écrit une organisation de protection civile à déposer une demande en leur nom.
+Les prélèvements doivent être demandés à l'OSSM dans un délai d'un an à
+compter de la date de la facture ou, pour les projets de construction, de la date
+du décompte de crédit. *
+1)
+
+RSB 621.1
+
+25
+Art. 83 *
+
+521.10
+…
+
 Art. 84
 Organisation de protection civile
 1
@@ -1281,27 +1268,20 @@ alinéa 5 LCPPCi.
 Elles sont habilitées à soumettre par écrit, directement à l’OSSM, des demandes de prélèvement sur le fonds des contributions de remplacement jusqu’à concurrence du montant visé à l’alinéa 1.
 3
 
-Elles peuvent, moyennant l’accord écrit des communes qui leur sont rattachées, déposer des demandes de prélèvement supplémentaire sur le fonds
-des contributions de remplacement pour d’autres mesures de protection civile.
-Le montant total sur lequel portent de telles demandes doit être réparti entre
-les communes concernées, sur la base d’attestations claires.
+…*
+
 Art. 85
 Particuliers
 1
-Les particuliers peuvent déposer, par l’intermédiaire de la commune dans laquelle un abri privé se trouve, des demandes de prélèvement sur le fonds des
-contributions de remplacement pour la modernisation de l’abri, dans le respect
-des prescriptions de la Confédération et de l’OSSM. La commune émet une
-prise de position et la transmet à l’OSSM.
+Les particuliers peuvent déposer, par l’intermédiaire de la commune dans laquelle se trouve un abri privé, des demandes de prélèvement sur le fonds des
+contributions de remplacement pour la rénovation de l’abri, dans le respect des
+prescriptions de la Confédération et de l’OSSM. La commune émet une prise
+de position et la transmet à l’OSSM. *
 Art. 86
 OSSM
 1
-L’OSSM soumet les demandes de prélèvement sur le fonds des contributions
-de remplacement à la POM.
-
-521.10
-
-26
-
+L'OSSM soumet les demandes de prélèvement sur le fonds des contributions
+de remplacement à la DSE. *
 Art. 87
 Coûts imputables
 1
@@ -1320,52 +1300,58 @@ Principes
 1
 L’affectation des contributions de remplacement est régie par les prescriptions
 de la Confédération.
+
+521.10
+
+26
+
 2
 
-De telles contributions sont affectées en premier lieu à la création, l’équipement, l’exploitation, l’entretien et la modernisation d’abris publics.
+De telles contributions sont affectées en priorité à la création, l'équipement,
+l'exploitation, l'entretien et la rénovation d'abris publics, ainsi qu'à la rénovation
+d'abris privés, pour autant que les propriétaires se soient conformés à leur devoir de diligence. *
 3
 
-Elles le sont en second lieu à la modernisation d’abris privés, pour autant que
-les propriétaires de ces derniers se soient conformés à leur devoir de diligence.
+…*
+
 Art. 89
 Autres possibilités d’affectation
 1
-Les moyens restants du fonds peuvent être affectés à d’autres mesures de
-protection civile, conformément à l’article 22, alinéa 1, lettre c OPCi, pour autant
-a
+Les moyens restants du fonds peuvent être affectés à d'autres mesures de
+protection civile, conformément à l'article 62, alinéa 3, lettres a à f LPPCi, pour
+autant *
+a*
 
 qu’il n’y ait pas de déficit en places protégées et que les abris privés aient
-été modernisés, ou
-b
-que le fonds dispose d’un montant de 1800 francs par place protégée
+été rénovés, ou
+b * que le fonds dispose d’un montant de 1800 francs par place protégée
 pour la création des abris publics nécessaires et qu’une planification
-continue établie pour la modernisation des abris privés indique que le financement d’une modernisation par étapes est possible.
+continue établie pour la rénovation des abris privés indique que le financement d’une modernisation par étapes est possible.
 2
-La notion d’autres mesures de protection civile doit être interprétée de manière restrictive, en ce sens que seules des mesures en lien avec la protection
-civile sont admissibles. La POM dresse une liste des mesures admissibles
-dans une ordonnance de Direction.
+La DSE dresse une liste des mesures admissibles dans une ordonnance de
+Direction. *
 3
 
 Les contributions de remplacement ne peuvent pas servir à financer des
 coûts périodiques, tels que des loyers, des contributions communales à des
-associations, etc. Des exceptions sont admissibles pour l’exploitation et l’entretien d’abris.
-
-27
-
-521.10
-
+associations, etc. Des exceptions sont admissibles pour l'exploitation et l'entretien d'abris publics. *
 4
 
-Les mesures en lien avec les administrations cantonales, régionales et communales de la protection civile, telles que les salaires des personnes qu’elles
-emploient, ne peuvent pas être qualifiées d’autres mesures de protection civile.
+Les mesures en lien avec les administrations cantonales, régionales et communales de la protection civile, telles que les salaires des personnes qu'elles
+emploient, ne peuvent pas être financées par des contributions de remplacement. Des exceptions sont possibles dans le domaine de l'instruction. *
 
 9 Financements et assurances
 Art. 90
 Compétences financières
 1
-Les chefs et les cheffes de l’OCCant et des OCAA ainsi que le chef ou la
-cheffe de l’état-major de conduite de l’OCCant disposent de compétences financières à hauteur de 100 000 francs à l’échelon cantonal et de 25 000 francs
-à l’échelon de l’arrondissement administratif pour assumer des tâches de direction et de coordination impossibles à différer en cas de catastrophe, d’événement majeur ou de situation d’urgence.
+Le chef ou la cheffe de l'OCCant, les préfets ou les préfètes et le chef ou la
+cheffe de l'état-major de conduite de l'OCCant disposent de compétences financières à hauteur de 100'000 francs à l'échelon cantonal et de 25'000 francs
+à l'échelon de l'arrondissement administratif pour assumer des tâches de direction et de coordination impossibles à différer en cas de catastrophe, de situation d'urgence ou d'événement majeur. *
+
+27
+
+521.10
+
 Art. 91
 Frais d’instruction
 1
@@ -1374,8 +1360,8 @@ prennent à leur charge leurs frais de formation et d’exercices d’interventi
 dans la mesure où elles ne peuvent pas les reporter sur des tiers.
 2
 
-Les frais d’instruction de l’OCCant et des OCAA sont pris en charge par
-l’OSSM. Ce dernier émet des prescriptions à ce sujet.
+Les frais d'instruction de l'OCCant sont pris en charge par la DSE et ceux des
+OCAA, par la Direction de l'intérieur et de la justice (DIJ), sous réserve de l'article 29, alinéa 2. *
 Art. 92
 Frais d’intervention
 1
@@ -1386,25 +1372,16 @@ L’indemnisation de la protection civile en cas d’aide supralocale est régie
 les articles 29 à 31 OCPCi.
 3
 
-Les frais d’intervention de l’OCCant et des OCAA sont pris en charge par la
-POM.
+Les frais d'intervention de l'OCCant sont pris en charge par la DSE et ceux
+des OCAA, par la DIJ. *
 4
 
-La prise en charge des frais d’intervention des institutions publiques et privées du système de santé et des services de sauvetage sanitaire est régie par
-les prescriptions de la SAP.
+La prise en charge des frais d'intervention des institutions publiques et privées du système de santé et des services de sauvetage sanitaire est régie par
+les prescriptions de la DSSI. *
 5
 
 En cas d’épizootie, la prise en charge des frais est régie par la loi cantonale
 du 16 juin 1997 sur l’agriculture (LCAB)1).
-
-1)
-
-RSB 910.1
-
-521.10
-
-28
-
 Art. 93
 Frais d’infrastructure
 1
@@ -1421,6 +1398,14 @@ frais périodiques sont à la charge des préfectures.
 
 Les préfets et les préfètes peuvent demander à l’OSSM de prendre en charge
 d’autres frais d’infrastructure dans le cadre de l’établissement ordinaire du budget.
+1)
+
+RSB 910.1
+
+521.10
+
+28
+
 Art. 94
 Indemnités et frais
 1
@@ -1452,22 +1437,15 @@ Les personnes qui touchent des indemnités journalières bénéficient des prest
 2
 
 Les agents et agentes de l’administration cantonale sont soumis aux dispositions de la législation sur le personnel.
-1)
-
-RS 832.20
-
-29
 3
-
-521.10
 
 Les communes se chargent d’assurer leur personnel et leurs délégués.
 
 Art. 97
 Service sanitaire coordonné
 1
-La SAP peut contribuer aux frais d’acquisition et d’entretien de matériel et
-d’infrastructures de protection sanitaire.
+La DSSI peut contribuer aux frais d'acquisition et d'entretien de matériel et
+d'infrastructures de protection sanitaire. *
 Art. 98 *
 
 …
@@ -1477,12 +1455,20 @@ Art. 99
 1
 L’OSSM peut édicter des instructions dans son domaine de compétences.
 
+1)
+
+RS 832.20
+
+29
+
+521.10
+
 11 Dispositions finales
 Art. 100
 Modification d’un acte législatif
 1
 L’ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la police et des affaires militaires (ordonnance d’organisation POM, OO
-POM)1) est modifiée comme suit:
+POM)2) est modifiée comme suit:
 Art. 101
 Abrogation d’un acte législatif
 1
@@ -1495,7 +1481,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2015.
 
 Berne, le 22 octobre 2014
 
-1)
+2)
 
 RSB 152.221.141
 
@@ -1511,10 +1497,88 @@ Tableau des modifications par date de décision
 Décision
 22.10.2014
 12.09.2018
+25.11.2020
 
 Entrée en vigueur
 01.01.2015
 01.01.2019
+01.01.2021
+
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -1524,38 +1588,1457 @@ Référence ROB
 
 Texte législatif
 Art. 98
+Titre de l'acte législatif
+Art. 1 al. 1, e
+Art. 1 al. 4, c
+Art. 6 al. 1
+Art. 6 al. 2, b
+Art. 6 al. 3
+Art. 6 al. 5
+Art. 7 al. 1
+Art. 7 al. 1a
+Art. 7 al. 1b
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7 al. 4
+Art. 7 al. 5
+Art. 7 al. 6
+Art. 7 al. 7
+Art. 10 al. 1
+Art. 10 al. 1, a
+Art. 10 al. 1, b
+Art. 10 al. 1, c
+Art. 10 al. 1, d
+Art. 10 al. 1, e
+Art. 10 al. 1, f
+Art. 10 al. 1, g
+Art. 10 al. 1, h
+Art. 11 al. 1
+Art. 14 al. 3
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 16 al. 2
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 3, c
+Art. 18
+Art. 19
+Art. 20
+Art. 20 al. 1
+Art. 21 al. 2
 
 première version
 abrogé
+modifié
 
 14-97
 18-065
+20-129
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
 
 31
+Décision
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 
 521.10
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 21 al. 3
+Art. 22
+Art. 22 al. 1
+Art. 23
+Art. 25 al. 1, c
+Art. 25 al. 1, d
+Art. 25 al. 2
+Art. 25 al. 3
+Art. 26 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 33 al. 2, a
+Art. 34 al. 1
+Art. 41 al. 2
+Art. 41 al. 3
+Art. 42 al. 3
+Art. 44
+Art. 44 al. 1
+Art. 44 al. 4
+Art. 45 al. 2
+Art. 49 al. 2
+Art. 53 al. 2
+Art. 56 al. 1
+Art. 56 al. 1, a
+Art. 56 al. 1, b
+Art. 56 al. 1, e
+Art. 56 al. 1, f
+Art. 57
+Art. 57 al. 1
+Art. 57 al. 2
+Art. 57a
+Art. 58
+Art. 58 al. 1
+Art. 58 al. 1, a
+Art. 58 al. 1, b
+Art. 58 al. 1, c
+Art. 59 al. 1
+Art. 60
+Art. 61
+
+abrogé
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+
+521.10
+Décision
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+
+32
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 61 al. 1
+Art. 61 al. 2
+Art. 62
+Art. 62 al. 1
+Art. 62 al. 2
+Art. 63
+Art. 63 al. 1
+Art. 63 al. 2
+Art. 64
+Art. 64 al. 1
+Art. 64 al. 2
+Art. 65a
+Art. 66 al. 1
+Art. 66 al. 2
+Art. 69 al. 3
+Art. 70
+Art. 70 al. 1
+Art. 72 al. 1
+Art. 73 al. 1
+Art. 73 al. 2
+Art. 73 al. 3
+Art. 75 al. 1
+Art. 75 al. 2
+Art. 77
+Art. 78
+Art. 78 al. 1
+Art. 78 al. 2
+Art. 79
+Art. 79 al. 1
+Art. 80 al. 1
+Art. 80 al. 2
+Art. 81 al. 1
+Art. 81 al. 2
+Art. 81 al. 3
+Art. 82 al. 1, a
+Art. 82 al. 1, b
+Art. 82 al. 1, c
+Art. 82 al. 1, d
+Art. 82 al. 1, e
+Art. 82 al. 4
+Art. 83
+Art. 84 al. 3
+Art. 85 al. 1
+Art. 86 al. 1
+
+modifié
+abrogé
+titre modifié
+modifié
+abrogé
+titre modifié
+modifié
+abrogé
+titre modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+abrogé
+modifié
+modifié
+
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+
+33
+Décision
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+
+521.10
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 88 al. 2
+Art. 88 al. 3
+Art. 89 al. 1
+Art. 89 al. 1, a
+Art. 89 al. 1, b
+Art. 89 al. 2
+Art. 89 al. 3
+Art. 89 al. 4
+Art. 90 al. 1
+Art. 91 al. 2
+Art. 92 al. 3
+Art. 92 al. 4
+Art. 97 al. 1
+
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+
+521.10
+
+34
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
-Texte législatif
-Art. 98
+Modification
+
+Référence ROB
 
 22.10.2014
-12.09.2018
+25.11.2020
 
 Entrée en vigueur
 01.01.2015
+01.01.2021
+
+Texte législatif
+Titre de l'acte législatif
+Art. 1 al. 1, e
+Art. 1 al. 4, c
+Art. 6 al. 1
+Art. 6 al. 2, b
+Art. 6 al. 3
+Art. 6 al. 5
+Art. 7 al. 1
+Art. 7 al. 1a
+Art. 7 al. 1b
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7 al. 4
+Art. 7 al. 5
+Art. 7 al. 6
+Art. 7 al. 7
+Art. 10 al. 1
+Art. 10 al. 1, a
+Art. 10 al. 1, b
+Art. 10 al. 1, c
+Art. 10 al. 1, d
+Art. 10 al. 1, e
+Art. 10 al. 1, f
+Art. 10 al. 1, g
+Art. 10 al. 1, h
+Art. 11 al. 1
+Art. 14 al. 3
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 16 al. 2
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 3, c
+Art. 18
+Art. 19
+Art. 20
+Art. 20 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
+
+première version
+modifié
+
+14-97
+20-129
+
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+abrogé
+
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+
+35
+
+521.10
+
+Elément
+
+Décision
+
+Art. 22
+Art. 22 al. 1
+Art. 23
+Art. 25 al. 1, c
+Art. 25 al. 1, d
+Art. 25 al. 2
+Art. 25 al. 3
+Art. 26 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 33 al. 2, a
+Art. 34 al. 1
+Art. 41 al. 2
+Art. 41 al. 3
+Art. 42 al. 3
+Art. 44
+Art. 44 al. 1
+Art. 44 al. 4
+Art. 45 al. 2
+Art. 49 al. 2
+Art. 53 al. 2
+Art. 56 al. 1
+Art. 56 al. 1, a
+Art. 56 al. 1, b
+Art. 56 al. 1, e
+Art. 56 al. 1, f
+Art. 57
+Art. 57 al. 1
+Art. 57 al. 2
+Art. 57a
+Art. 58
+Art. 58 al. 1
+Art. 58 al. 1, a
+Art. 58 al. 1, b
+Art. 58 al. 1, c
+Art. 59 al. 1
+Art. 60
+Art. 61
+Art. 61 al. 1
+
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Modification
+
+Référence ROB
+
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+
+521.10
+
+36
+
+Elément
+
+Décision
+
+Art. 61 al. 2
+Art. 62
+Art. 62 al. 1
+Art. 62 al. 2
+Art. 63
+Art. 63 al. 1
+Art. 63 al. 2
+Art. 64
+Art. 64 al. 1
+Art. 64 al. 2
+Art. 65a
+Art. 66 al. 1
+Art. 66 al. 2
+Art. 69 al. 3
+Art. 70
+Art. 70 al. 1
+Art. 72 al. 1
+Art. 73 al. 1
+Art. 73 al. 2
+Art. 73 al. 3
+Art. 75 al. 1
+Art. 75 al. 2
+Art. 77
+Art. 78
+Art. 78 al. 1
+Art. 78 al. 2
+Art. 79
+Art. 79 al. 1
+Art. 80 al. 1
+Art. 80 al. 2
+Art. 81 al. 1
+Art. 81 al. 2
+Art. 81 al. 3
+Art. 82 al. 1, a
+Art. 82 al. 1, b
+Art. 82 al. 1, c
+Art. 82 al. 1, d
+Art. 82 al. 1, e
+Art. 82 al. 4
+Art. 83
+Art. 84 al. 3
+Art. 85 al. 1
+Art. 86 al. 1
+Art. 88 al. 2
+
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Modification
+
+Référence ROB
+
+abrogé
+titre modifié
+modifié
+abrogé
+titre modifié
+modifié
+abrogé
+titre modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+abrogé
+modifié
+modifié
+modifié
+
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+
+37
+
+521.10
+
+Elément
+
+Décision
+
+Art. 88 al. 3
+Art. 89 al. 1
+Art. 89 al. 1, a
+Art. 89 al. 1, b
+Art. 89 al. 2
+Art. 89 al. 3
+Art. 89 al. 4
+Art. 90 al. 1
+Art. 91 al. 2
+Art. 92 al. 3
+Art. 92 al. 4
+Art. 97 al. 1
+Art. 98
+
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+12.09.2018
+
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2019
 
 Modification
 
 Référence ROB
 
-première version
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 
-14-97
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
+20-129
 18-065
