@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/186024/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/240267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Personalgesetz
 
 Personalgesetz
-Vom 17. November 1999 (Stand 1. Januar 2017)
+Vom 17. November 1999 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -32,7 +32,7 @@ kantonale Recht spezielle Bestimmungen vorsehen.
 3
 Der Regierungsrat kann § 16 Abs. 2 und die §§ 40–43 dieses Gesetzes für selbstständige öffentlichrechtliche Anstalten des Kantons Basel-Stadt für anwendbar erklären, sofern diese ihr Personal gemäss
 diesem Gesetz angestellt haben und über keine Regelung zum Rechtsschutz der Mitarbeiterinnen und
-Mitarbeiter verfügen. 1)
+Mitarbeiter verfügen. *
 1
 
 § 2
@@ -55,7 +55,7 @@ Berufsgruppen oder für besondere Kategorien von Mitarbeiterinnen und Mitarbeite
 Durchgangspositionen, Praktika und Volontariate zwecks beruflicher Aus-, Weiter- und Fortbildung
 sowie für Berufslehrgänge und Berufslehren, im Rahmen dieses Gesetzes spezielle Ausführungsbestimmungen vorsehen.
 2
-Der Gerichtsrat kann für das Personal der Gerichte eigene Ausführungsbestimmungen erlassen. 2)
+Der Gerichtsrat kann für das Personal der Gerichte eigene Ausführungsbestimmungen erlassen. *
 1
 
 § 4
@@ -74,14 +74,11 @@ Der Regierungsrat definiert die Grundsätze der Personalpolitik und schafft die 
 2
 Die Personalpolitik soll namentlich:
 a)
-das Gewinnen und Erhalten der zur Erfüllung der Aufgaben des Kantons geeigneten Mitar beiterinnen und Mitarbeiter ermöglichen;
+das Gewinnen und Erhalten der zur Erfüllung der Aufgaben des Kantons geeigneten Mitarbeiterinnen und Mitarbeiter ermöglichen;
+b)
+eine effiziente und bürgernahe Erfüllung der Staatsaufgaben im Rahmen der gesetzlichen
+Bestimmungen und der Leistungsaufträge fördern;
 1
-
-1)
-2)
-
-§ 1 Abs. 3 beigefügt durch GRB vom 17. 1. 2007 (wirksam seit 4. 3. 2007; Geschäftsnr. 06.1796).
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
 
 1
 
@@ -89,36 +86,28 @@ Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
 
 Personalgesetz
 
-b)
-
-g)
-
-eine effiziente und bürgernahe Erfüllung der Staatsaufgaben im Rahmen der gesetzlichen Bestimmungen und der Leistungsaufträge fördern;
-das Entwickeln und Realisieren von zeitgemässen Organisationsstrukturen, teamorientierten
-Führungsmodellen und flexiblen Arbeitszeitregelungen, insbesondere die Schaffung von
-Teilzeitstellen in allen Bereichen und auf allen hierarchischen Stufen, fördern;
-den Bedürfnissen der Mitarbeiterinnen und Mitarbeiter Rechnung tragen und deren Aus- und
-Weiterbildung sowie berufliche Entwicklung unterstützen;
-die Chancengleichheit für Frauen und Männer gewährleisten;
-eine gut funktionierende Sozialpartnerschaft anstreben und damit ein Klima der Offenheit,
-des Vertrauens und der Fairness schaffen;
-die Eingliederung von Erwerbslosen und Menschen mit einer Behinderung unterstützen.
-
-§ 6
-
-Mitsprache der Mitarbeiterinnen und Mitarbeiter / Mitwirkung der Personalverbände
-
-c) 3)
+c) *
 
 d)
-e)
+e) *
 f)
+g) *
+§ 6
+
+das Entwickeln und Realisieren von zeitgemässen Organisationsstrukturen, teamorientierten Führungsmodellen und flexiblen Arbeitszeitregelungen, insbesondere die Schaffung
+von Teilzeitstellen in allen Bereichen und auf allen hierarchischen Stufen, fördern;
+den Bedürfnissen der Mitarbeiterinnen und Mitarbeiter Rechnung tragen und deren Ausund Weiterbildung sowie berufliche Entwicklung unterstützen;
+die Chancengleichheit gewährleisten, dies insbesondere für Frauen und Männer sowie
+Menschen mit Behinderungen;
+eine gut funktionierende Sozialpartnerschaft anstreben und damit ein Klima der Offenheit, des Vertrauens und der Fairness schaffen;
+die Eingliederung von Erwerbslosen unterstützen.
+Mitsprache der Mitarbeiterinnen und Mitarbeiter / Mitwirkung der Personalverbände
 
 Die Mitarbeiterinnen und Mitarbeiter haben ein Mitspracherecht in allen sie betreffenden Fragen. Sie
 nehmen dieses Recht persönlich, durch Personalverbände oder durch Personalausschüsse wahr.
 2
 Die Paritätische Kommission für Personalangelegenheiten begutachtet auf Antrag des Regierungsrates, eines Departements, des Gerichtsrats oder der Arbeitsgemeinschaft der baselstädtischen Staatspersonalverbände Vorschläge auf Änderung oder Ergänzung personalrechtlicher Erlasse sowie Fragen des
-Personalwesens. Die Einzelheiten werden in einer Verordnung geregelt. 4)
+Personalwesens. Die Einzelheiten werden in einer Verordnung geregelt. *
 3
 Die Mitarbeiterinnen und Mitarbeiter haben das Recht, Personalausschüsse einzusetzen. Zusammensetzung, Wahlberechtigung, Wählbarkeit sowie Einzelheiten des Wahlverfahrens werden auf dem Verordnungsweg geregelt.
 1
@@ -155,18 +144,12 @@ unbestimmte oder befristete Zeit oder durch die Wahl auf eine feste Amtsdauer, s
 
 Anstellungsbehörde
 
-Der Regierungsrat ist Anstellungsbehörde für alle einer Departementsvorsteherin oder einem Depar tementsvorsteher direkt unterstellten Mitarbeiterinnen und Mitarbeiter sowie für spezielle, in einer
+Der Regierungsrat ist Anstellungsbehörde für alle einer Departementsvorsteherin oder einem Departementsvorsteher direkt unterstellten Mitarbeiterinnen und Mitarbeiter sowie für spezielle, in einer
 Verordnung zu bezeichnende Funktionen.
 2
 Anstellungsbehörde für die übrigen Mitarbeiterinnen und Mitarbeiter ist die Departementsvorsteherin
 oder der Departementsvorsteher. Diese können mit Genehmigung des Regierungsrates eine nachgeordnete Behörde als Anstellungsbehörde bezeichnen.
 1
-
-3)
-4)
-
-§ 5 Abs. 2 lit. c in der Fassung des GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Geschäftsnr. 09.1796).
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
 
 2
 
@@ -209,7 +192,7 @@ Ferien und Urlaub
 Die Mitarbeiterinnen und Mitarbeiter haben jährlich mindestens 4 Wochen Ferien. Vom Kalenderjahr
 an, in dem das 50. bzw. 60. Altersjahr vollendet wird, beträgt der Anspruch mindestens fünf bzw.
 sechs Wochen. Der Regierungsrat kann für bestimmte Berufsgruppen weitergehende Ferienansprüche
-festsetzen. 5)
+festsetzen. *
 2
 In Ausnahmefällen können zusätzliche Ferien bewilligt werden. Ausserdem kann in besonderen Fällen bezahlter oder unbezahlter Urlaub gewährt werden. Der Regierungsrat regelt die Voraussetzungen
 und legt die Zuständigkeiten fest.
@@ -238,10 +221,6 @@ Der Regierungsrat entscheidet über die Art und den Umfang des Rechtsschutzes.
 Im Übrigen gelten die Bestimmungen des Haftungsgesetzes.
 1
 
-5)
-
-§ 13 Abs. 1 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 1. 1. 2009; publiziert am 17. 1. 2009; Geschäftsnr. 08.0948).
-
 3
 
 162.100
@@ -249,8 +228,11 @@ Im Übrigen gelten die Bestimmungen des Haftungsgesetzes.
 Personalgesetz
 
 § 16
+
+Beschwerden betreffend das Arbeitsverhältnis
+
 Die Mitarbeiterinnen und Mitarbeiter können bei der vorgesetzten Behörde schriftlich Beschwerde
-über ihr Arbeitsverhältnis führen. Die Mitarbeiterinnen und Mitarbeiter der Gerichte richten ihre Beschwerde an die jeweilige Präsidienkonferenz. 6)
+über ihr Arbeitsverhältnis führen. Die Mitarbeiterinnen und Mitarbeiter der Gerichte richten ihre Beschwerde an die jeweilige Präsidienkonferenz. *
 2
 In Fällen sexueller Belästigung am Arbeitsplatz können die von einer Belästigung betroffenen Personen bei der Personalrekurskommission schriftlich Beschwerde führen und geeignete Massnahmen beantragen. Die Personalrekurskommission erstattet der vorgesetzten Behörde gemäss Abs. 1 Bericht
 und empfiehlt allfällige Massnahmen. Das Beschwerderecht verjährt innert eines Jahres seit Vorfall;
@@ -259,13 +241,13 @@ Verjährung massgebend.
 3
 Die Entscheide über Beschwerden gemäss den Abs. 1 und 2 können von der Beschwerdeführerin und
 vom Beschwerdeführer sowie von der Person, gegen die sich die Beschwerde richtet, jeweils bei der
-nächsthöheren Behörde mit Rekurs angefochten werden. 7)
+nächsthöheren Behörde mit Rekurs angefochten werden. *
 4
 Für Beschwerden, die Diskriminierungsstreitigkeiten im Sinne des Bundesgesetzes über die Gleichstellung von Frau und Mann betreffen, sind die Bestimmungen des kantonalen Einführungsgesetzes
 zum Bundesgesetz über die Gleichstellung von Frau und Mann anwendbar.
 1
 
-§ 16a 8)
+§ 16a *
 
 Verjährung
 
@@ -283,7 +265,8 @@ Wenn die Tätigkeit es erfordert, kann die Mitarbeiterin oder der Mitarbeiter f�
 Arbeitsverhältnisses verpflichtet werden,
 a)
 den Wohnsitz im Kanton oder in einem bestimmten Gebiet zu nehmen oder;
-b) eine Dienstwohnung zu beziehen.
+b)
+eine Dienstwohnung zu beziehen.
 1
 
 § 18
@@ -302,34 +285,14 @@ Pflicht zur Verschwiegenheit
 
 Die Mitarbeiterinnen und Mitarbeiter sind zur Verschwiegenheit über Angelegenheiten verpflichtet,
 soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse besteht oder wenn
-eine besondere Vorschrift dies vorsieht. 9)
+eine besondere Vorschrift dies vorsieht. *
 2
 Diese Verpflichtung bleibt auch nach Beendigung des Arbeitsverhältnisses bestehen.
 3
-… 10)
+…*
 1
 
-6)
-7)
-8)
-9)
-10)
-
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-§ 16 Abs. 3 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-Eingefügt am 19. Oktober 2016, wirksam seit 1. Januar 2017 (KB 22.10.2016)
-§ 19 Abs. 1 in der Fassung von § 52 Ziff. 4 des Informations- und Datenschutzgesetzes (IDG) vom 9. 6. 2010 (wirksam seit 1. 1. 2012;
-Geschäftsnr. 08.0637).
-§ 19 Abs. 3 aufgehoben durch § 52 Ziff. 4 des Informations- und Datenschutzgesetzes (IDG) vom 9. 6. 2010 (wirksam seit 1. 1. 2012;
-Geschäftsnr. 08.0637).
-
-4
-
-162.100
-
-Personalgesetz
-
-§ 19a 11)
+§ 19a *
 
 Meldung von Missständen
 
@@ -339,9 +302,16 @@ Meldungen, die in gutem Glauben erfolgen.
 Der Regierungsrat regelt die Einzelheiten.
 3
 Zulässige Meldungen verstossen nicht gegen die Verschwiegenheitspflicht gemäss § 19 Personalgesetz und stellen keine Amtsgeheimnisverletzung im Sinne von Art. 320 Strafgesetzbuch dar.
-4
-Mitarbeitende dürfen aufgrund von zulässigen Meldungen im Anstellungsverhältnis nicht benachteiligt werden.
 1
+
+4
+
+162.100
+
+Personalgesetz
+
+Mitarbeitende dürfen aufgrund von zulässigen Meldungen im Anstellungsverhältnis nicht benachteiligt werden.
+4
 
 § 20
 
@@ -353,7 +323,8 @@ sind.
 Sie bedürfen der Bewilligung durch die Anstellungsbehörde, wenn
 a)
 die Aufgabenerfüllung dadurch beeinträchtigt werden könnte
-b) die Möglichkeit einer Interessenkollision besteht
+b)
+die Möglichkeit einer Interessenkollision besteht
 c)
 Arbeitszeit in Anspruch genommen wird.
 1
@@ -402,16 +373,6 @@ am selben oder an einem anderen Arbeitsplatz verfügen. Bei Änderung des Aufgab
 Lohn entsprechend dem Schwierigkeitsgrad der neuen Aufgaben ausgerichtet.
 1
 
-11)
-
-§ 19a eingefügt durch GRB vom 10. 4. 2013 (wirksam seit 1. 10. 2013; Geschäftsnr. 12.2005).
-
-5
-
-162.100
-
-Personalgesetz
-
 § 25
 
 Vorsorgliche Massnahmen
@@ -424,6 +385,12 @@ verfügen.
 Für die Anordnung unaufschiebbarer vorsorglicher Massnahmen sind alle Vorgesetzten zuständig.
 Die Anordnung ist unverzüglich der Anstellungsbehörde zur Genehmigung zu unterbreiten.
 1
+
+5
+
+162.100
+
+Personalgesetz
 
 § 26
 
@@ -441,7 +408,7 @@ ein.
 1
 
 V. Die Beendigung des Arbeitsverhältnisses
-§ 27 12)
+§ 27 *
 1
 
 Beendigungsarten
@@ -449,16 +416,21 @@ Beendigungsarten
 Das Arbeitsverhältnis endet durch:
 a)
 ordentliche Kündigung
-b) Ablauf einer befristeten Anstellung
+b)
+Ablauf einer befristeten Anstellung
 c)
 fristlose Auflösung
-d) Auflösung im gegenseitigen Einvernehmen
+d)
+Auflösung im gegenseitigen Einvernehmen
 e)
 Invalidität oder länger dauernde Arbeitsverhinderung
 f)
 Erreichen der Altersgrenze und Versetzung in den Ruhestand
-g) Tod
-h) Ablauf der Amtsdauer oder vorzeitige Auflösung des Arbeitsverhältnisses während der Amtsperiode
+g)
+Tod
+h)
+Ablauf der Amtsdauer oder vorzeitige Auflösung des Arbeitsverhältnisses während der
+Amtsperiode
 
 § 28
 
@@ -478,19 +450,9 @@ Die Kündigung kann jeweils auf Ende eines Monates erfolgen, sofern kein besonde
 Kündigungsform und Zuständigkeit
 
 Die Kündigung durch die Mitarbeiterin oder den Mitarbeiter hat schriftlich zu erfolgen.
-Die Kündigung durch den Arbeitgeber erfolgt in Form einer begründeten Verfügung mit Rechtsmittelbelehrung. Zuständig ist die Anstellungsbehörde.
+Die Kündigung durch den Arbeitgeber erfolgt in Form einer begründeten Verfügung mit Rechtsmit telbelehrung. Zuständig ist die Anstellungsbehörde.
 1
 2
-
-12)
-
-§ 27 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
-
-6
-
-162.100
-
-Personalgesetz
 
 § 30
 
@@ -503,15 +465,26 @@ Die Anstellungsbehörde kann nach Ablauf der Probezeit das Arbeitsverhältnis k�
 a)
 wenn die Mitarbeiterin oder der Mitarbeiter ganz oder teilweise an der Aufgabenerfüllung
 verhindert ist;
-b) wenn die Arbeitsstelle aufgehoben wird und die Zuweisung eines anderen, der Ausbildung
-und den Fähigkeiten entsprechenden Aufgabengebietes nicht möglich ist bzw. wenn die Mitarbeiterin oder der Mitarbeiter die Annahme des neuen Aufgabengebiets verweigert.
+b)
+wenn die Arbeitsstelle aufgehoben wird und die Zuweisung eines anderen, der Ausbildung und den Fähigkeiten entsprechenden Aufgabengebietes nicht möglich ist bzw. wenn
+die Mitarbeiterin oder der Mitarbeiter die Annahme des neuen Aufgabengebiets verweigert.
 c)
 wenn die Mitarbeiterin oder der Mitarbeiter ungenügende Leistungen erbringt;
-d) wenn die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Pflichten wiederholt missachtet oder eine schwere Pflichtverletzung begangen hat;
-e)
-wenn die Mitarbeiterin oder der Mitarbeiter eine strafbare Handlung begangen hat, die nach
-Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist.
 1
+
+6
+
+162.100
+
+Personalgesetz
+
+d)
+e)
+
+wenn die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Pflichten
+wiederholt missachtet oder eine schwere Pflichtverletzung begangen hat;
+wenn die Mitarbeiterin oder der Mitarbeiter eine strafbare Handlung begangen hat, die
+nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist.
 
 Eine Kündigung durch die Anstellungsbehörde gemäss Abs. 2 lit. c und bei wiederholter Pflichtverletzung gemäss Abs. 2 lit. d kann nur ausgesprochen werden, wenn der Mitarbeiterin oder dem Mitar beiter eine angemessene Bewährungsfrist eingeräumt worden ist.
 4
@@ -545,30 +518,13 @@ Das Arbeitsverhältnis kann in gegenseitigem Einvernehmen jederzeit aufgelöst w
 § 34
 
 Beendigung des Arbeitsverhältnisses infolge Invalidität oder länger dauernder
-Arbeitsverhinderung 13)
+Arbeitsverhinderung *
 
 Mit Beginn von Rentenzahlungen der Eidg. IV, spätestens jedoch nach 16-monatiger ganzer oder
-teilweiser Arbeitsverhinderung wegen Krankheit oder Unfall endet das Arbeitsverhältnis im entsprechenden Umfang ohne Kündigung 14). 15)
+teilweiser Arbeitsverhinderung wegen Krankheit oder Unfall endet das Arbeitsverhältnis im entsprechenden Umfang ohne Kündigung 1). *
 2
-Bei der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis den neuen Umständen anzupassen. Ist dies nicht möglich, so ist eine Umschulung im Sinne des IV-Gesetzes anzustreben. Wird
-eine zumutbare Umschulung abgelehnt, so kann das Arbeitsverhältnis auch gänzlich aufgehoben werden.
+Bei der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis den neuen Umständen anzupassen. Ist dies nicht möglich, so ist eine Umschulung im Sinne des IV-Gesetzes anzustreben. Wird eine zumutbare Umschulung abgelehnt, so kann das Arbeitsverhältnis auch gänzlich aufgehoben werden.
 1
-
-13)
-14)
-
-15)
-
-§ 34: Titel in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes vom 28 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
-§ 34 Abs. 1: Mit Urteil vom 7. August 2017 hat das Bundesgericht festgestellt, dass die automatische Beendigung des Arbeitsverhältnisses ohne
-Kündigung ausschliesslich dann eintritt, wenn ein Anspruch auf Rentenzahlungen der Invalidenversicherung besteht. Damit entfällt die automa tische Beendigung des Arbeitsverhältnisses nach blossem Ablauf von 16 Monaten (Urteil 8C_46/2017).
-§ 34 Abs. 1 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
-
-7
-
-162.100
-
-Personalgesetz
 
 § 35
 
@@ -584,7 +540,19 @@ In personal-, arbeitsmarkt- und finanzpolitisch ausserordentlichen Situationen k
 Mitarbeiterinnen und Mitarbeiter, welche das 58. Altersjahr vollendet haben, vorzeitig pensionieren.
 Das Altersguthaben der Mitarbeiterin bzw. des Mitarbeiters ist so zu erhöhen, dass dieselbe Rente re sultiert, wie sie im Alter 65 unter Einrechnung eines Zinses von 1% versichert ist. Der Arbeitgeber
 vergütet der Pensionskasse die hierzu notwendige Einmaleinlage.
-4
+1
+
+1)
+
+§ 34 Abs. 1: Mit Urteil vom 7. August 2017 hat das Bundesgericht festgestellt, dass die automatische Beendigung des Arbeitsverhältnisses ohne
+Kündigung ausschliesslich dann eintritt, wenn ein Anspruch auf Rentenzahlungen der Invalidenversicherung besteht. Damit entfällt die automa tische Beendigung des Arbeitsverhältnisses nach blossem Ablauf von 16 Monaten (Urteil 8C_46/2017).
+
+7
+
+162.100
+
+Personalgesetz
+
 Erfolgt die vorzeitige Pensionierung im gegenseitigen Einvernehmen, so kann der Arbeitgeber
 zwecks Erhöhung der Rentenansprüche gegenüber der Pensionskasse eine Einmaleinlage zugunsten
 der versicherten Person leisten. Die Zuständigkeit liegt beim Regierungsrat.
@@ -594,22 +562,24 @@ beträgt 17% des durchschnittlich versicherten Schichtlohns, multipliziert mit d
 vor dem 1. Januar 2008 zurückgelegten Beitragsjahren. Die Beitragsjahre zählen frühestens ab Alter
 25. Der durchschnittliche Schichtlohn bestimmt sich als Summe der seit 1. Januar 2008 von Arbeitgeber auf den Schichtzulagen geleisteten Sparbeiträge, dividiert durch 17% und die Anzahl Jahre seit 1.
 Januar 2008. Allfällige Besitzstandsleistungen werden bis fünf Jahre nach Wirksamwerden des neuen
-Pensionskassengesetzes voll in Abzug gebracht, für weitere fünf Jahre mit linear sinkendem Anteil. 16)
-1
+Pensionskassengesetzes voll in Abzug gebracht, für weitere fünf Jahre mit linear sinkendem Anteil. *
+4
 
 § 36
 1
 
 Die Anstellungsbehörde setzt eine Abfindung fest:
 a)
-im Falle einer Kündigung wegen Verhinderung an der Aufgabenerfüllung gemäss § 30 Abs. 2
-lit. a);
-b) wenn die Zuweisung eines anderen Aufgabenbereichs gemäss § 30 Abs. 2 lit. b) nicht möglich ist.
+im Falle einer Kündigung wegen Verhinderung an der Aufgabenerfüllung gemäss § 30
+Abs. 2 lit. a);
+b)
+wenn die Zuweisung eines anderen Aufgabenbereichs gemäss § 30 Abs. 2 lit. b) nicht
+möglich ist.
 
 Eine Abfindung kann vereinbart werden, wenn das Arbeitsverhältnis im gegenseitigen Einvernehmen
 aufgelöst wird.
 3
-Die Abfindung beträgt maximal einen Jahreslohn. In Ausnahmefällen kann diese Abfindung mit Genehmigung des Regierungsrates auf maximal zwei Jahreslöhne erhöht werden. In der Summe der Ab findung enthalten sind auch allfällige Massnahmen zur Unterstützung einer beruflichen Neuorientierung.
+Die Abfindung beträgt maximal einen Jahreslohn. In Ausnahmefällen kann diese Abfindung mit Genehmigung des Regierungsrates auf maximal zwei Jahreslöhne erhöht werden. In der Summe der Abfindung enthalten sind auch allfällige Massnahmen zur Unterstützung einer beruflichen Neuorientierung.
 2
 
 § 37
@@ -631,16 +601,6 @@ Erfolgt die Kündigung während der Probezeit, so endet das Arbeitsverhältnis a
 Ist die Kündigung missbräuchlich erfolgt, so kann eine Entschädigung von maximal drei Monatslöhnen zugesprochen werden.
 1
 
-16)
-
-Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-
-8
-
-162.100
-
-Personalgesetz
-
 § 39
 
 Fristlose Auflösung des Arbeitsverhältnisses und ordentliche Kündigung
@@ -651,8 +611,14 @@ einer ordentlichen Kündigung auf den Auflösungs-bzw. den Kündigungstermin.
 Erweist sich eine Auflösung des Arbeitsverhältnisses durch den Arbeitgeber als unbegründet, so bietet der Arbeitgeber der betroffenen Person die bisherige Stelle oder ein neues, der Ausbildung und den
 Fähigkeiten entsprechendes Aufgabengebiet am bisherigen oder an einem anderen Arbeitsort an.
 3
-Im Einverständnis mit der gekündigten Person kann der Regierungsrat anstelle der Weiterbeschäftigung eine Entschädigung von maximal zwei Jahresgehältern ausrichten.
+Im Einverständnis mit der gekündigten Person kann der Regierungsrat anstelle der Weiterbeschäfti gung eine Entschädigung von maximal zwei Jahresgehältern ausrichten.
 1
+
+8
+
+162.100
+
+Personalgesetz
 
 VII. Rechtsmittel, Instanzen und Verfahren
 § 40
@@ -662,19 +628,17 @@ Allgemeine Vorschriften
 Verfügungen gemäss den §§ 24 und 25 sowie betreffend Kündigung, fristlose Auflösung des Arbeitsverhältnisses und Abfindungen nach § 36 Abs. 1 können mittels Rekurs bei der Personalrekurskommission und deren Entscheid nach § 43 beim Verwaltungsgericht angefochten werden. Der Rekurs ist
 innert 10 Tagen nach der Zustellung der Verfügung schriftlich anzumelden. Zudem ist binnen 30 Tagen, vom gleichen Zeitpunkt an gerechnet, eine schriftliche Rekursbegründung einzureichen. Diese
 Fristen sind nicht erstreckbar.
-1
-
-17)
-
+*
+2
 Ein Entscheid über den Entzug oder die Wiederherstellung der aufschiebenden Wirkung auf Antrag
 einer Partei kann nicht mittels Rekurses selbständig angefochten werden.
 3
-Die Anstellungsbehörde kann gegen einen Entscheid der Personalrekurskommission selbständig Rekurs beim Verwaltungsgericht erheben. 18)
+Die Anstellungsbehörde kann gegen einen Entscheid der Personalrekurskommission selbständig Rekurs beim Verwaltungsgericht erheben. *
 4
 Der Rechtsschutz vor allen Rekursinstanzen soll den Grundsatz eines raschen und einfachen Verfah rens befolgen. Das Verfahren ist kostenlos, ausser bei Mutwilligkeit.
 5
 Unter Vorbehalt der Regelungen in diesem Gesetz finden die Bestimmungen des Organisationsgesetzes und des Verwaltungsrechtspflegegesetzes Anwendung.
-2
+1
 
 § 41
 
@@ -694,13 +658,18 @@ verhindert oder die Streitsache kompliziert ist.
 Die Personalrekurskommission stellt den Sachverhalt von Amtes wegen fest. Sie entscheidet mit freier Kognition unter Einschluss der Angemessenheit jeweils mit drei Mitgliedern. Die Präsidentin oder
 der Präsident führt den Vorsitz, die beiden anderen Mitglieder vertreten je die Arbeitgeber- und die
 Arbeitnehmerschaft.
+5
+Die Personalrekurskommission trifft ihren Entscheid nach geheimer Beratung. Beurteilt sie eine Kündigung oder eine fristlose Auflösung des Arbeitsverhältnisses als widerrechtlich, so ordnet sie die
+Weiterbeschäftigung an. Der Entscheid wird unter kurzer Begründung den Parteien mündlich eröffnet. *
+6
+Nach der Verhandlung wird den Parteien ein Dispositiv des Entscheids zugestellt. Wird beim Verwaltungsgericht gegen den Entscheid Rekurs erhoben, wird die schriftliche Begründung des mündlichen Entscheids nachgeholt. *
+7
+Nach Erhalt des begründeten Entscheids, welcher von der Personalrekurskommission zugestellt wird,
+hat die bzw. der Rekurrierende innert 30 Tagen beim Verwaltungsgericht die Rekursbegründung einzureichen. Diese Frist ist nicht erstreckbar. *
+8
+Erscheint die Partei, welche Rekurs erhoben hat, unentschuldigt nicht zur Verhandlung, so wird das
+Verfahren als erledigt abgeschrieben.
 1
-
-17)
-18)
-
-§ 40 Abs. 1 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-§ 40 Abs. 3 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 21. 1. 2006; Geschäftsnr. 04.0683).
 
 9
 
@@ -708,22 +677,11 @@ Arbeitnehmerschaft.
 
 Personalgesetz
 
-Die Personalrekurskommission trifft ihren Entscheid nach geheimer Beratung. Beurteilt sie eine Kündigung oder eine fristlose Auflösung des Arbeitsverhältnisses als widerrechtlich, so ordnet sie die
-Weiterbeschäftigung an. Der Entscheid wird unter kurzer Begründung den Parteien mündlich eröffnet. 19)
-6
-Nach der Verhandlung wird den Parteien ein Dispositiv des Entscheids zugestellt. Wird beim Verwaltungsgericht gegen den Entscheid Rekurs erhoben, wird die schriftliche Begründung des mündlichen Entscheids nachgeholt. 20)
-7
-Nach Erhalt des begründeten Entscheids, welcher von der Personalrekurskommission zugestellt wird,
-hat die bzw. der Rekurrierende innert 30 Tagen beim Verwaltungsgericht die Rekursbegründung einzureichen. Diese Frist ist nicht erstreckbar. 21)
-8
-Erscheint die Partei, welche Rekurs erhoben hat, unentschuldigt nicht zur Verhandlung, so wird das
-Verfahren als erledigt abgeschrieben.
-9
 Im Beschwerdeverfahren wegen sexueller Belästigung gemäss § 16 Abs. 2 ist die Personalrekurskommission untersuchende Behörde. Nach Abschluss der Untersuchung erstattet sie der vorgesetzten
 Behörde der beschwerdeführenden Person Bericht und empfiehlt allfällige Massnahmen. Im Untersuchungsverfahren haben sowohl die beschwerdeführende Person wie auch diejenige Person, gegen welche sich die Beschwerde richtet, Parteistellung.
-5
+9
 
-§ 42 22)
+§ 42 *
 
 Regierungsrat
 
@@ -731,7 +689,7 @@ Regierungsrat
 
 Verwaltungsgericht
 
-Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen gegen Entscheide der Personalrekurskommission. 23)
+Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen gegen Entscheide der Personalrekurskommission. *
 2
 Das Verwaltungsgericht entscheidet mit drei Mitgliedern in einem einfachen und raschen Verfahren
 über den Rekurs. In der Regel findet bloss ein einfacher Schriftenwechsel statt. In einfachen Fällen
@@ -745,12 +703,13 @@ VIII. Änderungsbestimmungen
 
 Aufhebung und Änderung bisherigen Rechts
 
-24)
+2)
 
 a)
 
-Das Gesetz betreffend die Dienstverhältnisse der Beamten und Angestellten des Kantons Basel-Stadt sowie betreffend die Haftbarkeit von Behörden und Staat (Beamtengesetz) vom 25.
-April 1968 wird aufgehoben.
+Das Gesetz betreffend die Dienstverhältnisse der Beamten und Angestellten des Kantons
+Basel-Stadt sowie betreffend die Haftbarkeit von Behörden und Staat (Beamtengesetz)
+vom 25. April 1968 wird aufgehoben.
 
 IX. Übergangs- und Schlussbestimmungen
 § 45
@@ -760,28 +719,6 @@ Disziplinarwesen
 Laufende Disziplinarverfahren sind gemäss den Bestimmungen des Beamtengesetzes vom 25. April
 1968 abzuschliessen.
 1
-
-19)
-20)
-21)
-22)
-23)
-24)
-
-§ 41 Abs. 5 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 21. 1. 2006; Geschäftsnr. 04.0683).
-§ 41 Abs. 6 (beigefügt durch GRB vom 18. 1. 2006, dadurch wurde der bisherige Abs. 6 zu Abs. 8) in der Fassung von Abschn. II Ziff. 2 des
-GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-§ 41 Abs. 7 (beigefügt durch GRB vom 18. 1. 2006, dadurch wurde der bisherige Abs. 7 zu Abs. 9) in der Fassung von Abschn. II Ziff. 2 des
-GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-§ 42 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-§ 43 Abs. 1 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-§ 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen und Ergänzungen anderer Erlasse.
-
-10
-
-162.100
-
-Personalgesetz
 
 § 46
 
@@ -797,13 +734,569 @@ Die Mitarbeiterinnen und Mitarbeiter erhalten öffentlich-rechtliche Arbeitsvert
 1
 2
 
+2)
+3)
+
 Wirksamkeit
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 25)
+Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 3)
 
-25)
-
+§ 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen und Ergänzungen anderer Erlasse.
 Wirksam seit 1. 7. 2000.
 
+10
+
+162.100
+
+Personalgesetz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+17.11.1999
+
+01.07.2000
+
+Erlass
+
+Erstfassung
+
+KB 20.11.1999
+
+18.01.2006
+
+01.01.2006
+
+§ 40 Abs. 3
+
+geändert
+
+-
+
+18.01.2006
+
+01.01.2006
+
+§ 41 Abs. 5
+
+geändert
+
+-
+
+17.01.2007
+
+04.03.2007
+
+§ 1 Abs. 3
+
+eingefügt
+
+-
+
+28.06.2007
+
+01.01.2008
+
+§ 27
+
+totalrevidiert
+
+-
+
+28.06.2007
+
+01.01.2008
+
+§ 34
+
+Titel geändert
+
+-
+
+28.06.2007
+
+01.01.2008
+
+§ 34 Abs. 1
+
+geändert
+
+-
+
+14.01.2009
+
+01.01.2009
+
+§ 13 Abs. 1
+
+geändert
+
+-
+
+14.10.2009
+
+29.11.2009
+
+§ 16 Abs. 3
+
+geändert
+
+-
+
+14.10.2009
+
+29.11.2009
+
+§ 40 Abs. 1
+
+geändert
+
+-
+
+14.10.2009
+
+29.11.2009
+
+§ 41 Abs. 6
+
+eingefügt
+
+-
+
+14.10.2009
+
+29.11.2009
+
+§ 41 Abs. 7
+
+geändert
+
+-
+
+14.10.2009
+
+29.11.2009
+
+§ 42
+
+aufgehoben
+
+-
+
+14.10.2009
+
+29.11.2009
+
+§ 43 Abs. 1
+
+geändert
+
+-
+
+09.12.2009
+
+24.01.2010
+
+§ 5 Abs. 2, lit. c)
+
+geändert
+
+-
+
+09.06.2010
+
+01.01.2012
+
+§ 19 Abs. 1
+
+geändert
+
+-
+
+09.06.2010
+
+01.01.2012
+
+§ 19 Abs. 3
+
+aufgehoben
+
+-
+
+10.04.2013
+
+01.10.2013
+
+§ 16 Abs. 3
+
+geändert
+
+KB 13.04.2013
+
+10.04.2013
+
+01.10.2013
+
+§ 19a
+
+eingefügt
+
+-
+
+04.06.2014
+
+01.01.2016
+
+§ 35 Abs. 5
+
+eingefügt
+
+KB 12.06.2014
+
+03.06.2015
+
+01.07.2016
+
+§ 3 Abs. 2
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 6 Abs. 2
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 16 Abs. 1
+
+geändert
+
+KB 06.06.2015
+
+19.10.2016
+
+01.01.2017
+
+§ 16a
+
+eingefügt
+
+KB 22.10.2016
+
+18.09.2019
+
+01.01.2021
+
+§ 5 Abs. 2, lit. e)
+
+geändert
+
+KB 19.10.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 5 Abs. 2, lit. g)
+
+geändert
+
+KB 19.10.2019
+
 11
+
+162.100
+
+Personalgesetz
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+17.11.1999
+
+01.07.2000
+
+Erstfassung
+
+KB 20.11.1999
+
+§ 1 Abs. 3
+
+17.01.2007
+
+04.03.2007
+
+eingefügt
+
+-
+
+§ 3 Abs. 2
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 5 Abs. 2, lit. c)
+
+09.12.2009
+
+24.01.2010
+
+geändert
+
+-
+
+§ 5 Abs. 2, lit. e)
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+KB 19.10.2019
+
+§ 5 Abs. 2, lit. g)
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+KB 19.10.2019
+
+§ 6 Abs. 2
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 13 Abs. 1
+
+14.01.2009
+
+01.01.2009
+
+geändert
+
+-
+
+§ 16 Abs. 1
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 16 Abs. 3
+
+14.10.2009
+
+29.11.2009
+
+geändert
+
+-
+
+§ 16 Abs. 3
+
+10.04.2013
+
+01.10.2013
+
+geändert
+
+KB 13.04.2013
+
+§ 16a
+
+19.10.2016
+
+01.01.2017
+
+eingefügt
+
+KB 22.10.2016
+
+§ 19 Abs. 1
+
+09.06.2010
+
+01.01.2012
+
+geändert
+
+-
+
+§ 19 Abs. 3
+
+09.06.2010
+
+01.01.2012
+
+aufgehoben
+
+-
+
+§ 19a
+
+10.04.2013
+
+01.10.2013
+
+eingefügt
+
+-
+
+§ 27
+
+28.06.2007
+
+01.01.2008
+
+totalrevidiert
+
+-
+
+§ 34
+
+28.06.2007
+
+01.01.2008
+
+Titel geändert
+
+-
+
+§ 34 Abs. 1
+
+28.06.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§ 35 Abs. 5
+
+04.06.2014
+
+01.01.2016
+
+eingefügt
+
+KB 12.06.2014
+
+§ 40 Abs. 1
+
+14.10.2009
+
+29.11.2009
+
+geändert
+
+-
+
+§ 40 Abs. 3
+
+18.01.2006
+
+01.01.2006
+
+geändert
+
+-
+
+§ 41 Abs. 5
+
+18.01.2006
+
+01.01.2006
+
+geändert
+
+-
+
+§ 41 Abs. 6
+
+14.10.2009
+
+29.11.2009
+
+eingefügt
+
+-
+
+§ 41 Abs. 7
+
+14.10.2009
+
+29.11.2009
+
+geändert
+
+-
+
+§ 42
+
+14.10.2009
+
+29.11.2009
+
+aufgehoben
+
+-
+
+§ 43 Abs. 1
+
+14.10.2009
+
+29.11.2009
+
+geändert
+
+-
+
+12
