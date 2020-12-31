@@ -3,269 +3,217 @@ jurisdiction: "SO"
 number: "924.12"
 title: "Verordnung über Investitionshilfen in der Landwirtschaft (IHV)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/75877/de"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/924.12/versions/5058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15143"
-format: "pdf"
+format: "lexwork"
 ---
 
 924.12
-Verordnung über Investitionshilfen in
-der Landwirtschaft (IHV)
-Vom 24. August 2004 (Stand 1. Januar 2006)
+
+Verordnung über Investitionshilfen in der Landwirtschaft (IHV)
+
+Vom 24.08.2004 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf das Bundesgesetz über die Landwirtschaft vom 29. April
-19981), das Bundesgesetz über die Verbesserung der Wohnverhältnisse im
-Berggebiet vom 20. März 19702), die Verordnung über die Strukturverbesserungen in der Landwirtschaft vom 7. Dezember 19983), die Verordnung
-über die sozialen Begleitmassnahmen in der Landwirtschaft vom 26.November 20034) und das kantonale Landwirtschaftsgesetz vom 4. Dezember
-19965)
+
+gestützt auf das Bundesgesetz über die Landwirtschaft vom 29. April 1998[^1], das Bundesgesetz über die Verbesserung der Wohnverhältnisse im Berggebiet vom 20. März 1970[^2], die Verordnung über die Strukturverbesserungen in der Landwirtschaft vom 7. Dezember 1998[^3], die Verordnung über die sozialen Begleitmassnahmen in der Landwirtschaft vom 26.November 2003[^4] und das kantonale Landwirtschaftsgesetz vom 4. Dezember 1996[^5]
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
-Gegenstand
-1
-Diese Verordnung enthält die Vollzugsvorschriften zum Bundesrecht und
-zum kantonalen Landwirtschaftsgesetz in den Bereichen Investitionskredite, Beiträge an landwirtschaftliche Hochbauten, Verbesserung der Wohnverhältnisse in Berggebieten und soziale Begleitmassnahmen.
-§ 2
-Geltungsbereich
-1
-Der Kanton gewährt Investitionskredite insbesondere für folgende Massnahmen:
-a)
-Starthilfe für Junglandwirte und Junglandwirtinnen und bäuerliche
-Selbsthilfeorganisationen;
-b)
-bauliche Massnahmen wie Neubau, Umbau oder Sanierung von
-Ökonomiegebäuden sowie von landwirtschaftlichen Wohnhäusern;
-c)
-Kauf von Wohn- und Ökonomiegebäuden anstelle einer baulichen
-Massnahme sowie den Kauf von landwirtschaftlichen Gewerben
-durch den langjährigen Pächter;
-d)
-bauliche Massnahmen und Einrichtungen zur Diversifizierung der
-Tätigkeit im landwirtschaftlichen und landwirtschaftsnahen Bereich;
-e)
-gemeinschaftliche Bauten und Einrichtungen für die Verarbeitung
-und Lagerung regionaler landwirtschaftlicher Erzeugnisse;
-f)
-gemeinschaftliche Anschaffung von Maschinen und Fahrzeugen.
+# 1. Allgemeine Bestimmungen
 
-1)
-2)
-3)
-4)
-5)
+###### § 1 Gegenstand
 
-SR 910.1.
-SR 844.1.
-SR 913.1.
-SR 914.11.
-BGS 921.11.
+<sup>1</sup> Diese Verordnung enthält die Vollzugsvorschriften zum Bundesrecht und zum kantonalen Landwirtschaftsgesetz in den Bereichen Investitionskredite, Beiträge an landwirtschaftliche Hochbauten, Verbesserung der Wohnverhältnisse in Berggebieten und soziale Begleitmassnahmen.
+
+###### § 2 Geltungsbereich
+
+<sup>1</sup> Der Kanton gewährt Investitionskredite, Betriebshilfedarlehen und Beiträge nach Massgabe der Bundesgesetzgebung.\*
+
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
+- e)\* …
+- f)\* …
+
+<sup>2</sup> Der Kanton erbringt die erforderliche kantonale Gegenleistung zur Auslösung der Bundesbeiträge an landwirtschaftliche Hochbauten und an gemeinschaftliche Bauten und Einrichtungen zur Aufbereitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Erzeugnisse im Berg- und Sömmerungsgebiet.
+
+<sup>3</sup> …\*
+
+<sup>4</sup> …\*
+
+<sup>5</sup> …\*
+
+# 2. Zuständigkeit
+
+###### § 3 Zuständiges Departement
+
+<sup>1</sup> Die zuständige Stelle im Sinne der Bundesgesetzgebung ist das Volkswirtschaftsdepartement.
+
+<sup>2</sup> Es regelt den Vollzug in einem Leistungsauftrag mit der Solothurnischen Landwirtschaftlichen Kreditkasse. Die Abgeltung der Leistungen erfolgt nach Aufwand mit einem Kostendach.
+
+###### § 4 Kommission für Investitionshilfen in der Landwirtschaft
+
+<sup>1</sup> Für die Beurteilung und den Entscheid der Gesuche für die Massnahmen gemäss § 2 Absatz 1 setzt der Regierungsrat eine gemischte verwaltungsinterne/-externe Kommission ein, ernennt deren Präsidenten oder Präsidentin und genehmigt deren Pflichtenheft.\*
+
+<sup>2</sup> Die Kommission setzt sich wie folgt zusammen:
+
+- a)\* …
+- b)\* vier Vertreter oder Vertreterinnen des Kantons;
+- c)\* zwei Vertreter oder Vertreterinnen der Bankenkreise;
+- d)\* vier Vertreter oder Vertreterinnen der Landwirtschaft.
+
+<sup>3</sup> Die Kommission entscheidet über die Gewährung von Investitionskrediten, Betriebshilfedarlehen und Beiträgen gemäss § 2 Absatz 1. Sie entscheidet weiter über die damit verbundenen Bedingungen und Auflagen, über die Tilgungsleistungen von Investitionskrediten und Betriebshilfedarlehen sowie über die allfällige Rückforderung von Beiträgen, die Nachverzinsung von Investitionskrediten und Betriebshilfedarlehen sowie den Widerruf von Darlehen.\*
+
+<sup>4</sup> Sie ist zudem befugt, für die Gewährung von Investitionskrediten und Beiträgen an landwirtschaftlichen Hochbauten Mindestlimiten festzulegen.
+
+<sup>5</sup> Die Geschäftsführung der Kommission erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse im Rahmen des Leistungsauftrages gemäss § 3 Absatz 2.
+
+# 3. Verfahren
+
+###### § 5 Allgemeines
+
+<sup>1</sup> Das Verfahren richtet sich nach der Bundesgesetzgebung.
+
+###### § 6 Gesuche
+
+<sup>1</sup> Gesuche für Massnahmen gemäss § 2 Absatz 1 sind bei der Solothurnischen Landwirtschaftlichen Kreditkasse einzureichen.\*
+
+<sup>2</sup> …\*
+
+<sup>3</sup> Die Gesuchsbearbeitung erfolgt durch die Solothurnische Landwirtschaftlliche Kreditkasse.
+
+###### § 7 Datenschutz
+
+<sup>1</sup> Das Amt für Landwirtschaft stellt die für die Gesuchsbearbeitung notwendigen Verwaltungsdaten zur Verfügung und sorgt für die Einhaltung des Datenschutzes.
+
+###### § 8 Bereitstellung der Mittel
+
+<sup>1</sup> Das Amt für Landwirtschaft ist dafür besorgt, dass die notwendigen Mittel für die vom Bund verlangte kantonale Gegenleistung bereitgestellt werden.
+
+###### § 9 Zweckentfremdung, Unterhalts- und Bewirtschaftungspflicht
+
+<sup>1</sup> Die mit Beiträgen unterstützten Bauten dürfen nicht ohne Bewilligung zweckentfremdet werden. Sie unterliegen zudem einer Unterhalts- und Bewirtschaftungspflicht.
+
+###### § 10 Anmerkung im Grundbuch
+
+<sup>1</sup> Das Verbot der Zweckentfremdung sowie die Bewirtschaftungs-, Unterhalts- und Rückerstattungspflicht sind im Grundbuch als Eigentumsbeschränkung unter Angabe der Endfrist anzumerken.
+
+<sup>2</sup> Die Anmeldung dazu erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse.\*
+
+<sup>3</sup> Die Anmerkung ist gebührenfrei.
+
+###### § 11 Überwachung
+
+<sup>1</sup> Die Solothurnische Landwirtschaftliche Kreditkasse überwacht die Ausführung der unterstützten Massnahmen und die Einhaltung der Auflagen, insbesondere die Einhaltung der Unterhalts- und Bewirtschaftungspflicht.\*
+
+###### § 12 Auszahlung, Sicherstellung
+
+<sup>1</sup> Die Auszahlung der Investitionskredite und Betriebshilfedarlehen erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse. Sie sind pfandrechtlich sicherzustellen.\*
+
+<sup>2</sup> Die Kommission ist befugt, zusammen mit dem Entscheid über die Kreditgewährung die Errichtung einer Grundpfandverschreibung zu verfügen und dem Grundbuchamt zur Eintragung anzumelden.\*
+
+<sup>3</sup> Die Eintragung des Pfandrechtes ist gebührenfrei.
+
+<sup>4</sup> Die Bundes- und Kantonsbeiträge an landwirtschaftliche Hochbauten, gemeinschaftliche Bauten und Einrichtungen sowie Wohnungssanierungen im Berggebiet werden durch das zuständige Departement nach dem Baufortschritt und den vorhandenen Mitteln ausbezahlt.
+
+<sup>5</sup> …\*
+
+###### § 13 Kreditverwaltung
+
+<sup>1</sup> Die Verwaltung der Investitionskredite und der Betriebshilfedarlehen erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse.
+
+###### § 14 Rückerstattungspflicht
+
+<sup>1</sup> Die Rückerstattungspflicht der Kantonsbeiträge richtet sich nach den Bestimmungen über die Rückerstattungspflicht der Bundesbeiträge.
+
+# 4. Rechtsschutz
+
+###### § 15 Beschwerden
+
+<sup>1</sup> Gegen Entscheide des Departements und der Kommission für Investitionshilfen in der Landwirtschaft kann innert 10 Tagen seit der Eröffnung beim Verwaltungsgericht Beschwerde geführt werden. In den Entscheiden ist auf dieses Rechtsmittel hinzuweisen.\*
+
+# 5. Schlussbestimmungen
+
+###### § 16 Aufhebung widersprechender Bestimmungen
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden Bestimmungen aufgehoben, insbesondere die Verordnung über Investitionshilfen in der Landwirtschaft vom 4. Mai 1999[^6].
+
+###### § 17 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2005 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+Die Einspruchsfrist ist am 18. November 2004 unbenutzt abgelaufen.
+
+Publiziert im Amtsblatt vom 26. November 2004.
 
 GS 99, 245
 
-1
+# \* Änderungstabelle - Nach Beschluss
 
-924.12
-Der Kanton erbringt die erforderliche kantonale Gegenleistung zur Auslösung der Bundesbeiträge an landwirtschaftliche Hochbauten und an gemeinschaftliche Bauten und Einrichtungen zur Aufbereitung, Lagerung
-und Vermarktung regionaler landwirtschaftlicher Erzeugnisse im Berg- und
-Sömmerungsgebiet.
-3
-Der Kanton erbringt die erforderliche kantonale Gegenleistung zur Verbesserung der Wohnverhältnisse in Berggebieten.
-4
-Der Kanton gewährt Betriebshilfedarlehen:
-a)
-bei unverschuldeter finanzieller Bedrängnis;
-b)
-für die Umschuldung.
-5
-Der Kanton gewährt Umschulungsbeihilfen.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 24.08.2004 | 01.01.2005 | Erlass | Erstfassung | GS 99, 245 |
+| 15.11.2005 | 01.01.2006 | § 15 Abs. 1 | geändert | - |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, a) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, b) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, c) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, d) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, e) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, f) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 3 | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 4 | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 5 | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 1 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 2, a) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 2, b) | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 2, c) | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 2, d) | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 3 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 6 Abs. 1 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 6 Abs. 2 | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 10 Abs. 2 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 11 Abs. 1 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 12 Abs. 1 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 12 Abs. 2 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 12 Abs. 5 | aufgehoben | GS 2020, 78 |
 
-2. Zuständigkeit
-§ 3
-Zuständiges Departement
-1
-Die zuständige Stelle im Sinne der Bundesgesetzgebung ist das Volkswirtschaftsdepartement.
-2
-Es regelt den Vollzug in einem Leistungsauftrag mit der Solothurnischen
-Landwirtschaftlichen Kreditkasse. Die Abgeltung der Leistungen erfolgt
-nach Aufwand mit einem Kostendach.
-§ 4
-Kommission für Investitionshilfen in der Landwirtschaft
-1
-Für die Beurteilung und den Entscheid der Gesuche für die Massnahmen
-gemäss § 2 setzt der Regierungsrat eine gemischte verwaltungsinterne/-externe Kommission ein.
-2
-Die Kommission setzt sich wie folgt zusammen:
-a)
-in der Regel der Vorsteher oder die Vorsteherin des Volkswirtschaftsdepartementes (Vorsitz);
-b)
-3 (weitere) Vertreter oder Vertreterinnen des Kantons;
-c)
-2 Vertreter oder Vertreterinnen der im Kanton Solothurn tätigen
-Banken;
-d)
-4 Vertreter oder Vertreterinnen von bäuerlichen Organisationen.
-3
-Die Kommission entscheidet über die Gewährung von Investitionskrediten, über Beiträge an landwirtschaftliche Hochbauten, gemeinschaftliche
-Bauten und Einrichtungen sowie Wohnungssanierungen im Berggebiet,
-über Betriebshilfedarlehen und beantragt dem Bund die Gewährung von
-Umschulungsbeihilfen. Sie entscheidet weiter über die damit verbundenen
-Bedingungen und Auflagen, über die Tilgungsleistungen von Investitionskrediten und Betriebshilfedarlehen sowie über die allfällige Rückforderung
-von Beiträgen, die Nachverzinsung von Investitionskrediten und Betriebshilfedarlehen sowie den Widerruf von Darlehen.
-4
-Sie ist zudem befugt, für die Gewährung von Investitionskrediten und
-Beiträgen an landwirtschaftlichen Hochbauten Mindestlimiten festzulegen.
-5
-Die Geschäftsführung der Kommission erfolgt durch die Solothurnische
-Landwirtschaftliche Kreditkasse im Rahmen des Leistungsauftrages gemäss
-§ 3 Absatz 2.
+# \* Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.08.2004 | 01.01.2005 | Erstfassung | GS 99, 245 |
+| § 2 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 2 Abs. 1, a) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 1, b) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 1, c) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 1, d) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 1, e) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 1, f) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 3 | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 4 | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 5 | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 4 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 4 Abs. 2, a) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 4 Abs. 2, b) | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 4 Abs. 2, c) | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 4 Abs. 2, d) | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 4 Abs. 3 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 6 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 6 Abs. 2 | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 10 Abs. 2 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 11 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 12 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 12 Abs. 2 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 12 Abs. 5 | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 15 Abs. 1 | 15.11.2005 | 01.01.2006 | geändert | - |
 
-3. Verfahren
-
-924.12
-
-§ 5
-Allgemeines
-1
-Das Verfahren richtet sich nach der Bundesgesetzgebung.
-§ 6
-Gesuche
-1
-Gesuche für Massnahmen gemäss § 2 sind dem Amt für Landwirtschaft
-einzureichen. Dieses beurteilt die grundsätzliche Beitragsberechtigung und
-eröffnet bei Nichteintreten den Entscheid dem Gesuchsteller im Namen des
-Volkswirtschaftsdepartementes.
-2
-Sind die Eintretensvoraussetzungen erfüllt, leitet es das Gesuch an die Solothurnische Landwirtschaftliche Kreditkasse weiter.
-3
-Die Gesuchsbearbeitung erfolgt durch die Solothurnische Landwirtschaftlliche Kreditkasse.
-§ 7
-Datenschutz
-1
-Das Amt für Landwirtschaft stellt die für die Gesuchsbearbeitung notwendigen Verwaltungsdaten zur Verfügung und sorgt für die Einhaltung des
-Datenschutzes.
-§ 8
-Bereitstellung der Mittel
-1
-Das Amt für Landwirtschaft ist dafür besorgt, dass die notwendigen Mittel für die vom Bund verlangte kantonale Gegenleistung bereitgestellt
-werden.
-§ 9
-Zweckentfremdung, Unterhalts- und Bewirtschaftungspflicht
-1
-Die mit Beiträgen unterstützten Bauten dürfen nicht ohne Bewilligung
-zweckentfremdet werden. Sie unterliegen zudem einer Unterhalts- und
-Bewirtschaftungspflicht.
-§ 10
-Anmerkung im Grundbuch
-1
-Das Verbot der Zweckentfremdung sowie die Bewirtschaftungs-, Unterhalts- und Rückerstattungspflicht sind im Grundbuch als Eigentumsbeschränkung unter Angabe der Endfrist anzumerken.
-2
-Die Anmeldung dazu erfolgt durch die Solothurnische Landwirtschaftlicche Kreditkasse mittels Verwaltungsverfügung.
-3
-Die Anmerkung ist gebührenfrei.
-§ 11
-Überwachung
-1
-Die Solothurnische Landwirtschaftliche Kreditkasse überwacht die Ausführung der unterstützen Massnahmen und die Einhaltung der Auflagen,
-insbesondere die Einhaltung der Unterhalts- und Bewirtschaftungspflicht.
-§ 12
-Auszahlung, Sicherstellung
-1
-Die Auszahlung der Investitionskredite und Betriebshilfedarlehen erfolgt
-durch die Solothurnische Landwirtschaftliche Kreditkasse aufgrund einer
-Verwaltungsverfügung. Sie sind pfandrechtlich sicherzustellen.
-
-3
-
-924.12
-Die Solothurnische Landwirtschaftliche Kreditkasse ist befugt, zusammen
-mit dem Entscheid über die Kreditgewährung die Errichtung einer Grundpfandverschreibung zu verfügen und dem Grundbuchamt zur Eintragung
-anzumelden.
-3
-Die Eintragung des Pfandrechtes ist gebührenfrei.
-4
-Die Bundes- und Kantonsbeiträge an landwirtschaftliche Hochbauten, gemeinschaftliche Bauten und Einrichtungen sowie Wohnungssanierungen
-im Berggebiet werden durch das zuständige Departement nach dem Baufortschritt und den vorhandenen Mitteln ausbezahlt.
-5
-Die Auszahlung der Umschulungsbeihilfen erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse.
-2
-
-§ 13
-Kreditverwaltung
-1
-Die Verwaltung der Investitionskredite und der Betriebshilfedarlehen erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse.
-§ 14
-Rückerstattungspflicht
-1
-Die Rückerstattungspflicht der Kantonsbeiträge richtet sich nach den Bestimmungen über die Rückerstattungspflicht der Bundesbeiträge.
-
-4. Rechtsschutz
-§ 15
-Beschwerden
-1
-Gegen Entscheide des Departements und der Kommission für Investitionshilfen in der Landwirtschaft kann innert 10 Tagen seit der Eröffnung beim
-Verwaltungsgericht Beschwerde geführt werden. In den Entscheiden ist
-auf dieses Rechtsmittel hinzuweisen.*
-
-5. Schlussbestimmungen
-§ 16
-Aufhebung widersprechender Bestimmungen
-1
-Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden
-Bestimmungen aufgehoben, insbesondere die Verordnung über Investitionshilfen in der Landwirtschaft vom 4. Mai 19991).
-§ 17
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Januar 2005 in Kraft. Vorbehalten
-bleibt das Einspruchsrecht des Kantonsrates.
-Die Einspruchsfrist ist am 18. November 2004 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 26. November 2004.
-
-1)
-
-4
-
-GS 94, 792 (BGS 924.12).
-
-924.12
-Änderungstabelle - Nach Beschluss
-Beschluss
-15.11.2005
-
-Inkrafttreten
-01.01.2006
-
-Element
-§ 15 Abs. 1
-
-Änderung
-geändert
-
-GS Fundstelle
--
-
-5
-
-924.12
-Änderungstabelle - Nach Artikel
-Element
-§ 15 Abs. 1
-
-6
-
-Beschluss
-15.11.2005
-
-Inkrafttreten
-01.01.2006
-
-Änderung
-geändert
-
-GS Fundstelle
--
+[^1]: SR 910.1.
+[^2]: SR 844.1.
+[^3]: SR 913.1.
+[^4]: SR 914.11.
+[^5]: BGS 921.11.
+[^6]: GS 94, 792 (BGS 924.12).
