@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.1"
 title: "Verordnung über die Durchführung des Bundesgesetzes über die direkte Bundessteuer"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/122484/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22094"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ geregelt sind, sind die Bestimmungen des kantonalen Rechts über die und Verfahr
 Organisation des Steueramtes, der Gemeindesteuerämter, des Steuerrekursgerichts und des Verwaltungsgerichts sowie über das Verfahren
 vor diesen Behörden sinngemäss auf die Bundessteuerbehörden anwendbar.
 
-1. 10. 16 - 94
+1. 1. 21 - 111
 
 1
 
@@ -88,30 +88,27 @@ Bezugsdienste
 a. der Entscheid über einen Steuererlass,
 b. die Sicherstellung von Steuerforderungen (Art. 169 Abs. 1 und 173
 DBG),
-c. Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten
-gemäss Art. 174 Abs. 1 Bst. b und c DBG,
-d. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG).
+c. Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten gemäss Art. 174 Abs. 1 Bst. b und c DBG,
+d. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG),
+e.17 der Entscheid über den Eintrag im Grundbuch (Art. 172 DBG4).
 2 Der Gruppe Bezugsdienste können weitere Aufgaben im Bereiche
 des Steuerbezugs zugewiesen werden.
 
-Dienstabteilung
-Akten- und
-Datenpflege
-
-§ 6 b.14 Der Dienstabteilung Akten- und Datenpflege kommen zu:
-a. die Führung des Registers der Steuerpflichtigen (Art. 122 DBG),
-b. die Vorbereitung des Veranlagungsverfahrens von natürlichen Personen ohne Staatssteuerpflicht (Art. 3 Abs. 5 DBG),
 2
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
 634.1
 
+§ 6 b.14 Der Dienstabteilung Akten- und Datenpflege kommen zu: Dienstabteilung
+und
+a. die Führung des Registers der Steuerpflichtigen (Art. 122 DBG), AktenDatenpflege
+b. die Vorbereitung des Veranlagungsverfahrens von natürlichen Personen ohne Staatssteuerpflicht (Art. 3 Abs. 5 DBG),
 c. die Durchführung des Steuererklärungsverfahrens für juristische
 Personen,
 d. der Entscheid über die Löschung im Handelsregister (Art. 171
-DBG),
-e. der Entscheid über den Eintrag im Grundbuch (Art. 172 DBG).
+DBG).
+e.19
 § 6 c.14 Der Dienstabteilung Rechnungswesen und Controlling Dienstabteilung
 Rechnungskommen zu:
 wesen und
@@ -123,7 +120,8 @@ c. die Repartition der kantonalen Anteile an der direkten Bundessteuer (Art. 111
 § 7.7 Den Divisionen und der Dienstabteilung Inventarkontrolle/ Divisionen und
 Dienstabteilung
 Erbschaftssteuer kommen zu:
-Inventara.9 die Veranlagung der direkten Bundessteuer von natürlichen und kontrolle/
+Inventar9
+a. die Veranlagung der direkten Bundessteuer von natürlichen und kontrolle/
 Erbschaftssteuer
 juristischen Personen (Art. 131 Abs. 1 DBG),
 b.9 die Veranlagung der direkten Bundessteuer von kollektiven Kapitalanlagen und ausländischen Personengesamtheiten ohne juristische Persönlichkeit (Art. 49 Abs. 2 und 3 DBG),
@@ -142,23 +140,23 @@ sowie die Festsetzung von Nachsteuern und Bussen wegen Steuerhinterziehung (Art.
 b. die Strafanzeige wegen Steuerbetrugs und Veruntreuung von
 Quellensteuern (Art. 188 Abs. 1 DBG),
 c.15 der Erlass von Haftungsverfügungen (Art. 177 Abs. 1 DBG),
-d.7 die Vertretung des Staates in diesen Verfahren vor Strafuntersuchungsbehörden, vor Gerichten und die Ergreifung der Rechtsmittel.
 
-1. 10. 16 - 94
+1. 1. 21 - 111
 
 3
 
 634.1
-Dienstabteilung
-Recht
-
-Dienstabteilung
-Quellensteuer7
+d.7
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
+die Vertretung des Staates in diesen Verfahren vor Strafuntersuchungsbehörden, vor Gerichten und die Ergreifung der Rechtsmittel.
+
+Dienstabteilung
+Recht
+
 § 9.7 Der Dienstabteilung Recht kommen zu:
-der Entscheid über Steuerbefreiungen (Art. 56 DBG) und die
+a. der Entscheid über Steuerbefreiungen (Art. 56 DBG) und die
 Vertretung des Staates in diesen Verfahren vor Gerichten sowie
 die Ergreifung von Rechtsmitteln,
 b.10 die Erhebung von Beschwerden gegen Beschwerdeentscheide des
@@ -166,28 +164,23 @@ Steuerrekursgerichts beim Verwaltungsgericht (Art. 145 Abs. 2 in
 Verbindung mit Art. 141 Abs. 1 DBG) und von Beschwerden
 beim Bundesgericht (Art. 146 DBG),
 c. die Vertretung des Staates im Beschwerdeverfahren vor dem Verwaltungsgericht und dem Bundesgericht, soweit diese Verordnung keine andere Stelle für zuständig erklärt.
-a.
 
-a.
-b.
-c.
-d.
+Division
+Quellensteuer
 
-e.
-
-§ 10. Der Dienstabteilung Quellensteuer7 kommen zu:15
-die Veranlagung des Bundessteueranteils nach Massgabe der Quellensteuerverordnungen I2 und II3,
-die Vertretung des Kantons bei der Festsetzung der Ansätze für die
-Quellenbesteuerung natürlicher Personen (Art. 85 Abs. 2 DBG),
-der Erlass von Haftungsverfügungen (Art. 88 Abs. 3, 92 Abs. 4 und
+§ 10.18 Der Division Quellensteuer kommen zusätzlich zu den Aufgaben gemäss § 7 zu:
+a. die Veranlagung des Bundessteueranteils nach Massgabe der Quellensteuerverordnungen I2 und II3,
+b. die Vertretung des Kantons bei den Festlegungen gemäss Art. 85
+Abs. 4 und 5 DBG,
+c. der Erlass von Haftungsverfügungen (Art. 88 Abs. 3, 92 Abs. 4 und
 100 Abs. 2 DBG),
-die Vertretung des Kantons bei der Festlegung von Bezugsminima
+d. die Vertretung des Kantons bei der Festlegung von Bezugsminima
 bei der Erhebung der Quellensteuer von Künstlern, Sportlern und
-Referenten (Art. 92 Abs. 5 DBG),
-die Erstellung der jährlichen Abrechnungen über die Quellensteuern (Art. 89 und 101 DBG).
-
+Referenten (Art. 92 Abs. 5 DBG).
+e.19
 g.16
 h.13
+
 Übrige Organisationseinheiten
 
 § 11.15 Die übrigen Organisationseinheiten des kantonalen Steueramtes stehen den in §§ 6–10 aufgeführten Organisationseinheiten im
@@ -199,10 +192,6 @@ Zuständigkeit
 § 12.9 Den Gemeindesteuerämtern kommen zu:
 a. die Durchführung des Steuererklärungsverfahrens gegenüber den
 in der Gemeinde steuerpflichtigen natürlichen Personen,
-b. die Veranlagung der direkten Bundessteuer von in der Gemeinde
-unbeschränkt steuerpflichtigen natürlichen Personen und von in
-der Gemeinde beschränkt steuerpflichtigen natürlichen Personen
-mit Wohnsitz im Ausland,
 
 4
 
@@ -210,6 +199,10 @@ Verordnung über die Durchführung der direkten Bundessteuer
 
 634.1
 
+b. die Veranlagung der direkten Bundessteuer von in der Gemeinde
+unbeschränkt steuerpflichtigen natürlichen Personen und von in
+der Gemeinde beschränkt steuerpflichtigen natürlichen Personen
+mit Wohnsitz im Ausland,
 c. die Meldung der provisorischen oder definitiven Bundessteuerfaktoren natürlicher Personen an die Dienstabteilung Inkasso15,
 d. die Beschaffung von Informationen und die Veranlagung gemäss
 den Weisungen des Steueramtes,
@@ -236,17 +229,19 @@ I. Vorbereitungsverfahren
 pflichtigen natürlichen Personen mit Wohnsitz im Kanton von den
 Gemeindesteuerämtern, für alle übrigen Steuerpflichtigen von der
 Dienstabteilung Akten- und Datenpflege erstellt.
-§ 16.15 Die Grundbuchämter melden der Dienstabteilung Akten- Meldepflicht
-und Datenpflege den Erwerb von Liegenschaften durch im Ausland der Grundbuchämter
-domizilierte natürliche und juristische Personen.
 
-1. 10. 16 - 94
+1. 1. 21 - 111
 
 5
 
 634.1
+Meldepflicht
+der Grundbuchämter
 
 Verordnung über die Durchführung der direkten Bundessteuer
+
+§ 16.15 Die Grundbuchämter melden der Dienstabteilung Aktenund Datenpflege den Erwerb von Liegenschaften durch im Ausland
+domizilierte natürliche und juristische Personen.
 
 II. Steuererklärung
 Öffentliche
@@ -293,16 +288,16 @@ Einspracheentscheid
 
 § 22.7 1 Die Dienstabteilung Inkasso15, die Division oder die
 Dienstabteilung Inventarkontrolle/Erbschaftssteuer eröffnet den Einspracheentscheid dem Einsprecher.
-2 Sie stellt der Eidgenössischen Steuerverwaltung eine weitere
-Ausfertigung des Entscheids zu, wenn diese bei der Veranlagung
-mitgewirkt oder die Eröffnung des Einspracheentscheids verlangt hat
-(Art. 135 Abs. 2 DBG).
-
 6
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
 634.1
+
+2 Sie stellt der Eidgenössischen Steuerverwaltung eine weitere
+Ausfertigung des Entscheids zu, wenn diese bei der Veranlagung
+mitgewirkt oder die Eröffnung des Einspracheentscheids verlangt hat
+(Art. 135 Abs. 2 DBG).
 
 D.8
 §§ 23 und 24.8
@@ -329,22 +324,26 @@ Dienstabteilung Akten- und Datenpflege vornehmen (Art. 172 Abs. 1
 DBG).
 2 Die Dienstabteilung Akten- und Datenpflege bescheinigt dem Veräusserer zuhanden des Grundbuchamtes die Zustimmung zum Eintrag
 oder die Ablehnung (Art. 172 Abs. 2 und 3 DBG).
-§ 30.15 1 Das Handelsregisteramt gibt der Dienstabteilung Akten- Löschung
-und Datenpflege von jeder Anmeldung der Löschung einer juristischen einer Firma im
+
+1. 1. 21 - 111
+
+7
+
+634.1
+
+Verordnung über die Durchführung der direkten Bundessteuer
+
+Löschung
+einer Firma im
 Handelsregister
+
+§ 30.15 1 Das Handelsregisteramt gibt der Dienstabteilung Aktenund Datenpflege von jeder Anmeldung der Löschung einer juristischen
 Person Kenntnis (Art. 171 DBG).
 2 Das Handelsregisteramt darf eine juristische Person im Handelsregisteramt erst löschen, wenn ihm die Dienstabteilung Akten- und
 Datenpflege angezeigt hat, dass die geschuldete Steuer bezahlt oder
 sichergestellt ist (Art. 171 DBG).
 
-1. 10. 16 - 94
-
-7
-
-634.1
 Abrechnung
-
-Verordnung über die Durchführung der direkten Bundessteuer
 
 § 31.15 Die Dienstabteilung Rechnungswesen und Controlling
 schliesst ihre Rechnung auf Jahresende ab.
@@ -361,7 +360,9 @@ Inkrafttreten
 
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 (OS 59, 170)
-1 Geschäfte, die im Zeitpunkt des Inkrafttretens dieser Revision
+1
+
+Geschäfte, die im Zeitpunkt des Inkrafttretens dieser Revision
 vor der Bundessteuer-Rekurskommission hängig sind, werden von den
 Steuerrekurskommissionen weiterbearbeitet.
 2 Der zweistufige Instanzenzug gemäss §§ 13 Abs. 1 und 14 Abs. 1
@@ -412,8 +413,13 @@ Kraft seit 1. Oktober 2016.
 Kraft seit 1. Oktober 2016.
 16 Aufgehoben durch RRB vom 24. August 2016 (OS 71, 393; ABl 2016-09-09).
 In Kraft seit 1. Oktober 2016.
+17 Eingefügt durch RRB vom 18. November 2020 (OS 75, 624; ABl 2020-11-20).
+In Kraft seit 1. Januar 2021.
+18 Fassung gemäss RRB vom 18. November 2020 (OS 75, 624; ABl 2020-11-20).
+In Kraft seit 1. Januar 2021.
+19 Aufgehoben durch RRB vom 18. November 2020 (OS 75, 624; ABl 2020-1120). In Kraft seit 1. Januar 2021.
 2
 
-1. 10. 16 - 94
+1. 1. 21 - 111
 
 9
