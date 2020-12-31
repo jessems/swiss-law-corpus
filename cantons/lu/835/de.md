@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835"
 title: "Kantonale Epidemienverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/835/versions/3519/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/835/versions/3709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11102"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Epidemienverordnung
 
 (KEpV)
 
-vom 22.11.2016 (Stand 01.01.2020)
+vom 22.11.2016 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -68,9 +68,9 @@ beschliesst:
 
 <sup>3</sup> Die Dienststelle Gesundheit und Sport koordiniert ihre Tätigkeiten mit anderen an der Bekämpfung übertragbarer Krankheiten beteiligten Behörden und Institutionen, namentlich mit der Dienststelle Lebensmittelkontrolle und Verbraucherschutz, dem Veterinärdienst und der Dienststelle Landwirtschaft und Wald.
 
-###### § 5 Amtsärztinnen und -ärzte
+###### § 5 Amtliche Ärztinnen und Ärzte \*
 
-<sup>1</sup> Die Amtsärztinnen und -ärzte unterstützen die Dienststelle Gesundheit und Sport bei der Aufgabenerfüllung. Sie verfügen nach Absprache mit dem Kantonsarzt oder der Kantonsärztin die erforderlichen Massnahmen gegen die Weiterverbreitung von Krankheiten.
+<sup>1</sup> Die amtlichen Ärztinnen und Ärzte unterstützen die Dienststelle Gesundheit und Sport bei der Aufgabenerfüllung. Sie verfügen nach Absprache mit dem Kantonsarzt oder der Kantonsärztin die erforderlichen Massnahmen gegen die Weiterverbreitung von Krankheiten. \*
 
 ###### § 6 Gesundheitsbehörden der Gemeinden
 
@@ -111,6 +111,8 @@ G 2016-55
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.11.2016 | 01.01.2017 | Erstfassung | G 2016-55 |
+| § 5 | 05.01.2021 | 01.01.2021 | Titel geändert | G 2021-005 |
+| § 5 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 7a | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-054 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -119,6 +121,8 @@ G 2016-55
 |---|---|---|---|---|
 | 22.11.2016 | 01.01.2017 | Erlass | Erstfassung | G 2016-55 |
 | 19.11.2019 | 01.01.2020 | § 7a | eingefügt | G 2019-054 |
+| 05.01.2021 | 01.01.2021 | § 5 | Titel geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 5 Abs. 1 | geändert | G 2021-005 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.1
