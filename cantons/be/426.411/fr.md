@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.411"
 title: "Verordnung über die Denkmalpflege"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/117163/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21323"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection du patrimoine (OPat)
-du 25.10.2000 (état au 01.04.2017)
+du 25.10.2000 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 37 de la loi du 8 septembre 1999 sur la protection du patrimoine
@@ -52,7 +52,7 @@ b
 s'occuper des monuments historiques dignes de conservation qui ne font
 pas partie d'un ensemble bâti inventorié dans le recensement architectural (art. 10c, al. 1, 1re phrase de la loi du 9 juin 1985 sur les constructions
 [LC]2));
-donner un avis en matière de constructions et de transformations interve nant sur un site sensible du point de vue de la protection du patrimoine.
+donner un avis en matière de constructions et de transformations intervenant sur un site sensible du point de vue de la protection du patrimoine.
 
 RSB 426.41
 RSB 721.0
@@ -138,7 +138,7 @@ sous réserve de la lettre b,
 b
 l'Office des affaires communales et de l'organisation du territoire pour les
 archives des 20e et 21e siècles des collectivités de droit public au sens de
-la loi du 16 mars 1998 sur les communes (LCo)1),
+la loi du 16 mars 1998 sur les communes (LCo) 1),
 c
 l'Office de la culture pour les fonds des musées et les uvres d'art, pour
 les découvertes archéologiques (Service archéologique) et d'autres biens
@@ -377,10 +377,10 @@ Les aides financières peuvent être versées grâce à des fonds ordinaires et
 grâce à des prélèvements opérés sur le Fonds de loterie.
 2
 
-Les subventions prélevées sur le Fonds de loterie sont régies par les dispositions de la loi et de l'ordonnance sur les loteries. Les dispositions ci-après s'appliquent à titre complémentaire.
+Les subventions prélevées sur le Fonds de loterie sont régies par les dispositions de la législation sur les jeux d'argent. Les dispositions ci-après s'appliquent à titre complémentaire. *
 3
 
-Les indemnités (art. 28 LPat2)) sont toujours financées avec des fonds ordinaires.
+Les indemnités (art. 28 LPat 2)) sont toujours financées avec des fonds ordinaires.
 
 5.2 Aides financières pour la conservation et la restauration de
 monuments historiques
@@ -684,7 +684,7 @@ Les actes législatifs suivants sont modifiés:
 2)
 3)
 
-Ordonnance du 16 décembre 1998 sur les communes (OCo)3):
+Ordonnance du 16 décembre 1998 sur les communes (OCo) 3):
 RSB 153.15
 RSB 426.41
 RSB 170.111
@@ -746,6 +746,7 @@ Décision
 21.12.2016
 21.12.2016
 08.02.2017
+02.12.2020
 
 Entrée en vigueur
 01.01.2001
@@ -756,6 +757,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.04.2017
+01.01.2021
 
 Elément
 
@@ -771,6 +773,7 @@ Titre 6a
 Art. 40a
 Art. 40b
 Art. 2 al. 2, a
+Art. 26 al. 2
 
 première version
 modifié
@@ -779,6 +782,7 @@ modifié
 introduit
 introduit
 introduit
+modifié
 modifié
 
 00-113
@@ -789,6 +793,7 @@ modifié
 17-002
 17-002
 17-006
+20-133
 
 426.411
 
@@ -804,6 +809,7 @@ Art. 2 al. 2, a
 Art. 5 al. 3
 Art. 8 al. 3
 Art. 9 al. 3
+Art. 26 al. 2
 Titre 6a
 Art. 40a
 Art. 40b
@@ -813,6 +819,7 @@ Art. 40b
 21.12.2016
 29.10.2008
 29.10.2008
+02.12.2020
 21.12.2016
 21.12.2016
 21.12.2016
@@ -823,6 +830,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2009
 01.01.2009
+01.01.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -836,6 +844,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -845,6 +854,7 @@ introduit
 17-002
 08-122
 08-122
+20-133
 17-002
 17-002
 17-002
