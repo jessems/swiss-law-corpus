@@ -5,1785 +5,807 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Reglement vom 20. November 2006 für das Bundesgericht (BGerR)"
 short: "BGerR"
 lang: "de"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20180201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20180201-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2006-834-20210101-de-xml-1.xml"
+format: "akn"
 ---
 
-Reglement
-für das Bundesgericht
-
 173.110.131
+
+Reglement<br>für das Bundesgericht
 
 (BGerR)
-vom 20. November 2006 (Stand am 1. Februar 2018)
+
+vom 20. November 2006 (Stand am 1. Januar 2021)
 
 Das Bundesgericht,
-gestützt auf die Artikel 13 und 15 Absatz 1 Buchstabe a des Bundesgerichtsgesetzes
-vom 17. Juni 20051 (BGG),
+
+gestützt auf die Artikel 13 und 15 Absatz 1 Buchstabe a des Bundesgerichtsgesetzes vom 17. Juni 2005[^1] (BGG),
+
 erlässt folgendes Reglement:
 
-1. Titel: Allgemeine organisatorische Bestimmungen
-1. Kapitel: Leitungsorgane
-1. Abschnitt: Präsidium
-Art. 1
+# 1. Titel: Allgemeine organisatorische Bestimmungen
 
-Präsident oder Präsidentin
-(Art. 10 Abs. 2 und 14 Abs. 3 BGG)
+## 1. Kapitel: Leitungsorgane
+
+### 1. Abschnitt: Präsidium
+
+###### Art. 1 Präsident oder Präsidentin (Art. 10 Abs. 2 und 14 Abs. 3 BGG)
 
 Der Präsident oder die Präsidentin des Bundesgerichts:
-a.
 
-nimmt die Aufgaben gemäss Artikel 10 Absatz 2 und Artikel 14 Absatz 3
-BGG wahr;
+- a. nimmt die Aufgaben gemäss Artikel 10 Absatz 2 und Artikel 14 Absatz 3 BGG wahr;
+- b. beruft das Gesamtgericht und die Verwaltungskommission ein;
+- c. entscheidet über die Anwendung des Zirkulationsverfahrens für Beschlüsse des Gesamtgerichts; Artikel 7 Absatz 2 dieses Reglements bleibt vorbehalten.
 
-b.
+###### Art. 2 Vizepräsident oder Vizepräsidentin (Art. 14 Abs. 4 BGG)
 
-beruft das Gesamtgericht und die Verwaltungskommission ein;
+Der Vizepräsident oder die Vizepräsidentin vertritt und unterstützt den Präsidenten oder die Präsidentin.
 
-c.
+### 2. Abschnitt: Gesamtgericht
 
-entscheidet über die Anwendung des Zirkulationsverfahrens für Beschlüsse
-des Gesamtgerichts; Artikel 7 Absatz 2 dieses Reglements bleibt vorbehalten.
+###### Art. 3 Aufgaben (Art. 15 Abs. 1 BGG)
 
-Art. 2
+<sup>1</sup> Das Gesamtgericht nimmt die Aufgaben gemäss Artikel 15 Absatz 1 BGG wahr.
 
-Vizepräsident oder Vizepräsidentin
-(Art. 14 Abs. 4 BGG)
+<sup>2</sup> ...[^2]
 
-Der Vizepräsident oder die Vizepräsidentin vertritt und unterstützt den Präsidenten
-oder die Präsidentin.
+<sup>3</sup> Es wählt das dritte Mitglied der Verwaltungskommission.
 
-2. Abschnitt: Gesamtgericht
-Art. 3
+<sup>4</sup> Es bestellt auf Antrag der Verwaltungskommission die Abteilungen und wählt deren Präsidenten und Präsidentinnen. Diese können nicht gleichzeitig Mitglieder der Verwaltungskommission sein.
 
-Aufgaben
-(Art. 15 Abs. 1 BGG)
+<sup>5</sup> Es wählt auf Antrag der Verwaltungskommission die Mitglieder der Rekurskommission. Diese können nicht zugleich Mitglieder der Verwaltungskommission oder der Präsidentenkonferenz sein.
 
-1 Das Gesamtgericht nimmt die Aufgaben gemäss Artikel 15 Absatz 1 BGG wahr.
-2 …2
+###### Art. 4 Termine (Art. 14 Abs. 2, 15 Abs. 1 Bst. e und 17 Abs. 3 BGG)
 
-AS 2006 5635
-1
-SR 173.110
-2
-Aufgehoben durch Ziff. I der V des BGer vom 17. März 2014, in Kraft seit 17. März 2014
-(AS 2014 955).
+<sup>1</sup> Über die Vorschläge nach Artikel 3 Absatz 2 und die Wahlen nach Artikel 3 Absatz 3–5 dieses Reglements fasst das Gesamtgericht bis am 15. Oktober des Wahljahres Beschluss.
 
-1
+<sup>2</sup> Die Mitglieder der Leitungsorgane und der Rekurskommission teilen der Verwaltungskommission bis zum 31. August des Wahljahres mit, ob sie sich für eine Wiederwahl zur Verfügung stellen. Die Verwaltungskommission teilt das Ergebnis unverzüglich allen Richtern und Richterinnen mit.
 
-173.110.131
+<sup>3</sup> Sie fordert die ordentlichen Richter und Richterinnen gleichzeitig auf, ihr bis zum 20. September weitere Bewerbungen und Wahlvorschläge schriftlich einzureichen.
 
-Eidgenössische richterliche Behörden
+###### Art. 5 Wahlverfahren (Art. 21 BGG)
 
-3 Es wählt das dritte Mitglied der Verwaltungskommission.
-4 Es bestellt auf Antrag der Verwaltungskommission die Abteilungen und wählt deren
+<sup>1</sup> Das Gesamtgericht entscheidet über den Vorschlag an die Bundesversammlung für die Wahl des Präsidenten oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin des Bundesgerichts einzeln und durch geheime Stimmabgabe; in gleicher Weise wählt es alsdann das dritte Mitglied der Verwaltungskommission.
 
-Präsidenten und Präsidentinnen. Diese können nicht gleichzeitig Mitglieder der
-Verwaltungskommission sein.
-5 Es wählt auf Antrag der Verwaltungskommission die Mitglieder der Rekurskom-
+<sup>2</sup> Gewählt ist, wer mehr als die Hälfte der gültigen Stimmen auf sich vereinigt.
 
-mission. Diese können nicht zugleich Mitglieder der Verwaltungskommission oder
-der Präsidentenkonferenz sein.
-Art. 4
+<sup>3</sup> Für die Bestimmung des absoluten Mehrs werden die leeren und die ungültigen Wahlzettel nicht gezählt. Im Übrigen gilt Artikel 131 des Parlamentsgesetzes vom 13. Dezember 2002[^3] sinngemäss.
 
-Termine
-(Art. 14 Abs. 2, 15 Abs. 1 Bst. e und 17 Abs. 3 BGG)
+<sup>4</sup> Bei mehr als zwei Kandidaten scheidet nach jedem Wahlgang der Kandidat oder die Kandidatin mit der geringsten Stimmenzahl aus.
 
-1 Über die Vorschläge nach Artikel 3 Absatz 2 und die Wahlen nach Artikel 3 Absatz
+###### Art. 6 Einberufung (Art. 15 BGG)
 
-3–5 dieses Reglements fasst das Gesamtgericht bis am 15. Oktober des Wahljahres
-Beschluss.
-2 Die Mitglieder der Leitungsorgane und der Rekurskommission teilen der Ver-
+<sup>1</sup>
 
-waltungskommission bis zum 31. August des Wahljahres mit, ob sie sich für eine
-Wiederwahl zur Verfügung stellen. Die Verwaltungskommission teilt das Ergebnis
-unverzüglich allen Richtern und Richterinnen mit.
-3 Sie fordert die ordentlichen Richter und Richterinnen gleichzeitig auf, ihr bis zum
+Die Einberufung des Gesamtgerichts können verlangen:
 
-20. September weitere Bewerbungen und Wahlvorschläge schriftlich einzureichen.
-Art. 5
+- a. die Verwaltungskommission;
+- b. eine Abteilung;
+- c. mindestens fünf Mitglieder des Gesamtgerichts.
 
-Wahlverfahren
-(Art. 21 BGG)
+<sup>2</sup> Das Gesamtgericht wird vom Präsidenten oder von der Präsidentin des Bundesgerichts einberufen.
 
-1 Das Gesamtgericht entscheidet über den Vorschlag an die Bundesversammlung für
+<sup>3</sup> Die Mitglieder des Gesamtgerichts werden zu den Sitzungen schriftlich eingeladen.
 
-die Wahl des Präsidenten oder der Präsidentin und des Vizepräsidenten oder der
-Vizepräsidentin des Bundesgerichts einzeln und durch geheime Stimmabgabe; in
-gleicher Weise wählt es alsdann das dritte Mitglied der Verwaltungskommission.
-2 Gewählt ist, wer mehr als die Hälfte der gültigen Stimmen auf sich vereinigt.
-3 Für die Bestimmung des absoluten Mehrs werden die leeren und die ungültigen
+<sup>4</sup> Die Einladung ist in der Regel mindestens fünf Arbeitstage vor dem Sitzungstag zuzustellen. Sie enthält die Traktanden. Allfällige Unterlagen sind der Einladung beizufügen oder zur Einsicht aufzulegen.
 
-Wahlzettel nicht gezählt. Im Übrigen gilt Artikel 131 des Parlamentsgesetzes vom
-13. Dezember 20023 sinngemäss.
-4 Bei mehr als zwei Kandidaten scheidet nach jedem Wahlgang der Kandidat oder die
+###### Art. 7 Beschlussfassung (Art. 15 Abs. 2 und Art. 21 BGG)
 
-Kandidatin mit der geringsten Stimmenzahl aus.
-Art. 6
+<sup>1</sup> Das Gesamtgericht fasst seine Beschlüsse in der Regel auf dem Zirkulationsweg.
 
-Einberufung
-(Art. 15 BGG)
+<sup>2</sup> Die Beschlussfassung auf dem Zirkulationsweg ist ausgeschlossen, wenn eine Abteilung oder mindestens fünf Mitglieder des Gesamtgerichts die Diskussion eines Geschäfts verlangen.
 
-1 Die Einberufung des Gesamtgerichts können verlangen:
+###### Art. 8 Geheime Wahlen und Abstimmungen (Art. 21 BGG)
 
-3
+Wahlen und Abstimmungen werden an den Sitzungen des Gesamtgerichts geheim durchgeführt, wenn die Verwaltungskommission oder mindestens fünf Mitglieder des Gesamtgerichts dies verlangen.
 
-2
+### 3. Abschnitt: Präsidentenkonferenz
 
-a.
+###### Art. 9 Aufgaben (Art. 16 BGG)
 
-die Verwaltungskommission;
+<sup>1</sup> Die Präsidentenkonferenz nimmt die Aufgaben gemäss Artikel 16 BGG wahr.
 
-b.
+<sup>2</sup> Sie koordiniert die Rechtsprechung unter den Abteilungen, soweit die Koordination nicht gemäss Artikel 23 BGG Sache der vereinigten Abteilungen ist (Art. 37 dieses Reglements).
 
-eine Abteilung;
+<sup>3</sup> Die ordentlichen Richter und Richterinnen melden als koordinationsbedürftig erkannte Rechtsfragen der Präsidentenkonferenz.
 
-c.
+###### Art. 10 Zusammenarbeit mit anderen Organen (Art. 16 Abs. 2 und 17 Abs. 4 BGG)
 
-mindestens fünf Mitglieder des Gesamtgerichts.
-SR 171.10
+<sup>1</sup> Die Präsidentenkonferenz unterbreitet der Verwaltungskommission und dem Generalsekretariat die gemeinsamen Bedürfnisse der Abteilungen.
 
-Bundesgericht. Reglement
+<sup>2</sup> Der Präsident oder die Präsidentin des Bundesgerichts wirkt an den Sitzungen und Beschlüssen der Präsidentenkonferenz mit beratender Stimme mit.[^4]
 
-173.110.131
+### 4. Abschnitt: Verwaltungskommission
 
-2 Das Gesamtgericht wird vom Präsidenten oder von der Präsidentin des Bundes-
+###### Art. 11 Zusammensetzung (Art. 17 Abs. 1 BGG)
 
-gerichts einberufen.
-3 Die Mitglieder des Gesamtgerichts werden zu den Sitzungen schriftlich eingeladen.
-4 Die Einladung ist in der Regel mindestens fünf Arbeitstage vor dem Sitzungstag
+<sup>1</sup>
 
-zuzustellen. Sie enthält die Traktanden. Allfällige Unterlagen sind der Einladung
-beizufügen oder zur Einsicht aufzulegen.
-Art. 7
+Die Verwaltungskommission setzt sich zusammen aus:
 
-Beschlussfassung
-(Art. 15 Abs. 2 und Art. 21 BGG)
+- a. dem Präsidenten oder der Präsidentin des Bundesgerichts;
+- b. dem Vizepräsidenten oder der Vizepräsidentin des Bundesgerichts;
+- c. einem weiteren ordentlichen Richter oder einer weiteren ordentlichen Richterin.
 
-1 Das Gesamtgericht fasst seine Beschlüsse in der Regel auf dem Zirkulationsweg.
-2 Die
+<sup>2</sup> Die Mitglieder der Verwaltungskommission werden von der Mitarbeit in ihren Abteilungen ausreichend entlastet.
 
-Beschlussfassung auf dem Zirkulationsweg ist ausgeschlossen, wenn eine
-Abteilung oder mindestens fünf Mitglieder des Gesamtgerichts die Diskussion eines
-Geschäfts verlangen.
-Art. 8
+###### Art. 12 Aufgaben (Art. 15 Abs. 1 Bst. d und f, 17 Abs. 4 BGG)
 
-Geheime Wahlen und Abstimmungen
-(Art. 21 BGG)
+<sup>1</sup>
 
-Wahlen und Abstimmungen werden an den Sitzungen des Gesamtgerichts geheim
-durchgeführt, wenn die Verwaltungskommission oder mindestens fünf Mitglieder des
-Gesamtgerichts dies verlangen.
+Die Verwaltungskommission nimmt die Aufgaben gemäss den Artikeln 15 Absatz 1 Buchstaben d und f sowie 17 Absatz 4 BGG wahr. Sie ist zuständig für vorübergehende Entlastungsmassnahmen, insbesondere für:[^5]
 
-3. Abschnitt: Präsidentenkonferenz
-Art. 9
+- a. die Anordnung des über den Einzelfall hinausgehenden Einsatzes eines Richters oder einer Richterin in einer anderen Abteilung (Art. 18 Abs. 3 BGG);
+- b. die Zuteilung von nebenamtlichen Richtern und Richterinnen sowie von Gerichtsschreibern und Gerichtsschreiberinnen auf eine andere Abteilung auch ausserhalb der ordentlichen zweijährigen Organisationsperiode;
+- c.[^6] die Umteilung von Sachgebieten oder von Gruppen von Geschäften zur Ausgleichung der Geschäftslast zwischen den Abteilungen.
 
-Aufgaben
-(Art. 16 BGG)
+<sup>2</sup> Bevor die Verwaltungskommission Entscheide gemäss Absatz 1 trifft, hört sie die Präsidentenkonferenz an. Vor einem Entscheid gemäss Absatz 1 Buchstabe a und b hört sie zusätzlich die betroffene Person an.
 
-1 Die Präsidentenkonferenz nimmt die Aufgaben gemäss Artikel 16 BGG wahr.
-2 Sie koordiniert die Rechtsprechung unter den Abteilungen, soweit die Koordination
+<sup>3</sup> Die Verwaltungskommission bereitet den Geschäftsbericht zuhanden des Gesamtgerichts vor.
 
-nicht gemäss Artikel 23 BGG Sache der vereinigten Abteilungen ist (Art. 37 dieses
-Reglements).
-3 Die
+### 5. Abschnitt: Stab der Leitungsorgane
 
-ordentlichen Richter und Richterinnen melden als koordinationsbedürftig
-erkannte Rechtsfragen der Präsidentenkonferenz.
-Art. 10
+###### Art. 13 Generalsekretär oder Generalsekretärin (Art. 17 Abs. 2 und Art. 26 BGG)
 
-Zusammenarbeit mit anderen Organen
-(Art. 16 Abs. 2 und 17 Abs. 4 BGG)
+<sup>1</sup> Der Generalsekretär oder die Generalsekretärin führt die Sekretariate des Gesamtgerichts, der Präsidentenkonferenz sowie der Verwaltungskommission.
 
-1 Die
+<sup>2</sup> Er oder sie nimmt an den Sitzungen dieser drei Leitungsorgane mit beratender Stimme teil.
 
-Präsidentenkonferenz unterbreitet der Verwaltungskommission und dem
-Generalsekretariat die gemeinsamen Bedürfnisse der Abteilungen.
+<sup>3</sup> Er oder sie bereitet die Beschlüsse der Leitungsorgane vor und vollzieht diese, soweit hierfür nicht die Abteilungen zuständig sind.
 
-2 Der Präsident oder die Präsidentin des Bundesgerichts wirkt an den Sitzungen und
-Beschlüssen der Präsidentenkonferenz mit beratender Stimme mit.4
+<sup>4</sup> Der Generalsekretär oder die Generalsekretärin und der Stellvertreter oder die Stellvertreterin werden durch die Verwaltungskommission auf getreue Amtserfüllung vereidigt. Statt des Eids kann ein Gelübde abgelegt werden.
 
-4
+### 6. Abschnitt: Unterschrift und Protokolle
 
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
+###### Art. 14 Unterschrift (Art. 13 BGG)
 
-3
+<sup>1</sup> In Geschäften, die in die Zuständigkeit des Gesamtgerichts oder der Verwaltungskommission fallen, zeichnen der Präsident oder die Präsidentin des Bundesgerichts und der Generalsekretär oder die Generalsekretärin gemeinsam.
 
-173.110.131
+<sup>2</sup> In Geschäften, die in die Zuständigkeit der Präsidentenkonferenz fallen, zeichnen der oder die Vorsitzende der Präsidentenkonferenz und der Generalsekretär oder die Generalsekretärin gemeinsam.
 
-Eidgenössische richterliche Behörden
+<sup>3</sup> In Geschäften, die in die alleinige Zuständigkeit des Präsidenten oder der Präsidentin des Bundesgerichts fallen, zeichnet dieser oder diese allein.
 
-4. Abschnitt: Verwaltungskommission
-Art. 11
+###### Art. 15 Protokolle (Art. 13 BGG)
 
-Zusammensetzung
-(Art. 17 Abs. 1 BGG)
+Die Protokolle der Sitzungen des Gesamtgerichts, der Verwaltungskommission und der Präsidentenkonferenz stehen den ordentlichen Richtern und Richterinnen jederzeit zur Einsicht offen.
 
-1 Die Verwaltungskommission setzt sich zusammen aus:
+## 2. Kapitel: Nebenamtliche Richter und Richterinnen
 
-a.
+###### Art. 16 Zuteilung und Einsatz (Art. 22 BGG)
 
-dem Präsidenten oder der Präsidentin des Bundesgerichts;
+<sup>1</sup> Die Zuteilung der nebenamtlichen Richter und Richterinnen auf die Abteilungen richtet sich nach ihren besonderen Kenntnissen, ihrer Amtssprache sowie nach der Arbeitsbelastung und den Bedürfnissen der Abteilungen.
 
-b.
+<sup>2</sup> Bei der Zuteilung sind die Vertretung der Geschlechter und die Verfügbarkeit der nebenamtlichen Richter und Richterinnen angemessen zu berücksichtigen.
 
-dem Vizepräsidenten oder der Vizepräsidentin des Bundesgerichts;
+<sup>3</sup> Der Einsatz der nebenamtlichen Richter und Richterinnen in den einzelnen Abteilungen wird durch die Präsidenten und Präsidentinnen der Abteilungen bestimmt.
 
-c.
+###### Art. 17 Entschädigung (Art. 13 BGG)
 
-einem weiteren ordentlichen Richter oder einer weiteren ordentlichen Richterin.
+<sup>1</sup> Für die Entschädigung der nebenamtlichen Richter und Richterinnen gilt die Verordnung der Bundesversammlung betreffend die Taggelder der nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütungen für Dienstreisen der Bundesrichter und Bundesrichterinnen[^7].
 
-2 Die Mitglieder der Verwaltungskommission werden von der Mitarbeit in ihren
+<sup>2</sup> Die Verwaltungskommission regelt die Einzelheiten in einer Weisung.
 
-Abteilungen ausreichend entlastet.
-Art. 12
+## 3. Kapitel: Nebenbeschäftigungen der ordentlichen Richter und Richterinnen
 
-Aufgaben
-(Art. 15 Abs. 1 Bst. d und f, 17 Abs. 4 BGG)
+###### Art. 18 Grundsätze (Art. 6 und 7 BGG)
 
-1 Die Verwaltungskommission nimmt die Aufgaben gemäss den Artikeln 15 Absatz 1
+<sup>1</sup> Ordentliche Richter und Richterinnen können Nebenbeschäftigungen ausüben, soweit diese die Unabhängigkeit und das Ansehen des Gerichts sowie des betreffenden Richters oder der betreffenden Richterin nicht beeinträchtigen.
 
-Buchstaben d und f sowie 17 Absatz 4 BGG wahr. Sie ist zuständig für vorübergehende Entlastungsmassnahmen, insbesondere für:5
-a.
+<sup>2</sup> Nebenbeschäftigungen dürfen die Erfüllung der Amtspflichten in keiner Weise behindern.
 
-die Anordnung des über den Einzelfall hinausgehenden Einsatzes eines
-Richters oder einer Richterin in einer anderen Abteilung (Art. 18 Abs. 3
-BGG);
+###### Art. 19 Bewilligungspflicht (Art. 7 Abs. 2 BGG)
 
-b.
+<sup>1</sup>
 
-die Zuteilung von nebenamtlichen Richtern und Richterinnen sowie von Gerichtsschreibern und Gerichtsschreiberinnen auf eine andere Abteilung auch
-ausserhalb der ordentlichen zweijährigen Organisationsperiode;
+Folgende Nebenbeschäftigungen können bewilligt werden:
 
-c.6 die Umteilung von Sachgebieten oder von Gruppen von Geschäften zur
-Ausgleichung der Geschäftslast zwischen den Abteilungen.
-2 Bevor die Verwaltungskommission Entscheide gemäss Absatz 1 trifft, hört sie die
+- a. Mitwirkung in Schiedsgerichten, Rechtsprechungsorganen und Expertenkommissionen sowie Mandate für Mediationen und Gutachten, soweit ein öffentliches Interesse besteht;
+- b. punktuelle Lehraufträge, Herausgabe von Kommentaren, Publikationsreihen und Fachzeitschriften;
+- c. Mitwirkung in Organen von Vereinigungen, Stiftungen oder anderen nicht wirtschaftlichen Organisationen.
 
-Präsidentenkonferenz an. Vor einem Entscheid gemäss Absatz 1 Buchstabe a und b
-hört sie zusätzlich die betroffene Person an.
-3 Die Verwaltungskommission bereitet den Geschäftsbericht zuhanden des Gesamt-
+<sup>2</sup> Keine Bewilligung benötigt, wer Bücher oder Aufsätze verfassen, Vorträge halten oder an Kongressen und Fachtagungen teilnehmen will.
 
-gerichts vor.
+###### Art. 20 Bewilligungsverfahren (Art. 17 Abs. 4 Bst. h BGG)
 
-5
-6
+<sup>1</sup> Wer einer bewilligungspflichtigen Nebenbeschäftigung nachgehen will, reicht beim Abteilungspräsidenten oder bei der Abteilungspräsidentin ein Bewilligungsgesuch ein.
 
-4
+<sup>2</sup> Das Gesuch muss alle notwendigen Angaben über Art und Gegenstand der Nebenbeschäftigung sowie über den Zeitaufwand, der voraussichtlich damit verbunden sein wird, enthalten.
 
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
+<sup>3</sup> Der Abteilungspräsident oder die Abteilungspräsidentin leitet das Gesuch zur Stellungnahme an die Präsidentenkonferenz und zum Entscheid an die Verwaltungskommission weiter.
 
-Bundesgericht. Reglement
+###### Art. 21 Kontrolle (Art. 13 BGG)
 
-173.110.131
+<sup>1</sup> Der Generalsekretär oder die Generalsekretärin führt eine Liste der erteilten Bewilligungen.
 
-5. Abschnitt: Stab der Leitungsorgane
-Art. 13
+<sup>2</sup> Die Verwaltungskommission kann von den Richtern und Richterinnen Auskunft über die zeitliche Beanspruchung und die erhaltenen Entschädigungen verlangen.
 
-Generalsekretär oder Generalsekretärin
-(Art. 17 Abs. 2 und Art. 26 BGG)
+<sup>3</sup> Die Beendigung einer Nebenbeschäftigung ist der Verwaltungskommission und dem Abteilungspräsidenten oder der Abteilungspräsidentin mitzuteilen.
 
-1 Der Generalsekretär oder die Generalsekretärin führt die Sekretariate des Gesamt-
+###### Art. 22 Entgelt für Dienstleistungen (Art. 13 BGG)
 
-gerichts, der Präsidentenkonferenz sowie der Verwaltungskommission.
-2 Er oder sie nimmt an den Sitzungen dieser drei Leitungsorgane mit beratender
+<sup>1</sup> Werden Dienstleistungen des Gerichts in Anspruch genommen, so ist ein angemessenes Entgelt zu entrichten.
 
-Stimme teil.
-3 Er oder sie bereitet die Beschlüsse der Leitungsorgane vor und vollzieht diese,
+<sup>2</sup> Der Generalsekretär oder die Generalsekretärin legt das Entgelt im Einzelfall fest.
 
-soweit hierfür nicht die Abteilungen zuständig sind.
-4 Der Generalsekretär oder die Generalsekretärin und der Stellvertreter oder die
+###### Art. 23 Ablieferungspflicht (Art. 13 BGG)
 
-Stellvertreterin werden durch die Verwaltungskommission auf getreue Amtserfüllung
-vereidigt. Statt des Eids kann ein Gelübde abgelegt werden.
+Übersteigt die Gesamtheit der Entschädigungen, Ersatz von Auslagen eingeschlossen, aus bewilligten und bewilligungsfreien Nebenbeschäftigungen 10 000 Franken pro Jahr, ist der überschiessende Betrag der Kasse des Bundesgerichts zu überweisen.
 
-6. Abschnitt: Unterschrift und Protokolle
-Art. 14
+## 4. Kapitel: Konfliktregelung
 
-Unterschrift
-(Art. 13 BGG)
+###### Art. 24 Interne Schlichtung (Art. 15 Abs. 1 Bst. a BGG)
 
-1 In Geschäften, die in die Zuständigkeit des Gesamtgerichts oder der Verwaltungs-
+<sup>1</sup> Streitigkeiten zwischen Mitgliedern des Gerichts werden nach Möglichkeit gerichtsintern beigelegt.[^8]
 
-kommission fallen, zeichnen der Präsident oder die Präsidentin des Bundesgerichts
-und der Generalsekretär oder die Generalsekretärin gemeinsam.
-2 In Geschäften, die in die Zuständigkeit der Präsidentenkonferenz fallen, zeichnen
-der oder die Vorsitzende der Präsidentenkonferenz und der Generalsekretär oder die
-Generalsekretärin gemeinsam.
-3 In Geschäften, die in die alleinige Zuständigkeit des Präsidenten oder der Präsiden-
+<sup>2</sup> Bei Streitigkeiten suchen die Beteiligten zunächst das Gespräch unter sich und sodann innerhalb der betroffenen Abteilungen.
 
-tin des Bundesgerichts fallen, zeichnet dieser oder diese allein.
-Art. 15
+<sup>3</sup> Führen diese Gespräche nicht zum Ziel, so wird die Angelegenheit dem Präsidenten oder der Präsidentin des Bundesgerichts unterbreitet. Er oder sie zieht bei Bedarf die Verwaltungskommission bei. Diese trifft die geeigneten Vorkehren.
 
-Protokolle
-(Art. 13 BGG)
+###### Art. 25 Oberaufsicht (Art. 3 Abs. 1 BGG)
 
-Die Protokolle der Sitzungen des Gesamtgerichts, der Verwaltungskommission und
-der Präsidentenkonferenz stehen den ordentlichen Richtern und Richterinnen jederzeit zur Einsicht offen.
+Scheitern sämtliche internen Versuche zur Beilegung der Streitigkeit und handelt es sich um eine wesentliche Angelegenheit, die im Rahmen der Oberaufsicht von Bedeutung sein kann, so informiert die Verwaltungskommission die Bundesversammlung.
 
-2. Kapitel: Nebenamtliche Richter und Richterinnen
-Art. 16
+# 2. Titel: Organisation der Rechtsprechung
 
-Zuteilung und Einsatz
-(Art. 22 BGG)
+## 1. Kapitel: Abteilungen
 
-1 Die Zuteilung der nebenamtlichen Richter und Richterinnen auf die Abteilungen
+### 1. Abschnitt: Allgemeine Bestimmungen
 
-richtet sich nach ihren besonderen Kenntnissen, ihrer Amtssprache sowie nach der
-Arbeitsbelastung und den Bedürfnissen der Abteilungen.
-5
+###### Art. 26 Zahl und Zusammensetzung (Art. 18 BGG)
 
-173.110.131
+<sup>1</sup>
 
-Eidgenössische richterliche Behörden
+Das Bundesgericht besteht aus folgenden sieben Abteilungen:
 
-2 Bei der Zuteilung sind die Vertretung der Geschlechter und die Verfügbarkeit der
+- a. zwei öffentlich-rechtlichen Abteilungen;
+- b. zwei zivilrechtlichen Abteilungen;
+- c. einer strafrechtlichen Abteilung;
+- d. zwei sozialrechtlichen Abteilungen.
 
-nebenamtlichen Richter und Richterinnen angemessen zu berücksichtigen.
-3 Der Einsatz der nebenamtlichen Richter und Richterinnen in den einzelnen Abtei-
+<sup>2</sup> Die beiden öffentlich-rechtlichen Abteilungen, die beiden zivilrechtlichen Abteilungen und die strafrechtliche Abteilung befinden sich in Lausanne. Die beiden sozialrechtlichen Abteilungen haben ihren Standort in Luzern.
 
-lungen wird durch die Präsidenten und Präsidentinnen der Abteilungen bestimmt.
-Art. 17
+<sup>3</sup> Die Abteilungen setzen sich aus vier bis sechs ordentlichen Richtern oder Richterinnen zusammen.[^9]
 
-Entschädigung
-(Art. 13 BGG)
+<sup>4</sup> Den Abteilungen mit sechs Mitgliedern werden zwei französischsprachige Richter oder Richterinnen zugeteilt, den Abteilungen mit fünf Mitgliedern ein oder zwei französischsprachige Richter oder Richterinnen.[^10]
 
-1 Für die Entschädigung der nebenamtlichen Richter und Richterinnen gilt die Ver-
+<sup>5</sup> Einer Abteilung wird nicht mehr als ein italienischsprachiger Richter oder eine italienischsprachige Richterin zugeteilt.[^11]
 
-ordnung der Bundesversammlung betreffend die Taggelder der nebenamtlichen
-Bundesrichter und Bundesrichterinnen sowie die Vergütungen für Dienstreisen der
-Bundesrichter und Bundesrichterinnen7.
-2 Die Verwaltungskommission regelt die Einzelheiten in einer Weisung.
+###### Art. 27 Organisation (Art. 18 BGG)
 
-3. Kapitel: Nebenbeschäftigungen der ordentlichen Richter und
-Richterinnen
-Art. 18
+Die Abteilungen organisieren sich selbst, soweit die Organisation nicht durch das BGG und durch dieses Reglement vorgegeben ist.
 
-Grundsätze
-(Art. 6 und 7 BGG)
+###### Art. 28 Umteilungen und Vakanzen (Art. 18 BGG)
 
-1 Ordentliche
+<sup>1</sup> Gesuche um Umteilung in eine andere Abteilung sind an die Verwaltungskommission zu richten. Diese lädt die betroffenen Abteilungen zur Stellungnahme ein.
 
-Richter und Richterinnen können Nebenbeschäftigungen ausüben,
-soweit diese die Unabhängigkeit und das Ansehen des Gerichts sowie des betreffenden Richters oder der betreffenden Richterin nicht beeinträchtigen.
+<sup>2</sup> Vor Ablauf einer Zweijahresperiode ist eine Umteilung in eine andere Abteilung nur bei einer Vakanz oder aus wichtigen Gründen möglich.
 
-2 Nebenbeschäftigungen dürfen die Erfüllung der Amtspflichten in keiner Weise
+<sup>3</sup> Bei Vakanzen prüft die Verwaltungskommission, ob die frei gewordene Richterstelle durch eine interne Umteilung besetzt wird. Sie teilt das Ergebnis der Gerichtskommission mit.
 
-behindern.
-Art. 19
+### 2. Abschnitt: Die sieben Abteilungen
 
-Bewilligungspflicht
-(Art. 7 Abs. 2 BGG)
+###### Art. 29 Erste öffentlich-rechtliche Abteilung (Art. 22 BGG)
 
-1 Folgende Nebenbeschäftigungen können bewilligt werden:
+<sup>1</sup>
 
-a.
+Die Erste öffentlich-rechtliche Abteilung behandelt die Beschwerden in öffentlich-rechtlichen Angelegenheiten und die subsidiären Verfassungsbeschwerden, die folgende Rechtsgebiete betreffen:
 
-Mitwirkung in Schiedsgerichten, Rechtsprechungsorganen und Expertenkommissionen sowie Mandate für Mediationen und Gutachten, soweit ein
-öffentliches Interesse besteht;
+- a. Enteignungen;
+- b.
+  raumbezogene Materien, namentlich:
+  - 1. Raumplanung und Baurecht,
+  - 2. Umweltschutz, Gewässerschutz, Wald, Natur- und Heimatschutz,
+  - 3. öffentliche Werke,
+  - 4. Meliorationen,
+  - 5. mit Raumplanung verbundene Bauförderung,
+  - 6. Wanderwege;
+- c. politische Rechte;
+- d. internationale Rechtshilfe in Strafsachen;
+- e. Strassenverkehr;
+- f. Bürgerrecht.
+- g.[^12] ...
 
-b.
+<sup>2</sup>
 
-punktuelle Lehraufträge, Herausgabe von Kommentaren, Publikationsreihen
-und Fachzeitschriften;
+Sofern die Streitsache keinem anderen Rechtsgebiet zugeordnet werden kann, behandelt die Erste öffentlich-rechtliche Abteilung die Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiären Verfassungsbeschwerden, die folgende Grundrechte betreffen:
 
-c.
+- a. Rechtsgleichheit (Art. 8 der Bundesverfassung, BV[^13]);
+- b. Schutz vor Willkür und Wahrung von Treu und Glauben (Art. 9 BV);
+- c. Recht auf Leben und persönliche Freiheit (Art. 10 BV);
+- d. Schutz der Privatsphäre, Recht auf Ehe und Familie, Meinungs- und Informationsfreiheit, Medienfreiheit (Art. 13, 14, 16 und 17 BV);
+- e. Kunstfreiheit, Versammlungsfreiheit, Vereinigungsfreiheit (Art. 21–23 BV);
+- f. die Eigentumsgarantie (Art. 26 BV);
+- g. Allgemeine Verfahrensgarantien, Rechtsweggarantie, gerichtliche Verfahren, Freiheitsentzug (Art. 29–31 BV).
 
-Mitwirkung in Organen von Vereinigungen, Stiftungen oder anderen nicht
-wirtschaftlichen Organisationen.
+<sup>3</sup> Die Erste öffentlich-rechtliche Abteilung behandelt Beschwerden in Strafsachen gegen strafprozessuale Zwischenentscheide.[^14]
 
-2 Keine Bewilligung benötigt, wer Bücher oder Aufsätze verfassen, Vorträge halten
+<sup>4</sup> Sie behandelt auf Klage Kompetenzkonflikte zwischen Bundesbehörden und kantonalen Behörden (Art. 120 Abs. 1 Bst. a BGG) sowie die öffentlich-rechtlichen Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120 Abs. 1 Bst. b BGG).
 
-oder an Kongressen und Fachtagungen teilnehmen will.
+###### Art. 30 Zweite öffentlich-rechtliche Abteilung (Art. 22 BGG)
 
-7
+<sup>1</sup>
 
-6
+Die Zweite öffentlich-rechtliche Abteilung behandelt die Beschwerden in öffentlich-rechtlichen Angelegenheiten und die subsidiären Verfassungsbeschwerden, die folgende Rechtsgebiete betreffen:
 
-Botschaft des BR vom 8. Dez. 2006 zur V der BVers betreffend die Taggelder der
-nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütung für amtliche
-Reisen der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen
-(BBl 2007 187)
+- a. Ausländerrecht;
+- b. Steuern und Abgaben;
+- c.
+  öffentliches Wirtschaftsrecht und sonstiges Verwaltungsrecht, soweit es nicht einer anderen Abteilung zugewiesen ist, namentlich:
+  - 1. Staatshaftung (ohne medizinische Tätigkeit und ohne Ansprüche nach strafprozessualen Normen über Entschädigungen),
+  - 2. Bildungsrecht,
+  - 3. Erwerb von Grundstücken durch Personen im Ausland,
+  - 4. Filmwesen,
+  - 5. Tierschutz,
+  - 6. Subventionen,
+  - 7. Konzessionen und Monopole,
+  - 8. öffentliches Beschaffungswesen,
+  - 9. Energie (Lieferung von Wasser und Elektrizität),
+  - 10. Verkehrsbetriebsbewilligungen,
+  - 11. Transport: Strassen, Eisenbahn, Luftverkehr, Schifffahrt (alle ausgenommen Planung, Enteignung oder Bau von Anlagen)
+  - 12. Post,
+  - 13. Radio und Fernsehen,
+  - 14. Gesundheit und Lebensmittelpolizei,
+  - 15. öffentliches Arbeitsrecht,
+  - 16. Landwirtschaft,
+  - 17. Jagd und Fischerei,
+  - 18. Lotterie und Glücksspiele,
+  - 19. Aufsicht über Banken, Versicherungen, Börsen, Kartelle und Preisüberwachung,
+  - 20. Aussenhandel,
+  - 21. freie Berufe.
 
-Bundesgericht. Reglement
+<sup>2</sup>
 
-Art. 20
+Sofern die Streitsache keinem anderen Rechtsgebiet zugeordnet werden kann, behandelt die Zweite öffentlich-rechtliche Abteilung die Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiären Verfassungsbeschwerden, die folgende Grundrechte betreffen:
 
-173.110.131
+- a. Schutz der Kinder und Jugendlichen (Art. 11 BV[^15]);
+- b. Glaubens- und Gewissensfreiheit (Art. 15 BV);
+- c. Sprachenfreiheit (Art. 18 BV);
+- d. Anspruch auf Grundschulunterricht (Art. 19 BV);
+- e. Wissenschaftsfreiheit (Art. 20 BV);
+- f. Niederlassungsfreiheit (Art. 24 BV);
+- g. Wirtschaftsfreiheit (Art. 27 BV);
+- h. Koalitionsfreiheit (Art. 28 BV).
 
-Bewilligungsverfahren
-(Art. 17 Abs. 4 Bst. h BGG)
+<sup>3</sup> Die Zweite öffentlich-rechtliche Abteilung behandelt auf Klage Ansprüche auf Schadenersatz und Genugtuung aus der Amtstätigkeit von Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–c des Verantwortlichkeitsgesetzes vom 14. März 1958[^16] (Art. 120 Abs. 1 Bst. c BGG).
 
-1 Wer einer bewilligungspflichtigen Nebenbeschäftigung nachgehen will, reicht beim
+###### Art. 31 Erste zivilrechtliche Abteilung (Art. 22 BGG)
 
-Abteilungspräsidenten oder bei der Abteilungspräsidentin ein Bewilligungsgesuch
-ein.
-2 Das Gesuch muss alle notwendigen Angaben über Art und Gegenstand der Ne-
+<sup>1</sup>
 
-benbeschäftigung sowie über den Zeitaufwand, der voraussichtlich damit verbunden
-sein wird, enthalten.
-3 Der
+Die Erste zivilrechtliche Abteilung behandelt die Beschwerden in Zivilsachen und die subsidiären Verfassungsbeschwerden, welche folgende Rechtsgebiete betreffen:
 
-Abteilungspräsident oder die Abteilungspräsidentin leitet das Gesuch zur
-Stellungnahme an die Präsidentenkonferenz und zum Entscheid an die Verwaltungskommission weiter.
-Art. 21
+- a. Schuldrecht;
+- b. Versicherungsvertrag;
+- c. ausservertragliches Haftpflichtrecht (auch nach Spezialgesetzen);
+- d. medizinische Staatshaftung;
+- e. privates Wettbewerbsrecht;
+- f. Immaterialgüterrecht;
+- g.[^17] internationale Schiedsgerichtsbarkeit;
+- h. Registersachen und Entscheide über die Anerkennung und Vollstreckung von Entscheiden sowie über die Rechtshilfe in Zivilsachen gemäss Artikel 72 Absatz 2 Buchstabe b Ziffern 1 und 2 BGG in den Rechtsgebieten nach den Buchstaben a–g.
 
-Kontrolle
-(Art. 13 BGG)
+<sup>2</sup> Die Erste zivilrechtliche Abteilung behandelt auf Klage die zivilrechtlichen Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120 Abs. 1 Bst. b BGG) sowie in ihrem sachlichen Zuständigkeitsbereich Beschwerden in öffentlich-rechtlichen Angelegenheiten gegen kantonale Erlasse (Art. 82 Bst. b BGG) und Beschwerden gegen Schiedssprüche gemäss Artikel 389 der Zivilprozessordnung[^18] (ZPO).[^19]
 
-1 Der Generalsekretär oder die Generalsekretärin führt eine Liste der erteilten Bewil-
+###### Art. 32 Zweite zivilrechtliche Abteilung (Art. 22 BGG)
 
-ligungen.
-2 Die Verwaltungskommission kann von den Richtern und Richterinnen Auskunft
+<sup>1</sup>
 
-über die zeitliche Beanspruchung und die erhaltenen Entschädigungen verlangen.
-3 Die Beendigung einer Nebenbeschäftigung ist der Verwaltungskommission und
+Die Zweite zivilrechtliche Abteilung behandelt die Beschwerden in Zivilsachen und die subsidiären Verfassungsbeschwerden, die folgende Rechtsgebiete betreffen:
 
-dem Abteilungspräsidenten oder der Abteilungspräsidentin mitzuteilen.
-Art. 22
+- a.
+  Zivilgesetzbuch:
+  - 1. Personenrecht,
+  - 2. Familienrecht,
+  - 3. Erbrecht,
+  - 4. Sachenrecht;
+- b. bäuerliches Bodenrecht;
+- c. Schuldbetreibung und Konkurs;
+- d. Registersachen und Entscheide über die Anerkennung und Vollstreckung von Entscheiden sowie über die Rechtshilfe in Zivilsachen gemäss Artikel 72 Absatz 2 Buchstabe b BGG in den Rechtsgebieten nach Buchstaben a und c dieses Absatzes.
 
-Entgelt für Dienstleistungen
-(Art. 13 BGG)
+<sup>2</sup> Die Zweite zivilrechtliche Abteilung behandelt auf Klage die zivilrechtlichen Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120 Abs. 1 Bst. b BGG) sowie in ihrem sachlichen Zuständigkeitsbereich Beschwerden in öffentlich-rechtlichen Angelegenheiten gegen kantonale Erlasse (Art. 82 Bst. b BGG) und Beschwerden gegen Schiedssprüche gemäss Artikel 389 ZPO[^20].[^21]
 
-1 Werden Dienstleistungen des Gerichts in Anspruch genommen, so ist ein ange-
+###### Art. 33 Strafrechtliche Abteilung (Art. 22 BGG)
 
-messenes Entgelt zu entrichten.
-2 Der Generalsekretär oder die Generalsekretärin legt das Entgelt im Einzelfall fest.
+Die Strafrechtliche Abteilung behandelt die Beschwerden in Strafsachen sowie Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiäre Verfassungsbeschwerden in Strafsachen betreffend:[^22]
 
-Art. 23
+- a. materielles Strafrecht (einschliesslich Straf- und Massnahmenvollzug);
+- b. Strafprozessrecht (ohne die Beschwerden gegen strafprozessuale Zwischenentscheide);
+- c.[^23] strafprozessuale Beschwerden gegen Endentscheide (einschliesslich Nichtanhandnahmeverfügungen und Verfahrenseinstellungen).
 
-Ablieferungspflicht
-(Art. 13 BGG)
+###### Art. 34 Erste sozialrechtliche Abteilung (Art. 22 BGG)
 
-Übersteigt die Gesamtheit der Entschädigungen, Ersatz von Auslagen eingeschlossen,
-aus bewilligten und bewilligungsfreien Nebenbeschäftigungen 10 000 Franken pro
-Jahr, ist der überschiessende Betrag der Kasse des Bundesgerichts zu überweisen.
+Die Erste sozialrechtliche Abteilung behandelt die Beschwerden in öffentlich-rechtlichen Angelegenheiten und die subsidiären Verfassungsbeschwerden, die folgende Rechtsgebiete betreffen:
 
-7
+- a. Invalidenversicherung;
+- b.[^24] Unfallversicherung;
+- c.[^25] Arbeitslosenversicherung;
+- d.[^26] kantonale Sozialversicherung;
+- e.[^27] Familienzulagen;
+- f.[^28] Sozialhilfe und Hilfe in Notlagen gemäss Art. 12 BV[^29];
+- g.[^30] Militärversicherung;
+- h.[^31] Personal im öffentlichen Dienst.
 
-173.110.131
-
-Eidgenössische richterliche Behörden
-
-4. Kapitel: Konfliktregelung
-Art. 24
-
-Interne Schlichtung
-(Art. 15 Abs. 1 Bst. a BGG)
-
-1 Streitigkeiten zwischen Mitgliedern des Gerichts werden nach Möglichkeit gerichts-
-
-intern beigelegt.8
-2 Bei Streitigkeiten suchen die Beteiligten zunächst das Gespräch unter sich und
-
-sodann innerhalb der betroffenen Abteilungen.
-3 Führen diese Gespräche nicht zum Ziel, so wird die Angelegenheit dem Präsidenten
-
-oder der Präsidentin des Bundesgerichts unterbreitet. Er oder sie zieht bei Bedarf die
-Verwaltungskommission bei. Diese trifft die geeigneten Vorkehren.
-Art. 25
-
-Oberaufsicht
-(Art. 3 Abs. 1 BGG)
-
-Scheitern sämtliche internen Versuche zur Beilegung der Streitigkeit und handelt es
-sich um eine wesentliche Angelegenheit, die im Rahmen der Oberaufsicht von
-Bedeutung sein kann, so informiert die Verwaltungskommission die Bundesversammlung.
-
-2. Titel: Organisation der Rechtsprechung
-1. Kapitel: Abteilungen
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 26
-
-Zahl und Zusammensetzung
-(Art. 18 BGG)
-
-1 Das Bundesgericht besteht aus folgenden sieben Abteilungen:
-
-a.
-
-zwei öffentlich-rechtlichen Abteilungen;
-
-b.
-
-zwei zivilrechtlichen Abteilungen;
-
-c.
-
-einer strafrechtlichen Abteilung;
-
-d.
-
-zwei sozialrechtlichen Abteilungen.
-
-2 Die beiden öffentlich-rechtlichen Abteilungen, die beiden zivilrechtlichen Abteilungen und die strafrechtliche Abteilung befinden sich in Lausanne. Die beiden
-sozialrechtlichen Abteilungen haben ihren Standort in Luzern.
-3 Die Abteilungen setzen sich aus fünf bis sechs ordentlichen Richtern oder Richte-
-
-rinnen zusammen.9
-
-8
-9
-
-8
-
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-
-Bundesgericht. Reglement
-
-173.110.131
-
-4 Den Abteilungen mit sechs Mitgliedern werden zwei französischsprachige Richter
-
-oder Richterinnen zugeteilt, den Abteilungen mit fünf Mitgliedern ein oder zwei
-französischsprachige Richter oder Richterinnen.10
-5 Einer Abteilung wird nicht mehr als ein italienischsprachiger Richter oder eine
-
-italienischsprachige Richterin zugeteilt.11
-Art. 27
-
-Organisation
-(Art. 18 BGG)
-
-Die Abteilungen organisieren sich selbst, soweit die Organisation nicht durch das
-BGG und durch dieses Reglement vorgegeben ist.
-Art. 28
-
-Umteilungen und Vakanzen
-(Art. 18 BGG)
-
-1 Gesuche um Umteilung in eine andere Abteilung sind an die Verwaltungskommis-
-
-sion zu richten. Diese lädt die betroffenen Abteilungen zur Stellungnahme ein.
-2 Vor Ablauf einer Zweijahresperiode ist eine Umteilung in eine andere Abteilung nur
-
-bei einer Vakanz oder aus wichtigen Gründen möglich.
-3 Bei Vakanzen prüft die Verwaltungskommission, ob die frei gewordene Richter-
-
-stelle durch eine interne Umteilung besetzt wird. Sie teilt das Ergebnis der Gerichtskommission mit.
-
-2. Abschnitt: Die sieben Abteilungen
-Art. 29
-
-Erste öffentlich-rechtliche Abteilung
-(Art. 22 BGG)
-
-1 Die Erste öffentlich-rechtliche Abteilung behandelt die Beschwerden in öffent-
-
-lich-rechtlichen Angelegenheiten und die subsidiären Verfassungsbeschwerden, die
-folgende Rechtsgebiete betreffen:
-
-10
-11
-
-a.
-
-Enteignungen;
-
-b.
-
-raumbezogene Materien, namentlich:
-1. Raumplanung und Baurecht,
-2. Umweltschutz, Gewässerschutz, Wald, Natur- und Heimatschutz,
-3. öffentliche Werke,
-4. Meliorationen,
-5. mit Raumplanung verbundene Bauförderung,
-6. Wanderwege;
-
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-Eingefügt durch Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-
-9
-
-173.110.131
-
-Eidgenössische richterliche Behörden
-
-c.
-
-politische Rechte;
-
-d.
-
-internationale Rechtshilfe in Strafsachen;
-
-e.
-
-Strassenverkehr;
-
-f.
-
-Bürgerrecht.
-
-g.12 …
-2 Sofern
-
-die Streitsache keinem anderen Rechtsgebiet zugeordnet werden kann,
-behandelt die Erste öffentlich-rechtliche Abteilung die Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiären Verfassungsbeschwerden, die
-folgende Grundrechte betreffen:
-a.
-
-Rechtsgleichheit (Art. 8 der Bundesverfassung, BV13);
-
-b.
-
-Schutz vor Willkür und Wahrung von Treu und Glauben (Art. 9 BV);
-
-c.
-
-Recht auf Leben und persönliche Freiheit (Art. 10 BV);
-
-d.
-
-Schutz der Privatsphäre, Recht auf Ehe und Familie, Meinungs- und Informationsfreiheit, Medienfreiheit (Art. 13, 14, 16 und 17 BV);
-
-e.
-
-Kunstfreiheit, Versammlungsfreiheit, Vereinigungsfreiheit (Art. 21–23 BV);
-
-f.
-
-die Eigentumsgarantie (Art. 26 BV);
-
-g.
-
-Allgemeine Verfahrensgarantien, Rechtsweggarantie, gerichtliche Verfahren,
-Freiheitsentzug (Art. 29–31 BV).
-
-3 Die Erste öffentlich-rechtliche Abteilung behandelt Beschwerden in Strafsachen
-
-gegen strafprozessuale Zwischenentscheide.14
-4 Sie
-
-behandelt auf Klage Kompetenzkonflikte zwischen Bundesbehörden und
-kantonalen Behörden (Art. 120 Abs. 1 Bst. a BGG) sowie die öffentlich-rechtlichen
-Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120
-Abs. 1 Bst. b BGG).
-Art. 30
-
-Zweite öffentlich-rechtliche Abteilung
-(Art. 22 BGG)
-
-1 Die Zweite öffentlich-rechtliche Abteilung behandelt die Beschwerden in öffent-
-
-lich-rechtlichen Angelegenheiten und die subsidiären Verfassungsbeschwerden, die
-folgende Rechtsgebiete betreffen:
-
-12
-13
-14
-
-10
-
-a.
-
-Ausländerrecht;
-
-b.
-
-Steuern und Abgaben;
-
-c.
-
-öffentliches Wirtschaftsrecht und sonstiges Verwaltungsrecht, soweit es nicht
-einer anderen Abteilung zugewiesen ist, namentlich:
-
-Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 6415).
-SR 101
-Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6977).
-
-Bundesgericht. Reglement
-
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-
-173.110.131
-
-Staatshaftung (ohne medizinische Tätigkeit und ohne Ansprüche nach
-strafprozessualen Normen über Entschädigungen),
-Bildungsrecht,
-Erwerb von Grundstücken durch Personen im Ausland,
-Filmwesen,
-Tierschutz,
-Subventionen,
-Konzessionen und Monopole,
-öffentliches Beschaffungswesen,
-Energie (Lieferung von Wasser und Elektrizität),
-Verkehrsbetriebsbewilligungen,
-Transport: Strassen, Eisenbahn, Luftverkehr, Schifffahrt (alle ausgenommen Planung, Enteignung oder Bau von Anlagen)
-Post,
-Radio und Fernsehen,
-Gesundheit und Lebensmittelpolizei,
-öffentliches Arbeitsrecht,
-Landwirtschaft,
-Jagd und Fischerei,
-Lotterie und Glücksspiele,
-Aufsicht über Banken, Versicherungen, Börsen, Kartelle und Preisüberwachung,
-Aussenhandel,
-freie Berufe.
-
-2 Sofern
-
-die Streitsache keinem anderen Rechtsgebiet zugeordnet werden kann,
-behandelt die Zweite öffentlich-rechtliche Abteilung die Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiären Verfassungsbeschwerden, die
-folgende Grundrechte betreffen:
-
-15
-
-a.
-
-Schutz der Kinder und Jugendlichen (Art. 11 BV15);
-
-b.
-
-Glaubens- und Gewissensfreiheit (Art. 15 BV);
-
-c.
-
-Sprachenfreiheit (Art. 18 BV);
-
-d.
-
-Anspruch auf Grundschulunterricht (Art. 19 BV);
-
-e.
-
-Wissenschaftsfreiheit (Art. 20 BV);
-
-f.
-
-Niederlassungsfreiheit (Art. 24 BV);
-
-g.
-
-Wirtschaftsfreiheit (Art. 27 BV);
-
-h.
-
-Koalitionsfreiheit (Art. 28 BV).
-
-SR 101
-
-11
-
-173.110.131
-
-Eidgenössische richterliche Behörden
-
-3 Die Zweite öffentlich-rechtliche Abteilung behandelt auf Klage Ansprüche auf
-
-Schadenersatz und Genugtuung aus der Amtstätigkeit von Personen im Sinne von
-Artikel 1 Absatz 1 Buchstaben a–c des Verantwortlichkeitsgesetzes vom 14. März
-195816 (Art. 120 Abs. 1 Bst. c BGG).
-Art. 31
-
-Erste zivilrechtliche Abteilung
-(Art. 22 BGG)
-
-1 Die Erste zivilrechtliche Abteilung behandelt die Beschwerden in Zivilsachen und
-
-die subsidiären Verfassungsbeschwerden, welche folgende Rechtsgebiete betreffen:
-a.
-
-Schuldrecht;
-
-b.
-
-Versicherungsvertrag;
-
-c.
-
-ausservertragliches Haftpflichtrecht (auch nach Spezialgesetzen);
-
-d.
-
-medizinische Staatshaftung;
-
-e.
-
-privates Wettbewerbsrecht;
-
-f.
-
-Immaterialgüterrecht;
-
-g.17 internationale Schiedsgerichtsbarkeit;
-h.
-
-Registersachen und Entscheide über die Anerkennung und Vollstreckung von
-Entscheiden sowie über die Rechtshilfe in Zivilsachen gemäss Artikel 72
-Absatz 2 Buchstabe b Ziffern 1 und 2 BGG in den Rechtsgebieten nach den
-Buchstaben a–g.
-
-2 Die Erste zivilrechtliche Abteilung behandelt auf Klage die zivilrechtlichen Strei-
-
-tigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120 Abs. 1 Bst.
-b BGG) sowie in ihrem sachlichen Zuständigkeitsbereich Beschwerden in öffentlich-rechtlichen Angelegenheiten gegen kantonale Erlasse (Art. 82 Bst. b BGG) und
-Beschwerden gegen Schiedssprüche gemäss Artikel 389 der Zivilprozessordnung18
-(ZPO).19
-Art. 32
-
-Zweite zivilrechtliche Abteilung
-(Art. 22 BGG)
-
-1 Die Zweite zivilrechtliche Abteilung behandelt die Beschwerden in Zivilsachen und
-
-die subsidiären Verfassungsbeschwerden, die folgende Rechtsgebiete betreffen:
-a.
-
-16
-17
-18
-19
-
-12
-
-Zivilgesetzbuch:
-1. Personenrecht,
-2. Familienrecht,
-3. Erbrecht,
-SR 170.32
-Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6387).
-SR 272
-Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6387).
-
-Bundesgericht. Reglement
-
-4.
-b.
-
-173.110.131
-
-Sachenrecht;
-
-bäuerliches Bodenrecht;
-
-c.
-
-Schuldbetreibung und Konkurs;
-
-d.
-
-Registersachen und Entscheide über die Anerkennung und Vollstreckung von
-Entscheiden sowie über die Rechtshilfe in Zivilsachen gemäss Artikel 72
-Absatz 2 Buchstabe b BGG in den Rechtsgebieten nach Buchstaben a und c
-dieses Absatzes.
-
-2 Die
-
-Zweite zivilrechtliche Abteilung behandelt auf Klage die zivilrechtlichen
-Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120
-Abs. 1 Bst. b BGG) sowie in ihrem sachlichen Zuständigkeitsbereich Beschwerden in
-öffentlich-rechtlichen Angelegenheiten gegen kantonale Erlasse (Art. 82 Bst. b BGG)
-und Beschwerden gegen Schiedssprüche gemäss Artikel 389 ZPO20.21
-
-Art. 33
-
-Strafrechtliche Abteilung
-(Art. 22 BGG)
-
-Die Strafrechtliche Abteilung behandelt die Beschwerden in Strafsachen sowie
-Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiäre Verfassungsbeschwerden in Strafsachen betreffend:22
-a.
-
-materielles Strafrecht (einschliesslich Straf- und Massnahmenvollzug);
-
-b.
-
-Strafprozessrecht (ohne die Beschwerden gegen strafprozessuale Zwischenentscheide);
-
-c.23 strafprozessuale Beschwerden gegen Endentscheide (einschliesslich Nichtanhandnahmeverfügungen und Verfahrenseinstellungen).
-Art. 34
-
-Erste sozialrechtliche Abteilung
-(Art. 22 BGG)
-
-Die Erste sozialrechtliche Abteilung behandelt die Beschwerden in öffentlich-rechtlichen Angelegenheiten und die subsidiären Verfassungsbeschwerden, die folgende
-Rechtsgebiete betreffen:
-a.
-
-Invalidenversicherung;
-
-b.24
-
-Unfallversicherung;
-
-c.25 Arbeitslosenversicherung;
-20
-21
-22
-23
-24
-25
-
-SR 272
-Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6387).
-Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6387).
-Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6977).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-
-13
-
-173.110.131
-
-Eidgenössische richterliche Behörden
-
-d.26 kantonale Sozialversicherung;
-e.27 Familienzulagen;
-f.28 Sozialhilfe und Hilfe in Notlagen gemäss Art. 12 BV29;
-g.30 Militärversicherung;
-h.31 Personal im öffentlichen Dienst.
-Art. 35
-
-Zweite sozialrechtliche Abteilung
-(Art. 22 BGG)
+###### Art. 35 Zweite sozialrechtliche Abteilung (Art. 22 BGG)
 
 Die Zweite sozialrechtliche Abteilung behandelt die Beschwerden in öffentlichrechtlichen Angelegenheiten und die subsidiären Verfassungsbeschwerden, die folgende Rechtsgebiete betreffen:
-a.
 
-Alters- und Hinterlassenenversicherung;
+- a. Alters- und Hinterlassenenversicherung;
+- b. Invalidenversicherung;
+- c. Erwerbsersatzordnung (einschliesslich Mutterschaft);
+- d. Krankenversicherung;
+- e. berufliche Vorsorge (Art. 73 und 74 des BG vom 25. Juni 1982[^32] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge);
+- f.[^33] Ergänzungsleistungen.
 
-b.
+### 3. Abschnitt: Abgrenzung und Zusammenarbeit
 
-Invalidenversicherung;
+###### Art. 36 Abgrenzung der Zuständigkeiten (Art. 22 BGG)
 
-c.
+<sup>1</sup> Für die Zuteilung eines Geschäfts an eine Abteilung ist die Rechtsfrage massgeblich, auf der das Schwergewicht der Entscheidung liegt.
 
-Erwerbsersatzordnung (einschliesslich Mutterschaft);
+<sup>2</sup> Von der reglementarischen Geschäftsverteilung kann im Einzelfall aufgrund der Natur des Geschäfts und seiner Konnexität mit anderen Geschäften abgewichen werden. In diesen Fällen einigen sich die Präsidenten und Präsidentinnen der betroffenen Abteilungen.
 
-d.
+<sup>3</sup> Bei Meinungsverschiedenheit zwischen Abteilungen entscheidet der Präsident oder die Präsidentin des Bundesgerichts.
 
-Krankenversicherung;
+<sup>4</sup> ...[^34]
 
-e.
+###### Art. 37 Vereinigte Abteilungen (Art. 23 BGG)
 
-berufliche Vorsorge (Art. 73 und 74 des BG vom 25. Juni 198232 über die
-berufliche Alters-, Hinterlassenen- und Invalidenvorsorge);
+<sup>1</sup> Der oder die Vorsitzende der Präsidentenkonferenz präsidiert die vereinigten Abteilungen.
 
-f.33 Ergänzungsleistungen.
+<sup>2</sup> Er oder sie bezeichnet ein Mitglied der Präsidentenkonferenz, das einen Bericht über die zu entscheidende Rechtsfrage erstellt. Er oder sie kann weitere Berichterstatter oder Berichterstatterinnen bezeichnen.[^35]
 
-3. Abschnitt: Abgrenzung und Zusammenarbeit
-Art. 36
+<sup>3</sup> Stimmenthaltung ist in den vereinigten Abteilungen nicht zulässig. Der oder die Vorsitzende stimmt mit, wenn er oder sie einer beteiligten Abteilung angehört.
 
-Abgrenzung der Zuständigkeiten
-(Art. 22 BGG)
+<sup>4</sup> Bei Stimmengleichheit bleibt es bei der bisherigen Rechtsprechung. Ist die Rechtsfrage noch nie entschieden worden, so gibt die Stimme des oder der Vorsitzenden den Ausschlag, wenn er oder sie mitstimmt; ansonsten fällt er beziehungsweise sie den Stichentscheid.
 
-1 Für die Zuteilung eines Geschäfts an eine Abteilung ist die Rechtsfrage massgeb-
+<sup>5</sup> Die Präsidentenkonferenz regelt das Verfahren der vereinigten Abteilungen in einer Richtlinie.
 
-lich, auf der das Schwergewicht der Entscheidung liegt.
-2 Von der reglementarischen Geschäftsverteilung kann im Einzelfall aufgrund der
+## 2. Kapitel: Gerichtsschreiber und Gerichtsschreiberinnen
 
-Natur des Geschäfts und seiner Konnexität mit anderen Geschäften abgewichen
+###### Art. 38 Stellung und Aufgaben (Art. 24 BGG)
 
-26
-27
-28
-29
-30
-31
-32
-33
+<sup>1</sup> Jeder ordentliche Richter und jede ordentliche Richterin hat Anrecht auf einen persönlich zugeteilten Gerichtsschreiber oder eine persönlich zugeteilte Gerichtsschreiberin.
 
-14
+<sup>2</sup> Die Gerichtsschreiber und Gerichtsschreiberinnen werden von der Abteilung auf getreue Amtserfüllung vereidigt. Statt des Eids kann ein Gelübde abgelegt werden.
 
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-SR 101
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-SR 831.40
-Eingefügt durch Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
+<sup>3</sup>
 
-Bundesgericht. Reglement
+Sie nehmen folgende Aufgaben wahr:
 
-173.110.131
+- a. Sie wirken mit bei der Instruktion der Fälle.
+- b. Sie erarbeiten Referate unter der Verantwortung eines Richters oder einer Richterin.
+- c. Sie führen das Protokoll an Verhandlungen und Beratungen.
+- d. Sie redigieren die Urteile, Beschlüsse und gerichtlichen Verfügungen.
+- e. Sie teilen das Urteilsdispositiv schriftlich mit, wenn der Entscheid in einer mündlichen Beratung getroffen worden ist (Art. 60 Abs. 2 BGG) oder wenn das Urteil nach der Fällung nicht sofort mitgeteilt werden kann.
+- f. Sie beaufsichtigen die Kanzlei bei der Erledigung der Urteile, Beschlüsse, Protokolle und gerichtlichen Verfügungen, die sie redigiert haben, und unterzeichnen diese, soweit dies vorgesehen ist.
+- g. Sie bearbeiten und anonymisieren die zur Veröffentlichung bestimmten oder an Dritte abzugebenden Urteile.
+- h. Sie vertreten sich gegenseitig und helfen einander aus.
+- i. Sie erfüllen weitere Aufgaben für die Abteilungen oder das Bundesgericht.
 
-werden. In diesen Fällen einigen sich die Präsidenten und Präsidentinnen der betroffenen Abteilungen.
-3 Bei Meinungsverschiedenheit zwischen Abteilungen entscheidet der Präsident oder
+<sup>4</sup> Der Instruktionsrichter oder die Instruktionsrichterin kann einen Gerichtsschreiber oder eine Gerichtsschreiberin ermächtigen, eine Instruktionsverfügung im Namen des Richters beziehungsweise der Richterin zu unterzeichnen.
 
-die Präsidentin des Bundesgerichts.
-4 …34
+###### Art. 39 Beratende Stimme (Art. 24 Abs. 1 zweiter Satz BGG)
 
-Art. 37
+Die Gerichtsschreiber und Gerichtsschreiberinnen können ihre beratende Stimme ausüben:
 
-Vereinigte Abteilungen
-(Art. 23 BGG)
+- a. in der mündlichen Beratung nach der ersten Meinungsäusserung der Richter und Richterinnen;
+- b. im Verfahren auf dem Wege der Aktenzirkulation mit Bemerkungen bei der Erarbeitung des Referates oder, wenn sie daran nicht mitgewirkt haben, nach der Zirkulation bei den Richtern und Richterinnen.
 
-1 Der
+## 3. Kapitel: Spruchkörper, Verfahren und Gerichtsbetrieb
 
-oder die Vorsitzende der Präsidentenkonferenz präsidiert die vereinigten
-Abteilungen.
+### 1. Abschnitt: Spruchkörper
 
-2 Er oder sie bezeichnet ein Mitglied der Präsidentenkonferenz, das einen Bericht über
+###### Art. 40 Bildung der Spruchkörper (Art. 20 und 22 BGG)
 
-die zu entscheidende Rechtsfrage erstellt. Er oder sie kann weitere Berichterstatter
-oder Berichterstatterinnen bezeichnen.35
-3 Stimmenthaltung ist in den vereinigten Abteilungen nicht zulässig. Der oder die
+<sup>1</sup> Der Spruchkörper wird vom Präsidenten oder der Präsidentin der zuständigen Abteilung gebildet.
 
-Vorsitzende stimmt mit, wenn er oder sie einer beteiligten Abteilung angehört.
-4 Bei Stimmengleichheit bleibt es bei der bisherigen Rechtsprechung. Ist die Rechts-
+<sup>2</sup>
 
-frage noch nie entschieden worden, so gibt die Stimme des oder der Vorsitzenden den
-Ausschlag, wenn er oder sie mitstimmt; ansonsten fällt er beziehungsweise sie den
-Stichentscheid.
-5 Die Präsidentenkonferenz regelt das Verfahren der vereinigten Abteilungen in einer
+Er oder sie berücksichtigt neben den zwingenden gesetzlichen Bestimmungen namentlich folgende Kriterien und Umstände:
 
-Richtlinie.
+- a. Ausgewogenheit der Belastung der Richter und Richterinnen; dabei ist den funktionsbedingten Zusatzbelastungen (z. B. Bundesgerichtspräsidium) Rechnung zu tragen;
+- b. Sprache; dabei soll soweit möglich die Muttersprache des Referenten oder der Referentin der Verfahrenssprache entsprechen;
+- c. Mitwirkung von Mitgliedern beiderlei Geschlechts in Fällen, in denen es die Natur der Streitsache als angezeigt erscheinen lässt;
+- d. spezifische Fachkenntnisse in einem bestimmten Bereich;
+- e. Mitwirkung an früheren Entscheiden im gleichen Sachgebiet;
+- f. Abwesenheiten, insbesondere Krankheit, Ferien usw.
 
-2. Kapitel: Gerichtsschreiber und Gerichtsschreiberinnen
-Art. 38
+<sup>3</sup> ...[^36]
 
-Stellung und Aufgaben
-(Art. 24 BGG)
+<sup>4</sup> Konnexe Fälle werden in der Regel vom gleichen Spruchkörper beurteilt.
 
-1 Jeder ordentliche Richter und jede ordentliche Richterin hat Anrecht auf einen
+<sup>5</sup> Hat ein Mitglied einer anderen Abteilung mitzuwirken, so bezeichnet der Präsident oder die Präsidentin der urteilenden Abteilung dieses Mitglied nach dessen Anhörung und im Einverständnis mit dem Präsidenten oder der Präsidenten der Abteilung, der es angehört.
 
-persönlich zugeteilten Gerichtsschreiber oder eine persönlich zugeteilte Gerichtsschreiberin.
-2 Die Gerichtsschreiber und Gerichtsschreiberinnen werden von der Abteilung auf
+###### Art. 41[^37] Grundsatzentscheide der Zweiten sozialrechtlichen Abteilung (Art. 13, 18 Abs. 3 und 20 Abs. 2 BGG)
 
-getreue Amtserfüllung vereidigt. Statt des Eids kann ein Gelübde abgelegt werden.
-3 Sie nehmen folgende Aufgaben wahr:
+<sup>1</sup> An den Grundsatzentscheiden der Zweiten sozialrechtlichen Abteilung wirkt im Turnus ein Mitglied der Ersten sozialrechtlichen Abteilung mit.
 
-34
-35
+<sup>2</sup> Dieser Turnus folgt der Anciennität und schliesst alle Mitglieder der Abteilung ein.
 
-a.
+###### Art. 42[^38] Transparenz und Kontrolle der Bildung der Spruchkörper (Art. 13 BGG)
 
-Sie wirken mit bei der Instruktion der Fälle.
+<sup>1</sup> Die Verwaltungskommission erstattet dem Gesamtgericht gestützt auf die Angaben der Abteilungen jährlich einen Bericht über die Einhaltung von Artikel 40 dieses Reglements.
 
-b.
+<sup>2</sup> Der Generalsekretär oder die Generalsekretärin erhebt statistische Angaben, die den Bericht erleichtern.
 
-Sie erarbeiten Referate unter der Verantwortung eines Richters oder einer
-Richterin.
+<sup>3</sup> Die statistischen Angaben stehen allen ordentlichen Richtern und Richterinnen zur Einsicht offen. Sie werden ihnen in Bezug auf ihre Abteilung vierteljährlich zur Kenntnis gebracht.
 
-c.
+### 2. Abschnitt: Verfahren und Gerichtsbetrieb
 
-Sie führen das Protokoll an Verhandlungen und Beratungen.
+###### Art. 43 Vorbereitung der Sitzungen (Art. 58 BGG)
 
-Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 6415).
-AS 2007 33
+<sup>1</sup> Die Präsidenten und Präsidentinnen der Abteilungen laden zu den Sitzungen mit einer Traktandenliste ein.
 
-15
+<sup>2</sup> Die Traktandenliste wird in der Regel mindestens sechs Arbeitstage vorher verteilt.
 
-173.110.131
+<sup>3</sup> Die Akten der angesetzten Geschäfte werden spätestens mit der Einladung aufgelegt.
 
-Eidgenössische richterliche Behörden
+###### Art. 44 Sitzordnung und Beratung (Art. 58 BGG)
 
-d.
+<sup>1</sup> Bei den Sitzungen nehmen die Richter und Richterinnen ihre Plätze nach ihrem Dienstalter rechts und links von dem oder der Vorsitzenden ein, gleichzeitig Gewählte nach ihrem Lebensalter.
 
-Sie redigieren die Urteile, Beschlüsse und gerichtlichen Verfügungen.
+<sup>2</sup> Bei der Beratung erteilt der oder die Vorsitzende das Wort zuerst dem Referenten oder der Referentin, sodann den übrigen Mitgliedern. Der oder die Vorsitzende spricht zuletzt.
 
-e.
+<sup>3</sup> Wer einen Gegenantrag stellen will, kann dies unmittelbar nach dem Antrag des Referenten oder der Referentin tun.
 
-Sie teilen das Urteilsdispositiv schriftlich mit, wenn der Entscheid in einer
-mündlichen Beratung getroffen worden ist (Art. 60 Abs. 2 BGG) oder wenn
-das Urteil nach der Fällung nicht sofort mitgeteilt werden kann.
+###### Art. 45 Genehmigung der Urteilsbegründung bei Beratung (Art. 58 BGG)
 
-f.
+Wird ein Entscheid in einer Beratung gefällt, so wird die Urteilsbegründung vor der Ausfertigung bei den mitwirkenden Richtern und Richterinnen zur Genehmigung in Zirkulation gesetzt.
 
-Sie beaufsichtigen die Kanzlei bei der Erledigung der Urteile, Beschlüsse,
-Protokolle und gerichtlichen Verfügungen, die sie redigiert haben, und unterzeichnen diese, soweit dies vorgesehen ist.
+###### Art. 46 Nachträgliche Änderungen am Dispositiv und <br>an der Urteilsbegründung im Zirkulationsverfahren (Art. 58 BGG)
 
-g.
+<sup>1</sup> Nach Abschluss der Zirkulation können Änderungen am Dispositiv und an der Urteilsbegründung nur mit dem Einverständnis aller beteiligten Richter und Richterinnen vorgenommen werden; ausgenommen sind geringfügige redaktionelle Änderungen.
 
-Sie bearbeiten und anonymisieren die zur Veröffentlichung bestimmten oder
-an Dritte abzugebenden Urteile.
+<sup>2</sup> In einfachen Fällen oder bei besonderer Dringlichkeit genügt die Genehmigung durch den Referenten oder die Referentin und den Vorsitzenden oder die Vorsitzende.
 
-h.
+<sup>3</sup> Auf Verlangen eines Mitglieds oder des Gerichtsschreibers beziehungsweise der Gerichtsschreiberin entscheidet der ganze Spruchkörper über Abänderungsanträge.
 
-Sie vertreten sich gegenseitig und helfen einander aus.
+###### Art. 47 Mitteilung der Urteile, Unterschrift und Vertretung (Art. 60 BGG)
 
-i.
+<sup>1</sup> Urteile und Urteilsdispositive, soweit letztere verschickt werden, werden den Parteien schriftlich mitgeteilt.
 
-Sie erfüllen weitere Aufgaben für die Abteilungen oder das Bundesgericht.
+<sup>2</sup>
 
-4 Der Instruktionsrichter oder die Instruktionsrichterin kann einen Gerichtsschreiber
+Urteile werden unterschrieben:
 
-oder eine Gerichtsschreiberin ermächtigen, eine Instruktionsverfügung im Namen des
-Richters beziehungsweise der Richterin zu unterzeichnen.
-Art. 39
+- a. vom Präsidenten oder von der Präsidentin der Abteilung beziehungsweise dem oder der Vorsitzenden des Spruchkörpers; und
+- b. vom Gerichtsschreiber oder von der Gerichtsschreiberin.
 
-Beratende Stimme
-(Art. 24 Abs. 1 zweiter Satz BGG)
+<sup>3</sup> Urteilsdispositive werden vom Gerichtsschreiber oder von der Gerichtsschreiberin unterschrieben.
 
-Die Gerichtsschreiber und Gerichtsschreiberinnen können ihre beratende Stimme
-ausüben:
-a.
+<sup>4</sup> Werden die Urteile und Urteilsdispositive sowie die Verfügungen, die vom Gerichtsschreiber bzw. der Gerichtsschreiberin mitunterzeichnet werden, elektronisch mitgeteilt, signiert er bzw. sie die elektronische Fassung.[^39]
 
-in der mündlichen Beratung nach der ersten Meinungsäusserung der Richter
-und Richterinnen;
+<sup>5</sup> Andere Verfügungen und Korrespondenz können im Auftrag des Abteilungspräsidiums oder des Instruktionsrichters bzw. der Instruktionsrichterin vom Kanzleipersonal unterzeichnet und elektronisch signiert werden.[^40]
 
-b.
+<sup>6</sup> Bei Verhinderung unterzeichnen das anwesende amtsälteste Mitglied des Spruchkörpers und der vertretungsberechtigte Gerichtsschreiber oder die vertretungsberechtigte Gerichtsschreiberin.[^41]
 
-im Verfahren auf dem Wege der Aktenzirkulation mit Bemerkungen bei der
-Erarbeitung des Referates oder, wenn sie daran nicht mitgewirkt haben, nach
-der Zirkulation bei den Richtern und Richterinnen.
+<sup>7</sup> Zählt ein Fall mindestens zwanzig Verfahrensbeteiligte, so können Urteile, Urteilsdispositive und die Verfügungen, die vom Gerichtsschreiber oder von der Gerichtsschreiberin mitzuunterzeichnen sind, in Form einer vom Gerichtsschreiber oder von der Gerichtsschreiberin beglaubigten Ausfertigung zugestellt werden. Das Original wird gemäss den Absätzen 2, 3 und 6 unterschrieben und am Bundesgericht archiviert.[^42]
 
-3. Kapitel: Spruchkörper, Verfahren und Gerichtsbetrieb
-1. Abschnitt: Spruchkörper
-Art. 40
+###### Art. 48 Kleidung (Art. 59 BGG)
 
-Bildung der Spruchkörper
-(Art. 20 und 22 BGG)
+Zu den öffentlichen Sitzungen des Gerichts erscheinen die Richter und Richterinnen, die Gerichtsschreiber und Gerichtsschreiberinnen sowie bei Verhandlungen die Parteivertreter und Parteivertreterinnen in schwarzer Kleidung.
 
-1 Der
+# 3. Titel: Gerichtsverwaltung und Rekurskommission
 
-Spruchkörper wird vom Präsidenten oder der Präsidentin der zuständigen
-Abteilung gebildet.
+## 1. Kapitel: Generalsekretariat und Dienste
 
-2 Er
+###### Art. 49 Generalsekretär oder Generalsekretärin (Art. 26 BGG)
 
-oder sie berücksichtigt neben den zwingenden gesetzlichen Bestimmungen
-namentlich folgende Kriterien und Umstände:
+<sup>1</sup> Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung einschliesslich der wissenschaftlichen Dienste vor.
 
-16
+<sup>2</sup>
 
-a.
+Er oder sie ist namentlich zuständig für:
 
-Ausgewogenheit der Belastung der Richter und Richterinnen; dabei ist den
-funktionsbedingten Zusatzbelastungen (z. B. Bundesgerichtspräsidium)
-Rechnung zu tragen;
+- a. die Vorbereitung des Voranschlags, des Finanzplans und der Rechnung zuhanden der Verwaltungskommission sowie für die Kontrolle des Finanzwesens;
+- b. die Koordination und Kontrolle der wissenschaftlichen und administrativen Dienste;
+- c. die Gebäude (Unterhalt, Benützung, Bauten, Miete) in Zusammenarbeit mit den zuständigen Stellen der Bundesverwaltung;
+- d. die Sicherheit;
+- e. den Erlass von Weisungen und einheitlichen Regeln für die Anlage und Ablage der Akten;
+- f. das Publikationswesen, die Information und die Öffentlichkeitsarbeit gemäss dem Informationsreglement sowie gesellschaftliche Anlässe;
+- g. die Personalentscheidungen gemäss der Personalverordnung des Bundesgerichts vom 27. August 2001[^43] sowie für die Vorbereitung der in die Kompetenz der Verwaltungskommission fallenden Personalentscheidungen;
+- h. die Beglaubigung von Unterschriften, Urteilen und Kopien sowie von Auszügen aus Protokollen und Akten;
+- i. sämtliche weiteren Geschäfte, die ihm oder ihr durch Verordnung oder Reglement oder von den Leitungsorganen zugewiesen werden.
 
-b.
+<sup>3</sup> Er oder sie kann einzelne Befugnisse oder Bereiche an leitende Angestellte delegieren.
 
-Sprache; dabei soll soweit möglich die Muttersprache des Referenten oder der
-Referentin der Verfahrenssprache entsprechen;
+###### Art. 50 Stellvertreter oder Stellvertreterin (Art. 15 Abs. 1 Bst. f und 26 BGG)
 
-Bundesgericht. Reglement
+Der Stellvertreter oder die Stellvertreterin unterstützt den Generalsekretär oder die Generalsekretärin und nimmt die zugewiesenen Aufgaben wahr.
 
-173.110.131
+###### Art. 51 Dienste (Art. 25 Abs. 2 BGG)
 
-c.
+<sup>1</sup> An den beiden Standorten des Bundesgerichts werden die notwendigen wissenschaftlichen und administrativen Dienste eingerichtet.
 
-Mitwirkung von Mitgliedern beiderlei Geschlechts in Fällen, in denen es die
-Natur der Streitsache als angezeigt erscheinen lässt;
+<sup>2</sup> Die Dienste werden vom Sitz des Bundesgerichts aus zentral geleitet.
 
-d.
+###### Art. 52 Unterschrift (Art. 13 und 26 BGG)
 
-spezifische Fachkenntnisse in einem bestimmten Bereich;
+<sup>1</sup> In Verwaltungsangelegenheiten, die dem Generalsekretariat zur Erledigung übertragen sind, zeichnet der Generalsekretär oder die Generalsekretärin allein.
 
-e.
+<sup>2</sup> Er oder sie kann die Unterschriftenberechtigung für bestimmte Geschäfte an andere Personen delegieren.
 
-Mitwirkung an früheren Entscheiden im gleichen Sachgebiet;
+###### Art. 53 Personalaufsicht (Art. 26 BGG)
 
-f.
+Der Generalsekretär oder die Generalsekretärin und die leitenden Angestellten sind verantwortlich für die Aufsicht über das Personal, soweit die Aufsicht nicht von den Abteilungspräsidien wahrgenommen wird.
 
-Abwesenheiten, insbesondere Krankheit, Ferien usw.
+## 2. Kapitel: Rekurskommission
 
-3 …36
-4 Konnexe Fälle werden in der Regel vom gleichen Spruchkörper beurteilt.
-5 Hat ein Mitglied einer anderen Abteilung mitzuwirken, so bezeichnet der Präsident
+###### Art. 54 Zusammensetzung (Art. 28 Abs. 2 BGG)[^44]
 
-oder die Präsidentin der urteilenden Abteilung dieses Mitglied nach dessen Anhörung
-und im Einverständnis mit dem Präsidenten oder der Präsidenten der Abteilung, der es
-angehört.
-Art. 4137
-Art. 4238
+<sup>1</sup> Die Rekurskommission besteht aus drei ordentlichen Richtern oder Richterinnen.
 
-Transparenz und Kontrolle der Bildung der Spruchkörper
-(Art. 13 BGG)
+<sup>2</sup> ...[^45]
 
-1 Die Verwaltungskommission erstattet dem Gesamtgericht gestützt auf die Angaben
+<sup>3</sup> Den Vorsitz führt der Richter oder die Richterin mit dem höchsten Amtsalter.
 
-der Abteilungen jährlich einen Bericht über die Einhaltung von Artikel 40 dieses
-Reglements.
-2 Der Generalsekretär oder die Generalsekretärin erhebt statistische Angaben, die den
-
-Bericht erleichtern.
-3 Die statistischen Angaben stehen allen ordentlichen Richtern und Richterinnen zur
-
-Einsicht offen. Sie werden ihnen in Bezug auf ihre Abteilung vierteljährlich zur
-Kenntnis gebracht.
-
-2. Abschnitt: Verfahren und Gerichtsbetrieb
-Art. 43
-
-Vorbereitung der Sitzungen
-
-(Art. 58 BGG)
-1 Die Präsidenten und Präsidentinnen der Abteilungen laden zu den Sitzungen mit
-
-einer Traktandenliste ein.
-2 Die Traktandenliste wird in der Regel mindestens sechs Arbeitstage vorher verteilt.
-3 Die Akten der angesetzten Geschäfte werden spätestens mit der Einladung auf-
-
-gelegt.
-36
-37
-38
-
-Aufgehoben durch Ziff. I der V des BGer vom 4. März 2013, mit Wirkung seit 1. Mai 2013
-(AS 2013 1043).
-Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 6415).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-
-17
-
-173.110.131
-Art. 44
-
-Eidgenössische richterliche Behörden
-
-Sitzordnung und Beratung
-(Art. 58 BGG)
-
-1 Bei den Sitzungen nehmen die Richter und Richterinnen ihre Plätze nach ihrem
-
-Dienstalter rechts und links von dem oder der Vorsitzenden ein, gleichzeitig Gewählte
-nach ihrem Lebensalter.
-2 Bei der Beratung erteilt der oder die Vorsitzende das Wort zuerst dem Referenten
-
-oder der Referentin, sodann den übrigen Mitgliedern. Der oder die Vorsitzende
-spricht zuletzt.
-3 Wer einen Gegenantrag stellen will, kann dies unmittelbar nach dem Antrag des
-Referenten oder der Referentin tun.
-
-Art. 45
-
-Genehmigung der Urteilsbegründung bei Beratung
-(Art. 58 BGG)
-
-Wird ein Entscheid in einer Beratung gefällt, so wird die Urteilsbegründung vor der
-Ausfertigung bei den mitwirkenden Richtern und Richterinnen zur Genehmigung in
-Zirkulation gesetzt.
-Art. 46
-
-Nachträgliche Änderungen am Dispositiv und
-an der Urteilsbegründung im Zirkulationsverfahren
-(Art. 58 BGG)
-
-1 Nach Abschluss der Zirkulation können Änderungen am Dispositiv und an der
-
-Urteilsbegründung nur mit dem Einverständnis aller beteiligten Richter und Richterinnen vorgenommen werden; ausgenommen sind geringfügige redaktionelle Änderungen.
-2 In einfachen Fällen oder bei besonderer Dringlichkeit genügt die Genehmigung
-
-durch den Referenten oder die Referentin und den Vorsitzenden oder die Vorsitzende.
-3 Auf Verlangen eines Mitglieds oder des Gerichtsschreibers beziehungsweise der
-
-Gerichtsschreiberin entscheidet der ganze Spruchkörper über Abänderungsanträge.
-Art. 47
-
-Mitteilung der Urteile, Unterschrift und Vertretung
-(Art. 60 BGG)
-
-1 Urteile
-
-und Urteilsdispositive, soweit letztere verschickt werden, werden den
-Parteien schriftlich mitgeteilt.
-
-2 Urteile werden unterschrieben:
-
-a.
-
-vom Präsidenten oder von der Präsidentin der Abteilung beziehungsweise
-dem oder der Vorsitzenden des Spruchkörpers; und
-
-b.
-
-vom Gerichtsschreiber oder von der Gerichtsschreiberin.
-
-3 Urteilsdispositive werden vom Gerichtsschreiber oder von der Gerichtsschreiberin
-
-unterschrieben.
-
-18
-
-Bundesgericht. Reglement
-
-173.110.131
-
-4 Werden die Urteile und Urteilsdispositive sowie die Verfügungen, die vom Ge-
-
-richtsschreiber bzw. der Gerichtsschreiberin mitunterzeichnet werden, elektronisch
-mitgeteilt, signiert er bzw. sie die elektronische Fassung.39
-5 Andere Verfügungen und Korrespondenz können im Auftrag des Abteilungsprä-
-
-sidiums oder des Instruktionsrichters bzw. der Instruktionsrichterin vom Kanzleipersonal unterzeichnet und elektronisch signiert werden.40
-6 Bei Verhinderung unterzeichnen das anwesende amtsälteste Mitglied des Spruch-
-
-körpers und der vertretungsberechtigte Gerichtsschreiber oder die vertretungsberechtigte Gerichtsschreiberin.41
-7 Zählt ein Fall mindestens zwanzig Verfahrensbeteiligte, so können Urteile, Urteils-
-
-dispositive und die Verfügungen, die vom Gerichtsschreiber oder von der Gerichtsschreiberin mitzuunterzeichnen sind, in Form einer vom Gerichtsschreiber oder von
-der Gerichtsschreiberin beglaubigten Ausfertigung zugestellt werden. Das Original
-wird gemäss den Absätzen 2, 3 und 6 unterschrieben und am Bundesgericht archiviert.42
-Art. 48
-
-Kleidung
-(Art. 59 BGG)
-
-Zu den öffentlichen Sitzungen des Gerichts erscheinen die Richter und Richterinnen,
-die Gerichtsschreiber und Gerichtsschreiberinnen sowie bei Verhandlungen die
-Parteivertreter und Parteivertreterinnen in schwarzer Kleidung.
-
-3. Titel: Gerichtsverwaltung und Rekurskommission
-1. Kapitel: Generalsekretariat und Dienste
-Art. 49
-
-Generalsekretär oder Generalsekretärin
-(Art. 26 BGG)
-
-1 Der
-
-Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung
-einschliesslich der wissenschaftlichen Dienste vor.
-
-2 Er oder sie ist namentlich zuständig für:
-
-39
-40
-41
-42
-
-a.
-
-die Vorbereitung des Voranschlags, des Finanzplans und der Rechnung zuhanden der Verwaltungskommission sowie für die Kontrolle des Finanzwesens;
-
-b.
-
-die Koordination und Kontrolle der wissenschaftlichen und administrativen
-Dienste;
-
-Eingefügt durch Ziff. I der V des BGer vom 9. Dez. 2010 (AS 2010 6387). Fassung gemäss
-Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012 (AS 2012 3945).
-Eingefügt durch Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012
-(AS 2012 3945).
-Ursprünglich Abs. 4.
-Eingefügt durch Ziff. I der V des BGer vom 27. Nov. 2017, in Kraft seit 1. Febr. 2018
-(AS 2018 47).
-
-19
-
-173.110.131
-
-Eidgenössische richterliche Behörden
-
-c.
-
-die Gebäude (Unterhalt, Benützung, Bauten, Miete) in Zusammenarbeit mit
-den zuständigen Stellen der Bundesverwaltung;
-
-d.
-
-die Sicherheit;
-
-e.
-
-den Erlass von Weisungen und einheitlichen Regeln für die Anlage und Ablage der Akten;
-
-f.
-
-das Publikationswesen, die Information und die Öffentlichkeitsarbeit gemäss
-dem Informationsreglement sowie gesellschaftliche Anlässe;
-
-g.
-
-die Personalentscheidungen gemäss der Personalverordnung des Bundesgerichts vom 27. August 200143 sowie für die Vorbereitung der in die Kompetenz der Verwaltungskommission fallenden Personalentscheidungen;
-
-h.
-
-die Beglaubigung von Unterschriften, Urteilen und Kopien sowie von Auszügen aus Protokollen und Akten;
-
-i.
-
-sämtliche weiteren Geschäfte, die ihm oder ihr durch Verordnung oder Reglement oder von den Leitungsorganen zugewiesen werden.
-
-3 Er oder sie kann einzelne Befugnisse oder Bereiche an leitende Angestellte dele-
-
-gieren.
-Art. 50
-
-Stellvertreter oder Stellvertreterin
-(Art. 15 Abs. 1 Bst. f und 26 BGG)
-
-Der Stellvertreter oder die Stellvertreterin unterstützt den Generalsekretär oder die
-Generalsekretärin und nimmt die zugewiesenen Aufgaben wahr.
-Art. 51
-
-Dienste
-(Art. 25 Abs. 2 BGG)
-
-1 An den beiden Standorten des Bundesgerichts werden die notwendigen wissen-
-
-schaftlichen und administrativen Dienste eingerichtet.
-2 Die Dienste werden vom Sitz des Bundesgerichts aus zentral geleitet.
-
-Art. 52
-
-Unterschrift
-(Art. 13 und 26 BGG)
-
-1 In Verwaltungsangelegenheiten, die dem Generalsekretariat zur Erledigung über-
-
-tragen sind, zeichnet der Generalsekretär oder die Generalsekretärin allein.
-2 Er oder sie kann die Unterschriftenberechtigung für bestimmte Geschäfte an andere
-
-Personen delegieren.
-
-43
-
-20
-
-SR 172.220.114
-
-Bundesgericht. Reglement
-
-Art. 53
-
-173.110.131
-
-Personalaufsicht
-(Art. 26 BGG)
-
-Der Generalsekretär oder die Generalsekretärin und die leitenden Angestellten sind
-verantwortlich für die Aufsicht über das Personal, soweit die Aufsicht nicht von den
-Abteilungspräsidien wahrgenommen wird.
-
-2. Kapitel: Rekurskommission
-Art. 54
-
-Zusammensetzung
-(Art. 28 Abs. 2 BGG)44
-
-1 Die Rekurskommission besteht aus drei ordentlichen Richtern oder Richterinnen.
-2 …45
-3 Den Vorsitz führt der Richter oder die Richterin mit dem höchsten Amtsalter.
-
-Art. 55
-
-Zuständigkeit
-(Art. 13 und 28 Abs. 2 BGG)46
+###### Art. 55 Zuständigkeit (Art. 13 und 28 Abs. 2 BGG)[^46]
 
 Die Rekurskommission beurteilt Streitigkeiten nach folgenden Bestimmungen:
-a.47 Artikel 10 Absatz 2 zweiter Satz des Reglements vom 31. März 200648 über
-die Verwaltungsgebühren des Bundesgerichts; sie beurteilt auch Streitigkeiten betreffend andere Verfügungen des Generalsekretariats über den Kosteneinzug;
 
-44
-45
-46
-47
-48
-49
-50
-51
+- a.[^47] Artikel 10 Absatz 2 zweiter Satz des Reglements vom 31. März 2006[^48] über die Verwaltungsgebühren des Bundesgerichts; sie beurteilt auch Streitigkeiten betreffend andere Verfügungen des Generalsekretariats über den Kosteneinzug;
+- b. Artikel 28 BGG und Artikel 64 dieses Reglements betreffend das Öffentlichkeitsprinzip in der Verwaltung;
+- c. Artikel 16 der Verordnung des Bundesgerichts vom 27. September 1997[^49] zum Archivierungsgesetz;
+- d. Artikel 15[^50] der Richtlinien vom 6. November 2006[^51] betreffend die Gerichtsberichterstattung am Bundesgericht.
 
-b.
+###### Art. 56 Verfahren (Art. 13 BGG)
 
-Artikel 28 BGG und Artikel 64 dieses Reglements betreffend das Öffentlichkeitsprinzip in der Verwaltung;
+Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968[^52] über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und Art. 44 ff.).
 
-c.
+# 4. Titel: Information
 
-Artikel 16 der Verordnung des Bundesgerichts vom 27. September 199749
-zum Archivierungsgesetz;
+###### Art. 57 Grundsatz (Art. 27 BGG)
 
-d.
+<sup>1</sup>
 
-Artikel 1550 der Richtlinien vom 6. November 200651 betreffend die Gerichtsberichterstattung am Bundesgericht.
+Das Bundesgericht informiert die Öffentlichkeit über seine Rechtsprechung mit folgenden Mitteln:
 
-Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 2461).
-Aufgehoben durch Ziff. I der V des BGer vom 24. Juni 2013, mit Wirkung seit 1. Juli 2013
-(AS 2013 2461).
-Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 2461).
-Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 2461).
-SR 173.110.210.2
-SR 152.21
-Der Verweis wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom
-18. Juni 2004 (SR 170.512) angepasst.
-SR 173.110.133
+- a. Amtliche Sammlung der Entscheidungen des Schweizerischen Bundesgerichts (Amtliche Sammlung, BGE);
+- b. Internet;
+- c. öffentliche Auflage der Urteile;
+- d. Mitteilungen an die Medien.
 
-21
+<sup>2</sup> Es informiert die Medien in geeigneter Form über die laufenden Geschäfte und über besondere Ereignisse.
 
-173.110.131
-Art. 56
+###### Art. 58 Amtliche Sammlung (Art. 27 BGG)
 
-Eidgenössische richterliche Behörden
+<sup>1</sup> Entscheide von grundsätzlicher Bedeutung werden in der Amtlichen Sammlung veröffentlicht.
 
-Verfahren
-(Art. 13 BGG)
+<sup>2</sup> Über die Veröffentlichung in der Amtlichen Sammlung bestimmt die zuständige Abteilung.
 
-Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes
-vom 20. Dezember 196852 über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und
-Art. 44 ff.).
+<sup>3</sup> Die Amtliche Sammlung wird durch ein Register erschlossen.
 
-4. Titel: Information
-Art. 57
+###### Art. 59 Internet (Art. 27 BGG)
 
-Grundsatz
-(Art. 27 BGG)
+<sup>1</sup>
 
-1 Das Bundesgericht informiert die Öffentlichkeit über seine Rechtsprechung mit
+Im Internet werden veröffentlicht:
 
-folgenden Mitteln:
-a.
+- a. alle Entscheide der Amtlichen Sammlung;
+- b. alle End- und Teilentscheide sowie die vom Abteilungspräsidium bezeichneten Vor- und Zwischenentscheide.
 
-Amtliche Sammlung der Entscheidungen des Schweizerischen Bundesgerichts (Amtliche Sammlung, BGE);
+<sup>2</sup> Das Abteilungspräsidium trifft die geeigneten Massnahmen zum Persönlichkeitsschutz der Parteien.
 
-b.
+###### Art. 60 Öffentliche Auflage (Art. 59 Abs. 3 BGG)
 
-Internet;
+Rubrum und Dispositiv aller Urteile werden am Sitz des Bundesgerichts während 30 Tagen öffentlich und in nicht anonymisierter Form aufgelegt, soweit das Gesetz nicht eine Anonymisierung verlangt.
 
-c.
+###### Art. 61 Medienarbeit (Art. 27 BGG)
 
-öffentliche Auflage der Urteile;
+<sup>1</sup> Medienschaffende, welche die Gerichtsberichterstattung für in der Schweiz erscheinende oder niedergelassene Medien ausüben wollen, werden vom Generalsekretär oder von der Generalsekretärin auf Gesuch hin für eine bestimmte Dauer akkreditiert.
 
-d.
+<sup>2</sup> Die Verwaltungskommission regelt die Einzelheiten der Akkreditierung, die Dienstleistungen des Bundesgerichts und den Zugang zur Information in Richtlinien.
 
-Mitteilungen an die Medien.
+<sup>3</sup> Medienmitteilungen über Urteile und andere Entscheidungen werden vom Gerichtsschreiber oder der Gerichtsschreiberin in Zusammenarbeit mit dem oder der Medienbeauftragten verfasst und vom Spruchkörper in der Regel gleichzeitig mit der Redaktion des Urteils genehmigt.
 
-2 Es informiert die Medien in geeigneter Form über die laufenden Geschäfte und über
+###### Art. 62 Bild- und Tonaufnahmen (Art. 59 und 60 BGG)
 
-besondere Ereignisse.
-Art. 58
+<sup>1</sup> Bild- und Tonaufnahmen während der Gerichtsverhandlungen und Urteilsberatungen sind untersagt.
 
-Amtliche Sammlung
-(Art. 27 BGG)
+<sup>2</sup> Der oder die Vorsitzende kann bei der Eröffnung der Verhandlung und bei der Urteilsverkündung Aufnahmen gestatten.
 
-1 Entscheide von grundsätzlicher Bedeutung werden in der Amtlichen Sammlung
+###### Art. 63 Kommunikations- und Medienbeauftragter (Art. 27 BGG)
 
-veröffentlicht.
-2 Über die Veröffentlichung in der Amtlichen Sammlung bestimmt die zuständige
+Der oder die Kommunikations- und Medienbeauftragte berät und unterstützt das Präsidium und die Abteilungen bei der Kommunikation nach innen und nach aussen.
 
-Abteilung.
-3 Die Amtliche Sammlung wird durch ein Register erschlossen.
+###### Art. 64 Öffentlichkeitsprinzip (Art. 28 BGG)
 
-Art. 59
+<sup>1</sup> Der für ein amtliches Verwaltungsdokument zuständige Dienst kann für dieses Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004[^53] gewähren.
 
-Internet
-(Art. 27 BGG)
+<sup>2</sup> In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich beantwortet.
 
-1 Im Internet werden veröffentlicht:
+<sup>3</sup> Soll der Zugang beschränkt, aufgeschoben oder verweigert werden, so wird das Gesuch unverzüglich dem Generalsekretariat übermittelt.
 
-a.
+<sup>4</sup> Es wird kein Schlichtungsverfahren durchgeführt.
 
-alle Entscheide der Amtlichen Sammlung;
+<sup>5</sup> Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^54] über das Verwaltungsverfahren.
 
-b.
+<sup>6</sup> Beschwerdeinstanz ist die Rekurskommission des Bundesgerichts. Ihr Entscheid ist endgültig.
 
-alle End- und Teilentscheide sowie die vom Abteilungspräsidium bezeichneten Vor- und Zwischenentscheide.
+<sup>7</sup> Berater oder Beraterin im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^55] ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der Berater oder die Beraterin ist auch für die Berichterstattung zuständig.
 
-2 Das Abteilungspräsidium trifft die geeigneten Massnahmen zum Persönlichkeits-
+<sup>8</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 31. März 2006[^56] über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine Bestimmung enthält, richten sich die Gebühren nach dem Gebührentarif in Anhang 1 der Öffentlichkeitsverordnung vom 24. Mai 2006.
 
-schutz der Parteien.
+<sup>9</sup> Im Übrigen ist die Öffentlichkeitsverordnung vom 24. Mai 2006 sinngemäss anwendbar.
 
-52
+# 5. Titel: Schlussbestimmungen
 
-22
-
-SR 172.021
-
-Bundesgericht. Reglement
-
-Art. 60
-
-173.110.131
-
-Öffentliche Auflage
-(Art. 59 Abs. 3 BGG)
-
-Rubrum und Dispositiv aller Urteile werden am Sitz des Bundesgerichts während
-30 Tagen öffentlich und in nicht anonymisierter Form aufgelegt, soweit das Gesetz
-nicht eine Anonymisierung verlangt.
-Art. 61
-
-Medienarbeit
-(Art. 27 BGG)
-
-1 Medienschaffende, welche die Gerichtsberichterstattung für in der Schweiz er-
-
-scheinende oder niedergelassene Medien ausüben wollen, werden vom Generalsekretär oder von der Generalsekretärin auf Gesuch hin für eine bestimmte Dauer
-akkreditiert.
-2 Die
-
-Verwaltungskommission regelt die Einzelheiten der Akkreditierung, die
-Dienstleistungen des Bundesgerichts und den Zugang zur Information in Richtlinien.
-
-3 Medienmitteilungen über Urteile und andere Entscheidungen werden vom Ge-
-
-richtsschreiber oder der Gerichtsschreiberin in Zusammenarbeit mit dem oder
-der Medienbeauftragten verfasst und vom Spruchkörper in der Regel gleichzeitig mit
-der Redaktion des Urteils genehmigt.
-Art. 62
-
-Bild- und Tonaufnahmen
-(Art. 59 und 60 BGG)
-
-1 Bild- und Tonaufnahmen während der Gerichtsverhandlungen und Urteilsbera-
-
-tungen sind untersagt.
-2 Der oder die Vorsitzende kann bei der Eröffnung der Verhandlung und bei der
-
-Urteilsverkündung Aufnahmen gestatten.
-Art. 63
-
-Kommunikations- und Medienbeauftragter
-(Art. 27 BGG)
-
-Der oder die Kommunikations- und Medienbeauftragte berät und unterstützt das
-Präsidium und die Abteilungen bei der Kommunikation nach innen und nach aussen.
-Art. 64
-
-Öffentlichkeitsprinzip
-(Art. 28 BGG)
-
-1 Der für ein amtliches Verwaltungsdokument zuständige Dienst kann für dieses
-
-Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 200453 gewähren.
-2 In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich
-
-beantwortet.
-3 Soll der Zugang beschränkt, aufgeschoben oder verweigert werden, so wird das
-
-Gesuch unverzüglich dem Generalsekretariat übermittelt.
-53
-
-SR 152.3
-
-23
-
-173.110.131
-
-Eidgenössische richterliche Behörden
-
-4 Es wird kein Schlichtungsverfahren durchgeführt.
-5 Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in
-
-Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom
-20. Dezember 196854 über das Verwaltungsverfahren.
-6 Beschwerdeinstanz ist die Rekurskommission des Bundesgerichts. Ihr Entscheid ist
-
-endgültig.
-7 Berater oder Beraterin im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom
-
-24. Mai 2006 55 ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der
-Berater oder die Beraterin ist auch für die Berichterstattung zuständig.
-8 Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 31. März
-
-2006 56 über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine
-Bestimmung enthält, richten sich die Gebühren nach dem Gebührentarif in Anhang 1
-der Öffentlichkeitsverordnung vom 24. Mai 2006.
-9 Im
-
-Übrigen ist die Öffentlichkeitsverordnung vom 24. Mai 2006 sinngemäss
-anwendbar.
-
-5. Titel: Schlussbestimmungen
-Art. 65
-
-Aufhebung bisherigen Rechts
+###### Art. 65 Aufhebung bisherigen Rechts
 
 Folgende Reglemente werden aufgehoben:
-1.
 
-Reglement vom 14. Dezember 197857 für das Schweizerische Bundesgericht;
+- 1. Reglement vom 14. Dezember 1978[^57] für das Schweizerische Bundesgericht;
+- 2. Reglement vom 16. November 1999[^58] für das Eidgenössische Versicherungsgericht;
+- 3. Reglement vom 22. Februar 1993[^59] über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
+- 4. Reglement vom 16. März 1993[^60] über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
 
-2.
+###### Art. 66 Übergangsbestimmungen
 
-Reglement vom 16. November 1999 58 für das Eidgenössische Versicherungsgericht;
+<sup>1</sup> Bewilligungen für Nebenbeschäftigungen der ordentlichen Mitglieder, die vor Inkrafttreten dieses Reglements erteilt worden sind, bleiben gültig.
 
-3.
+<sup>2</sup> Bewilligte Nebenbeschäftigungen, die dem neuen Recht nicht mehr entsprechen, sind bis spätestens ein Jahr nach Inkrafttreten dieses Reglements zu beenden.
 
-Reglement vom 22. Februar 199359 über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
-
-4.
-
-Reglement vom 16. März 199360 über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
-
-Art. 66
-
-Übergangsbestimmungen
-
-1 Bewilligungen
-
-für Nebenbeschäftigungen der ordentlichen Mitglieder, die vor
-Inkrafttreten dieses Reglements erteilt worden sind, bleiben gültig.
-
-2 Bewilligte Nebenbeschäftigungen, die dem neuen Recht nicht mehr entsprechen,
-
-sind bis spätestens ein Jahr nach Inkrafttreten dieses Reglements zu beenden.
-54
-55
-56
-57
-58
-59
-60
-
-24
-
-SR 172.021
-SR 152.31
-SR 173.110.210.2
-[AS 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 Art. 88 Ziff. 1,
-2004 2343, 2005 483]
-[AS 1999 3019, 2001 965 3287 Art. 13]
-[AS 1993 1352]
-[AS 1993 1355]
-
-Bundesgericht. Reglement
-
-Art. 67
-
-173.110.131
-
-Inkrafttreten
+###### Art. 67 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 
-25
-
-173.110.131
-
-26
-
-Eidgenössische richterliche Behörden
+[^1]: SR 173.110
+[^2]: Aufgehoben durch Ziff. I der V des BGer vom 17. März 2014, in Kraft seit 17. März 2014 (AS 2014 955).
+[^3]: SR 171.10
+[^4]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^5]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^6]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^7]: Botschaft des BR vom 8. Dez. 2006 zur V der BVers betreffend die Taggelder der nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütung für amtliche Reisen der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen (BBl 2007 187)
+[^8]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^9]: Fassung gemäss Ziff. I der V des BGer vom 12. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4967).
+[^10]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^11]: Eingefügt durch Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^12]: Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6415).
+[^13]: SR 101
+[^14]: Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6977).
+[^15]: SR 101
+[^16]: SR 170.32
+[^17]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
+[^18]: SR 272
+[^19]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
+[^20]: SR 272
+[^21]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
+[^22]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
+[^23]: Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6977).
+[^24]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^25]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^26]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^27]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^28]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^29]: SR 101
+[^30]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^31]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^32]: SR 831.40
+[^33]: Eingefügt durch Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^34]: Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6415).
+[^35]: AS 2007 33
+[^36]: Aufgehoben durch Ziff. I der V des BGer vom 4. März 2013, mit Wirkung seit 1. Mai 2013 (AS 2013 1043).
+[^37]: Fassung gemäss Ziff. I der V des BGer vom 12. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4967).
+[^38]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^39]: Eingefügt durch Ziff. I der V des BGer vom 9. Dez. 2010 (AS 2010 6387). Fassung gemäss Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012 (AS 2012 3945).
+[^40]: Eingefügt durch Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012 (AS 2012 3945).
+[^41]: Ursprünglich Abs. 4.
+[^42]: Eingefügt durch Ziff. I der V des BGer vom 27. Nov. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 47).
+[^43]: SR 172.220.114
+[^44]: Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2461).
+[^45]: Aufgehoben durch Ziff. I der V des BGer vom 24. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 2461).
+[^46]: Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2461).
+[^47]: Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2461).
+[^48]: SR 173.110.210.2
+[^49]: SR 152.21
+[^50]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^51]: SR 173.110.133
+[^52]: SR 172.021
+[^53]: SR152.3
+[^54]: SR 172.021
+[^55]: SR 152.31
+[^56]: SR 173.110.210.2
+[^57]: [AS 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 Art. 88 Ziff. 1, 2004 2343, 2005 483]
+[^58]: [AS 1999 3019, 2001 965 3287 Art. 13]
+[^59]: [AS 1993 1352]
+[^60]: [AS 1993 1355]
