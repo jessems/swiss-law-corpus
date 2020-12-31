@@ -4,221 +4,130 @@ sr: "946.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/150"
 title: "Bundesgesetz vom 6. Oktober 2000 über die Förderung des Exports (Exportförderungsgesetz)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/150/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-150-20070101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/150/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2001-150-20210101-de-xml-5.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Förderung des Exports
-
 946.14
+
+Bundesgesetz*<br>*über die Förderung des Exports
 
 (Exportförderungsgesetz)
-vom 6. Oktober 2000 (Stand am 13. Juni 2006)
+
+vom 6. Oktober 2000 (Stand am 1. Januar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 101 Absatz 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 23. Februar 20002,
+
+gestützt auf Artikel 101 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 23. Februar 2000[^2],
+
 beschliesst:
 
-Art. 1
+###### Art. 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> Der Bund fördert die Exporte der Schweizer Wirtschaft durch eigene Aktivitäten, namentlich durch den Einsatz seiner Aussenstellen, sowie mit Finanzhilfen und Abgeltungen für Dritte, die mit der Exportförderung beauftragt werden; er berücksichtigt dabei insbesondere die Interessen der schweizerischen Klein- und Mittelbetriebe (KMU).
 
-1 Der Bund fördert die Exporte der Schweizer Wirtschaft durch eigene Aktivitäten,
+<sup>2</sup>
 
-namentlich durch den Einsatz seiner Aussenstellen, sowie mit Finanzhilfen und
-Abgeltungen für Dritte, die mit der Exportförderung beauftragt werden; er berücksichtigt dabei insbesondere die Interessen der schweizerischen Klein- und Mittelbetriebe (KMU).
-2 Die Exportförderung soll in Ergänzung zur privaten Initiative insbesondere:
+Die Exportförderung soll in Ergänzung zur privaten Initiative insbesondere:
 
-a.
+- a. Absatzmöglichkeiten im Ausland ermitteln und wahrnehmen;
+- b. die schweizerischen Exporteure als international konkurrenzfähige Anbieter positionieren;
+- c. den Zugang zu ausländischen Märkten im Sinne von Artikel 2 unterstützen.
 
-Absatzmöglichkeiten im Ausland ermitteln und wahrnehmen;
-
-b.
-
-die schweizerischen Exporteure als international konkurrenzfähige Anbieter
-positionieren;
-
-c.
-
-den Zugang zu ausländischen Märkten im Sinne von Artikel 2 unterstützen.
-
-Art. 2
-
-Gegenstand
+###### Art. 2 Gegenstand
 
 Gegenstand der Exportförderung sind insbesondere:
-a.
 
-Information der in der Schweiz ansässigen Unternehmen über Auslandmärkte;
+- a. Information der in der Schweiz ansässigen Unternehmen über Auslandmärkte;
+- b. Beratung und Vermittlung von Kontakten, Geschäftsmöglichkeiten und Geschäftspartnern im Ausland;
+- c. allgemeine Werbung im Ausland zu Gunsten schweizerischer Produkte und Dienstleistungen, einschliesslich der Beteiligung an Messen und der Erteilung von Auskünften an ausländische Unternehmen über Firmen, Marken und Produkte von Anbietern in der Schweiz.
 
-b.
+###### Art. 3 Auftrag
 
-Beratung und Vermittlung von Kontakten, Geschäftsmöglichkeiten und
-Geschäftspartnern im Ausland;
+<sup>1</sup> Das zuständige Bundesamt[^3] (Bundesamt) beauftragt einen Dritten oder mehrere Dritte (den Beauftragten) mit der Exportförderung; diese erfolgt mittels Leistungsauftrag.
 
-c.
+<sup>1bis</sup> Die Beauftragung mit der Exportförderung nach diesem Gesetz gilt nicht als öffentlicher Auftrag im Sinne von Artikel 9 des Bundesgesetzes vom 21. Juni 2019[^4] über das öffentliche Beschaffungswesen.[^5]
 
-allgemeine Werbung im Ausland zu Gunsten schweizerischer Produkte und
-Dienstleistungen, einschliesslich der Beteiligung an Messen und der Erteilung von Auskünften an ausländische Unternehmen über Firmen, Marken
-und Produkte von Anbietern in der Schweiz.
+<sup>2</sup> Der Auftrag kann jeweils für höchstens vier Jahre erteilt werden. Bei der Bestimmung der Dauer berücksichtigt das Bundesamt insbesondere die Planungsbedürfnisse des Beauftragten.
 
-AS 2001 1029
-1
-SR 101
-2
-BBl 2000 2101
+###### Art. 4 Abgeltungen und Finanzhilfen
 
-1
+<sup>1</sup> Abgeltungen und Finanzhilfen werden dem Beauftragten im Rahmen der bewilligten Kredite gewährt.
 
-946.14
-Art. 3
+<sup>2</sup> Das Bundesamt bemisst die Beitragshöhe nach dem Umfang des Auftrags. Dabei berücksichtigt es die Interessen des Bundes an der Exportförderung sowie das Eigeninteresse des Beauftragten.
 
-Aussenhandel
+###### Art. 5 Verpflichtungen des Beauftragten
 
-Auftrag
+<sup>1</sup>
 
-1 Das zuständige Bundesamt3 (Bundesamt) beauftragt einen Dritten oder mehrere
+Der Beauftragte ist verpflichtet:
 
-Dritte (den Beauftragten) mit der Exportförderung; diese erfolgt mittels Leistungsauftrag.
-2 Der Auftrag kann jeweils für höchstens vier Jahre erteilt werden. Bei der Bestim-
+- a. die Exportförderung zweckmässig, kostengünstig und mit einem minimalen administrativen Kosten- und Organisationsaufwand zu betreiben;
+- b. bei der Wahl der Fördermittel jeweils das wirtschaftlich günstigste Angebot zu berücksichtigen;
+- c. die Aussenstellen zu befähigen, im Rahmen dieses Gesetzes wirkungsorientierte Dienstleistungen zu erbringen;
+- d. die an der Exportförderung beteiligten Stellen zu koordinieren;
+- e. ein Controllingsystem vorzusehen;
+- f.[^6] gegenüber Dritten die Bestimmungen des Bundesgesetzes vom 21. Juni 2019[^7] über das öffentliche Beschaffungswesen und der dazugehörigen Verordnung zu befolgen, soweit diese anwendbar sind.
 
-mung der Dauer berücksichtigt das Bundesamt insbesondere die Planungsbedürfnisse des Beauftragten.
-Art. 4
+<sup>2</sup> Das Bundesamt legt im Auftrag alle weiteren sachdienlichen Verpflichtungen des Beauftragten fest.
 
-Abgeltungen und Finanzhilfen
+###### Art. 6 Rechtsschutz
 
-1 Abgeltungen und Finanzhilfen werden dem Beauftragten im Rahmen der bewil-
+<sup>1</sup> Streitigkeiten aus Aufträgen beurteilt das Bundesverwaltungsgericht auf Klage.[^8]
 
-ligten Kredite gewährt.
-2 Das Bundesamt bemisst die Beitragshöhe nach dem Umfang des Auftrags. Dabei
+<sup>2</sup> ...[^9]
 
-berücksichtigt es die Interessen des Bundes an der Exportförderung sowie das
-Eigeninteresse des Beauftragten.
-Art. 5
+<sup>3</sup> Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-Verpflichtungen des Beauftragten
-
-1 Der Beauftragte ist verpflichtet:
-
-a.
-
-die Exportförderung zweckmässig, kostengünstig und mit einem minimalen
-administrativen Kosten- und Organisationsaufwand zu betreiben;
-
-b.
-
-bei der Wahl der Fördermittel jeweils das wirtschaftlich günstigste Angebot
-zu berücksichtigen;
-
-c.
-
-die Aussenstellen zu befähigen, im Rahmen dieses Gesetzes wirkungsorientierte Dienstleistungen zu erbringen;
-
-d.
-
-die an der Exportförderung beteiligten Stellen zu koordinieren;
-
-e.
-
-ein Controllingsystem vorzusehen.
-
-2 Das Bundesamt legt im Auftrag alle weiteren sachdienlichen Verpflichtungen des
-
-Beauftragten fest.
-Art. 6
-
-Rechtsschutz
-
-1 Streitigkeiten aus Aufträgen beurteilt das Bundesverwaltungsgericht auf Klage.4
-2 ...5
-3 Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
-
-3
-4
-5
-
-2
-
-Staatssekretariat für Wirtschaft (SECO).
-Fassung gemäss Anhang Ziff. 140 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 140 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-Exportförderungsgesetz
-
-Art. 7
-
-946.14
-
-Finanzierung
+###### Art. 7 Finanzierung
 
 Die Bundesversammlung bewilligt jeweils für vier Jahre mit einfachem Bundesbeschluss den Höchstbetrag für die Exportförderung nach diesem Gesetz.
-Art. 8
 
-Verhältnis zum Subventionsgesetz
+###### Art. 8 Verhältnis zum Subventionsgesetz
 
-Soweit dieses Gesetz nichts anderes bestimmt, gilt das Subventionsgesetz vom
-5. Oktober 19906.
-Art. 9
+Soweit dieses Gesetz nichts anderes bestimmt, gilt das Subventionsgesetz vom 5. Oktober 1990[^10].
 
-Einmalige Finanzhilfe
+###### Art. 9 Einmalige Finanzhilfe
 
 Der Bund unterstützt die durch dieses Gesetz bedingten Restrukturierungsmassnahmen mit einer einmaligen Finanzhilfe.
-Art. 10
 
-Vollzug
+###### Art. 10 Vollzug
 
-1 Der Bundesrat vollzieht dieses Gesetz.
-2 Soweit es für den Vollzug erforderlich ist, kann der Bundesrat völkerrechtliche
+<sup>1</sup> Der Bundesrat vollzieht dieses Gesetz.
 
-Verträge abschliessen.
-Art. 11
+<sup>2</sup> Soweit es für den Vollzug erforderlich ist, kann der Bundesrat völkerrechtliche Verträge abschliessen.
 
-Aufhebung und Änderung bisherigen Rechts
+###### Art. 11 Aufhebung und Änderung bisherigen Rechts
 
-1 Es werden aufgehoben:
+<sup>1</sup>
 
-a.
+Es werden aufgehoben:
 
-das Bundesgesetz vom 6. Oktober 19897 über eine Finanzhilfe an die
-Schweizerische Zentrale für Handelsförderung (OSEC);
+- a. das Bundesgesetz vom 6. Oktober 1989[^11] über eine Finanzhilfe an die Schweizerische Zentrale für Handelsförderung (OSEC);
+- b. der Bundesbeschluss vom 31. März 1927[^12] betreffend Subventionierung einer schweizerischen Zentrale für Handelsförderung.
 
-b.
+<sup>2</sup> ...[^13]
 
-der Bundesbeschluss vom 31. März 19278 betreffend Subventionierung einer
-schweizerischen Zentrale für Handelsförderung.
+###### Art. 12 Referendum und Inkrafttreten
 
-2 …9
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Art. 12
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Referendum und Inkrafttreten
+Datum des Inkrafttretens: 1. März 2001[^14]
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. März 200110
-
-6
-7
-8
-9
-10
-
-SR 616.1
-[AS 1990 244, 1998 1822 Art. 17, 2000 187 Art. 14]
-[BS 10 521]
-Die Änderung kann unter AS 2001 1029 konsultiert werden.
-BRB vom 4. April 2001
-
-3
-
-946.14
-
-4
-
-Aussenhandel
+[^1]: SR 101
+[^2]: BBl 2000 2101
+[^3]: Staatssekretariat für Wirtschaft (SECO).
+[^4]: SR 172.056.1
+[^5]: Eingefügt durch Anhang 7 Ziff. II 8 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^6]: Eingefügt durch Anhang 7 Ziff. II 8 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^7]: SR 172.056.1
+[^8]: Fassung gemäss Anhang Ziff. 140 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^9]: Aufgehoben durch Anhang Ziff. 140 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^10]: SR 616.1
+[^11]: [AS 1990 244, 1998 1822 Art. 17, 2000 187 Art. 14]
+[^12]: [BS 10 521]
+[^13]: Die Änderung kann unter AS 2001 1029 konsultiert werden.
+[^14]: BRB vom 4. April 2001
