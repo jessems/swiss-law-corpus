@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.114"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Sportfonds"
 lang: "de"
-version: "2020-06-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.114/versions/2847/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.114/versions/2942/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1718"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Verwendung der Mittel des Swisslos-Sportfonds
 
 (Swisslos-Sportfonds-Verordnung, SLSFV)
 
-Vom 20.05.2015 (Stand 01.06.2020)
+Vom 20.05.2015 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 33 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^1],
+gestützt auf § 3 Abs. 3 des Geldspielgesetzes des Kantons Aargau (GSG) vom 30. Juni 2020[^1] und § 33 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^2], \*
 
 beschliesst:
 
@@ -104,7 +104,7 @@ beschliesst:
 
 <sup>3</sup> Sportverbänden kann für Leitende von Schieds- und Kampfrichterkursen, die Absolventinnen und Absolventen dieser Kurse im praktischen Einsatz inspizieren, ein Beitrag von Fr. 50.– pro Inspektionstag ausgerichtet werden.
 
-<sup>4</sup> Nicht beitragsberechtigt sind Kurse, die nach den Vorschriften des Bundesgesetzes über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG) vom 17. Juni 2011[^2] unterstützt werden.
+<sup>4</sup> Nicht beitragsberechtigt sind Kurse, die nach den Vorschriften des Bundesgesetzes über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG) vom 17. Juni 2011[^3] unterstützt werden.
 
 ###### § 10 Sport- und Jugendlager
 
@@ -255,16 +255,19 @@ Grünenfelder
 | 20.05.2020 | 01.06.2020 | § 4 Abs. 1 | geändert | 2020/8-01 |
 | 20.05.2020 | 01.06.2020 | § 23 | aufgehoben | 2020/8-01 |
 | 20.05.2020 | 01.06.2020 | § 23b | eingefügt | 2020/8-01 |
+| 11.11.2020 | 01.01.2021 | Ingress | geändert | 2020/15-24 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.05.2015 | 01.08.2015 | Erstfassung | 2015/3-18 |
+| Ingress | 11.11.2020 | 01.01.2021 | geändert | 2020/15-24 |
 | § 4 Abs. 1 | 20.05.2020 | 01.06.2020 | geändert | 2020/8-01 |
 | § 23 | 20.05.2020 | 01.06.2020 | aufgehoben | 2020/8-01 |
 | § 23a | 15.04.2020 | 20.04.2020 | eingefügt | 2020/5-10 |
 | § 23b | 20.05.2020 | 01.06.2020 | eingefügt | 2020/8-01 |
 
-[^1]: SAR 612.310
-[^2]: SR 415.0
+[^1]: SAR 959.300
+[^2]: SAR 612.310
+[^3]: SR 415.0
