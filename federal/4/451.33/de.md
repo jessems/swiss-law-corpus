@@ -4,7387 +4,1602 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Verordnung vom 7. September 1994 über den Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung)"
 lang: "de"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20171101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20171101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20210101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über den Schutz der Flachmoore von
-nationaler Bedeutung
-
 451.33
+
+Verordnung<br>über den Schutz der Flachmoore von <br>nationaler Bedeutung
 
 (Flachmoorverordnung)
-vom 7. September 1994 (Stand am 1. November 2017)
+
+vom 7. September 1994 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
-über den Natur- und Heimatschutz (NHG),
+
+gestützt auf Artikel 18*a* Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 1966[^1] <br>über den Natur- und Heimatschutz (NHG),
+
 verordnet:
 
-Art. 12
+###### Art. 1[^2] Bundesinventar
 
-Bundesinventar
+<sup>1</sup> Das Bundesinventar der Flachmoore von nationaler Bedeutung (Flachmoorinventar) umfasst die im Anhang aufgezählten Objekte. Sie erfüllen gleichzeitig das Erfordernis der besonderen Schönheit nach Artikel 78 Absatz 5 der Bundesverfassung[^3].
 
-1 Das Bundesinventar der Flachmoore von nationaler Bedeutung (Flachmoorinven-
+<sup>2</sup> Die Umschreibung der Objekte ist Bestandteil dieser Verordnung, jedoch Gegenstand einer separaten Veröffentlichung.
 
-tar) umfasst die im Anhang aufgezählten Objekte. Sie erfüllen gleichzeitig das
-Erfordernis der besonderen Schönheit nach Artikel 78 Absatz 5 der Bundesverfassung3.
-2 Die Umschreibung der Objekte ist Bestandteil dieser Verordnung, jedoch Gegen-
+###### Art. 2[^4] Veröffentlichung
 
-stand einer separaten Veröffentlichung.
-Art. 24
+<sup>1</sup> Die Umschreibung der Objekte wird in der Amtlichen Sammlung des Bundesrechts (AS) durch Verweis veröffentlicht (Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004[^5]). Sie ist in elektronischer Form[^6] zugänglich.
 
-Veröffentlichung
+<sup>2</sup> Das Flachmoorinventar kann unentgeltlich beim Bundesamt für Umwelt (BAFU) und bei den zuständigen kantonalen Stellen eingesehen werden.
 
-1 Die Umschreibung der Objekte wird in der Amtlichen Sammlung des Bundesrechts
+###### Art. 3 Abgrenzung der Objekte
 
-(AS) durch Verweis veröffentlicht (Art. 5 Abs. 1 Bst. c des Publikationsgesetzes
-vom 18. Juni 20045). Sie ist in elektronischer Form6 zugänglich.
-2 Das Flachmoorinventar kann unentgeltlich beim Bundesamt für Umwelt (BAFU)
+<sup>1</sup> Die Kantone legen den genauen Grenzverlauf der Objekte fest und scheiden ökologisch ausreichende Pufferzonen aus. Sie hören dabei die Grundeigentümer und Bewirtschafter, wie Land- und Forstwirte sowie Inhaber von Konzessionen und Bewilligungen für Bauten und Anlagen, an.
 
-und bei den zuständigen kantonalen Stellen eingesehen werden.
-Art. 3
+<sup>2</sup> Im Bereich von Konzepten und Sachplänen des Bundes, die sich auf Bauten und Anlagen beziehen, hören die Kantone auch die zuständigen Bundesstellen an.
 
-Abgrenzung der Objekte
+<sup>3</sup> Ist der genaue Grenzverlauf noch nicht festgelegt, so trifft die zuständige kantonale Behörde auf Antrag eine Feststellungsverfügung über die Zugehörigkeit eines Grundstücks zu einem Objekt. Der Antragsteller muss ein schutzwürdiges Interesse an der Feststellung nachweisen können.
 
-1 Die Kantone legen den genauen Grenzverlauf der Objekte fest und scheiden öko-
+###### Art. 4 Schutzziel
 
-logisch ausreichende Pufferzonen aus. Sie hören dabei die Grundeigentümer und
-Bewirtschafter, wie Land- und Forstwirte sowie Inhaber von Konzessionen und
-Bewilligungen für Bauten und Anlagen, an.
-AS 1994 2092
-1
-SR 451
-2
-Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017
-(AS 2017 5325).
-3
-SR 101
-4
-Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017
-(AS 2017 5325).
-5
-SR 170.512
-6
-www.bafu.admin.ch > Themen > Biodiversität > Fachinformationen > Massnahmen >
-Ökologische Infrastruktur > Biotope von nationaler Bedeutung > Moore
+Die Objekte müssen ungeschmälert erhalten werden; in gestörten Moorbereichen soll die Regeneration, soweit es sinnvoll ist, gefördert werden. Zum Schutzziel gehören insbesondere die Erhaltung und Förderung der standortheimischen Pflanzen- und Tierwelt und ihrer ökologischen Grundlagen sowie die Erhaltung der geomorphologischen Eigenart.
 
-1
+###### Art. 5 Schutz- und Unterhaltsmassnahmen
 
-451.33
+<sup>1</sup> Die Kantone treffen nach Anhören der Betroffenen (Art. 3 Abs. 1 und 2) die zur ungeschmälerten Erhaltung der Objekte geeigneten Schutz- und Unterhaltsmassnahmen. Dabei kommt der Erhaltung und Förderung der angepassten landwirtschaftlichen Nutzung eine besondere Bedeutung zu.
 
-Schutz von Natur, Landschaft und Tieren
+<sup>2</sup>
 
-2 Im Bereich von Konzepten und Sachplänen des Bundes, die sich auf Bauten und
+Die Kantone sorgen insbesondere dafür, dass:
 
-Anlagen beziehen, hören die Kantone auch die zuständigen Bundesstellen an.
-3 Ist der genaue Grenzverlauf noch nicht festgelegt, so trifft die zuständige kantonale
+- a. Pläne und Vorschriften, welche die zulässige Nutzung des Bodens im Sinne der Raumplanungsgesetzgebung regeln, mit dieser Verordnung übereinstimmen;
+- b.[^7] keine Bauten und Anlagen errichtet und keine Bodenveränderungen vorgenommen werden, insbesondere durch Entwässerungen, das Pflügen sowie das Ausbringen von Stoffen oder Zubereitungen im Sinne der Chemikalienverordnung vom 5. Juni 2015[^8] oder von Biozidprodukten im Sinne der Biozidprodukteverordnung vom 18. Mai 2005[^9]; ausgenommen sind, unter Vorbehalt der Buchstaben d und e*,*Bauten, Anlagen und Bodenveränderungen, die der Aufrechterhaltung des Schutzziels dienen;
+- c. der Unterhalt und die Erneuerung rechtmässig erstellter Bauten und Anlagen das Schutzziel nicht zusätzlich beeinträchtigen;
+- d. zur Aufrechterhaltung der bisherigen landwirtschaftlichen Nutzung nur solche Bauten und Anlagen errichtet, unterhalten und erneuert und nur solche Bodenveränderungen vorgenommen werden, die dem Schutzziel nicht widersprechen;
+- e. unmittelbar standortgebundene Massnahmen gegen Naturereignisse naturnah und nur zum Schutz des Menschen erfolgen; ausgeschlossen sind Massnahmen zum Schutz von Bauten und Anlagen, die nach dem 1. Juni 1983 in ausgeschiedenen Gefahrenzonen oder bekannten Gefahrengebieten erstellt wurden;
+- f. die nach dem 1. Juni 1983 erstellten Bauten und Anlagen zu Lasten der Ersteller abgebrochen und die nach diesem Datum vorgenommenen Bodenveränderungen zu Lasten derjenigen, die sie ausgeführt oder verursacht haben, rückgängig gemacht werden, sofern sie dem Schutzziel widersprechen und nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz vom 22. Juni 1979[^10] entsprechen, rechtskräftig bewilligt worden sind; ist eine Wiederherstellung des Zustands vom 1. Juni 1983 nicht möglich oder für die Erreichung des Schutzziels unverhältnismässig, so ist für angemessenen Ersatz oder Ausgleich zu sorgen;
+- g. der Gebietswasserhaushalt erhalten und, soweit es der Moorregeneration dient, verbessert wird;
+- h. die forstliche Bewirtschaftung mit dem Schutzziel in Einklang steht;
+- i. die Verbuschung bei jeder sich bietenden Gelegenheit verhindert und die typische Moorvegetation erhalten werden;
+- k. Gräben, sofern sie mit dem Schutzziel vereinbar sind, sachgerecht und schonend unterhalten werden;
+- l. die Moore vor dauernden Schäden durch unangepasste Beweidung und durch Trittbelastung geschützt werden;
+- m. die touristische und die Erholungsnutzung mit dem Schutzziel in Einklang stehen.
 
-Behörde auf Antrag eine Feststellungsverfügung über die Zugehörigkeit eines
-Grundstücks zu einem Objekt. Der Antragsteller muss ein schutzwürdiges Interesse
-an der Feststellung nachweisen können.
-Art. 4
+<sup>3</sup> Bauten, Anlagen und Bodenveränderungen sind in den Pufferzonen zulässig, sofern sie das Schutzziel nicht beeinträchtigen.
 
-Schutzziel
+###### Art. 6 Fristen
 
-Die Objekte müssen ungeschmälert erhalten werden; in gestörten Moorbereichen
-soll die Regeneration, soweit es sinnvoll ist, gefördert werden. Zum Schutzziel
-gehören insbesondere die Erhaltung und Förderung der standortheimischen Pflanzen- und Tierwelt und ihrer ökologischen Grundlagen sowie die Erhaltung der
-geomorphologischen Eigenart.
-Art. 5
+<sup>1</sup> Die Massnahmen nach Artikel 3 Absatz 1 und Artikel 5 müssen innert drei Jahren getroffen werden.
 
-Schutz- und Unterhaltsmassnahmen
+<sup>2</sup> Für die finanzschwachen und mittelstarken Kantone, die durch den Flachmoorschutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung nicht gefährdet sind, höchstens sechs Jahre. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^11] bezeichnet diese Kantone.
 
-1 Die Kantone treffen nach Anhören der Betroffenen (Art. 3 Abs. 1 und 2) die zur
+###### Art. 7 Vorsorglicher Schutz
 
-ungeschmälerten Erhaltung der Objekte geeigneten Schutz- und Unterhaltsmassnahmen. Dabei kommt der Erhaltung und Förderung der angepassten landwirtschaftlichen Nutzung eine besondere Bedeutung zu.
-2 Die Kantone sorgen insbesondere dafür, dass:
+Solange die Kantone keine Schutz- und Unterhaltsmassnahmen getroffen haben, sind in den Objekten jegliche Bauten, Anlagen und Bodenveränderungen sowie erhebliche Nutzungsänderungen verboten. Die Kantone können Ausnahmen bewilligen, sofern sie mit Artikel 5 vereinbar sind.
 
-a.
+###### Art. 8 Behebung von Schäden
 
-Pläne und Vorschriften, welche die zulässige Nutzung des Bodens im Sinne
-der Raumplanungsgesetzgebung regeln, mit dieser Verordnung übereinstimmen;
+Die Kantone sorgen dafür, dass bestehende Beeinträchtigungen von Objekten bei jeder sich bietenden Gelegenheit soweit als möglich rückgängig gemacht werden.
 
-b.7 keine Bauten und Anlagen errichtet und keine Bodenveränderungen vorgenommen werden, insbesondere durch Entwässerungen, das Pflügen sowie
-das Ausbringen von Stoffen oder Zubereitungen im Sinne der Chemikalienverordnung vom 5. Juni 20158 oder von Biozidprodukten im Sinne der Biozidprodukteverordnung vom 18. Mai 20059; ausgenommen sind, unter Vorbehalt der Buchstaben d und e, Bauten, Anlagen und Bodenveränderungen,
-die der Aufrechterhaltung des Schutzziels dienen;
+###### Art. 9 Pflichten des Bundes
 
-7
-8
-9
+<sup>1</sup> Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe sind bei ihrer Tätigkeit zur ungeschmälerten Erhaltung der Objekte verpflichtet.
 
-2
+<sup>2</sup> Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in denen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
 
-c.
+###### Art. 10 Berichterstattung
 
-der Unterhalt und die Erneuerung rechtmässig erstellter Bauten und Anlagen
-das Schutzziel nicht zusätzlich beeinträchtigen;
+Solange die Kantone die nach Artikel 3 Absatz 1 und Artikel 5 erforderlichen Massnahmen nicht getroffen haben, erstatten sie dem BAFU[^12] jeweils am Jahresende Bericht über den Stand des Flachmoorschutzes auf ihrem Gebiet.
 
-d.
+###### Art. 11 Leistungen des Bundes
 
-zur Aufrechterhaltung der bisherigen landwirtschaftlichen Nutzung nur solche Bauten und Anlagen errichtet, unterhalten und erneuert und nur solche
-Bodenveränderungen vorgenommen werden, die dem Schutzziel nicht widersprechen;
+<sup>1</sup> Der Bund berät und unterstützt die Kantone bei der Erfüllung ihrer Aufgaben nach dieser Verordnung.
 
-e.
+<sup>2</sup> Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8 dieser Verordnung richten sich nach den Artikeln 18 und 19 der Verordnung vom 16. Januar 1991[^13] über den Natur- und Heimatschutz (NHV).[^14]
 
-unmittelbar standortgebundene Massnahmen gegen Naturereignisse naturnah
-und nur zum Schutz des Menschen erfolgen; ausgeschlossen sind Massnahmen zum Schutz von Bauten und Anlagen, die nach dem 1. Juni 1983 in
-Fassung gemäss Anhang 6 Ziff. 2 der Chemikalienverordnung vom 5. Juni 2015, in Kraft
-seit 1. Juli 2015 (AS 2015 1903).
-SR 813.11
-SR 813.12
+<sup>3</sup> Umfassen Objekte nach dieser Verordnung Flächen, für die nach den Artikeln <br>55–62 der Direktzahlungsverordnung vom 23. Oktober 2013[^15] beitragsberechtigt sind, so werden für diese Flächen anstelle der Beiträge für die regelmässige Pflege nach den Artikeln 18 und 19 NHV Beiträge nach der Direktzahlungsverordnung gewährt.[^16]
 
-Flachmoorverordnung
+###### Art. 12[^17]
 
-451.33
+###### Art. 13 Inkrafttreten
 
-ausgeschiedenen Gefahrenzonen oder bekannten Gefahrengebieten erstellt
-wurden;
-f.
+<sup>1</sup> Diese Verordnung tritt mit Ausnahme von Artikel 5 Absatz 2 Buchstabe f am 1. Oktober 1994 in Kraft.
 
-die nach dem 1. Juni 1983 erstellten Bauten und Anlagen zu Lasten der Ersteller abgebrochen und die nach diesem Datum vorgenommenen Bodenveränderungen zu Lasten derjenigen, die sie ausgeführt oder verursacht haben,
-rückgängig gemacht werden, sofern sie dem Schutzziel widersprechen und
-nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz vom
-22. Juni 197910 entsprechen, rechtskräftig bewilligt worden sind; ist eine
-Wiederherstellung des Zustands vom 1. Juni 1983 nicht möglich oder für die
-Erreichung des Schutzziels unverhältnismässig, so ist für angemessenen Ersatz oder Ausgleich zu sorgen;
+<sup>2</sup> Artikel 5 Absatz 2 Buchstabe f tritt auf den Zeitpunkt des Inkrafttretens der Änderung des NHG[^18] (gemäss Botschaft vom 26. Juni 1991[^19]) in Kraft.
 
-g.
+Anhang 1
 
-der Gebietswasserhaushalt erhalten und, soweit es der Moorregeneration
-dient, verbessert wird;
-
-h.
-
-die forstliche Bewirtschaftung mit dem Schutzziel in Einklang steht;
-
-i.
-
-die Verbuschung bei jeder sich bietenden Gelegenheit verhindert und die typische Moorvegetation erhalten werden;
-
-k.
-
-Gräben, sofern sie mit dem Schutzziel vereinbar sind, sachgerecht und schonend unterhalten werden;
-
-l.
-
-die Moore vor dauernden Schäden durch unangepasste Beweidung und
-durch Trittbelastung geschützt werden;
-
-m. die touristische und die Erholungsnutzung mit dem Schutzziel in Einklang
-stehen.
-3 Bauten,
-
-Anlagen und Bodenveränderungen sind in den Pufferzonen zulässig,
-sofern sie das Schutzziel nicht beeinträchtigen.
-Art. 6
-
-Fristen
-
-1 Die Massnahmen nach Artikel 3 Absatz 1 und Artikel 5 müssen innert drei Jahren
-
-getroffen werden.
-2 Für die finanzschwachen und mittelstarken Kantone, die durch den Flachmoor-
-
-schutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung
-nicht gefährdet sind, höchstens sechs Jahre. Das Eidgenössische Departement für
-Umwelt, Verkehr, Energie und Kommunikation11 bezeichnet diese Kantone.
-Art. 7
-
-Vorsorglicher Schutz
-
-Solange die Kantone keine Schutz- und Unterhaltsmassnahmen getroffen haben,
-sind in den Objekten jegliche Bauten, Anlagen und Bodenveränderungen sowie
-erhebliche Nutzungsänderungen verboten. Die Kantone können Ausnahmen bewilligen, sofern sie mit Artikel 5 vereinbar sind.
-10
-11
-
-SR 700
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-
-3
-
-451.33
-Art. 8
-
-Schutz von Natur, Landschaft und Tieren
-
-Behebung von Schäden
-
-Die Kantone sorgen dafür, dass bestehende Beeinträchtigungen von Objekten bei
-jeder sich bietenden Gelegenheit soweit als möglich rückgängig gemacht werden.
-Art. 9
-
-Pflichten des Bundes
-
-1 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
-
-sind bei ihrer Tätigkeit zur ungeschmälerten Erhaltung der Objekte verpflichtet.
-2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in
-
-denen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
-Art. 10
-
-Berichterstattung
-
-Solange die Kantone die nach Artikel 3 Absatz 1 und Artikel 5 erforderlichen Massnahmen nicht getroffen haben, erstatten sie dem BAFU12 jeweils am Jahresende
-Bericht über den Stand des Flachmoorschutzes auf ihrem Gebiet.
-Art. 11
-
-Leistungen des Bundes
-
-1 Der Bund berät und unterstützt die Kantone bei der Erfüllung ihrer Aufgaben nach
-
-dieser Verordnung.
-2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
-
-dieser Verordnung richten sich nach den Artikeln 18 und 19 der Verordnung vom
-16. Januar 199113 über den Natur- und Heimatschutz (NHV).14
-3 Umfassen Objekte nach dieser Verordnung Flächen, für die nach den Artikeln
-
-55–62 der Direktzahlungsverordnung vom 23. Oktober 201315 beitragsberechtigt
-sind, so werden für diese Flächen anstelle der Beiträge für die regelmässige Pflege
-nach den Artikeln 18 und 19 NHV Beiträge nach der Direktzahlungsverordnung
-gewährt.16
-Art. 1217
-
-12
-13
-14
-15
-16
-
-17
-
-4
-
-Ausdruck gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017
-(AS 2017 5325).
-SR 451.1
-Fassung gemäss Art. 18 Ziff. 1 der Trockenwiesenverordnung vom 13. Jan. 2010, in Kraft
-seit 1. Febr. 2010 (AS 2010 283).
-SR 910.13
-Eingefügt durch Art. 18 Ziff. 1 der Trockenwiesenverordnung vom 13. Jan. 2010
-(AS 2010 283). Fassung gemäss Anhang 9 Ziff. 4 der Direktzahlungsverordnung vom
-23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
-Aufgehoben durch Ziff. I der V vom 25. Febr. 2004, mit Wirkung seit 1. Mai 2004
-(AS 2004 1799).
-
-Flachmoorverordnung
-
-Art. 13
-
-451.33
-
-Inkrafttreten
-
-1 Diese
-
-Verordnung tritt mit Ausnahme von Artikel 5 Absatz 2 Buchstabe f am
-1. Oktober 1994 in Kraft.
-
-2 Artikel 5 Absatz 2 Buchstabe f tritt auf den Zeitpunkt des Inkrafttretens der Ände-
-
-rung des NHG18 (gemäss Botschaft vom 26. Juni 199119) in Kraft.
-
-18
-19
-
-In Kraft seit 1. Febr. 1996.
-BBl 1991 III 1121
-
-5
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Anhang 120
 (Art. 1 Abs. 1)
 
-Liste der Flachmoore von nationaler Bedeutung
-Nr.
-
-Lokalität
-
-Gemeinde(n)21
-
-Aufnahme Revisionen
-
-Kanton Zürich
-4
-6
-7
-9
-10
-13
-
-Langnauer Berg
-Gmeimatt
-Bibelaas
-Lunnergrien
-Lunnerallmend
-Riede im Jonental
-
-14
-18
-19
-
-Bislikerhau-Riede
-Sennweid
-Hexengraben
-
-20
-24
-26
-27
-29
-31
-34
-36
-37
-38
-39
-43
-44
-46
-47
-48
-49
-51
-
-Südlich Seehüsli
-Schnabellücke
-Stumpenhölzlimoos
-Langmoos
-Gattikerweier
-Ägelsee
-Häglimoos
-Moos südlich Grünholz
-Arbach
-Rorholz
-Brüggen
-Ägertenried
-Chrutzelenmoos
-Grindel
-Grindelmoos
-Östlich Ändenholz
-Geeristegried/Spitzenmoos
-Streuweid
-
-20
-21
-
-6
-
-Langnau am Albis
-1994
-Ottenbach
-1994
-Ottenbach
-1998
-Obfelden, Ottenbach
-1994
-Obfelden
-1994
-Affoltern am Albis, Mett1996
-menstetten
-Affoltern am Albis
-1994
-Hausen am Albis
-1994
-Aeugst am Albis, Hausen am 1994
-Albis
-Aeugst am Albis
-1994
-Hausen am Albis
-1996
-Oberrieden
-1994
-Oberrieden
-1994
-Thalwil
-1994
-Knonau, Maschwanden
-1994
-Kappel am Albis, Knonau
-1994
-Knonau
-1994
-Kappel am Albis, Rifferswil 1994
-Rifferswil
-1994
-Hausen am Albis, Rifferswil 1994
-Hirzel
-1994
-Hirzel
-1994
-Horgen
-1994
-Horgen
-1994
-Horgen
-1994
-Hirzel, Wädenswil
-1994
-Hirzel
-1994
-
-1996
-
-1996
-
-1996
-
-Fassung gemäss Ziff. II Abs. 1 der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017
-(AS 2017 5325).
-Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-52
-55
-56
-57
-58
-
-Waldriede am Pfannenstiel
-Hinter Guldenen
-Bergmeilen
-Ambitzgi
-Wetziker Riet/Oberhöfler
-Riet/Schwändi/Hiwil
-Freecht
-Auen
-Ütziker Riet
-Seeweidsee
-Lutiker Ried
-Adletshuser Riet
-Itziker Riet/Reitbacher Riet
-Laufenriet
-Bergli-Riet
-Hüsliriet
-Kämmoos
-Egelsee
-Turbenried im Rütiwald
-Sennhus
-Vorder Au
-Am Ausee
-Tüfiried/Katzentobel
-Feldbach
-Seelisberg
-Gmeindrüti-Ried/Moosried
-Grossweier
-Bichelsee
-Seewadel
-Hofschür
-Wappenswiler Riet
-Fischenthaler Riet
-Neerer See
-Überg Mas
-Warpeltal
-Mettmenhasler See
-Steinmaurer Riet
-
-Herrliberg, Meilen
-Herrliberg, Maur
-Meilen
-Wetzikon
-Gossau, Hinwil, Wetzikon
-
-1994
-1994
-1994
-1994
-1994
-
-Dürnten, Hinwil
-Hombrechtikon, Stäfa
-Hombrechtikon
-Hombrechtikon
-Hombrechtikon
-Grüningen
-Bubikon, Grüningen
-Bubikon
-Bubikon
-Bubikon
-Bubikon
-Bubikon
-Rüti
-Wädenswil
-Wädenswil
-Wädenswil
-Hombrechtikon, Stäfa
-Hombrechtikon
-Fischenthal
-Rüti
-Rüti, Wald
-Turbenthal22
-Gossau
-Bäretswil
-Bäretswil
-Fischenthal
-Neerach
-Hochfelden
-Embrach
-Niederhasli
-Dielsdorf, Steinmaur
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-
-65
-68
-69
-70
-71
-73
-75
-76
-77
-78
-79
-80
-83
-86
-87
-88
-91
-92
-149
-154
-156
-211
-236
-432
-434
-435
-834
-836
-838
-839
-841
-22
-
-1996
-2007
-1996/04
-
-2007
-
-2007
-
-2017
-
-Das Objekt liegt in den Gemeinden Turbenthal ZH/Bichelsee-Balterswil TG.
-
-7
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-842
-
-Klotener Riet
-
-845
-846
-848
-849
-850
-851
-852
-853
-856
-859
-862
-865
-868
-869
-871
-981
-983
-1146
-1147
-1151
-1152
-1155
-1156
-1297
-1515
-1516
-1518
-1519
-1521
-1527
-1528
-1529
-2168
-2169
-23
-24
-
-8
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Kloten, Oberglatt, Rümlang, 1994
-Winkel
-Goldenes Tor/Rüti Allmend Kloten, Winkel
-1994
-Winkler Allmend
-Oberglatt, Winkel
-1994
-Chräenriet
-Regensdorf
-1994
-Chatzensee
-Regensdorf, Zürich
-1994
-Hänsiried
-Regensdorf, Zürich
-1994
-Allmend beim Chatzensee Zürich
-1994
-Gstöck/Ifang
-Oberglatt, Rümlang
-1994
-Schlosswinkel/Peterli
-Oberglatt, Rümlang
-1994
-Eigental-Riede
-Kloten
-1994
-Boppelser Weid
-Boppelsen, Buchs
-1994
-Langenmoos
-Weiningen
-1994
-Schachen
-Dietikon
-1994
-Moos Schönenhof
-Wallisellen
-1994
-Hueb
-Zürich
-1994
-Beerimoos
-Wettswil am Albis
-1994
-Erztal
-Schlatt, Zell
-1994
-Rod
-Wila, Wildberg
-1994
-Rechbergmoosbachriede
-Hirzel, Schönenberg
-1994
-Chaltenboden
-Schönenberg, Wädenswil
-1994
-Hinterbergried
-Schönenberg
-1994
-Sagenhölzliriede
-Schönenberg
-1994
-Mülibachried
-Schönenberg
-1994
-Hüttner Seeli
-Hütten, Richterswil23
-1994
-Neeracher Riet
-Höri, Neerach, Niederglatt 1994
-Oerlinger Riet
-Kleinandelfingen
-1994
-Dachsenhuser Riet
-Ossingen
-1994
-Husemersee
-Ossingen
-1994
-Truttikerried
-Truttikon
-1996
-Barchetsee
-Waltalingen24
-1996
-Dürrenbiel
-Henggart, Hettlingen
-1994
-Baldisriet
-Hettlingen
-1994
-Gurisee
-Dägerlen, Dinhard
-1994
-Wollwisli
-Wangen-Brüttisellen
-1996
-Örmis
-Illnau-Effretikon
-1994
-
-Das Objekt liegt in den Gemeinden Hütten, Richterswil ZH/Wollerau SZ.
-Das Objekt liegt in den Gemeinden Waltalingen ZH/Neunforn TG.
-
-1996
-
-1996/17
-
-2017
-
-2017
-
-2017
-2017
-2017
-1996
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-2170
-2174
-2175
-2182
-2184
-2186
-2187
-2188
-
-Wildert
-Russiker Riet
-Madetswiler Riet
-Schnäggenwald
-Ried Reinisbachtal
-Chrutzelried
-Storen
-Böschen/Suelen/Stritgfänn
-
-2189
-2190
-2197
-2199
-2201
-2202
-2203
-2204
-2205
-2207
-2209
-2210
-2211
-2212
-2334
-2616
-2779
-3848
-3849
-6000
-6001
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Illnau-Effretikon, Volketswil 1994
-Russikon
-1994
-Russikon
-1994
-Wila, Wildberg
-1994
-Wila, Wildberg
-1994
-Schwerzenbach, Volketswil 1994
-Greifensee, Uster
-1994
-Fällanden, Greifensee,
-1994
-Schwerzenbach
-Hoperen/Hirzerenweid
-Uster
-1994
-Glattenriet
-Uster
-1994
-Bergholzriet/Ankenriet
-Uster
-1994
-Seewisen/Hostig
-Egg, Maur, Mönchaltorf,
-1994
-Uster
-Sackriet
-Seegräben
-1994
-Seewadel
-Uster
-1996
-Pfaffenbrunnen
-Hittnau
-1994
-Zisetsriet
-Bäretswil, Hittnau
-1994
-Grabenriet/Grossriet
-Bäretswil
-1994
-Hüttenriet
-Bäretswil
-1998
-Näppenacher
-Bäretswil, Wetzikon
-1994
-Hofhalden
-Hittnau
-1994
-Giwitzenried/Bächliried
-Pfäffikon, Seegräben
-1994
-Robenhauserriet/Pfäffikersee Pfäffikon, Seegräben, Wet- 1994
-zikon
-Weberzopf
-Richterswil25
-1996
-Gubelried
-Schönenberg
-1994
-Rüss-Spitz/Wannhüseren
-Maschwanden26
-1994
-Hagenholz
-Kappel am Albis, Rifferswil 1996
-Chrutzelen
-Hausen am Albis, Rifferswil 1996
-Underäntschberg
-Bassersdorf, Kloten
-2017
-Pantli
-Kloten
-2017
-
-2017
-2017
-
-1996
-1996
-1996/07
-
-1996
-1996
-
-2007
-
-Kanton Bern
-245
-247
-252
-25
-26
-
-Mederlouenen
-Träjen
-Schärpfi
-
-Guttannen
-Innertkirchen
-Meiringen
-
-2004
-1996
-1994
-
-2017
-2017
-1996/17
-
-Das Objekt liegt in den Gemeinden Richterswil ZH/Wollerau SZ.
-Das Objekt liegt in den Gemeinden Maschwanden ZH/Cham, Hünenberg ZG.
-
-9
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-264
-
-Turen/Chaltenbrunnen/
-Stäckewäld
-Feldmoos
-Bidmi
-Sytenvorsess
-Höhenschwandmoor
-Moore hinder der Egg
-Seemad
-Möser
-Übeschisee
-
-Meiringen, Schattenhalb
-
-1996
-
-2017
-
-Innertkirchen
-Hasliberg
-Hasliberg
-Hasliberg
-Hasliberg
-Hasliberg
-Innertkirchen
-Amsoldingen, StockenHöfen, Uebeschi
-Dittligsee
-Forst-Längenbühl
-Gwattlischenmoos
-Spiez, Thun
-Moor südlich Vorderi SchneitSaanen
-Glawis Fäng
-Saanen
-Rossweidli/Horefäng
-Saanen
-Fidertschi
-Zweisimmen
-Füürbüel, Raafgarte
-Saanen, Zweisimmen
-Lischigi Weid/Vierschröti
-Saanen, Zweisimmen
-Am Undere Stutz
-St. Stephan
-Am vordere Parwenge
-Saanen, St. Stephan
-Albristmeder
-St. Stephan
-Tourbières de la Chaux
-Saint-Imier
-d’Abel
-Les Pontins
-Saint-Imier
-Le Rameul
-Petit-Val, Valbirse
-Chilmoos
-Boltigen
-Chuchifang
-Boltigen
-Moore nördlich Toffelsweid Boltigen
-Obergestele
-Zweisimmen
-Seeberg
-Diemtigen, Zweisimmen
-Cholersmoos
-Oberwil im Simmental
-Grossmoos
-Oberwil im Simmental
-Bergmatte
-Diemtigen
-Gelbergallmi
-Erlenbach im Simmental
-Ober Mechlistall
-Diemtigen
-Etang de la Gruère
-Tramelan
-Pâturage du Droit
-Tramelan
-Oberste Gurbs
-Diemtigen
-
-1994
-2017
-1996
-1996
-1998
-1996
-2017
-1996
-
-1996/17
-
-1994
-1994
-1994
-1994
-1996
-1994
-1998
-1996
-2017
-1996
-1996
-1996
-
-1996/17
-1996/17
-1996/17
-1996/17
-2017
-1996/17
-2017
-2017
-
-1996
-2017
-2017
-1996
-1996
-2017
-1996
-2017
-2017
-2017
-2017
-2017
-1994
-1996
-1996
-
-2017
-
-265
-266
-267
-268
-269
-280
-294
-326
-328
-331
-361
-364
-367
-371
-373
-374
-376
-382
-386
-490
-491
-499
-1175
-1178
-1183
-1188
-1190
-1196
-1197
-1204
-1205
-1210
-1312
-1314
-1511
-10
-
-2017
-2017
-2017
-2017
-2017
-
-2017
-2017
-2017
-
-2017
-2017
-2017
-
-1996/17
-2017
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-1595
-1597
-1599
-1600
-1620
-1735
-
-Iserin
-Gsteig
-Zubenweid
-Gsteig
-Reusch
-Gsteig
-Fenêtre d’Arnon
-Gsteig
-Tschärzis
-Gsteig
-Moore südwestlich Hasler- Lenk
-berg
-Moore südöstlich Haslerberg Lenk
-Moore auf Betelberg
-Lenk
-Portweid Golderne
-Lenk
-Moore westlich Hubel
-Lenk
-Grydmeder, Chaslepalgg
-Lauenen, Lenk
-Lochberg
-Lenk
-Klöpflisberg Moos
-Lenk
-Cheerweid/Ufem Lähe
-Lenk
-Saali
-Gsteig
-Reeji
-Gsteig
-Fägsteinere
-Gsteig
-Schmidsfang/Satteleggbärgli Gsteig
-Rohr Gsteig
-Gsteig
-Am ussere Saligrabe
-Gsteig
-Moos
-Gsteig, Saanen
-Sattel/Brüchi
-Lauenen
-Falksmatte/Sodersegg/Dürri Lauenen
-Rohr
-Lauenen
-Tungelmatte
-Lauenen
-Rysch
-Lauenen
-Färrich
-Lauenen
-Moor östlich Trütlisbergpass Lauenen
-Ustigwald
-Lenk
-Pöris
-Lenk
-Pöriswaldmedli
-Lenk
-Lauenensee
-Lauenen
-Le Fanel
-Gampelen, Ins27
-Am See
-Mörigen, Täuffelen
-Täuffeler Riet
-Täuffelen
-Heidenweg
-Erlach, Twann-Tüscherz
-
-1736
-1739
-1740
-1741
-1744
-1745
-1747
-1749
-1752
-1753
-1755
-1756
-1757
-1758
-1760
-1762
-1763
-1764
-1765
-1766
-1768
-1770
-1771
-1775
-1777
-1778
-2294
-2376
-2377
-2383
-27
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-2017
-1996
-1996
-2017
-1996
-1996
-1996
-1996
-1994
-1996
-1994
-1994
-1994
-1996
-2017
-2017
-2017
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-2017
-1996
-1996
-1996
-1994
-1996
-1996
-1996
-1994
-1994
-1994
-1994
-
-2017
-2017
-2017
-2017
-2017
-2017
-1996/17
-2017
-1996/17
-1996/17
-1996/17
-2017
-
-2017
-1998/17
-1998/17
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-1996/17
-2017
-2017
-2017
-1996/17
-1996/17
-1996/17
-1996/17
-
-Das Objekt liegt in den Gemeinden Gampelen, Ins BE/La Tène NE.
-
-11
-
-451.33
-
-Nr.
-
-2486
-2489
-2620
-2626
-2634
-2635
-2638
-2640
-3030
-3031
-3033
-3034
-3035
-3036
-3038
-3040
-3041
-3046
-3048
-3049
-3051
-3056
-3058
-3062
-3064
-3068
-3075
-3079
-3088
-3091
-3092
-3096
-3097
-3099
-3100
-28
-
-12
-
-Schutz von Natur, Landschaft und Tieren
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Wilermoos/Fräschelsweiher
-Wengi Moos
-Chänelegg
-Oltigenmatt
-Au bei Märchligen
-
-Kallnach28
-
-1994
-1994
-1996
-1996
-1994
-
-Wengi
-Lauterbrunnen
-Golaten
-Allmendingen, Belp, Muri
-bei Bern, Rubigen
-Au bei Kleinhöchstetten
-Rubigen
-Chessibidmer
-Guttannen
-Hunzigeguet
-Rubigen
-Rüti
-Zweisimmen
-Gürtschi
-Boltigen
-Sparemoos/Tots Mädli
-Boltigen, Zweisimmen
-Schwarzesee
-Boltigen, Zweisimmen
-Sparemoos
-Zweisimmen
-Uf em Hubel
-Boltigen, Zweisimmen
-Gammerschal
-Zweisimmen
-Fäng/Hinder der Egg/Göüch Saanen
-Rümlisgrabe
-Saanen
-Lerchmatt/Schmittmoos
-Amsoldingen, Thierachern
-Grundmoos
-Riggisberg
-Büelberg/Würtnere
-Lenk
-Rezliberg
-Lenk
-Moore oberhalb Geilsbüel Adelboden
-Chlusi
-Adelboden
-Engstligenalp
-Adelboden
-Spittelmatte
-Kandersteg
-Dälmoos Achseten
-Frutigen
-Äbi
-Adelboden
-Filfalle
-Kandersteg
-Schleifgraben
-Rüschegg
-Sortel/Althuser
-Guggisberg, Rüschegg
-Fischbächen
-Rüschegg
-Moore südlich Ottenleuebad Guggisberg
-Horbüelallmid/Schwanten- Guggisberg, Rüschegg
-büelallmid
-Schwarzenbühl/Fettbeder
-Rüschegg
-Ruuschi/Magerbad
-Rüschegg
-
-Das Objekt liegt in den Gemeinden Kallnach BE/Fräschels FR.
-
-1994
-1998
-2017
-1996
-2017
-1996
-1996
-1994
-1996
-1994
-1998
-2017
-1994
-1996
-1996
-2017
-1998
-1996
-2017
-1994
-1994
-2017
-1994
-1998
-1996
-1996
-1996
-1996
-1996
-1996
-
-1996/17
-1996/17
-2017
-1996/17
-1996/17
-2017
-2017
-2017
-2017
-1996/17
-2017
-1996/17
-2017
-1996/17
-1998/17
-2017
-2017
-2017
-1996/17
-1996/17
-1996/17
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3101
-3105
-3106
-3108
-3110
-3114
-3115
-
-Selital
-Selibüel
-Walenhütten/Lauchboden
-Schwarzwasser/Bärgli
-Dürrentännli
-Schalenberg
-Moor westl. Wissenbach/Gurnigel
-Stierenberg/Alp Brändli
-Chueberg/Schwändli
-Ladengrat/Stäckhüttenberg
-Stierenmoos/Im lätzen
-Hengst
-Schönisei/Harzisboden
-
-Rüschegg
-Rüschegg
-Rüschegg
-Rüschegg
-Rüschegg
-Rüschegg
-Rüschegg
-
-1998
-1996
-1996
-1996
-1996
-1996
-1998
-
-2017
-2017
-2017
-2017
-2017
-1998/17
-2017
-
-Riggisberg, Rüeggisberg
-Rüeggisberg
-Guggisberg, Rüschegg
-Rüschegg
-
-1996
-1996
-1996
-1996
-
-2017
-2017
-2017
-2017
-
-Habkern, Oberried am Brien- 1996
-zersee29
-Schöriz
-Horrenbach-Buchen, Sigris- 1996
-wil
-Moos
-Horrenbach-Buchen
-1996
-Moore östlich Pfidertschegg Horrenbach-Buchen
-1996
-Fuchser
-Horrenbach-Buchen
-1996
-Horneggwald
-Horrenbach-Buchen
-1996
-Hornmettlen/Ruer
-Sigriswil
-1996
-Schwändli/Hungerschwand Eriz, Horrenbach-Buchen
-1998
-Moore nordöstlich Ober Sol Horrenbach-Buchen
-1996
-Ällgäu
-Habkern
-1996
-Bröndlisflue
-Habkern
-2017
-Hintere und Vordere Nollen Habkern
-1996
-Moor zwischen Lombachalp Habkern
-1996
-und Teufen
-Dünzenegg/Tönimoos
-Sigriswil
-1996
-Im Rüeggers
-Sigriswil
-1998
-Moor östlich Unteres Hörnli Sigriswil
-1996
-Untere und Obere Mäscher Sigriswil
-1996
-Obere Zettenalp
-Sigriswil
-1996
-Zettenalp
-Sigriswil
-1996
-Hubelhörnli
-Sigriswil
-1996
-Moore südwestlich Grünen- Beatenberg, Habkern
-1996
-bergpass
-
-2017
-
-3118
-3120
-3121
-3135
-3360
-3457
-3458
-3459
-3460
-3463
-3464
-3468
-3469
-3470
-3472
-3474
-3476
-3479
-3482
-3483
-3484
-3485
-3486
-3488
-3491
-29
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-Das Objekt liegt in den Gemeinden Habkern, Oberried am Brienzersee BE/Flühli LU.
-
-13
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-3496
-
-Wagenmoos/Mittleres See- Beatenberg, Eriz
-1996
-feld
-Schwendli
-Beatenberg, Habkern
-1996
-Schluchhole
-Beatenberg, Eriz
-1994
-Teuftal
-Habkern
-1996
-Moore westlich RotenHabkern
-1996
-schwand
-Mad
-Habkern
-1996
-Bolsitenallmi/Chuelibrunnen Habkern
-1996
-In Erlen
-Habkern
-1996
-Schwendallmi
-Habkern
-1996
-Widmoos/Endorfallmi
-Sigriswil
-1996
-Allmi westlich Läger
-Habkern
-1996
-Bröndlisegg/Hinters Läger Habkern
-1996
-Moore westlich Bröndlisegg Habkern
-1996
-Waldeggallmi
-Beatenberg
-1998
-Büelbach
-Beatenberg, Habkern
-1996
-Vorderes Rotmösli
-Eriz
-1996
-Moor östlich Ober BreitEriz
-1996
-wang
-Sulzigrabe
-Horrenbach-Buchen
-2017
-Trogenmoos Süd
-Habkern
-1996
-Trogenmoos Nord
-Habkern
-1996
-Trogen
-Habkern
-1996
-Moore nördlich Grünenberg- Eriz, Habkern
-1996
-pass
-Chüematte
-Beatenberg
-1996
-Moor östlich Gemmenalp
-Beatenberg
-1996
-Moor bei Lombachalp
-Habkern
-1996
-Bodmi
-Habkern
-1996
-Luegiboden
-Habkern
-1996
-Moore südlich Habchegg
-Habkern
-1996
-Habchegg
-Habkern, Oberried am Brien- 1996
-zersee
-Moor zwischen Mirrenegg Oberried am Brienzersee
-1994
-und Ällgäu
-Schärpfenberg
-Habkern
-1996
-Alte Stand/Wischbääch
-Grindelwald
-1996
-Schreckfeld
-Grindelwald
-2017
-
-3503
-3504
-3505
-3506
-3507
-3512
-3516
-3518
-3520
-3525
-3526
-3527
-3529
-3530
-3537
-3538
-3541
-3542
-3543
-3544
-3545
-3553
-3554
-3555
-3556
-3558
-3562
-3563
-3564
-3565
-3580
-3582
-
-14
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-2017
-2017
-1996/17
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-1996/17
-2017
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3586
-3590
-3593
-3595
-3599
-3614
-3615
-3616
-3618
-3625
-3626
-3636
-
-Hambiel/Rossboden
-Uf Brandsbort/Schopfweid
-In Schroteggen
-Breitenmoostor/Alpiglen
-Nordöstlich Oberläger
-Feldmoos
-Sattelegg/Am undren Brand
-Breitmoos
-Bidem
-Station Wengernalp
-Wengernalp
-Wachseldornmoos
-
-1998
-1996
-1996
-1996
-1996
-1998
-1998
-1996
-2017
-1996
-1996
-1994
-
-3640
-3655
-3658
-
-Grindelwald
-Grindelwald
-Grindelwald
-Grindelwald
-Grindelwald
-Grindelwald
-Grindelwald
-Grindelwald
-Grindelwald
-Lauterbrunnen
-Lauterbrunnen
-Buchholterberg, Wachseldorn
-Eggiwil
-Eriz
-Schangnau
-
-Pfaffenmoos
-1996
-Rotmoos
-1996
-Wimmisalp/Innerer Wind1996
-bruch
-Obers Buhüttli
-Schangnau
-2017
-Oberes Roseggli
-Schangnau
-1998
-Gustiweidli/Obere Mastweid Schangnau
-1996
-Grauestei
-Schangnau30
-2017
-Schwandweid/BüelSchangnau
-1996
-meschwand
-Weissenau
-Interlaken, Unterseen
-1994
-Fulwasser
-Leissigen
-1994
-Höll
-Büren an der Aare, Safnern 1994
-Alte Zihl
-Meienried, Safnern, Scheuren1994
-Garti
-Lenk
-1994
-Trüthartsweid
-Lenk
-1994
-Stigelbergmad
-Lenk
-1994
-Stieretungel
-Lauenen
-1994
-Obers-Plani
-Saanen
-1994
-Rüwlisepass
-St. Stephan
-1994
-Chatzberg
-Lenk
-1994
-Uf de Schibene
-Lenk
-1994
-Löchereweid
-Zweisimmen
-2017
-Obere Chaltebrunne
-Saanen, Zweisimmen
-2017
-
-3661
-3662
-3663
-3665
-3667
-3671
-3680
-3685
-3688
-4001
-4002
-4003
-4004
-4005
-4006
-4007
-4008
-6071
-6072
-30
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-1998/17
-1996/17
-2017
-2017
-2017
-
-2017
-2017
-2017
-1996/17
-1996/17
-1996/17
-1996/17
-1996/17
-1996/17
-1996/17
-1996/17
-1996/17
-1996/17
-1996/17
-1996/17
-
-Das Objekt liegt in den Gemeinden Schangnau BE/Escholzmatt-Marbach LU.
-
-15
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-6082
-6093
-6111
-6120
-6121
-6123
-6125
-6133
-6144
-6149
-6155
-6161
-6169
-6170
-6537
-6539
-6543
-6547
-6548
-
-Rüti
-Rossweidli
-Waldersmoos
-Eggweid
-Bützi
-Roscheli
-Rägemoos
-Schneitgrat
-Stüblenipass
-Ramsere
-Eggmatte
-Seewersegg
-Rossweid
-Obersti Trittschwändi
-Schönebode
-Obers Arnätschi
-Hornberg
-Mittelberg
-Tête de Clé
-
-Zweisimmen
-Lauenen
-Boltigen
-Zweisimmen
-Lauenen
-Saanen
-Boltigen
-Saanen, Zweisimmen
-Lauenen
-Boltigen
-Lenk, St. Stephan
-Lauenen
-Schangnau
-Schangnau
-Lauenen
-Gsteig
-Saanen
-Saxeten
-Gsteig
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-Adligenswil, Meggen
-Adligenswil, Udligenswil
-Ebikon
-Schwarzenberg
-
-1994
-1994
-1994
-1996
-
-Kriens
-Kriens
-Kriens
-Horw
-Kriens
-Hitzkirch
-Hitzkirch
-Hochdorf, Römerswil
-Eschenbach
-Root
-Dagmersellen
-Schötz
-Ettiswil, Mauensee
-
-1994
-1994
-1994
-1994
-1994
-1994
-2017
-1994
-1994
-1996
-1994
-1994
-1994
-
-Kanton Luzern
-1238
-1240
-1241
-1244
-1245
-1246
-1247
-1251
-1254
-2387
-2388
-2393
-2395
-2399
-2401
-2402
-2403
-16
-
-Forenmoos/Langenried
-Moosweiher
-Rotseeried Abfluss
-Forrenmoos/Meienstossmoos
-Furenmoos/Dorschnei
-Grüebli/Hintergrüebli
-Leitiboden
-Steinibachried
-Röhrli
-Seezopf/Seematt
-Seemoos
-Ronfeld
-Mettlenmoos
-Unterallmend Perlen
-Uffikoner Moos
-Wauwilermoos
-Hagimoos
-
-1996
-
-2017
-1996/17
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-2405
-2407
-2409
-2411
-2480
-2785
-2913
-2926
-2928
-2931
-2938
-2944
-
-Zällmoos
-Sursee
-1994
-Juchmoos
-Oberkirch
-1994
-Ostergau
-Grosswangen, Willisau
-1994
-Schorenmoos
-Nottwil
-1994
-Tuetenseeli
-Menznau
-1994
-Altmoos
-Aesch, Hitzkirch
-1994
-Ärtig/Feldimoos
-Schwarzenberg
-1994
-Riede um Boneren
-Kriens, Schwarzenberg31
-1994
-Rotstock/Unter Honegg
-Schwarzenberg
-1994
-Schofberg
-Schwarzenberg
-1994
-Mülimäs
-Kriens
-1994
-Breitried/Cholhütten/Hoh- Horw
-1994
-rüti
-Rischigenmatt/Chrüzliegg Entlebuch32
-1994
-Weiherried
-Udligenswil33
-1996
-Hefti/Salzboden
-Escholzmatt-Marbach, Flühli 1996
-Tällenmoos im Hilferental Flühli
-1996
-Hilferenpass
-Flühli
-1996
-Toregg
-Flühli
-1996
-Portenalp
-Flühli
-1996
-Ahornenweid
-Flühli
-1996
-Bleikenboden/Schüfilimoos Flühli
-1996
-Trogenwald
-Entlebuch34
-1996
-Glaubenberg/Hinter Rotbach Entlebuch35
-1996
-Junkholz
-Flühli
-1996
-Gloggenmatt
-Flühli
-1996
-Stächelegg
-Flühli
-1996
-Salwiden
-Flühli
-1994
-Ochsenweid/Schwand/Gwün Flühli
-1994
-Hagleren
-Flühli
-1996
-Schwarzenegg/Steinetli
-Flühli
-1994
-Laubersmadghack/Bärsel
-Flühli
-1994
-Totmoos
-Flühli36
-1994
-
-2950
-3002
-3253
-3254
-3255
-3256
-3257
-3258
-3261
-3273
-3274
-3279
-3280
-3283
-3285
-3286
-3289
-3296
-3297
-3300
-31
-32
-33
-34
-35
-36
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-2017
-
-1996/17
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-1996/17
-2017
-2017
-2017
-2017
-1996
-
-Das Objekt liegt in den Gemeinden Kriens, Schwarzenberg LU/Hergiswil NW.
-Das Objekt liegt in den Gemeinden Entlebuch LU/Alpnach OW.
-Das Objekt liegt in den Gemeinden Udligenswil LU/Küssnacht SZ.
-Das Objekt liegt in den Gemeinden Entlebuch LU/Sarnen OW.
-Das Objekt liegt in den Gemeinden Entlebuch LU/Sarnen OW.
-Das Objekt liegt in den Gemeinden Flühli LU/Giswil OW.
-
-17
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-3317
-3319
-3320
-3321
-
-Egghütten
-Flühli
-Glaserenmoos
-Flühli
-Torbach
-Flühli
-Schaftelenmoos/Stäldili/
-Flühli37
-Sattelpass
-Guggenen
-Flühli
-Wasserfallenegg/Grön
-Flühli
-Tan/Hürnli
-Escholzmatt-Marbach
-Müseren
-Escholzmatt-Marbach
-südlich Ober Saffertberg
-Flühli
-Wagliseichnubel
-Flühli
-Arnibergli
-Flühli
-Schöniseischwand/Spierweid Flühli
-Schönisei/Harzisboden
-Flühli38
-Chadhus
-Escholzmatt-Marbach
-NesslenbrunnenboEntlebuch
-den/Geugelhusenmoos
-Spinnegg/Neuenmoos
-Schwarzenberg
-Fuchserenmoos
-Entlebuch
-HindersandHasle
-boden/Stächtenmösli
-Juchmoos/Angstboden
-Hasle
-Ober-Längenberg
-Hasle
-Stächtenmösli
-Hasle
-Äbnistetten
-Hasle
-Müllerenmösli
-Hasle
-Luchterlimoos/Schluck
-Hasle
-Schwandmoos
-Hasle
-Flöschemöser
-Hasle
-Gfellen/Rossweid
-Entlebuch
-Vorder Rotbach/Grundmoos Entlebuch
-Mittler Risch
-Entlebuch
-Ober Lauenberg
-Entlebuch
-Tällenmoos Eschholzmatt
-Escholzmatt-Marbach
-Östlich Brandchnubel
-Flühli, Schüpfheim
-Brandmöser
-Flühli
-
-3324
-3328
-3346
-3352
-3353
-3354
-3357
-3359
-3360
-3362
-3371
-3374
-3379
-3385
-3386
-3389
-3391
-3394
-3395
-3398
-3400
-3402
-3406
-3407
-3408
-3409
-3413
-3414
-3415
-37
-38
-
-18
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1996
-2017
-2017
-1996
-
-2017
-
-2007/17
-
-1996
-1996
-2017
-1994
-1996
-1996
-1996
-1994
-1996
-1996
-1996
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-1994
-1996
-1996
-
-2017
-2017
-
-1994
-1994
-1996
-1994
-2017
-1996
-1996
-2017
-1996
-1994
-1996
-1994
-1994
-1996
-1996
-
-2017
-2017
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-Das Objekt liegt in den Gemeinden Flühli LU/Giswil OW.
-Das Objekt liegt in den Gemeinden Flühli LU/Habkern, Oberried am Brienzersee BE.
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3417
-3418
-3420
-3422
-3423
-3424
-3426
-3427
-3428
-3443
-3446
-3448
-3646
-3649
-3651
-3665
-3728
-3729
-3802
-
-Riede von Herrenmoos
-Änggenlauenen/Grünholz
-Unter Wasserfallen
-Äschimoos
-Bärenboden
-Gürmschmoos
-Gugel
-Gürmschwald/Gugelwald
-Rosswängenwald
-Mettilimoos
-Schimbrig/Hirsboden
-Riedboden
-Marbachegg
-Habchegg
-Gustiweid
-Grauestei
-Hinterschild
-Oberer Fischerenboden
-Hinter Rohren
-
-Hasle, Schüpfheim
-Schüpfheim
-Entlebuch, Hasle
-Flühli
-Entlebuch
-Entlebuch
-Entlebuch
-Entlebuch
-Hasle
-Entlebuch
-Hasle
-Entlebuch39
-Escholzmatt-Marbach
-Escholzmatt-Marbach
-Escholzmatt-Marbach
-Escholzmatt-Marbach40
-Kriens, Schwarzenberg
-Kriens
-Schwarzenberg
-
-1996
-1996
-1996
-2017
-1994
-1996
-1996
-1996
-2017
-1996
-1996
-1994
-1996
-1996
-1994
-2017
-1994
-1994
-1994
-
-Andermatt41
-Spiringen
-Spiringen
-Göschenen
-Realp
-Andermatt
-Andermatt
-Unterschächen
-Altdorf, Flüelen
-Bürglen
-Bürglen
-Isenthal
-Flüelen
-Seedorf
-Erstfeld
-
-1998
-1994
-1994
-1994
-1996
-1994
-1996
-1996
-1994
-1996
-1994
-1996
-1994
-1994
-1994
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-1996/17
-2017
-2017
-2017
-
-Kanton Uri
-1643
-1860
-1862
-2440
-2455
-2561
-2562
-2592
-2671
-2674
-2693
-2740
-2743
-2744
-2760
-39
-40
-41
-
-Oberalppass
-Mättenwang Urnerboden
-Argseeli Urnerboden
-Berg beim Göscheneralpsee
-Auf den Lägern
-Zu den Staflen
-Sunnsbiel
-Niemerstafel
-Eggberge
-Selez
-Riedboden/Galtenäbnet
-Chneuwis/Gitschenen
-Flüeler Ried
-Seedorfer Ried
-Fulensee
-
-Das Objekt liegt in den Gemeinden Entlebuch LU/Alpnach OW.
-Das Objekt liegt in den Gemeinden Escholzmatt-Marbach LU/Schangnau BE.
-Das Objekt liegt in den Gemeinden Andermatt UR/Tujetsch GR.
-
-19
-
-451.33
-
-Nr.
-
-Schutz von Natur, Landschaft und Tieren
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Kanton Schwyz
-196
-1126
-1134
-1136
-1137
-1141
-1143
-1144
-1156
-1217
-1221
-1539
-1540
-1544
-1550
-1551
-1552
-1555
-1719
-1720
-1731
-1832
-1838
-1844
-1951
-2295
-2334
-2335
-2336
-2338
-2339
-42
-43
-44
-45
-46
-
-20
-
-Bätzimatt
-Tuggen
-1994
-Roblosen
-Einsiedeln
-1994
-Giritz
-Einsiedeln
-1996
-Trachslauer Moos
-Einsiedeln
-1996
-Hessenmoos
-Einsiedeln
-1998
-Sulzel
-Einsiedeln
-1996
-Erlen/Hinterwis
-Einsiedeln
-1996
-Sprädenegg
-Einsiedeln
-1996
-Hüttner Seeli
-Wollerau42
-1996
-Rotenflue Allmig
-Arth
-1996
-Gersauer Alp
-Gersau
-1996
-Brunnen
-Vorderthal
-1996
-Langriet/Schneeloch
-Vorderthal
-1998
-Gnossenweid/Mutzenwald Vorderthal
-1998
-Lachen
-Reichenburg, Schübelbach43 1998
-Rossweid
-Schübelbach
-1996
-Schwarzeneggehöchi/Hinter Innerthal
-1996
-Gwürz
-Nöchen
-Reichenburg
-1996
-Nördlich Eggstofel
-Innerthal
-1996
-Salzläcki
-Innerthal
-1996
-Pragel
-Muotathal
-1996
-Rüschenzopf
-Tuggen
-1996
-Scheidegg
-Innerthal44
-1996
-Nuoler Ried
-Wangen
-1994
-Altmatt/Ägeriried
-Rothenthurm45
-1994
-Obermoos
-Feusisberg
-1996
-Weberzopf
-Wollerau46
-1998
-Itlimoosweiher/Schöni
-Feusisberg, Wollerau
-1996
-Schwantenau
-Einsiedeln
-1994
-Brüschegg
-Einsiedeln
-1996
-Ried bei Grossbach
-Einsiedeln
-1996
-
-2017
-2007/17
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2007/17
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-Das Objekt liegt in den Gemeinden Wollerau SZ/Hütten, Richterswil ZH.
-Das Objekt liegt in den Gemeinden Reichenburg, Schübelbach SZ/Glarus Nord GL.
-Das Objekt liegt in den Gemeinden Innerthal SZ/Glarus Nord GL.
-Das Objekt liegt in den Gemeinden Rothenthurm SZ/Oberägeri ZG.
-Das Objekt liegt in den Gemeinden Wollerau SZ/Richterswil ZH.
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-2342
-2344
-2345
-2347
-2350
-2353
-2354
-2355
-2680
-2684
-2689
-2690
-2698
-2709
-2896
-
-Hirzegg
-Sattelegg
-Beim Bannholz
-Moor westlich Etzel
-Etzelweid
-Langacher
-Moor westlich Unterdorf
-Frauenwinkel
-Teufböni
-Guetentalboden
-Goldplangg
-Chrüzgütsch
-Charetalp
-Glattalp
-Schlänggli-Biberbrugg
-
-Einsiedeln, Vorderthal
-Vorderthal
-Einsiedeln
-Feusisberg
-Feusisberg, Freienbach
-Freienbach
-Freienbach
-Freienbach
-Morschach
-Muotathal
-Muotathal, Riemenstalden
-Muotathal
-Muotathal
-Muotathal
-Einsiedeln, Rothenthurm
-
-1996
-1998
-1996
-1996
-1996
-1998
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1998
-1996
-
-2897
-2898
-2899
-2900
-2901
-2905
-2906
-2907
-3001
-3002
-3017
-
-Witi
-Ängiried
-Erlen
-Altmatt-Biberbrugg
-Grossblätz
-Hintere Wisstannenweid
-Hopfräben
-Ingenbohl
-Schlittenried
-Weiherried
-Langerli/Riedhütte/Rohrboden
-Schornen
-Auw
-Widen
-Sägel
-Vord. Mäderen
-Eigenrieter
-Chlösterliweid
-Stäubrig/Schrä
-Euthal
-
-Feusisberg
-Einsiedeln, Feusisberg
-Rothenthurm
-Rothenthurm
-Rothenthurm
-Einsiedeln
-Ingenbohl
-Ingenbohl
-Küssnacht
-Küssnacht47
-Lauerz
-
-1994
-1994
-1998
-2017
-1994
-1996
-1994
-1996
-1998
-1996
-1998
-
-Schwyz, Steinen
-Steinen
-Steinen
-Arth, Lauerz, Steinen
-Sattel
-Einsiedeln
-Alpthal, Einsiedeln
-Einsiedeln, Unteriberg
-Einsiedeln
-
-1994
-1994
-1994
-1994
-1998
-1996
-1996
-1994
-1994
-
-3020
-3021
-3023
-3024
-3140
-3153
-3154
-3160
-3163
-47
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-1998/
-07/17
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-Das Objekt liegt in den Gemeinden Küssnacht SZ/Udligenswil LU.
-
-21
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3164
-3165
-3166
-3185
-3189
-3190
-3191
-3193
-
-Breitried
-Nätsch
-Rütiwijer
-Bannegg
-Hunds-Chotten
-Chessiloch
-Brüschrain
-Langeggried/Unter Heikentobel
-Chli Seebli
-Stockrietli
-Gross Seebli
-Ober Heikentobel
-Regenegg/Lang Gschwänd
-Heitlenen
-Stöckweid/Wyer
-Platten
-Tierfäderen
-Nordöstlich Schlund
-Sennenried
-Unteriberg/Ried
-Gross Underbäch
-Wüest Wald
-Furenwald
-Rieter südlich Schwarzenstock
-Seiler/Zwäcken
-Chaspersboden
-Lünzelblätz/Cholhüttli
-Langried
-Rund Blätz
-Gleitboden/Streuneren
-Bueffen
-Tubenmoos
-Hobacher
-Inner und Usser Schnabel
-Ibergeregg-West
-Brestenburg/Rieter
-Strit
-
-Einsiedeln, Unteriberg
-Einsiedeln
-Einsiedeln
-Rothenthurm
-Rothenthurm
-Alpthal
-Alpthal, Schwyz
-Oberiberg
-
-1994
-1998
-1996
-1996
-1996
-1996
-1996
-1994
-
-Oberiberg
-Oberiberg
-Alpthal, Oberiberg
-Oberiberg
-Oberiberg, Unteriberg
-Einsiedeln
-Oberiberg, Unteriberg
-Unteriberg
-Unteriberg
-Unteriberg
-Einsiedeln, Unteriberg
-Unteriberg
-Oberiberg, Schwyz
-Schwyz
-Oberiberg
-Alpthal, Schwyz
-
-1998
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1998
-
-Alpthal
-Alpthal
-Alpthal
-Alpthal, Oberiberg
-Alpthal
-Alpthal
-Oberiberg
-Oberiberg
-Oberiberg, Schwyz
-Illgau, Schwyz
-Schwyz
-Illgau
-Illgau, Schwyz
-
-1994
-1994
-1994
-1994
-1994
-1994
-1998
-1994
-1994
-1994
-1996
-1998
-1998
-
-3196
-3197
-3198
-3199
-3200
-3201
-3204
-3206
-3208
-3211
-3213
-3216
-3218
-3219
-3220
-3221
-3222
-3223
-3224
-3226
-3227
-3228
-3229
-3230
-3234
-3241
-3242
-3243
-3244
-22
-
-2017
-2017
-2017
-2017
-2017
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-2017
-2017
-1996/17
-2017
-2017
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3246
-3248
-6613
-6614
-
-Chaisten
-Seebli/Fuederegg
-Schönboden
-Hinter den Weiden
-
-Schwyz
-Oberiberg
-Einsiedeln, Freienbach
-Rothenthurm
-
-1996
-1998
-2017
-2017
-
-Kerns
-Kerns
-Kerns
-Alpnach
-Sarnen
-Sarnen
-Sachseln
-Giswil
-Kerns
-Sachseln
-Engelberg
-Alpnach
-Alpnach
-Alpnach48
-Alpnach
-Alpnach
-Alpnach
-Alpnach
-Alpnach
-Alpnach
-Alpnach
-Sarnen
-Alpnach
-Sarnen
-Sarnen
-Sarnen
-Sarnen
-Giswil, Sarnen
-Giswil
-Giswil
-Giswil
-
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-
-2017
-2017
-
-Kanton Obwalden
-281
-290
-297
-1953
-2568
-2569
-2579
-2580
-2582
-2589
-2757
-2946
-2947
-2950
-2951
-2952
-2958
-2961
-2962
-2963
-2966
-2969
-2973
-2975
-2976
-2979
-2981
-3262
-3263
-3264
-3266
-48
-
-Distelboden
-Melchsee
-Tannen
-Städerried
-Riedboden bei Zischlig
-Gross Lucht
-Hanenried
-Usser Allmend
-Siechenried
-Sachsler Seefeld
-Feldmoos
-Gschwänt/Längenschwand
-Meien
-Rischigenmatt/Chrüzliegg
-Rischigenmatt
-Rotibachried
-Steinstössi
-Blätz
-Mättli/Schoni
-Riedzöpf
-Längenfeldmoos
-Teilenboden
-Rossweid
-Häsiseggboden
-Gerenstock
-Rischi
-Wengli
-Schwand
-Dörsmatt/Miesen
-Miesenegg
-Dörsmattgraben
-
-Das Objekt liegt in den Gemeinden Alpnach OW/Entlebuch LU.
-
-23
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-3267
-3269
-3270
-3271
-3272
-3273
-3274
-3275
-3276
-3288
-3300
-3301
-3304
-3321
-
-Chesselsmatt
-Giswil
-Riedmatt
-Giswil
-Sewen
-Sarnen
-Unter Sewen
-Sarnen
-Ober Sewen
-Sarnen
-Trogenwald
-Sarnen49
-Glaubenberg/Hinter Rotbach Sarnen50
-Chli Trogen
-Giswil, Sarnen
-Münchenboden/Ochsenalp Giswil, Sarnen
-Rormettlen
-Giswil
-Totmoos
-Giswil51
-Emmen
-Giswil
-Alpoglen
-Giswil
-SchaftelenGiswil52
-moos/Stäldili/Sattelpass
-Heustettli/Bösen-Ritzenmatt Sarnen
-Glatt-Allmend
-Sarnen
-Mettlen
-Giswil
-Zwirchi
-Giswil
-Rossboden/Looegg
-Giswil
-Dälenboden
-Giswil
-Marchmettlen
-Sarnen
-Unteres Schlierental
-Sarnen
-Lochalp
-Sarnen
-Nüwenalp
-Sarnen
-Obermattboden
-Sarnen
-Schwendi Kaltbad
-Sarnen
-Lengenschwand
-Sarnen
-Riedboden
-Alpnach53
-
-3330
-3333
-3336
-3341
-3343
-3344
-3429
-3431
-3433
-3434
-3436
-3437
-3438
-3448
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-
-Kanton Nidwalden
-1957
-2583
-2717
-49
-50
-51
-52
-53
-
-24
-
-Grossriet/Gnappiriet
-Eggen Rieter
-Chastenmatt
-
-Stans
-Wolfenschiessen
-Beckenried
-
-Das Objekt liegt in den Gemeinden Sarnen OW/Entlebuch LU.
-Das Objekt liegt in den Gemeinden Sarnen OW/Entlebuch LU.
-Das Objekt liegt in den Gemeinden Giswil OW/Flühli LU.
-Das Objekt liegt in den Gemeinden Giswil OW/Flühli LU.
-Das Objekt liegt in den Gemeinden Alpnach OW/Entlebuch LU.
-
-1994
-1994
-1996
-
-2017
-2017
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-2723
-2725
-2726
-2727
-2728
-2729
-2745
-2747
-2926
-2939
-2945
-2986
-2987
-2991
-
-Tannibüel
-Fäng/Rinderbüel
-Isital
-Hohberg
-Scheidegg im Choltal
-Seeliboden im Choltal
-Ried bei Altzellen
-Rieter bei Oberrickenbach
-Riede um Boneren
-Seewli/Riedboden
-Schulrie/Uertiried
-Litzli
-Eggwaldried
-Vorderegg
-
-Beckenried
-Emmetten
-Emmetten
-Emmetten
-Emmetten
-Emmetten
-Wolfenschiessen
-Wolfenschiessen
-Hergiswil54
-Hergiswil
-Stansstad
-Dallenwil
-Dallenwil
-Dallenwil
-
-2017
-1996
-1996
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-Kanton Glarus
-627
-1550
-1834
-1838
-1840
-1845
-1846
-1858
-1868
-1869
-1876
-1877
-1882
-1894
-1918
-1919
-1932
-3697
-
-54
-55
-56
-
-Meur bei Britteren
-Glarus Nord
-Lachen
-Glarus Nord55
-Niderriet
-Glarus Nord
-Scheidegg
-Glarus Nord56
-Gross Moos im Schwendital Glarus Nord
-Boggenberg
-Glarus Nord
-Türliboden
-Glarus Nord
-Etzelhüsli
-Glarus Süd
-Längriet
-Glarus Süd
-Rossweid
-Glarus Süd
-Garichti
-Glarus Süd
-Matt
-Glarus Süd
-Werbenrüsli
-Glarus Süd
-Unter Jetz
-Glarus Süd
-Mürtschen
-Glarus Nord
-Ober Mürtschen
-Glarus Nord
-Gnappetriet
-Glarus Süd
-Blossen
-Glarus Nord
-
-1994
-1998
-1994
-1996
-1996
-1994
-1994
-1994
-1996
-1996
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-
-2017
-1996
-
-2017
-1996
-
-Das Objekt liegt in den Gemeinden Hergiswil NW/Kriens, Schwarzenberg LU.
-Das Objekt liegt in den Gemeinden Glarus Nord GL/Reichenburg, Schübelbach SZ.
-Das Objekt liegt in den Gemeinden Glarus Nord GL/Innerthal SZ.
-
-25
-
-451.33
-
-Nr.
-
-Schutz von Natur, Landschaft und Tieren
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Walchwil
-Walchwil
-Walchwil
-Unterägeri
-Unterägeri
-Oberägeri
-Oberägeri57
-Cham, Hünenberg58
-Baar
-Baar, Steinhausen
-Menzingen, Neuheim
-Menzingen
-Menzingen
-Neuheim
-Menzingen
-Risch
-Hünenberg
-Zug
-Unterägeri, Zug
-Unterägeri
-Zug
-Zug
-Walchwil, Zug
-Unterägeri
-Unterägeri
-Unterägeri
-Walchwil
-Walchwil
-Unterägeri
-Unterägeri
-Unterägeri
-Unterägeri
-Unterägeri
-Cham
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-2017
-1994
-1994
-2017
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
-Kanton Zug
-1223
-1224
-1225
-1231
-1233
-1236
-1951
-2779
-2789
-2790
-2795
-2800
-2803
-2804
-2808
-2813
-2817
-2820
-2830
-2837
-2839
-2841
-2842
-2843
-2844
-2846
-2849
-2851
-2853
-2858
-2861
-2862
-2866
-2868
-57
-58
-
-26
-
-Heumoos
-Chnoden
-Langmösli/Feldriedli
-Im Fang
-Blimoos
-Rieter/Sagen/Neselen
-Altmatt/Ägeriried
-Rüss-Spitz/Wannhüseren
-Heiligchrüz
-Zimbel
-Oberschwelli
-Muserholz
-Muserholz/Tännlimoos
-Sarbach
-Chälenhof
-Dersbach
-Hinterhünenberg
-Schindellegi
-Zigermoos
-Hünggi
-Golperen/Girenmoos
-Birchriedli
-Eigenried
-Eigen/Elsisried
-Tubenloch
-Chnodenried
-Erlenried
-Walchwiler Oberallmig
-Rainli
-Geissmatt
-Riederen I
-Riederen II
-Vorderes Hürital
-Frauental III
-
-Das Objekt liegt in den Gemeinden Oberägeri ZG/Rothenthurm SZ.
-Das Objekt liegt in den Gemeinden Cham, Hünenberg ZG/Maschwanden ZH.
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-2869
-2872
-2873
-2877
-2883
-2887
-2888
-2889
-2892
-2893
-2903
-
-Choller/Sumpf
-Twerfallen
-Neugrundmoor
-Chlausenchappeli
-Zigerhüttli
-Brämenegg
-Hunntal
-Giregg
-Chrottenboden
-Wissenbach
-Breitried
-
-Cham, Zug
-Menzingen
-Menzingen
-Menzingen, Oberägeri
-Oberägeri
-Oberägeri
-Oberägeri
-Oberägeri
-Oberägeri
-Oberägeri
-Oberägeri
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-Kanton Freiburg
-645
-647
-
-Grèves du lac
-Grèves du lac
-
-648
-649
-650
-652
-657
-1094
-1102
-1104
-1105
-1112
-1114
-1118
-1120
-1122
-1161
-1164
-
-Grèves du lac
-Grèves du lac
-Grèves du lac
-La Grève
-Grèves du lac de Morat
-Les Gurles
-L’Ochère
-La Mosse d’en Bas
-Les Tourbières
-Grèves du lac
-Lac de Seedorf
-Düdingermoos
-Waldeggmoos
-Fragnière-Moos
-Rohrmoos
-La Spielmannda/Untertierliberg
-Im Roten Herd
-Grattavache
-
-1203
-1292
-59
-60
-61
-62
-
-Delley-Portalban59
-1994
-1994
-Delley-Portalban, Gletterens60
-Estavayer
-1994
-Estavayer61
-1994
-Cheyres-Châbles, Estavayer 1994
-Estavayer
-1994
-Galmiz, Muntelier
-1994
-Sâles
-1994
-Siviriez
-1994
-La Verrerie
-1994
-Le Flon, Saint-Martin
-1994
-Cheyres-Châbles62
-1994
-Avry, Noréaz
-1994
-Düdingen
-1994
-Düdingen
-2007
-Düdingen, Schmitten
-1994
-Plaffeien
-1994
-Plaffeien, Plasselb, Val-de- 1994
-Charmey
-Jaun
-1996
-Val-de-Charmey
-1994
-
-2001/07
-2001
-
-2001
-2017
-1996
-1996/17
-2017
-1996
-2017
-2017
-2017
-2017
-1996
-2017
-2017
-2017
-
-Das Objekt liegt in den Gemeinden Delley-Portalban FR/Cudrefin, Vully-les-Lacs VD.
-Das Objekt liegt in den Gemeinden Delley-Portalban, Gletterens FR/Chevroux VD.
-Das Objekt liegt in den Gemeinden Estavayer FR/Chevroux VD.
-Das Objekt liegt in den Gemeinden Cheyres-Châbles FR/Yvonand VD.
-
-27
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1393
-1399
-1400
-1402
-1422
-1423
-1425
-1433
-1481
-1503
-2486
-3701
-3710
-3711
-3712
-
-La Tourbière d’Echarlens
-Lac de Lussy
-Les Mosses de la Rogivue
-Les Alpettes
-La Léchire
-Gros Mont
-Fessu Derrière
-Le Penny
-Torry d’Arau
-Moore am Schwyberg
-Wilermoos/Fräschelsweiher
-Chablais-Nord
-Petit Niremont
-Niremont, arête nord
-Gros Niremont
-
-Echarlens
-Châtel-Saint-Denis
-Saint-Martin63
-Semsales
-Bas-Intyamon
-Val-de-Charmey
-Val-de-Charmey64
-Bulle, Gruyères
-Val-de-Charmey
-Plaffeien
-Fräschels65
-Galmiz
-Châtel-Saint-Denis
-Semsales
-Semsales
-
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-2007
-1996
-1996
-
-Grenchen
-
-2017
-
-Schaffhausen, Thayngen
-Thayngen
-Ramsen
-
-1994
-1994
-1994
-
-2017
-2017
-2017
-
-2017
-2017
-2017
-2017
-2017
-1996
-2017
-
-Kanton Solothurn
-3683
-
-Altwasser
-Kanton Basel-Stadt
-Keine Objekte
-Kanton Basel-Landschaft
-Keine Objekte
-Kanton Schaffhausen
-
-396
-397
-408
-
-Weierwisen/Moos
-Alteweier
-Ramser Moos
-
-Kanton Appenzell Ausserrhoden
-108
-111
-112
-115
-145
-63
-64
-65
-66
-
-28
-
-Höch Hirschberg
-Gross Moos/Rietlerwald
-Langmoos/Foren
-Hofguetmoor
-Östl. Haumösli
-
-Gais66
-Gais
-Gais
-Gais
-Urnäsch
-
-1994
-1994
-1994
-1996
-1994
-
-Das Objekt liegt in den Gemeinden Saint-Martin FR/Maracon VD.
-Das Objekt liegt in den Gemeinden Val-de-Charmey FR/Rougemont VD.
-Das Objekt liegt in den Gemeinden Fräschels FR/Kallnach BE.
-Das Objekt liegt in den Gemeinden Gais AR/Appenzell, Rüte AI.
-
-1996
-1996
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Urnäsch
-Urnäsch
-
-1994
-1994
-1996
-
-Urnäsch
-Urnäsch
-Urnäsch
-Urnäsch
-
-1994
-1994
-1994
-1994
-
-Urnäsch
-
-1996
-
-899
-913
-914
-
-Potersalp
-Egg
-Moor nordwestlich Gisleren/Schönauwald
-Breitmoos
-Untere Fischeren
-Burket Wald
-Forenmösli/Burketwald/Paradisli
-Moore zwischen Alp Stöck
-und Gschwend
-Stillert
-Moore im Trämelloch
-Cholwald Schwägalp
-
-Hundwil67
-
-Urnäsch
-Hundwil, Urnäsch68
-Hundwil, Urnäsch
-
-1994
-1994
-1994
-
-108
-120
-121
-122
-123
-124
-125
-126
-131
-522
-523
-524
-526
-528
-530
-531
-532
-6029
-
-Höch Hirschberg
-Gontenmoos
-Gontenmoos
-Gontenmoos
-Gontenmoos
-Hüttenberg
-Hütten
-Mäder/Bergrain
-Züstli
-Vordere Wartegg
-Löchli
-Gschwend
-Rossweid
-Mäder
-Forstegg
-Potersalp
-Potersalp
-Mittlerer Rossberg
-
-531
-880
-885
-888
-889
-891
-892
-894
-
-1996
-
-1996
-1996
-
-Kanton Appenzell Innerrhoden
-
-67
-68
-69
-70
-
-Appenzell, Rüte69
-Gonten
-Gonten
-Gonten
-Gonten
-Gonten
-Gonten
-Appenzell, Rüte
-Rüte
-Schwende
-Gonten
-Gonten
-Schwende
-Rüte
-Rüte
-Schwende70
-Schwende
-Rüte
-
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-2017
-2017
-1996
-1996
-1996
-1996
-2017
-2017
-1996
-1996
-2017
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-2017
-2017
-2017
-2017
-
-2017
-2017
-
-Das Objekt liegt in den Gemeinden Hundwil AR/Schwende AI.
-Das Objekt liegt in den Gemeinden Hundwil, Urnäsch AR/Nesslau SG.
-Das Objekt liegt in den Gemeinden Appenzell, Rüte AI/Gais AR.
-Das Objekt liegt in den Gemeinden Schwende AI/Hundwil AR.
-
-29
-
-451.33
-
-Nr.
-
-Schutz von Natur, Landschaft und Tieren
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Kanton St. Gallen
-94
-158
-161
-162
-163
-164
-166
-167
-168
-169
-170
-171
-174
-175
-178
-179
-180
-183
-185
-189
-190
-192
-193
-195
-198
-201
-205
-216
-218
-219
-227
-229
-71
-
-30
-
-Busskircher Riet
-Mattliriet
-Eggweid auf dem Ricken
-Östlich Hinter Schümberg
-Moore auf dem Rickenpass
-Bodenwis
-Südöstlich Niderlaad
-Hell
-Ottenbach
-Nordöstlich Reisenbach
-Hüttenbüel
-
-Rapperswil-Jona
-1996
-Eschenbach
-1996
-Gommiswald
-1996
-Gommiswald
-1994
-Gommiswald
-1996
-Eschenbach
-1994
-Wattwil
-1994
-Wattwil
-1996
-Wattwil
-1996
-Wattwil
-1994
-Ebnat-Kappel, Gommiswald, 1996
-Wattwil
-Unter Hüttenbüel
-Ebnat-Kappel, Wattwil
-1994
-Usser Wald
-Rapperswil-Jona
-1994
-Meilacher
-Rapperswil-Jona
-1994
-Joner Allmend
-Rapperswil-Jona
-1996
-Johannisberg
-Rapperswil-Jona
-1994
-Joner Wald
-Rapperswil-Jona
-1994
-Erlen
-Rapperswil-Jona
-1996
-Wurmsbach
-Rapperswil-Jona
-1994
-Chlosterwald
-Rapperswil-Jona
-1994
-südlich Rüeggenschlee
-Eschenbach, Rapperswil1996
-Jona
-Grosswisli
-Eschenbach
-1994
-Schwellbüel
-Eschenbach
-1996
-Schmerikoner Riet
-Schmerikon
-1994
-Benkner-, Burger- und Kalt- Benken, Kaltbrunn, Uznach 1994
-brunner Riet
-Chamm
-Gommiswald
-1996
-Gärtensberg/Oberholz
-Wil71
-1996
-Hudelmoos
-Muolen
-1994
-Lenggenwiler Moos
-Niederhelfenschwil
-1996
-Zuzwiler Riet
-Zuzwil
-1994
-Rüeggetschwiler Moos
-Gossau, Oberbüren
-1994
-Andwiler Moos
-Andwil
-1994
-
-Das Objekt liegt in den Gemeinden Wil SG/Wuppenau TG.
-
-1996
-1996
-
-1996
-
-1996
-
-2017
-1996
-
-1996
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-237
-238
-389
-393
-394
-426
-427
-429
-430
-431
-536
-537
-540
-545
-546
-
-Bleiken
-Girenmoos
-Buriet/Buechsee
-Huebermoos
-Schlossweier
-Turpenriet/Torf-Riet
-Nördli Riet
-Vordersenis
-Riet bei Ganterschwil
-Hinterbitzi
-Mösli/Schachen
-Tüfmoos
-Galgenmad/Schribersmad
-Dreihütten/Gamplüt
-Oberhag/Müsele/Langriet
-
-1994
-1996
-1994
-1996
-1996
-1996
-1996
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-
-550
-551
-553
-555
-556
-559
-560
-563
-568
-570
-572
-579
-580
-583
-584
-585
-593
-597
-600
-603
-607
-608
-
-Schwendiseen
-Munzenriet
-Älpli/Eggenriet
-Hirzenbäder/Sommerweid
-Risiwald
-Loch
-Salegg/Chaltenbach/Rohr
-Grossriet
-Malunriet
-Sabrens
-Cholau
-Westlich Hobisbüel
-Padüra
-Fulriet/Mädems
-Chapfensee
-Tamons
-Vilterser-Alp
-Bodmen
-Goldach
-Teuffenrohr/Stocklerriet
-Ijental
-Au/Hinterlaad
-
-Wattwil
-Flawil
-Thal
-Berg, Wittenbach
-Untereggen
-Kirchberg
-Kirchberg
-Kirchberg
-Bütschwil-Ganterschwil
-Mosnang
-Sennwald
-Sennwald
-Sennwald
-Wildhaus-Alt St. Johann
-Gams, Wildhaus-Alt St.
-Johann
-Wildhaus-Alt St. Johann
-Wildhaus-Alt St. Johann
-Grabs
-Grabs
-Grabs
-Grabs
-Grabs
-Walenstadt
-Walenstadt
-Wartau
-Wartau
-Mels
-Flums
-Flums, Mels
-Mels
-Mels
-Bad Ragaz, Vilters-Wangs
-Ebnat-Kappel
-Nesslau
-Amden
-Nesslau
-Nesslau
-
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1996
-1994
-1996
-1996
-1994
-1994
-1996
-
-1996
-2017
-
-1996
-1996
-
-1996
-1996
-1996
-
-1996
-
-1996
-
-31
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-611
-612
-613
-617
-624
-
-Schärsboden-Moor
-Schönenboden
-Altstofel
-Espel
-Altschenchopf
-
-625
-629
-873
-874
-879
-901
-905
-906
-908
-909
-910
-913
-918
-922
-926
-930
-931
-933
-936
-938
-939
-942
-1830
-1833
-1901
-1903
-1909
-1911
-72
-
-32
-
-Gemeinde(n)
-
-Amden
-Amden
-Amden
-Wildhaus-Alt St. Johann
-Amden, Wildhaus-Alt St.
-Johann
-Engenriet
-Walenstadt
-Steinacher
-Walenstadt
-Salomonstempel
-Ebnat-Kappel, Hemberg,
-Wattwil
-Unter-Schlatt
-Hemberg
-Ober Bad
-Hemberg
-Müslen
-Ebnat-Kappel
-Moore bei Steig und Schar- Nesslau
-tegg
-Unterloch/Grundlosen
-Ebnat-Kappel, Nesslau
-Ruchweid
-Ebnat-Kappel
-Chellen/Allmeindswald
-Ebnat-Kappel, Hemberg
-ChlosterwaldNesslau
-Moore/Ampferenbödeli
-Moore im Trämelloch
-Nesslau72
-Tanzboden-Guetental
-Ebnat-Kappel
-Nordöstlich Chüeboden
-Ebnat-Kappel
-Feldmoos
-Nesslau
-Schneit
-Nesslau
-Schattenhalbriet/Zilmüslen Nesslau
-Friessen
-Nesslau
-Risipass
-Nesslau
-Hinterschluchen
-Nesslau
-Gruen/Neuhüttli
-Nesslau
-Palfris
-Wartau
-Vorder Benkner Riet
-Benken
-Gastermatt
-Schänis
-Panüöler-Spigen
-Flums
-Schwarzsee
-Quarten
-Madils
-Flums, Quarten
-Prodriet
-Flums
-
-Aufnahme Revisionen
-
-1994
-1994
-1994
-1994
-1994
-1996
-1996
-1996
-
-1996
-1996
-
-2017
-
-1996
-1996
-1996
-1994
-1994
-1996
-1996
-1994
-1994
-1996
-1996
-1996
-1996
-1994
-1996
-1996
-1994
-1994
-1994
-1994
-1996
-1996
-1994
-1996
-1994
-
-Das Objekt liegt in den Gemeinden Nesslau SG/Hundwil, Urnäsch AR.
-
-1996
-
-1996
-
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1913
-1926
-1934
-1935
-1936
-1937
-1938
-1939
-1940
-1943
-2162
-2163
-2164
-
-Schmalzlad
-Murgsee
-Gräppelen
-Wisenfurt
-Moosanger
-Höchstern
-Spitzmäder
-Bannriet Nordost
-Bannriet
-Altenrhein
-Naserina
-Tobelwald/Guetental
-Nüchenstöck
-
-Flums
-Quarten
-Wildhaus-Alt St. Johann
-Buchs, Sennwald
-Diepoldsau
-Balgach, Widnau
-Oberriet
-Altstätten
-Altstätten
-Thal
-Quarten
-Quarten
-Quarten
-
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1996
-1996
-1994
-1996
-1994
-1996
-
-1996
-
-1996
-
-Kanton Graubünden
-438
-453
-456
-461
-462
-463
-467
-470
-471
-472
-474
-483
-485
-683
-684
-685
-691
-694
-698
-700
-701
-704
-705
-
-Sältenüeb
-Cani
-Palus
-Hintersäss
-Vorder Cavell
-Hinter Cavell
-Chrüzböden (Alp Ortasee)
-Obersäss (Alp Ortasee)
-Nördlich Obersäss (Alp
-Ortasee)
-Alpnova
-Sadrein
-Solcs
-Wal
-Tamangur
-Jufplaun
-Buffalora
-Palü Marscha
-Naluns
-Furmièrs
-Lai Nair
-Palü Lunga
-Salaaser Wisen
-Val Fenga West
-
-Davos
-1994
-Seewis im Prättigau
-1994
-Seewis im Prättigau
-1994
-Seewis im Prättigau
-1994
-Schiers, Seewis im Prättigau 1994
-Schiers, Seewis im Prättigau 1994
-Jenins, Maienfeld
-1994
-Jenins
-1994
-Jenins, Maienfeld
-1994
-Jenins, Seewis im Prättigau
-Seewis im Prättigau
-Grüsch
-Grüsch
-Scuol
-Val Müstair
-Val Müstair
-Scuol
-Scuol
-Scuol
-Scuol
-Valsot
-Samnaun
-Scuol, Valsot
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-33
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-706
-722
-723
-731
-732
-734
-735
-738
-742
-744
-746
-751
-760
-761
-
-Val Fenga Ost
-Bargaboden
-Gauderböden
-Teilenmäder/Seebüelen
-Sapüner Mäder
-Faniner Galtihütte
-Riedböden
-Triemel/Cunggel
-Ried Faninpass
-Fideriser Heuberge
-Clun
-Fondei
-Riede südlich Joch
-Riede westlich Schwarzwald
-Usserberg
-Unter Prätschsee
-Heidsee, Pedra Grossa
-Lenzerheide
-Nordufer Heidsee
-Capelgin/Leng Ried
-Uf den Riederen
-Birchenbüelen
-Bi den Hüscheren
-Girsch
-Weihermühle
-Alp dil Plaun
-Riet (Fadära)
-Stelsersee
-Fulried am Stelserberg
-Loch
-Rongg
-Rongg
-Güferlitzi
-Geisswis/Gaschneida/
-Plustorna
-Promisaun
-Tanail
-Alp Trida
-
-Scuol
-Arosa
-Conters im Prättigau
-Arosa, Conters im Prättigau
-Arosa
-Arosa, Jenaz
-Jenaz
-Arosa
-Arosa
-Fideris
-Fideris
-Arosa
-Churwalden
-Churwalden
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1998
-1994
-1994
-1996
-1994
-1994
-1994
-
-Churwalden
-Arosa
-Vaz/Obervaz
-Vaz/Obervaz
-Vaz/Obervaz
-Luzein
-Conters im Prättigau
-Conters im Prättigau
-Klosters-Serneus
-Tamins
-Bonaduz, Rhäzüns
-Domleschg
-Seewis im Prättigau
-Luzein, Schiers
-Schiers
-Grüsch
-Furna
-Furna, Jenaz
-Furna
-Luzein
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1998
-1998
-1994
-1994
-
-Luzein
-Fideris
-Samnaun
-
-1994
-1994
-1994
-
-762
-765
-783
-789
-790
-797
-804
-805
-807
-816
-822
-829
-949
-955
-958
-961
-963
-964
-967
-973
-974
-976
-991
-34
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-992
-999
-1000
-1001
-1004
-1005
-1011
-1028
-1030
-1036
-1039
-1040
-1043
-1046
-1048
-
-Samnaun
-Ilanz/Glion
-Falera
-Ilanz/Glion
-Falera
-Falera
-Falera
-Falera, Laax
-Breil/Brigels
-Waltensburg/Vuorz
-Breil/Brigels
-Obersaxen Mundaun
-Obersaxen Mundaun
-Obersaxen Mundaun
-Obersaxen Mundaun
-
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1996
-1998
-1998
-1994
-1994
-
-1050
-1053
-1054
-
-Alp Bella
-Alp da Schnaus
-Tschessas
-Prau Grass
-Paliu Marscha
-Tegia Sura
-Cavarschons
-Lag digl Oberst
-Cuolms da Breil
-Alp Dado Sura
-Val Frisal
-Affeier/Pifal
-Cuolm Sura
-Prau Mitgiert
-Moore nordwestlich Plitsches
-Paliu Marscha
-Bosch
-Ruschneras
-
-1998
-1994
-1998
-
-1057
-1060
-1062
-1068
-1069
-1071
-1077
-1081
-1083
-1088
-1091
-1318
-1457
-1458
-1626
-1640
-1643
-
-Ligneida
-Cuolm Sura
-Alp Nova
-Riederen
-Bannwald
-Wallengaden
-Tschafanna
-Kartitscha
-Wuost
-Nordöstlich Lavadinas
-Murtes
-Rietboden (Tamboalp)
-Isla Sut
-Quadras
-Lagh Doss
-Bosch de San Remo
-Oberalppass
-
-Ilanz/Glion
-Ilanz/Glion
-Ilanz/Glion, Obersaxen
-Mundaun
-Ilanz/Glion
-Ilanz/Glion, Safiental
-Obersaxen Mundaun
-Obersaxen Mundaun
-Obersaxen Mundaun
-Obersaxen Mundaun
-Obersaxen Mundaun
-Obersaxen Mundaun
-Obersaxen Mundaun
-Lumnezia
-Lumnezia
-Splügen
-Ilanz/Glion
-Sagogn, Schluein
-Mesocco
-Mesocco
-Tujetsch73
-
-73
-
-1998
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1996
-1994
-1994
-1998
-1996
-
-Das Objekt liegt in den Gemeinden Tujetsch GR/Andermatt UR.
-
-35
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-1644
-1645
-
-Tgatlems
-Tujetsch
-Plaun Pardatsch/Crest Dar- Tujetsch
-vun
-Val Val
-Tujetsch
-Plidutscha/Trutg Nurschalas Tujetsch
-Liets
-Tujetsch
-Palius
-Medel (Lucmagn)
-Stavel da Maighels
-Tujetsch
-Alp Tuma
-Tujetsch
-Riedboden
-Vals
-Tgiern Grond
-Trun
-Alp Nadels
-Trun
-Rossbodensee
-Obersaxen Mundaun
-Stavels Veders
-Medel (Lucmagn)
-Crap la Crusch
-Lumnezia74
-Alp Sura
-Ferrera
-Gletti/Hubelboda
-Avers
-Plattner Berga
-Avers
-Alp Anarosa I
-Casti-Wergenstein
-Alp Stierva, Sigliots
-Albula/Alvra
-Schatschas
-Albula/Alvra, Surses
-Alp Anarosa II
-Casti-Wergenstein
-Farreras/Scargneras
-Surses
-Salignas/Combras
-Cazis, Flerden
-Glaspass
-Tschappina
-Engi
-Safiental
-Chilchalp
-Hinterrhein
-Lai Neir
-Surses
-Alp Flix
-Surses
-Tga d’Meir
-Surses
-Son Roc
-Surses
-Val Savriez
-Surses
-Muttariet
-Surses
-Ransung
-Surses
-Alp Ses
-Surses
-Val da Natons
-Surses
-Barscheinz
-Surses
-
-1651
-1654
-1659
-1664
-1668
-1672
-1688
-1694
-1695
-1699
-1704
-1715
-1946
-1954
-1956
-1963
-1969
-1975
-1980
-2013
-2042
-2045
-2059
-2072
-2082
-2085
-2086
-2089
-2094
-2097
-2100
-2101
-2102
-2122
-74
-
-36
-
-Gemeinde(n)
-
-Das Objekt liegt in den Gemeinden Lumnezia GR/Blenio TI.
-
-Aufnahme Revisionen
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1998
-1998
-1994
-1994
-1994
-1998
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-2130
-2135
-2141
-2145
-2148
-2151
-2156
-
-Jufer Alpa
-Alp Tgavretga
-Am Eva dal Sett
-Mot Scalotta
-Cuolmens
-Tgavretga
-Passo del Maloja/Aira da
-la Palza
-Prada da Tuoi
-Prümarans
-Clavadeler Berg
-Plansena
-Munt da San Franzesch
-Plan Nai/Marangun
-Güvè/Crasta
-Muotta da
-Güvè/Chantunatsch
-Chalcheras
-Val Fedoz
-Val Fex, Alp Suot
-Val Madris, Preda
-Palü Granda
-Pè d’Munt/Pradè
-Lej da Staz
-God da Staz
-Choma Suot-Palüd Chapè
-Alp Neaza
-Plan Palé
-Alp Tobel
-Lambegn
-Plaun Segnas Sut
-
-Avers
-Surses
-Surses
-Surses
-Surses
-Surses
-Bregaglia
-
-1994
-1994
-1994
-1994
-1996
-1996
-1994
-
-Scuol
-Scuol
-Davos
-Poschiavo
-Poschiavo
-Valsot
-Sils im Engadin/Segl
-Bregaglia, Sils im Engadin/Segl
-Sils im Engadin/Segl
-Bregaglia
-Sils im Engadin/Segl
-Bregaglia
-Poschiavo
-Samedan
-Celerina/Schlarigna
-Celerina/Schlarigna
-Celerina/Schlarigna
-Andeer
-Zillis-Reischen
-Andeer, Ferrera
-Andeer, Ferrera
-Flims
-
-1994
-1994
-1994
-1998
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1998
-1994
-1998
-1994
-1998
-1998
-1994
-1994
-1994
-1994
-1996
-
-Jonen
-Aristau, Merenschwand
-Merenschwand
-Merenschwand
-Aristau
-Aristau, Merenschwand
-
-1994
-2017
-1994
-1994
-1994
-1994
-
-2214
-2215
-2217
-2222
-2225
-2237
-2241
-2242
-2243
-2250
-2257
-2264
-2269
-2279
-2284
-2285
-2286
-2360
-2361
-2364
-2365
-3698
-
-Kanton Aargau
-5
-304
-306
-307
-309
-311
-
-Rüssmatte Jonen
-Birriweiher-Vordererlen
-Siebeneichen
-Schorengrindel
-Seematte/Hellsee
-Burenholz
-
-2017
-2017
-2017
-2017
-2017
-37
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-313
-314
-315
-316
-320
-322
-323
-
-Bunau
-Rottenschwilermoos
-Stille Reuss
-Giriz Rottenschwil
-Ober- und Untersee
-Aristauer Schachen
-Schnäggematte
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
-2370
-
-Verlandung im Klingnauer
-Stausee
-Gippinger Grien
-Fronwald
-Tote Reuss
-Rütermoos
-Fischbacher Moos
-
-Merenschwand
-Rottenschwil
-Rottenschwil
-Rottenschwil
-Aristau, Rottenschwil
-Aristau
-Rottenschwil, Unterlunkhofen
-Böttstein
-
-2371
-2763
-2767
-2768
-2769
-2774
-2777
-2778
-2783
-2786
-2787
-6204
-
-Leuggern
-Arni
-Fischbach-Göslikon
-Niederwil
-Bremgarten, FischbachGöslikon
-Egelsee/Seematten
-Bergdietikon, Spreitenbach
-Hagnauer Schachen
-Merenschwand
-Schoren Schachen
-Mühlau
-Neuland
-Merenschwand
-Friedgraben/Hangried Ober- Oberlunkhofen, Rottenschlunkhofen
-wil, Unterlunkhofen
-Boniswiler-Seenger Ried
-Boniswil, Seengen
-Schachen
-Oberrüti
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-1994
-2017
-
-Kanton Thurgau
-96
-97
-100
-205
-210
-211
-212
-213
-214
-215
-
-75
-76
-
-38
-
-Bommer Weier
-Neuweier
-Weinmoos
-Gärtensberg/Oberholz
-Hagelriet
-Bichelsee
-Awiler Riet
-Mooswangen
-Ägelsee
-Mettlen Moos
-
-Kemmental
-Kreuzlingen
-Sulgen
-Wuppenau75
-Aadorf
-Bichelsee-Balterswil76
-Fischingen
-Fischingen, Sirnach
-Sirnach, Wilen
-Bussnang, Schönholzerswilen
-
-1994
-1996
-1994
-1996
-1998
-1994
-1994
-1994
-1994
-1994
-
-Das Objekt liegt in den Gemeinden Wuppenau TG/Wil SG.
-Das Objekt liegt in den Gemeinden Bichelsee-Balterswil TG/Turbenthal ZH.
-
-2017
-2017
-2017
-2017
-2017
-
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-217
-
-Hudelmoos
-
-1994
-
-2017
-
-222
-
-1994
-
-2017
-
-Schlatt
-Schlatt
-Wagenhausen
-Affeltrangen, Bussnang
-
-1994
-1994
-1996
-1994
-
-2017
-2017
-2017
-2017
-
-985
-988
-989
-
-Wilener Moos/Hauptwiler
-Weiher
-Schaarenwis
-Espi/Hölzli
-Etzwiler Riet
-Friltschener Riet/Märwiler
-Riet
-Eschenzer Horn
-Espen Riet bei Ziegelhof
-Espen Riet/Ermatinger Riet
-
-Amriswil, ZihlschlachtSitterdorf
-Hauptwil-Gottshaus
-
-1996
-1996
-1996
-
-2017
-2017
-2017
-
-1521
-2259
-6010
-
-Barchetsee
-Luxburger Bucht
-Hüttwiilersee
-
-Eschenz
-Tägerwilen
-Ermatingen, Gottlieben,
-Tägerwilen
-Neunforn77
-Egnach, Salmsach
-Hüttwilen
-
-1994
-1994
-2017
-
-1996
-2017
-
-1994
-1994
-2007
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
-2017
-2017
-2017
-2017
-2017
-2017
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-400
-402
-406
-421
-
-Kanton Tessin
-335
-336
-340
-342
-345
-351
-356
-357
-1258
-1715
-2299
-
-Alpe Gana
-Campo Solario
-Pian Segno II
-Frodalera
-Val Scura (Alpe di Chièra)
-Bolle di Cassina di Lago
-Bolle di Piana Selva
-Vél (Gribbio)
-Alpe Zaria
-Crap la Crusch
-Bograsso/Bolette
-
-2301
-2302
-2303
-2304
-2305
-2306
-2310
-
-Malcantone
-Lanca Sant’Antonio
-Isoletta
-Lanche al Pizzante
-Vigna Lunga-Trebbione
-Canale Demanio
-Ciossa Antognini
-
-77
-78
-
-Blenio
-Blenio
-Blenio
-Blenio
-Faido
-Quinto
-Dalpe
-Faido
-Lavizzara
-Blenio78
-Gordola, Locarno, TeneroContra
-Gudo
-Sementina
-Cugnasco-Gerra, Locarno
-Locarno
-Gudo
-Gudo, Sant’Antonino
-Cugnasco-Gerra, Locarno
-
-1996/17
-2017
-2017
-2017
-
-Das Objekt liegt in den Gemeinden Neunforn TG/Waltalingen ZH.
-Das Objekt liegt in den Gemeinden Blenio TI/Lumnezia GR.
-
-39
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-2312
-2314
-2324
-2329
-2330
-2331
-2333
-2430
-2469
-2470
-2499
-2500
-2501
-2502
-2503
-2507
-2508
-2509
-2512
-2518
-2519
-2521
-2527
-2528
-2534
-2535
-2537
-2543
-2549
-2551
-2553
-2555
-2654
-2659
-2663
-2666
-3704
-3727
-
-Stagno Cugnoli Curti
-Piattone-Lischedo
-Pian Casoro
-Pian Segna
-Barbescio
-Stagno Piano di Arbigo 2
-Delta della Maggia
-Bolle di Paltano
-Alpe di Sceng
-Larasèd
-Pre Murin
-Lischetto Fossèe Seseglio
-Pra Coltello
-Colombera
-Molino
-Monti di Medeglia Est
-Monti di Medeglia Ovest
-Gola di Lago
-Bolle di S. Martino
-Lanche di Iragna Nord
-Lanche di Iragna Sud
-Alpe Corte Nuovo
-Pian Segno
-Cassinal
-Vall’Ambròsa Est
-Vall’Ambròsa Ovest
-Campra di là
-Alpe di Vignone
-Addi
-Carà-Foppa
-Cò
-Alpe di Quarnéi
-Passo dell’Uomo
-Cadagno di dentro
-Cadagno di fuori
-Pinett (Ritom)
-Verengo
-Piano di Arbigo 5
-
-Gambarogno, Locarno
-Gambarogno, Locarno
-Lugano
-Centovalli
-Losone
-Losone
-Ascona, Locarno
-Bedretto
-Biasca
-Biasca
-Mendrisio
-Chiasso
-Novazzano
-Mendrisio, Stabio
-Mendrisio
-Monteceneri
-Monteceneri
-Capriasca, Monteceneri
-Vezia
-Iragna
-Iragna
-Lavertezzo
-Blenio
-Blenio
-Blenio
-Blenio
-Blenio
-Faido
-Acquarossa
-Acquarossa
-Faido
-Serravalle
-Quinto
-Quinto
-Quinto
-Quinto
-Faido
-Losone
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-2007
-1994
-1994
-1994
-1994
-1994
-1994
-
-40
-
-2017
-2017
-2017
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-1996
-2017
-2017
-2017
-2017
-1996/17
-2017
-1996/17
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-Le Chenit, Le Lieu
-Le Lieu
-Le Lieu
-Le Chenit
-Le Chenit
-
-1994
-1994
-1994
-1994
-1994
-
-1996/17
-2017
-2017
-2017
-2017
-
-Le Chenit
-
-1994
-
-1996/17
-1996/17
-1996/17
-1996/17
-
-Kanton Waadt
-500
-501
-502
-503
-504
-
-506
-507
-508
-633
-645
-647
-649
-655
-1101
-1110
-
-Pontet
-Lac Ter
-La Sagne du Séchey
-La Thomassette
-Tourbière de Derrière la
-Côte, sud-ouest
-Tourbière de Derrière la
-Côte, sud-est
-Chez le Poisson
-Le Brassus
-La Burtignière
-Le Paudex
-Grèves du lac
-Grèves du lac
-Grèves du lac
-Les Grèves
-Pré Bernard
-Grèves du lac
-
-1111
-1112
-1123
-1291
-1330
-1345
-1348
-1356
-1378
-1379
-
-Grèves du lac
-Grèves du lac
-Marais de la Trélasse
-Champ-Buet
-Les Preises
-Les Nicolets
-Marais d’Ensex
-Les Verneys
-La Muraz
-Les Saviez
-
-L’Abbaye, Le Chenit
-1994
-Le Chenit
-1994
-Le Chenit
-1994
-Ballens, Yens
-1994
-Cudrefin, Vully-les-Lacs79 1994
-Chevroux80
-1998
-Chevroux81
-1994
-Cudrefin
-1998
-Chavornay
-1994
-Cheseaux-Noréaz, Yverdon- 1994
-les-Bains
-Yvonand
-1994
-Yvonand82
-1994
-Gingins, Saint-Cergue
-2017
-Bettens, Bournens
-1994
-Ormont-Dessous
-1994
-Ormont-Dessus
-1994
-Ollon
-1994
-Gryon
-1998
-Noville
-1994
-Noville
-1994
-
-1380
-1381
-1382
-
-L’Aulagniez
-Clos Montet
-Gros Brasset
-
-Noville
-Noville
-Noville
-
-505
-
-79
-80
-81
-82
-
-1994
-1998
-1994
-
-2001
-2001
-
-2017
-
-1996
-
-2017
-1996/17
-2017
-1996/17
-1996/
-04/17
-1996/17
-2017
-1996/17
-
-Das Objekt liegt in den Gemeinden Cudrefin, Vully-les-Lacs VD/Delley-Portalban FR.
-Das Objekt liegt in den Gemeinden Chevroux VD/Delley-Portalban, Gletterens FR.
-Das Objekt liegt in den Gemeinden Chevroux VD/Estavayer FR.
-Das Objekt liegt in den Gemeinden Yvonand VD/Cheyres-Châbles FR.
-
-41
-
-451.33
-
-Nr.
-
-Schutz von Natur, Landschaft und Tieren
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1400
-1421
-
-Les Mosses de la Rogivue
-Les Tenasses
-
-Maracon83
-
-1996/17
-2017
-
-1424
-1425
-1429
-1442
-1444
-1445
-1446
-1463
-1465
-1467
-1483
-1484
-1486
-1489
-1495
-1496
-1562
-
-Les Chapelles
-Fessu Derrière
-Les Roseys
-La Manche
-Ciernes Picat
-Les Cases
-Vers Champ
-Marais de la Tropaz
-Le Bucley
-Grand Bataillard
-Les Cruilles
-Lac Brenet
-Sèche de Gimel
-Creux du Croue
-Cua Boussan
-Marais de Bercher
-Col des Mosses
-
-1563
-
-1567
-1569
-
-Tourbière à l’ouest de la
-Lécherette
-Communs des Mosses, est
-de la route
-La Mossette
-Corne du Soere
-
-1570
-1571
-1573
-1574
-1576
-1582
-1585
-1587
-1593
-
-Grandes Charbonnières
-Anteinettes d’en Haut
-Sonna
-Fonds de l’Hongrin
-Tourbière de Pra Cornet
-Pâquier Mottier
-Planzalard
-Les Rouvenes
-Retaud
-
-1566
-
-83
-84
-
-42
-
-1994
-Blonay, Saint-Légier-La
-1994
-Chiésaz
-Rougemont
-1994
-Rougemont84
-1994
-Rougemont
-1994
-Rougemont
-1994
-Château-d’Oex, Rougemont 1994
-Rougemont
-1994
-Rougemont
-1994
-Chéserex
-2017
-La Rippe
-1994
-Chavannes-de-Bogis
-1994
-Le Lieu
-1994
-L’Abbaye, Le Lieu
-1994
-Le Chenit
-1994
-Arzier-Le Muids
-1994
-Burtigny
-1994
-Burtigny
-1994
-Château-d’Oex, Ormont1998
-Dessous
-Château-d’Oex
-1994
-Château-d’Oex, OrmontDessous
-Château-d’Oex
-Château-d’Oex, OrmontDessous
-Ormont-Dessous
-Château-d’Oex
-Ormont-Dessous
-Ormont-Dessous
-Château-d’Oex
-Château-d’Oex
-Ormont-Dessous
-Leysin, Ormont-Dessous
-Ormont-Dessus
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2007/17
-2017
-2017
-1996
-2017
-2017
-1996/17
-2001/17
-1998/17
-
-1998
-
-2017
-
-1998
-1994
-
-2017
-2017
-
-1994
-1994
-1998
-1994
-1994
-1994
-1994
-1994
-1994
-
-2017
-2017
-2017
-1998/17
-1998/17
-2017
-2017
-2017
-2017
-
-Das Objekt liegt in den Gemeinden Maracon VD/Saint-Martin FR.
-Das Objekt liegt in den Gemeinden Rougemont VD/Val-de-Charmey FR.
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-1606
-1608
-
-Monts Chevreuils
-Tourbière sous les PlansLes Tésailles
-Les Moilles
-Vers le Marais
-Mouille de la Vraconnaz
-Mouille des Creux
-
-Château-d’Oex
-Château-d’Oex
-
-1994
-1994
-
-1998/17
-1998/17
-
-Ormont-Dessus
-Bex
-Sainte-Croix
-Sainte-Croix
-
-1994
-1994
-1994
-1994
-
-2017
-2017
-2017
-2017
-
-Grône, Sierre
-Ardon, Chamoson
-
-1994
-1994
-
-2017
-
-Grône, Mont-Noble
-Mont-Noble
-Anniviers
-Obergoms
-Obergoms
-Obergoms
-Binn
-Savièse
-Raron
-Törbel
-Törbel
-Bagnes
-Bagnes
-Orsières
-Evolène
-Bagnes
-Bagnes
-Vionnaz
-Troistorrents
-Troistorrents
-Val-d’Illiez
-Troistorrents, Val-d’Illiez
-Obergoms
-Bagnes
-Champéry
-Zermatt
-Zermatt
-
-1998
-2017
-2017
-1994
-1998
-1994
-1994
-1994
-1994
-1996
-1994
-2017
-2017
-1998
-1998
-1994
-1998
-1994
-1994
-1998
-1998
-1998
-1998
-1998
-1998
-2017
-2017
-
-1618
-2031
-3690
-3691
-
-Kanton Wallis
-1363
-1364
-1453
-1454
-1456
-1783
-1786
-1787
-1796
-1801
-1807
-1808
-1809
-1811
-1812
-1813
-1815
-1820
-1821
-2020
-2022
-2025
-2027
-2030
-3702
-3703
-3734
-6062
-6064
-
-Poutafontana
-Marais d’Ardon et de Chamoson
-Ar du Tsan
-La Rèche
-Lac de Lona
-Triest
-Zwisched Bäch
-Blasestafel
-Oxefeld
-Ninda
-Mutt
-Boniger See
-Bieltini
-Mont Durand
-Lac de Tsofeiret
-Lac de Champex
-Vouasson
-Villette
-Chevillard
-Les Rigoles
-Lac de Morgins
-Les Moilles
-Champoussin
-Bochasse
-Bärfel
-Les Esserts
-L’Echereuse
-Bodmen
-Grüensee
-
-2017
-
-43
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-6065
-
-Les Cloujons
-
-Savièse
-
-2017
-
-Kanton Neuenburg
-231
-232
-233
-235
-511
-1471
-1828
-2294
-
-Les Saignolis I
-Les Saignolis II
-Les Goudebas
-Les Eplatures-Temple
-Vers le Maix Rochat
-La Sagnette/Les Tourbières
-Le Bied des Ponts-deMartel
-Le Fanel
-
-Le Locle
-2007
-Le Locle
-2007
-Les Brenets
-1994
-La Chaux-de-Fonds
-1994
-La Brévine
-1994
-Les Verrières
-1994
-Brot-Plamboz, Les Ponts-de- 1996
-Martel
-La Tène85
-1994
-
-2007
-2017
-2017
-2017
-2017
-1996/
-07/17
-
-Kanton Genf
-631
-1468
-1470
-6008
-6009
-
-Marais des Crêts, Marais
-des Fontaines
-Bois d’Avault
-Prés de Villette
-Pré Béroux
-Les Creuses
-
-Meyrin
-
-2017
-
-Bellevue
-Gy
-Versoix
-Choulex, Meinier
-
-2017
-1994
-2017
-2017
-
-Le Noirmont
-Damphreux
-Bonfol
-Bonfol
-Le Bémont, Les Enfers
-Le Bémont
-Montfaucon
-Lajoux, Les Genevez
-Lajoux
-Saignelégier
-Le Bémont, Saignelégier
-Le Bémont
-Le Bémont, Saignelégier
-Le Bémont, Montfaucon
-Courroux
-
-1994
-2007
-2017
-1994
-1994
-2017
-1994
-1994
-1994
-1994
-1994
-2017
-1994
-1994
-2017
-
-2017
-
-Kanton Jura
-488
-492
-493
-494
-1298
-1299
-1300
-1302
-1303
-1306
-1307
-1308
-1309
-1310
-3821
-85
-
-44
-
-Tourbières de Chanteraine
-Les Coeudres
-Champs de Manche
-Neuf Etang
-La Tourbière des Enfers
-Forêt du Péché
-Plain de Saigne
-Les Embreux
-Dos le Cras
-Saignes des Fondrais
-Les Royes
-Les Rouges Terres
-Gros Bois Derrière
-Le Droit
-Le Colliard
-
-Das Objekt liegt in den Gemeinden La Tène NE/Gampelen, Ins BE.
-
-2017
-
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-451.33
-
-Flachmoorverordnung
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
-Aufnahme Revisionen
-
-3901
-6003
-6004
-
-En Pratchie
-Creux de l’Epral
-La Tourbière de La Chauxdes-Breuleux
-La Tourbière au sud des
-Veaux
-Tourbière à l’ouest de
-Prédame
-La Couaye
-
-Damphreux
-Le Noirmont
-La Chaux-des-Breuleux
-
-2007
-2017
-2017
-
-Les Genevez
-
-2017
-
-Les Genevez
-
-2017
-
-Lajoux
-
-2017
-
-6005
-6006
-6007
-
-45
-
-451.33
-
-Schutz von Natur, Landschaft und Tieren
-
-Anhang 286
-
-86
-
-46
-
-Aufgehoben durch Ziff. II Abs. 2 der V vom 29. Sept. 2017, mit Wirkung 1. Nov. 2017
-(AS 2017 5325).
-
-451.33
-
-Flachmoorverordnung
-
-Anhang 387
-
-87
-
-Aufgehoben durch Ziff. II Abs. 3 der V vom 25. Febr. 2004, mit Wirkung seit
-1. Mai 2004 (AS 2004 1799).
-
-47
-
-451.33
-
-48
-
-Schutz von Natur, Landschaft und Tieren
+# Liste der Flachmoore von nationaler Bedeutung
+
+| Nr. | Lokalität | Gemeinde(n)[^20] | Aufnahme | Revisionen |
+|---|---|---|---|---|
+|  | Kanton Zürich |  |  |  |
+| 4 | Langnauer Berg | Langnau am Albis | 1994 |  |
+| 6 | Gmeimatt | Ottenbach | 1994 |  |
+| 7 | Bibelaas | Ottenbach | 1998 |  |
+| 9 | Lunnergrien | Obfelden, Ottenbach | 1994 |  |
+| 10 | Lunnerallmend | Obfelden | 1994 |  |
+| 13 | Riede im Jonental | Affoltern am Albis, Mettmenstetten | 1996 |  |
+| 14 | Bislikerhau-Riede | Affoltern am Albis | 1994 |  |
+| 18 | Sennweid | Hausen am Albis | 1994 |  |
+| 19 | Hexengraben | Aeugst am Albis, Hausen am Albis | 1994 |  |
+| 20 | Südlich Seehüsli | Aeugst am Albis | 1994 | 1996 |
+| 24 | Schnabellücke | Hausen am Albis | 1996 |  |
+| 26 | Stumpenhölzlimoos | Oberrieden | 1994 |  |
+| 27 | Langmoos | Oberrieden | 1994 |  |
+| 29 | Gattikerweier | Thalwil | 1994 |  |
+| 31 | Ägelsee | Knonau, Maschwanden | 1994 |  |
+| 34 | Häglimoos | Kappel am Albis, Knonau | 1994 |  |
+| 36 | Moos südlich Grünholz | Knonau | 1994 |  |
+| 37 | Arbach | Kappel am Albis, Rifferswil | 1994 | 1996 |
+| 38 | Rorholz | Rifferswil | 1994 |  |
+| 39 | Brüggen | Hausen am Albis, Rifferswil | 1994 |  |
+| 43 | Ägertenried | Hirzel | 1994 |  |
+| 44 | Chrutzelenmoos | Hirzel | 1994 |  |
+| 46 | Grindel | Horgen | 1994 | 1996 |
+| 47 | Grindelmoos | Horgen | 1994 |  |
+| 48 | Östlich Ändenholz | Horgen | 1994 |  |
+| 49 | Geeristegried/Spitzenmoos | Hirzel, Wädenswil | 1994 |  |
+| 51 | Streuweid | Hirzel | 1994 |  |
+
+| Nr. | Lokalität | Gemeinde(n) | Aufnahme | Revisionen |
+|---|---|---|---|---|
+| 52 | Waldriede am Pfannenstiel | Herrliberg, Meilen | 1994 | 1996 |
+| 55 | Hinter Guldenen | Herrliberg, Maur | 1994 |  |
+| 56 | Bergmeilen | Meilen | 1994 | 2007 |
+| 57 | Ambitzgi | Wetzikon | 1994 |  |
+| 58 | Wetziker Riet/Oberhöfler Riet/Schwändi/Hiwil | Gossau, Hinwil, Wetzikon | 1994 | 1996/04 |
+| 65 | Freecht | Dürnten, Hinwil | 1994 |  |
+| 68 | Auen | Hombrechtikon, Stäfa | 1994 | 2007 |
+| 69 | Ütziker Riet | Hombrechtikon | 1994 |  |
+| 70 | Seeweidsee | Hombrechtikon | 1994 |  |
+| 71 | Lutiker Ried | Hombrechtikon | 1994 |  |
+| 73 | Adletshuser Riet | Grüningen | 1994 |  |
+| 75 | Itziker Riet/Reitbacher Riet | Bubikon, Grüningen | 1994 | 2007 |
+| 76 | Laufenriet | Bubikon | 1994 |  |
+| 77 | Bergli-Riet | Bubikon | 1994 |  |
+| 78 | Hüsliriet | Bubikon | 1994 |  |
+| 79 | Kämmoos | Bubikon | 1994 |  |
+| 80 | Egelsee | Bubikon | 1994 |  |
+| 83 | Turbenried im Rütiwald | Rüti | 1994 |  |
+| 86 | Sennhus | Wädenswil | 1994 |  |
+| 87 | Vorder Au | Wädenswil | 1994 | 2017 |
+| 88 | Am Ausee | Wädenswil | 1994 |  |
+| 91 | Tüfiried/Katzentobel | Hombrechtikon, Stäfa | 1994 |  |
+| 92 | Feldbach | Hombrechtikon | 1996 |  |
+| 149 | Seelisberg | Fischenthal | 1994 |  |
+| 154 | Gmeindrüti-Ried/Moosried | Rüti | 1996 |  |
+| 156 | Grossweier | Rüti, Wald | 1994 |  |
+| 211 | Bichelsee | Turbenthal[^21] | 1994 |  |
+| 236 | Seewadel | Gossau | 1994 |  |
+| 432 | Hofschür | Bäretswil | 1994 |  |
+| 434 | Wappenswiler Riet | Bäretswil | 1994 |  |
+| 435 | Fischenthaler Riet | Fischenthal | 1996 |  |
+| 834 | Neerer See | Neerach | 1994 |  |
+| 836 | Überg Mas | Hochfelden | 1994 |  |
+| 838 | Warpeltal | Embrach | 1994 |  |
+| 839 | Mettmenhasler See | Niederhasli | 1994 |  |
+| 841 | Steinmaurer Riet | Dielsdorf, Steinmaur | 1994 |  |
+| 842 | Klotener Riet | Kloten, Oberglatt, Rümlang, Winkel | 1994 | 1996 |
+| 845 | Goldenes Tor/Rüti Allmend | Kloten, Winkel | 1994 |  |
+| 846 | Winkler Allmend | Oberglatt, Winkel | 1994 | 1996/17 |
+| 848 | Chräenriet | Regensdorf | 1994 |  |
+| 849 | Chatzensee | Regensdorf, Zürich | 1994 |  |
+| 850 | Hänsiried | Regensdorf, Zürich | 1994 |  |
+| 851 | Allmend beim Chatzensee | Zürich | 1994 | 2017 |
+| 852 | Gstöck/Ifang | Oberglatt, Rümlang | 1994 |  |
+| 853 | Schlosswinkel/Peterli | Oberglatt, Rümlang | 1994 |  |
+| 856 | Eigental-Riede | Kloten | 1994 | 2017 |
+| 859 | Boppelser Weid | Boppelsen, Buchs | 1994 |  |
+| 862 | Langenmoos | Weiningen | 1994 |  |
+| 865 | Schachen | Dietikon | 1994 |  |
+| 868 | Moos Schönenhof | Wallisellen | 1994 |  |
+| 869 | Hueb | Zürich | 1994 |  |
+| 871 | Beerimoos | Wettswil am Albis | 1994 |  |
+| 981 | Erztal | Schlatt, Zell | 1994 |  |
+| 983 | Rod | Wila, Wildberg | 1994 |  |
+| 1146 | Rechbergmoosbachriede | Hirzel, Schönenberg | 1994 |  |
+| 1147 | Chaltenboden | Schönenberg, Wädenswil | 1994 | 2017 |
+| 1151 | Hinterbergried | Schönenberg | 1994 | 2017 |
+| 1152 | Sagenhölzliriede | Schönenberg | 1994 | 2017 |
+| 1155 | Mülibachried | Schönenberg | 1994 |  |
+| 1156 | Hüttner Seeli | Hütten, Richterswil[^22] | 1994 | 1996 |
+| 1297 | Neeracher Riet | Höri, Neerach, Niederglatt | 1994 | 2017 |
+| 1515 | Oerlinger Riet | Kleinandelfingen | 1994 |  |
+| 1516 | Dachsenhuser Riet | Ossingen | 1994 |  |
+| 1518 | Husemersee | Ossingen | 1994 |  |
+| 1519 | Truttikerried | Truttikon | 1996 |  |
+| 1521 | Barchetsee | Waltalingen[^23] | 1996 |  |
+| 1527 | Dürrenbiel | Henggart, Hettlingen | 1994 |  |
+| 1528 | Baldisriet | Hettlingen | 1994 |  |
+| 1529 | Gurisee | Dägerlen, Dinhard | 1994 |  |
+| 2168 | Wollwisli | Wangen-Brüttisellen | 1996 |  |
+| 2169 | Örmis | Illnau-Effretikon | 1994 |  |
+| 2170 | Wildert | Illnau-Effretikon, Volketswil | 1994 |  |
+| 2174 | Russiker Riet | Russikon | 1994 |  |
+| 2175 | Madetswiler Riet | Russikon | 1994 |  |
+| 2182 | Schnäggenwald | Wila, Wildberg | 1994 |  |
+| 2184 | Ried Reinisbachtal | Wila, Wildberg | 1994 |  |
+| 2186 | Chrutzelried | Schwerzenbach, Volketswil | 1994 | 2017 |
+| 2187 | Storen | Greifensee, Uster | 1994 | 2017 |
+| 2188 | Böschen/Suelen/Stritgfänn | Fällanden, Greifensee, Schwerzenbach | 1994 |  |
+| 2189 | Hoperen/Hirzerenweid | Uster | 1994 |  |
+| 2190 | Glattenriet | Uster | 1994 | 1996 |
+| 2197 | Bergholzriet/Ankenriet | Uster | 1994 | 1996 |
+| 2199 | Seewisen/Hostig | Egg, Maur, Mönchaltorf, Uster | 1994 | 1996/07 |
+| 2201 | Sackriet | Seegräben | 1994 |  |
+| 2202 | Seewadel | Uster | 1996 |  |
+| 2203 | Pfaffenbrunnen | Hittnau | 1994 |  |
+| 2204 | Zisetsriet | Bäretswil, Hittnau | 1994 |  |
+| 2205 | Grabenriet/Grossriet | Bäretswil | 1994 |  |
+| 2207 | Hüttenriet | Bäretswil | 1998 |  |
+| 2209 | Näppenacher | Bäretswil, Wetzikon | 1994 |  |
+| 2210 | Hofhalden | Hittnau | 1994 | 1996 |
+| 2211 | Giwitzenried/Bächliried | Pfäffikon, Seegräben | 1994 | 1996 |
+| 2212 | Robenhauserriet/Pfäffikersee | Pfäffikon, Seegräben, Wetzikon | 1994 |  |
+| 2334 | Weberzopf | Richterswil[^24] | 1996 |  |
+| 2616 | Gubelried | Schönenberg | 1994 |  |
+| 2779 | Rüss-Spitz/Wannhüseren | Maschwanden[^25] | 1994 | 2007 |
+| 3848 | Hagenholz | Kappel am Albis, Rifferswil | 1996 |  |
+| 3849 | Chrutzelen | Hausen am Albis, Rifferswil | 1996 |  |
+| 6000 | Underäntschberg | Bassersdorf, Kloten | 2017 |  |
+| 6001 | Pantli | Kloten | 2017 |  |
+|  | Kanton Bern |  |  |  |
+| 245 | Mederlouenen | Guttannen | 2004 | 2017 |
+| 247 | Träjen | Innertkirchen | 1996 | 2017 |
+| 252 | Schärpfi | Meiringen | 1994 | 1996/17 |
+| 264 | Turen/Chaltenbrunnen/<br>Stäckewäld | Meiringen, Schattenhalb | 1996 | 2017 |
+| 265 | Feldmoos | Innertkirchen | 1994 | 1996/17 |
+| 266 | Bidmi | Hasliberg | 2017 |  |
+| 267 | Sytenvorsess | Hasliberg | 1996 | 2017 |
+| 268 | Höhenschwandmoor | Hasliberg | 1996 | 2017 |
+| 269 | Moore hinder der Egg | Hasliberg | 1998 | 2017 |
+| 280 | Seemad | Hasliberg | 1996 | 2017 |
+| 294 | Möser | Innertkirchen | 2017 |  |
+| 326 | Übeschisee | Amsoldingen, Stocken-Höfen, Uebeschi | 1996 | 2017 |
+| 328 | Dittligsee | Forst-Längenbühl | 1994 | 1996/17 |
+| 331 | Gwattlischenmoos | Spiez, Thun | 1994 | 1996/17 |
+| 361 | Moor südlich Vorderi Schneit | Saanen | 1994 | 1996/17 |
+| 364 | Glawis Fäng | Saanen | 1994 | 1996/17 |
+| 367 | Rossweidli/Horefäng | Saanen | 1996 | 2017 |
+| 371 | Fidertschi | Zweisimmen | 1994 | 1996/17 |
+| 373 | Füürbüel, Raafgarte | Saanen, Zweisimmen | 1998 | 2017 |
+| 374 | Lischigi Weid/Vierschröti | Saanen, Zweisimmen | 1996 | 2017 |
+| 376 | Am Undere Stutz | St. Stephan | 2017 |  |
+| 382 | Am vordere Parwenge | Saanen, St. Stephan | 1996 | 2017 |
+| 386 | Albristmeder | St. Stephan | 1996 | 2017 |
+| 490 | Tourbières de la Chaux d’Abel | Saint-Imier | 1996 | 2017 |
+| 491 | Les Pontins | Saint-Imier | 1996 | 2017 |
+| 499 | Le Rameul | Petit-Val, Valbirse | 2017 |  |
+| 1175 | Chilmoos | Boltigen | 2017 |  |
+| 1178 | Chuchifang | Boltigen | 1996 | 2017 |
+| 1183 | Moore nördlich Toffelsweid | Boltigen | 1996 | 2017 |
+| 1188 | Obergestele | Zweisimmen | 2017 |  |
+| 1190 | Seeberg | Diemtigen, Zweisimmen | 1996 | 2017 |
+| 1196 | Cholersmoos | Oberwil im Simmental | 2017 |  |
+| 1197 | Grossmoos | Oberwil im Simmental | 2017 |  |
+| 1204 | Bergmatte | Diemtigen | 2017 |  |
+| 1205 | Gelbergallmi | Erlenbach im Simmental | 2017 |  |
+| 1210 | Ober Mechlistall | Diemtigen | 2017 |  |
+| 1312 | Etang de la Gruère | Tramelan | 1994 | 1996/17 |
+| 1314 | Pâturage du Droit | Tramelan | 1996 | 2017 |
+| 1511 | Oberste Gurbs | Diemtigen | 1996 | 2017 |
+| 1595 | Iserin | Gsteig | 2017 |  |
+| 1597 | Zubenweid | Gsteig | 1996 | 2017 |
+| 1599 | Reusch | Gsteig | 1996 | 2017 |
+| 1600 | Fenêtre d’Arnon | Gsteig | 2017 |  |
+| 1620 | Tschärzis | Gsteig | 1996 | 2017 |
+| 1735 | Moore südwestlich Haslerberg | Lenk | 1996 | 2017 |
+| 1736 | Moore südöstlich Haslerberg | Lenk | 1996 | 2017 |
+| 1739 | Moore auf Betelberg | Lenk | 1996 | 2017 |
+| 1740 | Portweid Golderne | Lenk | 1994 | 1996/17 |
+| 1741 | Moore westlich Hubel | Lenk | 1996 | 2017 |
+| 1744 | Grydmeder, Chaslepalgg | Lauenen, Lenk | 1994 | 1996/17 |
+| 1745 | Lochberg | Lenk | 1994 | 1996/17 |
+| 1747 | Klöpflisberg Moos | Lenk | 1994 | 1996/17 |
+| 1749 | Cheerweid/Ufem Lähe | Lenk | 1996 | 2017 |
+| 1752 | Saali | Gsteig | 2017 |  |
+| 1753 | Reeji | Gsteig | 2017 |  |
+| 1755 | Fägsteinere | Gsteig | 2017 |  |
+| 1756 | Schmidsfang/Satteleggbärgli | Gsteig | 1996 | 2017 |
+| 1757 | Rohr Gsteig | Gsteig | 1996 | 1998/17 |
+| 1758 | Am ussere Saligrabe | Gsteig | 1996 | 1998/17 |
+| 1760 | Moos | Gsteig, Saanen | 1996 | 2017 |
+| 1762 | Sattel/Brüchi | Lauenen | 1996 | 2017 |
+| 1763 | Falksmatte/Sodersegg/Dürri | Lauenen | 1996 | 2017 |
+| 1764 | Rohr | Lauenen | 1996 | 2017 |
+| 1765 | Tungelmatte | Lauenen | 2017 |  |
+| 1766 | Rysch | Lauenen | 1996 | 2017 |
+| 1768 | Färrich | Lauenen | 1996 | 2017 |
+| 1770 | Moor östlich Trütlisbergpass | Lauenen | 1996 | 2017 |
+| 1771 | Ustigwald | Lenk | 1994 | 1996/17 |
+| 1775 | Pöris | Lenk | 1996 | 2017 |
+| 1777 | Pöriswaldmedli | Lenk | 1996 | 2017 |
+| 1778 | Lauenensee | Lauenen | 1996 | 2017 |
+| 2294 | Le Fanel | Gampelen, Ins[^26] | 1994 | 1996/17 |
+| 2376 | Am See | Mörigen, Täuffelen | 1994 | 1996/17 |
+| 2377 | Täuffeler Riet | Täuffelen | 1994 | 1996/17 |
+| 2383 | Heidenweg | Erlach, Twann-Tüscherz | 1994 | 1996/17 |
+| 2486 | Wilermoos/Fräschelsweiher | Kallnach[^27] | 1994 | 1996/17 |
+| 2489 | Wengi Moos | Wengi | 1994 | 1996/17 |
+| 2620 | Chänelegg | Lauterbrunnen | 1996 |  |
+| 2626 | Oltigenmatt | Golaten | 1996 | 2017 |
+| 2634 | Au bei Märchligen | Allmendingen, Belp, Muri bei Bern, Rubigen | 1994 | 1996/17 |
+| 2635 | Au bei Kleinhöchstetten | Rubigen | 1994 | 1996/17 |
+| 2638 | Chessibidmer | Guttannen | 1998 | 2017 |
+| 2640 | Hunzigeguet | Rubigen | 2017 |  |
+| 3030 | Rüti | Zweisimmen | 1996 | 2017 |
+| 3031 | Gürtschi | Boltigen | 2017 |  |
+| 3033 | Sparemoos/Tots Mädli | Boltigen, Zweisimmen | 1996 | 2017 |
+| 3034 | Schwarzesee | Boltigen, Zweisimmen | 1996 | 2017 |
+| 3035 | Sparemoos | Zweisimmen | 1994 | 1996/17 |
+| 3036 | Uf em Hubel | Boltigen, Zweisimmen | 1996 | 2017 |
+| 3038 | Gammerschal | Zweisimmen | 1994 | 1996/17 |
+| 3040 | Fäng/Hinder der Egg/Göüch | Saanen | 1998 | 2017 |
+| 3041 | Rümlisgrabe | Saanen | 2017 |  |
+| 3046 | Lerchmatt/Schmittmoos | Amsoldingen, Thierachern | 1994 | 1996/17 |
+| 3048 | Grundmoos | Riggisberg | 1996 | 1998/17 |
+| 3049 | Büelberg/Würtnere | Lenk | 1996 | 2017 |
+| 3051 | Rezliberg | Lenk | 2017 |  |
+| 3056 | Moore oberhalb Geilsbüel | Adelboden | 1998 | 2017 |
+| 3058 | Chlusi | Adelboden | 1996 | 2017 |
+| 3062 | Engstligenalp | Adelboden | 2017 |  |
+| 3064 | Spittelmatte | Kandersteg | 1994 | 1996/17 |
+| 3068 | Dälmoos Achseten | Frutigen | 1994 | 1996/17 |
+| 3075 | Äbi | Adelboden | 2017 |  |
+| 3079 | Filfalle | Kandersteg | 1994 | 1996/17 |
+| 3088 | Schleifgraben | Rüschegg | 1998 | 2017 |
+| 3091 | Sortel/Althuser | Guggisberg, Rüschegg | 1996 | 2017 |
+| 3092 | Fischbächen | Rüschegg | 1996 | 2017 |
+| 3096 | Moore südlich Ottenleuebad | Guggisberg | 1996 | 2017 |
+| 3097 | Horbüelallmid/Schwantenbüelallmid | Guggisberg, Rüschegg | 1996 | 2017 |
+| 3099 | Schwarzenbühl/Fettbeder | Rüschegg | 1996 | 2017 |
+| 3100 | Ruuschi/Magerbad | Rüschegg | 1996 | 2017 |
+| 3101 | Selital | Rüschegg | 1998 | 2017 |
+| 3105 | Selibüel | Rüschegg | 1996 | 2017 |
+| 3106 | Walenhütten/Lauchboden | Rüschegg | 1996 | 2017 |
+| 3108 | Schwarzwasser/Bärgli | Rüschegg | 1996 | 2017 |
+| 3110 | Dürrentännli | Rüschegg | 1996 | 2017 |
+| 3114 | Schalenberg | Rüschegg | 1996 | 1998/17 |
+| 3115 | Moor westl. Wissenbach/Gurnigel | Rüschegg | 1998 | 2017 |
+| 3118 | Stierenberg/Alp Brändli | Riggisberg, Rüeggisberg | 1996 | 2017 |
+| 3120 | Chueberg/Schwändli | Rüeggisberg | 1996 | 2017 |
+| 3121 | Ladengrat/Stäckhüttenberg | Guggisberg, Rüschegg | 1996 | 2017 |
+| 3135 | Stierenmoos/Im lätzen Hengst | Rüschegg | 1996 | 2017 |
+| 3360 | Schönisei/Harzisboden | Habkern, Oberried am Brienzersee[^28] | 1996 | 2017 |
+| 3457 | Schöriz | Horrenbach-Buchen, Sigriswil | 1996 | 2017 |
+| 3458 | Moos | Horrenbach-Buchen | 1996 | 2017 |
+| 3459 | Moore östlich Pfidertschegg | Horrenbach-Buchen | 1996 | 2017 |
+| 3460 | Fuchser | Horrenbach-Buchen | 1996 | 2017 |
+| 3463 | Horneggwald | Horrenbach-Buchen | 1996 | 2017 |
+| 3464 | Hornmettlen/Ruer | Sigriswil | 1996 | 2017 |
+| 3468 | Schwändli/Hungerschwand | Eriz, Horrenbach-Buchen | 1998 | 2017 |
+| 3469 | Moore nordöstlich Ober Sol | Horrenbach-Buchen | 1996 | 2017 |
+| 3470 | Ällgäu | Habkern | 1996 | 2017 |
+| 3472 | Bröndlisflue | Habkern | 2017 |  |
+| 3474 | Hintere und Vordere Nollen | Habkern | 1996 | 2017 |
+| 3476 | Moor zwischen Lombachalp und Teufen | Habkern | 1996 | 2017 |
+| 3479 | Dünzenegg/Tönimoos | Sigriswil | 1996 | 2017 |
+| 3482 | Im Rüeggers | Sigriswil | 1998 | 2017 |
+| 3483 | Moor östlich Unteres Hörnli | Sigriswil | 1996 | 2017 |
+| 3484 | Untere und Obere Mäscher | Sigriswil | 1996 | 2017 |
+| 3485 | Obere Zettenalp | Sigriswil | 1996 | 2017 |
+| 3486 | Zettenalp | Sigriswil | 1996 | 2017 |
+| 3488 | Hubelhörnli | Sigriswil | 1996 | 2017 |
+| 3491 | Moore südwestlich Grünenbergpass | Beatenberg, Habkern | 1996 | 2017 |
+| 3496 | Wagenmoos/Mittleres Seefeld | Beatenberg, Eriz | 1996 | 2017 |
+| 3503 | Schwendli | Beatenberg, Habkern | 1996 | 2017 |
+| 3504 | Schluchhole | Beatenberg, Eriz | 1994 | 1996/17 |
+| 3505 | Teuftal | Habkern | 1996 | 2017 |
+| 3506 | Moore westlich Rotenschwand | Habkern | 1996 | 2017 |
+| 3507 | Mad | Habkern | 1996 | 2017 |
+| 3512 | Bolsitenallmi/Chuelibrunnen | Habkern | 1996 | 2017 |
+| 3516 | In Erlen | Habkern | 1996 | 2017 |
+| 3518 | Schwendallmi | Habkern | 1996 | 2017 |
+| 3520 | Widmoos/Endorfallmi | Sigriswil | 1996 | 2017 |
+| 3525 | Allmi westlich Läger | Habkern | 1996 | 2017 |
+| 3526 | Bröndlisegg/Hinters Läger | Habkern | 1996 | 2017 |
+| 3527 | Moore westlich Bröndlisegg | Habkern | 1996 | 2017 |
+| 3529 | Waldeggallmi | Beatenberg | 1998 | 2017 |
+| 3530 | Büelbach | Beatenberg, Habkern | 1996 | 2017 |
+| 3537 | Vorderes Rotmösli | Eriz | 1996 | 2017 |
+| 3538 | Moor östlich Ober Breitwang | Eriz | 1996 | 2017 |
+| 3541 | Sulzigrabe | Horrenbach-Buchen | 2017 |  |
+| 3542 | Trogenmoos Süd | Habkern | 1996 | 2017 |
+| 3543 | Trogenmoos Nord | Habkern | 1996 | 2017 |
+| 3544 | Trogen | Habkern | 1996 | 2017 |
+| 3545 | Moore nördlich Grünenbergpass | Eriz, Habkern | 1996 | 2017 |
+| 3553 | Chüematte | Beatenberg | 1996 | 2017 |
+| 3554 | Moor östlich Gemmenalp | Beatenberg | 1996 | 2017 |
+| 3555 | Moor bei Lombachalp | Habkern | 1996 | 2017 |
+| 3556 | Bodmi | Habkern | 1996 | 2017 |
+| 3558 | Luegiboden | Habkern | 1996 | 2017 |
+| 3562 | Moore südlich Habchegg | Habkern | 1996 | 2017 |
+| 3563 | Habchegg | Habkern, Oberried am Brienzersee | 1996 | 2017 |
+| 3564 | Moor zwischen Mirrenegg und Ällgäu | Oberried am Brienzersee | 1994 | 1996/17 |
+| 3565 | Schärpfenberg | Habkern | 1996 | 2017 |
+| 3580 | Alte Stand/Wischbääch | Grindelwald | 1996 | 2017 |
+| 3582 | Schreckfeld | Grindelwald | 2017 |  |
+| 3586 | Hambiel/Rossboden | Grindelwald | 1998 | 2017 |
+| 3590 | Uf Brandsbort/Schopfweid | Grindelwald | 1996 | 2017 |
+| 3593 | In Schroteggen | Grindelwald | 1996 | 2017 |
+| 3595 | Breitenmoostor/Alpiglen | Grindelwald | 1996 | 2017 |
+| 3599 | Nordöstlich Oberläger | Grindelwald | 1996 | 2017 |
+| 3614 | Feldmoos | Grindelwald | 1998 | 2017 |
+| 3615 | Sattelegg/Am undren Brand | Grindelwald | 1998 | 2017 |
+| 3616 | Breitmoos | Grindelwald | 1996 | 2017 |
+| 3618 | Bidem | Grindelwald | 2017 |  |
+| 3625 | Station Wengernalp | Lauterbrunnen | 1996 | 2017 |
+| 3626 | Wengernalp | Lauterbrunnen | 1996 | 1998/17 |
+| 3636 | Wachseldornmoos | Buchholterberg, Wachseldorn | 1994 | 1996/17 |
+| 3640 | Pfaffenmoos | Eggiwil | 1996 | 2017 |
+| 3655 | Rotmoos | Eriz | 1996 | 2017 |
+| 3658 | Wimmisalp/Innerer Windbruch | Schangnau | 1996 | 2017 |
+| 3661 | Obers Buhüttli | Schangnau | 2017 |  |
+| 3662 | Oberes Roseggli | Schangnau | 1998 | 2017 |
+| 3663 | Gustiweidli/Obere Mastweid | Schangnau | 1996 | 2017 |
+| 3665 | Grauestei | Schangnau[^29] | 2017 |  |
+| 3667 | Schwandweid/Büelmeschwand | Schangnau | 1996 | 2017 |
+| 3671 | Weissenau | Interlaken, Unterseen | 1994 | 1996/17 |
+| 3680 | Fulwasser | Leissigen | 1994 | 1996/17 |
+| 3685 | Höll | Büren an der Aare, Safnern | 1994 | 1996/17 |
+| 3688 | Alte Zihl | Meienried, Safnern, Scheuren | 1994 | 1996/17 |
+| 4001 | Garti | Lenk | 1994 | 1996/17 |
+| 4002 | Trüthartsweid | Lenk | 1994 | 1996/17 |
+| 4003 | Stigelbergmad | Lenk | 1994 | 1996/17 |
+| 4004 | Stieretungel | Lauenen | 1994 | 1996/17 |
+| 4005 | Obers-Plani | Saanen | 1994 | 1996/17 |
+| 4006 | Rüwlisepass | St. Stephan | 1994 | 1996/17 |
+| 4007 | Chatzberg | Lenk | 1994 | 1996/17 |
+| 4008 | Uf de Schibene | Lenk | 1994 | 1996/17 |
+| 6071 | Löchereweid | Zweisimmen | 2017 |  |
+| 6072 | Obere Chaltebrunne | Saanen, Zweisimmen | 2017 |  |
+| 6082 | Rüti | Zweisimmen | 2017 |  |
+| 6093 | Rossweidli | Lauenen | 2017 |  |
+| 6111 | Waldersmoos | Boltigen | 2017 |  |
+| 6120 | Eggweid | Zweisimmen | 2017 |  |
+| 6121 | Bützi | Lauenen | 2017 |  |
+| 6123 | Roscheli | Saanen | 2017 |  |
+| 6125 | Rägemoos | Boltigen | 2017 |  |
+| 6133 | Schneitgrat | Saanen, Zweisimmen | 2017 |  |
+| 6144 | Stüblenipass | Lauenen | 2017 |  |
+| 6149 | Ramsere | Boltigen | 2017 |  |
+| 6155 | Eggmatte | Lenk, St. Stephan | 2017 |  |
+| 6161 | Seewersegg | Lauenen | 2017 |  |
+| 6169 | Rossweid | Schangnau | 2017 |  |
+| 6170 | Obersti Trittschwändi | Schangnau | 2017 |  |
+| 6537 | Schönebode | Lauenen | 2017 |  |
+| 6539 | Obers Arnätschi | Gsteig | 2017 |  |
+| 6543 | Hornberg | Saanen | 2017 |  |
+| 6547 | Mittelberg | Saxeten | 2017 |  |
+| 6548 | Tête de Clé | Gsteig | 2017 |  |
+|  | Kanton Luzern |  |  |  |
+| 1238 | Forenmoos/Langenried | Adligenswil, Meggen | 1994 |  |
+| 1240 | Moosweiher | Adligenswil, Udligenswil | 1994 | 1996 |
+| 1241 | Rotseeried Abfluss | Ebikon | 1994 |  |
+| 1244 | Forrenmoos/Meienstossmoos | Schwarzenberg | 1996 |  |
+| 1245 | Furenmoos/Dorschnei | Kriens | 1994 |  |
+| 1246 | Grüebli/Hintergrüebli | Kriens | 1994 |  |
+| 1247 | Leitiboden | Kriens | 1994 |  |
+| 1251 | Steinibachried | Horw | 1994 |  |
+| 1254 | Röhrli | Kriens | 1994 |  |
+| 2387 | Seezopf/Seematt | Hitzkirch | 1994 | 2017 |
+| 2388 | Seemoos | Hitzkirch | 2017 |  |
+| 2393 | Ronfeld | Hochdorf, Römerswil | 1994 | 1996/17 |
+| 2395 | Mettlenmoos | Eschenbach | 1994 |  |
+| 2399 | Unterallmend Perlen | Root | 1996 | 2017 |
+| 2401 | Uffikoner Moos | Dagmersellen | 1994 |  |
+| 2402 | Wauwilermoos | Schötz | 1994 |  |
+| 2403 | Hagimoos | Ettiswil, Mauensee | 1994 |  |
+| 2405 | Zällmoos | Sursee | 1994 | 2017 |
+| 2407 | Juchmoos | Oberkirch | 1994 |  |
+| 2409 | Ostergau | Grosswangen, Willisau | 1994 |  |
+| 2411 | Schorenmoos | Nottwil | 1994 |  |
+| 2480 | Tuetenseeli | Menznau | 1994 |  |
+| 2785 | Altmoos | Aesch, Hitzkirch | 1994 |  |
+| 2913 | Ärtig/Feldimoos | Schwarzenberg | 1994 |  |
+| 2926 | Riede um Boneren | Kriens, Schwarzenberg[^30] | 1994 |  |
+| 2928 | Rotstock/Unter Honegg | Schwarzenberg | 1994 |  |
+| 2931 | Schofberg | Schwarzenberg | 1994 |  |
+| 2938 | Mülimäs | Kriens | 1994 |  |
+| 2944 | Breitried/Cholhütten/Hohrüti | Horw | 1994 |  |
+| 2950 | Rischigenmatt/Chrüzliegg | Entlebuch[^31] | 1994 | 1996/17 |
+| 3002 | Weiherried | Udligenswil[^32] | 1996 |  |
+| 3253 | Hefti/Salzboden | Escholzmatt-Marbach, Flühli | 1996 | 2017 |
+| 3254 | Tällenmoos im Hilferental | Flühli | 1996 | 2017 |
+| 3255 | Hilferenpass | Flühli | 1996 | 2017 |
+| 3256 | Toregg | Flühli | 1996 | 2017 |
+| 3257 | Portenalp | Flühli | 1996 | 2017 |
+| 3258 | Ahornenweid | Flühli | 1996 | 2017 |
+| 3261 | Bleikenboden/Schüfilimoos | Flühli | 1996 | 2017 |
+| 3273 | Trogenwald | Entlebuch[^33] | 1996 | 2017 |
+| 3274 | Glaubenberg/Hinter Rotbach | Entlebuch[^34] | 1996 | 2017 |
+| 3279 | Junkholz | Flühli | 1996 | 2017 |
+| 3280 | Gloggenmatt | Flühli | 1996 | 2017 |
+| 3283 | Stächelegg | Flühli | 1996 | 2017 |
+| 3285 | Salwiden | Flühli | 1994 | 1996/17 |
+| 3286 | Ochsenweid/Schwand/Gwün | Flühli | 1994 | 2017 |
+| 3289 | Hagleren | Flühli | 1996 | 2017 |
+| 3296 | Schwarzenegg/Steinetli | Flühli | 1994 | 2017 |
+| 3297 | Laubersmadghack/Bärsel | Flühli | 1994 | 2017 |
+| 3300 | Totmoos | Flühli[^35] | 1994 | 1996 |
+| 3317 | Egghütten | Flühli | 1996 | 2017 |
+| 3319 | Glaserenmoos | Flühli | 2017 |  |
+| 3320 | Torbach | Flühli | 2017 |  |
+| 3321 | Schaftelenmoos/Stäldili/ Sattelpass | Flühli[^36] | 1996 | 2007/17 |
+| 3324 | Guggenen | Flühli | 1996 | 2017 |
+| 3328 | Wasserfallenegg/Grön | Flühli | 1996 | 2017 |
+| 3346 | Tan/Hürnli | Escholzmatt-Marbach | 2017 |  |
+| 3352 | Müseren | Escholzmatt-Marbach | 1994 | 2017 |
+| 3353 | südlich Ober Saffertberg | Flühli | 1996 | 2017 |
+| 3354 | Wagliseichnubel | Flühli | 1996 | 2017 |
+| 3357 | Arnibergli | Flühli | 1996 | 2017 |
+| 3359 | Schöniseischwand/Spierweid | Flühli | 1994 | 2017 |
+| 3360 | Schönisei/Harzisboden | Flühli[^37] | 1996 | 2017 |
+| 3362 | Chadhus | Escholzmatt-Marbach | 1996 | 2017 |
+| 3371 | Nesslenbrunnenboden/Geugelhusenmoos | Entlebuch | 1996 | 2017 |
+| 3374 | Spinnegg/Neuenmoos | Schwarzenberg | 1994 |  |
+| 3379 | Fuchserenmoos | Entlebuch | 1996 | 2017 |
+| 3385 | Hindersandboden/Stächtenmösli | Hasle | 1996 | 2017 |
+| 3386 | Juchmoos/Angstboden | Hasle | 1994 | 2017 |
+| 3389 | Ober-Längenberg | Hasle | 1994 | 2017 |
+| 3391 | Stächtenmösli | Hasle | 1996 | 2017 |
+| 3394 | Äbnistetten | Hasle | 1994 | 2017 |
+| 3395 | Müllerenmösli | Hasle | 2017 |  |
+| 3398 | Luchterlimoos/Schluck | Hasle | 1996 | 2017 |
+| 3400 | Schwandmoos | Hasle | 1996 | 2017 |
+| 3402 | Flöschemöser | Hasle | 2017 |  |
+| 3406 | Gfellen/Rossweid | Entlebuch | 1996 | 2017 |
+| 3407 | Vorder Rotbach/Grundmoos | Entlebuch | 1994 | 2017 |
+| 3408 | Mittler Risch | Entlebuch | 1996 | 2017 |
+| 3409 | Ober Lauenberg | Entlebuch | 1994 | 2017 |
+| 3413 | Tällenmoos Eschholzmatt | Escholzmatt-Marbach | 1994 | 2017 |
+| 3414 | Östlich Brandchnubel | Flühli, Schüpfheim | 1996 | 2017 |
+| 3415 | Brandmöser | Flühli | 1996 | 2017 |
+| 3417 | Riede von Herrenmoos | Hasle, Schüpfheim | 1996 | 2017 |
+| 3418 | Änggenlauenen/Grünholz | Schüpfheim | 1996 | 2017 |
+| 3420 | Unter Wasserfallen | Entlebuch, Hasle | 1996 | 2017 |
+| 3422 | Äschimoos | Flühli | 2017 |  |
+| 3423 | Bärenboden | Entlebuch | 1994 | 2017 |
+| 3424 | Gürmschmoos | Entlebuch | 1996 | 2017 |
+| 3426 | Gugel | Entlebuch | 1996 | 2017 |
+| 3427 | Gürmschwald/Gugelwald | Entlebuch | 1996 | 2017 |
+| 3428 | Rosswängenwald | Hasle | 2017 |  |
+| 3443 | Mettilimoos | Entlebuch | 1996 | 2017 |
+| 3446 | Schimbrig/Hirsboden | Hasle | 1996 | 2017 |
+| 3448 | Riedboden | Entlebuch[^38] | 1994 | 1996/17 |
+| 3646 | Marbachegg | Escholzmatt-Marbach | 1996 | 2017 |
+| 3649 | Habchegg | Escholzmatt-Marbach | 1996 | 2017 |
+| 3651 | Gustiweid | Escholzmatt-Marbach | 1994 | 2017 |
+| 3665 | Grauestei | Escholzmatt-Marbach[^39] | 2017 |  |
+| 3728 | Hinterschild | Kriens, Schwarzenberg | 1994 |  |
+| 3729 | Oberer Fischerenboden | Kriens | 1994 |  |
+| 3802 | Hinter Rohren | Schwarzenberg | 1994 |  |
+|  | Kanton Uri |  |  |  |
+| 1643 | Oberalppass | Andermatt[^40] | 1998 |  |
+| 1860 | Mättenwang Urnerboden | Spiringen | 1994 |  |
+| 1862 | Argseeli Urnerboden | Spiringen | 1994 |  |
+| 2440 | Berg beim Göscheneralpsee | Göschenen | 1994 |  |
+| 2455 | Auf den Lägern | Realp | 1996 |  |
+| 2561 | Zu den Staflen | Andermatt | 1994 |  |
+| 2562 | Sunnsbiel | Andermatt | 1996 |  |
+| 2592 | Niemerstafel | Unterschächen | 1996 |  |
+| 2671 | Eggberge | Altdorf, Flüelen | 1994 |  |
+| 2674 | Selez | Bürglen | 1996 |  |
+| 2693 | Riedboden/Galtenäbnet | Bürglen | 1994 |  |
+| 2740 | Chneuwis/Gitschenen | Isenthal | 1996 |  |
+| 2743 | Flüeler Ried | Flüelen | 1994 |  |
+| 2744 | Seedorfer Ried | Seedorf | 1994 |  |
+| 2760 | Fulensee | Erstfeld | 1994 |  |
+|  | Kanton Schwyz |  |  |  |
+| 196 | Bätzimatt | Tuggen | 1994 | 2017 |
+| 1126 | Roblosen | Einsiedeln | 1994 | 2007/17 |
+| 1134 | Giritz | Einsiedeln | 1996 | 2017 |
+| 1136 | Trachslauer Moos | Einsiedeln | 1996 | 2017 |
+| 1137 | Hessenmoos | Einsiedeln | 1998 | 2017 |
+| 1141 | Sulzel | Einsiedeln | 1996 | 2017 |
+| 1143 | Erlen/Hinterwis | Einsiedeln | 1996 | 2017 |
+| 1144 | Sprädenegg | Einsiedeln | 1996 | 2017 |
+| 1156 | Hüttner Seeli | Wollerau[^41] | 1996 | 2017 |
+| 1217 | Rotenflue Allmig | Arth | 1996 | 2017 |
+| 1221 | Gersauer Alp | Gersau | 1996 | 2017 |
+| 1539 | Brunnen | Vorderthal | 1996 | 2017 |
+| 1540 | Langriet/Schneeloch | Vorderthal | 1998 | 2017 |
+| 1544 | Gnossenweid/Mutzenwald | Vorderthal | 1998 | 2007/17 |
+| 1550 | Lachen | Reichenburg, Schübelbach[^42] | 1998 | 2017 |
+| 1551 | Rossweid | Schübelbach | 1996 | 2017 |
+| 1552 | Schwarzeneggehöchi/Hinter Gwürz | Innerthal | 1996 | 2017 |
+| 1555 | Nöchen | Reichenburg | 1996 | 2017 |
+| 1719 | Nördlich Eggstofel | Innerthal | 1996 | 2017 |
+| 1720 | Salzläcki | Innerthal | 1996 | 2017 |
+| 1731 | Pragel | Muotathal | 1996 | 2017 |
+| 1832 | Rüschenzopf | Tuggen | 1996 | 2017 |
+| 1838 | Scheidegg | Innerthal[^43] | 1996 | 2017 |
+| 1844 | Nuoler Ried | Wangen | 1994 | 2017 |
+| 1951 | Altmatt/Ägeriried | Rothenthurm[^44] | 1994 | 2017 |
+| 2295 | Obermoos | Feusisberg | 1996 | 2017 |
+| 2334 | Weberzopf | Wollerau[^45] | 1998 | 2017 |
+| 2335 | Itlimoosweiher/Schöni | Feusisberg, Wollerau | 1996 | 2017 |
+| 2336 | Schwantenau | Einsiedeln | 1994 | 2017 |
+| 2338 | Brüschegg | Einsiedeln | 1996 | 2017 |
+| 2339 | Ried bei Grossbach | Einsiedeln | 1996 | 2017 |
+| 2342 | Hirzegg | Einsiedeln, Vorderthal | 1996 | 2017 |
+| 2344 | Sattelegg | Vorderthal | 1998 | 2017 |
+| 2345 | Beim Bannholz | Einsiedeln | 1996 | 2017 |
+| 2347 | Moor westlich Etzel | Feusisberg | 1996 | 2017 |
+| 2350 | Etzelweid | Feusisberg, Freienbach | 1996 | 2017 |
+| 2353 | Langacher | Freienbach | 1998 |  |
+| 2354 | Moor westlich Unterdorf | Freienbach | 1994 | 2017 |
+| 2355 | Frauenwinkel | Freienbach | 1994 | 2017 |
+| 2680 | Teufböni | Morschach | 1994 |  |
+| 2684 | Guetentalboden | Muotathal | 1996 | 2017 |
+| 2689 | Goldplangg | Muotathal, Riemenstalden | 1994 | 2017 |
+| 2690 | Chrüzgütsch | Muotathal | 1994 | 2017 |
+| 2698 | Charetalp | Muotathal | 1994 | 2017 |
+| 2709 | Glattalp | Muotathal | 1998 | 2017 |
+| 2896 | Schlänggli-Biberbrugg | Einsiedeln, Rothenthurm | 1996 | 1998/ 07/17 |
+| 2897 | Witi | Feusisberg | 1994 | 2017 |
+| 2898 | Ängiried | Einsiedeln, Feusisberg | 1994 | 2017 |
+| 2899 | Erlen | Rothenthurm | 1998 | 2017 |
+| 2900 | Altmatt-Biberbrugg | Rothenthurm | 2017 |  |
+| 2901 | Grossblätz | Rothenthurm | 1994 | 2017 |
+| 2905 | Hintere Wisstannenweid | Einsiedeln | 1996 | 2017 |
+| 2906 | Hopfräben | Ingenbohl | 1994 | 2017 |
+| 2907 | Ingenbohl | Ingenbohl | 1996 | 2017 |
+| 3001 | Schlittenried | Küssnacht | 1998 | 2017 |
+| 3002 | Weiherried | Küssnacht[^46] | 1996 | 2017 |
+| 3017 | Langerli/Riedhütte/Rohrboden | Lauerz | 1998 | 2017 |
+| 3020 | Schornen | Schwyz, Steinen | 1994 | 2017 |
+| 3021 | Auw | Steinen | 1994 | 2017 |
+| 3023 | Widen | Steinen | 1994 | 2017 |
+| 3024 | Sägel | Arth, Lauerz, Steinen | 1994 | 2017 |
+| 3140 | Vord. Mäderen | Sattel | 1998 | 2017 |
+| 3153 | Eigenrieter | Einsiedeln | 1996 | 2017 |
+| 3154 | Chlösterliweid | Alpthal, Einsiedeln | 1996 | 2017 |
+| 3160 | Stäubrig/Schrä | Einsiedeln, Unteriberg | 1994 |  |
+| 3163 | Euthal | Einsiedeln | 1994 |  |
+| 3164 | Breitried | Einsiedeln, Unteriberg | 1994 |  |
+| 3165 | Nätsch | Einsiedeln | 1998 | 2017 |
+| 3166 | Rütiwijer | Einsiedeln | 1996 |  |
+| 3185 | Bannegg | Rothenthurm | 1996 | 2017 |
+| 3189 | Hunds-Chotten | Rothenthurm | 1996 | 2017 |
+| 3190 | Chessiloch | Alpthal | 1996 | 2017 |
+| 3191 | Brüschrain | Alpthal, Schwyz | 1996 | 2017 |
+| 3193 | Langeggried/Unter Heikentobel | Oberiberg | 1994 |  |
+| 3196 | Chli Seebli | Oberiberg | 1998 | 2017 |
+| 3197 | Stockrietli | Oberiberg | 1994 | 2017 |
+| 3198 | Gross Seebli | Alpthal, Oberiberg | 1994 | 2017 |
+| 3199 | Ober Heikentobel | Oberiberg | 1994 | 2017 |
+| 3200 | Regenegg/Lang Gschwänd | Oberiberg, Unteriberg | 1994 | 2017 |
+| 3201 | Heitlenen | Einsiedeln | 1996 |  |
+| 3204 | Stöckweid/Wyer | Oberiberg, Unteriberg | 1994 | 2017 |
+| 3206 | Platten | Unteriberg | 1994 | 2017 |
+| 3208 | Tierfäderen | Unteriberg | 1994 | 2017 |
+| 3211 | Nordöstlich Schlund | Unteriberg | 1996 | 2017 |
+| 3213 | Sennenried | Einsiedeln, Unteriberg | 1994 | 2017 |
+| 3216 | Unteriberg/Ried | Unteriberg | 1994 | 2017 |
+| 3218 | Gross Underbäch | Oberiberg, Schwyz | 1994 | 2017 |
+| 3219 | Wüest Wald | Schwyz | 1994 | 2017 |
+| 3220 | Furenwald | Oberiberg | 1994 | 2017 |
+| 3221 | Rieter südlich Schwarzenstock | Alpthal, Schwyz | 1998 | 2017 |
+| 3222 | Seiler/Zwäcken | Alpthal | 1994 | 2017 |
+| 3223 | Chaspersboden | Alpthal | 1994 | 2017 |
+| 3224 | Lünzelblätz/Cholhüttli | Alpthal | 1994 | 2017 |
+| 3226 | Langried | Alpthal, Oberiberg | 1994 | 2017 |
+| 3227 | Rund Blätz | Alpthal | 1994 | 2017 |
+| 3228 | Gleitboden/Streuneren | Alpthal | 1994 |  |
+| 3229 | Bueffen | Oberiberg | 1998 |  |
+| 3230 | Tubenmoos | Oberiberg | 1994 | 2017 |
+| 3234 | Hobacher | Oberiberg, Schwyz | 1994 | 2017 |
+| 3241 | Inner und Usser Schnabel | Illgau, Schwyz | 1994 | 1996/17 |
+| 3242 | Ibergeregg-West | Schwyz | 1996 | 2017 |
+| 3243 | Brestenburg/Rieter | Illgau | 1998 | 2017 |
+| 3244 | Strit | Illgau, Schwyz | 1998 | 2017 |
+| 3246 | Chaisten | Schwyz | 1996 | 2017 |
+| 3248 | Seebli/Fuederegg | Oberiberg | 1998 | 2017 |
+| 6613 | Schönboden | Einsiedeln, Freienbach | 2017 |  |
+| 6614 | Hinter den Weiden | Rothenthurm | 2017 |  |
+|  | Kanton Obwalden |  |  |  |
+| 281 | Distelboden | Kerns | 1996 |  |
+| 290 | Melchsee | Kerns | 1996 |  |
+| 297 | Tannen | Kerns | 1996 |  |
+| 1953 | Städerried | Alpnach | 1996 |  |
+| 2568 | Riedboden bei Zischlig | Sarnen | 1996 |  |
+| 2569 | Gross Lucht | Sarnen | 1996 |  |
+| 2579 | Hanenried | Sachseln | 1996 |  |
+| 2580 | Usser Allmend | Giswil | 1996 |  |
+| 2582 | Siechenried | Kerns | 1996 |  |
+| 2589 | Sachsler Seefeld | Sachseln | 1996 |  |
+| 2757 | Feldmoos | Engelberg | 1996 |  |
+| 2946 | Gschwänt/Längenschwand | Alpnach | 1996 |  |
+| 2947 | Meien | Alpnach | 1996 |  |
+| 2950 | Rischigenmatt/Chrüzliegg | Alpnach[^47] | 1996 |  |
+| 2951 | Rischigenmatt | Alpnach | 1996 |  |
+| 2952 | Rotibachried | Alpnach | 1996 |  |
+| 2958 | Steinstössi | Alpnach | 1996 |  |
+| 2961 | Blätz | Alpnach | 1996 |  |
+| 2962 | Mättli/Schoni | Alpnach | 1996 |  |
+| 2963 | Riedzöpf | Alpnach | 1996 |  |
+| 2966 | Längenfeldmoos | Alpnach | 1996 |  |
+| 2969 | Teilenboden | Sarnen | 1996 |  |
+| 2973 | Rossweid | Alpnach | 1996 |  |
+| 2975 | Häsiseggboden | Sarnen | 1996 |  |
+| 2976 | Gerenstock | Sarnen | 1996 |  |
+| 2979 | Rischi | Sarnen | 1996 |  |
+| 2981 | Wengli | Sarnen | 1996 |  |
+| 3262 | Schwand | Giswil, Sarnen | 1996 |  |
+| 3263 | Dörsmatt/Miesen | Giswil | 1996 |  |
+| 3264 | Miesenegg | Giswil | 1996 |  |
+| 3266 | Dörsmattgraben | Giswil | 1996 |  |
+| 3267 | Chesselsmatt | Giswil | 1996 |  |
+| 3269 | Riedmatt | Giswil | 1996 |  |
+| 3270 | Sewen | Sarnen | 1996 |  |
+| 3271 | Unter Sewen | Sarnen | 1996 |  |
+| 3272 | Ober Sewen | Sarnen | 1996 |  |
+| 3273 | Trogenwald | Sarnen[^48] | 1996 |  |
+| 3274 | Glaubenberg/Hinter Rotbach | Sarnen[^49] | 1996 |  |
+| 3275 | Chli Trogen | Giswil, Sarnen | 1996 |  |
+| 3276 | Münchenboden/Ochsenalp | Giswil, Sarnen | 1996 |  |
+| 3288 | Rormettlen | Giswil | 1996 |  |
+| 3300 | Totmoos | Giswil[^50] | 1996 |  |
+| 3301 | Emmen | Giswil | 1996 |  |
+| 3304 | Alpoglen | Giswil | 1996 |  |
+| 3321 | Schaftelenmoos/Stäldili/Sattelpass | Giswil[^51] | 1996 |  |
+| 3330 | Heustettli/Bösen-Ritzenmatt | Sarnen | 1996 |  |
+| 3333 | Glatt-Allmend | Sarnen | 1996 |  |
+| 3336 | Mettlen | Giswil | 1996 |  |
+| 3341 | Zwirchi | Giswil | 1996 |  |
+| 3343 | Rossboden/Looegg | Giswil | 1996 |  |
+| 3344 | Dälenboden | Giswil | 1996 |  |
+| 3429 | Marchmettlen | Sarnen | 1996 |  |
+| 3431 | Unteres Schlierental | Sarnen | 1996 |  |
+| 3433 | Lochalp | Sarnen | 1996 |  |
+| 3434 | Nüwenalp | Sarnen | 1996 |  |
+| 3436 | Obermattboden | Sarnen | 1996 |  |
+| 3437 | Schwendi Kaltbad | Sarnen | 1996 |  |
+| 3438 | Lengenschwand | Sarnen | 1996 |  |
+| 3448 | Riedboden | Alpnach[^52] | 1996 |  |
+|  | Kanton Nidwalden |  |  |  |
+| 1957 | Grossriet/Gnappiriet | Stans | 1994 | 2017 |
+| 2583 | Eggen Rieter | Wolfenschiessen | 1994 | 2017 |
+| 2717 | Chastenmatt | Beckenried | 1996 | 2017 |
+| 2723 | Tannibüel | Beckenried | 2017 |  |
+| 2725 | Fäng/Rinderbüel | Emmetten | 1996 | 2017 |
+| 2726 | Isital | Emmetten | 1996 | 2017 |
+| 2727 | Hohberg | Emmetten | 1994 | 2017 |
+| 2728 | Scheidegg im Choltal | Emmetten | 1994 | 2017 |
+| 2729 | Seeliboden im Choltal | Emmetten | 1994 | 2017 |
+| 2745 | Ried bei Altzellen | Wolfenschiessen | 1994 | 2017 |
+| 2747 | Rieter bei Oberrickenbach | Wolfenschiessen | 1994 | 2017 |
+| 2926 | Riede um Boneren | Hergiswil[^53] | 1994 | 2017 |
+| 2939 | Seewli/Riedboden | Hergiswil | 1996 | 2017 |
+| 2945 | Schulrie/Uertiried | Stansstad | 1994 | 2017 |
+| 2986 | Litzli | Dallenwil | 1994 | 2017 |
+| 2987 | Eggwaldried | Dallenwil | 1994 | 2017 |
+| 2991 | Vorderegg | Dallenwil | 1994 | 2017 |
+|  | Kanton Glarus |  |  |  |
+| 627 | Meur bei Britteren | Glarus Nord | 1994 |  |
+| 1550 | Lachen | Glarus Nord[^54] | 1998 |  |
+| 1834 | Niderriet | Glarus Nord | 1994 |  |
+| 1838 | Scheidegg | Glarus Nord[^55] | 1996 | 2017 |
+| 1840 | Gross Moos im Schwendital | Glarus Nord | 1996 |  |
+| 1845 | Boggenberg | Glarus Nord | 1994 | 1996 |
+| 1846 | Türliboden | Glarus Nord | 1994 |  |
+| 1858 | Etzelhüsli | Glarus Süd | 1994 |  |
+| 1868 | Längriet | Glarus Süd | 1996 |  |
+| 1869 | Rossweid | Glarus Süd | 1996 |  |
+| 1876 | Garichti | Glarus Süd | 1994 |  |
+| 1877 | Matt | Glarus Süd | 1994 |  |
+| 1882 | Werbenrüsli | Glarus Süd | 1994 |  |
+| 1894 | Unter Jetz | Glarus Süd | 1994 | 2017 |
+| 1918 | Mürtschen | Glarus Nord | 1994 |  |
+| 1919 | Ober Mürtschen | Glarus Nord | 1994 | 1996 |
+| 1932 | Gnappetriet | Glarus Süd | 1996 |  |
+| 3697 | Blossen | Glarus Nord | 1994 |  |
+|  | Kanton Zug |  |  |  |
+| 1223 | Heumoos | Walchwil | 1994 | 2017 |
+| 1224 | Chnoden | Walchwil | 1994 | 2017 |
+| 1225 | Langmösli/Feldriedli | Walchwil | 1994 | 2017 |
+| 1231 | Im Fang | Unterägeri | 1994 | 2017 |
+| 1233 | Blimoos | Unterägeri | 1994 |  |
+| 1236 | Rieter/Sagen/Neselen | Oberägeri | 1994 | 2017 |
+| 1951 | Altmatt/Ägeriried | Oberägeri[^56] | 1994 | 2017 |
+| 2779 | Rüss-Spitz/Wannhüseren | Cham, Hünenberg[^57] | 1994 | 2017 |
+| 2789 | Heiligchrüz | Baar | 1994 | 2017 |
+| 2790 | Zimbel | Baar, Steinhausen | 1994 | 2017 |
+| 2795 | Oberschwelli | Menzingen, Neuheim | 1994 | 2017 |
+| 2800 | Muserholz | Menzingen | 1994 | 2017 |
+| 2803 | Muserholz/Tännlimoos | Menzingen | 1994 | 2017 |
+| 2804 | Sarbach | Neuheim | 1994 | 2017 |
+| 2808 | Chälenhof | Menzingen | 1994 | 2017 |
+| 2813 | Dersbach | Risch | 1994 | 2017 |
+| 2817 | Hinterhünenberg | Hünenberg | 2017 |  |
+| 2820 | Schindellegi | Zug | 1994 | 2017 |
+| 2830 | Zigermoos | Unterägeri, Zug | 1994 | 2017 |
+| 2837 | Hünggi | Unterägeri | 2017 |  |
+| 2839 | Golperen/Girenmoos | Zug | 1994 | 2017 |
+| 2841 | Birchriedli | Zug | 1994 | 2017 |
+| 2842 | Eigenried | Walchwil, Zug | 1994 | 2017 |
+| 2843 | Eigen/Elsisried | Unterägeri | 1994 | 2017 |
+| 2844 | Tubenloch | Unterägeri | 1994 |  |
+| 2846 | Chnodenried | Unterägeri | 1994 | 2017 |
+| 2849 | Erlenried | Walchwil | 1994 | 2017 |
+| 2851 | Walchwiler Oberallmig | Walchwil | 1994 | 2017 |
+| 2853 | Rainli | Unterägeri | 1994 | 2017 |
+| 2858 | Geissmatt | Unterägeri | 1994 | 2017 |
+| 2861 | Riederen I | Unterägeri | 1994 | 2017 |
+| 2862 | Riederen II | Unterägeri | 1994 | 2017 |
+| 2866 | Vorderes Hürital | Unterägeri | 1994 | 2017 |
+| 2868 | Frauental III | Cham | 1994 | 2017 |
+| 2869 | Choller/Sumpf | Cham, Zug | 1994 | 2017 |
+| 2872 | Twerfallen | Menzingen | 1994 | 2017 |
+| 2873 | Neugrundmoor | Menzingen | 1994 | 2017 |
+| 2877 | Chlausenchappeli | Menzingen, Oberägeri | 1994 |  |
+| 2883 | Zigerhüttli | Oberägeri | 1994 | 2017 |
+| 2887 | Brämenegg | Oberägeri | 1994 | 2017 |
+| 2888 | Hunntal | Oberägeri | 1994 | 2017 |
+| 2889 | Giregg | Oberägeri | 1994 | 2017 |
+| 2892 | Chrottenboden | Oberägeri | 1994 | 2017 |
+| 2893 | Wissenbach | Oberägeri | 1994 | 2017 |
+| 2903 | Breitried | Oberägeri | 1994 | 2017 |
+|  | Kanton Freiburg |  |  |  |
+| 645 | Grèves du lac | Delley-Portalban[^58] | 1994 | 2001/07 |
+| 647 | Grèves du lac | Delley-Portalban, Gletterens[^59] | 1994 | 2001 |
+| 648 | Grèves du lac | Estavayer | 1994 |  |
+| 649 | Grèves du lac | Estavayer[^60] | 1994 |  |
+| 650 | Grèves du lac | Cheyres-Châbles, Estavayer | 1994 |  |
+| 652 | La Grève | Estavayer | 1994 | 2001 |
+| 657 | Grèves du lac de Morat | Galmiz, Muntelier | 1994 |  |
+| 1094 | Les Gurles | Sâles | 1994 | 2017 |
+| 1102 | L’Ochère | Siviriez | 1994 | 1996 |
+| 1104 | La Mosse d’en Bas | La Verrerie | 1994 | 1996/17 |
+| 1105 | Les Tourbières | Le Flon, Saint-Martin | 1994 | 2017 |
+| 1112 | Grèves du lac | Cheyres-Châbles[^61] | 1994 | 1996 |
+| 1114 | Lac de Seedorf | Avry, Noréaz | 1994 | 2017 |
+| 1118 | Düdingermoos | Düdingen | 1994 | 2017 |
+| 1120 | Waldeggmoos | Düdingen | 2007 | 2017 |
+| 1122 | Fragnière-Moos | Düdingen, Schmitten | 1994 | 2017 |
+| 1161 | Rohrmoos | Plaffeien | 1994 | 1996 |
+| 1164 | La Spielmannda/Untertierliberg | Plaffeien, Plasselb, Val-de-Charmey | 1994 | 2017 |
+| 1203 | Im Roten Herd | Jaun | 1996 | 2017 |
+| 1292 | Grattavache | Val-de-Charmey | 1994 | 2017 |
+| 1393 | La Tourbière d’Echarlens | Echarlens | 1994 | 2017 |
+| 1399 | Lac de Lussy | Châtel-Saint-Denis | 1994 | 2017 |
+| 1400 | Les Mosses de la Rogivue | Saint-Martin[^62] | 1996 | 2017 |
+| 1402 | Les Alpettes | Semsales | 1994 |  |
+| 1422 | La Léchire | Bas-Intyamon | 1994 |  |
+| 1423 | Gros Mont | Val-de-Charmey | 1994 | 2017 |
+| 1425 | Fessu Derrière | Val-de-Charmey[^63] | 1994 | 2017 |
+| 1433 | Le Penny | Bulle, Gruyères | 1994 | 2017 |
+| 1481 | Torry d’Arau | Val-de-Charmey | 1994 | 2017 |
+| 1503 | Moore am Schwyberg | Plaffeien | 1996 | 2017 |
+| 2486 | Wilermoos/Fräschelsweiher | Fräschels[^64] | 1994 | 1996 |
+| 3701 | Chablais-Nord | Galmiz | 1994 | 2017 |
+| 3710 | Petit Niremont | Châtel-Saint-Denis | 2007 |  |
+| 3711 | Niremont, arête nord | Semsales | 1996 |  |
+| 3712 | Gros Niremont | Semsales | 1996 |  |
+|  | Kanton Solothurn |  |  |  |
+| 3683 | Altwasser | Grenchen | 2017 |  |
+|  | Kanton Basel-Stadt |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Basel-Landschaft |  |  |  |
+|  | *Keine Objekte* |  |  |  |
+|  | Kanton Schaffhausen |  |  |  |
+| 396 | Weierwisen/Moos | Schaffhausen, Thayngen | 1994 |  |
+| 397 | Alteweier | Thayngen | 1994 |  |
+| 408 | Ramser Moos | Ramsen | 1994 |  |
+|  | Kanton Appenzell Ausserrhoden |  |  |  |
+| 108 | Höch Hirschberg | Gais[^65] | 1994 | 1996 |
+| 111 | Gross Moos/Rietlerwald | Gais | 1994 |  |
+| 112 | Langmoos/Foren | Gais | 1994 | 1996 |
+| 115 | Hofguetmoor | Gais | 1996 |  |
+| 145 | Östl. Haumösli | Urnäsch | 1994 |  |
+| 531 | Potersalp | Hundwil[^66] | 1994 | 1996 |
+| 880 | Egg | Urnäsch | 1994 |  |
+| 885 | Moor nordwestlich Gisleren/Schönauwald | Urnäsch | 1996 |  |
+| 888 | Breitmoos | Urnäsch | 1994 |  |
+| 889 | Untere Fischeren | Urnäsch | 1994 |  |
+| 891 | Burket Wald | Urnäsch | 1994 |  |
+| 892 | Forenmösli/Burketwald/Paradisli | Urnäsch | 1994 |  |
+| 894 | Moore zwischen Alp Stöck und Gschwend | Urnäsch | 1996 |  |
+| 899 | Stillert | Urnäsch | 1994 |  |
+| 913 | Moore im Trämelloch | Hundwil, Urnäsch[^67] | 1994 | 1996 |
+| 914 | Cholwald Schwägalp | Hundwil, Urnäsch | 1994 | 1996 |
+|  | Kanton Appenzell Innerrhoden |  |  |  |
+| 108 | Höch Hirschberg | Appenzell, Rüte[^68] | 1996 | 2017 |
+| 120 | Gontenmoos | Gonten | 1996 | 2017 |
+| 121 | Gontenmoos | Gonten | 1996 | 2017 |
+| 122 | Gontenmoos | Gonten | 1996 | 2017 |
+| 123 | Gontenmoos | Gonten | 1996 | 2017 |
+| 124 | Hüttenberg | Gonten | 1996 | 2017 |
+| 125 | Hütten | Gonten | 1996 | 2017 |
+| 126 | Mäder/Bergrain | Appenzell, Rüte | 2017 |  |
+| 131 | Züstli | Rüte | 2017 |  |
+| 522 | Vordere Wartegg | Schwende | 1996 | 2017 |
+| 523 | Löchli | Gonten | 1996 | 2017 |
+| 524 | Gschwend | Gonten | 1996 | 2017 |
+| 526 | Rossweid | Schwende | 1996 | 2017 |
+| 528 | Mäder | Rüte | 2017 |  |
+| 530 | Forstegg | Rüte | 2017 |  |
+| 531 | Potersalp | Schwende[^69] | 1996 | 2017 |
+| 532 | Potersalp | Schwende | 1996 | 2017 |
+| 6029 | Mittlerer Rossberg | Rüte | 2017 |  |
+|  | Kanton St. Gallen |  |  |  |
+| 94 | Busskircher Riet | Rapperswil-Jona | 1996 |  |
+| 158 | Mattliriet | Eschenbach | 1996 |  |
+| 161 | Eggweid auf dem Ricken | Gommiswald | 1996 |  |
+| 162 | Östlich Hinter Schümberg | Gommiswald | 1994 | 1996 |
+| 163 | Moore auf dem Rickenpass | Gommiswald | 1996 |  |
+| 164 | Bodenwis | Eschenbach | 1994 | 1996 |
+| 166 | Südöstlich Niderlaad | Wattwil | 1994 |  |
+| 167 | Hell | Wattwil | 1996 |  |
+| 168 | Ottenbach | Wattwil | 1996 |  |
+| 169 | Nordöstlich Reisenbach | Wattwil | 1994 | 1996 |
+| 170 | Hüttenbüel | Ebnat-Kappel, Gommiswald, Wattwil | 1996 |  |
+| 171 | Unter Hüttenbüel | Ebnat-Kappel, Wattwil | 1994 |  |
+| 174 | Usser Wald | Rapperswil-Jona | 1994 |  |
+| 175 | Meilacher | Rapperswil-Jona | 1994 |  |
+| 178 | Joner Allmend | Rapperswil-Jona | 1996 |  |
+| 179 | Johannisberg | Rapperswil-Jona | 1994 |  |
+| 180 | Joner Wald | Rapperswil-Jona | 1994 |  |
+| 183 | Erlen | Rapperswil-Jona | 1996 |  |
+| 185 | Wurmsbach | Rapperswil-Jona | 1994 | 1996 |
+| 189 | Chlosterwald | Rapperswil-Jona | 1994 |  |
+| 190 | südlich Rüeggenschlee | Eschenbach, Rapperswil-Jona | 1996 |  |
+| 192 | Grosswisli | Eschenbach | 1994 |  |
+| 193 | Schwellbüel | Eschenbach | 1996 |  |
+| 195 | Schmerikoner Riet | Schmerikon | 1994 | 2017 |
+| 198 | Benkner-, Burger- und Kaltbrunner Riet | Benken, Kaltbrunn, Uznach | 1994 | 1996 |
+| 201 | Chamm | Gommiswald | 1996 |  |
+| 205 | Gärtensberg/Oberholz | Wil[^70] | 1996 |  |
+| 216 | Hudelmoos | Muolen | 1994 |  |
+| 218 | Lenggenwiler Moos | Niederhelfenschwil | 1996 |  |
+| 219 | Zuzwiler Riet | Zuzwil | 1994 |  |
+| 227 | Rüeggetschwiler Moos | Gossau, Oberbüren | 1994 | 1996 |
+| 229 | Andwiler Moos | Andwil | 1994 |  |
+| 237 | Bleiken | Wattwil | 1994 | 1996 |
+| 238 | Girenmoos | Flawil | 1996 |  |
+| 389 | Buriet/Buechsee | Thal | 1994 | 2017 |
+| 393 | Huebermoos | Berg, Wittenbach | 1996 |  |
+| 394 | Schlossweier | Untereggen | 1996 |  |
+| 426 | Turpenriet/Torf-Riet | Kirchberg | 1996 |  |
+| 427 | Nördli Riet | Kirchberg | 1996 |  |
+| 429 | Vordersenis | Kirchberg | 1994 |  |
+| 430 | Riet bei Ganterschwil | Bütschwil-Ganterschwil | 1994 |  |
+| 431 | Hinterbitzi | Mosnang | 1996 |  |
+| 536 | Mösli/Schachen | Sennwald | 1994 | 1996 |
+| 537 | Tüfmoos | Sennwald | 1994 |  |
+| 540 | Galgenmad/Schribersmad | Sennwald | 1994 | 1996 |
+| 545 | Dreihütten/Gamplüt | Wildhaus-Alt St. Johann | 1994 |  |
+| 546 | Oberhag/Müsele/Langriet | Gams, Wildhaus-Alt St. Johann | 1994 |  |
+| 550 | Schwendiseen | Wildhaus-Alt St. Johann | 1994 |  |
+| 551 | Munzenriet | Wildhaus-Alt St. Johann | 1994 |  |
+| 553 | Älpli/Eggenriet | Grabs | 1994 |  |
+| 555 | Hirzenbäder/Sommerweid | Grabs | 1994 | 1996 |
+| 556 | Risiwald | Grabs | 1996 |  |
+| 559 | Loch | Grabs | 1994 | 1996 |
+| 560 | Salegg/Chaltenbach/Rohr | Grabs | 1994 | 1996 |
+| 563 | Grossriet | Walenstadt | 1994 |  |
+| 568 | Malunriet | Walenstadt | 1994 |  |
+| 570 | Sabrens | Wartau | 1994 | 1996 |
+| 572 | Cholau | Wartau | 1994 |  |
+| 579 | Westlich Hobisbüel | Mels | 1994 |  |
+| 580 | Padüra | Flums | 1994 |  |
+| 583 | Fulriet/Mädems | Flums, Mels | 1996 |  |
+| 584 | Chapfensee | Mels | 1994 |  |
+| 585 | Tamons | Mels | 1996 |  |
+| 593 | Vilterser-Alp | Bad Ragaz, Vilters-Wangs | 1994 |  |
+| 597 | Bodmen | Ebnat-Kappel | 1996 |  |
+| 600 | Goldach | Nesslau | 1996 |  |
+| 603 | Teuffenrohr/Stocklerriet | Amden | 1994 |  |
+| 607 | Ijental | Nesslau | 1994 | 1996 |
+| 608 | Au/Hinterlaad | Nesslau | 1996 |  |
+| 611 | Schärsboden-Moor | Amden | 1994 |  |
+| 612 | Schönenboden | Amden | 1994 |  |
+| 613 | Altstofel | Amden | 1994 | 1996 |
+| 617 | Espel | Wildhaus-Alt St. Johann | 1994 |  |
+| 624 | Altschenchopf | Amden, Wildhaus-Alt St. Johann | 1994 | 1996 |
+| 625 | Engenriet | Walenstadt | 1996 |  |
+| 629 | Steinacher | Walenstadt | 1996 | 2017 |
+| 873 | Salomonstempel | Ebnat-Kappel, Hemberg, Wattwil | 1996 |  |
+| 874 | Unter-Schlatt | Hemberg | 1996 |  |
+| 879 | Ober Bad | Hemberg | 1996 |  |
+| 901 | Müslen | Ebnat-Kappel | 1996 |  |
+| 905 | Moore bei Steig und Schartegg | Nesslau | 1994 |  |
+| 906 | Unterloch/Grundlosen | Ebnat-Kappel, Nesslau | 1994 |  |
+| 908 | Ruchweid | Ebnat-Kappel | 1996 |  |
+| 909 | Chellen/Allmeindswald | Ebnat-Kappel, Hemberg | 1996 |  |
+| 910 | Chlosterwald-Moore/Ampferenbödeli | Nesslau | 1994 |  |
+| 913 | Moore im Trämelloch | Nesslau[^71] | 1994 | 1996 |
+| 918 | Tanzboden-Guetental | Ebnat-Kappel | 1996 |  |
+| 922 | Nordöstlich Chüeboden | Ebnat-Kappel | 1996 |  |
+| 926 | Feldmoos | Nesslau | 1996 |  |
+| 930 | Schneit | Nesslau | 1996 |  |
+| 931 | Schattenhalbriet/Zilmüslen | Nesslau | 1994 | 1996 |
+| 933 | Friessen | Nesslau | 1996 |  |
+| 936 | Risipass | Nesslau | 1996 |  |
+| 938 | Hinterschluchen | Nesslau | 1994 |  |
+| 939 | Gruen/Neuhüttli | Nesslau | 1994 |  |
+| 942 | Palfris | Wartau | 1994 |  |
+| 1830 | Vorder Benkner Riet | Benken | 1994 |  |
+| 1833 | Gastermatt | Schänis | 1996 | 2017 |
+| 1901 | Panüöler-Spigen | Flums | 1996 |  |
+| 1903 | Schwarzsee | Quarten | 1994 |  |
+| 1909 | Madils | Flums, Quarten | 1996 |  |
+| 1911 | Prodriet | Flums | 1994 |  |
+| 1913 | Schmalzlad | Flums | 1994 | 1996 |
+| 1926 | Murgsee | Quarten | 1994 |  |
+| 1934 | Gräppelen | Wildhaus-Alt St. Johann | 1996 |  |
+| 1935 | Wisenfurt | Buchs, Sennwald | 1994 |  |
+| 1936 | Moosanger | Diepoldsau | 1994 |  |
+| 1937 | Höchstern | Balgach, Widnau | 1994 | 1996 |
+| 1938 | Spitzmäder | Oberriet | 1994 |  |
+| 1939 | Bannriet Nordost | Altstätten | 1996 |  |
+| 1940 | Bannriet | Altstätten | 1996 |  |
+| 1943 | Altenrhein | Thal | 1994 |  |
+| 2162 | Naserina | Quarten | 1996 |  |
+| 2163 | Tobelwald/Guetental | Quarten | 1994 |  |
+| 2164 | Nüchenstöck | Quarten | 1996 |  |
+|  | Kanton Graubünden |  |  |  |
+| 438 | Sältenüeb | Davos | 1994 | 2020 |
+| 453 | Cani | Seewis im Prättigau | 1994 | 2020 |
+| 456 | Palus | Seewis im Prättigau | 1994 | 2020 |
+| 460 | Vordersäss | Seewis im Prättigau | 2020 |  |
+| 461 | Hintersäss | Seewis im Prättigau | 1994 | 2020 |
+| 462 | Vorder Cavell | Schiers, Seewis im Prättigau | 1994 | 2020 |
+| 463 | Hinter Cavell | Schiers, Seewis im Prättigau | 1994 | 2020 |
+| 467 | Chrüzböden (Alp Ortasee) | Jenins, Maienfeld | 1994 | 2020 |
+| 470 | Obersäss (Alp Ortasee) | Jenins | 1994 | 2020 |
+| 471 | Nördlich Obersäss <br>(Alp Ortasee) | Jenins, Maienfeld | 1994 | 2020 |
+| 472 | Alpnova | Jenins, Maienfeld, <br>Seewis im Prättigau | 1994 | 2020 |
+| 474 | Sadrein | Seewis im Prättigau | 1994 | 2020 |
+| 483 | Solcs | Grüsch | 1994 | 2020 |
+| 485 | Wal | Grüsch | 1994 | 2020 |
+| 486 | Cania | Grüsch | 2020 |  |
+| 668 | La Motta | Poschiavo | 2020 |  |
+| 678 | Schombrina | Scuol | 2020 |  |
+| 679 | Alp Astras | Scuol | 2020 |  |
+| 683 | Tamangur | Scuol | 1994 | 2020 |
+| 684 | Jufplaun | Val Müstair | 1994 | 2020 |
+| 685 | Buffalora | Val Müstair | 1994 | 2020 |
+| 688 | La Stretta | Val Müstair | 2020 |  |
+| 691 | Palü Marscha | Scuol | 1994 | 2020 |
+| 694 | Naluns | Scuol | 1994 | 2020 |
+| 698 | Furmièrs | Scuol | 1994 | 2020 |
+| 700 | Lai Nair | Scuol | 1994 | 2020 |
+| 701 | Palü Lunga | Valsot | 1994 | 2020 |
+| 704 | Salaaser Wisen | Samnaun | 1994 | 2020 |
+| 705 | Val Fenga West | Scuol, Valsot | 1994 | 2020 |
+| 706 | Val Fenga Ost | Scuol | 1994 | 2020 |
+| 710 | Aua Naira | Scuol, Valsot | 2020 |  |
+| 722 | Bargaboden | Arosa | 1994 | 2020 |
+| 723 | Gauderböden | Arosa, Conters im Prättigau | 1994 | 2020 |
+| 728 | Vereina | Klosters-Serneus | 2020 |  |
+| 731 | Teilenmäder/Seebüelen | Arosa, Conters im Prättigau | 1994 | 2020 |
+| 732 | Sapüner Mäder | Arosa | 1994 | 2020 |
+| 734 | Faniner Galtihütte | Arosa, Jenaz | 1994 | 2020 |
+| 735 | Riedböden | Jenaz | 1994 | 2020 |
+| 738 | Triemel/Cunggel | Arosa | 1998 | 2020 |
+| 742 | Ried Faninpass | Arosa | 1994 | 2020 |
+| 743 | Ober Pirigen | Arosa | 2020 |  |
+| 744 | Fideriser Heuberge | Fideris | 1994 | 2020 |
+| 746 | Clun | Fideris | 1996 | 2020 |
+| 751 | Fondei | Arosa | 1994 | 2020 |
+| 760 | Riede südlich Joch | Churwalden | 1994 | 2020 |
+| 761 | Riede westlich Schwarzwald | Churwalden | 1994 | 2020 |
+| 762 | Usserberg | Churwalden | 1994 | 2020 |
+| 765 | Unter Prätschsee | Arosa | 1994 | 2020 |
+| 774 | Schwarzsee bei Arosa | Arosa | 2020 |  |
+| 783 | Heidsee, Pedra Grossa | Vaz/Obervaz | 1994 | 2020 |
+| 789 | Lenzerheide | Vaz/Obervaz | 1994 | 2020 |
+| 790 | Nordufer Heidsee | Vaz/Obervaz | 1994 | 2020 |
+| 797 | Capelgin/Leng Ried | Luzein | 1994 | 2020 |
+| 804 | Uf den Riederen | Conters im Prättigau, Fideris | 1994 | 2020 |
+| 805 | Birchenbüelen | Conters im Prättigau | 1994 | 2020 |
+| 807 | Bi den Hüscheren | Klosters-Serneus | 1994 | 2020 |
+| 816 | Girsch | Tamins | 1994 | 2020 |
+| 822 | Weihermühle | Bonaduz, Rhäzüns | 1996 | 2020 |
+| 829 | Alp dil Plaun | Domleschg | 1994 | 2020 |
+| 949 | Riet (Fadära) | Seewis im Prättigau | 1994 | 2020 |
+| 955 | Stelsersee | Luzein, Schiers | 1994 | 2020 |
+| 956 | Sässji | Luzein, Schiers | 2020 |  |
+| 958 | Fulried am Stelserberg | Schiers | 1994 | 2020 |
+| 961 | Loch | Grüsch | 1994 | 2020 |
+| 962 | Teufried | Furna | 2020 |  |
+| 963 | Rongg | Furna | 1998 | 2020 |
+| 964 | Rongg | Furna, Jenaz | 1998 | 2020 |
+| 965 | Danusa | Furna | 2020 |  |
+| 967 | Güferlitzi | Furna | 1994 | 2020 |
+| 973 | Geiswis/<br>Gaschneida/Plustorna | Luzein | 1994 | 2020 |
+| 974 | Promisaun | Luzein | 1994 | 2020 |
+| 976 | Tanail | Fideris | 1994 | 2020 |
+| 991 | Alp Trida | Samnaun | 1994 | 2020 |
+| 992 | Alp Bella | Samnaun | 1994 | 2020 |
+| 999 | Alp da Schnaus | Ilanz/Glion | 1994 | 2020 |
+| 1000 | Tschessas | Falera | 1994 | 2020 |
+| 1001 | Prau Grass | Ilanz/Glion | 1994 | 2020 |
+| 1004 | Paliu Marscha | Falera | 1994 | 2020 |
+| 1005 | Tegia Sura | Falera | 1994 | 2020 |
+| 1011 | Cavarschons | Falera | 1996 | 2020 |
+| 1014 | Ladiral | Breil/Brigels | 2020 |  |
+| 1023 | Alp da Rueun | Ilanz/Glion | 2020 |  |
+| 1028 | Lag digl Oberst | Falera, Laax | 1994 | 2020 |
+| 1030 | Cuolms da Breil | Breil/Brigels | 1994 | 2020 |
+| 1033 | Alp Dado Sut | Breil/Brigels | 2020 |  |
+| 1036 | Alp Dado Sura | Breil/Brigels | 1994 | 2020 |
+| 1039 | Val Frisal | Breil/Brigels | 1996 | 2020 |
+| 1040 | Affeier/Pifal | Obersaxen Mundaun | 1998 | 2020 |
+| 1043 | Cuolm Sura | Obersaxen Mundaun | 1998 | 2020 |
+| 1046 | Prau Mitgiert | Obersaxen Mundaun | 1994 | 2020 |
+| 1048 | Moore nordwestlich Plitsches | Obersaxen Mundaun | 1994 | 2020 |
+| 1050 | Paliu Marscha | Ilanz/Glion | 1998 | 2020 |
+| 1053 | Bosch | Ilanz/Glion | 1994 | 2020 |
+| 1054 | Ruschneras | Ilanz/Glion, Obersaxen Mundaun | 1998 | 2020 |
+| 1057 | Ligneida | Ilanz/Glion | 1998 | 2020 |
+| 1060 | Cuolm Sura | Ilanz/Glion, Safiental | 1994 | 2020 |
+| 1062 | Alp Nova | Obersaxen Mundaun | 1994 | 2020 |
+| 1064 | Alp Prada | Obersaxen Mundaun | 2020 |  |
+| 1068 | Riederen | Obersaxen Mundaun | 1994 | 2020 |
+| 1069 | Bannwald | Obersaxen Mundaun | 1996 | 2020 |
+| 1070 | Sassli | Obersaxen Mundaun | 2020 |  |
+| 1071 | Wallengaden | Obersaxen Mundaun | 1994 | 2020 |
+| 1073 | Sum Cuolm | Lumnezia, Obersaxen <br>Mundaun | 2020 |  |
+| 1076 | Claveiera | Obersaxen Mundaun | 2020 |  |
+| 1077 | Tschafanna | Obersaxen Mundaun | 1994 | 2020 |
+| 1078 | Stegg | Obersaxen Mundaun | 2020 |  |
+| 1081 | Kartitscha | Obersaxen Mundaun | 1994 | 2020 |
+| 1082 | Gischniga | Obersaxen Mundaun | 2020 |  |
+| 1083 | Wuost | Obersaxen Mundaun | 1994 | 2020 |
+| 1088 | Nordöstlich Lavadinas | Lumnezia | 1996 | 2020 |
+| 1091 | Murtes | Lumnezia | 1994 | 2020 |
+| 1097 | Alp Naul | Obersaxen Mundaun | 2020 |  |
+| 1098 | Alp Nova | Obersaxen Mundaun | 2020 |  |
+| 1100 | Tschantegn | Lumnezia | 2020 |  |
+| 1318 | Rietboden (Tamboalp) | Rheinwald | 1994 | 2020 |
+| 1457 | Isla Sut | Ilanz/Glion | 1996 | 2020 |
+| 1458 | Paliu Musalet | Sagogn, Schluein | 1994 | 2020 |
+| 1626 | Lagh Doss | Mesocco | 1994 | 2020 |
+| 1640 | Bosch de San Remo | Mesocco | 1998 | 2020 |
+| 1643 | Oberalppass | Tujetsch[^72] | 1996 | 1998/20 |
+| 1644 | Tgatlems | Tujetsch | 1994 | 2020 |
+| 1645 | Plaun Pardatsch/<br>Crest Darvun | Tujetsch | 1994 | 2020 |
+| 1648 | Mulinatsch | Tujetsch | 2020 |  |
+| 1651 | Val Val | Tujetsch | 1994 | 2020 |
+| 1653 | Plauncas Cuflegl | Tujetsch | 2020 |  |
+| 1654 | Plidutscha/Trutg Nurschalas | Tujetsch | 1994 | 2020 |
+| 1655 | Prau Mulins | Tujetsch | 2020 |  |
+| 1659 | Liets | Tujetsch | 1994 | 2020 |
+| 1664 | Palius | Medel (Lucmagn) | 1994 | 2020 |
+| 1668 | Stavel da Maighels | Tujetsch | 1994 | 2020 |
+| 1672 | Alp Tuma | Tujetsch | 1994 | 2020 |
+| 1688 | Riedboden | Vals | 1994 | 2020 |
+| 1694 | Tgiern Grond | Trun | 1994 | 2020 |
+| 1695 | Alp Nadels | Trun | 1994 | 2020 |
+| 1696 | Sontga Brida | Trun | 2020 |  |
+| 1697 | Alp Nadéls Daden | Trun | 2020 |  |
+| 1699 | Rossbodensee | Obersaxen Mundaun | 1996 | 2020 |
+| 1701 | Vorderalp | Obersaxen Mundaun | 2020 |  |
+| 1702 | Vorderalp | Obersaxen Mundaun | 2020 |  |
+| 1704 | Stavels Veders | Medel (Lucmagn) | 1994 | 2020 |
+| 1705 | Alp Sura | Medel (Lucmagn) | 2020 |  |
+| 1715 | Crap la Crusch | Lumnezia[^73] | 1994 | 2020 |
+| 1946 | Alp Sura | Ferrera | 1994 | 2020 |
+| 1948 | Plan da Niemet | Ferrera | 2020 |  |
+| 1954 | Gletti/Hubelboda | Avers | 1994 | 2020 |
+| 1955 | Groussa Steina | Avers | 2020 |  |
+| 1956 | Plattner Berga | Avers | 1994 | 2020 |
+| 1958 | Oberplatta | Avers | 2020 |  |
+| 1959 | Alp Platta | Avers | 2020 |  |
+| 1963 | Alp Anarosa I | Casti-Wergenstein | 1994 | 2020 |
+| 1964 | Faschas | Casti-Wergenstein, Mathon | 2020 |  |
+| 1965 | Faschas | Mathon | 2020 |  |
+| 1969 | Alp Stierva, Sigliots | Albula/Alvra | 1994 | 2020 |
+| 1975 | Schatschas | Albula/Alvra, Surses | 1994 | 2020 |
+| 1980 | Alp Anarosa II | Casti-Wergenstein | 1994 | 2020 |
+| 1984 | Som igls Mellens | Surses | 2020 |  |
+| 1994 | Caritsch | Andeer | 2020 |  |
+| 2013 | Farreras/Scargneras | Surses | 1998 | 2020 |
+| 2036 | Hüttatobel | Safiental | 2020 |  |
+| 2040 | Pascuminer See/Bischolsee | Flerden | 2020 |  |
+| 2042 | Salignas/Combras | Cazis, Flerden | 1998 | 2020 |
+| 2045 | Glaspass | Tschappina | 1994 | 2020 |
+| 2059 | Engi | Safiental | 1994 | 2020 |
+| 2072 | Chilchalp | Rheinwald | 1994 | 2020 |
+| 2077 | Lais da Flix | Surses | 2020 |  |
+| 2078 | Tgeps | Surses | 2020 |  |
+| 2082 | Lai Neir | Surses | 1998 | 2020 |
+| 2085 | Alp Flix | Surses | 1994 | 2020 |
+| 2086 | Tga d’Meir | Surses | 1994 | 2020 |
+| 2089 | Son Roc | Surses | 1994 | 2020 |
+| 2090 | Paleis | Surses | 2020 |  |
+| 2094 | Val Savriez | Surses | 1994 | 2020 |
+| 2097 | Muttariel | Surses | 1994 | 2020 |
+| 2100 | Ransung | Surses | 1994 | 2020 |
+| 2101 | Alp Ses | Surses | 1994 | 2020 |
+| 2102 | Val da Natons | Surses | 1994 | 2020 |
+| 2112 | Culmanets | Surses | 2020 |  |
+| 2122 | Barscheinz | Surses | 1994 | 2020 |
+| 2130 | Jufer Alpa | Avers | 1994 | 2020 |
+| 2135 | Alp Tgavretga | Surses | 1994 | 2020 |
+| 2141 | Am Eva dal Sett | Surses | 1994 | 2020 |
+| 2145 | Mot Scalotta | Surses | 1994 | 2020 |
+| 2148 | Cuolmens | Surses | 1996 | 2020 |
+| 2151 | Tgavretga | Surses | 1996 | 2020 |
+| 2156 | Passo del Maloja/<br>Aira da la Palza | Bregaglia | 1994 | 2020 |
+| 2157 | Palü | Bregaglia | 2020 |  |
+| 2214 | Prada da Tuoi | Scuol | 1994 | 2020 |
+| 2215 | Prümarans | Scuol | 1994 | 2020 |
+| 2217 | Clavadeler Berg | Davos | 1994 | 2020 |
+| 2222 | Plansena | Poschiavo | 1998 | 2020 |
+| 2225 | Munt da San Franzesch | Poschiavo | 1994 | 2020 |
+| 2231 | Salèt | Valsot | 2020 |  |
+| 2237 | Plan Nai/Marangun | Valsot | 1994 | 2020 |
+| 2240 | Suot l’Ova | Sils im Engadin/Segl | 2020 |  |
+| 2241 | Güvè/Crasta | Sils im Engadin/Segl | 1994 | 2020 |
+| 2242 | Muotta da Güvè/Chantunatsch | Bregaglia, <br>Sils im Engadin/Segl | 1994 | 2020 |
+| 2243 | Chalcheras | Sils im Engadin/Segl | 1994 | 2020 |
+| 2250 | Val Fedoz | Bregaglia | 1994 | 2020 |
+| 2257 | Val Fex, Alp Suot | Sils im Engadin/Segl | 1994 | 2020 |
+| 2264 | Val Madris, Preda | Bregaglia | 1998 | 2020 |
+| 2269 | Palü Granda | Poschiavo | 1994 | 2020 |
+| 2279 | Pè d’Munt/Pradè | Samedan | 1998 | 2020 |
+| 2284 | Lej da Staz | Celerina/Schlarigna | 1994 | 2020 |
+| 2285 | God da Staz | Celerina/Schlarigna | 1998 | 2020 |
+| 2286 | Choma Suot-Palüd Chapè | Celerina/Schlarigna | 1998 | 2020 |
+| 2288 | Alp Giop | St. Moritz | 2020 |  |
+| 2291 | Palüd Lungia | Silvaplana | 2020 |  |
+| 2360 | Alp Neaza | Andeer | 1994 | 2020 |
+| 2361 | Plan Palé | Zillis-Reischen | 1994 | 2020 |
+| 2364 | Alp Tobel | Andeer, Ferrera | 1994 | 2020 |
+| 2365 | Lambegn | Andeer, Ferrera | 1994 | 2020 |
+| 3694 | Alp de Mem | San Vittore | 2020 |  |
+| 3698 | Plaun Segnas Sut | Flims | 1996 | 2020 |
+| 6205 | Zember da Palüd Marscha | Samedan | 2020 |  |
+| 6206 | Alp Buffalora | Val Müstair | 2020 |  |
+| 6207 | Gadenstatt | Churwalden | 2020 |  |
+| 6208 | Surent Pascul | Bever | 2020 |  |
+| 6209 | Val da Pila | Bregaglia | 2020 |  |
+| 6210 | Cad’Maté | Bregaglia | 2020 |  |
+| 6211 | Duranna | Conters im Prättigau | 2020 |  |
+| 6212 | Berghaus | Klosters-Serneus | 2020 |  |
+| 6213 | Midada Sut | Ilanz/Glion | 2020 |  |
+| 6215 | Pardé Pign | Tujetsch | 2020 |  |
+| 6216 | Bultger | Mathon | 2020 |  |
+| 6217 | Gadenstatt | Seewis im Prättigau | 2020 |  |
+|  | Kanton Aargau |  |  |  |
+| 5 | Rüssmatte Jonen | Jonen | 1994 | 2017 |
+| 304 | Birriweiher-Vordererlen | Aristau, Merenschwand | 2017 |  |
+| 306 | Siebeneichen | Merenschwand | 1994 | 2017 |
+| 307 | Schorengrindel | Merenschwand | 1994 | 2017 |
+| 309 | Seematte/Hellsee | Aristau | 1994 | 2017 |
+| 311 | Burenholz | Aristau, Merenschwand | 1994 | 2017 |
+| 313 | Bunau | Merenschwand | 1994 | 2017 |
+| 314 | Rottenschwilermoos | Rottenschwil | 1994 | 2017 |
+| 315 | Stille Reuss | Rottenschwil | 1994 | 2017 |
+| 316 | Giriz Rottenschwil | Rottenschwil | 1994 | 2017 |
+| 320 | Ober- und Untersee | Aristau, Rottenschwil | 1994 | 2017 |
+| 322 | Aristauer Schachen | Aristau | 1994 | 2017 |
+| 323 | Schnäggematte | Rottenschwil, Unterlunkhofen | 1994 | 2017 |
+| 2370 | Verlandung im Klingnauer Stausee | Böttstein | 1994 |  |
+| 2371 | Gippinger Grien | Leuggern | 1994 |  |
+| 2763 | Fronwald | Arni | 1994 | 2017 |
+| 2767 | Tote Reuss | Fischbach-Göslikon | 1994 | 2017 |
+| 2768 | Rütermoos | Niederwil | 1994 |  |
+| 2769 | Fischbacher Moos | Bremgarten, Fischbach-Göslikon | 1994 | 2017 |
+| 2774 | Egelsee/Seematten | Bergdietikon, Spreitenbach | 1994 | 2017 |
+| 2777 | Hagnauer Schachen | Merenschwand | 1994 |  |
+| 2778 | Schoren Schachen | Mühlau | 1994 | 2017 |
+| 2783 | Neuland | Merenschwand | 1994 | 2017 |
+| 2786 | Friedgraben/Hangried Oberlunkhofen | Oberlunkhofen, Rottenschwil, Unterlunkhofen | 1994 | 2017 |
+| 2787 | Boniswiler-Seenger Ried | Boniswil, Seengen | 1994 |  |
+| 6204 | Schachen | Oberrüti | 2017 |  |
+|  | Kanton Thurgau |  |  |  |
+| 96 | Bommer Weier | Kemmental | 1994 | 2017 |
+| 97 | Neuweier | Kreuzlingen | 1996 | 2017 |
+| 100 | Weinmoos | Sulgen | 1994 | 2017 |
+| 205 | Gärtensberg/Oberholz | Wuppenau[^74] | 1996 |  |
+| 210 | Hagelriet | Aadorf | 1998 | 2017 |
+| 211 | Bichelsee | Bichelsee-Balterswil[^75] | 1994 | 2017 |
+| 212 | Awiler Riet | Fischingen | 1994 |  |
+| 213 | Mooswangen | Fischingen, Sirnach | 1994 |  |
+| 214 | Ägelsee | Sirnach, Wilen | 1994 |  |
+| 215 | Mettlen Moos | Bussnang, Schönholzerswilen | 1994 | 2017 |
+| 217 | Hudelmoos | Amriswil, Zihlschlacht-Sitterdorf | 1994 | 2017 |
+| 222 | Wilener Moos/Hauptwiler Weiher | Hauptwil-Gottshaus | 1994 | 2017 |
+| 400 | Schaarenwis | Schlatt | 1994 | 2017 |
+| 402 | Espi/Hölzli | Schlatt | 1994 | 2017 |
+| 406 | Etzwiler Riet | Wagenhausen | 1996 | 2017 |
+| 421 | Friltschener Riet/Märwiler Riet | Affeltrangen, Bussnang | 1994 | 2017 |
+| 985 | Eschenzer Horn | Eschenz | 1996 | 2017 |
+| 988 | Espen Riet bei Ziegelhof | Tägerwilen | 1996 | 2017 |
+| 989 | Espen Riet/Ermatinger Riet | Ermatingen, Gottlieben, Tägerwilen | 1996 | 2017 |
+| 1521 | Barchetsee | Neunforn[^76] | 1994 | 1996 |
+| 2259 | Luxburger Bucht | Egnach, Salmsach | 1994 | 2017 |
+| 6010 | Hüttwiilersee | Hüttwilen | 2017 |  |
+|  | Kanton Tessin |  |  |  |
+| 335 | Alpe Gana | Blenio | 1994 | 2017 |
+| 336 | Campo Solario | Blenio | 1994 | 2017 |
+| 340 | Pian Segno II | Blenio | 2007 | 2017 |
+| 342 | Frodalera | Blenio | 1994 | 2017 |
+| 345 | Val Scura (Alpe di Chièra) | Faido | 1994 | 2017 |
+| 351 | Bolle di Cassina di Lago | Quinto | 1994 | 2017 |
+| 356 | Bolle di Piana Selva | Dalpe | 1994 |  |
+| 357 | Vél (Gribbio) | Faido | 1994 | 1996/17 |
+| 1258 | Alpe Zaria | Lavizzara | 1994 | 2017 |
+| 1715 | Crap la Crusch | Blenio[^77] | 1994 | 2017 |
+| 2299 | Bograsso/Bolette | Gordola, Locarno, Tenero-Contra | 1994 | 2017 |
+| 2301 | Malcantone | Gudo | 1994 | 2017 |
+| 2302 | Lanca Sant’Antonio | Sementina | 1994 | 2017 |
+| 2303 | Isoletta | Cugnasco-Gerra, Locarno | 1994 | 2017 |
+| 2304 | Lanche al Pizzante | Locarno | 1994 | 2017 |
+| 2305 | Vigna Lunga-Trebbione | Gudo | 1994 | 2017 |
+| 2306 | Canale Demanio | Gudo, Sant’Antonino | 1994 | 2017 |
+| 2310 | Ciossa Antognini | Cugnasco-Gerra, Locarno | 1994 | 2017 |
+| 2312 | Stagno Cugnoli Curti | Gambarogno, Locarno | 1994 | 2017 |
+| 2314 | Piattone-Lischedo | Gambarogno, Locarno | 1994 | 2017 |
+| 2324 | Pian Casoro | Lugano | 1994 | 2017 |
+| 2329 | Pian Segna | Centovalli | 1994 |  |
+| 2330 | Barbescio | Losone | 1994 |  |
+| 2331 | Stagno Piano di Arbigo 2 | Losone | 1994 | 2017 |
+| 2333 | Delta della Maggia | Ascona, Locarno | 1994 | 2017 |
+| 2430 | Bolle di Paltano | Bedretto | 1994 | 2017 |
+| 2469 | Alpe di Sceng | Biasca | 1994 |  |
+| 2470 | Larasèd | Biasca | 1994 | 2017 |
+| 2499 | Pre Murin | Mendrisio | 1994 | 2017 |
+| 2500 | Lischetto Fossèe Seseglio | Chiasso | 1994 | 2017 |
+| 2501 | Pra Coltello | Novazzano | 1994 | 2017 |
+| 2502 | Colombera | Mendrisio, Stabio | 1994 | 2017 |
+| 2503 | Molino | Mendrisio | 1994 | 2017 |
+| 2507 | Monti di Medeglia Est | Monteceneri | 1994 | 2017 |
+| 2508 | Monti di Medeglia Ovest | Monteceneri | 1994 | 2017 |
+| 2509 | Gola di Lago | Capriasca, Monteceneri | 1994 | 1996 |
+| 2512 | Bolle di S. Martino | Vezia | 1994 | 2017 |
+| 2518 | Lanche di Iragna Nord | Iragna | 1994 | 2017 |
+| 2519 | Lanche di Iragna Sud | Iragna | 1994 | 2017 |
+| 2521 | Alpe Corte Nuovo | Lavertezzo | 1994 | 2017 |
+| 2527 | Pian Segno | Blenio | 1994 | 1996/17 |
+| 2528 | Cassinal | Blenio | 1994 | 2017 |
+| 2534 | Vall’Ambròsa Est | Blenio | 1994 | 1996/17 |
+| 2535 | Vall’Ambròsa Ovest | Blenio | 1994 | 2017 |
+| 2537 | Campra di là | Blenio | 1994 |  |
+| 2543 | Alpe di Vignone | Faido | 1994 | 2017 |
+| 2549 | Addi | Acquarossa | 1994 | 2017 |
+| 2551 | Carà-Foppa | Acquarossa | 1994 | 2017 |
+| 2553 | Cò | Faido | 1994 |  |
+| 2555 | Alpe di Quarnéi | Serravalle | 2007 | 2017 |
+| 2654 | Passo dell’Uomo | Quinto | 1994 | 2017 |
+| 2659 | Cadagno di dentro | Quinto | 1994 | 2017 |
+| 2663 | Cadagno di fuori | Quinto | 1994 | 2017 |
+| 2666 | Pinett (Ritom) | Quinto | 1994 | 2017 |
+| 3704 | Verengo | Faido | 1994 | 2017 |
+| 3727 | Piano di Arbigo 5 | Losone | 1994 | 2017 |
+|  | Kanton Waadt |  |  |  |
+| 500 | Pontet | Le Chenit, Le Lieu | 1994 | 1996/17 |
+| 501 | Lac Ter | Le Lieu | 1994 | 2017 |
+| 502 | La Sagne du Séchey | Le Lieu | 1994 | 2017 |
+| 503 | La Thomassette | Le Chenit | 1994 | 2017 |
+| 504 | Tourbière de Derrière la Côte, sud-ouest | Le Chenit | 1994 | 2017 |
+| 505 | Tourbière de Derrière la Côte, sud-est | Le Chenit | 1994 | 1996/17 |
+| 506 | Chez le Poisson | L’Abbaye, Le Chenit | 1994 | 1996/17 |
+| 507 | Le Brassus | Le Chenit | 1994 | 1996/17 |
+| 508 | La Burtignière | Le Chenit | 1994 | 1996/17 |
+| 633 | Le Paudex | Ballens, Yens | 1994 |  |
+| 645 | Grèves du lac | Cudrefin, Vully-les-Lacs[^78] | 1994 | 2001 |
+| 647 | Grèves du lac | Chevroux[^79] | 1998 | 2001 |
+| 649 | Grèves du lac | Chevroux[^80] | 1994 |  |
+| 655 | Les Grèves | Cudrefin | 1998 |  |
+| 1101 | Pré Bernard | Chavornay | 1994 | 2017 |
+| 1110 | Grèves du lac | Cheseaux-Noréaz, Yverdon-les-Bains | 1994 |  |
+| 1111 | Grèves du lac | Yvonand | 1994 |  |
+| 1112 | Grèves du lac | Yvonand[^81] | 1994 | 1996 |
+| 1123 | Marais de la Trélasse | Gingins, Saint-Cergue | 2017 |  |
+| 1291 | Champ-Buet | Bettens, Bournens | 1994 |  |
+| 1330 | Les Preises | Ormont-Dessous | 1994 | 2017 |
+| 1345 | Les Nicolets | Ormont-Dessus | 1994 |  |
+| 1348 | Marais d’Ensex | Ollon | 1994 | 1996/17 |
+| 1356 | Les Verneys | Gryon | 1998 | 2017 |
+| 1378 | La Muraz | Noville | 1994 | 1996/17 |
+| 1379 | Les Saviez | Noville | 1994 | 1996/ 04/17 |
+| 1380 | L’Aulagniez | Noville | 1994 | 1996/17 |
+| 1381 | Clos Montet | Noville | 1998 | 2017 |
+| 1382 | Gros Brasset | Noville | 1994 | 1996/17 |
+| 1400 | Les Mosses de la Rogivue | Maracon[^82] | 1994 | 1996/17 |
+| 1421 | Les Tenasses | Blonay, Saint-Légier-La Chiésaz | 1994 | 2017 |
+| 1424 | Les Chapelles | Rougemont | 1994 | 2017 |
+| 1425 | Fessu Derrière | Rougemont[^83] | 1994 | 2017 |
+| 1429 | Les Roseys | Rougemont | 1994 | 2017 |
+| 1442 | La Manche | Rougemont | 1994 | 2017 |
+| 1444 | Ciernes Picat | Château-d’Oex, Rougemont | 1994 | 2017 |
+| 1445 | Les Cases | Rougemont | 1994 | 2017 |
+| 1446 | Vers Champ | Rougemont | 1994 | 2017 |
+| 1463 | Marais de la Tropaz | Chéserex | 2017 |  |
+| 1465 | Le Bucley | La Rippe | 1994 | 2007/17 |
+| 1467 | Grand Bataillard | Chavannes-de-Bogis | 1994 |  |
+| 1483 | Les Cruilles | Le Lieu | 1994 | 2017 |
+| 1484 | Lac Brenet | L’Abbaye, Le Lieu | 1994 | 2017 |
+| 1486 | Sèche de Gimel | Le Chenit | 1994 | 1996 |
+| 1489 | Creux du Croue | Arzier-Le Muids | 1994 | 2017 |
+| 1495 | Cua Boussan | Burtigny | 1994 | 2017 |
+| 1496 | Marais de Bercher | Burtigny | 1994 | 1996/17 |
+| 1562 | Col des Mosses | Château-d’Oex, Ormont-Dessous | 1998 | 2001/17 |
+| 1563 | Tourbière à l’ouest de la Lécherette | Château-d’Oex | 1994 | 1998/17 |
+| 1566 | Communs des Mosses, est de la route | Château-d’Oex, Ormont-Dessous | 1998 | 2017 |
+| 1567 | La Mossette | Château-d’Oex | 1998 | 2017 |
+| 1569 | Corne du Soere | Château-d’Oex, Ormont-Dessous | 1994 | 2017 |
+| 1570 | Grandes Charbonnières | Ormont-Dessous | 1994 | 2017 |
+| 1571 | Anteinettes d’en Haut | Château-d’Oex | 1994 | 2017 |
+| 1573 | Sonna | Ormont-Dessous | 1998 | 2017 |
+| 1574 | Fonds de l’Hongrin | Ormont-Dessous | 1994 | 1998/17 |
+| 1576 | Tourbière de Pra Cornet | Château-d’Oex | 1994 | 1998/17 |
+| 1582 | Pâquier Mottier | Château-d’Oex | 1994 | 2017 |
+| 1585 | Planzalard | Ormont-Dessous | 1994 | 2017 |
+| 1587 | Les Rouvenes | Leysin, Ormont-Dessous | 1994 | 2017 |
+| 1593 | Retaud | Ormont-Dessus | 1994 | 2017 |
+| 1606 | Monts Chevreuils | Château-d’Oex | 1994 | 1998/17 |
+| 1608 | Tourbière sous les Plans-Les Tésailles | Château-d’Oex | 1994 | 1998/17 |
+| 1618 | Les Moilles | Ormont-Dessus | 1994 | 2017 |
+| 2031 | Vers le Marais | Bex | 1994 | 2017 |
+| 3690 | Mouille de la Vraconnaz | Sainte-Croix | 1994 | 2017 |
+| 3691 | Mouille des Creux | Sainte-Croix | 1994 | 2017 |
+|  | Kanton Wallis |  |  |  |
+| 1363 | Poutafontana | Grône, Sierre | 1994 |  |
+| 1364 | Marais d’Ardon et de Chamoson | Ardon, Chamoson | 1994 | 2017 |
+| 1453 | Ar du Tsan | Grône, Mont-Noble | 1998 |  |
+| 1454 | La Rèche | Mont-Noble | 2017 |  |
+| 1456 | Lac de Lona | Anniviers | 2017 |  |
+| 1783 | Triest | Obergoms | 1994 |  |
+| 1786 | Zwisched Bäch | Obergoms | 1998 |  |
+| 1787 | Blasestafel | Obergoms | 1994 |  |
+| 1796 | Oxefeld | Binn | 1994 |  |
+| 1801 | Ninda | Savièse | 1994 |  |
+| 1807 | Mutt | Raron | 1994 |  |
+| 1808 | Boniger See | Törbel | 1996 |  |
+| 1809 | Bieltini | Törbel | 1994 |  |
+| 1811 | Mont Durand | Bagnes | 2017 |  |
+| 1812 | Lac de Tsofeiret | Bagnes | 2017 |  |
+| 1813 | Lac de Champex | Orsières | 1998 |  |
+| 1815 | Vouasson | Evolène | 1998 |  |
+| 1820 | Villette | Bagnes | 1994 |  |
+| 1821 | Chevillard | Bagnes | 1998 |  |
+| 2020 | Les Rigoles | Vionnaz | 1994 |  |
+| 2022 | Lac de Morgins | Troistorrents | 1994 |  |
+| 2025 | Les Moilles | Troistorrents | 1998 |  |
+| 2027 | Champoussin | Val-d’Illiez | 1998 |  |
+| 2030 | Bochasse | Troistorrents, Val-d’Illiez | 1998 | 2017 |
+| 3702 | Bärfel | Obergoms | 1998 |  |
+| 3703 | Les Esserts | Bagnes | 1998 |  |
+| 3734 | L’Echereuse | Champéry | 1998 |  |
+| 6062 | Bodmen | Zermatt | 2017 |  |
+| 6064 | Grüensee | Zermatt | 2017 |  |
+| 6065 | Les Cloujons | Savièse | 2017 |  |
+|  | Kanton Neuenburg |  |  |  |
+| 231 | Les Saignolis I | Le Locle | 2007 |  |
+| 232 | Les Saignolis II | Le Locle | 2007 |  |
+| 233 | Les Goudebas | Les Brenets | 1994 | 2007 |
+| 235 | Les Eplatures-Temple | La Chaux-de-Fonds | 1994 | 2017 |
+| 511 | Vers le Maix Rochat | La Brévine | 1994 | 2017 |
+| 1471 | La Sagnette/Les Tourbières | Les Verrières | 1994 | 2017 |
+| 1828 | Le Bied des Ponts-de-Martel | Brot-Plamboz, Les Ponts-de-Martel | 1996 | 2017 |
+| 2294 | Le Fanel | La Tène[^84] | 1994 | 1996/ 07/17 |
+|  | Kanton Genf |  |  |  |
+| 631 | Marais des Crêts, Marais des Fontaines | Meyrin | 2017 |  |
+| 1468 | Bois d’Avault | Bellevue | 2017 |  |
+| 1470 | Prés de Villette | Gy | 1994 | 2017 |
+| 6008 | Pré Béroux | Versoix | 2017 |  |
+| 6009 | Les Creuses | Choulex, Meinier | 2017 |  |
+|  | Kanton Jura |  |  |  |
+| 488 | Tourbières de Chanteraine | Le Noirmont | 1994 | 2017 |
+| 492 | Les Coeudres | Damphreux | 2007 |  |
+| 493 | Champs de Manche | Bonfol | 2017 |  |
+| 494 | Neuf Etang | Bonfol | 1994 | 2017 |
+| 1298 | La Tourbière des Enfers | Le Bémont, Les Enfers | 1994 | 2017 |
+| 1299 | Forêt du Péché | Le Bémont | 2017 |  |
+| 1300 | Plain de Saigne | Montfaucon | 1994 | 2017 |
+| 1302 | Les Embreux | Lajoux, Les Genevez | 1994 | 2017 |
+| 1303 | Dos le Cras | Lajoux | 1994 | 2017 |
+| 1306 | Saignes des Fondrais | Saignelégier | 1994 | 2017 |
+| 1307 | Les Royes | Le Bémont, Saignelégier | 1994 | 2017 |
+| 1308 | Les Rouges Terres | Le Bémont | 2017 |  |
+| 1309 | Gros Bois Derrière | Le Bémont, Saignelégier | 1994 | 2017 |
+| 1310 | Le Droit | Le Bémont, Montfaucon | 1994 | 2017 |
+| 3821 | Le Colliard | Courroux | 2017 |  |
+| 3901 | En Pratchie | Damphreux | 2007 |  |
+| 6003 | Creux de l’Epral | Le Noirmont | 2017 |  |
+| 6004 | La Tourbière de La Chaux-des-Breuleux | La Chaux-des-Breuleux | 2017 |  |
+| 6005 | La Tourbière au sud des Veaux | Les Genevez | 2017 |  |
+| 6006 | Tourbière à l’ouest de Prédame | Les Genevez | 2017 |  |
+| 6007 | La Couaye | Lajoux | 2017 |  |
+
+Anhang 2
+
+Anhang 3
+
+[^1]: SR 451
+[^2]: Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5325).
+[^3]: SR 101
+[^4]: Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5325).
+[^5]: SR 170.512
+[^6]: www.bafu.admin.ch > Themen > Biodiversität > Fachinformationen > Massnahmen > Ökologische Infrastruktur > Biotope von nationaler Bedeutung > Moore
+[^7]: Fassung gemäss Anhang 6 Ziff. 2 der Chemikalienverordnung vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1903).
+[^8]: SR 813.11
+[^9]: SR 813.12
+[^10]: SR 700
+[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^12]: Ausdruck gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5325).
+[^13]: SR 451.1
+[^14]: Fassung gemäss Art. 18 Ziff. 1 der Trockenwiesenverordnung vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 283).
+[^15]: SR 910.13
+[^16]: Eingefügt durch Art. 18 Ziff. 1 der Trockenwiesenverordnung vom 13. Jan. 2010 (AS 2010 283). Fassung gemäss Anhang 9 Ziff. 4 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
+[^17]: Aufgehoben durch Ziff. I der V vom 25. Febr. 2004, mit Wirkung seit 1. Mai 2004 (AS 2004 1799).
+[^18]: In Kraft seit 1. Febr. 1996.
+[^19]: BBl 1991 III 1121
+[^20]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016
+[^21]: Das Objekt liegt in den Gemeinden Turbenthal ZH/Bichelsee-Balterswil TG.
+[^22]: Das Objekt liegt in den Gemeinden Hütten, Richterswil ZH/Wollerau SZ.
+[^23]: Das Objekt liegt in den Gemeinden Waltalingen ZH/Neunforn TG.
+[^24]: Das Objekt liegt in den Gemeinden Richterswil ZH/Wollerau SZ.
+[^25]: Das Objekt liegt in den Gemeinden Maschwanden ZH/Cham, Hünenberg ZG.
+[^26]: Das Objekt liegt in den Gemeinden Gampelen, Ins BE/La Tène NE.
+[^27]: Das Objekt liegt in den Gemeinden Kallnach BE/Fräschels FR.
+[^28]: Das Objekt liegt in den Gemeinden Habkern, Oberried am Brienzersee BE/Flühli LU.
+[^29]: Das Objekt liegt in den Gemeinden Schangnau BE/Escholzmatt-Marbach LU.
+[^30]: Das Objekt liegt in den Gemeinden Kriens, Schwarzenberg LU/Hergiswil NW.
+[^31]: Das Objekt liegt in den Gemeinden Entlebuch LU/Alpnach OW.
+[^32]: Das Objekt liegt in den Gemeinden Udligenswil LU/Küssnacht SZ.
+[^33]: Das Objekt liegt in den Gemeinden Entlebuch LU/Sarnen OW.
+[^34]: Das Objekt liegt in den Gemeinden Entlebuch LU/Sarnen OW.
+[^35]: Das Objekt liegt in den Gemeinden Flühli LU/Giswil OW.
+[^36]: Das Objekt liegt in den Gemeinden Flühli LU/Giswil OW.
+[^37]: Das Objekt liegt in den Gemeinden Flühli LU/Habkern, Oberried am Brienzersee BE.
+[^38]: Das Objekt liegt in den Gemeinden Entlebuch LU/Alpnach OW.
+[^39]: Das Objekt liegt in den Gemeinden Escholzmatt-Marbach LU/Schangnau BE.
+[^40]: Das Objekt liegt in den Gemeinden Andermatt UR/Tujetsch GR.
+[^41]: Das Objekt liegt in den Gemeinden Wollerau SZ/Hütten, Richterswil ZH.
+[^42]: Das Objekt liegt in den Gemeinden Reichenburg, Schübelbach SZ/Glarus Nord GL.
+[^43]: Das Objekt liegt in den Gemeinden Innerthal SZ/Glarus Nord GL.
+[^44]: Das Objekt liegt in den Gemeinden Rothenthurm SZ/Oberägeri ZG.
+[^45]: Das Objekt liegt in den Gemeinden Wollerau SZ/Richterswil ZH.
+[^46]: Das Objekt liegt in den Gemeinden Küssnacht SZ/Udligenswil LU.
+[^47]: Das Objekt liegt in den Gemeinden Alpnach OW/Entlebuch LU.
+[^48]: Das Objekt liegt in den Gemeinden Sarnen OW/Entlebuch LU.
+[^49]: Das Objekt liegt in den Gemeinden Sarnen OW/Entlebuch LU.
+[^50]: Das Objekt liegt in den Gemeinden Giswil OW/Flühli LU.
+[^51]: Das Objekt liegt in den Gemeinden Giswil OW/Flühli LU.
+[^52]: Das Objekt liegt in den Gemeinden Alpnach OW/Entlebuch LU.
+[^53]: Das Objekt liegt in den Gemeinden Hergiswil NW/Kriens, Schwarzenberg LU.
+[^54]: Das Objekt liegt in den Gemeinden Glarus Nord GL/Reichenburg, Schübelbach SZ.
+[^55]: Das Objekt liegt in den Gemeinden Glarus Nord GL/Innerthal SZ.
+[^56]: Das Objekt liegt in den Gemeinden Oberägeri ZG/Rothenthurm SZ.
+[^57]: Das Objekt liegt in den Gemeinden Cham, Hünenberg ZG/Maschwanden ZH.
+[^58]: Das Objekt liegt in den Gemeinden Delley-Portalban FR/Cudrefin, Vully-les-Lacs VD.
+[^59]: Das Objekt liegt in den Gemeinden Delley-Portalban, Gletterens FR/Chevroux VD.
+[^60]: Das Objekt liegt in den Gemeinden Estavayer FR/Chevroux VD.
+[^61]: Das Objekt liegt in den Gemeinden Cheyres-Châbles FR/Yvonand VD.
+[^62]: Das Objekt liegt in den Gemeinden Saint-Martin FR/Maracon VD.
+[^63]: Das Objekt liegt in den Gemeinden Val-de-Charmey FR/Rougemont VD.
+[^64]: Das Objekt liegt in den Gemeinden Fräschels FR/Kallnach BE.
+[^65]: Das Objekt liegt in den Gemeinden Gais AR/Appenzell, Rüte AI.
+[^66]: Das Objekt liegt in den Gemeinden Hundwil AR/Schwende AI.
+[^67]: Das Objekt liegt in den Gemeinden Hundwil, Urnäsch AR/Nesslau SG.
+[^68]: Das Objekt liegt in den Gemeinden Appenzell, Rüte AI/Gais AR.
+[^69]: Das Objekt liegt in den Gemeinden Schwende AI/Hundwil AR.
+[^70]: Das Objekt liegt in den Gemeinden Wil SG/Wuppenau TG.
+[^71]: Das Objekt liegt in den Gemeinden Nesslau SG/Hundwil, Urnäsch AR.
+[^72]: Das Objekt liegt in den Gemeinden Tujetsch GR und Andermatt UR.
+[^73]: Das Objekt liegt in den Gemeinden Lumnezia GR und Blenio TI.
+[^74]: Das Objekt liegt in den Gemeinden Wuppenau TG/Wil SG.
+[^75]: Das Objekt liegt in den Gemeinden Bichelsee-Balterswil TG/Turbenthal ZH.
+[^76]: Das Objekt liegt in den Gemeinden Neunforn TG/Waltalingen ZH.
+[^77]: Das Objekt liegt in den Gemeinden Blenio TI/Lumnezia GR.
+[^78]: Das Objekt liegt in den Gemeinden Cudrefin, Vully-les-Lacs VD/Delley-Portalban FR.
+[^79]: Das Objekt liegt in den Gemeinden Chevroux VD/Delley-Portalban, Gletterens FR.
+[^80]: Das Objekt liegt in den Gemeinden Chevroux VD/Estavayer FR.
+[^81]: Das Objekt liegt in den Gemeinden Yvonand VD/Cheyres-Châbles FR.
+[^82]: Das Objekt liegt in den Gemeinden Maracon VD/Saint-Martin FR.
+[^83]: Das Objekt liegt in den Gemeinden Rougemont VD/Val-de-Charmey FR.
+[^84]: Das Objekt liegt in den Gemeinden La Tène NE/Gampelen, Ins BE.
