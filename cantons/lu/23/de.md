@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "23"
 title: "Haftungsgesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/23/versions/3581/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/23/versions/3703/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10512"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Haftungsgesetz
 
 (HG)
 
-vom 13.09.1988 (Stand 01.06.2013)
+vom 13.09.1988 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -83,15 +83,15 @@ beschliesst:
 
 ###### § 8 Verjährung
 
-<sup>1</sup> Die Schadenersatzforderung gegen das Gemeinwesen verjährt innert zwei Jahren seit Kenntnis des Schadens und des haftpflichtigen Gemeinwesens, spätestens aber zehn Jahre nach der schädigenden Handlung.
+<sup>1</sup> Die Schadenersatzforderung gegen das Gemeinwesen verjährt nach den Bestimmungen des Schweizerischen Obligationenrechts[^5] über die unerlaubten Handlungen. \*
 
-<sup>2</sup> Stellt die schädigende Handlung ein Verhalten dar, für welches das Strafrecht eine längere Verjährungsfrist vorsieht, gilt sie auch für die Verjährung der Schadenersatzforderung gegen das Gemeinwesen.
+<sup>2</sup> … \*
 
 ###### § 9 Rückgriff auf beteiligte Gemeinwesen
 
 <sup>1</sup> Hat ein Gemeinwesen in Erfüllung seiner Haftpflicht Schadenersatz geleistet, kann es auf andere Gemeinwesen zurückgreifen, wenn sie ebenfalls haftpflichtig sind oder wenn der Angestellte in ihren Interessen gehandelt hat.
 
-<sup>2</sup> Das Kantonsgericht[^5] bestimmt die Höhe des Anspruchs nach freiem Ermessen. § 15 Absatz 2 und § 16 Absatz 2 sind anwendbar.
+<sup>2</sup> Das Kantonsgericht[^6] bestimmt die Höhe des Anspruchs nach freiem Ermessen. § 15 Absatz 2 und § 16 Absatz 2 sind anwendbar.
 
 # 3 Haftung für Schädigung des Gemeinwesens \*
 
@@ -119,11 +119,11 @@ beschliesst:
 
 <sup>1</sup> Die Ersatzforderung wird durch die oberste Verwaltungsbehörde des Gemeinwesens geltend gemacht. Richtet sich die Ersatzforderung gegen Mitglieder der obersten Verwaltungsbehörde, ist deren Aufsichtsbehörde zuständig.
 
-<sup>2</sup> Die Ersatzforderung wird im Klageverfahren gemäss Verwaltungsrechtspflegegesetz[^6] geltend gemacht.
+<sup>2</sup> Die Ersatzforderung wird im Klageverfahren gemäss Verwaltungsrechtspflegegesetz[^7] geltend gemacht.
 
 ###### § 16 Verwirkung
 
-<sup>1</sup> Die Schadenersatzforderung erlischt, wenn die Klage nicht innert zwei Jahren seit Kenntnis des Schadens und des Haftpflichtigen, spätestens aber fünf Jahre nach dem Eintritt des Schadens, eingereicht wird.
+<sup>1</sup> Die Schadenersatzforderung erlischt, wenn die Klage nicht innert drei Jahren seit Kenntnis des Schadens und des Haftpflichtigen, spätestens aber fünf Jahre nach dem Eintritt des Schadens, eingereicht wird. \*
 
 <sup>2</sup> Die Rückgriffsforderung erlischt, wenn die Klage nicht innert Jahresfrist seit der Anerkennung des Schadenersatzanspruchs des Dritten durch das Gemeinwesen oder seit der rechtskräftigen Feststellung des Schadenersatzanspruchs eingereicht wird.
 
@@ -135,13 +135,19 @@ beschliesst:
 
 <sup>1</sup> Private, die vor Inkrafttreten dieser Änderung mit amtlichen Verrichtungen betraut worden sind, haben sich nachträglich gegen Haftungsfolgen aus dieser Tätigkeit entsprechend der Art und des Umfangs der Risiken zu versichern, soweit noch keine Versicherung besteht. Die Gemeinwesen passen Leistungsaufträge mit Privaten auf den nächstmöglichen Zeitpunkt an, spätestens aber innert fünf Jahren seit Inkrafttreten dieser Änderung.
 
+###### § 17a \* Übergangsbestimmung zur Änderung vom 26. Oktober 2020
+
+<sup>1</sup> Sind die Verjährung oder Verwirkung nach bisherigem Recht noch nicht eingetreten, so gilt das neue Recht.
+
+<sup>2</sup> Das Inkrafttreten des neuen Rechts lässt den Beginn einer laufenden Verjährungs- oder Verwirkungsfrist unberührt.
+
 ###### § 18 Hängige Verfahren
 
 <sup>1</sup> Auf Verfahren, die beim Inkrafttreten dieses Gesetzes hängig sind, wird das bisherige Recht angewendet.
 
 ###### § 19 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 1990 in Kraft. Es unterliegt dem fakultativen Referendum[^7].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1990 in Kraft. Es unterliegt dem fakultativen Referendum[^8].
 
 K 1988 1251 | G 1988 157
 
@@ -154,10 +160,14 @@ K 1988 1251 | G 1988 157
 | § 2a | 02.11.2009 | 01.07.2010 | eingefügt | G 2010 1 |
 | § 5a | 02.11.2009 | 01.07.2010 | eingefügt | G 2010 1 |
 | § 6 Abs. 1 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
+| § 8 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-007 |
+| § 8 Abs. 2 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-007 |
 | Titel 3 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
 | § 13 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
+| § 16 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-007 |
 | § 16 Abs. 3 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
 | § 17 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
+| § 17a | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-007 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -172,11 +182,16 @@ K 1988 1251 | G 1988 157
 | 02.11.2009 | 01.07.2010 | § 13 | geändert | G 2010 1 |
 | 02.11.2009 | 01.07.2010 | § 16 Abs. 3 | geändert | G 2010 1 |
 | 02.11.2009 | 01.07.2010 | § 17 | geändert | G 2010 1 |
+| 26.10.2020 | 01.01.2021 | § 8 Abs. 1 | geändert | G 2021-007 |
+| 26.10.2020 | 01.01.2021 | § 8 Abs. 2 | aufgehoben | G 2021-007 |
+| 26.10.2020 | 01.01.2021 | § 16 Abs. 1 | geändert | G 2021-007 |
+| 26.10.2020 | 01.01.2021 | § 17a | eingefügt | G 2021-007 |
 
 [^1]: GR 1986 682
 [^2]: SR 220
 [^3]: Gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305), wurde in den §§ 4, 6 und 9–12 sowie im Titel vor § 10 die Bezeichnung «Beamter» durch «Angestellter» ersetzt.
 [^4]: SR 272
-[^5]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^6]: SRL Nr. 40
-[^7]: Das Gesetz wurde am 24. September 1988 im Kantonsblatt veröffentlicht (K 1988 1251). Die Referendumsfrist lief am 23. November 1988 unbenützt ab.
+[^5]: SR 220
+[^6]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^7]: SRL Nr. 40
+[^8]: Das Gesetz wurde am 24. September 1988 im Kantonsblatt veröffentlicht (K 1988 1251). Die Referendumsfrist lief am 23. November 1988 unbenützt ab.
