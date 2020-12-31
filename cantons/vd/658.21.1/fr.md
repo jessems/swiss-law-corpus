@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "658.21.1"
 title: "ARRÊTÉ d'application dans le Canton de Vaud de la loi fédérale sur l'impôt anticipé"
 lang: "fr"
-version: "2003-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9baea391-d1fa-47f6-9048-9063828695c6/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/658.21.1?id=728aaff2-8fe6-4d7c-864f-c5edf549d931"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19369"
 format: "portal-html"
 ---
@@ -39,7 +39,7 @@ arrête
 
 ###### Art. 3[^2]
 
-<sup>1</sup> Le Tribunal administratif, institué par la loi du 18 décembre 1989 sur la juridiction et la procédure administratives , est l'autorité de recours prévue par l'article 35, alinéa 2 LIA[^1] .
+<sup>1</sup> Le Tribunal cantonal est l'autorité de recours prévue par l'article 35, alinéa 2 LIA[^1].
 
 ###### Art. 4
 
@@ -59,7 +59,7 @@ arrête
 
 <sup>1</sup> La décision de l'organe de contrôle est communiquée au requérant, en règle générale, sur la notification des éléments imposables et du calcul de l'impôt. Dans ce cas, la procédure de réclamation et de recours se règle d'après les prescriptions cantonales en matière de contestation et de contrôle de la taxation, soit d'après les articles 185 et 199 et suivants LI[^4] (art. 55 LIA)[^1] . Conformément à ces dispositions, le délai pour déposer une réclamation ou recourir est de trente jours. Est réservé l'article 54, alinéas 2 à 6 LIA.
 
-<sup>2</sup> Toutefois, lorsque l'organe de contrôle rejette la demande en tout ou en partie, la décision est notifiée au requérant sous forme d'une décision brièvement motivée. Celle-ci peut, dans les 30 jours suivant sa notification, faire l'objet d'une réclamation à cet office; la décision sur réclamation peut être attaquée par la voie de recours au Tribunal administratif. Les articles 53 et suivants LIA sont alors applicables aux procédures de réclamation et de recours.
+<sup>2</sup> Toutefois, lorsque l'organe de contrôle rejette la demande en tout ou en partie, la décision est notifiée au requérant sous forme d'une décision brièvement motivée. Celle-ci peut, dans les 30 jours suivant sa notification, faire l'objet d'une réclamation à cet office; la décision sur réclamation peut être attaquée par la voie de recours au Tribunal cantonal. Les articles 53 et suivants LIA sont alors applicables aux procédures de réclamation et de recours.
 
 ###### Art. 7
 
@@ -79,7 +79,7 @@ arrête
 
 <sup>1</sup> L'office cantonal de l'impôt anticipé a la compétence d'infliger une amende pouvant aller jusqu'à 500 francs pour l'inobservation de prescriptions d'ordre (art. 67, al. 3 et 64 LIA)[^1] .
 
-<sup>2</sup> Les amendes prononcées par cette autorité peuvent faire l'objet d'une réclamation puis d'un recours au Tribunal administratif.
+<sup>2</sup> Les amendes prononcées par cette autorité peuvent faire l'objet d'une réclamation puis d'un recours au Tribunal cantonal.
 
 ###### Art. 9 Dispositions transitoires
 
