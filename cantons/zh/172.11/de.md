@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/172.11-108.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/172.11-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -798,39 +798,42 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 6. Erbschaften und Zuwendungen Dritter
 - 7. Salzregal
 - 8. Aufsicht über den Gebührenbezug der Notariate
-- 9. Lotteriefonds
+- 9. [^29] Gemeinnütziger Fonds
 - 10. Zentrales Personalwesen
 - 11. Personalvorsorge
 - 12. Zentrale Beschaffung von Drucksachen und Material
 - 13. Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-## D. Volkswirtschaftsdirektion[^29][^28]
+## D. Volkswirtschaftsdirektion[^30][^28][^31]
 
-- 1. Politische und strategische Steuerung Verkehr, einschliesslich Bewirtschaftung Verkehrsfonds und Strassenfonds (ohne Liegenschaften)
-- 2. Öffentlicher Verkehr
-- 3. Strassenverkehr (Strategisch-politische Verantwortung, insbesondere: Verkehrsrecht einschliesslich Grundlagen der Verkehrsfinanzierung: Strategische Planung und Vorstudien in den Bereichen Hochleistungsstrassen, Hauptverkehrsstrassen, Rad- und Fusswege, Verkehrsmanagement und Lärmschutz; Erteilung des Projektauftrags; Strassenfonds; Budgetierung sowie mittel- und langfristige Finanzplanung; Controlling; Beitragswesen; Baupolizei; Baulinien)
-- 4. Bewilligung von Anlagen gemäss Seilbahngesetz und kantonale Bewilligungen im Bereich der Personenbeförderung gemäss Personenbeförderungsgesetz
-- 5. Luftverkehr, Flughafen
-- 6. Pflege, Stärkung und Vermarktung des Wirtschaftsstandorts Kanton Zürich (Standortförderung)
-- 7. Administrative Entlastung der Unternehmen
-- 8. Arbeitsbewilligungen für Ausländerinnen und Ausländer
-- 9. Vollzug der flankierenden Massnahmen zum Personenfreizügigkeitsabkommen, Sekretariat der tripartiten Kommission (TPK) und Sekretariat des Einigungsamtes
-- 10. Bekämpfung der Schwarzarbeit (Vollzug BGSA)
-- 11. Arbeitnehmerschutz (betriebliche Unfallverhütung und Gesundheitsschutz), Arbeitszeitbewilligungen (Vollzug ArG und UVG)
-- 12. Belange des Aussenlärms von Industrie und Gewerbe (Umweltschutzgesetz)
-- 13. Vollzug des Produktesicherheitsgesetzes und der Gefahrgutbeauftragten-verordnung
-- 14. [^30] Vollzug der Bundesgesetzgebung über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten
-- 15. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung und den Personalverleih
-- 16. Öffentliche Arbeitsvermittlung, Arbeitslosenversicherung (Vollzug AVG und AVIG)
-- 17. Interinstitutionelle Zusammenarbeit (iiz)
-- 18. Führung der Arbeitslosenkasse Kanton Zürich
-- 19. Weiterbildungs- und Beschäftigungsprogramme für Personen ohne AVIG-Anspruch (EG AVIG)
-- 20. Vollzug der Heimarbeitsgesetzgebung des Bundes
-- 21. Fachstelle für Selbstständigkeit
-- 22. Wohnbauförderung
-- 23. Wirtschaftliche Landesversorgung
-- 24. Gastgewerbe, Ruhetage und Ladenöffnung
-- 25. Aufsicht im Bereich des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland
+- 1. Strategische Steuerung Mobilität und Verkehr
+- 2. Gesamtverkehrskonzepte einschliesslich Mobilitäts- und Gesamtverkehrscontrolling, Agglomerationsprogramme, Erarbeitung des Inhalts und Vertretung des Kapitels Verkehr im kantonalen Richtplan, Interessenvertretung in der regionalen Richtplanung Verkehr, Einbringung der verkehrlichen Interessen in den Konzepten und im Sachplan Verkehr des Bundes
+- 3. Öffentlicher Verkehr einschliesslich Bewirtschaftung Verkehrsfonds
+- 4. Strassenverkehr einschliesslich Bewirtschaftung Strassenfonds ohne Liegenschaften (Gesamtverantwortung Strassenrecht, Grundlagen der Verkehrsfinanzierung, strategische Planung neuer Strassen, Aufsicht über die übertragenen Zuständigkeiten an die Städte Zürich und Winterthur, Beitragswesen, Baulinien)
+- 5. Luftverkehr einschliesslich luftfahrtrechtliche Verfahren des Bundes, Sachplan Verkehr, Teil Infrastruktur Luftfahrt (SIL)
+- 6. Flughafen einschliesslich Beteiligung an der Flughafen Zürich AG und fluglärmbedingte Entschädigungsverfahren gegen den Kanton (formelle und materielle Enteignungen)
+- 7. Bewilligung von Anlagen gemäss Seilbahngesetz und kantonale Bewilligungen im Bereich der Personenbeförderung gemäss Personenbeförderungsgesetz
+- 8. Pflege, Stärkung und Vermarktung des Wirtschaftsstandorts Kanton Zürich (Standortförderung)
+- 9. Administrative Entlastung der Unternehmen
+- 10. Arbeitsbewilligungen für Ausländerinnen und Ausländer
+- 11. Vollzug der flankierenden Massnahmen zum Personenfreizügigkeitsabkommen, Sekretariat der tripartiten Kommission (TPK) und Sekretariat des Einigungsamtes
+- 12. Bekämpfung der Schwarzarbeit (Vollzug BGSA)
+- 13. Arbeitnehmerschutz (betriebliche Unfallverhütung und Gesundheitsschutz), Arbeitszeitbewilligungen (Vollzug ArG und UVG)
+- 14. Belange des Aussenlärms von Industrie und Gewerbe (Umweltschutzgesetz)
+- 15. Vollzug des Produktesicherheitsgesetzes und der Gefahrgutbeauftragten-verordnung
+- 16. [^32] Vollzug der Bundesgesetzgebung über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten
+- 17. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung und den Personalverleih
+- 18. Öffentliche Arbeitsvermittlung, Arbeitslosenversicherung (Vollzug AVG und AVIG)
+- 19. Interinstitutionelle Zusammenarbeit (iiz)
+- 20. Führung der Arbeitslosenkasse Kanton Zürich
+- 21. Weiterbildungs- und Beschäftigungsprogramme für Personen ohne AVIG-Anspruch (EG AVIG)
+- 22. Vollzug der Heimarbeitsgesetzgebung des Bundes
+- 23. Fachstelle für Selbstständigkeit
+- 24. Wohnbauförderung
+- 25. Wirtschaftliche Landesversorgung
+- 26. Gastgewerbe, Ruhetage und Ladenöffnung
+- 27. Aufsicht im Bereich des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland
+- 28. [^33] Verwaltung der Top Level Domain «.zuerich»
 
 ## E. Gesundheitsdirektion[^28]
 
@@ -858,12 +861,12 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 ## G. Baudirektion
 
-- 1. [^29] Strasseninfrastruktur (Projektierung und Realisierung; Werterhaltung; Betrieb und Unterhalt)
-- 2. [^20] Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen, ausgenommen strategische Vorentscheide im Bereich der Strassen
+- 1. [^31] Strassen
+- 2. [^31] Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen
 - 3. Planung, Bau und Unterhalt von Hochbauten und technischen Anlagen, Planung und Steuerung des Bestandes und der Nutzung der Betriebsliegenschaften des Kantons sowie der Spezialfonds
 - 4. [^28] Bewirtschaftung der Betriebsliegenschaften und der Liegenschaften im Finanzvermögen
 - 5. [^20] Liegenschaftengeschäfte
-- 6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
+- 6. [^31] Formelle und materielle Enteignungsrechte und Landerwerbsgeschäfte
 - 7. Öffentliches Baurecht
 - 8. Begutachtungen (zu baulichen Aspekten im Bereich Staats- und weiterer Beiträge)
 - 9. Kantonale Kunstsammlung
@@ -872,7 +875,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 12. Vermessungswesen und Kantonsgrenzen
 - 13. Geographisches Informationssystem (GIS)
 - 14. [^20] Datenlogistik
-- 15. [^31] Gebäude- und Wohnungsregister
+- 15. [^34] Gebäude- und Wohnungsregister
 - 16. Energie und Lufthygiene
 - 17. Wasserbau, Gewässernutzung, Gewässerschutz
 - 18. Abfallwirtschaft
@@ -885,8 +888,8 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 25. Forstwesen
 - 26. Fischerei und Jagd
 - 27. Lärmschutz
-- 28. [^32] Bergregal
-- 29. [^32] Aufsicht über das Zweitwohnungswesen
+- 28. [^35] Bergregal
+- 29. [^35] Aufsicht über das Zweitwohnungswesen
 
 ## Anhang 2: Gliederung der Direktionen
 
@@ -895,8 +898,8 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 ### 1. Justiz und Inneres
 
 - 1.1 Verwaltungseinheiten mit Amtsstruktur
-  - a. Amt für Justizvollzug
-  - b. [^29] Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung Erwachsene)
+  - a. [^36] Justizvollzug und Wiedereingliederung
+  - b. [^30] Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung Erwachsene)
   - c. [^20] Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
   - d. Gemeindeamt
   - e. Handelsregisteramt
@@ -904,7 +907,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
   - g. Statistisches Amt
   - h. Staatsarchiv
 - 1.2 Weitere Verwaltungseinheiten
-  - a. [^29] Fachstelle für Gleichstellung von Frau und Mann
+  - a. [^30] Fachstelle für Gleichstellung von Frau und Mann
   - b. Fachstelle für Integrationsfragen
   - c. Fachstelle Kultur
   - d. Kantonale Opferhilfestelle
@@ -920,43 +923,43 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
   - c. Migrationsamt
   - d. Amt für Militär und Zivilschutz
   - e. Sozialamt
-  - f. [^33] Sportamt
-- 2.2 Weitere Verwaltungseinheiten[^34]
+  - f. [^37] Sportamt
+- 2.2 Weitere Verwaltungseinheiten[^38]
   - a. Passbüro
-  - b. [^29] Eichämter
+  - b. [^30] Eichämter
   - c. Gewerbebewilligungen und Beglaubigungen
   - d. [^9] Rekursabteilung
 
 ### 3. Finanzdirektion
 
-- 3.1 Verwaltungseinheiten mit Amtsstruktur[^35]
+- 3.1 Verwaltungseinheiten mit Amtsstruktur[^39]
   - a. Finanzverwaltung
   - b. Steueramt
   - c. Personalamt
   - d. Amt für Informatik
 - 3.2 Weitere Verwaltungseinheiten
-  - a. [^35] Kantonale Drucksachen- und Materialzentrale
-- 3.3 [^36]
+  - a. [^39] Kantonale Drucksachen- und Materialzentrale
+- 3.3 [^40]
 
 ### 4. Volkswirtschaftsdirektion
 
-- 4.1 Verwaltungseinheiten mit Amtsstruktur[^29]
+- 4.1 Verwaltungseinheiten mit Amtsstruktur[^30]
   - a. Amt für Wirtschaft und Arbeit
-  - b. Amt für Verkehr
+  - b. [^31] Amt für Mobilität
 - 4.2 Administrativ angegliederte Einheiten
   - a. Zürcher Verkehrsverbund ZVV
 
-### 5. Gesundheitsdirektion[^29][^37]
+### 5. Gesundheitsdirektion[^30][^41]
 
 - 5.1 Verwaltungseinheiten mit Amtsstruktur[^28]
   - a. Psychiatrische Universitätsklinik Zürich
   - b. Integrierte Psychiatrie Winterthur
   - c. Kantonsapotheke
   - d. Kantonale Heilmittelkontrolle
-  - e. [^38] Kantonales Labor
+  - e. [^42] Kantonales Labor
   - f. Veterinäramt
-- 5.2 Weitere Verwaltungseinheiten[^39]
-  - a. [^32] Abteilung Gesundheitsberufe und Bewilligungen
+- 5.2 Weitere Verwaltungseinheiten[^43]
+  - a. [^35] Abteilung Gesundheitsberufe und Bewilligungen
   - b. Kantonsärztlicher Dienst
   - c. Kantonszahnärztlicher Dienst
 
@@ -985,43 +988,30 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 (§ 66)
 
-Verwaltungseinheit
+| Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
+|---|---|
+| 1. Direktion der Justiz und des Innern<sup>[^30]</sup> |  |
+| 1.1 Gemeindeamt | a. Bürgerrechtswesen, soweit der Kanton zuständig ist, b. Erteilung der Ermächtigung an Banken zur Entgegennahme von Mündelvermögen gemäss § 1 der Verordnung über die Aufbewahrung von Mündelvermögen bei Banken vom 16. Dezember 1911, c. Namensänderungen gemäss Art. 30 ZGB, d. Anordnungen gegenüber Gemeinden gestützt auf das Finanzausgleichsgesetz, e. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden, f.<sup>[^44]</sup> Unterstützung von Änderungen im Bestand von Gemeinden gemäss §§ 155–159 des Gemeindegesetzes, g.<sup>[^45]</sup> Meldewesen und Einwohnerregister, soweit der Kanton zuständig ist. |
+| 1.2 Handelsregisteramt 1.3 Oberjugendanwaltschaft<sup>[^46]</sup> | Ordnungsbussen gemäss Art. 943 OR. a. Festlegung des Zutrittsalters zu öffentlichen Filmvorführungen gemäss § 6 Abs. 1 des Gesetzes über den Jugendschutz bei öffentlichen Filmvorführungen und Trägermedien vom 26. November 2018 (JFTG)<sup>[^47]</sup>, b. Anordnung von verwaltungsrechtlichen Massnahmen gemäss § 10 Abs. 1 JFTG<sup>[^47]</sup>. |
 
-Sachbereiche mit Entscheidungskompetenz im eigenen Namen
+### 2. Sicherheitsdirektion[^38]
 
-### 1. Direktion der Justiz und des Innern[^29]
-
-- 1.1 Gemeindeamt
-  - a. Bürgerrechtswesen, soweit der Kanton zuständig ist,
-  - b. Erteilung der Ermächtigung an Banken zur Entgegennahme von Mündelvermögen gemäss § 1 der Verordnung über die Aufbewahrung von Mündelvermögen bei Banken vom 16. Dezember 1911,
-  - c. Namensänderungen gemäss Art. 30 ZGB,
-  - d. Anordnungen gegenüber Gemeinden gestützt auf das Finanzausgleichsgesetz,
-  - e. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden,
-  - f. [^40] Unterstützung von Änderungen im Bestand von Gemeinden gemäss §§ 155–159 des Gemeindegesetzes,
-  - g. [^41] Meldewesen und Einwohnerregister, soweit der Kanton zuständig ist.
-- 1.2 Handelsregisteramt Ordnungsbussen gemäss Art. 943 OR.
-- 1.3 Oberjugendanwaltschaft[^42]
-  - a. Festlegung des Zutrittsalters zu öffentlichen Filmvorführungen gemäss § 6 Abs. 1 des Gesetzes über den Jugendschutz bei öffentlichen Filmvorführungen und Trägermedien vom 26. November 2018 (JFTG)[^43],
-  - b. Anordnung von verwaltungsrechtlichen Massnahmen gemäss § 10 Abs. 1 JFTG[^43].
-
-### 2. Sicherheitsdirektion[^34]
-
-- 2.1 Gesamter Aufgabenbereich, unter Vorbehalt Kantonspolizei, Strassenverkehrsamt, Migrationsamt, Amt für Militär und Zivilschutz, Sozialamt, Sportamt abweichender Regelungen in anderen Verordnungen
-- 2.2 [^44] Gesamter Aufgabenbereich, unter Vorbehalt Passbüro, Gewerbebewilligungen, Eichämter abweichender Regelungen in anderen Verordnungen
+- 2.1 Kantonspolizei, StrassenverkehrsGesamter Aufgabenbereich, unter Vorbehalt amt, Migrationsamt, Amt für Militär abweichender Regelungen in anderen und Zivilschutz, Sozialamt, Sportamt Verordnungen
+- 2.2 [^48] Gesamter Aufgabenbereich, unter Vorbehalt Passbüro, Gewerbebewilligungen, Eichämter abweichender Regelungen in anderen Verordnungen
 
 | Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
 |---|---|
-| 4. Volkswirtschaftsdirektion<sup>[^29]</sup> |  |
+| 4. Volkswirtschaftsdirektion<sup>[^30]</sup> |  |
 | 4.1 Amt für Wirtschaft und Arbeit | Gesamter Aufgabenbereich, einschliesslich Anordnungen betreffend die Erwerbstätigkeit kontrollpflichtiger Ausländerinnen und Ausländer. |
-| 4.2 Amt für Verkehr | a. Alle Aufgaben der Volkswirtschaftsdirektion beim Vollzug des Strassengesetzes, b. Alle Aufgaben der Volkswirtschaftsdirektion im Bereich Flughafen und Luftverkehr, c.<sup>[^32]</sup> Alle Aufgaben gemäss Seilbahngesetz und Personenbeförderungsgesetz. |
+| 4.2 Amt für Mobilität<sup>[^31]</sup> | a. Alle Aufgaben der Volkswirtschaftsdirektion beim Vollzug des Strassengesetzes, b. Alle Aufgaben der Volkswirtschaftsdirektion im Bereich Flughafen und Luftverkehr, c.<sup>[^35]</sup> Alle Aufgaben gemäss Seilbahngesetz und Personenbeförderungsgesetz. |
 
-### 5. Gesundheitsdirektion[^45][^37][^28]
+### 5. Gesundheitsdirektion[^49][^41][^28]
 
-| 5.1<sup>[^29]</sup> | Veterinäramt | Gesamter Aufgabenbereich. |
+| 5.1<sup>[^30]</sup> | Veterinäramt | Gesamter Aufgabenbereich. |
 |---|---|---|
-| 5.2<sup>[^38]</sup> | Kantonales Labor | Gesamter Aufgabenbereich. |
+| 5.2<sup>[^42]</sup> | Kantonales Labor | Gesamter Aufgabenbereich. |
 | 5.3 | Kantonsapotheke | Gesamter Aufgabenbereich. |
-| 5.4<sup>[^29]</sup> | Heilmittelkontrolle | Gesamter Aufgabenbereich. |
+| 5.4<sup>[^30]</sup> | Heilmittelkontrolle | Gesamter Aufgabenbereich. |
 | 5.5 | Psychiatrische Universitätsklinik Zürich | Gesamter Aufgabenbereich. |
 | 5.6 | Integrierte Psychiatrie Winterthur | Gesamter Aufgabenbereich. |
 | 5.7 | Kinder- und Jugendpsychiatrischer Dienst | Gesamter Aufgabenbereich. |
@@ -1029,7 +1019,7 @@ Sachbereiche mit Entscheidungskompetenz im eigenen Namen
 | 5.9 | Kantonsärztlicher Dienst | Gesamter Aufgabenbereich unter Vorbehalt von personalrechtlichen Anordnungen. |
 | 5.10 | Kantonszahnärztlicher Dienst | Gesamter Aufgabenbereich unter Vorbehalt von personalrechtlichen Anordnungen. |
 
-### 6. Bildungsdirektion[^46]
+### 6. Bildungsdirektion[^50]
 
 | 6.1 Hochschulamt | Anordnungen im Vollzug des Fachhochschulgesetzes. |
 |---|---|
@@ -1037,13 +1027,13 @@ Sachbereiche mit Entscheidungskompetenz im eigenen Namen
 
 | Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
 |---|---|
-| 6.3 Volksschulamt 6.4<sup>[^47]</sup> Amt für Jugend und Berufsberatung | a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1, 10, 14 Abs. 2 und 20, b. Anordnungen beim Vollzug von § 12 des Gesetzes über die Pädagogische Hochschule Zürich vom 25. Oktober 1999, c. Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005, d. Anordnungen im Zusammenhang mit der Aufsicht über die Privatschulen und den Privatunterricht gestützt auf § 70 VSG, e. Anerkennung von Kursen in heimatlicher Sprache und Kultur gestützt auf § 15 VSG, f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt auf § 62 Abs. 3 VSG, g.<sup>[^28]</sup> Beitragsberechtigung von Sonderschulen und Schulheimen gemäss § 65 Abs. 1 VSG, h.<sup>[^48]</sup> Aufsicht sowie aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden gestützt auf § 73 VSG, i.<sup>[^49]</sup> Anordnungen im Zusammenhang mit dem Schulort, der Kostenpflicht und der Höhe des Schulgeldes gestützt auf § 12 VSG. Anordnungen im Aufgabenbereich des Adoptionswesens. |
+| 6.3 Volksschulamt 6.4<sup>[^51]</sup> Amt für Jugend und Berufsberatung | a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1, 10, 14 Abs. 2 und 20, b. Anordnungen beim Vollzug von § 12 des Gesetzes über die Pädagogische Hochschule Zürich vom 25. Oktober 1999, c. Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005, d. Anordnungen im Zusammenhang mit der Aufsicht über die Privatschulen und den Privatunterricht gestützt auf § 70 VSG, e. Anerkennung von Kursen in heimatlicher Sprache und Kultur gestützt auf § 15 VSG, f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt auf § 62 Abs. 3 VSG, g.<sup>[^28]</sup> Beitragsberechtigung von Sonderschulen und Schulheimen gemäss § 65 Abs. 1 VSG, h.<sup>[^52]</sup> Aufsicht sowie aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden gestützt auf § 73 VSG, i.<sup>[^53]</sup> Anordnungen im Zusammenhang mit dem Schulort, der Kostenpflicht und der Höhe des Schulgeldes gestützt auf § 12 VSG. Anordnungen im Aufgabenbereich des Adoptionswesens. |
 
 ### 7. Baudirektion
 
-| 7.1<sup>[^50]</sup><sup>[^51]</sup> Amt für Landschaft und Natur | a. Anordnungen im Bereich Bodenschutz, b <sup>[^52]</sup> c 51 |
+| 7.1<sup>[^54]</sup><sup>[^55]</sup> Amt für Landschaft und Natur | a. Anordnungen im Bereich Bodenschutz, b <sup>[^56]</sup> c 51 |
 |---|---|
-| 7.2<sup>[^32]</sup> Amt für Abfall, Wasser, Energie und Luft | Anordnungen im Bereich Luftreinhaltung, soweit der Kanton zuständig ist. |
+| 7.2<sup>[^35]</sup> Amt für Abfall, Wasser, Energie und Luft | Anordnungen im Bereich Luftreinhaltung, soweit der Kanton zuständig ist. |
 
 [^1]: OS 62, 273; Begründung siehe ABl 2007, 1333.
 [^2]: LS 172.1.
@@ -1073,28 +1063,32 @@ Sachbereiche mit Entscheidungskompetenz im eigenen Namen
 [^26]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
 [^27]: Eingefügt durch RRB vom 28. August 2013 (OS 68, 378; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
 [^28]: Fassung gemäss RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
-[^29]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
-[^30]: Eingefügt durch RRB vom 23. Oktober 2013 (OS 68, 456; ABl 2013-11-01). In Kraft seit 1. Januar 2014.
-[^31]: Eingefügt durch RRB vom 29. Januar 2014 (OS 69, 117; ABl 2014-02-14). In Kraft seit 1. April 2014.
-[^32]: Eingefügt durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
-[^33]: Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
-[^34]: Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
-[^35]: Fassung gemäss RRB vom 22. März 2017 (OS 72, 423; ABl 2017-03-31). In Kraft seit 1. Januar 2018.
-[^36]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
-[^37]: Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft seit 1. Juli 2011.
-[^38]: Fassung gemäss RRB vom 10. September 2014 (OS 69, 400; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
-[^39]: Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
-[^40]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 312; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^41]: Eingefügt durch RRB vom 14. Februar 2018 (OS 73, 159; ABl 2018-02-23). In Kraft seit 1. Juni 2018.
-[^42]: Eingefügt durch RRB vom 27. März 2019 (OS 74, 308; ABl 2019-04-05). In Kraft seit 1. Juli 2019.
-[^43]: LS 935.21.
-[^44]: Fassung gemäss RRB vom 1. Februar 2017 (OS 72, 146; ABl 2017-02-10). In Kraft seit 1. Januar 2018.
-[^45]: Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In Kraft seit 1. Januar 2010.
-[^46]: Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In Kraft seit 1. Januar 2010.
-[^47]: Fassung gemäss RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07). In Kraft seit 1. März 2019.
-[^48]: Eingefügt durch RRB vom 6. Juni 2018 (OS 73, 295; ABl 2018-06-15). In Kraft seit 1. August 2018.
-[^49]: Eingefügt durch RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07). In Kraft seit 1. März 2019.
-[^50]: Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
-[^51]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In Kraft seit 1. November 2012.
-[^52]: Aufgehoben durch RRB vom 23. Oktober 2019 (OS 74, 592; ABl 2019-11-01). In Kraft seit 1. Januar 2020.
-[^53]: LS 131.1.
+[^29]: Fassung gemäss RRB vom 9. Dezember 2020 (OS 75, 674; ABl 2020-12-18). In Kraft seit 1. Januar 2021.
+[^30]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
+[^31]: Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 650; ABl 2020-12-11). In Kraft seit 1. Januar 2021.
+[^32]: Eingefügt durch RRB vom 23. Oktober 2013 (OS 68, 456; ABl 2013-11-01). In Kraft seit 1. Januar 2014.
+[^33]: Eingefügt durch RRB vom 28. Oktober 2020 (OS 75, 648; ABl 2020-11-06). In Kraft seit 1. Januar 2021.
+[^34]: Eingefügt durch RRB vom 29. Januar 2014 (OS 69, 117; ABl 2014-02-14). In Kraft seit 1. April 2014.
+[^35]: Eingefügt durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
+[^36]: Fassung gemäss RRB vom 12. Februar 2020 (OS 75, 76; ABl 2020-02-21). In Kraft seit 1. April 2020.
+[^37]: Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
+[^38]: Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
+[^39]: Fassung gemäss RRB vom 22. März 2017 (OS 72, 423; ABl 2017-03-31). In Kraft seit 1. Januar 2018.
+[^40]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
+[^41]: Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft seit 1. Juli 2011.
+[^42]: Fassung gemäss RRB vom 10. September 2014 (OS 69, 400; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
+[^43]: Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
+[^44]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 312; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^45]: Eingefügt durch RRB vom 14. Februar 2018 (OS 73, 159; ABl 2018-02-23). In Kraft seit 1. Juni 2018.
+[^46]: Eingefügt durch RRB vom 27. März 2019 (OS 74, 308; ABl 2019-04-05). In Kraft seit 1. Juli 2019.
+[^47]: LS 935.21.
+[^48]: Fassung gemäss RRB vom 1. Februar 2017 (OS 72, 146; ABl 2017-02-10). In Kraft seit 1. Januar 2018.
+[^49]: Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In Kraft seit 1. Januar 2010.
+[^50]: Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In Kraft seit 1. Januar 2010.
+[^51]: Fassung gemäss RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07). In Kraft seit 1. März 2019.
+[^52]: Eingefügt durch RRB vom 6. Juni 2018 (OS 73, 295; ABl 2018-06-15). In Kraft seit 1. August 2018.
+[^53]: Eingefügt durch RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07). In Kraft seit 1. März 2019.
+[^54]: Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
+[^55]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In Kraft seit 1. November 2012.
+[^56]: Aufgehoben durch RRB vom 23. Oktober 2019 (OS 74, 592; ABl 2019-11-01). In Kraft seit 1. Januar 2020.
+[^57]: LS 131.1.
