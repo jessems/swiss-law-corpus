@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.51"
 title: "Décret concernant le permis de construire"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/50341/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193825/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9513"
 format: "pdf"
 ---
@@ -71,8 +71,8 @@ lubrifiant et de gaz;
 partiellement souterraines, serres, capteurs solaires;12)
  fosses à purin, fosses à fumier, installations d’épuration, fosses de
 décantation, puits perdus;
- équipement privé (route, accès, place de stationnement, conduites,
-etc.);
+ équipement privé (route, accès, cases de stationnement, conduites,
+etc.)13);
  places d’amarrage de bateaux, bouées d’amarrage;
 c) de terrains de camping, de lieux de décharge et de lieux d’extraction
 de matériaux, à moins que toutes les conditions aient été définies
@@ -87,7 +87,7 @@ mois par année civile;
 b)6) les modifications apportées à un terrain par le fait de le combler ou
 de le creuser; cette exigence ne s'applique qu'aux modifications de
 plus de 1,20 m de la hauteur du terrain ou à celles de moins de
-1,20 m lorsque la surface concernée est supérieure à 500 m2.
+1,20 m lorsque la surface concernée est supérieure à 500 m 2.
 a)
 
 2. Modification,
@@ -266,28 +266,25 @@ I’importance de la détention d’animaux;
 5
 
 701.51
-h)
-
-i)
-j)12)
-
-k)
-2. Plan de
-situation
-a) Forme
-
-la situation, l’aménagement des places de stationnement pour
-véhicules, la manière dont ces places sont garanties sur le plan
+h)13) la situation, l’aménagement des cases de stationnement pour
+véhicules, la manière dont ces cases sont garanties sur le plan
 juridique et, dans la mesure nécessaire, les aménagements
 extérieurs et les espaces de détente;
+i)
 l’accès de l’immeuble à la route publique et la manière dont il est
 assuré juridiquement en cas de mise à contribution du terrain d’un
 tiers;
+12)
+j)
 l’indice brut d’utilisation du sol du projet ainsi que l'indice minimal et
 l'indice maximal fixés par les prescriptions en matière de
 construction; le calcul doit être présenté de manière à ce qu’il
 puisse être vérifié;
+k)
 la motivation de toute demande de dérogations.
+2. Plan de
+situation
+a) Forme
 
 Art. 12 1 Le plan de situation sera établi sur une copie récente du plan
 cadastral, signé par le géomètre d’arrondissement.
@@ -325,10 +322,13 @@ f)12) la situation et la superficie du projet, ses distances par rapport aux
 routes, à la limite de la parcelle et aux constructions voisines, les
 mesures extérieures du plan du bâtiment ou de l'installation ainsi
 que les cotes de niveaux;
-g) l’accès, les installations d’équipements existantes ou prévues, les
-places de stationnement, les terrains de jeux prescrits et, le cas
-échéant, d’autres aménagements extérieurs;
-h) les alignements de construction et de route, les conduites publiques
+13)
+g)
+l’accès, les installations d’équipements existantes ou prévues, les
+cases de stationnement, les terrains de jeux prescrits ainsi que
+d'éventuels autres aménagements extérieurs;
+h)
+les alignements de construction et de route, les conduites publiques
 inscrites dans les plans spéciaux ou plans de routes existants ou
 déposés publiquement.
 3. Plans
@@ -398,7 +398,9 @@ terrain les limites extérieures des constructions et installations projetées.
 Les profils doivent indiquer la hauteur totale et la hauteur de façade, ainsi
 que l’inclinaison des lignes du toit. La cote du sol fini du rez-de-chaussée
 sera marquée au moyen d’une latte transversale.12)
-2 Les profils seront maintenus jusqu’à l’entrée en force de la décision
+2 Les profils seront maintenus jusqu’à
+
+l’entrée en force de la décision
 
 prise concernant le projet.
 L’autorité communale compétente peut, si des raisons importantes
@@ -1080,7 +1082,7 @@ RSJU 701.1
 RSJU 175.1
 3) RS 700
 4) Abrogé par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er janvier 2002
-5) Introduite par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er janvier 2002
+5) Introduite par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er janvier 2002
 6) Nouvelle teneur selon le ch. l du décret du 20 avril 2005, en vigueur depuis le
 1er janvier 2006
 7) Abrogé par le ch. l du décret du 20 avril 2005, en vigueur depuis le 1 er janvier 2006
@@ -1088,7 +1090,7 @@ RSJU 175.1
 1er janvier 2010
 9) Introduit par le ch. l du décret du 25 novembre 2009, en vigueur depuis le 1 er janvier
 2010
-10) Introduit par le ch. l du décret du 28 septembre 2011, en vigueur depuis le 1 er janvier
+10) Introduit par le ch. l du décret du 28 septembre 2011, en vigueur depuis le 1er janvier
 2012
 11) Nouvelle teneur selon le ch. l du décret du 9 décembre 2015, en vigueur depuis le
 1er mai 2018. La deuxième phrase de l'article 54, alinéa 2, a été annulée par l'arrêt
@@ -1096,6 +1098,8 @@ du Tribunal fédéral du 14 juin 2017
 12) Nouvelle teneur selon le ch. V de la loi du 17 avril 2019 portant adaptation de la
 législation cantonale à l'accord intercantonal harmonisant la terminologie dans le
 domaine des constructions, en vigueur depuis le 1er juillet 2019
+13) Nouvelle teneur selon le ch. II de la loi du 24 juin 2020 portant modification des
+dispositions sur le stationnement, en vigueur depuis le 1er janvier 2021
 2)
 
 21
