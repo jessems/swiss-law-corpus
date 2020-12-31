@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.420"
 title: "Ausführungsbestimmungen über die Steuerveranlagung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/69327/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13561"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 641.420
 Ausführungsbestimmungen
 über die Steuerveranlagung *
-vom 20. November 2012 (Stand 1. Januar 2020)
+vom 20. November 2012 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober 19941) und Artikel 37 der Vollziehungsverordnung zum Steuergesetz
 (VV zum StG) vom 18. November 19942),
 beschliesst:
-1. Steuerperiode 2019 *
-1.1. Steuererklärung 2019 *
+1. Steuerperiode 2020 *
+1.1. Steuererklärung 2020 *
 Art. 1
 
 Formulare
@@ -38,8 +38,8 @@ Zustellung
 1
 
 Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen
-Personen bis Ende Februar 2020 eine Mitteilung zuzustellen, dass die
-Steuererklärung 2019 einzureichen ist. Wer die Mitteilung bis Ende Februar 2020 nicht erhält, ist trotzdem verpflichtet, die Steuererklärung fristgerecht bei der kantonalen Steuerverwaltung einzureichen. *
+Personen bis Ende Februar 2021 eine Mitteilung zuzustellen, dass die
+Steuererklärung 2020 einzureichen ist. Wer die Mitteilung bis Ende Februar 2021 nicht erhält, ist trotzdem verpflichtet, die Steuererklärung fristgerecht bei der kantonalen Steuerverwaltung einzureichen. *
 2
 
 Steuerpflichtige können bei der Steuerverwaltung eine Steuererklärung
@@ -61,7 +61,7 @@ Einreichung
 1
 
 Die steuerpflichtigen natürlichen Personen haben die Steuererklärung
-2019 innert 60 Tagen nach Empfang der Mitteilung vollständig und wahrheitsgetreu ausgefüllt und mit den erforderlichen Beilagen versehen der
+2020 innert 60 Tagen nach Empfang der Mitteilung vollständig und wahrheitsgetreu ausgefüllt und mit den erforderlichen Beilagen versehen der
 kantonalen Steuerverwaltung einzureichen. Gesuche um Fristerstreckung
 nach Art. 47 Abs. 2 VV zum StG sind bei der kantonalen Steuerverwaltung einzureichen. *
 2
@@ -74,12 +74,12 @@ Wegleitung und Auskünfte
 
 1
 
-Die kantonale Steuerverwaltung erlässt die Wegleitung über das Ausfüllen der Steuererklärung 2019. *
+Die kantonale Steuerverwaltung erlässt die Wegleitung über das Ausfüllen der Steuererklärung 2020. *
 2
 
 Auskünfte erteilt die kantonale Steuerverwaltung.
 
-2. Steuerperiode 2020 *
+2. Steuerperiode 2021 *
 2.1. Hauptveranlagung
 Art. 5
 
@@ -87,9 +87,9 @@ Steuerperiode
 
 1
 
-Im Jahr 2020 erfolgt für die steuerpflichtigen natürlichen und juristischen
+Im Jahr 2021 erfolgt für die steuerpflichtigen natürlichen und juristischen
 Personen eine Neuveranlagung für die Kantons- und Gemeindesteuer
-2020 und für die direkte Bundessteuer 2020. *
+2021 und für die direkte Bundessteuer 2021. *
 2.2. Berechnungsgrundlagen
 Art. 6
 1
@@ -97,7 +97,7 @@ Art. 6
 Einkommen
 a. Allgemeines
 
-Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2020 massgebend. Zum steuerbaren
+Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2021 massgebend. Zum steuerbaren
 Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte) bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen. *
 
 2
@@ -116,18 +116,17 @@ b. * Der massgebliche Faktor beträgt 1.5, wenn das Grundstück mit der
 Anleitung für die Schätzung des landwirtschaftlichen Ertragswerts
 vom 26. November 2003 geschätzt wurde.
 c. * Wenn das Grundstück mit der Anleitung für die Schätzung des landwirtschaftlichen Ertragswerts vom 31. Januar 2018 geschätzt wurde:
-1.
-Bei landwirtschaftlichen Gewerben (mind. 0.80 SAK) entspricht
-der Eigenmietwert dem Pachtzins für die Wohnung (= (Ertragswert x 6.65 %) + (Mietwert x 43 %)).
-2.
-Bei landwirtschaftlichen Grundstücken (<0.80 SAK) entspricht
-der Eigenmietwert 65 % des Mietwerts.
+1. * Bei landwirtschaftlichen Gewerben (mind. 0.80 SAK) entspricht
+der Eigenmietwert dem Pachtzins für die Wohnung = (Ertragswert x 6.65 %) + (Mietwert x 43 %).
+2. * Bei landwirtschaftlichen Grundstücken (<0.80 SAK) entspricht
+der Eigenmietwert für die Kantons- und Gemeindesteuern 65
+% und für die direkte Bundessteuer 70 % des Mietwerts.
 Art. 8
 1
 
 Vermögen
 
-Für das Vermögen ist der Stand am 31. Dezember 2020 massgebend. *
+Für das Vermögen ist der Stand am 31. Dezember 2021 massgebend. *
 
 2.3. Fälligkeit, Verzugszins sowie Ausgleichszins
 Art. 9
@@ -150,7 +149,7 @@ Verzugszins
 
 Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss
 Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist
-im Kalenderjahr 2020 ein Verzugszins von fünf Prozent in Rechnung gestellt. *
+im Kalenderjahr 2021 ein Verzugszins von fünf Prozent in Rechnung gestellt. *
 
 3
 
@@ -173,8 +172,8 @@ Natürliche Personen
 
 1
 
-Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit dem Einreichen des Wertschriftenverzeichnisses. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2019 eingereicht, so wird er in der Regel mit den zu entrichtenden Kantons- und
-Gemeindesteuern 2020 verrechnet. Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. *
+Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit dem Einreichen des Wertschriftenverzeichnisses. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2020 eingereicht, so wird er in der Regel mit den zu entrichtenden Kantons- und
+Gemeindesteuern 2021 verrechnet. Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. *
 Art. 13
 
 Juristische Personen
@@ -189,7 +188,7 @@ Art. 14
 Geltungsdauer *
 
 Diese Ausführungsbestimmungen gelten für die Steuerveranlagung für
-die Perioden 2019 und 2020. *
+die Perioden 2020 und 2021. *
 
 4
 
@@ -210,7 +209,9 @@ geändert durch:
 - Nachtrag vom 20. November 2018, in Kraft seit 1. Januar 2019 (OGS
 2018, 41)
 - Nachtrag vom 29. Oktober 2019, in Kraft seit 1. Januar 2020 (OGS
-2019, 51)
+2019, 51),
+- Nachtrag vom 3. November 2020, in Kraft seit 1. Januar 2021 (OGS
+2020, 48),
 
 5
 
@@ -687,6 +688,15 @@ Fundstelle
 29.10.2019
 29.10.2019
 29.10.2019
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
 
 01.01.2019
 01.01.2019
@@ -716,35 +726,15 @@ Fundstelle
 01.01.2020
 01.01.2020
 01.01.2020
-
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Titel 2.
-Art. 5 Abs. 1
-Art. 6 Abs. 1
-Art. 8 Abs. 1
-Art. 10 Abs. 1
-Art. 12 Abs. 1
-Art. 14 Abs. 1
-Titel 1.
-Titel 1.1.
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Titel 2.
-Art. 5 Abs. 1
-Art. 6 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 1, a.
-Art. 7 Abs. 1, b.
-Art. 7 Abs. 1, c.
-Art. 8 Abs. 1
-Art. 10 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 12 Abs. 1
-Art. 14 Abs. 1
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 geändert
 geändert
@@ -774,6 +764,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 OGS 2018, 41
 OGS 2018, 41
@@ -803,8 +802,109 @@ OGS 2019, 51
 OGS 2019, 51
 OGS 2019, 51
 OGS 2019, 51
+OGS 2020, 48
+OGS 2020, 48
+OGS 2020, 48
+OGS 2020, 48
+OGS 2020, 48
+OGS 2020, 48
+OGS 2020, 48
+OGS 2020, 48
+OGS 2020, 48
+
+03.11.2020
+
+01.01.2021
+
+geändert
+
+OGS 2020, 48
+
+03.11.2020
+
+01.01.2021
+
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Titel 2.
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+Art. 14 Abs. 1
+Titel 1.
+Titel 1.1.
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Titel 2.
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a.
+Art. 7 Abs. 1, b.
+Art. 7 Abs. 1, c.
+Art. 8 Abs. 1
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 14 Abs. 1
+Titel 1.
+Titel 1.1.
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Titel 2.
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 7 Abs. 1, c.,
+1.
+Art. 7 Abs. 1, c.,
+2.
+Art. 8 Abs. 1
+
+geändert
+
+OGS 2020, 48
 
 8
+
+641.420
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.11.2020
+03.11.2020
+03.11.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+Art. 14 Abs. 1
+
+geändert
+geändert
+geändert
+
+OGS 2020, 48
+OGS 2020, 48
+OGS 2020, 48
+
+9
 
 641.420
 
@@ -828,6 +928,8 @@ Titel 1.
 Titel 1.
 Titel 1.
 Titel 1.
+Titel 1.
+Titel 1.1.
 Titel 1.1.
 Titel 1.1.
 Titel 1.1.
@@ -840,6 +942,7 @@ Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
+Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
@@ -854,9 +957,6 @@ Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 1
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 1
 
 20.11.2012
 15.10.2013
@@ -867,6 +967,7 @@ Art. 4 Abs. 1
 05.12.2017
 20.11.2018
 29.10.2019
+03.11.2020
 15.10.2013
 04.11.2014
 03.11.2015
@@ -874,18 +975,11 @@ Art. 4 Abs. 1
 05.12.2017
 20.11.2018
 29.10.2019
+03.11.2020
 15.10.2013
 04.11.2014
 03.11.2015
 22.11.2016
-05.12.2017
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
-20.11.2018
-29.10.2019
 05.12.2017
 15.10.2013
 04.11.2014
@@ -894,8 +988,14 @@ Art. 4 Abs. 1
 05.12.2017
 20.11.2018
 29.10.2019
+03.11.2020
+05.12.2017
 15.10.2013
 04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
 
 01.01.2013
 01.01.2014
@@ -906,6 +1006,7 @@ Art. 4 Abs. 1
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2014
 01.01.2015
 01.01.2016
@@ -913,18 +1014,11 @@ Art. 4 Abs. 1
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
-01.01.2018
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
 01.01.2018
 01.01.2014
 01.01.2015
@@ -933,10 +1027,18 @@ Art. 4 Abs. 1
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2018
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
 
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -964,10 +1066,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -984,6 +1084,7 @@ OGS 2016, 72
 OGS 2017, 59
 OGS 2018, 41
 OGS 2019, 51
+OGS 2020, 48
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
@@ -991,18 +1092,11 @@ OGS 2016, 72
 OGS 2017, 59
 OGS 2018, 41
 OGS 2019, 51
+OGS 2020, 48
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
 OGS 2016, 72
-OGS 2017, 59
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
-OGS 2018, 41
-OGS 2019, 51
 OGS 2017, 59
 OGS 2013, 46
 OGS 2014, 48
@@ -1011,231 +1105,14 @@ OGS 2016, 72
 OGS 2017, 59
 OGS 2018, 41
 OGS 2019, 51
-OGS 2013, 46
-OGS 2014, 48
-9
-
-641.420
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Titel 2.
-Titel 2.
-Titel 2.
-Titel 2.
-Titel 2.
-Titel 2.
-Titel 2.
-Art. 5 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 1, a.
-Art. 7 Abs. 1, a.
-Art. 7 Abs. 1, b.
-Art. 7 Abs. 1, b.
-Art. 7 Abs. 1, c.
-Art. 8 Abs. 1
-Art. 8 Abs. 1
-Art. 8 Abs. 1
-Art. 8 Abs. 1
-Art. 8 Abs. 1
-Art. 8 Abs. 1
-Art. 8 Abs. 1
-Art. 9 Abs. 1
-
-03.11.2015
-22.11.2016
-05.12.2017
-20.11.2018
-29.10.2019
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
-20.11.2018
-29.10.2019
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
-20.11.2018
-29.10.2019
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
-20.11.2018
-29.10.2019
-22.11.2016
-29.10.2019
-22.11.2016
-29.10.2019
-22.11.2016
-29.10.2019
-29.10.2019
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
-20.11.2018
-29.10.2019
-22.11.2016
-
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2017
-01.01.2020
-01.01.2017
-01.01.2020
-01.01.2017
-01.01.2020
-01.01.2020
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2017
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-OGS 2015, 58
-OGS 2016, 72
+OGS 2020, 48
 OGS 2017, 59
-OGS 2018, 41
-OGS 2019, 51
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
 OGS 2016, 72
 OGS 2017, 59
 OGS 2018, 41
-OGS 2019, 51
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
-OGS 2018, 41
-OGS 2019, 51
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
-OGS 2018, 41
-OGS 2019, 51
-OGS 2016, 72
-OGS 2019, 51
-OGS 2016, 72
-OGS 2019, 51
-OGS 2016, 72
-OGS 2019, 51
-OGS 2019, 51
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
-OGS 2018, 41
-OGS 2019, 51
-OGS 2016, 72
 
 10
 
@@ -1251,6 +1128,243 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 3 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Titel 2.
+Titel 2.
+Titel 2.
+Titel 2.
+Titel 2.
+Titel 2.
+Titel 2.
+Titel 2.
+Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a.
+Art. 7 Abs. 1, a.
+Art. 7 Abs. 1, b.
+Art. 7 Abs. 1, b.
+Art. 7 Abs. 1, c.
+
+29.10.2019
+03.11.2020
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
+29.10.2019
+03.11.2020
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
+29.10.2019
+03.11.2020
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
+29.10.2019
+03.11.2020
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
+29.10.2019
+03.11.2020
+22.11.2016
+29.10.2019
+22.11.2016
+29.10.2019
+22.11.2016
+29.10.2019
+29.10.2019
+
+01.01.2020
+01.01.2021
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2017
+01.01.2020
+01.01.2017
+01.01.2020
+01.01.2017
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+
+OGS 2019, 51
+OGS 2020, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
+OGS 2019, 51
+OGS 2020, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
+OGS 2019, 51
+OGS 2020, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
+OGS 2019, 51
+OGS 2020, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
+OGS 2019, 51
+OGS 2020, 48
+OGS 2016, 72
+OGS 2019, 51
+OGS 2016, 72
+OGS 2019, 51
+OGS 2016, 72
+OGS 2019, 51
+OGS 2019, 51
+11
+
+641.420
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 7 Abs. 1, c.,
+1.
+Art. 7 Abs. 1, c.,
+2.
+Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 9 Abs. 1
+Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
@@ -1263,6 +1377,7 @@ Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 2
+Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 1
@@ -1277,8 +1392,22 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 1
+
+03.11.2020
+
+01.01.2021
+
+geändert
+
+OGS 2020, 48
+
+03.11.2020
+
+01.01.2021
+
+geändert
+
+OGS 2020, 48
 
 15.10.2013
 04.11.2014
@@ -1287,6 +1416,16 @@ Art. 14 Abs. 1
 05.12.2017
 20.11.2018
 29.10.2019
+03.11.2020
+22.11.2016
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
+29.10.2019
+03.11.2020
 03.11.2015
 22.11.2016
 29.10.2019
@@ -1299,6 +1438,7 @@ Art. 14 Abs. 1
 05.12.2017
 20.11.2018
 29.10.2019
+03.11.2020
 15.10.2013
 15.10.2013
 15.10.2013
@@ -1306,8 +1446,6 @@ Art. 14 Abs. 1
 03.11.2015
 22.11.2016
 05.12.2017
-20.11.2018
-29.10.2019
 
 01.01.2014
 01.01.2015
@@ -1316,6 +1454,16 @@ Art. 14 Abs. 1
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2017
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
 01.01.2016
 01.01.2017
 01.01.2020
@@ -1328,6 +1476,7 @@ Art. 14 Abs. 1
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1335,9 +1484,17 @@ Art. 14 Abs. 1
 01.01.2016
 01.01.2017
 01.01.2018
-01.01.2019
-01.01.2020
 
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1358,14 +1515,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 OGS 2013, 46
 OGS 2014, 48
@@ -1374,6 +1530,16 @@ OGS 2016, 72
 OGS 2017, 59
 OGS 2018, 41
 OGS 2019, 51
+OGS 2020, 48
+OGS 2016, 72
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
+OGS 2019, 51
+OGS 2020, 48
 OGS 2015, 58
 OGS 2016, 72
 OGS 2019, 51
@@ -1386,6 +1552,7 @@ OGS 2016, 72
 OGS 2017, 59
 OGS 2018, 41
 OGS 2019, 51
+OGS 2020, 48
 OGS 2013, 46
 OGS 2013, 46
 OGS 2013, 46
@@ -1393,7 +1560,39 @@ OGS 2014, 48
 OGS 2015, 58
 OGS 2016, 72
 OGS 2017, 59
-OGS 2018, 41
-OGS 2019, 51
 
-11
+12
+
+641.420
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+
+20.11.2018
+29.10.2019
+03.11.2020
+
+01.01.2019
+01.01.2020
+01.01.2021
+
+geändert
+geändert
+geändert
+
+OGS 2018, 41
+OGS 2019, 51
+OGS 2020, 48
+
+13
