@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "369.11"
 title: "Verordnung über den Swisslos Sportfonds"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191184/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/233026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2607"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Verordnung
 über den Swisslos Sportfonds
-Vom 21. Januar 2020 (Stand 1. Oktober 2020)
-
-Der Regierungsrat des Kantons Basel-Landschaft
+Vom 21. Januar 2020 (Stand 1. Januar 2021)
+Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841) und § 53 des Finanzhaushaltsgesetzes vom 1. Juni 20172),
+17. Mai 19841) und das Finanzhaushaltsgesetz vom 1. Juni 20172),
 beschliesst:
 § 1
 Ziel
@@ -33,7 +32,7 @@ Dem Swisslos Sportfonds werden jährlich 25 % des dem Kanton zufallenden
 Anteils am Reingewinn der Swisslos Interkantonale Landeslotterie sowie fallweise anderweitige Zuwendungen zugewiesen.
 2
 In Abweichung zum in Abs. 1 festgelegten Prozentsatz werden dem Swisslos
-Sportfonds im Jahr 2020 30 % des dem Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonale Landeslotterie zugewiesen.
+Sportfonds in den Jahren 2021 bis und mit 2028 30 % des dem Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonale Landeslotterie zugewiesen. *
 3
 Nicht beanspruchte Mittel dienen als Rückstellung für grössere Vorhaben.
 § 3
@@ -47,8 +46,7 @@ zurückgefordert werden.
 Verwaltung
 1
 Das Sportamt verwaltet den Swisslos Sportfonds.
-2
-Es veröffentlicht regelmässig im Amtsblatt und auf der Homepage www.sportbl.ch, in der Regel im 1. Quartal, eine Zusammenstellung sämtlicher gesprochener Beiträge und informiert umfassend und transparent über die Beitragszuweisungen.
+
 1) SGS 100
 2) SGS 310
 
@@ -59,6 +57,9 @@ GS 2020.010
 2
 
 369.11
+
+Es veröffentlicht regelmässig im Amtsblatt und auf der Homepage www.sportbl.ch, in der Regel im 1. Quartal, eine Zusammenstellung sämtlicher gesprochener Beiträge und informiert umfassend und transparent über die Beitragszuweisungen.
+2
 
 § 5
 Kompetenzen
@@ -108,13 +109,6 @@ Organisation und Durchführung von kantonalen, regionalen, nationalen
 oder internationalen Sportanlässen;
 h.
 Jubiläen von Verbänden und Vereinen;
-i.
-Teilnahme an internationalen Wettkämpfen;
-j.
-Sportanlagen.
-2
-Die Einzelheiten werden in den Anhängen zu dieser Verordnung geregelt.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.010
@@ -123,6 +117,13 @@ GS 2020.010
 
 369.11
 
+i.
+j.
+
+Teilnahme an internationalen Wettkämpfen;
+Sportanlagen.
+2
+Die Einzelheiten werden in den Anhängen zu dieser Verordnung geregelt.
 § 8
 Ausschluss von Beiträgen
 1
@@ -164,12 +165,11 @@ Mit Mitteln des Swisslos Sportfonds können zudem finanziert werden:
 a.
 die Beschaffung von Sportgeräten, Veranstaltungs- und Instruktionsmaterial durch das Sportamt, die den Vereinen, Gemeinden und Schulen leih weise zur Verfügung gestellt werden;
 b.
-der Baselbieter Sportpreis sowie die Anerkennungs- und Förderpreise gemäss der Sportpreisverordnung1) inklusive die mit der Preisverleihung
+der Baselbieter Sportpreis sowie die Anerkennungs- und Förderpreise gemäss der Sportpreisverordnung3) inklusive die mit der Preisverleihung
 entstehenden Ausgaben;
 c.
 spezielle Aktionen und Pilotprojekte.
-
-1) SGS 369.12
+3) SGS 369.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -261,6 +261,16 @@ eingefügt
 
 GS 2020.075
 
+08.12.2020
+
+01.01.2021
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2020.111
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.010
@@ -289,6 +299,16 @@ Erlass
 Erstfassung
 
 GS 2020.010
+
+§ 2 Abs. 2
+
+08.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.111
 
 § 12a
 
