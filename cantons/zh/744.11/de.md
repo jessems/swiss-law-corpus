@@ -3,130 +3,99 @@ jurisdiction: "ZH"
 number: "744.11"
 title: "Kantonale Personenbeförderungsverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/130099/de"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/744.11-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23132"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Kantonale Personenbeförderungsverordnung (KPBV)
+Kantonale Personenbeförderungsverordnung (KPBV)[^1]
 
-744.11
+(vom 1. Dezember 1999)[^2]
 
-Kantonale Personenbeförderungsverordnung
-(KPBV)4
-(vom 1. Dezember 1999)1
 Der Regierungsrat,
-gestützt auf Art. 36 der Verordnung vom 4. November 2009 über die
-Personenbeförderung (VPB)3,4
+
+gestützt auf Art. 36 der Verordnung vom 4. November 2009 über die Personenbeförderung (VPB)[^3][^1]
+
 beschliesst:
-§ 1.4 1 Das Amt für Verkehr entscheidet über Bewilligungen nach Zuständigkeit
-Art. 7 und Art. 30–35 VPB3. Es nimmt zu Gesuchen für eidgenössische
-Konzessionen gemäss Art. 6 Abs. 1 des Bundesgesetzes vom 20. März
-2009 über die Personenbeförderung (Personenbeförderungsgesetz,
-PBG)2 Stellung.
-2 Die Aufsicht über die Einhaltung der technischen Anforderungen und der Zulassungsvorschriften der eingesetzten Fahrzeuge oder
-Schiffe obliegt der nach der Gesetzgebung zuständigen kantonalen
-Behörde. Für die Aufsicht über die Einhaltung der übrigen Bewilligungsvoraussetzungen ist das Amt für Verkehr zuständig.
-§ 2. 1 Bewilligungsgesuche sind dem Amt für Verkehr4 in zweifa- Gesuche
-cher Ausfertigung spätestens drei Monate vor dem Zeitpunkt, auf welchen die Fahrten aufgenommen werden sollen, einzureichen.
-2 Das Gesuch enthält:
-1. Name, Vorname und Wohnadresse oder Firma, Sitz und Adresse
-der Gesuchstellerin oder des Gesuchstellers,
-2. Zweck der Fahrten,
-3. Angaben über die zu befördernden Personen,
-4. vorgesehene Fahrstrecke mit Bezeichnung der Anfangs- und Endpunkte sowie der Haltestellen,
-5. Angaben über die Zahl und die Häufigkeit der Fahrten sowie die
-Zeitspanne, während der die Fahrten ausgeführt werden,
-6. Angaben, ob die Fahrten in eigener Regie oder im Auftragsverhältnis ausgeführt werden,
-7. Zeitpunkt der vorgesehenen Betriebsaufnahme,
-8. gewünschte Bewilligungsdauer,
-9. Fahrplan und Tarif,
-10. Angaben über die Art und die Zulassung der einzusetzenden Fahrzeuge oder Schiffe,
-1. 7. 10 - 69
 
-1
+###### § 1[^1] Zuständigkeit
 
-744.11
+<sup>1</sup> Das Amt für Mobilität[^4] entscheidet über Bewilligungen nach Art. 7 und Art. 30–35 VPB[^3]. Es nimmt zu Gesuchen für eidgenössische Konzessionen gemäss Art. 6 Abs. 1 des Bundesgesetzes vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG)[^5] Stellung.
 
-Kantonale Personenbeförderungsverordnung (KPBV)
+<sup>2</sup> Die Aufsicht über die Einhaltung der technischen Anforderungen und der Zulassungsvorschriften der eingesetzten Fahrzeuge oder Schiffe obliegt der nach der Gesetzgebung zuständigen kantonalen Behörde. Für die Aufsicht über die Einhaltung der übrigen Bewilligungsvoraussetzungen ist das Amt für Mobilität[^4] zuständig.
 
-11. Angaben zur Art der Bewilligung,
-12. bei Änderungen zusätzlich deren Umschreibung,
-13. bei Übertragungen zusätzlich alle erforderlichen Angaben gemäss
-Ziffern 1 bis 10 über den künftigen Inhaber oder die Inhaberin der
-Bewilligung.
-3 Das Amt für Verkehr4 kann weitere Angaben verlangen.
-Vernehmlassungsverfahren
+###### § 2 Gesuche
 
-§ 3. Vor dem Bewilligungsentscheid werden der Verkehrsverbund
-sowie die weiteren betroffenen Amtsstellen angehört. Die Zulassung
-der Fahrzeuge oder Schiffe und die vorgesehene Fahrstrecke, einschliesslich der Haltestellen, sowie die Massnahmen zur Bevorzugung
-des öffentlichen Verkehrs werden durch die nach der Gesetzgebung
-zuständigen kantonalen Stellen beurteilt.
+<sup>1</sup> Bewilligungsgesuche sind dem Amt für Mobilität[^4] in zweifacher Ausfertigung spätestens drei Monate vor dem Zeitpunkt, auf welchen die Fahrten aufgenommen werden sollen, einzureichen.
 
-Fahrbetrieb
+<sup>2</sup> Das Gesuch enthält:
 
-§ 4. Der Fahrbetrieb darf erst aufgenommen werden, wenn die
-Bewilligung erteilt ist.
+- 1. Name, Vorname und Wohnadresse oder Firma, Sitz und Adresse der Gesuchstellerin oder des Gesuchstellers,
+- 2. Zweck der Fahrten,
+- 3. Angaben über die zu befördernden Personen,
+- 4. vorgesehene Fahrstrecke mit Bezeichnung der Anfangs- und Endpunkte sowie der Haltestellen,
+- 5. Angaben über die Zahl und die Häufigkeit der Fahrten sowie die Zeitspanne, während der die Fahrten ausgeführt werden,
+- 6. Angaben, ob die Fahrten in eigener Regie oder im Auftragsverhältnis ausgeführt werden,
+- 7. Zeitpunkt der vorgesehenen Betriebsaufnahme,
+- 8. gewünschte Bewilligungsdauer,
+- 9. Fahrplan und Tarif,
+- 10. Angaben über die Art und die Zulassung der einzusetzenden Fahrzeuge oder Schiffe,
+- 11. Angaben zur Art der Bewilligung,
+- 12. bei Änderungen zusätzlich deren Umschreibung,
+- 13. bei Übertragungen zusätzlich alle erforderlichen Angaben gemäss Ziffern 1 bis 10 über den künftigen Inhaber oder die Inhaberin der Bewilligung.
 
-Unterhaltsund Meldepflicht
+<sup>3</sup> Das Amt für Mobilität[^4] kann weitere Angaben verlangen.
 
-§ 5. 1 Die verwendeten Fahrzeuge oder Schiffe sind ständig in
-gutem Zustand zu halten.
-2 Der Wechsel von Fahrzeugen oder Schiffen und andere wesentliche Änderungen, die die Angaben gemäss § 2 betreffen, sind dem
-Amt für Verkehr4 umgehend zu melden.
+###### § 3 Vernehmlassungsverfahren
 
-Verzicht
+Vor dem Bewilligungsentscheid werden der Verkehrsverbund sowie die weiteren betroffenen Amtsstellen angehört. Die Zulassung der Fahrzeuge oder Schiffe und die vorgesehene Fahrstrecke, einschliesslich der Haltestellen, sowie die Massnahmen zur Bevorzugung des öffentlichen Verkehrs werden durch die nach der Gesetzgebung zuständigen kantonalen Stellen beurteilt.
 
-§ 6. Die Inhaberin oder der Inhaber der Bewilligung meldet den
-Verzicht auf die Bewilligung schriftlich dem Amt für Verkehr4.
+###### § 4 Fahrbetrieb
 
-Grundgebühr
+Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
 
-§ 7. 1 Die Grundgebühren für Bewilligung werden in einem Rahmen von Fr. 500 bis 2000 festgesetzt.4
-2 Die Gebührenordnung für die Verwaltungsbehörden ist ergänzend anwendbar.
+###### § 5 Unterhalts- und Meldepflicht
 
-Regalgebühr
+<sup>1</sup> Die verwendeten Fahrzeuge oder Schiffe sind ständig in gutem Zustand zu halten.
 
-§ 8. 1 Das Amt für Verkehr erhebt eine Regalgebühr. Sie beträgt
-für jedes Geltungsjahr der Bewilligung Fr. 10 pro Kilometer der auf
-Kantonsgebiet bewilligten Strecke. Angebrochene Kilometer werden
-auf den nächsten Kilometer aufgerundet.4
-2 Die Regalgebühr wird für die ganze Geltungsdauer der verliehenen Bewilligung berechnet. Bei nicht ganzjährigen Betrieben gilt bis zu
-sechs Monaten der halbe Jahressatz, für mehr als sechs Monate der
-ganze.
+<sup>2</sup> Der Wechsel von Fahrzeugen oder Schiffen und andere wesentliche Änderungen, welche die Angaben gemäss § 2 betreffen, sind dem Amt für Mobilität[^4] umgehend zu melden.
 
-Sonderregelungen
+###### § 6 Verzicht
 
-§ 9. Bei Schülertransporten gemäss Art. 7 lit. b VPB3 wird die
-Grundgebühr auf die Hälfte reduziert, und die Regalgebühr entfällt.4
-2 Behörden und Institutionen des Kantons sind von der Gebührenpflicht befreit, wenn die Bewilligung Dienstleistungen betrifft, die sie
-für sich selbst in Anspruch nehmen.
-2
+Die Inhaberin oder der Inhaber der Bewilligung meldet den Verzicht auf die Bewilligung schriftlich dem Amt für Mobilität[^4].
 
-Kantonale Personenbeförderungsverordnung (KPBV)
+###### § 7 Grundgebühr
 
-744.11
+<sup>1</sup> Die Grundgebühren für Bewilligung werden in einem Rahmen von Fr. 500 bis 2000 festgesetzt.[^1]
 
-§ 10.4 1 Bestehende Bewilligungen bleiben in Kraft. Änderungen Übergangsbestimmungen
-gemäss § 5 werden dem Amt für Verkehr gemeldet.
-2 Für bestehende, bisher nicht konzessionspflichtige Fahrbetriebe,
-die neu eine kantonale Bewilligung benötigen, ist das Gesuch spätestens drei Monate nach Inkrafttreten dieser Verordnung einzureichen.
-Der Fahrbetrieb darf einstweilen weitergeführt werden, sofern die im
-Betrieb eingesetzten Fahrzeuge oder Schiffe den gesetzlichen Anforderungen entsprechen.
-§ 11. Diese Verordnung tritt am 1. Januar 2000 in Kraft. Auf den Inkrafttreten
-gleichen Zeitpunkt wird die Verordnung über das Bewilligungsverfahren nach Automobilkonzessionsverordnung vom 4. Dezember 1996 aufgehoben.
+<sup>2</sup> Die Gebührenordnung für die Verwaltungsbehörden ist ergänzend anwendbar.
 
-1
+###### § 8 Regalgebühr
 
-OS 55, 570.
-SR 745.1.
-3 SR 745.11.
-4 Fassung gemäss RRB vom 19. Mai 2010 (OS 65, 300; ABl 2010, 1127). In Kraft
-seit 1. Juli 2010.
-2
+<sup>1</sup> Das Amt für Mobilität[^4] erhebt eine Regalgebühr. Sie beträgt für jedes Geltungsjahr der Bewilligung Fr. 10 pro Kilometer der auf Kantonsgebiet bewilligten Strecke. Angebrochene Kilometer werden auf den nächsten Kilometer aufgerundet.[^1]
 
-1. 7. 10 - 69
+<sup>2</sup> Die Regalgebühr wird für die ganze Geltungsdauer der verliehenen Bewilligung berechnet. Bei nicht ganzjährigen Betrieben gilt bis zu sechs Monaten der halbe Jahressatz, für mehr als sechs Monate der ganze.
 
-3
+###### § 9 Sonderregelungen
+
+Bei Schülertransporten gemäss Art. 7 lit. b VPB[^3] wird die Grundgebühr auf die Hälfte reduziert, und die Regalgebühr entfällt.[^1]
+
+<sup>2</sup> Behörden und Institutionen des Kantons sind von der Gebührenpflicht befreit, wenn die Bewilligung Dienstleistungen betrifft, die sie für sich selbst in Anspruch nehmen.
+
+###### § 10[^1] Übergangsbestimmungen
+
+<sup>1</sup> Bestehende Bewilligungen bleiben in Kraft. Änderungen gemäss § 5 werden dem Amt für Mobilität[^4] gemeldet.
+
+<sup>2</sup> Für bestehende, bisher nicht konzessionspflichtige Fahrbetriebe, die neu eine kantonale Bewilligung benötigen, ist das Gesuch spätestens drei Monate nach Inkrafttreten dieser Verordnung einzureichen. Der Fahrbetrieb darf einstweilen weitergeführt werden, sofern die im Betrieb eingesetzten Fahrzeuge oder Schiffe den gesetzlichen Anforderungen entsprechen.
+
+###### § 11 Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2000 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über das Bewilligungsverfahren nach Automobilkonzessionsverordnung vom 4. Dezember 1996 aufgehoben.
+
+[^1]: Fassung gemäss RRB vom 19. Mai 2010 (OS 65, 300; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
+[^2]: OS 55, 570.
+[^3]: SR 745.11.
+[^4]: Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 658; ABl 2020-12-11). In Kraft seit 1. Januar 2021.
+[^5]: SR 745.1.
