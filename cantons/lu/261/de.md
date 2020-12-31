@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "261"
 title: "Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/261/versions/3511/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/261/versions/3648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11804"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke
 
-vom 10.05.2010 (Stand 01.01.2020)
+vom 10.05.2010 (Stand 01.01.2021)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -47,13 +47,13 @@ beschliesst:
 
 <sup>1</sup> Das Bezirksgericht Hochdorf hat seinen Sitz in Hochdorf.
 
-<sup>2</sup> Der Gerichtsbezirk Hochdorf umfasst die Gemeinden Aesch, Altwis, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Rain, Römerswil, Rothenburg, Root und Schongau.
+<sup>2</sup> Der Gerichtsbezirk Hochdorf umfasst die Gemeinden Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Rain, Römerswil, Rothenburg, Root und Schongau. \*
 
 ###### § 5 Bezirksgericht Willisau
 
 <sup>1</sup> Das Bezirksgericht Willisau hat seinen Sitz in Willisau.
 
-<sup>2</sup> Der Gerichtsbezirk Willisau umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell. \*
+<sup>2</sup> Der Gerichtsbezirk Willisau umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell. \*
 
 # 3 Arbeitsgericht
 
@@ -116,8 +116,10 @@ K 2010 1467 | G 2010 182
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 10.05.2010 | 01.01.2011 | Erstfassung | K 2010 1467 \| G 2010 182 |
+| § 4 Abs. 2 | 22.06.2020 | 01.01.2021 | geändert | G 2020-057 |
 | § 5 Abs. 2 | 14.05.2012 | 01.01.2013 | geändert | G 2012 122\|167\|169\|171 |
 | § 5 Abs. 2 | 18.06.2019 | 01.01.2020 | geändert | G 2019-027 |
+| § 5 Abs. 2 | 22.06.2020 | 01.01.2021 | geändert | G 2020-059 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -126,6 +128,8 @@ K 2010 1467 | G 2010 182
 | 10.05.2010 | 01.01.2011 | Erlass | Erstfassung | K 2010 1467 \| G 2010 182 |
 | 14.05.2012 | 01.01.2013 | § 5 Abs. 2 | geändert | G 2012 122\|167\|169\|171 |
 | 18.06.2019 | 01.01.2020 | § 5 Abs. 2 | geändert | G 2019-027 |
+| 22.06.2020 | 01.01.2021 | § 4 Abs. 2 | geändert | G 2020-057 |
+| 22.06.2020 | 01.01.2021 | § 5 Abs. 2 | geändert | G 2020-059 |
 
 [^1]: SRL Nr. 260 (G 2010 129)
 [^2]: KR 2010 534
