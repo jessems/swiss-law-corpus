@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/1519/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/2148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Steuergesetz
 
-Vom 30. Januar 2001 (Stand 1. Januar 2016)
+Vom 30. Januar 2001 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -257,16 +257,20 @@ beschliesst:
 
 # 3. Quellensteuer
 
-###### § 29 Nebenerwerb
+###### § 29 Ordentliche Veranlagung bei Vergütungen aus dem Ausland \*
 
-<sup>1</sup> Als Nebenerwerb gilt eine Tätigkeit, bei der
+<sup>1</sup> Erhält eine steuerpflichtige Person die Vergütungen von einer nicht in der Schweiz ansässigen Schuldnerin oder einem nicht in der Schweiz ansässigen Schuldner der steuerbaren Leistung, so wird sie im ordentlichen Verfahren veranlagt. \*
 
-- a) die wöchentliche Arbeitszeit in der Regel weniger als 15 Stunden beträgt oder monatlich 60 Stunden nicht übersteigt und
-- b) das Bruttoeinkommen weniger als Fr. 2000.– monatlich beträgt.
+- a) \* …
+- b) \* …
 
-###### § 30 Besondere Berufsauslagen
+<sup>2</sup> Sie wird jedoch im Kanton an der Quelle besteuert, wenn: \*
 
-<sup>1</sup> Die kantonale Steuerverwaltung trägt bei Personen, welche im Kanton einer zeitlich befristeten Erwerbstätigkeit nachgehen, den besonderen Berufsauslagen durch entsprechende Abzüge Rechnung.
+- a) die Vergütung der Leistung von einer in der Schweiz gelegenen Betriebsstätte oder festen Einrichtung der Arbeitgeberin oder des Arbeitgebers getragen wird;
+- b) eine Arbeitnehmerentsendung unter verbundenen Gesellschaften vorliegt und die Gesellschaft mit Sitz in der Schweiz als faktische Arbeitgeberin zu qualifizieren ist; oder
+- c) eine ausländische Personalverleiherin oder ein ausländischer Personalverleiher im Widerspruch zu Art. 12 Abs. 2 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989 (AVG) [^2] Personal an einen Einsatzbetrieb in der Schweiz verleiht und die Vergütung der Leistung von diesem Einsatzbetrieb getragen wird.
+
+###### § 30 \* …
 
 ###### § 31 Wechsel der Veranlagungsart
 
@@ -280,7 +284,7 @@ beschliesst:
 
 <sup>2</sup> Der Steuerbetrag ist in der Regel innert 30 Tagen nach Fälligkeit von der Schuldnerin oder dem Schuldner der steuerbaren Leistung der Steuerverwaltung zu überweisen.
 
-<sup>3</sup> Für verspätet entrichtete Steuern werden Verzugszinsen belastet bzw. bei zuviel bezahlten Steuern Vergütungszinsen geleistet.
+<sup>3</sup> Für verspätet entrichtete Steuern werden Verzugszinsen belastet. \*
 
 <sup>4</sup> Im Übrigen gelten die allgemeinen Regeln des Steuerbezugs.
 
@@ -381,7 +385,7 @@ nach Eintritt der allgemeinen Fälligkeit der Steuer für das betreffende Steuer
 
 ###### § 45 Zuständigkeit
 
-<sup>1</sup> Die kantonale Steuerverwaltung vollzieht als Kantonale Verwaltung für die direkte Bundessteuer das Bundesgesetz über die direkte Bundessteuer (DBG) vom 14. Dezember 1990[^2], soweit diese Verordnung nicht etwas anderes bestimmt.
+<sup>1</sup> Die kantonale Steuerverwaltung vollzieht als Kantonale Verwaltung für die direkte Bundessteuer das Bundesgesetz über die direkte Bundessteuer (DBG) vom 14. Dezember 1990[^3], soweit diese Verordnung nicht etwas anderes bestimmt.
 
 <sup>2</sup> Soweit das Verfahren nicht bundesrechtlich geregelt ist, gelten sinngemäss die Bestimmungen des Steuergesetzes.
 
@@ -413,11 +417,11 @@ nach Eintritt der allgemeinen Fälligkeit der Steuer für das betreffende Steuer
 
 ###### § 49 Zuständigkeit
 
-<sup>1</sup> Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben das Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965[^3] und trifft die entsprechenden Entscheide.
+<sup>1</sup> Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben das Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965[^4] und trifft die entsprechenden Entscheide.
 
 ###### § 50 Verfahren
 
-<sup>1</sup> Das Entscheid- und Rechtsmittelverfahren richtet sich nach den Art. 52 bis 56 des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965[^4].
+<sup>1</sup> Das Entscheid- und Rechtsmittelverfahren richtet sich nach den Art. 52 bis 56 des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965[^5].
 
 <sup>2</sup> Das kantonale Verwaltungsgericht übt die Funktion als Steuerrekurskommission aus. Es ist einzige Beschwerdeinstanz.
 
@@ -431,7 +435,7 @@ nach Eintritt der allgemeinen Fälligkeit der Steuer für das betreffende Steuer
 
 ###### § 52 Zuständigkeit
 
-<sup>1</sup> Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben die Verordnung über die pauschale Steueranrechnung vom 22. August 1967[^5] und trifft die entsprechenden Entscheide.
+<sup>1</sup> Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben die Verordnung über die pauschale Steueranrechnung vom 22. August 1967[^6] und trifft die entsprechenden Entscheide.
 
 ###### § 53 Verfahren
 
@@ -461,15 +465,15 @@ nach Eintritt der allgemeinen Fälligkeit der Steuer für das betreffende Steuer
 
 <sup>2</sup> Rückwirkend auf den 1. Januar 2001 werden folgende Erlasse aufgehoben:
 
-- 1. Vollziehungsverordnung zum Gesetz über die Kantons- und Gemeindesteuern vom 18. Juni 1979[^6];
-- 2. Verordnung über die Erhebung einer Quellensteuer vom 4. Januar 1995[^7];
-- 3. Verordnung über den Einschluss von Arbeitgebern in Personalvorsorgestiftungen vom 30. Dezember 1980[^8];
-- 4. Reglement für die Beamten der kantonalen Steuerverwaltung vom 18. Juli 1945[^9];
-- 5. Regierungsratsbeschluss über die Erhebung der Kirchensteuer von Personen in gemischter Ehe vom 10. Dezember 1955[^10];
-- 6. Regierungsratsbeschluss betreffend Entschädigung der Gemeinden bei Nachlass-Inventaraufnahmen für die direkte Bundessteuer vom 13. Juni 1995[^11];
-- 7. Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 4. Januar 1995[^12];
-- 8. Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 30. Dezember 1966[^13];
-- 9. Vollziehungsverordnung zum Bundesratsbeschluss über die pauschale Steueranrechnung vom 11. Dezember 1967[^14].
+- 1. Vollziehungsverordnung zum Gesetz über die Kantons- und Gemeindesteuern vom 18. Juni 1979[^7];
+- 2. Verordnung über die Erhebung einer Quellensteuer vom 4. Januar 1995[^8];
+- 3. Verordnung über den Einschluss von Arbeitgebern in Personalvorsorgestiftungen vom 30. Dezember 1980[^9];
+- 4. Reglement für die Beamten der kantonalen Steuerverwaltung vom 18. Juli 1945[^10];
+- 5. Regierungsratsbeschluss über die Erhebung der Kirchensteuer von Personen in gemischter Ehe vom 10. Dezember 1955[^11];
+- 6. Regierungsratsbeschluss betreffend Entschädigung der Gemeinden bei Nachlass-Inventaraufnahmen für die direkte Bundessteuer vom 13. Juni 1995[^12];
+- 7. Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 4. Januar 1995[^13];
+- 8. Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 30. Dezember 1966[^14];
+- 9. Vollziehungsverordnung zum Bundesratsbeschluss über die pauschale Steueranrechnung vom 11. Dezember 1967[^15].
 
 §§ 49–51 vom Bund genehmigt am 9. März 2001.
 
@@ -523,6 +527,13 @@ GS 27, 1
 | 15.12.2015 | 01.01.2016 | § 31<sup>bis</sup> | aufgehoben | GS 2015/070 |
 | 15.12.2015 | 01.01.2016 | § 36 Abs. 1 | geändert | GS 2015/069 |
 | 15.12.2015 | 01.01.2016 | § 37 Abs. 2 | geändert | GS 2015/069 |
+| 20.10.2020 | 01.01.2021 | § 29 | Titel geändert | GS 2020/061 |
+| 20.10.2020 | 01.01.2021 | § 29 Abs. 1 | geändert | GS 2020/061 |
+| 20.10.2020 | 01.01.2021 | § 29 Abs. 1, a) | aufgehoben | GS 2020/061 |
+| 20.10.2020 | 01.01.2021 | § 29 Abs. 1, b) | aufgehoben | GS 2020/061 |
+| 20.10.2020 | 01.01.2021 | § 29 Abs. 2 | eingefügt | GS 2020/061 |
+| 20.10.2020 | 01.01.2021 | § 30 | aufgehoben | GS 2020/061 |
+| 20.10.2020 | 01.01.2021 | § 32 Abs. 3 | geändert | GS 2020/061 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -563,8 +574,15 @@ GS 27, 1
 | § 19<sup>bis</sup> | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
 | § 22 | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
 | § 26 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
+| § 29 | 20.10.2020 | 01.01.2021 | Titel geändert | GS 2020/061 |
+| § 29 Abs. 1 | 20.10.2020 | 01.01.2021 | geändert | GS 2020/061 |
+| § 29 Abs. 1, a) | 20.10.2020 | 01.01.2021 | aufgehoben | GS 2020/061 |
+| § 29 Abs. 1, b) | 20.10.2020 | 01.01.2021 | aufgehoben | GS 2020/061 |
+| § 29 Abs. 2 | 20.10.2020 | 01.01.2021 | eingefügt | GS 2020/061 |
+| § 30 | 20.10.2020 | 01.01.2021 | aufgehoben | GS 2020/061 |
 | § 31<sup>bis</sup> | 02.10.2012 | 01.01.2013 | eingefügt | GS 31, 631 |
 | § 31<sup>bis</sup> | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
+| § 32 Abs. 3 | 20.10.2020 | 01.01.2021 | geändert | GS 2020/061 |
 | § 36 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | GS 2014/061 |
 | § 36 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/069 |
 | § 37 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/069 |
@@ -574,16 +592,17 @@ GS 27, 1
 | § 56 | 02.10.2012 | 01.01.2013 | aufgehoben | GS 31, 631 |
 
 [^1]: BGS 632.1
-[^2]: SR 642.11
-[^3]: SR 642.21
+[^2]: SR 823.11
+[^3]: SR 642.11
 [^4]: SR 642.21
-[^5]: SR 672.201
-[^6]: GS 21, 257
-[^7]: GS 25, 15
-[^8]: GS 21, 575
-[^9]: GS 15, 285
-[^10]: GS 17, 293
-[^11]: GS 25, 115
-[^12]: GS 25, 1
-[^13]: GS 19, 271
-[^14]: GS 19, 403
+[^5]: SR 642.21
+[^6]: SR 672.201
+[^7]: GS 21, 257
+[^8]: GS 25, 15
+[^9]: GS 21, 575
+[^10]: GS 15, 285
+[^11]: GS 17, 293
+[^12]: GS 25, 115
+[^13]: GS 25, 1
+[^14]: GS 19, 271
+[^15]: GS 19, 403
