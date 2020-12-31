@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "173.12"
 title: "Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/184611/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18520"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Obergerichts über die personelle
 Organisation der Bezirksgerichte
-vom 18. Februar 2010 (Stand 1. Januar 2013)
+vom 18. Februar 2010 (Stand 1. Januar 2021)
 
 § 1
 Zahl der Richterinnen und Richter
@@ -28,15 +28,13 @@ nebenamtliche Mitglieder und drei Ersatzmitglieder.
 § 2
 Gesamter Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter
 1 Der gesamte Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter einschliesslich Präsidium beträgt:
-1.
-für das Bezirksgericht Arbon:
-320 %;
+1. * für das Bezirksgericht Arbon:
+340 %;
 2.
 für das Bezirksgericht Frauenfeld:
 380 %;
-3.
-für das Bezirksgericht Kreuzlingen:
-280 %;
+3. * für das Bezirksgericht Kreuzlingen:
+310 %;
 4.
 für das Bezirksgericht Münchwilen:
 260 %;
@@ -63,29 +61,24 @@ entscheidet das Obergericht.
 Personelle Organisation der Bezirksgerichte - V des Obergerichts
 
 Liegt das gesamte von den Berufsrichterinnen und Berufsrichtern eines Bezirksgerichts festgelegte Pensum zu tief, um die Aufgabenerfüllung des Gerichts zu
-gewährleisten, kann das Obergericht bei geringen Differenzen das Gesamtpensum
-der Gerichtsschreiberinnen und Gerichtsschreiber dieses Bezirksgerichts erhöhen;
-andernfalls ordnet es Nachwahlen an.
+gewährleisten, kann es dem Obergericht eine Umwandlung von Pensen beantragen.
+Das Obergericht kann mit einem Faktor von 1,5 in beschränktem Umfang der Umwandlung von Richterpensen in Gerichtsschreiberpensen zustimmen, sofern es die
+Verhältnisse zulassen. Andernfalls ordnet das Obergericht Nachwahlen an. *
 2
 
 § 5
 Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber
 1 Das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber des Bezirksgerichts beträgt:
-1.
-für das Bezirksgericht Arbon:
-240 %;
-2.
-für das Bezirksgericht Frauenfeld:
+1. * für das Bezirksgericht Arbon:
 290 %;
-3.
-für das Bezirksgericht Kreuzlingen:
+2. * für das Bezirksgericht Frauenfeld:
+325 %;
+3. * für das Bezirksgericht Kreuzlingen:
+265 %;
+4. * für das Bezirksgericht Münchwilen:
 220 %;
-4.
-für das Bezirksgericht Münchwilen:
-200 %;
-5.
-für das Bezirksgericht Weinfelden:
-230 %.
+5. * für das Bezirksgericht Weinfelden:
+255 %.
 2 Der Beschäftigungsgrad der einzelnen Gerichtsschreiberinnen und Gerichtsschreiber wird vom Bezirksgericht festgelegt.
 3 Der Einsatz von ausserordentlichen Gerichtsschreiberinnen und Gerichtsschreibern
 bleibt vorbehalten.
@@ -111,26 +104,66 @@ Personelle Organisation der Bezirksgerichte - V des Obergerichts
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 2 Abs. 1, 1.
+§ 2 Abs. 1, 3.
+§ 4 Abs. 2
+§ 5 Abs. 1, 1.
+§ 5 Abs. 1, 2.
+§ 5 Abs. 1, 3.
+§ 5 Abs. 1, 4.
+§ 5 Abs. 1, 5.
 § 5a
 § 5b
 
 Beschluss
 18.02.2010
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
 22.10.2012
 22.10.2012
 
 Inkrafttreten
 01.01.2011
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2013
 01.01.2013
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 
 Amtsblatt
 ABl. 9/2010
+21/2021
+21/2021
+21/2021
+21/2021
+21/2021
+21/2021
+21/2021
+21/2021
 45/2012
 45/2012
 
