@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.61"
 title: "Verordnung über das Gesamtverkehrsmodell"
 lang: "de"
-version: "2015-08-01"
-source: "https://zh.odat.ch/cc/722.61-090.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/722.61-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23999"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,9 +16,9 @@ Verordnung über das Gesamtverkehrsmodell (GVMV)
 
 Der Regierungsrat beschliesst:
 
-###### § 1 Gesamtverkehrsmodell – a. Grundsatz
+###### § 1[^3] Gesamtverkehrsmodell – a. Grundsatz
 
-Das Amt für Verkehr (Amt) betreibt zum Zweck der kantonalen Verkehrsplanung ein Gesamtverkehrsmodell, das die Wechselwirkungen zwischen den Verkehrsmitteln sowie zwischen der Verkehrs- und der Siedlungsentwicklung abbildet.
+Das Amt für Mobilität (Amt) betreibt zum Zweck der kantonalen Verkehrsplanung ein Gesamtverkehrsmodell, das die Wechselwirkungen zwischen den Verkehrsmitteln sowie zwischen der Verkehrs- und der Siedlungsentwicklung abbildet.
 
 ###### § 2 b. Zusammenarbeit
 
@@ -63,23 +63,23 @@ Die Nutzungsberechtigten erstatten dem Amt Bericht über jede Modellanwendung. D
 
 <sup>1</sup> Für Unterstützungsleistungen gemäss § 3 Abs. 1 lit. a erhebt das Amt die im Anhang aufgeführten Gebühren.
 
-<sup>2</sup> Für die Bereitstellung von Daten gemäss § 3 Abs. 1 lit. b werden Gebühren nach Massgabe des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^3] erhoben.
+<sup>2</sup> Für die Bereitstellung von Daten gemäss § 3 Abs. 1 lit. b werden Gebühren nach Massgabe des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^4] erhoben.
 
 # Anhang
 
 # 1. Nutzungsgebühren gemäss § 5 Abs. 1 Modell A
 
-| Grundgebühr | Fr. 500 / Jahr |
+| Grundgebühr | Fr. 500 /Jahr |
 |---|---|
 | Anwendungsgebühr | Fr. 150 bis Fr. 2000 pro Anwendung in Abhängigkeit des verwendeten Modellausschnitts und der verwendeten Modellzustände |
 | Modell B |  |
-| Pauschalgebühr | Fr. 5000 / Jahr |
+| Pauschalgebühr | Fr. 5000/Jahr |
 
 # 2. Gebühr für Unterstützungsleistungen gemäss § 7 Abs. 1
 
-| Stundenansatz | Fr. 100 bis Fr. 180 in Abhängigkeit der notwendigen Qualifikation der oder des Mitarbeitenden |
-|---|---|
+Stundenansatz Fr. 100 bis Fr. 180 in Abhängigkeit der notwendigen Qualifikation der oder des Mitarbeitenden
 
 [^1]: OS 70, 268; Begründung siehe ABl 2015-05-08.
 [^2]: Inkrafttreten: 1. August 2015.
-[^3]: LS 170.4.
+[^3]: Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 656; ABl 2020-12-11). In Kraft seit 1. Januar 2021.
+[^4]: LS 170.4.
