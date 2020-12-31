@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.61"
 title: "Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/70305/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 betreffend die Einführung des Kindes- und
 Erwachsenenschutzrechts
-vom 3. Mai 2012 (Stand 1. Januar 2017)
+vom 3. Mai 2012 (Stand 1. Januar 2021)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 (Erwachsenenschutz, Personenrecht und Kindesrecht) 1),
 gestützt auf Artikel 62, 63 und 67 des Gesetzes betreffend die Einführung
@@ -153,7 +153,10 @@ Zuständigkeit, Organisation und Kosten
 Zuständig für ein Mandat ist jeweils die Einwohnergemeinde am Wohnsitz der betroffenen Person, soweit die Kindes- und Erwachsenenschutzbehörde nichts anderes bestimmt.
 2
 
-Die Einwohnergemeinden sorgen für eine ausreichende Anzahl an berufsmässigen und privaten Beiständinnen und Beiständen, welche die erforderliche Eignung mitbringen. Sie führen zuhanden der Kindes- und Erwachsenenschutzbehörde ein Verzeichnis.
+Die Einwohnergemeinden sorgen für eine ausreichende Anzahl an
+berufsmässigen und privaten Beiständinnen und Beiständen, welche die
+erforderliche Eignung mitbringen. Sie führen zuhanden der Kindes- und
+Erwachsenenschutzbehörde ein Verzeichnis.
 3
 
 Können die Entschädigung und der Spesenersatz der Beiständin oder
@@ -328,8 +331,7 @@ Anordnung
 
 1
 
-Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung
-zuständig, so holt sie die Meinung der behandelnden Ärztin oder des behandelnden Arztes ein und ordnet eine geeignete Nachbetreuung an.
+Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig, so holt sie die Meinung der behandelnden Ärztin oder des behandelnden Arztes ein und ordnet eine geeignete Nachbetreuung an.
 2
 
 Ist die Einrichtung für die Entlassung zuständig, vereinbart sie mit der
@@ -341,8 +343,8 @@ Art. 19
 Überprüfung
 
 Für die Begleitung während der Nachbetreuung sowie die Überprüfung
-der Einhaltung der Anweisungen gilt Art. 13 dieser Verordnung
-sinngemäss.
+der Einhaltung der Anweisungen gilt Art. 13 dieser Verordnung sinngemäss.
+
 6
 
 211.61
@@ -386,18 +388,16 @@ Abgeltung der Behördenorganisation
 1
 
 Die Abgeltung der kantonalen Behördenorganisation (Fachbehörde, unterstützende Dienste, Bewährungshilfe) durch die Einwohnergemeinden
-beträgt für die Jahre 2015 bis 2016 0,065 und für die Jahre 2017 bis 2020
-0,055 Steuereinheiten. *
+beträgt 0,050 Steuereinheiten. *
 2
 
-Die Basis für die Berechnung der abzugeltenden Steuereinheiten ist der
-Durchschnitt der Steuererträge der Einkommens- und Vermögenssteuern
-der natürlichen Personen der drei vorausgehenden Jahre. *
+Die Basis für die Berechnung der abzugeltenden Steuereinheiten sind
+die Steuererträge der Einkommens- und Vermögenssteuern der natürlichen Personen des vorausgehenden Jahres. *
 3
 
-Die Abgeltung kann mit den Steuerablieferungen des Kantons an die
-Gemeinden verrechnet werden. Der Regierungsrat kann das Nähere in
-Ausführungsbestimmungen regeln. *
+Die Abgeltung wird mit den Steuerablieferungen des Kantons an die
+Gemeinden verrechnet. *
+
 4)
 
 GDB 133.21 und 134.14
@@ -447,9 +447,7 @@ Art. 27
 
 Aufsicht über Wohn- und Pflegeeinrichtungen
 
-Wohn- und Pflegeeinrichtungen, in denen minderjährige oder
-urteilsunfähige Personen betreut werden, unterstehen der Aufsicht des
-Regierungsrats, soweit nicht durch bundesrechtliche oder kantonalrechtliche Vorschriften bereits eine genügende Aufsicht gewährleistet ist.
+Wohn- und Pflegeeinrichtungen, in denen minderjährige oder urteilsunfähige Personen betreut werden, unterstehen der Aufsicht des Regierungsrats, soweit nicht durch bundesrechtliche oder kantonalrechtliche Vorschriften bereits eine genügende Aufsicht gewährleistet ist.
 
 5)
 
@@ -464,8 +462,7 @@ Internationale Abkommen
 
 1
 
-Die Kindes- und Erwachsenenschutzbehörde ist Zentrale Behörde
-gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)6) sowie Vollstreckungsbehörde gemäss Art. 12 Abs.
+Die Kindes- und Erwachsenenschutzbehörde ist Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)6) sowie Vollstreckungsbehörde gemäss Art. 12 Abs.
 1 BG-KKE.
 2
 
@@ -540,7 +537,11 @@ geändert durch:
 - Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft
 seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Vorlage des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
 - Nachtrag vom 1. Juli 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 46),
-Botschaft und Vorlage des Regierungsrats vom 13. Oktober 2015, Sitzung des Kantonsrats vom 1. Juli 2016 (23.16.04)
+Botschaft und Vorlage des Regierungsrats vom 17. Mai 2016, Sitzung
+des Kantonsrats vom 1. Juli 2016 (23.16.04)
+- Nachtrag vom 28. Mai 2020, in Kraft seit 1. Januar 2021 (OGS 2020,
+17), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Sitzung
+des Kantonsrats vom 28. Mai 2020 (32.20.01/ 23.20.02)
 
 10)
 
@@ -573,6 +574,9 @@ Fundstelle
 03.12.2015
 01.07.2016
 01.07.2016
+28.05.2020
+28.05.2020
+28.05.2020
 
 01.01.2013
 01.01.2015
@@ -582,6 +586,9 @@ Fundstelle
 01.02.2016
 01.01.2017
 01.01.2017
+01.01.2021
+01.01.2021
+01.01.2021
 
 Erlass
 Art. 2 Abs. 1
@@ -591,6 +598,9 @@ Art. 23 Abs. 3
 Art. 22 Abs. 1
 Art. 23 Abs. 1
 Art. 31 Abs. 1
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
 
 Erstfassung
 geändert
@@ -598,6 +608,9 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -609,6 +622,9 @@ OGS 2014, 57
 OGS 2015, 64
 OGS 2016, 46
 OGS 2016, 46
+OGS 2020, 17
+OGS 2020, 17
+OGS 2020, 17
 
 11
 
@@ -630,7 +646,10 @@ Art. 2 Abs. 1
 Art. 22 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 1
+Art. 23 Abs. 1
 Art. 23 Abs. 2
+Art. 23 Abs. 2
+Art. 23 Abs. 3
 Art. 23 Abs. 3
 Art. 31 Abs. 1
 
@@ -639,8 +658,11 @@ Art. 31 Abs. 1
 03.12.2015
 04.12.2014
 01.07.2016
+28.05.2020
 04.12.2014
+28.05.2020
 04.12.2014
+28.05.2020
 01.07.2016
 
 01.01.2013
@@ -648,13 +670,19 @@ Art. 31 Abs. 1
 01.02.2016
 01.01.2015
 01.01.2017
+01.01.2021
 01.01.2015
+01.01.2021
 01.01.2015
+01.01.2021
 01.01.2017
 
 Erstfassung
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -666,8 +694,11 @@ OGS 2014, 57
 OGS 2015, 64
 OGS 2014, 57
 OGS 2016, 46
+OGS 2020, 17
 OGS 2014, 57
+OGS 2020, 17
 OGS 2014, 57
+OGS 2020, 17
 OGS 2016, 46
 
 12
