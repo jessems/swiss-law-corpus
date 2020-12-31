@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/101178/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Kosten und der Restbeiträge der öffentlichen
 Hand für die Organisationen für
 Krankenpflege zu Hause und die
 selbstständigen Pflegefachpersonen
-vom 18.12.2019 (Stand 01.01.2020)
+vom 02.12.2020 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -26,7 +26,8 @@ März 1994 (KVG), insbesondere Artikel 25a;
 eingesehen die Verordnung des Eidgenössischen Departements des Innern
 über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29.
 September 1995 (KLV);
-eingesehen das Gesetz über die Langzeitpflege vom 14. September 2011;
+eingesehen das Gesetz über die Langzeitpflege vom 14. September 2011
+(GLP);
 eingesehen die Verordnung über die Planung und die Finanzierung der
 Langzeitpflege vom 15. Oktober 2014;
 auf Antrag des für die Gesundheit zuständigen Departements,
@@ -62,20 +63,17 @@ Die fakturierbaren Kosten für die Pflegeleistungen pro Stunde:
 a)
 b)
 c)
-2
 
-98 Franken für die Leistungen der Abklärung und Beratung;
-92 Franken für die Leistungen der Untersuchung und Behandlung;
-73 Franken für die Leistungen der Grundpflege.
-
-abrogé
+105 Franken für die Leistungen der Abklärung und Beratung;
+96 Franken für die Leistungen der Untersuchung und Behandlung;
+74 Franken für die Leistungen der Grundpflege.
 
 Art. 3
 1
 
-Fakturierbare Kosten 2020
+Fakturierbare Kosten 2021
 
-Restbeitrag 2020
+Restbeitrag 2021
 
 Die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Stunde:
 
@@ -88,21 +86,21 @@ Anteil Gemeinde
 
 Abklärung und Beratung
 
-14.75
+19.65
 
-6.35
+8.45
 
 Untersuchung und Behandlung
 
-20.30
+23.10
 
-8.70
+9.90
 
 Grundpflege
 
-14.30
+15.00
 
-6.10
+6.40
 
 Art. 4
 
@@ -127,10 +125,10 @@ dieses Beschlusses beauftragt.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-18.12.2019
+02.12.2020
 
 Inkrafttreten
-01.01.2020
+01.01.2021
 
 Element
 Erlass
@@ -139,7 +137,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-002
+RO/AGS 2020-123
 
 3
 
@@ -152,13 +150,13 @@ Erlass
 4
 
 Beschluss
-18.12.2019
+02.12.2020
 
 Inkrafttreten
-01.01.2020
+01.01.2021
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-002
+RO/AGS 2020-123
