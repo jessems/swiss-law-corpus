@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/2729/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/2790/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für den Kindergarten und die Primarschule
 
-Vom 13.05.2003 (Stand 01.01.2018)
+Vom 13.05.2003 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -84,14 +84,16 @@ beschliesst:
 
 <sup>3</sup> Zur Hausordnung ist zusätzlich die Stellungnahme der Hauswartin oder des Hauswarts einzuholen.
 
-###### § 7 Schul- und Büromaterialverwaltung
+###### § 7 Lehrmittel, Schul- und Büromaterial \*
 
-<sup>1</sup> Die Schul- und Büromaterialverwaltung hat in Bezug auf die Volksschulen insbesondere folgende Aufgaben:
+<sup>1</sup> Obligatorische Lehrmittel müssen die Kindergärten und die Primarschulen beim Stab Rechnungswesen, Einkauf und Logistik der Bildungs-, Kultur- und Sportdirektion beziehen. \*
 
-- a. den Einkauf, die Lagerung und die Abgabe von Lehrmitteln, Schulmaterialien und Büroartikeln;
-- b. den Einkauf und den Unterhalt von Kopier-, Büro- und anderen Apparaten;
-- c. die Führung des Sekretariats der Lehrmittelkommissionen;
-- d. die Leitung der Budgetkommission der Sekundarschule.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+
+<sup>2</sup> Bei Bedarf können sie beim Stab Rechnungswesen, Einkauf und Logistik auch die übrigen Lehrmittel, Schulmaterial, Büromaterial sowie Drucksachen beziehen. \*
 
 # 2 Eintritt in den Kindergarten
 
@@ -99,21 +101,23 @@ beschliesst:
 
 <sup>1</sup> Kinder, welche bis und mit Stichtag das 4. Altersjahr vollendet haben, treten auf Beginn des nächsten Schuljahres in den Kindergarten ein.
 
-<sup>2</sup> Als Stichtag gilt:
+<sup>2</sup> Als Stichtag gilt der 31. Juli des Jahres, in dem das jeweilige Schuljahr beginnt. \*
 
-- a. für das Schuljahr 2012/2013 der 15. Mai 2012;
-- b. für das Schuljahr 2013/2014 der 31. Mai 2013;
-- c. für das Schuljahr 2014/2015 der 15. Juni 2014;
-- d. für das Schuljahr 2015/2016 der 30. Juni 2015;
-- e. für das Schuljahr 2016/2017 der 15. Juli 2016;
-- f. für das Schuljahr 2017/2018 der 31. Juli 2017;
-- g. für die nachfolgenden Schuljahre der 31. Juli des Jahres, in dem das jeweilige Schuljahr beginnt.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
+- f. \* …
+- g. \* …
 
 ###### § 8a \* Ausserordentlicher Eintritt in den Kindergarten
 
-<sup>1</sup> Auf Antrag der Erziehungsberechtigten kann die Schulleitung Kinder, die bis zu 15 Tagen vor oder nach dem Stichtag geboren sind, 1 Jahr früher einschulen bzw. die Einschulung um 1 Jahr zurückstellen. Voraussetzung für die frühere Einschulung ist, dass deshalb keine zusätzliche Klasse gebildet werden muss.
+<sup>1</sup> Auf Antrag der Erziehungsberechtigten kann die Schulleitung Kinder, die bis zu 15 Tage nach dem Stichtag geboren sind, 1 Jahr früher einschulen. Voraussetzung dafür ist, dass deshalb keine zusätzliche Klasse gebildet werden muss. \*
 
-<sup>2</sup> Gestützt auf eine fachliche Beurteilung durch den Schulpsychologischen Dienst oder den Kinder- und Jugendpsychiatrischen Dienst können die Erziehungsberechtigten der Schulleitung beantragen, den Schuleintritt ihres Kindes um 1 Jahr aufzuschieben.
+<sup>2</sup> Die Erziehungsberechtigten entscheiden nach Rücksprache mit der Schulleitung, ob sie ihr Kind 1 Jahr später einschulen lassen wollen. \*
+
+<sup>3</sup> Der Antrag auf Rückstellung muss zusammen mit der Anmeldung für die Einschulung eingereicht werden. \*
 
 ###### § 9 Aufnahmeverfahren
 
@@ -1042,6 +1046,24 @@ GS 34.0947
 | 19.12.2017 | 01.01.2018 | § 16 Abs. 6 | eingefügt | GS 2017.088 |
 | 19.12.2017 | 01.01.2018 | § 16 Abs. 7 | eingefügt | GS 2017.088 |
 | 19.12.2017 | 01.01.2018 | § 16 Abs. 8 | eingefügt | GS 2017.088 |
+| 22.09.2020 | 01.01.2021 | § 8 Abs. 2 | geändert | GS 2020.074 |
+| 22.09.2020 | 01.01.2021 | § 8 Abs. 2, Bst. a. | aufgehoben | GS 2020.074 |
+| 22.09.2020 | 01.01.2021 | § 8 Abs. 2, Bst. b. | aufgehoben | GS 2020.074 |
+| 22.09.2020 | 01.01.2021 | § 8 Abs. 2, Bst. c. | aufgehoben | GS 2020.074 |
+| 22.09.2020 | 01.01.2021 | § 8 Abs. 2, Bst. d. | aufgehoben | GS 2020.074 |
+| 22.09.2020 | 01.01.2021 | § 8 Abs. 2, Bst. e. | aufgehoben | GS 2020.074 |
+| 22.09.2020 | 01.01.2021 | § 8 Abs. 2, Bst. f. | aufgehoben | GS 2020.074 |
+| 22.09.2020 | 01.01.2021 | § 8 Abs. 2, Bst. g. | aufgehoben | GS 2020.074 |
+| 22.09.2020 | 01.01.2021 | § 8a Abs. 1 | geändert | GS 2020.074 |
+| 22.09.2020 | 01.01.2021 | § 8a Abs. 2 | geändert | GS 2020.074 |
+| 22.09.2020 | 01.01.2021 | § 8a Abs. 3 | eingefügt | GS 2020.074 |
+| 17.11.2020 | 01.01.2021 | § 7 | Titel geändert | GS 2020.092 |
+| 17.11.2020 | 01.01.2021 | § 7 Abs. 1 | geändert | GS 2020.092 |
+| 17.11.2020 | 01.01.2021 | § 7 Abs. 1, Bst. a. | aufgehoben | GS 2020.092 |
+| 17.11.2020 | 01.01.2021 | § 7 Abs. 1, Bst. b. | aufgehoben | GS 2020.092 |
+| 17.11.2020 | 01.01.2021 | § 7 Abs. 1, Bst. c. | aufgehoben | GS 2020.092 |
+| 17.11.2020 | 01.01.2021 | § 7 Abs. 1, Bst. d. | aufgehoben | GS 2020.092 |
+| 17.11.2020 | 01.01.2021 | § 7 Abs. 2 | eingefügt | GS 2020.092 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1058,8 +1080,26 @@ GS 34.0947
 | § 5 Abs. 6 | 18.06.2013 | 01.08.2015 | geändert | GS 38.0192 |
 | § 5 Abs. 7 | 18.06.2013 | 01.08.2015 | geändert | GS 38.0192 |
 | § 5 Abs. 8 | 18.06.2013 | 01.08.2015 | eingefügt | GS 38.0192 |
+| § 7 | 17.11.2020 | 01.01.2021 | Titel geändert | GS 2020.092 |
+| § 7 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.092 |
+| § 7 Abs. 1, Bst. a. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.092 |
+| § 7 Abs. 1, Bst. b. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.092 |
+| § 7 Abs. 1, Bst. c. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.092 |
+| § 7 Abs. 1, Bst. d. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.092 |
+| § 7 Abs. 2 | 17.11.2020 | 01.01.2021 | eingefügt | GS 2020.092 |
 | § 8 | 16.08.2011 | 01.09.2011 | totalrevidiert | GS 37.630 |
+| § 8 Abs. 2 | 22.09.2020 | 01.01.2021 | geändert | GS 2020.074 |
+| § 8 Abs. 2, Bst. a. | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020.074 |
+| § 8 Abs. 2, Bst. b. | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020.074 |
+| § 8 Abs. 2, Bst. c. | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020.074 |
+| § 8 Abs. 2, Bst. d. | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020.074 |
+| § 8 Abs. 2, Bst. e. | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020.074 |
+| § 8 Abs. 2, Bst. f. | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020.074 |
+| § 8 Abs. 2, Bst. g. | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020.074 |
 | § 8a | 16.08.2011 | 01.09.2011 | eingefügt | GS 37.630 |
+| § 8a Abs. 1 | 22.09.2020 | 01.01.2021 | geändert | GS 2020.074 |
+| § 8a Abs. 2 | 22.09.2020 | 01.01.2021 | geändert | GS 2020.074 |
+| § 8a Abs. 3 | 22.09.2020 | 01.01.2021 | eingefügt | GS 2020.074 |
 | § 9 Abs. 1 | 16.08.2011 | 01.09.2011 | geändert | GS 37.630 |
 | § 9 Abs. 2 | 16.08.2011 | 01.09.2011 | geändert | GS 37.630 |
 | § 9 Abs. 4 | 16.08.2011 | 01.09.2011 | geändert | GS 37.630 |
