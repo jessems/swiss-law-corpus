@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "645.61"
 title: "Verordnung über die Lehrmittel, Schulmaterialien und Unterrichtshilfen für die Volksschulen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/7147/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/222015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1979"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ Verordnung
 über die Lehrmittel, Schulmaterialien und
 Unterrichtshilfen für die Volksschulen
 (Lehrmittelverordnung)
-Vom 3. Dezember 2019 (Stand 1. Januar 2020)
-
+Vom 3. Dezember 2019 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und §§ 9, 85 und 93 des Bildungsgesetzes vom 6. Juni 20022),
@@ -62,8 +61,6 @@ GS 2019.074
 
 645.61
 
-2
-
 Obligatorische Lehrmittel stellen spezifische Anforderungen für ein Unterrichtsfach sicher bzw. garantieren bei einem Wechsel innerhalb bzw. über die
 Stufe oder die Schule hinaus die Anschlussfähigkeit.
 3
@@ -80,6 +77,8 @@ d.
 sind evaluiert entsprechend den Kriterien der Interkantonalen Lehrmittelzentrale (ilz).
 4
 In der kantonalen Lehrmittelliste ist jedes Lehrmittel einem der 3 Lehrmittelstatus zugeordnet.
+2
+
 § 4
 Einsatz von Lehrmitteln
 1
@@ -176,13 +175,13 @@ informiert die Schulen regelmässig über die Arbeit und die Entscheide der
 Lehrmittelkommission und des Bildungsrats die Lehrmittel betreffend über
 die Webseite www.bl.ch.
 4
-Die Schul- und Büromaterialverwaltung:
+Der Stab Rechnungswesen, Einkauf und Logistik des Generalsekretariats der
+Bildungs-, Kultur- und Sportdirektion: *
 a.
 führt den Webshop zur online-Bestellung der Lehrmittel und des Schulmaterials für die Volksschule;
 b.
 stellt an die Primarschulgemeinden Rechnung für Lehrmittel, die nicht
 vom Bildungsrat beschlossen worden sind.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.074
@@ -191,11 +190,12 @@ GS 2019.074
 
 645.61
 
+Die Schulen bestimmen in jeder Primar- und Sekundarschule eine Lehrmittelverantwortliche bzw. einen Lehrmittelverantwortlichen. Diese bzw. dieser ist für
+die Bestellung der Lehrmittel, Schulmaterialien und Unterrichtshilfen beim Stab
+Rechnungswesen, Einkauf und Logistik des Generalsekretariats der Bildungs-,
+Kultur- und Sportdirektion zuständig und verantwortlich. *
 5
 
-Die Schulen bestimmen in jeder Primar- und Sekundarschule eine Lehrmittelverantwortliche bzw. einen Lehrmittelverantwortlichen. Diese bzw. dieser ist für
-die Bestellung der Lehrmittel, Schulmaterialien und Unterrichtshilfen bei der
-Schul- und Büromaterialverwaltung zuständig und verantwortlich.
 § 8
 Lehrmittelkommission
 1
@@ -214,8 +214,7 @@ f.
 2 Vertretungen des Stabs Informatik BKSD,
 g.
 1–2 Fachpersonen,
-h.
-1 Vertretung der Schul- und Büromaterialverwaltung.
+h. * 1 Vertretung des Stabs Rechnungswesen, Einkauf und Logistik BKSD.
 2
 Vorgeschlagen werden die Vertretungen:
 a.
@@ -272,8 +271,8 @@ GS 2019.074
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -292,6 +291,36 @@ Erlass
 Erstfassung
 
 GS 2019.074
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 4
+
+geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 5
+
+geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 8 Abs. 1, lit. h.
+
+geändert
+
+GS 2020.092
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -304,7 +333,7 @@ GS 2019.074
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -321,6 +350,36 @@ Erlass
 Erstfassung
 
 GS 2019.074
+
+§ 7 Abs. 4
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
+
+§ 7 Abs. 5
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
+
+§ 8 Abs. 1, lit. h.
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
 
 * Änderungstabellen am Schluss des Erlasses
 
