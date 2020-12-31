@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "211.224"
 title: "Kantonale Pflegekinderverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/189363/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14223"
 format: "pdf"
 ---
@@ -25,16 +25,14 @@ I.
 Zuständige Stellen
 
 §1
-1
 Die Kindes- und Erwachsenenschutzbehörde ist zustände Behörde Kindes- und Ergemäss Art. 2 Abs. 1 und Art. 2a PAVO, sofern diese Verordnung wachsenenschutzbehörde
 nichts anderes regelt.
-2
-Im Bereich der Tagespflege nach Art. 12 PAVO kann die Kindesund Erwachsenenschutzbehörde die Entgegennahme der Meldung
+2 Im Bereich der Tagespflege nach Art. 12 PAVO kann die Kindesund Erwachsenenschutzbehörde die Entgegennahme der Meldung
 und die Aufsicht mittels Leistungsvereinbarung einer anderen kantonalen oder kommunalen Behörde oder Stelle übertragen.
+1
 
 §2
-1 Gestützt auf Art. 2 Abs. 2 PAVO sind folgende Dienststellen für die
-Andere kantoAufgaben gemäss Art. 2 Abs. 1 PAVO (Bewilligung und Aufsicht) zu- nale Dienststellen
+Gestützt auf Art. 2 Abs. 2 PAVO sind folgende Dienststellen für die Andere kantoAufgaben gemäss Art. 2 Abs. 1 PAVO (Bewilligung und Aufsicht) zu- nale Dienststellen
 ständig:
 a) das Amt für Justiz und Gemeinden bei Pflegeverhältnissen im
 Zusammenhang mit einer Adoption;
@@ -44,10 +42,12 @@ sind,
 Ausbildung, Beobachtung oder Behandlung tags- und
 nachtsüber aufzunehmen oder
 
+1
+
 Amtsblatt 2018, S. 873
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2021
 
 1
 
@@ -60,7 +60,8 @@ Kantonale Pflegekinderverordnung
 mehr als sechs Jugendliche ab Ende der Schulpflicht zur regelmässigen Betreuung tagsüber aufzunehmen.
 c) das Erziehungsdepartement bei Einrichtungen für regelmässige
 familien- und schulergänzende Betreuung von Kindern und Jugendlichen tagsüber vor und während der Schulpflicht. 3)
-2 Bewilligung und Aufsicht im Bereich sonderpädagogische Heime
+2
+Bewilligung und Aufsicht im Bereich sonderpädagogische Heime
 und Platzierungen richten sich nach der Sonderschulverordnung 1).
 §3
 Zuständigkeit im
@@ -92,20 +93,20 @@ Familienpflege
 Die Bemessung des Pflegegeldes für Kinder und Jugendliche, die
 nach Art. 4 ff. PAVO in einer privaten Pflegefamilie untergebracht
 sind, richtet sich nach Anhang 1.
-§ 6 4)
+§ 5a 5)
 
-Heimpflege
+Tagespflege
 
 2
 
-1 Bei der Bewilligung der Heimpflege nach Art. 13 Abs. 1 lit. a PAVO
-ist der kantonale Bedarf zu berücksichtigen.
-2
-Bei der regelmässigen Betreuung tagsüber von sechs oder weniger
-Kindern oder Jugendlichen richten sich die Bewilligung und Aufsicht
-nach den Bestimmungen über die Tages- oder Familienpflege.
-3 Für die Erteilung der Bewilligung und die Aufsicht über Einrichtungen für regelmässige familien- und schulergänzende Betreuung von
-mehr als sechs Kindern und Jugendlichen tagsüber vor und während
+Als Tagespflege im Sinne von Art. 12 PAVO gilt die regelmässige
+Betreuung tagsüber von maximal fünf Kindern unter zwölf Jahren
+gleichzeitig im eigenen Haushalt. Eigene Kinder werden miteingerechnet.
+2 Die regelmässige Betreuung von mehr als fünf Kindern fällt unter
+den Begriff der Heimpflege im Sinne von Art. 13 Abs. 1 PAVO. Die
+Anforderungen gemäss Art. 13 ff. PAVO sowie die Bestimmungen
+im Anhang 2 gelten sinngemäss.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -113,8 +114,14 @@ Kantonale Pflegekinderverordnung
 
 211.224
 
-der Schulpflicht (Kinderkrippen, Kinderhorte, Mittagstische und dergleichen) gelten zusätzlich zu den Anforderungen gemäss Art. 13 ff.
-PAVO die Bestimmungen im Anhang 2.
+§ 6 4)
+Bei der Bewilligung der Heimpflege nach Art. 13 Abs. 1 lit. a PAVO Heimpflege
+ist der kantonale Bedarf zu berücksichtigen.
+2 … 6)
+3 Für die Erteilung der Bewilligung und die Aufsicht über Einrichtungen für regelmässige familien- und schulergänzende Betreuung von
+Kindern und Jugendlichen tagsüber vor und während der Schulpflicht gelten zusätzlich zu den Anforderungen gemäss Art. 13 ff.
+PAVO die Bestimmungen im Anhang 2. 7)
+1
 
 III.
 
@@ -124,16 +131,19 @@ Schlussbestimmungen
 1 Einrichtungen, die bereits über eine Betriebsbewilligung verfügen,
 Übergangsbewird für die Umsetzung der noch nicht vollständig erfüllten Voraus- stimmungen 4)
 setzungen gemäss Anhang 2 eine Übergangsfrist bis am 31. Dezember 2019 eingeräumt.
-2 Mittagstischen, die noch über keine Betriebsbewilligung verfügen,
+2
+Mittagstischen, die noch über keine Betriebsbewilligung verfügen,
 wird für deren Beantragung eine Übergangsfrist bis am 31. Juli 2020
 eingeräumt.
 
 §8
-1
 Diese Verordnung tritt am 1. Juni 2018 in Kraft.
 Inkrafttreten
-2 Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
-3 Sie ersetzt die Kantonale Pflegekinderverordnung vom 4. Dezember 2012.
+Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+3
+Sie ersetzt die Kantonale Pflegekinderverordnung vom 4. Dezember 2012.
+1
+2
 
 Fussnoten:
 1) SHR 411.222.
@@ -141,10 +151,16 @@ Fussnoten:
 1. Januar 2019 (Amtsblatt 2018, S. 2015).
 4) Fassung gemäss RRB vom 27. November 2018, in Kraft getreten
 am 1. Januar 2019 (Amtsblatt 2018, S. 2015).
+5) Eingefügt durch RRB vom 8. Dezember 2020, in Kraft getreten am
+1. Januar 2021 (Amtsblatt 2020, S. 2155).
+6) Aufgeboben durch RRB vom 8. Dezember 2020, in Kraft getreten
+am 1. Januar 2021 (Amtsblatt 2020, S. 2155).
+7) Fassung gemäss RRB vom 8. Dezember 2020, in Kraft getreten am
+1. Januar 2021 (Amtsblatt 2020, S. 2155).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2021
 
 3
 
@@ -178,37 +194,44 @@ Schaffhauser Rechtsbuch 1997
 
 Kantonale Pflegekinderverordnung
 
-Anhang 2 4)
-Für die Erteilung der Bewilligung und die Aufsicht über Einrichtungen
-für regelmässige familien- und schulergänzende Betreuung von
-mehr als sechs Kindern und Jugendlichen tagsüber vor und während
-der Schulpflicht (Kinderkrippen, Kinderhorte, Mittagstische und dergleichen) gelten zusätzlich zu den Anforderungen gemäss Art. 13 ff.
-PAVO die folgenden Bestimmungen:
+Anhang 2 7)
+Für Betreuungseinrichtungen gemäss § 6 Abs. 3 gelten zusätzlich
+zu den Anforderungen gemäss Art. 13 ff. PAVO folgende Bestimmungen:
 
-Bewilligung
-Die Betriebsbewilligung wird gemäss Art. 16 Abs. 1 PAVO dem Leiter bzw. der Leiterin der Einrichtung bzw. dem Betreuungsangebot
-erteilt. Ist die Einrichtung oder das Betreuungsangebot einer Schule
-angegliedert, so kann die Betriebsbewilligung der Schulleitung oder
-dem Schulvorsteher bzw. der Schulvorsteherin erteilt werden. Voraussetzung dafür ist eine Ausbildung gemäss Ziff. 2 'Ausbildung
-Leitung'.
+A.
 
-1.
+Zusätzliche Unterlagen zum Bewilligungsgesuch
 
-Zusätzliche Unterlagen
+1. Mit dem Bewilligungsgesuch sind zusätzlich folgende Unterlagen
+einzureichen:
+a) Betriebskonzept (umfasst u.a. die Rahmenbedingungen, die
+Führungs- und Organisationsstruktur, die Kompetenzregelung und die Öffnungszeiten);
+b) Pädagogisches Konzept (umfasst u.a. den Zusammenhang
+von Inhalten, Verfahren, Zielen, Menschenbild, Methoden
+und Techniken der praktischen Arbeit sowie die Qualitätsentwicklung);
+c) Sicherheitskonzept (insbesondere Notfall- und Unfallkonzept
+sowie Vorkehrungen zur Gewaltprävention);
+d) Hygienekonzept;
+e) Ernährungskonzept (sofern ein Mittagessen angeboten wird).
+2. Reine Mittagstische müssen kein pädagogisches Konzept einreichen.
+3. Die genauen Inhalte und Vorgaben zu den Konzepten werden
+von der Dienststelle Sport, Familie und Jugend in einem Reglement festgelegt.
+4. Sämtliche Mitarbeitende, die während der Betriebsöffnungszeit
+in der Betreuungseinrichtung anwesend sind, müssen einen
+Sonderprivatauszug vorlegen und über Strafverfahren mittels
+Formular schriftlich Auskunft erteilen (Selbstdeklaration). Volljährige Mitarbeitende müssen bei Stellenantritt zusätzlich einen aktuellen Strafregisterauszug vorlegen.
+5. Es können weitere Dokumente, Berichte und sachdienliche Auskünfte verlangt werden.
 
-Mit dem Bewilligungsgesuch sind zusätzlich folgende Unterlagen
-einzureichen (Art. 14 Abs. 3 PAVO):
-Betriebskonzept:
-Dieses umfasst die Rahmenbedingungen und die Führungs- und Organisationsstruktur (mit Kompetenzregelung). Angegliedert sind
-weitere Regelungen z.B. über Kommunikation. Die Öffnungszeiten
-sind im Betriebskonzept festgehalten, sie richten sich nach den Betreuungserfordernissen der Kinder und den betrieblichen Möglichkeiten der Einrichtung.
-Wenn Kantonsbeiträge beantragt werden, sind die Vorgaben betreffend die beitragsberechtigten Betreuungsmodule gemäss Verordnung betreffend die Ausrichtung von Kantonsbeiträgen an schulergänzende Tagesstrukturen zu beachten.
-Sicherheitskonzept:
-Dieses beinhaltet ein Notfall- und Unfallkonzept sowie die Vorkehrungen zur Gewaltprävention. Es weist die Einhaltung der gesetzlichen Bau- und Brandschutzvorschriften aus.
+B.
 
+Anforderungen an die Betreuungspersonen
+
+1. Als pädagogische Fachpersonen gelten Betreuungspersonen,
+welche über einen der nachfolgenden Ausbildungen verfügen:
+a) Fachfrau / Fachmann Betreuung mit Fachrichtung Kinderbetreuung;
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2021
 
 7
 
@@ -216,34 +239,32 @@ Schaffhauser Rechtsbuch 1997
 
 Kantonale Pflegekinderverordnung
 
-Hygienekonzept:
-Dieses definiert die Umsetzung der gesetzlichen Vorschriften und
-stellt insbesondere die Einhaltung der Vorschriften der Lebensmittelkontrolle sicher.
-Pädagogisches Konzept:
-Dieses enthält Angaben über Art und Weise der Betreuung, Pflege,
-Bildung, Integration, Förderung, Chancengerechtigkeit, Erziehung
-und Prävention. Es macht Aussagen zur Qualitätssicherung in der
-pädagogischen Arbeit. Aktuelle fachliche Grundlagen werden im pädagogischen Konzept berücksichtigt (z.B. Orientierungsrahmen für
-frühkindliche Bildung, Betreuung und Erziehung in der Schweiz; Marie Meierhofer Institut für das Kind; Zürich, UNOKinderrechtskonvention).
+b) Kindererzieherin / Kindererzieher HF;
+c) Sozialpädagogin / Sozialpädagoge HF / FH;
+d) Lehrerin / Lehrer (alle Schulstufen; ab Sekundarstufe I nur im
+Bereich der schulergänzenden Betreuung);
+e) Soziokulturelle Animatorin / Soziokultureller Animator FH.
+2. Im Bereich der familienergänzenden Betreuung haben Betreuungspersonen mit einer Ausbildung gemäss Ziff. 1 lit. c bis e zusätzlich eine mindestens dreimonatige spezifische Berufserfahrung (bei einem 100%-Pensum) in der Kinderbetreuung und/oder
+eine bereichsspezifische Weiterbildung im Umfang von mindestens 160 Kontaktstunden (exklusive Selbststudium) nachzuweisen.
+3. Über die Anerkennung ausländischer Diplome von reglementierten Berufen entscheidet das Staatssekretariat für Bildung, Forschung und Innovation (SBFI). Für ausländische Hochschuldiplome in einem nicht reglementierten Beruf ist das Swiss ENIC
+zuständig. Für ausländische Lehrdiplome ist die Erziehungsdirektorenkonferenz (EDK) zuständig.
 
-2.
+C.
 
-Anforderungen an die Mitarbeitenden
+Anforderungen an die Leitungsperson
 
-Ausbildung Leitung:
-Ab drei Betreuungspersonen muss mindestens eine Betreuungsperson eine Ausbildung im Führungsbereich absolviert haben.
-Folgende Ausbildungen im Führungsbereich sind möglich:
-• Mindestens CAS, Leiter bzw. Leiterin von Tageseinrichtungen für
-Kinder (mmi) oder Diplom: 'Führen einer Institution im sozialen
-und sozialmedizinischen Bereich' (bke).
-• Hat die Leitungsperson eine anerkannte Ausbildung und mindestens 2 Jahre Berufserfahrung in einer KiTa, kann die Leitungsausbildung auch in einem branchenfremden Bereich absolviert
-werden (CAS).
-Wird die Leitung auf mehrere Personen aufgeteilt, muss mindestens
-eine davon die geforderte Ausbildung absolviert haben. In der Betriebsbewilligung werden sämtliche Leitungspersonen aufgeführt.
-Ist die Einrichtung einer Schule angegliedert, so kann die Schulleitung oder der Schulvorsteher bzw. die Schulvorsteherin als Leitungsperson der ausserschulischen Betreuung eingesetzt werden.
-Voraussetzung dafür ist eine Ausbildung als Schulleiter bzw. Schulleiterin oder eine der oben aufgeführten Ausbildungen im Führungsbereich. Die Ausbildung als Schulleiter bzw. Schulleiterin kann auch
-unmittelbar nach der Übernahme der Funktion als Leitungsperson
-erworben werden.
+1. Ab drei Mitarbeitenden muss mindestens eine pädagogische
+Fachperson eine Führungsausbildung von mindestens 400 Kontaktstunden (exklusive Selbststudium) absolviert haben.
+2. Wird die Leitung innerhalb einer Betreuungseinrichtung auf mehrere pädagogische Fachpersonen aufgeteilt oder ist die Betreuungseinrichtung einer Organisation / Trägerschaft mit drei oder
+mehr Standorten angegliedert, muss mindestens eine pädagogische Fachperson bzw. die Bereichsleitung eine Führungsausbildung gemäss Ziff. 1 vorweisen. Die übrigen Leitungspersonen
+bzw. die Standortleitungen benötigen eine Führungsausbildung
+von mindestens 200 Kontaktstunden (exklusive Selbststudium).
+3. Ist die Betreuungseinrichtung einer Schule oder einem Kindergarten angegliedert, kann die Leitung dem Schulleiter bzw. der
+Schulleiterin oder dem Schulvorsteher bzw. der Schulvorsteherin
+übertragen werden. Voraussetzung dafür ist eine Schulleitungsausbildung oder eine Führungsausbildung gemäss Ziff. 1.
+4. Die Führungs- oder Schulleitungsausbildung kann nach der
+Übernahme der Funktion als Leitungsperson absolviert werden.
+Sie muss jedoch innerhalb von sechs Monaten nach Stellenantritt begonnen werden.
 
 8
 
@@ -253,30 +274,38 @@ Kantonale Pflegekinderverordnung
 
 211.224
 
-Ausbildung Fachpersonal:
-Das Fachpersonal verfügt über eine anerkannte Ausbildung als:
-Fachperson Betreuung EFZ Kinder (FaBeK), Fachperson EFZ Betreuung generalistische Ausbildung, dipl. Kindererzieher bzw. Kindererzieherin HF, dipl. Sozialpädagoge bzw. Sozialpädagogin HF,
-FH Sozialpädagogik, FH Soziale Arbeit, Lehrperson Kindergarten,
-Lehrperson Primarstufe oder Sekundarstufe I (nur bei Betreuung von
-Schulkindern), Kleinkinderzieher bzw. Kleinkindererzieherin (KKE)
-(ehemalige Ausbildung).
-Über die Anerkennung ausländischer Diplome entscheidet das
-Staatssekretariat für Bildung, Forschung und Innovation (SBFI).
-Strafregisterauszug:
-Sämtliche Mitarbeitende müssen bei Stellenantritt einen aktuellen
-Strafregisterauszug sowie einen Sonderprivatauszug vorlegen und
-über laufende Strafverfahren schriftlich Auskunft erteilen.
-Verhältnis ausgebildete / nicht ausgebildete Personen:
-Während der gesamten Betriebszeit muss mindestens eine ausgebildete Person anwesend sein. In der Betreuungsarbeit darf der Anteil der nicht ausgebildeten Personen denjenigen der ausgebildeten
-Personen nicht überschreiten. Personen in Ausbildung dürfen die
-Kinder nur in Zusammenarbeit mit Fachpersonal betreuen.
-Als ausgebildete Betreuungspersonen gelten Personen mit unter
-'Ausbildung Fachpersonal' aufgeführten Berufsabschlüssen. Als
-nicht ausgebildete Personen gelten geeignete Personen ohne anerkannte Ausbildung, Lernende und Praktikanten bzw. Praktikantinnen.
+5. Leitungspersonen von Betreuungseinrichtungen, welche eine
+Betriebsöffnungs- bzw. Betreuungszeit von weniger als 15 Stunden pro Woche aufweisen, sind von den Voraussetzungen gemäss Ziff. 1 bis 4 ausgenommen.
+6. Die Leitungsperson bzw. die Standortleitung muss innerhalb der
+Betreuungseinrichtung arbeiten. Leitungspersonen gemäss Ziff.
+3 sind davon ausgenommen, sofern eine für die Betreuungseinrichtung verantwortliche Standortleitung mit einer Führungsausbildung von mindestens 200 Kontaktstunden (exklusive Selbststudium) in der Betreuungseinrichtung tätig ist.
+
+D.
+
+Verhältnis ausgebildete / nicht ausgebildete
+Betreuungspersonen
+
+1. Während der gesamten Betriebsöffnungs- bzw. Betreuungszeit
+muss mindestens eine pädagogische Fachperson in der Betreuungsarbeit tätig sein.
+2. Betreuungspersonen in Ausbildung dürfen die Kinder und Jugendlichen nur in Zusammenarbeit mit pädagogischen Fachpersonen betreuen.
+3. In der Betreuungsarbeit darf der Anteil Stellenprozente der nicht
+ausgebildeten Betreuungspersonen denjenigen der pädagogischen Fachpersonen nicht überschreiten.
+4. Folgende Betreuungspersonen gelten für die Berechnung der
+Stellenprozente in Ziff. 3 zu 50% als pädagogische Fachpersonen:
+a) Lernende Fachfrau / Fachmann Betreuung Fachbereich Kinderbetreuung (FaBeK) im 3. Lehrjahr bzw. im letzten Lehrjahr
+bei einer verkürzten Ausbildung;
+b) Studierende Kindererzieherin / Kindererzieher HF im 3. Studienjahr;
+c) Betreuungspersonen im letzten Ausbildungsdrittel einer
+Nachholbildung oder eines Validierungsverfahrens;
+d) Betreuungspersonen gemäss Abschnitt B Ziff. 1 lit. c bis e,
+welche den Nachweis gemäss Abschnitt B Ziff. 2 noch nicht
+erbracht haben.
+5. Die Leitungstätigkeit der Leitungsperson wird für die Berechnung
+der Stellenprozente in Ziff. 3 nicht mitgezählt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2021
 
 9
 
@@ -284,109 +313,92 @@ Schaffhauser Rechtsbuch 1997
 
 Kantonale Pflegekinderverordnung
 
-3.
+E.
 
 Betreuungsschlüssel
 
--
-
-Altersgruppen Kinder
+1. Altersgruppen Kinder
 - Baby
--
-
-Kleinkind
-
--
-
-Schulkind im
-1. Zyklus
-
+- Kleinkind
 -
 
 -
 
-Ab Kindergarteneintritt bis Ende
-2. Klasse der Primarschule
-Ab 3. Klasse der Primarschule
-bis Ende Schulpflicht
+bis und mit 18 Monate
+ab 19 Monate bis zum Kindergarteneintritt
+Schulkind im 1. Zyklus
+Ab dem Kindergarteneintritt bis
+zum Ende der 2. Klasse der
+Primarschule
+Schulkind im 2. / 3. Zyklus Ab der 3. Klasse der Primarschule bis zum Ende der Schulpflicht
 
-Gewichtung der Plätze
+2. Gewichtung der Plätze
 - Babys belegen
+- Kleinkinder belegen
+- Schulkinder im 1. Zyklus belegen
+- Schulkinder im 2. / 3. Zyklus belegen
 
 1.5 Plätze
-
--
-
-Kleinkinder belegen
-
 1 Platz
-
--
-
-Schulkinder im 1. Zyklus belegen
-
 0.75 Plätze
-
--
-
-Schulkinder im 2. / 3. Zyklus belegen
-
 0.5 Plätze
 
--
+3. Pro sechs Plätze ist eine Betreuungsperson in der unmittelbaren
+Betreuungsarbeit notwendig.
 
-Anzahl Betreuungspersonen
-Pro 6 Plätze ist eine Betreuungsperson notwendig.
-
-4.
+F.
 
 Anordnung und Aufteilung der Räume
 
--
-
--
-
--
-
-10
-
-Schulkind im 2. / 3.
-Zyklus
-
-0 bis 18 Monate
-19 Monate bis zum KinderGarteneintritt
-
-Für die Räume muss eine der Zweckbestimmung entsprechende
+1. Für die Räume muss eine der Zweckbestimmung entsprechende
 Nutzungsbewilligung vorliegen.
-Die Räume müssen über genügend Tageslicht verfügen und den
+2. Die Räume müssen über genügend Tageslicht verfügen und den
 Bedingungen angepasst und zweckdienlich sein.
-Für die Betreuung der Kinder stehen pro Kind mindestens 6m2,
-für schulpflichtige Kinder 4m2 Fläche zur Verfügung (ohne Nebenräume).
-Es stehen mindestens zwei Haupträume zur Verfügung, welche
-ausschliesslich für die Betreuung der Kinder genutzt werden.
-Weitere Räumlichkeiten wie z.B. Küche, WC, Büro- und Gesprächsraum gelten als Nebenräume. Ruhe- und Rückzugsmöglichkeiten sind sichergestellt.
-Für schulpflichtige Kinder und Jugendliche steht zwecks Erledigung von Hausaufgaben geeignete Infrastruktur zur Verfügung.
-Der Pflegebereich trägt der Intimsphäre der Kinder Rechnung.
+3. Für die Betreuung der Kinder und Jugendlichen stehen pro Kind
+mindestens 5 m2 nutzbare Fläche zur Verfügung (ohne Nebenräume).
+4. Es stehen mindestens zwei Haupträume zur Verfügung, welche
+ausschliesslich für die Betreuung der Kinder und Jugendlichen
+genutzt werden. Als Nebenräume gelten insbesondere: Küche,
+WC, Büro- und Gesprächsräume, Räume ohne Tageslicht, Garderobe, Ruhe- und Schlafräume.
+5. Für schulpflichtige Kinder und Jugendliche steht zwecks Erledigung von Hausaufgaben geeignete Infrastruktur zur Verfügung.
+6. Der Pflegebereich trägt der Intimsphäre der Kinder und Jugendlichen Rechnung.
+7. Geeignete Spielmöglichkeiten im Freien sind ums Haus oder in
+unmittelbarer Nähe vorhanden.
+10
 
 Schaffhauser Rechtsbuch 1997
 
 Kantonale Pflegekinderverordnung
 
--
-
 211.224
 
-Geeignete Spielmöglichkeiten im Freien sind ums Haus oder in
-unmittelbarer Nähe vorhanden.
+8. Den Mitarbeitenden steht ein Arbeits-/Pausenaufenthaltsraum
+zur Verfügung. Idealerweise (zumindest bei grösseren Betreuungseinrichtungen resp. Neubauten) stehen für die Mitarbeitenden eine separate Garderobe sowie sanitäre Räume zur Verfügung. Ausgenommen sind Betreuungseinrichtungen mit einer
+Betriebsöffnungszeit von weniger als 15 Stunden pro Woche.
+
+G.
 
 Aufsicht
-Die von der Dienststelle Sport, Familie und Jugend beauftragte
-Fachperson kann den Betrieb jederzeit und ohne Vorankündigung
-besuchen.
-Sie erstellt einen Aufsichtsbericht.
+
+1. Die von der Dienststelle Sport, Familie und Jugend beauftragte
+Fachperson führt periodische Kontrollen durch und nimmt dabei
+insbesondere folgende Aufgaben wahr:
+a) Überprüfung der Bewilligungsvoraussetzungen;
+b) Überprüfung der Qualitätssicherung;
+c) Beratung und Befragung der Mitarbeitenden sowie der betreuten Kinder und Jugendlichen;
+d) Erstellen eines Prüfberichts.
+2. Die zuständige Fachperson kann jederzeit weitere Dokumente,
+Berichte und sachdienliche Auskünfte verlangen.
+3. Die zuständige Fachperson kann die Betreuungseinrichtungen
+jederzeit und ohne Vorankündigung besuchen.
+4. Die Betreuungseinrichtungen haben der zuständigen Fachperson auf Verlangen vollständig und wahrheitsgemäss Auskunft
+über die betreuten Kinder und Jugendlichen, über die Mitarbeitenden und über den Betrieb zu erteilen und Einsicht in sämtliche
+Unterlagen sowie freien Zutritt zu allen Räumlichkeiten zu gewähren.
+5. Die Betreuungseinrichtungen ermöglichen den betreuten Personen und den Mitarbeitenden, sich gegenüber der zuständigen
+Fachperson unbeobachtet und frei zu äussern.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2021
 
 11
