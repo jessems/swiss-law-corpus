@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "414.11.1"
 title: "RÈGLEMENT d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/192023/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/209279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18682"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2019 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 20.11.2020
+Entrée en vigueur dès le 01.01.2021 (Actuelle)
+Document généré le : 05.10.2021
 
 RÈGLEMENT
 414.11.1
@@ -23,7 +23,7 @@ vu la loi du 6 juillet 2004 sur l'Université de Lausanne [A]
 vu le préavis du Département de la formation, de la jeunesse et de la culture [B]
 arrête
 [A] Loi du 06.07.2004 sur l'Université de Lausanne (BLV 414.11)
-[B] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Titre I
 Art. 1
@@ -115,7 +115,7 @@ département en charge des affaires universitaires (ci-après : le département)
 portant sur l'exercice écoulé.
 2 Ce rapport contient notamment des informations sur le suivi du plan stratégique pluriannuel.
 
-[B] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Art. 4
 
@@ -1059,7 +1059,7 @@ Vaud[C].
 
 Titre V
 
-Etudiants, doctorants et auditeurs
+Etudiants, auditeurs et formation continue 3
 
 Chapitre I
 
@@ -1071,30 +1071,34 @@ Immatriculation
 
 Art. 70
 
-Principe
+Principe 3
 
-1 L'immatriculation n'est possible que pour le début de l'année académique, sauf décision contraire de
+1 L'immatriculation en vue d'études en cursus de bachelor (baccalauréat universitaire) ainsi qu'auprès
 
-la Direction.
+de l'Ecole de français langue étrangère (ci-après : EFLE) n'est possible que pour le début du semestre
+d'automne, sauf décision contraire de la Direction.
+2 ...
+3 L'immatriculation en vue d'études en cursus de master (maîtrise universitaire) et en doctorat est
 
-2 L'étudiant déjà immatriculé dans une Haute école ne peut s'immatriculer à l'Université, sauf
+possible pour le début du semestre d'automne ou du semestre de printemps, si l'organisation du plan
+d'études le permet.
 
-dérogation accordée par la Direction.
+1
+3
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+
+15
 
 Art. 71
 
-Equivalence des titres
+Equivalence des titres 3
 
-1 La Direction détermine l'équivalence des titres mentionnés aux articles 73, 74, 80, 81 et 83 du présent
+1 La Direction détermine l'équivalence des titres mentionnés dans le règlement et fixe les éventuelles
 
-règlement et fixe les éventuelles exigences complémentaires, compte tenu des recommandations
-émanant des organes de coordination universitaires.
-
-1
-
-Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-15
+exigences complémentaires, compte tenu des recommandations émanant des organes de coordination
+universitaires.
 
 Art. 72
 
@@ -1106,50 +1110,54 @@ inscriptions dans les délais arrêtés par la Direction.
 
 2 La Direction veille à ce que les étudiants soient informés suffisamment tôt des délais à observer.
 
-[B] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Art. 73
 
-Immatriculation en cas d'études antérieures : Principe
+Immatriculation en cas d'études antérieures : Principe 3
 
-1 Les personnes étant au bénéfice d'un bachelor (baccalauréat universitaire) ou d'un titre jugé
-
-équivalent peuvent être immatriculées en vue de l'obtention d'un master (maîtrise universitaire) ou d'un
-second bachelor pour autant qu'elles remplissent les conditions d'inscription dans le cursus considéré.
+1 ...
 
 Art. 74
 
-Conditions particulières à l'immatriculation en cas d'études antérieures 1
+Conditions particulières à l'immatriculation en cas d'études antérieures 1, 3
 
-1 Sous réserve de l'article 73 du présent règlement, la personne qui a déjà effectué des études dans une
-
-autre haute école peut être admise à l'immatriculation en vue de l'obtention d'un bachelor
-(baccalauréat universitaire) ou dans un cursus proposé par l'Ecole de français langue étrangère pour
-autant qu'elle ait obtenu, pendant ses six derniers semestres d'études auprès de ladite haute école, au
-moins soixante crédits ECTS ("European Credit Transfer and Accumulation System") dans un
-programme donné ou des attestations certifiant de résultats équivalents.
-2 Demeurent réservées les conditions générales précisées aux articles 70, 71 et 72 du présent
-
-règlement.
-
-3 L'étudiant qui n'a pas obtenu, pendant ses six derniers semestres d'études auprès d'une haute école,
-
-au moins soixante crédits ECTS dans un cursus donné ou des attestations certifiant de résultats
-équivalents peut néanmoins être immatriculé si un délai d'au moins huit années académiques s'est
-écoulé depuis l'interruption des études antérieures suite à son exclusion ou son exmatriculation
-notamment en raison d'un échec définitif.
+1 ...
+2 ...
+3 ...
 
 Art. 75
 
-Refus d'immatriculation 1
+Refus d'immatriculation 1, 3
 
-1 L'étudiant qui a été exclu d'une haute école pour des motifs disciplinaires ne peut plus s'immatriculer
+1 L'étudiant qui a été exclu de l‘Université de Lausanne ou d'une autre haute école pour des motifs
 
-à l'Université.
+disciplinaires ne peut plus s'immatriculer à l'Université.
 
-2 La Direction, après examen des motifs d'exclusion, peut néanmoins déroger à l'alinéa 1 si un délai d'au
+2 La Direction, après examen des motifs d'exclusion, peut néanmoins déroger à l'alinéa 1 si une durée
 
-moins huit années académiques s'est écoulé depuis l'interruption des études antérieures.
+d'au moins huit années s'est écoulée depuis l'interruption des études antérieures.
+
+3 La Direction peut refuser l'immatriculation lorsque les agissements d'un candidat permettent de
+
+conclure, preuves à l'appui, que son immatriculation pourrait menacer la sécurité des membres de
+l'Université.
+4 La Direction peut refuser l'immatriculation lorsqu'un candidat tente frauduleusement d'obtenir une
+
+admission, notamment en fournissant des données fausses ou incomplètes, ou en remettant des
+documents faux ou falsifiés.
+
+5 En cas de refus d'immatriculation au sens des alinéas 3 et 4, le candidat ne peut présenter de nouvelle
+
+demande avant une durée d'au moins huit années.
+
+3
+1
+
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+16
 
 Art. 76
 
@@ -1163,12 +1171,6 @@ Conseil d'Etat[D] .
 
 l'Université de Lausanne (BLV 414.11.4)
 
-1
-
-Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-16
-
 Section II
 
 Inscription
@@ -1179,88 +1181,119 @@ Dispositions générales
 
 Art. 77
 
-Conditions particulières d'inscription et équivalences au sein des facultés 1
+Conditions d'inscription et équivalences au sein des facultés 1, 3
 
-1 Sous réserve du droit fédéral, les règlements d'études des facultés déterminent les conditions
+1 Les règlements d'études des facultés déterminent les conditions d'inscription en leur sein. Ils règlent
 
-particulières d'inscription en leur sein, notamment en cas d'échec dans une autre faculté ou haute
-école. Ils règlent les questions relatives à la reconnaissance et à l'équivalence des études faites dans
-une autre haute école.
+les questions relatives à l'équivalence des études faites dans une autre haute école.
+
 1bis Les règlements d'études précisent les conditions de la validation des acquis de l'expérience (VAE).
 2…
-3 Dans le cas où une période d'au moins huit années s'est écoulée depuis l'élimination ou l'interdiction,
-
-le candidat bénéficie des mêmes conditions que les autres candidats qui se présentent à l'inscription
-et qui commencent leurs études universitaires, y compris dans le choix d'une orientation. En revanche,
-aucune équivalence ne pourra lui être octroyée pour son cursus antérieurement interrompu ou échoué.
+3 ...
 4 Demeurent réservées les conventions interuniversitaires.
+
+Art. 77a
+
+Double inscription 3
+
+1 Les étudiants sont autorisés à s'inscrire simultanément dans deux formations enseignées à
+
+l'Université de Lausanne pour autant qu'ils en remplissent les conditions d'admission.
+
+2 Ils ne peuvent cependant exiger aucun aménagement du fait de la double inscription.
 
 Art. 78
 
-Changement de faculté 1
+Changement de faculté ou de formation 1, 3
 
-1 L'étudiant qui désire changer de faculté doit remplir les conditions d'inscription et d'accès aux
+1 L'étudiant qui désire changer de faculté ou de formation doit remplir les conditions d'immatriculation,
 
-examens de sa nouvelle faculté.
+ainsi que les conditions d'inscription et d'accès aux examens de sa nouvelle faculté ou formation.
+2 ...
 
-2 Le changement de faculté ou de cursus est possible pour autant que l'étudiant réponde aux critères
+2bis Si l'étudiant a déjà été immatriculé au sein de l'Université de Lausanne ou dans une ou plusieurs
 
-prévus par les articles 74 et 75 appliqués par analogie.
+autres hautes écoles et inscrit successivement dans deux cursus d'études, sans y avoir obtenu un
+bachelor, respectivement un master ou un titre jugé équivalent, il ne peut être inscrit dans un troisième
+cursus, à moins que l'inscription dans un seul des cursus ne se soit limitée à un semestre.
+3 ...
 
-3 L'étudiant qui a été exclu d'une faculté de l'Université ou d'une autre haute école et qui est admis à
+1
+3
 
-s'inscrire dans une autre faculté ne bénéficie que d'une seule tentative à la première série d'examens, à
-moins qu'une période d'au moins huit années académiques ne se soit écoulée depuis l'exclusion. Dans
-ce cas, il bénéficie des mêmes conditions que les candidats qui se présentent à l'inscription et qui
-commencent leurs études universitaires, y compris dans le choix d'une orientation. En revanche,
-aucune équivalence ne pourra lui être octroyée pour son cursus antérieurement interrompu ou échoué.
-Des équivalences en regard de la VAE peuvent être octroyées.
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+
+17
+
+3bis Dans le cas où une durée d'au moins huit années s'est écoulée depuis la fin d'inscription dans le
+
+deuxième cursus, l'étudiant bénéficie des mêmes conditions que les autres candidats qui se présentent
+à l'inscription et qui commencent leurs études universitaires, y compris dans le choix d'une orientation
+ou discipline. En revanche, aucune équivalence ne pourra lui être octroyée pour ses cursus
+antérieurement interrompus ou échoués.
 
 Art. 78a
 
-Refus d'inscription 1
+Refus d'inscription 1, 3
 
-1 L'étudiant qui a été éliminé d'un cursus de bachelor ou de master au sein de l'Université de Lausanne
+1 L'étudiant qui a été exclu d'un cursus de bachelor, de master, du doctorat ou de l'EFLE au sein de
 
-ne peut plus s'inscrire dans ce même cursus.
+l'Université de Lausanne ne peut plus s'inscrire dans cette même formation.
 
 2 L'étudiant qui n'est plus autorisé à poursuivre ses études dans une autre haute école suisse ou
 
 étrangère n'est pas autorisé à s'inscrire dans la même orientation ou discipline à l'Université.
 
-1
+3 Dans le cas où une durée d'au moins huit années s'est écoulée depuis l'exclusion, l'étudiant bénéficie
 
-Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-17
+des mêmes conditions que les autres candidats qui se présentent à l'inscription et qui commencent
+leurs études universitaires, y compris dans le choix d'une orientation ou discipline. En revanche,
+aucune équivalence ne pourra lui être octroyée pour ses cursus antérieurement interrompus ou
+échoués.
 
 Art. 79
 
-Délais 1
+Délais 1, 3
 
-1 Les délais d'inscription aux cours, aux examens et ceux impartis pour le changement de faculté ou
+1 La Direction est compétente pour fixer les délais, notamment les délais d'inscription aux
 
-d'université sont fixés par la Direction.
-
+enseignements, aux examens et ceux impartis pour le changement de formation ou de faculté.
 2 La Direction veille à ce que les étudiants en soient informés suffisamment tôt.
 
 Art. 80
 
-Connaissances linguistiques
+Connaissances linguistiques 3
 
-1 Pour les cursus de bachelor (baccalauréat universitaire) enseignés en français ainsi que les
+1 Pour les cursus de bachelor enseignés en français ainsi que les programmes, enseignés en français,
 
-programmes de mise à niveau préalables des masters, la personne dont la langue maternelle n'est pas
-le français doit, avant la confirmation de son inscription, réussir un examen de français à l'Université de
-Lausanne, à moins qu'elle n'établisse d'une autre manière qu'elle possède des compétences
-linguistiques suffisantes dans cette langue. La liste des diplômes permettant d'être dispensé de
-l'examen de français susmentionné est fixée par la Direction.
+de mise à niveau préalable des masters, la personne dont la langue maternelle n'est pas le français
+doit, avant la confirmation de son inscription, réussir un examen de français à l'Université de Lausanne,
+à moins qu'elle n'établisse d'une autre manière qu'elle possède des compétences linguistiques
+suffisantes dans cette langue. La liste des diplômes permettant d'être dispensé de l'examen de
+français susmentionné est fixée par la Direction.
 2 Les titulaires d'un certificat de maturité suisse, d'un certificat de maturité cantonal reconnu sur le plan
 
 suisse (selon l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des certificats de
 maturité gymnasiale[E] et le Règlement de la Conférence suisse des directeurs cantonaux de
 l'instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité
-gymnasiale)[F] ou d'un titre suisse jugé équivalent, sont dispensés de l'examen de français.
+gymnasiale)[F] ou d'un titre suisse jugé équivalent par la Direction, sont dispensés de l'examen de
+français.
+
+3 Pour une admission à l'EFLE, le niveau de français du candidat est évalué dans le cadre de l'examen
+
+d'entrée à l'EFLE. Suivant les résultats de cet examen, le candidat est classé dans le niveau
+correspondant à ses connaissances. Si elles sont inférieures au niveau du programme le plus
+élémentaire de l'EFLE, l'admission du candidat est refusée.
+
+1
+3
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+
+18
+
 [E] Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité gymnasiale
 
 (RS 413.11)
@@ -1272,28 +1305,27 @@ Sous-section II
 
 Art. 81
 
-Inscription en vue de l'obtention d'un bachelor (baccalauréat
-universitaire)
+Inscription en vue de l'obtention d'un bachelor ou en vue d'une
+formation à l'EFLE 3
 
-Inscription sur titre 1
+Admission sur titre 1, 3
 
-1 Sous réserve des articles 73, 74, 75, 77, alinéa 2[G] , 78, alinéa 2, 80 et 84 à 88 du présent règlement,
+1 Sous réserve de remplir les autres conditions fixées par le règlement, sont admises à l'inscription en
 
-sont admises à l'inscription en vue de l'obtention d'un bachelor les personnes qui possèdent un
+vue de l'obtention d'un bachelor ou en vue d'une formation à l'EFLE les personnes qui possèdent un
 certificat de maturité suisse ou un certificat de maturité cantonal reconnu sur le plan suisse (selon
 l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des certificats de maturité
 gymnasiale[E] et le Règlement de la Conférence suisse des directeurs cantonaux de l'instruction
 publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale)[F] ou
-un titre jugé équivalent ou reconnu sous réserve de compléments.
-2 Sont également admis les titulaires d'un bachelor d'une Haute école spécialisée ou d'une Haute école
+un titre jugé équivalent par la Direction ou reconnu par la Direction sous réserve de compléments.
+2 Sont également admis les titulaires d'un titre de bachelor, master ou doctorat, reconnu par la
 
-pédagogique.
+Direction.
 
-1
+2bis Les candidats dont la langue de référence, respectivement de culture est le français, ne peuvent en
 
-Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-18
+principe s'inscrire dans les formations de l'EFLE, même s'ils sont admissibles à l'Université. La
+Direction peut cependant ouvrir l'accès à certaines formations à ces candidats.
 
 [E] Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité gymnasiale
 
@@ -1301,75 +1333,114 @@ Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
 [F] Règlement du 16.01.1995 sur la reconnaissance des certificats de maturité gymnasiale (FAO
 
 1995, p.3829)
-[G] Actuellement article 78 a
 
 Art. 82
 
-Examen préalable d'admission 1
+Admission suite à la réussite de l'examen préalable d'admission
+a) Principe 1, 3
 
-1 Sous réserve des articles 73, 74, 75, 77, alinéa 2[G] , 78, alinéa 2, et 84 à 88 du présent règlement, les
+1 ...
+1bis Sous réserve que les autres conditions fixées par le règlement soient remplies, la réussite de
 
-personnes âgées de 20 ans révolus au début des études, ayant réussi l'examen préalable d'admission
-organisé par une faculté, sont admises à l'inscription en vue d'un bachelor de cette faculté.
-[G] Actuellement article 78 a
+l'examen préalable d'admission organisé par une faculté permet l'inscription en vue d'un bachelor au
+sein de cette faculté.
+2 L'inscription à l'examen préalable d'admission est réservée aux candidats qui ne sont pas admissibles
 
-Sous-section III
-Art. 83
+sur titre. Les modalités de l'examen préalable sont fixées par la Direction.
 
-Inscription en vue de l'obtention d'un master (maîtrise universitaire)
-
-Conditions générales 1
-
-1 Sont admises à l'inscription en vue de l'obtention d'un master (maîtrise universitaire) les personnes
-
-qui possèdent un bachelor (baccalauréat universitaire) délivré par une université suisse ou un autre
-titre universitaire jugé équivalent par la Direction, dans un domaine identique ou apparenté à celui du
-master choisi.
-2 Les personnes qui possèdent un bachelor HES dans un domaine apparenté sont admises à condition
-
-de rattraper les bases théoriques manquantes pendant le cursus menant à l'obtention du master.
-
-3 Lorsque le bachelor et le master relèvent de domaines différents, les candidats au master sont admis
-
-à condition de rattraper les bases théoriques manquantes, pour autant que le nombre de crédits
-manquants ne soit pas supérieur à ce que prévoient les règles internes de l'Université avant l'entrée
-dans le cursus menant à l'obtention du master.
-4 Les règlements ou les plans d'études des facultés spécifient les bases théoriques indispensables.
-
-Section III
-Art. 84
-
-Admission sur dossier en vue de l'obtention d'un bachelor
-(baccalauréat universitaire)
-Principe
-
-1 Sous réserve des articles 73, 74, 77[H] et 78 du présent règlement, toute personne non titulaire d'un
-
-certificat de maturité, âgée d'au moins vingt-cinq ans au moment du début prévu des études, peut être
-immatriculée pour des études à l'Université si elle remplit les conditions énumérées à l'article 85 du
-présent règlement.
-2 Sont exclus les candidats qui ont précédemment subi un échec définitif à l'examen préalable
-
-d'admission organisé, le cas échéant, par la faculté choisie, à moins qu'un délai d'au moins huit années
-académiques ne se soit écoulé depuis ledit échec définitif.
-
+3
 1
 
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
 Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
 
 19
 
-[H] Actuellement articles 77 et 78 a
+3 Ne peuvent s'inscrire à l'examen préalable d'admission les candidats qui ont précédemment subi un
 
-Art. 85
+échec définitif à l'examen préalable d'admission de la faculté choisie, à moins qu'une durée d'au moins
+huit années ne se soit écoulée depuis ledit échec définitif.
+4 Est réservé l'examen préalable d'admission spécifique aux formations de l'EFLE.
 
-Conditions administratives 1
+Art. 82a
 
-1 Peuvent déposer un dossier de candidature : les candidats de nationalité suisse, les ressortissants du
+b) Conditions 3
 
-Liechtenstein, les étrangers établis en Suisse (avec permis C), les autres étrangers domiciliés en Suisse
-au bénéfice d'un permis de travail suisse depuis trois ans au moins ainsi que les réfugiés politiques,
-pour autant qu'ils remplissent en outre les conditions suivantes :
+1 L'inscription à l'examen préalable est réservée aux personnes ayant 20 ans révolus au début des
+
+études.
+
+2 Peuvent s'inscrire à l'examen préalable d'admission :
+
+a.
+
+les candidats de nationalité suisse et les ressortissants de la Principauté du Liechtenstein ;
+
+b.
+
+les étrangers établis en Suisse (avec permis C) et les étrangers domiciliés en Suisse au bénéfice d'un
+permis de travail suisse (y compris, dans le cadre d'un regroupement familial, les personnes au
+bénéfice d'un permis de séjour sans permis de travail). Le candidat doit être titulaire de son permis
+au plus tard au délai fixé pour l'inscription à l'examen ;
+
+c.
+
+les candidats titulaires d'un permis B réfugiés et les étrangers admis à titre provisoire (permis F).
+
+3 La Direction peut en outre limiter l'inscription à l'examen préalable aux candidats qui disposent :
+
+a.
+
+d'un diplôme du secondaire supérieur ne permettant pas l'admission sur titre ou
+
+b.
+
+d'un certificat fédéral de capacité ou d'une autre formation professionnelle d'une durée de trois ans
+au moins.
+
+Art. 82b
+
+Admission sur dossier
+a) Principe 3
+
+1 Toute personne non admissible sur titre peut être admise sur dossier à l'inscription en vue de
+
+l'obtention d'un bachelor, sous réserve que les autres conditions fixées par le règlement soient
+remplies.
+2 Sont exclus les candidats qui ont précédemment subi un échec définitif à l'examen préalable
+
+d'admission organisé par la faculté choisie, à moins qu'une durée d'au moins huit années ne se soit
+écoulée depuis ledit échec définitif.
+3 La procédure est réglée par la Direction.
+
+Art. 82c
+
+b) Conditions 3
+
+1 L'admission sur dossier est réservée aux personnes ayant 25 ans révolus au début des études.
+2 Peuvent déposer un dossier de candidature :
+
+3
+
+a.
+
+les candidats de nationalité suisse et les ressortissants de la Principauté du Liechtenstein ;
+
+b.
+
+les étrangers établis en Suisse (avec permis C) et les étrangers domiciliés en Suisse au bénéfice d'un
+permis de travail suisse depuis trois ans au moment du dépôt du dossier;
+
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+
+20
+
+c.
+
+les candidats titulaires d'un permis B réfugiés et les étrangers admis à titre provisoire (permis F).
+
+3 Les candidats doivent remplir les conditions suivantes :
+
 a.
 
 disposer d'une formation professionnelle ou du secondaire supérieur certifiée ;
@@ -1385,103 +1456,187 @@ constituer et déposer un dossier ;
 
 d.
 
-franchir avec succès les différentes étapes de la procédure d'admission prévue à l'art. 87 ;
+franchir avec succès les différentes étapes de la procédure d'admission prévue par la Direction ;
 
 e.
 
-remplir les formalités administratives d'immatriculation.
+remplir les formalités administratives d'immatriculation et d'inscription.
 
-2 Les dossiers de candidats remplissant ces conditions administratives sont transmis à la faculté
+4 Les dossiers de candidats remplissant ces conditions administratives sont transmis à la faculté
 
 concernée par la Direction.
 
+Sous-section III
+Art. 83
+
+Inscription en vue de l'obtention d'un master 3
+
+Conditions 1, 3
+
+1 Sont admises à l'inscription en vue de l'obtention d'un master les personnes qui possèdent un
+
+bachelor délivré par une université suisse ou un autre titre universitaire jugé équivalent par la
+Direction, dans un domaine identique ou apparenté à celui du master choisi.
+
+2 Les personnes qui possèdent un bachelor délivré par une haute école spécialisée ou pédagogique
+
+suisse, ou un autre titre jugé équivalent par la Direction dans un domaine apparenté, sont admises à
+condition de rattraper les bases théoriques manquantes pendant le cursus menant à l'obtention du
+master.
+3 Lorsque le bachelor et le master relèvent de domaines différents, les candidats au master sont admis
+
+à condition de rattraper les bases théoriques manquantes, pour autant que le nombre de crédits
+manquants ne soit pas supérieur à ce que prévoient les règlements d'études avant l'entrée dans le
+cursus menant à l'obtention du master.
+
+4 Les règlements ou les plans d'études des facultés spécifient les bases théoriques indispensables.
+
+Sous-section IV
+Art. 83a
+
+Inscription en vue de l'obtention d'un doctorat 3
+
+Conditions d'admission 3
+
+1 Sont admises à l'inscription en vue de l'obtention d'un doctorat les personnes qui possèdent un
+
+master délivré par une université suisse ou un grade jugé équivalent par la Direction. Des dérogations
+sont possibles par décision de la Direction.
+2 Les conditions supplémentaires à remplir sont fixées par la Direction ainsi que dans les règlements de
+
+faculté.
+
+3
+1
+
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+21
+
+Art. 83b
+
+Candidat au doctorat 3
+
+1 Le candidat qui prépare une thèse de doctorat reste immatriculé et inscrit dès le début de son travail
+
+de thèse et ce jusqu'à l'obtention du grade. A ce titre, il continue d'être astreint au paiement des taxes
+universitaires.
+2 Les conditions d'inscription aux examens de doctorat et d'obtention du grade sont fixées par les
+
+règlements d'études des facultés.
+
+Section III
+Art. 84
+
+Admission sur dossier en vue de l'obtention d'un bachelor 3
+Principe 3
+
+1 ...
+2 ...
+
+Art. 85
+
+Conditions administratives 1, 3
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+2 ...
+
 Art. 86
 
-Commission d'admission 1
+Commission d'admission 1, 3
 
-1 Chaque faculté désigne en son sein une commission d'admission (ci-après : commission) chargée
-
-d'examiner les dossiers déposés.
-
-2 La commission est composée de deux professeurs, d'un représentant du Décanat concerné et d'un
-
-représentant du Service orientation et carrières.
-3 La présidence est assurée par un professeur.
+1 ...
+2 ...
+3 ...
 
 Art. 87
 
-Procédure
+Procédure 3
 
-1 Les candidats déposent, dans le délai fixé par la Direction, un dossier complet auprès de cette
+1 ...
+2 ...
+3 ...
+4 ...
 
-dernière, qui procède à un examen des conditions administratives.
-
-2 Après analyse et évaluation des dossiers, la commission procède à la sélection des candidats qui
-
-seront convoqués à un entretien. Le préavis motivé d'acceptation ou de refus des candidatures est
-rendu au Décanat sur la base d'un procès-verbal.
-3 L'entretien avec les candidats est conduit par la commission. Il a pour but de vérifier leurs
-
-motivations, les connaissances acquises (savoirs), les expériences professionnelles correspondant au
-projet d'études, ainsi que la justesse de leur choix.
-4 A l'issue de cet entretien, la commission transmet au Décanat son préavis motivé d'acceptation ou de
-
-refus d'admission. En cas d'acceptation, la commission d'admission peut proposer de subordonner
-l'admission à la réussite d'un examen d'admission ad hoc, comportant tout ou partie de l'examen
-d'admission à la faculté. Chaque épreuve imposée doit être réussie indépendamment des autres.
-
+3
 1
 
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
 Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
 
-20
+22
 
 Art. 88
 
-Décision
+Décision 3
 
-1 Sur la base du préavis de la commission, le Décanat adresse une décision motivée d'acceptation ou
-
-de refus au candidat avec, cas échéant, indication des conditions supplémentaires qui lui sont
-imposées, ainsi que des voie et délai de recours.
-2 En cas d'acceptation, le Décanat précise la durée de validité de la décision.
-
-3 Copie de la décision et du procès-verbal est adressée à la Direction pour suite à donner au dossier.
+1 ...
+2 ...
+3 ...
 
 Section IV
 Art. 89
 
 Exclusion, renvoi, exmatriculation
-Exclusion de la faculté
+Exclusion d'une formation 3
 
-1 Est exclu de la faculté :
+1 ...
 
 a.
 
-l'étudiant qui a subi un échec définitif selon les modalités du règlement de la faculté concernée sous
-réserve des articles 74, alinéa 3 et 75 du présent règlement ;
+...
 
 b.
 
-l'étudiant qui ne se présente pas aux examens ou qui ne termine pas ses études dans les délais fixés
-par le règlement de la faculté concernée. L'exclusion ne peut être prononcée que si l'étudiant en a été
-préalablement averti par la faculté concernée.
+...
+
+1bis Est exclu d'un cursus de bachelor, de master, du doctorat ou de l'EFLE, l'étudiant en situation
+
+d'échec définitif selon les modalités du règlement de la faculté concernée, notamment en cas
+d'absences répétées non justifiées aux examens ou de dépassement de la durée maximale des études.
+1ter Dans les deux derniers cas mentionnés à l'alinéa précédent, l'exclusion ne peut être prononcée que
+
+si l'étudiant en a été préalablement averti par la faculté concernée.
 
 Art. 90
 
-Renvoi
+Renvoi 3
 
 1 Sur préavis de la faculté concernée, la Direction prononce le renvoi, valant exmatriculation, de
 
 l'étudiant qui, après avoir été averti par écrit, ne se présente pas aux examens, s'en retire à plusieurs
-reprises ou y subit des échecs répétés. Sauf circonstance nouvelle, le renvoi exclut toute nouvelle
-immatriculation à l'Université, sous réserve des articles 74, 75, 77 et 78 du présent règlement.
+reprises ou y subit des échecs répétés.
+2 Sauf circonstance nouvelle, le renvoi exclut toute nouvelle immatriculation à l'Université.
 
 Art. 91
 
-Exmatriculation
+Exmatriculation 3
 
 1 La Direction exmatricule d'office :
+
+3
 
 a.
 
@@ -1497,23 +1652,26 @@ l'étudiant qui ne s'acquitte pas de ses taxes universitaires ;
 
 d.
 
-l'étudiant qui est exclu pour motif disciplinaire.
+l'étudiant qui est suspendu ou exclu pour motif disciplinaire.
+
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+
+23
 
 Section V
 Art. 92
 
-Dispositions diverses
-Congés
+Autres dispositions 3
+Congé
+a) Définition 3
 
-1 Le congé est une période d'un ou deux semestres pendant laquelle l'étudiant ne suit aucun
+1 Le congé est une période d'un ou deux semestres pendant laquelle l'étudiant inscrit en cursus de
 
-enseignement à l'Université de Lausanne.
-
-21
+bachelor, master ou auprès de l'EFLE ne suit aucun enseignement à l'Université de Lausanne.
 
 Art. 93
 
-Formes de congé
+b) Formes 3
 
 1 Le congé peut être complet ou restreint. Le Décanat de la faculté auprès de laquelle l'étudiant est
 
@@ -1521,13 +1679,13 @@ inscrit décide de la forme du congé.
 
 Art. 94
 
-Motifs de congé
+c) Motifs 3
 
 1 Le congé peut être accordé pour les motifs suivants :
 
 a.
 
-fréquentation de cours dans une autre Haute école suisse ou étrangère, en dehors d'un
+fréquentation d'enseignements dans une autre haute école suisse ou étrangère, en dehors d'un
 programme de mobilité ;
 
 b.
@@ -1552,7 +1710,7 @@ grossesse, maternité ou raison médicale dûment attestée.
 
 Art. 95
 
-Octroi et renouvellement du congé
+d) Octroi et renouvellement 3
 
 1 L'étudiant dépose une demande écrite auprès du Décanat de sa faculté d'inscription dans les délais
 
@@ -1563,16 +1721,22 @@ arrêtés par la Direction.
 
 Art. 96
 
-Statut de l'étudiant en congé
+e) Statut de l'étudiant 3
 
 1 L'étudiant en congé reste immatriculé et inscrit. Il est astreint au paiement d'une taxe d'inscription
 
 aux cours réduite et de la taxe semestrielle.
 
+3
+
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+
+24
+
 Art. 97
 
-Acquisition de crédits ECTS, comptabilisation des semestres dans la durée des
-études
+f) Acquisition de crédits ECTS, comptabilisation des semestres dans la durée des
+études 3
 
 1 L'étudiant au bénéfice d'un congé complet ne peut acquérir aucun crédit ECTS. Le ou les semestres
 
@@ -1593,8 +1757,6 @@ l'Université. Les autres taxes sont fixées par la Direction.
 
 2 Les délais pour le paiement des taxes sont fixés par la Direction.
 
-22
-
 Art. 99
 
 Bourses, prêts
@@ -1603,57 +1765,92 @@ Bourses, prêts
 
 spéciales.
 
+Art. 99a
+
+Définitions 3
+
+1 Le cursus désigne un programme d'études ou un ensemble de programmes d'études débouchant sur
+
+l'acquisition d'un bachelor ou d'un master.
+
+2 La formation est un terme générique recouvrant les différents types de l'offre d'enseignement de
+
+l'Université, notamment le bachelor, master, doctorat, diplôme, attestation d'acquisition de crédits
+d'études dans une discipline.
+
 Art. 100
 
-Modalités d'obtention des grades
+Grades 3
 
-1 Les grades universitaires sont conférés sur la base d'examens et de validations de travaux dont
+1 1 Les grades délivrés par l'Université sont :
+
+a.
+
+le bachelor ;
+
+b.
+
+le master ;
+
+c.
+
+le doctorat.
+
+2 Ils sont conférés sur la base d'examens et de validations de travaux dont l'organisation et les
+
+modalités sont définies par les règlements des facultés.
+
+3
+
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+
+25
+
+Art. 100a
+
+Modalités d'obtention d'attestations et de diplômes 3
+
+1 Les facultés délivrent des attestations sur la base d'examens et de validations de travaux dont
 
 l'organisation et les modalités sont définies par les règlements des facultés.
 
+2 Sur proposition de la Faculté des lettres, l'Université décerne les diplômes de l'EFLE.
+
 Art. 101
 
-Condition d'obtention des grades
+Condition d'obtention des grades, attestations et diplômes 3
 
-1 Les grades universitaires ne peuvent être obtenus que par des étudiants régulièrement immatriculés à
+1 Les grades universitaires, attestations et diplômes ne peuvent être obtenus que par des étudiants
 
-l'Université et inscrits dans une faculté.
+régulièrement immatriculés à l'Université, inscrits dans une faculté et dans le programme d'études
+idoine.
 
 Chapitre II
 Art. 102
 
 Doctorants
 
-Conditions d'admission
+Conditions d'admission 3
 
-1 Sont admises à l'inscription en vue de l'obtention d'un doctorat les personnes qui possèdent un
-
-master délivré par une université suisse ou un grade jugé équivalent par la Direction. Des dérogations
-sont possibles par décision de la Direction. Les conditions supplémentaires à remplir sont fixées par la
-Direction ainsi que dans les règlements de faculté.
+1 ...
 
 Art. 103
 
-Candidat au doctorat 1
+Candidat au doctorat 1, 3
 
-1 Le candidat qui prépare une thèse de doctorat reste immatriculé et inscrit dès le début de son travail
-
-de thèse et ce jusqu'à l'obtention du grade. A ce titre, il continue d'être astreint au paiement des taxes
-universitaires.
-2 Les conditions d'inscription aux examens de doctorat et d'obtention du grade sont fixées par les
-
-règlements d'études des facultés.
+1 ...
+2 ...
 
 Chapitre III
 Art. 104
 
 Auditeurs
 
-Auditeurs
+Auditeurs 3
 
-1 L'auditeur est tenu de s'inscrire aux cours qu'il se propose de suivre et de s'acquitter des taxes
+1 L'auditeur est tenu de s'inscrire aux enseignements qu'il se propose de suivre et de s'acquitter des
 
-universitaires.
+taxes d'inscription forfaitaires semestrielles.
 
 2 L'auditeur peut être autorisé par la faculté concernée à se présenter aux évaluations organisées pour
 
@@ -1666,21 +1863,67 @@ faculté concernée, sur préavis du professeur concerné.
 4 Sur proposition du doyen de la faculté concernée, la Direction peut restreindre le nombre des
 
 auditeurs lorsque les conditions de l'enseignement l'exigent.
+
+3
 1
 
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
 Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
 
-23
+26
+
+Chapitre IV
+Art. 104a
+
+Formation continue 3
+
+Titres de formation continue 3
+
+1 La formation continue certifiante est structurée de la manière suivante :
+
+a.
+
+Certificate of Advanced Studies (CAS);
+
+b.
+
+Diploma of Advanced Studies (DAS);
+
+c.
+
+Master of Advanced Studies (MAS).
+
+2 L'Université peut également offrir des formations continues non certifiantes.
+
+Art. 104b
+
+Modalités d'obtention des titres de formation continue 3
+
+1 Les titres mentionnés à l'article 104a alinéa 1 sont délivrés sur la base d'examens et de validations de
+
+travaux dont l'organisation et les modalités sont définies dans les règlements d'études des CAS, DAS et
+MAS.
+2 Les titres de CAS et de DAS sont décernés par les facultés concernées.
+3 Le titre de MAS est décerné par l'Université.
 
 Titre VI
 Art. 105
 
 Discipline
-Ouverture de l'enquête
+Ouverture de l'enquête 3
 
-1 Toute réclamation ou plainte contre un étudiant est adressée au doyen qui la transmet à la Direction,
+1 Toute dénonciation en matière de fraude, de tentative de fraude ou de plagiat formulée contre un
 
-laquelle saisit les autorités compétentes.
+étudiant ou un auditeur est adressée au doyen de la faculté concernée, qui la transmet à la Direction,
+laquelle saisit le Conseil de discipline.
+1bis Toutes les autres dénonciations formulées contre un étudiant ou un auditeur sont adressées à la
+
+Direction, qui peut saisir le Conseil de discipline.
+
+1ter La Direction peut également saisir le Conseil de discipline lorsqu'elle a connaissance, sans qu'une
+
+dénonciation n'ait été formulée, d'agissements passibles de sanctions disciplinaires de la part d'un
+étudiant ou d'un auditeur.
 
 2 La décision d'ouvrir une enquête disciplinaire est prise, d'office ou sur dénonciation, par le président
 
@@ -1690,9 +1933,15 @@ du Conseil de discipline. L'étudiant en est informé.
 
 Art. 106
 
-Instruction
+Instruction 3
 
-1 L'autorité disciplinaire instruit l'enquête elle-même ou en charge un enquêteur.
+1 Le Conseil de discipline instruit l'enquête lui-même ou en charge un enquêteur.
+
+3
+
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+
+27
 
 Art. 107
 
@@ -1703,6 +1952,19 @@ Audition
 comportement et les mobiles auxquels il a obéi.
 
 2 L'intéressé peut se faire assister d'un mandataire.
+
+Art. 107a
+
+Mesures provisionnelles 3
+
+1 Lorsque la bonne marche de l'Université l'exige, le Président du Conseil de discipline peut, après avoir
+
+entendu l'étudiant ou l'auditeur, prononcer des mesures provisionnelles pouvant aller jusqu'à la
+suspension provisoire des études, pour la durée de la procédure disciplinaire.
+
+2 En cas de péril en la demeure, des mesures provisionnelles urgentes peuvent être ordonnées sans
+
+audition préalable de l'étudiant ou de l'auditeur.
 
 Art. 108
 
@@ -1739,12 +2001,16 @@ Désignation
 
 proposition du département.
 
-24
-
 2 Le président de la commission est choisi en dehors de l'Université. Il doit avoir des connaissances
 
 juridiques étendues. Les autres membres doivent être compétents dans le domaine d'activité de la
 commission.
+
+3
+
+Modifié par le règlement du 04.11.2020 entré en vigueur le 01.01.2021
+
+28
 
 Art. 111
 
@@ -1801,4 +2067,4 @@ règlement qui entre en vigueur le 1er janvier 2014.
 
 Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
 
-25
+29
