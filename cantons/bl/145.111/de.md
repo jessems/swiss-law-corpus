@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion"
 lang: "de"
-version: "2019-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.111/versions/2803/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.111/versions/2804/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4188"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion
 
-Vom 08.02.2018 (Stand 01.10.2019)
+Vom 08.02.2018 (Stand 01.01.2021)
 
 Der Vorsteher der Sicherheitsdirektion des Kantons Basel-Landschaft,
 
@@ -91,12 +91,7 @@ beschliesst:
 - a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
 - b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
 
-###### § 10 Zuständigkeit innerhalb des Massnahmenzentrums für junge Erwachsene Arxhof
-
-<sup>1</sup> Der Leiter oder die Leiterin des psychologisch-forensischen Dienstes des Massnahmenzentrums für junge Erwachsene Arxhof ist zuständig für die Bewilligung:
-
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
+###### § 10 \* …
 
 ###### § 11 Zuständigkeit innerhalb der Staatsanwaltschaft
 
@@ -183,6 +178,7 @@ GS 2018.017
 | 08.08.2019 | 01.10.2019 | § 10 Abs. 1, Bst. b. | geändert | GS 2019.042 |
 | 08.08.2019 | 01.10.2019 | § 11 Abs. 1, Bst. a. | geändert | GS 2019.042 |
 | 08.08.2019 | 01.10.2019 | § 11 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 19.11.2020 | 01.01.2021 | § 10 | aufgehoben | 2020.094 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -210,6 +206,7 @@ GS 2018.017
 | § 8a Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
 | § 9 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
 | § 9 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 10 | 19.11.2020 | 01.01.2021 | aufgehoben | 2020.094 |
 | § 10 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
 | § 10 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
 | § 11 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
