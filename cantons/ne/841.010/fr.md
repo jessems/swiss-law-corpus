@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.010"
 title: "Règlement d'exécution de la loi sur l'aide au logement"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/63793/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/226248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12182"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur l'aide au logement (RAL2)1)
 
 Etat au
-1er janvier 2019
+1er janvier 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide au logement (LAL2), du 30 janvier 20082),
@@ -34,14 +34,12 @@ sur l'aide au logement, du 30 janvier 2008 (ci-après: la loi).
 Champ
 d’application
 
-Art. 24) 1La loi ne vise que les logements en tant qu’habitations à titre
-principal et ne s’applique qu’aux logements d’utilité publique ou reconnus
-comme tels.
-2Les
+Art. 24) 1La loi ne vise que les logements en tant qu’habitations à titre principal
+et ne s’applique qu’aux logements d’utilité publique ou reconnus comme tels.
+2Les aides à la pierre, prévues dans la loi, sont réservées aux maîtres d’ouvrage
 
-aides à la pierre, prévues dans la loi, sont réservées aux maîtres
-d’ouvrage d’utilité publique. Est réputée d'utilité publique toute collectivité ou
-institution qui, de par ses statuts:
+d’utilité publique. Est réputée d'utilité publique toute collectivité ou institution qui,
+de par ses statuts:
 a) poursuit le but de couvrir durablement les besoins en logements à des
 conditions financières supportables;
 b) n’a pas de but lucratif;
@@ -49,37 +47,34 @@ c) limite la distribution de ses dividendes;
 d) interdit le versement de tantièmes;
 e) est membre d’une association dédiée aux logements d’utilité publique
 reconnue par la Confédération telle que l’ARMOUP ou Wohnenschweiz.
-3En
+3En cas de liquidation de la coopérative ou de la fondation, si après le paiement
 
-cas de liquidation de la coopérative ou de la fondation, si après le
-paiement des dettes et le remboursement des parts sociales à leur valeur
-nominale, il reste un solde actif, ce dernier sera remis à l’Etat qui par son office
-du logement l’affectera à des buts d’utilité publique dans le domaine du
-logement.
+des dettes et le remboursement des parts sociales à leur valeur nominale, il
+reste un solde actif, ce dernier sera remis à l’Etat qui par son office du
+logement l’affectera à des buts d’utilité publique dans le domaine du logement.
 Autorités
 compétentes
 
 Art. 35) 1Le Conseil d'Etat détermine, sur proposition de l'office cantonal du
-logement, le loyer abordable en fonction de la région, du nombre de pièces,
-des normes de l'aide sociale, des critères de l'office fédéral du logement, ainsi
-que des organes faîtiers des maîtres d'ouvrage d'utilité publique.
+logement, le loyer abordable en fonction de la région, du nombre de pièces, des
+normes de l'aide sociale, des critères de l'office fédéral du logement, ainsi que
+des organes faîtiers des maîtres d'ouvrage d'utilité publique.
+Est compétent, au sens de l’article 34 de la loi, le département en charge de la
+politique du logement (ci-après: le département).
+2
 
 1)
 
 Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 FO 2008 No 58
 2) RSN 841.00
-3) Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
+3) Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019
 4) Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 5) Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 
 1
 
 841.010
-Est compétent, au sens de l’article 34 de la loi, le département en charge de
-la politique du logement (ci-après: le département).
-2
-
 3
 
 Il exerce les attributions que lui confèrent la loi et ses dispositions d'exécution
@@ -127,10 +122,10 @@ Aides accordées
 Mise à disposition
 de terrains
 
-Art. 88) 1L'Etat peut acquérir et mettre à disposition des terrains, sous forme
-de droit de superficie, avec gratuité pendant 10 ans au minimum. La rente du
-droit de superficie est ensuite progressive, à raison de 1% par tranche de 5
-ans, jusqu'à 5% au maximum.
+Art. 88) 1L'Etat peut acquérir et mettre à disposition des terrains, sous forme de
+droit de superficie, avec gratuité pendant 10 ans au minimum. La rente du droit
+de superficie est ensuite progressive, à raison de 1% par tranche de 5 ans,
+jusqu'à 5% au maximum.
 2
 
 L'Etat incite les communes à mettre à disposition des terrains en droit de
@@ -154,30 +149,30 @@ Art. 9 L'Etat peut cautionner des emprunts jusqu'à concurrence de 30% de la
 somme totale à emprunter, sur des cautionnements simples et non pas
 solidaires.
 
+Prêts
+
 6)
 7)
 8)
 
 2
 
-Abrogé par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
+Abrogé par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019
 Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 
 841.010
-Prêts
-
 Art. 109) 1Dans la mesure où un maître d'ouvrage d'utilité publique ne peut
-assurer la part du financement permettant d'obtenir un crédit auprès d'un
-institut financier, l'Etat peut octroyer des prêts garantis par gage immobilier.
+assurer la part du financement permettant d'obtenir un crédit auprès d'un institut
+financier, l'Etat peut octroyer des prêts garantis par gage immobilier.
 2
 
-Le prêt se monte au maximum à 20% de la totalité du coût de l'opération,
-terrain compris, estimé à la valeur réelle.
+Le prêt se monte au maximum à 20% de la totalité du coût de l'opération, terrain
+compris, estimé à la valeur réelle.
 3
 
-Le taux du prêt peut être fixé jusqu'à concurrence du taux d'intérêt de
-référence.
+Le taux du prêt peut être fixé jusqu'à concurrence du taux d'intérêt de référence.
+
 4Les prêts octroyés par l'Etat ont une durée, en principe, de 25 ans. Lors des
 
 trois premières années, aucun intérêt n’est perçu et il n’y a pas d’obligation
@@ -186,9 +181,9 @@ perçus en règle générale à la fin de l’année qui suit le début des trav
 Prise en charge
 d'intérêts
 
-Art. 1110) 1Lors de rénovations d'immeubles, l'Etat peut prendre en charge
-tout ou partie des intérêts du crédit accordé à un maître d'ouvrage d'utilité
-publique, pour une durée de 20 ans au maximum.
+Art. 1110) 1Lors de rénovations d'immeubles, l'Etat peut prendre en charge tout
+ou partie des intérêts du crédit accordé à un maître d'ouvrage d'utilité publique,
+pour une durée de 20 ans au maximum.
 2
 
 La prise en charge d'intérêts n'est pas remboursable.
@@ -196,23 +191,27 @@ La prise en charge d'intérêts n'est pas remboursable.
 Acquisition de
 parts sociales
 
-Art. 12 1L'Etat peut acquérir des parts sociales d'une ou plusieurs
-coopératives d'habitation aidées, jusqu'à concurrence de 20% des parts
-sociales de la valeur totale.
+Art. 12 1L'Etat peut acquérir des parts sociales d'une ou plusieurs coopératives
+d'habitation aidées, jusqu'à concurrence de 20% des parts sociales de la valeur
+totale.
 2
 
 Les parts sociales sont évaluées à la valeur nominale.
 
 Aides individuelles
 
-Art. 1311) S’il doit recourir à des aides individuelles, le Conseil d’Etat définit
-les conditions d’accès à l’aide individuelle au logement en fonction des critères
-suivants:
+Art. 1311) 1Si des aides individuelles doivent être octroyées, elles peuvent
+prendre la forme d’aide au paiement du loyer ou de prêt, voire de garantie, pour
+l’acquisition de parts sociales dans une coopérative d’utilité publique.
+Les conditions d’accès à l’aide individuelle au logement sont définies en
+fonction des critères suivants:
+2
+
 a) le degré d’occupation du logement;
 b) le montant maximum du loyer;
 c) le taux de pénurie de logement dans la commune concernée;
-d) le taux d’effort du destinataire;
-e) la situation financière (revenus et fortune déterminants) du destinataire.
+d) le taux d’effort du bénéficiaire;
+e) la situation financière (revenus et fortune déterminants) du bénéficiaire.
 
 CHAPITRE 3
 Conditions techniques et financières
@@ -223,28 +222,30 @@ Art. 1412) 1Les immeubles doivent être construits ou rénovés conformément
 aux directives techniques adoptées par l'office fédéral du logement (OFL).
 2
 
-Tous les travaux doivent être mis en soumission, sauf dérogation accordée
-par l'office du logement.
+Tous les travaux doivent être mis en soumission, sauf dérogation accordée par
+l'office du logement.
 3Les
 
 nouvelles constructions doivent faire preuve d'une valeur d'utilisation
-élevée, selon le système d'évaluation des logements (SEL) et obtenir un
-préavis technique positif de la part de l’office fédéral du logement.
-4
+élevée, selon le système d'évaluation des logements (SEL) et obtenir un préavis
+technique positif de la part de l’office fédéral du logement.
 
-Les rénovations impliquant une mise à l'enquête doivent, dans la mesure du
-possible, faire preuve d'une valeur d'utilisation élevée.
 9)
 
 Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat et A du 24 juin 2019
 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019
 10) Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
-11) Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
+11) Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019 et A
+du 16 décembre 2020 (FO 2020 N° 51) avec effet au 1er janvier 2021
 12) Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 
 3
 
 841.010
+4
+
+Les rénovations impliquant une mise à l'enquête doivent, dans la mesure du
+possible, faire preuve d'une valeur d'utilisation élevée.
 Coûts de revient
 des logements
 
@@ -317,13 +318,12 @@ Dépôt du dossier
 
 Art. 21 1Les requêtes relatives à l'aide de l'Etat sont présentées à l'office
 cantonal du logement.
-
 13)
 
-Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
+Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019
 Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 15) Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
-16) Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
+16) Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019
 14)
 
 4
@@ -332,18 +332,18 @@ Teneur selon A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er j
 2
 
 L'office cantonal du logement transmet le dossier à l'autorité communale
-concernée qui doit indiquer, notamment, le besoin sur le territoire communal
-du type de logements projetés et la mesure financière qu'elle entend accorder.
+concernée qui doit indiquer, notamment, le besoin sur le territoire communal du
+type de logements projetés et la mesure financière qu'elle entend accorder.
 3
 
-Les requêtes doivent être présentées avant le début des travaux. Ces
-derniers ne peuvent commencer avant que l'aide sollicitée n'ait été octroyée.
-Dans des cas dûment fondés, l'office peut accorder une autorisation anticipée
-de débuter l'exécution des travaux envisagés.
+Les requêtes doivent être présentées avant le début des travaux. Ces derniers
+ne peuvent commencer avant que l'aide sollicitée n'ait été octroyée. Dans des
+cas dûment fondés, l'office peut accorder une autorisation anticipée de débuter
+l'exécution des travaux envisagés.
 Requête préalable
 
-Art. 22 1La requête préalable doit être déposée à l'office cantonal du
-logement avant la mise à l'enquête.
+Art. 22 1La requête préalable doit être déposée à l'office cantonal du logement
+avant la mise à l'enquête.
 2
 
 L'office cantonal du logement peut demander au requérant toute pièce ou
@@ -370,19 +370,18 @@ Il peut mandater une commission ad hoc pour l’examen préalable.
 
 Requête définitive
 
-Art. 2417) 1La requête définitive est accompagnée d'un dossier comprenant
-les pièces suivantes:
+Art. 2417) 1La requête définitive est accompagnée d'un dossier comprenant les
+pièces suivantes:
 a) une copie du permis de construire définitif et exécutoire; l'ouvrage autorisé
 doit répondre aux directives techniques prévues par l'article 13 de la loi;
 b) un extrait du registre foncier;
-c) un plan de situation extrait du plan cadastral et établi par un géomètre
-officiel;
+c) un plan de situation extrait du plan cadastral et établi par un géomètre officiel;
 d) les plans d'exécution à l'échelle du 1:100 ou du 1:50 de chaque niveau, les
 coupes et les dessins de toutes les façades;
 e) le descriptif du bâtiment (matériaux, systèmes d'isolation, équipements);
 f) une copie du certificat MINERGIE ou équivalent provisoire ou, en cas de
-rénovation, un justificatif énergétique attestant que les conditions du
-standard MINERGIE ne pourraient pas être respectées;
+rénovation, un justificatif énergétique attestant que les conditions du standard
+MINERGIE ne pourraient pas être respectées;
 g) le calcul du volume de construction;
 h) la récapitulation des coûts de réalisation établie selon les différents CFC
 (code des frais de construction);
@@ -407,12 +406,12 @@ L'office cantonal du logement peut demander au requérant toute pièce ou
 renseignement utiles dans le cadre de l'étude de la requête définitive.
 3
 
-Toute modification ultérieure des plans doit être approuvée par l'office
-cantonal du logement avant l'exécution des travaux.
+Toute modification ultérieure des plans doit être approuvée par l'office cantonal
+du logement avant l'exécution des travaux.
 Décision
 
-Art. 2518) 1L'Etat décide du type d'aide(s) accordée(s) au sens du chapitre 2
-du présent règlement.
+Art. 2518) 1L'Etat décide du type d'aide(s) accordée(s) au sens du chapitre 2 du
+présent règlement.
 2
 
 L'Etat peut cumuler, dans des cas particuliers, les aides jusqu'à 20% au
@@ -429,13 +428,13 @@ locatif
 
 Art. 2619) Le revenu locatif initial des immeubles aidés par l'Etat est fixé par
 l'office cantonal du logement et ne peut être supérieur aux éléments suivants:
-a) l'intérêt des fonds propres est fixé par l'office en fonction de son
-appréciation du marché; il ne peut toutefois excéder de plus de 1% celui du
-taux hypothécaire de référence;
+a) l'intérêt des fonds propres est fixé par l'office en fonction de son appréciation
+du marché; il ne peut toutefois excéder de plus de 1% celui du taux
+hypothécaire de référence;
 b) l'intérêt du capital emprunté calculé sur la base du taux hypothécaire de
 référence;
-c) un amortissement d'au moins 1% du capital emprunté ou, en cas de prise
-en charge d'intérêts, selon le contrat de prêt hypothécaire;
+c) un amortissement d'au moins 1% du capital emprunté ou, en cas de prise en
+charge d'intérêts, selon le contrat de prêt hypothécaire;
 d) un quota de 1,7% du décompte final, représentant notamment les frais
 d'entretien et d'administration, les impôts, ainsi que les assurances.
 
@@ -444,8 +443,8 @@ régulation des
 loyers
 
 Art. 27 1L'Etat, sur proposition de l’office cantonal du logement, peut décider,
-pour tout immeuble ayant bénéficié des mesures financières, de la création
-d'un fonds de régulation des loyers, ayant pour objectif exclusif d'atténuer les
+pour tout immeuble ayant bénéficié des mesures financières, de la création d'un
+fonds de régulation des loyers, ayant pour objectif exclusif d'atténuer les
 hausses de loyers dues notamment à la diminution progressive des aides des
 pouvoirs publics et/ou une augmentation éventuelle du taux hypothécaire de
 référence.
@@ -513,8 +512,8 @@ pièces justificatives.
 2Les
 
 personnes morales bénéficiaires de l'aide tiennent la comptabilité en
-principe selon le plan comptable de l’OFL en respectant les dispositions
-légales prévues pour la forme juridique de la société.
+principe selon le plan comptable de l’OFL en respectant les dispositions légales
+prévues pour la forme juridique de la société.
 3
 
 L'office cantonal du logement peut mandater un tiers pour l'examen des
@@ -524,25 +523,23 @@ Restrictions à la
 propriété
 
 Art. 33 Les restrictions de droit public à la propriété sont mentionnées au
-registre foncier. L'autorité compétente requiert l'inscription de leur mention
-pour la durée de leur validité.
+registre foncier. L'autorité compétente requiert l'inscription de leur mention pour
+la durée de leur validité.
 
 CHAPITRE 623)
 Logements à loyers abordables (LLA)
 LLA reconnus
 d’utilité publique
 
-Art. 3424) 1Les LLA reconnus d’utilité publique au sens de l’article 4 de la loi
-ne bénéficient d’aucune aide financière de l’Etat.
+Art. 3424) 1Les LLA reconnus d’utilité publique au sens de l’article 4 de la loi ne
+bénéficient d’aucune aide financière de l’Etat.
 Un LLA reconnu d’utilité publique est soumis aux obligations suivantes:
 
 2
 
-a) la durée du statut de LLA est illimitée s’il a été construit lors de la
-planification d’un quartier durable au sens de l’article 48 LCAT;
-b) sa durée est équivalente à celle des plans d’affectation sur lesquels il se
-fonde conformément à l’article 59 LCAT, mais au minimum 25 ans à
-compter de sa première location.
+a) la durée du statut de LLA est illimitée s’il a été construit lors de la planification
+d’un quartier durable au sens de l’article 48 LCAT;
+
 21)
 
 Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat et A du 24 juin 2019
@@ -554,6 +551,9 @@ Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat et A du 2
 7
 
 841.010
+b) sa durée est équivalente à celle des plans d’affectation sur lesquels il se
+fonde conformément à l’article 59 LCAT, mais au minimum 25 ans à compter
+de sa première location.
 3
 
 L'office cantonal du logement contrôle le respect des obligations découlant du
@@ -561,11 +561,11 @@ statut de LLA.
 Reconnaissance
 d’utilité publique
 
-Art. 3525) 1Les LLA faisant l’objet d’une enquête publique sont reconnus
-d’utilité publique lors de l’octroi du permis de construire. L’office cantonal du
-logement intègre sa décision de reconnaissance dans la synthèse SATAC.
-Dans les cas non soumis à l’enquête publique, le propriétaire soumet le
-dossier au département qui rend une décision dans les 30 jours.
+Art. 3525) 1Les LLA faisant l’objet d’une enquête publique sont reconnus d’utilité
+publique lors de l’octroi du permis de construire. L’office cantonal du logement
+intègre sa décision de reconnaissance dans la synthèse SATAC.
+Dans les cas non soumis à l’enquête publique, le propriétaire soumet le dossier
+au département qui rend une décision dans les 30 jours.
 2
 
 Une restriction du droit d’aliéner est inscrite au registre foncier au moment de
@@ -633,26 +633,24 @@ peut, après consultation de la CCL, ordonner une adaptation des limites de
 loyers au nouvel état de fait.
 2
 
-Plafonnement du
-revenu locatif
-initial
-
-Art. 3929) 1Le département fixe le plafond du revenu locatif initial au moment
-de la première mise en location, à savoir l’entrée en vigueur du premier bail de
-logement reconnu d’utilité publique.
-
 25)
 
-Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
+Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019
 Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 27) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
-28) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
-29) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
+28) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019
 26)
 
 8
 
 841.010
+Plafonnement du
+revenu locatif
+initial
+
+Art. 3929) 1Le département fixe le plafond du revenu locatif initial au moment de
+la première mise en location, à savoir l’entrée en vigueur du premier bail de
+logement reconnu d’utilité publique.
 Le revenu locatif annuel plafonné se compose de l’ensemble des loyers hors
 charges des LLA de l’immeuble, y compris les vacants, multiplié par 12.
 2
@@ -661,8 +659,8 @@ Variation du
 plafond du revenu
 locatif des LLA
 
-Art. 4030) 1Au cours de l’exploitation de l’immeuble, le plafond du revenu
-locatif est indexé selon l’évolution de l’ISPC compté à 80%.
+Art. 4030) 1Au cours de l’exploitation de l’immeuble, le plafond du revenu locatif
+est indexé selon l’évolution de l’ISPC compté à 80%.
 En sus, si l’évolution du taux hypothécaire de référence le commande,
 notamment en cas de variation rapide, de revalorisation ou de dévalorisation
 persistante de ce taux par rapport à celui pris en compte en dernier lieu, le
@@ -672,8 +670,8 @@ département peut, après consultation de la CCL, adapter ce plafond au nouvel
 
 3
 
-La variation est calculée annuellement par le département et communiquée
-au propriétaire ou à son mandataire jusqu’au 30 juin de l’année considérée.
+La variation est calculée annuellement par le département et communiquée au
+propriétaire ou à son mandataire jusqu’au 30 juin de l’année considérée.
 LLA destinés aux
 appartements
 avec encadrement
@@ -681,9 +679,9 @@ avec encadrement
 Art. 4131) Lorsque des LLA sont destinés spécifiquement ou partiellement aux
 appartements avec encadrement, l’obtention de la reconnaissance d’utilité
 publique implique la conclusion d’une prélabélisation par le service de la santé
-publique lors de la demande de permis de construire dans le but d’obtenir in
-fine la labélisation au sens de la règlementation en vigueur dans les 30 jours
-après l’entrée en vigueur du premier bail de l’immeuble.
+publique lors de la demande de permis de construire dans le but d’obtenir in fine
+la labélisation au sens de la règlementation en vigueur dans les 30 jours après
+l’entrée en vigueur du premier bail de l’immeuble.
 
 CHAPITRE 732)
 Obligations
@@ -710,32 +708,30 @@ peut, sans le consentement du département, être soustrait à son affectation o
 aliéné avant que cette mesure ait pris fin.
 2
 
-Il ne peut être aliéné que si l'acquéreur reprend, avec l'accord du
-département, la convention de droit administratif relative aux mesures
-d'encouragement.
+Il ne peut être aliéné que si l'acquéreur reprend, avec l'accord du département,
+la convention de droit administratif relative aux mesures d'encouragement.
 Dépassement du
 plafond
 
-Art. 4536) En cas de dépassement du plafond du revenu locatif des LLA,
-l’office du logement exigera, par décision, que les montants perçus indûment
-par le bailleur soient remboursés aux locataires.
+29)
 
-Recours
-
-30)
-
-Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019
 Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
+Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
+31) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 32) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 33) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 34) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 35) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
-36) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
-31)
+30)
 
 9
 
 841.010
+Art. 4536) En cas de dépassement du plafond du revenu locatif des LLA, l’office
+du logement exigera, par décision, que les montants perçus indûment par le
+bailleur soient remboursés aux locataires.
+Recours
+
 Art. 4637) Les décisions prises en application du présent règlement peuvent
 faire l’objet d’un recours au département, puis à la Cour de droit public du
 Tribunal cantonal conformément à la loi sur la procédure et la juridiction
@@ -747,8 +743,8 @@ Dispositions
 pénales
 
 Art. 4740) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
-la loi ou à ses dispositions d'exécution sera passible de l'amende jusqu'à
-40’000 francs.
+la loi ou à ses dispositions d'exécution sera passible de l'amende jusqu'à 40’000
+francs.
 2
 
 La tentative et la complicité sont punissables.
@@ -766,13 +762,14 @@ Le présent règlement entre en vigueur le 1er janvier 2009.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-37)
+36)
 
+Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019
 Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
-RSN 152.130
+38) RSN 152.130
 39) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
-40) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1er janvier 2019
+40) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
 41) Introduit par A du 24 juin 2019 (FO 2019 N° 26) avec effet rétroactif au 1 er janvier 2019
-38)
+37)
 
 10
