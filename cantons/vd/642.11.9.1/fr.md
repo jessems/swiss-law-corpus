@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/192439/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/211154/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 23.12.2020
+Entrée en vigueur dès le 01.01.2021 jusqu'au 31.12.2021 (Actuelle)
+Document généré le : 17.12.2021
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -22,9 +22,10 @@ du 11 décembre 2000
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu les articles 25, alinéas 2, 3 et 5, et 263 de la loi du 4 juillet 2000 sur les impôts directs
 cantonaux (LI) [A]
-vu le préavis du Département des finances
+vu le préavis du Département des finances [B]
 arrête
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Art. 1
 1 Le présent règlement a pour objet la détermination de la valeur locative (art. 25, al. 1 LI) [A] des
@@ -59,15 +60,15 @@ Art. 2
 est fondée sur les données du recensement fédéral des bâtiments et logements de 1990 pour les
 périodes fiscales 2001-2002 et 2003.
 
-2 Dès la période fiscale 2004, les données du recensement fédéral des bâtiments et logements de 2000
-
-servent de base de calcul des valeurs locatives au sens de l'article 25, alinéas 2 et 3 LI.
 2
 
 Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
 
 1
 
+2 Dès la période fiscale 2004, les données du recensement fédéral des bâtiments et logements de 2000
+
+servent de base de calcul des valeurs locatives au sens de l'article 25, alinéas 2 et 3 LI.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 3
@@ -123,7 +124,7 @@ Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
 
 Art. 4
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20
 
 1 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est
 
@@ -175,13 +176,10 @@ fixé à :
 
 -
 
-19% (indice 119) pour les périodes fiscales 2019 à 2020.
+19% (indice 119) pour les périodes fiscales 2019 à 2021.
 
 3…
 4…
-
-Art. 5
-1 Le règlement du 21 novembre 1986 sur la détermination de la valeur locative est abrogé.
 
 Modifié par le règlement du 19.02.2003 entré en vigueur le 01.01.2003
 Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
@@ -208,22 +206,27 @@ Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
 17 Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
 18 Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
 19 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+20 Modifié par le règlement du 02.12.2020 entré en vigueur le 01.01.2021
 1
 2
 
 3
+
+Art. 5
+1 Le règlement du 21 novembre 1986 sur la détermination de la valeur locative est abrogé.
 
 Art. 6
 1 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le
 
 1er janvier 2001.
 
-Annexes 11, 16, 19
+Annexes 11, 16, 19, 20
 1. Tableau 3a Coefficient communal
 
 Modifié par le règlement du 09.05.2012 entré en vigueur le 01.05.2012
 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
 19 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+20 Modifié par le règlement du 02.12.2020 entré en vigueur le 01.01.2021
 11
 16
 
@@ -338,7 +341,7 @@ Burtigny
 1.07
 Bussigny-près-Lausanne
 1.10
-Bussigny-sur-Oron (jusqu’au 31.12.11) 0.92
+Bussigny-sur-Oron (jusqu’au 31. 12.11) 0.92
 Bussy-Chardonney
 1.07
 Bussy-sur-Moudon
@@ -359,7 +362,7 @@ Champvent
 0.84
 Chanéaz (jusqu’au 31.12.12)
 0.78
-Chapelle-sur-Moudon (jusqu’au 31.12.12)0.80
+Chapelle-sur-Moudon (jusqu’au 31 12.12)0.80
 Chardonne
 1.03
 Château-d'Oex
@@ -431,7 +434,7 @@ Corcelles-près-Concise
 0.85
 Corcelles-près-Payerne
 0.83
-Corcelles-sur-Chavornay(jusqu’au 31.12.16) 0.91
+Corcelles-sur-Chavornay(jusqu’au 31 12.16) 0.91
 Correvon (jusqu’au 31.12.12)
 0.80
 Corseaux
@@ -687,7 +690,7 @@ Montanaire (dès l'an 2013)
 Montaubion-Chardonney(jusqu’au 31.12.11) 0.80
 Montcherand
 0.91
-Montherod
+Montherod (jusqu’au 31.12.2020)
 0.98
 Montilliez (dès l'an 2012)
 0.96
@@ -712,7 +715,7 @@ Mutrux
 0.85
 Naz (jusqu’au 31.12.11)
 0.85
-Neyruz-sur-Moudon (jusqu’au 31.12.12) 0.77
+Neyruz-sur-Moudon (jusqu’au 31.12.12)0.77
 Novalles
 0.81
 Noville
