@@ -1,456 +1,113 @@
 ---
 jurisdiction: "NW"
 number: "932.3"
-title: "Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten"
+title: "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/62964/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/932.3/versions/703/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11971"
-format: "pdf"
+format: "lexwork"
 ---
 
 932.3
-Interkantonale Vereinbarung
-über die Aufsicht sowie die Bewilligung und
-Ertragsverwendung von interkantonal oder
-gesamtschweizerisch durchgeführten Lotterien und
-Wetten
-vom 07. Januar 20051
 
-D ie Ka n tone ,
-gestützt auf die Art. 15, 16 und 34 des Bundesgesetzes betreffend die
-Lotterien und die gewerbsmässigen Wetten vom 8. Juni 19232,
+Interkantonale Vereinbarung<br>betreffend die gemeinsame Durchführung von Geldspielen
+
+(IKV 2020)
+
+vom 20.05.2019 (Stand 01.01.2021)
+
+Die dieser Vereinbarung beitretenden Kantone,
+
+im Bestreben, die mit der IKV 1937[^1] errichtete Zusammenarbeit auch unter dem geänderten Bundesrecht (Bundesgesetz über die Geldspiele, SR 935.51)[^2] weiter zu führen, gestützt auf Art. 48 der Bundesverfassung vom 18. April 1999 (SR 101), das Bundesgesetz über Geldspiele vom 29. September 2017 (SR 935.51)[^3] und das gesamtschweizerische Geldspielkonkordat vom 20. Mai 2019 (GSK)[^4],
+
 vereinbaren:
 
-I.
+###### Art. 1 Leistungsauftrag Swisslos
 
-ALLGEMEINE BESTIMMUNGEN
+<sup>1</sup> Die dieser Vereinbarung beitretenden Kantone (nachfolgend als «Vereinbarungskantone» bezeichnet) betreiben die Genossenschaft «Swisslos Interkantonale Landeslotterie» (nachfolgend als «Swisslos» bezeichnet).
 
-Gegenstand und Zweck
-Art. 1
+<sup>2</sup> Swisslos veranstaltet Geldspiele im Auftrag der Vereinbarungskantone, nach Massgabe des BGS, des gesamtschweizerischen Geldspielkonkordats sowie der vorliegenden Vereinbarung.
 
-Gegenstand
+<sup>3</sup> In Anwendung von Art. 23 Abs. 2 BGS wird Swisslos als einzige Veranstalterin von Lotterie- und Sportwetten-Grossspielen auf dem Gebiet der Vereinbarungskantone bezeichnet.
 
-Diese Vereinbarung regelt die Aufsicht sowie die Bewilligung und die
-Ertragsverwendung von interkantonalen oder gesamtschweizerisch
-durchgeführten Lotterien und Wetten, die der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26.
-Mai 19373 oder der Convention relative à la Loterie de la Suisse Romande vom 6. Februar 19854 unterstehen.
-Art. 2
+###### Art. 2 Ablieferung und Verwendung der Reingewinne
 
-Zweck
+<sup>1</sup> Die Reingewinne der Swisslos fallen vollumfänglich den Vereinbarungskantonen zu. Sie unterstützen damit gemeinnützige Zwecke, namentlich in den Bereichen Kultur, Soziales und Sport (Art. 125 Abs. 1 BGS).
 
-Diese Vereinbarung bezweckt die einheitliche und koordinierte Anwendung des Lotterierechts, den Schutz der Bevölkerung vor sozialschädlichen Auswirkungen der Lotterien und Wetten sowie die transparente
-Verwendung der Lotterie- und Wetterträge auf dem Gebiet der angeschlossenen Kantone.
+<sup>2</sup> Die Vereinbarungskantone verwenden einen Teil der Reingewinne zur Förderung des nationalen Sports. Der Betrag wird nach dem Verfahren gemäss Art. 34 GSK durch die FDKG festgelegt und jährlich in die Stiftung Sportförderung Schweiz (Art. 32 ff. GSK) eingelegt.
 
-Stand: 1. Juli 2006
+<sup>3</sup> Die nach Zuweisung des Reingewinnanteils nach Abs. 2 verbleibenden Reingewinne sind den Vereinbarungskantonen jährlich nach folgendem Verteilschlüssel abzuliefern:
 
-1
+- a) Reingewinn aus Losen: Jedem Kanton ein Fixum von CHF 70'000, der Rest nach Bevölkerungszahlen. Massgebend ist die gemäss der letzten Volkszählung ermittelte Bevölkerungszahl.
+- b) Reingewinn aus übrigen Spielen: 50% nach Bevölkerung, 50% nach Spieleinsätzen. Massgebend ist die gemäss der letzten Volkszählung ermittelte Bevölkerungszahl.
 
-932.3
-II.
-Art. 3
+<sup>4</sup> Der Anteil am Reingewinn einer Spielkategorie steht einem Vereinbarungskanton nur dann zu, wenn die entsprechende Spielkategorie in seinem Gebiet nicht verboten ist im Sinne von Art. 28 BGS.
 
-ORGANISATION
-Organe
+###### Art. 3 Vertretung der Vereinbarungskantone in der Genossenschaft
 
-Organe dieser Vereinbarung sind:
-a) Fachdirektorenkonferenz Lotteriemarkt und Lotteriegesetz;
-b) Lotterie- und Wettkommission;
-c) Rekurskommission.
-1.
-Art. 4
+<sup>1</sup> Die Vereinbarungskantone entsenden je ein Regierungsmitglied in die Generalversammlung der Swisslos.
 
-Fachdirektorenkonferenz
-Zuständigkeit
+###### Art. 4 Gemeinsame Bestimmungen für Kleinlotterien
 
-1 Die Fachdirektorenkonferenz ist oberstes Vereinbarungsorgan. Sie
-setzt sich zusammen aus je einem Regierungsvertreter jedes Kantons.
+<sup>1</sup> Die Gesamtsumme (Kontingent) der von einem Vereinbarungskanton in einem Kalenderjahr bewilligten Kleinlotterien im Sinne des Art. 34 BGS darf höchstens Fr. 2.50 pro Kopf seiner Wohnbevölkerung betragen. Eine Mindestsumme von Fr. 100'000.– steht jedem Kanton unabhängig seiner Bevölkerungszahl zur Verfügung.
 
-Sie nimmt folgende Aufgaben wahr:
-sie ist Depositärin der Vereinbarung;
-sie wählt auf Vorschlag der Kantone die Lotterie- und Wettkommission und bezeichnet deren Präsidentin oder Präsidenten;
-c) sie wählt auf Vorschlag der Kantone die Rekurskommission und
-bezeichnet deren Präsidentin oder Präsidenten;
-d) sie genehmigt das Geschäftsreglement der Lotterie- und Wettkommission sowie der Rekurskommission;
-e) sie genehmigt das Budget sowie den Geschäftsbericht und die von
-einer unabhängigen Revisionsstelle geprüfte Jahresrechnung der
-Lotterie- und Wettkommission;
-f)
-sie genehmigt das Budget sowie den Geschäftsbericht und die
-Jahresrechnung der Rekurskommission;
-g) sie genehmigt Leistungsverträge gemäss Art. 6 Abs. 3.
-2
+<sup>2</sup> Die Übertragung ungenutzter Kontingentsteile von einem auf das nächste Kalenderjahr ist nicht zulässig.
 
-a)
-b)
+<sup>3</sup> Die Übertragung ungenutzter Kontingentsteile von einem Vereinbarungskanton an einen anderen Vereinbarungskanton ist zulässig.
 
-2.
-Art. 5
+###### Art. 5 Bekanntmachung der Gemeinnützigkeit
 
-Lotterie- und Wettkommission
-Zusammensetzung
+<sup>1</sup> Die Vereinbarungskantone verpflichten sich, die Herkunft der Mittel bei deren Vergabe zu kommunizieren und den Benefiziaren aufzuerlegen, die erhaltene Unterstützung mindestens unter Verwendung des Logos von Swisslos bekannt zu machen.
 
-1 Die Kommission besteht aus fünf Mitgliedern, wovon je zwei Mitglieder aus der welschen und deutschen Schweiz sowie ein Mitglied aus
-der italienisch sprachigen Schweiz stammen. Die Wahl erfolgt für eine
-Amtsdauer von 4 Jahren, Wiederwahl ist möglich.
+###### Art. 6 Änderung der Vereinbarung
 
-2
+<sup>1</sup> Änderungsanträge sind bei der Generalversammlung der Swisslos einzureichen. Sie leitet das Verfahren ein, wenn die Vertretungen von drei Vierteln aller Vereinbarungskantone der Verfahrenseinleitung zustimmen.
 
-932.3
-2 Die Kommissionsmitglieder dürfen weder Mitglied eines Organs noch
-Angestellte von Lotterie- oder Wettunternehmen, Spielbanken, Fabrikations- und Handelsbetrieben der Spielbedarfsbranche oder von diesen
-nahestehenden Unternehmen und Körperschaften sein.
+<sup>2</sup> Die Änderung tritt in Kraft, sobald ihr alle Vereinbarungskantone zugestimmt haben.
 
-Art. 6
+<sup>3</sup> Anpassungen von untergeordneter Bedeutung können in einem vereinfachten Verfahren, durch einstimmigen Beschluss der Generalversammlung der Swisslos, vorgenommen werden, Die Generalversammlung bringt den Wortlaut des beabsichtigten Beschlusses vorgängig den Kantonen zur Kenntnis.
 
-Organisation
+###### Art. 7 Kündigung der Vereinbarung
 
-Die Kommission erlässt ein Geschäftsreglement, das von der Fachdirektorenkonferenz zu genehmigen ist. Darin regelt sie insbesondere die
-Einzelheiten ihrer Organisation, der Zuständigkeiten des Präsidiums
-und der Entschädigungen.
-1
+<sup>1</sup> Die vorliegende Vereinbarung kann mit einer Frist von zwei Jahren jeweils auf Ende eines Kalenderjahres durch Mitteilung an die Generalversammlung der Swisslos gekündigt werden, frühestens auf das Ende des 10. Jahres seit Inkrafttreten.
 
-2 Die Kommission unterbreitet der Fachdirektorenkonferenz jährlich einen Geschäftsbericht mit revidierter Jahresrechnung und einen Budgetentwurf zur Genehmigung.
-3 Der Kommission steht ein ständiges Sekretariat zur Seite. Sie kann
-dazu mit Dritten Leistungsverträge abschliessen.
+<sup>2</sup> Die Kündigung eines Kantons beendet die Gültigkeit der Vereinbarung auf seinem Kantonsgebiet.
 
-Art. 7
+###### Art. 8 Verhältnis zum Gesamtschweizerischen Geldspielkonkordat
 
-Zuständigkeit
+<sup>1</sup> Im Falle eines Widerspruchs gehen die Bestimmungen des GSK den Bestimmungen der vorliegenden Vereinbarung vor.
 
-1 Die Kommission ist Zulassungs- und Aufsichtsbehörde für Lotterien
-und Wetten gemäss dieser Vereinbarung.
-2 Der Kommission stehen im übrigen alle Befugnisse zu, die nicht einem anderen Organ zugewiesen sind.
+###### Art. 9 Inkrafttreten der Vereinbarung
 
-3.
-Art. 8
+<sup>1</sup> Diese Vereinbarung tritt in Kraft, sobald ihr alle Vereinbarungskantone der IKV 1937 beigetreten sind[^5].
 
-Rekurskommission
-Zusammensetzung
+<sup>2</sup> Die Zustimmung ist gegenüber der Generalversammlung der Swisslos zu erklären. Sie teilt das Inkrafttreten den Kantonen sowie dem Bund mit.
 
-1 Die Rekurskommission besteht aus fünf Mitgliedern, wovon je zwei
-Mitglieder aus der welschen und deutschen Schweiz sowie ein Mitglied
-aus der italienisch sprachigen Schweiz stammen. Die Wahl erfolgt für
-eine Amtsdauer von 4 Jahren, Wiederwahl ist möglich.
-2 Die Kommissionsmitglieder dürfen weder Mitglied eines Organs noch
-Angestellte von Lotterie- oder Wettunternehmen, Spielbanken, Fabrikations- und Handelsbetrieben der Spielbedarfsbranche oder von diesen
-nahestehenden Unternehmen und Körperschaften sein.
+###### Art. 10 Aufhebung der IKV 1937
 
-Art. 9
+<sup>1</sup> Mit dem Inkrafttreten dieser Vereinbarung werden sämtliche Bestimmungen der IKV 1937 aufgehoben.
 
-Organisation
+###### Art. 11 Schlussbestimmung
 
-1 Die Rekurskommission erlässt ein Geschäftsreglement, das von der
-Fachdirektorenkonferenz zu genehmigen ist. Darin regelt sie insbeson-
+<sup>1</sup> Swisslos passt die Statuten innert einer Frist von 6 Monaten ab Inkrafttreten dieser Vereinbarung an.
 
-Stand: 1. Juli 2006
+A 2020, 386, 413, 1846
 
-3
+# Änderungstabelle - Nach Beschluss
 
-932.3
-dere die Einzelheiten ihrer Organisation, der Zuständigkeiten des Präsidiums und der Entschädigungen.
-2 Die Rekurskommission unterbreitet der Fachdirektorenkonferenz
-jährlich einen Geschäftsbericht mit Jahresrechnung und einen Budgetentwurf zur Genehmigung.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.05.2019 | 01.01.2021 | Erlass | Erstfassung | A 2020, 386, 413, 1846 |
 
-Art. 10
+# Änderungstabelle - Nach Artikel
 
-Zuständigkeit
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.05.2019 | 01.01.2021 | Erstfassung | A 2020, 386, 413, 1846 |
 
-Die Rekurskommission ist letztinstanzliche interkantonale richterliche
-Behörde.
-4.
-
-Anwendbares Recht
-
-Art. 11
-
-Allgemein
-
-Wo diese Vereinbarung keine Bestimmungen enthält und weder die
-einzelnen Vereinbarungsmitglieder noch die Lotterie- und Wettkommission zur Regelung zuständig sind, gilt Bundesrecht analog.
-Art. 12
-
-Publikationen
-
-Publikationen der Vereinbarungsorgane erfolgen in allen offiziellen Publikationsorganen der von der Mitteilung betroffenen Kantone.
-Art. 13
-
-Verfahrensrecht
-
-Soweit diese Vereinbarung nichts anderes bestimmt, richtet sich das
-Verfahren für Verfügungen und andere Entscheide der Vereinbarungsorgane nach dem Bundesgesetz über das Verwaltungsverfahren
-(VwVG)5.
-
-III.
-
-BEWILLIGUNG UND AUFSICHT VON INTERKANTONAL
-ODER GESAMTSCHWEIZERISCH DURCHGEFÜHRTEN
-LOTTERIEN UND WETTEN
-
-1.
-
-Bewilligungen
-
-Art. 14
-
-Zulassungsbewilligung
-
-1 Lotterien und Wetten gemäss dieser Vereinbarung bedürfen einer
-Zulassungsbewilligung der Lotterie- und Wettkommission.
-
-4
-
-932.3
-2
-
-a)
-b)
-
-Die Kommission:
-prüft die Gesuche und führt das Gesuchsverfahren durch;
-erlässt die Zulassungsverfügung und stellt sie vor Eröffnung den
-Kantonen zu.
-
-Art. 15
-
-Durchführungsbewilligung
-
-Die Kantone entscheiden innert 30 Tagen nach Zustellung der Zulassungsverfügung über die Durchführung auf ihrem Gebiet und stellen
-ihre Durchführungsbewilligungen der Kommission zu.
-1
-
-2 Mit der Durchführungsbewilligung können die Kantone keine von der
-Zulassungsverfügung abweichenden spieltechnischen Bedingungen
-und Auflagen verfügen. Zulässig sind nur zusätzliche Bedingungen und
-Auflagen, welche die von der Kommission verfügten Massnahmen zur
-Prävention verschärfen.
-
-Art. 16
-
-Eröffnung der Bewilligung
-
-Die Kommission eröffnet der Gesuchstellerin die Zulassungsverfügung
-und Durchführungsbewilligungen derjenigen Kantone, in denen die Lotterie oder Wette durchgeführt werden darf.
-2.
-
-Spielsucht und Werbung
-
-Art. 17
-
-Massnahmen zur Prävention von Spielsucht
-
-1 Die Kommission prüft vor Erteilung der Bewilligung das Suchtpotenzial der Lotterie oder Wette und trifft die erforderlichen Massnahmen
-insbesondere im Interesse der Spielsuchtprävention und des Jugendschutzes.
-2 Die Kommission kann die Lotterie- und Wettunternehmen verpflichten, überall wo ihre Lotterien oder Wetten angeboten werden, Informationen über die Spielsucht, deren Prävention und Behandlungsmöglichkeiten zugänglich zu machen. Wo dies nicht zumutbar ist, können die
-Lotterie- und Wettunternehmen verpflichtet werden anzugeben, wo diese Informationen angefordert werden können.
-
-Art. 18
-
-Spielsuchtabgabe
-
-1 Die Lotterie- und Wettunternehmen leisten den Kantonen eine Abgabe von 0,5 Prozent der in ihren Kantonsgebieten mit den einzelnen
-Spielen erzielten Bruttospielerträgen.
-
-Stand: 1. Juli 2006
-
-5
-
-932.3
-2 Die Kantone sind verpflichtet, die Abgaben zur Prävention und Spielsuchtbekämpfung einzusetzen. Sie können dabei zusammenarbeiten.
-
-Art. 19
-
-Werbung
-
-Für Lotterien- und Wetten darf nicht in aufdringlicher Weise geworben
-werden. In der Werbung muss die Veranstalterin klar ersichtlich sein.
-3.
-
-Aufsicht
-
-Art. 20
-1 Die Kommission überwacht die Einhaltung der gesetzlichen Vorschriften und der Bewilligungsvoraussetzungen. Stellt sie Verstösse
-fest, trifft sie die erforderlichen Massnahmen.
-2 Die Kommission kann die Ausübung von Aufsichtsaufgaben an die
-Kantone delegieren.
-3 Die Kommission entzieht die Bewilligung, wenn die Voraussetzungen
-für deren Erteilung nicht mehr erfüllt sind.
-
-4.
-
-Gebühren
-
-Art. 21
-
-Der Kommission
-
-1
-
-Die Kommission erhebt für ihre Tätigkeit kostendeckende Gebühren.
-
-2
-
-Die Gebühren bestehen aus:
-einer jährlichen Aufsichtsgebühr;
-Gebühren für Verfügungen und Dienstleistungen.
-
-a)
-b)
-
-3 Die jährliche Aufsichtsgebühr wird im Verhältnis des im entsprechenden Jahr erzielten Bruttospielertrags den Lotterie- und Wettveranstalterinnen auferlegt.
-4 Die Gebühren für Verfügungen und Dienstleistungen richten sich
-nach dem Aufwand.
-
-Art. 22
-
-Der Kantone
-
-Die Kantone erheben für ihre Tätigkeiten kostendeckende Gebühren für:
-a) den Erlass der Durchführungsbewilligung;
-b) die Ausübung der Aufsichtsaufgaben nach Art. 20 Abs. 2.
-
-6
-
-932.3
-5.
-
-Rechtsschutz
-
-Art. 23
-1 Gegen Verfügungen und Entscheide der Vereinbarungsorgane, die
-gestützt auf diese Vereinbarung oder auf deren Folgeerlasse getroffen
-werden, kann bei der Rekurskommission Beschwerde erhoben werden.
-2 Das Verfahren vor der Rekurskommission richtet sich nach dem
-Verwaltungsgerichtsgesetz des Bundes (VVG)6, soweit diese Vereinbarung nichts anderes bestimmt. Bis Inkrafttreten des VVG sind die Bestimmungen des VwVG5 analog anwendbar.
-3 Die Verfahrenskosten der Rekurskommission sind in der Regel so
-festzulegen, dass sie die Kosten decken. Ungedeckte Kosten der Rekurskommission werden durch die Lotterie- und Wettkommission getragen.
-
-IV.
-
-LOTTERIE- UND WETTFONDS UND VERTEILUNG DER
-MITTEL
-
-Art. 24
-
-Lotterie- und Wettfonds
-
-1 Jeder Kanton errichtet einen Lotterie- und Wettfonds. Die Kantone
-können separate Sportfonds führen.
-2 Die Lotterieveranstalterinnen liefern ihre Reinerträge in die Fonds jener Kantone, in denen die Lotterien und die Wetten durchgeführt worden sind.
-3 Die Kantone können einen Teil der Reinerträge vor der Verteilung in
-die kantonalen Fonds für nationale gemeinnützige oder wohltätige Zwecke verwenden.
-
-Art. 25
-
-Verteilinstanz
-
-Die Kantone bezeichnen die für Verteilung der Mittel aus den Fonds
-zuständige Instanz.
-Art. 26
-
-Verteilkriterien
-
-Die Kantone bestimmen die Kriterien, die die Verteilinstanz für die Unterstützung gemeinnütziger und wohltätiger Projekte anwenden muss.
-
-Stand: 1. Juli 2006
-
-7
-
-932.3
-Art. 27
-
-Entscheide
-
-Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen aus
-den Fonds.
-Art. 28
-
-Bericht
-
-Die für die Verteilung zuständige Instanz veröffentlicht jährlich einen
-Bericht mit folgenden Angaben:
-a) den Namen der aus den Fonds Begünstigten;
-b) der Art der unterstützten Projekte;
-c) der Rechnung der Fonds.
-
-V.
-
-SCHLUSSBESTIMMUNGEN
-
-Art. 29
-
-Inkrafttreten
-
-1 Diese Vereinbarung tritt in Kraft, sobald alle Kantone ihren Beitritt erklärt haben.
-2 Der Beitritt ist gegenüber der Fachdirektorenkonferenz zu erklären.
-Sie teilt das Inkrafttreten den Kantonen sowie dem Bund mit.
-
-Art. 30
-1
-
-Geltungsdauer, Kündigung
-
-Die Vereinbarung gilt unbefristet.
-
-2 Sie kann mit einer Frist von zwei Jahren auf das Ende einer Amtsdauer durch Mitteilung an die Fachdirektorenkonferenz gekündigt werden, frühestens auf das Ende des 10. Jahres seit Inkrafttreten.
-3
-
-Die Kündigung eines Kantons beendet die Vereinbarung.
-
-Art. 31
-
-Änderung der Vereinbarung
-
-1 Auf Antrag eines Kantons oder der Lotterie- und Wettkommission leitet die Fachdirektorenkonferenz umgehend eine Teil- oder Totalrevision
-der Vereinbarung ein.
-2
-
-8
-
-Die Änderung tritt in Kraft, sobald ihr alle Kantone zugestimmt haben.
-
-932.3
-Art. 32
-
-Übergangsbestimmungen
-
-1 Zulassungsbewilligungen von interkantonalen oder gesamtschweizerischen Lotterien und Wetten sowie Beschlüsse über die Ertragsverwendung, die vor Inkrafttreten dieser Vereinbarung ausgesprochen
-wurden, bleiben von dieser Vereinbarung unberührt.
-2 Durchführungsbewilligungen für nach bisherigem Recht bewilligte
-Lotterien und Wetten in Kantonen, in denen sie noch nicht durchgeführt
-worden sind, richten sich nach dieser Vereinbarung. Gesuche um Erteilung von Durchführungsbewilligungen sind bei der Lotterie- und Wettkommission einzureichen.
-3 Die übrigen Bestimmungen dieser Vereinbarung, insbesondere über
-die Spielsuchtabgabe, Werbung, Aufsicht und Gebühren, finden auch
-für bestehende Zulassungs- und Durchführungsbewilligungen mit Inkrafttreten der Vereinbarung Anwendung.
-4 Neue Gesuche und Anträge sowie solche über Verlängerungen oder
-Erneuerungen bestehender Bewilligungen und Beschlüsse, die nach
-Inkrafttreten dieser Vereinbarung eingereicht werden, richten sich ausschliesslich nach dieser Vereinbarung.
-
-Art. 33
-
-Verhältnis zu bestehenden interkantonalen
-Vereinbarungen
-
-Die Anwendung von dieser Vereinbarung widersprechenden Bestimmungen der Interkantonalen Vereinbarung betreffend die gemeinsame
-Durchführung von Lotterien vom 26. Mai 19373 sowie der Convention
-relative à la Loterie de la Suisse Romande vom 6. Februar 19854 wird
-ausgesetzt, solange diese Vereinbarung in Kraft ist.
-
-1
-
-A 2005, 850; vom Landrat genehmigt am 1. Juni 2005, A 2005, 849, 1258; Datum des
-Inkrafttretens: 1. Juli 2006
-SR 935.51
-3
-NG 932.2; Art. 8 IKV
-4
-Art. 6 Convention
-5
-SR 172.021
-6
-Verwaltungsgerichtsgesetz, BBl 2005 4093
-2
-
-Stand: 1. Juli 2006
-
-9
+[^1]: Interkantonale Vereinbarung über die gemeinsame Durchführung von Lotterien vom 26. Mai 1937; A 1977, 439
+[^2]: SR 935.51
+[^3]: SR 935.51
+[^4]: NG 932.2
+[^5]: Vom Landrat genehmigt am 12. Februar 2020; in Kraft seit dem 1. Januar 2021
