@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189605/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen der
 schulischen Dienste
 (BVOL)
-vom 17. Juni 2005 (Stand 1. August 2020)
+vom 17. Juni 2005 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 31 Absatz 2, 32, 35, 38 und 81 Absatz 1 des Personalgesetzes vom
@@ -447,6 +447,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -491,6 +492,7 @@ Beschlussdatum
 14.04.2016
 15.01.2019
 10.03.2020
+20.10.2020
 04.12.2012
 19.09.2017
 10.03.2020
@@ -535,6 +537,7 @@ Inkrafttreten
 12.06.2016
 01.08.2019
 01.08.2020
+01.01.2021
 01.08.2015
 01.10.2017
 01.08.2020
@@ -574,6 +577,7 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -623,6 +627,7 @@ G 2016 9
 G 2016 113
 G 2019-003
 G 2020-017
+G 2020-077
 G 2012 382
 G 2017-096
 G 2020-017
@@ -675,6 +680,7 @@ Beschlussdatum
 15.01.2019
 10.03.2020
 10.03.2020
+20.10.2020
 
 Inkrafttreten
 01.08.2006
@@ -719,6 +725,7 @@ Inkrafttreten
 01.08.2019
 01.08.2020
 01.08.2020
+01.01.2021
 
 Element
 Erlass
@@ -763,6 +770,7 @@ Titel 2a
 Anhang 1
 Anhang 1
 Anhang 2
+Anhang 1
 
 Änderung
 Erstfassung
@@ -804,6 +812,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -851,12 +860,13 @@ G 2019-003
 G 2019-003
 G 2020-017
 G 2020-017
+G 2020-077
 
 Nr. 75-A1
 
 1
 Anhang 1
-(Stand 01.08.2020)
+(Stand 01.01.2021)
 
 Umschreibung der Funktionen
 1.
@@ -880,8 +890,7 @@ Fachkompetenz:
 
 2.
 
-Lehrdiplom für den Kindergarten oder Lehrdiplom für den Kindergarten und die
-Unterstufe der Primarschule
+Lehrdiplom für den Kindergarten oder Lehrdiplom für den Kindergarten und die Unterstufe der Primarschule
 Lehrperson für die Basisstufe
 
 Funktionsgruppe D; Lohnklasse 18
@@ -1152,8 +1161,7 @@ Durchführen von Therapien bei Lernenden und Kindern im Vorschulalter
 und Amtsstellen
 – Beraten und Informieren der Erziehungsberechtigten, der Schulen, der Öffentlichkeit
 und von Fachstellen (inkl. Prävention)
-– Gestalten und Organisieren der eigenen Fachstelle und der schulischen Dienste
-(Mitarbeit in schulinternen Projekten)
+– Gestalten und Organisieren der eigenen Fachstelle und der schulischen Dienste (Mitarbeit in schulinternen Projekten)
 – Entwickeln und Evaluieren der eigenen Fachstelle und der schulischen Dienste
 – Evaluieren der eigenen Tätigkeit
 – Sichweiterbilden in allen Tätigkeitsbereichen
@@ -1195,8 +1203,7 @@ Aufgaben:
 –
 –
 
-Unterstützen der Lehrpersonen und der Erziehungsberechtigten im Umgang mit
-Lernenden mit auffälligem Verhalten in der Regelschule
+Unterstützen der Lehrpersonen und der Erziehungsberechtigten im Umgang mit Lernenden mit auffälligem Verhalten in der Regelschule
 Planen, Erarbeiten, Durchführen und Reflektieren von sozialpädagogischen Massnahmen im Rahmen des ordentlichen Unterrichts
 Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten
 und Amtsstellen
@@ -1237,8 +1244,7 @@ Erfassen, Abklären und Beurteilen von Lernenden
 – Beraten und Informieren der Erziehungsberechtigten, der Schulen und der Öffentlichkeit (inkl. Prävention)
 – Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, Schulen, schulischen
 Diensten und Amtsstellen
-– Gestalten und Organisieren der eigenen Fachstelle und der schulischen Dienste
-(Mitarbeit in schulinternen Projekten)
+– Gestalten und Organisieren der eigenen Fachstelle und der schulischen Dienste (Mitarbeit in schulinternen Projekten)
 – Entwickeln und Evaluieren der eigenen Fachstelle und der schulischen Dienste
 – Evaluieren der eigenen Tätigkeit
 – Sichweiterbilden in allen Tätigkeitsbereichen
@@ -1248,31 +1254,15 @@ Fachkompetenz:
 Master-Diplom in Psychologie
 
 10
-14.
 
 Nr. 75-A1
-Heilpädagogische Früherzieherin/Heilpädagogischer Früherzieher
 
-Funktionsgruppe D; Lohnklasse 20
-Aufgaben:
-Durchführen von heilpädagogischer Früherziehung beim Kind zu Hause oder an der
-Therapiestelle
-– Erfassen, Abklären und Beurteilen von entwicklungsauffälligen und behinderten
-Kindern im Vorschulalter
-– Festlegen von Therapieziel, -plan und -organisation
-– Beraten der im Einzelfall Beteiligten
-– fallbezogenes Administrieren
-– Beraten und Informieren der Erziehungsberechtigten, der Spielgruppen und Kindergärten, der Öffentlichkeit und von Fachstellen (inkl. Prävention)
-– Zusammenarbeiten mit Lehrpersonen der Kindergartenstufe, Erziehungsberechtigten, schulischen Diensten und Amtsstellen
-– Gestalten und Organisieren der eigenen Fachstelle und der schulischen Dienste
-– Entwickeln und Evaluieren der eigenen Fachstelle und der schulischen Dienste
-– Evaluieren der eigenen Tätigkeit
-– Sichweiterbilden in allen Tätigkeitsbereichen
-Fachkompetenz:
-–
+14.
+
+aufgehoben
+
 15.
 
-Diplom für Heilpädagogik im Vorschulalter einer Universität oder Fachhochschule
 Klassenassistentin/Klassenassistent I
 
 Funktionsgruppe D; Lohnklasse 14
@@ -1289,15 +1279,10 @@ Intervention in Gruppen oder bei einzelnen Lernenden zur Vermeidung oder Behebun
 Fachkompetenz:
 –
 –
+16.
 
 Diplom in Sozialpädagogik (HFS) oder mindestens 3-jährige Ausbildung im Sekundärbereich der sozialen Arbeit
 erweiterte Praxiskenntnisse
-
-Nr. 75-A1
-16.
-
-11
-
 Klassenassistentin/Klassenassistent II
 
 Funktionsgruppe D; Lohnklasse 9
@@ -1307,6 +1292,11 @@ Unterstützen der Lehrperson bei der Schulung von Lernenden
 – Unterstützen bei der Förderung und Schulung der Lernenden nach Anweisung
 – Mitarbeiten bei der Gestaltung des Schulalltages
 – Betreuen und Pflegen von Lernenden mit einer Behinderung
+
+Nr. 75-A1
+
+11
+
 Fachkompetenz:
 –
 
@@ -1335,10 +1325,8 @@ und
 – Praxiskenntnisse
 – CAS Leiten in Tagesstrukturen oder vergleichbare Weiterbildung
 
-12
 17.
 
-Nr. 75-A1
 Betreuerin/Betreuer in Tagesstrukturen
 
 Funktionsgruppe D; Lohnklasse 16
@@ -1348,12 +1336,24 @@ Betreuen und Fördern von Lernenden in schul- und familienergänzenden Tagesstru
 – Planen und Durchführen des Tagesablaufes und der Freizeitaktivitäten
 – Planen und Durchführen der Betreuung, Förderung und Erziehung der Lernenden
 – Ausführen von organisatorischen und administrativen Arbeiten
-– Zusammenarbeiten mit Erziehungsberechtigten und Lehrpersonen sowie Amts- und
+
+12
+
+Nr. 75-A1
+
+–
+
+Zusammenarbeiten mit Erziehungsberechtigten und Lehrpersonen sowie Amts- und
 Fachstellen
-– Gestalten, Entwickeln und Evaluieren der eigenen schul- und familienergänzenden
+Gestalten, Entwickeln und Evaluieren der eigenen schul- und familienergänzenden
 Tagesstrukturen
-– Evaluieren der eigenen Tätigkeit
-– Sichweiterbilden in allen Tätigkeitsbereichen
+Evaluieren der eigenen Tätigkeit
+Sichweiterbilden in allen Tätigkeitsbereichen
+
+–
+–
+–
+
 Fachkompetenz:
 –
 
@@ -1376,11 +1376,6 @@ Mithilfe bei der Beaufsichtigung und Betreuung von Lernenden in schul- und famil
 – Begleiten und Unterstützen bei Aktivitäten
 – Ausführen von haushälterischen Aufgaben
 – Ausführen von organisatorischen und einfachen administrativen Aufgaben
-
-Nr. 75-A1
-
-13
-
 Fachkompetenz:
 – abgeschlossene Berufsausbildung
 und
@@ -1393,14 +1388,27 @@ Funktionsgruppe C; Lohnklasse 25
 Aufgaben:
 Unterrichten und Führen von Lernenden in der Regel im Klassenunterricht
 – Planen und Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
-– Beraten und Begleiten der Lernenden
-– Beurteilen der Lernenden
-– Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten
+
+Nr. 75-A1
+–
+–
+–
+–
+–
+–
+–
+
+13
+
+Beraten und Begleiten der Lernenden
+Beurteilen der Lernenden
+Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten
 und Amtsstellen
-– Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
-– Entwickeln und Evaluieren der eigenen Schule
-– Evaluieren der eigenen Tätigkeit
-– Sichweiterbilden in allen Tätigkeitsbereichen
+Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
+Entwickeln und Evaluieren der eigenen Schule
+Evaluieren der eigenen Tätigkeit
+Sichweiterbilden in allen Tätigkeitsbereichen
+
 Fachkompetenz:
 –
 
@@ -1420,27 +1428,22 @@ Unterrichten und Führen von Lernenden im Klassen- oder Halbklassenunterricht
 von Bewerbungstechniken und Unterstützen im Bewerbungsprozess
 – Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten, Berufsberatung, Ausbildungsbetrieben und Amtsstellen
 – Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
-
-14
-–
-–
-–
-
-Nr. 75-A1
-Entwickeln und Evaluieren der eigenen Schule
-Evaluieren der eigenen Tätigkeit
-Sichweiterbilden in allen Tätigkeitsbereichen
-
+– Entwickeln und Evaluieren der eigenen Schule
+– Evaluieren der eigenen Tätigkeit
+– Sichweiterbilden in allen Tätigkeitsbereichen
 Fachkompetenz:
 – Lehrdiplom für die Sekundarstufe I
 oder
 – Bachelor-Diplom in Sozialpädagogik oder in Sozialarbeit oder in einem verwandten
-Fachgebiet und eine Lehrbefähigung oder eine gleichwertige methodischdidaktische Ausbildung
+Fachgebiet und eine Lehrbefähigung oder eine gleichwertige methodisch-didaktische Ausbildung
 und in beiden Fällen
 – eine im Einzelfall festzulegende tertiäre Weiterbildung mindestens im Umfang eines
 Certificate of Advanced Studies (CAS)
+
+14
 21.
 
+Nr. 75-A1
 Lehrperson für das Obergymnasium und das Kurzzeitgymnasium
 
 Funktionsgruppe C; Lohnklasse 25
@@ -1459,14 +1462,10 @@ und Amtsstellen
 Fachkompetenz:
 –
 
-Universitäres Master-Diplom und Diplom für das Höhere Lehramt oder eine andere
-fachliche und pädagogische Ausbildung mit gleichem Niveau
-
-Nr. 75-A1
 22.
 
-15
-
+Universitäres Master-Diplom und Diplom für das Höhere Lehramt oder eine andere
+fachliche und pädagogische Ausbildung mit gleichem Niveau
 Lehrperson an der Maturitätsschule für Erwachsene
 
 Funktionsgruppe C; Lohnklasse 25
@@ -1482,6 +1481,11 @@ Verbundsystem (Selbststudium – Direktunterricht)
 – Entwickeln und Evaluieren der eigenen Schule
 – Evaluieren der eigenen Tätigkeit
 – Sichweiterbilden in allen Tätigkeitsbereichen
+
+Nr. 75-A1
+
+15
+
 Fachkompetenz:
 –
 
@@ -1506,19 +1510,11 @@ Vorbereitungskursen für die eidgenössische Berufsprüfung oder die höhere Fac
 Berufsbildnerinnen/Berufsbildnern, Berufsverbänden, schulischen Diensten und
 Amtsstellen
 – Mitarbeiten und Examinieren bei Aufnahme-, Lehrabschluss-, Berufs- oder Fachmaturitätsprüfungen
-
-16
-–
-–
-–
-–
-
-Nr. 75-A1
-Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
-Entwickeln und Evaluieren der eigenen Schule
-Evaluieren der eigenen Tätigkeit
-Sichweiterbilden in allen Tätigkeiten
-
+– Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen
+Projekten)
+– Entwickeln und Evaluieren der eigenen Schule
+– Evaluieren der eigenen Tätigkeit
+– Sichweiterbilden in allen Tätigkeiten
 Fachkompetenz:
 –
 
@@ -1528,6 +1524,11 @@ Niveau
 und
 – Höheres Lehramt, Lehrbefähigung für die Sekundarstufe II oder eine gleichwertige
 berufspädagogische Bildung
+
+16
+
+Nr. 75-A1
+
 24.
 
 aufgehoben
@@ -1553,11 +1554,7 @@ Fachkompetenz:
 – Master of Arts in Musikpädagogik oder andere gleichwertige Ausbildung
 und
 – erwachsenendidaktische oder hochschuldidaktische Qualifikationen
-
-Nr. 75-A1
 26.
-
-17
 
 Lehrperson an Tertiärschulen im Nichthochschulbereich
 
@@ -1571,8 +1568,16 @@ Unterrichten und Führen von Erwachsenen mit Sekundarstufe-II-Abschluss
 – Mitarbeiten und Examinieren bei Prüfungen
 – Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
 – Entwickeln und Evaluieren der eigenen Schule
-– Evaluieren der eigenen Tätigkeit
-– Sichweiterbilden in allen Tätigkeitsbereichen
+
+Nr. 75-A1
+–
+–
+
+17
+
+Evaluieren der eigenen Tätigkeit
+Sichweiterbilden in allen Tätigkeitsbereichen
+
 Fachkompetenz:
 –
 
@@ -1599,19 +1604,11 @@ der Wirtschaft
 – Mitwirken bei der Planung, der Entwicklung und der Evaluation der eigenen
 Bildungsinstitution (Mitarbeit in Projekten innerhalb der Institution)
 – Evaluieren der eigenen Tätigkeit im Rahmen des FH-Evaluationssystems
-
-18
-–
-–
-–
-
-Nr. 75-A1
-Betreiben anwendungsorientierter Forschung und Entwicklung, Wissens- und
+– Betreiben anwendungsorientierter Forschung und Entwicklung, Wissens- und
 Technologietransfers sowie Erbringen von Dienstleistungen gemäss persönlichem
 Leistungsauftrag
-Führen der zugeordneten Mitarbeiterinnen und Mitarbeiter
-Sichweiterbilden in allen Tätigkeitsbereichen
-
+– Führen der zugeordneten Mitarbeiterinnen und Mitarbeiter
+– Sichweiterbilden in allen Tätigkeitsbereichen
 Fachkompetenz:
 –
 
@@ -1623,8 +1620,11 @@ und
 und
 – mehrjährige Berufserfahrung in den richtungsspezifischen Fächern oder
 Forschungserfahrung
+
+18
 28.
 
+Nr. 75-A1
 Schulleiterin/Schulleiter
 
 Funktionsgruppe A; Lohnklassen 22–35, individuelle Festlegung
@@ -1641,8 +1641,6 @@ und
 Bei der Einreihung werden die Schulstufe, die Grösse der zu leitenden Schule, die Komplexität der Aufgaben und das Schulleitungsmodell berücksichtigt.
 Beträgt der Anteil der Schulleitungsfunktion an den Volksschulen mindestens 75 Prozent eines Vollpensums, wird die Schulleitungstätigkeit und die Lehrtätigkeit gemäss
 Einreihung als Schulleiterin oder Schulleiter besoldet.
-
-Nr. 75-A1
 29. Lehrperson im Weiterbildungsbereich
 Lohnklassen 13–26, individuelle Festlegung in der Kompetenz der Dienststelle
 Aufgaben:
@@ -1658,8 +1656,6 @@ Fachkompetenz:
 –
 
 abhängig vom Unterrichtsfach und -niveau des Kurses/Lehrganges
-
-19
 
 Nr. 75-A2
 
