@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AI"
 number: "172.314"
-title: "Personalregelungen für das Kantonale Spital und das Pflegeheim Appenzell"
+title: "Personalregelungen für das Kantonale Spital und das Pflegeheim Appenzell --> 810.013"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183066/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1526"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Personalregelungen für das Kantonale Spital
 und das Pflegeheim Appenzell *
-vom 26. Januar 2010 (Stand 1. März 2020)
+vom 26. Januar 2010 (Stand 1. Januar 2021)
 Der Spitalrat des Kantonalen Spitals und Pflegeheims Appenzell,
 gestützt auf Art. 3 Abs. 2 der Personalverordnung vom 30. November 1998
 (PeV) und den Beschluss der Standeskommission vom 10. August 2009, *
@@ -93,111 +93,34 @@ Personalrecht werden vom Spitaldirektor und den von ihm hierfür bezeichneten Pe
 3
 
 Art. 3 *
-1
 
-Arbeitszeit
+…
 
-Die ordentliche Arbeitszeit beträgt 42.5 Stunden pro Woche.
+Art. 4 *
 
-Der Spitalrat erlässt ein Reglement über die Nachtarbeit, Schichtarbeit und
-den Pikettdienst.
-2
+…
 
-Der Spitaldirektor erteilt Weisungen gegenüber den Mitarbeitenden betreffend die Nachtarbeit, Schichtarbeit und den Pikettdienst.
-3
+Art. 5 *
 
-Die Bestimmungen über die Arbeitszeitmodelle, die Geschäftszeiten,
-Blockzeiten und Schalteröffnungszeiten sowie über Regelungen der Überstunden und Zeitguthaben gemäss kantonalem Personalrecht finden für die
-Mitarbeitenden des Kantonalen Spitals und Pflegeheims keine Anwendung.
-4
-
-Art. 4
-1
-
-2
-
-Nachtarbeit
-
-Nachtarbeit ist Arbeit zwischen 19.00 und 7.00 Uhr.
-
-Kanton Appenzell Innerrhoden
-
-172.314
-
-Nachtarbeit darf in einem Zeitraum von zwölf Stunden geleistet werden,
-wenn darauf mindestens zwölf Stunden Ruhezeit folgen, eine Gelegenheit
-besteht, sich hinzulegen und wenn:
-2
-
-a)
-b)
-
-die tatsächlich geleistete Arbeitszeit höchstens zehn Stunden beträgt
-und ein grosser Teil davon reine Präsenzzeit darstellt, oder
-die Ruhezeit, die an die Arbeitszeit anzurechnen ist, mindestens vier
-Stunden beträgt.
-
-Für Nachtarbeit und Arbeit an Samstagen oder öffentlichen Ruhetagen
-wird ein Lohnzuschlag pro Arbeitsstunde gewährt. Der Spitalrat legt die
-Zuschläge fest.
-3
-
-Art. 5
-
-Ruhezeit
-
-Die tägliche Ruhezeit zwischen zwei Arbeitseinsätzen beträgt in der Regel
-mindestens elf Stunden. Sie darf für Erwachsene einmal pro Woche auf acht
-Stunden herabgesetzt werden, sofern eine Ruhezeit von elf Stunden im
-Durchschnitt zweier Wochen eingehalten ist.
-1
+…
 
 Art. 6 *
 
 …
 
 Art. 6 neu *
+Art. 7 *
 
-Arbeitszeiten Notfall- und Rettungsdienst
-
-Für die Mitarbeitenden des Notfall- und Rettungsdienstes des Spitals und
-Pflegeheims ist die Regelung über die Mittagspause, die Pausen und die Tageshöchstarbeitszeit gemäss Art. 55a des Standeskommissionsbeschlusses
-zur Personalverordnung nicht anwendbar.
-1
-
-Die Mitarbeitenden des Notfalldienstes arbeiten in einem 2 mal 12 Stunden-Schichtbetrieb.
 2
 
-Die Mitarbeitenden des Rettungsdienstes arbeiten in einem 2 mal 12 Stunden-Schichtbetrieb oder in einem 24 Stunden-Schichtbetrieb.
-3
+…
 
-Im 2 mal 12 Stunden-Schichtbetrieb gelten 11 Stunden pro Schicht als
-Arbeitszeit; im 24 Stunden-Schichtbetrieb gelten 22 Stunden als Arbeitszeit.
-4
-
-Art. 7
-
-Pikett
-
-Der Mitarbeiter darf im Zeitraum von vier Wochen an höchstens 14 Tagen
-auf Pikett gestellt sein.
-1
-
-3
-
-172.314
+…
 
 Kanton Appenzell Innerrhoden
-
-Pro Monat dürfen in der Regel höchstens zehn Piketteinsätze tatsächlich
-geleistet werden.
-2
-
-3
-
-Der Spitalrat legt die Pikettentschädigungen fest.
-
 Art. 8
+
+172.314
 
 Impfungen
 
@@ -247,27 +170,19 @@ Reinigung und Instandhaltung der abgegebenen Gegenstände erfolgen
 durch das Spital.
 2
 
-4
-
-Kanton Appenzell Innerrhoden
-
-172.314
-
 Fehlende oder durch eigenes Verschulden beschädigte Kleidungsstücke
 werden dem Mitarbeiter mit der Lohnzahlung verrechnet.
 3
 
 Art. 11 *
 
-Zulage
+…
 
-Zulagen im Sinne von Erschwerniszulagen (Inkonvenienzentschädigungen)
-werden nur ausbezahlt, wenn die entsprechende Leistung tatsächlich erbracht wurde.
-1
+3
 
-2
+172.314
 
-Der Spitaldirektor entscheidet über die Auszahlung und Höhe der Zulage.
+Kanton Appenzell Innerrhoden
 
 Art. 12 *
 
@@ -299,7 +214,7 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission in
 Kraft.
 1
 
-5
+4
 
 172.314
 
@@ -446,7 +361,67 @@ eingefügt
 
 2020-5
 
-6
+07.01.2021
+
+01.01.2021
+
+Art. 3
+
+aufgehoben
+
+2020-59
+
+07.01.2021
+
+01.01.2021
+
+Art. 4
+
+aufgehoben
+
+2020-59
+
+07.01.2021
+
+01.01.2021
+
+Art. 5
+
+aufgehoben
+
+2020-59
+
+07.01.2021
+
+01.01.2021
+
+Art. 6 neu
+
+aufgehoben
+
+2020-59
+
+07.01.2021
+
+01.01.2021
+
+Art. 7
+
+aufgehoben
+
+2020-59
+
+07.01.2021
+
+01.01.2021
+
+Art. 11
+
+aufgehoben
+
+2020-59
+
+5
 
 172.314
 
@@ -533,6 +508,36 @@ geändert
 
 -
 
+Art. 3
+
+07.01.2021
+
+01.01.2021
+
+aufgehoben
+
+2020-59
+
+Art. 4
+
+07.01.2021
+
+01.01.2021
+
+aufgehoben
+
+2020-59
+
+Art. 5
+
+07.01.2021
+
+01.01.2021
+
+aufgehoben
+
+2020-59
+
 Art. 6
 
 05.12.2016
@@ -552,6 +557,26 @@ Art. 6 neu
 eingefügt
 
 2020-5
+
+Art. 6 neu
+
+07.01.2021
+
+01.01.2021
+
+aufgehoben
+
+2020-59
+
+Art. 7
+
+07.01.2021
+
+01.01.2021
+
+aufgehoben
+
+2020-59
 
 Art. 9
 
@@ -573,6 +598,16 @@ geändert
 
 -
 
+Art. 11
+
+07.01.2021
+
+01.01.2021
+
+aufgehoben
+
+2020-59
+
 Art. 12
 
 05.12.2016
@@ -593,4 +628,4 @@ aufgehoben
 
 -
 
-7
+6
