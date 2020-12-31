@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185537/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’encouragement des activités culturelles (OEAC)
-du 13.11.2013 (état au 01.04.2020)
+du 13.11.2013 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 38 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)1),
@@ -300,8 +300,7 @@ correspondantes. La Direction de l’instruction publique décide du rejet des d
 Art. 17
 Gestion
 1
-Le placement et la gestion du Fonds d’encouragement des activités culturelles ainsi que les frais d’administration sont régis par analogie par les articles
-30 et 32 de l’ordonnance du 20 octobre 2004 sur les loteries (OL) 1).
+Le placement et la gestion du Fonds d'encouragement des activités culturelles ainsi que les frais d'administration sont régis par analogie par les dispositions de la législation sur les jeux d'argent. *
 Art. 18
 Coordination et information
 1
@@ -318,15 +317,12 @@ a
 b
 c
 
-1)
-
 Ils s’informent mutuellement de manière suivie
 des demandes de subvention à prélever sur le Fonds d’encouragement
 des activités culturelles ou sur le Fonds de loterie;
 des subventions accordées;
 des projets importants pouvant concerner le Fonds d’encouragement des
 activités culturelles ou le Fonds de loterie.
-RSB 935.520
 
 7
 
@@ -1376,8 +1372,28 @@ introduit
 20-001
 
 23
+Décision
+02.12.2020
 
 423.411.1
+Entrée en vigueur
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 17 al. 1
+
+modifié
+
+20-133
+
+423.411.1
+
+24
 
 Tableau des modifications par disposition
 Elément
@@ -1391,6 +1407,7 @@ Art. 16 al. 2, a
 Art. 16 al. 2, b
 Art. 16 al. 2, c
 Art. 16 al. 2a
+Art. 17 al. 1
 Art. 38 al. 3
 Art. 38 al. 4
 Titre T1
@@ -1424,7 +1441,6 @@ Art. A1-5
 Art. A1-5 al. 2
 Art. A1-6
 Art. A1-6 al. 2, d
-Art. A1-6 al. 2, e
 
 13.11.2013
 27.11.2019
@@ -1433,6 +1449,7 @@ Art. A1-6 al. 2, e
 06.12.2017
 06.12.2017
 21.12.2016
+02.12.2020
 23.05.2018
 23.05.2018
 23.05.2018
@@ -1466,7 +1483,6 @@ Art. A1-6 al. 2, e
 27.11.2019
 09.09.2015
 27.11.2019
-27.11.2019
 
 Entrée en vigueur
 01.01.2014
@@ -1476,6 +1492,7 @@ Entrée en vigueur
 01.03.2018
 01.03.2018
 01.01.2017
+01.01.2021
 01.07.2018
 01.07.2018
 01.07.2018
@@ -1509,7 +1526,6 @@ Entrée en vigueur
 01.04.2020
 01.11.2015
 01.04.2020
-01.04.2020
 
 Modification
 
@@ -1523,39 +1539,39 @@ modifié
 modifié
 introduit
 modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
 introduit
 introduit
-modifié
-modifié
-modifié
 introduit
+introduit
+introduit
+modifié
 introduit
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
 
 13-103
 20-001
@@ -1564,6 +1580,7 @@ introduit
 18-003
 18-003
 17-002
+20-133
 18-043
 18-043
 18-041
@@ -1597,8 +1614,26 @@ introduit
 20-001
 15-63
 20-001
-20-001
+
+25
 
 423.411.1
 
-24
+Elément
+
+Décision
+
+Art. A1-6 al. 2, e
+
+27.11.2019
+
+Entrée en vigueur
+01.04.2020
+
+Modification
+
+Référence ROB
+
+introduit
+
+20-001
