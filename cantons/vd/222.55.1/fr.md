@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "222.55.1"
 title: "ARRÊTÉ établissant un contrat-type de travail pour l'agriculture"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/192194/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/259719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19106"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 04.12.2020
+Entrée en vigueur dès le 01.01.2021 jusqu'au 30.04.2026 (Actuelle)
+Document généré le : 31.03.2026
 
 ARRÊTÉ
 222.55.1
@@ -24,10 +24,11 @@ travail [B]
 vu la publication du projet de contrat-type de travail pour l'agriculture dans la Feuille des avis
 officiels No 3 du 11 janvier 2000
 vu les oppositions formulées au projet de contrat-type de travail pour l'agriculture
-vu le préavis du Département de l'économie
+vu le préavis du Département de l'économie [C]
 arrête
-[A] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[B] Actuellement loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[A] Code des obligations du 30 mars 1911, RS 220
+[B] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[C] Voir l'organigramme de l'Etat de Vaud
 
 Section I
 Art. 1
@@ -44,23 +45,24 @@ soit le lieu d'exécution de leur travail.
 à titre exclusif, principal ou accessoire, à l'exploitation de champs et de prés, à l'arboriculture fruitière, à
 la viticulture, à la culture maraîchère, à la culture des baies et à la garde d'animaux d'élevage et de
 rente, à l'aviculture et à l'apiculture, ainsi que, d'une manière générale, les entreprises agricoles qui ne
-sont pas soumises à la loi fédérale sur le travail [C] .
+sont pas soumises à la loi fédérale sur le travail [D] .
+
+1
+
 3 Sont réputés travailleurs toutes les personnes, de l'un et l'autre sexe qui, en vertu d'un contrat de
 
 travail, exécutent des travaux agricoles ou ménagers dans une entreprise agricole au sens de l'alinéa 2,
 pour autant que ces travaux constituent leur activité exclusive ou principale. Sont exclus de cette
 définition le conjoint de l'employeur, ses parents par le sang en ligne ascendante et descendante ainsi
 que leurs conjoints, ses enfants adoptifs, les enfants de son conjoint et les apprentis liés par un
-contrat conforme à la législation sur la formation professionnelle [D] .
-1
-
-4 Conformément à l'article 3 de la loi fédérale sur l'égalité [E] , il est interdit de discriminer des
+contrat conforme à la législation sur la formation professionnelle [E] .
+4 Conformément à l'article 3 de la loi fédérale sur l'égalité [F] , il est interdit de discriminer des
 
 travailleurs à raison du sexe.
 
-[C] Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-[D] Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-[E] Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
+[D] Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+[E] Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+[F] Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
 
 Art. 2
 
@@ -70,7 +72,7 @@ Effets
 
 dérogent par une convention écrite dans la mesure permise par les articles 361 et 362 du Code des
 obligations [A] .
-[A] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[A] Code des obligations du 30 mars 1911, RS 220
 
 Section II
 
@@ -112,6 +114,10 @@ b.
 après l'expiration du temps d'essai et jusqu'à la fin de la première année de service, un mois d'avance
 pour la fin d'un mois;
 
+Modifié par le arrêté du 09.07.2008 entré en vigueur le 01.01.2009
+
+2
+
 c.
 
 de la deuxième année à la fin de la cinquième année de service, deux mois d'avance pour la fin d'un
@@ -121,10 +127,6 @@ d.
 
 dès la sixième année de service, pour la fin d'un mois, moyennant un avertissement préalable de trois
 mois.
-
-Modifié par le arrêté du 09.07.2008 entré en vigueur le 01.01.2009
-
-2
 
 Art. 6
 
@@ -177,7 +179,7 @@ Résiliation en temps inopportun
 
 par suite de maladie, d'accident, de grossesse ou d'accouchement, l'employeur ne peut résilier le
 contrat de travail que dans la mesure permise par l'article 336 c du Code des obligations [A] .
-[A] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[A] Code des obligations du 30 mars 1911, RS 220
 
 Art. 10
 
@@ -187,6 +189,7 @@ Non-entrée en service ou abandon injustifié de l'emploi
 
 motifs, l'employeur a droit à une indemnité égale au quart du salaire mensuel; il a en outre droit à la
 réparation du dommage supplémentaire.
+3
 
 Art. 11
 
@@ -195,8 +198,6 @@ Recherche d'un nouvel emploi
 1 Une fois le contrat dénoncé, l'employeur doit accorder au travailleur le temps nécessaire pour
 
 chercher un autre emploi. En pareil cas, le travailleur aura égard aux intérêts de l'employeur.
-
-3
 
 Section IV
 Art. 12
@@ -258,6 +259,12 @@ Congés extraordinaires
 3
 2
 
+Modifié par le arrêté du 19.03.2003 entré en vigueur le 01.04.2003
+Modifié par le arrêté du 18.02.2015 entré en vigueur le 01.03.2015
+Modifié par le arrêté du 09.07.2008 entré en vigueur le 01.01.2009
+
+4
+
 a.
 
 à trois jours lors de son mariage ou du décès de son conjoint, de proches parents en ligne
@@ -266,12 +273,6 @@ ascendante et descendante, d'enfants d'un autre lit ou d'enfants adoptifs;
 b.
 
 à deux jours en cas d'accouchement de son épouse ou de changement de domicile;
-
-Modifié par le arrêté du 19.03.2003 entré en vigueur le 01.04.2003
-Modifié par le arrêté du 18.02.2015 entré en vigueur le 01.03.2015
-Modifié par le arrêté du 09.07.2008 entré en vigueur le 01.01.2009
-
-4
 
 c.
 
@@ -304,14 +305,14 @@ Art. 17
 1 Les vacances sont régies par le Code des obligations [A] .
 2 Le travailleur a droit à 5 semaines de vacances par année dès l'âge de 50 ans.
 
-[A] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[A] Code des obligations du 30 mars 1911, RS 220
 
 Section VII
 Art. 18
 
 Salaire
 
-Salaire 1, 2, 3, 4
+Salaire 1, 2, 3, 4, 5
 
 a) En général
 
@@ -323,42 +324,47 @@ minimum à Fr. 3'420.- brut par mois dès le 1er janvier 2016.
 
 consommation du mois d'octobre précédent.
 
-3 Les jours fériés légaux sont payés pour les travailleurs rétribués à l'heure. Pour les travailleurs au
+2bis Dès 2021, les salaires de base réglés à l'article 18a alinéa 1 du présent arrêté seront adaptés en
 
-bénéfice d'un salaire mensualisé, ils sont accordés ou compensés par une journée de congé dans un
-délai de 8 semaines. Ils peuvent également, avec l'accord du travailleur, être payés. L'article 14
-demeure réservé. Le salaire en nature est calculé selon les prescriptions de la législation fédérale sur
-l'assurance-vieillesse et survivants [F] .
+début de chaque année civile à l'indice suisse des prix à la consommation du mois d'octobre précédent.
 
 1
 2
 3
 4
+5
 
 Modifié par le arrêté du 19.03.2003 entré en vigueur le 01.04.2003
 Modifié par le arrêté du 09.07.2008 entré en vigueur le 01.01.2009
 Modifié par le arrêté du 18.02.2015 entré en vigueur le 01.03.2015
 Modifié par le arrêté du 19.09.2017 entré en vigueur le 01.01.2018
+Modifié par le arrêté du 04.11.2020 entré en vigueur le 01.01.2021
 
 5
 
+3 Les jours fériés légaux sont payés pour les travailleurs rétribués à l'heure. Pour les travailleurs au
+
+bénéfice d'un salaire mensualisé, ils sont accordés ou compensés par une journée de congé dans un
+délai de 8 semaines. Ils peuvent également, avec l'accord du travailleur, être payés. L'article 14
+demeure réservé. Le salaire en nature est calculé selon les prescriptions de la législation fédérale sur
+l'assurance-vieillesse et survivants [G] .
 4 Le salaire est versé au plus tard le 15 du mois suivant et, en cas de résiliation du contrat de travail, à
 
 la fin des rapports de service. Dans la mesure du travail déjà exécuté, l'employeur accorde au travailleur
 dans le besoin les avances qu'il peut raisonnablement faire.
 5 Un décompte est remis au travailleur.
 
-[F] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[G] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 18a
 
-Salaire de base et évolution salariale des catégories de travailleurs 4
+Salaire de base et évolution salariale des catégories de travailleurs 4, 5
 
 1 Les salaires mensuels bruts de base sont les suivants :
 
 a.
 
-Travailleur non qualifié Fr. 3'420.-
+Travailleur non qualifié Fr. 3'482.-
 
 b.
 
@@ -402,22 +408,24 @@ Assurance maladie 1
 
 1 Le travailleur doit être assuré pour l'assurance obligatoire des soins au sens de la législation fédérale
 
-sur l'assurance maladie [G] .
+sur l'assurance maladie [H] .
+
+4
+5
+1
+
+Modifié par le arrêté du 19.09.2017 entré en vigueur le 01.01.2018
+Modifié par le arrêté du 04.11.2020 entré en vigueur le 01.01.2021
+Modifié par le arrêté du 19.03.2003 entré en vigueur le 01.04.2003
+
+6
 
 2 L'employeur informe le travailleur de ses droits à l'obtention du subside cantonal pour le paiement de
 
 la prime d'assurance-maladie frais médicaux et pharmaceutiques.
 3…
 
-[G] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-4
-1
-
-Modifié par le arrêté du 19.09.2017 entré en vigueur le 01.01.2018
-Modifié par le arrêté du 19.03.2003 entré en vigueur le 01.04.2003
-
-6
+[H] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 21
 
@@ -430,7 +438,7 @@ plus de deux mois. Cette assurance doit couvrir la perte de gain en cas de malad
 jours.
 2 Les prestations doivent correspondre au moins à celles de l'assurance d'indemnités journalières de la
 
-législation fédérale sur l'assurance-maladie.
+législation fédérale sur l'assurance-maladie[H].
 
 3 L'employeur et le travailleur supportent chacun la moitié des primes.
 4 Par la conclusion d'une assurance perte de gain en cas de maladie conclue aux conditions précitées,
@@ -443,7 +451,8 @@ tenu de payer le 100 % du salaire dès le 3ème jour.
 
 Code des obligations.
 
-[A] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[A] Code des obligations du 30 mars 1911, RS 220
+[H] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Section IX
 
@@ -471,12 +480,12 @@ Art. 23
 
 accidents et sauvegarder la sécurité, la santé et la vie du travailleur.
 
+7
+
 2 Il est soumis à la solution par branche adoptée par l'Union suisse des paysans, dès son entrée en
 
 vigueur, dans le cadre de l'application de la Directive sur l'appel à des médecins et autres spécialistes
 de la sécurité au travail.
-
-7
 
 Section XI
 
@@ -486,8 +495,8 @@ Art. 24
 1 Les contestations de droit civil auxquelles donnent lieu le présent contrat-type ou les contrats
 
 individuels de même nature sont réglées conformément à la loi du 29 novembre 1967 d'application de
-la législation fédérale sur le travail [B] .
-[B] Actuellement loi du 05.07.2005 sur l'emploi (BLV 822.11)
+la législation fédérale sur le travail[B] .
+[B] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
 Section XII
 
@@ -510,7 +519,7 @@ contrat-type de travail.
 Art. 26
 1 Le Code des obligations [A] s'applique aux rapports de travail que le présent contrat-type ne règle pas.
 
-[A] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[A] Code des obligations du 30 mars 1911, RS 220
 
 Art. 27
 1 L'arrêté du 13 février 1985 sur ce même objet est abrogé.
