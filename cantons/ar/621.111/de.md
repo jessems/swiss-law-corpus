@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/1296/show_as_json"
+version: "2021-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/1339/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (Steuerverordnung)
 
-vom 08.08.2000 (Stand 01.01.2020)
+vom 08.08.2000 (Stand 01.01.2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -126,7 +126,9 @@ verordnet:
 
 ###### Art. 22a \* Sofortabschreibungen (Art. 31 Abs.1 lit. a StG)
 
-<sup>1</sup> Über die eingetretene Wertverminderung hinausgehende Abschreibungen werden unter der Voraussetzung zugelassen, dass die Steuervorteile, die der steuerpflichtigen Person aus der zeitlichen Vorverschiebung der Abschreibungen erwachsen, durch einen gleichwertigen Zuschlag zum steuerbaren Einkommen ausgeglichen werden.
+<sup>1</sup> Auf beweglichen Gegenständen des betriebsnotwendigen Anlagevermögens kann im Anschaffungs- bzw. Erstellungsjahr die Differenz zwischen dem Anlagewert und dem Endwert sofort abgeschrieben werden. \*
+
+<sup>2</sup> Auf Gebäuden des betriebsnotwendigen Anlagevermögens mit ausgesprochener Sondernutzung wie Fabrikgebäuden, Lagerhäusern, Werkstattgebäuden, Betriebsgaragen und Treibhäusern kann im Anschaffungs- bzw. Erstellungsjahr eine Sofortabschreibung von 30 Prozent vorgenommen werden. \*
 
 ###### Art. 23 \* Ersatzbeschaffung (Art. 32 StG)
 
@@ -295,7 +297,9 @@ verordnet:
 
 ###### Art. 41c \* Sofortabschreibungen (Art. 73 Abs. 1 lit. a StG)
 
-<sup>1</sup> Über die eingetretene Wertverminderung hinausgehende Abschreibungen werden unter der Voraussetzung zugelassen, dass die Steuervorteile, die der steuerpflichtigen Person aus der zeitlichen Vorverschiebung der Abschreibungen erwachsen, durch einen gleichwertigen Zuschlag zum steuerbaren Reingewinn ausgeglichen werden.
+<sup>1</sup> Auf beweglichen Gegenständen des betriebsnotwendigen Anlagevermögens kann im Anschaffungs- bzw. Erstellungsjahr die Differenz zwischen dem Anlagewert und dem Endwert sofort abgeschrieben werden. \*
+
+<sup>2</sup> Auf Gebäuden des betriebsnotwendigen Anlagevermögens mit ausgesprochener Sondernutzung wie Fabrikgebäuden, Lagerhäusern, Werkstattgebäuden, Betriebsgaragen und Treibhäusern kann im Anschaffungs- bzw. Erstellungsjahr eine Sofortabschreibung von 30 Prozent vorgenommen werden. \*
 
 ###### Art. 42 Ersatzbeschaffung (Art. 74 StG)
 
@@ -320,72 +324,97 @@ verordnet:
 
 ###### Art. 44 \* Tarifarten (Art. 99 Abs. 1, 101, 107 StG) \*
 
-<sup>1</sup> Für den Steuerabzug an der Quelle werden die folgenden Tarifcodes den nachstehend aufgeführten Arbeitnehmerinnen und Arbeitnehmern zugewiesen: \*
+<sup>1</sup> Folgende Tarifcodes werden bei den nachstehend aufgeführten Personen für den Quellensteuerabzug angewendet: \*
 
-- a) \* Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
-- b) \* Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist;
-- c) \* Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen beide Ehegatten erwerbstätig sind;
-- d) \* Tarifcode D: 1. Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte; 2. Personen, für die vom Versicherer bezahlten Ersatzeinkünfte, die neben dem ordentlichen Erwerbseinkommen oder nicht nach Massgabe des versicherten Verdienstes ausgerichtet werden;
-- e) \* Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren nach Art. 39b StG besteuert werden;
-- f) \* Tarifcode F: Grenzgängerinnen und Grenzgängern nach der Vereinbarung vom 3. Oktober 1974 zwischen der Schweiz und Italien über die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen Grenzgemeinde leben und deren Ehemann oder Ehefrau ausserhalb der Schweiz erwerbstätig ist;
-- g) \* Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
-- h) \* Tarifcode L: Grenzgängerinnen und Grenzgängern nach dem Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
-- i) \* Tarifcode M: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen;
-- j) \* Tarifcode N: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen;
-- k) \* Tarifcode O: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode D erfüllen;
-- l) \* Tarifcode P: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen.
+- a) \* Tarifcode A: bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+- b) \* Tarifcode B: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist;
+- c) \* Tarifcode C: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen beide Ehegatten erwerbstätig sind;
+- d) \* Tarifcode D: bei Personen, die Leistungen nach Art.18 Abs. 3 AHVG[^5] erhalten; der Steuersatz beträgt 9 Prozent;
+- e) \* Tarifcode E: bei Personen, die im vereinfachten Abrechnungsverfahren nach Art. 39b StG besteuert werden;
+- f) \* Tarifcode F: bei Grenzgängerinnen und Grenzgängern nach der Vereinbarung vom 3. Oktober 1974 zwischen der Schweiz und Italien über die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen Grenzgemeinde leben und deren Ehemann oder Ehefrau ausserhalb der Schweiz erwerbstätig ist;
+- g) \* Tarifcode G: bei allen an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte nach Art. 98 Abs. 2 lit. b StG, die nicht über die Arbeitgeber an die quellensteuerpflichtigen Personen ausbezahlt werden;
+- h) \* Tarifcode H: bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+- i) \* Tarifcode L: bei Grenzgängerinnen und Grenzgängern nach dem Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
+- j) \* Tarifcode M: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen;
+- k) \* Tarifcode N: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen;
+- l) \* Tarifcode P: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen;
+- m) \* Tarifcode Q: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode G erfüllen.
 
-<sup>2</sup> In den Fällen nach Abs. 1 lit. d beträgt der Steuersatz 9 Prozent. \*
-
-<sup>3</sup> Als Nebenerwerb gemäss Abs. 1 lit. d gelten sämtliche Erwerbstätigkeiten, welche eine quellensteuerpflichtige Person neben einer Haupterwerbstätigkeit ausübt. Als Haupterwerb gilt die Tätigkeit, bei welcher das grösste Bruttoeinkommen erzielt wird. \*
+<sup>2–3</sup> … \*
 
 ###### Art. 45 Feuerwehrersatzabgabe (Art. 99 Abs. 2 StG)
 
-<sup>1</sup> Die Tarife gemäss Art. 44 Abs. 1 lit. a–c und g enthalten die Feuerwehrersatzabgabe. \*
+<sup>1</sup> Die Tarife gemäss Art. 44 Abs. 1 lit. a–c, g und h enthalten die Feuerwehrersatzabgabe. \*
 
-###### Art. 46 Nachträgliche Gewährung von Abzügen \*
-
-<sup>1</sup> Ausländische Arbeitnehmerinnen und Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton können bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres bei der Kantonalen Steuerverwaltung schriftlich ein Begehren um nachträgliche Gewährung von Abzügen, die nicht in den Tarifen berücksichtigt sind, einreichen. In diesen Fällen erfolgt eine nachträgliche ordentliche Veranlagung nach Art. 104 StG. \*
-
-<sup>2</sup> Auf Gesuch von steuerpflichtigen Personen nach Art. 44 Abs. 1 mit dem Tarifcode A, B, C oder H, die Unterhaltsbeiträge leisten, kann die Kantonale Steuerverwaltung zur Milderung von Härtefällen bei der Anwendung der Tarife Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen. \*
-
-<sup>3</sup> Wurden Unterhaltsbeiträge bei der Anwendung der Tarife nach Absatz 2 berücksichtigt, so wird im Folgejahr die effektive Steuerschuld von steuerpflichtigen Personen mit dem Tarifcode A, B, C oder H von Amtes wegen nachberechnet. \*
+###### Art. 46 \* … \*
 
 ### (1.3.1a.) B. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton \*
 
-###### Art. 47 Nachträgliche ergänzende Veranlagung (Art. 103 Abs. 1 StG)
+###### Art. 47 \* …
 
-<sup>1</sup> Allgemeine Abzüge und Sozialabzüge werden nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt sind. \*
+###### Art. 48 Obligatorische nachträgliche ordentliche Veranlagung (Art. 103 StG) \*
 
-<sup>2</sup> Quellensteuerpflichtige Personen, welche zusätzliche Einkünfte oder Vermögen deklarieren und gleichzeitig die nachträgliche Gewährung von Abzügen geltend machen, die nicht in den Tarifen berücksichtigt sind, werden nach Art. 104 StG veranlagt. \*
+<sup>1</sup> Eine Person wird nach Art. 103 Abs. 1 lit. a StG nachträglich ordentlich veranlagt, wenn ihre Bruttoeinkünfte aus unselbständiger Erwerbstätigkeit in einem Steuerjahr mindestens Fr. 120'000.– betragen. \*
 
-<sup>3</sup> Das Begehren um nachträgliche Gewährung von Abzügen kann bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres schriftlich bei der Kantonalen Steuerverwaltung eingereicht werden. \*
+<sup>2</sup> Als Bruttoeinkünfte aus unselbständiger Erwerbstätigkeit gelten die Einkünfte nach Art. 98 Abs. 2 lit. a und b StG. \*
 
-###### Art. 48 Nachträgliche ordentliche Veranlagung (Art. 104 Abs. 1 StG)
+<sup>3</sup> Zweiverdienerehepaare werden nachträglich ordentlich veranlagt, wenn die Bruttoeinkünfte von Ehemann oder Ehefrau in einem Steuerjahr mindestens Fr. 120'000.– betragen. \*
 
-<sup>1</sup> Eine nachträgliche ordentliche Veranlagung erfolgt, wenn die Bruttoeinkünfte in einem Kalenderjahr Fr. 120 000.– übersteigen.
+<sup>4</sup> Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpflicht beibehalten, und zwar unabhängig davon, ob die Bruttoeinkünfte vorübergehend oder dauernd unter den Mindestbetrag von Fr. 120'000.– fallen, Eheleute sich scheiden lassen oder sich tatsächlich oder rechtlich trennen. \*
 
-<sup>2</sup> In Fällen, in denen eine nachträgliche ordentliche Veranlagung durchzuführen ist, kann auf die Erhebung der Quellensteuer verzichtet werden, sofern der Arbeitgeber hinreichende Sicherheit leistet.
+<sup>5</sup> Bei unterjähriger Steuerpflicht richtet sich die Berechnung des Mindestbetrags nach Art. 53 Abs. 3 und Abs. 4 StG. \*
+
+###### Art. 48a \* Härtefälle
+
+<sup>1</sup> Auf Gesuch von quellensteuerpflichtigen Personen, die Unterhaltsbeiträge nach Art. 35 Abs. 1 lit. c StG leisten und bei denen der Tarifcode A, B, C oder H angewendet wird, können zur Milderung von Härtefällen bei der Berechnung der Quellensteuer Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigt werden.
+
+<sup>2</sup> Wurden Unterhaltsbeiträge bei der Anwendung eines dieser Tarifcodes berücksichtigt, so wird die nachträgliche ordentliche Veranlagung nur auf Antrag der quellensteuerpflichtigen Person (Art. 104 StG) durchgeführt. Wird die nachträgliche ordentliche Veranlagung beantragt, wird diese bis zum Ende der Quellensteuerpflicht durchgeführt.
+
+###### Art. 48b \* Wechsel von der Quellenbesteuerung zur ordentlichen Besteuerung (Art. 105 StG)
+
+<sup>1</sup> Eine bisher an der Quelle besteuerte Person wird für die ganze Steuerperiode im ordentlichen Verfahren veranlagt, wenn sie:
+
+- a) die Niederlassungsbewilligung erhält;
+- b) eine Person mit Schweizer Bürgerrecht oder mit Niederlassungsbewilligung heiratet.
+
+<sup>2</sup> Die Quellensteuer ist ab dem Folgemonat nach der Erteilung der Niederlassungsbewilligung oder der Heirat nicht mehr geschuldet. Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+
+###### Art. 48c \* Wechsel von der ordentlichen Besteuerung zur Quellenbesteuerung (Art. 105 StG)
+
+<sup>1</sup> Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der ordentlichen Besteuerung und dann der Quellensteuer, so wird die steuerpflichtige Person für das gesamte Jahr und bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
+
+<sup>2</sup> Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehemann oder einer Ehefrau mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen für eine ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des Folgemonats wieder die Besteuerung an der Quelle aus.
+
+<sup>3</sup> Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung sowie an der Quelle abgezogene Steuern sind anzurechnen.
+
+###### Art. 48d \* Bezugsminima (Art. 112 StG)
+
+<sup>1</sup> Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger betragen als:
+
+- a) Fr. 300.– der von einem Schuldner der steuerbaren Leistung pro Veranstaltung ausgerichteten Leistungen bei Künstlern, Sportlern und Referenten (Art. 108 StG);
+- b) Fr. 300.– der von einem Schuldner der steuerbaren Leistung gesamthaft in einem Steuerjahr ausgerichteten Leistungen bei Organen juristischer Personen (Art. 109 StG);
+- c) Fr. 300.– im Steuerjahr bei Hypothekargläubigern (Art. 110 StG);
+- d) Fr. 1'000.– im Steuerjahr bei Empfängern von Renten (Art. 111 StG).
 
 ### (1.3.2.) C. Gemeinsame Bestimmungen \*
 
 ###### Art. 49 Abrechnungsperiode (Art. 115, 178 StG)
 
-<sup>1</sup> Die Abrechnungsperiode beträgt:
+<sup>1</sup> Als Abrechnungsperiode gilt der Kalendermonat. \*
 
-- a) drei Kalendermonate für Arbeitgeber mit weniger als zehn quellensteuerpflichtigen Arbeitnehmerinnen oder Arbeitnehmern;
-- b) sechs Kalendermonate für Hypothekarschuldner;
-- c) ein Kalenderjahr für juristische Personen bezüglich der Leistungen, die deren Organen ausgerichtet werden.
+<sup>2</sup> Die Steuerbehörde kann längere Abrechnungsperioden (vierteljährlich, halbjährlich, jährlich) bewilligen, sofern die Quellensteuer nicht über das elektronische Lohnmeldeverfahren abgerechnet wird. \*
 
-<sup>2</sup> In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
-
-<sup>3</sup> Die Steuerbehörde kann in begründeten Fällen nach Abs. 1 lit. a eine Abrechnungsperiode von einem Kalendermonat anordnen. \*
+<sup>3</sup> … \*
 
 ###### Art. 50 Bezugsprovision (Art. 116 StG)
 
 <sup>1</sup> Der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von 1 Prozent des abgelieferten Steuerbetrages. \*
 
 <sup>2</sup> Für Kapitalleistungen, Leistungen an Organe juristischer Personen und geldwerten Vorteilen aus Mitarbeiterbeteiligungen beträgt die Bezugsprovision 1 Prozent des abgelieferten Steuerbetrages, jedoch höchstens Fr. 50.– pro steuerbare Leistung. \*
+
+###### Art. 50a \* Interkantonales Verhältnis (Art. 118 Abs. 2 StG)
+
+<sup>1</sup> Beträge von weniger als Fr. 10.– werden weder rückerstattet noch nachbezogen.
 
 ## (1.4.) 4. Grundstückgewinnsteuer
 
@@ -465,13 +494,13 @@ verordnet:
 
 <sup>2</sup> Die Kantonale Steuerverwaltung erhebt Mahngebühren. Die erstmalige Mahnung ist kostenlos. Jede weitere Mahnung ist kostenpflichtig.
 
-<sup>3</sup> Die Höhe der Gebühren richtet sich nach der Kanzleigebührenverordnung[^5].
+<sup>3</sup> Die Höhe der Gebühren richtet sich nach der Kanzleigebührenverordnung[^6].
 
 ###### Art. 60 \* …
 
 ###### Art. 60a \* Kosten im Nachsteuerverfahren (Art. 195 Abs. 1 StG)
 
-<sup>1</sup> Die Kosten im Nachsteuerverfahren richten sich nach dem Gesetz über die Gebühren in Verwaltungssachen[^6].
+<sup>1</sup> Die Kosten im Nachsteuerverfahren richten sich nach dem Gesetz über die Gebühren in Verwaltungssachen[^7].
 
 ## (1.7.) 7. Steuerbezug, Steuersicherung und Steuererlass
 
@@ -527,7 +556,7 @@ verordnet:
 
 ###### Art. 67a \* Grundlagen (Art. 222 ff. StG) \*
 
-<sup>1</sup> Die Bestimmungen des Bundesgesetzes über die direkte Bundessteuer[^7] und der Verordnung des EFD über die Behandlung von Erlassgesuchen für die direkte Bundessteuer[^8] werden sinngemäss angewendet. \*
+<sup>1</sup> Die Bestimmungen des Bundesgesetzes über die direkte Bundessteuer[^8] und der Verordnung des EFD über die Behandlung von Erlassgesuchen für die direkte Bundessteuer[^9] werden sinngemäss angewendet. \*
 
 ###### Art. 68 \* …
 
@@ -750,6 +779,46 @@ Lf. Nr. / Abl. 1125
 | 11.02.2020 | 01.01.2020 | Art. 41b | eingefügt | 1392 / 2020, S. 180 |
 | 11.02.2020 | 01.01.2020 | Art. 41c | eingefügt | 1392 / 2020, S. 180 |
 | 11.02.2020 | 01.01.2020 | Art. 55 Abs. 1 | geändert | 1392 / 2020, S. 180 |
+| 01.12.2020 | 01.01.2021 | Art. 22a Abs. 1 | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 22a Abs. 2 | eingefügt | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 41c Abs. 1 | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 41c Abs. 2 | eingefügt | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1 | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, a) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, b) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, c) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, d) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, e) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, f) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, g) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, h) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, i) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, j) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, k) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, l) | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 1, m) | eingefügt | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 2 | aufgehoben | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 44 Abs. 3 | aufgehoben | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 45 Abs. 1 | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 46 | aufgehoben | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 47 | aufgehoben | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 48 | Titel geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 48 Abs. 1 | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 48 Abs. 2 | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 48 Abs. 3 | eingefügt | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 48 Abs. 4 | eingefügt | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 48 Abs. 5 | eingefügt | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 48a | eingefügt | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 48b | eingefügt | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 48c | eingefügt | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 48d | eingefügt | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 49 Abs. 1 | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 49 Abs. 1, a) | aufgehoben | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 49 Abs. 1, b) | aufgehoben | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 49 Abs. 1, c) | aufgehoben | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 49 Abs. 2 | geändert | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 49 Abs. 3 | aufgehoben | 1412 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 50a | eingefügt | 1412 / 04.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -787,6 +856,8 @@ Lf. Nr. / Abl. 1125
 | Art. 21 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
 | Art. 22 | 15.12.2015 | 01.01.2016 | aufgehoben | 1298 / 2015, S. 1475 |
 | Art. 22a | 11.02.2020 | 01.01.2020 | eingefügt | 1392 / 2020, S. 180 |
+| Art. 22a Abs. 1 | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
+| Art. 22a Abs. 2 | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
 | Art. 23 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
 | Art. 25 Abs. 3 | 03.02.2009 | 01.01.2009 | aufgehoben | 1101 / 2009, S. 157 |
 | Art. 25 Abs. 4 | 03.02.2009 | 01.01.2009 | eingefügt | 1101 / 2009, S. 157 |
@@ -820,6 +891,8 @@ Lf. Nr. / Abl. 1125
 | Art. 41a | 11.02.2020 | 01.01.2020 | eingefügt | 1392 / 2020, S. 180 |
 | Art. 41b | 11.02.2020 | 01.01.2020 | eingefügt | 1392 / 2020, S. 180 |
 | Art. 41c | 11.02.2020 | 01.01.2020 | eingefügt | 1392 / 2020, S. 180 |
+| Art. 41c Abs. 1 | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
+| Art. 41c Abs. 2 | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
 | Art. 43 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 1331 / 2016, S. 1719 |
 | Art. 43 Abs. 1, a) | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
 | Art. 43 Abs. 1, b) | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
@@ -829,34 +902,70 @@ Lf. Nr. / Abl. 1125
 | Art. 44 | 19.12.2000 | 01.01.2001 | totalrevidiert | 744 / 2000, S. 952 |
 | Art. 44 | 17.12.2013 | 01.01.2014 | Titel geändert | 1264 / 2013, S. 1436 |
 | Art. 44 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1 | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, a) | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, a) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, b) | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, b) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, c) | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, c) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, d) | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, d) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, e) | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, e) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, f) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, f) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, g) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, g) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, h) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, h) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, i) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, i) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, j) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, j) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, k) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, k) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 44 Abs. 1, l) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, l) | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
+| Art. 44 Abs. 1, m) | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
 | Art. 44 Abs. 2 | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 2 | 01.12.2020 | 01.01.2021 | aufgehoben | 1412 / 04.12.2020 |
 | Art. 44 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 3 | 01.12.2020 | 01.01.2021 | aufgehoben | 1412 / 04.12.2020 |
 | Art. 45 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 45 Abs. 1 | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 46 | 17.12.2013 | 01.01.2014 | Titel geändert | 1264 / 2013, S. 1436 |
+| Art. 46 | 01.12.2020 | 01.01.2021 | aufgehoben | 1412 / 04.12.2020 |
 | Art. 46 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 1331 / 2016, S. 1719 |
 | Art. 46 Abs. 2 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
 | Art. 46 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
 | Titel 1.3.1a. | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 47 | 01.12.2020 | 01.01.2021 | aufgehoben | 1412 / 04.12.2020 |
 | Art. 47 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 1331 / 2016, S. 1719 |
 | Art. 47 Abs. 2 | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
 | Art. 47 Abs. 3 | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
+| Art. 48 | 01.12.2020 | 01.01.2021 | Titel geändert | 1412 / 04.12.2020 |
+| Art. 48 Abs. 1 | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
+| Art. 48 Abs. 2 | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
+| Art. 48 Abs. 3 | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
+| Art. 48 Abs. 4 | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
+| Art. 48 Abs. 5 | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
+| Art. 48a | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
+| Art. 48b | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
+| Art. 48c | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
+| Art. 48d | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
 | Titel 1.3.2. | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 49 Abs. 1 | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
+| Art. 49 Abs. 1, a) | 01.12.2020 | 01.01.2021 | aufgehoben | 1412 / 04.12.2020 |
+| Art. 49 Abs. 1, b) | 01.12.2020 | 01.01.2021 | aufgehoben | 1412 / 04.12.2020 |
+| Art. 49 Abs. 1, c) | 01.12.2020 | 01.01.2021 | aufgehoben | 1412 / 04.12.2020 |
+| Art. 49 Abs. 2 | 01.12.2020 | 01.01.2021 | geändert | 1412 / 04.12.2020 |
 | Art. 49 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 49 Abs. 3 | 01.12.2020 | 01.01.2021 | aufgehoben | 1412 / 04.12.2020 |
 | Art. 50 Abs. 1 | 11.11.2014 | 01.01.2015 | geändert | 1276 / 2014, S. 1228 |
 | Art. 50 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | 1298 / 2015, S. 1475 |
 | Art. 50 Abs. 2 | 15.12.2015 | 01.01.2016 | eingefügt | 1298 / 2015, S. 1475 |
+| Art. 50a | 01.12.2020 | 01.01.2021 | eingefügt | 1412 / 04.12.2020 |
 | Art. 52 Abs. 1 | 21.12.2004 | 01.01.2005 | geändert | 895 / 2004, S. 1144 |
 | Art. 52 Abs. 2 | 08.12.2009 | 01.01.2010 | geändert | 1124 / 2009, S. 1638 |
 | Art. 52 Abs. 3 | 21.12.2004 | 01.01.2005 | aufgehoben | 895 / 2004, S. 1144 |
@@ -885,7 +994,8 @@ Lf. Nr. / Abl. 1125
 [^2]: Vgl. Fussnote zu Art. 1 lit. a StG
 [^3]: Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG, SR 831.10)
 [^4]: AHVV (SR 831.101)
-[^5]: KGV (bGS 233.21)
-[^6]: bGS 233.2
-[^7]: DBG (SR 642.11)
-[^8]: Steuererlassverordnung (SR 642.121)
+[^5]: SR 831.10
+[^6]: KGV (bGS 233.21)
+[^7]: bGS 233.2
+[^8]: DBG (SR 642.11)
+[^9]: Steuererlassverordnung (SR 642.121)
