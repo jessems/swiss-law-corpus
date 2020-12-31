@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901.41"
 title: "Verordnung über die Alkohol- und Drogentherapien"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/901.41/versions/2426/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/901.41/versions/2936/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3382"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Alkohol- und Drogentherapien
 
 (ADV)
 
-Vom 25.09.2001 (Stand 01.01.2013)
+Vom 25.09.2001 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt den Vollzug:
 
-- a. des Gesundheitsgesetzes vom 10. Dezember 1973[^2] (GesG) im Bereich der ambulanten und stationären Therapien für alkoholkranke Personen;
+- a. \* des Gesundheitsgesetzes vom 21. Februar 2008 [^2] (GesG) im Bereich der ambulanten und stationären Therapien für alkoholkranke Personen;
 - b. des Gesundheitsgesetzes im Bereich der stationären Therapien für drogenkranke Personen;
 - c. des Sozialhilfegesetzes vom 21. Juni 2001[^3] (SHG) im Bereich der diesbezüglichen Unterstützungen.
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### § 5 Alkoholtherapien
 
-<sup>1</sup> Die Fachstellen führen die ambulanten Alkoholtherapien nach anerkannten Methoden durch und richten sie auf Abstinenz und Rehabilitation aus.
+<sup>1</sup> Die Fachstellen führen die ambulanten Alkoholtherapien nach anerkannten Methoden durch und richten sie auf Rehabilitation und soweit als möglich auf Abstinenz aus. \*
 
 <sup>2</sup> Bei ambulanten und stationären Alkoholtherapien beraten, begleiten und stützen die Fachstellen die alkoholkranke Person sowie deren Bezugspersonen.
 
@@ -77,15 +77,21 @@ beschliesst:
 
 ###### § 7 Aufwendungen für Drogentherapien; sozialhilferechtliche Unterstützungen (§§ 6 und 35 SHG)
 
-<sup>1</sup> Die Aufwendungen für stationäre, freiwillige oder kindesschutzrechtlich angeordneten Drogentherapien sind von den Betroffenen oder ihren Unterhaltspflichtigen zu tragen. \*
+<sup>1</sup> Die Aufwendungen für stationäre, freiwillige oder kindesschutzrechtlich angeordnete Drogentherapien sind unter Vorbehalt von § 7a von den Betroffenen oder ihren Unterhaltspflichtigen zu tragen. \*
 
 <sup>2</sup> Sind die Betroffenen oder ihre Unterhaltspflichtigen bedürftig, erhalten sie nach Massgabe der Sozialhilfegesetzgebung Unterstützungen an ihre Aufwendungen.
 
-<sup>3</sup> Der Kanton trägt die Kosten dieser Unterstützungen. Die Gemeinde des Unterstützungswohnsitzes vergütet dem Kanton 1/4 der Kosten.
+<sup>3</sup> Der Kanton trägt die Kosten dieser Unterstützungen. Die Gemeinde des Unterstützungswohnsitzes vergütet dem Kanton einen Viertel der Kosten. \*
+
+###### § 7a \* Beiträge an Drogentherapien von Minderjährigen
+
+<sup>1</sup> Der Kanton richtet Beiträge an stationäre, freiwillige oder kindesschutzrechtlich angeordnete Drogentherapien von Minderjährigen aus und trägt die entsprechenden Kosten.
+
+<sup>2</sup> Die Kostenbeteiligung der Unterhaltspflichtigen und der Minderjährigen richtet sich nach §§ 28 - 30, 32 - 35 und 37 der Verordnung über die Kinder- und Jugendhilfe.
 
 ###### § 8 Anerkannte Fachstelle zur Ausrichtung von Unterstützungen (§ 20 SHG)
 
-<sup>1</sup> Für die Ausrichtung von sozialhilferechtlichen Unterstützungen an drogenkranke Personen wird die Drogenberatung Baselland der Kantonalen Psychiatrischen Dienste (kurz: Drogenberatung Baselland) anerkannt.
+<sup>1</sup> Als Fachstellen zur Ausrichtung von sozialhilferechtlichen Unterstützungen an drogenkranke Personen werden die Ambulatorien Schwerpunkt Abhängigkeitserkrankungen (SAE) der Psychiatrie Baselland anerkannt. \*
 
 ## 3.2 Freiwillige Drogentherapien
 
@@ -93,7 +99,7 @@ beschliesst:
 
 <sup>1</sup> Unterstützt werden Aufenthalte in stationären Drogentherapien:
 
-- a. deren Ziel die Entgiftung und Rehabilitation sowie die Abstinenz ist,
+- a. \* deren Ziel die Entgiftung und Rehabilitation sowie grundsätzlich die Abstinenz ist,
 - b. die im Therapierahmen die persönliche Entwicklung, die soziale Kompetenz sowie die Beziehungsfähigkeit fördern oder wiederherstellen,
 - c. deren Wirksamkeit wissenschaftlich anerkannt ist und
 - d. deren Kosten angemessen sind.
@@ -118,27 +124,31 @@ beschliesst:
 - d. die Regelung der Nachsorge und
 - e. die Stellungnahme des kommunalen Sozialhilfeorgans.
 
-<sup>2</sup> Der Kantonsarzt oder die Kantonsärztin entscheidet über das Gesuch.
+<sup>1<sup>bis</sup></sup> Bei Gesuchen von Minderjährigen reicht das kommunale Sozialhilfeorgan zusammen mit seiner Stellungnahme die Berechnung der Kostenbeteiligung der Unterhaltspflichtigen mit den relevanten Nachweisen von Einkommen und Vermögen ein. \*
+
+<sup>2</sup> Das Amt für Gesundheit entscheidet über das Gesuch. \*
 
 ###### § 12 Vollzug der Unterstützungen
 
-<sup>1</sup> Der oder die kantonale Drogenbeauftragte überprüft die mit der Unterstützung für die Drogentherapie zusammenhängenden Kosten und veranlasst beim Kantonalen Sozialamt deren Bezahlung. \*
+<sup>1</sup> Das Amt für Gesundheit überprüft die mit der Unterstützung für die Drogentherapie zusammenhängenden Kosten und veranlasst beim Kantonalen Sozialamt deren Bezahlung. \*
 
 <sup>2</sup> Das Kantonale Sozialamt richtet die Bezahlung aus und rechnet mit den betreffenden Gemeinden des Unterstützungswohnsitzes sowie gegebenenfalls mit weiteren Kostenpflichtigen nach Massgabe der Sozialhilfegesetzgebung ab. \*
 
+<sup>3</sup> Das Amt für Gesundheit richtet die Beiträge an Drogentherapien von Minderjährigen aus und legt die Kostenbeteiligung der Unterhaltspflichtigen und der Minderjährigen fest. Es kann den Einzug der Kostenbeteiligung an die Therapie-Institution übertragen. \*
+
 ###### § 13 Indikationsstellung
 
-<sup>1</sup> Die Drogenberatung Baselland ist ermächtigte Fachstelle zur Indikationsstellung.
+<sup>1</sup> Die Ambulatorien Schwerpunkt Abhängigkeitserkrankungen (SAE) der Psychiatrie Baselland sind ermächtigte Fachstellen zur Indikationsstellung. \*
 
-<sup>2</sup> Der Kantonsarzt oder die Kantonsärztin kann weitere Personen als ermächtigte Fachpersonen zur Indikationsstellung bezeichnen.
+<sup>2</sup> Das Amt für Gesundheit kann weitere Institutionen zur Indikationsstellung ermächtigen. \*
 
 ###### § 14 Drogentherapie-Kommission
 
 <sup>1</sup> Der Regierungsrat setzt eine Kommission für Drogentherapien ein und bestimmt deren Präsidenten oder Präsidentin aus dem Kreise derjenigen Mitglieder, die nicht der Verwaltung angehören.
 
-<sup>2</sup> Der Kommission gehören der oder die kantonale Drogenbeauftragte, Vertreter und Vertreterinnen der kommunalen Sozialhilfeorgane und Sozialdienste, der kantonalen Ärzteschaft sowie weiterer befasster Institutionen an.
+<sup>2</sup> Der Kommission gehören der oder die kantonale Suchtbeauftragte, Vertreter und Vertreterinnen der kommunalen Sozialhilfeorgane und Sozialdienste, der kantonalen Ärzteschaft sowie weiterer befasster Institutionen an. \*
 
-<sup>3</sup> Die Kommission beurteilt zuhanden des Kantonsarztes oder der Kantonsärztin die einzelnen Therapie-Institutionen im Kanton hinsichtlich der kantonalen Voraussetzungen zur Unterstützung von Drogentherapien.
+<sup>3</sup> Die Kommission beurteilt zuhanden des Amtes für Gesundheit die einzelnen Therapie-Institutionen im Kanton hinsichtlich der kantonalen Voraussetzungen zur Unterstützung von Drogentherapien. \*
 
 ## 3.3 Kindesschutzrechtlich angeordnete Drogentherapien \*
 
@@ -161,9 +171,11 @@ beschliesst:
 - b. \* die Anordnung der Kindesschutzbehörde,
 - c. die Stellungnahme des kommunalen Sozialhilfeorgans.
 
-<sup>2</sup> Der Kantonsarzt oder die Kantonsärztin entscheidet über das Gesuch.
+<sup>1<sup>bis</sup></sup> Das kommunale Sozialhilfeorgan reicht zusammen mit seiner Stellungnahme die Berechnung der Kostenbeteiligung der Unterhaltspflichtigen mit den relevanten Nachweisen von Einkommen und Vermögen ein. \*
 
-<sup>3</sup> Der Vollzug der Unterstützungen für die Drogentherapie richtet sich nach § 12.
+<sup>2</sup> Das Amt für Gesundheit entscheidet über das Gesuch. \*
+
+<sup>3</sup> Der Vollzug richtet sich nach § 12 Absatz 3. \*
 
 # 4 Schlussbestimmungen
 
@@ -203,29 +215,65 @@ GS 34.0284
 | 04.12.2012 | 01.01.2013 | § 16 | totalrevidiert | wg. GS 37.1145 |
 | 04.12.2012 | 01.01.2013 | § 16a Abs. 1 | geändert | wg. GS 37.1145 |
 | 04.12.2012 | 01.01.2013 | § 16a Abs. 1, Bst. b. | geändert | wg. GS 37.1145 |
+| 09.03.2021 | 01.01.2021 | § 1 Abs. 1, Bst. a. | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 5 Abs. 1 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 7 Abs. 1 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 7 Abs. 3 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 7a | eingefügt | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 8 Abs. 1 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 9 Abs. 1, Bst. a. | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 11 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 11 Abs. 2 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 12 Abs. 1 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 12 Abs. 3 | eingefügt | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 13 Abs. 1 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 13 Abs. 2 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 14 Abs. 2 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 14 Abs. 3 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 16a Abs. 1<sup>bis</sup> | eingefügt | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 16a Abs. 2 | geändert | GS 2021.022 |
+| 09.03.2021 | 01.01.2021 | § 16a Abs. 3 | geändert | GS 2021.022 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 25.09.2001 | 01.01.2002 | Erstfassung | GS 34.0284 |
+| § 1 Abs. 1, Bst. a. | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
 | § 1 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
 | § 2 | 05.09.2006 | 01.01.2007 | Titel geändert | GS 35.982 |
 | § 2 Abs. 2 | 05.09.2006 | 01.01.2007 | aufgehoben | GS 35.982 |
 | § 2 Abs. 3 | 05.09.2006 | 01.01.2007 | aufgehoben | GS 35.982 |
 | § 3 Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 5 Abs. 1 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
 | § 7 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
+| § 7 Abs. 1 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
+| § 7 Abs. 3 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
+| § 7a | 09.03.2021 | 01.01.2021 | eingefügt | GS 2021.022 |
+| § 8 Abs. 1 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
+| § 9 Abs. 1, Bst. a. | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
+| § 11 Abs. 1<sup>bis</sup> | 09.03.2021 | 01.01.2021 | eingefügt | GS 2021.022 |
+| § 11 Abs. 2 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
 | § 12 Abs. 1 | 03.06.2003 | 01.07.2003 | geändert | GS 34.1070 |
+| § 12 Abs. 1 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
 | § 12 Abs. 2 | 20.08.2002 | 01.10.2002 | geändert | GS 34.590, |
+| § 12 Abs. 3 | 09.03.2021 | 01.01.2021 | eingefügt | GS 2021.022 |
+| § 13 Abs. 1 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
+| § 13 Abs. 2 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
+| § 14 Abs. 2 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
+| § 14 Abs. 3 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
 | Titel 3.3 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
 | § 15 | 04.12.2012 | 01.01.2013 | totalrevidiert | wg. GS 37.1145 |
 | § 16 | 04.12.2012 | 01.01.2013 | totalrevidiert | wg. GS 37.1145 |
 | § 16a | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1070 |
 | § 16a Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
 | § 16a Abs. 1, Bst. b. | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
+| § 16a Abs. 1<sup>bis</sup> | 09.03.2021 | 01.01.2021 | eingefügt | GS 2021.022 |
+| § 16a Abs. 2 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
+| § 16a Abs. 3 | 09.03.2021 | 01.01.2021 | geändert | GS 2021.022 |
 
 [^1]: SGS 100
-[^2]: GS 25.379, SGS 901
+[^2]: GS 36.0808, SGS 901
 [^3]: SGS 850
 [^4]: SR 210
 [^5]: GS 30.578, SGS 261.41
