@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "416.11"
 title: "LOI sur l'aide aux études et à la formation professionnelle"
 lang: "fr"
-version: "2017-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/624f2f2c-1f48-4202-8edd-80b2c1b17f66/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/924cf209-f7b8-4338-9a2e-4e008e7504cc/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23727"
 format: "portal-html"
 ---
@@ -57,7 +57,7 @@ décrète
 
 ###### Art. 6 Autorité en charge de l'application de la présente loi[^2]
 
-<sup>1</sup> Le département en charge de la formation (ci-après : le département) est l'autorité compétente pour l'application de la présente loi.
+<sup>1</sup> Le département en charge de l'action sociale (ci-après : le département) est l'autorité compétente pour l'application de la présente loi.
 
 <sup>2</sup> Le département exerce ses compétences et tâches par l'intermédiaire du service en charge de l'aide aux études et à la formation professionnelle (ci-après : le service) .
 
