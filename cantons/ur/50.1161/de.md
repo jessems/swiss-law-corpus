@@ -1,398 +1,276 @@
 ---
 jurisdiction: "UR"
 number: "50.1161"
-title: "GESETZ über Fuss- und Wanderwege"
+title: "Gesetz über Fuss- und Wanderwege"
 lang: "de"
-version: "1999-05-01"
-source: "https://www.lexfind.ch/tolv/192448/de"
+version: "2021-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/50.1161/versions/996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17740"
-format: "pdf"
+format: "lexwork"
 ---
 
 50.1161
-GESETZ
-über Fuss- und Wanderwege
-(Kantonales Fuss- und Wanderweggesetz; KFWG)
-(vom 27. September 19981; Stand am 1. Mai 1999)
+
+Gesetz<br>über Fuss- und Wanderwege
+
+(Kantonales Fuss- und Wanderweggesetz, KFWG)
+
+Vom 27.09.1998 (Stand 01.01.2021)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 4, 5, 6 und 13 des Bundesgesetzes über Fuss- und
-Wanderwege2 sowie Artikel 24 Buchstabe b und 90 Absatz 1 der Kantonsverfassung3,
+
+gestützt auf Artikel 4, 5, 6 und 13 des Bundesgesetzes über Fuss- und Wanderwege (SR 704) sowie Artikel 24 Buchstabe b und 90 Absatz 1 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 \* Zweck und Geltungsbereich
 
-Zweck und Geltungsbereich
+<sup>1</sup> Dieses Gesetz vollzieht die Bundesgesetzgebung über Fuss- und Wanderwege und regelt die Bikewege.
 
-1 Dieses Gesetz vollzieht die Bundesgesetzgebung über Fuss- und Wander-
+<sup>2</sup> Es regelt die Planung, die Anlage und die Erhaltung zusammenhängender Fuss-, Wander- und Bikewegnetze im Interesse der Bevölkerung und des Tourismus. Die Interessen der Land-, Alp- und Forstwirtschaft sind einzubeziehen.
 
-wege4.
+###### Artikel 2 Begriff des Fussweges
 
-2 Es regelt die Planung, die Anlage und die Erhaltung zusammenhängender
+<sup>1</sup> Fusswege sind Verkehrsverbindungen für Fussgängerinnen und Fussgänger, die in der Regel innerhalb des Siedlungsgebietes liegen.
 
-Fuss- und Wanderwegnetze im Interesse der Bevölkerung und des
-Tourismus.
-Artikel 2
+<sup>2</sup> Sie erschliessen und verbinden insbesondere Wohngebiete, Arbeitsplätze, Kindergärten und Schulen, Haltestellen des öffentlichen Verkehrs, öffentliche Einrichtungen, Erholungsanlagen, Einkaufsläden, verschiedene Gemeindeteile sowie Nachbargemeinden.
 
-Begriff des Fussweges
+###### Artikel 3 Begriff des Wanderweges
 
-1 Fusswege sind Verkehrsverbindungen für Fussgängerinnen und Fuss-
+<sup>1</sup> Wanderwege sind Fusswegverbindungen, die in der Regel ausserhalb des Siedlungsgebietes liegen und vorwiegend der Erholung und dem Tourismus dienen.
 
-gänger, die in der Regel innerhalb des Siedlungsgebietes liegen.
+<sup>2</sup> Wanderwege, die innerhalb des Siedlungsgebietes verlaufen, gelten für diesen Bereich als Fusswege.
 
-2 Sie erschliessen und verbinden insbesondere Wohngebiete, Arbeitsplätze,
+<sup>3</sup> Hauptwanderwege erschliessen interkantonale Verbindungen, nationale und kantonale Wanderrouten in besonders schönen Gebieten, historisch und kulturell besonders bedeutsame Stätten sowie Uferzonen mit bedeutenden touristischen Anlagen.
 
-Kindergärten und Schulen, Haltestellen des öffentlichen Verkehrs, öffentliche Einrichtungen, Erholungsanlagen, Einkaufsläden, verschiedene
-Gemeindeteile sowie Nachbargemeinden.
+<sup>4</sup> Nebenwanderwege sind andere Wanderverbindungen von regionaler oder lokaler Bedeutung.
 
-AB vom 21. August 1998
-SR 704
-RB 1.1101
-4
-SR 704.1
-1
-2
-3
+###### Artikel 3a \* Begriff des Bikewegs
 
-1
+<sup>1</sup> Bikewege sind für das Biken geeignete Verbindungen, die in der Regel ausserhalb des Siedlungsgebiets liegen und vorwiegend der Freizeitaktivität und dem Tourismus dienen.
 
-50.1161
-Artikel 3
+<sup>2</sup> Für Bikewege, die auf öffentlichen Strassen oder Radwegen verlaufen, gilt das Strassengesetz (RB 50.1111).
 
-Begriff des Wanderweges
+<sup>3</sup> Hauptbikewege erschliessen bzw. verbinden grössere Gebiete, die sich durch ihre besondere natürliche Schönheit und touristische Attraktivität auszeichnen.
 
-1 Wanderwege sind Fusswegverbindungen, die in der Regel ausserhalb des
+<sup>4</sup> Alle übrigen Bikewege sind Nebenbikewege.
 
-Siedlungsgebietes liegen und vorwiegend der Erholung und dem Tourismus
-dienen.
-2 Wanderwege, die innerhalb des Siedlungsgebietes verlaufen, gelten für
+# 2 Planung
 
-diesen Bereich als Fusswege.
+###### Artikel 4 Zuständigkeit
 
-3 Hauptwanderwege erschliessen interkantonale Verbindungen, nationale
+<sup>1</sup> Jede Einwohnergemeinde erstellt einen Plan über die bestehenden und vorgesehenen Fusswegnetze innerhalb ihres Gemeindegebietes.
 
-und kantonale Wanderrouten in besonders schönen Gebieten, historisch
-und kulturell besonders bedeutsame Stätten sowie Uferzonen mit bedeutenden touristischen Anlagen.
+<sup>2</sup> Die kantonale Fachstelle[^1] erstellt einen Plan über die bestehenden und vorgesehenen Haupt- und Nebenwanderwegnetze sowie Haupt- und Nebenbikewegnetze. Die Planung des Nebenwanderwegnetzes und des Nebenbikewegnetzes hat im Einverständnis mit den Gemeinden zu erfolgen. \*
 
-4 Nebenwanderwege sind andere Wanderverbindungen von regionaler oder
+<sup>3</sup> Die betroffenen Grundeigentümerinnen und Grundeigentümer sowie die interessierten Organisationen und Bundesstellen sind an der Planung zu beteiligen.
 
-lokaler Bedeutung.
-2. Abschnitt:
+<sup>4</sup> Der Kanton sorgt für die geeignete Publikation der Wegnetze. \*
 
-Planung
+###### Artikel 5 \* Grundsätze für die Planung
 
-Artikel 4
+<sup>1</sup> Die Linienführung und die Netzdichte der Wege sind entsprechend ihrem Zweck und ihrer Bedeutung für die Bevölkerung, den Tourismus und die Land-, Alp- und Forstwirtschaft festzulegen; Wander- und Bikewege sollen möglichst abseits der Strassen verlaufen.
 
-Zuständigkeit
+<sup>2</sup> Die freie Begehbarkeit der Wanderwege und die freie Befahrbarkeit der Bikewege ist sicherzustellen. Nötigenfalls sind rechtliche Massnahmen zu ergreifen.
 
-1 Jede Einwohnergemeinde erstellt einen Plan über die bestehenden und
+###### Artikel 6 Koordination
 
-vorgesehenen Fusswegnetze innerhalb ihres Gemeindegebietes.
+<sup>1</sup> Die Planungsbehörden arbeiten zusammen und stimmen die Wege aufeinander ab.
 
-2 Die kantonale Fachstelle5 erstellt einen Plan über die bestehenden und
+<sup>2</sup> Sie koordinieren die Fuss-, Wander- und Bikewegnetze mit raumwirksamen Tätigkeiten der Gemeinden, des Kantons, der Nachbarkantone und des Bunds. \*
 
-vorgesehenen Haupt- und Nebenwanderwegnetze. Die Planung der Nebenwanderwegnetze hat im Einverständnis mit den Gemeinden zu erfolgen.
-3 Die betroffenen Grundeigentümerinnen und Grundeigentümer sowie die
+<sup>3</sup> Können sich die Planungsbehörden über die Klassifizierung eines Wegs oder über dessen Lage und Zusammenschluss nicht einigen, entscheidet der Regierungsrat endgültig. \*
 
-interessierten Organisationen und Bundesstellen sind an der Planung zu
-beteiligen.
+###### Artikel 7 Rechtswirkung und Änderung
 
-4 Der Kanton sorgt für die Erstellung und den Druck der Urner Wanderkarte.
+<sup>1</sup> Die Fuss-, Wander- und Bikewegpläne sind dem Regierungsrat zur Genehmigung vorzulegen. \*
 
-Artikel 5
+<sup>2</sup> Genehmigte Pläne sind behördenverbindlich.
 
-Grundsätze für die Planung
+<sup>3</sup> Die Fuss-, Wander- und Bikewegpläne sind in der Regel alle zehn Jahre zu überprüfen und nötigenfalls anzupassen. \*
 
-1 Die Linienführung und die Netzdichte der Wege sind entsprechend ihrem
+# 3 Anlage, Unterhalt und Kennzeichnung
 
-Zweck und ihrer Bedeutung für die Bevölkerung und den Tourismus festzulegen; Wanderwege sollen möglichst abseits der Strassen verlaufen.
-2 Die freie Begehbarkeit der Wege ist sicherzustellen. Nötigenfalls sind
+###### Artikel 8 Zuständigkeit
 
-rechtliche Massnahmen zu ergreifen.
+<sup>1</sup> Die Fusswege, Nebenwanderwege und Nebenbikewege sind durch die Einwohnergemeinden, die Hauptwanderwege und Hauptbikewege durch den Kanton anzulegen, zu unterhalten und zu kennzeichnen, soweit diese Aufgaben nicht durch besondere Rechtsvorschriften oder Rechtsverhältnisse einem anderen Gemeinwesen oder einer bestimmten Person zugewiesen sind. \*
 
-5
+<sup>2</sup> Das zuständige Gemeinwesen kann diese Aufgaben unter seiner Aufsicht ganz oder teilweise Dritten übertragen.
 
-Amt für Raumplanung; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
+###### Artikel 9 \* Verfahren
 
-2
+<sup>1</sup> Das Verfahren für die Anlage und den Ausbau der Fusswege, Nebenwanderwege und Nebenbikewege richtet sich nach dem Baubewilligungsverfahren gemäss Planungs- und Baugesetz (RB 40.1111), dasjenige für Hauptwanderwege und Hauptbikewege nach dem Plangenehmigungsverfahren gemäss Strassengesetz (RB 50.1111).
 
-50.1161
-Artikel 6
+###### Artikel 10 \* Grundsätze für die Anlage und den Unterhalt
 
-Koordination
+<sup>1</sup> Fuss-, Wander- und Bikewege sollen möglichst frei und gefahrlos begangen und befahren werden können.
 
-1 Die Planungsbehörden arbeiten zusammen und stimmen die Wege aufein-
+<sup>2</sup> Grundsätzlich stehen Wanderwege für das Biken und Bikewege für das Wandern zur Verfügung. Bei übergeordneten Schutz- oder Nutzungsinteressen kann die Mitbenützung von Wanderwegen für das Biken beziehungsweise die Mitbenützung von Bikewegen für das Wandern eingeschränkt oder verboten werden.
 
-ander ab.
+<sup>3</sup> Die verschiedenen Nutzerinnen und Nutzer nehmen aufeinander Rücksicht. Sofern notwendig, sind Wander- und Bikewege getrennt zu führen.
 
-2 Sie koordinieren die Fuss- und Wanderwegnetze mit raumwirksamen
+<sup>4</sup> Wander- und Bikewege sollen keine grösseren Wegstrecken mit bitumen-, teer- oder zementgebundenen Deckbelägen aufweisen.
 
-Tätigkeiten der Gemeinden, des Kantons, der Nachbarkantone und des
-Bundes.
-3 Können sich die Planungsbehörden über die Einreihung eines Weges als
+###### Artikel 11 \* Grundsätze für die Kennzeichnung
 
-Fuss- beziehungsweise Haupt- oder Nebenwanderweg oder über Lage und
-Zusammenschluss eines Weges nicht einigen, entscheidet der Regierungsrat endgültig.
-Artikel 7
+<sup>1</sup> Wander- bzw. Bikewege sind entsprechend den Richtlinien des Bunds und den Weisungen der kantonalen Fachstelle[^2] zu markieren.
 
-Rechtswirkung und Änderung
+###### Artikel 12 Ersatz
 
-1 Die Fuss- und Wanderwegpläne sind dem Regierungsrat zur Genehmi-
+<sup>1</sup> Müssen Fuss-, Wander- oder Bikewege, die in genehmigten Plänen enthalten sind, ganz oder teilweise aufgehoben werden, hat die verursachende Person, unter Berücksichtigung der örtlichen Verhältnisse, für angemessenen Realersatz zu sorgen. \*
 
-gung vorzulegen.
+<sup>2</sup> Ist ein Realersatz nicht möglich, hat die verursachende Person dem für die Anlage zuständigen Gemeinwesen eine angemessene Ersatzabgabe zu leisten.
 
-2 Genehmigte Pläne sind behördenverbindlich.
-3 Die Fuss- und Wanderwegpläne sind in der Regel alle zehn Jahre zu über-
+<sup>3</sup> Die Ersatzabgabe muss für die Anlage und den Unterhalt von Fuss-, Wander- und Bikewegen verwendet werden. \*
 
-prüfen und nötigenfalls anzupassen.
-3. Abschnitt:
+# 4 Rechtsverhältnis der Wege
 
-Anlage, Unterhalt und Kennzeichnung
+###### Artikel 13 \* Weghoheit
 
-Artikel 8
+<sup>1</sup> Der Kanton übt die Weghoheit über die Hauptwanderwege und die Hauptbikewege aus.
 
-Zuständigkeit
+<sup>2</sup> Der Einwohnergemeinde steht die Weghoheit über die Fuss-, Nebenwander- und Nebenbikewege, die auf ihrem Gebiet liegen, zu.
 
-1 Die Fusswege und Nebenwanderwege sind durch die Einwohnerge-
+<sup>3</sup> Die aus der Weghoheit fliessenden Befugnisse richten sich nach den entsprechenden Bestimmungen des Strassengesetzes (RB 50.1111).
 
-meinden, die Hauptwanderwege durch den Kanton anzulegen, zu unterhalten und zu kennzeichnen, soweit diese Aufgaben nicht durch besondere
-Rechtsvorschriften oder Rechtsverhältnisse einem anderen Gemeinwesen
-oder einer bestimmten Person zugewiesen sind.
-2 Das zuständige Gemeinwesen kann diese Aufgaben unter seiner Aufsicht
+###### Artikel 14 \* Verschiedene Strassenfunktionen
 
-ganz oder teilweise Dritten übertragen.
-Artikel 9
+<sup>1</sup> Erfüllt ein Strassen- bzw. Wegstück gleichzeitig verschiedene Funktionen, richtet sich dessen Rechtslage nach seiner Hauptfunktion.
 
-Verfahren
+<sup>2</sup> Die übrigen Funktionen dieses Strassen- bzw. Wegstücks sind angemessen mitzuberücksichtigen.
 
-Das Verfahren für die Anlage und den Ausbau der Fusswege und Nebenwanderwege richtet sich nach dem Baubewilligungsverfahren nach Baugesetz6, dasjenige für Hauptwanderwege nach dem Plangenehmigungsverfahren nach Strassenbaugesetz7.
+# 5 Finanzordnung
 
-6
-7
+###### Artikel 15 \* Kostenpflicht und Kostenbeteiligung
 
-RB 40.1111
-RB 50.1111
+<sup>1</sup> Jedes Gemeinwesen übernimmt die Kosten der Planung, für die es zuständig ist.
 
-3
+<sup>2</sup> Der Kanton übernimmt die Kosten der Anlage, des Unterhalts und der Kennzeichnung der Hauptwanderwege und der Hauptbikewege, die Einwohnergemeinden jene der Nebenwanderwege und der Fusswege und der Nebenbikewege, die auf ihrem Gemeindegebiet liegen.
 
-50.1161
-Artikel 10
+<sup>3</sup> Im Rahmen der bewilligten Kredite leistet der Kanton den Einwohnergemeinden für die Anlage, den Unterhalt und die Kennzeichnung von Nebenwanderwegen und Nebenbikewegen Beiträge bis zu 40 Prozent der anrechenbaren Kosten. Der Regierungsrat regelt das Nähere in einem Reglement.
 
-Grundsätze für die Anlage und den Unterhalt
+<sup>4</sup> Der Kanton übernimmt die Kosten für die geeignete Publikation der Urner Wanderweg- und Bikewegnetze.
 
-1 Fuss- und Wanderwege sollen möglichst frei und gefahrlos begangen
+# 6 Organisation
 
-werden können.
+###### Artikel 16 \* Zuständige Direktion
 
-2 Die Wege sind in erster Linie dem Fussgängerverkehr vorbehalten. Unter
+<sup>1</sup> Soweit weder Bundesrecht noch kantonales Recht ein anderes Organ für zuständig erklären, vollzieht die zuständige Direktion[^3] die Vorschriften über die Fuss-, Wander- und Bikeweggesetzgebung.
 
-Berücksichtigung der örtlichen Verhältnisse kann die Benützung der Gehflächen durch weitere Verkehrsteilnehmerinnen und Verkehrsteilnehmer
-vorgesehen werden.
-3 Wanderwege sollen keine grösseren Wegstrecken mit bitumen-, teer- oder
+###### Artikel 17 Kantonale Fachstelle
 
-zementgebundenen Deckbelägen aufweisen. Ausnahmsweise genügt ein
-natürlicher Randstreifen (Bankett).
-Artikel 11
+<sup>1</sup> Der Regierungsrat bezeichnet die kantonale Fachstelle[^4].
 
-Grundsätze für die Kennzeichnung
+<sup>2</sup> Diese erfüllt die Aufgaben, die ihr die Bundesgesetzgebung über Fuss- und Wanderwege (SR 704, SR 704.1) oder dieses Gesetz ausdrücklich übertragen. Sie ist die Verbindungsstelle zum zuständigen Bundesamt[^5] und zu den Einwohnergemeinden.
 
-Wanderwege sind entsprechend den Richtlinien des Bundes und den
-Weisungen der kantonalen Fachstelle8 zu markieren.
-Artikel 12
+<sup>3</sup> Sie unterstützt die Tätigkeiten der Einwohnergemeinden durch fachliche Beratung.
 
-Ersatz
+## 6a Verkehrsbeschränkungen auf Bikewegen \*
 
-1 Müssen Fuss- und Wanderwege, die in genehmigten Plänen enthalten
+###### Artikel 17a \* Verkehrsbeschränkungen
 
-sind, ganz oder teilweise aufgehoben werden, hat die verursachende
-Person, unter Berücksichtigung der örtlichen Verhältnisse, für angemessenen Realersatz zu sorgen.
+<sup>1</sup> Erlass, Änderung oder Aufhebung von Verkehrsbeschränkungen für Hauptwanderwege und Hauptbikewege ist Sache des Kantons.
 
-2 Ist ein Realersatz nicht möglich, hat die verursachende Person dem für die
+<sup>2</sup> Erlass, Änderung oder Aufhebung von Verkehrsbeschränkungen für Nebenwanderwege und Nebenbikewege ist Sache der Gemeinden.
 
-Anlage zuständigen Gemeinwesen eine angemessene Ersatzabgabe zu
-leisten.
+<sup>3</sup> Beabsichtigte Verkehrsbeschränkungen auf Nebenwanderwegen und Nebenbikewegen sind der zuständigen Direktion zur Vorprüfung einzureichen.
 
-3 Die Ersatzabgabe muss für die Anlage und den Unterhalt von Fuss- bezie-
+<sup>4</sup> Die Vorprüfung erfolgt in Zusammenarbeit mit der Kantonspolizei.
 
-hungsweise Wanderwegen verwendet werden.
-4. Abschnitt:
+<sup>5</sup> Das Verfahren zum Erlass, der Änderung oder Aufhebung von Verkehrsbeschränkungen bzw. die entsprechende Signalisation richtet sich sinngemäss nach den Artikeln 17 Absatz 2 und Artikel 18 bis 21 der Verordnung über den Strassenverkehr.
 
-Rechtsverhältnis der Wege
+# 7 Schlussbestimmungen
 
-Artikel 13
+###### Artikel 18 Rechtsmittel
 
-Weghoheit
+<sup>1</sup> Gegen Verfügungen, die gestützt auf dieses Gesetz ergehen, sind zur Einsprache und Beschwerde berechtigt:
 
-1 Der Kanton übt die Weghoheit über die Hauptwanderwege aus.
-2 Der Einwohnergemeinde steht die Weghoheit über die Fuss- und Neben-
+- a) die betroffenen Privaten und Körperschaften
+- b) die Gemeinden, wenn ihr Gebiet betroffen ist und
+- c) die gemäss Bundesrecht anerkannten Fachorganisationen von gesamtschweizerischer Bedeutung (SR 704.5)
 
-wanderwege, die auf ihrem Gebiet liegen, zu.
+<sup>2</sup> Das Rechtsmittelverfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-3 Die aus der Weghoheit fliessenden Befugnisse richten sich nach den
+###### Artikel 19 Frist für die Erstellung der Pläne
 
-entsprechenden Bestimmungen des Strassenbaugesetzes 9.
+<sup>1</sup> Der Kanton und die Einwohnergemeinden sorgen dafür, dass die Pläne nach Artikel 4 innert zwei Jahren erstellt sind.
 
-8
-9
+<sup>2</sup> Übergangsrecht: Bis die Pläne nach Artikel 4 erstellt sind, gilt die Urner Wanderkarte (Ausgabe 1989) als behördenverbindlicher Fuss- und Wanderwegplan gemäss Artikel 7.
 
-Amt für Raumplanung; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-RB 50.1111
+###### Artikel 19a \* Frist für Bikepläne
 
-4
+<sup>1</sup> Der Kanton und die Einwohnergemeinden sorgen dafür, dass die Pläne nach Artikel 4 innert zwei Jahren erstellt sind.
 
-50.1161
-Artikel 14
+###### Artikel 20 Änderung bisherigen Rechts[^6]
 
-Verschiedene Strassenfunktionen
+###### Artikel 21 Inkrafttreten
 
-1 Erfüllt ein Strassenstück gleichzeitig verschiedene Funktionen, richtet sich
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung. Der Regierungsrat bestimmt, wann es in Kraft tritt[^7].
 
-dessen Rechtslage nach seiner Hauptfunktion.
+AB 21.08.1998
 
-2 Die übrigen Funktionen dieses Strassenstücks sind angemessen mitzube-
+# Änderungstabelle - Nach Beschluss
 
-rücksichtigen.
-5. Abschnitt:
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 27.09.1998 | 01.05.1999 | Erlass | Erstfassung | AB 21.08.1998 |
+| 27.09.2020 | 01.01.2021 | Artikel 1 | totalrevidiert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 3a | eingefügt | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 4 Abs. 2 | geändert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 4 Abs. 4 | geändert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 5 | totalrevidiert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 6 Abs. 2 | geändert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 6 Abs. 3 | geändert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 7 Abs. 1 | geändert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 7 Abs. 3 | geändert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 8 Abs. 1 | geändert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 9 | totalrevidiert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 10 | totalrevidiert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 11 | totalrevidiert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 12 Abs. 1 | geändert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 12 Abs. 3 | geändert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 13 | totalrevidiert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 14 | totalrevidiert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 15 | totalrevidiert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 16 | totalrevidiert | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Titel 6a | eingefügt | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 17a | eingefügt | AB 11.10.2019 |
+| 27.09.2020 | 01.01.2021 | Artikel 19a | eingefügt | AB 11.10.2019 |
 
-Finanzordnung
+# Änderungstabelle - Nach Artikel
 
-Artikel 15
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.09.1998 | 01.05.1999 | Erstfassung | AB 21.08.1998 |
+| Artikel 1 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 11.10.2019 |
+| Artikel 3a | 27.09.2020 | 01.01.2021 | eingefügt | AB 11.10.2019 |
+| Artikel 4 Abs. 2 | 27.09.2020 | 01.01.2021 | geändert | AB 11.10.2019 |
+| Artikel 4 Abs. 4 | 27.09.2020 | 01.01.2021 | geändert | AB 11.10.2019 |
+| Artikel 5 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 11.10.2019 |
+| Artikel 6 Abs. 2 | 27.09.2020 | 01.01.2021 | geändert | AB 11.10.2019 |
+| Artikel 6 Abs. 3 | 27.09.2020 | 01.01.2021 | geändert | AB 11.10.2019 |
+| Artikel 7 Abs. 1 | 27.09.2020 | 01.01.2021 | geändert | AB 11.10.2019 |
+| Artikel 7 Abs. 3 | 27.09.2020 | 01.01.2021 | geändert | AB 11.10.2019 |
+| Artikel 8 Abs. 1 | 27.09.2020 | 01.01.2021 | geändert | AB 11.10.2019 |
+| Artikel 9 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 11.10.2019 |
+| Artikel 10 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 11.10.2019 |
+| Artikel 11 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 11.10.2019 |
+| Artikel 12 Abs. 1 | 27.09.2020 | 01.01.2021 | geändert | AB 11.10.2019 |
+| Artikel 12 Abs. 3 | 27.09.2020 | 01.01.2021 | geändert | AB 11.10.2019 |
+| Artikel 13 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 11.10.2019 |
+| Artikel 14 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 11.10.2019 |
+| Artikel 15 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 11.10.2019 |
+| Artikel 16 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 11.10.2019 |
+| Titel 6a | 27.09.2020 | 01.01.2021 | eingefügt | AB 11.10.2019 |
+| Artikel 17a | 27.09.2020 | 01.01.2021 | eingefügt | AB 11.10.2019 |
+| Artikel 19a | 27.09.2020 | 01.01.2021 | eingefügt | AB 11.10.2019 |
 
-Kostenpflicht und Kostenbeteiligung
-
-1 Jedes Gemeinwesen übernimmt die Kosten der Planung, für die es
-
-zuständig ist.
-
-2 Der Kanton übernimmt die Kosten der Anlage, des Unterhalts und der
-
-Kennzeichnung der Hauptwanderwege, die Einwohnergemeinden jene der
-Nebenwanderwege und der Fusswege, die auf ihrem Gemeindegebiet
-liegen.
-3 Im Rahmen der bewilligten Kredite leistet der Kanton den Einwohnerge-
-
-meinden für die Anlage, den Unterhalt und die Kennzeichnung von Nebenwanderwegen Beiträge bis zu 40 Prozent der anrechenbaren Kosten. Der
-Regierungsrat regelt das Nähere in einem Reglement.
-4 Der Kanton übernimmt die Kosten für die Erstellung und den Druck der
-
-Urner Wanderkarte.
-6. Abschnitt:
-
-Organisation
-
-Artikel 16
-
-Zuständige Direktion
-
-1 Die zuständige Direktion10übt die Oberaufsicht über die Fuss- und
-
-Wanderwegnetze aus. Sie erfüllt diese Aufgabe namentlich durch die kantonale Fachstelle11.
-2 Soweit weder Bundesrecht noch kantonales Recht ein anderes Organ für
-
-zuständig erklären, vollzieht die zuständige Direktion 12 die Vorschriften über
-die Fuss- und Wanderweggesetzgebung.
-
-Volkswirtschaftsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-Amt für Raumplanung; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-12
-Volkswirtschaftsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-10
-11
-
-5
-
-50.1161
-Artikel 17
-
-Kantonale Fachstelle
-
-1 Der Regierungsrat bezeichnet die kantonale Fachstelle 13.
-2 Diese erfüllt die Aufgaben, die ihr die Bundesgesetzgebung über Fuss-
-
-und Wanderwege14 oder dieses Gesetz ausdrücklich übertragen. Sie ist die
-Verbindungsstelle zum zuständigen Bundesamt 15 und zu den Einwohnergemeinden.
-3 Sie unterstützt die Tätigkeiten der Einwohnergemeinden durch fachliche
-
-Beratung.
-
-7. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 18
-
-Rechtsmittel
-
-1 Gegen Verfügungen, die gestützt auf dieses Gesetz ergehen, sind zur
-
-Einsprache und Beschwerde berechtigt:
-a) die betroffenen Privaten und Körperschaften;
-b) die Gemeinden, wenn ihr Gebiet betroffen ist und
-c) die gemäss Bundesrecht anerkannten Fachorganisationen von
-gesamtschweizerischer Bedeutung16.
-
-2 Das Rechtsmittelverfahren richtet sich nach der Verordnung über die
-
-Verwaltungsrechtspflege17.
-Artikel 19
-
-Frist für die Erstellung der Pläne
-
-1 Der Kanton und die Einwohnergemeinden sorgen dafür, dass die Pläne
-
-nach Artikel 4 innert zwei Jahren erstellt sind.
-Übergangsrecht
-Bis die Pläne nach Artikel 4 erstellt sind, gilt die Urner Wanderkarte (Ausgabe 1989) als behördenverbindlicher Fuss- und Wanderwegplan gemäss Artikel 7.
-
-Amt für Raumplanung; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-SR 704704.1
-15
-Bundesamt für Umwelt, Wald und Landschaft
-16
-SR 704.5)
-17
-RB 2.2345
-13
-14
-
-6
-
-50.1161
-Artikel 20
-
-Änderung bisherigen Rechts
-
-Das Strassenbaugesetz des Kantons Uri vom 2. Mai 197118 wird wie folgt
-geändert:
-Artikel 20a
-
-Vorbehaltenes Recht (neu)
-
-1 Die Bestimmungen des Fuss- und Wanderweggesetzes 19 bleiben vorbe-
-
-halten.
-Artikel 9 Absatz 1
-Die Einwohnergemeinde sorgt unter Beizug der Korporationen, der Bürger-,
-Kirch- und Korporationsbürgergemeinden für Fusswegverbindungen zu den
-Nachbargemeinden und unter den verschiedenen Gemeindeteilen.
-Artikel 21
-
-Inkrafttreten
-
-Dieses Gesetz unterliegt der Volksabstimmung. Der Regierungsrat
-bestimmt, wann es in Kraft tritt20.
-Im Namen des Volkes
-Der Landammann: Peter Mattli
-Der Kanzleidirektor: Dr. Peter Huber
-
-RB 50.1111
-RB 50.1161
-20
-vom Regierungsrat in Kraft gesetzt auf den 1. Mai 1999 (AB vom 14. Mai 1999)
-18
-19
-
-7
+[^1]: Amt für Raumentwicklung; siehe Organisationsreglement (RB 2.3322).
+[^2]: Amt für Raumentwicklung; siehe Organisationsreglement (RB 2.3322).
+[^3]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Amt für Raumplanung; siehe Organisationsreglement (RB 2.3322).
+[^5]: Bundesamt für Umwelt, Wald und Landschaft.
+[^6]: Die Änderung wurde in den entsprechenden Erlass eingefügt.
+[^7]: vom Regierungsrat in Kraft gesetzt auf den 1. Mai 1999 (AB vom 14. Mai 1999).
