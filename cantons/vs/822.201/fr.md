@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.201"
 title: "Reglement betreffend die Ladenöffnung"
 lang: "fr"
-version: "2020-07-17"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/2692/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/2715/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant l'ouverture des magasins
 
-du 23.10.2002 (état 17.07.2020)
+du 23.10.2002 (état 01.01.2021)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -152,7 +152,7 @@ arrête:
 
 <sup>13</sup> District d’Entremont:
 
-- a) Bagnes;
+- a) \* Val de Bagnes;
 - b) Bourg-St-Pierre;
 - c) \* Orsières;
   -  …
@@ -218,6 +218,7 @@ RCV BO/Abl. 19/2002
 | 13.07.2020 | 17.07.2020 | Art. A1-1 al. 13, c), 1. | abrogé | RO/AGS 2020-056 |
 | 13.07.2020 | 17.07.2020 | Art. A1-1 al. 13, c), 2. | abrogé | RO/AGS 2020-056 |
 | 13.07.2020 | 17.07.2020 | Art. A1-1 al. 13, d) | introduit | RO/AGS 2020-056 |
+| 07.10.2020 | 01.01.2021 | Art. A1-1 al. 13, a) | modifié | RO/AGS 2020-077 |
 
 # Tableau des modifications par disposition
 
@@ -258,6 +259,7 @@ RCV BO/Abl. 19/2002
 | Art. A1-1 al. 10, a) | 13.07.2020 | 17.07.2020 | introduit | RO/AGS 2020-056 |
 | Art. A1-1 al. 10, b) | 13.07.2020 | 17.07.2020 | introduit | RO/AGS 2020-056 |
 | Art. A1-1 al. 12, b) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 13, a) | 07.10.2020 | 01.01.2021 | modifié | RO/AGS 2020-077 |
 | Art. A1-1 al. 13, c) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 13, c), 1. | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
 | Art. A1-1 al. 13, c), 2. | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
