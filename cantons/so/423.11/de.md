@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "423.11"
 title: "Statut der Römisch-Katholischen Synode des Kantons Solothurn"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/75498/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15039"
 format: "pdf"
 ---
@@ -12,29 +12,28 @@ format: "pdf"
 423.11
 Statut der Römisch-Katholischen Synode
 des Kantons Solothurn
-Vom 24. März 2012 (Stand 1. Januar 2019)
+Vom 24. März 2012 (Stand 1. Januar 2021)
 
 Die Synodalversammlung
-gestützt auf die Artikel 54, 56 und 57 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 19861) sowie auf § 5 Absatz 2 Ziffer 6 des Statuts der
-Römisch-Katholischen Synode des Kantons Solothurn vom 21. Mai 19502)
+gestützt auf die Artikel 54, 56 und 57 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986 1) sowie auf § 5 Absatz 2 Ziffer 6 des Statuts der
+Römisch-Katholischen Synode des Kantons Solothurn vom 21. Mai 1950 2)
 beschliesst:
 § 1
 Name
+1
 Die Römisch-Katholische Synode des Kantons Solothurn (Synode) ist der
 öffentlich-rechtliche Zusammenschluss der römisch-katholischen Kirchgemeinden des Kantons Solothurn nach Artikel 54 Absatz 2 der Kantonsverfassung.
-
-1
-
 § 2
 Zweck
+1
 Die Synode vertritt und fördert die Interessen der römisch-katholischen
 Konfession und der römisch-katholischen Kirchgemeinden des Kantons.
 2
-Sie sorgt für einen Finanzausgleich für die römisch-katholischen Kirchgemeinden des Kantons.
+…*
 3
 Nach den Grundsätzen der Subsidiarität und der Solidarität unterstützt
 die Synode die Kirchgemeinden in der Erfüllung ihrer Aufgaben, ferner
-kantonale, diözesane und überdiözesane Aufgaben der römischkatholischen Kirche.
+kantonale, diözesane und überdiözesane Aufgaben der römisch-katholischen Kirche.
 4
 Die Synode dient dem konfessionellen Frieden. Sie unterstützt Anliegen
 der Ökumene und arbeitet in sozialen und kulturellen Belangen mit den
@@ -44,10 +43,9 @@ Die Synode kann im Rahmen der Gesetzgebung staatskirchliche Funktionen übernehm
 6
 Die Befugnisse der kirchlichen Behörden in rein religiösen und kirchlichen
 Angelegenheiten bleiben vorbehalten.
-1
-
 § 3
 Organisation
+1
 Die Organe der Synode sind:
 1.
 die Synodalversammlung;
@@ -57,9 +55,10 @@ der Synodalrat;
 die Finanzkommission;
 4.
 die Rechnungsprüfungskommission oder externe Kontrollstelle.
-
-1
-
+2
+Die Amtsperiode aller Organe beträgt vier Jahre; alle Wahlen erfolgen
+für eine Amtsperiode oder deren Rest. Die Amtsperiode beginnt am 1.
+April des Jahres, das auf die Erneuerungswahl des Kantonsrates folgt.
 1)
 2)
 
@@ -71,11 +70,6 @@ GS 2012, 20
 1
 
 423.11
-2
-Die Amtsperiode aller Organe beträgt vier Jahre; alle Wahlen erfolgen
-für eine Amtsperiode oder deren Rest. Die Amtsperiode beginnt am 1.
-April des Jahres, das auf die Erneuerungswahl des Kantonsrates folgt.
-
 § 4
 Bestand und Einberufung der Synodalversammlung
 1
@@ -95,6 +89,7 @@ die Abgeordneten von 10 Kirchgemeinden es schriftlich, unter Bekanntgabe der zu 
 Jedem Teilnehmer und jeder Teilnehmerin steht eine Stimme zu. Der Präsident oder die Präsidentin der Synode führt den Vorsitz.
 § 5
 Befugnisse der Synodalversammlung
+1
 Die Synodalversammlung wählt:
 1.
 sechs Mitglieder des Synodalrates; sie achtet dabei auf eine angemessene regionale Verteilung;
@@ -126,16 +121,7 @@ Dritteln der anwesen-den Mitglieder erforderlich;
 sie nimmt von den Legislaturzielen des Synodalrates Kenntnis.
 3
 Die Mitglieder der Synodalversammlung können parlamentarische Vorstösse (Motionen, Postulate, Interpellationen, Kleine Anfragen) zuhanden
-des Synodalrates einreichen; hier gilt das Gemeindegesetz1) sinngemäss.
-1
-
-1)
-
-2
-
-BGS 131.1.
-
-423.11
+des Synodalrates einreichen; hier gilt das Gemeindegesetz 1) sinngemäss.
 § 6
 Bestand des Synodalrates
 1
@@ -143,10 +129,20 @@ Der Synodalrat besteht aus sechs Mitgliedern.
 2
 Die Leitung der Bistumsregion „St. Verena“ hat das Recht, im Synodalrat
 mit beratender Stimme Einsitz zu nehmen.
+1)
+
+2
+
+BGS 131.1.
+
+423.11
 3
+
 Der Präsident oder die Präsidentin der Synode führt den Vorsitz.
+
 § 7
 Befugnisse des Synodalrates
+1
 Der Synodalrat wählt:
 1.
 die Finanzkommission;
@@ -180,12 +176,11 @@ er regelt die Zeichnungsberechtigung.
 Der Synodalrat weist bestimmte Sachgebiete einzelnen seiner Mitglieder
 zu (Ressortsystem).
 4
-Der Synodalrat kann für besondere Aufgaben Kommissionen oder Arbeitsgruppen bestellen; Kommissionen oder Arbeitsgruppen haben keine
-eigene Entscheidbefugnis.
-1
-
+Der Synodalrat kann für besondere Aufgaben Kommissionen oder
+Arbeitsgruppen bestellen; Kommissionen oder Arbeitsgruppen haben keine eigene Entscheidbefugnis.
 § 8
 Ressortsystem
+1
 Der Synodalrat umschreibt die Sachgebiete (Ressorts), die er einzelnen
 seiner Mitglieder zuweist.
 2
@@ -194,13 +189,9 @@ und vertreten die Geschäfte des Ressorts auch vor der Synodalversammlung.
 3
 Der Synodalrat kann den Leitern oder Leiterinnen der Ressorts die Befugnis zur Verwendung bestimmter Kredite im Rahmen des Voranschlages
 und Kompetenzen gemäss Organisationsreglement übertragen.
-1
-
-3
-
-423.11
 § 9
 Finanzkommission
+1
 Die Finanzkommission besteht aus fünf Mitgliedern, von denen höchstens
 eines dem Synodalrat angehört. Der Verwalter oder die Verwalterin hat
 beratende Stimme.
@@ -208,18 +199,19 @@ beratende Stimme.
 Die Finanzkommission nimmt Stellung zum Voranschlag; sie stellt dem
 Synodalrat dazu und zur Verteilung des Synodalanteils am Finanzausgleich
 Antrag.
+
 3
+
+423.11
 Der Synodalrat kann der Finanzkommission weitere Aufgaben übertragen.
-1
+3
 
 § 10
 Rechnungsprüfung
+1
 Die Rechnungsprüfungskommission besteht aus drei Mitgliedern, die
 nicht dem Synodalrat angehören. Die Rechnungsprüfung kann auch durch
 eine externe Kontrollstelle vorgenommen werden.
-
-1
-
 Vom Regierungsrat mit RRB Nr. 2012/872 vom 1. Mai 2012 genehmigt.
 Inkrafttreten am 1. April 2012.
 Publiziert im Amtsblatt vom 11. Mai 2012.
@@ -231,45 +223,55 @@ Publiziert im Amtsblatt vom 11. Mai 2012.
 Beschluss
 28.01.2019
 28.01.2019
+19.01.2021
 
 Inkrafttreten
 01.01.2019
 01.01.2019
+01.01.2021
 
 Element
 § 4 Abs. 1
 § 4 Abs. 2
+§ 2 Abs. 2
 
 Änderung
 geändert
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 2019, 1
 GS 2019, 1
+GS 2021, 2
 
 5
 
 423.11
 * Änderungstabelle - Nach Artikel
 Element
+§ 2 Abs. 2
 § 4 Abs. 1
 § 4 Abs. 2
 
 6
 
 Beschluss
+19.01.2021
 28.01.2019
 28.01.2019
 
 Inkrafttreten
+01.01.2021
 01.01.2019
 01.01.2019
 
 Änderung
+aufgehoben
 geändert
 geändert
 
 GS Fundstelle
+GS 2021, 2
 GS 2019, 1
 GS 2019, 1
