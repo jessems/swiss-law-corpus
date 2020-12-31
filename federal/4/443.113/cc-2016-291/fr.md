@@ -5,3483 +5,1904 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/291"
 title: "Ordonnance du DFI du 21 avril 2016 sur l'encouragement du cinéma (OECin)"
 short: "OECin"
 lang: "fr"
-version: "2020-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20200615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-291-20200615-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-291-20210101-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance du DFI
-sur l’encouragement du cinéma
-
 443.113
+
+Ordonnance du DFI<br>sur l’encouragement du cinéma
 
 (OECin)
-du 21 avril 2016 (Etat le 15 juin 2020)
+
+du 21 avril 2016 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Département fédéral de l’intérieur (DFI),
-vu les art. 8, al. 2, 11, al. 1, 12, al. 3, et 26, al. 2, de la loi du 14 décembre 2001 sur
-le cinéma (LCin)1,
-vu l’art. 18a de l’ordonnance du 3 juillet 2002 sur le cinéma2,
+
+vu les art. 8, al. 2, 11, al. 1, 12, al. 3, et 26, al. 2, de la loi du 14 décembre 2001 sur le cinéma (LCin)[^1],<br>vu l’art. 18*a* de l’ordonnance du 3 juillet 2002 sur le cinéma[^2],
+
 arrête:
 
-Titre 1
+# Titre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+<sup>1</sup>
 
-Objet
+La présente ordonnance réglemente les instruments de soutien, les conditions, les principes de calcul et la procédure d’allocation des aides financières dans les domaines suivants:
 
-1 La présente ordonnance réglemente les instruments de soutien, les conditions, les
+- a. encouragement de la création cinématographique suisse;
+- b.[^3] encouragement de la diversité et qualité de l’offre cinématographique;
+- c.[^4] encouragement de la culture cinématographique et de la formation continue des personnes travaillant dans la branche cinématographique.
 
-principes de calcul et la procédure d’allocation des aides financières dans les domaines suivants:
-a.
+<sup>2</sup> Elle réglemente également l’établissement de certificats d’origine des films suisses et la reconnaissance de coproductions entre la Suisse et l’étranger.
 
-encouragement de la création cinématographique suisse;
+###### Art. 2 Champ d’application
 
-b.
+<sup>1</sup> La présente ordonnance s’applique à l’encouragement du cinéma en Suisse.
 
-encouragement de la diversité et de la qualité de l’offre cinématographique,
-de la culture cinématographique et de la formation continue des personnes
-travaillant dans la branche cinématographique.
+<sup>2</sup> Elle s’applique à l’attribution du Prix du cinéma suisse pour autant que l’ordonnance du DFI du 30 septembre 2004 concernant le Prix du cinéma suisse[^5] n’en dispose pas autrement.
 
-2 Elle réglemente également l’établissement de certificats d’origine des films suisses
+<sup>3</sup> Elle s’applique aux instruments de soutien du domaine de la collaboration internationale pour autant que l’ordonnance du DFI du 21 avril 2016 sur les mesures d’encouragement de la présence internationale de la cinématographie suisse et les mesures compensatoires MEDIA (OPICin)[^6] n’en dispose pas autrement.
 
-et la reconnaissance de coproductions entre la Suisse et l’étranger.
-Art. 2
-
-Champ d’application
-
-1 La présente ordonnance s’applique à l’encouragement du cinéma en Suisse.
-2 Elle s’applique à l’attribution du Prix du cinéma suisse pour autant que l’ordon-
-
-nance du DFI du 30 septembre 2004 concernant le Prix du cinéma suisse3 n’en
-dispose pas autrement.
-3 Elle s’applique aux instruments de soutien du domaine de la collaboration internationale pour autant que l’ordonnance du DFI du 21 avril 2016 sur les mesures
-d’encouragement de la présence internationale de la cinématographie suisse et les
-mesures compensatoires MEDIA (OPICin)4 n’en dispose pas autrement.
-
-RO 2016 1517
-1
-RS 443.1
-2
-RS 443.11
-3
-RS 443.116
-4
-RS 443.122
-
-1
-
-443.113
-Art. 3
-
-Cinématographie
-
-Définitions
+###### Art. 3 Définitions
 
 Dans la présente ordonnance, on entend par:
-a.
 
-film de cinéma: un film conçu pour une première exploitation dans les salles
-ou dans des festivals et qui dispose d’un délai de protection approprié pour
-cette première exploitation;
+- a. *film de cinéma*: un film conçu pour une première exploitation dans les salles ou dans des festivals et qui dispose d’un délai de protection approprié pour cette première exploitation;
+- b.
+  *film suisse*: un film:
+  - 1. qu’une entreprise établie en Suisse produit seule ou en coproduction avec une ou plusieurs entreprises ayant leur siège à l’étranger, et
+  - 2. qui remplit les conditions énoncées à l’art. 2, al. 2, LCin;
+- c.
+  *coproduction*: un film:
+  - 1. qui est coproduit en vertu d’un accord de coproduction conclu par la Suisse par une entreprise ayant son siège en Suisse, avec une ou plusieurs entreprises ayant leur siège à l’étranger, et
+  - 2. auquel travaillent des collaborateurs artistiques et techniques et des industries techniques originaires des pays des entreprises participant à la coproduction ou qui y ont leur domicile ou leur siège;
+- d. *long métrage*: un film dont la durée atteint ou dépasse 60 minutes;
+- e. *court métrage*: un film dont la durée est inférieure à 60 minutes;
+- f.[^7] *relève*: une personne qui a collaboré au scénario, à la réalisation ou à la production de trois courts métrages ou de deux longs métrages au plus, en exerçant une fonction à responsabilité dans le domaine artistique ou technique;
+- g. *contribution à un projet*: une aide financière allouée à la mise en œuvre d’un projet unique, limité dans le temps et l’espace;
+- h. *contribution structurelle*: une aide financière destinée à l’exploitation d’une institution ou d’une entreprise;
+- i.[^8] *prime à la diversité*: une aide financière destinée à la diversité de l’offre en Suisse.
 
-b.
+# Titre 2 Instruments et critères d’encouragement
 
-film suisse: un film:
+## Chapitre 1 Critères généraux
 
-c.
+###### Art. 4 Lien avec la Suisse
 
-1.
+<sup>1</sup> Seules les personnes ayant un lien avec la Suisse peuvent demander des aides financières de l’encouragement du cinéma.
 
-qu’une entreprise établie en Suisse produit seule ou en coproduction
-avec une ou plusieurs entreprises ayant leur siège à l’étranger, et
+<sup>2</sup> Les personnes physiques doivent posséder la nationalité suisse ou être domiciliées en Suisse. Les raisons individuelles et les sociétés de personnes doivent avoir leur siège en Suisse.
 
-2.
+<sup>3</sup> Les personnes morales doivent avoir leur siège en Suisse et appartenir majoritairement à des personnes domiciliées en Suisse ou être dirigées majoritairement par de telles personnes.
 
-qui remplit les conditions énoncées à l’art. 2, al. 2, LCin;
+###### Art. 5 Indépendance
 
-coproduction: un film:
-1.
+<sup>1</sup> Quiconque demande une contribution à un projet selon le titre 2, chapitre 2, doit justifier de l’indépendance de toutes les personnes physiques et morales qui prennent une part déterminante au projet.[^9]
 
-qui est coproduit en vertu d’un accord de coproduction conclu par la
-Suisse par une entreprise ayant son siège en Suisse, avec une ou plusieurs entreprises ayant leur siège à l’étranger, et
+<sup>2</sup>
 
-2.
+Ces personnes ne doivent être ni partiellement ni totalement en possession ou sous l’influence déterminante:
 
-auquel travaillent des collaborateurs artistiques et techniques et des industries techniques originaires des pays des entreprises participant à la
-coproduction ou qui y ont leur domicile ou leur siège;
+- a. d’un diffuseur télévisuel;
+- b. d’une entreprise de médias qui, de manière similaire, produit des contenus médiatiques qu’elle diffuse par des instruments de communication de masse;
+- c. d’institutions de formation et de formation continue.
 
-d.
+<sup>3</sup> Les personnes concernées développent et produisent les projets de films et exploitent ces derniers sous leur propre responsabilité.
 
-long métrage: un film dont la durée atteint ou dépasse 60 minutes;
+###### Art. 6 Professionnalisme
 
-e.
+<sup>1</sup> Quiconque demande une aide financière est tenu de garantir que la tâche à encourager sera exécutée de façon professionnelle.
 
-court métrage: un film dont la durée est inférieure à 60 minutes;
+<sup>2</sup> Le requérant doit apporter la preuve que toutes les personnes associées de manière déterminante au projet possèdent une formation ou une expérience professionnelle correspondant à la fonction qu’elles exercent.
 
-f.
+## Chapitre 2 Encouragement de la création cinématographique suisse
 
-relève: une personne qui a collaboré au scénario, à la réalisation ou à la production de deux longs métrages au plus, en exerçant une fonction à responsabilité dans le domaine artistique ou technique;
+###### Art. 7 Instruments d’encouragement
 
-g.
+<sup>1</sup> La Confédération encourage la création cinématographique suisse par des aides financières au développement de projets cinématographiques, à la réalisation et à l’exploitation des films; ces aides peuvent être sélectives, liées au succès ou liées au site.
 
-contribution à un projet: une aide financière allouée à la mise en œuvre d’un
-projet unique, limité dans le temps et l’espace;
+<sup>2</sup>
 
-h.
+Dans ce domaine, les instruments d’encouragement sont notamment les suivants:
 
-contribution structurelle: une aide financière destinée à l’exploitation d’une
-institution ou d’une entreprise.
+- a. aide à l’écriture du traitement et du scénario;
+- b. aide au développement de projets et à la préparation du tournage;
+- c. aide à la réalisation;
+- d. aide à la postproduction;
+- e.[^10] aide à la distribution et à la diffusion;
+- f.[^11] ...
 
-Titre 2
-Chapitre 1
+<sup>3</sup> Les objectifs et les indicateurs d’évaluation des instruments d’encouragement sont énoncés aux annexes 1 et 2, ch. 1.[^12]
 
-Instruments et critères d’encouragement
-Critères généraux
+###### Art. 8 Films éligibles: origine des films
 
-Art. 4
+<sup>1</sup> Seuls bénéficient d’un encouragement les films suisses et les coproductions reconnues entre la Suisse et l’étranger.
 
-Lien avec la Suisse
+<sup>2</sup> Pour l’écriture de traitements et de scénarios, des aides financières ne sont allouées que lorsque les activités à encourager sont exécutées majoritairement par des personnes de nationalité suisse ou domiciliées en Suisse.
 
-1 Seules les personnes ayant un lien avec la Suisse peuvent demander des aides
+###### Art. 9 Films éligibles: type de films
 
-financières de l’encouragement du cinéma.
-2 Les personnes physiques doivent posséder la nationalité suisse ou être domiciliées
+<sup>1</sup>
 
-en Suisse. Les raisons individuelles et les sociétés de personnes doivent avoir leur
-siège en Suisse.
-3 Les personnes morales doivent avoir leur siège en Suisse et appartenir majoritairement à des personnes domiciliées en Suisse ou être dirigées majoritairement par de
-telles personnes.
+Les typesde films suivants peuvent recevoir un soutien:
 
-2
+- a. les films de cinéma;
+- b. d’autres films s’ils sont produits par une entreprise de production indépendante et sous sa responsabilité.
 
-Encouragement du cinéma. O du DFI
+<sup>2</sup>
 
-Art. 5
+Les films coproduits avec des entreprises qui exploitent des films, à savoir des chaînes de télévision, des plateformes en ligne, des entreprises de médias, des cinémas et des entreprises distribution, et les films coproduits avec des institutions de formation et de formation continue ne peuvent bénéficier d’un soutien que si la preuve est apportée que:[^13]
 
-443.113
+- a. le film peut être réalisé de manière artistiquement et économiquement indépendante, et
+- b. les droits et participations qui restent aux requérants permettent une exploitation active en dehors de l’usage qu’en font les entreprises ou institutions coproductrices.
 
-Indépendance
+<sup>3</sup> L’encouragement peut aller aussi bien aux longs qu’aux courts métrages.
 
-1 Quiconque demande une contribution à un projet doit justifier de l’indépendance
+###### Art. 10 Personnes et entreprises éligibles
 
-de toutes les personnes physiques et morales qui prennent une part déterminante au
-projet.
-2 Ces personnes ne doivent être ni partiellement ni totalement en possession ou sous
-l’influence déterminante:
+<sup>1</sup> Les demandes d’aide financière à l’écriture de traitements et de scénarios peuvent être déposées par les scénaristes ou les entreprises de production.
 
-a.
+<sup>2</sup> Seules les entreprises inscrites au registre du commerce peuvent déposer des demandes d’aide financière au développement de projets, à la préparation du tournage, à la réalisation, à la postproduction, à la distribution et à la diffusion.
 
-d’un diffuseur télévisuel;
+<sup>3</sup> Les entreprises de distribution doivent de plus être enregistrées selon l’art. 23 LCin.
 
-b.
+###### Art. 11 Tournage anticipé
 
-d’une entreprise de médias qui, de manière similaire, produit des contenus
-médiatiques qu’elle diffuse par des instruments de communication de masse;
+<sup>1</sup> Le tournage d’un film pour lequel une demande d’aide à la réalisation a été déposée ne doit pas débuter avant que la décision relative à cette demande ait été prise. Le non-respect de cette prescription entraîne la suppression de la contribution d’encouragement. Dans des cas motivés, l’Office fédéral de la culture (OFC) peut autoriser des exceptions si une demande en ce sens a été soumise par écrit avant le début du tournage du film.
 
-c.
+<sup>2</sup> Aucune autorisation n’est requise pour le tournage anticipé des films documentaires; le tournage se fait aux risques et périls de la production.
 
-d’institutions de formation et de formation continue.
+<sup>3</sup> Toute demande d’aide à la réalisation d’un film documentaire doit indiquer la part du tournage déjà effectuée. Les coûts correspondants et le mode de financement sont présentés séparément. Le non-respect de cette prescription entraîne la suppression de la contribution d’encouragement.
 
-3 Les personnes concernées développent et produisent les projets de films et exploi-
+<sup>4</sup> Le dépôt d’une demande d’aide à la réalisation d’un film documentaire n’est possible que tant qu’aucun prémontage n’est réalisé.
 
-tent ces derniers sous leur propre responsabilité.
-Art. 6
+###### Art. 12[^14] Encouragement sélectif
 
-Professionnalisme
+Les aides financières de l’encouragement sélectif sont allouées selon les critères de qualité énoncés à l’annexe 2, ch. 2.1.
 
-1 Quiconque demande une aide financière est tenu de garantir que la tâche à encou-
+###### Art. 13 Aide liée au succès
 
-rager sera exécutée de façon professionnelle.
-2 Le requérant doit apporter la preuve que toutes les personnes associées de manière
+<sup>1</sup> L’aide financière liée au succès se calcule en fonction du succès d’un film (film de référence) auprès du public, dans les salles ainsi que du succès obtenu à travers des participations à des festivals internationaux.
 
-déterminante au projet possèdent une formation ou une expérience professionnelle
-correspondant à la fonction qu’elles exercent.
+<sup>2</sup> Les aides financières sont accordées sous forme de bonifications aux personnes qui ont participé à un film de référence; elles peuvent être réinvesties dans un nouveau projet de film sous un délai déterminé.
 
-Chapitre 2
+<sup>3</sup> Les critères de réinvestissement des bonifications sont énoncés dans l’annexe 2, ch. 2.2.[^15]
 
-Encouragement de la création cinématographique suisse
+###### Art. 14[^16] Aide liée au site
 
-Art. 7
+<sup>1</sup> Pour bénéficier d’aides financières liées au site (promotion du site), un film doit être réalisé pour l’essentiel en Suisse.
 
-Instruments d’encouragement
+<sup>2</sup>
 
-1 La Confédération encourage la création cinématographique suisse par des aides
+On entend par film de fiction réalisé pour l’essentiel en Suisse un film:
 
-financières au développement de projets cinématographiques, à la réalisation et à
-l’exploitation des films; ces aides peuvent être sélectives, liées au succès ou liées au
-site.
-2 Dans ce domaine, les instruments d’encouragement sont notamment les suivants:
+- a. réalisé en tant que film suisse, comptant au moins 5 jours de tournage en Suisse et dont les coûts imputables atteignent 2 000 000 francs au minimum;
+- b. réalisé en coproduction internationale sous la responsabilité d’une entreprise de production suisse, comptant au moins 5 jours de tournage en Suisse et dont les coûts imputables atteignent 1 200 000 francs au minimum;
+- c. coproduit avec une entreprise de production suisse sous la responsabilité d’une entreprise de production étrangère, comptant au moins 5 jours de tournage en Suisse et dont les coûts imputables atteignent 300 000 francs au minimum.
 
-a.
+<sup>3</sup>
 
-aide à l’écriture du traitement et du scénario;
+On entend par film documentaire réalisé pour l’essentiel en Suisse un film:
 
-b.
+- a. réalisé en tant que film suisse et dont les coûts imputables atteignent 350 000 francs au minimum;
+- b. réalisé en coproduction internationale sous la responsabilité d’une entreprise de production suisse et dont les coûts imputables atteignent 250 000 francs au minimum;
+- c. coproduit avec une entreprise de production suisse sous la responsabilité d’une entreprise de production étrangère et dont les coûts imputables atteignent 150 000 francs au minimum.
 
-aide au développement de projets et à la préparation du tournage;
+<sup>4</sup>
 
-c.
+Les films suisses doivent de surcroît remplir les conditions suivantes:
 
-aide à la réalisation;
+- a. pour un film de fiction, au minimum 80 % du budget de réalisation doit être dépensé en Suisse;
+- b. pour un film documentaire, au minimum 60 % du budget de réalisation doit être dépensé en Suisse.
 
-d.
+<sup>5</sup> Les téléfilms ne sont pas éligibles à l’aide liée au site.
 
-aide à la postproduction;
+## Chapitre 2a[^17] Encouragement de la diversité et de la qualité de l’offre cinématographique
 
-e.
+###### Art. 14a Instruments d’encouragement
 
-aide à la distribution;
+<sup>1</sup>
 
-f.
+La Confédération encourage la diversité et la qualité de l’offre cinématographique dans toute la Suisse au moyen d’aides financières à la distribution et à la programmation en salle de films qui enrichissent l’offre cinématographique. Peuvent bénéficier de primes à la diversité:
 
-aide à la diffusion.
+- a. les entreprises de distribution qui distribuent des films suisses et des coproductions reconnues avec réalisation suisse, notamment dans plusieurs régions linguistiques et dans les zones rurales;
+- b. les entreprises de distribution qui contribuent significativement à la projection en salle dans toute la Suisse de films d’origines culturelles et géographiques variées;
+- c. les entreprises de projection qui programment une offre diversifiée de films, y compris en dehors des centres urbains;
+- d. les entreprises de projection qui contribuent à l’importance des salles en tant que lieux de rencontre culturels, y compris en dehors des centres urbains.
 
-3 Les objectifs et les indicateurs d’évaluation des instruments d’encouragement sont
+<sup>2</sup> Les objectifs et les indicateurs d’évaluation des instruments sont énoncés aux annexes 1 et 3, ch. 1.
 
-énoncés à l’annexe 1, ch. 1.
+###### Art. 14b Activités éligibles
 
-3
+<sup>1</sup>
 
-443.113
-Art. 8
+Sont encouragés:
 
-Cinématographie
+- a. la distribution de films suisses et de coproductions reconnues avec réalisation suisse qui réalisent 2000−60 000 entrées;
+- b.
+  la distribution de films sans réalisation suisse:
+  - 1. dont les coûts de réalisation sont inférieurs à 10 millions de francs,
+  - 2. qui ne sont pas éligibles en vertu des art. 45 ou 53 OPICin[^18] ni par le biais du programme de soutien du Conseil de l’Europe, et
+  - 3. qui réalisent 2000−60 000 entrées;
+- c. des programmes de cinéma diversifiés dans les régions rurales ainsi que dans les villes moyennes et grandes;
+- d. des mesures et des initiatives qui renforcent les salles en tant que lieux de rencontre et de participation culturelle, notamment en dehors des centres urbains.
 
-Films éligibles: origine des films
+<sup>2</sup> Les aides financières sont allouées selon les critères énoncés à l’annexe 3, ch. 2.
 
-1 Seuls bénéficient d’un encouragement les films suisses et les coproductions recon-
+###### Art. 14c Entreprises éligibles et films et salles ne pouvant bénéficier <br>d’un soutien
 
-nues entre la Suisse et l’étranger.
-2 Pour l’écriture de traitements et de scénarios, des aides financières ne sont allouées
+<sup>1</sup>
 
-que lorsque les activités à encourager sont exécutées majoritairement par des personnes de nationalité suisse ou domiciliées en Suisse.
-Art. 9
+Ne peuvent déposer des demandes d’aides financières destinées à l’encouragement de la diversité de l’offre que des entreprises privées qui:
 
-Films éligibles: type de films
+- a. sont enregistrées en tant qu’entreprise de projection ou de distribution;
+- b. exercent leur activité de manière professionnelle, notamment en tant qu’entreprise de distribution distribuant régulièrement des films d’une certaine portée et en tant qu’entreprise de projection programmant des salles dans lesquelles ont lieu au moins 50 projections par an;
+- c. satisfont à leurs obligations en vertu des art. 19 et 24 LCin.
 
-1 Les types de films suivants peuvent recevoir un soutien:
+<sup>2</sup> Ne sont pas éligibles pour un encouragement au sens de l’art. 14*b*, al. 1, let. a, les films dont la distribution ou la diffusion sont déjà encouragées en vertu de l’art. 7.
 
-a.
+<sup>3</sup>
 
-les films de cinéma;
+Ne sont pas éligibles pour un encouragement au sens de l’art. 14*b*, al. 1, let. c:
 
-b.
+- a. les entreprises de projection de plus de 25 salles; les entreprises ou salles ayant des intérêts économiques communs sont considérées comme étant une seule entreprise;
+- b. les salles admises au programme de soutien «Europa Cinemas» du Conseil de l’Europe.
 
-d’autres films s’ils sont produits par une entreprise de production indépendante et sous sa responsabilité.
+## Chapitre 3 Encouragement de la culture cinématographique <br>et de la formation continue[^19]
 
-2 Les films coproduits avec des chaînes de télévision, d’autres entreprises de médias
-ou des institutions de formation et de formation continue ne peuvent bénéficier d’un
-soutien que si:
+###### Art. 15 Instruments d’encouragement
 
-a.
+<sup>1</sup> ...[^20]
 
-le film peut être réalisé de manière artistiquement et économiquement indépendante, et
+<sup>2</sup>
 
-b.
+La Confédération encourage la culture cinématographique en Suisse en allouant des aides financières sélectives à des organisations de culture cinématographique et à des projets particulièrement novateurs dans le domaine de la culture cinématographique. Dans ce domaine, les instruments d’encouragement sont en particulier les suivants:
 
-les droits et participations qui restent aux requérants permettent une exploitation active en dehors de l’usage qu’en font les entreprises ou institutions
-coproductrices.
+- a. aide aux activités qui contribuent à faire connaître la création cinématographique suisse et aident à sa promotion;
+- b. aide à la projection et à la promotion de films dans des festivals;
+- c. aide aux activités de médiation de films.
 
-3 L’encouragement peut aller aussi bien aux longs qu’aux courts métrages.
+<sup>3</sup> La Confédération soutient la formation continue de personnes travaillant dans la branche du cinéma en Suisse en allouant des contributions structurelles à la fondation de formation continue «FOCAL».
 
-Art. 10
+<sup>4</sup> Les objectifs et les indicateurs d’évaluation des instruments sont énoncés aux annexes 1 et 4, ch. 1.[^21]
 
-Personnes et entreprises éligibles
+###### Art. 16 Activités et projets éligibles
 
-1 Les demandes d’aide financière à l’écriture de traitements et de scénarios peuvent
+<sup>1</sup>
 
-être déposées par les scénaristes ou les entreprises de production.
-2 Seules les entreprises inscrites au registre du commerce peuvent déposer des de-
+Peuvent être encouragés des projets et des activités qui contribuent à la réalisation en Suisse des objectifs définis par le législateur. Cela comprend en particulier les projets et les activités visant à:
 
-mandes d’aide financière au développement de projets, à la préparation du tournage,
-à la réalisation, à la postproduction, à la distribution et à la diffusion.
-3 Les entreprises de distribution doivent de plus être enregistrées selon l’art. 23
+- a.[^22] mettre en valeur des films choisis de la création cinématographique actuelle et du patrimoine cinématographique ainsi qu’à promouvoir les échanges entre les cinéastes et le public lors des festivals de cinéma;
+- b. favoriser la réflexion critique sur le cinéma;
+- c. sensibiliser les enfants et les jeunes au cinéma;
+- d. faciliter l’accès aux films suisses et aux informations sur la création cinématographique suisse actuelle et sur le patrimoine cinématographique suisse;
+- e. renforcer l’innovation et la capacité de développement dans le domaine de la création cinématographique suisse;
+- f. favoriser la formation continue dans les métiers de l’audiovisuel.
 
-LCin.
-Art. 11
+<sup>2</sup> Les aides financières sont allouées selon les critères de qualité énoncés à l’annexe 4, ch. 2.[^23]
 
-Tournage anticipé
+###### Art. 17 Institutions et entreprises éligibles
 
-1 Le tournage d’un film pour lequel une demande d’aide à la réalisation a été dépo-
+<sup>1</sup> Seules des institutions et des entreprises privées peuvent solliciter des aides financières destinées à promouvoir la culture cinématographique et la formation continue.[^24]
 
-sée ne doit pas débuter avant que la décision relative à cette demande ait été prise.
-Le non-respect de cette prescription entraîne la suppression de la contribution
-d’encouragement. Dans des cas motivés, l’Office fédéral de la culture (OFC) peut
-autoriser des exceptions si une demande en ce sens a été soumise par écrit avant le
-début du tournage du film.
-2 Aucune autorisation n’est requise pour le tournage anticipé des films documen-
+<sup>2</sup> Seules des institutions et des entreprises qui remplissent régulièrement des tâches d’intérêt public peuvent solliciter des contributions structurelles. Elles doivent garantir que les éventuels bénéfices sont réinvestis dans l’activité subventionnée.[^25]
 
-taires; le tournage se fait aux risques et périls de la production.
+<sup>3</sup>
 
-4
+Les aides financières destinées à promouvoir la culture cinématographique ne peuvent être sollicitées que par des institutions et des entreprises qui:
 
-Encouragement du cinéma. O du DFI
+- a. dans leurs activités, sont indépendantes, du point de vue rédactionnel comme du point de vue du contenu des programmes, d’entreprises qui produisent, cofinancent, promeuvent ou exploitent des films ou des contenus médiatiques audiovisuels, et
+- b. ne produisent, ne cofinancent ou ne promeuvent pas elles-mêmes des films ou des contenus médiatiques audiovisuels destinés à être exploités.
 
-443.113
+###### Art. 18[^26] Préservation du patrimoine cinématographique suisse
 
-3 Toute demande d’aide à la réalisation d’un film documentaire doit indiquer la part
+<sup>1</sup>
 
-du tournage déjà effectuée. Les coûts correspondants et le mode de financement sont
-présentés séparément. Le non-respect de cette prescription entraîne la suppression de
-la contribution d’encouragement.
-4 Le dépôt d’une demande d’aide à la réalisation d’un film documentaire n’est
-possible que tant qu’aucun prémontage n’est réalisé.
+La Confédération encourage la préservation du patrimoine cinématographique suisse en allouant à la fondation «Cinémathèque Suisse» des contributions structurelles pour les tâches d’intérêt public suivantes:
 
-Art. 12
+- a. collection, conservation et accès au public du patrimoine audiovisuel suisse;
+- b. restauration de films suisses;
+- c. collaboration avec des institutions suisses et étrangères contribuant à la sauvegarde du patrimoine audiovisuel.
 
-Encouragement sélectif
+<sup>2</sup> Le volume des tâches et leur rétribution ainsi que la manière dont s’effectue la collaboration et le contrôle de l’État sont stipulés dans une convention de prestations entre la fondation «Cinémathèque Suisse» et l’OFC. Lors de la conclusion de cette convention, l’OFC veille à ce que les critères visés à l’annexe 5, ch. 2, soient respectés.
 
-Les aides financières de l’encouragement sélectif sont allouées selon les critères de
-qualité énoncés à l’annexe 1, ch. 2.1.
-Art. 13
+<sup>3</sup> Les objectifs et les indicateurs d’évaluation des instruments sont énoncés aux annexes 1 et 4, ch. 1.
 
-Aide liée au succès
+## Chapitre 4 Coordination des instruments d’encouragement
 
-1 L’aide financière liée au succès se calcule en fonction du succès d’un film (film de
+###### Art. 19 Subsidiarité de l’aide fédérale
 
-référence) auprès du public, dans les salles ainsi que du succès obtenu à travers des
-participations à des festivals internationaux.
-2 Les aides financières sont accordées sous forme de bonifications aux personnes qui
-ont participé à un film de référence; elles peuvent être réinvesties dans un nouveau
-projet de film sous un délai déterminé.
-3 Les critères de réinvestissement des bonifications sont énoncés dans l’annexe 1,
+<sup>1</sup> Quiconque dépose une demande d’aide financière à l’OFC doit apporter la preuve que cette aide est nécessaire à la réalisation du projet et que toutes les autres possibilités de financement sont épuisées.
 
-ch. 2.2.
-Art. 14
+<sup>2</sup> Le requérant doit prendre une part appropriée au financement des projets et des activités pour lesquels il demande une aide financière.
 
-Aide liée au site
+<sup>3</sup>
 
-1 Pour bénéficier d’aides financières liées au site (promotion du site), un film doit
+La part des apports propres attendus se calcule en fonction:
 
-être réalisé pour l’essentiel en Suisse.
-2 Seuls les longs métrages réalisés pour l’essentiel en Suisse peuvent bénéficier
+- a. de ce qui peut raisonnablement être exigé du requérant, en particulier en fonction de sa situation économique, et
+- b. des bénéfices que celui-ci peut attendre de l’exploitation du projet.
 
-d’une aide liée au site.
-3 On entend par films réalisés pour l’essentiel en Suisse:
+###### Art. 20[^27] Coordination entre contributions à des projets <br>et contributions structurelles
 
-a.
+Le bénéficiaire d’une contribution structurelle de l’OFC pour une activité d’intérêt public ne peut déposer d’autres demandes d’aides financières selon la présente ordonnance.
 
-les films de fiction suisses dont 80 % du budget de réalisation est dépensé en
-Suisse et dont les coûts imputables atteignent 400 000 francs au minimum;
+###### Art. 21 Coordination entre différents instruments d’encouragement
 
-b.
+<sup>1</sup> Il n’est possible de faire valoir une même dépense comme imputable qu’une seule fois. L’art. 27, al. 4, est réservé.
 
-les films documentaires suisses dont 60 % du budget de réalisation est dépensé en Suisse et dont les coûts imputables atteignent 200 000 francs au
-minimum;
+<sup>2</sup> Les instruments d’encouragement de la création cinématographique suisse peuvent être cumulés sur le même projet dans les limites des montants maxima respectifs applicables.
 
-c.
+<sup>3</sup>
 
-les films de fiction réalisés en coproduction internationale et dont les coûts
-imputables en Suisse atteignent 400 000 francs au minimum;
+Les instruments d’encouragement suivants de la présente ordonnance peuvent être cumulés dans les limites des montants maxima applicables avec des aides financières de l’OPICin[^28]:[^29]
 
-d.
+- a. les aides financières destinées à l’encouragement sélectif du cinéma et les réinvestissements de bonifications issues de l'aide liée au succès selon la présente ordonnance d’une part, et les aides financières sélectives pour le développement de projets selon l’OPICin d’autre part;
+- b.[^30] les contributions structurelles ou les contributions à des projets destinées à encourager la culture cinématographique et la formation continue selon la présente ordonnance d’une part, et les aides financières selon l’OPICin d’autre part.
 
-les films documentaires réalisés en coproduction internationale et dont les
-coûts imputables en Suisse atteignent 200 000 francs au minimum.
+###### Art. 22 Procédures en cas de demandes pour instruments non cumulables
 
-4 Les films doivent de surcroît remplir les conditions suivantes:
+<sup>1</sup> Si des demandes concernant un même projet sont déposées pour plusieurs instruments d’encouragement non cumulables ou si l’instrument ou le domaine d’encouragement n’est pas mentionné dans la demande, l’OFC décide à quel titre soutenir le projet ou de quel domaine d’encouragement celui-ci relève.
 
-a.
+<sup>2</sup> Il donne au requérant la possibilité de fournir des compléments d’information.
 
-les films de fiction doivent atteindre un budget de réalisation de 2,5 millions
-de francs au minimum et compter au moins 5 jours de tournage en Suisse;
+# Titre 3 Principes de calcul
 
-5
+## Chapitre 1 Calcul des aides financières
 
-443.113
-b.
+###### Art. 23 Plan de répartition
 
-Cinématographie
+<sup>1</sup> L’OFC distribue annuellement les moyens disponibles entre les divers domaines et instruments d’encouragement. À cet effet, il établit un plan de répartition.
 
-les films documentaires doivent atteindre un budget de réalisation de
-500 000 francs au minimum.
+<sup>2</sup> Il publie annuellement les montants maxima pouvant être alloués dans le cadre des divers domaines et instruments d’encouragement.
 
-5 Les téléfilms ne sont pas éligibles à l’aide liée au site.
+<sup>3</sup> ...[^31]
 
-Chapitre 3
-Encouragement de la diversité et de la qualité de l’offre
-cinématographique; culture cinématographique et formation continue
-Art. 15
+###### Art. 24 Part du financement fédéral
 
-Instruments d’encouragement
+<sup>1</sup> La part des aides financières fédérales ne peut dépasser 70 % des dépenses imputables.
 
-1 La Confédération encourage la diversité et la qualité de l’offre cinématographique
+<sup>2</sup> Les contributions financières ou les prestations appréciables en argent provenant d’autres services fédéraux ou de personnes, institutions ou entreprises bénéficiant de contributions structurelles de l’OFC sont prises en compte dans le calcul de la part fédérale.
 
-en allouant des aides financières sélectives aux entreprises de projection et de distribution qui contribuent de manière importante à la diversité de la programmation
-cinématographique. Dans ce domaine, les instruments d’encouragement sont en
-particulier les suivants:
-a.
+<sup>3</sup>
 
-aide à la programmation des cinémas d’art et d’essai;
+La disposition sur la part fédérale selon l’al. 1 ne s’applique pas:
 
-b.
+- a. aux aides financières versées par l’OFC dans le cadre de conventions de prestations à des institutions et organisations qui accomplissent des tâches d’exécution selon l’art. 34, al. 2, LCin;
+- b. aux contributions structurelles aux fondations «FOCAL» et «Cinémathèque Suisse»;
+- c.[^32] aux primes à la diversité visées aux art. 14*a* à 14*c*.
 
-aide à la distribution de films d’art et d’essai internationaux.
+###### Art. 25 Aides financières de l’encouragement sélectif
 
-2 La Confédération encourage la culture cinématographique en Suisse en allouant
+<sup>1</sup> Les aides financières de l’encouragement sélectif s’élèvent au maximum à 50 % des dépenses imputables.
 
-des aides financières sélectives à des organisations de culture cinématographique et
-à des projets particulièrement novateurs dans le domaine de la culture cinématographique. Dans ce domaine, les instruments d’encouragement sont en particulier les
-suivants:
-a.
+<sup>2</sup> Lorsque des bonifications de l’aide liée au succès sont réinvesties dans un projet, la part de l’aide financière de l’encouragement sélectiv ne peut excéder 50 % des dépenses imputables non couvertes par les bonifications. Cette disposition ne s’applique pas aux aides financières à la réalisation de coproductions entre la Suisse et l’étranger.
 
-aide aux activités qui contribuent à faire connaître la création cinématographique suisse et aident à sa promotion;
+###### Art. 26 Aides financières liées au site
 
-b.
+<sup>1</sup>
 
-aide à la projection et à la promotion de films dans des festivals;
+L’aide financière liée au site se monte à:
 
-c.
+- a. 40 % des coûts imputables pour les films sans producteur délégué suisse et sans réalisateur suisse, à l’exception des coûts visés à l’art. 29, al. 3;
+- b. 20 % des coûts imputables et des coûts visés à l’art. 29, al. 3, pour les autres films.[^33]
 
-aide aux activités de médiation de films.
+<sup>2</sup>
 
-3 La Confédération soutient la formation continue de personnes travaillant dans la
+Pour la technique et la postproduction, l’aide financière se monte à 40 % des coûts imputables si les dépenses concernent:
 
-branche du cinéma en Suisse en allouant des contributions structurelles à la fondation de formation continue «FOCAL».
-4 Les objectifs et les indicateurs d’évaluation des instruments sont énoncés à
-l’annexe 2, ch. 1.
+- a. la location de caméras, de matériel audio, de matériel d’éclairage et de matériel de scène;
+- b. la postproduction de l’image et du son, y compris les effets spéciaux.
 
-Art. 16
+###### Art. 26a[^34] Aides financières destinées à l’encouragement de la diversité
 
-Activités et projets éligibles
+<sup>1</sup> Les aides financières destinées à l’encouragement de la diversité sont calculées sur la base de montants forfaitaires. Les montants sont calculés de manière à ce que l’aide ne dépasse pas 50 % des coûts moyens nécessairement liés à l’activité soutenue.
 
-1 Peuvent être encouragés des projets et des activités qui contribuent à la réalisation
+<sup>2</sup> Pour la distribution, l’aide financière est calculée par film. Les montants sont fixés et publiés annuellement.
 
-en Suisse des objectifs définis par le législateur. Cela comprend en particulier les
-projets et les activités visant à:
+<sup>3</sup> En ce qui concerne les entreprises de projection, les aides financières sont calculées annuellement sur la base de la composition du programme cinématographique et des programmes spéciaux réalisés.
 
-6
+## Chapitre 2 Coûts imputables
 
-a.
+###### Art. 27 Principes
 
-maintenir et renforcer en Suisse une offre cinématographique de qualité et
-aussi variée que possible aux plans culturel et linguistique;
+<sup>1</sup> Sont imputables les coûts inscrits au budget, dans la mesure où ils sont indispensables pour que le projet ou la tâche soit réalisée de façon professionnelle et en cohérence avec les objectifs visés.
 
-b.
+<sup>2</sup> Les dépenses liées aux collaborateurs techniques et artistiques sont imputables pour autant qu’elles correspondent aux directives convenues entre les partenaires sociaux ou les associations ou soient usuels dans la branche.
 
-favoriser la réflexion critique sur le cinéma;
+<sup>3</sup> Les postes budgétaires dont le montant peut être déterminé par le requérant pour lui-même et ses employés ou convenu avec le réalisateur et le scénariste sont imputables pour autant qu’ils ne dépassent pas les proportions habituelles. Cela comprend en particulier le paiement des droits, les honoraires et les salaires du scénariste, du réalisateur et du producteur et les coûts administratifs de la production.
 
-c.
+<sup>4</sup> Si un projet de film ou une activité a déjà bénéficié d’un soutien dans une phase antérieure du projet, les coûts engendrés et leur financement doivent être indiqués dans une rubrique séparée.
 
-sensibiliser les enfants et les jeunes au cinéma;
+<sup>5</sup> Les coûts précédant le dépôt de la demande (coûts préliminaires) peuvent être pris en compte dans la mesure où ils répondent à une nécessité et sont opportuns. La contribution fédérale demandée ne peut toutefois pas excéder le montant des coûts auxquels il faut s’attendre entre le dépôt de la demande et l’achèvement du projet.
 
-Encouragement du cinéma. O du DFI
+###### Art. 28 Encouragement de la création cinématographique suisse
 
-443.113
+S’agissant de l’encouragement sélectif de la création cinématographique suisse et de l’aide liée au succès, sont imputables les coûts indispensables aux stades du développement et de la réalisation du projet de film et au stade de l’exploitation du film, en particulier:[^35]
 
-d.
+- a. pour l’écriture du traitement et du scénario: l’indemnisation de droits préexistants, les honoraires et les salaires de l’auteur et les frais liés;
+- b. pour le développement de projet: les coûts préliminaires, les honoraires et les salaires liés au développement artistique et au développement de la production du projet sur la base d’un scénario ou d’un document servant de base au tournage jusqu’à ce que le projet soit assez mûr pour passer à la réalisation, ainsi que les frais liés;
+- c. pour la préparation du tournage: les honoraires et les salaires d’immédiat avant-tournage des collaborateurs artistiques et de la production;
+- d. pour la réalisation: les coûts préliminaires, les honoraires, salaires et frais nécessaires à la préparation et à la mise en oeuvre des travaux de tournage, les coûts du prémontage ainsi que du suivi et de l’achèvement artistique et technique du projet jusque et avec la copie de la version définitive dans les langues originales prévues et la copie destinée à être conservée par la fondation «Cinémathèque Suisse»;
+- e. pour la postproduction: les coûts à partir du prémontage encore nécessaires pour les finitions techniques par des tiers;
+- f.[^36] pour la distribution et la diffusion: les frais pour les mesures de promotion ainsi que pour les mesures de médiation destinées à des groupes cibles, notamment la publicité, d’autres mesures en lien avec l’exploitation en salle telles que le sous-titrage et l’audiodescription, des événements spéciaux ou des projections encadrées;
+- g.[^37] ...
 
-faciliter l’accès aux films suisses et aux informations sur la création cinématographique suisse actuelle et sur le patrimoine cinématographique suisse;
+###### Art. 29 Promotion du site
 
-e.
+<sup>1</sup> S’agissant de la promotion du site, ne sont imputables que les coûts de réalisation en Suisse engagés par le requérant pour des prestations artistiques, techniques et logistiques fournies par des tiers.
 
-renforcer l’innovation et la capacité de développement dans le domaine de la
-création cinématographique suisse;
+<sup>2</sup>
 
-f.
+Sont imputables les coûts pour des prestations qui:
 
-favoriser la formation continue dans les métiers de l’audiovisuel.
+- a. sont réalisées après le dépôt de la demande;
+- b. portent exclusivement sur le projet cinématographique concerné, et
+- c.
+  sont apportées par des personnes ou des entreprises qui:
+  - 1. ont leur domicile ou leur siège en Suisse au moment où la prestation est fournie, et
+  - 2. sont indépendantes sur les plans personnel, financier et organisationnel par rapport au requérant et aux entreprises de production participantes.
 
-2 Les aides financières sont allouées selon les critères de qualité énoncés à l’annexe
+<sup>3</sup>
 
-1, ch. 2.
-Art. 17
+Si le film n’a pas obtenu d’aide financière sélective à la réalisation et que les conditions énoncées aux al. 1 et 2, let. b et c, sont remplies, les coûts suivants sont également imputables:
 
-Institutions et entreprises éligibles
+- a. honoraires du scénariste jusqu’à hauteur de 3 % des coûts de réalisation, mais jusqu’à 50 000 francs au plus;
+- b. coûts de préparation occasionnés jusqu’à hauteur de 5 % des coûts de réalisation, mais jusqu’à 50 000 francs au plus.[^38]
 
-1 Seules des institutions et des entreprises privées peuvent solliciter des aides finan-
+<sup>4</sup>
 
-cières destinées à promouvoir la diversité de l’offre, la culture cinématographique et
-la formation continue.
-2 Seules des institutions et des entreprises qui remplissent régulièrement des tâches
-d’intérêt public peuvent solliciter des contributions structurelles.
-3 Les
+Ne sont pas imputables les coûts suivants:
 
-aides financières destinées à promouvoir la culture cinématographique ne
-peuvent être sollicitées que par des institutions et des entreprises qui:
-a.
+- a. les droits d’adaptation et les droits sur des œuvres préexistantes (y compris les droits musicaux);
+- b. les coûts de conseil juridique, d’assurances et de financement;
+- c. les frais de voyage et de déplacement d’acteurs de la Suisse vers l’étranger et de l’étranger en Suisse;
+- d. les cachets des acteurs et du réalisateur s’ils s’élèvent au total à plus de 15 % des coûts de réalisation;
+- e. l’infrastructure et l’administration générale (frais généraux), la réserve pour les dépenses imprévues et autres types de coûts forfaitaires.
 
-dans leurs activités, sont indépendantes, du point de vue rédactionnel comme
-du point de vue du contenu des programmes, d’entreprises qui produisent,
-cofinancent, promeuvent ou exploitent des films ou des contenus médiatiques audiovisuels, et
+## Chapitre 3 Priorités
 
-b.
+###### Art. 30 Encouragement sélectif du cinéma
 
-ne produisent, ne cofinancent ou ne promeuvent pas elles-mêmes des films
-ou des contenus médiatiques audiovisuels destinés à être exploités.
+Si les crédits alloués pour l’encouragement sélectif du cinéma ne permettent pas de couvrir l’ensemble des demandes, l’ordre d’allocation des aides se détermine en fonction de la mesure dans laquelle les critères de qualité sont remplis et de la nécessité de la contribution fédérale.
 
-Art. 18
+###### Art. 31 Encouragement du cinéma lié au succès
 
-Préservation du patrimoine cinématographique suisse
+<sup>1</sup> Si le montant total des bonifications de l’aide liée au succès d’une année civile dépasse les crédits affectés , les bonifications sont proportionnellement réduites.
 
-1 La
+<sup>2</sup> Les bonifications pour les participations aux festivals sont réduites avant celles pour l’exploitation en salle.
 
-Confédération encourage la préservation du patrimoine cinématographique
-suisse en allouant à la fondation «Cinémathèque Suisse» des contributions structurelles pour les tâches d’intérêt public suivantes:
-a.
+<sup>3</sup> La part des bonifications pour les participations aux festivals ne doit toutefois pas être inférieure à 20 % du total des bonifications allouées dans l’année civile.
 
-collection, conservation et accès au public du patrimoine audiovisuel suisse;
+###### Art. 32 Encouragement lié au site
 
-b.
+<sup>1</sup> Les aides financières liées au site sont annoncées dans l’ordre d’arrivée des demandes.
 
-restauration de films suisses;
+<sup>2</sup> L’OFC informe régulièrement sur les aides financières annoncées.
 
-c.
+<sup>3</sup> Les aides financières ne sont garanties que jusqu’à hauteur de 80 % du montant. Les 20 % restants sont alloués à la fin de l’année civile dans laquelle le décompte est présenté pour autant que le crédit affecté pour ladite année civile ne soit pas épuisé.
 
-collaboration avec des institutions contribuant à la sauvegarde du patrimoine
-audiovisuel en Suisse et à l’étranger.
+<sup>4</sup> Si les montants restants à payer dépassent le crédit affecté, ils sont réduits proportionnellement.
 
-2 Le volume des tâches et leur rétribution ainsi que la manière dont s’effectue la
-collaboration et le contrôle de l’État sont stipulés dans une convention de prestations
-entre la fondation «Cinémathèque Suisse» et l’OFC. Lors de la conclusion de cette
-convention, l’OFC veille à ce que les critères visés à l’annexe 3, ch. 2, soient respectés.
-3 Les objectifs et les indicateurs d’évaluation des instruments sont énoncés à
-l’annexe 3, ch. 1.
+###### Art. 32a[^39] Encouragement de la diversité
 
-7
+<sup>1</sup> Les primes à la diversité destinées aux entreprises de distribution sont allouées dans l’ordre d’arrivée des demandes et versées dans les limites des crédits accordés.
 
-443.113
+<sup>2</sup> Les primes à la diversité destinées aux entreprises de projection sont calculées annuellement en fonction des crédits accordés.
 
-Cinématographie
+# Titre 4 Procédure
 
-Chapitre 4
+## Chapitre 1 Règles générales de procédure
 
-Coordination des instruments d’encouragement
+### Section 1 Mise au concours
 
-Art. 19
+###### Art. 33 Mise au concours
 
-Subsidiarité de l’aide fédérale
+<sup>1</sup> L’OFC publie les mises au concours pour les domaines d’encouragement sur son site.
 
-1 Quiconque dépose une demande d’aide financière à l’OFC doit apporter la preuve
+<sup>2</sup>
 
-que cette aide est nécessaire à la réalisation du projet et que toutes les autres possibilités de financement sont épuisées.
-2 Le requérant doit prendre une part appropriée au financement des projets et des
-activités pour lesquels il demande une aide financière.
-3 La part des apports propres attendus se calcule en fonction:
+Sont mentionnés dans la mise au concours:
 
-a.
+- a. le montant des crédits disponibles;
+- b. les critères d’encouragement;
+- c. le délai de dépôt des demandes;
+- d. d’autres informations concernant la procédure et le calendrier.
 
-de ce qui peut raisonnablement être exigé du requérant, en particulier en
-fonction de sa situation économique, et
+<sup>3</sup> Les aides financières destinées à encourager la culture cinématographique et la formation continue ne font l’objet d’une mise au concours publique que si plusieurs institutions et entreprises entrent en ligne de compte pour un soutien.[^40]
 
-b.
+<sup>4</sup> Les aides financières de l’aide liée au succès ne font pas l’objet d’une mise au concours.[^41]
 
-des bénéfices que celui-ci peut attendre de l’exploitation du projet.
+### Section 2 Demande
 
-Art. 20
-
-Coordination entre aide à des projets et aide structurelle
-
-Le bénéficiaire d’une aide structurelle de l’OFC pour une activité d’intérêt public ne
-peut déposer d’autres demandes de contribution structurelle ou de contribution à un
-projet selon la présente ordonnance.
-Art. 21
-
-Coordination entre différents instruments d’encouragement
-
-1 Il n’est possible de faire valoir une même dépense comme imputable qu’une seule
-
-fois. L’art. 27, al. 4, est réservé.
-2 Les instruments d’encouragement de la création cinématographique suisse peuvent
-
-être cumulés sur le même projet dans les limites des montants maxima respectifs
-applicables.
-3 Les instruments d’encouragement de la présente ordonnance et de l’OPICin5 qui
-
-sont mentionnés ci-après peuvent être cumulés dans les limites des montants maxima applicables:
-a.
-
-les aides financières destinées à l’encouragement sélectif du cinéma et les
-réinvestissements de bonifications issues de l'aide liée au succès selon la
-présente ordonnance d’une part, et les aides financières sélectives pour le
-développement de projets selon l’OPICin d’autre part;
-
-b.
-
-les contributions structurelles ou à des projets destinées à encourager la diversité et la qualité de l’offre cinématographique, la culture cinématographique ou la formation continue selon la présente ordonnance d’une part, et
-les aides financières selon l’OPICin d’autre part.
-
-Art. 22
-
-Procédures en cas de demandes pour instruments non cumulables
-
-1 Si des demandes concernant un même projet sont déposées pour plusieurs instru-
-
-ments d’encouragement non cumulables ou si l’instrument ou le domaine d’encou5
-
-8
-
-RS 443.122
-
-Encouragement du cinéma. O du DFI
-
-443.113
-
-ragement n’est pas mentionné dans la demande, l’OFC décide à quel titre soutenir le
-projet ou de quel domaine d’encouragement celui-ci relève.
-2 Il donne au requérant la possibilité de fournir des compléments d’information.
-
-Titre 3
-Chapitre 1
-
-Principes de calcul
-Calcul des aides financières
-
-Art. 23
-
-Plan de répartition
-
-1 L’OFC distribue annuellement les moyens disponibles entre les divers domaines et
-
-instruments d’encouragement. À cet effet, il établit un plan de répartition.
-2 Il publie annuellement les montants maxima pouvant être alloués dans le cadre des
-
-divers domaines et instruments d’encouragement.
-3 Les contributions forfaitaires ne peuvent excéder 10 000 francs.
-
-Art. 24
-
-Part du financement fédéral
-
-1 La part des aides financières fédérales ne peut dépasser 70 % des dépenses impu-
-
-tables.
-2 Les contributions financières ou les prestations appréciables en argent provenant
-
-d’autres services fédéraux ou de personnes, institutions ou entreprises bénéficiant de
-contributions structurelles de l’OFC sont prises en compte dans le calcul de la part
-fédérale.
-3 La disposition sur la part fédérale selon l’al. 1 ne s’applique pas:
-
-a.
-
-aux aides financières versées par l’OFC dans le cadre de conventions de
-prestations à des institutions et organisations qui accomplissent des tâches
-d’exécution selon l’art. 34, al. 2, LCin;
-
-b.
-
-aux contributions structurelles aux fondations «FOCAL» et «Cinémathèque
-Suisse».
-
-Art. 25
-
-Aides financières de l’encouragement sélectif
-
-1 Les aides financières de l’encouragement sélectif s’élèvent au maximum à 50 %
-
-des dépenses imputables.
-2 Lorsque des bonifications de l’aide liée au succès sont réinvesties dans un projet, la
-
-part de l’aide financière de l’encouragement sélectiv ne peut excéder 50 % des
-dépenses imputables non couvertes par les bonifications. Cette disposition ne
-s’applique pas aux aides financières à la réalisation de coproductions entre la Suisse
-et l’étranger.
-Art. 26
-
-Aides financières liées au site
-
-1 L’aide financière liée au site se monte à 20 % des coûts imputables.
-
-9
-
-443.113
-
-Cinématographie
-
-2 Pour la technique et la postproduction, l’aide financière se monte à 40 % des coûts
-
-imputables si les dépenses concernent:
-a.
-
-la location de caméras, de matériel audio, de matériel d’éclairage et de matériel de scène;
-
-b.
-
-la postproduction de l’image et du son, y compris les effets spéciaux.
-
-Chapitre 2
-
-Coûts imputables
-
-Art. 27
-
-Principes
-
-1 Sont imputables les coûts inscrits au budget, dans la mesure où ils sont indispen-
-
-sables pour que le projet ou la tâche soit réalisée de façon professionnelle et en
-cohérence avec les objectifs visés.
-2 Les dépenses liées aux collaborateurs techniques et artistiques sont imputables
-
-pour autant qu’elles correspondent aux directives convenues entre les partenaires
-sociaux ou les associations ou soient usuels dans la branche.
-3 Les postes budgétaires dont le montant peut être déterminé par le requérant pour
-lui-même et ses employés ou convenu avec le réalisateur et le scénariste sont imputables pour autant qu’ils ne dépassent pas les proportions habituelles. Cela comprend
-en particulier le paiement des droits, les honoraires et les salaires du scénariste, du
-réalisateur et du producteur et les coûts administratifs de la production.
-4 Si un projet de film ou une activité a déjà bénéficié d’un soutien dans une phase
-
-antérieure du projet, les coûts engendrés et leur financement doivent être indiqués
-dans une rubrique séparée.
-5 Les coûts précédant le dépôt de la demande (coûts préliminaires) peuvent être pris
-en compte dans la mesure où ils répondent à une nécessité et sont opportuns. La
-contribution fédérale demandée ne peut toutefois pas excéder le montant des coûts
-auxquels il faut s’attendre entre le dépôt de la demande et l’achèvement du projet.
-
-Art. 28
-
-Encouragement de la création cinématographique suisse
-
-S’agissant de l’encouragement sélectif de la création cinématographique suisse et de
-l’aide liée au succès, sont imputables les coûts indispensables à chaque phase du
-projet, que ce soit au stade du développement et de la réalisation du projet de film ou
-de son exploitation, en particulier:
-
-10
-
-a.
-
-pour l’écriture du traitement et du scénario: l’indemnisation de droits préexistants, les honoraires et les salaires de l’auteur et les frais liés;
-
-b.
-
-pour le développement de projet: les coûts préliminaires, les honoraires et
-les salaires liés au développement artistique et au développement de la production du projet sur la base d’un scénario ou d’un document servant de base
-au tournage jusqu’à ce que le projet soit assez mûr pour passer à la réalisation, ainsi que les frais liés;
-
-Encouragement du cinéma. O du DFI
-
-443.113
-
-c.
-
-pour la préparation du tournage: les honoraires et les salaires d’immédiat
-avant-tournage des collaborateurs artistiques et de la production;
-
-d.
-
-pour la réalisation: les coûts préliminaires, les honoraires, salaires et frais
-nécessaires à la préparation et à la mise en oeuvre des travaux de tournage,
-les coûts du prémontage ainsi que du suivi et de l’achèvement artistique et
-technique du projet jusque et avec la copie de la version définitive dans les
-langues originales prévues et la copie destinée à être conservée par la fondation «Cinémathèque Suisse»;
-
-e.
-
-pour la postproduction: les coûts à partir du prémontage encore nécessaires
-pour les finitions techniques par des tiers;
-
-f.
-
-pour la distribution: les frais pour les mesures de promotion, notamment la
-publicité ou d’autres mesures en lien avec l’exploitation en salle, notamment
-les frais de sous-titrage ou de l’audiodescription;
-
-g.
-
-pour la diffusion: les frais aux mesures de promotion, notamment la publicité ou toute autre mesure en lien avec l’exploitation d’un film hors les salles,
-notamment les frais de sous-titrage ou de l’audiodescription.
-
-Art. 29
-
-Promotion du site
-
-1 S’agissant de la promotion du site, ne sont imputables que les coûts de réalisation
-
-en Suisse engagés par le requérant pour des prestations artistiques, techniques et
-logistiques fournies par des tiers.
-2 Sont imputables les coûts pour des prestations qui:
-
-a.
-
-sont réalisées après le dépôt de la demande;
-
-b.
-
-portent exclusivement sur le projet cinématographique concerné, et
-
-c.
-
-sont apportées par des personnes ou des entreprises qui:
-1. ont leur domicile ou leur siège en Suisse au moment où la prestation est
-fournie, et
-2. sont indépendantes sur les plans personnel, financier et organisationnel
-par rapport au requérant et aux entreprises de production participantes.
-
-3 Si le film n’a pas obtenu d’aide financière sélective à la réalisation, les coûts suivants sont également imputables:
-
-a.
-
-honoraires du scénariste jusqu’à hauteur de 3 % des coûts de réalisation,
-mais jusqu’à 50 000 francs au plus;
-
-b.
-
-honoraires du producteur jusqu’à hauteur de 5 % des coûts de réalisation,
-mais jusqu’à 50 000 francs au plus.
-
-4 Ne sont pas imputables les coûts suivants:
-
-a.
-
-les droits d’adaptation et les droits sur des œuvres préexistantes (y compris
-les droits musicaux);
-
-b.
-
-les coûts de conseil juridique, d’assurances et de financement;
-
-11
-
-443.113
-
-Cinématographie
-
-c.
-
-les frais de voyage et de déplacement d’acteurs de la Suisse vers l’étranger et
-de l’étranger en Suisse;
-
-d.
-
-les cachets des acteurs et du réalisateur s’ils s’élèvent au total à plus de 15 %
-des coûts de réalisation;
-
-e.
-
-l’infrastructure et l’administration générale (frais généraux), la réserve pour
-les dépenses imprévues et autres types de coûts forfaitaires.
-
-Chapitre 3
-
-Priorités
-
-Art. 30
-
-Encouragement sélectif du cinéma
-
-Si les crédits alloués pour l’encouragement sélectif du cinéma ne permettent pas de
-couvrir l’ensemble des demandes, l’ordre d’allocation des aides se détermine en
-fonction de la mesure dans laquelle les critères de qualité sont remplis et de la nécessité de la contribution fédérale.
-Art. 31
-
-Encouragement du cinéma lié au succès
-
-1 Si le montant total des bonifications de l’aide liée au succès d’une année civile
-
-dépasse les crédits affectés , les bonifications sont proportionnellement réduites.
-2 Les bonifications pour les participations aux festivals sont réduites avant celles
-
-pour l’exploitation en salle.
-3 La part des bonifications pour les participations aux festivals ne doit toutefois pas
-
-être inférieure à 20 % du total des bonifications allouées dans l’année civile.
-Art. 32
-
-Encouragement lié au site
-
-1 Les aides financières liées au site sont annoncées dans l’ordre d’arrivée des de-
-
-mandes.
-2 L’OFC informe régulièrement sur les aides financières annoncées.
-3 Les aides financières ne sont garanties que jusqu’à hauteur de 80 % du montant.
-
-Les 20 % restants sont alloués à la fin de l’année civile dans laquelle le décompte est
-présenté pour autant que le crédit affecté pour ladite année civile ne soit pas épuisé.
-4 Si les montants restants à payer dépassent le crédit affecté, ils sont réduits propor-
-
-tionnellement.
-
-12
-
-Encouragement du cinéma. O du DFI
-
-Titre 4
-Chapitre 1
-Section 1
-
-Procédure
-Règles générales de procédure
-Mise au concours
-
-Art. 33
-
-Mise au concours
-
-443.113
-
-1 L’OFC publie les mises au concours pour les domaines d’encouragement sur son
-
-site.
-2 Sont mentionnés dans la mise au concours:
-
-a.
-
-le montant des crédits disponibles;
-
-b.
-
-les critères d’encouragement;
-
-c.
-
-le délai de dépôt des demandes;
-
-d.
-
-d’autres informations concernant la procédure et le calendrier.
-
-3 Les aides financières destinées à encourager la diversité et la qualité de l’offre
-
-cinématographique, la culture cinématographique et la formation continue ne font
-l’objet d’une mise au concours publique que si plusieurs institutions et entreprises
-entrent en ligne de compte pour un soutien.
-4 Les aides financières de l’encouragement lié au succès et de l’encouragement lié
-
-au site ne font pas l’objet d’une mise au concours.
-
-Section 2
-
-Demande
-
-Art. 34
-
-Principe
+###### Art. 34 Principe
 
 Les aides financières sont allouées sur la base de demandes présentées à l’OFC.
-Art. 35
 
-Dossiers à déposer
+###### Art. 35 Dossiers à déposer
 
-Les demandes doivent contenir toutes les indications nécessaires à l’évaluation du
-dossier, en particulier le budget, le plan de financement et les justificatifs.
-Art. 36
+Les demandes doivent contenir toutes les indications nécessaires à l’évaluation du dossier, en particulier le budget, le plan de financement et les justificatifs.
 
-Langue
+###### Art. 36 Langue
 
-1 Les demandes et les pièces jointes doivent être présentées en allemand, en français
+<sup>1</sup> Les demandes et les pièces jointes doivent être présentées en allemand, en français ou en italien.
 
-ou en italien.
-2 Les demandes formulées en romanche doivent être présentées suffisamment tôt
+<sup>2</sup> Les demandes formulées en romanche doivent être présentées suffisamment tôt pour pouvoir être traduites avant la séance d’expertise.
 
-pour pouvoir être traduites avant la séance d’expertise.
-3 L’OFC peut prévoir dans la mise au concours le dépôt de pièces jointes en anglais.
+<sup>3</sup> L’OFC peut prévoir dans la mise au concours le dépôt de pièces jointes en anglais.
 
-Art. 37
+###### Art. 37 Dépôt
 
-Dépôt
+<sup>1</sup> Les demandes doivent être déposées suffisamment de temps avant la réalisation du projet pour lequel une aide est sollicitée.
 
-1 Les demandes doivent être déposées suffisamment de temps avant la réalisation du
+<sup>2</sup> Le délai de dépôt est tenu lorsque, au plus tard à la date de l’échéance, la demande et les pièces jointes sont parvenues à l’OFC ou ont été confiées, pour être transmises à l’OFC, à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse.
 
-projet pour lequel une aide est sollicitée.
-13
+<sup>3</sup> En cas de dépôt par voie électronique, le formulaire de demande doit être muni d’une signature personnelle.[^42]
 
-443.113
+###### Art. 38 Mode de communication en cas de dépôt par voie électronique
 
-Cinématographie
+<sup>1</sup> Lorsqu’une demande est déposée par voie électronique, l’OFC communique avec le requérant via l’adresse e-mail indiquée par celui-ci.
 
-2 Le délai de dépôt est tenu lorsque, au plus tard à la date de l’échéance, la demande
+<sup>2</sup> Les décisions pouvant faire l’objet d’un recours sont toujours communiquées au requérant sous la forme écrite.
 
-et les pièces jointes sont parvenues à l’OFC ou ont été confiées, pour être transmises
-à l’OFC, à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse.
-3 En cas de dépôt par voie électronique, le formulaire de demande doit être muni
-d’une signature personnelle. Un exemplaire de l’ensemble du dossier de demande
-est à remettre à l’OFC par courrier postal.
+###### Art. 39 Examen préliminaire
 
-Art. 38
+<sup>1</sup> L’OFC vérifie si la demande et les pièces jointes sont complètes.
 
-Mode de communication en cas de dépôt par voie électronique
+<sup>2</sup>
 
-1 Lorsqu’une demande est déposée par voie électronique, l’OFC communique avec
+L’OFC vérifie en outre si:
 
-le requérant via l’adresse e-mail indiquée par celui-ci.
-2 Les décisions pouvant faire l’objet d’un recours sont toujours communiquées au
+- a. les conditions juridiques pour l’examen du dossier sont réunies;
+- b. le requérant satisfait aux conditions formelles requises;
+- c. le requérant a satisfait aux obligations relatives à d’autres procédures liées à l’encouragement du cinéma.
 
-requérant sous la forme écrite.
-Art. 39
+<sup>3</sup> L’OFC peut exiger des informations ou des justificatifs supplémentaires.
 
-Examen préliminaire
+###### Art. 40 Complément, rectification et renvoi
 
-1 L’OFC vérifie si la demande et les pièces jointes sont complètes.
-2 L’OFC vérifie en outre si:
+<sup>1</sup> Si l’OFC constate des lacunes mineures durant l’examen préliminaire, il offre au requérant la possibilité de compléter ou de rectifier son dossier.
 
-a.
+<sup>2</sup> Si les critères formels d’éligibilité ne sont pas remplis, il peut renvoyer la demande au requérant sans entrer en matière.
 
-les conditions juridiques pour l’examen du dossier sont réunies;
+<sup>3</sup> Le requérant peut exiger une décision formelle pouvant faire l’objet d’un recours.
 
-b.
+### Section 3 Expertise
 
-le requérant satisfait aux conditions formelles requises;
+###### Art. 41 Compétences
 
-c.
+<sup>1</sup> L’OFC examine les demandes.[^43]
 
-le requérant a satisfait aux obligations relatives à d’autres procédures liées à
-l’encouragement du cinéma.
+<sup>2</sup> Quand une demande porte sur un domaine pour lequel il existe un comité de la Commission d’experts pour l’encouragement du cinéma, l’OFC lui confie l’examen des demandes sur le fond.
 
-3 L’OFC peut exiger des informations ou des justificatifs supplémentaires.
+<sup>3</sup> Il fait évaluer les demandes d’aide sélective par des experts s’il ne possède pas les connaissances requises pour traiter le sujet.
 
-Art. 40
+<sup>4</sup> L’OFC informe le requérant lors de la mise au concours ou au cas par cas de la procédure d’évaluation prévue et de l’identité des personnes participant à l’expertise. Il donne au requérant la possibilité de faire valoir des motifs de récusation.
 
-Complément, rectification et renvoi
+###### Art. 42 Récusation et exclusion de la participation à une expertise
 
-1 Si l’OFC constate des lacunes mineures durant l’examen préliminaire, il offre au
+<sup>1</sup>
 
-requérant la possibilité de compléter ou de rectifier son dossier.
-2 Si les critères formels d’éligibilité ne sont pas remplis, il peut renvoyer la demande
-au requérant sans entrer en matière.
-3 Le requérant peut exiger une décision formelle pouvant faire l’objet d’un recours.
+Sont considérés comme ayant un intérêt personnel ou une opinion préconçue en rapport à une demande déterminée au sens de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^44] en particulier les experts qui:
 
-Section 3
+- a. sont directement et personnellement concernés par une décision à prendre;
+- b. sont habilités dans une autre fonction à prendre une décision sur le projet ou la tâche à soutenir, ou
+- c. exercent, ont exercé ou vont exercer une fonction artistique, technique ou organisationnelle dans le projet ou la tâche à soutenir.
 
-Expertise
+<sup>2</sup>
 
-Art. 41
+Les experts sont considérés comme ayant un intérêt personnel ou une opinion préconçue au sens de l’art. 10 PA pour l’ensemble des demandes d’une mise au concours s’ils:
 
-Compétences
+- a. ont eux-mêmes déposé une demande pour la mise au concours correspondante;
+- b. sont directement et personnellement concernés par une décision à prendre;
+- c. sont habilités dans une autre fonction à prendre une décision sur un des projets ou une des tâches pour lesquels la demande a été déposée;
+- d. pourraient se trouver dans un conflit d’intérêts du fait de leur situation d’employé de l’entreprise requérante ou de leur présence dans un organe ou une fonction dirigeante de cette entreprise, ou
+- e. sont particulièrement proches d’une personne qui remplit les conditions visées aux let. a à c.
 
-1 L’OFC examine les demandes sur le fond.
-2 Quand une demande porte sur un domaine pour lequel il existe un comité de la
+<sup>3</sup> Les experts considérés comme ayant un intérêt personnel ou une opinion préconçue sur une demande déterminée se récusent pendant la durée des délibérations concernant cette demande.
 
-Commission d’experts pour l’encouragement du cinéma, l’OFC lui confie l’examen
-des demandes sur le fond.
-3 Il fait évaluer les demandes d’aide sélective par des experts s’il ne possède pas les
+<sup>4</sup> Les experts considérés comme ayant un intérêt personnel ou une opinion préconçue pour l’ensemble des demandes d’une mise au concours ne peuvent officier comme expert pour la mise au concours donnée.
 
-connaissances requises pour traiter le sujet.
-14
-
-Encouragement du cinéma. O du DFI
-
-443.113
-
-4 L’OFC informe le requérant lors de la mise au concours ou au cas par cas de la
-
-procédure d’évaluation prévue et de l’identité des personnes participant à l’expertise.
-Il donne au requérant la possibilité de faire valoir des motifs de récusation.
-Art. 42
-
-Récusation et exclusion de la participation à une expertise
-
-1 Sont considérés comme ayant un intérêt personnel ou une opinion préconçue en
-
-rapport à une demande déterminée au sens de l’art. 10 de la loi fédérale du
-20 décembre 1968 sur la procédure administrative (PA)6 en particulier les experts
-qui:
-a.
-
-sont directement et personnellement concernés par une décision à prendre;
-
-b.
-
-sont habilités dans une autre fonction à prendre une décision sur le projet ou
-la tâche à soutenir, ou
-
-c.
-
-exercent, ont exercé ou vont exercer une fonction artistique, technique ou
-organisationnelle dans le projet ou la tâche à soutenir.
-
-2 Les experts sont considérés comme ayant un intérêt personnel ou une opinion
-
-préconçue au sens de l’art. 10 PA pour l’ensemble des demandes d’une mise au
-concours s’ils:
-a.
-
-ont eux-mêmes déposé une demande pour la mise au concours correspondante;
-
-b.
-
-sont directement et personnellement concernés par une décision à prendre;
-
-c.
-
-sont habilités dans une autre fonction à prendre une décision sur un des projets ou une des tâches pour lesquels la demande a été déposée;
-
-d.
-
-pourraient se trouver dans un conflit d’intérêts du fait de leur situation
-d’employé de l’entreprise requérante ou de leur présence dans un organe ou
-une fonction dirigeante de cette entreprise, ou
-
-e.
-
-sont particulièrement proches d’une personne qui remplit les conditions visées aux let. a à c.
-
-3 Les experts considérés comme ayant un intérêt personnel ou une opinion précon-
-
-çue sur une demande déterminée se récusent pendant la durée des délibérations
-concernant cette demande.
-4 Les experts considérés comme ayant un intérêt personnel ou une opinion précon-
-
-çue pour l’ensemble des demandes d’une mise au concours ne peuvent officier
-comme expert pour la mise au concours donnée.
-Art. 43
-
-Commission d’experts pour l’encouragement du cinéma:
-organisation et tâches
+###### Art. 43 Commission d’experts pour l’encouragement du cinéma: organisation et tâches
 
 Les demandes d’aides financières sélectives destinées à la création cinématographique suisse sont évaluées par une commission d’experts subdivisée dans les comités suivants chargés des tâches énoncées ci-dessous:
-6
 
-RS 172.021
+- a. «Fiction»: expertise des demandes d’aide financière à l’écriture d’un scénario, au développement d’un projet ou à la réalisation d’un film de fiction;
+- b. «Documentaire»: expertise des demandes d’aide financière au développement d’un projet ou à la réalisation d’un film documentaire;
+- c. «Animation»: expertise des demandes d’aide financière à l’écriture d’un scénario, au développement d’un projet ou à la réalisation d’un film d’animation;
+- d.[^45] «Exploitation et diversité»: expertise des demandes d’aide financière à l’exploitation de films.
 
-15
+###### Art. 44 Commission d’experts pour l’encouragement du cinéma: composition des comités et exigences
 
-443.113
+<sup>1</sup> Les comités «Fiction» et «Documentaire» siègent chacun dans deux compositions différentes de cinq personnes et le comité «Animation» dans deux compositions de trois personnes. Les comités sont recomposés tous les deux ans.
 
-Cinématographie
+<sup>2</sup> Les comités «Fiction», «Documentaire» et «Animation» siègent à tour de rôle dans la même composition sous réserve des dispositions sur la récusation et des empêchements.[^46]
 
-a.
+<sup>3</sup>
 
-«Fiction»: expertise des demandes d’aide financière à l’écriture d’un scénario, au développement d’un projet ou à la réalisation d’un film de fiction;
+L’OFC veille en particulier à ce que, dans la composition des comités «Fiction», «Documentaire» et «Animation», l’expérience et les compétences suivantes soient en particulier représentées:
 
-b.
+- a. production: compétences et expérience dans la production de films du genre concerné sur les plans national et international;
+- b.[^47] réalisation et scénario: compétences et expérience dans la réalisation de films du genre concerné, dans la dramaturgie et dans l’écriture de scénarios et de documents servant au tournage;
+- c. technique: compétences et expérience dans la mise en œuvre et l’organisation techniques;
+- d. exploitation: compétences et expérience dans la distribution, la diffusion ou la programmation de films et connaissance des festivals.
 
-«Documentaire»: expertise des demandes d’aide financière au développement d’un projet ou à la réalisation d’un film documentaire;
+<sup>4</sup> Le comité «Exploitation et diversité» est composé de trois personnes. Celles-ci doivent disposer de compétences et d’expérience dans le domaine de l’exploitation sur les plans national et international.
 
-c.
+###### Art. 45 Commission d’experts pour l’encouragement du cinéma: procédure de travail dans les comités
 
-«Animation»: expertise des demandes d’aide financière à l’écriture d’un
-scénario, au développement d’un projet ou à la réalisation d’un film
-d’animation;
+<sup>1</sup> L’OFC détermine le calendrier des séances, assure le secrétariat des comités et prend part aux séances avec voix consultative.
 
-d.
+<sup>2</sup> Il met à la disposition des comités les pièces du dossier pour la préparation de leurs séances.
 
-«Exploitation et diversité»: expertise des demandes d’aide financière à
-l’exploitation dans et en dehors des salles de cinéma.
+<sup>3</sup> L’OFC peut inviter les requérants à lui fournir des renseignements et peut solliciter des expertises supplémentaires.
 
-Art. 44
+<sup>4</sup> À la suite des délibérations et après les votes, les comités adressent une recommandation à l’OFC. Outre l’acceptation ou le rejet d’un projet, ils peuvent proposer son renvoi pour qu’il soit remanié. Ils peuvent également recommander une aide financière pour ce remaniement.
 
-Commission d’experts pour l’encouragement du cinéma:
-composition des comités et exigences
+<sup>5</sup> Le résultat des délibérations est consigné par écrit et les motifs succinctement résumés.
 
-1 Les comités «Fiction» et «Documentaire» siègent chacun dans deux compositions
-différentes de cinq personnes et le comité «Animation» dans deux compositions de
-trois personnes. Les comités sont recomposés tous les deux ans.
-2 Les comités siègent à tour de rôle dans la même composition sous réserve des
-dispositions sur la récusation et des empêchements.
-3 L’OFC veille en particulier à ce que, dans la composition des comités «Fiction»,
+<sup>6</sup> Les membres des comités sont tenus de garder le secret sur le déroulement des délibérations.
 
-«Documentaire» et «Animation», l’expérience et les compétences suivantes soient
-en particulier représentées:
-a.
+###### Art. 46 Expertise individuelle
 
-production: compétences et expérience dans la production de films du genre
-concerné sur les plans national et international;
+<sup>1</sup> Les demandes d’aides financières sélectives pour le développement de projets transmédias, pour la réalisation de coproductions sans entreprise de production déléguée suisse et pour la postproduction de films sont évaluées par un seul expert.[^48]
 
-b.
+<sup>2</sup> Chaque expert possède des compétences et de l’expérience dans les domaines de la réalisation, de la production, de la technique et de l’exploitation du genre de films pour lequel il est désigné ainsi que les compétences linguistiques requises.
 
-réalisation: compétences et expérience dans la réalisation de films du genre
-concerné, dans la dramaturgie et dans l’écriture de scénarios et de documents servant au tournage;
+<sup>3</sup> L’expert mandaté remet un rapport écrit contenant ses recommandations à l’OFC.
 
-c.
+###### Art. 46a[^49] Définition du mandat d’expertise
 
-technique: compétences et expérience dans la mise en œuvre et
-l’organisation techniques;
+Pour certains domaines d’encouragement ou certains types de projets, l’OFC peut imposer une méthode d’expertise ou un système de points, afin de standardiser l’évaluation des projets, la pondération des critères déterminants et la façon de procéder à l’expertise. Si de telles normes ont été fixées, elles sont mentionnées dans le cadre de la mise au concours.
 
-d.
+### Section 4 Décision
 
-exploitation: compétences et expérience dans la distribution, la diffusion ou
-la programmation de films et connaissance des festivals.
+###### Art. 47 Décision sur la base de l’expertise
 
-4 Le comité «Exploitation et diversité» est composé de trois personnes. Celles-ci
-doivent disposer de compétences et d’expérience dans le domaine de l’exploitation
-sur les plans national et international.
+<sup>1</sup> En règle générale, l’OFC suit la recommandation du comité ou de la personne mandatée comme expert. Il est tenu de motiver une décision divergente.
 
-Art. 45
+<sup>2</sup> L’OFC communique avec sa décision le résultat de l’expertise au requérant.
 
-Commission d’experts pour l’encouragement du cinéma: procédure
-de travail dans les comités
+###### Art. 48 Déclaration d’intention
 
-1 L’OFC détermine le calendrier des séances, assure le secrétariat des comités et
-prend part aux séances avec voix consultative.
-2 Il met à la disposition des comités les pièces du dossier pour la préparation de leurs
-séances.
-3 L’OFC peut inviter les requérants à lui fournir des renseignements et peut solliciter
+<sup>1</sup> Si des conditions doivent être remplies avant l’allocation et le paiement de l’aide financière, l’OFC assure l’aide financière dans une déclaration d’intention où sont également spécifiées ces conditions.
 
-des expertises supplémentaires.
-16
+<sup>2</sup> La déclaration d’intention a une validité de durée limitée. Si les conditions énoncées dans la déclaration d’intention ne sont pas remplies dans le délai fixé, le droit à l’encouragement s’éteint.
 
-Encouragement du cinéma. O du DFI
+<sup>3</sup> L’ayant droit peut déposer par écrit, avant l’échéance du délai, une demande motivée de prolongation du délai. La demande doit préciser l’état d’avancement du projet et attester que le projet ou la tâche peut être mené à bien dans le nouveau délai imparti.
 
-443.113
+<sup>4</sup> Lorsque la réalisation paraît improbable ou que les moyens financiers ne peuvent rester liés plus longtemps, l’OFC rejette la demande de prolongation du délai.
 
-4 À la suite des délibérations et après les votes, les comités adressent une recom-
+<sup>5</sup> Si une nouvelle demande d’aide financière est formulée pour le même projet, l’OFC peut subordonner son approbation à l’établissement d’une nouvelle expertise.
 
-mandation à l’OFC. Outre l’acceptation ou le rejet d’un projet, ils peuvent proposer
-son renvoi pour qu’il soit remanié. Ils peuvent également recommander une aide
-financière pour ce remaniement.
-5 Le résultat des délibérations est consigné par écrit et les motifs succinctement
-résumés.
-6 Les membres des comités sont tenus de garder le secret sur le déroulement des
+###### Art. 49 Demande de paiement
 
-délibérations.
-Art. 46
+<sup>1</sup>
 
-Expertise individuelle
+L’OFC alloue l’aide financière annoncée si le requérant présente, pendant la durée de validité de la déclaration d’intention, une demande de paiement contenant les données définitives et attestant que:
 
-1 Les demandes d’aides financières sélectives pour le développement de projets
+- a. les conditions énoncées dans la déclaration d’intention sont remplies;
+- b. la réalisation du projet est assurée et qu’elle est imminente;
+- c. les conditions juridiques de l’allocation sont remplies.
 
-transmédias, pour la réalisation de coproductions sans entreprise de production
-déléguée suisse et pour la postproduction de films sont évaluées par un seul expert.7
-2 Chaque expert possède des compétences et de l’expérience dans les domaines de la
+<sup>2</sup> Si les conditions de fait ont changé depuis l’établissement de la déclaration d’intention, il faut le signaler dans la demande de paiement. L’OFC se prononce sur l’allocation, l’adaptation ou le refus de l’aide financière sans demander de nouvelle expertise, à moins qu’il ne possède pas les connaissances requises pour traiter le sujet.
 
-réalisation, de la production, de la technique et de l’exploitation du genre de films
-pour lequel il est désigné ainsi que les compétences linguistiques requises.
-3 L’expert mandaté remet un rapport écrit contenant ses recommandations à l’OFC.
+###### Art. 50 Utilisation des aides financières
 
-Art. 46a8
+<sup>1</sup> Les aides financières ne peuvent être affectées qu’aux fins auxquelles elles ont été allouées.
 
-Définition du mandat d’expertise
+<sup>2</sup> Sont déterminantes les données figurant dans la demande d’aide ou les données et les documents déclarés comme étant définitifs déposés en vue du paiement.
 
-Pour certains domaines d’encouragement ou certains types de projets, l’OFC peut
-imposer une méthode d’expertise ou un système de points, afin de standardiser
-l’évaluation des projets, la pondération des critères déterminants et la façon de
-procéder à l’expertise. Si de telles normes ont été fixées, elles sont mentionnées dans
-le cadre de la mise au concours.
+###### Art. 51 Forme de la décision
 
-Section 4
+<sup>1</sup> L’approbation est notifiée au moyen d’une décision formelle. Si l’approbation de la demande n’est subordonnée à aucune condition ou charge, il est renoncé à la motivation et à l’indication des voies de droit, conformément à l’art. 35, al. 3, PA[^50].
 
-Décision
+<sup>2</sup> Lorsque l’OFC rejette la demande ou ne l’approuve qu’en partie, le requérant peut exiger dans un délai de 30 jours à compter de la réception de la communication la notification d’une décision formelle.
 
-Art. 47
+###### Art. 52 Conventions de prestations
 
-Décision sur la base de l’expertise
+<sup>1</sup> Des contributions structurelles peuvent être allouées dans le cadre de conventions de prestations pluriannuelles selon l’art. 10 LCin à des institutions et à des entreprises travaillant de manière permanente pour permettre à celles-ci de pouvoir planifier et atteindre leurs objectifs sur le long terme.
 
-1 En règle générale, l’OFC suit la recommandation du comité ou de la personne
+<sup>2</sup> Les conventions de prestations définissent les objectifs à atteindre, les indicateurs permettant de mesurer la progression vers les objectifs, ainsi que leur évaluation. Ils définissent si nécessaire le montant des tâches subventionnées, l’obligation d’établir des rapports et de présenter des comptes ainsi que le montant et les modalités des contributions structurelles à accorder par la Confédération. Elles peuvent contenir des dispositions relatives à la collaboration entre les institutions et entreprises bénéficiant d’un soutien et d’autres institutions.
 
-mandatée comme expert. Il est tenu de motiver une décision divergente.
-2 L’OFC communique avec sa décision le résultat de l’expertise au requérant.
+<sup>3</sup> La compétence budgétaire des Chambres fédérales demeure réservée.
 
-Art. 48
+###### Art. 53 Nouvelle présentation d’une demande rejetée
 
-Déclaration d’intention
+<sup>1</sup> Lorsqu'une demande d’aide sélective à l’écriture d’un scénario, au développement d’un projet ou à la réalisation d’un projet de film a été rejetée, la demande peut être soumise une seconde fois si elle a subi un remaniement essentiel portant sur les points critiqués.
 
-1 Si des conditions doivent être remplies avant l’allocation et le paiement de l’aide
+<sup>2</sup> Les demandes remaniées doivent être déposées dans les 18 mois à compter de la communication du rejet. L’OFC peut prolonger ce délai de six mois au plus, sur présentation d’une demande fondée.
 
-financière, l’OFC assure l’aide financière dans une déclaration d’intention où sont
-également spécifiées ces conditions.
-7
-8
+###### Art. 54 Information du public
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 1er nov. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 4323).
-Introduit par le ch. I de l’O du DFI du 1er nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4323).
+<sup>1</sup> L’OFC rend périodiquement public les noms des personnes qui ont obtenu des aides fédérales, en spécifiant les projets, les activités ou les tâches pour lesquelles une aide de la Confédération a été annoncée ou payée.
 
-17
+<sup>2</sup> Si la décision de l’OFC se fonde sur une expertise établie sur la base d’un système de points (art. 46*a*), les points obtenus par les projets, les activités ou les tâches bénéficiant d’une aide sont publiés.[^51]
 
-443.113
+### Section 5 Modifications ultérieures
 
-Cinématographie
+###### Art. 55 Obligation de demander une autorisation et obligation d‘annoncer
 
-2 La déclaration d’intention a une validité de durée limitée. Si les conditions énon-
+<sup>1</sup> L’autorisation préalable de l’OFC est requise pour toute modification du projet intervenant après la notification de la déclaration d’intention ou le paiement de l’aide et pouvant avoir des répercussions négatives en termes de qualité, menacer la réalisation ou l’exécution du projet ou entraîner des coûts supplémentaires.
 
-cées dans la déclaration d’intention ne sont pas remplies dans le délai fixé, le droit à
-l’encouragement s’éteint.
-3 L’ayant droit peut déposer par écrit, avant l’échéance du délai, une demande moti-
+<sup>2</sup> Lorsque une autorisation préalable n’est pas possible ou pas raisonnablement exigible, ces modifications doivent être soumises à l’approbation de l’OFC sitôt apportées.
 
-vée de prolongation du délai. La demande doit préciser l’état d’avancement du projet
-et attester que le projet ou la tâche peut être mené à bien dans le nouveau délai
-imparti.
-4 Lorsque la réalisation paraît improbable ou que les moyens financiers ne peuvent
+<sup>3</sup> Si les modifications n’ont pas l’approbation de l’OFC, les travaux entrepris ou les investissements consentis après la modification sont considérés comme étant effectués aux risques et périls du requérant. L’OFC décide dans quelle mesure les coûts figurant dans le décompte sont considérés comme imputables.
 
-rester liés plus longtemps, l’OFC rejette la demande de prolongation du délai.
-5 Si une nouvelle demande d’aide financière est formulée pour le même projet,
+<sup>4</sup> Une autorisation n’est pas nécessaire pour les modifications ayant déjà fait l’objet d’une information dans la demande de paiement.
 
-l’OFC peut subordonner son approbation à l’établissement d’une nouvelle expertise.
-Art. 49
+###### Art. 56 Cession et transfert d’aides financières
 
-Demande de paiement
+<sup>1</sup> Les ayants droit ne peuvent céder ou transférer une aide financière annoncée qu’avec l’approbation écrite de l’OFC. L’OFC communique son approbation à travers une nouvelle décision formelle.
 
-1 L’OFC alloue l’aide financière annoncée si le requérant présente, pendant la durée
+<sup>2</sup> L’OFC refuse son approbation si les personnes ou les entreprises concernées ne sont pas en mesure d’assurer au moins aussi bien la réalisation professionnelle du projet ou l’accomplissement de la tâche, ou si des obstacles juridiques s’y opposent.
 
-de validité de la déclaration d’intention, une demande de paiement contenant les
-données définitives et attestant que:
-a.
+<sup>3</sup> La demande d’approbation de cession ou de transfert doit être accompagnée des contrats passés entre les personnes et les entreprises concernées ainsi que d’éventuels décomptes intermédiaires.
 
-les conditions énoncées dans la déclaration d’intention sont remplies;
+### Section 6 Paiement
 
-b.
+###### Art. 57 Réserve d’approbation du crédit
 
-la réalisation du projet est assurée et qu’elle est imminente;
+Le paiement d’une aide financière annoncée s'effectue dans les limites des crédits ouverts.
 
-c.
+###### Art. 58 Modalités de paiement
 
-les conditions juridiques de l’allocation sont remplies.
+<sup>1</sup> L’OFC paye le montant de l’aide financière par tranches en fonction de l’avancement du projet ou de l’activité soutenu.
 
-2 Si
+<sup>2</sup> S’agissant des contributions à des projets, 10 % au moins de l’aide financière annoncée est retenue jusqu’à la présentation du décompte.
 
-les conditions de fait ont changé depuis l’établissement de la déclaration
-d’intention, il faut le signaler dans la demande de paiement. L’OFC se prononce sur
-l’allocation, l’adaptation ou le refus de l’aide financière sans demander de nouvelle
-expertise, à moins qu’il ne possède pas les connaissances requises pour traiter le
-sujet.
-Art. 50
+<sup>3</sup> Les tranches et les conditions à remplir pour leur paiement sont fixées dans la décision formelle ou dans la convention de prestations.
 
-Utilisation des aides financières
+###### Art. 59 Prêts
 
-1 Les aides financières ne peuvent être affectées qu’aux fins auxquelles elles ont été
+Lorsque l’aide financière est allouée sous la forme d’un prêt, les conditions attachées à ce prêt, en particulier celles relatives au remboursement, sont spécifiées dans la décision ou dans la convention de prestations.
 
-allouées.
-2 Sont déterminantes les données figurant dans la demande d’aide ou les données et
+### Section 7 Charges
 
-les documents déclarés comme étant définitifs déposés en vue du paiement.
-Art. 51
+###### Art. 60 Établissement de charges
 
-Forme de la décision
+<sup>1</sup> L’OFC peut fixer des charges dans la décision formelle ou dans le contrat de prestations.
 
-1 L’approbation est notifiée au moyen d’une décision formelle. Si l’approbation de
+<sup>2</sup> L’OFC fixe les charges dans la déclaration d’intention lorsque l’aide financière est fixée et versée en aval.
 
-la demande n’est subordonnée à aucune condition ou charge, il est renoncé à la
-motivation et à l’indication des voies de droit, conformément à l’art. 35, al. 3, PA9.
-2 Lorsque l’OFC rejette la demande ou ne l’approuve qu’en partie, le requérant peut
-exiger dans un délai de 30 jours à compter de la réception de la communication la
-notification d’une décision formelle.
+<sup>3</sup> Les coûts nécessaires à l’exécution des charges, notamment celles mentionnées aux art. 63 à 65, sont imputables.
 
-9
+<sup>4</sup> L’OFC peut libérer le bénéficiaire de charges lorsque l’exécution de ces dernières entraîne des coûts manifestement disproportionnés par rapport au montant de l’aide annoncée.
 
-18
+###### Art. 61 Inexécution des obligations
 
-RS 172.021
+<sup>1</sup> Si les charges auxquelles l’aide était assortie ne sont pas remplies, l’OFC refuse le paiement.
 
-Encouragement du cinéma. O du DFI
+<sup>2</sup> Il peut exiger la restitution intégrale ou partielle des montants déjà versés.
 
-Art. 52
+###### Art. 62 Mention de l’aide de la Confédération
 
-443.113
+<sup>1</sup> L’obtention d’une aide financière de la Confédération doit être clairement mentionnée.
 
-Conventions de prestations
+<sup>2</sup> Le logo de l’OFC doit en outre être utilisé de manière bien visible sur les exemplaires de l’œuvre, sur les programmes et lors de manifestations publiques.
 
-1 Des contributions structurelles peuvent être allouées dans le cadre de conventions
+###### Art. 62a[^52] Données statistiques
 
-de prestations pluriannuelles selon l’art. 10 LCin à des institutions et à des entreprises travaillant de manière permanente pour permettre à celles-ci de pouvoir planifier et atteindre leurs objectifs sur le long terme.
-2 Les conventions de prestations définissent les objectifs à atteindre, les indicateurs
+Le bénéficiaire d’une aide financière fédérale est tenu de donner les indications suivantes:
 
-permettant de mesurer la progression vers les objectifs, ainsi que leur évaluation. Ils
-définissent si nécessaire le montant des tâches subventionnées, l’obligation d’établir
-des rapports et de présenter des comptes ainsi que le montant et les modalités des
-contributions structurelles à accorder par la Confédération. Elles peuvent contenir
-des dispositions relatives à la collaboration entre les institutions et entreprises bénéficiant d’un soutien et d’autres institutions.
-3 La compétence budgétaire des Chambres fédérales demeure réservée.
+- a. âge, sexe et bagage professionnel des personnes participant au projet ou à l’activité subventionnée, et
+- b. salaires et honoraires des différentes fonctions concernées.
 
-Art. 53
+###### Art. 63 Obligation d’archiver
 
-Nouvelle présentation d’une demande rejetée
+<sup>1</sup> Le bénéficiaire d’une aide financière fédérale à la réalisation est tenu de faire parvenir à la fondation «Cinémathèque suisse» les fichiers de base ayant servi à la production de la version finale du film (masterfile).
 
-1 Lorsqu'une demande d’aide sélective à l’écriture d’un scénario, au développement
+<sup>2</sup> Le bénéficiaire d’une aide financière fédérale allouée pour une tâche ou une autre activité fait parvenir à l’OFC un exemplaire de l’œuvre sur support physique ou électronique, si un tel exemplaire a été établi à des fins de documentation.
 
-d’un projet ou à la réalisation d’un projet de film a été rejetée, la demande peut être
-soumise une seconde fois si elle a subi un remaniement essentiel portant sur les
-points critiqués.
-2 Les demandes remaniées doivent être déposées dans les 18 mois à compter de la
-communication du rejet. L’OFC peut prolonger ce délai de six mois au plus, sur
-présentation d’une demande fondée.
+###### Art. 64 Places de formation
 
-Art. 54
+<sup>1</sup> Un projet de long métrage de fiction bénéficiant d’un soutien à la réalisation doit offrir au moins une place de stage.
 
-Information du public
+<sup>2</sup> Deux places de formation au moins, dont une au moins réservée à une stagiaire, doivent être proposées pour les films soutenus à hauteur de plus de 500 000 francs.[^53]
 
-1 L’OFC rend périodiquement public les noms des personnes qui ont obtenu des
+###### Art. 64a[^54] Recours à des prestations techniques suisses
 
-aides fédérales, en spécifiant les projets, les activités ou les tâches pour lesquelles
-une aide de la Confédération a été annoncée ou payée.
-2 Si la décision de l’OFC se fonde sur une expertise établie sur la base d’un système
+<sup>1</sup> Si la réalisation d’un long métrage de fiction ou d’animation suisse est soutenue par une aide sélective, au moins 60 % des dépenses relatives aux prestations techniques doivent être acquises auprès d’entreprises ayant leur siège en Suisse.
 
-de points (art. 46a), les points obtenus par les projets, les activités ou les tâches
-bénéficiant d’une aide sont publiés.10
+<sup>2</sup> Ne peuvent être prises en compte que les prestations d’entreprises qui sont indépendantes, sur les plans personnel, financier et organisationnel, des entreprises de production participantes.
 
-Section 5
+<sup>3</sup>
 
-Modifications ultérieures
+Par prestations techniques on entend notamment:
 
-Art. 55
+- a. la location de caméras, de matériel audio, de matériel d’éclairage et de matériel de scène;
+- b. la postproduction de l’image et du son, y compris les effets spéciaux.
 
-Obligation de demander une autorisation et obligation d‘annoncer
+###### Art. 65 Disponibilité et accès
 
-1 L’autorisation préalable de l’OFC est requise pour toute modification du projet
+<sup>1</sup> Les films et les activités réalisés avec l’aide financière de la Confédération doivent être, dans la mesure du possible, accessibles au public. Les principes d’accessibilité pour les personnes atteintes d’un handicap doivent être respectés.
 
-intervenant après la notification de la déclaration d’intention ou le paiement de
-l’aide et pouvant avoir des répercussions négatives en termes de qualité, menacer la
-réalisation ou l’exécution du projet ou entraîner des coûts supplémentaires.
+<sup>2</sup>
 
-10
+Les films bénéficiant d’une aide à la réalisation de la Confédération doivent:
 
-Introduit par le ch. I de l’O du DFI du 1er nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4323).
+- a. être synchronisés ou sous-titrés dans au moins une autre langue nationale, et
+- b. si possible être exploités dans plusieurs régions linguistiques.
 
-19
+<sup>3</sup>
 
-443.113
+Les films tournés ou synchronisés dans une langue nationale doivent de plus être disponibles en audiodescription dans au moins une autre langue nationale:[^55]
 
-Cinématographie
+- a. les longs métrages documentaires ayant obtenu une subvention fédérale de plus de 125 000 francs;
+- b. les longs métrages de fiction ayant obtenu une subvention fédérale de plus de 300 000 francs.
 
-2 Lorsque une autorisation préalable n’est pas possible ou pas raisonnablement
-exigible, ces modifications doivent être soumises à l’approbation de l’OFC sitôt
-apportées.
-3 Si les modifications n’ont pas l’approbation de l’OFC, les travaux entrepris ou les
+###### Art. 65a[^56] Accessibilité du patrimoine cinématographique
 
-investissements consentis après la modification sont considérés comme étant effectués aux risques et périls du requérant. L’OFC décide dans quelle mesure les coûts
-figurant dans le décompte sont considérés comme imputables.
-4 Une autorisation n’est pas nécessaire pour les modifications ayant déjà fait l’objet
+Les films bénéficiant d’une aide financière fédérale à la réalisation doivent, après leur exploitation commerciale, rester accessibles au public. L’OFC peut conclure des licences non exclusives à cette fin.
 
-d’une information dans la demande de paiement.
-Art. 56
+### Section 8 Comptes et rapports
 
-Cession et transfert d’aides financières
+###### Art. 66 Remise du décompte
 
-1 Les ayants droit ne
+<sup>1</sup> Un décompte complet doit être présenté à l’OFC dans un délai de trois mois à compter de l’achèvement du projet ou de la manifestation soutenu.
 
-peuvent céder ou transférer une aide financière annoncée
-qu’avec l’approbation écrite de l’OFC. L’OFC communique son approbation à
-travers une nouvelle décision formelle.
+<sup>2</sup> S’il en reçoit la demande fondée, l’OFC peut prolonger le délai de six mois au plus.
 
-2 L’OFC refuse son approbation si les personnes ou les entreprises concernées ne
+<sup>3</sup> Lorsque, malgré un avertissement, le décompte n’a pas été présenté ou qu’il est incomplet, la décision peut être révoquée, et l’OFC peut exiger le remboursement total ou partiel des montants déjà versés.
 
-sont pas en mesure d’assurer au moins aussi bien la réalisation professionnelle du
-projet ou l’accomplissement de la tâche, ou si des obstacles juridiques s’y opposent.
-3 La demande d’approbation de cession ou de transfert doit être accompagnée des
-contrats passés entre les personnes et les entreprises concernées ainsi que
-d’éventuels décomptes intermédiaires.
+###### Art. 67 Contenu du décompte
 
-Section 6
+<sup>1</sup> Le décompte doit contenir une liste des recettes et des dépenses effectives liées au projet et mettre en regard les documents présentés pour le versement, notamment le plan de financement et le budget.
 
-Paiement
+<sup>2</sup> L’employeur joint au décompte la preuve que les contributions aux assurances sociales des employés participant au projet ont été décomptées.
 
-Art. 57
+###### Art. 68 Examen du décompte
 
-Réserve d’approbation du crédit
+<sup>1</sup> L’OFC vérifie les décomptes par sondages.
 
-Le paiement d’une aide financière annoncée s'effectue dans les limites des crédits
-ouverts.
-Art. 58
+<sup>2</sup> S’il constate des irrégularités, il peut faire réviser entièrement le décompte.
 
-Modalités de paiement
+<sup>3</sup> Lorsque l’aide financière est supérieure à 100 000 francs, un décompte vérifié par une société fiduciaire ou une personne indépendante agréée en qualité d'expert-réviseur selon la loi du 16 décembre 2005 sur la surveillance de la révision[^57] doit être présenté.
 
-1 L’OFC
+###### Art. 68a[^58] Frais de révision
 
-paye le montant de l’aide financière par tranches en fonction de
-l’avancement du projet ou de l’activité soutenu.
+S’il apparaît que le décompte est incorrect ou incomplet, les frais de la révision ordonnée par l’OFC sont assumés par le bénéficiaire de l’aide financière.
 
-2 S’agissant des contributions à des projets, 10 % au moins de l’aide financière
-annoncée est retenue jusqu’à la présentation du décompte.
-3 Les tranches et les conditions à remplir pour leur paiement sont fixées dans la
-décision formelle ou dans la convention de prestations.
+###### Art. 69 Adaptation de l’aide financière sur la base du décompte
 
-Art. 59
+<sup>1</sup>
 
-Prêts
+Si les coûts imputables effectifs sont inférieurs à ceux qui étaient annoncés dans la demande ou si d’autres facteurs déterminants pour le calcul de l’aide ont changé par rapport au contenu initial de la demande:
 
-Lorsque l’aide financière est allouée sous la forme d’un prêt, les conditions attachées
-à ce prêt, en particulier celles relatives au remboursement, sont spécifiées dans la
-décision ou dans la convention de prestations.
+- a. le montant de la dernière tranche peut être adapté en conséquence ou n’être pas versé, ou
+- b. la restitution des montants déjà versés peut être entièrement ou partiellement exigée.
 
-20
+<sup>2</sup> Une augmentation ultérieure de l’aide financière est exclue.
 
-Encouragement du cinéma. O du DFI
+###### Art. 70 Rapports
 
-Section 7
+<sup>1</sup> Le bénéficiaire d’une aide à un projet joint au décompte qu’il fait parvenir à l’OFC un exemplaire du projet dans un format courant ou atteste d’une autre manière que le projet a été réalisé comme prévu.[^59]
 
-Charges
+<sup>2</sup> Le bénéficiaire d’une contribution structurelle joint au compte d’exercice adressé à l’OFC un rapport de gestion ainsi qu’un rapport d’activité qui contient des données relatives à l’accomplissement des tâches de l’année déterminante et une auto-évaluation sur le degré d’accomplissement des objectifs et des mesures stipulés dans la convention de prestations. Les publications et les extraits de presse concernant les activités de l’institution ou de l’entreprise soutenue y sont également jointes.
 
-Art. 60
+###### Art. 70a[^60] Déclaration des paiements et des actes juridiques en cas <br>de liens d’intérêt
 
-Établissement de charges
+<sup>1</sup> Quiconque reçoit une aide financière sous la forme d’une contribution à un projet ou d’une contribution structurelle est tenu de communiquer les paiements et les actes juridiques impliquant des personnes et des entreprises avec lesquelles il existe des liens d’intérêt.
 
-443.113
+<sup>2</sup> Les paiements doivent être énumérés séparément dans les comptes concernant les différents projets soutenus ou dans les comptes annuels. Les actes juridiques sur la base desquels les paiements sont effectués doivent être décrits en détail et, si l’OFC l’exige, documentées.
 
-1 L’OFC peut fixer des charges dans la décision formelle ou dans le contrat de
+<sup>3</sup>
 
-prestations.
-2 L’OFC fixe les charges dans la déclaration d’intention lorsque l’aide financière est
+Il y a liens d’intérêt notamment lorsqu’une personne ou une entreprise:
 
-fixée et versée en aval.
-3 Les coûts nécessaires à l’exécution des charges, notamment celles mentionnées aux
+- a. fait partie de la direction de l’entreprise subventionnée ou est en mesure d’exercer d’une autre manière, notamment en raison de rapports de propriété, une influence décisive sur les activités commerciales du bénéficiaire de l’aide financière;
+- b. travaille simultanément pour d’autres personnes ou entreprises qui sont personnellement, financièrement ou structurellement liées au bénéficiaire de l’aide financière;
+- c. est en mesure d’exercer d’une autre manière une influence déterminante sur l’activité du bénéficiaire de l’aide financière, ou
+- d. entretient une relation étroite avec les personnes visées à la let. a ou est liée par des liens de parenté avec celles-ci.
 
-art. 63 à 65, sont imputables.
-4 L’OFC peut libérer le bénéficiaire de charges lorsque l’exécution de ces dernières
+<sup>4</sup> L’OFC peut exempter les associations et les fondations à but non lucratif de l’obligation de publier les liens d’intérêt si des mesures organisationnelles ou des mécanismes de contrôle interne garantissent que tout conflit d’intérêt peut être détecté à un stade précoce et que des mesures appropriées sont prises pour prévenir toute menace pour les intérêts du bénéficiaire de l’aide financière.
 
-entraîne des coûts manifestement disproportionnés par rapport au montant de l’aide
-annoncée.
-Art. 61
+## Chapitre 2 Procédure concernant les bonifications de l’aide liée au succès
 
-Inexécution des obligations
+### Section 1 Bonifications issues de l’exploitation en salle
 
-1 Si les charges auxquelles l’aide était assortie ne sont pas remplies, l’OFC refuse le
+###### Art. 71 Films de référence
 
-paiement.
-2 Il peut exiger la restitution intégrale ou partielle des montants déjà versés.
+<sup>1</sup> Les films de référence pouvant prétendre à l’obtention de bonifications issues de l’exploitation en salles sont des films suisses ou des coproductions reconnues entre la Suisse et l’étranger.
 
-Art. 62
+<sup>2</sup>
 
-Mention de l’aide de la Confédération
+Ne sont pas éligibles:
 
-1 L’obtention d’une aide financière de la Confédération doit être clairement men-
+- a. les courts métrages;
+- b. les coproductions dont les contributions artistiques et techniques suisses ne correspondent pas à la contribution financière de l’entreprise de production suisse.
 
-tionnée.
-2 Le logo de l’OFC doit en outre être utilisé de manière bien visible sur les exem-
+###### Art. 72 Personnes pouvant bénéficier de l’encouragement
 
-plaires de l’œuvre, sur les programmes et lors de manifestations publiques.
-Art. 63
+<sup>1</sup>
 
-Obligation d’archiver
+Les bonifications issues de l’exploitation en salles sont allouées aux personnes suivantes:
 
-1 Le bénéficiaire d’une aide financière fédérale à la réalisation est tenu de faire
+- a. pour le scénario: l’auteur du scénario ou du document servant au tournage;
+- b. pour la réalisation: le metteur en scène;
+- c. pour la production: l’entreprise de production;
+- d. pour la distribution: l’entreprise de distribution enregistrée;
+- e. pour la projection: l’entreprise de projection enregistrée.
 
-parvenir à la fondation «Cinémathèque suisse» les fichiers de base ayant servi à la
-production de la version finale du film (masterfile).
-2 Le bénéficiaire d’une aide financière fédérale allouée pour une tâche ou une autre
+<sup>2</sup> Les entreprises de projection gérées par des collectivités de droit public ou appartenant à de telles collectivités ainsi que les festivals et les cinémas en plein air ne peuvent obtenir des bonifications.
 
-activité fait parvenir à l’OFC un exemplaire de l’œuvre sur support physique ou
-électronique, si un tel exemplaire a été établi à des fins de documentation.
-Art. 64
+###### Art. 73 Entrées de référence
 
-Places de formation
+<sup>1</sup> Les bonifications issues de l’exploitation en salles se calculent sur la base du nombre d’entrées de référence enregistrées pour un film de référence en Suisse.
 
-1 Un projet de long métrage de fiction bénéficiant d’un soutien à la réalisation doit
+<sup>2</sup> Sont réputées entrées de référence les entrées payantes brutes par salle retenues dans le décompte hebdomadaire exploitant-distributeur. Si la somme comptabilisée par entrée est inférieure à 10 francs, le nombre des entrées de référence s’obtient en divisant par dix le montant de la recette enregistrée pour ces entrées.
 
-offrir au moins une place de stage.
-2 Deux places de stage au moins doivent être proposées pour les films soutenus à
+<sup>3</sup> Les entrées enregistrées dans des festivals de cinéma en Suisse sont prises en compte si le festival enregistre ses entrées selon un système reconnu par l’OFC et qu’il lui donne accès à tous les documents comptables relatifs aux entrées.[^61]
 
-hauteur de plus de 500 000 francs.
+<sup>4</sup> Les entrées d’entreprises de projection en mains publiques et de cinémas de plein air comptabilisées à l’égard du distributeur sont prises en compte.
 
-21
+<sup>5</sup> Si une entreprise de projection met également en vente sur Internet les films qu’elle projette, chaque achat de film compte comme une entrée de référence. L’art. 73, al. 2, s’applique au surplus.[^62]
 
-443.113
-Art. 65
+###### Art. 74 Durée d’exploitation
 
-Cinématographie
+<sup>1</sup> Le calcul des entrées de référence ne prend en compte que les entrées réalisées durant les deux ans suivant la sortie en salle. Le lancement en salles coïncide avec la première projection publique en salle de cinéma.
 
-Disponibilité et accès
+<sup>2</sup> Les entrées de référence d’une année civile qui n’ont pas été annoncées au plus tard le 31 janvier de l’année suivante ne sont plus prises en compte.
 
-1 Les films et les activités réalisés avec l’aide financière de la Confédération doivent
+<sup>3</sup> Les entrées visées à l’art. 73, al. 3, sont imputables, même si elles sont réalisées avant la sortie en salle.[^63]
 
-être, dans la mesure du possible, accessibles au public. Les principes d’accessibilité
-pour les personnes atteintes d’un handicap doivent être respectés.
-2 Les films bénéficiant d’une aide à la réalisation de la Confédération doivent:
+###### Art. 75 Pondération en fonction des régions linguistiques
 
-a.
+<sup>1</sup> Les entrées de référence en Suisse romande et en Suisse italienne comptent double.
 
-être synchronisés ou sous-titrés dans au moins une autre langue nationale, et
+<sup>2</sup> Le plafond d’entrées de référence prises en compte est de 120 000 par région linguistique pour les films de fiction et de 40 000 pour les films documentaires.
 
-b.
+<sup>3</sup> Les entrées à un festival ne sont pas pondérées en fonction de la région linguistique.[^64]
 
-si possible être exploités dans plusieurs régions linguistiques.
+###### Art. 76[^65] Nombre minimal des entrées de référence
 
-3 Les films suivants doivent de plus être disponibles en audiodescription dans au
+<sup>1</sup>
 
-moins une langue nationale:
-a.
+Pour générer des bonifications liées à l’aide au succès, un film doit atteindre au minimum le nombre d’entrées de référence pondérées suivant:
 
-les longs métrages documentaires ayant obtenu une subvention fédérale de
-plus de 125 000 francs;
+- a. films de fiction: 10 000 entrées;
+- b. films documentaires: 5000 entrées.
 
-b.
+<sup>2</sup> Le seuil est atteint par l’ajout des points de festival (art. 83) aux entrées de référence, pour autant que le film ait réalisé au moins 50 séances publiques en Suisse.
 
-les longs métrages de fiction ayant obtenu une subvention fédérale de plus
-de 300 000 francs.
+###### Art. 77 Films documentaires et films de fiction
 
-Section 8
+<sup>4</sup>
 
-Comptes et rapports
+Sont déterminantes pour la qualification de film documentaire ou film de fiction dans le cadre de l’aide liée au succès:
 
-Art. 66
+- a. s’agissant de projets ayant reçu une aide fédérale à la réalisation: les indications fournies par l’entreprise de production dans sa demande d’aide à la réalisation;
+- b. s’agissant de films présentés à des festivals importants avant leur sortie en salle: le type de festival et la qualification choisie pour la présentation en festival;
+- c. pour tous les autres films: les indications de l’entreprise de production dans le cadre de l’inscription du film.
 
-Remise du décompte
+###### Art. 78 Dispositions particulières: bonifications pour le scénario, la réalisation et la production
 
-1 Un décompte complet doit être présenté à l’OFC dans un délai de trois mois à
+<sup>1</sup>
 
-compter de l’achèvement du projet ou de la manifestation soutenu.
-2 S’il en reçoit la demande fondée, l’OFC peut prolonger le délai de six mois au
+Si le nombre minimal d’entrées de référence défini à l’art. 76 est atteint, les entrées de référence suivantes comptent double pour le calcul du montant des bonifications pour le scénario, la réalisation et la production:
 
-plus.
-3 Lorsque, malgré un avertissement, le décompte n’a pas été présenté ou qu’il est
+- a. pour les films de fiction: les 10 000 premières entrées de référence sans les points de festivals;
+- b. pour les films documentaires: les 5 000 premières entrées de référence sans les points de festivals.
 
-incomplet, la décision peut être révoquée, et l’OFC peut exiger le remboursement
-total ou partiel des montants déjà versés.
-Art. 67
+###### Art. 79 Dispositions particulières: bonifications pour la distribution
 
-Contenu du décompte
+<sup>1</sup> S’agissant du calcul des bonifications pour la distribution, les entrées cessent d’être pondérées en fonction des régions linguistiques dès que le nombre minimum d’entrées de référence est atteint.
 
-1 Le décompte doit contenir une liste des recettes et des dépenses effectives liées au
+<sup>2</sup> Les films pour lesquels des bonifications visées à l’art. 52 OPICin[^66] sont comptabilisées ne peuvent être admis comme films de référence dans le calcul de bonifications pour la distribution au titre de la présente ordonnance.[^67]
 
-projet et mettre en regard les documents présentés pour le versement, notamment le
-plan de financement et le budget.
-2 L’employeur joint au décompte la preuve que les contributions aux assurances
-
-sociales des employés participant au projet ont été décomptées.
-Art. 68
-
-Examen du décompte
-
-1 L’OFC vérifie les décomptes par sondages.
-2 S’il constate des irrégularités, il peut faire réviser entièrement le décompte.
-3 Lorsque l’aide financière est supérieure à 100 000 francs, un décompte vérifié par
-
-une société fiduciaire ou une personne indépendante agréée en qualité d'expert-
-
-22
-
-Encouragement du cinéma. O du DFI
-
-443.113
-
-réviseur selon la loi du 16 décembre 2005 sur la surveillance de la révision11 doit
-être présenté.
-Art. 69
-
-Adaptation de l’aide financière sur la base du décompte
-
-1 Si les coûts imputables effectifs sont inférieurs à ceux qui étaient annoncés dans la
-
-demande ou si d’autres facteurs déterminants pour le calcul de l’aide ont changé par
-rapport au contenu initial de la demande:
-a.
-
-le montant de la dernière tranche peut être adapté en conséquence ou n’être
-pas versé, ou
-
-b.
-
-la restitution des montants déjà versés peut être entièrement ou partiellement
-exigée.
-
-2 Une augmentation ultérieure de l’aide financière est exclue.
-
-Art. 70
-
-Rapports
-
-1 Le bénéficiaire d’une aide à un projet joint au décompte qu’il fait parvenir à l’OFC
-
-un exemplaire du projet dans un format numérique courant ou atteste d’une autre
-manière que le projet a été réalisé comme prévu.
-2 Le bénéficiaire d’une contribution structurelle joint au compte d’exercice adressé à
-
-l’OFC un rapport de gestion ainsi qu’un rapport d’activité qui contient des données
-relatives à l’accomplissement des tâches de l’année déterminante et une autoévaluation sur le degré d’accomplissement des objectifs et des mesures stipulés dans
-la convention de prestations. Les publications et les extraits de presse concernant les
-activités de l’institution ou de l’entreprise soutenue y sont également jointes.
-
-Chapitre 2
-Procédure concernant les bonifications de l’aide liée au succès
-Section 1
-Bonifications issues de l’exploitation en salle
-Art. 71
-
-Films de référence
-
-1 Les films de référence pouvant prétendre à l’obtention de bonifications issues de
-
-l’exploitation en salles sont des films suisses ou des coproductions reconnues entre
-la Suisse et l’étranger.
-2 Ne sont pas éligibles:
-
-11
-
-a.
-
-les courts métrages;
-
-b.
-
-les coproductions dont les contributions artistiques et techniques suisses ne
-correspondent pas à la contribution financière de l’entreprise de production
-suisse.
-
-RS 221.302
-
-23
-
-443.113
-Art. 72
-
-Cinématographie
-
-Personnes pouvant bénéficier de l’encouragement
-
-1 Les bonifications issues de l’exploitation en salles sont allouées aux personnes
-
-suivantes:
-a.
-
-pour le scénario: l’auteur du scénario ou du document servant au tournage;
-
-b.
-
-pour la réalisation: le metteur en scène;
-
-c.
-
-pour la production: l’entreprise de production;
-
-d.
-
-pour la distribution: l’entreprise de distribution enregistrée;
-
-e.
-
-pour la projection: l’entreprise de projection enregistrée.
-
-2 Les entreprises de projection gérées par des collectivités de droit public ou appar-
-
-tenant à de telles collectivités ainsi que les festivals et les cinémas en plein air ne
-peuvent obtenir des bonifications.
-Art. 73
-
-Entrées de référence
-
-1 Les bonifications issues de l’exploitation en salles se calculent sur la base du
-
-nombre d’entrées de référence enregistrées pour un film de référence en Suisse.
-2 Sont réputées entrées de référence les entrées payantes brutes par salle retenues
-
-dans le décompte hebdomadaire exploitant-distributeur. Si la somme comptabilisée
-par entrée est inférieure à 10 francs, le nombre des entrées de référence s’obtient en
-divisant par dix le montant de la recette enregistrée pour ces entrées.
-3 Les entrées enregistrées dans les festivals ne sont pas prises en compte.
-4 Les entrées d’entreprises de projection en mains publiques et de cinémas de plein
-
-air comptabilisées à l’égard du distributeur sont prises en compte.
-Art. 74
-
-Durée d’exploitation
-
-1 Le calcul des entrées de référence ne prend en compte que les entrées réalisées
-
-durant les deux ans suivant la sortie en salle. Le lancement en salles coïncide avec la
-première projection publique en salle de cinéma.
-2 Les entrées de référence d’une année civile qui n’ont pas été annoncées au plus
-tard le 31 janvier de l’année suivante ne sont plus prises en compte.
-
-Art. 75
-
-Pondération en fonction des régions linguistiques
-
-1 Les entrées de référence en Suisse romande et en Suisse italienne comptent double.
-2 Le plafond d’entrées de référence prises en compte est de 120 000 par région
-
-linguistique pour les films de fiction et de 40 000 pour les films documentaires.
-Art. 76
-
-Nombre minimal des entrées de référence
-
-1 Pour générer des bonifications liées à l’aide au succès, un film doit atteindre au
-
-minimum le nombre d’entrées de référence suivant:
-a.
-24
-
-films de fiction: 10 000 entrées;
-
-Encouragement du cinéma. O du DFI
-
-b.
-
-443.113
-
-films documentaires: 5 000 entrées.
-
-2 Ce nombre minimal doit être atteint:
-
-a.
-
-en comptabilisant le nombre d’entrées de référence non pondérées dans toute
-la Suisse, ou
-
-b.
-
-en comptabilisant le nombre d’entrées de référence pondérées dans la région
-linguistique qui enregistre le plus d’entrées pondérées.
-
-3 Le seuil est atteint par l’ajout des points de festival (art. 83) aux entrées de réfé-
-
-rence, pour autant que le film ait réalisé au moins 50 séances publiques au total en
-Suisse.
-Art. 77
-
-Films documentaires et films de fiction
-
-4 Sont déterminantes pour la qualification de film documentaire ou film de fiction
-
-dans le cadre de l’aide liée au succès:
-a.
-
-s’agissant de projets ayant reçu une aide fédérale à la réalisation: les indications fournies par l’entreprise de production dans sa demande d’aide à la réalisation;
-
-b.
-
-s’agissant de films présentés à des festivals importants avant leur sortie en
-salle: le type de festival et la qualification choisie pour la présentation en
-festival;
-
-c.
-
-pour tous les autres films: les indications de l’entreprise de production dans
-le cadre de l’inscription du film.
-
-Art. 78
-
-Dispositions particulières: bonifications pour le scénario, la
-réalisation et la production
-
-1 Si le nombre minimal d’entrées de référence défini à l’art. 76 est atteint, les entrées
-de référence suivantes comptent double pour le calcul du montant des bonifications
-pour le scénario, la réalisation et la production:
-
-a.
-
-pour les films de fiction: les 10 000 premières entrées de référence sans les
-points de festivals;
-
-b.
-
-pour les films documentaires: les 5 000 premières entrées de référence sans
-les points de festivals.
-
-Art. 79
-
-Dispositions particulières: bonifications pour la distribution
-
-1 S’agissant du calcul des bonifications pour la distribution, les entrées cessent d’être
-
-pondérées en fonction des régions linguistiques dès que le nombre minimum
-d’entrées de référence est atteint.
-2 Les films pour lesquels des bonifications visées à l’art. 52 OPICin12 sont compta-
-
-bilisées ne peuvent être admis comme films de référence dans le calcul de bonifications pour la distribution au titre de la présente ordonnance.
-12
-
-RS 443.122
-
-25
-
-443.113
-Art. 80
-
-Cinématographie
-
-Dispositions particulières: bonifications pour la projection
+###### Art. 80 Dispositions particulières: bonifications pour la projection
 
 S’agissant du calcul des bonifications pour la projection, il n’y a:
-a.
 
-ni pondération des entrées de référence en fonction des régions linguistiques;
+- a. ni pondération des entrées de référence en fonction des régions linguistiques;
+- b. ni seuil minimum d’entrées de référence.
 
-b.
+### Section 2 Bonifications pour les participations à des festivals internationaux
 
-ni seuil minimum d’entrées de référence.
+###### Art. 81 Films de référence
 
-Section 2
-Bonifications pour les participations à des festivals internationaux
-Art. 81
+<sup>1</sup>
 
-Films de référence
+Sont éligibles comme films de références pour des bonifications issues de la participation à un festival international ou à une compétition dotée d’un prix international les films suivants:
 
-1 Sont éligibles comme films de références pour des bonifications issues de la parti-
+- a. les films suisses;
+- b. les coproductions reconnues entre la Suisse et l’étranger avec réalisation suisse, qui sont produits sous la responsabilité d’une entreprise suisse de production.
 
-cipation à un festival international ou à une compétition dotée d’un prix international
-les films suivants:
-a.
+<sup>2</sup> L’encouragement peut aller aussi bien aux longs qu’aux courts métrages.
 
-les films suisses;
+###### Art. 82 Ayants droit
 
-b.
+- [tab] <sup>1</sup> Les bonifications vont aux personnes suivantes:
+- a. pour le scénario: l’auteur du scénario ou du document servant au tournage;
+- b. pour la réalisation: le metteur en scène;
+- c. pour la production: l’entreprise de production.
 
-les coproductions reconnues entre la Suisse et l’étranger avec réalisation
-suisse, qui sont produits sous la responsabilité d’une entreprise suisse de
-production.
+<sup>2</sup> Pour la distribution, les points de festival obtenus avant le lancement du film dans les salles sont comptabilisés jusqu’à hauteur du seuil fixé à l’art. 76, al. 1.
 
-2 L’encouragement peut aller aussi bien aux longs qu’aux courts métrages.
+###### Art. 83 Points de festival
 
-Art. 82
+<sup>1</sup> La sélection d’un film à un festival ou à une compétition internationale dotée d’un prix et la reconnaissance artistique qui lui est liée sont bonifiées de points de festival.
 
-Ayants droit
+<sup>2</sup>
 
-1 Les bonifications vont aux personnes suivantes:
+Les points de festival sont répartis de la manière suivante:
 
-a.
+- a. 20 000 points pour la participation aux sections les plus importantes de festivals internationaux de premier ordre ou à des compétitions similaires dotées des distinctions internationales les plus importantes;
+- b. 10 000 points pour la participation à des sections annexes de festivals internationaux de premier ordre ou aux sections les plus importantes de festivals internationaux majeurs;
+- c. 5000 points pour la participation à des sections annexes de festivals internationaux majeurs ou aux sections les plus importantes de festivals internationaux importants.
 
-pour le scénario: l’auteur du scénario ou du document servant au tournage;
+<sup>3</sup> Le nombre de points crédités pour un prix est le double du nombre de points crédités pour une participation.
 
-b.
+<sup>4</sup> L’OFC publie chaque année une liste qui indique dans quelle catégorie visée à l’al. 2 sont rangés les festivals, les sections des festivals, les compétitions et les prix en fonction de leur importance internationale.[^68]
 
-pour la réalisation: le metteur en scène;
+### Section 3[^69] Bases du calcul des bonifications
 
-c.
+###### Art. 84 Inscription des personnes autorisées
 
-pour la production: l’entreprise de production.
+<sup>1</sup> Pour générer des bonifications, les personnes autorisées à s’inscrire doivent procéder à une inscription unique auprès de l’OFC en communiquant leur nom, leur adresse de correspondance et, le cas échéant, leur adresse électronique. Les citoyens suisses qui ne sont pas domiciliés en Suisse sont tenus d’indiquer un domicile de notification en Suisse. Les changements sont soumis à l’obligation d’annonce (art. 88*a*, al. 1).
 
-2 Pour la distribution, les points de festival obtenus avant le lancement du film dans
+<sup>2</sup> L’OFC envoie un accusé de réception.
 
-les salles sont comptabilisés jusqu’à hauteur du seuil fixé à l’art. 76, al. 1.
-Art. 83
+###### Art. 85 à 87
 
-Points de festival
+Abrogés
 
-1 La sélection d’un film à un festival ou à une compétition internationale dotée d’un
+###### Art. 88 Calcul automatique sur la base des entrées annoncées <br>et des points de festival
 
-prix et la reconnaissance artistique qui lui est liée sont bonifiées de points de festival.
-2 Les points de festival sont répartis de la manière suivante:
+<sup>1</sup> Les entrées pour les films annoncés à ProCinema dans le cadre de l’obligation de communiquer des entreprises de distribution et de projection au sens de l’art. 24 LCin et les entrées annoncées à ProCinema par les festivals de films au sens de l’art. 73, al. 3, sont déterminantes pour le calcul des entrées de référence au sens de la section 1 du présent chapitre, moyennant vérification par l’Office fédéral de la statistique.
 
-26
+<sup>2</sup> Les invitations aux festivals saisies et publiées par la fondation «Swiss Films» et les prix remportés sont déterminants pour le calcul des points de festival au sens de la section 2 du présent chapitre.
 
-a.
+###### Art. 88a Révision des données
 
-20 000 points pour la participation aux sections les plus importantes de festivals internationaux de premier ordre ou à des compétitions similaires dotées des distinctions internationales les plus importantes;
+<sup>1</sup> Si les personnes susceptibles d’obtenir des bonifications dans une des fonctions visées à l’art. 72 sont inconnues ou si les notifications ne peuvent être délivrées, l’OFC publie le titre du film sur son site Internet et invite les ayants droit à s’annoncer dans les 10 jours.
 
-b.
+<sup>2</sup> Aucune bonification n’est calculée pour les fonctions pour lesquelles aucun ayant droit ne s’annonce ni pour les ayants droit auxquels aucune notification ne peut être remise.
 
-10 000 points pour la participation à des sections annexes de festivals internationaux de premier ordre ou aux sections les plus importantes de festivals
-internationaux majeurs;
+<sup>3</sup> Si une fonction est revendiquée par plusieurs personnes sans qu’aucune clé de répartition n’ait été signée, l’OFC fixe un délai pour qu’un accord soit trouvé.
 
-Encouragement du cinéma. O du DFI
+<sup>4</sup> Si aucune clé de répartition écrite n’est reçue dans le délai fixé, aucune bonification n’est calculée pour la fonction concernée.
 
-c.
+<sup>5</sup> Quiconque fait valoir pour un film des bonifications de l’aide liée au succès peut s’informer auprès de l’OFC jusqu’à la fin du mois de janvier de l’année suivante sur l’état des entrées et des points de festival de l’année écoulée et sur les fonctions pour lesquelles il est inscrit en tant qu’ayant droit.
 
-443.113
+<sup>6</sup> Si l’OFC ne reçoit aucune objection écrite et motivée dans les 30 jours suivant la réception des données par l’ayant droit, celles-ci sont considérées comme étant approuvées.
 
-5000 points pour la participation à des sections annexes de festivals internationaux majeurs ou aux sections les plus importantes de festivals internationaux importants.
+### Section 4 Calcul des bonifications
 
-3 Le nombre de points crédités pour un prix est le double du nombre de points crédi-
+###### Art. 89 Montants des bonifications
 
-tés pour une participation.
-4 L’OFC publie chaque année une liste qui indique, pour les sections des festivals et
+<sup>1</sup>
 
-des compétitions, à quelles catégories selon l’al. 2 elles appartiennent en fonction de
-leur importance internationale.
+Si le nombre minimal d’entrées de référence visé à l’art. 76 est atteint, les ayants droit sont crédités des montants suivants pour chaque entrée de référence et pour chaque point de festival:
 
-Section 3
+- a. 70 centimes pour le scénario, et 100 000 francs au maximum par film;
+- b. 70 centimes pour la réalisation, et 100 000 francs au maximum par film;
+- c.[^70] 4 fr. 40 pour la production, et 660 000 francs au maximum par film;
+- d. 2 francs pour la distribution, et 200 000 francs au maximum par année civile;
+- e. 3 fr. 50 pour la projection, et 6000 francs au maximum par entreprise de projection, par film et par région cinématographique, soit au total un maximum de 125 000 francs par année et par entreprise de projection.
 
-Inscription des films de référence
+<sup>2</sup> Pour les courts métrages, 15 % des montants selon l’al. 1 sont crédités aux ayants droit par point de festival.[^71]
 
-Art. 84
+<sup>3</sup> Les bonifications pour la production, la distribution et la projection sont réduites de 50 % si le réalisateur ou le producteur délégué ne sont pas suisses.
 
-Inscription
+###### Art. 90 Montants maxima
 
-1 Pour générer des bonifications, les films de référence doivent être inscrits à l’OFC.
-2 L’inscription doit contenir les données suivantes:
+<sup>1</sup>
 
-a.
+Pour le calcul des bonifications, les plafonds par film sont les suivants:
 
-le titre du film, le genre et la durée;
+- a. 150 000 entrées de référence et points de festival pour les film de fiction;
+- b. 50 000 entrées de référence et points de festival pour les films documentaires.
 
-b.
+<sup>2</sup> Si une personne peut prétendre à des bonifications à la fois pour le scénario et la réalisation, ses bonifications sont plafonnées à 150 000 francs par film.
 
-documents attestant que le film peut être qualifié de film suisse ou de coproduction et contenant en particulier des indications relatives aux coûts de production, au financement et à la participation suisse;
+###### Art. 91 Répartition des bonifications
 
-c.
+<sup>1</sup> Si plusieurs ayants droit se trouvent au sein d’une même catégorie, la bonification est répartie sur la base de la clé de répartition convenue entre eux.
 
-les ayants droit dans les catégories scénario, réalisation et production, leur
-nationalité et leur domicile;
+<sup>2</sup> S’agissant des montants maxima selon l’art. 89, les entreprises de projection liées économiquement sont traitées comme une seule entreprise.
 
-d.
+<sup>3</sup> Si les entrées de référence d’un film dépassent les seuils par région linguistique visés à l’art. 75, al. 2, les bonifications pour la projection sont réparties proportionnellement entre toutes les entreprises qui ont projeté le film.
 
-s’il y a plusieurs ayants droit par catégorie: la clé de répartition convenue
-selon l’art. 91, al. 1;
+###### Art. 92 Compte de bonifications
 
-e.
+<sup>1</sup> L’OFC ouvre un compte individuel pour chaque ayant droit inscrit et y crédite les bonifications issues de l’exploitation en salle ou en festival des films éligibles auxquels l’ayant droit a participé.
 
-indications sur le distributeur et sur d’éventuelles participations à des festivals;
+<sup>2</sup> L’OFC établit le décompte une fois par année civile et le communique aux ayants droit.
 
-f.
+###### Art. 93[^72] Expiration
 
-éventuellement un domicile de notification pour les personnes physiques de
-nationalité suisse qui ne sont pas domiciliées en Suisse.
+<sup>1</sup> La durée de validité des bonifications est de 2 ans.
 
-3 L’OFC envoie un accusé de réception.
+<sup>2</sup> Les bonifications pour lesquelles aucune demande de réinvestissement n’a été présentée avant l’expiration du délai de validité deviennent caduques.
 
-Art. 85
+###### Art. 94 Montants minima
 
-Inscription automatique
+<sup>1</sup> Les montants inférieurs à 2500 francs par ayant droit ne sont pas bonifiés.
 
-1 Un film qui a obtenu une aide à la réalisation est automatiquement inscrit pour
+<sup>2</sup> Les bonifications pour les entreprises de projection sont versées directement; les bonifications inférieures à 500 francs par entreprise de projection ne sont pas versées.
 
-l’aide liée au succès.
-2 S’il manque certaines indications, l’OFC invite le producteur à les produire.
-3 Si, malgré un rappel, les compléments d’informations ne sont pas remis à l’OFC,
+###### Art. 95[^73] Utilisation des bonifications
 
-l’entreprise de production est exclue de l’aide liée au succès pour ce film.
-4 Les participations à des festivals et les prix sont à annoncer à l’OFC avant la fin de
+<sup>1</sup>
 
-l’année civile concernée, y compris dans les cas d’une inscription automatique. Les
-inscriptions tardives ne sont plus prises en compte.
+Les ayants droit sont tenus d’investir les bonifications de l’aide liée au succès dans un nouveau projet, notamment dans:
 
-27
+- a. le développement d’un nouveau projet de film;
+- b. la réalisation, la distribution, la diffusion ou l’acquisition de droits d’un nouveau film suisse ou d’une nouvelle coproduction reconnue.
 
-443.113
-Art. 86
+<sup>2</sup> Les montants inférieurs à 2500 francs ne peuvent pas être réinvestis.
 
-Cinématographie
+<sup>3</sup> L’art. 94, al. 2, demeure réservé.
 
-Personnes autorisées à s’inscrire
+### Section 5 Réinvestissement des bonifications
 
-1 Le film de référence peut être inscrit par l’entreprise de production ou tout autre
+###### Art. 96[^74] Demande de réinvestissement
 
-personne ayant droit aux bonifications.
-2 Si le film est inscrit par un autre ayant droit que l’entreprise de production, l’inscription ne vaut que pour les bonifications de cet ayant droit.
+<sup>1</sup> Pour obtenir le paiement de bonifications, il est nécessaire de présenter une demande de réinvestissement à l’OFC.
 
-Art. 87
+<sup>2</sup> Si la bonification ne peut pas être versée parce que le projet qui doit bénéficier du réinvestissement ne remplit pas encore les conditions énoncées à l’art. 49, al. 1, l’OFC établit une déclaration d’intention de durée limitée (art. 48).
 
-Délai d’inscription
+<sup>3</sup> Un délai supérieur au délai d’échéance de 2 ans est autorisé; toutefois, le projet et l’affectation de la bonification ne pourront plus être modifiés passé le délai d’échéance.
 
-1 L’inscription du film de référence doit intervenir au plus tard la veille de la sortie
+<sup>4</sup> La déclaration d’intention peut être prolongée dans un délai de 5 ans à compter de la date de la communication de la bonification. L’art. 48, al. 2 à 4, s’applique au surplus.
 
-en salles du film.
-2 Si l’inscription est déposée après la sortie en salles du film, les entrées en salles
+<sup>5</sup> Les bonifications réservées pour un projet par une déclaration d’intention expirent après 5 ans à compter de la date de la communication de la bonification.
 
-réalisées auparavant ne sont pas prises en compte.
-Art. 88
+###### Art. 97 Avances
 
-Inscription des distributeurs et des entreprises de projection
+<sup>1</sup> Un ayant droit peut, avant toute communication au sens de l’art. 92, al. 2, demander une avance pour un réinvestissement.
 
-Pour autant qu’il remplit les critères d’un film de référence, tout film annoncé dans
-le cadre de l’obligation de communiquer des entreprises de distribution et de projection au sens de l’article 24 LCin est réputé automatiquement inscrit pour ces ayants
-droit .
+<sup>2</sup> L’avance se monte à 50 % au maximum du total probable de la bonification issue des entrées déjà comptabilisées et non pondérées ou des points obtenus dans des festivals.
 
-Section 4
+<sup>3</sup>
 
-Calcul des bonifications
+Le versement de l’avance est approuvé si:
 
-Art. 89
+- a. l’ayant droit apporte la preuve que le nombre minimal d’entrées de référence est atteint;
+- b. le film est inscrit en tant que film de référence;
+- c. il n’existe aucun doute sur le droit du requérant;
+- d. les autres dispositions relatives au réinvestissement sont remplies.
 
-Montants des bonifications
+## Chapitre 3 Règles de procédure particulières pour l’aide liée au site
 
-1 Si le nombre minimal d’entrées de référence visé à l’art. 76 est atteint, les ayants
+###### Art. 98 Inscription
 
-droit sont crédités des montants suivants pour chaque entrée de référence et pour
-chaque point de festival:
-a.
+<sup>1</sup> Avant de déposer sa demande d’aide financière au titre d’aide liée au site, le requérant doit préalablement annoncer son projet à l’OFC.
 
-70 centimes pour le scénario, et 100 000 francs au maximum par film;
+<sup>2</sup> L’inscription contient des indications sur la structure de production ou de coproduction, sur le montant probable de la contribution demandée et sur la composition probable des coûts imputables.
 
-b.
+###### Art. 99 Demande
 
-70 centimes pour la réalisation, et 100 000 francs au maximum par film;
+Dans sa demande d’aide financière au titre d’aide liée au site, le requérant doit rendre vraisemblable et dans la mesure du possible fournir la preuve que:
 
-c.
+- a. le projet à encourager remplit les critères d’éligibilité;
+- b. les coûts imputables seront dépensés en Suisse dans les proportions exigées;
+- c. 75 % du financement global du film est assuré.
 
-4 fr. 40 pour la production, et 800 000 francs au maximum par film;
+###### Art. 100 Déclaration d’intention
 
-d.
+<sup>1</sup> Si les conditions requises à l’art. 99 sont remplies, la déclaration d’intention de l’OFC fixe le montant de l’aide liée au site et assure l’allocation de 80 % de celle-ci.
 
-2 francs pour la distribution, et 200 000 francs au maximum par année civile;
+<sup>2</sup> Le montant nominal de l’aide liée au site est fixé et ne peut être augmenté après coup.
 
-e.
+###### Art. 101 Paiement
 
-3 fr. 50 pour la projection, et 6000 francs au maximum par entreprise de projection, par film et par région cinématographique, soit au total un maximum
-de 125 000 francs par année et par entreprise de projection.
+<sup>1</sup>
 
-2 Pour les courts métrages, 10 % des montants selon l’al. 1 sont crédités aux ayants
+Jusqu’à 70 % du montant annoncé sont versés au début du tournage lorsque la preuve est apportée que:[^75]
 
-droit par point de festival.
-3 Les bonifications pour la production, la distribution et la projection sont réduites de
+- a. le film est qualifié de film suisse sur la base d’une évaluation provisoire ou a obtenu des autorités compétentes une reconnaissance provisoire comme coproduction entre la Suisse et l’étranger;
+- b. 70 % au moins des coûts imputables sont garantis sur la base de contrats ou d’autres pièces équivalentes;
+- c. la réalisation du projet est entièrement garantie sur le plan financier, la part non garantie de l’aide financière devant être provisoirement substituée à travers des mises en participation de prestations propres de la production.
 
-50 % si le réalisateur ou le producteur délégué ne sont pas suisses.
+<sup>2</sup> Le paiement visé à l’al. 1 nécessite la présentation préalable de copies des justificatifs (contrats, offres confirmées, etc.) des coûts imputables. L’OFC peut en tout temps demander à consulter les originaux.
 
-28
+<sup>3</sup> Le paiement des aides liées au site intervient sous réserve que les coûts imputables soient acquittés à hauteur des montants annoncés, preuves à l’appui.
 
-Encouragement du cinéma. O du DFI
+###### Art. 102 Décompte
 
-Art. 90
+<sup>1</sup> Les coûts totaux de réalisation, leur financement et la part des dépenses réalisées qui sont imputables selon l’art. 29 doivent figurer dans le décompte.
 
-443.113
+<sup>2</sup> La part des coûts imputables auxquels s’applique le pourcentage plus élevé visé à l’art. 26, al. 2, est à mentionner séparément.
 
-Montants maxima
+<sup>3</sup> ...[^76]
 
-1 Pour le calcul des bonifications, les plafonds par film sont les suivants:
+###### Art. 103 Correction et révocation sur la base du décompte
 
-a.
+<sup>1</sup> Si les coûts imputables effectifs sont inférieurs à ceux qui étaient annoncés dans la demande, l’OFC corrige le montant de l’aide liée au site sur la base du décompte vérifié, adapte en conséquence le montant de la dernière tranche et demande le cas échéant la restitution des montants versés en trop.
 
-150 000 entrées de référence et points de festival pour les film de fiction;
+<sup>2</sup> L’aide est révoquée si les coûts imputables effectifs sont inférieurs aux montants minima visés à l’art. 14, al. 3 et 4, ou si le film achevé ne remplit pas les conditions d’allocation de l’aide liée au site.
 
-b.
+###### Art. 104 Paiement de la part non garantie
 
-50 000 entrées de référence et points de festival pour les films documentaires.
+La dernière tranche non garantie de l’aide liée au site est, dans les limites des crédits affectés, répartie proportionnellement entre les ayants droit dont le décompte vérifié a été livré dans l’année civile correspondante (art. 32, al. 3 et 4).
 
-2 Si une personne peut prétendre à des bonifications à la fois pour le scénario et la
+###### Art. 105 Mandat à des tiers
 
-réalisation, ses bonifications sont plafonnées à 150 000 francs par film.
-Art. 91
+<sup>1</sup> L’OFC confie à un service approprié le mandat de vérifier les décomptes et les justificatifs. L’art. 68*a* s’applique au surplus.[^77]
 
-Répartition des bonifications
+<sup>2</sup> Le volume du mandat, sa rétribution ainsi que la manière dont s’effectue la collaboration et le contrôle de l’État sont définis dans un contrat passé entre l’OFC et le service mandaté.
 
-1 Si plusieurs ayants droit se trouvent au sein d’une même catégorie, la bonification
+## Chapitre 4[^78] Règles de procédure particulières pour l’encouragement de la diversité
 
-est répartie sur la base de la clé de répartition convenue entre eux.
-2 S’agissant des montants maxima selon l’art. 89, les entreprises de projection liées
+###### Art. 105a Procédure pour les entreprises de distribution
 
-économiquement sont traitées comme une seule entreprise.
-3 Si les entrées de référence d’un film dépassent les seuils par région linguistique
+<sup>1</sup> Les entreprises de distribution qui demandent une prime à la diversité visée à l’art. 14*a*, al. 1, let. a et b, doivent inscrire auprès de l’OFC le film pour lequel un soutien est sollicité au plus tard le jour de sa sortie en salle.
 
-visés à l’art. 75, al. 2, les bonifications pour la projection sont réparties proportionnellement entre toutes les entreprises qui ont projeté le film.
-Art. 92
+<sup>2</sup> L’OFC examine si les critères d’éligibilité sont remplis et, le cas échéant, délivre une déclaration d’intention limitée dans le temps. L’art. 48 s’applique au surplus.
 
-Compte de bonifications
+<sup>3</sup> Le calcul de l’aide financière est effectué après la remise du décompte des projections et des entrées effectives par lieu d’exploitation. Le décompte doit parvenir à l’OFC pendant la durée de validité de la déclaration d’intention, mais au plus tard 15 mois après la sortie en salle. L’OFC peut demander des informations supplémentaires.
 
-1 L’OFC ouvre un compte individuel pour chaque ayant droit inscrit et y crédite les
+<sup>4</sup> Si le décompte parvient à l’OFC après l’expiration du délai déterminant (al. 3), l’aide financière devient caduque.
 
-bonifications issues de l’exploitation en salle ou en festival des films éligibles auxquels l’ayant droit a participé.
-2 L’OFC établit le décompte une fois par année civile et le communique aux ayants
+###### Art. 105b Procédure pour les entreprises de projection
 
-droit.
-Art. 93
+<sup>1</sup> Les entreprises de projection qui demandent une prime à la diversité visée à l’art. 14*a*, al. 1, let. c et d, doivent s’inscrire auprès de l’OFC après l’écoulement de l’année civile pour laquelle le soutien est sollicité. L’OFC publie le délai d’inscription sur son site internet.
 
-Expiration
+<sup>2</sup> Les primes à la diversité sont calculées après l’écoulement de l’année civile. L’OFC peut demander des informations supplémentaires.
 
-1 La validité des bonifications est de durée limitée. L’art. 48, al. 3 et 4, est applicable
+# Titre 5 Certificats d’origine et reconnaissances
 
-par analogie.
-2 Une extension de la validité des bonifications au-delà de deux ans est exclue.
-3 Les bonifications pour lesquelles aucune demande de réinvestissement n’a été
-présentée avant l’expiration du délai de validité viennent à échéance.
+## Chapitre 1 Certificats d’origine de films suisses
 
-Art. 94
+###### Art. 106 Auteur suisse
 
-Montants minima
+<sup>1</sup> Pour qu’un film soit considéré comme ayant été réalisé pour l’essentiel par un auteur suisse au sens de l’art. 2, al. 2, let. a, LCin, il faut au minimum que son réalisateur soit de nationalité suisse ou ait son domicile en Suisse.
 
-1 Les montants inférieurs à 2500 francs par ayant droit ne sont pas bonifiés.
-2 Les bonifications pour les entreprises de projection sont versées directement; les
-bonifications inférieures à 500 francs par entreprise de projection ne sont pas versées.
+<sup>2</sup> Sont également considérés comme auteurs au sens de l’art. 2, al. 2, LCin les scénaristes et les compositeurs de musique.
 
-29
+###### Art. 107 Producteur suisse
 
-443.113
-Art. 95
+Un film coproduit est considéré comme ayant été produit par un producteur suisse au sens de l’art. 2 al. 2, let. b, LCin si celui-ci prend à sa charge une part financière des coûts de réalisation de 50 % au moins et si il est responsable de la réalisation du film.
 
-Cinématographie
+###### Art. 108 Collaborateurs artistiques et techniques et entreprises techniques suisses
 
-Utilisation des bonifications
+<sup>1</sup> Un film est considéré comme ayant étéréalisé dans la mesure du possible par des interprètes et des techniciens de nationalité suisse ou domiciliés en Suisse et par des industries techniques établies en Suisse au sens de l’art. 2, al. 2, let. c, LCin si la proportion de ces collaborateurs et de ces industries atteint 50 % au moins.
 
-1 Les ayants droit sont tenus d’investir les bonifications de l’aide liée au succès dans
+<sup>2</sup>
 
-le développement d’un nouveau projet de film ou dans la réalisation, la distribution
-et la promotion d’un nouveau film suisse ou d’une nouvelle coproduction reconnue.
-2 L’art. 94, al. 2, demeure réservé.
+Dans des cas d’espèce dûment motivés, l’OFC peut autoriser des exceptions, en particulier pour:
 
-Section 5
+- a. les films documentaires qui, en raison de leur thème, doivent être réalisés pour l’essentiel à l’étranger, ou
+- b. lorsqu’aucune personne ou industrie adéquate n’a pu être trouvée en Suisse.
 
-Réinvestissement des bonifications
+<sup>3</sup>
 
-Art. 96
+Les critères applicables lors de la détermination de la participation suisse sont en particulier les suivants:
 
-Demande de réinvestissement
+- a. s’agissant des collaborateurs artistiques et techniques: l’attribution des postes à responsabilité;
+- b. s’agissant des industries techniques: l’attribution des travaux essentiels de production et de postproduction.
 
-Pour obtenir le paiement de bonifications, il est nécessaire de présenter une demande
-de réinvestissement à l’OFC.
-Art. 97
+<sup>4</sup> Pour déterminer la participation suisse, l’OFC peut publier un système qui attribue des points à certaines fonctions artistiques et techniques et à certains travaux techniques dans la mesure de leur contribution au genre cinématographique considéré.
 
-Avances
+<sup>5</sup> Les auteurs pris en considération en vertu de l’art. 106 et les producteurs ne sont pas pris en compte lors de la détermination de la participation suisse.
 
-1 Un ayant droit peut, avant toute communication au sens de l’art. 92, al. 2, deman-
+###### Art. 109 Demande
 
-der une avance pour un réinvestissement.
-2 L’avance se monte à 50 % au maximum du total probable de la bonification issue
+<sup>1</sup> L’OFC délivre sur demande un certificat d’origine si un film remplit les conditions énoncées à l’art. 2, al. 2, LCin.
 
-des entrées déjà comptabilisées et non pondérées ou des points obtenus dans des
-festivals.
-3 Le versement de l’avance est approuvé si:
+<sup>2</sup> La demande doit provenir de l’entreprise de production suisse.
 
-a.
+<sup>3</sup>
 
-l’ayant droit apporte la preuve que le nombre minimal d’entrées de référence
-est atteint;
+Elle contient tous les documents nécessaires à son examen, notamment:
 
-b.
+- a. la liste des collaborateurs avec indication de leur nationalité, de leur domicile et de leur fonction;
+- b. le décompte des coûts de réalisation;
+- c. un aperçu de la structure de financement;
+- d. d’éventuels contrats de coproduction avec des partenaires de production étrangers.
 
-le film est inscrit en tant que film de référence;
+###### Art. 110 Refus du certificat d’origine
 
-c.
+<sup>1</sup> Si l’OFC en arrive à la conclusion que les conditions requises pour l’établissement du certificat d’origine ne sont pas remplies, il en informe le requérant.
 
-il n’existe aucun doute sur le droit du requérant;
+<sup>2</sup> Le requérant peut demander une décision formelle sous un délai de 30 jours à compter de la réception de la communication.
 
-d.
+## Chapitre 2 Reconnaissance de coproductions entre la Suisse et l’étranger
 
-les autres dispositions relatives au réinvestissement sont remplies.
+###### Art. 111 Coproductions entre la Suisse et l’étranger
 
-Chapitre 3
+<sup>1</sup> Le rapport entre les apports de la coproduction, ou parts de financement, ainsi que la part des interprètes et techniciens suisses, ainsi que celles des entreprises techniques suisses requises pour la reconnaissance d’un film en tant que coproduction se détermine en fonction de l’accord de coproduction applicable.
 
-Règles de procédure particulières pour l’aide liée au site
+<sup>2</sup> Pour déterminer la participation des interprètes et techniciens suisses, l’OFC peut publier un système qui attribue des points à certaines fonctions artistiques et techniques et à certains travaux techniques dans la mesure de leur contribution au genre cinématographique considéré. Seule la distribution des postes à responsabilité et des travaux importants entre en ligne de compte dans la détermination de la participation.
 
-Art. 98
+<sup>3</sup> Les dispositions sur la reconnaissance d’une coproduction dans le cadre de l’accord international applicable demeurent réservées.
 
-Inscription
+###### Art. 112 Demande
 
-1 Avant de déposer sa demande d’aide financière au titre d’aide liée au site, le requé-
+<sup>1</sup> L’OFC établit une reconnaissance sur demande et après consultation des autorités étrangères concernées. Une reconnaissance comme coproduction entre la Suisse et l’étranger est établie si le film remplit les conditions énoncées dans un accord international de coproduction.
 
-rant doit préalablement annoncer son projet à l’OFC.
-2 L’inscription contient des indications sur la structure de production ou de copro-
+<sup>2</sup> L’accord de coproduction sur la base duquel s’opère la reconnaissance doit être mentionné dans la demande. Les autres données et documents nécessaires sont mentionnés dans l’accord de coproduction.
 
-duction, sur le montant probable de la contribution demandée et sur la composition
-probable des coûts imputables.
-Art. 99
+<sup>3</sup> L’OFC peut exiger des renseignements ou des justificatifs supplémentaires si nécessaire aux fins de la vérification.
 
-Demande
+###### Art. 113 Reconnaissance provisoire et définitive
 
-Dans sa demande d’aide financière au titre d’aide liée au site, le requérant doit
-rendre vraisemblable et dans la mesure du possible fournir la preuve que:
-a.
-30
+<sup>1</sup> Si la demande est déposée avant le début du tournage et s’il n’en est pas disposé autrement dans l’accord applicable, l’OFC peut établir une reconnaissance provisoire après consultation des autorités étrangères concernées.
 
-le projet à encourager remplit les critères d’éligibilité;
+<sup>2</sup> La reconnaissance définitive est établie une fois le film achevé sur la base du décompte des coûts de réalisation et des autres documents de production correspondant aux dispositions de l’accord applicable.
 
-Encouragement du cinéma. O du DFI
+###### Art. 114 Refus de la reconnaissance
 
-443.113
+<sup>1</sup> Si les conditions pour la reconnaissance comme coproduction entre la Suisse et l’étranger ne sont pas remplies ou si l’accès de la coproduction aux mesures d’encouragement nationales prévues dans l’accord applicable est restreint ou refusé, l’OFC en informe le requérant et les autorités étrangères compétentes.
 
-b.
+<sup>2</sup> Le requérant peut demander une décision formelle sous un délai de 30 jours à compter de la réception de la communication.
 
-les coûts imputables seront dépensés en Suisse dans les proportions exigées;
+# Titre 6 Dispositions finales
 
-c.
-
-75 % du financement global du film est assuré.
-
-Art. 100
-
-Déclaration d’intention
-
-1 Si les conditions requises à l’art. 99 sont remplies, la déclaration d’intention de
-
-l’OFC fixe le montant de l’aide liée au site et assure l’allocation de 80 % de celleci.
-2 Le montant nominal de l’aide liée au site est fixé et ne peut être augmenté après
-
-coup.
-Art. 101
-
-Paiement
-
-1 La moitié du montant annoncé est versée au début du tournage, lorsque la preuve
-
-est apportée que:
-a.
-
-le film est qualifié de film suisse sur la base d’une évaluation provisoire ou a
-obtenu des autorités compétentes une reconnaissance provisoire comme coproduction entre la Suisse et l’étranger;
-
-b.
-
-70 % au moins des coûts imputables sont garantis sur la base de contrats ou
-d’autres pièces équivalentes;
-
-c.
-
-la réalisation du projet est entièrement garantie sur le plan financier, la part
-non garantie de l’aide financière devant être provisoirement substituée à travers des mises en participation de prestations propres de la production.
-
-2 Le paiement visé à l’al. 1 nécessite la présentation préalable de copies des justifica-
-
-tifs (contrats, offres confirmées, etc.) des coûts imputables. L’OFC peut en tout
-temps demander à consulter les originaux.
-3 Le paiement des aides liées au site intervient sous réserve que les coûts imputables
-
-soient acquittés à hauteur des montants annoncés, preuves à l’appui.
-Art. 102
-
-Décompte
-
-1 Les coûts totaux de réalisation, leur financement et la part des dépenses réalisées
-
-qui sont imputables selon l’art. 29 doivent figurer dans le décompte.
-2 La part des coûts imputables auxquels s’applique le pourcentage plus élevé visé à
-
-l’art. 26, al. 2, est à mentionner séparément.
-3 L’exactitude du décompte doit être attestée par un réviseur ou une fiduciaire indépendant agréé au sens de la loi du 16 décembre 2005 sur la surveillance de la révision13.
-
-Art. 103
-
-Correction et révocation sur la base du décompte
-
-1 Si les coûts imputables effectifs sont inférieurs à ceux qui étaient annoncés dans la
-
-demande, l’OFC corrige le montant de l’aide liée au site sur la base du décompte
-13
-
-RS 221.302
-
-31
-
-443.113
-
-Cinématographie
-
-vérifié, adapte en conséquence le montant de la dernière tranche et demande le cas
-échéant la restitution des montants versés en trop.
-2 L’aide est révoquée si les coûts imputables effectifs sont inférieurs aux montants
-minima visés à l’art. 14, al. 3 et 4, ou si le film achevé ne remplit pas les conditions
-d’allocation de l’aide liée au site.
-
-Art. 104
-
-Paiement de la part non garantie
-
-La dernière tranche non garantie de l’aide liée au site est, dans les limites des crédits
-affectés, répartie proportionnellement entre les ayants droit dont le décompte vérifié
-a été livré dans l’année civile correspondante (art. 32, al. 3 et 4).
-Art. 105
-
-Mandat à des tiers
-
-1 L’OFC confie à un service approprié le mandat de vérifier les décomptes et les
-
-justificatifs.
-2 Le volume du mandat, sa rétribution ainsi que la manière dont s’effectue la colla-
-
-boration et le contrôle de l’État sont définis dans un contrat passé entre l’OFC et le
-service mandaté.
-
-Titre 5
-Chapitre 1
-
-Certificats d’origine et reconnaissances
-Certificats d’origine de films suisses
-
-Art. 106
-
-Auteur suisse
-
-1 Pour qu’un film soit considéré comme ayant été réalisé pour l’essentiel par un
-
-auteur suisse au sens de l’art. 2, al. 2, let. a, LCin, il faut au minimum que son réalisateur soit de nationalité suisse ou ait son domicile en Suisse.
-2 Sont également considérés comme auteurs au sens de l’art. 2, al. 2, LCin les scénaristes et les compositeurs de musique.
-
-Art. 107
-
-Producteur suisse
-
-Un film coproduit est considéré comme ayant été produit par un producteur suisse au
-sens de l’art. 2 al. 2, let. b, LCin si celui-ci prend à sa charge une part financière des
-coûts de réalisation de 50 % au moins et si il est responsable de la réalisation du
-film.
-Art. 108
-
-Collaborateurs artistiques et techniques et entreprises techniques
-suisses
-
-1 Un film est considéré comme ayant été réalisé dans la mesure du possible par des
-interprètes et des techniciens de nationalité suisse ou domiciliés en Suisse et par des
-industries techniques établies en Suisse au sens de l’art. 2, al. 2, let. c, LCin si la
-proportion de ces collaborateurs et de ces industries atteint 50 % au moins.
-
-32
-
-Encouragement du cinéma. O du DFI
-
-443.113
-
-2 Dans des cas d’espèce dûment motivés, l’OFC peut autoriser des exceptions, en
-
-particulier pour:
-a.
-
-les films documentaires qui, en raison de leur thème, doivent être réalisés
-pour l’essentiel à l’étranger, ou
-
-b.
-
-lorsqu’aucune personne ou industrie adéquate n’a pu être trouvée en Suisse.
-
-3 Les critères applicables lors de la détermination de la participation suisse sont en
-
-particulier les suivants:
-a.
-
-s’agissant des collaborateurs artistiques et techniques: l’attribution des
-postes à responsabilité;
-
-b.
-
-s’agissant des industries techniques: l’attribution des travaux essentiels de
-production et de postproduction.
-
-4 Pour déterminer la participation suisse, l’OFC peut publier un système qui attribue
-des points à certaines fonctions artistiques et techniques et à certains travaux techniques dans la mesure de leur contribution au genre cinématographique considéré.
-5 Les auteurs pris en considération en vertu de l’art. 106 et les producteurs ne sont
-
-pas pris en compte lors de la détermination de la participation suisse.
-Art. 109
-
-Demande
-
-1 L’OFC délivre sur demande un certificat d’origine si un film remplit les conditions
-
-énoncées à l’art. 2, al. 2, LCin.
-2 La demande doit provenir de l’entreprise de production suisse.
-3 Elle contient tous les documents nécessaires à son examen, notamment:
-
-a.
-
-la liste des collaborateurs avec indication de leur nationalité, de leur domicile et de leur fonction;
-
-b.
-
-le décompte des coûts de réalisation;
-
-c.
-
-un aperçu de la structure de financement;
-
-d.
-
-d’éventuels contrats de coproduction avec des partenaires de production
-étrangers.
-
-Art. 110
-
-Refus du certificat d’origine
-
-1 Si l’OFC en arrive à la conclusion que les conditions requises pour l’établissement
-
-du certificat d’origine ne sont pas remplies, il en informe le requérant.
-2 Le requérant peut demander une décision formelle sous un délai de 30 jours à
-
-compter de la réception de la communication.
-
-33
-
-443.113
-
-Cinématographie
-
-Chapitre 2
-Reconnaissance de coproductions entre la Suisse et l’étranger
-Art. 111
-
-Coproductions entre la Suisse et l’étranger
-
-1 Le rapport entre les apports de la coproduction, ou parts de financement, ainsi que
-
-la part des interprètes et techniciens suisses, ainsi que celles des entreprises techniques suisses requises pour la reconnaissance d’un film en tant que coproduction se
-détermine en fonction de l’accord de coproduction applicable.
-2 Pour déterminer la participation des interprètes et techniciens suisses, l’OFC peut
-
-publier un système qui attribue des points à certaines fonctions artistiques et techniques et à certains travaux techniques dans la mesure de leur contribution au genre
-cinématographique considéré. Seule la distribution des postes à responsabilité et des
-travaux importants entre en ligne de compte dans la détermination de la participation.
-3 Les
-
-dispositions sur la reconnaissance d’une coproduction dans le cadre de
-l’accord international applicable demeurent réservées.
-Art. 112
-
-Demande
-
-1 L’OFC établit une reconnaissance sur demande et après consultation des autorités
-
-étrangères concernées. Une reconnaissance comme coproduction entre la Suisse et
-l’étranger est établie si le film remplit les conditions énoncées dans un accord international de coproduction.
-2 L’accord de coproduction sur la base duquel s’opère la reconnaissance doit être
-
-mentionné dans la demande. Les autres données et documents nécessaires sont
-mentionnés dans l’accord de coproduction.
-3 L’OFC peut exiger des renseignements ou des justificatifs supplémentaires si
-nécessaire aux fins de la vérification.
-
-Art. 113
-
-Reconnaissance provisoire et définitive
-
-1 Si la demande est déposée avant le début du tournage et s’il n’en est pas disposé
-
-autrement dans l’accord applicable, l’OFC peut établir une reconnaissance provisoire après consultation des autorités étrangères concernées.
-2 La reconnaissance définitive est établie une fois le film achevé sur la base du
-
-décompte des coûts de réalisation et des autres documents de production correspondant aux dispositions de l’accord applicable.
-Art. 114
-
-Refus de la reconnaissance
-
-1 Si les conditions pour la reconnaissance comme coproduction entre la Suisse et
-
-l’étranger ne sont pas remplies ou si l’accès de la coproduction aux mesures
-d’encouragement nationales prévues dans l’accord applicable est restreint ou refusé,
-l’OFC en informe le requérant et les autorités étrangères compétentes.
-
-34
-
-Encouragement du cinéma. O du DFI
-
-443.113
-
-2 Le requérant peut demander une décision formelle sous un délai de 30 jours à
-
-compter de la réception de la communication.
-
-Titre 6
-
-Dispositions finales
-
-Art. 115
-
-Exécution
+###### Art. 115 Exécution
 
 L’OFC exécute la présente ordonnance.
-Art. 116
 
-Abrogation d’un autre acte
+###### Art. 116 Abrogation d’un autre acte
 
-L’ordonnance du DFI du 20 décembre 2002 sur l’encouragement du cinéma14 est
-abrogée.
-Art. 117
+L’ordonnance du DFI du 20 décembre 2002 sur l’encouragement du cinéma[^79] est abrogée.
 
-Dispositions transitoires
+###### Art. 117 Dispositions transitoires
 
-1 Les bonifications de l’aide liée au succès pour les entrées du 1er janvier 2016 au
+<sup>1</sup> Les bonifications de l’aide liée au succès pour les entrées du 1<sup>er</sup> janvier 2016 au 31 décembre 2016 sont calculées selon le droit en vigueur jusqu’au 30 juin 2016.
 
-31 décembre 2016 sont calculées selon le droit en vigueur jusqu’au 30 juin 2016.
-2 S’agissant de l’aide liée au site au sens de l’art. 14, ne sont éligibles que les films
+<sup>2</sup> S’agissant de l’aide liée au site au sens de l’art. 14, ne sont éligibles que les films dont le tournage commence après le 1<sup>er</sup> juillet 2016.
 
-dont le tournage commence après le 1er juillet 2016.
-Art. 118
+###### Art. 117a[^80] Dispositions transitoires de la modification du 18 novembre 2020
 
-Entrée en vigueur
+<sup>1</sup> S’agissant du calcul des bonifications de l’aide liée au succès, les entrées de référence visées à l’art. 73, al. 5, sont prises en compte rétroactivement à partir du 1<sup>er</sup> janvier 2020.
 
-1 La présente ordonnance entre en vigueur le 1er juillet 2016.
-2 Les annexes sont valables jusqu’au 31 décembre 2020.
+<sup>2</sup>
 
-14
+S’agissant du calcul des bonifications de l’aide liée au succès sur la base des entrées et des points de festival enregistrés entre le 1<sup>er</sup> janvier 2020 et le 31 décembre 2021, le nombre minimal d’entrées de référence et le nombre minimal de séances visés à l’article 76 est divisé de moitié; le montant à créditer par entrée de référence est augmenté de la manière suivante:
 
-[RO 2003 305, 2006 2643, 2008 5071, 2011 6431, 2013 3543 4357, 2015 2939]
+- a. pour les entreprises de distribution visées à l’art. 89, al. 1, let. d, il passe de 2 francs à 2 fr. 50.
+- b. pour les entreprises de projection visées à l’art. 89, al. 1, let. e, il passe de 3 fr. 50 à 5 francs.
 
-35
+<sup>3</sup>
 
-443.113
+S’agissant de l’aide à la distribution de films sortis en salle entre le 1<sup>er</sup> janvier 2020 et le 31 décembre 2020, le nombre minimal de spectateurs par séance visée aux annexes 1, ch. 2.1.5.2, et 2, ch. 2.1.2.2, dans leur version du 21 avril 2016 passe de dix spectateurs en moyenne à cinq spectateurs en moyenne et le nombre minimal de séances est réduit comme suit:
 
-Cinématographie
+- a.
+  pour l’aide à la distribution visée à l’annexe 2, ch. 2.1.5.3, dans sa version du 21 avril 2016:
+  - 1. 40 séances au lieu de 50 dans trois lieux en Suisse alémanique;
+  - 2. 20 séances au lieu de 25 dans deux lieux en Suisse romande;
+  - 3. 7 séances au lieu de 14 en Suisse italienne.
+- b. pour l’aide à la distribution visée à l’annexe 2, ch. 2.1.2.2, dans sa version du 21 avril 2016, 40 séances au lieu de 50.
 
-Annexe 115
-(art. 7, al. 3, 12 et 13, al. 3)
+<sup>4</sup>
 
-Régime d’encouragement concernant l’encouragement du
-cinéma suisse de 2016 à 2020
-1
-1.1
+Pour les demandes d’aide à la distribution de films sortant en salle dès le 1<sup>er</sup> janvier 2021, le droit en vigueur au 1<sup>er</sup> janvier 2021 est applicable. Pour les séances dans l’année civile 2021, le nombre minimal de spectateurs par séance visé à l’annexe 3, ch. 2.1.1.2 et 2.1.2.2, dans sa version du 18 novembre 2020 passe de dix spectateurs en moyenne à cinq spectateurs effectifs par séance. Le nombre minimal de séances visé à l’annexe 3, ch. 2.1.1.2 et 2.1.2.2, dans sa version du 18 novembre 2020 est réduit comme suit:
 
-Objectifs et indicateurs d’évaluation
-Évaluation
+- a. 40 séances au lieu de 50 dans trois lieux en Suisse alémanique;
+- b. 20 séances au lieu de 25 dans deux lieux en Suisse romande;
+- c. 7 séances au lieu de 14 en Suisse italienne.
 
-1.1.1
+###### Art. 118 Entrée en vigueur
 
-L’OFC établit périodiquement un rapport concernant la mise en œuvre des
-régimes d’encouragement et notamment la réalisation des objectifs énumérés
-ci-après pour les différents instruments d’encouragement.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2016.
 
-1.1.2
+<sup>2</sup> ...[^81]
 
-L’évaluation finale est effectuée par des spécialistes externes.
+<sup>3</sup> Les annexes ont effet jusqu’au 31 décembre 2024.[^82]
 
-1.1.3
+Annexe 1
 
-Pour la période 2016 à 2020, les domaines suivants seront évalués en priorité:
-a. mise en œuvre de l’encouragement lié au site, particulièrement en matière de promotion de coproductions;
-b. efficacité de l’aide liée au succès, particulièrement dans le domaine du
-réinvestissement des bonifications;
-c. efficacité de l’aide à l’exploitation de films, particulièrement en matière
-de nouvelles formes d’exploitation hors salles de cinéma (aide à la distribution et à la diffusion en Suisse).
+(art. 7, al. 3, 14*a*, al. 2, 15, al. 4, et 18, al. 3)
 
-1.2
+# Régimes fédéraux d’encouragement du cinéma <br>pour les années 2021 à 2024
 
-Objectifs pour la phase de développement et de réalisation
-
-1.2.1
-
-Dans la phase de développement des films (aide à l’écriture du scénario et au
-développement de projets), les objectifs de l’encouragement du cinéma
-suisse sont les suivants:
-a. donner aux réalisateurs suisses, et en particulier à la relève, la possibilité de développer des sujets de films de manière indépendante ou en collaboration avec des producteurs expérimentés;
-b. faciliter l’écriture d’un nombre suffisant de bons scénarios afin que les
-meilleurs puissent être réalisés sous forme de longs métrages en Suisse
-ou à l’étranger;
-c. optimiser le développement des projets de films à tous les stades de leur
-élaboration et donner aux réalisateurs de films documentaires la possibilité de faire des recherches approfondies;
-d. améliorer les réseaux et le savoir-faire des cinéastes suisses à travers
-des collaborations dans le cadre de projets transmédias;
-e. élargir les possibilités d’exploitation et de financement des films dans le
-cadre de projets transmédias;
-
-15
-
-36
-
-Mise à jour par le ch. I de l’O du DFI du 8 mai 2020 (Aide à la distribution de films en
-Suisse en lien avec le COVID-19), en vigueur depuis le 15 juin 2020 (RO 2020 2027).
-
-Encouragement du cinéma. O du DFI
-
-f.
-1.2.2
-
-443.113
-
-faire en sorte que le nombre de projets de films soutenus d’hommes et
-de femmes soit proportionnel au nombre de demandes des deux sexes.
-
-Les indicateurs des objectifs visés au ch. 1.2.1 sont les suivants:
-a. nombre de scénarios d’auteurs de la relève;
-b. augmentation du nombre de scénarios écrits en Suisse;
-c. nombre de projets terminés et exploités avec succès qui sont issus de
-scénarios ou de développements de projets soutenus;
-d. nombre de projets transmédias auxquels des cinéastes suisses ont participé;
-e. nombre de projets soutenus d’hommes et de femmes proportionnel au
-nombre de demandes des deux sexes.
-
-1.2.3. Au stade de la réalisation (aide à la réalisation), les objectifs de l’encouragement du cinéma suisse sont les suivants:
-a. rendre les films suisses et les coproductions accessibles au public suisse
-quel que soit le type d’exploitation et contribuer ainsi de manière importante à la qualité et à la diversité de l’offre cinématographique en
-Suisse;
-b. renforcer le libre accès aux films aux personnes atteintes d’un handicap;
-c. faire en sorte que les films suisses et les coproductions soient sélectionnés dans des festivals suisses et étrangers importants afin de donner une
-image positive du cinéma suisse;
-d. augmenter le nombre de coproductions tournées en Suisse;
-e. donner à la branche du cinéma suisse la possibilité de constituer des réseaux et d’échanger des expériences lors de la réalisation de films et
-spécialement de coproductions et renforcer la compétitivité de la place
-cinématographique suisse dans son ensemble;
-f. faire en sorte que le nombre de projets de films soutenus d’hommes et
-de femmes soit proportionnel au nombre de demandes des deux sexes.
-1.2.4
-
-Les indicateurs des objectifs visés au ch. 1.2.3 sont les suivants:
-a. nombre d’entrées et de séances en salles et de ventes sur d’autres canaux d’exploitation réalisées par des films suisses et des coproductions
-dans les différentes régions linguistiques de Suisse;
-b. nombre de films suisses en audiodescription;
-c. présence de films suisses et de coproductions avec réalisateur suisse
-dans les festivals importants et distinctions remportées dans de tels festivals;
-d. augmentation des coproductions avec réalisateur suisse soutenues;
-e. nombre de coproductions avec la Suisse selon les pays de coproduction,
-la structure de financement ainsi que les taux de participation artistiques
-et techniques;
-f. augmentation des jours de tournage en Suisse et des prestations techniques, artistiques et logistiques achetées en Suisse;
-
-37
-
-443.113
-g.
-
-Cinématographie
-
-nombre de projets soutenus d’hommes et de femmes proportionnel au
-nombre de demandes des deux sexes.
-
-1.2.5
-
-Au stade de la postproduction, l’objectif est de permettre à des longs métrages suisses prometteurs faits sans aide à la réalisation de la Confédération
-de pouvoir être exploités en salle et sur d’autres canaux d’exploitation que la
-télévision linéaire. La proportion de projets de films soutenus d’hommes et
-de femmes doit être équilibrée par rapport au nombre de demandes des deux
-sexes.
-
-1.2.6
-
-Les indicateurs des objectifs visés au ch. 1.2.5 sont les suivants:
-a. nombre de films soutenus au stade de la postproduction et qui ont enregistré plus de 10 000 entrées (films de fiction) ou de 5000 entrées (films
-documentaires) ou qui participent à des festivals suisses et étrangers
-importants;
-b. nombre de titres de films vendus ou visionnés à la demande soutenus au
-stade de la postproduction;
-c. nombre de films soutenus au stade de la postproduction et qui sont exploités dans plus d’une région linguistique;
-d. nombre de projets soutenus d’hommes et de femmes proportionnel au
-nombre de demandes des deux sexes.
-
-1.2.7
-
-L’aide liée au succès vise les objectifs suivants:
-a. donner aux auteurs et aux réalisateurs la possibilité d’écrire de façon
-autonome les traitements et les scénarios qu’ils vont réaliser;
-b. donner aux producteurs la possibilité de développer leurs projets de
-manière indépendante jusqu’au stade de la réalisation;
-c. pouvoir réinvestir les bonifications aussi vite que possible dans de
-nouveaux projets;
-d. permettre aux cinéastes suisses de travailler en toute autonomie et
-d’apporter ainsi une contribution à la diversité et à la qualité de l’offre
-suisse.
-
-1.2.8. Les indicateurs des objectifs visés au ch. 1.2.7 sont les suivants:
-a. nombre de traitements, de scénarios et de documents servant au tournage qui ont abouti à des films et ont été développés principalement
-grâce à l’aide liée au succès;
-b. nombre de projets de films réalisés grâce à l’aide liée au succès;
-c. nombre de projets réalisés uniquement avec des moyens de l’aide liée
-au succès;
-d. délai moyen entre la communication des bonifications et leur réinvestissement en fonction du type de réinvestissement;
-e. nombre d’entrées, de participations à des festivals ou de prix remportés
-à des festivals pour des films et des scénarios développés ou réalisés
-grâce à l’aide liée au succès;
-
-38
-
-Encouragement du cinéma. O du DFI
-
-f.
-
-443.113
-
-part de l’aide sélective et de l’aide liée au succès dans le financement
-de films exploités avec succès dans les salles ou ayant remporté des
-prix à des festivals importants.
-
-1.3.
-
-Objectifs au stade de l’exploitation
-
-1.3.1
-
-L’aide à la distribution et à la diffusion vise à ce que les films suisses et les
-coproductions majoritaires avec réalisation suisse soient exploités si possible
-dans plus d’une région linguistique et trouvent aussi un public sur les canaux
-d’exploitation autres que les salles (particulièrement la vidéo et la vidéo à la
-demande).
-
-1.3.2
-
-Les indicateurs des objectifs visés au ch. 1.3.1 sont les suivants:
-a. nombre de longs métrages exploités dans plusieurs régions linguistiques;
-b. nombre d’entrées payantes par séance;
-c. nombre de lieux d’exploitation par région linguistique;
-d. nombre de films bénéficiant de l’aide à la distribution exploités en
-salles et sur d’autres canaux de distribution comme la vidéo et les services numériques à la demande;
-e. nombre de films en audiodescription exploités en salles et sur d’autres
-plateformes.
-
-1.3.3
-
-Les objectifs de l’aide liée au succès sont les suivants:
-a. renforcer la création cinématographique suisse en permettant à des entreprises de distribution d’acheter des films suisses et des coproductions
-majoritaires;
-b. permettre aux entreprises de distribution suisses de réinvestir rapidement les bonifications dans de nouveaux projets de distribution;
-c. renforcer l’incitation pour les cinémas de programmer des films suisses
-de manière aussi attractive que possible;
-d. renforcer l’exploitation et la visibilité des films sur les canaux
-d’exploitation autres que les salles de cinéma, particulièrement les services numériques à la demande.
-
-1.3.4
-
-Les indicateurs des objectifs visés au ch. 1.3.3 sont les suivants:
-a. nombre d’entrées réalisées et de séances de films dont la promotion et
-l’achat ont été soutenus par une aide liée au succès;
-b. nombre d’entrées réalisées par région linguistique;
-c. délai moyen entre la communication de la bonification de distribution et
-son réinvestissement en fonction du type de réinvestissement;
-d. augmentation du nombre de projections par salle de cinéma.
-
-39
-
-443.113
-
-2
-2.1
-
-Critères
-Critères de l’encouragement sélectif
-
-2.1.1
-
-Aide à l’écriture de scénarios
-
-Cinématographie
-
-2.1.1.1 Les scénaristes suisses et les entreprises suisses de production peuvent
-solliciter une aide financière au titre de la participation aux coûts d’écriture
-du scénario et aux coûts des travaux de développement qui leur sont liés. Les
-demandes concernant des auteurs de la relève ou des auteurs femmes, ainsi
-que les demandes de personnes qui ne peuvent investir aucune bonification
-de l’aide liée au succès, ou dont les bonifications sont trop peu élevées, sont
-à privilégier.
-2.1.1.2 L’aide à l’écriture de scénario est destinée aux longs métrages de cinéma et
-d’animation.
-2.1.1.3 En matière d’aide à l’écriture de scénarios, une attention particulière sera
-portée aux critères suivants:
-a. originalité du sujet;
-b. qualité artistique et dramaturgique du traitement;
-c. qualité et cohérence de la méthode de travail envisagée;
-d. potentiel de l’idée pour un film de cinéma;
-e. nécessité et proportionnalité de la contribution demandée.
-2.1.2
-
-Aide au développement de projets
-
-2.1.2.1 Les entreprises suisses de production peuvent solliciter une aide financière
-pour les coûts de développement (concept de tournage) d’un long métrage
-documentaire, d’un film d’animation, d’une série d’animation ou d’un projet
-transmédia. Le développement des films et des séries d’animation et des projets transmédias peut être soutenu quels qu’en soient la longueur et le support d’exploitation. Les demandes concernant des films de la relève ou des
-films de réalisatrices et les demandes de personnes qui ne peuvent investir
-aucune bonification de l’aide liée au succès, ou dont les bonifications sont
-trop peu élevées, sont à privilégier.
-2.1.2.2 L’aide au développement de projets est destinée aux projets de films développés à l’initiative d’une entreprise suisse de production et sous sa responsabilité. Sont notamment pris en compte les frais de recherche et de voyage
-nécessaires, les coûts de conception et de développement artistiques du projet de film et les travaux préparatoires de la production, dans l’optique notamment du financement et de la réalisation du film. S’agissant des films
-d’animation, la réalisation d’un film pilote est éligible pour l’aide.
-2.1.2.3 En matière d’aide au développement de projets, une attention particulière
-sera portée aux critères suivants:
-a. originalité et qualité artistique du scénario ou du document servant au
-tournage;
-b. qualité et cohérence du contenu de la stratégie de développement;
-c. potentiel artistique et de production d’un film de cinéma;
-40
-
-Encouragement du cinéma. O du DFI
-
-d.
-e.
-
-443.113
-
-orientation du public cible dans le cadre de l’exploitation prévue;
-nécessité et proportionnalité de la contribution demandée.
-
-2.1.2.4 En matière d’aide au développement de projets transmédias, une attention
-particulière sera portée aux critères suivants:
-a. degré d’innovation et apport au développement du cinéma suisse;
-b. qualité de la stratégie de développement et d’exploitation;
-c. coopération entre cinéastes et autres spécialistes des médias;
-d. accès à d’autres soutiens.
-2.1.3
-
-Aide à la réalisation
-
-2.1.3.1 Les entreprises suisses de production peuvent solliciter une aide financière à
-la réalisation d’un long métrage de cinéma et à la réalisation d’un film
-d’animation ou d’un film documentaire, quels qu’en soient la longueur et le
-support d’exploitation. Les demandes concernant des réalisatrices, ainsi que
-des réalisatrices et réalisateurs de la relève, peuvent être privilégiées.
-2.1.3.2 L’aide à la réalisation est destinée en premier lieu aux films suisses et aux
-coproductions reconnues entre la Suisse et l’étranger avec réalisateur suisse
-et producteur délégué suisse. Les coproductions avec réalisateur étranger
-peuvent être soutenues pour permettre une coproduction avec un réalisateur
-suisse.
-2.1.3.3 Les coproductions ne sont en principe soutenues que si la part de collaborateurs artistiques et techniques suisses et la part des industries techniques
-suisses correspondent à la part suisse du financement.
-2.1.3.4 Les cofinancements entre la Suisse et l’étranger peuvent être encouragés
-s’ils sont autorisés dans l’accord de coproduction applicable. En cas
-d’encouragement d’un cofinancement, les critères supplémentaires suivants
-sont déterminants:
-a. rapport du projet de film avec la Suisse;
-b. motifs techniques ou artistiques qui plaident contre une participation de
-collaborateurs artistiques et techniques suisses;
-c. réciprocité en matière de cofinancement avec le pays concerné.
-2.1.3.5 L’aide à la réalisation des films de fiction se limite aux courts ou aux longs
-métrages destinés à une première exploitation en salle ou dans les festivals et
-qui ont aussi un potentiel d’exploitation hors de la télévision linéaire. Une
-attention particulière sera portée aux critères suivants:
-a. qualité artistique du scénario;
-b. degré de développement du projet;
-c. cohérence du dossier de production;
-d. cohérence artistique et technique du projet;
-e. potentiel d’exploitation;
-f. orientation du public cible dans le cadre de l’exploitation prévue;
-g contribution à la diversité de l’offre;
-
-41
-
-443.113
-h.
-i.
-
-Cinématographie
-
-nécessité et proportionnalité de la contribution demandée;
-expérience productionelle de l’équipe de production quand la contribution fédérale demandée dépasse 400 000 francs.
-
-2.1.3.6 Les projets de films d’animation peuvent être soutenus quels qu’en soient la
-longueur ou le support d’exploitation. Les projets de films d’animation ayant
-un potentiel en salle sont privilégiés. Une attention particulière sera portée
-aux critères suivants:
-a. qualité artistique et technique du projet;
-b. degré de développement du projet;
-c. cohérence du dossier de production;
-d. cohérence artistique et technique du projet;
-e. potentiel d’exploitation;
-f. orientation du public cible dans le cadre de l’exploitation prévue;
-g. contribution à la diversité de l’offre;
-h. nécessité et proportionnalité de la contribution demandée;
-i. expérience productionelle de l’équipe de production quand la contribution fédérale demandée dépasse 400 000 francs.
-2.1.3.7 Les projets de films documentaires peuvent être soutenus, quels qu’en soient
-la longueur ou le support d’exploitation. Les projets de films documentaires
-ayant un potentiel en salle sont privilégiés. Une attention particulière sera
-portée aux critères suivants:
-a. qualité artistique du document servant au tournage;
-b. degré de développement du projet;
-c. cohérence du dossier de production;
-d. cohérence artistique et technique du projet;
-e. potentiel d’exploitation;
-f. orientation du public cible dans le cadre de l’exploitation prévue;
-g. contribution à la diversité de l’offre;
-h. nécessité et proportionnalité de la contribution demandée;
-i. expérience productionelle de l’équipe de production quand la contribution fédérale demandée dépasse 200 000 francs.
-2.1.3.8 Les entreprises suisses de production peuvent solliciter le paiement anticipé
-de 15 % au maximum du montant de l’aide sélective annoncé à la réalisation
-pour préparer la réalisation d’un long métrage de fiction (préparation du
-tournage). La décision de paiement tient compte des critères suivants:
-a. existence d’une déclaration d’intention valable de l’OFC;
-b. réalisation du projet dans les six mois suivants, ou financement de
-l’ensemble du projet assuré à 50 % au moins (sans aides fédérales);
-c. plausibilité des mesures prévues.
-2.1.4. Aide à la postproduction
-
-42
-
-Encouragement du cinéma. O du DFI
-
-443.113
-
-2.1.4.1 Les entreprises suisses de production peuvent solliciter une aide financière
-pour les coûts techniques et artistiques liés à la postproduction. Sont imputables les coûts des travaux de finition du film, notamment de montage et de
-son, que les entreprises de production ne sont pas en mesure de réaliser
-elles-mêmes.
-2.1.4.2 Le soutien est destiné exclusivement aux films de cinéma de long métrage
-suisses et aux coproductions reconnues entre la Suisse et l’étranger avec réalisateur suisse qui, par ailleurs, ne bénéficient pas déjà d’un encouragement
-sélectif à la réalisation et dont l’exploitation est assurée par une entreprise de
-distribution ou de diffusion indépendante suisse. Seuls les films dont
-l’ensemble des coûts de réalisation sont inférieurs à 1 000 000 francs pour
-les films de fiction et d’animation ou inférieurs à 200 000 francs pour les
-films documentaires sont soutenus. Les films réalisés par un cinéaste de la
-relève ou par une réalisatrice peuvent être privilégiés. Seuls les coûts des
-prestations fournies et payées en Suisse sont imputables.
-2.1.4.3 En matière d’aide à la postproduction, une attention particulière sera portée
-aux critères suivants:
-a. qualité artistique du prémontage;
-b. part de la finition technique réalisée en Suisse proportionnellement aux
-dépenses du projet global;
-c. qualité et cohérence de la stratégie d’exploitation y compris toutes les
-formes d’exploitation possibles (cinéma, festival, vidéo, etc.);
-d. contribution de l’entreprise de distribution ou de diffusion;
-e. expérience de l’entreprise de distribution avec les films de ce type;
-f. potentiel d’exploitation dépassant les frontières linguistiques;
-g. nécessité et proportionnalité de la contribution demandée.
-2.1.5
-
-Aide à la distribution
-
-2.1.5.1 Les entreprises de distribution suisses peuvent solliciter une participation
-financière aux coûts de promotion et d’exploitation en salle de longs métrages suisses et de coproductions reconnues entre la Suisse et l’étranger
-avec réalisateur suisse. Le taux de l’aide peut être relevé pour les mesures
-promotionnelles mises en œuvre dans les régions latines et visant une exploitation dépassant les frontières linguistiques.
-2.1.5.2 Le versement de l’aide financière intervient au terme de l’exploitation en
-salle et après examen du décompte des coûts de promotion. L’aide est calculée en fonction du nombre de séances imputables selon un barème dégressif
-par rapport au nombre d’entrées réalisées d’un film. Pour être prise en
-compte, l’exploitation en salle doit atteindre une moyenne de dix spectacteurs.
-2.1.5.3 Peuvent bénéficier d’un soutien les films qui atteignent en Suisse alémanique au moins 50 séances dans trois lieux, en Suisse romande au moins 25
-séances dans deux lieux et en Suisse italienne au moins 14 séances. Aucun
-soutien n’est accordé dès qu’un film atteint 60 000 entrées.
-
-43
-
-443.113
-
-Cinématographie
-
-2.1.5.4 En matière d’aide à la distribution, une attention particulière sera portée aux
-critères suivants:
-a. nombre de séances et d’entrées;
-b. nombre de lieux d’exploitation par région linguistique;
-c. nécessité et proportionnalité de la contribution demandée.
-2.1.6. Aide à la diffusion
-2.1.6.1 Les entreprises de diffusion peuvent solliciter dès le 1er janvier 2017 une
-participation financière aux coûts de promotion et d’exploitation numérique
-à la demande en Suisse de longs métrages suisses de cinéma et de coproductions reconnues entre la Suisse et l’étranger avec réalisateur suisse.
-2.1.6.2 En matière d’aide à la diffusion, une attention particulière sera portée aux
-critères suivants:
-a. potentiel d’exploitation dépassant les frontières linguistiques et à
-l’étranger;
-b. qualité du concept d’exploitation;
-c. professionnalisme de l’entreprise requérante;
-d. nécessité et proportionnalité de la contribution demandée.
-2.1.7. Mesures non pécuniaires
-L’OFC peut également soutenir la production cinématographique indépendante par des mesures non pécuniaires, par exemple par des conseils, des recommandations et des patronages (art. 13, al. 2, LCin).
-2.1.8
-
-Prix du cinéma
-L’OFC alloue des aides financières aux films nominés pour le prix du cinéma. La procédure est régie par les dispositions de l’ordonnance du DFI du
-30 septembre 2004 sur le Prix du cinéma suisse16.
-
-2.2
-
-Critères de réinvestissement des bonifications issues de l’aide liée
-au succès
-
-2.2.1
-
-Les bonifications de l’aide liée au succès doivent être investies dans de
-nouveaux projets cinématographiques par les personnes et les entreprises
-éligibles avant le délai d’échéance. Une attention particulière sera portée aux
-critères suivants:
-
-2.2.2
-
-Traitement, écriture de documents servant au tournage et de scénarios
-Les bonifications de l’aide liée au succès peuvent être affectées à l’écriture
-d’un nouveau traitement, à des recherches ou à l’écriture d’un document
-servant au tournage pour un nouveau projet de film documentaire ainsi qu’à
-l’écriture d’un nouveau scénario. Les auteurs, les réalisateurs et les entreprises de production peuvent déposer une demande. Si la requête émane
-d’une entreprise de production, les contrats doivent faire état de la part que
-
-16
-
-44
-
-RS 443.116
-
-Encouragement du cinéma. O du DFI
-
-443.113
-
-représentent les bonifications de l’aide liée au succès dans les honoraires de
-l’ayant droit.
-2.2.3
-
-Réalisation
-Les bonifications de l’aide liée au succès peuvent être affectées à des activités de réalisation. Les entreprises de production peuvent déposer une demande. Les contrats passés entre le réalisateur et l’entreprise de production
-doivent faire état de la part que représentent les bonifications de l’aide liée
-au succès dans les honoraires du réalisateur.
-
-2.2.4
-
-Développement de projet, réalisation et postproduction
-Les bonifications de l’aide liée au succès peuvent être affectées au développement de projets, à la réalisation et à la postproduction de films suisses ou
-de coproductions reconnues entre la Suisse et l’étranger avec un producteur
-délégué suisse. Les entreprises de production peuvent déposer une demande.
-
-2.2.5
-
-Coproductions
-Les bonifications issues de coproductions sans réalisateur suisse ne peuvent
-être réinvesties que dans des films suisses ou des coproductions reconnues
-entre la Suisse et l’étranger avec réalisateur et producteur délégué suisses.
-Les bonifications générées par des films suisses ou des coproductions entre
-la Suisse et l’étranger avec réalisateur suisse peuvent également être réinvesties dans la réalisation de coproductions reconnues entre la Suisse et
-l’étranger où le réalisateur et le producteur délégué ne sont pas suisses.
-
-2.2.6
-
-Distribution et promotion
-Les bonifications de l’aide liée au succès peuvent être affectées à la distribution et à la promotion de films suisses ou de coproductions. Pour les coproductions, le ch. 2.2.5 s’applique. Les coûts de publicité et de marketing, de
-copies de film et d’audiodescription sont imputables. Les entreprises de production et de distribution peuvent déposer une demande.
-
-2.2.7
-
-Entreprises de distribution: Dans le cadre de l’acquisition des droits (garanties minimales), les entreprises de distribution peuvent affecter les bonifications à l’écriture de scénarios par des auteurs suisses et à la réalisation et la
-postproduction de films suisses ou de coproductions jusqu’à hauteur de 75 %
-de la garantie payée. Pour les coproductions, le ch. 2.2.5 s’applique.
-
-2.2.8
-
-Les bonifications affectées aux sorties en salle de films suisses et de coproductions reconnues de réalisateur suisse ou aux garanties minimales peuvent,
-si les sorties en salles et les garanties minimales interviennent entre le
-1er mai et le 31 décembre 2020, dépasser les parts prévues à l’art. 24 et au
-ch. 2.2.7. Jusqu’à 90 % des coûts de distribution peuvent être couverts. Sont
-imputables les coûts résultant de l’achat des droits de diffusion des films
-ainsi que les coûts acquittés dans les 12 mois suivant la date de dépôt de la
-demande pour des prestations fournies par des tiers indépendants ayant leur
-siège ou leur domicile en Suisse dans des domaines tels que la publicité, le
-marketing, la réalisation de copies de films et l’audiodescription. Le cumul
-avec l’aide à la distribution visée au ch. 2.1.5 est exclu. Les demandes peu45
-
-443.113
-
-Cinématographie
-
-vent être déposées par les entreprises de distribution. Elles doivent être soumises entre le 1er mars et le 31 décembre 2020.
-
-46
-
-443.113
-
-Encouragement du cinéma. O du DFI
+- [tab] L’encouragement du cinéma par la Confédération se fixe pour les années 2021 à 2024 les objectifs supérieurs suivants, qui déterminent l’orientation des instruments d’encouragement.
+- [tab] L’encouragement du cinéma par la Confédération:
+- – apporte une contribution à la diversité culturelle et à la cohésion sociale de la Suisse;
+- – renforce la visibilité de la création cinématographique suisse et du patrimoine cinématographique en Suisse et à l’étranger;
+- – prend en considération dans tous les domaines d’encouragement le principe de la diversité en ce qui concerne l’accès au soutien et respecte ce principe en particulier en ce qui concerne l’équilibre entre les projets de femmes et les projets d’hommes, les régions linguistiques, et les projets et organisations;
+- – prend en considération les principes de la diversité de l’offre et du libre accès aux films des personnes atteintes d’un handicap;
+- – prend en considération dans tous les domaines d’encouragement le principe d’une utilisation économe des ressources.
 
 Annexe 2
-(art. 15, al. 4, et 16, al. 2)
 
-Régime d’encouragement concernant la promotion de la qualité
-et de la diversité de l’offre cinématographique, la promotion de
-la culture cinématographique et la promotion de la formation
-continue pour les années 2016 à 2020
-1
-1.1
-
-Objectifs et indicateurs pour l’évaluation
-Évaluation
-
-1.1.1
-
-L’OFC établit des rapports périodiques sur la mise en œuvre des régimes
-d’encouragement, en particulier sur la réalisation de l’objectif énoncé cidessous.
-
-1.1.2
-
-L’évaluation finale est effectuée par des spécialistes externes.
-
-1.1.3
-
-Le domaine des festivals de cinéma fera l’objet d’une évaluation prioritaire
-pendant la période 2016 à 2020 avec un accent mis sur le relevé du nombre
-d’entrées.
-
-1.2
-
-Objectifs en matière de diversité de l’offre
-
-1.2.1
-
-L’offre cinématographique en Suisse doit être de haute qualité et diversifiée.
-
-1.2.2
-
-Les indicateurs de cet objectif sont les suivants:
-a. nombre de films exploités en salles;
-b. nombre d’entrées, de projections et de lieux d’exploitation correspondants;
-c. origine des films présentés;
-d. sexe du réalisateur;
-e. langue d’exploitation.
-
-1.3
-
-Objectifs en matière de culture cinématographique
-
-1.3.1
-
-Les informations sur la création cinématographique suisse et les activités en
-matière de culture cinématographique doivent être facilement accessibles
-sous une forme coordonnée.
-
-1.3.2
-
-Les indicateurs de cet objectif sont les suivants:
-a. nombre de publications;
-b. tirage ou utilisation;
-c. nombre de plates-formes médiatiques;
-d. nombre de sources d’informations.
-
-1.3.3
-
-Proposer au public des festivals une offre cinématographique variée et de
-qualité, aussi dans le domaine du patrimoine audiovisuel.
-47
-
-443.113
-
-Cinématographie
-
-1.3.4
-
-Les indicateurs de cet objectif sont les suivants:
-a. origine des films présentés;
-b. sexe du réalisateur;
-c. nombre de nouveaux films et de rétrospectives;
-d. critères de sélection de la programmation;
-e. nombre de spectateurs au total, par film et par séance.
-
-1.3.5
-
-Permettre aux organisations faisant l’objet d’un soutien de consolider notamment leurs structures professionnelles et financières.
-
-1.3.6
-
-Les indicateurs de cet objectif sont les suivants:
-a. qualifications et conditions salariales dans les postes-clés tels que la direction, la programmation et la rédaction, la communication, la technique;
-b. degré d’autofinancement par rapport aux financements d’origine privée
-et publique;
-c. nombre de coopérations avec des organisations tierces en Suisse et à
-l’étranger.
-
-1.3.7
-
-Renforcer l’intérêt de la population pour la diversité et la qualité du cinéma
-suisse.
-
-1.3.8
-
-Les indicateurs de cet objectif sont les suivants:
-a. répartition des entrées par genre et par catégorie de films suisses;
-b. participation du public à des tables rondes et à des manifestations analogues consacrées au cinéma suisse;
-c. exploitation des films hors des salles, notamment dans les festivals, à la
-télévision ou en vidéo à la demande.
-
-1.4
-
-Objectifs en matière de formation continue
-
-1.4.1
-
-Les objectifs à atteindre par l’aide à la formation continue visent à offrir à la
-relève un accompagnement et un encadrement professionnels par le biais de
-stages professionnels afin de garantir la continuité et la capacité de développement du cinéma suisse.
-
-1.4.2
-
-Les indicateurs de cet objectif sont les suivants:
-a. nombre de stages dans le cadre de productions cinématographiques;
-b. sexe du ou des stagiaires;
-c. intégration professionnelle au terme du stage.
-
-1.4.3
-
-Donner aux professionnels travaillant dans les secteurs de la réalisation, de
-l’exploitation et de la médiation des possibilités de formation continue pratique et adaptée aux besoins, pour que le cinéma suisse reste compétitif sur
-le plan international.
-
-1.4.4
-
-L’indicateur de cet objectif est le nombre et le type de cours de formation
-continue dans les cinq années écoulées.
-
-48
-
-Encouragement du cinéma. O du DFI
-
-443.113
-
-2
-2.1
-
-Critères
-Critères pour l’encouragement dans le domaine de la diversité
-de l’offre
-
-2.1.1
-
-Aide au cinéma d’art et d’essai
-
-2.1.1.1 Les entreprises de projection enregistrées qui contribuent de manière importante à la diversité de l’offre peuvent solliciter une aide financière annuelle
-(aide au cinéma d’art et d’essai). L’aide financière est calculée selon l’apport
-à la diversité de l’offre sur la base d’un décompte par salle. Les exigences en
-matière de diversité de l’offre sont plus élevées dans les grandes villes que
-dans les villes de moyenne importance ou les régions rurales. Les contributions à la diversité de l’offre cinématographique sont versées sur la base du
-décompte final portant sur les films projetés. Les salles d’entreprises de projection qui ont accès au programme d’encouragement «Europas Cinemas»
-du Conseil de l’Europe ne peuvent être soutenues au titre de l’aide au cinéma d’art et d’essai. Si la somme annuelle calculée pour l’encouragement dépasse les crédits disponibles, les contributions sont réduites de façon linéaire.
-2.1.1.2 Les critères suivants sont déterminants pour l’allocation de l’aide financière:
-a. part d’entrées et de films des pays d’origine pris en compte;
-b. nombre d’entrées payantes et de séances par salle;
-c. emplacement des salles (ville, ville moyenne ou campagne);
-d. programmes spéciaux s’adressant à des groupes ciblés;
-e. projection de films accessibles aux personnes atteintes d’un handicap;
-f. nécessité et proportionnalité de la contribution demandée.
-2.1.2
-
-Aide à la distribution de films d’art et d’essai
-
-2.1.2.1 Les entreprises suisses de distribution peuvent solliciter une aide financière
-pour les coûts de promotion et d’exploitation liés au lancement en salles en
-Suisse de longs métrages originaires de pays périphériques. Sont imputables
-les coûts préalables liés à l’exploitation en salles et les coûts de mesures de
-promotion. Le soutien est destiné exclusivement aux films dont le budget de
-production est inférieur à 10 millions de francs et qui n’ont pas accès aux
-mesures de promotion du Conseil de l’Europe et des mesures compensatoires MEDIA selon l’OPICin17. Sont éligibles les entreprises de distribution
-qui distribuent en majorité des films dont le budget de production est inférieur à 10 millions de francs.
-2.1.2.2 Les mesures promotionnelles concernant une exploitation dépassant les
-frontières linguistiques et les films en audiodescription peuvent bénéficier
-d’un taux de soutien supérieur. Le versement de l’aide financière intervient
-au terme de l’exploitation en salle et après examen du décompte. L’aide est
-calculée sur la base des séances imputables selon un barème dégressif proportionnel aux entrées réalisées. Une séance est imputable lorsqu’elle atteint
-17
-
-RS 443.122
-
-49
-
-443.113
-
-Cinématographie
-
-en moyenne dix spectateurs. Le nombre minimum de séances à réaliser est
-de 50. L’aide cesse dès qu’un film atteint 50 000 entrées.
-2.1.2.3 Une attention particulière sera portée aux critères suivants lors de l’évaluation des demandes:
-a. nombre de séances et d’entrées imputables;
-b. nombre de lieux d’exploitation par région linguistique;
-c. nombre de régions linguistiques où le film est exploité;
-d. nécessité et proportionnalité de la contribution demandée.
-
-2.2
-
-Critères d’encouragement de la culture cinématographique
-
-2.2.1
-
-Aide aux organisations de culture cinématographique
-
-2.2.1.1 La Confédération peut allouer des aides financières destinées à couvrir les
-coûts d’exploitation d’organisations comme des festivals, des publications et
-des institutions de culture cinématographique qui, de par leurs activités, contribuent de manière importante à la diffusion de la culture cinématographique et à la promotion de la création cinématographique par leurs activités
-suivies ou périodiques. Les organisations qui communiquent avec le public
-dans plusieurs langues nationales et assurent l’accessibilité de leurs offres
-aux personnes atteintes d’un handicap peuvent être privilégiées. Afin d’être
-mieux perçues dans les différentes régions linguistiques, les activités soutenues par la Confédération avec une contribution de plus d’un tiers des coûts
-imputables doivent avoir recours à au moins deux langues nationales dans
-leur communication avec le public et offrir aux handicapés un accès aux
-contenus et aux offres qu’elles diffusent.
-2.2.1.2 Le soutien est notamment destiné aux initiatives visant le domaine de la
-culture cinématographique qui contribuent dans une large mesure:
-a. à mettre à la disposition du public des données pertinentes et des informations objectives sur le cinéma suisse;
-b. à analyser la création cinématographique suisse actuelle de manière approfondie et critique pour un public aussi large que possible;
-c. à promouvoir l’intérêt pour le cinéma dans la population suisse et à favoriser une réflexion critique à ce sujet, notamment chez les enfants et
-les jeunes en dehors du cadre scolaire;
-d. à faciliter l’accès aux films suisses, ainsi qu’aux films étrangers de qualité;
-e. à améliorer les réseaux des professionnels du cinéma en Suisse et la
-collaboration internationale.
-2.2.1.3 Les aides financières sont en principe allouées sur la base d’une convention
-de prestations entre l’organisation concernée et l’OFC (art. 52). Si plusieurs
-organisations entrent en ligne de compte pour une convention de prestations,
-la sélection s’opère sur la base d’un appel d’offres. Il est possible de faire
-
-50
-
-Encouragement du cinéma. O du DFI
-
-443.113
-
-appel à des experts pour évaluer les demandes. Les conventions de prestations passées avec l’OFC sont conclues pour plusieurs années.
-2.2.1.4 Une attention particulière sera portée aux critères suivants lors de la sélection des organisations:
-a. originalité et qualité des programmes, des rapports ou des informations
-proposées au public;
-b. indépendance de l’organisation, continuité et professionnalisme dans
-l’exécution des tâches;
-c. rayonnement et diffusion en Suisse ou à l’étranger;
-d. cohérence de la stratégie de développement et efficacité de l’utilisation
-des moyens;
-e. coopération avec d’autres acteurs dans le domaine d’activités;
-f. contribution à la promotion de la création cinématographique suisse et à
-la mise en réseau des cinéastes suisses;
-g. nécessité et proportionnalité de la contribution demandée.
-2.2.2
-
-Mesures non pécuniaires
-L’OFC peut également soutenir les efforts entrepris dans le domaine de la
-culture cinématographique et destinés notamment à sensibiliser la population
-à la culture et à la création cinématographiques suisses par des mesures non
-pécuniaires telles que des conseils, des recommandations ou des patronages
-(art. 13, al. 2, LCin).
-
-2.2.3
-
-Prix du cinéma suisse
-L’OFC soutient l’allocation de distinctions à des films de diplômes et alloue
-des aides financières aux cinéastes dont le film de diplôme est nominé pour
-le Prix du cinéma suisse. La procédure est régie par les dispositions de
-l’ordonnance du DFI du 30 septembre 2004 sur le Prix du cinéma suisse18.
-
-2.3
-
-Critères de l’encouragement de la formation continue
-
-2.3.1
-
-La Confédération alloue des contributions structurelles à la fondation
-FOCAL pour la conception, l’organisation et l’offre de formations continues
-à l’intention des personnes actives dans les différents métiers du cinéma. Au
-moment de conclure la convention de prestations, il convient de vérifier que
-les cinéastes de toutes les parties du pays aient accès à l’offre de formation
-continue et que l’accès comporte le moins d’obstacles possible aux personnes atteintes d’un handicap.
-
-2.3.2
-
-En outre, il convient de veiller aux priorités suivantes:
-a. professionnalisme et qualité de l’offre de formation continue grâce à
-des évaluations et à des mesures de garantie de la qualité;
-b. diversité et continuité de l’offre de formation continue qui prend en
-compte tous les métiers artistiques et techniques du cinéma;
-
-18
-
-RS 443.116
-
-51
-
-443.113
-
-Cinématographie
-
-c.
-
-prise en compte du genre (gender) dans la conception de formations
-continues avec pour objectif de renforcer la présence des femmes dans
-la création cinématographique suisse;
-rapport à la pratique et orientation sur les besoins de la branche cinématographique des formations continues;
-choix des participants en fonction de leurs dispositions, de leur expérience et de leur formation antérieure;
-intégration de développements techniques et liés à la production;
-mise en réseau et coordination avec d’autres institutions, notamment à
-l’étranger.
-
-d.
-e.
-f.
-g.
-
-52
-
-443.113
-
-Encouragement du cinéma. O du DFI
+(art. 7, al. 3, 12 et 13, al. 3)
+
+# Régime d’encouragement concernant l’encouragement <br>du cinéma suisse pour les années 2021 à 2024
+
+## 1 Objectifs et indicateurs d’évaluation
+
+### 1.1 Évaluation
+
+- 1.1.1 L’OFC établit périodiquement un rapport concernant la mise en œuvre des régimes d’encouragement du cinéma et notamment la réalisation des objectifs énumérés ci-après pour les différents instruments d’encouragement.
+- 1.1.2 L’évaluation finale est effectuée par des spécialistes externes.
+- 1.1.3
+  Pour les années 2021 à 2024, les domaines suivants seront évalués en priorité:
+  - [tab] a. impact de l’encouragement du cinéma sur le lieu de production suisse;
+  - [tab] b. développement de la diversité de l’offre dans les différents canaux d’exploitation;
+  - [tab] c. équilibre de la proportion des projets soutenus de femmes et d’hommes par rapport au nombre de demandes des deux sexes.
+
+### 1.2 Objectifs pour la phase de développement et de réalisation
+
+- 1.2.1
+  Dans la phase de développement des films (aide à l’écriture du scénario et au développement de projets), les objectifs de l’encouragement du cinéma suisse sont les suivants:
+  - a. permettre l’écriture d’un suffisamment grand nombre de scénarios afin que les meilleurs puissent être réalisés sous forme de longs métrages en Suisse ou à l’étranger et connaître une exploitation étendue;
+  - b. développer des projets bénéficiant d’une réception interdisciplinaire.
+- 1.2.2
+  Les indicateurs des objectifs visés au ch. 1.2.1 sont les suivants:
+  - a. nombre de scénarios et de développements de projets encouragés;
+  - b. nombre de projets terminés et exploités avec succès qui sont issus de scénarios ou de développements de projets soutenus;
+  - c. nombre de projets qui ont connu une exploitation interdisciplinaire.
+- 1.2.3
+  Au stade de la réalisation (aide à la réalisation), les objectifs de l’encouragement du cinéma suisse sont les suivants:
+  - a. permettre aux cinéastes suisses de réaliser de manière autonome des films de grande qualité;
+  - b. rendre les films suisses et les coproductions accessibles au public suisse quel que soit le type d’exploitation et contribuer ainsi de manière importante à la qualité et à la diversité de l’offre cinématographique en Suisse;
+  - c. faire en sorte que les films suisses et les coproductions soient sélectionnés dans des festivals suisses et étrangers importants afin de donner une image positive du cinéma suisse, en particulier dans les pays de coproduction les plus importants pour la Suisse;
+  - d. augmenter le nombre de coproductions tournées en Suisse;
+  - e. prendre davantage en compte les cinéastes et les entreprises techniques suisses lors de la réalisation de films suisses et spécialement de coproductions, afin de renforcer la compétitivité de la place cinématographique suisse.
+- 1.2.4
+  Les indicateurs des objectifs visés au ch. 1.2.3 sont les suivants:
+  - a. nombre de films suisses et de coproductions dont la réalisation a été soutenue;
+  - b. nombre d’entrées et de séances en salles et de ventes sur d’autres canaux d’exploitation réalisées par des films suisses et des coproductions dans les différentes régions linguistiques de Suisse;
+  - c. présence de films suisses et de coproductions avec réalisateur suisse dans les festivals importants et distinctions remportées dans de tels festivals;
+  - d. nombre de coproductions avec la Suisse selon les pays de coproduction, la structure de financement ainsi que les taux de participation artistiques et techniques;
+  - e. augmentation des jours de tournage en Suisse et des prestations techniques, artistiques et logistiques achetées en Suisse.
+- 1.2.5 Au stade de la postproduction, l’objectif est de permettre à des longs métrages suisses prometteurs faits sans aide à la réalisation de la Confédération de pouvoir être terminés et exploités sur d’autres canaux d’exploitation que la télévision linéaire.
+- 1.2.6
+  Les indicateurs des objectifs visés au ch. 1.2.5 sont les suivants:
+  - a. nombre de films soutenus au stade de la postproduction;
+  - b. nombre d’entrées réalisées, ventes et visionnements en ligne, et participation à des festivals de cinéma importants en Suisse et à l’étranger.
+- 1.2.7
+  L’aide liée au succès vise les objectifs suivants:
+  - a. donner aux auteurs et aux réalisateurs la possibilité d’écrire de façon autonome les traitements et les scénarios qu’ils vont réaliser;
+  - b. donner aux producteurs la possibilité de développer et de réaliser leurs projets de manière indépendante;
+  - c. pouvoir réinvestir les bonifications aussi vite que possible dans de nouveaux projets.
+- 1.2.8
+  Les indicateurs des objectifs visés au ch. 1.2.7 sont les suivants:
+  - a. nombre de traitements, de scénarios et de documents servant au tournage qui ont été développés grâce à l’aide liée au succès;
+  - b. délai moyen entre la communication des bonifications et leur réinvestissement en fonction du type de réinvestissement.
+
+### 1.3. Objectifs au stade de l’exploitation
+
+- 1.3.1 L’aide sélective à la distribution et à la diffusion vise à ce que les films suisses et les coproductions reconnues avec réalisation suisse atteignent le public visé.
+- 1.3.2
+  Les indicateurs des objectifs visés au ch. 1.3.1 sont les suivants:
+  - a. nombre de films dont l’exploitation en salle et à l’extérieur du circuit d’exploitation cinématographique a été soutenue de façon sélective;
+  - b. proportion de films ayant remporté des prix qui ont été soutenus de façon sélective en salle et à l’extérieur du circuit d’exploitation cinématographique;
+  - c. nombre de programmes spéciaux s’adressant à des groupes cibles et d’entrées qui y sont liées;
+  - d. nombre de films exploités par le biais de services numériques à la demande et nombre de visionnements payants.
+- 1.3.3
+  Les objectifs de l’aide liée au succès sont les suivants:
+  - a. renforcer la création cinématographique suisse en permettant à des entreprises de distribution d’acheter des films suisses et des coproductions majoritaires;
+  - b. permettre aux entreprises de distribution suisses de réinvestir rapidement les bonifications dans de nouveaux projets de distribution;
+  - c. renforcer l’incitation pour les cinémas de programmer des films suisses de manière attrayante;
+  - d. renforcer l’exploitation et la visibilité des films sur les canaux d’exploitation autres que les salles de cinéma, particulièrement les services numériques à la demande.
+- 1.3.4
+  Les indicateurs des objectifs visés au ch. 1.3.3 sont les suivants:
+  - a. nombre de films dont la promotion et l’achat ont été soutenus par une aide liée au succès;
+  - b. délai moyen entre la communication de la bonification de distribution et son réinvestissement en fonction du type de réinvestissement;
+  - c. nombre de séances et d’entrées de films suisses et de coproductions;
+  - d. nombre de films proposés sur d’autres canaux d’exploitation numériques que la télévision linéaire.
+
+## 2 Critères
+
+### 2.1 Critères de l’encouragement sélectif
+
+- 2.1.1 *Aide à l’écriture de scénarios*
+- 2.1.1.1 Les scénaristes suisses et les entreprises suisses de production peuvent solliciter une aide financière au titre de la participation aux coûts d’écriture du scénario et aux coûts des travaux de développement qui leur sont liés. Les demandes concernant des autrices et des auteurs de la relève ou des femmes scénaristes, ainsi que les demandes de personnes qui ne peuvent pas investir de bonification de l’aide liée au succès, ou dont les bonifications sont trop peu élevées, sont à privilégier.
+- 2.1.1.2 L’aide à l’écriture de scénario est destinée aux longs métrages de cinéma et d’animation.
+- 2.1.1.3
+  En matière d’aide à l’écriture de scénarios, les critères suivants en particulier sont déterminants:
+  - a. originalité du sujet;
+  - b. qualité artistique et dramaturgique du traitement;
+  - c. qualité et cohérence de la méthode de travail envisagée;
+  - d. potentiel de l’idée pour un film de cinéma;
+  - e. nécessité et proportionnalité de la contribution demandée.
+- 2.1.2 *Aide au développement de projets*
+- 2.1.2.1 Les entreprises suisses de production peuvent solliciter une aide financière pour les coûts de développement (concept de tournage) d’un long métrage documentaire, d’un film d’animation, d’une série d’animation ou d’un projet transmédia. Le développement des films et des séries d’animation ainsi que des projets transmédia peut être soutenu quels qu’en soient la longueur et le support d’exploitation. Les demandes concernant des films de la relève ou des films de réalisatrices et les demandes de personnes qui ne peuvent pas investir de bonification de l’aide liée au succès, ou dont les bonifications sont trop peu élevées, sont à privilégier.
+- 2.1.2.2 L’aide au développement de projets est destinée aux projets de films développés à l’initiative d’une entreprise suisse de production et sous sa responsabilité. Sont notamment pris en compte les frais de recherche et de voyage nécessaires, les coûts de conception et de développement artistiques du projet de film et les travaux préparatoires de la production, dans l’optique notamment du financement et de la réalisation du film. S’agissant des films d’animation, la réalisation d’un film pilote est éligible pour l’aide.
+- 2.1.2.3
+  En matière d’aide au développement de projets, les critères suivants en particulier sont déterminants:
+  - a. originalité et qualité artistique du scénario ou du document servant au tournage;
+  - b. qualité et cohérence du contenu de la stratégie de développement;
+  - c. potentiel artistique et de production d’un film de cinéma;
+  - d. orientation du public cible dans le cadre de l’exploitation prévue;
+  - e. nécessité et proportionnalité de la contribution demandée.
+- 2.1.2.4
+  En matière d’aide au développement de projets transmédia, les critères suivants en particulier sont déterminants:
+  - a. degré d’innovation et apport au développement du cinéma suisse;
+  - b. qualité de la stratégie de développement et d’exploitation;
+  - c. coopération entre cinéastes et autres spécialistes des médias;
+  - d. accès à d’autres soutiens.
+- 2.1.3 *Aide à la réalisation*
+- 2.1.3.1 Les entreprises suisses de production peuvent solliciter une aide financière à la réalisation d’un film de fiction destiné au cinéma et à la réalisation d’un film d’animation ou d’un film documentaire, quels qu’en soient la longueur et le support d’exploitation. Les demandes concernant des femmes réalisatrices ou des réalisateurs et des réalisatrices de la relève, ou qui tiennent compte du respect de l’environnement et de l’utilisation économe des ressources peuvent être privilégiées.
+- 2.1.3.2 L’aide à la réalisation est destinée en premier lieu aux films suisses et aux coproductions reconnues entre la Suisse et l’étranger avec réalisateur suisse et producteur délégué suisse. Les coproductions avec réalisateur étranger peuvent être soutenues pour permettre une coproduction avec un réalisateur suisse.
+- 2.1.3.3 Les coproductions ne sont en principe soutenues que si la part de collaborateurs artistiques et techniques suisses et la part des industries techniques suisses correspondent à la part suisse du financement.
+- 2.1.3.4
+  Les cofinancements entre la Suisse et l’étranger peuvent être encouragés s’ils sont autorisés dans l’accord de coproduction applicable. En cas d’encouragement d’un cofinancement, les critères supplémentaires suivants sont déterminants:
+  - a. rapport du projet de film avec la Suisse;
+  - b. motifs techniques ou artistiques qui plaident contre une participation de collaborateurs artistiques et techniques suisses;
+  - c. réciprocité en matière de cofinancement avec le pays concerné.
+- 2.1.3.5
+  L’aide à la réalisation des films de fiction se limite aux courts et aux longs métrages destinés à une première exploitation en salle ou dans les festivals et qui ont aussi un potentiel d’exploitation hors de la télévision linéaire. Pour les projets de films de fiction, les critères suivants en particulier sont déterminants:
+  - a. qualité artistique du scénario;
+  - b. degré de développement du projet;
+  - c. cohérence du dossier de production;
+  - d. cohérence artistique et technique du projet;
+  - e. potentiel d’exploitation;
+  - f. orientation du public cible et qualité de la stratégie prévue de promotion, de marketing et d’exploitation;
+  - g contribution à la diversité de l’offre;
+  - h. nécessité et proportionnalité de la contribution demandée;
+  - i. expérience en matière de production de l’équipe de production quand la contribution fédérale demandée dépasse 400 000 francs.
+- 2.1.3.6
+  Les projets de films d’animation peuvent être soutenus quels qu’en soient la longueur ou le support d’exploitation. Les projets de films d’animation ayant un potentiel en salle sont privilégiés. Pour les projets de films d’animation, les critères suivants en particulier sont déterminants:
+  - a. qualité artistique et technique du projet;
+  - b. degré de développement du projet;
+  - c. cohérence du dossier de production;
+  - d. cohérence artistique et technique du projet;
+  - e. potentiel d’exploitation;
+  - f. orientation du public cible et qualité de la stratégie prévue de promotion, de marketing et d’exploitation;
+  - g. contribution à la diversité de l’offre;
+  - h. nécessité et proportionnalité de la contribution demandée;
+  - i. expérience en matière de production de l’équipe de production quand la contribution fédérale demandée dépasse 400 000 francs.
+- 2.1.3.7
+  Les projets de films documentaires peuvent être soutenus quels qu’en soient la longueur ou le support d’exploitation. Les projets de films documentaires ayant un potentiel en salle sont privilégiés. Pour les projets de films documentaires, les critères suivants en particulier sont déterminants:
+  - a. qualité artistique du document servant au tournage;
+  - b. degré de développement du projet;
+  - c. cohérence du dossier de production;
+  - d. cohérence artistique et technique du projet;
+  - e. potentiel d’exploitation;
+  - f. orientation du public cible et qualité de la stratégie prévue de promotion, de marketing et d’exploitation;
+  - g. contribution à la diversité de l’offre;
+  - h. nécessité et proportionnalité de la contribution demandée;
+  - i. expérience en matière de production de l’équipe de production quand la contribution fédérale demandée dépasse 200 000 francs.
+- 2.1.3.8
+  Les entreprises suisses de production peuvent solliciter le paiement anticipé de 15 % au maximum du montant de l’aide sélective annoncé à la réalisation pour préparer la réalisation d’un long métrage de fiction (préparation du tournage). La décision de paiement tient compte des critères suivants:
+  - a. existence d’une déclaration d’intention valable de l’OFC;
+  - b. réalisation du projet dans les six mois et financement de l’ensemble du projet assuré à 50 % au moins (sans aides fédérales);
+  - c. plausibilité des mesures prévues.
+- 2.1.4 *Aide à la postproduction*
+- 2.1.4.1 Les entreprises suisses de production peuvent solliciter une aide financière pour les coûts techniques et artistiques liés à la postproduction. Sont imputables les coûts des travaux de finition du film, notamment de montage et de son, que les entreprises de production ne sont pas en mesure de réaliser elles-mêmes.
+- 2.1.4.2 Le soutien est destiné exclusivement aux films de cinéma de long métrage suisses et aux coproductions reconnues entre la Suisse et l’étranger avec réalisateur suisse qui, par ailleurs, ne bénéficient pas déjà d’un encouragement sélectif à la réalisation et dont l’exploitation est assurée par une entreprise de distribution ou de diffusion indépendante suisse. Seuls les films dont l’ensemble des coûts de réalisation sont inférieurs à 1 000 000 francs pour les films de fiction et d’animation ou inférieurs à 200 000 francs pour les films documentaires sont soutenus. Les films réalisés par une ou un cinéaste de la relève ou par une réalisatrice peuvent être privilégiés. Seuls les coûts des prestations fournies et payées en Suisse sont imputables.
+- 2.1.4.3
+  En matière d’aide à la postproduction, les critères suivants en particulier sont déterminants:
+  - a. qualité artistique du prémontage;
+  - b. part de la finition technique réalisée en Suisse proportionnellement aux dépenses du projet global;
+  - c. qualité et cohérence de la stratégie d’exploitation y compris toutes les formes d’exploitation possibles (cinéma, festival, vidéo, etc.);
+  - d. contribution de l’entreprise de distribution ou de diffusion;
+  - e. expérience de l’entreprise de distribution avec les films de ce type;
+  - f. potentiel d’exploitation dépassant les frontières linguistiques;
+  - g. nécessité et proportionnalité de la contribution demandée.
+- 2.1.5 *Aide à la distribution et à la diffusion de films sans grand potentiel d’exploi**tation*
+- 2.1.5.1
+  Les entreprises de distribution suisses peuvent solliciter une participation financière aux coûts de promotion et de médiation de films et de programmes de films qui réaliseront vraisemblablement moins de 2000 entrées. Peuvent être privilégiés:
+  - a. les programmes de films pour les enfants et les adolescents;
+  - b. les films ayant participé à une section de festival visée à l’art. 83, al. 2, let. a, ou qui ont remporté un prix visé à l’art. 83, al. 2, let. b ou c;
+  - c. les projets privilégiant une utilisation durable des ressources.
+- 2.1.5.2
+  Sont éligibles:
+  - a. les longs métrages suisses et les coproductions reconnues entre la Suisse et l’étranger avec réalisation suisse, et
+  - b. les programmes de films d’une durée d’au moins 40 minutes composés majoritairement de films suisses ou de coproductions reconnues avec réalisation suisse.
+- 2.1.5.3
+  En matière d’aide à la distribution, les critères suivants en particulier sont déterminants:
+  - a. qualité et originalité du concept d’exploitation;
+  - b. pertinence du film pour une exploitation s’adressant à un groupe cible spécifique;
+  - c. professionnalisme et expérience spécifique de l’entreprise de distribution;
+  - d. potentiel d’exploitation dans les différentes régions linguistiques et sur les différents canaux de distribution;
+  - e. nécessité et proportionnalité de la contribution demandée.
+- 2.1.6. *Mesures non pécuniaires*
+- L’OFC peut également soutenir la production cinématographique indépendante par des mesures non pécuniaires, par exemple par des conseils, des recommandations et des patronages (art. 13, al. 2, LCin).
+- 2.1.7 *Prix du cinéma*
+- L’OFC alloue des aides financières aux films nominés pour le prix du cinéma. La procédure est régie par les dispositions de l’ordonnance du DFI du 30 septembre 2004 concernant le Prix du cinéma suisse[^83].
+
+### 2.2 Critères de réinvestissement des bonifications issues <br>de l’aide liée au succès
+
+- 2.2.1 Les bonifications de l’aide liée au succès doivent être investies dans de nouveaux projets cinématographiques par les personnes et les entreprises éligibles avant le délai d’échéance. Pour le réinvestissement des bonifications, les critères suivants en particulier sont déterminants:
+- 2.2.2 *Traitement, écriture de documents servant au tournage et de scénarios*
+- Les bonifications de l’aide liée au succès peuvent être affectées à l’écriture d’un nouveau traitement, à des recherches ou à l’écriture d’un document servant au tournage pour un nouveau projet de film documentaire ainsi qu’à l’écriture d’un nouveau scénario. Elles peuvent être utilisées pour le remaniement d’un scénario existant lorsqu’une demande d’aide à la réalisation visée au ch. 2.1.3 a été rejetée en raison de faiblesses au niveau du scénario. Les auteurs, les réalisateurs et les entreprises de production peuvent déposer une demande.
+- 2.2.3 *Développement de projets*
+- Les bonifications de l’aide liée au succès peuvent être affectées au développement de projets de films suisses ou de coproductions reconnues entre la Suisse et l’étranger. Les entreprises de production peuvent déposer une demande. En ce qui concerne les coproductions, l’entreprise de production suisse doit assumer la responsabilité du développement du projet et posséder les droits correspondants.
+- 2.2.4 *Réalisation et postproduction*
+- [tab] Les bonifications de l’aide liée au succès peuvent être affectées à la réalisation et à la postproduction de films suisses ou de coproductions reconnues entre la Suisse et l’étranger. Les entreprises de production peuvent déposer une demande.
+- 2.2.5 *Distribution et promotion*
+- Les bonifications de l’aide liée au succès peuvent être affectées à la distribution et à la promotion de films suisses ou de coproductions. Les entreprises de production et de distribution peuvent déposer une demande.
+- 2.2.6 Dans le cadre de l’acquisition des droits (garanties minimales), les entreprises de distribution peuvent affecter les bonifications à l’écriture de scénarios par des auteurs suisses et à la réalisation et la postproduction de films suisses ou de coproductions jusqu’à hauteur de 75 % de la garantie payée.
+- 2.2.7 Les bonifications ne peuvent être réinvesties dans la distribution, la diffusion ou l’acquisition de droits de films dont le réalisateur n’est pas suisse ou de films qui peuvent bénéficier d’un encouragement à la distribution en vertu de l’art. 45 OPICin[^84] ou d’aides à la distribution et à l’acquisition de droits cinématographiques en vertu de l’art. 53 OPICin.
 
 Annexe 3
-(art. 18, al. 2 et 3)
 
-Régime d’encouragement concernant la préservation
-du patrimoine cinématographique suisse pour les années
-2016 à 2020
-1
-1.1
+(art. 14*a*, al. 2, et 14*b*, al. 2)
 
-Objectifs et indicateurs pour l’évaluation
-Évaluation
+# Régime d’encouragement concernant la promotion <br>de la qualité et de la diversité de l’offre cinématographique <br>pour les années 2021 à 2024
 
-1.1.1
+## 1 Objectifs et indicateurs pour l’évaluation
 
-L’OFC rédige périodiquement un rapport sur la mise en œuvre des régimes
-d’encouragement du cinéma, notamment sur la façon dont l’objectif énoncé
-ci-après est atteint.
+### 1.1 Évaluation
 
-1.1.2
+- 1.1.1 L’OFC établit des rapports périodiques sur la mise en œuvre des régimes d’encouragement du cinéma, en particulier sur la réalisation des objectifs énoncés ci-dessous.
+- 1.1.2 L’évaluation finale est effectuée par des spécialistes externes.
+- 1.1.3 Pour les années 2021 à 2024, l’efficacité des mesures d’encouragement de la diversité de l’offre et la visibilité de la création cinématographique suisse en Suisse et à l’étranger seront évaluées en priorité.
 
-L’évaluation finale est confiée à des spécialistes externes.
+### 1.2 Objectifs en matière de distribution de films de cinéma
 
-1.1.3
+- 1.2.1 L’offre cinématographique en Suisse doit être de qualité et variée.
+- 1.2.2
+  Les indicateurs de cet objectif sont les suivants:
+  - a. nombre de films exploités en salles;
+  - b. nombre de lieux d’exploitation et de régions linguistiques par film;
+  - c. nombre d’entrées et de projections;
+  - d. origine des films présentés;
+  - e. sexe du réalisateur;
+  - f. langue d’exploitation.
 
-Le patrimoine audiovisuel de la Suisse fera l’objet d’une évaluation prioritaire pendant la période 2016 à 2020 avec un accent mis sur l’archivage numérique.
+### 1.3 Objectifs en matière de programmation <br>et de médiation cinématographique en salle
 
-1.2
+- 1.3.1 L’offre cinématographique en Suisse doit être de qualité et variée.
+- 1.3.2
+  Les indicateurs de cet objectif sont les suivants:
+  - a. nombre de films exploités en salles;
+  - b. nombre de lieux d’exploitation et de régions linguistiques par film;
+  - c. nombre d’entrées et de projections;
+  - d. origine des films présentés;
+  - e. sexe du réalisateur;
+  - f. langue d’exploitation.
+- 1.3.3 L’importance des salles en tant que lieux de rencontre culturels doit être maintenue de manière durable et à long terme.
+- 1.3.4
+  Les indicateurs de cet objectif sont les suivants:
+  - a. nombre de projections avec des tables rondes et des manifestations comparables consacrées à la création cinématographique suisse;
+  - b. nombre de programmes s’adressant à des groupes cibles et de manifestations-cadre destinées à un public jeune;
+  - c. nombre de programmes s’adressant à des groupes cibles et de manifestations-cadre par année, salle et lieu d’exploitation;
+  - d. nombre d’entrées;
+  - e. nombre de mesures de communication et de promotion en vue d’un dialogue avec le public.
 
-Objectifs dans le domaine du patrimoine cinématographique
+## 2 Critères
 
-1.2.1
+### 2.1 Critères d’encouragement dans le domaine de la distribution
 
-La création cinématographique suisse actuelle et le patrimoine audiovisuel
-de la Suisse sont archivés, inventoriés et restaurés; ils sont conservés en bon
-état à l’intention des générations futures et sont accessibles au public.
+- 2.1.1 *Primes à la diversité pour la distribution de films suisses et de coproductions (art. 14b, al. 1, let. a)*
+- 2.1.1.1 Les entreprises de distribution suisses qui distribuent un long métrage suisse ou un long métrage coproduit reconnu avec réalisation suisse peuvent solliciter une aide financière (prime à la diversité). La prime à la diversité est calculée sur la base des séances imputables selon un barème dégressif proportionnel aux entrées réalisées. Une exploitation dépassant les frontières linguistiques et des séances dans des régions cinématographiques petites et moyennes peut être soutenue par un montant plus élevé. Les primes à la diversité sont versées au terme de l’exploitation en salle sur la base d’un décompte des projections et des entrées imputables.
+- 2.1.1.2 Sont éligibles les films qui ont enregistré dans toute la Suisse au moins 2000 entrées. Est considérée comme une exploitation dépassant les frontières linguistiques une exploitation supplémentaire qui atteint en Suisse alémanique au moins 50 séances dans 3 lieux, en Suisse romande au moins 25 séances dans 2 lieux et en Suisse italienne au moins 14 séances. En moyenne, au moins 10 spectateurs doivent être présents par séance. Plus aucun soutien n’est accordé dès qu’un film atteint 60 000 entrées.
+- 2.1.2 *Primes à la diversité pour la distribution de films étrangers qui contribuent à la diversité de l’offre (art. 14b, al. 1, let. b)*
+- 2.1.2.1 Les entreprises de distribution suisses qui distribuent en majorité des films au sens de l’art. 14*b*, al. 1, let. b, peuvent solliciter une aide financière pour la distribution d’un tel film (prime à la diversité). La prime à la diversité est calculée sur la base des séances imputables selon un barème dégressif proportionnel aux entrées réalisées. Une exploitation dépassant les frontières linguistiques et des séances dans des régions cinématographiques petites et moyennes peut être soutenue par un montant plus élevé. Les primes à la diversité sont versées au terme de l’exploitation en salle sur la base d’un décompte des projections et des entrées imputables.
+- 2.1.2.2 Sont éligibles uniquement les films qui ont enregistré dans toute la Suisse au moins 2000 entrées. Est considérée comme une exploitation dépassant les frontières linguistiques une exploitation supplémentaire qui atteint en Suisse alémanique au moins 50 séances dans 3 lieux, en Suisse romande au moins 25 séances dans 2 lieux et en Suisse italienne au moins 14 séances. En moyenne, au moins 10 spectateurs doivent être présents par séance. Plus aucun soutien n’est accordé dès qu’un film atteint 60 000 entrées.
 
-1.2.2
+### 2.2 Critères d’encouragement des salles de cinéma
 
-Les indicateurs de cet objectif sont les suivants:
-a. degré d’inventorisation de la collection;
-b. degré de mise en œuvre de l’archivage numérique;
-c. nombre de films mis à la disposition du public;
-d. nombre de films restaurés.
+- 2.2.1 *Primes à la diversité pour la programmation en salle (art. 14a, al.1, let. c)*
+- 2.2.1.1 Les entreprises de projection enregistrées qui apportent une contribution importante à la diversité de l’offre par leur programmation variée peuvent solliciter une aide financière (prime à la diversité). Dans le cadre des crédits alloués, les primes à la diversité sont calculées et versées annuellement sur la base des titres des films projetés, des entrées enregistrées et des projections par salle effectuées l’année précédente. Les exigences en matière de diversité de l’offre sont plus élevées dans les grandes villes que dans les villes moyennes ou les régions rurales.
+- [tab]
+  2.2.1.2 Pour le calcul des primes à la diversité, les critères suivants sont déterminant:
+  - a. nombre de films, d’entrées et de séances par salle selon le pays d’origine et l’âge des films;
+  - b. part représentée par ces films dans le programme de la salle;
+  - c. emplacement des salles (grande ville, ville moyenne ou campagne);
+- 2.2.2 *Primes à la diversité pour les salles avec des programmes spéciaux*
+- 2.2.2.1 Les entreprises de projection enregistrées qui contribuent de manière importante à l’importance des salles en tant que lieux de rencontre culturels, notamment dans la mesure où elles organisent des tables rondes et réalisent d’autres mesures s’adressant à des groupes cibles, peuvent solliciter une aide financière. Dans les limites des crédits alloués, celle-ci est calculée sur la base du nombre de mesures réalisées l’année précédente, des entrées qui y sont liées et du type de film. Les exigences sont plus élevées dans les grandes villes que dans les villes moyennes ou les régions rurales.
+- [tab]
+  2.2.2.2 Pour le calcul des primes à la diversité, les critères suivants sont déterminant:
+  - a. nombre total de mesures s’adressant à des groupes cibles et de programmes spéciaux;
+  - b. part de ces programmes spéciaux au programme de la salle;
+  - c. part des programmes spéciaux destinés à un public jeune et des films de réalisateur suisse;
+  - d. type de film et nombre d’entrées dans le cadre de programmes spéciaux.
+  - e. emplacement des salles (grande ville, ville moyenne ou campagne);
+  - [tab]
 
-2
+### 2.3 Mesures non pécuniaires
 
-Critères des aides financières allouées à la collecte,
-à la conservation et à la restauration du patrimoine
-cinématographique
+- L’OFC peut également soutenir la qualité et la diversité de l’offre cinématographique par des mesures non pécuniaires, par exemple par des conseils, des recommandations et des patronages (art. 13, al. 2, LCin).
 
-2.1
+Annexe 4
 
-Les acquisitions et les activités de collection doivent porter en particulier sur
-les films qui ont un rapport avec la Suisse (helvetica). Ces films doivent être
-rendus accessibles aux générations futures. La priorité va aux films suisses
-et aux coproductions avec l’étranger reconnues, celles notamment soutenues
-par la Confédération et qui pour cette raison sont transmises à la fondation
-«Cinémathèque Suisse».
+(art. 15, al. 4, 16, al. 2, et 18, al. 3)
 
-2.2
+# Régime d’encouragement concernant la promotion <br>de la culture cinématographique et de la formation continue pour les années 2021 à 2024
 
-Le patrimoine audiovisuel existant doit être complètement inventorié, ses
-fonds conservés autant que possible et rendu accessible au public, notamment à la recherche.
+## 1 Objectifs et indicateurs pour l’évaluation
 
-53
+### 1.1 Évaluation
 
-443.113
-2.3
+- 1.1.1 L’OFC établit des rapports périodiques sur la mise en œuvre des régimes d’encouragement du cinéma, en particulier sur la réalisation des objectifs énoncés ci-dessous.
+- 1.1.2 L’évaluation finale est confiée à des spécialistes externes.
+- 1.1.3 Pour les années 2021 à 2024, l’efficacité des mesures de promotion de la création cinématographique suisse en Suisse et à l’étranger sera évaluée en priorité.
 
-54
+### 1.2 Objectifs en matière de culture cinématographique
 
-Cinématographie
+- 1.2.1 Les organisations de culture cinématographique professionnelles actives dans toute la Suisse doivent être renforcées dans les domaines des festivals, de la médiation cinématographique et de la promotion de films.
+- 1.2.2
+  Les indicateurs de cet objectif sont les suivants:
+  - a. qualifications et conditions salariales, en particulier pour les postes-clés tels que la direction, la programmation, la rédaction, la communication et la technique;
+  - b. degré d’autofinancement;
+  - c. synergies par le biais de coopérations avec des organisations tierces en Suisse et à l’étranger.
+- 1.2.3 L’ensemble de la population doit avoir la possibilité de se confronter à la création cinématographique nationale et internationale actuelle.
+- 1.2.4
+  Les indicateurs de cet objectif sont les suivants:
+  - a. nombre d’activités (festivals, publications, manifestations, projections);
+  - b. entrées, tirage ou intensité d’utilisation selon la langue et la provenance régionale du public;
+  - c. nombre d’activités de médiation dépassant les frontières linguistiques;
+  - d. nombre d’activités par type et groupe cible.
+- 1.2.5 La population doit pouvoir avoir accès à une offre cinématographique variée et de qualité, notamment lors de festivals de cinéma.
+- 1.2.6
+  Les indicateurs de cet objectif sont les suivants:
+  - a. origine des films présentés;
+  - b. sexe du réalisateur;
+  - c. nombre de nouveaux films et de rétrospectives;
+  - d. critères de sélection de la programmation;
+  - e. nombre de spectateurs au total, ainsi que par film et par festival.
 
-S’agissant des restaurations la priorité va aux helvetica menacés. La restauration des autres fonds se fait en fonction de leur unicité et de l’urgence.
+### 1.3 Objectifs en matière de formation continue
+
+- 1.3.1 Un accompagnement et un encadrement professionnels par le biais de stages professionnels doivent être assurés pour la relève afin de garantir la continuité et la capacité de développement du cinéma suisse, en matière de nouvelles formes d’exploitation également.
+- 1.3.2
+  Les indicateurs de cet objectif sont les suivants:
+  - a. nombre de stages dans le cadre de productions cinématographiques;
+  - b. sexe des stagiaires;
+  - c. intégration professionnelle au terme du stage.
+- 1.3.3 Les professionnels travaillant dans les secteurs de la réalisation, de l’exploitation et de la médiation doivent avoir des possibilités de formation continue adaptée aux besoins, pour que le cinéma suisse reste compétitif sur le plan international.
+- 1.3.4 L’indicateur de cet objectif est le nombre et le type de cours de formation continue ainsi que le nombre de participants et leur satisfaction.
+
+## 2 Critères
+
+### 2.1 Critères d’encouragement de la culture cinématographique
+
+- 2.1.1 *Aide aux organisations de culture cinématographique*
+- 2.1.1.1 La Confédération peut allouer des aides financières destinées à couvrir les coûts d’exploitation d’organisations comme des festivals, des publications et des institutions de culture cinématographique qui contribuent de manière importante à la diffusion de la culture cinématographique et à la promotion de la création cinématographique par leurs activités suivies ou périodiques. Afin d’être mieux perçues dans les différentes régions linguistiques, les activités soutenues par la Confédération avec une contribution de plus d’un tiers des coûts doivent avoir recours à au moins deux langues nationales dans leur communication avec le public et offrir aux personnes atteintes d’un handicap un accès sans obstacles aux contenus et aux offres qu’elles diffusent.
+- 2.1.1.2
+  Le soutien est notamment destiné aux initiatives visant le domaine de la culture cinématographique qui contribuent dans une large mesure à:
+  - a. mettre à la disposition du public des données pertinentes et des informations objectives sur la création cinématographique;
+  - b. analyser la création cinématographique suisse actuelle de manière approfondie et critique pour un public aussi large que possible;
+  - c. promouvoir l’intérêt pour le cinéma dans la population suisse et à favoriser une réflexion critique à ce sujet, notamment chez les enfants et les jeunes;
+  - d. faciliter l’accès aux films suisses ainsi qu’aux films étrangers de qualité;
+  - e. améliorer les réseaux des professionnels du cinéma en Suisse et la collaboration internationale.
+- 2.1.1.3 Les aides financières sont en principe allouées sur la base d’une convention de prestations entre l’organisation concernée et l’OFC (art. 52). Si plusieurs organisations entrent en ligne de compte pour une convention de prestations, la sélection s’opère sur la base d’un appel d’offres. Il est possible de faire appel à des experts pour évaluer les demandes. Les conventions de prestations passées avec l’OFC sont conclues pour plusieurs années.
+- 2.1.1.4
+  Pour la sélection des organisations, les critères suivants en particulier sont déterminants:
+  - a. originalité et qualité des programmes, des rapports ou des informations proposées au public;
+  - b. indépendance de l’organisation, continuité et professionnalisme dans l’exécution des tâches;
+  - c. rayonnement et diffusion en Suisse et à l’étranger;
+  - d. cohérence et durabilité de la stratégie de développement, également dans l’optique de la numérisation, et utilisation efficace des moyens;
+  - e. coopération avec d’autres acteurs dans le domaine d’activités;
+  - f. contribution à la promotion de la création cinématographique suisse et à la mise en réseau des cinéastes suisses;
+  - g. nécessité et proportionnalité de la contribution demandée;
+  - h. prise en compte de la diversité et utilisation des ressources dans une optique de durabilité.
+- 2.2.2 *Encouragement d’un projet individuel*
+- 2.2.2.1 La Confédération peut allouer des aides financières pour des projets d’activités de culture cinématographique qui contribuent au maintien, au développement ou à la diffusion de la culture cinématographique et à la coopération en Suisse et à l’étranger. Les projets particulièrement novateurs sont privilégiés.
+- 2.2.2.2
+  En matière d’encouragement de projets de culture cinématographique, les critères suivants en particulier sont déterminants:
+  - a. pertinence et originalité du projet;
+  - b. complémentarité avec des activités déjà soutenues;
+  - c. professionnalisme;
+  - d. rayonnement national ou suprarégional;
+  - e. nécessité et proportionnalité de la contribution demandée;
+  - f. impact durable;
+  - g. prise en considération d’une utilisation durable des ressources.
+- 2.2.3 *Mesures non pécuniaires*
+- L’OFC peut également soutenir les efforts entrepris dans le domaine de la culture cinématographique et destinés notamment à sensibiliser la population à la culture et à la création cinématographiques suisses par des mesures non pécuniaires telles que des conseils, des recommandations ou des patronages (art. 13, al. 2, LCin).
+- 2.2.4 *Prix du cinéma*
+- L’OFC soutient l’allocation de distinctions à des films de diplôme et alloue des aides financières aux cinéastes dont le film de diplôme est nominé pour le Prix du cinéma suisse. La procédure est régie par les dispositions de l’ordonnance du DFI du 30 septembre 2004 concernant le Prix du cinéma suisse[^85].
+
+### 2.3 Critères d’encouragement de la formation continue
+
+- 2.3.1 La Confédération alloue des contributions structurelles à la fondation FOCAL pour la conception, l’organisation et l’offre de formations continues à l’intention des personnes actives dans les différents métiers du cinéma. Lors de la conclusion de la convention de prestations, il convient de vérifier que les cinéastes de toutes les parties du pays ont accès à l’offre de formation continue et que l’accès comporte le moins d’obstacles possible aux personnes atteintes d’un handicap.
+- 2.3.2
+  En outre, il convient de veiller aux priorités suivantes:
+  - a. professionnalisme et qualité de l’offre de formation continue grâce à des évaluations et à des mesures de garantie de la qualité;
+  - b. diversité et continuité de l’offre de formation continue avec la prise en compte de tous les métiers artistiques et techniques du cinéma;
+  - c. prise en compte des aspects de genre dans la conception de formations continues avec pour objectif de renforcer la présence des femmes dans la création cinématographique suisse;
+  - d. rapport à la pratique et orientation des formations continues en fonction des besoins de la branche cinématographique;
+  - e. choix des participants en fonction de leurs aptitudes, de leur expérience et de leur formation antérieure;
+  - f. prise en compte des développements techniques et liés à la production;
+  - g. mise en réseau et coordination avec d’autres institutions, notamment à l’étranger;
+  - h. prise en considération d’une utilisation durable des ressources.
+
+Annexe 5
+
+(art. 18, al. 2)
+
+# Régime d’encouragement concernant <br>la préservation du patrimoine cinématographique suisse <br>pour les années 2021 à 2024
+
+## 1 Objectifs et indicateurs pour l’évaluation
+
+### 1.1 Évaluation
+
+- 1.1.1 L’OFC rédige périodiquement un rapport sur la mise en œuvre des régimes d’encouragement du cinéma, notamment sur la façon dont l’objectif énoncé ci-après est atteint.
+- 1.1.2 L’évaluation finale est confiée à des spécialistes externes.
+- 1.1.3 Pour les années 2021 à 2024, le patrimoine audiovisuel de la Suisse sera évalué en priorité, avec un accent particulier sur l’accès à ce patrimoine.
+
+### 1.2 Objectifs dans le domaine du patrimoine cinématographique
+
+- 1.2.1 La création cinématographique suisse actuelle et le patrimoine audiovisuel de la Suisse sont collectés, archivés, inventoriés et restaurés; ils sont conservés en bon état à l’intention des générations futures, et sont ouverts et accessibles au public.
+- 1.2.2
+  Les indicateurs de cet objectif sont les suivants:
+  - a. degré d’inventorisation de la collection;
+  - b. degré de mise en œuvre de l’archivage;
+  - c. nombre de films mis à la disposition du public selon le type d’exploitation (en salle, festivals, en ligne, etc.);
+  - d. nombre de films restaurés.
+
+## 2 Critères des aides financières allouées à la collecte, à la conservation et à la restauration du patrimoine cinématographique
+
+- 2.1 La Confédération alloue des contributions structurelles à la fondation «Cinémathèque Suisse» pour la collecte, l’archivage, l’inventorisation, l’ouverture et l’accessibilité du patrimoine audiovisuel de la Suisse. Lors de la conclusion de la convention de prestations, il convient de veiller au respect des priorités suivantes:
+- 2.1.1 Les acquisitions et les activités de collection doivent porter en particulier sur les films qui ont un rapport avec la Suisse (helvetica). La priorité va aux films suisses et aux coproductions avec l’étranger reconnues, notamment celles soutenues par la Confédération et qui pour cette raison sont transmises à la fondation «Cinémathèque Suisse».
+- 2.1.2 S’agissant des restaurations, la priorité va aux helvetica menacés. La restauration des autres fonds se fait en fonction de leur unicité et de l’urgence.
+- 2.1.3 Une stratégie d’archivage à long terme doit être élaborée; elle doit présenter des perspectives pour la préservation du patrimoine cinématographique suisse à long terme et définir des mesures pour la mise en œuvre.
+- 2.1.4 La «Cinémathèque Suisse» tient compte, lors de la réalisation de ses tâches, du principe d’une utilisation économe des ressources.
+
+[^1]: RS 443.1
+[^2]: RS 443.11
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^4]: Introduite par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^5]: RS 443.116
+[^6]: RS 443.122
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^8]: Introduite par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^11]: Abrogée par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5949).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^17]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^18]: RS 443.122
+[^19]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^20]: Abrogé par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5949).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^23]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^24]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^25]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^27]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^28]: RS 443.122
+[^29]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^30]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^31]: Abrogé par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5949).
+[^32]: Introduite par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^33]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^34]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^35]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^36]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^37]: Abrogée par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5949).
+[^38]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^39]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^40]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^41]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^42]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^43]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^44]: RS 172.021
+[^45]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^46]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^47]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^48]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4323).
+[^49]: Introduit par le ch. I de l’O du DFI du 1er nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4323).
+[^50]: RS 172.021
+[^51]: Introduit par le ch. I de l’O du DFI du 1er nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4323).
+[^52]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^53]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^54]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^55]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^56]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^57]: RS 221.302
+[^58]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^59]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^60]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^61]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^62]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^63]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^64]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^65]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^66]: RS 443.122
+[^67]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^68]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^69]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^70]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^71]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^72]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^73]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^74]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^75]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^76]: Abrogé par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5949).
+[^77]: Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^78]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^79]: [RO 2003 305, 2006 2643, 2008 5071, 2011 6431, 2013 3543 4357, 2015 2939]
+[^80]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^81]: Abrogé par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5949).
+[^82]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5949).
+[^83]: RS 443.116
+[^84]: RS 443.122
+[^85]: RS 443.116
