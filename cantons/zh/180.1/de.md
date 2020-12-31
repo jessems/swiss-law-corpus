@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "180.1"
 title: "Kirchengesetz"
 lang: "de"
-version: "2018-04-01"
-source: "https://zh.odat.ch/cc/180.1-100.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/180.1-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23504"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -163,11 +163,13 @@ Die kantonalen kirchlichen Körperschaften sorgen mit einem Finanzausgleich für
 
 <sup>3</sup> Über Streitigkeiten entscheidet der Bezirksrat.[^5]
 
-###### § 15[^3] Zugang zu Personendaten
+###### § 15[^6] Zugang zu Personendaten
 
-<sup>1</sup> Die kantonalen kirchlichen Körperschaften und ihre Kirchgemeinden erhalten aus dem Einwohnerregister der Wohnsitzgemeinde und den Registern der Schulgemeinden unentgeltlich die Angaben, die sie zur Erfassung ihrer Mitglieder beziehungsweise zur Erfüllung ihrer kirchlichen Aufgaben benötigen.
+<sup>1</sup> Die kantonalen kirchlichen Körperschaften erhalten aus dem Einwohnerregister der Wohnsitzgemeinde und den Registern der Schulgemeinden unentgeltlich die Angaben, die sie zur Erfüllung ihrer kirchlichen Aufgaben benötigen.
 
-<sup>2</sup> Der Regierungsrat regelt durch Verordnung die Meldepflicht für Kinder, deren Zugehörigkeit zu einer anerkannten kirchlichen Körperschaft oder zu einer anerkannten jüdischen Gemeinde sich nicht aufgrund der elterlichen Verhältnisse ergibt.
+<sup>2</sup> Die Kirchgemeinden der kantonalen kirchlichen Körperschaften erhalten aus dem Einwohnerregister der Wohnsitzgemeinde und den Registern der Schulgemeinden unentgeltlich die Angaben, die sie zur Erfassung ihrer Mitglieder beziehungsweise zur Erfüllung ihrer kirchlichen Aufgaben benötigen.
+
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung die Meldepflicht für Kinder, deren Zugehörigkeit zu einer anerkannten kirchlichen Körperschaft oder zu einer anerkannten jüdischen Gemeinde sich nicht aufgrund der elterlichen Verhältnisse ergibt.
 
 ###### § 16[^3] Zulassung zur seelsorgerischen Tätigkeit
 
@@ -175,7 +177,7 @@ Die Pfarrerinnen und Pfarrer der anerkannten kirchlichen Körperschaften haben A
 
 ###### § 17[^3] Anwendung des Gemeindegesetzes
 
-Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes[^6] sinngemäss anwendbar. Vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes oder der Organisationsordnungen der kantonalen kirchlichen Körperschaften.
+Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes[^7] sinngemäss anwendbar. Vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes oder der Organisationsordnungen der kantonalen kirchlichen Körperschaften.
 
 ## C. Wahlen und Abstimmungen an der Urne[^4]
 
@@ -263,7 +265,7 @@ Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes[^6] sinngemäs
 
 <sup>2</sup> Rekursentscheide des Regierungsrates können von den kantonalen kirchlichen Körperschaften mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
-<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^7].
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^8].
 
 ###### § 24[^3] Ausführungsbestimmungen
 
@@ -273,7 +275,7 @@ Der Regierungsrat regelt in einer Verordnung die Einzelheiten zu den Kostenbeitr
 
 ###### § 25[^3]
 
-<sup>1</sup> Die Kirchgemeinden erheben von den Angehörigen ihrer Konfession und den juristischen Personen nach Massgabe des Steuergesetzes vom 8. Juni 1997[^8] die Kirchensteuer. Dieses Gesetz kommt unmittelbar zur Anwendung.[^9]
+<sup>1</sup> Die Kirchgemeinden erheben von den Angehörigen ihrer Konfession und den juristischen Personen nach Massgabe des Steuergesetzes vom 8. Juni 1997[^9] die Kirchensteuer. Dieses Gesetz kommt unmittelbar zur Anwendung.[^10]
 
 <sup>2</sup> Die Erträge aus den Kirchensteuern der juristischen Personen dürfen nicht für kultische Zwecke verwendet werden. Über die Verwendung dieser Steuererträge legen die kantonalen kirchlichen Körperschaften gesamthaft Rechenschaft ab.
 
@@ -281,7 +283,7 @@ Der Regierungsrat regelt in einer Verordnung die Einzelheiten zu den Kostenbeitr
 
 ## C. Kirchliche Liegenschaften im Eigentum des Kantons
 
-###### § 26[^10]
+###### § 26[^11]
 
 <sup>1</sup> Das Grossmünster sowie die Klosterkirchen Kappel und Rheinau stehen im Eigentum des Kantons.
 
@@ -290,7 +292,7 @@ Der Regierungsrat regelt in einer Verordnung die Einzelheiten zu den Kostenbeitr
 - a. das Grossmünster und die Klosterkirche Kappel aufgrund von Verträgen zwischen dem Kanton und der Evangelisch-reformierten Landeskirche,
 - b. die Klosterkirche Rheinau aufgrund eines Vertrages zwischen dem Kanton und der Römisch-katholischen Körperschaft.
 
-<sup>3</sup> Der Rechtsschutz richtet sich nach den §§ 81ff. des Verwaltungsrechtspflegegesetzes[^7].[^9]
+<sup>3</sup> Der Rechtsschutz richtet sich nach den §§ 81ff. des Verwaltungsrechtspflegegesetzes[^8].[^10]
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -322,7 +324,7 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Bestehende Verträge zwischen den kirchlichen Körperschaften des öffentlichen Rechts und der Versicherungskasse für das Staatspersonal werden durch den Erlass dieses Gesetzes nicht berührt.
 
-###### § 32[^10] Übertragung kirchlicher Liegenschaften
+###### § 32[^11] Übertragung kirchlicher Liegenschaften
 
 <sup>1</sup> Pfarrliegenschaften und Kirchen, die sich im Eigentum des Kantons befinden, werden innert einer vom Regierungsrat zu bestimmenden Frist ins Eigentum der entsprechenden Kirchgemeinden übertragen.
 
@@ -346,27 +348,28 @@ Die Amtsdauer der von den Stimmberechtigten, vom Regierungsrat und vom Kirchenra
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gemeindegesetz vom 6. Juni 1926[^6]: . . .[^11]
-- b. Das Gesetz über die politischen Rechte vom 1. September 2003[^12]: . . .[^11]
-- c. . . .[^13]
-- d. Das Gesetz über die Bezirksverwaltung vom 10. März 1985[^14]: . . .[^11]
-- e. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^7]: . . .[^11]
-- f. Das Steuergesetz vom 8. Juni 1997[^8]: . . .[^11]
-- g. Das Erbschafts- und Schenkungssteuergesetz vom 28. September 1986[^15]: . . .[^11]
+- a. Das Gemeindegesetz vom 6. Juni 1926[^7]: . . .[^12]
+- b. Das Gesetz über die politischen Rechte vom 1. September 2003[^13]: . . .[^12]
+- c. . . .[^14]
+- d. Das Gesetz über die Bezirksverwaltung vom 10. März 1985[^15]: . . .[^12]
+- e. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^8]: . . .[^12]
+- f. Das Steuergesetz vom 8. Juni 1997[^9]: . . .[^12]
+- g. Das Erbschafts- und Schenkungssteuergesetz vom 28. September 1986[^16]: . . .[^12]
 
 [^1]: OS 62, 482.
 [^2]: ABl 2006, 573.
 [^3]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
 [^4]: Fassung gemäss G vom 28. August 2017 (OS 73, 117; ABl 2016-09-23). In Kraft seit 1. April 2018.
 [^5]: Eingefügt durch G vom 28. August 2017 (OS 73, 117; ABl 2016-09-23). In Kraft seit 1. April 2018.
-[^6]: LS 131.1.
-[^7]: LS 175.2.
-[^8]: LS 631.1.
-[^9]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^10]: §§ 26 und 32 in Kraft seit 1. Januar 2008 (OS 62, 499).
-[^11]: Text siehe OS 62, 482.
-[^12]: LS 161.
-[^13]: Aufgehoben durch Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
-[^14]: LS 173.1.
-[^15]: LS 632.1.
-[^16]: LS 171.1.
+[^6]: Fassung gemäss G vom 28. August 2017 (OS 73, 117; ABl 2016-09-23). In Kraft seit 1. Januar 2021.
+[^7]: LS 131.1.
+[^8]: LS 175.2.
+[^9]: LS 631.1.
+[^10]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^11]: §§ 26 und 32 in Kraft seit 1. Januar 2008 (OS 62, 499).
+[^12]: Text siehe OS 62, 482.
+[^13]: LS 161.
+[^14]: Aufgehoben durch Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
+[^15]: LS 173.1.
+[^16]: LS 632.1.
+[^17]: LS 171.1.
