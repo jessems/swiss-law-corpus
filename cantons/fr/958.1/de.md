@@ -1,297 +1,314 @@
 ---
 jurisdiction: "FR"
 number: "958.1"
-title: "Lotteriegesetz"
+title: "Geldspielgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23732/de"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.1/versions/7225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5368"
-format: "pdf"
+format: "lexwork"
 ---
 
 958.1
-Lotteriegesetz
-vom 14.12.2000 (Fassung in Kraft getreten am 01.01.2011)
+
+Geldspielgesetz
+
+(EGBGS)
+
+vom 17.09.2020 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien
-und die gewerbsmässigen Wetten;
-gestützt auf die Verordnung vom 27. Mai 1924 zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten;
-nach Einsicht in die Botschaft des Staatsrates vom 11. Juli 2000;
+
+gestützt auf das Bundesgesetz über Geldspiele vom 29. September 2017 (BGS);
+
+gestützt auf die Bundesverordnung über Geldspiele vom 7. September 2018 (VGS);
+
+gestützt auf das gesamtschweizerische Geldspielkonkordat vom 20. Mai 2019 (GSK);
+
+gestützt auf die Westschweizer Vereinbarung vom 29. November 2019 über Geldspiele (CORJA);
+
+nach Einsicht in die Botschaft 2020-DSJ-21 des Staatsrats vom 9. Juni 2020;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-1
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Art. 1
-Gegenstand
-1
-Dieses Gesetz regelt die Lotterien, Tombolas und gewerbsmässigen Wetten, wie sie im Bundesrecht definiert und bewilligt sind.
-Art. 2
-Definitionen
-1
-Als Lotterien gelten alle Veranstaltungen, bei denen gegen Leistung eines
-Einsatzes oder bei Abschluss eines Rechtsgeschäftes ein vermögensrechtli cher Vorteil als Gewinn in Aussicht gestellt wird, über dessen Erwerb, Grösse oder Beschaffenheit planmässig durch Ziehung von Losen oder Nummern oder durch ein ähnliches auf Zufall gestelltes Mittel entschieden wird.
-2
-Als Tombolas gelten alle Lotterien, die innerhalb eines Unterhaltungsanlasses organisiert werden, deren Gewinne nicht in Geldbeträgen bestehen
-und bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung
-der Gewinne in unmittelbarem Zusammenhang mit dem Unterhaltungsanlass erfolgen.
-3
-Die Lottos sind den Lotterien gleichgestellt, unter Vorbehalt der besonderen Vorschriften dieses Gesetzes.
-4
-Als gewerbsmässige Wetten gelten die gewerbsmässige Vermittlung und
-Eingehung von Wetten am Totalisator bei Pferderennen, Windhunderennen
-und ähnlichen Veranstaltungen.
-1
+###### Art. 1 Gegenstand
 
-958.1
+<sup>1</sup> Dieses Gesetz regelt:
 
-Lotterie – G
+- a) das vorgängige Zustimmungsverfahren für die Niederlassung von Spielbanken und die Besteuerung der Bruttospielerträge;
+- b) die Durchführung und die Besteuerung von Geschicklichkeitsgrossspielen;
+- c) die Durchführung und die Beaufsichtigung von Kleinspielen.
 
-Art. 3
-Ausführungsorgane – Staatsrat
-1
-Der Staatsrat übt die Oberaufsicht im Bereich der Lotterien, Tombolas und
-gewerbsmässigen Wetten aus.
-2
-Er erlässt die Ausführungsbestimmungen zu diesem Gesetz.
-Art. 4
-Ausführungsorgane – Direktion
-1
-Die für die Gewerbepolizei zuständige Direktion 1) sorgt für die Anwendung dieses Gesetzes. Sie verfügt zu diesem Zweck über das Amt für
-Gewerbepolizei, welches bei Bedarf die Kantonspolizei hinzuziehen kann.
-2
-Sie ist zuständig für die Erteilung und den Entzug der Bewilligungen für
-Lotterien und gewerbsmässige Wetten.
-3
-Im Übrigen fällt sie die Entscheide, für die dieses Gesetz oder sein Aus führungsreglement nicht die Zuständigkeit einer anderen Behörde vorsieht.
-Art. 5
-Ausführungsorgane – Oberamtmann
-1
-Der Oberamtmann ist zuständig für die Erteilung und den Entzug der Bewilligungen für Lottos.
-Art. 6
-Rechtsmittel
-1
-Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
-2
+###### Art. 2 Begriffe
 
-Bewilligungen
+<sup>1</sup> In diesem Gesetz gelten folgende Begriffsbestimmungen:
 
-Art. 7
-Grundsatz
-1
-Für die Organisation von Lotterien, Lottos und gewerbsmässigen Wetten
-ist eine Bewilligung erforderlich. Diese wird nur den Körperschaften und
-Anstalten des öffentlichen Rechts sowie den privatrechtlichen Personenvereinigungen und Stiftungen erteilt, die ihren Sitz in der Schweiz haben und
-Gewähr für die korrekte Durchführung der Lotterie bieten.
-2
-Für die Tombolas ist keine Bewilligung erforderlich.
-Art. 8
-Lotterien und Lottos – Bedingungen
-1
-Die Bewilligung für die Organisation einer Lotterie oder eines Lottos ist
-nicht übertragbar.
-2
-Sie wird für Spiele erteilt, die einem gemeinnützigen oder wohltätigen
-Zweck dienen.
-1)
+- a) Geschicklichkeitsgrossspiele: automatisierte Geldspiele, die interkantonal oder online durchgeführt werden und bei denen der Spielgewinn ganz oder überwiegend von der Geschicklichkeit der Spielerin oder des Spielers abhängt;
+- b) Spiellokale: öffentliche Orte, die ausschliesslich für automatisiert durchgeführte Geschicklichkeitsspiele bestimmt sind;
+- c) Kleinspiele: Kleinlotterien, lokale Sportwetten und kleine Pokerturniere, die nicht automatisiert, nicht interkantonal und nicht online durchgeführt werden;
+- d) Lottos: Kleinlotterien, die bei einem Unterhaltungsanlass angeboten werden, deren Gewinne in Sachpreisen oder Bargeld bestehen und deren Reingewinne vollumfänglich für gemeinnützige Zwecke oder für die eigenen Zwecke der Veranstalterin oder des Veranstalters verwendet werden;
+- e) Tombolas: Kleinlotterien, die bei einem Unterhaltungsanlass angeboten werden, bei denen die Summe aller Einsätze 50'000 Franken nicht übersteigt und deren Gewinne ausschliesslich in Sachpreisen bestehen.
 
-Heute: Sicherheits- und Justizdirektion.
+# 2 Vollzugsorgane
 
-2
+###### Art. 3 Staatsrat
 
-958.1
+<sup>1</sup> Der Staatsrat ist die zuständige kantonale Behörde im Bereich Spielbanken und hat namentlich die Aufgabe, die kantonale Zustimmung für die Niederlassung von Spielbanken zu erteilen und mit der Eidgenössischen Spielbankenkommission (ESBK) die Vereinbarungen über die Aufsicht und über die Verfolgung von Delikten abzuschliessen.
 
-Lotterie – G
+<sup>2</sup> Er kann ein von ihm bezeichnetes Organ damit beauftragen, die aus dem Betrieb von Spielbankenspielen fliessenden Erträge für öffentliche Interessen oder gemeinnützige Zwecke zu verteilen.
 
-Art. 9
-Lotterien und Lottos – Risiken
-1
-Die Inhaberinnen oder die Inhaber einer Bewilligung müssen die damit
-verbundenen Risiken tragen.
-2
-Sie können die Organisation des Spiels einer natürlichen Person anvertrauen, die das 18. Altersjahr vollendet hat. Sie können ihr eine angemessene
-Entschädigung entrichten.
-Art. 10
-Lotterien und Lottos – Wert der Gewinne
-1
-Der Wert der Lotteriegewinne muss mindestens 25 % der Verlosungssumme betragen, und der Wert der auszugebenden Lose darf 100'000 Franken
-nicht übersteigen; die grossen Lotterien nach Artikel 12 bleiben vorbehal ten.
-2
-Bei einem Lotto darf der Gesamtwert der Preise 50'000 Franken nicht
-übersteigen.
-Art. 11
-Lotterien und Lottos – Abgabe
-1
-Für die Bewilligung muss eine Betriebsabgabe entrichtet werden, die 2 %
-des Gesamtbetrages der auszugebenden Lose oder für ein Lotto 2 % des Gesamtwertes der Preise beträgt.
-2
-Für eine auf interkantonaler Ebene durchgeführte Lotterie wird die Abgabe
-auf die im Kanton abgesetzten Lose berechnet.
-3
-Die Abgabe darf nicht weniger als 100 Franken betragen; sie muss bei der
-Aushändigung der Bewilligung bezahlt werden.
-4
-Der Ertrag aus den Abgaben wird ausschliesslich zur Subventionierung
-von kulturellen, sozialen und sportlichen Projekten verwendet.
-Art. 12
-Lotterien und Lottos – Interkantonale Koordination
-1
-Der Staatsrat kann mit den Regierungen anderer Kantone Vereinbarungen
-abschliessen, die namentlich zum Zweck haben:
-a) die Bewilligungspolitik der Kantone für grosse Lotterien zu koordinieren;
-b) den Begriff der grossen Lotterien zu definieren;
-c) eine gleichmässige Verteilung der Betriebsgewinne aus den grossen
-Lotterien unter den Unterzeichnerkantonen zu organisieren und zu
-überwachen;
-d) grosse Lotterien nur unter der Voraussetzung der finanziellen Beteiligung an einem interkantonalen Programm zur Prävention der Spielsucht zu bewilligen;
+<sup>3</sup> Er setzt die Öffnungs- und Schliessungszeiten der Spielbanken fest.
 
-3
+<sup>4</sup> Er erlässt die Ausführungsbestimmungen zu diesem Gesetz und koordiniert und harmonisiert sie mit jenen der übrigen Westschweizer Kantone.
 
-958.1
+###### Art. 4 Direktionen – Allgemeine Zuständigkeit
 
-Lotterie – G
+<sup>1</sup> Die für die Gewerbepolizei zuständige Direktion[^1] sorgt für den Vollzug dieses Gesetzes und von dessen Ausführungsbestimmungen.
 
-e)
+<sup>2</sup> Sie hat folgende Aufgaben:
 
-vorzusehen, dass die Bewilligungen für grosse Lotterien einer oder
-mehreren nationalen oder regionalen Institutionen erteilt werden, die
-von den Unterzeichnerkantonen beauftragt werden, diese Lotterien
-gemeinsam oder individuell zu betreiben;
-f)
-der oder den organisierenden Institutionen die Verpflichtung aufzuerlegen, die gesamten Betriebsgewinne an unabhängige Organe abzugeben, die gehörig ermächtigt sind, diese unter die gemeinnützigen oder
-wohltätigen Institutionen aufzuteilen, wobei gemäss den in der Bewil ligung festgelegten Bedingungen die Beachtung des Bundesrechts im
-Hinblick auf die Transparenz und die Veröffentlichung der Rechnung
-gewährleistet werden muss.
-2
-Er wird zudem ermächtigt, solche Vereinbarungen zu ändern oder zu kündigen.
-Art. 13
-Wetten – Bedingungen
-1
-Die Organisatorin oder der Organisator von gewerbsmässigen Wetten muss
-über ein Teilnahmereglement sowie über homologierte und je nach Art der
-Tätigkeit programmierte Terminals verfügen.
-Art. 14
-Wetten – Wert der Gewinne
-1
-Der Wert der Gewinne ist von der Höhe der Wetten abhängig.
-2
-In jedem Fall müssen mindestens 70 % der Wetteinnahmen als Gewinn
-ausgezahlt werden.
-Art. 15
-Wetten – Abgabe
-1
-Für die Bewilligung ist eine Abgabe in Höhe von 6 % des Betrages der
-Wetteinnahmen zu entrichten.
-Art. 16
-Entzug
-1
-Die Bewilligung wird entzogen, wenn:
-a) die Inhaberin oder der Inhaber die durch dieses Gesetz oder sein Ausführungsreglement auferlegten Pflichten nicht beachtet;
-b) eine der Bedingungen für ihre Erteilung nicht mehr erfüllt ist;
-c) die Inhaberin oder der Inhaber den geschuldeten Betrag der Abgabe
-nicht bezahlt.
+- a) Sie bewilligt die Inbetriebnahme von Spiellokalen, die für Geschicklichkeitsgrossspiele vorgesehen sind.
+- b) Sie stellt die Betriebsabgabe für Geschicklichkeitsgrossspiele in Rechnung.
+- c) Sie erteilt und entzieht die Betriebsbewilligung für Kleinspiele mit Ausnahme von Lottos.
 
-4
+<sup>3</sup> Im Übrigen fällt sie die Entscheide, für die im Gesetz und in seinen Ausführungsbestimmungen nicht die Zuständigkeit einer anderen Behörde vorgesehen wird.
 
-958.1
+###### Art. 5 Direktionen – Besondere Zuständigkeit
 
-Lotterie – G
+<sup>1</sup> Die für die Prävention von exzessivem Geldspiel zuständige Direktion[^2] wird in die Verfahren zur Aufhebung einer Spielsperre gemäss Artikel 81 BGS einbezogen, die eine Person bei einer Spielbank oder bei einer Veranstalterin oder einem Veranstalter von Grossspielen beantragt.
 
-3
+###### Art. 6 Oberamtsperson
 
-Strafbestimmungen
+<sup>1</sup> Die Oberamtsperson ist zuständig für die Erteilung und den Entzug der Bewilligungen für Lottos.
 
-Art. 17
-Strafen
-1
-Soweit die Widerhandlung nicht bereits durch Bundesrecht geahndet wird,
-wird mit einer Busse bis zu 5000 Franken, bei Rückfall innert zweier Jahre
-seit der letzten Widerhandlung bis zu 10'000 Franken, bestraft, wer:
-a) eine in diesem Gesetz geregelte Tätigkeit ausübt, ohne im Besitz der
-erforderlichen Bewilligung zu sein;
-b) die in den Artikeln 8–10 sowie 13 und 14 dieses Gesetzes enthaltenen
-Pflichten nicht erfüllt.
-Art. 18
-Verfahren
-1
-Die Busse wird in jedem Fall vom Oberamtmann nach dem Justizgesetz
-ausgesprochen.
-4
+<sup>2</sup> Sie ist zuständig für die Anordnung der vorläufigen Schliessung eines Spiellokals bei Ordnungsstörungen. Sie informiert die Behörde, die für den Patententzug zuständig ist, über den Schliessungsentscheid.
 
-Schlussbestimmungen
+###### Art. 7 Kantonspolizei
 
-Art. 19
-Aufhebung bisherigen Rechts
-1
-Das Gesetz vom 7. Mai 1930 betreffend die Lotterien und die gewerbsmässigen Wetten (SGF 958.1) wird aufgehoben.
-Art. 20
-Vollzug und Inkrafttreten
-1
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens. 2)
+<sup>1</sup> Die Kantonspolizei kontrolliert:
 
-2)
+- a) die Patente für den Betrieb von Spiellokalen;
+- b) die Einhaltung der Vorschriften über das Zutrittsalter;
+- c) die Einhaltung der Öffnungs- und Schliessungszeiten von Spiellokalen;
+- d) die Betriebsbewilligungen von Kleinspielen.
 
-Datum des Inkrafttretens: 1. Juli 2001 (StRB 27.03.2001).
+<sup>2</sup> Sie kann von dem für die Gewerbepolizei zuständigen Amt[^3] (das Amt) mit weiteren Kontrollen beauftragt werden.
 
-5
+# 3 Spielbanken
 
-958.1
+###### Art. 8 Vorgängige Zustimmung
 
-Lotterie – G
+<sup>1</sup> Der Staatsrat überweist das Zulassungsgesuch dem Gemeinderat der Gemeinde, in der die Spielbank betrieben wird, der für die vorgängige Zustimmung im Sinne von Artikel 8 Abs. 1 Bst. e BGS zuständig ist.
 
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-14.12.2000
-14.11.2002
-31.05.2010
+<sup>2</sup> Diese Zustimmung oder ihre Verweigerung wird derjenigen des Kantons zuhanden der ESBK beigelegt.
 
-Berührtes Element
-Erlass
-Art. 4
-Art. 18
+###### Art. 9 Abgabe
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
+<sup>1</sup> Der Kanton erhebt eine Abgabe auf dem Bruttospielertrag aus dem Betrieb von Spielbanken, die über eine Konzession B verfügen.
 
-Inkrafttreten
-01.07.2001
-01.01.2003
-01.01.2011
+<sup>2</sup> Sie beträgt 40 % der gesamten, dem Bund zustehenden Spielbankenabgabe.
 
-Quelle (ASF seit 2002)
-BL/AGS 2000 f 835 / d 817
-2002_120
-2010_066
+<sup>3</sup> Der Staatsrat kann die ESBK mit der Erhebung der kantonalen Abgabe betrauen.
 
-Inkrafttreten
-01.07.2001
-01.01.2003
-01.01.2011
+# 4 Grossspiele
 
-Quelle (ASF seit 2002)
-BL/AGS 2000 f 835 / d 817
-2002_120
-2010_066
+## 4.1 Geschicklichkeitsgrossspiele
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 4
-Art. 18
+###### Art. 10 Bewilligungsgrundsatz
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
+<sup>1</sup> Die Durchführung von Geschicklichkeitsgrossspielen ist auf dem Gebiet des Kantons erlaubt.
 
-Beschluss
-14.12.2000
-14.11.2002
-31.05.2010
+## 4.2 Spiellokale
 
-6
+###### Art. 11 Patentsystem
+
+<sup>1</sup> Betreiberinnen und Betreiber von Spiellokalen müssen im Besitz eines Patentes sein. Dieses Patent ist persönlich und unübertragbar.
+
+<sup>2</sup> Das Patent wird für fünf Jahre und für bestimmte Räume erteilt. Es wird von Amtes wegen unter den in den Ausführungsbestimmungen festgelegten Bedingungen erneuert.
+
+<sup>3</sup> Ist die Betreiberin oder der Betreiber eines Spiellokals nicht selbst Eigentümerin bzw. Eigentümer des Gebäudes, in dem die Tätigkeit ausgeübt werden soll, muss dem Patentgesuch die Zustimmung der Eigentümerin oder des Eigentümers beiliegen.
+
+<sup>4</sup> Das Patent für ein Spiellokal entbindet nicht von der Pflicht, von der interkantonalen Behörde die notwendigen Bewilligungen für die im Spiellokal durchgeführten Geschicklichkeitsgrossspiele einzuholen.
+
+###### Art. 12 Juristische Person
+
+<sup>1</sup> Will eine juristische Person ein Spiellokal betreiben, so wird das Patent der für die Betriebsführung verantwortlichen natürlichen Person erteilt.
+
+###### Art. 13 Persönliche Anforderungen
+
+<sup>1</sup> Das Patent wird einer Person erteilt:
+
+- a) die entweder Schweizer Bürgerin oder Bürger oder Angehörige oder Angehöriger eines Mitgliedstaats der Europäischen Union oder eines Mitgliedstaats der Europäischen Freihandelsassoziation oder, bei Angehörigen anderer Staaten, im Besitz einer Aufenthaltsbewilligung ist;
+- b) die handlungsfähig ist;
+- c) gegen die keine Verlustscheine ausgestellt wurden;
+- d) die durch ihr Vorleben und ihr Verhalten die nötige Sicherheit dafür bietet, dass das Spiellokal unter Einhaltung der Bestimmungen dieses Gesetzes und der Vorschriften auf dem Gebiet der sozialen Sicherheit, des Arbeitsrechts und der Fremdenpolizei geführt wird.
+
+###### Art. 14 Räumlichkeiten
+
+<sup>1</sup> Jedes Spiellokal muss den in der Spezialgesetzgebung auf dem Gebiet der Bau- und Feuerpolizei sowie der Gesundheit vorgesehenen Anforderungen für Sicherheit, Sauberkeit und Hygiene genügen. Die Bestimmungen auf den Gebieten des Umweltschutzes und der Zugänglichkeit für Personen mit eingeschränkter Mobilität bleiben vorbehalten.
+
+<sup>2</sup> Der Standort von Spiellokalen unterliegt der Einschränkung von Artikel 71 Abs. 3 VGS.
+
+###### Art. 15 Patententzug
+
+<sup>1</sup> Das Patent kann entzogen werden, wenn die Betreiberin oder der Betreiber des Spiellokals den Pflichten, die ihr bzw. ihm in diesem Gesetz oder in seinem Ausführungsreglement auferlegt werden, nicht nachkommt.
+
+<sup>2</sup> Es muss der Patentinhaberin oder dem Patentinhaber entzogen werden, wenn:
+
+- a) sie oder er zweimal innert fünf Jahren wegen eines schweren Verstosses gegen dieses Gesetz verurteilt wurde;
+- b) ihr oder sein Spiellokal zum zweiten Mal innert drei Jahren vorübergehend geschlossen werden musste;
+- c) ihr oder sein Spiellokal schwere Ordnungsstörungen verursacht;
+- d) sie oder er die Bedingungen nach Artikel 13 dieses Gesetzes nicht mehr erfüllt.
+
+<sup>3</sup> Die Strafbehörden und die Kantonspolizei informieren die für den Patententzug zuständige Behörde über Entscheide und Einsätze, die in Anwendung dieses Gesetzes oder des Schweizerischen Strafgesetzbuchs erfolgt sind.
+
+###### Art. 16 Öffnungs- und Schliessungszeiten
+
+<sup>1</sup> Spiellokale dürfen täglich von 10 Uhr bis Mitternacht geöffnet sein.
+
+###### Art. 17 Schutz von Minderjährigen
+
+<sup>1</sup> Personen, die das 18. Altersjahr noch nicht vollendet haben, haben keinen Zutritt zu Spiellokalen.
+
+<sup>2</sup> Die Betreiberin oder der Betreiber des Spiellokals ist für die Einhaltung dieser Vorschrift verantwortlich.
+
+###### Art. 18 Öffentliche Ruhe und Ordnung
+
+<sup>1</sup> Die für das Spiellokal verantwortliche Person ist angehalten, in den Räumlichkeiten für Ordnung zu sorgen; wenn nötig, benachrichtigt sie die Polizei.
+
+<sup>2</sup> Sie ergreift alle nötigen Massnahmen, damit die Nachbarschaft durch den Betrieb des Spiellokals nicht belästigt wird.
+
+<sup>3</sup> Wenn die Umstände es erfordern, können ihr Auflagen für die Wahrung der öffentlichen Ruhe und Ordnung gemacht werden.
+
+<sup>4</sup> Im Falle von Ordnungsstörungen kann für die Dauer von bis zu dreissig Tagen die vorläufige Schliessung angeordnet werden.
+
+## 4.3 Gemeinsame Bestimmung
+
+###### Art. 19 Gebühren und Abgaben
+
+<sup>1</sup> Der Kanton erhebt:
+
+- a) eine Gebühr für die Erteilung und für die Erneuerung eines Spiellokal-Patentes, deren Tarif vom Staatsrat festgesetzt wird.
+- b) eine Betriebsabgabe für Geschicklichkeitsgrossspiele von 100 Franken pro Jahr und Apparat. Die Abgabe kann proportional um höchstens die Hälfte reduziert werden, wenn das Spiel nicht das ganze Jahr über durchgeführt wird. 25 % des Ertrags aus dieser Abgabe werden für soziale Projekte in der Prävention und in der Spielsuchtbekämpfung verwendet.
+
+<sup>2</sup> Die Gebühr wird von der Inhaberin oder vom Inhaber des Spiellokalpatentes geschuldet.
+
+<sup>3</sup> Die Betriebsabgabe wird von der Person geschuldet, die über die Bewilligung der interkantonalen Behörde verfügt.
+
+<sup>4</sup> Die Besteuerung der Geschicklichkeitsgrossspiele durch die Gemeinden bleibt vorbehalten.
+
+# 5 Kleinspiele
+
+## 5.1 Kleine Pokerturniere
+
+###### Art. 20 Schutz von Minderjährigen
+
+<sup>1</sup> Personen, die das 18. Altersjahr noch nicht vollendet haben, dürfen nicht an kleinen Pokerturnieren teilnehmen.
+
+###### Art. 21 Allgemeine Voraussetzungen
+
+<sup>1</sup> Die Anforderungen nach Artikel 32, 33, 36, 37, 39 und 40 BGS und diejenigen nach Artikel 39 VGS gelten für alle Pokerturniere, die auf dem Gebiet des Kantons veranstaltet werden.
+
+<sup>2</sup> Die Veranstalterin oder der Veranstalter stellt den Spielerinnen und Spielern die nötigen Informationen für die Teilnahme am Spiel und Informationen zur Prävention von exzessivem Geldspiel klar erkennbar zur Verfügung.
+
+<sup>3</sup> Jede Bewilligung gilt höchstens für die Dauer von sechs Monaten.
+
+###### Art. 22 Besondere Bedingungen für regelmässige Turniere
+
+<sup>1</sup> Als regelmässige Turniere gelten kleine Pokerturniere, deren Veranstalterin oder Veranstalter mindestens zwölf Turniere pro Jahr durchführt oder die an einem Ort stattfinden, an dem mindestens zwölf Turniere pro Jahr veranstaltet werden.
+
+<sup>2</sup> Die Veranstalterin oder der Veranstalter von regelmässigen Turnieren muss folgende zusätzlichen Voraussetzungen erfüllen:
+
+- a) Sie oder er verbietet sich selbst und dem Personal jegliche Teilnahme an den von ihr bzw. ihm veranstalteten Turnieren.
+- b) Sie oder er garantiert die regelmässige Schulung des Personals in Zusammenarbeit mit der für die Prävention von exzessivem Geldspiel zuständigen Direktion[^4].
+- c) Sie oder er legt einen Plan mit konkreten Massnahmen gegen das exzessive Geldspiel und illegale Spiele in ihrem bzw. seinem Lokal vor.
+- d) Sie oder er versichert sich, dass Identität, Alter und Wohnadresse aller Spielerinnen und Spieler bekannt sind.
+- e) Sie oder er liefert dem Amt am Ende jedes Halbjahres einen statistischen Bericht über die Spielpraxis in ihrem bzw. seinem Lokal.
+
+###### Art. 23 Gebühren
+
+<sup>1</sup> Die Gebühr für die Bewilligungen richtet sich nach einem Tarif, der vom Staatsrat festgesetzt wird.
+
+###### Art. 24 Berichterstattung und Rechnungslegung
+
+<sup>1</sup> Für die Veranstalterinnen und Veranstalter von regelmässigen Turnieren gelten die Regeln für die Rechnungslegung und die Revision gemäss den Artikeln 48 und 49 Abs. 3 und 4 BGS.
+
+## 5.2 Andere Kleinspiele
+
+###### Art. 25 Lokale Sportwetten
+
+<sup>1</sup> Lokale Sportwetten sind auf dem Gebiet des Kantons verboten.
+
+<sup>2</sup> Der Staatsrat kann für ausserordentliche Sportereignisse von besonderem kulturellem oder kulturerblichem Interesse Bewilligungen erteilen.
+
+###### Art. 26 Kleinlotterien und Lottos – Bewilligungsvoraussetzungen
+
+<sup>1</sup> Die Anforderungen nach den Artikeln 32–34 und 37–40 BGS und nach Artikel 37 VGS gelten für alle Kleinlotterien und Lottos, die auf dem Gebiet des Kantons veranstaltet werden.
+
+<sup>2</sup> Die Dauer der Durchführung einer Kleinlotterie ist auf sechs Monate ab Eröffnung des Verkaufs begrenzt.
+
+<sup>3</sup> Aufgrund der Unterlagen, die der für die Erteilung der Bewilligung zuständigen Behörde eingereicht werden, muss feststellbar sein, ob die Veranstalterin oder der Veranstalter Gewähr bietet für eine transparente und einwandfreie Geschäfts- und Spieldurchführung, von der nur eine geringe Gefahr des exzessiven Geldspiels ausgeht.
+
+###### Art. 27 Kleinlotterien und Lottos – Gebühren
+
+<sup>1</sup> Die Gebühr für die Bewilligungen richtet sich nach einem Tarif, der vom Staatsrat festgesetzt wird.
+
+###### Art. 28 Tombolas
+
+<sup>1</sup> Tombolas im Sinne von Artikel 2 Abs. 1 Bst. e dieses Gesetzes bedürfen keiner Bewilligung, sondern einer vorgängigen einfachen Meldung an die zuständige Behörde.
+
+# 6 Rechtsmittel und Strafbestimmungen
+
+###### Art. 29 Rechtsmittel
+
+<sup>1</sup> Entscheide, die in Anwendung dieses Gesetzes getroffen werden, sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
+
+<sup>2</sup> Gegen Verfügungen über die Betriebsabgabe für Geschicklichkeitsspiele kann jedoch innert dreissig Tagen beim Amt schriftlich Einsprache erhoben werden. Die Einspracheentscheide sind mit Beschwerde beim Kantonsgericht anfechtbar.
+
+###### Art. 30 Strafbestimmungen – Strafen
+
+<sup>1</sup> Mit einer Busse bis zu 2000 Franken oder, bei Rückfall innert fünf Jahren seit der letzten Verurteilung wegen einer Widerhandlung gegen die kantonale Geldspielgesetzgebung, bis zu 10'000 Franken wird bzw. werden bestraft:
+
+- a) wer ohne Patent ein Spiellokal betreibt;
+- b) Veranstalterinnen und Veranstalter, die gegen die Vorschriften nach den Artikeln 16, 17 Abs. 1 und 20 dieses Gesetzes verstossen;
+- c) Kundinnen und Kunden, die sich weigern, die Anweisungen der Betreiberin oder des Betreibers des Spiellokals zu befolgen, und damit die öffentliche Ruhe und Ordnung stören.
+
+<sup>2</sup> Mit den im Schweizerischen Strafgesetzbuch vorgesehenen Sanktionen werden bestraft:
+
+- a) Minderjährige, die gegen die Artikel 17 Abs. 1 und 20 dieses Gesetzes verstossen;
+- b) Minderjährige, die sich weigern, die Anweisungen der Betreiberin oder des Betreibers des Spiellokals zu befolgen, und damit die öffentliche Ruhe und Ordnung stören.
+
+###### Art. 31 Strafbestimmungen – Verfahren
+
+<sup>1</sup> Die Strafe wird von der Oberamtsperson nach dem Justizgesetz ausgesprochen.
+
+# 7 Übergangsbestimmungen
+
+###### Art. 32
+
+<sup>1</sup> Die Bewilligungen für Kleinlotterien und Lottos, die unter dem alten Recht erteilt wurden, bleiben nach dem Inkrafttreten dieses Gesetzes noch höchstens sechs Monate gültig.
+
+<sup>2</sup> Die Patente für Spielsalons bleiben bis zum Ablaufen gültig. Sie unterstehen aber den Betriebsbedingungen nach diesem Gesetz, sobald es in Kraft getreten ist.
+
+2020_120
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 17.09.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_120 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 17.09.2020 | 01.01.2021 | 2020_120 |
+
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
+[^2]: Heute: Direktion für Gesundheit und Soziales.
+[^3]: Heute: Amt für Gewerbepolizei.
+[^4]: Heute: Direktion für Gesundheit und Soziales.
