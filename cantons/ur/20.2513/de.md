@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2513"
 title: "REGLEMENT zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/90548/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18230"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 20.2513
 REGLEMENT
 zum Gesetz über die Familienzulagen (FZR)
-(vom 9. Dezember 20081; Stand am 1. Januar 2015)
+(vom 9. Dezember 20081; Stand am 1. Januar 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 25 des Gesetzes vom 28. September 2008 über die
@@ -63,26 +63,14 @@ Artikel 37
 
 Finanzierung
 
-1 Die der Familienausgleichskasse Uri angeschlossenen Arbeitgebenden
+1 Der Beitragssatz der Familienausgleichskasse Uri für die Finanzierung der
 
-entrichten auf den AHV-pflichtigen Einkommen ihrer Arbeitnehmenden
-einen Beitragssatz von 1,7 Prozent.
+Familienzulagen der Arbeitnehmenden beträgt 2,1 Prozent der AHVpflichtigen Lohnsummen.
 
-2 Die der Familienausgleichskasse Uri angschlossenen Selbstständigerwer-
+2 Der Beitragssatz der Familienausgleichskasse Uri für die Finanzierung der
 
-benden entrichten auf ihren AHV-pflichtigen Einkommen einen Beitragssatz
-von 0,5 Prozent.8
-
-3 Die Familienausgleichskasse Uri stellt dem Kanton per 31. Dezember jene
-
-Zulagen in Rechnung, die sie den nichterwerbstätigen Bezügerinnen und
-Bezügern pro Kalenderjahr ausgerichtet hat. Ihr Verwaltungsaufwand wird
-mit 3 Prozent der in Rechnung gestellten Zulagen entschädigt. Die Familienausgleichskasse Uri kann vom Kanton Vorschussleistungen verlangen.
-4 Die von den Familienausgleichskassen nach Artikel 21 Absatz 2 Gesetz
-
-über die Familienzulagen (FZG)9 gemeldeten Zahlen sind für den Lastenausgleich im Sinne des Gesetzes über die Familienzulagen verbindlich.
-Allfällige durch die Revisionsstellen bestätigten Korrekturen werden im
-Lastenausgleich des Folgejahrs berücksichtigt.
+Familienzulagen der Selbstständigerwerbenden beträgt 0,7 Prozent der
+AHV-pflichtigen Einkommen.
 Artikel 4
 
 Inkrafttreten
@@ -92,13 +80,8 @@ Im Namen des Regierungsrats
 Der Landammann: Isidor Baumann
 Der Kanzleidirektor: Dr. Peter Huber
 
-Fassung gemäss RRB vom 20. November 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 7. Dezember 2012).
-8
-Fassung gemäss RRB vom 28. Oktober 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 7. November 2014)
-9
-RB 20.2511
+Fassung gemäss RRB vom 3. November 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 13. November 2020).
 7
 
 2
