@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/126763/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Integration in das Bildungssystem und in die Berufs- und Arbeitswelt,
 e. Unterstützung der Lehrpersonen der Sekundarstufe I und II bei
 der Vorbereitung ihrer Lernenden auf die Schul-, Berufs- und Studienwahl,
 
-1. 4. 19 - 104
+1. 1. 21 - 111
 
 1
 
@@ -127,10 +127,9 @@ Gebührena. Personen ohne einen vom Bund oder Kanton anerkannten Ab- der
 pflicht
 schluss auf Sekundarstufe II,
 b. Personen, denen wirtschaftliche Hilfe gemäss Sozialhilfegesetzgebung gewährt wird,
-c. Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür ein
-Stipendium eines Kantons bezogen haben,
+c.8 Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür Ausbildungsbeiträge eines Kantons bezogen haben,
 
-1. 4. 19 - 104
+1. 1. 21 - 111
 
 3
 
@@ -138,8 +137,11 @@ Stipendium eines Kantons bezogen haben,
 
 Berufs-, Studien- und Laufbahnberatung (V BSLB)
 
-d. Personen, bei denen die Stipendienstelle des Kantons oder eines
-öffentlichen Organs zur Prüfung ihres Stipendiengesuchs die Abklärung verlangt.
+d.8 Personen, bei denen die Stipendienstelle des Kantons oder eines
+öffentlichen Organs zur Prüfung ihres Gesuchs um Ausbildungsbeiträge die Abklärung verlangt,
+e.9 Personen über 40 Jahre, die eine Beratung gemäss der vom Bundesrat beschlossenen Massnahme «Kostenlose Standortbestimmung,
+Potenzialabklärung und Laufbahnberatung für Erwachsene über
+40 Jahre (STAPAL)» in Anspruch nehmen.
 2 Abweichend von Abs. 1 werden Gebühren erhoben von:
 a. Personen gemäss Abs. 1 lit. a–d, wenn sie durch ein Regionales
 Arbeitsvermittlungszentrum überwiesen worden sind,
@@ -171,12 +173,6 @@ OS 69, 55; Begründung siehe ABl 2013-12-06.
 Inkrafttreten: 1. März 2014.
 3 LS 413.31.
 4 LS 413.312.
-5 Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In
-Kraft seit 1. März 2014.
-6 Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In
-Kraft seit 1. Juni 2018.
-7 Eingefügt durch RRB vom 21. November 2018 (OS 74, 19; ABl 2018-11-30).
-In Kraft seit 1. Februar 2019.
 2
 
 4
@@ -184,6 +180,26 @@ In Kraft seit 1. Februar 2019.
 Berufs-, Studien- und Laufbahnberatung (V BSLB)
 
 413.319
+
+5
+
+Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In
+Kraft seit 1. März 2014.
+6 Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In
+Kraft seit 1. Juni 2018.
+7 Eingefügt durch RRB vom 21. November 2018 (OS 74, 19; ABl 2018-11-30).
+In Kraft seit 1. Februar 2019.
+8 Fassung gemäss RRB vom 17. Juni 2020 (OS 75, 440; ABl 2020-07-03). In Kraft
+seit 1. Januar 2021.
+9 Eingefügt durch RRB vom 2. September 2020 (OS 75, 480; ABl 2020-09-11).
+In Kraft seit 1. Januar 2021. Diese Änderung gilt bis zum 31. Dezember 2024.
+1. 1. 21 - 111
+
+5
+
+413.319
+
+Berufs-, Studien- und Laufbahnberatung (V BSLB)
 
 Anhang
 Gebühren (§ 11)
@@ -197,12 +213,10 @@ pro Stunde
 b. Veranstaltungen (§ 9 Abs. 1 lit. b):
 Pro Veranstaltungsstunde pro Person
 
-1. 4. 19 - 104
+6
 
 Fr. 80
 Fr. 170
 Fr. 50
 
 Fr. 25
-
-5
