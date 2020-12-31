@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.500"
 title: "Decreto legislativo concernente l’elenco degli istituti autorizzati ad esercitare a carico dell’assicurazione obbligatoria contro le malattie"
 lang: "it"
-version: "2016-03-15"
-source: "https://www.lexfind.ch/tolv/101234/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192960/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19738"
 format: "pdf"
 ---
@@ -22,15 +22,21 @@ richiamati:
 – l’art. 39 della legge federale sull’assicurazione malattie del 18 marzo 1994 (LAMal);
 – gli art. 63 e seg. della legge di applicazione della legge federale sull’assicurazione malattie del
 26 giugno 1997 (LCAMal);
-– i pareri espressi dalle Conferenze regionali della sanità,
+– i pareri espressi dalle Conferenze regionali della sanità;
 visto il rapporto 30 novembre 2015 n. 6945 R1 - 6945A R1 della maggioranza della Commissione
 speciale pianificazione ospedaliera,
 decreta:
-Art. 1
+Art. 11
 È adottato il seguente elenco di istituti comprensivo dei mandati ai sensi dell’art. 39
 cpv. 1 LAMal e degli art. 63 e segg. LCAMal:
 
-Pubblicato nel BU 2016, 135, 173.
+Pubblicato nel BU 2016, 135.
+
+Art. modificato dal DE 16.12.2020; in vigore dal 1.1.2021 - BU 2020, 392; precedenti modifiche: BU
+2016, 173; BU 2016, 230.
+
+1
+
 1
 
 853.500
@@ -137,19 +143,9 @@ federale entro 30 giorni dalla sua pubblicazione (art. 53 LAMal).
 Art. 11
 Non appena cresciuto in giudicato, anche solo parzialmente, il presente decreto
 legislativo è pubblicato nel bollettino ufficiale delle leggi e degli atti esecutivi. Il Consiglio di Stato
-ne determina l’entrata in vigore1; esso può fissare un’entrata in vigore differenziata.
+ne determina l’entrata in vigore;2 esso può fissare un’entrata in vigore differenziata.
 
-Entrata in vigore: BU 2016, 135; si veda anche DE del 22 marzo 2016 BU 2016, 173 e BU 2016, 230,
-relativo a ricorsi pendenti presso il Tribunale amministrativo federale, il cui testo è riportato di seguito:
-“Con decisioni del 18 aprile 2016 il Tribunale amministrativo federale ha constatato che i ricorsi
-presentati contro il suddetto Decreto legislativo dalla Clinica Santa Chiara SA, dalla Clinica Luganese
-Moncucco SA e dal Ricovero Malcantone Fondazione Giovanni e Giuseppina Rossi hanno effetto
-sospensivo per quanto concerne i ricorrenti.
-Di conseguenza, la Clinica Santa Chiara SA, la Clinica Luganese Moncucco SA e il Ricovero
-Malcantonese Fondazione Giovanni e Giuseppina Rossi sono autorizzati ad esercitare a carico
-dell’assicurazione obbligatoria contro le malattie in applicazione del Decreto legislativo concernente
-l’elenco degli istituti autorizzati ad esercitare a carico dell’assicurazione obbligatoria contro le malattie del
-29 novembre 2005” BU 2007, 627.
-1
+2
 
+Entrata in vigore: 15 marzo 2016 - BU 2016, 135.
 13
