@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182529/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7504"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII A/1/1
 Gesetz über das Gesundheitswesen *
 (Gesundheitsgesetz, GesG)
-Vom 6. Mai 2007 (Stand 1. Februar 2020)
+Vom 6. Mai 2007 (Stand 1. Januar 2021)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -59,10 +59,11 @@ Art. 4
 Aufgaben Kanton
 
 Der Kanton nimmt folgende Aufgaben wahr:
-a. * die Gesundheitspolizei, namentlich die Verhütung und Bekämpfung
-übertragbarer Krankheiten, die Lebensmittel- und Chemikalienkontrolle sowie die Badewasserkontrolle;
-b. * die Sicherstellung der ambulanten und stationären Gesundheitsversorgung einschliesslich der Rettungsdienste, soweit dafür nicht die
-Gemeinden oder Dritte zuständig sind;
+a. *
+die Gesundheitspolizei, namentlich die Verhütung und Bekämpfung übertragbarer Krankheiten, die Lebensmittel- und Chemikalienkontrolle sowie die Badewasserkontrolle;
+b. *
+die Sicherstellung der ambulanten und stationären Gesundheitsversorgung einschliesslich der Rettungsdienste, soweit dafür nicht
+die Gemeinden oder Dritte zuständig sind;
 1
 
 SBE X/4 212
@@ -70,17 +71,19 @@ SBE X/4 212
 1
 
 VIII A/1/1
-die Aufsicht über Einrichtungen der Gesundheitsversorgung und über
-Berufstätigkeiten im Gesundheitswesen einschliesslich des Schutzes
-der Patientenrechte;
-d.
-die Überwachung des Heil- und Betäubungsmittelwesens;
-e.
-die Förderung der Weiter- und Fortbildung in Berufen des Gesundheitswesens;
-f. * die Gesundheitsförderung und Prävention;
-g. * die sanitätsdienstliche Versorgung bei Ereignissen der besonderen
-und ausserordentlichen Lage nach Massgabe der Bestimmungen dieses und des Gesetzes über den Bevölkerungsschutz 1).
 c.
+d.
+e.
+f. *
+g. *
+
+die Aufsicht über Einrichtungen der Gesundheitsversorgung und
+über Berufstätigkeiten im Gesundheitswesen einschliesslich des
+Schutzes der Patientenrechte;
+die Überwachung des Heil- und Betäubungsmittelwesens;
+die Förderung der Weiter- und Fortbildung in Berufen des Gesundheitswesens;
+die Gesundheitsförderung und Prävention;
+die sanitätsdienstliche Versorgung bei Ereignissen der besonderen und ausserordentlichen Lage nach Massgabe der Bestimmungen dieses und des Gesetzes über den Bevölkerungsschutz 1).
 
 Art. 5
 
@@ -91,7 +94,8 @@ a.
 das Bestattungswesen,
 b.
 die Sicherstellung der stationären Langzeitpflege,
-c. * die Sicherstellung der ambulanten Langzeitpflege.
+c. *
+die Sicherstellung der ambulanten Langzeitpflege.
 2
 Sie können in Absprache mit dem Kanton einzelne Grundversorgungsangebote von kommunalem Interesse fördern. *
 1
@@ -117,8 +121,6 @@ Regierungsrat
 
 Dem Regierungsrat obliegt die Sicherstellung der Gesundheitsversorgung,
 soweit nicht andere Organe zuständig sind. *
-a. * ……
-b. * ……
 1
 
 Art. 8
@@ -126,6 +128,11 @@ Art. 8
 Departement
 
 Das zuständige Departement (Departement) leitet und beaufsichtigt das öffentliche Gesundheitswesen.
+2
+Es vollzieht die eidgenössischen, interkantonalen und kantonalen Erlasse
+sowie die Staatsverträge auf dem Gebiet des Gesundheitswesens, sofern
+die betreffenden Aufgaben nicht ausdrücklich anderen Organen übertragen
+sind.
 1
 
 1)
@@ -135,11 +142,6 @@ Das zuständige Departement (Departement) leitet und beaufsichtigt das öffentli
 GS V G/1
 
 VIII A/1/1
-Es vollzieht die eidgenössischen, interkantonalen und kantonalen Erlasse
-sowie die Staatsverträge auf dem Gebiet des Gesundheitswesens, sofern
-die betreffenden Aufgaben nicht ausdrücklich anderen Organen übertragen
-sind.
-3
 Insbesondere obliegen ihm:
 a.
 die Anordnung von gesundheitspolizeilichen Massnahmen;
@@ -147,13 +149,18 @@ b.
 die Erteilung von gesundheitspolizeilichen Bewilligungen;
 c.
 Anordnungen im Rahmen der Aufsicht über Einrichtungen der Gesundheitsversorgung und über Berufstätigkeiten im Gesundheitswesen;
-d. * die Betreuung des Koordinierten Sanitätsdienstes;
-e. * ……
+d. *
+die Betreuung des Koordinierten Sanitätsdienstes;
+e. *
+……
 f.
-die Bezeichnung von Praxen, Einrichtungen und Spitälern, welche die
-Voraussetzungen für eine eingehende Beratung und für eine fachgerechte Durchführung von Schwangerschaftsabbrüchen erfüllen;
-g. * die Koordination von Massnahmen der Gesundheitsförderung und Prävention.
-2
+die Bezeichnung von Praxen, Einrichtungen und Spitälern, welche
+die Voraussetzungen für eine eingehende Beratung und für eine
+fachgerechte Durchführung von Schwangerschaftsabbrüchen erfüllen;
+g. *
+die Koordination von Massnahmen der Gesundheitsförderung und
+Prävention.
+3
 
 Art. 8a *
 
@@ -374,11 +381,9 @@ Kantonsbeiträge
 Der Kanton kann nach Massgabe der verfügbaren Mittel Beiträge an weitere Einrichtungen der Gesundheitsversorgung leisten, die im öffentlichen Interesse liegen.
 1
 
-Art. 22 *
+Art. 22–22a *
 
 ……
-
-Art. 22a * ……
 
 4.1a Förderung der medizinischen Grundversorgung *
 Art. 22b * Ziele und Grundsätze
@@ -415,8 +420,7 @@ Gefördert werden insbesondere:
 a.
 überbetriebliche und interdisziplinäre Kooperations- und Gemeinschaftsvorhaben;
 b.
-Vorhaben mit Wirkung für medizinische Grundversorgungsleistungen,
-die im Kantonsgebiet nicht ausreichend angeboten werden;
+Vorhaben mit Wirkung für medizinische Grundversorgungsleistungen, die im Kantonsgebiet nicht ausreichend angeboten werden;
 c.
 Vorhaben der integrierten Versorgung sowie Netzwerke.
 2
@@ -430,15 +434,15 @@ fördern.
 3
 Kanton und Gemeinden können Anbieterinnen und Anbietern der medizinischen Grundversorgung Beiträge gewähren, wenn:
 a.
-sie für den gesamten Kanton beziehungsweise die Gemeinde von gesundheitspolitischer und versorgungstechnischer Bedeutung sind;
+sie für den gesamten Kanton beziehungsweise die Gemeinde von
+gesundheitspolitischer und versorgungstechnischer Bedeutung
+sind;
 b.
 dadurch bestehende medizinische Grundversorgungsangebote erhalten und optimiert werden können;
 c.
-dem medizinischen Grundversorgungsangebot eine klare Nachfrage
-gegenübersteht;
+dem medizinischen Grundversorgungsangebot eine klare Nachfrage gegenübersteht;
 d.
-das medizinische Grundversorgungsangebot auf dem überregionalen
-Markt unterversorgt ist; und
+das medizinische Grundversorgungsangebot auf dem überregionalen Markt unterversorgt ist; und
 e.
 die gesundheitspolizeilichen Bestimmungen eingehalten werden.
 1
@@ -490,7 +494,8 @@ a.
 Spitäler, psychiatrische Kliniken und Rehabilitationskliniken;
 b.
 Heime, in denen Menschen regelmässig gepflegt werden;
-c. * Organisationen der Hilfe und Pflege zu Hause;
+c. *
+Organisationen der Hilfe und Pflege zu Hause;
 d.
 Rettungsdienste;
 e.
@@ -549,27 +554,28 @@ Art. 25
 Bewilligungspflicht
 
 Einer Bewilligung des Departements bedarf, wer in eigener fachlicher Ver antwortung (Art. 29 Abs. 1): *
-a. * ……
-a1. * Krankheiten, Verletzungen oder sonstige Störungen der psychischen
-und physischen Gesundheit feststellt, behandelt oder diesen vorbeugt;
+a. *
+……
+a1. *
+Krankheiten, Verletzungen oder sonstige Störungen der psychischen und physischen Gesundheit feststellt, behandelt oder diesen vorbeugt;
 b.
 medizinische Leistungen zu Lasten der Sozialversicherung erbringt;
 c.
 Heilmittel abgibt, deren Abgabe nach Bundesrecht bewilligungspflichtig ist;
 d.
-Methoden anwendet, die das Einführen von Instrumenten in den Körper bedingen;
+Methoden anwendet, die das Einführen von Instrumenten in den
+Körper bedingen;
 e.
 Manipulationen am Skelett vornimmt;
 f.
-Eingriffe zur Veränderung der Empfängnis und Zeugungsfähigkeit vornimmt;
+Eingriffe zur Veränderung der Empfängnis und Zeugungsfähigkeit
+vornimmt;
 g.
 Geburtshilfe ausübt;
 h.
 übertragbare, die Allgemeinheit gefährdende Krankheiten feststellt
 oder behandelt.
-2
-…… *
-3
+2–3
 …… *
 1
 
@@ -595,12 +601,16 @@ Erteilung, Einschränkung und Entzug der Bewilligung *
 
 Die Erteilung einer Berufsausübungsbewilligung setzt nebst der Erfüllung
 der fachlichen Anforderungen voraus, dass die gesuchstellende Person: *
-a. * ……
-b. * vertrauenswürdig ist;
-c. * physisch und psychisch Gewähr für eine einwandfreie Berufsausübung
-bietet; und
-d. * ……
-e. * über ausreichende Kenntnisse der deutschen Sprache verfügt.
+a. *
+……
+b. *
+vertrauenswürdig ist;
+c. *
+physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet; und
+d. *
+……
+e. *
+über ausreichende Kenntnisse der deutschen Sprache verfügt.
 2
 Die Bewilligung kann mit Einschränkungen fachlicher, zeitlicher oder räumlicher Art oder mit Auflagen verbunden werden. *
 2a
@@ -655,22 +665,25 @@ Art. 31
 Berufspflichten *
 
 Bewilligungsinhaber sind verpflichtet: *
-a. * ihren Beruf sorgfältig sowie gewissenhaft auszuüben und sich an die
-Grenzen der Kompetenzen, die sie im Rahmen ihrer Aus-, Weiter- und
-Fortbildung erworben haben, zu halten;
+a. *
+ihren Beruf sorgfältig sowie gewissenhaft auszuüben und sich an
+die Grenzen der Kompetenzen, die sie im Rahmen ihrer Aus-, Weiter- und Fortbildung erworben haben, zu halten;
 b.
 die Aufzeichnungspflicht gemäss Artikel 32 zu erfüllen;
-c. * ihre beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten im Interesse
-der Qualitätssicherung durch lebenslange Fortbildung zu vertiefen, zu
-erweitern und zu verbessern;
-d. * die Rechte der Patienten zu achten;
-e. * ……
-f. * nur Werbung zu machen, die objektiv ist, dem öffentlichen Bedürfnis
-entspricht und weder irreführend noch aufdringlich ist;
-g. * über eine ausreichende Berufshaftpflichtversicherung zu verfügen, es
-sei denn, die Ausübung ihrer Tätigkeit unterliegt dem Staatshaftungsrecht;
-h. * bei der Zusammenarbeit mit Angehörigen anderer Gesundheitsberufe
-ausschliesslich die Interessen der Patienten zu wahren und unabhängig von finanziellen Vorteilen zu handeln.
+c. *
+ihre beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten im Interesse der Qualitätssicherung durch lebenslange Fortbildung zu vertiefen, zu erweitern und zu verbessern;
+d. *
+die Rechte der Patienten zu achten;
+e. *
+……
+f. *
+nur Werbung zu machen, die objektiv ist, dem öffentlichen Bedürfnis entspricht und weder irreführend noch aufdringlich ist;
+g. *
+über eine ausreichende Berufshaftpflichtversicherung zu verfügen,
+es sei denn, die Ausübung ihrer Tätigkeit unterliegt dem Staats haftungsrecht;
+h. *
+bei der Zusammenarbeit mit Angehörigen anderer Gesundheitsberufe ausschliesslich die Interessen der Patienten zu wahren und
+unabhängig von finanziellen Vorteilen zu handeln.
 2
 Die Pflichten nach Absatz 1 gelten sinngemäss auch für Personen, die unter fachlicher Verantwortung und Aufsicht eines Bewilligungsinhabers tätig
 sind. Der Bewilligungsinhaber ist verpflichtet, für die Einhaltung dieser
@@ -851,7 +864,8 @@ einen Verweis erteilen;
 c.
 eine Busse bis 20 000 Franken aussprechen;
 d.
-die Berufsausübung für längstens sechs Jahre befristet verbieten; oder
+die Berufsausübung für längstens sechs Jahre befristet verbieten;
+oder
 e.
 die Berufsausübung definitiv verbieten.
 2
@@ -896,10 +910,6 @@ Aufklärung
 
 Patienten, ihre gesetzlichen Vertreter oder ihre nächsten Bezugspersonen
 sind mit der gebotenen Sorgfalt, rechtzeitig sowie in verständlicher und geeigneter Form über den Gesundheitszustand aufzuklären.
-2
-Die Patienteninformationen umfassen namentlich:
-a.
-den Befund;
 1
 
 1)
@@ -909,7 +919,12 @@ den Befund;
 GS VIII E/21/3
 
 VIII A/1/1
-die Art, den Zweck, die Risiken und die Alternativen der in Frage kommenden diagnostischen oder therapeutischen Massnahmen;
+Die Patienteninformationen umfassen namentlich:
+a.
+den Befund;
+b.
+die Art, den Zweck, die Risiken und die Alternativen der in Frage
+kommenden diagnostischen oder therapeutischen Massnahmen;
 c.
 die Folgen einer Unterlassung derartiger Massnahmen;
 d.
@@ -917,7 +932,7 @@ die Übernahme der Kosten durch die Versicherung.
 3
 Muss in einem Notfall eine genügende Information ausbleiben, wird sie so
 bald als möglich nachgeholt. Die Aufklärungspflicht bleibt auch bei Zwangsmassnahmen gemäss Artikel 49 bestehen.
-b.
+2
 
 Art. 43
 
@@ -931,7 +946,8 @@ Gesetzes weitergeleitet wird. Sie können die Weitergabe auch untersagen.
 3
 Das Einsichtsrecht besteht nicht für
 a.
-persönliche Notizen der behandelnden Personen für den Eigengebrauch, soweit sie nicht unmittelbare diagnostische oder therapeutische Massnahmen betreffen und nicht von anderen Personen eingesehen werden können;
+persönliche Notizen der behandelnden Personen für den Eigengebrauch, soweit sie nicht unmittelbare diagnostische oder therapeutische Massnahmen betreffen und nicht von anderen Personen
+eingesehen werden können;
 b.
 für persönliche Angaben von Dritten;
 c.
@@ -949,9 +965,11 @@ Dritten darf Auskunft über gesundheitliche Belange der Patienten grundsätzlich
 2
 Sofern aus den Umständen nicht auf einen Geheimhaltungswillen des Patienten geschlossen werden muss, wird die Einwilligung vermutet für
 a.
-Auskünfte an die nächsten Bezugspersonen und die gesetzliche Vertretung;
+Auskünfte an die nächsten Bezugspersonen und die gesetzliche
+Vertretung;
 b.
-medizinisch notwendige Auskünfte an Personen, die zuweisen, mitbehandeln, nachbehandeln oder an der Therapie beteiligt sind.
+medizinisch notwendige Auskünfte an Personen, die zuweisen,
+mitbehandeln, nachbehandeln oder an der Therapie beteiligt sind.
 3
 Die Auskunftserteilung ist zulässig, wenn die vorgesetzte Verwaltungsbehörde einer Einrichtung der Gesundheitsversorgung oder das Departement
 die schriftliche Einwilligung erteilt. *
@@ -1039,9 +1057,7 @@ Zwangsmassnahmen dürfen nur so lange dauern, als die sie rechtfertigenden Vorau
 Unterbringung richtet sich nach Artikel 66a EG ZGB. *
 5
 Zwangsmassnahmen sind umgehend zu dokumentieren. *
-6
-…… *
-7
+6–7
 …… *
 2
 
@@ -1050,7 +1066,6 @@ Art. 50
 Sterben
 
 Sterbende haben Anrecht auf angemessene Behandlung und Begleitung.
-2
 Den nächsten Bezugspersonen werden eine würdevolle Sterbebegleitung
 und ein würdevolles Abschiednehmen von Verstorbenen ermöglicht.
 3
@@ -1059,6 +1074,7 @@ Die bewilligungspflichtigen Einrichtungen der Gesundheitsversorgung
 eine Behandlung, Pflege und Betreuung anzubieten, die nicht Heilung,
 sondern umfassende Linderung nach dem jeweiligen Stand der Erkenntnisse zum Ziel haben. *
 1
+2
 
 Art. 51
 
@@ -1118,15 +1134,7 @@ Sie sind bei medizinischem Bedarf verpflichtet, auf Verlangen des Patienten
 Rezepte auszustellen.
 1
 
-Art. 55 *
-
-……
-
-Art. 56 *
-
-……
-
-Art. 57 *
+Art. 55–57 *
 
 ……
 
@@ -1138,44 +1146,44 @@ Bestattungswesen *
 Die Gemeinden stellen Friedhöfe zur Bestattung der im Gemeindegebiet
 wohnhaft gewesenen Personen bereit. Sie können Friedhöfe gemeinsam
 führen oder andere Formen der Zusammenarbeit vereinbaren.
+2
+Die Benutzung der Friedhöfe steht den Angehörigen aller Glaubensrichtungen offen. *
+3
+Die Bestattungskosten gehen zulasten der Gemeinde, falls die Nachlassenschaft nachweislich nicht in der Lage ist, für die Kosten aufzukommen. *
 1
 
+Art. 59–60 *
 1)
 
 20
 
 GS VIII A/4/1
 
+……
+
 VIII A/1/1
-Die Benutzung der Friedhöfe steht den Angehörigen aller Glaubensrichtungen offen. *
-3
-Die Bestattungskosten gehen zulasten der Gemeinde, falls die Nachlassenschaft nachweislich nicht in der Lage ist, für die Kosten aufzukommen. *
-2
-
-Art. 59 *
-
-……
-
-Art. 60 *
-
-……
-
 9. Schlussbestimmungen *
 Art. 61
 
 Strafbestimmungen *
 
 Mit Busse wird bestraft, wer: *
-a. * eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder einen
-bewilligungspflichtigen Betrieb ohne Bewilligung oder aufgrund einer
-durch unwahre Angaben erwirkten Bewilligung ausübt beziehungsweise betreibt;
-b. * ……
-c. * ……
-d. * für eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder
-einen bewilligungspflichtigen Betrieb wirbt, ohne dass die entsprechende Berufsausübungs- beziehungsweise Betriebsbewilligung vorliegt;
-e. * eine nicht bewilligungspflichtige Tätigkeit nach Artikel 37 Absatz 1 in
-einer Weise bekannt macht, die zu Täuschungen Anlass geben könnte;
-f. * eine Tätigkeit des Gesundheitswesens unter Missachtung eines Verbots oder einer Einschränkung ausübt.
+a. *
+eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder
+einen bewilligungspflichtigen Betrieb ohne Bewilligung oder aufgrund einer durch unwahre Angaben erwirkten Bewilligung ausübt
+beziehungsweise betreibt;
+b.–c. * ……
+d. *
+für eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder
+einen bewilligungspflichtigen Betrieb wirbt, ohne dass die entsprechende Berufsausübungs- beziehungsweise Betriebsbewilligung
+vorliegt;
+e. *
+eine nicht bewilligungspflichtige Tätigkeit nach Artikel 37 Absatz 1
+in einer Weise bekannt macht, die zu Täuschungen Anlass geben
+könnte;
+f. *
+eine Tätigkeit des Gesundheitswesens unter Missachtung eines
+Verbots oder einer Einschränkung ausübt.
 2
 In Fällen, in denen Verfehlungen eines Betriebs keiner natürlichen Person
 innerhalb des Betriebs zugerechnet werden können, ist subsidiär der Betrieb
@@ -1184,6 +1192,9 @@ strafbar. *
 Versuch und Gehilfenschaft sind strafbar. *
 1
 
+21
+
+VIII A/1/1
 Art. 62
 
 Gebühren
@@ -1192,9 +1203,6 @@ Der Regierungsrat kann durch Verordnung für die Erfüllung bestimmter Auf
 gaben durch Verwaltungsorgane, wie Kontrollen, Beratungen oder Auskunftserteilungen, die Erhebung von Gebühren vorsehen. Die Gebührenhöhe richtet sich nach dem Fach- und dem Zeitaufwand.
 1
 
-21
-
-VIII A/1/1
 Art. 63
 
 Rechtsschutz
@@ -1230,24 +1238,14 @@ das Gesetz vom 5. Mai 1963 über das Gesundheitswesen;
 b.
 der Beschluss der Landsgemeinde vom 5. Mai 1918 über die Unentgeltlichkeit des Krankentransportes;
 c.
-das Gesetz vom 5. Mai 1957 über die Änderung des Gesetzes betreffend Errichtung einer kantonalen Irrenanstalt;
+das Gesetz vom 5. Mai 1957 über die Änderung des Gesetzes
+betreffend Errichtung einer kantonalen Irrenanstalt;
 d.
-der Beschluss der Landsgemeinde vom 2. Mai 1965 über die Gewährung von Ruhegehältern an Hebammen;
+der Beschluss der Landsgemeinde vom 2. Mai 1965 über die
+Gewährung von Ruhegehältern an Hebammen;
 e.
-die Vollziehungsverordnung vom 28. März 1989 zur Verordnung des
-Bundesrates über den Handel mit Wein.
-2
-Die übrigen Erlasse betreffend das Gesundheitswesen gelten bis zu ihrer
-formellen Aufhebung oder ihrer Anpassung weiter, soweit sie mit diesem
-Gesetz nicht in Widerspruch stehen.
-1
-
-Art. 65
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. Er kann es
-gestaffelt in Kraft setzen.
+die Vollziehungsverordnung vom 28. März 1989 zur Verordnung
+des Bundesrates über den Handel mit Wein.
 1
 
 1)
@@ -1257,6 +1255,19 @@ gestaffelt in Kraft setzen.
 GS III G/1
 
 VIII A/1/1
+Die übrigen Erlasse betreffend das Gesundheitswesen gelten bis zu ihrer
+formellen Aufhebung oder ihrer Anpassung weiter, soweit sie mit diesem
+Gesetz nicht in Widerspruch stehen.
+2
+
+Art. 65
+
+Inkrafttreten
+
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. Er kann es
+gestaffelt in Kraft setzen.
+1
+
 Datum des Inkrafttretens:1) 1. Juli 2008; bereits per 1. Januar 2008 die Bestimmungen über die Patientenrechte (Art. 40–52); erst per 1. Januar 2011
 die Bestimmungen über die Spitex (Art. 5 Bst. c, 19), bis zu diesem Datum
 bleiben die Artikel 31a–31c bisher in Kraft.
