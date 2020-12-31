@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189534/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. August 2020)
+vom 31. Mai 2005 (Stand 1. Januar 2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -1985,6 +1985,8 @@ Beschluss
 20.03.2018
 09.06.2020
 23.06.2020
+25.08.2020
+08.12.2020
 
 Inkrafttreten
 01.01.2016
@@ -2005,6 +2007,8 @@ Inkrafttreten
 01.04.2018
 01.08.2020
 01.08.2020
+01.01.2021
+01.01.2021
 
 Element
 Art. 45 Abs. 1, f)
@@ -2025,6 +2029,8 @@ Art. 43b
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -2042,6 +2048,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2066,6 +2074,8 @@ Lf. Nr. / Abl.
 1358 / 2018, S. 450
 1403 / 2020, S. 715
 1404 / 2020, S. 804
+1405 / 28.08.2020
+1415 / 11.12.2020
 
 23
 
@@ -2919,6 +2929,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -2939,6 +2951,8 @@ Beschluss
 20.03.2018
 09.06.2020
 23.06.2020
+25.08.2020
+08.12.2020
 
 Inkrafttreten
 01.01.2016
@@ -2959,6 +2973,8 @@ Inkrafttreten
 01.04.2018
 01.08.2020
 01.08.2020
+01.01.2021
+01.01.2021
 
 Änderung
 eingefügt
@@ -2976,6 +2992,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3000,6 +3018,8 @@ Lf. Nr. / Abl.
 1358 / 2018, S. 450
 1403 / 2020, S. 715
 1404 / 2020, S. 804
+1405 / 28.08.2020
+1415 / 11.12.2020
 
 27
 
@@ -3051,18 +3071,23 @@ Anhang zur Organisationsverordnung
 2000 Departementssekretariat (DS DF)
 
 Koordination und Einkauf der Informatik für die kantonale Verwaltung;
-Sicherstellung des Internen Kontrollsystems; Finanzausgleich BundKanton; Verwaltung des Lotteriefonds; Zoll und Münzwesen; Finanzmarkt
+Sicherstellung des Internen Kontrollsystems; Verwaltung des Lotteriefonds; Zoll und Münzwesen; Finanzmarkt; Koordinationsstelle
+eGovernment
+
+2050 Grundstückschätzungsbehörde (GSB)
+
+Grundstückschätzungen für den Kanton und für Dritte
 
 2100 Amt für Finanzen (AfF)
 
 Führung des Finanzhaushalts; Sicherstellung der Liquidität; Kapitalbeschaffung und Kapitalanlage; Verwaltung von Finanzen und Vermögenswerten; Finanzdienstleistungen für die kantonale Verwaltung;
-finanzielle Mitberichte
+finanzielle Mitberichte; Finanzausgleich Bund–Kanton
 
 2101 Abteilung Controlling und Gemeindefinanzen
 
 Finanz-Controlling; Aufgaben- und Finanzplan; Finanzaufsicht über die
 Gemeinden; Finanzausgleich Kanton-Gemeinden; Verwaltung von
-Sach- und Haftpflichtversicherungen
+Sach- und Haftpflichtversicherungen; Risikomanagement
 
 2102 Abteilung Finanzbuchhaltung
 
@@ -3086,31 +3111,27 @@ Quellensteuern; Abrechnung der Verrechnungssteuer
 
 Veranlagung von Selbständigerwerbenden und juristischen Personen
 
+Anhang zur Organisationsverordnung
+
+142.121
+
 2203 Abteilung Administration und Finanzen
 
 Bezug der Steuern und Verteilung an die Körperschaften; Bewirtschaftung von Verlustscheinen der kantonalen Verwaltung
 
-Anhang zur Organisationsverordnung
-
 2204 Abteilung Rechtsdienst und Spezialsteuern
-
-142.121
 
 Grundstückgewinnsteuern; Strafsteuerverfahren; Aufsicht über die
 Gemeinden bzgl. Erbschafts- und Schenkungssteuern
 
 2300 Personalamt (PA)
 
-Vollzug des Personalrechts; Lehrlingswesen der kantonalen Verwaltung; Verwaltung der Personenversicherungen
+Vollzug des Personalrechts; Lehrlingswesen der kantonalen Verwaltung;
+Verwaltung der Personenversicherungen
 
 2400 Amt für Immobilien (AfIM)
 
-Verwaltung der Liegenschaften; Wohnbau und Eigentumsförderung des
-Bundes
-
-2401 Grundstückschätzungsbehörde (GSB)
-
-Grundstückschätzungen zu Steuerzwecken sowie für die Vermögensverwaltung des Kantons
+Immobilienmanagement; Wohnbau und Eigentumsförderung des Bundes
 
 2402 Abteilung Liegenschaftenverwaltung
 
@@ -3119,8 +3140,9 @@ im Auftrag selbständiger Anstalten und Betriebe
 
 2403 Abteilung Hochbauten und Unterhalt
 
-Planung, Bau und Unterhalt kantonaler Liegenschaften (Hochbauten);
-im Auftragsverhältnis Planungen für selbständige Anstalten und Betriebe sowie für Gemeinden; baulicher Zivilschutz; Arbeitssicherheit in der
+Bau- und Projektmanagement kantonaler Liegenschaften (Hochbauten);
+im Auftragsverhältnis Planungen für selbständige Anstalten und Betriebe
+sowie für Gemeinden; baulicher Zivilschutz; Arbeitssicherheit in der
 kantonalen Verwaltung; Bewirtschaftung des kantonalen Mobiliars
 
 Pensionskasse AR (PKAR)
@@ -3153,7 +3175,6 @@ Sonderschulung; Verstärkte Massnahmen; therapeutische
 Dienste; heilpädagogische Früherziehung
 
 3200 Amt für Mittel- und Hochschulen und Berufsbildung (AMBH)
-
 3201 Abteilung Berufsbildung (ABB)
 
 Vollzug der Mittel- und Hochschulgesetzgebung; Wissenschaft und
@@ -3293,12 +3314,18 @@ Geoinformation; Führung des ÖREB-Katasters; Amtliche Vermessung
 
 5201 Abteilung Raumentwicklung
 
-5202 Abteilung Wald und Natur
+Raumplanung; Aufsicht über kommunale Nutzungsplanung; Agglomerationsprogramm; Bewilligungen ausserhalb Bauzone und im geschützten Ortsbild; Schutzzonenplanung
+
+5202 Abteilung Wald und Naturgefahren
+
+Forstwesen; gravitative Naturgefahren; Staatswald
+
+5203 Abteilung Natur und Wildtiere
+
+Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
 
 5300 Amt für Umwelt (AfU)
 
-Raumplanung; Aufsicht über kommunale Nutzungsplanung; Agglomerationsprogramm; Bewilligungen ausserhalb Bauzone und im geschützten Ortsbild; Schutzzonenplanung
-Forstwesen; gravitative Naturgefahren; Staatswald; Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
 Überwachung des Umweltzustandes; Umwelt-Schadendienst; Umweltverträglichkeitsprüfung
 
 Anhang zur Organisationsverordnung
@@ -3309,18 +3336,20 @@ Anhang zur Organisationsverordnung
 
 Gewässerschutz; Gewässernutzung; Fischerei; Nutzung des Untergrundes; Chemikalien; Störfallwesen; Abfälle und Altlasten; Lageranlagen; Deponien; Neobiota; Koordinationsstelle Wasser; Strahlenschutz
 
-5302 Abteilung Lärm und Energie
+5302 Abteilung Energie
 
-Lärmschutz; Energieeffizienz und erneuerbare Energien; Wasserkraftnutzung; Klimaschutz; Stromversorgung
+Energieeffizienz und erneuerbare Energien; Wasserkraftnutzung;
+Klimaschutz; Stromversorgung
 
 5303 Abteilung Luft und Boden
 
 Luftreinhaltung; Bodenschutz; nichtionisierende Strahlung (Mobilfunk,
-Lichtverschmutzung); Rohrleitungsanlagen
-Tripartite Kommission; Meldestelle für Massenentlassung; Industrie,
-Handel und Gewerbe
+Lichtverschmutzung); Rohrleitungsanlagen; Lärmschutz
 
 5400 Amt für Wirtschaft und Arbeit (AWA)
+
+Tripartite Kommission; Meldestelle für Massenentlassung; Industrie,
+Handel und Gewerbe
 
 5401 Abteilung Standortförderung
 
@@ -3339,22 +3368,25 @@ Eich- und Messwesen
 Führen des Handelsregisters; Grundstückerwerb durch Personen im
 Ausland
 
-5500 Amt für Landwirtschaft (ALW)
-
-5501 Abteilung Direktzahlung und Tierzucht
-
-Strukturverbesserung; Landwirtschaftliche Kreditkasse; landwirtschaftlicher Inspektionsdienst
-Direktzahlungen; Tierzuchtmassnahmen; bäuerliches Boden- und
-Pachtrecht
-
 Anhang zur Organisationsverordnung
 
-5502 Abteilung Beratung und Pflanzenschutz
-Arbeitslosenversicherung AR (ALV AR)
+5500 Amt für Landwirtschaft (ALW)
 
 142.121
 
+Strukturverbesserung; Landwirtschaftliche Kreditkasse; landwirtschaftlicher Inspektionsdienst
+
+5501 Abteilung Direktzahlung und Tierzucht
+
+Direktzahlungen; Tierzuchtmassnahmen; bäuerliches Boden- und
+Pachtrecht
+
+5502 Abteilung Beratung und Pflanzenschutz
+
 Weiterbildung und Beratung im ländlichen Raum; Pflanzenschutz
+
+Arbeitslosenversicherung AR (ALV AR)
+
 Arbeitslosenversicherung und öffentliche Arbeitsvermittlung
 
 6 Departement Inneres und Sicherheit (DIS)
@@ -3371,6 +3403,10 @@ Zivilrecht und die Zivilrechtspflege; Statistik (Organisation und Verbindungstel
 Straf- und Massnahmenvollzug; Strafregister; Bewährungshilfe
 Ausländer- und Asylrecht; Bürgerrecht und Zivilstand
 
+Anhang zur Organisationsverordnung
+
+142.121
+
 6101 Abteilung Bürgerrecht und Zivilstand (ABZ)
 
 Einbürgerungen; Aufsicht über die Zivilstandsämter; Namensänderungen; Prüfung zivilstandsamtlicher Auslandurkunden
@@ -3383,8 +3419,6 @@ Ausländerbewilligungen; Ausländerausweise; Wegweisungen; ausländerrechtliche 
 
 Verkehrszulassungen
 
-Anhang zur Organisationsverordnung
-
 6201 Abteilung Administration (STVA-Admin)
 
 Motorfahrzeugsteuern; Administrativmassnahmen
@@ -3394,8 +3428,6 @@ Motorfahrzeugsteuern; Administrativmassnahmen
 Führerprüfungen; Fahrzeugprüfungen
 
 6300 Amt für Militär und Bevölkerungsschutz (MBS)
-
-142.121
 
 Kantonaler Führungsstab
 
@@ -3430,26 +3462,29 @@ Fahndung und Ermittlung; Jugendkontakt; Sicherheitsberatung
 Verkehr; Intervention bei Häuslicher Gewalt und Stalking; Bewilligung
 von Veranstaltungen und Anlässen
 
+Anhang zur Organisationsverordnung
+
 6405 Sicherheitspolizei (Sipo)
+
+6500 Staatsanwaltschaft (LeiSta)
 
 Ordnungsdienst; Vollzug der Waffengesetzgebung; Bewilligungen für
 private Sicherheitsdienste; Feuerwerksverkaufsbewilligungen;
 Sprengmittelerwerbsscheine
+Rechtshilfe
 
-6500 Staatsanwaltschaft (LeiSta)
 6501 Abteilung Erwachsenenstrafrecht (STA)
 
-Rechtshilfe
 Strafverfolgung
 
-Anhang zur Organisationsverordnung
-
 6502 Abteilung Jugendstrafrecht (Juga)
+
+Strafverfolgung; Prävention
+
 6600 Strafanstalt Gmünden (STAG)
 Assekuranz (AAR)
 
 142.121
 
-Strafverfolgung; Prävention
 Strafvollzug; Vollzug Ausschaffungshaft; Vollzug Untersuchungshaft
 Feuerschutz
