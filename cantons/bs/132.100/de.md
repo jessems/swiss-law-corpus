@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/4589/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/5111/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Wahlen und Abstimmungen[^1]
 
 (Wahlgesetz)
 
-Vom 21. April 1994 (Stand 1. Juli 2017)
+Vom 21. April 1994 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -136,6 +136,10 @@ beschliesst:[^3]
 <sup>3</sup> Bei der Ausgestaltung eines beidseitig bedruckten Stimmbogens ist darauf zu achten, dass bei der persönlichen Stimmabgabe das Stimmgeheimnis gewahrt wird.
 
 <sup>4</sup> Die Einwohnergemeinden Bettingen und Riehen können kommunale Stimmzettel zusammen mit denjenigen eidgenössischer und kantonaler Abstimmungen auf demselben Stimmbogen und an dritter Stelle aufführen lassen.
+
+###### § 12b \* Ausgestaltung der Wahlunterlagen
+
+<sup>1</sup> Bei der Ausgestaltung der Wahl- und Abstimmungsunterlagen ist auf die Bedürfnisse von Menschen mit Behinderungen Rücksicht zu nehmen.
 
 ###### § 13 \* Beauftragte des Regierungsrates
 
@@ -813,6 +817,7 @@ KB 16.11.1994
 | 09.03.2016 | 24.04.2016 | § 72 Abs. 2 | geändert | KB 12.03.2016 |
 | 13.04.2016 | 01.07.2017 | § 51 | aufgehoben | KB 02.06.2018 |
 | 13.04.2016 | 01.07.2017 | § 52 Abs. 1 | geändert | KB 02.06.2018 |
+| 18.09.2019 | 01.01.2021 | § 12b | eingefügt | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -833,6 +838,7 @@ KB 16.11.1994
 | § 11 Abs. 2<sup>bis</sup> | 13.11.2013 | 01.01.2015 | eingefügt | - |
 | § 11 Abs. 2<sup>ter</sup> | 13.11.2013 | 01.01.2015 | eingefügt | - |
 | § 12a | 13.11.2013 | 01.01.2015 | eingefügt | - |
+| § 12b | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
 | § 13 | 12.09.2001 | 28.10.2001 | totalrevidiert | - |
 | § 15 | 27.06.2007 | 13.09.2007 | totalrevidiert | - |
 | § 18 | 13.11.2013 | 01.01.2015 | totalrevidiert | - |
