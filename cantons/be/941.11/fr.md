@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/99510/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192561/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les poids et mesures (OPM)
-du 16.08.2000 (état au 01.01.2020)
+du 16.08.2000 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 16, alinéa 1, 17 et 24, alinéa 1 de la loi fédérale du 17 juin
@@ -143,7 +143,8 @@ Art. A1-1 * Office de vérification BE+2
 1
 Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg,
 Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Konolfingen, Landiswil, Langnau im
-Emmental, Lauperswil, Linden, Mirchel, Münsingen, Niederhünigen, Niedermuhlern, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rümligen, Rüschegg, Schangnau, Schwarzenburg, Signau, Thurnen, Toffen, Trub, Trubschachen, Wald (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
+Emmental, Lauperswil, Linden, Mirchel, Münsingen, Niederhünigen, Niedermuhlern, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rüschegg, Schangnau, Schwarzenburg, Signau, Thurnen, Toffen, Trub, Trubschachen, Wald
+(BE), Walkringen, Wichtrach, Worb, Zäziwil. *
 
 A2 Annexe 2: Office de vérification BE+3 (à l'art. 3, lit. c) *
 Art. A2-1 * Office de vérification BE+3
@@ -162,7 +163,9 @@ A3 Annexe 3: Office de vérification BE+4 (à l'art. 3, lit. d) *
 Art. A3-1 * Office de vérification BE+4
 1
 Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee,
-Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten, Moosseedorf, Mötschwil, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
+Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten, Moosseedorf, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti
+b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf,
+Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
 
 Berne, le 16 août 2000
 
@@ -397,8 +400,33 @@ modifié
 19-068
 
 941.11
+Décision
+14.10.2020
+16.12.2020
 
 6
+Entrée en vigueur
+01.01.2021
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A3-1 al. 1
+Art. A1-1 al. 1
+
+modifié
+modifié
+
+20-104
+20-141
+
+7
+
+941.11
 
 Tableau des modifications par disposition
 Elément
@@ -438,12 +466,12 @@ Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
+Art. A1-1 al. 1
 Titre A2
 Art. A2-1
 Art. A2-1 al. 1
 Titre A3
 Art. A3-1
-Art. A3-1 al. 1
 Art. A3-1 al. 1
 Art. A3-1 al. 1
 
@@ -480,6 +508,7 @@ Art. A3-1 al. 1
 16.11.2016
 22.11.2017
 06.11.2019
+16.12.2020
 16.09.2009
 16.09.2009
 28.11.2018
@@ -487,7 +516,6 @@ Art. A3-1 al. 1
 16.09.2009
 06.11.2013
 13.11.2013
-28.10.2015
 
 Entrée en vigueur
 01.01.2001
@@ -523,6 +551,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2020
+01.01.2021
 01.01.2010
 01.01.2010
 01.01.2019
@@ -530,7 +559,6 @@ Entrée en vigueur
 01.01.2010
 01.01.2014
 01.01.2014
-01.01.2016
 
 Modification
 
@@ -569,12 +597,12 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
 modifié
 introduit
 introduit
 modifié
+introduit
+introduit
 modifié
 modifié
 
@@ -611,6 +639,7 @@ modifié
 16-082
 17-063
 19-068
+20-141
 09-106
 09-106
 18-101
@@ -618,8 +647,31 @@ modifié
 09-106
 13-98
 13-101
-15-89
-
-7
 
 941.11
+
+8
+
+Elément
+
+Décision
+
+Art. A3-1 al. 1
+Art. A3-1 al. 1
+
+28.10.2015
+14.10.2020
+
+Entrée en vigueur
+01.01.2016
+01.01.2021
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+
+15-89
+20-104
