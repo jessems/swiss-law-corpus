@@ -1,42 +1,30 @@
 ---
 jurisdiction: "SZ"
 number: "542.220"
-title: "Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal und gesamtschweizerisch durchgeführten Lotterien und Wetten"
+title: "Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen"
 lang: "de"
-version: "2006-12-01"
-source: "https://www.lexfind.ch/tolv/85823/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17449"
 format: "pdf"
 ---
 
 542.220
-Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über
-die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal und
-1
-gesamtschweizerisch durchgeführten Lotterien und Wetten
-(Vom 14. Dezember 2005)
+Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen 1
+
+(Vom 18. Dezember 2019)
 
 Der Kantonsrat des Kantons Schwyz,
-2
-
-gestützt auf §§ 40 und 42 der Kantonsverfassung, nach Einsicht in Bericht und
-Vorlage des Regierungsrates sowie den Text des Konkordates,
-
+gestützt auf § 49 Abs. 1 Bst. c der Kantonsverfassung (KV), nach Einsicht in Bericht und Vorlage des Regierungsrates,
 beschliesst:
-1. Der Kanton Schwyz tritt der Interkantonalen Vereinbarung über die Aufsicht
-sowie die Bewilligung und Ertragsverwendung von interkantonal und gesamtschweizerisch durchgeführten Lotterien und Wetten bei.
-2. Dieser Beschluss wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt. Er wird mit dem Vereinbarungstext im Amts3
-blatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-3. Der Regierungsrat wird mit dem Vollzug beauftragt.
-1
-2
-3
+1. Der Kanton Schwyz tritt der interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen vom 20. Mai 2019 bei.
+2. Der Regierungsrat wird mit dem Vollzug beauftragt.
+3. Dieser Beschluss untersteht dem Referendum gemäss §§ 34 oder 35 KV. Er
+wird mit dem Konkordatstext im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.2
 
-GS 21-49.
-SRSZ 100.000.
-In Kraft getreten am 1. Dezember 2006 (Abl 2006 2042).
+1 GS 25-70.
+2 1. Juni 2020 (Abl 2020 1315).
 
-SRSZ 1.1.2015
+SRSZ 1.2.2021
 
 1
