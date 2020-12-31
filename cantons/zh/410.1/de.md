@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.1"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://zh.odat.ch/cc/410.1-107.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/410.1-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22181"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -148,47 +148,177 @@ An Bildungseinrichtungen, die in anderen Gesetzen nicht geregelt sind, können L
 
 <sup>1</sup> Der Kanton unterstützt auszubildende Personen mit Beiträgen, sofern diese Personen aufgrund ihrer finanziellen Verhältnisse, insbesondere unter Berücksichtigung der zumutbaren Eigen- und Fremdleistungen, nicht für die anerkannten Ausbildungs- und Lebenshaltungskosten aufkommen können.[^11]
 
-<sup>2</sup> Die Beiträge werden für die Ausbildung auf den Sekundarstufen sowie bis zu einem ersten ordentlichen Abschluss auf der Tertiärstufe als Stipendien ausgerichtet.
+<sup>2</sup> Ausbildungsbeiträge sollen insbesondere[^12]
 
-<sup>3</sup> Für die Weiterbildung auf der Tertiärstufe werden Darlehen ausgerichtet.
+- a. die Chancengleichheit fördern,
+- b. die Existenzsicherung während der Ausbildung gewährleisten,
+- c. einen erfolgreichen Abschluss innerhalb der minimalen Ausbildungsdauer begünstigen.
 
-<sup>4</sup> Bei der Bemessung der Rückforderung wird die finanzielle Leistungsfähigkeit der Darlehensnehmerin oder des Darlehensnehmers berücksichtigt.
+*Begriffe*
 
-###### § 17[^3] Beitragsberechtigte Personen
+| § 16 a.<sup>[^13]</sup> Ausbildungsbeiträge: | In diesem Gesetz bedeuten: Stipendien und Darlehen, |
+|---|---|
+| Stipendien: | Ausbildungsbeiträge, die nicht zurückzuzahlen sind, |
+| Darlehen: | Ausbildungsbeiträge, die nach Abschluss oder Abbruch der Ausbildung zurückzuzahlen und zu verzinsen sind. |
+| Beitragsberechtigte Personen § 17.<sup>[^12]</sup> <sup>1</sup>Beitragsberechtigt sind Personen mit stipendienrechtlichem Wohnsitz im Kanton, die a. über das Schweizer Bürgerrecht verfügen, |  |
 
-<sup>1</sup> Beiträge für Ausbildungskosten und Lebensunterhalt werden an Schweizerinnen und Schweizer, Ausländerinnen und Ausländer nach einem fünfjährigen ununterbrochenen Aufenthalt in der Schweiz und an anerkannte Flüchtlinge mit stipendienrechtlichem Wohnsitz im Kanton ausgerichtet.
+- b. über das Bürgerrecht eines Staates verfügen, mit dem die Schweizerische Eidgenossenschaft ein Abkommen geschlossen hat, wonach die auszubildenden Personen bezüglich Ausbildungsbeiträgen den Schweizer Bürgerinnen und Bürgern gleichgestellt sind,
+- c. über eine Niederlassungsbewilligung in der Schweiz verfügen,
+- d. seit fünf Jahren über eine Aufenthaltsbewilligung in der Schweiz verfügen,
+- e. von der Schweiz anerkannte und dem Kanton zugewiesene Flüchtlinge sind oder
+- f. im Kanton wohnende Staatenlose sind.
 
-<sup>2</sup> In besonderen Fällen können auch Ausbildungsbeiträge an Auslandschweizerinnen und -schweizer mit Zürcher Bürgerrecht ausgerichtet werden.
+<sup>2</sup> Die Beitragsberechtigung endet mit der Vollendung des 45. Altersjahres.
 
-<sup>3</sup> Der Regierungsrat umschreibt den Begriff des stipendienrechtlichen Wohnsitzes. Er kann die für das Bildungswesen zuständige Direktion ermächtigen, weitere Einzelheiten, insbesondere die Bemessung der Ausbildungsbeiträge, zu regeln.
+###### § 17a[^13] Stipendienrechtlicher Wohnsitz – a. abgeleiteter
 
-###### § 18[^3] Beitragsberechtigte Ausbildungen
+<sup>1</sup> Der stipendienrechtliche Wohnsitz einer Person befindet sich am zivilrechtlichen Wohnsitz der Eltern. Haben diese keinen gemeinsamen Wohnsitz, ist der Wohnsitz massgebend, an dem sich die auszubildende Person hauptsächlich aufhält.
 
-<sup>1</sup> Beitragsberechtigt ist, wer in der Schweiz nach der Volksschule eine berufliche Grundbildung, eine Ausbildung an einer staatlichen Mittelschule oder an einer Schule auf der Tertiärstufe absolviert. Für Ausbildungen an nichtstaatlichen Schulen werden Beiträge gewährt, wenn deren Abschluss vom Kanton oder vom Bund anerkannt wird.
+<sup>2</sup> Bei einem Entzug der elterlichen Sorge ist der Sitz der zuständigen Kindesschutzbehörde massgebend.
 
-<sup>2</sup> In besonderen Fällen können auch Ausbildungsbeiträge für den Besuch anderer Schulen nach Abschluss der Volksschule gewährt werden.
+<sup>3</sup> Leben die Eltern der auszubildenden Person im Ausland oder sind sie verstorben, befindet sich der stipendienrechtliche Wohnsitz im Kanton, sofern kein anderer Kanton oder Staat zuständig ist und die auszubildende Person
 
-###### § 19[^12] Ausrichtung der Beiträge
+- a. über das Bürgerrecht des Kantons verfügt und seit dessen Erwerb kein anderes erworben hat,
+- b. über das Bürgerrecht eines Staates verfügt, der nicht Mitglied der EU oder der EFTA ist, und ihren zivilrechtlichen Wohnsitz im Kanton hat oder
+- c. in ihrer Eigenschaft als Flüchtling oder Staatenlose dem Kanton zugewiesen ist.
 
-<sup>1</sup> Die für das Bildungswesen zuständige Direktion entscheidet über die Ausrichtung und Rückforderung von Ausbildungsbeiträgen.
+###### § 17b[^13] b. eigener
 
-<sup>2</sup> Die gesuchstellende Person gibt Auskunft über:
+<sup>1</sup> Eine volljährige Person mit einer Erstausbildung begründet einen eigenen stipendienrechtlichen Wohnsitz im Kanton, wenn sie zwei Jahre ununterbrochen im Kanton wohnhaft war und während dieser Zeit
+
+- a. aufgrund eigener Erwerbstätigkeit finanziell unabhängig war,
+- b. einen eigenen Haushalt mit Minderjährigen oder Pflegebedürftigen führte,
+- c. Militär- bzw. Zivildienst leistete oder
+- d. arbeitslos war.
+
+<sup>2</sup> Eine volljährige Person ohne Erstausbildung muss die Anforderungen gemäss Abs. 1 lit. a–d während zusätzlicher vier Jahre erfüllen.
+
+###### § 17c[^13] c. Wegfall
+
+Der stipendienrechtliche Wohnsitz im Kanton entfällt, wenn die auszubildende Person in einem anderen Kanton oder Staat stipendienrechtlichen Wohnsitz begründet.
+
+###### § 17d[^13] Beitragsberechtigende Ausbildungen
+
+<sup>1</sup> Ausbildungsbeiträge werden ausgerichtet für
+
+- a. Ausbildungen, die zu einem eidgenössisch oder kantonal anerkannten Abschluss auf Sekundarstufe II führen, sowie die dafür notwendigen Vorkurse,
+- b. Ausbildungen, die zu einem eidgenössisch oder kantonal anerkannten Abschluss auf Tertiärstufe führen, sowie die dafür notwendigen Vorkurse,
+- c. Berufsvorbereitungsjahre gemäss Einführungsgesetz zum Bundesgesetz über die Berufsbildung[^8],
+- d. Ausbildungen, die zu einem kantonal anerkannten Abschluss auf Sekundarstufe I für Erwachsene führen.
+
+<sup>2</sup> Ausnahmsweise können Beiträge für Ausbildungen im Ausland ausgerichtet werden. Die Verordnung regelt die Einzelheiten.
+
+###### § 17e[^13] Beitragsdauer
+
+<sup>1</sup> Beiträge werden für die minimale Ausbildungsdauer zuzüglich eines Jahres ausgerichtet. Beträgt die minimale Ausbildungsdauer weniger als zwei Jahre, werden die Beiträge nur für die minimale Ausbildungsdauer ausgerichtet.
+
+<sup>2</sup> Wer nach Erfüllung der Schulpflicht während zwölf Jahren in Ausbildung stand, erhält keine Beiträge mehr. Die Zeit, während der die auszubildende Person erwerbstätig war oder eigene Kinder betreute und keine Beiträge bezog, wird nur zur Hälfte angerechnet.
+
+###### § 17f[^13] Nicht erfolgreich abgeschlossene Ausbildungen
+
+<sup>1</sup> Wer auf der Tertiärstufe nach mehr als einem Jahr die Ausbildung oder Fachrichtung ohne besondere Gründe wechselt, hat während des ersten Jahres der neuen Ausbildung keinen Anspruch auf Beiträge.
+
+<sup>2</sup> Wer nach Erfüllung der Schulpflicht zwei Ausbildungen abgebrochen oder erfolglos beendet hat, verliert den Anspruch auf Beiträge.
+
+###### § 17g[^13] Bemessung der Ausbildungsbeiträge
+
+<sup>1</sup> Ausbildungsbeiträge stellen einen Beitrag an den finanziellen Bedarf der auszubildenden Person dar.
+
+<sup>2</sup> Der finanzielle Bedarf wird anhand des Familienbudgets und des persönlichen Budgets ermittelt. Er berechnet sich nach der Differenz zwischen den anerkannten Kosten, die sich am sozialen Existenzminimum orientieren, und den anrechenbaren Einnahmen.
+
+<sup>3</sup> Die Verordnung regelt
+
+- a. die anerkannten Kosten und die anrechenbaren Einnahmen des Familienbudgets sowie des persönlichen Budgets, wobei diese pauschaliert werden können,
+- b. die für die Berechnung zu berücksichtigenden Verhältnisse.
+
+###### § 17h[^13] Form der Ausbildungsbeiträge – a. Stipendien
+
+<sup>1</sup> Bis zur Vollendung des 25. Altersjahres werden die Ausbildungsbeiträge als Stipendien ausgerichtet.
+
+<sup>2</sup> Aus folgenden Gründen können Stipendien bis längstens zur Vollendung des 28. Altersjahrs ausgerichtet werden:
+
+- a. Erwerbstätigkeit während der Ausbildung,
+- b. Betreuung von eigenen Kindern,
+- c. Krankheit,
+- d. Militär- oder Zivildienst,
+- e. Erfüllung von zwingenden Ausbildungserfordernissen.
+
+###### § 17i[^13] b. Stipendien mit erhöhter Eigenleistung
+
+<sup>1</sup> Ab der Vollendung des 25. Altersjahres werden Stipendien unter Berücksichtigung erhöhter Eigenleistungen ausgerichtet. § 17 h Abs. 2 bleibt vorbehalten.
+
+<sup>2</sup> Massgebender Zeitpunkt ist der Beginn des Ausbildungsjahres.
+
+###### § 17j[^13] c. Darlehen
+
+<sup>1</sup> Ab der Vollendung des 25. Altersjahres können Ausbildungsbeiträge als Darlehen bezogen werden.
+
+<sup>2</sup> Nach Vollendung des 35. Altersjahres werden Ausbildungsbeiträge als Darlehen ausgerichtet.
+
+<sup>3</sup> Massgebender Zeitpunkt ist der Beginn des Ausbildungsjahres.
+
+###### § 18[^12] Gesuch – a. Zuständigkeit
+
+<sup>1</sup> Gesuche um Erteilung von Ausbildungsbeiträgen sind der für das Bildungswesen zuständigen Direktion schriftlich oder elektronisch einzureichen.
+
+<sup>2</sup> Ein Anspruch auf Ausbildungsbeiträge entsteht frühestens ab dem ersten Tag des Folgemonats, in dem das Gesuch vollständig vorliegt.
+
+###### § 18a[^13] b. Mitwirkungspflicht
+
+Die gesuchstellende Person ist verpflichtet, sämtliche für die Gewährung von Ausbildungsbeiträgen erheblichen Umstände wahrheitsgetreu mitzuteilen. Wer gegen diese Pflicht verstösst, kann von der weiteren Beitragsberechtigung ausgeschlossen werden.
+
+###### § 18b[^13] Meldepflicht
+
+<sup>1</sup> Wer Ausbildungsbeiträge bezieht oder zurückzahlen muss, meldet der für das Bildungswesen zuständigen Direktion jede Änderung von anspruchsbegründenden Tatsachen und Namens- oder Adressänderungen innerhalb von 30 Tagen.
+
+<sup>2</sup> Ein Verstoss gegen die Meldepflicht kann von der für das Bildungswesen zuständigen Direktion mit einem Verlust der Beitragsberechtigung geahndet werden. Die Rückforderung der Ausbildungsbeiträge sowie der Widerruf der Gewährung von Ratenzahlung oder Stundung bleiben vorbehalten.
+
+###### § 18c[^13] Bearbeitung von Personendaten
+
+<sup>1</sup> Die gesuchstellende Person gibt Auskunft über
 
 - a. ihre persönlichen und finanziellen Verhältnisse, namentlich auch über Ansprüche gegenüber Dritten,
 - b. die persönlichen und finanziellen Verhältnisse von Angehörigen, die ihr gegenüber unterhalts- oder unterstützungspflichtig sind,
 - c. die persönlichen und finanziellen Verhältnisse von anderen Personen, soweit sie für die Bemessung von Bedeutung sind.
 
-<sup>3</sup> Die für das Bildungswesen zuständige Direktion ist berechtigt, ohne Zustimmung der gesuchstellenden Person oder der weiteren in Abs. 2 genannten Personen Auskünfte bei Dritten einzuholen, wenn Zweifel an der Richtigkeit oder Vollständigkeit der Angaben oder Unterlagen bestehen.
+<sup>2</sup> Die für das Bildungswesen zuständige Direktion ist berechtigt, ohne Zustimmung der gesuchstellenden Person oder der weiteren in Abs. 1 genannten Personen Auskünfte bei Dritten einzuholen, wenn Zweifel an der Richtigkeit oder Vollständigkeit der Angaben oder Unterlagen bestehen.
 
-<sup>4</sup> Die Verwaltungsbehörden des Kantons und der Gemeinden stellen der für das Bildungswesen zuständigen Direktion die zur Erfüllung der Vollzugsaufgaben erforderlichen Daten kostenlos zur Verfügung.
+<sup>3</sup> Die Verwaltungsbehörden des Kantons und der Gemeinden stellen der für das Bildungswesen zuständigen Direktion die zur Erfüllung der Vollzugsaufgaben erforderlichen Daten kostenlos zur Verfügung.
+
+###### § 18d[^13] Ausrichtung von Darlehen
+
+Der Kanton kann die Ausrichtung von Darlehen einer Bank oder Dritten übertragen. Er garantiert für die Verzinsung und die Rückzahlung der Darlehen.
+
+###### § 19[^12] Rückerstattung unrechtmässig bezogener Ausbildungsbeiträge
+
+<sup>1</sup> Ausbildungsbeiträge, die trotz fehlenden Anspruchs bezogen wurden, sind zurückzuerstatten. Zusätzlich ist ein Zins von 4% ab Erhalt der Ausbildungsbeiträge geschuldet, wenn
+
+- a. unwahre Angaben gemacht oder Tatsachen nicht gemeldet wurden, die für die Berechnung massgeblich sind, oder
+- b. die Ausbildungsbeiträge nicht für die Ausbildung verwendet wurden.
+
+<sup>2</sup> Die Zahlungsfrist beträgt 30 Tage ab Rechtskraft der Rückforderungsverfügung.
+
+<sup>3</sup> Die Verordnung regelt, wer die Rückerstattung der Ausbildungsbeiträge schuldet.
+
+###### § 19a[^13] Rückzahlung von Darlehen
+
+<sup>1</sup> Nach Ablauf eines Jahres nach Abschluss oder Abbruch der Ausbildung sind Darlehen zu verzinsen. Sie sind längstens innert zehn Jahren nach Abschluss oder Abbruch der Ausbildung vollständig zurückzuzahlen. Der Regierungsrat legt den Darlehenszins fest.
+
+<sup>2</sup> Nach Abschluss oder Abbruch der Ausbildung setzt die für die Bildung zuständige Direktion unter Berücksichtigung der wirtschaftlichen Leistungsfähigkeit Ratenzahlungen für die Rückzahlung fest.
+
+<sup>3</sup> Für herausragende Leistungen im Rahmen des Ausbildungsabschlusses kann die für die Bildung zuständige Direktion einen Erlass gewähren.
+
+###### § 19b[^13] Zahlungserleichterungen und Erlass
+
+Auf Gesuch kann die für das Bildungswesen zuständige Direktion unter Berücksichtigung der wirtschaftlichen Leistungsfähigkeit eine Zahlungserleichterung oder einen Erlass gewähren.
 
 # 6. Teil: Bildungsrat
 
-###### § 20[^13] Stellung
+###### § 20[^14] Stellung
 
 Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben. Die Bestimmungen über die Geschäftsordnung des Regierungsrates gelten sinngemäss für den Bildungsrat.
 
-###### § 21[^13] Aufgaben
+###### § 21[^14] Aufgaben
 
 <sup>1</sup> Der Bildungsrat fördert das Bildungswesen und koordiniert zwischen den Bildungsbereichen.
 
@@ -196,7 +326,7 @@ Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben
 
 <sup>3</sup> Die Entscheidungskompetenzen des Bildungsrates in den einzelnen Bildungsbereichen werden durch die weiteren das Bildungswesen betreffenden Gesetze geregelt.
 
-###### § 22[^13] Zusammensetzung
+###### § 22[^14] Zusammensetzung
 
 <sup>1</sup> Der Bildungsrat besteht aus neun Mitgliedern. Es gehören ihm an:
 
@@ -223,7 +353,7 @@ Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben
 
 <sup>2</sup> Sie berät wesentliche Fragen des zürcherischen Bildungswesens und stellt Anträge an die Behörden. Sie nominiert die Vertretungen im Bildungsrat sowie in den bildungsrätlichen Kommissionen.
 
-<sup>3</sup> Anordnungen der Schulsynode und der Lehrpersonenkonferenzen der Volksschule, der Mittelschulen und der Berufsschulen können mit Rekurs bei der für das Bildungswesen zuständigen Direktion angefochten werden.[^14]
+<sup>3</sup> Anordnungen der Schulsynode und der Lehrpersonenkonferenzen der Volksschule, der Mittelschulen und der Berufsschulen können mit Rekurs bei der für das Bildungswesen zuständigen Direktion angefochten werden.[^15]
 
 # 8. Teil: Schlussbestimmungen
 
@@ -231,23 +361,31 @@ Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben
 
 Mit dem Inkrafttreten dieses Gesetzes werden folgende Erlasse aufgehoben:
 
-- a. [^15] das Unterrichtsgesetz vom 23. Dezember 1859,
+- a. [^16] das Unterrichtsgesetz vom 23. Dezember 1859,
 - b. [^10] das Gesetz über Schulversuche vom 7. September 1975.
 
 ###### § 26 Änderungen bisherigen Rechts
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^16][^13]
-- b. Das Mittelschulgesetz vom 13. Juni 1999: . . .[^16][^17][^18]
-- c. Das EG zum Berufsbildungsgesetz vom 21. Juni 1987: . . . 2, 7,[^18]
-- d. Das Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986: . . .[^16], 5
-- e. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober 1999: . . .[^16], 5
-- f. Das Fachhochschulgesetz vom 27. September 1998: . . .[^16][^13]
-- g. Das Gesetz über die Universität Zürich vom 15. März 1998: . . . 2, 8,[^18]
+- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^17][^14]
+- b. Das Mittelschulgesetz vom 13. Juni 1999: . . .[^17][^18][^19]
+- c. Das EG zum Berufsbildungsgesetz vom 21. Juni 1987: . . .[^17], 7 , 10
+- d. Das Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986: . . .[^17], 5
+- e. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober 1999: . . .[^17], 5
+- f. Das Fachhochschulgesetz vom 27. September 1998: . . .[^17][^14]
+- g. Das Gesetz über die Universität Zürich vom 15. März 1998: . . .[^17][^20][^19]
+
+###### § 27[^13] Übergangsbestimmungen zur Änderung vom 27. April 2015
+
+<sup>1</sup> Gesuche, die ein Ausbildungsjahr betreffen, das vor Inkrafttreten dieses Gesetzes begonnen hat, werden nach bisherigem Recht beurteilt.
+
+<sup>2</sup> Personen, die nach bisherigem Recht für ihre Ausbildung Beiträge erhielten und aufgrund des neuen Rechts ihre Beitragsberechtigung verlieren, bleiben bis zum ordentlichen Abschluss der begonnenen Ausbildung beitragsberechtigt. Berechnung und Auszahlung der Beiträge richten sich nach neuem Recht.
+
+<sup>3</sup> Für Rückerstattung, Stundung und Erlass von Ausbildungsbeiträgen sowie Verzinsung gilt das zum Zeitpunkt der Beitragsgewährung anwendbare Recht.[^10]
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^2]: OS 58, 3.
+[^2]: OS 58,.
 [^3]: In Kraft seit 1. Oktober 2004 (OS 59, 290).
 [^4]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Mai 2016 (OS 71, 115; ABl 2016-04-15).
 [^5]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Mai 2016 (OS 71, 115; ABl 2016-04-15).
@@ -257,14 +395,16 @@ Die nachfolgenden Gesetze werden wie folgt geändert:
 [^9]: Fassung gemäss G vom 15. April 2019 (OS 74, 602; ABl 2018-06-22). In Kraft seit 1. Januar 2020.
 [^10]: In Kraft seit 1. Februar 2003 (OS 58, 12).
 [^11]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich von Ausbildungsbeiträgen (Stipendienreform) vom 27. April 2015 (OS 71, 483; ABl 2015-02-20). In Kraft seit 1. Januar 2017.
-[^12]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
-[^13]: In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^14]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^15]: In Kraft seit 31. Dezember 2007 (OS 61, 220).
-[^16]: Text siehe OS 58, 3.
-[^17]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetzes (OS 58, 153).
-[^18]: Vollständig in Kraft seit 1. Januar 2004 (OS 58, 271).
-[^19]: In Kraft seit 1. Juli 2003 (OS 58, 77).
-[^20]: In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^21]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 34 des EG zum Berufsbildungsgesetz (OS 58, 153).
-[^22]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 46 des Universitätsgesetzes (OS 58, 153).
+[^12]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich von Ausbildungsbeiträgen (Stipendienreform) vom 27. April 2015 (OS 71, 483; ABl 2015-02-20). In Kraft seit 1. Januar 2021 (OS 75, 425).
+[^13]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich von Ausbildungsbeiträgen (Stipendienreform) vom 27. April 2015 (OS 71, 483; ABl 2015-02-20). In Kraft seit 1. Januar 2021 (OS 75, 425).
+[^14]: In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^15]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^16]: In Kraft seit 31. Dezember 2007 (OS 61, 220).
+[^17]: Text siehe OS 58, 3.
+[^18]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetzes (OS 58, 153).
+[^19]: Vollständig in Kraft seit 1. Januar 2004 (OS 58, 271).
+[^20]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 46 des Universitätsgesetzes (OS 58, 153).
+[^21]: In Kraft seit 1. Juli 2003 (OS 58, 77).
+[^22]: In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^23]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 34 des EG zum Berufsbildungsgesetz (OS 58, 153).
+[^24]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
