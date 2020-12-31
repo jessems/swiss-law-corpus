@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.1/versions/6712/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.1/versions/6752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le Grand Conseil
 
 (LGC)
 
-du 06.09.2006 (version entrée en vigueur le 01.01.2020)
+du 06.09.2006 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -542,7 +542,8 @@ Décrète:
 - a) la Constitution cantonale;
 - b) la législation sur le Grand Conseil;
 - c) la législation sur l'exercice des droits politiques;
-- d) le guide parlementaire.
+- d) le guide parlementaire;
+- e) la législation sur le financement de la politique.
 
 <sup>2</sup> Les membres du Grand Conseil reçoivent d'office la version imprimée du Bulletin officiel des séances du Grand Conseil. S'ils y renoncent, ils en informent le Secrétariat.
 
@@ -2036,6 +2037,7 @@ Décrète:
 | 15.11.2017 | Art. A1-2 | modifié | 01.01.2018 | 2017_095 |
 | 15.11.2017 | Art. A1-3 | modifié | 01.01.2018 | 2017_095 |
 | 18.11.2020 | Art. A1-2 al. 1, b), 1. | modifié | 01.01.2020 | 2020_155 |
+| 16.12.2020 | Art. 51 al. 1, e) | introduit | 01.01.2021 | 2020_193 |
 
 # Tableau des modifications – Par article
 
@@ -2051,6 +2053,7 @@ Décrète:
 | Art. 23 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 31 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 34 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 51 al. 1, e) | introduit | 16.12.2020 | 01.01.2021 | 2020_193 |
 | Art. 55 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 56 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 59 | modifié | 11.09.2009 | 01.01.2010 | 2009_099 |
