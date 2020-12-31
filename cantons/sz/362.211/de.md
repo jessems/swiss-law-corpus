@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.211"
 title: "Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81482/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16533"
 format: "pdf-layout"
 ---
@@ -13,7 +13,7 @@ format: "pdf-layout"
 
 (Vom 11. Dezember 2007)
 
-Der Regierungsrat des Kantons Schwyz,:
+Der Regierungsrat des Kantons Schwyz,
 
 gestützt auf § 12 ff. des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 28. März 2007,[^2]
 
@@ -57,7 +57,7 @@ Für die Berechnung der einzelnen Gemeindeanteile (§ 10 Abs. 2 des Gesetzes) is
 
 <sup>1</sup> Als Tagestaxe in heimähnlichen Einrichtungen werden bis zu 210% des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende angerechnet.
 
-<sup>1bis</sup> Die Tagestaxe beinhaltet die Aufwendungen für Kost, Logis, Pflege und Betreuung vor Ort sowie die Verwaltungs- und Betreuungskosten durch die vom Kanton anerkannte Vermittlungsstelle.
+1bis Die Tagestaxe beinhaltet die Aufwendungen für Kost, Logis, Pflege und Betreuung vor Ort sowie die Verwaltungs- und Betreuungskosten durch die vom Kanton anerkannte Vermittlungsstelle.
 
 <sup>2</sup> Der Betrag für persönliche Auslagen entspricht dem Ansatz gemäss § 6 Abs. 1 des Gesetzes.
 
@@ -65,19 +65,17 @@ Für die Berechnung der einzelnen Gemeindeanteile (§ 10 Abs. 2 des Gesetzes) is
 
 <sup>1</sup> Bei einem vorübergehenden Heimaufenthalt wird die Ergänzungsleistung wie bei zu Hause lebenden Personen berechnet. Die Kosten werden als Krankheits- oder Behinderungskosten vergütet.
 
-<sup>2</sup> Als Tagestaxe werden die Pensions- und die Pflegetaxe gemäss § 7a dieser Verordnung anerkannt. Die Heimkosten werden nach Abzug der Leistungen Dritter und eines angemessenen Betrages für den Lebensunterhalt vergütet.
+<sup>2</sup> Die anrechenbare Tagestaxe richtet sich nach § 7a. Die Heimkosten werden nach Abzug der Leistungen Dritter und eines angemessenen Betrages für den Lebensunterhalt vergütet.
 
 <sup>3</sup> Für die Tagesbetreuung von pflegebedürftigen Personen in einem anerkannten Heim werden pro Kalenderjahr maximal 90 Tage vergütet.
 
 ###### § 7a[^6] Tagestaxe bei Aufenthalt in einem Alters- und Pflegeheim
 
-<sup>1</sup> Die anrechenbare Tagestaxe bei pflegebedürftigen Personen setzt sich aus der Pensions- und der Pflegetaxe zusammen.
+<sup>1</sup> Die anrechenbare Tagestaxe bei pflegebedürftigen Personen setzt sich aus der Pensionstaxe und der Kostenbeteiligung der versicherten Person an den Pflegekosten zusammen.
 
 <sup>2</sup> Die Pensionstaxe beträgt höchstens 300 Prozent des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende. Als Pensionstaxe werden Aufwendungen für Unterkunft (Logis), Verpflegung und Betreuung gemäss Taxordnung der Heiminstitution anerkannt. Zuschläge für Einzelzimmer oder für nicht Gemeinde- bzw. Kantonseinwohner werden berücksichtigt.
 
-<sup>3</sup> Als Pflegetaxe werden die vom Amt für Gesundheit und Soziales bzw. bei ausserkantonalem Heimaufenthalt von der zuständigen kantonalen Stelle legitimierten Pflegetaxen anerkannt.
-
-<sup>4</sup> Eine Schwerstpflegebedürftigkeit liegt vor, wenn der zeitliche Pflegebedarf gemäss Art. 7a der Krankenpflege-Leistungsverordnung[^7] höher ist als 240 Minuten pro Tag. Die Schwerstpflegebedürftigkeit ist mit detaillierter Heimrechnung in Bezug auf den Pflegeaufwand und mit Arztzeugnis zu belegen.
+<sup>3</sup> Bei der Kostenbeteiligung der versicherten Person an den Pflegekosten werden maximal 20 Prozent des höchsten, vom Bundesrat festgesetzten Pflegebeitrages anerkannt. Die Finanzierung der Pflegerestkosten richtet sich nach der Pflegefinanzierungsverordnung vom 3. November 2010[^7].
 
 # III. Krankheits- und Behinderungskosten
 
@@ -97,7 +95,7 @@ Ausgewiesene Krankheits- und Behinderungskosten werden vergütet, wenn die Verg�
 
 ###### § 9a[^9] Koordination mit dem Assistenzbeitrag der IV
 
-<sup>1</sup> Der Assistenzbeitrag gemäss Art. 42<sup>quater</sup> ff. des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^10] (IVG) ist bei der Vergütung von Kosten für Hilfe, Pflege und Betreuung zu Hause nach Art. 14 Abs. 1 Bst. b des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^11] (ELG) in Abzug zu bringen.
+<sup>1</sup> Der Assistenzbeitrag gemäss Art. 42quater ff. des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^10] (IVG) ist bei der Vergütung von Kosten für Hilfe, Pflege und Betreuung zu Hause nach Art. 14 Abs. 1 Bst. b des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^11] (ELG) in Abzug zu bringen.
 
 <sup>2</sup> Nicht in Abzug gebracht wird der Assistenzbeitrag, wenn die Hilfe, Pflege und Betreuung zu Hause durch Familienangehörige erbracht wird.
 
@@ -283,13 +281,13 @@ Die Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinte
 
 # Anhang[^24]
 
-[^1]: GS 21-158 mit Änderung vom 3. November 2010 (PflegefinanzierungsV, GS 22-123a) und vom 5. November 2013 (GS 23-92).
+[^1]: GS 21-158 mit Änderung vom 3. November 2010 (PflegefinanzierungsV, GS 22-123a), vom 5. November 2013 (GS 23-92) und vom 15. September 2020 (PflegefinanzierungsV, GS 26-18a).
 [^2]: GS 21-122.
 [^3]: SRSZ 362.100.
 [^4]: Abs. 1 in der Fassung vom und Abs. 1bis neu eingefügt am 5. November 2013.
-[^5]: Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 5. November 2013.
-[^6]: Überschrift, Abs. 1, 2, 3 in der Fassung vom und Abs. 4 neu eingefügt am 5. November 2013.
-[^7]: SR 832.112.31.
+[^5]: Abs. 1 in der Fassung vom und Abs. 2 und 3 neu eingefügt am 5. November 2013; Abs. 2 in der Fassung vom 15. September 2020.
+[^6]: Überschrift und Abs. 2 in der Fassung vom 5. November 2013, Abs. 1 und 3 in der Fassung vom, Abs. 4 aufgehoben am 15. September 2020.
+[^7]: SRSZ 361.511.
 [^8]: BBl 2006, S. 8389 ff.
 [^9]: Neu eingefügt am 5. November 2013.
 [^10]: SR 831.20.
@@ -305,5 +303,5 @@ Die Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinte
 [^20]: SR 832.10.
 [^21]: GS 15-827.
 [^22]: Vom Eidg. Departement des Innern genehmigt am 15. Januar 2008.
-[^23]: Abl 2008 26. Änderungen vom 3. November 2010 am 1. Januar 2011 (Abl 2010 2425) und vom 5. November 2013 am 1. Januar 2014 (Abl 2013 2599) in Kraft getreten.
+[^23]: Abl 2008 26. Änderungen vom 3. November 2010 am 1. Januar 2011 (Abl 2010 2425), vom 5. November 2013 am 1. Januar 2014 (Abl 2013 2599) und vom 15. September 2020 am 1. Januar 2021 (Abl 2020 2372) in Kraft getreten.
 [^24]: Aufgehoben am 3. November 2010.
