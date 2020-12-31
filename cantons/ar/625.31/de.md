@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "625.31"
 title: "Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/625.31/versions/918/show_as_json"
+version: "2021-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/625.31/versions/1338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2425"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die Wehrpflichtersatzabgabe
 
-vom 06.04.2004 (Stand 01.01.2016)
+vom 06.04.2004 (Stand 01.01.2021)
 
-Der Regierungsrat des Kantons Appenzell A.Rh.,
+Der Regierungsrat von Appenzell Ausserrhoden,
 
-gestützt auf Art. 22 Abs. 4 und 33 Abs. 2 des Bundesgesetzes vom 12. Juni 1959 über den Wehrpflichtersatz (WPEG)[^1] und Art. 87 Abs. 3 der Kantonsverfassung[^2],
+gestützt auf Art. 22 Abs. 4 des Bundesgesetzes vom 12. Juni 1959 über die Wehrpflichtersatzabgabe[^1] und Art. 87 Abs. 3 der Verfassung des Kantons Appenzell A.Rh.[^2], \*
 
 verordnet:
 
@@ -35,11 +35,7 @@ verordnet:
 
 <sup>1</sup> Als Rekurskommission wird das Obergericht eingesetzt. \*
 
-###### Art. 4a \* Pass- und Schriftensperre
-
-<sup>1</sup> Kantonal zuständige richterliche Behörde für die Pass- und Schriftensperre ist die Einzelrichterin oder der Einzelrichter des Obergerichts[^5].
-
-###### Art. 5 \* …
+###### Art. 4a–5 \* …
 
 ###### Art. 6 Inkrafttreten
 
@@ -57,20 +53,23 @@ Lf. Nr. / Abl. 864
 | 07.01.2014 | 01.01.2014 | Art. 4a | eingefügt | 1265 / 2014, S. 6 |
 | 24.11.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1293 / 2015, S. 1348 |
 | 24.11.2015 | 01.01.2016 | Art. 2 | aufgehoben | 1293 / 2015, S. 1348 |
+| 01.12.2020 | 01.01.2021 | Ingress | geändert | 1411 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 4a | aufgehoben | 1411 / 04.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 06.04.2004 | 06.04.2004 | Erstfassung | 864 |
+| Ingress | 01.12.2020 | 01.01.2021 | geändert | 1411 / 04.12.2020 |
 | Art. 1 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | 1293 / 2015, S. 1348 |
 | Art. 2 | 24.11.2015 | 01.01.2016 | aufgehoben | 1293 / 2015, S. 1348 |
 | Art. 4 Abs. 1 | 07.05.2013 | 01.06.2013 | geändert | 1252 / 2013, S. 554 |
 | Art. 4a | 07.01.2014 | 01.01.2014 | eingefügt | 1265 / 2014, S. 6 |
+| Art. 4a | 01.12.2020 | 01.01.2021 | aufgehoben | 1411 / 04.12.2020 |
 | Art. 5 | 07.05.2013 | 01.06.2013 | aufgehoben | 1252 / 2013, S. 554 |
 
-[^1]: SR 661
+[^1]: WPEG (SR 661)
 [^2]: bGS 111.1
 [^3]: Art. 24 Abs. 2 WPEG (SR 661)
 [^4]: Art. 22 Abs. 3 WPEG (SR 661)
-[^5]: Art. 49 Abs. 2 WPEV (SR 661.1)
