@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "451.100"
 title: "Gesetz über die Museen des Kantons Basel-Stadt"
 lang: "de"
-version: "2005-04-10"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/451.100/versions/3678/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/451.100/versions/5120/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4212"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Museen des Kantons Basel-Stadt
 
 (Museumsgesetz)
 
-Vom 16. Juni 1999 (Stand 10. April 2005)
+Vom 16. Juni 1999 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 3 3. Kultur- und Bildungsauftrag
 
-<sup>1</sup> Die Museen haben die Aufgabe, kulturelle Werte zu sammeln, zu bewahren, zu dokumentieren, zu erforschen und zu vermitteln.
+<sup>1</sup> Die Museen haben die Aufgabe, kulturelle Werte zu sammeln, zu bewahren, zu dokumentieren, zu erforschen und zu vermitteln. Sie fördern ein inklusives Angebot. \*
 
 ###### § 4 4. Zusammenarbeit mit der Universität
 
@@ -135,12 +135,14 @@ KB 19.06.1999
 | 23.02.2005 | 10.04.2005 | § 11 | Titel geändert | - |
 | 23.02.2005 | 10.04.2005 | § 11 Abs. 1 | geändert | - |
 | 23.02.2005 | 10.04.2005 | § 14 | aufgehoben | - |
+| 18.09.2019 | 01.01.2021 | § 3 Abs. 1 | geändert | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.06.1999 | 01.01.2001 | Erstfassung | KB 19.06.1999 |
+| § 3 Abs. 1 | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
 | § 8 Abs. 2 | 23.02.2005 | 10.04.2005 | geändert | - |
 | § 9 | 23.02.2005 | 10.04.2005 | totalrevidiert | - |
 | § 11 | 23.02.2005 | 10.04.2005 | Titel geändert | - |
