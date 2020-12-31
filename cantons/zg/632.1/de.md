@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/632.1/versions/2062/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/632.1/versions/2223/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20298"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuergesetz
 
-Vom 25. Mai 2000 (Stand 1. Januar 2020)
+Vom 25. Mai 2000 (Stand 1. Januar 2021)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -38,6 +38,8 @@ beschliesst:
 <sup>1</sup> Die Einkommens-, Vermögens-, Gewinn- und Kapitalsteuern, die aufgrund der in diesem Gesetz festgelegten Steuersätze berechnet werden, gelten als einfache Steuer und basieren auf einem Steuerfuss von 100 Prozent.
 
 <sup>2</sup> Der gesetzliche Steuerfuss für die Kantonssteuer beträgt 82 Prozent der einfachen Steuer. Der Kantonsrat kann den gesetzlichen Steuerfuss jeweils für ein Budgetjahr erhöhen oder herabsetzen. Ein solcher Beschluss bedarf der einmaligen Beratung. Er unterliegt dem fakultativen Referendum. Bei Ablehnung eines solchen Beschlusses durch das Volk gilt für das betreffende Budgetjahr der Steuerfuss des Vorjahres.
+
+<sup>2a</sup> In Abweichung von Abs. 2 beträgt der Steuerfuss für die Steuerjahre 2021 bis 2023 80 Prozent der einfachen Steuer. \*
 
 <sup>3</sup> … \*
 
@@ -80,7 +82,7 @@ beschliesst:
 - d) \* im Kanton gelegene Grundstücke vermitteln;
 - e) Pensionen, Ruhegehälter oder andere Leistungen erhalten, die aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einer oder einem Arbeitgebenden oder einer Vorsorgeeinrichtung mit Sitz im Kanton ausgerichtet werden;
 - f) Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton erhalten;
-- g) für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einer oder einem Arbeitgebenden mit Sitz oder Betriebsstätte im Kanton erhalten.
+- g) \* für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeugs oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einer oder einem Arbeitgebenden mit Sitz oder Betriebsstätte im Kanton erhalten; davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffs.
 
 ###### § 5 Umfang der Steuerpflicht
 
@@ -142,7 +144,7 @@ beschliesst:
 
 <sup>2</sup> Die Steuerpflicht endet mit dem Tode oder dem Wegzug der steuerpflichtigen Person aus dem Kanton oder mit dem Wegfall der im Kanton steuerbaren Werte.
 
-<sup>3</sup> Bei Wechsel des steuerrechtlichen Wohnsitzes innerhalb der Schweiz besteht die Steuerpflicht auf Grund persönlicher Zugehörigkeit für die laufende Steuerperiode im Kanton, in welchem die steuerpflichtige Person am Ende dieser Periode ihren Wohnsitz hat. Kapitalleistungen gemäss § 37 sind jedoch in dem Kanton steuerbar, in dem die steuerpflichtige Person zum Zeitpunkt der Fälligkeit ihren steuerrechtlichen Wohnsitz oder Aufenthalt hat. Verlegt eine nach den §§ 79 und 83 steuerpflichtige Person innerhalb der Schweiz ihren Wohnsitz oder Aufenthalt, so steht dem Wohnsitz- oder Aufenthaltskanton das Besteuerungsrecht im Verhältnis zur Dauer der Steuerpflicht zu.
+<sup>3</sup> Bei Wechsel des steuerrechtlichen Wohnsitzes innerhalb der Schweiz besteht die Steuerpflicht aufgrund persönlicher Zugehörigkeit für die laufende Steuerperiode im Kanton, in dem die steuerpflichtige Person am Ende dieser Periode ihren Wohnsitz hat. Kapitalleistungen gemäss § 37 sind jedoch im Kanton steuerbar, in dem die steuerpflichtige Person zum Zeitpunkt der Fälligkeit ihren steuerrechtlichen Wohnsitz oder Aufenthalt hat. \*
 
 <sup>4</sup> Eine Steuerpflicht auf Grund wirtschaftlicher Zugehörigkeit in einem andern Kanton als demjenigen des steuerrechtlichen Wohnsitzes besteht für die gesamte Steuerperiode, auch wenn sie im Laufe des Jahres begründet, verändert oder aufgehoben wird. In diesem Fall wird der Wert der Vermögensobjekte im Verhältnis zur Dauer dieser Zugehörigkeit vermindert. Im Übrigen werden das Einkommen und das Vermögen zwischen den beteiligten Kantonen in sinngemässer Anwendung der Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung ausgeschieden.
 
@@ -348,14 +350,14 @@ beschliesst:
 - b) einmalige oder wiederkehrende Zahlungen bei Tod sowie für bleibende körperliche oder gesundheitliche Nachteile;
 - c) Entschädigungen für die Aufgabe oder Nichtausübung einer Tätigkeit;
 - d) Entschädigungen für die Nichtausübung eines Rechtes;
-- e) \* die einzelnen Gewinne von über 1000 Franken aus einer Lotterie oder einer lotterieähnlichen Veranstaltung;
+- e) \* …
 - f) Unterhaltsbeiträge, die eine steuerpflichtige Person bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhält, sowie Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge oder Obhut stehenden Kinder erhält.
 
 #### 1.1.2.2. Steuerfreie Einkünfte
 
 ###### § 23 Steuerfreie Einkünfte
 
-<sup>1</sup> Steuerfrei sind:
+<sup>1</sup> Steuerfrei sind \*
 
 - a) der Erlös aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen gehören;
 - b) Kapitalgewinne auf beweglichem Privatvermögen;
@@ -368,9 +370,12 @@ beschliesst:
 - i) die Zahlung von Genugtuungssummen;
 - k) die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
 - l) die Beiträge der Hilflosenentschädigungen der IV/AHV/UV;
-- m) \* die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über Glücksspiele und Spielbanken erzielten Gewinne;
-- n) \* der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 5000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
-- o) \* die einzelnen Gewinne bis zu einem Betrag von 1000 Franken aus einer Lotterie oder einer lotterieähnlichen Veranstaltung.
+- m) \* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Bundesgesetz über Geldspiele vom 29. September 2017 (BGS)[^3] zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
+- m<sup>bis</sup>) \* die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+- m<sup>ter</sup>) \* die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
+- m<sup>quater</sup>) \* die einzelnen Gewinne aus Lotterien und Geschicklichkeits-spielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e BGS diesem nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten wird;
+- n) \* der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 8000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
+- o) \* …
 
 #### 1.1.2.3. Ermittlung des Reineinkommens
 
@@ -406,7 +411,7 @@ beschliesst:
 
 ###### § 26<sup>bis</sup> \* Selbstständige Erwerbstätigkeit – Abschreibungen
 
-<sup>1</sup> Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, bei vereinfachter Buchführung nach Art. 957 Abs. 2 des Obligationenrechts[^3], in besonderen Abschreibungstabellen ausgewiesen sind. \*
+<sup>1</sup> Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, bei vereinfachter Buchführung nach Art. 957 Abs. 2 des Obligationenrechts[^4], in besonderen Abschreibungstabellen ausgewiesen sind. \*
 
 <sup>2</sup> Abschreibungen werden in der Regel nach dem tatsächlichen Wert des Vermögensteils und nach der voraussichtlichen Gebrauchsdauer festgelegt.
 
@@ -442,7 +447,7 @@ beschliesst:
 
 ###### § 30 Allgemeine Abzüge – unabhängig von der Einkommenshöhe
 
-<sup>1</sup> Von den Einkünften werden abgezogen:
+<sup>1</sup> Von den Einkünften werden abgezogen \*
 
 - a) \* die privaten Schuldzinsen im Umfang des nach §§ 19, 19<sup>bis</sup> und 20 steuerbaren Vermögensertrages und weiterer 50’000 Franken;
 - b) die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten;
@@ -458,7 +463,7 @@ beschliesst:
   -  in einem kantonalen Parlament vertreten sind, oder
   -  in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben;
 - l) \* die nachgewiesenen Kosten, jedoch höchstens 6000 Franken, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
-- m) \* die Einsatzkosten in der Höhe von 5 Prozent der einzelnen Gewinne aus einer Lotterie oder einer lotterieähnlichen Veranstaltung (§ 22 Bst. e), jedoch höchstens 5000 Franken;
+- m) \* die Einsatzkosten in der Höhe von 5 Prozent der einzelnen Gewinne aus der Teilnahme an Geldspielen, die nicht gemäss § 23 Abs. 1 Bst. m–m<sup>quater</sup> steuerfrei sind, jedoch höchstens 5000 Franken. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen gemäss § 23 Abs. 1 Bst. m<sup>bis</sup> werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25'000 Franken, abgezogen;
 - n) \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, bis zum Gesamtbetrag von 12'000 Franken, sofern:
   -  ein erster Abschluss auf der Sekundarstufe II vorliegt; oder
   -  das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
@@ -486,7 +491,8 @@ beschliesst:
 
 - 1. als persönlicher Abzug:
   -  für Steuerpflichtige, die in ungetrennter Ehe leben, sowie für getrennt lebende, geschiedene, verwitwete oder ledige Steuerpflichtige, die mit Kindern, für die ein Kinderabzug gemäss Ziff. 2 gewährt wird, zusammenleben: Fr. 13 000.–
-  -  für die andern Steuerpflichtigen: Fr. 6 500.–
+  -  für die anderen Steuerpflichtigen: Fr. 6 500.–
+- 1a. \* Für die Steuerjahre 2021 bis 2023 betragen die Abzüge nach Ziff. 1 Bst. a Fr. 22 200.– und nach Ziff. 1 Bst. b Fr. 11 100.–.
 - 2. \* als Kinderabzug (Dieser Abzug erhöht sich ab der Steuerperiode, in der das Kind das 15. Altersjahr vollendet, um 6000 Franken.):
   -  für minderjährige unter der elterlichen Sorge oder Obhut der steuerpflichtigen Person oder für volljährige und in der beruflichen Ausbildung stehende Kinder, für deren Unterhalt die steuerpflichtige Person zur Hauptsache aufkommt: Fr. 11 000.–.
 - 3. als AHV-/IV-Rentenabzug: für Steuerpflichtige mit Anspruch auf AHV-/IV-Renten mit einem Reinvermögen von höchstens 250 000 Franken und einem Reineinkommen bis zu
@@ -494,9 +500,9 @@ beschliesst:
   -  Fr. 50 000.–: Fr. 1 500.–
 - 4. als Unterstützungsabzug (Der Abzug kann nicht beansprucht werden für den Eheteil und für Kinder, für die ein Abzug nach Ziff. 1 und 2 oder § 30 Bst. c gewährt wird.):
   -  für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an deren Unterhalt die steuerpflichtige Person mindestens in der Höhe des Abzuges beiträgt: Fr. 3 000.–
-- 5. \* als Mieterabzug für die selbstbewohnte Wohnung der steuerpflichtigen Person an ihrem Wohnsitz im Kanton Zug (Eine Kumulation der Abzüge von Bst. a und b dieser Ziffer ist nicht möglich. Es wird der jeweils höhere Abzug gewährt.):
-  -  20 Prozent der Wohnungsmiete (exkl. Nebenkosten), höchstens jedoch 7’200 Franken im Jahr, bei einem Reineinkommen bis zu 70’000 Franken;
-  -  4’000 Franken für steuerpflichtige Personen, denen ein persönlicher Abzug nach Ziff. 1 Bst. a zusteht, bei einem Reineinkommen bis zu 180’000 Franken; 2’000 Franken für steuerpflichtige Personen, denen ein persönlicher Abzug nach Ziff. 1 Bst. b zusteht, bei einem Reineinkommen bis zu 90’000 Franken.
+- 5. \* als Mieterabzug für die selbstbewohnte Wohnung der steuerpflichtigen Person an ihrem Wohnsitz im Kanton Zug:
+  -  30 Prozent der Wohnungsmiete (exkl. Nebenkosten), höchstens jedoch 10 000 Franken im Jahr.
+  -  …
 
 <sup>2</sup> Für jedes am Ende der Steuerperiode weniger als 15 Jahre alte Kind, für das ein Abzug gemäss Abs. 1 Ziff. 2 geltend gemacht werden kann, können 6’000 Franken für die eigene Betreuung abgezogen werden. \*
 
@@ -570,7 +576,7 @@ beschliesst:
 
 ###### § 37<sup>bis</sup> \* Sonderfälle – Vereinfachtes Abrechnungsverfahren
 
-<sup>1</sup> Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben; Voraussetzung ist, dass die Arbeitgebenden die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005[^4] entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinden abgegolten. Die Finanzdirektion regelt die Verteilung.
+<sup>1</sup> Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben; Voraussetzung ist, dass die Arbeitgebenden die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005[^5] entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinden abgegolten. Die Finanzdirektion regelt die Verteilung.
 
 <sup>2</sup> Die Arbeitgebenden sind verpflichtet, bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer von den Arbeitnehmenden einzufordern; sie liefern die Steuern periodisch der zuständigen AHV-Ausgleichskasse ab. Die Arbeitgebenden haften für die Entrichtung der Steuer.
 
@@ -794,7 +800,7 @@ beschliesst:
 - f) inländische Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslosen-, Krankenversicherungs-, Alters-, Invaliden- und Hinterlassenenversicherungskassen, soweit es sich um obligatorische Versicherungen handelt;
 - g) politische Parteien und juristische Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind. Unternehmerische Zwecke sind grundsätzlich nicht gemeinnützig. Der Erwerb und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und keine geschäftsleitenden Tätigkeiten ausgeübt werden;
 - h) juristische Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind;
-- i) \* die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^5] (GSG) für die Liegenschaften, die Eigentum der institutionellen Begünstigten sind und die von deren Dienststellen benützt werden;
+- i) \* die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^6] (GSG) für die Liegenschaften, die Eigentum der institutionellen Begünstigten sind und die von deren Dienststellen benützt werden;
 - j) \* die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge nach Buchstabe e oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach Buchstabe f sind.
 
 <sup>2</sup> Vorbehalten bleibt die Grundstückgewinnsteuerpflicht der in Abs. 1 Bst. e bis h und j genannten Institutionen. \*
@@ -835,7 +841,7 @@ beschliesst:
 
 <sup>3b</sup> Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals nicht mehr ermässigt besteuert (Boxenaustritt), so kann der in vergangenen Steuerperioden angefallene, noch nicht verrechnete Forschungs- und Entwicklungsaufwand unter Berücksichtigung von § 60a in der Steuerbilanz anteilig steuerneutral aktiviert werden. Die Aktivierung kann nur in der ersten Steuerperiode erfolgen, in welcher der Reingewinn aus Patenten und vergleichbaren Rechten erstmals nicht mehr ermässigt besteuert wird, und ist auf zwei Drittel des Betrags beschränkt, der beim Eintritt nach Abs. 3 im Kanton abgerechnet wurde. Die Auflösung dieser stillen Reserve unterliegt der Entlastungsbegrenzung gemäss § 60b.
 
-<sup>4</sup> Für die Definition der Patente und vergleichbaren Rechte, die Berechnung des ermässigt steuerbaren Reingewinns aus Patenten und vergleichbaren Rechten, die Anwendung auf Produkte mit nur geringen Abweichungen voneinander, die Dokumentationspflichten, den Beginn und das Ende der ermässigten Besteuerung sowie die Behandlung der Verluste aus Patenten und vergleichbaren Rechten gelten Art. 24a Abs. 1 und 2 sowie Art. 24b Abs. 4 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^6] sowie die bundesrätlichen Ausführungsbestimmungen sinngemäss.
+<sup>4</sup> Für die Definition der Patente und vergleichbaren Rechte, die Berechnung des ermässigt steuerbaren Reingewinns aus Patenten und vergleichbaren Rechten, die Anwendung auf Produkte mit nur geringen Abweichungen voneinander, die Dokumentationspflichten, den Beginn und das Ende der ermässigten Besteuerung sowie die Behandlung der Verluste aus Patenten und vergleichbaren Rechten gelten Art. 24a Abs. 1 und 2 sowie Art. 24b Abs. 4 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^7] sowie die bundesrätlichen Ausführungsbestimmungen sinngemäss.
 
 ###### § 59b \* Aufdeckung stiller Reserven bei Beginn der Steuerpflicht
 
@@ -868,7 +874,7 @@ beschliesst:
 
 <sup>1</sup> Forschungs- und Entwicklungsaufwand wird auf Antrag um höchstens 50 Prozent über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand hinaus zum Abzug zugelassen. Vorbehalten bleibt § 60b.
 
-<sup>2</sup> Für die Definition des Forschungs- und Entwicklungsaufwands sowie der zum erhöhten Abzug berechtigenden Aufwendungen gelten Art. 25a Absatz 1–3 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^7] sinngemäss.
+<sup>2</sup> Für die Definition des Forschungs- und Entwicklungsaufwands sowie der zum erhöhten Abzug berechtigenden Aufwendungen gelten Art. 25a Absatz 1–3 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^8] sinngemäss.
 
 <sup>3</sup> Ist die Auftraggeberin oder der Auftraggeber der Forschung und Entwicklung abzugsberechtigt, so steht der Auftragnehmerin oder dem Auftragnehmer dafür kein Abzug zu.
 
@@ -912,7 +918,7 @@ beschliesst:
 
 ###### § 62<sup>bis</sup> \* Abschreibungen
 
-<sup>1</sup> Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, bei vereinfachter Buchführung nach Art. 957 Abs. 2 des Obligationenrechts[^8], in besonderen Abschreibungstabellen ausgewiesen sind. \*
+<sup>1</sup> Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, bei vereinfachter Buchführung nach Art. 957 Abs. 2 des Obligationenrechts[^9], in besonderen Abschreibungstabellen ausgewiesen sind. \*
 
 <sup>2</sup> Abschreibungen werden in der Regel nach dem tatsächlichen Wert des Vermögensteils und nach der voraussichtlichen Gebrauchsdauer festgelegt.
 
@@ -983,6 +989,11 @@ beschliesst:
 - b) \* wenn die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf mindestens 10 Prozent des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz der veräussernden Kapitalgesellschaft oder Genossenschaft war; fällt die Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, so kann die Ermässigung für jeden folgenden Teilveräusserungsgewinn nur beansprucht werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem Verkauf einen Verkehrswert von mindestens 1 Million Franken hatten.
 
 Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten.
+
+<sup>5</sup> Bei Konzernobergesellschaften von systemrelevanten Banken nach Art. 7 Abs. 1 des Bundesgesetzes über die Banken und Sparkassen vom 8. November 1934 (BankG)[^10] werden für die Berechnung des Nettoertrags nach Abs. 2 die Finanzierungskosten und die Forderung in der Bilanz aus konzernintern weitergegebenen Mitteln folgender Anleihen nicht berücksichtigt: \*
+
+- a) Pflichtwandelanleihen und Anleihen mit Forderungsverzicht nach Art. 11 Abs. 4 BankG; und
+- b) Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen im Sinne der Art. 28–32 BankG.
 
 ###### § 68 \* …
 
@@ -1061,9 +1072,9 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 
 ###### § 79 Geltungsbereich
 
-<sup>1</sup> Ausländische Arbeitnehmende, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihr Einkommen aus unselbstständiger Erwerbstätigkeit einem Steuerabzug an der Quelle. Dieser tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern. Davon ausgenommen sind Einkünfte, die der Besteuerung nach § 37<sup>bis</sup> unterstehen. Vorbehalten bleibt die ordentliche Veranlagung nach §§ 86 f. \*
+<sup>1</sup> Arbeitnehmende ohne Niederlassungsbewilligung, die im Kanton steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihr Einkommen aus unselbstständiger Erwerbstätigkeit der Quellensteuer. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 37<sup>bis</sup> unterstehen. \*
 
-<sup>2</sup> Eheleute, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt, wenn ein Eheteil das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
+<sup>2</sup> Eheleute, die in rechtlich und tatsächlich ungetrennter Ehe leben, unterliegen nicht der Quellensteuer, wenn ein Eheteil das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt. \*
 
 ###### § 80 Steuerbare Leistungen
 
@@ -1071,28 +1082,31 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 
 <sup>2</sup> Steuerbar sind
 
-- a) \* alle Einkünfte aus Arbeitsverhältnis, mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile;
-- b) die Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Haftpflicht-, Invaliden- und Arbeitslosenversicherung. Hierzu gehören insbesondere Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen.
+- a) \* die Einkommen aus unselbstständiger Erwerbstätigkeit nach § 79 Abs. 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die von den Arbeitgebenden getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach § 16 Abs. 1a;
+- b) \* die Ersatzeinkünfte; und
+- c) \* die Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)[^11].
 
 <sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
-###### § 81 Steuerberechnung – Grundlage
+###### § 81 Quellensteuerabzug – Grundlage \*
 
-<sup>1</sup> Die kantonale Steuerverwaltung berechnet die Steuerbelastung entsprechend den für die Einkommenssteuer geltenden Steuersätzen und Steuerfüssen.
+<sup>1</sup> Die kantonale Steuerverwaltung berechnet den Quellensteuerabzug entsprechend den für die Einkommenssteuer geltenden Steuersätzen und Steuerfüssen. Er erhöht sich um die entsprechenden Ansätze für die direkte Bundessteuer. \*
 
 <sup>2</sup> Der Anteil für die Gemeindesteuern berechnet sich nach dem gewogenen Mittel der Gemeindesteuern im Kanton.
 
-<sup>3</sup> Für Einkommen aus Nebenerwerb beträgt der Steuersatz 9 %. \*
+<sup>3</sup> … \*
 
-###### § 82 Steuerberechnung – Ausgestaltung
+###### § 82 Quellensteuerabzug – Ausgestaltung \*
 
-<sup>1</sup> Bei der Berechnung der Steuerbelastung werden Pauschalen für Berufskosten (§ 25) und Versicherungsprämien (§ 30 Abs. 1 Bst. d, f und g) sowie Abzüge für Familienlasten (§ 33) berücksichtigt.
+<sup>1</sup> Bei der Berechnung des Quellensteuerabzugs werden Pauschalen für Berufskosten (§ 25) und Versicherungsprämien (§ 30 Abs. 1 Bst. d, f und g) sowie Abzüge für Familienlasten (§ 33) berücksichtigt. \*
 
-<sup>2</sup> Bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, die beide erwerbstätig sind, ist für die Berechnung der Steuerbelastung dem Gesamteinkommen Rechnung zu tragen und sind die Pauschalen und Abzüge nach Abs. 1 sowie der Abzug bei Erwerbstätigkeit beider Eheteile (§ 30 Bst. h) zu berücksichtigen.
+<sup>2</sup> Bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, die beide erwerbstätig sind, ist für die Berechnung des Quellensteuerabzugs dem Gesamteinkommen Rechnung zu tragen und sind die Pauschalen und Abzüge nach Abs. 1 sowie der Abzug bei Erwerbstätigkeit beider Eheteile (§ 30 Abs. 1 Bst. h) zu berücksichtigen. \*
 
-###### § 83 Abgegoltene Steuer
+<sup>2a</sup> Die Pauschalen nach Abs. 1 und Abs. 2 werden veröffentlicht. \*
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren vom Erwerbseinkommen zu veranlagenden Kantons- und Gemeindesteuern; er erhöht sich um die entsprechenden Ansätze für die direkte Bundessteuer. Vorbehalten bleiben die § 86 und § 87.
+<sup>3</sup> Die Berücksichtigung des 13. Monatslohns, von Gratifikationen, unregelmässiger Beschäftigung, Beschäftigung im Stundenlohn, Teilzeit- oder Nebenerwerb, Leistungen nach Art. 18 Abs. 3 AHVG[^12] und satzbestimmenden Elementen erfolgt nach den Vorgaben der Eidgenössischen Steuerverwaltung (ESTV). Dies gilt ebenfalls für das Verfahren bei Tarifwechseln, rückwirkenden Gehaltsanpassungen und -korrekturen sowie bei Leistungen vor Beginn und nach Beendigung der Anstellung. \*
+
+###### § 83 \* …
 
 ###### § 84 Pflichten der Schuldnerin oder des Schuldners der steuerbaren Leistung
 
@@ -1102,33 +1116,52 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 - b) der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung über den Steuerabzug auszustellen;
 - c) die Steuern periodisch der kantonalen Steuerverwaltung abzuliefern, mit ihr hierüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren.
 
-<sup>2</sup> Der Steuerabzug ist auch dann vorzunehmen, wenn die oder der Arbeitnehmende in einem andern Kanton steuerpflichtig ist.
+<sup>2</sup> Der Quellensteuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem anderen Kanton steuerpflichtig ist. \*
 
-<sup>3</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision, deren Ansatz von der kantonalen Steuerverwaltung festgelegt wird. Die Bezugsprovision entfällt, wenn der Quellensteuerbetrag nicht innert 30 Tagen nach Vornahme der Abrechnung an die kantonale Steuerverwaltung überwiesen wird oder wenn die Abrechnung ein zweites Mal gemahnt werden muss. \*
+<sup>3</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von 1 bis 2 Prozent des gesamten Quellensteuerbetrags, deren Ansatz von der kantonalen Steuerverwaltung festgelegt wird. Für Kapitalleistungen beträgt die Bezugsprovision 1 Prozent des gesamten Quellensteuerbetrags, jedoch höchstens 50 Franken pro Kapitalleistung für die Quellensteuer von Bund, Kanton und Gemeinde. Die Bezugsprovision entfällt, wenn die Abrechnung ein zweites Mal gemahnt werden muss. \*
 
 ###### § 85 Haftung
 
 <sup>1</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer.
 
-###### § 86 Vorbehalt der ordentlichen Veranlagung – ergänzende ordentliche Veranlagung
+###### § 86 Nachträgliche ordentliche Veranlagung – obligatorisch \*
 
-<sup>1</sup> Die der Quellensteuer unterliegenden Personen werden für ihr Einkommen, das dem Steuerabzug an der Quelle nicht unterworfen ist, sowie für ihr Vermögen im ordentlichen Verfahren veranlagt. Für den Steuersatz gilt § 6 sinngemäss.
+<sup>1</sup> Personen, die nach § 79 Abs. 1 der Quellensteuer unterliegen, werden nachträglich im ordentlichen Verfahren veranlagt, wenn \*
 
-###### § 87 Vorbehalt der ordentlichen Veranlagung – nachträgliche ordentliche Veranlagung
+- a) \* ihr Bruttoeinkommen in einem Steuerjahr den vom Eidgenössischen Finanzdepartement festgelegten Betrag erreicht oder übersteigt; oder
+- b) \* sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer unterliegen.
 
-<sup>1</sup> Betragen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte der steuerpflichtigen Person oder des andern Eheteils, der in rechtlich und tatsächlich ungetrennter Ehe lebt, in einem Kalenderjahr mehr als den gemäss entsprechender Bundesgesetzgebung festgelegten Betrag, so wird eine nachträgliche Veranlagung durchgeführt. Die an der Quelle abgezogene Steuer wird dabei angerechnet.
+<sup>2</sup> Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer Person nach Abs. 1 in rechtlich und tatsächlich ungetrennter Ehe lebt. \*
 
-<sup>2</sup> In den Folgejahren erfolgt bis zum Ende der Quellensteuerpflicht eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen, auch wenn die Limite gemäss Abs. 1 vorübergehend oder dauernd wieder unterschritten wird.
+<sup>3</sup> Personen mit Vermögen und Einkünften nach Abs. 1 Bst. b müssen das Formular für die Steuererklärung bis am 31. März des auf das Steuerjahr folgenden Jahres bei der kantonalen Steuerverwaltung verlangen. \*
 
-<sup>3</sup> Auf die Erhebung der Quellensteuer kann verzichtet werden, wenn ohnehin eine nachträgliche Veranlagung durchzuführen ist und die oder der Arbeitgebende hinreichende Sicherheit leistet.
+<sup>4</sup> Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht. \*
 
-### 1.3.2. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+<sup>5</sup> Die an der Quelle erhobene Steuer wird zinslos angerechnet. \*
+
+###### § 87 Nachträgliche ordentliche Veranlagung – auf Antrag \*
+
+<sup>1</sup> Personen, die nach § 79 Abs. 1 der Quellensteuer unterliegen und keine der Voraussetzungen nach § 86 Abs. 1 erfüllen, werden auf Antrag hin nachträglich im ordentlichen Verfahren veranlagt. \*
+
+<sup>2</sup> Der Antrag erstreckt sich auch auf den Eheteil, der mit der Antragstellerin oder dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt. \*
+
+<sup>3</sup> Der Antrag muss bis am 31. März des auf das Steuerjahr folgenden Jahres eingereicht werden. Für Personen, die die Schweiz verlassen, endet die Frist für die Einreichung des Antrags im Zeitpunkt der Abmeldung. \*
+
+<sup>4</sup> Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des Bundes, des Kantons und der Gemeinde auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt. \*
+
+<sup>5</sup> § 86 Abs. 4 und 5 ist anwendbar. \*
+
+### 1.3.2. Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sowie juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz \*
 
 ###### § 88 Arbeitnehmende
 
-<sup>1</sup> Wer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz für kurze Dauer bzw. als Wochenaufenthalterin oder als Wochenaufenthalter unselbständiger Stellung im Kanton erwerbstätig ist, entrichtet für sein Erwerbseinkommen die Quellensteuer nach den §§ 79 – 82. \*
+<sup>1</sup> Im Ausland wohnhafte Grenzgängerinnen und Grenzgänger, Wochenaufenthalterinnen und Wochenaufenthalter sowie Kurzaufenthalterinnen und Kurzaufenthalter unterliegen für ihr im Kanton erzieltes Einkommen aus unselbstständiger Erwerbstätigkeit der Quellensteuer nach den §§ 79–82. \*
 
-<sup>2</sup> Der gleichen Quellenbesteuerung unterliegen im Ausland wohnhafte Arbeitnehmende, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einer oder einem Arbeitgebenden mit Sitz oder Betriebsstätte im Kanton erhalten.
+<sup>2</sup> Der gleichen Quellenbesteuerung unterliegen im Ausland wohnhafte Arbeitnehmende, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeugs oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einer oder einem Arbeitgebenden mit Sitz oder Betriebsstätte im Kanton erhalten; davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffs. \*
+
+<sup>3</sup> Steuerbar sind auch Leistungen nach Art. 18 Abs. 3 AHVG[^13]. \*
+
+<sup>4</sup> Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 37<sup>bis</sup> unterstehen. \*
 
 ###### § 89 Kunstschaffende, Sportlerinnen und Sportler, Referentinnen und Referenten
 
@@ -1141,9 +1174,12 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 - c) von Fr. 1 001.– bis Fr. 3 000.–
 - d) über Fr. 3 000.–
 
-<sup>3</sup> Als steuerbare Leistungen gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten.
+<sup>3</sup> Als steuerbare Leistungen gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten. Letztere betragen \*
 
-<sup>4</sup> Die kantonale Steuerverwaltung kann für die abzugsfähigen Gewinnungskosten einen Pauschalabzug festlegen. Der Nachweis höherer Kosten bleibt vorbehalten.
+- a) \* 50 Prozent der Bruttoeinkünfte bei Kunstschaffenden;
+- b) \* 20 Prozent der Bruttoeinkünfte bei Sportlerinnen und Sportlern sowie bei Referentinnen und Referenten.
+
+<sup>4</sup> … \*
 
 ###### § 90 Organe juristischer Personen
 
@@ -1183,9 +1219,31 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 
 <sup>2</sup> Die Steuer beträgt 20 Prozent des geldwerten Vorteils. \*
 
+###### § 93b \* Nachträgliche ordentliche Veranlagung auf Antrag
+
+<sup>1</sup> Personen, die nach § 88 Abs. 1 oder 2 der Quellensteuer unterliegen, können für jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nachträgliche ordentliche Veranlagung beantragen, wenn
+
+- a) der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der Einkünfte des anderen Eheteils, in der Schweiz steuerbar ist;
+- b) ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist; oder
+- c) eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in einem Doppelbesteuerungsabkommen vorgesehen sind.
+
+<sup>2</sup> Die an der Quelle erhobene Steuer wird zinslos angerechnet.
+
+<sup>3</sup> Die Voraussetzungen nach Abs. 1 und das Verfahren richten sich nach den Vorgaben des Eidgenössischen Finanzdepartements.
+
+<sup>4</sup> Personen, die nach Abs.1 eine nachträgliche ordentliche Veranlagung beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse bezeichnet oder verliert die Zustelladresse während des Veranlagungsverfahrens ihre Gültigkeit, gewährt die kantonale Steuerverwaltung der steuerpflichtigen Person eine angemessene Frist für die Bezeichnung einer gültigen Zustelladresse. Läuft diese Frist unbenutzt ab, tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden direkten Bundessteuer sowie der Kantons- und Gemeindesteuern auf dem Erwerbseinkommen. § 118 Abs. 2 gilt sinngemäss.
+
+###### § 93c \* Nachträgliche ordentliche Veranlagung von Amtes wegen
+
+<sup>1</sup> Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, kann die kantonale Steuerverwaltung von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder zuungunsten der steuerpflichtigen Person verlangen.
+
+<sup>2</sup> Die Voraussetzungen nach Abs. 1 richten sich nach den Vorgaben des Eidgenössischen Finanzdepartements.
+
 ###### § 94 Abgegoltene Steuer
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Kantons- und Gemeindesteuern; er erhöht sich um die entsprechenden Ansätze für die direkte Bundessteuer.
+<sup>1</sup> Die Quellensteuer tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des Bundes, des Kantons und der Gemeinde auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt. \*
+
+<sup>2</sup> Bei Zweiverdienerehepaaren kann eine Korrektur des steuersatzbestimmenden Erwerbseinkommens für den Eheteil vorgesehen werden. \*
 
 ###### § 95 Pflichten der Schuldnerin oder des Schuldners der steuerbaren Leistung
 
@@ -1196,9 +1254,9 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 - c) \* die Steuern periodisch der kantonalen Steuerverwaltung abzuliefern, mit ihr hierüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren;
 - d) \* die anteilmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; die Arbeitgeberin schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
 
-<sup>2</sup> Der Steuerabzug ist auch dann vorzunehmen, wenn die oder der Arbeitnehmende in einem andern Kanton steuerpflichtig ist.
+<sup>2</sup> Der Quellensteuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem anderen Kanton steuerpflichtig ist. \*
 
-<sup>3</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision, deren Ansatz von der kantonalen Steuerverwaltung festgelegt wird. Die Bezugsprovision entfällt, wenn der Quellensteuerbetrag nicht innert 30 Tagen nach Vornahme der Abrechnung an die kantonale Steuerverwaltung überwiesen wird oder wenn die Abrechnung ein zweites Mal gemahnt werden muss. \*
+<sup>3</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von 1 bis 2 Prozent des gesamten Quellensteuerbetrags, deren Ansatz von der kantonalen Steuerverwaltung festgelegt wird. Für Kapitalleistungen beträgt die Bezugsprovision 1 Prozent des gesamten Quellensteuerbetrags, jedoch höchstens 50 Franken pro Kapitalleistung für die Quellensteuer von Bund, Kanton und Gemeinde. Die Bezugsprovision entfällt, wenn die Abrechnung ein zweites Mal gemahnt werden muss. \*
 
 ###### § 96 Haftung
 
@@ -1208,21 +1266,37 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 
 ###### § 97 Verteilung der Steuer
 
-<sup>1</sup> Der Steuerbetrag wird nach Abzug der Bundessteuer zwischen dem Kanton sowie der betreffenden Einwohner- und Kirchgemeinde im Verhältnis des kantonalen und der mittleren gemeindlichen Steuerfüsse zum Gesamtsteuerfuss aufgeteilt.
+<sup>1</sup> Der Steuerbetrag wird nach Abzug der direkten Bundessteuer zwischen dem Kanton sowie der betreffenden Einwohner- und Kirchgemeinde im Verhältnis des kantonalen und der mittleren gemeindlichen Steuerfüsse zum Gesamtsteuerfuss aufgeteilt. \*
 
-###### § 98 Ausserkantonale steuerpflichtige Personen
+### 1.3.2.A. Örtliche Zuständigkeit und interkantonales Verhältnis \*
 
-<sup>1</sup> Bei quellensteuerpflichtigen Personen mit Wohnsitz oder Aufenthalt in einem andern Kanton überweist die kantonale Steuerverwaltung die eingegangenen Steuerbeträge an die Steuerbehörde des Wohnsitz- oder Aufenthaltskantons.
+###### § 98 Örtliche Zuständigkeit \*
 
-###### § 99 Ausserkantonale Schuldnerinnen und Schuldner
+<sup>1</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung berechnet und erhebt die Quellensteuer wie folgt: \*
 
-<sup>1</sup> Quellensteuerpflichtige Personen mit ausserkantonalen Schuldnerinnen und Schuldnern unterliegen der Quellensteuer nach diesem Gesetz.
+- a) \* für Arbeitnehmende nach § 79: nach dem Recht jenes Kantons, in dem die oder der Arbeitnehmende bei Fälligkeit der steuerbaren Leistung steuerrechtlichen Wohnsitz oder Aufenthalt hat;
+- b) \* für Personen nach § 88 sowie §§ 90–93a: nach dem Recht jenes Kantons, in dem die Schuldnerin oder der Schuldner der steuerbaren Leistung bei Fälligkeit der steuerbaren Leistung steuerrechtlichen Wohnsitz oder Aufenthalt oder Sitz oder die Verwaltung hat; wird die steuerbare Leistung von einer Betriebstätte in einem anderen Kanton oder von der Betriebstätte eines Unternehmens ohne Sitz oder tatsächliche Verwaltung in der Schweiz ausgerichtet, so richten sich die Berechnung und die Erhebung der Quellensteuer nach dem Recht des Kantons, in dem die Betriebstätte liegt;
+- c) \* für Personen nach § 89: nach dem Recht jenes Kantons, in dem die Person ihre Tätigkeit ausübt.
 
-<sup>2</sup> Die von ausserkantonalen Schuldnerinnen und Schuldnern nach dem Recht eines andern Kantons abgezogene und überwiesene Quellensteuer wird an die nach diesem Gesetz geschuldete Steuer angerechnet.
+<sup>2</sup> Ist die oder der Arbeitnehmende nach § 88 Wochenaufenthalterin oder Wochenaufenthalter, gilt Abs. 1 Bst. a sinngemäss. \*
 
-<sup>3</sup> Die kantonale Steuerverwaltung erstattet der steuerpflichtigen Person zuviel geforderte Steuern zinslos zurück; zuwenig bezogene Steuern werden von dieser zinslos nachgefordert.
+<sup>3</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung überweist die Quellensteuer an den nach Abs. 1 zuständigen Kanton. \*
 
-<sup>4</sup> Vorbehalten bleiben Gegenrechtsvereinbarungen mit andern Kantonen und Vereinbarungen mit ausserkantonalen Arbeitgebenden.
+<sup>4</sup> Für die nachträgliche ordentliche Veranlagung ist zuständig: \*
+
+- a) für Arbeitnehmende nach Abs. 1 Bst. a: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht steuerrechtlichen Wohnsitz oder Aufenthalt hatte;
+- b) für Personen nach Abs. 1 Bst. b: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht erwerbstätig war;
+- c) für Arbeitnehmende nach Abs. 2: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht Wochenaufenthalt hatte.
+
+###### § 99 Interkantonales Verhältnis \*
+
+<sup>1</sup> Der nach § 98 Abs. 4 zuständige Kanton hat Anspruch auf allfällige im Kalenderjahr an andere Kantone überwiesene Quellensteuerbeträge. Zu viel bezogene Steuern werden der oder dem Arbeitnehmenden zinslos zurückerstattet, zu wenig bezogene Steuern zinslos nachgefordert. \*
+
+<sup>2</sup> Die Kantone leisten einander bei der Erhebung der Quellensteuer unentgeltliche Amts- und Rechtshilfe. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
 
 ### 1.3.3. Verfahrensrecht
 
@@ -1232,17 +1306,26 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 
 <sup>2</sup> Arbeitgebende haben die Beschäftigung von Personen, die nach § 79 und § 88 quellensteuerpflichtig sind, der Steuerverwaltung innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden. Bei elektronischer Übermittlung der Quellensteuerabrechung kann der Arbeitgebende diese Meldung mittels monatlicher Abrechnung vornehmen. \*
 
-###### § 101 Entscheid
+<sup>3</sup> Von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland kann verlangt werden, dass sie eine Vertretung in der Schweiz bezeichnet. \*
 
-<sup>1</sup> Ist die steuerpflichtige Person oder die Schuldnerin oder der Schuldner der steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, können sie bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres von der kantonalen Steuerverwaltung einen Entscheid über Bestand und Umfang der Steuerpflicht verlangen.
+###### § 101 Verfügung \*
 
-<sup>2</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
+<sup>1</sup> Die steuerpflichtige Person kann von der kantonalen Steuerverwaltung bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahrs eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen, wenn sie \*
+
+- a) \* mit dem Quellensteuerabzug gemäss Bescheinigung nach § 84 oder 95 nicht einverstanden ist; oder
+- b) \* die Bescheinigung nach § 84 oder 95 von der Arbeitgeberin oder vom Arbeitgeber nicht erhalten hat.
+
+<sup>2</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung kann von der kantonalen Steuerverwaltung bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahrs eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen. \*
+
+<sup>3</sup> Die Schuldnerin oder der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer zu erheben. \*
 
 ###### § 102 Nachforderung und Rückerstattung
 
 <sup>1</sup> Hat die Schuldnerin oder der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, verpflichtet sie oder ihn die kantonale Steuerverwaltung zur Nachzahlung. Der Rückgriff der Schuldnerin oder des Schuldners der steuerbaren Leistung auf die steuerpflichtige Person bleibt vorbehalten.
 
 <sup>2</sup> Hat die Schuldnerin oder der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, muss sie oder er der steuerpflichtigen Person die Differenz zurückzahlen.
+
+<sup>3</sup> Die steuerpflichtige Person kann von der kantonalen Steuerverwaltung zur Nachzahlung der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn die ausbezahlte steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt wurde und ein Nachbezug bei der Schuldnerin oder beim Schuldner der steuerbaren Leistung nicht möglich ist. \*
 
 ###### § 103 Rechtsmittel
 
@@ -1313,7 +1396,7 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 
 <sup>5</sup> Die Auskunftserteilung in den Fällen von Abs. 4 Bst. e und f kann auch in elektronischer Form erfolgen.
 
-<sup>6</sup> Bei Abs. 2 bis 5 kommt § 5 des Datenschutzgesetzes[^9] nicht zur Anwendung.
+<sup>6</sup> Bei Abs. 2 bis 5 kommt § 5 des Datenschutzgesetzes[^14] nicht zur Anwendung.
 
 ###### § 109 Amtspflichten – Amtshilfe unter Steuerbehörden
 
@@ -1338,7 +1421,7 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 - c) Rechtsgeschäfte;
 - d) Leistungen des Gemeinwesens.
 
-<sup>4</sup> Im Übrigen sind, soweit dieses Gesetz keine abweichenden Vorschriften enthält, die Bestimmungen des kantonalen Datenschutzgesetzes[^10] anwendbar.
+<sup>4</sup> Im Übrigen sind, soweit dieses Gesetz keine abweichenden Vorschriften enthält, die Bestimmungen des kantonalen Datenschutzgesetzes[^15] anwendbar.
 
 ###### § 111 Verfahrensrechtliche Stellung der Eheleute
 
@@ -1481,7 +1564,7 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 - d) Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden;
 - e) Bescheinigungen über geleistete Beiträge an Einrichtungen der beruflichen Vorsorge und an die ihr gleichgestellten anderen Vorsorgeformen, sofern diese nicht mit dem Lohnausweis bescheinigt sind.
 
-<sup>2</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen (Bilanzen inkl. gesetzlich vorgeschriebenem Anhang, Erfolgsrechnungen) der Steuerperiode oder, bei vereinfachter Buchführung nach Art. 957 Abs. 2 des Obligationenrechts[^11], Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und Privateinlagen der Steuerperiode beilegen. \*
+<sup>2</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen (Bilanzen inkl. gesetzlich vorgeschriebenem Anhang, Erfolgsrechnungen) der Steuerperiode oder, bei vereinfachter Buchführung nach Art. 957 Abs. 2 des Obligationenrechts[^16], Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und Privateinlagen der Steuerperiode beilegen. \*
 
 ###### § 127 Pflichten der steuerpflichtigen Person – Weitere Mitwirkungspflichten
 
@@ -1489,7 +1572,7 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 
 <sup>2</sup> Sie muss auf Verlangen der Veranlagungsbehörde insbesondere mündlich oder schriftlich Auskunft erteilen und Geschäftsbücher, Belege und weitere Bescheinigungen sowie Urkunden über den Geschäftsverkehr vorlegen.
 
-<sup>3</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet sich nach dem Obligationenrecht[^12] (Art. 957, 957a, 958 und 958a bis 958f OR). \*
+<sup>3</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet sich nach dem Obligationenrecht[^17] (Art. 957, 957a, 958 und 958a bis 958f OR). \*
 
 ###### § 128 Bescheinigungspflicht Dritter
 
@@ -1516,7 +1599,7 @@ Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaf
 - b) die Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmenden oder Begünstigten erbrachten Leistungen;
 - c) die einfachen Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhabenden von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft;
 - d) \* die kollektiven Kapitalanlagen mit direktem Grundbesitz über die Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgebend sind;
-- e) \* die Arbeitgebenden, die ihren Arbeitnehmenden Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben; die vom Bundesrat gestützt auf Art. 129 Abs. 1 lit. d des Bundesgesetzes über die direkte Bundessteuer[^13] erlassenen Bestimmungen gelten sinngemäss.
+- e) \* die Arbeitgebenden, die ihren Arbeitnehmenden Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben; die vom Bundesrat gestützt auf Art. 129 Abs. 1 lit. d des Bundesgesetzes über die direkte Bundessteuer[^18] erlassenen Bestimmungen gelten sinngemäss.
 
 #### 1.4.3.2. Veranlagung
 
@@ -1818,7 +1901,7 @@ Vorbehalten bleiben Steuersicherungsmassnahmen.
 
 <sup>4</sup> Mit dem Rekurs können die unrichtige oder ungenügende Feststellung des Sachverhalts und Rechtsverletzungen gerügt werden. Der Rekurs hat keine aufschiebende Wirkung.
 
-<sup>5</sup> Gegen Entscheide des Verwaltungsgerichts können die steuerpflichtigen Personen, die kantonale Steuerverwaltung sowie die Eidgenössische Steuerverwaltung nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005 [^14] Beschwerde in öffentlich-rechtlichen Angelegenheiten beim Bundesgericht erheben. \*
+<sup>5</sup> Gegen Entscheide des Verwaltungsgerichts können die steuerpflichtigen Personen, die kantonale Steuerverwaltung sowie die Eidgenössische Steuerverwaltung nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005 [^19] Beschwerde in öffentlich-rechtlichen Angelegenheiten beim Bundesgericht erheben. \*
 
 ### 1.5.3. Steuersicherung
 
@@ -2119,7 +2202,7 @@ Vorbehalten bleiben Steuersicherungsmassnahmen.
 - h) Kosten für die Ausarbeitung von Verträgen wie insbesondere Vorverträge, Hauptverträge, Stockwerkeigentümerreglemente, Begründungsakte für Stockwerkeigentum;
 - i) Früher bereits von der Grundstückgewinnsteuer gemäss § 191 Abs. 2 erfasste Gewinne;
 - k) \* Die gemäss bundesgerichtlicher Rechtsprechung vom Liegenschaftenkanton im interkantonalen Verhältnis zu übernehmenden Aufwendungen, soweit sich deren Anrechnung nicht schon aufgrund der vorstehenden Vorschriften ergibt;
-- l) \* Die Mehrwertabgabe gemäss §§ 52a ff. des Planungs- und Baugesetzes[^15].
+- l) \* Die Mehrwertabgabe gemäss §§ 52a ff. des Planungs- und Baugesetzes[^20].
 
 <sup>2</sup> Nicht anrechenbar sind:
 
@@ -2429,7 +2512,7 @@ Vorbehalten bleiben Steuersicherungsmassnahmen.
 
 <sup>1</sup> Die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches sind anwendbar, soweit das Steuergesetz nichts anderes vorschreibt.
 
-<sup>2</sup> Das Verfahren richtet sich nach der eidgenössischen Strafprozessordnung[^16]. \*
+<sup>2</sup> Das Verfahren richtet sich nach der eidgenössischen Strafprozessordnung[^21]. \*
 
 <sup>3</sup> Letztinstanzliche kantonale Urteile unterliegen der Beschwerde in Strafsachen an das Bundesgericht. \*
 
@@ -2538,7 +2621,7 @@ Vorbehalten bleiben Steuersicherungsmassnahmen.
 
 ###### § 243<sup>quinquies</sup> \* Besteuerung nach dem Aufwand
 
-<sup>1</sup> Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom 25. Juni 2015 nach dem Aufwand besteuert werden, gilt während der gleichen Dauer wie gemäss Art. 205d des Bundesgesetzes über die direkte Bundessteuer [^17] weiterhin § 14 des bisherigen Rechts.
+<sup>1</sup> Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom 25. Juni 2015 nach dem Aufwand besteuert werden, gilt während der gleichen Dauer wie gemäss Art. 205d des Bundesgesetzes über die direkte Bundessteuer [^22] weiterhin § 14 des bisherigen Rechts.
 
 ###### § 243<sup>sexies</sup> \*
 
@@ -2548,9 +2631,9 @@ Vorbehalten bleiben Steuersicherungsmassnahmen.
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind die damit im Widerspruch stehenden Gesetze und Bestimmungen aufgehoben, insbesondere:
 
-- 1. Gesetz über die Kantons- und Gemeindesteuern vom 7. Dezember 1946, mit Ausnahme von § 120 Abs. 3;[^18]
-- 2. Gesetz über die Grundstückgewinnsteuer vom 2. November 1990;[^19]
-- 3. Gesetz betreffend Steuerberechtigung der Kirchgemeinden des Kantons Zug vom 12. November 1908.[^20]
+- 1. Gesetz über die Kantons- und Gemeindesteuern vom 7. Dezember 1946, mit Ausnahme von § 120 Abs. 3;[^23]
+- 2. Gesetz über die Grundstückgewinnsteuer vom 2. November 1990;[^24]
+- 3. Gesetz betreffend Steuerberechtigung der Kirchgemeinden des Kantons Zug vom 12. November 1908.[^25]
 
 ###### § 245 Inkrafttreten
 
@@ -2816,6 +2899,94 @@ GS 26, 755
 | 27.06.2019 | 01.01.2020 | § 240 | aufgehoben | GS 2019/052 |
 | 27.06.2019 | 01.01.2020 | § 240a | eingefügt | GS 2019/052 |
 | 27.06.2019 | 01.01.2020 | § 243<sup>sexies</sup> | eingefügt | GS 2019/052 |
+| 02.07.2020 | 01.01.2021 | § 4 Abs. 2, g) | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 11 Abs. 3 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 22 Abs. 1, e) | aufgehoben | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 23 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 23 Abs. 1, m) | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 23 Abs. 1, m<sup>bis</sup>) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 23 Abs. 1, m<sup>ter</sup>) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 23 Abs. 1, m<sup>quater</sup>) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 23 Abs. 1, n) | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 23 Abs. 1, o) | aufgehoben | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 30 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 30 Abs. 1, m) | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 67 Abs. 5 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 79 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 79 Abs. 2 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 80 Abs. 2, a) | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 80 Abs. 2, b) | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 80 Abs. 2, c) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 81 | Titel geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 81 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 81 Abs. 3 | aufgehoben | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 82 | Titel geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 82 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 82 Abs. 2 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 82 Abs. 2a | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 82 Abs. 3 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 83 | aufgehoben | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 84 Abs. 2 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 84 Abs. 3 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 86 | Titel geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 86 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 86 Abs. 1, a) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 86 Abs. 1, b) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 86 Abs. 2 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 86 Abs. 3 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 86 Abs. 4 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 86 Abs. 5 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 87 | Titel geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 87 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 87 Abs. 2 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 87 Abs. 3 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 87 Abs. 4 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 87 Abs. 5 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | Titel 1.3.2. | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 88 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 88 Abs. 2 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 88 Abs. 3 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 88 Abs. 4 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 89 Abs. 3 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 89 Abs. 3, a) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 89 Abs. 3, b) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 89 Abs. 4 | aufgehoben | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 93b | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 93c | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 94 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 94 Abs. 2 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 95 Abs. 2 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 95 Abs. 3 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 97 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | Titel 1.3.2.A. | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 98 | Titel geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 98 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 98 Abs. 1, a) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 98 Abs. 1, b) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 98 Abs. 1, c) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 98 Abs. 2 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 98 Abs. 3 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 98 Abs. 4 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 99 | Titel geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 99 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 99 Abs. 2 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 99 Abs. 3 | aufgehoben | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 99 Abs. 4 | aufgehoben | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 100 Abs. 3 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 101 | Titel geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 101 Abs. 1 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 101 Abs. 1, a) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 101 Abs. 1, b) | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 101 Abs. 2 | geändert | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 101 Abs. 3 | eingefügt | GS 2020/060 |
+| 02.07.2020 | 01.01.2021 | § 102 Abs. 3 | eingefügt | GS 2020/060 |
+| 27.08.2020 | 01.01.2021 | § 2 Abs. 2a | eingefügt | GS 2021/015 |
+| 27.08.2020 | 01.01.2021 | § 33 Abs. 1, 1., a) | geändert | GS 2021/015 |
+| 27.08.2020 | 01.01.2021 | § 33 Abs. 1, 1., b) | geändert | GS 2021/015 |
+| 27.08.2020 | 01.01.2021 | § 33 Abs. 1, 1a. | eingefügt | GS 2021/015 |
+| 27.08.2020 | 01.01.2021 | § 33 Abs. 1, 5. | geändert | GS 2021/015 |
+| 27.08.2020 | 01.01.2021 | § 33 Abs. 1, 5., a) | geändert | GS 2021/015 |
+| 27.08.2020 | 01.01.2021 | § 33 Abs. 1, 5., b) | aufgehoben | GS 2021/015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2824,18 +2995,21 @@ GS 26, 755
 | Erlass | 25.05.2000 | 01.01.2001 | Erstfassung | GS 26, 755 |
 | Ingress | 30.10.2014 | 01.01.2016 | geändert | GS 2015/046 |
 | Ingress | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
+| § 2 Abs. 2a | 27.08.2020 | 01.01.2021 | eingefügt | GS 2021/015 |
 | § 2 Abs. 3 | 31.08.2006 | 01.01.2007 | aufgehoben | GS 28, 819 |
 | § 2<sup>bis</sup> | 29.03.2007 | 01.01.2007 | eingefügt | GS 29, 203 |
 | § 4 Abs. 1, b) | 27.06.2019 | 01.01.2020 | geändert | GS 2019/052 |
 | § 4 Abs. 1, c) | 27.06.2019 | 01.01.2020 | eingefügt | GS 2019/052 |
 | § 4 Abs. 2, b) | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
 | § 4 Abs. 2, d) | 27.06.2019 | 01.01.2020 | geändert | GS 2019/052 |
+| § 4 Abs. 2, g) | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 5 Abs. 3 | 30.03.2006 | 01.01.2007 | geändert | GS 28, 859 |
 | § 5 Abs. 4 | 30.03.2006 | 01.01.2007 | geändert | GS 28, 859 |
 | § 5 Abs. 5 | 30.03.2006 | 01.01.2007 | eingefügt | GS 28, 859 |
 | § 8 Abs. 3 | 30.03.2006 | 01.01.2007 | geändert | GS 28, 859 |
 | § 10<sup>bis</sup> | 29.05.2008 | 01.01.2009 | eingefügt | GS 29, 989 |
 | § 11 | 30.03.2006 | 01.01.2007 | totalrevidiert | GS 28, 859 |
+| § 11 Abs. 3 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 12 Abs. 3 | 29.03.2007 | 01.01.2007 | eingefügt | GS 29, 203 |
 | § 14 Abs. 1 | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
 | § 14 Abs. 1, a) | 25.06.2015 | 01.01.2016 | eingefügt | GS 2015/042 |
@@ -2877,9 +3051,17 @@ GS 26, 755
 | § 19<sup>bis</sup> Abs. 1, b) | 27.06.2019 | 01.01.2020 | geändert | GS 2019/052 |
 | § 20 Abs. 2 | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
 | § 22 Abs. 1, e) | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
+| § 22 Abs. 1, e) | 02.07.2020 | 01.01.2021 | aufgehoben | GS 2020/060 |
+| § 23 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 23 Abs. 1, m) | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
+| § 23 Abs. 1, m) | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 23 Abs. 1, m<sup>bis</sup>) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 23 Abs. 1, m<sup>ter</sup>) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 23 Abs. 1, m<sup>quater</sup>) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
 | § 23 Abs. 1, n) | 25.06.2015 | 01.01.2016 | eingefügt | GS 2015/042 |
+| § 23 Abs. 1, n) | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 23 Abs. 1, o) | 25.06.2015 | 01.01.2016 | eingefügt | GS 2015/042 |
+| § 23 Abs. 1, o) | 02.07.2020 | 01.01.2021 | aufgehoben | GS 2020/060 |
 | § 25 Abs. 1, a) | 29.11.2018 | 01.01.2020 | geändert | GS 2019/072 |
 | § 25 Abs. 1, c) | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
 | § 25 Abs. 1, d) | 25.06.2015 | 01.01.2016 | aufgehoben | GS 2015/042 |
@@ -2894,6 +3076,7 @@ GS 26, 755
 | § 29 Abs. 2 | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
 | § 29 Abs. 2 | 27.06.2019 | 01.01.2020 | geändert | GS 2019/052 |
 | § 29 Abs. 2a | 27.06.2019 | 01.01.2020 | eingefügt | GS 2019/052 |
+| § 30 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 30 Abs. 1, a) | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
 | § 30 Abs. 1, d) | 29.05.2008 | 01.01.2009 | geändert | GS 29, 989 |
 | § 30 Abs. 1, i) | 30.03.2006 | 01.01.2007 | eingefügt | GS 28, 859 |
@@ -2901,14 +3084,21 @@ GS 26, 755
 | § 30 Abs. 1, l) | 25.08.2011 | 01.01.2012 | eingefügt | GS 31, 289 |
 | § 30 Abs. 1, l) | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
 | § 30 Abs. 1, m) | 25.06.2015 | 01.01.2016 | eingefügt | GS 2015/042 |
+| § 30 Abs. 1, m) | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 30 Abs. 1, n) | 25.06.2015 | 01.01.2016 | eingefügt | GS 2015/042 |
 | § 31 Abs. 1, a) | 30.03.2006 | 01.01.2007 | geändert | GS 28, 859 |
 | § 31 Abs. 1, b) | 30.03.2006 | 01.01.2007 | geändert | GS 28, 859 |
 | § 32 Abs. 1, b) | 25.06.2015 | 01.01.2016 | aufgehoben | GS 2015/042 |
+| § 33 Abs. 1, 1., a) | 27.08.2020 | 01.01.2021 | geändert | GS 2021/015 |
+| § 33 Abs. 1, 1., b) | 27.08.2020 | 01.01.2021 | geändert | GS 2021/015 |
+| § 33 Abs. 1, 1a. | 27.08.2020 | 01.01.2021 | eingefügt | GS 2021/015 |
 | § 33 Abs. 1, 2. | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
 | § 33 Abs. 1, 2., a) | 29.05.2008 | 01.01.2009 | geändert | GS 29, 989 |
 | § 33 Abs. 1, 5. | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
+| § 33 Abs. 1, 5. | 27.08.2020 | 01.01.2021 | geändert | GS 2021/015 |
 | § 33 Abs. 1, 5., a) | 29.05.2008 | 01.01.2009 | geändert | GS 29, 989 |
+| § 33 Abs. 1, 5., a) | 27.08.2020 | 01.01.2021 | geändert | GS 2021/015 |
+| § 33 Abs. 1, 5., b) | 27.08.2020 | 01.01.2021 | aufgehoben | GS 2021/015 |
 | § 33 Abs. 2 | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
 | § 33 Abs. 2<sup>bis</sup> | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
 | § 33 Abs. 2<sup>ter</sup> | 25.08.2011 | 01.01.2012 | aufgehoben | GS 31, 289 |
@@ -2972,6 +3162,7 @@ GS 26, 755
 | § 66 Abs. 4 | 27.06.2019 | 01.01.2020 | geändert | GS 2019/052 |
 | § 67 Abs. 1 | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
 | § 67 Abs. 4, b) | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
+| § 67 Abs. 5 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
 | § 68 | 27.06.2019 | 01.01.2020 | aufgehoben | GS 2019/052 |
 | § 69 | 27.06.2019 | 01.01.2020 | aufgehoben | GS 2019/052 |
 | § 70 | 27.06.2019 | 01.01.2020 | aufgehoben | GS 2019/052 |
@@ -2984,22 +3175,90 @@ GS 26, 755
 | Titel 1.2.5. | 29.11.2018 | 01.01.2020 | eingefügt | GS 2019/073 |
 | § 78a | 29.11.2018 | 01.01.2020 | eingefügt | GS 2019/073 |
 | § 79 Abs. 1 | 29.05.2008 | 01.01.2009 | geändert | GS 29, 989 |
+| § 79 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 79 Abs. 2 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 80 Abs. 2, a) | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
+| § 80 Abs. 2, a) | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 80 Abs. 2, b) | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 80 Abs. 2, c) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 81 | 02.07.2020 | 01.01.2021 | Titel geändert | GS 2020/060 |
+| § 81 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 81 Abs. 3 | 29.05.2008 | 01.01.2009 | geändert | GS 29, 989 |
+| § 81 Abs. 3 | 02.07.2020 | 01.01.2021 | aufgehoben | GS 2020/060 |
+| § 82 | 02.07.2020 | 01.01.2021 | Titel geändert | GS 2020/060 |
+| § 82 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 82 Abs. 2 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 82 Abs. 2a | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 82 Abs. 3 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 83 | 02.07.2020 | 01.01.2021 | aufgehoben | GS 2020/060 |
+| § 84 Abs. 2 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 84 Abs. 3 | 30.03.2006 | 01.01.2007 | geändert | GS 28, 859 |
+| § 84 Abs. 3 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 86 | 02.07.2020 | 01.01.2021 | Titel geändert | GS 2020/060 |
+| § 86 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 86 Abs. 1, a) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 86 Abs. 1, b) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 86 Abs. 2 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 86 Abs. 3 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 86 Abs. 4 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 86 Abs. 5 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 87 | 02.07.2020 | 01.01.2021 | Titel geändert | GS 2020/060 |
+| § 87 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 87 Abs. 2 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 87 Abs. 3 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 87 Abs. 4 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 87 Abs. 5 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| Titel 1.3.2. | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 88 Abs. 1 | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
+| § 88 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 88 Abs. 2 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 88 Abs. 3 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 88 Abs. 4 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 89 Abs. 3 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 89 Abs. 3, a) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 89 Abs. 3, b) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 89 Abs. 4 | 02.07.2020 | 01.01.2021 | aufgehoben | GS 2020/060 |
 | § 90 Abs. 1 | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
 | § 90 Abs. 2 | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
 | § 90 Abs. 4 | 29.05.2008 | 01.01.2009 | geändert | GS 29, 989 |
 | § 90 Abs. 4 | 29.11.2018 | 01.01.2020 | geändert | GS 2019/074 |
 | § 93a | 25.06.2015 | 01.01.2016 | eingefügt | GS 2015/042 |
 | § 93a Abs. 2 | 29.11.2018 | 01.01.2020 | geändert | GS 2019/075 |
+| § 93b | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 93c | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 94 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 94 Abs. 2 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
 | § 95 Abs. 1 | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
 | § 95 Abs. 1, c) | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
 | § 95 Abs. 1, d) | 25.06.2015 | 01.01.2016 | eingefügt | GS 2015/042 |
+| § 95 Abs. 2 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
 | § 95 Abs. 3 | 30.03.2006 | 01.01.2007 | geändert | GS 28, 859 |
+| § 95 Abs. 3 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 97 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| Titel 1.3.2.A. | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 98 | 02.07.2020 | 01.01.2021 | Titel geändert | GS 2020/060 |
+| § 98 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 98 Abs. 1, a) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 98 Abs. 1, b) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 98 Abs. 1, c) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 98 Abs. 2 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 98 Abs. 3 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 98 Abs. 4 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 99 | 02.07.2020 | 01.01.2021 | Titel geändert | GS 2020/060 |
+| § 99 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 99 Abs. 2 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 99 Abs. 3 | 02.07.2020 | 01.01.2021 | aufgehoben | GS 2020/060 |
+| § 99 Abs. 4 | 02.07.2020 | 01.01.2021 | aufgehoben | GS 2020/060 |
 | § 100 Abs. 2 | 25.08.2011 | 01.01.2012 | eingefügt | GS 31, 289 |
 | § 100 Abs. 2 | 25.06.2015 | 01.01.2016 | geändert | GS 2015/042 |
+| § 100 Abs. 3 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 101 | 02.07.2020 | 01.01.2021 | Titel geändert | GS 2020/060 |
+| § 101 Abs. 1 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 101 Abs. 1, a) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 101 Abs. 1, b) | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 101 Abs. 2 | 02.07.2020 | 01.01.2021 | geändert | GS 2020/060 |
+| § 101 Abs. 3 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
+| § 102 Abs. 3 | 02.07.2020 | 01.01.2021 | eingefügt | GS 2020/060 |
 | § 106<sup>bis</sup> | 25.08.2011 | 01.01.2012 | eingefügt | GS 31, 289 |
 | § 107 Abs. 1, b) | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
 | § 108 | 29.05.2008 | 01.01.2009 | totalrevidiert | GS 29, 989 |
@@ -3078,21 +3337,26 @@ GS 26, 755
 
 [^1]: BGS 111.1
 [^2]: SR 192.12
-[^3]: SR 220
-[^4]: SR 822.41
-[^5]: SR 192.12
-[^6]: SR 642.14
+[^3]: SR 935.51
+[^4]: SR 220
+[^5]: SR 822.41
+[^6]: SR 192.12
 [^7]: SR 642.14
-[^8]: SR 220
-[^9]: BGS 157.1
-[^10]: BGS 157.1
-[^11]: SR 220
-[^12]: SR 220
-[^13]: SR 642.11
-[^14]: SR173.110
-[^15]: BGS 721.11
-[^16]: SR 312.0
-[^17]: SR 642.11
-[^18]: GS 15, 469
-[^19]: GS 23, 665
-[^20]: GS 9, 345
+[^8]: SR 642.14
+[^9]: SR 220
+[^10]: SR 952.0
+[^11]: SR 831.10
+[^12]: SR 831.10
+[^13]: SR 831.10
+[^14]: BGS 157.1
+[^15]: BGS 157.1
+[^16]: SR 220
+[^17]: SR 220
+[^18]: SR 642.11
+[^19]: SR173.110
+[^20]: BGS 721.11
+[^21]: SR 312.0
+[^22]: SR 642.11
+[^23]: GS 15, 469
+[^24]: GS 23, 665
+[^25]: GS 9, 345
