@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "de"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/6551/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/6646/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über die Gemeinden
 
 (ARGG)
 
-vom 28.12.1981 (Fassung in Kraft getreten am 01.07.2020)
+vom 28.12.1981 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -74,15 +74,7 @@ beschliesst:
 
 ###### Art. 4 …
 
-###### Art. 5 Übertragung von Finanzkompetenzen betreffend die Gemeindeübereinkünfte (Art. 10 Abs. 4 GG)
-
-<sup>1</sup> Der finanzielle Rahmen der Kompetenzdelegation im Sinne von Artikel 10 Abs. 4 GG besteht grundsätzlich in einem Höchstbetrag, der für eine Gemeindeübereinkunft ausgegeben werden kann.
-
-<sup>2</sup> Zieht die Gemeindeübereinkunft wiederkehrende Ausgaben nach sich, so wird der in Absatz 1 vorgesehene Betrag aufgrund der in den ersten fünf Jahren zu erwartenden Ausgaben ermittelt. Sieht die Gemeindeübereinkunft jedoch eine Dauer von mehr als fünf Jahren vor, so werden die bis zum ersten Kündigungstermin zu erwartenden Ausgaben berücksichtigt.
-
-<sup>3</sup> Eine Gemeindeübereinkunft bleibt auch nach dem Ende der Legislaturperiode wirksam, wenn sie im Zeitpunkt ihres Abschlusses auf einer gültigen Kompetenzdelegation beruhte.
-
-<sup>4</sup> Die zu erwartenden Ausgaben, die durch die Gemeindeübereinkünfte entstehen und auf einer Kompetenzdelegation beruhen, sind gebundene Ausgaben. Sie müssen jedes Jahr in den Voranschlag eingestellt werden.
+###### Art. 5 …
 
 ###### Art. 5a Begleitdokumente zu den traktandierten Geschäften (Art. 12 Abs. 2 GG)
 
@@ -288,9 +280,7 @@ beschliesst:
 
 <sup>2</sup> Die in Artikel 13 dem Gemeinderat zugewiesenen Aufgaben werden vom Büro wahrgenommen.
 
-###### Art. 23 Referendum (Art. 52 GG)
-
-<sup>1</sup> Kann die Gesamtheit der Investitionsausgaben nicht durch den Gewinn des Laufenden Voranschlages gedeckt werden, so unterliegt jeder einzelne Investitionsentscheid dem fakultativen Referendum.
+###### Art. 23 …
 
 ###### Art. 23a Aufhebung des Generalrats (Art. 53 GG)
 
@@ -302,7 +292,7 @@ beschliesst:
 
 ###### Art. 24a Organisationsreglement (Art. 61 GG)
 
-<sup>1</sup> Das Organisationsreglement regelt mindestens die folgenden Fragen, wobei das Datenschutzgesetz zu beachten ist:
+<sup>1</sup> Das Organisationsreglement regelt mindestens folgende Fragen, wobei die Gesetzgebung über den Finanzhaushalt der Gemeinden und das Datenschutzgesetz zu beachten sind:
 
 - a) Beratungen des Gemeinderates: Vorbereitung und Behandlung der Ratsgeschäfte, Informationsfluss über alle hängigen Geschäfte;
 - b) Akteneinsichtnahme: Ort der Einsichtnahme, das Ausleihen von Dokumenten und das Anfertigen von Fotokopien;
@@ -311,9 +301,9 @@ beschliesst:
 - e) Geschäftsverteilung: Bildung und Zuteilung der Ressorts, Kompetenzdelegationen;
 - f) Entschädigung der Gemeinderatsmitglieder (Spesen, Sitzungsgelder, Vergütungen);
 - g) Prävention interner Konflikte und Verfahren zu deren Bewältigung;
-- h) Bedingungen für das Abheben von Bankguthaben und die Rückzahlung von Kapitalanlagen (Art. 40);
-- i) Massnahmen der Arbeitsorganisation und vorbeugende Massnahmen für die Sicherheit von Finanztransaktionen;
-- j) zulässige Informationsträger und wesentliche Verfahren für die Buchungsbelege, einschliesslich der Zuständigkeiten zur Visierung (Art. 43b);
+- h) …
+- i) …
+- j) …
 - k) Aktenübergabe am Ende des Mandats (Information an den Amtsnachfolger, Vernichtung von persönlichen Unterlagen).
 
 ###### Art. 25 Ausstand (Art. 65 GG) – Besonderes Interesse
@@ -374,56 +364,29 @@ beschliesst:
 
 <sup>1</sup> Der ausscheidende Gemeindeschreiber übergibt seinem Nachfolger die ihm anvertrauten Dokumente und unterrichtet diesen über die Klassierung der Akten und die Führung des Archives.
 
-###### Art. 35 Amtsantritt (Art. 77 GG) – Gemeindekassier
+###### Art. 35 …
 
-<sup>1</sup> Tritt der Gemeindekassier von seinem Amt zurück, so nimmt der Gemeinderat die Kassaübergabe vor, oder lässt diese vornehmen, und lässt ein Inventar der Dokumente erstellen, die dem neuen Kassier übergeben werden.
+###### Art. 35a Amtsantritt (Art. 77 GG) – Finanzverwalter
 
-<sup>2</sup> Die dem Nachfolger nicht übergebenen Dokumente werden registriert und im Gemeindearchiv untergebracht.
+<sup>1</sup> Der Amtsantritt des Finanzverwalters wird in der Gesetzgebung über den Finanzhaushalt der Gemeinden geregelt.
 
-###### Art. 36 Amtsantritt (Art. 77 GG) – Kassaübergabe
-
-<sup>1</sup> Von jeder Kassaübergabe ist ein Protokoll zu erstellen, welches mindestens folgende Angaben enthält:
-
-- a) die Namen der anwesenden Personen, den Ort und das Datum der Übergabe;
-- b) den Saldo der Kasse und der Postcheckkonti;
-- c) eine ausführliche Aufstellung der Forderungen und Schulden;
-- d) eine Zwischenbilanz.
-
-Das Inventar der Dokumente wird dem Protokoll beigelegt.
-
-<sup>2</sup> Das unterzeichnete Protokoll wird dem ausscheidenden und dem neuen Kassier sowie dem Amt für Gemeinden (das Amt) und dem Oberamtmann zugestellt.
+###### Art. 36 …
 
 ###### Art. 37 Amtsantritt (Art. 77 GG) – Mitteilung des Amtsantrittes
 
-<sup>1</sup> Die Gemeinde teilt dem Amt und dem Oberamtmann den Amtsantritt des Gemeindeschreibers und des Gemeindekassiers mit.
+<sup>1</sup> Die Gemeinde teilt dem Amt und dem Oberamtmann den Amtsantritt des Gemeindeschreibers mit.
 
 ###### Art. 38 Ausstand des Gemeindeschreibers (Art. 79 GG)
 
 <sup>1</sup> Die Bestimmungen des vorliegenden Reglementes über den Ausstand im Gemeinderat sind auf den Gemeindeschreiber anwendbar.
 
-###### Art. 39 Aufgaben des Gemeindekassiers (Art. 80 GG) – Liquiditäten
+###### Art. 39 …
 
-<sup>1</sup> Erhält der Gemeindekassier eine Barzahlung, so hat er unverzüglich den entsprechenden Buchungssatz vorzunehmen.
+###### Art. 40 …
 
-<sup>2</sup> Die Liquiditäten, die den laufenden Bedarf überschreiten, sind auf ein Postcheck- oder ein Bankkonto zu überweisen, das auf den Namen der Gemeinde eröffnet wird.
+###### Art. 41 …
 
-<sup>3</sup> Der Gemeindekassier kann weder für den eigenen Gebrauch Geld der Gemeinde verwenden noch einen Vorschuss an Liquiditäten gewähren.
-
-###### Art. 40 Aufgaben des Gemeindekassiers (Art. 80 GG) – Abhebung von Bankguthaben
-
-<sup>1</sup> Die Gemeinde legt in ihrem Organisationsreglement die Bedingungen für das Abheben von Bankguthaben und die Rückzahlung von Kapitalanlagen fest. In jedem Fall muss jedoch die Anweisung für das Abheben oder die Rückzahlung mit der Unterschrift eines Gemeinderatsmitglieds und eines Mitarbeiters der Verwaltung versehen sein. Für geringfügige Summen, deren Höchstbetrag im Organisationsreglement festgelegt wird, genügt auch die doppelte Unterschrift von zwei Mitarbeitern der Verwaltung. Es dürfen keine Blankoanweisungen ausgestellt werden.
-
-<sup>2</sup> Enthält das Organisationsreglement keine entsprechende Bestimmung, so müssen die Gesuche um Abhebung von Bankguthaben oder um Rückzahlung von Kapitalanlagen vom Ammann oder dessen Stellvertreter und vom Gemeindekassier oder Gemeindeschreiber unterzeichnet werden.
-
-###### Art. 41 Aufgaben des Gemeindekassiers (Art. 80 GG) – Auskünfte
-
-<sup>1</sup> Der Gemeindekassier gibt dem Gemeinderat, von Amtes wegen oder auf Gesuch hin, alle Auskünfte, welche einer gesunden Verwaltungsführung dienen.
-
-<sup>2</sup> Er kann verlangen, vom Gemeinderat angehört zu werden.
-
-###### Art. 42 Aufgaben des Gemeindekassiers (Art. 80 GG) – Weisungen des Gemeinderates
-
-<sup>1</sup> Im übrigen erlässt der Gemeinderat zu Beginn jeder Legislaturperiode Weisungen an den Gemeindekassier betreffend Bezugs- und Zahlungsmodalitäten.
+###### Art. 42 …
 
 # 4 Verwaltung der Gemeinde
 
@@ -515,204 +478,53 @@ Das Inventar der Dokumente wird dem Protokoll beigelegt.
 
 <sup>3</sup> Das Register und die Dokumente müssen nachgeführt werden.
 
-###### Art. 43a Öffentliches Rechnungswesen (Art. 86c GG) – Grundsätze
+###### Art. 43a …
 
-<sup>1</sup> Das öffentliche Rechnungswesen wird nach den folgenden Grundsätzen geführt:
+###### Art. 43b …
 
-- a) Jährlichkeit: Der Voranschlag und die Rechnung werden für ein Kalenderjahr erstellt.
-- b) Vorherigkeit: Der Voranschlag muss vor Beginn des betreffenden Rechnungsjahres angenommen werden.
-- c) Vollständigkeit: Jeder Finanzvorfall oder Buchungsvorgang muss in der Buchhaltung enthalten sein.
-- d) Öffentlichkeit: Der Voranschlag und die Rechnung werden veröffentlicht.
-- e) Einheit: Alle Ausgaben und Einnahmen der Gemeinde sind in einem einzigen Voranschlag und in einer einzigen Rechnung auszuweisen.
-- f) Klarheit: Jedes Konto muss verständlich und eindeutig bezeichnet sein.
-- g) Genauigkeit: Die im Voranschlag eingestellten Beträge sind genau zu budgetieren. Sie sind in den entsprechenden Buchungsposten und in Übereinstimmung mit dem Voranschlag zu verbuchen.
-- h) Wahrheit: Die Buchhaltung darf keine fiktiven oder verfälschten Angaben enthalten.
-- i) Bruttoverbuchung: Die Einnahmen und Ausgaben sind nach ihrem Bruttogesamtbetrag im Voranschlag und in der Rechnung aufzuführen. Verrechnungen zwischen Ausgaben und Einnahmen sind unzulässig.
-- j) Sollverbuchung: Die Ausgaben sind zum Zeitpunkt ihrer Fälligkeit zu verbuchen. Die Einnahmen sind zum Zeitpunkt, in dem sie in Rechnung gestellt werden, zu verbuchen, mit Ausnahme der Subventionen, die zum Zeitpunkt des Zahlungseingangs verbucht werden können.
-- k) Qualitative Bindung: Ein Kredit kann nur für den Zweck verwendet werden, für den er gesprochen wurde.
-- l) Quantitative Bindung: Eine Ausgabe kann nur bis zu dem im Voranschlag eingestellten Betrag getätigt werden.
-- m) Zeitliche Bindung: Ein nicht verwendeter Voranschlagskredit verfällt am Ende des Rechnungsjahres.
-
-###### Art. 43b Öffentliches Rechnungswesen (Art. 86c GG) – Buchungsbelege
-
-<sup>1</sup> Jedem Buchungsvorgang muss ein Buchungsbeleg mit dem Kontrollvisum der zuständigen Person zugrunde liegen.
-
-<sup>2</sup> Die Buchungsbelege bedürfen der schriftlichen Form. Das Organisationsreglement kann jedoch die ausschliessliche Verwendung von elektronischen Dokumenten vorsehen.
-
-<sup>3</sup> Enthält das Organisationsreglement keine diesbezügliche Bestimmung, so müssen die Buchungsbelege vom Gemeinderatsmitglied, das für das betreffende Ressort zuständig ist, visiert werden.
-
-<sup>4</sup> Im Übrigen gelten die Artikel 2 Abs. 2 sowie 3–10 der eidgenössischen Verordnung vom 24. April 2002 über die Führung und Aufbewahrung der Geschäftsbücher (GeBüV; SR 221.431) sinngemäss.
-
-###### Art. 43c Finanzplan (Art. 86d GG)
-
-<sup>1</sup> Der Gemeinderat erstellt einen Finanzplan über fünf Jahre, wobei er insbesondere die zahlenmässige Entwicklung der fünf letzten Rechnungsjahre berücksichtigt; es sind aufzuführen:
-
-- a) die Artenkonten oder die Kapitel der Laufenden Rechnung, wobei für den Aufwand folgende Elemente gesondert auszuweisen sind:
-  -  die Gemeindebeiträge an die kantonalen Ausgaben;
-  -  die Gemeindebeiträge an die regionalen Ausgaben;
-  -  der gemeindeeigene Aufwand;
-- b) die Steuererträge, unter Berücksichtigung der zuletzt verfügbaren Steuerstatistiken;
-- c) die Investitionen und ihre finanziellen Auswirkungen auf die Laufende Rechnung in der Planperiode, d.h. Zinsen, Schuldentilgungen sowie allfälliger Betriebsaufwand;
-- d) die Bereinigungen in Bezug auf einmalige Aufwand- und Ertragsposten oder nicht strukturell relevante Posten.
-
-<sup>1<sup>bis</sup></sup> Die weiteren mehrjährigen Planungen werden berücksichtigt.
-
-<sup>2</sup> Der Finanzplan wird aufgrund der aktuellsten Informationen nachgeführt, mindestens jedoch einmal im Jahr.
-
-<sup>3</sup> Die Dienststellen des Kantons und die Gemeindeverbände teilen den Gemeinden regelmässig die Daten mit, die einen Einfluss auf die Finanzpläne der Gemeinden haben können, insbesondere die Nachführungen des Finanzplans des Kantons und der allfälligen Finanzpläne der Gemeindeverbände.
+###### Art. 43c …
 
 ###### Art. 44 …
 
-###### Art. 45 Voranschlag (Art. 87 und 88 GG) – Vorgehen bei Ablehnung
+###### Art. 45 …
 
-<sup>1</sup> Im Falle einer Ablehnung des Voranschlages arbeitet der Gemeinderat einen neuen Entwurf aus, den er der Gemeindeversammlung oder dem Generalrat innert 60 Tagen seit der Ablehnung unterbreitet.
+###### Art. 46 …
 
-<sup>2</sup> Der Gemeinderat teilt die Ablehnung dem Amt und dem Oberamtmann mit.
+###### Art. 47 …
 
-###### Art. 46 Voranschlag (Art. 87 und 88 GG) – Übermittlung (Art. 88 Abs. 5 GG)
+###### Art. 48 …
 
-<sup>1</sup> Der Voranschlag ist dem Amt und dem Oberamtmann spätestens zwei Wochen nach der Annahme durch die Gemeindeversammlung oder den Generalrat zu übermitteln.
-
-###### Art. 47 Ausgaben (Art. 89 GG) – Bei Ablehnung des Voranschlages
-
-<sup>1</sup> Im Falle einer Ablehnung des Voranschlages kann der Gemeinderat nur die zur guten Funktionsweise der Verwaltung unentbehrlichen Ausgaben vornehmen.
-
-###### Art. 48 Ausgaben (Art. 89 GG) – Bericht zu Investitionsprojekten
-
-<sup>1</sup> Jedes der Gemeindeversammlung oder dem Generalrat unterbreitete Investitionsprojekt bildet Gegenstand eines Berichtes, der angibt:
-
-- a) den Zweck der Ausgabe;
-- b) den Finanzierungsplan (finanzielle Deckung und jährliche Kreditausschöpfung);
-- c) gegebenenfalls die Dauer und den Betrag der jährlichen Finanzkosten (Schuldtilgung und Zinsen) sowie eine Schätzung der verursachten jährlichen Betriebskosten.
-
-<sup>2</sup> Diese von der Finanzkommission begutachteten Angaben sind im Protokollauszug der Gemeindeversammlung oder des Generalrates, welche oder welcher die Ausgabe beschlossen hat, festzuhalten.
-
-<sup>3</sup> Bei Fehlen einer der oben angeführten Angaben ist der Entscheid der Gemeindeversammlung oder des Generalrates als reiner Grundsatzentscheid zu betrachten.
-
-###### Art. 49 Ausgaben (Art. 89 GG) – Besonderer Beschluss
-
-<sup>1</sup> Sieht der Investitionsvoranschlag mehrere Ausgaben vor, von denen nur ein Teil durch den Gewinn des Laufenden Voranschlages finanziert werden kann, so ist für jede Ausgabe ein besonderer Beschluss der Gemeindeversammlung oder des Generalrates erforderlich.
+###### Art. 49 …
 
 ###### Art. 50 …
 
 ###### Art. 51 …
 
-###### Art. 52 Schuldentilgung (Art. 93 GG) – Grundsatz
+###### Art. 52 …
 
-<sup>1</sup> Der Tilgungssatz eines Darlehens muss mindestens der erwarteten Lebensdauer der betreffenden Investition entsprechen.
+###### Art. 53 …
 
-<sup>2</sup> Der jährliche minimale Schuldentilgungsbetrag entspricht einem auf das Ausgangsdarlehen errechneten festen Betrag, wobei höchstens die zu Lasten der Gemeinde fallende Nettoausgabe nach Abzug allfälliger Beiträge Dritter und Subventionen berücksichtigt wird.
+###### Art. 54 …
 
-###### Art. 53 Schuldentilgung (Art. 93 GG) – Jährliche Mindestsätze
+###### Art. 55 …
 
-<sup>1</sup> Die jährlichen Mindesttilgungssätze der Anleihen und der von der Gemeinde Dritten gewährten Bürgschaften sind die folgenden:
+###### Art. 56 …
 
-- a) 1% Gebäude des Finanzvermögens;
-- b) 2% Wasserbauwerke, Trinkwasserreservoirs;
-- c) 3% Verwaltungs- und Schulgebäude, Sporthallen, Werkhöfe, Freizeit- und Kulturzentren und andere Gebäude des Verwaltungsvermögens;
-- d) 4% Trinkwassernetze, Ableitungskanäle für Abwässer und Oberflächenwasser, Abwasserreinigungsanlagen, Schuttabladestellen, vollständiger Strassenausbau, Trottoirs, Fusswege, Orgeln;
-- e) 7% Erneuerung oder Verstärkung der Verschleissschicht einer Strasse;
-- f) 10% summarischer Strassenausbau;
-- g) 15% Mobiliar, technische Ausrüstungsgegenstände und anlagen, Maschinen, Fahrzeuge, Projektstudien, Beteiligungen (letztere unter Vorbehalt von Absatz 1<sup>ter</sup>).
+###### Art. 57 …
 
-<sup>1<sup>bis</sup></sup> Die Anleihen, die der Finanzierung des Ankaufs von Wald oder von unerschlossenen Grundstücken dienen, sind keiner jährlichen Mindesttilgung unterworfen. Hingegen ist der Erlös aus Verkäufen von Grundstücken, für deren Ankauf die Gemeinde ein Darlehen aufgenommen hatte, zur Tilgung dieses Darlehens zu verwenden; dasselbe gilt für die Darlehen, die zur Finanzierung der Erschliessung der verkauften Grundstücke (Wohn-, Industrie- und Gewerbezonen) aufgenommen wurden.
+###### Art. 58 …
 
-<sup>1<sup>ter</sup></sup> Die Beteiligungen der Gemeinden an den Investitionsausgaben von Gemeindeverbänden werden zum Tilgungssatz nach Absatz 1 getilgt, der dem Gegenstand der Ausgabe entspricht.
-
-<sup>2</sup> Die Tilgungssätze gelten nicht für Rückzahlungen von Darlehen, die gemäss der eidgenössischen und kantonalen Gesetzgebung über die Investitionshilfe in Berggebieten oder gemäss der Gesetzgebung über die Massnahmen zur regionalen Wirtschaftsförderung gewährt werden. Die Tilgungsdauer derartiger Darlehen wird von den eidgenössischen und kantonalen Organen festgelegt.
-
-###### Art. 54 Periodische Kontrolle der Bilanzwerte (Art. 94 GG)
-
-<sup>1</sup> Periodisch kontrolliert wird insbesondere:
-
-- a) die regelmässige Nachführung der Buchhaltung;
-- b) die physische und buchhalterische Übereinstimmung der Konten der flüssigen Mittel, der Geldmittelkonten und der Anleihen;
-- c) die Auflösung der transitorischen Aktiven und Passiven sowie der Rückstellungen;
-- d) die Führung der Debitoren- und Kreditorenbuchhaltung;
-- e) die physische und buchhalterische Übereinstimmung der übrigen Aktiv- und Passivkonten;
-- f) die Bescheinigung der für die Buchhaltung zuständigen Personen, dass keine anderen Barwerte, Post-, Bank- oder andere Konten existieren.
-
-<sup>2</sup> Die detaillierten Ergebnisse der periodischen Kontrolle der Bilanzwerte werden im Formular des Amtes für Gemeinden aufgeführt.
-
-###### Art. 55 Jahresrechnung (Art. 95 GG) – Kontenrahmen
-
-<sup>1</sup> Die Gemeinden wenden den Kontenrahmen und die funktionale Gliederung, die vom Amt herausgegeben werden, an.
-
-###### Art. 56 Jahresrechnung (Art. 95 GG) – Inhalt
-
-<sup>1</sup> Die Jahresrechnung umfasst:
-
-- a) die Laufende Rechnung;
-- b) die Investitionsrechnung;
-- c) die Bilanz;
-- d) die Liste der nicht aus der Bilanz ersichtlichen Verpflichtungen wie Bürgschaften, andere Garantien und den Anteil der Gemeinde an den Schulden der Gemeindeverbände, deren Mitglied sie ist.
-
-###### Art. 57 Jahresrechnung (Art. 95 GG) – Übermittlung (Art. 95 Abs. 6 GG)
-
-<sup>1</sup> Die Rechnung ist dem Amt und dem Oberamtmann spätestens zwei Wochen nach der Genehmigung durch die Gemeindeversammlung oder den Generalrat zu übermitteln.
-
-###### Art. 58 Jahresrechnung (Art. 95 GG) – Buchführung der Gemeindeanstalten
-
-<sup>1</sup> Die Gemeindeanstalten mit Rechtspersönlichkeit führen eine von der Gemeinde getrennte Buchhaltung. Die Buchhaltung der übrigen Anstalten ist wesentlicher Bestandteil der Gemeinderechnung.
-
-<sup>2</sup> Es gelten der Kontenplan und die Buchungsvorschriften der Gemeinde; die Spezialgesetzgebung und allfällige vom Organisationsreglement der Anstalt abweichende Bestimmungen bleiben vorbehalten.
-
-<sup>3</sup> Die Rechnung der Anstalten wird von der Revisionsstelle der Gemeinde geprüft. Für die Anstalten mit Rechtspersönlichkeit kann die Gemeindeversammlung oder der Generalrat jedoch eine andere Revisionsstelle bezeichnen.
-
-###### Art. 59 Finanzkommission (Art. 96 und 97 GG) – Sekretär
-
-<sup>1</sup> Der Gemeindekassier kann nicht Sekretär der Finanzkommission sein.
+###### Art. 59 …
 
 ###### Art. 60 …
 
-###### Art. 60a Revisionsstelle – Fachliche Befähigung (Art. 98a GG)
+###### Art. 60a …
 
-<sup>1</sup> Um als Revisionsstelle bezeichnet werden zu können, muss eine natürliche Person oder ein Revisionsunternehmen von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin oder Revisor zugelassen sein.
+###### Art. 60b …
 
-###### Art. 60b Revisionsstelle – Unabhängigkeit (Art. 98b GG)
+###### Art. 60c …
 
-<sup>1</sup> Die Unabhängigkeit der Revisionsstelle darf weder tatsächlich noch dem Anschein nach beeinträchtigt sein.
-
-<sup>2</sup> Mit der Unabhängigkeit nicht vereinbar ist insbesondere:
-
-- a) die Mitgliedschaft im Gemeinderat oder in der Finanzkommission oder ein dienstrechtliches Verhältnis zur Gemeinde;
-- b) eine enge Beziehung des leitenden Prüfers zu einem Mitglied des Gemeinderates oder der Finanzkommission oder zum Gemeindekassier;
-- c) das Mitwirken bei der Buchführung sowie das Erbringen anderer Dienstleistungen, durch die das Risiko entsteht, als Revisionsstelle eigene Arbeiten überprüfen zu müssen;
-- d) die Übernahme eines Auftrags, der zu wirtschaftlicher Abhängigkeit führt;
-- e) der Abschluss eines Vertrags zu nicht marktkonformen Bedingungen oder eines Vertrags, der ein Interesse der Revisionsstelle am Prüfergebnis begründet;
-- f) die Annahme von wertvollen Geschenken oder von besonderen Vorteilen.
-
-<sup>3</sup> Die Bestimmungen über die Unabhängigkeit gelten für alle an der Revision beteiligten Personen. Ist die Revisionsstelle eine Personengesellschaft oder eine juristische Person, so gelten die Bestimmungen über die Unabhängigkeit auch für die Mitglieder des obersten Leitungs- oder Verwaltungsorgans und für die übrigen Personen mit Entscheidfunktion.
-
-<sup>4</sup> Auch Arbeitnehmer der Revisionsstelle, die nicht an der Revision beteiligt sind, dürfen in der zu prüfenden Gemeinde weder Mitglied des Gemeinderates noch der Finanzkommission sein.
-
-<sup>5</sup> Die Unabhängigkeit ist auch dann nicht gegeben, wenn Personen die Unabhängigkeitsvoraussetzungen nicht erfüllen, die der Revisionsstelle, den an der Revision beteiligten Personen, den Mitgliedern des obersten Leitungs- oder Verwaltungsorgans oder anderen Personen mit Entscheidfunktion nahestehen.
-
-###### Art. 60c Revisionsstelle – Rechnungsprüfung (Art. 98d GG)
-
-<sup>1</sup> Die Revisionsstelle prüft bei ihrer Tätigkeit insbesondere die richtige Rechtsanwendung, die Korrektheit und die sachliche Richtigkeit der Buchungen.
-
-<sup>2</sup> Die Revisionsstelle überprüft:
-
-- a) die Buchhaltung und die Kassenbestände;
-- b) die von den Dienststellen der Gemeinde geführten Bücher;
-- c) das Vorhandensein von Vermögenswerten und Inventaren;
-- d) die Schlussabrechnungen der Investitionen;
-- e) die Rechnungsstellung und das Inkasso;
-- f) die Ausübung allfälliger Kompetenzdelegationen durch den Gemeinderat;
-- g) die Führung der Kontrolle über die Verpflichtungen;
-- h) die Arbeitsorganisation und die Wirksamkeit der vorbeugenden Massnahmen im Bereich der finanziellen Sicherheit;
-- i) die Sicherheit im Zusammenhang mit EDV-Buchführungssystemen.
-
-<sup>3</sup> Das Amt kann Weisungen erlassen, die die Prüfaufgaben nach Absatz 2 konkretisieren.
-
-<sup>4</sup> Für ihre Prüfarbeiten hat die Revisionsstelle Zugang zu sämtlichen Buchungsbelegen und insbesondere zu den Dispositiven der Steuerveranlagungen, zum Register der übrigen öffentlichen Abgaben, zu den Dispositiven der Entscheide der Sozialkommissionen und zum Register der Einwohnerkontrolle.
-
-###### Art. 60d Revisionsstelle – Rechnungsprüfungsformular und ergänzende Bemerkungen (Art. 98e GG)
-
-<sup>1</sup> Die Detailergebnisse der Rechnungsprüfung werden im Rechnungsprüfungsformular, das vom Amt herausgegeben wird, festgehalten; die Revisionsstelle übermittelt es dem Gemeinderat und der Finanzkommission.
-
-<sup>2</sup> Wenn die Revisionsstelle Auslassungen oder Irrtümer feststellt, lädt sie den Gemeinderat ein, diese zu beheben. Sie kann Vorschläge unterbreiten. Diese Bemerkungen und Vorschläge sind nicht Teil des Revisionsberichts. Sie werden ebenfalls der Finanzkommission zugestellt.
+###### Art. 60d …
 
 ###### Art. 61 …
 
@@ -742,7 +554,7 @@ Das Inventar der Dokumente wird dem Protokoll beigelegt.
 
 <sup>1</sup> In Gemeinden, in denen die Bürgerversammlung gemäss Artikel 104<sup>bis</sup> des Gesetzes einberufen werden kann, wird zu gegebener Zeit, mindestens aber jedes Mal, wenn die in Artikel 12 des Gesetzes vorgesehene Einberufungsfrist einzuhalten ist, aufgrund des Stimmregisters eine Liste der Bürger erstellt.
 
-###### Art. 69 Verfahren und Organisation (Art. 106 GG)
+###### Art. 69 Verfahren und Organisation (Art. 106a GG)
 
 <sup>1</sup> Die Artikel 2 und 3, 5a–8, 11–15, 42a Abs. 1 und 42c Abs. 1 dieses Reglements gelten für die Bürgerversammlung sinngemäss; das Protokoll der Bürgerversammlung kann auf der Website der Gemeinde veröffentlicht werden.
 
@@ -753,11 +565,7 @@ Das Inventar der Dokumente wird dem Protokoll beigelegt.
 
 # 5a Interkommunale Zusammenarbeit
 
-###### Art. 69a Gemeindeverbände – Finanzen
-
-<sup>1</sup> Die Artikel 43a, 43b, 46, 54, 57 und 60a–60d gelten für die Gemeindeverbände sinngemäss.
-
-<sup>2</sup> Jeder Verband legt die Bedingungen für das Abheben von Bankguthaben und gegebenenfalls die Rückzahlung von Kapitalanlagen fest. In jedem Fall muss jedoch die Anweisung für die Abhebung oder die Rückzahlung mit der Unterschrift eines Vorstandsmitglieds und derjenigen eines Mitarbeiters der Verwaltung versehen sein. Für geringfügige Summen, deren Höchstbetrag vom Vorstand festgelegt wird, genügt auch die doppelte Unterschrift von zwei Mitarbeitern der Verwaltung. Es dürfen keine Blankoanweisungen ausgestellt werden.
+###### Art. 69a …
 
 ###### Art. 69b Gemeindeverbände – Information der Öffentlichkeit
 
@@ -1074,6 +882,41 @@ BL/AGS 1981 f 395 / d 401
 | 04.06.2019 | Art. 64 Abs. 2 | eingefügt | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 Abs. 3 | eingefügt | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 Abs. 4 | eingefügt | 01.07.2019 | 2019_043 |
+| 14.10.2019 | Art. 5 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 23 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 24a Abs. 1 | geändert | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 24a Abs. 1, h) | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 24a Abs. 1, i) | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 24a Abs. 1, j) | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 35 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 35a | eingefügt | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 36 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 37 Abs. 1 | geändert | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 39 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 40 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 41 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 42 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 43a | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 43b | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 43c | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 45 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 46 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 47 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 48 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 49 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 52 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 53 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 54 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 55 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 56 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 57 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 58 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 59 | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 60a | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 60b | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 60c | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 60d | aufgehoben | 01.01.2021 | 2019_080 |
+| 14.10.2019 | Art. 69a | aufgehoben | 01.01.2021 | 2019_080 |
 | 16.06.2020 | Art. 77a | eingefügt | 01.07.2020 | 2020_077 |
 
 # Änderungstabelle – Nach Artikel
@@ -1096,6 +939,7 @@ BL/AGS 1981 f 395 / d 401
 | Art. 5 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 5 | geändert | 24.10.1995 | 01.11.1995 | BL/AGS 1995 f 501 / d 505 |
 | Art. 5 | geändert | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 5 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 5a | eingefügt | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 6 | geändert | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 7 | geändert | 14.12.2010 | 01.01.2011 | 2010_146 |
@@ -1135,17 +979,30 @@ BL/AGS 1981 f 395 / d 401
 | Art. 22 | geändert | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 22 | geändert | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 22 | geändert | 27.05.2015 | 01.07.2015 | 2015_051 |
+| Art. 23 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 23a | eingefügt | 27.05.2015 | 01.07.2015 | 2015_051 |
 | Art. 24 | aufgehoben | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 24a | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 24a | geändert | 09.05.2016 | 01.01.2017 | 2016_068 |
+| Art. 24a Abs. 1 | geändert | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 24a Abs. 1, h) | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 24a Abs. 1, i) | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 24a Abs. 1, j) | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 28 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 29 | geändert | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 30 | geändert | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
+| Art. 35 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 35a | eingefügt | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 36 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 36 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 37 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 37 Abs. 1 | geändert | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 39 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 40 | geändert | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 40 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 41 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 42 | geändert | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 42 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 42a | eingefügt | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 42b | eingefügt | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 42c | eingefügt | 14.12.2010 | 01.01.2011 | 2010_146 |
@@ -1158,33 +1015,53 @@ BL/AGS 1981 f 395 / d 401
 | Art. 43 | geändert | 24.10.1995 | 01.11.1995 | BL/AGS 1995 f 501 / d 505 |
 | Art. 43 | geändert | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 43a | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 43a | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 43b | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 43b | geändert | 09.05.2016 | 01.01.2017 | 2016_068 |
+| Art. 43b | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 43c | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 43c | geändert | 01.12.2009 | 01.01.2010 | 2009_133 |
+| Art. 43c | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 44 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 45 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 45 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 46 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 46 | geändert | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 46 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 47 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 48 | geändert | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 48 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 49 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 50 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 51 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
+| Art. 52 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 53 | geändert | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
+| Art. 53 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 54 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 54 | geändert | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 54 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 55 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 55 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 56 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 57 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 57 | geändert | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 57 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 58 | geändert | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 58 | geändert | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 58 | geändert | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 58 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
+| Art. 59 | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 60 | geändert | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 60 | aufgehoben | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 60a | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 60a | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 60b | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 60b | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 60c | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 60c | geändert | 09.05.2016 | 01.01.2017 | 2016_068 |
+| Art. 60c | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 60d | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
+| Art. 60d | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 61 | aufgehoben | 28.04.1998 | 01.07.1998 | BL/AGS 1998 f 199 / d 199 |
 | Art. 62 | aufgehoben | 28.04.1998 | 01.07.1998 | BL/AGS 1998 f 199 / d 199 |
 | Art. 63 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
@@ -1204,6 +1081,7 @@ BL/AGS 1981 f 395 / d 401
 | Abschnitt 5a | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 69a | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 69a | geändert | 14.12.2010 | 01.01.2011 | 2010_146 |
+| Art. 69a | aufgehoben | 14.10.2019 | 01.01.2021 | 2019_080 |
 | Art. 69b | eingefügt | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 70 | geändert | 20.10.1998 | 01.11.1998 | BL/AGS 1998 f 490 / d 497 |
 | Art. 70 | aufgehoben | 30.10.2001 | 01.01.2002 | BL/AGS 2001 f 508 / d 516 |
