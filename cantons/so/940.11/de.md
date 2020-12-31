@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "940.11"
 title: "Wirtschafts- und Arbeitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/940.11/versions/4521/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/940.11/versions/5008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16484"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Wirtschafts- und Arbeitsgesetz
 
 (WAG)
 
-Vom 08.03.2015 (Stand 01.01.2016)
+Vom 08.03.2015 (Stand 01.01.2021)
 
 Der Kantonsrat von Solothurn
 
-gestützt auf Artikel 360b und 406c Absatz 1 des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911[^1], Artikel 39 des Bundesgesetzes über den Konsumkredit (KKG) vom 23. März 2001[^2], Artikel 13 der Verordnung über die berufsmässige Vermittlung von Personen aus dem Ausland oder ins Ausland zu Ehe oder fester Partnerschaft vom 10. November 1999[^3], Artikel 199 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^4], Artikel 54 Absatz 1 des Bundesgesetzes über die wirtschaftliche Landesversorgung (LVG) vom 8. Oktober 1982[^5], Artikel 17 Absatz 1 und 2 der Verordnung über die Organisation der wirtschaftlichen Landesversorgung vom 6. Juli 1983[^6], Artikel 41a und 57 Absatz 3 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932[^7], Artikel 30 und 35 des Bundesgesetzes betreffend die Arbeit in den Fabriken vom 18. Juni 1914[^8], Artikel 19 Absatz 6, Artikel 20a Absatz 1 und Artikel 41 Absatz 1 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (ArG) vom 13. März 1964[^9], Artikel 15 Absatz 1 des Bundesgesetzes über die Heimarbeit (HArG) vom 20. März 1981[^10], Artikel 4 Absatz 1 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA) vom 17. Juni 2005[^11], Artikel 2 und 3 der Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit (VOSA) vom 6. September 2006[^12], Artikel 4 Absatz 1 und Artikel 5 Absatz 3 des Bundesgesetzes über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken vom 28. März 1934[^13], Artikel 2 Absatz 2 des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923[^14], Artikel 43 des Bundesgesetzes über Glücksspiele und Spielbanken (SBG) vom 18. Dezember 1998[^15], Artikel 16 und Artikel 17 des Bundesgesetzes über das Messwesen vom 17. Juni 2011[^16], Artikel 2 der Verordnung über die Zuständigkeiten im Messwesen vom 7. Dezember 2012[^17], Artikel 22 der Verordnung über die Bekanntgabe von Preisen (PBV) vom 11. Dezember 1978[^18], Artikel 2 Absatz 2 und Artikel 17 Absatz 1 des Bundesgesetzes über das Gewerbe der Reisenden vom 23. März 2001[^19], Artikel 26 Absatz 1 und 2 der Verordnung über das Gewerbe der Reisenden vom 4. September 2002[^20], Artikel 18 Absatz 1 des Bundesgesetzes über das Bergführerwesen und das Anbieten weiterer Risikoaktivitäten vom 17. Dezember 2010[^21], sowie Artikel 85 Absatz 1 Buchstabe c, Artikel 121, 124 und 128 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^22]
+gestützt auf Artikel 360b und 406c Absatz 1 des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911[^1], Artikel 39 des Bundesgesetzes über den Konsumkredit (KKG) vom 23. März 2001[^2], Artikel 13 der Verordnung über die berufsmässige Vermittlung von Personen aus dem Ausland oder ins Ausland zu Ehe oder fester Partnerschaft vom 10. November 1999[^3], Artikel 199 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^4], Artikel 54 Absatz 1 des Bundesgesetzes über die wirtschaftliche Landesversorgung (LVG) vom 8. Oktober 1982[^5], Artikel 17 Absatz 1 und 2 der Verordnung über die Organisation der wirtschaftlichen Landesversorgung vom 6. Juli 1983[^6], Artikel 41a und 57 Absatz 3 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932[^7], Artikel 30 und 35 des Bundesgesetzes betreffend die Arbeit in den Fabriken vom 18. Juni 1914[^8], Artikel 19 Absatz 6, Artikel 20a Absatz 1 und Artikel 41 Absatz 1 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (ArG) vom 13. März 1964[^9], Artikel 15 Absatz 1 des Bundesgesetzes über die Heimarbeit (HArG) vom 20. März 1981[^10], Artikel 4 Absatz 1 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA) vom 17. Juni 2005[^11], Artikel 2 und 3 der Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit (VOSA) vom 6. September 2006[^12], Artikel 3 des Bundesgesetzes über die Beiträge an die Kosten der Kantone für die Kontrolle der Einhaltung der Stellenmeldepflicht (BKSG) vom 27. September 2019[^13], Artikel 4 Absatz 1 und Artikel 5 Absatz 3 des Bundesgesetzes über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken vom 28. März 1934[^14], Artikel 28 und Artikel 41 des Bundesgesetzes über Geldspiele (BGS) vom 29. September 2017[^15], Artikel 18 Absatz 1 des Bundesgesetzes über das Bergführerwesen und das Anbieten weiterer Risikoaktivitäten vom 17. Dezember 2010[^16], Artikel 16 und Artikel 17 des Bundesgesetzes über das Messwesen vom 17. Juni 2011[^17], Artikel 2 der Verordnung über die Zuständigkeiten im Messwesen vom 7. Dezember 2012[^18], Artikel 22 der Verordnung über die Bekanntgabe von Preisen (PBV) vom 11. Dezember 1978[^19], Artikel 2 Absatz 2 und Artikel 17 Absatz 1 des Bundesgesetzes über das Gewerbe der Reisenden vom 23. März 2001[^20], Artikel 26 Absatz 1 und 2 der Verordnung über das Gewerbe der Reisenden vom 4. September 2002[^21], sowie Artikel 85 Absatz 1 Buchstabe c, Artikel 121, 124 und 128 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^22]
 
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 22. April 2014 (RRB Nr. 2014/752)
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 22. April 2014 (RRB Nr. 2014/752)\*
 
 beschliesst:
 
@@ -60,8 +60,10 @@ beschliesst:
 - i) die Bundesgesetzgebung über das Messwesen[^31];
 - j) die Artikel 360a ff. des Obligationenrechts[^32] und die Bundesgesetzgebung über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne[^33];
 - k) die Bundesgesetzgebung über die Bekämpfung der Schwarzarbeit[^34];
-- l) das Bundesgesetz über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken.[^35]
+- l)\* das Bundesgesetz über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken[^35];
 - m) die Verordnung über die Bekanntgabe von Preisen[^36];
+- n)\* das Bundesgesetz über Geldspiele[^37];
+- o)\* das Bundesgesetz über die Beiträge an die Kosten der Kantone für die Kontrolle der Einhaltung der Stellenmeldepflicht [^38].
 
 <sup>2</sup> Soweit dieses Gesetz Bundesrecht ausführt, richtet sich sein Anwendungsbereich nach dem massgebenden Bundesrecht.
 
@@ -69,21 +71,29 @@ beschliesst:
 
 <sup>1</sup> Als Geschäfte gelten Räumlichkeiten, in denen Waren oder Dienstleistungen für den Endverbrauch verkauft werden, sowie vorübergehende Einrichtungen und offene Verkaufsstände, die demselben Zweck dienen.
 
-<sup>2</sup> Als Ruhetage gelten die kantonalen und kommunalen Ruhetage nach dem Gesetz über die öffentlichen Ruhetage vom 18. Mai 2014[^37]
+<sup>2</sup> Als Ruhetage gelten die kantonalen und kommunalen Ruhetage nach dem Gesetz über die öffentlichen Ruhetage vom 18. Mai 2014[^39]
 
 <sup>3</sup> Als gastwirtschaftliche Tätigkeiten gelten:
 
 - a) die Abgabe von Speisen und Getränken gegen Entgelt in einem Gastwirtschaftsbetrieb, einem Take-away/Imbiss-Betrieb oder an einem gastwirtschaftlichen Gelegenheitsanlass;
 - b) die gewerbsmässige Beherbergung von Gästen in einem Beherbergungsbetrieb.
 
+<sup>3<sup>bis</sup></sup> Als gastwirtschaftliche Kleinstbetriebe gelten Betriebe, die:\*
+
+- a) ein stark eingeschränktes Speise- und Getränkesortiment führen;
+- b) stark eingeschränkte Öffnungszeiten führen; und
+- c) einen Jahresumsatz von maximal 50'000 Franken erzielen oder
+- d) Vereinslokale, deren Betrieb nicht den Hauptzweck des Vereins darstellen und welche der Verein auf eigene Rechnung führt; und
+- e) die nach aussen nicht wie ein Gastgewerbebetrieb in Erscheinung treten.
+
 <sup>4</sup> Als Handel mit alkoholhaltigen Getränken gelten:
 
-- a) der Kleinhandel in einem Betrieb oder an einem Einzelanlass mit gebrannten Wassern im Sinne des Bundesrechts[^38];
+- a) der Kleinhandel in einem Betrieb oder an einem Einzelanlass mit gebrannten Wassern im Sinne des Bundesrechts[^40];
 - b) der Handel in einem Betrieb oder an einem Einzelanlass mit:
-- 1. Wein, teilweise vergorenem Traubenmost und -saft, Sauser und weinhaltigen Getränken[^39];
-- 2. Obst- und Fruchtwein, Kernobstsaft im Gärstadium, Getränken aus Obst- oder Fruchtwein sowie Honigwein[^40];
-- 3. Bier[^41];
-- 4. anderen alkoholischen Getränken.[^42]
+- 1. Wein, teilweise vergorenem Traubenmost und -saft, Sauser und weinhaltigen Getränken[^41];
+- 2. Obst- und Fruchtwein, Kernobstsaft im Gärstadium, Getränken aus Obst- oder Fruchtwein sowie Honigwein[^42];
+- 3. Bier[^43];
+- 4. anderen alkoholischen Getränken.[^44]
 
 <sup>5</sup> Als Sexarbeit gilt das Anbieten oder Erbringen von sexuellen Handlungen gegen Entgelt.
 
@@ -111,15 +121,15 @@ beschliesst:
 
 <sup>1</sup> Die Öffnungszeiten gelten nicht für folgende Geschäfte:
 
-- a) Kioske und Betriebe für Reisende wie namentlich Tankstellenshops mit einer Verkaufsfläche bis zu 120 m²[^43];
-- b) Tankstellen und Garagen zur Versorgung von Fahrzeugen mit Betriebsstoffen sowie für die Aufrechterhaltung eines Pannen-, Abschlepp- und damit verbundenen Reparaturdienstes[^44];
-- c) Apotheken zur Aufrechterhaltung des Notfalldienstes[^45];
-- d) Museen und Ausstellungsbetriebe[^46];
-- e) Krankenanstalten und Kliniken sowie Heime und Internate[^47];
-- f) Bestattungsbetriebe für unaufschiebbare Verrichtungen[^48];
-- g) Zoologische Gärten, Tiergärten und Tierheime[^49];
-- h) Theater, Konzerthäuser, Film-, Zirkus- sowie Schaustellungsbetriebe[^50];
-- i) Sport- und Freizeitanlagen, Skilifte und Luftseilbahnen sowie Campingplätze.[^51]
+- a) Kioske und Betriebe für Reisende wie namentlich Tankstellenshops mit einer Verkaufsfläche bis zu 120 m²[^45];
+- b) Tankstellen und Garagen zur Versorgung von Fahrzeugen mit Betriebsstoffen sowie für die Aufrechterhaltung eines Pannen-, Abschlepp- und damit verbundenen Reparaturdienstes[^46];
+- c) Apotheken zur Aufrechterhaltung des Notfalldienstes[^47];
+- d) Museen und Ausstellungsbetriebe[^48];
+- e) Krankenanstalten und Kliniken sowie Heime und Internate[^49];
+- f) Bestattungsbetriebe für unaufschiebbare Verrichtungen[^50];
+- g) Zoologische Gärten, Tiergärten und Tierheime[^51];
+- h) Theater, Konzerthäuser, Film-, Zirkus- sowie Schaustellungsbetriebe[^52];
+- i) Sport- und Freizeitanlagen, Skilifte und Luftseilbahnen sowie Campingplätze.[^53]
 
 <sup>2</sup> Die Öffnungszeiten gelten ferner nicht für:
 
@@ -127,15 +137,15 @@ beschliesst:
 - b) offene Verkaufsstände an Märkten;
 - c) Waren- und Dienstleistungsautomaten;
 - d) Direktverkauf von eigenen Produkten in landwirtschaftlichen Betrieben;
-- e) Nebenbetriebe von Eisenbahnen[^52];
+- e) Nebenbetriebe von Eisenbahnen[^54];
 - f) offene Verkaufsstände für wohltätige, kulturelle und gemeinnützige Zwecke ausserhalb einer ständigen Verkaufsstelle oder im Rahmen von Veranstaltungen.
 
 ###### § 7 Ausnahmen an Ruhetagen
 
 <sup>1</sup> Folgende Geschäfte dürfen an sämtlichen Ruhetagen von 8 Uhr bis 18 Uhr geöffnet werden:
 
-- a) Bäckereien, Konditoreien und Confiserien[^53];
-- b) Blumenläden[^54];
+- a) Bäckereien, Konditoreien und Confiserien[^55];
+- b) Blumenläden[^56];
 - c) Lebensmittelgeschäfte.
 
 <sup>2</sup> Sämtliche Geschäfte dürfen an folgenden, maximal vier Sonntagen geöffnet werden:
@@ -143,7 +153,7 @@ beschliesst:
 - a) an den zwei dem 24. Dezember jeweils vorangehenden Sonntagen (Adventsverkäufe); und
 - b) an maximal zwei vom Regierungsrat zu bezeichnenden Sonntagen, die dem Saisonverkauf dienen (Saisonverkäufe).
 
-<sup>3</sup> Die Saisonverkäufe gemäss Absatz 2 Buchstabe b dürfen nicht auf hohe Feiertage gemäss dem Gesetz über die öffentlichen Ruhetage vom 18. Mai 2014 fallen.[^55]
+<sup>3</sup> Die Saisonverkäufe gemäss Absatz 2 Buchstabe b dürfen nicht auf hohe Feiertage gemäss dem Gesetz über die öffentlichen Ruhetage vom 18. Mai 2014 fallen.[^57]
 
 <sup>4</sup> Der Regierungsrat bestimmt die Daten der Saisonverkäufe zwei Jahre im voraus. Dabei kann er auf regionale Bedürfnisse Rücksicht nehmen.
 
@@ -177,6 +187,8 @@ beschliesst:
 - d) keine schwerwiegende, sachlich ins Gewicht fallende Vorstrafe aufweist; und
 - e) aus den letzten fünf Jahren keine Betreibung aus gastwirtschaftlicher Tätigkeit aufweist, gegen welche kein Rechtsvorschlag erhoben oder in welcher Rechtsöffnung erteilt worden ist.
 
+<sup>1<sup>bis</sup></sup> Für gastwirtschaftliche Kleinstbetriebe nach § 4 Absatz 3<sup>bis</sup> sind die Voraussetzungen von Absatz 1 für die Erteilung einer Betriebsbewilligung nicht anwendbar.\*
+
 <sup>2</sup> Für eine Betriebsbewilligung muss zudem eine rechtskräftige Baubewilligung vorliegen.
 
 <sup>3</sup> Eine Anlassbewilligung wird erteilt, wenn die gesuchstellende Person:
@@ -192,7 +204,9 @@ beschliesst:
 
 <sup>2</sup> Sie kann nicht übertragen werden.
 
-<sup>3</sup> Die Betriebsbewilligung ist in der Regel unbefristet.
+<sup>3</sup> Die Betriebsbewilligung ist in der Regel unbefristet. Ausnahmsweise, insbesondere bei Saisonbetrieben, kann sie befristet werden.\*
+
+<sup>3<sup>bis</sup></sup> Sofern der Nachweis einer minimalen fachlichen Qualifikation nach § 11 Absatz 1 Buchstabe b noch nicht erbracht werden kann, kann die Betriebsbewilligung einmalig befristet für maximal ein Jahr erteilt werden.\*
 
 <sup>4</sup> Die Anlassbewilligung hält Datum und Zeit des bewilligten Anlasses fest.
 
@@ -238,7 +252,7 @@ beschliesst:
 
 <sup>2</sup> Mit alkoholhaltigen Getränken dürfen nicht bewirtet werden:
 
-- a) Jugendliche nach den Vorschriften des Bundesrechts.[^56]
+- a) Jugendliche nach den Vorschriften des Bundesrechts.[^58]
 
 <sup>3</sup> Wer alkoholische Getränke anbietet, ist verpflichtet, mindestens drei verschiedenartige alkoholfreie Getränke anzubieten, die pro Mengeneinheit nicht teurer sind als das billigste alkoholische Getränk.
 
@@ -276,7 +290,7 @@ beschliesst:
 
 - a) die Bewirtung von Gästen, die im gleichen Betrieb beherbergt werden;
 - b) Gastwirtschaftsbetriebe und Take-away/Imbiss-Betriebe in Geschäften; für diese gelten die §§ 5 ff.; und
-- c) Gastwirtschaftsbetriebe und Take-away/Imbiss-Betriebe für Reisende sowie in Bahnhöfen im Sinne des Bundesrechts.[^57]
+- c) Gastwirtschaftsbetriebe und Take-away/Imbiss-Betriebe für Reisende sowie in Bahnhöfen im Sinne des Bundesrechts.[^59]
 
 ###### § 21 Abweichende Anordnungen der Einwohnergemeinden
 
@@ -326,7 +340,7 @@ beschliesst:
 - a) Gewähr für die einwandfreie und rechtmässige Ausübung des Handels mit alkoholhaltigen Getränken bietet; und
 - b) handlungsfähig ist.
 
-<sup>3</sup> Bewilligungen zum Kleinhandel mit gebrannten Wassern gemäss § 4 Absatz 4 Buchstabe a werden nur den dafür vom Bundesrecht zugelassenen Betrieben erteilt.[^58]
+<sup>3</sup> Bewilligungen zum Kleinhandel mit gebrannten Wassern gemäss § 4 Absatz 4 Buchstabe a werden nur den dafür vom Bundesrecht zugelassenen Betrieben erteilt.[^60]
 
 ###### § 26 Erteilung, Erlöschen und Entzug
 
@@ -340,7 +354,7 @@ beschliesst:
 
 <sup>2</sup> Der Handel mit alkoholhaltigen Getränken ist untersagt:
 
-- a) mit Jugendlichen nach den Vorschriften des Bundesrechts[^59];
+- a) mit Jugendlichen nach den Vorschriften des Bundesrechts[^61];
 - b) durch Automaten;
 - c) durch Reisende ausserhalb von offenen Verkaufsständen.
 
@@ -445,25 +459,27 @@ beschliesst:
 
 <sup>3</sup> In diesem Fall sind in einer Leistungsvereinbarung die Aufgaben, die Entschädigung sowie die Kontrolle und Auswertung der Aufgabendelegation zu regeln.
 
-## 2.5. Lotterie und Geschicklichkeitsspiele
+## 2.5. Gross- und Kleinspiele\*
 
-###### § 37 Lotterien
+###### § 37 Grossspiele\*
 
-<sup>1</sup> Lotterien, die als Tombola durchgeführt werden, sind zulässig.[^60]
+<sup>1</sup> Die Durchführung von Grossspielen gemäss BGS[^62] ist erlaubt.\*
 
-<sup>2</sup> Der Regierungsrat kann interkantonale Vereinbarungen zur Veranstaltung von Lotterien mit gemeinnützigem oder wohltätigem Zweck abschliessen.
+<sup>2</sup> …\*
 
-###### § 38 Geschicklichkeitsautomaten
+###### § 38 Kleinspiele\*
 
-<sup>1</sup> Spielautomaten, die ein Geschicklichkeitsspiel mit Geld- oder Sachgewinn anbieten, sind verboten.[^61]
+<sup>1</sup> Die Durchführung von Kleinspielen gemäss BGS[^63] ist erlaubt und bewilligungspflichtig.\*
 
-<sup>2</sup> Zulässig sind reine Unterhaltungsautomaten ohne Geld- oder Sachgewinn.
+<sup>2</sup> Kleinlotterien, die unter den Voraussetzungen von Artikel 41 Absatz 2 BGS als Tombola durchgeführt werden, sind bewilligungsfrei, wenn die Summe aller Einsätze 50'000 Franken nicht übersteigt.\*
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung.\*
 
 ## 2.6. Vergabe von Konsumkrediten
 
 ###### § 39 Bewilligungspflicht
 
-<sup>1</sup> Die Gewährung und Vermittlung von Konsumkrediten nach Massgabe der Bundesgesetzgebung über den Konsumkredit[^62] ist bewilligungspflichtig.
+<sup>1</sup> Die Gewährung und Vermittlung von Konsumkrediten nach Massgabe der Bundesgesetzgebung über den Konsumkredit[^64] ist bewilligungspflichtig.
 
 <sup>2</sup> Erteilung und Entzug von Bewilligungen sind im Amtsblatt zu publizieren.
 
@@ -481,29 +497,29 @@ beschliesst:
 
 ###### § 41 Betriebsverzeichnis
 
-<sup>1</sup> Die zuständige Behörde führt ein Verzeichnis über die dem Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964[^63] unterstellten Betriebe.[^64]
+<sup>1</sup> Die zuständige Behörde führt ein Verzeichnis über die dem Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964[^65] unterstellten Betriebe.[^66]
 
-<sup>2</sup> Die zuständige Behörde entscheidet über die Unterstellung der Betriebe unter die besonderen Vorschriften für industrielle Betriebe.[^65]
+<sup>2</sup> Die zuständige Behörde entscheidet über die Unterstellung der Betriebe unter die besonderen Vorschriften für industrielle Betriebe.[^67]
 
 ###### § 42 Meldepflichten der Betriebe
 
-<sup>1</sup> Die dem Arbeitsgesetz[^66] unterstellten Betriebe sind verpflichtet, wesentliche Ereignisse wie die Eröffnung, die Verlegung, die Übernahme oder die Schliessung eines Betriebs sowie Änderungen des Firmennamens, der Betriebsart oder der Betriebsorganisation der zuständigen Behörde mitzuteilen.
+<sup>1</sup> Die dem Arbeitsgesetz[^68] unterstellten Betriebe sind verpflichtet, wesentliche Ereignisse wie die Eröffnung, die Verlegung, die Übernahme oder die Schliessung eines Betriebs sowie Änderungen des Firmennamens, der Betriebsart oder der Betriebsorganisation der zuständigen Behörde mitzuteilen.
 
 ###### § 43 Meldepflichten der Einwohnergemeinden
 
-<sup>1</sup> Die Einwohnergemeinden melden der zuständigen Behörde sämtliche Betriebe, die dem Arbeitsgesetz[^67] unterstellt sind.
+<sup>1</sup> Die Einwohnergemeinden melden der zuständigen Behörde sämtliche Betriebe, die dem Arbeitsgesetz[^69] unterstellt sind.
 
-<sup>2</sup> Sie melden der zuständigen Behörde sämtliche Baugesuche von Betrieben, die dem Arbeitsgesetz[^68] unterstellt sind.
+<sup>2</sup> Sie melden der zuständigen Behörde sämtliche Baugesuche von Betrieben, die dem Arbeitsgesetz[^70] unterstellt sind.
 
 ### 3.1.2. Plangenehmigung, Betriebsbewilligung und Planbegutachtung
 
 ###### § 44 Plangenehmigung und Betriebsbewilligung
 
-<sup>1</sup> Bei Gesuchen für die Errichtung oder Umgestaltung von industriellen Betrieben führt die zuständige Behörde das Plangenehmigungsverfahren nach dem Arbeitsgesetz durch und entscheidet über die Plangenehmigung.[^69]
+<sup>1</sup> Bei Gesuchen für die Errichtung oder Umgestaltung von industriellen Betrieben führt die zuständige Behörde das Plangenehmigungsverfahren nach dem Arbeitsgesetz durch und entscheidet über die Plangenehmigung.[^71]
 
 <sup>2</sup> Ist für die Errichtung oder die Umgestaltung des Betriebs eine Baubewilligung erforderlich, so wird diese erst wirksam, wenn die Plangenehmigung der zuständigen Behörde vorliegt.
 
-<sup>3</sup> Die zuständige Behörde erteilt vor der Aufnahme des Betriebs die Betriebsbewilligung nach dem Arbeitsgesetz.[^70]
+<sup>3</sup> Die zuständige Behörde erteilt vor der Aufnahme des Betriebs die Betriebsbewilligung nach dem Arbeitsgesetz.[^72]
 
 ###### § 45 Planbegutachtung
 
@@ -522,13 +538,13 @@ beschliesst:
 
 ###### § 47 Bewilligungsfreie Beschäftigung in Verkaufsgeschäften an Sonntagen
 
-<sup>1</sup> Arbeitnehmende in Verkaufsgeschäften im Sinne des Bundesrechts[^71] können an den Advents- und Saisonverkäufen gemäss § 7 Absatz 2 bewilligungsfrei beschäftigt werden.
+<sup>1</sup> Arbeitnehmende in Verkaufsgeschäften im Sinne des Bundesrechts[^73] können an den Advents- und Saisonverkäufen gemäss § 7 Absatz 2 bewilligungsfrei beschäftigt werden.
 
 ### 3.1.4. Betriebsordnung
 
 ###### § 48 Betriebsordnung
 
-<sup>1</sup> Die zuständige Behörde kontrolliert die Betriebsordnungen und deren Änderungen.[^72]
+<sup>1</sup> Die zuständige Behörde kontrolliert die Betriebsordnungen und deren Änderungen.[^74]
 
 ## 3.2. Kollektivstreitigkeiten aus dem Arbeitsverhältnis
 
@@ -550,9 +566,9 @@ beschliesst:
 
 <sup>2</sup> Die kantonale Einigungsstelle erlässt verbindliche Schiedssprüche, wenn ihr die Parteien die Befugnis dazu übertragen.
 
-<sup>3</sup> Die kantonale Einigungsstelle kann auch als privates Schiedsgericht eingesetzt werden; in diesem Fall richtet sich das Verfahren nach den Regeln der zivilen Schiedsgerichtsbarkeit.[^73]
+<sup>3</sup> Die kantonale Einigungsstelle kann auch als privates Schiedsgericht eingesetzt werden; in diesem Fall richtet sich das Verfahren nach den Regeln der zivilen Schiedsgerichtsbarkeit.[^75]
 
-<sup>4</sup> Vorbehalten bleibt die Errichtung freiwilliger Einigungsstellen nach Bundesrecht.[^74]
+<sup>4</sup> Vorbehalten bleibt die Errichtung freiwilliger Einigungsstellen nach Bundesrecht.[^76]
 
 ###### § 51 Örtliche Zuständigkeit
 
@@ -572,7 +588,7 @@ beschliesst:
 
 ###### § 53 Verfahrensdisziplin
 
-<sup>1</sup> Den Parteien, welche die Friedenspflicht (§ 52) oder die Mitwirkungspflicht gemäss § 26 Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^75] verletzen, sowie den Verfahrensbeteiligten, die den Anstand verletzen oder den Geschäftsgang erheblich stören, kann der Präsident oder die Präsidentin in sinngemässer Anwendung von § 79 Verwaltungsrechtspflegegesetz[^76] eine Ordnungsbusse auferlegen.
+<sup>1</sup> Den Parteien, welche die Friedenspflicht (§ 52) oder die Mitwirkungspflicht gemäss § 26 Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^77] verletzen, sowie den Verfahrensbeteiligten, die den Anstand verletzen oder den Geschäftsgang erheblich stören, kann der Präsident oder die Präsidentin in sinngemässer Anwendung von § 79 Verwaltungsrechtspflegegesetz[^78] eine Ordnungsbusse auferlegen.
 
 <sup>2</sup> Die Bussenverfügung kann von der kantonalen Einigungsstelle in geeigneter Form veröffentlicht werden.
 
@@ -580,7 +596,7 @@ beschliesst:
 
 ###### § 54 Ausstand
 
-<sup>1</sup> Die Ausstandsbestimmungen des Gesetzes über die Gerichtsorganisation[^77] gelten sinngemäss.
+<sup>1</sup> Die Ausstandsbestimmungen des Gesetzes über die Gerichtsorganisation[^79] gelten sinngemäss.
 
 <sup>2</sup> Die kantonale Einigungsstelle entscheidet in Abwesenheit des betroffenen Mitglieds über ein Ausstandsbegehren. Bei Stimmengleichheit kommt dem Präsidenten oder der Präsidentin der Stichentscheid zu.
 
@@ -600,13 +616,13 @@ beschliesst:
 
 <sup>1</sup> Das Verfahren ist öffentlich. Der Präsident oder die Präsidentin kann aus Gründen der öffentlichen Ordnung, der Sittlichkeit oder des Schutzes der Persönlichkeitsrechte die Öffentlichkeit ganz oder teilweise ausschliessen und die Akteneinsichtsrechte der Parteien beschränken.
 
-<sup>2</sup> Soweit dieses Gesetz keine Regelung enthält, gilt das Verwaltungsrechtspflegegesetz[^78].
+<sup>2</sup> Soweit dieses Gesetz keine Regelung enthält, gilt das Verwaltungsrechtspflegegesetz[^80].
 
 ### 3.2.3. Einleitung des Verfahrens
 
 ###### § 57 Einleitung auf Gesuch oder von Amtes wegen
 
-<sup>1</sup> Ein Verfahren wird durch schriftliches Gesuch einer Partei eingeleitet. Artikel 202 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^79] gilt sinngemäss.
+<sup>1</sup> Ein Verfahren wird durch schriftliches Gesuch einer Partei eingeleitet. Artikel 202 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^81] gilt sinngemäss.
 
 <sup>2</sup> Die kantonale Einigungsstelle wird zudem auf Anzeige des Regierungsrates von Amtes wegen tätig.
 
@@ -624,13 +640,13 @@ beschliesst:
 
 <sup>1</sup> Im Schlichtungsverfahren versucht der Präsident oder die Präsidentin, die Parteien in formloser Verhandlung zu versöhnen.
 
-<sup>2</sup> Die Artikel 203 Absatz 1 und 4, 204 und 206 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^80] gelten sinngemäss.
+<sup>2</sup> Die Artikel 203 Absatz 1 und 4, 204 und 206 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^82] gelten sinngemäss.
 
 ###### § 60 Vermittlungsverfahren
 
 <sup>1</sup> Erzielen die Parteien im Schlichtungsverfahren keine gütliche Einigung, eröffnet der Präsident oder die Präsidentin das Vermittlungsverfahren und lädt zu einer Verhandlung vor.
 
-<sup>2</sup> Die §§ 61–63 Verwaltungsrechtspflegegesetz[^81] gelten sinngemäss.
+<sup>2</sup> Die §§ 61–63 Verwaltungsrechtspflegegesetz[^83] gelten sinngemäss.
 
 <sup>3</sup> Im Anschluss an die Verhandlung eröffnet die kantonale Einigungsstelle den Parteien einen schriftlichen Vermittlungsvorschlag und setzt diesen Frist zur Annahme oder Ablehnung des Vorschlags.
 
@@ -642,9 +658,9 @@ beschliesst:
 
 <sup>1</sup> Haben die Parteien die kantonale Einigungsstelle ermächtigt, einen verbindlichen Schiedsspruch zu fällen, tritt das Schiedsurteil an die Stelle des Vermittlungsvorschlages.
 
-<sup>2</sup> Gegen das Schiedsurteil kann innert 10 Tagen Beschwerde an das Verwaltungsgericht geführt werden. Es sind die Rügen gemäss Artikel 95–98 des Bundesgesetzes über das Bundesgericht vom 17. Juni 2005[^82] zulässig.
+<sup>2</sup> Gegen das Schiedsurteil kann innert 10 Tagen Beschwerde an das Verwaltungsgericht geführt werden. Es sind die Rügen gemäss Artikel 95–98 des Bundesgesetzes über das Bundesgericht vom 17. Juni 2005[^84] zulässig.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^83].
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^85].
 
 # 4. Wirtschaftsförderung
 
@@ -672,17 +688,24 @@ beschliesst:
 
 <sup>2</sup> Auf Leistungen der Wirtschaftsförderung besteht kein Rechtsanspruch.
 
-###### § 65 Fachstelle für Wirtschaftsförderung und Beirat
+###### § 65 Fachstelle Standortförderung und Beirat\*
 
-<sup>1</sup> Der Kanton errichtet eine Wirtschaftsförderungsstelle.
+<sup>1</sup> Der Kanton errichtet eine Fachstelle Standortförderung.\*
 
-<sup>2</sup> Die Wirtschaftsförderungsstelle dient als Informations- und Koordinationsstelle für Anliegen der Unternehmen.
+<sup>2</sup> Die Aufgaben der Fachstelle Standortförderung sind insbesondere: \*
+
+- a)\* Standortentwicklung;
+- b)\* Standortpromotion;
+- c)\* Bestandespflege;
+- d)\* Ansiedlung von neuen Unternehmen.
+
+<sup>2<sup>bis</sup></sup> Sie dient als zentrale Anlauf-, Informations- und Koordinationsstelle für Anliegen der Unternehmen.\*
 
 <sup>3</sup> Der Regierungsrat bestellt einen Beirat, bestehend aus maximal sieben verwaltungsexternen Mitgliedern.
 
 <sup>4</sup> Der Beirat berät den Regierungsrat, insbesondere auch in Fragen der administrativen Entlastung von Unternehmen.
 
-<sup>5</sup> Die Mitglieder des Beirates sind bezüglich der Angaben von Gesuchstellerinnen und Gesuchstellern an die Geheimhaltungspflicht gebunden.
+<sup>5</sup> Die Mitglieder des Beirates unterstehen der Geheimhaltungspflicht.\*
 
 ### 4.1.2. Förderungsmassnahmen
 
@@ -697,29 +720,32 @@ beschliesst:
 - e) Werbung betreiben und sonstige Massnahmen treffen, um kantonale und regionale Standortvorteile hervorzuheben;
 - f) Massnahmen zur administrativen Entlastung von Unternehmen ergreifen.
 
-###### § 67 Einzelbetriebliche Massnahmen
+###### § 67 Einzelbetriebliche Förderungsmassnahmen\*
 
 <sup>1</sup> Der Kanton kann einzelne Unternehmen unterstützen:
 
 - a) bei der Umstellung auf andere Produktionszweige und Betriebsarten;
 - b) bei der Realisierung von Massnahmen im Sinne des Umweltschutzes und der Raumplanung;
-- c) bei der Ansiedlung im Kanton; und
-- d) in der Forschung und Entwicklung.
+- c)\* bei der Ansiedlung im Kanton;
+- d)\* in der Forschung und Entwicklung; und
+- e)\* für besondere unternehmerische Initiativen, wenn diese zur Schaffung neuer Arbeitsplätze entscheidend sind.
+
+<sup>1<sup>bis</sup></sup> Als besondere unternehmerische Initiativen gelten sowohl neue Projekte von im Kanton Solothurn ansässigen Unternehmen wie auch die Ansiedlung oder die Gründung neuer Unternehmen.\*
 
 <sup>2</sup> Der Kanton kann dazu Grundeigentum und sonstige Rechte an Grund und Boden zu Vorzugsbedingungen abgeben, Beiträge ausrichten, Darlehen gewähren, vermitteln oder verbürgen, Zinsverbilligungen zusprechen, kantonale Gebühren oder Tarife ermässigen und Steuererleichterungen gewähren.
 
-<sup>3</sup> Einzelbetriebliche Massnahmen sind zeitlich zu befristen und insgesamt pro Fall zu beschränken auf:
+<sup>3</sup> Einzelbetriebliche Förderungsmassnahmen sind zeitlich zu befristen und insgesamt pro Fall zu beschränken auf:\*
 
 - a) Bürgschaften von höchstens 3 Millionen Franken; und
 - b) Zinsverbilligungen, Beiträge und Darlehen von zusammen höchstens 500’000 Franken.
 
 <sup>4</sup> In Ausnahmefällen kann bei besonders förderungswürdigen Projekten von diesen Grenzen abgewichen werden.
 
-<sup>5</sup> Die Gewährung von Steuererleichterungen richtet sich nach der Steuergesetzgebung.[^84]
+<sup>5</sup> Die Gewährung von Steuererleichterungen richtet sich nach der Steuergesetzgebung.[^86]
 
 ###### § 68 Massnahmen der Einwohnergemeinden und Zweckverbände
 
-<sup>1</sup> Die Einwohnergemeinden und Zweckverbände können im Interesse der Wirtschaftsförderung eigene Massnahmen treffen und insbesondere Erschliessungsbeiträge und Anschlussgebühren nach dem Planungs- und Baugesetz (PBG) vom 3. Dezember 1978[^85] ganz oder teilweise übernehmen.
+<sup>1</sup> Die Einwohnergemeinden und Zweckverbände können im Interesse der Wirtschaftsförderung eigene Massnahmen treffen und insbesondere Erschliessungsbeiträge und Anschlussgebühren nach dem Planungs- und Baugesetz (PBG) vom 3. Dezember 1978[^87] ganz oder teilweise übernehmen.
 
 ### 4.1.3. Voraussetzungen
 
@@ -730,6 +756,8 @@ beschliesst:
 - a) den Zielen der Wirtschaftsförderung (§ 63) entsprechen;
 - b) den Grundsatz der Subsidiarität (§ 64) beachten; und
 - c) die Erfordernisse des Umweltschutzes, der Raumplanung, des Natur- und Heimatschutzes und der Landwirtschaft berücksichtigen.
+
+<sup>2</sup> Unternehmen und Organisationen, die Leistungen der Wirtschaftsförderung erhalten, sind verpflichtet, ihren Arbeitnehmerinnen und Arbeitnehmern die orts- und branchenüblichen Lohn- und Arbeitsbedingungen zu bieten sowie die Grundsätze der Gleichstellung zu beachten.\*
 
 ###### § 70 Besondere Voraussetzungen für einzelbetriebliche Förderungsmassnahmen
 
@@ -742,19 +770,23 @@ beschliesst:
 
 <sup>2</sup> Zur Erhaltung überholter Strukturen dürfen keine Förderungsmassnahmen gewährt werden.
 
-<sup>3</sup> Unternehmen, die Leistungen der Wirtschaftsförderung erhalten, sind verpflichtet, ihren Arbeitnehmerinnen und Arbeitnehmern die orts- und berufsüblichen Lohn- und Arbeitsbedingungen zu bieten.
+<sup>3</sup> …\*
 
 ### 4.1.4. Durchführung
 
-###### § 71 Gewährung von einzelbetrieblichen Förderungsmassnahmen
+###### § 71 Gewährung von Förderungsmassnahmen\*
 
-<sup>1</sup> Einzelbetriebliche Förderungsmassnahmen werden mittels Verfügung gewährt.
+<sup>1</sup> Förderungsmassnahmen werden mittels Regierungsratsbeschluss oder Verfügung gewährt.\*
 
-<sup>2</sup> Die Einzelheiten der Gewährung von einzelbetrieblichen Förderungsmassnahmen werden in einer Leistungsvereinbarung geregelt.
+<sup>2</sup> Die Einzelheiten der Gewährung von Förderungsmassnahmen werden grundsätzlich in einer Vereinbarung geregelt.\*
 
-<sup>3</sup> In der Leistungsvereinbarung sind insbesondere die Höhe und Art der Förderungsmassnahme, die Pflichten des Empfängers sowie die Kontrolle und Auswertung der Förderung zu regeln.
+<sup>3</sup> In der Vereinbarung sind insbesondere die Höhe und Art der Förderungsmassnahme, die Pflichten der Empfängerin oder des Empfängers sowie die Kontrolle und Auswertung der Förderung zu regeln.\*
 
-<sup>4</sup> Leistungen sind bei Missbrauch oder Zweckentfremdung sowie bei Verletzung von Bestimmungen der Beschlüsse und Verträge mit Zins zurückzuerstatten.
+<sup>4</sup> Leistungen sind bei Missbrauch oder Zweckentfremdung sowie bei Verletzung von Bestimmungen der Verfügung oder der Vereinbarung mit Zins zurückzuerstatten.\*
+
+<sup>5</sup> Es wird periodisch eine Liste der Empfängerinnen und Empfänger von Förderungsmassnahmen mit Angabe der entsprechenden Beitragshöhe und der Beitragsdauer veröffentlicht. Der Regierungsrat regelt die Einzelheiten durch Verordnung, insbesondere ab welcher Beitragshöhe eine Veröffentlichung erfolgt.\*
+
+<sup>6</sup> Die Namen der Empfängerinnen und Empfänger von Förderungsmassnahmen gemäss § 6 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^88], der Erleichterungssatz der entsprechenden Steuererleichterungen und die Dauer der Steuererleichterung unterstehen nicht dem Steuergeheimnis.\*
 
 ###### § 72 Finanzierung
 
@@ -766,7 +798,7 @@ beschliesst:
 
 <sup>1</sup> Die Zuständigkeit zum Entscheid über Wirtschaftsförderungsmassnahmen beurteilt sich nach den gesetzlichen Bestimmungen über die Ausgabenbefugnis.
 
-<sup>2</sup> Der Regierungsrat kann einzelne Kompetenzen im Vollzug der Wirtschaftsförderung der Wirtschaftsförderungsstelle durch Verordnung übertragen.
+<sup>2</sup> Der Regierungsrat kann durch Verordnung einzelne Kompetenzen im Vollzug der Wirtschaftsförderung der Fachstelle Standortförderung übertragen.\*
 
 ## 4.2. Tourismusförderung
 
@@ -804,7 +836,7 @@ beschliesst:
 
 ###### § 79 Organe
 
-<sup>1</sup> Die besonderen Organe zum Vollzug des Bundesrechts über die wirtschaftliche Landesversorgung[^86] sind:
+<sup>1</sup> Die besonderen Organe zum Vollzug des Bundesrechts über die wirtschaftliche Landesversorgung[^89] sind:
 
 - a) die Kantonale Zentralstelle für wirtschaftliche Landesversorgung;
 - b) die Gemeindestellen für wirtschaftliche Landesversorgung.
@@ -864,9 +896,9 @@ beschliesst:
 
 ###### § 86 Eichmeister oder Eichmeisterin
 
-<sup>1</sup> Der Eichmeister oder die Eichmeisterin leitet das Eichamt und vollzieht die Bundesgesetzgebung über das Messwesen[^87].
+<sup>1</sup> Der Eichmeister oder die Eichmeisterin vollzieht die Bundesgesetzgebung über das Messwesen[^90].\*
 
-<sup>2</sup> Er oder sie wird vom Regierungsrat für die Dauer von vier Jahren gewählt.
+<sup>2</sup> …\*
 
 ###### § 87 Rechtsschutz
 
@@ -898,8 +930,8 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat ist zuständig für:
 
-- a) den Erlass, die Änderung oder die Aufhebung von Normalarbeitsverträgen mit Mindestlöhnen gemäss Bundesrecht[^88]; und
-- b) den Entscheid über die Höhe und die Modalitäten des Entschädigungsanspruchs gemäss Artikel 9 der Verordnung zum Entsendegesetz.[^89]
+- a) den Erlass, die Änderung oder die Aufhebung von Normalarbeitsverträgen mit Mindestlöhnen gemäss Bundesrecht[^91]; und
+- b) den Entscheid über die Höhe und die Modalitäten des Entschädigungsanspruchs gemäss Artikel 9 der Verordnung zum Entsendegesetz.[^92]
 
 ## 6.3 Filmwesen
 
@@ -953,7 +985,7 @@ beschliesst:
 
 ###### § 96 Kantonaler Gebührentarif
 
-<sup>1</sup> Die übrigen Gebühren für behördliche Verrichtungen nach diesem Gesetz richten sich nach dem kantonalen Gebührentarif[^90].
+<sup>1</sup> Die übrigen Gebühren für behördliche Verrichtungen nach diesem Gesetz richten sich nach dem kantonalen Gebührentarif[^93].
 
 # 8. Strafbestimmungen
 
@@ -998,7 +1030,7 @@ beschliesst:
 
 ###### § 101 Verfahren und Rechtsschutz
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verfahren und der Rechtsschutz nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^91].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verfahren und der Rechtsschutz nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^94].
 
 <sup>2</sup> Vorbehalten bleiben besondere bundesrechtliche Verfahrensbestimmungen.
 
@@ -1070,12 +1102,98 @@ GS 2015, 57
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 08.03.2015 | 01.01.2016 | Erlass | Erstfassung | GS 2015, 57 |
+| 24.06.2020 | 01.01.2021 | Ingress | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 3 Abs. 1, l) | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 3 Abs. 1, n) | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 3 Abs. 1, o) | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 4 Abs. 3<sup>bis</sup> | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 11 Abs. 1<sup>bis</sup> | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 12 Abs. 3 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 12 Abs. 3<sup>bis</sup> | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | Titel 2.5. | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 37 | Sachüberschrift geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 37 Abs. 1 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 37 Abs. 2 | aufgehoben | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 38 | Sachüberschrift geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 38 Abs. 1 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 38 Abs. 2 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 38 Abs. 3 | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 65 | Sachüberschrift geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 65 Abs. 1 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 65 Abs. 2 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 65 Abs. 2, a) | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 65 Abs. 2, b) | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 65 Abs. 2, c) | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 65 Abs. 2, d) | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 65 Abs. 2<sup>bis</sup> | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 65 Abs. 5 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 67 | Sachüberschrift geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 67 Abs. 1, c) | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 67 Abs. 1, d) | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 67 Abs. 1, e) | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 67 Abs. 1<sup>bis</sup> | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 67 Abs. 3 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 69 Abs. 2 | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 70 Abs. 3 | aufgehoben | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 71 | Sachüberschrift geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 71 Abs. 1 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 71 Abs. 2 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 71 Abs. 3 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 71 Abs. 4 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 71 Abs. 5 | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 71 Abs. 6 | eingefügt | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 73 Abs. 2 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 86 Abs. 1 | geändert | GS 2020, 37 |
+| 24.06.2020 | 01.01.2021 | § 86 Abs. 2 | aufgehoben | GS 2020, 37 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.03.2015 | 01.01.2016 | Erstfassung | GS 2015, 57 |
+| Ingress | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 3 Abs. 1, l) | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 3 Abs. 1, n) | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 3 Abs. 1, o) | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 4 Abs. 3<sup>bis</sup> | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 11 Abs. 1<sup>bis</sup> | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 12 Abs. 3 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 12 Abs. 3<sup>bis</sup> | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| Titel 2.5. | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 37 | 24.06.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 37 |
+| § 37 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 37 Abs. 2 | 24.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 37 |
+| § 38 | 24.06.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 37 |
+| § 38 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 38 Abs. 2 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 38 Abs. 3 | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 65 | 24.06.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 37 |
+| § 65 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 65 Abs. 2 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 65 Abs. 2, a) | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 65 Abs. 2, b) | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 65 Abs. 2, c) | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 65 Abs. 2, d) | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 65 Abs. 2<sup>bis</sup> | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 65 Abs. 5 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 67 | 24.06.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 37 |
+| § 67 Abs. 1, c) | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 67 Abs. 1, d) | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 67 Abs. 1, e) | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 67 Abs. 1<sup>bis</sup> | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 67 Abs. 3 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 69 Abs. 2 | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 70 Abs. 3 | 24.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 37 |
+| § 71 | 24.06.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 37 |
+| § 71 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 71 Abs. 2 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 71 Abs. 3 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 71 Abs. 4 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 71 Abs. 5 | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 71 Abs. 6 | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 73 Abs. 2 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 86 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
+| § 86 Abs. 2 | 24.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 37 |
 
 [^1]: SR 220.
 [^2]: SR 221.214.1.
@@ -1089,15 +1207,15 @@ GS 2015, 57
 [^10]: SR 822.31.
 [^11]: SR 822.41.
 [^12]: SR 822.411.
-[^13]: SR 832.311.18.
-[^14]: SR 935.51.
-[^15]: SR 935.52.
-[^16]: SR 941.20.
-[^17]: SR 941.206.
-[^18]: SR 942.211.
-[^19]: SR 943.1.
-[^20]: SR 943.11.
-[^21]: SR 935.91.
+[^13]: SR 823.12.
+[^14]: SR 832.311.18.
+[^15]: SR 935.51.
+[^16]: SR 935.91.
+[^17]: SR 941.20.
+[^18]: SR 941.206.
+[^19]: SR 942.211.
+[^20]: SR 943.1.
+[^21]: SR 943.11.
 [^22]: BGS 111.1.
 [^23]: Bundesgesetzgebung über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 (SR 680 ff.).
 [^24]: Bundesgesetzgebung über das Gewerbe der Reisenden vom 23. März 2001 (SR 943.1 ff.).
@@ -1113,58 +1231,61 @@ GS 2015, 57
 [^34]: Bundesgesetzgebung über Massnahmen zur Bekämpfung der Schwarzarbeit (Bundesgesetz gegen die Schwarzarbeit, BGSA) vom 17. Juni 2005 (SR 822.41 ff.).
 [^35]: Bundesgesetz über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken vom 28. März 1934 (SR 832.311.18).
 [^36]: Verordnung über die Bekanntgabe von Preisen (Preisbekanntgabeverordnung, PBV) vom 11. Dezember 1978 (SR 942.211).
-[^37]: BGS 512.41.
-[^38]: Artikel 39 ff. des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 (SR 680); Artikel 45 ff. der Verordnung des EDI über alkoholische Getränke vom 29. November 2013 (SR 817.022.110).
-[^39]: Artikel 4 ff. der Verordnung des EDI über alkoholische Getränke vom 29. November 2013 (SR 817.022.110).
-[^40]: Artikel 23 ff. der Verordnung des EDI über alkoholische Getränke vom 29. November 2013 (SR 817.022.110).
-[^41]: Artikel 41 ff. der Verordnung des EDI über alkoholische Getränke vom 29. November 2013 (SR 817.022.110).
-[^42]: Artikel 99 ff. der Verordnung des EDI über alkoholische Getränke vom 29. November 2013 (SR 817.022.110).
-[^43]: Artikel 26 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
-[^44]: Artikel 46 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
-[^45]: Artikel 19 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
-[^46]: Artikel 44 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
-[^47]: Artikel 15 und 16 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
-[^48]: Artikel 20 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
-[^49]: Artikel 22 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
-[^50]: Artikel 35-39 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
-[^51]: Artikel 40-42 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) vom 10. Mai 2000 (SR 822.112).
-[^52]: Artikel 39 Absatz 3 des Eisenbahngesetzes (EBG) vom 20. Dezember 1957 (SR 742.101).
-[^53]: Artikel 27 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
-[^54]: Artikel 29 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
-[^55]: Gesetz über die öffentlichen Ruhetage vom 18. Mai 2014 (BGS 512.41).
-[^56]: Artikel 41 Absatz 1 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 (SR 680); und Artikel 11 Absatz 1 der Lebensmittelverordnung (LMV) vom 1. März 1995 (SR 817.02).
-[^57]: Artikel 26 und 26a der Verordnung 2 zum Arbeitsgesetz (ArGV 2) vom 2. Mai 2000 (SR 822.112); Artikel 39 des Eisenbahngesetzes (EBG) vom 20. Dezember 1957 (SR 742.101).
-[^58]: Artikel 41a Absatz 3 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 (SR 680).
-[^59]: Artikel 41 Absatz 1 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 (SR 680); Artikel 11 Absatz 1 der Lebensmittel- und Gebrauchsgegenständeverordnung (LGV) vom 23. November 2005 (SR 817.02).
-[^60]: Artikel 2 Absatz 1 des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923 (SR 935.51).
-[^61]: Artikel 3 Absatz 3 des Bundesgesetzes über Glücksspiele und Spielbanken (Spielbankengesetz, SBG) vom 18. Dezember 1998 (SR 935.52).
-[^62]: Bundesgesetzgebung über den Konsumkredit (KKG) vom 23. März 2001 (SR 221.214.1 ff.).
-[^63]: SR 822.11.
-[^64]: Artikel 86 der Verordnung 1 zum Arbeitsgesetz (ArGV 1) vom 10. Mai 2000 (SR 822.111).
+[^37]: Bundesgesetz über Geldspiele (Geldspielgesetz, BGS) vom 29. September 2017 (SR 935.51).
+[^38]: Bundesgesetz über die Beiträge an die Kosten der Kantone für die Kontrolle der Einhaltung der Stellenmeldepflicht (BKGS) vom 27. September 2019 (SR 823.12).
+[^39]: BGS 512.41.
+[^40]: Artikel 39 ff. des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 (SR 680); Artikel 45 ff. der Verordnung des EDI über alkoholische Getränke vom 29. November 2013 (SR 817.022.110).
+[^41]: Artikel 4 ff. der Verordnung des EDI über alkoholische Getränke vom 29. November 2013 (SR 817.022.110).
+[^42]: Artikel 23 ff. der Verordnung des EDI über alkoholische Getränke vom 29. November 2013 (SR 817.022.110).
+[^43]: Artikel 41 ff. der Verordnung des EDI über alkoholische Getränke vom 29. November 2013 (SR 817.022.110).
+[^44]: Artikel 99 ff. der Verordnung des EDI über alkoholische Getränke vom 29. November 2013 (SR 817.022.110).
+[^45]: Artikel 26 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
+[^46]: Artikel 46 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
+[^47]: Artikel 19 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
+[^48]: Artikel 44 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
+[^49]: Artikel 15 und 16 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
+[^50]: Artikel 20 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
+[^51]: Artikel 22 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
+[^52]: Artikel 35-39 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
+[^53]: Artikel 40-42 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) vom 10. Mai 2000 (SR 822.112).
+[^54]: Artikel 39 Absatz 3 des Eisenbahngesetzes (EBG) vom 20. Dezember 1957 (SR 742.101).
+[^55]: Artikel 27 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
+[^56]: Artikel 29 der Verordnung 2 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) vom 10. Mai 2000 (SR 822.112).
+[^57]: Gesetz über die öffentlichen Ruhetage vom 18. Mai 2014 (BGS 512.41).
+[^58]: Artikel 41 Absatz 1 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 (SR 680); und Artikel 11 Absatz 1 der Lebensmittelverordnung (LMV) vom 1. März 1995 (SR 817.02).
+[^59]: Artikel 26 und 26a der Verordnung 2 zum Arbeitsgesetz (ArGV 2) vom 2. Mai 2000 (SR 822.112); Artikel 39 des Eisenbahngesetzes (EBG) vom 20. Dezember 1957 (SR 742.101).
+[^60]: Artikel 41a Absatz 3 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 (SR 680).
+[^61]: Artikel 41 Absatz 1 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932 (SR 680); Artikel 11 Absatz 1 der Lebensmittel- und Gebrauchsgegenständeverordnung (LGV) vom 23. November 2005 (SR 817.02).
+[^62]: Artikel 28 des Bundesgesetzes über Geldspiele (BGS) vom 29. September 2017 (SR 935.51).
+[^63]: Artikel 41 Absatz 1 des Bundesgesetzes über Geldspiele (BGS) vom 29. September 2017 (SR 935.51).
+[^64]: Bundesgesetzgebung über den Konsumkredit (KKG) vom 23. März 2001 (SR 221.214.1 ff.).
 [^65]: SR 822.11.
-[^66]: SR 822.11.
+[^66]: Artikel 86 der Verordnung 1 zum Arbeitsgesetz (ArGV 1) vom 10. Mai 2000 (SR 822.111).
 [^67]: SR 822.11.
 [^68]: SR 822.11.
-[^69]: Artikel 7 Absatz 1 und 2 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 (SR 822.11).
-[^70]: Artikel 7 Absatz 3 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 (SR 822.11).
-[^71]: Artikel 19 Absatz 6 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 (SR 822.11).
-[^72]: Artikel 37 ff. des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 (SR 822.11).
-[^73]: Artikel 353 ff. der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2011 (SR 272).
-[^74]: Artikel 33 des Bundesgesetzes betreffend Arbeit in den Fabriken vom 18. Juni 1914 (SR 821.41).
-[^75]: BGS 124.11.
-[^76]: BGS 124.11.
-[^77]: §§ 92 ff. des Gesetzes über die Gerichtsorganisation (GO) vom 13. März 1977 (BGS 125.12).
+[^69]: SR 822.11.
+[^70]: SR 822.11.
+[^71]: Artikel 7 Absatz 1 und 2 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 (SR 822.11).
+[^72]: Artikel 7 Absatz 3 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 (SR 822.11).
+[^73]: Artikel 19 Absatz 6 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 (SR 822.11).
+[^74]: Artikel 37 ff. des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 (SR 822.11).
+[^75]: Artikel 353 ff. der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2011 (SR 272).
+[^76]: Artikel 33 des Bundesgesetzes betreffend Arbeit in den Fabriken vom 18. Juni 1914 (SR 821.41).
+[^77]: BGS 124.11.
 [^78]: BGS 124.11.
-[^79]: SR 272.
-[^80]: SR 272.
-[^81]: BGS 124.11.
-[^82]: SR 173.110.
+[^79]: §§ 92 ff. des Gesetzes über die Gerichtsorganisation (GO) vom 13. März 1977 (BGS 125.12).
+[^80]: BGS 124.11.
+[^81]: SR 272.
+[^82]: SR 272.
 [^83]: BGS 124.11.
-[^84]: § 6 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 1985 (BGS 614.11).
-[^85]: BGS 711.1.
-[^86]: Bundesgesetzgebung über die wirtschaftliche Landesversorgung (LVG) vom 8. Oktober 1982 (SR 531).
-[^87]: SR 941.292.
-[^88]: Artikel 360a ff. des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911 (SR 220).
-[^89]: Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV) vom 21. Mai 2003 (SR 823.201).
-[^90]: BGS 615.11.
-[^91]: BGS 124.11.
+[^84]: SR 173.110.
+[^85]: BGS 124.11.
+[^86]: § 6 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 1985 (BGS 614.11).
+[^87]: BGS 711.1.
+[^88]: BGS 614.11.
+[^89]: Bundesgesetzgebung über die wirtschaftliche Landesversorgung (LVG) vom 8. Oktober 1982 (SR 531).
+[^90]: SR 941.206.
+[^91]: Artikel 360a ff. des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911 (SR 220).
+[^92]: Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV) vom 21. Mai 2003 (SR 823.201).
+[^93]: BGS 615.11.
+[^94]: BGS 124.11.
