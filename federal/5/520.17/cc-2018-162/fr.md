@@ -5,667 +5,280 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/162"
 title: "Ordonnance du 2 mars 2018 sur l'État-major fédéral Protection de la population (OEMFP)"
 short: "OEMFP"
 lang: "fr"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/162/20180401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-162-20180401-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/162/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-162-20210101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’État-major fédéral Protection de la population
-
 520.17
+
+Ordonnance<br>sur l’État-major fédéral Protection de la population
 
 (OEMFP)
-du 2 mars 2018 (Etat le 1er avril 2018)
+
+du 2 mars 2018 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse,
-vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection de la
-population et sur la protection civile1,
-vu les art. 19, al. 3, et 20, al. 2, de la loi du 22 mars 1991 sur la radioprotection2,
+
+vu l’art. 7, al. 4, de la loi fédérale du 20 décembre 2019 sur la protection de la population <br>et sur la protection civile[^1],<br>vu les art. 19, al. 3, et 20, al. 2, de la loi du 22 mars 1991 sur la radioprotection[^2],<br>vu l’art. 55 de la loi du 28 septembre 2012 sur les épidémies[^3],[^4]
+
 arrête:
 
-Art. 1
+###### Art. 1 Objet
 
-Objet
+<sup>1</sup>
 
-1 La présente ordonnance règle:
+La présente ordonnance règle:
 
-a.
+- a. l’organisation de la Confédération pour la maîtrise d’événements de portée nationale concernant la protection de la population (événements);
+- b. la coordination et la collaboration entre la Confédération, les cantons et les tiers en matière de préparation et de maîtrise d’événements.
 
-l’organisation de la Confédération pour la maîtrise d’événements de portée
-nationale concernant la protection de la population (événements);
+<sup>2</sup> On entend par événements de portée nationale concernant la protection de la population des catastrophes et des situations d’urgence d’origine naturelle, technologique ou sociétale qui touchent ou menacent une grande partie de la population ou de ses bases d’existence. Ils peuvent concerner un ou plusieurs cantons, toute la Suisse ou d’autres pays.
 
-b.
+###### Art. 2 Principe
 
-la coordination et la collaboration entre la Confédération, les cantons et les
-tiers en matière de préparation et de maîtrise d’événements.
+<sup>1</sup> L’État-major fédéral Protection de la population (EMFP) est engagé dans le cadre de la préparation en vue d’événements et de la maîtrise de ceux-ci.
 
-2 On entend par événements de portée nationale concernant la protection de la popu-
+<sup>2</sup> Dans d’autres domaines relevant de la politique de sécurité, il peut assister d’autres organes et états-majors à l’échelon fédéral.
 
-lation des catastrophes et des situations d’urgence d’origine naturelle, technologique
-ou sociétale qui touchent ou menacent une grande partie de la population ou de ses
-bases d’existence. Ils peuvent concerner un ou plusieurs cantons, toute la Suisse ou
-d’autres pays.
-Art. 2
+###### Art. 3 Préparation
 
-Principe
+<sup>1</sup> L’EMFP établit des planifications préventives afin de garantir sa disponibilité opérationnelle.
 
-1 L’État-major fédéral Protection de la population (EMFP) est engagé dans le cadre
+<sup>2</sup> Il se prépare aux cas d’événements possibles et vérifie sa disponibilité opérationnelle au moyen d’exercices réguliers.
 
-de la préparation en vue d’événements et de la maîtrise de ceux-ci.
-2 Dans d’autres domaines relevant de la politique de sécurité, il peut assister d’autres
+###### Art. 4 Intervention en cas d’événement
 
-organes et états-majors à l’échelon fédéral.
-Art. 3
+<sup>1</sup>
 
-Préparation
+L’EMFP peut intervenir dans l’un ou plusieurs des cas suivants:
 
-1 L’EMFP établit des planifications préventives afin de garantir sa disponibilité
+- a. survenance d’un événement relevant de la Confédération;
+- b. demande de coordination à l’échelon fédéral de la part de plusieurs cantons touchés par un événement;
+- c. demande d’aide de la part d’un canton, d’un département, d’un office fédéral ou d’un exploitant d’infrastructures critiques pour maîtriser un événement;
+- d. ordre du Conseil fédéral.
 
-opérationnelle.
-2 Il se prépare aux cas d’événements possibles et vérifie sa disponibilité opération-
+<sup>2</sup>
 
-nelle au moyen d’exercices réguliers.
+Si un événement s’annonce ou survient, l’EMFP assume les tâches suivantes:
 
-RO 2018 1093
-1
-RS 520.1
-2
-RS 814.50
+- a. il assure l’échange d’informations et la coordination avec d’autres états-majors et organes de la Confédération et des cantons, les exploitants d’infrastructures critiques et les organes compétents à l’étranger;
+- b. il établit une vue d’ensemble de la situation en rassemblant des aperçus spécifiques et partiels et évalue celle-ci;
+- c. il élabore des bases de décision à l’attention du Conseil fédéral, du département ou de l’office fédéral compétent;
+- d. il coordonne l’expertise à l’échelon fédéral;
+- e. il coordonne l’engagement des ressources nationales et internationales.
 
-1
+###### Art. 5 Collaboration
 
-520.17
-Art. 4
+<sup>1</sup> La Confédération, les cantons et les exploitants d’infrastructures critiques collaborent en matière de préparation et de maîtrise d’événements.
 
-Protection de la population et protection civile
+<sup>2</sup>
 
-Intervention en cas d’événement
+Les membres de l’EMFP veillent à régler la collaboration avec:
 
-1 L’EMFP peut intervenir dans l’un ou plusieurs des cas suivants:
+- a. les autorités et organes nationaux et internationaux;
+- b. les exploitants d’infrastructures critiques;
+- c. les partenaires privés.
 
-a.
+<sup>3</sup> Chaque canton désigne un organe assurant le contact avec l’EMFP en ce qui concerne la préparation et un organe d’alarme pour les interventions.
 
-survenance d’un événement relevant de la Confédération;
+###### Art. 6 Organisation
 
-b.
+<sup>1</sup>
 
-demande de coordination à l’échelon fédéral de la part de plusieurs cantons
-touchés par un événement;
+L’EMFP se compose des éléments suivants:
 
-c.
+- a. une conférence des directeurs;
+- b. un élément de planification;
+- c. un élément d’intervention et d’appui;
+- d. un secrétariat.
 
-demande d’aide de la part d’un canton, d’un département, d’un office fédéral
-ou d’un exploitant d’infrastructures critiques pour maîtriser un événement;
+<sup>2</sup> Les membres permanents sont énumérés à l’annexe 1.
 
-d.
+<sup>3</sup> La composition de l’EMFP varie en fonction des événements; elle est complétée si nécessaire.
 
-ordre du Conseil fédéral.
+###### Art. 7 Conférence des directeurs
 
-2 Si un événement s’annonce ou survient, l’EMFP assume les tâches suivantes:
+<sup>1</sup>
 
-a.
+Sont représentés à la conférence des directeurs:
 
-il assure l’échange d’informations et la coordination avec d’autres étatsmajors et organes de la Confédération et des cantons, les exploitants
-d’infrastructures critiques et les organes compétents à l’étranger;
+- a. le porte-parole du Conseil fédéral;
+- b. les directeurs des offices et établissements fédéraux visés à l’annexe 1;
+- c. les chefs des organisations cantonales de conduite ou les chefs d’état-major de celles-ci;
+- d. les secrétaires généraux des conférences des gouvernements cantonaux;
+- e. le délégué au Réseau national de sécurité et le mandataire du Conseil fédéral pour le Service sanitaire coordonné.
 
-b.
+<sup>2</sup>
 
-il établit une vue d’ensemble de la situation en rassemblant des aperçus spécifiques et partiels et évalue celle-ci;
+Peuvent être invités aux séances:
 
-c.
+- a. les secrétaires généraux des départements concernés, les directeurs d’autres offices ou établissements fédéraux et des représentants d’autres organes fédéraux;
+- b. des représentants des cantons concernés;
+- c. des exploitants d’infrastructures critiques;
+- d. des experts.
 
-il élabore des bases de décision à l’attention du Conseil fédéral, du département ou de l’office fédéral compétent;
+<sup>3</sup> Suivant le cas, la composition en fonction de l’événement est fixée par le président de la conférence des directeurs, en accord avec les membres concernés.
 
-d.
+<sup>4</sup> Les membres de la conférence des directeurs coordonnent les propositions à adresser au Conseil fédéral. Ils conservent par ailleurs leurs compétences décisionnelles dans leur domaine.
 
-il coordonne l’expertise à l’échelon fédéral;
+<sup>5</sup> Ils veillent, dans les limites de leurs compétences, à la mise en œuvre des mesures prises par le Conseil fédéral ou les départements.
 
-e.
+<sup>6</sup> Chaque membre désigne son suppléant.
 
-il coordonne l’engagement des ressources nationales et internationales.
+<sup>7</sup> La conférence des directeurs définit les tâches et les responsabilités de l’EMFP ainsi que les procédures et les processus dans un règlement.
 
-Art. 5
+###### Art. 8 Présidence
 
-Collaboration
+<sup>1</sup> Le directeur de l’Office fédéral de la protection de la population (OFPP) assume la présidence de l’EMFP.
 
-1 La Confédération, les cantons et les exploitants d’infrastructures critiques collabo-
+<sup>2</sup> Il veille à la convocation de l’EMFP.
 
-rent en matière de préparation et de maîtrise d’événements.
-2 Les membres de l’EMFP veillent à régler la collaboration avec:
+<sup>3</sup> La conférence des directeurs désigne deux suppléants du président.
 
-a.
+<sup>4</sup> En cas d’événement, elle décide de l’attribution de la présidence.
 
-les autorités et organes nationaux et internationaux;
+###### Art. 9 Élément de planification
 
-b.
+<sup>1</sup> L’élément de planification se compose d’experts opérationnels des organes visés à l’annexe 1. D’autres experts peuvent être invités au besoin.
 
-les exploitants d’infrastructures critiques;
+<sup>2</sup> L’élément de planification coordonne les planifications préventives de l’EMFP.
 
-c.
+<sup>3</sup> Il veille à la préparation des bases de décision pour la conférence des directeurs.
 
-les partenaires privés.
+<sup>4</sup> La conférence des directeurs désigne les membres de l’élément de planification et un comité de pilotage de cet élément et de sa direction.
 
-3 Chaque canton désigne un organe assurant le contact avec l’EMFP en ce qui con-
+###### Art. 10 Élément d’intervention et d’appui
 
-cerne la préparation et un organe d’alarme pour les interventions.
-Art. 6
+<sup>1</sup>
 
-Organisation
+L’élément d’intervention et d’appui se compose:
 
-1 L’EMFP se compose des éléments suivants:
+- a. de la Centrale nationale d’alarme (CENAL);
+- b. de collaborateurs de l’OFPP et de membres de l’État-major CENAL du Conseil fédéral.
 
-a.
+<sup>2</sup> Des collaborateurs d’autres offices fédéraux peuvent être affectés à l’élément d’intervention et d’appui avec l’accord des organes supérieurs.
 
-une conférence des directeurs;
+<sup>3</sup> L’élément d’intervention et d’appui assure d’une part la communication entre tous les organes, états-majors et exploitants d’infrastructures critiques concernés et, d’autre part, le suivi coordonné de la situation. Il établit une vue d’ensemble de la situation et de l’évolution possible de celle-ci à l’intention de la conférence des directeurs.
 
-b.
+<sup>4</sup> Il est l’organe de contact de l’EMFP en cas d’événement.
 
-un élément de planification;
+<sup>5</sup>
 
-c.
+Les organes fédéraux et les cantons concernés informent l’élément d’intervention et d’appui:
 
-un élément d’intervention et d’appui;
+- a. lorsqu’un événement relevant de leurs compétences s’annonce ou survient;
+- b. au sujet de la situation actuelle et de son évolution;
+- c. au sujet des mesures prises ou prévues.
 
-d.
+###### Art. 11 Secrétariat
 
-un secrétariat.
+<sup>1</sup> L’OFPP exploite le secrétariat de l’EMFP.
 
-2 Les membres permanents sont énumérés à l’annexe 1.
+<sup>2</sup> Le secrétariat est responsable du fonctionnement ordinaire de l’EMFP.
 
-2
+<sup>3</sup> Il est l’organe de contact de l’EMFP en matière de préparation.
 
-État-major fédéral Protection de la population. O
+###### Art. 12 et 13[^5]
 
-520.17
+###### Art. 14 Information et permanence téléphonique
 
-3 La composition de l’EMFP varie en fonction des événements; elle est complétée si
+<sup>1</sup> L’EMFP veille à la mise à disposition des bases d’information et à la coordination entre la Confédération, les cantons et les tiers.
 
-nécessaire.
-Art. 7
+<sup>2</sup> En cas d’événement, l’EMFP, les départements et offices fédéraux compétents et les autres organes concernés peuvent exploiter une permanence téléphonique nationale.
 
-Conférence des directeurs
-
-1 Sont représentés à la conférence des directeurs:
-
-a.
-
-le porte-parole du Conseil fédéral;
-
-b.
-
-les directeurs des offices et établissements fédéraux visés à l’annexe 1;
-
-c.
-
-les chefs des organisations cantonales de conduite ou les chefs d’état-major
-de celles-ci;
-
-d.
-
-les secrétaires généraux des conférences des gouvernements cantonaux;
-
-e.
-
-le délégué au Réseau national de sécurité et le mandataire du Conseil fédéral
-pour le Service sanitaire coordonné.
-
-2 Peuvent être invités aux séances:
-
-a.
-
-les secrétaires généraux des départements concernés, les directeurs d’autres
-offices ou établissements fédéraux et des représentants d’autres organes
-fédéraux;
-
-b.
-
-des représentants des cantons concernés;
-
-c.
-
-des exploitants d’infrastructures critiques;
-
-d.
-
-des experts.
-
-3 Suivant le cas, la composition en fonction de l’événement est fixée par le président
-
-de la conférence des directeurs, en accord avec les membres concernés.
-4 Les membres de la conférence des directeurs coordonnent les propositions à adres-
-
-ser au Conseil fédéral. Ils conservent par ailleurs leurs compétences décisionnelles
-dans leur domaine.
-5 Ils veillent, dans les limites de leurs compétences, à la mise en œuvre des mesures
-
-prises par le Conseil fédéral ou les départements.
-6 Chaque membre désigne son suppléant.
-7 La conférence des directeurs définit les tâches et les responsabilités de l’EMFP
-
-ainsi que les procédures et les processus dans un règlement.
-Art. 8
-
-Présidence
-
-1 Le directeur de l’Office fédéral de la protection de la population (OFPP) assume la
-
-présidence de l’EMFP.
-2 Il veille à la convocation de l’EMFP.
-3 La conférence des directeurs désigne deux suppléants du président.
-4 En cas d’événement, elle décide de l’attribution de la présidence.
-
-3
-
-520.17
-
-Protection de la population et protection civile
-
-Art. 9
-
-Élément de planification
-
-1 L’élément de planification se compose d’experts opérationnels des organes visés à
-
-l’annexe 1. D’autres experts peuvent être invités au besoin.
-2 L’élément de planification coordonne les planifications préventives de l’EMFP.
-3 Il veille à la préparation des bases de décision pour la conférence des directeurs.
-4 La conférence des directeurs désigne les membres de l’élément de planification et
-
-un comité de pilotage de cet élément et de sa direction.
-Art. 10
-
-Élément d’intervention et d’appui
-
-1 L’élément d’intervention et d’appui se compose:
-
-a.
-
-de la Centrale nationale d’alarme (CENAL);
-
-b.
-
-de collaborateurs de l’OFPP et de membres de l’État-major CENAL du Conseil fédéral.
-
-2 Des
-
-collaborateurs d’autres offices fédéraux peuvent être affectés à l’élément
-d’intervention et d’appui avec l’accord des organes supérieurs.
-
-3 L’élément d’intervention et d’appui assure d’une part la communication entre tous
-
-les organes, états-majors et exploitants d’infrastructures critiques concernés et,
-d’autre part, le suivi coordonné de la situation. Il établit une vue d’ensemble de la
-situation et de l’évolution possible de celle-ci à l’intention de la conférence des
-directeurs.
-4 Il est l’organe de contact de l’EMFP en cas d’événement.
-5 Les organes fédéraux et les cantons concernés informent l’élément d’intervention
-
-et d’appui:
-a.
-
-lorsqu’un événement relevant de leurs compétences s’annonce ou survient;
-
-b.
-
-au sujet de la situation actuelle et de son évolution;
-
-c.
-
-au sujet des mesures prises ou prévues.
-
-Art. 11
-
-Secrétariat
-
-1 L’OFPP exploite le secrétariat de l’EMFP.
-2 Le secrétariat est responsable du fonctionnement ordinaire de l’EMFP.
-3 Il est l’organe de contact de l’EMFP en matière de préparation.
-
-Art. 12
-
-Dispositions en cas d’événement radiologique
-
-1 En cas d’augmentation présumée ou effective de la radioactivité, l’EMFP propose
-
-au Conseil fédéral, par l’intermédiaire du département compétent, les mesures à
-prendre.
-2 L’OFPP assume alors les tâches suivantes:
-
-4
-
-État-major fédéral Protection de la population. O
-
-520.17
-
-a.
-
-il prend les mesures nécessaires jusqu’à ce que l’EMFP soit opérationnel et
-ordonne des mesures immédiates de protection de la population en cas de
-danger imminent; il se fonde pour cela sur le concept des mesures à prendre
-en fonction des doses (CMD), conformément à l’annexe 2;
-
-b.
-
-il collecte les données et les informations afin d’établir la situation radiologique et assure leur évaluation afin de prendre des mesures de protection
-durant la phase aiguë;
-
-c.
-
-il alerte les autorités fédérales et cantonales et certains laboratoires spéciaux;
-
-d.
-
-il informe les autorités et la population;
-
-e.
-
-il prévient les organisations internationales et les États voisins, conformément aux traités en vigueur.
-
-3 En cas d’événement, l’EMFP dispose des services et moyens suivants:
-
-a.
-
-Office fédéral de météorologie et de climatologie (MétéoSuisse) pour les
-calculs de propagation, les données météorologiques actuelles et les prévisions relatives à la répartition des vents;
-
-b.
-
-l’organisation de prélèvement et de mesure;
-
-c.
-
-les éléments d’intervention du Département fédéral de la défense, de la protection de la population et des sports.
-
-Art. 13
-
-Dispositions en cas d’événement naturel
-
-1 L’Office fédéral de l’environnement, l’Office fédéral de la topographie, l’Institut
-
-fédéral de recherches sur la forêt, la neige et le paysage, le Service sismologique
-suisse, MétéoSuisse et l’OFPP coordonnent, au sein d’un comité de direction Intervention Dangers naturels, les activités des organes spécialisés.
-2 Ils mettent en place et exploitent à cette fin l’état-major spécialisé dangers naturels
-
-ainsi que la plate-forme commune d’information et le portail sur les dangers naturels. Ceux-ci sont à la disposition de l’EMFP et des cantons.
-Art. 14
-
-Information et permanence téléphonique
-
-1 L’EMFP veille à la mise à disposition des bases d’information et à la coordination
-
-entre la Confédération, les cantons et les tiers.
-2 En cas d’événement, l’EMFP, les départements et offices fédéraux compétents et
-
-les autres organes concernés peuvent exploiter une permanence téléphonique nationale.
-Art. 15
-
-Abrogation et modification d’autres actes
+###### Art. 15 Abrogation et modification d’autres actes
 
 L’abrogation et la modification d’autres actes sont réglées à l’annexe 3.
-Art. 16
 
-Entrée en vigueur
+###### Art. 16 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er avril 2018.
-5
-
-520.17
-
-Protection de la population et protection civile
+La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2018.
 
 Annexe 1
+
 (art. 6, al. 2)
 
-Membres permanents de l’EMFP
+# Membres permanents de l’EMFP
+
 Les membres permanents de l’EMFP sont:
-1.
 
-la Chancellerie fédérale;
-
-2.
-
-les unités suivantes du Département fédéral des affaires étrangères:
-2.1 le Centre de gestion des crises,
-2.2 le Domaine de direction Aide humanitaire et Corps suisse d’aide
-humanitaire;
-
-3.
-
-les unités suivantes du Département fédéral de l’intérieur:
-3.1 MétéoSuisse,
-3.2 l’Office fédéral de la santé publique,
-3.3 l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires;
-
-4.
-
-les unités suivantes du Département fédéral de justice et police:
-4.1 l’Office fédéral de la police,
-4.2 le Secrétariat d’État aux migrations;
-
-5.
-
-les unités suivantes du Département fédéral de la défense, de la protection de
-la population et des sports:
-5.1 l’OFPP,
-5.2 le Commandement des opérations de l’armée,
-5.3 le Service sanitaire coordonné,
-5.4 le Service de renseignement de la Confédération,
-5.5 l’Office fédéral de topographie;
-
-6.
-
-les unités suivantes du Département fédéral des finances:
-6.1 l’Administration fédérale des douanes,
-6.2 l’Organe de pilotage informatique de la Confédération;
-
-7.
-
-les unités suivantes du Département fédéral de l’économie, de la formation
-et de la recherche:
-7.1 l’Office fédéral de l’agriculture,
-7.2 l’Office fédéral pour l’approvisionnement économique du pays,
-7.3 l’Office fédéral du service civil3;
-
-8.
-
-les unités suivantes du Département fédéral de l’environnement, des transports, de l’énergie et de la communication:
-8.1 l’Office fédéral des transports,
-8.2 l’Office fédéral des routes,
-
-3
-
-6
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de
-l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-
-État-major fédéral Protection de la population. O
-
-8.3
-8.4
-8.5
-8.6
-
-520.17
-
-l’Office fédéral de l’aviation civile,
-l’Office fédéral de l’énergie,
-l’Office fédéral de la communication,
-l’Office fédéral de l’environnement;
-
-9.
-
-les établissements fédéraux suivants:
-9.1 l’Institut fédéral de recherche sur la forêt, la neige et le paysage,
-9.2 le Service sismologique suisse de l’École polytechnique fédérale de
-Zurich,
-9.3 l’Inspection fédérale de la sécurité nucléaire;
-
-10.
-
-les organes cantonaux suivants:
-10.1 la Conférence des gouvernements cantonaux,
-10.2 la Conférence des directrices et directeurs des départements cantonaux
-de justice et police,
-10.3 la Conférence gouvernementale des affaires militaires, de la protection
-civile et des sapeurs-pompiers,
-10.4 la Conférence des directeurs cantonaux de l’énergie,
-10.5 la Conférence suisse des directrices et directeurs cantonaux de la
-santé,
-10.6 quatre organisations cantonales de conduite;
-
-11.
-
-le Réseau national de sécurité.
-
-7
-
-520.17
-
-Protection de la population et protection civile
+- 1. la Chancellerie fédérale;
+- 2.
+  les unités suivantes du Département fédéral des affaires étrangères:
+  - 2.1 le Centre de gestion des crises,
+  - 2.2 le Domaine de direction Aide humanitaire et Corps suisse d’aide humanitaire;
+- 3.
+  les unités suivantes du Département fédéral de l’intérieur:
+  - 3.1 MétéoSuisse,
+  - 3.2 l’Office fédéral de la santé publique,
+  - 3.3 l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires;
+- 4.
+  les unités suivantes du Département fédéral de justice et police:
+  - 4.1 l’Office fédéral de la police,
+  - 4.2 le Secrétariat d’État aux migrations;
+- 5.
+  les unités suivantes du Département fédéral de la défense, de la protection de la population et des sports:
+  - 5.1 l’OFPP,
+  - 5.2 le Commandement des opérations de l’armée,
+  - 5.3 le Service sanitaire coordonné,
+  - 5.4 le Service de renseignement de la Confédération,
+  - 5.5 l’Office fédéral de topographie;
+- 6.
+  les unités suivantes du Département fédéral des finances:
+  - 6.1 l’Administration fédérale des douanes,
+  - 6.2 l’Organe de pilotage informatique de la Confédération;
+- 7.
+  les unités suivantes du Département fédéral de l’économie, de la formation et de la recherche:
+  - 7.1 l’Office fédéral de l’agriculture,
+  - 7.2 l’Office fédéral pour l’approvisionnement économique du pays,
+  - 7.3 l’Office fédéral du service civil[^6];
+- 8.
+  les unités suivantes du Département fédéral de l’environnement, des transports, de l’énergie et de la communication:
+  - 8.1 l’Office fédéral des transports,
+  - 8.2 l’Office fédéral des routes,
+  - 8.3 l’Office fédéral de l’aviation civile,
+  - 8.4 l’Office fédéral de l’énergie,
+  - 8.5 l’Office fédéral de la communication,
+  - 8.6 l’Office fédéral de l’environnement;
+- 9.
+  les établissements fédéraux suivants:
+  - 9.1 l’Institut fédéral de recherche sur la forêt, la neige et le paysage,
+  - 9.2 le Service sismologique suisse de l’École polytechnique fédérale de Zurich,
+  - 9.3 l’Inspection fédérale de la sécurité nucléaire;
+- 10.
+  les organes cantonaux suivants:
+  - 10.1 la Conférence des gouvernements cantonaux,
+  - 10.2 la Conférence des directrices et directeurs des départements cantonaux de justice et police,
+  - 10.3 la Conférence gouvernementale des affaires militaires, de la protection civile et des sapeurs-pompiers,
+  - 10.4 la Conférence des directeurs cantonaux de l’énergie,
+  - 10.5 la Conférence suisse des directrices et directeurs cantonaux de la santé,
+  - 10.6 quatre organisations cantonales de conduite;
+- 11. le Réseau national de sécurité.
 
 Annexe 2
-(art. 12, al. 2, let. a)
-
-Concept des mesures à prendre en fonction des doses
-1.
-
-L’OFPP se fonde sur le CMD pour ordonner des mesures de protection
-destinées à restreindre le risque pour la santé de la population en cas
-d’événement provoquant une augmentation de la radioactivité.
-
-2.
-
-Des mesures strictes sont prises aussitôt après le début de l’événement; elles
-peuvent être assouplies par la suite si la situation le permet. Les mesures
-sont vérifiées au titre d’un contrôle d’efficacité, corrélées dans le cadre du
-CMD avec les bilans de dose les plus récents et, selon la nécessité ou la pertinence, adaptées aux nouvelles données.
-
-3.
-
-La valeur primaire qui sert de base pour ordonner les mesures de protection
-est la dose prévisible en l’absence de mesures de protection, à savoir la dose
-individuelle effective – ou dose à la thyroïde – de la population la plus exposée.
-Parmi les principaux facteurs de décision, il faut relever notamment:
-– la dose économisée et la dose restante;
-– le temps disponible;
-– la praticabilité des mesures;
-– les effets secondaires de certaines mesures;
-– l’évolution ultérieure possible de la situation radiologique;
-– la situation générale.
-
-4.
-
-Pour chacune des mesures de protection entrant principalement en ligne de
-compte, un seuil de dose est prévu. Si la dose prévisible est supérieure à la
-dose seuil, la mesure de protection prévue doit être prise si c’est possible et
-raisonnable. On tiendra compte à cet égard des facteurs de décision visés au
-ch. 3.
-
-5.
-
-Les doses seuils sont:
-
-8
-
-Mesure de protection
-
-Dose*
-
-Dose seuil
-
-Temps
-d’intégration
-
-Séjour dans la maison pour les enfants,
-adolescents et femmes enceintes
-Séjour protégé
-(dans la maison, la cave ou l’abri)
-Evacuation à titre préventif ou séjour
-protégé
-Prise de comprimés d’iode
-
-E
-
-1 mSv
-
-2 jours
-
-E
-
-10 mSv
-
-2 jours
-
-E
-
-100 mSv
-
-2 jours
-
-Hthy, inh, iod
-
-50 mSv
-
-2 jours
-
-520.17
-
-État-major fédéral Protection de la population. O
-
-Mesure de protection
-
-* E
-Hthy, inh, iod
-
-Dose*
-
-Dose seuil
-
-Temps
-d’intégration
-
-Dose effective due à l’irradiation externe et à l’inhalation à l’air libre
-Dose à la thyroïde due à l’inhalation d’iode radioactif
-Par dose, il faut entendre dans tous les cas la dose prévisible susceptible d’être atteinte dans les deux jours suivant l’événement par
-exposition ou incorporation sans la mesure de protection entrant en
-ligne de compte.
-
-6.
-
-Une dose seuil de 100 mSv au maximum (dose effective) s’applique de
-manière générale pour les mesures de protection non mentionnées dans le
-tableau ci-dessus.
-
-7.
-
-Une interdiction de récolte et de mise en pâture est ordonnée à titre préventif
-dans les zones pour lesquelles des mesures prévues au ch. 5 ont été prises
-ainsi que dans celles qui sont situées dans la direction du vent jusqu’à la
-frontière nationale et jusqu’à l’arc alpin. Les autres mesures relèvent de la
-législation sur les denrées alimentaires.
-
-9
-
-520.17
-
-Protection de la population et protection civile
 
 Annexe 3
+
 (art. 15)
 
-Abrogation et modification d’autres actes
+# Abrogation et modification d’autres actes
+
 I
-L’ordonnance du 20 octobre 2010 sur les interventions ABCN4 est abrogée.
+
+L’ordonnance du 20 octobre 2010 sur les interventions ABCN[^7] est abrogée.
+
 II
-Les ordonnances ci-après sont modifiées comme suit:
-…5
 
-4
-5
+## Les ordonnances ci-après sont modifiées comme suit:
 
-10
+…[^8]
 
-[RO 2010 5395, 2015 195 annexe ch. 3, 2017 4261 annexe 11 ch. 3]
-Les mod. peuvent être consultées au RO 2018 1093.
+[^1]: RS 520.1
+[^2]: RS 814.50
+[^3]: RS 818.101
+[^4]: Nouvelle teneur selon l’annexe 3 ch. II 5 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
+[^5]: Abrogés par l’annexe 3 ch. II 5 de l’O du 11 nov. 2020 sur la protection de la population, avec effet au 1er janv. 2021 (RO 2020 5087).
+[^6]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^7]: [RO 2010 5395, 2015 195 annexe ch. 3, 2017 4261 annexe 11 ch. 3]
+[^8]: Les mod. peuvent être consultées au RO 2018 1093.
