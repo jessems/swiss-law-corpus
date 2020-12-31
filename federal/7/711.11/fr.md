@@ -4,88 +4,58 @@ sr: "711.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/931_941_1102"
 title: "Ordonnance du 17 mai 1972 sur les arrondissements fédéraux d'estimation"
 lang: "fr"
-version: "1997-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/931_941_1102/19970101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-931_941_1102-19970101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/931_941_1102/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1972-931_941_1102-20210101-fr-xml-9.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les arrondissements fédéraux d’estimation
-
 711.11
 
-du 17 mai 1972 (Etat le 1er janvier 1997)
+Ordonnance <br>sur les arrondissements fédéraux d’estimation
+
+du 17 mai 1972 (État le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse,
-vu l’art. 58 de la loi fédérale du 20 juin 19301 sur l’expropriation,
+
+vu l’art. 58 de la loi fédérale du 20 juin 1930[^1] sur l’expropriation,
+
 arrête:
 
-Art. 1
+###### Art. 1
+
 Le territoire de la Confédération comprend les arrondissements d’estimation suivants:
-1er arrondissement: Les cantons de Genève et Vaud (Nyon, Rolle, Aubonne,
-Morges, Lausanne, La Vallée);
-2e arrondissement:
 
-Les cantons de Vaud (Avenches, Cossonay, Echallens, Grandson, Lavaux, Moudon, Orbe, Oron, Payerne, Pays-d’Enhaut,
-Vevey, Yverdon) et Fribourg (communes de langue française);
+- 1<sup>er</sup> arrondissement:[^2] le canton de Genève et les districts suivants du canton de Vaud: Nyon, Morges, Lausanne, Ouest lausannois;
+- 2<sup>e</sup> arrondissement:[^3] les districts suivants du canton de Vaud: Jura-Nord vaudois, Gros-de-Vaud, Broye-Vully, Lavaux-Oron, Riviera‑Pays‑d’Enhaut et les communes francophones du canton de Fribourg;
+- 3<sup>e</sup> arrondissement:[^4] le district d’Aigle dans le canton de Vaud et les communes francophones du Valais;
+- 4<sup>e</sup> arrondissement:[^5] les communes germanophones du Valais;
+- 5<sup>e</sup> arrondissement:[^6] le canton de Neuchâtel, les communes francophones du canton de Berne et le canton du Jura (sans Ederswiler);
+- 6<sup>e</sup> arrondissement:[^7] les communes germanophones des cantons de Berne et de Fribourg;
+- 7<sup>e</sup> arrondissement:[^8] les cantons de Bâle-Ville, Bâle-Campagne et Soleure (sans Olten-Gösgen) ainsi que la commune d’Ederswiler dans le canton du Jura;
+- 8<sup>e</sup> arrondissement:[^9] le canton d’Argovie et Olten-Gösgen dans le canton de Soleure;
+- 9<sup>e</sup> arrondissement:[^10] les cantons de Lucerne, Obwald, Nidwald, Uri, Zoug, Glaris et Schwytz;
+- 10<sup>e</sup> arrondissement: le canton de Zurich;
+- 11<sup>e</sup> arrondissement: les cantons de Schaffhouse, Thurgovie, Saint-Gall, Appenzell Rh.-Ext. et Appenzell Rh.-Int.;
+- 12<sup>e</sup> arrondissement: le canton des Grisons (sans les vals Mesocco, Bregaglia et Poschiavo);
+- 13<sup>e</sup> arrondissement:[^11] le canton du Tessin et les cercles suivants du canton des Grisons: Misox, Bergell et Puschlav.
 
-3e arrondissement:
+###### Art. 2
 
-Les cantons de Vaud (Aigle) et du Valais (communes de
-langue française);
+La présente ordonnance entre en vigueur le 1<sup>er</sup> août 1972.
 
-4e arrondissement:
+# Disposition transitoire de la modification du 19 août 2020[^12]
 
-Le canton du Valais (communes de langue allemande);
+Les procédures d’expropriation ouvertes avant l’entrée en vigueur de la présente modification et qui sont encore pendantes au moment de l’entrée en vigueur sont menées à terme par l’arrondissement d’estimation conformément à l’ancien droit.
 
-5e arrondissement:
-
-Les cantons de Neuchâtel, Berne (communes de langue française) et du Jura (à l’exception d’Ederswiler);2
-
-6e arrondissement:
-
-Les cantons de Berne et Fribourg (communes de langue allemande);3
-
-7e arrondissement:
-
-Les cantons de Bâle-Ville, Bâle-Campagne, Soleure (à
-l’exception d’Olten-Gösgen) et du Jura (Ederswiler);4
-
-8e arrondissement:
-
-Les cantons d’Argovie et de Soleure (Olten-Gösgen);
-
-9e arrondissement:
-
-Les cantons de Lucerne, Unterwald-le-Haut, Unterwald-leBas, Uri, Zoug, Glaris et Schwyz;
-
-10e arrondissement: Le canton de Zurich;
-11e arrondissement: Les cantons de Schaffhouse, Thurgovie, Saint-Gall, Appenzell
-Rh.-Ext. et Appenzell Rh.-Int.;
-RO 1972 941
-1
-RS 711
-2
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 1803).
-3
-Nouvelle teneur selon le ch. I de l’O du 25 sept. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1995 4888).
-4
-Nouvelle teneur selon le ch. I de l’O du 25 sept. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1995 4888).
-
-1
-
-711.11
-
-Expropriation
-
-12e arrondissement: Le canton des Grisons (sans les vals Mesocco, Bregaglia et
-Poschiavo);
-13e arrondissement: Les cantons du Tessin et des Grisons (vals Mesocco, Bregaglia
-et Poschiavo).
-Art. 2
-La présente ordonnance entre en vigueur le 1er août 1972.
-
-2
+[^1]: RS 711
+[^2]: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^3]: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^4]: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^5]: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^6]: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^7]: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^8]: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^9]: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^10]: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^11]: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^12]: RO 2020 3995
