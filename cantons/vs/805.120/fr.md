@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/101094/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ fixant les coûts facturables et les
 contributions résiduelles des pouvoirs
 publics pour les structures de soins de jour
 ou de nuit
-du 18.12.2019 (état 01.01.2020)
+du 02.12.2020 (état 01.01.2021)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 alinéa 3 de la Constitution cantonale;
@@ -24,7 +24,7 @@ vu la loi fédérale sur l’assurance-maladie du 18 mars 1994 (LAMal), en parti
 vu l’ordonnance du Département fédéral de l’intérieur sur les prestations
 dans l’assurance obligatoire des soins en cas de maladie du 29 septembre
 1995 (OPAS);
-vu la loi sur les soins de longue durée du 14 septembre 2011;
+vu la loi sur les soins de longue durée du 14 septembre 2011 (LSLD);
 vu l’ordonnance sur la planification et le financement des soins de longue
 durée du 15 octobre 2014;
 sur la proposition du département en charge de la santé,
@@ -55,7 +55,7 @@ de longue durée.
 805.120
 Art. 2
 
-Coûts facturables 2020
+Coûts facturables 2021
 
 Pour les structures de soins de jour ou de nuit, les coûts facturables pour
 les prestations de soins s’élèvent, par jour, à:
@@ -92,17 +92,17 @@ Art. 3
 Fr. 16.00
 Fr. 30.00
 Fr. 49.00
-Fr. 67.00
-Fr. 87.00
-Fr. 103.00
-Fr. 122.50
-Fr. 141.50
-Fr. 162.00
-Fr. 181.50
-Fr. 199.50
-Fr. 231.50
+Fr. 67.50
+Fr. 87.50
+Fr. 103.50
+Fr. 123.00
+Fr. 142.00
+Fr. 162.50
+Fr. 182.00
+Fr. 200.00
+Fr. 232.00
 
-Contributions résiduelles 2020
+Contributions résiduelles 2021
 
 Pour les structures de soins de jour ou de nuit, les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par jour, à:
 1
@@ -138,15 +138,15 @@ plus de 220 minutes de soins requis:
 Fr. 6.40
 Fr. 10.80
 Fr. 20.20
-Fr. 28.60
-Fr. 39.00
-Fr. 45.40
-Fr. 55.30
-Fr. 64.70
-Fr. 75.60
-Fr. 85.50
-Fr. 93.90
-Fr. 116.30
+Fr. 29.10
+Fr. 39.50
+Fr. 45.90
+Fr. 55.80
+Fr. 65.20
+Fr. 76.10
+Fr. 86.00
+Fr. 94.40
+Fr. 116.80
 
 805.120
 Art. 4
@@ -162,13 +162,13 @@ Le département en charge de la santé est chargé de l’exécution du pré sen
 
 Tableau des modifications par date de décision
 Décision
-18.12.2019
+02.12.2020
 
 4
 
 Entrée en
 vigueur
-01.01.2020
+01.01.2021
 
 Elément
 
@@ -181,7 +181,7 @@ Acte législatif
 première
 version
 
-RO/AGS 2020-003
+RO/AGS 2020-124
 
 805.120
 
@@ -192,11 +192,11 @@ Décision
 
 Acte législatif
 
-18.12.2019
+02.12.2020
 
 Entrée en
 vigueur
-01.01.2020
+01.01.2021
 
 Modification
 
@@ -205,6 +205,6 @@ Source publication
 première
 version
 
-RO/AGS 2020-003
+RO/AGS 2020-124
 
 5

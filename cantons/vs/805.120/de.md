@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/101094/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ betreffend die Festsetzung der fakturierbaren
 Kosten und der Restbeiträge der öffentlichen
 Hand für die Tages- oder
 Nachtpflegestrukturen
-vom 18.12.2019 (Stand 01.01.2020)
+vom 02.12.2020 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -24,7 +24,8 @@ eingesehen das Bundesgesetz über die Krankenversicherung vom 18.
 März 1994 (KVG), insbesondere Artikel 25a;
 eingesehen der Verordnung des Eidgenössischen Departements des Innern über Leistungen in der obligatorischen Krankenpflegeversicherung
 vom 29. September 1995 (KLV);
-eingesehen das Gesetz über die Langzeitpflege vom 14. September 2011;
+eingesehen das Gesetz über die Langzeitpflege vom 14. September 2011
+(GLP);
 eingesehen die Verordnung über die Planung und die Finanzierung der
 Langzeitpflege vom 15. Oktober 2014;
 auf Antrag des für die Gesundheit zuständigen Departements,
@@ -42,10 +43,10 @@ b)
 
 die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21
 Absatz 2 der Verordnung über die Planung und die Finanzierung der
-Langzeitpflege vom 15. Oktober 2014, und
+Langzeitpflege, und
 die Restfinanzierung der öffentlichen Hand an den Pflegekosten der
 im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4
-der Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15. Oktober 2014.
+der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -54,7 +55,7 @@ der Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15.
 805.120
 Art. 2
 
-Fakturierbare Kosten 2020
+Fakturierbare Kosten 2021
 
 Für die die Tages- oder Nachtpflegestrukturen betragen die fakturierbaren
 Kosten für die Pflegeleistungen pro Tag:
@@ -81,8 +82,8 @@ bei einem Pflegebedarf von 81 bis 100 Minuten:
 Fr. 16.00
 Fr. 30.00
 Fr. 49.00
-Fr. 67.00
-Fr. 87.00
+Fr. 67.50
+Fr. 87.50
 
 f)
 g)
@@ -102,15 +103,15 @@ bei einem Pflegebedarf von mehr als 220 Minuten:
 
 Art. 3
 
-Fr. 103.00
-Fr. 122.50
-Fr. 141.50
-Fr. 162.00
-Fr. 181.50
-Fr. 199.50
-Fr. 231.50
+Fr. 103.50
+Fr. 123.00
+Fr. 142.00
+Fr. 162.50
+Fr. 182.00
+Fr. 200.00
+Fr. 232.00
 
-Restbeitrag 2020
+Restbeitrag 2021
 
 Für die die Tages- oder Nachtpflegestrukturen betragen die Restbeiträge
 der öffentlichen Hand an den Pflegekosten pro Tag:
@@ -133,7 +134,7 @@ bei einem Pflegebedarf von 61 bis 80 Minuten:
 Fr. 6.40
 Fr. 10.80
 Fr. 20.20
-Fr. 28.60
+Fr. 29.10
 
 2
 
@@ -152,7 +153,7 @@ bei einem Pflegebedarf von 181 bis 200 Minuten:
 bei einem Pflegebedarf von 201 bis 220 Minuten:
 bei einem Pflegebedarf von mehr als 220 Minuten:
 
-Fr. 39.00
+Fr. 39.50
 
 g)
 h)
@@ -163,13 +164,13 @@ l)
 
 Art. 4
 
-Fr. 45.40
-Fr. 55.30
-Fr. 64.70
-Fr. 75.60
-Fr. 85.50
-Fr. 93.90
-Fr. 116.30
+Fr. 45.90
+Fr. 55.80
+Fr. 65.20
+Fr. 76.10
+Fr. 86.00
+Fr. 94.40
+Fr. 116.80
 
 Schlussbestimmungen
 
@@ -182,12 +183,12 @@ Das für die Gesundheit zuständigen Departements wird mit der Ausführung diese
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-18.12.2019
+02.12.2020
 
 4
 
 Inkrafttreten
-01.01.2020
+01.01.2021
 
 Element
 Erlass
@@ -196,7 +197,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-003
+RO/AGS 2020-124
 
 805.120
 
@@ -205,15 +206,15 @@ Element
 Erlass
 
 Beschluss
-18.12.2019
+02.12.2020
 
 Inkrafttreten
-01.01.2020
+01.01.2021
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-003
+RO/AGS 2020-124
 
 5
