@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/48784/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -332,9 +332,8 @@ fiscale;
 f) toute autre attribution conférée par la législation.
 Commissions
 
-Art. 29 Au Service des contributions sont adjointes :
-a) la Commission des recours en matière d'impôts;
-b) la commission d'estimation en matière d'impôts.
+Art. 29 La commission d'estimation en matière d'impôts est adjointe au
+Service des contributions.16)
 
 Direction
 
@@ -1290,9 +1289,9 @@ Art. 88 1 Un office des poursuites et faillites est tenu dans chaque district.
 
 172.111
 3 Les offices ont leur siège à Delémont, à Porrentruy et à Saignelégier.
-4 La
+4
 
-législation fixe les attributions et le fonctionnement des offices des
+La législation fixe les attributions et le fonctionnement des offices des
 poursuites et faillites.
 Registre de
 l'engagement
@@ -1450,9 +1449,8 @@ e) toute autre attribution conférée par la législation.
 Conseil de la
 santé publique
 
-Art. 97 Au Service de la santé publique sont adjoints :
-a) le Conseil de la santé publique;
-b) la commission du service médical et dentaire scolaire.
+Art. 9717) Le Conseil de la santé publique est adjoint au Service de la
+santé publique.
 
 27
 
@@ -1575,7 +1573,7 @@ Art. 105 Les tâches que la législation confie à un département sont
 exercées par le département qui comprend l’unité administrative
 compétente à raison de la matière ou, à défaut, par celui défini par le
 Gouvernement, conformément à l'article 32, alinéa 1, de la loi
-d'organisation du Gouvernement et de l'administration cantonale1).
+d'organisation du Gouvernement et de l'administration cantonale 1).
 
 Abrogation du
 droit en vigueur
@@ -1610,7 +1608,7 @@ RSJU 611
 
 RS 220
 RSJU 921.11
-6) Toutes les dispositions sauf l'article 75, lettre j : 1er août 2016
+6) Toutes les dispositions sauf l'article 75, lettre j : 1 er août 2016
 Article 75, lettre j : 1er janvier 2017
 7) RS 210
 8) Nouvelle teneur selon le ch. I du décret du 23 novembre 2016, en vigueur depuis le
@@ -1625,6 +1623,10 @@ Article 75, lettre j : 1er janvier 2017
 14) Nouvelle teneur selon le ch. I du décret du 2 octobre 2019, en vigueur depuis le
 1er janvier 2020
 15) Abrogée par le ch. I du décret du 2 octobre 2019, en vigueur depuis le 1 er janvier 2020
+16) Nouvelle teneur selon le ch. I du décret du 18 décembre 2019, en vigueur depuis le
+1er janvier 2021
+17) Nouvelle teneur selon le ch. I du décret du 2 septembre 2020, en vigueur depuis le
+1er janvier 2021
 5)
 
 31
