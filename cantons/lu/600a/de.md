@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2017-12-30"
-source: "https://www.lexfind.ch/tolv/184744/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Steuerung der Finanzen und
 Leistungen
 (FLV)
-vom 17. Dezember 2010 (Stand 30. Dezember 2017)
+vom 17. Dezember 2010 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2, 33
@@ -180,16 +180,16 @@ d.
 e.
 f.
 g.
-h.
-i.
+h. *
+i. *
 k.
 
 3 Kultur, Sport und Freizeit, Kirche
 4 Gesundheit
 5 Soziale Sicherheit
 6 Verkehr
-7 Umweltschutz und Raumordnung
-8 Volkswirtschaft
+7 Umwelt und Naturgefahren
+8 Volkswirtschaft und Raumordnung
 9 Finanzen und Steuern
 
 § 9
@@ -1181,6 +1181,8 @@ Titel 2.0
 § 4 Abs. 1
 §5
 §8
+§ 8 Abs. 1, h.
+§ 8 Abs. 1, i.
 § 9 Abs. 2
 § 10 Abs. 2
 § 12
@@ -1226,6 +1228,8 @@ Beschlussdatum
 19.12.2017
 19.12.2017
 30.08.2011
+24.03.2020
+24.03.2020
 19.12.2017
 30.04.2013
 19.12.2017
@@ -1271,6 +1275,8 @@ Inkrafttreten
 30.12.2017
 30.12.2017
 01.09.2011
+01.01.2021
+01.01.2021
 30.12.2017
 01.06.2013
 30.12.2017
@@ -1318,6 +1324,8 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -1361,6 +1369,8 @@ G 2017-119
 G 2017-119
 G 2017-119
 G 2011 235
+G 2020-021
+G 2020-021
 G 2017-119
 G 2013 187
 G 2017-119
@@ -1444,6 +1454,8 @@ Beschlussdatum
 19.12.2017
 19.12.2017
 19.12.2017
+24.03.2020
+24.03.2020
 
 Inkrafttreten
 01.01.2011
@@ -1489,6 +1501,8 @@ Inkrafttreten
 30.12.2017
 30.12.2017
 30.12.2017
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -1534,6 +1548,8 @@ Titel 2.0
 § 14 Abs. 5
 § 55 Abs. 1, f.
 Anhang 1
+§ 8 Abs. 1, h.
+§ 8 Abs. 1, i.
 
 Änderung
 Erstfassung
@@ -1579,6 +1595,8 @@ geändert
 geändert
 aufgehoben
 Inhalt geändert
+geändert
+geändert
 
 Fundstelle G
 G 2010 371
@@ -1624,6 +1642,8 @@ G 2017-119
 G 2017-119
 G 2017-119
 G 2017-119
+G 2020-021
+G 2020-021
 
 Nr. 600a-A1
 
