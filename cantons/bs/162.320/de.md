@@ -3,17 +3,19 @@ jurisdiction: "BS"
 number: "162.320"
 title: "Verordnung betreffend vorzeitige Pensionierung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.320/versions/4766/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.320/versions/5092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4595"
 format: "lexwork"
 ---
 
 162.320
 
-Verordnung betreffend vorzeitige Pensionierung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt
+Verordnung betreffend vorzeitige Pensionierung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt \*
 
-Vom 15. August 2006 (Stand 1. Januar 2016)
+(Verordnung betreffend vorzeitige Pensionierung, VvP)
+
+Vom 15. August 2006 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -33,9 +35,9 @@ beschliesst:
 
 <sup>1</sup> Die vorzeitige Pensionierung auf Veranlassung des Arbeitgebers kann nur erfolgen, wenn die betroffene Stelle aufgehoben wird und die Zuweisung eines anderen, der Ausbildung und den Fähigkeiten entsprechenden Aufgabengebietes nicht möglich ist.
 
-<sup>2</sup> Lehnt die Mitarbeiterin oder der Mitarbeiter die Annahme des gemäss Abs. 1 angebotenen Aufgabengebietes ab, wird eine Kündigung wegen Stellenaufhebung gemäss § 30 Abs. 2 lit. b Personalgesetz verfügt.
+<sup>2</sup> Lehnt die Mitarbeiterin oder der Mitarbeiter die Annahme des gemäss Abs. 1 angebotenen Aufgabengebietes ab oder ist sie oder er mit der vorzeitigen Pensionierung nicht einverstanden, wird eine Kündigung wegen Stellenaufhebung gemäss § 30 Abs. 2 lit. b Personalgesetz verfügt. \*
 
-<sup>3</sup> Weigert sich die Mitarbeiterin bzw. der Mitarbeiter, sich vorzeitig pensionieren zu lassen, so verfügt die zuständige Behörde die vorzeitige Pensionierung.
+<sup>3</sup> … \*
 
 ###### § 3 Vorzeitige Pensionierung in gegenseitigem Einvernehmen \*
 
@@ -117,16 +119,22 @@ KB 19.08.2006
 | 22.12.2015 | 01.01.2016 | § 4 | Titel geändert | KB 30.12.2015 |
 | 22.12.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | KB 30.12.2015 |
 | 22.12.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | KB 30.12.2015 |
+| 15.12.2020 | 01.01.2021 | Erlasstitel | geändert | KB 19.12.2020 |
+| 15.12.2020 | 01.01.2021 | § 2 Abs. 2 | geändert | KB 19.12.2020 |
+| 15.12.2020 | 01.01.2021 | § 2 Abs. 3 | aufgehoben | KB 19.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.08.2006 | 01.05.2006 | Erstfassung | KB 19.08.2006 |
+| Erlasstitel | 15.12.2020 | 01.01.2021 | geändert | KB 19.12.2020 |
 | § 1 Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
 | § 1 Abs. 1, lit. a) | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
 | § 1 Abs. 1, lit. b) | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
 | § 1 Abs. 1, lit. c) | 22.12.2015 | 01.01.2016 | eingefügt | KB 30.12.2015 |
+| § 2 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | KB 19.12.2020 |
+| § 2 Abs. 3 | 15.12.2020 | 01.01.2021 | aufgehoben | KB 19.12.2020 |
 | § 3 | 22.12.2015 | 01.01.2016 | Titel geändert | KB 30.12.2015 |
 | § 3 Abs. 2 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
 | § 3 Abs. 3 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
