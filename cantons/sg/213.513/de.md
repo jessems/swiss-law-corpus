@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2020"
+title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2021"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/75104/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Lohnansätze für die Volksschul-Lehrpersonen
-im Jahr 2020
-vom 3. Dezember 2019 (Stand 1. Januar 2020)
+im Jahr 2021
+vom 8. Dezember 2020 (Stand 1. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,16 +26,16 @@ Art. 1
 
 Lohnansätze
 
-Für den Lohn der Volksschul-Lehrpersonen im Jahr 2020 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
+Für den Lohn der Volksschul-Lehrpersonen im Jahr 2021 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
 1
 
 1
 2
 
 sGS 213.51.
-In Vollzug ab 1. Januar 2020.
+In Vollzug ab 1. Januar 2021.
 
-nGS 2019-090
+nGS 2020-101
 
 213.513
 
@@ -47,16 +47,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2019-090
+2020-101
 
 Erlassdatum Vollzugsbeginn
-03.12.2019
-01.01.2020
+08.12.2020
+01.01.2021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-03.12.2019
-01.01.2020
+08.12.2020
+01.01.2021
 Erlass
 
 2
@@ -65,15 +65,12 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2019-090
+2020-101
 
-
-
-nGS 2019-090
-
+213.513
 Anhang
 
-Lohnansätze der Volksschul-Lehrpersonen im Jahr 2020
+Lohnansätze der Volksschul-Lehrpersonen im Jahr 2021
 1. Jahreslohn (inkl. 13. Monatslohn)
 Oberstufe
 Integrierte
@@ -220,11 +217,7 @@ Kindergarten oder Regelklasse)
 
 der LK 1 und 2 auf den Betrag der LK 3 erhöht.
 
-sGS_213-513__nGS_2019-090.indd 3
-
-30.12.19 09:54
-
-nGS 2019-090
+213.513
 2. Lohnzulagen
 Klassenlehrerzulage Kindergarten / Primarschule
 Klassenlehrerzulage Oberstufe / Kleinklassen
@@ -242,8 +235,4 @@ für in der Schweiz wohnhafte Kinder:
 – Ausbildungszulage3’360.00
 Geburtszulage1’360.00
 4. Ausserordentliche Leistungsprämien
-Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2019.
-
-sGS_213-513__nGS_2019-090.indd 4
-
-30.12.19 09:54
+Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2020.
