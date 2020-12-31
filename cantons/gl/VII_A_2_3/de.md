@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII A/2/3"
 title: "Verordnung zum Einführungsgesetz zum Geoinformationsgesetz"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/38760/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/243474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7600"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII A/2/3
 Verordnung zum Einführungsgesetz zum
 Geoinformationsgesetz
 (Kantonale Geoinformationsverordnung, kGeoIV)
-Vom 21. August 2012 (Stand 1. Juni 2018)
+Vom 21. August 2012 (Stand 1. Januar 2021)
 
 Der Regierungsrat,
 gestützt auf das Einführungsgesetz zum Geoinformationsgesetz (EG
@@ -364,7 +364,7 @@ Die Zugangsberechtigungsstufen der Geobasisdaten des kantonalen und
 kommunalen Rechts und anderen Geodaten des Kantons und der Gemeinden sind in den Anhängen 2 und 3 festgelegt. *
 3
 Für den Zugang zu den Zugangsberechtigungsstufen A, B und C gelten die
-Bestimmungen nach den Artikeln 22–24 der Geoinformationsverordnung 1)
+Bestimmungen nach den Artikeln 22–24 der Geoinformationsverordnung2)
 sinngemäss. *
 1
 
@@ -376,18 +376,19 @@ Die Nutzung von Geodaten wird generell ohne Einwilligung zugelassen,
 wenn der Zugang gemäss Artikel 23 gewährt werden kann.
 2
 Die Nutzung kann befristet werden, wenn Aktualitätsverlust zu einer Gefährdung führen könnte.
-3
-Die Einwilligung kann hinsichtlich Zweck, Intensität oder Dauer beschränkt
-werden. *
 1
 
-1)
+2)
 
 6
 
 SR 510.620
 
 VII A/2/3
+Die Einwilligung kann hinsichtlich Zweck, Intensität oder Dauer beschränkt
+werden. *
+3
+
 Art. 25
 
 Verweigerung der Einwilligung
@@ -410,7 +411,7 @@ Art. 27
 
 Nutzungsvorschriften
 
-…… *
+…*
 Bei Geodaten der Zugangsberechtigungsstufe A wird grundsätzlich die
 freie Nutzung und Weitergabe gewährt. Die freie Nutzung und Weitergabe ist
 in den Anhängen 1–3 festgelegt. *
@@ -419,8 +420,7 @@ Für die freie Nutzung und Weitergabe gelten folgende Nutzungsbestimmungen: *
 a.
 die Daten dürfen nicht-kommerziell und kommerziell genutzt werden;
 b.
-die Daten dürfen Dritten zu den gleichen Bedingungen weitergegeben
-werden;
+die Daten dürfen Dritten zu den gleichen Bedingungen weitergegeben werden;
 c.
 eine Quellenangabe soll in geeigneter Weise angebracht werden.
 1c
@@ -431,7 +431,7 @@ Die Nutzenden sind für die Einhaltung der Nutzungsbestimmungen verantwortlich. 
 2
 Die Nutzenden haben die Vorschriften zum Datenschutz einzuhalten.
 3
-…… *
+…*
 1
 
 1a
@@ -440,21 +440,13 @@ Art. 28
 
 Weitergabe an Dritte
 
-…… *
-…… *
-3
-…… *
-1
-2
-
 Art. 29
 
 Vertragliche Regelungen
 
 Vertragliche Regelungen des Zugangs zu Geodaten sowie von deren Nutzung und Weitergabe dürfen von den Bestimmungen der Artikel 23-26 abweichen, wenn sie:
 a.
-Schutzvorschriften bezüglich der Nutzung von Geodaten enthalten, die
-mindestens gleichwertig sind;
+Schutzvorschriften bezüglich der Nutzung von Geodaten enthalten, die mindestens gleichwertig sind;
 b.
 die Gleichbehandlung im Wettbewerb gewährleisten.
 1
@@ -470,7 +462,7 @@ Werden Geodaten widerrechtlich genutzt und kann die nachträgliche
 Einwilligung nicht erteilt werden, so ordnet das zuständige Departement die
 Vernichtung der Daten oder die Einziehung der Datenträger an.
 2
-Es verfügt die Vernichtung oder Einziehung unabhängig von einer allfälli gen strafrechtlichen Verfolgung.
+Es verfügt die Vernichtung oder Einziehung unabhängig von einer allfälligen strafrechtlichen Verfolgung.
 1
 
 10. Geodienste
@@ -482,9 +474,11 @@ Die Geodaten werden durch folgende Geodienste zugänglich und nutzbar
 gemacht:
 a.
 durch Darstellungsdienste: alle Geodaten der Zugangsberechtigungsstufe A;
-b. * durch Download-Dienste: die in den Anhängen 1–3 bezeichneten Geodaten.
+b. *
+durch Download-Dienste: die in den Anhängen 1–3 bezeichneten
+Geodaten.
 2
-…… *
+…*
 3
 Geometadaten werden durch Suchdienste zugänglich gemacht.
 4
@@ -506,8 +500,7 @@ vernetzter Suchdienst für Geodienste nach Artikel 31;
 c.
 vernetzter Zugang zu den Geodaten;
 d.
-Dienst für die Transformation zwischen den amtlichen und anderen
-geodätischen Bezugssystemen und -rahmen.
+Dienst für die Transformation zwischen den amtlichen und anderen geodätischen Bezugssystemen und -rahmen.
 2
 Weitere Geodienste können vom Kanton angeboten werden.
 1
@@ -527,7 +520,7 @@ die Zugriffsberechtigungen für diese Personendaten eingehalten werden.
 Diese Regelung betrifft Name, Vorname, Aliasname, Allianzname, Zustelladresse, eidgenössischer Gebäudeidentifikator (EGID) und eidgenössischer
 Wohnungsidentifikator (EWID). *
 2
-…… *
+…*
 1a
 
 Art. 34
@@ -595,14 +588,14 @@ Projekts an ihre Projektpartnerinnen und -partner weitergeben.
 Bei der Weitergabe von Geodaten gehen alle Verpflichtungen der Behörde
 zusätzlich auf die empfangenden Dritten über.
 3
-Geodaten dürfen mit der Angabe der Quelle und dem Verweis auf die Nut zungsbedingungen weitergegeben werden. *
+Geodaten dürfen mit der Angabe der Quelle und dem Verweis auf die Nutzungsbedingungen weitergegeben werden. *
 1
 
 12a. Kataster der öffentlich-rechtlichen
 Eigentumsbeschränkungen (ÖREB-Kataster) *
 Art. 38a * Organisation des ÖREB-Katasters
 Führung und Betrieb des ÖREB-Kataster richten sich nach den Bestimmungen des Bundesrechts, insbesondere nach der Verordnung über den
-Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen 1).
+Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen3).
 2
 Die Abteilung Raumentwicklung und Geoinformation ist die katasterverantwortliche Stelle.
 3
@@ -632,11 +625,11 @@ einzutragen. Der Kataster ist laufend zu aktualisieren.
 Der Eintrag in den Kataster entfaltet keine Rechtswirkung.
 1
 
-1)
-
-10
+3)
 
 SR 510.622.4
+
+10
 
 VII A/2/3
 Art. 38d * Kosten
@@ -656,12 +649,10 @@ Art. 39
 
 Gebühren *
 
-Die Gebührenerhebung richtet sich nach der Geodatengebührenverordnung1). Wo der Bund für einen bestimmten Bereich einen Gebührentarif für
+Die Gebührenerhebung richtet sich nach der Geodatengebührenverordnung4). Wo der Bund für einen bestimmten Bereich einen Gebührentarif für
 den Bezug von Geodaten festlegt, gilt dieser auch für die Gebührenerhebung gestützt auf das EG GeoIG. *
-2
-…… *
-3
-…… *
+2–3
+…*
 1
 
 14. Schlussbestimmungen
@@ -675,13 +666,13 @@ dieser Verordnung gewährt. Verweist die Verordnung auf technische Normen
 und Vorgaben, die beim Inkrafttreten noch nicht bestehen, so gilt die Übergangsfrist ab dem Zeitpunkt, in dem diese den Fachstellen zur Verfügung
 stehen.
 2
-…… *
+…*
 1
 
 Art. 41
 1
 
-1)
+4)
 
 Inkrafttreten
 
@@ -1167,6 +1158,46 @@ eingefügt
 
 SBE 2018 10
 
+20.10.2020
+
+01.01.2021
+
+Anhang 1
+
+Inhalt geändert
+
+SBE 2020 30
+
+20.10.2020
+
+01.01.2021
+
+Anhang 2
+
+Inhalt geändert
+
+SBE 2020 30
+
+20.10.2020
+
+01.01.2021
+
+Anhang 3
+
+Inhalt geändert
+
+SBE 2020 30
+
+20.10.2020
+
+01.01.2021
+
+Anhang 4
+
+Inhalt geändert
+
+SBE 2020 30
+
 13
 
 VII A/2/3
@@ -1595,6 +1626,16 @@ Inhalt geändert
 
 SBE 2018 10
 
+Anhang 1
+
+20.10.2020
+
+01.01.2021
+
+Inhalt geändert
+
+SBE 2020 30
+
 Anhang 2
 
 14.05.2013
@@ -1615,6 +1656,16 @@ Inhalt geändert
 
 SBE 2018 10
 
+Anhang 2
+
+20.10.2020
+
+01.01.2021
+
+Inhalt geändert
+
+SBE 2020 30
+
 Anhang 3
 
 14.05.2013
@@ -1634,6 +1685,16 @@ Anhang 3
 Inhalt geändert
 
 SBE 2018 10
+
+Anhang 3
+
+20.10.2020
+
+01.01.2021
+
+Inhalt geändert
+
+SBE 2020 30
 
 Anhang 4
 
@@ -1645,10 +1706,87 @@ eingefügt
 
 SBE 2018 10
 
+Anhang 4
+
+20.10.2020
+
+01.01.2021
+
+Inhalt geändert
+
+SBE 2020 30
+
 15
 
 VII A/2/3 – Anhang 1
 Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons1
+
+7 Grundbuch: Grundstücksbezeichnung, Grundstücksbeschreibung, Eigentümer,
+Eigentumsform, Erwerbsdatum
+8 Grundbuch: übrige Daten gemäss eGRISDM
+14 Strassenverkehrszählung regionales und lokales Netz
+17 Inventar der historischen Verkehrswege der Schweiz regional und lokal
+23 Übrige Biotope
+von regionaler und lokaler Bedeutung
+26 Kantonales Inventar der Auengebiete
+von nationaler, regionaler und lokaler Bedeutung
+27 Kantonales Inventar der Hoch- und Übergangsmoore
+von nationaler, regionaler und lokaler Bedeutung
+28 Kantonales Inventar der Flachmoore
+von nationaler, regionaler und lokaler Bedeutung
+29 Kantonales Inventar der Amphibienlaichgebiete
+von nationaler, regionaler und lokaler Bedeutung
+51 Plan für das Grundbuch (amtliche Vermessung)
+52 Basisplan-AV-CH (amtliche Vermessung)
+54 Fixpunkte LFP2, HFP2, LFP3, HFP3 (amtliche Vermessung)
+55 Bodenbedeckung (amtliche Vermessung)
+56 Einzelobjekte (amtliche Vermessung)
+57 Höhen (amtliche Vermessung)
+58 Nomenklatur (amtliche Vermessung)
+59 Liegenschaften (amtliche Vermessung)
+
+Zuständige kantonale Verwaltungsbehörde
+[kantonale Fachstelle]
+
+GS III B/6/4
+
+Grundbuchamt
+
+nein
+
+GS III B/6/4 Art. 1, 3
+GS VII C/11/1 Art. 83
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS IV G/1/3 Art. 3
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS IV G/1/3 Art. 3
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS IV G/1/3 Art. 3
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS IV G/1/3 Art. 3
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS IV G/1/3 Art. 3
+GS VII A/2/5 Art. 5
+GS VII A/2/5 Art. 5
+GS VII A/2/5 Art. 5
+GS VII A/2/5 Art. 5
+GS VII A/2/5 Art. 5
+GS VII A/2/5 Art. 5
+GS VII A/2/5 Art. 5
+GS VII A/2/5 Art. 5
+
+Grundbuchamt
+nein
+Hauptabt. Tiefbau
+teilweise
+FS Denkmalpflege und Ortsbildschutz teilweise
 
 B
 A
@@ -1657,26 +1795,11 @@ A
 X
 X
 
-X
-X
-
 Abt. Umweltschutz und Energie
 
 teilweise
 
 A
-
-X
-
-X
-
-Abt. Umweltschutz und Energie
-
-teilweise
-
-A
-
-X
 
 X
 
@@ -1688,6 +1811,12 @@ A
 
 X
 
+Abt. Umweltschutz und Energie
+
+teilweise
+
+A
+
 X
 
 Abt. Umweltschutz und Energie
@@ -1698,8 +1827,6 @@ A
 
 X
 
-X
-
 Abt. Umweltschutz und Energie
 
 teilweise
@@ -1708,8 +1835,6 @@ A
 
 X
 
-X
-
 FS Vermessung
 FS Vermessung
 FS Vermessung
@@ -1746,88 +1871,15 @@ X
 X
 X
 
-X
-X
-X
-X
-X
-X
-X
-X
-
-GS III B/6/4
-
-Grundbuchamt
-
-GS III B/6/4 Art. 1, 3
-GS VII C/11/1 Art. 83
-GS IV G/1/1 Art. 9
-GS IV G/1/2 Art. 12
-23 Übrige Biotope von regionaler und lokaler Bedeutung
-GS IV G/1/1 Art. 9
-GS IV G/1/2 Art. 12
-GS IV G/1/3 Art. 3
-26 Kantonales Inventar der Auengebiete von nationaler, regionaler und lokaler
-GS IV G/1/1 Art. 9
-Bedeutung
-GS IV G/1/2 Art. 12
-GS IV G/1/3 Art. 3
-27 Kantonales Inventar der Hoch- und Übergangsmoore von nationaler, regionaler und GS IV G/1/1 Art. 9
-lokaler Bedeutung
-GS IV G/1/2 Art. 12
-GS IV G/1/3 Art. 3
-28 Kantonales Inventar der Flachmoore von nationaler, regionaler und lokaler
-GS IV G/1/1 Art. 9
-Bedeutung
-GS IV G/1/2 Art. 12
-GS IV G/1/3 Art. 3
-29 Kantonales Inventar der Amphibienlaichgebiete von nationaler, regionaler und lokaler GS IV G/1/1 Art. 9
-Bedeutung
-GS IV G/1/2 Art. 12
-GS IV G/1/3 Art. 3
-51 Plan für das Grundbuch (amtliche Vermessung)
-GS VII A/2/5 Art. 5
-52 Basisplan-AV-CH (amtliche Vermessung)
-GS VII A/2/5 Art. 5
-54 Fixpunkte LFP2, HFP2, LFP3, HFP3 (amtliche Vermessung)
-GS VII A/2/5 Art. 5
-55 Bodenbedeckung (amtliche Vermessung)
-GS VII A/2/5 Art. 5
-56 Einzelobjekte (amtliche Vermessung)
-GS VII A/2/5 Art. 5
-57 Höhen (amtliche Vermessung)
-GS VII A/2/5 Art. 5
-58 Nomenklatur (amtliche Vermessung)
-GS VII A/2/5 Art. 5
-59 Liegenschaften (amtliche Vermessung)
-GS VII A/2/5 Art. 5
 1 Gemäss Verordnung über Geoinformation (GeoIV), Anhang 1, Katalog der Geobasisdaten des Bundesrechts, Spalte «Zuständige Stelle»
-
-nein
 
 A
 
 ÖREB-Kataster
 
-Grundbuchamt
-nein
-Hauptabt. Tiefbau
-teilweise
-FS Denkmalpflege und Ortsbildschutz teilweise
-
-Zuständige kantonale Verwaltungsbehörde
-[kantonale Fachstelle]
-
-Zugangsberech–
-tigungsstufe
-
+Freie Nutzung
+und Weitergabe;
 Download-Dienst
-
-7 Grundbuch: Grundstücksbezeichnung, Grundstücksbeschreibung, Eigentümer,
-Eigentumsform, Erwerbsdatum
-8 Grundbuch: übrige Daten gemäss eGRISDM
-14 Strassenverkehrszählung regionales und lokales Netz
-17 Inventar der historischen Verkehrswege der Schweiz regional und lokal
 
 Kantonale gesetzliche Grundlage
 
@@ -1839,11 +1891,11 @@ ID
 Bezeichnung Geobasisdatensatz
 Bund
 
-Freie Nutzung
-und Weitergabe
+Zugangsberechtigungsstufe
 
 1. Katalog, Zuständigkeiten
 
+67 Velowegnetze
 68 Fruchtfolgeflächen
 69 Richtpläne der Kantone
 73 Nutzungsplanung (kantonal/kommunal)
@@ -1861,189 +1913,6 @@ und Weitergabe
 129 Kommunale Entwässerungsplanung GEP
 130 Gewässerschutzbereiche
 131 Grundwasserschutzzonen
-
-FS Vermessung
-FS Vermessung
-FS Vermessung
-FS Vermessung
-FS Vermessung
-Abt. Umweltschutz und Energie
-
-nein
-nein
-nein
-nein
-nein
-nein
-
-A
-A
-A
-A
-A
-C
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-Hauptabt. Tiefbau
-
-teilweise
-
-A
-
-X
-
-X
-
-FS Raumentwicklung
-
-nein
-
-A
-
-X
-
-X
-
-FS Raumentwicklung
-[FS Raumentwicklung]
-[FS Raumentwicklung]
-FS Raumentwicklung
-FS Wanderwege
-
-nein
-ja
-ja
-teilweise
-teilweise
-
-A
-A
-A
-A
-A
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-FS Naturgefahren
-
-nein
-
-A
-
-X
-
-X
-
-Strassenverkehrs- und Schifffahrtsamt nein
-Abt. Umweltschutz und Energie
-nein
-
-A
-B
-
-X
-
-X
-
-Abt. Umweltschutz und Energie
-
-nein
-
-A
-
-X
-
-X
-
-Abt. Umweltschutz und Energie
-
-nein
-
-A
-
-X
-
-X
-
-Abt. Umweltschutz und Energie
-
-nein
-
-A
-
-X
-
-X
-
-Abt. Umweltschutz und Energie
-
-nein
-
-A
-
-X
-
-X
-
-Abt. Umweltschutz und Energie
-
-nein
-
-A
-
-X
-
-X
-
-[Abt. Umweltschutz und Energie]
-Abt. Umweltschutz und Energie
-[Abt. Umweltschutz und Energie]
-
-ja
-nein
-ja
-
-A
-A
-A
-
-X
-X
-X
-
-X
-X
-X
-
-Zuständige kantonale Verwaltungsbehörde
-[kantonale Fachstelle]
-
-ÖREB-Kataster
-
-Download-Dienst
-
-67 Velowegnetze
 
 GS VII A/2/5 Art. 5
 GS VII A/2/5 Art. 5
@@ -2081,8 +1950,154 @@ GS VIII B/21/1 Art. 4
 GS VIII B/21/1 Art. 4
 GS VIII B/21/1 Art. 9
 
+FS Vermessung
+FS Vermessung
+FS Vermessung
+FS Vermessung
+FS Vermessung
+Abt. Umweltschutz und Energie
+
+nein
+nein
+nein
+nein
+nein
+nein
+
+A
+A
+A
+A
+A
+B
+
+X
+X
+X
+X
+X
+
+Hauptabt. Tiefbau
+
+teilweise
+
+A
+
+X
+
+FS Raumentwicklung
+
+nein
+
+A
+
+X
+
+FS Raumentwicklung
+[FS Raumentwicklung]
+[FS Raumentwicklung]
+FS Raumentwicklung
+FS Wanderwege
+
+nein
+ja
+ja
+teilweise
+teilweise
+
+A
+A
+A
+A
+A
+
+X
+X
+X
+X
+X
+
+Abt. Wald und Naturgefahren
+
+nein
+
+A
+
+X
+
+Strassenverkehrs- und Schifffahrtsamt nein
+Abt. Umweltschutz und Energie
+nein
+
+A
+B
+
+X
+
+Abt. Umweltschutz und Energie
+
+nein
+
+A
+
+X
+
+Abt. Umweltschutz und Energie
+
+nein
+
+A
+
+X
+
+Abt. Umweltschutz und Energie
+
+nein
+
+A
+
+X
+
+Abt. Umweltschutz und Energie
+
+nein
+
+A
+
+X
+
+Abt. Umweltschutz und Energie
+
+nein
+
+A
+
+X
+
+[Abt. Umweltschutz und Energie]
+Abt. Umweltschutz und Energie
+[Abt. Umweltschutz und Energie]
+
+ja
+nein
+ja
+
+A
+A
+A
+
+X
+X
+X
+
+ÖREB-Kataster
+
+Zuständige kantonale Verwaltungsbehörde
+[kantonale Fachstelle]
+
 Freie Nutzung
-und Weitergabe
+und Weitergabe;
+Download-Dienst
 
 60 Gebäudeadressen (amtliche Vermessung)
 61 Dauernde Bodenverschiebungen (amtliche Vermessung)
@@ -2093,27 +2108,29 @@ und Weitergabe
 
 Kantonale gesetzliche Grundlage
 
-Kommunale
-Zuständigkeit
-(vgl. Ziffer 2)
+Zugangsberechtigungsstufe
 
 ID
 Bezeichnung Geobasisdatensatz
 Bund
 
-Zugangsberech–
-tigungsstufe
+Kommunale
+Zuständigkeit
+(vgl. Ziffer 2)
 
 VII A/2/3 – Anhang 1
 
 X
-
 X
 
 X
 
+X
+
+145 Lärmempfindlichkeitsstufen (in Nutzungszonen)
+151 Rebbaukataster
 153 Landwirtschaftliche Kulturflächen
-154 Gebietsüberwachung Schadorganismen
+154 Gebietsüberwachung besonders gefährlicher Schadorganismen
 157 Statische Waldgrenzen
 159 Waldabstandslinien
 160 Waldreservate
@@ -2128,11 +2145,6 @@ X
 184 Kantonale Ausnahmetransportrouten
 
 ÖREB-Kataster
-
-145 Lärmempfindlichkeitsstufen (in Nutzungszonen)
-151 Rebbaukataster
-
-Download-Dienst
 
 141 Grundwasseraustritte, -fassungen und -anreicherungsanlagen
 144 Lärmbelastungskataster für Haupt- und übrige Strassen
@@ -2149,11 +2161,11 @@ GS VIII B/1/3 Art. 10
 GS VIII B/1/4/1 Art. 2
 GS VII B/1/1 Art. 15, 21
 GS IX D/1/1 Art. 2
-GS IX D/1/2 Art. 3a
+GS IX D/1/2 Art. 4
 GS IX D/1/1 Art. 2
-GS IX D/1/2 Art. 3a
+GS IX D/1/2 Art. 4
 GS IX D/1/1 Art. 2
-GS IX D/1/2 Art. 3a
+GS IX D/1/2 Art. 4
 GS IX E/1/1 Art. 9
 GS VII B/1/1 Art. 53
 GS IX E/1/1 Art. 20
@@ -2173,8 +2185,12 @@ GS VII E/1/2/1 Art. 1b
 GS VII D/11/1 Art. 3 Abs. 1
 GS VII D/11/4 Art. 1a
 
+Zuständige kantonale Verwaltungsbehörde
+[kantonale Fachstelle]
+
 Freie Nutzung
-und Weitergabe
+und Weitergabe;
+Download-Dienst
 
 132 Grundwasserschutzareale
 134 Wasserqualität (weitere Erhebungen)
@@ -2185,6 +2201,18 @@ und Weitergabe
 
 Kantonale gesetzliche Grundlage
 
+Zugangsberechtigungsstufe
+
+ID
+Bezeichnung Geobasisdatensatz
+Bund
+
+Kommunale
+Zuständigkeit
+(vgl. Ziffer 2)
+
+VII A/2/3 – Anhang 1
+
 Abt. Umweltschutz und Energie
 Abt. Umweltschutz und Energie
 Abt. Umweltschutz und Energie
@@ -2210,18 +2238,6 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-
 Abt. Umweltschutz und Energie
 Abt. Umweltschutz und Energie
 
@@ -2230,9 +2246,6 @@ nein
 
 A
 A
-
-X
-X
 
 X
 X
@@ -2249,9 +2262,6 @@ A
 X
 X
 
-X
-X
-
 Abt. Landwirtschaft
 
 nein
@@ -2260,15 +2270,11 @@ A
 
 X
 
-X
-
 Abt. Landwirtschaft
 
 nein
 
 A
-
-X
 
 X
 
@@ -2288,13 +2294,9 @@ X
 X
 X
 
-X
-X
-X
-
 Abt. Wald und Naturgefahren
-FS Naturgefahren
-FS Naturgefahren
+Abt. Wald und Naturgefahren
+Abt. Wald und Naturgefahren
 Abt. Jagd und Fischerei
 
 nein
@@ -2312,18 +2314,11 @@ X
 X
 X
 
-X
-X
-X
-X
-
 Abt. Jagd und Fischerei
 
 nein
 
 A
-
-X
 
 X
 
@@ -2338,15 +2333,11 @@ B
 
 X
 
-X
-
 Abt. Umweltschutz und Energie
 
 nein
 
 A
-
-X
 
 X
 
@@ -2357,31 +2348,20 @@ A
 X
 
 X
-
-Zuständige kantonale Verwaltungsbehörde
-[kantonale Fachstelle]
-
-Kommunale
-Zuständigkeit
-(vgl. Ziffer 2)
-
-ID
-Bezeichnung Geobasisdatensatz
-Bund
-
-Zugangsberech–
-tigungsstufe
-
-VII A/2/3 – Anhang 1
+X
+X
 
 X
 
 X
 X
+X
 
-188 Kantonales Inventar der Kulturgüter von regionaler und lokaler Bedeutung
-189 Kantonales Inventar der Trockenwiesen und -weiden von nationaler, regionaler und
-lokaler Bedeutung
+187 Pärke von nationaler Bedeutung
+188 Kantonales Inventar der Kulturgüter
+von regionaler und lokaler Bedeutung
+189 Kantonales Inventar der Trockenwiesen und -weiden
+von nationaler, regionaler und lokaler Bedeutung
 190 Gewässerraum
 191 Planung der Revitalisierung von Gewässern
 192 Planung und Berichterstattung der Sanierung Wasserkraft
@@ -2389,6 +2369,27 @@ lokaler Bedeutung
 195 Ruhezonen für Wildtiere (inkl. Routennetz)
 199 Nutzungseinschränkungen bei belasteten Böden
 210 Lage und angrenzende Bereiche gemäss Störfallverordnung (Erhebungen der Kt.)
+
+GS IX E/1/1 Art. 4 Abs. 1
+GS IX E/1/2 Art. 2 Abs. 1
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS IV G/1/3 Art. 3
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS IV G/1/3 Art. 3
+GS VIII B/21/1 Art. 2
+GS VIII B/1/4/1 Art. 2 Abs. 2
+GS VIII B/21/1 Art. 2
+GS VIII B/1/4/1 Art. 2 Abs. 2
+GS VIII B/21/1 Art. 2
+GS VIII B/1/4/1 Art. 2 Abs. 2
+noch festzulegen
+GS VI E/211/1 Art. 7 Abs. 4
+GS VIII B/1/3 Art. 25 Abs. 2
+GS VIII B/1/3 Art. 3. Abs. 2
 
 Abt. Wald und Naturgefahren
 
@@ -2398,8 +2399,6 @@ A
 
 X
 
-X
-
 Abt. Umweltschutz und Energie
 
 nein
@@ -2408,25 +2407,11 @@ A
 
 X
 
-X
-
-FS Zivilschutz
+Hauptabt. Kultur
 
 teilweise
 
 A
-
-X
-
-X
-
-Abt. Umweltschutz und Energie
-
-teilweise
-
-A
-
-X
 
 X
 
@@ -2438,6 +2423,12 @@ A
 
 X
 
+Abt. Umweltschutz und Energie
+
+teilweise
+
+A
+
 X
 
 Abt. Umweltschutz und Energie
@@ -2448,15 +2439,11 @@ A
 
 X
 
-X
-
 Abt. Umweltschutz und Energie
 
 nein
 
 A
-
-X
 
 X
 
@@ -2480,60 +2467,32 @@ X
 X
 X
 
-X
-X
-X
-X
+ÖREB-Kataster
 
 Zuständige kantonale Verwaltungsbehörde
 [kantonale Fachstelle]
 
-ÖREB-Kataster
-
-Download-Dienst
-
-187 Pärke von nationaler Bedeutung
-
-GS IX E/1/1 Art. 4 Abs. 1
-GS IX E/1/2 Art. 2 Abs. 1
-GS IV G/1/1 Art. 9
-GS IV G/1/2 Art. 12
-GS IV G/1/3 Art. 3
-GS IV G/1/1 Art. 9
-GS IV G/1/2 Art. 12
-GS IV G/1/1 Art. 9
-GS IV G/1/2 Art. 12
-GS IV G/1/3 Art. 3
-GS VIII B/21/1 Art. 2
-GS VIII B/1/4/1 Art. 2 Abs. 2
-GS VIII B/21/1 Art. 2
-GS VIII B/1/4/1 Art. 2 Abs. 2
-GS VIII B/21/1 Art. 2
-GS VIII B/1/4/1 Art. 2 Abs. 2
-noch festzulegen
-GS VI E/211/1 Art. 7 Abs. 4
-GS VIII B/1/3 Art. 25 Abs. 2
-GS VIII B/1/3 Art. 3. Abs. 2
-
 Freie Nutzung
-und Weitergabe
+und Weitergabe;
+Download-Dienst
 
 185 Rodungen und Rodungsersatz
 
 Kantonale gesetzliche Grundlage
 
-Kommunale
-Zuständigkeit
-(vgl. Ziffer 2)
+Zugangsberechtigungsstufe
 
 ID
 Bezeichnung Geobasisdatensatz
 Bund
 
-Zugangsberech–
-tigungsstufe
+Kommunale
+Zuständigkeit
+(vgl. Ziffer 2)
 
 VII A/2/3 – Anhang 1
+
+X
 
 VII A/2/3 – Anhang 1
 2. Zuständige Stellen der Gemeinden2
@@ -2577,11 +2536,11 @@ Glarus Süd
 
 Ressort Bau und Umwelt
 Ressort Bau und Umwelt
-Ressort Bau und Umwelt
-Ressort Bau und Umwelt
-Ressort Bau und Umwelt
-Ressort Bau und Umwelt
-Ressort Bau und Umwelt
+Ressort Wald und Landwirtschaft
+Ressort Wald und Landwirtschaft
+Ressort Wald und Landwirtschaft
+Ressort Wald und Landwirtschaft
+Ressort Wald und Landwirtschaft
 Ressort Bau und Umwelt
 Ressort Bau und Umwelt
 Ressort Bau und Umwelt
@@ -2593,7 +2552,7 @@ Ressort Bau und Umwelt
 Ressort Bau und Umwelt
 Ressort Bau und Umwelt
 Ressort Bau und Umwelt
-Ressort Bau und Umwelt
+Ressort Wald und Landwirtschaft
 Ressort Bau und Umwelt
 
 Hauptabt. Bau und Umwelt
@@ -2610,44 +2569,45 @@ Hauptabt. Bau und Umwelt
 Hauptabt. Bau und Umwelt
 Hauptabt. Bau und Umwelt
 Hauptabt. Bau und Umwelt
-Hauptabt. Bau und Umwelt
+Technische Betriebe Glarus
 Hauptabt. Bau und Umwelt
 Hauptabt. Bau und Umwelt
 Hauptabt. Bau und Umwelt
 Hauptabt. Bau und Umwelt
 Hauptabt. Bau und Umwelt
 
-Hauptabt. Tiefbau
-Hauptabt. Tiefbau
-Hauptabt. Wald und Landwirtschaft
-Hauptabt. Wald und Landwirtschaft
-Hauptabt. Wald und Landwirtschaft
-Hauptabt. Wald und Landwirtschaft
-Hauptabt. Wald und Landwirtschaft
-Hauptabt. Tiefbau
-Hauptabt. Hochbau
-Hauptabt. Tiefbau
-Hauptabt. Hochbau
-Hauptabt. Wald und Landwirtschaft
-Hauptabt. Tiefbau
-Hauptabt. Tiefbau
-Hauptabt. Tiefbau
-Hauptabt. Hochbau
-Hauptabt. Hochbau
-Hauptabt. Hochbau
-Hauptabt. Wald und Landwirtschaft
-Hauptabt. Hochbau
+Dep. Tiefbau und Werke
+Dep. Tiefbau und Werke
+Dep. Wald und Landwirtschaft
+Dep. Wald und Landwirtschaft
+Dep. Wald und Landwirtschaft
+Dep. Wald und Landwirtschaft
+Dep. Wald und Landwirtschaft
+Dep. Tiefbau und Werke
+Dep. Hochbau und Liegenschaften
+Dep. Tiefbau und Werke
+Dep. Hochbau und Liegenschaften
+Dep. Wald und Landwirtschaft
+Dep. Tiefbau und Werke
+Dep. Tiefbau und Werke
+Dep. Tiefbau und Werke
+Dep. Hochbau und Liegenschaften
+Dep. Hochbau und Liegenschaften
+Dep. Hochbau und Liegenschaften
+Dep. Wald und Landwirtschaft
+Dep. Hochbau und Liegenschaften
 
 2 Gemäss Ziffer 1, Spalte «Kommunale Zuständigkeit»  «ja», «teilweise»
 
 VII A/2/3 – Anhang 2
 Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons
 
-11-GL Winterdienstrouten
+8-GL Interventionspläne Hochwasser
+9-GL Inventare der schützenswerten Natur- und Landschaftsschutzobjekte
+10-GL Inventare der schützenswerten Ortsbild- und Denkmalschutzobjekte
 12-GL Abwasser- und Versickerungsanlagen
 14-GL Bohrkataster inkl. Erdsondenkataster
 15-GL Objektschutzmassnahmen gegen gravitative Naturgefahren
-16-GL Wildruhegebiete, kantonal
 17-GL Forstreviere
 18-GL Waldbestände
 19-GL Waldstrassen
@@ -2659,14 +2619,41 @@ Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons
 26-GL Sirenenstandorte und Schallausbreitungsflächen
 27-GL Energieförderung
 28-GL Korporationen
-29-GL Strassenverzeichnis
+29-GL Strassenverzeichnis; Strassennetz Kantons- und Gemeindestrassen
+30-GL Baulinien Kantonsstrassen
+31-GL Lagerbuchnummern
+32-GL Schutzraumstandorte
 
-ja
-ja
-nein
-nein
-teilweise
-teilweise
+GS VII B/1/1 Art. 16
+GS VII B/1/1 Art. 15
+GS IV G/1/1 Art. 11
+GS IV G/1/2 Art. 15
+GS IV G/1/2 Art. 12
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS V C/1/1 Art. 22
+GS IV G/1/1 Art. 9
+GS IV G/1/1 Art. 9
+GS IV G/1/2 Art. 12
+GS VIII B/21/1 Art. 6 Abs. 4
+GS VIII B/21/1 Art. 13, 14
+GS V C/1/1 Art. 4
+GS IX E/1/1 Art. 40 Abs. 3
+GS IX E/2/4 Art. 3, 16
+GS IX E/1/1 Art. 11
+GS V C/1/1
+GS V D/1/1 Art. 27 ff.
+GS V D/1/1 Art. 18, 19
+GS V D/1/1 Art. 29 ff.
+GS V D/1/1 Art. 56 ff.
+GS V G/2 Art. 14
+GS VII E/1/1 Art. 34
+GS II E/2/1 Art. 8
+GS VII C/11/1 Art. 19, 90
+GS VII C/11/1/1, GS VII C/11/2
+GS VII C/11/1 Art. 58—71
+GS V D/1/1, Art. 2
+GS V F/1, Art. 11
 
 A
 A
@@ -2674,13 +2661,6 @@ A
 A
 A
 A
-
-X
-X
-X
-X
-X
-X
 
 X
 X
@@ -2702,14 +2682,9 @@ A
 X
 X
 
-X
-X
-
-Abt. Strassenunterhaltsdienst
 [Abt. Umweltschutz und Energie]
 Abt. Umweltschutz und Energie
 glarnerSach
-Abt. Jagd und Fischerei
 Abt. Wald und Naturgefahren
 Abt. Wald und Naturgefahren
 Abt. Wald und Naturgefahren
@@ -2718,66 +2693,11 @@ glarnerSach
 glarnerSach
 glarnerSach
 glarnerSach
-FS Zivilschutz
+FS Bevölkerungsschutz
 Abt. Umweltschutz und Energie
 Departementssekretariat DVI
 Hauptabt. Tiefbau
 
-A
-A
-B
-B
-A
-A
-A
-A
-C
-C
-B
-C
-C
-A
-A
-A
-A
-
-X
-X
-
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-Zuständige kantonale Verwaltungsbehörde
-[kantonale Fachstelle]
-
-[FS Raumentwicklung]
-[FS Raumentwicklung]
-Abt. Umweltschutz und Energie
-FS Denkmalpflege und Ortsbildschutz
-Abt. Umweltschutz und Energie
-FS Denkmalpflege und Ortsbildschutz
-
-nein
 ja
 nein
 nein
@@ -2792,49 +2712,64 @@ nein
 nein
 nein
 nein
+teilweise
+
+A
+B
+B
+A
+A
+A
+C
+C
+B
+C
+C
+A
+A
+A
+A
+
+X
+
+Hauptabt. Tiefbau
+glarnerSach
+FS Schutzbauten
+
 nein
 nein
+nein
+
+A
+A
+A
+
+X
+X
+X
+
+Zuständige kantonale Verwaltungsbehörde
+[kantonale Fachstelle]
+
+[FS Raumentwicklung]
+[FS Raumentwicklung]
+Abt. Umweltschutz und Energie
+FS Denkmalpflege und Ortsbildschutz
+Abt. Umweltschutz und Energie
+FS Denkmalpflege und Ortsbildschutz
+
+ja
+ja
+nein
+nein
+teilweise
+teilweise
 
 ÖREB-Kataster
 
-Download-Dienst
-
-8-GL Interventionspläne Hochwasser
-9-GL Inventare der schützenswerten Natur- und Landschaftsschutzobjekte
-10-GL Inventare der schützenswerten Ortsbild- und Denkmalschutzobjekte
-
-GS VII B/1/1 Art. 16
-GS VII B/1/1 Art. 15
-GS IV G/1/1 Art. 11
-GS IV G/1/2 Art. 15
-GS IV G/1/2 Art. 12
-GS IV G/1/1 Art. 9
-GS IV G/1/2 Art. 12
-GS V C/1/1 Art. 22
-GS IV G/1/1 Art. 9
-GS IV G/1/1 Art. 9
-GS IV G/1/2 Art. 12
-GS VII C/11/1 Art. 56
-GS VIII B/21/1 Art. 6 Abs. 4
-GS VIII B/21/1 Art. 13, 14
-GS V C/1/1 Art. 4
-GS VI E/211/1 Art. 7 Abs. 3
-GS IX E/1/1 Art. 40 Abs. 3
-GS IX E/2/4 Art. 3, 16
-GS IX E/1/1 Art. 11
-GS V C/1/1
-GS V D/1/1 Art. 27 ff.
-GS V D/1/1 Art. 18, 19
-GS V D/1/1 Art. 29 ff.
-GS V D/1/1 Art. 56 ff.
-GS V G/2 Art. 14
-GS VII E/1/1 Art. 34
-GS II E/2/1 Art. 8
-GS VII C/11/1 Art. 19, 90
-GS VII C/11/2
-
 Freie Nutzung
-und Weitergabe
+und Weitergabe;
+Download-Dienst
 
 2-GL Gemeinderichtplan
 3-GL Sondernutzungspläne
@@ -2860,11 +2795,58 @@ ID Kanton
 X
 
 X
+X
+X
+
+X
+X
+X
+X
+
+X
+X
+
+GS VII C/11/1, Art. 19
+GS VII C/11/1/1, Art. 2a
+
+[Abt. Landwirtschaft]
+
+ja
+
+A
+
+X
+
+ÖREB-Kataster
+
+Zuständige kantonale Verwaltungsbehörde
+[kantonale Fachstelle]
+
+Freie Nutzung
+und Weitergabe;
+Download-Dienst
+
+33-GL Landwirtschaftliche Güterwege
+
+Kantonale gesetzliche Grundlage
+
+Zugangsberechtigungsstufe
+
+Bezeichnung Geobasisdatensatz oder Geodatensatz
+
+Kommunale
+Zuständigkeit
+(vgl. Ziffer 2)
+
+ID Kanton
 
 VII A/2/3 – Anhang 2
+
+ID Kanton
+
 2. Zuständige Stellen der Gemeinden1
 
-ID Bund Bezeichnung Geobasisdatensatz in Zuständigkeit der Gemeinde
+Bezeichnung Geobasisdatensatz in Zuständigkeit der Gemeinde
 
 2-GL Gemeinderichtplan
 3-GL Sondernutzungspläne
@@ -2873,6 +2855,8 @@ Objekte von lokaler Bedeutung
 7-GL Verzeichnisse der schützenswerten Ortsbild- und Denkmalschutzobjekte;
 Objekte von lokaler Bedeutung
 12-GL Abwasser- und Versickerungsanlagen
+29-GL Strassenverzeichnis; Strassennetz Gemeindestrassen
+33-GL Landwirtschaftliche Güterwege
 
 1 Gemäss Ziffer 1, Spalte «Kommunale Zuständigkeit»  «ja», «teilweise»
 
@@ -2890,31 +2874,36 @@ Glarus Süd
 
 Ressort Bau und Umwelt
 Ressort Bau und Umwelt
-Ressort Bau und Umwelt
+Ressort Wald und Landwirtschaft
 
 Hauptabt. Bau und Umwelt
 Hauptabt. Bau und Umwelt
 Hauptabt. Bau und Umwelt
 
-Hauptabt. Hochbau
-Hauptabt. Hochbau
-Hauptabt. Wald und Landwirtschaft
-
-Ressort Bau und Umwelt
-
-Hauptabt. Bau und Umwelt
-
-Hauptabt. Hochbau
+Dep. Hochbau und Liegenschaften
+Dep. Hochbau und Liegenschaften
+Dep. Wald und Landwirtschaft
 
 Ressort Bau und Umwelt
 
 Hauptabt. Bau und Umwelt
 
-Hauptabt. Tiefbau
+Dep. Hochbau und Liegenschaften
+
+Ressort Bau und Umwelt
+Ressort Bau und Umwelt
+Ressort Wald und Landwirtschaft
+
+Hauptabt. Bau und Umwelt
+Dep. Tiefbau und Werke
+Hauptabt. Bau und Umwelt
+Dep. Tiefbau und Werke
+Hauptabt. Wald und Landwirtschaft Dep. Wald und Landwirtschaft
 
 VII A/2/3 – Anhang 3
 Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden
 
+1-CGL Kommunaler Erschliessungsrichtplan
 5-CGL Leitungskataster Wasser (LKMap)
 6-CGL Leitungskataster Wasser (Werkpläne)
 7-CGL Leitungskataster Abwasser (LKMap)
@@ -2924,6 +2913,8 @@ Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden
 11-CGL Leitungskataster Elektrizität (LKMap)
 12-CGL Leitungskataster Elektrizität (Werkpläne)
 13-CGL Leitungskataster Telekommunikation (LKMap)
+
+Grundlage im kommunalen Recht
 
 Zuständige kommunale Verwaltungsbehörde
 
@@ -2991,38 +2982,36 @@ Werkordnung der tb.glarus
 
 Ressort Bau und Umwelt
 Hauptabt. Bau und Umwelt
-Hauptabt. Tiefbau
+Dep. Tiefbau und Werke
 Ressort Bau und Umwelt
-tb.glarus
-Hauptabt. Tiefbau
+Technische Betriebe Glarus
+Dep. Tiefbau und Werke
 Ressort Bau und Umwelt
-tb.glarus
-Hauptabt. Tiefbau
-Ressort Bau und Umwelt
-Hauptabt. Bau und Umwelt
-Hauptabt. Tiefbau
+Technische Betriebe Glarus
+Dep. Tiefbau und Werke
 Ressort Bau und Umwelt
 Hauptabt. Bau und Umwelt
-Hauptabt. Tiefbau
-TBGN
-tb.glarus
-tb.glarus
-TBGN
-tb.glarus
-tb.glarus
-TBGN
-tb.glarus
-tbgs
-TBGN
-tb.glarus
-tbgs
-TBGN
-tb.glarus
+Dep. Tiefbau und Werke
+Ressort Bau und Umwelt
+Hauptabt. Bau und Umwelt
+Dep. Tiefbau und Werke
+Technische Betriebe Glarus Nord
+Technische Betriebe Glarus
+Technische Betriebe Glarus
+Technische Betriebe Glarus Nord
+Technische Betriebe Glarus
+Technische Betriebe Glarus
+Technische Betriebe Glarus Nord
+Technische Betriebe Glarus
+Technische Betriebe Glarus Süd
+Technische Betriebe Glarus Nord
+Technische Betriebe Glarus
+Technische Betriebe Glarus Süd
+Technische Betriebe Glarus Nord
+Technische Betriebe Glarus
 –
 
 A
-
-X
 
 X
 
@@ -3038,33 +3027,29 @@ A
 
 ÖREB-Kataster
 
-Grundlage im kommunalen Recht
-
-Download-Dienst
-
-1-CGL Kommunaler Erschliessungsrichtplan
-
 Gemeinde
 
 Freie Nutzung
-und Weitergabe
+und Weitergabe;
+Download-Dienst
 
 Bezeichnung Geobasisdatensatz
 oder Geodatensatz
 
-Zugangsberech–
-tigungsstufe
+Zugangsberechtigungsstufe
 
 ID Gemeinden
 
 1. Katalog, Zuständigkeiten
 
+14-CGL Leitungskataster Telekommunikation (Werkpläne)
 15-CGL Leitungskataster Fernwärme (LKMap)
 16-CGL Leitungskataster Fernwärme (Werkpläne)
-17-CGL Abfallsammelstellen
-18-CGL Liegenschaften der Gemeindeverwaltung
+17-CGL Abfallsammelstellen und Abfuhrrouten
 
 19-CGL Pachtland der Gemeinde
+
+Grundlage im kommunalen Recht
 
 Zuständige kommunale Verwaltungsbehörde
 
@@ -3082,10 +3067,6 @@ Glarus
 Glarus Süd
 Glarus Nord
 Glarus
-Glarus Süd
-Glarus Nord
-Glarus
-Glarus Süd
 
 Organisationsreglement TBGN
 Werkordnung der tb.glarus
@@ -3096,66 +3077,54 @@ Werkordnung der tb.glarus
 Organisationsreglement TBGN
 Werkordnung der tb.glarus
 –
-–
-–
-Verordnung über die Abfallbeseitigung
-–
-–
-Reglement unselbständige Baurechte/Hüttli
 noch festzulegen
+Verordnung über die Abfallbeseitigung
+Verordnung über die Abfallbeseitigung
+noch festzulegen
+Richtlinien zur Vergabe von landwirtschaftlich genutztem
+Pachtland und Liegenschaften
 –
-Vergabereglement landwirtschaftliche Liegenschaften
-und Heuteile
 
-TBGN
-tb.glarus
+Technische Betriebe Glarus Nord
+Technische Betriebe Glarus
 –
-TBGN
-tb.glarus
+Technische Betriebe Glarus Nord
+Technische Betriebe Glarus
 –
-TBGN
-tb.glarus
+Technische Betriebe Glarus Nord
+Technische Betriebe Glarus
 –
-–
-Hauptabt. Werkhof/Forst
-Hauptabt. Tiefbau
-–
-Hauptabt. Bau und Umwelt
-Hauptabt. Hochbau
+Ressort Bau und Umwelt
+Hauptabt. Wald und Landwirtschaft
+Dep. Tiefbau und Werke
 Ressort Wald und Landwirtschaft
-Hauptabt. Werkhof/Forst
 Hauptabt. Wald und Landwirtschaft
 
-X
+Glarus Süd
 
-X
+Dep. Wald und Landwirtschaft
 
 B
 A
 B
 A
-B
 
 B
+
+X
 
 ÖREB-Kataster
-
-Grundlage im kommunalen Recht
-
-Download-Dienst
-
-14-CGL Leitungskataster Telekommunikation (Werkpläne)
 
 Gemeinde
 
 Freie Nutzung
-und Weitergabe
+und Weitergabe;
+Download-Dienst
 
 Bezeichnung Geobasisdatensatz
 oder Geodatensatz
 
-Zugangsberech–
-tigungsstufe
+Zugangsberechtigungsstufe
 
 ID Gemeinden
 
@@ -3176,16 +3145,16 @@ massgebender Entscheid
 
 zuständige Verwaltungsbehörde
 
-73 Nutzungsplanung (kantonal/kommunal)
-
-Genehmigungsentscheid
-
-Departement Bau und Umwelt
-
 116 Kataster der belasteten Standorte
 
+Genehmigungsentscheid
+Beschluss
+Verfügung
 Verfügung in Rechtskraft
 
+Departement Bau und Umwelt
+Gemeinderat
+Departement Bau und Umwelt
 Departement Bau und Umwelt
 
 131 Grundwasserschutzzonen
@@ -3218,8 +3187,35 @@ Genehmigungsentscheid
 
 Departement Bau und Umwelt
 
+160 Waldreservate
+
+Beschluss
+
+Regierungsrat
+
+190 Gewässerraum
+
+Genehmigungsentscheid
+
+Departement Bau und Umwelt
+
 3-GL Sondernutzungspläne
 
 Genehmigungsentscheid
 
 Departement Bau und Umwelt
+
+28-GL Korporationen
+
+Genehmigungsentscheid
+
+Regierungsrat
+
+30-GL Baulinien Kantonsstrassen
+
+Genehmigungsentscheid
+
+Regierungsrat
+
+73 Nutzungsplanung (kantonal/kommunal)
+76 Planungszonen
