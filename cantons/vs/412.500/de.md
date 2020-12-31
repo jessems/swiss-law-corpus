@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.500"
 title: "Vollzugsreglement zum Gesetz über den kantonalen Berufsbildungsfonds"
 lang: "de"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.500/versions/1737/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.500/versions/2753/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19340"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsreglement zum Gesetz über den kantonalen Berufsbildungsfonds
 
-vom 03.05.2006 (Stand 01.01.2013)
+vom 03.05.2006 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -41,7 +41,9 @@ beschliesst:
 
 <sup>4</sup> In Fällen nach Artikel 10 Absatz 2 des Gesetzes über den kantonalen Berufsbildungsfonds (Berufsverbände, die über eigene Bildungsfonds verfügen) unterstehen die Inkasso-Modalitäten dem jeweiligen Reglement.
 
-<sup>5</sup> Die Beitragsbeschlüsse der Familienzulagenkassen müssen die Gesetzesgrundlage über die Beitragspflicht des kantonalen Berufsbildungsfonds genau aufzeigen.
+<sup>4<sup>bis</sup></sup> Die Familienzulagenkassen erhalten den unter Artikel 9 Absatz 2 des Gesetzes über den kantonalen Berufsbildungsfonds (GBBF) vorgesehenen Beitrag an den Weiterbildungsfonds. \*
+
+<sup>5</sup> Die Beitragsbeschlüsse der Familienzulagenkassen müssen die Gesetzesgrundlage über die Beitragspflicht des kantonalen Berufsbildungsfonds, des Weiterbildungsfonds und der Familienzulagen für Arbeitnehmer gesondert angeben. \*
 
 <sup>6</sup> Der Berufsbildungsfonds stellt den anerkannten und bewilligten Familienzulagenkassen, den bewilligten Unternehmen, dem Staat Wallis und den bewilligten öffentlich rechtlichen Institutionen einmal jährlich im August auf der Grundlage der letzten Lohnmeldungen an den kantonalen Familienfonds Rechnung für den Beitrag.
 
@@ -185,7 +187,7 @@ beschliesst:
 
 ###### Art. 18 Verhältnis zu den Begünstigten
 
-<sup>1</sup> Der Verwalter gewährleistet den Kontakt zu den Begünstigten. Er berät sie und hilft ihnen hinsichtlich der Vorbereitung ihrer Gesuche.
+<sup>1</sup> Der Verwalter gewährleistet den Kontakt zu den Begünstigten. \*
 
 # 5 Übergangs- und Schlussbestimmungen
 
@@ -221,12 +223,17 @@ CSW BO/Abl. 20/2006
 | 18.12.2013 | 01.01.2013 | Art. 15 Abs. 1 | geändert | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2013 | Art. 17 Abs. 2 | geändert | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2013 | Art. 17 Abs. 2, i) | eingefügt | BO/Abl. 52/2013 |
+| 18.11.2020 | 01.01.2021 | Art. 1 Abs. 4<sup>bis</sup> | eingefügt | RO/AGS 2020-100 |
+| 18.11.2020 | 01.01.2021 | Art. 1 Abs. 5 | geändert | RO/AGS 2020-100 |
+| 18.11.2020 | 01.01.2021 | Art. 18 Abs. 1 | geändert | RO/AGS 2020-100 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 03.05.2006 | 01.01.2006 | Erstfassung | BO/Abl. 20/2006 |
+| Art. 1 Abs. 4<sup>bis</sup> | 18.11.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-100 |
+| Art. 1 Abs. 5 | 18.11.2020 | 01.01.2021 | geändert | RO/AGS 2020-100 |
 | Art. 1 Abs. 7 | 18.12.2013 | 01.01.2013 | eingefügt | BO/Abl. 52/2013 |
 | Art. 1 Abs. 8 | 18.12.2013 | 01.01.2013 | eingefügt | BO/Abl. 52/2013 |
 | Art. 9 Abs. 1 | 18.12.2013 | 01.01.2013 | geändert | BO/Abl. 52/2013 |
@@ -234,3 +241,4 @@ CSW BO/Abl. 20/2006
 | Art. 15 Abs. 1 | 18.12.2013 | 01.01.2013 | geändert | BO/Abl. 52/2013 |
 | Art. 17 Abs. 2 | 18.12.2013 | 01.01.2013 | geändert | BO/Abl. 52/2013 |
 | Art. 17 Abs. 2, i) | 18.12.2013 | 01.01.2013 | eingefügt | BO/Abl. 52/2013 |
+| Art. 18 Abs. 1 | 18.11.2020 | 01.01.2021 | geändert | RO/AGS 2020-100 |

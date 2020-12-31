@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.500"
 title: "Vollzugsreglement zum Gesetz über den kantonalen Berufsbildungsfonds"
 lang: "fr"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.500/versions/1737/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.500/versions/2753/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19340"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>d'exécution de la loi sur le fonds cantonal en faveur de la formation professionnelle
 
-du 03.05.2006 (état 01.01.2013)
+du 03.05.2006 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -41,7 +41,9 @@ arrête:
 
 <sup>4</sup> Pour les cas mentionnés à l'article 10 alinéa 2 de la LFFP (branches professionnelles disposant de leur propre fonds), les modalités de perception sont régies par leur propre règlement.
 
-<sup>5</sup> Les décisions de cotisations établies par les caisses d'allocations familiales doivent mentionner de manière distincte la base légale pour la contribution au fonds en faveur de la formation professionnelle et celle concernant les allocations familiales aux salariés.
+<sup>4<sup>bis</sup></sup> Les caisses d'allocations familiales perçoivent la contribution au fonds de la formation continue des adultes telle que prévue à l'article 9 alinéa 2 de la LFFP. \*
+
+<sup>5</sup> Les décisions de cotisations établies par les caisses d'allocations familiales doivent mentionner de manière distincte la base légale relative à la contribution au fonds en faveur de la formation professionnelle, à celle au fonds en faveur de la formation continue des adultes et à celle concernant les allocations familiales aux salariés. \*
 
 <sup>6</sup> Le fonds pour la formation professionnelle facture, une fois par année au mois d'août, sur la base des dernières données salariales transmises au fonds cantonal pour la famille, les contributions aux caisses d'allocations familiales reconnues et autorisées, aux entreprises autorisées, à l'Etat du Valais et aux institutions de droit public autorisées au sens de la législation sur les allocations familiales.
 
@@ -185,7 +187,7 @@ arrête:
 
 ###### Art. 18 Relations avec les bénéficiaires
 
-<sup>1</sup> L'administrateur assure le lien avec les bénéficiaires. Il les conseille et les assiste en vue de la préparation de leurs requêtes.
+<sup>1</sup> L'administrateur assure le lien avec les bénéficiaires. \*
 
 # 5 Dispositions transitoires et finales
 
@@ -221,12 +223,17 @@ RCV BO/Abl. 20/2006
 | 18.12.2013 | 01.01.2013 | Art. 15 al. 1 | modifié | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2013 | Art. 17 al. 2 | modifié | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2013 | Art. 17 al. 2, i) | introduit | BO/Abl. 52/2013 |
+| 18.11.2020 | 01.01.2021 | Art. 1 al. 4<sup>bis</sup> | introduit | RO/AGS 2020-100 |
+| 18.11.2020 | 01.01.2021 | Art. 1 al. 5 | modifié | RO/AGS 2020-100 |
+| 18.11.2020 | 01.01.2021 | Art. 18 al. 1 | modifié | RO/AGS 2020-100 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 03.05.2006 | 01.01.2006 | première version | BO/Abl. 20/2006 |
+| Art. 1 al. 4<sup>bis</sup> | 18.11.2020 | 01.01.2021 | introduit | RO/AGS 2020-100 |
+| Art. 1 al. 5 | 18.11.2020 | 01.01.2021 | modifié | RO/AGS 2020-100 |
 | Art. 1 al. 7 | 18.12.2013 | 01.01.2013 | introduit | BO/Abl. 52/2013 |
 | Art. 1 al. 8 | 18.12.2013 | 01.01.2013 | introduit | BO/Abl. 52/2013 |
 | Art. 9 al. 1 | 18.12.2013 | 01.01.2013 | modifié | BO/Abl. 52/2013 |
@@ -234,3 +241,4 @@ RCV BO/Abl. 20/2006
 | Art. 15 al. 1 | 18.12.2013 | 01.01.2013 | modifié | BO/Abl. 52/2013 |
 | Art. 17 al. 2 | 18.12.2013 | 01.01.2013 | modifié | BO/Abl. 52/2013 |
 | Art. 17 al. 2, i) | 18.12.2013 | 01.01.2013 | introduit | BO/Abl. 52/2013 |
+| Art. 18 al. 1 | 18.11.2020 | 01.01.2021 | modifié | RO/AGS 2020-100 |
