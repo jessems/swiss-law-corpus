@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/184695/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10472"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ zum Gesetz über die Organisation der Gerichte und
 Behörden in Zivil-, Straf- und
 verwaltungsgerichtlichen Verfahren
 (Justizverordnung, JusV)
-vom 26. März 2013 (Stand 1. Januar 2019)
+vom 26. März 2013 (Stand 1. Januar 2021)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf die §§ 12 Absatz 6, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1,
@@ -1375,8 +1375,8 @@ Das Bezirksgericht Kriens deckt mit seinen Mitteln den zusätzlichen Bedarf von
 § 81
 
 Frei einsetzbare Richterinnen und Richter
-Die Gruppe erstinstanzliche Gerichte verfügt über 5–8 frei einsetzbare Richterinnen
-und Richter.
+Die Gruppe erstinstanzliche Gerichte verfügt über 5–11 frei einsetzbare Richterinnen
+und Richter. *
 1
 
 2
@@ -1385,7 +1385,7 @@ Zwei Richterstellen dürfen nicht als Teilzeitstellen ausgestaltet werden.
 
 3
 
-Die Summe der Stellenprozente beträgt 430. *
+Die Summe der Stellenprozente beträgt 630. *
 
 22
 
@@ -2278,6 +2278,8 @@ Ingress
 § 76 Abs. 1, c.
 § 76 Abs. 2
 § 78 Abs. 2
+§ 81 Abs. 1
+§ 81 Abs. 3
 § 81 Abs. 3
 § 81 Abs. 3
 § 84 Abs. 1, a.
@@ -2302,8 +2304,10 @@ Beschlussdatum
 04.09.2013
 04.09.2013
 06.12.2017
+11.02.2020
 04.09.2013
 06.12.2017
+11.02.2020
 06.12.2017
 06.12.2017
 
@@ -2326,8 +2330,10 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2019
+01.01.2021
 01.01.2015
 01.01.2019
+01.01.2021
 01.01.2019
 01.01.2019
 
@@ -2343,6 +2349,8 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2374,8 +2382,10 @@ G 2013 441
 G 2013 441
 G 2013 441
 G 2018-027
+G 2020-013
 G 2013 441
 G 2018-027
+G 2020-013
 G 2018-024
 G 2018-024
 
@@ -2407,6 +2417,8 @@ Beschlussdatum
 06.12.2017
 06.12.2017
 06.12.2017
+11.02.2020
+11.02.2020
 
 Inkrafttreten
 01.06.2013
@@ -2431,6 +2443,8 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -2455,6 +2469,8 @@ Ingress
 § 81 Abs. 3
 § 84 Abs. 1, a.
 § 84 Abs. 1, d.
+§ 81 Abs. 1
+§ 81 Abs. 3
 
 Änderung
 Erstfassung
@@ -2473,6 +2489,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2503,3 +2521,5 @@ G 2018-027
 G 2018-027
 G 2018-024
 G 2018-024
+G 2020-013
+G 2020-013
