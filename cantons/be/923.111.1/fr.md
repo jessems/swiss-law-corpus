@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.111.1"
 title: "Direktionsverordnung über die Fischerei"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/100152/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200612/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19550"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur la pêche (ODPê)
-du 22.09.1995 (état au 01.01.2020)
+du 22.09.1995 (état au 01.01.2021)
 
 Conformément à l'article 5 de la loi sur les publications officielles 1), le présent
 acte législatif est publié dans le Recueil officiel des lois bernoises sous la forme
@@ -48,6 +48,23 @@ RSB 103.1
 
 2
 
+Art. A1-2 * Modification du 18 février 2021
+1
+Conformément à l'article 5 de la loi sur les publications officielles 1), la modification du 18 février 2021 est publiée dans le Recueil officiel des lois bernoises
+sous la forme d'un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Inspection de la pêche du canton de Berne
+Schwand
+3110 Münsingen
+
+1)
+
+RSB 103.1
+
+3
+
+923.111.1
+
 Tableau des modifications par date de décision
 Décision
 22.09.1995
@@ -62,6 +79,7 @@ Décision
 25.10.2019
 25.10.2019
 25.10.2019
+18.02.2021
 
 Entrée en vigueur
 01.01.1996
@@ -76,6 +94,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
 
 Elément
 
@@ -95,6 +114,7 @@ Préambule
 Préambule
 Titre A1
 Art. A1-1
+Art. A1-2
 
 première version
 modifié
@@ -106,6 +126,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 introduit
 introduit
 
@@ -121,10 +142,11 @@ introduit
 19-082
 19-082
 19-082
-
-3
+21-023
 
 923.111.1
+
+4
 
 Tableau des modifications par disposition
 Elément
@@ -143,6 +165,7 @@ Préambule
 Préambule
 Titre A1
 Art. A1-1
+Art. A1-2
 
 22.09.1995
 31.08.1999
@@ -156,6 +179,7 @@ Art. A1-1
 25.10.2019
 25.10.2019
 25.10.2019
+18.02.2021
 
 Entrée en vigueur
 01.01.1996
@@ -170,6 +194,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
 
 Modification
 
@@ -187,6 +212,7 @@ modifié
 modifié
 introduit
 introduit
+introduit
 
 95-119
 99-82
@@ -200,3 +226,4 @@ introduit
 19-082
 19-082
 19-082
+21-023
