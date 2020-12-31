@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/46976/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 176.21
 
 Décret
-fixant les émoluments de l’administration cantonale
+fixant les émoluments de l’administration cantonale (DEmol)38)
 du 24 mars 2010
 
 Le Parlement de la République et Canton du Jura,
@@ -533,19 +533,18 @@ selon l'article 5
 9.
 
 Crédit à la consommation
-9.1.
+9.1. Autorisation
+9.2. Renouvellement de l'autorisation
 
-Autorisation
+10.
 
-1 000
+11.
+
+12.
 
 à
 
 1 500
-
-9.2.
-
-Renouvellement de l'autorisation
 
 250
 
@@ -553,9 +552,7 @@ Renouvellement de l'autorisation
 
 500
 
-9.3.
-
-Refus de l'autorisation
+9.3. Refus de l'autorisation
 
 50
 
@@ -563,9 +560,7 @@ Refus de l'autorisation
 
 500
 
-9.4.
-
-Mesures de surveillance
+9.4. Mesures de surveillance
 
 50
 
@@ -573,21 +568,9 @@ Mesures de surveillance
 
 500
 
-10. Paris et manifestations analogues (émolument
-revenant par moitié à l'Etat et à la commune sur le
-territoire de laquelle se déroule la manifestation)
-
-15
-
-à
-
-1 900
-
-11. Organisation de paris au totalisateur à l'occasion
-de courses de chevaux, de régates, de rencontres
-de football et autres manifestations sportives
-(émolument revenant par moitié à l'Etat et à la
-commune sur le territoire de laquelle se déroule la
+Paris et manifestations analogues (émolument
+revenant par moitié à l'Etat et à la commune sur
+le territoire de laquelle se déroule la
 manifestation)
 
 15
@@ -596,7 +579,20 @@ manifestation)
 
 1 900
 
-12. Permis exceptionnel pour manifestations
+Organisation de paris au totalisateur à
+l'occasion de courses de chevaux, de régates,
+de rencontres de football et autres
+manifestations sportives (émolument revenant
+par moitié à l'Etat et à la commune sur le
+territoire de laquelle se déroule la manifestation)
+
+15
+
+à
+
+1 900
+
+Permis exceptionnel pour manifestations
 dansantes les jours de grande fête
 
 45
@@ -605,38 +601,31 @@ dansantes les jours de grande fête
 
 950
 
-Commerce professionnel des valeurs à
-lots
-
 100
 
 à
 
-3 700
+5 000
 
-Délivrance, renouvellement ou transfert
-de permis de loterie
+13.40) Mesures de surveillance des jeux de petite
+envergure
+14.
 
-900
+Permis de jeu public de tous genres délivrés par
+le département
 
-à
+15.
 
-30 000
+Autorisation d'exploiter un salon de jeu
 
-13. Valeurs à lots et loteries
-13.1.
-13.2.
+16.
 
-14. Permis de jeu public de tous genres délivrés par le
-département
+1 000
 
 10 % de la valeur
 des prix proposés
 
-15. Autorisation d'exploiter un salon de jeu
-15.1.
-
-Par appareil
+15.1. Par appareil
 
 190
 
@@ -644,9 +633,7 @@ Par appareil
 
 570
 
-15.2.
-
-Autorisation d'installer un salon de jeu
+15.2. Autorisation d'installer un salon de jeu
 
 190
 
@@ -654,22 +641,11 @@ Autorisation d'installer un salon de jeu
 
 380
 
-16. Décision concernant l'attribution de main-d'œuvre
-étrangère
-16.1.30)
-
-Décision préalable à une prise d'emploi
-
 100
 
 à
 
 300
-
-16.2.30)
-
-Décision relative à un changement ou
-une prolongation
 
 40
 
@@ -677,19 +653,23 @@ une prolongation
 
 200
 
-16.3.30)
-
-Autres décisions
-
 40
 
 à
 
 300
 
-16.4.
+Décision concernant l'attribution de maind'œuvre étrangère
+16.1. Décision préalable à une prise d'emploi
+30)
 
-Les émoluments et frais perçus en
+16.2. Décision relative à un changement ou
+30)
+une prolongation
+16.3. Autres décisions
+30)
+
+16.4. Les émoluments et frais perçus en
 matière de main-d'œuvre étrangère sont
 à la charge exclusive de l'employeur
 
@@ -1148,38 +1128,21 @@ max. 50
 9
 
 176.21
-15.
-
-Loteries
+15.40) Jeux de petite envergure
 15.1.
-
-Petites loteries et tombolas dont le
-montant d'émission n'excède pas
-6 000 francs
 
 15.2.
 
-Loteries et tombolas au montant
-d'émission supérieur à 6 000 francs
+Autorisation de petites loteries,
+tombolas, lotos, petits tournois de
+poker occasionnels
 
-15.3.
+150
 
-Permis de loto, par jour
+Autorisation semestrielle de petits
+tournois de poker réguliers
 
-100
-
-à
-
-500
-
-1,5 % du surplus
-de ce montant,
-majoré de 500
-180
-
-à
-
-1 000
+1000
 
 16.
 
@@ -3134,7 +3097,9 @@ Service de la
 santé publique
 
 Art. 20 En matière de santé publique, il est perçu les émoluments suivants :
-1.30) Décision en matière d'autorisation de pratiquer
+1.30)
+
+Décision en matière d'autorisation de pratiquer
 en qualité de :
 1.1.
 1.2.
@@ -3155,6 +3120,15 @@ en qualité de :
 1.17.
 1.18.
 1.19.
+1.20.
+1.21.
+1.22.
+
+2.30)
+
+3.30)
+
+4.
 
 Médecin
 Médecin-vétérinaire
@@ -3182,9 +3156,30 @@ médicales
 Etablissement d'une attestation de bonne
 conduite ("certificate of good standing")
 
+600
+600
+600
+600
+400
+600
+400
+400
+400
+400
+400
+400
+400
+500
+400
+400
+400
+400
+400
+500
+500
 100
 
-2.30) Décision en matière d'autorisation de pratiquer en
+Décision en matière d'autorisation de pratiquer en
 qualité d'assistant de médecin, dentiste,
 vétérinaire ou chiropraticien
 2.1.
@@ -3195,39 +3190,11 @@ Prolongation de l'autorisation
 150
 100
 
-3.30) Décision en matière d'autorisation de pratiquer en
+Décision en matière d'autorisation de pratiquer en
 qualité de remplaçant de médecin, dentiste,
 vétérinaire, pharmacien ou chiropraticien
 
 100
-
-1.20.
-1.21.
-1.22.
-
-4.
-
-600
-600
-600
-600
-400
-600
-400
-400
-400
-400
-400
-400
-400
-500
-400
-400
-400
-400
-400
-500
-500
 
 Décision en matière d'autorisation d'exploiter30)
 4.1.
@@ -3251,8 +3218,9 @@ Un commerce d'optique
 25
 
 176.21
-4.5.28)
-4.6.28)
+4.5.28) Un cabinet de groupe
+4.6.28) Travaux d'inspection, étude de dossier,
+rédaction de rapport, par heure
 5.
 
 600
@@ -3260,19 +3228,7 @@ max. 250
 
 Commerce des agents thérapeutiques et
 dispositifs médicaux
-5.1.30)
-
-5.2.30)
-
-5.3.
-
-6.
-
-Un cabinet de groupe
-Travaux d'inspection, étude de dossier,
-rédaction de rapport, par heure
-
-Décision en matière d'autorisation de
+5.1.30) Décision en matière d'autorisation de
 5.1.1. Fabrication de médicaments
 5.1.2. Vente de médicaments par
 correspondance
@@ -3289,7 +3245,7 @@ de comptoir
 200
 100
 
-Inspections
+5.2.30) Inspections
 5.2.1. Travaux d'inspection, étude de
 dossier, rédaction de rapport, par
 heure
@@ -3305,6 +3261,7 @@ commerce dans le cadre du
 contrôle ultérieur selon l'article 24
 de l'ordonnance sur les dispositifs
 médicaux (ODim)32), par heure
+5.3.
 
 max. 250
 
@@ -3323,12 +3280,14 @@ Par kg supplémentaire
 
 1
 
+6.
+
 …29)
 
-450
+7.30)
 
-7.30) Autorisation d'exploiter une institution soumise à la
-loi sur l'organisation gérontologique33) ou à la loi
+Autorisation d'exploiter une institution soumise à
+la loi sur l'organisation gérontologique33) ou à la loi
 sur les établissements hospitaliers34)
 7.1.
 Délivrance de l'autorisation
@@ -3351,11 +3310,17 @@ Révocation, retrait
 
 8.
 
+Procédure en modération d'une note d'honoraires
+
 70
 
 à
 
 2 000
+
+9.30)
+
+Fixation des tarifs au sens de la LAMal
 
 500
 
@@ -3363,9 +3328,7 @@ Révocation, retrait
 
 5 000
 
-Procédure en modération d'une note d'honoraires
-
-9.30) Fixation des tarifs au sens de la LAMal
+450
 
 26
 
@@ -3423,41 +3386,40 @@ mesures contre la violence lors de manifestations sportives35)).
 Office des
 véhicules
 
-Art. 22 L'Office des véhicules perçoit les émoluments suivants :
+Art. 2239) L'Office des véhicules perçoit les émoluments suivants :
 1.
 
 Dispositions concernant les véhicules
-Cyclomoteurs et chaises de handicapé
-motorisées
+Cyclomoteurs, cyclomoteurs légers, chaises
+d'invalide immatriculées comme cyclomoteurs
 1.1.
+
+Nouvelle plaque
+
+10
 
 1.2.
 
-1.3.
-
-Remise d'une plaque pour cyclomoteur avec
-assurance y compris établissement du permis de
-circulation (montant auquel s'ajoute la prime
-d'une assurance collective)
-Echange d'une plaque pour cyclomoteur en cas
-de perte, vol, détérioration (avec inscription dans
-le permis de circulation)
-Etablissement d'un permis de circulation en cas
-de changement de détenteur, de véhicule,
-remplacement d'un permis endommagé,
+Nouveau permis de circulation / changement de
+détenteur (sauf changement d'adresse) /
+remplacement d'un permis endommagé /
 duplicata
-
-31
-
-30
 
 20
 
-Les chiffres 1.1. à 1.3. s'appliquent par analogie aux
-chaises de handicapé motorisées.
+Vignette cyclomoteur (assurance RC non
+comprise)
+
+5
+
+1.3.
+
 Autres véhicules
 1.4.
 1.5.
+
+1.6.
+1.7.
 
 Etablissement d'un permis pour véhicule de
 remplacement, valable jusqu'à 30 jours
@@ -3470,313 +3432,266 @@ jours
 
 25
 
-27
-
-176.21
-1.6.
-
 Autorisation générale d'utiliser des
 véhicules de remplacement
 
 430
 
-1.7.
-
 Certificat international, par véhicule
 
 45
 
+27
+
+176.21
 1.8.
+1.9.
+
+1.10.
+
+1.11.
 
 Etablissement d'un nouveau permis de
-circulation, y compris lors d'un
-changement de détenteur, de raison
-sociale ou de véhicule, d'un permis de
-circulation collectif
+circulation
 
 71
 
 Etablissement d'un nouveau permis de
-circulation suite à un changement
-d'assurance ou à des modifications
-techniques
+circulation suite à la modification d'un
+élément (sauf adresse), renouvellement,
+duplicata du permis de circulation
 
-21
-
-Etablissement d'un duplicata d'un permis
-de circulation
-
-45
-
-1.11.
-
-Prolongation d'un permis limité
-
-21
-
-1.12.
+30
 
 Remise ou échange de plaques
-blanches, vertes, bleues, brunes,
-temporaires, CD, de plaques échues
-pour collection :
- la paire
- la pièce
+d'immatriculation :
+– deux plaques
+– une plaque
 
 60
-45
+30
 
 Attribution de numéros d'immatriculation
 sur demande du détenteur
 
 200
 
-1.9.
-
-1.10.
-
-1.13.
-1.14.
+1.12.
 
 Attribution de numéros d'immatriculation
 par voie d'enchères
 
+1.13.
+
+Autorisation de transfert d'un numéro
+d'immatriculation dans le cas de
+circonstances particulières
+
+1.14.
 1.15.
-
-Dépôt et reprise de plaques par le
-détenteur, restitution de plaques
-étrangères :
- une plaque
- la paire
-
-1.16.
-
-1.17.
 
 montant de
 l'enchère, mais
 min. 200
 
+50 à 100
+
+Dépôt et reprise de plaques par le
+détenteur
+
+20
+
+Prolongation du délai de dépôt de
+plaques
+
 15
-25
 
-Expertise complète d'un véhicule ou d'un
-train routier sur réquisition (comprenant
-démontage et remontage d'organes,
-établissement d'un rapport, de plans),
-par heure
+Contrôles des véhicules
+1.16.
+1.17.
+1.18.
+1.19.
+1.20.
 
-150, mais
-max. 3 000
+Voitures automobiles des catégories M1,
+M2, N1
 
-Mesure de bruit, de l'opacité des fumées
-Diesel et contrôle des gaz
-d'échappement, par objet et par heure
+68 à 204
 
-150, mais
-max. 1 000
+Voitures automobiles des catégories M3,
+N2, N3 et les machines de travail
+
+68 à 272
+
+Remorques de transport des catégories
+O1, O2
+
+68 à 136
+
+Remorques de transport des catégories
+O3, O4
+
+68 à 204
+
+Motocycles, quadricycles, tricycles, luges
+à moteur, monoaxes ainsi que leurs
+remorques
+
+68 à 136
+
+1.21.
+
+Cyclomoteurs
+
+1.22.
+
+Véhicules agricoles, chariots de travail et
+chariots à moteur, remorques de travail
+
+68
+68 à 272
 
 28
 
 176.21
-1.18.
+1.23.
 
-Essais divers de freinage, d'accélération,
-de démarrage, etc., effectués sur route
-ou sur banc d'essai, selon la catégorie
-du véhicule et par heure
-Contrôle
-technique
-des
-véhicules
+Contrôle partiel après renvoi et contrôle
+d'attelage
 
-1.19.
+34
 
-150, mais
-max. 1 000
+1.24.
 
-Contrôle
-Contrôle
-technique des après renvoi
-véhicules non
-réceptionnés
-ou importés
-individuellement
+Modifications techniques
 
-Voitures automobiles
-M1, M2
+1.25.
 
-68
-
-204
-
-Selon le
-temps
-consacré,
-mais max.
-136
-
-1.20. Voitures automobiles
-lourdes N2, N3, M3
-
-136
-
-408
-
-Selon le
-temps
-consacré,
-mais max.
-136
-
-1.21. Remorques O1, O2
-
-68
-
-136
-
-Selon le
-temps
-consacré,
-mais max.
-136
-
-1.22. Remorques O3, O4
-
-68 pour
-convoi
-
-204
-
-Selon le
-temps
-consacré,
-mais max.
-136
-
-136
-
-Selon le
-temps
-consacré,
-mais max.
-136
-
-136 pour
-remorque
-seule
-1.23. Motocycles, motocycles
-légers, quadricycles
-légers à moteur,
-quadricycles à moteur,
-luges à moteur et
-tricycles à moteur ainsi
-que leurs remorques
-
-68
-
-1.24. Cyclomoteurs
-
-68
-
-1.25. Véhicules agricoles,
-chariots de travail,
-chariots à moteur, et
-leur remorque
+Absence à l'expertise sans excuse
+ou avec excuse tardive d'après la
+convocation
 
 1.26.
 
-68 pour
-contrôle
-technique
-seul,
-136 pour
-contrôle
-technique et
-changement
-de genre du
-véhicule
+Deuxième demande de report de date
+d'expertise dans le cadre d'un contrôle
+périodique, sauf dans les cas dûment
+justifiés
 
-Inspection
-effectuée
-par les
-associations
-professionnelles
-34
+25
 
-34
+Décision en matière d'autorisation
+d'expertiser à l'étranger
 
-34
+25
 
-Selon le
-temps
-consacré,
-mais max.
-136
-150 / h mais
-max. 200
+1.27.
 
-contrôle des entreprises délégataires, y
-compris cours d'instruction, par heure
+34 à 204
+émolument de
+l'expertise selon
+catégorie, diminué
+de ¼
 
-Selon le
-temps
-consacré,
-mais max.
-136
+1.28.
+
+Etude de dossiers techniques, par heure
 
 selon l'article 5
 
-29
+1.29.
 
-176.21
-1.27.
+Contrôle d'un véhicule neuf muni d'un
+certificat de conformité européen
 
-Autorisation de délégation
+68 à 204
 
-70
+Entreprises délégataires
+1.30.
 
-1.28.
+Cours d'instruction pour les délégataires,
+y compris l'autorisation
+
+100
+
+Cours d'instruction pour le contrôle du
+freinage en charge au sein de
+l'entreprise, y compris l'autorisation
+
+300
+
+1.32.
 
 Modification d'une autorisation
 
 45
 
-1.29.
+1.33.
 
-Absence à l'expertise sans excuse ou avec
-excuse tardive d'après la convocation
+Contrôle du formulaire d'immatriculation
+complété par des délégataires ou des
+importateurs
 
-1.30.
+34
 
-Deuxième demande de report de date
-d'expertise, sauf dans les cas dûment justifiés
-
-25
-
-Rappel d'un véhicule à l'expertise non présenté
-dans le délai imparti
+Contrôle de la déclaration de conformité
+d'un attelage ou modification de la
+puissance complétée par des
+délégataires
 
 25
 
 1.31.
-1.32.
 
-Contrôle obligatoire extraordinaire selon OETV
+1.34.
 
-1.33.
+Plaques professionnelles et permis collectifs
+1.35.
+1.36.
+1.37.
 
-Autorisation d'expertiser à l'étranger
+Décision de délivrance de permis de
+circulation collectif
 
-émolument
-de l'expertise
-selon catégorie,
-diminué de ¼
+430
 
-selon le temps
-consacré, mais
-max. 268
-25
+Décision de délivrance de permis de
+circulation collectif supplémentaire
+
+300
+
+Décision de refus d'octroi de permis de
+circulation collectif
+
+200
+
+29
+
+176.21
+1.38.
+1.39.
+
+Inspection et contrôle du respect des
+exigences, par heure
+Contrôle subséquent du maintien du/des
+permis de circulation collectif(s), décision
+
+selon l'article 5
+70
+
+1.40.
+
+Procédure d'avertissement
+
+150 à 200
+
+1.41.
+
+Décision de retrait des plaques
+professionnelles et du permis de
+circulation collectif
+
+200 à 500
 
 2. Dispositions concernant les conducteurs
 2.1.
@@ -3788,624 +3703,411 @@ max. 268
 2.5.
 
 2.6.
-2.7.
-2.8.
 
-Délivrance d'un permis de conduire
+2.7.
+
+Etablissement d'un permis de conduire
 international ou traduction
 
 45
 
-Délivrance d'un permis de conduire sous forme
-de carte de crédit
+Etablissement d'un permis de conduire
+au format carte de crédit
 
-70
+71
 
-Duplicata, modification sur le permis de
-conduire sous forme de carte de crédit,
-changement de nom, codes, etc.
+Etablissement d'un nouveau permis de
+conduire suite à une perte, un vol ou
+toutes autres circonstances nécessitant
+son remplacement
 
 45
 
-Délivrance d'un permis de conduire suisse sans
-examen, au vu d'un permis de conduire
-étranger
-
-215
-
-Adjonction sans examen de catégorie(s)
-supplémentaire(s) sur un permis de conduire
-suisse
-
-145
-
-Délivrance d'une autorisation de former des
-élèves conducteurs de camions
+Etablissement d'une autorisation de
+former des apprentis chauffeurs de
+camion
 
 150
 
-Renouvellement d'une autorisation de former
-des élèves conducteurs de camions
+Renouvellement d'une autorisation de
+former des apprentis chauffeurs de
+camion
 
 90
 
-Autorisation de conduire permettant de suivre
-les cours du permis à l'essai hors délai
+Etablissement d'une autorisation de
+conduire permettant de suivre les cours
+du permis à l'essai hors délai
 
 90
+
+Certificat de capacité (carte 95) pour
+chauffeur professionnel
+
+35
+
+3. Dispositions concernant les demandes de
+permis de conduire et les examens
+3.1.
+
+Traitement de la demande et admission
+
+45
+
+3.2.
+
+Traitement de la demande et admission
+pour une catégorie professionnelle
+
+60
+
+3.3.
+
+Examen théorique collectif
+
+45
+
+3.4.
+
+Examen théorique individuel
+
+165
 
 30
 
 176.21
-3. Dispositions concernant les demandes de permis
-de conduire et les examens
-3.1.
-
-Délivrance des permis d'élèves et des permis
-de conduire
-3.1.1.
-
-Catégorie A
-
-3.1.1.1.
-
-Catégorie A limitée en puissance 25KW et 0,16
-KW/kg
- si le candidat ne possède aucun permis des
-catégorie ou sous-catégories A1, B, B1
- si le candidat possède un permis des
-catégorie ou sous-catégories A1, B, B1
- levée de la restriction selon l'article 24, alinéa
-3, OAC
-
-3.1.1.2.
-
-Catégorie A non limitée en puissance
- si le candidat ne possède aucun permis des
-catégorie ou sous-catégories A1, B, B1
- si le candidat possède un permis des
-catégorie ou sous-catégories A1, B, B1
-
-3.1.2.
-
-Sous-catégorie A1
-
-3.1.2.1.
-3.1.2.2.
-
-Sous-catégorie A1 dès 16 ans
-Sous-catégorie A1 dès 18 ans
- si le candidat ne possède aucun permis des
-catégorie ou sous-catégorie B, B1
- si le candidat possède un permis des
-catégorie ou sous-catégorie B, B1
-
-3.1.3.
-
-Catégories B, BE et sous-catégorie B1
-
-3.1.3.1.
-
-Sous-catégorie B1
- si le candidat ne possède pas le permis de la
-catégorie A1
- si le candidat possède le permis de la
-catégorie A1
- autorisation de transporter des personnes à
-titre professionnel
-Catégorie B
- si le candidat ne possède aucun permis des
-sous-catégories A1, B1
- si le candidat possède un permis des souscatégories A1, B1
- autorisation de transporter des personnes à
-titre professionnel
-
-3.1.3.2.
-
-315
-286
-107
-
-315
-286
-
-315
-
-315
-178
-
-315
-286
-298
-
-315
-286
-298
-
-31
-
-176.21
-3.1.3.3.
-
-Catégorie BE
- si le candidat ne possède aucun permis des
-catégories ou sous-catégories A, A1, B, B1
- si le candidat possède un permis des
-catégories ou sous-catégories A, A1, B1
- si le candidat possède le permis de la
-catégorie B
-
-3.1.4.
-
-Catégorie C et sous-catégorie C1
-
-3.1.4.1.
-
-Catégorie C
- si le candidat ne possède aucun permis des
-catégories ou sous-catégories A, A1, B, B1,
-C1, D, D1
- si le candidat possède un permis des
-catégorie ou sous-catégories A, A1, B1
- si le candidat possède le permis de la
-catégorie B
- si le candidat possède un permis des
-catégorie ou sous-catégories C1, D, D1
-
-3.1.4.2.
-
-Sous-catégorie C1
- si le candidat ne possède aucun permis des
-catégories ou sous-catégories A, A1, B, B1,
-D, D1
- si le candidat possède un permis des
-catégorie ou sous-catégories A, A1, B1
- si le candidat possède le permis de la
-catégorie B
- si le candidat possède un permis des
-catégorie ou sous-catégorie D, D1
-
-3.1.5.
-
-Catégorie CE et sous-catégorie C1E
-
-3.1.5.1.
-
-Catégorie CE
- si le candidat ne possède aucun permis des
-catégories ou sous-catégories A, A1, B, B1,
-C, C1, D, D1
- si le candidat possède un permis des
-catégorie ou sous-catégories A, A1, B1
- si le candidat possède le permis de la
-catégorie B
- si le candidat possède un permis des
-catégorie ou sous-catégories C1, D, D1
- si le candidat possède le permis de la
-catégorie C
-
-495
-466
-332
-
-645
-615
-429
-399
-
-589
-559
-372
-156
-
-889
-859
-672
-598
-355
-
-32
-
-176.21
-3.1.5.2.
-
-Sous-catégorie C1E
- si le candidat ne possède aucun permis des
-catégories ou sous-catégories A, A1, B, B1,
-C1, D, D1
- si le candidat possède un permis des
-catégorie ou sous-catégories A, A1, B1
- si le candidat possède le permis de la
-catégorie B
- si le candidat possède un permis des
-catégorie ou sous-catégorie D, D1
- si le candidat possède le permis de la souscatégorie C1
-
-775
-745
-559
-485
-298
-
-3.1.6.
-
-Catégories D, DE et sous-catégories D1,
-D1E
-
-3.1.6.1.
-
-Catégorie D
-
-484
-
-3.1.6.2.
-
-Catégorie DE
- si le candidat ne possède pas le permis de la
-catégorie D
- si le candidat possède le permis de la
-catégorie D
-
-671
-
-3.1.6.3.
-
-3.1.6.4.
-
-Sous-catégorie D1
- si le candidat ne possède aucun permis des
-catégorie ou sous-catégorie C, C1
-Sous-catégorie D1E
- si le candidat ne possède aucun des permis
-des catégorie ou sous-catégories C, C1, D1
- si le candidat possède un permis des
-catégorie ou sous-catégorie C, C1
- si le candidat possède le permis de la souscatégorie D1
-
-3.1.7.
-
-Catégories spéciales F, G, M
-
-3.1.7.1.
-
-Catégorie spéciale F
- si le candidat ne possède pas le permis de la
-catégorie spéciale G
- si le candidat possède le permis de la
-catégorie spéciale G
- transport professionnel de personnes
-
-3.1.7.2.
-
-Catégorie spéciale G
- 30 km/h
- annotation du cours G40
-
-298
-
-429
-
-615
-112
-298
-
-328
-298
-310
-141
-74
-
-33
-
-176.21
-3.1.7.3.
-
-3.2.
-
-Catégorie spéciale M
- cyclomoteurs selon l'art. 18,
-lettres b et c, OETV
- dérogation de l'âge minimal
-selon l'art. 6, al. 4, lettre b,
-OAC
- cyclomoteurs légers selon les
-art. 18, lettre a, OETV, et 5, al.
-2, lettre d, OAC
- chaise d'invalide à propulsion
-électrique selon l'art. 5, al. 2,
-lettre e, OAC
-
-3.1.8.
-
-Admission complémentaire OACP
-
-3.1.8.1.
-
- si le candidat possède un
-permis des catégories ou
-sous-catégories C, C1, D, D1
-
-Répétitions d'examens et courses de contrôle
-a) théoriques
-b) pratiques, y compris pour la suppression
-d'une restriction
- catégories spéciales G, M
- catégories A, B, BE, DE, sous-catégories
-A1, C1E, D1E, catégorie spéciale F
- sous-catégories C1, D1
- catégories C, CE
- catégorie D
-
-3.3.
-
-L'enregistrement d'une candidature déposée
-initialement dans un autre canton et la
-délivrance d'un permis d'élève conducteur au
-vu d'un permis analogue d'un autre canton, par
-suite de changement de domicile du candidat,
-sont assujettis, pour chaque catégorie, à un
-émolument égal au chiffre 3.1.
-
-3.4.
-
-Les candidats au bénéfice d'une autorisation de
-leur canton de domicile de passer l'examen de
-conduite dans le canton du Jura s'acquittent
-des émoluments selon chiffre 3.2. lettres a
-et/ou b.
-
 3.5.
 
-Absence à un examen pratique sans excuse ou
-avec excuse tardive d'après la convocation
+Etablissement d'un permis d'élève
+conducteur ou d'une autorisation de
+conduire
 
-141
+45
 
-141
+Etablissement d'un nouveau permis
+d'élève conducteur suite à une perte, un
+vol ou toutes autres circonstances
+nécessitant son remplacement
 
-141
+45
 
-141
+Examen pratique des catégories A, A1,
+B, BE, B1, C1, C1E, DE, D1, D1E, F, G,
+M, TPP
 
-80
-44
+110
 
-56
-112
-169
-169
-224
+3.8.
+
+Examen pratique des catégories C, CE
+
+165
+
+3.9.
+
+Examen pratique de la catégorie D
+
+220
+
+3.10.
+
+Absence à un examen pratique sans
+excuse ou avec excuse tardive d'après la
+convocation
+
+3.11.
+
+Examen pratique particulier, par heure
+
+3.12.
+
+Procédure d'échange sans examen d'un
+permis de conduire étranger en permis
+de conduire suisse
+
+3.6.
+
+3.7.
 
 émolument de
 l'examen selon
-catégorie,
-diminué de ¼
-34
+catégorie, diminué
+d'¼
+selon l'article 5
 
-176.21
-4. Dispositions concernant les moniteurs et les
-écoles de conduite
+215
+
+4. Dispositions concernent les moniteurs et les
+écoles de conduites
 4.1.
 
-Inspection d'une école de conduite, par heure
+Autorisation d'exploiter une école de
+conduite ou une salle de théorie, y
+compris visite
 
-selon l'art. 5
+250
 
-4.2.
+Inspection et reconnaissance d'une salle
+d’enseignement de la théorie de la
+circulation ou d’une place d’exercice
 
-Autorisation d'enseigner
+150
 
-71
+Autorisation et prolongation de
+l’autorisation d’exercer en tant
+qu’animateur
 
-4.3.
-
-Reconnaissance d'une salle d'enseignement de
-la théorie ou d'une place d'exercice
-
-71
+50
 
 4.4.
 
-Autorisation d'animateur (2 phases)
+Contrôle de l’enseignement obligatoire
 
-71
+100
 
 4.5.
 
 Procédure d'avertissement
 
-80
+150 à 200
 
 4.6.
 
-Retrait de l'autorisation d'enseigner
+Décision de retrait de l’autorisation
+d’exercer en tant que moniteur ou de
+gérer une école de conduite
 
-150
+200 à 500
 
+4.2.
+
+4.3.
+
+31
+
+176.21
 5. Dispositions concernant les bateaux
-Permis de navigation
 5.1.
-
-Etablissement d'un nouveau permis de
-navigation, y compris lors d'un changement de
-détenteur, de raison sociale ou de bateau
-
-71
-
-Etablissement d'un nouveau permis de
-circulation suite à un changement d'assurance
-ou à des modifications techniques
-
-21
-
-Etablissement d'un duplicata d'un permis de
-circulation
-
-45
+5.2.
 
 5.3.
 
-Permis de navigation professionnel
+Etablissement d'un nouveau permis de
+navigation
 
 71
 
-5.4.
+Etablissement d'un nouveau permis de
+navigation suite à la modification d'un
+élément (sauf adresse), renouvellement,
+duplicata du permis de navigation
 
-Expertise complète sur réquisition (comprenant
-recherches, établissement d'un rapport, de
-plans, de documentations, photographies)
+30
 
-5.2.1.
+Expertise de tous genres et toutes
+catégories
 
-5.2.2.
+selon le coût facturé
+par le délégataire
 
-selon le coût
-facturé par le
-délégataire, mais
-max. 1 200
-
-6. Dispositions concernant les conducteurs de bateaux
+6. Dispositions concernant les conducteurs de
+bateaux
 6.1.
 
-Etablissement d'un nouveau permis de conduire
+Etablissement d'un permis de conduire
 
 71
 
 6.2.
 
-Etablissement d'un duplicata
+Etablissement d'un nouveau permis de
+conduire suite à une perte, un vol ou
+toutes autres circonstances nécessitant
+son remplacement
 
 45
 
+Procédure d’échange sans examen d'un
+permis de conduire étranger en permis
+de conduire suisse
+
+215
+
 6.3.
 
-Modification sur le permis de conduire,
-notamment changement de nom, codes
-
-21
-
-Délivrance d'un permis de conduire suisse sans
-examen, au vu d'un permis étranger
-
-86
-
-6.4.
-
-7. Dispositions concernant les demandes de permis de
-conduire les bateaux et les examens théoriques
+7. Dispositions concernant les demandes de
+permis de conduire de bateaux et les
+examens théoriques
 7.1.
 
-Demande d'obtention d'un permis de conduire
+Traitement de la demande
 
-194
+45
 
 7.2.
 
-Demande d'une catégorie supplémentaire sans
-examen théorique
+Examen théorique
 
-152
-35
+45
 
-176.21
-7.3.
-
-Répétition de l'examen théorique
-
-42
-
-8. Dispositions concernant les mesures administratives
+8. Dispositions concernant les mesures
+administratives
 8.1.
-
-Procédure de retrait du permis de conduire ou
-d'interdiction de conduire,
-dans les cas présentant une importance ou une
-difficulté particulières
-
-8.2.30)
 
 Procédure d'avertissement
 
+120 à 150
+
+8.2.
+
+Retrait du permis d'élève conducteur ou
+du permis de conduire
+
+170 à 600
+
 8.3.
 
-Examen de contrôle, par examen
- examen théorique
- course de contrôle
- nouvel examen de conduite
+Interdiction de conduire
+
+170 à 600
 
 8.4.
 
-Décision de réadmission, de refus d'admission,
-de refus de réadmission à la circulation
+Interdiction de faire usage d'un permis
+de conduire étranger
+
+170 à 600
+
+Refus de délivrance d'un permis d'élève
+conducteur ou de conduire
+
+100 à 300
 
 8.5.
 
-Report d'exécution d'une mesure administrative
+32
 
+176.21
 8.6.
+8.7.
+8.8.
+
+8.9.
+
+8.10.
+
+Retrait préventif du permis d'élève
+conducteur ou de conduire
+
+50 à200
+
+Annulation du permis de conduire à
+l’essai
+
+300
+
+Restitution anticipée du droit de conduire
+après le suivi d'un cours d'éducation
+routière
+
+100
+
+Traitement d’une demande de restitution du
+droit de conduire après un retrait de durée
+indéterminée, une renonciation, une
+annulation, un refus ou une interdiction de
+conduire
+
+100 à 400
+
+Report du délai d'exécution d'une mesure de
+retrait ou d'interdiction
+
+50
+
+Autorisation de suivre les cours de formation
+complémentaire
+
+170
+
+8.12.
+
+Prolongation du délai d’attente
+
+170
+
+8.13.
 
 Autres décisions en matière de mesures
 administratives
 
-9.
+8.11.
 
-Dispositions diverses
+max. 500
 
+9. Dispositions diverses
 9.1.
-
-Extrait d'un fichier informatisé, déclarations ou
-attestations diverses, y compris renseignement
-sur l'identité du détenteur et de l'assureur d'un
-numéro de plaque, la pièce
-
 9.2.
+
+Renseignements sur l'identité du détenteur
+sur la base d'un numéro de plaques
+
+10
+
+Traitement, sur demande, de fichiers
+d'adresses, par heure
+
+selon l'article 5
+
+Décision de retrait de plaques, signes
+distinctifs, permis de circulation ou de
+navigation
+
+140
+
+Transmission à la police cantonale du
+mandat de saisie du permis et/ou des
+plaques de contrôle (y compris intervention
+de la police au domicile)
+
+200
+
+9.5.
+
+Mise en place d’un arrangement de paiement
+
+10
+
+9.6.
+
+Recherche dans la banque de données des
+véhicules anciens (y compris délivrance d’un
+extrait), par heure
+
+selon l’article 5
+
 9.3.
 
 9.4.
 
-Traitement, sur demande, de fichiers d'adresses,
-par heure
-Plaques professionnelles
-1. Décision de délivrance ou de refus de permis
-de circulation collectif
-2. Décision de délivrance ou de refus d'un
-permis de circulation collectif supplémentaire
-3. Inspection et contrôle du respect des
-exigences, par heure
-Décision en matière de séquestre
+9.7.
 
-100 à 500
-max. 1 000
-120 à 150
-42
-134
-selon le ch. 3.1.
-70 à 300
-40
-max. 200
+Attestations officielles diverses
 
-10 à 20
-selon l’article 5
+25
 
-430
-300
-selon l’article 5
-140
-
-L'émolument pourra être augmenté de 100 par
-cas, lorsque l'intéressé provoque, de manière
-répétée, l'ouverture de procédures de séquestre
-pour le même motif.
-
-36
+33
 
 176.21
-10.
+10. Autorisations spéciales
+(Les émoluments fédéraux sont perçus Autorisation
+unique
+en sus)
 
-Autorisations spéciales
+valable pour
+une seule
+course
 
-(Les émoluments fédéraux sont perçus en
-sus)
 10.1.
 
 10.2.
@@ -4418,140 +4120,158 @@ sus)
 
 10.6.
 
-Circulation de nuit, dimanche et jours
-fériés, pour un véhicule lourd ou un
-train routier
-Véhicules dépourvus de plaques mais
-couverts en assurance RC, affectés
-au trafic interne d'une entreprise, sur
-parcours limité (art. 32 et 33 OAV)
-Transfert ou emploi de véhicules
-spéciaux, immatriculés ou non, par
-véhicule
-remorquage de containers, sur un
-parcours déterminé, par véhicule
-tracteur
-Transports spéciaux avec poids ou
-dimensions dépassant les limites
-légales, sans excéder les normes
-fixées par l'article 79 OCR, par
-véhicule ou train routier
+Validité
+jusqu’à 1
+an
 
-57
+Circulation de nuit, dimanche
+et jours fériés, par unité de
+transport
 
-112
+60
+
+120
 
 200
 
-112
+Véhicules dépourvus de
+plaques mais couverts en
+assurance RC, affectés au
+trafic interne d'une entreprise
+ou véhicules sans plaques sur
+les chantiers (art. 32 et 33
+OAV)
+
+60
+
+120
 
 200
 
-57
+Transfert ou emploi d'un
+véhicule spécial, immatriculé
+ou non
 
-112
+60
 
-200
-
-57
-
-112
+120
 
 200
 
-57
+Remorquage de containers,
+sur un parcours déterminé,
+par unité de transport
 
-112
+60
+
+120
 
 200
 
-Transports exceptionnels dont les poids et
-dimensions excèdent les normes fixées par
-l'article 79 OCR, par véhicule ou train routier, pour
-chaque course qui débute, transite ou se termine
-sur territoire jurassien :
-pour un poids total de 44 000 à 50 000 kg
-pour un poids total supérieur à 50 000 kg
+Transports spéciaux avec
+poids ou dimensions
+dépassant les limites légales,
+sans excéder les normes
+fixées par l'article 79 OCR,
+par véhicule ou train routier
+
+60
+
+120
+
+200
 
 125
-180
+
+200
+
+250
+
+200
+
+250
+
+300
+
+60
+
+120
+
+200
+
+Transports exceptionnels dont
+les poids et dimensions
+excèdent les normes fixées
+par l'article 79 OCR, par
+véhicule ou train routier, pour
+chaque course qui débute,
+transite ou se termine sur
+territoire jurassien :
+pour un poids total de 44 000
+à 50 000 kg
+pour un poids total supérieur à
+50 000 kg
 
 10.7.
 
-Modification d’une autorisation
+Validité
+jusqu’à
+6 mois ou
+unique pour
+plusieurs
+courses
 
-21
+Utilisation industrielle d'un
+véhicule agricole
 
-11.
+34
 
-Permis à court terme et plaques d'exportation
+176.21
+10.8.
+
+Modification d'une autorisation
+
+25
+
+11. Permis à court terme et plaques d'exportation
 (la prime d'assurance RC étant perçue en sus)
-
 11.1.
 
-Classe I
-Classe II
-Classe III
-Classe lV
+Etablissement d'un permis à court terme
 
-11.2.
-12.
-
-Véhicules automobiles agricoles
-Motocycles
-Véhicules automobiles légers
-jusqu'à 3 500 kg
-Machines de travail industrielles,
-véhicules automobiles lourds,
-tracteurs industriels
-
-57
-57
 71
 
-86
+11.2.
 
-Autorisation de se rendre à l'expertise selon
-article 72 OAC
+Dépôt de garantie pour plaques à court
+terme
+
+200
+
+11.3.
+
+Restitution tardive des plaques
+
+60
+
+11.4.
+
+Autorisation de se rendre à l’expertise avec
+un véhicule sans plaque
 
 30
 
 Permis à court terme (avec assurance RC)
-pour cyclomoteurs (24 heures)
+pour cyclomoteurs
 
-10
-37
+25
 
-176.21
-13.
+12. Autorisations pour manifestations sur et hors de
+la voie publique
 
-Autorisations pour manifestations sportives
+120 à 500
 
-13.1.
-
-Décision relative à des courses automobiles,
-rallyes, courses de motocycles, moto-cross, trial,
-karting, courses internes, essais, courses de
-cycles, courses pédestres, manifestations
-nautiques, autres manifestations sportives
-motorisées ou non motorisées
-
-70
-
-à
-
-750
-
-Installation d'une piste ou d'un circuit sportif, ou
-renouvellement annuel
-
-70
-
-à
-
-750
-
-13.2.
+11.5.
 
 Service de la
 consommation
@@ -4579,8 +4299,6 @@ Etude de dossier, rédaction de rapport et
 décision, par heure
 
 1.3.
-
-2.
 
 max. 250
 
@@ -4629,6 +4347,15 @@ patente ou de permis
 150
 300
 
+35
+
+176.21
+2.
+
+Affaires vétérinaires
+Décision en matière d'autorisations
+2.1.
+
 Autorisation de détenir des animaux
 sauvages
 
@@ -4646,16 +4373,6 @@ zoologique
 à
 
 200
-
-Affaires vétérinaires
-Décision en matière d'autorisations
-2.1.
-2.2.
-
-38
-
-176.21
-2.3.
 
 Autorisation d'organiser une exposition ou
 une bourse d'animaux ou de faire de la
@@ -4803,11 +4520,8 @@ l'exportation
 
 80
 
-500
-
-à
-
-900
+2.2.
+2.3.
 
 2.6.
 2.7.
@@ -4817,6 +4531,9 @@ la détention des animaux
 
 Importation/exportation
 
+36
+
+176.21
 Contrôle des viandes
 Les émoluments perçus pour le contrôle des
 animaux avant abattage et le contrôle des viandes
@@ -4825,10 +4542,12 @@ Commerce du bétail
 2.19. Délivrance et renouvellement de la patente
 de marchand de bétail
 
-39
+500
 
-176.21
-Autres prestations
+à
+
+900
+
 2.20. Etablissement d'un rapport, par page
 
 15
@@ -4853,6 +4572,8 @@ animaux
 à
 
 500
+
+Autres prestations
 
 2.23. Interventions, contrôles et inspections
 ayant donné lieu à contestation, prestations
@@ -4897,6 +4618,9 @@ d'avocat
 Art. 25 1 La Chambre des avocats perçoit les émoluments suivants :
 a) pour l'inscription au registre des avocats ou au tableau des avocats
 ressortissants des Etats membres de l'UE et de l'AELE : 300 points;
+37
+
+176.21
 b) pour toute décision qu'elle rend, notamment en matière disciplinaire ou sur
 demande de levée du secret professionnel : de 200 à 1 000 points; jusqu'à
 2 000 points dans les cas présentant une importance ou une difficulté
@@ -4905,10 +4629,6 @@ particulières.
 
 lors de l'inscription au tableau des avocats stagiaires (art. 32 de la loi
 concernant la profession d’avocat17)).26)
-
-40
-
-176.21
 2bis La commission des examens d’avocat perçoit un émolument de 400 points
 
 pour l'inscription à l'examen d'avocat, ainsi qu'aux épreuves d'aptitude et
@@ -4957,6 +4677,9 @@ les émoluments en matière de protection de l'enfant et de l'adulte4);
 les émoluments judiciaires5);
 les émoluments des notaires6);
 les émoluments en matière de documents cadastraux7).
+38
+
+176.21
 
 Disposition
 transitoire
@@ -4971,9 +4694,6 @@ droit en vigueur
 
 Art. 30 1 Le décret du 4 décembre 1986 fixant les émoluments de
 l'administration cantonale est abrogé.
-41
-
-176.21
 2 Les dispositions du droit en vigueur sont abrogées ou modifiées comme il
 
 suit :
@@ -5002,16 +4722,16 @@ g) décret du 13 décembre 1990 concernant le financement de la formation
 professionnelle11) :
 Article 16
 Abrogé.
+
+39
+
+176.21
 h) décret du 22 décembre 1988 fixant le tarif des émoluments pour
 l’établissement de plans de répartition des impôts municipaux, abrogé;
 i) décret du 22 décembre 1988 concernant la taxation en matière d'impôts
 directs de l'Etat et des communes12) :
 Article 26, alinéa 3
 …9)
-
-42
-
-176.21
 j) décret du 24 juin 1998 concernant les taxes perçues en matière de
 patentes d'auberge, de licences d'alcool et d'autorisations de spectacle13) :
 Titre de la section 2
@@ -5038,15 +4758,15 @@ Articles 31 et 32
 Abrogés.
 m) décret du 6 décembre 1978 concernant les émoluments sur les mines,
 abrogé.
+
+40
+
+176.21
+
 Entrée en
 vigueur
 
 Art. 31 1 Le Gouvernement fixe l'entrée en vigueur16) du présent décret.
-
-43
-
-176.21
-
 2 Il fixe l'entrée en vigueur16) de l'abrogation du décret fixant les taxes perçues
 
 en matière de police des étrangers dès que le droit fédéral règle la matière.
@@ -5083,27 +4803,26 @@ RSJU 176.331
 21) Introduit par l'art. 25 de la loi du 26 octobre 2011 concernant le guichet virtuel sécurisé, en
 vigueur depuis le 1ermai 2012 (RSJU 170.42)
 22) Abrogé par le ch. III de la loi du 29 février 2012 portant adaptation du droit cantonal à la
-modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1er juin 2012
+modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1 er juin 2012
 23) Nouvelle teneur selon le ch. VI de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
-l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
-24) Introduit par l'article 7, alinéa 1, de la loi du 21 novembre 2012 concernant les nouvelles
-entreprises innovantes, en vigueur depuis le 1erfévrier 2013 (RSJU 901.6)
+l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
 2)
 
-44
+41
 
 176.21
 
-25) Nouvelle
+24) Introduit par l'article 7, alinéa 1, de la loi du 21 novembre 2012 concernant les nouvelles
 
+entreprises innovantes, en vigueur depuis le 1erfévrier 2013 (RSJU 901.6)
 teneur selon le ch. I du décret du 17 décembre 2014, en vigueur depuis le
 1er février 2015
-26) Nouvelle teneur selon le ch. I du décret du 9 décembre 2015, en vigueur depuis le 1er mars
+26) Nouvelle teneur selon le ch. I du décret du 9 décembre 2015, en vigueur depuis le 1 er mars
 2016
 27) Introduit par le ch. I du décret du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
-28) Introduit par le ch. I du décret du 22 juin 2016, en vigueur depuis le 1 er janvier 2017
-29) Abrogé par le ch. I du décret du 22 juin 2016, en vigueur depuis le 1er janvier 2017
+28) Introduit par le ch. I du décret du 22 juin 2016, en vigueur depuis le 1er janvier 2017
+29) Abrogé par le ch. I du décret du 22 juin 2016, en vigueur depuis le 1 er janvier 2017
 30) Nouvelle teneur selon le ch. I du décret du 22 juin 2016, en vigueur depuis le 1 er janvier
 2017
 31) Nouvelle dénomination selon les articles 61 et suivants du décret d'organisation du
@@ -5116,9 +4835,12 @@ Gouvernement et de l'administration cantonale du 25 octobre 1990, en vigueur dep
 36) Nouvelle dénomination selon l'article 16a du décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 1 er janvier 2016
 37) Introduit par le ch. I du décret du 26 juin 2019, en vigueur depuis le 1er octobre 2019
+38) Nouvelle teneur du titre selon le ch. I du décret du 2 septembre 2020, en vigueur depuis le
+1er janvier 2021
+39) Nouvelle teneur selon le ch. I du décret du 2 septembre 2020, en vigueur depuis le
+1er janvier 2021
+40) Nouvelle teneur selon l'article 30, alinéa 1, de la loi du 28 octobre 2020 portant introduction
+de la loi fédérale sur les jeux d'argent (RSJU 935.52), en vigueur depuis le 1er janvier 2021
+25) Nouvelle
 
-45
-
-176.21
-
-46
+42
