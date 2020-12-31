@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "170.010"
 title: "Behördenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/2105/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/751"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Behördenverordnung *
 (BehV)
-vom 15. Juni 1998 (Stand 1. Januar 2020)
+vom 15. Juni 1998 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 29 der Kantonsverfassung vom 24. Wintermonat 1872, *
 beschliesst:
@@ -96,9 +96,9 @@ Entschädigungen:
 
 1. *
 
-2. *
+1a. *
 
-2
+2. *
 
 Der Standeskommission:
 a) *
@@ -107,12 +107,17 @@ Fr. 145'000.-b) *
 Zulage regierender Landammann1)
 Fr. 25'000.-c) *
 Zulage stillstehender Landammann
-Fr. 10'000.-Übrige Behördenmitglieder:
+Fr. 10'000.-Des Grossen Rates:
+a)
+Grossratspräsident
+Fr. 3'600.-b)
+Mitglieder des Grossen Rates
+Fr. 500.-Übrige Behördenmitglieder:
 a) *
 Kantonsgerichtspräsident
 Fr. 60'000.-b) *
-Grossratspräsident
-Fr. 3'100.-c) *
+…
+c) *
 Präsident Erbschaftsbehörde innerer Landesteil
 Fr. 1'600.-d) *
 Präsident Erbschaftsbehörde äusserer Landesteil
@@ -122,23 +127,26 @@ Fr. 5'300.-f) *
 Mitglieder Fachkommission Heimatschutz
 Fr. 1'200.--
 
-…*
+2
 
-Beginnt oder endet das Amt ausserhalb der üblichen Amtsperiode, wird die
-Entschädigung pro rata ausbezahlt. *
-3
+…*
 
 1)
 
-2
-
 Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
+2
+
 Kanton Appenzell Innerrhoden
-Art. 6a *
-1
 
 170.010
+
+Beginnt oder endet das Amt oder die feste Entschädigung ausserhalb der
+üblichen Amtsperiode, wird die Entschädigung pro rata ausbezahlt. *
+3
+
+Art. 6a *
+1
 
 Weitere Leistungen für Standeskommission *
 
@@ -175,25 +183,28 @@ aus der Standeskommission inklusive Einkünften aus Wertschriften, Liegenschafte
 Die Ausrichtung ist an folgende Bedingungen geknüpft:
 
 1.
-2. *
-
-4
 
 Der Anspruch entsteht frühestens nach acht vollen Amtsjahren als
 Mitglied der Standeskommission bis zum Rücktritt und sofern im
 Rücktrittsjahr mindestens das 50. Altersjahr erreicht wird.
+
+3
+
+170.010
+2. *
+
+4
+
+Kanton Appenzell Innerrhoden
+
 Das zurücktretende Mitglied der Standeskommission hat Antrag zu
 stellen. Die Einstufung erfolgt durch den Säckelmeister bzw. für den
 Säckelmeister durch den regierenden Landammann.
 
 Die Auszahlung erfolgt in zwölf gleichen Monatsbeträgen.
 
-3
-
-170.010
 Art. 8 *
 
-Kanton Appenzell Innerrhoden
 Grosser Rat und kantonale Kommissionen *
 
 Mitglieder des Grossen Rates und der kantonalen Kommissionen erhalten
@@ -203,8 +214,9 @@ den ganzen Tag. *
 1
 
 Das Präsidium erhält einen Zuschlag von Fr. 20.-- für jeden Halbtag, die
-Präsidien der vorberatenden Kommissionen und der Staatswirtschaftlichen
-Kommission des Grossen Rates erhalten einen solchen von Fr. 100.--. *
+Präsidien der vorberatenden Kommissionen, der Gerichtskommission und
+der Staatswirtschaftlichen Kommission des Grossen Rates erhalten einen
+solchen von Fr. 100.--. *
 2
 
 Für das Verfassen eines Amtsberichts erhält das verantwortliche Mitglied
@@ -235,6 +247,12 @@ das Aktenstudium angemessen erhöhen.
 Der Kantonsgerichtspräsident erhält keine Sitzungsgelder, keine Präsidialzuschläge und keine Entschädigung für das Aktenstudium.
 4
 
+4
+
+Kanton Appenzell Innerrhoden
+
+170.010
+
 Stirbt der Kantonsgerichtspräsident im Amt, besteht ein Anspruch auf
 Lohnfortzahlung gemäss Personalrecht des Staatspersonals. Als Monatslohn gilt ein Zwölftel der Jahresentschädigung.
 5
@@ -242,15 +260,9 @@ Lohnfortzahlung gemäss Personalrecht des Staatspersonals. Als Monatslohn gilt e
 Art. 9 *
 1
 
-4
-
 Ergänzende Regelungen
 
 Weitere Entschädigungen werden durch die Standeskommission geregelt.
-
-Kanton Appenzell Innerrhoden
-
-170.010
 
 Sie kann für Kommission, für die sie Wahlorgan ist, die Entschädigungen
 näher regeln. *
@@ -753,6 +765,44 @@ eingefügt
 
 2019-45
 
+19.10.2020
+
+01.01.2021
+
+Art. 6 Abs. 1, 1a.
+
+eingefügt
+
+2020-39
+
+19.10.2020
+
+01.01.2021
+
+Art. 6 Abs. 1, 2., b) aufgehoben
+
+2020-39
+
+19.10.2020
+
+01.01.2021
+
+Art. 6 Abs. 3
+
+geändert
+
+2020-39
+
+19.10.2020
+
+01.01.2021
+
+Art. 8 Abs. 2
+
+geändert
+
+2020-39
+
 7
 
 170.010
@@ -896,6 +946,16 @@ eingefügt
 
 2019-45
 
+Art. 6 Abs. 1, 1a.
+
+19.10.2020
+
+01.01.2021
+
+eingefügt
+
+2020-39
+
 Art. 6 Abs. 1, 2.
 
 22.10.2012
@@ -931,6 +991,14 @@ Art. 6 Abs. 1, 2., b) 02.12.2019
 geändert
 
 2019-45
+
+Art. 6 Abs. 1, 2., b) 19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-39
 
 Art. 6 Abs. 1, 2., c)
 
@@ -988,6 +1056,16 @@ eingefügt
 
 2019-45
 
+Art. 6 Abs. 3
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-39
+
 Art. 6a
 
 03.12.2012
@@ -1038,6 +1116,21 @@ geändert
 
 2019-45
 
+8
+
+170.010
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 6a Abs. 4
 
 02.12.2019
@@ -1067,21 +1160,6 @@ Art. 7
 geändert
 
 -
-
-8
-
-170.010
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 7 Abs. 1
 
@@ -1182,6 +1260,16 @@ Art. 8 Abs. 2
 geändert
 
 2019-45
+
+Art. 8 Abs. 2
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-39
 
 Art. 8 Abs. 3
 
