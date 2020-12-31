@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.300"
 title: "Verordnung über die Organisation des Verwaltungsgerichtes"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/183053/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/242134/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9621"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Tribunale
 amministrativo (OOTA)
-del 5 dicembre 2008 (stato 1 gennaio 2020)
+del 5 dicembre 2008 (stato 1 gennaio 2021)
 
 emanata dal Tribunale amministrativo il 5 dicembre 2008
 visto l'art. 14 LOG1)
@@ -23,16 +23,16 @@ Art. 1
 Presidenza, compiti
 1
 La Corte plenaria è diretta dal presidente. Essa
-a) * svolge i compiti assegnatile dalla legge sull'organizzazione giudiziaria 2);
+a) * svolge i compiti assegnatile dalla legge sull'organizzazione giudiziaria2);
 b)
-esercita la vigilanza sulle commissioni d'espropriazione 3);
+esercita la vigilanza sulle commissioni d'espropriazione3);
 c)
-adempie ai compiti in relazione all'autorità di conciliazione e al tribunale arbitrale secondo il diritto federale in materia di assicurazioni sociali 4);
+adempie ai compiti in relazione all'autorità di conciliazione e al tribunale arbitrale secondo il diritto federale in materia di assicurazioni sociali4);
 d)
 nomina le commissioni giudiziarie per la durata del mandato;
 e)
 approva il preventivo e il conto annuale del Tribunale amministrativo a destinazione del Gran Consiglio;
-f) * licenzia il rapporto di gestione a destinazione del Gran Consiglio 5);
+f) * licenzia il rapporto di gestione a destinazione del Gran Consiglio5);
 g) * presenta alla Commissione della gestione del Gran Consiglio le proposte di
 credito suppletivo6) necessarie secondo il diritto sulla gestione finanziaria;
 h)
@@ -125,9 +125,9 @@ e)
 prestazioni complementari, indennità per perdita di guadagno;
 f)
 assegni familiari;
-g) * aiuto alle vittime di reati;
-h) * aiuto sociale;
-i) * gratuito patrocinio.
+g) * aiuto alle vittime di reati.
+h) * …
+i) * …
 2
 
 173.300
@@ -141,9 +141,11 @@ b)
 assicurazione malattia;
 c)
 assicurazione militare;
-d) * sanità.
+d) * sanità;
 e) * …
 f) * …
+g) * aiuto sociale;
+h) * gratuito patrocinio.
 Art. 6
 4a Camera
 1
@@ -191,7 +193,6 @@ Art. 8
 Attribuzione in caso di dubbio
 1
 Se per la trattazione di una controversia entrano in questione diverse camere, i relativi presidenti stabiliscono di comune accordo la camera competente. Se non riescono ad accordarsi, l'attribuzione avviene ad opera della Corte plenaria.
-
 3
 
 173.300
@@ -245,14 +246,12 @@ c)
 Commissione informatica.
 2
 La Corte plenaria può istituire altre commissioni permanenti o non permanenti.
-
-4
-
-173.300
 Art. 13 *
+4
 
 …
 
+173.300
 Art. 14 *
 
 …
@@ -283,7 +282,7 @@ Compiti presidenziali e competenze
 Il presidente dirige il Tribunale amministrativo e sorveglia l'attività dello stesso.
 Gli competono in particolare i seguenti compiti: *
 a)
-evasione di tutte le pratiche amministrative e di diritto del personale, fatte sal ve le competenze della Corte plenaria;
+evasione di tutte le pratiche amministrative e di diritto del personale, fatte salve le competenze della Corte plenaria;
 b)
 preparazione degli affari riservati alla Corte plenaria e alla Commissione amministrativa;
 c) * partecipazione alle sedute del Gran Consiglio sul preventivo, sul conto annuale e sul rapporto di gestione del Tribunale;
@@ -305,13 +304,14 @@ i)
 coordinamento dell'impiego di attuari d'intesa con i presidenti delle camere;
 j) * ricorso ad attuari ad hoc d'intesa con i presidenti delle camere, per quanto lo
 richieda il carico di lavoro del Tribunale;
+k)
+occupazione dei posti di stage semestrale;
+
 5
 
 173.300
-k)
 l)
 
-occupazione dei posti di stage semestrale;
 garanzia del controllo dei crediti e responsabilità per un impiego parsimonioso
 ed economico dei crediti e per un sistema di controllo interno adeguato;
 m) * redazione delle bozze di preventivo e di conto annuale, nonché del rapporto di
@@ -327,7 +327,7 @@ Sgravio
 Il presidente viene sgravato da compiti di giurisprudenza nella misura del tempo
 impiegato per le attività presidenziali.
 2
-Il vicepresidente sostiene il presidente nell'adempimento dei suoi compiti e lo sostituisce. In caso di sostituzione gli spettano compiti e competenze presidenziali 1).
+Il vicepresidente sostiene il presidente nell'adempimento dei suoi compiti e lo sostituisce. In caso di sostituzione gli spettano compiti e competenze presidenziali7).
 3
 Per compiti particolari si può ricorrere anche agli altri giudici.
 
@@ -353,15 +353,15 @@ Retribuzione
 1. Attuari
 1
 Gli attuari con impiego fisso vengono attribuiti al massimo alla classe di stipendio
-24 secondo la legge cantonale sul personale2). *
+24 secondo la legge cantonale sul personale8). *
 2
-All'inizio del rapporto di lavoro, la Corte plenaria stabilisce lo stipendio iniziale se condo le disposizioni del diritto cantonale sul personale.
+All'inizio del rapporto di lavoro, la Corte plenaria stabilisce lo stipendio iniziale secondo le disposizioni del diritto cantonale sul personale.
 3
 Il presidente decide ogni anno sull'aumento dello stipendio, nonché su premi di
 prestazione e premi spontanei, secondo il diritto cantonale sul personale.
 
-1)
-2)
+7)
+8)
 
 6
 
@@ -406,14 +406,14 @@ Art. 25
 Retribuzione
 1
 Il cancelliere viene attribuito alla classe di stipendio 17 secondo la legge cantonale
-sul personale1), il rimanente personale di cancelleria alle classi di stipendio da 11 a
+sul personale9), il rimanente personale di cancelleria alle classi di stipendio da 11 a
 13.
 2
 Per la determinazione dello stipendio all'inizio del rapporto di lavoro e del futuro
-aumento dello stipendio fanno stato le medesime competenze valide per gli attuari 2).
+aumento dello stipendio fanno stato le medesime competenze valide per gli attuari10).
 
-1)
-2)
+9)
+10)
 
 CSC 170.400
 Cfr. art. 20 cpv. 2 e 3 della presente ordinanza
@@ -429,16 +429,16 @@ D'intesa con il Dipartimento competente, il Tribunale amministrativo può affida
 determinati servizi dell'Amministrazione cantonale attività che non rientrano tra i
 suoi compiti fondamentali, come:
 a)
-l'incasso delle tasse giudiziarie3);
+l'incasso delle tasse giudiziarie11);
 b)
 il coinvolgimento dell'Ufficio del personale per questioni inerenti il diritto del
-personale e gli stipendi4);
+personale e gli stipendi12);
 c)
-la delega della responsabilità per i sistemi informatici 5);
+la delega della responsabilità per i sistemi informatici13);
 d)
-la gestione dei locali del Tribunale (manutenzione, pulizia) 6);
+la gestione dei locali del Tribunale (manutenzione, pulizia)14);
 e) * l'incasso di pretese di rimborso non ancora saldate concernenti l'assistenza
-giudiziaria gratuita7).
+giudiziaria gratuita15).
 2
 Il Tribunale amministrativo concorda con gli uffici l'indennità per le loro spese.
 
@@ -461,26 +461,26 @@ da un collaboratore della cancelleria.
 2
 Per settori speciali, il presidente può anche accordare ad un attuario il diritto di firmare insieme a un collaboratore della cancelleria.
 
-3)
-4)
-5)
-6)
-7)
-
-8
+11)
 
 Amministrazione delle finanze
 Ufficio del personale
+13)
 Ufficio d'informatica
+14)
 Ufficio edile
+15)
 Amministrazione delle imposte
+12)
+
+8
 
 173.300
 9. Pubblicità
 Art. 30
 Pubblicazioni
 1
-Il Tribunale amministrativo pubblica tutte le decisioni più importanti in forma ano nima sulla sua homepage in internet6).
+Il Tribunale amministrativo pubblica tutte le decisioni più importanti in forma anonima sulla sua homepage in internet16).
 2
 Allo stesso modo, il Tribunale procede, se ciò è prescritto, alla lettura pubblica di
 sentenze e informa su dibattimenti pubblici.
@@ -493,7 +493,7 @@ Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-6)
+16)
 
 www.vg.gr.ch
 
@@ -541,6 +541,12 @@ Decisione
 21.02.2020
 21.02.2020
 21.02.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
 
 10
 
@@ -583,6 +589,12 @@ Entrata in vigore
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
@@ -623,6 +635,12 @@ Art. 17 cpv. 1, m)
 Art. 17 cpv. 2
 Art. 20 cpv. 1
 Art. 30 cpv. 3
+Art. 4 cpv. 1, g)
+Art. 4 cpv. 1, h)
+Art. 4 cpv. 1, i)
+Art. 5 cpv. 1, d)
+Art. 5 cpv. 1, g)
+Art. 5 cpv. 1, h)
 
 Cambiamento
 prima versione
@@ -663,6 +681,12 @@ modifica
 modifica
 modifica
 modifica
+modifica
+abrogazione
+abrogazione
+modifica
+introduzione
+introduzione
 
 Rimando AGS
 2017-035
@@ -694,6 +718,12 @@ Rimando AGS
 2020-005
 2020-005
 2020-005
+2021-009
+2021-009
+2021-009
+2021-009
+2021-009
+2021-009
 
 173.300
 
@@ -711,11 +741,17 @@ Art. 3 cpv. 1, o)
 Art. 3 cpv. 1, p)
 Art. 3 cpv. 1, q)
 Art. 4 cpv. 1, g)
+Art. 4 cpv. 1, g)
+Art. 4 cpv. 1, h)
 Art. 4 cpv. 1, h)
 Art. 4 cpv. 1, i)
+Art. 4 cpv. 1, i)
+Art. 5 cpv. 1, d)
 Art. 5 cpv. 1, d)
 Art. 5 cpv. 1, e)
 Art. 5 cpv. 1, f)
+Art. 5 cpv. 1, g)
+Art. 5 cpv. 1, h)
 Art. 6 cpv. 1, g)
 Art. 6 cpv. 1, i)
 Art. 6 cpv. 1, j)
@@ -751,11 +787,17 @@ Decisione
 21.02.2020
 21.02.2020
 21.02.2020
+10.11.2020
+21.02.2020
+10.11.2020
+21.02.2020
+10.11.2020
+21.02.2020
+10.11.2020
 21.02.2020
 21.02.2020
-21.02.2020
-21.02.2020
-21.02.2020
+10.11.2020
+10.11.2020
 21.02.2020
 26.09.2017
 21.02.2020
@@ -791,11 +833,17 @@ Entrata in vigore
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2020
+01.01.2021
+01.01.2020
+01.01.2021
+01.01.2020
+01.01.2021
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
+01.01.2021
+01.01.2021
 01.01.2020
 01.01.2018
 01.01.2020
@@ -831,11 +879,17 @@ introduzione
 introduzione
 introduzione
 modifica
+modifica
 introduzione
+abrogazione
 introduzione
+abrogazione
+modifica
 modifica
 abrogazione
 abrogazione
+introduzione
+introduzione
 modifica
 modifica
 modifica
@@ -870,11 +924,17 @@ Rimando AGS
 2020-005
 2020-005
 2020-005
+2021-009
+2020-005
+2021-009
+2020-005
+2021-009
+2020-005
+2021-009
 2020-005
 2020-005
-2020-005
-2020-005
-2020-005
+2021-009
+2021-009
 2020-005
 2017-035
 2020-005
