@@ -5,5665 +5,2049 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)"
 short: "OEaux"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20200401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20200401-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20210101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la protection des eaux
-
 814.201
+
+Ordonnance<br>sur la protection des eaux
 
 (OEaux)
-du 28 octobre 1998 (Etat le 1er avril 2020)
+
+du 28 octobre 1998 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse,
-vu les art. 9, 14, al. 7, 16, 19, al. 1, 27, al. 2, 36a, al. 2, 46, al. 2, 47, al. 1, et 57, al. 4,
-de la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)1,2
+
+vu les art. 9, 14, al. 7, 16, 19, al. 1, 27, al. 2, 36*a*, al. 2, 46, al. 2, 47, al. 1, et 57, al. 4, de la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)[^1],[^2]
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 But et principe
 
-Art. 1
+<sup>1</sup> La présente ordonnance a pour but de protéger les eaux superficielles et les eaux souterraines contre les atteintes nuisibles et de permettre leur utilisation durable.
 
-But et principe
+<sup>2</sup> A cet effet, toutes les mesures prises en vertu de la présente ordonnance doivent tenir compte des objectifs écologiques fixés pour les eaux (annexe 1).
 
-1 La présente ordonnance a pour but de protéger les eaux superficielles et les eaux
+###### Art. 2 Champ d’application
 
-souterraines contre les atteintes nuisibles et de permettre leur utilisation durable.
-2 À cet effet, toutes les mesures prises en vertu de la présente ordonnance doivent
+<sup>1</sup>
 
-tenir compte des objectifs écologiques fixés pour les eaux (annexe 1).
-Art. 2
+La présente ordonnance régit:
 
-Champ d’application
+- a. les objectifs écologiques fixés pour les eaux;
+- b. les exigences auxquelles doit satisfaire la qualité des eaux;
+- c. l’évacuation des eaux;
+- d. l’élimination des boues d’épuration;
+- e. les exigences auxquelles doivent satisfaire les exploitations pratiquant la garde d’animaux de rente;
+- f. les mesures d’organisation du territoire relatives aux eaux;
+- g. le maintien de débits résiduels convenables;
+- h.[^3] la prévention et la réparation d’autres atteintes nuisibles aux eaux;
+- i. l’octroi de subventions fédérales.
 
-1 La présente ordonnance régit:
+<sup>2</sup> La présente ordonnance ne s’applique aux substances radioactives que si ces dernières exercent un effet biologique dû à leurs propriétés chimiques. Dans la mesure où ces substances exercent un effet biologique dû au rayonnement, les législations sur la protection contre le rayonnement et sur l’énergie nucléaire s’appliquent.
 
-a.
+# Chapitre 2 Evacuation des eaux
 
-les objectifs écologiques fixés pour les eaux;
+## Section 1 Notions d’eaux polluées et d’eaux non polluées
 
-b.
+###### Art. 3
 
-les exigences auxquelles doit satisfaire la qualité des eaux;
+<sup>1</sup>
 
-c.
+L’autorité détermine si, en cas de déversement dans les eaux ou en cas d’infiltration, les eaux à évacuer sont considérées comme polluées ou non, en fonction:
 
-l’évacuation des eaux;
+- a. du type, de la quantité, des propriétés et des périodes de déversement des substances susceptibles de polluer les eaux et présentes dans les eaux à évacuer;
+- b. de l’état des eaux réceptrices.
 
-d.
+<sup>2</sup>
 
-l’élimination des boues d’épuration;
+En cas d’infiltration, l’autorité examine également si:
 
-e.
+- a. les eaux à évacuer peuvent être polluées en raison des atteintes existantes au sol ou au sous-sol non saturé;
+- b.[^4] les eaux à évacuer sont suffisamment épurées dans le sol;
+- c. les valeurs indicatives fixées dans l’ordonnance du 1<sup>er</sup> juillet 1998 sur les atteintes portées aux sols (OSol)[^5] peuvent être respectées à long terme, excepté en cas d’infiltration dans une installation prévue à cet effet ou dans les talus et les bandes de verdure situés aux abords des voies de circulation.
 
-les exigences auxquelles doivent satisfaire les exploitations pratiquant la
-garde d’animaux de rente;
+<sup>3</sup>
 
-f.
+Les eaux de ruissellement provenant des surfaces bâties ou imperméabilisées sont en règle générale classées parmi les eaux non polluées si elles s’écoulent:
 
-les mesures d’organisation du territoire relatives aux eaux;
+- a. des toits;
+- b.[^6] des routes, des chemins et des places sur lesquels ne sont pas transvasées, ni traitées ni stockées des quantités considérables de substances pouvant polluer les eaux, et si, en cas d’infiltration, ces eaux sont suffisamment épurées dans le sol; en évaluant si les quantités de substances sont considérables, on tiendra compte du risque d’accident;
+- c.[^7] des voies ferrées, s’il est garanti que l’on renonce à long terme à y utiliser des produits phytosanitaires ou si, en cas d’infiltration, une couche de sol biologiquement active permet une rétention et une dégradation suffisantes des produits phytosanitaires.
 
-g.
+## Section 2 Planification de l’évacuation des eaux
 
-le maintien de débits résiduels convenables;
+###### Art. 4 Planification régionale de l’évacuation des eaux
 
-h.3 la prévention et la réparation d’autres atteintes nuisibles aux eaux;
-i.
+<sup>1</sup> Les cantons veillent à établir un plan régional de l’évacuation des eaux (PREE) lorsque, pour assurer une protection efficace des eaux dans une région limitée formant une unité hydrologique, les mesures de protection des eaux prises par les communes doivent être harmonisées.
 
-l’octroi de subventions fédérales.
+<sup>2</sup>
 
-2 La présente ordonnance ne s’applique aux substances radioactives que si ces der-
+Le PREE détermine notamment:
 
-nières exercent un effet biologique dû à leurs propriétés chimiques. Dans la mesure
-RO 1998 2863
-1
-RS 814.20
-2
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-3
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
+- a. où sont implantées les stations centrales d’épuration et quels périmètres doivent y être raccordés;
+- b. quelles eaux superficielles sont aptes à recevoir les déversements d’eaux à évacuer, en particulier en cas de précipitations, et dans quelle mesure elles s’y prêtent;
+- c. dans quelles stations centrales d’épuration les exigences relatives aux déversements doivent être renforcées ou complétées.
 
-1
+<sup>3</sup> Lorsqu’elle établit le PREE, l’autorité tient compte de l’espace requis par les eaux, de la protection contre les crues et des mesures de protection des eaux autres que le traitement des eaux polluées.
 
-814.201
+<sup>4</sup> Le PREE est contraignant pour la planification et la définition des mesures de protection des eaux dans les communes.
 
-Protection de l’équilibre écologique
+<sup>5</sup> Il est accessible au public.
 
-où ces substances exercent un effet biologique dû au rayonnement, les législations
-sur la protection contre le rayonnement et sur l’énergie nucléaire s’appliquent.
+###### Art. 5 Planification communale de l’évacuation des eaux
 
-Chapitre 2
-Section 1
+<sup>1</sup> Les cantons veillent à l’établissement de plans généraux d’évacuation des eaux (PGEE) qui garantissent dans les communes une protection efficace des eaux et une évacuation adéquate des eaux en provenance des zones habitées.
 
-Évacuation des eaux
-Notions d’eaux polluées et d’eaux non polluées
+<sup>2</sup>
 
-Art. 3
-1 L’autorité détermine si, en cas de déversement dans les eaux ou en cas d’infiltration, les eaux à évacuer sont considérées comme polluées ou non, en fonction:
+Le PGEE définit au moins:
 
-a.
+- a. les périmètres à l’intérieur desquels les réseaux d’égouts publics doivent être construits;
+- b. les zones dans lesquelles les eaux de ruissellement provenant des surfaces bâties ou imperméabilisées doivent être évacuées séparément des autres eaux à évacuer;
+- c. les zones dans lesquelles les eaux non polluées doivent être évacuées par infiltration;
+- d. les zones dans lesquelles les eaux non polluées doivent être déversées dans des eaux superficielles;
+- e. les mesures à prendre pour que les eaux non polluées dont l’écoulement est permanent ne soient plus amenées à la station centrale d’épuration;
+- f. l’endroit où les stations centrales d’épuration doivent être construites, le procédé de traitement dont elles doivent être équipées et la capacité qu’elles doivent avoir;
+- g. les zones dans lesquelles des systèmes autres que les stations centrales d’épuration des eaux doivent être utilisés et comment les eaux doivent être évacuées dans ces zones.
 
-du type, de la quantité, des propriétés et des périodes de déversement des
-substances susceptibles de polluer les eaux et présentes dans les eaux à évacuer;
+<sup>3</sup>
 
-b.
+Au besoin, le PGEE est adapté:
 
-de l’état des eaux réceptrices.
+- a. en fonction du développement des zones habitées;
+- b. lorsqu’un PREE est établi ou modifié.
 
-2 En cas d’infiltration, l’autorité examine également si:
+<sup>4</sup> Il est accessible au public.
 
-a.
+## Section 3 Evacuation des eaux polluées
 
-les eaux à évacuer peuvent être polluées en raison des atteintes existantes au
-sol ou au sous-sol non saturé;
+###### Art. 6 Déversement dans les eaux
 
-b.4 les eaux à évacuer sont suffisamment épurées dans le sol;
-les valeurs indicatives fixées dans l’ordonnance du 1er juillet 1998 sur les
-atteintes portées aux sols (OSol)5 peuvent être respectées à long terme, excepté en cas d’infiltration dans une installation prévue à cet effet ou dans les
-talus et les bandes de verdure situés aux abords des voies de circulation.
+<sup>1</sup> L’autorité autorise le déversement d’eaux polluées dans les eaux superficielles, les drainages, les rivières et ruisseaux souterrains si les exigences fixées dans l’annexe 3 pour le déversement dans les eaux sont respectées.
 
-c.
+<sup>2</sup>
 
-3 Les eaux de ruissellement provenant des surfaces bâties ou imperméabilisées sont
-en règle générale classées parmi les eaux non polluées si elles s’écoulent:
+Elle renforce ou complète les exigences:
 
-a.
+- a. si, du fait du déversement d’eaux polluées, les eaux réceptrices ne respectent pas les exigences de qualité des eaux définies dans l’annexe 2 ou que cette décision s’impose pour respecter les exigences résultant de décisions ou d’accords internationaux, et
+- b. si, sur la base d’investigations (art. 47), il est établi que la qualité insuffisante des eaux est due en grande partie au déversement des eaux polluées et que les mesures qui s’imposent dans la station d’épuration ne sont pas disproportionnées.
 
-des toits;
+<sup>3</sup> Elle peut renforcer ou compléter les exigences si la qualité des eaux définie dans l’annexe 2 n’est pas suffisante pour permettre une utilisation spécifique des eaux concernées.
 
-b.6
+<sup>4</sup>
 
-des routes, des chemins et des places sur lesquels ne sont pas transvasées, ni
-traitées ni stockées des quantités considérables de substances pouvant polluer les eaux, et si, en cas d’infiltration, ces eaux sont suffisamment épurées
-dans le sol; en évaluant si les quantités de substances sont considérables, on
-tiendra compte du risque d’accident;
+Elle peut assouplir les exigences:
 
-c.7 des voies ferrées, s’il est garanti que l’on renonce à long terme à y utiliser
-des produits phytosanitaires ou si, en cas d’infiltration, une couche de sol
-biologiquement active permet une rétention et une dégradation suffisantes
-des produits phytosanitaires.
-4
-5
-6
-7
+- a. si une réduction de la quantité d’eaux déversées permet de diminuer la quantité de substances pouvant polluer les eaux, bien que des concentrations plus fortes de substances soient autorisées, ou
+- b. si le déversement de substances non valorisables présentes dans les eaux industrielles pollue globalement moins l’environnement qu’un autre mode d’élimination; les exigences de qualité des eaux définies dans l’annexe 2 et les décisions ou accords internationaux doivent être respectés.
 
-2
+###### Art. 7 Déversement dans les égouts publics
 
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-RS 814.12
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Nouvelle teneur selon le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la mod. du
-droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
-1er août 2005 (RO 2005 2695).
+<sup>1</sup> L’autorité autorise le déversement dans les égouts publics des eaux industrielles visées dans l’annexe 3.2 ou d’autres eaux polluées visées dans l’annexe 3.3 si les exigences desdites annexes sont respectées.
 
-Protection des eaux. O
+<sup>2</sup>
 
-Section 2
+Elle renforce ou complète les exigences si, du fait du déversement de ces eaux polluées:
 
-Planification de l’évacuation des eaux
+- a. le fonctionnement des égouts publics peut être entravé ou perturbé;
+- b. les exigences relatives au déversement des eaux provenant de la station centrale d’épuration ne peuvent pas être respectées ou ne peuvent l’être qu’au prix de mesures disproportionnées, ou si le fonctionnement de la station peut être entravé ou perturbé d’une autre manière, ou si
+- c.[^8] ...
+- d. le fonctionnement de la station dans laquelle sont incinérées les boues d’épuration peut être entravé ou perturbé.
 
-Art. 4
+<sup>3</sup>
 
-Planification régionale de l’évacuation des eaux
+Elle peut assouplir les exigences:
 
-814.201
+- a. si une réduction de la quantité d’eaux déversées permet de diminuer la quantité de substances pouvant polluer les eaux, bien que des concentrations plus fortes de substances soient autorisées;
+- b. si le déversement de substances non valorisables présentes dans les eaux industrielles pollue globalement moins l’environnement qu’un autre mode d’élimination et que les eaux provenant de la station centrale d’épuration respectent les exigences relatives au déversement dans les eaux, ou
+- c. si cette mesure est opportune pour le fonctionnement de la station d’épuration.
 
-1 Les cantons veillent à établir un plan régional de l’évacuation des eaux (PREE)
+###### Art. 8 Infiltration
 
-lorsque, pour assurer une protection efficace des eaux dans une région limitée formant une unité hydrologique, les mesures de protection des eaux prises par les
-communes doivent être harmonisées.
-2 Le PREE détermine notamment:
+<sup>1</sup> Il est interdit de laisser s’infiltrer les eaux polluées.
 
-a.
+<sup>2</sup>
 
-où sont implantées les stations centrales d’épuration et quels périmètres doivent y être raccordés;
+L’autorité peut autoriser l’infiltration d’eaux polluées communales ou d’autres eaux polluées de composition analogue:
 
-b.
+- a. si les eaux polluées ont été traitées et que les exigences auxquelles est soumis le déversement dans les eaux sont respectées;
+- b. si les eaux du sous-sol concernées respectent, après infiltration des eaux polluées, les exigences de qualité des eaux définies dans l’annexe 2;
+- c. si les eaux sont infiltrées dans une station prévue à cet effet, si les valeurs indicatives fixées dans l’OSol[^9] ne sont pas dépassées même à long terme ou si la fertilité du sol est assurée même à long terme lorsqu’il n’existe pas de valeurs indicatives, et
+- d. si les exigences relatives au fonctionnement des installations d’évacuation et d’épuration qui déversent des eaux dans le milieu récepteur (art. 13 à 17) sont respectées.
 
-quelles eaux superficielles sont aptes à recevoir les déversements d’eaux à
-évacuer, en particulier en cas de précipitations, et dans quelle mesure elles
-s’y prêtent;
+###### Art. 9 Eaux à évacuer particulières
 
-c.
+<sup>1</sup> Les eaux polluées qui sont produites hors du périmètre des égouts publics et dont le déversement, l’infiltration ou la valorisation par mélange aux engrais de ferme (art. 12, al. 4, LEaux) n’est pas admis doivent être collectées dans une fosse sans écoulement et périodiquement amenées dans une station centrale d’épuration ou dans une installation spéciale de traitement.
 
-dans quelles stations centrales d’épuration les exigences relatives aux déversements doivent être renforcées ou complétées.
+<sup>2</sup> Les eaux à évacuer provenant du traitement des engrais de ferme, de la production hors-sol et de procédés de production végétale analogues doivent être utilisées dans l’agriculture ou dans l’horticulture conformément à l’état de la technique et dans le respect des exigences de l’environnement.
 
-3 Lorsqu’elle établit le PREE, l’autorité tient compte de l’espace requis par les eaux,
+<sup>3</sup>
 
-de la protection contre les crues et des mesures de protection des eaux autres que le
-traitement des eaux polluées.
-4 Le PREE est contraignant pour la planification et la définition des mesures de pro-
+Les eaux à évacuer provenant d’installations sanitaires mobiles doivent être collectées et ne peuvent être déversées dans les égouts publics qu’au moyen d’équipements appropriés. Font exception à cette règle les installations sanitaires:
 
-tection des eaux dans les communes.
-5 Il est accessible au public.
+- a. des véhicules ferroviaires dotés d’un système de traitement des eaux;
+- b. des véhicules ferroviaires destinés au trafic à longue distance et mis en service avant le 1<sup>er</sup> janvier 1997;
+- c. des véhicules ferroviaires destinés au trafic régional et urbain et mis en service avant le 1<sup>er</sup> janvier 2000.
 
-Art. 5
-
-Planification communale de l’évacuation des eaux
-
-1 Les cantons veillent à l’établissement de plans généraux d’évacuation des eaux
-
-(PGEE) qui garantissent dans les communes une protection efficace des eaux et une
-évacuation adéquate des eaux en provenance des zones habitées.
-2 Le PGEE définit au moins:
-
-a.
-
-les périmètres à l’intérieur desquels les réseaux d’égouts publics doivent être
-construits;
-
-b.
-
-les zones dans lesquelles les eaux de ruissellement provenant des surfaces
-bâties ou imperméabilisées doivent être évacuées séparément des autres eaux
-à évacuer;
-
-c.
-
-les zones dans lesquelles les eaux non polluées doivent être évacuées par infiltration;
-
-d.
-
-les zones dans lesquelles les eaux non polluées doivent être déversées dans
-des eaux superficielles;
-
-e.
-
-les mesures à prendre pour que les eaux non polluées dont l’écoulement est
-permanent ne soient plus amenées à la station centrale d’épuration;
-
-3
-
-814.201
-
-Protection de l’équilibre écologique
-
-f.
-
-l’endroit où les stations centrales d’épuration doivent être construites, le procédé de traitement dont elles doivent être équipées et la capacité qu’elles
-doivent avoir;
-
-g.
-
-les zones dans lesquelles des systèmes autres que les stations centrales
-d’épuration des eaux doivent être utilisés et comment les eaux doivent être
-évacuées dans ces zones.
-
-3 Au besoin, le PGEE est adapté:
-
-a.
-
-en fonction du développement des zones habitées;
-
-b.
-
-lorsqu’un PREE est établi ou modifié.
-
-4 Il est accessible au public.
-
-Section 3
-
-Évacuation des eaux polluées
-
-Art. 6
-
-Déversement dans les eaux
-
-1 L’autorité autorise le déversement d’eaux polluées dans les eaux superficielles, les
-
-drainages, les rivières et ruisseaux souterrains si les exigences fixées dans l’annexe 3
-pour le déversement dans les eaux sont respectées.
-2 Elle renforce ou complète les exigences:
-
-a.
-
-si, du fait du déversement d’eaux polluées, les eaux réceptrices ne respectent
-pas les exigences de qualité des eaux définies dans l’annexe 2 ou que cette
-décision s’impose pour respecter les exigences résultant de décisions ou
-d’accords internationaux, et
-
-b.
-
-si, sur la base d’investigations (art. 47), il est établi que la qualité insuffisante des eaux est due en grande partie au déversement des eaux polluées et
-que les mesures qui s’imposent dans la station d’épuration ne sont pas disproportionnées.
-
-3 Elle peut renforcer ou compléter les exigences si la qualité des eaux définie dans
-l’annexe 2 n’est pas suffisante pour permettre une utilisation spécifique des eaux
-concernées.
-4 Elle peut assouplir les exigences:
-
-4
-
-a.
-
-si une réduction de la quantité d’eaux déversées permet de diminuer la quantité de substances pouvant polluer les eaux, bien que des concentrations plus
-fortes de substances soient autorisées, ou
-
-b.
-
-si le déversement de substances non valorisables présentes dans les eaux industrielles pollue globalement moins l’environnement qu’un autre mode
-d’élimination; les exigences de qualité des eaux définies dans l’annexe 2 et
-les décisions ou accords internationaux doivent être respectés.
-
-Protection des eaux. O
-
-Art. 7
-
-814.201
-
-Déversement dans les égouts publics
-
-1 L’autorité autorise le déversement dans les égouts publics des eaux industrielles
-
-visées dans l’annexe 3.2 ou d’autres eaux polluées visées dans l’annexe 3.3 si les
-exigences desdites annexes sont respectées.
-2 Elle renforce ou complète les exigences si, du fait du déversement de ces eaux
-polluées:
-
-a.
-
-le fonctionnement des égouts publics peut être entravé ou perturbé;
-
-b.
-
-les exigences relatives au déversement des eaux provenant de la station centrale d’épuration ne peuvent pas être respectées ou ne peuvent l’être qu’au
-prix de mesures disproportionnées, ou si le fonctionnement de la station peut
-être entravé ou perturbé d’une autre manière, ou si
-
-c.8 …
-d.
-
-le fonctionnement de la station dans laquelle sont incinérées les boues
-d’épuration peut être entravé ou perturbé.
-
-3 Elle peut assouplir les exigences:
-
-a.
-
-si une réduction de la quantité d’eaux déversées permet de diminuer la quantité de substances pouvant polluer les eaux, bien que des concentrations plus
-fortes de substances soient autorisées;
-
-b.
-
-si le déversement de substances non valorisables présentes dans les eaux industrielles pollue globalement moins l’environnement qu’un autre mode
-d’élimination et que les eaux provenant de la station centrale d’épuration
-respectent les exigences relatives au déversement dans les eaux, ou
-
-c.
-
-si cette mesure est opportune pour le fonctionnement de la station d’épuration.
-
-Art. 8
-
-Infiltration
-
-1 Il est interdit de laisser s’infiltrer les eaux polluées.
-2 L’autorité peut autoriser l’infiltration d’eaux polluées communales ou d’autres
-
-eaux polluées de composition analogue:
-
-8
-9
-
-a.
-
-si les eaux polluées ont été traitées et que les exigences auxquelles est soumis le déversement dans les eaux sont respectées;
-
-b.
-
-si les eaux du sous-sol concernées respectent, après infiltration des eaux polluées, les exigences de qualité des eaux définies dans l’annexe 2;
-
-c.
-
-si les eaux sont infiltrées dans une station prévue à cet effet, si les valeurs
-indicatives fixées dans l’OSol9 ne sont pas dépassées même à long terme ou
-si la fertilité du sol est assurée même à long terme lorsqu’il n’existe pas de
-valeurs indicatives, et
-
-Abrogée par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4791).
-RS 814.12
-
-5
-
-814.201
-d.
-
-Protection de l’équilibre écologique
-
-si les exigences relatives au fonctionnement des installations d’évacuation et
-d’épuration qui déversent des eaux dans le milieu récepteur (art. 13 à 17)
-sont respectées.
-
-Art. 9
-
-Eaux à évacuer particulières
-
-1 Les eaux polluées qui sont produites hors du périmètre des égouts publics et dont le
-
-déversement, l’infiltration ou la valorisation par mélange aux engrais de ferme
-(art. 12, al. 4, LEaux) n’est pas admis doivent être collectées dans une fosse sans
-écoulement et périodiquement amenées dans une station centrale d’épuration ou
-dans une installation spéciale de traitement.
-2 Les eaux à évacuer provenant du traitement des engrais de ferme, de la production
-hors-sol et de procédés de production végétale analogues doivent être utilisées dans
-l’agriculture ou dans l’horticulture conformément à l’état de la technique et dans le
-respect des exigences de l’environnement.
-3 Les eaux à évacuer provenant d’installations sanitaires mobiles doivent être col-
-
-lectées et ne peuvent être déversées dans les égouts publics qu’au moyen d’équipements appropriés. Font exception à cette règle les installations sanitaires:
-a.
-
-des véhicules ferroviaires dotés d’un système de traitement des eaux;
-
-b.
-
-des véhicules ferroviaires destinés au trafic à longue distance et mis en service avant le 1er janvier 1997;
-
-c.
-
-des véhicules ferroviaires destinés au trafic régional et urbain et mis en service avant le 1er janvier 2000.
-
-Art. 10
-
-Interdiction d’éliminer les déchets avec les eaux à évacuer
+###### Art. 10 Interdiction d’éliminer les déchets avec les eaux à évacuer
 
 Il est interdit:
-a.
 
-d’éliminer les déchets solides et liquides avec les eaux à évacuer, sauf si cela
-est opportun pour le traitement des eaux;
+- a. d’éliminer les déchets solides et liquides avec les eaux à évacuer, sauf si cela est opportun pour le traitement des eaux;
+- b. d’évacuer des substances d’une façon non conforme aux indications apportées par le fabricant sur l’étiquette ou le mode d’emploi.
 
-b.
+## Section 4 Construction et exploitation d’installations d’évacuation et d’épuration des eaux
 
-d’évacuer des substances d’une façon non conforme aux indications apportées par le fabricant sur l’étiquette ou le mode d’emploi.
+###### Art. 11 Séparation des eaux à évacuer dans les bâtiments
 
-Section 4
-Construction et exploitation d’installations d’évacuation
-et d’épuration des eaux
-Art. 11
+Le détenteur de bâtiments doit veiller, lors de leur construction ou lorsqu’ils subissent des transformations importantes, à ce que les eaux météoriques ainsi que les eaux non polluées dont l’écoulement est permanent soient amenées jusqu’à l’extérieur du bâtiment sans être mélangées aux eaux polluées.
 
-Séparation des eaux à évacuer dans les bâtiments
+###### Art. 12 Raccordement aux égouts publics
 
-Le détenteur de bâtiments doit veiller, lors de leur construction ou lorsqu’ils subissent des transformations importantes, à ce que les eaux météoriques ainsi que les
-eaux non polluées dont l’écoulement est permanent soient amenées jusqu’à
-l’extérieur du bâtiment sans être mélangées aux eaux polluées.
+<sup>1</sup>
 
-6
+Le raccordement d’eaux polluées aux égouts publics hors de la zone à bâtir (art. 11, al. 2, let. c, LEaux) est considéré comme:
 
-Protection des eaux. O
+- a. opportun lorsqu’il peut être effectué conformément aux règles de la technique et aux coûts de construction usuels;
+- b. pouvant être raisonnablement envisagé lorsque les coûts du raccordement ne sont pas sensiblement plus élevés que ceux d’un raccordement comparable dans la zone à bâtir.
 
-Art. 12
+<sup>2</sup> L’autorité ne peut autoriser de nouveaux raccordements d’eaux non polluées s’écoulant en permanence dans une station centrale d’épuration (art. 12, al. 3, LEaux) que si les conditions locales ne permettent ni l’infiltration ni le déversement dans les eaux.
 
-814.201
+<sup>3</sup> Pour qu’une exploitation agricole soit libérée de l’obligation de se raccorder aux égouts publics (art. 12, al. 4, LEaux), il faut que l’importance de son cheptel bovin et porcin soit telle qu’il comprenne au minimum huit unités de gros bétail-fumure.
 
-Raccordement aux égouts publics
+###### Art. 13 Exploitation par du personnel spécialisé
 
-1 Le raccordement d’eaux polluées aux égouts publics hors de la zone à bâtir (art. 11,
+<sup>1</sup>
 
-al. 2, let. c, LEaux) est considéré comme:
-a.
+Le détenteur d’une installation servant à l’évacuation et à l’épuration des eaux doit:
 
-opportun lorsqu’il peut être effectué conformément aux règles de la technique et aux coûts de construction usuels;
+- a. maintenir l’installation en état de fonctionner;
+- b. constater tout écart par rapport à une exploitation normale, en déterminer les causes et rétablir la situation dans les plus brefs délais;
+- c. prendre toutes les mesures d’exploitation proportionnées qui contribuent à réduire la quantité de substances à évacuer.
 
-b.
+<sup>2</sup>
 
-pouvant être raisonnablement envisagé lorsque les coûts du raccordement ne
-sont pas sensiblement plus élevés que ceux d’un raccordement comparable
-dans la zone à bâtir.
+Le détenteur d’une exploitation qui déverse des eaux industrielles dans les égouts publics, de même que celui d’une station d’épuration qui déverse des eaux à évacuer dans les égouts publics ou dans les eaux, doivent garantir:
 
-2 L’autorité
+- a. que les responsables de l’exploitation ont été désignés;
+- b. que le personnel chargé de l’exploitation dispose des connaissances techniques requises, et
+- c. que la quantité et la concentration des substances déversées sont mesurées, lorsque l’autorisation comporte des exigences chiffrées.
 
-ne peut autoriser de nouveaux raccordements d’eaux non polluées
-s’écoulant en permanence dans une station centrale d’épuration (art. 12, al. 3,
-LEaux) que si les conditions locales ne permettent ni l’infiltration ni le déversement
-dans les eaux.
+<sup>3</sup>
 
-3 Pour qu’une exploitation agricole soit libérée de l’obligation de se raccorder aux
+L’autorité peut exiger des détenteurs mentionnés à l’al. 2:
 
-égouts publics (art. 12, al. 4, LEaux), il faut que l’importance de son cheptel bovin et
-porcin soit telle qu’il comprenne au minimum huit unités de gros bétail-fumure.
-Art. 13
+- a. qu’ils déterminent la quantité et la concentration des substances évacuées qui peuvent influencer la qualité des eaux polluées et celle des eaux réceptrices en raison de leurs propriétés, de leur quantité et de la période de déversement, même si l’autorisation ne comporte pas d’exigences chiffrées;
+- b. qu’ils conservent certains échantillons d’eaux polluées pendant une durée raisonnable;
+- c. qu’ils déterminent les effets du déversement ou de l’infiltration des eaux sur la qualité des eaux réceptrices, lorsque les exigences de qualité des eaux définies dans l’annexe 2 risquent de ne pas être respectées.
 
-Exploitation par du personnel spécialisé
+<sup>4</sup> La quantité et la concentration des substances déversées peuvent aussi être calculées sur la base des flux de substances.
 
-1 Le détenteur d’une installation servant à l’évacuation et à l’épuration des eaux doit:
+###### Art. 14 Déclaration concernant l’exploitation
 
-a.
+<sup>1</sup>
 
-maintenir l’installation en état de fonctionner;
+Le détenteur d’une exploitation qui déverse des eaux industrielles dans les égouts publics et le détenteur d’une station d’épuration qui déverse des eaux à évacuer dans les égouts publics ou dans les eaux doivent déclarer à l’autorité, selon les instructions de cette dernière:
 
-b.
+- a. la quantité d’eau déversée;
+- b. la quantité et la concentration des substances déversées, qu’ils doivent déterminer conformément à l’art. 13.
 
-constater tout écart par rapport à une exploitation normale, en déterminer les
-causes et rétablir la situation dans les plus brefs délais;
+<sup>2</sup>
 
-c.
+Le détenteur d’une station centrale d’épuration doit en outre déclarer:
 
-prendre toutes les mesures d’exploitation proportionnées qui contribuent à
-réduire la quantité de substances à évacuer.
+- a. les principales données d’exploitation, telles que le degré d’efficacité, la quantité de boues d’épuration et leur qualité, leur destination, la consommation d’énergie et les coûts d’exploitation;
+- b. les conditions existant dans le bassin versant de l’installation, telles que le taux de raccordement et la proportion d’eaux non polluées dont l’écoulement est permanent.
 
-2 Le détenteur d’une exploitation qui déverse des eaux industrielles dans les égouts
-publics, de même que celui d’une station d’épuration qui déverse des eaux à évacuer
-dans les égouts publics ou dans les eaux, doivent garantir:
+###### Art. 15 Contrôle par l’autorité
 
-a.
+<sup>1</sup>
 
-que les responsables de l’exploitation ont été désignés;
+L’autorité vérifie périodiquement que:
 
-b.
+- a. les exploitations qui déversent des eaux industrielles dans les égouts publics et les stations d’épuration qui déversent des eaux dans les égouts publics ou dans les eaux respectent les exigences fixées dans les autorisations;
+- b. ces exigences assurent encore une protection efficace des eaux.
 
-que le personnel chargé de l’exploitation dispose des connaissances techniques requises, et
+<sup>2</sup> Elle tient compte à cet effet des résultats des mesures effectuées par le détenteur.
 
-c.
+<sup>3</sup> Au besoin, elle adapte les autorisations et fixe les mesures à prendre. A cet effet, elle prend en considération l’urgence des mesures requises ainsi que les engagements liés aux décisions ou accords internationaux.
 
-que la quantité et la concentration des substances déversées sont mesurées,
-lorsque l’autorisation comporte des exigences chiffrées.
+###### Art. 16 Mesures préventives pour limiter les conséquences d’événements extraordinaires
 
-3 L’autorité peut exiger des détenteurs mentionnés à l’al. 2:
+<sup>1</sup> Le détenteur d’une station d’épuration qui déverse des eaux dans le milieu récepteur et le détenteur d’une exploitation qui évacue des eaux industrielles dans une station d’épuration sont tenus de prendre les mesures appropriées et économiquement supportables afin de réduire le risque de pollution des eaux en cas d’événement extraordinaire.
 
-a.
+<sup>2</sup> Si, malgré ces mesures, le risque n’est pas supportable, l’autorité ordonne les mesures complémentaires qui s’imposent.
 
-qu’ils déterminent la quantité et la concentration des substances évacuées qui
-peuvent influencer la qualité des eaux polluées et celle des eaux réceptrices
-en raison de leurs propriétés, de leur quantité et de la période de déversement, même si l’autorisation ne comporte pas d’exigences chiffrées;
+<sup>3</sup> Les prescriptions plus sévères de l’ordonnance du 27 février 1991 sur les accidents majeurs[^10] et de l’ordonnance du 20 novembre 1991 sur la garantie de l’approvisionnement en eau potable en temps de crise[^11] sont réservées.
 
-b.
+###### Art. 17 Déclaration des événements extraordinaires
 
-qu’ils conservent certains échantillons d’eaux polluées pendant une durée
-raisonnable;
+<sup>1</sup> Le détenteur d’une station d’épuration qui déverse des eaux dans le milieu récepteur doit veiller à ce que soit immédiatement déclaré à l’autorité tout événement extraordinaire qui pourrait empêcher un déversement des eaux conforme aux prescriptions ou compromettre la valorisation ou l’élimination des boues d’épuration.
 
-7
+<sup>2</sup> Le détenteur d’une exploitation qui évacue des eaux industrielles doit veiller à ce que soit immédiatement déclaré au détenteur de la station d’épuration tout événement extraordinaire qui pourrait entraver ou perturber le fonctionnement correct des installations d’évacuation et d’épuration des eaux.
 
-814.201
-c.
+<sup>3</sup> L’autorité veille à ce que les collectivités publiques et les particuliers soient informés à temps des risques d’atteintes nuisibles aux eaux dus à un événement extraordinaire. S’il faut s’attendre à des atteintes considérables au-delà des frontières cantonales ou nationales, elle veille en outre à en informer le Poste d’alarme de la Confédération ainsi que les cantons et les pays voisins.
 
-Protection de l’équilibre écologique
+<sup>4</sup> ...[^12]
 
-qu’ils déterminent les effets du déversement ou de l’infiltration des eaux sur
-la qualité des eaux réceptrices, lorsque les exigences de qualité des eaux définies dans l’annexe 2 risquent de ne pas être respectées.
+<sup>5</sup> Les obligations supplémentaires de déclarer et d’informer prévues par l’ordonnance sur les accidents majeurs sont réservées.
 
-4 La quantité et la concentration des substances déversées peuvent aussi être calcu-
+# Chapitre 3 Elimination des boues d’épuration
 
-lées sur la base des flux de substances.
-Art. 14
+###### Art. 18 Plan d’élimination des boues d’épuration
 
-Déclaration concernant l’exploitation
+<sup>1</sup> Les cantons établissent un plan d’élimination des boues d’épuration; ils l’adaptent périodiquement selon l’évolution des besoins.
 
-1 Le détenteur d’une exploitation qui déverse des eaux industrielles dans les égouts
+<sup>2</sup>
 
-publics et le détenteur d’une station d’épuration qui déverse des eaux à évacuer dans
-les égouts publics ou dans les eaux doivent déclarer à l’autorité, selon les instructions de cette dernière:
-a.
+Le plan d’élimination définit au moins:
 
-la quantité d’eau déversée;
+- a. le mode d’élimination des boues pour chaque station centrale d’épuration;
+- b. les mesures à prendre pour l’élimination envisagée, y compris la construction et la transformation des installations servant à l’élimination des boues, et le calendrier de ces mesures.
 
-b.
+<sup>3</sup> Il est accessible au public.
 
-la quantité et la concentration des substances déversées, qu’ils doivent déterminer conformément à l’art. 13.
+###### Art. 19 Installations de stockage
 
-2 Le détenteur d’une station centrale d’épuration doit en outre déclarer:
+<sup>1</sup> Le détenteur d’une station d’épuration doit veiller à pouvoir stocker les boues jusqu’à ce qu’une élimination respectueuse de l’environnement soit garantie.
 
-a.
+<sup>2</sup> Si les boues d’une station centrale d’épuration ne peuvent être éliminées en tout temps dans le respect des exigences de la protection de l’environnement, la station doit disposer d’une capacité de stockage suffisante pour deux mois au minimum.[^13]
 
-les principales données d’exploitation, telles que le degré d’efficacité, la
-quantité de boues d’épuration et leur qualité, leur destination, la consommation d’énergie et les coûts d’exploitation;
+<sup>3</sup> ...[^14]
 
-b.
+###### Art. 20 Analyse et obligation de déclarer
 
-les conditions existant dans le bassin versant de l’installation, telles que le
-taux de raccordement et la proportion d’eaux non polluées dont l’écoulement
-est permanent.
+<sup>1</sup> Le détenteur d’une station centrale d’épuration doit veiller à ce que la qualité des boues soit analysée périodiquement.
 
-Art. 15
+<sup>2</sup> ...[^15]
 
-Contrôle par l’autorité
+<sup>3</sup> ...[^16]
 
-1 L’autorité vérifie périodiquement que:
+###### Art. 21 Remise
 
-a.
+<sup>1</sup> Le détenteur d’une station centrale d’épuration doit tenir un registre indiquant les preneurs de boues, la quantité remise, la destination et le moment de la remise; ces indications sont conservées pendant dix ans au minimum et mises à la disposition de l’autorité à la demande de cette dernière.
 
-les exploitations qui déversent des eaux industrielles dans les égouts publics
-et les stations d’épuration qui déversent des eaux dans les égouts publics ou
-dans les eaux respectent les exigences fixées dans les autorisations;
+<sup>2</sup> ...[^17]
 
-b.
+<sup>3</sup> ...[^18]
 
-ces exigences assurent encore une protection efficace des eaux.
+<sup>4</sup> Il ne peut éliminer les boues d’une manière autre que celle prévue par le plan cantonal qu’avec l’accord de l’autorité cantonale. Si les boues sont éliminées dans un autre canton, l’autorité cantonale consulte au préalable l’autorité du canton preneur.
 
-2 Elle tient compte à cet effet des résultats des mesures effectuées par le détenteur.
-3 Au besoin, elle adapte les autorisations et fixe les mesures à prendre. À cet effet,
-elle prend en considération l’urgence des mesures requises ainsi que les engagements liés aux décisions ou accords internationaux.
+# Chapitre 4 Exigences imposées aux exploitations pratiquant la garde d’animaux de rente
 
-Art. 16
-
-Mesures préventives pour limiter les conséquences d’événements
-extraordinaires
-
-1 Le détenteur d’une station d’épuration qui déverse des eaux dans le milieu récep-
-
-teur et le détenteur d’une exploitation qui évacue des eaux industrielles dans une
-station d’épuration sont tenus de prendre les mesures appropriées et économiquement supportables afin de réduire le risque de pollution des eaux en cas d’événement
-extraordinaire.
-
-8
-
-Protection des eaux. O
-
-814.201
-
-2 Si, malgré ces mesures, le risque n’est pas supportable, l’autorité ordonne les
-
-mesures complémentaires qui s’imposent.
-3 Les prescriptions plus sévères de l’ordonnance du 27 février 1991 sur les accidents
-
-majeurs10 et de l’ordonnance du 20 novembre 1991 sur la garantie de l’approvisionnement en eau potable en temps de crise11 sont réservées.
-Art. 17
-
-Déclaration des événements extraordinaires
-
-1 Le détenteur d’une station d’épuration qui déverse des eaux dans le milieu récep-
-
-teur doit veiller à ce que soit immédiatement déclaré à l’autorité tout événement
-extraordinaire qui pourrait empêcher un déversement des eaux conforme aux prescriptions ou compromettre la valorisation ou l’élimination des boues d’épuration.
-2 Le détenteur d’une exploitation qui évacue des eaux industrielles doit veiller à ce
-
-que soit immédiatement déclaré au détenteur de la station d’épuration tout événement extraordinaire qui pourrait entraver ou perturber le fonctionnement correct des
-installations d’évacuation et d’épuration des eaux.
-3 L’autorité veille à ce que les collectivités publiques et les particuliers soient infor-
-
-més à temps des risques d’atteintes nuisibles aux eaux dus à un événement extraordinaire. S’il faut s’attendre à des atteintes considérables au-delà des frontières cantonales ou nationales, elle veille en outre à en informer le Poste d’alarme de la Confédération ainsi que les cantons et les pays voisins.
-4 …12
-5 Les obligations supplémentaires de déclarer et d’informer prévues par l’ordonnance sur les accidents majeurs sont réservées.
-
-Chapitre 3
-
-Élimination des boues d’épuration
-
-Art. 18
-
-Plan d’élimination des boues d’épuration
-
-1 Les cantons établissent un plan d’élimination des boues d’épuration; ils l’adaptent
-
-périodiquement selon l’évolution des besoins.
-2 Le plan d’élimination définit au moins:
-
-a.
-
-le mode d’élimination des boues pour chaque station centrale d’épuration;
-
-b.
-
-les mesures à prendre pour l’élimination envisagée, y compris la construction et la transformation des installations servant à l’élimination des boues,
-et le calendrier de ces mesures.
-
-3 Il est accessible au public.
-
-10
-11
-12
-
-RS 814.012
-RS 531.32
-Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4791).
-
-9
-
-814.201
-Art. 19
-
-Protection de l’équilibre écologique
-
-Installations de stockage
-
-1 Le détenteur d’une station d’épuration doit veiller à pouvoir stocker les boues
-
-jusqu’à ce qu’une élimination respectueuse de l’environnement soit garantie.
-2 Si les boues d’une station centrale d’épuration ne peuvent être éliminées en tout
-
-temps dans le respect des exigences de la protection de l’environnement, la station
-doit disposer d’une capacité de stockage suffisante pour deux mois au minimum.13
-3 …14
-
-Art. 20
-
-Analyse et obligation de déclarer
-
-1 Le détenteur d’une station centrale d’épuration doit veiller à ce que la qualité des
-
-boues soit analysée périodiquement.
-2 …15
-3 …16
-
-Art. 21
-
-Remise
-
-1 Le détenteur d’une station centrale d’épuration doit tenir un registre indiquant les
-
-preneurs de boues, la quantité remise, la destination et le moment de la remise; ces
-indications sont conservées pendant dix ans au minimum et mises à la disposition de
-l’autorité à la demande de cette dernière.
-2 …17
-3 …18
-4 Il ne peut éliminer les boues d’une manière autre que celle prévue par le plan cantonal qu’avec l’accord de l’autorité cantonale. Si les boues sont éliminées dans un
-autre canton, l’autorité cantonale consulte au préalable l’autorité du canton preneur.
-
-13
-14
-15
-16
-17
-18
-
-10
-
-Nouvelle teneur selon l’annexe ch. 1 de l’O du 26 mars 2003, en vigueur depuis le
-1er oct. 2006 (RO 2003 940).
-Abrogé par l’annexe ch. 1 de l’O du 26 mars 2003, avec effet au 1er oct. 2006
-(RO 2003 940).
-Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4291).
-Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4791).
-Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4791).
-Abrogé par l’annexe 3 ch. II 4 de l’O du 22 juin 2005 sur les mouvements de déchets,
-avec effet au 1er janv. 2006 (RO 2005 4199).
-
-Protection des eaux. O
-
-814.201
-
-Chapitre 4
-Exigences imposées aux exploitations pratiquant la garde
-d’animaux de rente
-Art. 22
-
-Exploitations pratiquant la garde d’animaux de rente
+###### Art. 22 Exploitations pratiquant la garde d’animaux de rente
 
 Sont réputées exploitations pratiquant la garde d’animaux de rente (art. 14 LEaux):
-a.
 
-les exploitations agricoles et les communautés d’exploitations agricoles pratiquant la garde d’animaux de rente;
+- a. les exploitations agricoles et les communautés d’exploitations agricoles pratiquant la garde d’animaux de rente;
+- b. les autres exploitations pratiquant la garde commerciale d’animaux de rente, à l’exception des exploitations possédant des animaux de zoo et de cirque ainsi que des animaux de trait, de selle ou d’agrément isolés.
 
-b.
+###### Art. 23 Unités de gros bétail-fumure (UGBF)
 
-les autres exploitations pratiquant la garde commerciale d’animaux de rente,
-à l’exception des exploitations possédant des animaux de zoo et de cirque
-ainsi que des animaux de trait, de selle ou d’agrément isolés.
+Pour convertir en UGBF le nombre d’animaux de rente d’une exploitation (art. 14, al. 4, LEaux), on se basera sur la quantité d’éléments fertilisants qu’ils produisent annuellement. Cette quantité est, pour une UGBF, de 105 kg d’azote et de 15 kg de phosphore.
 
-Art. 23
+###### Art. 24 Rayon d’exploitation usuel
 
-Unités de gros bétail-fumure (UGBF)
+<sup>1</sup> Le rayon d’exploitation usuel (art. 14, al. 4, LEaux) comprend les surfaces agricoles utiles situées à une distance maximale de 6 km par la route de l’étable où sont produits les engrais de ferme.[^19]
 
-Pour convertir en UGBF le nombre d’animaux de rente d’une exploitation (art. 14,
-al. 4, LEaux), on se basera sur la quantité d’éléments fertilisants qu’ils produisent
-annuellement. Cette quantité est, pour une UGBF, de 105 kg d’azote et de 15 kg de
-phosphore.
-Art. 24
+<sup>2</sup> Pour tenir compte des conditions locales d’exploitation, l’autorité cantonale peut réduire cette distance, ou l’augmenter de 2 km au plus.
 
-Rayon d’exploitation usuel
+###### Art. 25 Dérogations aux exigences concernant la surface utile
 
-1 Le rayon d’exploitation usuel (art. 14, al. 4, LEaux) comprend les surfaces agri-
+<sup>1</sup> Les exploitations qui pratiquent l’aviculture ou la garde de chevaux et les entreprises qui assument des tâches d’intérêt public ne sont pas tenues de disposer d’une surface utile en propre ou en fermage permettant l’épandage de la moitié au moins de la quantité d’engrais provenant de l’exploitation si la valorisation de leurs engrais de ferme est assurée par une organisation ou une autre exploitation.[^20]
 
-coles utiles situées à une distance maximale de 6 km par la route de l’étable où sont
-produits les engrais de ferme.19
-2 Pour tenir compte des conditions locales d’exploitation, l’autorité cantonale peut
+<sup>2</sup> ...[^21]
 
-réduire cette distance, ou l’augmenter de 2 km au plus.
-Art. 25
+<sup>3</sup>
 
-Dérogations aux exigences concernant la surface utile
+Par entreprise qui assume des tâches d’intérêt public (art. 14, al. 7, let. b, LEaux), on entend:
 
-1 Les exploitations qui pratiquent l’aviculture ou la garde de chevaux et les entre-
+- a. les entreprises chargées d’effectuer des essais ou travaillant dans les secteurs de la recherche ou du développement (stations de recherche, exploitations d’instituts universitaires, centres de testage, centres d’insémination, etc.);
+- b.[^22] les exploitations porcines, pour autant que 25 % au moins des besoins énergétiques des porcs soient couverts par des sous-produits issus de la transformation du lait;
+- c.[^23] les exploitations porcines, pour autant que 40 % au moins des besoins énergétiques des porcs soient couverts par des sous-produits alimentaires non issus de la transformation du lait;
+- d.[^24] les exploitations porcines, pour autant que 40 % au moins des besoins énergétiques des porcs soient couverts aussi bien par des sous-produits alimentaires issus de la transformation du lait que par des sous-produits alimentaires non issus de la transformation du lait.
 
-prises qui assument des tâches d’intérêt public ne sont pas tenues de disposer d’une
-surface utile en propre ou en fermage permettant l’épandage de la moitié au moins
-de la quantité d’engrais provenant de l’exploitation si la valorisation de leurs engrais
-de ferme est assurée par une organisation ou une autre exploitation.20
-2 …21
+<sup>4</sup> Dans le cas des exploitations pratiquant la garde mixte d’animaux de rente, les dérogations prévues à l’al. 1 ne sont applicables que pour la fraction de l’exploitation qui remplit les conditions de la dérogation.[^25]
 
-19
-20
-21
+<sup>5</sup> L’autorité cantonale accorde les dérogations visées à l’al. 1 pour une durée de cinq ans au maximum.[^26]
 
-Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en
-vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en
-vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-Abrogé par l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, avec effet au
-1er janv. 2014 (RO 2013 4145).
+###### Art. 26 et 27[^27]
 
-11
+###### Art. 28 Contrôle des installations de stockage des engrais de ferme et des digestats liquides[^28]
 
-814.201
+<sup>1</sup> L’autorité cantonale veille à ce que les installations de stockage des engrais de ferme et des digestats liquides soient contrôlées régulièrement; la fréquence des contrôles est définie en fonction du risque de pollution des eaux.[^29]
 
-Protection de l’équilibre écologique
+<sup>2</sup>
 
-3 Par entreprise qui assume des tâches d’intérêt public (art. 14, al. 7, let. b, LEaux),
-on entend:
+On contrôlera que:
 
-a.
+- a. l’installation dispose de la capacité de stockage prescrite;
+- b. les installations de stockage (y compris les conduites) sont étanches;
+- c. les installations sont en état de fonctionner;
+- d. les installations sont utilisées correctement.
 
-les entreprises chargées d’effectuer des essais ou travaillant dans les secteurs
-de la recherche ou du développement (stations de recherche, exploitations
-d’instituts universitaires, centres de testage, centres d’insémination, etc.);
+# Chapitre 5 Mesures d’organisation du territoire relatives aux eaux
 
-b.22 les exploitations porcines, pour autant que 25 % au moins des besoins énergétiques des porcs soient couverts par des sous-produits issus de la transformation du lait;
-c.23 les exploitations porcines, pour autant que 40 % au moins des besoins énergétiques des porcs soient couverts par des sous-produits alimentaires non issus de la transformation du lait;
-d.24 les exploitations porcines, pour autant que 40 % au moins des besoins énergétiques des porcs soient couverts aussi bien par des sous-produits alimentaires issus de la transformation du lait que par des sous-produits alimentaires non issus de la transformation du lait.
-4 Dans le cas des exploitations pratiquant la garde mixte d’animaux de rente, les
+###### Art. 29 Détermination des secteurs de protection des eaux et délimitation des zones et des périmètres de protection des eaux souterraines
 
-dérogations prévues à l’al. 1 ne sont applicables que pour la fraction de l’exploitation qui remplit les conditions de la dérogation.25
-5 L’autorité cantonale accorde les dérogations visées à l’al. 1 pour une durée de cinq
-ans au maximum.26
+<sup>1</sup>
 
-Art. 26 et 2727
-Art. 28
+Lorsqu’ils subdivisent leur territoire en secteurs de protection des eaux (art. 19 LEaux), les cantons déterminent les secteurs particulièrement menacés et les autres secteurs. Les secteurs particulièrement menacés décrits à l’annexe 4, ch. 11, comprennent:
 
-Contrôle des installations de stockage des engrais de ferme et des
-digestats liquides28
+- a. le secteur A<sub>u</sub> de protection des eaux, destiné à protéger les eaux souterraines exploitables;
+- b. le secteur A<sub>o</sub> de protection des eaux, destiné à protéger la qualité des eaux superficielles, si cela est nécessaire pour garantir une utilisation particulière des eaux;
+- c. l’aire d’alimentation Z<sub>u</sub>, destinée à protéger la qualité des eaux qui alimentent des captages d’intérêt public, existants et prévus, si l’eau est polluée par des substances dont la dégradation ou la rétention sont insuffisantes, ou si de telles substances présentent un danger concret de pollution;
+- d.[^30] l’aire d’alimentation Z<sub>o</sub>, destinée à protéger la qualité des eaux superficielles, si l’eau est polluée par des produits phytosanitaires ou des éléments fertilisants, entraînés par ruissellement.
 
-1 L’autorité cantonale veille à ce que les installations de stockage des engrais de
-ferme et des digestats liquides soient contrôlées régulièrement; la fréquence des
-contrôles est définie en fonction du risque de pollution des eaux.29
+<sup>2</sup> Ils délimitent, en vue de protéger les eaux du sous-sol qui alimentent des captages et des installations d’alimentation artificielle d’intérêt public, les zones de protection des eaux souterraines (art. 20 LEaux) décrites dans l’annexe 4, ch. 12. Ils peuvent également délimiter des zones de protection des eaux souterraines pour des captages et des installations d’alimentation artificielle d’intérêt public prévus, dont la localisation et la quantité à prélever sont fixées.
 
-22
-23
-24
-25
-26
-27
-28
-29
+<sup>3</sup> Ils délimitent, en vue de protéger les eaux souterraines destinées à être exploitées, les périmètres de protection des eaux souterraines (art. 21 LEaux) décrits dans l’annexe 4, ch. 13.
 
-12
+<sup>4</sup> Pour déterminer les secteurs de protection des eaux et délimiter les zones et périmètres de protection des eaux souterraines, ils s’appuient sur les informations hydrogéologiques disponibles; si ces dernières ne suffisent pas, ils veillent à procéder aux investigations hydrogéologiques nécessaires.
 
-Nouvelle teneur selon le ch. II de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5881).
-Nouvelle teneur selon le ch. III de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2407). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-Introduite par le ch. III de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2407). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en
-vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en
-vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-Abrogés par l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, avec effet
-au 1er janv. 2014 (RO 2013 4145).
-Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en
-vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en
-vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+###### Art. 30 Cartes de protection des eaux
 
-Protection des eaux. O
+<sup>1</sup>
 
-814.201
+Les cantons établissent des cartes de protection des eaux et les adaptent en fonction des besoins. Ces dernières comportent au moins:
 
-2 On contrôlera que:
+- a. les secteurs de protection des eaux;
+- b. les zones de protection des eaux souterraines;
+- c. les périmètres de protection des eaux souterraines;
+- d. les résurgences, les captages et les installations d’alimentation artificielle importants pour l’approvisionnement en eau.
 
-a.
+<sup>2</sup> Les cartes de protection des eaux sont accessibles au public. Les cantons remettent à l’Office fédéral de l’environnement (OFEV) et à chaque canton limitrophe concerné les cartes de protection des eaux et chaque année leur actualisation sous forme numérique.[^31]
 
-l’installation dispose de la capacité de stockage prescrite;
+###### Art. 31 Mesures de protection
 
-b.
+<sup>1</sup>
 
-les installations de stockage (y compris les conduites) sont étanches;
+Quiconque construit ou transforme des installations dans un secteur particulièrement menacé (art. 29, al. 1) ainsi que dans une zone ou dans un périmètre de protection des eaux souterraines, ou y exerce d’autres activités présentant un danger pour les eaux, doit prendre les mesures qui s’imposent en vue de protéger les eaux; ces mesures consistent en particulier:
 
-c.
+- a. à prendre les mesures exigées dans l’annexe 4, ch. 2;
+- b. à installer des dispositifs de surveillance, d’alarme et de piquet.
 
-les installations sont en état de fonctionner;
+<sup>2</sup>
 
-d.
+L’autorité veille:
 
-les installations sont utilisées correctement.
+- a. à ce que pour les installations existantes qui sont situées dans les zones définies à l’al. 1 et présentent un danger concret de pollution des eaux, les mesures nécessaires à la protection des eaux, en particulier celles qui sont mentionnées dans l’annexe 4, ch. 2, soient prises;
+- b. à ce que les installations existantes qui sont situées dans les zones S1 et S2 de protection des eaux souterraines et menacent un captage ou une installation d’alimentation artificielle soient démantelées dans un délai raisonnable, et à ce que d’autres mesures propres à protéger l’eau potable, en particulier l’élimination des germes ou la filtration, soient prises dans l’intervalle.
 
-Chapitre 5
+###### Art. 32 Autorisations pour les installations et les activités dans les secteurs particulièrement menacés
 
-Mesures d’organisation du territoire relatives aux eaux
+<sup>1</sup> ...[^32]
 
-Art. 29
+<sup>2</sup>
 
-Détermination des secteurs de protection des eaux et délimitation des
-zones et des périmètres de protection des eaux souterraines
+Dans les secteurs particulièrement menacés (art. 29), une autorisation au sens de l’art. 19, al. 2, LEaux, est requise en particulier pour:[^33]
 
-1 Lorsqu’ils subdivisent leur territoire en secteurs de protection des eaux (art. 19
+- a. les ouvrages souterrains;
+- b. les installations portant atteinte aux couches de couverture ou au substratum imperméable;
+- c. l’exploitation des eaux du sous-sol (y compris à des fins de chauffage et de refroidissement);
+- d. les drainages et les irrigations permanents;
+- e. les mises à découvert de la nappe phréatique;
+- f. les forages;
+- g.[^34] les installations d’entreposage d’engrais de ferme liquides et de digestats liquides;
+- h.[^35] les installations d’entreposage de liquides qui, en petite quantité, peuvent polluer les eaux, d’un volume utile de plus de 2000 l par réservoir;
+- i.[^36] les installations d’entreposage de liquides de nature à polluer les eaux d’un volume utile de plus de 450 l dans les zones et les périmètres de protection des eaux souterraines;
+- j.[^37] les places de transvasement destinées à des liquides de nature à polluer les eaux.
 
-LEaux), les cantons déterminent les secteurs particulièrement menacés et les autres
-secteurs. Les secteurs particulièrement menacés décrits à l’annexe 4, ch. 11, comprennent:
-a.
+<sup>3</sup> Si une autorisation est requise, le requérant est tenu de prouver que les exigences de protection des eaux sont respectées et de produire les documents nécessaires (le cas échéant, le résultat des investigations hydrogéologiques).
 
-le secteur Au de protection des eaux, destiné à protéger les eaux souterraines
-exploitables;
+<sup>4</sup> L’autorité accorde l’autorisation lorsque, en posant des obligations et des conditions, il est possible de garantir une protection des eaux suffisante; elle fixe aussi les exigences relatives à la mise hors service des installations.
 
-b.
+###### Art. 32a[^38] Contrôle des installations d’entreposage de liquides de nature à polluer les eaux
 
-le secteur Ao de protection des eaux, destiné à protéger la qualité des eaux
-superficielles, si cela est nécessaire pour garantir une utilisation particulière
-des eaux;
+<sup>1</sup> Les détenteurs doivent veiller à ce que les installations d’entreposage de liquides de nature à polluer les eaux assujetties à autorisation soient soumises tous les dix ans à un contrôle visuel des défauts depuis l’extérieur.[^39]
 
-c.
+<sup>2</sup>
 
-l’aire d’alimentation Zu, destinée à protéger la qualité des eaux qui alimentent des captages d’intérêt public, existants et prévus, si l’eau est polluée par
-des substances dont la dégradation ou la rétention sont insuffisantes, ou si de
-telles substances présentent un danger concret de pollution;
+Ils doivent assurer tous les 10 ans un contrôle visuel des défauts depuis l’intérieur:
 
-d.30 l’aire d’alimentation Zo, destinée à protéger la qualité des eaux superficielles, si l’eau est polluée par des produits phytosanitaires ou des éléments fertilisants, entraînés par ruissellement.
-2 Ils délimitent, en vue de protéger les eaux du sous-sol qui alimentent des captages
+- a. des réservoirs d’entreposage dont le volume utile dépasse 250 000 l sans ouvrage de protection ou sans double fond;
+- b. des réservoirs d’entreposage enterrés à simple paroi.
 
-et des installations d’alimentation artificielle d’intérêt public, les zones de protection
-des eaux souterraines (art. 20 LEaux) décrites dans l’annexe 4, ch. 12. Ils peuvent
-également délimiter des zones de protection des eaux souterraines pour des captages
-et des installations d’alimentation artificielle d’intérêt public prévus, dont la localisation et la quantité à prélever sont fixées.
-3 Ils délimitent, en vue de protéger les eaux souterraines destinées à être exploitées,
-les périmètres de protection des eaux souterraines (art. 21 LEaux) décrits dans
-l’annexe 4, ch. 13.
-4 Pour déterminer les secteurs de protection des eaux et délimiter les zones et péri-
+<sup>3</sup> Ils doivent veiller à ce que le fonctionnement des systèmes de détection des fuites des installations d’entreposage de liquides de nature à polluer les eaux soit contrôlé tous les 2 ans pour les réservoirs et les conduites à double paroi et une fois par an pour les réservoirs et les conduites à simple paroi.
 
-mètres de protection des eaux souterraines, ils s’appuient sur les informations hy30
+# Chapitre 6 Maintien de débits résiduels convenables
 
-Nouvelle teneur selon le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la modification
-du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
-1er août 2005 (RO 2005 2695).
+###### Art. 33 Prélèvements dans des cours d’eau
 
-13
+<sup>1</sup> Les prélèvements dans des cours d’eau (art. 29 LEaux) présentant des tronçons à débit permanent et des tronçons sans débit permanent sont soumis à autorisation si le cours d’eau présente un débit permanent à l’endroit du prélèvement. Les conditions requises pour l’octroi de l’autorisation (art. 30 LEaux) ne doivent être remplies que pour les tronçons à débit permanent.
 
-814.201
+<sup>2</sup> Lorsque le cours d’eau ne présente pas de débit permanent à l’endroit du prélèvement, l’autorité veille à ce que soient prises les mesures requises en vertu de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^40] et de la loi fédérale du 21 juin 1991 sur la pêche[^41].
 
-Protection de l’équilibre écologique
-
-drogéologiques disponibles; si ces dernières ne suffisent pas, ils veillent à procéder
-aux investigations hydrogéologiques nécessaires.
-Art. 30
-
-Cartes de protection des eaux
-
-1 Les cantons établissent des cartes de protection des eaux et les adaptent en fonction
-
-des besoins. Ces dernières comportent au moins:
-a.
-
-les secteurs de protection des eaux;
-
-b.
-
-les zones de protection des eaux souterraines;
-
-c.
-
-les périmètres de protection des eaux souterraines;
-
-d.
-
-les résurgences, les captages et les installations d’alimentation artificielle
-importants pour l’approvisionnement en eau.
-
-2 Les cartes de protection des eaux sont accessibles au public. Les cantons remettent
-
-à l’Office fédéral de l’environnement (OFEV) et à chaque canton limitrophe concerné les cartes de protection des eaux et chaque année leur actualisation sous forme
-numérique.31
-Art. 31
-
-Mesures de protection
-
-1 Quiconque construit ou transforme des installations dans un secteur particulière-
-
-ment menacé (art. 29, al. 1) ainsi que dans une zone ou dans un périmètre de protection des eaux souterraines, ou y exerce d’autres activités présentant un danger pour
-les eaux, doit prendre les mesures qui s’imposent en vue de protéger les eaux; ces
-mesures consistent en particulier:
-a.
-
-à prendre les mesures exigées dans l’annexe 4, ch. 2;
-
-b.
-
-à installer des dispositifs de surveillance, d’alarme et de piquet.
-
-2 L’autorité veille:
-
-31
-
-14
-
-a.
-
-à ce que pour les installations existantes qui sont situées dans les zones définies à l’al. 1 et présentent un danger concret de pollution des eaux, les mesures nécessaires à la protection des eaux, en particulier celles qui sont mentionnées dans l’annexe 4, ch. 2, soient prises;
-
-b.
-
-à ce que les installations existantes qui sont situées dans les zones S1 et S2
-de protection des eaux souterraines et menacent un captage ou une installation d’alimentation artificielle soient démantelées dans un délai raisonnable,
-et à ce que d’autres mesures propres à protéger l’eau potable, en particulier
-l’élimination des germes ou la filtration, soient prises dans l’intervalle.
-
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-
-Protection des eaux. O
-
-Art. 32
-
-814.201
-
-Autorisations pour les installations et les activités dans les secteurs
-particulièrement menacés
-
-1 …32
-2 Dans les secteurs particulièrement menacés (art. 29), une autorisation au sens de
-
-l’art. 19, al. 2, LEaux, est requise en particulier pour:33
-a.
-
-les ouvrages souterrains;
-
-b.
-
-les installations portant atteinte aux couches de couverture ou au substratum
-imperméable;
-
-c.
-
-l’exploitation des eaux du sous-sol (y compris à des fins de chauffage et de
-refroidissement);
-
-d.
-
-les drainages et les irrigations permanents;
-
-e.
-
-les mises à découvert de la nappe phréatique;
-
-f.
-
-les forages;
-
-g.34 les installations d’entreposage d’engrais de ferme liquides et de digestats liquides;
-h.35 les installations d’entreposage de liquides qui, en petite quantité, peuvent
-polluer les eaux, d’un volume utile de plus de 2000 l par réservoir;
-i.36 les installations d’entreposage de liquides de nature à polluer les eaux d’un
-volume utile de plus de 450 l dans les zones et les périmètres de protection
-des eaux souterraines;
-j.37 les places de transvasement destinées à des liquides de nature à polluer les
-eaux.
-3 Si une autorisation est requise, le requérant est tenu de prouver que les exigences
-
-de protection des eaux sont respectées et de produire les documents nécessaires (le
-cas échéant, le résultat des investigations hydrogéologiques).
-4 L’autorité accorde l’autorisation lorsque, en posant des obligations et des conditions, il est possible de garantir une protection des eaux suffisante; elle fixe aussi les
-exigences relatives à la mise hors service des installations.
-
-32
-33
-34
-
-35
-36
-37
-
-Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4291).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4291).
-Introduite par le ch. I de l’O du 18 oct. 2006 (RO 2006 4291). Nouvelle teneur selon
-l’annexe 9 ch. 4 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er
-janv. 2014 (RO 2013 4145).
-Introduite par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4291).
-Introduite par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4291).
-Introduite par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4291).
-
-15
-
-814.201
-Art. 32a38
-
-Protection de l’équilibre écologique
-
-Contrôle des installations d’entreposage de liquides de nature à
-polluer les eaux
-
-1 Les détenteurs doivent veiller à ce que les installations d’entreposage de liquides
-
-de nature à polluer les eaux assujetties à autorisation soient soumises tous les dix ans
-à un contrôle visuel des défauts depuis l’extérieur.39
-2 Ils doivent assurer tous les 10 ans un contrôle visuel des défauts depuis l’intérieur:
-
-a.
-
-des réservoirs d’entreposage dont le volume utile dépasse 250 000 l sans ouvrage de protection ou sans double fond;
-
-b.
-
-des réservoirs d’entreposage enterrés à simple paroi.
-
-3 Ils doivent veiller à ce que le fonctionnement des systèmes de détection des fuites
-
-des installations d’entreposage de liquides de nature à polluer les eaux soit contrôlé
-tous les 2 ans pour les réservoirs et les conduites à double paroi et une fois par an
-pour les réservoirs et les conduites à simple paroi.
-
-Chapitre 6
-
-Maintien de débits résiduels convenables
-
-Art. 33
-
-Prélèvements dans des cours d’eau
-
-1 Les prélèvements dans des cours d’eau (art. 29 LEaux) présentant des tronçons à
-
-débit permanent et des tronçons sans débit permanent sont soumis à autorisation si le
-cours d’eau présente un débit permanent à l’endroit du prélèvement. Les conditions
-requises pour l’octroi de l’autorisation (art. 30 LEaux) ne doivent être remplies que
-pour les tronçons à débit permanent.
-2 Lorsque le cours d’eau ne présente pas de débit permanent à l’endroit du prélève-
-
-ment, l’autorité veille à ce que soient prises les mesures requises en vertu de la loi
-fédérale du 1er juillet 1966 sur la protection de la nature et du paysage40 et de la loi
-fédérale du 21 juin 1991 sur la pêche41.
-Art. 33a42
-
-Potentiel écologique
+###### Art. 33a[^42] Potentiel écologique
 
 Le potentiel écologique des eaux est déterminé en fonction de:
 
-38
-39
-40
-41
-42
+- a. l’importance écologique des eaux dans leur état actuel;
+- b. l’importance écologique que les eaux pourraient revêtir après réparation des atteintes nuisibles causées par l’homme, dans une mesure impliquant des coûts proportionnés.
 
-16
+###### Art. 34 Plans de protection et d’utilisation des eaux
 
-a.
+<sup>1</sup> L’autorité remet la demande d’approbation des plans de protection et d’utilisation des eaux (art. 32, let. c, LEaux) à l’OFEV.
 
-l’importance écologique des eaux dans leur état actuel;
+<sup>2</sup>
 
-b.
+La demande comporte:
 
-l’importance écologique que les eaux pourraient revêtir après réparation des
-atteintes nuisibles causées par l’homme, dans une mesure impliquant des
-coûts proportionnés.
+- a. les plans de protection et d’utilisation des eaux tels qu’ils ont été décidés;
+- b. le motif pour lequel les mesures prévues constituent une compensation suffisante à la réduction des débits résiduels minimaux;
+- c. les informations précisant comment les mesures prévues seront fixées de manière contraignante pour tous pendant la durée de la concession.
 
-Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4291).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-RS 451
-RS 923.0
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
+<sup>3</sup> Les mesures de compensation en relation avec les plans de protection et d’utilisation des eaux sont considérées comme appropriées si elles servent à protéger les eaux ou les biotopes qui en dépendent. Les mesures requises de toute façon par les prescriptions fédérales sur la protection de l’environnement ne sont pas prises en compte.
 
-Protection des eaux. O
+###### Art. 35 Rapport sur les débits résiduels
 
-Art. 34
+<sup>1</sup> En cas de prélèvements d’eau destinés à des installations soumises à l’étude d’impact sur l’environnement (EIE), le rapport sur les débits résiduels (art. 33, al. 4, LEaux) constitue une partie du rapport d’impact sur l’environnement.
 
-814.201
+<sup>2</sup> En cas de prélèvements d’eau pour lesquels la Confédération doit être consultée et qui ne sont pas soumis à l’EIE, l’autorité veille à ce que l’OFEV dispose de l’avis du service cantonal spécialisé concernant le rapport sur les débits résiduels ou d’un projet définitif de cet avis. L’OFEV peut se contenter d’un examen sommaire des documents.[^43]
 
-Plans de protection et d’utilisation des eaux
+###### Art. 36 Inventaire des prélèvements d’eau existants
 
-1 L’autorité remet la demande d’approbation des plans de protection et d’utilisation
+<sup>1</sup>
 
-des eaux (art. 32, let. c, LEaux) à l’OFEV.
-2 La demande comporte:
+Pour les prélèvements servant à l’exploitation des forces hydrauliques, l’inventaire (art. 82, al. 1, LEaux) doit indiquer au moins:
 
-a.
+- a. la dénomination et la localisation du prélèvement et de la restitution (nom, coordonnées, altitude, le cas échéant nom de la centrale et de la retenue);
+- b. le début et la durée du droit d’utilisation, la portée de ce droit, en particulier le débit utilisable en m<sup>3</sup>/s, ainsi que le nom de l’usager;
+- c. le débit équipé en m<sup>3</sup>/s;
+- d. le débit résiduel imposé jusqu’alors et son point de référence ou le débit de dotation en l/s;
+- e. les autres obligations de céder de l’eau imposées à l’usager;
+- f. la participation de l’usager à l’entretien et à la correction du cours d’eau;
+- g. les autres conditions et équipements dans l’intérêt de la protection des eaux et de la pêche;
+- h. le débit Q<sub>347</sub>, le régime du cours d’eau en amont du prélèvement et les débits mensuels prélevés en m<sup>3</sup>/s, exprimés comme moyennes de plusieurs années, dans la mesure où ces données sont déjà disponibles au moment de l’inventaire;
+- i. si le cours d’eau dans lequel l’eau est prélevée traverse ou non un paysage ou un biotope répertorié dans un inventaire national ou cantonal.
 
-les plans de protection et d’utilisation des eaux tels qu’ils ont été décidés;
+<sup>2</sup> Pour les prélèvements réalisés au moyen d’installations fixes qui peuvent être autorisés en vertu de l’art. 30, let. a, LEaux et qui ne servent pas à l’exploitation des forces hydrauliques, l’inventaire mentionne au minimum le but du prélèvement et les indications de l’al. 1, let. a, b, d, h et i.
 
-b.
+<sup>3</sup> Pour les prélèvements réalisés au moyen d’installations fixes qui peuvent être autorisés en vertu de l’art. 30, let. b ou c, LEaux et qui ne servent pas à l’exploitation des forces hydrauliques, l’inventaire mentionne au minimum les indications de l’al. 1, let. a et b.
 
-le motif pour lequel les mesures prévues constituent une compensation suffisante à la réduction des débits résiduels minimaux;
-
-c.
-
-les informations précisant comment les mesures prévues seront fixées de
-manière contraignante pour tous pendant la durée de la concession.
-
-3 Les mesures de compensation en relation avec les plans de protection et d’utilisa-
-
-tion des eaux sont considérées comme appropriées si elles servent à protéger les
-eaux ou les biotopes qui en dépendent. Les mesures requises de toute façon par les
-prescriptions fédérales sur la protection de l’environnement ne sont pas prises en
-compte.
-Art. 35
-
-Rapport sur les débits résiduels
-
-1 En
-
-cas de prélèvements d’eau destinés à des installations soumises à l’étude
-d’impact sur l’environnement (EIE), le rapport sur les débits résiduels (art. 33, al. 4,
-LEaux) constitue une partie du rapport d’impact sur l’environnement.
-
-2 En cas de prélèvements d’eau pour lesquels la Confédération doit être consultée et
-qui ne sont pas soumis à l’EIE, l’autorité veille à ce que l’OFEV dispose de l’avis du
-service cantonal spécialisé concernant le rapport sur les débits résiduels ou d’un
-projet définitif de cet avis. L’OFEV peut se contenter d’un examen sommaire des
-documents.43
-
-Art. 36
-
-Inventaire des prélèvements d’eau existants
-
-1 Pour les prélèvements servant à l’exploitation des forces hydrauliques, l’inventaire
-
-(art. 82, al. 1, LEaux) doit indiquer au moins:
-
-43
-
-a.
-
-la dénomination et la localisation du prélèvement et de la restitution (nom,
-coordonnées, altitude, le cas échéant nom de la centrale et de la retenue);
-
-b.
-
-le début et la durée du droit d’utilisation, la portée de ce droit, en particulier
-le débit utilisable en m3/s, ainsi que le nom de l’usager;
-
-c.
-
-le débit équipé en m3/s;
-
-d.
-
-le débit résiduel imposé jusqu’alors et son point de référence ou le débit de
-dotation en l/s;
-
-e.
-
-les autres obligations de céder de l’eau imposées à l’usager;
-
-f.
-
-la participation de l’usager à l’entretien et à la correction du cours d’eau;
-
-Nouvelle teneur selon le ch. I 1 de l’O du 29 juin 2011 sur des adaptations d’O dans le
-domaine de l'environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
-
-17
-
-814.201
-
-Protection de l’équilibre écologique
-
-g.
-
-les autres conditions et équipements dans l’intérêt de la protection des eaux
-et de la pêche;
-
-h.
-
-le débit Q347, le régime du cours d’eau en amont du prélèvement et les débits
-mensuels prélevés en m3/s, exprimés comme moyennes de plusieurs années,
-dans la mesure où ces données sont déjà disponibles au moment de
-l’inventaire;
-
-i.
-
-si le cours d’eau dans lequel l’eau est prélevée traverse ou non un paysage
-ou un biotope répertorié dans un inventaire national ou cantonal.
-
-2 Pour les prélèvements réalisés au moyen d’installations fixes qui peuvent être auto-
-
-risés en vertu de l’art. 30, let. a, LEaux et qui ne servent pas à l’exploitation des forces hydrauliques, l’inventaire mentionne au minimum le but du prélèvement et les
-indications de l’al. 1, let. a, b, d, h et i.
-3 Pour les prélèvements réalisés au moyen d’installations fixes qui peuvent être auto-
-
-risés en vertu de l’art. 30, let. b ou c, LEaux et qui ne servent pas à l’exploitation des
-forces hydrauliques, l’inventaire mentionne au minimum les indications de l’al. 1,
-let. a et b.
-Art. 37
-
-Liste des prélèvements d’eau ne figurant pas dans l’inventaire
+###### Art. 37 Liste des prélèvements d’eau ne figurant pas dans l’inventaire
 
 Les cantons établissent une liste des prélèvements destinés à l’exploitation des forces hydrauliques et qui sont effectués dans des cours d’eau sans débit permanent.
-Art. 38
 
-Rapport sur les assainissements
+###### Art. 38 Rapport sur les assainissements
 
-1 Pour chaque prélèvement figurant dans l’inventaire prévu à l’art. 36, al. 1 et 2, le
+<sup>1</sup> Pour chaque prélèvement figurant dans l’inventaire prévu à l’art. 36, al. 1 et 2, le rapport (art. 82, al. 2, LEaux) indique si un assainissement du cours d’eau s’impose; si c’est le cas, il indique les raisons de cet assainissement, son étendue et le délai prévisible de sa mise en œuvre.
 
-rapport (art. 82, al. 2, LEaux) indique si un assainissement du cours d’eau s’impose;
-si c’est le cas, il indique les raisons de cet assainissement, son étendue et le délai
-prévisible de sa mise en œuvre.
-2 Pour chaque prélèvement, le rapport indique notamment:
+<sup>2</sup>
 
-a.
+Pour chaque prélèvement, le rapport indique notamment:
 
-la dénomination du prélèvement et de la restitution (nom, coordonnées, altitude, le cas échéant nom de la centrale et de la retenue);
+- a. la dénomination du prélèvement et de la restitution (nom, coordonnées, altitude, le cas échéant nom de la centrale et de la retenue);
+- b. le débit Q<sub>347</sub>;
+- c. les données concernant le régime du cours d’eau en amont du prélèvement et dans le tronçon à débit résiduel;
+- d. les débits prélevés chaque mois en m<sup>3</sup>/s, exprimés comme moyennes de plusieurs années.
 
-b.
+<sup>3</sup>
 
-le débit Q347;
+Pour les prélèvements nécessitant un assainissement, le rapport fournit également des données concernant:
 
-c.
+- a. les mesures d’assainissement pouvant être imposées sans qu’il en résulte une atteinte aux droits d’utilisation, laquelle justifierait un dédommagement (art. 80, al. 1, LEaux);
+- b. les mesures d’assainissement supplémentaires dues à l’existence d’intérêts publics prépondérants (art. 80, al. 2, LEaux); pour les cours d’eau traversant des paysages ou des biotopes répertoriés dans des inventaires nationaux ou cantonaux, le rapport mentionne les exigences particulières posées au cours d’eau, lesquelles résultent de la description de la protection visée par l’inventaire;
+- c. le type de mesures d’assainissement requis (débit de dotation plus élevé, travaux d’aménagement, mesures liées au mode d’exploitation ou autres mesures);
+- d. les délais prévus pour la réalisation de l’assainissement.
 
-les données concernant le régime du cours d’eau en amont du prélèvement et
-dans le tronçon à débit résiduel;
+###### Art. 39 Obligation de renseigner
 
-d.
+<sup>1</sup> L’usager est tenu de fournir à l’autorité toutes les informations nécessaires à l’établissement de l’inventaire et du rapport sur les assainissements.
 
-les débits prélevés chaque mois en m3/s, exprimés comme moyennes de plusieurs années.
+<sup>2</sup> L’autorité est en droit d’exiger de l’usager qu’il procède à des mesures du débit.
 
-3 Pour les prélèvements nécessitant un assainissement, le rapport fournit également
+###### Art. 40 Présentation, publication et mise à jour des inventaires, des listes et des rapports sur les assainissements
 
-des données concernant:
+<sup>1</sup> Les cantons remettent les inventaires, les listes et les rapports sur les assainissementsà l’OFEV.
 
-18
+<sup>2</sup> Ils mettent à jour les inventaires et les listes.
 
-a.
+<sup>3</sup> Ils veillent à ce que les inventaires, les listes et les rapports sur les assainissements soient accessibles au public après avoir consulté les personnes concernées. Le secret d’affaires est garanti.
 
-les mesures d’assainissement pouvant être imposées sans qu’il en résulte une
-atteinte aux droits d’utilisation, laquelle justifierait un dédommagement
-(art. 80, al. 1, LEaux);
+###### Art. 41 Prélèvements déjà au bénéfice d’une concession
 
-b.
+Les art. 36 à 40 sont applicables par analogie aux prélèvements en projet pour lesquels la concession a été octroyée avant l’entrée en vigueur de la loi sur la protection des eaux (art. 83 LEaux).
 
-les mesures d’assainissement supplémentaires dues à l’existence d’intérêts
-publics prépondérants (art. 80, al. 2, LEaux); pour les cours d’eau traversant
+# Chapitre 7 Prévention et réparation d’autres atteintes nuisibles aux eaux[^44]
 
-Protection des eaux. O
+## Section 1[^45] Espace réservé aux eaux et revitalisation des eaux
 
-814.201
+###### Art. 41a Espace réservé aux cours d’eau[^46]
 
-des paysages ou des biotopes répertoriés dans des inventaires nationaux ou
-cantonaux, le rapport mentionne les exigences particulières posées au cours
-d’eau, lesquelles résultent de la description de la protection visée par
-l’inventaire;
-c.
+<sup>1</sup>
 
-le type de mesures d’assainissement requis (débit de dotation plus élevé, travaux d’aménagement, mesures liées au mode d’exploitation ou autres mesures);
+Dans les biotopes d’importance nationale, les réserves naturelles cantonales, les sites marécageux d’une beauté particulière et d’importance nationale, les réserves d’oiseaux d’eau et d’oiseaux migrateurs d’importance internationale ou nationale, ainsi que dans les sites paysagers d’importance nationale et dans les sites paysagers cantonaux dont les buts de protection sont liés aux eaux, la largeur de l’espace réservé aux cours d’eau mesure au moins:
 
-d.
+- a. 11 m pour les cours d’eau dont la largeur naturelle du fond du lit est inférieure à 1 m;
+- b. six fois la largeur du fond du lit +5 m pour les cours d’eau dont la largeur naturelle du fond du lit mesure entre 1 et 5 m;
+- c. la largeur du fond du lit +30 m pour les cours d’eau dont la largeur naturelle du fond du lit est supérieure à 5 m.
 
-les délais prévus pour la réalisation de l’assainissement.
+<sup>2</sup>
 
-Art. 39
+Dans les autres régions, la largeur de l’espace réservé aux cours d’eau mesure au moins:
 
-Obligation de renseigner
+- a. 11 m pour les cours d’eau dont la largeur naturelle du fond du lit est inférieure à 2 m;
+- b. deux fois et demie la largeur du fond du lit +7 m pour les cours d’eau dont la largeur naturelle du fond du lit mesure entre 2 et 15 m.
 
-1 L’usager est tenu de fournir à l’autorité toutes les informations nécessaires à l’éta-
+<sup>3</sup>
 
-blissement de l’inventaire et du rapport sur les assainissements.
-2 L’autorité est en droit d’exiger de l’usager qu’il procède à des mesures du débit.
+La largeur de l’espace réservé aux cours d’eau calculée selon les al. 1 et 2 doit être augmentée, si nécessaire, afin d’assurer:
 
-Art. 40
+- a. la protection contre les crues;
+- b. l’espace requis pour une revitalisation;
+- c. la protection visée dans les objets énumérés à l’al. 1, de même que la préservation d’autres intérêts prépondérants de la protection de la nature et du paysage;
+- d. l’utilisation des eaux.
 
-Présentation, publication et mise à jour des inventaires, des listes et
-des rapports sur les assainissements
+<sup>4</sup>
 
-1 Les cantons remettent les inventaires, les listes et les rapports sur les assainisse-
+Pour autant que la protection contre les crues soit garantie, la largeur de l’espace réservé aux cours d’eau peut être adaptée:
 
-ments à l’OFEV.
-2 Ils mettent à jour les inventaires et les listes.
-3 Ils veillent à ce que les inventaires, les listes et les rapports sur les assainissements
-soient accessibles au public après avoir consulté les personnes concernées. Le secret
-d’affaires est garanti.
+- a. à la configuration des constructions dans les zones densément bâties;
+- b.
+  aux conditions topographiques sur les tronçons de cours d’eau:
+  - 1. qui occupent la majeure partie du fond de la vallée, et
+  - 2. qui sont bordés des deux côtés de versants dont la déclivité ne permet aucune exploitation agricole.[^47]
 
-Art. 41
+<sup>5</sup>
 
-Prélèvements déjà au bénéfice d’une concession
+Pour autant que des intérêts prépondérants ne s’y opposent pas, il est possible de renoncer à fixer l’espace réservé si le cours d’eau:
 
-Les art. 36 à 40 sont applicables par analogie aux prélèvements en projet pour lesquels la concession a été octroyée avant l’entrée en vigueur de la loi sur la protection
-des eaux (art. 83 LEaux).
+- a. se situe en forêt ou dans une zone que le cadastre de la production agricole n’affecte, conformément à la législation sur l’agriculture, ni à la région de montagne ni à la région de plaine;
+- b. est enterré;
+- c. est artificiel, ou
+- d.[^48] est très petit.
 
-Chapitre 7
-Prévention et réparation d’autres atteintes nuisibles aux eaux44
-Section 145 Espace réservé aux eaux et revitalisation des eaux
-Art. 41a
+###### Art. 41b Espace réservé aux étendues d’eau
 
-Espace réservé aux cours d’eau46
+<sup>1</sup> La largeur de l’espace réservé aux étendues d’eau mesure au moins 15 m à partir de la rive.
 
-1 Dans les biotopes d’importance nationale, les réserves naturelles cantonales, les
+<sup>2</sup>
 
-sites marécageux d’une beauté particulière et d’importance nationale, les réserves
-44
-45
-46
+La largeur de l’espace réservé aux étendues d’eau visée à l’al. 1 doit être augmentée, si nécessaire, afin d’assurer:
 
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Introduite par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955). Voir aussi les disp. trans. de cette mod., à la fin du texte.
-Nouvelle expression selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le
-1er mai 2017 (RO 2017 2585). Il a été tenu compte de cette mod. dans tout le texte.
+- a. la protection contre les crues;
+- b. l’espace requis pour une revitalisation;
+- c. la préservation d’intérêts prépondérants de la protection de la nature et du paysage;
+- d. l’utilisation des eaux.
 
-19
+<sup>3</sup> Dans les zones densément bâties, la largeur de l’espace réservé aux étendues d’eau peut être adaptée à la configuration des constructions pour autant que la protection contre les crues soit garantie.
 
-814.201
+<sup>4</sup>
 
-Protection de l’équilibre écologique
+Pour autant que des intérêts prépondérants ne s’y opposent pas, il est possible de renoncer à fixer l’espace réservé si l’étendue d’eau:
 
-d’oiseaux d’eau et d’oiseaux migrateurs d’importance internationale ou nationale,
-ainsi que dans les sites paysagers d’importance nationale et dans les sites paysagers
-cantonaux dont les buts de protection sont liés aux eaux, la largeur de l’espace
-réservé aux cours d’eau mesure au moins:
-a.
+- a. se situe en forêt ou dans une zone que le cadastre de la production agricole n’affecte, conformément à la législation sur l’agriculture, ni à la région de montagne ni à la région de plaine;
+- b. a une superficie inférieure à 0,5 ha, ou
+- c. est artificielle.
 
-11 m pour les cours d’eau dont la largeur naturelle du fond du lit est inférieure à 1 m;
+###### Art. 41c Aménagement et exploitation extensifs de l’espace réservé aux eaux
 
-b.
+<sup>1</sup>
 
-six fois la largeur du fond du lit +5 m pour les cours d’eau dont la largeur
-naturelle du fond du lit mesure entre 1 et 5 m;
+Ne peuvent être construites dans l’espace réservé aux eaux que les installations dont l’implantation est imposée par leur destination et qui servent des intérêts publics, tels que les chemins pour piétons et de randonnée pédestre, les centrales en rivières et les ponts. Si aucun intérêt prépondérant ne s’y oppose, les autorités peuvent en outre autoriser les installations suivantes:
 
-c.
+- a. installations conformes à l’affectation de la zone dans les zones densément bâties;
+- a<sup>bis</sup>.[^49] installations conformes à l’affectation de la zone en dehors des zones densément bâties sur des parcelles isolées non construites situées entre plusieurs parcelles construites;
+- b. chemins agricoles et forestiers gravelés ou dotés de bandes de roulement à une distance minimale de 3 m de la rive du cours d’eau, si les conditions topographiques laissent peu de marge;
+- c. parties d’installations servant au prélèvement d’eau ou au déversement d’eau dont l’implantation est imposée par leur destination;
+- d.[^50] petites installations servant à l’utilisation des eaux.[^51]
 
-la largeur du fond du lit +30 m pour les cours d’eau dont la largeur naturelle
-du fond du lit est supérieure à 5 m.
+<sup>2</sup> Les installations et les cultures pérennes selon l’art. 22, al. 1, let. a à c, e et g à i, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^52] situées dans l’espace réservé aux eaux bénéficient en principe de la garantie de la situation acquise si elles ont été mises en place légalement et peuvent être utilisées conformément à leur destination.[^53]
 
-2 Dans les autres régions, la largeur de l’espace réservé aux cours d’eau mesure au
+<sup>3</sup> Tout épandage d’engrais ou de produit phytosanitaire est interdit dans l’espace réservé aux eaux. Au-delà d’une bande riveraine large de 3 m, les traitements plante par plante sont autorisés pour les plantes posant des problèmes, s’il est impossible de les combattre raisonnablement par des moyens mécaniques.
 
-moins:
-a.
+<sup>4</sup> L’espace réservé aux eaux peut faire l’objet d’une exploitation agricole pour autant qu’il soit aménagé en surface à litière, en haie, en bosquet champêtre, en berge boisée, en prairie riveraine d’un cours d’eau, en prairie extensive, en pâturage extensif ou en pâturage boisé conformément à l’ordonnance du 23 octobre 2013 sur les paiements directs[^54]. Ces exigences s’appliquent également à l’exploitation de surfaces situées en dehors de la surface agricole utile.[^55]
 
-11 m pour les cours d’eau dont la largeur naturelle du fond du lit est inférieure à 2 m;
+<sup>4bis</sup> Si l’espace réservé comprend une partie côté terre, sur une largeur de quelques mètres seulement, au-delà d’une route ou d’un chemin dotés d’une couche de base ou d’une voie ferrée qui longent un cours d’eau, l’autorité peut accorder des dérogations aux restrictions d’exploitation prévues aux al. 3 et 4 pour cette partie de l’espace réservé, à condition qu’aucun engrais ni aucun produit phytosanitaire ne puisse parvenir dans l’eau.[^56]
 
-b.
+<sup>5</sup> Des mesures visant à empêcher l’érosion naturelle de la berge du cours d’eau ne sont admissibles que si elles sont indispensables pour assurer la protection contre les crues ou empêcher une perte disproportionnée de surface agricole utile.
 
-deux fois et demie la largeur du fond du lit +7 m pour les cours d’eau dont la
-largeur naturelle du fond du lit mesure entre 2 et 15 m.
+<sup>6</sup>
 
-3 La largeur de l’espace réservé aux cours d’eau calculée selon les al. 1 et 2 doit être
+Exceptions:
 
-augmentée, si nécessaire, afin d’assurer:
-a.
+- a. les al. 1 à 5 ne s’appliquent pas à la portion de l’espace réservé aux eaux qui sert exclusivement à garantir l’utilisation des eaux;
+- b. les al. 3 et 4 ne s’appliquent pas à l’espace réservé aux eaux dans le cas de cours d’eau enterrés.
 
-la protection contre les crues;
+###### Art. 41c<sup>bis</sup>[^57] Terres cultivables ayant la qualité de surfaces d’assolement dans l’espace réservé aux eaux
 
-b.
+<sup>1</sup> Les terres cultivables ayant la qualité de surfaces d’assolement qui sont situées dans l’espace réservé aux eaux doivent être indiquées séparément par les cantons lorsqu’ils dressent l’inventaire des surfaces d’assolement au sens de l’art. 28 de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire[^58]. Elles peuvent rester imputées à la surface totale minimale d’assolement. Par arrêté du Conseil fédéral (art. 5 LEaux), elles peuvent être exploitées de manière intensive en cas d’urgence.
 
-l’espace requis pour une revitalisation;
+<sup>2</sup> Si des terres cultivables ayant la qualité de surface d’assolement situées dans l’espace réservé aux eaux sont affectées à des mesures constructives de protection contre les crues ou de revitalisation des eaux, leur perte doit être compensée conformément au plan sectoriel des surfaces d’assolement (art. 29 de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire).
 
-c.
+###### Art. 41d Planification de revitalisations
 
-la protection visée dans les objets énumérés à l’al. 1, de même que la préservation d’autres intérêts prépondérants de la protection de la nature et du paysage;
+<sup>1</sup>
 
-d.
+Les cantons réunissent les bases nécessaires pour planifier les revitalisations des eaux. Ces bases comprennent notamment des données sur:
 
-l’utilisation des eaux.
+- a. l’état écomorphologique des eaux;
+- b. les installations sises dans l’espace réservé aux eaux;
+- c. le potentiel écologique des eaux et leur importance pour le paysage.
 
-4 Pour autant que la protection contre les crues soit garantie, la largeur de l’espace
+<sup>2</sup>
 
-réservé aux cours d’eau peut être adaptée:
-a.
+Dans une planification établie pour une période de 20 ans, les cantons fixent les tronçons de cours d’eau et portions de rives d’étendues d’eau à revitaliser, le type de mesures à prendre et les délais pour les réaliser et coordonnent au besoin leur planification avec les cantons voisins. Ils accordent la priorité aux revitalisations dont l’utilité:
 
-à la configuration des constructions dans les zones densément bâties;
+- a. est grande pour la nature et le paysage;
+- b. présente un rapport avantageux au vu du coût prévisible;
+- c. est accrue grâce à l’action conjointe d’autres mesures de protection de biotopes naturels ou de protection contre les crues.
 
-b.
+<sup>3</sup> Ils adoptent la planification visée à l’al. 2 pour les cours d’eau d’ici au 31 décembre 2014 et celle pour les étendues d’eau d’ici au 31 décembre 2022. Ils remettent ces planifications pour avis à l’OFEV un an avant leur adoption.[^59]
 
-aux conditions topographiques sur les tronçons de cours d’eau:
-1. qui occupent la majeure partie du fond de la vallée, et
-2. qui sont bordés des deux côtés de versants dont la déclivité ne permet
-aucune exploitation agricole.47
+<sup>4</sup> Ils mettent à jour les planifications visées à l’al. 2 tous les douze ans pour une période de 20 ans et les soumettent à l’OFEV pour avis un an avant leur adoption.
 
-5 Pour autant que des intérêts prépondérants ne s’y opposent pas, il est possible de
+## Section 2[^60] Eclusées
 
-renoncer à fixer l’espace réservé si le cours d’eau:
+###### Art. 41e Atteintes graves dues aux éclusées
 
-47
+Les éclusées portent gravement atteinte à la faune et à la flore indigènes et à leurs biotopes lorsque:
 
-20
+- a. le débit d’éclusée d’un cours d’eau est au moins 1,5 fois supérieur à son débit plancher, et que
+- b. la taille, la composition et la diversité des biocénoses végétales et animales typiques de la station sont altérées, en particulier en raison de phénomènes artificiels survenant régulièrement, comme l’échouage de poissons, la destruction de frayères, la dérive d’animaux aquatiques, l’apparition de pointes de turbidité dans l’eau ou la variation non admissible de la température de l’eau.
 
-a.
+###### Art. 41f Planification des mesures d’assainissement des éclusées
 
-se situe en forêt ou dans une zone que le cadastre de la production agricole
-n’affecte, conformément à la législation sur l’agriculture, ni à la région de
-montagne ni à la région de plaine;
+<sup>1</sup> Les cantons remettent à l’OFEV la planification des mesures destinées à assainir les centrales hydroélectriques provoquant un régime d’éclusées, élaborée selon les étapes décrites dans l’annexe 4*a*, ch. 2.
 
-b.
+<sup>2</sup>
 
-est enterré;
+Les détenteurs de centrales hydroélectriques sont tenus d’ouvrir l’accès de leurs installations à l’autorité compétente et de lui fournir les renseignements requis, en particulier les indications suivantes:
 
-Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
-(RO 2017 2585).
+- a. les coordonnées et la désignation des différentes parties de l’installation;
+- b. les débits du cours d’eau concerné mesurés à intervalles de 15 minutes au maximum (hydrogramme) au cours des cinq dernières années; en l’absence de telles données, l’hydrogramme peut être calculé à partir de données sur la production de la centrale et le débit du cours d’eau;
+- c. les mesures réalisées et prévues afin de réduire l’effet des éclusées;
+- d. les résultats d’études disponibles sur les effets des éclusées;
+- e. les travaux de construction et les mesures d’exploitation prévues pour modifier l’installation.
 
-Protection des eaux. O
+###### Art. 41g Mesures d’assainissement des éclusées
 
-c.
+<sup>1</sup> Se fondant sur la planification des mesures, l’autorité cantonale ordonne l’assainissement des éclusées et engage les détenteurs de centrales hydroélectriques à étudier diverses variantes de mesures d’assainissement en vue de mettre en œuvre la planification.
 
-814.201
+<sup>2</sup> Avant de prendre une décision concernant le projet d’assainissement, l’autorité cantonale consulte l’OFEV. En prévision de la demande à déposer en vertu de l’art. 30, al. 1, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’énergie (OEne)[^61], l’OFEV vérifie si le projet respecte les exigences de l’annexe 3, ch. 2, OEne.[^62]
 
-est artificiel, ou
+<sup>3</sup> Sur ordre de l’autorité, les détenteurs de centrales hydroélectriques examinent l’efficacité des mesures prises.
 
-d.48 est très petit.
-Art. 41b
+## Section 3 Curage et vidange des bassins de retenue[^63]
 
-Espace réservé aux étendues d’eau
+###### Art. 42 ... [^64]
 
-1 La largeur de l’espace réservé aux étendues d’eau mesure au moins 15 m à partir
+<sup>1</sup> Avant d’octroyer l’autorisation de procéder au curage ou à la vidange d’un bassin de retenue, l’autorité s’assure que les sédiments peuvent être évacués autrement que par curage, pour autant que cette méthode soit respectueuse de l’environnement et financièrement supportable.
 
-de la rive.
-2 La largeur de l’espace réservé aux étendues d’eau visée à l’al. 1 doit être augmen-
+<sup>2</sup>
 
-tée, si nécessaire, afin d’assurer:
-a.
+Si les sédiments sont évacués par curage ou par vidange, l’autorité s’assure que le préjudice porté aux biocénoses est le plus faible possible; pour cela, elle détermine en particulier:
 
-la protection contre les crues;
+- a. le moment du curage ou de la vidange et leur mode d’exécution;
+- b. la concentration maximale de matières en suspension dans les eaux qui doit être respectée pendant les opérations de curage ou de vidange;
+- c. dans quelle mesure le lit du cours d’eau doit être rincé pour que les sédiments fins accumulés pendant le curage ou la vidange soient évacués.
 
-b.
+<sup>3</sup> Les al. 1 et 2 ne sont pas applicables en cas d’abaissement immédiat du niveau d’eau à la suite d’événements extraordinaires (art. 40, al. 3, LEaux).
 
-l’espace requis pour une revitalisation;
+## Section 4 Régime de charriage[^65]
 
-c.
+###### Art. 42a[^66] Atteintes graves dues à une modification du régime de charriage
 
-la préservation d’intérêts prépondérants de la protection de la nature et du
-paysage;
+Une modification du régime de charriage porte gravement atteinte à la faune et à la flore indigènes et à leurs biotopes lorsque des installations telles que des centrales hydroélectriques, des sites d’extraction de gravier, des dépotoirs à alluvions ou des aménagements modifient durablement les structures morphologiques ou la dynamique morphologique des eaux.
 
-d.
+###### Art. 42b[^67] Planification des mesures d’assainissement du régime de charriage
 
-l’utilisation des eaux.
+<sup>1</sup> Les cantons remettent à l’OFEV une planification des mesures destinées à assainir le régime de charriage, élaborée selon les étapes décrites dans l’annexe 4*a*, ch. 3.
 
-3 Dans les zones densément bâties, la largeur de l’espace réservé aux étendues d’eau
+<sup>2</sup>
 
-peut être adaptée à la configuration des constructions pour autant que la protection
-contre les crues soit garantie.
-4 Pour autant que des intérêts prépondérants ne s’y opposent pas, il est possible de
+Les détenteurs d’installations sont tenus d’ouvrir l’accès de leurs installations à l’autorité compétente et de lui fournir les renseignements requis, en particulier les indications suivantes:
 
-renoncer à fixer l’espace réservé si l’étendue d’eau:
-a.
+- a. les coordonnées et la désignation des installations et des différentes parties de l’installation dans le cas de centrales hydroélectriques;
+- b. la gestion du charriage;
+- c. les mesures réalisées et prévues afin d’améliorer le régime de charriage;
+- d. les résultats d’études disponibles sur le régime de charriage;
+- e. les travaux de construction et les mesures d’exploitation prévues pour modifier l’installation.
 
-se situe en forêt ou dans une zone que le cadastre de la production agricole
-n’affecte, conformément à la législation sur l’agriculture, ni à la région de
-montagne ni à la région de plaine;
+###### Art. 42c[^68] Mesures d’assainissement du régime de charriage
 
-b.
+<sup>1</sup> Dans le cas d’installations pour lesquelles des mesures s’imposent pour assainir le régime de charriage selon la planification établie, les cantons élaborent une étude sur le type et l’ampleur des mesures requises.
 
-a une superficie inférieure à 0,5 ha, ou
+<sup>2</sup> L’autorité cantonale ordonne l’assainissement en se fondant sur l’étude visée à l’al. 1. Dans le cas de centrales hydroélectriques, les matériaux charriés doivent passer dans la mesure du possible à travers l’installation.
 
-c.
+<sup>3</sup> Avant de prendre une décision concernant des projets d’assainissement touchant des centrales hydroélectriques, l’autorité consulte l’OFEV. En prévision de la demande à déposer en vertu de l’art. 30, al. 1, de l’OEne[^69], l’OFEV vérifie si le projet respecte les exigences de l’annexe 3, ch. 2, OEne.[^70]
 
-est artificielle.
+<sup>4</sup> Sur ordre de l’autorité, les détenteurs de centrales hydroélectriques examinent l’efficacité des mesures prises.
 
-Art. 41c
+###### Art. 43 Exploitation de gravier, de sable et d’autres matériaux des cours d’eau
 
-Aménagement et exploitation extensifs de l’espace réservé aux eaux
+<sup>1</sup>
 
-1 Ne peuvent être construites dans l’espace réservé aux eaux que les installations
+Afin de ne pas perturber le bilan des matériaux charriés, l’autorité doit s’assurer en particulier, en cas d’exploitation de gravier, de sable et d’autres matériaux dans les cours d’eau (art. 44, al. 2, let. c, LEaux):
 
-dont l’implantation est imposée par leur destination et qui servent des intérêts publics, tels que les chemins pour piétons et de randonnée pédestre, les centrales en
-rivières et les ponts. Si aucun intérêt prépondérant ne s’y oppose, les autorités peuvent en outre autoriser les installations suivantes:
-a.
+- a. que la quantité de matériaux extraits du cours d’eau à long terme n’est pas plus grande que celle qui est charriée naturellement;
+- b. qu’à long terme, il ne se produira pas d’abaissement du lit en dehors du lieu d’extraction;
+- c. que la conservation et la reconstitution des zones alluviales inscrites dans l’inventaire restent possibles;
+- d. que la granulométrie des sédiments en dehors du lieu d’extraction n’est pas considérablement modifiée.
 
-installations conformes à l’affectation de la zone dans les zones densément
-bâties;
+<sup>2</sup> Les exploitations mentionnées à l’al. 1 ne doivent pas provoquer de turbidité susceptible de porter atteinte aux eaux piscicoles.
 
-abis.49 installations conformes à l’affectation de la zone en dehors des zones densément bâties sur des parcelles isolées non construites situées entre plusieurs
-parcelles construites;
+## Section 5 Eau de drainage provenant d’ouvrages souterrains[^71]
 
-48
-49
+###### Art. 44 ...[^72]
 
-Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
-(RO 2017 2585).
-Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
-(RO 2017 2585).
+<sup>1</sup> L’eau de drainage provenant d’ouvrages souterrains doit être captée et évacuée de manière à ne pas pouvoir être polluée par l’exploitation de ces derniers, en particulier lors d’événements extraordinaires; cette disposition ne s’applique pas à de petites quantités d’eau de drainage si des mesures de rétention empêchent que les eaux réceptrices puissent être polluées.
 
-21
+<sup>2</sup>
 
-814.201
+Le déversement d’eau de drainage provenant d’ouvrages souterrains dans les cours d’eau doit satisfaire aux exigences suivantes:
 
-Protection de l’équilibre écologique
+- a. le déversoir doit assurer un mélange homogène et rapide des eaux;
+- b. le réchauffement des eaux réceptrices ne doit pas dépasser de plus de 3° C la température la plus proche possible de l’état naturel; si le tronçon appartient à la zone à truites, ce réchauffement ne doit pas être supérieur à 1,5° C;
+- c. le déversement ne doit pas faire monter la température du cours d’eau au-dessus de 25° C.
 
-b.
+<sup>3</sup>
 
-chemins agricoles et forestiers gravelés ou dotés de bandes de roulement à
-une distance minimale de 3 m de la rive du cours d’eau, si les conditions topographiques laissent peu de marge;
+L’autorité fixe en fonction de la situation locale:
 
-c.
+- a. les exigences relatives au déversement dans les lacs et à l’infiltration;
+- b. d’autres exigences relatives au déversement dans les cours d’eau si cela s’impose.
 
-parties d’installations servant au prélèvement d’eau ou au déversement d’eau
-dont l’implantation est imposée par leur destination;
+# Chapitre 8 Exécution
 
-d.50 petites installations servant à l’utilisation des eaux.51
-2 Les installations et les cultures pérennes selon l’art. 22, al. 1, let. a à c, e et g à i, de
+###### Art. 45[^73] Exécution par les cantons et la Confédération
 
-l’ordonnance du 7 décembre 1998 sur la terminologie agricole52 situées dans
-l’espace réservé aux eaux bénéficient en principe de la garantie de la situation acquise si elles ont été mises en place légalement et peuvent être utilisées conformément à leur destination.53
-3 Tout épandage d’engrais ou de produit phytosanitaire est interdit dans l’espace
+<sup>1</sup> Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie l’exécution à la Confédération.
 
-réservé aux eaux. Au-delà d’une bande riveraine large de 3 m, les traitements plante
-par plante sont autorisés pour les plantes posant des problèmes, s’il est impossible de
-les combattre raisonnablement par des moyens mécaniques.
-4 L’espace réservé aux eaux peut faire l’objet d’une exploitation agricole pour autant
-qu’il soit aménagé en surface à litière, en haie, en bosquet champêtre, en berge
-boisée, en prairie riveraine d’un cours d’eau, en prairie extensive, en pâturage extensif ou en pâturage boisé conformément à l’ordonnance du 23 octobre 2013 sur les
-paiements directs54. Ces exigences s’appliquent également à l’exploitation de surfaces situées en dehors de la surface agricole utile.55
-4bis Si l’espace réservé comprend une partie côté terre, sur une largeur de quelques
+<sup>2</sup> Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’OFEV et des cantons est régie par l’art. 48, al. 1, LEaux; les dispositions légales sur l’obligation de garder le secret sont réservées.
 
-mètres seulement, au-delà d’une route ou d’un chemin dotés d’une couche de base
-ou d’une voie ferrée qui longent un cours d’eau, l’autorité peut accorder des dérogations aux restrictions d’exploitation prévues aux al. 3 et 4 pour cette partie de
-l’espace réservé, à condition qu’aucun engrais ni aucun produit phytosanitaire ne
-puisse parvenir dans l’eau.56
-5 Des mesures visant à empêcher l’érosion naturelle de la berge du cours d’eau ne
+<sup>3</sup> Les autorités fédérales prennent en compte, à la demande des cantons, les prescriptions et mesures arrêtées par ceux-ci, pour autant qu’elles ne les empêchent pas d’accomplir les devoirs de la Confédération ou ne les compliquent pas de manière disproportionnée.
 
-sont admissibles que si elles sont indispensables pour assurer la protection contre les
-crues ou empêcher une perte disproportionnée de surface agricole utile.
-6 Exceptions:
+<sup>4</sup> Lorsqu’elles édictent des ordonnances administratives telles que des directives ou des instructions qui touchent la protection des eaux, elles consultent l’OFEV.
 
-a.
+<sup>5</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (ci-après Département) peut, si nécessaire, modifier les listes des paramètres et des exigences chiffrées sur la qualité de l’eau selon l’annexe 2, ch. 11, al. 3, ch. 12, al. 5, et ch. 22, al. 2.[^74]
 
-50
-51
-52
-53
-54
-55
-56
+###### Art. 46 Coordination[^75]
 
-22
+<sup>1</sup> Au besoin, les cantons coordonnent entre elles les diverses mesures à prendre en vertu de la présente ordonnance de même qu’avec les mesures à prendre dans d’autres domaines. Ils veillent par ailleurs à coordonner ces mesures avec les cantons voisins.[^76]
 
-les al. 1 à 5 ne s’appliquent pas à la portion de l’espace réservé aux eaux qui
-sert exclusivement à garantir l’utilisation des eaux;
-Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
-(RO 2017 2585).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-RS 910.91
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-RS 910.13
-Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en
-vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
-(RO 2017 2585).
+<sup>1bis</sup> Lors de l’élaboration des plans directeurs et des plans d’affectation, ils tiennent compte des planifications établies en vertu de la présente ordonnance.[^77]
 
-Protection des eaux. O
+<sup>2</sup> Lorsqu’ils élaborent les plans d’approvisionnement en eau potable, ils recensent les nappes d’eaux souterraines exploitées ou destinées à l’être et veillent à ce que les prélèvements d’eau soient coordonnés de sorte qu’aucun prélèvement excessif ne soit effectué et que les nappes d’eaux souterraines soient exploitées de manière économe.
 
-b.
+<sup>3</sup> Lorsqu’elle délivre les autorisations de déversement ou d’infiltration visées aux art. 6 à 8, l’autorité tient également compte des exigences relevant de la protection de la population contre les odeurs fixées dans la loi du 7 octobre 1983 sur la protection de l’environnement[^78], ainsi que des exigences de protection de la santé du personnel que doivent respecter les installations d’évacuation et d’épuration des eaux en vertu de la loi du 13 mars 1964 sur le travail[^79] et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^80].
 
-814.201
+###### Art. 47 Marche à suivre en cas de pollution des eaux
 
-les al. 3 et 4 ne s’appliquent pas à l’espace réservé aux eaux dans le cas de
-cours d’eau enterrés.
+<sup>1</sup>
 
-Art. 41cbis 57
+Si l’autorité constate que les eaux ne satisfont pas aux exigences fixées dans l’annexe 2 ou que l’utilisation spécifique des eaux n’est pas garantie, elle:
 
-Terres cultivables ayant la qualité de surfaces d’assolement
-dans l’espace réservé aux eaux
+- a. détermine et évalue la nature et l’ampleur de la pollution;
+- b. détermine les causes de la pollution;
+- c. évalue l’efficacité des mesures possibles, et
+- d. veille à ce que les mesures requises soient prises en vertu des prescriptions correspondantes.
 
-1 Les terres cultivables ayant la qualité de surfaces d’assolement qui sont situées
-dans l’espace réservé aux eaux doivent être indiquées séparément par les cantons
-lorsqu’ils dressent l’inventaire des surfaces d’assolement au sens de l’art. 28 de
-l’ordonnance du 28 juin 2000 sur l’aménagement du territoire58. Elles peuvent rester
-imputées à la surface totale minimale d’assolement. Par arrêté du Conseil fédéral
-(art. 5 LEaux), elles peuvent être exploitées de manière intensive en cas d’urgence.
-2 Si des terres cultivables ayant la qualité de surface d’assolement situées dans
+<sup>2</sup> Si plusieurs sources de pollution sont impliquées, les mesures à prendre par les responsables doivent être harmonisées.
 
-l’espace réservé aux eaux sont affectées à des mesures constructives de protection
-contre les crues ou de revitalisation des eaux, leur perte doit être compensée conformément au plan sectoriel des surfaces d’assolement (art. 29 de l’ordonnance du
-28 juin 2000 sur l’aménagement du territoire).
-Art. 41d
+###### Art. 48 Analyses et mesures
 
-Planification de revitalisations
+<sup>1</sup> Les analyses et les mesures sont établies d’après les règles reconnues de la technique; sont notamment reconnues comme telles les normes du CEN (Comité européen de normalisation)[^81] ou d’autres normes qui permettent d’obtenir des résultats équivalents.
 
-1 Les cantons réunissent les bases nécessaires pour planifier les revitalisations des
+<sup>2</sup> Dans la mesure où la présente ordonnance ne contient aucune prescription sur le mode et la fréquence des prélèvements ainsi que sur la manière de procéder pour déterminer si les exigences sont respectées, l’autorité fixe elle-même des prescriptions au cas par cas.
 
-eaux. Ces bases comprennent notamment des données sur:
-a.
+###### Art. 49 Information
 
-l’état écomorphologique des eaux;
+<sup>1</sup> L’OFEV informe la population de l’état des eaux et de leur protection, pour autant que cela présente un intérêt national; en particulier, il rédige et publie des rapports sur l’état de la protection des eaux en Suisse. Les cantons lui fournissent les indications nécessaires.
 
-b.
+<sup>2</sup> Les cantons informent la population de l’état des eaux et de leur protection sur leur territoire; ce faisant, ils fournissent des informations sur les mesures prises et sur leur efficacité, ainsi que sur les lieux de baignade qui ne remplissent pas les conditions requises pour la baignade (annexe 2, ch. 11, al. 1, let. e).[^82]
 
-les installations sises dans l’espace réservé aux eaux;
+###### Art. 49a[^83] Géoinformation
 
-c.
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^84].
 
-le potentiel écologique des eaux et leur importance pour le paysage.
+###### Art. 50[^85]
 
-2 Dans une planification établie pour une période de 20 ans, les cantons fixent les
+###### Art. 51 Décisions, recommandations et commissions internationales[^86]
 
-tronçons de cours d’eau et portions de rives d’étendues d’eau à revitaliser, le type de
-mesures à prendre et les délais pour les réaliser et coordonnent au besoin leur planification avec les cantons voisins. Ils accordent la priorité aux revitalisations dont
-l’utilité:
-a.
+<sup>1</sup>
 
-est grande pour la nature et le paysage;
+Le Département est habilité à approuver, avec l’accord du Département fédéral de l’économie, de la formation et de la recherche, les décisions et recommandations découlant des accords internationaux suivants:[^87]
 
-b.
+- a. Convention du 22 septembre 1992 sur la protection du milieu marin de l’Atlantique du Nord-Est (OSPAR)[^88];
+- b. Accord du 29 avril 1963 concernant la Commission internationale pour la protection du Rhin contre la pollution[^89];
+- c. Convention du 3 décembre 1976 relative à la protection du Rhin contre la pollution chimique[^90].
 
-présente un rapport avantageux au vu du coût prévisible;
+<sup>2</sup> Si des tiers le demandent, l’OFEV leur présente les décisions et les recommandations qui ont été approuvées.
 
-c.
+<sup>3</sup> Le département nomme les membres des délégations suisses auprès des commissions internationales chargées de la protection des eaux.[^91]
 
-est accrue grâce à l’action conjointe d’autres mesures de protection de biotopes naturels ou de protection contre les crues.
+# Chapitre 8a[^92] Taxe fédérale sur les eaux usées
 
-3 Ils adoptent la planification visée à l’al. 2 pour les cours d’eau d’ici au 31 décem-
+###### Art. 51a Montant de la taxe
 
-bre 2014 et celle pour les étendues d’eau d’ici au 31 décembre 2022. Ils remettent
-ces planifications pour avis à l’OFEV un an avant leur adoption.59
+La taxe définie à l’art. 60*b* LEaux est fixée à 9 francs par habitant et par an. Son montant est fixé en fonction du nombre d’habitants qui étaient raccordés à la station d’épuration des eaux usées au 1<sup>er</sup> janvier de l’année civile soumise à la taxe.
 
-57
-58
-59
-
-Introduit par le ch. I de l’O du 4 nov. 2015 (RO 2015 4791). Nouvelle teneur selon le ch. I
-de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
-RS 700.1
-Nouvelle teneur selon le ch. I 4 de l’O du 28 janv. 2015 sur les adaptations d’O dans le
-domaine de l’environnement, liées en particulier aux conventions-programmes à conclure
-pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
-
-23
-
-814.201
-
-Protection de l’équilibre écologique
-
-4 Ils mettent à jour les planifications visées à l’al. 2 tous les douze ans pour une
-
-période de 20 ans et les soumettent à l’OFEV pour avis un an avant leur adoption.
-
-Section 260
-
-Éclusées
-
-Art. 41e
-
-Atteintes graves dues aux éclusées
-
-Les éclusées portent gravement atteinte à la faune et à la flore indigènes et à leurs
-biotopes lorsque:
-a.
-
-le débit d’éclusée d’un cours d’eau est au moins 1,5 fois supérieur à son débit plancher, et que
-
-b.
-
-la taille, la composition et la diversité des biocénoses végétales et animales
-typiques de la station sont altérées, en particulier en raison de phénomènes
-artificiels survenant régulièrement, comme l’échouage de poissons, la destruction de frayères, la dérive d’animaux aquatiques, l’apparition de pointes
-de turbidité dans l’eau ou la variation non admissible de la température de
-l’eau.
-
-Art. 41f
-
-Planification des mesures d’assainissement des éclusées
-
-1 Les cantons remettent à l’OFEV la planification des mesures destinées à assainir
-
-les centrales hydroélectriques provoquant un régime d’éclusées, élaborée selon les
-étapes décrites dans l’annexe 4a, ch. 2.
-2 Les détenteurs de centrales hydroélectriques sont tenus d’ouvrir l’accès de leurs
-
-installations à l’autorité compétente et de lui fournir les renseignements requis, en
-particulier les indications suivantes:
-a.
-
-les coordonnées et la désignation des différentes parties de l’installation;
-
-b.
-
-les débits du cours d’eau concerné mesurés à intervalles de 15 minutes au
-maximum (hydrogramme) au cours des cinq dernières années; en l’absence
-de telles données, l’hydrogramme peut être calculé à partir de données sur la
-production de la centrale et le débit du cours d’eau;
-
-c.
-
-les mesures réalisées et prévues afin de réduire l’effet des éclusées;
-
-d.
-
-les résultats d’études disponibles sur les effets des éclusées;
-
-e.
-
-les travaux de construction et les mesures d’exploitation prévues pour modifier l’installation.
-
-Art. 41g
-
-Mesures d’assainissement des éclusées
-
-1 Se
-
-fondant sur la planification des mesures, l’autorité cantonale ordonne
-l’assainissement des éclusées et engage les détenteurs de centrales hydroélectriques
-
-60
-
-24
-
-Introduite par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-
-Protection des eaux. O
-
-814.201
-
-à étudier diverses variantes de mesures d’assainissement en vue de mettre en œuvre
-la planification.
-2 Avant de prendre une décision concernant le projet d’assainissement, l’autorité
-
-cantonale consulte l’OFEV. En prévision de la demande à déposer en vertu de l’art.
-30, al. 1, de l’ordonnance du 1er novembre 2017 sur l’énergie (OEne)61, l’OFEV
-vérifie si le projet respecte les exigences de l’annexe 3, ch. 2, OEne.62
-3 Sur ordre de
-
-l’autorité, les détenteurs de centrales hydroélectriques examinent
-l’efficacité des mesures prises.
-
-Section 3
-
-Curage et vidange des bassins de retenue63
-
-Art. 42
-
-… 64
-
-1 Avant d’octroyer l’autorisation de procéder au curage ou à la vidange d’un bassin
-
-de retenue, l’autorité s’assure que les sédiments peuvent être évacués autrement que
-par curage, pour autant que cette méthode soit respectueuse de l’environnement et
-financièrement supportable.
-2 Si les sédiments sont évacués par curage ou par vidange, l’autorité s’assure que le
-préjudice porté aux biocénoses est le plus faible possible; pour cela, elle détermine
-en particulier:
-
-a.
-
-le moment du curage ou de la vidange et leur mode d’exécution;
-
-b.
-
-la concentration maximale de matières en suspension dans les eaux qui doit
-être respectée pendant les opérations de curage ou de vidange;
-
-c.
-
-dans quelle mesure le lit du cours d’eau doit être rincé pour que les sédiments fins accumulés pendant le curage ou la vidange soient évacués.
-
-3 Les al. 1 et 2 ne sont pas applicables en cas d’abaissement immédiat du niveau
-d’eau à la suite d’événements extraordinaires (art. 40, al. 3, LEaux).
-
-61
-62
-63
-64
-
-RS 730.01
-Nouvelle teneur de la phrase selon l’annexe 7 ch. II 2 de l’O du 1er nov. 2017 sur
-l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6889).
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Abrogé par le ch. I de l’O du 4 mai 2011, avec effet au 1er juin 2011 (RO 2011 1955).
-
-25
-
-814.201
-
-Protection de l’équilibre écologique
-
-Section 4
-
-Régime de charriage65
-
-Art. 42a66
-
-Atteintes graves dues à une modification du régime de charriage
-
-Une modification du régime de charriage porte gravement atteinte à la faune et à la
-flore indigènes et à leurs biotopes lorsque des installations telles que des centrales
-hydroélectriques, des sites d’extraction de gravier, des dépotoirs à alluvions ou des
-aménagements modifient durablement les structures morphologiques ou la dynamique morphologique des eaux.
-Art. 42b67
-
-Planification des mesures d’assainissement du régime de charriage
-
-1 Les cantons remettent à l’OFEV une planification des mesures destinées à assainir
-
-le régime de charriage, élaborée selon les étapes décrites dans l’annexe 4a, ch. 3.
-2 Les détenteurs d’installations sont tenus d’ouvrir l’accès de leurs installations à
-
-l’autorité compétente et de lui fournir les renseignements requis, en particulier les
-indications suivantes:
-a.
-
-les coordonnées et la désignation des installations et des différentes parties
-de l’installation dans le cas de centrales hydroélectriques;
-
-b.
-
-la gestion du charriage;
-
-c.
-
-les mesures réalisées et prévues afin d’améliorer le régime de charriage;
-
-d.
-
-les résultats d’études disponibles sur le régime de charriage;
-
-e.
-
-les travaux de construction et les mesures d’exploitation prévues pour modifier l’installation.
-
-Art. 42c68
-
-Mesures d’assainissement du régime de charriage
-
-1 Dans le cas d’installations pour lesquelles des mesures s’imposent pour assainir le
-
-régime de charriage selon la planification établie, les cantons élaborent une étude sur
-le type et l’ampleur des mesures requises.
-2 L’autorité cantonale ordonne l’assainissement en se fondant sur l’étude visée à
-l’al. 1. Dans le cas de centrales hydroélectriques, les matériaux charriés doivent
-passer dans la mesure du possible à travers l’installation.
-3 Avant de prendre une décision concernant des projets d’assainissement touchant
-
-des centrales hydroélectriques, l’autorité consulte l’OFEV. En prévision de la de-
-
-65
-66
-67
-68
-
-26
-
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-
-Protection des eaux. O
-
-814.201
-
-mande à déposer en vertu de l’art. 30, al. 1, de l’OEne69, l’OFEV vérifie si le projet
-respecte les exigences de l’annexe 3, ch. 2, OEne.70
-4 Sur ordre de
-
-l’autorité, les détenteurs de centrales hydroélectriques examinent
-l’efficacité des mesures prises.
-Art. 43
-
-Exploitation de gravier, de sable et d’autres matériaux
-des cours d’eau
-
-1 Afin de ne pas perturber le bilan des matériaux charriés, l’autorité doit s’assurer en
-
-particulier, en cas d’exploitation de gravier, de sable et d’autres matériaux dans les
-cours d’eau (art. 44, al. 2, let. c, LEaux):
-a.
-
-que la quantité de matériaux extraits du cours d’eau à long terme n’est pas
-plus grande que celle qui est charriée naturellement;
-
-b.
-
-qu’à long terme, il ne se produira pas d’abaissement du lit en dehors du lieu
-d’extraction;
-
-c.
-
-que la conservation et la reconstitution des zones alluviales inscrites dans
-l’inventaire restent possibles;
-
-d.
-
-que la granulométrie des sédiments en dehors du lieu d’extraction n’est pas
-considérablement modifiée.
-
-2 Les exploitations mentionnées à l’al. 1 ne doivent pas provoquer de turbidité
-susceptible de porter atteinte aux eaux piscicoles.
-
-Section 5
-
-Eau de drainage provenant d’ouvrages souterrains71
-
-Art. 44
-
-…72
-
-1 L’eau de drainage provenant d’ouvrages souterrains doit être captée et évacuée de
-
-manière à ne pas pouvoir être polluée par l’exploitation de ces derniers, en particulier lors d’événements extraordinaires; cette disposition ne s’applique pas à de petites quantités d’eau de drainage si des mesures de rétention empêchent que les eaux
-réceptrices puissent être polluées.
-2 Le déversement d’eau de drainage provenant d’ouvrages souterrains dans les cours
-
-d’eau doit satisfaire aux exigences suivantes:
-
-69
-70
-71
-72
-
-a.
-
-le déversoir doit assurer un mélange homogène et rapide des eaux;
-
-b.
-
-le réchauffement des eaux réceptrices ne doit pas dépasser de plus de 3 °C la
-température la plus proche possible de l’état naturel; si le tronçon appartient
-à la zone à truites, ce réchauffement ne doit pas être supérieur à 1,5 °C;
-
-RS 730.01
-Nouvelle teneur de la phrase selon l’annexe 7 ch. II 2 de l’O du 1er nov. 2017 sur
-l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6889).
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Abrogé par le ch. I de l’O du 4 mai 2011, avec effet au 1er juin 2011 (RO 2011 1955).
-
-27
-
-814.201
-c.
-
-Protection de l’équilibre écologique
-
-le déversement ne doit pas faire monter la température du cours d’eau audessus de 25 °C.
-
-3 L’autorité fixe en fonction de la situation locale:
-
-a.
-
-les exigences relatives au déversement dans les lacs et à l’infiltration;
-
-b.
-
-d’autres exigences relatives au déversement dans les cours d’eau si cela
-s’impose.
-
-Chapitre 8
-
-Exécution
-
-Art. 4573
-
-Exécution par les cantons et la Confédération
-
-1 Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie
-
-l’exécution à la Confédération.
-2 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords inter-
-
-nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’OFEV et des cantons est régie par l’art. 48, al. 1, LEaux; les dispositions
-légales sur l’obligation de garder le secret sont réservées.
-3 Les autorités fédérales prennent en compte, à la demande des cantons, les prescrip-
-
-tions et mesures arrêtées par ceux-ci, pour autant qu’elles ne les empêchent pas
-d’accomplir les devoirs de la Confédération ou ne les compliquent pas de manière
-disproportionnée.
-4 Lorsqu’elles édictent des ordonnances administratives telles que des directives ou
-des instructions qui touchent la protection des eaux, elles consultent l’OFEV.
-5 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-
-communication (ci-après Département) peut, si nécessaire, modifier les listes des
-paramètres et des exigences chiffrées sur la qualité de l’eau selon l’annexe 2, ch. 11,
-al. 3, ch. 12, al. 5, et ch. 22, al. 2.74
-Art. 46
-
-Coordination75
-
-1 Au besoin, les cantons coordonnent entre elles les diverses mesures à prendre en
-
-vertu de la présente ordonnance de même qu’avec les mesures à prendre dans
-d’autres domaines. Ils veillent par ailleurs à coordonner ces mesures avec les cantons voisins.76
-
-73
-74
-75
-76
-
-28
-
-Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-
-Protection des eaux. O
-
-814.201
-
-1bis Lors de l’élaboration des plans directeurs et des plans d’affectation, ils tiennent
-compte des planifications établies en vertu de la présente ordonnance.77
-2 Lorsqu’ils élaborent les plans d’approvisionnement en eau potable, ils recensent les
-nappes d’eaux souterraines exploitées ou destinées à l’être et veillent à ce que les
-prélèvements d’eau soient coordonnés de sorte qu’aucun prélèvement excessif ne
-soit effectué et que les nappes d’eaux souterraines soient exploitées de manière économe.
-3 Lorsqu’elle délivre les autorisations de déversement ou d’infiltration visées aux
-
-art. 6 à 8, l’autorité tient également compte des exigences relevant de la protection
-de la population contre les odeurs fixées dans la loi du 7 octobre 1983 sur la protection de l’environnement78, ainsi que des exigences de protection de la santé du
-personnel que doivent respecter les installations d’évacuation et d’épuration des
-eaux en vertu de la loi du 13 mars 1964 sur le travail79 et de la loi fédérale du
-20 mars 1981 sur l’assurance-accidents80.
-Art. 47
-
-Marche à suivre en cas de pollution des eaux
-
-1 Si l’autorité constate que les eaux ne satisfont pas aux exigences fixées dans
-
-l’annexe 2 ou que l’utilisation spécifique des eaux n’est pas garantie, elle:
-a.
-
-détermine et évalue la nature et l’ampleur de la pollution;
-
-b.
-
-détermine les causes de la pollution;
-
-c.
-
-évalue l’efficacité des mesures possibles, et
-
-d.
-
-veille à ce que les mesures requises soient prises en vertu des prescriptions
-correspondantes.
-
-2 Si plusieurs sources de pollution sont impliquées, les mesures à prendre par les responsables doivent être harmonisées.
-
-Art. 48
-
-Analyses et mesures
-
-1 Les analyses et les mesures sont établies d’après les règles reconnues de la techni-
-
-que; sont notamment reconnues comme telles les normes du CEN (Comité européen
-de normalisation)81 ou d’autres normes qui permettent d’obtenir des résultats équivalents.
-2 Dans la mesure où la présente ordonnance ne contient aucune prescription sur le
-mode et la fréquence des prélèvements ainsi que sur la manière de procéder pour
-déterminer si les exigences sont respectées, l’autorité fixe elle-même des prescriptions au cas par cas.
-
-77
-78
-79
-80
-81
-
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-RS 814.01
-RS 822.11
-RS 832.20
-Les normes peuvent être obtenues contre paiement auprès de l’Association suisse de
-normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch
-
-29
-
-814.201
-Art. 49
-
-Protection de l’équilibre écologique
-
-Information
-
-1 L’OFEV informe la population de l’état des eaux et de leur protection, pour autant
-
-que cela présente un intérêt national; en particulier, il rédige et publie des rapports
-sur l’état de la protection des eaux en Suisse. Les cantons lui fournissent les indications nécessaires.
-2 Les cantons informent la population de l’état des eaux et de leur protection sur leur
-territoire; ce faisant, ils fournissent des informations sur les mesures prises et sur
-leur efficacité, ainsi que sur les lieux de baignade qui ne remplissent pas les conditions requises pour la baignade (annexe 2, ch. 11, al. 1, let. e).82
-
-Art. 49a83
-
-Géoinformation
-
-L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est
-désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation84.
-Art. 5085
-Art. 51
-
-Décisions, recommandations et commissions internationales86
-
-1 Le Département est habilité à approuver, avec l’accord du Département fédéral de
-
-l’économie, de la formation et de la recherche, les décisions et recommandations
-découlant des accords internationaux suivants:87
-a.
-
-Convention du 22 septembre 1992 sur la protection du milieu marin de
-l’Atlantique du Nord-Est (OSPAR)88;
-
-b.
-
-Accord du 29 avril 1963 concernant la Commission internationale pour la
-protection du Rhin contre la pollution89;
-
-c.
-
-Convention du 3 décembre 1976 relative à la protection du Rhin contre la
-pollution chimique90.
-
-2 Si des tiers le demandent, l’OFEV leur présente les décisions et les recommanda-
-
-tions qui ont été approuvées.
-82
-83
-84
-85
-86
-87
-88
-89
-90
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Introduit par l’annexe 2 ch. 7 de l’O du 21 mai 2008 sur la géoinformation, en vigueur
-depuis le 1er juil. 2008 (RO 2008 2809).
-RS 510.620
-Abrogé par le ch. II 2 de l’O du 12 août 2015, avec effet au 1er oct. 2015 (RO 2015 2903).
-Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-FF 1993 III 873
-[RO 1965 395, 1979 93 art. 2. RO 2003 1934 art. 19 ch. 1 let. a]. Voir actuellement la
-conv. du 12 avril 1999 pour la protection du Rhin (RS 0.814.284).
-[RO 1979 96, 1983 323, 1989 161. RO 2003 1934 art. 19 ch. 1 let. c]
-
-Protection des eaux. O
-
-814.201
-
-3 Le département nomme les membres des délégations suisses auprès des commis-
-
-sions internationales chargées de la protection des eaux.91
-
-Chapitre 8a92
-Art. 51a
-
-Taxe fédérale sur les eaux usées
-
-Montant de la taxe
-
-La taxe définie à l’art. 60b LEaux est fixée à 9 francs par habitant et par an. Son
-montant est fixé en fonction du nombre d’habitants qui étaient raccordés à la station
-d’épuration des eaux usées au 1er janvier de l’année civile soumise à la taxe.
-Art. 51b
-
-Données fournies par les cantons
+###### Art. 51b Données fournies par les cantons
 
 Les cantons doivent:
-a.
 
-déclarer chaque année à l’OFEV, au plus tard le 31 mars, pour chaque station centrale d’épuration des eaux usées sise sur leur territoire, le nombre
-d’habitants raccordés au 1er janvier de l’année courante;
+- a. déclarer chaque année à l’OFEV, au plus tard le 31 mars, pour chaque station centrale d’épuration des eaux usées sise sur leur territoire, le nombre d’habitants raccordés au 1<sup>er</sup> janvier de l’année courante;
+- b. remettre à l’OFEV, au plus tard le 31 octobre de l’année civile. la demande d’indemnités avec les décomptes finaux visés à l’art. 60*b*, al. 2, LEaux, qu’ils auront reçus jusqu’au 30 septembre de la même année.
 
-b.
+###### Art. 51c Perception de la taxe
 
-remettre à l’OFEV, au plus tard le 31 octobre de l’année civile. la demande
-d’indemnités avec les décomptes finaux visés à l’art. 60b, al. 2, LEaux,
-qu’ils auront reçus jusqu’au 30 septembre de la même année.
+<sup>1</sup> L’OFEV facture chaque année la taxe aux assujettis jusqu’au 1<sup>er</sup> juin de l’année courante. En cas de contestation de la facture, il rend une décision fixant la taxe.
 
-Art. 51c
+<sup>2</sup> Il peut facturer la taxe aux cantons qui en font la demande, dans la mesure où ils expliquent percevoir la taxe auprès des stations d’épuration des eaux usées sur leur territoire selon le même modèle que l’OFEV. Ils présentent leur demande au plus tard le 31 mars à l’OFEV.
 
-Perception de la taxe
+<sup>3</sup> Le délai de paiement est de 60 jours à compter du moment de l’exigibilité. La taxe est exigible à partir de la réception de la facture ou, si celle-ci est contestée, à partir de l’entrée en vigueur de la décision fixant la taxe selon l’al. 1. Un intérêt moratoire de 5 % est dû en cas de retard de paiement.[^93]
 
-1 L’OFEV facture chaque année la taxe aux assujettis jusqu’au 1er juin de l’année
+###### Art. 51d Prescription
 
-courante. En cas de contestation de la facture, il rend une décision fixant la taxe.
-2 Il peut facturer la taxe aux cantons qui en font la demande, dans la mesure où ils
-expliquent percevoir la taxe auprès des stations d’épuration des eaux usées sur leur
-territoire selon le même modèle que l’OFEV. Ils présentent leur demande au plus
-tard le 31 mars à l’OFEV.
-3 Le délai de paiement est de 60 jours à compter du moment de l’exigibilité. La taxe
-est exigible à partir de la réception de la facture ou, si celle-ci est contestée, à partir
-de l’entrée en vigueur de la décision fixant la taxe selon l’al. 1. Un intérêt moratoire
-de 5 % est dû en cas de retard de paiement.93
+<sup>1</sup> La créance se prescrit après dix ans à compter de la fin de l’année civile où elle est née.
 
-Art. 51d
+<sup>2</sup>
 
-Prescription
+La prescription est interrompue et recommence à courir:
 
-1 La créance se prescrit après dix ans à compter de la fin de l’année civile où elle est
+- a. lorsque l’assujetti à la taxe reconnaît la créance;
+- b. par tout acte officiel avec lequel la créance est réclamée auprès de l’assujetti.
 
-née.
+<sup>3</sup> La créance se prescrit en tous les cas après quinze ans à compter de la fin de l’année civile où elle est née.
 
-91
-92
-93
+# Chapitre 9 Octroi de subventions fédérales
 
-Introduit par le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
-simplification des procédures de décision (RO 2000 703).
-Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
-(RO 2017 2585).
+## Section 1[^94] Mesures
 
-31
+###### Art. 52 Elimination de l’azote dans les installations d’évacuation et d’épuration des eaux usées[^95]
 
-814.201
+<sup>1</sup> Le montant des indemnités globales pour les installations et les équipements servant à l’élimination de l’azote (art. 61, al. 1, LEaux) est fonction du nombre de tonnes d’azote éliminées chaque année.
 
-Protection de l’équilibre écologique
+<sup>2</sup> Si l’application d’accords internationaux ou de décisions d’organisations internationales l’exige, il peut en outre être tenu compte de l’ampleur et de la complexité des mesures.
 
-2 La prescription est interrompue et recommence à courir:
+<sup>3</sup> Le montant des indemnités globales est négocié entre l’OFEV et le canton concerné.
 
-a.
+###### Art. 52a[^96] Elimination des composés traces organiques dans les installations d’évacuation et d’épuration des eaux usées
 
-lorsque l’assujetti à la taxe reconnaît la créance;
+<sup>1</sup> Les indemnités pour les mesures servant à l’élimination des composés traces organiques selon l’art. 61*a*, al. 1, LEaux sont allouées aux cantons individuellement.
 
-b.
+<sup>2</sup> Si la mesure donnant droit à une indemnité n’est pas réalisée dans les cinq ans qui suivent l’allocation, celle-ci devient caduque.
 
-par tout acte officiel avec lequel la créance est réclamée auprès de l’assujetti.
+<sup>3</sup> Si des égouts sont mis en place au lieu d’installations et d’équipements destinés à éliminer les composés traces organiques, les frais sont imputables à hauteur de ceux qui seraient générés si des mesures étaient prises dans l’installation même d’évacuation et d’épuration des eaux usées.
 
-3 La créance se prescrit en tous les cas après quinze ans à compter de la fin de
+<sup>4</sup> L’autorité consulte l’OFEV avant de rendre une décision concernant la mesure.
 
-l’année civile où elle est née.
+###### Art. 53 Installations d’élimination des déchets
 
-Chapitre 9
-Section 194
+S’agissant des installations d’élimination des déchets qui sont subventionnées (art. 62, al. 1 et 2, LEaux), des indemnités sont allouées au cas par cas à certains projets, pour leur planification, leur première construction et leur agrandissement.
 
-Octroi de subventions fédérales
-Mesures
+###### Art. 54 Mesures prises par l’agriculture
 
-Art. 52
+<sup>1</sup> Le montant des indemnités globales octroyées pour les mesures prises par l’agriculture (art. 62*a* LEaux) est fonction des propriétés et du volume (en kg) des substances dont le ruissellement et le lessivage sont empêchés chaque année.
 
-Élimination de l’azote dans les installations d’évacuation et
-d’épuration des eaux usées95
+<sup>2</sup> Pour les mesures qui entraînent des modifications des structures d’exploitation, le montant des indemnités est en outre fonction des coûts imputables.
 
-1 Le montant des indemnités globales pour les installations et les équipements ser-
+<sup>3</sup> Le montant des indemnités globales est négocié entre l’Office fédéral de l’agriculture (OFAG) et le canton concerné.
 
-vant à l’élimination de l’azote (art. 61, al. 1, LEaux) est fonction du nombre de
-tonnes d’azote éliminées chaque année.
-2 Si l’application d’accords internationaux ou de décisions d’organisations interna-
+###### Art. 54a[^97] Planification des mesures de revitalisation
 
-tionales l’exige, il peut en outre être tenu compte de l’ampleur et de la complexité
-des mesures.
-3 Le montant des indemnités globales est négocié entre l’OFEV et le canton concer-
+<sup>1</sup> Le montant des indemnités globales pour la planification de mesures destinées à revitaliser les eaux (art. 62*b*, al. 1, LEaux) dépend de la longueur des cours d’eau et des rives des étendues d’eau inclus dans la planification.
 
-né.
-Art. 52a96
+<sup>2</sup> Le montant des indemnités globales est négocié entre l’OFEV et le canton concerné.
 
-Élimination des composés traces organiques dans les installations
-d’évacuation et d’épuration des eaux usées
+###### Art. 54b[^98] Réalisation de mesures de revitalisation
 
-1 Les
+<sup>1</sup>
 
-indemnités pour les mesures servant à l’élimination des composés traces
-organiques selon l’art. 61a, al. 1, LEaux sont allouées aux cantons individuellement.
+Le montant des indemnités globales pour la réalisation de mesures destinées à revitaliser les eaux (art. 62*b*, al. 1, LEaux) dépend des critères suivants:
 
-2 Si la mesure donnant droit à une indemnité n’est pas réalisée dans les cinq ans qui
-suivent l’allocation, celle-ci devient caduque.
-3 Si des égouts sont mis en place au lieu d’installations et d’équipements destinés à
+- a. longueur du tronçon qui sera revitalisé ou dont la continuité sera rétablie grâce à l’élimination des obstacles existants;
+- b. largeur du fond du lit du cours d’eau;
+- c. largeur de l’espace réservé aux eaux qui seront revitalisées;
+- d. bénéfice de la revitalisation pour la nature et le paysage au regard des coûts prévisibles;
+- e. bénéfice de la revitalisation pour les activités de loisirs;
+- f. qualité des mesures.
 
-éliminer les composés traces organiques, les frais sont imputables à hauteur de ceux
-qui seraient générés si des mesures étaient prises dans l’installation même d’évacuation et d’épuration des eaux usées.
-4 L’autorité consulte l’OFEV avant de rendre une décision concernant la mesure.
+<sup>2</sup> Le montant des indemnités globales est négocié entre l’OFEV et le canton concerné.
 
-94
+<sup>3</sup>
 
-95
-96
+Des indemnités peuvent être allouées au cas par cas lorsque les mesures:
 
-32
+- a. coûtent plus de cinq millions de francs;
+- b. présentent une dimension intercantonale ou concernent des eaux transfrontalières;
+- c. touchent des zones protégées ou des objets inscrits dans des inventaires nationaux;
+- d. requièrent, dans une mesure particulière, une évaluation complexe ou spécifique par des experts en raison des variantes possibles ou pour d’autres motifs, ou
+- e. n’étaient pas prévisibles.
 
-Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
+<sup>4</sup> La contribution au financement des mesures visées à l’al. 3 est comprise entre 35 et 80 % des coûts imputables et est calculée selon les critères spécifiés à l’al. 1.
 
-Protection des eaux. O
+<sup>5</sup> Des indemnités ne sont allouées pour des revitalisations que si le canton concerné a établi une planification de revitalisations répondant aux exigences de l’art. 41*d.*
 
-Art. 53
+<sup>6</sup> Aucune indemnité ne sera allouée en vertu de l’art. 62*b*, al. 1, LEaux pour des mesures devant être réalisées en application de l’art. 4 de la loi fédérale du 21 juin 1991 sur l’aménagement des cours d’eau[^99].
 
-814.201
+###### Art. 55 Etudes de base
 
-Installations d’élimination des déchets
+<sup>1</sup> Des indemnités pour des recherches portant sur les causes de l’insuffisance qualitative d’une eau importante, effectuées en vue de déterminer les mesures d’assainissement à prendre (art. 64, al. 1, LEaux), sont accordées au cas par cas à des projets, pour autant qu’ils ne portent que sur l’état de l’eau concernée et de ses affluents.
 
-S’agissant des installations d’élimination des déchets qui sont subventionnées
-(art. 62, al. 1 et 2, LEaux), des indemnités sont allouées au cas par cas à certains
-projets, pour leur planification, leur première construction et leur agrandissement.
-Art. 54
+<sup>2</sup> Les indemnités pour les études de base se montent à 30 % des coûts imputables, et celles concernant l’établissement des inventaires des installations pour l’approvisionnement en eau ainsi que des nappes souterraines (art. 64, al. 3, LEaux) à 40 % des coûts imputables.
 
-Mesures prises par l’agriculture
+###### Art. 56 Formation de personnel spécialisé et information de la population
 
-1 Le
+<sup>1</sup>
 
-montant des indemnités globales octroyées pour les mesures prises par
-l’agriculture (art. 62a LEaux) est fonction des propriétés et du volume (en kg) des
-substances dont le ruissellement et le lessivage sont empêchés chaque année.
-2 Pour les mesures qui entraînent des modifications des structures d’exploitation, le
+Les aides financières allouées pour la formation de personnel spécialisé (art. 64, al. 2, LEaux) se montent au maximum à:
 
-montant des indemnités est en outre fonction des coûts imputables.
-3 Le
+- a. 25 % des coûts;
+- b. 40 % des coûts des cours de formation particulièrement onéreux par rapport au nombre probable de participants.
 
-montant des indemnités globales est négocié entre l’Office fédéral de
-l’agriculture (OFAG) et le canton concerné.
-Art. 54a97
+<sup>2</sup>
 
-Planification des mesures de revitalisation
+Des aides financières pour l’information de la population (art. 64, al. 2, LEaux) peuvent être allouées:
 
-1 Le montant des indemnités globales pour la planification de mesures destinées à
+- a. si les projets sont d’intérêt national, et
+- b. à condition que la documentation soit fournie pour être diffusée dans toute la Suisse.
 
-revitaliser les eaux (art. 62b, al. 1, LEaux) dépend de la longueur des cours d’eau et
-des rives des étendues d’eau inclus dans la planification.
-2 Le montant des indemnités globales est négocié entre l’OFEV et le canton concer-
+<sup>3</sup>
 
-né.
-Art. 54b98
+Les aides financières allouées pour l’information de la population se montent au maximum à:
 
-Réalisation de mesures de revitalisation
+- a. 40 % des coûts de production des documents;
+- b. 20 % des coûts de réalisation des campagnes d’information.
 
-1 Le montant des indemnités globales pour la réalisation de mesures destinées à
+<sup>4</sup> L’OFEV octroie des aides financières au cas par cas pour la formation de personnel spécialisé et pour l’information de la population.
 
-revitaliser les eaux (art. 62b, al. 1, LEaux) dépend des critères suivants:
-a.
+###### Art. 57 Garantie contre les risques
 
-longueur du tronçon qui sera revitalisé ou dont la continuité sera rétablie
-grâce à l’élimination des obstacles existants;
+<sup>1</sup> Une garantie contre les risques peut être accordée pour les installations et les équipements remplissant une tâche d’intérêt public et qui recourent à des techniques nouvelles propres à donner de bons résultats (art. 64*a* LEaux), dans la mesure où la garantie du fournisseur ne peut être obtenue.
 
-b.
+<sup>2</sup> La garantie contre les risques s’applique aux coûts qui doivent être engagés pour corriger des défauts ou, le cas échéant, pour remplacer des installations et des équipements dans les cinq ans qui suivent leur mise en service, pour autant que ces coûts ne soient pas imputables au détenteur lui-même.
 
-largeur du fond du lit du cours d’eau;
+<sup>3</sup> La garantie contre les risques se monte à 20 % au moins, mais à 60 % au plus des coûts mentionnés à l’al. 2.
 
-c.
+<sup>4</sup> Les art. 61*c* et 61*d* s’appliquent par analogie à la procédure.
 
-largeur de l’espace réservé aux eaux qui seront revitalisées;
+###### Art. 58[^100] Coûts imputables
 
-d.
+<sup>1</sup> Ne sont imputables que les coûts effectifs et directement nécessaires à l’accomplissement approprié de la tâche subventionnée. Ils comprennent également les coûts d’installations pilotes et, dans le cas des revitalisations d’eaux, les coûts engendrés par l’achat des terrains nécessaires.
 
-bénéfice de la revitalisation pour la nature et le paysage au regard des coûts
-prévisibles;
+<sup>2</sup> Ne sont en particulier pas imputables les taxes et les impôts.
 
-e.
+## Section 2[^101] Procédure pour l’octroi d’indemnités globales
 
-bénéfice de la revitalisation pour les activités de loisirs;
+###### Art. 59 Demande
 
-f.
+<sup>1</sup> Le canton présente la demande d’indemnités globales à l’office fédéral compétent (art. 60, al. 1).
 
-qualité des mesures.
+<sup>2</sup>
 
-2 Le montant des indemnités globales est négocié entre l’OFEV et le canton concer-
+La demande contient les indications relatives:
 
-né.
+- a. aux objectifs à atteindre ainsi que, dans le cadre d’indemnités en faveur de mesures prises par l’agriculture, des indications sur les objectifs à atteindre à l’échelle cantonale;
+- b. aux mesures probablement nécessaires pour atteindre les objectifs et à leur réalisation;
+- c. à l’efficacité des mesures.
 
-97
-98
+###### <sup>Art. 60</sup><sup></sup> <sup>Convention-programme</sup>
 
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+<sup>1</sup>
 
-33
+Est compétent pour conclure la convention-programme:
 
-814.201
+- a.[^102] l’OFEV pour les indemnités concernant les installations d’évacuation et d’épuration des eaux, de même que pour la planification et la réalisation de mesures destinées à revitaliser les eaux;
+- b. l’OFAG pour les indemnités concernant les mesures prises par l’agriculture.
 
-Protection de l’équilibre écologique
+<sup>2</sup>
 
-3 Des indemnités peuvent être allouées au cas par cas lorsque les mesures:
+La convention–programme est conclue par région. Elle a notamment pour objets:
 
-a.
+- a. les objectifs stratégiques à atteindre en commun;
+- b. la prestation du canton;
+- c. la contribution fournie par la Confédération;
+- d. le controlling.
 
-coûtent plus de cinq millions de francs;
+<sup>3</sup>
 
-b.
+La durée de la convention-programme portant sur des indemnités est:
 
-présentent une dimension intercantonale ou concernent des eaux transfrontalières;
+- a. de six ans en général pour les mesures prises par l’agriculture;
+- b. de quatre ans pour les autres mesures.[^103]
 
-c.
+<sup>4</sup> L’office fédéral compétent édicte des directives sur la procédure à suivre dans le cadre des conventions-programmes et sur les informations et documents relatifs aux objets de celles-ci.
 
-touchent des zones protégées ou des objets inscrits dans des inventaires nationaux;
-
-d.
-
-requièrent, dans une mesure particulière, une évaluation complexe ou spécifique par des experts en raison des variantes possibles ou pour d’autres motifs, ou
-
-e.
-
-n’étaient pas prévisibles.
-
-4 La contribution au financement des mesures visées à l’al. 3 est comprise entre 35 et
-
-80 % des coûts imputables et est calculée selon les critères spécifiés à l’al. 1.
-5 Des indemnités ne sont allouées pour des revitalisations que si le canton concerné a
-
-établi une planification de revitalisations répondant aux exigences de l’art. 41d.
-6 Aucune indemnité ne sera allouée en vertu de l’art. 62b, al. 1, LEaux pour des
-
-mesures devant être réalisées en application de l’art. 4 de la loi fédérale du 21 juin
-1991 sur l’aménagement des cours d’eau99.
-Art. 55
-
-Études de base
-
-1 Des indemnités pour des recherches portant sur les causes de l’insuffisance qualita-
-
-tive d’une eau importante, effectuées en vue de déterminer les mesures
-d’assainissement à prendre (art. 64, al. 1, LEaux), sont accordées au cas par cas à des
-projets, pour autant qu’ils ne portent que sur l’état de l’eau concernée et de ses
-affluents.
-2 Les indemnités pour les études de base se montent à 30 % des coûts imputables, et
-
-celles concernant l’établissement des inventaires des installations pour l’approvisionnement en eau ainsi que des nappes souterraines (art. 64, al. 3, LEaux) à 40 %
-des coûts imputables.
-Art. 56
-
-Formation de personnel spécialisé et information de la population
-
-1 Les aides financières allouées pour la formation de personnel spécialisé (art. 64,
-
-al. 2, LEaux) se montent au maximum à:
-a.
-
-25 % des coûts;
-
-b.
-
-40 % des coûts des cours de formation particulièrement onéreux par rapport
-au nombre probable de participants.
-
-2 Des aides financières pour l’information de la population (art. 64, al. 2, LEaux)
-
-peuvent être allouées:
-a.
-99
-
-34
-
-si les projets sont d’intérêt national, et
-
-RS 721.100
-
-Protection des eaux. O
-
-b.
-
-814.201
-
-à condition que la documentation soit fournie pour être diffusée dans toute la
-Suisse.
-
-3 Les aides financières allouées pour l’information de la population se montent au
-
-maximum à:
-a.
-
-40 % des coûts de production des documents;
-
-b.
-
-20 % des coûts de réalisation des campagnes d’information.
-
-4 L’OFEV octroie des aides financières au cas par cas pour la formation de personnel spécialisé et pour l’information de la population.
-
-Art. 57
-
-Garantie contre les risques
-
-1 Une garantie contre les risques peut être accordée pour les installations et les
-
-équipements remplissant une tâche d’intérêt public et qui recourent à des techniques
-nouvelles propres à donner de bons résultats (art. 64a LEaux), dans la mesure où la
-garantie du fournisseur ne peut être obtenue.
-2 La garantie contre les risques s’applique aux coûts qui doivent être engagés pour
-
-corriger des défauts ou, le cas échéant, pour remplacer des installations et des équipements dans les cinq ans qui suivent leur mise en service, pour autant que ces coûts
-ne soient pas imputables au détenteur lui-même.
-3 La garantie contre les risques se monte à 20 % au moins, mais à 60 % au plus des
-
-coûts mentionnés à l’al. 2.
-4 Les art. 61c et 61d s’appliquent par analogie à la procédure.
-
-Art. 58100
-
-Coûts imputables
-
-1 Ne sont imputables que les coûts effectifs et directement nécessaires à l’accom-
-
-plissement approprié de la tâche subventionnée. Ils comprennent également les coûts
-d’installations pilotes et, dans le cas des revitalisations d’eaux, les coûts engendrés
-par l’achat des terrains nécessaires.
-2 Ne sont en particulier pas imputables les taxes et les impôts.
-
-Section 2101 Procédure pour l’octroi d’indemnités globales
-Art. 59
-
-Demande
-
-1 Le canton présente la demande d’indemnités globales à l’office fédéral compétent
-
-(art. 60, al. 1).
-
-100
-
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-101 Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-
-35
-
-814.201
-
-Protection de l’équilibre écologique
-
-2 La demande contient les indications relatives:
-
-a.
-
-aux objectifs à atteindre ainsi que, dans le cadre d’indemnités en faveur de
-mesures prises par l’agriculture, des indications sur les objectifs à atteindre à
-l’échelle cantonale;
-
-b.
-
-aux mesures probablement nécessaires pour atteindre les objectifs et à leur
-réalisation;
-
-c.
-
-à l’efficacité des mesures.
-
-Art. 60
-
-Convention-programme
-
-1 Est compétent pour conclure la convention-programme:
-
-a.102 l’OFEV pour les indemnités concernant les installations d’évacuation et
-d’épuration des eaux, de même que pour la planification et la réalisation de
-mesures destinées à revitaliser les eaux;
-b.
-
-l’OFAG pour les indemnités concernant les mesures prises par l’agriculture.
-
-2 La convention–programme est conclue par région. Elle a notamment pour objets:
-
-a.
-
-les objectifs stratégiques à atteindre en commun;
-
-b.
-
-la prestation du canton;
-
-c.
-
-la contribution fournie par la Confédération;
-
-d.
-
-le controlling.
-
-3 La durée de la convention-programme portant sur des indemnités est:
-
-a.
-
-de six ans en général pour les mesures prises par l’agriculture;
-
-b.
-
-de quatre ans pour les autres mesures.103
-
-4 L’office fédéral compétent édicte des directives sur la procédure à suivre dans le
-
-cadre des conventions-programmes et sur les informations et documents relatifs aux
-objets de celles-ci.
-Art. 61
-
-Versement
+###### Art. 61 Versement
 
 Les indemnités globales sont versées par paiements échelonnés.
-Art. 61a
 
-Compte rendu et contrôle
+###### Art. 61a Compte rendu et contrôle
 
-1 Le canton rend compte chaque année à l’office fédéral compétent de l’utilisation
+<sup>1</sup> Le canton rend compte chaque année à l’office fédéral compétent de l’utilisation des indemnités globales.
 
-des indemnités globales.
-2 L’office fédéral compétent contrôle par sondages:
+<sup>2</sup>
 
-a.
-102
+L’office fédéral compétent contrôle par sondages:
 
-l’exécution de certaines mesures en fonction des objectifs;
+- a. l’exécution de certaines mesures en fonction des objectifs;
+- b. l’utilisation des subventions versées.
 
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-103 Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
+###### Art. 61b Exécution imparfaite et désaffectation
 
-36
+<sup>1</sup>
 
-Protection des eaux. O
+L’office fédéral compétent retient tout ou partie des paiements échelonnés, pendant la durée du programme, si le canton:
 
-b.
+- a. ne s’acquitte pas de son devoir de compte rendu (art. 61*a*, al. 1);
+- b. entrave considérablement et par sa propre faute l’exécution de sa prestation.
 
-814.201
+<sup>2</sup> Si, après la durée du programme, il s’avère que la prestation a été fournie de manière imparfaite, l’office fédéral compétent en exige l’exécution correcte par le canton; il lui fixe un délai raisonnable à cet effet.
 
-l’utilisation des subventions versées.
+<sup>3</sup> Si des installations ou des constructions qui ont bénéficié d’indemnités sont affectées à un autre but, l’office fédéral compétent peut exiger du canton qu’il renonce à cette désaffectation ou l’annule, dans un délai raisonnable.
 
-Art. 61b
+<sup>4</sup> Si le canton n’exécute pas correctement la prestation malgré l’injonction de l’office fédéral ou s’il ne renonce pas à la désaffectation ou ne l’annule pas, la restitution est régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)[^104].
 
-Exécution imparfaite et désaffectation
+## Section 3[^105] Procédure pour l’octroi d’indemnités ou d’aides financières au cas par cas
 
-1 L’office fédéral compétent retient tout ou partie des paiements échelonnés, pendant
+###### Art. 61c Demande
 
-la durée du programme, si le canton:
-a.
+<sup>1</sup> La demande d’aides financières ou d’indemnités au cas par cas est adressée à l’OFEV.
 
-ne s’acquitte pas de son devoir de compte rendu (art. 61a, al. 1);
+<sup>2</sup> Il édicte des directives sur les informations et les documents relatifs à la demande.
 
-b.
+###### Art. 61d Octroi et versement des subventions
 
-entrave considérablement et par sa propre faute l’exécution de sa prestation.
+<sup>1</sup> L’OFEV fixe le montant des subventions par voie de décision ou conclut à cet effet un contrat avec le bénéficiaire des subventions.
 
-2 Si, après la durée du programme, il s’avère que la prestation a été fournie de ma-
+<sup>2</sup> Il verse les subventions en fonction de l’avancement du projet.
 
-nière imparfaite, l’office fédéral compétent en exige l’exécution correcte par le
-canton; il lui fixe un délai raisonnable à cet effet.
-3 Si des installations ou des constructions qui ont bénéficié d’indemnités sont affec-
+###### Art. 61e Exécutionimparfaite et désaffectation
 
-tées à un autre but, l’office fédéral compétent peut exiger du canton qu’il renonce à
-cette désaffectation ou l’annule, dans un délai raisonnable.
-4 Si le canton n’exécute pas correctement la prestation malgré l’injonction de l’office
+<sup>1</sup> Si en dépit d’une mise en demeure, le bénéficiaire d’une indemnité ou d’une aide financière n’exécute pas la mesure ou l’exécute de manière imparfaite, l’indemnité ou l’aide financière n’est pas versée ou est réduite.
 
-fédéral ou s’il ne renonce pas à la désaffectation ou ne l’annule pas, la restitution est
-régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)104.
+<sup>2</sup> Si les indemnités ou aides financières ont été versées et que le bénéficiaire, en dépit d’une mise en demeure, n’exécute pas la mesure ou l’exécute de manière imparfaite, la restitution est régie par l’art. 28 LSu[^106].
 
-Section 3105
-Procédure pour l’octroi d’indemnités ou d’aides financières
-au cas par cas
-Art. 61c
+<sup>3</sup> Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides financières sont affectées à un autre but, l’OFEV peut exiger du canton qu’il renonce à cette désaffectation ou l’annule, dans un délai raisonnable.
 
-Demande
+<sup>4</sup> Si le canton ne renonce pas à la désaffectation ou ne n’annule pas, la restitution est régie par l’art. 29 LSu.
 
-1 La demande d’aides financières ou d’indemnités au cas par cas est adressée à
+###### Art. 61f Compte rendu et contrôle
 
-l’OFEV.
-2 Il édicte des directives sur les informations et les documents relatifs à la demande.
+En matière de compte rendu et de contrôle, lors d’indemnités et d’aides financières au cas par cas, les dispositions de l’art. 61*a* s’appliquent par analogie.
 
-Art. 61d
+# Chapitre 10 Entrée en vigueur
 
-Octroi et versement des subventions
+###### Art. 62
 
-1 L’OFEV fixe le montant des subventions par voie de décision ou conclut à cet effet
+La présente modification entre en vigueur le 1<sup>er</sup> janvier 1999.
 
-un contrat avec le bénéficiaire des subventions.
-2 Il verse les subventions en fonction de l’avancement du projet.
+# Disposition transitoire de la modification du 18 octobre 2006[^107]
 
-Art. 61e
+Les installations et les éléments d’installation qui ont été construits conformément aux prescriptions avant l’entrée en vigueur de la présente modification peuvent continuer à être exploités s’ils sont en état de fonctionner et s’ils ne présentent pas un danger concret de pollution des eaux; les réservoirs enterrés à simple paroi contenant des liquides de nature à polluer les eaux peuvent être exploités au plus tard jusqu’au 31 décembre 2014.
 
-Exécution imparfaite et désaffectation
+# Dispositions transitoires de la modification du 4 mai 2011[^108]
 
-1 Si en dépit d’une mise en demeure, le bénéficiaire d’une indemnité ou d’une aide
+<sup>1</sup> Les cantons déterminent l’espace réservé aux eaux visé aux art. 41*a* et 41*b* d’ici au 31 décembre 2018.
 
-financière n’exécute pas la mesure ou l’exécute de manière imparfaite, l’indemnité
-ou l’aide financière n’est pas versée ou est réduite.
+<sup>2</sup> Aussi longtemps qu’ils n’ont pas déterminé l’espace réservé aux eaux, les prescriptions régissant les installations visées à l’art. 41*c*, al. 1 et 2, s’appliquent le long des eaux à une bande de chaque côté large de:
 
-104
-105
+- a. 8 m + la largeur du fond du lit existant concernant les cours d’eau dont le fond du lit mesure jusqu’à 12 m de large;
+- b. 20 m concernant les cours d’eau dont le fond du lit existant mesure plus de 12 m de large;
+- c. 20 m concernant les étendues d’eau d’une superficie supérieure à 0,5 ha.
 
-RS 616.1
-Introduite par le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le
-1er janv. 2008 (RO 2007 5823).
+<sup>3</sup> En lieu et place des critères définis à l’art. 54*b*, al. 1, let. a et b, le montant des indemnités pour des revitalisations réalisées avant le 31 décembre 2024 peut être déterminé en fonction de l’ampleur des mesures.[^109]
 
-37
+<sup>4</sup> L’art. 54*b* al. 5 ne s’applique pas aux revitalisations réalisées avant le 31 décembre 2015.
 
-814.201
+# Disposition transitoire de la modification du 25 mai 2011[^110]
 
-Protection de l’équilibre écologique
+L’autorité cantonale peut accorder, jusqu’au 31 décembre 2015, une dérogation au sens de l’art. 25, al. 1, aux exploitations qui, en raison de l’interdiction d’utiliser des sous-produits d’abattage, de boucherie, des déchets de cuisine et restes de repas pour alimenter les animaux, ne satisfont plus aux exigences visées à l’art. 25, al. 3, let. c et d, lorsque ces exploitations peuvent prouver qu’elles avaient jusqu’alors recours à des sous-produits d’abattage et de boucherie ou des déchets de cuisine et restes de repas, et qu’il leur a été impossible de les remplacer par d’autres sous-produits alimentaires.
 
-2 Si les indemnités ou aides financières ont été versées et que le bénéficiaire, en
+# Dispositions transitoires de la modification du 4 novembre 2015[^111]
 
-dépit d’une mise en demeure, n’exécute pas la mesure ou l’exécute de manière
-imparfaite, la restitution est régie par l’art. 28 LSu106.
-3 Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides
+<sup>1</sup> Les cantons veillent à ce que la mise en œuvre de toutes les mesures nécessaires au respect des exigences figurant à l’annexe 3.1, ch. 2, n<sup>o</sup> 8, commence au plus tard le 31 décembre 2035. Ils fixent la date limite pour réaliser les mesures, selon l’urgence de la situation et en tenant compte des aspects suivants:
 
-financières sont affectées à un autre but, l’OFEV peut exiger du canton qu’il renonce
-à cette désaffectation ou l’annule, dans un délai raisonnable.
-4 Si le canton ne renonce pas à la désaffectation ou ne n’annule pas, la restitution est
-régie par l’art. 29 LSu.
+- a. les cycles d’assainissement et de renouvellement des installations d’évacuation et d’épuration des eaux usées;
+- b. la taille des installations d’évacuation et d’épuration des eaux usées;
+- c. la proportion d’eaux usées dans les eaux réceptrices;
+- d. la longueur du tronçon dans le cours d’eau affecté par le déversement des eaux usées.
 
-Art. 61f
-
-Compte rendu et contrôle
-
-En matière de compte rendu et de contrôle, lors d’indemnités et d’aides financières
-au cas par cas, les dispositions de l’art. 61a s’appliquent par analogie.
-
-Chapitre 10 Entrée en vigueur
-Art. 62
-La présente modification entre en vigueur le 1er janvier 1999.
-
-Disposition transitoire de la modification du 18 octobre 2006107
-Les installations et les éléments d’installation qui ont été construits conformément
-aux prescriptions avant l’entrée en vigueur de la présente modification peuvent
-continuer à être exploités s’ils sont en état de fonctionner et s’ils ne présentent pas
-un danger concret de pollution des eaux; les réservoirs enterrés à simple paroi contenant des liquides de nature à polluer les eaux peuvent être exploités au plus tard
-jusqu’au 31 décembre 2014.
-
-Dispositions transitoires de la modification du 4 mai 2011108
-1 Les cantons déterminent l’espace réservé aux eaux visé aux art. 41a et 41b d’ici au
-
-31 décembre 2018.
-2 Aussi longtemps qu’ils n’ont pas déterminé l’espace réservé aux eaux, les prescrip-
-
-tions régissant les installations visées à l’art. 41c, al. 1 et 2, s’appliquent le long des
-eaux à une bande de chaque côté large de:
-
-106
-107
-108
-
-38
-
-a.
-
-8 m + la largeur du fond du lit existant concernant les cours d’eau dont le
-fond du lit mesure jusqu’à 12 m de large;
-
-b.
-
-20 m concernant les cours d’eau dont le fond du lit existant mesure plus de
-12 m de large;
-
-RS 616.1
-RO 2006 4291
-RO 2011 1955
-
-Protection des eaux. O
-
-c.
-
-814.201
-
-20 m concernant les étendues d’eau d’une superficie supérieure à 0,5 ha.
-
-3 En lieu et place des critères définis à l’art. 54b, al. 1, let. a et b, le montant des
-
-indemnités pour des revitalisations réalisées avant le 31 décembre 2024 peut être
-déterminé en fonction de l’ampleur des mesures.109
-4 L’art. 54b al. 5 ne s’applique pas aux revitalisations réalisées avant le 31 décembre
-
-2015.
-
-Disposition transitoire de la modification du 25 mai 2011110
-L’autorité cantonale peut accorder, jusqu’au 31 décembre 2015, une dérogation au
-sens de l’art. 25, al. 1, aux exploitations qui, en raison de l’interdiction d’utiliser des
-sous-produits d’abattage, de boucherie, des déchets de cuisine et restes de repas pour
-alimenter les animaux, ne satisfont plus aux exigences visées à l’art. 25, al. 3, let. c
-et d, lorsque ces exploitations peuvent prouver qu’elles avaient jusqu’alors recours à
-des sous-produits d’abattage et de boucherie ou des déchets de cuisine et restes de
-repas, et qu’il leur a été impossible de les remplacer par d’autres sous-produits
-alimentaires.
-
-Dispositions transitoires de la modification du 4 novembre 2015111
-1 Les cantons veillent à ce que la mise en œuvre de toutes les mesures nécessaires au
-respect des exigences figurant à l’annexe 3.1, ch. 2, no 8, commence au plus tard le
-31 décembre 2035. Ils fixent la date limite pour réaliser les mesures, selon l’urgence
-de la situation et en tenant compte des aspects suivants:
-
-a.
-
-les cycles d’assainissement et de renouvellement des installations d’évacuation et d’épuration des eaux usées;
-
-b.
-
-la taille des installations d’évacuation et d’épuration des eaux usées;
-
-c.
-
-la proportion d’eaux usées dans les eaux réceptrices;
-
-d.
-
-la longueur du tronçon dans le cours d’eau affecté par le déversement des
-eaux usées.
-
-2 Pour
-
-les captages et installations d’alimentation artificielle dans des aquifères
-karstiques ou fissurés fortement hétérogènes, il n’est pas nécessaire de délimiter les
-zones Sh et Sm visées à l’annexe 4, ch. 125, si les zones de protection des eaux
-souterraines et les aires d’alimentation ont été délimitées en vertu du droit en vigueur et si celles-ci ne font pas l’objet d’une révision importante.
-
-109
-
-Nouvelle teneur selon le ch. I 1 de l’O du 17 avr. 2019 sur les adaptations d’ordonnances
-au développement des conventions-programmes dans le domaine de l’environnement pour
-la période 2020-2024, en vigueur depuis le 1er janv. 2020 (RO 2019 1487).
-110 RO 2011 2407
-111 RO 2015 4791
-
-39
-
-814.201
-
-Protection de l’équilibre écologique
+<sup>2</sup> Pour les captages et installations d’alimentation artificielle dans des aquifères karstiques ou fissurés fortement hétérogènes, il n’est pas nécessaire de délimiter les zones S<sub>h</sub> et S<sub>m</sub> visées à l’annexe 4, ch. 125, si les zones de protection des eaux souterraines et les aires d’alimentation ont été délimitées en vertu du droit en vigueur et si celles-ci ne font pas l’objet d’une révision importante.
 
 Annexe 1
+
 (art. 1)
 
-Objectifs écologiques pour les eaux
-1
+# Objectifs écologiques pour les eaux
 
-Eaux superficielles
+## 1 Eaux superficielles
 
-1 Les communautés animales, végétales et de micro-organismes (biocénoses) des
+<sup>1</sup> Les communautés animales, végétales et de micro-organismes (biocénoses) des eaux superficielles et de l’environnement qu’elles influencent doivent:
 
-eaux superficielles et de l’environnement qu’elles influencent doivent:
-a.
+- a. être d’aspect naturel et typiques de la station, et pouvoir se reproduire et se réguler d’elles-mêmes;
+- b. présenter une composition et une diversité d’espèces spécifiques à chaque type d’eau peu ou non polluée.
 
-être d’aspect naturel et typiques de la station, et pouvoir se reproduire et se
-réguler d’elles-mêmes;
+<sup>2</sup> Le régime hydrologique (débits de charriage, régime des niveaux et des débits) et la morphologie doivent présenter des caractéristiques proches de l’état naturel. Ils doivent en particulier garantir sans restriction l’auto-épuration par des processus naturels, les échanges naturels entre l’eau et le lit ainsi que les interactions avec l’environnement.
 
-b.
+<sup>3</sup> La qualité de l’eau doit être telle que:
 
-présenter une composition et une diversité d’espèces spécifiques à chaque
-type d’eau peu ou non polluée.
+- a. le régime de température présente des caractéristiques proches de l’état naturel;
+- b. l’eau, les matières en suspension et les sédiments ne contiennent pas de substances de synthèse persistantes;
+- c.
+  d’autres substances pouvant polluer les eaux et y aboutir par suite de l’activité humaine:
+  - – ne s’accumulent pas dans les végétaux, les animaux, les micro-organismes, les matières en suspension ou les sédiments;
+  - – n’aient pas d’effet néfaste sur les biocénoses ni sur l’utilisation des eaux;
+  - – ne provoquent pas de production de biomasse plus élevée que celle produite naturellement;
+  - – n’entravent pas les processus biologiques qui permettent aux végétaux et aux animaux de couvrir leurs besoins physiologiques fondamentaux, tels que les processus du métabolisme, la reproduction et le sens olfactif de l’orientation;
+  - – aient des concentrations qui se situent dans la fourchette des concentrations naturelles lorsqu’elles sont déjà présentes dans les eaux à l’état naturel;
+  - – n’aient que des concentrations pratiquement nulles lorsqu’elles ne sont pas présentes dans les eaux à l’état naturel.
 
-2 Le régime hydrologique (débits de charriage, régime des niveaux et des débits) et
+## 2 Eaux souterraines
 
-la morphologie doivent présenter des caractéristiques proches de l’état naturel. Ils
-doivent en particulier garantir sans restriction l’auto-épuration par des processus
-naturels, les échanges naturels entre l’eau et le lit ainsi que les interactions avec
-l’environnement.
-3 La qualité de l’eau doit être telle que:
+<sup>1</sup> Les biocénoses des eaux souterraines doivent:
 
-40
+- a. être d’aspect naturel et adaptées au milieu;
+- b. être typiques d’une eau peu ou non polluée.
 
-a.
+<sup>2</sup> L’aquifère (section d’écoulement, perméabilité), le substratum imperméable et les couches de couverture ainsi que le régime des eaux du sous-sol (niveaux, régime hydraulique) doivent présenter des caractéristiques proches de l’état naturel. Ils doivent en particulier garantir sans restriction l’auto-épuration par des processus naturels et les interactions de l’eau et de l’environnement.
 
-le régime de température présente des caractéristiques proches de l’état naturel;
+<sup>3</sup> La qualité des eaux du sous-sol doit être telle que:
 
-b.
+- a. la température présente des caractéristiques proches de l’état naturel;
+- b. l’eau ne contienne pas de substances de synthèse persistantes;
+- c.
+  d’autres substances pouvant polluer les eaux et y aboutir par suite de l’activité humaine:
+  - – ne s’accumulent pas dans la biocénose ni dans la matière inerte de l’aquifère;
+  - – aient des concentrations qui se situent dans la fourchette des concentrations naturelles lorsqu’elles sont déjà présentes dans les eaux du sous-sol à l’état naturel;
+  - – ne se trouvent pas dans les eaux du sous-sol lorsqu’elles n’y sont pas présentes à l’état naturel;
+  - – n’aient pas d’effet néfaste sur l’exploitation des eaux du sous-sol.
 
-l’eau, les matières en suspension et les sédiments ne contiennent pas de
-substances de synthèse persistantes;
+Annexe 2
 
-c.
-
-d’autres substances pouvant polluer les eaux et y aboutir par suite de
-l’activité humaine:
-– ne s’accumulent pas dans les végétaux, les animaux, les micro-organismes, les matières en suspension ou les sédiments;
-– n’aient pas d’effet néfaste sur les biocénoses ni sur l’utilisation des
-eaux;
-– ne provoquent pas de production de biomasse plus élevée que celle produite naturellement;
-– n’entravent pas les processus biologiques qui permettent aux végétaux
-et aux animaux de couvrir leurs besoins physiologiques fondamentaux,
-tels que les processus du métabolisme, la reproduction et le sens olfactif
-de l’orientation;
-– aient des concentrations qui se situent dans la fourchette des concentrations naturelles lorsqu’elles sont déjà présentes dans les eaux à l’état naturel;
-– n’aient que des concentrations pratiquement nulles lorsqu’elles ne sont
-pas présentes dans les eaux à l’état naturel.
-
-Protection des eaux. O
-
-2
-
-814.201
-
-Eaux souterraines
-
-1 Les biocénoses des eaux souterraines doivent:
-
-a.
-
-être d’aspect naturel et adaptées au milieu;
-
-b.
-
-être typiques d’une eau peu ou non polluée.
-
-2 L’aquifère (section d’écoulement, perméabilité), le substratum imperméable et les
-couches de couverture ainsi que le régime des eaux du sous-sol (niveaux, régime
-hydraulique) doivent présenter des caractéristiques proches de l’état naturel. Ils doivent en particulier garantir sans restriction l’auto-épuration par des processus naturels et les interactions de l’eau et de l’environnement.
-3 La qualité des eaux du sous-sol doit être telle que:
-
-a.
-
-la température présente des caractéristiques proches de l’état naturel;
-
-b.
-
-l’eau ne contienne pas de substances de synthèse persistantes;
-
-c.
-
-d’autres substances pouvant polluer les eaux et y aboutir par suite de
-l’activité humaine:
-– ne s’accumulent pas dans la biocénose ni dans la matière inerte de
-l’aquifère;
-– aient des concentrations qui se situent dans la fourchette des concentrations naturelles lorsqu’elles sont déjà présentes dans les eaux du soussol à l’état naturel;
-– ne se trouvent pas dans les eaux du sous-sol lorsqu’elles n’y sont pas
-présentes à l’état naturel;
-– n’aient pas d’effet néfaste sur l’exploitation des eaux du sous-sol.
-
-41
-
-814.201
-
-Protection de l’équilibre écologique
-
-Annexe 2112
 (art. 6, 8, 13 et 47)
 
-Exigences relatives à la qualité des eaux
-1
-11
+# Exigences relatives à la qualité des eaux
+
+## 1 Eaux superficielles
+
+### 11 Exigences générales
+
+<sup>1</sup> La qualité des eaux doit être telle:
 
-Eaux superficielles
-Exigences générales
+- a. qu’il ne doit pas se former de colonies de bactéries, de champignons ou de protozoaires visibles à l’oeil nu, ni se produire de proliférations excessives ou anormales d’algues et de plantes aquatiques supérieures;
+- b. que les eaux propices au frai des poissons soient conservées;
+- c. que l’eau satisfasse, après un traitement adapté, aux exigences fixées dans la législation sur les denrées alimentaires;
+- d. que l’eau ne pollue pas les eaux du sous-sol en cas d’infiltration;
+- e. que les conditions d’hygiène requises pour la baignade soient remplies dans les eaux où l’autorité autorise expressément la baignade ou dans lesquelles un grand nombre de personnes se baignent habituellement sans que l’autorité le déconseille;
+- f. que les substances qui aboutissent dans les eaux par suite de l’activité humaine n’entravent pas la reproduction, le développement ni la santé des plantes, animaux et microorganismes sensibles.
 
-1 La qualité des eaux doit être telle:
+<sup>2</sup> Les déversements d’eaux à évacuer ne doivent entraîner dans les eaux, après un mélange homogène:
 
-a.
+- a. aucune formation de boues;
+- b. aucune turbidité, coloration ni formation de mousse, sauf en cas de fortes pluies;
+- c. aucune altération de l’odeur naturelle de l’eau;
+- d. aucun manque d’oxygène ni altération du pH.
 
-qu’il ne doit pas se former de colonies de bactéries, de champignons ou de
-protozoaires visibles à l’oeil nu, ni se produire de proliférations excessives
-ou anormales d’algues et de plantes aquatiques supérieures;
+<sup>3</sup> Quel que soit le débit du cours d’eau ou le niveau de l’étendue d’eau, les exigences chiffrées suivantes sont applicables lorsque les eaux déversées et les eaux du cours d’eau ou de l’étendue d’eau forment un mélange homogène; sont réservées les conditions naturelles particulières telles que l’apport d’eau en provenance de zones marécageuses, des pointes de crue inhabituelles ou des étiages inhabituels.
 
-b.
+| N<sup>o</sup> | Paramètres | Exigences |  |
+|---|---|---|---|
+| 1 | Composés azotés |  |  |
+|  | Nitrate *(N - NO**<sub>3</sub>**<sup>–</sup>**)* | Pour les eaux qui servent à l’approvisionnement en eau potable: 5,6 mg/l N (correspond à 25 mg/l NO<sub>3</sub><sup>–</sup>) |  |
+| 2 | Métaux lourds |  |  |
+|  | Cadmium *(Cd)* | 0,2 µg/l Cd (total)<sup>1</sup> 0,05 µg/l Cd (dissous) |  |
+|  | Chrome*(Cr)* | 0,005 mg/l Cr (total)<sup>1</sup> 0,002 mg/l Cr (III et VI) |  |
+|  | Cuivre *(Cu)* | 0,005 mg/l Cu (total)<sup>1</sup> 0,002 mg/l Cu (dissous) |  |
+|  | Mercure *(Hg)* | 0,03 µg/l Hg (total)<sup>1</sup> 0,01 µg/l Hg (dissous) |  |
+|  | Nickel *(Ni)* | 0,01 mg/l Ni (total)<sup>1</sup> 0,005 mg/l Ni (dissous) |  |
+|  | Plomb *(Pb)* | 0,01 mg/l Pb (total)<sup>1</sup> 0,001 mg/l Pb (dissous) |  |
+|  | Zinc *(Zn)* | 0,02 mg/l Zn (total)<sup>1</sup> 0,005 mg/l Zn (dissous) |  |
+| 3 | Médicaments |  |  |
+|  | Azithromycine (n<sup>o</sup> CAS 83905-01-5) | 0,18 µg/l 0,019 µg/l (continu)<sup>2</sup> |  |
+|  | Clarithromycine (n<sup>o</sup> CAS 81103-11-9) | 0,19 µg/l 0,12 µg/l (continu)<sup>2</sup> |  |
+|  | Diclofénac (n<sup>o</sup> CAS 15307-86-5) | 0,05 µg/l (continu)<sup>2</sup> |  |
+| 4 | Pesticides organiques (produits biocides et produits phytosanitaires) |  |  |
+|  |  | Pour les eaux qui servent à l’approvisionnement en eau potable: | Pour les eaux qui ne servent pas à l’approvisionnement en eau potable: |
+|  |  | 0,1 µg/l pour chaque substance, sauf disposition contraire ci-après. | 0,1 µg/l pour chaque substance, sauf disposition contraire ci-après. |
+|  | Azoxystrobine (n<sup>o</sup> CAS 131860-33-8) |  | 0,55 µg/l 0,2 µg/l (continu)<sup>2</sup> |
+|  | Chlorpyriphos (n<sup>o</sup> CAS 2921-88-2) | 0,0044 µg/l 0,00046 µg/l (continu)<sup>2</sup> | 0,0044 µg/l 0,00046 µg/l (continu)<sup>2</sup> |
+|  | Cyperméthrine (n<sup>o</sup> CAS 52315-07-8) | 0,00044 µg/l 0,00003 µg/l (continu)<sup>2</sup> | 0,00044 µg/l 0,00003 µg/l (continu<sup>)2</sup> |
+|  | Cyprodinil (n<sup>o</sup> CAS 121552-61-2) |  | 3,3 µg/l 0,33 µg/l (continu)<sup>2</sup> |
+|  | Diazinon (n<sup>o</sup> CAS 333-41-5) | 0,02 µg/l 0,012 µg/l (continu)<sup>2</sup> | 0,02 µg/l 0,012 µg/l (continu)<sup>2</sup> |
+|  | Diuron (n<sup>o</sup> CAS 330-54-1) | 0,07 µg/l (continu)<sup>2</sup> | 0,25 µg/l 0,07 µg/l (continu)<sup>2</sup> |
+|  | Epoxiconazole (n<sup>o</sup> CAS 133855-98-8) |  | 0,24 µg/l 0,2 µg/l (continu)<sup>2</sup> |
+|  | Imidaclopride (n<sup>o</sup> CAS 138261-41-3) | 0,013 µg/l (continu)<sup>2</sup> | 0,1 µg/l 0,013 µg/l (continu)<sup>2</sup> |
+|  | Isoproturon (n<sup>o</sup> CAS 34123-59-6) |  | 1,7 µg/l 0,64 µg/l (continu)<sup>2</sup> |
+|  | MCPA (n<sup>o</sup> CAS 94-74-6) |  | 6,4 µg/l 0,66 µg/l (continu)<sup>2</sup> |
+|  | Métazachlore (n<sup>o</sup> CAS 67129-08-2) | 0,02 µg/l (continu)<sup>2</sup> | 0,28 µg/l 0,02 µg/l (continu)<sup>2</sup> |
+|  | Métribuzine (n<sup>o</sup> CAS 21087-64-9) | 0,058 µg/l (continu)<sup>2</sup> | 0,87 µg/l 0,058 µg/l (continu)<sup>2</sup> |
+|  | Nicosulfuron (n<sup>o</sup> CAS 111991-09-4) | 0,0087 µg/l (continu)<sup>2</sup> | 0,23 µg/l 0,0087 µg/l (continu)<sup>2</sup> |
+|  | Pirimicarbe (n<sup>o</sup> CAS 23103-98-2) | 0,09 µg/l (continu)<sup>2</sup> | 1,8 µg/l 0,09 µg/l (continu)<sup>2</sup> |
+|  | S-métolachlore (n<sup>o</sup> CAS 87392-12-9) |  | 3,3 µg/l 0,69 µg/l (continu)<sup>2</sup> |
+|  | Terbuthylazine (n<sup>o</sup> CAS 5915-41-3) |  | 1,3 µg/l 0,22 µg/l (continu)<sup>2</sup> |
+|  | Terbutryne (n<sup>o</sup> CAS 886-50-0) | 0,065 µg/l (continu)<sup>2</sup> | 0,34 µg/l 0,065 µg/l (continu)<sup>2</sup> |
+|  | Thiaclopride (n<sup>o</sup> CAS 111988-49-9) | 0,08 µg/l 0,01 µg/l (continu)<sup>2</sup> | 0,08 µg/l 0,01 µg/l (continu)<sup>2</sup> |
+|  | Thiaméthoxame (n<sup>o</sup> CAS 153719-23-4) | 0,042 µg/l (continu)<sup>2</sup> | 1,4 µg/l 0,042 µg/l (continu)<sup>2</sup> |
+| <sup>1</sup> La valeur indiquée pour la concentration dissoute est déterminante. Si la valeur indiquée pour la concentration totale est respectée, on partira du principe que celle qui est fixée pour la concentration dissoute l’est également.<sup>2</sup> Concentration moyenne sur une période de deux semaines. |  |  |  |
 
-que les eaux propices au frai des poissons soient conservées;
+### 12 Exigences supplémentaires pour les cours d’eau
 
-c.
+<sup>1</sup> La qualité des eaux doit être telle:
 
-que l’eau satisfasse, après un traitement adapté, aux exigences fixées dans la
-législation sur les denrées alimentaires;
+- a. qu’il ne se forme pas de taches de sulfure de fer visibles à l’œil nu sur le fond du cours d’eau; des conditions naturelles particulières sont réservées;
+- b. que les concentrations de nitrite et d’ammoniac n’entravent pas la reproduction, le développement ni la santé des organismes sensibles tels que les salmonidés.
 
-d.
+<sup>2</sup> La teneur en oxygène dans le lit du cours d’eau ne doit pas être réduite par:
 
-que l’eau ne pollue pas les eaux du sous-sol en cas d’infiltration;
+- a. une forte consommation d’oxygène due à un excès non naturel de composés oxydables;
+- b. une diminution de la perméabilité du fond due à une sédimentation élevée, anormale, de fines particules (colmatage) ou à un compactage artificiel.
 
-e.
+<sup>3</sup> Le prélèvement et le déversement d’eau ainsi que les ouvrages de construction ne doivent pas modifier l’hydrodynamique, la morphologie et la température du cours d’eau dans une mesure telle que sa capacité d’auto-épuration soit réduite ou que la qualité de l’eau soit insuffisante pour permettre le développement de biocénoses spécifiques au cours d’eau.
 
-que les conditions d’hygiène requises pour la baignade soient remplies dans
-les eaux où l’autorité autorise expressément la baignade ou dans lesquelles
-un grand nombre de personnes se baignent habituellement sans que l’autorité
-le déconseille;
+<sup>4</sup> L’apport ou le prélèvement de chaleur ne doit pas modifier la température la plus proche possible de l’état naturel du cours d’eau de plus de 3° C et celle des tronçons appartenant à la zone à truites de plus de 1,5° C; la température de l’eau ne doit en outre pas dépasser 25° C. Ces exigences sont applicables après un mélange homogène.
 
-f.
+<sup>5</sup> Quel que soit le débit du cours d’eau, les exigences chiffrées suivantes sont applicables lorsque les eaux déversées et les eaux du cours d’eau forment un mélange homogène; sont réservées les conditions naturelles particulières telles que l’apport d’eau en provenance de zones marécageuses, des pointes de crue inhabituelles ou des étiages inhabituels.
 
-que les substances qui aboutissent dans les eaux par suite de l’activité humaine n’entravent pas la reproduction, le développement ni la santé des
-plantes, animaux et microorganismes sensibles.
+| N<sup>o</sup> | Paramètres | Exigences |
+|---|---|---|
+| 1 | Demande biochimique en oxygène *(DBO**<sub>5</sub>**)* | 2 à 4 mg/l O<sub>2</sub> La valeur inférieure est valable pour les eaux naturellement peu polluées. |
+| 2 | Carbone organique dissous *(COD)* | 1 à 4 mg/l C La valeur inférieure est valable pour les eaux naturellement peu polluées. |
+| 3 | Ammonium (somme de N-NH<sub>4</sub><sup>+</sup> et N-NH<sub>3</sub>) | Pour une température:– supérieure à 10 °C: 0,2 mg/l N– inférieure à 10 °C: 0,4 mg/l N |
 
-2 Les déversements d’eaux à évacuer ne doivent entraîner dans les eaux, après un
+### 13 Exigences supplémentaires pour les étendues d’eau
 
-mélange homogène:
-a.
+<sup>1</sup> La morphologie et les fonctions des couches supérieures des sédiments qui sont nécessaires au maintien de la qualité des eaux requise pour la conservation des biocénoses, ne doivent pas être durablement altérées par les modifications de terrain (p. ex. dragage, transport de matériaux dragués à l’intérieur de l’étendue d’eau, aplanissement ou remblai des rives ainsi que renforcement et endiguement de ces dernières).
 
-aucune formation de boues;
+<sup>2</sup> La teneur en nutriments doit permettre une production de biomasse qui ne dépasse pas la moyenne; les conditions naturelles particulières sont réservées.
 
-b.
+<sup>3</sup> Pour les lacs, il faut également que:
 
-aucune turbidité, coloration ni formation de mousse, sauf en cas de fortes
-pluies;
+- a. la régulation des eaux du lac, le déversement et le prélèvement d’eau, l’utilisation de l’eau pour le refroidissement et pour le prélèvement de chaleur n’altèrent pas, dans le plan d’eau, le régime naturel des températures, la répartition des nutriments ni les conditions de vie et de reproduction des organismes, en particulier dans la zone littorale;
+- b. la teneur en oxygène de l’eau ne soit, à aucun moment et à aucune profondeur, inférieure à 4 mg/l O<sub>2</sub>; elle doit en outre suffire pour que les animaux moins sensibles, tels que les vers, puissent peupler le fond du lac durant toute l’année et en nombre aussi proche que possible de la densité naturelle. Les conditions naturelles particulières sont réservées.
 
-c.
+## 2 Eaux souterraines
 
-aucune altération de l’odeur naturelle de l’eau;
+### 21 Exigences générales
 
-d.
+<sup>1</sup> La concentration de substances pour lesquelles des exigences chiffrées sont fixées au ch. 22 ne doit pas continuellement augmenter dans les eaux du sous-sol.
 
-aucun manque d’oxygène ni altération du pH.
+<sup>2</sup> La qualité des eaux du sous-sol doit être telle que ces dernières ne polluent pas les eaux de surface lors de l’exfiltration.
 
-3 Quel que soit le débit du cours d’eau ou le niveau de l’étendue d’eau, les exigences
+<sup>3</sup> L’apport ou le prélèvement de chaleur ne doit pas modifier la température naturelle des eaux du sous-sol de plus de 3° C; les fluctuations de température localement très limitées sont réservées.
 
-chiffrées suivantes sont applicables lorsque les eaux déversées et les eaux du cours
-d’eau ou de l’étendue d’eau forment un mélange homogène; sont réservées les
-conditions naturelles particulières telles que l’apport d’eau en provenance de zones
-marécageuses, des pointes de crue inhabituelles ou des étiages inhabituels.
+<sup>4</sup> L’infiltration d’eaux à évacuer ne doit entraîner dans les eaux souterraines:
 
-112
+- a. aucune altération gênante de l’odeur de l’eau par rapport à l’état naturel;
+- b. aucun manque d’oxygène ni altération du pH de l’eau;
+- c. aucune turbidité ni coloration de l’eau, sauf dans le cas des eaux présentes dans les roches compactes.
 
-42
+<sup>5</sup> Les installations d’infiltration, le prélèvement d’eau et les autres interventions liées à la construction doivent autant que possible ne pas endommager les couches de couverture protectrices et ni modifier l’hydrodynamique au point d’entraîner des effets nuisibles sur la qualité de l’eau.
 
-Mise à jour par l’annexe 2 ch. 4 de l’O du 23 juin 1999 sur les produits phytosanitaires, en
-vigueur depuis le 1er août 1999 (RO 1999 2045), le ch. II 9 de l’O du 18 mai 2005 sur
-l’abrogation et la modification du droit en vigueur du fait de la loi sur les produits chimiques (RO 2005 2695), le ch. II de l’O du 18 oct. 2006 (RO 2006 4291), le ch. III de l’O
-du 4 nov. 2015 (RO 2015 4791), l’erratum du 2 fév. 2016 (RO 2016 473) et le ch. I de l’O
-du DETEC du 13 fév. 2020, en vigueur depuis le 1er avril 2020 (RO 2020 515).
+### 22 Exigences supplémentaires pour les eaux du sous-sol utilisées comme eau potable ou destinées à l’être
 
-814.201
+<sup>1</sup> La qualité de l’eau doit être telle qu’après un procédé de traitement simple, l’eau respecte les exigences de la législation sur les denrées alimentaires.
 
-Protection des eaux. O
+<sup>2</sup> Les exigences chiffrées suivantes sont applicables; les conditions naturelles particulières sont réservées. Pour les substances provenant de sites pollués, les présentes exigences ne s’appliquent pas en aval de ces sites dans la zone où la majeure partie de ces substances sont dégradées ou retenues.
 
-No
-
-Paramètres
-
-1
-
-Composés azotés
-Nitrate (N - NO3–)
-
-2
-
-Métaux lourds
-Cadmium (Cd)
-Chrome (Cr)
-Cuivre (Cu)
-Mercure (Hg)
-Nickel (Ni)
-Plomb (Pb)
-Zinc (Zn)
-
-3
-
-4
-
-Médicaments
-Azithromycine
-(no CAS 83905-01-5)
-Clarithromycine
-(no CAS 81103-11-9)
-Diclofénac
-(no CAS 15307-86-5)
-Pesticides organiques (produits biocides et produits
-phytosanitaires)
-
-Azoxystrobine
-(no CAS 131860-33-8)
-Chlorpyriphos
-(no CAS 2921-88-2)
-Cyperméthrine
-(no CAS 52315-07-8)
-Cyprodinil
-(no CAS 121552-61-2)
-Diazinon
-(no CAS 333-41-5)
-Diuron
-(no CAS 330-54-1)
-
-Exigences
-
-Pour les eaux qui servent à l’approvisionnement
-en eau potable:
-5,6 mg/l N (correspond à 25 mg/l NO3–)
-0,2 µg/l Cd (total)1
-0,05 µg/l Cd (dissous)
-0,005 mg/l Cr (total)1
-0,002 mg/l Cr (III et VI)
-0,005 mg/l Cu (total)1
-0,002 mg/l Cu (dissous)
-0,03 µg/l Hg (total)1
-0,01 µg/l Hg (dissous)
-0,01 mg/l Ni (total)1
-0,005 mg/l Ni (dissous)
-0,01 mg/l Pb (total)1
-0,001 mg/l Pb (dissous)
-0,02 mg/l Zn (total)1
-0,005 mg/l Zn (dissous)
-0,18 µg/l
-0,019 µg/l (continu)2
-0,19 µg/l
-0,12 µg/l (continu)2
-0,05 µg/l (continu)2
-
-Pour les eaux qui servent
-à l’approvisionnement
-en eau potable:
-
-Pour les eaux qui ne servent pas
-à l’approvisionnement
-en eau potable:
-
-0,1 µg/l pour chaque substance, sauf disposition
-contraire ci-après.
-
-0,1 µg/l pour chaque substance, sauf disposition
-contraire ci-après.
-
-0,0044 µg/l
-0,00046 µg/l (continu)2
-0,00044 µg/l
-0,00003 µg/l (continu)2
-
-0,02 µg/l
-0,012 µg/l (continu)2
-0,07 µg/l (continu)2
-
-0,55 µg/l
-0,2 µg/l (continu)2
-0,0044 µg/l
-0,00046 µg/l (continu)2
-0,00044 µg/l
-0,00003 µg/l (continu)2
-3,3 µg/l
-0,33 µg/l (continu)2
-0,02 µg/l
-0,012 µg/l (continu)2
-0,25 µg/l
-0,07 µg/l (continu)2
-
-43
-
-814.201
-
-No
-
-Paramètres
-
-Epoxiconazole
-(no CAS 133855-98-8)
-Imidaclopride
-(no CAS 138261-41-3)
-Isoproturon
-(no CAS 34123-59-6)
-MCPA
-(no CAS 94-74-6)
-Métazachlore
-(no CAS 67129-08-2)
-Métribuzine
-(no CAS 21087-64-9)
-Nicosulfuron
-(no CAS 111991-09-4)
-Pirimicarbe
-(no CAS 23103-98-2)
-S-métolachlore
-(no CAS 87392-12-9)
-Terbuthylazine
-(no CAS 5915-41-3)
-Terbutryne
-(no CAS 886-50-0)
-Thiaclopride
-(no CAS 111988-49-9)
-Thiaméthoxame
-(no CAS 153719-23-4)
-1
-
-2
-
-Protection de l’équilibre écologique
-
-Exigences
-
-0,013 µg/l (continu)2
-
-0,02 µg/l (continu)2
-0,058 µg/l (continu)2
-0,0087 µg/l (continu)2
-0,09 µg/l (continu)2
-
-0,065 µg/l (continu)2
-0,08 µg/l
-0,01 µg/l (continu)2
-0,042 µg/l (continu)2
-
-0,24 µg/l
-0,2 µg/l (continu)2
-0,1 µg/l
-0,013 µg/l (continu)2
-1,7 µg/l
-0,64 µg/l (continu)2
-6,4 µg/l
-0,66 µg/l (continu)2
-0,28 µg/l
-0,02 µg/l (continu)2
-0,87 µg/l
-0,058 µg/l (continu)2
-0,23 µg/l
-0,0087 µg/l (continu)2
-1,8 µg/l
-0,09 µg/l (continu)2
-3,3 µg/l
-0,69 µg/l (continu)2
-1,3 µg/l
-0,22 µg/l (continu)2
-0,34 µg/l
-0,065 µg/l (continu)2
-0,08 µg/l
-0,01 µg/l (continu)2
-1,4 µg/l
-0,042 µg/l (continu)2
-
-La valeur indiquée pour la concentration dissoute est déterminante. Si la valeur indiquée
-pour la concentration totale est respectée, on partira du principe que celle qui est fixée pour
-la concentration dissoute l’est également.
-Concentration moyenne sur une période de deux semaines.
-
-12
-
-Exigences supplémentaires pour les cours d’eau
-
-1 La qualité des eaux doit être telle:
-
-a.
-
-qu’il ne se forme pas de taches de sulfure de fer visibles à l’œil nu sur le
-fond du cours d’eau; des conditions naturelles particulières sont réservées;
-
-b.
-
-que les concentrations de nitrite et d’ammoniac n’entravent pas la reproduction, le développement ni la santé des organismes sensibles tels que les salmonidés.
-
-2 La teneur en oxygène dans le lit du cours d’eau ne doit pas être réduite par:
-
-44
-
-a.
-
-une forte consommation d’oxygène due à un excès non naturel de composés
-oxydables;
-
-b.
-
-une diminution de la perméabilité du fond due à une sédimentation élevée,
-anormale, de fines particules (colmatage) ou à un compactage artificiel.
-
-814.201
-
-Protection des eaux. O
-
-3 Le prélèvement et le déversement d’eau ainsi que les ouvrages de construction ne
-
-doivent pas modifier l’hydrodynamique, la morphologie et la température du cours
-d’eau dans une mesure telle que sa capacité d’auto-épuration soit réduite ou que la
-qualité de l’eau soit insuffisante pour permettre le développement de biocénoses
-spécifiques au cours d’eau.
-4 L’apport ou le prélèvement de chaleur ne doit pas modifier la température la plus
-
-proche possible de l’état naturel du cours d’eau de plus de 3 °C et celle des tronçons
-appartenant à la zone à truites de plus de 1,5 °C; la température de l’eau ne doit en
-outre pas dépasser 25 °C. Ces exigences sont applicables après un mélange homogène.
-5 Quel que soit le débit du cours d’eau, les exigences chiffrées suivantes sont appli-
-
-cables lorsque les eaux déversées et les eaux du cours d’eau forment un mélange
-homogène; sont réservées les conditions naturelles particulières telles que l’apport
-d’eau en provenance de zones marécageuses, des pointes de crue inhabituelles ou
-des étiages inhabituels.
-No
-
-Paramètres
-
-Exigences
-
-1
-
-Demande biochimique en oxygène
-(DBO5)
-
-2
-
-Carbone organique dissous (COD)
-
-3
-
-Ammonium
-(somme de N-NH4+ et N-NH3)
-
-2 à 4 mg/l O2
-La valeur inférieure est valable pour les eaux
-naturellement peu polluées.
-1 à 4 mg/l C
-La valeur inférieure est valable pour les eaux
-naturellement peu polluées.
-Pour une température:
-– supérieure à 10 °C: 0,2 mg/l N
-– inférieure à 10 °C: 0,4 mg/l N
-
-13
-
-Exigences supplémentaires pour les étendues d’eau
-
-1 La morphologie et les fonctions des couches supérieures des sédiments qui sont
-
-nécessaires au maintien de la qualité des eaux requise pour la conservation des biocénoses, ne doivent pas être durablement altérées par les modifications de terrain
-(p. ex. dragage, transport de matériaux dragués à l’intérieur de l’étendue d’eau, aplanissement ou remblai des rives ainsi que renforcement et endiguement de ces dernières).
-2 La teneur en nutriments doit permettre une production de biomasse qui ne dépasse
-pas la moyenne; les conditions naturelles particulières sont réservées.
-3 Pour les lacs, il faut également que:
-
-a.
-
-la régulation des eaux du lac, le déversement et le prélèvement d’eau,
-l’utilisation de l’eau pour le refroidissement et pour le prélèvement de chaleur n’altèrent pas, dans le plan d’eau, le régime naturel des températures, la
-répartition des nutriments ni les conditions de vie et de reproduction des organismes, en particulier dans la zone littorale;
-
-45
-
-814.201
-b.
-
-2
-21
-
-Protection de l’équilibre écologique
-
-la teneur en oxygène de l’eau ne soit, à aucun moment et à aucune profondeur, inférieure à 4 mg/l O2; elle doit en outre suffire pour que les animaux
-moins sensibles, tels que les vers, puissent peupler le fond du lac durant
-toute l’année et en nombre aussi proche que possible de la densité naturelle.
-Les conditions naturelles particulières sont réservées.
-
-Eaux souterraines
-Exigences générales
-
-1 La concentration de substances pour lesquelles des exigences chiffrées sont fixées
-
-au ch. 22 ne doit pas continuellement augmenter dans les eaux du sous-sol.
-2 La qualité des eaux du sous-sol doit être telle que ces dernières ne polluent pas les
-
-eaux de surface lors de l’exfiltration.
-3 L’apport ou le prélèvement de chaleur ne doit pas modifier la température naturelle
-
-des eaux du sous-sol de plus de 3 °C; les fluctuations de température localement très
-limitées sont réservées.
-4 L’infiltration d’eaux à évacuer ne doit entraîner dans les eaux souterraines:
-
-a.
-
-aucune altération gênante de l’odeur de l’eau par rapport à l’état naturel;
-
-b.
-
-aucun manque d’oxygène ni altération du pH de l’eau;
-
-c.
-
-aucune turbidité ni coloration de l’eau, sauf dans le cas des eaux présentes
-dans les roches compactes.
-
-5 Les installations d’infiltration, le prélèvement d’eau et les autres interventions liées
-
-à la construction doivent autant que possible ne pas endommager les couches de
-couverture protectrices et ni modifier l’hydrodynamique au point d’entraîner des
-effets nuisibles sur la qualité de l’eau.
-
-22
-
-Exigences supplémentaires pour les eaux du sous-sol utilisées
-comme eau potable ou destinées à l’être
-
-1 La qualité de l’eau doit être telle qu’après un procédé de traitement simple, l’eau
-respecte les exigences de la législation sur les denrées alimentaires.
-2 Les exigences chiffrées suivantes sont applicables; les conditions naturelles parti-
-
-culières sont réservées. Pour les substances provenant de sites pollués, les présentes
-exigences ne s’appliquent pas en aval de ces sites dans la zone où la majeure partie
-de ces substances sont dégradées ou retenues.
-N°
-
-Paramètres
-
-Exigences
-
-1
-2
-
-Carbone organique dissous (COD)
-Ammonium
-(somme de N-NH4+ et N-NH3)
-
-2 mg/l C
-Dans des conditions oxydantes: 0,08 mg/l N
-(correspond à 0,1 mg/l ammonium)
-Dans des conditions anoxiques: 0,4 mg/l N
-(correspond à 0,5 mg/l ammonium)
-
-46
-
-814.201
-
-Protection des eaux. O
-
-N°
-
-Paramètres
-
-3
-4
-5
-6
-7
-
-Nitrate (N-NO3-)
-
-8
-9
-10
-11
-
-Exigences
-
-5,6 mg/l N (correspond à 25 mg/l nitrate)
-Sulfate (SO42-)
-40 mg/l SO4240 mg/l ClChlorure (Cl-)
-Hydrocarbures aliphatiques
-0,001 mg/l pour chaque substance
-Hydrocarbures aromatiques monocy- 0,001 mg/l pour chaque substance
-cliques
-Hydrocarbures aromatiques polycy0,1 µg/l pour chaque substance
-cliques (HAP)
-0,001 mg/l pour chaque substance
-Hydrocarbures halogénés volatils
-(HHV)
-Composés organiques halogénés adsor- 0,01 mg/l X
-bables (AOX)
-Pesticides organiques (pro0,1 µg/l pour chaque substance
-duits biocides et produits phytosanitaires)
-
-47
-
-814.201
-
-Protection de l’équilibre écologique
+| N° | Paramètres | Exigences |
+|---|---|---|
+| 1 | Carbone organique dissous *(COD)* | 2 mg/l C |
+| 2 | Ammonium<br>*(somme de N-NH**<sub>4</sub>**<sup>+</sup>**et N-NH**<sub>3</sub>**)* | Dans des conditions oxydantes: 0,08 mg/l N (correspond à 0,1 mg/l ammonium) Dans des conditions anoxiques: 0,4 mg/l N (correspond à 0,5 mg/l ammonium) |
+| 3 | Nitrate *(N-NO**<sub>3</sub>**<sup>-</sup>**)* | 5,6 mg/l N (correspond à 25 mg/l nitrate) |
+| 4 | Sulfate *(SO**<sub>4</sub>**<sup>2-</sup>**)* | 40 mg/l SO<sub>4</sub><sup>2-</sup> |
+| 5 | Chlorure *(Cl**<sup>-</sup>**)* | 40 mg/l Cl<sup>-</sup> |
+| 6 | Hydrocarbures aliphatiques | 0,001 mg/l pour chaque substance |
+| 7 | Hydrocarbures aromatiques monocycliques | 0,001 mg/l pour chaque substance |
+| 8 | Hydrocarbures aromatiques polycycliques *(HAP)* | 0,1 µg/l pour chaque substance |
+| 9 | Hydrocarbures halogénés volatils*(HHV)* | 0,001 mg/l pour chaque substance |
+| 10 | Composés organiques halogénés adsorbables *(AOX)* | 0,01 mg/l X |
+| 11 | Pesticides organiques (produits biocides et produits phytosanitaires) | 0,1 µg/l pour chaque substance |
 
 Annexe 3
 
-Exigences relatives au déversement d’eaux polluées
-Annexe 3.1113
+# Exigences relatives au déversement d’eaux polluées
+
+Annexe 3.1
+
 (art. 6, al. 1)
 
-Déversement d’eaux polluées communales dans les eaux
-1
+# Déversement d’eaux polluées communales dans les eaux
 
-Définition et principes
+## 1 Définition et principes
 
-1 Les eaux polluées communales comprennent:
+<sup>1</sup> Leseaux polluées communales comprennent:
 
-a.
+- a. les eaux des ménages (eaux provenant effectivement des ménages et eaux de qualité comparable);
+- b. les eaux de ruissellement s’écoulant des surfaces bâties ou imperméabilisées et évacuées avec les eaux des ménages.
 
-les eaux des ménages (eaux provenant effectivement des ménages et eaux de
-qualité comparable);
+<sup>2</sup> Les exigences qui suivent sont applicables aux eaux polluées communales provenant des stations d’épuration de plus de 200 équivalent-habitants (EH[^112]). Elles sont applicables au point de déversement pour l’exploitation normale; les situations exceptionnelles, telles que de très fortes précipitations, sont réservées.
 
-b.
+<sup>3</sup> L’autorité fixe cas par cas, en fonction des conditions locales, les exigences auxquelles doivent satisfaire les eaux polluées communales provenant de stations d’épuration de 200 EH ou moins et les eaux de déversoirs d’orage dans les réseaux d’égouts en système unitaire.
 
-les eaux de ruissellement s’écoulant des surfaces bâties ou imperméabilisées
-et évacuées avec les eaux des ménages.
+<sup>4</sup> Si les eaux d’une station centrale d’épuration contiennent aussi des eaux industrielles (annexe 3.2) ou d’autres eaux polluées (annexe 3.3), l’autorité définit dans l’autorisation de déversement dans les eaux les exigences à respecter, au besoin en dérogeant aux exigences fixées aux ch. 2 et 3, pour qu’avec les eaux à évacuer, il ne soit pas déversé plus de substances pouvant polluer les eaux que cela ne serait le cas si les différentes eaux étaient traitées séparément et dans le respect des exigences formulées aux annexes correspondantes.
 
-2 Les exigences qui suivent sont applicables aux eaux polluées communales provenant des stations d’épuration de plus de 200 équivalent-habitants (EH114). Elles sont
-applicables au point de déversement pour l’exploitation normale; les situations
-exceptionnelles, telles que de très fortes précipitations, sont réservées.
-3 L’autorité fixe cas par cas, en fonction des conditions locales, les exigences aux-
+## 2 Exigences générales
 
-quelles doivent satisfaire les eaux polluées communales provenant de stations
-d’épuration de 200 EH ou moins et les eaux de déversoirs d’orage dans les réseaux
-d’égouts en système unitaire.
-4 Si les eaux d’une station centrale d’épuration contiennent aussi des eaux indus-
+| N<sup>o</sup> | Paramètres | Exigences |
+|---|---|---|
+| 1 | Substances non dissoutes totales | Pour les installations de moins de 10 000 EH:– concentration dans les eaux déversées: 20 mg/l Pour les installations de 10 000 EH et plus:– concentration dans les eaux déversées: 15 mg/l |
+| 2 | Demande chimique en oxygène *(DCO)* | Pour les installations de moins de 10 000 EH:– concentration dans les eaux déversées: 60 mg/l O<sub>2</sub> et – taux d’épuration par rapport aux eaux polluées brutes: 80 % Pour les installations de 10 000 EH et plus:– concentration dans les eaux déversées: 45 mg/l O<sub>2</sub> et – taux d’épuration par rapport aux eaux polluées brutes: 85 % |
+| 3 | Carbone organique dissous *(COD*) | Pour les installations de 2000 EH et plus:– concentration dans les eaux déversées: 10 mg/l et – taux d’épuration: 85 %, exprimé comme il suit: |
+|  |  | [Bild] |
+|  |  | Si les valeurs ne sont pas respectées, l’autorité identifiera les substances impliquées, évaluera leur provenance et fixera le cas échéant les exigences à poser conformément aux annexes 3.2 et 3.3. |
+| 4 | Transparence *(d’après la mé**thode de Snellen)* | 30 cm |
+| 5 | Ammonium <br>*(somme de N-NH**<sub>4</sub>**<sup>+</sup>**et N-NH**<sub>3</sub>**)* | Si les concentrations d’ammonium dans les eaux polluées peuvent avoir des effets néfastes sur la qualité d’un cours d’eau, les valeurs suivantes sont applicables si la température des eaux polluées est supérieure à 10° C:– concentration dans les eaux déversées: 2 mg/l N et – taux d’efficacité du traitement: 90 %, exprimé comme il suit: |
+|  |  | [Bild] |
+|  |  | Dans ces cas, on procédera à une nitrification durant toute l’année. *Remarque: l’azote obtenu par la méthode de Kjeldahl est la somme de l’azote contenu dans l’ammonium, l’ammoniac et les substances azotées organiques.* |
+| 6 | Nitrite *(N-NO**<sub>2</sub>**<sup>-</sup>**)* | 0,3 mg/l N (valeur indicative) |
+| 7 | Composés organiques halogénés adsorbables *(AOX)* | 0,08 mg/l X Si la valeur n’est pas respectée, l’autorité identifiera les substances impliquées, évaluera leur provenance et fixera le cas échéant les exigences à poser conformément aux annexes 3.2 et 3.3. |
+| 8 | Substances organiques qui peuvent polluer les eaux même en faible concentration *(comp**o**sés traces organiques)* | Le taux d’épuration par rapport aux eaux polluées brutes, mesuré à partir d’une sélection de substances doit atteindre 80 % pour les eaux usées provenant des installations suivantes:– installations auxquelles sont raccordés 80 000 habitants ou plus;– installations auxquelles sont raccordés 24 000 habitants ou plus dans le bassin versant de lacs; le canton peut accorder des dérogations si le bénéfice d’une épuration est faible pour l’environnement et pour l’approvisionnement en eau potable;– installations auxquelles sont raccordés 8000 habitants ou plus, qui déversent leur effluent dans un cours d’eau contenant plus de 10 % d’eaux usées non épurées des composés traces organiques; le canton désigne, dans le cadre d’une planification dans le bassin versant, les installations qui doivent prendre des mesures;– autres installations auxquelles sont raccordés 8000 habitants ou plus si une épuration est indispensable en raison de conditions hydrogéologiques spéciales;–[^113] ... Le Département précise dans une ordonnance les substances avec lesquelles le taux d’épuration sera mesuré et le mode de calcul qui sera appliqué. |
+| 9 | Demande biochimique en oxygène *(DBO**<sub>5</sub>**, avec blocage de la nitrific**a**tion)* | Pour les installations de moins de 10 000 EH, où les concentrations de DBO<sub>5</sub> dans les eaux polluées peuvent avoir des effets néfastes sur la qualité de l’eau d’un cours d’eau, les valeurs fixées sont les suivantes:– concentration dans les eaux déversées: 20 mg/l O<sub>2</sub> et – taux d’épuration par rapport aux eaux polluées brutes: 90 % Pour les installations de 10 000 EH et plus, où les concentrations de DBO<sub>5</sub> dans les eaux polluées peuvent avoir des effets néfastes sur la qualité de l’eau d’un cours d’eau, les valeurs fixées sont les suivantes:– concentration dans les eaux déversées: 15 mg/l O<sub>2</sub> et – taux d’épuration par rapport aux eaux polluées brutes: 90 % |
 
-trielles (annexe 3.2) ou d’autres eaux polluées (annexe 3.3), l’autorité définit dans
-l’autorisation de déversement dans les eaux les exigences à respecter, au besoin en
-dérogeant aux exigences fixées aux ch. 2 et 3, pour qu’avec les eaux à évacuer, il ne
-soit pas déversé plus de substances pouvant polluer les eaux que cela ne serait le cas
-si les différentes eaux étaient traitées séparément et dans le respect des exigences
-formulées aux annexes correspondantes.
+## 3 Exigences supplémentaires pour les eaux polluées qui sont déversées dans des eaux sensibles
 
-2
+| N<sup>o</sup> | Paramètres | Exigences |
+|---|---|---|
+| 1 | Phosphore total *(après minéralisa**tion)* | Pour les eaux polluées provenant des installations – situées dans le bassin versant des lacs,– déversant leurs eaux dans des cours d’eau en aval des lacs, lorsque ces mesures sont nécessaires pour assurer la protection du cours d’eau concerné et– de 10 000 EH et plus, déversant leurs eaux dans des cours d’eau qui appartiennent au bassin versant du Rhin en aval des lacs, les valeurs suivantes sont applicables:– concentration dans les eaux déversées: 0,8 mg/l P et– taux d’épuration par rapport aux eaux polluées brutes:80 % |
+| 2 | Azote total | Les installations pour lesquelles aucune valeur n’est fixée pour la concentration dans les eaux déversées ni pour le taux d’épuration doivent être exploitées de façon à éliminer la plus grande quantité d’azote possible lors de l’épuration des eaux et du traitement des boues. On procédera à toutes les adaptations de construction possibles à peu de frais; ce principe est valable en particulier pour les installations qui effectuent déjà une nitrification. Les cantons situés dans le bassin versant du Rhin établissent d’ici au 28 février 2002 une planification fixant comment, à partir de 2005, les stations d’épuration déverseront chaque année 2600 t d’azote de moins qu’en 1995. Les installations destinées à l’élimination de l’azote et qui sont prévues dans cette planification devront procéder à l’élimination à partir de 2005 au plus tard. |
 
-Exigences générales
+## 4 Fréquence des prélèvements et dépassements admissibles
 
-No
+### 41 Fréquence des prélèvements
 
-Paramètres
+<sup>1</sup> Les exigences fixées aux ch. 2 et 3 sont valables pour une période d’analyse d’une année et sont applicables à des échantillons prélevés à intervalles réguliers mais sur différents jours de la semaine. Pour ce qui est des composés traces organiques, les échantillons doivent être prélevés durant 48 heures, et pour ce qui est des autres paramètres, durant 24 heures.
 
-Exigences
+<sup>2</sup> Le nombre de prélèvements annuels est fixé en fonction de la taille de l’installation:
 
-1
+| a. installations de moins de 2000 EH | L’autorité cantonale fixe au cas par cas le nombre minimal d’échantillons à analyser. |
+|---|---|
+| b. installations de 2000 EH et plus | Au moins douze échantillons durant l’année suivant la mise en service ou l’agrandissement de l’installation. Au moins quatre échantillons les années suivantes si les eaux polluées respectent les exigences durant la première année; si les eaux polluées ne respectent pas les exigences une année, il convient d’analyser à nouveau au moins douze échantillons l’année suivante. Pour ce qui est des composés traces organiques, il convient d’analyser au moins huit échantillons et non douze. |
+| c. installations de 10 000 EH et plus | Au moins douze échantillons par an. Pour ce qui est des composés traces organiques, il convient d’analyser au moins six échantillons dès la deuxième année suivant la mise en service ou l’agrandissement de l’installation, si les eaux polluées respectent les exigences durant la première année; si les eaux polluées ne respectent pas les exigences une année, il convient d’analyser à nouveau au moins douze échantillons l’année suivante. |
+| d. installations de 50 000 EH et plus | Au moins 24 échantillons par an. Pour ce qui est des composés traces organiques, il convient d’analyser au moins douze échantillons dès la deuxième année suivant la mise en service ou l’agrandissement de l’installation, si les eaux polluées respectent les exigences durant la première année; si les eaux polluées ne respectent pas les exigences une année, il convient d’analyser à nouveau 24 échantillons au moins l’année suivante. |
 
-Substances non dissoutes totales
+### 42 Dépassements admissibles
 
-Pour les installations de moins de 10 000 EH:
-– concentration dans les eaux déversées: 20 mg/l
-Pour les installations de 10 000 EH et plus:
-– concentration dans les eaux déversées: 15 mg/l
+<sup>1</sup> Le nombre maximal d’échantillons pour lesquels des dépassements de la valeur limite sont autorisés est fixé en fonction du nombre de prélèvements selon le tableau suivant.
 
-113
+<sup>2</sup> Aucun échantillon ne doit dépasser les valeurs suivantes:
 
-Mise à jour par le ch. I de l’O du 31 oct. 2001 (RO 2001 3168) et le ch. III de l’O du
-4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791). Voir aussi les
-disp. trans. ci-devant.
-114 Un EH correspond à une charge polluante organique biologiquement dégradable déterminée par une demande biochimique en oxygène de 60 g O2/jour pendant 5 jours.
+- – substances non dissoutes totales 50 mg/l
+- – demande chimique en oxygène (DCO) 120 mg/l
+- – carbone organique dissous (COD) 20 mg/l
+- – demande biochimique en oxygène (DBO<sub>5</sub>) 40 mg/l
 
-48
+<sup>3</sup> La valeur annuelle moyenne suivante ne doit pas être dépassée:
 
-814.201
-
-Protection des eaux. O
-
-No
-
-Paramètres
-
-Exigences
-
-2
-
-Demande chimique
-en oxygène (DCO)
-
-3
-
-Carbone organique
-dissous (COD)
-
-Pour les installations de moins de 10 000 EH:
-– concentration dans les eaux déversées: 60 mg/l O2
-et
-– taux d’épuration par rapport aux eaux polluées brutes: 80 %
-Pour les installations de 10 000 EH et plus:
-– concentration dans les eaux déversées: 45 mg/l O2
-et
-– taux d’épuration par rapport aux eaux polluées brutes: 85 %
-Pour les installations de 2000 EH et plus:
-– concentration dans les eaux déversées: 10 mg/l
-et
-– taux d’épuration: 85 %, exprimé comme il suit:
-
-4
-5
-
-6
-7
-
-Si les valeurs ne sont pas respectées, l’autorité identifiera
-les substances impliquées, évaluera leur provenance et fixera le
-cas échéant les exigences à poser conformément aux annexes
-3.2 et 3.3.
-30 cm
-
-Transparence
-(d’après la méthode de
-Snellen)
-Si les concentrations d’ammonium dans les eaux polluées
-Ammonium
-(somme de N-NH4+ et peuvent avoir des effets néfastes sur la qualité d’un cours d’eau,
-N-NH3)
-les valeurs suivantes sont applicables si la température des eaux
-polluées est supérieure à 10 °C:
-– concentration dans les eaux déversées: 2 mg/l N
-et
-– taux d’efficacité du traitement: 90 %, exprimé comme il
-suit:
-
-Nitrite (N-NO2-)
-Composés organiques
-halogénés adsorbables
-(AOX)
-
-Dans ces cas, on procédera à une nitrification durant toute
-l’année.
-Remarque: l’azote obtenu par la méthode de Kjeldahl est la
-somme de l’azote contenu dans l’ammonium, l’ammoniac et les
-substances azotées organiques.
-0,3 mg/l N (valeur indicative)
-0,08 mg/l X
-Si la valeur n’est pas respectée, l’autorité identifiera les substances impliquées, évaluera leur provenance et fixera le cas
-échéant les exigences à poser conformément aux annexes 3.2 et
-3.3.
-
-49
-
-814.201
-
-Protection de l’équilibre écologique
-
-No
-
-Paramètres
-
-Exigences
-
-8
-
-Substances organiques qui peuvent
-polluer les eaux même
-en faible concentration
-(composés traces
-organiques)
-
-9
-
-Demande biochimique en oxygène
-(DBO5, avec blocage
-de la nitrification)
-
-Le taux d’épuration par rapport aux eaux polluées brutes,
-mesuré à partir d’une sélection de substances doit atteindre
-80 % pour les eaux usées provenant des installations suivantes:
-– installations auxquelles sont raccordés 80 000 habitants ou
-plus;
-– installations auxquelles sont raccordés 24 000 habitants ou
-plus dans le bassin versant de lacs; le canton peut accorder
-des dérogations si le bénéfice d’une épuration est faible pour
-l’environnement et pour l’approvisionnement en eau potable;
-– installations auxquelles sont raccordés 8000 habitants ou
-plus, qui déversent leur effluent dans un cours d’eau contenant plus de 10 % d’eaux usées non épurées des composés
-traces organiques; le canton désigne, dans le cadre d’une
-planification dans le bassin versant, les installations qui doivent prendre des mesures;
-– autres installations auxquelles sont raccordés 8000 habitants
-ou plus si une épuration est indispensable en raison de conditions hydrogéologiques spéciales;
-115
-– …
-Le Département précise dans une ordonnance les substances
-avec lesquelles le taux d’épuration sera mesuré et le mode de
-calcul qui sera appliqué.
-Pour les installations de moins de 10 000 EH, où les concentrations de DBO5 dans les eaux polluées peuvent avoir des effets
-néfastes sur la qualité de l’eau d’un cours d’eau, les valeurs
-fixées sont les suivantes:
-– concentration dans les eaux déversées: 20 mg/l O2
-et
-– taux d’épuration par rapport aux eaux polluées brutes: 90 %
-Pour les installations de 10 000 EH et plus, où les concentrations de DBO5 dans les eaux polluées peuvent avoir des effets
-néfastes sur la qualité de l’eau d’un cours d’eau, les valeurs
-fixées sont les suivantes:
-– concentration dans les eaux déversées: 15 mg/l O2
-et
-– taux d’épuration par rapport aux eaux polluées brutes: 90 %
-
-3
-
-Exigences supplémentaires pour les eaux polluées qui sont
-déversées dans des eaux sensibles
-
-No
-
-Paramètres
-
-Exigences
-
-1
-
-Phosphore total
-(après minéralisation)
-
-Pour les eaux polluées provenant des installations
-– situées dans le bassin versant des lacs,
-– déversant leurs eaux dans des cours d’eau en aval des lacs,
-lorsque ces mesures sont nécessaires pour assurer la protection du cours d’eau concerné et
-– de 10 000 EH et plus, déversant leurs eaux dans des cours
-d’eau qui appartiennent au bassin versant du Rhin en aval
-des lacs, les valeurs suivantes sont applicables:
-– concentration dans les eaux déversées: 0,8 mg/l P et
-
-115
-
-En vigueur depuis le 1er janv. 2021 (RO 2015 4791).
-
-50
-
-814.201
-
-Protection des eaux. O
-
-No
-
-2
-
-4
-41
-
-Paramètres
-
-Azote total
-
-Exigences
-
-– taux d’épuration par rapport aux eaux polluées brutes:80 %
-Les installations pour lesquelles aucune valeur n’est fixée pour
-la concentration dans les eaux déversées ni pour le taux
-d’épuration doivent être exploitées de façon à éliminer la plus
-grande quantité d’azote possible lors de l’épuration des eaux
-et du traitement des boues. On procédera à toutes les adaptations de construction possibles à peu de frais; ce principe est
-valable en particulier pour les installations qui effectuent déjà
-une nitrification.
-Les cantons situés dans le bassin versant du Rhin établissent
-d’ici au 28 février 2002 une planification fixant comment, à
-partir de 2005, les stations d’épuration déverseront chaque
-année 2600 t d’azote de moins qu’en 1995. Les installations
-destinées à l’élimination de l’azote et qui sont prévues dans
-cette planification devront procéder à l’élimination à partir de
-2005 au plus tard.
-
-Fréquence des prélèvements et dépassements admissibles
-Fréquence des prélèvements
-
-1 Les exigences fixées aux ch. 2 et 3 sont valables pour une période d’analyse d’une
-année et sont applicables à des échantillons prélevés à intervalles réguliers mais sur
-différents jours de la semaine. Pour ce qui est des composés traces organiques, les
-échantillons doivent être prélevés durant 48 heures, et pour ce qui est des autres
-paramètres, durant 24 heures.
-2 Le
-
-nombre de prélèvements annuels est fixé en fonction de la taille de
-l’installation:
-a. installations de moins
-de 2000 EH
-
-L’autorité cantonale fixe au cas par cas le nombre
-minimal d’échantillons à analyser.
-
-b. installations de 2000 EH
-et plus
-
-Au moins douze échantillons durant l’année suivant
-la mise en service ou l’agrandissement de
-l’installation. Au moins quatre échantillons les
-années suivantes si les eaux polluées respectent les
-exigences durant la première année; si les eaux
-polluées ne respectent pas les exigences une année,
-il convient d’analyser à nouveau au moins douze
-échantillons l’année suivante.
-Pour ce qui est des composés traces organiques,
-il convient d’analyser au moins huit échantillons et
-non douze.
-
-51
-
-814.201
-
-Protection de l’équilibre écologique
-
-c. installations de 10 000 EH Au moins douze échantillons par an.
-et plus
-Pour ce qui est des composés traces organiques,
-il convient d’analyser au moins six échantillons dès
-la deuxième année suivant la mise en service ou
-l’agrandissement de l’installation, si les eaux polluées respectent les exigences durant la première
-année; si les eaux polluées ne respectent pas les
-exigences une année, il convient d’analyser à nouveau au moins douze échantillons l’année suivante.
-d. installations de 50 000 EH Au moins 24 échantillons par an.
-et plus
-Pour ce qui est des composés traces organiques,
-il convient d’analyser au moins douze échantillons
-dès la deuxième année suivant la mise en service ou
-l’agrandissement de l’installation, si les eaux polluées respectent les exigences durant la première
-année; si les eaux polluées ne respectent pas les
-exigences une année, il convient d’analyser à nouveau 24 échantillons au moins l’année suivante.
-
-42
-
-Dépassements admissibles
-
-1 Le nombre maximal d’échantillons pour lesquels des dépassements de la valeur
-
-limite sont autorisés est fixé en fonction du nombre de prélèvements selon le tableau
-suivant.
-2 Aucun échantillon ne doit dépasser les valeurs suivantes:
-
-–
-
-substances non dissoutes totales
-
-50 mg/l
-
-–
-
-demande chimique en oxygène (DCO)
-
-120 mg/l
-
-–
-
-carbone organique dissous (COD)
-
-20 mg/l
-
-–
-
-demande biochimique en oxygène (DBO5)
-
-40 mg/l
-
-3 La valeur annuelle moyenne suivante ne doit pas être dépassée:
-
-–
-
-52
-
-phosphore pour les installations de 10 000 EH et plus
-
-0,8 mg/l P
-
-814.201
-
-Protection des eaux. O
+- – phosphore pour les installations de 10 000 EH et plus 0,8 mg/l P
 
 Tableau des dépassements admissibles
-Nombre de prélèvements
-annuels
 
-Nombre de dépassements
-admissibles
+| Nombre de prélèvements annuels | Nombre de dépassements admissibles |
+|---|---|
+| 4– 7 | 1 |
+| 8– 16 | 2 |
+| 17– 28 | 3 |
+| 29– 40 | 4 |
+| 41– 53 | 5 |
+| 54– 67 | 6 |
+| 68– 81 | 7 |
+| 82– 95 | 8 |
+| 96–110 | 9 |
+| 111–125 | 10 |
+| 126–140 | 11 |
+| 141–155 | 12 |
+| 156–171 | 13 |
+| 172–187 | 14 |
+| 188–203 | 15 |
+| 204–219 | 16 |
+| 220–235 | 17 |
+| 236–251 | 18 |
+| 252–268 | 19 |
+| 269–284 | 20 |
+| 285–300 | 21 |
+| 301–317 | 22 |
+| 318–334 | 23 |
+| 335–350 | 24 |
+| 351–365 | 25 |
 
-4– 7
-8– 16
-17– 28
-29– 40
-41– 53
-54– 67
-68– 81
-82– 95
-96–110
-111–125
-126–140
-141–155
-156–171
-172–187
-188–203
-204–219
-220–235
-236–251
-252–268
-269–284
-285–300
-301–317
-318–334
-335–350
-351–365
+Annexe 3.2
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-
-53
-
-814.201
-
-Protection de l’équilibre écologique
-
-Annexe 3.2116
 (art. 6, al. 1, et 7, al. 1)
 
-Déversement des eaux industrielles dans les eaux ou dans les
-égouts publics
-1
+# Déversement des eaux industrielles dans les eaux ou dans les égouts publics
 
-Définition et principes
+## 1 Définition et principes
 
-1 Les eaux industrielles comprennent:
+<sup>1</sup> Les eaux industrielles comprennent:
 
-a.
+- a. les eaux à évacuer provenant des exploitations artisanales et industrielles;
+- b. les eaux à évacuer de qualité comparable, telles que celles provenant des laboratoires et des hôpitaux.
 
-les eaux à évacuer provenant des exploitations artisanales et industrielles;
+<sup>2</sup> Quiconque évacue des eaux industrielles doit, au cours des processus de production et du traitement des eaux, prendre les mesures qui s’imposent selon l’état de la technique pour éviter de polluer les eaux. Il doit en particulier veiller:
 
-b.
+- a. à générer aussi peu d’eaux polluées et à évacuer aussi peu de substances pouvant polluer les eaux que cela est possible sur le plan de la technique et de l’exploitation tout en restant économiquement supportable;
+- b. à ce que les eaux non polluées et les eaux de refroidissement soient séparées des eaux polluées;
+- c. à ne pas diluer les eaux polluées ni les mélanger à d’autres eaux à évacuer en vue de satisfaire aux exigences; il peut les diluer ou les mélanger si cela est opportun pour le traitement des eaux polluées et si, ce faisant, il n’évacue pas plus de substances pouvant polluer les eaux que cela ne serait le cas si les différentes eaux étaient traitées séparément.
 
-les eaux à évacuer de qualité comparable, telles que celles provenant des laboratoires et des hôpitaux.
+<sup>3</sup> Lorsqu’il déverse des eaux à évacuer dans les eaux ou dans les égouts publics, il doit respecter, au point de déversement:
 
-2 Quiconque évacue des eaux industrielles doit, au cours des processus de production
+- a. les exigences générales fixées au ch. 2, et
+- b. pour les eaux à évacuer provenant de branches industrielles données, les exigences particulières du ch. 3, applicables à des substances déterminées.
 
-et du traitement des eaux, prendre les mesures qui s’imposent selon l’état de la technique pour éviter de polluer les eaux. Il doit en particulier veiller:
-a.
+<sup>4</sup> Lorsque le détenteur de l’exploitation apporte la preuve qu’il a pris les mesures requises selon l’état de la technique telles qu’elles sont mentionnées à l’al. 2, et que le respect des exigences générales fixées au ch. 2 serait disproportionné, l’autorité fixe des valeurs moins sévères.
 
-à générer aussi peu d’eaux polluées et à évacuer aussi peu de substances
-pouvant polluer les eaux que cela est possible sur le plan de la technique et
-de l’exploitation tout en restant économiquement supportable;
+<sup>5</sup> Lorsque les mesures requises selon l’état de la technique telles qu’elles sont mentionnées à l’al. 2 permettent de respecter des exigences plus sévères que celles qui sont définies aux ch. 2 et 3, l’autorité peut, sur la base des indications du détenteur et après l’avoir consulté, fixer des valeurs plus sévères.
 
-b.
+<sup>6</sup> Lorsque les ch. 2 et 3 ne fixent pas d’exigences pour certaines substances pouvant polluer les eaux, l’autorité définit dans l’autorisation les exigences requises en se fondant sur l’état de la technique. Ce faisant, elle tient compte des normes internationales ou nationales, des directives publiées par l’office ou des normes élaborées par la branche industrielle concernée en collaboration avec l’office.
 
-à ce que les eaux non polluées et les eaux de refroidissement soient séparées
-des eaux polluées;
+<sup>7</sup> Si des eaux industrielles qui contiennent des eaux communales (annexe 3.1) ou d’autres eaux polluées (annexe 3.3) sont déversées dans les eaux, l’autorité définit dans l’autorisation les exigences à respecter pour qu’avec les eaux à évacuer, il ne soit pas déversé plus de substances pouvant polluer les eaux que cela ne serait le cas si les différentes eaux étaient traitées séparément dans le respect des exigences formulées aux annexes correspondantes.
 
-c.
+## 2 Exigences générales
 
-à ne pas diluer les eaux polluées ni les mélanger à d’autres eaux à évacuer en
-vue de satisfaire aux exigences; il peut les diluer ou les mélanger si cela est
-opportun pour le traitement des eaux polluées et si, ce faisant, il n’évacue
-pas plus de substances pouvant polluer les eaux que cela ne serait le cas si
-les différentes eaux étaient traitées séparément.
+| N<sup>o</sup> | Paramètres | Colonne 1: exigences applicables au déversement dans les eaux | Colonne 2: exigences applicables au déversement dans les égouts publics |
+|---|---|---|---|
+| 1 | Valeur pH | 6,5 à 9,0 | 6,5 à 9,0; des écarts sont autorisés si le mélange avec les autres eaux dans les égouts est suffisant. |
+| 2 | Température | maximum 30° C. L’autorité peut autoriser des dépassements minimes, de courte durée, en été. | maximum 60° C. La température de l’eau dans les égouts ne dépassera pas 40° C après mélange. |
+| 3 | Transparence *(d’après la méthode de Snellen)* | 30 cm | –– |
+| 4 | Substances non dissoutes totales | 20 mg/l | –– |
+| 5 | Arsenic *(As*) | 0,1 mg/l As (total) | 0,1 mg/l As (total) |
+| 6 | Plomb *(Pb)* | 0,5 mg/l Pb (total) | 0,5 mg/l Pb (total) |
+| 7 | Cadmium *(Cd)* | 0,1 mg/l Cd (total) | 0,1 mg/l Cd (total) |
+| 8 | Chrome *(Cr)* | 2 mg/l Cr (total); 0,1 mg/l Cr-VI | 2 mg/l Cr (total) |
+| 9 | Cobalt *(Co)* | 0,5 mg/l Co (total) | 0,5 mg/l Co (total) |
+| 10 | Cuivre *(Cu)* | 0,5 mg/l Cu (total) | 1 mg/l Cu (total) |
+| 11 | Molybdène *(Mo)* | –– | 1 mg/l Mo (total) |
+| 12 | Nickel *(Ni)* | 2 mg/l Ni (total) | 2 mg/l Ni (total) |
+| 13 | Zinc *(Zn)* | 2 mg/l Zn (total) | 2 mg/l Zn (total) |
+| 14 | Cyanures *(CN*<sup>-</sup>*)* | 0,1 mg/l CN<sup>-</sup> (cyanure libre et facilement libérable) | 0,5 mg/l CN<sup>-</sup> (cyanure libre et facilement libérable) |
+| 15 | Hydrocarbures totaux | 10 mg/l | 20 mg/l |
+| 16 | Hydrocarbures chlorés volatils ou hydrocarbures halogénés volatils | 0,1 mg/l Cl ou 0,1 mg/l X | 0,1 mg/l Cl ou 0,1 mg/l X |
 
-3 Lorsqu’il déverse des eaux à évacuer dans les eaux ou dans les égouts publics, il
-doit respecter, au point de déversement:
+## 3 Exigences particulières pour des substances déterminées provenant de branches industrielles données
 
-a.
+En plus des exigences suivantes, les décisions et les recommandations internationales qui ont été approuvées par le Conseil fédéral ou le département en vertu de l’art. 51 sont applicables sur l’ensemble du territoire suisse.[^114]
 
-les exigences générales fixées au ch. 2, et
+### 31 Préparation des denrées alimentaires
 
-b.
+| N<sup>o</sup> | Branches industrielles/Procédés | Colonne 1: exigences applicables au déversement dans les eaux | Colonne 2: exigences applicables au déversement dans les égouts publics |
+|---|---|---|---|
+|  | – Transformation du lait – Fabrication de produits à base de fruits et de légumes – Fabrication et mise en bouteille de boissons rafraîchissantes – Transformation des pommes de terre– Industrie de la viande – Brasseries– Fabrication d’alcool et de boissons alcoolisées – Fabrication d’aliments pour animaux à partir de produits végétaux – Fabrication de gélatine et de colle à partir de peaux et d’os – Malteries– Transformation du poisson | Les exigences fixées à l’annexe 3.1 pour les eaux polluées communales sont applicables. Sont exceptées les exigences relatives au phosphore total dans les cas où l’adjonction de phosphore dans la station d’épuration est nécessaire pour le traitement biologique des eaux polluées. | Les établissements de conditionnement des graisses et des huiles doivent s’équiper au besoin de séparateurs. |
 
-pour les eaux à évacuer provenant de branches industrielles données, les exigences particulières du ch. 3, applicables à des substances déterminées.
+### 32 Industrie secondaire du fer et de l’acier
 
-4 Lorsque le détenteur de l’exploitation apporte la preuve qu’il a pris les mesures
+| N<sup>o</sup> | Branches industrielles/<br>Procédés | Paramètres/Exigences applicables au déversement dans les eaux et dans les égouts publics |
+|---|---|---|
+| 1 | Coulage en continu | Eaux résiduaires du procédé:– recirculation des eaux d’au moins 95 % Substances non dissoutes totales:– 10 g/t d’acier coulé (moyenne journalière) Hydrocarbures:– 5 g/t d’acier coulé (moyenne journalière) |
+| 2 | Laminage à froid | Substances non dissoutes totales:– 10 g/t d’acier laminé (moyenne journalière) Hydrocarbures:– 5 g/t d’acier laminé (moyenne journalière) |
+| 3 | Laminage à chaud | Eaux résiduaires du procédé:– recirculation des eaux d’au moins 95 % Substances non dissoutes totales:– 50 g/t d’acier laminé (moyenne journalière) Hydrocarbures:– 10 g/t d’acier laminé (moyenne journalière) |
+| 4 | Décapage | Cadmium (Cd):– 0,2 mg/l Cd (moyenne journalière) Chrome (Cr):– 0,1 mg/l Cr-VI (moyenne journalière)– 1 mg/l Cr (total) (moyenne journalière) Nickel (Ni):– 1 mg/l Ni (moyenne journalière) Zinc (Zn):– 2 mg/l Zn (moyenne journalière) Régénération de l’acide:– Régénération de l’acide pour réduire l’évacuation de nitrates à partir d’une consommation annuelle de plus de 20 t d’acide nitrique par an et par exploitation ou autres mesures équivalentes |
 
-requises selon l’état de la technique telles qu’elles sont mentionnées à l’al. 2, et que
-le respect des exigences générales fixées au ch. 2 serait disproportionné, l’autorité
-fixe des valeurs moins sévères.
-5 Lorsque les mesures requises selon l’état de la technique telles qu’elles sont mentionnées à l’al. 2 permettent de respecter des exigences plus sévères que celles qui
-sont définies aux ch. 2 et 3, l’autorité peut, sur la base des indications du détenteur et
-après l’avoir consulté, fixer des valeurs plus sévères.
-6 Lorsque les ch. 2 et 3 ne fixent pas d’exigences pour certaines substances pouvant
+Pour les usines mises en service avant le 1.1.1993, l’autorité fixe les exigences cas par cas.
 
-polluer les eaux, l’autorité définit dans l’autorisation les exigences requises en se
-116
+### 33 Traitement de surface/Galvanisation
 
-54
+| N<sup>o</sup> | Branches industrielles/<br>Procédés | Paramètres/Exigences applicables au déversement dans les eaux et dans les égouts publics |
+|---|---|---|
+| 1 | Utilisation de 1,2-dichloroéthane pour le dégraissage des métaux | 1,2-dichloroéthane:– 0,1 mg/l (moyenne mensuelle)– 0,2 mg/l (moyenne journalière) |
+| 2 | Utilisation de trichloroéthylène pour le dégraissage des métaux | Trichloroéthylène:– 0,1 mg/l (moyenne mensuelle)– 0,2 mg/l (moyenne journalière) |
+| 3 | Utilisation de tétrachloroéthylène pour le dégraissage des métaux | Tétrachloroéthylène:– 0,1 mg/l (moyenne mensuelle)– 0,2 mg/l (moyenne journalière) |
+| 4 | Traitement de surface | Hydrocarbures halogénés volatils:– 0,1 mg/l (moyenne journalière) Cyanure (CN<sup>-</sup>):– 0,2 mg/l CN (légèrement libérable) (moyenne journalière) Mercure (Hg):– 0,05 mg/l Hg (moyenne journalière) ou– 0,03 kg/t de mercure utilisé (moyenne journalière) Cadmium (Cd):– 0,2 mg/l Cd (moyenne journalière) ou– 0,3 kg/t de cadmium utilisé (moyenne journalière) Chrome (Cr):– 0,1 mg/l Cr-VI (moyenne journalière)– 0,5 mg/l Cr (total) (moyenne journalière)<sup>a</sup> Plomb (Pb):– 0,5 mg/l Pb (moyenne journalière)<sup>a</sup> Cuivre (Cu):– 0,5 mg/l Cu (moyenne journalière)<sup>a</sup> Nickel (Ni):– 0,5 mg/l Ni (moyenne journalière)<sup>a</sup> Zinc (Zn):– 0,5 mg/l Zn (moyenne journalière); dans des cas justifiés, l’autorité peut autoriser jusqu’à 2 mg/l Zn (moyenne journalière) Argent (Ag):– 0,1 mg/l Ag (moyenne journalière) Etain (Sn):– 2 mg/l Sn (moyenne journalière) |
+| <sup>a</sup>Pour les entreprises de traitement de surface qui évacuent de petites quantités de fractions métalliques (moins de 200 g de la somme du chrome total, du plomb, du cuivre, du nickel et du zinc par jour), l’autorité peut autoriser au plus 2 mg/l (moyenne mensuelle). |  |  |
 
-Mise à jour par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4043).
+### 34 Industrie chimique
 
-814.201
+| N<sup>o</sup> | Branches industrielles/<br>Procédés | Paramètres/Exigences applicables au déversement dans les eaux et dans les égouts publics |
+|---|---|---|
+| 1 | Production de chlore par électrolyse des chlorures alcalins | Mercure (Hg): Application de procédés n’utilisant pas de mercure Pour les installations existantes:– 0,5 g Hg/t de capacité de production de chlore (moyenne mensuelle)– 2,0 g Hg/t de capacité de production de chlore (moyenne journalière) |
+| 2 | Fabrication de pigments de cadmium | Cadmium (Cd):– 0,2 mg/l Cd (moyenne mensuelle)– 0,4 mg/l Cd (moyenne journalière) |
 
-Protection des eaux. O
+### 35 Fabrication de papier, de carton et de cellulose
 
-fondant sur l’état de la technique. Ce faisant, elle tient compte des normes internationales ou nationales, des directives publiées par l’office ou des normes élaborées
-par la branche industrielle concernée en collaboration avec l’office.
-7 Si des eaux industrielles qui contiennent des eaux communales (annexe 3.1) ou
-d’autres eaux polluées (annexe 3.3) sont déversées dans les eaux, l’autorité définit
-dans l’autorisation les exigences à respecter pour qu’avec les eaux à évacuer, il ne
-soit pas déversé plus de substances pouvant polluer les eaux que cela ne serait le cas
-si les différentes eaux étaient traitées séparément dans le respect des exigences formulées aux annexes correspondantes.
+| N<sup>o</sup> | Branches industrielles/<br>Procédés | Paramètres/Exigences applicables au déversement dans les eaux | Paramètres/Exigences applicables au déversement dans les égouts publics |
+|---|---|---|---|
+| 1 | Fabrication de papier ou de carton | Substances non dissoutes totales:– 1 kg/t de production de papier ou de carton (moyenne journalière) ou 50 mg/l (moyenne journalière) Demande chimique en oxygène (DCO)/ carbone organique dissous (COD):– selon le type de papier:– 2,5–5 kg DCO/t de production de papier ou de carton (moyenne journalière) ou 1,5–2,5 kg COD/t de production de papier ou de carton (moyenne journalière) Demande biochimique en oxygène (DBO<sub>5</sub>):– selon le type de papier:– 0,5–1 kg DBO<sub>5</sub>/t de production de papier ou de carton (moyenne journalière) dans des cas justifiés, l’autorité peut autoriser une valeur de 25 mg/l DBO<sub>5</sub>(moyenne journalière) au lieu de l’exigence indiquée. | L’autorité fixe les exigences cas par cas. |
 
-2
+| N<sup>o</sup> | Branches industrielles/<br>Procédés | Paramètres/Exigences applicables au déversement dans les eaux |
+|---|---|---|
+| 2 | Production de cellulose aux sulfites | Demande biochimique en oxygène (DBO5):– 5 kg DBO5/t de production de cellulose séchée à l’air (moyenne mensuelle) Demande chimique en oxygène (DCO):– 35 kg DCO/t de production de cellulose séchée à l’air (moyenne mensuelle)– Pour les installations mises en service avant le 1.1.1997: 70 kg DCO/t de production de cellulose séchée à l’air (moyenne mensuelle)Si la corrélation entre la DCO et le carbone organique total (COT) est donnée et prouvée, la surveillance peut s’effectuer sur la base de la valeur du COT et non sur celle de la DCO. Substances non dissoutes totales:– 4,5 kg/t de production de cellulose séchée à l’air (moyenne mensuelle) Pour les installations mises en service avant le 1.1.1997 et dont la capacité de production n’augmente pas de plus de 50 % après cette date:8 kg/t de production de cellulose séchée à l’air (moyenne mensuelle) (valable dès le 1.1.2000).Composés organiques halogénés adsorbables pour les entreprises ne fabriquant pas exclusivement de la cellulose blanchie sans chlore:– 0,5 kg/t de production de cellulose blanchie séchée à l’air (moyenne mensuelle) Rapport moléculaire de chlore:– moins de 0,05 à 0,1 selon le type de cellulose |
 
-Exigences générales
+### 36 Entreprises d’approvisionnement et d’élimination
 
-No
+| N<sup>o</sup> | Branches industrielles/<br>Procédés | Colonne 1: exigences applicables au déversement dans les eaux | Colonne 2: exigences applicables au déversement dans les égouts publics |
+|---|---|---|---|
+| 1 | Eaux de lavage des filtres servant au traitement de l’eau destinée à la consommation | Substances non dissoutes totales:– 30 mg/l<sup>a</sup> (moyenne journalière) | Pas d’exigence particulière |
+| 2 | Usines d’incinération des ordures ménagères | Plomb (Pb):– 0,1 mg/l Pb<sup>a</sup> Cadmium (Cd):– 0,05 mg/l Cd<sup>a</sup> Chrome (chrome total):– 0,1 mg/l Cr<sup>a</sup> Cuivre (Cu):– 0,1 mg/l Cu<sup>a</sup> Nickel (Ni):– 0,1 mg/l Ni<sup>a</sup> Zinc (Zn):– 0,1 mg/l Zn<sup>a</sup> Mercure (Hg):– 0,001 mg/l Hg<sup>a</sup> Carbone organique dissous (COD):– 10 mg/l DOC<sup>a</sup> | Plomb (Pb):– 0,1 mg/l Pb<sup>a</sup> Cadmium (Cd):– 0,05 mg/l Cd<sup>a</sup> Chrome (chrome total):– 0,1 mg/l Cr<sup>a</sup> Cuivre (Cu):– 0,1 mg/l Cu<sup>a</sup> Nickel (Ni):– 0,1 mg/l Ni<sup>a</sup> Zinc (Zn):– 0,1 mg/l Zn<sup>a</sup> Mercure (Hg):– 0,001 mg/l Hg<sup>a</sup> Sulfate: S’il y a risque de corrosion dans les égouts publics, l’autorité fixe cas par cas une valeur pour la concentration de sulfate autorisée. |
+| 3 | Traitement des déchets contenant du mercure | Mercure (Hg):– 0,05 mg/l Hg (moyenne mensuelle)– 0,1 mg/l Hg (moyenne journalière) | Mercure (Hg):– 0,05 mg/l Hg (moyenne mensuelle)– 0,1 mg/l Hg (moyenne journalière) |
+| 4 | Désargentage des bains de fixage | Argent (Ag): L’autorité fixe les exigences cas par cas. | Argent (Ag):– 5 mg/l Ag |
+| 5 | Désargentage des bains de fixage avec blanchiment | Argent (Ag) et composants d’agent de blanchiment: L’autorité fixe les exigences cas par cas. | Argent (Ag) et composants d’agent de blanchiment:– 5 mg/l Ag Composants d’agent de blanchiment difficilement biodégradables (en particulier complexe Fe-EDTA et excès d’EDTA): L’autorité fixe les exigences cas par cas. |
+| <sup>a</sup>Valeurs indicatives, utilisées par l’autorité pour fixer les exigences applicables au déversement en fonction des conditions régnant dans chaque cas. |  |  |  |
+
+### 37 Autres branches
+
+| N<sup>o</sup>. | Branches industrielles/<br>Procédés | Colonne 1: exigences applicables au déversement dans les eaux | Colonne 2: exigences applicables au déversement dans les égouts publics |
+|---|---|---|---|
+| 1 | Procédés photographiques | Argent (Ag): L’autorité fixe les exigences cas par cas. | Argent (Ag): 50 mg/l Ag pour les entreprises dont la consommation de bains de fixage ne dépasse pas 1000 l/a 5 mg/l Ag pour les entreprises dont la consommation de bains de fixage dépasse 1000 l/a |
+| 2 | Fabrication de piles primaires contenant du mercure | Mercure (Hg):– 0,05 mg/l Hg (moyenne mensuelle)– 0,1 mg/l Hg (moyenne journalière)– 0,03 g Hg/kg de mercure utilisé (moyenne mensuelle)– 0,06 g Hg/kg de mercure utilisé (moyenne journalière) |  |
+| 3 | Fabrication d’autres piles primaires et de piles secondaires | Cadmium (Cd): 0,2 mg/l Cd (moyenne mensuelle) 0,4 mg/l Cd (moyenne journalière) |  |
+| 4 | Procédés exigeant l’utilisation de micro-organismes pathogènes | – | Micro-organismes pathogènes: Inactivation |
+| 5 | Cabinets et cliniques dentaires | Amalgames: L’autorité fixe les exigences cas par cas. | Amalgames: Les unités de soins qui utilisent des amalgames doivent être équipées d’un séparateur d’amalgame présentant un degré d’efficacité de 95 % au moins. |
+
+Annexe 3.3
 
-Paramètres
-
-Colonne 1: exigences applicables au
-déversement dans les eaux
-
-1
-
-Valeur pH
-
-6,5 à 9,0
-
-2
-
-Température
-
-3
-
-5
-6
-7
-8
-
-Transparence
-(d’après la méthode de Snellen)
-Substances non
-dissoutes totales
-Arsenic (As)
-Plomb (Pb)
-Cadmium (Cd)
-Chrome (Cr)
-
-9
-10
-11
-12
-13
-14
-
-Cobalt (Co)
-Cuivre (Cu)
-Molybdène (Mo)
-Nickel (Ni)
-Zinc (Zn)
-Cyanures (CN-)
-
-15
-
-Hydrocarbures
-totaux
-Hydrocarbures
-chlorés volatils
-ou
-hydrocarbures
-halogénés volatils
-
-4
-
-16
-
-Colonne 2: exigences applicables au
-déversement dans les égouts publics
-
-6,5 à 9,0; des écarts sont autorisés si le mélange avec les autres
-eaux dans les égouts est suffisant.
-maximum 30 °C. L’autorité peut maximum 60 °C.
-autoriser des dépassements mini- La température de l’eau dans les
-mes, de courte durée, en été.
-égouts ne dépassera pas 40 °C
-après mélange.
-30 cm
-––
-20 mg/l
-
-––
-
-0,1 mg/l As (total)
-0,5 mg/l Pb (total)
-0,1 mg/l Cd (total)
-2 mg/l Cr (total);
-0,1 mg/l Cr-VI
-0,5 mg/l Co (total)
-0,5 mg/l Cu (total)
-––
-2 mg/l Ni (total)
-2 mg/l Zn (total)
-0,1 mg/l CN- (cyanure libre et
-facilement libérable)
-10 mg/l
-
-0,1 mg/l As (total)
-0,5 mg/l Pb (total)
-0,1 mg/l Cd (total)
-2 mg/l Cr (total)
-0,5 mg/l Co (total)
-1 mg/l Cu (total)
-1 mg/l Mo (total)
-2 mg/l Ni (total)
-2 mg/l Zn (total)
-0,5 mg/l CN- (cyanure libre et
-facilement libérable)
-20 mg/l
-
-0,1 mg/l Cl
-
-0,1 mg/l Cl
-
-ou
-0,1 mg/l X
-
-ou
-0,1 mg/l X
-
-55
-
-814.201
-
-3
-
-Protection de l’équilibre écologique
-
-Exigences particulières pour des substances déterminées
-provenant de branches industrielles données
-
-En plus des exigences suivantes, les décisions et les recommandations internationales qui ont été approuvées par le Conseil fédéral ou le département en vertu de
-l’art. 51 sont applicables sur l’ensemble du territoire suisse.117
-
-31
-No
-
-Préparation des denrées alimentaires
-Branches industrielles/Procédés
-
-Colonne 1: exiColonne 2: exigences applicables au déverse- gences applicables au déverment dans les eaux
-sement dans les égouts publics
-
-Les établissements de
-– Transformation du lait
-Les exigences fixées
-conditionnement des
-– Fabrication de produits à
-à l’annexe 3.1 pour les
-graisses et des huiles
-base de fruits et de légumes
-eaux polluées commu– Fabrication et mise en boudoivent s’équiper au benales sont applicables.
-teille de boissons rafraîchisSont exceptées les exi- soin de séparateurs.
-santes
-gences relatives au
-– Transformation des
-phosphore total dans les
-pommes de terre
-cas où l’adjonction de
-– Industrie de la viande
-phosphore dans la station
-– Brasseries
-d’épuration est nécessaire
-– Fabrication d’alcool et de
-pour le traitement bioloboissons alcoolisées
-gique des eaux polluées.
-– Fabrication d’aliments pour
-animaux à partir de produits végétaux
-– Fabrication de gélatine et de
-colle à partir de peaux et d’os
-– Malteries
-– Transformation du poisson
-
-32
-
-Industrie secondaire du fer et de l’acier
-
-No
-
-Branches industrielles/
-Procédés
-
-Paramètres/Exigences applicables au déversement dans les eaux et dans les
-égouts publics
-
-1
-
-Coulage en continu
-
-Eaux résiduaires du procédé:
-– recirculation des eaux d’au moins 95 %
-Substances non dissoutes totales:
-– 10 g/t d’acier coulé (moyenne journalière)
-Hydrocarbures:
-– 5 g/t d’acier coulé (moyenne journalière)
-
-2
-
-Laminage à froid
-
-Substances non dissoutes totales:
-– 10 g/t d’acier laminé (moyenne journalière)
-Hydrocarbures:
-– 5 g/t d’acier laminé (moyenne journalière)
-
-117
-
-Commande: Office fédéral de l’environnement, 3003 Berne
-
-56
-
-814.201
-
-Protection des eaux. O
-
-No
-
-Branches industrielles/
-Procédés
-
-Paramètres/Exigences applicables au déversement dans les eaux et dans les
-égouts publics
-
-3
-
-Laminage à chaud
-
-Eaux résiduaires du procédé:
-– recirculation des eaux d’au moins 95 %
-Substances non dissoutes totales:
-– 50 g/t d’acier laminé (moyenne journalière)
-Hydrocarbures:
-– 10 g/t d’acier laminé (moyenne journalière)
-
-4
-
-Décapage
-
-Cadmium (Cd):
-– 0,2 mg/l Cd (moyenne journalière)
-Chrome (Cr):
-– 0,1 mg/l Cr-VI (moyenne journalière)
-– 1 mg/l Cr (total) (moyenne journalière)
-Nickel (Ni):
-– 1 mg/l Ni (moyenne journalière)
-Zinc (Zn):
-– 2 mg/l Zn (moyenne journalière)
-Régénération de l’acide:
-– Régénération de l’acide pour réduire l’évacuation de
-nitrates à partir d’une consommation annuelle de plus de
-20 t d’acide nitrique par an et par exploitation ou autres
-mesures équivalentes
-
-Pour les usines mises en service avant le 1.1.1993, l’autorité fixe les exigences cas
-par cas.
-
-33
-
-Traitement de surface/Galvanisation
-
-No
-
-Branches industrielles/
-Procédés
-
-Paramètres/Exigences applicables au déversement dans les eaux et dans les
-égouts publics
-
-1
-
-Utilisation de 1,2-dichloroéthane pour le
-dégraissage des métaux
-
-1,2-dichloroéthane:
-– 0,1 mg/l (moyenne mensuelle)
-– 0,2 mg/l (moyenne journalière)
-
-2
-
-Utilisation de trichloTrichloroéthylène:
-roéthylène pour le dégrais- – 0,1 mg/l (moyenne mensuelle)
-sage des métaux
-– 0,2 mg/l (moyenne journalière)
-
-3
-
-Utilisation de tétrachloTétrachloroéthylène:
-roéthylène pour le dégrais- – 0,1 mg/l (moyenne mensuelle)
-sage des métaux
-– 0,2 mg/l (moyenne journalière)
-
-57
-
-814.201
-
-Protection de l’équilibre écologique
-
-No
-
-Branches industrielles/
-Procédés
-
-Paramètres/Exigences applicables au déversement dans les eaux et dans les
-égouts publics
-
-4
-
-Traitement de surface
-
-Hydrocarbures halogénés volatils:
-– 0,1 mg/l (moyenne journalière)
-Cyanure (CN-):
-– 0,2 mg/l CN (légèrement libérable) (moyenne journalière)
-Mercure (Hg):
-– 0,05 mg/l Hg (moyenne journalière) ou
-– 0,03 kg/t de mercure utilisé (moyenne journalière)
-Cadmium (Cd):
-– 0,2 mg/l Cd (moyenne journalière) ou
-– 0,3 kg/t de cadmium utilisé (moyenne journalière)
-Chrome (Cr):
-– 0,1 mg/l Cr-VI (moyenne journalière)
-– 0,5 mg/l Cr (total) (moyenne journalière)a
-Plomb (Pb):
-– 0,5 mg/l Pb (moyenne journalière)a
-Cuivre (Cu):
-– 0,5 mg/l Cu (moyenne journalière)a
-Nickel (Ni):
-– 0,5 mg/l Ni (moyenne journalière)a
-Zinc (Zn):
-– 0,5 mg/l Zn (moyenne journalière);
-dans des cas justifiés, l’autorité peut autoriser jusqu’à
-2 mg/l Zn (moyenne journalière)
-Argent (Ag):
-– 0,1 mg/l Ag (moyenne journalière)
-Étain (Sn):
-– 2 mg/l Sn (moyenne journalière)
-
-a
-
-34
-
-Pour les entreprises de traitement de surface qui évacuent de petites quantités de fractions
-métalliques (moins de 200 g de la somme du chrome total, du plomb, du cuivre, du nickel
-et du zinc par jour), l’autorité peut autoriser au plus 2 mg/l (moyenne mensuelle).
-
-Industrie chimique
-
-No
-
-Branches industrielles/
-Procédés
-
-Paramètres/Exigences applicables au déversement dans les eaux et dans
-les égouts publics
-
-1
-
-Production de chlore par
-électrolyse des chlorures
-alcalins
-
-Mercure (Hg):
-Application de procédés n’utilisant pas de mercure
-Pour les installations existantes:
-– 0,5 g Hg/t de capacité de production de chlore
-(moyenne mensuelle)
-– 2,0 g Hg/t de capacité de production de chlore
-(moyenne journalière)
-
-2
-
-Fabrication de pigments
-de cadmium
-
-Cadmium (Cd):
-– 0,2 mg/l Cd (moyenne mensuelle)
-– 0,4 mg/l Cd (moyenne journalière)
-
-58
-
-814.201
-
-Protection des eaux. O
-
-35
-
-Fabrication de papier, de carton et de cellulose
-
-No
-
-Branches industrielles/
-Procédés
-
-Paramètres/Exigences applicables au
-déversement dans les eaux
-
-1
-
-Fabrication de papier ou
-de carton
-
-Substances non dissoutes totales: L’autorité fixe les
-– 1 kg/t de production de paexigences cas par cas.
-pier ou de carton (moyenne
-journalière) ou 50 mg/l
-(moyenne journalière)
-Demande chimique en oxygène
-(DCO)/ carbone organique dissous
-(COD):
-– selon le type de papier:
-– 2,5–5 kg DCO/t de production de papier ou de carton
-(moyenne journalière) ou 1,5–
-2,5 kg COD/t de production de
-papier ou de carton (moyenne
-journalière)
-Demande biochimique en oxygène
-(DBO5):
-– selon le type de papier:
-– 0,5–1 kg DBO5/t de production
-de papier ou de carton
-(moyenne journalière) dans des
-cas justifiés, l’autorité peut
-autoriser une valeur de 25 mg/l
-DBO5 (moyenne journalière)
-au lieu de l’exigence indiquée.
-
-Paramètres/Exigences
-applicables au déversement
-dans les égouts publics
-
-59
-
-814.201
-
-Protection de l’équilibre écologique
-
-No
-
-Branches industrielles/
-Procédés
-
-2
-
-Production de cellulose aux Demande biochimique en oxygène (DBO5):
-– 5 kg DBO5/t de production de cellulose séchée à l’air
-sulfites
-(moyenne mensuelle)
-Demande chimique en oxygène (DCO):
-– 35 kg DCO/t de production de cellulose séchée à l’air
-(moyenne mensuelle)
-– Pour les installations mises en service avant le
-1.1.1997: 70 kg DCO/t de production de cellulose séchée à l’air (moyenne mensuelle)
-Si la corrélation entre la DCO et le carbone organique
-total (COT) est donnée et prouvée, la surveillance peut
-s’effectuer sur la base de la valeur du COT et non sur
-celle de la DCO.
-Substances non dissoutes totales:
-– 4,5 kg/t de production de cellulose séchée à l’air
-(moyenne mensuelle) Pour les installations mises en
-service avant le 1.1.1997 et dont la capacité de production n’augmente pas de plus de 50 % après cette
-date:8 kg/t de production de cellulose séchée à l’air
-(moyenne mensuelle) (valable dès le 1.1.2000).
-Composés organiques halogénés adsorbables pour les
-entreprises ne fabriquant pas exclusivement de la cellulose blanchie sans chlore:
-– 0,5 kg/t de production de cellulose blanchie séchée à
-l’air (moyenne mensuelle)
-Rapport moléculaire de chlore:
-– moins de 0,05 à 0,1 selon le type de cellulose
-
-36
-
-Entreprises d’approvisionnement et d’élimination
-
-No
-
-Branches industrielles/
-Procédés
-
-Colonne 1: exigences applicables
-au déversement dans les eaux
-
-Colonne 2: exigences applicables
-au déversement dans les égouts
-publics
-
-1
-
-Eaux de lavage des filtres
-servant au traitement de
-l’eau destinée à la consommation
-
-Substances non dissoutes
-totales:
-– 30 mg/la (moyenne
-journalière)
-
-Pas d’exigence particulière
-
-60
-
-Paramètres/Exigences applicables au déversement dans les eaux
-
-814.201
-
-Protection des eaux. O
-
-No
-
-Branches industrielles/
-Procédés
-
-Colonne 1: exigences applicables
-au déversement dans les eaux
-
-2
-
-Usines d’incinération des
-ordures ménagères
-
-Plomb (Pb):
-Plomb (Pb):
-– 0,1 mg/l Pba
-– 0,1 mg/l Pba
-Cadmium (Cd):
-Cadmium (Cd):
-– 0,05 mg/l Cda
-– 0,05 mg/l Cda
-Chrome (chrome total):
-Chrome (chrome total):
-– 0,1 mg/l Cra
-– 0,1 mg/l Cra
-Cuivre (Cu):
-Cuivre (Cu):
-– 0,1 mg/l Cua
-– 0,1 mg/l Cua
-Nickel (Ni):
-Nickel (Ni):
-– 0,1 mg/l Nia
-– 0,1 mg/l Nia
-Zinc (Zn):
-Zinc (Zn):
-– 0,1 mg/l Zna
-– 0,1 mg/l Zna
-Mercure (Hg):
-Mercure (Hg):
-– 0,001 mg/l Hga
-– 0,001 mg/l Hga
-Carbone organique dissous Sulfate:
-(COD):
-S’il y a risque de corrosion
-– 10 mg/l DOCa
-dans les égouts publics,
-l’autorité fixe cas par cas
-une valeur pour la concentration de sulfate autorisée.
-
-3
-
-Traitement des déchets
-contenant du mercure
-
-Mercure (Hg):
-Mercure (Hg):
-– 0,05 mg/l Hg (moyenne – 0,05 mg/l Hg (moyenne
-mensuelle)
-mensuelle)
-– 0,1 mg/l Hg (moyenne – 0,1 mg/l Hg (moyenne
-journalière)
-journalière)
-
-4
-
-Désargentage des bains de
-fixage
-
-Argent (Ag):
-Argent (Ag):
-L’autorité fixe les exigences – 5 mg/l Ag
-cas par cas.
-
-5
-
-Désargentage des bains de
-fixage avec blanchiment
-
-Argent (Ag) et composants Argent (Ag) et composants
-d’agent de blanchiment:
-d’agent de blanchiment:
-L’autorité fixe les exigences – 5 mg/l Ag
-cas par cas.
-Composants d’agent de
-blanchiment difficilement
-biodégradables (en particulier complexe Fe-EDTA et
-excès d’EDTA):
-L’autorité fixe les exigences
-cas par cas.
-
-a
-
-Colonne 2: exigences applicables
-au déversement dans les égouts
-publics
-
-Valeurs indicatives, utilisées par l’autorité pour fixer les exigences applicables au déversement en fonction des conditions régnant dans chaque cas.
-
-61
-
-814.201
-
-Protection de l’équilibre écologique
-
-37
-
-Autres branches
-
-No .
-
-Branches industrielles/
-Procédés
-
-Colonne 1: exigences applicables
-au déversement dans les eaux
-
-1
-
-Procédés photographiques
-
-Argent (Ag):
-Argent (Ag):
-L’autorité fixe les exigences 50 mg/l Ag pour les entrecas par cas.
-prises dont la consommation
-de bains de fixage ne dépasse pas 1000 l/a 5 mg/l Ag
-pour les entreprises dont la
-consommation de bains de
-fixage dépasse 1000 l/a
-
-2
-
-Fabrication de piles priMercure (Hg):
-maires contenant du mercure – 0,05 mg/l Hg (moyenne mensuelle)
-– 0,1 mg/l Hg (moyenne journalière)
-– 0,03 g Hg/kg de mercure utilisé (moyenne mensuelle)
-– 0,06 g Hg/kg de mercure utilisé (moyenne journalière)
-
-3
-
-Cadmium (Cd):
-Fabrication d’autres piles
-primaires et de piles secon- 0,2 mg/l Cd (moyenne mensuelle)
-daires
-0,4 mg/l Cd (moyenne journalière)
-
-4
-
-Procédés exigeant
-l’utilisation de microorganismes pathogènes
-
-–
-
-5
-
-Cabinets et cliniques dentaires
-
-Amalgames:
-Amalgames:
-L’autorité fixe les exigences Les unités de soins qui
-cas par cas.
-utilisent des amalgames
-doivent être équipées d’un
-séparateur d’amalgame
-présentant un degré
-d’efficacité de 95 % au
-moins.
-
-62
-
-Colonne 2: exigences applicables
-au déversement dans les égouts
-publics
-
-Micro-organismes pathogènes:
-Inactivation
-
-814.201
-
-Protection des eaux. O
-
-Annexe 3.3118
 (art. 6, al. 1, et 7, al. 1)
 
-Déversement des autres eaux polluées dans les eaux ou dans
-les égouts publics
-1
+# Déversement des autres eaux polluées dans les eaux ou dans les égouts publics
 
-Exigences générales
+## 1 Exigences générales
 
-1 Pour les eaux autres que les eaux polluées communales ou les eaux industrielles,
+<sup>1</sup> Pour les eaux autres que les eaux polluées communales ou les eaux industrielles, l’autorité fixe cas par cas les exigences applicables au déversement en tenant compte des caractéristiques des eaux polluées, de l’état de la technique et de l’état du milieu récepteur. Elle tient également compte ce faisant des normes internationales ou nationales, des directives publiées par l’office ou des normes élaborées par la branche industrielle concernée en collaboration avec l’office.
 
-l’autorité fixe cas par cas les exigences applicables au déversement en tenant compte
-des caractéristiques des eaux polluées, de l’état de la technique et de l’état du milieu
-récepteur. Elle tient également compte ce faisant des normes internationales ou
-nationales, des directives publiées par l’office ou des normes élaborées par la
-branche industrielle concernée en collaboration avec l’office.
-2 Sont également réputées autres eaux polluées les eaux météoriques polluées qui
+<sup>2</sup> Sont également réputées autres eaux polluées les eaux météoriques polluées qui s’écoulent des surfaces bâties ou imperméabilisées et qui ne sont pas mélangées à d’autres eaux polluées.
 
-s’écoulent des surfaces bâties ou imperméabilisées et qui ne sont pas mélangées à
-d’autres eaux polluées.
-3 Pour que l’état de la technique soit respecté en ce qui concerne les eaux polluées
-provenant des branches, installations ou procédés divers, il faut au moins satisfaire
-aux exigences définies au ch. 2; les exigences chiffrées s’appliquent au lieu de
-déversement.
+<sup>3</sup> Pour que l’état de la technique soit respecté en ce qui concerne les eaux polluées provenant des branches, installations ou procédés divers, il faut au moins satisfaire aux exigences définies au ch. 2; les exigences chiffrées s’appliquent au lieu de déversement.
 
-2
-21
+## 2 Exigences particulières
 
-Exigences particulières
-Refroidissement en circuit ouvert
+### 21 Refroidissement en circuit ouvert
 
-1 Les installations équipées de circuits de refroidissement ouverts doivent être plani-
+<sup>1</sup> Les installations équipées de circuits de refroidissement ouverts doivent être planifiées et exploitées selon l’état de la technique de manière à produire le moins de chaleur possible et à permettre autant que possible la récupération des rejets thermiques.
 
-fiées et exploitées selon l’état de la technique de manière à produire le moins de
-chaleur possible et à permettre autant que possible la récupération des rejets thermiques.
-2 Le carbone organique dissous (COD) de l’eau de refroidissement ne doit pas aug-
+<sup>2</sup> Le carbone organique dissous (COD) de l’eau de refroidissement ne doit pas augmenter de plus de 5 mg/l COD.
 
-menter de plus de 5 mg/l COD.
-3 Si des substances pouvant polluer les eaux (des biocides p. ex.) sont ajoutées aux
+<sup>3</sup> Si des substances pouvant polluer les eaux (des biocides p. ex.) sont ajoutées aux eaux de refroidissement, des exigences relatives au déversement doivent être fixées pour ces substances.
 
-eaux de refroidissement, des exigences relatives au déversement doivent être fixées
-pour ces substances.
-4 Pour les déversements dans les cours d’eau et les retenues fluviales, les exigences
+<sup>4</sup> Pour les déversements dans les cours d’eau et les retenues fluviales, les exigences suivantes sont en outre applicables:
 
-suivantes sont en outre applicables:
-a.
+- a. la température des eaux de refroidissement ne doit pas être supérieure à 30 °C; par dérogation à cette exigence, l’autorité peut autoriser une température de 33 °C au maximum lorsque la température du cours d’eau dans lequel se fait le prélèvement dépasse 20 °C;
+- b. le réchauffement des eaux ne doit pas être supérieur à 3 °C par rapport à une température aussi peu influencée que possible et dans les tronçons appartenant à la zone à truites du cours d’eau, il ne doit pas être supérieur à 1,5 °C; la température de l’eau ne doit pas dépasser 25 °C. Lorsque la température de l’eau dépasse 25 °C, l’autorité peut accorder des dérogations si le réchauffement de la température de l’eau n’excède pas 0,01 °C par déversement ou que le déversement provient d’une centrale nucléaire existante.
+- c. le déversoir doit garantir un mélange rapide des eaux;
+- d. les eaux doivent être réchauffées assez lentement pour ne pas entraîner d’atteintes nuisibles aux biocénoses.
 
-118
+<sup>5</sup> En cas de déversement dans les lacs, en plus des exigences mentionnées aux al. 1 à 3, les conditions à remplir, en particulier en ce qui concerne la température des eaux de refroidissement, la profondeur et le type de déversement, seront fixées cas par cas en fonction de la situation locale.
 
-la température des eaux de refroidissement ne doit pas être supérieure à
-30 °C; par dérogation à cette exigence, l’autorité peut autoriser une température de 33 °C au maximum lorsque la température du cours d’eau dans lequel se fait le prélèvement dépasse 20 °C;
+<sup>6</sup> Pour les déversements dans les égouts publics, en plus des exigences mentionnées aux al. 1 à 3, il faut également que la température des eaux déversées ne dépasse pas 60° C et celle des égouts 40° C après mélange.
 
-Mise à jour par le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er juin 2018
-(RO 2018 1685).
+### 22 Refroidissement en circuit fermé
 
-63
+<sup>1</sup> En cas de déversement d’eaux de purge provenant de circuits de refroidissement fermés dans le milieu récepteur, on ne dépassera pas les valeurs suivantes:
 
-814.201
+- a. température: 30° C;
+- b. substances non dissoutes totales: 40 mg/l;
+- c. carbone organique dissous *(COD)*: 10 mg/l.
 
-Protection de l’équilibre écologique
+<sup>2</sup> Si des substances pouvant polluer les eaux sont ajoutées aux eaux de refroidissement, on fixera des exigences pour ces substances.
 
-b.
+### 23 Chantiers
 
-le réchauffement des eaux ne doit pas être supérieur à 3 °C par rapport à une
-température aussi peu influencée que possible et dans les tronçons appartenant à la zone à truites du cours d’eau, il ne doit pas être supérieur à 1,5 °C;
-la température de l’eau ne doit pas dépasser 25 °C. Lorsque la température
-de l’eau dépasse 25 °C, l’autorité peut accorder des dérogations si le réchauffement de la température de l’eau n’excède pas 0,01 °C par déversement ou que le déversement provient d’une centrale nucléaire existante.
+<sup>1</sup> Les eaux à évacuer des chantiers peuvent être déversées dans les eaux ou les égouts publics si elles respectent les exigences générales de l’annexe 3.2, ch. 2, pour les eaux industrielles.
 
-c.
+<sup>2</sup> En cas de déversement dans les eaux, on ne dépassera en outre pas les valeurs suivantes:
 
-le déversoir doit garantir un mélange rapide des eaux;
+- a. AOX: 0,08 mg/l X;
+- b. nitrite: 0,3 mg/l N.
 
-d.
+### 24 Lavage des façades et des tunnels
 
-les eaux doivent être réchauffées assez lentement pour ne pas entraîner
-d’atteintes nuisibles aux biocénoses.
+<sup>1</sup> Les eaux à évacuer provenant du lavage des façades ou des tunnels ne peuvent être déversées dans les eaux que si elles ne contiennent pas de détergent et qu’elles ont été suffisamment traitées dans une installation.
 
-5 En cas de déversement dans les lacs, en plus des exigences mentionnées aux al. 1 à
+<sup>2</sup> Elles peuvent être déversées dans les égouts publics si ce procédé n’entrave pas la valorisation des boues et que l’installation présente un taux d’efficacité suffisant pour éliminer les substances pouvant polluer les eaux.
 
-3, les conditions à remplir, en particulier en ce qui concerne la température des eaux
-de refroidissement, la profondeur et le type de déversement, seront fixées cas par cas
-en fonction de la situation locale.
-6 Pour les déversements dans les égouts publics, en plus des exigences mentionnées
+### 25 Décharges
 
-aux al. 1 à 3, il faut également que la température des eaux déversées ne dépasse pas
-60 °C et celle des égouts 40 °C après mélange.
+<sup>1</sup> Les eaux de percolation captées provenant des décharges peuvent être déversées dans les eaux:
 
-22
+- a. si elles respectent les exigences générales de l’annexe 3.2, ch. 2, pour les eaux industrielles;
+- b. si la demande biochimique en oxygène *(DBO**<sub>5</sub>**)* n’excède pas 20 mg/l O<sub>2</sub>, et
+- c. si le carbone organique dissous *(COD)* n’excède pas 10 mg/l C.
 
-Refroidissement en circuit fermé
+<sup>2</sup> Elles peuvent être déversées dans les égouts publics si elles respectent les exigences générales de l’annexe 3.2, ch. 2.
 
-1 En cas de déversement d’eaux de purge provenant de circuits de refroidissement
+<sup>3</sup> L’autorité évalue cas par cas s’il y a lieu de revoir les valeurs mentionnées aux al. 1 et 2 et de fixer des exigences supplémentaires en raison de la qualité des eaux de percolation ou de l’état du milieu récepteur.
 
-fermés dans le milieu récepteur, on ne dépassera pas les valeurs suivantes:
-a.
+### 26 Préparation du gravier
 
-température: 30 °C;
+<sup>1</sup> Les eaux de lavage du gravier peuvent être déversées dans les eaux si:
 
-b.
+- a. elles respectent les exigences générales fixées à l’annexe 3.2, ch. 2, pour les eaux industrielles;
+- b. le pH n’est pas supérieur à 9.
 
-substances non dissoutes totales: 40 mg/l;
+<sup>2</sup> Elles ne doivent pas être déversées dans les égouts publics.
 
-c.
+### 27 Installations piscicoles
 
-carbone organique dissous (COD): 10 mg/l.
+<sup>1</sup> Dans les installations piscicoles, seule peut être utilisée de la nourriture pauvre en phosphore.
 
-2 Si des substances pouvant polluer les eaux sont ajoutées aux eaux de refroidisse-
+<sup>2</sup> Le dévasement des installations doit s’effectuer conformément aux instructions de l’autorité cantonale.
 
-ment, on fixera des exigences pour ces substances.
+<sup>3</sup> L’eau s’écoulant de l’installation ne doit pas contenir plus de 20 mg/l (valeur indicative) de substances non dissoutes totales;
 
-23
+<sup>4</sup> Si des produits thérapeutiques ou d’autres substances pouvant polluer les eaux sont utilisés, en particulier pour préserver la santé des poissons, l’autorité fixe cas par cas les exigences imposées par la protection des eaux.
 
-Chantiers
+### 28 Piscines
 
-1 Les eaux à évacuer des chantiers peuvent être déversées dans les eaux ou les égouts
+L’eau provenant des piscines ne peut être déversée dans les eaux que si elle contient au maximum 0,05 mg/l (valeur indicative) de substances désinfectantes (chlore actif p. ex.).
 
-publics si elles respectent les exigences générales de l’annexe 3.2, ch. 2, pour les
-eaux industrielles.
-2 En cas de déversement dans les eaux, on ne dépassera en outre pas les valeurs sui-
+Annexe 4
 
-vantes:
-
-64
-
-a.
-
-AOX: 0,08 mg/l X;
-
-b.
-
-nitrite: 0,3 mg/l N.
-
-Protection des eaux. O
-
-24
-
-814.201
-
-Lavage des façades et des tunnels
-
-1 Les eaux à évacuer provenant du lavage des façades ou des tunnels ne peuvent être
-
-déversées dans les eaux que si elles ne contiennent pas de détergent et qu’elles ont
-été suffisamment traitées dans une installation.
-2 Elles peuvent être déversées dans les égouts publics si ce procédé n’entrave pas la
-
-valorisation des boues et que l’installation présente un taux d’efficacité suffisant
-pour éliminer les substances pouvant polluer les eaux.
-
-25
-
-Décharges
-
-1 Les eaux de percolation captées provenant des décharges peuvent être déversées
-
-dans les eaux:
-a.
-
-si elles respectent les exigences générales de l’annexe 3.2, ch. 2, pour les
-eaux industrielles;
-
-b.
-
-si la demande biochimique en oxygène (DBO5) n’excède pas 20 mg/l O2, et
-
-c.
-
-si le carbone organique dissous (COD) n’excède pas 10 mg/l C.
-
-2 Elles peuvent être déversées dans les égouts publics si elles respectent les exigen-
-
-ces générales de l’annexe 3.2, ch. 2.
-3 L’autorité évalue cas par cas s’il y a lieu de revoir les valeurs mentionnées aux
-
-al. 1 et 2 et de fixer des exigences supplémentaires en raison de la qualité des eaux
-de percolation ou de l’état du milieu récepteur.
-
-26
-
-Préparation du gravier
-
-1 Les eaux de lavage du gravier peuvent être déversées dans les eaux si:
-
-a.
-
-elles respectent les exigences générales fixées à l’annexe 3.2, ch. 2, pour les
-eaux industrielles;
-
-b.
-
-le pH n’est pas supérieur à 9.
-
-2 Elles ne doivent pas être déversées dans les égouts publics.
-
-27
-
-Installations piscicoles
-
-1 Dans les installations piscicoles, seule peut être utilisée de la nourriture pauvre en
-
-phosphore.
-2 Le dévasement des installations doit s’effectuer conformément aux instructions de
-
-l’autorité cantonale.
-3 L’eau s’écoulant de l’installation ne doit pas contenir plus de 20 mg/l (valeur indi-
-
-cative) de substances non dissoutes totales;
-
-65
-
-814.201
-
-Protection de l’équilibre écologique
-
-4 Si des produits thérapeutiques ou d’autres substances pouvant polluer les eaux sont
-
-utilisés, en particulier pour préserver la santé des poissons, l’autorité fixe cas par cas
-les exigences imposées par la protection des eaux.
-
-28
-
-Piscines
-
-L’eau provenant des piscines ne peut être déversée dans les eaux que si elle contient
-au maximum 0,05 mg/l (valeur indicative) de substances désinfectantes (chlore actif
-p. ex.).
-
-66
-
-814.201
-
-Protection des eaux. O
-
-Annexe 4119
 (art. 29 et 31)
 
-Mesures d’organisation du territoire relatives aux eaux
-1
+# Mesures d’organisation du territoire relatives aux eaux
 
-Détermination des secteurs de protection des eaux
-particulièrement menacés et délimitation de zones et de
-périmètres de protection des eaux souterraines
-Secteurs de protection des eaux particulièrement menacés
-Secteur Au de protection des eaux
+## 1 Détermination des secteurs de protection des eaux particulièrement menacés et délimitation de zones et de périmètres de protection des eaux souterraines
 
-11
-111
+### 11 Secteurs de protection des eaux particulièrement menacés
 
-1 Le secteur Au de protection des eaux comprend les eaux souterraines exploitables
+#### 111 Secteur A<sub>u</sub> de protection des eaux
 
-ainsi que les zones attenantes nécessaires à leur protection.
+<sup>1</sup> Le secteur A<sub>u</sub> de protection des eaux comprend les eaux souterraines exploitables ainsi que les zones attenantes nécessaires à leur protection.
 
-2 Pour être considérée comme exploitable ou propre à l’approvisionnement en eau,
+<sup>2</sup> Pour être considérée comme exploitable ou propre à l’approvisionnement en eau, une eau souterraine doit, naturellement ou à la suite d’une alimentation artificielle:
 
-une eau souterraine doit, naturellement ou à la suite d’une alimentation artificielle:
-a.
+- a. exister en quantité suffisante pour être exploitée, les besoins n’étant pas pris en considération, et
+- b. respecter, au besoin après application d’un traitement simple, les exigences fixées pour l’eau potable dans la législation sur les denrées alimentaires.
 
-exister en quantité suffisante pour être exploitée, les besoins n’étant pas pris
-en considération, et
+#### 112 Secteur A<sub>o</sub> de protection des eaux
 
-b.
+Le secteur A<sub>o</sub> de protection des eaux comprend les eaux superficielles et leur zone littorale, dans la mesure où cela est nécessaire pour garantir une utilisation particulière.
 
-respecter, au besoin après application d’un traitement simple, les exigences
-fixées pour l’eau potable dans la législation sur les denrées alimentaires.
+#### 113 Aire d’alimentation Z<sub>u</sub>
 
-112
+L’aire d’alimentation Z<sub>u</sub> couvre la zone où se reforment, à l’étiage, environ 90 % des eaux du sous-sol pouvant être prélevées au maximum par un captage. Lorsque la détermination de la zone exige un travail disproportionné, l’aire d’alimentation Z<sub>u</sub> couvre tout le bassin d’alimentation du captage.
 
-Secteur Ao de protection des eaux
+#### 114 Aire d’alimentation Z<sub>o</sub>
 
-Le secteur Ao de protection des eaux comprend les eaux superficielles et leur zone
-littorale, dans la mesure où cela est nécessaire pour garantir une utilisation particulière.
+L’aire d’alimentation Z<sub>o</sub> couvre le bassin d’alimentation duquel provient la majeure partie de la pollution des eaux superficielles.
 
-113
+### 12 Zones de protection des eaux souterraines
 
-Aire d’alimentation Zu
+#### 121 Généralités
 
-L’aire d’alimentation Zu couvre la zone où se reforment, à l’étiage, environ 90 % des
-eaux du sous-sol pouvant être prélevées au maximum par un captage. Lorsque la
-détermination de la zone exige un travail disproportionné, l’aire d’alimentation Zu
-couvre tout le bassin d’alimentation du captage.
+<sup>1</sup> Les zones de protection des eaux souterraines se composent des zones S1 et S2 et:
 
-114
+- a. de la zone S3 dans les aquifères en roches meubles et les aquifères karstiques ou fissurés faiblement hétérogènes;
+- b. des zones S<sub>h</sub> et S<sub>m</sub> dans les aquifères karstiques ou fissurés fortement hétérogènes; il n’est pas nécessaire de délimiter la zone S<sub>m</sub> si la désignation d’une aire d’alimentation Z<sub>u</sub> permet d’assurer une protection équivalente.
 
-Aire d’alimentation Zo
+<sup>2</sup> Pour les puits de pompage, le dimensionnement des zones de protection des eaux souterraines est déterminé par le prélèvement maximal autorisé.
 
-L’aire d’alimentation Zo couvre le bassin d’alimentation duquel provient la majeure
-partie de la pollution des eaux superficielles.
+#### 122 Zone S1
 
-119
+<sup>1</sup> La zone S1 doit empêcher que les captages et les installations d’alimentation artificielle ainsi que leur environnement immédiat soient endommagés ou pollués.
 
-Mise à jour par l’annexe 2 ch. 4 de l’O du 23 juin 1999 sur les produits phytosanitaires
-(RO 1999 2045), le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la mod. du droit en
-vigueur du fait de la loi sur les produits chimiques (RO 2005 2695), le ch. II de l’O du 18
-oct. 2006 (RO 2006 4291), le ch. II al. 1 de l’O du 4 mai 2011 (RO 2011 1955) et le ch.
-III de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791). Voir aussi
-les disp. trans. ci-devant.
+<sup>2</sup> Dans les aquifères karstiques ou fissurés fortement hétérogènes, elle doit en outre empêcher que soit pollué l’environnement immédiat de structures géologiques dans lesquelles l’eau de surface arrive concentrée dans le sous-sol (pertes) et où existe une menace pour l’utilisation de l’eau potable.
 
-67
+<sup>3</sup> Elle couvre le captage ou l’installation d’alimentation artificielle ainsi que leur environnement immédiat. Dans les aquifères karstiques ou fissurés fortement hétérogènes, elle couvre en outre l’environnement immédiat des pertes où existe une menace pour l’utilisation de l’eau potable.
 
-814.201
+#### 123 Zone S2
 
-12
-121
+<sup>1</sup> La zone S2 doit empêcher:
 
-Protection de l’équilibre écologique
+- a. que les eaux du sous-sol soient polluées par des excavations et travaux souterrains à proximité des captages et des installations d’alimentation artificielle, et
+- b. que l’écoulement vers le captage soit entravé par des installations en sous-sol.
 
-Zones de protection des eaux souterraines
-Généralités
+<sup>2</sup> Dans les aquifères en roches meubles ou les aquifères karstiques ou fissurés faiblement hétérogènes, elle doit en outre empêcher que des agents pathogènes et des substances qui peuvent polluer les eaux pénètrent dans le captage en quantité telle qu’ils constituent une menace pour l’utilisation de l’eau potable.
 
-1 Les zones de protection des eaux souterraines se composent des zones S1 et S2 et:
+<sup>3</sup> Elle est délimitée autour des captages et installations d’alimentation artificielle et dimensionnée de sorte:
 
-a.
+- a. que la distance entre la zone S1 et la limite extérieure de la zone S2, dans le sens du courant, soit de 100 m au moins; elle peut être inférieure si les études hydrogéologiques permettent de prouver que le captage ou l’installation d’alimentation artificielle bénéficient d’une protection équivalente avec des couches de couverture peu perméables et intactes, et
+- b. que, dans les aquifères en roches meubles et les aquifères karstiques ou fissurés faiblement hétérogènes, la durée d’écoulement des eaux du sous-sol, de la limite extérieure de la zone S2 au captage ou à l’installation d’alimentation artificielle, soit de dix jours au moins.
 
-de la zone S3 dans les aquifères en roches meubles et les aquifères karstiques ou fissurés faiblement hétérogènes;
+#### 124 Zone S3
 
-b.
+<sup>1</sup> La zone S3 doit garantir qu’en cas de danger imminent (p. ex. accident impliquant des substances pouvant polluer les eaux), on dispose de suffisamment de temps et d’espace pour prendre les mesures qui s’imposent.
 
-des zones Sh et Sm dans les aquifères karstiques ou fissurés fortement hétérogènes; il n’est pas nécessaire de délimiter la zone Sm si la désignation
-d’une aire d’alimentation Zu permet d’assurer une protection équivalente.
+<sup>2</sup> La distance entre la limite extérieure de la zone S2 et la limite extérieure de la zone S3 doit en règle générale être aussi grande que la distance entre la zone S1 et la limite extérieure de la zone S2.
 
-2 Pour les puits de pompage, le dimensionnement des zones de protection des eaux
+#### 125 Zones S<sub>h</sub> et S<sub>m</sub>
 
-souterraines est déterminé par le prélèvement maximal autorisé.
+<sup>1</sup> Les zones S<sub>h</sub> et S<sub>m</sub> doivent empêcher :
 
-122
+- a. que l’eau souterraine soit polluée par la construction et l’exploitation d’installations et par l’utilisation de substances, et
+- b. que des travaux de construction altèrent l’hydrodynamique des eaux du sous-sol.
 
-Zone S1
+<sup>2</sup> La zone S<sub>h</sub> couvre les secteurs à haute vulnérabilité dans le bassin versant d’un captage.
 
-1 La zone S1 doit empêcher que les captages et les installations d’alimentation
+<sup>3</sup> La zone S<sub>m</sub> couvre les secteurs de vulnérabilité au moins moyenne dans le bassin versant d’un captage.
 
-artificielle ainsi que leur environnement immédiat soient endommagés ou pollués.
-2 Dans les aquifères karstiques ou fissurés fortement hétérogènes, elle doit en outre
+<sup>4</sup> La vulnérabilité est déterminée en fonction de la nature des couches protectrices (sol et couches de couverture) et du milieu karstique ou fissuré, ainsi que des conditions d’infiltration.
 
-empêcher que soit pollué l’environnement immédiat de structures géologiques dans
-lesquelles l’eau de surface arrive concentrée dans le sous-sol (pertes) et où existe
-une menace pour l’utilisation de l’eau potable.
-3 Elle couvre le captage ou l’installation d’alimentation artificielle ainsi que leur
+### 13 Périmètres de protection des eaux souterraines
 
-environnement immédiat. Dans les aquifères karstiques ou fissurés fortement hétérogènes, elle couvre en outre l’environnement immédiat des pertes où existe une
-menace pour l’utilisation de l’eau potable.
+Les périmètres de protection des eaux souterraines sont délimités de manière à permettre de déterminer des endroits opportuns pour les captages et les installations d’alimentation artificielle et de délimiter les zones de protection des eaux souterraines en conséquence.
 
-123
+## 2 Mesures de protection des eaux
 
-Zone S2
+### 21 Secteurs de protection des eaux particulièrement menacés
 
-1 La zone S2 doit empêcher:
+#### 211 Secteurs A<sub>u</sub> et A<sub>o</sub> de protection des eaux
 
-a.
+<sup>1</sup> Dans les secteurs A<sub>u</sub> et A<sub>o</sub> de protection des eaux, on ne mettra pas en place des installations qui présentent un danger particulier pour les eaux; en particulier, la construction de réservoirs dont le volume utile dépasse 250 000 l et qui sont destinés à l’entreposage de liquides qui, en petite quantité, peuvent polluer les eaux n’est pas autorisée. L’autorité peut accorder des dérogations pour des motifs importants.
 
-que les eaux du sous-sol soient polluées par des excavations et travaux souterrains à proximité des captages et des installations d’alimentation artificielle, et
+<sup>2</sup> Dans le secteur A<sub>u</sub> de protection des eaux, on ne mettra pas en place des installations qui sont situées au-dessous du niveau moyen de la nappe souterraine. L’autorité peut accorder des dérogations lorsque la capacité d’écoulement des eaux du sous-sol est réduite de 10 % au plus par rapport à l’état non influencé par les installations en question.
 
-b.
+<sup>3</sup> En cas d’extraction de gravier, de sable et d’autres matériaux dans le secteur A<sub>u</sub> de protection des eaux, il y a lieu:
 
-que l’écoulement vers le captage soit entravé par des installations en soussol.
+- a. de laisser une couche de matériau de protection d’au moins 2 m au-dessus du niveau naturel maximum décennal de la nappe; dans le cas d’une installation d’alimentation artificielle, le niveau effectif de la nappe est déterminant s’il est situé plus haut que le niveau maximal décennal;
+- b. de limiter la surface d’extraction de manière à garantir l’alimentation naturelle des eaux du sous-sol;
+- c. de reconstituer la couche de couverture après la fin des travaux de manière à ce que son effet protecteur corresponde à celui d’origine.
 
-2 Dans les aquifères en roches meubles ou les aquifères karstiques ou fissurés fai-
+#### 212 Aires d’alimentation Z<sub>u</sub> et Z<sub>o</sub>
 
-blement hétérogènes, elle doit en outre empêcher que des agents pathogènes et des
-substances qui peuvent polluer les eaux pénètrent dans le captage en quantité telle
-qu’ils constituent une menace pour l’utilisation de l’eau potable.
-3 Elle est délimitée autour des captages et installations d’alimentation artificielle et
+Lorsque les eaux sont polluées par l’exploitation des sols dans les aires d’alimentation Z<sub>u</sub> et Z<sub>o</sub>, du fait de l’entraînement par le ruissellement et par la lixiviation de substances telles que des produits phytosanitaires ou des engrais, les cantons définissent les mesures nécessaires pour assurer la protection des eaux. Sont par exemple considérées comme telles les mesures consistant à:
 
-dimensionnée de sorte:
-a.
+- a. restreindre l’utilisation des produits phytosanitaires et des engrais que les cantons déterminent en vertu des annexes 2.5, ch. 1.1, al. 4, et 2.6, ch. 3.3.1, al. 3, ORRChim[^115];
+- b. limiter les surfaces de grandes cultures et de cultures maraîchères;
+- c. limiter le choix des cultures, de la rotation et des techniques culturales;
+- d. renoncer à retourner les prairies à l’automne;
+- e. renoncer à transformer les herbages permanents en terres assolées;
+- f. maintenir une couverture végétale du sol en permanence et en toutes circonstances;
+- g. utiliser exclusivement des moyens auxiliaires techniques, des procédés, des équipements et des méthodes d’exploitation particulièrement adaptés.
 
-68
+### 22 Zones de protection des eaux souterraines
 
-que la distance entre la zone S1 et la limite extérieure de la zone S2, dans le
-sens du courant, soit de 100 m au moins; elle peut être inférieure si les
-études hydrogéologiques permettent de prouver que le captage ou l’installa-
+#### 221 Zone S3
 
-Protection des eaux. O
+<sup>1</sup> Ne sont pas autorisés dans la zone S3:
 
-814.201
+- a. les exploitations industrielles et artisanales impliquant un risque pour les eaux du sous-sol;
+- b. les constructions diminuant le volume d’emmagasinement ou la section d’écoulement de l’aquifère; l’autorité peut accorder des dérogations pour des motifs importants si toute menace pour l’utilisation de l’eau potable peut être exclue;
+- c. l’infiltration d’eaux à évacuer, à l’exception des eaux non polluées (art. 3, al. 3) à travers une couche de sol biologiquement active;
+- d. la réduction préjudiciable des couches protectrices (sol et couches de couverture);
+- e. les canalisations soumises à la loi du 4 octobre 1963 sur les installations de transport par conduites[^116], à l’exception des conduites de gaz;
+- f. les circuits thermiques qui prélèvent ou rejettent de la chaleur dans le soussol;
+- g. les réservoirs et les conduites enterrés contenant des liquides de nature à polluer les eaux;
+- h. les réservoirs contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 450 l par ouvrage de protection, à l’exception des réservoirs non enterrés pour huile de chauffage et huile diesel destinés à l’approvisionnement en énergie de bâtiments ou d’exploitations pour deux ans au maximum; le volume utile total de ces réservoirs ne doit pas dépasser 30 m<sup>3</sup> par ouvrage de protection;
+- i. les installations d’exploitation contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du 30 mars 1994 sur le courant faible[^117] ou de l’art. 7, al. 2, de l’ordonnance du 30 mars 1994 sur le courant fort[^118].
+- [tab] <sup>2</sup> L’utilisation de produits pour la conservation du bois, de produits phytosanitaires et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6 de l’ORRChim.
 
-tion d’alimentation artificielle bénéficient d’une protection équivalente avec
-des couches de couverture peu perméables et intactes, et
-b.
+#### 221<sup>bis</sup> Zone S<sub>m</sub>
 
-124
+<sup>1</sup> Ne sont pas autorisés dans la zone S<sub>m</sub>:
 
-que, dans les aquifères en roches meubles et les aquifères karstiques ou fissurés faiblement hétérogènes, la durée d’écoulement des eaux du sous-sol,
-de la limite extérieure de la zone S2 au captage ou à l’installation d’alimentation artificielle, soit de dix jours au moins.
+- a. les exploitations industrielles et artisanales impliquant un risque pour les eaux du sous-sol;
+- b. les ouvrages de construction qui altèrent l’hydrodynamique des eaux du sous-sol;
+- c. l’infiltration d’eaux à évacuer, à l’exception des eaux non polluées (art. 3, al. 3) à travers une couche de sol biologiquement active et des eaux communales polluées issues de petites stations d’épuration, à condition que les exigences de l’art. 8, al. 2, soient respectées, si l’évacuation des eaux communales de la zone de protection entraîne un coût disproportionné et que toute menace pour l’utilisation de l’eau potable peut être exclue;
+- d. la réduction préjudiciable des couches protectrices (sol et couches de couverture);
+- e. les canalisations soumises à la loi du 4 octobre 1963 sur les installations de transport par conduites[^119], à l’exception des conduites de gaz;
+- f. les circuits thermiques qui prélèvent ou rejettent de la chaleur dans le sous-sol;
+- g. les réservoirs et les conduites enterrés contenant des liquides de nature à polluer les eaux;
+- h. les réservoirs contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 450 l par ouvrage de protection, à l’exception des réservoirs non enterrés pour huile de chauffage et huile diesel destinés à l’approvisionnement en énergie de bâtiments ou d’exploitation pour deux ans au maximum; le volume utile total de ces réservoirs ne doit pas dépasser 30 m<sup>3</sup> par ouvrage de protection;
+- i. les installations d’exploitation contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du 30 mars 1994 sur le courant faible[^120] ou de l’art. 7, al. 2, de l’ordonnance du 30 mars 1994 sur le courant fort[^121].
 
-Zone S3
+<sup>2</sup> L’utilisation de produits pour la conservation du bois, de produits phytosanitaires et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6, de l’ORRChim.
 
-1 La zone S3 doit garantir qu’en cas de danger imminent (p. ex. accident impliquant
+#### 221<sup>ter</sup> Zone S<sub>h</sub>
 
-des substances pouvant polluer les eaux), on dispose de suffisamment de temps et
-d’espace pour prendre les mesures qui s’imposent.
-2 La distance entre la limite extérieure de la zone S2 et la limite extérieure de la zone
+<sup>1</sup> Les exigences du ch. 221<sup>bis</sup> sont applicables à la zone S<sub>h</sub>; ne sont pas autorisées non plus:
 
-S3 doit en règle générale être aussi grande que la distance entre la zone S1 et la
-limite extérieure de la zone S2.
+- a. les installations et les activités qui constituent une menace pour l’utilisation de l’eau potable;
+- b. l’infiltration d’eaux à évacuer, à l’exception des eaux non polluées (art. 3, al. 3) à travers une couche de sol biologiquement active.
 
-125
+<sup>2</sup> L’utilisation de produits pour la conservation du bois, de produits phytosanitaires et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6, de l’ORRChim.
 
-Zones Sh et Sm
+#### 222 Zone S2
 
-1 Les zones Sh et Sm doivent empêcher :
+<sup>1</sup> Les exigences du ch. 221 sont applicables à la zone S2; en outre, ne sont pas autorisés, sous réserve de l’al. 2:
 
-a.
+- a. la construction d’ouvrages et d’installations; l’autorité peut accorder des dérogations pour des motifs importants si toute menace pour l’utilisation d’eau potable peut être exclue;
+- b. les travaux d’excavation altérant des couches protectrices (sol et couches de couverture);
+- c. l’infiltration d’eaux à évacuer;
+- d. les autres activités qui constituent une menace pour l’utilisation de l’eau potable.
 
-que l’eau souterraine soit polluée par la construction et l’exploitation
-d’installations et par l’utilisation de substances, et
+<sup>2</sup> L’utilisation de produits pour la conservation du bois, de produits phytosanitaires et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6 de l’ORRChim.
 
-b.
+#### 223 Zone S1
 
-que des travaux de construction altèrent l’hydrodynamique des eaux du soussol.
+Dans la zone S1, seuls sont autorisés les travaux de construction et d’autres activités qui servent l’utilisation d’eau potable.
 
-2 La zone Sh couvre les secteurs à haute vulnérabilité dans le bassin versant d’un
-captage.
-3 La zone Sm couvre les secteurs de vulnérabilité au moins moyenne dans le bassin
-versant d’un captage.
-4 La vulnérabilité est déterminée en fonction de la nature des couches protectrices
+### 23 Périmètre de protection des eaux souterraines
 
-(sol et couches de couverture) et du milieu karstique ou fissuré, ainsi que des conditions d’infiltration.
+<sup>1</sup> Les travaux de construction et les autres activités exécutés dans les périmètres de protection des eaux souterraines doivent satisfaire aux exigences fixées au ch. 222, al. 1.
 
-13
+<sup>2</sup> Une fois que l’emplacement et l’étendue des futures zones de protection sont connus, les exigences correspondantes sont applicables aux surfaces en question.
 
-Périmètres de protection des eaux souterraines
+Annexe 4a
 
-Les périmètres de protection des eaux souterraines sont délimités de manière à permettre de déterminer des endroits opportuns pour les captages et les installations
-d’alimentation artificielle et de délimiter les zones de protection des eaux souterraines en conséquence.
+(art. 41*f* et 42*b*)
 
-69
+# Planification des mesures d’assainissement des éclusées et du régime de charriage
 
-814.201
-
-2
-21
-211
-
-Protection de l’équilibre écologique
-
-Mesures de protection des eaux
-Secteurs de protection des eaux particulièrement menacés
-Secteurs Au et Ao de protection des eaux
-
-1 Dans les secteurs Au et Ao de protection des eaux, on ne mettra pas en place des
-
-installations qui présentent un danger particulier pour les eaux; en particulier, la
-construction de réservoirs dont le volume utile dépasse 250 000 l et qui sont destinés
-à l’entreposage de liquides qui, en petite quantité, peuvent polluer les eaux n’est pas
-autorisée. L’autorité peut accorder des dérogations pour des motifs importants.
-
-2 Dans le secteur Au de protection des eaux, on ne mettra pas en place des installations qui sont situées au-dessous du niveau moyen de la nappe souterraine.
-L’autorité peut accorder des dérogations lorsque la capacité d’écoulement des eaux
-du sous-sol est réduite de 10 % au plus par rapport à l’état non influencé par les installations en question.
-3 En cas d’extraction de gravier, de sable et d’autres matériaux dans le secteur Au de
-
-protection des eaux, il y a lieu:
-a.
-
-de laisser une couche de matériau de protection d’au moins 2 m au-dessus du
-niveau naturel maximum décennal de la nappe; dans le cas d’une installation
-d’alimentation artificielle, le niveau effectif de la nappe est déterminant s’il
-est situé plus haut que le niveau maximal décennal;
-
-b.
-
-de limiter la surface d’extraction de manière à garantir l’alimentation naturelle des eaux du sous-sol;
-
-c.
-
-de reconstituer la couche de couverture après la fin des travaux de manière à
-ce que son effet protecteur corresponde à celui d’origine.
-
-212
-
-Aires d’alimentation Zu et Zo
-
-Lorsque les eaux sont polluées par l’exploitation des sols dans les aires d’alimentation Zu et Zo, du fait de l’entraînement par le ruissellement et par la lixiviation de
-substances telles que des produits phytosanitaires ou des engrais, les cantons définissent les mesures nécessaires pour assurer la protection des eaux. Sont par exemple
-considérées comme telles les mesures consistant à:
-
-120
-
-70
-
-a.
-
-restreindre l’utilisation des produits phytosanitaires et des engrais que les
-cantons déterminent en vertu des annexes 2.5, ch. 1.1, al. 4, et 2.6, ch. 3.3.1,
-al. 3, ORRChim120;
-
-b.
-
-limiter les surfaces de grandes cultures et de cultures maraîchères;
-
-c.
-
-limiter le choix des cultures, de la rotation et des techniques culturales;
-
-d.
-
-renoncer à retourner les prairies à l’automne;
-
-e.
-
-renoncer à transformer les herbages permanents en terres assolées;
-
-RS 814.81
-
-Protection des eaux. O
-
-814.201
-
-f.
-
-maintenir une couverture végétale du sol en permanence et en toutes circonstances;
-
-g.
-
-utiliser exclusivement des moyens auxiliaires techniques, des procédés, des
-équipements et des méthodes d’exploitation particulièrement adaptés.
-
-22
-221
-
-Zones de protection des eaux souterraines
-Zone S3
-
-1 Ne sont pas autorisés dans la zone S3:
-
-121
-122
-123
-
-a.
-
-les exploitations industrielles et artisanales impliquant un risque pour les
-eaux du sous-sol;
-
-b.
-
-les constructions diminuant le volume d’emmagasinement ou la section
-d’écoulement de l’aquifère; l’autorité peut accorder des dérogations pour des
-motifs importants si toute menace pour l’utilisation de l’eau potable peut être
-exclue;
-
-c.
-
-l’infiltration d’eaux à évacuer, à l’exception des eaux non polluées (art. 3,
-al. 3) à travers une couche de sol biologiquement active;
-
-d.
-
-la réduction préjudiciable des couches protectrices (sol et couches de couverture);
-
-e.
-
-les canalisations soumises à la loi du 4 octobre 1963 sur les installations de
-transport par conduites121, à l’exception des conduites de gaz;
-
-f.
-
-les circuits thermiques qui prélèvent ou rejettent de la chaleur dans le soussol;
-
-g.
-
-les réservoirs et les conduites enterrés contenant des liquides de nature à polluer les eaux;
-
-h.
-
-les réservoirs contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 450 l par ouvrage de protection, à l’exception des réservoirs non enterrés pour huile de chauffage et huile diesel destinés à
-l’approvisionnement en énergie de bâtiments ou d’exploitations pour deux
-ans au maximum; le volume utile total de ces réservoirs ne doit pas dépasser
-30 m3 par ouvrage de protection;
-
-i.
-
-les installations d’exploitation contenant des liquides de nature à polluer les
-eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui
-sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant faible122 ou de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant fort123.
-
-RS 746.1
-RS 734.1
-RS 734.2
-
-71
-
-814.201
-
-Protection de l’équilibre écologique
-
-2 L’utilisation de produits pour la conservation du bois, de produits phytosani-
-
-taires et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6 de
-l’ORRChim.
-
-221bis
-
-Zone Sm
-
-1 Ne sont pas autorisés dans la zone Sm:
-
-a.
-
-les exploitations industrielles et artisanales impliquant un risque pour les
-eaux du sous-sol;
-
-b.
-
-les ouvrages de construction qui altèrent l’hydrodynamique des eaux du
-sous-sol;
-
-c.
-
-l’infiltration d’eaux à évacuer, à l’exception des eaux non polluées (art. 3,
-al. 3) à travers une couche de sol biologiquement active et des eaux communales polluées issues de petites stations d’épuration, à condition que les exigences de l’art. 8, al. 2, soient respectées, si l’évacuation des eaux communales de la zone de protection entraîne un coût disproportionné et que toute
-menace pour l’utilisation de l’eau potable peut être exclue;
-
-d.
-
-la réduction préjudiciable des couches protectrices (sol et couches de couverture);
-
-e.
-
-les canalisations soumises à la loi du 4 octobre 1963 sur les installations de
-transport par conduites124, à l’exception des conduites de gaz;
-
-f.
-
-les circuits thermiques qui prélèvent ou rejettent de la chaleur dans le soussol;
-
-g.
-
-les réservoirs et les conduites enterrés contenant des liquides de nature à polluer les eaux;
-
-h.
-
-les réservoirs contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 450 l par ouvrage de protection, à l’exception des réservoirs non enterrés pour huile de chauffage et huile diesel destinés à
-l’approvisionnement en énergie de bâtiments ou d’exploitation pour deux
-ans au maximum; le volume utile total de ces réservoirs ne doit pas dépasser
-30 m3 par ouvrage de protection;
-
-i.
-
-les installations d’exploitation contenant des liquides de nature à polluer les
-eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui
-sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant faible125 ou de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant fort126.
-
-2 L’utilisation de produits pour la conservation du bois, de produits phytosanitaires
-
-et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6, de l’ORRChim.
-
-124
-125
-126
-
-72
-
-RS 746.1
-RS 734.1
-RS 734.2
-
-Protection des eaux. O
-
-221ter
-
-814.201
-
-Zone Sh
-
-1 Les exigences du ch. 221bis sont applicables à la zone Sh; ne sont pas autorisées
-
-non plus:
-a.
-
-les installations et les activités qui constituent une menace pour l’utilisation
-de l’eau potable;
-
-b.
-
-l’infiltration d’eaux à évacuer, à l’exception des eaux non polluées (art. 3,
-al. 3) à travers une couche de sol biologiquement active.
-
-2 L’utilisation de produits pour la conservation du bois, de produits phytosanitaires
-
-et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6, de l’ORRChim.
-
-222
-
-Zone S2
-
-1 Les exigences du ch. 221 sont applicables à la zone S2; en outre, ne sont pas auto-
-
-risés, sous réserve de l’al. 2:
-a.
-
-la construction d’ouvrages et d’installations; l’autorité peut accorder des dérogations pour des motifs importants si toute menace pour l’utilisation d’eau
-potable peut être exclue;
-
-b.
-
-les travaux d’excavation altérant des couches protectrices (sol et couches de
-couverture);
-
-c.
-
-l’infiltration d’eaux à évacuer;
-
-d.
-
-les autres activités qui constituent une menace pour l’utilisation de l’eau potable.
-
-2 L’utilisation de produits pour la conservation du bois, de produits phytosanitaires
-
-et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6 de l’ORRChim.
-
-223
-
-Zone S1
-
-Dans la zone S1, seuls sont autorisés les travaux de construction et d’autres activités
-qui servent l’utilisation d’eau potable.
-
-23
-
-Périmètre de protection des eaux souterraines
-
-1 Les travaux de construction et les autres activités exécutés dans les périmètres de
-
-protection des eaux souterraines doivent satisfaire aux exigences fixées au ch. 222,
-al. 1.
-2 Une fois que l’emplacement et l’étendue des futures zones de protection sont
-
-connus, les exigences correspondantes sont applicables aux surfaces en question.
-
-73
-
-814.201
-
-Protection de l’équilibre écologique
-
-Annexe 4a127
-(art. 41f et 42b)
-
-Planification des mesures d’assainissement des éclusées et
-du régime de charriage
-1
-
-Définition
+## 1 Définition
 
 Des circonstances particulières existent en particulier, lorsque:
-a.
 
-plusieurs installations provoquent des atteintes graves dans le même bassin
-versant, et que
+- a. plusieurs installations provoquent des atteintes graves dans le même bassin versant, et que
+- b. la part des atteintes graves ne peut pas encore être attribuée aux différentes installations.
 
-b.
+## 2 Etapes de la planification visant à assainir les éclusées
 
-la part des atteintes graves ne peut pas encore être attribuée aux différentes
-installations.
+<sup>1</sup> Les cantons remettent le premier rapport intermédiaire à l’OFEV le 30 juin 2013 au plus tard. Ce rapport comprend:
 
-2
+- a. la liste, pour chaque bassin versant, des centrales hydroélectriques existantes susceptibles de provoquer des variations de débit (centrales à accumulation et centrales en rivière);
+- b. des indications sur les centrales hydroélectriques portant gravement atteinte à la faune et à la flore indigènes et à leurs biotopes par les éclusées qu’elles provoquent, de même que sur les tronçons de cours d’eau concernés;
+- c. une évaluation du potentiel écologique des tronçons de cours d’eau subissant des atteintes graves et du degré de gravité de ces atteintes;
+- d. pour chaque centrale hydroélectrique portant gravement atteinte à la faune et à la flore indigènes et à leurs biotopes par les éclusées qu’elle provoque: les mesures d’assainissement envisageables, leur évaluation et les mesures qui devront probablement être prises, de même que des indications sur leur coordination dans l’ensemble du bassin versant;
+- e. pour les centrales hydroélectriques dans le cas desquelles les mesures d’assainissement qui devront probablement être prises en vertu de la let. d ne peuvent pas encore être fixées en raison de circonstances particulières: un délai au terme duquel les indications selon la let. d seront remises à l’OFEV.
 
-Étapes de la planification visant à assainir les éclusées
+<sup>2</sup> Ils remettent la planification adoptée à l’OFEV le 31 décembre 2014 au plus tard. Celle-ci comprend:
 
-1 Les cantons remettent le premier rapport intermédiaire à l’OFEV le 30 juin 2013
+- a. une liste des centrales hydroélectriques dont les détenteurs doivent prendre des mesures afin d’éliminer les atteintes graves portées à la faune et à la flore indigènes et à leurs biotopes par des éclusées, de même que la spécification des mesures d’assainissement prévues et des délais fixés pour leur planification et leur réalisation; les délais sont fixés selon l’urgence de l’assainissement;
+- b. des indications sur la coordination des mesures d’assainissement prévues dans le bassin versant du cours d’eau concerné avec d’autres mesures destinées à protéger les biotopes naturels et à assurer la protection contre les crues;
+- c. pour les centrales hydroélectriques dans le cas desquelles les mesures d’assainissement à prendre ne peuvent pas encore être fixées en raison de circonstances particulières: un délai au terme duquel le canton déterminera si des mesures d’assainissement s’imposent et, le cas échéant, lesquelles et dans quel délai elles devront être planifiées et réalisées.
 
-au plus tard. Ce rapport comprend:
-a.
+## 3 Etapes de la planification visant à assainir le régime de charriage
 
-la liste, pour chaque bassin versant, des centrales hydroélectriques existantes
-susceptibles de provoquer des variations de débit (centrales à accumulation
-et centrales en rivière);
+<sup>1</sup> Les cantons remettent le premier rapport intermédiaire à l’OFEV le 31 décembre 2013 au plus tard. Ce rapport comprend:
 
-b.
+- a. la désignation des tronçons de cours d’eau où une modification du régime de charriage porte gravement atteinte à la faune et à la flore indigènes, à leurs biotopes, au régime des eaux souterraines ou à la protection contre les crues;
+- b. une évaluation du potentiel écologique des tronçons de cours d’eau subissant des atteintes graves et du degré de gravité de ces atteintes;
+- c. une liste de toutes les centrales hydroélectriques sises sur les tronçons de cours d’eau subissant des atteintes graves et des autres installations provoquant des atteintes graves dans les tronçons de cours d’eau visés à la let. a;
+- d. une liste des installations dont les détenteurs seront sans doute appelés à prendre des mesures d’assainissement, avec des indications sur la faisabilité des mesures d’assainissement et sur la coordination de ces mesures dans le bassin versant.
 
-des indications sur les centrales hydroélectriques portant gravement atteinte
-à la faune et à la flore indigènes et à leurs biotopes par les éclusées qu’elles
-provoquent, de même que sur les tronçons de cours d’eau concernés;
+<sup>2</sup> Ils remettent leur planification à l’OFEV le 31 décembre 2014 au plus tard. Celle-ci comprend:
 
-c.
-
-une évaluation du potentiel écologique des tronçons de cours d’eau subissant
-des atteintes graves et du degré de gravité de ces atteintes;
-
-d.
-
-pour chaque centrale hydroélectrique portant gravement atteinte à la faune et
-à la flore indigènes et à leurs biotopes par les éclusées qu’elle provoque: les
-mesures d’assainissement envisageables, leur évaluation et les mesures qui
-devront probablement être prises, de même que des indications sur leur
-coordination dans l’ensemble du bassin versant;
-
-e.
-
-pour les centrales hydroélectriques dans le cas desquelles les mesures
-d’assainissement qui devront probablement être prises en vertu de la let. d
-ne peuvent pas encore être fixées en raison de circonstances particulières:
-un délai au terme duquel les indications selon la let. d seront remises à
-l’OFEV.
-
-2 Ils remettent la planification adoptée à l’OFEV le 31 décembre 2014 au plus tard.
-
-Celle-ci comprend:
-a.
-
-127
-
-74
-
-une liste des centrales hydroélectriques dont les détenteurs doivent prendre
-des mesures afin d’éliminer les atteintes graves portées à la faune et à la
-Introduite par le ch. II al. 2 de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-
-Protection des eaux. O
-
-814.201
-
-flore indigènes et à leurs biotopes par des éclusées, de même que la spécification des mesures d’assainissement prévues et des délais fixés pour leur
-planification et leur réalisation; les délais sont fixés selon l’urgence de
-l’assainissement;
-b.
-
-des indications sur la coordination des mesures d’assainissement prévues
-dans le bassin versant du cours d’eau concerné avec d’autres mesures destinées à protéger les biotopes naturels et à assurer la protection contre les
-crues;
-
-c.
-
-pour les centrales hydroélectriques dans le cas desquelles les mesures
-d’assainissement à prendre ne peuvent pas encore être fixées en raison de
-circonstances particulières: un délai au terme duquel le canton déterminera si
-des mesures d’assainissement s’imposent et, le cas échéant, lesquelles et
-dans quel délai elles devront être planifiées et réalisées.
-
-3
-
-Étapes de la planification visant à assainir le régime de charriage
-
-1 Les cantons remettent le premier rapport intermédiaire à l’OFEV le 31 décembre
-
-2013 au plus tard. Ce rapport comprend:
-a.
-
-la désignation des tronçons de cours d’eau où une modification du régime de
-charriage porte gravement atteinte à la faune et à la flore indigènes, à leurs
-biotopes, au régime des eaux souterraines ou à la protection contre les crues;
-
-b.
-
-une évaluation du potentiel écologique des tronçons de cours d’eau subissant
-des atteintes graves et du degré de gravité de ces atteintes;
-
-c.
-
-une liste de toutes les centrales hydroélectriques sises sur les tronçons de
-cours d’eau subissant des atteintes graves et des autres installations provoquant des atteintes graves dans les tronçons de cours d’eau visés à la let. a;
-
-d.
-
-une liste des installations dont les détenteurs seront sans doute appelés à
-prendre des mesures d’assainissement, avec des indications sur la faisabilité
-des mesures d’assainissement et sur la coordination de ces mesures dans le
-bassin versant.
-
-2 Ils remettent leur planification à l’OFEV le 31 décembre 2014 au plus tard. Celle-
-
-ci comprend:
-a.
-
-une liste des installations dont les détenteurs doivent prendre des mesures
-pour remédier aux atteintes graves que la modification du régime de charriage porte à la faune et à la flore indigènes, à leurs biotopes, au régime des
-eaux souterraines ou à la protection contre les crues, de même que les délais
-fixés pour la planification et la réalisation des mesures prévues; les délais
-sont fixés selon l’urgence de l’assainissement;
-
-b.
-
-des indications sur la manière dont l’assainissement du régime de charriage
-prend en compte d’autres mesures destinées à protéger les biotopes naturels
-et à assurer la protection contre les crues;
-
-c.
-
-pour les installations dans le cas desquelles la nécessité de mesures d’assainissement ne peut encore être déterminée en raison de circonstances parti75
-
-814.201
-
-Protection de l’équilibre écologique
-
-culières: un délai au terme duquel le canton déterminera si des mesures
-d’assainissement s’imposent et, le cas échéant, lesquelles et dans quel délai
-elles devront être planifiées et réalisées.
-
-76
-
-814.201
-
-Protection des eaux. O
+- a. une liste des installations dont les détenteurs doivent prendre des mesures pour remédier aux atteintes graves que la modification du régime de charriage porte à la faune et à la flore indigènes, à leurs biotopes, au régime des eaux souterraines ou à la protection contre les crues, de même que les délais fixés pour la planification et la réalisation des mesures prévues; les délais sont fixés selon l’urgence de l’assainissement;
+- b. des indications sur la manière dont l’assainissement du régime de charriage prend en compte d’autres mesures destinées à protéger les biotopes naturels et à assurer la protection contre les crues;
+- c. pour les installations dans le cas desquelles la nécessité de mesures d’assainissement ne peut encore être déterminée en raison de circonstances particulières: un délai au terme duquel le canton déterminera si des mesures d’assainissement s’imposent et, le cas échéant, lesquelles et dans quel délai elles devront être planifiées et réalisées.
 
 Annexe 5
+
 (art. 62)
 
-Abrogation et modification du droit en vigueur
-1. Sont abrogés:
-a.
+# Abrogation et modification du droit en vigueur
 
-l’ordonnance générale du 19 juin 1972128 sur la protection des eaux;
+## 1.
 
-b.
+Sont abrogés:
 
-l’ordonnance du 8 décembre 1975129 sur le déversement des eaux usées;
+- a. l’ordonnance générale du 19 juin 1972[^122] sur la protection des eaux;
+- b. l’ordonnance du 8 décembre 1975[^123] sur le déversement des eaux usées;
+- c. l’ordonnance du 22 octobre 1981[^124] sur la représentation cartographique;
+- d. le règlement du 9 août 1972[^125] de la Commission fédérale de la protection des eaux.
 
-c.
+## 2. à 5. ...[^126]
 
-l’ordonnance du 22 octobre 1981130 sur la représentation cartographique;
-
-d.
-
-le règlement du 9 août 1972131 de la Commission fédérale de la protection
-des eaux.
-
-2. à 5. …132
-
-128
-129
-130
-131
-132
-
-[RO 1972 967, 1980 48, 1986 1254 ch. II 2, 1993 3022 ch. I, II, 1991 370 annexe ch. 6]
-[RO 1975 2403, 1989 2048, 1993 3022 ch. IV 5]
-[RO 1981 1738]
-[RO 1972 1737]
-Les mod. peuvent être consultées au RO 1998 2863.
-
-77
-
-814.201
-
-78
-
-Protection de l’équilibre écologique
+[^1]: RS 814.20
+[^2]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^5]: RS 814.12
+[^6]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^7]: Nouvelle teneur selon le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la mod. du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695).
+[^8]: Abrogée par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4791).
+[^9]: RS 814.12
+[^10]: RS 814.012
+[^11]: RS 531.32
+[^12]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4791).
+[^13]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 26 mars 2003, en vigueur depuis le 1er oct. 2006 (RO 2003 940).
+[^14]: Abrogé par l’annexe ch. 1 de l’O du 26 mars 2003, avec effet au 1er oct. 2006 (RO 2003 940).
+[^15]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4291).
+[^16]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4791).
+[^17]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4791).
+[^18]: Abrogé par l’annexe 3 ch. II 4 de l’O du 22 juin 2005 sur les mouvements de déchets, avec effet au 1er janv. 2006 (RO 2005 4199).
+[^19]: Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^20]: Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^21]: Abrogé par l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, avec effet au 1er janv. 2014 (RO 2013 4145).
+[^22]: Nouvelle teneur selon le ch. II de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5881).
+[^23]: Nouvelle teneur selon le ch. III de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2407). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^24]: Introduite par le ch. III de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2407). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^25]: Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^26]: Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^27]: Abrogés par l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, avec effet au 1er janv. 2014 (RO 2013 4145).
+[^28]: Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^29]: Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^30]: Nouvelle teneur selon le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la modification du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^32]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4291).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4291).
+[^34]: Introduite par le ch. I de l’O du 18 oct. 2006 (RO 2006 4291). Nouvelle teneur selon l’annexe 9 ch. 4 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^35]: Introduite par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4291).
+[^36]: Introduite par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4291).
+[^37]: Introduite par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4291).
+[^38]: Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4291).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^40]: RS 451
+[^41]: RS 923.0
+[^42]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^43]: Nouvelle teneur selon le ch. I 1 de l’O du 29 juin 2011 sur des adaptations d’O dans le domaine de l'environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^45]: Introduite par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955). Voir aussi les disp. trans. de cette mod., à la fin du texte.
+[^46]: Nouvelle expression selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585). Il a été tenu compte de cette mod. dans tout le texte.
+[^47]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
+[^48]: Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
+[^49]: Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
+[^50]: Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^52]: RS 910.91
+[^53]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^54]: RS 910.13
+[^55]: Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^56]: Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
+[^57]: Introduit par le ch. I de l’O du 4 nov. 2015 (RO 2015 4791). Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
+[^58]: RS 700.1
+[^59]: Nouvelle teneur selon le ch. I 4 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
+[^60]: Introduite par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^61]: RS 730.01
+[^62]: Nouvelle teneur de la phrase selon l’annexe 7 ch. II 2 de l’O du 1er nov. 2017 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6889).
+[^63]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^64]: Abrogé par le ch. I de l’O du 4 mai 2011, avec effet au 1er juin 2011 (RO 2011 1955).
+[^65]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^66]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^67]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^68]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^69]: RS 730.01
+[^70]: Nouvelle teneur de la phrase selon l’annexe 7 ch. II 2 de l’O du 1er nov. 2017 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6889).
+[^71]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^72]: Abrogé par le ch. I de l’O du 4 mai 2011, avec effet au 1er juin 2011 (RO 2011 1955).
+[^73]: Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
+[^74]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^77]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^78]: RS 814.01
+[^79]: RS 822.11
+[^80]: RS 832.20
+[^81]: Les normes peuvent être obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch
+[^82]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^83]: Introduit par l’annexe 2 ch. 7 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^84]: RS 510.620
+[^85]: Abrogé par le ch. II 2 de l’O du 12 août 2015, avec effet au 1er oct. 2015 (RO 2015 2903).
+[^86]: Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^88]: FF 1993 III 873
+[^89]: [RO 1965 395, 1979 93 art. 2. RO 2003 1934 art. 19 ch. 1 let. a]. Voir actuellement la conv. du 12 avril 1999 pour la protection du Rhin (RS 0.814.284).
+[^90]: [RO 1979 96, 1983 323, 1989 161. RO 2003 1934 art. 19 ch. 1 let. c]
+[^91]: Introduit par le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
+[^92]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
+[^94]: Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^96]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^97]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^98]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^99]: RS 721.100
+[^100]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^101]: Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^104]: RS 616.1
+[^105]: Introduite par le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^106]: RS 616.1
+[^107]: RO 2006 4291
+[^108]: RO 2011 1955
+[^109]: Nouvelle teneur selon le ch. I 1 de l’O du 17 avr. 2019 sur les adaptations d’ordonnances au développement des conventions-programmes dans le domaine de l’environnement pour la période 2020-2024, en vigueur depuis le 1er janv. 2020 (RO 2019 1487).
+[^110]: RO 2011 2407
+[^111]: RO 2015 4791
+[^112]: Un EH correspond à une charge polluante organique biologiquement dégradable déterminée par une demande biochimique en oxygène de 60 g O2/jour pendant 5 jours.
+[^113]: Entre en vigueur le 1er janv. 2028 (RO 2019 1489).
+[^114]: Commande: Office fédéral de l’environnement, 3003 Berne
+[^115]: RS 814.81
+[^116]: RS 746.1
+[^117]: RS 734.1
+[^118]: RS 734.2
+[^119]: RS 746.1
+[^120]: RS 734.1
+[^121]: RS 734.2
+[^122]: [RO 1972 967, 1980 48, 1986 1254 ch. II 2, 1993 3022 ch. I, II, 1991 370 annexe ch. 6]
+[^123]: [RO 1975 2403, 1989 2048, 1993 3022 ch. IV 5]
+[^124]: [RO 1981 1738]
+[^125]: [RO 1972 1737]
+[^126]: Les mod. peuvent être consultées au RO 1998 2863.
