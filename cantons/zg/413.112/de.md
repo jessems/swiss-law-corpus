@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.112"
 title: "Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/112495/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20847"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Ausführungsbestimmungen 2 zum Einführungsgesetz
 Berufsbildung (Regelung des Qualifikationsverfahrens)
-Vom 30. Mai 2008 (Stand 1. Januar 2020)
+Vom 30. Mai 2008 (Stand 1. Januar 2021)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August
@@ -206,10 +206,12 @@ Regierungsrat festgelegt. Berufsfachschul-Lehrpersonen, die im Rahmen ihres Arbe
 § 21
 Materialkosten
 1
-Das der Kandidatin oder dem Kandidaten von der Prüfungsorganisation
-zur Verfügung gestellte Prüfungsmaterial wird den Lehrbetrieben in Rechnung gestellt, sofern ein Betrag von Fr. 20.– überschritten wird. *
+Die Kosten des von der Prüfungsorganisation und den Lehrbetrieben zur
+Verfügung gestellten Materials werden durch das Amt für Berufsbildung
+übernommen. *
 2
-Personen ohne Lehrvertrag werden die Materialkosten gemäss Abs. 1 direkt in Rechnung gestellt.
+…*
+
 5
 
 413.112
@@ -222,8 +224,7 @@ Kosten. *
 Mietkosten
 1
 Die der Prüfungsorganisation für die Benutzung von Räumlichkeiten in
-Rechnung gestellten Mietkosten werden den Lehrbetrieben weiterverrechnet, sofern ein Betrag von Fr. 20.– pro Kandidatin/Kandidat überschritten
-wird.
+Rechnung gestellten Mietkosten übernimmt das Amt für Berufsbildung. *
 § 22
 Wiederholung des Qualifikationsverfahrens
 1
@@ -269,6 +270,9 @@ Beschluss
 28.11.2019
 28.11.2019
 28.11.2019
+14.12.2020
+14.12.2020
+14.12.2020
 
 Inkrafttreten
 01.06.2008
@@ -279,6 +283,9 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -289,6 +296,9 @@ Erlass
 § 21 Abs. 3
 § 25
 § 26
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 21a Abs. 1
 
 Änderung
 Erstfassung
@@ -299,6 +309,9 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+geändert
+aufgehoben
+geändert
 
 GS Fundstelle
 GS 29, 763
@@ -309,6 +322,9 @@ GS 2019/065
 GS 2019/065
 GS 2019/065
 GS 2019/065
+GS 2020/096
+GS 2020/096
+GS 2020/096
 
 7
 
@@ -320,8 +336,11 @@ Erlass
 § 2 Abs. 1
 § 6 Abs. 1
 § 21 Abs. 1
+§ 21 Abs. 1
+§ 21 Abs. 2
 § 21 Abs. 3
 § 21a
+§ 21a Abs. 1
 § 25
 § 26
 
@@ -332,8 +351,11 @@ Beschluss
 28.11.2019
 28.11.2019
 28.05.2015
+14.12.2020
+14.12.2020
 28.11.2019
 28.05.2015
+14.12.2020
 28.11.2019
 28.11.2019
 
@@ -342,8 +364,11 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.08.2016
+01.01.2021
+01.01.2021
 01.01.2020
 01.08.2016
+01.01.2021
 01.01.2020
 01.01.2020
 
@@ -352,8 +377,11 @@ Erstfassung
 aufgehoben
 geändert
 geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 
@@ -362,7 +390,10 @@ GS 29, 763
 GS 2019/065
 GS 2019/065
 GS 2015/023
+GS 2020/096
+GS 2020/096
 GS 2019/065
 GS 2015/023
+GS 2020/096
 GS 2019/065
 GS 2019/065
