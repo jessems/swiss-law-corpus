@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/191664/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3217"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation und die Geschäftsführung des
 Landrats (Landratsgesetz)
-Vom 21. November 1994 (Stand 1. Januar 2018)
+Vom 21. November 1994 (Stand 1. Januar 2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Abs. 1 der Kantonsverfassung1),
@@ -424,7 +424,7 @@ Die Fraktionen erörtern die Ratsgeschäfte, bereiten die Wahlen vor und unterbr
 Vertretung
 1
 Die Fraktionen werden im Verhältnis zu ihrer Stärke berücksichtigt: *
-a. * bei der Wahl der Geschäftsleitungsmitglieder;
+a. * …
 b. * bei der Wahl der Präsidien, des Vizepräsidiums sowie der übrigen Mitglieder der Kommissionen.
 2
 Fraktionen, die aufgrund ihrer Mitgliederzahl keinen proportionalen Anspruch
@@ -2704,6 +2704,26 @@ Inhalt geändert
 
 GS 2017.083
 
+22.10.2020
+
+01.01.2021
+
+§ 27 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2021.001
+
+22.10.2020
+
+01.01.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.001
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -3180,6 +3200,16 @@ geändert
 
 GS 2014.099
 
+§ 27 Abs. 1, lit. a.
+
+22.10.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2021.001
+
 § 27 Abs. 1, lit. b.
 
 10.04.2014
@@ -3520,16 +3550,6 @@ eingefügt
 
 GS 37.382
 
-§ 46 Abs. 4
-
-01.06.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.063
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -3546,6 +3566,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 46 Abs. 4
+
+01.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.063
 
 § 46a
 
@@ -3947,16 +3977,6 @@ eingefügt
 
 GS 2014.099
 
-§ 62 Abs. 1, lit. a.
-
-28.10.2010
-
-01.07.2011
-
-geändert
-
-GS 37.382
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -3973,6 +3993,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 62 Abs. 1, lit. a.
+
+28.10.2010
+
+01.07.2011
+
+geändert
+
+GS 37.382
 
 § 62 Abs. 1, lit. a.
 
@@ -4214,6 +4244,16 @@ Inhalt geändert
 
 GS 2017.083
 
+Anhang 1
+
+22.10.2020
+
+01.01.2021
+
+Inhalt geändert
+
+GS 2021.001
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -4231,7 +4271,7 @@ GS-Nr.
 
 32.58
 
-Erlassdatum 21. November 1994 (Tr. 2); LRV 1991-294
+Erlassdatum 21.11.1994 (Tr. 2, LRV 91/294)
 In Kraft seit
 
 1. Juli 1995
@@ -4245,110 +4285,85 @@ Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+22.10.2020 2021.001
 
-28.09.2017
+01.01.2021 2015/203, Streichung Proporz
 
-2017.083
+28.09.2017 2017.083
 
-01.01.2018
+01.01.2018 2017/007, RVOG
 
-LRV 2017-007
+15.06.2017 2017.077
 
-15.06.2017
+01.01.2018 2016/212, Gesetz über die
+Beteiligungen
 
-2017.077
+01.06.2017 2017.063
 
-01.01.2018
+01.01.2018 2015/435, Stärkung finanzielle
+Steuerung
 
-LRV 2016-212
+10.04.2014 2014.099
 
-01.06.2017
-
-2017.063
-
-01.01.2018
-
-LRV 2015-435
-
-10.04.2014
-
-2014.099
-
-01.07.2015
-
-LRV 2012/018
+01.07.2015 2012/018, Parlamentsreform und
+Beteiligungssteuerung
 
 03.11.2011
 
 37.819
 
-15.02.2012
-
-wg. Behördenvereinbarung mit BS
+15.02.2012 2011/195, Behördenvereinbarung mit
+BS
 
 10.02.2011
 
 37.1165
 
-01.01.2013
-
-wg. G Informations- und Datenschutz
+01.01.2013 2010/199, IDG
 
 28.10.2010
 
 37.382
 
-01.07.2011
-
-wg. Berichtswesen
+01.07.2011 2010/033, Optimierung
+Planungsinstrumente/Berichtswesen
 
 12.03.2009
 
 37.85
 
-01.01.2011
-
-mit EG StPO
+01.01.2011 2008/148, EG StPO
 
 10.12.2008
 
 36.1117
 
-01.07.2009
-
-LRV 2008-052
+01.07.2009 2008/052, Finanzkontrollgesetz
 
 07.02.2002
 
 34.514
 
-01.07.2002
-
-LRV 2001/295
+01.07.2002 2001/295, Mitwirkungsrechte Kanton
 
 20.09.2001
 
 34.328
 
-01.01.2002
-
-LRV 2001/182
+01.01.2002 2001/182, Wirkungsorientierte
+Verwaltungsführung
 
 22.02.2001
 
 34.181
 
-01.04.2002
-
-LRV 2000/090
+01.04.2002 2000/090, Weiterführung
+Gerichtsreform
 
 05.02.1998
 
 33.207
 
-01.07.1998
-
-LRV 1996/272
+01.07.1998 1996/272, Ausstandspflicht
