@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.800"
 title: "Ausführungsbestimmungen von IWB Industrielle Werke Basel betreffend die Abgabe von Trinkwasser"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189175/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/223005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4257"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ausführungsbestimmungen von IWB Industrielle Werke Basel betreffend
 die Abgabe von Trinkwasser
 1) 2)
 
-Vom 28. November 2011 (Stand 1. Juli 2020)
+Vom 28. November 2011 (Stand 1. Januar 2021)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. a des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 3),
@@ -174,9 +174,11 @@ III. 3. Änderung des Versorgungsnetzes
 IWB erweitert oder ändert ihre Anlagen nur unter der Voraussetzung, dass 23)
 a)
 keine überwiegenden öffentlichen Interessen entgegenstehen,
-b) genügend Trinkwasser vorhanden ist und
-c) 24) es sich wirtschaftlich rechtfertigen lässt oder wenn eine Interessentin oder ein Interessent für
-die Kosten aufkommt, die voraussichtlich durch Gebühren nicht gedeckt werden können.
+b)
+genügend Trinkwasser vorhanden ist und
+c) 24)
+es sich wirtschaftlich rechtfertigen lässt oder wenn eine Interessentin oder ein Interessent
+für die Kosten aufkommt, die voraussichtlich durch Gebühren nicht gedeckt werden können.
 
 18)
 19)
@@ -793,10 +795,12 @@ VIII. 4. Einschränkung der Lieferung von Trinkwasser
 IWB kann die Wasserlieferung in folgenden Fällen einschränken oder vorübergehend einstellen: 104)
 a)
 Ausführung von Unterhalts- und Erweiterungsarbeiten;
-b) Betriebsstörungen;
+b)
+Betriebsstörungen;
 c)
 Mangel an Trinkwasser;
-d) höhere Gewalt;
+d)
+höhere Gewalt;
 e)
 andere aussergewöhnliche Ereignisse.
 
@@ -836,15 +840,17 @@ VIII. 5. Verweigerung der Lieferung von Trinkwasser
 
 IWB kann die Lieferung von Trinkwasser in folgenden Fällen verweigern: 105)
 a)
-wenn die Benützerinnen oder der Benützer trotz Ermahnung Einrichtungen verwendet, die
-den geltenden Vorschriften nicht entsprechen;
+wenn die Benützerinnen oder der Benützer trotz Ermahnung Einrichtungen verwendet,
+die den geltenden Vorschriften nicht entsprechen;
 106)
-b) wenn die Benützerin oder der Benützer rechtswidrig Trinkwasser bezieht;
-c) 107) wenn IWB oder ihren Beauftragten trotz Ermahnung der durch diese Ausführungsbestimmungen geregelte Zutritt, insbesondere zu den Messeinrichtungen und Hausinstallationen,
-verweigert oder verunmöglicht wird;
-d) wenn nach der zweiten Mahnung eine rechtskräftig festgesetzte Gebühr nicht bezahlt wird,
-sofern die Einstellung der Lieferung für Dritte, die in keinem Benützungsverhältnis zu den
-IWB stehen, keine unzumutbare Härte bedeutet;
+b)
+wenn die Benützerin oder der Benützer rechtswidrig Trinkwasser bezieht;
+c) 107)
+wenn IWB oder ihren Beauftragten trotz Ermahnung der durch diese Ausführungsbestimmungen geregelte Zutritt, insbesondere zu den Messeinrichtungen und Hausinstallationen, verweigert oder verunmöglicht wird;
+d)
+wenn nach der zweiten Mahnung eine rechtskräftig festgesetzte Gebühr nicht bezahlt
+wird, sofern die Einstellung der Lieferung für Dritte, die in keinem Benützungsverhältnis
+zu den IWB stehen, keine unzumutbare Härte bedeutet;
 e)
 wenn die Sicherheitsleistung gemäss § 49 Abs. 8 nicht geleistet wird.
 
@@ -943,7 +949,8 @@ Die öffentlichen Brunnen werden in der Regel auf Allmend aufgestellt.
 3
 Die öffentlichen Brunnen mit den dazugehörenden Einrichtungen sind Eigentum des Kantons.
 4
-IWB erhebt auf ihre Gebühren für den Bezug von Trinkwasser einen Zuschlag, der die Aufwendungen der öffentlichen Brunnen deckt. 118)
+IWB erhebt auf ihre Gebühren für den Bezug von Trinkwasser einen kostendeckenden verbrauchsab hängigen Zuschlag, der die Aufwendungen der öffentlichen Brunnen deckt. Die Höhe des Zuschlages
+ergibt sich aus dem Gebührentarif der IWB Industrielle Werke Basel betreffend Wasser vom 9. Februar 2018. Allfällige Über- oder Unterdeckungen der Einnahmen aus dem Zuschlag werden den Kundinnen und Kunden über eine Rechnungsperiode von drei Jahren gutgeschrieben oder belastet. 118)
 1
 
 113)
@@ -958,7 +965,7 @@ Fassung vom 20. Juni 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
 Fassung vom 20. Juni 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
 Fassung vom 20. Juni 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
 Fassung vom 20. Juni 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
-Fassung vom 20. Juni 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
+Fassung vom 23. Oktober 2020, in Kraft seit 1. Januar 2021 (KB 02.01.2021)
 
 14
 
@@ -970,8 +977,8 @@ X. 2. In den Gemeinden Bettingen und Riehen
 § 61
 Die beiden Gemeinden Bettingen und Riehen sind für ihre öffentlichen Brunnen selbst verantwortlich.
 2
-Die Gemeinden Bettingen und Riehen erhalten entsprechend dem Trinkwasserverbrauch in ihrem
-Gebiet den von IWB gemäss § 60 Abs. 4 erhobenen Gebührenzuschlag zurück. Die Einzelheiten wer den zwischen IWB und den Gemeinden Bettingen und Riehen geregelt. 119)
+Die in den Gemeinden Bettingen und Riehen für die öffentlichen Brunnen erhobenen Zuschläge wer den von IWB an die Gemeinden Bettingen und Riehen zurückerstattet. Die Einzelheiten dazu werden
+zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen oder Riehen bilateral geregelt. 119)
 1
 
 XI. Installationsbewilligungen
@@ -993,10 +1000,12 @@ XI. 2. Erlöschen der Installationsbewilligung
 1
 
 Eine von IWB erteilte Installationsbewilligung erlischt: 122)
-a) 123) wenn das Unternehmen seine Geschäftstätigkeit einstellt;
-b) 124) wenn eine der Voraussetzungen, die für die Erteilung massgebend waren, dahingefallen ist,
-insbesondere wenn die Person, welche über die erforderlichen Fachkenntnisse verfügt hat,
-aus dem Unternehmen ausscheidet.
+a) 123)
+wenn das Unternehmen seine Geschäftstätigkeit einstellt;
+b) 124)
+wenn eine der Voraussetzungen, die für die Erteilung massgebend waren, dahingefallen
+ist, insbesondere wenn die Person, welche über die erforderlichen Fachkenntnisse verfügt
+hat, aus dem Unternehmen ausscheidet.
 
 XI. 3. Entzug der Installationsbewilligung
 § 64
@@ -1013,7 +1022,7 @@ Dritten ausgeführte Arbeiten unter ihrem Namen meldet. 125)
 124)
 125)
 
-Fassung vom 20. Juni 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
+Fassung vom 23. Oktober 2020, in Kraft seit 1. Januar 2021 (KB 02.01.2021)
 Fassung vom 20. Juni 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
 Fassung vom 20. Juni 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
@@ -1051,7 +1060,6 @@ XII. 2. Ergänzende Vorschriften
 IWB kann für bestimmte Wasseranwendungen zusätzliche Vorschriften erlassen. 129)
 
 XIII. Schlussbestimmungen
-
 Diese Ausführungsbestimmungen sind zu publizieren; sie werden am 1. Januar 2012 wirksam. 130) Die
 Gebührentarife im Anhang sind gemäss § 28 Abs. 5 IWB-Gesetz vom Regierungsrat zu genehmigen.
 
