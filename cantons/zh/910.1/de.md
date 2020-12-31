@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "910.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/125284/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22453"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ dienen hat; er soll in diesem Rahmen rationell bewirtschaftet werden.
 Schuldirektoren und die Hauptlehrer nach den Bestimmungen des Lehrerschaft
 Personalgesetzes7 an.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 1
 
@@ -62,10 +62,9 @@ e. Schulordnung
 
 § 7. Die zuständige Direktion erlässt für jede Schule eine Schulordnung.
 
-Stipendien
+Ausbildungsbeiträge
 
-§ 8. 1 Die Bestimmungen über die Stipendien im beruflichen
-Bildungswesen10 gelten sinngemäss im landwirtschaftlichen Bildungswesen.
+§ 8. 1 Die Bestimmungen über die Ausbildungsbeiträge der Bildungsgesetzgebung gelten sinngemäss im landwirtschaftlichen Bildungswesen.48
 2 Schul- und Kostgeld können Schülern erlassen werden, sofern sie
 und ihre nächsten Angehörigen zur Bezahlung nicht in der Lage sind.
 
@@ -136,7 +135,7 @@ einen Abschluss wie bei den Bäuerinnenschulen ermöglichen.
 rung besonderer Fachprüfungen für Bäuerinnen und über die Abgabe
 eines kantonalen Fachausweises erlassen.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 3
 
@@ -224,7 +223,7 @@ die Aufnahme ins Herdebuch und für die Prämierung an kantonalen45
 oder kantonal45 unterstützten Schauen erfolgt ausschliesslich durch
 Kommissionsmitglieder.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 5
 
@@ -315,7 +314,7 @@ und Ausstellungsmärkte,
 c. an weitere Massnahmen und Einrichtungen zur Förderung der
 Rindviehzucht und des Viehabsatzes.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 7
 
@@ -398,7 +397,7 @@ lungen und für ihre erstinstanzlichen Entscheide werden Genossen- des Verfahren
 schaften und Grundeigentümer nicht mit Kosten und Gebühren belastet.
 2 Für Amtshandlungen, die mit der Durchführung von Verbesserungsmassnahmen zusammenhängen, werden keine Notariats- und
 Grundbuchgebühren erhoben.
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 9
 
@@ -472,7 +471,7 @@ ihre gesetzlichen und statutarischen Aufgaben erfüllt hat und der Unterhalt ers
 3 Sie bedarf der Zustimmung der Behörde, welche die Statuten
 genehmigt hat.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 11
 
@@ -554,7 +553,7 @@ chenden Vorschriften für die Gemeindebehörden.
 für die Versammlungen der beteiligten Grundeigentümer, welche vor
 oder zur Gründung einer Genossenschaft durchzuführen sind.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 13
 
@@ -640,7 +639,7 @@ einem Mehrheitsbeschluss nicht zugestimmt haben, als Kläger gegenüber den Zust
 und des Vorstands kann beim Bezirksrat Rekurs erhoben werden,
 sofern kein anderes Verfahren vorgesehen ist.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 15
 
@@ -720,7 +719,7 @@ eigentümer durchgeführt.
 anordnen, auch wenn ein ablehnender Beschluss der Grundeigentümer vorausgegangen ist. Dabei ist im Feld nach Möglichkeit eine
 vereinfachte Zusammenlegung durchzuführen.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 17
 
@@ -819,7 +818,7 @@ gemeinsame
 hinaus beschafft sich die Genossenschaft das erforderliche Land durch für
 Anlagen
 einen allgemeinen Abzug vom Wert des alten Bestands der Grundeigentümer.
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 19
 
@@ -913,7 +912,7 @@ Subventionen ausrichten:
 a. an die Kosten der Landumlegung 50% der beitragsberechtigten
 Ausgaben,
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 21
 
@@ -997,7 +996,7 @@ die Unterhaltskosten.
 2 Die Unterhaltsorganisation regelt den Unterhalt und die Benützung der bestehenden sowie den Bau neuer Anlagen in einer Unterhaltsordnung, welche vom Regierungsrat zu genehmigen ist.
 3 . . .46
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 23
 
@@ -1081,7 +1080,7 @@ entsprechend zu unterhalten.
 2 Die Aufsichtsbehörde wacht über den Unterhalt; sie lässt die erforderlichen Arbeiten nötigenfalls auf Kosten der Säumigen ausführen.
 3 Für Beschlüsse über den Unterhalt von Flurwegen genügt die
 Mehrheit der Beteiligten.
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 25
 
@@ -1162,7 +1161,7 @@ an die §§ 45–107.
 § 119. 1 Die Grundeigentümer im Beizugsgebiet sind gegen Ent- Landschädigung des Verkehrswerts zur Abtretung des für Wege und Grä- beschaffung
 ben erforderlichen Landes verpflichtet.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 27
 
@@ -1244,7 +1243,7 @@ unmittelbar selbst bewirtschaften.
 übrigen Betrieb ein landwirtschaftlicher Pachtvertrag von gleicher
 Dauer abgeschlossen wird.45
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 29
 
@@ -1337,7 +1336,7 @@ durch den eidgenössischen Produktionskataster bestimmt.
 
 Bergkommission
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 31
 
@@ -1428,7 +1427,7 @@ von 30 Jahren seit der Schlusszahlung.
 Bodenverbesseder Zerstörung wieder herzustellen.
 rungsanlagen
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 33
 
@@ -1518,7 +1517,7 @@ Vierter Abschnitt: Pflanzenschutz, Elementarschäden
 § 159. Der Kanton45 fördert Massnahmen gegen Schäden, welche Grundsatz
 die landwirtschaftliche Produktion bedrohen.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 35
 
@@ -1613,7 +1612,7 @@ anstalten empfohlen werden,
 c. die Aufwendungen der Gemeinden bei der Durchführung und
 Überwachung der Massnahmen; die Gemeinden können die Grundeigentümer oder Pächter mit den Restkosten belasten.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 37
 
@@ -1703,7 +1702,7 @@ menhang mit einer Bodenverbesserungsmassnahme zur Vermessung oder Beseitivon
 oder Aussteckung angebracht worden sind, vorsätzlich beschädigt oder gung
 Absteckungen
 beseitigt, wird durch das Statthalteramt mit Busse bis zu Fr. 500 bestraft.
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 39
 
@@ -1799,20 +1798,20 @@ seit 1. Januar 1991 (OS 51, 350).
 seit 1. Januar 1991 (OS 51, 350).
 27 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
 1990.
-28 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
-1990 (OS 52, 558).
 2
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 41
 
 910.1
-29
+28
 
 Landwirtschaftsgesetz (LG)
 
 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
+1990 (OS 52, 558).
+29 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
 1994 (OS 52, 558).
 30 Heute 30 Tage gemäss Verwaltungsrechtspflegegesetz in der Fassung vom
 8. Juni 1997 (OS 54, 268).
@@ -1846,6 +1845,20 @@ Kraft seit 1. Mai 2014.
 seit 1. Mai 2014.
 46 Aufgehoben durch G vom 28. Oktober 2013 (OS 69, 197; ABl 2012, 632). In
 Kraft seit 1. Mai 2014.
-47 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 
 42
+
+Landwirtschaftsgesetz (LG)
+
+910.1
+
+47
+
+Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+48 Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich von
+Ausbildungsbeiträgen (Stipendienreform) vom 27. April 2015 (OS 71, 483;
+ABl 2015-02-20). In Kraft seit 1. Januar 2021 (OS 75, 425).
+
+1. 1. 21 - 111
+
+43
