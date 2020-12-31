@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/190012/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -132,8 +132,7 @@ j) Wasserwirtschaft
 k) Denkmalpflege und Archäologie
 l) Energie
 m) ... 55)
-2
-Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
+2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
 a) Sekretariat (mit Rechtsdienst und Energiefachstelle) 46)
 b) … 47)
 c) … 24)
@@ -148,10 +147,7 @@ j) Amt für Denkmalpflege und Archäologie 50)
 Dem Baudepartement werden zugeordnet: 7)
 a) Elektrizitätswerk des Kantons Schaffhausen AG
 b) … 61)
-§ 4 3)
-1 Der Aufgabenbereich des Volkswirtschaftsdepartementes um- Volkswirtschaftsdepartement
-fasst:
-a) Industrie, Gewerbe und Arbeit
+
 Schaffhauser Rechtsbuch 1997
 
 1/2021
@@ -160,8 +156,15 @@ Schaffhauser Rechtsbuch 1997
 
 172.101
 
+Volkswirtschaftsdepartement
+
+4
+
 Organisationsverordnung
 
+§ 4 3)
+Der Aufgabenbereich des Volkswirtschaftsdepartementes umfasst:
+a) Industrie, Gewerbe und Arbeit
 b) Wirtschaftsförderung
 c) Landwirtschaft
 d) Tourismus
@@ -183,8 +186,7 @@ r) Aufsicht über die Stiftungen 22)
 s) Statistik
 t) Datenschutz
 u) Öffentliche Beurkundungen 39)
-2
-Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
+2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
 Anstalten gebildet:
 a) Sekretariat
 b) Wirtschaftsamt
@@ -197,14 +199,13 @@ h) Grundbuchamt/Notariat 48)
 i) Amt für Grundstückschätzungen
 j) Amt für Geoinformation 44)
 k) Handelsregisteramt 48)
-3 Dem Volkswirtschaftsdepartement werden zugeordnet:
+3
+Dem Volkswirtschaftsdepartement werden zugeordnet:
 a) Schaffhauser Kantonalbank
 b) … 27)
 c) Bauernkreditkasse
 d) Aufsichtsstelle über den Datenschutz
-e) Wirtschaftsförderungsstelle
-
-4
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -212,10 +213,11 @@ Organisationsverordnung
 
 172.101
 
+e) Wirtschaftsförderungsstelle
+f) Pensionskasse Schaffhausen 64)
 § 5 3)
-1
-FinanzDer Aufgabenbereich des Finanzdepartementes umfasst:
-departement
+1 Der Aufgabenbereich des Finanzdepartementes umfasst:
+Finanzdepartement
 a) Finanzverwaltung
 b) Finanzkontrolle
 c) Steuern
@@ -242,7 +244,7 @@ h) Amt für Bevölkerungsschutz und Armee 59)
 i) Feuerpolizei 14)
 j) … 37)
 3 Dem Finanzdepartement werden zugeordnet:
-a) Kantonale Pensionskasse Schaffhausen
+a) … 65)
 b) Gebäudeversicherung
 c) Finanzkontrolle 10)
 d) … 60)
@@ -255,24 +257,28 @@ Ergänzende Bestimmungen
 § 5a 6)
 Die Staatskanzlei (inkl. Staatsarchiv) ist dem Departement des je- Staatskanzlei
 weiligen Regierungspräsidenten zugeordnet.
-§ 6
-Die Aufgaben des Umweltschutzes werden entsprechend der vom Umweltschutz
-Regierungsrat festgelegten Umweltschutzorganisation wahrgenommen.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2020
+1/2021
 
 5
 
 172.101
+
+Organisationsverordnung
+
+Umweltschutz
+
+§ 6
+Die Aufgaben des Umweltschutzes werden entsprechend der vom
+Regierungsrat festgelegten Umweltschutzorganisation wahrgenommen.
 
 Zuteilung neuer
 Sachgebiete
 
 Unterteilung der
 Dienststellen
-
-Organisationsverordnung
 
 § 7
 Vorstehend nicht genannte Sachgebiete teilt der Regierungsrat einem Departement zu.
@@ -313,10 +319,6 @@ Fussnoten:
 2002 (Amtsblatt 2002, S. 981).
 11) Fassung gemäss RRB vom 18. Januar 2005, in Kraft getreten am
 1. Januar 2005 (Amtsblatt 2005, S. 115).
-12) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
-1. Januar 2005 (Amtsblatt 2005, S. 115).
-13) Fassung gemäss RRB vom 14. Dezember 2004, in Kraft getreten
-am 1. Januar 2005 (Amtsblatt 2004, S. 1919).
 
 6
 
@@ -326,6 +328,10 @@ Organisationsverordnung
 
 172.101
 
+12) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2005, S. 115).
+13) Fassung gemäss RRB vom 14. Dezember 2004, in Kraft getreten
+am 1. Januar 2005 (Amtsblatt 2004, S. 1919).
 14) Eingefügt durch RRB vom 14. Dezember 2004, in Kraft getreten am
 1. Januar 2005 (Amtsblatt 2004, S. 1919).
 15) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
@@ -368,10 +374,6 @@ am 1. Januar 2011 (Amtsblatt 2010, S. 1695).
 am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 42) Fassung gemäss RRB vom 6. Dezember 2011, in Kraft getreten am
 1. Januar 2012 (Amtsblatt 2011, S.1666).
-43) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2012, S. 1817).
-44) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
-1. Januar 2014 (Amtsblatt 2013, S. 1801).
 Schaffhauser Rechtsbuch 1997
 
 1/2021
@@ -382,6 +384,10 @@ Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
 
+43) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2012, S. 1817).
+44) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
+1. Januar 2014 (Amtsblatt 2013, S. 1801).
 46) Fassung gemäss RRB vom 15. Dezember 2015, in Kraft getreten
 am 1. Januar 2016 (Amtsblatt 2015, S. 1978).
 47) Aufgehoben durch RRB vom 15. Dezember 2015, in Kraft getreten
@@ -418,6 +424,10 @@ am 1. Januar 2018 (Amtsblatt 2017, S. 2054).
 1. August 2020 (Amtsblatt 2020, S. 1375).
 63) Fassung gemäss RRB vom 18. August 2020, in Kraft getreten am
 1. August 2020 (Amtsblatt 2020, S. 1375).
+64) Eingefügt durch RRB vom 15. Dezember 2020, in Kraft getreten am
+1. Januar 2021 (Amtsblatt 2020, S. 2258).
+65) Aufgehoben durch RRB vom 15. Dezember 2020, in Kraft getreten
+am 1. Januar 2021 (Amtsblatt 2020, S. 2258).
 
 8
 
