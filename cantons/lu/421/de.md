@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "421"
 title: "Verordnung über das kantonale Bibliotheksangebot"
 lang: "de"
-version: "2015-12-01"
-source: "https://www.lexfind.ch/tolv/184716/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11651"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 421
 Verordnung
 über das kantonale Bibliotheksangebot
-vom 30. November 2007 (Stand 1. Dezember 2015)
+vom 30. November 2007 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 Absatz 6 des Bibliotheksgesetzes vom 10. September 2007 1, auf Antrag
@@ -34,9 +34,13 @@ Fusion der Zentralbibliothek Luzern mit der Bibliothek der Hochschule Luzern vom
 § 2
 
 Stellung und Aufgaben
-Die Zentral- und Hochschulbibliothek ist Kantons-, Fachhochschul- und Universitätsbibliothek.
+Die Zentral- und Hochschulbibliothek ist Kantons-, Fachhochschul- und Universitätsbibliothek. Sie ist ein Ort der Bildung, Forschung und Begegnung. *
 1
 
+2
+
+Sie hat nach Massgabe der verfügbaren Mittel den Auftrag, *
+a. * Literatur und weiteres Informationsmaterial aus allen Wissensgebieten zu sammeln, zu erschliessen, bereitzustellen und zu archivieren,
 1
 
 *
@@ -50,23 +54,21 @@ G 2007 406
 
 Nr. 421
 
-2
+b. *
 
-Sie hat nach Massgabe der verfügbaren Mittel den Auftrag, Literatur und weiteres Informationsmaterial aus allen Wissensgebieten zu sammeln, zu erschliessen, bereitzustellen und zu archivieren. Publikationen und Informationen, die sie selber nicht besitzt, hat
-sie zu vermitteln.
+Publikationen und Informationen, über die sie selber nicht verfügt, so weit möglich zugänglich zu machen,
+c. * lebenslanges Lernen und wissenschaftliches Arbeiten zu fördern, insbesondere
+durch regelmässige Informationen und Schulungen, sowie
+d. * Publikationen und Forschung durch Infrastruktur und Beratung zu unterstützen.
 3
-
-Luzerner Publikationen in den verschiedenen Medienformen sammelt sie möglichst
-vollständig.
+Sie unterstützt den Erhalt und die Überlieferung des kulturellen Erbes des Kantons Luzern. Luzerner Publikationen in den verschiedenen Medienformen sammelt sie möglichst vollständig. *
 4
 
-Sie stellt eine Anzahl Studienplätze sowie Nachschlagewerke und Datenbankanschlüsse zur Verfügung.
+Sie stellt eine Anzahl Studienplätze sowie die Infrastruktur zur Nutzung von Informatikmitteln zur Verfügung. *
 5
 
-Die Zentral- und Hochschulbibliothek ist Mitglied des Informationsverbundes
-Deutschschweiz (IDS) und bildet zusammen mit den Bibliotheken der Luzerner und der
-Zentralschweizer Institutionen, insbesondere solchen im tertiären Bildungsbereich, den
-IDS Luzern. *
+…*
+
 6
 
 Vorbehalten bleiben besondere Aufgaben und Pflichten gemäss dem Vertrag über das
@@ -91,11 +93,17 @@ Die Zentral- und Hochschulbibliothek fördert die Zusammenarbeit unter den Bibli
 
 2
 
-Sie kooperiert in den Bereichen Anschaffung, Archivierung, Informatik und Kommunikation mit anderen Hochschulbibliotheken der Schweiz.
+Sie kooperiert in den Bereichen Anschaffung, Archivierung, Informatik, Benutzerdatenverwaltung und Kommunikation mit anderen Hochschulbibliotheken der Schweiz. *
+2bis
+
+Sie kann darüber hinaus in zusätzlichen Bereichen wie der Wissensvermittlung oder
+der Publikations- und Forschungsunterstützung mit weiteren Dritten, insbesondere mit
+anderen wissenschaftlichen Institutionen, zusammenarbeiten. *
 3
 
 Sie ist befugt, nach Massgabe der verfügbaren Mittel mit privaten oder öffentlichrechtlichen Institutionen Vereinbarungen über die Übernahme oder die Verwaltung von
-Bibliotheksbeständen zu treffen.
+Bibliotheksbeständen sowie über die Übernahme weiterer bibliothekarischer Aufgaben
+zu treffen. *
 4
 
 Sie arbeitet in bibliothekarischen Fachgremien und Organisationen mit.
@@ -120,7 +128,7 @@ deren Namen und Auftrag zu handeln. *
 2
 
 Die Leitung der Bibliothek (Direktion) erlässt Weisungen, namentlich zur Benutzung
-der Zentral- und Hochschulbibliothek, der Studien- und der elektronischen Arbeitsplätze, zu den Öffnungszeiten und zur Hausordnung.
+der Zentral- und Hochschulbibliothek und der Studienplätze, zur Nutzung von Informatikmitteln und elektronischen Ressourcen sowie zu den Öffnungszeiten und zur Hausordnung. *
 3
 
 …*
@@ -136,11 +144,10 @@ Bestimmungen des Vertrags über das Depositum der Bürgerbibliothek in der Zentr
 
 1.3 Benutzung
 § 7
+1
 
 Benutzerkreis
-Personen ab dem 14. Altersjahr oder ab dem 7. Schuljahr können die Zentral- und
-Hochschulbibliothek benutzen.
-1
+Die Zentral- und Hochschulbibliothek steht grundsätzlich allen Personen offen. *
 
 2
 
@@ -183,8 +190,9 @@ die Ausleihe von Sammlungsgütern verweigern,
 b.
 fehlbare Personen aus der Zentral- und Hochschulbibliothek wegweisen.
 2
-Bei wiederholten Verstössen gegen die Weisungen der Leitung oder bei böswilliger
-Schädigung der Zentral- und Hochschulbibliothek kann die Leitung ein Benutzungsverbot verfügen.
+Bei schwerwiegenden oder wiederholten Verstössen gegen die Weisungen der Leitung
+oder bei böswilliger Schädigung der Zentral- und Hochschulbibliothek kann die Leitung
+ein Benutzungsverbot verfügen. *
 
 2 Kantonale Schulbibliotheken
 § 11
@@ -268,42 +276,87 @@ Nr. 421
 Element
 Erlass
 § 1 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 2, a.
+§ 2 Abs. 2, b.
+§ 2 Abs. 2, c.
+§ 2 Abs. 2, d.
+§ 2 Abs. 3
+§ 2 Abs. 4
+§ 2 Abs. 5
 § 2 Abs. 5
 § 2 Abs. 6
+§ 4 Abs. 2
+§ 4 Abs. 2bis
+§ 4 Abs. 3
 §5
 § 5 Abs. 1
 § 6 Abs. 1
+§ 6 Abs. 2
 § 6 Abs. 3
 § 6 Abs. 4
 § 6 Abs. 5
+§ 7 Abs. 1
+§ 10 Abs. 2
 § 11 Abs. 1
 § 15 Abs. 1, a.
 
 Beschlussdatum
 30.11.2007
 10.11.2015
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
 10.11.2015
+10.11.2020
 10.11.2015
+10.11.2020
+10.11.2020
+10.11.2020
 10.11.2015
 21.05.2013
 10.11.2015
+10.11.2020
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2020
+10.11.2020
 19.08.2014
 10.11.2015
 
 Inkrafttreten
 01.01.2008
 01.12.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.12.2015
+01.01.2021
 01.12.2015
+01.01.2021
+01.01.2021
+01.01.2021
 01.12.2015
 01.08.2013
 01.12.2015
+01.01.2021
 01.12.2015
 01.12.2015
 01.12.2015
+01.01.2021
+01.01.2021
 01.08.2014
 01.12.2015
 
@@ -312,7 +365,20 @@ Erstfassung
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -320,18 +386,35 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
+geändert
 
 Fundstelle G
 G 2007 406
 G 2015 313
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
 G 2015 313
+G 2020-084
 G 2015 313
+G 2020-084
+G 2020-084
+G 2020-084
 G 2015 313
 G 2013 266
 G 2015 313
+G 2020-084
 G 2015 313
 G 2015 313
 G 2015 313
+G 2020-084
+G 2020-084
 G 2014 329
 G 2015 313
 
@@ -353,6 +436,21 @@ Beschlussdatum
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
 
 Inkrafttreten
 01.01.2008
@@ -367,6 +465,21 @@ Inkrafttreten
 01.12.2015
 01.12.2015
 01.12.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -381,6 +494,21 @@ Erlass
 § 6 Abs. 4
 § 6 Abs. 5
 § 15 Abs. 1, a.
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 2, a.
+§ 2 Abs. 2, b.
+§ 2 Abs. 2, c.
+§ 2 Abs. 2, d.
+§ 2 Abs. 3
+§ 2 Abs. 4
+§ 2 Abs. 5
+§ 4 Abs. 2
+§ 4 Abs. 2bis
+§ 4 Abs. 3
+§ 6 Abs. 2
+§ 7 Abs. 1
+§ 10 Abs. 2
 
 Änderung
 Erstfassung
@@ -394,6 +522,21 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -409,3 +552,18 @@ G 2015 313
 G 2015 313
 G 2015 313
 G 2015 313
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
+G 2020-084
