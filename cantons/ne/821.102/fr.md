@@ -1,31 +1,31 @@
 ---
 jurisdiction: "NE"
 number: "821.102"
-title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2020"
+title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2021"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182402/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194355/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10298"
 format: "pdf"
 ---
 
 821.102
-13
+11
 novembre
-2019
+2020
 
 Arrêté
 fixant les normes de classification et le montant des
 subsides en matière d’assurance-maladie obligatoire des
-soins pour l’année 2020
+soins pour l’année 2021
 
 État au
-1er janvier 2020
+1er janvier 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941) ;
-vu la loi d’introduction de la loi fédérale sur l’assurance-maladie (LILAMal), du
-4 octobre 19952) ;
+vu la loi d’introduction de la loi fédérale sur l’assurance-maladie (LILAMal), du 4
+octobre 19952) ;
 vu le règlement d’application de la loi d’introduction de la loi fédérale sur
 l’assurance-maladie (RALILAMal), du 18 décembre 20133) ;
 vu la loi sur les contributions directes (LCdir), du 21 mars 20004) ;
@@ -33,8 +33,8 @@ vu la loi sur l'harmonisation et la coordination des prestations sociales
 (LHaCoPS), du 23 février 20055) ;
 vu le règlement d’exécution de la loi sur l'harmonisation et la coordination des
 prestations sociales (RELHaCoPS), du 18 décembre 20136) ;
-sur la proposition du conseiller d'État, chef du Département de l'économie et
-de l'action sociale,
+sur la proposition du conseiller d'État, chef du Département de l'économie et de
+l'action sociale,
 arrête :
 
 Classification
@@ -42,16 +42,16 @@ annuelle
 
 Article premier Les personnes soumises à l'assurance-maladie obligatoire,
 affiliées auprès d’un assureur autorisé au sens de la législation fédérale, sont
-classifiées dans le courant de l'année 2020 sur la base des données
-disponibles résultant de leur taxation fiscale 2019.
+classifiées dans le courant de l'année 2021 sur la base des données disponibles
+résultant de leur taxation fiscale 2020.
 
 Catégories de
 classification
 
 Art. 2 1Sous réserve des personnes bénéficiaires de l'aide sociale matérielle,
-ou de prestations complémentaires à l'AVS/AI (PC AVS/AI), les bénéficiaires
-de subsides sont répartis en fonction de leur revenu déterminant dans l'une
-des classifications prévues dans l’annexe.
+ou de prestations complémentaires à l'AVS/AI (PC AVS/AI), les bénéficiaires de
+subsides sont répartis en fonction de leur revenu déterminant dans l'une des
+classifications prévues dans l’annexe.
 2
 
 La classification détermine le montant maximum des subsides, conformément
@@ -60,15 +60,15 @@ Cercle des
 bénéficiaires
 a) bas revenus
 
-Art. 3 1Les personnes assurées majeures, dont le revenu déterminant est
-égal ou inférieur aux revenus figurant dans l’annexe, peuvent bénéficier de
-subsides pour le paiement de leurs primes.
+Art. 3 1Les personnes assurées majeures, dont le revenu déterminant est égal
+ou inférieur aux revenus figurant dans l’annexe, peuvent bénéficier de subsides
+pour le paiement de leurs primes.
 Les limites de revenu déterminant varient en fonction du nombre d’enfants
 mineurs à charge conformément à l’annexe.
 2
 
-FO 2019 No 46
-1) RSN 832.10
+FO 2020 No 46
+1) RS 832.10
 2) RSN 821.10
 3) RSN 821.101
 4) RSN 631.0
@@ -81,18 +81,17 @@ FO 2019 No 46
 b) autres revenus
 
 Art. 4 1L’enfant mineur ou le jeune adulte en formation initiale issu de l'unité
-économique de référence (UER) pour une personne seule ou pour un couple
-au sens de la LHaCoPS dont le revenu déterminant est égal ou inférieur au
-revenu figurant dans l’annexe, bénéficie de subsides pour le paiement de ses
-primes.
+économique de référence (UER) pour une personne seule ou pour un couple au
+sens de la LHaCoPS dont le revenu déterminant est égal ou inférieur au revenu
+figurant dans l’annexe, bénéficie de subsides pour le paiement de ses primes.
 2
 
-Les classifications S1 à S13 pour les enfants et les jeunes adultes en
-formation initiale concrétisent la classification « OSL » (Objectif social LAMal).
+Les classifications S1 à S12 pour les enfants et les jeunes adultes en formation
+initiale concrétisent la classification « OSL » (Objectif social LAMal).
 c) enfant mineur
 
-Art. 5 1Est considéré comme « enfant mineur » l'enfant à charge âgé de 0 à
-18 ans (fin de l'année civile des 18 ans).
+Art. 5 1Est considéré comme « enfant mineur » l'enfant à charge âgé de 0 à 18
+ans (fin de l'année civile des 18 ans).
 2
 
 La classification correspond à celle obtenue par le ou les parents
@@ -114,8 +113,8 @@ Cas échéant, le calcul du revenu déterminant tient compte des éventuels
 revenus et fortune propres du jeune adulte en formation initiale.
 4
 
-Le subside issu des différentes classifications correspond à celui prévu pour
-les « jeunes adultes en formation initiale ».
+Le subside issu des différentes classifications correspond à celui prévu pour les
+« jeunes adultes en formation initiale ».
 e) autres adultes
 en formation
 initiale
@@ -133,85 +132,90 @@ Cas échéant, le calcul du revenu déterminant tient compte des éventuels
 revenus et fortune propres de l'adulte en formation initiale.
 4
 
-Le subside issu des différentes classifications correspond à celui prévu pour
-les « adultes en formation initiale ».
-Définition de la
+Le subside issu des différentes classifications correspond à celui prévu pour les
+« adultes en formation initiale ».
+Formation et
 formation initiale
 
-Art. 8 1Par formation initiale, on entend le cycle fondant l'obligation d'entretien
-des parents au sens de l'article 277 du code civil suisse, dans la mesure où la
-formation entreprise permet d'accéder au marché du travail.
+Art. 8 1Une personne est considérée comme étant en formation lorsqu’elle
+consacre son temps principalement à se former, et que la formation qu’elle suit
+est reconnue au sens de l’article 14 de la loi sur les aides à la formation (LAF),
+du 19 février 2013.
 2
 
-Est considérée notamment comme formation initiale :
+Est considérée notamment comme une formation reconnue :
 
-a) la fréquentation d'une école reconnue, sur la base d'un programme d'au
-moins 20 heures d'enseignement hebdomadaires ou tout programme
-reconnu équivalent ;
-b) l'apprentissage au sens de la législation fédérale sur la formation
-professionnelle ;
-c) le programme universitaire complet s'il est suivi régulièrement ;
-d) tous les programmes d'études définies par les Hautes écoles spécialisées
-(HES).
+a) une des filières du degré secondaire II ;
+b) une des filières du degré tertiaire ;
+c) une mesure obligatoire de préparation aux études du degré secondaire II ou
+du degré tertiaire, un programme passerelle ou une solution transitoire ;
+d) un stage obligatoire dans le cursus de formation.
+Une personne n’est pas en formation initiale si elle a déjà un titre lui permettant
+d’exercer un métier et que la formation qu’elle suit vise à obtenir un autre titre
+pour l’exercice d’un autre métier dans un autre domaine.
 3
-
-Les cas de rigueur sont réservés.
 
 2
 
 821.102
+Les modalités d’application sont réglées par une directive émise par le service
+de l’action sociale.
+4
+
+5
+
+Les cas de rigueur sont réservés.
+
 Personne seule
 
 Art. 9 La personne majeure adulte et/ou jeune adulte, célibataire, veuve,
-divorcée ou séparée est classifiée selon son revenu déterminant
-conformément à l’annexe.
+divorcée ou séparée est classifiée selon son revenu déterminant conformément
+à l’annexe.
 
 Couple
 
 Art. 10 Les personnes mariées adultes et/ou jeunes adultes, en partenariat
-enregistré ou vivant avec un-e partenaire au sens de l'article 3, alinéa 1, lettre
-d de la LHaCoPS sont classifiées selon leur revenu déterminant conformément
-à l’annexe.
+enregistré ou vivant avec un-e partenaire au sens de l'article 3, alinéa 1, lettre d
+LHaCoPS sont classifiées selon leur revenu déterminant conformément à
+l’annexe.
 
 Montants des
 subsides
 
 Art. 11 1Les montants maximums des subsides, par classification, pour la
-franchise annuelle au sens de l'article 103, alinéa 1 OAMal, sont les suivants :
-Subsides LAMal 2020
-
+franchise annuelle au sens de l'article 103, alinéa 1 de l’ordonnance sur
+l’assurance-maladie (OAMal), du 27 juin 19957), sont les suivants :
+Subsides LAMal 2021
 Classifications
 
 Enfants
 (0 - 18 ans)
 
-Fr.
-
-Fr.
-
-Fr.
-
-Fr.
-
-Fr.
-
 PC-AVS/AI
-
-120
-
-420
-
-420
-
-541
-
-541
-
 Aide sociale (PARC)
 
-Jeunes adultes en
-formation initiale
+Jeunes adultes
 (19 - 25 ans)
+
+Fr.
+
+Jeunes adultes
+en formation
+initiale
+(19 - 25 ans)
+Fr.
+
+Fr.
+
+Fr.
+
+119
+
+417
+
+417
+
+541
 
 108
 
@@ -220,11 +224,10 @@ Classification S1
 100%
 
 Classification S2
+Classification S3
+Classification S4
 
-Jeunes adultes
-(19 - 25 ans)
-
-363
+366
 
 108
 
@@ -232,60 +235,35 @@ Jeunes adultes
 
 100%
 
-Classification S3
+108
 
 100%
 
-Classification S4
+108
+
+100%
+
+Classification S5
+Classification S6
+Classification S7
 
 Adultes en
 formation initiale
 (dès 26 ans)
 
-363
+366
 
-363
-
-100%
-
-108
-
-100%
-
-108
+366
 
 100%
 
 100%
 
-108
-
-Classification S5
+366
 
 100%
 
-Classification S6
-
-Adultes
-(dès 26 ans)
-
-487
-
-363
-
-100%
-
-363
-
-90%
-
-363
-
-80%
-
-100%
-
-363
+366
 
 108
 
@@ -295,25 +273,28 @@ Adultes
 
 108
 
-Classification S7
+100%
+
+108
 
 100%
 
 Classification S8
-
-100%
-
 Classification S9
 
 487
 
-487
+366
 
 100%
 
 487
 
-327
+100%
+
+90%
+
+329
 
 100%
 
@@ -321,9 +302,9 @@ Classification S9
 
 90%
 
-438
+80%
 
-290
+293
 
 100%
 
@@ -331,11 +312,11 @@ Classification S9
 
 80%
 
-390
+366
 
 70%
 
-254
+256
 
 100%
 
@@ -343,13 +324,13 @@ Classification S9
 
 70%
 
-341
+100%
 
-363
+366
 
 60%
 
-218
+220
 
 100%
 
@@ -357,67 +338,61 @@ Classification S9
 
 60%
 
-292
-
 100%
 
-363
+366
 
 50%
 
-182
+183
 
 100%
 
 487
 
 50%
-
-244
 
 108
 
 100%
 
-363
+366
 
 40%
-
-145
-
-100%
-
-487
-
-40%
-
-195
-
-108
-
-100%
-
-363
-
-30%
-
-109
-
-100%
-
-487
-
-30%
 
 146
 
 100%
 
+487
+
+40%
+
+100%
+
 108
 
 100%
 
-363
+366
+
+30%
+
+110
+
+100%
+
+487
+
+30%
+
+100%
+
+108
+
+100%
+
+366
 
 20%
 
@@ -429,8 +404,6 @@ Classification S9
 
 20%
 
-97
-
 Classification S10
 
 100%
@@ -439,19 +412,17 @@ Classification S10
 
 100%
 
-363
+366
 
 10%
 
-36
+37
 
 100%
 
 487
 
 10%
-
-49
 
 Classification S11
 
@@ -461,11 +432,17 @@ Classification S11
 
 100%
 
-363
+366
+
+*
+
+*
 
 100%
 
 487
+
+*
 
 Classification S12
 
@@ -475,11 +452,17 @@ Classification S12
 
 80%
 
-290
+293
+
+*
+
+*
 
 80%
 
 390
+
+*
 
 Classification S13
 
@@ -489,11 +472,17 @@ Classification S13
 
 60%
 
-218
+220
+
+*
+
+*
 
 60%
 
 292
+
+*
 
 Classification S14
 
@@ -503,11 +492,17 @@ Classification S14
 
 40%
 
-145
+146
+
+*
+
+*
 
 40%
 
 195
+
+*
 
 Classification S15
 
@@ -519,21 +514,35 @@ Classification S15
 
 73
 
+*
+
+*
+
 20%
 
 97
+
+*
 
 2
 
 Les montants prévus à l'alinéa 1 sont diminués dans la même mesure que les
 réductions accordées par les assureurs en cas de formes particulières
-d'assurances au sens de l'article 62 LAMal, alinéa 2, lettre a.
+d'assurances au sens de l'article 62, alinéa 2, lettre a LAMal.
 3
 
 Les primes des personnes assurées bénéficiaires de l'aide sociale matérielle,
 dépassant le montant prévu à l'alinéa 1, sont provisoirement prises en charge
-intégralement jusqu'au terme de résiliation de l'assurance le plus proche, à
-partir duquel le montant maximum prévu est en principe applicable.
+intégralement jusqu'au terme de résiliation de l'assurance le plus proche, à partir
+duquel le montant maximum prévu est en principe applicable.
+
+7)
+
+RS 832.102
+
+3
+
+821.102
 4
 
 Pour les cas de rigueur reconnus au sens de l'article 40, alinéa 2 RALILAMal,
@@ -544,35 +553,32 @@ déterminant
 a) classification
 annuelle
 
-Art. 12 1Le revenu déterminant se fonde sur les données disponibles
-résultant de la taxation fiscale 2019 et se compose :
+Art. 12 1Le revenu déterminant se fonde sur les données disponibles résultant
+de la taxation fiscale 2020 et se compose :
 a) du revenu effectif tel qu'il ressort du chiffre 5.5 (colonne revenu) de la
 déclaration fiscale, à l'exclusion de la valeur locative privée (chiffre 4.1), et
 sous seules déductions des cotisations AVS/AI/APG/AC versées par des
-3
-
-821.102
 personnes assurées sans activité lucrative (chiffre 6.7), des dépenses
-professionnelles liées au revenu d'une activité dépendante principale
-(chiffre 6.4), des frais pour activité dépendante accessoire (chiffre 6.5) et
-des pensions alimentaires versées pour un-e conjoint-e séparé-e ou
-divorcé-e et/ou pour enfants mineurs (chiffre 6.10). Les alinéas 3, 4 et 5 du
-présent article sont réservés ;
-b) du trente pourcent de la fortune effective selon le chiffre 6.16 (colonne
-fortune) après déduction de 4’000 francs pour une personne seule,
-8'000 francs pour un couple et 2’000 francs par enfant mineur à charge,
-mais, par UER, au maximum 10’000 francs. La fortune est prise en compte
-en principe à son état au 31 décembre 2019.
+professionnelles liées au revenu d'une activité dépendante principale (chiffre
+6.4), des frais pour activité dépendante accessoire (chiffre 6.5) et des
+pensions alimentaires versées pour un-e conjoint-e séparé-e ou divorcé-e
+et/ou pour enfants mineurs (chiffre 6.10). Les alinéas 3, 4 et 5 du présent
+article sont réservés ;
+b) du trente pour cent de la fortune effective selon le chiffre 6.16 (colonne
+fortune) après déduction de 4'000 francs pour une personne seule,
+8'000 francs pour un couple et 2'000 francs par enfant mineur à charge, mais,
+par UER, au maximum 10'000 francs. La fortune est prise en compte en
+principe à son état au 31 décembre 2020.
 2
 
 Le revenu effectif des personnes assurées bénéficiant de rentes de vieillesse,
-de retraite, d'invalidité, viagères, d'accident ou de rentes militaires est calculé
-en prenant en compte la totalité des rentes versées.
+de retraite, d'invalidité, viagères, d'accident ou de rentes militaires est calculé en
+prenant en compte la totalité des rentes versées.
 3
 
 Les loyers, fermages et autres rendements au sens des chiffres 4.1 et 4.2 de
-la déclaration fiscale sont pris en considération sous les seules déductions de
-la part d'éventuels frais d'entretien et d'intérêts passifs (chiffre 6.2) y afférents.
+la déclaration fiscale sont pris en considération sous les seules déductions de la
+part d'éventuels frais d'entretien et d'intérêts passifs (chiffre 6.2) y afférents.
 4
 
 Les pertes commerciales découlant d'une activité indépendante ne sont pas
@@ -580,29 +586,43 @@ déductibles.
 5
 
 Les déductions admises aux chiffres 6.4 et 6.5 de la déclaration fiscale sont
-prises en considération à concurrence des montants effectifs, mais au
-maximum 10’000 francs pour le chiffre 6.4 et 2’400 francs pour le chiffre 6.5.
+prises en considération à concurrence des montants effectifs, mais au maximum
+10’000 francs pour le chiffre 6.4 et 2'400 francs pour le chiffre 6.5.
 b) classification
 intermédiaire
 
 Art. 13 Le revenu déterminant se fonde sur :
 a) les éléments composant le revenu déterminant unifié établis conformément
-au RELHaCoPS, tels que les guichets sociaux régionaux (ci-après : GSR)
-les auront déterminés ;
+au RELHaCoPS ;
 b) les prestations selon la loi fédérale sur les prestations complémentaires à
 l'AVS et à l'AI et les prestations sociales au sens de la LHaCoPS ;
-c) du trente pourcent de la fortune effective selon le chiffre 6.16 (colonne
-fortune) après déduction de 4’000 francs pour une personne seule,
-8'000 francs pour un couple et 2’000 francs par enfant mineur à charge,
-mais, par UER, au maximum 10’000 francs. La fortune est prise en compte
-en principe à son état au 31 décembre 2019.
+c) le trente pour cent de la fortune effective selon le chiffre 6.16 (colonne
+fortune) après déduction de 4'000 francs pour une personne seule,
+8'000 francs pour un couple et 2'000 francs par enfant mineur à charge, mais,
+par UER, au maximum 10'000 francs. La fortune est prise en compte en
+principe à son état au au 31 décembre 2020.
 
+c) dessaisissement
+
+Art. 14 1Les parts de fortune et droits légaux ou contractuels auxquels l’ayant
+droit a renoncé sans obligation légale et sans contre-prestation adéquate sont
+ajoutés à la fortune effective selon le chiffre 6.16. (colonne fortune) de la taxation
+fiscale, en principe à leur état au 31 décembre 2020.
+Les modalités d’application (notamment les éléments de fortune pris en
+compte, ainsi que les déductions à opérer) sont réglées par une directive émise
+2
+
+4
+
+821.102
+par le service de l’action sociale, qui s’inspire à cet effet des règles applicables
+en matière de prestations complémentaires à l’AVS et à l’AI.
 Classification des
 jeunes adultes et
 des adultes en
 formation initiale
 
-Art. 14 1Le jeune adulte et l'adulte en formation initiale au sens de l'article 8
+Art. 15 1Le jeune adulte et l'adulte en formation initiale au sens de l'article 8
 sont exclusivement classifiés sur demande, selon les règles fixées à l'article 38
 RALILAMal.
 2
@@ -613,77 +633,74 @@ a) sa formation ;
 b) la situation financière de ses parents.
 3
 
-En cas de cessation de la formation initiale, la personne assurée est tenue
-d'en informer le GSR sans délai afin que la classification soit adaptée en
-conséquence.
+En cas de cessation de la formation initiale, la personne assurée est tenue d'en
+informer le guichet social régional (ci-après : GSR) sans délai afin que la
+classification soit adaptée en conséquence.
 Classification
 présumée des
 adultes
 
-4
-
-Art. 15 1Les personnes assurées majeures, célibataires, veuves, divorcées
-ou séparées, âgées de moins de 25 ans (fin de l’année civile), sans enfant à
-
-821.102
-charge, ainsi que les personnes assurées dont le revenu effectif au sens de
-l’article 12, alinéa 1, lettre a, est inférieur à 15’000 francs pour une personne
-seule, 20’000 francs pour un couple, sont classifiées dans le groupe des
-personnes non bénéficiaires.
+Art. 16 1Les personnes assurées majeures, célibataires, veuves, divorcées ou
+séparées, âgées de moins de 25 ans (fin de l’année civile), sans enfant à charge,
+ainsi que les personnes assurées dont le revenu effectif au sens de l’article 12,
+alinéa 1, lettre a, est inférieur à 15'000 francs pour une personne seule, 20'000
+francs pour un couple, sont classifiées dans le groupe des personnes non
+bénéficiaires.
 2
 
 Si elles entendent néanmoins bénéficier de subsides, compte tenu de leur
 situation personnelle ou familiale, elles peuvent demander une révision de leur
-classification selon la procédure prévue à l’article 22.
-La limite fixée à l'alinéa 1 est augmentée de 3’000 francs par enfant mineur à
-charge.
+classification selon la procédure prévue à l’article 23.
 3
 
+La limite fixée à l'alinéa 1 est augmentée de 3'000 francs par enfant mineur à
+charge.
 Dates d'effet de la
 classification
 a) classification
 annuelle
 
-Art. 16 1Lorsque la déclaration fiscale 2019 a été déposée par la personne
+Art. 17 1Lorsque la déclaration fiscale 2020 a été déposée par la personne
 assurée dans le délai ordinaire prescrit par le service des contributions, la
-classification prend effet au 1er janvier 2020 si elle est en sa faveur, au 1er du
+classification prend effet au 1er janvier 2021 si elle est en sa faveur, au 1er du
 mois suivant la notification de la décision de classification si elle est en sa
 défaveur.
 2
 
 Lorsqu'un délai supplémentaire a été accordé par le service des contributions
-pour le dépôt de la déclaration fiscale 2019, la classification prend effet au 1er
-janvier 2020 si elle est en faveur de la personne assurée, au 1er avril 2020 si
-elle est en sa défaveur.
+pour le dépôt de la déclaration fiscale 2020, la classification prend effet au 1er
+janvier 2021 si elle est en faveur de la personne assurée, au 1er avril 2021 si elle
+est en sa défaveur.
 3
 
-Lorsque la personne assurée bénéficiaire n'a pas déposé sa déclaration
-fiscale 2019 dans le délai ordinaire imparti par le service des contributions
-sans avoir obtenu de ce service un délai supplémentaire, elle est classifiée
-d'office dans la catégorie des personnes non bénéficiaires avec effet au 1er
-avril 2020. La personne assurée peut demander à bénéficier d'une
-classification intermédiaire au sens de l'article 18, alinéa 3 LILAMal.
+Lorsque la personne assurée bénéficiaire n'a pas déposé sa déclaration fiscale
+2020 dans le délai ordinaire imparti par le service des contributions sans avoir
+obtenu de ce service un délai supplémentaire, elle est classifiée d'office dans la
+catégorie des personnes non bénéficiaires avec effet au 1er avril 2021. La
+personne assurée peut demander à bénéficier d'une classification intermédiaire
+au sens de l'article 18 LILAMal.
 4
 
-Lorsque la personne assurée bénéficiaire n'a pas déposé sa déclaration
-fiscale 2019 dans le délai supplémentaire accordé par le service des
-contributions, elle est classifiée d'office dans la classification des personnes
-non bénéficiaires avec effet au 1er avril 2020. La personne assurée peut
-demander à bénéficier d'une classification intermédiaire au sens de l'article 18,
-alinéa 3 LILAMal.
+Lorsque la personne assurée bénéficiaire n'a pas déposé sa déclaration fiscale
+2020 dans le délai supplémentaire accordé par le service des contributions, elle
+est classifiée d'office dans la classification des personnes non bénéficiaires avec
+effet au 1er avril 2021. La personne assurée peut demander à bénéficier d'une
+classification intermédiaire au sens de l'article 18 LILAMal.
 b) assurés de
 condition
 indépendante
 
-Art. 17 La classification des personnes assurées de condition indépendante
-au sens fiscal prend effet au 1er janvier 2020 et se termine le 31 décembre
-2020.
+Art. 18 La classification des personnes assurées de condition indépendante
+au sens fiscal prend effet au 1er janvier 2021 et se termine le 31 décembre 2021.
 
-Communication de Art. 18 1L'OCAM communique aux personnes assurées bénéficiaires leur
+5
+
+821.102
+Communication de Art. 19 1L'office cantonal de l’assurance-maladie (ci-après : OCAM)
 la classification
-classification dès que les données déterminantes résultant de leur taxation
+communique aux personnes assurées bénéficiaires leur classification dès que
 annuelle
-fiscale 2019 sont établies.
+les données déterminantes résultant de leur taxation fiscale 2020 sont établies.
 a) en général
 
 L’article 31 RALILAMal est réservé.
@@ -694,24 +711,20 @@ b) assurés de
 condition
 indépendante
 
-Art. 19 L'office cantonal de l’assurance-maladie (ci-après : OCAM)
-communique aux personnes assurées de condition indépendante au sens
-fiscal leur éventuelle qualité de bénéficiaires potentiels dès que les données
-déterminantes résultant de leur taxation fiscale 2019 sont établies.
+Art. 20 L'OCAM communique aux personnes assurées de condition
+indépendante au sens fiscal leur éventuelle qualité de bénéficiaires potentiels
+dès que les données déterminantes résultant de leur taxation fiscale 2020 sont
+établies.
 
 Comparaison et
 restitution de
 subside
 
-Art. 20 1L'OCAM procède, sur la base des données personnelles et
-financières de la taxation définitive 2019 rendue par le service des
-contributions dès l'année 2020, à une comparaison entre le droit au subside
-fondé sur la classification résultant des données de la taxation fiscale 2018 et
-5
-
-821.102
-le droit résultant des données de la taxation fiscale 2019 valable pour l'année
-2020.
+Art. 21 1L'OCAM procède, sur la base des données personnelles et financières
+de la taxation définitive 2020 rendue par le service des contributions dès l'année
+2021, à une comparaison entre le droit au subside fondé sur la classification
+résultant des données de la taxation fiscale 2019 et le droit résultant des
+données de la taxation fiscale 2020 valable pour l'année 2021.
 2
 
 Lorsque la différence de revenu déterminant résultant de la comparaison
@@ -719,57 +732,48 @@ dépasse 20%, l'OCAM peut exiger la restitution du subside indu.
 Dérogation aux
 critères fiscaux
 
-Art. 21 Lors d'une révision de classification, l'OCAM peut déroger aux critères
+Art. 22 Lors d'une révision de classification, l'OCAM peut déroger aux critères
 fiscaux, lorsque leur application conduirait à une classification manifestement
 inéquitable.
 
 Formule
 
-Art. 22 1La demande de révision de la classification doit être présentée au
+Art. 23 1La demande de révision de la classification doit être présentée au
 moyen de la formule officielle éditée par le GSR.
 2
 
 Cette formule doit être remplie, datée, signée et être accompagnée de toutes
 les pièces justificatives utiles.
+Directives
+
+Art. 24 Le service de l’action sociale émet les directives d’application
+nécessaires.
+
 Abrogation
 
-Art. 23 L'arrêté fixant les normes de classification et le montant des subsides
-en matière d'assurance-maladie obligatoire des soins pour l'année 2019, du 22
-février 20197), est abrogé.
+Art. 25 L'arrêté fixant les normes de classification et le montant des subsides
+en matière d'assurance-maladie obligatoire des soins pour l'année 2020, du 13
+novembre 20198), est abrogé.
 
 Entrée en vigueur
 et publication
 
-Art. 24
+Art. 26
 
 1
 
-Le présent arrêté entre en vigueur avec effet au 1er janvier 2020.
+Le présent arrêté entre en vigueur avec effet au 1er janvier 2021.
 
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation.
+Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
+législation neuchâteloise.
 
-7)
+8)
 
 6
 
-FO 2019 N° 9
-
-821.102
-Visualisation par classification des limites de revenus et des suppléments pour enfants pour 2020
-Limites de revenu déterminant pour un adulte seul et familles monoparentales avec enfants
-Pas d'enfant
-1 enfant
-2 enfants
-3 enfants
-4 enfants
-5 enfants
-6 enfants
-7 enfants
-8 enfants
-9 enfants
-10 enfants
+FO 2020 N° 46
 
 >>>
 >>>
@@ -870,7 +874,6 @@ S4
 à
 à
 à
-
 26'220
 36'420
 44'220
@@ -895,7 +898,6 @@ S5
 à
 à
 à
-
 27'360
 37'560
 45'360
@@ -920,7 +922,6 @@ S6
 à
 à
 à
-
 28'500
 38'700
 46'500
@@ -945,7 +946,6 @@ S7
 à
 à
 à
-
 29'640
 39'840
 47'640
@@ -957,335 +957,6 @@ S7
 70'440
 73'440
 76'440
-
-S8
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-30'780
-40'980
-48'780
-54'780
-59'580
-62'580
-65'580
-68'580
-71'580
-74'580
-77'580
-
-S9
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-31'920
-42'120
-49'920
-55'920
-60'720
-63'720
-66'720
-69'720
-72'720
-75'720
-78'720
-
-S10
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-33'060
-43'260
-51'060
-57'060
-61'860
-64'860
-67'860
-70'860
-73'860
-76'860
-79'860
-
-S11
-
-S8
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-45'960
-53'460
-60'360
-66'360
-69'960
-72'960
-75'960
-78'960
-81'960
-84'960
-87'960
-
-S9
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-48'240
-55'740
-62'640
-68'640
-72'240
-75'240
-78'240
-81'240
-84'240
-87'240
-90'240
-
-S10
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-50'520
-58'020
-64'920
-70'920
-74'520
-77'520
-80'520
-83'520
-86'520
-89'520
-92'520
-
-S9
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-29'539
-39'739
-47'539
-53'539
-58'339
-61'339
-64'339
-67'339
-70'339
-73'339
-76'339
-
-S10
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-30'382
-40'582
-48'382
-54'382
-59'182
-62'182
-65'182
-68'182
-71'182
-74'182
-77'182
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S12
-44'400
-52'200
-58'200
-63'000
-66'000
-69'000
-72'000
-75'000
-78'000
-81'000
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S13
-55'008
-59'016
-63'024
-67'032
-71'040
-75'048
-79'056
-83'064
-87'072
-91'080
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S14
-56'016
-61'032
-66'048
-71'064
-76'080
-81'096
-86'112
-91'128
-96'144
-101'160
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S15
-57'024
-63'048
-69'072
-75'096
-81'120
-87'144
-93'168
-99'192
-105'216
-111'240
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-58'032
-65'064
-72'096
-79'128
-86'160
-93'192
-100'224
-107'256
-114'288
-121'320
-
-Limites de revenu déterminant pour un couple d'adultes et familles biparentales avec et sans enfants
-Pas d'enfant
-1 enfant
-2 enfants
-3 enfants
-4 enfants
-5 enfants
-6 enfants
-7 enfants
-8 enfants
-9 enfants
-10 enfants
 
 >>>
 >>>
@@ -1386,7 +1057,6 @@ S4
 à
 à
 à
-
 36'840
 44'340
 51'240
@@ -1411,7 +1081,6 @@ S5
 à
 à
 à
-
 39'120
 46'620
 53'520
@@ -1436,7 +1105,6 @@ S6
 à
 à
 à
-
 41'400
 48'900
 55'800
@@ -1461,7 +1129,6 @@ S7
 à
 à
 à
-
 43'680
 51'180
 58'080
@@ -1474,30 +1141,8 @@ S7
 82'680
 85'680
 
-S11
+S8
 à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S12
-60'300
-67'200
-73'200
-76'800
-79'800
-82'800
-85'800
-88'800
-91'800
-94'800
-
 à
 à
 à
@@ -1509,18 +1154,8 @@ S12
 à
 à
 
-S13
-78'060
-80'880
-83'880
-86'880
-89'880
-92'880
-95'880
-98'880
-101'880
-104'880
-
+S8
+à
 à
 à
 à
@@ -1532,64 +1167,30 @@ S13
 à
 à
 
-S14
-79'068
-82'896
-86'904
-90'912
-94'920
-98'928
-102'936
-106'944
-110'952
-114'960
+45'960
+53'460
+60'360
+66'360
+69'960
+72'960
+75'960
+78'960
+81'960
+84'960
+87'960
 
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
+30'780
+40'980
+48'780
+54'780
+59'580
+62'580
+65'580
+68'580
+71'580
+74'580
+77'580
 
-S15
-80'076
-84'912
-89'928
-94'944
-99'960
-104'976
-109'992
-115'008
-120'024
-125'040
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-81'084
-86'928
-92'952
-98'976
-105'000
-111'024
-117'048
-123'072
-129'096
-135'120
-
-Limites de revenu déterminant pour un jeune adulte seul ou composant une famille monoparentale avec enfants
 Pas d'enfant
 1 enfant
 2 enfants
@@ -1701,7 +1302,6 @@ S4
 à
 à
 à
-
 25'327
 35'527
 43'327
@@ -1726,7 +1326,6 @@ S5
 à
 à
 à
-
 26'170
 36'370
 44'170
@@ -1751,7 +1350,6 @@ S6
 à
 à
 à
-
 27'012
 37'212
 45'012
@@ -1814,7 +1412,260 @@ S8
 72'497
 75'497
 
+Limites de revenu déterminant pour un jeune adulte seul ou composant une famille monoparentale avec enfants
+
+Pas d'enfant
+1 enfant
+2 enfants
+3 enfants
+4 enfants
+5 enfants
+6 enfants
+7 enfants
+8 enfants
+9 enfants
+10 enfants
+
+Limites de revenu déterminant pour un couple d'adultes et familles biparentales avec et sans enfants
+
+Pas d'enfant
+1 enfant
+2 enfants
+3 enfants
+4 enfants
+5 enfants
+6 enfants
+7 enfants
+8 enfants
+9 enfants
+10 enfants
+
+Limites de revenu déterminant pour un adulte seul et familles monoparentales avec enfants
+
+Visualisation par classification des limites de revenus et des suppléments pour enfants pour 2021
+
+S9
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S9
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S9
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+29'539
+39'739
+47'539
+53'539
+58'339
+61'339
+64'339
+67'339
+70'339
+73'339
+76'339
+
+48'240
+55'740
+62'640
+68'640
+72'240
+75'240
+78'240
+81'240
+84'240
+87'240
+90'240
+
+31'920
+42'120
+49'920
+55'920
+60'720
+63'720
+66'720
+69'720
+72'720
+75'720
+78'720
+
+S10
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S10
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S10
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+31'225
+41'425
+49'225
+55'225
+60'025
+63'025
+66'025
+69'025
+72'025
+75'025
+78'025
+
+52'800
+60'300
+67'200
+73'200
+76'800
+79'800
+82'800
+85'800
+88'800
+91'800
+94'800
+
+34'200
+44'400
+52'200
+58'200
+63'000
+66'000
+69'000
+72'000
+75'000
+78'000
+81'000
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
 S11
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S11
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S11
+
+42'267
+50'067
+56'067
+60'867
+63'867
+66'867
+69'867
+72'867
+75'867
+78'867
+
+62'580
+69'480
+75'480
+79'080
+82'080
+85'080
+88'080
+91'080
+94'080
+97'080
+
+45'540
+53'340
+59'340
+64'140
+67'140
+70'140
+73'140
+76'140
+79'140
+82'140
+
 à
 à
 à
@@ -1827,16 +1678,65 @@ S11
 à
 
 S12
-41'424
-49'224
-55'224
-60'024
-63'024
-66'024
-69'024
-72'024
-75'024
-78'024
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S12
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S12
+
+52'875
+56'883
+60'891
+64'899
+68'907
+72'915
+76'923
+80'931
+84'939
+88'947
+
+80'340
+83'160
+86'160
+89'160
+92'160
+95'160
+98'160
+101'160
+104'160
+107'160
+
+56'148
+60'156
+64'164
+68'172
+72'180
+76'188
+80'196
+84'204
+88'212
+92'220
 
 à
 à
@@ -1850,16 +1750,65 @@ S12
 à
 
 S13
-52'032
-56'040
-60'048
-64'056
-68'064
-72'072
-76'080
-80'088
-84'096
-88'104
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S13
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S13
+
+53'883
+58'899
+63'915
+68'931
+73'947
+78'963
+83'979
+88'995
+94'011
+99'027
+
+81'348
+85'176
+89'184
+93'192
+97'200
+101'208
+105'216
+109'224
+113'232
+117'240
+
+57'156
+62'172
+67'188
+72'204
+77'220
+82'236
+87'252
+92'268
+97'284
+102'300
 
 à
 à
@@ -1873,16 +1822,65 @@ S13
 à
 
 S14
-53'040
-58'056
-63'072
-68'088
-73'104
-78'120
-83'136
-88'152
-93'168
-98'184
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S14
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S14
+
+54'891
+60'915
+66'939
+72'963
+78'987
+85'011
+91'035
+97'059
+103'083
+109'107
+
+82'356
+87'192
+92'208
+97'224
+102'240
+107'256
+112'272
+117'288
+122'304
+127'320
+
+58'164
+64'188
+70'212
+76'236
+82'260
+88'284
+94'308
+100'332
+106'356
+112'380
 
 à
 à
@@ -1896,16 +1894,6 @@ S14
 à
 
 S15
-54'048
-60'072
-66'096
-72'120
-78'144
-84'168
-90'192
-96'216
-102'240
-108'264
 
 à
 à
@@ -1918,58 +1906,61 @@ S15
 à
 à
 
-55'056
-62'088
-69'120
-76'152
-83'184
-90'216
-97'248
-104'280
-111'312
-118'344
+S15
 
-7
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S15
+
+55'899
+62'931
+69'963
+76'995
+84'027
+91'059
+98'091
+105'123
+112'155
+119'187
+
+83'364
+89'208
+95'232
+101'256
+107'280
+113'304
+119'328
+125'352
+131'376
+137'400
+
+59'172
+66'204
+73'236
+80'268
+87'300
+94'332
+101'364
+108'396
+115'428
+122'460
 
 821.102
 
-Limites de revenu déterminant pour un couple de jeunes adultes avec et sans enfants
-S1
+7
 
-Pas d'enfant >>> à 30'000
-1 enfant
-2 enfants
-3 enfants
-4 enfants
-5 enfants
-6 enfants
-7 enfants
-8 enfants
-9 enfants
-10 enfants
+8
 
->>>
->>>
->>>
->>>
->>>
->>>
->>>
->>>
->>>
->>>
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
+30'000
 37'500
 44'400
 50'400
@@ -2043,7 +2034,6 @@ S4
 à
 à
 à
-
 35'054
 42'554
 49'454
@@ -2068,7 +2058,6 @@ S5
 à
 à
 à
-
 36'739
 44'239
 51'139
@@ -2093,7 +2082,6 @@ S6
 à
 à
 à
-
 38'424
 45'924
 52'824
@@ -2118,7 +2106,6 @@ S7
 à
 à
 à
-
 40'109
 47'609
 54'509
@@ -2143,7 +2130,6 @@ S8
 à
 à
 à
-
 41'794
 49'294
 56'194
@@ -2156,93 +2142,6 @@ S8
 80'794
 83'794
 
-S9
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-43'478
-50'978
-57'878
-63'878
-67'478
-70'478
-73'478
-76'478
-79'478
-82'478
-85'478
-
-S10
-S11
-S12
-S13
-S14
-S15
-à 45'163
-à 52'663 à 54'348 à 72'108 à 73'116 à 74'124 à 75'132
-à 59'563 à 61'248 à 74'928 à 76'944 à 78'960 à 80'976
-à 65'563 à 67'248 à 77'928 à 80'952 à 83'976 à 87'000
-à 69'163 à 70'848 à 80'928 à 84'960 à 88'992 à 93'024
-à 72'163 à 73'848 à 83'928 à 88'968 à 94'008 à 99'048
-à 75'163 à 76'848 à 86'928 à 92'976 à 99'024 à 105'072
-à 78'163 à 79'848 à 89'928 à 96'984 à 104'040 à 111'096
-à 81'163 à 82'848 à 92'928 à 100'992 à 109'056 à 117'120
-à 84'163 à 85'848 à 95'928 à 105'000 à 114'072 à 123'144
-à 87'163 à 88'848 à 98'928 à 109'008 à 119'088 à 129'168
-
-S9
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-45'859
-53'359
-60'259
-66'259
-69'859
-72'859
-75'859
-78'859
-81'859
-84'859
-87'859
-
-S10
-S11
-S12
-S13
-S14
-S15
-à 47'842
-à 55'342 à 57'324 à 74'076 à 75'084 à 76'092 à 77'100
-à 62'242 à 64'224 à 77'904 à 79'920 à 81'936 à 83'952
-à 68'242 à 70'224 à 80'904 à 83'928 à 86'952 à 89'976
-à 71'842 à 73'824 à 83'904 à 87'936 à 91'968 à 96'000
-à 74'842 à 76'824 à 86'904 à 91'944 à 96'984 à 102'024
-à 77'842 à 79'824 à 89'904 à 95'952 à 102'000 à 108'048
-à 80'842 à 82'824 à 92'904 à 99'960 à 107'016 à 114'072
-à 83'842 à 85'824 à 95'904 à 103'968 à 112'032 à 120'096
-à 86'842 à 88'824 à 98'904 à 107'976 à 117'048 à 126'120
-à 89'842 à 91'824 à 101'904 à 111'984 à 122'064 à 132'144
-
-Limites de revenu déterminant pour un couple composé d'un adulte et d'un jeune adulte avec et sans enfants
 Pas d'enfant
 1 enfant
 2 enfants
@@ -2354,7 +2253,6 @@ S4
 à
 à
 à
-
 35'947
 43'447
 50'347
@@ -2379,7 +2277,6 @@ S5
 à
 à
 à
-
 37'930
 45'430
 52'330
@@ -2404,7 +2301,6 @@ S6
 à
 à
 à
-
 39'912
 47'412
 54'312
@@ -2429,7 +2325,6 @@ S7
 à
 à
 à
-
 41'894
 49'394
 56'294
@@ -2454,7 +2349,6 @@ S8
 à
 à
 à
-
 43'877
 51'377
 58'277
@@ -2467,4 +2361,105 @@ S8
 82'877
 85'877
 
-8
+Limites de revenu déterminant pour un couple composé d'un adulte et d'un jeune adulte avec et sans enfants
+
+S1
+Pas d'enfant >>> à
+1 enfant
+>>> à
+2 enfants
+>>> à
+3 enfants
+>>> à
+4 enfants
+>>> à
+5 enfants
+>>> à
+6 enfants
+>>> à
+7 enfants
+>>> à
+8 enfants
+>>> à
+9 enfants
+>>> à
+10 enfants
+>>> à
+
+Limites de revenu déterminant pour un couple de jeunes adultes avec et sans enfants
+
+S9
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S9
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+45'859
+53'359
+60'259
+66'259
+69'859
+72'859
+75'859
+78'859
+81'859
+84'859
+87'859
+
+S10
+S11
+S12
+S13
+S14
+S15
+à 49'825
+à 57'325 à 59'307 à 76'059 à 77'067 à 78'075 à 79'083
+à 64'225 à 66'207 à 79'887 à 81'903 à 83'919 à 85'935
+à 70'225 à 72'207 à 82'887 à 85'911 à 88'935 à 91'959
+à 73'825 à 75'807 à 85'887 à 89'919 à 93'951 à 97'983
+à 76'825 à 78'807 à 88'887 à 93'927 à 98'967 à 104'007
+à 79'825 à 81'807 à 91'887 à 97'935 à 103'983 à 110'031
+à 82'825 à 84'807 à 94'887 à 101'943 à 108'999 à 116'055
+à 85'825 à 87'807 à 97'887 à 105'951 à 114'015 à 122'079
+à 88'825 à 90'807 à 100'887 à 109'959 à 119'031 à 128'103
+à 91'825 à 93'807 à 103'887 à 113'967 à 124'047 à 134'127
+
+S10
+S11
+S12
+S13
+S14
+S15
+43'478 à 46'848
+50'978 à 54'348 à 56'033 à 73'793 à 74'801 à 75'809 à 76'817
+57'878 à 61'248 à 62'933 à 76'613 à 78'629 à 80'645 à 82'661
+63'878 à 67'248 à 68'933 à 79'613 à 82'637 à 85'661 à 88'685
+67'478 à 70'848 à 72'533 à 82'613 à 86'645 à 90'677 à 94'709
+70'478 à 73'848 à 75'533 à 85'613 à 90'653 à 95'693 à 100'733
+73'478 à 76'848 à 78'533 à 88'613 à 94'661 à 100'709 à 106'757
+76'478 à 79'848 à 81'533 à 91'613 à 98'669 à 105'725 à 112'781
+79'478 à 82'848 à 84'533 à 94'613 à 102'677 à 110'741 à 118'805
+82'478 à 85'848 à 87'533 à 97'613 à 106'685 à 115'757 à 124'829
+85'478 à 88'848 à 90'533 à 100'613 à 110'693 à 120'773 à 130'853
+
+821.102
