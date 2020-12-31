@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "935.520"
-title: "Lotterieverordnung"
+title: "Kantonale Geldspielverordnung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/99601/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -14,906 +14,1620 @@ format: "pdf"
 935.520
 
 Ordonnance
-sur les loteries (OL)
-du 20.10.2004 (état au 01.01.2015)
+cantonale sur les jeux d'argent (OCJAr)
+du 02.12.2020 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 10, alinéa 4, 13, 16, 19, alinéa 2, 24, 26, alinéa 3, 27, alinéa 3,
-36, alinéa 5, 37, alinéas 2 et 4, 44, alinéa 1, 49, 50 et 75 de la loi du 4 mai
-1993 sur les loteries (LL)1),
-sur proposition de la Direction de la police et des affaires militaires,
+vu les articles 11, alinéa 1, 17, alinéa 4, 18, alinéa 2, 20, alinéa 1, 21, alinéa 1,
+24, alinéa 3, 30, alinéa 3, lettre b, 32, alinéa 3, 38, alinéa 1, 45, alinéa 1, 47,
+alinéa 3, 49, alinéa 1, 54, alinéa 2, 64, alinéa 1 et 76, alinéas 1 et 2 de la loi
+cantonale du 10 juin 2020 sur les jeux d'argent (LCJAr) 1),
+sur proposition de la Direction de la sécurité,
 arrête:
 
-1 Exploitation des loteries, tombolas et lotos
-1.1 Loteries pour des buts d’utilité publique ou de bienfaisance (loteries
-au sens de la législation fédérale)
-1.1.1 Procédure et conditions pour l’octroi de l’autorisation
+1 Objet
 Art. 1
-Principe
 1
-Les loteries ne sont autorisées que pour des buts d’utilité publique ou de
-bienfaisance d’importance au moins régionale.
+La présente ordonnance règle
+a
+b
+c
+
+les procédures et les modalités d'exploitation des jeux de petite envergure,
+le montant de l'impôt sur les automates de jeux d'adresse,
+le placement, la gestion et l'affectation des moyens du Fonds de loterie et
+du Fonds du sport.
+
+2 Jeux de petite envergure
+2.1 Principes
 Art. 2
-Autorité délivrant les autorisations
 1
-Une loterie ne peut être exploitée que si elle a été autorisée par l’Office de la
-population et des migrations, Service des Fonds et autorisations.
-Art. 3
-Procédure
-1
-La demande pour l'organisation d’une loterie doit être adressée à l’autorité
-d’octroi des autorisations, sur formulaire officiel et avec l’ensemble des pièces
-requises, jusqu’au 30 septembre de l’année précédant le début prévu pour la
-vente des billets.
+Seules les personnes morales remplissant les conditions de la législation fédérale sur les jeux d'argent peuvent exploiter des jeux de petite envergure.
 2
 
-1)
+Les exploitants de petites loteries et de paris sportifs locaux doivent en outre
 
-Les demandes parvenues trop tard sont irrecevables.
+a
+b
+
+avoir leur siège dans le canton,
+poursuivre des buts d'utilité publique en vertu de leurs statuts.
+3
+La participation à des petites loteries et à des paris sportifs locaux ne peut
+pas être liée à la vente de billets d'entrée, de produits ou de services.
+1)
 
 RSB 935.52
 * Tableaux des modifications à la fin du document
-04-83
+20-133
 
 935.520
 
 2
+
+2.2 Procédures
+Art. 3
+Compétence
+1
+Le Secrétariat général est le service compétent de la Direction de la sécurité
+au sens de la LCJAr pour
+a
+b
+
+délivrer les autorisations pour les jeux de petite envergure;
+recevoir les annonces de lotos et de tombolas.
 
 Art. 4
-Contenu de la demande
+Dossier à remettre
 1
-La demande contient en particulier
+Les personnes morales qui demandent l'autorisation d'exploiter un jeu de petite envergure remettent
 a
 
-les indications requises sur l’organisateur ou l’organisatrice de la loterie
-(nom, siège, but, etc.);
+le formulaire officiel de demande dûment complété sous forme électronique;
 b
-la désignation précise du but auquel seront affectés les bénéfices de la
-loterie et les modalités de financement prévues;
+des informations sur la conception et l'exploitation du jeu des points de
+vue technique, organisationnel et financier (plan de jeu), afin de démontrer le respect des prescriptions fédérales et cantonales;
 c
-la valeur totale des billets émis (valeur d’émission), le nombre et le prix
-des billets, la valeur totale des lots et leur nature;
-d
-la date du début et de la clôture de la vente des billets de même que les
-territoires de vente envisagés;
-e
-le lieu, la date et les modalités du tirage;
-f
-les organes de publication dans lesquels sera publié le résultat du tirage
-(liste de tirage);
-g
-l’identité des personnes responsables de l’exploitation correcte de la
-loterie ou, le cas échéant, de l’organisation de vente.
+un programme de protection s'agissant des petits tournois de poker,
+conformément à l'article 39, alinéa 7 de l'ordonnance fédérale du 7 novembre 2018 sur les jeux d'argent (OJAr)1).
 2
-Les pièces suivantes sont jointes à la demande:
+Si l'exploitation de petites loteries et de paris sportifs locaux est déléguée à
+des tiers poursuivant des buts d'utilité publique,
 a
-
-les statuts de l’organisateur ou de l’organisatrice, à moins qu’ils ne soient
-déjà en possession de l’autorité délivrant l’autorisation, ainsi que les
-comptes du dernier exercice,
 b
-le plan des billets gagnants indiquant le nombre, la nature, la valeur et la
-répartition des lots,
-c
-le cas échéant, le contrat passé avec une organisation de vente.
+
+les documents et informations visés à l'alinéa 1 doivent en tenir compte;
+la convention de délégation doit être jointe au dossier.
 3
-La Direction de la police et des affaires militaires peut simplifier la procédure
-pour les loteries dont la valeur d’émission n’excède pas 10'000 francs et
-renoncer à exiger certaines indications ou pièces.
+La demande doit être déposée sous forme électronique au moyen du formulaire officiel accompagné des documents requis.
 Art. 5
-Valeur d’émission
+Conséquence juridique du dépôt tardif de la demande
 1
-La valeur d’émission globale de toutes les loteries organisées pendant une
-année civile ne peut excéder la limite fixée par la Convention intercantonale du
-26 mai 1937 sur l’organisation commune des loteries1).
-
-1)
-
-RSB 945.3
-
-3
-
-935.520
-
+La demande déposée tardivement, soit après les délais fixés aux articles 8,
+alinéa 1, 20, alinéa 1 et 23, alinéa 1, est irrecevable.
 Art. 6
-Subventions du Fonds de loterie ou du Fonds du sport
+Information
 1
-Si les conditions des articles 9ss LL 1) et celles de la présente ordonnance
-pour l’octroi d’une autorisation de loterie sont remplies, mais que l’autorisation
-ne peut pas être délivrée en raison de la limitation mentionnée à l’article 5, les
-requérants ou requérantes reçoivent une subvention du Fonds de loterie ou du
-Fonds du sport.
-2
+Le Secrétariat général de la Direction de la sécurité informe les communes
+des jeux de petite envergure autorisés et annoncés.
 
-Le montant de la subvention est calculé en fonction du bénéfice net d’une
-loterie dont la valeur d’émission serait appropriée au projet.
-3
-
-Des subventions peuvent être octroyées jusqu'à concurrence d’un montant
-total de trois millions de francs par année.
-Art. 7
-Lots en nature
-1
-La valeur des lots en nature est calculée en fonction de leur valeur
-marchande. Si elle a des doutes sur la valeur estimative indiquée dans la
-demande, l’autorité délivrant l’autorisation peut ordonner une estimation à des
-experts, aux frais de l’organisateur ou de l'organisatrice.
-2
-
-La remise de lots en nature sous forme de bons ne peut pas être assortie de
-conditions ni de charges. La durée de validité des bons peut en revanche être
-raisonnablement limitée.
-3
-
-Quand les lots sont à la fois en nature et en espèces, la valeur totale des lots
-doit représenter au minimum 60 pour cent de la valeur d’émission.
-
-1.1.2 Exploitation des loteries
-Art. 8
-Points de vente
-1
-Si la loterie a été autorisée, les billets peuvent être mis en vente sur tout le
-territoire du canton.
-Art. 9
-Vente
-1
-La vente de billets de loterie ne peut pas être liée à la vente de cartes
-d’entrée, de produits ou de prestations de services.
-Art. 10
-Indications sur les billets de loterie
-1
-Les billets de loterie doivent porter sur la face extérieure les indications
-suivantes: identité de l’organisateur ou de l’organisatrice, prix de vente du
-billet, lieu et délai pour le retrait des lots, mention de l’autorisation
-(«officiellement autorisé à la date du»).
 1)
 
-RSB 935.52
+RS 935.511
+
+3
 
 935.520
 
-4
-
-Art. 11
-Tirage et publication
+2.3 Petites loteries
+Art. 7
+Condition
 1
-Un procès-verbal du tirage est dressé et signé par la personne responsable
-de l’exploitation correcte de la loterie.
+Les petites loteries ne sont autorisées que si elles visent des buts d'utilité publique d'importance au moins régionale.
+Art. 8
+Demande
+1
+La demande visant l'émission d'une petite loterie doit être déposée auprès du
+Secrétariat général de la Direction de la sécurité au plus tard le 30 septembre
+de l'année précédant le début prévu de la mise en vente des billets.
+Art. 9
+Valeur d'émission
+1
+Le Secrétariat général de la Direction de la sécurité fixe la valeur totale des
+billets émis (valeur d'émission) à la demande de la personne requérante.
 2
 
-Le procès-verbal donne les noms des participants et participantes, décrit les
-opérations de tirage et indique les numéros des billets gagnants ainsi que les
-lots correspondants.
+Il tient compte des moyens financiers dont la personne requérante a besoin
+pour atteindre le but d'utilité publique.
+Art. 10
+Total des valeurs d'émission
+1
+Le total des valeurs d'émission de toutes les petites loteries émises au cours
+d'une année civile ne peut pas excéder la limite fixée dans la Convention intercantonale du 20 mai 2019 sur l'organisation commune des jeux d'argent
+(IKV 2020)1).
+Art. 11
+Valeur des gains
+1
+La valeur des gains en nature est calculée en fonction de leur valeur marchande.
+2
+
+La remise de gains en nature sous forme de bons ne peut pas être assortie
+de conditions ni de charges.
+Art. 12
+Exploitation
+1
+La participation se fait par l'achat d'un billet.
+2
+
+Les billets peuvent être mis en vente sur tout le territoire cantonal du début de
+l'année jusqu'à la tenue de la manifestation.
 3
 
-Le procès-verbal est affiché publiquement dans la commune du lieu de tirage.
+a
+b
+1)
+
+Ils doivent indiquer, de manière bien visible,
+le nom de l'exploitant,
+le prix du billet,
+RSB 945.3-1
+
+935.520
+c
+d
 
 4
 
-L’autorité délivrant l’autorisation peut exiger le procès-verbal.
-
-Art. 12
-Retrait des lots
-1
-Les lots doivent en règle générale être retirés dans les six mois après la
-publication des résultats du tirage.
-2
-
-Le droit au lot est déchu à l’expiration du délai, au profit du but de la loterie.
+le lieu et le délai de retrait des gains,
+la mention de l'autorisation.
 
 Art. 13
+Tirage et publication
+1
+Le tirage fait l'objet d'un procès-verbal signé par la personne responsable.
+2
+
+Le procès-verbal est publié dans la commune où se déroule le tirage et comporte
+a
+b
+c
+
+les noms des personnes qui y apportent leur concours;
+une description des opérations de tirage;
+les numéros des billets gagnants et la mention des gains correspondants.
+
+Art. 14
+Retrait des gains
+1
+Les gains doivent être retirés dans les trois mois suivant la publication des résultats du tirage.
+2
+
+Le droit au gain échoit à l'expiration du délai, au profit du but de la loterie.
+
+3
+
+Doivent être conservés au moins durant les douze mois suivant le tirage
+
+a
+b
+c
+
+les billets invendus,
+les billets gagnants validés,
+le procès-verbal du tirage.
+
+Art. 15
 Décompte
 1
-Pour les loteries autorisées ayant une valeur d’émission de plus de 50'000
-francs, un décompte des résultats de la loterie est adressé à l’autorité de police
-communale, un mois au plus après l’expiration du délai de retrait des lots.
+Un décompte intermédiaire de la petite loterie est remis à l'autorité qui a délivré l'autorisation trois mois au plus après l'expiration du délai de retrait des
+gains.
 2
 
 a
 b
 c
+
+Il indique
+
+le nombre de billets vendus et les recettes totales de la vente de billets,
+les frais d'exploitation de la petite loterie,
+la valeur des gains retirés et de ceux échus au profit du but de la petite loterie,
 d
+le bénéfice net de la petite loterie,
 e
-
-Le décompte renferme les indications suivantes:
-le nombre des billets vendus et le produit total de la vente des billets,
-les frais généraux induits par l’exploitation de la loterie,
-la valeur des gains retirés et de ceux déchus au profit du but de la loterie,
-le bénéfice net de la loterie,
-l’affectation du bénéfice net.
-
-Art. 14
-Contrôle
-1
-Toutes les pièces nécessaires au contrôle sont présentées aux autorités de
-surveillance à leur demande, pendant ou après l’exploitation de la loterie. Les
-autorités de surveillance sont habilitées à consulter les livres en tout temps.
-
-1.2 Tombolas et lotos
-1.2.1 Dispositions communes
-Art. 15 *
-Principe
-1
-Les tombolas et les lotos peuvent être exploités sans autorisation. *
+l'affectation du bénéfice net.
+3
+Le décompte final de la manifestation est remis à l'autorité qui a délivré l'autorisation un an au plus après la manifestation.
 
 5
 
 935.520
 
-2
-
-Les revenus des tombolas et des lotos ne peuvent être affectés qu’à des buts
-d’utilité publique ou de bienfaisance. *
-3
-
-…
-
-4
-
-…
-
 Art. 16
-
-Vente des billets et des
-cartes
+Autorisation de vente
 1
-Les billets de tombola et les cartes de loto ne peuvent être mis en vente que
-pendant la manifestation. La vente avant cette date est interdite.
-Art. 17
-Lots
-1
-Les lots sont délivrés pendant la manifestation.
+L'autorité qui délivre les autorisations peut autoriser la mise en vente de
+billets d'une petite loterie émise dans un autre canton si une part suffisante des
+revenus est utilisée à des fins revêtant une importance considérable pour le
+canton de Berne.
 2
 
-Il est interdit de délivrer des lots sous forme d’espèces, de métaux précieux
-(sauf les vrenelis d’or et les lingots d’or ou d’argent), de bons à toucher en
-espèces ou d’animaux vivants.
+Les articles 12, alinéa 3, 13 et 15 s'appliquent par analogie.
+
+2.4 Lotos et tombolas
+Art. 17
+1
+Les lotos et les tombolas doivent être annoncés au Secrétariat général de la
+Direction de la sécurité au moins 30 jours à l'avance.
+2
+
+L'annonce est transmise sous forme électronique au moyen du formulaire officiel et comporte au moins
+a
+b
+c
+d
+
+les noms de l'exploitant et de la personne responsable,
+la date et le lieu de la manifestation,
+la somme totale maximale des mises,
+la répartition des gains.
+3
+Les articles 11 et 12, alinéa 1 s'appliquent.
+
+2.5 Paris sportifs locaux
+Art. 18
+Accessibilité au public
+1
+Le public doit avoir accès à l'événement sportif faisant l'objet de paris sportifs
+locaux.
+Art. 19
+Protection des personnes mineures et information
+1
+La limite d'âge pour parier est fixée à 18 ans.
+2
+
+Les compétitions auxquelles participent majoritairement des personnes mineures ne peuvent pas faire l'objet de paris sportifs locaux.
 3
 
-La valeur des lots est calculée en fonction de leur valeur marchande.
+Au moment et à l'endroit où se déroulent les jeux, des informations sont
+mises à disposition de manière bien visible concernant
+a
+b
+c
 
-4
-
-La remise de lots en nature sous forme de bons ne peut pas être assortie de
-conditions ni de charges. La durée de validité des bons peut en revanche être
-raisonnablement limitée.
-
-1.2.2 Tombolas
-Art. 18
-Manifestations assimilables
-1
-Les jeux assimilés à la roue de la fortune sont considérés comme des
-tombolas.
-Art. 19 *
-
-…
-
-Art. 20
-Vente
-1
-La vente de billets de tombola ne peut pas être liée à la vente de cartes
-d’entrée, de produits ou de prestations de services.
-Art. 21 *
-
-…
-
-Art. 22 *
-
-…*
-
-Art. 23 *
-
-…
+les règles de jeu et les règles du tournoi,
+la prévention de la dépendance au jeu et les offres de conseil,
+l'autorisation.
 
 935.520
 
 6
 
-1.2.3 Lotos
-Art. 24
-Cartes de loto
+Art. 20
+Procédure
 1
-La participation à des lotos se fait au moyen de cartes de loto.
+La demande visant l'exploitation d'un pari sportif local doit être déposée auprès du Secrétariat général de la Direction de la sécurité au moins 60 jours à
+l'avance sous forme électronique au moyen du formulaire officiel accompagné
+des documents requis.
+2
 
-1.3 Redevances
-Art. 25
+Le décompte est régi par l'article 38 de la loi fédérale du 29 septembre 2017
+sur les jeux d'argent (LJAr)1).
 
-Redevances dues pour les loteries au sens de la législation
-fédérale *
+2.6 Petits tournois de poker
+Art. 21
+Information
 1
-Les organisateurs et les organisatrices de loteries au sens de la législation
-fédérale versent la redevance suivante: *
-Valeur d’émission (CHF)
+Au moment et à l'endroit où se déroulent les petits tournois de poker, des informations sont mises à disposition de manière bien visible concernant
+a
+b
+c
 
-Redevance (CHF)
+les règles de jeu et les règles du tournoi,
+la prévention de la dépendance au jeu et les offres de conseil,
+l'autorisation.
 
-jusqu’à 6'000
+Art. 22
+Lutte contre la dépendance au jeu
+1
+Quiconque entend proposer au moins douze petits tournois de poker par an
+au même endroit doit désigner une personne responsable et la former de manière appropriée à identifier les joueurs et joueuses présentant des signes de
+dépendance au jeu.
+Art. 23
+Procédure
+1
+La demande visant l'exploitation d'un petit tournoi de poker doit être déposée
+auprès du Secrétariat général de la Direction de la sécurité sous forme électronique au moyen du formulaire officiel accompagné des documents requis deux
+mois à l'avance pour une période de trois mois, soit
+a
+b
+c
+d
 
-5 pour cent de la valeur d'émission, montant
-arrondi à la baisse par tranches de cinq francs
+fin octobre pour le premier trimestre (de janvier à mars),
+fin janvier pour le deuxième trimestre (d'avril à juin),
+fin avril pour le troisième trimestre (de juillet à septembre),
+fin juillet pour le quatrième trimestre (d'octobre à décembre).
+2
+Le Secrétariat général de la Direction de la sécurité peut faire appel, à titre
+consultatif, au service cantonal spécialisé en matière de prévention de la dépendance au jeu.
+3
 
-à partir de 6'000
+1)
 
-300
-
-à partir de 11'000
-
-330
-
-à partir de 12'000
-
-360
-
-à partir de 15'000
-
-450
-
-à partir de 20'000
-
-600
-
-à partir de 25'000
-
-750
-
-à partir de 30'000
-
-900
-
-à partir de 35'000
-
-1000
-
-à partir de 50'000
-
-1250
-
-à partir de 60'000
-
-1500
-
-à partir de 70'000
-
-1750
-
-à partir de 80'000
-
-2000
-
-à partir de 90'000
-
-2250
-
-à partir de 100'000
-
-2500
+Le décompte est régi par l'article 38 LJAr.
+RS 935.51
 
 7
 
 935.520
 
-Valeur d’émission (CHF)
+3 Impôts
+3.1 Automates de jeux d'adresse
+Art. 24
+1
+L'impôt annuel perçu pour chaque automate de jeux d'adresse installé et exploité s'élève à
+a
+b
 
-Redevance (CHF)
+250 francs pour les appareils offrant des chances de réaliser des gains en
+argent ou des avantages appréciables en argent,
+100 francs pour les appareils nécessitant une faible mise et offrant des
+chances d'obtenir un gain en nature.
 
-à partir de 120'000
-
-2750
-
-à partir de 150'000
-
-2 pour cent de la valeur d’émission
-
-2
-
-Lorsque plusieurs loteries sont autorisées pour un même projet, la redevance
-est calculée sur la base du total des valeurs d’émission.
-3
-
-La redevance due pour une autorisation complète d’exploitation (art. 14 LL 1))
-est calculée sur la base d'une quote-part de la valeur d’émission.
-4
-
-L’octroi d’une autorisation limitée d’exploitation (art. 15 LL) est exempte de
-redevance.
+3.2 Compétence et procédure
+Art. 25
+Maisons de jeu
+1
+Le Secrétariat général de la Direction de la sécurité peut conclure une
+convention avec la Commission fédérale des maisons de jeu afin de lui déléguer la taxation et la perception de l'impôt sur les maisons de jeu conformé ment à l'article 123, alinéa 2 LJAr.
 Art. 26
-Loteries de l'Interkantonale Landeslotterie
+Automates de jeux d'adresse
 1
-L'Interkantonale Landeslotterie verse une redevance annuelle représentant
-2,5 pour cent de la valeur d’émission ou du chiffre d’affaires réalisé dans le
-canton de Berne. Si la part versée sous forme de gains dépasse 50 pour cent,
-la redevance se monte à cinq pour cent du bénéfice brut des jeux.
-Art. 27 *
+L'impôt sur les automates de jeux d'adresse est perçu par le Secrétariat général de la Direction de la sécurité.
 
-…
+3.3 Émoluments
+Art. 27
+1
+Les émoluments perçus pour les autorisations, les contrôles et les autres
+actes administratifs sont régis par l'ordonnance du 22 février 1995 fixant les
+émoluments de l'administration cantonale (ordonnance sur les émoluments;
+OEmo)1).
 
+3.4 Affectation de l'impôt sur les maisons de jeu
 Art. 28
-Perception des redevances
 1
-L'Interkantonale Landeslotterie et la Société du Sport-Toto versent la
-redevance annuellement à la Direction de la police et des affaires militaires,
-une fois que les comptes annuels ont été approuvés par les organes des deux
-sociétés.
-2
-
-Les organisateurs et les organisatrices de loteries au sens de la législation
-fédérale versent la redevance à l’autorité délivrant les autorisations, 30 jours au
-plus tard après la clôture de la vente des billets ou après la manifestation. *
-3
-
-Les organisateurs et les organisatrices de loteries extracantonales versent la
-redevance à la Direction de la police et des affaires militaires, 30 jours au plus
-tard après la clôture de la vente des billets dans le canton de Berne.
-4
-
-En cas de retard de paiement, la redevance est majorée d’un intérêt
-moratoire dont le taux correspond à celui des impôts directs du canton et des
-communes.
+L'impôt sur les maisons de jeu est versé
+a
 
 1)
 
-RSB 935.52
+à la commune d'implantation, à hauteur de dix pour cent,
+
+RSB 154.21
 
 935.520
+b
 
 8
 
-5
+au Fonds de lutte contre la toxicomanie au sens de l'article 70 de la loi du
+11 juin 2001 sur l'aide sociale (LASoc)2), à hauteur de cinq pour cent.
 
-Si le contrôle du décompte révèle que le montant de la redevance fixé dans
-l’autorisation ou celui calculé par le ou la titulaire de l’autorisation est trop bas
-ou trop haut, l’autorité qui a délivré l’autorisation rend une décision spéciale.
-
-1.4 Sanctions
+4 Affectation des moyens prélevés sur le Fonds de loterie et le
+Fonds du sport
+4.1 Dispositions communes
+4.1.1 Principes
 Art. 29
+Subventions provenant de différents fonds
 1
-Si les bénéfices d’opérations soumises à la loi sur les loteries ont été affectés
-à un but autre que celui indiqué dans l’autorisation, l’Office de la population et
-des migrations en ordonne, par voie de décision, l’affectation conforme ou, si
-cette solution semble inopportune, la restitution au Fonds de loterie.
+En règle générale, aucune subvention du Fonds de loterie ou du Fonds du
+sport n'est octroyée pour un projet qui est déjà soutenu par l'autre de ces deux
+fonds ou par le Fonds d'encouragement des activités culturelles.
 2
 
-Les articles 70 et 71 du Code pénal suisse (CP)1) sont réservés. *
+Si un projet est financé
 
-2 Affectation des bénéfices des loteries attribués au canton (recettes de
-loterie)
-2.1 Dispositions générales
-Art. 29a * Principe
+a
+
+à la fois par le Fonds de loterie et le Fonds du sport, le subventionnement
+total ne peut excéder 40 pour cent des frais imputables;
+b
+à la fois par le Fonds de loterie ou le Fonds du sport et le Fonds d'encouragement des activités culturelles, le subventionnement total ne peut excéder 60 pour cent des frais totaux.
+3
+Font exception les subventions affectées au domaine de la protection du patrimoine (patrimoine bâti inclus, archéologie exclue).
+Art. 30
+Exceptions à l'unicité des subventions
 1
-Les bénéfices des loteries et des paris revenant au canton sont utilisés
-conformément à la législation régissant les loteries et les paris ainsi que
-l’encouragement des activités culturelles.
-2
+L'unicité des subventions visée à l'article 30, alinéa 1 LCJAr peut admettre
+des exceptions pour
+a
+b
+c
+d
 
-Le Fonds d’encouragement des activités culturelles visé à l’article 34 de la loi
-du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC) 2) est régi
-par les dispositions de la législation sur l’encouragement des activités
-culturelles.
-Art. 30 *
-Placement et administration du Fonds de loterie
+le soutien aux associations et fédérations,
+les compétitions et les grandes manifestations de sport populaire,
+les manifestations dans le domaine de la culture populaire au sens de l'article 46, alinéa 1, lettre b,
+les subventions par personne affectées aux domaines de la société et de
+la culture, dans la catégorie de la culture populaire.
+
+Art. 31
+Communication sur la provenance des moyens
 1
-La fortune du Fonds de loterie est rémunérée au taux d’intérêt d’un compte
-courant appliqué au canton de Berne par la Banque cantonale bernoise. Si le
-Fonds affiche un solde négatif, les intérêts passifs sont débités au taux d’un
-compte courant de crédit appliqué au canton de Berne par la Banque
-cantonale bernoise.
-2
-
-La double signature est nécessaire pour disposer de la fortune. Les
-dispositions pertinentes de l’ordonnance du 3 décembre 2003 sur le pilotage
-des finances et des prestations (OFP)3) s'appliquent par analogie.
-1)
+La personne bénéficiaire signale le soutien reçu de la part du Fonds de loterie
+ou du Fonds du sport sous une forme appropriée et de manière bien visible, en
+accord avec le Secrétariat général de la Direction de la sécurité.
 2)
-3)
 
-RS 311.0
-RSB 423.11
-RSB 621.1
+RSB 860.1
 
 9
 
 935.520
 
-3
-
-Les opérations commerciales sont notées de façon appropriée. Un poste
-compte courant est ouvert dans le Compte d’Etat pour le Fonds de loterie.
-Art. 31
-Compétences en matière d’autorisation de dépenses
+Art. 32
+Réduction des subventions
 1
-La Direction de la police et des affaires militaires décide des dépenses à
-prélever sur le Fonds de loterie jusqu’à 20'000 francs seulement. *
+Une diminution des frais entraîne une réduction des subventions.
 2
 
-Les dépenses de plus de 20'000 francs sont autorisées par le Conseilexécutif, celles qui dépassent ses compétences constitutionnelles par le Grand
-Conseil.
-3
-
-Si un projet est financé à la fois par les moyens ordinaires du canton et par
-les recettes de loterie et que la subvention à prélever sur les recettes de loterie
-ou la dépense totale dépassent la compétence de la Direction, une seule et
-même affaire est soumise au Conseil-exécutif.
-4
-
-Les compétences du Conseil du Jura bernois en vertu des articles 15 et 19 de
-la loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
-minorité francophone du district bilingue de Bienne (loi sur le statut particulier,
-LStP)1) sont réservées. *
-Art. 32 *
-Frais d’administration
-1
-Les frais d’administration du Fonds de loterie vont à la charge du Fonds.
-
-2.2 Principes régissant l’octroi de subventions
+Si les bénéfices nets au sens de l'article 125, alinéa 1 LJAr sont nettement inférieurs à ceux des années précédentes, la Direction de la sécurité peut réduire proportionnellement les subventions annoncées ou calculées sur la base
+de la présente ordonnance, après en avoir informé les bénéficiaires.
 Art. 33
-Demande de subvention
+Refus de verser les subventions
 1
-La demande de subvention à prélever sur le Fonds de loterie est adressée à
-l’administration du Fonds de loterie de la Direction de la police et des affaires
-militaires. *
+L'autorité qui a compétence pour octroyer les subventions peut refuser de les
+verser si elles ont été obtenues par des déclarations fausses ou trompeuses.
+Art. 34
+Directive
+1
+La Direction de la sécurité rédige une directive dans laquelle elle définit les
+grandes lignes de sa pratique en matière d'affectation des moyens, en particulier s'agissant des critères d'octroi des subventions.
 2
 
-Toutes les pièces utiles sont jointes à la demande, mais au minimum un devis
-et un plan de financement. Les autres services auxquels des demandes de
-subvention ont été adressées sont également mentionnés.
+Elle publie la directive.
+
+4.1.2 Subventionnement de bâtiments, d'installations et de travaux de
+construction
+Art. 35
+Principes
+1
+Sont imputables les frais des bâtiments et des installations qui relèvent directement du domaine d'affectation.
+2
+
+Les subventions sont calculées selon les formules figurant aux annexes 1 et
+2, sous réserve de l'article 45, alinéa 3. Elles ne peuvent pas être inférieures à
+500 francs.
+Art. 36
+Promesse de subvention et versement
+1
+Les subventions pour des bâtiments et des installations sont généralement
+promises sur présentation d'un devis, lequel vaut comme plafond des frais.
+2
+
+À la fin des travaux, le décompte détaillé est présenté au service compétent
+ou au service spécialisé mentionné dans la promesse de subvention.
 3
 
-Le service compétent procède aux clarifications nécessaires et requiert le cas
-échéant le corapport des services spécialisés. Il peut exiger la production de
-pièces supplémentaires, telles que statuts, comptes annuels, plans, contrats,
-etc.
-
-1)
-
-RSB 102.1
+Le montant définitif est fixé par la Direction compétente en fonction du décompte et, le cas échéant, d'autres clarifications.
 
 935.520
 
 10
 
-Art. 34
-Demandes a posteriori
+Art. 37
+Demandes subséquentes
 1
-Les demandes déposées après que le projet à soutenir a été entrepris sont
-par principe irrecevables. L'article 28 de l'ordonnance du 25 octobre 2000 sur
-la protection du patrimoine (OPat)2) est réservé.
-Art. 35
-Affectation du Fonds de loterie
-1
-Les moyens du Fonds de loterie sont affectés en priorité à des projets créant
-une valeur durable.
+Une nouvelle demande de subvention pour des investissements dans un bâtiment, des parties d'un bâtiment ou des installations sportives est généralement
+admissible dix ans après l'entrée en force de la dernière décision d'octroi d'une
+subvention.
 2
 
-Les manifestations ne peuvent être soutenues qu’à titre exceptionnel et
-seulement si elles revêtent une importance suprarégionale ou cantonale et si
-elles sont ouvertes à un large public.
-3
+S'agissant du subventionnement d'installations techniques, le Secrétariat général de la Direction de la sécurité assortit la décision d'octroi d'une charge
+précisant, sur la base de la durée de vie moyenne des installations concernées, le délai dans lequel aucune nouvelle demande de subvention n'est admissible à compter de l'entrée en force de la décision.
 
-Des subventions d’aide initiale sont possibles si la poursuite du projet est
-assurée.
-4
-
-Le taux de subventionnement est en règle générale limité à 40 pour cent des
-frais déterminants. Il est possible de dépasser cette limite pour des projets
-d’importance cantonale.
-5
-
-La promesse de subvention expire cinq ans après la date à laquelle elle a été
-émise. Sur demande, l’administration du Fonds de loterie peut prolonger ce
-délai.
-6
-
-Les subventions peuvent être assorties de conditions et de charges.
-
-7
-
-En règle générale, aucune subvention n’est accordée sur le Fonds de loterie
-à un projet qui bénéficie déjà d’une subvention prélevée sur le Fonds du sport
-ou sur le Fonds d’encouragement des activités culturelles. *
-Art. 36
-Subventions pour des bâtiments et des installations
+4.1.3 Subventionnement de manifestations
+Art. 38
 1
-Les subventions pour des bâtiments et des installations sont en règle
-générale promises sur présentation d’un devis. Ce dernier vaut comme limite.
+Les manifestations ne peuvent être soutenues que
+a
+b
+c
+
+si elles présentent une importance au moins régionale;
+si elles sont accessibles au public;
+si la présente ordonnance le prévoit dans le cadre des domaines d'affectation et que les critères complémentaires relatifs à ces derniers sont remplis.
+2
+Elles sont généralement soutenues par des subventions forfaitaires.
+
+4.1.4 Procédure
+Art. 39
+Dépôt de la demande
+1
+La demande de subvention doit être déposée dans les délais prescrits auprès
+du Secrétariat général de la Direction de la sécurité sous forme électronique au
+moyen du formulaire officiel dûment complété et accompagné des documents
+requis.
 2
 
-A la fin des travaux, le décompte détaillé est présenté au service compétent
-ou au service spécialisé mentionné dans la promesse de subvention. Le
-montant définitif est fixé par la Direction compétente en fonction du décompte
-et, le cas échéant, d’autres clarifications.
+Le Secrétariat général de la Direction de la sécurité indique les documents requis pour les différents domaines d'affectation.
+Art. 40
+Délais, échéances et conséquences juridiques
+1
+Les délais et échéances des différents domaines d'affectation et catégories
+de subventions sont régis par l'annexe 3.
+2
+
+La saisie dans le système de gestion électronique des affaires fait foi pour le
+respect des délais et échéances.
 3
 
-Selon l’avancement des travaux, la subvention peut être versée par tranches.
-En pareil cas, une somme suffisante est retenue jusqu’à la présentation du
-décompte final.
-2)
-
-RSB 426.411
+Les demandes déposées tardivement sont irrecevables.
 
 11
 
 935.520
 
-Art. 37
-Versement des subventions
+Art. 41
+Demandes a posteriori
 1
-Les subventions sont versées dès que les conditions requises sont remplies.
+Les demandes déposées après que le projet à soutenir a été entrepris ne
+sont recevables que dans les cas prévus
+a
+b
+
+à l'article 28 de l'ordonnance du 25 octobre 2000 sur la protection du patrimoine (OPat)1),
+à l'annexe 3.
+
+Art. 42
+Versements partiels
+1
+Des versements partiels peuvent être effectués sur la base de factures jusqu'à concurrence de 80 pour cent de la subvention totale si le financement global est assuré.
 2
 
-Pour les subventions prélevées sur le Fonds de loterie en faveur de la
-sauvegarde du patrimoine et des sociétés de musique, les crédits alloués sur
-demande par l’autorité compétente en matière d'autorisation de dépenses sont
-versés respectivement par la Ligue bernoise pour la sauvegarde du patrimoine
-et par l’Association cantonale bernoise de musique. L’administration du Fonds
-de loterie verse la somme globale à ces organisations.
+Sont réservées les dispositions particulières applicables au domaine de la coopération au développement.
+Art. 43
+Prescription
+1
+La promesse de subvention se prescrit par quatre ans.
+2
+
+Le Secrétariat général de la Direction de la sécurité peut prolonger une fois
+de deux ans au plus le délai visé à l'alinéa 1, sur demande motivée.
 3
 
-La Direction de la police et des affaires militaires peut, dans d’autres
-domaines également, collaborer avec des organisations, au sens de l'alinéa 2.
-Art. 38
-Contrôle
+La demande de prolongation doit être déposée au moins deux mois avant la
+prescription.
+
+4.2 Affectation des moyens du Fonds de loterie
+4.2.1 Principes
+Art. 44
+Exclusions
 1
-Le service compétent est habilité à inspecter tous les objets et toutes les
-manifestations subventionnés.
-2
-
-Il peut exiger la production de toutes les pièces utiles et consulter les livres.
-Le Contrôle des finances jouit des mêmes attributions.
-3
-
-La Direction de la police et des affaires militaires peut, dans d’autres
-domaines également, collaborer avec des organisations, au sens de l'alinéa
-2. *
-Art. 39
-Restitution de subventions
-1
-Si des installations sont détournées de leur affectation ou si tout autre cas
-d’affectation abusive de subventions est constaté, la subvention doit être
-restituée conformément à l’article 44 LL1).
-2
-
-L’obligation de restituer se prescrit par cinq ans.
-
-2.2.1 Octroi de subventions dans le domaine de la coopération au
-développement *
-Art. 39a * Projets dans des pays en développement
-1
-Le canton de Berne soutient des projets d'amélioration durable des conditions
-de vie dans des pays en développement en octroyant des subventions
-prélevées sur le Fonds de loterie.
+Sont notamment exclus du subventionnement
+a
+b
+c
+d
+e
+f
 
 1)
 
-RSB 935.52
+les projets commerciaux et à but lucratif,
+les manifestations de représentation et la participation à des manifestations à des fins de représentation,
+les congrès, les conférences, les séminaires, les salons et les ateliers,
+les manifestations visant uniquement le divertissement,
+les projets de recherche et les études, notamment les travaux de fin de
+formation et les publications scientifiques,
+les véhicules, à l'exception des biens du patrimoine mobilier technique.
+
+RSB 426.411
 
 935.520
-2
 
 12
 
-Il peut soutenir les projets visant à subvenir
+Art. 45
+Travaux de construction
+1
+Des subventions peuvent être octroyées pour les travaux de construction générant une plus-value notable.
+2
 
-a
-
-à des besoins matériels dans les domaines de la production de denrées
-alimentaires, de l'approvisionnement en nourriture et en eau potable, de
-l'élimination des eaux usées et des soins médicaux, ou
-b
-à des besoins immatériels dans le domaine de la formation et du travail
-permettant d'acquérir un revenu.
+Le taux de subventionnement des frais imputables est calculé selon la formule figurant à l'annexe 1.
 3
-Les projets ont pour but de garantir une aide à la prise en charge personnelle
-en tenant compte des circonstances locales et naturelles et visent à un
-fonctionnement et à un financement autonomes. Les groupes auxquels ils
-bénéficient y sont associés, de la planification jusqu'à la réalisation.
+
+Des taux fixes peuvent s'appliquer à certaines catégories de petits projets.
+
 4
 
-Des terrains destinés à des projets de construction ne peuvent pas appartenir
-à des personnes privées.
-Art. 39b * Conditions applicables aux organisations requérantes
+Une subvention de dix millions de francs au plus peut être octroyée une fois
+par an, au cas par cas, pour des projets de construction particuliers.
+
+4.2.2 Culture
+Art. 46
+Principes
 1
-Les organisations d'utilité publique ou de bienfaisance dont le siège est sis
-dans le canton de Berne peuvent se voir accorder une subvention si
+Des subventions peuvent être octroyées notamment pour
 a
 
-elles sont certifiées par le Service suisse de certification pour les
-organisations d'utilité publique qui récoltent des dons;
+la culture populaire suisse pratiquée par les associations actives en particulier dans les domaines de la musique de cuivres et de fanfare, du jodel
+et des costumes folkloriques,
 b
-elles disposent du label de qualité du code d'honneur du Réseau
-évangélique suisse, ou
-c
-elles sont en mesure d'attester d'un soutien financier de la Direction du
-développement et de la coopération.
+les manifestations d'importance au moins régionale tenues par ces associations.
 2
-Elles sont autonomes, s'impliquent activement dans la réalisation du projet et
-garantissent une mise en oeuvre neutre sous l'angle confessionnel, y compris
-par les éventuelles associations partenaires.
-Art. 39c * Dépôt des demandes et délai
+Elles doivent avoir une autre affectation que les prestations de soutien prévues par la législation cantonale sur l'encouragement des activités culturelles.
+Art. 47
+Subventions par personne
 1
-Les demandes doivent être déposées avant la fin du mois de février. Elles
-sont examinées une fois par an et soumises à l'organe compétent en matière
-financière pour décision.
+Des subventions de 50 francs au plus par personne peuvent être octroyées
+aux associations actives dans le domaine de la culture populaire au sens de
+l'article 46, alinéa 1, lettre a.
 2
 
-Les projets doivent être mis en oeuvre dans un délai de trois ans.
+Les moyens disponibles annuellement pour les subventions visées à l'alinéa 1
+sont plafonnés à un million de francs.
+3
 
-Art. 39d * Coûts et montant des subventions
+Le Secrétariat général de la Direction de la sécurité fixe le montant possible
+des subventions par personne sur la base de toutes les demandes reçues à
+l'échéance du délai.
+Art. 48
+Autres subventions
 1
-Sont imputables les coûts directement engendrés par le projet dans le pays
-en développement où il est réalisé. Les frais de coordination et d'exploitation
-occasionnés en Suisse ne sont pas pris en compte.
+Des subventions de 100 francs au moins peuvent être octroyées aux associations pour l'acquisition d'uniformes, de costumes folkloriques et d'instruments.
+2
+
+Des subventions de 50'000 francs au plus par manifestation peuvent être octroyées pour les manifestations visées à l'article 46, alinéa 1, lettre b.
 
 13
 
 935.520
 
-2
-
-Le taux de subvention s'élève au maximum à 40 pour cent des coûts
-imputables. Chaque organisation requérante peut voir au maximum deux
-demandes admises par année, pour un montant total ne dépassant pas
-250'000 francs.
-3
-
-Si, au cours d'une année, le montant total de toutes les demandes de
-subvention admises dépasse la somme de quatre millions de francs, chaque
-contribution est diminuée en proportion. D'autres diminutions sont réservées si
-le solde du Fonds de loterie ne permet pas de verser des contributions dans le
-cadre des principes décrits ci-avant.
-Art. 39e * Versement et remboursement
+4.2.3 Protection du patrimoine
+Art. 49
+Principes
 1
-Une fois la décision rendue, les organisations ayant déposé une demande
-reçoivent 80 pour cent des montants qui leur ont été accordés. Elles
-fournissent un rapport intermédiaire chaque année, puis un rapport final, au
-moyen d'un formulaire ad hoc.
-2
-
-Une fois le projet terminé, elles reçoivent les 20 pour cent restants, pour
-autant qu'elles aient respecté les conditions. Si les coûts effectifs sont
-inférieurs à ce qui figurait au budget, le montant restant versé est réduit en
-conséquence.
-3
-
-Les montants qui n'ont pas été utilisés ne peuvent pas être reportés sur
-d'autres projets et doivent être restitués au Fonds de loterie.
-Art. 40 *
-
-…
-
-2.3 Subventions périodiques *
-Art. 40a *
-1
-Des subventions périodiques prélevées sur le Fonds de loterie peuvent être
-accordées conformément à l'article 48a de la loi du 4 mai 1993 sur les loteries 1)
-si les conditions suivantes sont réunies:
+Des subventions peuvent être octroyées pour les mesures visant la conservation et la restauration
 a
 b
-c
 
-1)
+de biens du patrimoine immobilier,
+de biens du patrimoine mobilier technique.
+2
+Seules des personnes morales d'utilité publique peuvent bénéficier de subventions pour des biens du patrimoine mobilier technique.
+3
 
-l'organisation bénéficiaire a exclusivement un caractère d'utilité publique
-et ne s'acquitte pas d'obligations de droit public;
-elle vise principalement la protection et la conservation d'un monument
-historique relevé dans l'inventaire suisse des biens culturels d'importance
-nationale; et
-l'accès du public est garanti.
+Lorsque des biens du patrimoine mobilier technique sont utilisés exclusivement à des fins muséales, ils doivent en outre appartenir à une collection d'importance nationale.
+Art. 50
+Procédure
+1
+La demande de subvention doit être déposée auprès du Service cantonal des
+monuments historiques ou du Service archéologique, subordonnés à l'Office de
+la culture de la Direction de l'instruction publique et de la culture.
+2
 
-RSB 935.52
+Elle est transmise au Secrétariat général de la Direction de la sécurité après
+examen, au plus tard à réception du décompte final.
+Art. 51
+Accessibilité au public
+1
+Le patrimoine subventionné doit, en règle générale, être visible depuis des
+espaces accessibles au public.
+2
+
+Les propriétaires et les ayants droit garantissent l'accès du public au monument historique et aux parcs et jardins annexes pendant au moins deux jours
+par an.
+3
+
+Les moyens de transport historiques doivent pouvoir être utilisés régulièrement par un large public, sous réserve de l'article 49, alinéa 3.
+Art. 52
+Protection du patrimoine bâti
+1
+Des subventions peuvent être octroyées pour les mesures visant la protection
+du patrimoine bâti, sur la base d'un contrat de prestations passé avec l'Office
+de la culture.
 
 935.520
 
 14
 
+Art. 53
+Plafonnement des subventions
+1
+Le montant total des subventions affectées à la protection du patrimoine, patrimoine bâti inclus, est plafonné à une moyenne annuelle de dix millions de
+francs sur une période quadriennale.
 2
 
-Les subventions portent sur les frais de conservation et d'entretien des
-monuments historiques, dans la mesure où la nécessité de les financer est
-attestée.
+Le Secrétariat général de la Direction de la sécurité et l'Office de la culture
+dressent un bilan intermédiaire au plus tard à la moitié de la période quadriennale et prennent les mesures qui s'imposent.
+3
 
-3 Dispositions transitoires et dispositions finales
-Art. 41
-Demandes pendantes
-1
-Les demandes pendantes à la date d’entrée en vigueur de la présente
-ordonnance sont traitées selon les dispositions de cette dernière.
-Art. 42
-Abrogation d’un acte législatif
-1
-L’ordonnance du 26 janvier 1994 sur les loteries (OL; RSB 935.520) est
-abrogée.
-Art. 43
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2005.
+Les subventions destinées aux sites archéologiques, aux lieux de découvertes et aux ruines ne sont pas soumises au plafond prévu à l'alinéa 1.
 
-T1 Disposition transitoire de la modification du 29.10.2014 *
-Art. T1-1 *
+4.2.4 Nature et protection de l'environnement
+Art. 54
 1
-Le nouveau droit s'applique aux demandes pendantes au moment de l'entrée
-en vigueur de la présente modification.
+Des subventions peuvent être octroyées pour les projets de protection de la
+nature et de l'environnement qui visent en particulier
+a
+b
+c
 
-Berne, le 20 octobre 2004
+la promotion de la biodiversité,
+la conservation des milieux naturels,
+la sensibilisation de la population.
+2
+Sont exclus notamment les projets dans les domaines
+a
+b
+c
 
-Au nom du Conseil-exécutif,
-la présidente: Egger-Jenzer
-le chancelier: Nuspliger
+de la protection contre le bruit,
+de la pollution de l'air, des eaux et de l'environnement,
+de la pollution lumineuse.
+3
+Le subventionnement de manifestations peut s'élever à 30 pour cent au plus
+des frais imputables, mais à 500'000 francs au plus par manifestation.
+
+4.2.5 Coopération au développement et secours en cas de catastrophe
+Art. 55
+Principes
+1
+Des subventions peuvent être octroyées pour des projets visant à couvrir durablement les besoins vitaux et à améliorer les conditions de vie dans les pays
+en développement.
+2
+
+La priorité va au tiers des pays du monde les moins prospères selon l'indice
+de développement humain (Human Development Index) des Nations Unies.
 
 15
 
 935.520
 
+Art. 56
+Conditions applicables aux projets
+1
+Des subventions peuvent être octroyées pour les projets qui visent à couvrir
+a
+
+des besoins matériels dans les domaines de la production de denrées alimentaires, de l'approvisionnement en nourriture et en eau potable, de l'élimination des eaux usées et des soins médicaux, ou
+b
+des besoins immatériels dans les domaines de la formation et de l'activité
+lucrative.
+2
+Les projets
+a
+
+apportent une aide à la prise en charge personnelle en tenant compte des
+circonstances locales et naturelles;
+b
+deviennent progressivement autonomes en matière de fonctionnement et
+de financement;
+c
+intègrent les groupes auxquels ils bénéficient, de la planification à la réalisation.
+3
+Les terrains destinés à des projets de construction ne peuvent pas appartenir
+à des personnes privées.
+Art. 57
+Conditions applicables aux organisations requérantes
+1
+Les organisations d'utilité publique ou de bienfaisance dont le siège se trouve
+dans le canton peuvent obtenir une subvention
+a
+
+si elles sont certifiées par le service suisse de certification pour les organisations d'utilité publique qui récoltent des dons (ZEWO) ou
+b
+si elles sont en mesure d'attester d'un soutien financier de la Direction du
+développement et de la coopération.
+2
+Elles sont autonomes, s'impliquent activement dans la réalisation du projet et
+garantissent une mise en œuvre neutre sur le plan confessionnel, y compris
+par les organisations partenaires, le cas échéant.
+Art. 58
+Dépôt des demandes et mise en œuvre
+1
+Les demandes doivent être déposées avant la fin du mois de février. Elles
+sont examinées une fois par an et soumises pour décision à l'organe compétent en matière d'autorisation de dépenses.
+2
+
+Deux demandes au plus peuvent être prises en compte par année et par organisation requérante.
+3
+
+Les projets doivent être mis en œuvre dans un délai de trois ans.
+
+935.520
+
+16
+
+Art. 59
+Calcul et plafonnement des subventions
+1
+Sont imputables les frais directement engendrés par le projet dans le pays en
+développement où il est réalisé. Les charges de coordination et d'exploitation
+occasionnées en Suisse ne sont pas prises en compte.
+2
+
+La subvention est plafonnée
+
+a
+b
+
+à 40 pour cent des frais imputables et
+à 250'000 francs par organisation.
+3
+Les moyens disponibles pour la coopération au développement sont plafonnés à dix pour cent des bénéfices nets au sens de l'article 125, alinéa 1 LJAr
+attribués chaque année au canton, et au maximum à trois millions de francs.
+4
+
+Si le montant total de toutes les demandes de subvention admises la même
+année dépasse la somme de trois millions de francs, chaque subvention est réduite en proportion. Les réductions prévues à l'article 32, alinéa 2 sont réservées.
+Art. 60
+Versement et restitution
+1
+Après réception, sous forme électronique, du formulaire officiel accompagné
+des documents requis, les subventions sont versées
+a
+b
+
+à hauteur de 35 pour cent une fois la décision rendue,
+à hauteur de 35 pour cent une fois le premier décompte intermédiaire établi,
+c
+à hauteur de 30 pour cent une fois le projet terminé et le décompte final
+établi.
+2
+Les montants non utilisés ne peuvent pas être reportés sur d'autres projets et
+doivent être restitués au Fonds de loterie.
+Art. 61
+Secours en cas de catastrophe
+1
+Des subventions peuvent être octroyées pour les aides d'urgence liées à une
+catastrophe naturelle ou à une grande crise humanitaire en Suisse ou à l'étranger.
+2
+
+Elles sont généralement versées immédiatement après la décision de l'organe compétent en matière d'autorisation de dépenses.
+
+17
+
+935.520
+
+4.2.6 Société
+Art. 62
+Principes
+1
+Des subventions peuvent être octroyées pour certains projets destinés en
+particulier à la jeunesse ou à la promotion de la cohésion sociale, pour autant
+que ceux-ci s'adressent à de larges pans de la population et soient accessibles
+au public.
+2
+
+Sont exclus du subventionnement notamment les domaines suivants:
+
+a
+b
+c
+d
+e
+f
+
+écoles,
+prise en charge d'enfants,
+asile,
+foyers,
+prise en charge spéciale,
+campagnes d'information et de sensibilisation des autorités.
+3
+Le subventionnement de manifestations peut s'élever à 30 pour cent au plus
+des frais imputables, mais à 500'000 francs au plus par manifestation.
+Art. 63
+Subventions par personne pour les organisations de jeunesse
+1
+Des subventions de 50 francs au plus peuvent être octroyées, pour chaque
+membre âgé de 5 à 20 ans domicilié dans le canton, aux associations et fédérations de jeunesse actives qui
+a
+b
+c
+d
+e
+
+sont organisées au niveau cantonal;
+sont ouvertes à tous les enfants et jeunes;
+proposent des activités scoutes ou comparables;
+établissent un programme annuel;
+ne sont pas sous la responsabilité des pouvoirs publics.
+2
+Les moyens disponibles annuellement pour les subventions visées à l'alinéa 1
+sont plafonnés à 500'000 francs.
+3
+
+Les demandes doivent être déposées dans le délai fixé à l'annexe 3 auprès
+du Secrétariat général de la Direction de la sécurité, lequel fixe le montant possible des subventions par personne sur la base de toutes les demandes reçues
+à l'échéance du délai.
+
+935.520
+
+18
+
+4.2.7 Grands projets d'utilité publique revêtant une importance
+considérable pour le canton
+Art. 64
+Principes
+1
+Des subventions peuvent être octroyées pour certains projets d'utilité publique
+a
+b
+
+revêtant une importance intercantonale, nationale ou internationale;
+présentant une grande utilité économique pour le canton.
+2
+Le canton doit participer au financement à hauteur d'un montant au moins
+égal provenant des fonds publics ordinaires.
+3
+
+a
+b
+c
+
+Sont exclus du subventionnement notamment
+les manifestations,
+les projets d'infrastructure dans le domaine des transports,
+les projets dont l'organisation incombe principalement au canton.
+
+Art. 65
+Plafonnement des subventions
+1
+Les moyens disponibles annuellement pour ce domaine d'affectation sont plafonnés à deux millions de francs.
+
+4.2.8 Subventions périodiques destinées à la conservation et à
+l'entretien de monuments historiques d'importance nationale
+Art. 66
+Importance exceptionnelle
+1
+En complément des critères définis à l'article 61 LCJAr, l'importance exceptionnelle d'un monument historique repose sur
+a
+
+son statut historique, lequel n'est pas, en principe, lié à certaines personnes en particulier;
+b
+son statut architectural, notamment l'intérêt qu'il présente dans le contexte
+d'une période architecturale;
+c
+la comparaison avec les objets bernois de même catégorie architecturale
+classés d'importance nationale à l'Inventaire suisse des biens culturels
+d'importance nationale et régionale;
+d
+son image particulière dans le contexte local et paysager.
+2
+Le Secrétariat général de la Direction de la sécurité entend le Service cantonal des monuments historiques lors de l'appréciation des critères énumérés à
+l'article 61 LCJAr et à l'alinéa 1, lettres a à d.
+
+19
+
+935.520
+
+Art. 67
+Nécessité financière
+1
+La nécessité financière visée à l'article 62 LCJAr n'est pas donnée si le monument historique génère des recettes permettant d'assurer sa conservation et
+son entretien sans le soutien de tiers.
+Art. 68
+Accessibilité au public
+1
+L'accès du public aux monuments historiques est suffisamment garanti si un
+nombre en principe illimité de personnes peuvent les visiter gratuitement ou
+pour un prix raisonnable au moins 24 jours par an.
+
+4.3 Affectation des moyens du Fonds du sport
+4.3.1 Principes
+Art. 69
+Affectation
+1
+Dans le cadre des domaines d'affectation énumérés à l'article 44, alinéa 1 LCJAr, les moyens du Fonds du sport sont destinés à promouvoir
+a
+b
+c
+
+le sport populaire essentiellement,
+la relève dans le sport de compétition,
+des projets d'utilité publique servant à la pratique du sport le plus directement possible.
+2
+Ils sont réservés au sport défini comme une activité physique et motrice directe qui caractérise la discipline.
+3
+
+a
+b
+c
+d
+e
+f
+g
+h
+i
+
+Sont exclus du subventionnement en particulier
+les manifestations à caractère commercial,
+le sport professionnel,
+les sports motorisés,
+les sports extrêmes et à risque,
+les sports de réflexion,
+l'e-sport,
+les sports centrés sur des animaux,
+les publications scientifiques, les congrès et les travaux et activités comparables en lien avec le sport,
+les activités sportives organisées par des organismes publics.
+
+935.520
+
+20
+
+Art. 70
+Droit aux subventions
+1
+Des subventions peuvent être octroyées, aux conditions énoncées aux articles 26 ss LCJAr,
+a
+b
+c
+d
+e
+f
+
+aux associations et fédérations sportives cantonales dont le siège se
+trouve dans le canton et à leurs membres domiciliés dans le canton;
+aux autres organisations cantonales bernoises d'utilité publique qui soutiennent le sport dans le canton;
+aux fédérations sportives intercantonales, pour autant que la présente ordonnance le prévoie expressément dans le cadre des domaines d'affectation;
+aux communes du canton, pour autant que la présente ordonnance le
+prévoie expressément dans le cadre des domaines d'affectation;
+aux unités administratives cantonales, pour autant que la présente ordonnance le prévoie expressément dans le cadre des domaines d'affectation;
+aux personnes extérieures au canton qui y organisent des compétitions
+sportives.
+
+4.3.2 Construction et remise en état d'infrastructures sportives
+Art. 71
+Droit aux subventions
+1
+Des subventions peuvent être octroyées pour
+a
+
+la construction et la remise en état d'infrastructures sportives dans le canton,
+b
+des installations sportives mobiles,
+c
+des grands engins d'entretien.
+2
+Pour les communes, le droit aux subventions se limite aux affectations visées
+à l'alinéa 1, lettres a et b.
+3
+
+Pour les unités administratives cantonales, le droit aux subventions se limite à
+l'affectation visée à l'alinéa 1, lettre b.
+Art. 72
+Accessibilité au public et ampleur du subventionnement
+1
+Les infrastructures sportives subventionnées par le Fonds du sport doivent
+être mises à la disposition du public et de tout groupe à but non lucratif, gratuitement ou tout au plus à un prix couvrant les frais.
+2
+
+Les infrastructures sportives dont la construction est prévue par le droit public
+peuvent bénéficier de subventions du Fonds du sport dans la mesure où des
+associations ont la possibilité de les utiliser régulièrement au-delà du cadre de
+l'obligation légale.
+
+21
+
+935.520
+
+3
+
+Sont déterminants les frais relatifs à la réalisation de parties d'infrastructures
+sportives servant directement à des buts sportifs.
+Art. 73
+
+Calcul des subventions et contingentement des domaines visés à
+l'article 71, alinéa 1, lettres a et b
+1
+Pour les domaines visés à l'article 71, alinéa 1, lettres a et b, le taux de subventionnement des frais imputables est calculé selon la formule figurant à l'annexe 2.
+2
+
+Le Conseil-exécutif peut fixer chaque année le total des subventions sur la
+base des recettes du Fonds du sport.
+3
+
+Les subventions sont octroyées annuellement selon la date de réception des
+demandes dûment déposées, jusqu'à concurrence du total prévu à l'alinéa 2.
+Art. 74
+Subventions pour les grands engins d'entretien
+1
+Des subventions peuvent être octroyées pour les grands engins d'entretien
+servant à effectuer des préparatifs spécifiques et indispensables à la pratique
+du sport, à hauteur de dix pour cent au plus des frais imputables et de
+10'000 francs au plus.
+2
+
+Les engins d'entretien donnant droit aux subventions sont les surfaceuses à
+glace et les dispositifs traceurs pour pistes de ski de fond.
+
+4.3.3 Matériel sportif
+Art. 75
+Principes
+1
+Des subventions peuvent être octroyées aux associations, aux fédérations et
+aux communes du canton pour l'acquisition de matériel sportif mobile.
+2
+
+Les communes mettent le matériel sportif à la disposition des associations et
+des fédérations, gratuitement et sans restriction.
+Art. 76
+Droit aux subventions
+1
+Le matériel donnant droit aux subventions comprend le matériel usuel et impersonnel servant à la pratique du sport ainsi que ses éléments.
+2
+
+Le matériel personnel et le matériel de consommation courante ne peuvent
+pas être subventionnés.
+3
+
+Le Secrétariat général de la Direction de la sécurité établit et publie une liste
+du matériel sportif donnant droit aux subventions.
+
+935.520
+
+22
+
+Art. 77
+Montant
+1
+Des plafonds peuvent être fixés pour certains types de matériel.
+2
+
+Les subventions ne peuvent pas être inférieures à 100 francs.
+
+4.3.4 Promotion des associations et des fédérations
+Art. 78
+Principes
+1
+Des subventions peuvent être octroyées pour les mesures de promotion du
+sport visant
+a
+b
+c
+d
+e
+
+la relève dans le sport populaire,
+la relève dans le sport de compétition,
+les cours,
+le soutien général aux fédérations (subventions aux fédérations),
+la participation à des compétitions sportives européennes.
+
+Art. 79
+Relève dans le sport populaire
+1
+Seules ont droit aux subventions pour la relève dans le sport populaire les associations sportives cantonales qui les affectent à l'organisation d'activités
+sportives destinées à des jeunes âgés de 5 à 20 ans et domiciliés dans le canton.
+2
+
+Les moyens disponibles pour les subventions à la promotion de la relève
+dans le sport populaire sont plafonnés à deux millions de francs par année civile, dont
+a
+
+1,5 million de francs au moins sont prévus pour des subventions par personne,
+b
+500'000 francs au plus sont prévus pour des subventions supplémentaires
+aux associations.
+3
+Le Secrétariat général de la Direction de la sécurité fixe le montant possible
+des subventions par personne jusqu'à concurrence de 50 francs sur la base de
+toutes les demandes reçues à l'échéance du délai.
+Art. 80
+Relève dans le sport de compétition
+1
+Des subventions visant la promotion de la relève dans le sport de compétition
+peuvent être octroyées pour la relève des cadres et les jeunes talents âgés de
+5 à 20 ans et domiciliés dans le canton, jusqu'à concurrence de trois millions
+de francs par année civile.
+
+23
+2
+
+935.520
+
+Elles peuvent être octroyées
+
+a
+b
+
+aux fédérations sportives cantonales, pour la relève des cadres,
+aux fédérations sportives intercantonales, pour la relève des cadres domiciliés dans le canton,
+c
+aux organismes d'utilité publique qui ont leur siège dans le canton et qui
+sont responsables de centres régionaux de prestations et de centres d'appui situés dans le canton.
+3
+Le Secrétariat général de la Direction de la sécurité
+a
+b
+c
+
+classe les fédérations ayant déposé une demande à l'échéance du délai
+en se fondant sur des critères objectifs;
+définit une subvention forfaitaire de base et une part variable dépendant
+du classement prévu à la lettre a;
+fixe la subvention pour une durée à déterminer.
+
+Art. 81
+Cours
+1
+Les subventions aux cours, calculées en fonction du taux de subventionnement fixé par le Secrétariat général de la Direction de la sécurité, peuvent être
+octroyées aux fédérations sportives cantonales ou intercantonales qui assurent
+l'organisation, la publication et la comptabilité de formations et de perfectionnements destinés aux responsables d'entraînements et aux personnes exerçant
+une fonction dirigeante.
+2
+
+Sont imputables au plus huit leçons quotidiennes de 60 minutes suivies par
+des personnes domiciliées dans le canton.
+3
+
+Les moyens disponibles pour les subventions aux cours sont plafonnés à
+700'000 francs par année civile.
+Art. 82
+Soutien général aux fédérations
+1
+Des subventions peuvent être octroyées
+a
+
+aux fédérations cantonales, en guise de soutien pour les prestations fournies aux associations sportives bernoises et à leurs membres,
+b
+aux fédérations intercantonales, de façon proportionnelle, pour autant que
+25 pour cent au moins des associations membres aient leur siège dans le
+canton.
+2
+Le Secrétariat général de la Direction de la sécurité fixe le montant possible
+des subventions par fédération pour une durée à déterminer, sur la base de
+toutes les demandes reçues à l'échéance du délai et en se fondant sur des critères objectifs.
+
+935.520
+
+24
+
+3
+
+Les moyens disponibles pour le soutien général aux fédérations sont plafonnés à 700'000 francs par année civile.
+Art. 83
+Participation à des compétitions sportives européennes
+1
+Des subventions peuvent être octroyées pour la participation de sportifs et
+sportives bernois, individuellement ou par équipe, à des coupes ou des championnats européens.
+2
+
+La sélection des participants et participantes a lieu à l'issue d'épreuves nationales ou internationales de qualification.
+3
+
+Sont imputables les frais de déplacement effectifs, à hauteur de 40 pour cent
+au plus, et les jours déterminés de participation à l'événement, à hauteur de
+40 francs par jour et par sportif ou sportive.
+
+4.3.5 Autres formes de promotion du sport
+Art. 84
+Principes
+1
+Des subventions peuvent être octroyées pour des mesures de promotion du
+sport dans les domaines suivants:
+a
+b
+c
+
+compétitions sportives,
+manifestations de sport populaire,
+projets particuliers de promotion du sport.
+
+Art. 85
+Conditions pour le subventionnement de compétitions sportives
+1
+Des subventions peuvent être octroyées pour des compétitions sportives organisées par des entités cantonales bernoises et se déroulant
+a
+b
+
+dans le canton,
+dans d'autres cantons, à l'intention de sportifs et sportives bernois.
+2
+Les compétitions sportives organisées par des entités extérieures au canton
+et se déroulant dans le canton peuvent être subventionnées à hauteur de la
+moitié du taux applicable si des associations bernoises et des sportifs et sportives bernois y participent. La part des associations bernoises et des sportifs et
+sportives bernois doit s'élever à 25 pour cent au moins du nombre total de participants.
+Art. 86
+Montant des subventions aux compétitions sportives
+1
+Les subventions comprennent
+a
+b
+
+deux francs par sportif participant ou sportive participante,
+20 pour cent des frais de compétition imputables.
+
+25
+2
+
+935.520
+
+Ne sont pas imputables, en particulier, les frais relatifs
+
+a
+b
+
+aux prix en espèces,
+aux VIP et aux sponsors.
+3
+Les moyens disponibles par compétition sportive sont plafonnés à
+10'000 francs.
+4
+
+a
+b
+
+Dans le Jura bernois
+les montants visés à l'alinéa 1 ont valeur de directive pour le Conseil du
+Jura bernois,
+le Conseil du Jura bernois fixe les montants dans un règlement soumis au
+Conseil-exécutif pour approbation.
+
+Art. 87
+Demandes de subvention pour des compétitions sportives
+1
+La demande doit être déposée sous forme électronique auprès du Secrétariat
+général de la Direction de la sécurité avec les documents requis et définitifs au
+plus tard à la fin de l'année civile suivant la compétition sportive.
+Art. 88
+Grandes manifestations de sport populaire
+1
+Des subventions peuvent être octroyées pour les grandes manifestations de
+sport populaire qui
+a
+
+sont organisées exclusivement par des entités cantonales bernoises et se
+déroulent dans le canton;
+b
+s'étendent sur plusieurs cantons et ont lieu à 15 pour cent au moins dans
+le canton.
+2
+Elles sont plafonnées à 10'000 francs par manifestation et à 300'000 francs
+par an au total.
+3
+
+Les subventions aux projets visés à l'alinéa 1, lettre b sont proportionnelles à
+la part du projet se déroulant dans le canton.
+Art. 89
+Projets particuliers de promotion du sport
+1
+Des subventions peuvent être octroyées, à titre de financement initial, pour
+des projets particuliers de promotion du sport, en particulier dans le domaine
+du sport populaire, s'ils sont uniques et revêtent une importance considérable
+pour le canton, jusqu'à concurrence de 500'000 francs par an.
+2
+
+Les conditions énumérées ci-après s'appliquent aux projets visés à l'alinéa 1
+qui sont placés sous la responsabilité du canton:
+a
+b
+
+ce dernier supporte un tiers au moins des frais;
+un projet au plus par an peut être soutenu.
+
+935.520
+
+26
+
+3
+
+La demande doit parvenir au Secrétariat général de la Direction de la sécurité
+avant le début du projet.
+
+5 Droit financier
+5.1 Dispositions générales
+Art. 90
+Dispositions applicables
+1
+Les dispositions suivantes de la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP)1) s'appliquent par analogie au Fonds de loterie
+et au Fonds du sport:
+a
+b
+c
+
+article 46, alinéas 2 et 4 LFP,
+article 52 LFP,
+articles 68 à 74 LFP, exception faite de l'article 71 LFP.
+
+Art. 91
+
+Compétences en matière d'autorisation de dépenses dans le domaine du Fonds de loterie
+1
+La Direction de la sécurité autorise les dépenses nouvelles uniques
+a
+b
+
+jusqu'à concurrence de 100'000 francs dans le domaine de la protection
+du patrimoine au sens de l'article 43, alinéa 1, lettre b LCJAr,
+jusqu'à concurrence de 20'000 francs dans les autres domaines d'affectation énumérés à l'article 43, alinéa 1 LCJAr.
+
+Art. 92
+
+Compétences en matière d'autorisation de dépenses dans le domaine du Fonds du sport
+1
+La Direction de la sécurité autorise les dépenses nouvelles uniques jusqu'à
+concurrence de 200'000 francs.
+
+5.2 Administration des fonds
+Art. 93
+Gestion
+1
+Le Secrétariat général de la Direction de la sécurité gère le Fonds de loterie
+et le Fonds du sport.
+2
+
+Les frais de gestion sont mis à la charge des fonds et approuvés par le
+Conseil-exécutif et le Grand Conseil dans le cadre des comptes annuels.
+
+1)
+
+RSB 620.0
+
+27
+
+935.520
+
+3
+
+La double signature est nécessaire pour disposer des moyens des fonds. Les
+dispositions pertinentes de l'ordonnance du 3 décembre 2003 sur le pilotage
+des finances et des prestations (OFP)2) s'appliquent par analogie.
+Art. 94
+Placement
+1
+Les moyens du Fonds de loterie et du Fonds du sport sont placés à l'Adminis tration des finances.
+2
+
+Les avoirs sont rémunérés au taux d'intérêt que la Banque cantonale bernoise pratique dans le canton pour les comptes courants.
+3
+
+Aucun intérêt négatif n'est prélevé.
+
+4
+
+Si un fonds présente un solde négatif, des intérêts passifs sont dus conformément au taux d'intérêt que la Banque cantonale bernoise pratique dans le canton pour les comptes courants de crédit.
+
+6 Dispositions transitoires
+Art. 95
+Petites loteries
+1
+Les demandes visant l'exploitation de petites loteries en 2021 doivent être déposées d'ici au 28 février 2021 auprès de l'autorité qui délivre les autorisations.
+Art. 96
+
+Demandes de subvention relevant de la compétence du Grand
+Conseil
+1
+Les demandes de subvention relevant de la compétence du Grand Conseil en
+matière d'autorisation de dépenses sont examinées selon l'ancien droit si le
+Conseil-exécutif a arrêté sa proposition à l'intention du Grand Conseil sous le
+régime de la loi du 4 mai 1993 sur les loteries (LLot)2).
+Art. 97
+Délais applicables aux demandes de subvention
+1
+Pour les subventions par personne à charge du Fonds de loterie, le premier
+délai de dépôt des demandes échoit le 30 juin 2021.
+2
+
+Pour les costumes folkloriques, les uniformes et les instruments acquis jusqu'à la fin de l'année 2020 dans la catégorie définie à l'article 46, alinéa 1,
+lettre a, les demandes de subvention peuvent être déposées jusqu'au 30 mars
+2021. Elles sont régies par l'ancien droit.
+
+2)
+2)
+
+RSB 621.1
+RSB 935.52
+
+935.520
+
+28
+
+3
+
+Dans le domaine de la coopération au développement, les requérants et requérantes disposant du label de qualité du code d'honneur du Réseau évangélique suisse peuvent déposer des demandes jusqu'au 28 février 2021.
+4
+
+Les organisations de jeunesse d'utilité publique visées à l'article 63, alinéa 1
+peuvent déposer des demandes de subvention pour leurs camps qui ont eu
+lieu en 2020 jusqu'au 31 janvier 2021. Ces demandes sont régies par l'ancien
+droit.
+5
+
+Pour le soutien général aux fédérations visé à l'article 82, les fédérations
+peuvent déposer une demande de subvention pour l'année 2021 jusqu'au
+30 juin 2021.
+Art. 98
+
+Conventions de prestations dans le domaine des subventions périodiques
+1
+Les conventions de prestations existant avec des bénéficiaires de subventions périodiques conformément à l'article 48a LLot au moment de l'entrée en
+vigueur de la présente ordonnance restent valables jusqu'à la fin de la période
+de prestations.
+
+7 Dispositions finales
+Art. 99
+Modification d'actes législatifs
+1
+Les actes législatifs suivants sont modifiés:
+a
+b
+c
+d
+e
+
+1)
+2)
+3)
+4)
+5)
+
+ordonnance du 2 novembre 2005 sur le statut particulier du Jura bernois
+et sur la minorité francophone du district bilingue de Bienne (ordonnance
+sur le statut particulier, OStP)1),
+ordonnance du 11 novembre 1987 sur le crédit de représentation du
+Conseil-exécutif2),
+ordonnance du 22 février 1995 fixant les émoluments de l'administration
+cantonale (ordonnance sur les émoluments; OEmo) 3),
+ordonnance du 13 novembre 2013 sur l'encouragement des activités
+culturelles (OEAC)4),
+ordonnance du 25 octobre 2000 sur la protection du patrimoine (OPat) 5).
+
+RSB 102.111
+RSB 152.061
+RSB 154.21
+RSB 423.411.1
+RSB 426.411
+
+29
+
+935.520
+
+Art. 100
+Abrogation d'actes législatifs
+1
+Les actes législatifs suivants sont abrogés:
+a
+b
+c
+
+ordonnance du 24 mars 2010 sur le Fonds du sport (OFSp)1),
+ordonnance du 20 octobre 2004 sur les loteries (OL)2),
+ordonnance du 20 décembre 1995 sur les appareils de jeu (OAJ)3).
+
+Art. 101
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er janvier 2021.
+
+Berne, le 2 décembre 2020
+
+1)
+2)
+3)
+
+RSB 437.63
+RSB 935.520
+RSB 935.551
+
+Au nom du Conseil-exécutif,
+le président: Schnegg
+le chancelier: Auer
+
+935.520
+
+30
+
 Tableau des modifications par date de décision
 Décision
-20.10.2004
-02.11.2005
-02.11.2005
-02.11.2005
-02.11.2005
-26.04.2006
-17.10.2007
-17.10.2007
-17.10.2007
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-13.11.2013
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
+02.12.2020
 
-Entrée en
-vigueur
-01.01.2005
-01.01.2006
-01.01.2006
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+Entrée en vigueur
+01.01.2021
 
 Elément
 
@@ -922,110 +1636,14 @@ Modification
 Référence ROB
 
 Texte législatif
-Art. 31 al. 4
-Art. 38 al. 3
-Titre 2.3
-Art. 40a
-Art. 29 al. 2
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 22
-Art. 15
-Art. 19
-Art. 21
-Art. 22
-Art. 23
-Art. 25
-Art. 25 al. 1
-Art. 27
-Art. 28 al. 2
-Art. 29a
-Art. 30
-Art. 31 al. 1
-Art. 32
-Art. 33 al. 1
-Art. 40
-Art. 35 al. 7
-Titre 2.2.1
-Art. 39a
-Art. 39b
-Art. 39c
-Art. 39d
-Art. 39e
-Titre T1
-Art. T1-1
 
 première version
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-titre modifié
-modifié
-abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 
-04-83
-05-130
-05-130
-06-9
-06-9
-06-54
-07-107
-07-107
-07-107
-09-119
-09-119
-09-119
-09-119
-09-119
-09-119
-09-119
-09-119
-09-119
-12-105
-12-105
-12-105
-12-105
-12-105
-12-105
-13-103
-14-108
-14-108
-14-108
-14-108
-14-108
-14-108
-14-108
-14-108
+20-133
+
+31
 
 935.520
-
-16
 
 Tableau des modifications par disposition
 Elément
@@ -1033,177 +1651,408 @@ Elément
 Décision
 
 Texte législatif
-Art. 15
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 19
-Art. 21
-Art. 22
-Art. 22
-Art. 23
-Art. 25
-Art. 25 al. 1
-Art. 27
-Art. 28 al. 2
-Art. 29 al. 2
-Art. 29a
-Art. 30
-Art. 31 al. 1
-Art. 31 al. 4
-Art. 32
-Art. 33 al. 1
-Art. 35 al. 7
-Art. 38 al. 3
-Titre 2.2.1
-Art. 39a
-Art. 39b
-Art. 39c
-Art. 39d
-Art. 39e
-Art. 40
-Titre 2.3
-Art. 40a
-Titre T1
-Art. T1-1
 
-20.10.2004
-14.10.2009
-17.10.2007
-17.10.2007
-14.10.2009
-14.10.2009
-17.10.2007
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-26.04.2006
-07.11.2012
-07.11.2012
-07.11.2012
-02.11.2005
-07.11.2012
-07.11.2012
-13.11.2013
-02.11.2005
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-07.11.2012
-02.11.2005
-02.11.2005
-29.10.2014
-29.10.2014
+02.12.2020
 
-Entrée en
-vigueur
-01.01.2005
-01.01.2010
-01.01.2008
-01.01.2008
-01.01.2010
-01.01.2010
-01.01.2008
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2006
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2006
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2013
-01.01.2007
-01.01.2007
-01.01.2015
-01.01.2015
+Entrée en vigueur
+01.01.2021
 
 Modification
 
 Référence ROB
 
 première version
-modifié
-modifié
-modifié
-abrogé
-abrogé
-titre modifié
-abrogé
-abrogé
-titre modifié
-modifié
-abrogé
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-introduit
-introduit
-introduit
-introduit
 
-04-83
-09-119
-07-107
-07-107
-09-119
-09-119
-07-107
-09-119
-09-119
-09-119
-09-119
-09-119
-09-119
-06-54
-12-105
-12-105
-12-105
-05-130
-12-105
-12-105
-13-103
-05-130
-14-108
-14-108
-14-108
-14-108
-14-108
-14-108
-12-105
-06-9
-06-9
-14-108
-14-108
+20-133
+
+1
+
+935.520-A1
+
+Annexe 1 à l'article 35, alinéa 2
+(état au 01.01.2021)
+
+Art. A1-1 Formule de calcul des subventions pour les projets de
+construction dans le domaine du Fonds de loterie
+1 Le taux de subventionnement est calculé sur la base des frais imputables au
+
+sens de l'article 35, alinéa 1 selon la formule suivante:
+y = f (x ) = Ymax –
+
+K
+xz +
+
+2 L'asymptote Y
+
+K
+Ymax
+
+max est limitée à dix millions de francs.
+
+3 Les taux de subventionnement sont indiqués dans le tableau suivant:
+
+Subvention en
+pourcentage des frais
+imputables
+
+Frais imputables
+
+Subvention en francs
+
+6000
+
+1020
+
+17 %
+
+10’000
+
+1830
+
+18 %
+
+25’000
+
+5190
+
+21 %
+
+50’000
+
+11’400
+
+23 %
+
+100’000
+
+25’100
+
+25 %
+
+125’000
+
+32’400
+
+26 %
+
+250’000
+
+71’200
+
+28 %
+
+500’000
+
+155’500
+
+31 %
+
+1’000’000
+
+336’300
+
+34 %
+
+2
+
+935.520-A1
+5’000’000
+
+1’789’800
+
+36 %
+
+10’000’000
+
+3’245’200
+
+32 %
+
+25’000’000
+
+5’771’500
+
+23 %
+
+50’000’000
+
+7’505’700
+
+15 %
+
+75’000’000
+
+8’269’100
+
+11 %
+
+1
+
+935.520-A2
+
+Annexe 2 à l'article 35, alinéa 2
+(état au 01.01.2021)
+
+Art. A2-1 Formule de calcul des subventions pour les projets de
+construction dans le domaine du Fonds du sport
+1 Le taux de subventionnement est calculé sur la base des frais imputables au
+
+sens de l'article 35, alinéa 1 selon la formule suivante:
+
+y = f (x) = Ymax –
+
+K
+x + K
+Ymax
+z
+
+2 L'asymptote Y
+
+max est limitée à huit millions de francs.
+
+3 Les taux de subventionnement sont indiqués dans le tableau suivant:
+
+Frais imputables
+5000
+10’000
+25’000
+50’000
+100’000
+125’000
+250’000
+500’000
+1’000’000
+
+Subvention en francs
+(arrondie)
+1090
+2180
+5450
+10’900
+21’800
+27’200
+54’200
+107’600
+212’400
+
+Subvention en
+pourcentage des frais
+imputables
+22 %
+22 %
+22 %
+22 %
+22 %
+22 %
+22 %
+22 %
+21 %
+
+2
+
+935.520-A2
+
+5’000’000
+10’000’000
+25’000’000
+50’000’000
+75’000’000
+
+960’000
+1’714’300
+3’243’200
+4’615’000
+5’373’100
+
+19 %
+17 %
+13 %
+9%
+7%
+
+1
+
+935.520-A3
+
+Annexe 3 à l'article 40, alinéa 1
+(état au 01.01.2021)
+
+Art. A3-1 Délais et échéances
+1 Les demandes de subvention à charge du Fonds de loterie doivent être
+
+déposées dans le respect des délais énumérés ci-après, selon le domaine
+d'affectation et la catégorie de subventions:
+a
+
+b
+
+c
+
+d
+
+e
+
+domaine de la culture, catégorie de
+la culture populaire, subventions
+par personne aux associations
+actives dans la culture populaire
+conformément à l'article 47,
+domaine de la culture, catégorie de
+la culture populaire, subventions
+pour l'acquisition d'uniformes, de
+costumes folkloriques et
+d'instruments conformément à
+l'article 48, alinéa 1,
+domaine de la culture, catégorie de
+la culture populaire, subventions
+pour des manifestations
+conformément à l'article 48,
+alinéa 2,
+domaine de la coopération au
+développement et du secours en
+cas de catastrophe, catégorie de la
+coopération au développement,
+subventions pour des projets dans
+des pays en développement
+conformément aux articles 55 à 60,
+domaine de la coopération au
+développement et du secours en
+cas de catastrophe, catégorie du
+secours en cas de catastrophe
+conformément à l'article 61,
+
+le 30 avril de l'année civile en
+cours,
+
+le 31 décembre de l'année suivant
+l'acquisition du matériel (la date de
+la facture faisant foi),
+
+le 31 octobre, pour l'année
+suivante,
+
+fin février,
+
+sans tarder après un événement,
+sur demande,
+
+2
+
+935.520-A3
+f
+
+g
+
+domaine de la société, catégorie
+des organisations de jeunesse,
+subventions par membre
+conformément à l'article 63,
+domaine des subventions
+périodiques pour la conservation et
+l'entretien de monuments
+historiques d'importance nationale
+conformément aux articles 66 à 68,
+
+le 30 juin de l'année civile en
+cours,
+
+au moins deux ans avant le début
+d'une nouvelle période de
+prestations.
+
+2 Les demandes de subvention à charge du Fonds du sport doivent être
+
+déposées dans le respect des délais énumérés ci-après, selon le domaine
+d'affectation et la catégorie de subventions:
+a
+
+b
+
+c
+
+d
+
+e
+
+domaine de la construction et de la
+remise en état d'infrastructures
+sportives, catégorie des grands
+engins d'entretien conformément
+aux articles 71, alinéa 1, lettre c et
+74,
+domaine du matériel sportif,
+subventions pour l'acquisition de
+matériel sportif mobile
+conformément à l'article 75,
+domaine de la promotion des
+associations et des fédérations,
+catégorie de la relève dans le sport
+populaire conformément à
+l'article 79,
+domaine de la promotion des
+associations et des fédérations,
+catégorie de la relève dans le sport
+de compétition conformément à
+l'article 80,
+domaine de la promotion des
+associations et des fédérations,
+catégorie des cours conformément
+à l'article 81,
+
+60 jours après l'acquisition de
+l'engin d'entretien,
+
+le 31 décembre de l'année suivant
+l'acquisition du matériel sportif (la
+date de la facture faisant foi),
+le 31 janvier de l'année civile en
+cours,
+
+le 30 juin des années civiles
+impaires,
+
+trois mois après la clôture de
+l'exercice de la fédération,
+
+3
+
+935.520-A3
+f
+
+g
+
+h
+
+i
+
+domaine du soutien général aux
+fédérations, catégorie du soutien
+général aux fédérations,
+subventions aux fédérations
+conformément à l'article 82,
+domaine du soutien général aux
+fédérations, catégorie de la
+participation à des compétitions
+sportives européennes
+conformément à l'article 83,
+domaine des autres formes de
+promotion du sport, catégorie des
+compétitions sportives
+conformément à l'article 85,
+domaine des autres formes de
+promotion du sport, catégorie des
+grandes manifestations de sport
+populaire conformément à
+l'article 88,
+
+le 30 juin des années civiles
+paires,
+
+90 jours après la fin de la
+compétition,
+
+le 31 décembre de l'année suivant
+la compétition,
+
+le 31 décembre de l'année suivant
+la manifestation.
