@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.1"
 title: "Verordnung über die Durchführung des Bundesgesetzes über die direkte Bundessteuer"
 lang: "de"
-version: "2016-10-01"
-source: "https://zh.odat.ch/cc/634.1-094.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/634.1-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22094"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -74,29 +74,30 @@ Der Dienstabteilung Inkasso kommen zu:
 - a. der Entscheid über einen Steuererlass,
 - b. die Sicherstellung von Steuerforderungen (Art. 169 Abs. 1 und 173 DBG),
 - c. Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten gemäss Art. 174 Abs. 1 Bst. b und c DBG,
-- d. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG).
+- d. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG),
+- e. [^8] der Entscheid über den Eintrag im Grundbuch (Art. 172 DBG[^4]).
 
 <sup>2</sup> Der Gruppe Bezugsdienste können weitere Aufgaben im Bereiche des Steuerbezugs zugewiesen werden.
 
-###### § 6b[^8] Dienstabteilung Akten- und Datenpflege
+###### § 6b[^9] Dienstabteilung Akten- und Datenpflege
 
 Der Dienstabteilung Akten- und Datenpflege kommen zu:
 
 - a. die Führung des Registers der Steuerpflichtigen (Art. 122 DBG),
 - b. die Vorbereitung des Veranlagungsverfahrens von natürlichen Personen ohne Staatssteuerpflicht (Art. 3 Abs. 5 DBG),
 - c. die Durchführung des Steuererklärungsverfahrens für juristische Personen,
-- d. der Entscheid über die Löschung im Handelsregister (Art. 171 DBG),
-- e. der Entscheid über den Eintrag im Grundbuch (Art. 172 DBG).
+- d. der Entscheid über die Löschung im Handelsregister (Art. 171 DBG).
+- e. [^10]
 
-###### § 6c[^8] Dienstabteilung Rechnungswesen und Controlling
+###### § 6c[^9] Dienstabteilung Rechnungswesen und Controlling
 
 Der Dienstabteilung Rechnungswesen und Controlling kommen zu:
 
-- a. die Festsetzung des Pauschalanteils des Bundes am Quellensteuerertrag (Art. 17 Abs. 2 Verordnung des EFD vom 19. Oktober 1993 über die Quellensteuer bei der direkten Bundessteuer[^9]),
+- a. die Festsetzung des Pauschalanteils des Bundes am Quellensteuerertrag (Art. 17 Abs. 2 Verordnung des EFD vom 19. Oktober 1993 über die Quellensteuer bei der direkten Bundessteuer[^11]),
 - b. die Abrechnung mit dem Bund (Art. 196 DBG),
 - c. die Repartition der kantonalen Anteile an der direkten Bundessteuer (Art. 111 Abs. 2 und 197 DBG).
 
-###### § 7[^10] Divisionen und Dienstabteilung Inventarkontrolle/ Erbschaftssteuer
+###### § 7[^12] Divisionen und Dienstabteilung Inventarkontrolle/ Erbschaftssteuer
 
 Den Divisionen und der Dienstabteilung Inventarkontrolle/ Erbschaftssteuer kommen zu:
 
@@ -108,14 +109,14 @@ Den Divisionen und der Dienstabteilung Inventarkontrolle/ Erbschaftssteuer komme
 
 ###### § 8 Dienstabteilung Spezialdienste
 
-Der Dienstabteilung Spezialdienste[^10] kommen zu:
+Der Dienstabteilung Spezialdienste[^12] kommen zu:
 
 - a. die Einleitung des Nachsteuer- und Bussenverfahrens wegen Steuerhinterziehung, die Ermittlung der Nachsteuergrundlagen sowie die Festsetzung von Nachsteuern und Bussen wegen Steuerhinterziehung (Art. 175, 176, 177, 178 und 181 DBG),
 - b. die Strafanzeige wegen Steuerbetrugs und Veruntreuung von Quellensteuern (Art. 188 Abs. 1 DBG),
 - c. [^6] der Erlass von Haftungsverfügungen (Art. 177 Abs. 1 DBG),
-- d. [^10] die Vertretung des Staates in diesen Verfahren vor Strafuntersuchungsbehörden, vor Gerichten und die Ergreifung der Rechtsmittel.
+- d. [^12] die Vertretung des Staates in diesen Verfahren vor Strafuntersuchungsbehörden, vor Gerichten und die Ergreifung der Rechtsmittel.
 
-###### § 9[^10] Dienstabteilung Recht
+###### § 9[^12] Dienstabteilung Recht
 
 Der Dienstabteilung Recht kommen zu:
 
@@ -123,16 +124,16 @@ Der Dienstabteilung Recht kommen zu:
 - b. [^5] die Erhebung von Beschwerden gegen Beschwerdeentscheide des Steuerrekursgerichts beim Verwaltungsgericht (Art. 145 Abs. 2 in Verbindung mit Art. 141 Abs. 1 DBG) und von Beschwerden beim Bundesgericht (Art. 146 DBG),
 - c. die Vertretung des Staates im Beschwerdeverfahren vor dem Verwaltungsgericht und dem Bundesgericht, soweit diese Verordnung keine andere Stelle für zuständig erklärt.
 
-###### § 10 Dienstabteilung Quellensteuer
+###### § 10[^13] Division Quellensteuer
 
-Der Dienstabteilung Quellensteuer[^10] kommen zu:[^6]
+Der Division Quellensteuer kommen zusätzlich zu den Aufgaben gemäss § 7 zu:
 
-- a. die Veranlagung des Bundessteueranteils nach Massgabe der Quellensteuerverordnungen I[^11] und II[^12],
-- b. die Vertretung des Kantons bei der Festsetzung der Ansätze für die Quellenbesteuerung natürlicher Personen (Art. 85 Abs. 2 DBG),
+- a. die Veranlagung des Bundessteueranteils nach Massgabe der Quellensteuerverordnungen I[^14] und II[^15],
+- b. die Vertretung des Kantons bei den Festlegungen gemäss Art. 85 Abs. 4 und 5 DBG,
 - c. der Erlass von Haftungsverfügungen (Art. 88 Abs. 3, 92 Abs. 4 und 100 Abs. 2 DBG),
-- d. die Vertretung des Kantons bei der Festlegung von Bezugsminima bei der Erhebung der Quellensteuer von Künstlern, Sportlern und Referenten (Art. 92 Abs. 5 DBG),
-- e. die Erstellung der jährlichen Abrechnungen über die Quellensteuern (Art. 89 und 101 DBG).
-- g. [^13]
+- d. die Vertretung des Kantons bei der Festlegung von Bezugsminima bei der Erhebung der Quellensteuer von Künstlern, Sportlern und Referenten (Art. 92 Abs. 5 DBG).
+- e. [^10]
+- g. [^16]
 - h. [^2]
 
 ###### § 11[^6] Übrige Organisationseinheiten
@@ -152,9 +153,9 @@ Den Gemeindesteuerämtern kommen zu:
 - e. die Meldung von Mutationen gemäss Weisungen des Steueramtes,
 - f. die Mitwirkung beim Steuerbezug nach den besonderen Weisungen der Dienstabteilung Inkasso[^6],
 - g. die Aufnahme des Steuerinventars und die Siegelung beim Tode von Steuerpflichtigen (Art. 159 Abs. 1 DBG),
-- h. die Mitwirkung bei der Erhebung der Quellensteuern nach Massgabe der Quellensteuerverordnungen I[^11] und II[^12].
+- h. die Mitwirkung bei der Erhebung der Quellensteuern nach Massgabe der Quellensteuerverordnungen I[^14] und II[^15].
 
-## IV. Rechtsmittelinstanzen[^10]
+## IV. Rechtsmittelinstanzen[^12]
 
 ###### § 13[^5] Steuerrekursgericht
 
@@ -162,13 +163,13 @@ Den Gemeindesteuerämtern kommen zu:
 
 <sup>2</sup> Ausgenommen sind Beschwerden gegen Entscheide über Nachsteuern und Bussen, Sicherstellung sowie Steuererlass.
 
-###### § 14[^10] Verwaltungsgericht
+###### § 14[^12] Verwaltungsgericht
 
 <sup>1</sup> Das Verwaltungsgericht ist zweite Beschwerdeinstanz.
 
 <sup>2</sup> Für Beschwerden gegen Entscheide über Nachsteuern und Bussen sowie Sicherstellung ist allein das Verwaltungsgericht zuständig.[^3]
 
-###### § 14a[^14] Rechtsmittelverfahren bei Steuererlass
+###### § 14a[^17] Rechtsmittelverfahren bei Steuererlass
 
 Gegen Erlassentscheide kann Rekurs bei der Finanzdirektion und gegen Rekursentscheide der Finanzdirektion Beschwerde beim Verwaltungsgericht erhoben werden (Art. 167 g Abs. 1 DBG).
 
@@ -219,15 +220,15 @@ Die Dienstabteilung Inkasso[^6], die Division, die Dienstabteilung Inventarkontr
 
 <sup>3</sup> Erhebt der Einsprecher eine Sprungbeschwerde oder gelangt die zuständige Division oder Dienstabteilung zur Überzeugung, eine solche sei zweckmässig, holt diese die erforderliche Zustimmung ein und leitet die Sache an das Steuerrekursgericht weiter (Art. 132 Abs. 2 DBG).
 
-###### § 22[^10] Einspracheentscheid
+###### § 22[^12] Einspracheentscheid
 
 <sup>1</sup> Die Dienstabteilung Inkasso[^6], die Division oder die Dienstabteilung Inventarkontrolle/Erbschaftssteuer eröffnet den Einspracheentscheid dem Einsprecher.
 
 <sup>2</sup> Sie stellt der Eidgenössischen Steuerverwaltung eine weitere Ausfertigung des Entscheids zu, wenn diese bei der Veranlagung mitgewirkt oder die Eröffnung des Einspracheentscheids verlangt hat (Art. 135 Abs. 2 DBG).
 
-# D.[^15]
+# D.[^18]
 
-§§ 23 und 24.[^15]
+§§ 23 und 24.[^18]
 
 # E. Quellensteuern
 
@@ -271,7 +272,7 @@ Die Dienstabteilung Rechnungswesen und Controlling schliesst ihre Rechnung auf J
 
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Durchführung der direkten Bundessteuer vom 25. Mai 1994 aufgehoben.
 
-###### § 33[^15]
+###### § 33[^18]
 
 ###### § 34 Inkrafttreten
 
@@ -300,12 +301,15 @@ Für Geschäfte betreffend Sicherstellung, die im Zeitpunkt des Inkrafttretens d
 [^5]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 381; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
 [^6]: Fassung gemäss RRB vom 24. August 2016 (OS 71, 393; ABl 2016-09-09). In Kraft seit 1. Oktober 2016.
 [^7]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 469; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^8]: Eingefügt durch RRB vom 24. August 2016 (OS 71, 393; ABl 2016-09-09). In Kraft seit 1. Oktober 2016.
-[^9]: SR 642.118.2.
-[^10]: Fassung gemäss RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
-[^11]: LS 631.41.
-[^12]: LS 631.42.
-[^13]: Aufgehoben durch RRB vom 24. August 2016 (OS 71, 393; ABl 2016-09-09). In Kraft seit 1. Oktober 2016.
-[^14]: Eingefügt durch RRB vom 25. Februar 2015 (OS 70, 113; ABl 2015-03-06). In Kraft seit 1. Januar 2016.
-[^15]: Aufgehoben durch RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
-[^16]: Eingefügt durch RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
+[^8]: Eingefügt durch RRB vom 18. November 2020 (OS 75, 624; ABl 2020-11-20). In Kraft seit 1. Januar 2021.
+[^9]: Eingefügt durch RRB vom 24. August 2016 (OS 71, 393; ABl 2016-09-09). In Kraft seit 1. Oktober 2016.
+[^10]: Aufgehoben durch RRB vom 18. November 2020 (OS 75, 624; ABl 2020-11-20). In Kraft seit 1. Januar 2021.
+[^11]: SR 642.118.2.
+[^12]: Fassung gemäss RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
+[^13]: Fassung gemäss RRB vom 18. November 2020 (OS 75, 624; ABl 2020-11-20). In Kraft seit 1. Januar 2021.
+[^14]: LS 631.41.
+[^15]: LS 631.42.
+[^16]: Aufgehoben durch RRB vom 24. August 2016 (OS 71, 393; ABl 2016-09-09). In Kraft seit 1. Oktober 2016.
+[^17]: Eingefügt durch RRB vom 25. Februar 2015 (OS 70, 113; ABl 2015-03-06). In Kraft seit 1. Januar 2016.
+[^18]: Aufgehoben durch RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
+[^19]: Eingefügt durch RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
