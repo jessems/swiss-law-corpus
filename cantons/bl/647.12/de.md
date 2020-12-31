@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2020-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/647.12/versions/2700/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/647.12/versions/2768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Schulleitung und die Schulsekretariate \*
 
-Vom 13.05.2003 (Stand 01.08.2020)
+Vom 13.05.2003 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -141,7 +141,7 @@ beschliesst:
 
 ###### § 13 \* Lohneinreihung von Schulleitungsmitgliedern mit pädagogischer Ausbildung
 
-<sup>1</sup> Die Schulleitungsmitglieder mit pädagogischer Ausbildung werden für ihre Schulleitungstätigkeit in folgende Lohnklassen eingereiht:
+<sup>1</sup> Die Schulleitungsmitglieder mit pädagogischer Ausbildung werden für ihre Schulleitungstätigkeit in folgende Lohnbänder eingereiht: \*
 
 - a. \* …
 - b. \* Kindergarten mit Schulischer Heilpädagogik (SHP)
@@ -149,15 +149,15 @@ beschliesst:
 - d. Primarschule mit Integrativer Schulungsform (ISF) und Kleinklassen (KK)
 - e. \* …
 
-<sup>2</sup> Die Einreihung in die höhere Lohnklasse gemäss Bst. b und d setzt voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens 14 Lektionen SHP, ISF oder KK-Unterricht in Anspruch nehmen. \*
+<sup>2</sup> Die Einreihung in das höhere Lohnband gemäss Bst. b und d setzt voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens 14 Lektionen SHP, ISF oder KK-Unterricht in Anspruch nehmen. \*
 
-<sup>3</sup> Wird die SHP, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in die entsprechend höhere Lohnklasse eingereiht. \*
+<sup>3</sup> Wird die SHP, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in das entsprechend höhere Lohnband eingereiht. \*
 
-<sup>4</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die Lohnklassen gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. \*
+<sup>4</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die Lohnbänder gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. \*
 
 <sup>4 <sup>bis</sup></sup> Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum. \*
 
-<sup>5</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 % als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die Lohnklassen gemäss Abs. 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
+<sup>5</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 % als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in das Lohnband gemäss Abs. 1 und für das Unterrichtspensum in das ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnband eingereiht. \*
 
 ## 3.1<sup>bis</sup> Sekundarschule \*
 
@@ -178,13 +178,13 @@ beschliesst:
 
 ###### § 13b \* Lohneinreihung
 
-<sup>1</sup> Schulleitungsmitglieder der Sekundarstufe I mit pädagogischer Ausbildung sind in die Lohnklasse 9 eingereiht.
+<sup>1</sup> Schulleitungsmitglieder der Sekundarstufe I mit pädagogischer Ausbildung sind in das Lohnband 9 eingereiht. \*
 
-<sup>2</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die Lohnklassen gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer Schule wahrnehmen, an der sie auch als Schulleitung tätig sind.
+<sup>2</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in das Lohnband gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. \*
 
 <sup>3</sup> Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum.
 
-<sup>4</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 % als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die Lohnklassen gemäss Abs. 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
+<sup>4</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 % als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die Lohnbänder gemäss Abs. 1 und für das Unterrichtspensum in das ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnband eingereiht. \*
 
 ## 3.2 Berufsfachschulen, Gymnasien
 
@@ -214,9 +214,9 @@ beschliesst:
 
 ###### § 17 \* Lohneinreihung
 
-<sup>1</sup> Die Rektorinnen und Rektoren der Berufsfachschulen und Gymnasien mit pädagogischer Ausbildung sind in der Lohnklasse 6 eingereiht.
+<sup>1</sup> Die Rektorinnen und Rektoren der Berufsfachschulen und Gymnasien mit pädagogischer Ausbildung sind in das Lohnband 6 eingereiht. \*
 
-<sup>2</sup> Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung sind in der Lohnklasse 8 eingereiht.
+<sup>2</sup> Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung sind in das Lohnband 8 eingereiht. \*
 
 ## 3.3 Musikschulen
 
@@ -232,7 +232,7 @@ beschliesst:
 
 ###### § 19 \* Lohneinreihung
 
-<sup>1</sup> Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung werden je nach Ausbildung in die Lohnklasse 10 oder 11 eingereiht.
+<sup>1</sup> Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung werden je nach Ausbildung in das Lohnband 10 oder 11 eingereiht. \*
 
 # 4 Aufgaben
 
@@ -296,14 +296,7 @@ beschliesst:
 
 ## 6.1 Durchführung \*
 
-###### § 24 Lehrerinnen und Lehrer \*
-
-<sup>1</sup> Die Mitglieder der Schulleitung führen mit den Lehrerinnen und Lehrern folgende Mitarbeiterinnen- und Mitarbeitergespräche durch: \*
-
-- a. bei unbefristeten und bei auf mehr als 12 Monaten befristeten Arbeitsverträgen spätestens 1 Monat vor Ablauf der allfälligen Probezeit;
-- b. nach Ablauf der Probezeit regelmässig oder auf Wunsch der Schulleitung oder der Mitarbeiterin oder des Mitarbeiters.
-
-<sup>2</sup> Ort und Termin des Mitarbeiterinnen- und Mitarbeitergesprächs werden einvernehmlich angesetzt. Spezielle Gesprächsgegenstände werden im Voraus schriftlich ausgetauscht.
+###### § 24 \* … \*
 
 ###### § 25 \* Mitarbeiterinnen und Mitarbeiter der Schulsekretariate
 
@@ -311,33 +304,11 @@ beschliesst:
 
 ## 6.2 Mitarbeiterinnen- und Mitarbeitergespräch mit Lehrerinnen und Lehrern
 
-###### § 26 \* Protokollierung
+###### § 26 \* …
 
-<sup>1</sup> Die Protokolle werden von den Gesprächspartnerinnen und -partnern gegenseitig zur Kenntnis genommen und unterzeichnet.
+###### § 27 \* …
 
-###### § 27 Gesprächsinhalt
-
-<sup>1</sup> Die Schulleitungsmitglieder bringen gegenüber den Lehrerinnen und Lehrern folgende Punkte zur Sprache:
-
-- a. die Leistung im Unterricht;
-- b. die Arbeit für die Schule als Ganzes;
-- c. das zukünftige Arbeitspensum;
-- d. die Weiterbildung;
-- e. die allfällige Planung von Urlaub, des Ruhestandes oder anderer persönlicher Ereignisse;
-- f. die individuelle Zielvereinbarung;
-- g. die Arbeitsbedingungen an der Schule.
-
-<sup>2</sup> Die Lehrerinnen und Lehrer haben das Recht, aus ihrer Sicht die Leistungen der Schulleitung zu beurteilen.
-
-###### § 28 Zweitgespräch \*
-
-<sup>1</sup> Ist eine Lehrerin oder ein Lehrer mit der Beurteilung der Schulleitung nicht einverstanden, kann sie oder er innerhalb von 10 Arbeitstagen ein Gespräch mit der Präsidentin oder dem Präsidenten des Schulrates verlangen. \*
-
-<sup>2</sup> Die Lehrerin oder der Lehrer kann sich bei diesem Gespräch von einer Vertrauensperson begleiten lassen.
-
-<sup>3</sup> Das erstbeurteilende Mitglied der Schulleitung wird zum Zweitgespräch beigezogen. \*
-
-<sup>4</sup> Das Ergebnis des Zweitgesprächs wird schriftlich festgehalten. \*
+###### § 28 \* … \*
 
 ###### § 29 \* …
 
@@ -353,11 +324,7 @@ beschliesst:
 
 ## 6.3 Konfliktfälle
 
-###### § 32 Vorgehen
-
-<sup>1</sup> Beim Auftreten eines Konfliktfalles mit allfälligen personalrechtlichen Konsequenzen koordiniert die Schulleitung in Absprache mit dem Schulrat die Vermittlungsbemühungen der betroffenen Lehrerin oder des betroffenen Lehrers, des Schulrats, der Bildungs-, Kultur- und Sportdirektion und des allenfalls involvierten Personalverbands.
-
-<sup>2</sup> Im Übrigen gelten die Bestimmungen der Personalgesetzgebung.
+###### § 32 \* …
 
 # 7 Schulsekretariate \*
 
@@ -389,7 +356,7 @@ beschliesst:
 
 <sup>2</sup> Die Lohnzahlung erfolgt durch den Kanton.
 
-<sup>3</sup> Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in die Lohnklasse und die Zuweisung der Erfahrungsstufe vor.
+<sup>3</sup> Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in das Lohnband und die Zuweisung zu einer Position im Lohnband vor. \*
 
 ###### § 32d \* Stellenplan der Sekundarstufe I \*
 
@@ -410,7 +377,7 @@ beschliesst:
 
 ###### § 32e \* Befristete Umwandlung
 
-<sup>1</sup> Bei speziellem Bedarf kann an den Volksschulen auf Antrag der Schulleitung beim Schulrat die Schulleitungszeit in Sekretariatszeit und umgekehrt umgewandelt werden. Der Umrechnungsfaktor erschliesst sich aus der Lohnklassendifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer befristet und Bedarf einer schriftlichen Anzeige mit Begründung an den Personaldienst der BKSD.
+<sup>1</sup> Bei speziellem Bedarf kann an den Volksschulen auf Antrag der Schulleitung beim Schulrat die Schulleitungszeit in Sekretariatszeit und umgekehrt umgewandelt werden. Der Umrechnungsfaktor erschliesst sich aus der Lohnbanddifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer befristet und bedarf einer schriftlichen Anzeige mit Begründung an den Personaldienst der BKSD. \*
 
 # 8 Schlussbestimmungen \*
 
@@ -524,6 +491,24 @@ GS 34.1027
 | 28.01.2020 | 01.08.2019 | § 11 Abs. 6 | eingefügt | GS 2020.012 |
 | 28.01.2020 | 01.08.2019 | § 13a Abs. 3 | eingefügt | GS 2020.012 |
 | 28.01.2020 | 01.08.2019 | § 18a | eingefügt | GS 2020.012 |
+| 10.11.2020 | 01.01.2021 | § 13 Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 13 Abs. 2 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 13 Abs. 3 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 13 Abs. 4 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 13 Abs. 5 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 13b Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 13b Abs. 2 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 13b Abs. 4 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 17 Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 17 Abs. 2 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 19 Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 24 | aufgehoben | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 26 | aufgehoben | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 27 | aufgehoben | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 28 | aufgehoben | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 32 | aufgehoben | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 32c Abs. 3 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 32e Abs. 1 | geändert | GS 2020.087 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -564,17 +549,25 @@ GS 34.1027
 | § 11 Abs. 6 | 28.01.2020 | 01.08.2019 | eingefügt | GS 2020.012 |
 | § 12 | 13.11.2012 | 01.08.2013 | aufgehoben | GS 37.1118 |
 | § 13 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
+| § 13 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 13 Abs. 1, Bst. a. | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
 | § 13 Abs. 1, Bst. b. | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
 | § 13 Abs. 1, Bst. e. | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
 | § 13 Abs. 2 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
+| § 13 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 13 Abs. 3 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
+| § 13 Abs. 3 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 13 Abs. 4 | 13.11.2012 | 01.08.2013 | geändert | GS 37.1118 |
+| § 13 Abs. 4 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 13 Abs. 4 <sup>bis</sup> | 13.11.2012 | 01.08.2013 | eingefügt | GS 37.1118 |
+| § 13 Abs. 5 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | Titel 3.1<sup>bis</sup> | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
 | § 13a | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
 | § 13a Abs. 3 | 28.01.2020 | 01.08.2019 | eingefügt | GS 2020.012 |
 | § 13b | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
+| § 13b Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 13b Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 13b Abs. 4 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 14 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 15 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 16 | 27.04.2010 | 01.08.2010 | totalrevidiert | GS 37.71 |
@@ -582,15 +575,22 @@ GS 34.1027
 | § 16 Abs. 1, Bst. a<sup>bis</sup>. | 03.12.2019 | 01.08.2020 | eingefügt | GS 2019.073 |
 | § 16 Abs. 1, Bst. b. | 03.12.2019 | 01.08.2020 | geändert | GS 2019.073 |
 | § 17 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
+| § 17 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 17 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 18 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 18a | 28.01.2020 | 01.08.2019 | eingefügt | GS 2020.012 |
 | § 19 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
+| § 19 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | Titel 6.1 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 | § 24 | 09.02.2010 | 01.02.2010 | Titel geändert | GS 37.21 |
+| § 24 | 10.11.2020 | 01.01.2021 | aufgehoben | GS 2020.087 |
 | § 24 Abs. 1 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 | § 25 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 26 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
+| § 26 | 10.11.2020 | 01.01.2021 | aufgehoben | GS 2020.087 |
+| § 27 | 10.11.2020 | 01.01.2021 | aufgehoben | GS 2020.087 |
 | § 28 | 25.06.2013 | 01.08.2013 | Titel geändert | GS 38.200 |
+| § 28 | 10.11.2020 | 01.01.2021 | aufgehoben | GS 2020.087 |
 | § 28 Abs. 1 | 25.06.2013 | 01.08.2013 | geändert | GS 38.200 |
 | § 28 Abs. 3 | 25.06.2013 | 01.08.2013 | geändert | GS 38.200 |
 | § 28 Abs. 4 | 25.06.2013 | 01.08.2013 | geändert | GS 38.200 |
@@ -598,6 +598,7 @@ GS 34.1027
 | § 30 | 25.06.2013 | 01.08.2013 | aufgehoben | GS 38.200 |
 | § 31 Abs. 2 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 | § 31 Abs. 3 | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
+| § 32 | 10.11.2020 | 01.01.2021 | aufgehoben | GS 2020.087 |
 | Titel 7 | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
 | § 32a | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
 | § 32a | 04.04.2017 | 01.08.2017 | Titel geändert | GS 2017.025 |
@@ -607,6 +608,7 @@ GS 34.1027
 | § 32b Abs. 1 | 13.11.2012 | 01.08.2013 | geändert | GS 37.1118 |
 | § 32b Abs. 3 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
 | § 32c | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
+| § 32c Abs. 3 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 32d | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
 | § 32d | 04.04.2017 | 01.08.2017 | Titel geändert | GS 2017.025 |
 | § 32d Abs. 1 | 13.11.2012 | 01.08.2013 | geändert | GS 37.1118 |
@@ -621,6 +623,7 @@ GS 34.1027
 | § 32d Abs. 3 | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
 | § 32d Abs. 4 | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
 | § 32e | 13.11.2012 | 01.08.2013 | eingefügt | GS 37.1118 |
+| § 32e Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | Titel 8 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 
 [^1]: SGS 100
