@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.12"
 title: "Dienstordnung des Generalsekretariates der Bildungs-, Kultur und Sportdirektion BL"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/12411/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3102"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Dienstordnung
 des Generalsekretariates der Bildungs-, Kultur und
 Sportdirektion BL
-Vom 15. Januar 2013 (Stand 1. Juli 2018)
+Vom 15. Januar 2013 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 8 des Gesetzes vom 6. Juni 19831) über die Organisation des
@@ -45,8 +45,9 @@ Gliederung
 Das Generalsekretariat untersteht der Generalsekretärin oder dem Generalsekretär und umfasst folgende Stäbe:
 a.
 Controlling und Ressourcenplanung
+*
 b.
-Zentrales Rechnungswesen
+Rechnungswesen, Einkauf und Logistik
 c.
 Informatik
 d.
@@ -66,8 +67,7 @@ e.
 Recht
 f.
 Bildung
-g.
-Hochschulen
+g. * …
 2
 Es verfügt über Assistenzen und Dienste.
 § 3
@@ -77,10 +77,11 @@ Die Generalsekretärin oder der Generalsekretär führt das Generalsekretariat
 und ist für die operative Umsetzung der Planungsziele des Generalsekretariats
 sowie die Koordinations- und Qualitätssicherungsaufgaben der Direktion gesamtverantwortlich.
 2
-Zur Koordination der Aufgaben des Generalsekretariats und zum Informationsaustausch finden unter der Leitung der Generalsekretärin oder des Gene ralsekretärs in der Regel wöchentlich Konferenzen und bei Bedarf Klausuren
+Zur Koordination der Aufgaben des Generalsekretariats und zum Informationsaustausch finden unter der Leitung der Generalsekretärin oder des Generalsekretärs in der Regel wöchentlich Konferenzen und bei Bedarf Klausuren
 der Stäbe statt.
 3
-Die Konferenzen dienen insbesondere der Aufgabenkoordination im Generalsekretariat, dem Austausch geschäftsrelevanter Informationen, der Meinungsbildung in für die Führung der Dienststelle relevanten Fragestellungen, dem Erkennen von Handlungsbedarf und Entwickeln von Lösungsansätzen im Be reich der ganzen Direktion.
+Die Konferenzen dienen insbesondere der Aufgabenkoordination im Generalsekretariat, dem Austausch geschäftsrelevanter Informationen, der Meinungsbildung in für die Führung der Dienststelle relevanten Fragestellungen, dem Erkennen von Handlungsbedarf und Entwickeln von Lösungsansätzen im Bereich
+der ganzen Direktion.
 4
 Bei Abwesenheiten von Leiterinnen oder Leitern Stäbe nehmen in der Regel
 deren Stellvertreterinnen oder Stellvertreter an den Konferenzen teil.
@@ -124,14 +125,18 @@ GS 38.0006
 Fachführung
 1
 Die Stäbe vertreten ihren Fachbereich in Projekten und Arbeitsgruppen. In
-Aufgaben, die in hohem Masse in ihren fachlichen Zuständigkeitsbereich fallen, kann ihnen durch die Generalsekretärin oder den Generalsekretär die Leitung von Projekten und Arbeitsgruppen übertragen werden.
+Aufgaben, die in hohem Masse in ihren fachlichen Zuständigkeitsbereich fallen,
+kann ihnen durch die Generalsekretärin oder den Generalsekretär die Leitung
+von Projekten und Arbeitsgruppen übertragen werden.
 2
 Die Leiterinnen und Leiter Stäbe sind unterschriftberechtigt, sofern ihnen diese Kompetenz durch einen Rechtserlass zugewiesen ist oder der operativen
 Umsetzung eines Beschlusses des Regierungsrates oder eines Entscheids der
 Direktionsvorsteherin oder des Direktionsvorstehers in ihrem Fachbereich
 dient.
 3
-In den Bereichen Controlling und Ressourcenplanung, Zentrales Rechnungswesen, Informatik, Personal, Recht, Kommunikation sowie in Bildungsprojekten liegt die Fachführungskompetenz für die ganze Direktion beim Generalsekretariat.
+In den Bereichen Controlling und Ressourcenplanung, Rechnungswesen,
+Einkauf und Logistik, Informatik, Personal, Recht, Kommunikation sowie in Bildungsprojekten liegt die Fachführungskompetenz für die ganze Direktion beim
+Generalsekretariat. *
 4
 Die für die in Absatz 3 aufgeführten Bereiche zuständigen Stäbe sind berechtigt, den Dienststellen Fachweisungen zu erteilen und die Fachaufsicht auszuüben.
 § 6
@@ -154,15 +159,14 @@ die Verwaltung des Landsitzes Castelen und des Schlosses Ebenrain,
 f.
 die Bewirtschaftung der interkantonalen Schulabkommen in Zusammenarbeit mit den für die in den Abkommen geregelten Bildungsbereichen zuständigen Dienststellen und Stäben.
 § 7
-Zentrales Rechnungswesen
+Rechnungswesen, Einkauf und Logistik *
 1
-Der Stab Zentrales Rechnungswesen hat insbesondere folgende Aufgaben:
+Der Stab Rechnungswesen, Einkauf und Logistik hat insbesondere folgende
+Aufgaben: *
 a.
 die Verantwortung für das finanzielle und betriebliche Rechnungswesen
 sowie die zentrale Buchführung der Direktion;
-b.
-die Erbringung aller Dienstleistungen des operativen Rechnungswesens
-als Buchungszentrum;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0006
@@ -171,23 +175,32 @@ GS 38.0006
 
 146.12
 
-c.
+b.
 
+die Erbringung aller Dienstleistungen des operativen Rechnungswesens
+als Buchungszentrum;
 der Ausbau und die Weiterentwicklung des Internen Kontrollsystems
 (IKS) im Finanzbereich,
 die Administration und Bewirtschaftung der Finanzkontrollberichte,
-die Führung des Unterschriftenverzeichnisses und der Berechtigungsverwaltung ERP der Direktion.
+die Führung des Unterschriftenverzeichnisses und der Berechtigungsverwaltung ERP der Direktion;
+den Einkauf, die Lagerung und die Abgabe von Lehrmitteln, von Schulmaterialien und von Büroartikeln;
+die Vermittlung und die Koordination der Vergabe von Drucksachen und
+Buchbindearbeiten;
+den Einkauf und den Unterhalt von Bürogeräten.
 
+c.
 d.
-e.
+e. *
+f. *
+g. *
+h. *
 
 § 8
 Informatik
 1
 Der Stab Informatik hat insbesondere folgende Aufgaben:
 a.
-die bedarfsgestützte Koordination und Betreuung der Informatik in der
-Zuständigkeit der Direktion und der kantonalen Schulen,
+die bedarfsgestützte Koordination und Betreuung der Informatik in der Zuständigkeit der Direktion und der kantonalen Schulen,
 b.
 die Entwicklung von IT-strategischen Vorgaben und deren Umsetzung in
 Zusammenarbeit mit den zuständigen Dienststellen,
@@ -219,15 +232,6 @@ e.
 die Unterstützung der Personalplanung der Direktion sowie die Personalkostenplanung und Führung des Sollstellenplans;
 f.
 die Umsetzung des IKS im Personalbereich;
-g.
-die Rekrutierung und Betreuung der Auszubildenden der Direktion in enger Zusammenarbeit mit den Praxisbildnerinnen und Praxisbildnern der
-Dienststellen.
-§ 10
-Recht
-1
-Der Stab Recht hat insbesondere folgende Aufgaben:
-a.
-die Leitung oder Begleitung der Rechtsetzungsarbeiten der Direktion;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0006
@@ -236,24 +240,32 @@ GS 38.0006
 
 146.12
 
-b.
-
-die Entscheid- und Beschwerdeinstruktion der Direktion und des Regierungsrates im Zuständigkeitsbereich der Direktionsvorsteherin oder des
-Direktionsvorstehers;
-die Vertretung des Regierungsrates vor gerichtlichen Instanzen im Zuständigkeitsbereich der Direktion;
-die rechtliche Beratung der Direktionsvorsteherin oder des Direktionsvorstehers, der Dienststellen sowie der Schulbehörden;
-die rechtliche Prüfung von Leistungsvereinbarungen und Verträgen;
-die Umsetzung des Öffentlichkeitsprinzips und rechtliche Beurteilung von
-Datenschutzfragen;
-die aktive Pflege der Gesetzesbestimmungen in den Bereichen Kultur
-und Schulen.
-
-c.
-d.
-e.
-f.
 g.
 
+die Rekrutierung und Betreuung der Auszubildenden der Direktion in enger Zusammenarbeit mit den Praxisbildnerinnen und Praxisbildnern der
+Dienststellen.
+
+§ 10
+Recht
+1
+Der Stab Recht hat insbesondere folgende Aufgaben:
+a.
+die Leitung oder Begleitung der Rechtsetzungsarbeiten der Direktion;
+b.
+die Entscheid- und Beschwerdeinstruktion der Direktion und des Regierungsrates im Zuständigkeitsbereich der Direktionsvorsteherin oder des
+Direktionsvorstehers;
+c.
+die Vertretung des Regierungsrates vor gerichtlichen Instanzen im Zuständigkeitsbereich der Direktion;
+d.
+die rechtliche Beratung der Direktionsvorsteherin oder des Direktionsvorstehers, der Dienststellen sowie der Schulbehörden;
+e.
+die rechtliche Prüfung von Leistungsvereinbarungen und Verträgen;
+f.
+die Umsetzung des Öffentlichkeitsprinzips und rechtliche Beurteilung von
+Datenschutzfragen;
+g.
+die aktive Pflege der Gesetzesbestimmungen in den Bereichen Kultur
+und Schulen.
 § 11
 Bildung
 1
@@ -271,14 +283,22 @@ d.
 die Koordination der kantonalen Umsetzung des schweizerischen Bildungsmonitorings und mit den kantonalen und schweizerischen Stellen
 die Bereitstellung von Daten der Bildungsstatistik und -prognostik,
 e.
-die Erarbeitung des Bildungsberichts über die Qualität des kantonalen
-Bildungswesens im Rahmen des vierkantonalen Bildungsberichts in Zusammenarbeit mit den Dienststellen,
+die Erarbeitung des Bildungsberichts über die Qualität des kantonalen Bildungswesens im Rahmen des vierkantonalen Bildungsberichts in Zusammenarbeit mit den Dienststellen,
 f.
 die Mitwirkung in der interkantonalen und eidgenössischen Schulkoordination sowie die Koordination und Begleitung von trinationalen Projekten
 im Bildungsbereich,
 g.
 die Führung des Sekretariats Bildungsrat.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0006
+
+146.12
+
+6
 2
+
 Im Bereich Projekte der Bildungsentwicklung entscheidet der Stab Bildung im
 Rahmen der bewilligten Kredite über Vereinbarungen und Aufträge bis zu einem Auftragswert von CHF 50'000, sofern deren Tragweite nicht von übergeordnetem Interesse ist oder die Kompetenz zum Vertragsschluss nicht durch
 einen Rechtserlass oder den Entscheid einer übergeordneten Behörde an eine
@@ -286,14 +306,6 @@ andere Instanz delegiert ist.
 § 12 *
 
 …
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0006
-
-6
-
-146.12
 
 § 13
 Assistenz und Dienste
@@ -326,7 +338,7 @@ Dienstordnung.
 § 15
 Schlussbestimmungen
 1
-Die Dienstordnung vom 9. September 2003 1) des Generalsekretariates der
+Die Dienstordnung vom 9. September 20031) des Generalsekretariates der
 Bildungs-, Kultur- und Sportdirektion wird aufgehoben.
 2
 Diese Dienstordnung tritt rückwirkend am 1. Januar 2013 in Kraft.
@@ -372,6 +384,96 @@ aufgehoben
 
 GS 2018.026
 
+17.11.2020
+
+01.01.2021
+
+§ 2 Abs. 1, lit. b.
+
+geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 2 Abs. 1, lit. g.
+
+aufgehoben
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 5 Abs. 3
+
+geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§7
+
+Titel geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 1, lit. e.
+
+geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 1, lit. f.
+
+eingefügt
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 1, lit. g.
+
+eingefügt
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 1, lit. h.
+
+eingefügt
+
+GS 2020.092
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0006
@@ -400,6 +502,96 @@ Erlass
 Erstfassung
 
 GS 38.0006
+
+§ 2 Abs. 1, lit. b.
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
+
+§ 2 Abs. 1, lit. g.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.092
+
+§ 5 Abs. 3
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
+
+§7
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+GS 2020.092
+
+§ 7 Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
+
+§ 7 Abs. 1, lit. e.
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
+
+§ 7 Abs. 1, lit. f.
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.092
+
+§ 7 Abs. 1, lit. g.
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.092
+
+§ 7 Abs. 1, lit. h.
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.092
 
 § 12
 
