@@ -3,297 +3,211 @@ jurisdiction: "NW"
 number: "319.1"
 title: "Gesetz über die Förderung von Turnen und Sport"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/66025/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/319.1/versions/568/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12795"
-format: "pdf"
+format: "lexwork"
 ---
 
 319.1
-Gesetz
-über die Förderung von Turnen und Sport
-(Sportgesetz, SportG)7
-vom 20. Oktober 20041
 
-D e r La ndrat v o n N i dwa ld en ,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 17. März 1972 über die Förderung von Turnen und
-Sport2,
-beschliess t:
-I.
-Art. 1
+Gesetz<br>über die Förderung von Turnen und Sport \*
 
-SPORTFÖRDERUNG
-Grundsatz8
+(Sportgesetz, SportG)
 
-Der Kanton fördert und unterstützt sportliche Aktivitäten der Bevölkerung aller Altersstufen zum Zwecke der Gesundheitsförderung, der körperlichen Leistungsfähigkeit, der Persönlichkeitsbildung der Jugend und
-der sozialen Integration.
-Art. 2
+vom 20.10.2004 (Stand 01.01.2021)
 
-Subsidiarität
+Der Landrat von Nidwalden,
 
-Sport und Sportförderung ausserhalb der Schulen sind in erster Linie
-Aufgabe von Privaten, Vereinen und Verbänden.
-Art. 3
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 17. März 1972 über die Förderung von Turnen und Sport[^1],
 
-Jugend + Sport
+beschliesst:
 
-1 Der Kanton organisiert Jugend + Sport (J+S) in Zusammenarbeit mit
-Vereinen, Verbänden, Schulen und Jugendorganisationen für Jugendliche vom 5. bis 20. Altersjahr.8
-2 Er gewährt Beiträge an die Kosten der Kaderausbildung und an kantonale J+S-Kurse.
+# 1 Sportförderung
 
-Stand: 1. Januar 2017
+###### Art. 1 \* Grundsatz
 
-1
+<sup>1</sup> Der Kanton fördert und unterstützt sportliche Aktivitäten der Bevölkerung aller Altersstufen zum Zwecke der Gesundheitsförderung, der körperlichen Leistungsfähigkeit, der Persönlichkeitsbildung der Jugend und der sozialen Integration.
 
-319.1
-Art. 4
+###### Art. 2 Subsidiarität
 
-Sportgesetz, SportG
+<sup>1</sup> Sport und Sportförderung ausserhalb der Schulen sind in erster Linie Aufgabe von Privaten, Vereinen und Verbänden.
 
-Kinderförderung
+###### Art. 3 Jugend + Sport
 
-1 Der Regierungsrat erlässt ein Programm zur Förderung der Sporttätigkeit der Kinder vom 5. bis zum 9. Altersjahr.
-2 Er gewährt Beiträge an Sportorganisationen, die in ihrem Angebot die
-Kriterien des Programms erfüllen.
-3 Er legt die Voraussetzungen und die Bemessungskriterien für die
-Gewährung von Beiträgen in der Vollzugsverordnung fest.
+<sup>1</sup> Der Kanton organisiert Jugend + Sport (J+S) in Zusammenarbeit mit Vereinen, Verbänden, Schulen und Jugendorganisationen für Jugendliche vom 5. bis 20. Altersjahr. \*
 
-Art. 5
+<sup>2</sup> Er gewährt Beiträge an die Kosten der Kaderausbildung und an kantonale J+S-Kurse.
 
-Nachwuchsförderung
+###### Art. 4 Kinderförderung
 
-1 Der Kanton berät talentierte Nachwuchssportlerinnen und –sportler
-bei der Koordination von Sport und Ausbildung.
-2 Er kann Beiträge gewähren an:
-1. Institutionen zur Koordination von Sport und Ausbildung;
-2. die ungedeckten Kosten der Ausbildung von Nachwuchssportlerinnen und –sportlern, deren Eltern im Kanton Nidwalden Wohnsitz
-haben.
-3 Als Nachwuchssportlerinnen und -sportler gelten Jugendliche und
-junge Erwachsene, die einem Nachwuchskader eines von Swiss Olympic Association anerkannten Sportverbandes angehören.
-4 Die zuständige Direktion kann auch Jugendliche und junge Erwachsene, die einem Nachwuchskader eines anderen Sportverbandes angehören, als Nachwuchssportlerinnen und -sportler anerkennen.
+<sup>1</sup> Der Regierungsrat erlässt ein Programm zur Förderung der Sporttätigkeit der Kinder vom 5. bis zum 9. Altersjahr.
 
-Art. 6
+<sup>2</sup> Er gewährt Beiträge an Sportorganisationen, die in ihrem Angebot die Kriterien des Programms erfüllen.
 
-Ausbildung und Beratung
+<sup>3</sup> Er legt die Voraussetzungen und die Bemessungskriterien für die Gewährung von Beiträgen in der Vollzugsverordnung fest.
 
-1 Der Kanton koordiniert oder organisiert die Ausbildung und die Beratung von Personen, die in Vereinen, Verbänden und Institutionen des
-Kinder-, Jugend- und Erwachsenensports Führungs- und Ausbildungsaufgaben wahrnehmen.
-2 Er gewährt entsprechend der J+S-Kaderausbildung Beiträge an die
-Kurskosten; der Regierungsrat legt die Voraussetzungen und die Bemessungskriterien in der Vollzugsverordnung fest.
+###### Art. 5 Nachwuchsförderung
 
-Art. 7
+<sup>1</sup> Der Kanton berät talentierte Nachwuchssportlerinnen und ‑sportler bei der Koordination von Sport und Ausbildung.
 
-Kurse und Anlässe
+<sup>2</sup> Er kann Beiträge gewähren an:
 
-1 Der Kanton berät Organisationen, die für Kinder und Jugendliche
-Kurse und Anlässe durchführen.
-2
+- 1. Institutionen zur Koordination von Sport und Ausbildung;
+- 2. die ungedeckten Kosten der Ausbildung von Nachwuchssportlerinnen und ‑sportlern, deren Eltern im Kanton Nidwalden Wohnsitz haben.
 
-2
+<sup>3</sup> Als Nachwuchssportlerinnen und ‑sportler gelten Jugendliche und junge Erwachsene, die einem Nachwuchskader eines von Swiss Olympic Association anerkannten Sportverbandes angehören.
 
-Er kann gemeindeübergreifende Anlässe organisieren.
+<sup>4</sup> Die zuständige Direktion kann auch Jugendliche und junge Erwachsene, die einem Nachwuchskader eines anderen Sportverbandes angehören, als Nachwuchssportlerinnen und ‑sportler anerkennen.
 
-Sportgesetz, SportG
+###### Art. 6 Ausbildung und Beratung
 
-Art. 8
+<sup>1</sup> Der Kanton koordiniert oder organisiert die Ausbildung und die Beratung von Personen, die in Vereinen, Verbänden und Institutionen des Kinder-, Jugend- und Erwachsenensports Führungs- und Ausbildungsaufgaben wahrnehmen.
 
-319.1
+<sup>2</sup> Er gewährt entsprechend der J+S-Kaderausbildung Beiträge an die Kurskosten; der Regierungsrat legt die Voraussetzungen und die Bemessungskriterien in der Vollzugsverordnung fest.
 
-Sport in der Schule
+###### Art. 7 Kurse und Anlässe
 
-Der obligatorische Sportunterricht an den Schulen sowie die Weiterbildung der Lehrpersonen richtet sich im Weiteren nach den Vorschriften
-des Bundes sowie der kantonalen Bildungsgesetzgebung3.
-Art. 9
+<sup>1</sup> Der Kanton berät Organisationen, die für Kinder und Jugendliche Kurse und Anlässe durchführen.
 
-Sportanlagen
+<sup>2</sup> Er kann gemeindeübergreifende Anlässe organisieren.
 
-Kanton und Gemeinden stellen ihre Schulsportanlagen Organisationen für Aktivitäten des Breitensports zur Verfügung.
-1
+###### Art. 8 Sport in der Schule
 
-2
+<sup>1</sup> Der obligatorische Sportunterricht an den Schulen sowie die Weiterbildung der Lehrpersonen richtet sich im Weiteren nach den Vorschriften des Bundes sowie der kantonalen Bildungsgesetzgebung[^2].
 
-II.
+###### Art. 9 Sportanlagen
 
-...8
-FINANZIELLE BESTIMMUNGEN
+<sup>1</sup> Kanton und Gemeinden stellen ihre Schulsportanlagen Organisationen für Aktivitäten des Breitensports zur Verfügung.
 
-Art. 10
-1
+<sup>2</sup> … \*
 
-Sportfonds
-1. Finanzierung
+# 2 Finanzielle Bestimmungen
 
-Der Kanton führt einen Sportfonds.
+###### Art. 10 Sportfonds 1. Finanzierung
 
-2 Dem Fonds werden zugewiesen:
-1.8 30 Prozent der dem Kanton jährlich zufliessenden Lotteriemittel,
-insbesondere aus Landeslotterie und Zahlenlotto sowie der Gebühren aus Lotteriebewilligungen;
-2. der von der Sport-Toto-Gesellschaft aus den Sportwetten zugewiesene Anteil;
-3.8 die vom Regierungsrat aus dem Lotteriefonds bereitgestellten Mittel;
-4.8 die vom Landrat mit dem Budget oder durch besonderen Beschluss
-bereitgestellten Mittel;
-5. Schenkungen, Vermächtnisse und andere Zuwendungen Dritter zu
-Gunsten des Sports;
-6. die Zinsen des Fondsvermögens.
+<sup>1</sup> Der Kanton führt einen Sportfonds.
 
-Art. 11
+<sup>2</sup> Dem Fonds werden zugewiesen:
 
-2. Verwendung8
+- 1. \* 30 Prozent der dem Kanton jährlich zufliessenden Reingewinne aus Grossspielen;
+- 2. \* …
+- 3. \* die vom Regierungsrat aus dem Lotteriefonds bereitgestellten Mittel;
+- 4. \* die vom Landrat mit dem Budget oder durch besonderen Beschluss bereitgestellten Mittel;
+- 5. Schenkungen, Vermächtnisse und andere Zuwendungen Dritter zu Gunsten des Sports;
+- 6. die Zinsen des Fondsvermögens.
 
-Die Fondsmittel sind zu verwenden:
-für Massnahmen zur Förderung des Breitensports;
-für die Förderung des Leistungssports;
-für die Ausbildung von Leiterinnen und Leitern sowie Vereinsfunktionärinnen und Vereinsfunktionären;
-4. zur Unterstützung der Tätigkeit von Verbänden und Vereinen;
-5. für Beiträge an Sportinfrastruktur und Sportmaterial;
-1
+###### Art. 11 \* 2. Verwendung
 
-1.
-2.
-3.
+<sup>1</sup> Die Fondsmittel sind zu verwenden:
 
-Stand: 1. Januar 2017
+- 1. für Massnahmen zur Förderung des Breitensports;
+- 2. für die Förderung des Leistungssports;
+- 3. für die Ausbildung von Leiterinnen und Leitern sowie Vereinsfunktionärinnen und Vereinsfunktionären;
+- 4. zur Unterstützung der Tätigkeit von Verbänden und Vereinen;
+- 5. für Beiträge an Sportinfrastruktur und Sportmaterial;
+- 6. zur Nachwuchsförderung;
+- 7. für den Nidwaldner Sportpreis.
 
-3
+<sup>2</sup> Für die Verteilung ist im Rahmen der verfügbaren Mittel zuständig:
 
-319.1
-6.
-7.
-2
+- 1. die Direktion für Beiträge bis Fr. 50'000.–;
+- 2. der Regierungsrat für Beiträge über Fr. 50'000.–.
 
-1.
-2.
+###### Art. 12 Leistungen Dritter
 
-Sportgesetz, SportG
+<sup>1</sup> Kantonsbeiträge können von Eigenleistungen sowie von Leistungen der Gemeinden abhängig gemacht werden.
 
-zur Nachwuchsförderung;
-für den Nidwaldner Sportpreis.
-Für die Verteilung ist im Rahmen der verfügbaren Mittel zuständig:
-die Direktion für Beiträge bis Fr. 50'000.-;
-der Regierungsrat für Beiträge über Fr. 50'000.-.
+###### Art. 13 \* …
 
-Art. 12
+# 3 Organisation und Verfahren
 
-Leistungen Dritter
+###### Art. 14 Regierungsrat
 
-Kantonsbeiträge können von Eigenleistungen sowie von Leistungen der
-Gemeinden abhängig gemacht werden.
-Art. 13
-III.
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug der eidgenössischen und kantonalen Gesetzgebung über die Förderung von Turnen und Sport aus.
 
-…8
+<sup>2</sup> Er erlässt ein Konzept zur Förderung des Sports.
 
-ORGANISATION UND VERFAHREN
+###### Art. 15 Direktion
 
-Art. 14
+<sup>1</sup> Die zuständige Direktion legt die Schwerpunkte der Sportförderung fest.
 
-Regierungsrat
+###### Art. 16 Amt für Volksschulen und Sport
 
-1 Der Regierungsrat übt die Oberaufsicht über den Vollzug der eidgenössischen und kantonalen Gesetzgebung über die Förderung von Turnen und Sport aus.
-2
+<sup>1</sup> Das Amt für Volksschulen und Sport erfüllt alle dem Kanton zufallenden Aufgaben im Bereich des Sportes, soweit diese nicht durch die Gesetzgebung einer anderen Instanz übertragen sind.
 
-Er erlässt ein Konzept zur Förderung des Sports.
+<sup>2</sup> Sein Aufgabenbereich umfasst im Bereich des Sportes insbesondere:
 
-Art. 15
+- 1. die Organisation von Jugend + Sport;
+- 2. die Aufsicht über den Schulsport und dessen Qualitätssicherung;
+- 3. die Organisation der Aus- und Weiterbildung von Personen mit Leiter- und Führungsfunktionen in Jugend + Sport und im Programm zur Förderung der Sporttätigkeit der Kinder;
+- 4. die Unterstützung der Träger von Sportangeboten im Rahmen des Programms zur Förderung der Sporttätigkeit der Kinder;
+- 5. die Förderung der Zusammenarbeit im Sportbereich;
+- 6. die Koordination und Unterstützung der Sportaktivitäten von Verbänden, Vereinen und Institutionen;
+- 7. die Prüfung der Beitragsgesuche;
+- 8. die Beratung beim Bau von Sportanlagen;
+- 9. die Beratung von Nachwuchssportlerinnen und ‑sportlern bei der Koordination von Sport und Ausbildung;
+- 10. die Information der Öffentlichkeit über das Sportangebot im Kanton.
 
-Direktion
+###### Art. 17 \* …
 
-Die zuständige Direktion legt die Schwerpunkte der Sportförderung fest.
-Art. 16
+# 4 Übergangs- und Schlussbestimmungen
 
-Amt für Volksschulen und Sport
+###### Art. 18 Vollzug
 
-1 Das Amt für Volksschulen und Sport erfüllt alle dem Kanton zufallenden Aufgaben im Bereich des Sportes, soweit diese nicht durch die
-Gesetzgebung einer anderen Instanz übertragen sind.
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-Sein Aufgabenbereich umfasst im Bereich des Sportes insbesondere:
-die Organisation von Jugend + Sport;
-die Aufsicht über den Schulsport und dessen Qualitätssicherung;
-die Organisation der Aus- und Weiterbildung von Personen mit
-Leiter- und Führungsfunktionen in Jugend + Sport und im Programm zur Förderung der Sporttätigkeit der Kinder;
-4. die Unterstützung der Träger von Sportangeboten im Rahmen des
-Programms zur Förderung der Sporttätigkeit der Kinder;
-5. die Förderung der Zusammenarbeit im Sportbereich;
-2
+###### Art. 19 Aufhebung bisherigen Rechts
 
-1.
-2.
-3.
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-4
+- 1. Einführungsverordnung vom 6. April 1973 zur Bundesgesetzgebung über die Förderung von Turnen und Sport (Sportverordnung)[^3];
+- 2. Gesetz vom 29. April 1990 über die Förderung des Jugendsportes (Jugendsport-Förderungsgesetz)[^4].
 
-Sportgesetz, SportG
+###### Art. 20 Inkrafttreten
 
-319.1
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-6.
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^5] fest.
 
-die Koordination und Unterstützung der Sportaktivitäten von Verbänden, Vereinen und Institutionen;
-7. die Prüfung der Beitragsgesuche;
-8. die Beratung beim Bau von Sportanlagen;
-9. die Beratung von Nachwuchssportlerinnen und –sportlern bei der
-Koordination von Sport und Ausbildung;
-10. die Information der Öffentlichkeit über das Sportangebot im Kanton.
-Art. 17
-IV.
+A 2004, 1759, A 2005, 117
 
-…7
+# Änderungstabelle - Nach Beschluss
 
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.10.2004 | 01.01.2005 | Erlass | Erstfassung | A 2004, 1759, A 2005, 117 |
+| 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 17 | aufgehoben | A 2015, 881, 1338 |
+| 28.09.2016 | 01.01.2017 | Art. 1 | totalrevidiert | A 2016, 1649, 2078 |
+| 28.09.2016 | 01.01.2017 | Art. 3 Abs. 1 | geändert | A 2016, 1649, 2078 |
+| 28.09.2016 | 01.01.2017 | Art. 9 Abs. 2 | aufgehoben | A 2016, 1649, 2078 |
+| 28.09.2016 | 01.01.2017 | Art. 10 Abs. 2, 3. | geändert | A 2016, 1649, 2078 |
+| 28.09.2016 | 01.01.2017 | Art. 10 Abs. 2, 4. | geändert | A 2016, 1649, 2078 |
+| 28.09.2016 | 01.01.2017 | Art. 11 | totalrevidiert | A 2016, 1649, 2078 |
+| 28.09.2016 | 01.01.2017 | Art. 13 | aufgehoben | A 2016, 1649, 2078 |
+| 27.05.2020 | 01.01.2021 | Art. 10 Abs. 2, 1. | geändert | A 2020, 1119, 1846 |
+| 27.05.2020 | 01.01.2021 | Art. 10 Abs. 2, 2. | aufgehoben | A 2020, 1119, 1846 |
 
-Art. 18
+# Änderungstabelle - Nach Artikel
 
-Vollzug
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.10.2004 | 01.01.2005 | Erstfassung | A 2004, 1759, A 2005, 117 |
+| Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 1 | 28.09.2016 | 01.01.2017 | totalrevidiert | A 2016, 1649, 2078 |
+| Art. 3 Abs. 1 | 28.09.2016 | 01.01.2017 | geändert | A 2016, 1649, 2078 |
+| Art. 9 Abs. 2 | 28.09.2016 | 01.01.2017 | aufgehoben | A 2016, 1649, 2078 |
+| Art. 10 Abs. 2, 1. | 27.05.2020 | 01.01.2021 | geändert | A 2020, 1119, 1846 |
+| Art. 10 Abs. 2, 2. | 27.05.2020 | 01.01.2021 | aufgehoben | A 2020, 1119, 1846 |
+| Art. 10 Abs. 2, 3. | 28.09.2016 | 01.01.2017 | geändert | A 2016, 1649, 2078 |
+| Art. 10 Abs. 2, 4. | 28.09.2016 | 01.01.2017 | geändert | A 2016, 1649, 2078 |
+| Art. 11 | 28.09.2016 | 01.01.2017 | totalrevidiert | A 2016, 1649, 2078 |
+| Art. 13 | 28.09.2016 | 01.01.2017 | aufgehoben | A 2016, 1649, 2078 |
+| Art. 17 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 19
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1. Einführungsverordnung vom 6. April 1973 zur Bundesgesetzgebung
-über die Förderung von Turnen und Sport (Sportverordnung)5;
-2. Gesetz vom 29. April 1990 über die Förderung des Jugendsportes
-(Jugendsport-Förderungsgesetz)6.
-Art. 20
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-2
-
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens1 fest.
-
-Stand: 1. Januar 2017
-
-5
-
-319.1
-
-Sportgesetz, SportG
-
-____________________
-1
-
-A 2004, 1759, A 2005, 117; Datum des Inkrafttretens: 1. Januar 2005
-SR 415.0
-3
-NG 311.1, 312.1, 312.11
-4
-NG 312.1, 312.11, 312.14
-5
-A 1973, 460, 931
-6
-A 1990, 840
-7
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-8
-Fassung gemäss Landratsbeschluss vom 28. September 2016, A 2016, 1649, 2078; in
-Kraft seit 1. Januar 2017
-2
-
-6
+[^1]: SR 415.0
+[^2]: NG 311.1, 312.1, 312.11
+[^3]: A 1973, 460, 931
+[^4]: A 1990, 840
+[^5]: Datum des Inkrafttretens: 1. Januar 2005
