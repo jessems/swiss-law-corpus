@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/74732/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur Bundesgesetzgebung über die Krankenversicherung
-vom 9. November 1995 (Stand 1. Januar 2020)
+vom 9. November 1995 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 23. Mai 19951 Kenntnis genommen und
@@ -298,9 +298,9 @@ Verlustscheine.
 2
 
 Der Sozialversicherungsanstalt werden die nach Abs. 1 und 2 dieser Bestimmung
-ermittelten Nettokosten vergütet:
-a) durch den Kanton zu 77 Prozent;
-b) durch die politischen Gemeinden zu 23 Prozent.
+ermittelten Nettokosten durch die politischen Gemeinden vergütet.*
+a)* …
+b)* …
 3
 
 Der Anteil der politischen Gemeinden wird nach der Bevölkerung gemäss der
@@ -404,7 +404,12 @@ Höhe
 
 Die Regierung bestimmt die Höhe der Prämienverbilligung durch Verordnung.
 
-Für Bezüger von Ergänzungsleistungen entspricht die Verbilligung den anrechenbaren Krankenversicherungsprämien.
+Für Ergänzungsleistungen beziehende Personen entspricht die Verbilligung dem
+tieferen der folgenden Beträge:*
+a)* der jährlichen Ergänzungsleistung15;
+b)* einem jährlichen Pauschalbetrag in der Höhe der kantonalen beziehungsweise
+regionalen Durchschnittsprämie für die obligatorische Krankenpflegeversicherung (einschliesslich Unfalldeckung), höchstens jedoch der tatsächlichen
+Prämie16.
 2
 
 Art. 13
@@ -413,13 +418,26 @@ Rückerstattung
 
 Für die Rückerstattung und den Erlass der Rückerstattung einer unrechtmässig
 bezogenen Prämienverbilligung wird Art. 25 Abs. 1 und 2 des Bundesgesetzes über
-den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 200015 sachgemäss angewendet.*
+den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 200017 sachgemäss angewendet.*
 1
 
 2
 
 …*
 
+14
+15
+16
+17
+
+SR 830.1.
+Art. 9 Abs. 1 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Al ters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
+Art. 10 Abs. 3 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
+SR 830.1.
+
+7
+
+331.11
 Art. 14*
 
 Finanzierung
@@ -432,15 +450,6 @@ b)* ein vom Kantonsrat mit dem Budget festgelegter Kantonsbeitrag.
 Der Kantonsbeitrag beträgt wenigstens 45,4 und höchstens 54,6 Prozent der Beiträge des Bundes.*
 2
 
-14
-15
-
-SR 830.1.
-SR 830.1.
-
-7
-
-331.11
 Unterschreitungen des unteren Grenzwerts werden in den Folgejahren im Ausmass von je einem Fünftel zum oberen und unteren Grenzwert hinzugezählt.
 Überschreitungen des oberen Grenzwerts werden in den Folgejahren im Ausmass
 von je einem Fünftel vom oberen und unteren Grenzwert abgezogen.
@@ -486,10 +495,10 @@ Einsprache
 Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen
 seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die
 Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des
-Sozialversicherungsrechts16 sachgemäss angewendet.
+Sozialversicherungsrechts18 sachgemäss angewendet.
 1
 
-16
+18
 
 8
 
@@ -507,7 +516,7 @@ Mammographie-Screening-Programm
 
 Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach der
 eidgenössischen Verordnung über die Qualitätssicherung bei Programmen zur
-Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.17
+Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.19
 1
 
 Die Regierung kann die Durchführung des Programms mit Leistungsvereinbarung einer privaten Organisation übertragen.
@@ -524,11 +533,11 @@ privaten Organisation die zur Durchführung des Programms erforderlichen Persone
 III. Schlussbestimmungen
 Art. 17
 
-18
+20
 
 Art. 18
 
-19
+21
 
 Art. 19
 
@@ -537,9 +546,9 @@ Aufhebung bisherigen Rechts
 (3.)
 
 Aufgehoben werden:
-a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966; 20
-b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;21
-c) Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964. 22
+a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966; 22
+b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;23
+c) Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964. 24
 1
 
 Art. 20*
@@ -550,12 +559,12 @@ a) Kantonsbeiträge zur Ermässigung der Kinderprämien
 Kantonsbeiträge zur Ermässigung der Kinderprämien werden den nach bisherigem Recht beitragsberechtigten Krankenkassen letztmals im Jahr 1995 ausgerichtet.
 1
 
-17
-18
 19
 20
 21
 22
+23
+24
 
 SR 832.102.4.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -586,10 +595,10 @@ Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre Kantonsbeitr�
 
 Art. 21a*
 
-c) des VIII. Nachtrags vom 17. November 2019 23
+c) des VIII. Nachtrags vom 17. November 2019 25
 
 Bei der Korrektur der Grenzwerte nach Art. 14 Abs. 3 und 4 dieses Erlasses werden Über- und Unterschreitungen der Grenzwerte nicht berücksichtigt, die vor
-Vollzugsbeginn des VIII. Nachtrags vom 17. November 201924 nach Massgabe des
+Vollzugsbeginn des VIII. Nachtrags vom 17. November 201926 nach Massgabe des
 bisherigen Rechts eingetreten sind.
 1
 
@@ -600,16 +609,16 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-Übergangsbestimmung des V. Nachtrags vom 26. Juni 201225
+Übergangsbestimmung des V. Nachtrags vom 26. Juni 201227
 II.
 Art. 14bis Abs. 1 Bst. b und Abs. 2 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995 in der Fassung vor
 der Aufhebung durch diesen Erlass werden auf Prämien oder Kostenbeteiligungen
 mit Fälligkeit vor dem 1. Januar 2012 angewendet, wenn die erstmalige Betreibung
 im Kanton St.Gallen angehoben und ein Pfändungsverlustschein ausgestellt worden ist.
 
-23
-24
 25
+26
+27
 
 10
 
@@ -635,6 +644,9 @@ Art. 8f
 Gliederungstitel 2.1ter.
 Art. 8g
 Art. 8h
+Art. 8h, Abs. 3
+Art. 8h, Abs. 3, a)
+Art. 8h, Abs. 3, b)
 Art. 8h, Abs. 4
 Art. 9
 Art. 10, Abs. 1
@@ -647,6 +659,9 @@ Art. 10, Abs. 3, b)
 Art. 10, Abs. 3, c)
 Art. 11, Abs. 2
 Art. 11bis
+Art. 12, Abs. 2
+Art. 12, Abs. 2, a)
+Art. 12, Abs. 2, b)
 Art. 13, Abs. 1
 Art. 13, Abs. 2
 Art. 14
@@ -655,12 +670,6 @@ Art. 14, Abs. 1, b)
 Art. 14, Abs. 2
 Art. 14a
 Art. 14bis
-Art. 14bis
-Art. 15
-Art. 16
-Gliederungstitel 2bis.
-Art. 16bis
-Art. 16ter
 
 Änderungstyp
 Grunderlass
@@ -678,6 +687,9 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -688,6 +700,9 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -695,12 +710,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -719,6 +728,9 @@ nGS-Fundstelle
 47–90
 47–90
 47–90
+2020-073
+2020-073
+2020-073
 2015-012
 42–66
 2015-012
@@ -731,6 +743,9 @@ nGS-Fundstelle
 2015-012
 2015-012
 2015-012
+2020-092
+2020-092
+2020-092
 2015-012
 2015-012
 43–40
@@ -739,12 +754,6 @@ nGS-Fundstelle
 2019-092
 47–90
 43–40
-47–90
-47–90
-42–55
-43–130
-43–130
-43–130
 
 Erlassdatum
 09.11.1995
@@ -761,6 +770,9 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
+21.07.2020
+21.07.2020
+21.07.2020
 18.11.2014
 29.11.2006
 18.11.2014
@@ -773,6 +785,9 @@ Erlassdatum
 18.11.2014
 18.11.2014
 18.11.2014
+17.11.2020
+17.11.2020
+17.11.2020
 18.11.2014
 18.11.2014
 23.09.2007
@@ -781,12 +796,6 @@ Erlassdatum
 17.11.2019
 26.06.2012
 23.09.2007
-26.06.2012
-26.06.2012
-23.01.2007
-29.07.2008
-29.07.2008
-29.07.2008
 
 Vollzugsbeginn
 01.01.1996
@@ -803,6 +812,9 @@ keine Angabe
 keine Angabe
 01.01.2012
 01.01.2012
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2015
 keine Angabe
 01.01.2015
@@ -815,6 +827,9 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2015
 01.01.2015
 keine Angabe
@@ -822,38 +837,62 @@ keine Angabe
 01.01.2020
 01.01.2020
 01.01.2012
-keine Angabe
-01.01.2012
-01.01.2012
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 
 11
 
 331.11
 Bestimmung
+Art. 14bis
+Art. 15
+Art. 16
+Gliederungstitel 2bis.
+Art. 16bis
+Art. 16ter
 Art. 20
 Art. 21
 Art. 21a
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
 
 nGS-Fundstelle
+47–90
+47–90
+42–55
+43–130
+43–130
+43–130
 42–66
 42–66
 2019-092
 
 Erlassdatum
+26.06.2012
+26.06.2012
+23.01.2007
+29.07.2008
+29.07.2008
+29.07.2008
 29.11.2006
 29.11.2006
 17.11.2019
 
 Vollzugsbeginn
+01.01.2012
+01.01.2012
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 01.01.2020
@@ -889,12 +928,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 43–131
@@ -924,12 +957,6 @@ nGS-Fundstelle
 47–90
 47–90
 47–90
-2015-012
-2015-012
-2015-012
-2015-012
-2015-012
-2015-012
 2015-012
 2015-012
 2015-012
@@ -963,12 +990,6 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
 18.11.2014
 18.11.2014
 18.11.2014
@@ -1006,12 +1027,6 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 
 Bestimmung
 Erlass
@@ -1044,12 +1059,6 @@ Art. 15
 Art. 8h, Abs. 4
 Art. 10, Abs. 1
 Art. 10, Abs. 1, a)
-Art. 10, Abs. 2, 1.
-Art. 10, Abs. 2, 3.
-Art. 10, Abs. 3
-Art. 10, Abs. 3, a)
-Art. 10, Abs. 3, b)
-Art. 10, Abs. 3, c)
 
 331.11
 Erlassdatum
@@ -1057,20 +1066,50 @@ Erlassdatum
 18.11.2014
 18.11.2014
 18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 17.11.2019
 17.11.2019
 17.11.2019
+21.07.2020
+21.07.2020
+21.07.2020
+17.11.2020
+17.11.2020
+17.11.2020
 
 Vollzugsbeginn
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Bestimmung
+Art. 10, Abs. 2, 1.
+Art. 10, Abs. 2, 3.
+Art. 10, Abs. 3
+Art. 10, Abs. 3, a)
+Art. 10, Abs. 3, b)
+Art. 10, Abs. 3, c)
 Art. 11, Abs. 2
 Art. 11bis
 Art. 13, Abs. 1
@@ -1078,8 +1117,20 @@ Art. 13, Abs. 2
 Art. 14, Abs. 1, b)
 Art. 14, Abs. 2
 Art. 21a
+Art. 8h, Abs. 3
+Art. 8h, Abs. 3, a)
+Art. 8h, Abs. 3, b)
+Art. 12, Abs. 2
+Art. 12, Abs. 2, a)
+Art. 12, Abs. 2, b)
 
 Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1087,14 +1138,32 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2015-012
 2015-012
 2015-012
 2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
 2019-092
 2019-092
 2019-092
+2020-073
+2020-073
+2020-073
+2020-092
+2020-092
+2020-092
 
 13
