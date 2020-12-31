@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/130392/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -36,12 +36,12 @@ sich das Arbeitsverhältnis der Lehrpersonen, einschliesslich der beruf- Persona
 lichen Vorsorge, nach den für das übrige Staatspersonal anwendbaren
 Bestimmungen.
 § 3. 1 Die für das Bildungswesen zuständige Direktion teilt den Zuteilung der
-Schulpflegen aufgrund der Schülerzahlen, eines pro Schulstufe festge- Vollzeit- 29
+Gemeinden31 aufgrund der Schülerzahlen, eines pro Schulstufe festge- Vollzeit- 29
 legten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen einheiten
 in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass der
 kantonale Schülerdurchschnitt pro Vollzeiteinheit auf der Kindergartenstufe höchstens 17,5 Schülerinnen und Schüler beträgt, auf der Primarstufe höchstens 15,7 Schülerinnen und Schüler und auf der Sekundarstufe höchstens 14,9 Schülerinnen und Schüler. Änderungen der
 Strukturen der Volksschule und der Lektionentafel werden bei der
-1. 7. 18 - 101
+1. 1. 21 - 111
 
 1
 
@@ -50,11 +50,11 @@ Strukturen der Volksschule und der Lektionentafel werden bei der
 Lehrpersonalgesetz (LPG)
 
 Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion kann besondere Verhältnisse einer Schulgemeinde berücksichtigen. Die Verordnung regelt die Zuteilungsberechnung.30
-2 Die Schulpflegen legen in einem Stellenplan die Aufteilung der
+2 Die Gemeinden31 legen in einem Stellenplan die Aufteilung der
 Vollzeiteinheiten auf die Abteilungen und Klassen fest.
-3 Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Schulpflege
+3 Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Gemeinde31
 angepasst werden.
-4 Die Direktion teilt den Schulpflegen aufgrund der Anzahl der
+4 Die Direktion teilt den Gemeinden31 aufgrund der Anzahl der
 Lehrerstellen die zusätzlichen Vollzeiteinheiten für die Schulleitungen
 zu.20
 Verwendung
@@ -78,7 +78,7 @@ Regel mindestens 35%.
 
 Anstellung
 
-§ 7.25 1 Die Schulpflege stellt die Lehrpersonen und die Schulleitung an.
+§ 7.25 1 Die Gemeinde31 stellt die Lehrpersonen und die Schulleitung an.
 2 Die Anstellung als Lehrperson setzt insbesondere die Zulassung
 zum Schuldienst gemäss den gesetzlichen Bestimmungen über die
 Lehrerbildung und jene als Schulleiterin oder als Schulleiter eine entsprechende Ausbildung voraus.23
@@ -90,7 +90,7 @@ Lehrperson das entsprechende Stufendiplom oder die notwendige
 Unterrichtsbefähigung erwirbt.
 4 Stellt die für das Bildungswesen zuständige Direktion fest, dass
 der Bedarf an Lehrpersonen nicht gedeckt werden kann, kann sie die
-Schulpflegen ermächtigen, für längstens ein Jahr Lehrpersonen anzustellen, die nicht über die Zulassung zum Schuldienst verfügen.
+Gemeinden31 ermächtigen, für längstens ein Jahr Lehrpersonen anzustellen, die nicht über die Zulassung zum Schuldienst verfügen.
 
 2
 
@@ -120,15 +120,15 @@ die Schulpflege einer Lehrperson auf das Ende eines Monats kündigen. Es gilt di
 § 9. 1 Die Gemeinden melden der für das Bildungswesen zustän- Stellendigen Direktion die Besetzung und das Freiwerden von Stellen der vermittlung
 Volksschule.
 2 Die für das Bildungswesen zuständige Direktion führt ein öffentlich zugängliches Verzeichnis der offenen Stellen.
-§ 10. 1 Gegen Anordnungen der Schulpflege11, welche das Arbeits- Rechtsweg
+§ 10. 1 Gegen Anordnungen der Gemeinde31, welche das Arbeits- Rechtsweg
 verhältnis der Lehrperson betreffen, kann an die für das Bildungswesen zuständige Direktion rekurriert werden.
 2 . . .22
-§ 11. 1 Die für das Bildungswesen zuständige Direktion kann Aufsichtsrechtswidrige Anordnungen der Schulpflege11 betreffend eine Lehr- rechtliches
+§ 11. 1 Die für das Bildungswesen zuständige Direktion kann Aufsichtsrechtswidrige Anordnungen der Gemeinde31 betreffend eine Lehrper- rechtliches
 Einschreiten
-person aufheben. Vorbehalten bleibt § 10 Abs. 1.
-2 Sie ist befugt, an Stelle der Schulpflegen11 zu handeln, wenn diese
+son aufheben. Vorbehalten bleibt § 10 Abs. 1.
+2 Sie ist befugt, anstelle der Gemeinden31 zu handeln, wenn diese
 ihre Pflichten beim Vollzug dieses Gesetzes nicht erfüllen.
-1. 7. 18 - 101
+1. 1. 21 - 111
 
 3
 
@@ -138,14 +138,14 @@ Lehrpersonalgesetz (LPG)
 
 Mitteilungspflichten
 
-§ 11 a.20 1 Schulpflegen, Strafverfolgungsbehörden und Gerichte
+§ 11 a.20 1 Gemeinden31, Strafverfolgungsbehörden und Gerichte
 melden der für das Bildungswesen zuständigen Direktion die Eröffnung und den Abschluss von Strafuntersuchungen, die Anordnung
 von Untersuchungshaft sowie Strafurteile betreffend Verbrechen oder
 Vergehen, wenn durch das der Lehrperson, der Schulleiterin oder dem
 Schulleiter vorgeworfene Verhalten eine Auswirkung auf die Schule,
 insbesondere auch auf die Vertrauenswürdigkeit der Lehrperson, der
 Schulleiterin oder des Schulleiters nicht ausgeschlossen werden kann.
-2 Die Direktion informiert die für die Anstellung zuständige Schulpflege, wenn die Prüfung von personalrechtlichen Massnahmen angezeigt erscheint.
+2 Die Direktion informiert die für die Anstellung zuständige Gemeinde31, wenn die Prüfung von personalrechtlichen Massnahmen angezeigt erscheint.
 
 Verweis
 
@@ -219,7 +219,7 @@ auf die Tätigkeitsbereiche gemäss §§ 18–18 c und die Präsenzzeit der Tät
 a. Grundsatz
 19 c.
 
-1. 7. 18 - 101
+1. 1. 21 - 111
 
 5
 
@@ -269,45 +269,41 @@ periodische Beurteilung der Lehrpersonen.
 2 Die Beurteilung bezweckt insbesondere, die fachliche und soziale
 Kompetenz der Lehrpersonen zu fördern.13
 
-Aufsicht der
-Schulpflege und
-der Schulleitung
-a. Allgemeines29
+Aufsicht durch
+die Gemeinde
+a. Allgemeines
 
-§ 21. 1 Die Schulpflege und die Schulleitung üben die Aufsicht
-über die Erfüllung der Berufspflichten der Lehrpersonen aus.29
-2 Die Schulpflege kann die Teilnahme an Anlässen, Konventen und
-Weiterbildungsveranstaltungen der ganzen Gemeinde, die Schulleitung
-die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
+§ 21.31 1 Die Gemeinde übt die Aufsicht über die Erfüllung der
+Berufspflichten der Lehrpersonen aus.
+2 Sie kann die Teilnahme an Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
 3 Entschädigungen durch die Gemeinde sind nur gestattet, soweit
 sie ein angemessenes Entgelt für ausserordentliche Aufwendungen
 darstellen. Dasselbe gilt für den Ersatz dienstlicher Auslagen.
 
+b. Nebenbeschäftigungen
+und öffentliche
+Ämter29
+
+§ 22. Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von der Gemeinde31 untersagt werden, wenn die
+Ausübung sich nicht mit dem Lehramt vereinbaren lässt oder die Lehrperson übermässig in Anspruch nimmt.
 6
 
 Lehrpersonalgesetz (LPG)
 
 412.31
 
-§ 22. Die Ausübung einer Nebenbeschäftigung oder eines öffent- b. Nebenlichen Amtes kann von der Schulpflege11 untersagt werden, wenn die beschäftigungen
-öffentliche
-Ausübung sich nicht mit dem Lehramt vereinbaren lässt oder die Lehr- und
-Ämter29
-person übermässig in Anspruch nimmt.
-§ 23.11 1 Die Schulpflege und die Schulleitung sorgen dafür, dass c. Einhaltung
-des Stundendie Lehrpersonen den Unterricht gemäss Stundenplan erteilen.
+§ 23.31 1 Die Gemeinden sorgen dafür, dass die Lehrpersonen den c. Einhaltung
+des StundenUnterricht gemäss Stundenplan erteilen.
 plans29
-2 Die Einstellung des Unterrichts und die Änderung der Unterrichtszeiten sind nur im Ausnahmefall gestattet. Die Unterrichtseinstellung
-einer einzelnen Lehrperson bedarf der Erlaubnis durch die Schulleitung, die Unterrichtseinstellung ganzer Schulen der Erlaubnis durch
-die Schulpflege. Vorbehalten bleiben die gesetzlich vorgesehenen Unterrichtseinstellungen.
-3 Ausgefallene Lektionen werden nicht nachgeholt. Die Kompensation von zusätzlichem Unterricht ausserhalb des Stundenplans mit
-Freizeit ist nicht gestattet.
-4 Die Lehrperson oder die Schulleitung informieren die Eltern
-oder andere Erziehungsberechtigte frühzeitig über die Einstellung des
-Unterrichts oder Änderungen der Unterrichtszeiten.
-§ 24.11 1 Die Schulleitungen melden der Schulpflege schwer wie- Fachaufsicht
-gende Mängel in der Erfüllung der Berufspflicht. Diese erstattet der und Freistellung
-für das Bildungswesen zuständigen Direktion Bericht, welche die notwendigen Massnahmen, insbesondere eine Fachaufsicht, veranlasst.
+2 Die Einstellung des Unterrichts und die Änderung der Unterrichtszeiten sind nur im Ausnahmefall und mit Zustimmung der Gemeinde
+gestattet. Vorbehalten bleiben die gesetzlich vorgesehenen Unterrichtseinstellungen.
+3 Ausgefallene Lektionen werden nicht nachgeholt.
+4 Die Eltern oder andere Erziehungsberechtigte werden frühzeitig
+über die Einstellung des Unterrichts oder Änderungen der Unterrichtszeiten informiert.
+§ 24. 1 Die Gemeinden melden der für das Bildungswesen zustän- Fachaufsicht
+digen Direktion schwerwiegende Mängel in der Erfüllung der Berufs- und Freistellung
+pflicht. Diese veranlasst die notwendigen Massnahmen, insbesondere
+eine Fachaufsicht.31
 2 Der Schlussbericht bei einer Fachaufsicht kann an die Stelle der
 Mitarbeiterbeurteilung gemäss § 19 Abs. 2 des Personalgesetzes3 treten.
 3 Wenn das Wohl der Schule es verlangt, insbesondere wenn eine
@@ -321,20 +317,19 @@ Freiheitsstrafe infolge eines Verbrechens oder Vergehens gegen die
 sexuelle Integrität von Kindern oder Abhängigen.19
 § 24 a.18 1 Die für das Bildungswesen zuständige Direktion kann Beschäftigungsein Beschäftigungsverbot für längstens drei Jahre aussprechen, wenn verbot
 a. eine Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder
+b. es das Wohl der Schule verlangt, insbesondere wenn eine Gefährdung der Schülerinnen und Schüler zu befürchten ist.
+2 Eine Wiederbeschäftigung kann befristet oder unbefristet erfolgen. Sie kann mit Auflagen wie Supervision, Therapie, Begutachtung
+oder Verhaltensanweisungen verbunden werden.
 
-1. 7. 18 - 101
+1. 1. 21 - 111
 
 7
 
 412.31
-
-Lehrpersonalgesetz (LPG)
-
-b. es das Wohl der Schule verlangt, insbesondere wenn eine Gefährdung der Schülerinnen und Schüler zu befürchten ist.
-2 Eine Wiederbeschäftigung kann befristet oder unbefristet erfolgen. Sie kann mit Auflagen wie Supervision, Therapie, Begutachtung
-oder Verhaltensanweisungen verbunden werden.
 Entzug des
 Lehrdiploms
+
+Lehrpersonalgesetz (LPG)
 
 § 24 b.18 1 Die für das Bildungswesen zuständige Direktion kann
 ein im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine
@@ -361,18 +356,21 @@ Direktion die Vikarinnen und Vikare ab.
 die gemäss den gesetzlichen Bestimmungen über die Lehrerbildung
 zum Schuldienst zugelassen sind.
 
+Beendigung
+
+§ 26. 1 Bei Vikariaten endet das Arbeitsverhältnis in der Regel
+durch Ablauf der Anstellungsdauer oder Wegfall des Abordnungsgrundes.
+2 Die Vikarin oder der Vikar und die für das Bildungswesen zuständige Direktion können zudem das Arbeitsverhältnis unter Einhaltung
+einer Frist von drei Tagen kündigen. Eine Anhörung wird in der Regel
+nachträglich durchgeführt.
+3 §§ 19 und 20 des Personalgesetzes3 sind nicht anwendbar.
+
 8
 
 Lehrpersonalgesetz (LPG)
 
 412.31
 
-§ 26. 1 Bei Vikariaten endet das Arbeitsverhältnis in der Regel Beendigung
-durch Ablauf der Anstellungsdauer oder Wegfall des Abordnungsgrundes.
-2 Die Vikarin oder der Vikar und die für das Bildungswesen zuständige Direktion können zudem das Arbeitsverhältnis unter Einhaltung
-einer Frist von drei Tagen kündigen. Eine Anhörung wird in der Regel
-nachträglich durchgeführt.
-3 §§ 19 und 20 des Personalgesetzes3 sind nicht anwendbar.
 § 27. 1 Die Verordnung5 regelt die Entlöhnung der Vikarinnen und Lohn
 Vikare.
 2 Die für das Bildungswesen zuständige Direktion kann die Kosten
@@ -402,18 +400,10 @@ das Volksschulgesetz vom 11. Juni 1899: . . .7
 das Schulleistungsgesetz vom 2. Februar 1919: . . .7
 das Lehrerbildungsgesetz vom 24. September 1978: . . .7
 
-1. 7. 18 - 101
-
 Änderung bisherigen Rechts
 
-9
-
-412.31
-Aufhebung bisherigen Rechts
-
-Lehrpersonalgesetz (LPG)
-
-§ 31. Mit dem Inkrafttreten dieses Gesetzes wird das Lehrerbesoldungsgesetz vom 3. Juli 1949 aufgehoben.
+§ 31. Mit dem Inkrafttreten dieses Gesetzes wird das Lehrer- Aufhebung bisherigen Rechts
+besoldungsgesetz vom 3. Juli 1949 aufgehoben.
 
 1
 
@@ -424,7 +414,18 @@ In Kraft seit 1. Februar 2000 (OS 56, 53).
 5 LS 412.311.
 6 SR 220.
 7 Text siehe OS 56, 39.
-8 Eingefügt durch G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar
+2
+
+1. 1. 21 - 111
+
+9
+
+412.31
+8
+
+Lehrpersonalgesetz (LPG)
+
+Eingefügt durch G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar
 2005 (OS 59, 482).
 9 Fassung gemäss G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005
 (OS 59, 482).
@@ -453,17 +454,7 @@ der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011
 20 Eingefügt durch G über die Anpassung des Personalrechts bei Lehrpersonen
 an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. Januar 2014.
-2
-
-10
-
-Lehrpersonalgesetz (LPG)
-
-412.31
-
-21
-
-Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen
+21 Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen
 an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. Januar 2014.
 22 Aufgehoben durch G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In
@@ -479,7 +470,16 @@ an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. August 2015.
 26 Fassung gemäss G vom 30. Juni 2014 (OS 70, 314; ABl 2013-06-07). In Kraft
 seit 1. Januar 2016.
-27 Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
+
+10
+
+Lehrpersonalgesetz (LPG)
+
+412.31
+
+27
+
+Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS
 71, 463; ABl 2016-10-14).
 28 Eingefügt durch G vom 2. September 2013 (OS 71, 73; ABl 2011, 3764). In
@@ -488,6 +488,9 @@ Kraft seit 1. August 2017 (ABl 2015-03-27).
 Kraft seit 1. August 2017 (ABl 2015-03-27).
 30 Fassung gemäss G vom 23. Januar 2017 (OS 73, 68; ABl 2016-07-08). In Kraft
 seit 1. August 2018.
-1. 7. 18 - 101
+31 Fassung gemäss G vom 20. April 2020 (OS 75, 563; ABl 2018-12-14). In Kraft
+seit 1. Januar 2021.
+
+1. 1. 21 - 111
 
 11
