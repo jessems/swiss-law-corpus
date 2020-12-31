@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "831.1"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/831.1/versions/2634/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/831.1/versions/3051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15512"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltsverordnung
 
 (FHV)
 
-vom 17.12.1996 (Stand 01.06.2019)
+vom 17.12.1996 (Stand 01.01.2021)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -206,16 +206,24 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Dienststelle holt vor dem Eingehen von Zahlungsverpflichtungen die Zustimmung des Departementes oder der Staatskanzlei ein, wenn für eine Ausgabe der Kredit nicht ausreicht. Grössere Kreditüberschreitungen bedürfen der Genehmigung durch die Regierung.
 
-###### Art. 26 Ausnahmen a) geringfügige Kreditüberschreitungen\*
+###### Art. 26 Geringfügige Kreditüberschreitungen\*
 
 <sup>1</sup> Bei geringfügigen Kreditüberschreitungen ist keine Zustimmung erforderlich.
 
-###### Art. 26a\* b) Kreditüberschreitungen im Personalbereich
+###### Art. 26a\* Kreditüberschreitungen im Personalbereich\*
 
 <sup>1</sup> Bei Kreditüberschreitungen im Personalbereich ist keine Zustimmung erforderlich, wenn die Kreditüberschreitung:
 
 - a) mit einer verbesserten Verwendung der personellen Ressourcen innerhalb des betroffenen Departementes oder der Staatskanzlei begründet wird;
 - b) durch einen Minderaufwand in einem anderen Personalkredit des betroffenen Departementes oder der Staatskanzlei vollständig kompensiert wird und der Minderaufwand Personalkredite betrifft, die nicht weitgehend durch externe Faktoren beeinflusst werden oder durch Beschlüsse des Kantonsrates ausdrücklich festgelegt wurden.
+
+###### Art. 26b\* Kreditüberschreitungen im Bereich Informatik
+
+<sup>1</sup> Kreditüberschreitungen im Bereich Informatik sind möglich, wenn:
+
+- a) die Kreditüberschreitung Informatikinvestitionen bis 3 Mio. Franken betrifft;
+- b) die Kreditüberschreitung durch einen Minderaufwand bei den zentral budgetierten Projektkosten vollständig kompensiert wird;
+- c) die Regierung der entsprechenden Kreditumlagerung zustimmt.
 
 ## (3.4.) 4. Kreditreservierung
 
@@ -423,7 +431,10 @@ nGS 32–25
 | Erlass | Grunderlass | 32–25 | 17.12.1996 | 01.01.1997 |
 | Art. 15, Abs. 2 | geändert | 2019-029 | 19.03.2019 | 01.06.2019 |
 | Art. 26 | Artikeltitel geändert | 2018-036 | 20.03.2018 | 01.01.2018 |
+| Art. 26 | Artikeltitel geändert | 2020-086 | 13.10.2020 | 01.01.2021 |
 | Art. 26a | eingefügt | 2018-036 | 20.03.2018 | 01.01.2018 |
+| Art. 26a | Artikeltitel geändert | 2020-086 | 13.10.2020 | 01.01.2021 |
+| Art. 26b | eingefügt | 2020-086 | 13.10.2020 | 01.01.2021 |
 | Art. 31 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 32 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 34 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
@@ -443,6 +454,9 @@ nGS 32–25
 | 20.03.2018 | 01.01.2018 | Art. 26 | Artikeltitel geändert | 2018-036 |
 | 20.03.2018 | 01.01.2018 | Art. 26a | eingefügt | 2018-036 |
 | 19.03.2019 | 01.06.2019 | Art. 15, Abs. 2 | geändert | 2019-029 |
+| 13.10.2020 | 01.01.2021 | Art. 26 | Artikeltitel geändert | 2020-086 |
+| 13.10.2020 | 01.01.2021 | Art. 26a | Artikeltitel geändert | 2020-086 |
+| 13.10.2020 | 01.01.2021 | Art. 26b | eingefügt | 2020-086 |
 
 [^1]: sGS 140.1.
 [^2]: Abgekürzt FHV. In Vollzug ab 1 Januar 1997.
