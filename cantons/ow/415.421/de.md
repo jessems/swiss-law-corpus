@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.421"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/415.421/versions/249/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/415.421/versions/1516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12972"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Zentralschweizer Fachhochschul-Verordnung
 
 (ZFHVo)
 
-vom 14.12.2012 (Stand 01.01.2013)
+vom 14.12.2012 (Stand 01.01.2021)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -47,7 +47,9 @@ beschliesst:
 
 ###### Art. 4 Standards der Rechnungslegung
 
-<sup>1</sup> Für die Rechnungslegung der Fachhochschule sind die Standards von Swiss GAAP FER anzuwenden.
+<sup>1</sup> Für die Rechnungslegung der Fachhochschule sind die Standards von Swiss GAAP FER mit Ausnahme von Standard Nr. 13 anzuwenden. \*
+
+<sup>2</sup> Die langfristigen Mietverträge werden im Anhang zur Jahresrechnung offengelegt. \*
 
 ###### Art. 5 Anpassungen jährliche Finanzierung
 
@@ -111,12 +113,16 @@ OGS 2012, 85
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.12.2012 | 01.01.2013 | Erlass | Erstfassung | OGS 2012, 85 |
+| 19.03.2021 | 01.01.2021 | Art. 4 Abs. 1 | geändert | OGS 2021, 16 |
+| 19.03.2021 | 01.01.2021 | Art. 4 Abs. 2 | eingefügt | OGS 2021, 16 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.12.2012 | 01.01.2013 | Erstfassung | OGS 2012, 85 |
+| Art. 4 Abs. 1 | 19.03.2021 | 01.01.2021 | geändert | OGS 2021, 16 |
+| Art. 4 Abs. 2 | 19.03.2021 | 01.01.2021 | eingefügt | OGS 2021, 16 |
 
 [^1]: GDB 415.42
 [^2]: GDB 415.42
