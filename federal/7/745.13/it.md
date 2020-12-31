@@ -5,289 +5,154 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/740"
 title: "Ordinanza del 4 novembre 2009 sugli orari (OOra)"
 short: "OOra"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/740/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-740-20200701-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/740/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2009-740-20210101-it-xml-2.xml"
+format: "akn"
 ---
 
 745.13
 
-Ordinanza
-sugli orari
+Ordinanza <br>sugli orari
+
 (OOra)
-del 4 novembre 2009 (Stato 1° luglio 2020)
+
+del 4 novembre 2009 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-visto l’articolo 13 capoverso 3 della legge del 20 marzo 20091 sul trasporto
-di viaggiatori (LTV),
+
+visto l’articolo 13 capoverso 3 della legge del 20 marzo 2009[^1] sul trasporto <br>di viaggiatori (LTV),
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto e campo d’applicazione
+###### Art. 1 Oggetto e campo d’applicazione
 
-1 La presente ordinanza disciplina la procedura di allestimento e di pubblicazione
+<sup>1</sup>
 
-degli orari delle corse regolari destinate al trasporto di viaggiatori delle seguenti
-imprese:
-a.
+La presente ordinanza disciplina la procedura di allestimento e di pubblicazione degli orari delle corse regolari destinate al trasporto di viaggiatori delle seguenti imprese:
 
-imprese di trasporto titolari di una concessione per il trasporto di viaggiatori
-secondo l’articolo 6 LTV e imprese a loro parificate in virtù di un accordo
-internazionale;
+- a. imprese di trasporto titolari di una concessione per il trasporto di viaggiatori secondo l’articolo 6 LTV e imprese a loro parificate in virtù di un accordo internazionale;
+- b. imprese di trasporto che si sottopongono volontariamente alla presente ordinanza.
 
-b.
+<sup>2</sup> L’Ufficio federale dei trasporti (UFT) può accordare alle imprese di trasporto deroghe all’obbligo di allestire e pubblicare l’orario per le offerte che non sono liberamente accessibili.
 
-imprese di trasporto che si sottopongono volontariamente alla presente ordinanza.
+###### Art. 2 Contenuto e durata di validità dell’orario
 
-2 L’Ufficio federale dei trasporti (UFT) può accordare alle imprese di trasporto
-deroghe all’obbligo di allestire e pubblicare l’orario per le offerte che non sono
-liberamente accessibili.
+<sup>1</sup> L’orario fissa l’offerta vincolante di trasporto pubblico, armonizzata a livello nazionale, per un periodo determinato (periodo d’orario). Tale periodo dura di norma due anni.
 
-Art. 2
+<sup>2</sup> L’UFT determina l’inizio e la durata del periodo d’orario; a tal fine tiene conto delle normative degli Stati limitrofi.
 
-Contenuto e durata di validità dell’orario
+# Sezione 2: Allestimento dell’orario
 
-1 L’orario
+###### Art. 3 Procedura
 
-fissa l’offerta vincolante di trasporto pubblico, armonizzata a livello
-nazionale, per un periodo determinato (periodo d’orario). Tale periodo dura di
-norma due anni.
-2 L’UFT determina l’inizio e la durata del periodo d’orario; a tal fine tiene conto
+<sup>1</sup>
 
-delle normative degli Stati limitrofi.
+La procedura per allestire l’orario comprende le seguenti fasi:
 
-RU 2009 6055
-1
-RS 745.1
+- a. allestimento di una strategia in materia di traffico a lunga distanza;
+- b. allestimento degli orari per ogni singola linea;
+- c. attribuzione provvisoria delle tracce[^2] secondo l’ordinanza del 25 novembre 1998[^3] concernente l’accesso alla rete ferroviaria (OARF);
+- d. allestimento del progetto d’orario;
+- e. attribuzione definitiva delle tracce secondo l’OARF;
+- f. allestimento dell’orario definitivo.
 
-1
+<sup>2</sup> L’UFT disciplina i dettagli e fissa le scadenze.
 
-745.13
+###### Art. 4 Strategia in materia di traffico a lunga distanza
 
-Trasporto di viaggiatori
+<sup>1</sup> Quale base per la pianificazione dell’offerta che dà diritto a indennità e per il progetto d’orario, le imprese interessate definiscono una strategia armonizzata in materia di traffico a lunga distanza. Presentano tale strategia all’UFT, alla Direzione generale delle dogane e ai Cantoni.
 
-Sezione 2: Allestimento dell’orario
-Art. 3
+<sup>2</sup> La strategia in materia di traffico a lunga distanza comprende il traffico svizzero a lunga distanza e il traffico internazionale.
 
-Procedura
+<sup>3</sup> La Direzione generale delle dogane si pronuncia sul traffico internazionale.
 
-1 La procedura per allestire l’orario comprende le seguenti fasi:
+<sup>4</sup> L’UFT e i Cantoni possono sottoporre alle imprese richieste motivate di modifica della strategia in materia di traffico a lunga distanza.
 
-a.
+<sup>5</sup> Le imprese si esprimono in merito alle richieste di modifica. Se non possono tenere in considerazione tali richieste, devono presentare una motivazione.
 
-allestimento di una strategia in materia di traffico a lunga distanza;
+###### Art. 5[^4] Progetto d’orario
 
-b.
+Dopo che i committenti hanno deciso quali offerte includere nell’orario e che il Servizio di assegnazione delle tracce ha attribuito provvisoriamente le tracce secondo l’OARF[^5] le imprese allestiscono un progetto d’orario per le linee del traffico regionale e a lunga distanza.
 
-allestimento degli orari per ogni singola linea;
+###### Art. 6 Orario definitivo
 
-c.
+Dopo l’attribuzione definitiva delle tracce secondo l’OARF[^6], le imprese stabiliscono l’orario definitivo. Esso è vincolante, fatto salvo l’articolo 11.
 
-attribuzione provvisoria delle tracce2 secondo l’ordinanza del 25 novembre
-19983 concernente l’accesso alla rete ferroviaria (OARF);
+###### Art. 7 Consultazione delle cerchie interessate
 
-d.
+Nel corso della procedura di allestimento dell’orario, i Cantoni sentono in modo adeguato le cerchie interessate. A tal fine l’UFT assicura la gestione di una piattaforma Internet accessibile al pubblico.
 
-allestimento del progetto d’orario;
+###### Art. 8 Coordinamento
 
-e.
+<sup>1</sup> Le imprese coordinano costantemente fra loro gli orari e provvedono a garantire le coincidenze.
 
-attribuzione definitiva delle tracce secondo l’OARF;
+<sup>2</sup> Prima di allestire il progetto d’orario, le imprese rettificano i loro orari in base alle richieste dei committenti e alle indicazioni dell’UFT, dei Cantoni e della Direzione generale delle dogane.
 
-f.
+# Sezione 3: Pubblicazione dell’orario
 
-allestimento dell’orario definitivo.
+###### Art. 9 Principi
 
-2 L’UFT disciplina i dettagli e fissa le scadenze.
+<sup>1</sup> Gli orari sono pubblicati ufficialmente per la durata di un anno (anno d’orario).
 
-Art. 4
+<sup>2</sup> Per le linee del traffico locale e le offerte senza funzione di collegamento si può rinunciare alla pubblicazione ufficiale degli orari. Devono tuttavia perlomeno essere pubblicati le denominazioni delle linee e i loro orari di esercizio. Inoltre, i relativi orari devono essere trasmessi all’ente designato dall’UFT per l’integrazione in sistemi di informazione elettronici.
 
-Strategia in materia di traffico a lunga distanza
+<sup>3</sup> A ogni fermata devono essere esposti gli orari di partenza di tutte le corse di tutte le linee che servono la fermata.
 
-1 Quale base per la pianificazione dell’offerta che dà diritto a indennità e per il
+###### Art. 10 Pubblicazione degli orari
 
-progetto d’orario, le imprese interessate definiscono una strategia armonizzata in
-materia di traffico a lunga distanza. Presentano tale strategia all’UFT, alla Direzione
-generale delle dogane e ai Cantoni.
-2 La strategia in materia di traffico a lunga distanza comprende il traffico svizzero a
+<sup>1</sup> L’UFT provvede alla pubblicazione ufficiale degli orari. Può affidare la pubblicazione a un’impresa idonea.
 
-lunga distanza e il traffico internazionale.
-3 La Direzione generale delle dogane si pronuncia sul traffico internazionale.
-4 L’UFT e i Cantoni possono sottoporre alle imprese richieste motivate di modifica
+<sup>2</sup> Le imprese di trasporto possono pubblicare i propri orari. Devono mettere a disposizione di tutti i dati relativi ai loro orari.
 
-della strategia in materia di traffico a lunga distanza.
-5 Le imprese si esprimono in merito alle richieste di modifica. Se non possono tenere
+<sup>3</sup> Nella misura in cui i dati relativi agli orari sono utilizzati a scopi commerciali, occorre rimborsare almeno i prezzi di costo del trattamento e della trasmissione di tali dati.
 
-in considerazione tali richieste, devono presentare una motivazione.
-Art. 5
+# Sezione 4: Modifiche dell’orario, interruzioni dell’esercizio
 
-Progetto d’orario
+###### Art. 11 Modica dell’orario durante il periodo di validità
 
-Dopo che i committenti hanno deciso quali offerte includere nell’orario e i gestori
-delle infrastrutture hanno attribuito provvisoriamente le tracce secondo l’OARF4, le
-imprese allestiscono un progetto d’orario per le linee del traffico regionale e a lunga
-distanza.
+<sup>1</sup> L’orario può essere modificato se intervengono fatti che non erano prevedibili al momento dell’allestimento.
 
-2
+<sup>2</sup> Se intende modificare il suo orario, l’impresa presenta il progetto di modifica all’UFT almeno otto settimane prima dell’entrata in vigore prevista e informa i Cantoni interessati. Se la modifica interessa il traffico internazionale, l’impresa ne informa anche la Direzione generale delle dogane. L’impresa motiva la modifica.
 
-3
-4
+<sup>3</sup> Le modifiche che concernono o pregiudicano le prestazioni ordinate secondo l’ordinanza dell’11 novembre 2009[^7] sulle indennità per il traffico regionale viaggiatori possono essere effettuate solo d’intesa con i committenti.
 
-2
+<sup>4</sup> Le imprese pubblicano le modifiche almeno due settimane prima dell’entrata in vigore e secondo modalità che permettono al maggior numero possibile di utenti di prenderne atto. Rettificano per tempo gli orari esposti alle fermate.
 
-Nuova espr. giusta il n. I 9 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura
-ferr, in vigore dal 1° lug. 2020 (RU 2020 1915). Di detta mod. é tenuto conto in tutto il
-presente testo.
-RS 742.122
-RS 742.122
+###### Art. 12 Interruzioni dell’esercizio
 
-745.13
+<sup>1</sup> Le imprese annunciano, con almeno quattro settimane d’anticipo, ogni interruzione dell’esercizio che non figura nell’orario all’UFT, ai Cantoni interessati e alle imprese che assicurano le coincidenze. Le imprese indicano le cause e la durata prevedibile dell’interruzione nonché i provvedimenti presi per stabilire collegamenti provvisori.
 
-Orari. O
+<sup>2</sup> Le interruzioni dell’esercizio previste sono pubblicate ufficialmente, tranne se tutte le fermate continuano a essere servite e tutte le coincidenze restano garantite.
 
-Art. 6
+<sup>3</sup> Le interruzioni dell’esercizio impreviste, segnatamente in caso di calamità naturali o incidenti, sono immediatamente annunciate alle imprese che assicurano le coincidenze. Nel contempo ne è informato anche il pubblico e sono indicati i provvedimenti presi per offrire un servizio sostitutivo.
 
-Orario definitivo
+<sup>4</sup> La ripresa dell’esercizio è annunciata all’UFT, ai Cantoni interessati e alle imprese che assicurano le coincidenze. Nel contempo ne è informato anche il pubblico.
 
-Dopo l’attribuzione definitiva delle tracce secondo l’OARF5, le imprese stabiliscono
-l’orario definitivo. Esso è vincolante, fatto salvo l’articolo 11.
-Art. 7
+###### Art. 13 Altre deroghe all’orario
 
-Consultazione delle cerchie interessate
+Le imprese si informano reciprocamente e in continuazione sullo stato dell’esercizio. Pubblicano tali informazioni in modo adeguato.
 
-Nel corso della procedura di allestimento dell’orario, i Cantoni sentono in modo
-adeguato le cerchie interessate. A tal fine l’UFT assicura la gestione di una piattaforma Internet accessibile al pubblico.
-Art. 8
-
-Coordinamento
-
-1 Le imprese coordinano costantemente fra loro gli orari e provvedono a garantire le
-
-coincidenze.
-2 Prima di allestire il progetto d’orario, le imprese rettificano i loro orari in base alle
-
-richieste dei committenti e alle indicazioni dell’UFT, dei Cantoni e della Direzione
-generale delle dogane.
-
-Sezione 3: Pubblicazione dell’orario
-Art. 9
-
-Principi
-
-1 Gli orari sono pubblicati ufficialmente per la durata di un anno (anno d’orario).
-2 Per le linee del traffico locale e le offerte senza funzione di collegamento si può
-
-rinunciare alla pubblicazione ufficiale degli orari. Devono tuttavia perlomeno essere
-pubblicati le denominazioni delle linee e i loro orari di esercizio. Inoltre, i relativi
-orari devono essere trasmessi all’ente designato dall’UFT per l’integrazione in
-sistemi di informazione elettronici.
-3 A ogni fermata devono essere esposti gli orari di partenza di tutte le corse di tutte
-
-le linee che servono la fermata.
-Art. 10
-
-Pubblicazione degli orari
-
-1 L’UFT provvede alla pubblicazione ufficiale degli orari. Può affidare la pubblica-
-
-zione a un’impresa idonea.
-2 Le imprese di trasporto possono pubblicare i propri orari. Devono mettere a dispo-
-
-sizione di tutti i dati relativi ai loro orari.
-3 Nella misura in cui i dati relativi agli orari sono utilizzati a scopi commerciali,
-
-occorre rimborsare almeno i prezzi di costo del trattamento e della trasmissione di
-tali dati.
-
-5
-
-RS 742.122
-
-3
-
-745.13
-
-Trasporto di viaggiatori
-
-Sezione 4: Modifiche dell’orario, interruzioni dell’esercizio
-Art. 11
-
-Modica dell’orario durante il periodo di validità
-
-1 L’orario può essere modificato se intervengono fatti che non erano prevedibili al
-
-momento dell’allestimento.
-2 Se intende modificare il suo orario, l’impresa presenta il progetto di modifica
-all’UFT almeno otto settimane prima dell’entrata in vigore prevista e informa i
-Cantoni interessati. Se la modifica interessa il traffico internazionale, l’impresa ne
-informa anche la Direzione generale delle dogane. L’impresa motiva la modifica.
-3 Le
-
-modifiche che concernono o pregiudicano le prestazioni ordinate secondo
-l’ordinanza dell’11 novembre 20096 sulle indennità per il traffico regionale viaggiatori possono essere effettuate solo d’intesa con i committenti.
-4 Le imprese pubblicano le modifiche almeno due settimane prima dell’entrata in
-
-vigore e secondo modalità che permettono al maggior numero possibile di utenti di
-prenderne atto. Rettificano per tempo gli orari esposti alle fermate.
-Art. 12
-
-Interruzioni dell’esercizio
-
-1 Le imprese annunciano, con almeno quattro settimane d’anticipo, ogni interruzione
-
-dell’esercizio che non figura nell’orario all’UFT, ai Cantoni interessati e alle imprese che assicurano le coincidenze. Le imprese indicano le cause e la durata prevedibile dell’interruzione nonché i provvedimenti presi per stabilire collegamenti provvisori.
-2 Le interruzioni dell’esercizio previste sono pubblicate ufficialmente, tranne se tutte
-le fermate continuano a essere servite e tutte le coincidenze restano garantite.
-3 Le interruzioni dell’esercizio impreviste, segnatamente in caso di calamità naturali
-
-o incidenti, sono immediatamente annunciate alle imprese che assicurano le coincidenze. Nel contempo ne è informato anche il pubblico e sono indicati i provvedimenti presi per offrire un servizio sostitutivo.
-4 La ripresa dell’esercizio è annunciata all’UFT, ai Cantoni interessati e alle imprese
-che assicurano le coincidenze. Nel contempo ne è informato anche il pubblico.
-
-Art. 13
-
-Altre deroghe all’orario
-
-Le imprese si informano reciprocamente e in continuazione sullo stato dell’esercizio.
-Pubblicano tali informazioni in modo adeguato.
-Art. 14
-
-Vigilanza
+###### Art. 14 Vigilanza
 
 L’UFT vigila sull’allestimento, la pubblicazione e il rispetto dell’orario.
 
-6
+# Sezione 5: Disposizioni finali
 
-4
+###### Art. 15 Diritto previgente: abrogazione
 
-RS 745.16
+L’ordinanza del 25 novembre 1998[^8] sugli orari è abrogata.
 
-745.13
-
-Orari. O
-
-Sezione 5: Disposizioni finali
-Art. 15
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 25 novembre 19987 sugli orari è abrogata.
-Art. 16
-
-Entrata in vigore
+###### Art. 16 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-7
-
-[RU 1999 698]
-
-5
-
-745.13
-
-6
-
-Trasporto di viaggiatori
+[^1]: RS 745.1
+[^2]: Nuova espr. giusta il n. I 9 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915). Di detta mod. é tenuto conto in tutto il presente testo.
+[^3]: RS 742.122
+[^4]: Nuovo testo giusta il n. I 9 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^5]: RS 742.122
+[^6]: RS 742.122
+[^7]: RS 745.16
+[^8]: [RU 1999 698]
