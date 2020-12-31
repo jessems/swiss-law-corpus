@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.115"
 title: "Ausführungsbestimmungen zur Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2018-12-20"
-source: "https://www.lexfind.ch/tolv/187391/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/223359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5263"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Nutzung öffentlicher Raum: Ausführungsbestimmungen
 Ausführungsbestimmungen zur Verordnung zum Gesetz über die Nutzung
 des öffentlichen Raumes
 (ANöRV)
-Vom 4. Dezember 2018 (Stand 20. Dezember 2018)
+Vom 4. Dezember 2018 (Stand 1. Januar 2021)
 Das Bau- und Verkehrsdepartement des Kantons Basel-Stadt,
 gestützt auf § 65 der Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes (NöRV)
 vom 14. Februar 2017 1) sowie § 34 Abs. 2 und Abs. 6 in Verbindung mit § 67 der Bau- und Planungsverordnung (BPV) vom 19. Dezember 2000 2),
@@ -30,15 +30,15 @@ Zweck
 
 Diese Ausführungsbestimmungen regeln:
 a)
-die formellen Einzelheiten und den Vollzug des Bau- und Nutzungsbewilligungsverfahrens
-betreffend den öffentlichen Raum;
-b) die Kontrolle von bestehenden Nutzungen und damit einhergehenden Bauten und Anlagen;
+die formellen Einzelheiten und den Vollzug des Bau- und Nutzungsbewilligungsverfahrens betreffend den öffentlichen Raum;
+b)
+die Kontrolle von bestehenden Nutzungen und damit einhergehenden Bauten und Anlagen;
 c)
 soweit erforderlich, das Nähere zu Begriffen und Normen des Bau- und Planungsgesetzes
-(BPG) vom 17. November 1999 und der (BPV) bezogen auf den öffentlichen Raum sowie
-des Gesetzes über die Nutzung des öffentlichen Raums (NöRG) vom 16. Oktober 2013 und
-der NöRV;
-d) die Konkretisierung der in der NöRV geregelten Nutzungen;
+(BPG) vom 17. November 1999 und der (BPV) bezogen auf den öffentlichen Raum sowie des Gesetzes über die Nutzung des öffentlichen Raums (NöRG) vom 16. Oktober
+2013 und der NöRV;
+d)
+die Konkretisierung der in der NöRV geregelten Nutzungen;
 e)
 die Kompetenzverteilung zwischen dem Departement und dem Tiefbauamt bezüglich der
 Ausnahmebewilligungserteilung.
@@ -52,19 +52,20 @@ Innerhalb des Tiefbauamtes koordiniert und leitet die Allmendverwaltung das Bau-
 Sie nimmt dabei insbesondere die folgenden Aufgaben wahr:
 a)
 sie berät die Gesuchstellerinnen und Gesuchsteller mündlich;
-b) sie nimmt die Bau- und Nutzungsgesuche entgegen und prüft die Unterlagen auf deren Vollständigkeit;
+b)
+sie nimmt die Bau- und Nutzungsgesuche entgegen und prüft die Unterlagen auf deren
+Vollständigkeit;
 c)
 falls notwendig, bezieht sie im Rahmen einer Vorprüfung Fachinstanzen ein;
-d) sie entscheidet über die Art des Bewilligungsverfahrens, eine allfällige Publikation sowie
+d)
+sie entscheidet über die Art des Bewilligungsverfahrens, eine allfällige Publikation sowie
 über die Bekanntmachung der Bau- und Nutzungsgesuche;
 e)
-sie bestimmt für jedes Bau- und Nutzungsgesuch die mitwirkenden Behörden, leitet diesen
-die Gesuche zu und überwacht die Termine;
+sie bestimmt für jedes Bau- und Nutzungsgesuch die mitwirkenden Behörden, leitet diesen die Gesuche zu und überwacht die Termine;
 f)
-sie bereinigt widersprüchliche Auflagen mit den Fachinstanzen und nimmt gegebenenfalls
-eine Güterabwägung vor;
-g) sie fällt den Entscheid betreffend Bau- und Nutzungsgesuche und beantwortet Einsprachen;
-h) sie kann stichprobenweise Nutzung und Bauausführung auf Übereinstimmung mit der Bewilligung (inkl. der zugehörigen Pläne) sowie auf die Einhaltung der Auflagen überprüfen;
+sie bereinigt widersprüchliche Auflagen mit den Fachinstanzen und nimmt gegebenenfalls eine Güterabwägung vor;
+g)
+sie fällt den Entscheid betreffend Bau- und Nutzungsgesuche und beantwortet Einsprachen;
 1
 
 1)
@@ -77,6 +78,7 @@ SG 730.110
 
 Nutzung öffentlicher Raum: Ausführungsbestimmungen
 
+h)
 i)
 
 j)
@@ -84,6 +86,8 @@ k)
 
 724.115
 
+sie kann stichprobenweise Nutzung und Bauausführung auf Übereinstimmung mit der
+Bewilligung (inkl. der zugehörigen Pläne) sowie auf die Einhaltung der Auflagen überprüfen;
 sie erlässt auf mündlichem und schriftlichem Weg Anordnungen betreffend die Behebung
 festgestellter und gemeldeter Mängel insbesondere in Bezug auf die Sicherheit der Bauten
 und Anlagen und die Einhaltung der Baugesetzgebung, soweit diese nicht in die Zuständigkeit der jeweiligen Fachinstanzen fallen;
@@ -124,10 +128,12 @@ Arten der Bewilligungsverfahren
 Das Tiefbauamt führt folgende Bewilligungsverfahren durch:
 a)
 ordentliches Bewilligungsverfahren (§ 9 NöRV und § 30 BPV);
-b) vereinfachtes Bewilligungsverfahren (§ 10 NöRV und § 31 BPV);
+b)
+vereinfachtes Bewilligungsverfahren (§ 10 NöRV und § 31 BPV);
 c)
 Meldeverfahren (§ 11 NöRV und § 27 BPV);
-d) generelles Bau- und Nutzungsbegehren (§ 32 BPV).
+d)
+generelles Bau- und Nutzungsbegehren (§ 32 BPV).
 
 § 5
 
@@ -136,24 +142,22 @@ Ordentliches Bewilligungsverfahren (§ 9 NöRV und § 30 BPV)
 Im ordentlichen Bewilligungsverfahren gemäss § 9 NöRV und § 30 BPV werden Bauten, Anlagen
 und Nutzungsvorhaben im öffentlichen Raum, die wesentliche Aussenwirkungen entfalten, somit insbesondere folgende Vorhaben geprüft:
 a)
-permanente Bauten und Anlagen und deren wesentliche Veränderungen, soweit nicht explizit
-ein anderes Verfahren zur Anwendung kommt;
-b) bauliche Veränderungen von Bauten und Anlagen, insbesondere soweit sie zu einer Änderung deren Nutzung führen;
+permanente Bauten und Anlagen und deren wesentliche Veränderungen, soweit nicht explizit ein anderes Verfahren zur Anwendung kommt;
+b)
+bauliche Veränderungen von Bauten und Anlagen, insbesondere soweit sie zu einer Änderung deren Nutzung führen;
 c)
-Bau- und Nutzungsvorhaben, welche zu einer Einschränkung des Gemeingebrauchs führen
-und/oder die Erschliessung wesentlich beeinflussen oder verhindern, beispielsweise Behindertenrampen;
-d) Bauvorhaben, die eine Ausnahmebewilligung für das Bauen ausserhalb der Bauzone benöti gen;
-e)
-der Abbruch, Um- und Neubau sowie Nutzungsänderungen von Bauten und Anlagen, soweit
-sich diese im Denkmalverzeichnis befinden;
-f)
-Bauvorhaben, die einer Beseitigung geschützter Vegetation bedürfen;
+Bau- und Nutzungsvorhaben, welche zu einer Einschränkung des Gemeingebrauchs führen und/oder die Erschliessung wesentlich beeinflussen oder verhindern, beispielsweise
+Behindertenrampen;
+d)
+Bauvorhaben, die eine Ausnahmebewilligung für das Bauen ausserhalb der Bauzone benötigen;
 1
 
 2
 
 Nutzung öffentlicher Raum: Ausführungsbestimmungen
 
+e)
+f)
 g)
 h)
 i)
@@ -173,13 +177,13 @@ t)
 
 724.115
 
+der Abbruch, Um- und Neubau sowie Nutzungsänderungen von Bauten und Anlagen, soweit sich diese im Denkmalverzeichnis befinden;
+Bauvorhaben, die einer Beseitigung geschützter Vegetation bedürfen;
 Bau- und Nutzungsvorhaben, die eine Baumfällung vorsehen;
 bauliche Veränderungen von Fischergalgen und dazugehörigem Fischerhaus;
 Aufhebung von Parkplätzen in Folge einer baulichen Anpassung;
-bauliche Anpassung von Haltestellen des öffentlichen Verkehrs, insbesondere Anpassungen
-nach den Vorschriften des Bundesgesetzes über die Beseitigung von Benachteiligungen von
-Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG) vom 13. Dezember
-2002;
+bauliche Anpassung von Haltestellen des öffentlichen Verkehrs, insbesondere Anpassungen nach den Vorschriften des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG) vom
+13. Dezember 2002;
 bauliche Aufhebung von Haltestellen des öffentlichen Verkehrs;
 Bauplatzinstallationen;
 Buvetten;
@@ -194,10 +198,13 @@ bauliche Verkehrsflächenänderungen resp. Querprofiländerungen.
 Ein Gesuch an das Tiefbauamt hat im ordentlichen Verfahren folgende Unterlagen zu enthalten:
 a)
 Nutzungs- bzw. Baugesuchsformular;
-b) Situation des aktuellen Leitungskatasterplans (Massstab 1:200, mind. A4, eindeutige Ortsangabe und Nordrichtung); die Einrichtungen sind rot einzutragen und zu vermassen;
+b)
+Situation des aktuellen Leitungskatasterplans (Massstab 1:200, mind. A4, eindeutige
+Ortsangabe und Nordrichtung); die Einrichtungen sind rot einzutragen und zu vermassen;
 c)
 Grundriss- und Schnittplan, vermasst;
-d) das Tiefbauamt kann die Einreichung weiterer Unterlagen verlangen, insbesondere Visualisierungen.
+d)
+das Tiefbauamt kann die Einreichung weiterer Unterlagen verlangen, insbesondere Visualisierungen.
 
 § 6
 
@@ -208,73 +215,95 @@ und Nutzungsvorhaben im öffentlichen Raum, die keine wesentlichen Aussenwirkung
 a)
 Veränderungen innerhalb Bauten und Anlagen wie Dachausbauten oder Änderungen des
 Grundrisses;
-b) Veränderungen des Baukubus durch vereinzelte Vordächer und kleine technische Dachaufbauten;
+b)
+Veränderungen des Baukubus durch vereinzelte Vordächer und kleine technische Dachaufbauten;
 c)
 Veränderung oder Erstellung von Fenstern und Türen in der Fassade;
-d) Aussenwärmedämmungen von Fassaden;
+d)
+Aussenwärmedämmungen von Fassaden;
 e)
-Vorhaben ohne oder mit nur geringer Änderung der Oberflächengestaltung wie insbesondere
-Erdsonden, Piezometer, Fluchttunnels und -röhren, Notausstiege, Liftschächte, Waren- und
-Bierlifte, Erdanker, Erdnägel, Mikropfähle und Rühlwände;
+Vorhaben ohne oder mit nur geringer Änderung der Oberflächengestaltung wie insbesondere Erdsonden, Piezometer, Fluchttunnels und -röhren, Notausstiege, Liftschächte, Waren- und Bierlifte, Erdanker, Erdnägel, Mikropfähle und Rühlwände;
 f)
 reine Sanierungsarbeiten;
-g) Trottoirauslagen gemäss § 42 NöRV;
-h) Reklamereiter und mobile Plakatständer gemäss § 43 Abs. 1 und 2 NöRV;
+g)
+Trottoirauslagen gemäss § 42 NöRV;
+h)
+Reklamereiter und mobile Plakatständer gemäss § 43 Abs. 1 und 2 NöRV;
 i)
 strassenüberspannende Museumsbanner und -transparente in der Freien Strasse;
 j)
 Bauinstallationen;
-k) Beflaggungen, soweit sie nicht gemäss § 12 Abs. 1 lit. b oder c NöRV bewilligungs- und
+k)
+Beflaggungen, soweit sie nicht gemäss § 12 Abs. 1 lit. b oder c NöRV bewilligungs- und
 meldefrei sind;
 l)
-kleinere Einbauten auf Strassen wie insbesondere Schutzinseln, die den Strassenverkehr und
-die Erschliessung nicht wesentlich beeinflussen oder behindern;
-m) Trottoirabsenkungen und Trottoirüberfahrten von Privaten, die den Strassenverkehr und die
-Erschliessung nicht wesentlich beeinflussen oder behindern;
+kleinere Einbauten auf Strassen wie insbesondere Schutzinseln, die den Strassenverkehr
+und die Erschliessung nicht wesentlich beeinflussen oder behindern;
 1
 
 3
 
 Nutzung öffentlicher Raum: Ausführungsbestimmungen
 
+m)
+n)
+o)
+p)
+q)
+r)
+s)
+t)
+u)
+v)
+w)
+x)
+y)
+z)
+aa)
+bb)
+cc)
+2
+
 724.115
 
-n)
-
-temporäre Ausweichstandorte von Wertstoffsammelstellen, Haltestellen etc. infolge von Bauarbeiten bei einer Dauer über sechs Monate;
-o) Gerüste, Gerüsttreppentürme, Fussverkehrstunnels, Gerüstlifte und Hebeeinrichtungen;
-p) Beläge, Entwässerungen und Beleuchtungsanlagen mit Kandelabern von öffentlichen
+Trottoirabsenkungen und Trottoirüberfahrten von Privaten, die den Strassenverkehr und
+die Erschliessung nicht wesentlich beeinflussen oder behindern;
+temporäre Ausweichstandorte von Wertstoffsammelstellen, Haltestellen etc. infolge von
+Bauarbeiten bei einer Dauer über sechs Monate;
+Gerüste, Gerüsttreppentürme, Fussverkehrstunnels, Gerüstlifte und Hebeeinrichtungen;
+Beläge, Entwässerungen und Beleuchtungsanlagen mit Kandelabern von öffentlichen
 Strassen, Wegen und Plätzen;
-q) Bojen und Dalben;
-r)
-Kleinstbauten, die der Ausstattung und Möblierung des öffentlichen Raumes dienen wie insbesondere Sitzbänke, Blumentröge, Billetautomaten;
-s)
-Sonnenstoren mit einer Ausragung von mehr als 1,50 Metern, sofern diese der Deckung einer
-bestehenden, bewilligten Nutzfläche, wie insbesondere Boulevardrestaurants oder Trottoirauslagen, dienen;
-t)
+Bojen und Dalben;
+Kleinstbauten, die der Ausstattung und Möblierung des öffentlichen Raumes dienen wie
+insbesondere Sitzbänke, Blumentröge, Billetautomaten;
+Sonnenstoren mit einer Ausragung von mehr als 1,50 Metern, sofern diese der Deckung
+einer bestehenden, bewilligten Nutzfläche, wie insbesondere Boulevardrestaurants oder
+Trottoirauslagen, dienen;
 Haltestellentafeln und -stelen, soweit nicht mit Reklame versehen;
-u) einzelne, einstöckige, provisorische Verkaufscontainer und -anhänger gemäss § 45 Abs. 1
+einzelne, einstöckige, provisorische Verkaufscontainer und -anhänger gemäss § 45 Abs. 1
 NöRV;
-v) Werkleitungen, Gleisersatz und Schachtbauten;
-w) ausklappbare Behindertenlifte;
-x) Anwohnendenstrassenfeste beim ersten Gesuch oder mit wesentlichen Änderungen;
-y) Werbung an bewilligten Baugerüsten gemäss § 43 Abs. 3 NöRV und an Bauwänden für die
-Dauer der Bauausführung;
-z)
-Erstellung von Bodenhülsen für die Verankerung insbesondere von Weihnachtsbäumen, Fahnenmasten, Sonnenschirmen und -segeln;
-aa) Anlässe bei Geschäftseröffnungen oder Jubiläen mit Inanspruchnahme des öffentlichen
+Werkleitungen, Gleisersatz und Schachtbauten;
+ausklappbare Behindertenlifte;
+Anwohnendenstrassenfeste beim ersten Gesuch oder mit wesentlichen Änderungen;
+Werbung an bewilligten Baugerüsten gemäss § 43 Abs. 3 NöRV und an Bauwänden für
+die Dauer der Bauausführung;
+Erstellung von Bodenhülsen für die Verankerung insbesondere von Weihnachtsbäumen,
+Fahnenmasten, Sonnenschirmen und -segeln;
+Anlässe bei Geschäftseröffnungen oder Jubiläen mit Inanspruchnahme des öffentlichen
 Raumes vor den entsprechenden Liegenschaften;
-bb) Glacé- und Marronistände;
-cc) Zeitungsboxen.
-2
+Glacé- und Marronistände;
+Zeitungsboxen.
 
 Ein Gesuch an das Tiefbauamt hat im vereinfachten Verfahren folgende Unterlagen zu enthalten:
 a)
 Nutzungs- bzw. Baugesuchsformular;
-b) Situation des aktuellen Leitungskatasterplans (Massstab 1:200, mind. A4, eindeutige Ortsangabe und Nordrichtung), die Einrichtungen sind rot einzutragen und zu vermassen;
+b)
+Situation des aktuellen Leitungskatasterplans (Massstab 1:200, mind. A4, eindeutige
+Ortsangabe und Nordrichtung), die Einrichtungen sind rot einzutragen und zu vermassen;
 c)
 Grundriss- und Schnittplan, vermasst;
-d) Das Tiefbauamt kann die Einreichung weiterer Unterlagen verlangen, insbesondere Visualisierungen.
+d)
+Das Tiefbauamt kann die Einreichung weiterer Unterlagen verlangen, insbesondere Visualisierungen.
 
 § 7
 
@@ -283,23 +312,24 @@ Meldeverfahren (§ 11 NöRV und § 27 BPV)
 Für folgende Bau- und Nutzungsvorhaben im öffentlichen Raum genügt eine Meldung an das Tief bauamt gemäss § 11 NöRV und § 27 BPV:
 a)
 bauliche Änderungen im Gebäudeinneren, welche nicht zu einer Veränderung der brandschutzrelevanten baulichen Massnahmen sowie bei Wohnbauten nicht zu einer Verschlechterung der Belichtung und Belüftung führen;
-b) Unterhaltsarbeiten an Fassaden, Fenstern, Türen und Dächern sowie wärmetechnische
+b)
+Unterhaltsarbeiten an Fassaden, Fenstern, Türen und Dächern sowie wärmetechnische
 Dachsanierungen an im Denkmalverzeichnis eingetragenen Bauten;
 c)
 liegende Dachflächenfenster (max. 10% der entsprechenden Dachfläche);
-d) Solaranlagen auf Dächern im öffentlichen Raum, auch von im Denkmalverzeichnis inventarisierten Objekten, wenn sie die Dachfläche im rechten Winkel um höchstens 20 cm überragen,
-von vorne und von oben gesehen nicht über die Dachfläche hinausragen, reflexionsarm ausgeführt werden und als kompakte Fläche zusammenhängen;
+d)
+Solaranlagen auf Dächern im öffentlichen Raum, auch von im Denkmalverzeichnis inventarisierten Objekten, wenn sie die Dachfläche im rechten Winkel um höchstens 20 cm
+überragen, von vorne und von oben gesehen nicht über die Dachfläche hinausragen, reflexionsarm ausgeführt werden und als kompakte Fläche zusammenhängen;
 e)
 kleine Bauinstallationen bis 10 m² und bis maximal 10 Tage Installationszeit;
-f)
-Weihnachtsbeleuchtungen mittels Überspannung einer Strasse, Weihnachtsbäume in baubewilligten bestehenden Bodenhülsen und an öffentlichen Beleuchtungseinrichtungen;
-g) private Apéros;
 1
 
 4
 
 Nutzung öffentlicher Raum: Ausführungsbestimmungen
 
+f)
+g)
 h)
 i)
 j)
@@ -307,10 +337,13 @@ k)
 
 724.115
 
+Weihnachtsbeleuchtungen mittels Überspannung einer Strasse, Weihnachtsbäume in baubewilligten bestehenden Bodenhülsen und an öffentlichen Beleuchtungseinrichtungen;
+private Apéros;
 Informationsstände nach § 49 Abs. 1 NöRV;
 Kuchenverkaufsstände und gemeinnützige Verkaufsstände;
 Präventionsplakatkampagnen kantonaler Fachinstanzen;
-Erneuerung bzw. Ersatz bestehender Materialien an Fischergalgen bei gleichbleibender Qualität.
+Erneuerung bzw. Ersatz bestehender Materialien an Fischergalgen bei gleichbleibender
+Qualität.
 
 Das Meldeverfahren wird nach § 11 Abs. 4 NöRV abgeschlossen. Auf jeden Fall sind die Vorschriften des materiellen Rechts und Richtlinien einzuhalten.
 3
@@ -319,8 +352,7 @@ mit, dass ein vereinfachtes Verfahren gemäss § 10 NöRV durchgeführt wird.
 4
 Eine Meldung an das Tiefbauamt hat folgende Angaben zu enthalten:
 a)
-Meldeformular mit Orts-, Datum- und Zweckangabe. Das Tiefbauamt kann die Einreichung
-weiterer Unterlagen verlangen.
+Meldeformular mit Orts-, Datum- und Zweckangabe. Das Tiefbauamt kann die Einreichung weiterer Unterlagen verlangen.
 2
 
 § 8
@@ -349,10 +381,12 @@ Ergänzend zu § 12 NöRV sind folgende Bau- und Nutzungsvorhaben von einer Bewi
 Meldepflicht gänzlich ausgenommen:
 a)
 Bagatelländerungen und Lageänderungen von Sendeantennen im öffentlichen Raum innerhalb des Toleranzbereichs gemäss der Vollzugshilfe des Bau- und Gastgewerbeinspektorats;
-b) öffentliche Abfalleimer und Salzboxen;
+b)
+öffentliche Abfalleimer und Salzboxen;
 c)
 städtische Fahnenmasten und -burgen;
-d) Bauinformationstafeln bis zu einer Grösse von 10 m².
+d)
+Bauinformationstafeln bis zu einer Grösse von 10 m².
 1
 
 § 11
@@ -364,27 +398,28 @@ Mit Ausnahme von § 14 Abs. 2 NöRV wird die Reservation lediglich auf der Inter
 Ein begründeter Fall nach § 14 Abs. 2 NöRV liegt insbesondere bei einem Gesuch zur Nutzung des
 öffentlichen Raumes durch einen Grossanlass vor, mit welchem grössere bzw. mehrere Flächen oder
 Strecken genutzt werden sollen.
-3
-Ein Reservationsgesuch hat folgende Angaben zu enthalten:
-a)
-Adresse bzw. Örtlichkeit;
-b) Nutzungszweck mit Beschrieb bzw. Objekt;
-c)
-bei temporären Nutzungen die Dauer der Nutzung;
 1
 
 5
 
 Nutzung öffentlicher Raum: Ausführungsbestimmungen
+3
 
+Ein Reservationsgesuch hat folgende Angaben zu enthalten:
+a)
+Adresse bzw. Örtlichkeit;
+b)
+Nutzungszweck mit Beschrieb bzw. Objekt;
+c)
+bei temporären Nutzungen die Dauer der Nutzung;
 d)
-4
-
-724.115
-
 Angaben zur Gesuchstellerin oder zum Gesuchsteller.
 
+4
+
 Bezüglich Reservationsbegehren kommen §§ 17 - 20 NöRG analog zur Anwendung.
+
+724.115
 
 III. Verfahrensbeteiligte
 § 12
@@ -435,6 +470,12 @@ Soweit das anbegehrte Vorhaben auch Privatparzellen in Anspruch nehmen soll, hat
 Grundeigentümerschaft im Gesuchsformular mit ihrer Unterschrift zu bestätigen, dass sie mit der Einreichung des Bau- und/oder Nutzungsgesuchs einverstanden ist und von dessen Inhalt Kenntnis ge nommen hat.
 1
 
+6
+
+Nutzung öffentlicher Raum: Ausführungsbestimmungen
+
+724.115
+
 IV. Gesuchseinreichung
 § 16
 
@@ -444,17 +485,7 @@ Für Gesuche sowie Meldungen sind die vom Tiefbauamt entsprechend zur Verfügung
 werden.
 1
 
-3)
-
-www.tiefbauamt.bs.ch
-
-6
-
-Nutzung öffentlicher Raum: Ausführungsbestimmungen
-
 § 17
-
-724.115
 
 Anzahl Gesuchsunterlagen
 
@@ -491,16 +522,21 @@ Die Einreichung folgender Pläne, sofern vom Tiefbauamt nichts anderes vorgeschr
 im Massstab 1:200 erforderlich bei:
 a)
 Bauprojekten: Leitungskatasterplan und Schnittpläne;
-b) Bauplatzinstallationen: Leitungskatasterplan, Signalisations- und Markierungsplan;
+b)
+Bauplatzinstallationen: Leitungskatasterplan, Signalisations- und Markierungsplan;
 c)
-Bauinstallationen: Situationsgrundlage, allenfalls Leitungskatasterplan und Signalisationsund Markierungsplan;
-d) kleine Bauinstallationen: Situationsgrundlage, allenfalls Signalisations- und Markierungsplan;
+Bauinstallationen: Situationsgrundlage, allenfalls Leitungskatasterplan und Signalisations- und Markierungsplan;
+d)
+kleine Bauinstallationen: Situationsgrundlage, allenfalls Signalisations- und Markierungsplan;
 e)
 Veranstaltungen: Situationsgrundlage;
 f)
 Boulevards: Situationsgrundlage;
-g) Zeitungsboxen: Situationsgrundlage;
-h) Fischergalgen und andere Hochbauten: Situationsgrundlage, Leitungskatasterplan, Grundriss-, Schnitt- und Fassadenpläne.
+g)
+Zeitungsboxen: Situationsgrundlage;
+h)
+Fischergalgen und andere Hochbauten: Situationsgrundlage, Leitungskatasterplan,
+Grundriss-, Schnitt- und Fassadenpläne.
 1
 
 Wo nötig, sind mittels weiterer Detail- und Schnittpläne die räumlichen Dimensionen darzulegen.
@@ -508,19 +544,12 @@ Austauschpläne sind als solche zu bezeichnen. Sie müssen im gleichen Massstab 
 die Pläne, die sie ersetzen.
 4
 Das Tiefbauamt kann im Bauentscheid für ein Bauvorhaben die Eingabe von Ausführungsplänen verlangen. Mit der Bauausführung darf erst begonnen werden, wenn das Tiefbauamt die Ausführungspläne genehmigt hat.
-5
-Bei grösseren Bauvorhaben wie bspw. Hochbauten, Parkhäusern etc. gelten die Anforderungen
-der ABPV.
 2
 3
 
-§ 20
+3)
 
-Notwendige Angaben in Plänen und Situationsgrundlagen
-
-Jeder Plan muss mit der Strasse, der Lage, der Nordrichtung, der genauen Objektbeschreibung sowie
-der Art des Planes bezeichnet werden sowie den Massstab und das Plandatum nennen.
-1
+www.tiefbauamt.bs.ch
 
 7
 
@@ -528,28 +557,40 @@ Nutzung öffentlicher Raum: Ausführungsbestimmungen
 
 724.115
 
+Bei grösseren Bauvorhaben wie bspw. Hochbauten, Parkhäusern etc. gelten die Anforderungen
+der ABPV.
+5
+
+§ 20
+
+Notwendige Angaben in Plänen und Situationsgrundlagen
+
+Jeder Plan muss mit der Strasse, der Lage, der Nordrichtung, der genauen Objektbeschreibung sowie
+der Art des Planes bezeichnet werden sowie den Massstab und das Plandatum nennen.
+2
 Auf allen Plänen bzw. Situationsgrundlagen sind die nachfolgenden Bauteile resp. Nutzungen und
 deren Beschriftungen wie folgt hervorzuheben:
 a)
 Bestehendes, das erhalten werden soll: mit grauer oder schwarzer Farbe;
-b) Bestehendes, das entfernt werden soll: mit gelber Farbe;
+b)
+Bestehendes, das entfernt werden soll: mit gelber Farbe;
 c)
 neue Bauteile und Nutzungen: mit roter Farbe.
-2
+1
 
 3
 
 In die Pläne eingetragen werden müssen bei:
 a)
 Bauprojekten: das Bauprojekt;
-b) Bauplatzinstallationen: Nutzfläche mit entsprechender Bezeichnung, temporäre Belegungen
-sowie Auf- und Abbauten;
+b)
+Bauplatzinstallationen: Nutzfläche mit entsprechender Bezeichnung, temporäre Belegungen sowie Auf- und Abbauten;
 c)
 Bauinstallationen: Nutzfläche mit entsprechender Bezeichnung;
-d) kleine Bauinstallationen: Nutzfläche mit entsprechender Bezeichnung;
+d)
+kleine Bauinstallationen: Nutzfläche mit entsprechender Bezeichnung;
 e)
-Veranstaltungen: Nutzfläche, temporäre Belegungen sowie Auf- und Abbauten, Bezeichnung
-der Nutzung;
+Veranstaltungen: Nutzfläche, temporäre Belegungen sowie Auf- und Abbauten, Bezeichnung der Nutzung;
 f)
 Boulevardgastronomie: Nutzfläche vermasst.
 
@@ -580,24 +621,19 @@ Kantonsblatt sowie im Internet 4) eingeleitet. Massgeblich für den Inhalt des G
 § 23
 1
 
+4)
+
 Besondere Hinweise bei der Publikation
 
 Einen besonderen Hinweis in der Publikation erfordern:
 a)
 Baumfällbegehren;
-b) Umweltverträglichkeitsprüfungsbericht oder dessen Erforderlichkeit;
+b)
+Umweltverträglichkeitsprüfungsbericht oder dessen Erforderlichkeit;
 c)
 Ausnahmebegehren für Bauvorhaben ausserhalb der Bauzonen;
-d) wesentliche Änderungen des ursprünglich publizierten Bauprojektes bzw. der Nutzung.
-
-§ 24
-
-Hinweisschild
-
-Bei Bau- und Nutzungsbegehren im öffentlichen Raum wird auf Hinweisschilder im Gelände verzichtet. Dies gilt auch, wenn zusätzlich Privatparzellen in Anspruch genommen werden.
-1
-
-4)
+d)
+wesentliche Änderungen des ursprünglich publizierten Bauprojektes bzw. der Nutzung.
 
 www.tiefbauamt.bs.ch
 
@@ -605,7 +641,14 @@ www.tiefbauamt.bs.ch
 
 Nutzung öffentlicher Raum: Ausführungsbestimmungen
 
+§ 24
+
 724.115
+
+Hinweisschild
+
+Bei Bau- und Nutzungsbegehren im öffentlichen Raum wird auf Hinweisschilder im Gelände verzichtet. Dies gilt auch, wenn zusätzlich Privatparzellen in Anspruch genommen werden.
+1
 
 VII. Spezielles zur Prüfung von Bausachen
 § 25
@@ -637,8 +680,7 @@ Die im Bau- und Nutzungsgesuch enthaltenen und bewilligten Pläne sind Bestandte
 oder Nutzungsentscheides.
 2
 In den im Bau- und Nutzungsgesuch enthaltenen Plänen, Beilagen und Nachweisen bezeichnen das
-Tiefbauamt und die mitwirkenden Behörden Beanstandungen und präzisierende Anforderungen. Solche Plankorrekturen sind Auflagen des Entscheides gleichgestellt und bilden Bestandteil des Bau- und/
-oder Nutzungsentscheides.
+Tiefbauamt und die mitwirkenden Behörden Beanstandungen und präzisierende Anforderungen. Solche Plankorrekturen sind Auflagen des Entscheides gleichgestellt und bilden Bestandteil des Bauund/oder Nutzungsentscheides.
 1
 
 § 28
@@ -708,8 +750,7 @@ Die Einsprachen werden gleichzeitig mit Eröffnung des Bau- und/oder Nutzungsent
 2
 Der Einspracheentscheid wird der Einsprecherin oder dem Einsprecher grundsätzlich persönlich eröffnet. Die Zustellung erfolgt an die Einsprecherin oder den Einsprecher, sofern sie beziehungsweise er nicht ausdrücklich anderes vermerkt hat.
 3
-Mit dem Einspracheentscheid wird der Einsprecherin oder dem Einsprecher eine Kopie des Bau- und/
-oder Nutzungsentscheides zugestellt.
+Mit dem Einspracheentscheid wird der Einsprecherin oder dem Einsprecher eine Kopie des Bauund/oder Nutzungsentscheides zugestellt.
 1
 
 § 33
@@ -812,16 +853,20 @@ Möblierung
 Ergänzend zu § 37 Abs. 2 NöRV gilt Folgendes:
 a)
 die Möblierung hat einheitlich zu sein;
-b) Einrichtungsgegenstände dürfen nicht fest mit dem Bodenbelag verankert werden;
+b)
+Einrichtungsgegenstände dürfen nicht fest mit dem Bodenbelag verankert werden;
 c)
-ausserhalb der Betriebszeiten ist das Mobiliar geordnet zusammenzustellen und zu sichern;
-d) Pflanzen sind dezent, mit einer maximalen Höhe von einem Meter, einzusetzen und dürfen
-im öffentlichen Raum nicht als Trennelement erscheinen.
+ausserhalb der Betriebszeiten ist das Mobiliar geordnet zusammenzustellen und zu si chern;
+
 11
 
 Nutzung öffentlicher Raum: Ausführungsbestimmungen
 
+d)
+
 724.115
+
+Pflanzen sind dezent, mit einer maximalen Höhe von einem Meter, einzusetzen und dür fen im öffentlichen Raum nicht als Trennelement erscheinen.
 
 (2) Mobile Gastronomie (ausserhalb von Märkten; § 39 NöRV)
 § 42
@@ -916,7 +961,8 @@ Die Herstellung, das Aufstellen, der Betrieb und der Unterhalt der Racks ist Sac
 
 Veranstaltungen (§ 47 NöRV)
 
-Die Bewilligungsbehörde kann die Einreichung von Konzepten, insbesondere Sicherheits-, Abfalloder Verkehrskonzepte, verlangen.
+Die Bewilligungsbehörde kann die Einreichung von Konzepten, insbesondere betreffend Sicherheit,
+Abfall, Verkehr und barrierefreie Nutzung, verlangen. 5)
 1
 
 (6) Informieren im öffentlichen Raum
@@ -957,6 +1003,10 @@ Tiefbauamt gegenüber der betreffenden Institution eine Räumung der Aufbauten u
 Nach Beendigung der Nutzung ist der Stand umgehend aus dem öffentlichen Raum zu entfernen und
 die beanspruchte Fläche in sauberem Zustand zu hinterlassen. Alle Abfälle sind mitzunehmen und dürfen nicht in öffentlichen Kehrichteimern entsorgt werden.
 1
+
+5)
+
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
 
 13
 
