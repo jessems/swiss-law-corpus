@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "951.175"
 title: "Vollziehungsverordnung zum Bundesgesetz über das Gewerbe der Reisenden"
 lang: "de"
-version: "2003-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/951.175/versions/772/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/951.175/versions/2921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/576"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zum Bundesgesetz über das Gewerbe der Reisenden
 
-Vom 25.09.2002 (Stand 01.01.2003)
+Vom 25.09.2002 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Das Pass- und Patentamt ist die zuständige kantonale Behörde gemäss dem Bundesgesetz über das Gewerbe der Reisenden.
+<sup>1</sup> Das Ausweiszentrum Aargau ist die zuständige kantonale Behörde gemäss dem Bundesgesetz über das Gewerbe der Reisenden. \*
 
 ###### § 2
 
@@ -53,12 +53,14 @@ Pfirter
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 25.09.2002 | 01.01.2003 | Erlass | Erstfassung | 2002 S. 427 |
+| 23.09.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | 2020/15-14 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.09.2002 | 01.01.2003 | Erstfassung | 2002 S. 427 |
+| § 1 Abs. 1 | 23.09.2020 | 01.01.2021 | geändert | 2020/15-14 |
 
 [^1]: SR 943.1
 [^2]: SAR 153.100
