@@ -1,1004 +1,622 @@
 ---
 jurisdiction: "UR"
 number: "3.2115"
-title: "REGLEMENT über das Rechnungswesen der Einwohnergemeinden"
+title: "Reglement über das Rechnungswesen der Einwohnergemeinden"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/90735/de"
+version: "2021-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2115/versions/776/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18273"
-format: "pdf"
+format: "lexwork"
 ---
 
 3.2115
-REGLEMENT
-über das Rechnungswesen der Einwohnergemeinden
-(vom 9. März 20101; Stand am 1. Januar 2012)
+
+Reglement<br>über das Rechnungswesen der Einwohnergemeinden
+
+Vom 09.03.2010 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 2 der Verordnung vom 21. Oktober 2009 über den
-Finanzhaushalt des Kantons Uri (FHV)2 und Artikel 141 des Gesetzes vom
-17. Mai 1992 über die direkten Steuern im Kanton Uri (StG) 3,
+
+gestützt auf Artikel 2 der Verordnung vom 21. Oktober 2009 über den Finanzhaushalt des Kantons Uri (FHV, RB 3.2111) und Artikel 141 des Gesetzes vom 17. Mai 1992 über die direkten Steuern im Kanton Uri (StG, RB 3.2211),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Reglement ordnet die Haushaltführung der Einwohnergemeinden und die Finanzaufsicht des Kantons über die Einwohnergemeinden.
 
-1 Dieses Reglement ordnet die Haushaltführung der Einwohnergemeinden
+<sup>2</sup> Es gilt für folgende Behörden, Organe und Anstalten:
 
-und die Finanzaufsicht des Kantons über die Einwohnergemeinden.
-2 Es gilt für folgende Behörden, Organe und Anstalten:
+- a) die Legislative
+- b) die Exekutive
+- c) die kommunalen Kommissionen
+- d) die Zweckverbände
+- e) die kommunale Verwaltung einschliesslich der unselbstständigen Anstalten
 
-a) die Legislative;
-b) die Exekutive;
-c) die kommunalen Kommissionen;
-d) die Zweckverbände;
-e) die kommunale Verwaltung einschliesslich der unselbstständigen
-Anstalten.
-3 Es gilt unter Vorbehalt abweichender gesetzlicher Bestimmungen von
+<sup>3</sup> Es gilt unter Vorbehalt abweichender gesetzlicher Bestimmungen von Bund oder Kanton für selbstständige Anstalten sowie für andere Behörden und Organisationen des kommunalen öffentlichen Rechts.
 
-Bund oder Kanton für selbstständige Anstalten sowie für andere Behörden
-und Organisationen des kommunalen öffentlichen Rechts.
-4 Die Finanzdirektion Uri kann Anstalten und Betriebe der Einwohnerge-
+<sup>4</sup> Die Finanzdirektion Uri kann Anstalten und Betriebe der Einwohnergemeinden und Zweckverbände vom Geltungsbereich dieses Reglements ausnehmen, wenn wichtige Gründe vorliegen.
 
-meinden und Zweckverbände vom Geltungsbereich dieses Reglements
-ausnehmen, wenn wichtige Gründe vorliegen.
+<sup>5</sup> Die Finanzdirektion kann den Einwohnergemeinden Weisungen erteilen, wie dieses Reglement anzuwenden ist.
 
-5 Die Finanzdirektion kann den Einwohnergemeinden Weisungen erteilen,
+###### Artikel 2 Rechnungsmodell
 
-wie dieses Reglement anzuwenden ist.
+<sup>1</sup> Das Rechnungsmodell der Einwohnergemeinden entspricht grundsätzlich den Fachempfehlungen der Konferenz der Kantonalen Finanzdirektorinnen und ‑direktoren vom 25. Januar 2008 zum Harmonisierten Rechnungslegungsmodell für die Kantone und Gemeinden (HRM2).
 
-AB vom 30. Juli 2010
-RB 3.2111
-3
-RB 3.2211
-1
-2
+# 2 Begriffe
 
-1
+###### Artikel 3 Finanz- und Verwaltungsvermögen
 
-3.2115
-Artikel 2
+<sup>1</sup> Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können.
 
-Rechnungsmodell
+<sup>2</sup> Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen.
 
-Das Rechnungsmodell der Einwohnergemeinden entspricht grundsätzlich
-den Fachempfehlungen der Konferenz der Kantonalen Finanzdirektorinnen
-und -direktoren vom 25. Januar 2008 zum Harmonisierten Rechnungslegungsmodell für die Kantone und Gemeinden (HRM2).
-2. Abschnitt:
+###### Artikel 4 Einnahmen, Ausgaben und Anlagen
 
-Begriffe
+<sup>1</sup> Einnahmen sind Zahlungen Dritter, die das Finanz- oder Verwaltungsvermögen vermehren.
 
-Artikel 3
+<sup>2</sup> Eine Ausgabe ist die Verwendung oder Bindung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben. Sie bedarf einer Rechtsgrundlage und eines Kredits.
 
-Finanz- und Verwaltungsvermögen
+<sup>3</sup> Eine Anlage ist ein Finanzvorfall, dem ein frei realisierbarer Wert gegenübersteht und der bloss zur Umschichtung innerhalb des Finanzvermögens führt.
 
-1 Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträch-
+###### Artikel 5 Einmalige und wiederkehrende Ausgabe
 
-tigung der öffentlichen Aufgabenerfüllung veräussert werden können.
+<sup>1</sup> Wiederkehrende Ausgaben sind ein Entgelt für dauernde Leistungen, die rechtlich in mindestens zehn jährliche Teilleistungen zerfallen. Alle übrigen Ausgaben gelten als einmalige Ausgaben.
 
-2 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar
+<sup>2</sup> Bei einmaligen Ausgaben bestimmt sich die Ausgabenbefugnis nach der Gesamtausgabe für den gleichen Zweck. Zeitlich gestaffelte Ausgaben, die diesem einheitlichen Zweck dienen, sind zusammenzurechnen.
 
-der öffentlichen Aufgabenerfüllung dienen.
-Artikel 4
+<sup>3</sup> Bei wiederkehrenden Ausgaben bestimmt sich die Ausgabenbefugnis nach den Kosten, die in einem Jahr anfallen.
 
-Einnahmen, Ausgaben und Anlagen
+###### Artikel 6 Gebundene Ausgabe
 
-1 Einnahmen sind Zahlungen Dritter, die das Finanz- oder Verwaltungsver-
+<sup>1</sup> Eine Ausgabe gilt als gebunden, wenn in Bezug auf ihren Umfang, den Zeitpunkt ihrer Vornahme oder andere wesentliche Modalitäten keine grosse Handlungsfreiheit besteht.
 
-mögen vermehren.
+<sup>2</sup> Ist die Handlungsfreiheit stark eingeschränkt, handelt es sich um eine unmittelbar gebundene, andernfalls um eine mittelbar gebundene Ausgabe.
 
-2 Eine Ausgabe ist die Verwendung oder Bindung von Finanzvermögen zur
+<sup>3</sup> Tatsächlich gebundene Ausgaben liegen vor, wenn die Einwohnergemeinde ausserhalb des gesetzgeberisch geordneten Verfahrens dringliche Massnahmen treffen muss, um ihre Sicherheit zu wahren.
 
-Erfüllung öffentlicher Aufgaben. Sie bedarf einer Rechtsgrundlage und eines
-Kredits.
-3 Eine Anlage ist ein Finanzvorfall, dem ein frei realisierbarer Wert gegen-
+###### Artikel 7 Neue Ausgabe
 
-übersteht und der bloss zur Umschichtung innerhalb des Finanzvermögens
-führt.
-Artikel 5
+<sup>1</sup> Eine Ausgabe gilt als neu, wenn sie nicht gebunden ist.
 
-Einmalige und wiederkehrende Ausgabe
+###### Artikel 8 Eventualverpflichtungen
 
-1 Wiederkehrende Ausgaben sind ein Entgelt für dauernde Leistungen, die
+<sup>1</sup> Eventualverpflichtungen stellen mögliche Verbindlichkeiten aus einem vergangenen Ereignis dar, wobei die definitive Verbindlichkeit durch ein zukünftiges Ereignis bestätigt werden muss.
 
-rechtlich in mindestens zehn jährliche Teilleistungen zerfallen. Alle übrigen
-Ausgaben gelten als einmalige Ausgaben.
-2 Bei einmaligen Ausgaben bestimmt sich die Ausgabenbefugnis nach der
+###### Artikel 9 Buchführung
 
-Gesamtausgabe für den gleichen Zweck. Zeitlich gestaffelte Ausgaben, die
-diesem einheitlichen Zweck dienen, sind zusammenzurechnen.
-3 Bei wiederkehrenden Ausgaben bestimmt sich die Ausgabenbefugnis
+<sup>1</sup> Die Buchhaltung erfasst chronologisch und systematisch die finanziellen Geschäftsvorfälle gegen aussen sowie die internen Verrechnungen.
 
-nach den Kosten, die in einem Jahr anfallen.
+###### Artikel 10 Aufwand und Ertrag
 
-2
+<sup>1</sup> Als Aufwand gilt der gesamte Wertverzehr innerhalb einer bestimmten Periode.
 
-3.2115
-Artikel 6
+<sup>2</sup> Als Ertrag gilt der gesamte Wertzuwachs innerhalb einer bestimmten Periode.
 
-Gebundene Ausgabe
+###### Artikel 11 Erfolgsrechnung
 
-1 Eine Ausgabe gilt als gebunden, wenn in Bezug auf ihren Umfang, den
+<sup>1</sup> Die Erfolgsrechnung weist für die Rechnungsperiode die Vermehrungen (Erträge) und Verminderungen (Aufwände) des gemeindlichen Vermögens aus.
 
-Zeitpunkt ihrer Vornahme oder andere wesentliche Modalitäten keine
-grosse Handlungsfreiheit besteht.
+<sup>2</sup> Die Erfolgsrechnung umfasst:
 
-2 Ist die Handlungsfreiheit stark eingeschränkt, handelt es sich um eine
+- a) Aufwand:
+  -  den Personalaufwand
+  -  den Sach- und übrigen Betriebsaufwand
+  -  die Abschreibungen des Verwaltungsvermögens
+  -  den Finanzaufwand
+  -  die Einlagen in Fonds und Spezialfinanzierungen
+  -  den Transferaufwand
+  -  die durchlaufenden Beiträge
+  -  den ausserordentlichen Aufwand
+  -  die Aufwände aufgrund der internen Verrechnungen
+- b) Ertrag:
+  -  den Fiskalertrag
+  -  die Erträge aus Regalien und Konzessionen
+  -  die Entgelte
+  -  die verschiedenen Erträge
+  -  den Finanzertrag
+  -  die Entnahmen aus Fonds und Spezialfinanzierungen
+  -  den Transferertrag
+  -  die durchlaufenden Beiträge
+  -  die ausserordentlichen Erträge
+  -  die Erträge aufgrund der internen Verrechnungen
 
-unmittelbar gebundene, andernfalls um eine mittelbar gebundene Ausgabe.
-3 Tatsächlich gebundene Ausgaben liegen vor, wenn die Einwohnerge-
+<sup>3</sup> Der Saldo der Erfolgsrechnung verändert den Bilanzüberschuss oder den Bilanzfehlbetrag.
 
-meinde ausserhalb des gesetzgeberisch geordneten Verfahrens dringliche
-Massnahmen treffen muss, um ihre Sicherheit zu wahren.
-Artikel 7
+###### Artikel 12 Investitionsrechnung
 
-Neue Ausgabe
+<sup>1</sup> Die Investitionsrechnung enthält Ausgaben mit einer mehrjährigen Nutzungsdauer, die aktiviert werden, sowie die damit zusammenhängenden Einnahmen.
 
-Eine Ausgabe gilt als neu, wenn sie nicht gebunden ist.
-Artikel 8
+<sup>2</sup> Die Investitionsrechnung umfasst:
 
-Eventualverpflichtungen
+- a) Ausgaben
+  -  Ausgaben für Sachanlagen
+  -  Investitionen auf Rechnung Dritter
+  -  immaterielle Anlagen
+  -  Darlehen
+  -  Beteiligungen und Grundkapitalien
+  -  eigene Investitionsbeiträge
+  -  durchlaufende Investitionsbeiträge
+  -  ausserordentliche Investitionen
+- b) Einnahmen
+  -  Übertragung von Sachanlagen in das Finanzvermögen
+  -  Rückerstattungen
+  -  Abgang immaterieller Sachanlagen
+  -  Investitionsbeiträge für eigene Rechnung
+  -  Rückzahlungen von Darlehen
+  -  Übertragungen von Beteiligungen
+  -  Rückzahlungen eigener Investitionsbeiträge
+  -  durchlaufende Investitionsbeiträge
+  -  ausserordentliche Investitionseinnahmen
 
-Eventualverpflichtungen stellen mögliche Verbindlichkeiten aus einem
-vergangenen Ereignis dar, wobei die definitive Verbindlichkeit durch ein
-zukünftiges Ereignis bestätigt werden muss.
-Artikel 9
+<sup>3</sup> Die Investitionsrechnung bildet die Basis für die Ermittlung des Geldflussesaus Investitionen und Desinvestitionen in der Geldflussrechnung.
 
-Buchführung
+# 3 Gesamtsteuerung des Haushalts
 
-Die Buchhaltung erfasst chronologisch und systematisch die finanziellen
-Geschäftsvorfälle gegen aussen sowie die internen Verrechnungen.
-Artikel 10
+###### Artikel 13 Grundsätze der Haushaltsführung
 
-Aufwand und Ertrag
+<sup>1</sup> Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltgleichgewichts, der Sparsamkeit, der Dringlichkeit, der Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung, des Verbots der Zweckbindung von Hauptsteuern und der Wirkungsorientierung.
 
-1 Als Aufwand gilt der gesamte Wertverzehr innerhalb einer bestimmten
+<sup>2</sup> Es bedeuten:
 
-Periode.
+- a) Gesetzmässigkeit: Jede öffentliche Ausgabe bedarf einer Begründung durch eine Rechtsgrundlage. Als Rechtsgrundlagen gelten eine verfassungsmässige oder gesetzliche Bestimmung, ein Gerichtsentscheid, ein Volksentscheid oder ein verfassungsmässiger Beschluss der Legislative oder der Exekutive
+- b) Haushaltgleichgewicht: Aufwand und Ertrag sind auf Dauer im Gleichgewicht zu halten
+- c) Sparsamkeit: Ausgabenbedürfnisse sind auf ihre Notwendigkeit und finanzielle Tragbarkeit hin zu prüfen
+- d) Dringlichkeit: Die Ausgaben sind in der Reihenfolge ihrer Dringlichkeit vorzunehmen
+- e) Wirtschaftlichkeit: Für jedes Vorhaben ist jene Variante zu wählen, die bei gegebener Zielsetzung die wirtschaftlich günstigste Lösung gewährleistet
+- f) Verursacherprinzip: Die Nutzniessenden besonderer Leistungen und die Verursachenden besonderer Kosten haben ihren Anteil entsprechend zu tragen. Bei der Kostenüberwälzung wird insbesondere auf die sozialen und wirtschaftlichen Verhältnisse der Betroffenen Rücksicht genommen
+- g) Vorteilsabgeltung: Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind angemessene, dem Nutzen aus dem Vorteil entsprechende Beträge einzufordern, deren Höhe die Kosten nicht übersteigen darf
+- h) Verbot der Zweckbindung von Hauptsteuern: Zur Deckung einzelner Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren Abschreibung bestimmter Ausgaben dürfen keine festen Anteile der Hauptsteuern verwendet werden. Zweckbindungen von anderen Einnahmen durch die Einwohnergemeinden sind zu vermeiden, sofern kein Zusammenhang zwischen Ausgaben und Einnahmen besteht
+- i) Wirkungsorientierung: Die finanziellen Entscheidungen sind so zu fällen, dass die damit verfolgten Ziele erreicht werden
 
-2 Als Ertrag gilt der gesamte Wertzuwachs innerhalb einer bestimmten
+###### Artikel 14 Finanzplan
 
-Periode.
+<sup>1</sup> Die Einwohnergemeinden erstellen einen Finanzplan. Dieser erstreckt sich auf das Budgetjahr und auf mindestens drei Planjahre. Der Finanzplan ist jährlich anzupassen.
 
-Artikel 11
-
-Erfolgsrechnung
+<sup>2</sup> Der Finanzplan zeigt mindestens die Erfolgsrechnung und die Investitionsrechnung sowie die Entwicklung der Finanzkennzahlen auf. \*
 
-1 Die Erfolgsrechnung weist für die Rechnungsperiode die Vermehrungen
+<sup>3</sup> Der Finanzplan ist Planungs- und Führungsinstrument der Exekutive und Informationsmittel für die Stimmberechtigten.
 
-(Erträge) und Verminderungen (Aufwände) des gemeindlichen Vermögens
-aus.
-2 Die Erfolgsrechnung umfasst:
-
-a) Aufwand
-1. den Personalaufwand,
-2. den Sach- und übrigen Betriebsaufwand,
-3
-
-3.2115
-3. die Abschreibungen des Verwaltungsvermögens,
-4. den Finanzaufwand,
-5. die Einlagen in Fonds und Spezialfinanzierungen,
-6. den Transferaufwand,
-7. die durchlaufenden Beiträge,
-8. den ausserordentlichen Aufwand,
-9. die Aufwände aufgrund der internen Verrechnungen.
-b) Ertrag
-1. den Fiskalertrag,
-2. die Erträge aus Regalien und Konzessionen,
-3. die Entgelte,
-4. die verschiedenen Erträge,
-5. den Finanzertrag,
-6. die Entnahmen aus Fonds und Spezialfinanzierungen,
-7. den Transferertrag,
-8. die durchlaufenden Beiträge,
-9. die ausserordentlichen Erträge,
-10. die Erträge aufgrund der internen Verrechnungen.
-3 Der Saldo der Erfolgsrechnung verändert den Bilanzüberschuss oder den
+###### Artikel 15 Budgetgrundsätze
 
-Bilanzfehlbetrag.
-Artikel 12
+<sup>1</sup> Die Budgetierung richtet sich nach den Grundsätzen der Jährlichkeit, der Spezifikation, der Vollständigkeit, der Vergleichbarkeit und der Bruttodarstellung. Es bedeuten:
 
-Investitionsrechnung
+- a) Jährlichkeit: Das Budgetjahr entspricht dem Kalenderjahr
+- b) Spezifikation: Aufwände und Erträge sowie Ausgaben und Einnahmen sind nach Verwaltungseinheiten, nach der Artengliederung des Kontenrahmens und, soweit sinnvoll, nach Massnahmen und Verwendungszweck zu unterteilen
+- c) Vollständigkeit: Im Budget sind alle erwarteten Aufwände und Erträge sowie Ausgaben und Einnahmen aufzuführen. Von einer direkten Abrechnung über Rückstellungen, Spezialfinanzierungen oder Ähnliches ist abzusehen
+- d) Vergleichbarkeit: Die Budgets der Einwohnergemeinden und der Verwaltungseinheiten sollen sowohl untereinander als auch über die Zeit hinweg vergleichbar sein
+- e) Bruttodarstellung: Aufwände und Erträge sowie Investitionsausgaben und Investitionseinnahmen sind getrennt voneinander, ohne gegenseitige Verrechnung, in voller Höhe auszuweisen
 
-1 Die Investitionsrechnung enthält Ausgaben mit einer mehrjährigen
+###### Artikel 16 Gliederung des Budgets und der Jahresrechnung
 
-Nutzungsdauer, die aktiviert werden, sowie die damit zusammenhängenden
-Einnahmen.
-2 Die Investitionsrechnung umfasst:
-
-a) Ausgaben
-1. Ausgaben für Sachanlagen,
-2. Investitionen auf Rechnung Dritter,
-3. immaterielle Anlagen,
-4. Darlehen,
-5. Beteiligungen und Grundkapitalien,
-6. eigene Investitionsbeiträge,
-7. durchlaufende Investitionsbeiträge,
-8. ausserordentliche Investitionen.
-b) Einnahmen
-4
-
-3.2115
-1. Übertragung von Sachanlagen in das Finanzvermögen,
-2. Rückerstattungen,
-3. Abgang immaterieller Sachanlagen,
-4. Investitionsbeiträge für eigene Rechnung,
-5. Rückzahlungen von Darlehen,
-6. Übertragungen von Beteiligungen,
-7. Rückzahlungen eigener Investitionsbeiträge,
-8. durchlaufende Investitionsbeiträge,
-9. ausserordentliche Investitionseinnahmen.
-3 Die Investitionsrechnung bildet die Basis für die Ermittlung des Geldflus-
-
-sesaus Investitionen und Desinvestitionen in der Geldflussrechnung.
-3. Abschnitt:
-
-Gesamtsteuerung des Haushalts
-
-Artikel 13
-
-Grundsätze der Haushaltsführung
-
-1 Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmäs-
-
-sigkeit, des Haushaltgleichgewichts, der Sparsamkeit, der Dringlichkeit, der
-Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung, des
-Verbots der Zweckbindung von Hauptsteuern und der Wirkungsorientierung.
-2 Es bedeuten:
-
-a) Gesetzmässigkeit: Jede öffentliche Ausgabe bedarf einer Begründung
-durch eine Rechtsgrundlage. Als Rechtsgrundlagen gelten eine verfassungsmässige oder gesetzliche Bestimmung, ein Gerichtsentscheid, ein
-Volksentscheid oder ein verfassungsmässiger Beschluss der Legislative
-oder der Exekutive;
-b) Haushaltgleichgewicht: Aufwand und Ertrag sind auf Dauer im Gleichgewicht zu halten;
-c) Sparsamkeit: Ausgabenbedürfnisse sind auf ihre Notwendigkeit und
-finanzielle Tragbarkeit hin zu prüfen;
-d) Dringlichkeit: Die Ausgaben sind in der Reihenfolge ihrer Dringlichkeit
-vorzunehmen;
-e) Wirtschaftlichkeit: Für jedes Vorhaben ist jene Variante zu wählen, die
-bei gegebener Zielsetzung die wirtschaftlich günstigste Lösung gewährleistet;
-f) Verursacherprinzip: Die Nutzniessenden besonderer Leistungen und die
-Verursachenden besonderer Kosten haben ihren Anteil entsprechend zu
-tragen. Bei der Kostenüberwälzung wird insbesondere auf die sozialen
-und wirtschaftlichen Verhältnisse der Betroffenen Rücksicht genommen;
+<sup>1</sup> Das Budget und die Jahresrechnung sind nach der funktionalen Gliederung und dem Kontenrahmen des Rechnungslegungsmodells HRM2 aufzubauen.
 
-5
+<sup>2</sup> Die funktionale Gliederung enthält folgende zehn Aufgabengebiete:
 
-3.2115
-g) Vorteilsabgeltung: Für besondere wirtschaftliche Vorteile aus öffentlichen
-Einrichtungen oder Anordnungen sind angemessene, dem Nutzen aus
-dem Vorteil entsprechende Beträge einzufordern, deren Höhe die
-Kosten nicht übersteigen darf;
-h) Verbot der Zweckbindung von Hauptsteuern: Zur Deckung einzelner
-Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren
-Abschreibung bestimmter Ausgaben dürfen keine festen Anteile der
-Hauptsteuern verwendet werden. Zweckbindungen von anderen
-Einnahmen durch die Einwohnergemeinden sind zu vermeiden, sofern
-kein Zusammenhang zwischen Ausgaben und Einnahmen besteht;
-i) Wirkungsorientierung: Die finanziellen Entscheidungen sind so zu fällen,
-dass die damit verfolgten Ziele erreicht werden.
-Artikel 14
+- a) 0. Allgemeine Verwaltung
+- b) 1. Öffentliche Ordnung und Sicherheit
+- c) 2. Bildung
+- d) 3. Kultur, Sport und Freizeit
+- e) 4. Gesundheit
+- f) 5. Soziale Sicherheit
+- g) 6. Verkehr
+- h) 7. Umweltschutz und Raumordnung
+- i) 8. Volkswirtschaft
+- j) 9. Finanzen und Steuern
 
-Finanzplan
+###### Artikel 17 Inhalt der Jahresrechnung
 
-1 Die Einwohnergemeinden erstellen einen Finanzplan. Dieser erstreckt sich
+<sup>1</sup> Die Jahresrechnung enthält die folgenden Elemente:
 
-auf das Budgetjahr und auf mindestens drei Planjahre. Der Finanzplan ist
-jährlich anzupassen.
+- a) Bilanz
+- b) Erfolgsrechnung
+- c) Investitionsrechnung
+- d) Geldflussrechnung
+- e) Anhang
 
-2 Der Finanzplan zeigt mindestens die Erfolgsrechnung und die Investitions-
+<sup>2</sup> Die Erfolgsrechnung und die Investitionsrechnung sind gleich darzustellen wie im Budget.
 
-rechnung sowie die Entwicklung der Finanzkennzahlen auf. Er soll
-aufzeigen, ob ein mittelfristig ausgeglichener Finanzhaushalt möglich ist.
+<sup>3</sup> Zum Vergleich sind auch die Zahlen der Bilanz, der Erfolgsrechnung und der Investitionsrechnung des Vorjahres aufzuzeigen.
 
-3 Der Finanzplan ist Planungs- und Führungsinstrument der Exekutive und
+###### Artikel 18 Bilanz
 
-Informationsmittel für die Stimmberechtigten.
-Artikel 15
+<sup>1</sup> In der Bilanz werden die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände einander gegenübergestellt.
 
-Budgetgrundsätze
+<sup>2</sup> Die Aktiven werden in Finanz- und Verwaltungsvermögen gegliedert.
 
-Die Budgetierung richtet sich nach den Grundsätzen der Jährlichkeit, der
-Spezifikation, der Vollständigkeit, der Vergleichbarkeit und der Bruttodarstellung. Es bedeuten:
-a) Jährlichkeit: Das Budgetjahr entspricht dem Kalenderjahr;
-b) Spezifikation: Aufwände und Erträge sowie Ausgaben und Einnahmen
-sind nach Verwaltungseinheiten, nach der Artengliederung des Kontenrahmens und, soweit sinnvoll, nach Massnahmen und Verwendungszweck zu unterteilen;
-c) Vollständigkeit: Im Budget sind alle erwarteten Aufwände und Erträge
-sowie Ausgaben und Einnahmen aufzuführen. Von einer direkten
-Abrechnung über Rückstellungen, Spezialfinanzierungen oder Ähnliches
-ist abzusehen;
-d) Vergleichbarkeit: Die Budgets der Einwohnergemeinden und der Verwaltungseinheiten sollen sowohl untereinander als auch über die Zeit
-hinweg vergleichbar sein;
+<sup>3</sup> Die Passiven werden in Fremd- und Eigenkapital gegliedert.
 
-6
+###### Artikel 19 \* Erfolgsrechnung
 
-3.2115
-e) Bruttodarstellung: Aufwände und Erträge sowie Investitionsausgaben
-und Investitionseinnahmen sind getrennt voneinander, ohne gegenseitige Verrechnung, in voller Höhe auszuweisen.
-Artikel 16
+<sup>1</sup> Die Erfolgsrechnung weist auf der ersten Stufe das operative und auf der zweiten Stufe das ausserordentliche Ergebnis je mit dem Aufwand- bzw. dem Ertragsüberschuss aus, ferner das Gesamtergebnis.
 
-Gliederung des Budgets und der Jahresrechnung
+<sup>2</sup> Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen in keiner Art und Weise gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder wenn sie nicht zum operativen Bereich gehören. Als ausserordentlicher Aufwand respektive ausserordentlicher Ertrag gelten auch zusätzliche Abschreibungen, Einlagen in und Entnahmen aus Vorfinanzierungen, die Abtragung des Bilanzfehlbetrags sowie Einlagen in und Entnahmen aus Eigenkapital ausserhalb von Spezialfinanzierungen, Fonds, Legaten und Stiftungen im Eigenkapital.
 
-1 Das Budget und die Jahresrechnung sind nach der funktionalen Gliede-
+###### Artikel 20 Investitionsrechnung
 
-rung und dem Kontenrahmen des Rechnungslegungsmodells HRM2 aufzubauen.
-2 Die funktionale Gliederung enthält folgende zehn Aufgabengebiete:
+<sup>1</sup> Die Investitionsrechnung stellt einander die Investitionsausgaben und die Investitionseinnahmen gegenüber.
 
-0. Allgemeine Verwaltung
-1. Öffentliche Ordnung und Sicherheit
-2. Bildung
-3. Kultur, Sport und Freizeit
-4. Gesundheit
-5. Soziale Sicherheit
-6. Verkehr
-7. Umweltschutz und Raumordnung
-8. Volkswirtschaft
-9. Finanzen und Steuern
-Artikel 17
+<sup>2</sup> Investitionsausgaben und Investitionseinnahmen gelten als ausserordentlich, wenn mit ihnen in keiner Art und Weise gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder wenn sie nicht zum operativen Bereich gehören.
 
-Inhalt der Jahresrechnung
+###### Artikel 21 Geldflussrechnung
 
-1 Die Jahresrechnung enthält die folgenden Elemente:
+<sup>1</sup> Die Geldflussrechnung gibt Auskunft über die Herkunft und die Verwendung der Geldmittel.
 
-a) Bilanz;
-b) Erfolgsrechnung;
-c) Investitionsrechnung;
-d) Geldflussrechnung;
-e) Anhang.
-2 Die Erfolgsrechnung und die Investitionsrechnung sind gleich darzustellen
+<sup>2</sup> Die Geldflussrechnung stellt den Geldfluss aus operativer Tätigkeit, den Geldfluss aus Investitions- und Anlagentätigkeit und aus Finanzierungstätigkeit dar. \*
 
-wie im Budget.
+###### Artikel 22 Anhang
 
-3 Zum Vergleich sind auch die Zahlen der Bilanz, der Erfolgsrechnung und
+<sup>1</sup> Der Anhang der Jahresrechnung:
 
-der Investitionsrechnung des Vorjahres aufzuzeigen.
-Artikel 18
+- a) nennt das auf die Rechnungslegung anzuwendende Regelwerk und begründet Abweichungen
+- b) fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen Grundsätze zur Bilanzierung und Bewertung (insbesondere Abschreibungsmethoden und ‑sätze) zusammen
+- c) enthält den Eigenkapitalnachweis
+- d) enthält den Rückstellungsspiegel
+- e) enthält den Beteiligungs- und Gewährleistungsspiegel
+- f) zeigt Einzelheiten über Kapitalanlagen in einem Anlagespiegel auf
+- g) enthält zusätzliche Angaben, die für die Beurteilung der Vermögens- und Ertragslage, der Verpflichtungen und der finanziellen Risiken von Bedeutung sind
+- h) enthält die Finanzkennzahlen
 
-Bilanz
+###### Artikel 23 Eigenkapitalnachweis
 
-1 In der Bilanz werden die aktiven (Vermögen) und die passiven (Verpflich-
+<sup>1</sup> Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals auf.
 
-tungen und Eigenkapital) Bestände einander gegenübergestellt.
+###### Artikel 24 Rückstellungsspiegel
 
-7
+<sup>1</sup> Im Rückstellungsspiegel sind alle bestehenden Rückstellungen einzeln aufzuführen.
 
-3.2115
-2 Die Aktiven werden in Finanz- und Verwaltungsvermögen gegliedert.
-3 Die Passiven werden in Fremd- und Eigenkapital gegliedert.
+<sup>2</sup> Die Rückstellungen sind nach Kategorien zu gliedern.
 
-Artikel 19
+<sup>3</sup> Der Rückstellungsspiegel enthält:
 
-Erfolgsrechnung
+- a) die Bezeichnung der Rückstellungsart
+- b) den Kommentar zur Rückstellungsart
+- c) den Stand der Rückstellungshöhe am Ende des Vorjahrs in Franken
+- d) den Stand der Rückstellungen am Ende des laufenden Jahrs in Franken
+- e) den Kommentar zur Veränderung der Rückstellung
+- f) die Begründung des Weiterbestandes der Rückstellung
 
-1 Die Erfolgsrechnung weist auf der ersten Stufe das operative und auf der
+###### Artikel 25 Beteiligungsspiegel
 
-zweiten Stufe das ausserordentliche Ergebnis je mit dem Aufwand- bzw.
-dem Ertragsüberschuss aus, ferner das Gesamtergebnis, welches das
-Eigenkapital verändert.
+<sup>1</sup> Im Beteiligungsspiegel sind sowohl die kapitalmässigen Beteiligungen als auch die Organisationen aufzuführen, die durch das Gemeinwesen massgeblich beeinflusst werden.
 
-2 Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen in keiner
+<sup>2</sup> Der Beteiligungsspiegel enthält pro Organisation:
 
-Art und Weise gerechnet werden konnte und sie sich der Einflussnahme
-und Kontrolle entziehen oder wenn sie nicht zum operativen Bereich
-gehören. Als ausserordentlicher Aufwand bzw. ausserordentlicher Ertrag
-gelten auch zusätzliche Abschreibungen, Einlagen in und Entnahmen aus
-Vorfinanzierungen, die Abtragung des Bilanzfehlbetrags sowie weitere
-Einlagen in und Entnahmen aus Eigenkapital.
-Artikel 20
+- a) den Namen und die Rechtsform der Organisation
+- b) die Tätigkeiten und die zu erfüllenden öffentlichen Aufgaben
+- c) das Gesamtkapital der Organisation und den Anteil des Gemeinwesens
+- d) den Anschaffungswert und den Buchwert der Beteiligung
+- e) die wesentlichen weiteren Beteiligten
+- f) die eigenen Beteiligungen der Organisation
+- g) die Zahlungsströme im Berichtsjahr zwischen Gemeinwesen und Organisation und die Angaben zu den erbrachten Leistungen der Organisation
+- h) die Aussagen zu den spezifischen Risiken, einschliesslich Eventual- und Gewährleistungsverpflichtungen der Organisation
+- i) die konsolidierte Bilanz sowie die konsolidierte Erfolgsrechnung der letzten geprüften Jahresrechnung der Organisation mit Angaben zu den angewendeten Rechnungslegungsstandards
 
-Investitionsrechnung
+###### Artikel 26 Gewährleistungsspiegel
 
-1 Die Investitionsrechnung stellt einander die Investitionsausgaben und die
+<sup>1</sup> Im Gewährleistungsspiegel sind Tatbestände aufzuführen, aus denen sich in Zukunft eine wesentliche Verpflichtung des Gemeinwesens ergeben kann.
 
-Investitionseinnahmen gegenüber.
+<sup>2</sup> Der Gewährleistungsspiegel umfasst insbesondere:
 
-2 Investitionsausgaben und Investitionseinnahmen gelten als ausserordent-
+- a) die Eventualverbindlichkeiten, bei denen die Einwohnergemeinde zugunsten Dritter eine Verpflichtung eingeht, insbesondere Bürgschaften, Garantieverpflichtungen, Defizitgarantien und dergleichen
+- b) sonstige Sachverhalte mit Eventualcharakter, falls diese noch nicht als Rückstellungen verbucht wurden, wie Konventionalstrafen, Reuegelder und dergleichen
 
-lich, wenn mit ihnen in keiner Art und Weise gerechnet werden konnte und
-sie sich der Einflussnahme und Kontrolle entziehen oder wenn sie nicht zum
-operativen Bereich gehören.
-Artikel 21
+<sup>3</sup> Der Gewährleistungsspiegel enthält pro Verbindlichkeit:
 
-Geldflussrechnung
+- a) den Namen der empfangenden Einheit bzw. der Vertragspartnerin oder des Vertragspartners
+- b) die Eigentümerinnen und Eigentümer oder wesentliche Miteigentümerinnen und ‑eigentümer der empfangenden Einheit
+- c) die Typologie der Rechtsbeziehung
+- d) die Zahlungsströme im Berichtsjahr zwischen Gemeinwesen und empfangender Einheit
+- e) die Angaben zu den mit der Gewährleistung gesicherten Leistungen
+- f) je nach Art und Umfang der Gewährleistung spezifische zusätzliche Angaben über die empfangende Einheit bzw. die Vertragspartnerin oder den Vertragspartner
 
-1 Die Geldflussrechnung gibt Auskunft über die Herkunft und die Verwen-
+###### Artikel 27 Anlagespiegel
 
-dung der Geldmittel.
+<sup>1</sup> Der Anlagespiegel enthält die Summe der Buchwerte zu Beginn und am Ende der Periode.
 
-2 Die Geldflussrechnung stellt den Geldfluss aus betrieblicher Tätigkeit
+<sup>2</sup> Die Buchwerte sind bezogen auf folgende Bewegungen abzustimmen:
 
-(Erfolgsrechnung), aus Investitionstätigkeit (Investitionsrechnung) und aus
-Finanzierungstätigkeit gestuft dar.
-Artikel 22
+- a) Zugänge
+- b) Abgänge und Veräusserungen
+- c) Zuwächse oder Abnahmen während der Periode, die aus Neubewertungen, Wertsteigerungen oder Wertverlusten resultieren
+- d) Abschreibungen
+- e) Wechselkursdifferenzen
+- f) andere Bewegungen
 
-Anhang
+###### Artikel 28 Haushaltgleichgewicht
 
-Der Anhang der Jahresrechnung:
-a) nennt das auf die Rechnungslegung anzuwendende Regelwerk und
-begründet Abweichungen;
-b) fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen
-Grundsätze zur Bilanzierung und Bewertung (insbesondere
-Abschreibungsmethoden und -sätze) zusammen;
-8
+<sup>1</sup> Das kumulierte Gesamtergebnis der Erfolgsrechnung soll über acht Jahre ausgeglichen sein. Dabei gelten beim Budgetantrag des Gemeinderats an die Stimmbevölkerung als Betrachtungszeitraum von acht Jahren die fünf letzten Rechnungsjahre, das laufende Jahr, das Budgetjahr und das erste Finanzplanjahr. \*
 
-3.2115
-c) enthält den Eigenkapitalnachweis;
-d) enthält den Rückstellungsspiegel;
-e) enthält den Beteiligungs- und Gewährleistungsspiegel;
-f) zeigt Einzelheiten über Kapitalanlagen in einem Anlagespiegel auf;
-g) enthält zusätzliche Angaben, die für die Beurteilung der Vermögens- und
-Ertragslage, der Verpflichtungen und der finanziellen Risiken von Bedeutung sind;
-h) enthält die Finanzkennzahlen.
-Artikel 23
+<sup>2</sup> Weist die Bilanz einen Bilanzfehlbetrag aus, ist dieser jährlich um mindestens 20 Prozent des Restbuchwertes abzutragen. Die entsprechenden Beträge sind im Budget zu berücksichtigen.
 
-Eigenkapitalnachweis
+###### Artikel 29 Finanzkennzahlen
 
-Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals auf.
-Artikel 24
+<sup>1</sup> Die Exekutive publiziert mit der Jahresrechnung einen finanzstatistischen Ausweis.
 
-Rückstellungsspiegel
+<sup>2</sup> Der finanzstatistische Ausweis umfasst einen Zeitreihenvergleich.
 
-1 Im Rückstellungsspiegel sind alle bestehenden Rückstellungen einzeln
+<sup>3</sup> Für die Berechnung der Finanzkennzahlen gelten die Definitionen gemäss den Fachempfehlungen der kantonalen Finanzdirektorinnen und ‑direktoren zum Harmonisierten Rechnungsmodell für die Kantone und Gemeinden (HRM2). \*
 
-aufzuführen.
+# 4 Kreditrecht
 
-2 Die Rückstellungen sind nach Kategorien zu gliedern.
-3 Der Rückstellungsspiegel enthält:
+###### Artikel 30 Verpflichtungskredit
 
-a) die Bezeichnung der Rückstellungsart;
-b) den Kommentar zur Rückstellungsart;
-c) den Stand der Rückstellungshöhe am Ende des Vorjahrs in Franken;
-d) den Stand der Rückstellungen am Ende des laufenden Jahrs in Franken;
-e) den Kommentar zur Veränderung der Rückstellung;
-f) die Begründung des Weiterbestandes der Rückstellung.
-Artikel 25
+<sup>1</sup> Der Verpflichtungskredit ermächtigt die zuständige Behörde, bis zu einer bestimmten Summe für einen bestimmten Zweck Verpflichtungen einzugehen.
 
-Beteiligungsspiegel
+<sup>2</sup> Verpflichtungskredite werden als Objekt-, Rahmen- und Zusatzkredite bewilligt.
 
-1 Im Beteiligungsspiegel sind sowohl die kapitalmässigen Beteiligungen als
+<sup>3</sup> Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
 
-auch die Organisationen aufzuführen, die durch das Gemeinwesen massgeblich beeinflusst werden.
-2 Der Beteiligungsspiegel enthält pro Organisation:
+<sup>4</sup> Der Rahmenkredit ist ein Verpflichtungskredit für mehrere in einem Programm zusammengefasste Einzelvorhaben.
 
-a) den Namen und die Rechtsform der Organisation;
-b) die Tätigkeiten und die zu erfüllenden öffentlichen Aufgaben;
-c) das Gesamtkapital der Organisation und den Anteil des Gemeinwesens;
-d) den Anschaffungswert und den Buchwert der Beteiligung;
-e) die wesentlichen weiteren Beteiligten;
-9
+<sup>5</sup> Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredites.
 
-3.2115
-f) die eigenen Beteiligungen der Organisation;
-g) die Zahlungsströme im Berichtsjahr zwischen Gemeinwesen und Organisation und die Angaben zu den erbrachten Leistungen der Organisation;
-h) die Aussagen zu den spezifischen Risiken, einschliesslich Eventual- und
-Gewährleistungsverpflichtungen der Organisation;
-i) die konsolidierte Bilanz sowie die konsolidierte Erfolgsrechnung der
-letzten geprüften Jahresrechnung der Organisation mit Angaben zu den
-angewendeten Rechnungslegungsstandards.
-Artikel 26
+###### Artikel 31 Bewilligung des Brutto- oder Nettobetrags
 
-Gewährleistungsspiegel
+<sup>1</sup> Ein Verpflichtungskredit kann als Saldo zwischen Ausgaben und Einnahmen beschlossen werden, wenn die Beiträge Dritter in ihrer Höhe rechtskräftig zugesichert sind oder wenn der Verpflichtungskredit vorbehältlich bestimmter Leistungen Dritter bewilligt wird.
 
-1 Im Gewährleistungsspiegel sind Tatbestände aufzuführen, aus denen sich
+###### Artikel 32 Budgetierung
 
-in Zukunft eine wesentliche Verpflichtung des Gemeinwesens ergeben
-kann.
-2 Der Gewährleistungsspiegel umfasst insbesondere:
+<sup>1</sup> Die jährlichen Fälligkeiten aus Verpflichtungskrediten sind brutto in das Budget einzustellen.
 
-a) die Eventualverbindlichkeiten, bei denen die Einwohnergemeinde
-zugunsten Dritter eine Verpflichtung eingeht, insbesondere Bürgschaften, Garantieverpflichtungen, Defizitgarantien und dergleichen;
-b) sonstige Sachverhalte mit Eventualcharakter, falls diese noch nicht als
-Rückstellungen verbucht wurden, wie Konventionalstrafen, Reuegelder
-und dergleichen.
-3 Der Gewährleistungsspiegel enthält pro Verbindlichkeit:
+###### Artikel 33 Verfall
 
-a) den Namen der empfangenden Einheit bzw. der Vertragspartnerin oder
-des Vertragspartners;
-b) die Eigentümerinnen und Eigentümer oder wesentliche Miteigentümerinnen und -eigentümer der empfangenden Einheit;
-c) die Typologie der Rechtsbeziehung;
-d) die Zahlungsströme im Berichtsjahr zwischen Gemeinwesen und
-empfangender Einheit;
-e) die Angaben zu den mit der Gewährleistung gesicherten Leistungen;
-f) je nach Art und Umfang der Gewährleistung spezifische zusätzliche
-Angaben über die empfangende Einheit bzw. die Vertragspartnerin oder
-den Vertragspartner.
-Artikel 27
+<sup>1</sup> Ein Verpflichtungskredit verfällt, wenn der Zweck erreicht ist, das Vorhaben aufgegeben wird oder die Dauer des Verpflichtungskredits unbenutzt abgelaufen ist.
 
-Anlagespiegel
+###### Artikel 34 Kreditübertretung
 
-1 Der Anlagespiegel enthält die Summe der Buchwerte zu Beginn und am
+<sup>1</sup> Eine Kreditübertretung liegt vor, wenn ein Verpflichtungskredit überzogen wird.
 
-Ende der Periode.
+###### Artikel 35 Zahlungskredit
 
-2 Die Buchwerte sind bezogen auf folgende Bewegungen abzustimmen:
+<sup>1</sup> Der Zahlungskredit gibt die Ermächtigung, während eines Kalenderjahres für einen bestimmten Zweck Ausgaben bis zu einem bestimmten Höchstbetrag zu tätigen.
 
-a) Zugänge;
-10
+<sup>2</sup> Zahlungskredite werden als Budget- oder allenfalls als Nachtragskredite bewilligt.
 
-3.2115
-b) Abgänge und Veräusserungen;
-c) Zuwächse oder Abnahmen während der Periode, die aus Neubewertungen, Wertsteigerungen oder Wertverlusten resultieren;
-d) Abschreibungen;
-e) Wechselkursdifferenzen;
-f) andere Bewegungen.
-Artikel 28
+###### Artikel 36 Budgetkredit
 
-Haushaltgleichgewicht
+<sup>1</sup> Mit dem Budgetkredit ermächtigt die Legislative die Exekutive, die Jahresrechnung für den angegebenen Zweck bis zum festgelegten Betrag zu belasten.
 
-1 Das kumulierte Gesamtergebnis der Erfolgsrechnung soll über sechs
+###### Artikel 37 Nachtragskredit
 
-Jahre ausgeglichen sein.
+<sup>1</sup> Der Nachtragskredit ist die Ergänzung eines nicht bestehenden oder nicht ausreichenden Budgetkredites.
 
-2 Weist die Bilanz einen Bilanzfehlbetrag aus, ist dieser jährlich um mindes-
+###### Artikel 38 Kreditüberschreitung
 
-tens 20 Prozent des Restbuchwertes abzutragen. Die entsprechenden
-Beträge sind im Budget zu berücksichtigen.
-Artikel 29
+<sup>1</sup> Eine Kreditüberschreitung liegt vor, wenn ein Zahlungskredit überzogen wird.
 
-Finanzkennzahlen
+###### Artikel 39 Kreditbewilligung
 
-1 Die Exekutive publiziert mit der Jahresrechnung einen finanzstatistischen
+<sup>1</sup> Das gemeindliche Recht bestimmt, welches Organ in welchem Verfahren zuständig ist, Verpflichtungskredite, Zusatzkredite und Zahlungskredite zu bewilligen und darüber zu verfügen.
 
-Ausweis.
+###### Artikel 40 Verfahrensgrundsätze
 
-2 Der finanzstatistische Ausweis umfasst einen Zeitreihenvergleich.
-3 Er ist auf die Vorgaben der eidgenössischen Finanzstatistik abgestimmt
+<sup>1</sup> Das gemeindliche Recht regelt das Verfahren bei Kreditübertretungen und Kreditüberschreitungen.
 
-und soll zwischen Gemeinwesen gleicher Ebene sowie zwischen Gemeinwesen verschiedener Ebenen vergleichbar sein.
-4. Abschnitt:
+# 5 Spezialfinanzierungen, Fonds und Vorfinanzierungen
 
-Kreditrecht
+###### Artikel 41 Spezialfinanzierungen
 
-Artikel 30
+<sup>1</sup> Spezialfinanzierungen liegen vor, wenn die Mittel zur Erfüllung bestimmter öffentlicher Aufgaben zweckgebunden sind. Die Errichtung einer Spezialfinanzierung bedarf einer Rechtsgrundlage. Hauptsteuern dürfen nicht zweckgebunden werden.
 
-Verpflichtungskredit
+<sup>2</sup> Aufwand und Ertrag der Spezialfinanzierungen werden in der Erfolgsrechnung verbucht, Investitionsausgaben und ‑einnahmen in der Investitionsrechnung. Saldi von Spezialfinanzierungen werden bilanziert.
 
-1 Der Verpflichtungskredit ermächtigt die zuständige Behörde, bis zu einer
+<sup>3</sup> Der Spezialfinanzierung sind in der Regel im Sinne einer Vollkostenrechnung alle direkten und kalkulatorischen Aufwände und Ausgaben bzw. Erträge und Einnahmen zu belasten bzw. gutzuschreiben.
 
-bestimmten Summe für einen bestimmten Zweck Verpflichtungen einzugehen.
-2 Verpflichtungskredite werden als Objekt-, Rahmen- und Zusatzkredite
+<sup>4</sup> Vorschüsse an Spezialfinanzierungen sind lediglich zulässig, wenn die gesetzlich zweckgebundenen Mittel den Aufwand vorübergehend nicht decken. Dabei sind die gemeindlichen Finanzkompetenzen zu beachten.
 
-bewilligt.
+<sup>5</sup> Spezialfinanzierungen, deren Verwendungszweck entfällt oder nicht mehr sachgemäss verfolgt werden kann, sind vom zuständigen Organ aufzulösen.
 
-3 Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
-4 Der Rahmenkredit ist ein Verpflichtungskredit für mehrere in einem
+###### Artikel 42 Fonds
 
-Programm zusammengefasste Einzelvorhaben.
+<sup>1</sup> Fonds sind Mittel, die dem Gemeinwesen von Dritten mit bestimmten Bedingungen und Auflagen zugewendet oder die gestützt auf rechtliche Grundlagen aus allgemeinen Mitteln gebildet werden.
 
-5 Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflich-
+<sup>2</sup> Fonds, deren Verwendungszweck entfällt oder nicht mehr sachgemäss verfolgt werden kann, sind vom zuständigen Organ aufzulösen.
 
-tungskredites.
+###### Artikel 43 Vorfinanzierungen
 
-11
+<sup>1</sup> Vorfinanzierungen können zur Finanzierung bevorstehender Investitionen gebildet werden. Sie sind für die Abschreibung des Vorhabens zu verwenden. Sie stellen Eigenkapital dar.
 
-3.2115
-Artikel 31
+<sup>2</sup> Vorfinanzierungen bedürfen einer Rechtsgrundlage. Ist ihr Zweck erfüllt oder wird er nicht mehr verfolgt, sind sie aufzulösen.
 
-Bewilligung des Brutto- oder Nettobetrags
+<sup>3</sup> Vorfinanzierungen können, unter Vorbehalt der Zustimmung der Stimmberechtigten, in finanzpolitische Reserven überführt werden. \*
 
-Ein Verpflichtungskredit kann als Saldo zwischen Ausgaben und Einnahmen
-beschlossen werden, wenn die Beiträge Dritter in ihrer Höhe rechtskräftig
-zugesichert sind oder wenn der Verpflichtungskredit vorbehältlich
-bestimmter Leistungen Dritter bewilligt wird.
-Artikel 32
+###### Artikel 43a \* Finanzpolitische Reserven: Bildung
 
-Budgetierung
+<sup>1</sup> Solange der Bilanzüberschuss kleiner ist als 20 Prozent der Fiskalerträge des abgelaufenen Rechnungsjahrs, dürfen von einem positiven operativen Jahresergebnis maximal 80 Prozent für die Bildung zusätzlicher finanzpolitischer Reserven verwendet werden. Andernfalls dürfen bis zu 100 Prozent des positiven operativen Jahresergebnisses den finanzpolitischen Reserven zugewiesen werden.
 
-Die jährlichen Fälligkeiten aus Verpflichtungskrediten sind brutto in das
-Budget einzustellen.
-Artikel 33
+<sup>2</sup> Das Gesamtergebnis darf durch die Bildung finanzpolitischer Reserven nicht negativ werden.
 
-Verfall
+<sup>3</sup> Der Teil des Bilanzüberschusses, der 20 Prozent der Fiskalerträge des abgelaufenen Rechnungsjahrs übersteigt, darf in finanzpolitische Reserven umgewandelt werden, sofern die Stimmberechtigten dem Antrag auf Umwandlung zustimmen.
 
-Ein Verpflichtungskredit verfällt, wenn der Zweck erreicht ist, das Vorhaben
-aufgegeben wird oder die Dauer des Verpflichtungskredits unbenutzt abgelaufen ist.
-Artikel 34
+<sup>4</sup> Bei erstmaliger Bildung finanzpolitischer Reserven dürfen im gleichen und in den nachfolgenden Rechnungsjahren keine zusätzlichen Abschreibungen mehr getätigt und keine Vofinanzierungen mehr gebildet werden.
 
-Kreditübertretung
+###### Artikel 43b \* Finanzpolitische Reserven: Verwendung
 
-Eine Kreditübertretung liegt vor, wenn ein Verpflichtungskredit überzogen
-wird.
-Artikel 35
+<sup>1</sup> In der Jahresrechnung dürfen finanzpolitische Reserven maximal bis zu einem ausgeglichenen Resultat aufgelöst werden.
 
-Zahlungskredit
+<sup>2</sup> Im Budget und im ersten Finanzplanjahr dürfen auch mehr finanzpolitische Reserven aufgelöst werden, falls dies zur Einhaltung des Haushaltsgleichgewichts nötig ist.
 
-1 Der Zahlungskredit gibt die Ermächtigung, während eines Kalenderjahres
+###### Artikel 43c \* Finanzpolitische Reserven: Zuständigkeit und Verbuchung
 
-für einen bestimmten Zweck Ausgaben bis zu einem bestimmten Höchstbetrag zu tätigen.
-2 Zahlungskredite werden als Budget- oder allenfalls als Nachtragskredite
+<sup>1</sup> Über die Bildung und Auflösung finanzpolitischer Reserven in der Jahresrechnung entscheiden die Stimmberechtigten auf Antrag des Gemeinderats.
 
-bewilligt.
+<sup>2</sup> Die Bildung finanzpolitischer Reserven ist als ausserordentlicher Aufwand und die Auflösung als ausserordentlicher Ertrag zu verbuchen.
 
-Artikel 36
+# 6 Rechnungslegung, Buchführung und Konsolidierung
 
-Budgetkredit
+###### Artikel 44 Grundsätze
 
-Mit dem Budgetkredit ermächtigt die Legislative die Exekutive, die Jahresrechnung für den angegebenen Zweck bis zum festgelegten Betrag zu
-belasten.
-Artikel 37
+<sup>1</sup> Die Rechnungslegung richtet sich nach den Grundsätzen der Bruttodarstellung, der Periodenabgrenzung, der Fortführung, der Wesentlichkeit, der Verständlichkeit, der Zuverlässigkeit, der Vergleichbarkeit und der Stetigkeit. Es bedeuten:
 
-Nachtragskredit
+- a) Bruttodarstellung: Aufwände und Erträge, Aktiven und Passiven sowie Investitionsausgaben und Investitionseinnahmen sind getrennt voneinander, ohne gegenseitige Verrechnung, in voller Höhe auszuweisen
+- b) Periodenabgrenzung: Alle Aufwände und Erträge sind in derjenigen Periode zu erfassen, in der sie verursacht werden. Die Bilanz ist als Stichtagsrechnung zu führen
+- c) Fortführung: Bei der Rechnungslegung ist von einer Fortführung der Gemeindetätigkeit auszugehen
+- d) Wesentlichkeit: Sämtliche Informationen, die für eine rasche und umfassende Beurteilung der Vermögens-, Finanz- und Ertragslage notwendig sind, werden offengelegt
+- e) Verständlichkeit: Die Informationen müssen klar und verständlich sein
+- f) Zuverlässigkeit: Die Informationen sollen sachlich korrekt sein und glaubwürdig dargestellt werden (Richtigkeit). Der wirtschaftliche Gehalt soll die Abbildung der Rechnungslegung bestimmen (wirtschaftliche Betrachtungsweise). Die Informationen sollen willkürfrei und wertfrei dargestellt werden (Neutralität). Die Darstellung soll nach dem Vorsichtsprinzip erfolgen (Vorsicht). Es sollen keine wichtigen Informationen ausser Acht gelassen werden (Vollständigkeit)
+- g) Vergleichbarkeit: Die Rechnungen der Einwohnergemeinden und der Verwaltungseinheiten sollen sowohl untereinander als auch über die Zeit hinweg vergleichbar sein
+- h) Stetigkeit: Die Grundsätze der Rechnungslegung sollen soweit als möglich über einen längeren Zeitraum unverändert bleiben
 
-Der Nachtragskredit ist die Ergänzung eines nicht bestehenden oder nicht
-ausreichenden Budgetkredites.
+###### Artikel 45 Bilanzierung
 
-12
+<sup>1</sup> Vermögenswerte im Finanzvermögen werden bilanziert, wenn sie einen künftigen wirtschaftlichen Nutzen erbringen und ihr Wert verlässlich ermittelt werden kann.
 
-3.2115
-Artikel 38
+<sup>2</sup> Vermögenswerte im Verwaltungsvermögen werden bilanziert, wenn sie zukünftige Vermögenszuflüsse bewirken oder einen mehrjährigen öffentlichen Nutzen aufweisen und ihr Wert verlässlich ermittelt werden kann.
 
-Kreditüberschreitung
+<sup>3</sup> Verpflichtungen werden bilanziert, wenn ihre Erfüllung voraussichtlich zu einem Mittelabfluss führen wird und ihr Wert verlässlich ermittelt werden kann.
 
-Eine Kreditüberschreitung liegt vor, wenn ein Zahlungskredit überzogen
-wird.
-Artikel 39
+<sup>4</sup> Rückstellungen sind Bestandteil des Fremdkapitals. Sie werden gebildet für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
 
-Kreditbewilligung
+<sup>5</sup> Spezialfinanzierungen und Fonds werden dem Eigenkapital zugeordnet, wenn für sie:
 
-Das gemeindliche Recht bestimmt, welches Organ in welchem Verfahren
-zuständig ist, Verpflichtungskredite, Zusatzkredite und Zahlungskredite zu
-bewilligen und darüber zu verfügen.
-Artikel 40
+- a) die Rechtsgrundlage vom eigenen Gemeinwesen erlassen wird oder
+- b) die Rechtsgrundlage zwar auf übergeordnetem Recht basiert, dieses aber dem eigenen Gemeinwesen einen erheblichen Gestaltungsspielraum offenlässt
 
-Verfahrensgrundsätze
+###### Artikel 46 Bewertung des Fremdkapitals und des Finanzvermögens
 
-Das gemeindliche Recht regelt das Verfahren bei Kreditübertretungen und
-Kreditüberschreitungen.
-5. Abschnitt:
+<sup>1</sup> Das Fremdkapital wird zum Nominalwert bewertet.
 
-Spezialfinanzierungen, Fonds und Vorfinanzierungen
+<sup>2</sup> Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungskosten bilanziert. Entsteht kein Aufwand, wird zu Verkehrswerten zum Zeitpunkt des Zugangs bilanziert. Folgebewertungen erfolgen zum Verkehrswert am Bilanzierungsstichtag, wobei eine systematische Neubewertung der Finanzanlagen jährlich, der übrigen Anlagen periodisch, d.h. mindestens alle 10 Jahre, stattfindet.
 
-Artikel 41
+<sup>3</sup> Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-Spezialfinanzierungen
+###### Artikel 47 Bewertung und Abschreibung des Verwaltungsvermögens
 
-1 Spezialfinanzierungen liegen vor, wenn die Mittel zur Erfüllung bestimmter
+<sup>1</sup> Anlagen im Verwaltungsvermögen werden zu Anschaffungs- bzw. Herstellungskosten bilanziert.
 
-öffentlicher Aufgaben zweckgebunden sind. Die Errichtung einer Spezialfinanzierung bedarf einer Rechtsgrundlage. Hauptsteuern dürfen nicht
-zweckgebunden werden.
+<sup>2</sup> Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie degressiv vom Restbuchwert abgeschrieben. Die jährlichen Abschreibungssätze auf dem Restbuchwert sind im Anhang festgehalten. Die Führung einer Anlagebuchhaltung wird empfohlen.
 
-2 Aufwand und Ertrag der Spezialfinanzierungen werden in der Erfolgsrech-
+<sup>3</sup> Zusätzliche Abschreibungen auf dem Verwaltungsvermögen sind zulässig, soweit kein Bilanzfehlbetrag vorhanden ist.
 
-nung verbucht, Investitionsausgaben und -einnahmen in der Investitionsrechnung. Saldi von Spezialfinanzierungen werden bilanziert.
+<sup>4</sup> Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-3 Der Spezialfinanzierung sind in der Regel im Sinne einer Vollkostenrech-
+###### Artikel 48 Aktivierungsgrenze
 
-nung alle direkten und kalkulatorischen Aufwände und Ausgaben bzw.
-Erträge und Einnahmen zu belasten bzw. gutzuschreiben.
+<sup>1</sup> Die Aktivierungsgrenze beträgt:
 
-4 Vorschüsse an Spezialfinanzierungen sind lediglich zulässig, wenn die
+- a) in Einwohnergemeinden mit bis zu 1'000 Einwohnern:
+- b) in Einwohnergemeinden mit 1'001 bis 2'000 Einwohnern:
+- c) in Einwohnergemeinden mit 2'001 bis 5'000 Einwohnern:
+- d) in Einwohnergemeinden mit mehr als 5'000 Einwohnern:
 
-gesetzlich zweckgebundenen Mittel den Aufwand vorübergehend nicht
-decken. Dabei sind die gemeindlichen Finanzkompetenzen zu beachten.
-5 Spezialfinanzierungen, deren Verwendungszweck entfällt oder nicht mehr
+###### Artikel 49 Grundsätze der Buchführung
 
-sachgemäss verfolgt werden kann, sind vom zuständigen Organ aufzulösen.
-Artikel 42
+<sup>1</sup> Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit. Es bedeuten:
 
-Fonds
+- a) Vollständigkeit: Die Finanzvorfälle und Buchungstatbestände sind lückenlos und periodengerecht zu erfassen. Von einer direkten Abrechnung über Rückstellungen, Spezialfinanzierungen oder Ähnliches ist abzusehen
+- b) Richtigkeit: Die Buchungen müssen den Tatsachen entsprechen und sind weisungsgemäss vorzunehmen
+- c) Rechtzeitigkeit: Die Buchhaltung ist aktuell zu halten und der Geldverkehr tagesaktuell zu erfassen. Die Vorgänge sind chronologisch festzuhalten
+- d) Nachprüfbarkeit: Die Vorgänge sind klar und verständlich zu erfassen. Korrekturen sind zu kennzeichnen und Buchungen durch Belege nachzuweisen
 
-1 Fonds sind Mittel, die dem Gemeinwesen von Dritten mit bestimmten
+###### Artikel 50 Konsolidierungskreis
 
-Bedingungen und Auflagen zugewendet oder die gestützt auf rechtliche
-Grundlagen aus allgemeinen Mitteln gebildet werden.
-13
+<sup>1</sup> Zum Konsolidierungskreis gehören die Behörden, Organe und Anstalten gemäss Artikel 1 Absatz 2 mit Ausnahme der Zweckverbände. \*
 
-3.2115
-2 Fonds, deren Verwendungszweck entfällt oder nicht mehr sachgemäss
+<sup>2</sup> Selbstständige Anstalten sowie weitere Behörden und Organisationen, die mindestens eines der folgenden Merkmale aufweisen, werden im Beteiligungs- und Gewährleistungsspiegel im Anhang der Jahresrechnung aufgeführt:
 
-verfolgt werden kann, sind vom zuständigen Organ aufzulösen.
-Artikel 43
+- a) das öffentliche Gemeinwesen ist Träger dieser Organisationen
+- b) das öffentliche Gemeinwesen ist in massgeblicher Weise an diesen Organisationen beteiligt
+- c) das öffentliche Gemeinwesen leistet in massgeblicher Weise Betriebsbeiträge an diese Organisationen
+- d) das öffentliche Gemeinwesen kann diese Organisationen in massgeblicher Weise beeinflussen
 
-Vorfinanzierungen
+###### Artikel 51 Konsolidierungsmethode
 
-1 Vorfinanzierungen können zur Finanzierung bevorstehender Investitionen
+<sup>1</sup> Die zum Konsolidierungskreis gemäss Artikel 50 Absatz 1 gehörenden Behörden, Organe und Anstalten werden nach der Methode der Vollkonsolidierung in die Jahresrechnung integriert.
 
-gebildet werden. Sie sind für die Abschreibung des Vorhabens zu
-verwenden. Sie stellen Eigenkapital dar.
+# 7 Finanzaufsicht
 
-2 Vorfinanzierungen bedürfen einer Rechtsgrundlage. Ist ihr Zweck erfüllt
+###### Artikel 52 Rechnungsprüfung
 
-oder wird er nicht mehr verfolgt, sind sie aufzulösen.
-6. Abschnitt:
+<sup>1</sup> Die Einwohnergemeinden regeln die Rechnungsprüfung. Vorbehalten bleibt Artikel 53.
 
-Rechnungslegung, Buchführung und Konsolidierung
+###### Artikel 53 Kantonale Kontrollen
 
-Artikel 44
+<sup>1</sup> Die Finanzkontrolle ist befugt, die Einführung und Anwendung dieses Reglements in den Einwohnergemeinden zu überprüfen.
 
-Grundsätze
+<sup>2</sup> Die Finanzkontrolle prüft den Bezug der Kantons- und Gemeindesteuern. \*
 
-Die Rechnungslegung richtet sich nach den Grundsätzen der Bruttodarstellung, der Periodenabgrenzung, der Fortführung, der Wesentlichkeit, der
-Verständlichkeit, der Zuverlässigkeit, der Vergleichbarkeit und der Stetigkeit.
-Es bedeuten:
-a) Bruttodarstellung: Aufwände und Erträge, Aktiven und Passiven sowie
-Investitionsausgaben und Investitionseinnahmen sind getrennt voneinander, ohne gegenseitige Verrechnung, in voller Höhe auszuweisen;
-b) Periodenabgrenzung: Alle Aufwände und Erträge sind in derjenigen
-Periode zu erfassen, in der sie verursacht werden. Die Bilanz ist als
-Stichtagsrechnung zu führen;
-c) Fortführung: Bei der Rechnungslegung ist von einer Fortführung der
-Gemeindetätigkeit auszugehen;
-d) Wesentlichkeit: Sämtliche Informationen, die für eine rasche und umfassende Beurteilung der Vermögens-, Finanz- und Ertragslage notwendig
-sind, werden offengelegt;
-e) Verständlichkeit: Die Informationen müssen klar und verständlich sein;
-f) Zuverlässigkeit: Die Informationen sollen sachlich korrekt sein und
-glaubwürdig dargestellt werden (Richtigkeit). Der wirtschaftliche Gehalt
-soll die Abbildung der Rechnungslegung bestimmen (wirtschaftliche
-Betrachtungsweise). Die Informationen sollen willkürfrei und wertfrei
-dargestellt werden (Neutralität). Die Darstellung soll nach dem Vorsichtsprinzip erfolgen (Vorsicht). Es sollen keine wichtigen Informationen
-ausser Acht gelassen werden (Vollständigkeit);
-g) Vergleichbarkeit: Die Rechnungen der Einwohnergemeinden und der
-Verwaltungseinheiten sollen sowohl untereinander als auch über die Zeit
-hinweg vergleichbar sein;
+<sup>3</sup> In Ausnahmefällen kann die Finanzdirektion auf eigene Rechnung zusätzliche Kontrollen vornehmen oder durch Dritte vornehmen lassen.
 
-14
+###### Artikel 54 Massnahmen der Finanzdirektion
 
-3.2115
-h) Stetigkeit: Die Grundsätze der Rechnungslegung sollen soweit als
-möglich über einen längeren Zeitraum unverändert bleiben.
-Artikel 45
+<sup>1</sup> Verletzt eine Einwohnergemeinde die Aufgaben nach diesem Reglement grob und schafft sie trotz Aufforderung innert angemessener Frist nicht Abhilfe, kann die Finanzdirektion geeignete Massnahmen verfügen, um den ordnungsgemässen Zustand wieder herzustellen. Insbesondere kann sie die vernachlässigten Aufgaben auf Kosten der säumigen Einwohnergemeinde selbst erfüllen oder durch Dritte erfüllen lassen.
 
-Bilanzierung
+# 8 Schluss- und Übergangsbestimmungen
 
-1 Vermögenswerte im Finanzvermögen werden bilanziert, wenn sie einen
+###### Artikel 55 Aufhebung bisherigen Rechts
 
-künftigen wirtschaftlichen Nutzen erbringen und ihr Wert verlässlich ermittelt
-werden kann.
-2 Vermögenswerte im Verwaltungsvermögen werden bilanziert, wenn sie
+<sup>1</sup> Das Reglement vom 4. Juni 1985 über das Rechnungswesen der Gemeinden wird aufgehoben.
 
-zukünftige Vermögenszuflüsse bewirken oder einen mehrjährigen öffentlichen Nutzen aufweisen und ihr Wert verlässlich ermittelt werden kann.
-3 Verpflichtungen werden bilanziert, wenn ihre Erfüllung voraussichtlich zu
+###### Artikel 56 Neubewertung der Bilanz
 
-einem Mittelabfluss führen wird und ihr Wert verlässlich ermittelt werden
-kann.
+<sup>1</sup> Mit dem Inkrafttreten dieses Reglements wird eine Neubewertung des Finanzvermögens, der Rückstellungen und der Rechnungsabgrenzungsposten vorgenommen.
 
-4 Rückstellungen sind Bestandteil des Fremdkapitals. Sie werden gebildet
+<sup>2</sup> Aufwertungsgewinne werden in der Neubewertungsreserve Finanzvermögen des Eigenkapitals passiviert. Diese dient für den Ausgleich allfälliger zukünftiger Wertberichtigungen auf Positionen des Finanzvermögens.
 
-für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder
-die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
-5 Spezialfinanzierungen und Fonds werden dem Eigenkapital zugeordnet,
+<sup>3</sup> Mit dem Inkrafttreten des Reglements wird das Verwaltungsvermögen zu Buchwerten übernommen.
 
-wenn für sie:
-a) die Rechtsgrundlage vom eigenen Gemeinwesen erlassen wird oder
-b) die Rechtsgrundlage zwar auf übergeordnetem Recht basiert, dieses
-aber dem eigenen Gemeinwesen einen erheblichen Gestaltungsspielraum offenlässt.
-Artikel 46
+###### Artikel 57 Inkrafttreten
 
-Bewertung des Fremdkapitals und des Finanzvermögens
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2012 in Kraft.
 
-1 Das Fremdkapital wird zum Nominalwert bewertet.
-2 Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu
+# A1 Anhang 1: Abschreibungssätze je Anlagekategorie
 
-Anschaffungskosten bilanziert. Entsteht kein Aufwand, wird zu Verkehrswerten zum Zeitpunkt des Zugangs bilanziert. Folgebewertungen erfolgen
-zum Verkehrswert am Bilanzierungsstichtag, wobei eine systematische
-Neubewertung der Finanzanlagen jährlich, der übrigen Anlagen periodisch,
-d. h. mindestens alle 10 Jahre, stattfindet.
-3 Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminde-
+###### Artikel A1-1
 
-rung absehbar, wird deren bilanzierter Wert berichtigt.
-Artikel 47
+<sup>1</sup> Abschreibungssätze je Anlagekategorie:
 
-Bewertung und Abschreibung des Verwaltungsvermögens
+| Anlagekategorie | Nutzungsdauer in Jahren | Satz in % vom Buchwert (degressiv) |
+|---|---|---|
+| Grundstücke | keine Abschreibung |  |
+| Hochbauten | 25 | 10 |
+| Tiefbauten | 40 | 7 |
+| Mobilien, Maschinen, Fahrzeuge | 5 | 50 |
+| Abwasseranlagen | 20 | 12.5 |
+| Abfallanlagen | 40 | 7 |
+| Immaterielle Anlagen (Nutzungsrechte, Patente) | 5 | 50 |
+| Informatik (Hardware / Software) | 4 | 60 |
+| Investitionsbeiträge nicht rückforderbar | 1 | 100 |
+| Investitionsbeiträge rückforderbar | nach Nutzungsdauer der damit finanzierten Anlage |  |
+| Darlehen und Beteiligungen | Wertberichtigung nach kaufmännischen Grundsätzen |  |
+| Bilanzfehlbetrag |  | 20 |
 
-1 Anlagen im Verwaltungsvermögen werden zu Anschaffungs- bzw. Herstel-
+<sup>2</sup> Die Abschreibung beginnt im Jahr der Nutzung.
 
-lungskosten bilanziert.
+AB 30.07.2010
 
-15
+# Änderungstabelle - Nach Beschluss
 
-3.2115
-2 Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertver-
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 09.03.2010 | 01.01.2012 | Erlass | Erstfassung | AB 30.07.2010 |
+| 01.09.2020 | 01.01.2021 | Artikel 14 Abs. 2 | geändert | AB 18.09.2020 |
+| 01.09.2020 | 01.01.2021 | Artikel 19 | totalrevidiert | AB 18.09.2020 |
+| 01.09.2020 | 01.01.2021 | Artikel 21 Abs. 2 | geändert | AB 18.09.2020 |
+| 01.09.2020 | 01.01.2021 | Artikel 28 Abs. 1 | geändert | AB 18.09.2020 |
+| 01.09.2020 | 01.01.2021 | Artikel 29 Abs. 3 | geändert | AB 18.09.2020 |
+| 01.09.2020 | 01.01.2021 | Artikel 43 Abs. 3 | eingefügt | AB 18.09.2020 |
+| 01.09.2020 | 01.01.2021 | Artikel 43a | eingefügt | AB 18.09.2020 |
+| 01.09.2020 | 01.01.2021 | Artikel 43b | eingefügt | AB 18.09.2020 |
+| 01.09.2020 | 01.01.2021 | Artikel 43c | eingefügt | AB 18.09.2020 |
+| 01.09.2020 | 01.01.2021 | Artikel 50 Abs. 1 | geändert | AB 18.09.2020 |
+| 01.09.2020 | 01.01.2021 | Artikel 53 Abs. 2 | geändert | AB 18.09.2020 |
 
-zehr unterliegen, werden ordentlich je Anlagekategorie degressiv vom Restbuchwert abgeschrieben. Die jährlichen Abschreibungssätze auf dem Restbuchwert sind im Anhang festgehalten. Die Führung einer Anlagebuchhaltung wird empfohlen.
-3 Zusätzliche Abschreibungen auf dem Verwaltungsvermögen sind zulässig,
+# Änderungstabelle - Nach Artikel
 
-soweit kein Bilanzfehlbetrag vorhanden ist.
-
-4 Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wert-
-
-minderung absehbar, wird deren bilanzierter Wert berichtigt.
-Artikel 48
-
-Aktivierungsgrenze
-
-Die Aktivierungsgrenze beträgt:
-– in Einwohnergemeinden mit bis zu 1 000 Einwohnern
-– in Einwohnergemeinden mit 1 001 bis 2 000 Einwohnern
-– in Einwohnergemeinden mit 2 001 bis 5 000 Einwohnern
-– in Einwohnergemeinden mit mehr als 5 000 Einwohnern
-Artikel 49
-
-Fr. 20 000.–
-Fr. 30 000.–
-Fr. 40 000.–
-Fr. 50 000.–
-
-Grundsätze der Buchführung
-
-Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der
-Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit. Es bedeuten:
-a) Vollständigkeit: Die Finanzvorfälle und Buchungstatbestände sind
-lückenlos und periodengerecht zu erfassen. Von einer direkten
-Abrechnung über Rückstellungen, Spezialfinanzierungen oder Ähnliches
-ist abzusehen;
-b) Richtigkeit: Die Buchungen müssen den Tatsachen entsprechen und
-sind weisungsgemäss vorzunehmen;
-c) Rechtzeitigkeit: Die Buchhaltung ist aktuell zu halten und der Geldverkehr tagesaktuell zu erfassen. Die Vorgänge sind chronologisch festzuhalten;
-d) Nachprüfbarkeit: Die Vorgänge sind klar und verständlich zu erfassen.
-Korrekturen sind zu kennzeichnen und Buchungen durch Belege nachzuweisen.
-Artikel 50
-
-Konsolidierungskreis
-
-1 Zum Konsolidierungskreis gehören die Behörden, Organe und Anstalten
-
-gemäss Artikel 1 Absatz 2.
-16
-
-3.2115
-2 Selbstständige Anstalten sowie weitere Behörden und Organisationen, die
-
-mindestens eines der folgenden Merkmale aufweisen, werden im Beteiligungs- und Gewährleistungsspiegel im Anhang der Jahresrechnung aufgeführt:
-a) das öffentliche Gemeinwesen ist Träger dieser Organisationen;
-b) das öffentliche Gemeinwesen ist in massgeblicher Weise an diesen
-Organisationen beteiligt;
-c) das öffentliche Gemeinwesen leistet in massgeblicher Weise Betriebsbeiträge an diese Organisationen;
-d) das öffentliche Gemeinwesen kann diese Organisationen in massgeblicher Weise beeinflussen.
-Artikel 51
-
-Konsolidierungsmethode
-
-Die zum Konsolidierungskreis gemäss Artikel 50 Absatz 1 gehörenden
-Behörden, Organe und Anstalten werden nach der Methode der Vollkonsolidierung in die Jahresrechnung integriert.
-7. Abschnitt:
-
-Finanzaufsicht
-
-Artikel 52
-
-Rechnungsprüfung
-
-Die Einwohnergemeinden regeln die Rechnungsprüfung. Vorbehalten bleibt
-Artikel 53.
-Artikel 53
-
-Kantonale Kontrollen
-
-1 Die Finanzkontrolle ist befugt, die Einführung und Anwendung dieses
-
-Reglements in den Einwohnergemeinden zu überprüfen.
-
-2 Die Finanzkontrolle prüft den Bezug der Kantons- und Gemeindesteuern
-
-sowie die rechtzeitige Ablieferung der Kantonssteuern.
-
-3 In Ausnahmefällen kann die Finanzdirektion auf eigene Rechnung zusätz-
-
-liche Kontrollen vornehmen oder durch Dritte vornehmen lassen.
-Artikel 54
-
-Massnahmen der Finanzdirektion
-
-Verletzt eine Einwohnergemeinde die Aufgaben nach diesem Reglement
-grob und schafft sie trotz Aufforderung innert angemessener Frist nicht
-Abhilfe, kann die Finanzdirektion geeignete Massnahmen verfügen, um den
-ordnungsgemässen Zustand wieder herzustellen. Insbesondere kann sie die
-vernachlässigten Aufgaben auf Kosten der säumigen Einwohnergemeinde
-selbst erfüllen oder durch Dritte erfüllen lassen.
-17
-
-3.2115
-8. Abschnitt:
-
-Schluss- und Übergangsbestimmungen
-
-Artikel 55
-
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 4. Juni 1985 über das Rechnungswesen der
-Gemeinden4 wird aufgehoben.
-Artikel 56
-
-Neubewertung der Bilanz
-
-1 Mit dem Inkrafttreten dieses Reglements wird eine Neubewertung des
-
-Finanzvermögens, der Rückstellungen und der Rechnungsabgrenzungsposten vorgenommen.
-2 Aufwertungsgewinne werden in der Neubewertungsreserve Finanzver-
-
-mögen des Eigenkapitals passiviert. Diese dient für den Ausgleich allfälliger
-zukünftiger Wertberichtigungen auf Positionen des Finanzvermögens.
-3 Mit dem Inkrafttreten des Reglements wird das Verwaltungsvermögen
-
-zu Buchwerten übernommen.
-Artikel 57
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Januar 2012 in Kraft.
-Im Namen des Regierungsrats
-Der Landammann: Isidor Baumann
-Der Kanzleidirektor: Dr. Peter Huber
-Anhang:
-– Abschreibungssätze je Anlagekategorie
-
-4
-
-RB 3.2136
-
-18
-
-3.2115
-Anhang
-Abschreibungssätze je Anlagekategorie
-Nutzungsdauer
-in Jahren
-
-Anlagekategorie
-Grundstücke
-Hochbauten
-Tiefbauten
-Mobilien, Maschinen,
-Fahrzeuge
-Abwasseranlagen
-Abfallanlagen
-Immaterielle Anlagen
-(Nutzungsrechte, Patente)
-Informatik
-Investitionsbeiträge
-
-Hardware / Software
-nicht rückforderbar
-rückforderbar
-
-Darlehen und Beteiligungen
-
-Bilanzfehlbetrag
-
-Satz in %
-vom
-Buchwert
-(degressiv)
-
-keine
-Abschreibung
-25
-40
-5
-
-10
-7
-50
-
-20
-40
-5
-
-12.5
-7
-50
-
-4
-1
-
-60
-100
-
-nach
-Nutzungsdauer der
-damit
-finanzierten
-Anlage
-Wertberichtigung nach
-kaufmännischen
-Grundsätzen
-20
-
-Die Abschreibung beginnt im Jahr der Nutzung.
-
-19
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.03.2010 | 01.01.2012 | Erstfassung | AB 30.07.2010 |
+| Artikel 14 Abs. 2 | 01.09.2020 | 01.01.2021 | geändert | AB 18.09.2020 |
+| Artikel 19 | 01.09.2020 | 01.01.2021 | totalrevidiert | AB 18.09.2020 |
+| Artikel 21 Abs. 2 | 01.09.2020 | 01.01.2021 | geändert | AB 18.09.2020 |
+| Artikel 28 Abs. 1 | 01.09.2020 | 01.01.2021 | geändert | AB 18.09.2020 |
+| Artikel 29 Abs. 3 | 01.09.2020 | 01.01.2021 | geändert | AB 18.09.2020 |
+| Artikel 43 Abs. 3 | 01.09.2020 | 01.01.2021 | eingefügt | AB 18.09.2020 |
+| Artikel 43a | 01.09.2020 | 01.01.2021 | eingefügt | AB 18.09.2020 |
+| Artikel 43b | 01.09.2020 | 01.01.2021 | eingefügt | AB 18.09.2020 |
+| Artikel 43c | 01.09.2020 | 01.01.2021 | eingefügt | AB 18.09.2020 |
+| Artikel 50 Abs. 1 | 01.09.2020 | 01.01.2021 | geändert | AB 18.09.2020 |
+| Artikel 53 Abs. 2 | 01.09.2020 | 01.01.2021 | geändert | AB 18.09.2020 |
