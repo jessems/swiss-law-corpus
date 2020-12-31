@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Finanzdirektion"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/126952/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22685"
 format: "pdf"
 ---
@@ -15,15 +15,16 @@ format: "pdf"
 
 Direktionsverordnung
 über die Delegation von Befugnissen der Finanzdirektion * (DelDV FIN)
-vom 27.11.1997 (Stand 01.02.2009)
+vom 27.11.1997 (Stand 01.01.2021)
 
 Die Finanzdirektion des Kantons Bern,
 gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation
 des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG 1)), Artikel
 19 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG 2)), Artikel 2
-Absatz 3, Artikel 8 Absatz 2, Artikel 12 Absatz 1, Artikel 14 Absatz 1 Buchstabe
-b, Artikel 19 Buchstabe b, Artikel 28, Artikel 38 Absatz 1, Artikel 59, Artikel 85
-Absatz 1, Artikel 99 Absatz 1, Artikel 107, Artikel 113 Absatz 1, Artikel 118, Artikel 128 Absatz 2, Artikel 129 Absatz 1, Artikel 157 Absatz 1 und Artikel 175 Absatz 2 Buchstabe b der Personalverordnung vom 18. Mai 2005 (PV 3)) sowie Artikel 153 der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistungen (FLV4)), *
+Absatz 2, Artikel 8 Absatz 2, Artikel 12 Absatz 1, Artikel 14 Absatz 1 Buchstabe
+b, Artikel 28, Artikel 38 Absatz 1, Artikel 84f, Artikel 85 Absatz 1, Artikel 99 Absatz 1, Artikel 107, Artikel 113 Absatz 1, Artikel 136a Absatz 2, Artikel 157 Absatz 1 und Artikel 175 Absatz 2 Buchstabe b der Personalverordnung vom 18.
+Mai 2005 (PV3)) sowie Artikel 153 der Verordnung vom 3. Dezember 2003 über
+die Steuerung von Finanzen und Leistungen (FLV4)), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -75,27 +76,32 @@ zulässig. *
 Die Besetzung folgender Stellen bedarf der vorgängigen Zustimmung der Finanzdirektorin oder des Finanzdirektors: *
 a
 b
-c
+c*
+d*
 
 Amtsvorsteher-Stellvertreterin oder -Stellvertreter,
 Vorsteherinnen oder Vorsteher von Geschäftsbereichen und Abteilungen
 der Ämter,
-Leiterin oder Leiter der Zweigstelle Staatspersonal der Ausgleichskasse.
+Leiterin oder Leiter der Zweigstelle Staatspersonal der Ausgleichskasse,
+der Amtsvorsteherin oder dem Amtsvorsteher direkt unterstellte Stabsleiterinnen und –leiter.
 
 Art. 4 *
 Personalrechtliche Bewilligungen
 1
-Die Generalsekretärin oder der Generalsekretär und die Amtsvorsteherinnen
-oder die Amtsvorsteher sind unter Vorbehalt von Absatz 2 zuständig für alle
-weiteren Entscheide, die gemäss der Personalverordnung durch dazu ermächtigte Organisationseinheiten getroffen werden dürfen (Art. 8 Abs. 2, Art. 12 Abs.
-1, Art. 28, Art. 38 Abs. 1, Art. 59, Art. 85 Abs. 1, Art. 99 Abs. 1, Art. 107, Art. 113
-Abs. 1, Art. 118, Art. 128 Abs. 2, Art. 129 Abs. 1, Art. 157 Abs. 1 und Art. 175
-Abs. 2 Bst. b PV).
-2
+Wo das Personalrecht die Zuständigkeit der Direktion vorsieht, wird diese der
+Generalsekretärin oder dem Generalsekretär beziehungsweise der Amtsvorsteherin oder dem Amtsvorsteher übertragen. *
+1a
 
-Die Ermächtigung gemäss Absatz 1 gilt nicht für die Ausdehnung oder Einschränkung des Jahresarbeitszeitsaldos (Art. 129 Abs. 1 PV) von Personen,
-die den Amtsvorsteherinnen oder -vorstehern direkt unterstellt sind. Über entsprechende Anträge der Ämter entscheidet die Generalsekretärin oder der Generalsekretär.
+Die Amtsvorsteherinnen und Amtsvorsteher können ihre Befugnisse nach Absatz 1 in einem Amtsreglement an Vorsteherinnen und Vorsteher von Abteilungen oder Geschäftsbereichen übertragen. Das Amtsreglement ist von der Finanzdirektorin oder dem Finanzdirektor zu genehmigen. *
+1b
+
+Wo die Personalverordnung die Zuständigkeit der Amtsvorsteherinnen und
+Amtsvorsteher vorsieht, können diese ihre Befugnisse in einem Amtsreglement
+an Vorsteherinnen und Vorsteher von Abteilungen oder Geschäftsbereichen übertragen. Das Amtsreglement ist von der Finanzdirektorin oder dem Finanzdirektor zu genehmigen. *
+2
 3
+
+…*
 
 Die Ämter legen Anträge zur Einreihung einer neu geschaffenen Stelle in die
 Gehaltsklassen oder zur Veränderung einer Einreihung (Art. 42 und 43 PV)
@@ -180,6 +186,13 @@ Beschluss
 17.12.2008
 17.12.2008
 17.12.2008
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
 
 Inkrafttreten
 01.02.1998
@@ -192,6 +205,13 @@ Inkrafttreten
 01.02.2009
 01.02.2009
 01.02.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -204,6 +224,13 @@ Erlasstitel
 Ingress
 Art. 3 Abs. 4
 Art. 4
+Ingress
+Art. 3 Abs. 4, c
+Art. 3 Abs. 4, d
+Art. 4 Abs. 1
+Art. 4 Abs. 1a
+Art. 4 Abs. 1b
+Art. 4 Abs. 2
 
 Änderung
 Erstfassung
@@ -216,6 +243,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
 
 BAG-Fundstelle
 98-3
@@ -228,6 +262,13 @@ BAG-Fundstelle
 09-13
 09-13
 09-13
+20-112
+20-112
+20-112
+20-112
+20-112
+20-112
+20-112
 
 152.221.171.1
 
@@ -238,9 +279,16 @@ Element
 Erlass
 Erlasstitel
 Ingress
+Ingress
 Art. 3 Abs. 3
 Art. 3 Abs. 4
+Art. 3 Abs. 4, c
+Art. 3 Abs. 4, d
 Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 1a
+Art. 4 Abs. 1b
+Art. 4 Abs. 2
 Art. 5 Abs. 1
 Art. 5 Abs. 1, a
 Art. 6 Abs. 1, a
@@ -250,9 +298,16 @@ Beschluss
 27.11.1997
 17.12.2008
 17.12.2008
+28.10.2020
 21.01.2005
 17.12.2008
+28.10.2020
+28.10.2020
 17.12.2008
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
 21.01.2005
 21.01.2005
 21.01.2005
@@ -262,9 +317,16 @@ Inkrafttreten
 01.02.1998
 01.02.2009
 01.02.2009
+01.01.2021
 01.04.2005
 01.02.2009
+01.01.2021
+01.01.2021
 01.02.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.04.2005
 01.04.2005
 01.04.2005
@@ -278,6 +340,13 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -286,9 +355,16 @@ BAG-Fundstelle
 98-3
 09-13
 09-13
+20-112
 05-10
 09-13
+20-112
+20-112
 09-13
+20-112
+20-112
+20-112
+20-112
 05-10
 05-10
 05-10
