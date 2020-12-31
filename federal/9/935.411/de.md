@@ -5,502 +5,302 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/451"
 title: "Verordnung vom 24. Juni 2015 über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (VPS)"
 short: "VPS"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/451/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-451-20150901-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/451/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-451-20210101-de-xml-9.xml"
+format: "akn"
 ---
 
-Verordnung
-über die im Ausland erbrachten privaten
-Sicherheitsdienstleistungen
-
 935.411
+
+Verordnung<br>über die im Ausland erbrachten privaten <br>Sicherheitsdienstleistungen
 
 (VPS)
-vom 24. Juni 2015 (Stand am 1. September 2015)
+
+vom 24. Juni 2015 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 17 und 38 des Bundesgesetzes vom 27. September 20131
-über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS),
+
+gestützt auf die Artikel 17 und 38 des Bundesgesetzes vom 27. September 2013[^1] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Komplexes Umfeld
+###### Art. 1 Komplexes Umfeld
 
-1 «Komplexes Umfeld» bezeichnet ein Gebiet:
+<sup>1</sup>
 
-a.
+«Komplexes Umfeld» bezeichnet ein Gebiet:
 
-das entweder durch Unruhen oder durch eine Instabilität aufgrund von Naturkatastrophen oder bewaffneten Konflikten im Sinne der Genfer Konventionen2 und der Zusatzprotokolle I und II3 in Mitleidenschaft gezogen wurde
-oder immer noch wird;
+- a. das entweder durch Unruhen oder durch eine Instabilität aufgrund von Naturkatastrophen oder bewaffneten Konflikten im Sinne der Genfer Konventionen[^2] und der Zusatzprotokolle I und II[^3] in Mitleidenschaft gezogen wurde oder immer noch wird;
+- b. in dem rechtsstaatliche Strukturen erheblich beschädigt sind; und
+- c. in dem die staatlichen Behörden der Situation nicht mehr oder nur noch in begrenztem Umfang gewachsen sind.
 
-b.
+<sup>2</sup> Setzt der Bund ein Unternehmen zur Wahrnehmung von Schutzaufgaben in einem Gebiet ein, das kein komplexes Umfeld nach Absatz 1 ist, so ist die Verordnung vom 24. Juni 2015[^4] über den Einsatz von Sicherheitsunternehmen anwendbar.
 
-in dem rechtsstaatliche Strukturen erheblich beschädigt sind; und
+###### Art. 1a[^5] Operationelle und logistische Unterstützung von Streit- oder Sicherheitskräften
 
-c.
+<sup>1</sup> Als operationelle Unterstützung von Streit- oder Sicherheitskräften gelten Tätigkeiten, die ein Unternehmen zugunsten von diesen in Zusammenhang mit deren Kernaufgaben im Rahmen von laufenden oder geplanten Einsätzen erbringt.
 
-in dem die staatlichen Behörden der Situation nicht mehr oder nur noch in
-begrenztem Umfang gewachsen sind.
+<sup>2</sup>
 
-2 Setzt der Bund ein Unternehmen zur Wahrnehmung von Schutzaufgaben in einem
+Als logistische Unterstützung von Streit- oder Sicherheitskräften gelten Tätigkeiten, die ein Unternehmen zugunsten von diesen in engem Zusammenhang mit deren Kernaufgaben erbringt, insbesondere:
 
-Gebiet ein, das kein komplexes Umfeld nach Absatz 1 ist, so ist die Verordnung
-vom 24. Juni 20154 über den Einsatz von Sicherheitsunternehmen anwendbar.
-Art. 2
+- a. die Wartung, die Reparatur oder die Aufwertung von Kriegsmaterial nach dem Kriegsmaterialgesetz vom 13. Dezember 1996[^6] (KMG) oder von Gütern nach dem Güterkontrollgesetz vom 13. Dezember 1996[^7] (GKG);
+- b. die Umwandlung von Gütern in Kriegsmaterial nach dem KMG oder in Güter nach dem GKG;
+- c. der Aufbau, der Betrieb oder die Instandhaltung von Infrastruktur;
+- d. das Versorgungsmanagement;
+- e. der Transport, die Lagerung oder der Umschlag von Kriegsmaterial nach dem KMG oder von besonderen militärischen Gütern nach dem GKG;
+- f. der Transport von Angehörigen von Streit- oder Sicherheitskräften.
 
-Beitritt zum internationalen Verhaltenskodex für private
-Sicherheitsdienstleister
+###### Art. 1b[^8] Betrieb und Wartung von Waffensystemen
 
-Als dem internationalen Verhaltenskodex für private Sicherheitsdienstleister (Verhaltenskodex) in seiner Fassung vom 9. November 2010 beigetreten gelten Unternehmen, die Mitglied der Vereinigung des internationalen Verhaltenskodex für
-private Sicherheitsdienstleister (ICoCA)5 sind.
+<sup>1</sup> Als Betrieb von Waffensystemen gilt die Bedienung von Kriegsmaterial nach dem KMG[^9] im Hinblick auf Übungen von Streit- oder Sicherheitskräften.
 
-AS 2015 2423
-1
-SR 935.41
-2
-SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
-3
-SR 0.518.521; 0.518.522
-4
-SR 124
-5
-Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter
-folgender Internetadresse abgerufen werden: www.icoc-psp.org
+<sup>2</sup> Als Wartung von Waffensystemen gilt die Instandhaltung oder die Reparatur von Kriegsmaterial nach dem KMG zugunsten von Streit- oder Sicherheitskräften.
 
-1
+###### Art. 1c[^10] Beratung und Ausbildung von Angehörigen von Streit- oder Sicherheitskräften
 
-935.411
+<sup>1</sup> Als Beratung von Angehörigen von Streit- oder Sicherheitskräften gilt die technische, taktische oder strategische Beratung von Angehörigen von Streit- oder Sicherheitskräften im engen Zusammenhang mit deren Kernaufgaben.
 
-Dienstleistungsgewerbe
+<sup>2</sup> Als Ausbildung von Angehörigen von Streit- oder Sicherheitskräften gilt die Instruktion oder das Training technischer, taktischer oder strategischer Art von Angehörigen von Streit- oder Sicherheitskräften im engen Zusammenhang mit deren Kernaufgaben.
 
-2. Abschnitt: Verfahren
-Art. 3
+###### Art. 2 Beitritt zum internationalen Verhaltenskodex für private <br>Sicherheitsdienstleister
 
-Zuständige Behörde
+Als dem internationalen Verhaltenskodex für private Sicherheitsdienstleister (Verhaltenskodex) in seiner Fassung vom 9. November 2010 beigetreten gelten Unternehmen, die Mitglied der Vereinigung des internationalen Verhaltenskodex für private Sicherheitsdienstleister (ICoCA)[^11] sind.
 
-Zuständige Behörde ist die Politische Direktion des Eidgenössischen Departements
-für auswärtige Angelegenheiten (Politische Direktion).
-Art. 4
+# 2. Abschnitt: Verfahren
 
-Inhalt der Meldepflicht
+###### Art. 3 Zuständige Behörde
+
+Zuständige Behörde ist das Staatssekretariat des Eidgenössischen Departements für auswärtige Angelegenheiten (Staatssekretariat EDA)[^12].
+
+###### Art. 4 Inhalt der Meldepflicht
 
 Die Meldepflicht umfasst:
 
-2
+- a.
+  hinsichtlich der beabsichtigten Tätigkeit:
+  - 1. Art der Dienstleistung nach Artikel 4 Buchstaben a und b BPS,
+  - 2. die zur Erbringung der privaten Sicherheitsdienstleistung zum Einsatz kommenden Waffen und anderen Mittel,
+  - 3. Umfang und Dauer des Einsatzes sowie Zahl der eingesetzten Personen,
+  - 4. Ort, an welchem die Tätigkeit ausgeübt wird,
+  - 5. besondere Risiken, welche die Tätigkeit mit sich bringt;
+- b.
+  hinsichtlich des Unternehmens:
+  - 1. Firmenname, Sitz und Rechtsform sowie, falls vorhanden, Handelsregisterauszug,
+  - 2. Zweck, Geschäftsbereiche, Einsatzgebiete im Ausland und hauptsächliche Kundenkategorien,
+  - 3. Nachweis des Beitritts zum Verhaltenskodex,
+  - 4. Name, Vorname, Geburtsdatum, Nationalität und Wohnsitzbescheinigung der Mitglieder der Geschäftsleitung und der Aufsichtsorgane,
+  - 5. Massnahmen zur Aus- und Weiterbildung des Personals,
+  - 6. internes System zur Kontrolle des Personals;
+- c.
+  hinsichtlich der Personen, die im Unternehmen oder für dieses Führungsaufgaben wahrnehmen oder die im Rahmen ihrer Tätigkeit für das Unternehmen eine Waffe tragen dürfen:
+  - 1. Name, Vorname, Geburtsdatum, Nationalität und Wohnsitzbescheinigung,
+  - 2. Überprüfung des guten Rufs,
+  - 3. nach dem einschlägigen Recht erforderliche Bewilligungen für die Ausfuhr, das Tragen und die Verwendung von Waffen, Waffenzubehör und Munition,
+  - 4. Aus- und Weiterbildung in den Bereichen Grundrechte und humanitäres Völkerrecht,
+  - 5. Aus- und Weiterbildung zum Einsatz von Waffen und Hilfsmitteln sowie zur Anwendung von polizeilichem Zwang und polizeilichen Massnahmen.
 
-a.
+###### Art. 5 Pflicht zur Meldung der Identität
 
-hinsichtlich der beabsichtigten Tätigkeit:
-1. Art der Dienstleistung nach Artikel 4 Buchstaben a und b BPS,
-2. die zur Erbringung der privaten Sicherheitsdienstleistung zum Einsatz
-kommenden Waffen und anderen Mittel,
-3. Umfang und Dauer des Einsatzes sowie Zahl der eingesetzten Personen,
-4. Ort, an welchem die Tätigkeit ausgeübt wird,
-5. besondere Risiken, welche die Tätigkeit mit sich bringt;
+Das Unternehmen informiert das Staatssekretariat EDA über die Identität der Auftraggeberin oder des Auftraggebers oder der Empfängerin oder des Empfängers einer Dienstleistung nach Artikel 4 Buchstaben a und b BPS, wenn es sich dabei handelt um:
 
-b.
+- a. einen fremden Staat oder seine Organe;
+- b. eine internationale Organisation oder ihre Organe;
+- c. eine Gruppierung, die sich als Regierung oder als staatliches Organ betrachtet, oder ihre Organe;
+- d. eine an einem bewaffneten Konflikt im Sinne der Genfer Konventionen[^13] und der Zusatzprotokolle I und II[^14] teilnehmende organisierte bewaffnete Gruppierung oder deren Einheiten;
+- e. eine hohe Repräsentantin oder einen hohen Repräsentanten eines fremden Staates oder einer internationalen Organisation, eine Führungsperson oder ein hohes Kadermitglied einer Gruppierung nach den Buchstaben c und d, unabhängig davon, ob die betreffende Person in Ausübung ihrer Aufgaben oder als Privatperson handelt.
 
-hinsichtlich des Unternehmens:
-1. Firmenname, Sitz und Rechtsform sowie, falls vorhanden, Handelsregisterauszug,
-2. Zweck, Geschäftsbereiche, Einsatzgebiete im Ausland und hauptsächliche Kundenkategorien,
-3. Nachweis des Beitritts zum Verhaltenskodex,
-4. Name, Vorname, Geburtsdatum, Nationalität und Wohnsitzbescheinigung der Mitglieder der Geschäftsleitung und der Aufsichtsorgane,
-5. Massnahmen zur Aus- und Weiterbildung des Personals,
-6. internes System zur Kontrolle des Personals;
+###### Art. 6 Meldung bei einer privaten Sicherheitsdienstleistung <br>in standardisierter Form
 
-c.
+Hat ein Unternehmen eine private Sicherheitsdienstleistung nach Artikel 4 Buchstabe a Ziffer 1 oder 2 BPS gemeldet und beabsichtigt es, diese Dienstleistung in standardisierter Form zugunsten ähnlicher Empfängerinnen und Empfänger in gleichen Verhältnissen zu erbringen, so meldet es dem Staatssekretariat EDA den Abschluss jedes neuen Vertrags und erklärt, dass die darin vereinbarte Dienstleistung in standardisierter Form erfolgt.
 
-hinsichtlich der Personen, die im Unternehmen oder für dieses Führungsaufgaben wahrnehmen oder die im Rahmen ihrer Tätigkeit für das Unternehmen eine Waffe tragen dürfen:
-1. Name, Vorname, Geburtsdatum, Nationalität und Wohnsitzbescheinigung,
-2. Überprüfung des guten Rufs,
-3. nach dem einschlägigen Recht erforderliche Bewilligungen für die Ausfuhr, das Tragen und die Verwendung von Waffen, Waffenzubehör und
-Munition,
-4. Aus- und Weiterbildung in den Bereichen Grundrechte und humanitäres
-Völkerrecht,
-5. Aus- und Weiterbildung zum Einsatz von Waffen und Hilfsmitteln
-sowie zur Anwendung von polizeilichem Zwang und polizeilichen
-Massnahmen.
+###### Art. 7 Meldung bei Weiterführung der gleichen Tätigkeit
 
-Im Ausland erbrachte private Sicherheitsdienstleistungen. V
+Beabsichtigt ein Unternehmen, eine Tätigkeit, die es gemeldet hat, in gleicher Weise weiterzuführen, und treffen die von ihm nach Artikel 4 gelieferten Informationen nach wie vor zu, so bestätigt das Unternehmen dem Staatssekretariat EDA die Übereinstimmung der beabsichtigten Tätigkeit mit der gemeldeten Tätigkeit.
 
-Art. 5
+###### Art. 8 Beschleunigtes Verfahren
 
-935.411
+Muss eine private Sicherheitsdienstleistung nach Artikel 4 Buchstabe a Ziffern 1–3 BPS in einer Notsituation erbracht werden, so teilt das Staatssekretariat EDA dem Unternehmen nach Möglichkeit innerhalb von zwei Arbeitstagen nach Eingang der Meldung mit, ob das Prüfverfahren eingeleitet wird.
 
-Pflicht zur Meldung der Identität
+###### Art. 8a[^15] Meldepflicht im Zusammenhang mit Kriegsmaterial nach dem KMG oder Gütern nach dem GKG
 
-Das Unternehmen informiert die Politische Direktion über die Identität der Auftraggeberin oder des Auftraggebers oder der Empfängerin oder des Empfängers einer
-Dienstleistung nach Artikel 4 Buchstaben a und b BPS, wenn es sich dabei handelt
-um:
-a.
+<sup>1</sup> Führt ein Unternehmen Kriegsmaterial im Einklang mit dem KMG[^16] oder Güter im Einklang mit dem GKG[^17] aus und nimmt es in einem engen Zusammenhang damit eine Wartung, eine Instandhaltung oder eine Reparatur vor, so ist das Unternehmen nicht verpflichtet, diese Tätigkeiten zu melden, sofern die Ausfuhr im Zeitpunkt der Ausübung der Tätigkeiten nach wie vor zulässig wäre.
 
-einen fremden Staat oder seine Organe;
+<sup>2</sup> Führt ein Unternehmen Kriegsmaterial im Einklang mit dem KMG oder Güter im Einklang mit dem GKG aus und führt es in einem engen Zusammenhang damit eine Beratung oder Ausbildung zum Zweck der Wartung, der Instandhaltung, der Reparatur, der Entwicklung, der Herstellung oder der Verwendung davon durch, so ist das Unternehmen nicht verpflichtet, diese Tätigkeiten zu melden, sofern die Ausfuhr im Zeitpunkt der Ausübung der Tätigkeiten nach wie vor zulässig wäre.
 
-b.
+<sup>3</sup> Überträgt ein Unternehmen Immaterialgüter einschliesslich Knowhow oder Rechte daran im Einklang mit dem KMG und führt es in einem engen Zusammenhang damit eine Beratung oder Ausbildung zum Zweck der Wartung, der Instandhaltung, der Reparatur, der Entwicklung, der Herstellung oder der Verwendung durch, so ist das Unternehmen nicht verpflichtet, diese Tätigkeiten zu melden, sofern die Übertragung im Zeitpunkt der Ausübung der Tätigkeiten nach wie vor zulässig wäre.
 
-eine internationale Organisation oder ihre Organe;
+<sup>4</sup> Dieser Artikel ist nicht anwendbar, wenn es sich bei der Tätigkeit um eine operationelle Unterstützung handelt.
 
-c.
+###### Art. 8b[^18] Entscheid im Prüfverfahren
 
-eine Gruppierung, die sich als Regierung oder als staatliches Organ betrachtet, oder ihre Organe;
+<sup>1</sup> Das Staatssekretariat EDA entscheidet über ein mögliches Verbot der gemeldeten Tätigkeit im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO) und der zuständigen Stelle des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) nach Anhörung des Nachrichtendienstes des Bundes.
 
-d.
+<sup>2</sup> Kommt zwischen dem Staatssekretariat EDA, dem SECO und der zuständigen Stelle des VBS keine Einigung zustande oder stellen sie fest, dass die gemeldete Tätigkeit von erheblicher aussen- oder sicherheitspolitischer Tragweite ist, so legt das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) den zu beurteilenden Fall dem Bundesrat zum Entscheid vor.
 
-eine an einem bewaffneten Konflikt im Sinne der Genfer Konventionen6 und
-der Zusatzprotokolle I und II7 teilnehmende organisierte bewaffnete Gruppierung oder deren Einheiten;
+<sup>3</sup> Die beteiligten Behörden können in Fällen von geringer Bedeutung oder bei Vorliegen von Präzedenzentscheiden auf eine gemeinsame Behandlung verzichten und das Staatssekretariat EDA ermächtigen, allein zu entscheiden.
 
-e.
+###### Art. 9 Austritt oder Ausschluss aus der ICoCA
 
-eine hohe Repräsentantin oder einen hohen Repräsentanten eines fremden
-Staates oder einer internationalen Organisation, eine Führungsperson oder
-ein hohes Kadermitglied einer Gruppierung nach den Buchstaben c und d,
-unabhängig davon, ob die betreffende Person in Ausübung ihrer Aufgaben
-oder als Privatperson handelt.
+<sup>1</sup> Tritt ein Unternehmen aus der ICoCA aus oder beschliesst die ICoCA seinen Ausschluss, so teilt das Unternehmen dies dem Staatssekretariat EDA ohne Verzug unter Angabe der Gründe mit.
 
-Art. 6
+<sup>2</sup> Schliessen die Gründe, die zum Austritt oder zum Ausschluss des Unternehmens aus der ICoCA geführt haben, einen erneuten Beitritt nicht von vornherein aus, so fordert das Staatssekretariat EDA das Unternehmen auf, innerhalb von sechs Monaten die für einen erneuten Beitritt notwendigen Schritte zu unternehmen.
 
-Meldung bei einer privaten Sicherheitsdienstleistung
-in standardisierter Form
+<sup>3</sup> Tritt das Unternehmen der ICoCA nicht innerhalb der in Absatz 2 vorgesehenen Frist wieder bei, so verbietet das Staatssekretariat EDA dessen Tätigkeit ganz oder teilweise.
 
-Hat ein Unternehmen eine private Sicherheitsdienstleistung nach Artikel 4 Buchstabe a Ziffer 1 oder 2 BPS gemeldet und beabsichtigt es, diese Dienstleistung in
-standardisierter Form zugunsten ähnlicher Empfängerinnen und Empfänger in
-gleichen Verhältnissen zu erbringen, so meldet es der Politischen Direktion den
-Abschluss jedes neuen Vertrags und erklärt, dass die darin vereinbarte Dienstleistung in standardisierter Form erfolgt.
-Art. 7
+###### Art. 10 Gebührenbemessung
 
-Meldung bei Weiterführung der gleichen Tätigkeit
+<sup>1</sup> Die Gebühr bemisst sich nach dem Zeitaufwand.
 
-Beabsichtigt ein Unternehmen, eine Tätigkeit, die es gemeldet hat, in gleicher Weise
-weiterzuführen, und treffen die von ihm nach Artikel 4 gelieferten Informationen
-nach wie vor zu, so bestätigt das Unternehmen der Politischen Direktion die Übereinstimmung der beabsichtigten Tätigkeit mit der gemeldeten Tätigkeit.
-Art. 8
+<sup>2</sup> Es gilt ein Stundenansatz von 150–350 Franken. Dieser richtet sich namentlich nach der Funktion der oder des betreffenden Angestellten.
 
-Beschleunigtes Verfahren
+<sup>3</sup> Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 2004[^19].
 
-Muss eine private Sicherheitsdienstleistung nach Artikel 4 Buchstabe a Ziffern 1–3
-BPS in einer Notsituation erbracht werden, so teilt die Politische Direktion dem
-Unternehmen nach Möglichkeit innerhalb von zwei Arbeitstagen nach Eingang der
-Meldung mit, ob das Prüfverfahren eingeleitet wird.
+# 3. Abschnitt: Kontrolle
 
-6
-7
+###### Art. 11 Dokumentationspflicht
 
-SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
-SR 0.518.521; 0.518.522
+<sup>1</sup>
 
-3
+Das Unternehmen ist verpflichtet, seine Tätigkeiten zu dokumentieren. Es muss in der Lage sein, dem Staatssekretariat EDA jederzeit folgende Informationen und Unterlagen zur Verfügung zu stellen:
 
-935.411
-Art. 9
+- a. Identität und Adresse der Auftraggeberin oder des Auftraggebers, der Erbringerin oder des Erbringers sowie der Empfängerin oder des Empfängers der Dienstleistung;
+- b. Doppel des mit der Auftraggeberin oder dem Auftraggeber abgeschlossenen Vertrags;
+- c. Identität der mit der Ausführung des Vertrags befassten Personen;
+- d. Angaben zu den eingesetzten Mitteln, insbesondere Waffen;
+- e. Belege zur Vertragserfüllung.
 
-Dienstleistungsgewerbe
+<sup>2</sup> Die Mitglieder der Geschäftsleitung bewahren die in Absatz 1 genannten Informationen und Dokumente während zehn Jahren auf. Diese Frist endet nicht mit der Aufgabe der Geschäftstätigkeit.
 
-Austritt oder Ausschluss aus der ICoCA
+###### Art. 12 Bearbeiten von Personendaten
 
-1 Tritt ein Unternehmen aus der ICoCA aus oder beschliesst die ICoCA seinen
+<sup>1</sup>
 
-Ausschluss, so teilt das Unternehmen dies der Politischen Direktion ohne Verzug
-unter Angabe der Gründe mit.
-2 Schliessen die Gründe, die zum Austritt oder zum Ausschluss des Unternehmens
+Zur Wahrnehmung seiner gesetzlichen Aufgaben ist das Staatssekretariat EDA befugt, besonders schützenswerte Personendaten zu administrativen oder strafrechtlichen Verfolgungen und Sanktionen sowie andere Personendaten zu bearbeiten, wenn diese die folgenden Personen betreffen:
 
-aus der ICoCA geführt haben, einen erneuten Beitritt nicht von vornherein aus, so
-fordert die Politische Direktion das Unternehmen auf, innerhalb von sechs Monaten
-die für einen erneuten Beitritt notwendigen Schritte zu unternehmen.
-3 Tritt das Unternehmen der ICoCA nicht innerhalb der in Absatz 2 vorgesehenen
+- a. die Mitglieder der Geschäftsleitung und die Aufsichtsorgane;
+- b. das Personal des Unternehmens;
+- c. das betroffene Unternehmen;
+- d. die Auftraggeberin oder den Auftraggeber und die Empfängerin oder den Empfänger der Dienstleistung in den Schranken von Artikel 5.
 
-Frist wieder bei, so verbietet die Politische Direktion dessen Tätigkeit ganz oder
-teilweise.
-Art. 10
+<sup>2</sup>
 
-Gebührenbemessung
+Bearbeitet werden können die folgenden Personendaten:
 
-1 Die Gebühr bemisst sich nach dem Zeitaufwand.
-2 Es gilt ein Stundenansatz von 150–350 Franken. Dieser richtet sich namentlich
+- a. Name, Vorname, Geburtsdatum, Wohnsitz und Nationalität der betroffenen Person;
+- b. alle Personendaten des betroffenen Unternehmens;
+- c. alle die Geschäftstätigkeit des Unternehmens betreffenden Angaben.
 
-nach der Funktion der oder des betreffenden Angestellten.
-3 Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 20048.
+<sup>3</sup>
 
-3. Abschnitt: Kontrolle
-Art. 11
+Das Staatssekretariat EDA ist ausserdem befugt, die folgenden besonders schützenswerten Personendaten zu administrativen oder strafrechtlichen Verfolgungen und Sanktionen zu bearbeiten:
 
-Dokumentationspflicht
+- a. Name, Vorname, Geburtsdatum, Wohnsitz und Nationalität der betroffenen Person;
+- b. Identität des betroffenen Unternehmens;
+- c. der betroffenen Person vorgeworfene Straftat;
+- d. Angaben zur Art des Verfahrens;
+- e. Bezeichnung der betroffenen Behörden;
+- f. Kopie des Urteils sowie alle anderen mit dem Urteil zusammenhängenden Informationen.
 
-1 Das Unternehmen ist verpflichtet, seine Tätigkeiten zu dokumentieren. Es muss in
+<sup>4</sup> Personendaten und besonders schützenswerte Personendaten werden 15 Jahre nach der letzten Bearbeitung dem Bundesarchiv zur Archivierung angeboten (Art. 21 des BG vom 19. Juni 1992[^20] über den Datenschutz).
 
-der Lage sein, der Politischen Direktion jederzeit folgende Informationen und Unterlagen zur Verfügung zu stellen:
-a.
+# 4. Abschnitt: Amtshilfe innerhalb der Schweiz
 
-Identität und Adresse der Auftraggeberin oder des Auftraggebers, der Erbringerin oder des Erbringers sowie der Empfängerin oder des Empfängers
-der Dienstleistung;
+###### Art. 13
 
-b.
+<sup>1</sup>
 
-Doppel des mit der Auftraggeberin oder dem Auftraggeber abgeschlossenen
-Vertrags;
+Das Staatssekretariat EDA gibt den in Artikel 28 BPS genannten Behörden von Amtes wegen oder auf Verlangen folgende Informationen und Personendaten bekannt:
 
-c.
+- a.
+  hinsichtlich der beabsichtigten Tätigkeit:
+  - 1. Art der Dienstleistung nach Artikel 4 Buchstaben a und b BPS,
+  - 2. Identität der Auftraggeberin oder des Auftraggebers und oder der Empfängerin oder des Empfängers der Dienstleistung in den Schranken von Artikel 5,
+  - 3. Ort im Ausland, an welchem die Tätigkeit ausgeübt wird;
+- b.
+  hinsichtlich des Unternehmens:
+  - 1. Firmenname, Sitz und Rechtsform sowie, falls vorhanden, Handelsregisterauszug,
+  - 2. Zweck, Geschäftsbereiche, Einsatzgebiete in Ausland und hauptsächliche Kundenkategorien,
+  - 3. Name, Vorname, Geburtsdatum, Nationalität und Wohnsitzbescheinigung der Mitglieder der Geschäftsleitung und der Aufsichtsorgane.
 
-Identität der mit der Ausführung des Vertrags befassten Personen;
+<sup>2</sup>
 
-d.
+Es gibt zudem den in Artikel 28 Absatz 2 Buchstaben c und d BPS genannten Behörden sowie den für die Wahrung der äusseren Sicherheit zuständigen Bundesbehörden (Art. 28 Abs. 2 Bst. e BPS) von Amtes wegen oder auf Verlangen folgende besonders schützenswerte Personendaten bekannt:
 
-Angaben zu den eingesetzten Mitteln, insbesondere Waffen;
+- a. Name, Vorname, Geburtsdatum, Wohnsitz und Nationalität der betroffenen Person;
+- b. Identität des betroffenen Unternehmens;
+- c. der betroffenen Person vorgeworfene Straftat;
+- d. Angaben zur Art des Verfahrens;
+- e. Bezeichnung der betroffenen Behörden;
+- f. Kopie des Urteils sowie alle anderen mit dem Urteil zusammenhängenden Informationen.
 
-e.
+# 5. Abschnitt: Einsatz von Sicherheitsunternehmen für Schutzaufgaben im Ausland durch Bundesbehörden
 
-Belege zur Vertragserfüllung.
+###### Art. 14 Inhalt des Vertrags
 
-2 Die Mitglieder der Geschäftsleitung bewahren die in Absatz 1 genannten Infor-
+<sup>1</sup>
 
-mationen und Dokumente während zehn Jahren auf. Diese Frist endet nicht mit der
-Aufgabe der Geschäftstätigkeit.
+Der Vertrag mit dem Unternehmen verpflichtet dieses insbesondere zur:
 
-8
+- a. Erteilung von Auskünften über den Stand der Vertragserfüllung auf Ersuchen der einsetzenden Behörde;
+- b. Offenlegung der Identität des eingesetzten Personals gegenüber der einsetzenden Behörde;
+- c. Erstellung eines Tätigkeitsberichts zuhanden der einsetzenden Behörde;
+- d. sofortigen Auswechslung von Personal, das nicht über die erforderlichen Kenntnisse verfügt oder die Erfüllung des Vertrags beeinträchtigt;
+- e. sofortigen Meldung an die einsetzende Behörde von Umständen, welche die Erfüllung des Vertrags beeinträchtigen könnten;
+- f. sofortigen Meldung an die einsetzende Behörde von Vorfällen, bei denen das Personal polizeilichen Zwang oder polizeiliche Massnahmen nach Artikel 35 BPS angewendet oder in einer Notwehr- oder Notstandssituation gehandelt hat;
+- g. sofortigen Meldung an die einsetzende Behörde, dass die Anforderungen an das Unternehmen oder an die Ausbildung nicht mehr erfüllt sind.
 
-4
+<sup>2</sup>
 
-SR 172.041.1
+Er enthält zudem:
 
-Im Ausland erbrachte private Sicherheitsdienstleistungen. V
+- a. die Angaben nach den Artikeln 34 Absatz 2 und 35 BPS;
+- b. eine Konventionalstrafe für den Fall seiner Nichterfüllung.
 
-Art. 12
+###### Art. 15 Mustervertrag
 
-935.411
+<sup>1</sup> Das EDA erarbeitet einen Mustervertrag.[^21]
 
-Bearbeiten von Personendaten
+<sup>2</sup> Der Mustervertrag ist online zugänglich.
 
-1 Zur Wahrnehmung ihrer gesetzlichen Aufgaben ist die Politische Direktion befugt,
+###### Art. 16 Mitteilung
 
-besonders schützenswerte Personendaten zu administrativen oder strafrechtlichen
-Verfolgungen und Sanktionen sowie andere Personendaten zu bearbeiten, wenn
-diese die folgenden Personen betreffen:
-a.
+Die einsetzende Behörde übermittelt dem Staatssekretariat EDA und der oder dem Sicherheitsbeauftragten ihres Departements eine Kopie des mit dem Unternehmen abgeschlossenen Vertrags und informiert diese über allfällige Probleme im Zusammenhang mit der Vertragserfüllung.
 
-die Mitglieder der Geschäftsleitung und die Aufsichtsorgane;
+###### Art. 17 Unterstützung durch das EDA
 
-b.
+In Regionen, in denen kein Unternehmen verfügbar ist, das der ICoCA beigetreten ist, setzt sich das EDA dafür ein, dass Unternehmen dieser Vereinigung beitreten.
 
-das Personal des Unternehmens;
+# 6. Abschnitt: Schlussbestimmungen
 
-c.
+###### Art. 18 Übergangsbestimmung
 
-das betroffene Unternehmen;
+Die einsetzende Behörde passt laufende Verträge, welche die Anforderungen des BPS nicht erfüllen, bis zum 1. September 2018 an.
 
-d.
-
-die Auftraggeberin oder den Auftraggeber und die Empfängerin oder den
-Empfänger der Dienstleistung in den Schranken von Artikel 5.
-
-2 Bearbeitet werden können die folgenden Personendaten:
-
-a.
-
-Name, Vorname, Geburtsdatum, Wohnsitz und Nationalität der betroffenen
-Person;
-
-b.
-
-alle Personendaten des betroffenen Unternehmens;
-
-c.
-
-alle die Geschäftstätigkeit des Unternehmens betreffenden Angaben.
-
-3 Die Politische Direktion ist ausserdem befugt, die folgenden besonders schützens-
-
-werten Personendaten zu administrativen oder strafrechtlichen Verfolgungen und
-Sanktionen zu bearbeiten:
-a.
-
-Name, Vorname, Geburtsdatum, Wohnsitz und Nationalität der betroffenen
-Person;
-
-b.
-
-Identität des betroffenen Unternehmens;
-
-c.
-
-der betroffenen Person vorgeworfene Straftat;
-
-d.
-
-Angaben zur Art des Verfahrens;
-
-e.
-
-Bezeichnung der betroffenen Behörden;
-
-f.
-
-Kopie des Urteils sowie alle anderen mit dem Urteil zusammenhängenden
-Informationen.
-
-4 Personendaten und besonders schützenswerte Personendaten werden 15 Jahre nach
-
-der letzten Bearbeitung dem Bundesarchiv zur Archivierung angeboten (Art. 21 des
-BG vom 19. Juni 19929 über den Datenschutz).
-
-4. Abschnitt: Amtshilfe innerhalb der Schweiz
-Art. 13
-1 Die Politische Direktion gibt den in Artikel 28 BPS genannten Behörden von
-
-Amtes wegen oder auf Verlangen folgende Informationen und Personendaten bekannt:
-9
-
-SR 235.1
-
-5
-
-935.411
-
-Dienstleistungsgewerbe
-
-a.
-
-hinsichtlich der beabsichtigten Tätigkeit:
-1. Art der Dienstleistung nach Artikel 4 Buchstaben a und b BPS,
-2. Identität der Auftraggeberin oder des Auftraggebers und oder der Empfängerin oder des Empfängers der Dienstleistung in den Schranken von
-Artikel 5,
-3. Ort im Ausland, an welchem die Tätigkeit ausgeübt wird;
-
-b.
-
-hinsichtlich des Unternehmens:
-1. Firmenname, Sitz und Rechtsform sowie, falls vorhanden, Handelsregisterauszug,
-2. Zweck, Geschäftsbereiche, Einsatzgebiete in Ausland und hauptsächliche Kundenkategorien,
-3. Name, Vorname, Geburtsdatum, Nationalität und Wohnsitzbescheinigung der Mitglieder der Geschäftsleitung und der Aufsichtsorgane.
-
-2 Sie gibt zudem den in Artikel 28 Absatz 2 Buchstaben c und d BPS genannten
-
-Behörden sowie den für die Wahrung der äusseren Sicherheit zuständigen Bundesbehörden (Art. 28 Abs. 2 Bst. e BPS) von Amtes wegen oder auf Verlangen folgende besonders schützenswerte Personendaten bekannt:
-a.
-
-Name, Vorname, Geburtsdatum, Wohnsitz und Nationalität der betroffenen
-Person;
-
-b.
-
-Identität des betroffenen Unternehmens;
-
-c.
-
-der betroffenen Person vorgeworfene Straftat;
-
-d.
-
-Angaben zur Art des Verfahrens;
-
-e.
-
-Bezeichnung der betroffenen Behörden;
-
-f.
-
-Kopie des Urteils sowie alle anderen mit dem Urteil zusammenhängenden
-Informationen.
-
-5. Abschnitt:
-Einsatz von Sicherheitsunternehmen für Schutzaufgaben im Ausland
-durch Bundesbehörden
-Art. 14
-
-Inhalt des Vertrags
-
-1 Der Vertrag mit dem Unternehmen verpflichtet dieses insbesondere zur:
-
-6
-
-a.
-
-Erteilung von Auskünften über den Stand der Vertragserfüllung auf Ersuchen der einsetzenden Behörde;
-
-b.
-
-Offenlegung der Identität des eingesetzten Personals gegenüber der einsetzenden Behörde;
-
-c.
-
-Erstellung eines Tätigkeitsberichts zuhanden der einsetzenden Behörde;
-
-d.
-
-sofortigen Auswechslung von Personal, das nicht über die erforderlichen
-Kenntnisse verfügt oder die Erfüllung des Vertrags beeinträchtigt;
-
-Im Ausland erbrachte private Sicherheitsdienstleistungen. V
-
-935.411
-
-e.
-
-sofortigen Meldung an die einsetzende Behörde von Umständen, welche die
-Erfüllung des Vertrags beeinträchtigen könnten;
-
-f.
-
-sofortigen Meldung an die einsetzende Behörde von Vorfällen, bei denen
-das Personal polizeilichen Zwang oder polizeiliche Massnahmen nach Artikel 35 BPS angewendet oder in einer Notwehr- oder Notstandssituation
-gehandelt hat;
-
-g.
-
-sofortigen Meldung an die einsetzende Behörde, dass die Anforderungen an
-das Unternehmen oder an die Ausbildung nicht mehr erfüllt sind.
-
-2 Er enthält zudem:
-
-a.
-
-die Angaben nach den Artikeln 34 Absatz 2 und 35 BPS;
-
-b.
-
-eine Konventionalstrafe für den Fall seiner Nichterfüllung.
-
-Art. 15
-
-Mustervertrag
-
-1 Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) erarbeitet
-
-einen Mustervertrag.
-2 Der Mustervertrag ist online zugänglich.
-
-Art. 16
-
-Mitteilung
-
-Die einsetzende Behörde übermittelt der Politischen Direktion und der oder dem
-Sicherheitsbeauftragten ihres Departements eine Kopie des mit dem Unternehmen
-abgeschlossenen Vertrags und informiert diese über allfällige Probleme im Zusammenhang mit der Vertragserfüllung.
-Art. 17
-
-Unterstützung durch das EDA
-
-In Regionen, in denen kein Unternehmen verfügbar ist, das der ICoCA beigetreten
-ist, setzt sich das EDA dafür ein, dass Unternehmen dieser Vereinigung beitreten.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 18
-
-Übergangsbestimmung
-
-Die einsetzende Behörde passt laufende Verträge, welche die Anforderungen des
-BPS nicht erfüllen, bis zum 1. September 2018 an.
-
-7
-
-935.411
-Art. 19
-
-Dienstleistungsgewerbe
-
-Inkrafttreten
+###### Art. 19 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2015 in Kraft.
 
-8
+[^1]: SR 935.41
+[^2]: SR 0.518.12;0.518.23;0.518.42;0.518.51
+[^3]: SR 0.518.521;0.518.522
+[^4]: SR 124
+[^5]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^6]: SR 514.51
+[^7]: SR 946.202
+[^8]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^9]: SR 514.51
+[^10]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^11]: Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter folgender Internetadresse abgerufen werden: www.icoc-psp.org
+[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Oktober 2015 (SR 170.512.1) auf den 1. Januar 2021 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^13]: SR 0.518.12;0.518.23;0.518.42;0.518.51
+[^14]: SR 0.518.521;0.518.522
+[^15]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^16]: SR 514.51
+[^17]: SR 946.202
+[^18]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^19]: SR 172.041.1
+[^20]: SR 235.1
+[^21]: Fassung gemäss Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).

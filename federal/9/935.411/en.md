@@ -2,507 +2,306 @@
 jurisdiction: "CH"
 sr: "935.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/451"
-title: "Verordnung vom 24. Juni 2015 über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (VPS)"
+title: "Ordinance of 24 June 2015 on Private Security Services provided Abroad (OPSA)"
+short: "OPSA"
 lang: "en"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/451/20150901/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-451-20150901-en-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/451/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2015-451-20210101-en-xml-9.xml"
+format: "akn"
 ---
 
 935.411
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Ordinance
-on Private Security Services
-provided Abroad
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Ordinance<br>on Private Security Services provided Abroad
+
 (OPSA)
-of 24 June 2015 (Status as of 1 September 2015)
+
+of 24 June 2015 (Status as of 1 January 2021)
 
 The Swiss Federal Council,
-based on the Article 17 and 38 of the Federal Act of 27 September 20131 on Private
-Security Services provided Abroad (PSSA),
+
+based on Articles 17 and 38 of the Federal Act of 27 September 2013[^1] <br>on Private Security Services provided Abroad (PSSA),
+
 ordains:
 
-Section 1: General Provisions
-Art. 1
+# Section 1 General Provisions
 
-Complex environment
+###### Art. 1 Complex environment
 
-1 A complex environment is any area:
+<sup>1</sup>
 
-a.
+A complex environment is any area:
 
-experiencing or recovering from unrest, or instability due to natural disaster
-or armed conflict in terms of the Geneva Conventions2 and Additional Protocols I and II3;
+- a. experiencing or recovering from unrest, or instability due to natural disaster or armed conflict in terms of the Geneva Conventions[^2] and Additional Protocols I and II[^3];
+- b. where the rule of law has been substantially undermined; and
+- c. in which the capacity of the state authority to handle the situation is limited or non-existent.
+- [tab] <sup>2</sup> If the Confederation contracts with a company for the performance of protection tasks in an area that is not a complex environment in terms of paragraph 1, the Ordinance of 24 June 2015[^4] on the Use of Private Security Companies applies.
 
-b.
+###### Art. 1a[^5] Operational and logistical support for armed or security forces
 
-where the rule of law has been substantially undermined; and
+<sup>1</sup> Operational support for armed or security forces comprises activities that a company carries out for the benefit of armed or security forces in connection with their core tasks as part of ongoing or planned operations.
 
-c.
+<sup>2</sup>
 
-in which the capacity of the state authority to handle the situation is limited
-or non-existent.
+Logistical support for armed or security forces comprise activities that a company carries out for the benefit of armed or security forces in close connection with their core tasks, in particular:
 
-2 If the Confederation contracts with a company for the performance of protection
+- a. servicing, repairing or upgrading war materiel pursuant to the War Materiel Act of 13 December 1996[^6] (WMA) or goods pursuant to the Goods Control Act of 13 December 1996[^7] (GCA);
+- b. converting goods into war materiel pursuant to the WMA or into goods pursuant to the GCA;
+- c. constructing, operating or maintaining infrastructure;
+- d. managing supplies;
+- e. transporting, storing or handling war materiel pursuant to the WMA or specific military goods pursuant to the GCA;
+- f. transporting members of armed or security forces.
 
-tasks in an area that is not a complex environment in terms of paragraph 1, the
-Ordinance of 24 June 20154 on the Use of Private Security Companies applies.
-Art. 2
+###### Art. 1b[^8] Operating and servicing weapons systems
 
-Accession to the International Code of Conduct for Private
-Security Service Providers
+<sup>1</sup> The operation of weapons systems comprises the use of war materiel pursuant to the WMA[^9] with a view to armed or security forces conducting exercises.
 
-Companies are deemed to have acceded to the International Code of Conduct for
-Private Security Service Providers (the Code of Conduct) in its version of 9 Novem-
+<sup>2</sup> The servicing of weapons systems comprises the maintenance or repair of war materiel pursuant to the WMA for the benefit of armed or security forces.
 
-AS 2015 2423
-1
-SR 935.41
-2
-SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
-3
-SR 0.518.521; 0.518.522
-4
-SR 124
+###### Art. 1c[^10] Advising and training members of armed or security forces
 
-1
+<sup>1</sup> Advising members of armed or security forces comprises the provision of technical, tactical or strategic advice to members of armed or security forces in close connection with their core tasks.
 
-935.411
+<sup>2</sup> Training members of armed or security forces comprises the technical, tactical or strategic instruction or training of members of armed or security forces in close connection with their core tasks.
 
-Service Industries
+###### Art. 2 Accession to the International Code of Conduct for Private Security Service Providers
 
-ber 2010 if they are members of the International Code of Conduct for Private
-Security Service Providers Association (ICoCA)5.
+Companies are deemed to have acceded to the International Code of Conduct for Private Security Service Providers (the Code of Conduct) in its version of 9 November 2010 if they are members of the International Code of Conduct for Private Security Service Providers Association (ICoCA)[^11].
 
-Section 2: Procedures
-Art. 3
+# Section 2 Procedures
 
-Competent authority
+###### Art. 3 Competent authority
 
-The competent authority is the Directorate of Political Affairs of the Federal Department of Foreign Affairs (Directorate of Political Affairs).
-Art. 4
+The competent authority is the State Secretariat of the Federal Department of Foreign Affairs (State Secretariat FDFA)[^12].
 
-Content of the declaration requirement
+###### Art. 4 Content of the declaration requirement
 
 The declaration requirement covers:
 
-5
+- a.
+  with regard to the intended activity:
+  - 1. the nature of the service under Article 4 letters a and b PSSA,
+  - 2. the weapons and other means used to provide the private security service,
+  - 3. the extent and duration of the operation and the number of persons deployed,
+  - 4. the place where the activity is carried out,
+  - 5. the special risks that the activity entails;
+- b.
+  with regard to the company:
+  - 1. the company name, registered office and legal form as well as, if available, an extract from the commercial register,
+  - 2. the objects, areas of business, areas of operation abroad and main categories of clients,
+  - 3. proof of accession to the Code of Conduct,
+  - 4. the name, first name, date of birth, nationality and certificate of residence of the members of the management and the supervisory bodies,
+  - 5. the measures taken for the basic and advanced training of personnel,
+  - 6. the internal control system for personnel;
+- c.
+  with regard to the persons who carry out management duties within the company or on its behalf or who are permitted to carry a weapon in the course of their activities for the company:
+  - 1. the name, first name, date of birth, nationality and certificate of residence,
+  - 2. confirmation of good character,
+  - 3. the required authorisation under the relevant law for exporting, carrying and using weapons, weapons accessories and ammunition,
+  - 4. basic and advanced training in the fields of fundamental rights and humanitarian international law,
+  - 5. basic and advanced training in the use of weapons and aids as well as the use of force and other police measures.
 
-2
+###### Art. 5 Requirement to report identity
 
-a.
+The company shall inform the State Secretariat FDFA of the identity of the principal or the recipient of a service under Article 4 letters a and b PSSA if the person or entity concerned is:
 
-with regard to the intended activity:
-1. the nature of the service under Article 4 letters a and b PSSA,
-2. the weapons and other means used to provide the private security service,
-3. the extent and duration of the operation and the number of persons deployed,
-4. the place where the activity is carried out,
-5. the special risks that the activity entails;
+- a. a foreign state or its institutions;
+- b. an international organisation or its institutions;
+- c. a group that regards itself as the government or as a state institution, or its institutions;
+- d. an organised armed group or its units participating in an armed conflict in terms of the Geneva Conventions[^13] and the Additional Protocols I and II[^14];
+- e. a high representative of a foreign state or of an international organisation, a leader or a senior executive of a group under letters c and d, irrespective of whether the person concerns acts in the course of their duties or as a private individual.
 
-b.
+###### Art. 6 Declaration in the case of a private security service in standardised form
 
-with regard to the company:
-1. the company name, registered office and legal form as well as, if available, an extract from the commercial register,
-2. the objects, areas of business, areas of operation abroad and main categories of clients,
-3. proof of accession to the Code of Conduct,
-4. the name, first name, date of birth, nationality and certificate of residence of the members of the management and the supervisory bodies,
-5. the measures taken for the basic and advanced training of personnel,
-6. the internal control system for personnel;
+Where a company has declared a private security service under Article 4 letter a number 1 or 2 PSSA and intends to provide this service in standardised form to similar recipients subject to the same conditions, it shall report the conclusion of each new contract to the State Secretariat FDFA and state that the service agreed therein will be provided in standardised form.
 
-c.
+###### Art. 7 Declaration when continuing the same activity
 
-with regard to the persons who carry out management duties within the
-company or on its behalf or who are permitted to carry a weapon in the
-course of their activities for the company:
-1. the name, first name, date of birth, nationality and certificate of residence,
-2. confirmation of good character,
-3. the required authorisation under the relevant law for exporting, carrying
-and using weapons, weapons accessories and ammunition,
+Where a company intends to continue to carry on an activity that it has declared in same manner, and if the information provided under Article 4 is still correct, so the company shall confirm to the State Secretariat FDFA that the intended activity corresponds to the reported activity.
 
-The international Code of Conduct for Private Security Service providers may be consulted at the following Internet address: www.icoc-psp.org
+###### Art. 8 Accelerated procedure
 
-Private Security Services provided Abroad. Ordinance
+Where a private security service under Article 4 letter a sections 1–3 PSSA must be provided in an emergency situation, the State Secretariat FDFA shall notify the company if possible within two working days of receipt of the declaration of whether the review procedure will be initiated.
 
-4.
-5.
+###### Art. 8a[^15] Reporting obligation in connection with war materiel pursuant to the WMA or goods pursuant to the GCA
 
-Art. 5
+<sup>1</sup> If a company exports war materiel pursuant to the WMA[^16] or goods pursuant to the GCA[^17] and if it subsequently carries out servicing, maintenance, or a repair in close connection therewith, the company is not obliged to report these activities provided the export would still be permitted at the time the activities are carried out.
 
-935.411
+<sup>2</sup> If a company war exports materiel pursuant to the WMA or goods pursuant to the GCA and if it subsequently provides advice or training in close connection therewith relating to the servicing, maintenance, repair, development, manufacture or use of the materiel, the company is not obliged to report these activities provided the export would still be permitted at the time the activities are carried out.
 
-basic and advanced training in the fields of fundamental rights and humanitarian international law,
-basic and advanced training in the use of weapons and aids as well as
-the use of force and other police measures.
-Requirement to report identity
+<sup>3</sup> If a company transfers intellectual property including knowhow or rights thereto pursuant to the WMA and if it subsequently provides advice or training in close connection therewith relating to servicing, maintenance, repair, development, manufacture or use, the company is not obliged to report these activities provided the transfer would still be permitted at the time the activities are carried out.
 
-The company shall inform the Directorate of Political Affairs of the identity of the
-principal or the recipient of a service under Article 4 letters a and b PSSA if the
-person or entity concerned is:
-a.
+<sup>4</sup> This Article does not apply if the activity constitutes operational support.
 
-a foreign state or its institutions;
+###### Art. 8b[^18] Decision in the review procedure
 
-b.
+<sup>1</sup> The State Secretariat FDFA shall decide on whether to prohibit the reported activity in agreement with the State Secretariat for Economic Affairs (SECO) and the responsible body at the Federal Department of Defence, Civil Protection and Sport (DDPS) after consulting the Federal Intelligence Service.
 
-an international organisation or its institutions;
+<sup>2</sup> If the State Secretariat FDFA, SECO and the responsible body at the DDPS are unable to reach an agreement or if they conclude that the reported activity is of considerable importance to foreign or security policy, the Federal Department of Foreign Affairs (FDFA) shall submit the matter to the Federal Council for a decision.
 
-c.
+<sup>3</sup> In cases of minor importance or in cases where there is a precedent for the decision, the authorities concerned may decide to dispense with joint consideration and authorise the State Secretariat FDFA to decide on its own.
 
-a group that regards itself as the government or as a state institution, or its
-institutions;
+###### Art. 9 Withdrawal or exclusion from the ICoCA
 
-d.
+<sup>1</sup> Where a company withdraws from the ICoCA or if the ICoCA decides to exclude the company, the company shall immediately notify the State Secretariat FDFA of this and provide the reasons.
 
-an organised armed group or its units participating in an armed conflict in
-terms of the Geneva Conventions6 and the Additional Protocols I and II7;
+<sup>2</sup> If the reasons for the company’s withdrawal or exclusion from the ICoCA do not fundamentally preclude its renewed accession, the State Secretariat FDFA shall request the company to take the measures required to join again within six months.
 
-e.
+<sup>3</sup> Where the company does not join the ICoCA again within the period specified in paragraph 2, the State Secretariat FDFA shall prohibit all or part of its activities.
 
-a high representative of a foreign state or of an international organisation, a
-leader or a senior executive of a group under letters c and d, irrespective of
-whether the person concerns acts in the course of their duties or as a private
-individual.
+###### Art. 10 Assessment of fees
 
-Art. 6
+<sup>1</sup> The fee is assessed on the basis of the time worked.
 
-Declaration in the case of a private security service in standardised
-form
+<sup>2</sup> An hourly rate of 150–350 francs applies. The rate is based in particular on the seniority of the employee concerned.
 
-Where a company has declared a private security service under Article 4 letter a
-number 1 or 2 PSSA and intends to provide this service in standardised form to
-similar recipients subject to the same conditions, it shall report the conclusion of
-each new contract to the Directorate of Political Affairs and state that the service
-agreed therein will be provided in standardised form.
-Art. 7
+<sup>3</sup> Otherwise, the General Fees Ordinance of 8 September 2004[^19] applies.
 
-Declaration when continuing the same activity
+# Section 3 Controls
 
-Where a company intends to continue to carry on an activity that it has declared in
-same manner, and if the information provided under Article 4 is still correct, so the
-company shall confirm to the Directorate of Political Affairs that the intended activity corresponds to the reported activity.
-Art. 8
+###### Art. 11 Duty to keep records
 
-Accelerated procedure
+<sup>1</sup>
 
-Where a private security service under Article 4 letter a sections 1–3 PSSA must be
-provided in an emergency situation, the Directorate of Political Affairs shall notify
-the company if possible within two working days of receipt of the declaration of
-whether the review procedure will be initiated.
-6
-7
+The company is obliged to keep records of its activities. It must be able to provide the State Secretariat FDFA with the following information and documents at any time:
 
-SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
-SR 0.518.521; 0.518.522
+- a. the identity and address of the principal, the provider and the recipient of the service;
+- b. a copy of the contract concluded with the principal;
+- c. the identity of the persons implementing the contract;
+- d. details of the equipment used, in particular weapons;
+- e. documentary evidence of performance of the contract.
 
-3
+<sup>2</sup> The members of management board shall retain the information and documents mentioned in paragraph 1 for ten years. This period does not end if the company ceases business operations.
 
-935.411
-Art. 9
+###### Art. 12 Processing of personal data
 
-Service Industries
+<sup>1</sup>
 
-Withdrawal or exclusion from the ICoCA
+In order to fulfil its statutory duties, the State Secretariat FDFA is authorised to process particularly sensitive personal data on administrative or criminal prosecutions and sanctions as well as other personal data provided it relates to the following persons:
 
-1 Where a company withdraws from the ICoCA or if the ICoCA decides to exclude
+- a. the members of the management board and the supervisory bodies;
+- b. the company personnel;
+- c. the company concerned;
+- d. the principal and the recipient of the service within the limits set out in Article 5.
 
-the company, the company shall immediately notify the Directorate of Political
-Affairs of this and provide the reasons.
-2 If the reasons for the company’s withdrawal or exclusion from the ICoCA do not
+<sup>2</sup>
 
-fundamentally preclude its renewed accession, the Directorate of Political Affairs
-shall request the company to take the measures required to join again within six
-months.
-3 Where the company does not join the ICoCA again within the period specified in
+The following personal data may be processed:
 
-paragraph 2, the Directorate of Political Affairs shall prohibit all or part of its activities.
-Art. 10
+- a. name, first name, date of birth, domicile and nationality of the person concerned;
+- b. all personal data related to the company concerned;
+- c. all information related to the company’s business operations.
 
-Assessment of fees
+<sup>3</sup>
 
-1 The fee is assessed on the basis of the time worked.
-2 An hourly rate of 150–350 francs applies. The rate is based in particular on the
+The State Secretariat FDFA is also authorised to process the following particularly sensitive personal data on administrative or criminal prosecutions and sanctions:
 
-seniority of the employee concerned.
-3 Otherwise, the General Fees Ordinance of 8 September 20048 applies.
+- a. name, first name, date of birth, domicile and nationality the person concerned;
+- b. identity of the company concerned;
+- c. the offence with which the person concerned is charged;
+- d. details on the form of procedure;
+- e. name of the authorities concerned;
+- f. copy of the judgment and any other information connected with the judgment.
 
-Section 3: Controls
-Art. 11
+<sup>4</sup> Personal data and particularly sensitive personal data shall be offered 15 years after its final processing to the Federal Archives for archiving (Art. 21 of the Federal Act of 19 June 1992[^20] on Data protection).
 
-Duty to keep records
+# Section 4 Administrative Assistance in Switzerland
 
-1 The company is obliged to keep records of its activities. It must be able to provide
+###### Art. 13
 
-the Directorate of Political Affairs with the following information and documents at
-any time:
-a.
+<sup>1</sup>
 
-the identity and address of the principal, the provider and the recipient of the
-service;
+The State Secretariat FDFA shall provide the authorities mentioned in Article 28 PSSA, ex officio or on request, with the following information and personal data:
 
-b.
+- a.
+  with regard to the intended activity:
+  - 1. the type of service under Article 4 letters a and b PSSA,
+  - 2. the identity of the principal or the recipient of the service within the limits set out in Article 5,
+  - 3. the location abroad where the activity is being carried out;
+- b.
+  with regard to the company:
+  - 1. company name, registered office and legal form as well as, if available, an extract from the commercial register,
+  - 2. objects, areas of business, areas of operation abroad and main categories of clients,
+  - 3. name, first name, date of birth, nationality and certificate of residence for the members of the management board and the supervisory bodies.
 
-a copy of the contract concluded with the principal;
+<sup>2</sup>
 
-c.
+It shall also provide the authorities mentioned in Article 28 paragraph 2 letters c and d PSSA and the federal authorities responsible for safeguarding external security (Art. 28 para. 2 let. e PSSA), ex officio or on request, with the following particularly sensitive personal data:
 
-the identity of the persons implementing the contract;
+- a. name, first name, date of birth, domicile and nationality of the person concerned;
+- b. identity of the company concerned;
+- c. the offence with which the person concerned is charged;
+- d. details on the form of procedure;
+- e. name of the authorities concerned;
+- f. copy of the judgment and any other information connected with the judgment.
 
-d.
+# Section 5 Use by Federal Authorities of Private Security Companies for Protection Tasks Abroad
 
-details of the equipment used, in particular weapons;
+###### Art. 14 Content of the contract
 
-e.
+<sup>1</sup>
 
-documentary evidence of performance of the contract.
+The contract with the company shall require the company in particular to:
 
-2 The members of management board shall retain the information and documents
+- a. provide information on progress with the performance of the contract if the contracting authority so requests;
+- b. disclose the identity of the personnel deployed to the contracting authority;
+- c. prepare a report for submission to the contracting authority;
+- d. immediately replace any personnel who do not have the required skills or who adversely affect the performance of the contract;
+- e. immediately report to the contracting authority any circumstances that could adversely affect the performance of the contract;
+- f. immediately report to the contracting authority any incidents in which personnel have used force or police measures in accordance with Article 35 PSSA or have acted in self-defence or in a situation of necessity;
+- g. immediately report to the contracting authority if the requirements for the company or for training are no longer being met.
 
-mentioned in paragraph 1 for ten years. This period does not end if the company
-ceases business operations.
-Art. 12
+<sup>2</sup>
 
-Processing of personal data
+The contract shall also contain:
 
-1 In order to fulfil its statutory duties, the Directorate of Political Affairs is author-
+- a. the details required by Articles 34 paragraph 2 and 35 PSSA;
+- b. provision for contractual penalties in the event of non-fulfilment.
 
-ised to process particularly sensitive personal data on administrative or criminal
-8
+###### Art. 15 Model contract
 
-4
+<sup>1</sup> The FDFA shall issue a model contract.[^21]
 
-SR 172.041.1
+<sup>2</sup> The model contract shall be made accessible online.
 
-Private Security Services provided Abroad. Ordinance
+###### Art. 16 Communication
 
-935.411
+The contracting authority shall provide the State Secretariat FDFA and the head of security of its department with a copy of the contract concluded with the company and inform the head of security of any problem related to the performance of the contract.
 
-prosecutions and sanctions as well as other personal data provided it relates to the
-following persons:
-a.
+###### Art. 17 Support from the FDFA
 
-the members of the management board and the supervisory bodies;
+In regions where there is no company that is a member of the ICoCA, the FDFA shall endeavour to ensure that companies joint the association.
 
-b.
+# Section 6 Final Provisions
 
-the company personnel;
+###### Art. 18 Transitional provision
 
-c.
+The contracting authority shall by 1 September 2018 amend existing contracts that do not meet the requirements of this Ordinance.
 
-the company concerned;
-
-d.
-
-the principal and the recipient of the service within the limits set out in Article 5.
-
-2 The following personal data may be processed:
-
-a.
-
-name, first name, date of birth, domicile and nationality of the person concerned;
-
-b.
-
-all personal data related to the company concerned;
-
-c.
-
-all information related to the company’s business operations.
-
-3 The Directorate of Political Affairs is also authorised to process the following
-
-particularly sensitive personal data on administrative or criminal prosecutions and
-sanctions:
-a.
-
-name, first name, date of birth, domicile and nationality the person concerned;
-
-b.
-
-identity of the company concerned;
-
-c.
-
-the offence with which the person concerned is charged;
-
-d.
-
-details on the form of procedure;
-
-e.
-
-name of the authorities concerned;
-
-f.
-
-copy of the judgment and any other information connected with the judgment.
-
-4 Personal data and particularly sensitive personal data shall be offered 15 years after
-
-its final processing to the Federal Archives for archiving (Art. 21 of the Federal Act
-of 19 June 19929 on Data protection).
-
-Section 4: Administrative Assistance in Switzerland
-Art. 13
-1 The Directorate of Political Affairs shall provide the authorities mentioned in
-Article 28 PSSA, ex officio or on request, with the following information and personal data:
-
-a.
-
-9
-
-with regard to the intended activity:
-1. the type of service under Article 4 letters a and b PSSA,
-
-SR 235.1
-
-5
-
-935.411
-2.
-3.
-b.
-
-Service Industries
-
-the identity of the principal or the recipient of the service within the
-limits set out in Article 5,
-the location abroad where the activity is being carried out;
-
-with regard to the company:
-1. company name, registered office and legal form as well as, if available,
-an extract from the commercial register,
-2. objects, areas of business, areas of operation abroad and main categories of clients,
-3. name, first name, date of birth, nationality and certificate of residence
-for the members of the management board and the supervisory bodies.
-
-2 It shall also provide the authorities mentioned in Article 28 paragraph 2 letters c
-
-and d PSSA and the federal authorities responsible for safeguarding external security
-(Art. 28 para. 2 let. e PSSA), ex officio or on request, with the following particularly
-sensitive personal data:
-a.
-
-name, first name, date of birth, domicile and nationality of the person concerned;
-
-b.
-
-identity of the company concerned;
-
-c.
-
-the offence with which the person concerned is charged;
-
-d.
-
-details on the form of procedure;
-
-e.
-
-name of the authorities concerned;
-
-f.
-
-copy of the judgment and any other information connected with the judgment.
-
-Section 5:
-Use by Federal Authorities of Private Security Companies for
-Protection Tasks Abroad
-Art. 14
-
-Content of the contract
-
-1 The contract with the company shall require the company in particular to:
-
-6
-
-a.
-
-provide information on progress with the performance of the contract if the
-contracting authority so requests;
-
-b.
-
-disclose the identity of the personnel deployed to the contracting authority;
-
-c.
-
-prepare a report for submission to the contracting authority;
-
-d.
-
-immediately replace any personnel who do not have the required skills or
-who adversely affect the performance of the contract;
-
-e.
-
-immediately report to the contracting authority any circumstances that could
-adversely affect the performance of the contract;
-
-Private Security Services provided Abroad. Ordinance
-
-935.411
-
-f.
-
-immediately report to the contracting authority any incidents in which personnel have used force or police measures in accordance with Article 35
-PSSA or have acted in self-defence or in a situation of necessity;
-
-g.
-
-immediately report to the contracting authority if the requirements for the
-company or for training are no longer being met.
-
-2 The contract shall also contain:
-
-a.
-
-the details required by Articles 34 paragraph 2 and 35 PSSA;
-
-b.
-
-provision for contractual penalties in the event of non-fulfilment.
-
-Art. 15
-
-Model contract
-
-1 The Federal Department of Foreign Affairs (FDFA) shall issue a model contract.
-2 The model contract shall be made accessible online.
-
-Art. 16
-
-Communication
-
-The contracting authority shall provide the Directorate of Political Affairs and the
-head of security of its department with a copy of the contract concluded with the
-company and inform the head of security of any problem related to the performance
-of the contract.
-Art. 17
-
-Support from the FDFA
-
-In regions where there is no company that is a member of the ICoCA, the FDFA
-shall endeavour to ensure that companies joint the association.
-
-Section 6: Final Provisions
-Art. 18
-
-Transitional provision
-
-The contracting authority shall by 1 September 2018 amend existing contracts that
-do not meet the requirements of this Ordinance.
-Art. 19
-
-Commencement
+###### Art. 19 Commencement
 
 This Ordinance comes into force on 1 September 2015.
 
-7
-
-935.411
-
-8
-
-Service Industries
+[^1]: SR 935.41
+[^2]: SR 0.518.12;0.518.23;0.518.42;0.518.51
+[^3]: SR 0.518.521;0.518.522
+[^4]: SR 124
+[^5]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5323).
+[^6]: SR 514.51
+[^7]: SR 946.202
+[^8]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5323).
+[^9]: SR 514.51
+[^10]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5323).
+[^11]: The international Code of Conduct for Private Security Service providers may be consulted at the following Internet address: www.icoc-psp.org
+[^12]: The name of the administrative unit was modified on 1 Jan. 2021 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1). This modification has been made throughout the text.
+[^13]: SR 0.518.12;0.518.23;0.518.42;0.518.51
+[^14]: SR 0.518.521;0.518.522
+[^15]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5323).
+[^16]: SR 514.51
+[^17]: SR 946.202
+[^18]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5323).
+[^19]: SR 172.041.1
+[^20]: SR 235.1
+[^21]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5323).
