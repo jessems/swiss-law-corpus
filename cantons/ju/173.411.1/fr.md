@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.1"
 title: "Décret fixant le traitement des membres du Gouvernement"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/47278/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/219968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8881"
 format: "pdf"
 ---
@@ -37,16 +37,8 @@ l'annuité maximale de la classe 25, majoré de 20%.
 
 Président
 
-Art. 4 Le président du Gouvernement reçoit un supplément annuel identique
-à celui du président du Parlement.
-
-Représentation
-
-Art. 5 1 Les membres du Gouvernement ont droit à une indemnité annuelle
-de 9 500 francs pour frais de représentation et de déplacement à l'intérieur du
-Canton. Ces frais couvrent les déplacements en véhicule privé ainsi que les
-dépenses personnelles occasionnées par l'exercice de leur fonction. Le
-chancelier a droit à une demi-indemnité.
+Art. 44) 1 Le président du Gouvernement reçoit un supplément annuel de
+7 300 francs.
 
 Le présent décret fixe le traitement des membres du
 
@@ -54,18 +46,30 @@ Le présent décret fixe le traitement des membres du
 
 le Parlement, chaque fois que l'indice des prix à la consommation a varié de
 plus de 5 points (base 100 = décembre 2005).
-Frais de
-déplacement et
-d'entretien
+Représentation
 
-Art. 6 Les membres du Gouvernement ont droit au remboursement de leurs
-frais de déplacement et d'entretien à l'extérieur du Canton conformément aux
-dispositions de l'ordonnance concernant le remboursement des dépenses des
-magistrats, fonctionnaires et employés de la République et Canton du Jura 2).
+Art. 5 1 Les membres du Gouvernement ont droit à une indemnité annuelle
+de 9 500 francs pour frais de représentation et de déplacement à l'intérieur du
+Canton. Ces frais couvrent les déplacements en véhicule privé ainsi que les
+dépenses personnelles occasionnées par l'exercice de leur fonction. Le
+chancelier a droit à une demi-indemnité.
+2 Le Gouvernement est habilité à indexer le montant de l'indemnité arrêtée par
+
+le Parlement, chaque fois que l'indice des prix à la consommation a varié de
+plus de 5 points (base 100 = décembre 2005).
 
 1
 
 173.411.1
+
+Frais de
+déplacement et
+d'entretien
+
+Art. 64) Les membres du Gouvernement ont droit au remboursement de leurs
+frais de déplacement et d'entretien à l'extérieur du Canton conformément aux
+dispositions de l'ordonnance concernant le remboursement des dépenses du
+personnel de l'Etat2).
 
 Paiements
 
@@ -80,9 +84,13 @@ Art. 8 1 Les membres du Gouvernement ne peuvent faire partie du conseil
 d'administration ou de direction d'une personne morale à but lucratif que s'il
 s'agit d'une société ou d'un établissement dépendant de l'Etat ou si l'intérêt de
 l'Etat est évident.
-2 Les montants touchés à ce titre sont acquis à l'Etat, à l'exception des frais
+2 Les montants perçus à ce titre sont acquis à l'Etat.4)
 
-de déplacement.
+Renvoi
+
+Art. 8a5) Au surplus, les articles 6, 25, 26, 27, 28, 29, 30, 31 et 32 du décret
+sur les traitements du personnel de l'Etat6) s'appliquent.
+
 Disposition
 transitoire
 
@@ -112,12 +120,28 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Alain Lachat
 Le secrétaire : Jean-Baptiste Maître
 
+2
+
+173.411.1
+
 1)
 2)
 3)
+4)
+
+5)
+6)
 
 RSJU 173.11
 RSJU 173.461
 1er janvier 2015
+Nouvelle teneur selon le ch. I du décret du 29 juin 2022, en vigueur depuis le 1 er janvier
+2021
+Introduit par le ch. I du décret du 29 juin 2022, en vigueur depuis le 1 er janvier 2021
+RSJU 173.411
 
-2
+3
+
+173.411.1
+
+4
