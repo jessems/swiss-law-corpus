@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/52081/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192736/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 830.110
 
 Verordnung zum Gesetz über die Gebäudeversicherung im
-Kanton Graubünden (VO zum
+Kanton Graubünden (Verordnung zum
 Gebäudeversicherungsgesetz, VOzGebVG)
-Vom 26. Oktober 2010 (Stand 1. April 2019)
+Vom 26. Oktober 2010 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -55,15 +55,13 @@ a)
 die Rutschgeschwindigkeit des betroffenen Gebiets sich erhöht;
 b)
 die Bewegungsrate der permanenten Rutschung eine starke Intensität aufweist;
-c)
-das Gebiet der roten Gefahrenzone für Gleitprozesse zugeordnet wird oder
-bleibt;
+c) * das Gebiet der Gefahrenzone mit erheblicher Gefährdung (Gefahrenzone 1)
+für Gleitprozesse zugeordnet wird oder bleibt;
 d)
 das Gebäude einen Totalschaden erlitten hat;
 e)
 das Gebäude abgebrochen ist; und
-f)
-das Gebäude nicht in einer roten Gefahrenzone wiederhergestellt wird.
+f) * das Gebäude nicht in einer Gefahrenzone mit erheblicher Gefährdung (Gefahrenzone 1) wiederhergestellt wird.
 
 3. Gegenstand und Umfang der Versicherung
 Art. 3
@@ -239,8 +237,8 @@ Art. 15 *
 Art. 15a *
 Elementarschadengefahr
 1
-Als wahrscheinlich gilt eine Elementarschadengefahr bei Gebäuden in den Gefahrenzonen 1 (rote Gefahrenzone) und 2 (blaue Gefahrenzone) sowie in Gebieten mit
-beträchtlichen Elementarschäden (gelbe Gebiete in den Gefahrenkarten).
+Als wahrscheinlich gilt eine Elementarschadengefahr bei Gebäuden in der Gefahrenzone mit erheblicher Gefährdung (Gefahrenzone 1) und in der Gefahrenzone mit
+mittlerer Gefährdung (Gefahrenzone 2) sowie in Gebieten mit beträchtlichen Elementarschäden (gelbe Gebiete in den Gefahrenkarten). *
 Art. 15b *
 Präventionsmassnahmen
 1
@@ -279,16 +277,14 @@ Gebäudeklassen
 Die Gebäude werden im Rahmen der amtlichen Bewertung hinsichtlich des Schadenrisikos in die Gebäudeklassen A oder B eingeteilt. *
 a) * …
 b) * …
-c) * …
 5
 
 830.110
+c) * …
 2
+…*
 3
-
 …*
-…*
-
 Art. 17
 2. Gebäudeklasse A *
 1
@@ -323,11 +319,11 @@ Art. 22
 2. Grundprämie
 1
 Die Grundprämie beträgt je tausend Franken Versicherungssumme:
-a) * für die Gebäudeklasse A: 29 Rappen
-b) * für die Gebäudeklasse B: 49 Rappen
+a) * für die Gebäudeklasse A: 28 Rappen
+b) * für die Gebäudeklasse B: 48 Rappen
 c) * …
 2
-In der Grundprämie ist eine Präventionsabgabe von zehn Rappen je tausend Franken Versicherungssumme enthalten.
+In der Grundprämie ist eine Präventionsabgabe von neun Rappen je tausend Franken Versicherungssumme enthalten. *
 
 6
 
@@ -816,6 +812,12 @@ Beschluss
 26.09.2017
 26.09.2017
 06.08.2019
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
 
 Inkrafttreten
 01.01.2018
@@ -847,6 +849,12 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.04.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Art. 13
@@ -878,6 +886,12 @@ Art. 34 Abs. 1
 Art. 34b Abs. 1
 Art. 35 Abs. 2
 Art. 2a
+Art. 2a Abs. 1, c)
+Art. 2a Abs. 1, f)
+Art. 15a Abs. 1
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, b)
+Art. 22 Abs. 2
 
 Änderung
 Titel geändert
@@ -909,6 +923,12 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2017-033
@@ -940,6 +960,12 @@ AGS Fundstelle
 2017-033
 2017-033
 2019-016
+2020-006
+2020-006
+2020-006
+2020-006
+2020-006
+2020-006
 
 11
 
@@ -950,6 +976,8 @@ Element
 Erlass
 Art. 2 Abs. 1, a)
 Art. 2a
+Art. 2a Abs. 1, c)
+Art. 2a Abs. 1, f)
 Art. 3 Abs. 1, a)
 Art. 3 Abs. 1, b)
 Art. 3 Abs. 1, c)
@@ -978,6 +1006,7 @@ Art. 13 Abs. 1, c)
 Art. 15
 Titel 4a.
 Art. 15a
+Art. 15a Abs. 1
 Art. 15b
 Art. 15c
 Art. 16 Abs. 1
@@ -1001,13 +1030,10 @@ Art. 20 Abs. 1, c)
 Art. 20 Abs. 2
 Art. 21 Abs. 1
 Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, b)
 Art. 22 Abs. 1, b)
 Art. 22 Abs. 1, c)
-Art. 23 Abs. 1
-Art. 23 Abs. 1, a)
-Art. 23 Abs. 1, b)
-Art. 23 Abs. 1, c)
-Art. 23 Abs. 2
 
 12
 
@@ -1015,6 +1041,8 @@ Beschluss
 26.10.2010
 26.09.2017
 06.08.2019
+10.03.2020
+10.03.2020
 26.09.2017
 30.06.2015
 30.06.2015
@@ -1043,6 +1071,7 @@ Beschluss
 26.09.2017
 26.09.2017
 26.09.2017
+10.03.2020
 26.09.2017
 26.09.2017
 25.11.2014
@@ -1066,18 +1095,17 @@ Beschluss
 25.11.2014
 25.11.2014
 25.11.2014
+10.03.2020
 25.11.2014
-25.11.2014
-25.11.2014
-25.11.2014
-25.11.2014
-25.11.2014
+10.03.2020
 25.11.2014
 
 Inkrafttreten
 01.01.2011
 01.01.2018
 01.04.2019
+01.01.2021
+01.01.2021
 01.01.2018
 01.01.2016
 01.01.2016
@@ -1106,6 +1134,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2021
 01.01.2018
 01.01.2018
 01.01.2015
@@ -1129,12 +1158,9 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2021
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.01.2021
 01.01.2015
 
 Änderung
@@ -1143,6 +1169,8 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1169,6 +1197,7 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1193,16 +1222,15 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
 aufgehoben
 
 AGS Fundstelle
 2017-033
 2019-016
+2020-006
+2020-006
 2017-033
 2015-020
 2015-020
@@ -1231,6 +1259,7 @@ AGS Fundstelle
 2017-033
 2017-033
 2017-033
+2020-006
 2017-033
 2017-033
 2014-032
@@ -1254,16 +1283,19 @@ AGS Fundstelle
 2014-032
 2014-032
 2014-032
+2020-006
 2014-032
-2014-032
-2014-032
-2014-032
-2014-032
-2014-032
+2020-006
 2014-032
 
 830.110
 Element
+Art. 22 Abs. 2
+Art. 23 Abs. 1
+Art. 23 Abs. 1, a)
+Art. 23 Abs. 1, b)
+Art. 23 Abs. 1, c)
+Art. 23 Abs. 2
 Art. 23 Abs. 3
 Art. 23 Abs. 4
 Art. 24
@@ -1295,6 +1327,12 @@ Art. 34b Abs. 1
 Art. 35 Abs. 2
 
 Beschluss
+10.03.2020
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
 25.11.2014
 25.11.2014
 25.11.2014
@@ -1326,6 +1364,12 @@ Beschluss
 26.09.2017
 
 Inkrafttreten
+01.01.2021
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1357,6 +1401,12 @@ Inkrafttreten
 01.01.2018
 
 Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1388,6 +1438,12 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2020-006
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
 2014-032
 2014-032
 2014-032

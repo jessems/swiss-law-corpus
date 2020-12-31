@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "rm"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/52081/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192736/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinaziun tar la lescha davart l'assicuranza d'edifizis dal
 chantun Grischun (ordinaziun tar la lescha davart
 l'assicuranza d'edifizis, OAE)
-dals 26-10-2010 (versiun dals 01-04-2019)
+dals 26-10-2010 (versiun dals 01-01-2021)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 26 d'october 2010
@@ -62,15 +62,14 @@ a)
 la sveltezza da la bova en il territori pertutgà s'augmenta;
 b)
 la rata da moviment da la bova permanenta ha ina gronda intensitad;
-c)
-il territori vegn u resta attribuì a la zona da privel cotschna per process
-glischnants;
+c) * il territori vegn u resta attribuì a la zona da privel cun in privel considerabel
+(zona da privel 1) per process glischnants;
 d)
 l'edifizi è vegnì donnegià totalmain;
 e)
 l'edifizi è spazzà; e
-f)
-l'edifizi na vegn betg reconstruì en ina zona da privel cotschna.
+f) * l'edifizi na vegn betg reconstruì en ina zona da privel cun in privel
+considerabel (zona da privel 1).
 
 3. Object e dimensiun da l'assicuranza
 Art. 3
@@ -262,9 +261,10 @@ Art. 15 *
 Art. 15a *
 Privel da donns elementars
 1
-In privel da donns elementars è probabel tar edifizis en las zonas da privel 1 (zona
-da privel cotschna) e 2 (zona da privel blaua) sco er en territoris cun donns
-elementars considerabels (territoris mellens en las chartas da privels).
+In privel da donns elementars è probabel tar edifizis en la zona da privel cun in
+privel considerabel (zona da privel 1) ed en la zona da privel cun in privel mesaun
+(zona da privel 2) sco er en territoris cun donns elementars considerabels (territoris
+mellens en las chartas da privels). *
 Art. 15b *
 Mesiras da prevenziun
 1
@@ -296,6 +296,9 @@ d'edifizis.
 3
 La tariffa da contribuziun importa 25 pertschient dals custs imputabels.
 
+5
+
+830.110
 5. Finanziaziun
 Art. 16
 
@@ -305,9 +308,6 @@ Classas d'edifizis
 En il rom da la valitaziun uffiziala vegnan ils edifizis dividids areguard il privel da
 donns en las classas d'edifizis A u B. *
 a) * …
-5
-
-830.110
 b) * …
 c) * …
 2
@@ -348,20 +348,20 @@ Premias
 1
 Per mintga edifizi vegn calculada ina premia inclusiv la taxa da prevenziun. Ella sa
 cumpona da la premia da basa e d'ina eventuala premia per ristgas elementaras. *
-Art. 22
-2. premia da basa
-1
-La premia da basa importa per mintga 1000 francs da la summa d'assicuranza:
-a) * per la classa d'edifizis A: 29 raps
-b) * per la classa d'edifizis B: 49 raps
-c) * …
-2
-En la premia da basa è cuntegnida ina taxa da prevenziun da 10 raps per mintga
-1000 francs da la summa d'assicuranza.
 
 6
 
 830.110
+Art. 22
+2. premia da basa
+1
+La premia da basa importa per mintga 1000 francs da la summa d'assicuranza:
+a) * per la classa d'edifizis A: 28 raps
+b) * per la classa d'edifizis B: 48 raps
+c) * …
+2
+En la premia da basa è cuntegnida ina taxa da prevenziun da 9 raps per mintga
+1000 francs da la summa d'assicuranza. *
 Art. 23
 3. premia supplementara
 1
@@ -408,7 +408,11 @@ suenter che la valitaziun uffiziala è avant maun. Sco fin da la construcziun va
 termin da retratga da l'edifizi. *
 2
 Ella vegn calculada a dus terzs da la valur d'assicuranza.
+7
+
+830.110
 3
+
 En cas d'in temp da construcziun da passa 4 onns fa l'assicuranza d'edifizis in quint
 intermediar. Per quest intent po ella incumbensar l'uffizi per la valitaziun
 d'immobiglias da far in'expertisa per eruir la valur da nov e la valur actuala da
@@ -416,16 +420,10 @@ l'edifizi en construcziun. *
 4
 …*
 Art. 29
+Debitura u debitur da las premias *
 1
 …*
-
-Debitura u debitur da las premias *
-
-7
-
-830.110
 2
-
 Sch'in edifizi è en proprietad da pliras persunas, designeschan quellas ina
 represchentanza ch'è cumpetenta per la facturaziun. En cas che quai vegn tralaschà,
 designescha l'assicuranza d'edifizis la represchentanza. *
@@ -463,6 +461,10 @@ Resalva persunala generala
 1
 En cas da donns elementars sto la proprietaria u il proprietari pajar sez 400 francs
 per mintga cas da donn. *
+
+8
+
+830.110
 Art. 33
 Tschains da l'indemnisaziun per il donn
 1
@@ -475,9 +477,6 @@ dentant per 3 onns. *
 3
 Il tschains correspunda al tschains da referenza da l'uffizi federal d'abitaziuns.
 
-8
-
-830.110
 7. Disposiziuns finalas
 Art. 34
 Dretg transitoric
@@ -880,6 +879,12 @@ Conclus
 26-09-2017
 26-09-2017
 06-08-2019
+10-03-2020
+10-03-2020
+10-03-2020
+10-03-2020
+10-03-2020
+10-03-2020
 
 12
 
@@ -913,6 +918,12 @@ Entrada en vigur
 01-01-2018
 01-01-2018
 01-04-2019
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 
 Element
 Art. 13
@@ -944,6 +955,12 @@ Art. 34 al. 1
 Art. 34b al. 1
 Art. 35 al. 2
 Art. 2a
+Art. 2a al. 1, c)
+Art. 2a al. 1, f)
+Art. 15a al. 1
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
+Art. 22 al. 2
 
 Modificaziun
 midada dal titel
@@ -975,6 +992,12 @@ midada
 aboliziun
 aboliziun
 integraziun
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2017-033
@@ -1006,6 +1029,12 @@ Publicaziun en la CUL
 2017-033
 2017-033
 2019-016
+2020-006
+2020-006
+2020-006
+2020-006
+2020-006
+2020-006
 
 830.110
 
@@ -1014,6 +1043,8 @@ Element
 relasch
 Art. 2 al. 1, a)
 Art. 2a
+Art. 2a al. 1, c)
+Art. 2a al. 1, f)
 Art. 3 al. 1, a)
 Art. 3 al. 1, b)
 Art. 3 al. 1, c)
@@ -1042,6 +1073,7 @@ Art. 13 al. 1, c)
 Art. 15
 Titel 4a.
 Art. 15a
+Art. 15a al. 1
 Art. 15b
 Art. 15c
 Art. 16 al. 1
@@ -1065,18 +1097,17 @@ Art. 20 al. 1, c)
 Art. 20 al. 2
 Art. 21 al. 1
 Art. 22 al. 1, a)
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
 Art. 22 al. 1, b)
 Art. 22 al. 1, c)
-Art. 23 al. 1
-Art. 23 al. 1, a)
-Art. 23 al. 1, b)
-Art. 23 al. 1, c)
-Art. 23 al. 2
 
 Conclus
 26-10-2010
 26-09-2017
 06-08-2019
+10-03-2020
+10-03-2020
 26-09-2017
 30-06-2015
 30-06-2015
@@ -1105,6 +1136,7 @@ Conclus
 26-09-2017
 26-09-2017
 26-09-2017
+10-03-2020
 26-09-2017
 26-09-2017
 25-11-2014
@@ -1128,18 +1160,17 @@ Conclus
 25-11-2014
 25-11-2014
 25-11-2014
+10-03-2020
 25-11-2014
-25-11-2014
-25-11-2014
-25-11-2014
-25-11-2014
-25-11-2014
+10-03-2020
 25-11-2014
 
 Entrada en vigur
 01-01-2011
 01-01-2018
 01-04-2019
+01-01-2021
+01-01-2021
 01-01-2018
 01-01-2016
 01-01-2016
@@ -1168,6 +1199,7 @@ Entrada en vigur
 01-01-2018
 01-01-2018
 01-01-2018
+01-01-2021
 01-01-2018
 01-01-2018
 01-01-2015
@@ -1191,12 +1223,9 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2021
 01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
+01-01-2021
 01-01-2015
 
 Modificaziun
@@ -1205,6 +1234,8 @@ midada
 integraziun
 midada
 midada
+midada
+midada
 integraziun
 midada
 midada
@@ -1231,6 +1262,7 @@ midada
 aboliziun
 integraziun
 integraziun
+midada
 integraziun
 integraziun
 midada
@@ -1255,16 +1287,15 @@ midada
 midada
 midada
 midada
-aboliziun
 midada
-aboliziun
-aboliziun
-aboliziun
+midada
 aboliziun
 
 Publicaziun en la CUL
 2017-033
 2019-016
+2020-006
+2020-006
 2017-033
 2015-020
 2015-020
@@ -1293,6 +1324,7 @@ Publicaziun en la CUL
 2017-033
 2017-033
 2017-033
+2020-006
 2017-033
 2017-033
 2014-032
@@ -1316,18 +1348,21 @@ Publicaziun en la CUL
 2014-032
 2014-032
 2014-032
+2020-006
 2014-032
-2014-032
-2014-032
-2014-032
-2014-032
-2014-032
+2020-006
 2014-032
 
 13
 
 830.110
 Element
+Art. 22 al. 2
+Art. 23 al. 1
+Art. 23 al. 1, a)
+Art. 23 al. 1, b)
+Art. 23 al. 1, c)
+Art. 23 al. 2
 Art. 23 al. 3
 Art. 23 al. 4
 Art. 24
@@ -1361,6 +1396,12 @@ Art. 35 al. 2
 14
 
 Conclus
+10-03-2020
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
+25-11-2014
 25-11-2014
 25-11-2014
 25-11-2014
@@ -1392,6 +1433,12 @@ Conclus
 26-09-2017
 
 Entrada en vigur
+01-01-2021
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 01-01-2015
 01-01-2015
 01-01-2015
@@ -1423,6 +1470,12 @@ Entrada en vigur
 01-01-2018
 
 Modificaziun
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
 aboliziun
 aboliziun
 aboliziun
@@ -1454,6 +1507,12 @@ aboliziun
 aboliziun
 
 Publicaziun en la CUL
+2020-006
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
 2014-032
 2014-032
 2014-032
