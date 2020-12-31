@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.200"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/81564/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/219136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16547"
 format: "pdf-layout"
 ---
@@ -91,14 +91,12 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 # III. Finanzierung
 
-###### § 10 1. Finanzierung
+###### § 10[^6] 1. Finanzierung
 
-<sup>1</sup> Die Ergänzungsleistungen werden finanziert durch:
+Die Ergänzungsleistungen werden finanziert durch:
 
 - a) Bundesbeiträge;
 - b) Kantonsbeiträge.
-
-<sup>2</sup> Die Kantonsbeiträge werden zur Hälfte von den Gemeinden nach ihrer Einwohnerzahl getragen.
 
 ###### § 11 2. Durchführungskosten
 
@@ -132,7 +130,7 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 ###### § 15 4. Verfahren und Rechtsschutz
 
-<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und des Verwaltungsrechtspflegegesetzes.[^6]
+<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und des Verwaltungsrechtspflegegesetzes.[^7]
 
 <sup>2</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Entscheide der kantonalen Ausgleichskasse.
 
@@ -148,28 +146,29 @@ Die Durchführungsstelle informiert mögliche Berechtigte regelmässig und in an
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 18[^7]
+###### § 18[^8]
 
 ###### § 19 2. Aufhebung bisherigen Rechts
 
-Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^8] wird aufgehoben.
+Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^9] wird aufgehoben.
 
-###### § 20[^9] 3. Referendum, Publikation, Inkrafttreten
+###### § 20[^10] 3. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^10] am 1. Januar 2008 in Kraft.[^11] Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^11] am 1. Januar 2008 in Kraft.[^12] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 21-122 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102a) und vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ag), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10c).
-[^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 24 327 Ja gegen 5833 Nein (Abl 2007 1086).
+[^1]: GS 21-122 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102a) und vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ag), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10c) und vom 28. April 2021 (GS 26-48).
+[^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 24 327 Ja gegen 5833 Nein (Abl 2007 1086). Änderungen vom 28. April 2021 in der Volksabstimmung vom 29. September 2021 angenommen mit 30 491 Ja gegen 20 557 Nein (Abl 2021 2644).
 [^3]: SR 831.30.
 [^4]: Abs. 2 und 3 in der Fassung vom 20. Mai 2010.
 [^5]: Abs. 1 in der Fassung vom 21. Mai 2014.
-[^6]: SRSZ 234.110.
-[^7]: Aufgehoben am 25. September 2013.
-[^8]: SRSZ 362.200; GS 15-169.
-[^9]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^10]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
-[^11]: Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178) in Kraft getreten.
+[^6]: Abs. 2 aufgehoben am 28. April 2021.
+[^7]: SRSZ 234.110.
+[^8]: Aufgehoben am 25. September 2013.
+[^9]: SRSZ 362.200; GS 15-169.
+[^10]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^11]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
+[^12]: Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178) und vom 28. April 2021 am 1. Januar 2021 (Abl 2021 3027) in Kraft getreten.
