@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "415.011"
 title: "Standeskommissionsbeschluss zur Sportverordnung"
 lang: "de"
-version: "2014-09-16"
-source: "https://ai.clex.ch/api/de/texts_of_law/415.011/versions/1215/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/415.011/versions/2114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/714"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Standeskommissionsbeschluss zur Sportverordnung \*
 
-vom 09.10.2001 (Stand 16.09.2014)
+(StKB SportV)
+
+vom 09.10.2001 (Stand 01.01.2021)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -74,6 +76,18 @@ beschliesst:
 
 <sup>1</sup> Der Vollzug der Sportgesetzgebung obliegt dem Sportamt, soweit nicht andere Zuständigkeiten gegeben sind. Dem Erziehungsdepartement und dem Sportamt wird eine kantonale Sportkommission als beratendes Organ zur Seite gestellt.
 
+###### Art. 6a \* Hallenbad
+
+<sup>1</sup> Die Standeskommission wählt eine Betriebskommission, bestehend aus zwei Vertretern des Kantons, einem Vertreter der Schulgemeinde Appenzell und einem Vertreter der weiteren Schulgemeinden des inneren Landesteils.
+
+<sup>2</sup> Die Standeskommission bestimmt den Vorsitz, dem bei Stimmgleichheit der Stichentscheid zukommt; im Übrigen konstituiert sich die Betriebskommission selbst.
+
+<sup>3</sup> Die Betriebskommission regelt für den Betrieb des Hallenbades das Erforderliche; sie erlässt insbesondere die Tarife und eine Betriebsordnung.
+
+<sup>4</sup> Für die Genehmigung der Rechnung und des Budgets samt Stellenplan ist die Standeskommission zuständig, für die Revision der Rechnung die Revisionsstelle des Kantons.
+
+<sup>5</sup> Die Standeskommission kann die Betriebsführung oder Teile davon mittels Leistungsvereinbarung einem Dritten übertragen; dieser ist gegenüber der Betriebskommission rechenschaftspflichtig, hat gegenüber der Kommission ein Antragsrecht und delegiert einen Vertreter mit beratender Stimme in die Betriebskommission.
+
 ###### Art. 7 \* Inkrafttreten
 
 <sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
@@ -96,6 +110,8 @@ cGS -
 | 14.08.2006 | 14.08.2006 | Art. 6 | geändert | - |
 | 14.08.2006 | 14.08.2006 | Art. 7 | geändert | - |
 | 16.09.2014 | 16.09.2014 | Ingress | geändert | - |
+| 03.11.2020 | 01.01.2021 | Erlasstitel | geändert | 2020-43 |
+| 03.11.2020 | 01.01.2021 | Art. 6a | eingefügt | 2020-43 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -103,6 +119,7 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 09.10.2001 | 09.10.2001 | Erstfassung | - |
 | Erlasstitel | 14.08.2006 | 14.08.2006 | geändert | - |
+| Erlasstitel | 03.11.2020 | 01.01.2021 | geändert | 2020-43 |
 | Ingress | 14.08.2006 | 14.08.2006 | geändert | - |
 | Ingress | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 2 | 14.08.2006 | 14.08.2006 | geändert | - |
@@ -112,6 +129,7 @@ cGS -
 | Art. 5 | 14.08.2006 | 14.08.2006 | geändert | - |
 | Art. 5 Abs. 2 | 04.12.2001 | 04.12.2001 | eingefügt | - |
 | Art. 6 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 6a | 03.11.2020 | 01.01.2021 | eingefügt | 2020-43 |
 | Art. 7 | 14.08.2006 | 14.08.2006 | geändert | - |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
