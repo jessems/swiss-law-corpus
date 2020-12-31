@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "it"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/52081/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192736/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza relativa alla legge concernente l'Assicurazione
 fabbricati nel Cantone dei Grigioni (O relativa alla legge
 sull'Assicurazione fabbricati, OLAFab)
-del 26 ottobre 2010 (stato 1 aprile 2019)
+del 26 ottobre 2010 (stato 1 gennaio 2021)
 
 emanata dal Governo il 26 ottobre 2010
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -62,15 +62,12 @@ la velocità di scivolamento nell'area interessata aumenta;
 b)
 la velocità di movimento dello scivolamento permanente presenta un'intensità
 elevata;
-c)
-l'area viene attribuita alla zona di pericolo rossa per processi di scivolamento
-o rimane attribuita ad essa;
+c) * l'area viene attribuita alla zona di pericolo elevato (zona di pericolo 1) per processi di scivolamento o rimane attribuita ad essa;
 d)
 il fabbricato ha subito un danno totale;
 e)
 il fabbricato è stato demolito; e
-f)
-il fabbricato non viene ripristinato in una zona di pericolo rossa.
+f) * il fabbricato non viene ripristinato in una zona di pericolo elevato (zona di pericolo 1).
 
 3. Oggetto ed estensione dell'assicurazione
 Art. 3
@@ -243,9 +240,10 @@ Art. 15 *
 Art. 15a *
 Rischio di danni della natura
 1
-Un rischio di danni della natura è considerato probabile per fabbricati nelle zone di
-pericolo 1 (zona di pericolo rossa) e 2 (zona di pericolo blu), nonché in regioni con
-danni della natura considerevoli (zone gialle nelle carte dei pericoli).
+Un rischio di danni della natura è considerato probabile per fabbricati nella zona di
+pericolo elevato (zona di pericolo 1) e nella zona di pericolo medio (zona di pericolo
+2), nonché in regioni con danni della natura considerevoli (zone gialle nelle carte dei
+pericoli). *
 Art. 15b *
 Misure di prevenzione
 1
@@ -265,7 +263,6 @@ Contributi per misure di prevenzione facoltative
 Sono computabili le spese che corrispondono a quanto previsto dalle opere specialistiche "Wegleitung Objektschutz gegen gravitative Naturgefahren" e "Wegleitung
 Objektschutz gegen meteorologische Naturgefahren" dell'associazione delle Assicurazioni fabbricati cantonali nonché alle regole riconosciute dell'arte edilizia e che
 sono economiche.
-
 5
 
 830.110
@@ -333,12 +330,12 @@ Art. 22
 2. premio base
 1
 Il premio base ammonta per ogni mille franchi di somma assicurata:
-a) * per la classe dei fabbricati A: a 29 centesimi
-b) * per la classe dei fabbricati B: a 49 centesimi
+a) * per la classe dei fabbricati A: a 28 centesimi
+b) * per la classe dei fabbricati B: a 48 centesimi
 c) * …
 2
-Nel premio base è contenuta una tassa di prevenzione di dieci centesimi ogni mille
-franchi di somma assicurata.
+Nel premio base è contenuta una tassa di prevenzione di nove centesimi ogni mille
+franchi di somma assicurata. *
 Art. 23
 3. premio addizionale
 1
@@ -838,6 +835,12 @@ Decisione
 26.09.2017
 26.09.2017
 06.08.2019
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
 
 12
 
@@ -871,6 +874,12 @@ Entrata in vigore
 01.01.2018
 01.01.2018
 01.04.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 Art. 13
@@ -902,6 +911,12 @@ Art. 34 cpv. 1
 Art. 34b cpv. 1
 Art. 35 cpv. 2
 Art. 2a
+Art. 2a cpv. 1, c)
+Art. 2a cpv. 1, f)
+Art. 15a cpv. 1
+Art. 22 cpv. 1, a)
+Art. 22 cpv. 1, b)
+Art. 22 cpv. 2
 
 Cambiamento
 modifica titolo
@@ -933,6 +948,12 @@ modifica
 abrogazione
 abrogazione
 introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2017-033
@@ -964,6 +985,12 @@ Rimando AGS
 2017-033
 2017-033
 2019-016
+2020-006
+2020-006
+2020-006
+2020-006
+2020-006
+2020-006
 
 830.110
 
@@ -972,6 +999,8 @@ Elemento
 atto normativo
 Art. 2 cpv. 1, a)
 Art. 2a
+Art. 2a cpv. 1, c)
+Art. 2a cpv. 1, f)
 Art. 3 cpv. 1, a)
 Art. 3 cpv. 1, b)
 Art. 3 cpv. 1, c)
@@ -1000,6 +1029,7 @@ Art. 13 cpv. 1, c)
 Art. 15
 Titolo 4a.
 Art. 15a
+Art. 15a cpv. 1
 Art. 15b
 Art. 15c
 Art. 16 cpv. 1
@@ -1023,18 +1053,17 @@ Art. 20 cpv. 1, c)
 Art. 20 cpv. 2
 Art. 21 cpv. 1
 Art. 22 cpv. 1, a)
+Art. 22 cpv. 1, a)
+Art. 22 cpv. 1, b)
 Art. 22 cpv. 1, b)
 Art. 22 cpv. 1, c)
-Art. 23 cpv. 1
-Art. 23 cpv. 1, a)
-Art. 23 cpv. 1, b)
-Art. 23 cpv. 1, c)
-Art. 23 cpv. 2
 
 Decisione
 26.10.2010
 26.09.2017
 06.08.2019
+10.03.2020
+10.03.2020
 26.09.2017
 30.06.2015
 30.06.2015
@@ -1063,6 +1092,7 @@ Decisione
 26.09.2017
 26.09.2017
 26.09.2017
+10.03.2020
 26.09.2017
 26.09.2017
 25.11.2014
@@ -1086,18 +1116,17 @@ Decisione
 25.11.2014
 25.11.2014
 25.11.2014
+10.03.2020
 25.11.2014
-25.11.2014
-25.11.2014
-25.11.2014
-25.11.2014
-25.11.2014
+10.03.2020
 25.11.2014
 
 Entrata in vigore
 01.01.2011
 01.01.2018
 01.04.2019
+01.01.2021
+01.01.2021
 01.01.2018
 01.01.2016
 01.01.2016
@@ -1126,6 +1155,7 @@ Entrata in vigore
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2021
 01.01.2018
 01.01.2018
 01.01.2015
@@ -1149,12 +1179,9 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2021
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.01.2021
 01.01.2015
 
 Cambiamento
@@ -1163,6 +1190,8 @@ modifica
 introduzione
 modifica
 modifica
+modifica
+modifica
 introduzione
 modifica
 modifica
@@ -1189,6 +1218,7 @@ modifica
 abrogazione
 introduzione
 introduzione
+modifica
 introduzione
 introduzione
 modifica
@@ -1213,16 +1243,15 @@ modifica
 modifica
 modifica
 modifica
-abrogazione
 modifica
-abrogazione
-abrogazione
-abrogazione
+modifica
 abrogazione
 
 Rimando AGS
 2017-033
 2019-016
+2020-006
+2020-006
 2017-033
 2015-020
 2015-020
@@ -1251,6 +1280,7 @@ Rimando AGS
 2017-033
 2017-033
 2017-033
+2020-006
 2017-033
 2017-033
 2014-032
@@ -1274,18 +1304,21 @@ Rimando AGS
 2014-032
 2014-032
 2014-032
+2020-006
 2014-032
-2014-032
-2014-032
-2014-032
-2014-032
-2014-032
+2020-006
 2014-032
 
 13
 
 830.110
 Elemento
+Art. 22 cpv. 2
+Art. 23 cpv. 1
+Art. 23 cpv. 1, a)
+Art. 23 cpv. 1, b)
+Art. 23 cpv. 1, c)
+Art. 23 cpv. 2
 Art. 23 cpv. 3
 Art. 23 cpv. 4
 Art. 24
@@ -1319,6 +1352,12 @@ Art. 35 cpv. 2
 14
 
 Decisione
+10.03.2020
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
 25.11.2014
 25.11.2014
 25.11.2014
@@ -1350,6 +1389,12 @@ Decisione
 26.09.2017
 
 Entrata in vigore
+01.01.2021
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1381,6 +1426,12 @@ Entrata in vigore
 01.01.2018
 
 Cambiamento
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
 abrogazione
 abrogazione
 abrogazione
@@ -1412,6 +1463,12 @@ abrogazione
 abrogazione
 
 Rimando AGS
+2020-006
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
 2014-032
 2014-032
 2014-032
