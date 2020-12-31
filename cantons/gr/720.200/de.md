@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/51179/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.200
 
 Gesetz über die Gemeinde- und Kirchensteuern (GKStG)
-Vom 31. August 2006 (Stand 1. Juli 2018)
+Vom 31. August 2006 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 und Art. 94 der Kantonsverfassung2),
@@ -26,7 +26,7 @@ Gegenstand des Gesetzes
 Dieses Gesetz regelt die Steuererhebung der politischen Gemeinden sowie der
 Landeskirchen und deren Kirchgemeinden.
 2
-Soweit dieses Gesetz keine abweichende Regelung enthält, finden die Bestimmun gen des kantonalen Steuergesetzes sinngemäss Anwendung.
+Soweit dieses Gesetz keine abweichende Regelung enthält, finden die Bestimmungen des kantonalen Steuergesetzes sinngemäss Anwendung.
 Art. 2
 Gemeindesteuern
 1
@@ -41,12 +41,9 @@ eine Nach- und Strafsteuer sowie Ordnungsbussen.
 Die Gemeinde kann nach den Bestimmungen dieses Gesetzes folgende Steuern erheben:
 a)
 eine Handänderungssteuer;
-b)
-eine Liegenschaftensteuer.
-3
-Die Gemeinde kann weitere Steuern erheben, wie insbesondere:
-a)
-eine Erbanfall- und Schenkungssteuer;
+b) * eine Liegenschaftensteuer;
+c) * eine Erbschafts- und eine Schenkungssteuer.
+
 1)
 2)
 3)
@@ -60,6 +57,10 @@ Seite 181
 1
 
 720.200
+3
+
+Die Gemeinde kann weitere Steuern erheben, wie insbesondere:
+a) * …
 b) * eine Gästetaxe oder eine Beherbergungsabgabe;
 c)
 eine Tourismusförderungsabgabe.
@@ -102,10 +103,6 @@ Bestehende Fraktionen mit Gebietskörperschaft, die am 1. Januar 2009 eine Einko
 Jahren weiterhin tun.
 3
 Artikel 4 findet sinngemäss Anwendung.
-Art. 6
-Grundstückgewinnsteuer
-1
-Die Gemeinde erhebt eine Grundstückgewinnsteuer in der Höhe der Kantonssteuer.
 1)
 
 2
@@ -113,10 +110,13 @@ Die Gemeinde erhebt eine Grundstückgewinnsteuer in der Höhe der Kantonssteuer.
 BR 720.000
 
 720.200
+Art. 6
+Grundstückgewinnsteuer
+1
+Die Gemeinde erhebt eine Grundstückgewinnsteuer in der Höhe der Kantonssteuer.
 2
-
 Steuersubjekt, Steuerobjekt, Steuersatz und Bemessung der Steuer richten sich
-nach den Bestimmungen des kantonalen Steuergesetzes 2).
+nach den Bestimmungen des kantonalen Steuergesetzes 1).
 3
 Verlustverrechnung und Satzbestimmung sind auf das Gemeindegebiet begrenzt.
 4
@@ -162,8 +162,7 @@ Art. 9
 Von der Handänderungssteuer sind befreit:
 a)
 Handänderungen zufolge Erbfolge, Erbteilung, Vermächtnisses, Erbvorbezuges und Schenkung;
-
-2)
+1)
 
 BR 720.000
 
@@ -182,7 +181,7 @@ e)
 Handänderungen zufolge Enteignung oder freiwilliger Abtretung von Grundstücken, an denen ein Enteignungsrecht besteht;
 f)
 Handänderungen bei Überbauungen, wenn ein Handwerker Grundeigentum
-übernehmen muss, welches er innert zwei Jahren seit Abschluss des Kaufver trages weiterverkauft, ohne es vorher genutzt zu haben;
+übernehmen muss, welches er innert zwei Jahren seit Abschluss des Kaufvertrages weiterverkauft, ohne es vorher genutzt zu haben;
 g)
 Handänderungen, welche beim Erwerb des Grundstücks durch den Pfandgläubiger, den Pfandbürgen oder den Solidarschuldner zu einem Verlust führen;
 h)
@@ -298,7 +297,7 @@ die Veranlagung durch die Gemeinde.
 3
 Der Steuerbezug fällt in die Zuständigkeit der Gemeinde.
 4
-Fälligkeit und Zahlbarkeit richten sich nach den direkten Steuern, wenn die Lie genschaftensteuer mit diesen erhoben wird. Wird die Liegenschaftensteuer separat
+Fälligkeit und Zahlbarkeit richten sich nach den direkten Steuern, wenn die Liegenschaftensteuer mit diesen erhoben wird. Wird die Liegenschaftensteuer separat
 erhoben, wird sie mit der Veranlagung und Rechnungstellung fällig und ist innert 30
 Tagen zu bezahlen.
 Art. 20
@@ -306,17 +305,16 @@ Art. 20
 1
 Die Liegenschaftensteuer ist gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch1) grundpfandgesichert.
 
-2.4. KOMPETENZNORMEN FÜR WEITERE STEUERN
+2.4. ERBSCHAFTS- UND SCHENKUNGSSTEUER *
 Art. 21
 Erbschafts- und Schenkungssteuer
 1
-Die Gemeinde kann eine Erbanfall- und Schenkungssteuer erheben.
+Die Gemeinde kann eine Erbschafts- und eine Schenkungssteuer erheben. *
 2
-Ehegatten und direkte Nachkommen sind von der Besteuerung auszunehmen.
-Stief- und Pflegekinder sind den direkten Nachkommen gleichgestellt.
+Steuersubjekt, Steuerbefreiung, Steuerobjekt, Steueranspruch und Steuerbemessung, Bezug und Haftung der Erbschafts- und der Schenkungssteuer richten sich
+nach den Bestimmungen des kantonalen Steuergesetzes. *
 3
-Die Stellung eingetragener Partnerinnen oder Partner entspricht derjenigen von
-Ehegatten.
+…*
 
 1)
 
@@ -327,17 +325,24 @@ BR 210.100
 720.200
 4
 
-Zur Steuererhebung berechtigt ist die Gemeinde am Wohnsitz oder dauernden Aufenthalt des Erblassers beziehungsweise Schenkgebers. Für Grundstücke liegt die
-Steuerhoheit bei der Gemeinde am Ort der gelegenen Sache. Für Preise und Ehrengaben des Kantons liegt die Steuerhoheit bei der Wohnsitzgemeinde des Empfängers. Hat dieser seinen Wohnsitz ausserhalb des Kantons, ist die Stadt Chur zur
-Steuererhebung berechtigt. *
+Die Bestimmungen des kantonalen Steuergesetzes über die Steuerpflicht 1) finden
+analoge Anwendung. Für Preise und Ehrengaben des Kantons liegt die Steuerhoheit
+bei der Wohnsitzgemeinde des Empfängers. Hat dieser seinen Wohnsitz ausserhalb
+des Kantons, fällt der Steuerertrag an die Stadt Chur. *
 5
-Die Steuersätze dürfen folgende Maximalsätze nicht übersteigen
+Die Gemeinde legt die Steuersätze in einem formellen Gesetz fest. Diese betragen
+maximal: *
 a)
 5 Prozent: für den elterlichen Stamm;
-b)
-5 Prozent: für den Konkubinatspartner;
+b) * …
 c)
 25 Prozent: für die übrigen Begünstigten.
+6
+Veranlagung und Steuerbezug erfolgen zusammen mit der kantonalen Erbschaftssteuer und der kantonalen Schenkungssteuer durch die kantonale Steuerverwaltung. Gleiches gilt für Einsprache-, Rechtsmittel- und weitere Entscheide. *
+7
+Über Erlassgesuche und administrative Abschreibungen entscheidet die Gemeinde. *
+
+2.5. KOMPETENZNORMEN FÜR WEITERE STEUERN *
 Art. 22
 Gästetaxe *
 1
@@ -360,7 +365,16 @@ Art. 22a *
 Beherbergungsabgabe
 1
 Die Gemeinde kann eine Beherbergungsabgabe erheben.
+
+1)
+
+Artikel 107 des kantonalen Steuergesetzes (BR 720.000)
+
+7
+
+720.200
 2
+
 Steuersubjekt sind der Beherberger und der Eigennutzer. Als Eigennutzer gilt auch,
 wer in der betreffenden Gemeinde unbeschränkt steuerpflichtig ist und dort über
 eine selbst genutzte Ferienliegenschaft verfügt, es sei denn, die Gemeinde leistet aus
@@ -373,12 +387,7 @@ steuerpflichtig ist und dort nicht über eine selbst genutzte Ferienliegenschaft
 Steuerobjekt ist der direkte oder indirekte Tourismusnutzen.
 5
 Die Bemessung erfolgt aufgrund der vorhandenen Kapazitäten.
-
-7
-
-720.200
 6
-
 Die Erträge aus der Beherbergungsabgabe müssen zur Finanzierung von Ausgaben
 im Interesse und zum Nutzen der Abgabepflichtigen verwendet werden. Sie dürfen
 nicht für die Finanzierung traditioneller Gemeindeaufgaben verwendet werden.
@@ -412,8 +421,13 @@ Kirchensteuern
 Die Landeskirchen und ihre Kirchgemeinden können eine Einkommens- und Vermögenssteuer in Prozenten der einfachen Kantonssteuer erheben. Die Landeskirche
 beziehungsweise die Kirchgemeinde legt den Steuerfuss für das nachfolgende Jahr
 spätestens im Dezember fest.
+
+8
+
+720.200
 2
-Die Steuerpflicht richtet sich nach der Kirchenzugehörigkeit der einzelnen Steuerpflichtigen am Ende der Steuerperiode oder der Steuerpflicht und nach den Bestimmungen des kantonalen Steuergesetzes 1). In konfessionell gemischten Ehen sind die
+
+Die Steuerpflicht richtet sich nach der Kirchenzugehörigkeit der einzelnen Steuerpflichtigen am Ende der Steuerperiode oder der Steuerpflicht und nach den Bestimmungen des kantonalen Steuergesetzes1). In konfessionell gemischten Ehen sind die
 Gesamtfaktoren hälftig auf die beiden Ehegatten aufzuteilen.
 3
 Steuerobjekt, Steuersatz und Bemessung der Steuer richten sich nach den Bestimmungen des kantonalen Steuergesetzes. Der allgemeine Fälligkeitstermin entspricht
@@ -422,15 +436,7 @@ demjenigen der Gemeindesteuern.
 Die Veranlagung erfolgt zusammen mit der Gemeindesteuer durch die dafür zuständige Behörde. Gleiches gilt für Einsprache-, Rechtsmittel- und weitere Entscheide.
 5
 Für die Beurteilung der subjektiven Steuerpflicht ist die Kirchgemeinde zuständig.
-1)
-
-8
-
-BR 720.000
-
-720.200
 6
-
 Der Steuerbezug fällt in die Zuständigkeit der Gemeinde.
 
 4. Nach- und Strafsteuern sowie Ordnungsbussen
@@ -453,13 +459,22 @@ Wo die Veranlagung zusammen mit der Kantonssteuer erfolgt, werden die Nachund St
 Art. 26
 Gesetzliche Grundlage
 1
-Die Gemeinden regeln die Grundzüge der Steuererhebung für die Steuern nach Ar tikel 2, die Zuständigkeiten und die Fälligkeit der Steuern in einem Gesetz im formellen Sinn.
+Die Gemeinden regeln die Grundzüge der Steuererhebung für die Steuern nach Artikel 2, die Zuständigkeiten und die Fälligkeit der Steuern in einem Gesetz im formellen Sinn.
 2
 Die Landeskirchen und ihre Kirchgemeinden regeln die Steuererhebung und die
 Zuständigkeiten in einem Gesetz im formellen Sinn.
 3
 Die Gesetze nach den Absätzen 1 und 2 sind von der Regierung mit konstitutiver
 Wirkung zu genehmigen.
+1)
+2)
+
+BR 720.000
+BR 720.000
+
+9
+
+720.200
 Art. 27
 
 Behörden
@@ -476,13 +491,6 @@ Die Exekutive der Gemeinde ist zuständig für Steuererleichterungen. Sie kann w
 5
 Die Gemeinde bestimmt eine Behörde für den Entscheid über Steuererlass und
 administrative Abschreibung.
-2)
-
-BR 720.000
-
-9
-
-720.200
 Art. 28
 2. Kirchenbehörden
 1
@@ -491,7 +499,7 @@ Festlegung des Steuerfusses sowie für die Beurteilung der subjektiven Steuerpfl
 Art. 29
 Rechtsmittel
 1
-Gegen Verfügungen kann die steuerpflichtige Person innert 30 Tagen seit Zustel lung bei der Veranlagungsbehörde schriftlich Einsprache erheben.
+Gegen Verfügungen kann die steuerpflichtige Person innert 30 Tagen seit Zustellung bei der Veranlagungsbehörde schriftlich Einsprache erheben.
 2
 Gegen Einsprache- und Revisionsentscheide kann die steuerpflichtige Person innert 30 Tagen seit Zustellung beim Verwaltungsgericht schriftlich Beschwerde erheben.
 Art. 30
@@ -515,7 +523,11 @@ Anpassung der Gesetzgebung
 Die Gemeinden, Landeskirchen und Kirchgemeinden passen ihre Gesetze an das
 kantonale Recht an und reichen die Totalrevision bis spätestens am 31. Juli 2008 der
 Regierung zur Genehmigung ein.
+10
+
+720.200
 2
+
 Ab dem 1. Januar 2009 finden die Bestimmungen dieses Gesetzes direkte Anwendung und derogieren abweichende Regelungen der Gemeinden, Landeskirchen und
 Kirchgemeinden.
 3
@@ -523,21 +535,27 @@ Die Gesetze über die Kurtaxe, die Tourismusförderungsabgabe sowie die Sonderst
 sind, bedürfen keiner Revision und keiner erneuten Genehmigung.
 Art. 32
 
-1)
-
-10
-
 Änderung bisherigen Rechts1)
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-720.200
 Art. 33
 Übergangsbestimmung
 1
 Noch nicht besteuerte Erbvorbezüge an Ehegatten sowie an direkte Nachkommen
 werden per 1. Januar 2008 besteuert. Für die Besteuerung des Vorempfanges sind die
 Verhältnisse im Zeitpunkt der Ausrichtung massgebend.
+Art. 33a *
+
+Anpassung der kommunalen Gesetzgebung an die Änderung vom
+12. Februar 2019
+1
+Die Änderungen des Artikels 2 und des Artikels 21 finden direkt Anwendung und
+treten mit dem Inkrafttreten der Teilrevision des kantonalen Steuergesetzes vom
+12. Februar 2019 in Kraft.
+2
+Die im Gemeindesteuergesetz normierten Steuersätze für den elterlichen und den
+grosselterlichen Stamm sowie für die übrigen Begünstigten finden bis zu deren Änderung Anwendung, soweit sie die neuen Maximalsätze nicht übersteigen. Andernfalls gelten die Maximalsätze nach Artikel 21 Absatz 5.
+3
+Für die zeitliche Abgrenzung dieser Gesetzesänderung ist der Zeitpunkt massgebend, in welchem der steuerbegründende Tatbestand verwirklicht wurde. Altrechtliche Steuertatbestände werden weiterhin von der Gemeinde veranlagt und bezogen.
 Art. 34
 Referendum und Inkrafttreten
 1
@@ -549,8 +567,10 @@ Es tritt auf den 1. Januar 2007 in Kraft und findet unter Vorbehalt von Absatz 3
 Die Befreiung der Ehegatten und der direkten Nachkommen gemäss Artikel 21 Absatz 2 und 3 von der Erbschafts- und Schenkungssteuer gilt bereits ab 1. Januar 2008
 für alle Gemeinden zwingend.
 
+1)
 2)
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Referendumsfrist ist am 13. Dezember 2006 unbenutzt abgelaufen.
 
 11
@@ -576,6 +596,20 @@ Beschluss
 12.02.2018
 12.02.2018
 12.02.2018
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
 
 12
 
@@ -597,6 +631,20 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -616,6 +664,20 @@ Art. 22 Abs. 4
 Art. 22 Abs. 5
 Art. 22a
 Art. 23 Abs. 5
+Art. 2 Abs. 2, b)
+Art. 2 Abs. 2, c)
+Art. 2 Abs. 3, a)
+Titel 2.4.
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 21 Abs. 5
+Art. 21 Abs. 5, b)
+Art. 21 Abs. 6
+Art. 21 Abs. 7
+Titel 2.5.
+Art. 33a
 
 Änderung
 Erstfassung
@@ -635,6 +697,20 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-005
@@ -649,12 +725,29 @@ AGS Fundstelle
 2018-010
 2018-010
 2018-010
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
 
 720.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 2, b)
+Art. 2 Abs. 2, c)
+Art. 2 Abs. 3, a)
 Art. 2 Abs. 3, b)
 Art. 4 Abs. 5
 Art. 5 Abs. 1
@@ -662,7 +755,17 @@ Art. 8 Abs. 2, b)
 Art. 9 Abs. 1, b)
 Art. 11 Abs. 1, d)
 Art. 11 Abs. 1, d)
+Titel 2.4.
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
 Art. 21 Abs. 4
+Art. 21 Abs. 4
+Art. 21 Abs. 5
+Art. 21 Abs. 5, b)
+Art. 21 Abs. 6
+Art. 21 Abs. 7
+Titel 2.5.
 Art. 22
 Art. 22 Abs. 1
 Art. 22 Abs. 2
@@ -671,9 +774,13 @@ Art. 22 Abs. 4
 Art. 22 Abs. 5
 Art. 22a
 Art. 23 Abs. 5
+Art. 33a
 
 Beschluss
 31.08.2006
+12.02.2019
+12.02.2019
+12.02.2019
 12.02.2018
 31.08.2012
 17.10.2017
@@ -681,7 +788,17 @@ Beschluss
 31.08.2012
 13.01.2015
 02.02.2016
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
 31.08.2012
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
 12.02.2018
 12.02.2018
 05.12.2017
@@ -690,9 +807,13 @@ Beschluss
 12.02.2018
 12.02.2018
 12.02.2018
+12.02.2019
 
 Inkrafttreten
 01.01.2007
+01.01.2021
+01.01.2021
+01.01.2021
 01.07.2018
 01.01.2013
 01.07.2018
@@ -700,7 +821,17 @@ Inkrafttreten
 01.01.2013
 01.01.2016
 01.01.2017
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.07.2018
 01.07.2018
 01.01.2018
@@ -709,9 +840,13 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -720,6 +855,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -728,12 +873,26 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 AGS Fundstelle
+2019-015
+2019-015
+2019-015
 2018-010
 2018-002
 2015-005
 2016-001
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
 2018-010
 2018-010
 2018-005
@@ -742,5 +901,6 @@ AGS Fundstelle
 2018-010
 2018-010
 2018-010
+2019-015
 
 13
