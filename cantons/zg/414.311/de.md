@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.311"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118973/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21567"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 414.311
 
 Zentralschweizer Fachhochschul-Verordnung
-Vom 14. Dezember 2012 (Stand 1. Januar 2013)
+Vom 14. Dezember 2012 (Stand 1. Januar 2021)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Art. 19 Abs. 1 Bst. b der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111),
@@ -61,7 +61,9 @@ Art. 4
 Standards der Rechnungslegung
 1
 Für die Rechnungslegung der Fachhochschule sind die Standards von
-SWISS GAAP FER anzuwenden.
+SWISS GAAP FER mit Ausnahme von Standard Nr. 13 anzuwenden. *
+2
+Die langfristigen Mietverträge werden im Anhang zur Jahresrechnung offengelegt. *
 Art. 5
 Anpassungen jährliche Finanzierung
 1
@@ -168,18 +170,28 @@ Arthur Wolfisberg
 Änderungstabelle - Nach Beschluss
 Beschluss
 14.12.2012
+19.03.2021
+19.03.2021
 
 Inkrafttreten
 01.01.2013
+01.01.2021
+01.01.2021
 
 Element
 Erlass
+Art. 4 Abs. 1
+Art. 4 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2014/026
+GS 2021/019
+GS 2021/019
 
 5
 
@@ -188,17 +200,27 @@ GS 2014/026
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 4 Abs. 1
+Art. 4 Abs. 2
 
 6
 
 Beschluss
 14.12.2012
+19.03.2021
+19.03.2021
 
 Inkrafttreten
 01.01.2013
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2014/026
+GS 2021/019
+GS 2021/019
