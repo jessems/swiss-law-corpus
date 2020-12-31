@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191838/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. November 2020)
+vom 4. Januar 2011 (Stand 1. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -201,6 +201,9 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -217,9 +220,6 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 4
-Anhang 4
-Anhang 5
-Anhang 5
 
 4
 
@@ -300,19 +300,20 @@ Vollzugsbeginn
 2018-001
 2020-030
 2014-020
-2015-042
 2015-041
+2015-042
 2016-001
 2017-023
 2017-046
 2018-001
 2020-067
+2020-122
 2013-001
 2016-025
 2016-056
 2017-046
-2018-001
 2018-017
+2018-001
 2018-052
 2019-002
 2019-020
@@ -322,10 +323,9 @@ Vollzugsbeginn
 2020-017
 2020-028
 2020-054
+2020-084
+2020-100
 2015-020
-2018-001
-2015-019
-2016-055
 
 05.12.2017
 05.12.2017
@@ -338,6 +338,7 @@ Vollzugsbeginn
 27.06.2017
 05.12.2017
 25.08.2020
+15.12.2020
 11.06.2013
 15.12.2015
 19.04.2016
@@ -353,10 +354,9 @@ Vollzugsbeginn
 24.03.2020
 05.05.2020
 23.06.2020
+13.10.2020
+08.12.2020
 03.02.2015
-05.12.2017
-27.01.2015
-17.05.2016
 
 01.01.2018
 01.01.2018
@@ -369,6 +369,7 @@ Vollzugsbeginn
 01.10.2017
 01.01.2018
 01.11.2020
+01.01.2021
 01.07.2013
 01.01.2016
 01.05.2016
@@ -384,20 +385,24 @@ Vollzugsbeginn
 01.06.2020
 16.03.2020
 17.03.2020
+01.01.2021
+01.01.2021
 01.01.2015
-01.01.2018
-01.01.2015
-01.06.2016
 
 141.41
 Bestimmung
+Anhang 4
 Anhang 5
 Anhang 5
 Anhang 5
+Anhang 5
+Anhang 5
 Anhang 6
 Anhang 6
 Anhang 6
 Anhang 6
+Anhang 6
+Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
@@ -429,8 +434,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2018-001
+2015-019
+2016-055
 2017-023
 2018-001
 2020-020
@@ -438,6 +451,7 @@ nGS-Fundstelle
 2017-046
 2018-001
 2019-102
+2020-097
 2013-016
 2016-055
 2017-008
@@ -445,12 +459,16 @@ nGS-Fundstelle
 2019-036
 2020-004
 2020-043
+2020-080
 2017-017
 2018-001
 2019-089
 2020-042
 
 Erlassdatum
+05.12.2017
+27.01.2015
+17.05.2016
 14.03.2017
 05.12.2017
 04.04.2020
@@ -458,6 +476,7 @@ Erlassdatum
 27.06.2017
 05.12.2017
 10.12.2019
+10.11.2020
 08.10.2013
 17.05.2016
 22.11.2016
@@ -465,12 +484,16 @@ Erlassdatum
 16.04.2019
 07.01.2020
 26.05.2020
+13.10.2020
 13.12.2016
 05.12.2017
 03.12.2019
 19.05.2020
 
 Vollzugsbeginn
+01.01.2018
+01.01.2015
+01.06.2016
 01.04.2017
 01.01.2018
 08.04.2020
@@ -478,6 +501,7 @@ Vollzugsbeginn
 01.10.2017
 01.01.2018
 01.02.2020
+01.01.2021
 01.11.2013
 01.06.2016
 01.01.2017
@@ -485,6 +509,7 @@ Vollzugsbeginn
 01.06.2019
 01.01.2020
 01.07.2020
+01.01.2021
 01.06.2017
 01.01.2018
 01.01.2020
@@ -507,19 +532,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 46–2
 2013-001
 2013-016
 2014-020
-2015-041
 2015-042
+2015-041
 2015-019
 2015-020
 2016-001
@@ -530,11 +550,6 @@ nGS-Fundstelle
 2017-008
 2017-017
 2017-023
-2017-023
-2017-033
-2017-046
-2017-046
-2017-046
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -554,11 +569,6 @@ Erlassdatum
 22.11.2016
 13.12.2016
 14.03.2017
-14.03.2017
-16.05.2017
-27.06.2017
-27.06.2017
-27.06.2017
 
 Vollzugsbeginn
 01.02.2011
@@ -577,11 +587,6 @@ Vollzugsbeginn
 01.01.2017
 01.06.2017
 01.04.2017
-01.04.2017
-01.07.2017
-01.10.2017
-01.10.2017
-01.10.2017
 
 Bestimmung
 Erlass
@@ -600,28 +605,38 @@ Anhang 7
 Anhang 7
 Anhang 8
 Anhang 2
-Anhang 5
-Anhang 6
-Anhang 2
-Anhang 3
-Anhang 6
 
 5
 
 141.41
 Erlassdatum
+14.03.2017
+16.05.2017
+27.06.2017
+27.06.2017
+27.06.2017
 05.12.2017
 05.12.2017
 05.12.2017
 05.12.2017
 
 Vollzugsbeginn
+01.04.2017
+01.07.2017
+01.10.2017
+01.10.2017
+01.10.2017
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
 
 Bestimmung
+Anhang 5
+Anhang 6
+Anhang 2
+Anhang 3
+Anhang 6
 Art. 1, Abs. 3
 Art. 2, Abs. 1
 Art. 2, Abs. 1, a)
@@ -667,6 +682,8 @@ Art. 6
 26.05.2020
 23.06.2020
 25.08.2020
+13.10.2020
+13.10.2020
 
 01.01.2018
 01.01.2018
@@ -696,6 +713,8 @@ Art. 6
 01.07.2020
 17.03.2020
 01.11.2020
+01.01.2021
+01.01.2021
 
 Art. 6, Abs. 1
 Art. 6a
@@ -725,10 +744,17 @@ Anhang 8
 Anhang 7
 Anhang 3
 Anhang 2
+Anhang 3
+Anhang 7
 
 6
 
 Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 eingefügt
 geändert
 geändert
@@ -738,6 +764,8 @@ eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -766,6 +794,12 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2017-023
+2017-033
+2017-046
+2017-046
+2017-046
+2018-001
 2018-001
 2018-001
 2018-001
@@ -782,14 +816,13 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
-2018-001
 2018-052
 2019-002
 2019-020
 2019-036
 2019-036
-2019-047
 2019-048
+2019-047
 2019-089
 2019-102
 2020-004
@@ -801,6 +834,36 @@ nGS-Fundstelle
 2020-043
 2020-054
 2020-067
+2020-084
+2020-080
+
+141.41
+Erlassdatum
+10.11.2020
+08.12.2020
+15.12.2020
+
+Vollzugsbeginn
+01.01.2021
+01.01.2021
+01.01.2021
+
+Bestimmung
+Anhang 6
+Anhang 3
+Anhang 2
+
+Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2020-097
+2020-100
+2020-122
+
+7
 
 141.41
 Anhang
@@ -1277,6 +1340,49 @@ Geldspiele vom 25. August 2020, nGS 2020-067 (sGS 455.11).
 Angelegenheit
 Nr.
 
+VD.A.126
+
+Zuständige
+Dienststelle
+
+Volkswirtschaftsdepartement
+
+Umschreibung
+
+Grundlage
+
+Mitteilungen und
+Verfügungen im
+Zusammenhang mit
+Covid-19-Härtefallmassnahmen
+
+Art. 12 der
+Verordnung des
+Kantons St.Gallen
+über Härtefallmassnahmen für
+Unternehmen in
+Zusammenhang
+mit der Covid-19
+Epidemie
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Leiterin oder Leiter
+des Amtes für
+Wirtschaft und
+Arbeit oder
+Leiterin oder Leiter
+der Hauptabteilung
+Standortförderung
+
+6	Eingefügt durch Abschnitt II der V des Kantons St.Gallen über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 15. Dezember 2020, nGS 2020122.
+
+141.41
+Angelegenheit
+Nr.
+
 Zuständige
 Dienststelle
 
@@ -1288,7 +1394,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.01.016
+VD.B.01.017
 
 Amt für
 Wirtschaft
@@ -1317,7 +1423,7 @@ Sachbearbeiter
 der Abteilung
 Arbeitsinspektorat
 
-VD.B.01.027
+VD.B.01.028
 
 …
 
@@ -1327,7 +1433,7 @@ VD.B.01.027
 
 …
 
-VD.B.01.037
+VD.B.01.038
 
 …
 
@@ -1337,7 +1443,7 @@ VD.B.01.037
 
 …
 
-VD.B.01.047
+VD.B.01.048
 
 …
 
@@ -1347,7 +1453,7 @@ VD.B.01.047
 
 …
 
-VD.B.01.058
+VD.B.01.059
 
 Amt für
 Wirtschaft
@@ -1368,7 +1474,7 @@ Leiter und
 Sachbearbeiterin
 oder Sachbearbeiter der Hauptabteilung Support
 
-VD.B.01.068
+VD.B.01.069
 
 Amt für
 Wirtschaft
@@ -1387,12 +1493,6 @@ Konsumkredit
 
 Leiterin oder Leiter
 der Hauptabteilung Support
-
-VD.B.01.079
-
-Amt für
-Wirtschaft
-und Arbeit
 
 Verfügen von
 Massnahmen und
@@ -1417,11 +1517,14 @@ vom Hauptabteilungsleiter bezeichnete Sachbearbei­
 terin oder bezeichneter Sachbearbeiter der Abteilung
 Arbeitsmarkt
 
-6	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-7	Aufgehoben durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-8	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-9
-Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+VD.B.01.0710 Amt für
+Wirtschaft
+und Arbeit
+
+7	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+8	Aufgehoben durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+9	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+10 Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
 
 141.41
 Angelegenheit
@@ -1438,7 +1541,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.01.0810 Amt für
+VD.B.01.0811 Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -1467,7 +1570,7 @@ Sachbearbeiter
 der Abteilung
 Arbeitsmarkt
 
-VD.B.01.0911 Amt für
+VD.B.01.0912 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1488,7 +1591,7 @@ Sachbearbeiterin
 oder Sachbearbeiter der Hauptab­
 teilung Support
 
-VD.B.01.1012 Amt für
+VD.B.01.1013 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1515,9 +1618,9 @@ Sachbearbeiter
 der Abteilung
 Arbeitsmarkt
 
-10	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
-11	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-12 Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+11	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+12	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+13 Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
 
 141.41
 Angelegenheit
@@ -1526,7 +1629,7 @@ Nr.
 Zuständige
 Dienststelle
 
-VD.B.02.0113 Amt für
+VD.B.02.0114 Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -1580,7 +1683,7 @@ Leiter und Mitarbeiterin oder
 Mitarbeiter des
 Rechtsdienstes
 
-13	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+14	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 
 141.41
@@ -1598,7 +1701,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.02.0214 Amt für
+VD.B.02.0215 Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -1621,7 +1724,7 @@ Leiterin oder Leiter
 des Rechtsdienstes:
 kollektiv zu zweien
 
-VD.B.02.0315 Amt für
+VD.B.02.0316 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1681,7 +1784,7 @@ Regionalförsterin
 oder
 Regionalförster
 
-VD.B.04.0116 Landwirtschaftsamt
+VD.B.04.0117 Landwirtschaftsamt
 
 Vollzug der
 Direktzahlungsverordnung
@@ -1693,7 +1796,7 @@ Leiterin oder
 Leiter der Abteilung
 Direktzahlungen
 
-VD.B.04.0216 Landwirtschaftsamt
+VD.B.04.0217 Landwirtschaftsamt
 
 Vollzug der Einzelkulturbeitrags­
 verordnung
@@ -1705,7 +1808,7 @@ Leiterin oder
 Leiter der Abteilung
 Direktzahlungen
 
-VD.B.04.0317 …
+VD.B.04.0318 …
 
 …
 
@@ -1713,11 +1816,11 @@ VD.B.04.0317 …
 
 …
 
-14	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+15	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-15 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-16	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-17	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+16 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+17	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+18	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1729,7 +1832,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-VD.B.04.0418 Landwirtschaftsamt
+VD.B.04.0419 Landwirtschaftsamt
 
 Vollzug der Landwirtschaftlichen
 Begriffsverordnung
@@ -1825,7 +1928,7 @@ oder Sachbearbeiter des Bereichs
 landwirtschaftliche
 Pacht
 
-VD.B.04.0919 Landwirtschaftsamt
+VD.B.04.0920 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Bodenverbesserungen
@@ -1844,8 +1947,8 @@ Nr.
 Zuständige
 Dienststelle
 
-18	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 19	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+20	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1862,7 +1965,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.04.1020 Landwirtschaftsamt
+VD.B.04.1021 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Landwirtschaftliche Gebäude
@@ -1875,7 +1978,7 @@ Art. 42 der eidgenössischen Strukturverbesserungsverordnung
 Landwirtschaftliche Kreditgenossenschaft des
 Kantons St.Gallen
 
-VD.B.04.1120 Landwirtschaftsamt
+VD.B.04.1121 Landwirtschaftsamt
 
 Vollzug des
 Pflanzenschutzes
@@ -1896,7 +1999,7 @@ Leiter der
 Fachstelle für
 Pflanzenschutz
 
-VD.B.04.1220 Landwirtschaftsamt
+VD.B.04.1221 Landwirtschaftsamt
 
 Vollzug des Pflanzenschutzes im Bereich
 Landwirtschaft und
@@ -1936,7 +2039,7 @@ für Weinbau
 
 Landwirtschaftsamt
 
-20	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+21	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1995,7 +2098,7 @@ des Amtes für
 Natur, Jagd und
 Fischerei
 
-VD.B.05.0221 Amt für Natur,
+VD.B.05.0222 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2019,7 +2122,7 @@ für Natur, Jagd und
 Fischerei
 
 VD.B.05.02.01 Amt für Natur,
-22
+23
 Jagd und
 Fischerei
 
@@ -2039,9 +2142,9 @@ sowie kantonale
 Fischereiaufseherinnen und
 Fischereiaufseher
 
-21	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+22	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-22	Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+23	Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 Angelegenheit
@@ -2058,7 +2161,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.05.0323 Amt für Natur,
+VD.B.05.0324 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2087,7 +2190,7 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-VD.B.05.0424 Amt für Natur,
+VD.B.05.0425 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2109,7 +2212,7 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-VD.B.05.0525 Amt für Natur,
+VD.B.05.0526 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2124,7 +2227,7 @@ Baugesetz
 Leiterin oder Leiter
 Kantonsforstamt
 
-VD.B.05.0625 Amt für Natur,
+VD.B.05.0626 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -2139,11 +2242,11 @@ der Abteilung
 Natur und
 Landschaft
 
-23	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+24	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-24	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+25	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-25 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+26 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 Anhang
@@ -3207,7 +3310,74 @@ Adoptiv- und
 Pflegefamilien des
 Amtes für Soziales
 
-DI.B.01.0121
+DI.A.3721
+
+Departement
+des Innern
+
+Erteilung und
+Entzug der Anerkennung von
+Anbietern des
+betreuten Wohnens
+
+Art. 4ter Abs. 3 des
+Ergänzungsleistungsgesetzes
+
+Leiterin oder Leiter
+des Amtes für
+Soziales
+
+DI.A.3822
+
+Departement
+des Innern
+
+Prüfung von
+Gesuchen, Entscheid
+über Anspruchs­
+berechtigung und
+Höhe des Kantonsbeitrags je Gemeinde
+sowie Ausrichtung
+und Rückforderung
+
+Art. 6 des Gesetzes
+über Beiträge
+für familien- und
+schulergänzende
+Kinderbetreuung
+
+Leiterin oder Leiter
+der Abteilung
+Kinder und Jugend
+des Amtes für
+Soziales
+
+18	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
+19	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+48–37 (sGS 381.11).
+20	Eingefügt durch X. Nachtrag vom 30. Oktober 2018, nGS 2019-002.
+21	Eingefügt durch Abschnitt II des V. Nachtrags zur V über die Vergütung von Krankheits- und
+Behinderungskosten bei den Ergänzungsleistungen vom 13. Oktober 2020, nGS 2020-084 (sGS
+351.53).
+22	Eingefügt durch XVII. Nachtrag vom 8. Dezember 2020, nGS 2020-100.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.B.01.0123
 
 Amt für
 Gemeinden
@@ -3226,7 +3396,7 @@ Leiterin oder Leiter
 der Abteilung
 Zivilstandswesen
 
-DI.B.01.0221
+DI.B.01.0223
 
 Amt für
 Gemeinden
@@ -3250,29 +3420,7 @@ oder Mitarbeiter
 des juristischen
 Stabs
 
-18	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-19	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
-48–37 (sGS 381.11).
-20	Eingefügt durch X. Nachtrag vom 30. Oktober 2018, nGS 2019-002.
-21 Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-DI.B.01.03 22
+DI.B.01.03 23
 
 Amt für
 Gemeinden
@@ -3300,7 +3448,7 @@ Sonderzivilstandsbeamtin oder
 Sonderzivilstandsbeamter der
 Abteilung Zivilstandswesen
 
-DI.B.01.04 22
+DI.B.01.04 23
 
 Amt für
 Gemeinden
@@ -3329,7 +3477,23 @@ oder Mitarbeiter
 des juristischen
 Stabs
 
-DI.B.01.05 22
+23	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+DI.B.01.05 24
 
 Amt für
 Gemeinden
@@ -3382,24 +3546,6 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-22	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
 DI.B.02.03
 
 Amtsnotariat
@@ -3419,7 +3565,7 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-DI.B.03.0123
+DI.B.03.0125
 
 Amt für
 Soziales
@@ -3443,7 +3589,27 @@ beiterin oder
 Sachbearbeiter der
 IVSE-Verbindungsstelle
 
-DI.B.03.02 23
+Nr.
+
+24	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+25	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.B.03.02 26
 
 Amt für
 Soziales
@@ -3507,24 +3673,7 @@ Abteilung Kinder
 und Jugend des
 Amtes für Soziales
 
-23	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-DI.B.03.04 24
+DI.B.03.04 27
 
 Amt für
 Soziales
@@ -3550,7 +3699,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.B.03.05 25
+DI.B.03.05 28
 
 Amt für
 Soziales
@@ -3569,7 +3718,27 @@ Leiterin oder
 Leiter der
 Abteilung Alter
 
-DI.B.03.06 26
+26	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+27	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
+28 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.B.03.06 29
 
 Amt für
 Soziales
@@ -3590,7 +3759,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.B.03.07 27
+DI.B.03.07 30
 
 Amt für
 Soziales
@@ -3615,7 +3784,7 @@ der Abteilung
 Familie und
 Sozialhilfe
 
-DI.B.03.08 28
+DI.B.03.08 31
 
 Amt für
 Soziales
@@ -3637,14 +3806,11 @@ Sachbearbeiter
 der Sozialhilfe des
 Amtes für Soziales
 
-24	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-25 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
-26	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+29	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
 48–37 (sGS 381.11).
-27	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
+30	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
 4. Dezember 2012, nGS 48–46 (sGS 912.3).
-28	Eingefügt durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
+31	Eingefügt durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
 vom 16. April 2019, nGS 2019-036 (sGS 911.11).
 
 141.41
@@ -3662,7 +3828,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.03.09 29 Amt für
+DI.B.03.09 32 Amt für
 Soziales
 
 Prüfung von
@@ -3689,7 +3855,7 @@ Kinder und Jugend
 des Amtes für
 Soziales
 
-DI.B.03.10 30
+DI.B.03.10 33
 
 Rückforderung
 von Ausfallentschädigungen
@@ -3717,10 +3883,10 @@ Amtes für Soziales
 Amt für
 Soziales
 
-29	Geändert durch Abschnitt II der VV zur eidgenössischen V über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus (Covid-19) auf die
+32	Geändert durch Abschnitt II der VV zur eidgenössischen V über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus (Covid-19) auf die
 institutionelle familienergänzende Kinderbetreuung vom 23. Juni 2020, nGS 2020-054 (sGS
 221.201).
-30	Eingefügt durch Abschnitt II der VV zur eidgenössischen V über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus (Covid-19) auf die
+33	Eingefügt durch Abschnitt II der VV zur eidgenössischen V über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus (Covid-19) auf die
 institutionelle familienergänzende Kinderbetreuung vom 23. Juni 2020, nGS 2020-054 (sGS
 221.201).
 
@@ -3739,7 +3905,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.04 31
+DI.B.04 34
 
 Grundbuchaufsicht
 
@@ -3772,7 +3938,7 @@ Mitarbeiter
 der Abteilung
 Grundbuchaufsicht
 
-DI.B.05 32
+DI.B.05 35
 
 …
 
@@ -3782,7 +3948,7 @@ DI.B.05 32
 
 …
 
-DI.B.05.0133
+DI.B.05.0136
 
 Amt für Kultur
 
@@ -3799,7 +3965,7 @@ Leiterin oder Leiter
 der Abteilung
 Denkmalpflege
 
-DI.B.05.0233
+DI.B.05.0236
 
 Amt für Kultur
 
@@ -3818,7 +3984,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.0334
+DI.B.05.0337
 
 …
 
@@ -3828,7 +3994,30 @@ DI.B.05.0334
 
 …
 
-DI.B.05.04 35
+34	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+35	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
+vom 19. Juni 2018, nGS 2018-052 (sGS 277.11).
+36	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+37	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048 (sGS 277.12).
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+DI.B.05.04 38
 
 Amt für Kultur
 
@@ -3846,32 +4035,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-31	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
-32	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
-vom 19. Juni 2018, nGS 2018-052 (sGS 277.11).
-33	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-34	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048 (sGS 277.12).
-35	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048 (sGS 277.12).
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-DI.B.05.05 36
+DI.B.05.05 38
 
 Amt für Kultur
 
@@ -3889,7 +4053,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.06 36
+DI.B.05.06 38
 
 Amt für Kultur
 
@@ -3910,7 +4074,7 @@ Leiterin oder Leiter
 oder Fachperson
 Kulturerbe
 
-DI.B.05.0737
+DI.B.05.0739
 
 Amt für Kultur
 
@@ -3930,9 +4094,9 @@ Leiterin oder Leiter
 oder Fachperson
 Kulturförderung
 
-36	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048.
-37	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
+38	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048 (sGS 277.12).
+39	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
 2019-047.
 
 141.41
@@ -5472,6 +5636,25 @@ der Abteilung
 Wohnbauförderung
 des Generalsekretariats
 
+1
+
+sGS 140.1.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
 BD.A.07
 
 Baudepartement
@@ -5489,20 +5672,6 @@ Leiterin oder Leiter
 der Abteilung
 Wohnbauförderung
 des Generalsekretariats
-
-1
-
-sGS 140.1.
-
-141.41
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 BD.A.08
 
@@ -5616,28 +5785,20 @@ Einreichung von
 Baugesuchen sowie
 Sondernutzungs­
 plänen für kantonale
-Hochbauvorhaben
-bzw. für kantonales
-Grundeigentum,
-ausgenommen über
-Grundstücke von
-Strassenprojekten
-und im Strassen­
-unterhalt
-
-Zuständige
-Dienststelle
-
-Nr.
+Bauvorhaben bzw.
+für kantonales
+Grundeigentum im
+Immobilienportfolio
+Hochbauten
 
 2
 3
 
-Aufgehoben durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-
 Kantonsbaumeisterin oder
 Kantonsbaumeister
+
+Aufgehoben durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
 
 141.41
 Angelegenheit
@@ -5654,65 +5815,131 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BD.A.154
-
-Baudepartement
-
-Abschluss von Mietund Pachtverträgen
-für die Staatsverwaltung, ausgenommen
-über Grundstücke von
-Strassenprojekten und
-im Strassenunterhalt
-
-Kantonsbaumeisterin oder
-Kantonsbaumeister
-
-BD.A.164
-
-Baudepartement
-
-Erhebung und Rückzug von Einsprachen
-und Rechtsmitteln
-bei Baubewilligungsverfahren von D
-­ ritten, soweit kantonales
-Grundeigentum
-betroffen ist, ausge­nommen Grundstücke von Strassenprojekten und im
-Strassenunterhalt
-
-Kantonsbaumeisterin oder
-Kantonsbaumeister
-
-BD.A.175
+BD.A.14.014
 
 Baudepartement
 
 Einreichung von
-Rechtsmitteln
-und Vertretung in
-Rechtsmittelverfahren betreffend
-Verfügungen über
-Baugesuche des
-Kantons
+Baugesuchen sowie
+Sondernutzungs­
+plänen für kantonale
+Bauvorhaben bzw.
+für kantonales
+Grundeigentum im
+Immobilienportfolio
+Strassen
 
-BD.A.18
+BD.A.155
+
+…
+
+…
+
+BD.A.15.014
 
 Baudepartement
 
-Erlass von
-Verfügungen nach
-der Verordnung
-über das öffentliche
-Beschaffungswesen
-über Ausschreibungen, Ausschluss
-von Anbietern und
-Abbruch des Verfahrens
+Abschluss von Mietund Pachtverträgen
+mit Dritten zur
+Überlassung von
+kantonalem Grundeigentum im
+Immobilienportfolio
+Strassen sowie zur
+Anmietung von
+fremdem Grund­
+eigentum
 
-Leiterin oder
-Leiter der
-Zentralen Dienste
-des Hochbauamtes
+Mitarbeiterinnen
+und Mitarbeiter
+der Dienststelle
+Grundstück­
+geschäfte
 
-BD.A.19
+BD.A.166
+
+Baudepartement
+
+Erhebung und Rückzug von Rechtsmitteln
+bei Baubewilligungsverfahren von Dritten,
+soweit kantonales
+Grundeigentum im
+Immobilienportfolio
+Hochbauten oder
+damit verbundene
+kantonale Interessen
+betroffen sind
+
+Kantonsbaumeisterin oder
+Kantonsbaumeister
+
+4
+5
+6
+
+Kantonsingenieurin oder
+Kantonsingenieur
+
+…
+
+…
+
+Eingefügt durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+Aufgehoben durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+BD.A.16.017
+
+Baudepartement
+
+Erhebung und
+Rückzug von
+Rechtsmitteln bei
+Baubewilligungs­
+verfahren von Dritten,
+soweit kantonales
+Grundeigentum im
+Immobilienportfolio
+Strassen oder damit
+verbundene kantonale
+Interessen betroffen
+sind
+
+BD.A.178
+
+…
+
+…
+
+…
+
+…
+
+BD.A.188
+
+…
+
+…
+
+…
+
+…
+
+BD.A.199
 
 Baudepartement
 
@@ -5724,53 +5951,11 @@ und die Departemente im Bereich
 des Finanz- und
 Verwaltungsvermögens
 
-Mitarbeiterinnen
-und Mitarbeiter
-des Dienstes
-für Grundstückgeschäfte im
-Tiefbauamt
+BD.A.208
 
-4
-5
+…
 
-Art. 152 des
-Planungs- und
-Baugesetzes
-
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-
-Kantonsbaumeisterin oder
-Kantonsbaumeister
-
-141.41
-Angelegenheit
-Zuständige
-Dienststelle
-
-Nr.
-
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-BD.A.20
-
-Baudepartement
-
-Abschluss von
-Miet- und Pachtverträgen über
-Liegenschaften des
-Verwaltungsvermögens von Kantonsstrassenprojekten
-
-Mitarbeiterinnen
-und Mitarbeiter
-des Dienstes
-für Grundstückgeschäfte
+…
 
 BD.A.21
 
@@ -5783,11 +5968,6 @@ usw. im Zusammenhang mit kantonalen
 Hochbauten sowie
 Kantonsstrassen
 
-Kantonsbaumeisterin oder
-Kantonsbaumeister
-und Kantonsingenieurin oder
-Kantonsingenieur
-
 BD.A.22
 
 Baudepartement
@@ -5798,7 +5978,8 @@ nach Strassengesetz
 Art. 42 des
 Strassengesetzes
 
-Kantonsingenieurin oder
+Kantonsingenieurin
+oder
 Kantonsingenieur
 
 BD.A.23
@@ -5815,7 +5996,47 @@ Leiterin oder Leiter
 des Rechtsdienstes
 des Tiefbauamtes
 
-BD.A.246
+7
+8
+9
+
+Kantonsingenieurin oder
+Kantonsingenieur
+
+Mitarbeiterinnen
+und Mitarbeiter
+der Dienststelle
+Grundstückgeschäfte im
+Tiefbauamt
+
+…
+
+…
+Kantonsbaumeisterin oder
+Kantonsbaumeister
+und Kantonsingenieurin oder
+Kantonsingenieur
+
+Eingefügt durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+Aufgehoben durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+BD.A.2410
 
 Baudepartement
 
@@ -5831,7 +6052,7 @@ Hydrometrie des
 Amtes für Wasser
 und Energie
 
-BD.A.25
+BD.A.25 11
 
 Baudepartement
 
@@ -5843,57 +6064,35 @@ Lärmschutzverordnung
 
 Mitarbeiterinnen
 und Mitarbeiter
-des Dienstes
-für Grundstückgeschäfte im
+der Dienststelle
+Grundstückgeschäfte im
 Tiefbauamt
 
-BD.A.26
+BD.A.2612
 
-Baudepartement
+…
 
-Abschluss von Mietund Pachtverträgen
-über Liegenschaften
-des Verwaltungsvermögens im
-Strassenunterhalt
+…
 
-Strasseninspektorin
-oder
-Strasseninspektor
+…
 
-BD.A.276
+…
+
+BD.A.2710
 
 Baudepartement
 
 Persönliche Anzeige
 nach Wasserbaugesetz
 
-6
-
 Art. 25 des
 Wasserbaugesetzes
-
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 
 Leiterin oder Leiter
 des Amtes für
 Wasser und Energie
 
-141.41
-Angelegenheit
-Zuständige
-Dienststelle
-
-Nr.
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BD.A.287
+BD.A.2813
 
 Baudepartement
 
@@ -5911,11 +6110,10 @@ und Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.28.018
+BD.A.28.0114 Baudepartement
 
-Baudepartement
-
-Entscheid über Einsprachen bei Vorhaben an kantonalen Gewässern
+Entscheid über Einsprachen bei Vorhaben an kantonalen
+Gewässern
 
 Art. 31 des Wasserbaugesetzes in Verbindung mit Art. 2
 Abs. 2 der Wasserbauverordnung
@@ -5924,9 +6122,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.299
-
-Baudepartement
+BD.A.2910
 
 Bewilligungen für
 den Materialbezug
@@ -5943,7 +6139,34 @@ Leiter der Abteilung Wasserbau des
 Amtes für Wasser
 und Energie
 
-BD.A.309
+10
+11
+12
+13
+14
+
+Baudepartement
+
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+Aufgehoben durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
+Eingefügt durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
 
 Baudepartement
 
@@ -5964,7 +6187,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.30.0110 Baudepartement
+BD.A.30.0116 Baudepartement
 
 Genehmigung von
 Vereinbarungen
@@ -5986,7 +6209,9 @@ oder Leiter des
 Rechtsdienstes des
 Amtes für Umwelt
 
-BD.A.319
+BD.A.3115
+
+Baudepartement
 
 Genehmigung
 des generellen
@@ -6001,34 +6226,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-7
-8
-9
-10
-
-Baudepartement
-
-Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
-Eingefügt durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-
-141.41
-Angelegenheit
-Zuständige
-Dienststelle
-
-Nr.
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BD.A.3211
+BD.A.3215
 
 Baudepartement
 
@@ -6050,7 +6248,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.3311
+BD.A.3315
 
 Baudepartement
 
@@ -6066,7 +6264,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.3411
+BD.A.3415
 
 Baudepartement
 
@@ -6084,81 +6282,13 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.3512
+BD.A.3015
 
-Baudepartement
-
-Vollzug der
-gewässerschutzrechtlichen
-Vorschriften bei
-Verleihungen nach
-dem Gesetz über die
-Gewässernutzung
-
-Art. 4 der
-Verordnung zum
-Vollzugsgesetz zur
-eidgenössischen
-Gewässerschutzgesetzgebung
-
-Leiterin oder
-Leiter des Amtes
-für Wasser und
-Energie und
-Leiterin oder Leiter
-der Abteilung
-Wasserkraft
-
-BD.A.3611
-
-Baudepartement
-
-Fortleitung
-von Quell- oder
-Grundwasser über
-die Kantonsgrenze
-
-Art. 10 des Gesetzes Leiterin oder
-über die Gewässer- Leiter des Amtes
-für Wasser und
-nutzung
-Energie
-
-BD.A.3711
-
-Baudepartement
-
-Verleihung von
-Wassernutzungsrechten
-
-Art. 13 des Gesetzes Leiterin oder
-über die Gewässer- Leiter des Amtes
-für Wasser und
-nutzung
-Energie
-
-BD.A.3811
-
-Baudepartement
-
-Verfügung
-über die gemeinsame Nutzung
-eines Gewässers
-
-Art. 20 Abs. 1 des
-Gesetzes über die
-Gewässernutzung
-
-11
-12
+15
+16
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-Leiterin oder
-Leiter des Amtes
-für Wasser und
-Energie
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 
 141.41
 Angelegenheit
@@ -6175,7 +6305,69 @@ Umschreibung
 
 Grundlage
 
-BD.A.3913
+BD.A.3517
+
+Baudepartement
+
+Vollzug der
+gewässerschutzrechtlichen
+Vorschriften bei
+Verleihungen nach
+dem Gesetz über die
+Gewässernutzung
+
+Art. 4 der
+Verordnung zum
+Vollzugsgesetz zur
+eidgenössischen
+Gewässerschutzgesetzgebung
+
+BD.A.3618
+
+Baudepartement
+
+Fortleitung
+von Quell- oder
+Grundwasser über
+die Kantonsgrenze
+
+Art. 10 des Gesetzes Leiterin oder
+über die Gewässer- Leiter des Amtes
+für Wasser und
+nutzung
+Energie
+
+BD.A.3718
+
+Baudepartement
+
+Verleihung von
+Wassernutzungsrechten
+
+Art. 13 des Gesetzes Leiterin oder
+über die Gewässer- Leiter des Amtes
+für Wasser und
+nutzung
+Energie
+
+BD.A.3818
+
+Baudepartement
+
+Verfügung
+über die gemeinsame Nutzung
+eines Gewässers
+
+Art. 20 Abs. 1 des
+Gesetzes über die
+Gewässernutzung
+
+Leiterin oder
+Leiter des Amtes
+für Wasser und
+Energie
+
+BD.A.3918
 
 Baudepartement
 
@@ -6183,13 +6375,16 @@ Zustimmung
 zur Übertragung
 einer Verleihung
 
-Art. 23 des Gesetzes Leiterin oder
-über die Gewässer- Leiter des Amtes
+Art. 23 des
+Gesetzes über die
+Gewässernutzung
+
+Leiterin oder
+Leiter des Amtes
 für Wasser und
-nutzung
 Energie
 
-BD.A.4013
+BD.A.4018
 
 Baudepartement
 
@@ -6198,13 +6393,16 @@ ohne Verleihung
 betriebenen
 Nutzungsanlagen
 
-Art. 51 des Gesetzes Leiterin oder
-über die Gewässer- Leiter des Amtes
+Art. 51 des
+Gesetzes über die
+Gewässernutzung
+
+Leiterin oder
+Leiter des Amtes
 für Wasser und
-nutzung
 Energie
 
-BD.A.4113
+BD.A.4118
 
 Baudepartement
 
@@ -6230,7 +6428,36 @@ sowie Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.41.0114 Baudepartement
+17
+18
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
+Leiterin oder
+Leiter des Amtes
+für Wasser und
+Energie und
+Leiterin oder Leiter
+der Abteilung
+Wasserkraft
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BD.A.41.0119 Baudepartement
 
 Herausgabe
 amtlicher Akten
@@ -6249,7 +6476,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.01.0115 Amt für Raumentwicklung
+BD.B.01.0120 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen über
@@ -6268,25 +6495,7 @@ Leiterin oder
 Leiter Abteilung
 Ortsplanung
 
-13
-14
-15
-
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-
-141.41
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-BD.B.01.0216 Amt für Raumentwicklung
+BD.B.01.0220 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen
@@ -6303,7 +6512,7 @@ Leiter Abteilung
 Bauen ausserhalb
 der Bauzonen
 
-BD.B.01.02.01 Amt für Raum16
+BD.B.01.02.01 Amt für Raum20
 entwicklung
 und Geo­information
 
@@ -6339,6 +6548,30 @@ Kantonsgeometerin
 oder
 Kantonsgeometer
 
+19
+20
+
+Amt für Raumentwicklung
+und Geoinformation
+
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
 Stellungnahme und
 Kenntnisnahme
 betreffend kommunale Richtpläne
@@ -6354,7 +6587,7 @@ für Raument­
 wicklung und
 Geoinforma­tion
 
-BD.B.01.0517 Amt für Raum- Vorprüfung
+BD.B.01.0521 Amt für Raum- Vorprüfung
 kommunaler
 ent­wicklung
 Nutzungspläne
@@ -6368,7 +6601,7 @@ Baugesetz
 Kreisplanerin oder
 Kreisplaner
 
-BD.B.01.0617 Amt für Raum- Genehmigung
+BD.B.01.0621 Amt für Raum- Genehmigung
 kommunaler
 entwicklung
 Nutzungspläne
@@ -6385,8 +6618,13 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BD.B.01.0717 Amt für Raumentwicklung
+BD.B.01.0721 Amt für Raumentwicklung
 und Geoinformation
+
+Rekursvernehmlassungen in Rechtsmittelverfahren
+betreffend Genehmigungsverfahren
+von kommunalen
+Nutzungsplänen
 
 Art. 3 Bst. c der
 Verordnung zum
@@ -6399,44 +6637,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-Zuständige
-Dienststelle
-
-Nr.
-
-Amt für Raumentwicklung
-und Geoinformation
-
-BD.B.01.0417 Amt für Raumentwicklung
-und Geoinformation
-
-16
-17
-
-Rekursvernehmlassungen in Rechtsmittelverfahren
-betreffend Genehmigungsverfahren
-von kommunalen
-Nutzungsplänen
-
-Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-
-141.41
-Angelegenheit
-Zuständige
-Dienststelle
-
-Nr.
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BD.B.01.0818 Amt für Raumentwicklung
+BD.B.01.0821 Amt für Raumentwicklung
 und Geoinformation
 
 Veranlagung und
@@ -6458,7 +6659,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BD.B.01.0918 Amt für Raumentwicklung
+BD.B.01.0921 Amt für Raumentwicklung
 und Geoinformation
 
 Zustimmungen zu
@@ -6478,7 +6679,24 @@ Leiterin oder Leiter
 der Abteilung
 Ortsplanung
 
-BD.B.02.0119 …
+BD.B.01.0421 Amt für Raumentwicklung
+und Geoinformation
+
+21
+
+Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+
+141.41
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+BD.B.02.0122 …
 
 …
 
@@ -6486,7 +6704,7 @@ BD.B.02.0119 …
 
 …
 
-BD.B.02.0219 …
+BD.B.02.0222
 
 …
 
@@ -6494,7 +6712,16 @@ BD.B.02.0219 …
 
 …
 
-BD.B.02.0319 …
+…
+
+BD.B.02.0322
+
+…
+
+Zuständige
+Dienststelle
+
+Nr.
 
 …
 
@@ -6502,20 +6729,22 @@ BD.B.02.0319 …
 
 …
 
-BD.B.02.04
+BD.B.02.0423 Tiefbauamt
 
 Verfügungen nach
 dem Strassengesetz
 für Kantonsstrassen
 
-Art. 1 der
-Strassenverordnung
+Art. 1 der Strassenverordnung
 
 Strasseninspektorin
 oder Strasseninspektor und
-Leiterin oder
-Leiter des Dienstes
-für Grundstückgeschäfte
+Leiterin oder Leiter
+der Dienststelle
+Grundstückgeschäfte
+
+BD.B.03.0124 Amt für
+Umwelt
 
 Verfügungen sowie
 Kontroll- und
@@ -6535,35 +6764,7 @@ oder Sektionsleiter
 des Amtes für
 Umwelt
 
-Tiefbauamt
-
-BD.B.03.0120 Amt für
-Umwelt
-
-18
-19
-20
-
-Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-Aufgehoben durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BD.B.03.0221 Amt für
+BD.B.03.0224 Amt für
 Umwelt
 
 Stellungnahmen
@@ -6575,7 +6776,8 @@ eidgenössischen
 Umweltschutzgesetzes; Art. 8
 Abs. 3 und Art. 13
 der eidgenössischen Verordnung
-über die Umweltverträglichkeitsprüfung
+über die
+Umweltverträglichkeitsprüfung
 
 Leiterin oder Leiter
 der Abteilung
@@ -6584,7 +6786,7 @@ sowie Leiterin oder
 Leiter der Sektion
 UVP und Planbeurteilung
 
-BD.B.03.0322 Amt für
+BD.B.03.0325 Amt für
 Umwelt
 
 Entscheid über
@@ -6596,17 +6798,39 @@ Baugesetzes in
 Verbindung mit
 Anhang 2 Ziff. 1.3
 der Verordnung
-zum Planungs- und
-Baugesetz
+zum Planungsund Baugesetz
 
 Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.04.0123 Amt für Wasser
-und Energie
+22
+23
+24
+25
 
-Verfügungen sowie
+Aufgehoben durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+BD.B.04.0126 Amt für Wasser Verfügungen sowie
+und Energie
 Kontroll- und
 Abnahmeberichte
 im Zuständigkeitsbereich des Amtes
@@ -6616,16 +6840,15 @@ Energie
 Umwelt-,
 Gewässerschutzund Energiegesetzgebung;
 Gesetzgebung
-über die Gewässernutzung
+über die
+Gewässernutzung
 
 Abteilungsleiterin
 oder
 Abteilungsleiter
 
-BD.B.04.0222 Amt für Wasser
+BD.B.04.0227 Amt für Wasser Entscheid über
 und Energie
-
-Entscheid über
 Einsprachen
 
 Art. 131 ff. des
@@ -6634,17 +6857,14 @@ Baugesetzes in
 Verbindung mit
 Anhang 2 Ziff. 1.3
 der Verordnung
-zum Planungs- und
-Baugesetz
+zum Planungsund Baugesetz
 
 Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.04.0323 Amt für Wasser
+BD.B.04.0326 Amt für Wasser Abschluss der
 und Energie
-
-Abschluss der
 Verträge für das
 Rheinunternehmen
 
@@ -6655,33 +6875,8 @@ der Abteilung
 Rhein und
 Hydrometrie
 
-21
-22
-23
-
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
-Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BD.B.04.0424 Amt für Wasser
+BD.B.04.0426 Amt für Wasser Sondernutzungs­
 und Energie
-
-Sondernutzungs­
 bewilligungen für
 Bauten und Anlagen
 über, in oder unter
@@ -6700,17 +6895,17 @@ Leiterin oder
 Leiter der Abteilung
 Wasserbau
 
-BD.B.04.0524 Amt für Wasser
+BD.B.04.0526 Amt für Wasser Bewilligungen für
 und Energie
-
-Bewilligungen für
 den Materialbezug
 aus Oberflächen­
 gewässern
 
 Art. 1 der
+Leiterin oder
 Verordnung über
-den Materialbezug
+Leiter der Abteilung
+den Materialbezug Wasserbau
 aus öffentlichen
 Gewässern; Art. 1
 der Verordnung
@@ -6719,14 +6914,8 @@ zur eidgenössischen
 Gewässerschutz­
 gesetzgebung
 
-Leiterin oder
-Leiter der Abteilung
-Wasserbau
-
-BD.B.04.0625 Amt für Wasser
+BD.B.04.0628 Amt für Wasser Zustimmungen im
 und Energie
-
-Zustimmungen im
 Zusammenhang mit
 Naturgefahren
 
@@ -6734,15 +6923,17 @@ Art. 7 der Ver­ordnung zum
 Planungs- und
 Baugesetz
 
+26
+27
+28
+
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
+Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+
 Leiterin oder Leiter
 der Abteilung
 Naturgefahren
-
-24
-25
-
-Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 Anhang
@@ -7817,52 +8008,28 @@ Zivilschutz
 Leiterin oder
 Leiter Zivilschutz
 
-SJD.B.05.0122 Amt für
-Feuerschutz
+SJD.B.05.0122 …
 
-Brandschutztech­Art. 16 Abs. 1
-nische Bewilligungen und Art. 18 des
-(Bauten, Nutzungs­ Gesetzes über
-änderungen, Gross- den Feuerschutz;
-­anlässe, Betriebs­
-Art. 14 und 14bis
-bewilligungen)
-der Vollzugsverordnung
-zum Gesetz über
-den Feuerschutz
+…
 
-Leiterin oder Leiter
-der Abteilung
-Brandschutz oder
-Bereichsleiterin
-oder Bereichsleiter
-technischer
-Brandschutz
+…
 
-SJD.B.05.0222 Amt für
-Feuerschutz
+…
 
-Aufforderung zur
-Mängelbehebung
-im Zusammenhang
-mit brandschutztechnischen Bewilligungen
+SJD.B.05.0222
 
-Leiterin oder Leiter
-der Abteilung
-Brandschutz oder
-Bereichsleiterin
-oder Bereichsleiter
-technischer
-Brandschutz
+…
 
-Art. 21 der
-Vollzugsverordnung
-zum Gesetz über
-den Feuerschutz
+…
+
+…
+
+…
 
 21	Geändert durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
 vom 16. April 2019, nGS 2019-036 (sGS 911.11).
-22	Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+22	Aufgehoben durch Abschnitt II Ziff. 1 der Feuerschutzverordnung vom 13. Oktober 2020,
+nGS 2020-080 (sGS 871.11).
 
 141.41
 Anhang
