@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/632.1/versions/6404/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/632.1/versions/6642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gemeindesteuern
 
 (GStG)
 
-vom 10.05.1963 (Fassung in Kraft getreten am 01.01.2018)
+vom 10.05.1963 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Die politischen Gemeinden besitzen von sich aus das Recht, Personen und Güter zu besteuern.
 
-<sup>2</sup> Den gemäss den Gesetzen über das Erziehungswesen errichteten Schulkreisen wird das Besteuerungsrecht zuerkannt.
+<sup>2</sup> …
 
 <sup>3</sup> Es gibt ordentliche und besondere Steuern.
 
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>6</sup> Die juristischen Personen im Sinne der Absätze 2–5 entrichten überdies die in Artikel 25 vorgesehenen öffentlich-rechtlichen Abgaben.
 
-<sup>7</sup> Die vom Staatsrat gewährten Steuererleichterungen für Unternehmen, die neu eröffnet werden, erstrecken sich auf die Gemeinde- und Schulgemeindesteuern.
+<sup>7</sup> Die vom Staatsrat gewährten Steuererleichterungen für Unternehmen, die neu eröffnet werden, erstrecken sich auf die Gemeindesteuern.
 
 # 2 Ordentliche Gemeindesteuern
 
@@ -167,9 +167,9 @@ beschliesst:
 <sup>1</sup> Die Gemeinden können folgende Steuern erheben:
 
 - a) eine Steuer auf Vorstellungen und Vergnügungsanlässen;
-- b) eine Steuer auf Spielapparaten, die jährlich und je Apparat 400 Franken nicht übersteigen darf;
-- c) eine Steuer auf automatischen Warenverteilern, die jährlich und pro Apparat 200 Franken nicht übersteigen darf;
-- d) eine Steuer auf dem Wander- oder zeitweiligen Gewerbe;
+- b) eine Steuer auf Geschicklichkeitsgrossspielen, die jährlich und pro Apparat 100 Franken nicht übersteigen darf;
+- c) eine Steuer auf Verteilautomaten, die jährlich und pro Apparat 200 Franken nicht übersteigen darf;
+- d) eine Steuer auf dem zeitweiligen Gewerbe;
 - e) eine Hundesteuer.
 
 <sup>2</sup> Der Staatsrat kann ihnen die Befugnis zur Erhebung weiterer Abgaben erteilen.
@@ -208,16 +208,7 @@ beschliesst:
 
 # 5 Schulsteuern
 
-###### Art. 34 Steuermasse und Steuersatz
-
-<sup>1</sup> Die Gemeinden und die öffentlichen Schulkreise können Steuern in der in den Artikeln 27, 28 und 29 vorgesehenen Form zur Erfüllung folgender Aufgaben erheben:
-
-- a) zum Bau, zum Umbau und zum Unterhalt der Schulhäuser,
-- b) für die Besoldung der Lehrer und Lehrerinnen.
-
-<sup>2</sup> ...
-
-<sup>3</sup> Alle übrigen Schulauslagen, die nicht durch Erträge besonderer Stiftungen gedeckt werden, sind aus der Gemeindekasse zu bestreiten und dürfen unter keinen Umständen Gegenstand einer besonderen Steuer bilden.
+###### Art. 34 …
 
 ###### Art. 35 …
 
@@ -227,27 +218,23 @@ beschliesst:
 
 # 6 Gemeinsame Bestimmungen
 
-###### Art. 38 Zuständigkeit und verschiedene Bestimmungen
+###### Art. 38 Zuständigkeiten und verschiedene Bestimmungen
 
-<sup>1</sup> Für die Beschlussfassung über die Erhebung einer Steuer und die Festsetzung des Steuerfusses oder Steuersatzes sind die Gemeindeversammlung oder der Generalrat und die Versammlung des Schulkreises zuständig.
+<sup>1</sup> Die Zuständigkeiten und Verfahren im Bereich der Gemeindesteuern werden in der Gesetzgebung über den Finanzhaushalt der Gemeinden geregelt.
 
-<sup>2</sup> Die Einberufung der Versammlung oder des Generalrates enthält den Steuervorschlag.
+<sup>2</sup> …
 
-<sup>3</sup> Der Beschluss der Versammlung oder des Generalrates wird für eine unbestimmte Dauer gefasst.
+<sup>3</sup> …
 
-<sup>4</sup> Vorbehalten bleibt das in Artikel 52 des Gemeindegesetzes vorgesehene Referendum.
+<sup>4</sup> …
 
-###### Art. 39 Mitteilung an das Amt für Gemeinden
+###### Art. 39 …
 
-<sup>1</sup> Beschlüsse der Versammlungen oder des Generalrates betreffend die Gemeinde- oder Schulsteuern sind dem Amt für Gemeinden mitzuteilen.
-
-###### Art. 40 Steuerzwang
-
-<sup>1</sup> Weigern sich eine Gemeinde oder ein Schulkreis, die durch ihre finanzielle Lage erforderte Steuererhebung vorzunehmen, so kann der Staatsrat sie dazu anhalten und nötigenfalls selber beschliessen, welche Steuern zu erheben sind und zu welchen Ansätzen.
+###### Art. 40 …
 
 ###### Art. 41 Einschätzung und Bezug
 
-<sup>1</sup> Die Gemeinden und Schulkreise können die Einschätzung für ihre besonderen Steuern selbst vornehmen . Die Gemeinden bestimmen den Steuerwert von Liegenschaften, die in Anwendung des Gesetzes über die Kantonssteuern von den Steuern befreit, jedoch aufgrund des vorliegenden Gesetzes der Steuerpflicht unterstellt sind.
+<sup>1</sup> Die Gemeinden können die Einschätzung für ihre besonderen Steuern selbst vornehmen . Die Gemeinden bestimmen den Steuerwert von Liegenschaften, die in Anwendung des Gesetzes über die Kantonssteuern von den Steuern befreit, jedoch aufgrund des vorliegenden Gesetzes der Steuerpflicht unterstellt sind.
 
 <sup>2</sup> Sie erstellen alljährlich das Bezugsrodel und stellen den Steuerpflichtigen die Steuerrechnung zu.
 
@@ -269,7 +256,7 @@ beschliesst:
 
 ###### Art. 43 Streitigkeiten über die Ausübung der Steuerhoheit
 
-<sup>1</sup> Streitigkeiten über die Ausübung der Steuerhoheit unter Gemeinden und Schulkreisen werden vom Kantonsgericht entschieden.
+<sup>1</sup> Streitigkeiten über die Ausübung der Steuerhoheit unter Gemeinden werden vom Kantonsgericht entschieden.
 
 ###### Art. 44 Inkasso – Grundsatz
 
@@ -444,6 +431,21 @@ BL/AGS 1963 f 46 / d 46
 | 10.02.2012 | Art. 47 | geändert | 01.01.2013 | 2012_016 |
 | 15.06.2012 | Art. 15 | geändert | 01.01.2013 | 2012_052 |
 | 11.10.2017 | Art. 9 | geändert | 01.01.2018 | 2017_085 |
+| 22.03.2018 | Art. 1 Abs. 2 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 2 Abs. 7 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 23 Abs. 1, c) | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 23 Abs. 1, d) | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 34 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 | Titel geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 Abs. 2 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 Abs. 3 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 Abs. 4 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 39 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 40 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 41 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 43 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 17.09.2020 | Art. 23 Abs. 1, b) | geändert | 01.01.2021 | 2020_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -457,6 +459,7 @@ BL/AGS 1963 f 46 / d 46
 | Art. 1 | geändert | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 1 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 1 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
+| Art. 1 Abs. 2 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 2 | eingefügt | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
 | Art. 2 | geändert | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 2 | geändert | 21.06.1994 | 01.01.1995 | BL/AGS 1994 f 340 / d 344 |
@@ -465,6 +468,7 @@ BL/AGS 1963 f 46 / d 46
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | geändert | 31.10.2006 | 01.01.2007 | 2006_127 |
 | Art. 2 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 2 Abs. 7 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 3 | eingefügt | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
 | Art. 3 | geändert | 21.06.1994 | 01.01.1995 | BL/AGS 1994 f 340 / d 344 |
 | Art. 3 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
@@ -507,6 +511,9 @@ BL/AGS 1963 f 46 / d 46
 | Art. 20 | aufgehoben | 07.07.1972 | 01.01.1973 | BL/AGS 1972 f 160 / d 161 |
 | Art. 22 | aufgehoben | 14.12.1967 | 01.01.1968 | BL/AGS 1967 f 114 / d 117 |
 | Art. 23 | geändert | 25.09.1997 | 01.01.1999 | BL/AGS 1997 f 450 / d 457 |
+| Art. 23 Abs. 1, b) | geändert | 17.09.2020 | 01.01.2021 | 2020_120 |
+| Art. 23 Abs. 1, c) | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 23 Abs. 1, d) | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 24 | geändert | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
 | Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | geändert | 08.10.2008 | 01.01.2009 | 2008_115 |
@@ -526,6 +533,7 @@ BL/AGS 1963 f 46 / d 46
 | Art. 34 | eingefügt | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
 | Art. 34 | geändert | 10.05.1972 | 01.01.1973 | BL/AGS 1972 f 101 / d 102 |
 | Art. 34 | geändert | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
+| Art. 34 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 35 | eingefügt | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
 | Art. 35 | aufgehoben | 10.05.1972 | 01.01.1973 | BL/AGS 1972 f 101 / d 102 |
 | Art. 36 | eingefügt | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
@@ -535,21 +543,30 @@ BL/AGS 1963 f 46 / d 46
 | Art. 38 | geändert | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
 | Art. 38 | geändert | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 38 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
+| Art. 38 | Titel geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 38 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 38 Abs. 2 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 38 Abs. 3 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 38 Abs. 4 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 39 | geändert | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
 | Art. 39 | geändert | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 39 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 39 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 40 | geändert | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
 | Art. 40 | geändert | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
+| Art. 40 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 41 | geändert | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 41 | geändert | 21.06.1994 | 01.01.1995 | BL/AGS 1994 f 340 / d 344 |
 | Art. 41 | geändert | 01.05.1996 | 01.01.1997 | BL/AGS 1996 f 185 / d 187 |
 | Art. 41 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
+| Art. 41 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 42 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 42 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 42 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 43 | geändert | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 43 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 43 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 43 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 44 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 45 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 45 | geändert | 21.06.1994 | 01.01.1995 | BL/AGS 1994 f 340 / d 344 |
