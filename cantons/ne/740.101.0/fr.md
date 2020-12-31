@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.101.0"
 title: "Règlement d’exécution de la loi sur l’approvisionnement en électricité"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/64841/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12506"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d’exécution de la loi sur l’approvisionnement en électricité
 (RELAEL)
 
 État au
-er
-1 janvier 2019
+1er janvier 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'approvisionnement en électricité (LApEI), du 23 mars
@@ -46,30 +45,24 @@ l'organe d'exécution du département.
 
 Communes
 
-Art. 3 Les communes exercent les attributions que la loi cantonale et le
-présent règlement leur confèrent.
+Art. 3 Les communes exercent les attributions que la loi cantonale et le présent
+règlement leur confèrent.
 
 Section 2 : Définitions
 Art. 4 Au sens du présent règlement :
 a) tout distributeur d’électricité opérant sur le territoire cantonal est un
 gestionnaire de réseau de distribution (ci-après : le gestionnaire) ;
 b) on nomme ci-après consommateurs conventionnés ceux qui répondent aux
-conditions de l’article 49, alinéas 2 et 3 de la loi cantonale sur l’énergie
-(LCEn) ;
+conditions de l’article 49, alinéas 2 et 3 de la loi cantonale sur l’énergie (LCEn)
+;
 c) la notion de convention d'objectifs est celle définie dans la législation
 cantonale sur l'énergie.
 
-os
-
-FO 2017 N 42 et 47
-1)
-RS 734.7
-2)
-RS 734.71
-3)
-RSN 740.101
-4)
-RSN 740.1
+FO 2017 Nos 42 et 47
+1) RS 734.7
+2) RS 734.71
+3) RSN 740.101
+4) RSN 740.1
 
 1
 
@@ -79,8 +72,8 @@ Principe
 
 Cas particuliers
 
-Art. 55) Après consultation de la commune, du gestionnaire de réseau et le
-cas échéant du propriétaire de réseau concernés, le département décide de la
+Art. 55) Après consultation de la commune, du gestionnaire de réseau et le cas
+échéant du propriétaire de réseau concernés, le département décide de la
 répartition des aires de desserte suivante :
 Entreprises :
 
@@ -88,18 +81,21 @@ Communes :
 
 Eli10 SA
 
-Boudry, Cornaux, Cortaillod, Le
-Landeron, Milvignes (localités
-d'Auvernier et de Bôle), Saint-Blaise
+Boudry, Cortaillod, Le Landeron,
+Milvignes (localités d'Auvernier et de
+Bôle), Saint-Blaise
 
 Groupe E SA
 
-Brot-Plamboz, CorcellesCormondrèche, Cressier, Enges, La
-Brévine, La Chaux-du-Milieu, La
-Côte-aux-Fées, La GrandeBéroche, La Sagne, La Tène, Le
-Cerneux-Péquignot, Les Ponts-deMartel, Les Verrières, Lignières,
-Milvignes (localité de Colombier),
-Rochefort, Valangin, Val-de-Ruz,
+Brot-Plamboz, Neuchâtel (localités
+de Corcelles-Cormondrèche et
+Valangin), Cornaux, Cressier,
+Enges, La Brévine, La Chaux-duMilieu, La Côte-aux-Fées, La
+Grande-Béroche, La Sagne, La
+Tène, Le Cerneux-Péquignot, Les
+Ponts-de-Martel, Les Verrières,
+Lignières, Milvignes (localité de
+Colombier), Rochefort, Val-de-Ruz,
 Val-de-Travers
 
 Société des forces électriques de La
@@ -113,24 +109,24 @@ Une petite partie isolée du Landeron
 
 SI Peseux
 
-Peseux
+Neuchâtel (localité de Peseux)
 
 Viteos SA
 
 Hauterive, La Chaux-de-Fonds, Le
-Locle, Les Planchettes, Neuchâtel,
-une partie du Cerneux-Péquignot
+Locle, Les Planchettes, Neuchâtel
+(localité de Neuchâtel), une partie
+du Cerneux-Péquignot
 
 Art. 6 1En raison de circonstances techniques ou locales particulières qui
 rendent l'approvisionnement difficile sans frais excessifs, un gestionnaire peut
 convenir, avec un autre, de l'approvisionnement de consommateurs finaux
 situés sur sa propre aire de desserte.
+Cette modification fait l’objet d’une annonce commune des gestionnaires visés
+à l'alinéa 1 ci-dessus, au service et à la commune concernée. Le service invalide
+l’accord si les conditions visées à l’article 9 LAEL ne sont pas respectées.
 2
 
-Cette modification fait l’objet d’une annonce commune des gestionnaires visés
-à l'alinéa 1 ci-dessus, au service et à la commune concernée. Le service
-invalide l’accord si les conditions visées à l’article 9 LAEL ne sont pas
-respectées.
 3
 
 Le gestionnaire d'un cas particulier est soumis à la LAEL et au présent
@@ -140,31 +136,29 @@ représentation
 
 Art. 7 1Le service répertorie les aires de desserte et les cas particuliers, à
 l'aides des données fournies par les communes et leur gestionnaire.
-2
-
-Il transmet au service de la géomatique et du registre foncier les données
-nécessaires pour permettre une représentation graphique sur le site
-d’information du territoire neuchâtelois (SITN).
 
 5)
 
 2
 
-er
-
-Teneur selon A du 28 novembre 2018 (FO 2018 N° 48) avec effet au 1 janvier 2019
+Teneur selon A du 28 novembre 2018 (FO 2018 N° 48) avec effet au 1 er janvier 2019 et A du
+3 février 2021 (FO 2021 N° 5) avec effet au 1 er janvier 2021
 
 740.101.0
+2
 
+Il transmet au service de la géomatique et du registre foncier les données
+nécessaires pour permettre une représentation graphique sur le site
+d’information du territoire neuchâtelois (SITN).
 Contrat de
 prestations
 
 Art. 8 1Les communes peuvent conclure avec le gestionnaire un contrat de
-prestations qui porte uniquement sur les éléments que l’éventuel contrat
-conclu entre le département et le gestionnaire (art. 10 LAEL) ne traite pas.
-2
-
+prestations qui porte uniquement sur les éléments que l’éventuel contrat conclu
+entre le département et le gestionnaire (art. 10 LAEL) ne traite pas.
 Tout contrat de prestations est soumis à l’approbation du département.
+
+2
 
 Section 4 : Redevances sur la consommation d'électricité distribuée
 À vocation
@@ -181,9 +175,9 @@ b) 0,15 centime par kWh d’électricité distribué en moyenne tension.
 2
 
 Dans les limites de la loi, le montant de la redevance communale à vocation
-énergétique, en basse et moyenne tension, est fixé par le Conseil général
-dans un règlement qui indique si un fonds communal pour l'énergie est
-constitué. Cas échéant, il en décrit l'usage.
+énergétique, en basse et moyenne tension, est fixé par le Conseil général dans
+un règlement qui indique si un fonds communal pour l'énergie est constitué. Cas
+échéant, il en décrit l'usage.
 Pour l'usage du
 domaine public
 
@@ -202,10 +196,9 @@ Débiteurs
 
 Art. 12 1Le débiteur des redevances à vocation énergétique est le
 consommateur final.
-2
+Le débiteur de la redevance pour l’usage du domaine public est le gestionnaire.
 
-Le débiteur de la redevance pour l’usage du domaine public est le
-gestionnaire.
+2
 3
 
 Le gestionnaire peut répercuter, conformément au droit fédéral, la redevance
@@ -213,16 +206,17 @@ pour l'usage du domaine public sur le consommateur final.
 Versement
 
 Art. 13 Les gestionnaires versent aux collectivités le montant des redevances
-facturées qui leur reviennent respectivement, conformément aux dispositions
-de la loi.
+facturées qui leur reviennent respectivement, conformément aux dispositions de
+la loi.
 
 Section 5 : Exonération des consommateurs conventionnés
-Principe et période Art. 14 1Les consommateurs conventionnés
+Principe et période Art. 14
 d'exonération
+
+1
+
+Les consommateurs conventionnés peuvent, sur requête, être
 exonérés de la redevance cantonale.
-
-peuvent, sur requête, être
-
 2
 
 L'exonération est valable tant que la convention d'objectifs est valide.
@@ -232,14 +226,14 @@ Conditions
 Art. 15 L’exonération est soumise aux conditions cumulatives suivantes :
 a) le consommateur conventionné doit avoir déposé une convention d'objectifs
 valide auprès des autorités fédérales compétentes ;
-b) il autorise le service à obtenir de la commune, du gestionnaire, de l'agence
-mandatée pour la gestion de la convention d'objectifs et des Offices
 
 3
 
 740.101.0
-fédéraux compétents tout renseignement sur sa consommation d'électricité
-pour les sites concernés par l'exonération ;
+b) il autorise le service à obtenir de la commune, du gestionnaire, de l'agence
+mandatée pour la gestion de la convention d'objectifs et des Offices fédéraux
+compétents tout renseignement sur sa consommation d'électricité pour les
+sites concernés par l'exonération ;
 c) il dépose une requête auprès du service, accompagnée des preuves
 permettant de vérifier le respect des conditions visées aux lettres a et b cidessus.
 Examen et
@@ -250,24 +244,24 @@ statue sur la base du dossier.
 2
 
 Il rend une décision sommairement motivée qu'il notifie au consommateur
-conventionné. Le gestionnaire et la commune concernés en reçoivent une
-copie en qualité de tiers intéressés.
+conventionné. Le gestionnaire et la commune concernés en reçoivent une copie
+en qualité de tiers intéressés.
 3
 
-Si les conditions sont remplies, l'exonération débute le premier jour du mois
-qui suit la date de la décision, laquelle indique au gestionnaire qu'il ne perçoit
-pas les redevances jusqu’au dernier jour du mois d’échéance de la convention
+Si les conditions sont remplies, l'exonération débute le premier jour du mois qui
+suit la date de la décision, laquelle indique au gestionnaire qu'il ne perçoit pas
+les redevances jusqu’au dernier jour du mois d’échéance de la convention
 d’objectifs.
 Contrôle et
 annulation
 
 Art. 17 1Le service peut, en tout temps, vérifier que les conditions demeurent
 remplies et doit, cas échéant, annuler l'exonération.
-2
-
 L’annulation de l’exonération prend effet dès le premier jour du mois suivant
 celui où la décision est rendue. Le gestionnaire et la commune concernés en
 reçoivent une copie en qualité de tiers intéressés.
+2
+
 Exonération des
 redevances
 communales
@@ -297,16 +291,16 @@ consommateur final et le gestionnaire sont soumis au droit et à la procédure
 définis :
 a) par le gestionnaire lorsqu'il est une entité juridiquement indépendante de la
 commune ;
-b) par la commune lorsque le gestionnaire est un service communal relevant
-de son administration.
-2
-
-Les litiges relatifs aux redevances cantonale et communale sont soumis au
-droit public.
+b) par la commune lorsque le gestionnaire est un service communal relevant de
+son administration.
 
 4
 
 740.101.0
+2
+
+Les litiges relatifs aux redevances cantonale et communale sont soumis au droit
+public.
 3
 
 Toute personne qui entend contester une redevance :
@@ -344,8 +338,8 @@ les redevances cantonale et communales. Il peut contacter la commune à cet
 effet.
 4
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19796), est applicable.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796),
+est applicable.
 
 Section 8 : Exécution et dispositions finales
 Exécution
@@ -354,26 +348,20 @@ Art. 22 1Le Conseil général adopte un règlement sur la distribution de
 l'électricité qui contient au minimum :
 a) l’indication du gestionnaire mentionné à l’article 5 ci-dessus ;
 b) le droit et la procédure applicables aux litiges relatifs à la consommation
-d'électricité entre le consommateur final et le gestionnaire lorsque ce
-dernier est un service relevant de l'administration communale ;
+d'électricité entre le consommateur final et le gestionnaire lorsque ce dernier
+est un service relevant de l'administration communale ;
 c) la désignation de la ou des redevances perçues sur la consommation
 d'électricité, leur montant, ainsi que leur affectation ;
 d) la désignation du consommateur final comme débiteur de la redevance
 communale à vocation énergétique ;
-e) la désignation du gestionnaire comme débiteur de la redevance pour
-l’usage du domaine public si elle est perçue ;
+e) la désignation du gestionnaire comme débiteur de la redevance pour l’usage
+du domaine public si elle est perçue ;
 f) l’indication des éventuelles exonérations communales pour les
 consommateurs conventionnés de l’une, de l’autre ou des deux redevances.
 2
 
 Le Conseil communal est compétent pour le surplus.
 
-3
-
-Le service publie, avec l'appui du service des communes, un modèle de
-règlement communal sur la distribution de l'électricité. Il adopte au besoin les
-directives nécessaires à la mise en œuvre de la loi sur l'approvisionnement en
-électricité.
 6)
 
 RSN 152.130
@@ -381,6 +369,12 @@ RSN 152.130
 5
 
 740.101.0
+3
+
+Le service publie, avec l'appui du service des communes, un modèle de
+règlement communal sur la distribution de l'électricité. Il adopte au besoin les
+directives nécessaires à la mise en œuvre de la loi sur l'approvisionnement en
+électricité.
 
 Dispositions
 transitoires
@@ -394,9 +388,9 @@ redevances
 
 des
 
-a) le 1er janvier pour ceux qui ont été recensés par le service et les
-gestionnaires jusqu'au 30 novembre précédent et qui répondent aux
-conditions de l'article 15 ci-dessus et,
+a) le 1er janvier pour ceux qui ont été recensés par le service et les gestionnaires
+jusqu'au 30 novembre précédent et qui répondent aux conditions de l'article
+15 ci-dessus et,
 b) dans les autres cas, dès le premier jour du mois suivant celui où la décision
 d'exonération est rendue.
 2
@@ -404,25 +398,24 @@ d'exonération est rendue.
 Bien que les communes doivent percevoir une redevance communale à
 vocation énergétique dès le 1er janvier 2018, elles peuvent en fixer son
 affectation ultérieurement, mais au plus tard au 30 juin 2018.
+En l’absence de disposition communale au 1er janvier 2018, le gestionnaire est
+autorisé à prélever une redevance énergétique de 0,3 centime par kilowattheure
+en basse tension et de 0,15 centime par kWh en moyenne tension.
 3
 
-En l’absence de disposition communale au 1er janvier 2018, le gestionnaire
-est autorisé à prélever une redevance énergétique de 0,3 centime par
-kilowattheure en basse tension et de 0,15 centime par kWh en moyenne
-tension.
 4
 
-Les cas particuliers au sens de l'article 6 ci-dessus déjà recensés avant
-l'entrée en vigueur du présent règlement n'ont pas besoin d'être annoncés.
-5
-
+Les cas particuliers au sens de l'article 6 ci-dessus déjà recensés avant l'entrée
+en vigueur du présent règlement n'ont pas besoin d'être annoncés.
 La réduction prévue à l’article 23, alinéa 1 LAEL s’opère en référence à la
 somme totale des redevances à vocation énergétique et pour l’usage du
 domaine public.
+5
+
+La réduction d’un tiers visée à l’article 23, alinéa 1 LAEL s’applique au solde de
+la différence à réduire.
 6
 
-La réduction d’un tiers visée à l’article 23, alinéa 1 LAEL s’applique au solde
-de la différence à réduire.
 Abrogation
 
 Art. 24 L’arrêté d'application de la loi sur l'approvisionnement en énergie
@@ -446,7 +439,5 @@ neuchâteloise.
 
 6
 
-er
-
-Teneur selon rectificatif du 1 novembre 2017 (FO 2017 N° 47)
+Teneur selon rectificatif du 1er novembre 2017 (FO 2017 N° 47)
 FO 2004 N° 85
