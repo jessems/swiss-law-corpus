@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6563/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gemeinden
 
 (GG)
 
-vom 25.09.1980 (Fassung in Kraft getreten am 01.07.2020)
+vom 25.09.1980 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg[^1]
 
@@ -132,41 +132,25 @@ beschliesst:
 
 <sup>1</sup> Die Gemeindeversammlung ist öffentlich; der Ausschluss der Öffentlichkeit kann nicht angeordnet werden.
 
-###### Art. 10 Befugnisse
+###### Art. 10 …
+
+###### Art. 10a Befugnisse
 
 <sup>1</sup> Der Gemeindeversammlung stehen folgende Befugnisse zu:
 
-- a) Sie entscheidet über die Verleihung des Ehrenbürgerrechts der Gemeinde.
-- a<sup>bis</sup>) Sie beschliesst die Übertragung obligatorischer Gemeindeaufgaben.
-- a<sup>ter</sup>) Sie beschliesst die Änderung der Zahl der Gemeinderäte.
-- b) Sie genehmigt den Voranschlag und die Jahresrechnung.
-- c) Sie bewilligt Ausgaben, die nicht in einem Rechnungsjahr gedeckt werden können und die diesbezüglichen Zusatzkredite, und beschliesst über die Deckung dieser Ausgaben.
-- d) Sie bewilligt die im Voranschlag nicht vorgesehenen Ausgaben, mit Ausnahme jener, deren Betrag sich aus dem Gesetz ergibt.
-- e) Sie beschliesst Steuern und andere öffentliche Abgaben, mit Ausnahme der Kanzleigebühren.
-- f) Sie erlässt die allgemeinverbindlichen Reglemente.
-- g) Sie beschliesst den Kauf, den Verkauf, den Tausch, die Schenkung oder die Teilung von Grundstücken, die Begründung beschränkter dinglicher Rechte und alle anderen Geschäfte, deren wirtschaftlicher Zweck dem eines Grundstückerwerbs gleichkommt.
-- h) Sie beschliesst Bürgschaften und ähnliche Sicherheitsleistungen, mit Ausnahme der Gutsprachen zu Fürsorgezwecken.
-- i) Sie beschliesst Darlehen und Beteiligungen, die bezüglich Sicherheit oder Ertrag nicht den üblichen Bedingungen entsprechen.
-- j) Sie beschliesst die Annahme einer Schenkung mit Auflage oder eines Vermächtnisses mit Auflage.
-- k) Sie beschliesst Änderungen der Gemeindegrenzen mit Ausnahme der in der Gesetzgebung über die amtliche Vermessung vorgesehenen Änderungen.
-- l) Sie beschliesst Änderungen des Gemeindenamens oder des Gemeindewappens.
-- m) …
-- n) Sie genehmigt die Statuten eines Gemeindeverbandes sowie deren wesentliche Änderungen; sie beschliesst den Austritt der Gemeinde aus dem Verband und dessen Auflösung.
-- o) Sie wählt die Mitglieder der Finanzkommission sowie die Mitglieder weiterer Kommissionen, die vom Gesetz vorgesehen sind und in ihre Zuständigkeit fallen.
-- p) Sie beaufsichtigt die Verwaltung der Gemeinde.
-- q) Sie bezeichnet die Revisionsstelle.
-- r) Sie nimmt Kenntnis vom Finanzplan und dessen Nachführungen.
-- s) Sie genehmigt die Statuten einer Betriebseinheit im Sinne von Artikel 11 des Gesetzes vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen und die wesentlichen Änderungen der Statuten; sie beschliesst den Austritt aus der Betriebseinheit und deren Auflösung, im Rahmen der Gesetzgebung über den Wald und den Schutz vor Naturereignissen.
-
-<sup>2</sup> Die Gemeindeversammlung kann die Zuständigkeit zur Vornahme der Geschäfte nach Absatz 1 Bst. g–j in den von ihr bestimmten Grenzen dem Gemeinderat übertragen. Die Kompetenzübertragung erlischt am Ende der Legislaturperiode.
-
-<sup>3</sup> Die Gemeindeversammlung kann dem Gemeinderat die Befugnis übertragen, den Tarif der öffentlichen Abgaben unter Ausschluss der Steuern festzusetzen; sie selber hat dabei den Gegenstand der Abgabe, den Kreis der Abgabepflichtigen, die Berechnungskriterien und den Höchstbetrag der Abgabe festzulegen.
-
-<sup>4</sup> Die Gemeindeversammlung kann dem Gemeinderat die Befugnis übertragen, innerhalb des von ihr gesetzten finanziellen Rahmens Ausgabeverpflichtungen einzugehen, die durch die Gemeindeübereinkünfte im Sinne von Artikel 108 dieses Gesetzes entstehen. Das Ausführungsreglement regelt die Modalitäten der Kompetenzdelegation. Diese erlischt am Ende der Legislaturperiode.
+- a) Sie beschliesst Änderungen des Gemeindenamens oder des Gemeindewappens.
+- b) Sie beschliesst Änderungen der Gemeindegrenzen mit Ausnahme der in der Gesetzgebung über die amtliche Vermessung vorgesehenen Änderungen.
+- c) Sie erlässt die allgemeinverbindlichen Reglemente.
+- d) Sie beschliesst die Änderung der Zahl der Gemeinderäte.
+- e) Sie nimmt die Zuständigkeiten wahr, die ihr vom Gesetz über den Finanzhaushalt der Gemeinden übertragen werden.
+- f) Sie genehmigt die Statuten eines Gemeindeverbandes sowie deren wesentliche Änderungen. Sie beschliesst den Austritt der Gemeinde aus dem Verband und dessen Auflösung.
+- g) Sie beaufsichtigt die Verwaltung der Gemeinde.
+- h) Sie entscheidet über die Verleihung des Ehrenbürgerrechts der Gemeinde.
+- i) Sie genehmigt die Statuten einer Betriebseinheit im Sinne von Artikel 11 des Gesetzes vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen und die wesentlichen Änderungen der Statuten; sie beschliesst den Austritt aus der Betriebseinheit und deren Auflösung, im Rahmen der Gesetzgebung über den Wald und den Schutz vor Naturereignissen.
 
 ###### Art. 11 Sitzungen
 
-<sup>1</sup> Die Gemeindeversammlung wird vom Gemeinderat mindestens zweimal im Jahr einberufen: einmal im Verlauf der ersten fünf Monate, namentlich zur Genehmigung der Rechnung des Vorjahres, und einmal vor Ende des Jahres, namentlich zur Beschlussfassung über den Voranschlag für das folgende Jahr.
+<sup>1</sup> Die Gemeindeversammlung wird vom Gemeinderat mindestens zweimal im Jahr einberufen, um namentlich gemäss dem Gesetz über den Finanzhaushalt der Gemeinden das Budget und die Rechnung zu beschliessen.
 
 <sup>2</sup> Eine Gemeindeversammlung ist innert dreissig Tagen abzuhalten:
 
@@ -179,7 +163,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Die Gemeindeversammlung entscheidet in der ersten Sitzung der Legislaturperiode über die Art der Einberufung der Gemeindeversammlungen (persönliche Einladungen oder Rundschreiben an alle Haushaltungen). Die gewählte Art der Einberufung gilt jeweils für eine Legislaturperiode. Wird kein Beschluss gefasst, so gilt für die Einberufung die persönliche Einladung.
 
-<sup>2</sup> Die Einberufung enthält die vom Gemeinderat erstellte Traktandenliste. Handelt es sich um eine Steuer, so bleiben die Erfordernisse des Gesetzes über die Gemeindesteuern vorbehalten.
+<sup>2</sup> Die Einberufung enthält die vom Gemeinderat erstellte Traktandenliste. Handelt es sich um eine Steuer, so bleiben die Erfordernisse des Gesetzes über den Finanzhaushalt der Gemeinden vorbehalten.
 
 <sup>3</sup> Werden diese Formvorschriften nicht eingehalten, so sind die Beschlüsse anfechtbar.
 
@@ -205,7 +189,7 @@ beschliesst:
 
 ###### Art. 15<sup>bis</sup> Kommissionen
 
-<sup>1</sup> Die Amtsdauer der in Anwendung von Artikel 10 Abs. 1 Bst. o gewählten Mitglieder geht spätestens mit der Legislaturperiode zu Ende. Die bisherigen Mitglieder bleiben jedoch bis zum Amtsantritt ihrer Nachfolger im Amt.
+<sup>1</sup> Die Amtsdauer der von der Gemeindeversammlung gewählten Mitglieder geht spätestens mit der Legislaturperiode zu Ende. Die bisherigen Mitglieder bleiben jedoch bis zum Amtsantritt ihrer Nachfolger im Amt.
 
 <sup>2</sup> Wer ohne triftigen Grund Sitzungen versäumt, kann von der Gemeindeversammlung abberufen werden.
 
@@ -315,7 +299,7 @@ beschliesst:
 
 <sup>1</sup> Für die Wählbarkeit in den Generalrat gelten die Bestimmungen des Gesetzes über die Ausübung der politischen Rechte.
 
-<sup>2</sup> Das Gemeindepersonal, das seine Tätigkeit zu 50% oder mehr ausübt, sowie die Mitglieder des Gemeinderates, der Gemeindeschreiber und der Gemeindekassier können dem Generalrat nicht angehören. Die Gemeinden können von diesem Absatz abweichen, indem sie ein allgemeinverbindliches Reglement mit strengeren Unvereinbarkeitsregeln erlassen.
+<sup>2</sup> Das Gemeindepersonal, das seine Tätigkeit zu 50 % oder mehr ausübt, sowie die Mitglieder des Gemeinderates, der Gemeindeschreiber und der Finanzverwalter können dem Generalrat nicht angehören. Die Gemeinden können von diesem Absatz abweichen, indem sie ein allgemeinverbindliches Reglement mit strengeren Unvereinbarkeitsregeln erlassen.
 
 ###### Art. 29 Wahl
 
@@ -384,7 +368,7 @@ beschliesst:
 
 ###### Art. 36 Organisation – Kommissionen
 
-<sup>1</sup> Der Generalrat hat eine Finanzkommission gemäss Artikel 96.
+<sup>1</sup> Der Generalrat hat eine Finanzkommission gemäss dem Gesetz über den Finanzhaushalt der Gemeinden.
 
 <sup>1<sup>bis</sup></sup> Der Generalrat kann auf Antrag des Gemeinderates, seines Büros oder eines seiner Mitglieder für die Dauer der Legislaturperiode weitere Kommissionen einsetzen.
 
@@ -392,7 +376,7 @@ beschliesst:
 
 ###### Art. 37 Sitzungen – Allgemeines
 
-<sup>1</sup> Der Generalrat hält mindestens zweimal im Jahr Sitzung: einmal im Verlauf der ersten fünf Monate, um den Rechenschaftsbericht zu beraten und die Rechnung des Vorjahres zu genehmigen, sowie einmal vor Ende des Jahres, namentlich zur Beschlussfassung über den Voranschlag für das folgende Jahr.
+<sup>1</sup> Der Generalrat hält mindestens zweimal im Jahr Sitzung, um namentlich gemäss dem Gesetz über den Finanzhaushalt der Gemeinden das Budget und die Rechnung zu beschliessen.
 
 <sup>2</sup> Der Generalrat ist innert dreissig Tagen zu versammeln:
 
@@ -403,7 +387,7 @@ beschliesst:
 
 <sup>1</sup> Die Einberufung des Generalrates erfolgt durch Einladungsschreiben, das mindestens zehn Tage im voraus an die Ratsmitglieder zu versenden ist.
 
-<sup>2</sup> In der Einladung sind die Verhandlungsgegenstände aufzuführen. Handelt es sich um eine Steuer, so bleiben die Erfordernisse des Gesetzes über die Gemeindesteuern vorbehalten.
+<sup>2</sup> In der Einladung sind die Verhandlungsgegenstände aufzuführen. Handelt es sich um eine Steuer, so bleiben die Erfordernisse des Gesetzes über den Finanzhaushalt der Gemeinden vorbehalten.
 
 <sup>3</sup> Werden diese Formvorschriften nicht eingehalten, sind die Beschlüsse anfechtbar.
 
@@ -483,13 +467,13 @@ beschliesst:
 
 ###### Art. 51<sup>bis</sup> Weitere Vorschriften
 
-<sup>1</sup> Die Vorschriften über die Gemeindeversammlung betreffend die Öffentlichkeit der Sitzungen (Art. 9<sup>bis</sup>), die Befugnisse (Art. 10), die Kommissionen (Art. 15<sup>bis</sup>), das Traktandum «Verschiedenes» (Art. 17), das Rückkommen (Art. 20), den Ausstand (Art. 21), das Protokoll (Art. 22), die Aufrechterhaltung der Ordnung (Art. 23) und der Verweis auf das Ausführungsreglement (Art. 24) finden auch auf den Generalrat Anwendung.
+<sup>1</sup> Die Vorschriften über die Gemeindeversammlung betreffend die Öffentlichkeit der Sitzungen (Art. 9<sup>bis</sup>), die Befugnisse (Art. 10a), die Kommissionen (Art. 15<sup>bis</sup>), das Traktandum «Verschiedenes» (Art. 17), das Rückkommen (Art. 20), den Ausstand (Art. 21), das Protokoll (Art. 22), die Aufrechterhaltung der Ordnung (Art. 23) und der Verweis auf das Ausführungsreglement (Art. 24) finden auch auf den Generalrat Anwendung.
 
 ###### Art. 51<sup>ter</sup> Initiative
 
 <sup>1</sup> In Gemeinden mit einem Generalrat kann ein Zehntel der Aktivbürger eine Initiative einreichen betreffend:
 
-- a) eine Ausgabe, die nicht in einem einzelnen Rechnungsjahr gedeckt werden kann, oder eine Bürgschaft, die eine solche Ausgabe nach sich ziehen könnte;
+- a) eine Ausgabe, die den für das fakultative Referendum festgelegten Betrag übersteigt, oder eine Sicherheitsleistung, die eine solche Ausgabe nach sich ziehen kann;
 - b) ein allgemeinverbindliches Reglement;
 - c) die Gründung eines Gemeindeverbandes oder den Beitritt zu einem solchen Verband;
 - d) …
@@ -505,8 +489,8 @@ beschliesst:
 
 <sup>1</sup> Beschlüsse des Generalrates betreffend:
 
-- a) eine Ausgabe, die nicht in einem Rechnungsjahr gedeckt werden kann, oder eine Bürgschaft, die eine solche Ausgabe nach sich ziehen könnte;
-- b) eine Steuer, eine andere öffentliche Abgabe, oder eine Kompetenzdelegation gemäss Artikel 10 Absatz 3;
+- a) eine neue Ausgabe, die den nach dem Gesetz über den Finanzhaushalt der Gemeinden festgelegten Referendumsbetrag übersteigt, oder eine Sicherheitsleistung, die eine solche Ausgabe nach sich ziehen kann;
+- b) eine Steuer, eine andere öffentliche Abgabe, oder eine Kompetenzdelegation gemäss Artikel 67 Abs. 3 GFHG;
 - c) die Gründung eines Gemeindeverbandes oder den Beitritt zu einem solchen Verband;
 - d) …
 - e) ein allgemeinverbindliches Reglement;
@@ -549,7 +533,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1</sup> Für die Wählbarkeit in den Gemeinderat gelten die Bestimmungen des Gesetzes über die Ausübung der politischen Rechte.
 
-<sup>2</sup> Das Gemeindepersonal, das seine Tätigkeit zu 50% oder mehr ausübt, sowie der Gemeindeschreiber und der Gemeindekassier können dem Gemeinderat nicht angehören. Die Gemeinden können von diesem Absatz abweichen, indem sie ein allgemeinverbindliches Reglement mit strengeren Unvereinbarkeitsregeln erlassen.
+<sup>2</sup> Das Gemeindepersonal, das seine Tätigkeit zu 50 % oder mehr ausübt, sowie der Gemeindeschreiber und der Finanzverwalter können dem Gemeinderat nicht angehören. Die Gemeinden können von diesem Absatz abweichen, indem sie ein allgemeinverbindliches Reglement mit strengeren Unvereinbarkeitsregeln erlassen.
 
 <sup>3</sup> Es können nicht gleichzeitig Mitglieder des Gemeinderates sein:
 
@@ -628,7 +612,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 - a) Er bereitet die Geschäfte der Gemeindeversammlung oder des Generalrates vor und vollzieht deren Beschlüsse.
 - b) Er verwaltet die Gemeindegüter.
 - c) Er verwaltet die öffentlichen Betriebe und Einrichtungen.
-- d) Er beschliesst die Kanzleigebühren und setzt, falls er dazu ermächtigt wird, den Tarif der öffentlichen Abgaben fest.
+- d) …
 - e) Er sorgt für die öffentliche Ruhe und Ordnung auf dem Gemeindegebiet und ergreift im Falle eines Notstandes die gebotenen Massnahmen.
 - f) Er stellt das Gemeindepersonal an, setzt dessen Besoldung fest und überwacht seine Tätigkeit.
 - g) Er führt die Prozesse, in denen die Gemeinde als Partei auftritt.
@@ -770,17 +754,17 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 76 Stellen
 
-<sup>1</sup> Jede Gemeinde hat einen Gemeindeschreiber und einen Gemeindekassier. Diese beiden Stellen können in der Funktion des Gemeindeverwalters zusammengefasst werden. Die Gemeinde kann weitere Stellen schaffen.
+<sup>1</sup> Jede Gemeinde hat einen Gemeindeschreiber und einen Finanzverwalter. Diese beiden Stellen können in der Funktion des Gemeindeverwalters zusammengefasst werden. Die Gemeinde kann weitere Stellen schaffen.
 
 <sup>2</sup> Die Gemeinde erstellt ein Stelleninventar.
 
-###### Art. 77 Gemeindeschreiber und Gemeindekassier
+###### Art. 77 Gemeindeschreiber und Finanzverwalter
 
-<sup>1</sup> Das Dienstverhältnis des Gemeindeschreibers und des Gemeindekassiers untersteht dem öffentlichen Recht. Für die Kündigung gelten die Artikel 36–49 des Gesetzes über das Staatspersonal.
+<sup>1</sup> Das Dienstverhältnis des Gemeindeschreibers und des Finanzverwalters untersteht dem öffentlichen Recht. Für die Kündigung gelten die Artikel 36–49 des Gesetzes über das Staatspersonal.
 
 <sup>2</sup> Vor ihrem Amtsantritt werden sie vom Gemeinderat vereidigt. Für den Eid oder das feierliche Gelübde wird die in Artikel 57 vorgesehene Formel verwendet.
 
-<sup>3</sup> Das Vorgehen beim Amtsantritt des Gemeindeschreibers und des Gemeindekassiers wird im Ausführungsreglement festgelegt.
+<sup>3</sup> Das Vorgehen beim Amtsantritt des Gemeindeschreibers und des Finanzverwalters wird im Ausführungsreglement festgelegt.
 
 ###### Art. 78 Aufgaben des Gemeindeschreibers
 
@@ -794,16 +778,11 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 79 …
 
-###### Art. 80 Aufgaben des Gemeindekassiers
+###### Art. 80 …
 
-<sup>1</sup> Der Gemeindekassier hat namentlich:
+###### Art. 80a Aufgaben des Finanzverwalters
 
-- a) die Kasse und die Buchhaltung zu führen;
-- b) das Steuerregister zu erstellen und die Steuern einzuziehen;
-- c) die Forderungen einzutreiben;
-- d) die Jahresrechnung und die Jahresbilanz aufzustellen.
-
-<sup>2</sup> Die Befugnisse des Kassiers werden im Ausführungsreglement näher umschrieben.
+<sup>1</sup> Die Aufgaben des Finanzverwalters werden gemäss der Gesetzgebung über den Finanzhaushalt der Gemeinden festgelegt.
 
 ###### Art. 81 Aus- und Weiterbildung
 
@@ -891,191 +870,49 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1</sup> Die Gemeinde erlässt die notwendigen Bestimmungen über die Verrichtung der gemeinnützigen Arbeit.
 
-###### Art. 86c Grundsätze des Rechnungswesens der öffentlichen Haushalte
+###### Art. 86c …
 
-<sup>1</sup> Bei der Erstellung ihres Voranschlags und der Rechnungsführung wenden die Gemeinden die vom Staatsrat festgelegten Grundsätze des Rechnungswesens der öffentlichen Haushalte an.
+###### Art. 86d …
 
-###### Art. 86d Finanzplan
+###### Art. 87 …
 
-<sup>1</sup> Die Gemeinde erstellt einen Finanzplan über 5 Jahre. Der Finanzplan wird regelmässig und entsprechend den Bedürfnissen, jedoch mindestens einmal jährlich nachgeführt.
+###### Art. 88 …
 
-<sup>2</sup> Der Finanzplan wird vom Gemeinderat nach Stellungnahme der Finanzkommission beschlossen.
+###### Art. 89 …
 
-<sup>3</sup> Der Finanzplan und seine Nachführungen werden an die Finanzkommission, die Gemeindeversammlung oder den Generalrat weitergeleitet.
+###### Art. 90 …
 
-<sup>4</sup> Der Staatsrat erlässt Mindestvorschriften zum Finanzplan.
+###### Art. 91 …
 
-###### Art. 87 Voranschlag – Grundsätze
+###### Art. 92 …
 
-<sup>1</sup> Die Gemeinde erstellt jedes Jahr ihren Voranschlag, der den laufenden Voranschlag und gegebenenfalls den Investitionsvoranschlag umfasst.
+###### Art. 93 …
 
-<sup>2</sup> Dieser Voranschlag umfasst jeden Ertrag und jeden Aufwand, einschliesslich Schuldentilgung der Gemeinde und ihrer Anstalten. Aufwand und Ertrag sind unter Vorbehalt von Artikel 91 durch detaillierte Aufzählung der betreffenden Gegenstände einzeln darzustellen. Sie sind mit ihrem Bruttobetrag ohne gegenseitige Verrechnung aufzuführen.
+###### Art. 94 …
 
-<sup>3</sup> Der laufende Voranschlag muss ausgeglichen sein. Übersteigt der Aufwand den Ertrag um mehr als fünf Prozent, so muss die Gemeinde ihren Steuerfuss erhöhen.
+###### Art. 95 …
 
-<sup>4</sup> Voranschlagsposten, deren Betrag nicht ausgeschöpft wurde, können nicht für einen anderen Zweck verwendet werden.
+###### Art. 95<sup>bis</sup> …
 
-###### Art. 88 Voranschlag – Verfahren
+###### Art. 96 …
 
-<sup>1</sup> Der Gemeinderat erarbeitet und verabschiedet den Entwurf zum Voranschlag.
+###### Art. 97 …
 
-<sup>2</sup> Er stellt ihn spätestens bei der Einberufung der Versammlung oder der Sitzung den Aktivbürgern beziehungsweise den Generalräten zu oder legt ihn auf der Gemeindeschreiberei zur Einsicht auf.
+###### Art. 97<sup>bis</sup> …
 
-<sup>3</sup> Die Gemeindeversammlung oder der Generalrat beschliesst auf Antrag der Finanzkommission den Voranschlag. Die Posten des Voranschlages, deren Betrag sich aus dem Gesetz, einem besonderen Beschluss oder einer Schuldverpflichtung ergibt, können nicht geändert werden. Der vom Gemeinderat beantragte Ausgabenbetrag kann nicht überschritten werden, ohne dass gleichzeitig die Deckung der Mehrausgabe vorgesehen wird.
+###### Art. 98 …
 
-<sup>4</sup> Der Voranschlag muss vor Ende des Rechnungsjahres angenommen werden.
+###### Art. 98a …
 
-<sup>5</sup> Er ist dem Amt für Gemeinden und dem Oberamtmann zu überweisen.
+###### Art. 98b …
 
-###### Art. 89 Ausgaben – Grundsätze
+###### Art. 98c …
 
-<sup>1</sup> Die Gemeindeausgaben werden aufgrund des Voranschlages oder eines besonderen Beschlusses der Gemeindeversammlung oder des Generalrates getätigt.
+###### Art. 98d …
 
-<sup>1<sup>bis</sup></sup> Der Voranschlag gilt für diejenigen Ausgaben, welche in einem einzelnen Rechnungsjahr gedeckt werden können, als Ausgabenbewilligung.
+###### Art. 98e …
 
-<sup>2</sup> Einen besonderen Beschluss der Gemeindeversammlung oder des Generalrates erfordern:
-
-- a) die Ausgaben, die nicht in einem einzelnen Rechnungsjahr gedeckt werden können, die sich darauf beziehenden Zusatzkredite sowie die Deckung dieser Ausgaben;
-- b) die im Voranschlag nicht vorgesehenen Ausgaben und ihre Deckung, ausser wenn es sich um gesetzliche Ausgaben handelt.
-
-###### Art. 90 Ausgaben – Unvorhersehbare und dringliche Ausgaben
-
-<sup>1</sup> Kann die Gemeindeversammlung oder der Generalrat nicht rechtzeitig einberufen werden, so darf eine unvorhersehbare und dringliche Ausgabe vom Gemeinderat beschlossen werden. In diesem Fall wird der Beschluss des Gemeinderates der Gemeindeversammlung oder dem Generalrat an der nächsten Sitzung zur Genehmigung vorgelegt.
-
-<sup>2</sup> Artikel 87 Absatz 3 bleibt vorbehalten.
-
-###### Art. 91 Ausgaben – Kompetenz des Gemeinderates
-
-<sup>1</sup> Der Gemeinderat kann, soweit im laufenden Voranschlag vorgesehen, Ausgaben tätigen, die nicht einzeln bezeichnet sind.
-
-<sup>2</sup> Über solche Ausgaben hat der Gemeinderat der Gemeindeversammlung oder dem Generalrat gleichzeitig mit der Jahresrechnung einen Bericht vorzulegen. Dasselbe gilt für die Ausgaben, die aufgrund einer finanziellen Kompetenzdelegation für die Gemeindeübereinkünfte getätigt werden.
-
-###### Art. 92 Vermögensanlagen
-
-<sup>1</sup> Die von der Gemeinde getätigten Anlagen müssen volle Gewähr bieten und marktgerechte Zinsen tragen.
-
-<sup>2</sup> Von diesen Erfordernissen darf nur für gemeinnützige Zwecke abgewichen werden.
-
-###### Art. 93 Schuldentilgung
-
-<sup>1</sup> Der Staatsrat setzt die Mindestansätze fest für die Tilgung der Schulden der Gemeinde und ihrer Bürgschaftsverpflichtungen betreffend die von Dritten vorgenommenen Investitionen, mit Ausnahme derjenigen, welche von öffentlich-rechtlichen Anstalten oder von Gemeindeverbänden getätigt werden.
-
-###### Art. 94 Periodische Kontrolle der Bilanzwerte
-
-<sup>1</sup> Der Gemeinderat prüft mindestens einmal im Jahr die Bilanzwerte oder lässt sie von der Revisionsstelle prüfen. Der Staatsrat erlässt Mindestvorschriften zur periodischen Kontrolle.
-
-<sup>2</sup> Über diese Prüfung wird ein Protokoll angefertigt, von dem ein Doppel dem Amt für Gemeinden und eines dem Oberamtmann zu übermitteln ist.
-
-<sup>3</sup> Wenn nötig, nimmt das Amt für Gemeinden selbst eine Prüfung vor.
-
-###### Art. 95 Rechnung
-
-<sup>1</sup> Die Gemeinde führt eine Buchhaltung.
-
-<sup>2</sup> Die Jahresrechnung der Gemeinde und ihrer Betriebe wird vom Gemeinderat abgeschlossen.
-
-<sup>3</sup> Er übermittelt sie spätestens mit der Einberufung der Versammlung oder der Sitzung den Aktivbürgern beziehungsweise den Generalräten oder legt sie auf der Gemeindeschreiberei zur Einsicht auf.
-
-<sup>4</sup> Die Rechnung ist der Gemeindeversammlung oder dem Generalrat innert 5 Monaten nach Ablauf des Rechnungsjahres zu unterbreiten.[^7]
-
-<sup>5</sup> Die Gemeindeversammlung oder der Generalrat genehmigt die Rechnung nach Einsichtnahme in den Bericht der Revisionsstelle und auf Antrag der Finanzkommission.
-
-<sup>6</sup> Je ein Exemplar der Rechnung ist dem Amt für Gemeinden für die in Artikel 145 vorgesehene Prüfung, dem Oberamtmann und den anderen im Gesetz vorgesehenen zuständigen Stellen zu übermitteln.
-
-###### Art. 95<sup>bis</sup> Amtsführung
-
-<sup>1</sup> In Gemeinden mit einem Generalrat hat der Gemeinderat einen Rechenschaftsbericht abzufassen und ihn gleichzeitig mit der Jahresrechnung dem Generalrat vorzulegen. Der Generalrat nimmt zu der Amtsführung des Gemeinderates Stellung.
-
-###### Art. 96 Finanzkommission – Organisation
-
-<sup>1</sup> Die Gemeindeversammlung und der Generalrat haben eine aus mindestens drei Mitgliedern bestehende Finanzkommission.
-
-<sup>2</sup> Die Mitglieder der Kommission werden für die Dauer der Legislaturperiode aus den Aktivbürgern der Gemeinde beziehungsweise aus den Mitgliedern des Generalrates gewählt. Die Mitglieder des Gemeinderates und das Gemeindepersonal sind nicht wählbar.
-
-<sup>3</sup> Die Kommission bezeichnet ihren Präsidenten und einen Sekretär. Im übrigen bestimmt sie ihre Organisation selbst.
-
-###### Art. 97 Finanzkommission – Befugnisse
-
-<sup>1</sup> Der Kommission stehen folgende Befugnisse zu:
-
-- a) Sie prüft den Voranschlag.
-- a<sup>bis</sup>) Sie nimmt Stellung zum Finanzplan und zu dessen Nachführungen.
-- b) Sie prüft die Anträge betreffend Ausgaben, die gemäss Artikel 89 Absatz 2 einen besonderen Beschluss der Gemeindeversammlung oder des Generalrates erfordern.
-- c) Sie unterbreitet dem Generalrat oder der Gemeindeversammlung einen Antrag für die Bezeichnung der Revisionsstelle.
-- c<sup>bis</sup>) Sie nimmt zuhanden der Gemeindeversammlung oder des Generalrats Stellung zum Bericht der Revisionsstelle.
-- d) Sie prüft die Anträge betreffend Änderungen des Steuerfusses.
-
-<sup>2</sup> In den unter Absatz 1 bezeichneten Fällen erstattet die Kommission der Gemeindeversammlung oder dem Generalrat Bericht und gibt ihnen ihre Stellungnahme unter dem finanziellen Gesichtspunkt ab. Der Bericht und die Stellungnahme werden dem Gemeinderat spätestens drei Tage vor der Gemeindeversammlung oder der Sitzung des Generalrates zugestellt.
-
-<sup>3</sup> …
-
-<sup>4</sup> …
-
-<sup>5</sup> Die Gemeindeversammlung oder der Generalrat kann mit Bewilligung des Oberamtmannes die Kommission beauftragen, gegen die Mitglieder des Gemeinderates Schadenersatzansprüche geltend zu machen.
-
-###### Art. 97<sup>bis</sup> Unterlagen und Auskünfte
-
-<sup>1</sup> Der Gemeinderat liefert der Kommission mindestens 20 Tage vor der Gemeindeversammlung oder der Generalratssitzung die Unterlagen betreffend die unter Artikel 97 Absatz 1 aufgezählten Geschäfte und erteilt ihr die zur Ausübung ihrer Befugnisse nötigen Auskünfte.
-
-###### Art. 98 Revisionsstelle – Bezeichnung
-
-<sup>1</sup> Die Gemeindeversammlung oder der Generalrat bezeichnet die Revisionsstelle auf Antrag der Finanzkommission.
-
-<sup>2</sup> Die Revisionsstelle wird für die Kontrolle während 1 bis 3 Rechnungsjahren bezeichnet. Ihr Mandat endet mit der Genehmigung der letzten Jahresrechnung. Eine oder mehrere Wiederwahlen sind möglich, wobei die Dauer des Mandats einer Revisionsstelle nicht mehr als sechs aufeinander folgende Jahre betragen darf.
-
-<sup>3</sup> Als Revisionsstelle können eine oder mehrere natürliche oder juristische Personen oder Personengesellschaften bezeichnet werden.
-
-<sup>4</sup> Der Gemeinderat informiert das Amt für Gemeinden über den Amtsantritt der Revisionsstelle.
-
-<sup>5</sup> Wenn das Amt für Gemeinden feststellt, dass die Gemeindeversammlung oder der Generalrat innerhalb von zwei Monaten nach dem Ende des Mandats, dem Rücktritt oder der Abberufung der Revisionsstelle keine neue Revisionsstelle bezeichnet hat, so setzt es der Gemeinde eine Frist an, um die Situation in Ordnung zu bringen. Nach Ablauf dieser Frist bezeichnet das Amt für Gemeinden eine Revisionsstelle für das Rechnungsjahr.
-
-###### Art. 98a Revisionsstelle – Fachliche Befähigung
-
-<sup>1</sup> Die Revisionsstelle muss über besondere, vom Staatsrat festgelegte fachliche Befähigungen verfügen.
-
-###### Art. 98b Revisionsstelle – Unabhängigkeit
-
-<sup>1</sup> Die Revisionsstelle muss vom Gemeinderat unabhängig sein und sich ihr Prüfungsurteil objektiv bilden. Der Staatsrat legt die weiteren für die Unabhängigkeit erforderlichen Voraussetzungen fest.
-
-###### Art. 98c Revisionsstelle – Rücktritt und Kündigung
-
-<sup>1</sup> Tritt die Revisionsstelle zurück, so gibt sie dem Gemeinderat die Gründe dafür an und teilt dies unverzüglich dem Amt für Gemeinden mit.
-
-<sup>2</sup> Die Gemeindeversammlung oder der Generalrat kann das Mandat der Revisionsstelle jederzeit kündigen. Der Gemeinderat setzt das Amt für Gemeinden unverzüglich über die Kündigung in Kenntnis.
-
-###### Art. 98d Revisionsstelle – Befugnisse
-
-<sup>1</sup> Die Revisionsstelle prüft, ob die Buchhaltung und die Jahresrechnung den vom Staatsrat festgelegten Grundsätzen des Rechnungswesens der öffentlichen Haushalte entsprechen.
-
-<sup>2</sup> Der Gemeinderat übergibt der Revisionsstelle alle nötigen Unterlagen. Er erteilt ihr alle nützlichen Auskünfte, auf Anfrage auch in schriftlicher Form. Wenn die Revisionsstelle bei der Informationsbeschaffung auf Schwierigkeiten stösst, informiert sie unverzüglich das Amt für Gemeinden.
-
-###### Art. 98e Revisionsstelle – Bericht
-
-<sup>1</sup> Die Revisionsstelle legt dem Gemeinderat und der Finanzkommission über das Ergebnis ihrer Prüfung einen schriftlichen Bericht vor. Auf Anfrage des Gemeinderats oder der Finanzkommission delegiert sie einen Vertreter an die für die Rechnungsgenehmigung einberufene Gemeindeversammlung oder Generalratssitzung.
-
-<sup>2</sup> Der Bericht enthält mindestens:
-
-- a) Angaben zur Bestätigung der Unabhängigkeit der Revisionsstelle;
-- b) Angaben zu den Personen, die die Revision geleitet haben, und zu deren fachlichen Befähigung;
-- c) eine Stellungnahme zum Ergebnis der Revision;
-- d) eine Empfehlung, ob die Jahresrechnung mit oder ohne Einschränkung zu genehmigen oder zurückzuweisen ist. In letzterem Fall lässt die Revisionsstelle dem Amt für Gemeinden unverzüglich eine Kopie des Berichts zukommen.
-
-<sup>3</sup> Der Gemeinderat stellt den Revisionsbericht den Aktivbürgern beziehungsweise den Generalräten spätestens bei der Einberufung der Versammlung oder der Sitzung zu oder legt ihn auf der Gemeindeschreiberei zur Einsicht auf.
-
-<sup>4</sup> Sobald die Rechnung von der Gemeindeversammlung oder dem Generalrat genehmigt wurde, stellt der Gemeinderat den Revisionsbericht dem Amt für Gemeinden zu; ab demselben Zeitpunkt ist der Zugang der Öffentlichkeit zu diesem Bericht gewährleistet.
-
-<sup>5</sup> Der Staatsrat kann zusätzliche Bestimmungen zum Revisionsbericht erlassen.
-
-###### Art. 98f Revisionsstelle – Meldepflicht
-
-<sup>1</sup> Stellt die Revisionsstelle Verstösse gegen das Gesetz fest, so meldet sie dies unverzüglich dem Gemeinderat.
-
-<sup>2</sup> Die Revisionsstelle informiert das Amt für Gemeinden unverzüglich, wenn:
-
-- a) es schwere Verstösse gegen das Gesetz feststellt, und
-- b) der Gemeinderat aufgrund der Meldung der Revisionsstelle keine angemessenen Massnahmen ergreift.
-
-<sup>3</sup> Das Amt für Gemeinden informiert unverzüglich den Oberamtmann.
+###### Art. 98f …
 
 ###### Art. 99 Arbeiten, Lieferungen und Dienstleistungen
 
@@ -1128,35 +965,28 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>2</sup> Hat es in einer Gemeinde weniger als zehn Aktivbürger mit Ortsbürgerrecht, so findet Absatz 1 keine Anwendung, und der Beschluss steht der Gemeindeversammlung oder dem Generalrat zu.
 
-###### Art. 105 Bürgerversammlung – Befugnisse
+###### Art. 105 …
+
+###### Art. 105a Bürgerversammlung – Befugnisse
 
 <sup>1</sup> Der Bürgerversammlung stehen folgende Befugnisse zu:
 
 - a) Sie behandelt die Fragen im Zusammenhang mit dem Bürgernutzen.
 - b) Sie behandelt im Zusammenhang mit den Bürgergütern dieselben Belange, welche die Gemeindeversammlung für die Gemeindegüter regelt.
 
-<sup>2</sup> …
+<sup>2</sup> Die Erträge aus den Bürgergütern sind für gemeinnützige Zwecke zu verwenden.
 
-<sup>3</sup> …
+<sup>3</sup> Im Übrigen gilt die Gesetzgebung über den Finanzhaushalt der Gemeinden.
 
-<sup>4</sup> Die Erträge aus den Bürgergütern sind für gemeinnützige Zwecke zu verwenden.
+###### Art. 106 …
 
-###### Art. 106 Verfahren und Organisation
+###### Art. 106a Bürgerversammlung – Verfahren und Organisation
 
-<sup>1</sup> Die Bürgerversammlung wird vom Gemeinderat mindestens einmal im Jahr einberufen, namentlich um die Rechnung des Vorjahres zu genehmigen.
+<sup>1</sup> Die Bürgerversammlung wird vom Gemeinderat einberufen.
 
-<sup>2</sup> Die Bestimmungen über die Gemeindeversammlung (Art. 9<sup>bis</sup> und Art. 11 Abs. 2–24), den Voranschlag und die Rechnung (Art. 87–97<sup>bis</sup>), das Einsichtsrecht (Art. 103<sup>bis</sup>) sowie die Rechtsmittel (9. Abschnitt) finden Anwendung.[^8]
+<sup>2</sup> Die Bestimmungen über die Gemeindeversammlung (Art. 9<sup>bis</sup> und Art. 11–24), das Einsichtsrecht (Art. 103<sup>bis</sup>), die Oberaufsicht (8. Abschnitt) und die Rechtsmittel (9. Abschnitt) finden Anwendung. Absatz 3 dieses Artikels bleibt vorbehalten. Im Bereich Finanzen gilt die Gesetzgebung über den Finanzhaushalt der Gemeinden soweit darin vorgesehen.
 
-<sup>3</sup> Vorbehalten bleiben die folgenden Bestimmungen:
-
-- a) Gemeinderäte, die nicht Ortsbürger sind, gehören dem Büro nicht an; sie haben weder das Stimm- noch das Wahlrecht;
-- b) die Finanzkommission wird durch eine Rechnungsprüfungskommission ersetzt, welche aus mindestens drei Mitgliedern besteht.
-
-<sup>4</sup> …
-
-<sup>5</sup> …
-
-<sup>6</sup> …
+<sup>3</sup> Gemeinderäte, die nicht Ortsbürger sind, gehören dem Büro nicht an; sie haben weder das Stimm- noch das Wahlrecht.
 
 # 6 Zusammenarbeit von Gemeinden
 
@@ -1166,7 +996,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>2</sup> Zu diesem Zweck beteiligen sie sich an einer Regionalkonferenz, treffen eine Gemeindeübereinkunft oder bilden einen Gemeindeverband.
 
-<sup>2<sup>bis</sup></sup> Nach Massgabe der einschlägigen Gesetzgebung können sie sich auch zu einer Agglomeration zusammenschliessen.
+<sup>2<sup>bis</sup></sup> …
 
 <sup>3</sup> …
 
@@ -1174,7 +1004,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 107<sup>bis</sup> Regionalkonferenz
 
-<sup>1</sup> Die Regionalkonferenz hat den Zweck, die Tätigkeit mehrerer Gemeinden in einem bestimmten Bereich zu koordinieren . Zu diesem Zweck kann sie insbesondere den Abschluss einer Gemeindeübereinkunft fördern, die Gründung eines Gemeindeverbandes oder einer Agglomeration vorbereiten oder die Gemeindereglementierung harmonisieren.
+<sup>1</sup> Die Regionalkonferenz hat den Zweck, die Tätigkeit mehrerer Gemeinden in einem bestimmten Bereich zu koordinieren . Zu diesem Zweck kann sie insbesondere den Abschluss einer Gemeindeübereinkunft fördern, die Gründung eines Gemeindeverbandes vorbereiten oder die Gemeindereglementierung harmonisieren.
 
 <sup>2</sup> Der Oberamtmann beruft auf Ersuchen von mindestens zwei Gemeinden oder aus eigenem Entschluss die betreffenden Gemeinden zu einer Regionalkonferenz ein, deren Perimeter er selbst bestimmt. Umfasst die Konferenz Gemeinden mehrerer Bezirke, so sprechen sich die betroffenen Oberamtmänner miteinander ab.
 
@@ -1191,7 +1021,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 108 Gemeindeübereinkunft
 
-<sup>1</sup> Die Gemeindeübereinkunft bildet Gegenstand einer schriftlichen Vereinbarung, die namentlich den Zweck der Übereinkunft, ihre Organisation, die Gemeinde, welche die Buchhaltung führt, den Kostenverteiler, den Rechtsstand der Güter und die Auflösungsbedingungen festlegt.
+<sup>1</sup> Die Gemeindeübereinkunft bildet Gegenstand einer schriftlichen Vereinbarung, die namentlich den Zweck der Übereinkunft, ihre Organisation, die Gemeinde, welche die Buchhaltung führt (federführende Gemeinde), den Kostenverteiler, den Rechtsstand der Güter und die Auflösungsbedingungen festlegt.
 
 <sup>2</sup> Der Abschluss der Vereinbarung erfolgt durch die Gemeinderäte der beteiligten Gemeinden. Vorbehalten bleiben die Befugnisse der Gemeindeversammlung und des Generalrates.
 
@@ -1235,7 +1065,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 - f) die Zusammensetzung des Vorstandes;
 - g) die Finanzquellen des Verbandes;
 - h) die Art der Verteilung der finanziellen Lasten unter den Verbandsgemeinden;
-- h<sup>bis</sup>) die Beträge, von denen an eine Ausgabe dem fakultativen oder dem obligatorischen Referendum untersteht;
+- h<sup>bis</sup>) die Beträge, von denen an eine neue Ausgabe dem fakultativen oder dem obligatorischen Referendum untersteht;
 - i) die Austrittsbedingungen einer Gemeinde, einschliesslich der Regeln zur Festsetzung der Rechte und Pflichten der austretenden Gemeinde;
 - j) die Auflösungsregeln des Verbandes, den Übergang seines Vermögens und jenen seiner Schulden.
 
@@ -1251,7 +1081,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1<sup>bis</sup></sup> Einstimmigkeit ist jedoch erforderlich, wenn der Verband eine neue Aufgabe übernehmen soll. Der Artikel 110 bleibt vorbehalten.
 
-<sup>2</sup> Vor der Genehmigung durch die für die Gemeinden zuständige Direktion[^9] kann die Änderung nicht in Kraft treten.
+<sup>2</sup> Vor der Genehmigung durch die für die Gemeinden zuständige Direktion[^7] kann die Änderung nicht in Kraft treten.
 
 ###### Art. 114 Gemeindeverband – Organe des Verbandes
 
@@ -1286,13 +1116,13 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 <sup>2</sup> Der Delegiertenversammlung stehen folgende Befugnisse zu:
 
 - a) Sie wählt den Präsidenten und die übrigen Mitglieder des Vorstandes.
-- b) Sie beschliesst den Voranschlag und genehmigt die Jahresrechnung und den Rechenschaftsbericht.
-- c) Sie bewilligt die Investitionsausgaben und die diesbezüglichen Zusatzkredite und beschliesst die Deckung dieser Ausgaben.
-- d) Sie bewilligt die im Voranschlag nicht vorgesehenen Ausgaben.
+- b) Sie übt im Bereich Finanzen und unter Vorbehalt der Bestimmungen der Statuten die in Artikel 67 des Gesetzes vom 22. März 2018 über den Finanzhaushalt der Gemeinden aufgeführten Befugnisse aus, abgesehen von den Befugnissen in Zusammenhang mit den Steuern.
+- c) …
+- d) …
 - e) Sie erlässt die Reglemente.
 - e<sup>bis</sup>) Sie genehmigt die gemäss Artikel 112 Abs. 2 abgeschlossenen Verträge.
 - f) Sie beschliesst Statutenänderungen und die Aufnahme neuer Mitglieder.
-- g) Sie wählt die Revisionsstelle.
+- g) …
 - h) Sie beaufsichtigt die Verwaltung des Verbandes.
 
 <sup>3</sup> …
@@ -1321,9 +1151,11 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>3</sup> Er stellt das Verbandspersonal an und überwacht seine Tätigkeit.
 
+<sup>3<sup>bis</sup></sup> Im Bereich Finanzen übt er die gemäss dem Gesetz über den Finanzhaushalt der Gemeinden dem Gemeinderat übertragenen Befugnisse aus.
+
 <sup>4</sup> Er übt die Befugnisse aus, die ihm durch die Statuten übertragen werden, und nimmt die Aufgaben wahr, die nicht einem anderen Organ obliegen.
 
-<sup>5</sup> Er kann Entscheidungsbefugnisse nur delegieren, wenn die Statuten es vorsehen.
+<sup>5</sup> Er kann Entscheidungsbefugnisse nur delegieren, wenn die Statuten es vorsehen. Das Gesetz über den Finanzhaushalt der Gemeinden bleibt vorbehalten.
 
 ###### Art. 120 Gemeindeverband – Vorstand c) Sitzungen
 
@@ -1335,40 +1167,25 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>2</sup> Der Verband kann allgemeinverbindliche Reglemente erlassen und dem einzelnen gegenüber Verfügungen treffen. Er kann insbesondere Beiträge vereinbaren und, falls die Statuten dies vorsehen, Gebühren erheben, unter Ausschluss aller anderen öffentlichen Abgaben.
 
-###### Art. 122 Gemeindeverband – Voranschlag und Rechnung
+###### Art. 122 …
 
-<sup>1</sup> Der Vorstand erstellt jährlich einen Voranschlag und eine Jahresrechnung.
+###### Art. 122a Gemeindeverband – Finanzielle Bestimmungen
 
-<sup>1<sup>bis</sup></sup> Der Voranschlag und die Rechnung der Mehrzweckverbände weisen Aufwand und Ertrag jeder Aufgabe gesondert aus. Die gemeinschaftlichen Kosten und die Kreditkosten werden jeder Aufgabe nach einem in den Statuten festgelegten Schlüssel belastet.
+<sup>1</sup> Die Gesetzgebung über den Finanzhaushalt der Gemeinden gilt sinngemäss für den Verband, namentlich betreffend den Finanzhaushalt, das Budget und die Rechnung, die Kredite und Kontrollen.
 
-<sup>1<sup>ter</sup></sup> Die gemeinschaftlichen Kosten stellen diejenigen Kosten dar, die ihrem Wesen nach keiner bestimmten Aufgabe ganz oder teilweise zugewiesen werden können. Die Kreditkosten setzen sich aus dem Zins und der Schuldentilgung zusammen.
-
-<sup>2</sup> Die Artikel 86c, 87, 88 – unter Vorbehalt des nachfolgenden Absatzes 3 – und 95 gelten sinngemäss.[^10]
-
-<sup>3</sup> Der Voranschlag und die Jahresrechnung sind den Mitgliedgemeinden zuzustellen; die Zustellung des Voranschlages hat vor November zu erfolgen.
-
-###### Art. 123 Gemeindeverband – Ausgaben
-
-<sup>1</sup> Die Ausgaben des Verbandes werden aufgrund des Voranschlages oder eines besonderen Beschlusses der Delegiertenversammlung getätigt.
-
-<sup>2</sup> Einen besonderen Beschluss der Delegiertenversammlung erfordern:
-
-- a) die Investitionsausgaben, die diesbezüglichen Zusatzkredite sowie die Deckung dieser Ausgaben;
-- b) die im Voranschlag nicht vorgesehenen Ausgaben.
-
-<sup>3</sup> Unter Vorbehalt besonderer Statutenbestimmungen sind die Artikel 90 und 91 sinngemäss anwendbar.
+###### Art. 123 …
 
 ###### Art. 123a Gemeindeverband – Initiative a) Fälle
 
 <sup>1</sup> Ein Zehntel aller Aktivbürger der Mitgliedgemeinden kann eine Initiative einreichen betreffend:
 
-- a) eine Ausgabe, die nicht in einem einzelnen Rechnungsjahr gedeckt werden kann;
-- b) eine Bürgschaft oder ähnliche Sicherheitsleistungen, die eine solche Ausgabe nach sich ziehen könnten;
+- a) eine Ausgabe, die den für das fakultative Referendum festgelegten Betrag übersteigt, oder eine Sicherheitsleistung, die eine solche Ausgabe nach sich ziehen kann;
+- b) …
 - c) die Annahme, Aufhebung oder Änderung eines allgemeinverbindlichen Reglements;
 - d) …
 - e) eine Änderung der Statuten.
 
-<sup>2</sup> Die Initiative muss schriftlich eingereicht werden. Wenn sie Absatz 1 Bst. c und e betrifft, kann sie die Form einer allgemeinen Anregung oder eines vollständig ausgearbeiteten Entwurfs annehmen. Die Initiativen nach Absatz 1 Bst. a und b werden als allgemeine Anregungen betrachtet.
+<sup>2</sup> Die Initiative muss schriftlich eingereicht werden. Wenn sie Absatz 1 Bst. c und e betrifft, kann sie die Form einer allgemeinen Anregung oder eines vollständig ausgearbeiteten Entwurfs annehmen. Die Initiativen nach Absatz 1 Bst. a werden als allgemeine Anregungen betrachtet.
 
 ###### Art. 123b Gemeindeverband – Initiative b) Vorgehen
 
@@ -1388,8 +1205,8 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1</sup> Ein Zehntel aller Aktivbürger der Mitgliedgemeinden oder die Gemeinderäte eines Viertels der Verbandsgemeinden können verlangen, dass ein Beschluss der Delegiertenversammlung den Aktivbürgern zur Abstimmung unterbreitet wird, wenn er folgende Bereiche betrifft:
 
-- a) eine Nettoausgabe, die den in den Statuten festgelegten Betrag übersteigt;
-- b) eine Bürgschaft oder ähnliche Sicherheitsleistungen, die eine solche Ausgabe nach sich ziehen könnten;
+- a) eine neue Ausgabe, deren Nettobetrag den in den Statuten für die Ausübung des fakultativen Referendums festgelegten Betrag übersteigt, oder eine Sicherheitsleistung, die eine solche Ausgabe nach sich ziehen kann;
+- b) …
 - c) die Annahme, Aufhebung oder Änderung eines allgemeinverbindlichen Reglements.
 
 <sup>1<sup>bis</sup></sup> Der Schwellenwert von einem Zehntel nach Absatz 1 kann durch die Statuten gesenkt werden.
@@ -1400,7 +1217,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 123e Gemeindeverband – Referendum b) Obligatorisches Referendum
 
-<sup>1</sup> Beschlüsse der Delegiertenversammlung, die eine Nettoausgabe zur Folge haben, die den in den Statuten für die Ausübung des obligatorischen Referendums festgelegten Betrag übersteigt, müssen dem Volk zur Abstimmung unterbreitet werden.
+<sup>1</sup> Beschlüsse der Delegiertenversammlung, die eine neue Ausgabe zur Folge haben, deren Nettobetrag den in den Statuten für die Ausübung des obligatorischen Referendums festgelegten Betrag übersteigt, müssen dem Volk zur Abstimmung unterbreitet werden.
 
 <sup>2</sup> Die Abstimmung muss innert 180 Tagen ab dem Datum des Beschlusses stattfinden.
 
@@ -1412,17 +1229,9 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>3</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Ausübung der politischen Rechte sinngemäss. Die dem Gemeinderat durch das Gesetz über die politischen Rechte übertragenen Aufgaben werden vom Vorstand wahrgenommen.
 
-###### Art. 124 Gemeindeverband – Revisionsstelle
+###### Art. 124 …
 
-<sup>1</sup> Die Artikel 98–98f gelten sinngemäss für die Rechnungsprüfung des Verbandes.
-
-###### Art. 125 Gemeindeverband – Rechenschaftsbericht
-
-<sup>1</sup> Der Vorstand hat einen Rechenschaftsbericht abzufassen, den er gleichzeitig mit der Jahresrechnung der Delegiertenversammlung vorlegt.
-
-<sup>2</sup> Der Rechenschaftsbericht wird der Revisionsstelle zur Information zugestellt und der Delegiertenversammlung zur Genehmigung unterbreitet. Er wird den Mitgliedgemeinden zugestellt.
-
-<sup>3</sup> …
+###### Art. 125 …
 
 ###### Art. 125a Gemeindeverband – Information und Konsultation der Bevölkerung
 
@@ -1434,7 +1243,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 126 Gemeindeverband – Weitere Bestimmungen
 
-<sup>1</sup> Die Bestimmungen dieses Gesetzes über das Gemeindepersonal (Art. 69–76), die Vertretung (Art. 83), das Amtsgeheimnis (Art. 83b), die Haftung (Art. 83c), die Gemeindeerlasse und -verfügungen (Art. 84–86), die Vermögensanlage (Art. 92), die Schuldentilgung (Art. 93), die Kassenaufsicht (Art. 94), die Arbeiten, Lieferungen und Dienstleistungen (Art. 99), das Archiv (Art. 103) und das Einsichtsrecht (Art. 103<sup>bis</sup>) gelten auch für Gemeindeverbände.
+<sup>1</sup> Die Bestimmungen dieses Gesetzes über das Gemeindepersonal (Art. 69–76), die Vertretung (Art. 83), das Amtsgeheimnis (Art. 83b), die Haftung (Art. 83c), die Gemeindeerlasse und -verfügungen (Art. 84–86), die Arbeiten, Lieferungen und Dienstleistungen (Art. 99), das Archiv (Art. 103) und das Einsichtsrecht (Art. 103<sup>bis</sup>) gelten auch für Gemeindeverbände.
 
 ###### Art. 127 Gemeindeverband – Austritt
 
@@ -1444,7 +1253,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 128 Gemeindeverband – Auflösung a) Fälle
 
-<sup>1</sup> Der Verband wird gemäss den Statuten oder durch einstimmigen Beschluss der Mitgliedgemeinden aufgelöst. Der Auflösungsbeschluss ist der für die Gemeinden zuständigen Direktion[^11] zur Genehmigung zu unterbreiten.
+<sup>1</sup> Der Verband wird gemäss den Statuten oder durch einstimmigen Beschluss der Mitgliedgemeinden aufgelöst. Der Auflösungsbeschluss ist der für die Gemeinden zuständigen Direktion[^8] zur Genehmigung zu unterbreiten.
 
 <sup>2</sup> Wenn überwiegende öffentliche Interessen es rechtfertigen, kann der Staatsrat einen Verband auflösen, nachdem er die Beteiligten angehört und die Ansicht des Oberamtmannes eingeholt hat.
 
@@ -1510,7 +1319,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>3</sup> Die Fusionsvereinbarung muss von allen betroffenen Gemeinden gutgeheissen werden.
 
-<sup>4</sup> Die Fusionsvereinbarung wird von den Gemeinderäten der betreffenden Gemeinden innert 30 Tagen nach Unterzeichnung der Vereinbarung im Amtsblatt veröffentlicht. Die Gemeinderäte stellen die Fusionsvereinbarung anschliessend den Personen, die im bezeichneten Perimeter wohnen, gemeinsam vor. Wenn möglich wird eine gemeinsame Veranstaltung durchgeführt.[^12]
+<sup>4</sup> Die Fusionsvereinbarung wird von den Gemeinderäten der betreffenden Gemeinden innert 30 Tagen nach Unterzeichnung der Vereinbarung im Amtsblatt veröffentlicht. Die Gemeinderäte stellen die Fusionsvereinbarung anschliessend den Personen, die im bezeichneten Perimeter wohnen, gemeinsam vor. Wenn möglich wird eine gemeinsame Veranstaltung durchgeführt.[^9]
 
 <sup>5</sup> Der Urnengang muss in allen Gemeinden gleichzeitig stattfinden. Die Abstimmung muss innert 90 Tagen nach der Veröffentlichung der Fusionsvereinbarung durchgeführt werden. Ausserdem gilt das Gesetz über die Ausübung der politischen Rechte sinngemäss.
 
@@ -1560,7 +1369,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>3</sup> Die in vorgezogenen Wahlen gewählten Gemeindebehörden treten ihr Amt beim Inkrafttreten des Zusammenschlusses an und bleiben bis zum Ende der betreffenden Legislaturperiode im Amt.
 
-###### Art. 136c Übergangsordnung – Verschiebung der Gesamterneuerungswahlen[^13]
+###### Art. 136c Übergangsordnung – Verschiebung der Gesamterneuerungswahlen[^10]
 
 <sup>1</sup> Wird ein Zusammenschluss, der am 1. Januar eines auf eine Gesamterneuerung der Gemeindebehörden folgenden Jahres in Kraft tritt, spätestens am 30. November des Jahres vor dieser Erneuerung promulgiert, so verlängert sich für diese Gemeinden die Legislaturperiode, und ihre gewählten Gemeindebehörden bleiben bis zum Inkrafttreten des Zusammenschlusses im Amt.
 
@@ -1594,6 +1403,8 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>2</sup> Die früheren Reglemente bleiben bis zu ihrer Vereinheitlichung in Kraft; Absatz 4 bleibt vorbehalten.
 
+<sup>3</sup> Das Finanzreglement muss jedoch auf das Datum des Inkrafttretens des Zusammenschlusses vereinheitlicht werden. Wird das Reglement nicht rechtzeitig vereinheitlicht, so gilt in der Zwischenzeit das Finanzreglement der bevölkerungsmässig grössten Gemeinde.
+
 <sup>4</sup> In Abweichung von Absatz 2 kann die Fusionsvereinbarung spezifische Bestimmungen vorsehen. Die Anwendung der Spezialgesetzgebung gemäss den Gemeindebaureglementen bleibt jedoch vorbehalten.
 
 ###### Art. 142 Wirkungen des Zusammenschlusses – Zuordnung zum Verwaltungsbezirk
@@ -1620,13 +1431,13 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>5</sup> Die Aufhebung einer Verpflichtung bedarf keiner Genehmigung. Die Gemeinde übermittelt den neuen Wortlaut der Vereinbarung dem Amt und der Oberamtsperson.
 
-# 8 Oberaufsicht über die Gemeinden und Gemeindeverbände
+# 8 Oberaufsicht über die Gemeinden und weitere gemeinderechtliche Körperschaften
 
 ## 8.1 Allgemeine Bestimmungen
 
 ###### Art. 143 Allgemeines
 
-<sup>1</sup> Die Gemeinden und die Gemeindeverbände stehen unter der Oberaufsicht des Staates, die durch den Staatsrat, durch die für die Gemeinden zuständige Direktion, durch die Oberamtmänner, durch das Amt für Gemeinden und durch die in der Spezialgesetzgebung bezeichneten Behörden ausgeübt wird.
+<sup>1</sup> Die Gemeinden und die übrigen gemeinderechtlichen Körperschaften stehen unter der Oberaufsicht des Staates, die durch den Staatsrat, durch die für die Gemeinden zuständige Direktion, durch die Oberamtmänner, durch das Amt für Gemeinden und durch die in der Spezialgesetzgebung bezeichneten Behörden ausgeübt wird.
 
 ###### Art. 144 Behörden – Staatsrat
 
@@ -1640,9 +1451,9 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 145 Behörden – Direktion und Amt
 
-<sup>1</sup> Die für die Gemeinden zuständige Direktion[^14] erfüllt alle Aufgaben, die das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
+<sup>1</sup> Die für die Gemeinden zuständige Direktion[^11] erfüllt alle Aufgaben, die das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
 
-<sup>2</sup> Das Amt für Gemeinden erfüllt die ihm von der Gesetzgebung oder der Direktion übertragenen Aufgaben. Es beaufsichtigt insbesondere die Finanzverwaltung der Gemeinden und der Gemeindeverbände, indem es prüft, ob die Formerfordernisse ihrer Voranschläge und ihrer Jahresrechnungen erfüllt sind und ob ihr Finanzhaushalt im Gleichgewicht ist.
+<sup>2</sup> Das Amt für Gemeinden erfüllt die ihm von der Gesetzgebung oder der Direktion übertragenen Aufgaben. Die Finanzaufsicht wird durch die Gesetzgebung über den Finanzhaushalt der Gemeinden definiert.
 
 ###### Art. 146 Behörden – Oberamtmann
 
@@ -1666,15 +1477,11 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 148 Überprüfungs- und Genehmigungsbefugnis – Gegenstand
 
-<sup>1</sup> Folgende Geschäfte müssen vom Amt für Gemeinden genehmigt werden:
-
-- a) eine Ausgabe, die nicht in einem einzelnen Rechnungsjahr gedeckt werden kann, oder ein diesbezüglicher Zusatzkredit sowie die Deckung dieser Ausgabe, sofern dafür ein Darlehen notwendig ist, das eine Erhöhung der Kreditlimite bewirkt;
-- b) eine Bürgschaftsverpflichtung oder ähnliche Sicherheitsleistungen, mit Ausnahme von Gutsprachen zu Fürsorgezwecken;
-- c) die Änderung der Zweckbestimmung von Spezialfonds.
+<sup>1</sup> …
 
 <sup>2</sup> Die allgemein verbindlichen Gemeindereglemente werden nach Stellungnahme des Amtes für Gemeinden der Direktion zur Genehmigung unterbreitet, der sie ihrem Gegenstand nach zugehören.
 
-<sup>3</sup> Die erwähnten Gemeindegeschäfte können nicht vor ihrer Genehmigung in Kraft treten.
+<sup>3</sup> Diese Reglemente können nicht vor ihrer Genehmigung in Kraft treten.
 
 ###### Art. 149 Überprüfungs- und Genehmigungsbefugnis – Umfang
 
@@ -1784,7 +1591,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 154 Gemeindeverfügungen – Bürgerbeschwerde
 
-<sup>1</sup> Jeder Beschluss der Gemeindeversammlung, des Generalrates oder deren Büros kann innert dreissig Tagen, durch Beschwerde an den Oberamtmann angefochten werden.[^15]
+<sup>1</sup> Jeder Beschluss der Gemeindeversammlung, des Generalrates oder deren Büros kann innert dreissig Tagen, durch Beschwerde an den Oberamtmann angefochten werden.[^12]
 
 <sup>2</sup> Die Beschwerdebefugnis steht den Mitgliedern der Gemeindeversammlung oder des Generalrates sowie dem Gemeinderat zu.
 
@@ -1828,11 +1635,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 164 ... (gegenstandslos gewordenes Übergangsrecht)
 
-###### Art. 165 Gemeindeverbände
-
-<sup>1</sup> Bereits bestehende Gemeindeverbände müssen innert 2 Jahren ab dem Inkrafttreten dieses Gesetzes[^16] in ihren Statuten den Betrag für das obligatorische Referendum festlegen. Bis dieser Betrag in den Statuten festgelegt ist, gilt das Doppelte des Betrags für das fakultative Referendum.
-
-<sup>2</sup> In bereits bestehenden Gemeindeverbänden, welche keinen Betrag für das fakultative Referendum festgelegt haben, muss jede neue Investitionsausgabe dem Volk zur Abstimmung unterbreitet werden.
+###### Art. 165 …
 
 ###### Art. 166 ... (gegenstandslos gewordenes Übergangsrecht)
 
@@ -1948,7 +1751,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1</sup> Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
-<sup>2</sup> Er setzt das Datum seines Inkrafttretens fest.[^17]
+<sup>2</sup> Er setzt das Datum seines Inkrafttretens fest.[^13]
 
 **Genehmigung**
 
@@ -2351,14 +2154,89 @@ BL/AGS 1980 f 163 / d 165
 | 03.11.2016 | Art. 52 | geändert | 01.01.2017 | 2016_143 |
 | 03.11.2016 | Art. 123d | geändert | 01.01.2017 | 2016_143 |
 | 14.12.2017 | Art. 10 | geändert | 01.01.2018 | 2017_118 |
+| 22.03.2018 | Art. 11 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 12 Abs. 2 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 15<sup>bis</sup> Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 28 Abs. 2 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 36 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 37 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 Abs. 2 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 51<sup>ter</sup> Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 51<sup>ter</sup> Abs. 1, a) | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 52 Abs. 1, a) | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 55 Abs. 2 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 60 Abs. 3, d) | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 76 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 77 | Titel geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 77 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 77 Abs. 3 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 86c | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 86d | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 87 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 88 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 89 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 90 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 91 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 92 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 93 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 94 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 95 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 95<sup>bis</sup> | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 96 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 97 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 97<sup>bis</sup> | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98a | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98b | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98c | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98d | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98e | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98f | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 108 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 111 Abs. 1, h<sup>bis</sup>) | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 116 Abs. 2, b) | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 116 Abs. 2, c) | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 116 Abs. 2, d) | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 116 Abs. 2, g) | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 119 Abs. 3<sup>bis</sup> | eingefügt | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 119 Abs. 5 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123a Abs. 1, a) | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123a Abs. 1, b) | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123d Abs. 1, a) | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123d Abs. 1, b) | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123e Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 124 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 125 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 126 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 141 Abs. 3 | eingefügt | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Abschnitt 8 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 143 Abs. 1 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 145 Abs. 2 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 148 Abs. 1 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 148 Abs. 3 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 165 | aufgehoben | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 10 | aufgehoben | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 10a | eingefügt | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 80 | aufgehoben | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 80a | eingefügt | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 105 | aufgehoben | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 105a | eingefügt | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 106 | aufgehoben | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 106a | eingefügt | 01.01.2020 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 122 | aufgehoben | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 122a | eingefügt | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 123a Abs. 2 | geändert | 01.01.2021 | 2018_021 + 2020_153 |
 | 12.09.2018 | Art. 10 Abs. 1, s) | eingefügt | 01.01.2019 | 2018_074 |
 | 12.09.2018 | Art. 28 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
 | 12.09.2018 | Art. 55 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
-| 12.09.2018 | Art. 87 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
+| 22.03.2020 | Art. 52 Abs. 1, b) | geändert | 01.01.2021 | 2018_021 + 2020_153 |
 | 25.06.2020 | Art. 135 Abs. 1 | geändert | 01.07.2020 | 2020_086 |
 | 25.06.2020 | Art. 136a Abs. 2<sup>ter</sup> | eingefügt | 01.07.2020 | 2020_086 |
 | 25.06.2020 | Art. 141 Abs. 2 | geändert | 01.07.2020 | 2020_086 |
 | 25.06.2020 | Art. 141 Abs. 4 | eingefügt | 01.07.2020 | 2020_086 |
+| 21.08.2020 | Art. 107 Abs. 2<sup>bis</sup> | aufgehoben | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 107<sup>bis</sup> Abs. 1 | geändert | 01.01.2021 | 2020_098 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2393,16 +2271,21 @@ BL/AGS 1980 f 163 / d 165
 | Art. 10 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 10 | geändert | 09.12.2010 | 01.01.2012 | 2010_150 |
 | Art. 10 | geändert | 14.12.2017 | 01.01.2018 | 2017_118 |
+| Art. 10 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 10 Abs. 1, s) | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10a | eingefügt | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 11 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 11 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 12 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 12 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 12 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 12 Abs. 2 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 14 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 15 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 15<sup>bis</sup> | eingefügt | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 15<sup>bis</sup> | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 15<sup>bis</sup> | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 15<sup>bis</sup> Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 16 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 17 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 18 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
@@ -2427,6 +2310,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 28 | geändert | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 28 | geändert | 10.02.2004 | 01.07.2004 | 2004_019 |
 | Art. 28 | geändert | 12.11.2010 | 01.01.2011 | 2010_118 |
+| Art. 28 Abs. 2 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 28 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 29 | geändert | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 29 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
@@ -2442,11 +2326,14 @@ BL/AGS 1980 f 163 / d 165
 | Art. 34 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 36 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 36 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 36 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 37 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 37 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 37 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 38 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 38 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 38 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 38 Abs. 2 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 39 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 41 | aufgehoben | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 42 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
@@ -2470,12 +2357,16 @@ BL/AGS 1980 f 163 / d 165
 | Art. 51<sup>ter</sup> | geändert | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 51<sup>ter</sup> | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 51<sup>ter</sup> | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 51<sup>ter</sup> Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 51<sup>ter</sup> Abs. 1, a) | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 52 | geändert | 28.09.1984 | 01.02.1985 | BL/AGS 1984 f 257 / d 263 |
 | Art. 52 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 52 | geändert | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
 | Art. 52 | geändert | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 52 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 52 | geändert | 03.11.2016 | 01.01.2017 | 2016_143 |
+| Art. 52 Abs. 1, a) | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 52 Abs. 1, b) | geändert | 22.03.2020 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 53 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 53 | geändert | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 53 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
@@ -2489,6 +2380,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 55 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 55 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 55 | geändert | 12.11.2010 | 01.01.2011 | 2010_118 |
+| Art. 55 Abs. 2 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 55 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 56 | geändert | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 56 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
@@ -2508,6 +2400,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 60 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 60 | geändert | 07.12.2010 | 01.01.2012 | 2010_149 |
 | Art. 60 | geändert | 10.09.2015 | 01.01.2016 | 2015_088 |
+| Art. 60 Abs. 3, d) | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 61 | geändert | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
 | Art. 61 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 61a | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
@@ -2532,10 +2425,16 @@ BL/AGS 1980 f 163 / d 165
 | Art. 76 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 76 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 76 | geändert | 11.12.2002 | 01.01.2003 | 2002_149 |
+| Art. 76 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 77 | geändert | 11.12.2002 | 01.01.2003 | 2002_149 |
+| Art. 77 | Titel geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 77 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 77 Abs. 3 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 78 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 78 | geändert | 10.09.2015 | 01.01.2016 | 2015_088 |
 | Art. 79 | aufgehoben | 11.12.2002 | 01.01.2003 | 2002_149 |
+| Art. 80 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
+| Art. 80a | eingefügt | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 81 | geändert | 11.12.2002 | 01.01.2003 | 2002_149 |
 | Art. 82a | eingefügt | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 83a | eingefügt | 09.09.2009 | 01.01.2011 | 2009_096 |
@@ -2556,40 +2455,61 @@ BL/AGS 1980 f 163 / d 165
 | Art. 86b | eingefügt | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 86c | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 86c | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
+| Art. 86c | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 86d | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 86d | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
+| Art. 86d | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 87 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
-| Art. 87 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 87 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 88 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 88 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 88 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 89 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 89 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 90 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 90 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 91 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 91 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
+| Art. 91 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 92 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 92 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 93 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 93 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 94 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 94 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 94 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 94 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 95 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 95 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 95 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 95 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 95<sup>bis</sup> | eingefügt | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 95<sup>bis</sup> | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 96 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 96 | geändert | 10.02.2004 | 01.07.2004 | 2004_019 |
 | Art. 96 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 96 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 97 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 97 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 97 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 97<sup>bis</sup> | eingefügt | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 97<sup>bis</sup> | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 98 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98a | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98a | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98b | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98b | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98c | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98c | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98d | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98d | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98e | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 98e | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 98e | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98f | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98f | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 99 | geändert | 11.02.1998 | 01.07.1998 | BL/AGS 1998 f 76 / d 78 |
 | Art. 100 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 101 | geändert | 21.09.1982 | 01.07.1983 | BL/AGS 1982 f 135 / d 138 |
@@ -2604,21 +2524,29 @@ BL/AGS 1980 f 163 / d 165
 | Art. 104 | geändert | 15.12.2015 | 01.01.2017 | 2015_145 |
 | Art. 104<sup>bis</sup> | eingefügt | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 105 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 105 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
+| Art. 105a | eingefügt | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 106 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 106 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 106 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
+| Art. 106a | eingefügt | 22.03.2018 | 01.01.2020 | 2018_021 + 2020_153 |
 | Art. 107 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 107 | geändert | 19.09.1995 | 01.01.1997 | BL/AGS 1995 f 412 / d 415 |
+| Art. 107 Abs. 2<sup>bis</sup> | aufgehoben | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 107<sup>bis</sup> | eingefügt | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 107<sup>bis</sup> | geändert | 19.09.1995 | 01.01.1997 | BL/AGS 1995 f 412 / d 415 |
+| Art. 107<sup>bis</sup> Abs. 1 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 108 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 108 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 108 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 108 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 109 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 109 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 109<sup>bis</sup> | eingefügt | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 110 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 111 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 111 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 111 Abs. 1, h<sup>bis</sup>) | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 112 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 113 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 113 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
@@ -2633,6 +2561,10 @@ BL/AGS 1980 f 163 / d 165
 | Art. 116 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 116 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 116 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 116 Abs. 2, b) | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 116 Abs. 2, c) | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 116 Abs. 2, d) | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 116 Abs. 2, g) | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 117 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 117 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 117 | geändert | 10.02.2004 | 01.07.2004 | 2004_019 |
@@ -2642,31 +2574,45 @@ BL/AGS 1980 f 163 / d 165
 | Art. 118 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 118 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 119 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
+| Art. 119 Abs. 3<sup>bis</sup> | eingefügt | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 119 Abs. 5 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 120 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 120 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 121 | geändert | 28.09.1984 | 01.02.1985 | BL/AGS 1984 f 257 / d 263 |
 | Art. 122 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 122 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 122 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
+| Art. 122a | eingefügt | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
+| Art. 123 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 123a | eingefügt | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 123a | geändert | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 123a | geändert | 11.12.2002 | 01.01.2003 | 2002_149 |
 | Art. 123a | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 123a | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 123a Abs. 1, a) | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 123a Abs. 1, b) | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 123a Abs. 2 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 123b | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 123c | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 123d | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 123d | geändert | 03.11.2016 | 01.01.2017 | 2016_143 |
+| Art. 123d Abs. 1, a) | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 123d Abs. 1, b) | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 123e | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 123e Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 123f | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 123f | geändert | 14.04.2006 | 01.10.2006 | 2006_021a |
 | Art. 124 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 124 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 124 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 125 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 125 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 125 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 125a | eingefügt | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 126 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 126 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 126 | geändert | 11.02.1998 | 01.07.1998 | BL/AGS 1998 f 76 / d 78 |
+| Art. 126 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 127 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 128 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 130 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
@@ -2703,24 +2649,30 @@ BL/AGS 1980 f 163 / d 165
 | Art. 139 | geändert | 15.12.2015 | 01.01.2017 | 2015_145 |
 | Art. 141 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 141 Abs. 2 | geändert | 25.06.2020 | 01.07.2020 | 2020_086 |
+| Art. 141 Abs. 3 | eingefügt | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 141 Abs. 4 | eingefügt | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Art. 142 | geändert | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 142a | eingefügt | 09.12.2010 | 01.01.2012 | 2010_150 |
 | Art. 142b | eingefügt | 09.12.2010 | 01.01.2012 | 2010_150 |
 | Abschnitt 8 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Abschnitt 8 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Abschnitt 8.1 | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 143 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 143 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 143 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 144 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 144 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 145 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 145 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 145 Abs. 2 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 146 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 146 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 146 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 147 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 148 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 148 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 148 Abs. 1 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 148 Abs. 3 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 149 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 149 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 149 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
@@ -2759,6 +2711,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 163 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 165 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 165 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 165 | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 168 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 168 | geändert | 18.05.1990 | 01.10.1990 | BL/AGS 1990 f 218 / d 219 |
 | Art. 168 | aufgehoben | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
@@ -2770,14 +2723,10 @@ BL/AGS 1980 f 163 / d 165
 [^4]: Abweichung von Art. 27 Abs. 3: siehe SGF 821.40.52.
 [^5]: Abweichung von Art. 32 Abs. 1: siehe SGF 821.40.52.
 [^6]: Abweichung von Art. 54 Abs. 3: siehe SGF 821.40.52.
-[^7]: Abweichung von Art. 95 Abs. 4: siehe SGF 821.40.52.
-[^8]: Abweichung von Art. 106 Abs. 2: siehe SGF 821.40.52.
-[^9]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^10]: Abweichung von Art. 122 Abs. 2: siehe SGF 821.40.52.
-[^11]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^12]: Siehe auch SGF 821.40.52.
-[^13]: Siehe auch SGF 821.40.52.
-[^14]: Heute: Direktion der Institutionen, der Land- und Forstwirtschaft.
-[^15]: Abweichung von Art. 154 Abs. 1: siehe SGF 821.40.52.
-[^16]: Recte: des Gesetzes vom 16.3.2006, das am 1.10.2006 in Kraft getreten ist.
-[^17]: Datum des Inkrafttretens: 1. Januar 1982 (StRB 23.06.1981).
+[^7]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^8]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^9]: Siehe auch SGF 821.40.52.
+[^10]: Siehe auch SGF 821.40.52.
+[^11]: Heute: Direktion der Institutionen, der Land- und Forstwirtschaft.
+[^12]: Abweichung von Art. 154 Abs. 1: siehe SGF 821.40.52.
+[^13]: Datum des Inkrafttretens: 1. Januar 1982 (StRB 23.06.1981).

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6563/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les communes
 
 (LCo)
 
-du 25.09.1980 (version entrée en vigueur le 01.07.2020)
+du 25.09.1980 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg[^1]
 
@@ -132,41 +132,25 @@ Décrète:
 
 <sup>1</sup> Les assemblées communales sont publiques; le huis clos ne peut pas être prononcé.
 
-###### Art. 10 Attributions
+###### Art. 10 …
+
+###### Art. 10a Attributions
 
 <sup>1</sup> L'assemblée communale a les attributions suivantes:
 
-- a) elle décide de l'octroi du droit de cité communal d'honneur;
-- a<sup>bis</sup>) elle décide de la délégation de tâches communales dévolues par la loi;
-- a<sup>ter</sup>) elle décide d'un changement du nombre de conseillers communaux;
-- b) elle décide du budget et approuve les comptes;
-- c) elle vote les dépenses qui ne peuvent être couvertes en un seul exercice, les crédits supplémentaires qui s'y rapportent, ainsi que la couverture de ces dépenses;
-- d) elle vote les dépenses non prévues au budget, à l'exception de celles dont le montant résulte de la loi;
-- e) elle décide des impôts et des autres contributions publiques, à l'exception des émoluments de chancellerie;
-- f) elle adopte les règlements de portée générale;
-- g) elle décide de l'achat, de la vente, de l'échange, de la donation ou du partage d'immeubles, de la constitution de droits réels limités et de toute autre opération permettant d'atteindre un but économique analogue à celui d'une acquisition d'immeubles;
-- h) elle décide des cautionnements et des sûretés analogues, à l'exception des garanties fournies à titre d'assistance;
-- i) elle décide des prêts et des participations qui ne répondent pas aux conditions usuelles de sécurité et de rendement;
-- j) elle décide de l'acceptation d'une donation avec charge ou d'un legs avec charge;
-- k) elle décide des modifications des limites communales, à l'exception des modifications prévues par la législation sur la mensuration officielle;
-- l) elle décide du changement de nom de la commune et de la modification de ses armoiries;
-- m) …
-- n) elle adopte les statuts d'une association de communes ainsi que les modifications essentielles de ceux-là; elle décide de la sortie de la commune de l'association et de la dissolution de celle-ci;
-- o) elle élit les membres de la commission financière ainsi que les membres d'autres commissions prévues par la loi et relevant de sa compétence;
-- p) elle surveille l'administration de la commune;
-- q) elle désigne l'organe de révision;
-- r) elle prend acte du plan financier et de ses mises à jour.
-- s) elle adopte les statuts d'une unité de gestion, au sens de l'article 11 de la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles, ainsi que les modifications essentielles des statuts; elle décide de la sortie de l'unité de gestion et de la dissolution de celle-là, dans les limites de la législation sur les forêts et la protection contre les catastrophes naturelles.
-
-<sup>2</sup> L'assemblée communale peut déléguer au conseil communal la compétence de procéder aux opérations mentionnées à l'alinéa 1 let. g à j dans les limites qu'elle fixe. La délégation de compétence expire à la fin de la législature.
-
-<sup>3</sup> L'assemblée communale peut déléguer au conseil communal la compétence d'arrêter le tarif des contributions publiques autres que les impôts, à condition qu'elle précise le cercle des assujettis, l'objet, le mode de calcul et le montant maximal de la contribution.
-
-<sup>4</sup> L'assemblée communale peut déléguer au conseil communal, dans les limites financières qu'elle fixe, la compétence d'engager des dépenses entraînées par les ententes intercommunales au sens de l'article 108 de la présente loi. Le règlement d'exécution précise les modalités de la délégation de compétence. Celle-ci expire à la fin de la législature.
+- a) elle décide du changement de nom de la commune et de la modification de ses armoiries;
+- b) elle décide des modifications des limites communales, à l'exception des modifications prévues par la législation sur la mensuration officielle;
+- c) elle adopte les règlements de portée générale;
+- d) elle décide du changement du nombre de conseillers communaux;
+- e) elle exerce les compétences qui lui sont déférées en vertu de la loi sur les finances communales;
+- f) elle adopte les statuts d'une association de communes ainsi que les modifications essentielles de ceux-là; elle décide de la sortie de la commune de l'association et de la dissolution de celle-ci;
+- g) elle surveille l'administration de la commune;
+- h) elle décide de l'octroi du droit de cité communal d'honneur;
+- i) elle adopte les statuts d'une unité de gestion, au sens de l'article 11 de la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles, ainsi que les modifications essentielles des statuts; elle décide de la sortie de l'unité de gestion et de la dissolution de celle-là, dans les limites de la législation sur les forêts et la protection contre les catastrophes naturelles.
 
 ###### Art. 11 Séances
 
-<sup>1</sup> L'assemblée communale est convoquée par le conseil communal au moins deux fois par année: une fois au cours des cinq premiers mois, notamment pour approuver les comptes de l'année précédente, et une fois avant la fin de l'année, notamment pour décider du budget de l'année suivante.
+<sup>1</sup> L'assemblée communale est convoquée par le conseil communal au moins deux fois par année pour décider notamment du budget et des comptes, conformément à la loi sur les finances communales.
 
 <sup>2</sup> L'assemblée communale doit être réunie dans le délai de trente jours:
 
@@ -179,7 +163,7 @@ Décrète:
 
 <sup>1<sup>bis</sup></sup> L'assemblée communale décide, lors de la première séance de la législature, le mode de convocation des assemblées communales (convocation individuelle ou circulaire tous ménages). Ce mode de convocation vaut pour la durée de la législature. A défaut de décision, le mode de convocation est la convocation individuelle.
 
-<sup>2</sup> La convocation contient la liste, établie par le conseil communal, des objets à traiter. Est réservée, s'il s'agit d'un impôt, l'exigence de la loi sur les impôts communaux.
+<sup>2</sup> La convocation contient la liste, établie par le conseil communal, des objets à traiter. Est réservée, s'il s'agit d'un impôt, l'exigence de la loi sur les finances communales.
 
 <sup>3</sup> L'inobservation de ces formalités entraîne l'annulabilité des décisions.
 
@@ -205,7 +189,7 @@ Décrète:
 
 ###### Art. 15<sup>bis</sup> Commissions
 
-<sup>1</sup> La durée des fonctions des membres élus en application de l'article 10 al. 1 let. o prend fin au plus tard avec la législature. Les membres sortants restent cependant en charge jusqu'à l'entrée en fonction de leurs successeurs.
+<sup>1</sup> La durée des fonctions des membres élus par l'assemblée communale prend fin au plus tard avec la législature. Les membres sortants restent cependant en charge jusqu'à l'entrée en fonction de leurs successeurs.
 
 <sup>2</sup> Celui qui manque des séances sans motif légitime peut être révoqué par l'assemblée communale.
 
@@ -315,7 +299,7 @@ Décrète:
 
 <sup>1</sup> L'éligibilité au conseil général est régie par les dispositions de la loi sur l'exercice des droits politiques.
 
-<sup>2</sup> Les membres du personnel communal qui exercent leur activité à 50 % ou plus ainsi que les membres du conseil communal, le secrétaire et le caissier ne peuvent pas faire partie du conseil général. Les communes peuvent déroger au présent alinéa en édictant, par un règlement de portée générale, des règles d'incompatibilités plus strictes.
+<sup>2</sup> Les membres du personnel communal qui exercent leur activité à 50 % ou plus ainsi que les membres du conseil communal, le secrétaire et l'administrateur des finances ne peuvent pas faire partie du conseil général. Les communes peuvent déroger au présent alinéa en édictant, par un règlement de portée générale, des règles d'incompatibilités plus strictes.
 
 ###### Art. 29 Election
 
@@ -384,7 +368,7 @@ Décrète:
 
 ###### Art. 36 Organisation – Commissions
 
-<sup>1</sup> Le conseil général a une commission financière, conformément à l'article 96.
+<sup>1</sup> Le conseil général a une commission financière, conformément à la loi sur les finances communales.
 
 <sup>1<sup>bis</sup></sup> Le conseil général peut décider, sur la proposition du conseil communal, de son bureau ou de l'un de ses membres, la constitution d'autres commissions pour la durée de la législature.
 
@@ -392,7 +376,7 @@ Décrète:
 
 ###### Art. 37 Séances – En général
 
-<sup>1</sup> Le conseil général siège au moins deux fois par année: une fois au cours des cinq premiers mois pour se prononcer sur le rapport de gestion et approuver les comptes de l'année précédente, et une fois avant la fin de l'année, notamment pour décider le budget de l'année suivante.
+<sup>1</sup> Le conseil général siège au moins deux fois par année pour décider notamment du budget et des comptes, conformément à la loi sur les finances communales.
 
 <sup>2</sup> Le conseil général doit être réuni dans le délai de trente jours:
 
@@ -403,7 +387,7 @@ Décrète:
 
 <sup>1</sup> Le conseil général est convoqué par lettre adressée à ses membres au moins dix jours d'avance.
 
-<sup>2</sup> La convocation contient la liste des objets à traiter. S'il s'agit d'un impôt, est réservée l'exigence de la loi sur les impôts communaux.
+<sup>2</sup> La convocation contient la liste des objets à traiter. Est réservée, s'il s'agit d'un impôt, l'exigence de la loi sur les finances communales.
 
 <sup>3</sup> L'inobservation de ces formalités entraîne l'annulabilité des décisions.
 
@@ -483,13 +467,13 @@ Décrète:
 
 ###### Art. 51<sup>bis</sup> Autres règles
 
-<sup>1</sup> Les dispositions de l'assemblée communale relatives à la publicité des séances (art. 9<sup>bis</sup>), aux attributions (art. 10), aux commissions (art. 15<sup>bis</sup>), aux divers (art. 17), à la reprise en considération (art. 20), à la récusation (art. 21), au procès-verbal (art. 22), au maintien de l'ordre (art. 23) et au renvoi au règlement d'exécution (art. 24) sont applicables au conseil général.
+<sup>1</sup> Les dispositions de l'assemblée communale relatives à la publicité des séances (art. 9<sup>bis</sup>), aux attributions (art. 10a), aux commissions (art. 15<sup>bis</sup>), aux divers (art. 17), à la reprise en considération (art. 20), à la récusation (art. 21), au procès-verbal (art. 22), au maintien de l'ordre (art. 23) et au renvoi au règlement d'exécution (art. 24) sont applicables au conseil général.
 
 ###### Art. 51<sup>ter</sup> Droit d'initiative
 
-<sup>1</sup> Dans les communes qui ont un conseil général, le dixième des citoyens actifs peuvent présenter une initiative concernant:
+<sup>1</sup> Dans les communes qui ont un conseil général, le dixième des citoyens actifs peut présenter une initiative concernant:
 
-- a) une dépense qui ne peut être couverte en un seul exercice ou un cautionnement pouvant entraîner une telle dépense;
+- a) une dépense supérieure au montant fixé pour le referendum facultatif ou une garantie pouvant entraîner une telle dépense;
 - b) un règlement de portée générale;
 - c) la constitution d'une association de communes ou l'adhésion à une telle association;
 - d) …
@@ -505,8 +489,8 @@ Décrète:
 
 <sup>1</sup> Les décisions du conseil général concernant:
 
-- a) une dépense qui ne peut être couverte en un seul exercice ou un cautionnement pouvant entraîner une telle dépense;
-- b) un impôt, une autre contribution publique ou la décision de délégation de compétence prévue à l'article 10 al. 3;
+- a) une dépense nouvelle dépassant le montant référendaire déterminé conformément à la loi sur les finances communales ou une garantie pouvant entraîner une telle dépense;
+- b) un impôt, une autre contribution publique ou la décision de délégation de compétence prévue à l'article 67 al. 3 LFCo;
 - c) la constitution d'une association de communes ou l'adhésion à une telle association;
 - d) …
 - e) un règlement de portée générale;
@@ -549,7 +533,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1</sup> L'éligibilité au conseil communal est régie par les dispositions de la loi sur l'exercice des droits politiques.
 
-<sup>2</sup> Les membres du personnel communal qui exercent leur activité à 50 % ou plus ainsi que le secrétaire et le caissier ne peuvent pas faire partie du conseil communal. Les communes peuvent déroger au présent alinéa en édictant, par un règlement de portée générale, des règles d'incompatibilités plus strictes.
+<sup>2</sup> Les membres du personnel communal qui exercent leur activité à 50 % ou plus ainsi que le secrétaire et l'administrateur des finances ne peuvent pas faire partie du conseil communal. Les communes peuvent déroger au présent alinéa en édictant, par un règlement de portée générale, des règles d'incompatibilités plus strictes.
 
 <sup>3</sup> Ne peuvent être en même temps membres du conseil communal:
 
@@ -628,7 +612,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 - a) de préparer les objets à traiter par l'assemblée communale ou par le conseil général et d'exécuter leurs décisions;
 - b) de gérer les biens communaux;
 - c) d'administrer les services publics;
-- d) de décider des émoluments de chancellerie et, en cas de délégation, d'arrêter le tarif des contributions publiques;
+- d) …
 - e) de veiller à l'ordre et à la sécurité publics sur le territoire de la commune et de prendre les mesures exigées par un état de nécessité;
 - f) d'engager le personnel communal, de fixer son traitement et de surveiller son activité;
 - g) de soutenir les procès auxquels la commune est partie;
@@ -770,17 +754,17 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 76 Postes
 
-<sup>1</sup> Chaque commune a un secrétaire et un caissier. Ces deux postes peuvent être réunis en la fonction de secrétaire-caissier. La commune peut créer d'autres postes.
+<sup>1</sup> Chaque commune a un poste de secrétaire et un poste d'administrateur des finances. Ces deux postes peuvent être réunis en la fonction d'administrateur communal. La commune peut créer d'autres postes.
 
 <sup>2</sup> La commune établit un inventaire des postes de travail.
 
-###### Art. 77 Secrétaire et caissier
+###### Art. 77 Secrétaire et administrateur des finances
 
-<sup>1</sup> Les rapports de service du secrétaire et du caissier sont régis par le droit public. La résiliation est régie par les articles 36 à 49 de la loi sur le personnel de l'Etat.
+<sup>1</sup> Les rapports de service du secrétaire et de l'administrateur des finances sont régis par le droit public. La résiliation est régie par les articles 36 à 49 de la loi sur le personnel de l'Etat.
 
 <sup>2</sup> Avant leur entrée en fonction, ils sont assermentés par le conseil communal. La formule du serment ou de la promesse solennelle est celle de l'article 57.
 
-<sup>3</sup> Le règlement d'exécution fixe les modalités de l'entrée en fonction du secrétaire et du caissier.
+<sup>3</sup> Le règlement d'exécution fixe les modalités de l'entrée en fonction du secrétaire et de l'administrateur des finances.
 
 ###### Art. 78 Attributions du secrétaire
 
@@ -794,16 +778,11 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 79 …
 
-###### Art. 80 Attributions du caissier
+###### Art. 80 …
 
-<sup>1</sup> Le caissier est chargé notamment:
+###### Art. 80a Tâches de l'administrateur des finances
 
-- a) de la tenue de la caisse et de la comptabilité;
-- b) de la tenue du rôle des impôts et de leur encaissement;
-- c) du recouvrement des créances;
-- d) de l'établissement des comptes et du bilan annuels.
-
-<sup>2</sup> Le règlement d'exécution précise les attributions du caissier.
+<sup>1</sup> Les tâches de l'administrateur des finances sont définies conformément à la législation sur les finances communales.
 
 ###### Art. 81 Formation et perfectionnement
 
@@ -891,191 +870,49 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1</sup> La commune édicte les dispositions nécessaires concernant l'exécution du travail d'intérêt général.
 
-###### Art. 86c Principes de comptabilité publique
+###### Art. 86c …
 
-<sup>1</sup> Dans l'établissement de leur budget et la tenue de leurs comptes, les communes appliquent les principes de comptabilité publique fixés par le Conseil d'Etat.
+###### Art. 86d …
 
-###### Art. 86d Plan financier
+###### Art. 87 …
 
-<sup>1</sup> La commune établit un plan financier sur cinq ans. Le plan est mis à jour régulièrement et selon les besoins, mais au moins une fois par année.
+###### Art. 88 …
 
-<sup>2</sup> Le plan financier est adopté par le conseil communal, sur le préavis de la commission financière.
+###### Art. 89 …
 
-<sup>3</sup> Le plan financier et ses mises à jour sont transmis à la commission financière, à l'assemblée communale ou au conseil général.
+###### Art. 90 …
 
-<sup>4</sup> Le Conseil d'Etat édicte les dispositions minimales du plan financier.
+###### Art. 91 …
 
-###### Art. 87 Budget – Principes
+###### Art. 92 …
 
-<sup>1</sup> La commune établit chaque année son budget, qui comprend le budget de fonctionnement et, le cas échéant, le budget des investissements.
+###### Art. 93 …
 
-<sup>2</sup> Ce budget comprend tous les produits et toutes les charges, amortissements des dettes compris, de la commune et de ses établissements. Les produits et les charges sont, sous réserve de l'article 91, spécifiés par l'énumération détaillée de leurs objets. Ils sont inscrits pour leur montant brut, sans compensation.
+###### Art. 94 …
 
-<sup>3</sup> Le budget de fonctionnement doit être équilibré. Lorsque les charges dépassent les produits de plus de 5 %, la commune doit hausser les taux de ses impôts.
+###### Art. 95 …
 
-<sup>4</sup> Les postes budgétaires dont les montants ne sont pas épuisés ne peuvent pas être utilisés pour un autre objet.
+###### Art. 95<sup>bis</sup> …
 
-###### Art. 88 Budget – Procédure
+###### Art. 96 …
 
-<sup>1</sup> Le conseil communal prépare et adopte le projet de budget.
+###### Art. 97 …
 
-<sup>2</sup> Il l'adresse aux citoyens actifs ou aux conseillers généraux ou le dépose pour consultation au secrétariat communal, au plus tard lors de la convocation à la séance.
+###### Art. 97<sup>bis</sup> …
 
-<sup>3</sup> L'assemblée communale ou le conseil général décide du budget sur préavis de la commission financière. Les postes budgétaires dont le montant résulte de la loi, d'une décision spéciale ou d'une obligation envers un tiers, ne peuvent être modifiés. Le montant total des dépenses proposé par le conseil communal ne peut être dépassé sans que soit prévue simultanément la couverture de ce dépassement.
+###### Art. 98 …
 
-<sup>4</sup> Le budget doit être adopté avant le début de l'exercice.
+###### Art. 98a …
 
-<sup>5</sup> Il est transmis au Service des communes et au préfet.
+###### Art. 98b …
 
-###### Art. 89 Dépenses – Principes
+###### Art. 98c …
 
-<sup>1</sup> Les dépenses communales sont faites sur la base du budget ou d'une décision spéciale de l'assemblée communale ou du conseil général.
+###### Art. 98d …
 
-<sup>1<sup>bis</sup></sup> Le budget vaut autorisation de dépense pour celles qui peuvent être couvertes en un seul exercice.
+###### Art. 98e …
 
-<sup>2</sup> Doivent faire l'objet d'une décision spéciale de l'assemblée communale ou du conseil général:
-
-- a) les dépenses qui ne peuvent être couvertes en un seul exercice, les crédits supplémentaires qui s'y rapportent ainsi que la couverture de ces dépenses;
-- b) les dépenses non prévues au budget et leur couverture, à l'exception de celles dont le montant résulte de la loi.
-
-###### Art. 90 Dépenses – Dépenses imprévisibles et urgentes
-
-<sup>1</sup> Lorsque l'assemblée communale ou le conseil général ne peut être réuni à temps, une dépense imprévisible et urgente peut être décidée par le conseil communal. Dans ce cas, la décision du conseil communal est soumise pour approbation à l'assemblée communale ou au conseil général lors de la prochaine séance.
-
-<sup>2</sup> L'article 87 al. 3 est réservé.
-
-###### Art. 91 Dépenses – Compétence du conseil communal
-
-<sup>1</sup> Le conseil communal peut, pour autant que le budget de fonctionnement le prévoie, procéder à des dépenses non spécifiées.
-
-<sup>2</sup> Les dépenses ainsi effectuées font l'objet d'un rapport que le conseil communal présente à l'assemblée communale ou au conseil général en même temps que les comptes. Il en va de même pour les dépenses engagées sur la base d'une délégation de compétence financière relative aux ententes intercommunales.
-
-###### Art. 92 Placements
-
-<sup>1</sup> Les placements de la commune doivent offrir toute garantie et porter intérêt aux conditions du marché.
-
-<sup>2</sup> Il ne peut être dérogé à ces exigences que pour des motifs d'utilité publique.
-
-###### Art. 93 Amortissements
-
-<sup>1</sup> Le Conseil d'Etat fixe les taux minimaux d'amortissement des dettes communales et des cautionnements pour des investissements effectués par des tiers, à l'exception de ceux des établissements communaux de droit public et des associations de communes.
-
-###### Art. 94 Contrôle périodique des valeurs au bilan
-
-<sup>1</sup> Le conseil communal vérifie ou fait vérifier par l'organe de révision, au moins une fois par année, les valeurs au bilan. Le Conseil d'Etat édicte les dispositions minimales du contrôle périodique.
-
-<sup>2</sup> Ce contrôle fait l'objet d'un procès-verbal dont un double est transmis au Service des communes et un au préfet.
-
-<sup>3</sup> Au besoin, le Service des communes procède lui-même à un contrôle.
-
-###### Art. 95 Comptes
-
-<sup>1</sup> La commune tient une comptabilité.
-
-<sup>2</sup> Les comptes de la commune et de ses établissements sont arrêtés par le conseil communal.
-
-<sup>3</sup> Il les transmet aux citoyens actifs ou aux conseillers généraux, ou les dépose pour consultation au secrétariat communal, au plus tard lors de la convocation à la séance.
-
-<sup>4</sup> Les comptes sont soumis à l'assemblée communale ou au conseil général dans les cinq mois qui suivent la fin de l'exercice.[^7]
-
-<sup>5</sup> L'assemblée communale ou le conseil général approuve les comptes, sur le vu du rapport de l'organe de révision et sur le préavis de la commission financière.
-
-<sup>6</sup> Un exemplaire des comptes est transmis au Service des communes en vue de l'examen prévu à l'article 145, au préfet ainsi qu'aux autres instances prévues par la loi.
-
-###### Art. 95<sup>bis</sup> Gestion
-
-<sup>1</sup> Dans les communes qui ont un conseil général, le conseil communal établit un rapport de gestion, qu'il présente au conseil général en même temps que les comptes. Le conseil général se prononce sur la gestion du conseil communal.
-
-###### Art. 96 Commission financière – Organisation
-
-<sup>1</sup> L'assemblée communale ou le conseil général ont une commission financière, composée d'au moins trois membres.
-
-<sup>2</sup> Les membres de la commission sont élus pour la législature respectivement parmi les citoyens actifs de la commune ou parmi les membres du conseil général. Ne sont pas éligibles les membres du conseil communal et les membres du personnel communal.
-
-<sup>3</sup> La commission désigne son président et un secrétaire. Pour le reste, elle s'organise librement.
-
-###### Art. 97 Commission financière – Attributions
-
-<sup>1</sup> La commission a les attributions suivantes:
-
-- a) elle examine le budget;
-- a<sup>bis</sup>) elle donne son préavis sur le plan financier et ses mises à jour;
-- b) elle examine les propositions de dépenses qui doivent, en vertu de l'article 89 al. 2, faire l'objet d'une décision spéciale de l'assemblée communale ou du conseil général;
-- c) elle émet une proposition de désignation de l'organe de révision à l'intention du conseil général ou de l'assemblée communale;
-- c<sup>bis</sup>) elle prend position sur le rapport de l'organe de révision à l'intention de l'assemblée communale ou du conseil général;
-- d) elle examine les propositions de modification du taux des impôts.
-
-<sup>2</sup> Dans les cas prévus à l'alinéa 1, la commission fait rapport à l'assemblée communale ou au conseil général et lui donne son préavis sous l'angle de l'engagement financier. Le rapport et les préavis de la commission financière sont communiqués au conseil communal au moins trois jours respectivement avant l'assemblée communale ou avant la séance du conseil général.
-
-<sup>3</sup> …
-
-<sup>4</sup> …
-
-<sup>5</sup> L'assemblée communale ou le conseil général peut charger la commission de faire valoir, moyennant l'autorisation du préfet, des prétentions en responsabilité contre les membres du conseil communal.
-
-###### Art. 97<sup>bis</sup> Documents et renseignements
-
-<sup>1</sup> Le conseil communal fournit à la commission financière, vingt jours au moins avant la séance de l'assemblée communale ou du conseil général, les documents relatifs aux affaires énumérées à l'article 97 al. 1 et lui donne les renseignements nécessaires à l'exercice de ses attributions.
-
-###### Art. 98 Organe de révision – Désignation
-
-<sup>1</sup> L'assemblée communale ou le conseil général désigne l'organe de révision, sur la proposition de la commission financière.
-
-<sup>2</sup> L'organe de révision est désigné pour le contrôle d'un à trois exercices. Son mandat prend fin avec l'approbation des derniers comptes annuels. Une ou plusieurs reconductions sont possibles; toutefois, la durée du mandat d'un organe de révision ne peut excéder six ans consécutifs.
-
-<sup>3</sup> Peuvent être désignées comme organe de révision une ou plusieurs personnes physiques ou morales ou des sociétés de personnes.
-
-<sup>4</sup> Le conseil communal informe le Service des communes de l'entrée en fonction de l'organe de révision.
-
-<sup>5</sup> Lorsqu'il constate que, dans les deux mois qui suivent la fin du mandat, la démission ou la révocation de l'organe de révision, l'assemblée communale ou le conseil général n'a pas désigné de nouvel organe, le Service des communes impartit un délai à la commune pour régulariser la situation. Passé ce délai, le Service des communes désigne un organe de révision pour l'exercice annuel.
-
-###### Art. 98a Organe de révision – Qualifications
-
-<sup>1</sup> L'organe de révision doit avoir les qualifications professionnelles particulières définies par le Conseil d'Etat.
-
-###### Art. 98b Organe de révision – Indépendance
-
-<sup>1</sup> L'organe de révision doit être indépendant du conseil communal et doit former son appréciation en toute objectivité. Le Conseil d'Etat précise les autres conditions d'indépendance requises.
-
-###### Art. 98c Organe de révision – Démission et résiliation
-
-<sup>1</sup> Lorsqu'un organe de révision démissionne, il en indique les motifs au conseil communal et en informe immédiatement le Service des communes.
-
-<sup>2</sup> L'assemblée communale ou le conseil général peut résilier en tout temps le mandat de l'organe de révision. Le conseil communal en informe immédiatement le Service des communes.
-
-###### Art. 98d Organe de révision – Attributions
-
-<sup>1</sup> L'organe de révision vérifie si la comptabilité et les comptes annuels sont conformes aux principes de comptabilité publique fixés par le Conseil d'Etat.
-
-<sup>2</sup> Le conseil communal remet à l'organe de révision tous les documents nécessaires; il lui communique tous les renseignements utiles, par écrit s'il en est requis. Si l'organe de révision éprouve des difficultés à obtenir des informations, il en informe immédiatement le Service des communes.
-
-###### Art. 98e Organe de révision – Rapport
-
-<sup>1</sup> L'organe de révision présente au conseil communal et à la commission financière un rapport écrit sur le résultat de sa vérification. A la demande du conseil communal ou de la commission financière, il délègue un représentant à l'assemblée communale ou à la séance du conseil général convoquée pour l'adoption des comptes.
-
-<sup>2</sup> Le rapport contient au moins:
-
-- a) des indications attestant de l'indépendance de l'organe de révision;
-- b) des indications sur les personnes qui ont dirigé la révision et sur leurs qualifications professionnelles;
-- c) un avis sur le résultat de la révision;
-- d) une recommandation d'approuver, avec ou sans réserve, les comptes annuels, ou de les refuser. Dans ce dernier cas, l'organe de révision adresse immédiatement une copie de son rapport au Service des communes.
-
-<sup>3</sup> Le conseil communal transmet le rapport de révision aux citoyens actifs ou aux conseillers généraux, ou le dépose pour consultation au secrétariat communal, au plus tard lors de la convocation à la séance.
-
-<sup>4</sup> Une fois les comptes approuvés par l'assemblée communale ou le conseil général, le conseil communal communique au Service des communes le rapport de révision. L'accès du public à ce dernier est alors garanti.
-
-<sup>5</sup> Le Conseil d'Etat peut édicter des dispositions complémentaires concernant le rapport de révision.
-
-###### Art. 98f Organe de révision – Avis obligatoires
-
-<sup>1</sup> Si l'organe de révision constate des violations de la loi, il en avertit immédiatement le conseil communal.
-
-<sup>2</sup> L'organe de révision informe immédiatement le Service des communes:
-
-- a) s'il constate des violations graves de la loi, et
-- b) si le conseil communal ne prend pas des mesures adéquates à la suite de l'avertissement de l'organe de révision.
-
-<sup>3</sup> Le Service des communes informe immédiatement le préfet.
+###### Art. 98f …
 
 ###### Art. 99 Travaux, fournitures et services
 
@@ -1128,35 +965,28 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>2</sup> Toutefois, s'il y a moins de dix bourgeois citoyens actifs, l'alinéa 1 n'est pas applicable et la décision relève de l'assemblée communale ou du conseil général.
 
-###### Art. 105 Assemblée bourgeoisiale – Attributions
+###### Art. 105 …
+
+###### Art. 105a Assemblée bourgeoisiale – Attributions
 
 <sup>1</sup> L'assemblée bourgeoisiale a les attributions suivantes:
 
 - a) elle traite les questions concernant les avantages bourgeoisiaux;
 - b) elle traite les questions relatives aux biens bourgeoisiaux correspondant à celles qui relèvent de l'assemblée communale pour les biens communaux.
 
-<sup>2</sup> …
+<sup>2</sup> Les revenus des biens bourgeoisiaux sont affectés à des fins d'utilité générale.
 
-<sup>3</sup> …
+<sup>3</sup> La législation sur les finances communales s'applique pour le surplus.
 
-<sup>4</sup> Les revenus des biens bourgeoisiaux sont affectés à des fins d'utilité générale.
+###### Art. 106 …
 
-###### Art. 106 Procédure et organisation
+###### Art. 106a Procédure et organisation
 
-<sup>1</sup> L'assemblée bourgeoisiale est convoquée par le conseil communal au moins une fois par année, notamment pour approuver les comptes de l'année précédente.
+<sup>1</sup> L'assemblée bourgeoisiale est convoquée par le conseil communal.
 
-<sup>2</sup> Les dispositions relatives à l'assemblée communale (art. 9<sup>bis</sup> et art. 11 al. 2 à 24), au budget et aux comptes (art. 87 à 97<sup>bis</sup>), au droit de consultation (art. 103<sup>bis</sup>) et aux voies de droit (Section 9) sont applicables.[^8]
+<sup>2</sup> Sous réserve de l'alinéa 3 du présent article, les dispositions relatives à l'assemblée communale (art. 9<sup>bis</sup> et art. 11 à 24), au droit de consultation (art. 103<sup>bis</sup>), à la haute surveillance (section 8) et aux voies de droit (section 9) sont applicables. En matière financière, la législation sur les finances communales est applicable dans la mesure définie par cette dernière.
 
-<sup>3</sup> Toutefois, sont réservées les dispositions suivantes:
-
-- a) les conseillers communaux non bourgeois ne font pas partie du bureau; ils n'ont pas le droit de vote ni celui d'élection;
-- b) la commission financière est remplacée par une commission vérificatrice des comptes, composée d'au moins trois membres.
-
-<sup>4</sup> …
-
-<sup>5</sup> …
-
-<sup>6</sup> …
+<sup>3</sup> Les conseillers communaux non bourgeois ne font pas partie du bureau; ils n'ont pas le droit de vote ni celui d'élection.
 
 # 6 Collaboration intercommunale
 
@@ -1166,7 +996,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>2</sup> A cet effet, elles participent à une conférence régionale, concluent une entente intercommunale ou constituent une association de communes.
 
-<sup>2<sup>bis</sup></sup> Elles peuvent aussi se constituer en agglomération, conformément à la législation en la matière.
+<sup>2<sup>bis</sup></sup> …
 
 <sup>3</sup> …
 
@@ -1174,7 +1004,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 107<sup>bis</sup> Conférence régionale
 
-<sup>1</sup> La conférence régionale a pour but de coordonner les activités de plusieurs communes dans un domaine déterminé. A cet effet, elle peut notamment favoriser la conclusion d'une entente intercommunale, préparer la constitution d'une association de communes ou d'une agglomération ou harmoniser les réglementations communales.
+<sup>1</sup> La conférence régionale a pour but de coordonner les activités de plusieurs communes dans un domaine déterminé. A cet effet, elle peut notamment favoriser la conclusion d'une entente intercommunale, préparer la constitution d'une association de communes ou harmoniser les réglementations communales.
 
 <sup>2</sup> A la requête d'au moins deux communes ou de sa propre initiative, le préfet réunit les communes concernées en une conférence régionale dont il détermine le périmètre; si la conférence englobe des communes de plusieurs districts, les préfets concernés se concertent.
 
@@ -1191,7 +1021,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 108 Entente intercommunale
 
-<sup>1</sup> L'entente intercommunale fait l'objet d'une convention écrite qui détermine notamment le but de l'entente, son organisation, la commune qui tient la comptabilité, le mode de répartition des frais, le statut des biens et les modalités de résiliation.
+<sup>1</sup> L'entente intercommunale fait l'objet d'une convention écrite qui détermine notamment le but de l'entente, son organisation, la commune qui tient la comptabilité (commune pilote), le mode de répartition des frais, le statut des biens et les modalités de résiliation.
 
 <sup>2</sup> La convention est conclue par les conseils communaux des communes intéressées. Les attributions de l'assemblée communale ou du conseil général sont réservées.
 
@@ -1235,7 +1065,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 - f) la composition du comité de direction;
 - g) les ressources de l'association;
 - h) le mode de répartition des charges financières entre les communes associées;
-- h<sup>bis</sup>) les montants respectifs à partir desquels les dépenses sont soumises aux referendums obligatoire et facultatif;
+- h<sup>bis</sup>) les montants respectifs à partir desquels les dépenses nouvelles sont soumises au referendum obligatoire et au referendum facultatif;
 - i) les conditions de sortie d'une commune, y compris les règles déterminant les droits et les obligations de la commune sortante;
 - j) les règles concernant la dissolution de l'association, le sort de ses biens et celui de ses dettes.
 
@@ -1251,7 +1081,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1<sup>bis</sup></sup> Toutefois, l'unanimité est requise pour la reprise d'une nouvelle tâche par l'association. L'article 110 demeure réservé.
 
-<sup>2</sup> La modification ne peut entrer en vigueur avant son approbation par la Direction en charge des communes[^9].
+<sup>2</sup> La modification ne peut entrer en vigueur avant son approbation par la Direction en charge des communes[^7].
 
 ###### Art. 114 Association de communes – Organes de l'association
 
@@ -1286,13 +1116,13 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 <sup>2</sup> L'assemblée des délégués a les attributions suivantes:
 
 - a) elle élit le président et les autres membres du comité de direction;
-- b) elle décide du budget, approuve les comptes et le rapport de gestion;
-- c) elle vote les dépenses d'investissement, les crédits supplémentaires qui s'y rapportent, ainsi que la couverture de ces dépenses;
-- d) elle vote les dépenses non prévues au budget;
+- b) elle exerce en matière financière et sous réserve de dispositions statutaires les compétences énumérées à l'article 67 de la loi du 22 mars 2018 sur les finances communales, hormis celles qui ont trait aux impôts;
+- c) …
+- d) …
 - e) elle adopte les règlements;
 - e<sup>bis</sup>) elle approuve les contrats conclus conformément à l'article 112 al. 2;
 - f) elle décide des modifications de statuts et de l'admission de nouveaux membres;
-- g) elle désigne l'organe de révision;
+- g) …
 - h) elle surveille l'administration de l'association.
 
 <sup>3</sup> …
@@ -1321,9 +1151,11 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>3</sup> Il engage le personnel de l'association et surveille son activité.
 
+<sup>3<sup>bis</sup></sup> En matière financière, il exerce les compétences attribuées au conseil communal selon la loi sur les finances communales.
+
 <sup>4</sup> Il exerce les attributions qui lui sont déférées par les statuts ainsi que celles qui ne sont pas déférées à un autre organe.
 
-<sup>5</sup> Il ne peut déléguer des pouvoirs de décision que si les statuts le prévoient.
+<sup>5</sup> Il ne peut déléguer des pouvoirs de décision que si les statuts le prévoient. La loi sur les finances communales demeure réservée.
 
 ###### Art. 120 Association de communes – Comité de direction c) Séances
 
@@ -1335,40 +1167,25 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>2</sup> L'association peut édicter des règlements de portée générale et prendre des décisions envers les administrés. En particulier, elle peut convenir de participations et, dans la mesure où les statuts le prévoient, prélever des émoluments, à l'exclusion de toute autre contribution publique.
 
-###### Art. 122 Association de communes – Budget et comptes
+###### Art. 122 …
 
-<sup>1</sup> L'association établit chaque année un budget et des comptes.
+###### Art. 122a Association de communes – Règles financières
 
-<sup>1<sup>bis</sup></sup> Le budget et les comptes des associations à buts multiples distinguent les charges et les produits de chaque tâche. Les frais communs ainsi que les frais financiers sont imputés à chaque tâche selon une clé de répartition définie par les statuts.
+<sup>1</sup> La législation sur les finances communales s'applique par analogie à l'association, notamment en ce qui concerne la gestion financière, le budget et les comptes, les crédits et le contrôle.
 
-<sup>1<sup>ter</sup></sup> Les frais communs sont les frais qui, par nature, ne peuvent pas être attribués en tout ou en partie à une tâche déterminée. Les frais financiers se composent de l'intérêt et de l'amortissement de la dette.
-
-<sup>2</sup> Les articles 86c, 87, 88 – sous réserve de l'alinéa 3 ci-après – et 95 sont applicables par analogie.[^10]
-
-<sup>3</sup> Le budget et les comptes sont communiqués aux communes membres; la communication du budget doit avoir lieu avant novembre.
-
-###### Art. 123 Association de communes – Dépenses
-
-<sup>1</sup> Les dépenses de l'association sont faites sur la base du budget ou d'une décision spéciale de l'assemblée des délégués.
-
-<sup>2</sup> Doivent faire l'objet d'une décision spéciale de l'assemblée des délégués:
-
-- a) les dépenses d'investissement, les crédits supplémentaires qui s'y rapportent, ainsi que la couverture de ces dépenses;
-- b) les dépenses non prévues au budget.
-
-<sup>3</sup> Sauf disposition spéciale des statuts, les articles 90 et 91 sont applicables par analogie.
+###### Art. 123 …
 
 ###### Art. 123a Association de communes – Initiative a) Cas
 
 <sup>1</sup> Le dixième du total des citoyens actifs des communes membres peut présenter une initiative concernant:
 
-- a) une dépense qui ne peut être couverte en un seul exercice;
-- b) un cautionnement ou des sûretés analogues pouvant entraîner une telle dépense;
+- a) une dépense supérieure au montant fixé pour le referendum facultatif ou une garantie pouvant entraîner une telle dépense;
+- b) …
 - c) l'adoption, l'abrogation ou la modification d'un règlement de portée générale;
 - d) …
 - e) une modification des statuts.
 
-<sup>2</sup> L'initiative doit être déposée par écrit. Elle peut prendre la forme d'une proposition faite en termes généraux ou d'un projet entièrement rédigé en ce qui concerne les lettres c et e de l'alinéa 1. Elle est considérée comme une proposition faite en termes généraux en ce qui concerne les objets visés aux lettres a et b de l'alinéa 1.
+<sup>2</sup> L'initiative doit être déposée par écrit. Elle peut prendre la forme d'une proposition faite en termes généraux ou d'un projet entièrement rédigé en ce qui concerne les lettres c et e de l'alinéa 1. Elle est considérée comme une proposition faite en termes généraux en ce qui concerne les objets visés à la lettre a de l'alinéa 1.
 
 ###### Art. 123b Association de communes – Initiative b) Procédure
 
@@ -1388,8 +1205,8 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1</sup> Le dixième du total des citoyens actifs des communes membres ou les conseils communaux du quart des communes membres peuvent demander qu'une décision de l'assemblée des délégués soit soumise au vote des citoyens lorsqu'elle a pour objet:
 
-- a) une dépense nette supérieure au montant fixé dans les statuts;
-- b) un cautionnement ou des sûretés analogues pouvant entraîner une telle dépense;
+- a) une dépense nouvelle dont le montant net dépasse le seuil fixé dans les statuts pour le referendum facultatif ou une garantie pouvant entraîner une telle dépense;
+- b) …
 - c) l'adoption, l'abrogation ou la modification d'un règlement de portée générale.
 
 <sup>1<sup>bis</sup></sup> Les statuts peuvent abaisser le seuil du dixième prévu à l'alinéa 1 du présent article.
@@ -1400,7 +1217,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 123e Association de communes – Referendum b) Obligatoire
 
-<sup>1</sup> Les décisions de l'assemblée des délégués entraînant une dépense nette supérieure au montant fixé dans les statuts pour le referendum obligatoire font l'objet d'un vote populaire.
+<sup>1</sup> Les décisions de l'assemblée des délégués entraînant une dépense nouvelle dont le montant net dépasse le seuil fixé dans les statuts pour le referendum obligatoire font l'objet d'un vote populaire.
 
 <sup>2</sup> La votation doit avoir lieu dans les cent huitante jours à compter de la date de la décision.
 
@@ -1412,17 +1229,9 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>3</sup> Pour le surplus, les règles de la loi sur l'exercice des droits politiques sont applicables par analogie. Les tâches attribuées par celle-ci au conseil communal sont exercées par le comité de direction.
 
-###### Art. 124 Association de communes – Organe de révision
+###### Art. 124 …
 
-<sup>1</sup> Les articles 98 à 98f sont applicables par analogie à la révision des comptes de l'association.
-
-###### Art. 125 Association de communes – Rapport de gestion
-
-<sup>1</sup> Le comité de direction établit un rapport de gestion, qu'il présente à l'assemblée des délégués en même temps que les comptes.
-
-<sup>2</sup> Le rapport de gestion est transmis à l'organe de révision pour information et soumis à l'assemblée des délégués pour approbation. Il est communiqué aux communes membres.
-
-<sup>3</sup> …
+###### Art. 125 …
 
 ###### Art. 125a Association de communes – Information et consultation de la population
 
@@ -1434,7 +1243,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 126 Association de communes – Autres règles
 
-<sup>1</sup> Les dispositions de la présente loi relatives au personnel communal (art. 69 à 76), à la représentation (art. 83), au secret de fonction (art. 83b), à la responsabilité civile (art. 83c), aux actes communaux (art. 84 à 86), aux placements (art. 92), aux amortissements (art. 93), à la surveillance de la caisse (art. 94), aux travaux, fournitures et services (art. 99), aux archives (art. 103) et au droit de consultation (art. 103<sup>bis</sup>) sont applicables aux associations de communes.
+<sup>1</sup> Les dispositions de la présente loi relatives au personnel communal (art. 69 à 76), à la représentation (art. 83), au secret de fonction (art. 83b), à la responsabilité civile (art. 83c), aux actes communaux (art. 84 à 86), aux travaux, fournitures et services (art. 99), aux archives (art. 103) et au droit de consultation (art. 103<sup>bis</sup>) sont applicables aux associations de communes.
 
 ###### Art. 127 Association de communes – Sortie
 
@@ -1444,7 +1253,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 128 Association de communes – Dissolution a) Cas
 
-<sup>1</sup> L'association est dissoute conformément aux statuts ou par décision unanime des communes membres. La décision de dissolution est soumise à la Direction en charge des communes[^11] pour approbation.
+<sup>1</sup> L'association est dissoute conformément aux statuts ou par décision unanime des communes membres. La décision de dissolution est soumise à la Direction en charge des communes[^8] pour approbation.
 
 <sup>2</sup> Pour des motifs d'intérêt public majeur, le Conseil d'Etat peut dissoudre une association, après avoir entendu les intéressés et pris l'avis du préfet.
 
@@ -1510,7 +1319,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>3</sup> La convention de fusion doit être approuvée par chacune des communes concernées.
 
-<sup>4</sup> La convention de fusion est publiée par les conseils communaux des communes concernées dans la Feuille officielle, dans le délai de trente jours dès la signature de la convention. Les conseils communaux réunis présentent ensuite la convention de fusion et son contenu aux personnes habitant dans le périmètre désigné si possible lors d'une manifestation commune.[^12]
+<sup>4</sup> La convention de fusion est publiée par les conseils communaux des communes concernées dans la Feuille officielle, dans le délai de trente jours dès la signature de la convention. Les conseils communaux réunis présentent ensuite la convention de fusion et son contenu aux personnes habitant dans le périmètre désigné si possible lors d'une manifestation commune.[^9]
 
 <sup>5</sup> Le vote aux urnes doit avoir lieu simultanément dans toutes les communes, dans le délai de nonante jours dès la publication de la convention de fusion. Pour le surplus, la loi sur l'exercice des droits politiques est applicable par analogie.
 
@@ -1560,7 +1369,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>3</sup> Les autorités communales élues de manière anticipée entrent en fonction à la date de l'entrée en vigueur de la fusion et demeurent en fonction jusqu'à la fin de la législature concernée.
 
-###### Art. 136c Régime de transition – Elections générales reportées[^13]
+###### Art. 136c Régime de transition – Elections générales reportées[^10]
 
 <sup>1</sup> Lorsqu'une fusion entrant en vigueur le 1<sup>er</sup> janvier de l'année suivant le renouvellement intégral des autorités communales est promulguée au plus tard le 30 novembre de l'année qui précède ce renouvellement, la législature se prolonge pour ces communes, et leurs élus restent en fonction jusqu'à l'entrée en vigueur de la fusion.
 
@@ -1594,6 +1403,8 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>2</sup> Sous réserve de l'alinéa 4, les anciens règlements restent en vigueur jusqu'à leur unification.
 
+<sup>3</sup> Toutefois, le règlement communal des finances doit être unifié avec effet à la date d'entrée en vigueur de la fusion. A défaut, c'est le règlement des finances de la commune la plus grande en termes de population qui s'applique dans l'intermédiaire.
+
 <sup>4</sup> En dérogation à l'alinéa 2, la convention de fusion peut prévoir des dispositions spécifiques. L'application de la législation spéciale concrétisée dans les règlements communaux d'urbanisme demeure toutefois réservée.
 
 ###### Art. 142 Effets de la fusion – Rattachement au district administratif
@@ -1620,13 +1431,13 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>5</sup> L'abrogation d'une obligation n'est pas soumise à approbation. La commune transmet la nouvelle teneur de la convention au Service ainsi qu'au préfet.
 
-# 8 Haute surveillance des communes et des associations de communes
+# 8 Haute surveillance des communes et des autres corporations de droit public communal
 
 ## 8.1 Dispositions générales
 
 ###### Art. 143 En général
 
-<sup>1</sup> Les communes et les associations de communes sont placées sous la haute surveillance de l'Etat, qui l'exerce par le Conseil d'Etat, par la Direction en charge des communes, par les préfets, par le Service des communes et par les autorités désignées par la législation spéciale.
+<sup>1</sup> Les communes et les autres collectivités publiques locales sont placées sous la haute surveillance de l'Etat, qui l'exerce par le Conseil d'Etat, par la Direction en charge des communes, par les préfets, par le Service des communes et par les autorités désignées par la législation spéciale.
 
 ###### Art. 144 Autorités – Conseil d'Etat
 
@@ -1640,9 +1451,9 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 145 Autorités – Direction et Service
 
-<sup>1</sup> La Direction en charge des communes[^14] exerce toutes les tâches que la loi ne confère pas expressément à une autre autorité.
+<sup>1</sup> La Direction en charge des communes[^11] exerce toutes les tâches que la loi ne confère pas expressément à une autre autorité.
 
-<sup>2</sup> Le Service des communes exerce les attributions qui lui sont conférées par la législation et celles que la Direction lui délègue. Il surveille notamment la gestion financière des communes et des associations de communes en examinant la régularité formelle de leurs budgets et de leurs comptes ainsi que leur équilibre financier.
+<sup>2</sup> Le Service des communes exerce les attributions qui lui sont conférées par la législation et celles que la Direction lui délègue. La surveillance financière est définie par la législation sur les finances communales.
 
 ###### Art. 146 Autorités – Préfet
 
@@ -1666,15 +1477,11 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 148 Pouvoir d'examen et d'approbation – Objets
 
-<sup>1</sup> Doivent être approuvés par le Service des communes:
-
-- a) une dépense qui ne peut être couverte en un seul exercice ou un crédit supplémentaire qui s'y rapporte, ainsi que la couverture de cette dépense, pour autant que cela entraîne un emprunt en augmentation de la limite de crédit;
-- b) un cautionnement ou des sûretés analogues autres que des garanties fournies à titre d'assistance;
-- c) le changement d'affectation de fonds spéciaux.
+<sup>1</sup> …
 
 <sup>2</sup> Les règlements de portée générale sont approuvés, sur le préavis du Service des communes, par la Direction dont relève leur objet.
 
-<sup>3</sup> Les actes communaux mentionnés ci-dessus ne peuvent entrer en vigueur avant leur approbation.
+<sup>3</sup> Ces règlements ne peuvent entrer en vigueur avant leur approbation.
 
 ###### Art. 149 Pouvoir d'examen et d'approbation – Etendue
 
@@ -1784,7 +1591,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 154 Décisions communales – Recours du citoyen actif
 
-<sup>1</sup> Toute décision de l'assemblée communale, du conseil général ou de leur bureau peut, dans les trente jours, faire l'objet d'un recours au préfet.[^15]
+<sup>1</sup> Toute décision de l'assemblée communale, du conseil général ou de leur bureau peut, dans les trente jours, faire l'objet d'un recours au préfet.[^12]
 
 <sup>2</sup> Ont qualité pour recourir les membres de l'assemblée communale ou du conseil général ainsi que le conseil communal.
 
@@ -1828,11 +1635,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 164 ... (droit transitoire devenu sans objet)
 
-###### Art. 165 Associations de communes
-
-<sup>1</sup> Les associations de communes déjà existantes disposent d'un délai de deux ans à compter de l'entrée en vigueur de la présente loi[^16] pour fixer le montant pour le referendum obligatoire. Jusqu'à ce que ce montant soit fixé dans les statuts, c'est le double du montant fixé pour le referendum facultatif qui fait foi.
-
-<sup>2</sup> Dans les associations de communes existantes qui n'ont pas fixé de montant pour le referendum facultatif, toute nouvelle dépense d'investissement fait l'objet d'un vote populaire.
+###### Art. 165 …
 
 ###### Art. 166 ... (droit transitoire devenu sans objet)
 
@@ -1954,7 +1757,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi.
 
-<sup>2</sup> Il fixe la date de son entrée en vigueur.[^17]
+<sup>2</sup> Il fixe la date de son entrée en vigueur.[^13]
 
 **Approbation**
 
@@ -2357,14 +2160,89 @@ BL/AGS 1980 f 163 / d 165
 | 03.11.2016 | Art. 52 | modifié | 01.01.2017 | 2016_143 |
 | 03.11.2016 | Art. 123d | modifié | 01.01.2017 | 2016_143 |
 | 14.12.2017 | Art. 10 | modifié | 01.01.2018 | 2017_118 |
+| 22.03.2018 | Art. 11 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 12 al. 2 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 15<sup>bis</sup> al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 28 al. 2 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 36 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 37 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 al. 2 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 51<sup>ter</sup> al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 51<sup>ter</sup> al. 1, a) | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 52 al. 1, a) | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 55 al. 2 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 60 al. 3, d) | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 76 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 77 | titre modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 77 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 77 al. 3 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 86c | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 86d | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 87 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 88 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 89 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 90 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 91 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 92 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 93 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 94 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 95 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 95<sup>bis</sup> | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 96 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 97 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 97<sup>bis</sup> | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98a | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98b | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98c | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98d | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98e | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 98f | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 108 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 111 al. 1, h<sup>bis</sup>) | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 116 al. 2, b) | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 116 al. 2, c) | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 116 al. 2, d) | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 116 al. 2, g) | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 119 al. 3<sup>bis</sup> | introduit | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 119 al. 5 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123a al. 1, a) | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123a al. 1, b) | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123d al. 1, a) | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123d al. 1, b) | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 123e al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 124 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 125 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 126 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 141 al. 3 | introduit | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Section 8 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 143 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 145 al. 2 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 148 al. 1 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 148 al. 3 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 165 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 10 | abrogé | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 10a | introduit | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 80 | abrogé | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 80a | introduit | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 105 | abrogé | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 105a | introduit | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 106 | abrogé | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 106a | introduit | 01.01.2020 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 122 | abrogé | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 122a | introduit | 01.01.2021 | 2018_021 + 2020_153 |
+| 22.03.2018 | Art. 123a al. 2 | modifié | 01.01.2021 | 2018_021 + 2020_153 |
 | 12.09.2018 | Art. 10 al. 1, s) | introduit | 01.01.2019 | 2018_074 |
 | 12.09.2018 | Art. 28 al. 2 | modifié | 01.01.2019 | 2018_074 |
 | 12.09.2018 | Art. 55 al. 2 | modifié | 01.01.2019 | 2018_074 |
-| 12.09.2018 | Art. 87 al. 3 | modifié | 01.01.2019 | 2018_074 |
+| 22.03.2020 | Art. 52 al. 1, b) | modifié | 01.01.2021 | 2018_021 + 2020_153 |
 | 25.06.2020 | Art. 135 al. 1 | modifié | 01.07.2020 | 2020_086 |
 | 25.06.2020 | Art. 136a al. 2<sup>ter</sup> | introduit | 01.07.2020 | 2020_086 |
 | 25.06.2020 | Art. 141 al. 2 | modifié | 01.07.2020 | 2020_086 |
 | 25.06.2020 | Art. 141 al. 4 | introduit | 01.07.2020 | 2020_086 |
+| 21.08.2020 | Art. 107 al. 2<sup>bis</sup> | abrogé | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 107<sup>bis</sup> al. 1 | modifié | 01.01.2021 | 2020_098 |
 
 # Tableau des modifications – Par article
 
@@ -2399,16 +2277,21 @@ BL/AGS 1980 f 163 / d 165
 | Art. 10 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 10 | modifié | 09.12.2010 | 01.01.2012 | 2010_150 |
 | Art. 10 | modifié | 14.12.2017 | 01.01.2018 | 2017_118 |
+| Art. 10 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 10 al. 1, s) | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10a | introduit | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 11 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 11 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 12 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 12 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 12 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 12 al. 2 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 14 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 15 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 15<sup>bis</sup> | introduit | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 15<sup>bis</sup> | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 15<sup>bis</sup> | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 15<sup>bis</sup> al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 16 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 17 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 18 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
@@ -2433,6 +2316,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 28 | modifié | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 28 | modifié | 10.02.2004 | 01.07.2004 | 2004_019 |
 | Art. 28 | modifié | 12.11.2010 | 01.01.2011 | 2010_118 |
+| Art. 28 al. 2 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 28 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 29 | modifié | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 29 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
@@ -2448,11 +2332,14 @@ BL/AGS 1980 f 163 / d 165
 | Art. 34 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 36 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 36 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 36 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 37 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 37 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 37 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 38 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 38 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 38 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 38 al. 2 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 39 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 41 | abrogé | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 42 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
@@ -2476,12 +2363,16 @@ BL/AGS 1980 f 163 / d 165
 | Art. 51<sup>ter</sup> | modifié | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 51<sup>ter</sup> | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 51<sup>ter</sup> | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 51<sup>ter</sup> al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 51<sup>ter</sup> al. 1, a) | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 52 | modifié | 28.09.1984 | 01.02.1985 | BL/AGS 1984 f 257 / d 263 |
 | Art. 52 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 52 | modifié | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
 | Art. 52 | modifié | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 52 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 52 | modifié | 03.11.2016 | 01.01.2017 | 2016_143 |
+| Art. 52 al. 1, a) | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 52 al. 1, b) | modifié | 22.03.2020 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 53 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 53 | modifié | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 53 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
@@ -2495,6 +2386,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 55 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 55 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 55 | modifié | 12.11.2010 | 01.01.2011 | 2010_118 |
+| Art. 55 al. 2 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 55 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 56 | modifié | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 56 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
@@ -2514,6 +2406,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 60 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 60 | modifié | 07.12.2010 | 01.01.2012 | 2010_149 |
 | Art. 60 | modifié | 10.09.2015 | 01.01.2016 | 2015_088 |
+| Art. 60 al. 3, d) | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 61 | modifié | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
 | Art. 61 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 61a | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
@@ -2538,10 +2431,16 @@ BL/AGS 1980 f 163 / d 165
 | Art. 76 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 76 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 76 | modifié | 11.12.2002 | 01.01.2003 | 2002_149 |
+| Art. 76 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 77 | modifié | 11.12.2002 | 01.01.2003 | 2002_149 |
+| Art. 77 | titre modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 77 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 77 al. 3 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 78 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 78 | modifié | 10.09.2015 | 01.01.2016 | 2015_088 |
 | Art. 79 | abrogé | 11.12.2002 | 01.01.2003 | 2002_149 |
+| Art. 80 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
+| Art. 80a | introduit | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 81 | modifié | 11.12.2002 | 01.01.2003 | 2002_149 |
 | Art. 82a | introduit | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 83a | introduit | 09.09.2009 | 01.01.2011 | 2009_096 |
@@ -2562,40 +2461,61 @@ BL/AGS 1980 f 163 / d 165
 | Art. 86b | introduit | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 86c | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 86c | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
+| Art. 86c | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 86d | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 86d | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
+| Art. 86d | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 87 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
-| Art. 87 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 87 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 88 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 88 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 88 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 89 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 89 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 90 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 90 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 91 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 91 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
+| Art. 91 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 92 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 92 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 93 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 93 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 94 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 94 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 94 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 94 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 95 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 95 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 95 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 95 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 95<sup>bis</sup> | introduit | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 95<sup>bis</sup> | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 96 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 96 | modifié | 10.02.2004 | 01.07.2004 | 2004_019 |
 | Art. 96 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 96 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 97 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 97 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 97 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 97<sup>bis</sup> | introduit | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 97<sup>bis</sup> | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 98 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98a | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98a | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98b | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98b | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98c | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98c | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98d | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98d | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98e | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 98e | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 98e | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 98f | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 98f | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 99 | modifié | 11.02.1998 | 01.07.1998 | BL/AGS 1998 f 76 / d 78 |
 | Art. 100 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 101 | modifié | 21.09.1982 | 01.07.1983 | BL/AGS 1982 f 135 / d 138 |
@@ -2610,21 +2530,29 @@ BL/AGS 1980 f 163 / d 165
 | Art. 104 | modifié | 15.12.2015 | 01.01.2017 | 2015_145 |
 | Art. 104<sup>bis</sup> | introduit | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 105 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 105 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
+| Art. 105a | introduit | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 106 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 106 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 106 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
+| Art. 106a | introduit | 22.03.2018 | 01.01.2020 | 2018_021 + 2020_153 |
 | Art. 107 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 107 | modifié | 19.09.1995 | 01.01.1997 | BL/AGS 1995 f 412 / d 415 |
+| Art. 107 al. 2<sup>bis</sup> | abrogé | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 107<sup>bis</sup> | introduit | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 107<sup>bis</sup> | modifié | 19.09.1995 | 01.01.1997 | BL/AGS 1995 f 412 / d 415 |
+| Art. 107<sup>bis</sup> al. 1 | modifié | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 108 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 108 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 108 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 108 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 109 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 109 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 109<sup>bis</sup> | introduit | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 110 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 111 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 111 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 111 al. 1, h<sup>bis</sup>) | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 112 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 113 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 113 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
@@ -2639,6 +2567,10 @@ BL/AGS 1980 f 163 / d 165
 | Art. 116 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 116 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 116 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 116 al. 2, b) | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 116 al. 2, c) | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 116 al. 2, d) | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 116 al. 2, g) | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 117 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 117 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 117 | modifié | 10.02.2004 | 01.07.2004 | 2004_019 |
@@ -2648,31 +2580,45 @@ BL/AGS 1980 f 163 / d 165
 | Art. 118 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 118 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 119 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
+| Art. 119 al. 3<sup>bis</sup> | introduit | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 119 al. 5 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 120 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 120 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 121 | modifié | 28.09.1984 | 01.02.1985 | BL/AGS 1984 f 257 / d 263 |
 | Art. 122 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 122 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 122 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
+| Art. 122a | introduit | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
+| Art. 123 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 123a | introduit | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 123a | modifié | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 123a | modifié | 11.12.2002 | 01.01.2003 | 2002_149 |
 | Art. 123a | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 123a | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 123a al. 1, a) | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 123a al. 1, b) | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 123a al. 2 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 + 2020_153 |
 | Art. 123b | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 123c | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 123d | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 123d | modifié | 03.11.2016 | 01.01.2017 | 2016_143 |
+| Art. 123d al. 1, a) | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 123d al. 1, b) | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 123e | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 123e al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 123f | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 123f | modifié | 14.04.2006 | 01.10.2006 | 2006_021a |
 | Art. 124 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 124 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 124 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 125 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 125 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 125 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 125a | introduit | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 126 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 126 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 126 | modifié | 11.02.1998 | 01.07.1998 | BL/AGS 1998 f 76 / d 78 |
+| Art. 126 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 127 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 128 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 130 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
@@ -2709,24 +2655,30 @@ BL/AGS 1980 f 163 / d 165
 | Art. 139 | modifié | 15.12.2015 | 01.01.2017 | 2015_145 |
 | Art. 141 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 141 al. 2 | modifié | 25.06.2020 | 01.07.2020 | 2020_086 |
+| Art. 141 al. 3 | introduit | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 141 al. 4 | introduit | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Art. 142 | modifié | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 142a | introduit | 09.12.2010 | 01.01.2012 | 2010_150 |
 | Art. 142b | introduit | 09.12.2010 | 01.01.2012 | 2010_150 |
 | Section 8 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Section 8 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Section 8.1 | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 143 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 143 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 143 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 144 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 144 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 145 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 145 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 145 al. 2 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 146 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 146 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 146 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 147 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 148 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 148 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 148 al. 1 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 148 al. 3 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 149 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 149 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 149 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
@@ -2765,6 +2717,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 163 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 165 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 165 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
+| Art. 165 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 168 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 168 | modifié | 18.05.1990 | 01.10.1990 | BL/AGS 1990 f 218 / d 219 |
 | Art. 168 | abrogé | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
@@ -2776,14 +2729,10 @@ BL/AGS 1980 f 163 / d 165
 [^4]: Dérogation à l'art. 27 al. 3: voir RSF 821.40.52.
 [^5]: Dérogation à l'art. 32 al. 1: voir RSF 821.40.52.
 [^6]: Dérogation à l'art. 54 al. 3: voir RSF 821.40.52.
-[^7]: Dérogation à l'art. 95 al. 4: voir RSF 821.40.52.
-[^8]: Dérogation à l'art. 106 al. 2: voir RSF 821.40.52.
-[^9]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^10]: Dérogation à l'art. 122 al. 2: voir RSF 821.40.52.
+[^7]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^8]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^9]: Voir aussi RSF 821.40.52.
+[^10]: voir aussi RSF 821.40.52.
 [^11]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^12]: Voir aussi RSF 821.40.52.
-[^13]: voir aussi RSF 821.40.52.
-[^14]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^15]: Dérogation à l'art. 154 al. 1: voir RSF 821.40.52.
-[^16]: Recte: de la loi du 16.3.2006, entrée en vigueur le 1.10.2006.
-[^17]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1982 (ACE 23.06.1981).
+[^12]: Dérogation à l'art. 154 al. 1: voir RSF 821.40.52.
+[^13]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1982 (ACE 23.06.1981).
