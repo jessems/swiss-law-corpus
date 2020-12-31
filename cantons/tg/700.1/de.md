@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.1"
 title: "Verordnung des Regierungsrates zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188954/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/214324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "pdf"
 ---
@@ -14,14 +14,15 @@ format: "pdf"
 Verordnung des Regierungsrates zum Planungs- und
 Baugesetz und zur Interkantonalen Vereinbarung über die
 Harmonisierung der Baubegriffe (PBV)
-vom 18. September 2012 (Stand 1. Juli 2020)
+vom 18. September 2012 (Stand 1. Januar 2021)
 
 1. Allgemeine Bestimmungen
 § 1
 Zuständiges Departement, Fachstelle
 1 Das Departement für Bau- und Umwelt ist zuständiges Departement im Sinne des
 Gesetzes.
-2 Das Amt für Raumentwicklung ist Fachstelle im Sinne von Artikel 31 des Bundesgesetzes über die Raumplanung 1) sowie kantonale Aufsichtsbehörde gemäss Artikel 15 des Bundesgesetzes über Zweitwohnungen2). *
+2 Das Amt für Raumentwicklung ist Fachstelle im Sinne von Art. 31 des Bundesgesetzes über die Raumplanung1) sowie kantonale Aufsichtsbehörde gemäss Art. 15
+des Bundesgesetzes über Zweitwohnungen2). *
 § 2
 Mitwirkung
 1 Schriftliche Anträge im Rahmen der Mitwirkung sind schriftlich zu beantworten.
@@ -59,7 +60,7 @@ den Hinweis auf das Recht für jedermann, sich innert der Bekanntmachungsfrist s
 3 Schriftliche Eingaben im Rahmen der Bekanntmachung sind schriftlich zu beantworten.
 § 4
 Verhältnis Richt- zu Nutzungsplänen
-1 Eine geringfügige Abweichung der Nutzungspläne von den kommunalen Richtplänen gemäss § 16 Absatz 2 des Gesetzes liegt vor, wenn nur einzelne kleinere Grundstücksflächen betroffen sind und die Festsetzungen gemäss der Richtplanung nicht
+1 Eine geringfügige Abweichung der Nutzungspläne von den kommunalen Richtplänen gemäss § 16 Abs. 2 des Gesetzes liegt vor, wenn nur einzelne kleinere Grundstücksflächen betroffen sind und die Festsetzungen gemäss der Richtplanung nicht
 beeinträchtigt werden.
 
 2.2. Zonenpläne
@@ -77,7 +78,7 @@ Bausubstanz und der Freiräume.
 2 Neu-, An- und Umbauten sind sorgfältig in das Ortsbild einzuordnen.
 3 Zulässig sind Wohnbauten, mässig störende Gewerbe- und Dienstleistungsbetriebe,
 Mischbauten und landwirtschaftliche Betriebe.
-4 In Weilerzonen können die gemäss Absatz 3 zulässigen Nutzungen eingeschränkt
+4 In Weilerzonen können die gemäss Abs. 3 zulässigen Nutzungen eingeschränkt
 werden.
 § 7
 Wohn- und Arbeitszonen
@@ -134,7 +135,8 @@ Landwirtschaftszonen für besondere Nutzungen
 
 PBV
 
-Bauten und Anlagen sind zulässig, wenn sie Artikel 16a Absatz 3 des Bundesgesetzes über die Raumplanung1) entsprechen.
+Bauten und Anlagen sind zulässig, wenn sie Art. 16a Abs. 3 des Bundesgesetzes
+über die Raumplanung1) entsprechen.
 2
 
 2.2.3. Schutzzonen
@@ -154,8 +156,8 @@ dem Unterhalt seltener und gefährdeter Pflanzenarten und Tieren dienen.
 2.2.4. Weitere Zonen
 § 15
 Erhaltungszonen
-1 Erhaltungszonen im Sinne von Artikel 33 der Raumplanungsverordnung2) dienen
-der Erhaltung und Pflege der Kleinsiedlungen unter Wahrung der bestehenden Bausubstanz und des Ortsbildes sowohl hinsichtlich des Charakters der ganzen Kleinsiedlung als auch der Erscheinung der einzelnen Gebäude.
+1 Erhaltungszonen im Sinne von Art. 33 der Raumplanungsverordnung2) dienen der
+Erhaltung und Pflege der Kleinsiedlungen unter Wahrung der bestehenden Bausubstanz und des Ortsbildes sowohl hinsichtlich des Charakters der ganzen Kleinsiedlung als auch der Erscheinung der einzelnen Gebäude.
 2 Zulässig sind Wohnbauten sowie mässig störende Betriebe
 § 16
 Abbauzonen
@@ -221,8 +223,8 @@ Zonen mit Gestaltungsplanpflicht
 
 Zonen mit Gestaltungsplanpflicht erfassen Gebiete, die insbesondere der Einpassung von Bauten und Anlagen ins Orts- und Landschaftsbild sowie der differenzierten baulichen Verdichtung oder der Regelung von Schutzmassnahmen für Gebiete in
 den Gefahrenzonen dienen.
-2 Bauten und Anlagen dürfen unter Vorbehalt von Absatz 3 nur erstellt, umgebaut
-oder erneuert werden, wenn ein Gestaltungsplan vorliegt.
+2 Bauten und Anlagen dürfen unter Vorbehalt von Abs. 3 nur erstellt, umgebaut oder
+erneuert werden, wenn ein Gestaltungsplan vorliegt.
 3 Einzelne Baubewilligungen für Umbauten oder Erneuerungen dürfen erteilt werden, wenn sie den Gestaltungsplan nicht präjudizieren.
 1
 
@@ -279,7 +281,7 @@ der Vollgeschosse und des Attikageschosses im Durchschnitt 3.20 m nicht übersch
 3 Die Geschosshöhe ist die Höhe von oberkant fertig Boden bis oberkant fertig Boden.
 4 Die lichte Höhe darf 2.40 m nicht unterschreiten.
 5 Bei Decken, die der Dachneigung folgen sowie bei Umbauten können Ausnahmen
-von Absatz 4 zugelassen werden, sofern die Vorschriften nach § 42 eingehalten sind.
+von Abs. 4 zugelassen werden, sofern die Vorschriften nach § 42 eingehalten sind.
 6 Bei Bauten, die einen Minergie-Baustandard erfüllen, wird bei der Berechnung der
 Gesamt- oder Fassadenhöhe die Isolation bei der Dachkonstruktion bis zu einer Stärke von maximal 20 cm nicht mitgezählt. *
 § 27
@@ -316,15 +318,15 @@ Abstände, Ausnahmen
 wenn dadurch der vorgeschriebene Grenz- oder Gebäudeabstand unterschritten wird.
 2 … *
 3 Dachvorsprünge dürfen den vorgeschriebenen Grenzabstand auf der ganzen Fassadenlänge maximal 1.00 m unterschreiten.
-4 Die Messweise der Abstände für Gebäude gemäss Ziffer 7.1 – 7.4 Anhang 1 zur
-IVHB gelten für andere Bauten und Anlagen sowie für die Berechnung der Abstän de nach den § 74 – 76 des Gesetzes sinngemäss. *
+4 Die Messweise der Abstände für Gebäude gemäss Ziff. 7.1 bis Ziff. 7.4 Anhang 1
+zur IVHB gelten für andere Bauten und Anlagen sowie für die Berechnung der Abstände nach § 74 bis § 76 des Gesetzes sinngemäss. *
 § 32
 Geschossflächenziffer, lichte Höhe
 1 Bei der Berechnung der Geschossflächenziffer müssen Flächen, deren lichte Höhe
 unter 1.50 m liegt, nicht angerechnet werden.
 § 33
 Baumassenziffer
-1 Bei der Berechnung der Baumassenziffer werden die Volumen offener Gebäudeteile, die weniger als zur Hälfte durch Abschlüsse im Sinne von Ziffer 8.3 Anhang 1
+1 Bei der Berechnung der Baumassenziffer werden die Volumen offener Gebäudeteile, die weniger als zur Hälfte durch Abschlüsse im Sinne von Ziff. 8.3 Anhang 1
 IVHB umgrenzt sind, nicht angerechnet.
 
 3.2. Übrige Begriffe und Messweisen
@@ -369,7 +371,7 @@ Zusammenbau
 1 Bei halboffener und geschlossener Bauweise ist jeder Eigentümer berechtigt, eine
 Scheidmauer so zu erstellen, dass Mauermitte und Grenze zusammenfallen.
 2 Die Mauer ist als Brandmauer auszugestalten und hat den Anforderungen über den
-Schallschutz nach Artikel 32 der Lärmschutz-Verordnung1) zu genügen.
+Schallschutz nach Art. 32 der Lärmschutz-Verordnung1) zu genügen.
 3 Der Miteigentümer einer gemeinsamen Mauer ist berechtigt, diese in ihrer ganzen
 Stärke zu unterfangen oder zu erhöhen, sofern dies für die Baute des Nachbarn ohne
 Gefahr oder Schaden möglich ist
@@ -432,7 +434,7 @@ PBV
 Waldabstand1)
 
 Der Waldabstand und der Abstand gegenüber Ufergehölzen werden ab der nach § 2
-Absatz 4 des Waldgesetzes2) festgelegten Waldgrenze gemessen.
+Abs. 4 des Waldgesetzes2) festgelegten Waldgrenze gemessen.
 2 Über Zustimmungen nach § 93 des Gesetzes zur Unterschreitung der Abstände
 nach § 75 des Gesetzes entscheidet das Kantonsforstamt.
 1
@@ -447,18 +449,18 @@ Oberkante der Böschung liegt. Bei Flüssen mit Hinterdämmen wird ab wasserseit
 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren3). *
 4 Bäche im Sinne des Planungs- und Baugesetzes sind ober- oder unterirdische
 Fliessgewässer, die eine mittlere Sohlenbreite oder einen Durchmesser von mindestens 0.50 m aufweisen. Das Departement bezeichnet diese.
-5 Der Abstand gegenüber nicht unter Absatz 4 fallenden ober- oder unterirdischen
+5 Der Abstand gegenüber nicht unter Abs. 4 fallenden ober- oder unterirdischen
 Fliessgewässern beträgt mindestens 5 m ab Oberkante der Böschung oder Eindolung.
 6 Über Zustimmungen zur Unterschreitung der Abstände nach § 76 des Gesetzes entscheidet das Amt für Umwelt.
 
 4. Mehrwertabgabe
 § 44a * Höhe, Bemessung
-1 Der nach § 64 Absatz 2 des Gesetzes berechnete Bodenmehrwert reduziert sich um
+1 Der nach § 64 Abs. 2 des Gesetzes berechnete Bodenmehrwert reduziert sich um
 den Betrag, der innert zwei Jahren seit der rechtskräftigen Zuweisung zu Bauzonen
 gemäss § 63 des Gesetzes zur Beschaffung einer landwirtschaftlichen Ersatzbaute
 zur Selbstbewirtschaftung verwendet wird.
 2 Eine rechtskräftig festgesetzte Mehrwertabgabe wird bei der Beschaffung einer
-landwirtschaftlichen Ersatzbaute nach Absatz 1 auf Gesuch hin revidiert. Das Revisionsbegehren ist innert 90 Tagen seit der Beschaffung der Steuerverwaltung einzureichen. Als Beschaffung gilt die Fertigstellung der landwirtschaftlichen Ersatzbaute
+landwirtschaftlichen Ersatzbaute nach Abs. 1 auf Gesuch hin revidiert. Das Revisionsbegehren ist innert 90 Tagen seit der Beschaffung der Steuerverwaltung einzureichen. Als Beschaffung gilt die Fertigstellung der landwirtschaftlichen Ersatzbaute
 oder der Grundbucheintrag für deren Erwerb.
 1)
 2)
@@ -474,10 +476,8 @@ RB 721.1
 
 PBV
 
-Für die Bemessung des Bodenmehrwerts nach § 64 Absatz 2 des Planungs- und
-Baugesetzes1) wird der Verkehrswert nach der Zuweisung zur Bauzone auch für
-Grundstücke, die dem Bundesgesetz über das bäuerliche Bodenrecht 2) unterliegen,
-nach den Bestimmungen für nichtlandwirtschaftliche Grundstücke gemäss § 12 – 19
+Für die Bemessung des Bodenmehrwerts nach § 64 Abs. 2 des Planungs- und Baugesetzes1) wird der Verkehrswert nach der Zuweisung zur Bauzone auch für Grundstücke, die dem Bundesgesetz über das bäuerliche Bodenrecht 2) unterliegen, nach
+den Bestimmungen für nichtlandwirtschaftliche Grundstücke gemäss § 12 bis § 19
 der Schätzungsverordnung3) bestimmt. *
 3
 
@@ -504,7 +504,7 @@ Spezialplanungen wie Entwicklungsschwerpunkte;
 2 Beiträge an die Kosten für Infrastrukturbauten, den öffentlichen Verkehr oder
 Erschliessungsanlagen sind nicht zulässig.
 § 45a * Freibetrag
-1 Von der Erhebung der Mehrwertabgabe nach § 64 Absatz 1 des Gesetzes wird abgesehen, soweit der Abgabebetrag Fr. 100 nicht übersteigt.
+1 Von der Erhebung der Mehrwertabgabe nach § 64 Abs. 1 des Gesetzes wird abgesehen, soweit der Abgabebetrag Fr. 100 nicht übersteigt.
 § 46
 Kantonaler Spezialfinanzierungsfonds
 1 Über die Entnahmen aus dem kantonalen Spezialfinanzierungsfonds entscheidet im
@@ -534,32 +534,31 @@ Mitteilung
 
 Die Gemeindebehörde teilt der Steuerverwaltung den Zeitpunkt der Rechtskraft der
 Zuweisung gemäss § 63 des Gesetzes und den Zeitpunkt der Fälligkeit nach § 65
-Absatz 2 des Gesetzes möglichst frühzeitig, spätestens innert 14 Tagen seit Kenntnis
+Abs. 2 des Gesetzes möglichst frühzeitig, spätestens innert 14 Tagen seit Kenntnis
 schriftlich mit.
 1
 
 § 48
 Stundung
-1 Für die Beurteilung der wirtschaftlichen Lage im Zusammenhang mit Stundungsgesuchen gemäss § 67 Absatz 1 des Gesetzes können die bei der Steuerverwaltung
+1 Für die Beurteilung der wirtschaftlichen Lage im Zusammenhang mit Stundungsgesuchen gemäss § 67 Abs. 1 des Gesetzes können die bei der Steuerverwaltung
 vorhandenen Daten beigezogen werden.
 § 49
 Verzug
 1 Auf den fakturierten Mehrwertabgaben sind 30 Tage nach deren Fälligkeit ohne
 Mahnung Verzugszinsen geschuldet.
-2 Die Frist gemäss Absatz 1 wird durch die Einreichung von Rechtsmitteln oder
-Stundung nicht unterbrochen.
+2 Die Frist gemäss Abs. 1 wird durch die Einreichung von Rechtsmitteln oder Stundung nicht unterbrochen.
 3 Der Zinsfuss und das Bezugsminimum richten sich sinngemäss nach § 191 des Gesetzes über die Staats- und Gemeindesteuern1).
 § 50
 Kosten, Zuweisung
 1 Zur Deckung der Kosten für die Veranlagung steht der Steuerverwaltung eine
 Pauschale von Fr. 700 pro Fall zu, welche von den vereinnahmten Mehrwertabgaben
 in Abzug gebracht wird.
-2 Die Steuerverwaltung veranlasst nach Abzug der Pauschalen gemäss Absatz 1
-durch quartalsweise Abrechnung die Zuweisung der Mehrwertabgaben je hälftig an
-die Spezialfinanzierungskonten von Gemeinde und Kanton.
+2 Die Steuerverwaltung veranlasst nach Abzug der Pauschalen gemäss Abs. 1 durch
+quartalsweise Abrechnung die Zuweisung der Mehrwertabgaben je hälftig an die
+Spezialfinanzierungskonten von Gemeinde und Kanton.
 § 50a * Baubewilligungspflicht Solaranlagen
 1 Die Baubewilligungspflicht für Solaranlagen mit einer Fläche von mehr als 35 m²
-richtet sich zusätzlich nach Artikel 18a Absatz 1 des Bundesgesetzes über die Raumplanung2) in Verbindung mit Artikel 32a und Artikel 32b der Raumplanungsverordnung3).
+richtet sich zusätzlich nach Art. 18a Abs. 1 des Bundesgesetzes über die Raumplanung2) in Verbindung mit Art. 32a und Art. 32b der Raumplanungsverordnung3).
 
 1)
 2)
@@ -578,7 +577,9 @@ PBV
 
 Meldepflicht bewilligungsfreier Solaranlagen
 
-Baubewilligungsfreie Solaranlagen gemäss Artikel 18a Absatz 1 des Bundesgesetzes über die Raumplanung in Verbindung mit Artikel 32a Absatz 3 der Raumplanungsverordnung mit einer Fläche von mehr als 35 m² sind unter Beilage eines Beschriebs von Art und Einpassung der Anlage 20 Tage vor Baubeginn der Baubewilligungsbehörde zu melden.
+Baubewilligungsfreie Solaranlagen gemäss Art. 18a Abs. 1 des Bundesgesetzes
+über die Raumplanung in Verbindung mit Art. 32a Abs. 3 der Raumplanungsverordnung mit einer Fläche von mehr als 35 m² sind unter Beilage eines Beschriebs von
+Art und Einpassung der Anlage 20 Tage vor Baubeginn der Baubewilligungsbehörde zu melden.
 2 In Arbeitszonen genügt eine Mitteilung über Fläche und Leistung der zur Installation vorgesehenen Anlage.
 1
 
@@ -616,7 +617,7 @@ Formular „Deklaration für Erdarbeiten“;
 Kanalisationseingabe;
 9.
 Schutzraumeingabe;
-10. Emissionserklärung nach Artikel 12 der Luftreinhalteverordnung1);
+10. Emissionserklärung nach Art. 12 der Luftreinhalteverordnung1);
 1)
 
 14
@@ -627,7 +628,7 @@ PBV
 
 700.1
 
-die Angaben nach Artikel 34 der Lärmschutzverordnung1);
+die Angaben nach Art. 34 der Lärmschutzverordnung1);
 energietechnischer Nachweis gemäss der Verordnung des Regierungsrates
 zum Gesetz über die Energienutzung2);
 13. provisorisches Minergiezertifikat oder U-Wert-Nachweis, sofern ein Zuschlag
@@ -656,7 +657,8 @@ Bauvorhaben ausserhalb der Bauzone
 1 Die Auflage von Gesuchen für Bauvorhaben ausserhalb der Bauzone, mit Ausnahme geringfügiger Um- oder Anbauten ohne Auswirkungen auf die Umgebung und
 die Nutzungsordnung, ist rechtzeitig im kantonalen Amtsblatt zu publizieren.
 2 Allfällige Einsprachen gegen solche Vorhaben sind dem Amt für Raumplanung sowie den weiteren betroffenen kantonalen Stellen zur Kenntnis zu bringen.
-3 Das Amt für Raumplanung entscheidet bei allen Bauvorhaben ausserhalb der Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach Artikel 24 ff. des Bundesgesetzes über die Raumplanung3) erteilt werden kann.
+3 Das Amt für Raumplanung entscheidet bei allen Bauvorhaben ausserhalb der Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach Art. 24 ff.
+des Bundesgesetzes über die Raumplanung3) erteilt werden kann.
 
 1)
 2)
@@ -676,7 +678,7 @@ PBV
 Zustimmung
 
 Das Amt für Raumentwicklung entscheidet über Zustimmungen zu Bewilligungen
-gemäss § 21 Absatz 3 des Gesetzes.
+gemäss § 21 Abs. 3 des Gesetzes.
 1
 
 § 54
@@ -705,20 +707,20 @@ die Bauherrschaft auf, die beanstandeten Mängel innert angesetzter Frist nachzu
 Vorprüfung
 1 Als ausserordentlicher Aufwand im Sinne von § 120 des Gesetzes gelten Geschäfte, die zusätzlicher Besprechungen, Abklärungen oder Korrespondenz bedürfen oder
 besondere Schwierigkeiten aufweisen.
-2 Bemessung und Ansätze richten sich nach § 5 und § 9 Absatz 1 Ziffer 2 der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden1).
+2 Bemessung und Ansätze richten sich nach § 5 und § 9 Abs. 1 Ziff. 2 der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden 1).
 
 6. Übergangs- und Schlussbestimmungen
 § 56
 Anwendung bisherigen Rechtes
-1 Die Begriffe und Messweisen gemäss § 4 – § 12a der Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März 1996 bleiben bis zur Anpassung
-des kommunalen Rechts, längstens aber bis zum Ablauf der Frist gemäss § 122 des
-Planungs- und Baugesetzes vom 1. Januar 2013, anwendbar. *
-
+1 Die Begriffe und Messweisen gemäss § 4 bis § 12 und § 12a Abs. 2 der Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März 1996 in der
+Fassung vom 20. Mai 2008 bleiben bis zur Anpassung der kommunalen Rahmennutzungspläne und Sondernutzungspläne, längstens aber bis zum Ablauf der Frist gemäss § 122 des Planungs- und Baugesetzes vom 1. Januar 2013, anwendbar.2) *
 1)
+2)
 
 16
 
 RB 631.1
+Die entsprechenden Bestimmungen sind abgedruckt in Anhang 2.
 
 PBV
 
@@ -730,11 +732,10 @@ sind. Die Hängigkeit bestimmt sich nach dem Zeitpunkt der Einreichung des Bauge
 
 § 57
 Umrechnungswerte
-1 Die Umrechnungswerte gemäss § 122 Absatz 4 des Gesetzes sind für die Nutzungsziffern im Anhang festgelegt.
-2 Als Umrechnungswert gemäss § 122 Absatz 4 des Gesetzes gilt für das Höhenmass
+1 Die Umrechnungswerte gemäss § 122 Abs. 4 des Gesetzes sind für die Nutzungsziffern im Anhang festgelegt.
+2 Als Umrechnungswert gemäss § 122 Abs. 4 des Gesetzes gilt für das Höhenmass
 der Gebäudehöhe die auf der Talseite gemessene traufseitige Fassadenhöhe.
-3 Für den Erlass von Sondernutzungsplänen gemäss § 122 Absatz 3 des Gesetzes
-gelten als Basis die Umrechnungswerte gemäss § 122 Absatz 4 des Gesetzes.
+3 Für den Erlass von Sondernutzungsplänen gemäss § 122 Abs. 3 des Gesetzes gelten als Basis die Umrechnungswerte gemäss § 122 Abs. 4 des Gesetzes.
 § 58
 Aufhebung bisherigen Rechtes
 1 Die Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März
@@ -779,8 +780,10 @@ Erlass
 § 50b
 § 53a
 § 56 Abs. 1
+§ 56 Abs. 1
 § 56 Abs. 2
 Anhang 1
+Anhang 2
 
 18
 
@@ -811,8 +814,10 @@ Beschluss
 22.04.2014
 22.04.2014
 22.04.2014
+22.12.2020
 06.03.2018
 22.04.2014
+22.12.2020
 
 Inkrafttreten
 01.01.2013
@@ -841,8 +846,10 @@ Inkrafttreten
 01.05.2014
 01.05.2014
 01.05.2014
+01.01.2021
 10.03.2018
 01.05.2014
+01.01.2021
 
 Änderung
 Erstfassung
@@ -871,8 +878,10 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 Inhalt geändert
+eingefügt
 
 Amtsblatt
 38/2012
@@ -901,8 +910,10 @@ Amtsblatt
 17/2014
 17/2014
 17/2014
+53/2020
 10/2018
 17/2014
+53/2020
 
 700.1
 
@@ -979,3 +990,153 @@ Geschossflächenziffer (GFZ)
 1) Fassung gemäss RRV vom 22. April 2014, in Kraft gesetzt auf den 1. Mai 2014.
 
 1
+
+PBV
+
+700.1
+
+Anhang 2: Anwendung bisherigen Rechtes (§ 56)
+§ 4 bis § 12 und § 12a Abs. 2 der Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März 1996 haben gelautet 1):
+§ 4
+Grenzabstand
+1 Der Grenzabstand legt die zulässige kürzeste Entfernung zwischen Fassade und
+Nachbargrenzen fest. Er wird rechtwinklig zu den Fassaden und radial über die Gebäudeecken gemessen. Der Abstand ist auf der ganzen Fassadenlänge einzuhalten
+und gilt für alle Bauteile mit Ausnahme von Vorbauten. Bei Anlagen gilt diese Regel sinngemäss.
+§ 5
+Vorbauten
+1 Vorbauten sind vorspringende Gebäudeteile von gesamthaft untergeordnetem
+Ausmass.
+§ 6
+Abstände, Ausnahmen
+Bestehende Bauten und Anlagen dürfen aussen nachisoliert werden, auch wenn
+dadurch der vorgeschriebene Abstand unterschritten wird.
+2 Den vorgeschriebenen Abstand dürfen Vorbauten auf höchstens 1/3 der Fassadenlänge um 1,5 m und Dachgesimse auf der ganzen Länge um 1,0 m unterschreiten.
+1
+
+§ 7
+Gebäudelänge
+1 Die Gebäudelänge wird an der längeren Seite des flächenkleinsten Rechtecks gemessen, welches das als Einheit auftretende Gebäude umfasst.
+2 Untergeordnete Gebäudeteile sind bei der Ermittlung der Gebäudelänge nicht zu
+berücksichtigen.
+§ 8
+Gebäudehöhe
+1 Wird die Gebäudehöhe in Metern festgelegt, ist die maximale Höhendifferenz zwischen der Schnittlinie der Dachfläche mit der Fassadenfläche und in der Regel dem
+gewachsenen Terrain massgebend. Nicht berücksichtigt werden dabei Giebelflächen
+und gesamthaft untergeordnete Gebäudeteile.
+2 Wird die Höhe von Gebäuden nach der Zahl der Geschosse festgelegt, gelten neben
+den Vollgeschossen als Geschosse:
+1)
+
+Der massgebende Originaltext der Verordnung des Regierungsrates zum Planungs- und
+Baugesetz vom 26. März 1996 in der Fassung vom 20. Mai 2008, auf den § 56 Abs. 1 PBV
+verweist, ist abrufbar unter http://www.rechtsbuch.tg.ch/frontend/versions/125.
+
+1
+
+700.1
+
+PBV
+
+1.
+
+Dachgeschosse mit Kniestöcken über 0,5 m Höhe, wobei zwischen der
+Schnittlinie aufgehende Aussenwand/Untersicht der Tragkonstruktion und
+oberkant fertig Boden des Dachgeschosses gemessen wird;
+2.
+Kellergeschosse, die auf der Talseite im Mittel mehr als 1,10 m über das gewachsene oder im Sinne von § 69 des Planungs- und Baugesetzes vom
+16. August 1995 gestaltete Terrain herausragen;
+3.
+Attikageschosse, die mit Ausnahme von gesamthaft untergeordneten Gebäudeteilen längsseitig um weniger als das Mass ihrer Höhe von den Fassaden des
+darunterliegenden Geschosses zurückversetzt sind.
+3
+Die Höhe der einzelnen Vollgeschosse darf im Durchschnitt höchstens 3 m betragen. Als Geschosshöhe gilt die Höhe von oberkant fertig Boden bis oberkant fertig
+Boden.
+4
+Bei vertikal oder horizontal gestaffelten Bauten wird die Höhe jeder Einheit für
+sich gemessen.
+§ 9
+Ausnützungsziffer
+1 Die Ausnützungsziffer ist die Verhältniszahl zwischen der anrechenbaren Bruttogeschossfläche und der anrechenbaren Landfläche.
+§ 10
+Anrechenbare Bruttogeschossfläche
+1
+Als anrechenbare Bruttogeschossfläche gilt die Summe aller ober- und unterirdischen Geschossflächen einschliesslich der Mauer- und Wandquerschnitte.
+2
+Erlaubt die geplante Gebäudehöhe den nachträglichen Einbau weiterer Geschosse,
+sind die entsprechenden Geschossflächen anzurechnen, wobei von einer durchschnittlichen Geschosshöhe von 3,0 m auszugehen ist.
+3
+Nicht zur anrechenbaren Bruttogeschossfläche werden gerechnet:
+1.
+alle nicht dem Wohnen oder dem Gewerbe dienenden und hierfür nicht verwendbaren Flächen wie Flächen in Dachgeschossen mit lichter Höhe unter
+1,5 m sowie zu Wohnungen gehörende Keller-, Estrich-, Trocken- und
+Waschräume;
+2.
+Heiz-, Kohlen-, Tank- und Energiespeicherräume;
+3.
+Maschinenräume für Lift-, Ventilations- und Klimaanlagen;
+4.
+nicht gewerblichen Zwecken dienende Einstellräume für Motorfahrzeuge,
+Velos, Kinderwagen usw.;
+5.
+Korridore, Treppen und Lifte, die überwiegend nicht anrechenbare Räume
+erschliessen;
+6.
+offene Erdgeschosshallen und überdeckte offene Dachterrassen;
+7.
+offene ein- und vorspringende Balkone;
+8.
+unterirdische Lagerflächen in Kellergeschossen für den eigenen Bedarf, welche zu Betrieben im selben Gebäude gehören;
+
+2
+
+PBV
+9.
+
+700.1
+Flächen in Dachgeschossen von vor dem Inkrafttreten einer Nutzungsordnung
+mit Ausnützungsbeschränkung errichteten oder bewilligten Gebäuden, sofern
+dies das Baureglement zulässt.
+
+§ 11
+Anrechenbare Landfläche
+1
+Als anrechenbare Landfläche gilt die Fläche der vom Baugesuch erfassten, baulich
+noch nicht ausgenützten Grundstücke oder Grundstücksteile der Bauzonen.
+2
+Zur anrechenbaren Landfläche können hinzugenommen werden:
+1.
+noch nicht ausgenützte Flächen von in enger örtlicher Beziehung liegenden
+Grundstücken, sofern der Transfer im Grundbuch angemerkt wird und keine
+öffentlichen Interessen entgegenstehen;
+2.
+für die Änderung öffentlicher Verkehrsflächen abzutretende Flächen, sofern
+sich dadurch die Ausnützung auf dem Baugrundstück um weniger als 10 %
+erhöht;
+3.
+die Hälfte der Grundfläche von Tiefgaragen für den eigenen Bedarf.
+3
+Nicht zur anrechenbaren Landfläche werden Wald, öffentliche Gewässer und bestehende oder im Gestaltungsplan vorgesehene oder im Strassenprojekt enthaltene
+öffentliche Verkehrsflächen gerechnet.
+§ 12
+Baumassenziffer
+Die Baumassenziffer ist die Verhältniszahl zwischen dem oberirdischen Bauvolumen und der anrechenbaren Landfläche.
+2
+Das oberirdische Bauvolumen umfasst das über dem gewachsenen oder im Sinne
+von § 69 des Planungs- und Baugesetzes vom 16. August 1995 gestalteten Terrain
+liegende, von der Gebäudehülle umschlossene Volumen, mit Ausnahme von einzelnen untergeordneten Gebäudeteilen.
+1
+
+§ 12a
+
+Abzug für energie-effizientes Bauen
+…
+2
+Die nach § 9 bis § 11 ermittelte Ausnützungsziffer und die nach § 12 ermittelte
+Baumassenziffer reduzieren sich um 10 % für Gebäude, die
+1.
+den Minergie-P-Baustandard erfüllen oder
+2.
+deren opake Teile der Aussenhülle einen U-Wert von 0.12 W/m2K oder weniger und deren Fenster einen U-Wert von 0.8 W/m2K oder weniger einhalten.
+1
+
+3
