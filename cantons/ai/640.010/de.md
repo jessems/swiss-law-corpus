@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.010"
 title: "Steuerverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/189383/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Steuerverordnung
 (StV)
-vom 20. November 2000 (Stand 1. Januar 2020)
+vom 20. November 2000 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 185 des Steuergesetzes vom 25. April 1999 (StG), *
 beschliesst:
@@ -139,10 +139,9 @@ die dem Berechtigten namentlich durch Zahlung, Überweisung, Gutschrift
 oder Verrechnung zufliessen.
 1
 
-Als Kapitalanteile, deren Rückzahlung keine Einkünfte aus beweglichem
-Vermögen darstellt, gelten ausschliesslich die von einem Anteilsinhaber
-selbst erbrachten Einlagen.
 2
+
+…*
 
 Die Einkünfte werden dem Einkommen des Jahres zugerechnet, in dem
 der Steuerpflichtige einen rechtlichen Anspruch darauf erhält. Art. 23 Abs. 1
@@ -389,23 +388,9 @@ Die auf einer Beteiligung lastende Vermögenssteuer wird im Verhältnis dieser B
 1
 
 III. Gewinn- und Kapitalsteuern
-Art. 25
+Art. 25 *
 
-Ausländische Betriebsstätte; Umfang der Steuerpflicht (Art. 54
-Abs. 1 StG)
-
-Die Voraussetzungen für das Vorliegen einer ausländischen Betriebsstätte
-werden nach den Bruttoumsätzen bestimmt. Sie müssen für jede Steuerperiode erfüllt sein, für die eine Steuerausscheidung geltend gemacht wird.
-1
-
-Sind im Zeitpunkt des erstmaligen Vorliegens einer ausländischen
-Betriebsstätte unbesteuerte stille Reserven vorhanden, werden diese dem in
-der Schweiz steuerbaren Gewinn des entsprechenden Geschäftsjahres zugerechnet.
-2
-
-Für die Steuerausscheidung wird Art. 55 StG sinngemäss angewendet. Der
-schweizerische Vorausanteil beträgt wenigstens 10%.
-3
+…
 
 Art. 26
 
@@ -422,21 +407,21 @@ Zustimmung der Steuerbehörde.
 
 3
 
-8
-
 …*
 
-Kanton Appenzell Innerrhoden
 Art. 27
-
-640.010
 
 Steuernachfolge (Art. 56 Abs. 3 StG)
 
 Verluste und Verlustvorträge von aufgelösten juristischen Personen können nicht übernommen werden, wenn die Fusion, Vereinigung oder Übernahme zum Zwecke der Steuerumgehung erfolgt, namentlich bei der Übernahme wirtschaftlich liquidierter oder nur noch aus einem Aktienmantel bestehender Gesellschaften.
 1
 
+8
+
+Kanton Appenzell Innerrhoden
 Art. 28
+
+640.010
 
 Ausnahmen von der Steuerpflicht (Art. 58 Abs. 1 lit. f StG)
 
@@ -478,12 +463,6 @@ Freiwillige Zuwendungen sind nicht geschäftsmässig begründet, soweit sie
 vorwiegend im Interesse von Personen geleistet werden, die der zuwendenden juristischen Person nahestehen.
 1
 
-9
-
-640.010
-
-Kanton Appenzell Innerrhoden
-
 Art. 31 *
 
 …
@@ -496,6 +475,12 @@ Ersatzbeschaffungen (Art. 64 und 65 StG)
 Die Vorschriften der Einkommenssteuer über die Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen werden sinngemäss
 angewendet.
 1
+
+9
+
+640.010
+
+Kanton Appenzell Innerrhoden
 
 Wertverminderungen auf Beteiligungen nach Art. 68 Abs. 4 StG sind nur
 endgültig, wenn die Gesellschaft ihre Geschäftstätigkeit eingestellt hat oder
@@ -522,15 +507,14 @@ Massgebend ist der nach Art. 60 ff. StG berechnete Reingewinn.
 
 2
 
-Die Satzhalbierung ist für jene Gewinnanteile ausgeschlossen,
+Die Satzreduktion ist für jene Gewinnanteile ausgeschlossen, *
 
 a)
-b)
+b) *
 
 für die bereits der Beteiligungsabzug nach Art. 68 StG gewährt wird
 oder
-welche aufgrund von interkantonalen oder internationalen Regelungen für die Steuererteilung anderen Steuerdomizilen zugewiesen
-werden.
+welche aufgrund von interkantonalen oder internationalen Regelungen für die Steuerteilung anderen Steuerdomizilen zugewiesen werden.
 
 Art. 34
 
@@ -542,12 +526,7 @@ Als Ertrag aus Beteiligungen gelten alle ordentlichen und ausserordentlichen Gew
 worden sind.
 1
 
-10
-
-Kanton Appenzell Innerrhoden
 2
-
-640.010
 
 Keine Beteiligungserträge sind insbesondere:
 
@@ -555,12 +534,17 @@ a)
 b)
 c)
 
+10
+
 Liquidationsüberschüsse und Fusionsgewinne, soweit die Gestehungskosten den Gewinnsteuerwert übersteigen;
 Leistungen, die geschäftsmässig begründeter Aufwand der Gesellschaft oder Genossenschaft sind;
 Kapital- und Aufwertungsgewinne sowie Erlöse aus dem Verkauf von
 Bezugsrechten, soweit nicht Art. 68 Abs. 4 StG anwendbar ist.
 
+Kanton Appenzell Innerrhoden
 Art. 35 *
+
+640.010
 
 b) Kapitalgewinne auf Beteiligungen (Art. 68 Abs. 4 StG)
 
@@ -568,40 +552,9 @@ Für die Ermittlung der Quote von 10% können mehrere Veräusserungen
 oder Aufwertungen in einem Geschäftsjahr zusammengerechnet werden.
 1
 
-Art. 36
+Art. 36 *
 
-c) Holding- und Verwaltungsgesellschaften (Art. 69 Abs. 1 und
-Art. 70 Abs. 1 StG)
-
-Als zulässige Verwaltungstätigkeit in der Schweiz gelten die Beteiligungsverwaltung in der Holdinggesellschaft, die reine Vermögensverwaltung sowie die Ausübung von Hilfsfunktionen für Konzerngesellschaften.
-1
-
-Als Beteiligungsverwaltung einer Holdinggesellschaft gelten die Tätigkeiten, welche die Verwaltung der eigenen Beteiligungen unmittelbar betreffen.
-Sie umfasst die Wahrnehmung der gesellschaftsrechtlichen Aufgaben, nicht
-jedoch Management-Funktionen. Der An- und Verkauf von Beteiligungen
-einschliesslich der dazu notwendigen Finanzierung gelten als Beteiligungsverwaltung, soweit nicht aufgrund der Häufigkeit oder der Art der Finanzierung der getätigten Geschäfte auf eine Handelstätigkeit zu schliessen ist.
-2
-
-Eine reine Vermögensverwaltung liegt vor, soweit Vermögenswerte verwaltet werden, die ausschliesslich mit Eigenkapital finanziert sind. Zum Eigenkapital zählen auch Darlehen von Beteiligungsinhabern.
-3
-
-Die in der Schweiz ausgeübten Hilfsfunktionen im Konzern dürfen keine
-eigenständige Bedeutung haben, sondern müssen eng mit der Geschäftstätigkeit der Konzerngesellschaften verknüpft sein. Als Hilfsfunktionen gelten
-insbesondere Inkasso, Fakturierung, Marktuntersuchungen, das Zusammenstellen von technischen und wirtschaftlichen Informationen, die Verwertung
-von Immaterialgüterrechten innerhalb des Konzerns sowie die konzerninterne Finanzierung einschliesslich des Cash- Managements.
-4
-
-11
-
-640.010
-
-Kanton Appenzell Innerrhoden
-
-Als unzulässige Geschäftstätigkeit in der Schweiz gelten insbesondere die
-Fabrikation, der Handel, die Erbringung von Dienstleistungen, die Ausübung
-von Treuhandfunktionen, die Akquisition, die Werbung und die Vermittlung
-von Geschäften.
-5
+…
 
 Art. 37
 
@@ -632,11 +585,11 @@ nach Art. 82 Abs. 2 StG die Durchschnittswerte der Bezirks- beziehungsweise der 
 Aufnahme genommen. *
 3
 
-12
-
-Kanton Appenzell Innerrhoden
+11
 
 640.010
+
+Kanton Appenzell Innerrhoden
 
 V. Erbschafts- und Schenkungssteuern
 Art. 39
@@ -683,12 +636,13 @@ Grundstückgewinne, deren Besteuerung aufgeschoben worden ist, werden
 bei der Veräusserung des Ersatzgrundstückes besteuert. Für die Steuerberechnung wird die Besitzesdauer des ersetzten Grundstückes mitberücksichtigt.
 4
 
-13
-
-640.010
-Art. 42 *
+12
 
 Kanton Appenzell Innerrhoden
+Art. 42 *
+
+640.010
+
 Inkonvenienzentschädigungen (Art. 106 Abs. 1 StG)
 
 Nicht zum steuerbaren Erlös gehören Inkonvenienzentschädigungen, soweit vom Erwerber die mit der Veräusserung verbundenen Kosten für Anpassungsarbeiten, Betriebsverlegung, Umzug sowie allfällige Erwerbsausfälle entschädigt werden.
@@ -732,13 +686,12 @@ Steuerpflichtige bei der Steuerbehörde schriftlich Einsprache erheben (Art.
 143 StG).
 3
 
-14
-
-Kanton Appenzell Innerrhoden
-Art. 46 *
+13
 
 640.010
+Art. 46 *
 
+Kanton Appenzell Innerrhoden
 Steuerbefreiung (Art. 118 StG)
 
 Nach der Ehescheidung ist die Handänderung im Zuge der güterrechtlichen Auseinandersetzung steuerfrei, soweit die Übertragung der Liegenschaft in Vollzug des Scheidungsurteils erfolgt.
@@ -780,12 +733,13 @@ Steuervertretung (Art. 128 Abs. 2 StG)
 Angestellte der kantonalen Steuerverwaltung dürfen im Kanton keine Vertretung in Steuersachen übernehmen.
 1
 
-15
-
-640.010
-Art. 50
+14
 
 Kanton Appenzell Innerrhoden
+Art. 50
+
+640.010
+
 Elektronischer Datenaustausch (Art. 133 und 140 StG)
 
 Der Austausch von Daten zwischen dem Steuerpflichtigen und der Steuerbehörde kann auch elektronisch erfolgen. Die Steuerbehörde kann die Voraussetzungen regeln.
@@ -835,7 +789,6 @@ b)
 c)
 
 d)
-16
 
 am Tag, an dem der Steuerpflichtige, der das Land dauernd verlassen will, Anstalten zur Ausreise trifft;
 mit der Anmeldung zur Löschung einer steuerpflichtigen Person im
@@ -844,11 +797,12 @@ im Zeitpunkt, in dem der ausländische Steuerpflichtige seinen Geschäftsbetrieb
 Grundbesitz oder seine durch inländische Grundstücke gesicherte
 Forderungen aufgibt;
 bei der Konkurseröffnung über den Steuerpflichtigen;
-
-Kanton Appenzell Innerrhoden
-e)
+15
 
 640.010
+e)
+
+Kanton Appenzell Innerrhoden
 
 beim Tod des Steuerpflichtigen.
 
@@ -859,7 +813,9 @@ die Veranlagung noch nicht vorgenommen oder wenn gegen die Veranlagung Einsprach
 Der Steuerpflichtige kann vor Eintritt der Fälligkeit Vorauszahlungen leisten.
 6
 
-Wird der geschuldete Steuerbetrag nicht fristgerecht bezahlt, ist der Steuerpflichtige gebührenpflichtig zu mahnen.
+Wird der geschuldete Steuerbetrag innert der Zahlungsfrist nicht beglichen,
+ist dem Steuerpflichtigen eine Zahlungserinnerung zuzustellen. Geht die
+Zahlung auch innert der damit angesetzten Frist nicht ein, ist der Steuerpflichtige gebührenpflichtig zu mahnen. *
 7
 
 Art. 54
@@ -894,11 +850,11 @@ nicht beglichene Forderungen haftet und dass der Erwerber bei der Steuerbehörde
 festzuhalten.
 2
 
-17
-
-640.010
+16
 
 Kanton Appenzell Innerrhoden
+
+640.010
 
 X. Steuerstrafrecht
 Art. 57
@@ -936,11 +892,11 @@ Mehrwerte und ohne nicht ausschüttbare Reserven der Kapitalgesellschaft
 oder Genossenschaft. Der Endwert beläuft sich auf den Nominalwert der Beteiligung.
 3
 
-18
-
-Kanton Appenzell Innerrhoden
+17
 
 640.010
+
+Kanton Appenzell Innerrhoden
 
 Bei Beteiligungen an Kapitalgesellschaften und Genossenschaften, die in
 den Steuerjahren 1999 und 2000 nur für eine Teilquote ihres Gewinnes im
@@ -985,7 +941,7 @@ Inkrafttreten
 Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 2001 in Kraft.
 1
 
-19
+18
 
 640.010
 
@@ -1282,6 +1238,82 @@ eingefügt
 
 2020-24
 
+19.10.2020
+
+01.01.2021
+
+Art. 9 Abs. 2
+
+aufgehoben
+
+2020-42
+
+19.10.2020
+
+01.01.2021
+
+Art. 25
+
+aufgehoben
+
+2020-42
+
+19.10.2020
+
+01.01.2021
+
+Art. 33bis Abs. 2
+
+geändert
+
+2020-42
+
+19
+
+640.010
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+19.10.2020
+
+01.01.2021
+
+Art. 33bis Abs. 2, b)
+
+geändert
+
+2020-42
+
+19.10.2020
+
+01.01.2021
+
+Art. 36
+
+aufgehoben
+
+2020-42
+
+19.10.2020
+
+01.01.2021
+
+Art. 53 Abs. 7
+
+geändert
+
+2020-42
+
 20
 
 640.010
@@ -1379,6 +1411,16 @@ aufgehoben
 
 -
 
+Art. 9 Abs. 2
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-42
+
 Art. 13
 
 26.06.2006
@@ -1439,6 +1481,16 @@ eingefügt
 
 -
 
+Art. 25
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-42
+
 Art. 26 Abs. 3
 
 26.06.2006
@@ -1469,6 +1521,26 @@ eingefügt
 
 -
 
+Art. 33bis Abs. 2
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-42
+
+Art. 33bis Abs. 2, b)
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-42
+
 Art. 35
 
 25.10.2010
@@ -1478,6 +1550,16 @@ Art. 35
 geändert
 
 -
+
+Art. 36
+
+19.10.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-42
 
 Art. 38 Abs. 3
 
@@ -1539,6 +1621,16 @@ geändert
 
 -
 
+Art. 53 Abs. 7
+
+19.10.2020
+
+01.01.2021
+
+geändert
+
+2020-42
+
 Art. 56 Abs. 1
 
 26.06.2006
@@ -1548,6 +1640,22 @@ Art. 56 Abs. 1
 geändert
 
 -
+
+21
+
+640.010
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 58bis
 
@@ -1579,4 +1687,4 @@ aufgehoben
 
 -
 
-21
+22
