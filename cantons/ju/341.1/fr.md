@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "341.1"
 title: "Loi sur l'exécution des peines et mesures"
 lang: "fr"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190128/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9677"
 format: "pdf"
 ---
@@ -241,25 +241,26 @@ procédure.
 acomptes, de prolonger les délais, d'exiger le paiement immédiat, de
 demander des sûretés et d'intenter une poursuite pour dettes en application
 de l'article 35, alinéas 1 à 3, du Code pénal suisse1).
+Remboursement
+de l'assistance
+judiciaire en
+matière pénale
+
+Art. 6a22) Les dispositions relatives au remboursement de l'assistance
+judiciaire en matière civile s'appliquent par analogie en matière pénale.
+
+4
+
+341.1
+
 Autorités
 judiciaires
 
 Art. 7 1 Le tribunal qui a prononcé le jugement en première instance rend
 également les décisions judiciaires ultérieures prévues dans les dispositions
 suivantes du Code pénal suisse1) :
-1.
-2.
-
 article 46, alinéa 4 : Décision au sens de l’article 95, alinéas 4 et 5;
 article 59, alinéa 4 : Prolongation de la mesure;
-4
-
-341.1
-3.
-4.
-5.
-6.
-
 article 60, alinéa 4 : Prolongation de la mesure;
 article 62, alinéa 4 : Prolongation du délai d’épreuve;
 article 62a, alinéa 6 : Décision au sens de l’article 95, alinéa 5;
@@ -307,10 +308,22 @@ réparation morale en dehors du jugement pénal;
 22.
 article 87, alinéa 3 : Prolongation de l’assistance de probation et des
 règles de conduite, prononcé de nouvelles règles de conduite. 16)
+1.
+2.
+3.
+4.
+5.
+6.
+
 2 Dans les cas où la décision à rendre au sens de l’alinéa premier, chiffre 21,
 
 concerne un jugement rendu en première instance par le Tribunal pénal, le
 président est seul compétent.16)
+
+5
+
+341.1
+
 3 Le juge pénal statue sur les requêtes d’autorités administratives tendant au
 
 prononcé de peines privatives de liberté de substitution pour des amendes ou
@@ -318,11 +331,6 @@ des peines pécuniaires (art. 36, al. 2, et 106, al. 5, CP).
 4 Les compétences du Ministère public selon l'article 363, alinéa 2, du Code
 
 de procédure pénale suisse2) sont réservées.
-
-5
-
-341.1
-
 5 En application de l’article 67b, alinéa 3, du Code pénal suisse 1), le juge qui
 
 prononce l’interdiction est également compétent pour ordonner, dans le
@@ -365,14 +373,14 @@ les étrangers.
 2 L'autorité communique au Service juridique les motifs lorsque ceux-ci ont été
 
 rédigés, ainsi que l'expertise si une mesure est ordonnée.
-3 Sur demande du Service juridique ou de l'agent de probation15), l'autorité lui
-
-transmet le dossier pénal pour consultation.
-4 …9)
 
 6
 
 341.1
+3 Sur demande du Service juridique ou de l'agent de probation15), l'autorité lui
+
+transmet le dossier pénal pour consultation.
+4 …9)
 
 Condamnation
 à une peine
@@ -432,17 +440,17 @@ séquestre doivent être observées.
 2 Le Service juridique communique l'interdiction de conduire (art. 67e CP) à
 
 l'Office des véhicules ainsi qu'à la Police cantonale.16)
+
+7
+
+341.1
+
 3
 
 Lorsque la destruction d'un objet confisqué est ordonnée, l'autorité de
 jugement peut elle-même procéder à la destruction. A défaut, elle transmet
 l'objet au Service juridique ou, lorsqu'il s'agit d'armes ou de stupéfiants, à la
 Police cantonale.
-
-7
-
-341.1
-
 4 L'autorité de jugement transmet à l'Office des poursuites et faillites les objets
 
 confisqués qui doivent être réalisés.
@@ -478,8 +486,12 @@ réservés.
 
 2. Mesures
 
-Art. 16 Les mesures au sens des articles 56 à 65 du Code pénal suisse1)
+Art. 16 Les mesures au sens des articles 56 à 65 du Code pénal suisse 1)
 sont exécutées dans des établissements appropriés.
+
+8
+
+341.1
 
 3. Critères
 
@@ -493,10 +505,6 @@ spécialisée sont réservées.
 
 Art. 18 La détention dans les établissements du Canton est régie par la loi du
 2 octobre 2013 sur les établissements de détention4).
-
-8
-
-341.1
 
 Détention pour
 des motifs de
@@ -543,7 +551,11 @@ conditions ou encore demander que le dossier soir complété ou que d'autres
 
 fait la demande avant l'expiration du délai en indiquant les motifs. La
 surveillance ne peut être prolongée que pour des périodes n'excédant pas
-trois mois.
+trois mois..
+
+9
+
+341.1
 6 Le juge des mesures de contrainte communique immédiatement sa décision
 
 au Service juridique, au Ministère public et au Service fédéral chargé de la
@@ -553,12 +565,7 @@ surveillance de la correspondance par poste et télécommunication.
 auprès de la Chambre pénale des recours.
 8 Au surplus, la procédure est régie par la loi fédérale sur la surveillance de la
 
-correspondance par poste et télécommunication21).
-
-9
-
-341.1
-
+correspondance par poste et télécommunication21)
 Echange
 d’informations
 entre autorités
@@ -592,6 +599,11 @@ mesures.
 Dans la mesure où cela est nécessaire, les autorités compétentes
 communiquent aux offices des poursuites et faillites le lieu de détention des
 personnes prévenues ou soumises à une sanction pénale.
+
+10
+
+341.1
+
 Libération du
 secret médical
 et de fonction
@@ -608,10 +620,6 @@ importants, y compris les données sensibles et les profils de la personnalité,
 pouvant avoir une influence sur les mesures en cours ou sur les allégements
 dans l’exécution ou, d’une manière générale, sur l’appréciation de la
 dangerosité de la personne considérée.
-
-10
-
-341.1
 
 Médication sous
 contrainte dans
@@ -650,6 +658,11 @@ convention
 Art. 23 1 Le Service juridique détermine le travail d'intérêt général à accomplir
 par le biais d'une décision ou d'une convention passée avec le bénéficiaire et
 la personne condamnée.
+
+11
+
+341.1
+
 2
 
 La décision ou la convention peut notamment comporter les éléments
@@ -673,11 +686,6 @@ Le Département peut déléguer, par mandat, à des institutions d'utilité
 publique la tâche d'assurer l'exécution du travail d'intérêt général, sous la
 supervision du Service juridique. Le mandat règle les modalités de la
 délégation.
-
-11
-
-341.1
-
 Durée du travail
 
 Art. 24 1 La durée des déplacements entre le domicile et le lieu de travail
@@ -700,7 +708,7 @@ Art. 26 1 L'agent de probation15) offre, en cas de besoin, l'assistance
 nécessaire au condamné.
 2 L'agent de probation peut être appelé à s'assurer de l’exécution du travail
 
-d’intérêt général, si nécessaire par une inspection sur le lieu de travail. 12)
+d’intérêt général, si nécessaire par une inspection sur le lieu de travail.12)
 3 Le bénéficiaire informe sans délai le Service juridique de toute violation des
 
 obligations incombant à la personne exécutant le travail d’intérêt général,
@@ -711,6 +719,10 @@ et de repas
 
 Art. 27 Les frais de déplacement entre le domicile et le lieu de travail ainsi
 que les frais de repas sont à la charge de la personne condamnée.
+
+12
+
+341.1
 
 Changement
 de travail
@@ -733,11 +745,6 @@ civile
 Art. 30 1 La responsabilité de la personne condamnée, de même que celle du
 bénéficiaire, pour le préjudice causé dans le cadre de l'exécution du travail
 d'intérêt général sont régies par le Code des obligations5).
-
-12
-
-341.1
-
 2
 
 A titre subsidiaire, l'Etat répond du préjudice causé de manière illicite à
@@ -767,6 +774,11 @@ Modalités
 
 Art. 31b18) 1 Le Gouvernement définit, par voie d’ordonnance, les modalités
 applicables à l’exécution par surveillance électronique.
+
+13
+
+341.1
+
 2 Il désigne en particulier les autorités compétentes pour installer l’appareil
 
 électronique, recevoir les données et en prendre connaissance, ainsi que
@@ -789,10 +801,6 @@ déléguée, par voie d’ordonnance, à l’organe chargé de la réception des
 données.
 2
 
-13
-
-341.1
-
 3
 
 En cas de fuite du condamné, les données peuvent également être
@@ -813,6 +821,11 @@ conditions ne sont plus réunies (art. 77b, al. 4, CP).
 applicables.
 CHAPITRE IV : …14)
 Art. 32 et 3314)
+
+14
+
+341.1
+
 CHAPITRE V : Sort des frais découlant de l'exécution
 
 Participation
@@ -831,10 +844,6 @@ de liberté
 Art. 35 Après déduction de la participation de la personne condamnée
 (art. 380, al. 2, CP), les frais découlant de l’exécution des peines privatives de
 liberté prononcées par les tribunaux jurassiens sont à la charge de l’Etat.
-
-14
-
-341.1
 
 Mesures
 
@@ -871,6 +880,10 @@ frais
 Art. 38 1 En tenant compte de l’ensemble des circonstances, en particulier du
 rapport entre les frais à engager et le recouvrement que l’on peut escompter,
 le Service juridique décide s’il y a lieu de procéder à ce recouvrement.
+
+15
+
+341.1
 2 Il peut, par voie de décision, fixer le montant des frais mis à la charge de la
 
 personne condamnée.
@@ -885,10 +898,6 @@ b) au Parlement, dans tous les autres cas.
 2 Les autorités compétentes peuvent exercer le droit de grâce d'office ou sur
 
 requête.
-15
-
-341.1
-
 Procédure
 
 Art. 40 1 Le droit de recourir en grâce est régi par l'article 382 du Code pénal
@@ -921,6 +930,11 @@ grâce
 
 Art. 42 1 Aucun condamné ne peut décliner la grâce légalement prononcée à
 son égard.
+
+16
+
+341.1
+
 2 En revanche, il peut refuser une commutation de la peine.
 
 CHAPITRE VII : Dispositions de procédure, transitoires et finales
@@ -930,11 +944,6 @@ Art. 43 1 Les décisions rendues par les autorités administratives en
 application de la présente loi, à l’exclusion des décisions du Gouvernement
 en matière de grâce, sont sujettes à opposition puis à recours devant la Cour
 administrative.
-
-16
-
-341.1
-
 L'opposition et le recours n’ont pas d’effet suspensif et les dispositions
 relatives aux féries ne s’appliquent pas. Une décision contraire de l’autorité
 qui a rendu la décision ou de l’autorité de recours, d’office ou sur requête, est
@@ -974,6 +983,10 @@ facultatif
 
 Art. 48 La présente loi est soumise au référendum facultatif.
 
+17
+
+341.1
+
 Entrée en
 vigueur
 
@@ -985,9 +998,6 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Alain Lachat
 Le secrétaire : Jean-Baptiste Maître
 
-17
-
-341.1
 1)
 
 RS 311.0
@@ -998,7 +1008,7 @@ RS 312.0
 6) RSJU 175.1
 7) RSJU 321.1
 8) 1er janvier 2014
-9) Abrogé par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril 2015
+9) Abrogé par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er avril 2015
 10) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril
 2015
 11) Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril 2015
@@ -1013,10 +1023,11 @@ RS 312.0
 17) Abrogé par le ch. I de la loi du 27 septembre 2017, en vigueur depuis le 1er janvier 2018
 18) Introduit(e) par le ch. I de la loi du 27 septembre 2017, en vigueur depuis le 1 er janvier
 2018
-19) Nouvelle teneur selon le ch. I de la loi du 28 mai 2020, en vigueur depuis le 1 er septembre
+19) Nouvelle teneur selon le ch. I de la loi du 28 mai 2020, en vigueur depuis le 1er septembre
 2020
-20) Introduit par le ch. I de la loi du 28 mai 2020, en vigueur depuis le 1er septembre 2020
+20) Introduit par le ch. I de la loi du 28 mai 2020, en vigueur depuis le 1 er septembre 2020
 21) RS 780.1
+22) Introduit par le ch. I de la loi du 29 janvier 2020, en vigueur depuis le 1er janvier 2021
 2)
 
 18
