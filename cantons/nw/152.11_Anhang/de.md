@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188947/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
@@ -63,13 +63,13 @@ Direktionssekretariat
 6. Beratung und Mitbericht in Finanzfragen
 b. Finanzverwaltung
 1. Finanz- und Rechnungswesen
+1a.1 Internes Kontrollsystem (IKS)
 2. Budget, Staatsrechnung, Finanzplanung
-3. Verwaltung des Finanzvermögens und der Fonds
 1
 
 a.
 
-Stand: 1. Juli 2020
+Stand: 1. Januar 2021
 
 17
 
@@ -77,6 +77,7 @@ Stand: 1. Juli 2020
 
 Regierungsratsverordnung
 
+3.
 4.
 5.
 6.
@@ -97,6 +98,7 @@ g.
 
 18
 
+Verwaltung des Finanzvermögens und der Fonds
 Inkasso der Steuern (inkl. Feuerwehrpflichtersatz)
 Staatsanleihen, Darlehen
 Aufsicht über das Rechnungswesen der Gemeinden und der
@@ -179,7 +181,7 @@ e. Amt für Raumentwicklung
 
 a.
 
-Stand: 1. Juli 2020
+Stand: 1. Januar 2021
 
 19
 
@@ -286,7 +288,7 @@ d. Staatsanwaltschaft
 
 a.
 
-Stand: 1. Juli 2020
+Stand: 1. Januar 2021
 
 21
 
@@ -333,7 +335,7 @@ d. Amt für Kultur
 2. Nidwaldner Museum
 3. Kantonsbibliothek
 4. Denkmalpflege
-5. Kulturgüterschutz (ohne Archivbereich)
+5.2 Kulturgüterschutz
 1
 
 a.
@@ -393,7 +395,7 @@ d. Amt für Umwelt
 4. Abfallwirtschaft
 5. Altlasten
 
-Stand: 1. Juli 2020
+Stand: 1. Januar 2021
 
 23
 
@@ -445,8 +447,8 @@ a. Direktionssekretariat
 5. Controlling
 6. Statistik im Gesundheitsbereich
 7. Koordinierter Sanitätsdienst
-8. Vollzug der Betreuungsgesetzgebung mit Ausnahme des Bereichs der Familienpflege gemäss PAVO und von Art. 316 Abs.
-1bis ZGB
+8. Vollzug der Betreuungsgesetzgebung mit Ausnahme des Bereichs der Familienpflege gemäss PAVO und von Art. 316
+Abs. 1bis ZGB
 9. IVSE-Verbindungsstelle
 b. Gesundheitsamt
 1. Gesundheitsvorsorge und Organisation des Gesundheitswesens
@@ -506,7 +508,7 @@ c. Laboratorium der Urkantone
 a.
 b.
 
-Stand: 1. Juli 2020
+Stand: 1. Januar 2021
 
 25
 
@@ -583,6 +585,14 @@ Regionales Arbeitsvermittlungszentrum Obwalden/Nidwalden RAV
 Arbeitslosenkasse Obwalden/Nidwalden
 Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA)
 
-Stand: 1. Juli 2020
+1
+
+Fassung gemäss Regierungsratsbeschluss vom 25. August 2020, A 2020, 1808; in Kraft
+seit 1. Januar 2021
+2
+Fassung gemäss Regierungsratsbeschluss vom 8. September 2020, A 2020, 1837; in
+Kraft seit 1. Januar 2021
+
+Stand: 1. Januar 2021
 
 27
