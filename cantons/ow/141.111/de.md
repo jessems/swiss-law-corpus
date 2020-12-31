@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.111"
 title: "Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/66794/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12989"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 141.111
 Ausführungsbestimmungen
 über die Stellenbewertung und Entlöhnung
-vom 23. Juni 1998 (Stand 1. März 2019)
+vom 23. Juni 1998 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 46 Buchstabe d, e, f und i der Personalverordnung vom 29. Januar 19981),
 beschliesst:
@@ -161,55 +161,39 @@ zuständigen Stelle bestimmt werden.
 2
 
 Die direkten Vorgesetzten besprechen ihre Gesamtbeurteilung im Hinblick auf die Lohngerechtigkeit im Quervergleich vor dem Personalgespräch mit den indirekten Vorgesetzten.
+Art. 9 *
+
+…
 
 3
 
 141.111
-Art. 9
-
-Berechnung der persönlichen Lohnentwicklung
-
-1
-
-Die persönliche Lohnentwicklung ist von zwei Variablen abhängig: Von
-der Position im Vergleich zur Lohnleitlinie und von der Gesamtbeurteilung.
-2
-
-Die persönliche Lohnentwicklung wird mittels einer Lohnentwicklungsmatrix gemäss Anhang C berechnet. In den Feldern der Matrix werden
-vom Regierungsrat den Ausprägungskombinationen der zwei unabhängigen Variablen (Position und Gesamtbeurteilung) Indexzahlen zugeordnet.
-Die Indexzahl 100 entspricht dabei dem Prozentsatz, den der Regierungsrat aufgrund des Voranschlags für leistungsbezogene Lohnanpassungen
-zur Verfügung stellt.
-3
-
-Für Angestellte, deren Lohn auf Grund einer aufsteigenden Lohnleitlinie
-zu berechnen ist, wird zusätzlich zum Ergebnis gemäss Absatz 2 das Ergebnis des Berechnungsfaktors addiert. Der Berechnungsfaktor bemisst
-sich einerseits an der Lohnentwicklungsmatrix, anderseits am Steigungsfaktor der Lohnleitlinie. Die beiden Prozentsätze aus Lohnentwicklungsmatrix bzw. Berechnungsfaktor addiert ergeben den Faktor, der für die individuelle Lohnentwicklung mit dem bisherigen Lohn zu multiplizieren ist.
-Der Berechnungsfaktor kann je nach Gewichtung auf 0 bis 100 Prozent
-eingestellt werden. Der Regierungsrat legt fest, wie stark der Berechnungsfaktor gewichtet wird. *
 Art. 10
 
-Berechnung der Löhne für das Folgejahr
+Berechnung der individuellen Lohnentwicklung *
 
 1
 
-Die Lohnvorschläge werden auf Grund der Bandposition und Gesamtbeurteilung mittels Lohnentwicklungsmatrix (Anhang C) sowie des Berechnungsfaktors im Rahmen der für die persönliche Lohnentwicklung zur Verfügung stehenden Mittel für das folgende Jahr berechnet. *
+Das Lohnsystem basiert auf einer Lohnentwicklung innerhalb eines
+Lohnbandbereichs, die auf folgenden drei Kriterien beruht und welche zur
+Berechnung von Erhöhungsvorschlägen im Rahmen des Budgets dienen: *
+a. * Lage im Lohnband (in % der Lohnleitlinie): Der IST-Lohn wird ins
+Verhältnis zum Lohn auf der Lohnleitlinie des Lohnbands im entsprechenden Lebensalter gesetzt (Tendenzlohn). Daraus resultiert das
+individuelle Lohnniveau. Je tiefer das prozentuale Lohnniveau liegt,
+desto höher ist die Lohnerhöhung (Förderung interner Lohngerechtigkeit);
+b. * Erfahrungs-/Altersanstieg (beruflicher Erfahrungszuwachs): In jüngeren Jahren sind entlang der degressiven Lohnleitlinie des Lohnbands die Erhöhungsschritte grösser als bei älteren und in der Tendenz erfahreneren Mitarbeitenden;
+c. * Leistung: Ergebnis der Leistungsbeurteilung im Rahmen des Mitarbeitendengesprächs durch die jeweiligen Vorgesetzten; dabei fällt
+bei sonst gleichen Voraussetzungen die Lohnerhöhung bei einer
+besseren Gesamtbeurteilung höher aus als bei einer weniger guten.
 2
 
-Die Berechnung erfolgt in zwei Schritten:
-a. * Berechnung der Lohnvorschläge auf Grund der Bandposition und
-der Gesamtbeurteilung gemäss Lohnentwicklungsmatrix sowie auf
-Grund des Berechnungsfaktors, wobei die Lohnerhöhung, welche
-von den für die individuelle Lohnentwicklung bewilligten Mitteln und
-der Indexzahl der Lohnentwicklungsmatrix abhängt, sich auf der Basis des Funktionslohnes errechnet;
-b. * entspricht die Summe aller Lohnvorschläge nicht den zur Verfügung
-gestellten Mitteln, so werden die Indexzahlen der Lohnentwicklungsmatrix um den Prozentsatz korrigiert, der sich aus dem Verhältnis
-zwischen finanzieller Vorgabe und der Summe aller Lohnvorschläge
-gemäss Rechenschritt nach Buchstabe a ergibt. Die Monatslöhne
-werden auf zehn Franken gerundet.
+Der Regierungsrat bestimmt die Gewichtung der drei Kriterien für die
+Berechnung der Lohnerhöhungsvorschläge. *
+a. * …
+b. * …
+3
 
-4
-
-141.111
+Das Personalamt berechnet die individuellen Lohnvorschläge der einzelnen Mitarbeitenden. Die Monatslöhne werden auf zehn Franken gerundet. *
 Art. 11
 
 Lohnanpassungen durch die Vorgesetzten *
@@ -220,7 +204,13 @@ Die vom Personalamt aufgrund von Art. 10 dieser Ausführungsbestimmungen berechn
 gebunden.
 2
 
-Die Lohnliste wird von den direkten und indirekten Vorgesetzten unterschrieben. Sie gilt als Beleg für die Lohnauszahlung.
+Die Lohnliste bzw. das Übergabeprotokoll wird von den direkten und indirekten Vorgesetzten unterschrieben. Sie gelten als Beleg für die Lohnauszahlung. *
+3
+
+Die Vorgesetzten teilen den Mitarbeitenden die individuellen Lohnerhöhungen persönlich mit. *
+4
+
+141.111
 3. Prämien
 Art. 12
 
@@ -258,9 +248,6 @@ Leistungsprämien für besondere Gruppenleistungen
 Steht bei einmaligen und ausserordentlichen Leistungen die Gesamtleistung einer Arbeitsgruppe im Vordergrund, so sollen deren Leistungen
 nach dem erfolgreichen Abschluss bedeutender Projektaufgaben oder
 aufgrund hervorragender Leistungen in besonderen Teilgebieten gesamthaft mit einer Gruppenleistungsprämie gewürdigt werden.
-5
-
-141.111
 2
 
 Die Vorgesetzten oder bei übergreifenden Projektaufgaben die für die
@@ -274,6 +261,9 @@ Anerkennungsprämien
 
 Anerkennungsprämien für persönliche Leistungen im Einzelfall werden
 vom direkten Vorgesetzten gewährt, wenn kurzfristig besondere Leistungen erbracht und ausserordentliche Arbeitseinsätze geleistet wurden.
+5
+
+141.111
 2
 
 Anerkennungsprämien können über das Personalamt beschafft werden.
@@ -348,7 +338,9 @@ Lehrpersonen vom 21. September 2010, in Kraft seit 1. Januar 2011
 - Nachtrag vom 22. September 2014, in Kraft seit 1. Januar 2015 (OGS
 2014, 41),
 - Nachtrag vom 22. Januar 2019, in Kraft seit 1. März 2019 (OGS 2019,
-14)
+14),
+- Nachtrag vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (OGS
+2020, 54)
 
 7
 
@@ -433,6 +425,10 @@ geändert
 22.01.2019
 22.01.2019
 22.01.2019
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
 01.01.2003
 01.01.2009
@@ -444,17 +440,10 @@ geändert
 01.03.2019
 01.03.2019
 01.03.2019
-
-Art. 4
-Art. 4 Abs. 1
-Art. 6 Abs. 2
-Art. 11
-Art. 9 Abs. 3
-Art. 10 Abs. 1
-Anhang 1
-Art. 2 Abs. 2
-Art. 6a
-Anhang 1
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 totalrevidiert
 geändert
@@ -466,6 +455,79 @@ Inhalt geändert
 geändert
 eingefügt
 Inhalt geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+OGS 2020, 54
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+OGS 2020, 54
+
+01.12.2020
+01.12.2020
+
+01.01.2021
+01.01.2021
+
+geändert
+aufgehoben
+
+OGS 2020, 54
+OGS 2020, 54
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+OGS 2020, 54
+
+01.12.2020
+01.12.2020
+
+01.01.2021
+01.01.2021
+
+Art. 4
+Art. 4 Abs. 1
+Art. 6 Abs. 2
+Art. 11
+Art. 9 Abs. 3
+Art. 10 Abs. 1
+Anhang 1
+Art. 2 Abs. 2
+Art. 6a
+Anhang 1
+Art. 9
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1,
+a.
+Art. 10 Abs. 1,
+b.
+Art. 10 Abs. 1,
+c.
+Art. 10 Abs. 2
+Art. 10 Abs. 2,
+a.
+Art. 10 Abs. 2,
+b.
+Art. 10 Abs. 3
+Art. 11 Abs. 2
 
 OGS 2002,
 74/77
@@ -479,8 +541,47 @@ OGS 2014, 41
 OGS 2019, 14
 OGS 2019, 14
 OGS 2019, 14
+OGS 2020, 54
+OGS 2020, 54
+OGS 2020, 54
+OGS 2020, 54
+
+eingefügt
+geändert
+
+OGS 2020, 54
+OGS 2020, 54
 
 8
+
+141.111
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+01.12.2020
+01.12.2020
+
+01.01.2021
+01.01.2021
+
+Art. 11 Abs. 3
+Anhang 1
+
+eingefügt
+Inhalt geändert
+
+OGS 2020, 54
+OGS 2020, 54
+
+9
 
 141.111
 
@@ -522,46 +623,71 @@ geändert
 Art. 6 Abs. 2
 Art. 6a
 Art. 8 Abs. 1, c.
+Art. 9
 Art. 9 Abs. 3
 Art. 9 Abs. 3
+Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 1,
+a.
+Art. 10 Abs. 1,
+b.
+Art. 10 Abs. 1,
+c.
+Art. 10 Abs. 2
+Art. 10 Abs. 2,
+a.
 Art. 10 Abs. 2,
 a.
 Art. 10 Abs. 2,
 a.
 Art. 10 Abs. 2,
 b.
+Art. 10 Abs. 2,
+b.
+Art. 10 Abs. 3
 Art. 11
-Anhang 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
 Anhang 1
 
 09.09.2008
 22.01.2019
 02.11.1999
+01.12.2020
 12.12.2000
 22.09.2014
+01.12.2020
 12.12.2000
 22.09.2014
-02.11.1999
+01.12.2020
+01.12.2020
 
 01.01.2009
 01.03.2019
 01.01.2000
+01.01.2021
 01.01.2001
 01.01.2015
+01.01.2021
 01.01.2001
 01.01.2015
-01.01.2000
+01.01.2021
+01.01.2021
 
 geändert
 eingefügt
 geändert
+aufgehoben
 eingefügt
 geändert
+Titel geändert
 geändert
 geändert
 geändert
+eingefügt
 
 OGS 1999, 33
 OGS 2019, 14
@@ -572,10 +698,41 @@ OGS 2002,
 OGS 2008, 72
 OGS 2019, 14
 OGS 1999, 109
+OGS 2020, 54
 OGS 2000, 57
 OGS 2014, 41
+OGS 2020, 54
 OGS 2000, 57
 OGS 2014, 41
+OGS 2020, 54
+OGS 2020, 54
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+OGS 2020, 54
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+OGS 2020, 54
+
+01.12.2020
+02.11.1999
+
+01.01.2021
+01.01.2000
+
+geändert
+geändert
+
+OGS 2020, 54
 OGS 1999, 109
 
 12.12.2000
@@ -586,6 +743,14 @@ geändert
 
 OGS 2000, 57
 
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+OGS 2020, 54
+
 02.11.1999
 
 01.01.2000
@@ -594,23 +759,68 @@ geändert
 
 OGS 1999, 109
 
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+OGS 2020, 54
+
+01.12.2020
 25.11.2008
+01.12.2020
+01.12.2020
 22.09.2014
-22.01.2019
 
+01.01.2021
 01.01.2009
+01.01.2021
+01.01.2021
 01.01.2015
-01.03.2019
 
+eingefügt
 Titel geändert
-Inhalt geändert
+geändert
+eingefügt
 Inhalt geändert
 
+OGS 2020, 54
 OGS 2008, 99
+OGS 2020, 54
+OGS 2020, 54
 OGS 2014, 41
-OGS 2019, 14
 
-9
+10
+
+141.111
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Anhang 1
+Anhang 1
+
+22.01.2019
+01.12.2020
+
+01.03.2019
+01.01.2021
+
+Inhalt geändert
+Inhalt geändert
+
+OGS 2019, 14
+OGS 2020, 54
+
+11
 
 141.111
 
@@ -878,87 +1088,13 @@ Fassung von Anhang B gemäss Nachtrag vom 22. September 2014
 141.111
 
 Anhang C:3
-Beispiel Lohnentwicklungsmatrix
-Gesamtbeurteilung
-
-Bandposition
-
-A
-
-B
-
-C
-
-D
-
-E
-
-a
-
-350
-
-250
-
-200
-
-50
-
-– 25
-
-b
-
-300
-
-200
-
-150
-
-25
-
-– 50
-
-c
-
-250
-
-150
-
-100
-
-0
-
-– 75
-
-d
-
-225
-
-125
-
-75
-
-– 25
-
-–100
-
-e
-
-175
-
-75
-
-50
-
-– 50
-
-–125
 
 Anhang D:4
 
 3
 4
 
-Fassung von Anhang C gemäss Nachtrag vom 10. Dezember 2002
+Geändert durch Nachtrag vom 10. Dezember 2002, aufgehoben durch Nachtrag vom 1. Dezember 2020.
 Aufgehoben durch Nachtrag vom 22. September 2014
 
 141.111
