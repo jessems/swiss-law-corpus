@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/4969/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/5117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21. September 2011 (Stand 1. Juli 2020)
+Vom 21. September 2011 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -203,7 +203,7 @@ beschliesst:
 
 ###### § 17
 
-<sup>1</sup> Bei Urteilsunfähigkeit entscheidet nach vorangegangener Aufklärung die Vertretung nach dem mutmasslichen Willen und dem Interesse der Patientin oder des Patienten.
+<sup>1</sup> Bei Urteilsunfähigkeit entscheidet nach vorangegangener Aufklärung die Vertretung nach dem mutmasslichen Willen und dem Interesse der Patientin oder des Patienten. Die urteilsunfähige Person wird in geeigneter Form in die Entscheidfindung einbezogen. \*
 
 <sup>2</sup> In dringenden Situationen entscheiden die behandelnden Ärztinnen und Ärzte nach dem mutmasslichen Willen und den Interessen der Patientin oder des Patienten.
 
@@ -256,7 +256,7 @@ beschliesst:
 
 <sup>1</sup> Fachpersonen im Gesundheitswesen dürfen nur auf dem Gebiet tätig sein, welches ihre Ausbildung umfasst.
 
-<sup>2</sup> Sie haben ihren Beruf sorgfältig und gewissenhaft und nach den anerkannten Regeln ihres Berufszweiges auszuüben.
+<sup>2</sup> Sie haben ihren Beruf sorgfältig und gewissenhaft und nach den anerkannten Regeln ihres Berufszweiges auszuüben. Sie tragen den individuellen Bedürfnissen der zu behandelnden, betreuenden und zu pflegenden Personen Rechnung. Sie berücksichtigen insbesondere die besonderen Bedürfnisse von Menschen mit Behinderungen. \*
 
 <sup>3</sup> Sie haben sich regelmässig fortzubilden.
 
@@ -821,6 +821,8 @@ KB 24.09.2011
 | 06.12.2017 | 01.05.2018 | § 63 Abs. 1, lit. c) | geändert | KB 09.12.2017 |
 | 13.02.2019 | 01.07.2020 | § 63 Abs. 5 | eingefügt | KB 16.02.2019 |
 | 13.02.2019 | 01.07.2020 | § 64c | eingefügt | KB 16.02.2019 |
+| 18.09.2019 | 01.01.2021 | § 17 Abs. 1 | geändert | KB 19.10.2019 |
+| 18.09.2019 | 01.01.2021 | § 22 Abs. 2 | geändert | KB 19.10.2019 |
 | 11.12.2019 | 01.03.2020 | Titel V.4. | geändert | KB 14.12.2019 |
 | 11.12.2019 | 01.03.2020 | § 24 Abs. 1 | geändert | KB 14.12.2019 |
 | 11.12.2019 | 01.03.2020 | § 25 Abs. 1 | geändert | KB 14.12.2019 |
@@ -856,11 +858,13 @@ KB 24.09.2011
 | § 6 Abs. 5 | 19.12.2013 | 01.01.2014 | geändert | - |
 | § 7a | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
 | § 8 Abs. 1<sup>bis</sup> | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| § 17 Abs. 1 | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
 | Titel IV.5. | 19.12.2013 | 01.01.2014 | geändert | - |
 | § 19 Abs. 1 | 19.12.2013 | 01.01.2014 | geändert | - |
 | § 19 Abs. 2 | 19.12.2013 | 01.01.2014 | geändert | - |
 | § 19 Abs. 3 | 19.12.2013 | 01.01.2014 | aufgehoben | - |
 | § 20 Abs. 5 | 19.12.2013 | 01.01.2014 | geändert | - |
+| § 22 Abs. 2 | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
 | Titel V.3. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 23 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | Titel V.4. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
