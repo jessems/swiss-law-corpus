@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2020-07-09"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.100/versions/4979/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.100/versions/5211/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bau- und Planungsgesetz
 
 (BPG)
 
-Vom 17. November 1999 (Stand 9. Juli 2020)
+Vom 17. November 1999 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -1234,6 +1234,14 @@ In den Zonen 2 und 2a 8 m
 <sup>1</sup> Die in diesem Gesetz umschriebenen Planungsaufgaben sind nach den vom Bund festgelegten Grundsätzen der Raumplanung zu erfüllen.
 
 <sup>2</sup> Insbesondere haben sich alle Planungen und die Projektierung öffentlicher Bauten und Anlagen nach den Zielen und den Planungsgrundsätzen des Bundesgesetzes über die Raumplanung zu richten.
+
+###### § 93a \* Agglomerationsprogramm
+
+<sup>1</sup> Der Kanton erarbeitet ein Agglomerationsprogramm.
+
+<sup>2</sup> Er kann sich dazu mit anderen Kantonen zusammenschliessen oder sich an privat- oder öffentlich-rechtlichen Organisationen beteiligen oder solche gründen, die ein Agglomerationsprogramm erarbeiten.
+
+<sup>3</sup> Das Agglomerationsprogramm wird vom Regierungsrat beschlossen.
 
 ### 6.2. Abschnitt: Richtplanung
 
@@ -2504,6 +2512,7 @@ KB 20.11.1999
 | 13.05.2020 | 09.07.2020 | § 122 Abs. 1<sup>bis</sup> | eingefügt | KB 16.05.2020 |
 | 13.05.2020 | 09.07.2020 | § 122 Abs. 2<sup>bis</sup> | eingefügt | KB 16.05.2020 |
 | 13.05.2020 | 09.07.2020 | § 122 Abs. 3 | geändert | KB 16.05.2020 |
+| 14.10.2020 | 01.01.2021 | § 93a | eingefügt | KB 17.10.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2580,6 +2589,7 @@ KB 20.11.1999
 | § 81 | 14.01.2009 | 01.03.2009 | eingefügt | - |
 | Titel 5.Kapitel.VII. | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 | § 92a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 93a | 14.10.2020 | 01.01.2021 | eingefügt | KB 17.10.2020 |
 | Titel A.II.1.b) | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | § 97 | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | Titel 3.A.II.2. | 20.01.2005 | 06.03.2005 | eingefügt | - |
