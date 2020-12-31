@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.112"
 title: "Verordnung zur Pflegefinanzierung"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/742.112/versions/728/show_as_json"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.112/versions/963/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13518"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zur Pflegefinanzierung
 
 (Pflegefinanzierungsverordnung, PFV)
 
-vom 21.12.2010 (Stand 01.01.2019)
+vom 21.12.2010 (Stand 01.01.2021)
 
 Der Regierungsrat von Nidwalden,
 
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 28j, 28m und 37 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)[^1],
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 28i, 28k, 28m und 37 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)[^1], \*
 
 beschliesst:
 
@@ -50,9 +50,11 @@ beschliesst:
 - 1. die Krankenversicherer und die Leistungserbringer das System Tiers payant vereinbart haben; oder
 - 2. die versicherte Person auf dem Antragsformular den Leistungserbringer mit dem Inkasso der kantonalen Beiträge beauftragt hat.
 
-###### § 4a \* Zuschlagsberechtigte Leistungen
+<sup>3</sup> Einzelvergütungen sind durch diejenige Person, welche die zuschlagsberechtigte Leistung bezahlt hat, beim Amt in Rechnung zu stellen. \*
 
-<sup>1</sup> Zuschlagsberechtigte Leistungen gemäss Art. 28f Abs. 1 Ziff. 2 kKVG[^2] sind:
+###### § 4a \* Zuschlagsberechtigte Leistungen 1. Zuschläge mit Taxen \*
+
+<sup>1</sup> Zuschlagsberechtigte Leistungen, die gestützt auf eine pauschalisierte Taxe vergütet werden, sind: \*
 
 - 1. die Pflege von akut oder chronisch kranken, behinderten und sterbenden Minderjährigen;
 - 2. die Pflegeleistungen bis 30 Minuten (Kurzeinsatz).
@@ -60,6 +62,18 @@ beschliesst:
 <sup>2</sup> Bei ambulanten Pflegeleistungen der Pflegeheime, die als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, wird kein Zuschlag gemäss Abs. 1 Ziff. 2 entrichtet.
 
 <sup>3</sup> Die Direktion führt die zuschlagsberechtigten Leistungen in einer Richtlinie aus.
+
+###### § 4b \* 2. Einzelverfügungen[^2]
+
+<sup>1</sup> Für Kosten für Mittel und Gegenstände besteht ein Anspruch auf eine Einzelvergütung, wenn:
+
+- 1. sie vom Arzt verordnet wurden;
+- 2. sie im Rahmen von Pflegeleistungen der Pflegefachperson oder der Organisation der Krankenpflege und Hilfe zu Hause verwendet wurden;
+- 3. sie eine Produktegruppe gemäss der Mittel- und Gegenstände-Liste[^3] betreffen, deren Produkte in der Regel direkt an der Patien-tin oder am Patienten angebracht oder verwendet werden;
+- 4. mit dem Gesuch um Einzelvergütung die Bezahlung der Kosten glaubhaft gemacht wird; und
+- 5. der Leistungserbringer die Einhaltung der Ziff. 1-3 schriftlich be-stätigt.
+
+<sup>2</sup> Die Direktion bezeichnet die anerkannten Produktegruppen gemäss Abs. 1 Ziff. 3 in einer Richtlinie.
 
 ###### § 5 Pflegeleistungen der Pflegeheime 1. Abrechnung
 
@@ -104,11 +118,13 @@ beschliesst:
 
 <sup>3</sup> Die Abrechnung ist je Monat einzureichen. Das Amt bestimmt die Pflegefachpersonen sowie die Organisationen der Krankenpflege und Hilfe zu Hause, welche die Abrechnung je Kalenderjahr einzureichen haben.
 
+<sup>4</sup> Für Einzelvergütungen für zuschlagsberechtigte Leistungen können die Leistungserbringer mit Zustimmung des Amtes monatlich Sammelabrechnungen für mehrere versicherte Personen einreichen. \*
+
 ###### § 9 2. Entscheid
 
-<sup>1</sup> Das Amt hat je Abrechnung einen Entscheid zu erlassen.
+<sup>1</sup> Das Amt hat je Abrechnung einen formlosen Entscheid zu erlassen. Die versicherte Person kann eine Verfügung verlangen. \*
 
-<sup>2</sup> Es stellt der versicherten Person einen formlosen Entscheid zu. Diese kann den Erlass einer Verfügung verlangen.
+<sup>2</sup> Zu Einzelvergütungen für zuschlagsberechtigte Leistungen werden keine formlosen Entscheide erlassen. Versicherte Personen können zu Einzelvergütungen gestützt auf den formlosen Entscheid gemäss Abs. 1 eine Verfügung verlangen. \*
 
 ###### § 10 3. Auszahlung
 
@@ -117,11 +133,11 @@ beschliesst:
 - 1. die Leistungserbringer; oder
 - 2. die versicherte Person im Falle von § 4 Abs. 1.
 
-<sup>2</sup> An jene Leistungserbringer, die jährlich abrechnen, leistet das Amt quartalsweise Akontozahlungen und eine jährliche Schlusszahlung.
+<sup>2</sup> An jene Leistungserbringer, die jährlich abrechnen, leistet das Amt quartalsweise Akontozahlungen und eine jährliche Schlusszahlung. Einzelvergütungen für zuschlagsberechtigte Leistungen werden monatlich ausbezahlt. \*
 
 ###### § 11 Rückerstattung
 
-<sup>1</sup> Die versicherte Person, die für Pflegeleistungen am selben Pflegetag neben der Kostenbeteiligung gemäss Art. 64 KVG[^3] insgesamt mehr als 20 Prozent des höchsten vom Bundesrat festgelegten Pflegebeitrages bezahlte, hat Anspruch auf Rückerstattung.
+<sup>1</sup> Die versicherte Person, die für Pflegeleistungen am selben Pflegetag neben der Kostenbeteiligung gemäss Art. 64 KVG[^4] insgesamt mehr als 20 Prozent des höchsten vom Bundesrat festgelegten Pflegebeitrages bezahlte, hat Anspruch auf Rückerstattung.
 
 <sup>2</sup> Der Antrag ist mit folgenden Unterlagen beim Amt einzureichen:
 
@@ -131,6 +147,12 @@ beschliesst:
 <sup>3</sup> Das Amt entscheidet über die Rückerstattung. Der Entscheid stützt sich auf die rechtskräftigen Abrechnungen des Krankenversicherers.
 
 <sup>4</sup> Es stellt der versicherten Person einen formlosen Entscheid zu. Diese kann den Erlass einer Verfügung verlangen.
+
+# 1A FESTLEGUNG DER PFLEGETAXE \*
+
+###### § 11a \* Einreichung der Führungsinstrumente und Anträge
+
+<sup>1</sup> Die Leistungserbringer haben ihre Kostenrechnung und Leistungsstatistik sowie allfällige Anträge zur Höhe der Pflegetaxen gemäss Art. 28k kKVG[^5] bis spätestens am 30. April bei der Direktion einzureichen.
 
 # 2 Akut- und Übergangspflege
 
@@ -146,7 +168,7 @@ beschliesst:
 
 ###### § 13 Änderung der Regierungsratsverordnung
 
-<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^4] wird wie folgt geändert: …
+<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^6] wird wie folgt geändert: …
 
 ###### § 14 Inkrafttreten
 
@@ -161,16 +183,40 @@ A 2011, 14
 | 21.12.2010 | 01.01.2011 | Erlass | Erstfassung | A 2011, 14 |
 | 24.09.2018 | 01.01.2019 | § 4a | eingefügt | A 2018, 1662 |
 | 24.09.2018 | 01.01.2019 | § 8 Abs. 1, 3. | geändert | A 2018, 1662 |
+| 14.12.2021 | 01.01.2021 | Ingress | geändert | A 2021, 2299 |
+| 14.12.2021 | 01.01.2021 | § 4 Abs. 3 | eingefügt | A 2021, 2299 |
+| 14.12.2021 | 01.01.2021 | § 4a | Titel geändert | A 2021, 2299 |
+| 14.12.2021 | 01.01.2021 | § 4a Abs. 1 | geändert | A 2021, 2299 |
+| 14.12.2021 | 01.01.2021 | § 4b | eingefügt | A 2021, 2299 |
+| 14.12.2021 | 01.01.2021 | § 8 Abs. 4 | eingefügt | A 2021, 2299 |
+| 14.12.2021 | 01.01.2021 | § 9 Abs. 1 | geändert | A 2021, 2299 |
+| 14.12.2021 | 01.01.2021 | § 9 Abs. 2 | geändert | A 2021, 2299 |
+| 14.12.2021 | 01.01.2021 | § 10 Abs. 2 | geändert | A 2021, 2299 |
+| 14.12.2021 | 01.01.2021 | Titel 1A | eingefügt | A 2021, 2299 |
+| 14.12.2021 | 01.01.2021 | § 11a | eingefügt | A 2021, 2299 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | A 2011, 14 |
+| Ingress | 14.12.2021 | 01.01.2021 | geändert | A 2021, 2299 |
+| § 4 Abs. 3 | 14.12.2021 | 01.01.2021 | eingefügt | A 2021, 2299 |
 | § 4a | 24.09.2018 | 01.01.2019 | eingefügt | A 2018, 1662 |
+| § 4a | 14.12.2021 | 01.01.2021 | Titel geändert | A 2021, 2299 |
+| § 4a Abs. 1 | 14.12.2021 | 01.01.2021 | geändert | A 2021, 2299 |
+| § 4b | 14.12.2021 | 01.01.2021 | eingefügt | A 2021, 2299 |
 | § 8 Abs. 1, 3. | 24.09.2018 | 01.01.2019 | geändert | A 2018, 1662 |
+| § 8 Abs. 4 | 14.12.2021 | 01.01.2021 | eingefügt | A 2021, 2299 |
+| § 9 Abs. 1 | 14.12.2021 | 01.01.2021 | geändert | A 2021, 2299 |
+| § 9 Abs. 2 | 14.12.2021 | 01.01.2021 | geändert | A 2021, 2299 |
+| § 10 Abs. 2 | 14.12.2021 | 01.01.2021 | geändert | A 2021, 2299 |
+| Titel 1A | 14.12.2021 | 01.01.2021 | eingefügt | A 2021, 2299 |
+| § 11a | 14.12.2021 | 01.01.2021 | eingefügt | A 2021, 2299 |
 
 [^1]: NG 742.1
-[^2]: NG 742.1
-[^3]: SR 832.10
-[^4]: NG 152.11
+[^2]: befristet bis 30. September 2021
+[^3]: SR 832.112.31 (Anhang 2)
+[^4]: SR 832.10
+[^5]: NG 742.1
+[^6]: NG 152.11
