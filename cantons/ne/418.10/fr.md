@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.10"
 title: "Loi sur les aides à la formation"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/55983/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/226095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10541"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les aides à la formation (LAF)
 
 Etat au
-er
-1 juillet 2018
+1er janvier 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'accord intercantonal de la Conférence suisse des directeurs cantonaux de
@@ -56,8 +55,8 @@ d'expériences avec les autres cantons, la Confédération et les organes
 nationaux concernés.
 2
 
-Il prête assistance administrative à ces organes dans la mesure où la
-réciprocité lui est assurée.
+Il prête assistance administrative à ces organes dans la mesure où la réciprocité
+lui est assurée.
 3
 
 Lorsque les informations communiquées ne sont pas anonymes, elles sont
@@ -66,19 +65,14 @@ données applicables au cas d'espèce.
 Nature de l'aide
 
 Art. 3 1L'aide à la formation sous forme de prestation financière consiste
-principalement en l'octroi de bourses d'études et d'apprentissage. Elle
-
-o
-
-FO 2013 N 10
-1)
-RSN 418.5
+principalement en l'octroi de bourses d'études et d'apprentissage. Elle comprend
+en outre des bourses de perfectionnement et de reconversion professionnels.
+FO 2013 No 10
+1) RSN 418.5
 
 1
 
 418.10
-comprend en outre des bourses de perfectionnement et de reconversion
-professionnels.
 2
 
 A titre accessoire ou complémentaire, des prêts d'études, d'apprentissage, de
@@ -97,14 +91,14 @@ Information
 Art. 5 Sont chargés d'informer, pendant et après la scolarité obligatoire, les
 élèves, étudiants et apprenants, ainsi que les autres intéressés, au sujet des
 aides à la formation qui peuvent leur être accordées pour leur formation:
-a) le département compétent qui veille à ce que cette information soit
-complète, générale et qui en assure la coordination;
+a) le département compétent qui veille à ce que cette information soit complète,
+générale et qui en assure la coordination;
 b) l'entité compétente en matière d'orientation scolaire et professionnelle, ainsi
 que le service de l'emploi;
-c) les guichets sociaux régionaux, les directions des centres scolaires
-régionaux et des établissements de formation postobligatoire, le secrétariat
-général de l'Université et, s'il y a lieu, les membres du corps enseignant,
-dûment renseignés dans ce domaine.
+c) les guichets sociaux régionaux, les directions des centres scolaires régionaux
+et des établissements de formation postobligatoire, le secrétariat général de
+l'Université et, s'il y a lieu, les membres du corps enseignant, dûment
+renseignés dans ce domaine.
 
 TITRE II
 Aides à la formation
@@ -112,10 +106,10 @@ CHAPITRE PREMIER
 Principes et définitions
 Subsidiarité
 
-Art. 6 L'aide à la formation est allouée dans la mesure où la capacité
-financière de la personne intéressée, celle de ses parents et d'autres
-personnes légalement tenues de subvenir à son entretien ainsi que les
-prestations d'autres tiers sont insuffisantes.
+Art. 6 L'aide à la formation est allouée dans la mesure où la capacité financière
+de la personne intéressée, celle de ses parents et d'autres personnes
+légalement tenues de subvenir à son entretien ainsi que les prestations d'autres
+tiers sont insuffisantes.
 
 Ayants droit
 
@@ -128,22 +122,20 @@ personnes n’ont pas droit à une aide en leur lieu de domicile étranger par
 défaut de compétence;
 c) les personnes de nationalité étrangère bénéficiaires d'un permis
 d'établissement ou les personnes titulaires d'un permis de séjour si elles
-séjournent légalement en Suisse depuis cinq ans ou depuis plus de trois
-ans dans le canton de Neuchâtel;
-d) les personnes domiciliées en Suisse et reconnues par la Suisse comme
-ayant la qualité de réfugiées ainsi que les personnes admises à titre
+séjournent légalement en Suisse depuis cinq ans ou depuis plus de trois ans
+dans le canton de Neuchâtel;
+d) les personnes domiciliées en Suisse et reconnues par la Suisse comme ayant
+la qualité de réfugiées ainsi que les personnes admises à titre provisoire
+domiciliées depuis plus de sept ans en Suisse et trois au moins dans le
+canton de Neuchâtel;
 
 2)
 
 2
 
-er
-
-Teneur selon L du 19 décembre 2017 (FO 2017 N° 51) avec effet au 1 juillet 2018
+Teneur selon L du 19 décembre 2017 (FO 2017 N° 51) avec effet au 1er juillet 2018
 
 418.10
-provisoire domiciliées depuis plus de sept ans en Suisse et trois au moins
-dans le canton de Neuchâtel;
 e) les ressortissantes et ressortissants des Etats membres de l'UE/AELE dans
 la mesure où, conformément à l'accord de libre circulation entre la
 Confédération suisse et la Communauté européenne et ses Etats membres
@@ -162,30 +154,28 @@ Vaut domicile déterminant le droit à une aide:
 
 a) le domicile civil des parents ou le siège de la dernière autorité tutélaire
 compétente, sous réserve de la lettre d;
-b) le canton d'origine, sous réserve de la lettre d, pour les citoyennes et
-citoyens suisses dont les parents ne sont pas domiciliés en Suisse ou qui
-sont établis à l'étranger sans leurs parents;
+b) le canton d'origine, sous réserve de la lettre d, pour les citoyennes et citoyens
+suisses dont les parents ne sont pas domiciliés en Suisse ou qui sont établis
+à l'étranger sans leurs parents;
 c) le domicile civil, sous réserve de la lettre d, pour les personnes réfugiées et
-les personnes apatrides majeures reconnues par la Suisse et dont les
-parents ont leur domicile à l'étranger, ou encore qui sont orphelines; cette
-règle s'applique aux personnes réfugiées pour autant que leur prise en
-charge incombe à un canton signataire de l'accord;
+les personnes apatrides majeures reconnues par la Suisse et dont les parents
+ont leur domicile à l'étranger, ou encore qui sont orphelines; cette règle
+s'applique aux personnes réfugiées pour autant que leur prise en charge
+incombe à un canton signataire de l'accord;
 d) le canton dans lequel les personnes majeures ont élu domicile pendant au
-moins deux ans et où elles ont exercé une activité lucrative garantissant
-leur indépendance financière, après avoir terminé une première formation
-donnant accès à un métier et avant de commencer la formation pour
-laquelle elles sollicitent une bourse ou un prêt d'études.
+moins deux ans et où elles ont exercé une activité lucrative garantissant leur
+indépendance financière, après avoir terminé une première formation
+donnant accès à un métier et avant de commencer la formation pour laquelle
+elles sollicitent une bourse ou un prêt d'études.
 2
 
 Lorsque les parents n'ont pas leur domicile civil dans le même canton, on
-retiendra le domicile civil de celui des deux qui exerce l'autorité parentale, le
-cas échéant le domicile du dernier détenteur de l'autorité parentale, et lorsque
-celle-ci est exercée conjointement, le domicile du parent qui exerce
-principalement la garde de la personne en formation ou de celui qui l'a exercée
-en dernier. Si les parents élisent leur domicile dans des cantons différents
-après la majorité de la personne sollicitant une aide à la formation, on retiendra
-le canton dans lequel est domicilié le parent chez lequel celle-ci réside
-principalement.
+retiendra le domicile civil de celui des deux qui exerce l'autorité parentale, le cas
+échéant le domicile du dernier détenteur de l'autorité parentale, et lorsque celleci est exercée conjointement, le domicile du parent qui exerce principalement la
+garde de la personne en formation ou de celui qui l'a exercée en dernier. Si les
+parents élisent leur domicile dans des cantons différents après la majorité de la
+personne sollicitant une aide à la formation, on retiendra le canton dans lequel
+est domicilié le parent chez lequel celle-ci réside principalement.
 3
 
 S'il y a plusieurs cantons d'origine, on retiendra celui du droit de cité le plus
@@ -198,8 +188,7 @@ Durée du droit
 
 Art. 9 1L'aide à la formation est accordée et renouvelée pour la durée d’une
 année; si la filière de formation dure plusieurs années, l'aide peut être octroyée
-pour deux semestres au plus au-delà de la durée réglementaire de la
-formation.
+pour deux semestres au plus au-delà de la durée réglementaire de la formation.
 2
 
 En cas de changement de filière, le droit à une aide est maintenu en principe
@@ -225,17 +214,17 @@ donne droit.
 
 Des aides peuvent être allouées pour une deuxième formation.
 
-3
-
 La fréquentation d’établissements ou de cours reconnus qui permettent
 d’accéder à un degré plus élevé dans la formation acquise peut donner droit à
 des aides.
+3
+
 4
 
 Des aides peuvent être accordées pour les reconversions professionnelles
-imposées par le marché du travail ou par d’autres raisons de force majeure
-dans la mesure où les frais n’en sont pas couverts par les prestations d’une
-assurance sociale.
+imposées par le marché du travail ou par d’autres raisons de force majeure dans
+la mesure où les frais n’en sont pas couverts par les prestations d’une assurance
+sociale.
 Exercice d'une
 activité
 professionnelle
@@ -250,8 +239,8 @@ mineurs ou des personnes nécessitant des soins, le service militaire, le servic
 civil et le chômage.
 Age limite
 
-Art. 12 1Une bourse d'études est refusée si la personne qui la sollicite est
-âgée de plus de 35 ans au début de sa formation.
+Art. 12 1Une bourse d'études est refusée si la personne qui la sollicite est âgée
+de plus de 35 ans au début de sa formation.
 2
 
 Un prêt d'études peut être accordé si la personne qui le sollicite est âgée de
@@ -273,8 +262,8 @@ reconnu au plan suisse par la Confédération ou par les cantons signataires de
 l'Accord CDIP.
 2
 
-Une formation qui prépare à un diplôme reconnu à l'échelon fédéral ou
-cantonal peut être reconnue par les cantons signataires.
+Une formation qui prépare à un diplôme reconnu à l'échelon fédéral ou cantonal
+peut être reconnue par les cantons signataires.
 3
 
 Le département compétent dresse la liste des autres formations reconnues
@@ -287,17 +276,17 @@ Art. 15 1Les filières de formation et d'études reconnues et donnant droit à u
 aide sont en tous cas les suivantes:
 a) la formation du degré secondaire II ou tertiaire exigée pour exercer la
 profession visée, et
-b) les mesures obligatoires de préparation aux études du degré secondaire II
-et du degré tertiaire, de même que les programmes passerelles et les
-solutions transitoires.
+b) les mesures obligatoires de préparation aux études du degré secondaire II et
+du degré tertiaire, de même que les programmes passerelles et les solutions
+transitoires.
 2
 
 Le droit à une allocation échoit à l'obtention:
 
+a) au degré tertiaire A, d'un bachelor ou d'un master consécutif;
 4
 
 418.10
-a) au degré tertiaire A, d'un bachelor ou d'un master consécutif;
 b) au degré tertiaire B, de l'examen professionnel fédéral, de l'examen
 professionnel fédéral supérieur ou d'un diplôme d'école supérieure.
 3
@@ -319,20 +308,20 @@ formation équivalente.
 3
 
 Si la filière librement choisie d'une formation reconnue n'est pas la meilleure
-marché, un montant approprié peut être déduit. L'aide prend toutefois en
-compte au moins les frais personnels qui auraient également découlé de la
-formation la meilleure marché.
+marché, un montant approprié peut être déduit. L'aide prend toutefois en compte
+au moins les frais personnels qui auraient également découlé de la formation la
+meilleure marché.
 Formations à
 structures
 particulières
 
 Art. 17 1Si les filières d'études comportent des particularités quant à leur
-organisation dans le temps, à la langue de leur enseignement ou à leur
-contenu, il convient d'en tenir dûment compte lors de l'octroi des aides.
+organisation dans le temps, à la langue de leur enseignement ou à leur contenu,
+il convient d'en tenir dûment compte lors de l'octroi des aides.
 2
 
-Il y a lieu de prolonger proportionnellement la durée des études donnant droit
-à une aide lorsque la formation ne peut être suivie qu'à temps partiel pour des
+Il y a lieu de prolonger proportionnellement la durée des études donnant droit à
+une aide lorsque la formation ne peut être suivie qu'à temps partiel pour des
 raisons sociales, familiales ou de santé.
 
 CHAPITRE 3
@@ -355,10 +344,10 @@ ses charges, de ses prestations propres exigibles, ainsi que de celles de tiers,
 
 La situation de ces tiers peut être appréciée séparément pour l'établissement
 de leur disponible et de leur prestation exigible.
-3
-
 La loi sur l’harmonisation et la coordination des prestations sociales
 (LHaCoPS), du 23 février 20053) est applicable.
+3
+
 Appréciation de la Art. 20 1Le Conseil d'Etat détermine les conditions auxquelles une prestation
 situation
 est exigible des tiers, la coordination et le calcul de cette prestation.
@@ -367,8 +356,12 @@ conditions et mode 2Il tient compte d'une prestation réduite des parents,
 de calcul
 
 a) lorsque le requérant a atteint l'âge de 25 ans, ou
-b) lorsqu'il a déjà terminé une première formation donnant accès à un métier
-et a été financièrement indépendant pendant deux ans.
+b) lorsqu'il a déjà terminé une première formation donnant accès à un métier et
+a été financièrement indépendant pendant deux ans.
+3
+
+Il détermine les charges à prendre en compte et peut fixer des forfaits ou des
+charges maximales admissibles.
 
 3)
 
@@ -377,10 +370,6 @@ RSN 831.4
 5
 
 418.10
-3
-
-Il détermine les charges à prendre en compte et peut fixer des forfaits ou des
-charges maximales admissibles.
 Montant maximal
 d'une aide
 complète
@@ -448,8 +437,8 @@ Art. 25 1Le Conseil d'Etat désigne les autorités compétentes pour l'applicati
 de la présente loi.
 2
 
-La LHaCoPS s'applique notamment à la procédure, à l'instruction et à
-l'échange d'informations.
+La LHaCoPS s'applique notamment à la procédure, à l'instruction et à l'échange
+d'informations.
 Demande
 
 Art. 26 1Chaque demande d'aide à la formation est présentée par écrit à
@@ -457,21 +446,19 @@ l'autorité compétente. Elle est accompagnée de tous les documents requis et
 comporte toutes les indications nécessaires à son examen.
 2
 
-Le renouvellement de l'aide à la formation fait également l'objet d'une
-demande.
+Le renouvellement de l'aide à la formation fait également l'objet d'une demande.
+
+3
+
+La demande du requérant majeur financièrement dépendant de ses parents est
+présumée connue d’eux.
+Plan de versement
 
 6
 
 418.10
-3
-
-La demande du requérant majeur financièrement dépendant de ses parents
-est présumée connue d’eux.
-Plan de versement Art. 27
-
-Le paiement de l'aide à la formation s'effectue en principe par
+Art. 27 Le paiement de l'aide à la formation s'effectue en principe par
 acomptes.
-
 Modifications
 ultérieures
 
@@ -496,8 +483,8 @@ recours, dans un délai de trente jours, auprès du département désigné par l
 Conseil d'Etat, puis, dans le même délai, auprès du Tribunal cantonal.
 2
 
-La procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19794).
+La procédure est régie par la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 19794).
 Contraventions
 
 Art. 30a5)
@@ -508,15 +495,20 @@ Celui qui, intentionnellement ou par négligence:
 
 a) aura fait, oralement ou par écrit, une déclaration inexacte ou incomplète en
 vue d'obtenir ou de faire obtenir à un tiers une aide;
-b) aura omis, alors qu'il était au bénéfice d'une telle aide, de signaler à
-l'autorité un changement de situation pouvant entraîner la modification de
-l'aide;
+b) aura omis, alors qu'il était au bénéfice d'une telle aide, de signaler à l'autorité
+un changement de situation pouvant entraîner la modification de l'aide;
 c) aura, plus généralement, contrevenu à la présente loi ou à ses dispositions
 d'exécution;
 sera passible de l'amende jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
+
+Procédure
+
+Art. 30b6) L’office a qualité de partie, avec tous les droits rattachés à cette
+qualité, dans toute procédure pénale traitant d’infractions liées à des subsides
+touchés indûment.
 
 CHAPITRE 6
 Obligations du requérant et de l'autorité compétente
@@ -533,29 +525,30 @@ familiale, notamment concernant les études, l'état civil, le domicile, la situ
 financière du bénéficiaire et de sa famille.
 3
 
-Il fournit également, à la demande de l'autorité compétente, qui en fixe le
-genre, l'étendue et la fréquence, un rapport d'études périodique.
+Il fournit également, à la demande de l'autorité compétente, qui en fixe le genre,
+l'étendue et la fréquence, un rapport d'études périodique.
 
 4)
 5)
+6)
 
 RSN 152.130
-er
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 
 7
 
 418.10
 Contrôles
 
-Art. 31a6) 1L’autorité compétente peut charger le service désigné par le
-Conseil d'Etat d'effectuer des contrôles portant sur les conditions d'octroi des
-aides à la formation, sur la conformité de l'utilisation de celles-ci ou sur les
-conditions d’un remboursement des aides fournies au sens de la présente loi.
-2
-
+Art. 31a7) 1L’autorité compétente peut charger le service désigné par le Conseil
+d'Etat d'effectuer des contrôles portant sur les conditions d'octroi des aides à la
+formation, sur la conformité de l'utilisation de celles-ci ou sur les conditions d’un
+remboursement des aides fournies au sens de la présente loi.
 L’autorité et le service chargé des contrôles procèdent à des échanges
 d'informations relatifs aux dossiers concernés.
+2
+
 3
 
 Les résultats des contrôles sont consignés dans un rapport que le service
@@ -569,6 +562,19 @@ judiciaire.
 
 Le Conseil d'Etat arrête les conditions et les modalités d'exécution des
 contrôles.
+Suspension
+
+Art. 31b8) 1L’office peut suspendre ou modifier les aides à la formation lorsque
+les contrôles effectués révèlent que les conditions d’octroi ne sont pas réunies
+et qu’ils donnent lieu à une dénonciation pénale.
+La suspension est directement exécutoire. Un éventuel recours n’a pas d’effet
+suspensif.
+2
+
+Le droit aux prestations est réexaminé lorsqu’une décision définitive est rendue
+suite à la dénonciation pénale.
+3
+
 Devoir de réserve
 et de discrétion
 
@@ -595,36 +601,37 @@ Refus, suspension
 ou non
 renouvellement
 
-Art. 33 L'aide à la formation peut être refusée, suspendue ou non renouvelée
+Art. 339) L'aide à la formation peut être refusée, suspendue ou non renouvelée
 notamment dans les cas suivants:
-a) fraude ou erreur dans les renseignements fournis;
+a) fraude ou erreur dans les renseignements fournis, y compris dans les cas
+prévus à l’article 31b, alinéa 1, de la présente loi;
 b) non présentation du rapport d'études prévu à l'article 31, alinéa 3, de la
 présente loi;
 c) non inscription aux cours ou fréquentation insuffisante des cours;
+7)
+8)
+9)
+
+8
+
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+
+418.10
 d) retard injustifié dans la présentation aux examens;
 e) erreur de l'autorité compétente en matière d'aides à la formation;
 f) en cas d'échec répété aux mêmes examens;
 g) en cas de rupture du contrat d'apprentissage.
-
 Restitution
 
 Art. 34 1Lorsque des prestations ont été touchées indûment, l'autorité
 compétente en matière d'aides à la formation en exige le remboursement dans
 un délai de cinq ans après le dernier versement.
-
-6)
-
-8
-
-er
-
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-
-418.10
 2
 
-Il est renoncé à la restitution en tout ou partie lorsque l'intéressé était de
-bonne foi et que cette mesure le mettrait dans une situation difficile.
+Il est renoncé à la restitution en tout ou partie lorsque l'intéressé était de bonne
+foi et que cette mesure le mettrait dans une situation difficile.
 
 TITRE III
 Dispositions financières
@@ -633,35 +640,35 @@ dépenses entre
 l'Etat et les
 communes
 
-Art. 357) 1Le montant total net des bourses accordées est supporté à raison
+Art. 3510) 1Le montant total net des bourses accordées est supporté à raison
 de 60% par l'Etat et de 40% par l'ensemble des communes.
 2
 
 Abrogé.
 
 Répartition des
-Art. 35a8) La part incombant
+Art. 35a11) La part incombant
 dépenses entre les fonction de la population.
 communes
 Modalités
 
 aux communes est répartie entre elles en
 
-Art. 35b9) Le Conseil d'Etat fixe les modalités du versement de la part des
+Art. 35b12) Le Conseil d'Etat fixe les modalités du versement de la part des
 communes à l'Etat.
 
 TITRE IV
 Dispositions d'exécution, transitoire et finales
 Exécution
 
-Art. 36 Le Conseil d'Etat arrête les dispositions nécessaires à l'exécution de
-la présente loi.
+Art. 36 Le Conseil d'Etat arrête les dispositions nécessaires à l'exécution de la
+présente loi.
 
 Disposition
 transitoire
 
-Art. 37 1L'ancien droit reste applicable à l'octroi d'aides relatives à des
-périodes de formation antérieures à l'entrée en vigueur du nouveau droit.
+Art. 37 1L'ancien droit reste applicable à l'octroi d'aides relatives à des périodes
+de formation antérieures à l'entrée en vigueur du nouveau droit.
 2
 
 Les procédures de recours pendantes sont régies par l'ancien droit.
@@ -672,24 +679,36 @@ transitoire relative
 du 19 décembre
 2017
 
-Art. 37a10) L’article 7, lettre b n’est pas applicable aux personnes qui
-bénéficient d’une aide à la formation au moment de son entrée en vigueur et
-ce jusqu’à la fin de la formation en cours.
+Art. 37a13) L’article 7, lettre b n’est pas applicable aux personnes qui
+bénéficient d’une aide à la formation au moment de son entrée en vigueur et ce
+jusqu’à la fin de la formation en cours.
 
 Abrogation
 et modification du
 droit en vigueur
 
-Art. 38 1La loi sur les bourses d'études et de formation, du 1er février 199411),
+Art. 38 1La loi sur les bourses d'études et de formation, du 1er février 199414),
 est abrogée.
 2
 
 Sont remplacés par le terme "loi sur les aides à la formation", le terme "loi sur
-les bourses" figurant à l'article 2, alinéa 5, de la loi sur le fonds pour la
-formation et le perfectionnement professionnels, du 17 août 199912), et le
-terme "loi sur les bourses d'études et d'apprentissage" aux articles 2, lettre b,
-4, alinéa 1, et 7 du décret sur le fonds pour l'encouragement des études et de
-la formation professionnelle, du 3 février 199313).
+les bourses" figurant à l'article 2, alinéa 5, de la loi sur le fonds pour la formation
+10)
+
+Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
+12) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
+13) Introduit par L du 19 décembre 2017 (FO 2017 N° 51) avec effet au 1er juillet 2018
+14) FO 1994 N° 12
+11)
+
+9
+
+418.10
+et le perfectionnement professionnels, du 17 août 199915), et le terme "loi sur les
+bourses d'études et d'apprentissage" aux articles 2, lettre b, 4, alinéa 1, et 7 du
+décret sur le fonds pour l'encouragement des études et de la formation
+professionnelle, du 3 février 199316).
 Entrée en vigueur
 
 Art. 39
@@ -702,32 +721,14 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
 fixe la date de son entrée en vigueur.
-7)
-
-er
-
-Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
-9)
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
-10)
-er
-Introduit par L du 19 décembre 2017 (FO 2017 N° 51) avec effet au 1 juillet 2018
-11)
-FO 1994 N° 12
-12)
-RSN 414.111
-13)
-RSN 418.11
-8)
-
-9
-
-418.10
 
 Loi promulguée par le Conseil d'Etat en date du 8 avril 2013.
 L'entrée en vigueur est fixée avec effet au 1er juillet 2013.
 
+15)
+16)
+
 10
+
+RSN 414.111
+RSN 418.11
