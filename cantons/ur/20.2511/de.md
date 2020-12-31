@@ -1,457 +1,249 @@
 ---
 jurisdiction: "UR"
 number: "20.2511"
-title: "GESETZ über die Familienzulagen"
+title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/89972/de"
+version: "2021-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.2511/versions/969/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18137"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.2511
-GESETZ
-über die Familienzulagen (FZG)
-(vom 28. September 20081; Stand am 1. Januar 2013)
+
+Gesetz<br>über die Familienzulagen
+
+(FZG)
+
+Vom 28.09.2008 (Stand 01.01.2021)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 24 Buchstabe b der Kantonsverfassung (KV)2 und in
-Ausführung des Bundesgesetzes vom 24. März 2006 über die Familienzulagen (FamZG)3,
+
+gestützt auf Artikel 24 Buchstabe b der Kantonsverfassung (KV, RB 1.1101) und in Ausführung des Bundesgesetzes vom 24. März 2006 über die Familienzulagen (FamZG, SR 836.2),
+
 beschliesst:
-1. Kapitel:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Gesetz regelt:
 
-Dieses Gesetz regelt:
-a) die Arten und Höhe der Familienzulagen;
-b) die Zuständigkeiten und die Organisation;
-c) die Finanzierung der Aufwendungen und den Lastenausgleich.
-Artikel 2
+- a) die Arten und Höhe der Familienzulagen
+- b) die Zuständigkeiten und die Organisation
+- c) die Finanzierung der Aufwendungen und den Lastenausgleich
 
-Mitwirkung und Amtshilfe
+###### Artikel 2 Mitwirkung und Amtshilfe
 
-1 Die diesem Gesetz unterstellten Personen, die Arbeitgebenden, die
+<sup>1</sup> Die diesem Gesetz unterstellten Personen, die Arbeitgebenden, die Selbstständigerwerbenden, die Verwaltungs- und Rechtspflegeorgane, insbesondere die zuständigen Steuer- und Gemeindebehörden, sind verpflichtet, den zuständigen Organen unentgeltlich die Auskünfte zu erteilen und die verlangten Unterlagen einzureichen, die für den Vollzug dieses Gesetzes erforderlich sind. Daten können den zuständigen Organen elektronisch zur Verfügung gestellt werden oder von diesen beim Dateninhabenden abgerufen werden. \*
 
-Selbstständigerwerbenden, die Verwaltungs- und Rechtspflegeorgane,
-insbesondere die zuständigen Steuer- und Gemeindebehörden, sind
-verpflichtet, den zuständigen Organen unentgeltlich die Auskünfte zu
-erteilen und die verlangten Unterlagen einzureichen, die für den Vollzug
-dieses Gesetzes erforderlich sind. Daten können den zuständigen Organen
-elektronisch zur Verfügung gestellt werden oder von diesen beim Dateninhabenden abgerufen werden.4
+<sup>2</sup> Ausbildungs- und Lehrstätten sowie Schulträger haben den Familienausgleichskassen auf Anfrage hin unentgeltlich Auskünfte über die Art und Dauer der Ausbildung von bezugsberechtigten Personen zu erteilen.
 
-AB vom 6. Juni 2008
-RB 1.1101
-3
-SR 836.2
-4
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-1
-2
+###### Artikel 3 Schweigepflicht
 
-1
+<sup>1</sup> Die im Rahmen dieses Gesetzes tätigen Personen sind zur Verschwiegenheit verpflichtet.
 
-20.2511
-2 Ausbildungs- und Lehrstätten sowie Schulträger haben den Familienaus-
+<sup>2</sup> Die Familienausgleichskassen sind befugt, den Steuerbehörden im Einzelfall Auskunft über die Leistungen zu erteilen.
 
-gleichskassen auf Anfrage hin unentgeltlich Auskünfte über die Art und
-Dauer der Ausbildung von bezugsberechtigten Personen zu erteilen.
-Artikel 3
+# 2 Unterstellung
 
-Schweigepflicht
+###### Artikel 4 Anwendbare Familienzulagenordnung
 
-1 Die im Rahmen dieses Gesetzes tätigen Personen sind zur Verschwiegen-
+<sup>1</sup> Die Unterstellung unter dieses Gesetz richtet sich nach dem Bundesrecht (Artikel 11 FamZG).
 
-heit verpflichtet.
+<sup>2</sup> Die Familienausgleichskasse Uri kann mit anderen Kantonen oder mit ausserkantonalen Familienausgleichskassen für die Unterstellung von Zweigniederlassungen abweichende Regelungen vereinbaren.
 
-2 Die Familienausgleichskassen sind befugt, den Steuerbehörden im Einzel-
+###### Artikel 5 \* Kassenzugehörigkeit
 
-fall Auskunft über die Leistungen zu erteilen.
-2. Kapitel:
+<sup>1</sup> Der Familienausgleichskasse Uri werden alle Arbeitgebenden und Selbstständigerwerbenden angeschlossen, die nicht einer anderen von einer AHV-Ausgleichskasse geführten Familienausgleichskasse angehören. Nichterwerbstätige und Arbeitnehmende nicht beitragspflichtiger Arbeitgebender werden der Familienausgleichskasse Uri angeschlossen.
 
-UNTERSTELLUNG
+<sup>2</sup> Arbeitgebende und Selbstständigerwerbende können sich der Familienausgleichskasse Uri nicht anschliessen, wenn sie Mitglied einer AHV-Ausgleichskasse sind, die eine Familienausgleichskasse im Kanton Uri führt. Vorbehalten bleibt Absatz 3.
 
-Artikel 4
+<sup>3</sup> Gemeinwesen sowie öffentliche Verwaltungen, Betriebe, Anstalten und übrige Körperschaften des öffentlichen Rechts werden der Familienausgleichskasse Uri angeschlossen.
 
-Anwendbare Familienzulagenordnung
+# 3 Familienzulagen
 
-1 Die Unterstellung unter dieses Gesetz richtet sich nach dem Bundesrecht 5.
-2 Die Familienausgleichskasse Uri kann mit anderen Kantonen oder mit
+###### Artikel 6 Arten und Höhe
 
-ausserkantonalen Familienausgleichskassen für die Unterstellung von
-Zweigniederlassungen abweichende Regelungen vereinbaren.
-Artikel 56
+<sup>1</sup> Dieses Gesetz kennt folgende Familienzulagen:
 
-Kassenzugehörigkeit
+- a) Kinderzulage
+- b) Ausbildungszulage
+- c) Geburtszulage
+- d) Adoptionszulage im Rahmen von Artikel 3 Absatz 3 FamZG
 
-1 Der Familienausgleichskasse Uri werden alle Arbeitgebenden und Selbst-
+<sup>2</sup> Kinder- und Ausbildungszulagen werden während der in Artikel 3 Absatz 1 FamZG definierten Dauer monatlich, Geburts- und Adoptionszulagen einmalig pro bezugsberechtigte Person ausgerichtet.
 
-ständigerwerbenden angeschlossen, die nicht einer anderen von einer AHVAusgleichskasse geführten Familienausgleichskasse angehören. Nichterwerbstätige und Arbeitnehmende nicht beitragspflichtiger Arbeitgebender
-werden der Familienausgleichskasse Uri angeschlossen.
-2 Arbeitgebende und Selbstständigerwerbende können sich der Familien-
+<sup>3</sup> Die Kinderzulagen betragen 240 Franken, die Ausbildungszulagen 290 Franken pro Monat. \*
 
-ausgleichskasse Uri nicht anschliessen, wenn sie Mitglied einer AHVAusgleichskasse sind, die eine Familienausgleichskasse im Kanton Uri
-führt. Vorbehalten bleibt Absatz 3.
+<sup>4</sup> Die Höhe der Geburts- und Adoptionszulagen beträgt das Fünffache einer monatlichen Kinderzulage.
 
-3 Gemeinwesen sowie öffentliche Verwaltungen, Betriebe, Anstalten und
+# 4 Organisation
 
-übrige Körperschaften des öffentlichen Rechts werden der Familienausgleichskasse Uri angeschlossen.
+###### Artikel 7 \* Familienausgleichskasse Uri
 
-Artikel 11 FamZG
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-5
-6
+<sup>1</sup> Unter dem Namen «Familienausgleichskasse Uri» besteht eine kantonale Familienausgleichskasse als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Altdorf. Der Ausgleichskasse Uri obliegt die Geschäftsführung der Familienausgleichskasse.
 
-2
+<sup>2</sup> Die Organe der Ausgleichskasse Uri handeln bei der Erfüllung der Aufgaben aus diesem Gesetz als Organe und unter dem Namen der Familienausgleichskasse Uri. Die Verordnung über die Sozialversicherungsstelle Uri (RB 20.2411) ist sinngemäss anwendbar, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält.
 
-20.2511
-3. Kapitel:
+<sup>3</sup> Die Familienausgleichskasse Uri kontrolliert die Unterstellung der Arbeitgebenden und Selbstständigerwerbenden. Sie ist Verbindungsstelle bei internationalen Verhältnissen.
 
-FAMILIENZULAGEN
+<sup>4</sup> Die Familienausgleichskasse Uri kann AHV-Ausgleichskassen als Abrechnungsstellen anerkennen, sofern sie nicht bereits eine Familienausgleichskasse im Kanton Uri führen.
 
-Artikel 6
+###### Artikel 8 \* Andere Familienausgleichskassen
 
-Arten und Höhe
+<sup>1</sup> Andere Familienausgleichskassen im Sinne von Artikel 5 Absatz 1 sind die von den AHV-Ausgleichskassen geführten Familienausgleichskassen.
 
-1 Dieses Gesetz kennt folgende Familienzulagen:
+###### Artikel 9 Steuerbefreiung
 
-a) Kinderzulage;
-b) Ausbildungszulage;
-c) Geburtszulage;
-d) Adoptionszulage im Rahmen von Artikel 3 Absatz 3 FamZG.
-2 Kinder- und Ausbildungszulagen werden während der in Artikel 3 Absatz 1
+<sup>1</sup> Die im Kanton Uri tätigen Familienausgleichskassen sind von den kantonalen und kommunalen Steuern befreit.
 
-FamZG definierten Dauer monatlich, Geburts- und Adoptionszulagen
-einmalig pro bezugsberechtigte Person ausgerichtet.
+###### Artikel 10 Aufgaben der Familienausgleichskassen
 
-3 Die Kinder- und Ausbildungszulagen entsprechen den Ansätzen gemäss
+<sup>1</sup> Die Familienausgleichskassen haben dieses Gesetz durchzuführen, namentlich haben sie die Familienzulagen auszuzahlen und die Beiträge einzuziehen.
 
-Artikel 5 FamZG. Der Landrat kann in einer Verordnung höhere Zulagen
-vorsehen.
+<sup>2</sup> Die Familienausgleichskassen stellen dem Regierungsrat als Aufsichtsbehörde Jahresrechnungen, Statistiken und andere Unterlagen unentgeltlich zur Verfügung, soweit diese sie zur Erfüllung ihrer Aufgaben benötigt.
 
-4 Die Höhe der Geburts- und Adoptionszulagen beträgt das Fünffache einer
+###### Artikel 11 \* Meldung der AHV-pflichtigen Einkommen
 
-monatlichen Kinderzulage.
-4. Kapitel:
+<sup>1</sup> Die diesem Gesetz unterstellten Arbeitgebenden melden die AHVpflichtigen Löhne, entrichten die Beiträge und zahlen die Leistungen nach den Weisungen der Familienausgleichskassen den Berechtigten aus. Sie eröffnen den Entscheid den Arbeitnehmerinnen und Arbeitnehmern.
 
-ORGANISATION
+<sup>2</sup> Die Steuerbehörden ermitteln die AHV-pflichtigen Einkommen der Selbstständigerwerbenden nach der AHV-Gesetzgebung[^1] und melden sie den Familienausgleichskassen.
 
-Artikel 77
+###### Artikel 12 Kontrolle
 
-Familienausgleichskasse Uri
+<sup>1</sup> Eine externe Revisionsstelle kontrolliert die Familienausgleichskassen jährlich. Sie äussert sich in ihrem Bericht auch dazu, ob die Angaben zum Lastenausgleich richtig sind.
 
-1 Unter dem Namen «Familienausgleichskasse Uri» besteht eine kantonale
+<sup>2</sup> Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind periodisch darauf hin zu prüfen, ob sie die gesetzlichen Vorschriften einhalten.
 
-Familienausgleichskasse als öffentlich-rechtliche Anstalt mit eigener
-Rechtspersönlichkeit und Sitz in Altdorf. Der Ausgleichskasse Uri obliegt die
-Geschäftsführung der Familienausgleichskasse.
-2 Die Organe der Ausgleichskasse Uri handeln bei der Erfüllung der
+###### Artikel 13 \* Aufsicht
 
-Aufgaben aus diesem Gesetz als Organe und unter dem Namen der Familienausgleichskasse Uri. Die Verordnung über die Sozialversicherungsstelle
-Uri8 ist sinngemäss anwendbar, soweit das vorliegende Gesetz keine
-besonderen Bestimmungen enthält.
-3 Die Familienausgleichskasse Uri kontrolliert die Unterstellung der Arbeit-
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Familienausgleichskassen aus und erlässt Bestimmungen zur Revision der Familienausgleichskassen. Er kann damit die Fachkommission über die Ausgleichskasse Uri beauftragen.
 
-gebenden und Selbstständigerwerbenden. Sie ist Verbindungsstelle bei
-internationalen Verhältnissen.
-4 Die Familienausgleichskasse Uri kann AHV-Ausgleichskassen als
+<sup>2</sup> Die Fachkommission über die Ausgleichskasse Uri:
 
-Abrechnungsstellen anerkennen, sofern sie nicht bereits eine Familienausgleichskasse im Kanton Uri führen.
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-8
-RB 20.2411
-7
+- a) genehmigt die Jahresrechnung und den Geschäftsbericht der Familienausgleichskasse Uri
+- b) registriert die von den AHV-Ausgleichskassen im Kanton geführten Familienausgleichskassen
+- c) kann Familienausgleichskassen, die ihre Aufgaben trotz Mahnung nicht ordnungsgemäss wahrnehmen, ihre Tätigkeit auf dem Kantonsgebiet untersagen
 
-3
+<sup>3</sup> Die Familienausgleichskasse Uri führt die Geschäftsstelle der Fachkommission. Der Kanton vergütet ihr die entsprechenden Aufwendungen.
 
-20.2511
-Artikel 89
+# 5 Finanzierung
 
-Andere Familienausgleichskassen
+###### Artikel 14 \* Beiträge der Arbeitgebenden und Selbstständigerwerbenden
 
-Andere Familienausgleichskassen im Sinne von Artikel 5 Absatz 1 sind die
-von den AHV-Ausgleichskassen geführten Familienausgleichskassen.
-Artikel 9
+<sup>1</sup> Unter Berücksichtigung von Artikel 16 Absatz 4 FamZG erheben die Familienausgleichskassen bei den ihr angeschlossenen Arbeitgebenden und Selbstständigerwerbenden je einen prozentualen Beitrag auf den AHV-pflichtigen Einkommen, um ihre Aufwendungen zu decken.
 
-Steuerbefreiung
+<sup>2</sup> Die Familienausgleichskassen legen die Höhe der Beitragssätze fest. Sie berücksichtigen dabei ihren Bedarf für die Familienzulagen, für die Äufnung der Schwankungsreserven, für die Deckung der Verwaltungskosten sowie für allfällige Zahlungen an den Lastenausgleich.
 
-Die im Kanton Uri tätigen Familienausgleichskassen sind von den kantonalen und kommunalen Steuern befreit.
-Artikel 10
+<sup>3</sup> Der Regierungsrat legt die Beitragssätze für die Familienausgleichskasse Uri fest.
 
-Aufgaben der Familienausgleichskassen
+###### Artikel 15 \* Beitrag der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender
 
-1 Die Familienausgleichskassen haben dieses Gesetz durchzuführen,
+<sup>1</sup> Arbeitnehmende nicht beitragspflichtiger Arbeitgebender entrichten den Beitrag, der für die Arbeitgebenden gilt.
 
-namentlich haben sie die Familienzulagen auszuzahlen und die Beiträge
-einzuziehen.
-2 Die Familienausgleichskassen stellen dem Regierungsrat als Aufsichtsbe-
+###### Artikel 16 Beitrag für Nichterwerbstätige
 
-hörde Jahresrechnungen, Statistiken und andere Unterlagen unentgeltlich
-zur Verfügung, soweit diese sie zur Erfüllung ihrer Aufgaben benötigt.
-Artikel 1110
+<sup>1</sup> Die von der Familienausgleichskasse Uri ausgerichteten Zulagen für Nichterwerbstätige werden durch den Kanton finanziert.
 
-Meldung der AHV-pflichtigen Einkommen
+<sup>2</sup> Die Durchführungskosten trägt der Kanton.
 
-1 Die diesem Gesetz unterstellten Arbeitgebenden melden die
+###### Artikel 17 Verwendung der Beiträge
 
-AHVpflichtigen Löhne, entrichten die Beiträge und zahlen die Leistungen
-nach den Weisungen der Familienausgleichskassen den Berechtigten aus.
-Sie eröffnen den Entscheid den Arbeitnehmerinnen und Arbeitnehmern.
-2 Die Steuerbehörden ermitteln die AHV-pflichtigen Einkommen der Selbst-
+<sup>1</sup> Die nach Artikel 14 und 15 erhobenen Beiträge sowie die Erträge aus Geldanlagen dürfen nur zur Finanzierung der Familienzulagen, zur Äufnung von Schwankungsreserven, zur Deckung der Verwaltungskosten und für allfällige Zahlungen an den Lastenausgleich verwendet werden.
 
-ständigerwerbenden nach der AHV-Gesetzgebung 11 und melden sie den
-Familienausgleichskassen.
-Artikel 12
+<sup>2</sup> Die Revisionsstelle der jeweiligen Familienausgleichskasse hat zu überprüfen, ob für die Durchführung des Gesetzes nur tatsächliche und angemessene Verwaltungskosten abgerechnet werden.
 
-Kontrolle
+<sup>3</sup> Gibt eine Familienausgleichskasse ihre Tätigkeit auf dem Kantonsgebiet auf, fällt ihr Vermögen entsprechend der Beitragsleistungen nach diesem Gesetz anteilsmässig an die Familienkassen, welche die Mitglieder übernehmen.
 
-1 Eine externe Revisionsstelle kontrolliert die Familienausgleichskassen
+###### Artikel 18 \* Schwankungsreserven
 
-jährlich. Sie äussert sich in ihrem Bericht auch dazu, ob die Angaben zum
-Lastenausgleich richtig sind.
-2 Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind
+<sup>1</sup> Die Familienausgleichskasse Uri äufnet zur Sicherung der Zulagenansprüche der Arbeitnehmenden und der Selbstständigerwerbenden je eine Schwankungsreserve.
 
-periodisch darauf hin zu prüfen, ob sie die gesetzlichen Vorschriften
-einhalten.
+<sup>2</sup> Übersteigt eine Schwankungsreserve 80 Prozent eines Jahresaufwands oder sinkt die Reserve auf unter 30 Prozent eines Jahresaufwands, muss der Regierungsrat den betreffenden Beitragssatz senken oder erhöhen.
 
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-10
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-11
-Artikel 9 Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG;
-SR831.10)
-9
+###### Artikel 19 \* Lastenausgleich: Grundsatz
 
-4
+<sup>1</sup> Zur Stärkung der Solidarität unter den Arbeitgebenden der im Kanton tätigen Familienausgleichskassen und zur Vermeidung von Risikoselektionen, beteiligen sich alle diesem Gesetz unterstellten Familienausgleichskassen an einem Lastenausgleich.
 
-20.2511
-Artikel 1312
+###### Artikel 20 Lastenausgleich: Berechnungsgrundlagen
 
-Aufsicht
+<sup>1</sup> Um den Lastenausgleich zu berechnen, werden die im Kanton Uri abgerechnete beitragspflichtige jährliche Lohnsumme und die im Kanton Uri im Rahmen dieses Gesetzes jährlich ausgerichteten Familienzulagen für Arbeitnehmende berücksichtigt.
 
-1 Der Regierungsrat übt die Aufsicht über die Familienausgleichskassen aus
+<sup>2</sup> Aus dem Quotienten der jährlich geleisteten Familienzulagen und der beitragspflichtigen jährlichen Lohnsumme wird der auf die dritte Stelle auf- oder abgerundete Beitragssatz bestimmt.
 
-und erlässt Bestimmungen zur Revision der Familienausgleichskassen. Er
-kann damit die Fachkommission über die Ausgleichskasse Uri beauftragen.
-2 Die Fachkommission über die Ausgleichskasse Uri:
+<sup>3</sup> Dieser Beitragssatz wird mit der beitragspflichtigen Lohnsumme jeder Familienausgleichskasse multipliziert.
 
-a) genehmigt die Jahresrechnung und den Geschäftsbericht der Familienausgleichskasse Uri;
-b) registriert die von den AHV-Ausgleichskassen im Kanton geführten
-Familienausgleichskassen;
-c) kann Familienausgleichskassen, die ihre Aufgaben trotz Mahnung nicht
-ordnungsgemäss wahrnehmen, ihre Tätigkeit auf dem Kantonsgebiet
-untersagen.
-3 Die Familienausgleichskasse Uri führt die Geschäftsstelle der Fachkom-
+###### Artikel 21 Lastenausgleich: Ausgleich und Verfahren
 
-mission. Der Kanton vergütet ihr die entsprechenden Aufwendungen.
-5. Kapitel:
+<sup>1</sup> Die Differenz zwischen der nach Artikel 20 Absatz 3 berechneten Familienzulagen und den von der jeweiligen Ausgleichskasse ausgerichteten Zulage ist in den Lastenausgleich einzubezahlen bzw. wird der Familienausgleichskasse über den Lastenausgleich ausgerichtet.
 
-FINANZIERUNG
+<sup>2</sup> Die Familienausgleichskasse Uri rechnet mit den Familienausgleichskassen ab. Diese haben ihr bis spätestens 30. Juni des folgenden Jahres die durch ihre Revisionsstellen bestätigten Angaben über die Lohnsummen sowie die ausbezahlten Zulagen auszuweisen. \*
 
-Artikel 1413
+<sup>3</sup> Die Zahlungen in den Lastenausgleich werden 30 Tage nach der Rechnungsstellung fällig. Auf verspäteten Zahlungen wird ein Verzugszins nach Artikel 26 ATSG (SR 830.1) und Artikel 41<sup>bis</sup> und 42 AHVV (SR 831.101) erhoben.
 
-Beiträge der Arbeitgebenden
-und Selbstständigerwerbenden
+# 6 Schlussbestimmungen
 
-1 Unter Berücksichtigung von Artikel 16 Absatz 4 FamZG erheben die Fami-
+###### Artikel 22 Anwendbarkeit der AHV-Gesetzgebung
 
-lienausgleichskassen bei den ihr angeschlossenen Arbeitgebenden und
-Selbstständigerwerbenden je einen prozentualen Beitrag auf den AHVpflichtigen Einkommen, um ihre Aufwendungen zu decken.
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, gelten sinngemäss die Bestimmungen des AHVG (SR 831.10), insbesondere für Beiträge, Rückerstattungen, Nachzahlungen, Verzugszinsen, Verrechnungen von Beitragsforderungen mit Zulagenzahlungen, Verjährungen, Meldungen der Steuerbehörden, Auskünfte und Mitwirkungspflichten, Arbeitgebendenhaftung und Schadenersatz, Kassenzugehörigkeit, Kassenwechsel, Kassenrevisionen und Arbeitgebendenkontrollen, Kassenhaftung und Schweigepflicht.
 
-2 Die Familienausgleichskassen legen die Höhe der Beitragssätze fest. Sie
+<sup>2</sup> Die in den Artikel 87–91 AHVG (SR 831.10) normierten Strafbestimmungen finden Anwendung auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften dieses Gesetzes verletzen.
 
-berücksichtigen dabei ihren Bedarf für die Familienzulagen, für die Äufnung
-der Schwankungsreserven, für die Deckung der Verwaltungskosten sowie
-für allfällige Zahlungen an den Lastenausgleich.
-3 Der Regierungsrat legt die Beitragssätze für die Familienausgleichskasse
+###### Artikel 23 Aufhebung bisherigen Rechts
 
-Uri fest.
+<sup>1</sup> Das Gesetz vom 4. Juni 1989 über die Familienzulagen wird aufgehoben.
 
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-13
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-12
+###### Artikel 24 Übergangsbestimmungen
 
-5
+<sup>1</sup> Leistungen, welche die Zeit vor Inkrafttreten dieses Gesetzes betreffen, werden nach bisherigem Recht nachbezahlt oder zurückgefordert.
 
-20.2511
-Artikel 1514
+<sup>2</sup> Beiträge, welche für die Zeit vor Inkrafttreten dieses Gesetzes geschuldet sind, werden nach bisherigem Recht eingefordert.
 
-Beitrag der Arbeitnehmenden nicht
-beitragspflichtiger Arbeitgebender
+###### Artikel 25 Vollzug
 
-Arbeitnehmende nicht beitragspflichtiger Arbeitgebender entrichten den
-Beitrag, der für die Arbeitgebenden gilt.
-Artikel 16
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-Beitrag für Nichterwerbstätige
+###### Artikel 26 Inkrafttreten
 
-1 Die von der Familienausgleichskasse Uri ausgerichteten Zulagen für Nich-
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung. Es tritt am 1. Januar 2009 in Kraft.
 
-terwerbstätige werden durch den Kanton finanziert.
-2 Die Durchführungskosten trägt der Kanton.
+AB 06.06.2008
 
-Artikel 17
+# Änderungstabelle - Nach Beschluss
 
-Verwendung der Beiträge
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 28.09.2008 | 01.01.2009 | Erlass | Erstfassung | AB 06.06.2008 |
+| 23.09.2012 | 01.01.2013 | Artikel 2 Abs. 1 | geändert | AB 01.06.2012 |
+| 23.09.2012 | 01.01.2013 | Artikel 5 | totalrevidiert | AB 01.06.2012 |
+| 23.09.2012 | 01.01.2013 | Artikel 7 | totalrevidiert | AB 01.06.2012 |
+| 23.09.2012 | 01.01.2013 | Artikel 8 | totalrevidiert | AB 01.06.2012 |
+| 23.09.2012 | 01.01.2013 | Artikel 11 | totalrevidiert | AB 01.06.2012 |
+| 23.09.2012 | 01.01.2013 | Artikel 13 | totalrevidiert | AB 01.06.2012 |
+| 23.09.2012 | 01.01.2013 | Artikel 14 | totalrevidiert | AB 01.06.2012 |
+| 23.09.2012 | 01.01.2013 | Artikel 15 | totalrevidiert | AB 01.06.2012 |
+| 23.09.2012 | 01.01.2013 | Artikel 18 | totalrevidiert | AB 01.06.2012 |
+| 23.09.2012 | 01.01.2013 | Artikel 21 Abs. 2 | geändert | AB 01.06.2012 |
+| 23.09.2012 | 01.01.2013 | Artikel 19 | totalrevidiert | AB 0106.2012 |
+| 27.09.2020 | 01.01.2021 | Artikel 6 Abs. 3 | geändert | AB 05.06.2020 |
 
-1 Die nach Artikel 14 und 15 erhobenen Beiträge sowie die Erträge aus
+# Änderungstabelle - Nach Artikel
 
-Geldanlagen dürfen nur zur Finanzierung der Familienzulagen, zur Äufnung
-von Schwankungsreserven, zur Deckung der Verwaltungskosten und für
-allfällige Zahlungen an den Lastenausgleich verwendet werden.
-2 Die Revisionsstelle der jeweiligen Familienausgleichskasse hat zu über-
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.09.2008 | 01.01.2009 | Erstfassung | AB 06.06.2008 |
+| Artikel 2 Abs. 1 | 23.09.2012 | 01.01.2013 | geändert | AB 01.06.2012 |
+| Artikel 5 | 23.09.2012 | 01.01.2013 | totalrevidiert | AB 01.06.2012 |
+| Artikel 6 Abs. 3 | 27.09.2020 | 01.01.2021 | geändert | AB 05.06.2020 |
+| Artikel 7 | 23.09.2012 | 01.01.2013 | totalrevidiert | AB 01.06.2012 |
+| Artikel 8 | 23.09.2012 | 01.01.2013 | totalrevidiert | AB 01.06.2012 |
+| Artikel 11 | 23.09.2012 | 01.01.2013 | totalrevidiert | AB 01.06.2012 |
+| Artikel 13 | 23.09.2012 | 01.01.2013 | totalrevidiert | AB 01.06.2012 |
+| Artikel 14 | 23.09.2012 | 01.01.2013 | totalrevidiert | AB 01.06.2012 |
+| Artikel 15 | 23.09.2012 | 01.01.2013 | totalrevidiert | AB 01.06.2012 |
+| Artikel 18 | 23.09.2012 | 01.01.2013 | totalrevidiert | AB 01.06.2012 |
+| Artikel 19 | 23.09.2012 | 01.01.2013 | totalrevidiert | AB 0106.2012 |
+| Artikel 21 Abs. 2 | 23.09.2012 | 01.01.2013 | geändert | AB 01.06.2012 |
 
-prüfen, ob für die Durchführung des Gesetzes nur tatsächliche und angemessene Verwaltungskosten abgerechnet werden.
-
-3 Gibt eine Familienausgleichskasse ihre Tätigkeit auf dem Kantonsgebiet
-
-auf, fällt ihr Vermögen entsprechend der Beitragsleistungen nach diesem
-Gesetz anteilsmässig an die Familienkassen, welche die Mitglieder übernehmen.
-Artikel 1815
-
-Schwankungsreserven
-
-1 Die Familienausgleichskasse Uri äufnet zur Sicherung der Zulagenan-
-
-sprüche der Arbeitnehmenden und der Selbstständigerwerbenden je eine
-Schwankungsreserve.
-2 Übersteigt eine Schwankungsreserve 80 Prozent eines Jahresaufwands
-
-oder sinkt die Reserve auf unter 30 Prozent eines Jahresaufwands, muss
-der Regierungsrat den betreffenden Beitragssatz senken oder erhöhen.
-
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-15
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-14
-
-6
-
-20.2511
-Artikel 1916
-
-Lastenausgleich
-a) Grundsatz
-
-Zur Stärkung der Solidarität unter den Arbeitgebenden der im Kanton
-tätigen Familienausgleichskassen und zur Vermeidung von Risikoselektionen, beteiligen sich alle diesem Gesetz unterstellten Familienausgleichskassen an einem Lastenausgleich.
-Artikel 20
-
-b) Berechnungsgrundlagen
-
-1 Um den Lastenausgleich zu berechnen, werden die im Kanton Uri
-
-abgerechnete beitragspflichtige jährliche Lohnsumme und die im Kanton Uri
-im Rahmen dieses Gesetzes jährlich ausgerichteten Familienzulagen für
-Arbeitnehmende berücksichtigt.
-2 Aus dem Quotienten der jährlich geleisteten Familienzulagen und der
-
-beitragspflichtigen jährlichen Lohnsumme wird der auf die dritte Stelle aufoder abgerundete Beitragssatz bestimmt.
-3 Dieser Beitragssatz wird mit der beitragspflichtigen Lohnsumme jeder
-
-Familienausgleichskasse multipliziert.
-Artikel 21
-
-c) Ausgleich und Verfahren
-
-1 Die Differenz zwischen der nach Artikel 20 Absatz 3 berechneten Famili-
-
-enzulagen und den von der jeweiligen Ausgleichskasse ausgerichteten
-Zulage ist in den Lastenausgleich einzubezahlen bzw. wird der Familienausgleichskasse über den Lastenausgleich ausgerichtet.
-2 Die Familienausgleichskasse Uri rechnet mit den Familienausgleichs-
-
-kassen ab. Diese haben ihr bis spätestens 30. Juni des folgenden Jahres
-die durch ihre Revisionsstellen bestätigten Angaben über die Lohnsummen
-sowie die ausbezahlten Zulagen auszuweisen.17
-3 Die Zahlungen in den Lastenausgleich werden 30 Tage nach der Rech-
-
-nungsstellung fällig. Auf verspäteten Zahlungen wird ein Verzugszins nach
-Artikel 26 ATSG18 und Artikel 41bis und 42 AHVV19 erhoben.
-
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-17
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juni 2012).
-18
-SR 830.1
-19
-SR 831.101
-16
-
-7
-
-20.2511
-6. Kapitel:
-
-SCHLUSSBESTIMMUNGEN
-
-Artikel 22
-
-Anwendbarkeit der AHV-Gesetzgebung
-
-1 Soweit dieses Gesetz nichts anderes bestimmt, gelten sinngemäss die
-
-Bestimmungen des AHVG20, insbesondere für Beiträge, Rückerstattungen,
-Nachzahlungen, Verzugszinsen, Verrechnungen von Beitragsforderungen
-mit Zulagenzahlungen, Verjährungen, Meldungen der Steuerbehörden,
-Auskünfte und Mitwirkungspflichten, Arbeitgebendenhaftung und Schadenersatz, Kassenzugehörigkeit, Kassenwechsel, Kassenrevisionen und Arbeitgebendenkontrollen, Kassenhaftung und Schweigepflicht.
-2 Die in den Artikeln 87–91 AHVG21 normierten Strafbestimmungen finden
-
-Anwendung auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften dieses Gesetzes verletzen.
-Artikel 23
-
-Aufhebung bisherigen Rechts
-
-Das Gesetz vom 4. Juni 1989 über die Familienzulagen22 wird aufgehoben.
-Artikel 24
-
-Übergangsbestimmungen
-
-1 Leistungen, welche die Zeit vor Inkrafttreten dieses Gesetzes betreffen,
-
-werden nach bisherigem Recht nachbezahlt oder zurückgefordert.
-
-2 Beiträge, welche für die Zeit vor Inkrafttreten dieses Gesetzes geschuldet
-
-sind, werden nach bisherigem Recht eingefordert.
-Artikel 25
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
-Bestimmungen.
-Artikel 26
-
-Inkrafttreten
-
-Dieses Gesetz unterliegt der Volksabstimmung. Es tritt am 1. Januar 2009
-in Kraft.
-Im Namen des Volkes
-Der Landammann: Dr. Markus Stadler
-SR 831.10
-SR 831.10
-22
-RB 20.2511
-20
-21
-
-8
-
-20.2511
-Der Kanzleidirektor: Dr. Peter Huber
-
-9
+[^1]: Artikel 9 Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG, SR 831.10).
