@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.11"
 title: "Loi sur l’école obligatoire"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47329/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199249/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8887"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu l’arrêté du Parlement du 23 avril 2008 portant adhésion de la
 République et Canton du Jura à la convention scolaire romande 44),40)
 vu l'arrêté du Parlement du 30 janvier 2013 portant adhésion de la
 République et Canton du Jura à l'accord intercantonal sur la
-collaboration dans le domaine de la pédagogie spécialisée 47),48)
+collaboration dans le domaine de la pédagogie spécialisée47),48)
 arrête :
 
 TITRE PREMIER : Dispositions générales
@@ -164,7 +164,7 @@ fonctionnement de l'école le commandent, ou si cela est justifié par des
 motifs importants d'ordre familial pour l'élève, le Service de
 l’enseignement peut autoriser ou obliger ce dernier à fréquenter l’école
 d’un autre cercle scolaire. Le Service de l'enseignement statue après
-avoir pris l'avis des autorités scolaires des cercles scolaires concernés. 32)
+avoir pris l'avis des autorités scolaires des cercles scolaires concernés.32)
 
 3
 
@@ -401,7 +401,7 @@ Art. 29a50) 1 Les mesures de pédagogie spécialisée sont gratuites pour
 les élèves et leurs parents.
 2 Pour les prestations de base au sens de l'accord intercantonal sur la
 
-collaboration dans le domaine de la pédagogie spécialisée47),
+collaboration dans le domaine de la pédagogie spécialisée 47),
 l'organisation des transports et les frais correspondants sont pris en
 charge pour les enfants et les jeunes qui, du fait de leur handicap, ne
 peuvent se déplacer par leurs propres moyens entre leur domicile et
@@ -502,7 +502,7 @@ Art. 37 1 Les enfants et les jeunes qui, en raison de besoins éducatifs
 particuliers ou de leur handicap, ne sont pas en mesure de bénéficier de
 la scolarité obligatoire dans les institutions décrites aux articles 11 à 36
 reçoivent, dans des institutions d’éducation spécialisée, publiques ou
-privées, les soins, l’éducation et la formation adaptés à leurs besoins.49)
+privées, les soins, l’éducation et la formation adaptés à leurs besoins. 49)
 2 L’Etat et les communes favorisent l’activité des institutions d’éducation
 
 spécialisée de statut privé. Au besoin, ils créent ou reprennent de telles
@@ -705,7 +705,7 @@ généraux
 
 Art. 5241) 1 Les domaines généraux de formation ainsi que les
 disciplines enseignées sont définies aux articles 3 et 4 de l'accord
-intercantonal sur l'harmonisation de la scolarité obligatoire 2).
+intercantonal sur l'harmonisation de la scolarité obligatoire2).
 
 13
 
@@ -717,7 +717,7 @@ plan d'études romand.
 
 Le Département peut modifier les proportions respectives des
 domaines et des disciplines concernés dans les limites fixées à l'article 8,
-alinéa 1, lettre b, de la convention scolaire romande 44).
+alinéa 1, lettre b, de la convention scolaire romande44).
 4
 
 Les objectifs et les programmes d'enseignement réalisent, sur
@@ -815,11 +815,11 @@ leur enfant ne suivra pas cet enseignement.
 d) Education à la
 santé
 
-1 L’éducation à la santé s’efforce de promouvoir un
-Art. 60
-comportement sain; elle incite chacun à assumer sa responsabilité
-personnelle; elle sensibilisera les élèves aux menaces qui pèsent sur
-leur santé.
+Art. 60 1 L’éducation à la santé s’efforce de promouvoir la santé des
+élèves, des enseignants et des autres professionnels du milieu scolaire;
+elle incite chacun à assumer sa responsabilité personnelle tout en
+développant à un niveau global des activités de prévention et de
+promotion de la santé.60)
 2 L’école collabore avec les organes responsables de la santé, avec le
 
 médecin et l'infirmière scolaires, avec la clinique dentaire scolaire
@@ -830,12 +830,10 @@ spécialisées.32)
 
 410.11
 
-3 Elle participe à des forums de santé, organisés par le Service de la
+3 Elle porte une attention particulière à la prévention et à la promotion de
 
-santé et réunissant pour chaque école ou groupe d'écoles les divers
-interlocuteurs concernés. Ceux-ci veillent au développement d'une
-politique cohérente en matière de promotion de la santé et d'éducation à
-la santé.33)
+la santé. Elle veille au développement d'une politique cohérente dans
+ces domaines.33)60)
 Education
 générale et
 sociale
@@ -886,6 +884,7 @@ Activités sociales
 Art. 65 Dans le but de favoriser l’insertion de l’école dans le milieu local
 et de contribuer à l’éducation générale des élèves, les établissements
 scolaires et les classes participent à des activités de caractère social.
+
 16
 
 410.11
@@ -1607,13 +1606,13 @@ intérêts.
 
 Sur demande, le Centre peut aider à traduire dans les faits une
 décision scolaire et professionnelle.
-CHAPITRE II : Service médical scolaire et service dentaire scolaire
+CHAPITRE II : Unité de santé scolaire61) et service dentaire scolaire
 Mission
 
-Art. 135 En collaboration avec les communes, I’Etat organise le service
-médical scolaire et le service dentaire scolaire. Ces deux services
-veillent à la santé des élèves. Ils sont chargés notamment de
-l’information et de la prophylaxie.
+Art. 135 En collaboration avec les communes, I’Etat organise l'unité de
+santé scolaire61) et le service dentaire scolaire. Ces deux services veillent
+à la santé des élèves. Ils sont chargés notamment de l’information et de
+la prophylaxie.
 
 30
 
@@ -1621,16 +1620,15 @@ l’information et de la prophylaxie.
 
 Rattachement
 
-Art. 136 Le service médical scolaire et le service dentaire scolaire
-relèvent du Département de la Santé et des Affaires sociales. Ils sont
-rattachés au Service de la santé. Pour toute mesure engageant les
-enseignants ou les autorités scolaires locales, le Service de la santé
-collabore avec le Service de l’enseignement.
+Art. 13660) L'unité de santé scolaire et le service dentaire scolaire sont
+rattachés au Service de la santé publique. Pour toute mesure engageant
+les enseignants ou les autorités scolaires locales, le Service de la santé
+publique collabore avec le Service de l’enseignement.
 
 Renvoi
 
 Art. 137 1 Le Parlement règle l’organisation et le financement du service
-dentaire scolaire. Le Gouvernement organise le service médical scolaire.
+dentaire scolaire. Le Gouvernement organise l'unité de santé scolaire61).
 2 Les droits et l’information des parents sont garantis.
 
 CHAPITRE Ill : Devoirs surveillés
@@ -1686,7 +1684,9 @@ Art. 141 1 L’Economat cantonal est chargé de l’économat scolaire.
 2 Sous la direction du Département, il gère la production et l’édition des
 
 moyens d’enseignement et fonctionne en qualité de libraire scolaire.
-3 II assure la distribution et la vente des moyens d’enseignement aux
+3 II assure la distribution et
+
+la vente des moyens d’enseignement aux
 
 communes et aux écoles.
 4 Le Gouvernement règle les détails.
@@ -1905,7 +1905,7 @@ articles 45, 64 et 140.
 
 dépenses dites générales, après déduction de la part de I’Etat définie par
 la loi concernant la péréquation financière26), pour les écoles des degrés
-primaire et secondaire ainsi que pour les institutions spécialisées. 8)41)
+primaire et secondaire ainsi que pour les institutions spécialisées.8)41)
 Principe de la
 répartition entre
 communes
@@ -2411,8 +2411,8 @@ tâches et des charges entre I’Etat et les communes, en vigueur depuis le 1 er
 Art. 7 : 1er août 1993
 Art. 40 : 1er janvier 1992
 Art. 46, al. 2 : 1er août 1992
-22) Abrogé par le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1er août 2001
-23) Nouvelle teneur selon le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1 er août
+22) Abrogé par le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1 er août 2001
+23) Nouvelle teneur selon le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1er août
 2001
 24) Nouvelle teneur selon l'art. 7 de la loi du 6 décembre 2000 sur la Haute Ecole
 pédagogique, en vigueur depuis le 1er mars 2001 (RSJU 410.210.1)
@@ -2456,7 +2456,7 @@ protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 47) RSJU 410.105
 48) Nouvelle teneur du préambule selon le ch. I de la loi du 27 février 2013, en vigueur
 depuis le 1er août 2013
-49) Nouvelle teneur selon le ch. I de la loi du 27 février 2013, en vigueur depuis le 1er
+49) Nouvelle teneur selon le ch. I de la loi du 27 février 2013, en vigueur depuis le 1 er
 août 2013
 50) Introduit par le ch. I de la loi du 27 février 2013, en vigueur depuis le 1 er août 2013
 51) Abrogé par le ch. I de la loi du 27 février 2013, en vigueur depuis le 1 er août 2013
@@ -2474,10 +2474,10 @@ législatifs liés au changement de statut des magistrats, fonctionnaires, emplo
 l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 54) Nouvelle teneur selon le ch. XXIII de la loi du 1er octobre 2014 portant modification
 des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
-employés de l'Etat et des enseignants, en vigueur depuis le 1 er janvier 2015
+employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 55) Titre abrogé par le ch. XXIII de la loi du 1er octobre 2014 portant modification des
 actes législatifs liés au changement de statut des magistrats, fonctionnaires,
-employés de l'Etat et des enseignants, en vigueur depuis le 1 er janvier 2015
+employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 56) Nouvelle teneur selon le ch. I de la loi du 18 décembre 2013, en vigueur depuis le
 1er janvier 2015
 57) RSJU 173.411
@@ -2485,316 +2485,13 @@ employés de l'Etat et des enseignants, en vigueur depuis le 1 er janvier 2015
 1er janvier 2016
 59) Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er janvier
 2016
+60) Nouvelle teneur selon le ch. I de la loi du 2 septembre 2020, en vigueur depuis le
+1er janvier 2021
+61) Nouvelle dénomination selon le ch. II de la loi du 2 septembre 2020, en vigueur
+depuis le 1er janvier 2021
 
 47
 
 410.11
 
-TABLE DES MATIERES
-Article
-TITRE PREMIER : Dispositions générales
-Champ d'application et objet .......................................................................................... 1
-Mission de l'école ........................................................................................................... 2
-Buts de l'école ................................................................................................................ 3
-Intégration des enfants et des jeunes à besoins éducatifs particuliers .......................... 4
-Insertion des migrants .................................................................................................... 5
-Scolarité obligatoire
-a) Principe ...................................................................................................................... 6
-b) Degrés, durée ............................................................................................................ 6
-Age d'entrée à l'école ..................................................................................................... 7
-Gratuité .......................................................................................................................... 8
-Lieu de fréquentation de l'école
-a) En général ................................................................................................................. 9
-b) Cas particuliers ........................................................................................................ 10
-c) Participation aux frais scolaires................................................................................ 10
-TITRE DEUXIEME : Structure de l’école
-CHAPITRE PREMIER : Ecole enfantine
-Buts particuliers ........................................................................................................... 11
-(article 12 abrogé)
-CHAPITRE II : Ecole primaire
-Buts particuliers ........................................................................................................... 13
-(article 14 abrogé)
-Structure interne .......................................................................................................... 15
-Huitième année, orientation, observation ..................................................................... 16
-CHAPITRE III : Ecole secondaire
-Buts particuliers ........................................................................................................... 17
-(article 18 abrogé)
-Organisation pédagogique ........................................................................................... 19
-Structure interne
-1. Principes .................................................................................................................. 20
-2. Cours communs ....................................................................................................... 21
-3. Cours séparés.......................................................................................................... 22
-a) Cours à niveaux ....................................................................................................... 22
-b) Cours à option ......................................................................................................... 22
-
 48
-
-410.11
-Article
-4. Cours facultatifs ....................................................................................................... 23
-Application ................................................................................................................... 24
-CHAPITRE IV : Prolongation de la scolarité
-Principe ........................................................................................................................ 25
-Modalités ..................................................................................................................... 26
-(article 27 abrogé)
-CHAPITRE V : Mesures de pédagogie spécialisée
-But, généralités ............................................................................................................ 28
-Destinataires ................................................................................................................ 29
-Gratuité ...................................................................................................................... 29a
-Classes de transition à l'école primaire........................................................................ 30
-Appui ........................................................................................................................... 31
-Soutien pédagogique ambulatoire ............................................................................... 32
-Classes de soutien ...................................................................................................... 33
-Enfants malades .......................................................................................................... 34
-Décision d'octroi des mesures de pédagogie compensatoire ...................................... 35
-Application ................................................................................................................... 36
-CHAPITRE VI : Institutions spécialisées
-Principe ........................................................................................................................ 37
-Responsabilité ce la commission ................................................................................. 38
-Rattachement et surveillance....................................................................................... 39
-Financement ................................................................................................................ 40
-CHAPITRE VII : Continuité pédagogique
-Principe ........................................................................................................................ 41
-TITRE TROISIEME : Fonctionnement général de l’école
-CHAPITRE PREMIER : Locaux et installations scolaires
-Tâches des communes ................................................................................................ 42
-Utilisation ..................................................................................................................... 43
-Droit d'expropriation ..................................................................................................... 44
-Participation et tâches de l'Etat .................................................................................... 45
-
-49
-
-410.11
-Article
-CHAPITRE II : Organisation de l’année scolaire
-Année scolaire ............................................................................................................. 46
-Vacances scolaires ...................................................................................................... 47
-Horaire hebdomadaire et congés spéciaux .................................................................. 48
-CHAPITRE Ill : Effectif, ouverture et fermeture des classes
-Renvoi .......................................................................................................................... 49
-Ouverture et fermeture ................................................................................................. 49
-CHAPITRE IV : Plans d’études
-Plans d'études et moyens d'enseignement .................................................................. 50
-Modifications ................................................................................................................ 51
-Contenus généraux...................................................................................................... 52
-Enseignement biblique et religieux
-a) dans le cadre scolaire .............................................................................................. 53
-b) hors du cadre scolaire ............................................................................................. 54
-Education intellectuelle ................................................................................................ 55
-Education physique et artistique .................................................................................. 56
-Organisation particulière pour sportifs et artistes de haut niveau............................... 56a
-a) Education physique ................................................................................................. 57
-b) Education artistique ................................................................................................. 58
-c) Education sexuelle ................................................................................................... 59
-d) Education à la santé ................................................................................................ 60
-Education générale et sociale ...................................................................................... 61
-Préparation au choix d'une profession ......................................................................... 62
-CHAPITRE V : Activités culturelles et sociales de l’école
-Activités culturelles ...................................................................................................... 63
-Bibliothèques scolaires et de la jeunesse .................................................................... 64
-Activités sociales.......................................................................................................... 65
-CHAPITRE VI :
-
-Participation à la formation et au perfectionnement des enseignants
-
-Principe, renvoi ............................................................................................................ 66
-TITRE QUATRIEME : Parents et élèves
-CHAPITRE PREMIER : Parents
-Principes ...................................................................................................................... 67
-Définition ...................................................................................................................... 68
-50
-
-410.11
-Article
-Droits individuels des parents ...................................................................................... 69
-Participation, consultation collectives des parents ....................................................... 70
-Tâches du Département .............................................................................................. 71
-Devoirs des parents ..................................................................................................... 72
-Violation des obligations scolaires ............................................................................... 73
-CHAPITRE II : Elèves
-SECTION 1 : Généralités
-Droits
-a) En général ............................................................................................................... 74
-b) En particulier............................................................................................................ 75
-Obligations ................................................................................................................... 76
-Santé des élèves ......................................................................................................... 77
-Assurance des élèves .................................................................................................. 78
-Protection du domaine privé ........................................................................................ 79
-SECTION 2 : Carrière scolaire
-Evaluation du travail scolaire ....................................................................................... 80
-Passage d'une classe à l'autre .................................................................................... 81
-SECTION 3 : Sanctions disciplinaires
-Principe ........................................................................................................................ 82
-Sanctions ..................................................................................................................... 83
-TITRE CINQUIEME : Autorisation d'enseigner
-(articles 84 à 89 abrogés)
-Autorisation d'enseigner
-a) Principes ................................................................................................................ 89a
-b) Retrait de l'autorisation .......................................................................................... 89b
-c) Fin du retrait ........................................................................................................... 89c
-(articles 90 à 105 abrogés)
-TITRE SIXIEME : Organisation locale de l’école
-CHAPITRE PREMIER : Dispositions générales
-Tâches des communes .............................................................................................. 106
-Cercle scolaire
-a) Définition................................................................................................................ 107
-
-51
-
-410.11
-Article
-b) Délimitation ............................................................................................................ 108
-c) Tâches du cercle scolaire ...................................................................................... 109
-CHAPITRE II : Organes de gestion
-Ecole communale ...................................................................................................... 110
-Ecole intercommunale ............................................................................................... 111
-Syndicat de communes .............................................................................................. 112
-(article 113 abrogé)
-Cercle de degré secondaire ....................................................................................... 114
-Droit réservé .............................................................................................................. 115
-CHAPITRE Ill : Commission d’école
-Autorité de surveillance .............................................................................................. 116
-Fonction consultative ................................................................................................. 117
-Fonction exécutive ..................................................................................................... 118
-Conciliation ................................................................................................................ 119
-Voix consultative et droit d'être entendu .................................................................... 120
-CHAPITRE IV : Directeur
-Statut ......................................................................................................................... 121
-Tâches ....................................................................................................................... 122
-Renvoi ........................................................................................................................ 123
-CHAPITRE V : Médiateur et autres fonctions
-Médiateur ................................................................................................................... 124
-Autres organes et fonctions ....................................................................................... 125
-Renvoi ........................................................................................................................ 126
-TITRE SEPTIEME : Services auxiliaires
-CHAPITRE PREMIER :
-psychologie scolaire
-
-Centre
-
-d’orientation
-
-scolaire
-
-et
-
-professionnelle
-
-et
-
-de
-
-SECTION 1 : Généralités
-Mission générale ........................................................................................................ 127
-Accès aux prestations ................................................................................................ 128
-Secret professionnel .................................................................................................. 129
-Renvoi ........................................................................................................................ 130
-
-52
-
-410.11
-Article
-SECTION 2 : Psychologie scolaire
-Tâches ....................................................................................................................... 131
-1. Dépistage............................................................................................................... 131
-2. Examen.................................................................................................................. 131
-3. Conseils éducatifs .................................................................................................. 131
-Modalités ................................................................................................................... 132
-SECTION 3 : Orientation scolaire et professionnelle
-Tâches ....................................................................................................................... 133
-1. Orientation scolaire ................................................................................................ 133
-2. Information sur les professions .............................................................................. 133
-3. Aide au choix professionnel ................................................................................... 133
-4. Service de documentation ..................................................................................... 133
-5. Stages d'orientation ............................................................................................... 133
-Modalités d'action ...................................................................................................... 134
-CHAPITRE II : Service médical scolaire et service dentaire scolaire
-Mission ...................................................................................................................... 135
-Rattachement ............................................................................................................ 136
-Renvoi ....................................................................................................................... 137
-CHAPITRE Ill : Devoirs surveillés
-Principes .................................................................................................................... 138
-Permanences........................................................................................................... 138a
-Modalités ................................................................................................................... 139
-CHAPITRE IV : Economat scolaire
-Tâches de l'Etat ......................................................................................................... 140
-Economat scolaire ..................................................................................................... 141
-CHAPITRE V : Système informatique de gestion et d'information
-Système informatique de gestion et d'information ................................................... 141a
-TITRE HUITIEME : Autorités scolaires cantonales
-Gouvernement ........................................................................................................... 142
-Conseil scolaire ......................................................................................................... 143
-Département
-a) Tâches générales .................................................................................................. 144
-53
-
-410.11
-Article
-b) Coordination .......................................................................................................... 145
-Service de l'enseignement ......................................................................................... 146
-Conseillers pédagogiques
-a) Principes ................................................................................................................ 147
-b) Statut ..................................................................................................................... 148
-c) Mission ................................................................................................................... 149
-d) Conférence des directeurs ..................................................................................... 150
-Coordinateurs des disciplines .................................................................................... 151
-TITRE NEUVIEME : Financement de l’école
-Définition des dépenses ............................................................................................. 152
-Principe de financement ............................................................................................ 153
-Principe de la répartition entre communes ................................................................. 154
-TITRE DIXIEME : Voies de droit
-Renvoi ........................................................................................................................ 155
-Dénonciations ............................................................................................................ 156
-TITRE ONZIEME : Dispositions transitoires et finales
-CHAPITRE PREMIER : Dispositions d’exécution
-Exécution ................................................................................................................... 157
-CHAPITRE II : Modification et abrogation du droit en vigueur
-SECTION 1 : Modification du droit en vigueur
-Modification du DOGA ............................................................................................... 158
-Modification de l'arrêté dressant la liste des emplois dont les titulaires ont
-qualité de fonctionnaire .............................................................................................. 159
-Modification de la loi sur les traitements des membres du corps enseignant ............ 160
-Modification du décret sur les traitements des membres du corps enseignant .......... 161
-Modification du décret concernant le service dentaire scolaire .................................. 162
-Modification de la loi sur les écoles moyennes .......................................................... 163
-SECTION 2 : Abrogation du droit en vigueur
-Clause abrogatoire ..................................................................................................... 164
-
-54
-
-410.11
-Article
-CHAPITRE III : Dispositions transitoires
-SECTION 1 : Les élèves
-Principe ...................................................................................................................... 165
-Elèves du 5ème degré ................................................................................................. 166
-Elèves du 6ème degré ................................................................................................. 167
-Elèves du 7ème degré ................................................................................................. 168
-Situations particulières ............................................................................................... 169
-SECTION 2 : Les maîtres
-Nomination................................................................................................................. 170
-Prolongation de la période administrative échéant le 31 juillet 2010 ....................... 170a
-Changement de poste ............................................................................................... 171
-Mise au concours....................................................................................................... 172
-Classification, droits acquis........................................................................................ 173
-Nomination et déplacement dans des cas particuliers ............................................... 174
-Passage de l'école secondaire à l'école primaire ...................................................... 175
-Passage de l'école primaire à l'école secondaire ...................................................... 175
-Enseignement des ACM ............................................................................................ 175
-Autorisation d'enseigner pour les enseignants en place .......................................... 175a
-SECTION 3 : Les classes
-Ouvertures et fermetures de classes ......................................................................... 176
-SECTION 4 : Les communes
-Délai d'adaptation ...................................................................................................... 177
-SECTION 5 : Autres problèmes de transition
-Autres problèmes de transition .................................................................................. 178
-Nouvelle répartition des charges ............................................................................. 178a
-CHAPITRE IV : Référendum et entrée en vigueur
-Référendum ............................................................................................................... 179
-Entrée en vigueur ...................................................................................................... 179
-
-55
-
-410.11
-
-56
