@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "561.120"
 title: "Verordnung über die Verwendung von Geldern aus dem Swisslos-Fonds"
 lang: "de"
-version: "2015-02-15"
-source: "https://www.lexfind.ch/tolv/185960/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/240202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3678"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ Swisslos-Fonds: Verordnung
 
 Verordnung über die Verwendung von Geldern aus dem Swisslos-Fonds
 (Swisslos-Fonds-Verordnung)
-Vom 19. August 2014 (Stand 15. Februar 2015)
+Vom 19. August 2014 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 1 des Einführungsgesetzes vom 9. Oktober 1924 1) zum Bundesgesetz betreffend die
-Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1932 sowie auf die Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937 / 18. Januar 1944 / 4.
-September 1976 2),
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über Geldspiele (EG BGS) vom
+24. Juni 2020 1) sowie auf Art. 2 der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) 2), *
 beschliesst:
 
 I. Zweck
@@ -58,8 +57,8 @@ Die Mittel sind zur Verwendung im Kanton selbst oder für einen in engem Bezug z
 1)
 2)
 
-SG 561.100.
-SG 561.110.
+SG 561.100
+SG 561.110
 
 1
 
@@ -70,7 +69,7 @@ Swisslos-Fonds: Verordnung
 Die Mittel können in Absprache mit anderen Kantonen auch für Projekte mit regionaler oder nationaler Bedeutung eingesetzt werden; sie setzen zwingend die namhafte Beteiligung des jeweiligen
 Standortkantons voraus.
 6
-In ausserordentlichen Fällen können Mittel aus dem Swisslos-Fonds für Direkthilfe bei Naturkata strophen ausgerichtet werden.
+In ausserordentlichen Fällen können Mittel aus dem Swisslos-Fonds für Direkthilfe bei Naturkatastrophen ausgerichtet werden.
 5
 
 § 4
@@ -78,19 +77,22 @@ In ausserordentlichen Fällen können Mittel aus dem Swisslos-Fonds für Direkth
 
 Vom Swisslos-Fonds werden keine Beiträge ausgerichtet für:
 a)
-Politische Parteien, Wahl- und Abstimmungskomitees sowie jegliche sonstigen politischen
-Aktivitäten;
-b) Institutionen, die vom Kanton bereits mitfinanziert werden, wenn das zu unterstützende
+Politische Parteien, Wahl- und Abstimmungskomitees sowie jegliche sonstigen politischen Aktivitäten;
+b)
+Institutionen, die vom Kanton bereits mitfinanziert werden, wenn das zu unterstützende
 Projekt Bestandteil einer gemäss Leistungsvereinbarung zu erbringenden Leistung ist;
 c)
 Tagungen, Kongresse, Konferenzen, Seminare, Workshops und ähnliche Anlässe;
-d) Interne, nicht öffentliche Anlässe;
+d)
+Interne, nicht öffentliche Anlässe;
 e)
 Dissertationen, Diplomarbeiten und ähnliche Schriften;
 f)
 Ausbildungsprojekte;
-g) Projektunspezifische Betriebskosten einer Institution;
-h) Darlehen, Nachfinanzierungen, die nachträgliche Übernahme eines Defizits;
+g)
+Projektunspezifische Betriebskosten einer Institution;
+h)
+Darlehen, Nachfinanzierungen, die nachträgliche Übernahme eines Defizits;
 i)
 Benefiz- und Wettbewerbsveranstaltungen, Auszeichnungen und Preisvergaben;
 j)
@@ -98,10 +100,10 @@ j)
 
 IV. Schwerpunkt-Projekte
 § 5
-Gesuche für Schwerpunktprojekte übersteigen in der Regel den Betrag von 100'000 Franken. Die Bewilligungsgrundsätze richten sich ausschliesslich nach § 2 dieser Verordnung. 3)
+Gesuche für Schwerpunktprojekte übersteigen in der Regel den Betrag von 100'000 Franken. Die Bewilligungsgrundsätze richten sich ausschliesslich nach § 2 dieser Verordnung. *
 2
 Beiträge an gewinnorientierte Institutionen sind ausnahmsweise möglich, wenn sichergestellt ist, dass
-die Zuwendungen ausschliesslich gemeinnützigen oder wohltätigen Zwecken dienen. 4)
+die Zuwendungen ausschliesslich gemeinnützigen oder wohltätigen Zwecken dienen. *
 1
 
 V. Gesuchsverfahren
@@ -112,11 +114,13 @@ Gesuche um Beiträge sind beim Justiz- und Sicherheitsdepartement auf schriftlic
 Gesuche um Beiträge müssen insbesondere enthalten:
 a)
 Angaben über die gesuchstellende Person;
-b) eine genaue Beschreibung des Vorhabens;
+b)
+eine genaue Beschreibung des Vorhabens;
 c)
 einen detaillierten Kostenvoranschlag sowie einen Finanzierungsplan mit Angaben über
 sämtliche Beiträge Dritter, die zu erwarten oder bereits zugesichert sind;
-d) Statuten und Jahresrechnung.
+d)
+Statuten und Jahresrechnung.
 1
 2
 
@@ -126,12 +130,6 @@ In der Regel werden die Fachdepartemente zu einer Stellungnahme eingeladen.
 6
 Gesuche für Schwerpunkt-Projekte können bei allen Departementen eingereicht werden; das betref fende Departement spricht sich mit dem Justiz- und Sicherheitsdepartement ab.
 4
-
-3)
-4)
-
-Fassung vom 10. Februar 2015, wirksam seit 15. Februar 2015 (KB 14.02.2015)
-Eingefügt am 10. Februar 2015, wirksam seit 15. Februar 2015 (KB 14.02.2015)
 
 2
 
@@ -163,15 +161,129 @@ VI. Buchführung und Rechnungslegung
 Die Rechnung des Swisslos-Fonds wird von der kantonalen Finanzkontrolle überprüft.
 Die Fondsäufnung wird in der Bilanz mittels Kontokorrentbuchungen abgebildet. Die Mittelverwendung des Swisslos-Fonds wird über ein Aufwandkonto gebucht. Der Saldo des Aufwandkontos wird
 Ende Jahr über ein Kontokorrent und ein Ertragskonto ausgeglichen. Die Verwaltungsentschädigung
-sowie die restlichen Aufwendungen werden über die Erfolgsrechnung des Fonds unter den entspre chenden Konti abgebildet.
+sowie die restlichen Aufwendungen werden über die Erfolgsrechnung des Fonds unter den entsprechenden Konti abgebildet.
 1
 2
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 5) Auf den gleichen Zeitpunkt wird die
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 3) Auf den gleichen Zeitpunkt wird die
 Verordnung über die Verwendung von Geldern aus dem Swisslos-Fonds vom 21. April 2009 aufgehoben.
 
-5)
+3)
 
 Wirksam seit dem 24. 8. 2014.
 
 3
+
+561.120
+
+Swisslos-Fonds: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+19.08.2014
+
+24.08.2014
+
+Erlass
+
+Erstfassung
+
+KB 23.08.2014
+
+10.02.2015
+
+15.02.2015
+
+§ 5 Abs. 1
+
+geändert
+
+KB 14.02.2015
+
+10.02.2015
+
+15.02.2015
+
+§ 5 Abs. 2
+
+eingefügt
+
+KB 14.02.2015
+
+08.12.2020
+
+01.01.2021
+
+Ingress
+
+geändert
+
+KB 12.12.2020
+
+4
+
+561.120
+
+Swisslos-Fonds: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+19.08.2014
+
+24.08.2014
+
+Erstfassung
+
+KB 23.08.2014
+
+Ingress
+
+08.12.2020
+
+01.01.2021
+
+geändert
+
+KB 12.12.2020
+
+§ 5 Abs. 1
+
+10.02.2015
+
+15.02.2015
+
+geändert
+
+KB 14.02.2015
+
+§ 5 Abs. 2
+
+10.02.2015
+
+15.02.2015
+
+eingefügt
+
+KB 14.02.2015
+
+5
