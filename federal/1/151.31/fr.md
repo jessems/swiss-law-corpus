@@ -5,818 +5,372 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/668"
 title: "Ordonnance du 19 novembre 2003 sur l'élimination des inégalités frappant les personnes handicapées (Ordonnance sur l'égalité pour les handicapés, OHand)"
 short: "OHand"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20160101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-668-20210101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’élimination des inégalités frappant
-les personnes handicapées
-
 151.31
+
+Ordonnance<br>sur l’élimination des inégalités frappant <br>les personnes handicapées
 
 (Ordonnance sur l’égalité pour les handicapés, OHand)
-du 19 novembre 2003 (Etat le 1er janvier 2016)
+
+du 19 novembre 2003 (État le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse,
-vu la loi du 13 décembre 2002 sur l’égalité pour les handicapés (LHand)1,
+
+vu la loi du 13 décembre 2002 sur l’égalité pour les handicapés (LHand)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+<sup>1</sup>
 
-Objet
+La présente ordonnance contient des dispositions sur:
 
-1 La présente ordonnance contient des dispositions sur:
+- a. l’organisation du Bureau fédéral de l’égalité pour les personnes handicapées (BFEH);
+- b. l’exercice des droits subjectifs et le principe de la proportionnalité;
+- c. les exigences requises pour l’édification ou la rénovation conforme aux besoins des personnes handicapées des constructions ou installations appartenant à la Confédération ou cofinancées par elle;
+- d. les exigences requises pour l’aménagement conforme aux besoins des personnes handicapées des prestations de la Confédération;
+- e. les mesures dans le domaine du personnel prises par la Confédération en sa qualité d’employeur;
+- f. l’octroi des aides financières.
 
-a.
+<sup>2</sup> Les mesures prises dans le domaine des transports publics sont régies par l’ordonnance du 12 novembre 2003 sur les aménagements visant à assurer l’accès des personnes handicapées aux transports publics (OTHand)[^2].
 
-l’organisation du Bureau fédéral de l’égalité pour les personnes handicapées
-(BFEH);
-
-b.
-
-l’exercice des droits subjectifs et le principe de la proportionnalité;
-
-c.
-
-les exigences requises pour l’édification ou la rénovation conforme aux
-besoins des personnes handicapées des constructions ou installations appartenant à la Confédération ou cofinancées par elle;
-
-d.
-
-les exigences requises pour l’aménagement conforme aux besoins des personnes handicapées des prestations de la Confédération;
-
-e.
-
-les mesures dans le domaine du personnel prises par la Confédération en sa
-qualité d’employeur;
-
-f.
-
-l’octroi des aides financières.
-
-2 Les mesures prises dans le domaine des transports publics sont régies par l’ordon-
-
-nance du 12 novembre 2003 sur les aménagements visant à assurer l’accès des personnes handicapées aux transports publics (OTHand)2.
-Art. 2
-
-Définitions
+###### Art. 2 Définitions
 
 On entend par:
-a.
 
-construire ou rénover (art. 3, let. a, c et d, LHand): l’action d’édifier des
-constructions et installations ou de les transformer, dans la mesure où cette
-action est soumise à une procédure, ordinaire ou simplifiée, d’autorisation
-cantonale;
+- a. *construire ou rénover* *(art. 3, let. a, c et d, LHand)*: l’action d’édifier des constructions et installations ou de les transformer, dans la mesure où cette action est soumise à une procédure, ordinaire ou simplifiée, d’autorisation cantonale;
+- b. *constructions et installations (art. 3, let. a, LHand)*: les aménagements et équipements provisoires ou durables;
+- c.
+  *constructions et installations accessibles au public (art. 3, let. a, LHand)*: les constructions et installations:
+  - 1. qui sont ouvertes à un cercle indéterminé de personnes,
+  - 2. qui ne sont ouvertes qu’à un cercle déterminé de personnes qui sont dans un rapport de droit spécial avec une collectivité publique ou avec un prestataire de services qui y offre ses prestations; n’en font pas partie les constructions et installations qui constituent des infrastructures de combat et de commandement de l’armée, ou
+  - 3. dans lesquelles des prestataires de services offrent des prestations personnelles;
+- d. *discrimination (art. 6 et 8, al. 3, LHand)*: toute différence de traitement particulièrement marquée et gravement inégalitaire qui a pour intention ou pour conséquence de déprécier une personne handicapée ou de la marginaliser;
+- e. *employeurs (art. 13 LHand)*: le Conseil fédéral, l’Assemblée fédérale, la Poste Suisse, les Chemins de fer fédéraux, le Tribunal fédéral et le Conseil des EPF pour leur personnel respectif;
+- f. *Internet (art. 14, al. 2, LHand)*: le réseau informatique utilisé par différentes applications, en particulier les navigateurs Web ou d’autres applications opérant sur le système de l’utilisateur.
 
-RO 2003 4501
-1
-RS 151.3
-2
-RS 151.34
+# Section 2 Bureau fédéral de l’égalité pour les personnes handicapées
 
-1
+###### Art. 3 Tâches (art. 19 LHand)
 
-151.31
+<sup>1</sup> Le BFEH est compétent pour l’exécution des tâches fédérales concernant l’égalité pour les personnes handicapées, dans la mesure où ces tâches ne relèvent pas de la compétence d’une autre unité administrative fédérale.
 
-Egalité
+<sup>2</sup> Il favorise l’égalité entre les personnes handicapées et les personnes non handicapées dans les espaces publics et s’engage en faveur d’une politique propre à éliminer les inégalités de droit ou de fait.
 
-b.
+<sup>3</sup>
 
-constructions et installations (art. 3, let. a, LHand): les aménagements et
-équipements provisoires ou durables;
+Il remplit notamment les tâches suivantes:
 
-c.
+- a. il informe le public et rassemble une documentation;
+- b. il conseille les particuliers et les autorités;
+- c. il examine les requêtes d’aides financières;
+- d. il met en œuvre des programmes, des campagnes d’information et des projets pilotes;
+- e. il traite les questions d’égalité aux niveaux national et international;
+- f. il prépare la législation fédérale ainsi que les rapports et autres actes gouvernementaux fédéraux dans le domaine de l’égalité pour les handicapés;
+- g. il se prononce sur les autres projets législatifs et mesures de la Confédération qui concernent particulièrement l’égalité pour les handicapés;
+- h. il vérifie la qualité pour agir ou pour recourir des organisations d’aide aux personnes handicapées;
+- i. il coordonne les activités des autres unités administratives fédérales;
+- j. il collabore avec les organisations d’aide aux personnes handicapées;
+- k. il adresse au Département fédéral de l’intérieur (DFI) un rapport périodique sur ses activités et sur les résultats des évaluations faites en vertu de l’art. 18, al. 3, LHand.
 
-constructions et installations accessibles au public (art. 3, let. a, LHand): les
-constructions et installations:
-1. qui sont ouvertes à un cercle indéterminé de personnes,
-2. qui ne sont ouvertes qu’à un cercle déterminé de personnes qui sont
-dans un rapport de droit spécial avec une collectivité publique ou avec
-un prestataire de services qui y offre ses prestations; n’en font pas partie
-les constructions et installations qui constituent des infrastructures de
-combat et de commandement de l’armée, ou
-3. dans lesquelles des prestataires de services offrent des prestations personnelles;
-
-d.
-
-discrimination (art. 6 et 8, al. 3, LHand): toute différence de traitement particulièrement marquée et gravement inégalitaire qui a pour intention ou pour
-conséquence de déprécier une personne handicapée ou de la marginaliser;
-
-e.
-
-employeurs (art. 13 LHand): le Conseil fédéral, l’Assemblée fédérale, la
-Poste Suisse, les Chemins de fer fédéraux, le Tribunal fédéral et le Conseil
-des EPF pour leur personnel respectif;
-
-f.
-
-Internet (art. 14, al. 2, LHand): le réseau informatique utilisé par différentes
-applications, en particulier les navigateurs Web ou d’autres applications opérant sur le système de l’utilisateur.
-
-Section 2
-Bureau fédéral de l’égalité pour les personnes handicapées
-Art. 3
-
-Tâches
-(art. 19 LHand)
-
-1 Le BFEH est compétent pour l’exécution des tâches fédérales concernant l’égalité
-
-pour les personnes handicapées, dans la mesure où ces tâches ne relèvent pas de la
-compétence d’une autre unité administrative fédérale.
-2 Il favorise l’égalité entre les personnes handicapées et les personnes non handica-
-
-pées dans les espaces publics et s’engage en faveur d’une politique propre à éliminer
-les inégalités de droit ou de fait.
-3 Il remplit notamment les tâches suivantes:
-
-2
-
-a.
-
-il informe le public et rassemble une documentation;
-
-b.
-
-il conseille les particuliers et les autorités;
-
-c.
-
-il examine les requêtes d’aides financières;
-
-d.
-
-il met en œuvre des programmes, des campagnes d’information et des projets pilotes;
-
-e.
-
-il traite les questions d’égalité aux niveaux national et international;
-
-O sur l’égalité pour les handicapés
-
-151.31
-
-f.
-
-il prépare la législation fédérale ainsi que les rapports et autres actes gouvernementaux fédéraux dans le domaine de l’égalité pour les handicapés;
-
-g.
-
-il se prononce sur les autres projets législatifs et mesures de la Confédération
-qui concernent particulièrement l’égalité pour les handicapés;
-
-h.
-
-il vérifie la qualité pour agir ou pour recourir des organisations d’aide aux
-personnes handicapées;
-
-i.
-
-il coordonne les activités des autres unités administratives fédérales;
-
-j.
-
-il collabore avec les organisations d’aide aux personnes handicapées;
-
-k.
-
-il adresse au Département fédéral de l’intérieur (DFI) un rapport périodique
-sur ses activités et sur les résultats des évaluations faites en vertu de l’art. 18,
-al. 3, LHand.
-
-Art. 4
-
-Organisation
-(art. 19 LHand)
+###### Art. 4 Organisation (art. 19 LHand)
 
 Le BFEH est subordonné au Secrétariat général du DFI.
 
-Section 3
-Exercice des droits subjectifs et principe de la proportionnalité
-Art. 5
+# Section 3 Exercice des droits subjectifs et principe de la proportionnalité
 
-Organisations qualifiées pour agir ou pour recourir
-(art. 9 LHand)
+###### Art. 5 Organisations qualifiées pour agir ou pour recourir (art. 9 LHand)
 
-1 Ont qualité pour agir ou pour recourir au sens de l’art. 9, al. 2, LHand les organi-
+<sup>1</sup>
 
-sations:
-a.
+Ont qualité pour agir ou pour recourir au sens de l’art. 9, al. 2, LHand les organisations:
 
-qui sont dotées de la personnalité juridique;
+- a. qui sont dotées de la personnalité juridique;
+- b. qui, conformément à leur but statutaire, s’occupent principalement, depuis dix ans au moins, des intérêts propres aux personnes handicapées;
+- c. qui sont d’importance nationale, et
+- d. qui sont mentionnées à l’annexe 1.
 
-b.
+<sup>2</sup> Les requêtes visant à obtenir le statut d’organisation qualifiée pour agir ou pour recourir doivent être adressées au BFEH. Elles contiennent les documents nécessaires à la vérification des conditions énumérées à l’al. 1, let. a à c.
 
-qui, conformément à leur but statutaire, s’occupent principalement, depuis
-dix ans au moins, des intérêts propres aux personnes handicapées;
+<sup>3</sup> Si une organisation qualifiée pour agir ou pour recourir modifie son but statutaire, sa forme juridique ou son nom, elle doit l’annoncer sans tarder au BFEH.
 
-c.
+<sup>4</sup> Le BFEH contrôle périodiquement si les organisations mentionnées à l’annexe 1 remplissent les conditions requises pour disposer de la qualité pour agir ou pour recourir. Si une de ces organisations ne remplit plus ces conditions, le DFI propose au Conseil fédéral de modifier l’annexe 1 en conséquence.
 
-qui sont d’importance nationale, et
+###### Art. 6 Pesée des intérêts (art. 11, al. 1, LHand)
 
-d.
+<sup>1</sup>
 
-qui sont mentionnées à l’annexe 1.
+Pour déterminer s’il y a disproportion au sens de l’art. 11, al. 1, LHand, il convient de tenir compte notamment:
 
-2 Les requêtes visant à obtenir le statut d’organisation qualifiée pour agir ou pour
+- a. du nombre de personnes qui utilisent la construction ou l’installation ou recourent à la prestation;
+- b. de l’importance que revêt la construction, l’installation ou la prestation pour les personnes handicapées;
+- c. du caractère provisoire ou durable de la construction, de l’installation ou de la prestation.
 
-recourir doivent être adressées au BFEH. Elles contiennent les documents nécessaires à la vérification des conditions énumérées à l’al. 1, let. a à c.
-3 Si une organisation qualifiée pour agir ou pour recourir modifie son but statutaire,
+<sup>2</sup>
 
-sa forme juridique ou son nom, elle doit l’annoncer sans tarder au BFEH.
-4 Le BFEH contrôle périodiquement si les organisations mentionnées à l’annexe 1
+Si l’intérêt des personnes handicapées doit être évalué au regard des intérêts de la protection de l’environnement, de la nature ou du patrimoine et des monuments (art. 11, al. 1, let. b, LHand), il convient de tenir compte de surcroît:
 
-remplissent les conditions requises pour disposer de la qualité pour agir ou pour
-recourir. Si une de ces organisations ne remplit plus ces conditions, le DFI propose
-au Conseil fédéral de modifier l’annexe 1 en conséquence.
+- a. de l’importance de la construction ou de l’installation du point de vue de la protection de l’environnement, de la nature ou du patrimoine et des monuments, et
+- b.
+  de la mesure dans laquelle les adaptations requises:
+  - 1. portent atteinte à l’environnement,
+  - 2. portent atteinte à la substance, à la structure et à l’aspect de la construction ou de l’installation du point de vue de la protection de la nature ou du patrimoine et des monuments.
 
-3
+###### Art. 7 Frais déterminants (art. 12, al. 1, LHand)
 
-151.31
+<sup>1</sup> Le montant maximal de 5 % de la valeur d’assurance visé à l’art. 12, al. 1, LHand se calcule sur la base de la valeur d’assurance qu’avait le bâtiment avant la rénovation.
 
-Egalité
+<sup>2</sup> Sont réputés frais de rénovation au sens de l’art. 12, al. 1, LHand les frais qui ont été projetés indépendamment des mesures à prendre spécialement pour les personnes handicapées.
 
-Art. 6
+# Section 4 Prescriptions en matière de constructions de la Confédération
 
-Pesée des intérêts
-(art. 11, al. 1, LHand)
-
-1 Pour déterminer s’il y a disproportion au sens de l’art. 11, al. 1, LHand, il convient
-
-de tenir compte notamment:
-a.
-
-du nombre de personnes qui utilisent la construction ou l’installation ou
-recourent à la prestation;
-
-b.
-
-de l’importance que revêt la construction, l’installation ou la prestation pour
-les personnes handicapées;
-
-c.
-
-du caractère provisoire ou durable de la construction, de l’installation ou de
-la prestation.
-
-2 Si l’intérêt des personnes handicapées doit être évalué au regard des intérêts de la
-
-protection de l’environnement, de la nature ou du patrimoine et des monuments
-(art. 11, al. 1, let. b, LHand), il convient de tenir compte de surcroît:
-a.
-
-de l’importance de la construction ou de l’installation du point de vue de la
-protection de l’environnement, de la nature ou du patrimoine et des monuments; et
-
-b.
-
-de la mesure dans laquelle les adaptations requises:
-1. portent atteinte à l’environnement,
-2. portent atteinte à la substance, à la structure et à l’aspect de la construction ou de l’installation du point de vue de la protection de la nature ou
-du patrimoine et des monuments.
-
-Art. 7
-
-Frais déterminants
-(art. 12, al. 1, LHand)
-
-1 Le montant maximal de 5 % de la valeur d’assurance visé à l’art. 12, al. 1, LHand
-
-se calcule sur la base de la valeur d’assurance qu’avait le bâtiment avant la rénovation.
-2 Sont réputés frais de rénovation au sens de l’art. 12, al. 1, LHand les frais qui ont
-
-été projetés indépendamment des mesures à prendre spécialement pour les personnes
-handicapées.
-
-Section 4
-Prescriptions en matière de constructions de la Confédération
 (art. 15, al. 2, LHand)
 
-Art. 8
-1 La norme SIA 500 «Constructions sans obstacles» est déterminante pour: 3
+###### Art. 8
 
-3
+<sup>1</sup>
 
-4
+La norme SIA 500 «Constructions sans obstacles» est déterminante pour: [^3]
 
-Nouvelle teneur selon le ch. I de l’O du 28 avr. 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 1737).
+- a. [^4] les unités administratives visées à l’art. 8 de l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^5];
+- b. les unités administratives qui édifient des habitations collectives ou les cofinancent;
+- c. les unités administratives qui accordent des aides financières ou des indemnités au sens de la loi du 5 octobre 1990 sur les subventions[^6].
 
-O sur l’égalité pour les handicapés
+<sup>2</sup> Ces unités administratives élaborent, chacune pour son domaine de compétence, un programme propre à adapter les constructions et installations aux besoins des personnes handicapées dans le cadre des moyens disponibles.
 
-151.31
+<sup>3</sup> Les dispositions de l’OTHand[^7] sont réservées.
 
-a. 4 les unités administratives visées à l’art. 8 de l’ordonnance du 5 décembre
-2008 concernant la gestion de l’immobilier et la logistique de la Confédération5;
-b.
+# Section 5 Prestations de la Confédération
 
-les unités administratives qui édifient des habitations collectives ou les cofinancent;
+###### Art. 9 Service direct au public
 
-c.
+<sup>1</sup> Lorsqu’elles fournissent un service direct au public, les unités administratives centralisées et décentralisées de l’administration fédérale et les organisations et entreprises selon l’art. 2 de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^8] ainsi que les organisations et entreprises titulaires d’une concession fédérale prennent les mesures architecturales et techniques nécessaires pour rendre leurs prestations accessibles aux personnes handicapées.
 
-les unités administratives qui accordent des aides financières ou des indemnités au sens de la loi du 5 octobre 1990 sur les subventions6.
+<sup>2</sup> En particulier, elles équipent leurs automates de dispositifs adéquats pour que les personnes handicapées puissent les utiliser.
 
-2 Ces unités administratives élaborent, chacune pour son domaine de compétence, un
+<sup>3</sup> Elles assurent l’assistance nécessaire aux personnes handicapées qui, en raison de la nature de leur handicap, ne peuvent procéder aux démarches ou aux opérations requises à l’aide de moyens techniques.
 
-programme propre à adapter les constructions et installations aux besoins des personnes handicapées dans le cadre des moyens disponibles.
-3 Les dispositions de l’OTHand7 sont réservées.
+<sup>4</sup> Les dispositions de l’OTHand[^9] sont réservées.
 
-Section 5
+###### Art. 10 Prestations sur Internet
 
-Prestations de la Confédération
+<sup>1</sup> L’information et les prestations de communication ou de transaction proposées sur Internet doivent être accessibles aux personnes handicapées de la parole, de l’ouïe, de la vue ou handicapées moteur. À cet effet, les sites doivent être aménagés conformément aux standards informatiques internationaux, notamment aux directives régissant l’accessibilité des pages Internet, édictées par le Consortium World Wide Web (W3C) et, subsidiairement, aux standards nationaux.
 
-Art. 9
+<sup>2</sup>
 
-Service direct au public
+Les unités administratives et organes suivants adoptent les directives nécessaires:
 
-1 Lorsqu’elles fournissent un service direct au public, les unités administratives cen-
+- a.[^10] le secteur Transformation numérique et gouvernance de l’informatique de la Chancellerie fédérale, pour les unités administratives selon l’art. 2, al. 1, LOGA[^11];
+- b. les organes responsables des unités administratives, organisations et entreprises selon l’art. 2, al. 3 et 4, LOGA ainsi que les organisations et entreprises titulaires d’une concession fédérale, pour leur domaine d’activité respectif.
 
-tralisées et décentralisées de l’administration fédérale et les organisations et entreprises selon l’art. 2 de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)8 ainsi que les organisations et entreprises
-titulaires d’une concession fédérale prennent les mesures architecturales et techniques nécessaires pour rendre leurs prestations accessibles aux personnes handicapées.
-2 En particulier, elles équipent leurs automates de dispositifs adéquats pour que les
+<sup>3</sup> Les directives sont établies en collaboration avec les organisations d’aide aux personnes handicapées et les organisations professionnelles qui sont spécialisées en matière d’informatique et de communication. Elles sont périodiquement mises à jour en fonction des progrès techniques réalisés dans la branche.
 
-personnes handicapées puissent les utiliser.
-3 Elles assurent l’assistance nécessaire aux personnes handicapées qui, en raison de
+###### Art. 11 Mesures spéciales pour les personnes handicapées de la parole, <br>de l’ouïe ou de la vue (art. 14, al. 1, LHand)
 
-la nature de leur handicap, ne peuvent procéder aux démarches ou aux opérations
-requises à l’aide de moyens techniques.
-4 Les dispositions de l’OTHand9 sont réservées.
+Les unités administratives, organisations et entreprises selon l’art. 2 LOGA[^12] prennent, sur demande d’une personne handicapée de la parole, de l’ouïe ou de la vue, les mesures nécessaires pour que les responsables du dossier de cette personne puissent communiquer avec elle. Ces mesures doivent être prises dans un délai qui tienne compte de l’urgence du cas et des circonstances.
 
-Art. 10
+# Section 6 Mesures dans le domaine du personnel de la Confédération
 
-Prestations sur Internet
-
-1 L’information et les prestations de communication ou de transaction proposées sur
-
-Internet doivent être accessibles aux personnes handicapées de la parole, de l’ouïe,
-de la vue ou handicapées moteur. A cet effet, les sites doivent être aménagés conformément aux standards informatiques internationaux, notamment aux directives
-
-4
-5
-6
-7
-8
-9
-
-Nouvelle teneur selon le ch. I de l’O du 28 avr. 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 1737).
-RS 172.010.21
-RS 616.1
-RS 151.34
-RS 172.010
-RS 151.34
-
-5
-
-151.31
-
-Egalité
-
-régissant l’accessibilité des pages Internet, édictées par le Consortium World Wide
-Web (W3C) et, subsidiairement, aux standards nationaux.
-2 Les unités administratives et organes suivants adoptent les directives nécessaires:
-
-a.
-
-le Conseil de l’informatique prévu à l’art. 11 de l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale10 et la Chancellerie fédérale, pour les unités administratives selon l’art. 2, al. 1, LOGA11;
-
-b.
-
-les organes responsables des unités administratives, organisations et entreprises selon l’art. 2, al. 3 et 4, LOGA ainsi que les organisations et entreprises titulaires d’une concession fédérale, pour leur domaine d’activité
-respectif.
-
-3 Les directives sont établies en collaboration avec les organisations d’aide aux per-
-
-sonnes handicapées et les organisations professionnelles qui sont spécialisées en
-matière d’informatique et de communication. Elles sont périodiquement mises à jour
-en fonction des progrès techniques réalisés dans la branche.
-Art. 11
-
-Mesures spéciales pour les personnes handicapées de la parole,
-de l’ouïe ou de la vue
-
-(art. 14, al. 1, LHand)
-
-Les unités administratives, organisations et entreprises selon l’art. 2 LOGA12 prennent, sur demande d’une personne handicapée de la parole, de l’ouïe ou de la vue,
-les mesures nécessaires pour que les responsables du dossier de cette personne puissent communiquer avec elle. Ces mesures doivent être prises dans un délai qui
-tienne compte de l’urgence du cas et des circonstances.
-
-Section 6
-Mesures dans le domaine du personnel de la Confédération
 (art. 13 LHand)
 
-Art. 12
+###### Art. 12 Adaptation de l’environnement professionnel
 
-Adaptation de l’environnement professionnel
+<sup>1</sup>
 
-1 L’employeur prend les mesures nécessaires pour adapter l’environnement profes-
+L’employeur prend les mesures nécessaires pour adapter l’environnement professionnel aux besoins de ses employés handicapés, notamment en aménageant:
 
-sionnel aux besoins de ses employés handicapés, notamment en aménageant:
+- a. les locaux de travail;
+- b. le poste de travail;
+- c. les horaires de travail;
+- d. les possibilités de perfectionnement professionnel;
+- e. le plan de carrière.
 
-10
-11
-12
+<sup>2</sup> Il prend les mesures nécessaires pour aménager ses réseaux informatiques internes (Intranet) conformément aux principes énoncés à l’art. 10, al. 1.
 
-6
+###### Art. 13 Délégué à l’intégration des personnes handicapées
 
-a.
+L’employeur désigne, parmi les membres de son personnel, une personne qui le conseille ainsi que l’employé handicapé pour les questions liées à l’intégration des personnes handicapées dans l’environnement professionnel.
 
-les locaux de travail;
+###### Art. 14 Motivation d’un refus d’embauche
 
-b.
+La personne handicapée qui a des raisons de penser que sa candidature n’a pas été retenue à cause de son handicap peut exiger de l’employeur qu’il indique par écrit les motifs pour lesquels la candidature a été écartée.
 
-le poste de travail;
+###### Art. 15 Coordination
 
-c.
+L’Office fédéral du personnel coordonne la mise en œuvre des mesures de politique du personnel prises pour assurer l’égalité des personnes handicapées dans l’administration centrale.
 
-les horaires de travail;
+# Section 7 Aides financières
 
-d.
+###### Art. 16 Programmes spéciaux pour les personnes handicapées de la parole, de l’ouïe ou de la vue (art. 14, al. 3, LHand)
 
-les possibilités de perfectionnement professionnel;
+<sup>1</sup>
 
-e.
+La Confédération peut octroyer des aides financières aux cantons qui, dans le cadre de l’enseignement de base:
 
-le plan de carrière.
-[RO 2003 3687, 2007 3401 art. 22, al. 2, 2010 635 annexe, ch. 2, 2011 4491. RO 2011
-6093 art. 29, al. 1]. Actuellement: O du 9 déc. 2011 (RS 172.010.58).
-RS 172.010
-RS 172.010
+- a. prennent les mesures personnelles et organisationnelles nécessaires pour que les enfants et adolescents handicapés de la parole, de l’ouïe ou de la vue puissent suivre l’enseignement dispensé dans les classes régulières;
+- b. dispensent aux enfants et adolescents non handicapés de la parole, de l’ouïe ou de la vue un enseignement du langage des signes ou de l’écriture braille.
 
-O sur l’égalité pour les handicapés
+<sup>2</sup>
 
-151.31
+Elle peut octroyer des aides financières aux organisations et institutions à but non lucratif d’importance nationale qui:
 
-2 Il prend les mesures nécessaires pour aménager ses réseaux informatiques internes
+- a. fournissent l’assistance nécessaire aux personnes handicapées de la parole, de l’ouïe ou de la vue pour qu’elles puissent communiquer entre elles et avec les autres personnes;
+- b. participent à la formation d’assistants spécialisés dans la communication avec les personnes handicapées de la parole, de l’ouïe ou de la vue.
 
-(Intranet) conformément aux principes énoncés à l’art. 10, al. 1.
-Art. 13
+<sup>3</sup> Les aides sont affectées à des programmes limités dans le temps.
 
-Délégué à l’intégration des personnes handicapées
+###### Art. 17 Programmes en faveur de l’intégration des personnes handicapées (art. 16, al. 3, LHand)
 
-L’employeur désigne, parmi les membres de son personnel, une personne qui le
-conseille ainsi que l’employé handicapé pour les questions liées à l’intégration des
-personnes handicapées dans l’environnement professionnel.
-Art. 14
+<sup>1</sup>
 
-Motivation d’un refus d’embauche
+La Confédération peut affecter des aides financières en particulier à des programmes limités dans le temps:
 
-La personne handicapée qui a des raisons de penser que sa candidature n’a pas été
-retenue à cause de son handicap peut exiger de l’employeur qu’il indique par écrit
-les motifs pour lesquels la candidature a été écartée.
-Art. 15
+- a. qui sont fortement axés sur la pratique;
+- b. dont l’impact perdure au-delà de la durée du versement de l’aide;
+- c. qui sont propres à promouvoir la coopération avec d’autres organisations;
+- d. qui permettent une liaison avec d’autres programmes, ou
+- e. qui présentent un caractère expérimental.
 
-Coordination
+<sup>2</sup>
 
-L’Office fédéral du personnel coordonne la mise en œuvre des mesures de politique
-du personnel prises pour assurer l’égalité des personnes handicapées dans l’administration centrale.
+Elle peut également allouer des aides dans le but:
 
-Section 7
+- a. de développer des bases pour les programmes;
+- b. d’évaluer des programmes existants;
+- c. de promouvoir le travail de sensibilisation.
 
-Aides financières
+###### Art. 18 Projets pilotes destinés à favoriser l’intégration professionnelle (art. 17 LHand)
 
-Art. 16
+<sup>1</sup>
 
-Programmes spéciaux pour les personnes handicapées de la parole,
-de l’ouïe ou de la vue
-(art. 14, al. 3, LHand)
+La Confédération peut affecter des aides financières en particulier à des projets limités dans le temps:
 
-1 La Confédération peut octroyer des aides financières aux cantons qui, dans le cadre
+- a. qui permettent d’intégrer des personnes handicapées dans des processus de travail;
+- b. qui permettent de maintenir dans leur emploi des personnes menacées d’un handicap;
+- c. qui favorisent, dans les entreprises, le développement de postes de travail adaptés aux personnes handicapées;
+- d. qui permettent d’expérimenter des formes de collaboration entre les personnes handicapées et les personnes non handicapées.
 
-de l’enseignement de base:
-a.
+<sup>2</sup>
 
-prennent les mesures personnelles et organisationnelles nécessaires pour que
-les enfants et adolescents handicapés de la parole, de l’ouïe ou de la vue
-puissent suivre l’enseignement dispensé dans les classes régulières;
+Des aides financières ne sont affectées à un projet que:
 
-b.
+- a. s’il a un impact qui perdure au-delà de la durée du versement de l’aide;
+- b. s’il est particulièrement bien adapté à l’organisation ou à l’entreprise bénéficiaires, ou
+- c. s’il présente un caractère expérimental.
 
-dispensent aux enfants et adolescents non handicapés de la parole, de l’ouïe
-ou de la vue un enseignement du langage des signes ou de l’écriture braille.
+###### Art. 19 Contribution propre
 
-2 Elle peut octroyer des aides financières aux organisations et institutions à but non
+Les aides financières au sens de la présente ordonnance ne sont versées que si les cantons, collectivités ou organisations responsables apportent aux programmes ou projets en cause la contribution qu’on peut attendre d’eux.
 
-lucratif d’importance nationale qui:
-a.
+###### Art. 20 Dépôt des requêtes
 
-fournissent l’assistance nécessaire aux personnes handicapées de la parole,
-de l’ouïe ou de la vue pour qu’elles puissent communiquer entre elles et avec
-les autres personnes;
+<sup>1</sup> Les requêtes d’aide financière au sens de la présente ordonnance doivent être déposées auprès du BFEH.
 
-b.
+<sup>2</sup> Le BFEH fixe les délais de dépôt annuels.[^13]
 
-participent à la formation d’assistants spécialisés dans la communication
-avec les personnes handicapées de la parole, de l’ouïe ou de la vue.
+<sup>3</sup>
 
-3 Les aides sont affectées à des programmes limités dans le temps.
+Sont joints à la requête:
 
-7
+- a. un descriptif détaillé du projet qui est à l’origine de la requête;
+- b. une présentation des objectifs;
+- c. un programme pour la mise en œuvre et la diffusion des résultats du projet (plan de transfert);
+- d. un plan d’évaluation;
+- e. un devis détaillé et un plan de financement;
+- f. tout renseignement utile concernant les organisations participant au projet;
+- g. un calendrier d’exécution.
 
-151.31
-Art. 17
+###### Art. 21 Examen des requêtes
 
-Egalité
+<sup>1</sup> Le BFEH examine les requêtes d’aide financière. Il peut faire appel à des spécialistes.
 
-Programmes en faveur de l’intégration des personnes handicapées
-(art. 16, al. 3, LHand)
+<sup>2</sup> Il accorde une attention particulière aux projets tenant compte des besoins spécifiques des femmes handicapées.
 
-1 La Confédération peut affecter des aides financières en particulier à des program-
+<sup>3</sup> Il peut exiger que les projets soient adaptés ou coordonnés avec d’autres.
 
-mes limités dans le temps:
-a.
+###### Art. 22 Fixation du montant des aides financières
 
-qui sont fortement axés sur la pratique;
+<sup>1</sup> Le montant de l’aide financière est, dans les limites des crédits accordés, proportionnel aux dépenses ou déterminé de manière forfaitaire. S’il est proportionnel aux dépenses, un plafond est préalablement fixé.
 
-b.
+<sup>2</sup> L’aide financière est allouée sous forme de versement unique ou en plusieurs tranches.
 
-dont l’impact perdure au-delà de la durée du versement de l’aide;
-
-c.
-
-qui sont propres à promouvoir la coopération avec d’autres organisations;
-
-d.
-
-qui permettent une liaison avec d’autres programmes, ou
-
-e.
-
-qui présentent un caractère expérimental.
-
-2 Elle peut également allouer des aides dans le but:
-
-a.
-
-de développer des bases pour les programmes;
-
-b.
-
-d’évaluer des programmes existants;
-
-c.
-
-de promouvoir le travail de sensibilisation.
-
-Art. 18
-
-Projets pilotes destinés à favoriser l’intégration professionnelle
-(art. 17 LHand)
-
-1 La Confédération peut affecter des aides financières en particulier à des projets
-
-limités dans le temps:
-a.
-
-qui permettent d’intégrer des personnes handicapées dans des processus de
-travail;
-
-b.
-
-qui permettent de maintenir dans leur emploi des personnes menacées d’un
-handicap;
-
-c.
-
-qui favorisent, dans les entreprises, le développement de postes de travail
-adaptés aux personnes handicapées;
-
-d.
-
-qui permettent d’expérimenter des formes de collaboration entre les personnes handicapées et les personnes non handicapées.
-
-2 Des aides financières ne sont affectées à un projet que:
-
-a.
-
-s’il a un impact qui perdure au-delà de la durée du versement de l’aide;
-
-b.
-
-s’il est particulièrement bien adapté à l’organisation ou à l’entreprise bénéficiaires, ou
-
-c.
-
-s’il présente un caractère expérimental.
-
-Art. 19
-
-Contribution propre
-
-Les aides financières au sens de la présente ordonnance ne sont versées que si les
-cantons, collectivités ou organisations responsables apportent aux programmes ou
-projets en cause la contribution qu’on peut attendre d’eux.
-
-8
-
-O sur l’égalité pour les handicapés
-
-Art. 20
-
-151.31
-
-Dépôt des requêtes
-
-1 Les requêtes d’aide financière au sens de la présente ordonnance doivent être
-
-déposées auprès du BFEH.
-2 Le BFEH fixe les délais de dépôt annuels.13
-3 Sont joints à la requête:
-
-a.
-
-un descriptif détaillé du projet qui est à l’origine de la requête;
-
-b.
-
-une présentation des objectifs;
-
-c.
-
-un programme pour la mise en œuvre et la diffusion des résultats du projet
-(plan de transfert);
-
-d.
-
-un plan d’évaluation;
-
-e.
-
-un devis détaillé et un plan de financement;
-
-f.
-
-tout renseignement utile concernant les organisations participant au projet;
-
-g.
-
-un calendrier d’exécution.
-
-Art. 21
-
-Examen des requêtes
-
-1 Le BFEH examine les requêtes d’aide financière. Il peut faire appel à des spécia-
-
-listes.
-2 Il accorde une attention particulière aux projets tenant compte des besoins spécifi-
-
-ques des femmes handicapées.
-3 Il peut exiger que les projets soient adaptés ou coordonnés avec d’autres.
-
-Art. 22
-
-Fixation du montant des aides financières
-
-1 Le montant de l’aide financière est, dans les limites des crédits accordés, propor-
-
-tionnel aux dépenses ou déterminé de manière forfaitaire. S’il est proportionnel aux
-dépenses, un plafond est préalablement fixé.
-2 L’aide financière est allouée sous forme de versement unique ou en plusieurs tran-
-
-ches.
-Art. 23
-
-Décision
+###### Art. 23 Décision
 
 Le DFI est compétent pour allouer les aides financières. Il peut déléguer cette compétence au BFEH.
-Art. 24
 
-Supervision et établissement du rapport
+###### Art. 24 Supervision et établissement du rapport
 
-1 Le BFEH supervise l’exécution du projet.
+<sup>1</sup> Le BFEH supervise l’exécution du projet.
 
-13
+<sup>2</sup> Le requérant renseigne régulièrement le BFEH sur le déroulement du projet et établit à son intention un rapport final, au plus tard trois mois après l’achèvement des travaux.
 
-Nouvelle teneur selon le ch. I de l’O du 28 avr. 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 1737).
+<sup>3</sup> Le BFEH édicte des instructions relatives à l’établissement du rapport.
 
-9
+###### Art. 25 Évaluation du projet
 
-151.31
+<sup>1</sup> Le BFEH examine l’évaluation du projet effectuée par le requérant.
 
-Egalité
+<sup>2</sup> Il peut faire appel à des spécialistes.
 
-2 Le requérant renseigne régulièrement le BFEH sur le déroulement du projet et
+# Section 8 Dispositions finales
 
-établit à son intention un rapport final, au plus tard trois mois après l’achèvement
-des travaux.
-3 Le BFEH édicte des instructions relatives à l’établissement du rapport.
-
-Art. 25
-
-Evaluation du projet
-
-1 Le BFEH examine l’évaluation du projet effectuée par le requérant.
-2 Il peut faire appel à des spécialistes.
-
-Section 8
-
-Dispositions finales
-
-Art. 26
-
-Modification du droit en vigueur
+###### Art. 26 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée à l’annexe 2.
-Art. 27
 
-Entrée en vigueur
+###### Art. 27 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er janvier 2004.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2004.
 
-10
+Annexe 1
 
-O sur l’égalité pour les handicapés
-
-151.31
-Annexe 114
 (art. 5)
 
-Liste des organisations qualifiées pour agir ou pour recourir
-1.
+# Liste des organisations qualifiées pour agir ou pour recourir
 
-AGILE.CH Les organisations de personnes avec handicap
-
-2.
-
-Federazione Ticinese Integrazione Andicap
-
-3.
-
-pro audito schweiz
-
-4.
-
-Pro Infirmis
-
-5.
-
-Procap
-
-6.
-
-Inclusion Handicap
-
-7.
-
-Association suisse des paraplégiques (ASP)
-
-8.
-
-Fédération suisse des aveugles et malvoyants (FSA)
-
-9.
-
-Union suisse des aveugles Entraide des aveugles et des malvoyants (USA)
-
-10.
-
-Union centrale suisse pour le bien des aveugles (UCBA)
-
-11.
-
-Association suisse pour organisations de sourds et malentendants (Sonos)
-
-12.
-
-Fondation en faveur d’un environnement construit adapté aux handicapés
-
-13.
-
-Fédération Suisse des Sourds (SGB-FSS)
-
-14.
-
-insieme Fédération suisse des associations de parents de personnes mentalement handicapées
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 5561).
-
-11
-
-151.31
-
-Egalité
+- 1. AGILE.CH Les organisations de personnes avec handicap
+- 2. Federazione Ticinese Integrazione Andicap
+- 3. pro audito schweiz
+- 4. Pro Infirmis
+- 5. Procap
+- 6. Inclusion Handicap
+- 7. Association suisse des paraplégiques (ASP)
+- 8. Fédération suisse des aveugles et malvoyants (FSA)
+- 9. Union suisse des aveugles Entraide des aveugles et des malvoyants (USA)
+- 10. Union centrale suisse pour le bien des aveugles (UCBA)
+- 11. Association suisse pour organisations de sourds et malentendants (Sonos)
+- 12. Fondation en faveur d’un environnement construit adapté aux handicapés
+- 13. Fédération Suisse des Sourds (SGB-FSS)
+- 14. insieme Fédération suisse des associations de parents de personnes mentalement handicapées
 
 Annexe 2
+
 (art. 26)
 
-Modification du droit en vigueur
+# Modification du droit en vigueur
+
 Les ordonnances suivantes sont modifiées comme suit:
-...15
 
-15
+...[^14]
 
-12
-
-Les mod. peuvent être consultées au RO 2003 4501.
+[^1]: RS 151.3
+[^2]: RS 151.34
+[^3]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2010, en vigueur depuis le 1er juin 2010 (RO 2010 1737).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2010, en vigueur depuis le 1er juin 2010 (RO 2010 1737).
+[^5]: RS 172.010.21
+[^6]: RS 616.1
+[^7]: RS 151.34
+[^8]: RS 172.010
+[^9]: RS 151.34
+[^10]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^11]: RS 172.010
+[^12]: RS 172.010
+[^13]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2010, en vigueur depuis le 1er juin 2010 (RO 2010 1737).
+[^14]: Les mod. peuvent être consultées au RO 2003 4501.
