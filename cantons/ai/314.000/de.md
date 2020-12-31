@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "314.000"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/314.000/versions/1177/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/314.000/versions/1847/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1158"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung
 
 (EG JStPO)
 
-vom 25.04.2010 (Stand 01.01.2011)
+vom 25.04.2010 (Stand 01.01.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -51,7 +51,21 @@ beschliesst:
 
 <sup>2</sup> Sie bestellt auf Antrag des Jugendanwaltes einen amtlichen Verteidiger (Art. 25 Abs. 1 JStPO).
 
-<sup>3</sup> Sie ist Aufsichtsinstanz über die Strafverfolgungsbehörden, enthält sich aber Einwirkungen auf die Gestaltung hängiger Verfahren.
+<sup>3</sup> Sie führt die Aufsicht über die Strafverfolgungsbehörden. Diese umfasst: \*
+
+- a) \* die organisatorischen, administrativen und personellen Belange;
+- b) \* die Abwicklung der Fälle (Geschäftsführung), ausgenommen die Rechtsanwendung im konkreten Einzelfall;
+- c) \* die Beurteilung von Aufsichtsbeschwerden, soweit die eidgenössischen Strafprozessvorschriften keine andere Zuständigkeit vorsehen.
+
+<sup>4</sup> Sie hat zur Wahrnehmung ihrer Aufgabe ein Einsichts- und Auskunftsrecht, und sie kann Weisungen erteilen. In Verfahrensakten kann sie nur Einsicht nehmen, wenn dies für die Beurteilung einer Aufsichtsbeschwerde erforderlich ist oder das Verfahren rechtskräftig abgeschlossen ist. \*
+
+###### Art. 5a \* Fachkommission
+
+<sup>1</sup> Die für die Strafverfolgungsbehörden im Erwachsenenstrafbereich bestehende Fachkommission nimmt die gleichen Aufgaben mit den gleichen Rechten und Pflichten auch gegenüber den Strafbehörden im Jugendstrafbereich wahr.
+
+<sup>2</sup> Die Kommission erstattet der Standeskommission jährlich Bericht und kann Anträge stellen. Für aufsichtsrechtliche Massnahmen bleibt die Standeskommission zuständig.
+
+<sup>3</sup> Hat die Fachkommission einen Abklärungsauftrag ausgeführt, zu welchem die Standeskommission durch den Grossen Rat verpflichtet wurde, erstattet die Standeskommission dem Grossen Rat über die Ergebnisse in geeigneter Form Bericht, beispielsweise mittels einer anonymisierten Fassung des Berichts der Fachkommission.
 
 ###### Art. 6 Zwangsmassnahmengericht
 
@@ -80,12 +94,24 @@ cGS -
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 25.04.2010 | 01.01.2011 | Erlass | Erstfassung | - |
+| 28.04.2019 | 01.01.2021 | Art. 5 Abs. 3 | geändert | 2020-29 |
+| 28.04.2019 | 01.01.2021 | Art. 5 Abs. 3, a) | eingefügt | 2020-29 |
+| 28.04.2019 | 01.01.2021 | Art. 5 Abs. 3, b) | eingefügt | 2020-29 |
+| 28.04.2019 | 01.01.2021 | Art. 5 Abs. 3, c) | eingefügt | 2020-29 |
+| 28.04.2019 | 01.01.2021 | Art. 5 Abs. 4 | eingefügt | 2020-29 |
+| 28.04.2019 | 01.01.2021 | Art. 5a | eingefügt | 2020-29 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 25.04.2010 | 01.01.2011 | Erstfassung | - |
+| Art. 5 Abs. 3 | 28.04.2019 | 01.01.2021 | geändert | 2020-29 |
+| Art. 5 Abs. 3, a) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-29 |
+| Art. 5 Abs. 3, b) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-29 |
+| Art. 5 Abs. 3, c) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-29 |
+| Art. 5 Abs. 4 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-29 |
+| Art. 5a | 28.04.2019 | 01.01.2021 | eingefügt | 2020-29 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 [^2]: Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
