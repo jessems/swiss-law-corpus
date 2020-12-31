@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.16"
 title: "Verordnung zur Quellensteuer"
 lang: "de"
-version: "2017-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/331.16/versions/1662/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/331.16/versions/2802/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2744"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>zur Quellensteuer
 
-Vom 06.09.1994 (Stand 01.01.2017)
+Vom 06.09.1994 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf die §§ 68a-s des Gesetzes vom 7. Februar 1974[^1] über die Staats- und Gemeindesteuern (Steuergesetz), \*
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie auf die §§ 68a–u des Gesetzes vom 7. Februar 1974[^2] über die Staats- und Gemeindesteuern (Steuergesetz), \*
 
 beschliesst:
 
@@ -30,15 +30,16 @@ beschliesst:
 - 1. Tarifcode A: für alleinstehende Steuerpflichtige (ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Steuerpflichtige), die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
 - 2. Tarifcode B: für in rechtlich oder tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen nur eine Ehegatte erwerbstätig ist;
 - 3. Tarifcode C: für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen beide Ehegatten erwerbstätig sind und zwar auch dann, wenn diese Erwerbseinkünfte ergänzend ordentlich veranlagt werden. Der Tarif C gelangt auch zur Anwendung, wenn der andere Ehegatte im Ausland einer Erwerbstätigkeit nachgeht;
-- 4. Tarifcode D: für Personen mit Nebenerwerbseinkommen oder für Personen mit Ersatzeinkünften;
+- 4. \* Tarifcode D: für Personen, die Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung erhalten;
 - 5. Tarifcode E: für Personen, die im vereinfachten Abrechnungsverfahren über die Sozialversicherungsanstalten besteuert werden;
 - 6. Tarifcode F: für doppelverdienende Grenzgängerinnen und Grenzgänger, die in einer italienischen Grenzgemeinde leben und deren Ehegatte ausserhalb der Schweiz erwerbstätig ist;
+- 6<sup>bis</sup>. \* Tarifcode G: für Personen, die Ersatzeinkünfte nach § 2 direkt von der Versicherung und nicht vom Arbeitgeber ausbezahlt erhalten;
 - 7. Tarifcode H: für alleinstehende Steuerpflichtige (ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Steuerpflichtige), die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
-- 8. Tarifcode L: für echte Grenzgängerinnen und Grenzgänger nach dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für eine Einstufung nach Tarif A erfüllen würden;
-- 9. Tarifcode M: für echte Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für eine Einstufung nach Tarif B erfüllen würden;
-- 10. Tarifcode N: für echte Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für eine Einstufung nach Tarif C erfüllen würden;
-- 11. Tarifcode O: für echte Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für eine Einstufung nach Tarif D erfüllen würden;
-- 12. Tarifcode P: für echte Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für eine Einstufung nach Tarif H erfüllen würden.
+- 8. \* Tarifcode L: für Grenzgängerinnen und Grenzgänger nach dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
+- 9. \* Tarifcode M: für Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen;
+- 10. \* Tarifcode N: für Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen;
+- 11. \* Tarifcode P: für Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen;
+- 12. \* Tarifcode Q: für Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den Tarifcode G erfüllen.
 
 Die Tarife B, C, M und N gelten auch für eingetragene Partnerschaften. Die Kirchensteuerpflicht wird in den Tarifbezeichnungen wie folgt abgebildet: Y mit Kirchensteuerpflicht, N ohne Kirchensteuerpflicht
 
@@ -52,7 +53,7 @@ Die Tarife B, C, M und N gelten auch für eingetragene Partnerschaften. Die Kirc
 
 ###### § 2 Ersatzeinkünfte
 
-<sup>1</sup> Der Quellensteuer unterworfen sind nach § 68b Absatz 2 des Steuergesetzes alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen. \*
+<sup>1</sup> Der Quellensteuer unterworfen sind nach § 68b Abs. 2 Bst. b des Steuergesetzes alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen. \*
 
 <sup>2</sup> Nach dem entsprechenden Tarif gemäss § 1 Absatz 1 werden an der Quelle besteuert:
 
@@ -64,35 +65,42 @@ Die Tarife B, C, M und N gelten auch für eingetragene Partnerschaften. Die Kirc
 
 ###### § 3 Nachträgliche ordentliche Veranlagung
 
-<sup>1</sup> Übersteigen die Bruttoeinkünfte in einem Kalenderjahr 120'000 Fr., so werden für dieses und die folgenden Jahre bis zum Ende der Quellensteuerpflicht nachträgliche Veranlagungen im ordentlichen Verfahren gemäss § 68h Absatz 2 des Steuergesetzes durchgeführt. Die an der Quelle abgezogenen Steuern werden zinslos angerechnet. Die ordentliche Veranlagung wird auch beibehalten, wenn die vorerwähnte Limite vorübergehend oder dauernd wieder unterschritten wird. \*
+<sup>1</sup> Eine Person wird nach § 68h Abs. 1 des Steuergesetzes nachträglich ordentlich veranlagt, wenn ihr Bruttoeinkommen aus unselbständiger Erwerbstätigkeit in einem Steuerjahr mindestens CHF 120'000 beträgt. Bei Zweiverdiener-Ehepaaren muss das Bruttoeinkommen von Ehemann oder Ehefrau mindestens CHF 120'000 betragen. \*
 
-<sup>2</sup> Der Arbeitgeber ist verpflichtet, die betreffenden Steuerpflichtigen der kantonalen Steuerverwaltung zu melden.
+<sup>2</sup> Der Arbeitgeber ist verpflichtet, die betreffende steuerpflichtige Person der kantonalen Steuerverwaltung zu melden. \*
+
+<sup>3</sup> Bei unterjähriger Steuerpflicht berechnet sich der Mindestbetrag nach dem auf 12 Monate berechneten regelmässigen Bruttoeinkommen. \*
+
+<sup>4</sup> Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpflicht beibehalten, und zwar unabhängig davon, ob das Bruttoeinkommen vorübergehend oder dauernd unter den Mindestbetrag von CHF 120'000 fällt, Ehepaare sich scheiden lassen oder sich tatsächlich oder rechtlich trennen. Die an der Quelle abgezogenen Steuern werden zinslos angerechnet. \*
 
 ###### § 4 Wechsel zwischen Quellensteuer und ordentlicher Veranlagung
 
-<sup>1</sup> Erhält eine bisher an der Quelle besteuerte Person die Niederlassungsbewilligung, so wird sie ab Beginn des folgenden Monats im ordentlichen Verfahren veranlagt.
+<sup>1</sup> Eine bisher an der Quelle besteuerte Person wird für die ganze Steuerperiode im ordentlichen Verfahren veranlagt, wenn sie: \*
 
-<sup>2</sup> Heiratet eine bisher an der Quelle besteuerte Person eine Person mit Schweizer Bürgerrecht oder mit Niederlassungsbewilligung, so wird sie ab Beginn des folgenden Monats im ordentlichen Verfahren veranlagt. Die gleiche Folge hat die Eintragung einer Partnerschaft. \*
+- a. \* die Niederlassungsbewilligung erhält;
+- b. \* eine Person mit Schweizer Bürgerrecht oder mit Niederlassungsbewilligung heiratet.
 
-<sup>3</sup> Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehepartner mit Schweizer Bürgerrecht oder Niederlassungsbewilligung löst für eine ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des folgenden Monats wieder die Besteuerung an der Quelle aus. Die gleiche Folge haben die gerichtliche Auflösung sowie die tatsächliche oder rechtliche Trennung bei eingetragener Partnerschaft. \*
+<sup>2</sup> Die Quellensteuer ist ab dem Folgemonat nach der Erteilung der Niederlassungsbewilligung oder der Heirat nicht mehr geschuldet. Die an der Quelle abgezogene Steuer wird zinslos angerechnet. \*
+
+<sup>3</sup> Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der ordentlichen Besteuerung und dann der Quellensteuer, so wird die steuerpflichtige Person für das gesamte Jahr bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt. \*
+
+<sup>4</sup> Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehegatten mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen für eine ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des Folgemonats wieder die Besteuerung an der Quelle aus. \*
+
+<sup>5</sup> Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung sowie an der Quelle abgezogene Steuern sind anzurechnen. \*
 
 ###### § 5 Ordentliche Veranlagung bei Vergütungen aus dem Ausland
 
-<sup>1</sup> Erhält der Steuerpflichtige die Vergütungen von einem Leistungsschuldner im Ausland und werden diese nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz getragen, so wird er im ordentlichen Verfahren veranlagt.
+<sup>1</sup> Erhält eine steuerpflichtige Person die Vergütungen von einem im Ausland ansässigen Schuldner der steuerbaren Leistung, so wird sie im ordentlichen Verfahren veranlagt. \*
 
-###### § 6 Nebenerwerb
+<sup>2</sup> Sie wird jedoch im Kanton an der Quelle besteuert, wenn: \*
 
-<sup>1</sup> Der Nebenerwerb wird mit einem Einheitssatz von 9% des Bruttolohnes für die Staats- und Gemeindesteuer besteuert. \*
+- a. die Vergütung der Leistung von einer im Kanton gelegenen Betriebsstätte oder festen Einrichtung des Arbeitgebers getragen wird;
+- b. eine Arbeitnehmerentsendung unter verbundenen Gesellschaften vorliegt und die Gesellschaft mit Sitz im Kanton als faktischer Arbeitgeber zu qualifizieren ist; oder
+- c. ein ausländischer Personalverleiher Personal an einen Einsatzbetrieb im Kanton verleiht und die Vergütung der Leistung von diesem Einsatzbetrieb getragen wird.
 
-<sup>2</sup> Der D-Tarif gilt für Nebenerwerbe und Ersatzeinkünfte. Eine Nebenerwerbstätigkeit liegt vor, wenn die quellenbesteuerte Person selbst daneben ein Haupterwerbseinkommen erzielt. Dies gilt auch, wenn die quellenbesteuerte Person mehreren Teilzeitbeschäftigungen nachgeht. Das höchste Einkommen stellt dabei das Haupterwerbseinkommen dar und ist mit dem ordentlichen Quellensteuertarif (A, B oder C) zu besteuern. Gehen beide Ehegatten einer Erwerbstätigkeit nach, so ist unabhängig von der Verdiensthöhe das Einkommen von beiden Ehegatten mit dem Tarif C zu besteuern. \*
+###### § 6 \* …
 
-<sup>3</sup> Werden Haupt- und Nebenerwerbstätigkeit im gleichen Betrieb ausgeübt, ist der Nebenerwerb zusammen mit dem Haupterwerb in der betreffenden Zahltagsperiode zu besteuern.
-
-###### § 7 \* Nachträgliche Berücksichtigung von Abzügen
-
-<sup>1</sup> Weist die an der Quelle besteuerte Person nach, dass sie Schuldzinsen, Alimente, Einkäufe in die berufliche Vorsorge (2. Säule), Beiträge an die gebundene Selbstvorsorge (Säule 3a), Weiterbildungskosten, Kinderdrittbetreuungskosten oder durch internationalen Wochenaufenthalt, Krankheit, Unfall oder Invalidität verursachte Aufwendungen bezahlt hat, welche nicht bereits im Tarif enthalten sind, erfolgt eine anteilsmässige Rückerstattung der abgezogenen Steuer. \*
-
-<sup>2</sup> Gesuche um Rückerstattung sind spätestens bis Ende März des auf die Fälligkeit der Steuer folgenden Kalenderjahres an die kantonale Steuerverwaltung, Bereich Quellensteuer, zu richten.
+###### § 7 \* …
 
 # 2 Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
 
@@ -100,14 +108,14 @@ Die Tarife B, C, M und N gelten auch für eingetragene Partnerschaften. Die Kirc
 
 <sup>1</sup> Als Gewinnungskosten gelten die für die Erzielung der Einkünfte erforderlichen Auslagen, die mit der Veranstaltung in direktem Zusammenhang stehen und vom Quellensteuerpflichtigen selber getragen werden.
 
-<sup>2</sup> Für den Abzug der Gewinnungskosten ist eine Pauschale von 20% der Bruttoeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
+<sup>2</sup> … \*
 
 <sup>3</sup> Der Tarif für die Staats- und Gemeindesteuer nach Berücksichtigung der Gewinnungskosten beträgt bei Tageseinkünften:
 
-- a. bis 200 Fr.: 9,2%
-- b. von 201 Fr. bis 1000 Fr.: 12,6%
-- c. von 1001 Fr. bis 3000 Fr.: 15%
-- d. über 3000 Fr.: 18%
+- a. \* bis CHF 200: 9,2 %;
+- b. \* von CHF 201 bis CHF 1'000: 12,6 %;
+- c. \* von CHF 1'001 bis CHF 3'000: 15 %;
+- d. \* über CHF 3'000: 18 %.
 
 <sup>4</sup> Als Tageseinkünfte gelten die Einkünfte gemäss § 68l des Steuergesetzes, aufgeteilt auf die Auftritts- und Probetage. \*
 
@@ -125,11 +133,11 @@ Die Tarife B, C, M und N gelten auch für eingetragene Partnerschaften. Die Kirc
 
 ###### § 11 Im Ausland wohnhafte Empfängerinnen und Empfänger von Kapitalleistungen
 
-<sup>1</sup> Kapitalleistungen gemäss § 9 inklusive gleichartige Kapitalabfindungen des Arbeitgebers mit Vorsorgecharakter sowie Kapitalleistungen aus öffentlich-rechtlichem Arbeitsverhältnis im Sinne von § 68o des Steuergesetzes unterliegen ungeachtet staatsvertraglicher Regelungen immer einem Steuerabzug an der Quelle. Die Quellensteuer auf dem Bruttobetrag der Kapitalleistung (abgerundet auf die nächsten 1'000 Fr.) beträgt: \*
+<sup>1</sup> Kapitalleistungen gemäss § 9 inklusive gleichartige Kapitalabfindungen des Arbeitgebers mit Vorsorgecharakter sowie Kapitalleistungen aus öffentlich-rechtlichem Arbeitsverhältnis im Sinne von § 68o des Steuergesetzes unterliegen ungeachtet staatsvertraglicher Regelungen immer einem Steuerabzug an der Quelle. Die Quellensteuer auf dem Bruttobetrag der Kapitalleistung (abgerundet auf die nächsten CHF 1'000) beträgt: \*
 
-- a. für die ersten 400'000 Fr.: 3.2%
-- b. für über 400'000 Fr. liegende Beträge: 9.5%
-- c. insgesamt aber nicht mehr als 7.1%.
+- a. \* für die ersten CHF 400'000: 3,2 %;
+- b. \* für über CHF 400'000 liegende Beträge: 9,5 %;
+- c. \* insgesamt aber nicht mehr als 7,1 %.
 
 <sup>2</sup> Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn die Empfängerin oder der Empfänger der Kapitalleistung:
 
@@ -157,14 +165,16 @@ Die Tarife B, C, M und N gelten auch für eingetragene Partnerschaften. Die Kirc
 
 <sup>1</sup> Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger betragen als:
 
-- a. 300 Fr. insgesamt pro Schuldner der steuerbaren Leistung: bei Künstlerinnen und Künstlern, Sportlerinnen und Sportlern, Referentinnen und Referenten
-- b. 300 Fr. im Kalenderjahr:: bei Verwaltungsrätinnen und Verwaltungsräten
-- c. 300 Fr. im Kalenderjahr: bei Hypothekargläubigerinnen und Hypothekargläubigern
-- d. 1000 Fr. im Kalenderjahr:: bei Renten
+- a. \* CHF 300 insgesamt pro Schuldner der steuerbaren Leistung: bei Künstlerinnen und Künstlern, Sportlerinnen und Sportlern, Referentinnen und Referenten;
+- b. \* CHF 300 im Kalenderjahr: bei Verwaltungsrätinnen und Verwaltungsräten;
+- c. \* CHF 300 im Kalenderjahr: bei Hypothekargläubigerinnen und Hypothekargläubigern;
+- d. \* CHF 1'000 im Kalenderjahr: bei Renten.
 
 ###### § 14 \* Bezugsprovision
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung bei der Steuererhebung eine Entschädigung von 2% des abgezogenen Steuerbetrages. \*
+<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung bei der Steuererhebung eine Entschädigung von 1 % des abgezogenen Steuerbetrages. \*
+
+<sup>2</sup> Für Kapitalleistungen beträgt die Bezugsprovision 1 % des gesamten Quellensteuerbetrags, jedoch höchstens CHF 50 pro Kapitalleistung für die Quellensteuer von Bund, Kanton und Gemeinde. \*
 
 ###### § 14a \* Meldepflicht der Arbeitgeber
 
@@ -174,15 +184,15 @@ Die Tarife B, C, M und N gelten auch für eingetragene Partnerschaften. Die Kirc
 
 ###### § 15 Örtliche Zuständigkeit
 
-<sup>1</sup> Unter Vorbehalt von Absatz 3 hat der Schuldner der steuerbaren Leistung alle Steuerabzüge nach den Tarifen und Weisungen seines Wohnsitz-, Sitz- oder Betriebsstättekantons vorzunehmen und diesem gleichen Kanton abzuliefern. Steht diesem Kanton die Steuer nicht zu, so leitet er sie an den berechtigten Kanton weiter.
+<sup>1</sup> Der Schuldner der steuerbaren Leistung hat die Quellensteuer für Arbeitnehmer gemäss § 68a Abs. 1 des Steuergesetzes nach dem Recht jenes Kantons abzurechnen, in dem der Arbeitnehmer bei Fälligkeit der steuerbaren Leistung seinen steuerrechtlichen Wohnsitz oder Aufenthalt hat. \*
 
-<sup>2</sup> Im Einvernehmen mit den beteiligten Kantonen kann der Schuldner der steuerbaren Leistung in den Fällen nach Absatz 1, zweiter Satz, die Steuer nach dem Tarif des zuständigen Kantons erheben und sie direkt diesem Kanton abliefern.
+<sup>2</sup> Für Personen gemäss den §§ 68k, 68m, 68n, 68o, 68o<sup>bis</sup>, 68o<sup>ter</sup> und 68p des Steuergesetzes ist die Quellensteuer nach dem Recht jenes Kantons abzurechnen, in dem der Schuldner der steuerbaren Leistung im Zeitpunkt der Fälligkeit seinen Wohnsitz oder Aufenthalt oder seinen Sitz oder die Verwaltung oder eine Betriebsstätte hat, welche die steuerbare Leistung trägt. \*
 
-<sup>3</sup> Die vom ausserkantonalen Schuldner abgezogene und überwiesene Steuer wird an die nach dem Tarif des zuständigen Kantons geschuldete Steuer angerechnet.
+<sup>3</sup> Für Personen gemäss § 68l des Steuergesetzes ist die Quellensteuer nach dem Recht jenes Kantons abzurechnen, in dem der Künstler, Sportler oder Referent seine Tätigkeit ausübt. \*
 
 <sup>4</sup> Dem Steuerpflichtigen werden zuviel bezogene Steuern zinslos zurückerstattet; zuwenig bezogene Steuern werden von diesem zinslos nachgefordert.
 
-<sup>5</sup> Nachbezug und Rückerstattung erfolgen durch die kantonale Steuerverwaltung direkt beim Steuerpflichtigen.
+<sup>5</sup> Die Zuständigkeit für eine nachträgliche ordentliche Veranlagung von quellenbesteuerten Personen richtet sich nach den bundesrechtlichen Bestimmungen. \*
 
 ###### § 16 \* Fälligkeit der Steuer
 
@@ -198,7 +208,7 @@ Die Tarife B, C, M und N gelten auch für eingetragene Partnerschaften. Die Kirc
 
 ###### § 18 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung zur Quellensteuer vom 2. Juni 1992[^2] wird aufgehoben.
+<sup>1</sup> Die Verordnung zur Quellensteuer vom 2. Juni 1992[^3] wird aufgehoben.
 
 ###### § 19 Inkrafttreten
 
@@ -234,6 +244,49 @@ GS 31.699
 | 17.12.2013 | 01.01.2014 | § 14a | totalrevidiert | GS 38.341 |
 | 19.08.2014 | 01.01.2015 | § 14 Abs. 1 | geändert | GS 2014.085 |
 | 06.12.2016 | 01.01.2017 | § 12<sup>bis</sup> | eingefügt | GS 2016.068 |
+| 24.11.2020 | 01.01.2021 | Ingress | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, Bst. 4. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, Bst. 6<sup>bis</sup>. | eingefügt | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, Bst. 8. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, Bst. 9. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, Bst. 10. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, Bst. 11. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, Bst. 12. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 2 Abs. 1 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 3 Abs. 1 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 3 Abs. 2 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 3 Abs. 3 | eingefügt | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 3 Abs. 4 | eingefügt | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 4 Abs. 1 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 4 Abs. 1, Bst. a. | eingefügt | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 4 Abs. 1, Bst. b. | eingefügt | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 4 Abs. 2 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 4 Abs. 3 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 4 Abs. 4 | eingefügt | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 4 Abs. 5 | eingefügt | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 5 Abs. 1 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 5 Abs. 2 | eingefügt | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 6 | aufgehoben | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 7 | aufgehoben | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 8 Abs. 2 | aufgehoben | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 8 Abs. 3, Bst. a. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 8 Abs. 3, Bst. b. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 8 Abs. 3, Bst. c. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 8 Abs. 3, Bst. d. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 11 Abs. 1 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 11 Abs. 1, Bst. a. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 11 Abs. 1, Bst. b. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 11 Abs. 1, Bst. c. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 13 Abs. 1, Bst. a. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 13 Abs. 1, Bst. b. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 13 Abs. 1, Bst. c. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 13 Abs. 1, Bst. d. | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 14 Abs. 1 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 14 Abs. 2 | eingefügt | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 15 Abs. 1 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 15 Abs. 2 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 15 Abs. 3 | geändert | GS 2020.096 |
+| 24.11.2020 | 01.01.2021 | § 15 Abs. 5 | geändert | GS 2020.096 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -241,28 +294,72 @@ GS 31.699
 |---|---|---|---|---|
 | Erlass | 06.09.1994 | 01.01.1995 | Erstfassung | GS 31.699 |
 | Ingress | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
+| Ingress | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
 | § 1 | 17.12.2013 | 01.01.2014 | Titel geändert | GS 38.341 |
+| § 1 Abs. 1, Bst. 4. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 1 Abs. 1, Bst. 6<sup>bis</sup>. | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.096 |
+| § 1 Abs. 1, Bst. 8. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 1 Abs. 1, Bst. 9. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 1 Abs. 1, Bst. 10. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 1 Abs. 1, Bst. 11. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 1 Abs. 1, Bst. 12. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
 | § 1 Abs. 4 | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
 | § 1 Abs. 5 | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
 | § 2 Abs. 1 | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
+| § 2 Abs. 1 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
 | § 2 Abs. 3 | 05.11.1996 | 01.01.1997 | geändert | GS 32.615 |
 | § 3 Abs. 1 | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
+| § 3 Abs. 1 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 3 Abs. 2 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 3 Abs. 3 | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.096 |
+| § 3 Abs. 4 | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.096 |
+| § 4 Abs. 1 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 4 Abs. 1, Bst. a. | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.096 |
+| § 4 Abs. 1, Bst. b. | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.096 |
 | § 4 Abs. 2 | 19.12.2006 | 01.01.2007 | eingefügt | GS 35.1105 |
+| § 4 Abs. 2 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
 | § 4 Abs. 3 | 19.12.2006 | 01.01.2007 | eingefügt | GS 35.1105 |
+| § 4 Abs. 3 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 4 Abs. 4 | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.096 |
+| § 4 Abs. 5 | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.096 |
+| § 5 Abs. 1 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 5 Abs. 2 | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.096 |
+| § 6 | 24.11.2020 | 01.01.2021 | aufgehoben | GS 2020.096 |
 | § 6 Abs. 1 | 05.11.1996 | 01.01.1997 | geändert | GS 32.615 |
 | § 6 Abs. 2 | 17.12.2013 | 01.01.2014 | geändert | GS 38.341 |
 | § 7 | 21.10.2008 | 01.01.2009 | totalrevidiert | GS 36.790 |
+| § 7 | 24.11.2020 | 01.01.2021 | aufgehoben | GS 2020.096 |
 | § 7 Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | GS 37.273 |
+| § 8 Abs. 2 | 24.11.2020 | 01.01.2021 | aufgehoben | GS 2020.096 |
+| § 8 Abs. 3, Bst. a. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 8 Abs. 3, Bst. b. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 8 Abs. 3, Bst. c. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 8 Abs. 3, Bst. d. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
 | § 8 Abs. 4 | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
 | § 10 Abs. 1 | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
 | § 11 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | GS 38.341 |
+| § 11 Abs. 1 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 11 Abs. 1, Bst. a. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 11 Abs. 1, Bst. b. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 11 Abs. 1, Bst. c. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
 | § 12 Abs. 1 | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
 | § 12<sup>bis</sup> | 06.12.2016 | 01.01.2017 | eingefügt | GS 2016.068 |
+| § 13 Abs. 1, Bst. a. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 13 Abs. 1, Bst. b. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 13 Abs. 1, Bst. c. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 13 Abs. 1, Bst. d. | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
 | § 14 | 29.11.2011 | 01.01.2012 | totalrevidiert | GS 37.719 |
 | § 14 Abs. 1 | 19.08.2014 | 01.01.2015 | geändert | GS 2014.085 |
+| § 14 Abs. 1 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 14 Abs. 2 | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.096 |
 | § 14a | 17.12.2013 | 01.01.2014 | totalrevidiert | GS 38.341 |
+| § 15 Abs. 1 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 15 Abs. 2 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 15 Abs. 3 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
+| § 15 Abs. 5 | 24.11.2020 | 01.01.2021 | geändert | GS 2020.096 |
 | § 16 | 21.10.2008 | 01.01.2009 | totalrevidiert | GS 36.790 |
 | § 17 | 21.10.2008 | 01.01.2009 | totalrevidiert | GS 36.790 |
 
-[^1]: GS 25.427, SGS 331
-[^2]: GS 31.70
+[^1]: SGS 100
+[^2]: SGS 331
+[^3]: GS 31.70
