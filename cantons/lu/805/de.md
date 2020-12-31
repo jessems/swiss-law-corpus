@@ -1,19 +1,21 @@
 ---
 jurisdiction: "LU"
 number: "805"
-title: "Verordnung über die universitären Medizinalberufe"
+title: "Medizinalberufeverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3556/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "lexwork"
 ---
 
 805
 
-Verordnung<br>über die universitären Medizinalberufe
+Medizinalberufeverordnung \*
 
-vom 28.04.2009 (Stand 01.04.2020)
+(MbV)
+
+vom 28.04.2009 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -29,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung regelt
 
-- a. die Einzelheiten der Berufsausübungsbewilligung (Bewilligung) bei den universitären Medizinalberufen,
+- a. \* die Einzelheiten der Berufsausübungsbewilligung und der Betriebsbewilligung bei den universitären Medizinalberufen,
 - b. \* die besonderen Rechte und Pflichten der Personen, die einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben,
 - c. die Stellvertretung und die Assistenz,
 - d. die Obduktion und die Organentnahme.
@@ -42,7 +44,7 @@ beschliesst:
 
 ###### § 3 Zuständigkeiten
 
-<sup>1</sup> Für Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertreter- und der Assistentenbewilligung sowie der Führung einer Zweigpraxis sind zuständig \*
+<sup>1</sup> Für Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertreter-, der Assistenten- und einer allfälligen Betriebsbewilligung sind zuständig \*
 
 - a. die Dienststelle Gesundheit und Sport[^3] bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und Chiropraktoren,
 - b. der Veterinärdienst[^4] bei Tierärztinnen und ‑ärzten.
@@ -64,25 +66,25 @@ beschliesst:
 - b. \* ein Auszug aus dem Schweizerischen Strafregister oder ein gleichwertiges Dokument des Herkunftsstaates.
 - c. \* …
 
-Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
+Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
-<sup>3</sup> Bei ausländischen Diplomen oder ausländischen Weiterbildungstiteln ist zusätzlich die Anerkennung der Medizinalberufekommission gemäss dem Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz) vom 23. Juni 2006[^7] einzureichen.
+<sup>3</sup> Gesuchstellerinnen und Gesuchsteller, die nicht deutscher Muttersprache sind, haben den Nachweis über gute Kenntnisse der deutschen Sprache zu erbringen, in der Regel in Form eines international anerkannten Sprachdiploms mit Sprachniveau mindestens B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen. \*
 
-<sup>4</sup> Die zuständige Dienststelle gemäss Absatz 1 kann weitere Unterlagen verlangen.
+<sup>4</sup> Die zuständige Dienststelle gemäss Absatz 1 kann weitere zur Prüfung der persönlichen und fachlichen Bewilligungsvoraussetzungen erforderliche Unterlagen einverlangen. Diese sind auf Verlangen auf Deutsch zu übersetzen und amtlich zu beglaubigen. \*
 
 ###### § 5 Kantonale Aufsichtsbehörden
 
-<sup>1</sup> Die zuständige Dienststelle[^8] gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben. \*
+<sup>1</sup> Die zuständige Dienststelle[^7] gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben, sowie bewilligungspflichtige Einrichtungen mit solchen Berufsleuten. \*
 
 ###### § 6 Berufsbezeichnungen, Titel und Bekanntmachungen \*
 
-<sup>1</sup> Für die Berufsbezeichnungen gelten die Bestimmungen des eidgenössischen Medizinalberufegesetzes und der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni 2007[^9].
+<sup>1</sup> Für die Berufsbezeichnungen gelten die Bestimmungen des eidgenössischen Medizinalberufegesetzes und der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni 2007[^8].
 
 <sup>2</sup> Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden. \*
 
 <sup>3</sup> Hinweise auf besondere Fachkenntnisse setzen den Nachweis überdurchschnittlicher theoretischer Kenntnisse und praktischer Fähigkeiten in diesem Fachbereich voraus. \*
 
-<sup>4</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die nicht der oder den fachlich eigenverantwortlichen Medizinalpersonen selber gehören, ist zusätzlich auch der Inhaber oder die Inhaberin der Praxis anzuführen. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009[^10] über die Bezeichnung von öffentlichen Apotheken. \*
+<sup>4</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei bewilligungspflichtigen Einrichtungen ist zusätzlich auch der Inhaber oder die Inhaberin anzuführen. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009[^9] über die Bezeichnung von öffentlichen Apotheken. \*
 
 ###### § 7 \* Meldepflichten
 
@@ -90,7 +92,7 @@ Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>2</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, die ihren universitären Medizinalberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern in eigener fachlicher Verantwortung ausüben wollen, haben dies bei der zuständigen Dienststelle gemäss § 3 Absatz 1 schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat. \*
 
-<sup>3</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der Schweiz ohne Bewilligung in eigener fachlicher Verantwortung ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^11] festgelegt ist. \*
+<sup>3</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der Schweiz ohne Bewilligung in eigener fachlicher Verantwortung ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^10] festgelegt ist. \*
 
 <sup>4</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 2 und 3 dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 3 Absatz 1 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. Die Dienststelle trägt die Meldung in das Register der universitären Medizinalberufe ein.
 
@@ -100,11 +102,11 @@ Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 
 ###### § 8 Aufzeichnungspflicht
 
-<sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung haben über ihre berufliche Tätigkeit Aufzeichnungen zu machen. Diese müssen Angaben zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen. \*
+<sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung haben über ihre berufliche Tätigkeit Aufzeichnungen zu machen. Diese müssen Angaben zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen und mindestens zwanzig Jahre aufzubewahren. \*
 
 <sup>1<sup>bis</sup></sup> Die Dokumentation kann in schriftlicher oder elektronischer Form geführt werden. Die Aufzeichnungen müssen nachvollziehbar, datiert und jederzeit einsehbar sein; Änderungen müssen rückverfolgbar sein. \*
 
-<sup>1<sup>ter</sup></sup> Inhaberinnen und Inhaber einer Bewilligung sorgen dafür, dass die Dokumentationen auch im Falle der Aufgabe der Tätigkeit für die Patientinnen und Patienten und die Tierhalterinnen und -halter zugänglich bleiben. Dies gilt sinngemäss auch für den Fall ihres Todes. Das Berufsgeheimnis ist zu wahren. \*
+<sup>1<sup>ter</sup></sup> … \*
 
 <sup>2</sup> Für die Aufzeichnungen über die abgegebenen und die hergestellten Arzneimittel gelten die Bestimmungen der eidgenössischen und der kantonalen Heilmittelgesetzgebung.
 
@@ -146,7 +148,7 @@ Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 <sup>2</sup> Sie dürfen
 
 - a. Röntgenbilder des Bewegungsapparates anfertigen,
-- b. \* im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der Dienststelle Gesundheit und Sport bezeichnet werden, sowie Arzneimittel nach Artikel 4 Unterabsatz b der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV) vom 29. September 1995[^12] verordnen.
+- b. \* im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der Dienststelle Gesundheit und Sport bezeichnet werden, sowie Arzneimittel nach Artikel 4 Unterabsatz b der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV) vom 29. September 1995[^11] verordnen.
 
 <sup>3</sup> Sie dürfen keine Arzneimittel der Abgabekategorien A bis D abgeben. Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen oder den Patienten oder die Patientin einem Arzt oder einer Ärztin zuzuweisen, wenn Krankheiten vorliegen, die nicht durch chiropraktische Massnahmen behandelt werden können. \*
 
@@ -202,7 +204,7 @@ Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 <sup>3</sup> Die Bewilligung ist befristet: \*
 
 - a. \* bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern sowie Chiropraktorinnen und Chiropraktoren längstens bis zum Erwerb des Weiterbildungstitels,
-- b. bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^13] erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin.
+- b. bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^12] erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin.
 
 <sup>4</sup> Die Bewilligung ist für jeden Assistenten und für jede Assistentin einzeln zu beantragen. Bei einem Vollzeitpensum des Bewilligungsinhabers oder der -inhaberin werden Assistentinnen und Assistenten im Umfang von gesamthaft höchstens 200 Stellenprozenten bewilligt. Die zuständige Dienststelle gemäss § 3 Absatz 1 kann in begründeten Fällen Ausnahmen bewilligen. \*
 
@@ -219,6 +221,41 @@ Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 Absatz 1 zu melden.
 
 <sup>2</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Praktikanten oder der Praktikantin angemessene fachliche Kontrolle. Er oder sie hat anwesend zu sein.
+
+## 3a Ambulante ärztliche, zahnärztliche und chiropraktische Einrichtungen \*
+
+###### § 17b \* Bewilligungspflichtige Einrichtungen
+
+<sup>1</sup> Eine Betriebsbewilligung der Dienststelle Gesundheit und Sport benötigen ambulante ärztliche, zahnärztliche und chiropraktische Praxen,
+
+- a. in denen mehrere fachlich eigenverantwortlich tätige universitäre Medizinalpersonen eine wirtschaftliche Abrechnungseinheit bilden (Gruppen- und Gemeinschaftspraxen) oder
+- b. die wirtschaftlich nicht den für sie fachlich eigenverantwortlich tätigen universitären Medizinalpersonen persönlich gehören.
+
+<sup>2</sup> Nicht bewilligungspflichtig sind
+
+- a. Zusammenschlüsse von mehreren fachlich eigenverantwortlich tätigen Ärztinnen und Ärzten, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und -praktoren in gemeinsamen Praxisräumlichkeiten mit gemeinsamem Personal, die keine wirtschaftliche Abrechnungseinheit bilden (Praxisgemeinschaften),
+- b. ambulante ärztliche, zahnärztliche und chiropraktische Angebote von Spitälern auf deren Betriebsgelände.
+
+<sup>3</sup> Die in einer bewilligungspflichtigen Einrichtung fachlich eigenverantwortlich tätigen universitären Medizinalpersonen benötigen eine entsprechende Berufsausübungsbewilligung.
+
+###### § 17c \* Bewilligungsgesuch
+
+<sup>1</sup> Die Gesuchstellerinnen und Gesuchsteller haben in ihrem Gesuch eine verantwortliche Fachperson zu bezeichnen, die über die Bewilligung zur fachlich eigenverantwortlichen Ausübung desjenigen universitären Medizinalberufes im Kanton Luzern verfügt, in welchem die Einrichtung Leistungen erbringt.
+
+<sup>2</sup> Dem Gesuch beizufügen sind:
+
+- a. ein Betriebskonzept, das Auskunft gibt über Angebot, Personal und Einrichtung sowie über Qualitätssicherungs- und Hygienemassnahmen,
+- b. ein Betreibungsregisterauszug des Gesuchstellers oder der Gesuchstellerin,
+- c. eine Erklärung des Gesuchstellers oder der Gesuchstellerin, dass die therapeutische Unabhängigkeit der für die Einrichtung fachlich eigenverantwortlich tätigen universitären Medizinalpersonen gewährleistet ist.
+
+<sup>3</sup> Die Dienststelle Gesundheit und Sport kann zur Prüfung der betrieblichen Bewilligungsvoraussetzungen
+
+- a. weitere erforderliche Unterlagen einverlangen; diese sind auf Verlangen auf Deutsch zu übersetzen und amtlich zu beglaubigen,
+- b. eine Inspektion der Einrichtung vornehmen.
+
+###### § 17d \* Rechtsverweis
+
+<sup>1</sup> Die §§ 3 Absatz 2, 6 Absatz 4, 7 Absatz 1, und 8 gelten für bewilligungspflichtige Einrichtungen sinngemäss.
 
 # 4 Obduktion und Organentnahme
 
@@ -238,15 +275,15 @@ Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 A
 
 ###### § 19 Organentnahme
 
-<sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den Bestimmungen des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^14].
+<sup>1</sup> … \*
 
-<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde. \*
+<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^13] für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde. \*
 
 # 5 Schlussbestimmungen
 
 ###### § 20 Strafbestimmungen
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6, 7, 8, 9 und 11–17a übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. \*
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6, 7, 8, 9, 11–17a und 17b Absätze 1 und 3 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. \*
 
 ###### § 21 Bisherige Bewilligungen
 
@@ -254,7 +291,7 @@ Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 A
 
 ###### § 22 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985[^15] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985[^14] wird aufgehoben.
 
 ###### § 23 Inkrafttreten
 
@@ -267,23 +304,31 @@ G 2009 89
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 28.04.2009 | 01.06.2009 | Erstfassung | G 2009 89 |
+| Erlasstitel | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 1 Abs. 1, a. | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 1 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 3 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
+| § 3 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 3 Abs. 2 | 29.10.2013 | 01.12.2013 | geändert | G 2013 570 |
 | § 3 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 3 Abs. 3 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 4 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 4 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 4 Abs. 2 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 4 Abs. 2, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 4 Abs. 2, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 4 Abs. 2, c. | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
+| § 4 Abs. 3 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 4 Abs. 4 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 5 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 5 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 6 | 16.03.2012 | 01.05.2012 | Titel geändert | G 2012 83 |
 | § 6 | 23.02.2016 | 01.04.2016 | Titel geändert | G 2016 12 |
 | § 6 Abs. 2 | 16.03.2012 | 01.05.2012 | eingefügt | G 2012 83 |
 | § 6 Abs. 3 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 6 Abs. 4 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 6 Abs. 4 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 6 Abs. 4 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 7 | 29.10.2013 | 01.12.2013 | geändert | G 2013 570 |
 | § 7 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 7 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
@@ -292,8 +337,10 @@ G 2009 89
 | § 7a | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 7a Abs. 1 | 11.04.2017 | 01.05.2017 | geändert | G 2017-054 |
 | § 8 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 8 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 8 Abs. 1<sup>bis</sup> | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 8 Abs. 1<sup>ter</sup> | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 8 Abs. 1<sup>ter</sup> | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 11 Abs. 2 | 11.04.2017 | 01.05.2017 | eingefügt | G 2017-054 |
 | § 13 Abs. 2, b. | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 13 Abs. 2, b. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
@@ -318,6 +365,10 @@ G 2009 89
 | § 17 Abs. 4 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 17 Abs. 5 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 17a | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| Titel 3a | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 17b | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 17c | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 17d | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
 | § 18 Abs. 1, a. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 18 Abs. 1, b. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 18 Abs. 1, c. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
@@ -325,8 +376,11 @@ G 2009 89
 | § 18 Abs. 1, e. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 18 Abs. 1, f. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 18 Abs. 1, g. | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 19 Abs. 1 | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 19 Abs. 2 | 17.06.2016 | 01.07.2016 | geändert | G 2016 112 |
+| § 19 Abs. 2 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 20 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 20 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -393,6 +447,23 @@ G 2009 89
 | 03.03.2020 | 01.04.2020 | § 7 Abs. 2 | geändert | G 2020-015 |
 | 03.03.2020 | 01.04.2020 | § 7 Abs. 3 | geändert | G 2020-015 |
 | 03.03.2020 | 01.04.2020 | § 16 Abs. 1 | geändert | G 2020-015 |
+| 05.01.2021 | 01.01.2021 | Erlasstitel | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 1 Abs. 1, a. | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 3 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 4 Abs. 2 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 4 Abs. 3 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 4 Abs. 4 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 5 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 6 Abs. 4 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 8 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 8 Abs. 1<sup>ter</sup> | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 3a | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 17b | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 17c | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 17d | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 19 Abs. 1 | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 19 Abs. 2 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 20 Abs. 1 | geändert | G 2021-005 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 830 (G 2009 113)
@@ -400,12 +471,11 @@ G 2009 89
 [^4]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 3 und 4 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
 [^5]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^6]: SR 311.0
-[^7]: SR 811.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^8]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 5 und 7 die Bezeichnung «zuständige Behörde» durch «zuständige Dienststelle» ersetzt.
-[^9]: SR 811.112.0. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^10]: SRL Nr. 830. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^11]: SR 935.01
-[^12]: SR 832.112.31
-[^13]: SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^14]: SR 810.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^15]: G 1985 192 (SRL Nr. 805)
+[^7]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 5 und 7 die Bezeichnung «zuständige Behörde» durch «zuständige Dienststelle» ersetzt.
+[^8]: SR 811.112.0. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^9]: SRL Nr. 830. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^10]: SR 935.01
+[^11]: SR 832.112.31
+[^12]: SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^13]: SR 810.21
+[^14]: G 1985 192 (SRL Nr. 805)
