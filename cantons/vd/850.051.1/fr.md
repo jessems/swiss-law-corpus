@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.051.1"
 title: "RÈGLEMENT d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/192241/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/225593/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22130"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 10.12.2020
+Entrée en vigueur dès le 01.01.2021 jusqu'au 28.02.2023 (Actuelle)
+Document généré le : 07.02.2023
 
 RÈGLEMENT
 850.051.1
@@ -45,11 +45,16 @@ renouvellement.
 
 Art. 2
 
-Autorités compétentes (Art. 5 LASV)
+Autorités compétentes (Art. 5 LASV) 9
 
-1 Le Service de prévoyance et d'aide sociales (ci-après : SPAS) exerce les compétences octroyées au
+1 La Direction générale de la cohésion sociale (ci-après : DGCS) exerce les compétences octroyées au
 
-Département chargé des affaires sociales (ci-après : le département).
+département chargé des affaires sociales (ci-après : le département)[B].
+[B] Voir l'organigramme de l'Etat de Vaud
+
+9
+
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
 
 1
 
@@ -57,11 +62,11 @@ Section II
 Art. 3
 
 Organisation
-Contrôle (Art. 7, lettre c LASV) 6
+Contrôle (Art. 7, lettre c LASV) 6, 9
 
-1 Le département dispose d'une unité d'audit et d'enquête (UAE) chargée notamment de vérifier
+1 Le département dispose d'une unité contrôle, audit et enquêtes (UCAE) chargée notamment de vérifier
 
-l'application de la loi et des directives cantonales par les autorités compétentes en matière d'action
+l'application de la loi[A] et des directives cantonales par les autorités compétentes en matière d'action
 sociale (ci-après : autorités d'application) et d'émettre des recommandations.
 2 Cette surveillance s'exerce notamment par des audits effectués régulièrement auprès des autorités
 
@@ -69,51 +74,63 @@ d'application.
 
 3 Les contrôles portent notamment sur les dossiers et sur l'organisation de l'autorité auditée.
 
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+
 Art. 3a
 
-Dispositif cantonal d'enquête (Art. 7, lettre q LASV) 6
+Dispositif cantonal d'enquête (Art. 7, lettre q LASV) 6, 9
 
-1 L'UAE met en oeuvre les missions du dispositif cantonal d'enquête et veille à mettre à disposition les
+1 L'UCAE met en œuvre les missions du dispositif cantonal d'enquête et veille à se doter des outils
 
-outils nécessaires à leur réalisation.
+nécessaires à leur réalisation.
 
 2 Elle organise des échanges réguliers entre les collaborateurs spécialisés chargés des enquêtes,
 
 propose cas échéant des formations utiles à l'exercice de leur fonction et pilote des enquêtes
 coordonnées.
 
+3 Elle tient une statistique du nombre d'observations effectuées par les enquêteurs, ainsi que de leur
+
+durée. Un rapport annuel est établi à l'attention du Chef de département.
+
 Art. 3b
 
-Enquête par sondage (Art. 39a LASV) 6
+Enquête par sondage (Art. 39a LASV) 6, 9
 
-1 L'UAE est chargée d'organiser des enquêtes par sondage et des contrôles aléatoires tendant à vérifier
+1 L'UCAE est chargée d'organiser des enquêtes par sondage et des contrôles aléatoires tendant à
 
-la situation personnelle et financière de bénéficiaires afin de s'assurer du droit à la prestation
+vérifier la situation personnelle et financière de bénéficiaires afin de s'assurer du droit à la prestation
 financière. Ces actions donnent lieu à des rapports écrits.
 2 Les enquêtes par sondage sont effectuées par les collaborateurs spécialisés.
-
 3 Dans le cadre de ses missions, l'UAE peut faire appel à la collaboration des autorités d'application.
 
 Art. 3c
 
-Transmission des données (Art. 39b LASV) 6
+Transmission des données (Art. 39b LASV) 6, 9
 
 1 Le département et les autorités d'application transmettent aux autorités pour lesquelles la fraude a un
 
 impact, le nom, prénom, sexe, date de naissance et coordonnées de la personne concernée, les
-circonstances, la période et le montant de la fraude à la LASV ainsi que les documents nécessaires à
+circonstances, la période et le montant de la fraude à la LASV[A] ainsi que les documents nécessaires à
 l'établissement de la fraude.
 
 2 Le département et les autorités d'application informent les autorités administratives qui les sollicitent
 
 conformément à l'article 39 b alinéa 2 LASV de l'existence, du montant et de la durée de la prestation
 financière du RI.
-3 Les autorités qui octroient les prestations complémentaires cantonales pour familles et les
-
-prestations cantonales de la rente-pont peuvent accéder aux renseignements suivants :
 
 6
+9
 
+Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+
+2
+
+3 Les autorités qui octroient les prestations complémentaires cantonales pour familles, les prestations
+
+cantonales de la rente-pont ainsi que l'Office cantonal des bourses d'études et d'apprentissage peuvent
+accéder aux renseignements suivants :
 -
 
 montant et périodes d'octroi du RI
@@ -122,41 +139,171 @@ montant et périodes d'octroi du RI
 
 composition et situation financière du ménage
 
-Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
-
-2
-
 -
 
 détails de calcul du RI
 
+4 Le Service de la population et les curateurs professionnels concernés peuvent accéder aux montants
+
+et aux périodes d'octroi du revenu d'insertion.
+
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+
+Art. 3d
+
+Exigences à l'endroit des enquêteurs chargés de l'observation (art. 39d LASV) 9
+
+1 Pour pouvoir être assermenté par le Conseil d'Etat, un enquêteur doit remplir les conditions
+
+cumulatives suivantes :
+a.
+
+son extrait de casier judiciaire destiné à des particuliers au sens de l'art. 371 du code pénal[C] est
+vierge ;
+
+b.
+
+il déclare par écrit qu'il n'existe contre lui aucune procédure pénale pendante ni aucune procédure
+civile pendante ou close au cours des dix dernières années pour atteinte à la personnalité au sens
+des art. 28 à 28b du Code civil[D] faisant apparaître un lien avec son activité professionnelle et
+susceptible de porter atteinte à la garantie du bon déroulement de cette activité et à sa bonne
+réputation ;
+
+c.
+
+les extraits du registre des poursuites de l'ensemble de ses domiciles concernant les cinq dernières
+années ne comportent aucune inscription et aucun acte de défaut de biens à son encontre ;
+
+d.
+
+il a acquis les connaissances juridiques indispensables à l'exécution d'une observation conforme au
+droit dans le cadre d'une formation initiale ou continue appropriée dispensée par le département ;
+
+e.
+
+il a accompli avec succès une formation policière initiale ou équivalente ou le département a
+reconnu la validation de ses acquis en raison d'une expérience professionnelle similaire de trois ans
+au moins au cours des dix dernières années.
+
+2 L'enquêteur est tenu d'informer sans délai le département de toute modification relative aux
+
+exigences énoncées à l'alinéa 1.
+
+[C] Code pénal suisse du 21.12.1937, RS 311.0
+[D] Code civil suisse du 10 décembre 1907, RS 210
+
+Art. 3e
+
+Lieu d'observation (art. 39d et 39e LASV) 9
+
+1 Est considéré comme un lieu accessible au public tout espace public ou privé dont il est
+
+généralement toléré que la collectivité y ait accès.
+
+9
+
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+
+3
+
+2 N'est pas considéré comme librement visible depuis un lieu accessible au public tout lieu relevant de
+
+la sphère privée de la personne à observer, en particulier :
+a.
+
+l'intérieur d'un logement, y compris les pièces visibles de l'extérieur par une fenêtre ;
+
+b.
+
+les places, cours et jardins clos appartenant directement à une maison, qui ne sont ordinairement
+pas visibles de l'extérieur.
+
+Art. 3f
+
+Moyens de l'observation (art. 39d LASV) 9
+
+1 L'utilisation d'instruments permettant des enregistrements visuels qui améliorent considérablement
+
+les capacités de perception humaine, tels que des lunettes de vision nocturne, est interdite.
+
+2 L'utilisation d'instruments permettant des enregistrements sonores qui améliorent les capacités de
+
+perception humaine, tels que micros directionnels, puces ou amplificateurs de son, est interdite. Il est
+interdit d'exploiter l'enregistrement de propos non publics; si ces enregistrements sont contenus dans
+des enregistrements vidéo, ces derniers sont néanmoins exploitables sans les enregistrements
+sonores.
+3 Pour déterminer la localisation, seuls peuvent être utilisés les instruments qui servent à cette fin
+
+conformément à leur usage, comme les appareils de localisation par satellite. L'utilisation d'aéronefs
+est interdite.
+
+Art. 3g
+
+Procédure de recours à des instruments techniques de localisation (art. 39e
+LASV) 9
+
+1 Toute requête judiciaire introduite afin d'obtenir une autorisation de recours à des instruments
+
+techniques visant à localiser le bénéficiaire est préalablement soumise à l'approbation du chef de
+département.
+
+Art. 3h
+
+Consultation, conservation et destruction du matériel recueilli lors d'une
+observation (art. 39d LASV) 9
+
+1 Si l'autorité d'application ou le département informent le bénéficiaire de vive voix dans leurs locaux de
+
+l'observation qui a été réalisée, ils lui présentent l'intégralité du matériel recueilli et lui indiquent qu'il
+peut en obtenir la copie gratuitement.
+2 Si l'autorité d'application ou le département informent le bénéficiaire par écrit, ils lui offrent la
+
+possibilité de consulter l'intégralité du matériel recueilli dans leurs locaux. Ils lui indiquent qu'il peut en
+obtenir la copie gratuitement.
+3 Le matériel recueilli lors d'une observation qui n'a pas pu servir de preuve justifiant une modification
+
+des prestations est détruit dans les trois mois qui suivent l'entrée en force de la décision au sens de
+l'art. 39d, al. 7 LASV[A], à moins que le bénéficiaire n'en ait expressément demandé la conservation au
+dossier. Ce dernier est informé de ce qui précède. La destruction est confirmée par écrit à la personne
+ayant fait l'objet de l'observation. Au surplus, les règles en vigueur au sein des autorités d'application et
+du département en matière de conservation et de destruction des dossiers sont applicables au matériel
+recueilli lors d'une observation.
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+
+9
+
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+
+4
+
 Art. 4
 
-Formation (Art. 7, lettre g LASV)
+Formation (Art. 7, lettre g LASV) 9
 
-1 En collaboration avec les associations de communes ou les communes, le SPAS assure la formation
+1 En collaboration avec les associations de communes ou les communes, la DGCS assure la formation
 
 des nouveaux collaborateurs des autorités d'application ainsi que la formation continue.
 
 Art. 5
 
-Financement (Art. 10 et 11 LASV)
+Financement (Art. 10 et 11 LASV) 9
 
 1 Les contrats de prestations conclus avec les autorités d'application ou les directives de financement
 
 édictées par le département fixent les conditions nécessaires pour documenter l'activité réalisée par
 les autorités d'application dans la délivrance des prestations d'action sociale, pour élaborer les
-rapports de gestion au SPAS et pour déterminer les modalités de subventionnement.
+rapports de gestion à la DGCS et pour déterminer les modalités de subventionnement.
 
 Art. 6
 
 Informatique (Art. 12 LASV)
 
-1 La Direction des Systèmes d'Information de l'administration cantonale (ci-après : DSI) exerce, en
+1 La Direction des Systèmes d'Information de l'administration cantonale (ci-après : DSI)[B] exerce, en
 
 collaboration avec les régions d'action sociale, les compétences octroyées au département par l'article
 12 LASV [A] .
 [A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Art. 7
 
@@ -196,9 +343,14 @@ Art. 9
 Délégation
 
 1 La DSI peut déléguer la fourniture de prestations informatiques à une autorité d'application.
-2 L'objet, l'étendue et les modalités de la délégation sont précisés dans une convention écrite.
 
-3
+9
+
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+
+5
+
+2 L'objet, l'étendue et les modalités de la délégation sont précisés dans une convention écrite.
 
 Art. 10
 
@@ -222,15 +374,15 @@ SPAS et le médecin-conseil. A défaut de convention le Conseil d'Etat fixe les 
 
 Art. 11
 
-Comité de direction (Art. 7, lettre e LASV)
+Comité de direction (Art. 7, lettre e LASV) 9
 
-1 Le SPAS et le Service de l'emploi (ci-après : SDE) instituent un Comité de direction compétent en
+1 La DGCS et le Service de l'emploi (ci-après : SDE)[B] instituent un Comité de direction compétent en
 
 particulier pour :
 a.
 
-définir les modalité de collaboration, en particulier les échanges de données, entre le SPAS et le SDE,
-et entre les ORP et les autorité d'application et édicter les directives y relatives;
+définir la modalité de collaboration, en particulier les échanges de données, entre la DGCS et le SDE,
+et entre les ORP et l'autorité d'application et édicter les directives y relatives ;
 
 b.
 
@@ -241,10 +393,11 @@ c.
 soutenir et coordonner la formation commune des collaborateurs des autorités d'application et des
 conseillers en personnel.
 
-2 Le Comité de direction est composé de représentants des deux services. Les chefs du SPAS et du
+2 Le Comité de direction est composé de représentants des deux services. Les chefs de la DGCS et du
 
 SDE décident de la composition et définissent les modalités de fonctionnement et de décision du
 Comité de direction.
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Chapitre II
 
@@ -265,10 +418,12 @@ l'émergence de nouvelles problématiques sociales.
 2 Ces études porteront notamment sur l'identification des causes et la recherche de solutions.
 
 6
+9
 
 Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
 
-4
+6
 
 Art. 13
 
@@ -281,9 +436,9 @@ notamment le recours éventuel et durable à des aides individuelles.
 
 Art. 14
 
-Nouvelles problématiques (Art. 18, lettre d LASV)
+Nouvelles problématiques (Art. 18, lettre d LASV) 9
 
-1 Les autorités d'application signalent dans leur rapport de gestion au SPAS l'émergence de nouvelles
+1 Les autorités d'application signalent dans leur rapport de gestion à la DGCS l'émergence de nouvelles
 
 problématiques sociales.
 
@@ -331,24 +486,25 @@ elles sont allouées et notamment les montants alloués pour le paiement du loye
 4 Le département définit par voie de directives les obligations de vérification incombant aux autorités
 
 d'application.
-
+9
 2
 3
 4
 6
 
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
 Modifié par le règlement du 18.04.2007 entré en vigueur le 01.01.2007
 Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
 Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
 Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
 
-5
+7
 
 Art. 17a
 
 6
 
-1 Sont présumées comme menant de fait une vie de couple au sens de l'article 31 alinéa 2 LASV, les
+1 Sont présumées comme menant de fait une vie de couple au sens de l'article 31 alinéa 2 LASV[A], les
 
 personnes qui :
 a.
@@ -358,6 +514,7 @@ ont un ou plusieurs enfants communs avec la personne avec qui elles vivent ;
 b.
 
 ou qui vivent ensemble dans le même ménage depuis au moins cinq ans.
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
 Art. 18
 
@@ -422,11 +579,11 @@ Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
 Modifié par le règlement du 18.04.2007 entré en vigueur le 01.01.2007
 Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
 
-6
+8
 
 Art. 20
 
-Biens immobiliers (Art. 37 LASV) 2, 6
+Biens immobiliers (Art. 37 LASV) 2, 6, 9
 
 1 Lorsque les limites de fortune prévues à l'article 18 sont dépassées en raison de l'existence dans le
 
@@ -444,7 +601,7 @@ b.
 le bien immobilier a valeur de capital de prévoyance vieillesse lorsqu'aucune forme de prévoyance
 n'a pu être constituée ou que celle-ci est très insuffisante ; tel est le cas lorsque l'épargne vieillesse
 est inférieure à celle prévue par la loi fédérale sur la prévoyance professionnelle vieillesse, survivants
-et invalidité ;
+et invalidité[E] ;
 
 c.
 
@@ -455,9 +612,13 @@ d.
 il apparaît d'emblée que l'aide sollicitée sera de faible importance et/ou délivrée pour un court ou
 moyen terme.
 
-2 Le SPAS détermine dans chaque situation s'il y a lieu de grever l'immeuble d'un gage au profit de l'Etat
+2 La DGCS détermine dans chaque situation s'il y a lieu de grever l'immeuble d'un gage au profit de
 
-afin de garantir le remboursement des prestations avancées au titre du RI.
+l'Etat afin de garantir le remboursement des prestations avancées au titre du RI.
+
+[E] Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
+
+(RS 831.40)
 
 Art. 21
 
@@ -494,11 +655,13 @@ aux principes de régularité du droit comptable.
 
 2
 6
+9
 
 Modifié par le règlement du 18.04.2007 entré en vigueur le 01.01.2007
 Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
 
-7
+9
 
 Art. 22
 
@@ -542,12 +705,12 @@ le supplément au forfait entretien pour les jeunes adultes mentionnés à l'art
 lorsqu'ils sont suivis par un office régional de placement (ORP) ou qu'ils effectuent une mesure
 d'insertion sociale ou professionnelle.
 
-2 Peuvent en outre être alloués conformément à l'article 33 LASV :
+2 Peuvent en outre être alloués conformément à l'article 33 LASV[A] :
 
 a.
 
 les frais médicaux de base lorsque, exceptionnellement, le bénéficiaire n'est pas couvert par
-l'assurance-maladie obligatoire selon la LAMal [B] ;
+l'assurance-maladie obligatoire selon la LAMal [F] ;
 
 b.
 
@@ -593,7 +756,7 @@ Modifié par le règlement du 16.05.2012 entré en vigueur le 01.01.2013
 Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
 Modifié par le règlement du 27.03.2019 entré en vigueur le 01.01.2019
 
-8
+10
 
 4 Les frais de traitement dentaire sont soumis à une procédure d'estimation et de remboursement fixée
 
@@ -601,25 +764,28 @@ dans le cadre d'une convention passée entre le département et les médecins-de
 Vaud. Un arrêté du Conseil d'Etat fixe les modalités de remboursement applicables pour les frais de
 traitements dentaires dispensés par des médecins-dentistes n'ayant pas adhéré à la convention
 précitée.
-[B] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[F] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 22a
 
 Frais de loyer 4, 6, 8
 
-1 Lorsque le taux de vacance cantonal est inférieur à 1,5%, le département en charge de l'action sociale
+1 Lorsque le taux de vacance cantonal est inférieur à 1,5%, le département en charge de l'action
 
-peut fixer un taux de majoration des frais de loyer d'au maximum 20%.
+sociale[B] peut fixer un taux de majoration des frais de loyer d'au maximum 20%.
 
 1bis Ce taux de majoration ne s'applique pas aux frais de loyer des jeunes adultes visés à l'article 31,
 
-alinéa 2bis LASV.
+alinéa 2bis LASV[A].
 
 2 Lorsque les frais de loyer dépassent le barème, taux de majoration compris, le loyer effectif est pris en
 
 charge au plus tard jusqu'à l'échéance du bail ou jusqu'à une année dès l'octroi du RI si le bail est
 conclu pour plus d'une année. Le dépassement du barème est toutefois plafonné à Fr. 800.-- pour une
 personne seule et à Fr. 1'200.-- pour une famille.
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Art. 22b
 
@@ -645,7 +811,7 @@ Art. 22d
 
 (Art. 31a LASV) 6
 
-1 ¿Durant la période d'instruction du dossier prévue par l'article 31a, alinéa 4 LASV, une aide financière
+1 ¿Durant la période d'instruction du dossier prévue par l'article 31a, alinéa 4 LASV[A], une aide financière
 
 ponctuelle peut être allouée au jeune adulte sans formation achevée et sans activité professionnelle.
 
@@ -653,7 +819,6 @@ ponctuelle peut être allouée au jeune adulte sans formation achevée et sans a
 
 jeunes adultes visés à l'article 31, alinéa 2 bis LASV, permet au bénéficiaire de faire face à un besoin
 essentiel, concret et urgent.
-
 4
 6
 8
@@ -664,7 +829,9 @@ Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
 Modifié par le règlement du 27.03.2019 entré en vigueur le 01.01.2019
 Modifié par le règlement du 16.05.2012 entré en vigueur le 01.01.2013
 
-9
+11
+
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
 Art. 23
 
@@ -672,13 +839,13 @@ Art. 23
 
 Art. 24
 
-Aide financière exceptionnelle (Art. 7, lettre l LASV) 4, 5
+Aide financière exceptionnelle (Art. 7, lettre l LASV) 4, 5, 9
 
 1 Des prestations ne figurant pas à l'article 22, alinéa 2, ou dont le montant dépasse les limites fixées
 
 par le département peuvent être en outre allouées à titre exceptionnel lorsque le requérant fait valoir un
 besoin particulier et impérieux en rapport avec son état de santé, sa situation économique ou familiale,
-son insertion ou pour garantir l'économicité du dispositif. Le SPAS doit valider l'octroi de telles
+son insertion ou pour garantir l'économicité du dispositif. La DGCS doit valider l'octroi de telles
 prestations.
 
 Art. 25
@@ -711,6 +878,7 @@ mineurs à charge est porté en déduction du montant alloué au titre du RI.
 
 4
 5
+9
 2
 6
 3
@@ -738,18 +906,19 @@ e.
 
 les allocations de maternité pour la part qui excède le montant de l'allocation maternité cantonale ;
 
-f.
-
-la part des allocations en faveur des familles s'occupant d'un mineur handicapé à domicile (AMINH)
-destinée à compenser partiellement le manque à gagner des parents ;
-
 Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
 Modifié par le règlement du 16.05.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
 Modifié par le règlement du 18.04.2007 entré en vigueur le 01.01.2007
 Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
 Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
 
-10
+12
+
+f.
+
+la part des allocations en faveur des familles s'occupant d'un mineur handicapé à domicile (AMINH)
+destinée à compenser partiellement le manque à gagner des parents ;
 
 g.
 
@@ -758,7 +927,7 @@ bénéficiaire ;
 
 h.
 
-les rentes, pensions, suppléments pour soins intenses au sens de l'article 42 ter alinéa 3 LAI [C] et
+les rentes, pensions, suppléments pour soins intenses au sens de l'article 42 ter alinéa 3 LAI [G] et
 autres prestations périodiques ;
 
 i.
@@ -769,7 +938,7 @@ faites par le Bureau de recouvrement et d'avances de pensions alimentaires (BRAP
 j.
 
 les allocations familiales.
-[C] Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
+[G] Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
 
 Art. 27
 
@@ -814,6 +983,16 @@ l'article 22 est accordé au ménage bénéficiaire du RI.
 
 partage proportionnel des frais de logement et charges selon le nombre total de personnes.
 
+3
+4
+6
+
+Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
+
+13
+
 Art. 29
 
 Obligation de renseigner (Art. 18, lettre g et 38 LASV) 2, 6
@@ -822,19 +1001,6 @@ Obligation de renseigner (Art. 18, lettre g et 38 LASV) 2, 6
 
 d'application tout fait nouveau de nature à modifier le montant des prestations allouées ou à justifier
 leur suppression.
-
-3
-4
-6
-2
-
-Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
-Modifié par le règlement du 18.04.2007 entré en vigueur le 01.01.2007
-
-11
-
 2 Constituent des faits nouveaux au sens de cette disposition, notamment :
 
 a.
@@ -910,14 +1076,17 @@ Début et fin des prestations
 1 La prestation financière du RI est versée au plus tôt pour le mois au cours duquel la demande a été
 
 déposée.
-
-2 Elle est supprimée dès que l'une des conditions dont elle dépend n'est plus remplie.
-
+2
+6
 3
 
+Modifié par le règlement du 18.04.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
 Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
 
-12
+14
+
+2 Elle est supprimée dès que l'une des conditions dont elle dépend n'est plus remplie.
 
 Art. 31a
 
@@ -926,7 +1095,7 @@ Remboursement (Art. 43 bis LASV) 3, 4, 6
 1 L'autorité d'application peut compenser les montants indûment perçus avec les prestations futures
 
 en prélevant chaque mois sur le forfait entretien et, cas échéant, sur le supplément prévu par
-l'article 31, alinéa 2ter LASV, un montant de 15% si l'indu est inférieur ou égal à Fr. 20'000.-- et de 25%
+l'article 31, alinéa 2ter LASV[A], un montant de 15% si l'indu est inférieur ou égal à Fr. 20'000.-- et de 25%
 s'il est supérieur à Fr. 20'000.--.
 Le prélèvement ne touche pas la part du forfait affectée aux enfants mineurs à charge.
 1bis Lorsque l'indu initial est supérieur à Fr. 20'000.--, le taux de 25% du prélèvement est applicable
@@ -937,14 +1106,17 @@ jusqu'à extinction de la dette.
 
 perçue.
 
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+
 Art. 31b
 
 Remboursement des parts de prime à charge (Art. 46a LASV) 6
 
 1 L'autorité d'application peut compenser à hauteur d'un montant maximum de Fr. 50.-- les parts de
 
-prime à charge visées par l'article 46a LASV chaque mois sur les prestations futures y compris sur le
+prime à charge visées par l'article 46a LASV[A] chaque mois sur les prestations futures y compris sur le
 montant forfaitaire destiné à couvrir les frais particuliers.
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
 Art. 32
 
@@ -976,16 +1148,6 @@ Réduction des prestations
 
 une durée fixée en fonction du montant du dessaisissement mais au maximum pour cinq ans.
 
-Section IV
-Art. 36
-
-Mesures d'insertion sociale
-Catalogue et mesures individualisées (Art. 49 LASV)
-
-1 Le SPAS élabore et met à disposition des autorités d'application un catalogue de mesures standards
-
-d'insertion sociale.
-
 3
 4
 6
@@ -994,13 +1156,23 @@ Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
 Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
 Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
 
-13
+15
+
+Section IV
+Art. 36
+
+Mesures d'insertion sociale
+Catalogue et mesures individualisées (Art. 49 LASV) 9
+
+1 La DGCS élabore et met à disposition des autorités d'application un catalogue de mesures standards
+
+d'insertion sociale.
 
 2 Les autorités d'application peuvent délivrer des mesures d'insertion individualisées élaborées en
 
 fonction des besoins spécifiques du bénéficiaire.
 
-3 Le SPAS définit par voie de directive les conditions d'exercice de la compétence citée au précédent
+3 La DGCS définit par voie de directive les conditions d'exercice de la compétence citée au précédent
 
 alinéa.
 
@@ -1043,22 +1215,30 @@ mesures peuvent se dérouler en milieu professionnel.
 
 Art. 40a
 
-Mesures de soutien à la prise d'emploi (Art. 53a LASV) 6
+Mesures de soutien à la prise d'emploi (Art. 53a LASV) 6, 9
 
-1 Afin de faciliter l'insertion des bénéficiaires sur le marché du travail, le SPAS peut financer différents
+1 Afin de faciliter l'insertion des bénéficiaires sur le marché du travail, la DGCS peut financer différents
 
 types de mesures de soutien à la prise d'emploi :
 a.
 
-b.
-
 Participation aux frais liés à la formation :
 1.
+
+9
+6
 
 Prise en charge des frais de formation professionnelle de courte ou moyenne durée pouvant
 précéder une prise d'emploi ou être effectuée en cours d'emploi.
 
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
+
+16
+
 2.
+
+b.
 
 Prise en charge d'une partie du salaire du bénéficiaire à hauteur de 80% au maximum pendant
 la période de mise au courant, d'en principe 3 mois.
@@ -1066,14 +1246,8 @@ la période de mise au courant, d'en principe 3 mois.
 Participation aux frais liés à l'emploi :
 1.
 
-6
-
 Financement de mesures incitatives ponctuelles visant à soutenir les employeurs dans le but
 de favoriser l'engagement de bénéficiaires et leur maintien en emploi.
-
-Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
-
-14
 
 2 Les mesures de soutien à l'emploi sont accordées lorsque le contrat de travail prévoit des conditions
 
@@ -1082,9 +1256,9 @@ conditions d'octroi par voie contractuelle.
 
 Art. 41
 
-Cas exceptionnel (Art. 54, al. 2 LASV)
+Cas exceptionnel (Art. 54, al. 2 LASV) 9
 
-1 Sur demande des autorités d'application, le SPAS peut autoriser l'octroi de mesures d'insertion
+1 Sur demande des autorités d'application, la DGCS peut autoriser l'octroi de mesures d'insertion
 
 sociale à une personne qui ne bénéficie pas de la prestation financière du RI, mais dont la situation
 particulière le justifie.
@@ -1115,19 +1289,26 @@ Obligation de renseigner (Art. 38 LASV) 6
 d'application peut réduire, cas échéant supprimer le RI, lorsque le bénéficiaire omet, refuse de fournir
 ou tarde à remettre les renseignements ou documents demandés dans le délai imparti.
 
+9
+3
+4
+6
+
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
+
+17
+
 Art. 44
 
 Réduction des prestations (Art. 45 et 56 LASV) 3, 4, 6
 
 1 Après lui avoir rappelé les conséquences de ses manquements et l'avoir entendu, l'autorité
 
-d'application peut réduire le RI et le supplément prévu par l'article 31, alinéa 2ter LASV lorsque le
+d'application peut réduire le RI et le supplément prévu par l'article 31, alinéa 2ter LASV[A] lorsque le
 bénéficiaire :
-
-3
-4
-6
-
 a.
 
 fait preuve de mauvaise volonté réitérée pour retrouver son autonomie et participer à son insertion
@@ -1145,12 +1326,6 @@ d.
 
 refuse de se soumettre à un examen par le médecin-conseil.
 
-Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
-
-15
-
 2 L'autorité d'application peut réduire le RI et le supplément lorsque le bénéficiaire refuse un emploi ou
 
 une mesure d'insertion sans motif valable, profère des injures, des menaces ou commet des voies de
@@ -1167,6 +1342,7 @@ d'insertion conclu.
 
 formation achevée et sans activité professionnelle lorsqu'il a fait échec à la procédure mise en place
 par l'article 31a LASV nonobstant l'avertissement prévu à l'alinéa 5 de la disposition précitée.
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
 Art. 45
 
@@ -1175,6 +1351,11 @@ Art. 45
 1 Lorsque la réduction du RI est prononcée en vertu des articles 42, 43 et 44, l'autorité d'application
 
 peut, en fonction de la gravité ou de la répétition du manquement reproché au bénéficiaire :
+
+3
+4
+6
+
 a.
 
 réduire ou supprimer le montant forfaitaire destiné à couvrir les frais particuliers pour une durée
@@ -1183,9 +1364,9 @@ maximum de douze mois ;
 b.
 
 réduire de 15%, 25% ou 30% le forfait entretien, y compris le supplément accordé aux jeunes adultes
-visés par l'article 31, alinéa 2bis LASV suivis par l'ORP ou effectuant une mesure d'insertion pour une
-durée maximum de douze mois pour la réduction de 15% et de 6 mois pour les réductions de 25%
-ou 30% ; après examen de la situation, la mesure peut être reconduite ;
+visés par l'article 31, alinéa 2bis LASV[A] suivis par l'ORP ou effectuant une mesure d'insertion pour
+une durée maximum de douze mois pour la réduction de 15% et de 6 mois pour les réductions
+de 25% ou 30% ; après examen de la situation, la mesure peut être reconduite ;
 
 c.
 
@@ -1197,25 +1378,22 @@ réduire de 30% le forfait entretien du jeune adulte âgé de 18 à 25 ans, sans
 sans activité professionnelle lorsqu'il fait échec à la procédure mise en place par l'article 31a LASV
 nonobstant l'avertissement prévu à l'alinéa 5 de la disposition précitée.
 
+Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
+
+18
+
 2 La mesure prévue sous lettre a) ci-dessus peut être combinée avec la réduction du forfait prévue sous
 
 lettres b), ou d) ci-dessus. La réduction du forfait entretien ne touche pas la part affectée aux enfants
 mineurs à charge.
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
 Art. 46
 1 Les sanctions doivent faire l'objet d'une décision motivée, indiquant les voies de droit et notifiée par
 
 écrit aux personnes concernées.
-
-3
-4
-6
-
-Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
-
-16
 
 Chapitre III
 
@@ -1244,13 +1422,12 @@ Art. 51
 Art. 52
 
 Frais journaliers en établissements médicaux-sociaux non reconnus d'intérêt
-public (Art. 68 LASV) 1
+public (Art. 68 LASV) 1, 9
 
-1 Conformément à l'article 68, alinéa 1 LASV [A] , les frais journaliers pris en considération en
+1 Conformément à l'article 68, alinéa 1 LASV[A], les frais journaliers pris en considération en
 
 établissements médico-sociaux non reconnus d'intérêt public sont fixés d'un commun accord entre les
-établissements et le département, par l'intermédiaire du Service des assurances sociales et de
-l'hébergement.
+établissements et le département, par l'intermédiaire de la DGCS.
 2 Ces frais journaliers sont calculés selon des règles identiques à celles appliquées dans le cadre de la
 
 convention vaudoise d'hébergement médico-social ou, à défaut, par le tarif cantonal arrêté par le
@@ -1268,6 +1445,14 @@ la base de critères applicables aux établissements similaires.
 
 [A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
+1
+9
+
+Modifié par le règlement du 28.06.2006 entré en vigueur le 01.05.2006
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+
+19
+
 Chapitre IV
 
 Révision et répartition des charges
@@ -1281,12 +1466,6 @@ Art. 53
 Révision (Art. 70 LASV)
 
 1 Est un organe de révision reconnu tout membre de la Chambre fiduciaire vaudoise.
-
-1
-
-Modifié par le règlement du 28.06.2006 entré en vigueur le 01.05.2006
-
-17
 
 Section II
 Art. 54
@@ -1310,7 +1489,7 @@ l'autorité d'application.
 
 Art. 55
 
-Charges non admises (Art. 72 LASV)
+Charges non admises (Art. 72 LASV) 9
 
 1 Les charges résultant de prestations allouées contrairement aux normes légales et réglementaires et
 
@@ -1329,15 +1508,23 @@ réunies.
 2 Si l'autorité d'application constate elle-même le type de situation mentionné sous lettre a ou b du
 
 précédent alinéa, qu'elle en informe le département et qu'elle prend les mesures correctrices
-nécessaires, le SPAS renonce à sanctionner l'autorité d'application.
+nécessaires, la DGCS renonce à sanctionner l'autorité d'application.
 
-3 Le SPAS établit le montant des charges ou du préjudice financier résultant de l'application de l'article
+3 La DGCS établit le montant des charges ou du préjudice financier résultant de l'application de l'article
 
-72, alinéa 1, lettres a et b LASV [A] .
+72, alinéa 1, lettres a et b LASV[A].
 
-4 Les autorités d'application transmettent au SPAS tous les éléments utiles à la fixation de ce montant.
+4 Les autorités d'application transmettent à la DGCS tous les éléments utiles à la fixation de ce
+
+montant.
 
 [A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+
+9
+
+Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+
+20
 
 Chapitre V
 
@@ -1353,8 +1540,6 @@ Art. 57
 
 entre en vigueur le 1er janvier 2006.
 
-18
-
 Annexes 3, 4, 5, 6
 1. Bareme RI
 
@@ -1368,7 +1553,7 @@ Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
 Modifié par le règlement du 16.05.2012 entré en vigueur le 01.01.2013
 Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
 
-19
+21
 
 Bareme RI
 
