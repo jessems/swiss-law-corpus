@@ -1,19 +1,21 @@
 ---
 jurisdiction: "AI"
 number: "832.501"
-title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
+title: "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/1760/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/1870/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "lexwork"
 ---
 
 832.501
 
-Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung
+Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung \*
 
-vom 02.04.1996 (Stand 01.01.2020)
+(StKB IPV)
+
+vom 02.04.1996 (Stand 01.01.2021)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -104,7 +106,15 @@ beschliesst:
 
 <sup>1</sup> Für die Berechnung des Anspruchs von Personen, die an der Quelle besteuert werden, ist das der Quellensteuer zugrundeliegende auf ein Jahr umgerechnete Einkommen massgebend. Bei quellenbesteuerten Personen mit einem ergänzend ordentlichen oder nachträglich ordentlichen Steuerverfahren gelten zusätzlich die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung.
 
-<sup>2</sup> Bezüger von Ergänzungsleistungen zu einer AHV- oder IV-Rente erhalten die volle Durchschnittsprämie erstattet, Bezüger von Sozialhilfe die volle Richtprämie. Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen, das Sozialamt jährlich die Bezüger von Sozialhilfeleistungen.
+<sup>2</sup> Bezüger von Ergänzungsleistungen zu einer AHV- oder IV-Rente erhalten den tiefsten der folgenden Beträge: \*
+
+- a \* Betrag der jährlichen Ergänzungsleistungen;
+- b \* Betrag der regionalen Durchschnittsprämie;
+- c \* Betrag der tatsächlichen Prämie für die obligatorische Krankenversicherung.
+
+Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen und die Höhe der Prämienverbilligung
+
+<sup>2<sup>bis</sup></sup> Bezüger von Sozialhilfe erhalten die volle Richtprämie, jedoch maximal die tatsächliche Prämie. Das Sozialamt meldet der zuständigen Amtsstelle jährlich die Bezüger von Sozialhilfeleistungen. \*
 
 <sup>3</sup> Neuzuzüger aus dem Ausland, die nicht während des ganzen Kalenderjahres, für das die Prämienverbilligung bestimmt ist, der Versicherungspflicht für die Krankenpflegeversicherung unterliegen, haben Anrecht auf den Pro-Rata-Anteil des Prämienverbilligungsbeitrages.
 
@@ -197,6 +207,10 @@ beschliesst:
 
 ###### Art. 15b \* …
 
+###### Art. 15c \* Übergangsregelung Ergänzungsleistungen
+
+<sup>1</sup> Personen, deren Anspruch auf Ergänzungsleistungen sich gemäss Bundesrecht noch nach bisherigem Recht richtet, erhalten für diese Zeit die volle Durchschnittsprämie.
+
 ###### Art. 16 \* Inkrafttreten
 
 <sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
@@ -205,16 +219,16 @@ beschliesst:
 
 ###### Art. A1-1 \*
 
-<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2020 gilt: \*
+<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2021 gilt: \*
 
-- 1. \* Die Richtprämien betragen für das Jahr 2020:
-  -  für Kinder (Jahrgang 2002 und jünger) Fr. 815.--;
-  -  für junge Erwachsene (Jahrgang 1995 bis 2001) Fr. 2'673.--;
-  -  für Erwachsene (Jahrgang 1994 und älter) Fr. 3'563.--.
+- 1. \* Die Richtprämien betragen für das Jahr 2021:
+  -  für Kinder (Jahrgang 2003 und jünger) Fr. 839.--;
+  -  für junge Erwachsene (Jahrgang 1996 bis 2002) Fr. 2'779.--;
+  -  für Erwachsene (Jahrgang 1995 und älter) Fr. 3'487.--.
 - 2. Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie folgt festgelegt:
-  -  8% bei einem massgebenden Gesamteinkommen unter Fr. 40'000.--;
-  -  13% bei einem massgebenden Gesamteinkommen von Fr. 80'000.-- und darüber;
-  -  dazwischen steigt der Selbstbehalt schrittweise um 0.125% pro Fr. 1'000.-- von 8% auf 13%.
+  -  7% bei einem massgebenden Gesamteinkommen unter Fr. 40'000.--;
+  -  12% bei einem massgebenden Gesamteinkommen von Fr. 80'000.-- und darüber;
+  -  dazwischen steigt der Selbstbehalt schrittweise um 0.125% pro Fr. 1'000.-- von 7% auf 12%.
 
 cGS -
 
@@ -327,12 +341,28 @@ cGS -
 | 05.11.2019 | 01.01.2020 | Art. A1-1 Abs. 1, 1., a) | geändert | 2019-42 |
 | 05.11.2019 | 01.01.2020 | Art. A1-1 Abs. 1, 1., b) | geändert | 2019-42 |
 | 05.11.2019 | 01.01.2020 | Art. A1-1 Abs. 1, 1., c) | geändert | 2019-42 |
+| 17.11.2020 | 01.01.2021 | Erlasstitel | geändert | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. 6 Abs. 2 | geändert | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. 6 Abs. 2, a | eingefügt | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. 6 Abs. 2, b | eingefügt | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. 6 Abs. 2, c | eingefügt | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. 6 Abs. 2<sup>bis</sup> | eingefügt | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. 15c | eingefügt | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1 | geändert | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1, 1. | geändert | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1, 1., a) | geändert | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1, 1., b) | geändert | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1, 1., c) | geändert | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1, 2., a) | geändert | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1, 2., b) | geändert | 2020-45 |
+| 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1, 2., c) | geändert | 2020-45 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 02.04.1996 | 02.04.1996 | Erstfassung | - |
+| Erlasstitel | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Ingress | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. 2 | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. 3 | 28.05.2002 | 01.06.2002 | geändert | - |
@@ -377,6 +407,11 @@ cGS -
 | Art. 6 | 28.01.2014 | 01.01.2014 | geändert | - |
 | Art. 6 | 16.12.2014 | 01.01.2015 | geändert | - |
 | Art. 6 | 08.05.2018 | 01.01.2018 | geändert | - |
+| Art. 6 Abs. 2 | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
+| Art. 6 Abs. 2, a | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
+| Art. 6 Abs. 2, b | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
+| Art. 6 Abs. 2, c | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
+| Art. 6 Abs. 2<sup>bis</sup> | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
 | Art. 6a | 28.05.2002 | 01.06.2002 | eingefügt | - |
 | Art. 6a | 30.08.2005 | 30.08.2005 | Titel geändert | - |
 | Art. 6a Abs. 1 | 30.08.2005 | 30.08.2005 | geändert | - |
@@ -398,6 +433,7 @@ cGS -
 | Art. 15a | 04.12.2018 | 01.01.2019 | eingefügt | -- |
 | Art. 15b | 16.04.2019 | 01.01.2019 | eingefügt | 2019-4 |
 | Art. 15b | 05.11.2019 | 01.01.2020 | aufgehoben | 2019-42 |
+| Art. 15c | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
 | Art. 16 | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. A1-1 | 18.02.1997 | 18.02.1997 | geändert | - |
 | Art. A1-1 | 18.11.1997 | 18.11.1997 | geändert | - |
@@ -426,16 +462,24 @@ cGS -
 | Art. A1-1 | 21.11.2017 | 01.01.2018 | geändert | - |
 | Art. A1-1 Abs. 1 | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1 | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
+| Art. A1-1 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 1. | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1. | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
+| Art. A1-1 Abs. 1, 1. | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 1., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., a) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
+| Art. A1-1 Abs. 1, 1., a) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 1., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., b) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
+| Art. A1-1 Abs. 1, 1., b) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 1., c) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., c) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
+| Art. A1-1 Abs. 1, 1., c) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 2., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 2., a) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 2., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 2., b) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 2., c) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 2., c) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
