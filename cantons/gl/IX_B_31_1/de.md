@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/31/1"
 title: "Gesetz über die Glarner Kantonalbank"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/31/1/versions/1783/show_as_json"
+version: "2021-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/31/1/versions/2196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7179"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Glarner Kantonalbank
 
 (Kantonalbankgesetz)
 
-Vom 04.05.2003 (Stand 01.01.2016)
+Vom 04.05.2003 (Stand 01.01.2021)
 
 (Erlassen von der Landsgemeinde am 4. Mai 2003)
 
@@ -290,9 +290,7 @@ Vom 04.05.2003 (Stand 01.01.2016)
 
 <sup>1</sup> Alle Personen, die aufgrund ihrer Tätigkeit von geschäftlichen Belangen der Bank Kenntnis erhalten haben, sind an das Bank-, Berufs- und Geschäftsgeheimnis gebunden. Die Schweigepflicht ist zeitlich unbegrenzt.
 
-###### Art. 30 \* Publikationsorgan
-
-<sup>1</sup> Soweit die Bundesgesetzgebung oder dieses Gesetz keine anderslautenden Publikationsvorschriften enthalten, ist das Amtsblatt des Kantons Glarus offizielles Publikationsorgan der Bank.
+###### Art. 30 \* …
 
 # 7. Schluss- und Übergangsbestimmungen
 
@@ -413,6 +411,7 @@ SBE VIII/8 429
 | 03.05.2015 | 01.01.2016 | Art. 25 Abs. 1, d. | aufgehoben | SBE 2015 22 |
 | 03.05.2015 | 01.01.2016 | Art. 25 Abs. 2 | eingefügt | SBE 2015 22 |
 | 03.05.2015 | 01.01.2016 | Art. 28 Abs. 2 | geändert | SBE 2015 22 |
+| 05.05.2019 | 01.01.2021 | Art. 30 | aufgehoben | SBE 2020 40 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -504,6 +503,7 @@ SBE VIII/8 429
 | Art. 28 Abs. 2 | 03.05.2009 | 01.01.2010 | geändert | SBE XI/3 201 |
 | Art. 28 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Art. 30 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 30 | 05.05.2019 | 01.01.2021 | aufgehoben | SBE 2020 40 |
 | Art. 32 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
 | Art. 33 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
 | Art. 34 | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/3 201 |
