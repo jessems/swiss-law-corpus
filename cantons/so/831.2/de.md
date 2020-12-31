@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/4867/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.01.2020)
+Vom 29.10.2007 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -616,7 +616,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>3</sup> Prämienverbilligungsbeiträge unter 240 Franken pro Anspruchsjahr und erwachsener anspruchsberechtigter Person werden nicht ausbezahlt:. Das Departement kann diese Auszahlungslimite bis auf 360 Franken erhöhen.
 
-<sup>4</sup> Kindern und jungen Erwachsenen in Ausbildung werden die anrechenbaren Prämien bis zu einem massgebenden Einkommen von 84'000 Franken um mindestens 50% verbilligt. Das Departement kann den Grenzwert des massgebenden Einkommens nach Massgabe der verfügbaren Mittel um +/- 12'000 Franken verändern.
+<sup>4</sup> Kindern werden die anrechenbaren Prämien bis zu einem massgebenden Einkommen von 84'000 Franken um mindestens 80% verbilligt, jungen Erwachsenen um mindestens 50%. Das Departement kann den Grenzwert des massgebenden Einkommens nach Massgabe der verfügbaren Mittel um +/- 12'000 Franken verändern.\*
 
 ###### § 71 Sonderfälle, § 90 SG
 
@@ -1028,6 +1028,7 @@ GS 102, 237
 | 04.12.2018 | 01.01.2019 | § 91<sup>ter</sup> | eingefügt | GS 2018, 27 |
 | 04.12.2018 | 01.01.2019 | § 91<sup>quater</sup> | eingefügt | GS 2018, 27 |
 | 24.09.2019 | 01.01.2020 | § 3<sup>ter</sup> Abs. 2 | geändert | GS 2019, 36 |
+| 02.11.2020 | 01.01.2021 | § 70 Abs. 4 | geändert | GS 2020, 69 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1097,6 +1098,7 @@ GS 102, 237
 | § 66<sup>ter</sup> | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014, 43 |
 | § 70 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 54 |
 | § 70 Abs. 2 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 54 |
+| § 70 Abs. 4 | 02.11.2020 | 01.01.2021 | geändert | GS 2020, 69 |
 | Titel 4.5. | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | § 91<sup>bis</sup> | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | Titel 4.6. | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
