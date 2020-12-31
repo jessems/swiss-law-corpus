@@ -4,820 +4,429 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Verordnung vom 21. November 2018 über die persönliche Ausrüstung der Armeeangehörigen (VPAA)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-732-20190101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2018-732-20210101-de-xml-1.xml"
+format: "akn"
 ---
 
 514.10
-Verordnung
-über die persönliche Ausrüstung der Armeeangehörigen
+
+Verordnung<br>über die persönliche Ausrüstung der Armeeangehörigen
+
 (VPAA)
-vom 21. November 2018 (Stand am 1. Januar 2019)
+
+vom 21. November 2018 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 110 Absätze 3 und 4, 114 Absatz 3 und 150 Absatz 1
-des Militärgesetzes vom 3. Februar 19951 (MG)
-und auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
-vom 4. Oktober 20022,
+
+gestützt auf die Artikel 110 Absätze 3 und 4, 114 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^1] (MG) <br>und auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes <br>vom 4. Oktober 2002[^2],
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung regelt die Abgabe, die Kontrolle, die Instandhaltung, die Hinterlegung, die Benützung für private Zwecke und die Rückgabe der persönlichen
-Ausrüstung der Angehörigen der Armee sowie die Leihausrüstung.
-Art. 2
+Diese Verordnung regelt die Abgabe, die Kontrolle, die Instandhaltung, die Hinterlegung, die Benützung für private Zwecke und die Rückgabe der persönlichen Ausrüstung der Angehörigen der Armee sowie die Leihausrüstung.
 
-Zuständigkeit des VBS
+###### Art. 2 Zuständigkeit des VBS
 
-1 Das
+<sup>1</sup>
 
-Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und
-Sport (VBS) regelt:
-a.
+Das Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) regelt:
 
-die Beschaffung der persönlichen Ausrüstung;
+- a. die Beschaffung der persönlichen Ausrüstung;
+- b. die persönliche Ausrüstung der Angehörigen der Armee im Friedensförderungsdienst;
+- c. die persönliche Ausrüstung der Berufsmilitärs.
 
-b.
+<sup>2</sup>
 
-die persönliche Ausrüstung der Angehörigen der Armee im Friedensförderungsdienst;
+Das VBS entscheidet über Gesuche für:
 
-c.
+- a. die Mitnahme von Ausrüstungsgegenständen ins Ausland;
+- b. das Tragen der Uniform im Ausland.
 
-die persönliche Ausrüstung der Berufsmilitärs.
+###### Art. 3 Umfang
 
-2 Das VBS entscheidet über Gesuche für:
+<sup>1</sup>
 
-a.
+Die persönliche Ausrüstung umfasst:
 
-die Mitnahme von Ausrüstungsgegenständen ins Ausland;
+- a. die Bewaffnung;
+- b. die Bekleidung;
+- c. das Gepäck;
+- d. besondere Ausrüstungsgegenstände.
 
-b.
+<sup>2</sup> Die Logistikbasis der Armee (LBA) bestimmt den detaillierten Umfang der persönlichen Ausrüstung gemäss den Anforderungen an die Funktion in Ausrüstungstabellen.
 
-das Tragen der Uniform im Ausland.
+# 2. Kapitel: Abgabe und Aufbewahrung
 
-Art. 3
+###### Art. 4 Abgabe
 
-Umfang
+<sup>1</sup> Die erste persönliche Ausrüstung wird den Rekruten gemäss Ausrüstungstabellen der LBA abgegeben.
 
-1 Die persönliche Ausrüstung umfasst:
+<sup>2</sup> Bei einer Wiederausrüstung erhält der oder die Angehörige der Armee kostenlos technisch einwandfreie Ausrüstungsgegenstände.
 
-a.
+<sup>3</sup> Bestehen ernstzunehmende Anzeichen oder Hinweise nach Artikel 113 Absatz 1 MG, die der Abgabe der persönlichen Waffe entgegenstehen, so prüft das Kommando Ausbildung die Hinderungsgründe.
 
-die Bewaffnung;
+<sup>4</sup> Die Abgabe der Ausrüstungsgegenstände ist im Dienstbüchlein einzutragen.
 
-b.
-
-die Bekleidung;
-
-AS 2018 4639
-1
-SR 510.10
-2
-SR 520.1
-
-1
-
-514.10
-
-Militärische Ausrüstung
-
-c.
-
-das Gepäck;
-
-d.
-
-besondere Ausrüstungsgegenstände.
-
-2 Die Logistikbasis der Armee (LBA) bestimmt den detaillierten Umfang der per-
-
-sönlichen Ausrüstung gemäss den Anforderungen an die Funktion in Ausrüstungstabellen.
-
-2. Kapitel: Abgabe und Aufbewahrung
-Art. 4
-
-Abgabe
-
-1 Die erste persönliche Ausrüstung wird den Rekruten gemäss Ausrüstungstabellen
-
-der LBA abgegeben.
-2 Bei einer Wiederausrüstung erhält der oder die Angehörige der Armee kostenlos
-
-technisch einwandfreie Ausrüstungsgegenstände.
-3 Bestehen ernstzunehmende Anzeichen oder Hinweise nach Artikel 113 Absatz 1
-
-MG, die der Abgabe der persönlichen Waffe entgegenstehen, so prüft das Kommando Ausbildung die Hinderungsgründe.
-4 Die Abgabe der Ausrüstungsgegenstände ist im Dienstbüchlein einzutragen.
-
-Art. 5
-
-Aufbewahrung
+###### Art. 5 Aufbewahrung
 
 Die persönliche Ausrüstung muss an einem sicheren Ort aufbewahrt werden:
-a.
 
-am Wohnsitz des oder der Angehörigen der Armee;
+- a. am Wohnsitz des oder der Angehörigen der Armee;
+- b. in einer Retablierungsstelle (Hinterlegung).
 
-b.
+# 3. Kapitel: Einrücken
 
-in einer Retablierungsstelle (Hinterlegung).
+###### Art. 6 Zustand und Umfang beim Einrücken
 
-3. Kapitel: Einrücken
-Art. 6
+<sup>1</sup> Die Angehörigen der Armee müssen zu jedem Dienst mit der vollständigen, sauberen und einsatztauglichen persönlichen Ausrüstung einrücken.
 
-Zustand und Umfang beim Einrücken
+<sup>2</sup>
 
-1 Die Angehörigen der Armee müssen zu jedem Dienst mit der vollständigen, saube-
+Sie müssen vor dem Einrücken:
 
-ren und einsatztauglichen persönlichen Ausrüstung einrücken.
-2 Sie müssen vor dem Einrücken:
+- a. überprüfen, ob die persönliche Ausrüstung vollständig und in gutem Zustand ist;
+- b. fehlende oder beschädigte Ausrüstungsgegenstände ersetzen oder instand stellen lassen; und
+- c. nicht mehr passende Uniformstücke ändern oder austauschen lassen.
 
-a.
+<sup>3</sup> Die aufbietenden Stellen können einzelne Gegenstände der persönlichen Ausrüstung bezeichnen, die nicht in den Militärdienst mitzunehmen sind.
 
-überprüfen, ob die persönliche Ausrüstung vollständig und in gutem Zustand
-ist;
+<sup>4</sup> Zivilmaterial, das in den Militärdienst mitgebracht wird, muss den fachtechnischen Vorschriften der LBA entsprechen.
 
-b.
+###### Art. 7 Anpassung
 
-fehlende oder beschädigte Ausrüstungsgegenstände ersetzen oder instand
-stellen lassen; und
+<sup>1</sup> Die persönliche Ausrüstung von Angehörigen der Armee, die in eine andere Truppengattung oder Berufsformation, in einen anderen Dienstzweig oder in eine andere Funktion versetzt, neu eingeteilt oder befördert werden, ist entsprechend anzupassen.
 
-c.
+<sup>2</sup> Die Anpassung ist im Dienstbüchlein einzutragen.
 
-nicht mehr passende Uniformstücke ändern oder austauschen lassen.
+# 4. Kapitel: Kontrolle und Inspektion
 
-3 Die aufbietenden Stellen können einzelne Gegenstände der persönlichen Ausrüs-
+###### Art. 8 Kontrolle im Dienst
 
-tung bezeichnen, die nicht in den Militärdienst mitzunehmen sind.
+<sup>1</sup> Die persönliche Ausrüstung der Angehörigen der Armee gemäss Dienstbüchlein wird im Militärdienst überprüft.
 
-2
+<sup>2</sup> Die Überprüfung erfolgt durch den Kommandanten oder die Kommandantin mit truppeneigenem Personal.
 
-Persönliche Ausrüstung der Armeeangehörigen. V
+###### Art. 9 Waffeninspektion
 
-514.10
+<sup>1</sup>
 
-4 Zivilmaterial, das in den Militärdienst mitgebracht wird, muss den fachtechnischen
+Die Waffeninspektion wird von der Truppe durchgeführt:
 
-Vorschriften der LBA entsprechen.
-Art. 7
+- a. als Teil der Ausbildung in den letzten zwei Wochen der Rekrutenschule, in jedem Fall nach dem letzten Gefechtsschiessen;
+- b. in der letzten Woche des Fortbildungsdienstes der Truppe.
 
-Anpassung
+<sup>2</sup> Die Inspektion ist im Dienstbüchlein einzutragen.
 
-1 Die persönliche Ausrüstung von Angehörigen der Armee, die in eine andere Trup-
+# 5. Kapitel: Instandhaltung und Reparatur
 
-pengattung oder Berufsformation, in einen anderen Dienstzweig oder in eine andere
-Funktion versetzt, neu eingeteilt oder befördert werden, ist entsprechend anzupassen.
-2 Die Anpassung ist im Dienstbüchlein einzutragen.
+###### Art. 10 Instandhaltung
 
-4. Kapitel: Kontrolle und Inspektion
-Art. 8
+<sup>1</sup> Die persönlichen Ausrüstungsgegenstände werden zulasten des Bundes instand gehalten. Vorbehalten bleiben die Absätze 2 und 3.
 
-Kontrolle im Dienst
+<sup>2</sup> Beim Austausch, bei der Reparatur und beim Ersatz von persönlichen Ausrüstungsgegenständen, die auf vorsätzliches oder grobfahrlässiges Handeln der Angehörigen der Armee zurückzuführen sind, können den betroffenen Angehörigen der Armee im Sinne von Artikel 139 MG maximal deren Wiederbeschaffungswert oder die Instandhaltungskosten in Rechnung gestellt werden.
 
-1 Die persönliche Ausrüstung der Angehörigen der Armee gemäss Dienstbüchlein
+<sup>3</sup> Angehörigen der Armee, die persönliche Ausrüstungsgegenstände in unsauberem Zustand zurückgeben, können die Reinigungskosten in Rechnung gestellt werden.
 
-wird im Militärdienst überprüft.
-2 Die Überprüfung erfolgt durch den Kommandanten oder die Kommandantin mit
+###### Art. 11 Reparatur von Militärschuhen
 
-truppeneigenem Personal.
-Art. 9
+<sup>1</sup> Die Reparaturen an Militärschuhen (Ordonnanz- und gleichwertigen Zivilschuhen) werden von zivilen Schuhmacherbetrieben ausgeführt. Die LBA führt ein Verzeichnis der geeigneten zivilen Schuhmacherbetriebe, die diese Reparaturen durchführen können.
 
-Waffeninspektion
+<sup>2</sup> Steht am Standort der Truppe oder in der Umgebung bis 20 km kein Schuhmacherbetrieb nach Absatz 1 zur Verfügung, so können ausnahmsweise andere Schuhmacherbetriebe berücksichtigt werden, die Gewähr für eine fachgemässe Reparatur bieten.
 
-1 Die Waffeninspektion wird von der Truppe durchgeführt:
+<sup>3</sup> Die LBA legt die Reparaturtarife in Absprache mit dem Schweizerischen Fachverband «Fuss & Schuh» fest.
 
-a.
+# 6. Kapitel: Hinterlegung, Abnahme und Abholung
 
-als Teil der Ausbildung in den letzten zwei Wochen der Rekrutenschule, in
-jedem Fall nach dem letzten Gefechtsschiessen;
+## 1. Abschnitt: Hinterlegung der persönlichen Ausrüstung und der persönlichen Waffe
 
-b.
+###### Art. 12 Hinterlegung von Ausrüstungsgegenständen ohne persönliche Waffe
 
-in der letzten Woche des Fortbildungsdienstes der Truppe.
+<sup>1</sup> Angehörige der Armee, die ihre persönliche Ausrüstung oder Teile davon hinterlegen möchten, reichen beim zuständigen Kreiskommandanten oder bei der zuständigen Kreiskommandantin ein begründetes, schriftliches Gesuch unter Beilage des Dienstbüchleins ein.
 
-2 Die Inspektion ist im Dienstbüchlein einzutragen.
+<sup>2</sup> Der Kreiskommandant oder die Kreiskommandantin entscheidet aufgrund der Gesuchsgründe, ob die Hinterlegung gegen Entrichtung einer Gebühr erfolgt oder kostenlos ist.
 
-5. Kapitel: Instandhaltung und Reparatur
-Art. 10
+<sup>3</sup> Die persönliche Ausrüstung ist in einer Retablierungsstelle der LBA zu hinterlegen. Über die hinterlegten Ausrüstungsgegenstände wird eine Kontrolle geführt.
 
-Instandhaltung
+<sup>4</sup> Die Reise- und die Transportkosten sind durch die Angehörigen der Armee zu tragen.
 
-1 Die persönlichen Ausrüstungsgegenstände werden zulasten des Bundes instand
+###### Art. 13 Hinterlegung der persönlichen Waffe
 
-gehalten. Vorbehalten bleiben die Absätze 2 und 3.
-2 Beim Austausch, bei der Reparatur und beim Ersatz von persönlichen Ausrüs-
+<sup>1</sup> Die persönliche Waffe kann ohne Angabe von Gründen kostenlos bei einer Retablierungsstelle hinterlegt werden.
 
-tungsgegenständen, die auf vorsätzliches oder grobfahrlässiges Handeln der Angehörigen der Armee zurückzuführen sind, können den betroffenen Angehörigen der
-Armee im Sinne von Artikel 139 MG maximal deren Wiederbeschaffungswert oder
-die Instandhaltungskosten in Rechnung gestellt werden.
-3 Angehörigen der Armee, die persönliche Ausrüstungsgegenstände in unsauberem
+<sup>2</sup> Die Reise- und die Transportkosten sind durch die Angehörigen der Armee zu tragen.
 
-Zustand zurückgeben, können die Reinigungskosten in Rechnung gestellt werden.
+###### Art. 14 Hinterlegung bei Wohnsitzwechsel
 
-3
+Verlegt die hinterlegende Person ihren Wohnsitz, so lässt der Kreiskommandant oder die Kreiskommandantin, der oder die für den neuen Wohnort zuständig ist, überprüfen, ob die Gründe für eine Kostenbeteiligung sich verändert haben.
 
-514.10
-Art. 11
+###### Art. 15 Wohnsitz im grenznahen Ausland
 
-Militärische Ausrüstung
+<sup>1</sup> Angehörige der Armee, die im grenznahen Ausland wohnen und nicht auslandbeurlaubt sind, müssen ihre persönliche Ausrüstung in einer von der LBA bestimmten Retablierungsstelle hinterlegen.
 
-Reparatur von Militärschuhen
+<sup>2</sup> Die LBA bestimmt, welche Ausrüstungsgegenstände nicht hinterlegt werden müssen.
 
-1 Die Reparaturen an Militärschuhen (Ordonnanz- und gleichwertigen Zivilschuhen)
+## 2. Abschnitt: Abnahme der persönlichen Ausrüstung sowie vorsorgliche Abnahme und Hinterlegung der persönlichen Waffe
 
-werden von zivilen Schuhmacherbetrieben ausgeführt. Die LBA führt ein Verzeichnis der geeigneten zivilen Schuhmacherbetriebe, die diese Reparaturen durchführen
-können.
-2 Steht am Standort der Truppe oder in der Umgebung bis 20 km kein Schuhma-
+###### Art. 16 Abnahme und Hinterlegung der persönlichen Ausrüstung bei Vernachlässigung oder unzulässiger Verwendung
 
-cherbetrieb nach Absatz 1 zur Verfügung, so können ausnahmsweise andere Schuhmacherbetriebe berücksichtigt werden, die Gewähr für eine fachgemässe Reparatur
-bieten.
-3 Die LBA legt die Reparaturtarife in Absprache mit dem Schweizerischen Fachver-
+<sup>1</sup> Angehörige der Armee, die ihre persönliche Ausrüstung oder Teile davon vernachlässigen oder unzulässig verwenden, sind dem Kreiskommandanten oder der Kreiskommandantin, der oder die für den Wohnort der fehlbaren Person zuständig ist, zu melden.
 
-band «Fuss & Schuh» fest.
+<sup>2</sup> Der Kreiskommandant oder die Kreiskommandantin überprüft den Sachverhalt und ordnet gegebenenfalls die Abnahme der persönlichen Ausrüstung und deren Hinterlegung an.
 
-6. Kapitel: Hinterlegung, Abnahme und Abholung
-1. Abschnitt:
-Hinterlegung der persönlichen Ausrüstung und der persönlichen Waffe
-Art. 12
+<sup>3</sup> Die LBA lässt durch den zuständigen Kreiskommandanten oder die zuständige Kreiskommandantin mindestens alle drei Jahre überprüfen, ob die Voraussetzungen für die Abnahme noch gegeben sind.
 
-Hinterlegung von Ausrüstungsgegenständen ohne persönliche Waffe
+<sup>4</sup> Das Kommando Ausbildung entscheidet über die definitive Rücknahme oder die Wiederaushändigung der persönlichen Waffe bei Vernachlässigung oder unzulässiger Verwendung.
 
-1 Angehörige der Armee, die ihre persönliche Ausrüstung oder Teile davon hinter-
+<sup>5</sup> Die Hinterlegung bei Vernachlässigung oder unzulässiger Verwendung ist kostenpflichtig.
 
-legen möchten, reichen beim zuständigen Kreiskommandanten oder bei der zuständigen Kreiskommandantin ein begründetes, schriftliches Gesuch unter Beilage des
-Dienstbüchleins ein.
-2 Der
+###### Art. 17 Vorsorgliche Abnahme der persönlichen Waffe
 
-Kreiskommandant oder die Kreiskommandantin entscheidet aufgrund der
-Gesuchsgründe, ob die Hinterlegung gegen Entrichtung einer Gebühr erfolgt oder
-kostenlos ist.
+<sup>1</sup> Bestehen ernstzunehmende Anzeichen oder Hinweise für eine Gefährdung mit der persönlichen Waffe oder deren Missbrauch nach Artikel 113 Absatz 1 MG, so ordnet der Kreiskommandant oder die Kreiskommandantin die vorsorgliche Abnahme der persönlichen Waffe an. Er oder sie kann das kantonale Polizeikorps beauftragen, die persönliche Waffe zu seinen Handen einzuziehen.
 
-3 Die persönliche Ausrüstung ist in einer Retablierungsstelle der LBA zu hinterle-
+<sup>2</sup> Werden Behörden des Bundes, der Kantone und der Gemeinden sowie behandelnde oder begutachtende Ärzte, Ärztinnen, Psychologen oder Psychologinnen Anzeichen oder Hinweise nach Absatz 1 bekannt, so können sie diese dem Kommando Ausbildung oder dem Militärärztlichen Dienst melden. Angehörige der Armee können entsprechende Kenntnisse ihrem Kommandanten oder ihrer Kommandantin melden. Dieser oder diese leitet in begründeten Fällen umgehend die erforderlichen Massnahmen ein.
 
-gen. Über die hinterlegten Ausrüstungsgegenstände wird eine Kontrolle geführt.
-4 Die Reise- und die Transportkosten sind durch die Angehörigen der Armee zu
+<sup>3</sup> Erhält das Kommando Ausbildung Kenntnis von Anzeichen oder Hinweisen nach Absatz 1, so muss es den Kreiskommandanten oder die Kreiskommandantin mit der vorsorglichen Abnahme der persönlichen Waffe beauftragen. Der Auftrag ist schriftlich zu begründen.
 
-tragen.
-Art. 13
+<sup>4</sup> Wurde die persönliche Waffe vorsorglich abgenommen, so übergibt die einziehende Stelle die Waffe umgehend einer Retablierungsstelle.
 
-Hinterlegung der persönlichen Waffe
+<sup>5</sup>
 
-1 Die persönliche Waffe kann ohne Angabe von Gründen kostenlos bei einer Retab-
+Die einziehende Stelle informiert über die Abnahme umgehend:
 
-lierungsstelle hinterlegt werden.
-2 Die Reise- und die Transportkosten sind durch die Angehörigen der Armee zu
+- a. den Kreiskommandanten oder die Kreiskommandantin; und
+- b. das Kommando Ausbildung.
 
-tragen.
-Art. 14
+<sup>6</sup> Das Kommando Ausbildung entscheidet über die definitive Rücknahme oder die Wiederaushändigung der persönlichen Waffe.
 
-Hinterlegung bei Wohnsitzwechsel
+<sup>7</sup> Für die vorsorgliche Abnahme wird keine Gebühr erhoben.
 
-Verlegt die hinterlegende Person ihren Wohnsitz, so lässt der Kreiskommandant
-oder die Kreiskommandantin, der oder die für den neuen Wohnort zuständig ist,
-überprüfen, ob die Gründe für eine Kostenbeteiligung sich verändert haben.
+###### Art. 18 Vorsorgliche Hinterlegung der persönlichen Waffe
 
-4
+<sup>1</sup> Unter Angabe der Gründe können Dritte, die Zugang zur persönlichen Waffe haben, diese bei Anzeichen oder Hinweisen nach Artikel 17 Absatz 1 bei der LBA oder der Polizei zur vorsorglichen Hinterlegung abliefern.
 
-Persönliche Ausrüstung der Armeeangehörigen. V
+<sup>2</sup> Wird die persönliche Waffe vorsorglich hinterlegt, so hält die empfangende Stelle die Personalien der überbringenden Person fest und lässt sich die Gründe der Hinterlegung schriftlich bestätigen. Wird die Waffe bei der Polizei hinterlegt, so übergibt diese die Waffe umgehend einer Retablierungsstelle der LBA.
 
-Art. 15
+<sup>3</sup>
 
-514.10
+Die empfangende Stelle informiert über die Hinterlegung umgehend:
 
-Wohnsitz im grenznahen Ausland
+- a. den betroffenen Angehörigen oder die betroffene Angehörige der Armee;
+- b. den Kreiskommandanten oder die Kreiskommandantin; und
+- c. das Kommando Ausbildung.
 
-1 Angehörige der Armee, die im grenznahen Ausland wohnen und nicht auslandbe-
+<sup>4</sup> Für die vorsorgliche Hinterlegung wird keine Gebühr erhoben.
 
-urlaubt sind, müssen ihre persönliche Ausrüstung in einer von der LBA bestimmten
-Retablierungsstelle hinterlegen.
-2 Die
+<sup>5</sup> Das Kommando Ausbildung entscheidet über die definitive Rücknahme oder die Wiederaushändigung der persönlichen Waffe.
 
-LBA bestimmt, welche Ausrüstungsgegenstände nicht hinterlegt werden
-müssen.
+## 3. Abschnitt: Abholen der hinterlegten persönlichen Ausrüstung
 
-2. Abschnitt:
-Abnahme der persönlichen Ausrüstung sowie vorsorgliche Abnahme
-und Hinterlegung der persönlichen Waffe
-Art. 16
+###### Art. 19
 
-Abnahme und Hinterlegung der persönlichen Ausrüstung
-bei Vernachlässigung oder unzulässiger Verwendung
+Die Angehörigen der Armee sind dafür verantwortlich, die hinterlegte persönliche Ausrüstung rechtzeitig für die Erfüllung ausserdienstlicher Pflichten oder vor dem Einrücken zu einer Dienstleistung wieder zu behändigen.
 
-1 Angehörige der Armee, die ihre persönliche Ausrüstung oder Teile davon vernach-
+# 7. Kapitel: Benützung für private Zwecke
 
-lässigen oder unzulässig verwenden, sind dem Kreiskommandanten oder der Kreiskommandantin, der oder die für den Wohnort der fehlbaren Person zuständig ist, zu
-melden.
-2 Der Kreiskommandant oder die Kreiskommandantin überprüft den Sachverhalt
+###### Art. 20 Benützung der persönlichen Waffe ausser Dienst
 
-und ordnet gegebenenfalls die Abnahme der persönlichen Ausrüstung und deren
-Hinterlegung an.
-3 Die LBA lässt durch den zuständigen Kreiskommandanten oder die zuständige
+Die Benützung der persönlichen Waffe ausser Dienst ist in den folgenden Fällen gestattet:
 
-Kreiskommandantin mindestens alle drei Jahre überprüfen, ob die Voraussetzungen
-für die Abnahme noch gegeben sind.
-4 Das Kommando Ausbildung entscheidet über die definitive Rücknahme oder die
+- a. Die persönliche Waffe darf zur Teilnahme an ausserdienstlichen Schiessübungen auf den von den zuständigen kantonalen Militärbehörden anerkannten Schiessanlagen oder auf den von den zuständigen eidgenössischen Schiessoffizieren und -offizierinnen bewilligten feldmässigen Schiessanlagen sowie zur Teilnahme an militärischen Wettkämpfen benützt werden.
+- b. Sie darf an Dritte zur Teilnahme an ausserdienstlichen Schiessübungen und militärischen Wettkämpfen nach Buchstabe a ausgeliehen werden.
 
-Wiederaushändigung der persönlichen Waffe bei Vernachlässigung oder unzulässiger Verwendung.
-5 Die Hinterlegung bei Vernachlässigung oder unzulässiger Verwendung ist kosten-
+###### Art. 21 Benützung der Uniform ausser Dienst
 
-pflichtig.
-Art. 17
+<sup>1</sup>
 
-Vorsorgliche Abnahme der persönlichen Waffe
+Die Benützung der Uniform ausser Dienst ist in folgenden Fällen gestattet:
 
-1 Bestehen ernstzunehmende Anzeichen oder Hinweise für eine Gefährdung mit der
+- a. bei der Teilnahme an ausserdienstlichen Tätigkeiten nach der Verordnung vom 26. November 2003[^3] über die ausserdienstliche Tätigkeit in den militärischen Gesellschaften und Dachverbänden sowie bei der Teilnahme an Aktivitäten nach der Verordnung vom 29. Oktober 2003[^4] über den Militärsport;
+- b. als Angestellte oder Beauftragte der Armee oder der Militärverwaltung, wenn dies bei der Zusammenarbeit mit der Truppe oder für truppendienstliche Anlässe notwendig ist;
+- c. an politischen Veranstaltungen, die von Behörden durchgeführt werden;
+- d. an privaten Anlässen wie Offiziersbällen, historischen Umzügen und Veranstaltungen, Messen, Hochzeiten oder Trauerfeiern, wenn vorgängig eine Bewilligung durch den Bereich Schiesswesen und ausserdienstliche Tätigkeiten (SAT) in der Gruppe Verteidigung eingeholt wurde. Der Bereich SAT entscheidet nach Rücksprache mit den kantonalen Militärbehörden endgültig.
 
-persönlichen Waffe oder deren Missbrauch nach Artikel 113 Absatz 1 MG, so
-ordnet der Kreiskommandant oder die Kreiskommandantin die vorsorgliche Abnahme der persönlichen Waffe an. Er oder sie kann das kantonale Polizeikorps
-beauftragen, die persönliche Waffe zu seinen Handen einzuziehen.
-2 Werden Behörden des Bundes, der Kantone und der Gemeinden sowie behan-
+<sup>2</sup> Darf die Uniform getragen werden, so hat diese den militärischen Vorschriften zu entsprechen.
 
-delnde oder begutachtende Ärzte, Ärztinnen, Psychologen oder Psychologinnen
-Anzeichen oder Hinweise nach Absatz 1 bekannt, so können sie diese dem Kommando Ausbildung oder dem Militärärztlichen Dienst melden. Angehörige der
-Armee können entsprechende Kenntnisse ihrem Kommandanten oder ihrer Kommandantin melden. Dieser oder diese leitet in begründeten Fällen umgehend die
-erforderlichen Massnahmen ein.
-5
-
-514.10
-
-Militärische Ausrüstung
-
-3 Erhält das Kommando Ausbildung Kenntnis von Anzeichen oder Hinweisen nach
-
-Absatz 1, so muss es den Kreiskommandanten oder die Kreiskommandantin mit der
-vorsorglichen Abnahme der persönlichen Waffe beauftragen. Der Auftrag ist schriftlich zu begründen.
-4 Wurde die persönliche Waffe vorsorglich abgenommen, so übergibt die einziehende Stelle die Waffe umgehend einer Retablierungsstelle.
-5 Die einziehende Stelle informiert über die Abnahme umgehend:
-
-a.
-
-den Kreiskommandanten oder die Kreiskommandantin; und
-
-b.
-
-das Kommando Ausbildung.
-
-6 Das Kommando Ausbildung entscheidet über die definitive Rücknahme oder die
-
-Wiederaushändigung der persönlichen Waffe.
-7 Für die vorsorgliche Abnahme wird keine Gebühr erhoben.
-
-Art. 18
-
-Vorsorgliche Hinterlegung der persönlichen Waffe
-
-1 Unter
-
-Angabe der Gründe können Dritte, die Zugang zur persönlichen Waffe
-haben, diese bei Anzeichen oder Hinweisen nach Artikel 17 Absatz 1 bei der LBA
-oder der Polizei zur vorsorglichen Hinterlegung abliefern.
-
-2 Wird die persönliche Waffe vorsorglich hinterlegt, so hält die empfangende Stelle
-
-die Personalien der überbringenden Person fest und lässt sich die Gründe der Hinterlegung schriftlich bestätigen. Wird die Waffe bei der Polizei hinterlegt, so übergibt
-diese die Waffe umgehend einer Retablierungsstelle der LBA.
-3 Die empfangende Stelle informiert über die Hinterlegung umgehend:
-
-a.
-
-den betroffenen Angehörigen oder die betroffene Angehörige der Armee;
-
-b.
-
-den Kreiskommandanten oder die Kreiskommandantin; und
-
-c.
-
-das Kommando Ausbildung.
-
-4 Für die vorsorgliche Hinterlegung wird keine Gebühr erhoben.
-5 Das Kommando Ausbildung entscheidet über die definitive Rücknahme oder die
-
-Wiederaushändigung der persönlichen Waffe.
-
-3. Abschnitt: Abholen der hinterlegten persönlichen Ausrüstung
-Art. 19
-Die Angehörigen der Armee sind dafür verantwortlich, die hinterlegte persönliche
-Ausrüstung rechtzeitig für die Erfüllung ausserdienstlicher Pflichten oder vor dem
-Einrücken zu einer Dienstleistung wieder zu behändigen.
-
-6
-
-Persönliche Ausrüstung der Armeeangehörigen. V
-
-514.10
-
-7. Kapitel: Benützung für private Zwecke
-Art. 20
-
-Benützung der persönlichen Waffe ausser Dienst
-
-Die Benützung der persönlichen Waffe ausser Dienst ist in den folgenden Fällen
-gestattet:
-a.
-
-Die persönliche Waffe darf zur Teilnahme an ausserdienstlichen Schiessübungen auf den von den zuständigen kantonalen Militärbehörden anerkannten Schiessanlagen oder auf den von den zuständigen eidgenössischen
-Schiessoffizieren und -offizierinnen bewilligten feldmässigen Schiessanlagen sowie zur Teilnahme an militärischen Wettkämpfen benützt werden.
-
-b.
-
-Sie darf an Dritte zur Teilnahme an ausserdienstlichen Schiessübungen und
-militärischen Wettkämpfen nach Buchstabe a ausgeliehen werden.
-
-Art. 21
-
-Benützung der Uniform ausser Dienst
-
-1 Die Benützung der Uniform ausser Dienst ist in folgenden Fällen gestattet:
-
-a.
-
-bei der Teilnahme an ausserdienstlichen Tätigkeiten nach der Verordnung
-vom 26. November 20033 über die ausserdienstliche Tätigkeit in den militärischen Gesellschaften und Dachverbänden sowie bei der Teilnahme an Aktivitäten nach der Verordnung vom 29. Oktober 20034 über den Militärsport;
-
-b.
-
-als Angestellte oder Beauftragte der Armee oder der Militärverwaltung,
-wenn dies bei der Zusammenarbeit mit der Truppe oder für truppendienstliche Anlässe notwendig ist;
-
-c.
-
-an politischen Veranstaltungen, die von Behörden durchgeführt werden;
-
-d.
-
-an privaten Anlässen wie Offiziersbällen, historischen Umzügen und Veranstaltungen, Messen, Hochzeiten oder Trauerfeiern, wenn vorgängig eine
-Bewilligung durch den Bereich Schiesswesen und ausserdienstliche Tätigkeiten (SAT) in der Gruppe Verteidigung eingeholt wurde. Der Bereich SAT
-entscheidet nach Rücksprache mit den kantonalen Militärbehörden endgültig.
-
-2 Darf die Uniform getragen werden, so hat diese den militärischen Vorschriften zu
-
-entsprechen.
-Art. 22
-
-Benützung der Schutzmaske ausser Dienst
+###### Art. 22 Benützung der Schutzmaske ausser Dienst
 
 Das Benützen der Schutzmaske für nichtmilitärische Zwecke ist verboten.
 
-3
-4
+# 8. Kapitel: Rückgabe und Überlassung zu Eigentum
 
-SR 512.30
-SR 512.38
+## 1. Abschnitt: Rückgabe
 
-7
+###### Art. 23 Grundsatz
 
-514.10
+<sup>1</sup>
 
-Militärische Ausrüstung
+Zur Rückgabe der persönlichen Ausrüstung verpflichtet sind Angehörige der Armee, die:
 
-8. Kapitel: Rückgabe und Überlassung zu Eigentum
-1. Abschnitt: Rückgabe
-Art. 23
+- a. nach Artikel 18 MG von der Militärdienstpflicht befreit werden;
+- b. für einen Auslandaufenthalt beurlaubt sind;
+- c. für dienstuntauglich erklärt werden;
+- d. nach den Artikeln 22 und 22*a* MG oder Artikel 35 des Militärstrafgesetzes vom 13. Juni 1927[^5] (MStG) von der Militärdienstleistung ausgeschlossen werden;
+- e. nach den Artikeln 48 oder 49 MStG aus der Armee ausgeschlossen werden;
+- f. nach Artikel 1 des Zivildienstgesetzes vom 6. Oktober 1995[^6] zum Zivildienst zugelassen werden;
+- g. als Doppelbürger oder Doppelbürgerin den Nichteingeteilten zugewiesen werden; oder
+- h. aus der Militärdienstpflicht entlassen werden.
 
-Grundsatz
+<sup>2</sup> Die persönliche Ausrüstung verstorbener Angehöriger der Armee muss von deren Erben zurückgegeben werden.
 
-1 Zur
+<sup>3</sup> Die Rücknahme der persönlichen Ausrüstung erfolgt durch die Retablierungsstelle.
 
-Rückgabe der persönlichen Ausrüstung verpflichtet sind Angehörige der
-Armee, die:
-a.
+<sup>4</sup> Die Rückgabe ist im Dienstbüchlein einzutragen.
 
-nach Artikel 18 MG von der Militärdienstpflicht befreit werden;
+###### Art. 24[^7] Aufforderung
 
-b.
+<sup>1</sup> Bei ordentlicher Entlassung aus der Militärdienstpflicht werden Angehörige der Mannschaft und Unteroffiziere durch den zuständigen Kreiskommandanten oder die zuständige Kreiskommandantin zur Rückgabe der persönlichen Ausrüstung aufgefordert.
 
-für einen Auslandaufenthalt beurlaubt sind;
+<sup>2</sup> In allen übrigen Fällen erfolgt die Aufforderung durch die LBA.
 
-c.
+###### Art. 25 Fristen und Verschiebungsgesuche
 
-für dienstuntauglich erklärt werden;
+<sup>1</sup> Die Fristen für die Rückgabe der persönlichen Ausrüstung werden durch die LBA festgelegt.
 
-d.
+<sup>2</sup> In der Regel umfasst die Frist mindestens zehn Tage. In Ausnahmefällen kann eine unmittelbare Abgabe angeordnet werden.
 
-nach den Artikeln 22 und 22a MG oder Artikel 35 des Militärstrafgesetzes
-vom 13. Juni 19275 (MStG) von der Militärdienstleistung ausgeschlossen
-werden;
+<sup>3</sup> Über Verschiebungsgesuche entscheidet der zuständige Kreiskommandant, die zuständige Kreiskommandantin oder die LBA.
 
-e.
+## 2. Abschnitt: Überlassung zu Eigentum
 
-nach den Artikeln 48 oder 49 MStG aus der Armee ausgeschlossen werden;
+###### Art. 26 Grundsatz
 
-f.
+<sup>1</sup> Angehörigen der Armee können bei der Entlassung aus der Militärdienstpflicht, bei einer Dienstuntauglichkeitserklärung, bei einer Dienstbefreiung, bei einer Auslandbeurlaubung sowie bei der Zuweisung zu den nicht eingeteilten Doppelbürgern oder Doppelbürgerinnen Ausrüstungsgegenstände zu Eigentum überlassen werden.
 
-nach Artikel 1 des Zivildienstgesetzes vom 6. Oktober 19956 zum Zivildienst zugelassen werden;
+<sup>2</sup> Für Durchdienende gelten die Regelungen sinngemäss bei der Abrüstung.
 
-g.
+<sup>3</sup> Die Überlassung der persönlichen Ausrüstung ist kostenlos unter Vorbehalt der Artikel 29 und 30.
 
-als Doppelbürger oder Doppelbürgerin den Nichteingeteilten zugewiesen
-werden; oder
+###### Art. 27 Ausgenommene Gegenstände
 
-h.
+<sup>1</sup>
 
-aus der Militärdienstpflicht entlassen werden.
+Folgende Gegenstände sind von der Überlassung zu Eigentum ausgenommen:
 
-2 Die persönliche Ausrüstung verstorbener Angehöriger der Armee muss von deren
+- a. die Schutzmaske;
+- b. Ausrüstungen mit Tarndruck.
 
-Erben zurückgegeben werden.
-3 Die Rücknahme der persönlichen Ausrüstung erfolgt durch die Retablierungsstelle.
-4 Die Rückgabe ist im Dienstbüchlein einzutragen.
+<sup>2</sup> Das VBS kann aus Bestandes- und Instandhaltungsgründen weitere Gegenstände von der Überlassung zu Eigentum ausnehmen.
 
-Art. 24
+###### Art. 28 Ausgenommene Personen
 
-Aufforderung
+<sup>1</sup>
 
-1 Bei ordentlicher Entlassung aus der Militärdienstpflichtwerden Angehörige der
+Angehörige der Armee erhalten keine Ausrüstungsgegenstände zu Eigentum, wenn sie:
 
-Mannschaft, Unteroffiziere und höhere Unteroffiziere durch den zuständigen Kreiskommandanten oder die zuständige Kreiskommandantin zur Rückgabe der persönlichen Ausrüstung aufgefordert.
-2 In allen übrigen Fällen erfolgt die Aufforderung durch die LBA.
+- a. nach den Artikeln 22 und 22*a* MG oder Artikel 35 MStG[^8] von der Militärdienstleistung ausgeschlossen worden sind; ist im Zeitpunkt der Entlassung ein Ausschlussverfahren hängig, so entscheidet das Kommando Ausbildung über die Überlassung der Ausrüstungsgegenstände zu Eigentum;
+- b. nach den Artikeln 48 oder 49 MStG aus der Armee ausgeschlossen worden sind; ist im Zeitpunkt der Entlassung ein Ausschlussverfahren hängig, so entscheidet das Kommando Ausbildung über die Überlassung der Ausrüstungsgegenstände zu Eigentum; oder
+- c. nach Artikel 1 des Zivildienstgesetzes vom 6. Oktober 1995[^9] zum Zivildienst zugelassen sind.
 
-Art. 25
+<sup>2</sup> Wer nach den Ziffern NM IV (R) oder NM 2460-2550, 2580-2621, 2691, 2700-2733, 2750, 2770, 2800-2902, 2940-2970, 3060-3074, 3910, 3920 und 3930 der *N**o**sologia Militaris* (NM), Dokumentation 59.10, für dienstuntauglich erklärt worden ist, kann nicht Eigentümer oder Eigentümerin einer persönlichen Waffe werden.
 
-Fristen und Verschiebungsgesuche
+###### Art. 29 Überlassung des Sturmgewehrs
 
-1 Die Fristen für die Rückgabe der persönlichen Ausrüstung werden durch die LBA
+<sup>1</sup>
 
-festgelegt.
-2 In der Regel umfasst die Frist mindestens zehn Tage. In Ausnahmefällen kann eine
+Angehörige der Armee erhalten beim Ausscheiden aus der Armee ein Sturmgewehr zu Eigentum, wenn:
 
-unmittelbare Abgabe angeordnet werden.
+- a. sie Anrecht auf die persönliche Ausrüstung oder auf Teile davon haben (Art. 26 und 28);
+- b. sie in den letzten drei Jahren zweimal das obligatorische Programm 300 m und zweimal das Feldschiessen 300 m absolviert haben und dies im Schiessbüchlein oder im militärischen Leistungsausweis eingetragen ist; und
+- c. sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 1997[^10] (WG) für das Sturmgewehr vorlegen.
 
-5
-6
+<sup>2</sup> Das Sturmgewehr wird den Angehörigen der Armee gegen eine Entschädigung von 100 Franken zu Eigentum überlassen.
 
-8
+<sup>3</sup> Vor der Überlassung wird das Sturmgewehr durch die LBA zu einer halbautomatischen Feuerwaffe mit Einzelfeuer abgeändert.
 
-SR 321.0
-SR 824.0
+<sup>4</sup> Welche Waffentypen zu Eigentum überlassen werden können, richtet sich nach den Waffenbeständen der Armee, der Ausbildung der Angehörigen der Armee sowie den Beständen der verschiedenen Waffentypen.
 
-Persönliche Ausrüstung der Armeeangehörigen. V
+###### Art. 30 Überlassung der Pistole
 
-514.10
+<sup>1</sup>
 
-3 Über
+Angehörige der Armee erhalten beim Ausscheiden aus der Armee eine Pistole ohne Schiessnachweis zu Eigentum, wenn:
 
-Verschiebungsgesuche entscheidet der zuständige Kreiskommandant, die
-zuständige Kreiskommandantin oder die LBA.
+- a. sie Anrecht auf die persönliche Ausrüstung oder auf Teile davon haben (Art. 26 und 28); und
+- b. sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 WG[^11] für die Pistole vorlegen.
 
-2. Abschnitt: Überlassung zu Eigentum
-Art. 26
+<sup>2</sup> Die Pistole wird den Angehörigen der Armee gegen eine Entschädigung von 30 Franken zu Eigentum überlassen.
 
-Grundsatz
+<sup>3</sup> Welche Waffentypen zu Eigentum überlassen werden können, richtet sich nach den Waffenbeständen der Armee, der Ausbildung der Angehörigen der Armee sowie den Beständen der verschiedenen Waffentypen.
 
-1 Angehörigen der Armee können bei der Entlassung aus der Militärdienstpflicht, bei
+###### Art. 31 Registrierung
 
-einer Dienstuntauglichkeitserklärung, bei einer Dienstbefreiung, bei einer Auslandbeurlaubung sowie bei der Zuweisung zu den nicht eingeteilten Doppelbürgern oder
-Doppelbürgerinnen Ausrüstungsgegenstände zu Eigentum überlassen werden.
-2 Für Durchdienende gelten die Regelungen sinngemäss bei der Abrüstung.
-3 Die Überlassung der persönlichen Ausrüstung ist kostenlos unter Vorbehalt der
+<sup>1</sup>
 
-Artikel 29 und 30.
-Art. 27
+Die LBA erfasst bei der Überlassung des Sturmgewehres oder der Pistole zu Eigentum:
 
-Ausgenommene Gegenstände
+- a. den Namen und den Vornamen des oder der Berechtigten;
+- b. die AHV-Versichertennummer;
+- c. die Adresse;
+- d. die Waffennummer; und
+- e. das Überlassungsjahr.
 
-1 Folgende Gegenstände sind von der Überlassung zu Eigentum ausgenommen:
+<sup>2</sup> Die Daten sind während mindestens zwanzig Jahren aufzubewahren.
 
-a.
+<sup>3</sup> Die Waffe wird mit einem «P» als Privateigentum gekennzeichnet.
 
-die Schutzmaske;
+###### Art. 32 Eintrag im Dienstbüchlein
 
-b.
+Die Überlassung der persönlichen Ausrüstungsgegenstände ist im Dienstbüchlein einzutragen.
 
-Ausrüstungen mit Tarndruck.
+###### Art. 33 Anwendbares Recht
 
-2 Das VBS kann aus Bestandes- und Instandhaltungsgründen weitere Gegenstände
+Mit der Überlassung der persönlichen Waffe zu Eigentum werden die Bestimmungen der Waffengesetzgebung anwendbar. Die Angehörigen der Armee sind durch die LBA darüber zu informieren.
 
-von der Überlassung zu Eigentum ausnehmen.
-Art. 28
+# 9. Kapitel: Ausrüstung für Angehörige anderer Organisationen
 
-Ausgenommene Personen
+###### Art. 34 Grenzwachtkorps
 
-1 Angehörige der Armee erhalten keine Ausrüstungsgegenstände zu Eigentum, wenn
+Angehörige des Grenzwachtkorps können die gesamte persönliche Ausrüstung oder Teile davon aus den Vorräten der Armee beziehen, sofern es die Bestände zulassen.
 
-sie:
+###### Art. 35 Kantonale und kommunale Bevölkerungsschutzorganisationen
 
-7
-8
+<sup>1</sup>
 
-a.
+Kantonale und kommunale Bevölkerungsschutzorganisationen und Organisationen, die öffentliche Aufgaben erfüllen, können folgende Ausrüstungsgegenstände der Armee leihweise beziehen, sofern es die Bestände zulassen:
 
-nach den Artikeln 22 und 22a MG oder Artikel 35 MStG7 von der Militärdienstleistung ausgeschlossen worden sind; ist im Zeitpunkt der Entlassung
-ein Ausschlussverfahren hängig, so entscheidet das Kommando Ausbildung
-über die Überlassung der Ausrüstungsgegenstände zu Eigentum;
+- a. die Bekleidung;
+- b. das Gepäck.
 
-b.
+<sup>2</sup> Die LBA bestimmt, welche Ausrüstungsgegenstände abgegeben werden.
 
-nach den Artikeln 48 oder 49 MStG aus der Armee ausgeschlossen worden
-sind; ist im Zeitpunkt der Entlassung ein Ausschlussverfahren hängig, so
-entscheidet das Kommando Ausbildung über die Überlassung der Ausrüstungsgegenstände zu Eigentum; oder
-
-c.
-
-nach Artikel 1 des Zivildienstgesetzes vom 6. Oktober 19958 zum Zivildienst zugelassen sind.
-
-SR 321.0
-SR 824.0
-
-9
-
-514.10
-
-Militärische Ausrüstung
-
-2 Wer nach den Ziffern NM IV (R) oder NM 2460-2550, 2580-2621, 2691, 2700-
-
-2733, 2750, 2770, 2800-2902, 2940-2970, 3060-3074, 3910, 3920 und 3930 der
-Nosologia Militaris (NM), Dokumentation 59.10, für dienstuntauglich erklärt worden ist, kann nicht Eigentümer oder Eigentümerin einer persönlichen Waffe werden.
-Art. 29
-
-Überlassung des Sturmgewehrs
-
-1 Angehörige der Armee erhalten beim Ausscheiden aus der Armee ein Sturmge-
-
-wehr zu Eigentum, wenn:
-a.
-
-sie Anrecht auf die persönliche Ausrüstung oder auf Teile davon haben
-(Art. 26 und 28);
-
-b.
-
-sie in den letzten drei Jahren zweimal das obligatorische Programm 300 m
-und zweimal das Feldschiessen 300 m absolviert haben und dies im Schiessbüchlein oder im militärischen Leistungsausweis eingetragen ist; und
-
-c.
-
-sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 19979 (WG) für das Sturmgewehr vorlegen.
-
-2 Das Sturmgewehr wird den Angehörigen der Armee gegen eine Entschädigung
-
-von 100 Franken zu Eigentum überlassen.
-3 Vor der Überlassung wird das Sturmgewehr durch die LBA zu einer halbauto-
-
-matischen Feuerwaffe mit Einzelfeuer abgeändert.
-4 Welche Waffentypen zu Eigentum überlassen werden können, richtet sich nach
-
-den Waffenbeständen der Armee, der Ausbildung der Angehörigen der Armee sowie
-den Beständen der verschiedenen Waffentypen.
-Art. 30
-
-Überlassung der Pistole
-
-1 Angehörige der Armee erhalten beim Ausscheiden aus der Armee eine Pistole
-
-ohne Schiessnachweis zu Eigentum, wenn:
-a.
-
-sie Anrecht auf die persönliche Ausrüstung oder auf Teile davon haben
-(Art. 26 und 28); und
-
-b.
-
-sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 WG10 für
-die Pistole vorlegen.
-
-2 Die
-
-Pistole wird den Angehörigen der Armee gegen eine Entschädigung von
-30 Franken zu Eigentum überlassen.
-
-3 Welche Waffentypen zu Eigentum überlassen werden können, richtet sich nach
-
-den Waffenbeständen der Armee, der Ausbildung der Angehörigen der Armee sowie
-den Beständen der verschiedenen Waffentypen.
-
-9
-10
-
-10
-
-SR 514.54
-SR 514.54
-
-Persönliche Ausrüstung der Armeeangehörigen. V
-
-Art. 31
-
-514.10
-
-Registrierung
-
-1 Die LBA erfasst bei der Überlassung des Sturmgewehres oder der Pistole zu Ei-
-
-gentum:
-a.
-
-den Namen und den Vornamen des oder der Berechtigten;
-
-b.
-
-die AHV-Versichertennummer;
-
-c.
-
-die Adresse;
-
-d.
-
-die Waffennummer; und
-
-e.
-
-das Überlassungsjahr.
-
-2 Die Daten sind während mindestens zwanzig Jahren aufzubewahren.
-3 Die Waffe wird mit einem «P» als Privateigentum gekennzeichnet.
-
-Art. 32
-
-Eintrag im Dienstbüchlein
-
-Die Überlassung der persönlichen Ausrüstungsgegenstände ist im Dienstbüchlein
-einzutragen.
-Art. 33
-
-Anwendbares Recht
-
-Mit der Überlassung der persönlichen Waffe zu Eigentum werden die Bestimmungen der Waffengesetzgebung anwendbar. Die Angehörigen der Armee sind durch
-die LBA darüber zu informieren.
-
-9. Kapitel: Ausrüstung für Angehörige anderer Organisationen
-Art. 34
-
-Grenzwachtkorps
-
-Angehörige des Grenzwachtkorps können die gesamte persönliche Ausrüstung oder
-Teile davon aus den Vorräten der Armee beziehen, sofern es die Bestände zulassen.
-Art. 35
-
-Kantonale und kommunale Bevölkerungsschutzorganisationen
-
-1 Kantonale
-
-und kommunale Bevölkerungsschutzorganisationen und Organisationen, die öffentliche Aufgaben erfüllen, können folgende Ausrüstungsgegenstände
-der Armee leihweise beziehen, sofern es die Bestände zulassen:
-a.
-
-die Bekleidung;
-
-b.
-
-das Gepäck.
-
-2 Die LBA bestimmt, welche Ausrüstungsgegenstände abgegeben werden.
-
-Art. 36
-
-Zivilschutz
+###### Art. 36 Zivilschutz
 
 Schutzdienstpflichtige Personen können das durch die LBA definierte Ordonnanzschuhwerk aus den Vorräten der Armee beziehen, sofern es die Bestände zulassen.
 
-11
+# 10. Kapitel: Schlussbestimmungen
 
-514.10
-
-Militärische Ausrüstung
-
-10. Kapitel: Schlussbestimmungen
-Art. 37
-
-Aufhebung anderer Erlasse
+###### Art. 37 Aufhebung anderer Erlasse
 
 Die folgenden Erlasse werden aufgehoben:
-1.
 
-Die Verordnung vom 5. Dezember 200311 über die persönliche Ausrüstung
-der Armeeangehörigen;
+- 1. Die Verordnung vom 5. Dezember 2003[^12] über die persönliche Ausrüstung der Armeeangehörigen;
+- 2. Die Verordnung des VBS vom 9. Dezember 2003[^13] über die persönliche Ausrüstung der Armeeangehörigen.
 
-2.
+###### Art. 38 Übergangsbestimmung
 
-Die Verordnung des VBS vom 9. Dezember 200312 über die persönliche
-Ausrüstung der Armeeangehörigen.
+Scheiden Angehörige der Armee aufgrund des ab dem 1. Januar 2018 geltenden Militärrechts in den Jahren 2019−2020 ein bis zwei Jahre früher aus der Armee aus, sodass die Bedingung nach Artikel 29 Absatz 1 Buchstabe b nicht oder nicht vollständig erfüllt ist, so erhalten sie beim Ausscheiden aus der Armee ein Sturmgewehr zu Eigentum, sofern sie die Bedingungen nach Artikel 29 Absatz 1 Buchstaben a und c erfüllen und sie ein von der LBA bewilligtes Gesuch zur Überlassung des Sturmgewehrs vorlegen können.
 
-Art. 38
+###### Art. 39 Inkrafttreten
 
-Übergangsbestimmung
-
-Scheiden Angehörige der Armee aufgrund des ab dem 1. Januar 2018 geltenden
-Militärrechts in den Jahren 20192020 ein bis zwei Jahre früher aus der Armee aus,
-sodass die Bedingung nach Artikel 29 Absatz 1 Buchstabe b nicht oder nicht vollständig erfüllt ist, so erhalten sie beim Ausscheiden aus der Armee ein Sturmgewehr
-zu Eigentum, sofern sie die Bedingungen nach Artikel 29 Absatz 1 Buchstaben a
-und c erfüllen und sie ein von der LBA bewilligtes Gesuch zur Überlassung des
-Sturmgewehrs vorlegen können.
-Art. 39
-Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
-11
-12
-
-12
-
-[AS 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 Ziff. I 12, 2014 4493,
-2017 7405 Anhang 7 Ziff. II 5]
-[AS 2004 69, 2005 1479, 2006 4795, 2007 6801 Art. 36, 2008 69, 2009 6735, 2014 4495]
+[^1]: SR 510.10
+[^2]: SR 520.1
+[^3]: SR 512.30
+[^4]: SR 512.38
+[^5]: SR 321.0
+[^6]: SR 824.0
+[^7]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6075).
+[^8]: SR 321.0
+[^9]: SR 824.0
+[^10]: SR 514.54
+[^11]: SR 514.54
+[^12]: [AS 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 Ziff. I 12, 2014 4493, 2017 7405 Anhang 7 Ziff. II 5]
+[^13]: [AS 2004 69, 2005 1479, 2006 4795, 2007 6801 Art. 36, 2008 69, 2009 6735, 2014 4495]
