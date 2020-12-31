@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189568/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192603/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Sekundarschule
-Vom 13. Mai 2003 (Stand 1. August 2020)
+Vom 13. Mai 2003 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -129,18 +129,15 @@ Schülerinnen und Schüler, welche in ein Brückenangebot übertreten wollen,
 werden durch die Schulleitung beim Amt für Berufsbildung und Berufsberatung
 angemeldet.
 § 8
-Schul- und Büromaterialverwaltung
+Lehrmittel, Schul- und Büromaterial *
 1
-Die Schul- und Büromaterialverwaltung hat in Bezug auf die Volksschulen
-insbesondere folgende Aufgaben:
-a.
-den Einkauf, die Lagerung und die Abgabe von Lehrmitteln, Schulmaterialien und Büroartikeln;
-b.
-den Einkauf und den Unterhalt von Kopier-, Büro- und anderen Apparaten;
-c.
-die Führung des Sekretariats der Lehrmittelkommissionen;
-d.
-die Leitung der Budgetkommission der Sekundarschule.
+Die Schulen beziehen die Lehrmittel, ihr Schul- und Büromaterial sowie
+Drucksachen beim Stab Rechnungswesen, Einkauf und Logistik der Bildungs-,
+Kultur- und Sportdirektion. *
+a. * …
+b. * …
+c. * …
+d. * …
 
 2 Klassen- und Kursbildung
 § 9
@@ -164,7 +161,7 @@ Kurs- und Abteilungsgrössen
 Bei der Bildung der Kurse und Abteilungen sind in allen Leistungszügen folgende Kurs- und Abteilungsgrössen einzuhalten: *
 1. * …
 2. * …
-
+a. * im Fach Sport mindestens 10 und höchstens 24 Schülerinnen und Schüler;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -172,11 +169,9 @@ GS 34.0968
 642.11
 
 4
-a. *
 b. *
 c. *
 
-im Fach Sport mindestens 10 und höchstens 24 Schülerinnen und Schüler;
 in der Hauswirtschaft sowie in den Fächern Textiles und Technisches Gestalten mindestens 8 und höchstens 13 Schülerinnen und Schüler;
 in den Wahlpflichtfächern (ausser Textiles und Technisches Gestalten)
 mindestens 10 und höchstens 24 Schülerinnen und Schüler.
@@ -1915,6 +1910,66 @@ eingefügt
 
 GS 2020.054
 
+17.11.2020
+
+01.01.2021
+
+§8
+
+Titel geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 8 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 8 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 8 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 8 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2020.092
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -2013,6 +2068,66 @@ GS 2014.017
 geändert
 
 GS 35.966
+
+§8
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+GS 2020.092
+
+§ 8 Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
+
+§ 8 Abs. 1, lit. a.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.092
+
+§ 8 Abs. 1, lit. b.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.092
+
+§ 8 Abs. 1, lit. c.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.092
+
+§ 8 Abs. 1, lit. d.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.092
 
 § 11 Abs. 1
 
@@ -2254,6 +2369,23 @@ geändert
 
 GS 2017.019
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+25
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 13 Abs. 2bis
 
 21.03.2017
@@ -2313,23 +2445,6 @@ GS 2017.019
 eingefügt
 
 GS 2020.054
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 14 Abs. 1, lit. d.
 
@@ -2682,6 +2797,14 @@ eingefügt
 GS 2020.054
 
 * Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+26
+
+* Änderungstabellen am Schluss des Erlasses
+
+642.11
 
 GS 34.0968
 
