@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/44470/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192729/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha chantunala da
 sustegn * (DEtLS)
-dals 08-11-2005 (versiun dals 01-01-2020)
+dals 08-11-2005 (versiun dals 01-01-2021)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 18 da la lescha
 chantunala da sustegn2)
@@ -24,9 +24,9 @@ Art. 1
 Princip
 1
 Per calcular il sustegn da la vischnanca cumpetenta en il senn da l'artitgel 2 da la
-lescha èn decisivas las directivas da la conferenza svizra da l'agid social per la
-concepziun e per la calculaziun da l'agid social che dateschan da l'avrigl 2005
-inclusiv il chapitel "agids pratics" cun concretisaziuns e restricziuns qua sutvart.
+lescha èn decisivas las Directivas da la Conferenza svizra da l'agid social per la
+concepziun e per la calculaziun da l'agid social che dateschan da l'avrigl 2005 cun
+las concretisaziuns e las restricziuns qua sutvart. *
 Art. 2
 Bains necessaris per viver relevants per il sustegn
 1
@@ -49,8 +49,7 @@ g)
 custs per frequentar scolas, curs, scolaziuns, perfecziunaments e furmaziuns
 supplementaras renconuschids da la vischnanca cumpetenta plus ils custs per
 l'alloschi e per la dunsena en cas ch'ina dimora ordaifer è necessaria;
-h)
-custs per participar a mesiras d'integraziun.
+h) * custs per sa participar a mesiras d'integraziun;
 1)
 2)
 
@@ -62,6 +61,11 @@ DG 546.250
 1
 
 546.270
+i) *
+
+prestaziuns dal provediment da basa liadas a la situaziun (PLS dal
+provediment da basa).
+
 Art. 3 *
 Basegn fundamental
 1
@@ -141,18 +145,16 @@ fr. 4000.–
 b)
 conjugals
 fr. 8000.–
+2
+
+546.270
 c)
 uffants minorens
 fr. 2000.–
 d)
 maximalmain per famiglia
 fr. 10 000.–
-
 2
-
-546.270
-2
-
 Il mobigliar ed ils effects persunals na ston betg vegnir integrads en la calculaziun
 da la facultad.
 Art. 6
@@ -177,10 +179,10 @@ d'integraziun importa totalmain 650 francs per chasada e per mais.
 Art. 8
 Tschains da locaziun
 1
-Per calcular ils bains necessaris per viver sto vegnir integrà il tschains da locaziun
-d'usit local d'ina abitaziun favuraivla en la grondezza correspundenta da la chasada
-plus ils custs accessoris. Custs d'abitaziun memia auts ston vegnir surpigliads mo fin
-al proxim termin da desditga, maximalmain dentant durant sis mais.
+En la calculaziun dals bains necessaris per viver sto vegnir integrà il tschains da
+locaziun usità al lieu d'ina abitaziun favuraivla en la grondezza correspundenta da la
+chasada, plus ils custs accessorics. Custs d'abitaziun memia auts ston vegnir
+surpigliads mo fin al proxim termin da disditga. *
 Art. 9
 Assicuranzas supplementaras
 1
@@ -673,16 +675,40 @@ Conclus
 Entrada en vigur
 01-01-2020
 
+10-11-2020
+10-11-2020
+10-11-2020
+10-11-2020
+
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+
 Element
 Art. 3 al. 1, tabella, "per
 mintga ulteriura
 persuna" / ""
+Art. 1 al. 1
+Art. 2 al. 1, h)
+Art. 2 al. 1, i)
+Art. 8 al. 1
 
 Modificaziun
 midada
 
 Publicaziun en la CUL
 2019-008
+
+midada
+midada
+integraziun
+midada
+
+2020-053
+2020-053
+2020-053
+2020-053
 
 9
 
@@ -693,6 +719,9 @@ Element
 relasch
 titel dal relasch
 Titel 1.
+Art. 1 al. 1
+Art. 2 al. 1, h)
+Art. 2 al. 1, i)
 Art. 3
 Art. 3 al. 1
 Art. 3 al. 1, tabella, "1
@@ -729,6 +758,7 @@ Art. 6 al. 1, b)
 Art. 6 al. 2
 Art. 6 al. 3
 Art. 6 al. 3
+Art. 8 al. 1
 Art. 9a
 Art. 9a al. 1
 Art. 9a al. 2
@@ -748,10 +778,6 @@ Titel 2.
 Art. 12a
 Art. 12b
 Art. 12c
-Art. 12c al. 1, c)
-Art. 12c al. 1, d)
-Art. 12d
-Art. 13
 
 10
 
@@ -759,6 +785,9 @@ Conclus
 08-11-2005
 14-04-2015
 24-01-2017
+10-11-2020
+10-11-2020
+10-11-2020
 06-11-2012
 25-06-2019
 25-06-2019
@@ -767,12 +796,18 @@ Entrada en vigur
 01-01-2006
 01-05-2015
 01-01-2017
+01-01-2021
+01-01-2021
+01-01-2021
 01-01-2013
 01-01-2020
 01-01-2020
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+midada
 midada
 integraziun
 revisiun totala
@@ -782,6 +817,9 @@ midada
 Publicaziun en la CUL
 2015-016
 2017-001
+2020-053
+2020-053
+2020-053
 2019-008
 2019-008
 
@@ -857,6 +895,7 @@ midada
 15-12-2015
 12-12-2006
 15-12-2015
+10-11-2020
 24-01-2012
 18-06-2013
 18-06-2013
@@ -876,10 +915,6 @@ midada
 24-01-2017
 24-01-2017
 24-01-2017
-06-02-2018
-06-02-2018
-24-01-2017
-15-12-2015
 
 01-01-2007
 01-01-2016
@@ -889,6 +924,7 @@ midada
 01-01-2016
 01-01-2007
 01-01-2016
+01-01-2021
 01-02-2012
 01-08-2013
 01-08-2013
@@ -908,10 +944,6 @@ midada
 01-01-2017
 01-01-2017
 01-01-2017
-01-01-2018
-01-01-2018
-01-01-2017
-01-01-2016
 
 midada
 midada
@@ -921,6 +953,7 @@ aboliziun
 midada
 midada
 aboliziun
+midada
 integraziun
 midada
 integraziun
@@ -940,16 +973,13 @@ integraziun
 integraziun
 integraziun
 integraziun
-midada
-integraziun
-integraziun
-midada dal titel
 
 2015-048
 2015-048
 2015-048
 2015-048
 2015-048
+2020-053
 2015-016
 2015-048
 2015-048
@@ -959,25 +989,41 @@ midada dal titel
 2017-001
 2017-001
 2017-001
-2018-001
-2018-001
-2017-001
-2015-048
 
 546.270
 Element
+Art. 12c al. 1, c)
+Art. 12c al. 1, d)
+Art. 12d
+Art. 13
 Art. 13 al. 2
 
 Conclus
+06-02-2018
+06-02-2018
+24-01-2017
+15-12-2015
 15-12-2015
 
 Entrada en vigur
+01-01-2018
+01-01-2018
+01-01-2017
+01-01-2016
 01-01-2016
 
 Modificaziun
 midada
+integraziun
+integraziun
+midada dal titel
+midada
 
 Publicaziun en la CUL
+2018-001
+2018-001
+2017-001
+2015-048
 2015-048
 
 11

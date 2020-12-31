@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/44470/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum kantonalen
 Unterstützungsgesetz * (ABzUG)
-Vom 8. November 2005 (Stand 1. Januar 2020)
+Vom 8. November 2005 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 18 des kantonalen Unterstützungsgesetzes2)
 von der Regierung erlassen am 8. November 2005
@@ -25,8 +25,7 @@ Grundsatz
 Für die Bemessung der Unterstützung durch die zuständige Gemeinde im Sinne
 von Artikel 2 des Gesetzes sind die Richtlinien der Schweizerischen Konferenz für
 Sozialhilfe für die Ausgestaltung und Bemessung der Sozialhilfe vom April 2005
-einschliesslich des Kapitels "Praxishilfen" mit den nachfolgenden Konkretisierungen
-und Einschränkungen massgebend.
+mit den nachfolgenden Konkretisierungen und Einschränkungen massgebend. *
 Art. 2
 Unterstützungsrelevanter Lebensbedarf
 1
@@ -48,8 +47,8 @@ g)
 Kosten des Besuchs von durch die zuständige Gemeinde anerkannten Schulen,
 Kursen, Aus-, Fort- und Weiterbildungen zuzüglich Kosten für Unterkunft und
 Verpflegung bei notwendigem auswärtigem Aufenthalt;
-h)
-Kosten für die Teilnahme an Integrationsmassnahmen.
+h) * Kosten für die Teilnahme an Integrationsmassnahmen;
+i) * grundversorgende situationsbedingte Leistungen (grundversorgende SIL).
 1)
 2)
 
@@ -166,7 +165,8 @@ Die Obergrenze für Einkommensfreibeträge und Integrationszulagen beträgt gesa
 Art. 8
 Mietzins
 1
-In die Berechnung des Lebensbedarfs ist der ortsübliche Mietzins einer preisgünstigen Wohnung für die entsprechende Haushaltsgrösse zuzüglich Nebenkosten einzubeziehen. Überhöhte Wohnkosten sind nur bis zum nächsten Kündigungstermin, maximal jedoch während sechs Monaten, zu übernehmen.
+In die Berechnung des Lebensbedarfs ist der ortsübliche Mietzins einer preisgünstigen Wohnung für die entsprechende Haushaltsgrösse zuzüglich Nebenkosten einzubeziehen. Überhöhte Wohnkosten sind nur bis zum nächsten Kündigungstermin zu
+übernehmen. *
 Art. 9
 Zusatzversicherungen
 1
@@ -631,12 +631,48 @@ geändert
 2019-008
 
 546.270
+Beschluss
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+Art. 1 Abs. 1
+Art. 2 Abs. 1, h)
+Art. 2 Abs. 1, i)
+Art. 8 Abs. 1
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+
+AGS Fundstelle
+2020-053
+2020-053
+2020-053
+2020-053
+
+9
+
+546.270
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
 Erlasstitel
 Titel 1.
+Art. 1 Abs. 1
+Art. 2 Abs. 1, h)
+Art. 2 Abs. 1, i)
 Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 1, Tabelle, "1
@@ -672,6 +708,7 @@ Art. 6 Abs. 1, b)
 Art. 6 Abs. 2
 Art. 6 Abs. 3
 Art. 6 Abs. 3
+Art. 8 Abs. 1
 Art. 9a
 Art. 9a Abs. 1
 Art. 9a Abs. 2
@@ -692,15 +729,16 @@ Art. 12a
 Art. 12b
 Art. 12c
 Art. 12c Abs. 1, c)
-Art. 12c Abs. 1, d)
-Art. 12d
-Art. 13
-Art. 13 Abs. 2
+
+10
 
 Beschluss
 08.11.2005
 14.04.2015
 24.01.2017
+10.11.2020
+10.11.2020
+10.11.2020
 06.11.2012
 25.06.2019
 25.06.2019
@@ -709,12 +747,18 @@ Inkrafttreten
 01.01.2006
 01.05.2015
 01.01.2017
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2013
 01.01.2020
 01.01.2020
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 totalrevidiert
@@ -724,6 +768,9 @@ geändert
 AGS Fundstelle
 2015-016
 2017-001
+2020-053
+2020-053
+2020-053
 2019-008
 2019-008
 
@@ -799,6 +846,7 @@ geändert
 15.12.2015
 12.12.2006
 15.12.2015
+10.11.2020
 24.01.2012
 18.06.2013
 18.06.2013
@@ -819,10 +867,6 @@ geändert
 24.01.2017
 24.01.2017
 06.02.2018
-06.02.2018
-24.01.2017
-15.12.2015
-15.12.2015
 
 01.01.2007
 01.01.2016
@@ -832,6 +876,7 @@ geändert
 01.01.2016
 01.01.2007
 01.01.2016
+01.01.2021
 01.02.2012
 01.08.2013
 01.08.2013
@@ -852,10 +897,6 @@ geändert
 01.01.2017
 01.01.2017
 01.01.2018
-01.01.2018
-01.01.2017
-01.01.2016
-01.01.2016
 
 geändert
 geändert
@@ -865,6 +906,7 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
 eingefügt
 geändert
 eingefügt
@@ -885,16 +927,13 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
 
 2015-048
 2015-048
 2015-048
 2015-048
 2015-048
+2020-053
 2015-016
 2015-048
 2015-048
@@ -905,13 +944,36 @@ geändert
 2017-001
 2017-001
 2018-001
+
+546.270
+Element
+Art. 12c Abs. 1, d)
+Art. 12d
+Art. 13
+Art. 13 Abs. 2
+
+Beschluss
+06.02.2018
+24.01.2017
+15.12.2015
+15.12.2015
+
+Inkrafttreten
+01.01.2018
+01.01.2017
+01.01.2016
+01.01.2016
+
+Änderung
+eingefügt
+eingefügt
+Titel geändert
+geändert
+
+AGS Fundstelle
 2018-001
 2017-001
 2015-048
 2015-048
 
-9
-
-546.270
-
-10
+11
