@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.1"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/610.1/versions/1368/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/610.1/versions/1722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13864"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Finanzhaushaltsgesetz
 
-vom 11.03.2010 (Stand 01.01.2019)
+(FHG)
+
+vom 11.03.2010 (Stand 01.01.2021)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -167,7 +169,7 @@ beschliesst:
 
 ###### Art. 10 Zuständigkeiten und Verfahren
 
-<sup>1</sup> Der Regierungsrat und der Gemeinderat erstellen jährlich für die auf das Budget folgenden drei Jahre eine rollende Aufgaben- und Finanzplanung. Der Regierungsrat erstellt sie in der Form einer Integrierten Aufgaben- und Finanzplanung. \*
+<sup>1</sup> Der Regierungsrat und der Gemeinderat erstellen jährlich für die auf das Budget folgenden fünf Jahre eine rollende Aufgaben- und Finanzplanung. Der Regierungsrat erstellt sie in der Form einer Integrierten Aufgaben- und Finanzplanung. \*
 
 <sup>2</sup> Der Regierungsrat unterbreitet die rollende Integrierte Aufgaben- und Finanzplanung dem Kantonsrat zur Kenntnisnahme.
 
@@ -230,7 +232,7 @@ beschliesst:
 
 - a. zu bewilligende Aufwände und geschätzte Erträge in der Erfolgsrechnung;
 - b. \* zu bewilligende Ausgaben und geschätzte Einnahmen in der Investitionsrechnung;
-- c. \* die Berechnung der Schuldenbegrenzung gemäss Art. 34 dieses Gesetzes.
+- c. \* den Nachweis der Einhaltung der Schuldenbegrenzung gemäss Art. 34 bzw. 34a dieses Gesetzes.
 
 <sup>2</sup> Der Regierungsrat bzw. der Gemeinderat hat die wesentlichen Budgetpositionen, insbesondere jene mit bedeutenden Veränderungen gegenüber dem Vorjahr, im Aufgaben- und Finanzplan oder in einem begleitenden Bericht zu begründen. \*
 
@@ -285,12 +287,7 @@ beschliesst:
 
 <sup>2</sup> Aufwand und Ertrag gelten als ausserordentlich, wenn sie in der Höhe bedeutend sind, mit ihnen in keiner Art und Weise gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder sie nicht zum operativen Bereich gehören. Als ausserordentlicher Aufwand bzw. ausserordentlicher Ertrag gelten auch zusätzliche Abschreibungen, die Abtragung des Bilanzfehlbetrags sowie die Einlagen in und die Entnahmen aus dem Eigenkapital.
 
-<sup>3</sup> Die Erfolgsrechnung kann \*
-
-- a. \* Rücklagen und
-- b. \* Vorfinanzierungen von bereits rechtsgültig beschlossenen Verpflichtungskrediten
-
-enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist als ausserordentlicher Aufwand auszuweisen. Bei der Auflösung werden sie als ausserordentlicher Ertrag verbucht.
+<sup>3</sup> Die Erfolgsrechnung kann Rücklagen enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist als ausserordentlicher Aufwand auszuweisen. Bei der Auflösung werden sie als ausserordentlicher Ertrag verbucht. \*
 
 ###### Art. 25 Investitionsrechnung
 
@@ -384,27 +381,45 @@ enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist
 
 ## 2.5. Haushaltsgleichgewicht, Schuldenbegrenzung und Beurteilung der Finanzlage
 
-###### Art. 33 Haushaltsgleichgewicht
+###### Art. 33 Haushaltsgleichgewicht beim Kanton \*
 
-<sup>1</sup> Das kumulierte Ergebnis der Erfolgsrechnung ist mittelfristig auszugleichen, d.h. innert acht bis zehn Jahren.
+<sup>1</sup> Das beim Budget und beim Finanzplan maximal erlaubte Defizit bzw. der minimal geforderte Überschuss der Erfolgsrechnung sind abhängig vom Nettoverschuldungsquotienten. \*
 
 <sup>2</sup> Weist die Bilanz einen Bilanzfehlbetrag aus, so ist dieser im Budget mit jährlich linear mindestens 12,5 Prozent abzutragen. Eine effektive Verbuchung in der Rechnung erfolgt nicht. \*
 
 <sup>3</sup> Zur Sicherung des Haushaltsgleichgewichts bedarf der Beschluss des Kantonsrats über das Budget und die Nachtragskredite bei einer Mehrausgabe oder Saldoverschlechterung gegenüber dem Budgetentwurf des Regierungsrats der Zustimmung der Mehrheit seiner Mitglieder.
 
-###### Art. 34 Schuldenbegrenzung
+###### Art. 33a \* Haushaltsgleichgewicht bei den Gemeinden
+
+<sup>1</sup> Das kumulierte Ergebnis der Erfolgsrechnung ist mittelfristig auszugleichen, d.h. innert acht bis zehn Jahren.
+
+<sup>2</sup> Weist die Bilanz einen Bilanzfehlbetrag aus, so ist dieser im Budget mit jährlich linear mindestens 12,5 Prozent abzutragen. Eine effektive Verbuchung in der Rechnung erfolgt nicht.
+
+###### Art. 34 Schuldenbegrenzung beim Kanton \*
+
+<sup>1</sup> Die Verschuldung ist zu begrenzen. Der Nettoverschuldungsquotient darf nicht über 130 Prozent ansteigen. \*
+
+<sup>2</sup> Das vom Kantonsrat genehmigte Budget und die dem Budget folgenden drei Finanzplanjahre dürfen, solange der Nettoverschuldungsquotient unter minus 100 % liegt, höchstens ein Defizit der Erfolgsrechnung von drei Prozent des budgetierten Fiskalertrags aufweisen. Liegt der Nettoverschuldungsquotient über minus 100 %, so muss das Gesamtergebnis der Erfolgsrechnung folgende Bedingungen einhalten:
+
+Maximales Budgetdefizit bzw. minimaler Budgetüberschuss (in Prozent des Fiskalertrags) = minus 3 % x Nettoverschuldungsquotient. \*
+
+<sup>3</sup> Für die Vorgabe des zu erstellenden Budgets ist der Stand des Nettovermögens bzw. der Nettoschuld gemäss letzter abgeschlossener Jahresrechnung sowie die Veränderung des Nettovermögens bzw. der Nettoschuld gemäss Budget des laufenden Jahres, massgebend. Für die folgenden Finanzplanjahre werden die Veränderungen des Nettovermögens bzw. der Nettoschuld des jeweiligen Vorjahres berücksichtigt. \*
+
+<sup>4</sup> … \*
+
+###### Art. 34a \* Schuldenbegrenzung bei den Gemeinden
 
 <sup>1</sup> Die Zunahme des Fremdkapitals aus der Investitionstätigkeit ist zu begrenzen.
 
-<sup>2</sup> Das vom Kantonsrat bzw. von der Gemeindeversammlung genehmigte Budget darf beim Kanton höchstens ein Defizit der Erfolgsrechnung von drei Prozent bzw. bei der Gemeinde von zehn Prozent der budgetierten Einkommens- und Vermögenssteuer der natürlichen Personen sowie Gewinn- und Kapitalsteuer der juristischen Personen aufweisen.
+<sup>2</sup> Das von der Gemeindeversammlung genehmigte Budget darf höchstens ein Defizit der Erfolgsrechnung von zehn Prozent der budgetierten Einkommens- und Vermögenssteuer der natürlichen Personen sowie Gewinn- und Kapitalsteuer der juristischen Personen aufweisen.
 
-<sup>3</sup> Der Selbstfinanzierungsgrad der Investitionsrechnung hat über die Zeitdauer von fünf Jahren beim Kanton bzw. zehn Jahren bei den Gemeinden mindestens 100 Prozent zu betragen. Beim Kanton werden die dem Budget vorangegangenen zwei letzten Rechnungsabschlüsse, das Budget des laufenden Jahres, das zu erstellende Budget sowie das dem zu erstellenden Budget folgende Finanzplanjahr gerechnet. Bei den Gemeinden werden die letzten fünf Rechnungsabschlüsse, zwei Budgets sowie drei Finanzplanjahre gerechnet.
+<sup>3</sup> Der Selbstfinanzierungsgrad der Investitionsrechnung hat über die Zeitdauer von zehn Jahren mindestens 100 Prozent zu betragen. Es werden die letzten fünf Rechnungsabschlüsse, zwei Budgets sowie drei Finanzplanjahre gerechnet.
 
-<sup>4</sup> Vorbehalten bleiben Abweichungen aufgrund: \*
+<sup>4</sup> Vorbehalten bleiben Abweichungen aufgrund:
 
 - a. grösserer ausserordentlicher Ereignisse;
-- b. \* grösserer strategischer Investitionen, sofern der Nettoverschuldungsquotient des Durchschnitts der letzten zwei abgeschlossenen Rechnungsjahre unter 100 Prozent liegt. Der Nettoverschuldungsquotient darf mit der strategischen Investition nicht über 130 Prozent ansteigen;
-- c. \* Spezialfinanzierungen gemäss Art. 49 dieses Gesetzes.
+- b. grösserer strategischer Investitionen, sofern der Nettoverschuldungsquotient des Durchschnitts der letzten zwei abgeschlossenen Rechnungsjahre unter 100 Prozent liegt. Der Nettoverschuldungsquotient darf mit der strategischen Investition nicht über 130 Prozent ansteigen;
+- c. Spezialfinanzierungen gemäss Art. 49 dieses Gesetzes.
 
 ###### Art. 35 Finanzkennzahlen
 
@@ -416,7 +431,7 @@ enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist
 
 <sup>2</sup> Finanzkennzahlen zweiter Priorität sind:
 
-- a. die Nettoschuld in Franken je Einwohnerin und Einwohner;
+- a. \* die Nettoschuld in Franken je Einwohnerin und Einwohner bzw. bei den Kirchgemeinden je Angehörige und Angehöriger der Konfession;
 - b. der Selbstfinanzierungsanteil;
 - c. der Kapitaldienstanteil;
 - d. der Bruttoverschuldungsanteil;
@@ -427,7 +442,7 @@ enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist
 - a. Nettoverschuldungsquotient: Der Nettoverschuldungsquotient ist die Differenz zwischen Fremdkapital und Finanzvermögen in Prozenten des Fiskalertrags.
 - b. Selbstfinanzierungsgrad: Der Selbstfinanzierungsgrad ist die Selbstfinanzierung in Prozenten der Nettoinvestition.
 - c. \* Zinsbelastungsanteil: Der Zinsbelastungsanteil ist die Differenz zwischen Zinsaufwand und Zinsertrag in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
-- d. Nettoschuld in Franken je Einwohnerin und Einwohner: Die Nettoschuld ist das Fremdkapital abzüglich des Finanzvermögens oder alternativ berechnet das Verwaltungsvermögen abzüglich des Eigenkapitals. Die Kennzahl kann berechnet werden mit oder ohne Darlehen und Beteiligungen und Grundkapitalien. Sie wird durch die Anzahl Einwohnerinnen und Einwohner geteilt.
+- d. \* Nettoschuld in Franken je Einwohnerin und Einwohner bzw. je Angehörige und Angehöriger der Konfession: Die Nettoschuld ist das Fremdkapital abzüglich des Finanzvermögens oder alternativ berechnet das Verwaltungsvermögen abzüglich des Eigenkapitals. Die Kennzahl kann berechnet werden mit oder ohne Darlehen und Beteiligungen und Grundkapitalien. Sie wird durch die Anzahl Einwohnerinnen und Einwohner bzw. Angehörige der Konfession geteilt.
 - e. \* Selbstfinanzierungsanteil: Der Selbstfinanzierungsanteil ist die Selbstfinanzierung in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
 - f. \* Kapitaldienstanteil: Der Kapitaldienstanteil sind der Nettozinsaufwand und die ordentlichen Abschreibungen in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
 - g. \* Bruttoverschuldungsanteil: Der Bruttoverschuldungsanteil entspricht den Bruttoschulden in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
@@ -667,7 +682,7 @@ enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist
 - d. das öffentliche Gemeinwesen kann diese Organisationen in massgeblicher Weise beeinflussen;
 - e. das öffentliche Gemeinwesen weist Verpflichtungen gegenüber diesen Organisationen auf.
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
+<sup>3</sup> Der Regierungsrat bzw. der Gemeinderat regelt die Einzelheiten in Ausführungsbestimmungen bzw. in einem Reglement. \*
 
 ###### Art. 57 Konsolidierungsmethode
 
@@ -681,7 +696,7 @@ enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist
 
 ###### Art. 58 Begriff
 
-<sup>1</sup> Für die Verwaltungseinheiten sowie für übergreifende Projekte wird ein angemessenes Controlling eingesetzt. Für Verwaltungseinheiten mit Leistungsauftrag und Globalbudget ist das Controlling obligatorisch.
+<sup>1</sup> Für die Verwaltungseinheiten sowie für übergreifende Projekte wird ein angemessenes Controlling eingesetzt. \*
 
 <sup>2</sup> Das Controlling umfasst in der Regel eine Zielfestlegung, die Planung der Massnahmen, die Steuerung und die Überprüfung des staatlichen Handelns.
 
@@ -795,7 +810,7 @@ enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist
 
 <sup>2</sup> Der Regierungsrat kann die ihm durch Verfassung oder Gesetz übertragenen Ausgabenbefugnisse an die Departemente und die Staatskanzlei sowie andere Amtsstellen delegieren. \*
 
-<sup>3</sup> Der Regierungsrat bzw. der Gemeinderat regelt die Einzelheiten zur Haushaltsführung in Ausführungsbestimmungen oder in einem Reglement. \*
+<sup>3</sup> Der Regierungsrat bzw. der Gemeinderat regelt die Einzelheiten zur Haushaltsführung in Ausführungsbestimmungen bzw. in einem Reglement. \*
 
 ###### Art. 72 Finanzdepartement
 
@@ -1094,7 +1109,7 @@ Sie führen dazu die notwendigen Kontrollen.
 
 <sup>1</sup> Die Kirchgemeinden setzen die Vorschriften dieses Gesetzes sachgemäss um, d.h. im Verhältnis zu ihrer Grösse, ihrem Steueraufkommen und ihren personellen Ressourcen. Die Erstellung eines Controllings gemäss Art. 58 bis 59 dieses Gesetzes sowie eines Internen Kontrollsystems nach Art. 68 bis 69 dieses Gesetzes ist fakultativ.
 
-<sup>2</sup> Der Regierungsrat kann in Ausführungsbestimmungen Präzisierungen und Einschränkungen bezüglich der Pflicht zur Erstellung eines rollenden Aufgaben- und Finanzplanes nach Art. 10 bis 13 dieses Gesetzes, zur Gliederung der Rechnung und des Budgets, zum Anhang und zu den Nachweisen gemäss Art. 27 bis 32 dieses Gesetzes sowie zur Gemeindefinanzaufsicht durch die Finanzkontrolle nach Art. 101 dieses Gesetzes festlegen.
+<sup>2</sup> Der Regierungsrat kann in Ausführungsbestimmungen Präzisierungen und Einschränkungen bezüglich der Pflicht zur Erstellung eines rollenden Aufgaben- und Finanzplanes nach Art. 10 bis 13 dieses Gesetzes, zur Geldflussrechnung gemäss Art. 22 Abs. 1 Bst. d und Art. 26 dieses Gesetzes, zur Gliederung der Rechnung und des Budgets, zum Anhang und zu den Nachweisen gemäss Art. 27 bis 32 dieses Gesetzes sowie zu den Finanzkennzahlen gemäss Art. 35 dieses Gesetzes festlegen. \*
 
 <sup>3</sup> Er kann auf begründetes Gesuch der Kirchgemeinden weitere Ausnahmen, die sich als sinnvoll und verhältnismässig erweisen oder aufgrund des Kirchenrechts erforderlich sind und den Zielsetzungen dieses Gesetzes nicht zuwiderlaufen, in Ausführungsbestimmungen festlegen.
 
@@ -1143,7 +1158,8 @@ geändert durch:
 
 - Nachtrag vom 26. Januar 2012, Botschaft und Vorlage des Regierungsrats vom 18. Oktober 2011, Kantonsratsprotokoll vom 1. Dezember 2011 und 26. Januar 2012 (22.11.06), in Kraft seit 1. März 2012 (OGS 2012, 6 und 12),
 - Nachtrag vom 23. April 2015, Botschaft und Vorlage des Regierungsrats vom 27. Januar 2015, Kantonsratsprotokoll vom 12. März und 23. April 2015 (22.15.01), in Kraft seit 1. Juli 2015 (OGS 2015, 19 und 31),
-- Nachtrag vom 17. Dezember 2018 (OGS 2018, 47, OGS 2019, 24), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratsprotokoll vom 5. und 17. Dezember 2018 (22.18.10), angenommen an der Volksabstimmung vom 19. Mai 2019 (OGS 2019, 11, OGS 2019, 24 bis 26), in Kraft seit 1. Januar 2019 (OGS 2019, 27)
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 47, OGS 2019, 24), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratsprotokoll vom 5. und 17. Dezember 2018 (22.18.10), angenommen an der Volksabstimmung vom 19. Mai 2019 (OGS 2019, 11, OGS 2019, 24 bis 26), in Kraft seit 1. Januar 2019 (OGS 2019, 27),
+- Nachtrag vom 22. Oktober 2020 (OGS 2020, 44), Botschaft und Vorlage des Regierungsrats vom 30. Juni 2020 (22.20.05), Kantonsratsprotokoll vom 10. September 2020 und 22. Oktober 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 50)
 
 OGS 2010, 13
 
@@ -1256,6 +1272,26 @@ OGS 2010, 13
 | 17.12.2018 | 01.01.2019 | Art. 101 Abs. 2 | geändert | OGS 2019, 24 |
 | 17.12.2018 | 01.01.2019 | Art. 101 Abs. 3 | geändert | OGS 2019, 24 |
 | 17.12.2018 | 01.01.2019 | Art. 103b | eingefügt | OGS 2019, 24 |
+| 22.10.2020 | 01.01.2021 | Art. 10 Abs. 1 | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 18 Abs. 1, c. | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 24 Abs. 3 | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 24 Abs. 3, a. | aufgehoben | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 24 Abs. 3, b. | aufgehoben | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 33 | Titel geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 33 Abs. 1 | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 33a | eingefügt | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 34 | Titel geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 34 Abs. 1 | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 34 Abs. 2 | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 34 Abs. 3 | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 34 Abs. 4 | aufgehoben | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 34a | eingefügt | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 35 Abs. 2, a. | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 35 Abs. 3, d. | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 56 Abs. 3 | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 58 Abs. 1 | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 71 Abs. 3 | geändert | OGS 2020, 44 |
+| 22.10.2020 | 01.01.2021 | Art. 103a Abs. 2 | geändert | OGS 2020, 44 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1269,16 +1305,21 @@ OGS 2010, 13
 | Art. 7 Abs. 4 | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
 | Art. 8 Abs. 4 | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
 | Art. 10 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 10 Abs. 1 | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 10 Abs. 3 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 11 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 12 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 13 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 18 Abs. 1, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 18 Abs. 1, c. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 18 Abs. 1, c. | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 18 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 24 Abs. 3 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 24 Abs. 3 | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 24 Abs. 3, a. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 24 Abs. 3, a. | 22.10.2020 | 01.01.2021 | aufgehoben | OGS 2020, 44 |
 | Art. 24 Abs. 3, b. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 24 Abs. 3, b. | 22.10.2020 | 01.01.2021 | aufgehoben | OGS 2020, 44 |
 | Art. 25 Abs. 3 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 27 Abs. 1, f. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 29 Abs. 3, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
@@ -1290,11 +1331,22 @@ OGS 2010, 13
 | Art. 32 Abs. 2, d. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 32 Abs. 2, e. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
 | Art. 32 Abs. 2, f. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 33 | 22.10.2020 | 01.01.2021 | Titel geändert | OGS 2020, 44 |
+| Art. 33 Abs. 1 | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 33 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 33a | 22.10.2020 | 01.01.2021 | eingefügt | OGS 2020, 44 |
+| Art. 34 | 22.10.2020 | 01.01.2021 | Titel geändert | OGS 2020, 44 |
+| Art. 34 Abs. 1 | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
+| Art. 34 Abs. 2 | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
+| Art. 34 Abs. 3 | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 34 Abs. 4 | 26.01.2012 | 01.03.2012 | geändert | OGS 2012, 6 |
+| Art. 34 Abs. 4 | 22.10.2020 | 01.01.2021 | aufgehoben | OGS 2020, 44 |
 | Art. 34 Abs. 4, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 34 Abs. 4, c. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 34a | 22.10.2020 | 01.01.2021 | eingefügt | OGS 2020, 44 |
+| Art. 35 Abs. 2, a. | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 35 Abs. 3, c. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 35 Abs. 3, d. | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 35 Abs. 3, e. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 35 Abs. 3, f. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 35 Abs. 3, g. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
@@ -1332,13 +1384,16 @@ OGS 2010, 13
 | Art. 55 Abs. 7 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 | Art. 55 Abs. 7 | 17.12.2018 | 01.01.2019 | geändert | OGS 2019, 24 |
 | Art. 55 Abs. 8 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 56 Abs. 3 | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 57 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 57 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 58 Abs. 1 | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 71 Abs. 1, e. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 71 Abs. 1, g. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 71 Abs. 1, i. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
 | Art. 71 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 71 Abs. 3 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 71 Abs. 3 | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 72 Abs. 1, e. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
 | Art. 72 Abs. 1, g. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 73 Abs. 1, a. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
@@ -1363,6 +1418,7 @@ OGS 2010, 13
 | Art. 102 Abs. 3 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 | Art. 102 Abs. 4 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 | Art. 103a | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 103a Abs. 2 | 22.10.2020 | 01.01.2021 | geändert | OGS 2020, 44 |
 | Art. 103b | 17.12.2018 | 01.01.2019 | eingefügt | OGS 2019, 24 |
 | Art. 104 Abs. 2 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 | Art. 104 Abs. 3 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
