@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.305"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "fr"
-version: "2019-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2535/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>relatif au remboursement des frais de maladie et des frais résult
 
 (RMPC)
 
-du 27.02.2008 (état 01.07.2019)
+du 27.02.2008 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -43,11 +43,13 @@ arrête:
 
 ###### Art. 3 Période déterminante pour le remboursement
 
-<sup>1</sup> Les frais de maladie, d'invalidité et de moyens auxiliaires, dûment établis, ne sont remboursés que pour l'année civile au cours de laquelle le traitement ou l'achat a eu lieu. Cette réglementation s'applique par analogie lorsqu'il s'agit de frais se rapportant à un séjour passager dans un home.
+<sup>1</sup> Les frais de maladie, d'invalidité et de moyens auxiliaires, dûment établis, ne sont remboursés que pour l'année civile au cours de laquelle le traitement ou l'achat a eu lieu. Cette réglementation s'applique par analogie lorsqu'il s'agit de frais se rapportant à un séjour passager dans un home, d'une durée maximale de 3 mois. \*
 
 <sup>2</sup> En général, lors d'un achat la date de la facture est considérée comme déterminante. \*
 
 <sup>3</sup> Lorsqu'une personne assurée ou des membres de sa famille cessent d'avoir droit à une prestation complémentaire annuelle, ou cessent d'y donner droit, les frais pouvant être payés sont déterminés conformément à l'alinéa 1. Il en est de même en cas de changement de domicile de l'ayant droit, lorsque l'ancien et le nouveau canton de domicile appliquent, selon les alinéas 1 et 2, des critères différents pour le calcul des frais à rembourser pendant la période déterminante.
+
+<sup>4</sup> Les dispositions relatives à l'article 19 OPC concernant les frais de maladie et d'invalidité des enfants dont il n'est pas tenu compte dans le calcul PC demeurent réservées. \*
 
 ###### Art. 4 Délai de dépôt de la demande de remboursement
 
@@ -74,7 +76,11 @@ arrête:
 
 ###### Art. 6 Remboursement après le décès de l'assuré
 
-<sup>1</sup> Lorsqu'une personne assurée qui entrait en considération dans le calcul de la prestation complémentaire annuelle décède, les frais de maladie et d'invalidité ainsi que les dépenses pour moyens auxiliaires auxquels elle avait droit peuvent être remboursés si ses ayants cause le demandent dans les douze mois à compter du décès.
+<sup>1</sup> Lorsqu'une personne assurée qui entrait en considération dans le calcul de la prestation complémentaire annuelle décède, les frais de maladie et d'invalidité ainsi que les dépenses pour moyens auxiliaires auxquels elle avait droit et pour autant que la masse successorale demeure inférieure à 40'000 francs, peuvent être remboursés si ses ayants cause le demandent dans les 12 mois à compter du décès. \*
+
+<sup>2</sup> Les prestations légalement perçues doivent être restituées à la charge de la succession après le décès du bénéficiaire. La restitution est seulement exigible pour la part de succession supérieure à 40'000 francs. \*
+
+<sup>3</sup> Pour les couples, l'obligation de restituer prend naissance au décès du conjoint survivant, sous réserve des conditions de restitution prévues à l'article 16a alinéa 1 LPC. \*
 
 ###### Art. 7 Frais de maladie et dépenses pour moyens auxiliaires causés en Suisseet à l'étranger
 
@@ -110,9 +116,9 @@ arrête:
 
 <sup>1</sup> Les frais supplémentaires, dûment établis, occasionnés par un régime alimentaire prescrit par un médecin et indispensable à la survie de la personne assurée sont considérés comme frais de maladie si ladite personne ne vit ni dans un home, ni dans un hôpital. Un montant annuel maximum de 2'100 francs par personne incluse dans le calcul PC est remboursé. \*
 
-###### Art. 12 Frais se rapportant à un séjour passager dans un hôpital
+###### Art. 12 Frais se rapportant à un séjour passager dans un home ou un hôpital \*
 
-<sup>1</sup> En cas de séjour passager dans un hôpital, un montant approprié pour l'entretien est porté en déduction de la participation aux coûts selon l'article 8. \*
+<sup>1</sup> En cas de séjour passager dans un home ou un hôpital d'une durée maximale de 3 mois, un montant approprié pour l'entretien est porté en déduction de la participation aux coûts selon l'article 8. \*
 
 ###### Art. 12a \* Frais lors d'un passage dans des lits de court séjour
 
@@ -122,7 +128,7 @@ arrête:
 
 ###### Art. 12b \* Frais de séjour en lit d'attente en établissements médico-sociaux (EMS)
 
-<sup>1</sup> Les frais pour le séjour dans un lit d’attente en EMS reconnu par le canton sont remboursés sous déduction d'un montant approprié pour l'entretien.
+<sup>1</sup> Les frais pour le séjour dans un lit d’attente en EMS, d'une durée maximale de 3 mois, reconnu par le canton sont remboursés sous déduction d'un montant approprié pour l'entretien. \*
 
 <sup>2</sup> La limitation des coûts lors de séjours en home ou dans un hôpital prévue à l'article 5 alinéa 3 LALPC s'applique par analogie aussi en cas de placement dans un lit d'attente en EMS.
 
@@ -420,6 +426,14 @@ RCV BO/Abl. 15/2008
 | 20.12.2017 | 01.01.2018 | Art. A2-1 al. 3, j) | introduit | BO/Abl. 52/2017 |
 | 11.04.2018 | 01.01.2018 | Art. 12b | introduit | BO/Abl. 16/2018 |
 | 19.06.2019 | 01.07.2019 | Art. 17 al. 3 | modifié | RO/AGS 2019-060 |
+| 28.04.2021 | 01.01.2021 | Art. 3 al. 1 | modifié | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 3 al. 4 | introduit | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 6 al. 1 | modifié | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 6 al. 2 | introduit | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 6 al. 3 | introduit | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 12 | titre modifié | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 12 al. 1 | modifié | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 12b al. 1 | modifié | RO/AGS 2021-061 |
 
 # Tableau des modifications par disposition
 
@@ -427,17 +441,25 @@ RCV BO/Abl. 15/2008
 |---|---|---|---|---|
 | Acte législatif | 27.02.2008 | 01.01.2008 | première version | BO/Abl. 15/2008 |
 | Art. 2 al. 1 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
+| Art. 3 al. 1 | 28.04.2021 | 01.01.2021 | modifié | RO/AGS 2021-061 |
 | Art. 3 al. 2 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
+| Art. 3 al. 4 | 28.04.2021 | 01.01.2021 | introduit | RO/AGS 2021-061 |
 | Art. 5 | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
 | Art. 5a | 30.10.2013 | 01.01.2014 | introduit | BO/Abl. 45/2013 |
+| Art. 6 al. 1 | 28.04.2021 | 01.01.2021 | modifié | RO/AGS 2021-061 |
+| Art. 6 al. 2 | 28.04.2021 | 01.01.2021 | introduit | RO/AGS 2021-061 |
+| Art. 6 al. 3 | 28.04.2021 | 01.01.2021 | introduit | RO/AGS 2021-061 |
 | Art. 8 al. 1 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 9 | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
 | Art. 10 al. 1 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 10 al. 2 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 11 al. 1 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
+| Art. 12 | 28.04.2021 | 01.01.2021 | titre modifié | RO/AGS 2021-061 |
 | Art. 12 al. 1 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
+| Art. 12 al. 1 | 28.04.2021 | 01.01.2021 | modifié | RO/AGS 2021-061 |
 | Art. 12a | 30.10.2013 | 01.01.2014 | introduit | BO/Abl. 45/2013 |
 | Art. 12b | 11.04.2018 | 01.01.2018 | introduit | BO/Abl. 16/2018 |
+| Art. 12b al. 1 | 28.04.2021 | 01.01.2021 | modifié | RO/AGS 2021-061 |
 | Art. 13 | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
 | Art. 14 al. 1 | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. 14 al. 3 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
