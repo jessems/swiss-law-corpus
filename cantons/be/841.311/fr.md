@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/103647/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (Oi LPC)
-du 16.09.2009 (état au 01.01.2020)
+du 16.09.2009 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 2, 14 et 21 de la loi fédérale du 6 octobre
@@ -109,13 +109,13 @@ place de la liste des hôpitaux et établissements médico-sociaux du canton de
 Berne (art. 2, al. 1, lit. a), les montants journaliers maximaux reconnus au titre
 de dépenses sont les suivants: *
 a * Degré de soins 0:
-CHF 164.00
+CHF 163.00
 b * Degré de soins 1:
-CHF 165.40
+CHF 164.40
 c * Degré de soins 2:
-CHF 177.80
+CHF 176.85
 d * Degrés de soins 3 à 12:
-CHF 187.00
+CHF 186.00
 2
 Les soins requis sont attribués au moyen du système d’évaluation BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem [Système de classification
 en degrés de soins et de décompte des prestations concernant les résidants])
@@ -1111,6 +1111,8 @@ Décision
 30.10.2019
 30.10.2019
 30.10.2019
+28.10.2020
+28.10.2020
 
 841.311
 Entrée en vigueur
@@ -1156,6 +1158,8 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -1205,6 +1209,8 @@ Art. 3 al. 1, a
 Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 3 al. 1, d
+Art. 3 al. 1, a
+Art. 3 al. 1, b
 
 introduit
 modifié
@@ -1239,6 +1245,8 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1291,10 +1299,57 @@ modifié
 19-064
 19-064
 19-064
+20-111
+20-111
 
 841.311
+Décision
+28.10.2020
+28.10.2020
+09.12.2020
+09.12.2020
+09.12.2020
+09.12.2020
 
 20
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 3 al. 1, c
+Art. 3 al. 1, d
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 3 al. 1, d
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+20-111
+20-111
+20-135
+20-135
+20-135
+20-135
+
+21
+
+841.311
 
 Tableau des modifications par disposition
 Elément
@@ -1314,6 +1369,10 @@ Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
+Art. 3 al. 1, a
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
@@ -1324,6 +1383,10 @@ Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, d
+Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
@@ -1334,14 +1397,6 @@ Art. 3 al. 3
 Art. 3 al. 5
 Art. 3a
 Art. 3a al. 1
-Art. 3a al. 2
-Art. 3a al. 3
-Art. 4
-Art. 4
-Art. 4 al. 1
-Art. 5
-Art. 5
-Art. 6 al. 1
 
 16.09.2009
 26.10.2011
@@ -1356,32 +1411,32 @@ Art. 6 al. 1
 13.12.2017
 14.11.2018
 30.10.2019
+28.10.2020
+09.12.2020
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
 30.10.2019
+28.10.2020
+09.12.2020
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
 30.10.2019
+28.10.2020
+09.12.2020
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
 30.10.2019
+28.10.2020
+09.12.2020
 17.09.2014
 08.11.2017
 08.11.2017
-26.10.2011
-08.11.2017
-08.11.2017
-08.11.2017
-11.08.2010
-26.10.2011
-08.11.2017
-11.08.2010
 26.10.2011
 08.11.2017
 
@@ -1399,32 +1454,32 @@ Entrée en vigueur
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
 01.01.2015
 01.01.2018
 01.01.2018
-01.01.2012
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2011
-01.01.2012
-01.01.2018
-01.01.2011
 01.01.2012
 01.01.2018
 
@@ -1463,15 +1518,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
 modifié
 
 09-108
@@ -1487,43 +1542,51 @@ modifié
 17-067
 18-084
 19-064
+20-111
+20-135
 15-78
 16-064
 17-067
 18-084
 19-064
+20-111
+20-135
 15-78
 16-064
 17-067
 18-084
 19-064
+20-111
+20-135
 15-78
 16-064
 17-067
 18-084
 19-064
+20-111
+20-135
 14-84
 17-055
 17-055
 11-127
 17-055
-17-055
-17-055
-10-63
-11-127
-17-055
-10-63
-11-127
-17-055
-
-21
 
 841.311
+
+22
 
 Elément
 
 Décision
 
+Art. 3a al. 2
+Art. 3a al. 3
+Art. 4
+Art. 4
+Art. 4 al. 1
+Art. 5
+Art. 5
+Art. 6 al. 1
 Art. 10 al. 1
 Art. 10 al. 2
 Art. 14
@@ -1560,13 +1623,15 @@ Titre 3a
 Art. 33a
 Art. 33b
 Art. 34 al. 2
-Art. 34 al. 2
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-Annexe 1
 
+08.11.2017
+08.11.2017
+11.08.2010
+26.10.2011
+08.11.2017
+11.08.2010
+26.10.2011
+08.11.2017
 08.11.2017
 08.11.2017
 04.12.2013
@@ -1603,14 +1668,16 @@ Annexe 1
 11.08.2010
 11.08.2010
 08.12.2010
-17.10.2012
-17.10.2012
-17.10.2012
-17.09.2014
-17.09.2014
-17.09.2014
 
 Entrée en vigueur
+01.01.2018
+01.01.2018
+01.01.2011
+01.01.2012
+01.01.2018
+01.01.2011
+01.01.2012
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2014
@@ -1647,17 +1714,19 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 modifié
 modifié
 titre modifié
@@ -1694,13 +1763,15 @@ introduit
 introduit
 introduit
 modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-Contenu modifié
 
+17-055
+17-055
+10-63
+11-127
+17-055
+10-63
+11-127
+17-055
 17-055
 17-055
 14-9
@@ -1737,6 +1808,48 @@ Contenu modifié
 10-63
 10-63
 11-3
+
+23
+
+841.311
+
+Elément
+
+Décision
+
+Art. 34 al. 2
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+Annexe 1
+
+17.10.2012
+17.10.2012
+17.10.2012
+17.09.2014
+17.09.2014
+17.09.2014
+
+Entrée en vigueur
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+introduit
+introduit
+introduit
+Contenu modifié
+
 12-87
 12-87
 12-87

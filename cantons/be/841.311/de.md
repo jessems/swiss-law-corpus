@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/103647/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung (EV ELG)
-vom 16.09.2009 (Stand 01.01.2020)
+vom 16.09.2009 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 2, 10 Absatz 2, 14 und 21 des Bundesgesetzes
@@ -96,18 +96,18 @@ Pflegestufe 0:
 SR 832.10
 SR 831.301
 
-CHF 164.00
+CHF 163.00
 
 3
 
 841.311
 
 b * Pflegestufe 1:
-CHF 165.40
+CHF 164.40
 c * Pflegestufe 2:
-CHF 177.80
-d * Pflegestufe 3 bis 12:
-CHF 187.00
+CHF 176.85
+d * Pflegestufen 3 bis 12:
+CHF 186.00
 2
 Der Pflegeaufwand ist mit dem Bewohnerbeurteilungssystem BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem) oder RAI/RUG (Resident Assessment Instrument/Resource Utilization Group) zu erheben.
 3
@@ -1055,6 +1055,10 @@ Beschluss
 30.10.2019
 30.10.2019
 30.10.2019
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
 
 18
 Inkrafttreten
@@ -1099,6 +1103,10 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Art. 3 Abs. 1, a
@@ -1134,6 +1142,10 @@ Art. 15 Abs. 2
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
 Art. 15 Abs. 3
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
@@ -1185,6 +1197,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-064
@@ -1228,10 +1244,46 @@ BAG-Fundstelle
 19-064
 19-064
 19-064
+20-111
+20-111
+20-111
+20-111
 
 19
+Beschluss
+09.12.2020
+09.12.2020
+09.12.2020
+09.12.2020
 
 841.311
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-135
+20-135
+20-135
+20-135
+
+841.311
+
+20
 
 Änderungstabelle - nach Artikel
 Element
@@ -1248,6 +1300,10 @@ Art. 3 Abs. 1, a
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, a
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
+Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
@@ -1258,6 +1314,10 @@ Art. 3 Abs. 1, c
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, c
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
+Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
@@ -1269,14 +1329,6 @@ Art. 3 Abs. 5
 Art. 3a
 Art. 3a Abs. 1
 Art. 3a Abs. 2
-Art. 3a Abs. 3
-Art. 4
-Art. 4
-Art. 4 Abs. 1
-Art. 5
-Art. 5
-Art. 6 Abs. 1
-Art. 10 Abs. 1
 
 Beschluss
 16.09.2009
@@ -1292,32 +1344,32 @@ Beschluss
 13.12.2017
 14.11.2018
 30.10.2019
+28.10.2020
+09.12.2020
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
 30.10.2019
+28.10.2020
+09.12.2020
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
 30.10.2019
+28.10.2020
+09.12.2020
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
 30.10.2019
+28.10.2020
+09.12.2020
 17.09.2014
 08.11.2017
 08.11.2017
-26.10.2011
-08.11.2017
-08.11.2017
-08.11.2017
-11.08.2010
-26.10.2011
-08.11.2017
-11.08.2010
 26.10.2011
 08.11.2017
 08.11.2017
@@ -1336,32 +1388,32 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
 01.01.2015
 01.01.2018
 01.01.2018
-01.01.2012
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2011
-01.01.2012
-01.01.2018
-01.01.2011
 01.01.2012
 01.01.2018
 01.01.2018
@@ -1398,15 +1450,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 
@@ -1424,38 +1476,46 @@ BAG-Fundstelle
 17-067
 18-084
 19-064
+20-111
+20-135
 15-78
 16-064
 17-067
 18-084
 19-064
+20-111
+20-135
 15-78
 16-064
 17-067
 18-084
 19-064
+20-111
+20-135
 15-78
 16-064
 17-067
 18-084
 19-064
+20-111
+20-135
 14-84
 17-055
 17-055
 11-127
 17-055
 17-055
-17-055
-10-63
-11-127
-17-055
-10-63
-11-127
-17-055
-17-055
 
-841.311
+21
 Element
+Art. 3a Abs. 3
+Art. 4
+Art. 4
+Art. 4 Abs. 1
+Art. 5
+Art. 5
+Art. 6 Abs. 1
+Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 14
 Art. 14 Abs. 3
@@ -1493,13 +1553,17 @@ Art. 33b
 Art. 34 Abs. 2
 Art. 34 Abs. 2
 Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Anhang 1
 
-20
+841.311
 Beschluss
+08.11.2017
+11.08.2010
+26.10.2011
+08.11.2017
+11.08.2010
+26.10.2011
+08.11.2017
+08.11.2017
 08.11.2017
 04.12.2013
 04.12.2013
@@ -1537,12 +1601,16 @@ Beschluss
 08.12.2010
 17.10.2012
 17.10.2012
-17.10.2012
-17.09.2014
-17.09.2014
-17.09.2014
 
 Inkrafttreten
+01.01.2018
+01.01.2011
+01.01.2012
+01.01.2018
+01.01.2011
+01.01.2012
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2014
 01.01.2014
@@ -1580,12 +1648,16 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -1623,12 +1695,16 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-Inhalt geändert
 
 BAG-Fundstelle
+17-055
+10-63
+11-127
+17-055
+10-63
+11-127
+17-055
+17-055
 17-055
 14-9
 14-9
@@ -1666,6 +1742,34 @@ BAG-Fundstelle
 11-3
 12-87
 12-87
+
+841.311
+Element
+Art. T1-1
+Titel T2
+Art. T2-1
+Anhang 1
+
+22
+Beschluss
+17.10.2012
+17.09.2014
+17.09.2014
+17.09.2014
+
+Inkrafttreten
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
 12-87
 14-84
 14-84
