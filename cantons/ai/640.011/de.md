@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/184171/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss zum
 Steuergesetz und zur Steuerverordnung
-vom 5. Dezember 2000 (Stand 1. Januar 2020)
+vom 5. Dezember 2000 (Stand 1. Januar 2021)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf verschiedene Bestimmungen des Steuergesetzes (StG) vom
 25. April 1999 und der dazugehörenden Steuerverordnung (StV) vom
@@ -23,7 +23,7 @@ gestützt auf verschiedene Bestimmungen des Steuergesetzes (StG) vom
 beschliesst:
 Art. 1 *
 
-Besteuerung nach dem Aufwand (Art. 17 StG)
+Eingetragene Partnerschaft *
 
 Die Stellung eingetragener Partner1) im Sinne des Bundesgesetzes über
 die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
@@ -31,20 +31,19 @@ die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
 1
 
 Art. 1bis *
+1
 
 Besteuerung nach dem Aufwand (Art. 17 StG)
 
-Bei der Besteuerung nach dem Aufwand werden das steuerbare Einkommen und das steuerbare Vermögen nach Massgabe des Aufwandes festgelegt.
-1
+…*
 
 Für die Festlegung des dem Aufwand entsprechenden steuerbaren Einkommens wird die Verordnung über die Besteuerung nach dem Aufwand bei
 der direkten Bundessteuer sinngemäss angewendet.
 2
 
-Das dem Aufwand entsprechende steuerbare Vermögen wird unter Berücksichtigung des dem Aufwand entsprechenden steuerbaren Einkommens
-festgelegt. Es entspricht wenigstens dem Gesamtbetrag, der sich aus den in
-Art. 17 Abs. 3 StG erwähnten Vermögenswerten ergibt.
 3
+
+…*
 
 Art. 2 *
 
@@ -53,6 +52,10 @@ Mietwert (Art. 24 Abs. 2 StG)
 Der Mietwert selbstgenutzter Grundstücke oder Grundstücksteile entspricht
 dem Mietwert, welcher vom Schatzungsamt periodisch festgelegt wird.
 1
+
+Der Mietwert für das Eigenheim, das der Steuerpflichtige an seinem Wohnsitz dauernd selbst bewohnt, beträgt 70% des Mietwertes gemäss Abs. 1.
+Ein Unternutzungsabzug wird nicht gewährt.
+2
 
 1)
 
@@ -65,11 +68,8 @@ Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschle
 
 Kanton Appenzell Innerrhoden
 
-Der Mietwert für das Eigenheim, das der Steuerpflichtige an seinem Wohnsitz dauernd selbst bewohnt, beträgt 70% des Mietwertes gemäss Abs. 1.
-Ein Unternutzungsabzug wird nicht gewährt.
-2
-
-Der Bruttomietwert selbstgenutzter Betriebsleiterwohnungen in Landwirtschaftsbetrieben ist nach den Bestimmungen der landwirtschaftlichen Pachtzinsgesetzgebung (LPG), bei Fehlen der entsprechenden Berechnungsgrundlagen nach den Richtlinien der Eidg. Steuerverwaltung festzulegen.
+Der Mietwert von Betriebsleiterwohnungen landwirtschaftlicher Gewerbe
+bestimmt sich nach der Pachtzinsverordnung, bei Fehlen einer Pachtzinsschätzung nach anerkannter Hilfsmethode. *
 3
 
 Art. 3
@@ -235,8 +235,8 @@ Art. 7
 e) Berufskosten während der Ausbildung (Art. 29 StG) *
 
 Erwerbseinkünfte, Erträge aus beweglichem und unbeweglichem Vermögen sowie Einkünfte aus der Hinterlassenen- und Invalidenversicherung des
-Steuerpflichtigen in Ausbildung bis höchstens Fr. 12'000.-- im Jahr führen zu
-keinem steuerbaren Einkommen.
+Steuerpflichtigen in Ausbildung bis höchstens Fr. 17'000.-- im Jahr führen zu
+keinem steuerbaren Einkommen. *
 1
 
 Art. 8
@@ -384,15 +384,17 @@ Art. 12bis * Bewertung von Wertpapieren ohne Kurswert (Art. 42 Abs. 3
 StG)
 Die Berechnung des inneren Werts erfolgt grundsätzlich gemäss dem
 Kreisschreiben Nr. 28 der Schweizerischen Steuerkonferenz vom 28. August
-2008. In Fällen, in denen der Ertragswert mitberücksichtigt worden ist, wird
-in der Regel ein Einschlag von 20% auf das Berechnungsergebnis in Abzug
-gebracht. Damit wird dem allgemeinen Unternehmerrisiko in pauschaler
-Weise Rechnung getragen.
+2008. *
 1
 
+In Fällen, in denen der Ertragswert mitberücksichtigt worden ist, wird in
+der Regel ein Einschlag von 20% auf das Berechnungsergebnis in Abzug
+gebracht. Damit wird dem allgemeinen Unternehmerrisiko in pauschaler
+Weise Rechnung getragen. *
+1bis
+
 Der Einschlag von 20% wird insbesondere nicht gewährt bei über mehrere
-Jahre ertragslosen oder privilegiert besteuerten Gesellschaften im Sinne von
-Art. 54 und 68 ff. StG.
+Jahre ertragslosen Gesellschaften. *
 2
 
 3
@@ -448,15 +450,35 @@ Steuererklärungsversands mitgeteilt. *
 
 Art. 13 *
 
-Wechsel vom Quellensteuerabzug zur ordentlichen Veranlagung (Art. 80 StG)
+Wechsel vom Quellensteuerabzug zur ordentlichen Veranlagung (Art. 38 Abs. 2 StV) *
 
-Bei Erhalt der Niederlassungsbewilligung, bei Heirat oder Eintragung einer
-Partnerschaft mit einer Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegt die bis dahin quellensteuerpflichtige Person der ordentlichen Veranlagung. Der Wechsel zwischen Quellensteuerabzug und ordentlicher Veranlagung erfolgt nach den für die direkte
-Bundessteuer geltenden Bestimmungen. Die an der Quelle abgezogene
-Steuer wird zinslos angerechnet.
+Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person,
+die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt,
+unterliegt die bis dahin quellensteuerpflichtige Person für die ganze Steuerperiode der ordentlichen Veranlagung. *
 1
 
+Die Quellensteuer ist ab dem Folgemonat nach der Erteilung der Niederlassungsbewilligung oder der Heirat nicht mehr geschuldet. Die an der Quelle abgezogene Steuer wird zinslos angerechnet. *
+2
+
+Art. 13bis * Wechsel von der ordentlichen Veranlagung zum Quellensteuerabzug (Art. 38 Abs. 2 StV )
+Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der ordentlichen Besteuerung und dann der Quellensteuer, so wird die steuerpflichtige Person für das gesamte Jahr und bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
+1
+
+Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem
+Ehegatten mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen
+für einen ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab
+Beginn des Folgemonats wieder die Besteuerung an der Quelle aus.
+2
+
+Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung sowie an der Quelle abgezogene Steuern sind anzurechnen.
+3
+
+8
+
+Kanton Appenzell Innerrhoden
 Art. 14
+
+640.011
 
 Steuerbare Leistungen (Art. 81 StG)
 
@@ -465,113 +487,212 @@ eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen
 bewertet.
 1
 
-Art. 15
+Art. 14bis * Ersatzeinkünfte (Art. 81 und 85 StG)
+Der Quellensteuer unterworfen sind alle Ersatzeinkünfte aus Arbeitsverhältnissen sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten
+und an deren Stelle tretende Kapitalleistungen.
 1
 
-Der Steuerabzug an der Quelle wird nach Tarifen bemessen für: *
+Art. 15
 
-a)
+Quellensteuertarife; Tarifberechnung (Art. 82 StG) *
 
-8
+Folgende Tarifcodes werden bei den nachstehend aufgeführten Personen
+für den Quellensteuerabzug angewendet: *
+1
 
-Quellensteuerabzug; Tarifarten und Tarifgestaltung (Art. 82
-StG)
+a) *
 
-ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete Steuerpflichtige, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+b) *
+c) *
+d) *
+e) *
+f) *
 
-Kanton Appenzell Innerrhoden
-b)
+g) *
 
-c)
-d)
-e)
+Tarifcode A: bei ledigen, geschiedenen, gerichtlich oder tatsächlich
+getrennt lebenden und verwitweten Personen, die nicht mit Kindern
+oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+Tarifcode B: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei welchen nur ein Ehegatte erwerbstätig ist;
+Tarifcode C: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei welchen beide Eheleute erwerbstätig sind;
+Tarifcode D: bei Personen, die Leistungen nach Art. 18 Abs. 3 des
+Bundesgesetzes über die Alters- und Hinterlassenenversicherung
+vom 20. Dezember 1946 (AHVG) erhalten;
+Tarifcode E: bei Personen, die im vereinfachten Abrechnungsverfahren besteuert werden;
+Tarifcode F: bei Grenzgängern nach der Vereinbarung vom 3. Oktober 1974 zwischen der Schweiz und Italien über die Besteuerung der
+Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen Grenzgemeinde
+leben und deren Ehegatte ausserhalb der Schweiz erwerbstätig ist;
+Tarifcode G: bei Ersatzeinkünften nach Art. 14bis, die nicht über die
+Arbeitgeber an die quellensteuerpflichtigen Personen ausbezahlt
+werden;
 
-f)
+9
 
 640.011
+h) *
 
-ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
-in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, bei welchen nur ein Steuerpflichtiger erwerbstätig ist;
-in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die beide hauptberuflich erwerbstätig sind;
-Steuerpflichtige mit Nebenerwerbseinkommen; bei mehreren Erwerbstätigkeiten eines Steuerpflichtigen wird die am höchsten entschädigte nach dem gemäss lit. a bis d dieser Bestimmung geltenden
-Tarif bemessen;
-Steuerpflichtige mit Ersatzeinkünften, welche die Versicherungseinrichtung nicht nach Massgabe des versicherten Verdienstes ausrichtet oder die neben allfälligen Erwerbseinkünften ausgerichtet werden
-können.
+i) *
 
-Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der
-Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren
-Leistung.
+j) *
+k) *
+l) *
+m) *
+
+Kanton Appenzell Innerrhoden
+
+Tarifcode H: bei ledigen, geschiedenen, gerichtlich oder tatsächlich
+getrennt lebenden und verwitweten Personen, die mit Kindern oder
+unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+Tarifcode L: bei Grenzgängern nach dem Abkommen vom 11. August
+1971 zwischen der Schweizerischen Eidgenossenschaft und der
+Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung
+auf dem Gebiete der Steuern vom Einkommen und vom Vermögen
+(DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
+Tarifcode M: bei Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen;
+Tarifcode N: bei Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen;
+Tarifcode P: bei Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen;
+Tarifcode Q: bei Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode G erfüllen.
+
+Der anwendbare Tarifcode bestimmt sich nach den persönlichen Verhältnissen im Zeitpunkt der Fälligkeit der steuerbaren Leistung. *
 2
 
 Die Tarife werden grundsätzlich nach den geltenden Steuersätzen, Abzügen und Sozialabzügen sowie den mutmasslich geltenden Steuerfüssen erstellt.
 3
 
-Die in den Tarifen nicht abgegoltenen Abzüge können nachträglich berücksichtigt werden, sofern das schriftliche Begehren mit Kostennachweis bis
-Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres bei
-der Steuerverwaltung eingereicht wird. Zuviel bezahlte Steuern werden zinslos zurückbezahlt. Art. 147 StG gilt sinngemäss.
 4
 
-Art. 16
+…*
 
-Ergänzende ordentliche Veranlagung (Art. 84 Abs. 1 StG)
+Art. 16 *
 
-Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden allgemeine Abzüge und Sozialabzüge nur abgerechnet, soweit sie nicht im
-Quellensteuertarif berücksichtigt oder auf Begehren nachträglich gewährt
-werden.
+…
+
+Art. 17 *
+
+…
+
+Art. 17bis * …
+Art. 17ter * …
+
+10
+
+Kanton Appenzell Innerrhoden
+
+640.011
+
+Art. 17quater * Im Ausland wohnhafte Empfänger von Renten aus Vorsorge
+(Art. 89 StG)
+Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen die Renten von im Ausland wohnhaften Empfängern nach Art. 89 StG
+der Quellensteuer.
 1
 
-Art. 17
+Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern
+Vertragsstaat zusteht, so hat sich der Schuldner der steuerbaren Leistung
+den ausländischen Wohnsitz des Empfängers schriftlich bestätigen zu lassen und diesen periodisch zu überprüfen.
+2
 
-Künstler, Sportler, Referenten (Art. 86 Abs. 3 und 4 StG)
-
-Der Pauschalabzug für die mit der Veranstaltung direkt zusammenhängenden Gewinnungskosten beträgt 20% der Bruttoeinkünfte.
+Art. 17quinquies * Im Ausland wohnhafte Empfänger von Kapitalleistungen aus
+Vorsorge (Art. 89 StG)
+Kapitalleistungen an im Ausland wohnhafte Empfänger nach Art. 89 StG
+unterliegen ungeachtet staatsvertraglicher Regelungen immer der Quellensteuer.
 1
 
-9
+Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn der Empfänger der Kapitalleistung:
+2
+
+a)
+b)
+
+innerhalb von drei Jahren seit Auszahlung einen entsprechenden Antrag stellt; und
+dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Wohnsitzstaates beiliegt, wonach diese von der
+Kapitalleistung Kenntnis genommen hat und der Empfänger der Kapitalleistung eine im Sinne des Doppelbesteuerungsabkommens mit
+der Schweiz dort ansässige Person ist.
+
+Art. 17sexies *
+
+Bezugsminima
+
+Die Quellensteuer wird bei Personen nach den Art. 86–89 StG nicht erhoben, wenn die Bruttoeinkünfte unter den in Ziff. 4 des Anhangs zur Verordnung des EFD über die Quellensteuer bei der direkten Bundessteuer vom
+11. April 2018 festgelegten Beträgen liegen.
+1
+
+Art. 17septies *
+
+Meldepflicht der Arbeitgeber (Art. 92 Abs. 1 StG)
+
+Arbeitgeber haben die Beschäftigung von Personen, die nach Art. 80 oder
+85 StG quellensteuerpflichtig sind, der zuständigen Steuerbehörde innert
+acht Tagen ab Stellenantritt mittels dem hierfür vorgesehenen Formular zu
+melden.
+1
+
+11
 
 640.011
 
 Kanton Appenzell Innerrhoden
 
-Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
+Übermittelt der Arbeitgeber die Quellensteuerabrechnung elektronisch, so
+kann er Neuanstellungen mittels monatlicher Abrechnung melden.
 2
 
-Art. 17bis * Empfänger von Mitarbeiterbeteiligungen
-Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus gesperrten Mitarbeiteroptionen (Art. 20bis Abs. 3 StG) im Ausland wohnhaft
-sind, werden für den geldwerten Vorteil anteilsmässig nach Art. 20bis Abs. 4
-StG steuerpflichtig.
+Arbeitnehmer müssen dem Arbeitgeber Änderungen von Sachverhalten
+melden, die für die Erhebung der Quellensteuer massgebend sind. Der
+Arbeitgeber meldet die Änderungen innerhalb der Fristen nach Abs. 1 und 2
+der zuständigen Steuerbehörde.
+3
+
+Art. 17octies *
+
+Ordentliche Veranlagung bei Vergütungen aus dem Ausland
+
+Erhält eine steuerpflichtige Person die Vergütungen von einem nicht in der
+Schweiz ansässigen Schuldner der steuerbaren Leistung, so wird sie im ordentlichen Verfahren veranlagt.
 1
 
-Die Steuer für Staat, Bezirk und Gemeinde beträgt 18 Prozent des geldwerten Vorteils.
 2
 
-Art. 17ter * Meldepflicht der Arbeitgeber (Art. 92 Abs. 1 StG)
-Arbeitgeber haben die Beschäftigung von Personen, die nach Art. 80 und
-85 StG quellensteuerpflichtig sind, der zuständigen Bezugsbehörde innert
-acht Tagen ab Stellenantritt mittels dem hierfür vorgesehenen Formular zu
-melden
-1
+Sie wird jedoch in der Schweiz an der Quelle besteuert, wenn:
+
+a)
+b)
+c)
+
+die Vergütung der Leistung von einer in der Schweiz gelegenen
+Betriebsstätte oder festen Einrichtung des Arbeitgebers getragen
+wird;
+eine Arbeitnehmerentsendung unter verbundenen Gesellschaften
+vorliegt und die Gesellschaft mit Sitz in der Schweiz als faktischer
+Arbeitgeber zu qualifizieren ist; oder
+ein ausländischer Personalverleiher im Widerspruch zu Art. 12 Abs. 2
+des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989 Personal an
+einen Einsatzbetrieb in der Schweiz verleiht und die Vergütung der
+Leistung von diesem Einsatzbetrieb getragen wird.
 
 Art. 18 *
 
 Bezugsprovision (Art. 92 Abs. 3 StG)
 
 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine
-Bezugsprovision von 3% des abgelieferten Steuerbetrags.
+Bezugsprovision von 2% des gesamten Steuerbetrags. Art. 92 Abs. 3bis Satz
+2 und Abs. 3ter StG bleiben vorbehalten. *
 1
 
 Art. 19
 
-Anlagekosten (Art. 107 StG)
+Anlagekosten (Art. 107 f. StG) *
 
 Bei Liegenschaften, die früher aus dem Geschäfts- in das Privatvermögen
 überführt worden sind, ist der Überführungswert gemäss Art. 7 StV zuzüglich
 die späteren wertvermehrenden Aufwendungen als Anlagekosten anrechenbar.
 1
 
+12
+
+Kanton Appenzell Innerrhoden
 Art. 20
+
+640.011
 
 Steuerbehörde (Art. 120 StG)
 
@@ -583,19 +704,12 @@ Die kantonale Steuerverwaltung bezeichnet die Zuständigkeiten in den einzelnen 
 Die kantonale Steuerverwaltung führt insbesondere:
 
 a)
-
-10
+b)
+c)
 
 die notwendigen Register mit den Stammdaten aller Steuerpflichtigen
 und den übrigen für die Steuererhebung notwendigen Daten in Form
 von Karteien oder elektronischen Datenbanken;
-
-Kanton Appenzell Innerrhoden
-b)
-c)
-
-640.011
-
 führt ein Dossier für jeden Steuerpflichtigen mit den Unterlagen für
 die Veranlagung;
 Listen über die veranlagten und offenen Fälle.
@@ -633,8 +747,12 @@ die Erbschaftsämter: die Verfügungen von Todes wegen;
 Gerichte und alle Amtsstellen von Staat und Bezirken: Tatsachen, die
 Anlass für die Einleitung eines Nachsteuerverfahrens sein können.
 
+13
+
+640.011
 Art. 22
 
+Kanton Appenzell Innerrhoden
 Rückerstattung des Kirchensteueranteils (Art. 148 Abs. 3 StG)
 
 Gehört der Steuerpflichtige keiner staatlich anerkannten Kirchgemeinde an,
@@ -648,15 +766,11 @@ Art. 23
 
 Nachsteuerzins (Art. 153 StG)
 
-Auf der Nachsteuer werden ab Fälligkeitstermin der nicht erhobenen Steuern Ausgleichszinsen geschuldet.
+Auf der Nachsteuer werden ab Fälligkeitstermin (Art. 53 StV) der nicht erhobenen Steuern Verzugszinsen geschuldet. *
 1
 
-11
-
-640.011
 Art. 24
 
-Kanton Appenzell Innerrhoden
 Inventarpflicht (Art. 156 StG)
 
 Die Inventarbehörde entscheidet nach dem Tod eines Steuerpflichtigen
@@ -693,7 +807,12 @@ stehenden minderjährigen Kinder nach Bestand und Wert am Todestag aufgenommen.
 Tatsachen, die für die Veranlagung von Bedeutung sind, werden festgestellt und im Inventar vorgemerkt.
 2
 
+14
+
+Kanton Appenzell Innerrhoden
 Art. 26
+
+640.011
 
 Inventarverfahren
 a) Sicherung der Inventaraufnahme
@@ -714,19 +833,12 @@ und die Willensvollstrecker sind verpflichtet:
 1
 
 a)
-
-12
+b)
+c)
 
 über alle Verhältnisse, die für die Feststellung der Steuerfaktoren des
 Erblassers von Bedeutung sein können, wahrheitsgemäss Auskunft
 zu erteilen;
-
-Kanton Appenzell Innerrhoden
-b)
-c)
-
-640.011
-
 alle Bücher, Urkunden, Ausweise und Aufzeichnungen, die über den
 Nachlass Aufschluss verschaffen können, vorzuweisen;
 alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser zur
@@ -755,6 +867,12 @@ oder denen gegenüber der Erblasser geldwerte Rechte oder Ansprüche hatte, sind
 schriftlich alle damit zusammenhängenden Auskünfte zu erteilen.
 1
 
+15
+
+640.011
+
+Kanton Appenzell Innerrhoden
+
 Stehen der Erfüllung dieser Auskunftspflicht wichtige Gründe entgegen,
 kann der Dritte die verlangten Angaben direkt der Inventarbehörde machen.
 2
@@ -777,12 +895,8 @@ Die von dieser erstellten Inventare sind der Steuerverwaltung umgehend zur
 Kontrolle zuzustellen. *
 2
 
-13
-
-640.011
 Art. 30
 
-Kanton Appenzell Innerrhoden
 Zinsen und Bezugsuntergrenze (Art. 160 StG)
 
 Die Standeskommission setzt periodisch die Sätze für den Ausgleichs- und
@@ -807,6 +921,8 @@ f)
 g)
 h)
 
+16
+
 elektronische oder Papierkopien, pro Stück
 Fr. 1.--;
 Mahnung (Art. 160 StG, Art. 53 Abs. 7 StVO)
@@ -827,6 +943,9 @@ Fr. 30.--;
 Ausstellen individueller Bestätigungen der Steuerbehörden
 nach Aufwand, mindestens Fr. 30.--.
 
+640.011
+
+Kanton Appenzell Innerrhoden
 Art. 31
 
 Inkrafttreten
@@ -844,11 +963,6 @@ Abschreibungsansätze (Art. 9 StKB zum StG)
 Es gelten folgende Sätze für Normalabschreibungen, Zuschläge für Überabschreibungen und Endwerte:
 1
 
-14
-
-640.011
-
-Kanton Appenzell Innerrhoden
 Gegenstand
 
 Normalabschreibung Zuschlag in % der
@@ -933,6 +1047,29 @@ Hochregallager und
 
 -
 
+Wohnhäuser:
+
+Geschäftshäuser,
+Büro- und Ladengebäude
+
+Gebäude des Gastgewerbes und der Hotellerie
+
+Fabrik- und Gewerbegebäude, Lagerhäuser, Werkstätten, Garagen, Silogebäude
+
+17
+
+640.011
+
+Kanton Appenzell Innerrhoden
+
+Gegenstand
+
+Normalabschreibung Zuschlag in % der
+in % des Buchwertes Überabschreibung
+
+Endwerte in % des
+Steuerwertes
+
 Fahrnisbauten auf
 fremdem Grund und
 Boden; Tank- und
@@ -957,39 +1094,11 @@ Apparate, Maschinen;
 Transportmittel ohne
 Motor
 
+30
+
 02)
 
 -
-
-Wohnhäuser:
-
-Geschäftshäuser,
-Büro- und Ladengebäude
-
-Gebäude des Gastgewerbes und der Hotellerie
-
-Fabrik- und Gewerbegebäude, Lagerhäuser, Werkstätten, Garagen, Silogebäude
-
-30
-
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-2)
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-1)
-
-15
-
-640.011
-Gegenstand
-
-Kanton Appenzell Innerrhoden
-Normalabschreibung Zuschlag in % der
-in % des Buchwertes Überabschreibung
-
-Endwerte in % des
-Steuerwertes
 
 Motor- und Elektrofahr- 45
 zeuge; Maschinen, die
@@ -1016,6 +1125,25 @@ Der höhere Abschreibungssatz für Gebäude allein setzt voraus, dass Gebäude u
 können in diesem Fall steuerlich keine Abschreibungen vorgenommen werden.
 2
 
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+2)
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+3)
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+4)
+Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
+werden.
+1)
+
+18
+
+Kanton Appenzell Innerrhoden
+
+640.011
+
 Der Satz für Gebäude und Land zusammen ist anzuwenden, wenn Gebäude und Land von Beginn an zusammen bilanziert werden. Es darf jedoch
 nicht unter den wirklichen Wert des Landes abgeschrieben werden.
 3
@@ -1029,14 +1157,7 @@ Für Spezialanlagen und für die Landwirtschaft gelten die von der Eidg.
 Steuerverwaltung erlassenen Richtlinien.
 5
 
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-4)
-Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben
-werden.
-3)
-
-16
+19
 
 640.011
 
@@ -1305,7 +1426,458 @@ eingefügt
 
 2020-8
 
-17
+17.11.2020
+
+01.01.2021
+
+Art. 1
+
+Titel geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 1bis Abs. 1
+
+aufgehoben
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 1bis Abs. 3
+
+aufgehoben
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 2 Abs. 3
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 7 Abs. 1
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 12bis Abs. 1
+
+geändert
+
+2020-56
+
+20
+
+640.011
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+17.11.2020
+
+01.01.2021
+
+Art. 12bis Abs. 1bis
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 12bis Abs. 2
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 13
+
+Titel geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 13 Abs. 1
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 13 Abs. 2
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 13bis
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 14bis
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15
+
+Titel geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, a)
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, b)
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, c)
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, d)
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, e)
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, f)
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, g)
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, h)
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, i)
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, j)
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, k)
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, l)
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 1, m)
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 2
+
+geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 15 Abs. 4
+
+aufgehoben
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 16
+
+aufgehoben
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 17
+
+aufgehoben
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 17bis
+
+aufgehoben
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 17ter
+
+aufgehoben
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 17quater
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 17quinquies
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 17sexies
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 17septies
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 17octies
+
+eingefügt
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 18 Abs. 1
+
+geändert
+
+2020-56
+
+21
+
+640.011
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+17.11.2020
+
+01.01.2021
+
+Art. 19
+
+Titel geändert
+
+2020-56
+
+17.11.2020
+
+01.01.2021
+
+Art. 23 Abs. 1
+
+geändert
+
+2020-56
+
+22
 
 640.011
 
@@ -1342,6 +1914,16 @@ geändert
 
 -
 
+Art. 1
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+2020-56
+
 Art. 1bis
 
 12.09.2006
@@ -1351,6 +1933,26 @@ Art. 1bis
 eingefügt
 
 -
+
+Art. 1bis Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-56
+
+Art. 1bis Abs. 3
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-56
 
 Art. 2
 
@@ -1381,6 +1983,16 @@ Art. 2
 geändert
 
 -
+
+Art. 2 Abs. 3
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
 
 Art. 3 Abs. 3
 
@@ -1432,6 +2044,16 @@ Titel geändert
 
 -
 
+Art. 7 Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
 Art. 12
 
 22.06.2010
@@ -1451,6 +2073,36 @@ Art. 12bis
 eingefügt
 
 -
+
+Art. 12bis Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 12bis Abs. 1bis
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 12bis Abs. 2
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
 
 Art. 12ter
 
@@ -1482,6 +2134,66 @@ geändert
 
 -
 
+Art. 13
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+2020-56
+
+Art. 13 Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 13 Abs. 2
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 13bis
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 14bis
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 15
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+2020-56
+
 Art. 15 Abs. 1
 
 12.11.2013
@@ -1492,6 +2204,202 @@ geändert
 
 -
 
+23
+
+640.011
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 15 Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 15 Abs. 1, a)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 15 Abs. 1, b)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 15 Abs. 1, c)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 15 Abs. 1, d)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 15 Abs. 1, e)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 15 Abs. 1, f)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 15 Abs. 1, g)
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 15 Abs. 1, h)
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 15 Abs. 1, i)
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 15 Abs. 1, j)
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 15 Abs. 1, k)
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 15 Abs. 1, l)
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 15 Abs. 1, m)
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 15 Abs. 2
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 15 Abs. 4
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-56
+
+Art. 16
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-56
+
+Art. 17
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-56
+
 Art. 17bis
 
 05.02.2013
@@ -1501,6 +2409,16 @@ Art. 17bis
 eingefügt
 
 -
+
+Art. 17bis
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-56
 
 Art. 17ter
 
@@ -1522,6 +2440,66 @@ geändert
 
 -
 
+Art. 17ter
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-56
+
+Art. 17quater
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 17quinquies
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 17sexies
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 17septies
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
+Art. 17octies
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-56
+
 Art. 18
 
 12.11.2013
@@ -1531,6 +2509,36 @@ Art. 18
 geändert
 
 -
+
+Art. 18 Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
+
+Art. 19
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+2020-56
+
+Art. 23 Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-56
 
 Art. 24 Abs. 2, a)
 
@@ -1552,6 +2560,21 @@ geändert
 
 -
 
+24
+
+640.011
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 29 Abs. 2
 
 16.09.2014
@@ -1572,4 +2595,4 @@ eingefügt
 
 2019-23
 
-18
+25
