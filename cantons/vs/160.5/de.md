@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.5"
 title: "Gesetz über die Unvereinbarkeiten"
 lang: "de"
-version: "2016-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/1586/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/2684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18703"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Unvereinbarkeiten
 
-vom 11.02.1998 (Stand 01.07.2016)
+vom 11.02.1998 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -93,7 +93,8 @@ verordnet:
 - b) die Mitglieder des Staatsrates;
 - c) die Mitglieder der eidgenössischen Räte;
 - d) die Regierungsstatthalter und ihre Substitute;
-- e) die Mitglieder einer Gemeindebehörde.
+- e) \* die Mitglieder einer Gemeindebehörde;
+- f) \* die vollamtlichen Vertreter der Staatsanwaltschaft.
 
 ## 2.2 Unvereinbarkeiten aufgrund der Unterordnung eines Amtes unter ein anderes Amt
 
@@ -240,6 +241,8 @@ CSW RO/AGS 1998 f 21, 338 | d 22, 366
 | 11.09.2014 | 01.07.2016 | Art. 7 Abs. 1, e) | geändert | BO/Abl. 40/2014, 27/2016 |
 | 11.09.2014 | 01.07.2016 | Art. 7 Abs. 1, f) | eingefügt | BO/Abl. 40/2014, 27/2016 |
 | 11.09.2014 | 01.07.2016 | Art. 9 Abs. 1 | geändert | BO/Abl. 40/2014, 27/2016 |
+| 13.09.2019 | 01.01.2021 | Art. 9 Abs. 1, e) | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 9 Abs. 1, f) | eingefügt | RO/AGS 2020-054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -253,3 +256,5 @@ CSW RO/AGS 1998 f 21, 338 | d 22, 366
 | Art. 7 Abs. 1, e) | 11.09.2014 | 01.07.2016 | geändert | BO/Abl. 40/2014, 27/2016 |
 | Art. 7 Abs. 1, f) | 11.09.2014 | 01.07.2016 | eingefügt | BO/Abl. 40/2014, 27/2016 |
 | Art. 9 Abs. 1 | 11.09.2014 | 01.07.2016 | geändert | BO/Abl. 40/2014, 27/2016 |
+| Art. 9 Abs. 1, e) | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 9 Abs. 1, f) | 13.09.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-054 |
