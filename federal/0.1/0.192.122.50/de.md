@@ -4,417 +4,227 @@ sr: "0.192.122.50"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1504_1504_1504"
 title: "Abkommen vom 19. März 1993 zwischen dem Schweizerischen Bundesrat und dem Internationalen Komitee vom Roten Kreuz zur Festlegung der rechtlichen Stellung des Komitees in der Schweiz"
 lang: "de"
-version: "1993-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1504_1504_1504/19930319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1504_1504_1504-19930319-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1504_1504_1504/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1504_1504_1504-20210101-de-xml-5.xml"
+format: "akn"
 ---
 
 0.192.122.50
 
-Übersetzung1
+<sup></sup>AS **1993** 1504
 
-Abkommen
-zwischen dem Schweizerischen Bundesrat
-und dem Internationalen Komitee vom Roten Kreuz
-zur Festlegung der rechtlichen Stellung des Komitees in der Schweiz
-Abgeschlossen am 19. März 1993
-In Kraft getreten am 19. März 1993
+Übersetzung
 
-Der Schweizerische Bundesrat
-einerseits
-und das Internationale Komitee vom Roten Kreuz
-andererseits
-haben, vom Wunsche beseelt, die rechtliche Stellung des Komitees in der Schweiz
-festzulegen und zu diesem Zweck ihre Beziehungen in einem Sitzabkommen zu
-regeln, die folgenden Bestimmungen vereinbart:
+Abkommen<br>zwischen dem Schweizerischen Bundesrat<br>und dem Internationalen Komitee vom Roten Kreuz<br>zur Festlegung der rechtlichen Stellung des Komitees in der Schweiz
 
-I. Rechtsstellung, Vorrechte und Immunitäten des IKRK
-Art. 1
+Abgeschlossen am 19. März 1993 <br>In Kraft getreten am 19. März 1993
 
-Rechtspersönlichkeit
+(Stand am 1. Januar 2021)
 
-Der Schweizerische Bundesrat anerkennt die internationale Rechtspersönlichkeit
-und die Rechtsfähigkeit des Internationalen Komitees vom Roten Kreuz (nachstehend «Komitee» oder «IKRK») in der Schweiz, dessen Funktionen in den Genfer
-Konventionen von 19492 und den Zusatzprotokollen von 19773 sowie in den Statuten der Internationalen Rotkreuz und Rothalbmond-Bewegung verankert sind.
-Art. 2
+Der Schweizerische Bundesrat<br>einerseits<br>und das Internationale Komitee vom Roten Kreuz<br>andererseits
 
-Handlungsfreiheit des IKRK
+haben, vom Wunsche beseelt, die rechtliche Stellung des Komitees in der Schweiz festzulegen und zu diesem Zweck ihre Beziehungen in einem Sitzabkommen zu regeln, die folgenden Bestimmungen vereinbart:
+
+# I. Rechtsstellung, Vorrechte und Immunitäten des IKRK
+
+###### Art. 1 Rechtspersönlichkeit
+
+Der Schweizerische Bundesrat anerkennt die internationale Rechtspersönlichkeit und die Rechtsfähigkeit des Internationalen Komitees vom Roten Kreuz (nachstehend «Komitee» oder «IKRK») in der Schweiz, dessen Funktionen in den Genfer Konventionen von 1949[^1] und den Zusatzprotokollen von 1977[^2] sowie in den Statuten der Internationalen Rotkreuz und Rothalbmond-Bewegung verankert sind.
+
+###### Art. 2 Handlungsfreiheit des IKRK
 
 Der Schweizerische Bundesrat gewährleistet die Unabhängigkeit und die Handlungsfreiheit des IKRK.
-Art. 3
 
-Unverletzbarkeit der Räumlichkeiten
+###### Art. 3 Unverletzbarkeit der Räumlichkeiten
 
-Die Gebäude oder Gebäudeteile und das anliegende Gelände, die, wer immer ihr
-Eigentümer ist, vom IKRK für seine eigenen Zwecke benützt werden, sind unverletzbar. Kein Vertreter schweizerischer Behörden darf sie ohne ausdrückliche Zustimmung des Komitees betreten. Nur der Präsident oder die von ihm gehörig ermächtigte Person ist befugt, auf diese Unverletzbarkeit zu verzichten.
-AS 1993 1504
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
-SR 0.518.12, 0.518.23, 0.518.42/.51
-3
-SR 0.518.521/.522
+Die Gebäude oder Gebäudeteile und das anliegende Gelände, die, wer immer ihr Eigentümer ist, vom IKRK für seine eigenen Zwecke benützt werden, sind unverletzbar. Kein Vertreter schweizerischer Behörden darf sie ohne ausdrückliche Zustimmung des Komitees betreten. Nur der Präsident oder die von ihm gehörig ermächtigte Person ist befugt, auf diese Unverletzbarkeit zu verzichten.
 
-1
+###### Art. 4 Unverletzbarkeit der Archive
 
-0.192.122.50
-Art. 4
+Die Archive des IKRK und, ganz allgemein, alle diesem gehörenden oder in dessen Besitz befindlichen Dokumente und Datenträger sind jederzeit und wo immer sie sich befinden unverletzbar. Diese Unverletzbarkeit erstreckt sich auf die Archive, Dokumente und Daten des IKRK sowie auf die Dokumente und Daten, die dem IKRK im Rahmen seines humanitären Auftrags anvertraut werden oder für die das IKRK verantwortlich ist, unabhängig von ihrer Form (physisch oder digital), einschliesslich Datenbanken, und unabhängig von der natürlichen oder juristischen Person, die im Namen des IKRK darüber verfügt, sie hostet oder bearbeitet.[^3]
 
-Internationale Organisationen
+###### Art. 4a[^4] Nichtoffenlegungsprivileg
 
-Unverletzbarkeit der Archive
+Der Bund verpflichtet sich, die ihm vom IKRK übermittelten Dokumente und Mitteilungen sowie den Inhalt seiner Mitteilungen an das IKRK, einschliesslich der damit verbundenen Berichte und Arbeitsdokumente, vertraulich zu behandeln. Dies bedeutet, dass ihr Inhalt nur dem beabsichtigten Empfänger offenbart und ihre Offenlegung oder ihre Verwendung in Gerichts- und Verwaltungsverfahren nicht ohne die vorherige schriftliche Zustimmung des IKRK gestattet werden darf.
 
-Die Archive des IKRK und, ganz allgemein, alle diesem gehörenden oder in dessen
-Besitz befindlichen Dokumente und Datenträger sind jederzeit und wo immer sie
-sich befinden unverletzbar.
-Art. 5
+###### Art. 5 Befreiung von der Gerichtsbarkeit und der Vollstreckung
 
-Befreiung von der Gerichtsbarkeit und der Vollstreckung
+<sup>1.</sup>
 
-1. Das IKRK geniesst im Rahmen seiner Tätigkeit Befreiung von der Gerichtsbarkeit und der Vollstreckung, ausser in folgenden Fällen:
-a)
+Das IKRK geniesst im Rahmen seiner Tätigkeit Befreiung von der Gerichtsbarkeit und der Vollstreckung, ausser in folgenden Fällen:
 
-soweit diese Befreiung im Einzelfall ausdrücklich vom Präsidenten des
-IKRK oder von der vom Präsidenten gehörig ermächtigten Person aufgehoben worden ist;
+- a) soweit diese Befreiung im Einzelfall ausdrücklich vom Präsidenten des IKRKoder von der vom Präsidenten gehörig ermächtigten Person aufgehoben worden ist;
+- b) im Falle einer gegen das IKRK angestrengten zivilrechtlichen Haftungsklage wegen eines Schadens, der durch irgendein jenem gehörendes oder für es betriebenes Fahrzeug verursacht wurde;
+- c) im Falle einer Streitigkeit zwischen dem Komitee und seinen Mitarbeitern oder ehemaligen Mitarbeitern bzw. deren Rechtsnachfolgern in Angelegenheiten der Dienstverhältnisse;
+- d) im Falle einer durch gerichtliche Entscheidung angeordneten Pfändung von Gehältern, Löhnen und sonstigen Bezügen, welche das IKRKeinem Mitglied des Personals schuldet;
+- e) im Falle einer Streitigkeit zwischen dem IKRKund der in Artikel 10 Absatz 1 des vorliegenden Abkommens vorgesehenen Pensionskasse oder Fürsorgeeinrichtung;
+- f) im Falle einer Widerklage, die in direktem Zusammenhang mit einer durch das IKRKerhobenen Hauptklage steht,
+- g) im Falle der Vollstreckung eines in Anwendung von Artikel 22 des vorliegenden Abkommens getroffenen Schiedsspruchs.
 
-b)
+<sup>2.</sup> Die Gebäude oder Gebäudeteile, das anliegende Gelände sowie die beweglichen Vermögenswerte, die Eigentum des IKRKsind oder vom Komitee für seine Zwecke verwendet werden, dürfen, unabhängig davon, wo sie sich befinden und wer sie im Besitz hat, Gegenstand keiner Zwangsvollstreckungsmassnahme, Enteignung oder Requisition sein.
 
-im Falle einer gegen das IKRK angestrengten zivilrechtlichen Haftungsklage
-wegen eines Schadens, der durch irgendein jenem gehörendes oder für es
-betriebenes Fahrzeug verursacht wurde;
+###### Art. 6 Steuerliche Behandlung
 
-c)
+<sup>1.</sup> Das IKRK**,**seine Guthaben, Einkünfte und anderen Vermögenswerte sind von den direkten Steuern des Bundes, der Kantone und der Gemeinden befreit. Für Liegenschaften und ihren Ertrag gilt diese Befreiung jedoch nur, soweit die Liegenschaften Eigentum des Komitees sind und von dessen Dienststellen benützt werden.
 
-im Falle einer Streitigkeit zwischen dem Komitee und seinen Mitarbeitern
-oder ehemaligen Mitarbeitern bzw. deren Rechtsnachfolgern in Angelegenheiten der Dienstverhältnisse;
+<sup>2.</sup> Das IKRK ist von indirekten Steuern des Bundes, der Kantone und der Gemeinden befreit. Es ist insbesondere für alle Bezüge von Gegenständen und Dienstleistungen in der Schweiz von steuerpflichtigen Personen sowie für alle Bezüge von Dienstleistungen, die der Bezugsteuer unterliegen, von der Mehrwertsteuer (MWST) befreit, wenn sie ausschliesslich für den eigenen amtlichen Gebrauch bestimmt sind.[^5]
 
-d)
+<sup>3.</sup> Das IKRKist von allen Gebühren des Bundes, der Kantone und der Gemeinden befreit, soweit diese nicht als Vergütung für bestimmte Dienstleistungen erhoben werden.
 
-im Falle einer durch gerichtliche Entscheidung angeordneten Pfändung von
-Gehältern, Löhnen und sonstigen Bezügen, welche das IKRK einem Mitglied des Personals schuldet;
+<sup>4.</sup> Die MWST-Befreiung wird auf Antrag des IKRK durch Steuerentlastung an der Quelle gewährt, ausnahmsweise auf dem Wege der Rückerstattung gemäss der schweizerischen Gesetzgebung.[^6]
 
-e)
+###### Art. 7 Zollbehandlung
 
-im Falle einer Streitigkeit zwischen dem IKRK und der in Artikel 10 Absatz
-1 des vorliegenden Abkommens vorgesehenen Pensionskasse oder Fürsorgeeinrichtung;
+Die zollamtliche Behandlung der für den amtlichen Gebrauch des IKRK bestimmten Gegenstände erfolgt gemäss der Verordnung vom 13. November 1985[^7] über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten.
 
-f)
+###### Art. 8 Freie Verfügung über Guthaben
 
-im Falle einer Widerklage, die in direktem Zusammenhang mit einer durch
-das IKRK erhobenen Hauptklage steht,
+Das Komitee kann jede Art von Guthaben, Gold sowie jede Art von Devisen, Bargeld und andern beweglichen Werten in Empfang nehmen, verwahren, konvertieren und transferieren und darüber sowohl in der Schweiz als auch in seinen Beziehungen zum Ausland frei verfügen.
 
-g)
+###### Art. 9 Mitteilungen
 
-im Falle der Vollstreckung eines in Anwendung von Artikel 22 des vorliegenden Abkommens getroffenen Schiedsspruchs.
+<sup>1.</sup> Das IKRK geniesst für seine amtlichen Mitteilungen eine mindestens ebenso günstige Behandlung, wie sie den internationalen Organisationen in der Schweiz zugesichert ist, soweit es mit dem Internationalen Fernmeldevertrag vom 6. November 1982[^8] vereinbar ist.
 
-2. Die Gebäude oder Gebäudeteile, das anliegende Gelände sowie die beweglichen
-Vermögenswerte, die Eigentum des IKRK sind oder vom Komitee für seine Zwecke
-verwendet werden, dürfen, unabhängig davon, wo sie sich befinden und wer sie im
-Besitz hat, Gegenstand keiner Zwangsvollstreckungsmassnahme, Enteignung oder
-Requisition sein.
-Art. 6
+<sup>2.</sup> Das IKRK hat das Recht, seine Korrespondenz, einschliesslich Datenträger, durch gebührend ausgewiesene Kuriere oder gebührend identifizierbares Kuriergepäck zu verschicken und zu empfangen, welche die gleichen Vorrechte und Immunitäten geniessen wie die diplomatischen Kuriere und das diplomatische Kuriergepäck.
 
-Steuerliche Behandlung
+<sup>3.</sup> Die amtliche Korrespondenz und die übrigen amtlichen Mitteilungen des IKRK**,**die ordnungsgemäss als solche gekennzeichnet sind, dürfen keiner Zensur unterworfen werden.
 
-1. Das IKRK, seine Guthaben, Einkünfte und anderen Vermögenswerte sind von
-den direkten Steuern des Bundes, der Kantone und der Gemeinden befreit. Für
-Liegenschaften und ihren Ertrag gilt diese Befreiung jedoch nur, soweit die Liegenschaften Eigentum des Komitees sind und von dessen Dienststellen benützt werden.
-2. Das IKRK ist von den indirekten Steuern des Bundes, der Kantone und der
-Gemeinden befreit. Bei der eidgenössischen Warenumsatzsteuer gilt die Befreiung
-nur für Bezüge, die für den amtlichen Gebrauch des Komitees erfolgen, und wenn
+<sup>4.</sup> Das IKRK hat das Recht, alle ihm angemessen erscheinenden Kommunikationsmittel zu benutzen und seine Mitteilungen zu kodieren, zu chiffrieren oder zu verschlüsseln. Das IKRK hat insbesondere das Recht, alle Arten von Kommunikationsgeräten in seinen Räumlichkeiten zu installieren und mobile Geräte, einschliesslich Satelliten- und Geolokalisierungsgeräte, innerhalb des Staatsgebiets zu benutzen. Anlagen, Kommunikationseinrichtungen und mobile Geräte sind so zu installieren und zu betreiben, dass weder Personen noch Sachen gefährdet und der Fernmeldeverkehr und der Rundfunk nicht gestört werden. Die gesetzlichen Verpflichtungen im Zusammenhang mit der Nutzung des Funkfrequenzspektrums, insbesondere die vorherige Einholung technischer Genehmigungen für bestimmte Anlagen, Kommunikationseinrichtungen und mobile Geräte, bleiben vorbehalten.[^9]
 
-2
+###### Art. 10 Pensionskasse
 
-Rechtliche Stellung des Komitees in der Schweiz –
-Abk. mit dem IKRK
+<sup>1.</sup> Jede vom IKRK geschaffene, zugunsten des Präsidenten, der Komiteemitglieder oder der Mitarbeiter des IKRK offiziell wirkende Pensionskasse oder Fürsorgeeinrichtung mit oder ohne Rechtspersönlichkeit geniesst hinsichtlich ihrer beweglichen Werte die gleichen Befreiungen, Vorrechte und Immunitäten wie das IKRK.
 
-0.192.122.50
+<sup>2.</sup> Die Fonds und Stiftungen mit oder ohne Rechtspersönlichkeit, die unter der Aufsicht des IKRK verwaltet werden und dessen amtlichen Zwecken dienen, geniessen hinsichtlich ihrer beweglichen Werte die gleichen Befreiungen, Vorrechte und Immunitäten wie das IKRK. Die nach dem Inkrafttreten des vorliegenden Abkommens geschaffenen Fonds werden unter Vorbehalt der Zustimmung der zuständigen Bundesbehörden die gleichen Vorrechte und Immunitäten geniessen.
 
-der Rechnungsbetrag für ein und denselben Bezug fünfhundert Schweizerfranken
-übersteigt.
-3. Das IKRK ist von allen Gebühren des Bundes, der Kantone und der Gemeinden
-befreit, soweit diese nicht als Vergütung für bestimmte Dienstleistungen erhoben
-werden.
-4. Die erwähnten Befreiungen sind gegebenenfalls auf Antrag des IKRK im Wege
-der Rückerstattung zu erwirken, nach einem Verfahren, das vom IKRK und den
-zuständigen schweizerischen Behörden zu vereinbaren ist.
-Art. 7
+# II. Vorrechte und Immunitäten<br>für Personen in offizieller Eigenschaft beim IKRK
 
-Zollbehandlung
+###### Art. 11 Vorrechte und Immunitäten für den Präsidenten<br>und die Komiteemitglieder sowie für die Mitarbeiter<br>und die Sachverständigen des IKRK
 
-Die zollamtliche Behandlung der für den amtlichen Gebrauch des IKRK bestimmten
-Gegenstände erfolgt gemäss der Verordnung vom 13. November 19854 über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu
-diesen Organisationen und der Sondermissionen fremder Staaten.
-Art. 8
+Der Präsident und die Komiteemitglieder sowie die Mitarbeiter und die Sachverständigen des IKRK geniessen unabhängig von ihrer Staatsangehörigkeit folgende Vorrechte und Immunitäten:
 
-Freie Verfügung über Guthaben
+- a) Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Auftrages, hinsichtlich der von ihnen bei der Wahrnehmung ihrer Aufgaben vorgenommenen Handlungen, einschliesslich ihrer mündlichen und schriftlichen Äusserungen;
+- b) Unverletzbarkeit aller ihrer Schriftstücke und Urkunden;
+- c)[^10] Immunität von der Festnahme oder von Haft für die bei der Wahrnehmung ihrer Aufgaben vorgenommenen Handlungen;
+- d)[^11] Befreiung von der Pflicht, in Straf-, Zivil- und Verwaltungsverfahren Zeugenaussagen über Angelegenheiten, die mit der Wahrnehmung ihrer Aufgaben zusammenhängen, oder über Informationen zu machen, von denen sie im Rahmen ihrer Aufgaben Kenntnis erlangt haben, oder auf andere Weise einen Beitrag dazu zu leisten, auch nach Beendigung ihres Auftrags;
+- e)[^12] Immunität von der Beschlagnahme und der Inspektion ihres amtlichen Gepäcks.
 
-Das Komitee kann jede Art von Guthaben, Gold sowie jede Art von Devisen, Bargeld und andern beweglichen Werten in Empfang nehmen, verwahren, konvertieren
-und transferieren und darüber sowohl in der Schweiz als auch in seinen Beziehungen
-zum Ausland frei verfügen.
-Art. 9
+###### Art. 12 Vorrechte und Immunitäten für nicht-schweizerische Mitarbeiter
 
-Mitteilungen
+Zu den in Artikel 11 erwähnten Vorrechten und Immunitäten hinzu geniessen die Mitarbeiter des IKRK, welche die schweizerische Staatsangehörigkeit nicht besitzen, folgende Vorrechte und Immunitäten:
 
-1. Das IKRK geniesst für seine amtlichen Mitteilungen eine mindestens ebenso
-günstige Behandlung, wie sie den internationalen Organisationen in der Schweiz
-zugesichert ist, soweit es mit dem Internationalen Fernmeldevertrag vom 6. November 19825 vereinbar ist.
-2. Das IKRK hat das Recht, seine Korrespondenz, einschliesslich Datenträger,
-durch gebührend ausgewiesene Kuriere oder gebührend identifizierbares Kuriergepäck zu verschicken und zu empfangen, welche die gleichen Vorrechte und
-Immunitäten geniessen wie die diplomatischen Kuriere und das diplomatische
-Kuriergepäck.
-3. Die amtliche Korrespondenz und die übrigen amtlichen Mitteilungen des IKRK,
-die ordnungsgemäss als solche gekennzeichnet sind, dürfen keiner Zensur unterworfen werden.
-4. Der Betrieb von Fernmeldeeinrichtungen muss, was den technischen Bereich
-betrifft, mit den schweizerischen PTT-Betrieben koordiniert werden.
+- a) Befreiung von jeder Verpflichtung zu nationalen Dienstleistungen in der Schweiz;
+- b) wie auch ihre Ehegatten und die von ihnen unterhaltenen Familienmitglieder: Nichtunterstellung unter die die Einwanderung einschränkenden Bestimmungen und die Formalitäten zur Ausländerregistrierung;
+- c) in bezug auf die Erleichterungen im Geldwechsl und in der Überführung ihrer Guthaben in die Schweiz und ins Ausland Genuss der gleichen Vorrechte, wie sie den Beamten der internationalen Organisationen zuerkannt werden;
+- d) wie auch die von ihnen unterhaltenden Mitglieder ihrer Familie und ihre Hausangestellten: Genuss derselben Erleichterungen in bezug auf die Rückkehr in ihre Heimat wie die Beamten der internationalen Organisationen;
+- e)[^13] ...
 
-4
-5
+###### Art. 12a[^14] Soziale Sicherheit
 
-SR 631.145.0
-SR 0.784.16. Sowie die Konstitution und die Konvention der Internationalen Fernmeldeunion vom 22. Dez. 1992 (SR 0.784.01/02).
+- 1. Mitarbeiter des IKRK, die unmittelbar vor Beginn ihrer Tätigkeit für das IKRK dem schweizerischen Sozialversicherungssystem angeschlossen waren, bleiben unabhängig von ihrer Staatsangehörigkeit während der gesamten Dauer ihrer Tätigkeit für das IKRK obligatorisch in der Alters- und Hinterlassenenversicherung, der Invalidenversicherung, der Arbeitslosenversicherung, der Erwerbsersatzordnung und der obligatorischen beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge versichert, unabhängig von ihrem Einsatzort in der Schweiz oder im Ausland.
+- 2. Mitarbeiter des IKRK, die unmittelbar vor Beginn ihrer Tätigkeit für das IKRK nicht dem Schweizer Sozialversicherungssystem angeschlossen waren, sind unabhängig von ihrer Staatsangehörigkeit während der gesamten Dauer ihrer Tätigkeit für das IKRK nicht der schweizerischen Gesetzgebung über die Alters- und Hinterlassenenversicherung, die Invalidenversicherung, die Arbeitslosenversicherung und die Erwerbsersatzordnung unterstellt, unabhängig von ihrem Einsatzort in der Schweiz oder im Ausland. Sie sind durch das Vorsorgesystem des IKRK gedeckt. Sie unterstehen der obligatorischen beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^15] in Abweichung von Artikel 5 Absatz 1 BVG und sind bei der Pensionskasse des IKRK versichert.
+- 3. Alle Mitarbeiter des IKRK, die am Hauptsitz des IKRK tätig sind, unterstehen unabhängig von ihrer Staatsangehörigkeit der schweizerischen Gesetzgebung über die obligatorische Kranken- und Unfallversicherung. Sofern sie durch das IKRK gegen die Risiken von Krankheit und Unfall versichert sind, sind sie der obligatorischen Kranken- und Unfallversicherung nicht mehr unterstellt, sobald sie im Auftrag des IKRK ins Ausland versetzt werden, auch wenn sie ihren Wohnsitz in der Schweiz beibehalten. Das gleiche gilt auch für nicht erwerbstätige Familienmitglieder, die Mitarbeiter des IKRK ins Ausland begleiten.
+- 4. Personen, die im Sinne von Artikel 20 der Gaststaatverordnung vom 7. Dezember 2007[^16] berechtigt sind, Mitarbeiter des IKRK zu begleiten, kommen nicht in den Genuss der in den Absätzen 1 und 2 dieses Artikels vorgesehenen Sozialversicherungsregelungen.
 
-3
+###### Art. 13 Ausnahmen von der Befreiung von Gerichtsbarkeit<br>und Vollstreckung
 
-0.192.122.50
-Art. 10
+Die in Artikel 11 des vorliegenden Abkommens erwähnten Personen geniessen keine Befreiung von der Gerichtsbarkeit, falls wegen eines Schadens, den ein ihnen gehörendes oder von ihnen gelenktes Fahrzeug verursacht hat, gegen sie eine Haftpflichtklage eingereicht wird oder Strassenverkehrsvorschriften des Bundes verletzt werden, sofern letzteres mit einer Ordnungsbusse geahndet werden kann.
 
-Internationale Organisationen
+###### Art. 14 Militärdienst der schweizerischen Mitarbeiter
 
-Pensionskasse
+<sup>1.</sup> Schweizerischen Mitarbeitern, die am Sitz des IKRK leitende Funktionen ausüben, kann eine beschränkte Anzahl von Militärurlauben (Auslandurlaube) gewährt werden; die solchermassen Beurlaubten sind von den Instruktionsdiensten, den Inspektionen und den vorgeschriebenen Schiessübungen befreit.
 
-1. Jede vom IKRK geschaffene, zugunsten des Präsidenten, der Komiteemitglieder
-oder der Mitarbeiter des IKRK offiziell wirkende Pensionskasse oder Fürsorgeeinrichtung mit oder ohne Rechtspersönlichkeit geniesst hinsichtlich ihrer beweglichen
-Werte die gleichen Befreiungen, Vorrechte und Immunitäten wie das IKRK.
-2. Die Fonds und Stiftungen mit oder ohne Rechtspersönlichkeit, die unter der
-Aufsicht des IKRK verwaltet werden und dessen amtlichen Zwecken dienen, geniessen hinsichtlich ihrer beweglichen Werte die gleichen Befreiungen, Vorrechte und
-Immunitäten wie das IKRK. Die nach dem Inkrafttreten des vorliegenden Abkommens geschaffenen Fonds werden unter Vorbehalt der Zustimmung der zuständigen
-Bundesbehörden die gleichen Vorrechte und Immunitäten geniessen.
+<sup>2.</sup> Für die andern schweizerischen Mitarbeiter des IKRKkönnen die vom Interessierten gebührend begründeten und gegengezeichneten Gesuche um Befreiung vom Instruktionsdienst oder dienstliche Umtellung vom IKRK dem Eidgenössischen Departement für auswärtige Angelegenheiten zur Weiterleitung ans Eidgenössische Militärdepartement unterbreitet werden, welches sie wohlwollend prüft.
 
-II. Vorrechte und Immunitäten
-für Personen in offizieller Eigenschaft beim IKRK
-Art. 11
+<sup>3.</sup> Schliesslich wird den Mitarbeitern des IKRKeine beschränkte Anzahl von Befreiungen vom Aktivdienst gewährt werden, im Hinblick auf die Fortsetzung der Tätigkeit der Institution sogar in Mobilisationszeiten.
 
-Vorrechte und Immunitäten für den Präsidenten
-und die Komiteemitglieder sowie für die Mitarbeiter
-und die Sachverständigen des IKRK
+###### Art. 15 Gegenstand der Immunitäten
 
-Der Präsident und die Komiteemitglieder sowie die Mitarbeiter und die Sachverständigen des IKRK geniessen unabhängig von ihrer Staatsangehörigkeit folgende
-Vorrechte und Immunitäten:
-a)
+<sup>1.</sup> Die im vorliegenden Abkommen vorgesehenen Vorrechte und Immunitäten werden nicht eingeräumt, um den davon Begünstigten persönliche Vorteile zu verschaffen. Sie sind einzig und allein vorgesehen, um die freie Abwicklung der Tätigkeit des IKRK und die volle Unabhängigkeit der betreffenden Personen in der Ausübung ihrer Funktionen unter allen Umständen zu gewährleisten.
 
-Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Auftrages,
-hinsichtlich der von ihnen bei der Wahrnehmung ihrer Aufgaben vorgenommenen Handlungen, einschliesslich ihrer mündlichen und schriftlichen
-Äusserungen;
+<sup>2.</sup> Der Präsident des IKRKmuss die Immunität eines Mitarbeiters oder eines Sachverständigen aufheben, wenn er der Auffassung ist, dass diese Immunität den normalen Gang der Rechtspflege hindert, und wenn die Aufhebung möglich ist, ohne dass dadurch die Interessen des IKRKbetroffen werden. Die Versammlung des Komitees ist befugt, die Aufhebung der Immunität des Präsidenten oder der Immunität der Mitglieder auszusprechen.
 
-b)
+###### Art. 16 Einreise, Aufenthalt und Ausreise
 
-Unverletzbarkeit aller ihrer Schriftstücke und Urkunden.
+Die schweizerischen Behörden treffen alle zweckdienlichen Massnahmen, um die Einreise in die Schweiz, die Ausreise und den Aufenthalt aller Personen, ohne Rücksicht auf ihre Staatsangehörigkeit, zu erleichtern, die in amtlicher Eigenschaft zum IKRKberufen werden.
 
-Art. 12
+###### Art. 17 Legitimationskarten
 
-Vorrechte und Immunitäten für nicht-schweizerische Mitarbeiter
+<sup>1.</sup> Das Eidgenössische Departement für auswärtige Angelegenheiten übergibt dem IKRK zuhanden des Präsidenten, der Komiteemitglieder und der Mitarbeiter je eine mit der Photographie des Inhabers versehene Legitimationskarte. Diese vom Eidgenössischen Departement für auswärtige Angelegenheiten und vom IKRKbeglaubigte Karte dient dem Inhaber zur Legitimation gegenüber allen Behörden des Bundes, der Kantone und der Gemeinden.
 
-Zu den in Artikel 11 erwähnten Vorrechten und Immunitäten hinzu geniessen die
-Mitarbeiter des IKRK, welche die schweizerische Staatsangehörigkeit nicht besitzen,
-folgende Vorrechte und Immunitäten:
+<sup>2.</sup> Das IKRK übergibt dem Eidgenössischen Departement für auswärtige Angelegenheiten regelmässig je eine Liste der Komiteemitglieder und der dem Sitz des IKRK dauerhaft zugewiesenen Mitarbeiter der Organisation. Das IKRKführt das Geburtsdatum, die Staatsangehörigkeit, den Wohnort in der Schweiz oder im Ausland und die Funktion jeder dieser Personen auf.
 
-4
+###### Art. 18 Verhinderung von Missbrauch
 
-a)
+Das IKRKund die schweizerischen Behörden werden stets zusammenarbeiten, um eine gute Handhabung der Rechtspflege zu erleichtern, die Einhaltung der Polizeivorschriften zu gewährleisten und jeden Missbrauch der im vorliegenden Abkommen vorgesehenen Vorrechte und Immunitäten zu verhindern.
 
-Befreiung von jeder Verpflichtung zu nationalen Dienstleistungen in der
-Schweiz;
-
-b)
-
-wie auch ihre Ehegatten und die von ihnen unterhaltenen Familienmitglieder: Nichtunterstellung unter die die Einwanderung einschränkenden
-Bestimmungen und die Formalitäten zur Ausländerregistrierung;
-
-c)
-
-in bezug auf die Erleichterungen im Geldwechsl und in der Überführung
-ihrer Guthaben in die Schweiz und ins Ausland Genuss der gleichen Vorrechte, wie sie den Beamten der internationalen Organisationen zuerkannt
-werden;
-
-Rechtliche Stellung des Komitees in der Schweiz –
-Abk. mit dem IKRK
-
-0.192.122.50
-
-d)
-
-wie auch die von ihnen unterhaltenden Mitglieder ihrer Familie und ihre
-Hausangestellten: Genuss derselben Erleichterungen in bezug auf die Rückkehr in ihre Heimat wie die Beamten der internationalen Organisationen;
-
-e)
-
-weiterhin Unterstellung unter das Gesetz über die Alters- und Hinterlassenenversicherung6 und weiterhin Beitragsleistungen an die AHV/IV/EO
-sowie an die Arbeitslosen- und die Unfallversicherung.
-
-Art. 13
-
-Ausnahmen von der Befreiung von Gerichtsbarkeit
-und Vollstreckung
-
-Die in Artikel 11 des vorliegenden Abkommens erwähnten Personen geniessen
-keine Befreiung von der Gerichtsbarkeit, falls wegen eines Schadens, den ein ihnen
-gehörendes oder von ihnen gelenktes Fahrzeug verursacht hat, gegen sie eine Haftpflichtklage eingereicht wird oder Strassenverkehrsvorschriften des Bundes verletzt
-werden, sofern letzteres mit einer Ordnungsbusse geahndet werden kann.
-Art. 14
-
-Militärdienst der schweizerischen Mitarbeiter
-
-1. Schweizerischen Mitarbeitern, die am Sitz des IKRK leitende Funktionen ausüben, kann eine beschränkte Anzahl von Militärurlauben (Auslandurlaube) gewährt
-werden; die solchermassen Beurlaubten sind von den Instruktionsdiensten, den
-Inspektionen und den vorgeschriebenen Schiessübungen befreit.
-2. Für die andern schweizerischen Mitarbeiter des IKRK können die vom Interessierten gebührend begründeten und gegengezeichneten Gesuche um Befreiung vom
-Instruktionsdienst oder dienstliche Umtellung vom IKRK dem Eidgenössischen
-Departement für auswärtige Angelegenheiten zur Weiterleitung ans Eidgenössische
-Militärdepartement unterbreitet werden, welches sie wohlwollend prüft.
-3. Schliesslich wird den Mitarbeitern des IKRK eine beschränkte Anzahl von
-Befreiungen vom Aktivdienst gewährt werden, im Hinblick auf die Fortsetzung der
-Tätigkeit der Institution sogar in Mobilisationszeiten.
-Art. 15
-
-Gegenstand der Immunitäten
-
-1. Die im vorliegenden Abkommen vorgesehenen Vorrechte und Immunitäten
-werden nicht eingeräumt, um den davon Begünstigten persönliche Vorteile zu verschaffen. Sie sind einzig und allein vorgesehen, um die freie Abwicklung der Tätigkeit des IKRK und die volle Unabhängigkeit der betreffenden Personen in der Ausübung ihrer Funktionen unter allen Umständen zu gewährleisten.
-2. Der Präsident des IKRK muss die Immunität eines Mitarbeiters oder eines Sachverständigen aufheben, wenn er der Auffassung ist, dass diese Immunität den normalen Gang der Rechtspflege hindert, und wenn die Aufhebung möglich ist, ohne
-dass dadurch die Interessen des IKRK betroffen werden. Die Versammlung des
-
-6
-
-SR 831.10
-
-5
-
-0.192.122.50
-
-Internationale Organisationen
-
-Komitees ist befugt, die Aufhebung der Immunität des Präsidenten oder der Immunität der Mitglieder auszusprechen.
-Art. 16
-
-Einreise, Aufenthalt und Ausreise
-
-Die schweizerischen Behörden treffen alle zweckdienlichen Massnahmen, um die
-Einreise in die Schweiz, die Ausreise und den Aufenthalt aller Personen, ohne Rücksicht auf ihre Staatsangehörigkeit, zu erleichtern, die in amtlicher Eigenschaft zum
-IKRK berufen werden.
-Art. 17
-
-Legitimationskarten
-
-1. Das Eidgenössische Departement für auswärtige Angelegenheiten übergibt dem
-IKRK zuhanden des Präsidenten, der Komiteemitglieder und der Mitarbeiter je eine
-mit der Photographie des Inhabers versehene Legitimationskarte. Diese vom Eidgenössischen Departement für auswärtige Angelegenheiten und vom IKRK beglaubigte Karte dient dem Inhaber zur Legitimation gegenüber allen Behörden des
-Bundes, der Kantone und der Gemeinden.
-2. Das IKRK übergibt dem Eidgenössischen Departement für auswärtige Angelegenheiten regelmässig je eine Liste der Komiteemitglieder und der dem Sitz des
-IKRK dauerhaft zugewiesenen Mitarbeiter der Organisation. Das IKRK führt das
-Geburtsdatum, die Staatsangehörigkeit, den Wohnort in der Schweiz oder im Ausland und die Funktion jeder dieser Personen auf.
-Art. 18
-
-Verhinderung von Missbrauch
-
-Das IKRK und die schweizerischen Behörden werden stets zusammenarbeiten, um
-eine gute Handhabung der Rechtspflege zu erleichtern, die Einhaltung der Polizeivorschriften zu gewährleisten und jeden Missbrauch der im vorliegenden Abkommen vorgesehenen Vorrechte und Immunitäten zu verhindern.
-Art. 19
-
-Streitigkeiten privater Art
+###### Art. 19 Streitigkeiten privater Art
 
 Das IKRK wird zweckdienliche Massnahmen treffen im Hinblick auf eine zufriedenstellende Beilegung
 
-6
+- a) von Streitigkeiten aus Verträgen mit dem IKRKals Partei und anderer Streitigkeiten, die sich auf eine Frage des Privatrechts beziehen;
+- b) von Streitigkeiten, in die ein Mitarbeiter des IKRK verwickelt ist, der zufolge seiner dienstlichen Stellung die Immunität geniesst, sofern diese Immunität nicht gemäss Artikel 15 aufgehoben worden ist.
 
-a)
+# III. Nichtverantwortlichkeit der Schweiz
 
-von Streitigkeiten aus Verträgen mit dem IKRK als Partei und anderer Streitigkeiten, die sich auf eine Frage des Privatrechts beziehen;
+###### Art. 20 Nichtverantwortlichkeit der Schweiz
 
-b)
+Der Schweiz erwächst aus der Tätigkeit des IKRKin ihrem Hoheitsgebiet keinerlei internationale Verantwortlichkeit, weder aus den Handlungen und Unterlassungen des IKRK noch aus den Handlungen und Unterlassungen dessen Mitarbeiter.
 
-von Streitigkeiten, in die ein Mitarbeiter des IKRK verwickelt ist, der zufolge seiner dienstlichen Stellung die Immunität geniesst, sofern diese Immunität nicht gemäss Artikel 15 aufgehoben worden ist.
+# IV. Schlussbestimmungen
 
-Rechtliche Stellung des Komitees in der Schweiz –
-Abk. mit dem IKRK
+###### Art. 21 Vollzug
 
-0.192.122.50
+Das Eidgenössische Departement für auswärtige Angelegenheiten ist die mit dem Vollzug des vorliegenden Abkommens beauftragte schweizerische Behörde.
 
-III. Nichtverantwortlichkeit der Schweiz
-Art. 20
+###### Art. 22 Beilegung von Streitigkeiten
 
-Nichtverantwortlichkeit der Schweiz
+<sup>1.</sup> Jede Meinungsverschiedenheit über Anwendung oder Auslegung des vorliegenden Abkommens, die nicht durch direkte Verhandlungen zwischen den Parteien geregelt werden konnte, kann von der einen oder andern Partei einem aus drei Mitgliedern, einschliesslich des Präsidenten, bestehenden Schiedsgericht unterbreitet werden.
 
-Der Schweiz erwächst aus der Tätigkeit des IKRK in ihrem Hoheitsgebiet keinerlei
-internationale Verantwortlichkeit, weder aus den Handlungen und Unterlassungen
-des IKRK noch aus den Handlungen und Unterlassungen dessen Mitarbeiter.
+<sup>2.</sup> Der Schweizerische Bundesrat und das IKRKbezeichnen je ein Mitglied des Schiedsgerichts.
 
-IV. Schlussbestimmungen
-Art. 21
+<sup>3.</sup> Die so bezeichneten Mitglieder wählen ihren Präsidenten.
 
-Vollzug
+<sup>4.</sup> Im Fall der Uneinigkeit der Mitglieder über die Person des Präsidenten wird dieser auf Begehren der Mitglieder des Schiedsgerichts durch den Präsidenten des Internationalen Gerichtshofs oder, wenn dieser verhindert ist, seine Funktion auszuüben, durch den Vizepräsidenten oder, wenn auch dieser verhindert ist, durch das dienstälteste Mitglied des Gerichtshofs bezeichnet.
 
-Das Eidgenössische Departement für auswärtige Angelegenheiten ist die mit dem
-Vollzug des vorliegenden Abkommens beauftragte schweizerische Behörde.
-Art. 22
+<sup>5.</sup> Das Gericht wird von der einen oder andern Partei auf dem Gesuchswege angerufen.
 
-Beilegung von Streitigkeiten
+<sup>6.</sup> Das Schiedsgericht setzt sein Verfahren selbst fest.
 
-1. Jede Meinungsverschiedenheit über Anwendung oder Auslegung des vorliegenden Abkommens, die nicht durch direkte Verhandlungen zwischen den Parteien
-geregelt werden konnte, kann von der einen oder andern Partei einem aus drei Mitgliedern, einschliesslich des Präsidenten, bestehenden Schiedsgericht unterbreitet
-werden.
-2. Der Schweizerische Bundesrat und das IKRK bezeichnen je ein Mitglied des
-Schiedsgerichts.
-3. Die so bezeichneten Mitglieder wählen ihren Präsidenten.
-4. Im Fall der Uneinigkeit der Mitglieder über die Person des Präsidenten wird
-dieser auf Begehren der Mitglieder des Schiedsgerichts durch den Präsidenten des
-Internationalen Gerichtshofs oder, wenn dieser verhindert ist, seine Funktion auszuüben, durch den Vizepräsidenten oder, wenn auch dieser verhindert ist, durch das
-dienstälteste Mitglied des Gerichtshofs bezeichnet.
-5. Das Gericht wird von der einen oder andern Partei auf dem Gesuchswege angerufen.
-6. Das Schiedsgericht setzt sein Verfahren selbst fest.
-7. Der Schiedsspruch bindet die Streitparteien.
-Art. 23
+<sup>7.</sup> Der Schiedsspruch bindet die Streitparteien.
 
-Änderung der Abkommens
+###### Art. 23 Änderung der Abkommens
 
-1. Das vorliegende Abkommen kann auf Verlangen der einen oder andern Partei
-geändert werden.
-2. In diesem Fall werden sich die beiden Parteien über die vorzunehmenden Änderungen der Bestimmungen des vorliegenden Abkommens verständigen.
+<sup>1.</sup> Das vorliegende Abkommen kann auf Verlangen der einen oder andern Partei geändert werden.
 
-7
+<sup>2.</sup> In diesem Fall werden sich die beiden Parteien über die vorzunehmenden Änderungen der Bestimmungen des vorliegenden Abkommens verständigen.
 
-0.192.122.50
-Art. 24
+###### Art. 24 Kündigung
 
-Internationale Organisationen
+Das vorliegende Abkommen kann von der einen oder andern Partei unter Einhaltung einer Frist von zwei Jahren schriftlich gekündigt werden.
 
-Kündigung
-
-Das vorliegende Abkommen kann von der einen oder andern Partei unter Einhaltung
-einer Frist von zwei Jahren schriftlich gekündigt werden.
-Art. 25
-
-Inkrafttreten
+###### Art. 25 Inkrafttreten
 
 Das vorliegende Abkommen tritt am Tage seiner Unterzeichnung in Kraft.
-Geschehen in Bern, am 19. März 1993, in doppelter Ausfertigung in französischer
-Sprache.
 
-Für den
-Schweizerischen Bundesrat:
+Geschehen in Bern, am 19. März 1993, in doppelter Ausfertigung in französischer Sprache.
 
-Für das Internationale Komitee
-vom Roten Kreuz:
+| Für den <br>Schweizerischen Bundesrat: Der Vorsteher <br>des Eidgenössischen Departements <br>für auswärtige Angelegenheiten: René Felber | Für das Internationale Komitee<br>vom Roten Kreuz: Der Präsident: <br><br>Cornelio Sommaruga |
+|---|---|
 
-Der Vorsteher
-des Eidgenössischen Departements
-für auswärtige Angelegenheiten:
-
-Der Präsident:
-
-René Felber
-
-Cornelio Sommaruga
-
-8
+[^1]: SR 0.518.12,0.518.23,0.518.42, 0.518.51
+[^2]: SR 0.518.521, 0.518.521
+[^3]: Satz eingefügt durch Art. 1 des Prot. vom 27. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5765).
+[^4]: Eingefügt durch Art. 2 des Prot. vom 27. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5765).
+[^5]: Fassung gemäss Art. 3 des Prot. vom 27. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5765).
+[^6]: Fassung gemäss Art. 4 des Prot. vom 27. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5765).
+[^7]: SR 631.145.0
+[^8]: SR 0.784.16. Sowie die Konstitution und die Konvention der Internationalen Fernmeldeunion vom 22. Dez. 1992 (SR 0.784.01/02).
+[^9]: Fassung gemäss Art. 5 des Prot. vom 27. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5765).
+[^10]: Eingefügt durch Art. 6 des Prot. vom 27. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5765).
+[^11]: Eingefügt durch Art. 6 des Prot. vom 27. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5765).
+[^12]: Eingefügt durch Art. 6 des Prot. vom 27. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5765).
+[^13]: Aufgehoben durch Art. 7 des Prot. vom 27. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5765).
+[^14]: Eingefügt durch Art. 8 des Prot. vom 27. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5765).
+[^15]: SR 831.40
+[^16]: SR 192.121

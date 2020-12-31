@@ -4,419 +4,229 @@ sr: "0.192.122.50"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1504_1504_1504"
 title: "Accordo del 19 marzo 1993 tra il Consiglio federale svizzero e il Comitato internazionale della Croce Rossa per determinare lo Statuto giuridico del Comitato in Svizzera"
 lang: "it"
-version: "1993-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1504_1504_1504/19930319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1504_1504_1504-19930319-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1504_1504_1504/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1504_1504_1504-20210101-it-xml-5.xml"
+format: "akn"
 ---
 
 0.192.122.50
 
-Traduzione1
+<sup></sup>RU **1993**1504
 
-Accordo
-tra il Consiglio federale svizzero
-e il Comitato internazionale della Croce Rossa
-per determinare lo statuto giuridico del Comitato in Svizzera
-Concluso il 19 marzo 1993
-Entrato in vigore il 19 marzo 1993
+Traduzione
 
-il Consiglio federale svizzero,
-da un lato,
-e
-il Comitato internazionale della Croce Rossa,
-dall’altro,
-animati dal desiderio di determinare lo statuto giuridico del Comitato in Svizzera e
-di disciplinare a questo scopo le loro relazioni in un accordo di sede,
+Accordo<br>tra il Consiglio federale svizzero<br>e il Comitato internazionale della Croce Rossa<br>per determinare lo statuto giuridico del Comitato in Svizzera
+
+Concluso il 19 marzo 1993<br>Entrato in vigore il 19 marzo 1993
+
+(Stato 1° gennaio 2021)
+
+il Consiglio federale svizzero,<br>da un lato,<br>e<br>il Comitato internazionale della Croce Rossa,<br>dall’altro,
+
+animati dal desiderio di determinare lo statuto giuridico del Comitato in Svizzera e di disciplinare a questo scopo le loro relazioni in un accordo di sede,
+
 hanno convenuto quanto segue:
 
-I. Statuto, privilegi e immunità del CICR
-Art. 1
+# I. Statuto, privilegi e immunità del CICR
 
-Personalità
+###### Art. 1 Personalità
 
-il Consiglio federale svizzero riconosce la personalità giuridica internazionale e la
-capacità giuridica in Svizzera del Comitato internazionale della Croce Rossa (qui
-appresso Comitato o CICR), le cui funzioni sono ancorate nelle Convenzioni di
-Ginevra del 19492 e nei Protocolli aggiuntivi del 19773, come anche negli Statuti del
-Movimento internazionale della Croce Rossa e della Mezzaluna Rossa.
-Art. 2
+il Consiglio federale svizzero riconosce la personalità giuridica internazionale e la capacità giuridica in Svizzera del Comitato internazionale della Croce Rossa (qui appresso Comitato o CICR), le cui funzioni sono ancorate nelle Convenzioni di Ginevra del 1949[^1] e nei Protocolli aggiuntivi del 1977[^2], come anche negli Statuti del Movimento internazionale della Croce Rossa e della Mezzaluna Rossa.
 
-Libertà d’azione del CICR
+###### Art. 2 Libertà d’azione del CICR
 
-Il Consiglio federale svizzero garantisce l’indipendenza e la libertà d’azione del
-CICR.
-Art. 3
+Il Consiglio federale svizzero garantisce l’indipendenza e la libertà d’azione del CICR.
 
-Inviolabilità dei locali
+###### Art. 3 Inviolabilità dei locali
 
-Gli edifici o parti di essi e il terreno adiacente che, chiunque ne sia il proprietario,
-sono utilizzati per i bisogni del CICR, sono inviolabili. Nessun agente dell’autorità
-pubblica svizzera può accedervi senza l’esplicito consenso del Comitato. Solo il
-RU 1993 1504
-1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
-2
-RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
-3
-RS 0.518.521/322
+Gli edifici o parti di essi e il terreno adiacente che, chiunque ne sia il proprietario, sono utilizzati per i bisogni del CICR, sono inviolabili. Nessun agente dell’autorità pubblica svizzera può accedervi senza l’esplicito consenso del Comitato. Solo il Presidente o il suo rappresentante debitamente autorizzato è competente per rinunciare a detta inviolabilità.
 
-1
+###### Art. 4 Inviolabilità degli archivi
 
-0.192.122.50
+Gli archivi del CICR e, in generale, tutti i documenti ed i supporti di dati che gli appartengono o si trovano in suo possesso sono inviolabili in qualsiasi momento e in qualsiasi luogo si trovino. Tale inviolabilità riguarda archivi, documenti e dati del CICR, come pure documenti e dati affidati al CICR nell’ambito del suo mandato umanitario o di cui il CICR è responsabile, in qualsiasi forma (fisica o digitale), comprese le banche dati, e qualsiasi sia la persona fisica o giuridica che li detiene, li custodisce o li tratta per conto del CICR.[^3]
 
-Organizzazioni internazionali
+###### Art. 4a[^4] Privilegio di non divulgazione
 
-Presidente o il suo rappresentante debitamente autorizzato è competente per rinunciare a detta inviolabilità.
-Art. 4
+La Confederazione si impegna a rispettare il carattere confidenziale dei documenti e delle comunicazioni che le sono inviati dal CICR, nonché il contenuto delle sue comunicazioni con il CICR, compresi i relativi resoconti e documenti di lavoro. Tale rispetto implica la non divulgazione del contenuto a nessuno al di fuori del destinatario previsto e la non autorizzazione della divulgazione o dell’utilizzo nell’ambito di procedure giudiziarie o amministrative senza previo consenso scritto del CICR.
 
-Inviolabilità degli archivi
+###### Art. 5 Immunità di giurisdizione e di esecuzione
 
-Gli archivi del CICR e, in generale, tutti i documenti ed i supporti di dati che gli
-appartengono o si trovano in suo possesso sono inviolabili in qualsiasi momento e in
-qualsiasi luogo si trovino.
-Art. 5
+<sup>1.</sup>
 
-Immunità di giurisdizione e di esecuzione
+Nell’ambito delle sue attività, il CICR beneficia dell’immunità di giurisdizione e di esecuzione, tranne nei seguenti casi:
 
-1. Nell’ambito delle sue attività, il CICR beneficia dell’immunità di giurisdizione e
-di esecuzione, tranne nei seguenti casi:
-a)
+- a) nella misura in cui tale immunità sia stata formalmente levata, in un caso particolare, dal Presidente del CICR o dal suo rappresentante debitamente autorizzato;
+- b) in caso di azioni di responsabilità civile intentate contro il CICR per danni causati da veicoli di sua proprietà o in circolazione per suo conto;
+- c) in caso di lite in materia di rapporti di servizio tra il Comitato ed i suoi collaboratori, ex collaboratori o aventi diritto;
+- d) in caso di pignoramento, ordinato mediante decisione giudiziaria, di retribuzioni, stipendi ed altri emolumenti, che il CICR deve ad un membro del personale;
+- e) in caso di lite tra il CICR e la cassa pensioni o l’istituzione di previdenza prevista all’articolo 10 paragrafo 1 del presente accordo;
+- f) in caso di domanda riconvenzionale direttamente legata ad una domanda principale sollevata dal CICR; e
+- g) in caso di esecuzione di una sentenza arbitrale emessa in applicazione dell’articolo 22 del presente accordo.
 
-nella misura in cui tale immunità sia stata formalmente levata, in un caso
-particolare, dal Presidente del CICR o dal suo rappresentante debitamente
-autorizzato;
+<sup>2.</sup> Gli edifici o parti di essi, il terreno adiacente e i beni di proprietà del CICR o utilizzati dal Comitato ai suoi fini, in qualsiasi luogo si trovino e chiunque ne sia il detentore, non possono essere oggetto di alcuna misura d’esecuzione, espropriazione o requisizione.
 
-b)
+###### Art. 6 Ordinamento fiscale
 
-in caso di azioni di responsabilità civile intentate contro il CICR per danni
-causati da veicoli di sua proprietà o in circolazione per suo conto;
+<sup>1.</sup> Il CICR, i suoi averi, redditi ed altri beni sono esenti dalle imposte dirette federali, cantonali e comunali. Tuttavia, per gli immobili, questa esenzione si applica soltanto a quelli di proprietà del Comitato e occupati dai suoi servizi, come anche ai redditi che ne derivano.
 
-c)
+<sup>2.</sup> Il CICR è esente dalle imposte indirette federali, cantonali e comunali. In particolare, è esente dall’imposta sul valore aggiunto (IVA) per tutti gli acquisti di beni e di prestazioni di servizi effettuati sul territorio svizzero presso i contribuenti come anche per tutti gli acquisti di prestazioni soggette all’imposta sugli acquisiti, destinati esclusivamente al proprio uso ufficiale.[^5]
 
-in caso di lite in materia di rapporti di servizio tra il Comitato ed i suoi collaboratori, ex collaboratori o aventi diritto;
+<sup>3.</sup> Il CICR è esente da qualsiasi tassa federale, cantonale e comunale, purché non si tratti di tasse riscosse in rimunerazione di particolari servizi resi.
 
-d)
+<sup>4.</sup> L’esonero dall’IVA è accordato su richiesta del CICR mediante sgravio alla fonte e, eccezionalmente, mediante rimborso conformemente alla legislazione svizzera.[^6]
 
-in caso di pignoramento, ordinato mediante decisione giudiziaria, di retribuzioni, stipendi ed altri emolumenti, che il CICR deve ad un membro del personale;
+###### Art. 7 Regime doganale
 
-e)
+Il trattamento doganale degli oggetti destinati all’uso ufficiale del CICR è disciplinato dall’ordinanza del 13 novembre 1985[^7] concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri.
 
-in caso di lite tra il CICR e la cassa pensioni o l’istituzione di previdenza
-prevista all’articolo 10 paragrafo 1 del presente accordo;
+###### Art. 8 Libera disposizione dei fondi
 
-f)
+Il Comitato può ricevere, possedere, convertire e trasferire qualsiasi fondo, oro, qualsiasi divisa, numerario o altro valore mobile e ha facoltà di disporne liberamente sia in Svizzera, sia nelle sue relazioni con l’estero.
 
-in caso di domanda riconvenzionale direttamente legata ad una domanda
-principale sollevata dal CICR; e
+###### Art. 9 Comunicazioni
 
-g)
+<sup>1.</sup> Il CICR beneficia, quanto alle sue comunicazioni ufficiali, di un trattamento di favore per lo meno pari a quello garantito alle organizzazioni internazionali in Svizzera, nella misura compatibile con la convenzione internazionale delle telecomunicazioni del 6 novembre 1982[^8].
 
-in caso di esecuzione di una sentenza arbitrale emessa in applicazione
-dell’articolo 22 del presente accordo.
+<sup>2.</sup> Il CICR ha il diritto di spedire e ricevere la corrispondenza, inclusi i supporti di dati, mediante corrieri o valige debitamente identificati che beneficiano degli stessi privilegi e immunità dei corrieri e delle valige diplomatiche.
 
-2. Gli edifici o parti di essi, il terreno adiacente e i beni di proprietà del CICR o
-utilizzati dal Comitato ai suoi fini, in qualsiasi luogo si trovino e chiunque ne sia il
-detentore, non possono essere oggetto di alcuna misura d’esecuzione, espropriazione
-o requisizione.
-Art. 6
+<sup>3.</sup> La corrispondenza ufficiale e le altre comunicazioni ufficiali, debitamente autenticate dal CICR, non possono essere censurate.
 
-Ordinamento fiscale
+<sup>4.</sup> Il CICR ha il diritto di utilizzare i mezzi di comunicazione che ritiene appropriati e di codificare, cifrare o crittografare le sue comunicazioni. In particolare, il CICR ha il diritto di installare nei suoi locali qualsiasi tipo di materiale di comunicazione e di utilizzare dispositivi mobili, compresi dispositivi satellitari e di geolocalizzazione sul territorio nazionale. Gli impianti, i materiali di comunicazione e i dispositivi mobili devono essere allestiti e utilizzati in modo da non mettere in pericolo le persone e i beni e da non perturbare le telecomunicazioni e la radiodiffusione. Sono fatti salvi gli obblighi legali relativi all’utilizzo dello spettro delle frequenze, in particolare all’ottenimento preventivo di autorizzazioni tecniche per determinati impianti, materiali di comunicazione e dispositivi mobili.[^9]
 
-1. Il CICR, i suoi averi, redditi ed altri beni sono esenti dalle imposte dirette federali, cantonali e comunali. Tuttavia, per gli immobili, questa esenzione si applica
-soltanto a quelli di proprietà del Comitato e occupati dai suoi servizi, come anche ai
-redditi che ne derivano.
-2. Il CICR è esente dalle imposte indirette federali, cantonali e comunali. Per quanto
-concerne l’imposta federale sulla cifra d’affari, l’esenzione è ammessa soltanto per
-gli acquisti destinati all’uso ufficiale del Comitato, purché l’importo fatturato per un
-singolo acquisto superi cinquecento franchi svizzeri.
+###### Art. 10 Cassa pensioni
 
-2
+<sup>1.</sup> Ogni cassa pensioni o istituzione di previdenza che è creata dal CICR e svolge ufficialmente la sua attività in favore del Presidente, dei membri del Comitato o dei collaboratori del CICR beneficia, con o senza personalità giuridica propria, delle stesse esenzioni, privilegi e immunità del CICR per quanto concerne i suoi beni mobili.
 
-Statuto giuridico del Comitato internazionale della
-Croce Rossa in Svizzera – Acc.
+<sup>2.</sup> I fondi e le fondazioni, con o senza personalità giuridica propria, amministrati sotto gli auspici del CICR e destinati a scopi ufficiali, beneficiano, per quanto concerne i loro beni mobili, delle stesse esenzioni, privilegi e immunità del CICR. I fondi creati dopo l’entrata in vigore del presente accordo beneficieranno degli stessi privilegi e immunità, fatto salvo l’accordo delle autorità federali competenti.
 
-0.192.122.50
+# II. Privilegi e immunità delle persone chiamate in veste ufficiale presso il CICR
 
-3. Il CICR è esente da qualsiasi tassa federale, cantonale e comunale, purché non si
-tratti di tasse riscosse in rimunerazione di particolari servizi resi.
-4. Ove occorra, le esenzioni summenzionate sono effettuate mediante rimborso, a
-domanda del CICR e seguendo una procedura da determinarsi tra il CICR e le autorità svizzere competenti.
-Art. 7
+###### Art. 11 Privilegi e immunità del Presidente e dei membri del Comitato, come pure ai collaboratori e agli esperti del CICR
 
-Regime doganale
+Il Presidente ed i membri del Comitato, come pure i collaboratori e gli esperti del CICR godono dei seguenti privilegi ed immunità, qualunque sia la loro nazionalità:
 
-Il trattamento doganale degli oggetti destinati all’uso ufficiale del CICR è disciplinato dall’ordinanza del 13 novembre 19854 concernente i privilegi doganali delle
-organizzazioni internazionali, degli Stati nelle loro relazioni con tali organizzazioni
-e delle missioni speciali di Stati esteri.
-Art. 8
+- a) immunità di giurisdizione per atti compiuti nell’esercizio delle loro funzioni, compresi le parole e gli scritti, anche se tali persone hanno cessato le loro funzioni;
+- b) inviolabilità di tutte le carte e i documenti;
+- c)[^10] immunità di arresto o di detenzione per gli atti compiuti nell’esercizio delle loro funzioni;
+- d)[^11] esonero dall’obbligo di deporre in qualità di testimone o di contribuire in altro modo nell’ambito di procedimenti penali, civili o amministrativi riguardanti fatti relativi all’esercizio delle loro funzioni o relativi a informazioni di cui sono venuti a conoscenza nell’esercizio delle loro funzioni, anche dopo che le persone hanno cessato di svolgere le loro funzioni;
+- e)[^12] immunità di sequestro e di ispezione dei loro bagagli ufficiali.
 
-Libera disposizione dei fondi
+###### Art. 12 Privilegi e immunità dei collaboratori non svizzeri
 
-Il Comitato può ricevere, possedere, convertire e trasferire qualsiasi fondo, oro,
-qualsiasi divisa, numerario o altro valore mobile e ha facoltà di disporne liberamente
-sia in Svizzera, sia nelle sue relazioni con l’estero.
-Art. 9
+Oltre ai privilegi e alle immunità menzionati nell’articolo 11, i collaboratori del CICR che non hanno la nazionalità svizzera:
 
-Comunicazioni
+- a) sono esenti da qualsiasi obbligo inerente al servizio nazionale in Svizzera;
+- b) non soggiacciono, unitamente al loro coniuge ed ai membri della famiglia a loro carico, alle disposizioni che limitano l’immigrazione e alle formalità di registrazione degli stranieri;
+- c) godono, per quanto concerne le agevolazioni di cambio e di trasferimento dei loro averi in Svizzera e all’estero, degli stessi privilegi riconosciuti ai funzionari delle altre organizzazioni internazionali;
+- d) godono, unitamente ai membri della famiglia a loro carico e al personale domestico, delle stesse agevolazioni di rimpatrio concesse ai funzionari delle altre organizzazioni internazionali;
+- e)[^13] ...
 
-1. Il CICR beneficia, quanto alle sue comunicazioni ufficiali, di un trattamento di
-favore per lo meno pari a quello garantito alle organizzazioni internazionali in Svizzera, nella misura compatibile con la convenzione internazionale delle telecomunicazioni del 6 novembre 19825.
-2. Il CICR ha il diritto di spedire e ricevere la corrispondenza, inclusi i supporti di
-dati, mediante corrieri o valige debitamente identificati che beneficiano degli stessi
-privilegi e immunità dei corrieri e delle valige diplomatiche.
-3. La corrispondenza ufficiale e le altre comunicazioni ufficiali, debitamente autenticate dal CICR, non possono essere censurate.
-4. L’esercizio degli impianti di telecomunicazione deve essere tecnicamente coordinato con l’Azienda svizzera delle PTT.
-Art. 10
+###### Art. 12a[^14] Previdenza sociale
 
-Cassa pensioni
+- 1. I collaboratori del CICR, di qualsiasi nazionalità, che sono affiliati al sistema svizzero delle assicurazioni sociali immediatamente prima dell’inizio della loro attività lavorativa presso il CICR rimangono obbligatoriamente assicurati all’assicurazione per la vecchiaia e i superstiti, all’assicurazione per l’invalidità, all’assicurazione contro la disoccupazione, al regime delle indennità per perdita di guadagno e alla previdenza professionale per la vecchiaia, i superstiti e l’invalidità obbligatoria per tutta la durata del loro rapporto di lavoro presso il CICR, indipendentemente dal luogo in cui sono impiegati, in Svizzera o all’estero.
+- 2. I collaboratori del CICR, di qualsiasi nazionalità, che non sono affiliati al sistema svizzero delle assicurazioni sociali immediatamente prima dell’inizio della loro attività lavorativa presso il CICR non sono soggetti alla legislazione svizzera sull’assicurazione per la vecchiaia e i superstiti, all’assicurazione per l’invalidità, all’assicurazione contro la disoccupazione, al regime delle indennità per perdita di guadagno per tutta la durata del loro rapporto di lavoro presso il CICR, indipendentemente dal luogo in cui sono impiegati, in Svizzera o all’estero. Sono coperti dal sistema previdenziale previsto dal CICR. Sono soggetti alla previdenza professionale per la vecchiaia, i superstiti e l’invalidità obbligatoria (LPP)[^15] in deroga all’articolo 5 capoverso 1 LPP e sono assicurati presso la Cassa pensioni del CICR.
+- 3. Tutti i collaboratori del CICR, di qualsiasi nazionalità, che lavorano presso la sede del CICR in Svizzera sono soggetti alla legislazione svizzera sulle assicurazioni obbligatorie malattie e infortuni. Essi non sono più soggetti alle assicurazioni obbligatorie malattie e infortuni non appena si siano trasferiti all’estero per conto del CICR, a condizione che siano coperti dal CICR contro i rischi di malattia e infortunio, anche se mantengono un domicilio in Svizzera. Ciò vale anche per i membri della famiglia che non esercitano un’attività lucrativa e accompagnano i collaboratori del CICR all’estero.
+- 4. Le persone autorizzate ad accompagnare i collaboratori del CICR ai sensi dell’articolo 20 dell’ordinanza del 7 dicembre 2007<sup>[^16]</sup> sullo Stato ospite (OSOsp) non beneficiano delle modalità relative alle assicurazioni sociali previste ai paragrafi 1 e 2 del presente articolo.
 
-1. Ogni cassa pensioni o istituzione di previdenza che è creata dal CICR e svolge
-ufficialmente la sua attività in favore del Presidente, dei membri del Comitato o dei
-collaboratori del CICR beneficia, con o senza personalità giuridica propria, delle
-stesse esenzioni, privilegi e immunità del CICR per quanto concerne i suoi beni
-mobili.
-2. I fondi e le fondazioni, con o senza personalità giuridica propria, amministrati
-sotto gli auspici del CICR e destinati a scopi ufficiali, beneficiano, per quanto con4
-5
+###### Art. 13 Eccezioni all’immunità di giurisdizione e d’esecuzione
 
-RS 631.145.0
-RS 0.784.16. Vedi ora anche la Costituzione e la Conv. dell’Unione internazionale delle
-telecomunicazioni, del 22 dic. 1992 (RS 0.784.01/.02).
+Le persone di cui all’articolo 11 del presente accordo non godono dell’immunità di giurisdizione in caso di azione di responsabilità civile intentata contro di esse per danni causati da veicoli di loro proprietà o da esse guidati oppure in caso di infrazione alle disposizioni federali in materia di circolazione stradale, punibile con una multa disciplinare.
 
-3
+###### Art. 14 Servizio militare dei collaboratori svizzeri
 
-0.192.122.50
+<sup>1.</sup> Un numero limitato di congedi dal servizio militare (congedi per l’estero) può essere accordato a collaboratori svizzeri che esercitano funzioni dirigenziali in seno al CICR. 1 beneficiari di detto congedo sono dispensati dai servizi d’istruzione, dalle ispezioni e dal tiro obbligatorio.
 
-Organizzazioni internazionali
+<sup>2.</sup> Per gli altri collaboratori svizzeri del CICR, le domande di dispensa o di permuta del servizio d’istruzione, debitamente motivate e controfirmate dall’interessato, possono essere presentate dal CICR al Dipartimento federale degli affari esteri, con preghiera di trasmetterle al Dipartimento militare federale, che le esaminerà con indulgenza.
 
-cerne i loro beni mobili, delle stesse esenzioni, privilegi e immunità del CICR. I
-fondi creati dopo l’entrata in vigore del presente accordo beneficieranno degli stessi
-privilegi e immunità, fatto salvo l’accordo delle autorità federali competenti.
+<sup>3.</sup> Infine, un numero limitato di dispense dal servizio attivo è accordato ai collaboratori del CICR anche in periodo di mobilitazione, affinché possano proseguire l’opera dell’istituzione.
 
-II. Privilegi e immunità delle persone chiamate in veste ufficiale presso
-il CICR
-Art. 11
+###### Art. 15 Oggetto delle immunità
 
-Privilegi e immunità del Presidente e dei membri del Comitato, come
-pure ai collaboratori e agli esperti del CICR
+<sup>1.</sup> I privilegi e le immunità previsti nel presente accordo non sono istituiti per accordare a coloro che ne beneficiano vantaggi personali. Sono stabiliti soltanto per assicurare, in ogni circostanza, il libero funzionamento del CICR e la completa indipendenza degli agenti interessati, nell’esercizio delle loro funzioni.
 
-Il Presidente ed i membri del Comitato, come pure i collaboratori e gli esperti del
-CICR godono dei seguenti privilegi ed immunità, qualunque sia la loro nazionalità:
-a)
+<sup>2.</sup> Il Presidente del CICR deve togliere l’immunità ad un collaboratore o ad un esperto se ritiene che questa intralci il corso normale della giustizia e se essa può essere tolta senza pregiudicare gli interessi del CICR. L’Assemblea del Comitato ha facoltà decisionale per levare l’immunità del Presidente o quella dei membri.
 
-immunità di giurisdizione per atti compiuti nell’esercizio delle loro funzioni,
-compresi le parole e gli scritti, anche se tali persone hanno cessato le loro
-funzioni;
-
-b)
-
-inviolabilità di tutte le carte e i documenti.
-
-Art. 12
-
-Privilegi e immunità dei collaboratori non svizzeri
-
-Oltre ai privilegi e alle immunità menzionati nell’articolo 11, i collaboratori del
-CICR che non hanno la nazionalità svizzera:
-a)
-
-sono esenti da qualsiasi obbligo inerente al servizio nazionale in Svizzera;
-
-b)
-
-non soggiacciono, unitamente al loro coniuge ed ai membri della famiglia a
-loro carico, alle disposizioni che limitano l’immigrazione e alle formalità di
-registrazione degli stranieri;
-
-c)
-
-godono, per quanto concerne le agevolazioni di cambio e di trasferimento
-dei loro averi in Svizzera e all’estero, degli stessi privilegi riconosciuti ai
-funzionari delle altre organizzazioni internazionali;
-
-d)
-
-godono, unitamente ai membri della famiglia a loro carico e al personale
-domestico, delle stesse agevolazioni di rimpatrio concesse ai funzionari delle
-altre organizzazioni internazionali;
-
-e)
-
-continuano ad essere sottoposti alla legge sul l’assicurazione per la vecchiaia
-e per i superstiti6 e a versare i contributi all’AVS/AI/IPG nonché all’assicurazione contro la disoccupazione e all’assicurazione infortuni.
-
-Art. 13
-
-Eccezioni all’immunità di giurisdizione e d’esecuzione
-
-Le persone di cui all’articolo 11 del presente accordo non godono dell’immunità di
-giurisdizione in caso di azione di responsabilità civile intentata contro di esse per
-danni causati da veicoli di loro proprietà o da esse guidati oppure in caso di infrazione alle disposizioni federali in materia di circolazione stradale, punibile con una
-multa disciplinare.
-6
-
-4
-
-RS 831. 10
-
-Statuto giuridico del Comitato internazionale della
-Croce Rossa in Svizzera – Acc.
-
-Art. 14
-
-0.192.122.50
-
-Servizio militare dei collaboratori svizzeri
-
-1. Un numero limitato di congedi dal servizio militare (congedi per l’estero) può
-essere accordato a collaboratori svizzeri che esercitano funzioni dirigenziali in seno
-al CICR. 1 beneficiari di detto congedo sono dispensati dai servizi d’istruzione, dalle
-ispezioni e dal tiro obbligatorio.
-2. Per gli altri collaboratori svizzeri del CICR, le domande di dispensa o di permuta
-del servizio d’istruzione, debitamente motivate e controfirmate dall’interessato,
-possono essere presentate dal CICR al Dipartimento federale degli affari esteri, con
-preghiera di trasmetterle al Dipartimento militare federale, che le esaminerà con
-indulgenza.
-3. Infine, un numero limitato di dispense dal servizio attivo è accordato ai collaboratori del CICR anche in periodo di mobilitazione, affinché possano proseguire l’opera
-dell’istituzione.
-Art. 15
-
-Oggetto delle immunità
-
-1. I privilegi e le immunità previsti nel presente accordo non sono istituiti per
-accordare a coloro che ne beneficiano vantaggi personali. Sono stabiliti soltanto per
-assicurare, in ogni circostanza, il libero funzionamento del CICR e la completa
-indipendenza degli agenti interessati, nell’esercizio delle loro funzioni.
-2. Il Presidente del CICR deve togliere l’immunità ad un collaboratore o ad un
-esperto se ritiene che questa intralci il corso normale della giustizia e se essa può
-essere tolta senza pregiudicare gli interessi del CICR. L’Assemblea del Comitato ha
-facoltà decisionale per levare l’immunità del Presidente o quella dei membri.
-Art. 16
-
-Entrata, soggiorno ed uscita
+###### Art. 16 Entrata, soggiorno ed uscita
 
 Le autorità svizzere adottano le misure necessarie per facilitare l’entrata e il soggiorno sul territorio svizzero nonché l’uscita dallo stesso a tutte le persone, di qualsivoglia nazionalità, chiamate a titolo ufficiale presso il CICR.
-Art. 17
 
-Carte di legittimazione
+###### Art. 17 Carte di legittimazione
 
-1. Il Dipartimento federale degli affari esteri consegna al CICR, a destinazione del
-Presidente, dei membri del Comitato e dei collaboratori, una carta di legittimazione
-provvista della fotografia del titolare. Tale carta, autenticata dal Dipartimento federale degli affari esteri e dal CICR, serve a legittimare il titolare verso qualsiasi
-autorità federale, cantonale e comunale.
-2. Il CICR comunica periodicamente al Dipartimento federale degli affari esteri
-l’elenco dei membri del Comitato e quello dei collaboratori del CICR che sono
-assegnati durevolmente alla sede dell’organizzazione. Il CICR indica per ciascuna
-persona la data di nascita, la nazionalità, il domicilio in Svizzera o all’estero e la
-funzione.
+<sup>1.</sup> Il Dipartimento federale degli affari esteri consegna al CICR, a destinazione del Presidente, dei membri del Comitato e dei collaboratori, una carta di legittimazione provvista della fotografia del titolare. Tale carta, autenticata dal Dipartimento federale degli affari esteri e dal CICR, serve a legittimare il titolare verso qualsiasi autorità federale, cantonale e comunale.
 
-5
+<sup>2.</sup> Il CICR comunica periodicamente al Dipartimento federale degli affari esteri l’elenco dei membri del Comitato e quello dei collaboratori del CICR che sono assegnati durevolmente alla sede dell’organizzazione. Il CICR indica per ciascuna persona la data di nascita, la nazionalità, il domicilio in Svizzera o all’estero e la funzione.
 
-0.192.122.50
-Art. 18
+###### Art. 18 Prevenzione degli abusi
 
-Organizzazioni internazionali
+Il CICR e le autorità svizzere cooperano in ogni tempo allo scopo di facilitare una buona amministrazione della giustizia, di garantire l’osservanza dei regolamenti di polizia e d’impedire qualsiasi abuso per quanto concerne i privilegi e le immunità previsti nel presente accordo.
 
-Prevenzione degli abusi
-
-Il CICR e le autorità svizzere cooperano in ogni tempo allo scopo di facilitare una
-buona amministrazione della giustizia, di garantire l’osservanza dei regolamenti di
-polizia e d’impedire qualsiasi abuso per quanto concerne i privilegi e le immunità
-previsti nel presente accordo.
-Art. 19
-
-Controversie di carattere privato
+###### Art. 19 Controversie di carattere privato
 
 Il CICR adotta provvedimenti appropriati allo scopo di comporre in modo soddisfacente:
-a)
 
-le controversie in materia di contratti di cui il CICR è partecipe e altre controversie di diritto privato;
+- a) le controversie in materia di contratti di cui il CICR è partecipe e altre controversie di diritto privato;
+- b) le controversie in cui è implicato un collaboratore del CICR che, per la sua situazione ufficiale, gode dell’immunità, qualora questa non sia stata levata conformemente alle disposizioni dell’articolo 15.
 
-b)
+# III. Non responsabilità della Svizzera
 
-le controversie in cui è implicato un collaboratore del CICR che, per la sua
-situazione ufficiale, gode dell’immunità, qualora questa non sia stata levata
-conformemente alle disposizioni dell’articolo 15.
-
-III. Non responsabilità della Svizzera
-Art. 20
-
-Non responsabilità della Svizzera
+###### Art. 20 Non responsabilità della Svizzera
 
 Dall’attività del CICR in territorio svizzero non deriva alla Svizzera alcuna responsabilità internazionale per gli atti e le omissioni del CICR o per quelli dei suoi collaboratori.
 
-IV. Disposizioni finali
-Art. 21
+# IV. Disposizioni finali
 
-Esecuzione
+###### Art. 21 Esecuzione
 
-Il Dipartimento federale degli affari esteri è l’autorità svizzera incaricata di eseguire
-il presente accordo.
-Art. 22
+Il Dipartimento federale degli affari esteri è l’autorità svizzera incaricata di eseguire il presente accordo.
 
-Composizione delle controversie
+###### Art. 22 Composizione delle controversie
 
-1. Qualsiasi divergenza circa l’applicazione o l’interpretazione del presente accordo,
-se non può essere composta mediante negoziati diretti tra le parti, può essere sottoposta, dall’una o dall’altra parte, a un tribunale arbitrale composto di tre membri,
-compreso il suo presidente.
-2. Il Consiglio federale svizzero e il CICR designano ciascuno un membro del
-tribunale arbitrale.
-3. I membri così designati cooptano il presidente.
-4. Qualora i membri non si accordino sulla scelta del presidente, questi è designato
-dal Presidente della Corte internazionale di giustizia su richiesta dei membri del
-tribunale arbitrale o, se il Presidente è impossibilitato ad esercitare il suo mandato,
+<sup>1.</sup> Qualsiasi divergenza circa l’applicazione o l’interpretazione del presente accordo, se non può essere composta mediante negoziati diretti tra le parti, può essere sottoposta, dall’una o dall’altra parte, a un tribunale arbitrale composto di tre membri, compreso il suo presidente.
 
-6
+<sup>2.</sup> Il Consiglio federale svizzero e il CICR designano ciascuno un membro del tribunale arbitrale.
 
-0.192.122.50
+<sup>3.</sup> I membri così designati cooptano il presidente.
 
-Statuto giuridico del Comitato internazionale della
-Croce Rossa in Svizzera – Acc.
+<sup>4.</sup> Qualora i membri non si accordino sulla scelta del presidente, questi è designato dal Presidente della Corte internazionale di giustizia su richiesta dei membri del tribunale arbitrale o, se il Presidente è impossibilitato ad esercitare il suo mandato, dal Vicepresidente, o ancora, in caso d’impedimento di quest’ultimo, dal membro più anziano della Corte.
 
-dal Vicepresidente, o ancora, in caso d’impedimento di quest’ultimo, dal membro
-più anziano della Corte.
-5. Il Tribunale è adito su domanda dell’una o dell’altra parte.
-6. Il tribunale arbitrale stabilisce la propria procedura.
-7. La sentenza arbitrale è vincolante per le parti in causa.
-Art. 23
+<sup>5.</sup> Il Tribunale è adito su domanda dell’una o dell’altra parte.
 
-Revisione
+<sup>6.</sup> Il tribunale arbitrale stabilisce la propria procedura.
 
-1. Il presente accordo può essere riveduto su domanda dell’una o dell’altra parte.
-2. In tal caso, le due parti si concertano sulle modificazioni da apportare alle disposizioni del presente accordo.
-Art. 24
+<sup>7.</sup> La sentenza arbitrale è vincolante per le parti in causa.
 
-Denuncia
+###### Art. 23 Revisione
 
-Il presente accordo può essere denunciato dall’una o dall’altra parte, con preavviso
-scritto di due anni.
-Art. 25
+<sup>1.</sup> Il presente accordo può essere riveduto su domanda dell’una o dell’altra parte.
 
-Entrata in vigore
+<sup>2.</sup> In tal caso, le due parti si concertano sulle modificazioni da apportare alle disposizioni del presente accordo.
+
+###### Art. 24 Denuncia
+
+Il presente accordo può essere denunciato dall’una o dall’altra parte, con preavviso scritto di due anni.
+
+###### Art. 25 Entrata in vigore
 
 Il presente accordo entra in vigore il giorno della firma.
+
 Fatto a Berna, il 19 marzo 1993, in doppio esemplare, in lingua francese.
 
-Per il
-Consiglio federale svizzero:
+| Per il<br>Consiglio federale svizzero: Il Capo del Dipartimento federale<br>degli affari esteri: René Felber | Per il Comitato internazionale della Croce Rossa: Il Presidente: Cornelio Sommaruga |
+|---|---|
 
-Per il Comitato internazionale
-della Croce Rossa:
-
-Il Capo del Dipartimento federale
-degli affari esteri,
-
-Il Presidente,
-
-René Felber
-
-Cornelio Sommaruga
-
-7
-
-0.192.122.50
-
-8
-
-Organizzazioni internazionali
+[^1]: RS 0.518.12, 0.518.23, 0.518.42,0.518.51
+[^2]: RS 0.518.521, 0.518.522
+[^3]: Per. introdotto dall’art. 1 del Prot. del 27 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5765).
+[^4]: Introdotto dall’art. 2 del Prot. del 27 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5765).
+[^5]: Nuovo testo giusta l’art. 3 del Prot. del 27 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5765).
+[^6]: Nuovo testo giusta l’art. 4 del Prot. del 27 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5765).
+[^7]: RS 631.145.0
+[^8]: RS 0.784.16. Vedi ora anche la Cost. e la Conv. dell’Unione internazionale delle telecomunicazioni, del 22 dic. 1992 (RS 0.784.01/.02).
+[^9]: Nuovo testo giusta l’art. 5 del Prot. del 27 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5765).
+[^10]: Introdotta dall’art. 6 del Prot. del 27 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5765).
+[^11]: Introdotta dall’art. 6 del Prot. del 27 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5765).
+[^12]: Introdotta dall’art. 6 del Prot. del 27 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5765).
+[^13]: Abrogata dall’art. 7 del Prot. del 27 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5765).
+[^14]: Introdotto dall’art. 8 del Prot. del 27 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5765).
+[^15]: RS 831.40
+[^16]: RS 192.121
