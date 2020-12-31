@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "rm"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/52253/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192724/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar il cudesch da
 procedura penala svizzer (ORtLItCPP)
-dals 21-12-2010 (versiun dals 01-01-2020)
+dals 21-12-2010 (versiun dals 01-01-2021)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) sco er sin ils art. 7 al. 4, 11
 al. 2, 29 al. 2, 34 al. 1 lit. c e d, 34 al. 2, 37 al. 4 lit. a e 41 al. 2 da la lescha
@@ -148,8 +148,9 @@ vegnir communitgadas en il dispositiv.
 Decisiuns, tar las qualas la giurisdicziun gratuita vegn concedida, ston vegnir
 communitgadas a l'administraziun da taglia en il dispositiv.
 5
-A l'uffizi da migraziun e da dretg civil ston vegnir communitgadas las decisiuns
-legalmain valaivlas, sche quest uffizi è cumpetent per lur execuziun. *
+A l'Uffizi da migraziun e da dretg civil ston vegnir communitgadas las decisiuns
+legalmain valaivlas, sche quest uffizi è cumpetent per lur execuziun, e las decisiuns
+legalmain valaivlas che pertutgan il dretg da gieus per daners. *
 6
 A la polizia chantunala ston vegnir communitgads condemnaziuns, acquittaments,
 sistidas e disposiziuns da betg avrir l'inquisiziun penala. *
@@ -180,8 +181,6 @@ L'obligaziun d'annunzia premetta in connex objectiv tranter il cumportament
 chastiabel e la mesira extrapenala. La procura publica e l'autoritad da surveglianza
 respectiva sa cunvegnan davart ils fatgs correspundents sco er davart la furma e
 davart la dimensiun da l'annunzia.
-3
-L'annunzia vegn per regla fatga a l'autoritad da surveglianza respectiva.
 1)
 2)
 3)
@@ -193,8 +192,10 @@ art. 29 LItCPP, DG 350.100
 3
 
 350.110
+3
 4
 
+L'annunzia vegn per regla fatga a l'autoritad da surveglianza respectiva.
 Obligaziuns d'annunzia tenor la legislaziun speziala restan resalvadas.
 
 Art. 8
@@ -503,6 +504,7 @@ Conclus
 12-11-2019
 12-11-2019
 12-11-2019
+15-12-2020
 
 Entrada en vigur
 01-01-2011
@@ -517,6 +519,7 @@ Entrada en vigur
 01-01-2020
 01-01-2020
 01-01-2020
+01-01-2021
 
 Element
 relasch
@@ -531,6 +534,7 @@ Art. 6 al. 6
 Art. 1 al. 1, d)
 Art. 9 al. 1, b)
 Art. 10a
+Art. 6 al. 5
 
 Modificaziun
 emprima versiun
@@ -545,6 +549,7 @@ integraziun
 midada
 midada
 integraziun
+midada
 
 Publicaziun en la CUL
 2015-019
@@ -557,6 +562,7 @@ Publicaziun en la CUL
 2019-025
 2019-025
 2019-025
+2020-063
 
 9
 
@@ -567,6 +573,7 @@ Element
 relasch
 Art. 1 al. 1, d)
 Art. 2 al. 2
+Art. 6 al. 5
 Art. 6 al. 5
 Art. 6 al. 6
 Art. 9 al. 1, b)
@@ -584,6 +591,7 @@ Conclus
 12-11-2019
 26-11-2013
 20-09-2016
+15-12-2020
 18-12-2018
 12-11-2019
 23-06-2015
@@ -598,6 +606,7 @@ Entrada en vigur
 01-01-2020
 01-01-2014
 01-10-2016
+01-01-2021
 01-01-2019
 01-01-2020
 01-01-2016
@@ -612,6 +621,7 @@ emprima versiun
 midada
 midada
 integraziun
+midada
 integraziun
 midada
 midada
@@ -624,6 +634,7 @@ midada
 Publicaziun en la CUL
 2019-025
 2016-021
+2020-063
 2018-024
 2019-025
 2015-019
