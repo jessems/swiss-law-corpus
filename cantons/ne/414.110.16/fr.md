@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.16"
 title: "Règlement de la filière de culture générale et maturité spécialisée"
 lang: "fr"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/53978/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194336/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10149"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ mai
 Règlement
 de la filière de culture générale et maturité spécialisée
 
-Etat au
-1er juin 2019
+État au
+1er janvier 2021
 
 La cheffe du Département de l'éducation et de la famille,
 vu le règlement de la Conférence suisse des Directeurs cantonaux de
@@ -40,16 +40,15 @@ CHAPITRE PREMIER
 But et champ d'application
 Objet
 
-Article premier Le présent règlement fixe les dispositions régissant la voie
-de formation menant au certificat de culture générale et au certificat de
-maturité spécialisée. Il porte sur les conditions d'admission, les conditions de
-promotion et les conditions de réussite pour les deux certificats.
+Article premier Le présent règlement fixe les dispositions régissant la voie de
+formation menant au certificat de culture générale et au certificat de maturité
+spécialisée. Il porte sur les conditions d'admission, les conditions de promotion
+et les conditions de réussite pour les deux certificats.
 
 École
 
-Art. 2 1L'enseignement menant au certificat de culture générale et à la
-maturité spécialisée est dispensé par l'École supérieure Numa-Droz du Lycée
-Jean-Piaget (ci-après : LJP).
+Art. 2 1L'enseignement menant au certificat de culture générale et à la maturité
+spécialisée est dispensé par l'École supérieure Numa-Droz du Lycée JeanPiaget (ci-après : LJP).
 2
 
 Des parties de la formation peuvent être déléguées à d'autres institutions. Le
@@ -79,13 +78,13 @@ surveillance
 
 Art. 4 1Sous réserve des compétences du Conseil d'État, le Département de
 l'éducation et de la famille (ci-après : le Département) exerce les attributions
-concernant le certificat de culture générale et le certificat de maturité
-spécialisée par l'intermédiaire du service des formations postobligatoires et de
-l'orientation (ci-après : le service).
+concernant le certificat de culture générale et le certificat de maturité spécialisée
+par l'intermédiaire du service des formations postobligatoires et de l'orientation
+(ci-après : le service).
 2
 
-Demeurent également réservées les compétences de la commission
-cantonale des lycées.
+Demeurent également réservées les compétences de la commission cantonale
+des lycées.
 Options du
 Art. 5 1Les options suivantes sont offertes au LJP pour la voie menant au
 certificat de culture
@@ -119,8 +118,8 @@ Devoirs des
 personnes en
 formation
 
-Art. 7 1Les personnes en formation sont soumises au règlement interne du
-LJP ou de l'établissement partenaire fréquenté.
+Art. 7 1Les personnes en formation sont soumises au règlement interne du LJP
+ou de l'établissement partenaire fréquenté.
 2
 
 Elles ont l'obligation de suivre tous les cours prévus à l'horaire, les
@@ -142,17 +141,17 @@ En cas de retrait avant le début du cours, elle n'est pas remboursée.
 
 4
 
-La taxe peut être supprimée ou son montant réduit pour une filière
-particulière, sur décision du service.
+La taxe peut être supprimée ou son montant réduit pour une filière particulière,
+sur décision du service.
 
 2
 
 414.110.16
 Déroulement
 
-Art. 9 1Le déroulement de la formation en vue du certificat de culture
-générale et du certificat de maturité spécialisée est conforme au plan d'études
-cadre et fait l'objet de directives de l'école.
+Art. 9 1Le déroulement de la formation en vue du certificat de culture générale
+et du certificat de maturité spécialisée est conforme au plan d'études cadre et
+fait l'objet de directives de l'école.
 2
 
 Pour chaque option, l'organisation de l'année de maturité spécialisée est
@@ -161,36 +160,40 @@ précisée dans une directive de l'école.
 TITRE 2
 Certificat de culture générale
 CHAPITRE 3
-Admission à la filière menant au certificat de culture générale
+Inscription et admission à la filière menant au certificat de culture
+générale1)
 Conditions
 d'admission
 
-Art. 101) 1Sont admis comme élève régulier, les élèves promus en fin de 11e
-pendant l’année civile en cours ou précédente et qui remplissent les exigences
-suivantes:
-a) avoir suivi l'anglais;
-b) avoir suivi au moins 2 disciplines de niveau 2 parmi les 5 suivantes:
-français, mathématiques, allemand, sciences de la nature et anglais au
-second semestre de la 11e;
-c) comptabiliser 26 points sur les 5 disciplines ci-dessus en fin d’année.
-Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
-minimum les conditions fixées par directive du département. Ces conditions
-font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
-l’élève n’est pas admissible en fin d’année.
+Art. 102) 1Peuvent s’inscrire les élèves qui remplissent, pendant l’année civile
+en cours ou précédente, les exigences suivantes à la fin du premier semestre
+de 11e:
+a) avoir suivi l’anglais ;
+b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3.
 2
 
+Sont admis comme élève régulier les élèves promus en fin de 11e, pendant
+l’année civile en cours ou précédente, et qui remplissent les exigences
+suivantes:
+a) avoir suivi l’anglais pendant toute la 11e ;
+b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3 en fin de
+11e.
+Les conditions d’inscription font partie intégrante des conditions d’admission ;
+si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
 3
+
+4
 
 Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
 élèves promus de la section maturité ainsi que ceux de la section moderne et
 d’une classe de raccordement qui ont rempli les conditions de promotion au
-terme du premier et du second semestre de 11e année avec un total de 18
-points au moins en français, allemand, anglais ou italien et mathématiques.
+terme du premier et du second semestre de 11e année avec un total de 18 points
+au moins en français, allemand, anglais ou italien et mathématiques.
 Pondération
 
-Art. 112) Pour calculer le nombre de points requis, à l’exception des résultats
-des élèves concernés par l’article 10, alinéa 3, les moyennes du premier
-semestre et de fin d’année sont pondérées comme suit:
+Art. 113) Pour calculer le nombre de points requis, à l’exception des résultats
+des élèves concernés par l’article 10, alinéa 4, les moyennes du premier
+semestre et de fin d’année sont pondérées comme suit :
 Niveau
 
 Facteur de pondération
@@ -203,27 +206,31 @@ Facteur de pondération
 
 1,5
 
-Art. 123)
-Cas particuliers
+Art. 124)
 
-Art. 134) 1Les élèves d’autres cantons issus de l’école publique sont admis
-comme élèves réguliers s’ils remplissent les conditions d’admission de leur
-canton pour la filière visée. Les conditions particulières fixées dans les accords
-intercantonaux restent réservées.
 1)
 2)
+
 3)
+
 4)
 
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
+(FO 2020 N° 33) avec effet au 1er janvier 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
+(FO 2020 N° 33) avec effet au 1er janvier 2021
 Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 13 mai 2019
-(FO 2019 N° 21) avec effet au 1er juin 2019
 
 3
 
 414.110.16
+Cas particuliers
+
+Art. 135) 1Les élèves d’autres cantons issus de l’école publique sont admis
+comme élèves réguliers s’ils remplissent les conditions d’admission de leur
+canton pour la filière visée. Les conditions particulières fixées dans les accords
+intercantonaux restent réservées.
 Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
 dossier par la direction de l’école sous un statut provisoire. La direction peut
 décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
@@ -234,9 +241,8 @@ atteintes pour des raisons de maîtrise de la langue d’enseignement.
 
 Le statut provisoire implique que les conditions de promotion doivent être
 atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
-de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se
-présenter dans une filière présentant des conditions d’accès au moins
-équivalentes.
+de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se présenter
+dans une filière présentant des conditions d’accès au moins équivalentes.
 Les conditions d’accès pour les élèves issus d’une école privée suisse sont
 définies dans une directive du département.
 4
@@ -247,8 +253,8 @@ d’admission.
 
 En principe, les titulaires d’une maturité gymnasiale ou d’une maturité
 professionnelle n’ont pas la possibilité de suivre gratuitement une voie de
-certificat de culture générale ou de maturité spécialisée. Le service se
-prononce sur une éventuelle dérogation.
+certificat de culture générale ou de maturité spécialisée. Le service se prononce
+sur une éventuelle dérogation.
 6
 
 Clause d'âge
@@ -259,14 +265,14 @@ reconnue pour un degré scolaire déterminé.
 
 Capacité d'accueil
 
-Art. 155)
+Art. 156)
 
 Le nombre d’élèves à plein temps est fixé par le département.
 
 1
 
-La direction d’école limite l’accès en fonction de la capacité d’accueil selon
-des critères de sélection édictés par la direction.
+La direction d’école limite l’accès en fonction de la capacité d’accueil selon des
+critères de sélection édictés par la direction.
 2
 
 Auditeurs
@@ -275,47 +281,48 @@ Art. 16 1Dans la mesure des places disponibles, la direction de l'école peut
 admettre des élèves en qualité d'auditeurs.
 2
 
-Les auditeurs peuvent être soumis à une taxe d'auditeur. La direction de
-l'école décide de l'éventuelle exemption.
+Les auditeurs peuvent être soumis à une taxe d'auditeur. La direction de l'école
+décide de l'éventuelle exemption.
 Admissibilité en 2e
 année
 
-Art. 176) 1La direction de l'école peut décider d'admettre un élève en 2e année
+Art. 177) 1La direction de l'école peut décider d'admettre un élève en 2e année
 du certificat de culture générale sur dossier. Elle se prononce si nécessaire sur
 le rattrapage de certaines évaluations ou travaux effectués en principe en
 première année.
 2
 
 Les élèves non promu-e-s en fin de 1ère année de maturité gymnasiale sont
-admis-es en deuxième année sur dossier, avec un statut d’admission
-provisoire et en fonction des places disponibles, sous réserve de résultats
-minimaux dans certaines disciplines selon une directive interne propre à
-chaque option.
+admis-es en deuxième année sur dossier, avec un statut d’admission provisoire
+et en fonction des places disponibles, sous réserve de résultats minimaux dans
+certaines disciplines selon une directive interne propre à chaque option.
 Changement
 d'option
+5)
 
+6)
+7)
+
+4
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 13 mai 2019
+(FO 2019 N° 21) avec effet au 1er juin 2019
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
+
+414.110.16
 Art. 18 1Un changement d'option est possible et la direction décide de l'année
 d'entrée en formation dans le nouveau cursus. Dans tous les cas, la formation
 dans l'option commence au 4e semestre au plus tard.
 2
 
-La mise à niveau que le changement implique est placée sous la
-responsabilité de la personne en formation.
-5)
-6)
-
-4
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
-
-414.110.16
+La mise à niveau que le changement implique est placée sous la responsabilité
+de la personne en formation.
 Dispenses
 
 Art. 19 1La direction de l'école peut dispenser de certains cours les élèves qui
-sont en mesure de justifier d'une formation de base étendue dans les
-disciplines inscrites au plan d'études. Les élèves doivent néanmoins passer les
-évaluations.
+sont en mesure de justifier d'une formation de base étendue dans les disciplines
+inscrites au plan d'études. Les élèves doivent néanmoins passer les évaluations.
 2
 
 Les élèves qui répètent une année scolaire peuvent être dispensés de suivre
@@ -342,26 +349,27 @@ Art. 20 1Toutes les branches qui figurent au plan d'études font l'objet d'une
 
 L'échelle de notes s'étend de 1 à 6, 6 étant la note maximale. La note 4
 correspond à une évaluation satisfaisant aux exigences juste suffisantes.
+1
+
 Regroupement de
 disciplines
 
 Art. 21
-2
 
-1
-
-Les domaines sont des regroupements de disciplines spécifiques.
-
-ère
-
-En 1 année du certificat de culture générale, la biologie, la chimie et la
-physique sont considérées comme une seule discipline.
 Calcul des
 moyennes
 
 Art. 22 1Les moyennes des disciplines se calculent au centième de point et
 sont arrondies, au demi-point supérieur à partir de vingt-cinq centièmes ou à
 l'entier supérieur à partir de septante-cinq centièmes.
+
+Les domaines sont des regroupements de disciplines spécifiques.
+
+2
+
+En 1ère année du certificat de culture générale, la biologie, la chimie et la
+physique sont considérées comme une seule discipline.
+
 2
 
 L'enseignant peut tenir compte, dans l'établissement des moyennes, de
@@ -391,6 +399,10 @@ Au terme de chaque premier semestre, l'école délivre un bulletin.
 Ce bulletin consigne pour chaque discipline la moyenne des résultats obtenus
 par l'élève pendant le semestre, exprimée en point entier ou demi-point. Le
 bulletin est indicatif, sauf pour les élèves admis conditionnellement ou
+
+5
+
+414.110.16
 provisoirement et les élèves qui répètent l'année ; le bulletin prend alors une
 valeur décisionnelle.
 Bulletin annuel
@@ -401,14 +413,11 @@ Art. 24
 
 Au terme de chaque année, l'école délivre un bulletin.
 
-5
-
-414.110.16
 2
 
 Ce bulletin consigne pour chaque discipline la moyenne des résultats obtenus
-par l'élève sur l'année, exprimée en point entier ou demi-point. Le bulletin a
-une valeur décisionnelle.
+par l'élève sur l'année, exprimée en point entier ou demi-point. Le bulletin a une
+valeur décisionnelle.
 Conditions de
 promotion
 
@@ -425,12 +434,12 @@ Conditions
 d'admission pour
 l'option pédagogie
 
-Art. 267) 1En sus des conditions de promotion, les personnes en formation
+Art. 268) 1En sus des conditions de promotion, les personnes en formation
 doivent satisfaire aux conditions cumulatives suivantes en fin de 1ère année du
 certificat de culture générale :
 a) une moyenne de français égale ou supérieure à 4.5 ;
-b) une seule insuffisance dans les disciplines de mathématiques ou
-d'allemand, pas inférieure à 3.5 ;
+b) une seule insuffisance dans les disciplines de mathématiques ou d'allemand,
+pas inférieure à 3.5 ;
 c) un minimum de 8 points en additionnant les moyennes des deux disciplines
 "biologie, chimie, physique" et "histoire, géographie, civisme (HGC)" ;
 d) avoir suivi l’allemand en langue 2 dès la 1ère année.
@@ -438,14 +447,14 @@ d) avoir suivi l’allemand en langue 2 dès la 1ère année.
 
 Les admissions sont limitées à la capacité d’accueil d’une classe ; une
 éventuelle régulation s’effectue sur la base du nombre de points obtenus en
-cumulant les moyennes de français, d’allemand et de mathématiques ou, en
-cas d’égalité, avec la moyenne générale au centième.
+cumulant les moyennes de français, d’allemand et de mathématiques ou, en cas
+d’égalité, avec la moyenne générale au centième.
 En dérogation à l’article 17, alinéa 2, les élèves non promu-e-s de 1ère année
-de maturité gymnasiale qui souhaitent entrer en 2ème année en option
-pédagogie sont admis-es, pour autant que toutes les places n’aient pas été
-pourvues au sens de l’alinéa 2, s’ils ou elles ont au minimum 12,5 points
-(mathématiques, français, allemand) ; si besoin, les places sont attribuées sur
-la base du nombre de points obtenus calculés au centième.
+de maturité gymnasiale qui souhaitent entrer en 2ème année en option pédagogie
+sont admis-es, pour autant que toutes les places n’aient pas été pourvues au
+sens de l’alinéa 2, s’ils ou elles ont au minimum 12,5 points (mathématiques,
+français, allemand) ; si besoin, les places sont attribuées sur la base du nombre
+de points obtenus calculés au centième.
 3
 
 Conditions
@@ -458,6 +467,14 @@ culture générale :
 a) une moyenne de la discipline "biologie, chimie, physique" égale ou
 supérieure à 4.0.
 
+8)
+
+6
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1er février 2017 et A
+du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
+
+414.110.16
 Conditions de
 promotion pour
 l'option santé et
@@ -468,14 +485,6 @@ doivent satisfaire à la condition suivante en fin de 2e année du certificat de
 culture générale :
 a) validation du dossier stage.
 
-7)
-
-6
-
-Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017 et
-A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
-
-414.110.16
 Décision de
 promotion
 
@@ -500,8 +509,8 @@ inférieur.
 2
 
 En première et deuxième année, les élèves qui répètent l'année doivent
-satisfaire aux conditions de promotion dès la fin du premier semestre de
-l'année de répétition. Dans le cas contraire, ils doivent quitter l'école.
+satisfaire aux conditions de promotion dès la fin du premier semestre de l'année
+de répétition. Dans le cas contraire, ils doivent quitter l'école.
 Répétition
 
 Art. 31 1La répétition successive de la première et la deuxième année n'est
@@ -511,8 +520,8 @@ excéder cinq ans. Une année scolaire ne peut être répétée plus d'une fois.
 2
 
 La répétition peut être refusée par la direction, notamment lorsque l'échec est
-dû à des absences fréquentes ou injustifiées, à des problèmes de
-comportement ou à des résultats très nettement insuffisants.
+dû à des absences fréquentes ou injustifiées, à des problèmes de comportement
+ou à des résultats très nettement insuffisants.
 Retrait
 
 Art. 32 Tout retrait pendant la formation est considéré comme un échec de
@@ -542,23 +551,27 @@ un expert ou une experte.
 
 En cas d'empêchement soudain d'un membre du jury, la direction de l'école
 peut temporairement le remplacer.
+
+7
+
+414.110.16
 Disciplines et
 domaines
 
 Art. 35 1Pour l'établissement du certificat de culture générale sont pris en
 compte les résultats des disciplines et domaines suivants :
 a) toutes les options :
-– français ;
-– 2e langue nationale ;
-– anglais ;
-7
-
-414.110.16
+–
+–
+–
 –
 –
 –
 –
 
+français ;
+2e langue nationale ;
+anglais ;
 bureautique, informatique, communication ;
 domaine "histoire, géographie, civisme / économie, droit et société" ;
 mathématiques ;
@@ -644,15 +657,17 @@ instrument secondaire ;
 disciplines musicales.
 
 g) en sus pour l'option sport :
-–
-–
-–
-–
-–
-–
-–
 
 8
+
+414.110.16
+–
+–
+–
+–
+–
+–
+–
 
 psychologie ;
 philosophie, éthique ;
@@ -662,32 +677,25 @@ disciplines sportives I ;
 disciplines sportives II ;
 sciences expérimentales du sport.
 
-414.110.16
 2
 
 Seuls les résultats de la dernière année enseignée sont pris en compte.
 
 3
 
-Dans les domaines, la pondération des notes de disciplines est faite au
-prorata du nombre d'heures enseignées.
+Dans les domaines, la pondération des notes de disciplines est faite au prorata
+du nombre d'heures enseignées.
 4
 
 Restent réservées les conditions particulières relatives aux dispenses
 d'examen.
 Examens du
-Art. 368)
-certificat de culture final :
+Art. 369) 1Les disciplines ou domaines suivants sont soumis à un examen final :
+certificat de culture
 générale
-
-1
-
-Les disciplines ou domaines suivants sont soumis à un examen
-
 Disciplines ou domaines
 
-écrit
-
+Genre d'examens
 oral
 
 x
@@ -734,14 +742,6 @@ ou
 géographie,
 civisme"
 - créativité
-- mathématiques
-- psychologie
-- "philosophie,
-éthique"
-ou
-"histoire,
-géographie,
-civisme"
 
 x
 
@@ -750,12 +750,10 @@ Option santé
 Option travail
 social
 
-Option arts
-visuels
+9)
 
-8)
+écrit
 
-Genre d'examens
 pratique
 
 x
@@ -772,25 +770,29 @@ x
 x
 
 x
-x
-x
 
-x
-
-x
-
-Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017 et
-A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
+Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017 et A
+du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
 
 9
 
 414.110.16
+Option arts
+visuels
 
 Option
 musique
 
 Option sport
 
+- mathématiques
+- psychologie
+- "philosophie,
+éthique"
+ou
+"histoire,
+géographie,
+civisme"
 - dessin
 - mathématiques
 - psychologie
@@ -811,6 +813,12 @@ géographie,
 civisme"
 - disciplines sportives
 
+x
+x
+
+x
+
+x
 x
 x
 
@@ -848,26 +856,25 @@ du certificat
 Art. 38 1La moyenne finale de chaque discipline inscrite dans le certificat de
 culture générale correspond à :
 a) la moyenne des notes de la dernière année enseignée de la discipline
-considérée si celle-ci n'est pas soumise à examen. Elle est arrondie au
-demi-point ou à l'entier ;
+considérée si celle-ci n'est pas soumise à examen. Elle est arrondie au demipoint ou à l'entier ;
 b) la moyenne à parts égales de la note de la dernière année enseignée et de
-la note obtenue à l'examen dans la discipline considérée. Elle est arrondie
-au demi-point ou à l'entier, de telle façon que, sur l'ensemble des disciplines
+la note obtenue à l'examen dans la discipline considérée. Elle est arrondie au
+demi-point ou à l'entier, de telle façon que, sur l'ensemble des disciplines
 d'examen concernées, le total des gains n'excède pas un quart de point.
 2
 
 L'ordre de traitement des notes pour l'application de l'alinéa 1b) est défini
 comme suit :
-a) les notes inférieures à 4 sont arrondies au demi-point ou à l'entier de
-manière à minimiser le nombre d'insuffisances, avec un gain total nul ou
-d'un quart de point ;
-b) les notes supérieures ou égales à 4 sont ensuite arrondies au demi-point ou
-à l'entier, avec un gain total, cumulé à celui de la lettre a), nul ou d'un quart
-de point.
 
 10
 
 414.110.16
+a) les notes inférieures à 4 sont arrondies au demi-point ou à l'entier de manière
+à minimiser le nombre d'insuffisances, avec un gain total nul ou d'un quart de
+point ;
+b) les notes supérieures ou égales à 4 sont ensuite arrondies au demi-point ou
+à l'entier, avec un gain total, cumulé à celui de la lettre a), nul ou d'un quart
+de point.
 3
 
 La moyenne générale est calculée sur l'ensemble des notes finales des
@@ -899,10 +906,10 @@ seule fois et pour autant que l'année finale soit également répétée.
 2
 
 Les élèves qui répètent l'année terminale peuvent demander à être dispensés
-des disciplines qui ne font pas l'objet d'un examen et dans lesquelles la note
-5.0 au minimum a été obtenue. La note est reprise pour établir le nouveau
-bulletin de certificat. L'éducation physique est obligatoire et ne peut faire l'objet
-d'une dispense pendant la répétition de l'année.
+des disciplines qui ne font pas l'objet d'un examen et dans lesquelles la note 5.0
+au minimum a été obtenue. La note est reprise pour établir le nouveau bulletin
+de certificat. L'éducation physique est obligatoire et ne peut faire l'objet d'une
+dispense pendant la répétition de l'année.
 
 TITRE 3
 Maturité spécialisée
@@ -911,35 +918,36 @@ Admission à la filière menant au certificat de maturité spécialisée
 Conditions
 d'admission
 
-Art. 429) 1Pour être admis en filière de maturité spécialisée de la même option
+Art. 4210) 1Pour être admis en filière de maturité spécialisée de la même option
 que celle de leur certificat de culture générale, les élèves doivent remplir les
 conditions cumulatives suivantes :
 a) être titulaire d’un certificat de culture générale obtenu dans les 2 ans
 précédant l’inscription à la maturité spécialisée ;
-b) répondre aux conditions d'admission de l'option choisie, conditions fixées
-par une directive de l'école.
-Le délai de l’alinéa 1, lettre a, est d’un an concernant l’admission en
-maturité spécialisée option pédagogie.
+b) répondre aux conditions d'admission de l'option choisie, conditions fixées par
+une directive de l'école.
+
+10)
+
+Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
+
+11
+
+414.110.16
+Le délai de l’alinéa 1, lettre a, est d’un an concernant l’admission en maturité
+spécialisée option pédagogie.
 1bis
 
 2
 
 Pour être admis dans une option différente du certificat de culture générale,
-peuvent être exigés des résultats minimaux au certificat de culture générale,
-des stages professionnels et/ou linguistiques et/ou des compléments de
-formation. Ces compléments peuvent faire l'objet d'un examen. Les conditions
-sont fixées dans une directive de l'école.
+peuvent être exigés des résultats minimaux au certificat de culture générale, des
+stages professionnels et/ou linguistiques et/ou des compléments de formation.
+Ces compléments peuvent faire l'objet d'un examen. Les conditions sont fixées
+dans une directive de l'école.
 3
 
 La direction peut déroger aux délais prévus en cas de motifs suffisants.
 
-9)
-
-Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
-
-11
-
-414.110.16
 CHAPITRE 7
 Examens et conditions de réussite du certificat de maturité
 
@@ -955,8 +963,8 @@ La maturité spécialisée pédagogie comprend :
 
 a) le certificat de culture générale ;
 b) des cours théoriques ;
-c) un travail de maturité en lien avec le domaine pédagogique, selon les
-critères définis dans une directive séparée.
+c) un travail de maturité en lien avec le domaine pédagogique, selon les critères
+définis dans une directive séparée.
 2
 
 La maturité spécialisée santé comprend :
@@ -966,8 +974,8 @@ b) des cours théoriques et pratiques validés selon les critères définis par 
 directive séparée ;
 c) des stages pratiques validés selon les critères définis par une directive
 séparée ;
-d) un travail de maturité en lien avec le domaine santé, selon les critères
-définis dans une directive séparée.
+d) un travail de maturité en lien avec le domaine santé, selon les critères définis
+dans une directive séparée.
 3
 
 La maturité spécialisée travail social comprend :
@@ -975,8 +983,8 @@ La maturité spécialisée travail social comprend :
 a) le certificat de culture générale ;
 b) des stages pratiques validés selon les critères définis par une directive
 séparée ;
-c) un travail de maturité en lien avec le domaine social, selon les critères
-définis dans une directive séparée.
+c) un travail de maturité en lien avec le domaine social, selon les critères définis
+dans une directive séparée.
 Admission à
 l'examen de
 maturité option
@@ -988,15 +996,19 @@ insuffisance au travail de maturité compte comme un échec à l'année en cours
 
 Obtention du titre
 
-Art. 45 1La maturité spécialisée option pédagogie est obtenue si les
-conditions cumulatives suivantes sont remplies :
+Art. 45 1La maturité spécialisée option pédagogie est obtenue si les conditions
+cumulatives suivantes sont remplies :
 a) le total des points de français, allemand, mathématiques, sciences
 expérimentales, sciences humaines et du travail de maturité est égal au
 moins à 24 ;
 b) le total des points des branches citées en a) et l'anglais est égal au moins à
 28 ;
-c) ne pas avoir plus de deux notes inferieures à 4.0 dans les branches citées
-en a) ;
+
+12
+
+414.110.16
+c) ne pas avoir plus de deux notes inferieures à 4.0 dans les branches citées en
+a) ;
 d) ne pas avoir plus de 1 point d’écart à 4 dans les branches citées en a).
 2
 
@@ -1005,10 +1017,6 @@ suivantes sont remplies :
 a) les cours théoriques et pratiques ont été réussis ;
 b) les stages pratiques ont été réussis et validés ;
 c) le travail de maturité a obtenu au moins la mention « suffisant ».
-
-12
-
-414.110.16
 3
 
 La maturité spécialisée option travail social est obtenue si les conditions
@@ -1017,7 +1025,7 @@ a) les stages pratiques ont été réussis et validés ;
 b) le travail de maturité a obtenu au moins la mention « suffisant ».
 Échec
 
-Art. 4610) 1Tout retrait pendant la formation est considéré comme un échec de
+Art. 4611) 1Tout retrait pendant la formation est considéré comme un échec de
 l’année en cours.
 En cas d’échec en maturité spécialisée option pédagogie, il n'est possible de
 se représenter qu'une seule fois à l'examen. Tous les examens des disciplines
@@ -1031,8 +1039,8 @@ représenter qu’une seule fois. Un travail de maturité insuffisant implique u
 calendrier et les modalités d’une répétition.
 3
 
-En cas d’échec en maturité spécialisée option travail social, il n’est possible
-de se représenter qu’une seule fois. Un échec au stage spécifique implique un
+En cas d’échec en maturité spécialisée option travail social, il n’est possible de
+se représenter qu’une seule fois. Un échec au stage spécifique implique un
 échec à la maturité spécialisée. Un travail de maturité insuffisant implique un
 échec à la maturité spécialisée. Le travail de maturité et le stage spécifique de
 20 semaines au minimum doivent être refaits.
@@ -1055,31 +1063,27 @@ ou les résultats d'examen ;
 - la signature de la direction de l’école et du département, ainsi que le lieu et
 la date.
 
+11)
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017
+
+13
+
+414.110.16
 TITRE 4
 Dispositions finales
 CHAPITRE 8
 Abrogation
 
-Art. 4811) 1Le présent règlement abroge le règlement des études, admission,
+Art. 4812) 1Le présent règlement abroge le règlement des études, admission,
 promotion, examens, option santé, option socio-pédagogique de l'École du
 secteur tertiaire du Centre interrégional de formation des Montagnes
-neuchâteloise, du 16 janvier 200612).
-
-10)
-
-Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017
-Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
-12) FO 2006 N° 6
-11)
-
-13
-
-414.110.16
+neuchâteloise, du 16 janvier 200613).
 2
 
 Le présent règlement abroge le règlement de la filière du certificat de culture
-générale de l'École supérieure Numa-Droz du Lycée Jean-Piaget, du 16
-janvier 200613).
+générale de l'École supérieure Numa-Droz du Lycée Jean-Piaget, du 16 janvier
+200614).
 Recours
 
 Art. 49 1Les décisions rendues en application du présent règlement peuvent
@@ -1087,8 +1091,8 @@ faire l'objet d'un recours auprès du Département de l'éducation et de la fami
 Château, 2001 Neuchâtel.
 2
 
-Le recours doit être adressé par écrit conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197914).
+Le recours doit être adressé par écrit conformément à la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197915).
 Entrée en vigueur
 
 Art. 50 1Le présent règlement entre en vigueur au début de l'année scolaire
@@ -1099,13 +1103,15 @@ Pour les élèves qui ont commencé la filière menant au certificat de culture
 générale avant 2016, des dispositions transitoires sont fixées par directive.
 3
 
-Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
-législation neuchâteloise.
+Il sera publié dans la Feuille officielle et sera inséré au Recueil de la législation
+neuchâteloise.
 
+12)
+
+Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
+FO 2006 N° 6
+14) FO 2006 N° 6
+15) RSN 152.130
 13)
-14)
 
 14
-
-FO 2006 N° 6
-RSN 152.130
