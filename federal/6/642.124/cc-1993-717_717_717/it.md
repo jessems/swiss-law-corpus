@@ -4,226 +4,110 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordinanza del DFF del 10 dicembre 1992 sulla scadenza e gli interessi nell'imposta federale diretta"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20200101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza del DFF
-sulla scadenza e gli interessi
-nell’imposta federale diretta1
-
 642.124
 
-del 10 dicembre 1992 (Stato 1° gennaio 2020)
+Ordinanza del DFF<br>sulla scadenza e gli interessi<br>nell’imposta federale diretta**[^1]**
+
+del 10 dicembre 1992 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
 
 Il Dipartimento delle finanze (DFF),
-visti gli articoli 161 a 164 e 168 della legge federale del 14 dicembre 19902
-sull’imposta federale diretta (LIFD);
-visto l’articolo 1 lettera c dell’ordinanza del 18 dicembre 19913
-su deleghe di competenza al Dipartimento delle finanze per quanto concerne
-l’imposta federale diretta,
+
+visti gli articoli 161 a 164 e 168 della legge federale del 14 dicembre 1990[^2] <br>sull’imposta federale diretta (LIFD); <br>visto l’articolo 1 lettera c dell’ordinanza del 18 dicembre 1991[^3] <br>su deleghe di competenza al Dipartimento delle finanze per quanto concerne l’imposta federale diretta,
+
 ordina:
 
-Art. 1
+###### Art. 1 Scadenze
 
-Scadenze
+<sup>1</sup> Il termine generale di scadenza è il 1° marzo dell’anno civile successivo a quello fiscale. Per questo termine deve essere allestito un calcolo provvisorio o definitivo giusta l’articolo 162 capoverso 1 LIFD. Il Cantone può tuttavia rinunciare ad allestire calcoli provvisori per importi inferiori a 300 franchi.[^4]
 
-1 Il termine generale di scadenza è il 1° marzo dell’anno civile successivo a quello
+<sup>2</sup> Sono salvi i termini particolari di scadenza a tenore dell’articolo 161 capoversi 3 e 4 LIFD.
 
-fiscale. Per questo termine deve essere allestito un calcolo provvisorio o definitivo
-giusta l’articolo 162 capoverso 1 LIFD. Il Cantone può tuttavia rinunciare ad allestire calcoli provvisori per importi inferiori a 300 franchi.4
-2 Sono salvi i termini particolari di scadenza a tenore dell’articolo 161 capoversi 3 e
-4 LIFD.
-3 L’amministrazione cantonale dell’imposta federale diretta può anticipare il termine
-di scadenza fino a due mesi dopo la chiusura dell’esercizio commerciale per le persone giuridiche il cui esercizio commerciale non coincide con l’anno civile (periodo
-fiscale giusta l’art. 79 cpv. 2 LIFD).
+<sup>3</sup> L’amministrazione cantonale dell’imposta federale diretta può anticipare il termine di scadenza fino a due mesi dopo la chiusura dell’esercizio commerciale per le persone giuridiche il cui esercizio commerciale non coincide con l’anno civile (periodo fiscale giusta l’art. 79 cpv. 2 LIFD).
 
-Art. 2
+###### Art. 2 Riscossione a rate anticipate
 
-Riscossione a rate anticipate
+<sup>1</sup> L’Amministrazione federale delle contribuzioni può autorizzare l’amministrazione cantonale dell’imposta federale diretta, se ne fa domanda, a riscuotere, anticipatamente e a rate, l’imposta federale diretta.
 
-1 L’Amministrazione federale delle contribuzioni può autorizzare l’amministrazione
+<sup>2</sup> Sui pagamenti rateali è concesso un interesse rimunerativo ai sensi dell’articolo 4.
 
-cantonale dell’imposta federale diretta, se ne fa domanda, a riscuotere, anticipatamente e a rate, l’imposta federale diretta.
-2 Sui pagamenti rateali è concesso un interesse rimunerativo ai sensi dell’articolo 4.
-3 L’interesse di mora non è dovuto nei casi di riscossione a rate anticipate.
+<sup>3</sup> L’interesse di mora non è dovuto nei casi di riscossione a rate anticipate.
 
-RU 1993 717
-1
-Nuovo testo giusta il n. I dell’O del DFF del 17 ott. 2016, in vigore dal 1° gen. 2017
-(RU 2016 3683).
-2
-RS 642.11
-3
-RS 642.118
-4
-Per. introdotto dal n. I dell’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001
-(RU 2001 1057). Giusta il n. II di detta mod. si applica per la prima volta alle imposte del
-periodo fiscale 2001.
+###### Art. 3 Interesse di mora
 
-1
+<sup>1</sup>
 
-642.124
-Art. 3
+L’interesse decorre 30 giorni:
 
-Imposte
+- a. dopo la notificazione del calcolo definitivo o provvisorio;
+- b. dopo il termine originario di scadenza per i casi di ricupero d’imposta (art. 151 cpv. 1 LIFD);
+- c. dopo la notificazione di decisioni di multe e spese ai sensi dell’articolo 185 LIFD.
 
-Interesse di mora
+<sup>2</sup> Il Dipartimento federale delle finanze fissa il tasso d’interesse di mora per ogni anno civile e lo pubblica in un’appendice alla presente ordinanza.
 
-1 L’interesse decorre 30 giorni:
+<sup>3</sup> Il tasso d’interesse si applica a tutti i crediti fiscali, multe e spese del relativo anno civile. Il tasso d’interesse applicabile all’inizio di una procedura d’esecuzione rimane tuttavia valido sino alla chiusura della stessa.
 
-a.
+###### Art. 4 Interesse rimunerativo
 
-dopo la notificazione del calcolo definitivo o provvisorio;
+<sup>1</sup>
 
-b.
+Fatto salvo il capoverso 2, l’interesse rimunerativo è concesso:
 
-dopo il termine originario di scadenza per i casi di ricupero d’imposta
-(art. 151 cpv. 1 LIFD);
+- a. sui pagamenti rateali e su altri pagamenti eseguiti prima della scadenza, dal momento in cui il pagamento è pervenuto fino alla scadenza originaria;
+- b. sugli averi dei contribuenti, pure dopo la scadenza originaria, sempreché tali crediti siano riconducibili a pagamenti volontari.
 
-c.
+<sup>2</sup> Se la restituzione avviene entro 30 giorni dal momento in cui è pervenuto il pagamento non è dovuto alcun interesse.
 
-dopo la notificazione di decisioni di multe e spese ai sensi dell’articolo 185
-LIFD.
+<sup>3</sup> Il Dipartimento federale delle finanze fissa il tasso d’interesse rimunerativo per ogni anno civile e lo pubblica in un’appendice alla presente ordinanza. I Cantoni che riscuotono l’imposta a rate anticipate possono applicare tale tasso d’interesse oltre il relativo anno civile e sino alla scadenza dell’imposta.
 
-2 Il Dipartimento federale delle finanze fissa il tasso d’interesse di mora per ogni
+###### Art. 5 Interessi sulle eccedenze d’imposta da restituire
 
-anno civile e lo pubblica in un’appendice alla presente ordinanza.
-3 Il tasso d’interesse si applica a tutti i crediti fiscali, multe e spese del relativo anno
+<sup>1</sup> È concesso un interesse sul rimborso delle somme riscosse in eccedenza, risultanti da un conteggio definitivo o provvisorio successivamente ridotto.
 
-civile. Il tasso d’interesse applicabile all’inizio di una procedura d’esecuzione rimane tuttavia valido sino alla chiusura della stessa.
-Art. 4
+<sup>2</sup> Il tasso d’interesse sulle eccedenze d’imposta da restituire corrisponde a quello dell’interesse di mora di cui all’articolo 3 capoverso 2.
 
-Interesse rimunerativo
+<sup>3</sup> Il tasso d’interesse si applica a tutti i crediti dei contribuenti nel relativo anno civile.
 
-1 Fatto salvo il capoverso 2, l’interesse rimunerativo è concesso:
+###### Art. 6 Entrata in vigore
 
-a.
+La presente ordinanza entra in vigore il 1° gennaio 1995 e si applica per la prima volta alle imposte dell’anno 1995.
 
-sui pagamenti rateali e su altri pagamenti eseguiti prima della scadenza, dal
-momento in cui il pagamento è pervenuto fino alla scadenza originaria;
+Appendice
 
-b.
-
-sugli averi dei contribuenti, pure dopo la scadenza originaria, sempreché tali
-crediti siano riconducibili a pagamenti volontari.
-
-2 Se la restituzione avviene entro 30 giorni dal momento in cui è pervenuto il paga-
-
-mento non è dovuto alcun interesse.
-3 Il Dipartimento federale delle finanze fissa il tasso d’interesse rimunerativo per
-
-ogni anno civile e lo pubblica in un’appendice alla presente ordinanza. I Cantoni che
-riscuotono l’imposta a rate anticipate possono applicare tale tasso d’interesse oltre il
-relativo anno civile e sino alla scadenza dell’imposta.
-Art. 5
-
-Interessi sulle eccedenze d’imposta da restituire
-
-1 È concesso un interesse sul rimborso delle somme riscosse in eccedenza, risultanti
-
-da un conteggio definitivo o provvisorio successivamente ridotto.
-2 Il tasso d’interesse sulle eccedenze d’imposta da restituire corrisponde a quello
-
-dell’interesse di mora di cui all’articolo 3 capoverso 2.
-3 Il tasso d’interesse si applica a tutti i crediti dei contribuenti nel relativo anno
-
-civile.
-Art. 6
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 1995 e si applica per la prima
-volta alle imposte dell’anno 1995.
-
-2
-
-642.124
-
-Scadenza e interessi nell’imposta federale diretta. O del DFF
-
-Appendice5
 (art. 3 cpv. 2, 4 cpv. 3 e 5 cpv. 2)
-Per l’anno civile 2020, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo (art. 4 cpv. 3) e agli interessi sulle eccedenze d’imposta da restituire (art. 5
-cpv. 2) si applicano i tassi indicati nella seguente tabella6.
-In vigore per
 
-Interesse di mora e sulle
-eccedenze d’imposta da restituire
-(in %)
+Per l’anno civile 2021, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo (art. 4 cpv. 3) e agli interessi sulle eccedenze d’imposta da restituire (art. 5 cpv. 2) si applicano i tassi indicati nella seguente tabella[^5].
 
-Interesse rimunerativo sui pagamenti
-anticipati (in %)
+| In vigore per | Interesse di mora e sulle <br>eccedenze d’imposta da restituire <br>(in %) | Interesse rimunerativo sui pagamenti anticipati (in %) |
+|---|---|---|
+| 2021 | 3,0 | 0 |
+| 2020**[^6]** | 3,0 | 0 |
+| 2019[^7] | 3,0 | 0 |
+| 2018[^8] | 3,0 | 0 |
+| 2017[^9] | 3,0 | 0 |
+| 2016[^10] | 3,0 | 0,25 |
+| 2015[^11] | 3,0 | 0,25 |
+| 2014[^12] | 3,0 | 0,25 |
+| 2013[^13] | 3,0 | 0,25 |
+| 2012[^14] | 3,0 | 1,0 |
+| 2011[^15] | 3,5 | 1,0 |
 
-2020
-20197
-20188
-20179
-201610
-201511
-201412
-201313
-201214
-201115
-201016
-
-3,0
-3,0
-3,0
-3,0
-3,0
-3,0
-3,0
-3,0
-3,0
-3,5
-3,5
-
-0
-0
-0
-0
-0,25
-0,25
-0,25
-0,25
-1,0
-1,0
-1,0
-
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
-Introdotta dal n. I dell’O del DFF del 29 nov. 1994 (RU 1994 2786). Nuovo testo giusta il
-n. I dell’O del DFF del 10 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3215).
-La tabella contiene anche i tassi d’interesse fissati in precedenza che vengono tuttora
-frequentemente utilizzati.
-Mod. del 12 ott. 2018, RU 2018 3817
-Mod. del 2 ott. 2017, RU 2017 5829
-Mod. del 17 ott. 2016, RU 2016 3683
-Mod. del 21 ago. 2015, RU 2015 2949
-Mod. del 19 ago. 2014, RU 2014 2751
-Mod. del 27 set. 2013, RU 2013 3507
-Mod. del 21 set. 2012, RU 2012 5425
-Mod. del 29 set. 2011, RU 2011 4545
-Mod. del 23 nov. 2010, RU 2010 5189
-Mod. del 22 set. 2009, RU 2009 5397
-
-3
-
-642.124
-
-4
-
-Imposte
+[^1]: Nuovo testo giusta il n. I dell’O del DFF del 17 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3683).
+[^2]: RS 642.11
+[^3]: RS 642.118
+[^4]: Per. introdotto dal n. I dell’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1057). Giusta il n. II di detta mod. si applica per la prima volta alle imposte del periodo fiscale 2001.
+[^5]: La tabella contiene anche i tassi d’interesse fissati in precedenza che vengono tuttora frequentemente utilizzati.
+[^6]: Mod. del 10 ott. 2019 (RU 2019 3215)
+[^7]: Mod. del 12 ott. 2018 (RU 2018 3817)
+[^8]: Mod. del 2 ott. 2017 (RU 2017 5829)
+[^9]: Mod. del 17 ott. 2016 (RU 2016 3683)
+[^10]: Mod. del 21 ago. 2015 (RU 2015 2949)
+[^11]: Mod. del 19 ago. 2014 (RU 2014 2751)
+[^12]: Mod. del 27 set. 2013 (RU 2013 3507)
+[^13]: Mod. del 21 set. 2012 (RU 2012 5425)
+[^14]: Mod. del 29 set. 2011 (RU 2011 4545)
+[^15]: Mod. del 23 nov. 2010 (RU 2010 5189)
