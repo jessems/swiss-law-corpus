@@ -5,1340 +5,596 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Legge federale del 17 dicembre 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Legge sul libero passaggio, LFLP)"
 short: "LFLP"
 lang: "it"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20171001-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sul libero passaggio nella previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità
-
 831.42
+
+Legge federale<br>sul libero passaggio nella previdenza professionale<br>per la vecchiaia, i superstiti e l’invalidità
 
 (Legge sul libero passaggio, LFLP)
-del 17 dicembre 1993 (Stato 1° ottobre 2017)
+
+del 17 dicembre 1993 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 34quater e 64 della Costituzione federale1;2
-visto il messaggio del Consiglio federale del 26 febbraio 19923,
+
+visti gli articoli 34<sup>quater</sup> e 64 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 26 febbraio 1992[^3],
+
 decreta:
 
-Sezione 1: Campo d’applicazione
-Art. 1
-1 La presente legge disciplina le pretese dell’assicurato in caso di libero passaggio
+# Sezione 1: Campo d’applicazione
 
-nell’ambito della previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
-2 Essa si applica a tutti i rapporti di previdenza nei quali un istituto di previdenza di
+###### Art. 1
 
-diritto privato o di diritto pubblico accorda, sulla base delle sue prescrizioni (regolamento), un diritto alle prestazioni al raggiungimento del limite d’età oppure in caso
-di morte o invalidità (caso di previdenza).
-3 Essa si applica per analogia ai regimi di pensionamento in cui l’assicurato ha
+<sup>1</sup> La presente legge disciplina le pretese dell’assicurato in caso di libero passaggio nell’ambito della previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
-diritto a prestazioni all’insorgere di un caso di previdenza.
+<sup>2</sup> Essa si applica a tutti i rapporti di previdenza nei quali un istituto di previdenza di diritto privato o di diritto pubblico accorda, sulla base delle sue prescrizioni (regolamento), un diritto alle prestazioni al raggiungimento del limite d’età oppure in caso di morte o invalidità (caso di previdenza).
 
-Sezione 2:
-Diritti e obblighi dell’istituto di previdenza in caso di uscita
-dell’assicurato
-Art. 2
+<sup>3</sup> Essa si applica per analogia ai regimi di pensionamento in cui l’assicurato ha diritto a prestazioni all’insorgere di un caso di previdenza.
 
-Prestazioni d’uscita
+# Sezione 2: Diritti e obblighi dell’istituto di previdenza in caso di uscita dell’assicurato
 
-1 L’assicurato che lascia l’istituto di previdenza prima che insorga un caso di previ-
+###### Art. 2 Prestazioni d’uscita
 
-denza (caso di libero passaggio) ha diritto a una prestazione d’uscita.
-1bis L’assicurato ha diritto a una prestazione d’uscita anche se lascia l’istituto di
-previdenza a un’età compresa fra l’età minima per il pensionamento anticipato e
-l’età ordinaria di pensionamento previste dal regolamento, e continua ad esercitare
-un’attività lucrativa o è annunciato all’assicurazione contro la disoccupazione. Se il
+<sup>1</sup> L’assicurato che lascia l’istituto di previdenza prima che insorga un caso di previdenza (caso di libero passaggio) ha diritto a una prestazione d’uscita.
 
-RU 1994 2386
-1
-[CS 1 3; RU 1973 429]. A queste disp. corrispondono ora gli art. 111 a 113 e 122 della
-Cost. del 18 apr. 1999 (RS 101).
-2
-Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2693; FF 2000 205).
-3
-FF 1992 III 477
+<sup>1bis</sup> L’assicurato ha diritto a una prestazione d’uscita anche se lascia l’istituto di previdenza a un’età compresa fra l’età minima per il pensionamento anticipato e l’età ordinaria di pensionamento previste dal regolamento, e continua ad esercitare un’attività lucrativa o è annunciato all’assicurazione contro la disoccupazione. Se il regolamento non la stabilisce, l’età ordinaria di pensionamento è determinata conformemente all’articolo 13 capoverso 1 della legge federale del 25 giugno 1982[^4] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP).[^5]
 
-1
+<sup>1ter</sup> Ha altresì diritto a una prestazione d’uscita l’assicurato la cui rendita dell’assicurazione per l’invalidità è stata ridotta o soppressa dopo l’abbassamento del grado d’invalidità; il diritto dell’assicurato nasce nel momento in cui terminano la proroga temporanea del rapporto di assicurazione e il mantenimento del diritto alle prestazioni ai sensi dell’articolo 26*a* capoversi 1 e 2 LPP.[^6]
 
-831.42
+<sup>2</sup> L’istituto di previdenza fissa nel regolamento l’ammontare della prestazione d’uscita; tale prestazione deve essere almeno uguale alla prestazione d’uscita calcolata secondo le disposizioni della sezione 4.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>3</sup> La prestazione d’uscita è esigibile con l’uscita dall’istituto di previdenza. A partire da tale momento frutta un interesse conformemente all’articolo 15 capoverso 2 LPP.[^7]
 
-regolamento non la stabilisce, l’età ordinaria di pensionamento è determinata conformemente all’articolo 13 capoverso 1 della legge federale del 25 giugno 19824 sulla
-previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP).5
-1ter Ha altresì diritto a una prestazione d’uscita l’assicurato la cui rendita dell’assicu-
+<sup>4</sup> Se 30 giorni dopo aver ricevuto tutte le indicazioni necessarie l’istituto di previdenza non ha versato la prestazione d’uscita esigibile, da tale momento è dovuto un interesse di mora secondo l’articolo 26 capoverso 2.[^8]
 
-razione per l’invalidità è stata ridotta o soppressa dopo l’abbassamento del grado
-d’invalidità; il diritto dell’assicurato nasce nel momento in cui terminano la proroga
-temporanea del rapporto di assicurazione e il mantenimento del diritto alle prestazioni ai sensi dell’articolo 26a capoversi 1 e 2 LPP.6
-2 L’istituto
+###### Art. 3 Passaggio in un altro istituto di previdenza
 
-di previdenza fissa nel regolamento l’ammontare della prestazione
-d’uscita; tale prestazione deve essere almeno uguale alla prestazione d’uscita calcolata secondo le disposizioni della sezione 4.
+<sup>1</sup> Se l’assicurato entra in un nuovo istituto di previdenza, il precedente istituto di previdenza deve versare la prestazione d’uscita al nuovo istituto.
 
-3 La prestazione d’uscita è esigibile con l’uscita dall’istituto di previdenza. A partire
+<sup>2</sup> Se il precedente istituto di previdenza ha l’obbligo di versare prestazioni per superstiti o prestazioni d’invalidità dopo aver trasferito la prestazione d’uscita al nuovo istituto di previdenza, quest’ultima prestazione dev’essergli restituita nella misura in cui la restituzione sia necessaria per accordare il pagamento delle prestazioni d’invalidità o per superstiti.
 
-da tale momento frutta un interesse conformemente all’articolo 15 capoverso 2
-LPP.7
-4 Se 30 giorni dopo aver ricevuto tutte le indicazioni necessarie l’istituto di previdenza non ha versato la prestazione d’uscita esigibile, da tale momento è dovuto
-un interesse di mora secondo l’articolo 26 capoverso 2.8
+<sup>3</sup> Le prestazioni per superstiti o le prestazioni d’invalidità possono essere ridotte, sempre che non vi sia stata restituzione.
 
-Art. 3
+###### Art. 4 Mantenimento della previdenza sotto altra forma
 
-Passaggio in un altro istituto di previdenza
+<sup>1</sup> L’assicurato che non entra in un nuovo istituto di previdenza deve notificare al suo istituto di previdenza sotto quale forma ammissibile intende mantenere la previdenza.
 
-1 Se l’assicurato entra in un nuovo istituto di previdenza, il precedente istituto di
+<sup>2</sup> Senza questa notificazione, l’istituto di previdenza versa la prestazione d’uscita, compresi gli interessi, all’istituto collettore (art. 60 LPP[^9]), non prima di sei mesi ma al più tardi due anni dopo l’insorgere del caso di libero passaggio.[^10]
 
-previdenza deve versare la prestazione d’uscita al nuovo istituto.
-2 Se il precedente istituto di previdenza ha l’obbligo di versare prestazioni per super-
+<sup>2bis</sup>
 
-stiti o prestazioni d’invalidità dopo aver trasferito la prestazione d’uscita al nuovo
-istituto di previdenza, quest’ultima prestazione dev’essergli restituita nella misura in
-cui la restituzione sia necessaria per accordare il pagamento delle prestazioni d’invalidità o per superstiti.
-3 Le prestazioni per superstiti o le prestazioni d’invalidità possono essere ridotte,
+Se l’assicurato entra in un nuovo istituto di previdenza, gli istituti di libero passaggio devono versare al nuovo istituto di previdenza il capitale di previdenza per tutelare la protezione previdenziale. L’assicurato deve comunicare:
 
-sempre che non vi sia stata restituzione.
-Art. 4
+- a. all’istituto di libero passaggio, l’entrata nel nuovo istituto di previdenza;
+- b. al nuovo istituto di previdenza, l’attuale istituto di libero passaggio nonché la forma della protezione previdenziale.[^11]
 
-Mantenimento della previdenza sotto altra forma
+<sup>3</sup> Quando esegue il compito di cui al capoverso 2, l’istituto collettore agisce a titolo di istituto di libero passaggio per la gestione di conti di libero passaggio.
 
-1 L’assicurato che non entra in un nuovo istituto di previdenza deve notificare al suo
+###### Art. 5 Pagamento in contanti
 
-istituto di previdenza sotto quale forma ammissibile intende mantenere la previdenza.
+<sup>1</sup>
 
-4
-5
-6
-7
-8
+L’assicurato può esigere il pagamento in contanti della prestazione d’uscita se:
 
-2
+- a.[^12] lascia definitivamente la Svizzera; è fatto salvo l’articolo 25*f*;
+- b. comincia un’attività lucrativa indipendente e non è più soggetto alla previdenza professionale obbligatoria o
+- c. l’importo della prestazione d’uscita è inferiore all’importo annuo dei suoi contributi.
 
-RS 831.40
-Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 5187;
-FF 2009 879 887).
-Introdotto dal n. 7 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5187; FF 2009 879 887).
-Introdotto dal n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677; FF 2000 2431).
+<sup>2</sup> <sup></sup>Se l’avente diritto è coniugato o vincolato da un’unione domestica registrata, il pagamento in contanti può avvenire soltanto con il consenso scritto del coniuge o del partner registrato.[^13]
 
-L sul libero passaggio
+<sup>3</sup> Se il consenso non può essere ottenuto o è negato senza motivo fondato, può essere adito il giudice civile.[^14]
 
-831.42
+###### Art. 5a[^15]
 
-2 Senza questa notificazione, l’istituto di previdenza versa la prestazione d’uscita,
-compresi gli interessi, all’istituto collettore (art. 60 LPP9), non prima di sei mesi ma
-al più tardi due anni dopo l’insorgere del caso di libero passaggio.10
-2bis Se l’assicurato entra in un nuovo istituto di previdenza, gli istituti di libero passaggio devono versare al nuovo istituto di previdenza il capitale di previdenza per
-tutelare la protezione previdenziale. L’assicurato deve comunicare:
+###### Art. 6 Prestazione d’entrata e contributi d’aumento impagati
 
-a.
+<sup>1</sup> Se l’assicurato si è impegnato, entrando nell’istituto di previdenza, a pagare una parte della prestazione d’entrata, tale parte deve essere tenuta in considerazione in occasione del calcolo della prestazione d’uscita, anche se non è stata versata o se lo è stata soltanto parzialmente. La parte impagata, compresi gli interessi, può tuttavia essere dedotta dalla prestazione d’uscita.
 
-all’istituto di libero passaggio, l’entrata nel nuovo istituto di previdenza;
+<sup>2</sup> Se, in seguito ad un miglioramento delle prestazioni, l’assicurato deve versare contributi d’aumento, la prestazione d’uscita dev’essere calcolata in base alle prestazioni migliorate. I contributi impagati possono tuttavia essere dedotti dalla prestazione d’uscita.
 
-b.
+###### Art. 7 Prestazione d’entrata finanziata dal datore di lavoro
 
-al nuovo istituto di previdenza, l’attuale istituto di libero passaggio nonché la
-forma della protezione previdenziale.11
+<sup>1</sup> Se il datore di lavoro ha finanziato del tutto o in parte la prestazione d’entrata dell’assicurato, l’istituto di previdenza può dedurre dalla prestazione d’uscita l’importo finanziato dal datore di lavoro.
 
-3 Quando esegue il compito di cui al capoverso 2, l’istituto collettore agisce a titolo
-di istituto di libero passaggio per la gestione di conti di libero passaggio.
+<sup>2</sup> Tale deduzione è ridotta, per anno di contribuzione, di almeno un decimo dell’importo finanziato dal datore di lavoro. La parte che non è utilizzata è attribuita ad un conto del datore di lavoro sul quale sono accumulate le riserve dei contributi.
 
-Art. 5
+###### Art. 8 Conteggio e informazione
 
-Pagamento in contanti
+<sup>1</sup> In caso di libero passaggio, l’istituto di previdenza deve allestire all’assicurato il conteggio della prestazione d’uscita. Questo conteggio deve comprendere il calcolo della prestazione d’uscita, l’ammontare del contributo minimo (art. 17) e l’ammontare dell’avere di vecchiaia (art. 15 LPP[^16]).
 
-1 L’assicurato può esigere il pagamento in contanti della prestazione d’uscita se:
+<sup>2</sup> L’istituto di previdenza deve indicare all’assicurato tutte le possibilità legali e regolamentari per mantenere la previdenza; deve segnatamente informarlo sul mantenimento della previdenza in caso di decesso e di invalidità.
 
-a.12 lascia definitivamente la Svizzera; è fatto salvo l’articolo 25f;
-b.
+# Sezione 3: Diritti e obblighi dell’istituto di previdenza in caso d’entrata di un assicurato
 
-comincia un’attività lucrativa indipendente e non è più soggetto alla previdenza professionale obbligatoria o
+###### Art. 9 Ammissione alle prestazioni regolamentari
 
-c.
+<sup>1</sup> L’istituto di previdenza deve permettere all’assicurato che entra di mantenere e aumentare la sua previdenza; esso deve accreditargli le prestazioni d’uscita che ha portato con sé.
 
-l’importo della prestazione d’uscita è inferiore all’importo annuo dei suoi
-contributi.
+<sup>2</sup> Se fissa la prestazione in un piano delle prestazioni, l’istituto di previdenza deve dare all’assicurato la possibilità di acquistare tutte le prestazioni regolamentari. È fatto salvo l’articolo 79*b* LPP[^17].[^18]
 
-2 Se l’avente diritto è coniugato o vincolato da un’unione domestica registrata, il
-pagamento in contanti può avvenire soltanto con il consenso scritto del coniuge o del
-partner registrato.13
-3 Se il consenso non può essere ottenuto o è negato senza motivo fondato, può essere
-adito il giudice civile.14
+<sup>3</sup> In occasione del calcolo delle prestazioni, l’istituto di previdenza non deve distinguere se le prestazioni sono imputabili a contributi oppure a prestazioni d’entrata.
 
-9
-10
-11
-12
-13
-14
+###### Art. 10 Prestazione d’entrata; calcolo ed esigibilità
 
-RS 831.40
-Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
-in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-Introdotto dal n. I 11 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
-in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
-in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-Nuovo testo giusta il n. 30 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della
-previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313;
-FF 2013 4151).
+<sup>1</sup> L’istituto di previdenza fissa l’ammontare della prestazione d’entrata nel suo regolamento. Questa prestazione non può superare l’importo più elevato ottenuto confrontando la sua prestazione d’uscita calcolata secondo gli articoli 15 o 16 e quella calcolata in base a una tabella conforme all’articolo 17.
 
-3
+<sup>2</sup> La prestazione d’entrata è esigibile quando l’assicurato entra nell’istituto di previdenza e a partire da questo momento sulla stessa deve essere calcolato un interesse di mora.
 
-831.42
+<sup>3</sup> L’ammortamento e gli interessi della parte della prestazione d’entrata che non è coperta dalla prestazione d’uscita del precedente istituto di previdenza, e che non è immediatamente pagata, sono disciplinati dalle disposizioni del regolamento o da una convenzione stipulata tra l’assicurato e l’istituto di previdenza.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 11 Diritto di consultazione e prestazione d’uscita
 
-Art. 5a15
-Art. 6
+<sup>1</sup> L’assicurato deve permettere all’istituto di previdenza di consultare i conteggi della prestazione d’uscita proveniente dal rapporto di previdenza anteriore.
 
-Prestazione d’entrata e contributi d’aumento impagati
+<sup>2</sup> L’istituto di previdenza può reclamare per conto dell’assicurato la prestazione d’uscita proveniente dal rapporto previdenziale anteriore, nonché il capitale di previdenza proveniente da una forma di mantenimento della previdenza.[^19]
 
-1 Se l’assicurato si è impegnato, entrando nell’istituto di previdenza, a pagare una
+###### Art. 12 Previdenza
 
-parte della prestazione d’entrata, tale parte deve essere tenuta in considerazione in
-occasione del calcolo della prestazione d’uscita, anche se non è stata versata o se lo è
-stata soltanto parzialmente. La parte impagata, compresi gli interessi, può tuttavia
-essere dedotta dalla prestazione d’uscita.
-2 Se, in seguito ad un miglioramento delle prestazioni, l’assicurato deve versare con-
+<sup>1</sup> Con l’entrata nell’istituto di previdenza, l’assicurato è coperto per le prestazioni che gli competono, secondo il regolamento, sulla base della prestazione d’entrata che deve essere pagata.
 
-tributi d’aumento, la prestazione d’uscita dev’essere calcolata in base alle prestazioni migliorate. I contributi impagati possono tuttavia essere dedotti dalla prestazione d’uscita.
-Art. 7
+<sup>2</sup> Se, entrando nell’istituto di previdenza, si è impegnato a pagare una parte della prestazione d’entrata e non l’ha ancora versata o l’ha versata soltanto parzialmente all’insorgere di un caso di previdenza, l’assicurato ha ugualmente diritto alle prestazioni regolamentari. La parte non ancora versata, compresi gli interessi, può tuttavia essere dedotta dalle prestazioni.
 
-Prestazione d’entrata finanziata dal datore di lavoro
+###### Art. 13 Prestazione d’uscita non assorbita
 
-1 Se il datore di lavoro ha finanziato del tutto o in parte la prestazione d’entrata
+<sup>1</sup> Se, dopo l’acquisto delle prestazioni regolamentari complete, la prestazione d’uscita non è del tutto assorbita, l’assicurato può utilizzare la parte rimanente per mantenere la previdenza sotto un’altra forma ammissibile.
 
-dell’assicurato, l’istituto di previdenza può dedurre dalla prestazione d’uscita l’importo finanziato dal datore di lavoro.
-2 Tale deduzione è ridotta, per anno di contribuzione, di almeno un decimo dell’importo finanziato dal datore di lavoro. La parte che non è utilizzata è attribuita ad un
-conto del datore di lavoro sul quale sono accumulate le riserve dei contributi.
+<sup>2</sup> L’assicurato può utilizzare la parte rimanente della prestazione d’uscita per acquistare futuri aumenti regolamentari di prestazioni. L’istituto di previdenza è tenuto ad allestire un conteggio annuale.
 
-Art. 8
+###### Art. 14 Riserve per ragioni di salute
 
-Conteggio e informazione
+<sup>1</sup> La previdenza acquisita con la prestazione d’uscita portata con sé non può essere ridotta da una nuova riserva per ragioni di salute.
 
-1 In caso di libero passaggio, l’istituto di previdenza deve allestire all’assicurato il
+<sup>2</sup> Il tempo di riserva già trascorso nel precedente istituto di previdenza deve essere computato sulla nuova riserva. Le condizioni del nuovo istituto di previdenza sono applicabili se sono più favorevoli per l’assicurato.
 
-conteggio della prestazione d’uscita. Questo conteggio deve comprendere il calcolo
-della prestazione d’uscita, l’ammontare del contributo minimo (art. 17) e l’ammontare dell’avere di vecchiaia (art. 15 LPP16).
-2 L’istituto di previdenza deve indicare all’assicurato tutte le possibilità legali e
-regolamentari per mantenere la previdenza; deve segnatamente informarlo sul mantenimento della previdenza in caso di decesso e di invalidità.
+# Sezione 4: Calcolo della prestazione d’uscita e diritto ai fondi liberi[^20]
 
-15
+###### Art. 15 Diritti dell’assicurato nel sistema del primato dei contributi
 
-16
+<sup>1</sup> Nei fondi di risparmio, i diritti dell’assicurato corrispondono all’avere a risparmio; negli istituti d’assicurazione gestiti secondo il primato dei contributi, essi corrispondono alla riserva matematica.
 
-4
+<sup>2</sup> L’avere a risparmio è la somma, compresi gli interessi, di tutti i contributi del datore di lavoro e dell’assicurato accreditati in vista della concessione di prestazioni di vecchiaia, nonché degli altri versamenti.
 
-Introdotto dal n. I 8 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
-Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
-(RU 2002 701; FF 1999 5092). Abrogato dal n. 3 dell’all. alla LF del 3 ott. 2003
-(1a revisione della LPP), con effetto dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-RS 831.40
+<sup>3</sup> La riserva matematica è calcolata secondo le norme attuariali riconosciute per il metodo di capitalizzazione conformemente al principio della compilazione del bilancio a cassa chiusa.
 
-L sul libero passaggio
+<sup>4</sup> I contributi previsti per misure speciali e per prestazioni di solidarietà devono essere presi in considerazione se hanno aumentato l’avere a risparmio personale o la riserva matematica.
 
-831.42
+###### Art. 16 Diritti dell’assicurato nel sistema del primato delle prestazioni
 
-Sezione 3:
-Diritti e obblighi dell’istituto di previdenza in caso d’entrata di un
-assicurato
-Art. 9
+<sup>1</sup> Negli istituti di previdenza gestiti secondo il sistema del primato delle prestazioni, i diritti dell’assicurato corrispondono al valore attuale delle prestazioni acquisite.
 
-Ammissione alle prestazioni regolamentari
+<sup>2</sup> Le prestazioni acquisite sono calcolate come segue:
 
-1 L’istituto di previdenza deve permettere all’assicurato che entra di mantenere e
+| prestazioni assicurate × | periodo d’assicurazione computabile _________________________________________________________________ |
+|---|---|
+|  | periodo d’assicurazione possibile |
 
-aumentare la sua previdenza; esso deve accreditargli le prestazioni d’uscita che ha
-portato con sé.
-2 Se fissa la prestazione in un piano delle prestazioni, l’istituto di previdenza deve
-dare all’assicurato la possibilità di acquistare tutte le prestazioni regolamentari. È
-fatto salvo l’articolo 79b LPP17.18
-3 In occasione del calcolo delle prestazioni, l’istituto di previdenza non deve distin-
+<sup>3</sup> Le prestazioni assicurate sono fissate dal regolamento. Sono determinate per il periodo d’assicurazione possibile. Le prestazioni temporanee giusta l’articolo 17 capoverso 2 possono essere trascurate nel calcolo del valore attuale, se non sono finanziate secondo il sistema di capitalizzazione.
 
-guere se le prestazioni sono imputabili a contributi oppure a prestazioni d’entrata.
-Art. 10
+<sup>4</sup> Il periodo d’assicurazione computabile si compone del periodo di contribuzione e del periodo d’assicurazione acquistato. Esso ha inizio il più presto con il versamento di quote alla previdenza di vecchiaia.
 
-Prestazione d’entrata; calcolo ed esigibilità
+<sup>5</sup> Il periodo d’assicurazione possibile ha inizio contemporaneamente al periodo d’assicurazione computabile e prende fine con il limite d’età ordinario previsto nel regolamento.
 
-1 L’istituto di previdenza fissa l’ammontare della prestazione d’entrata nel suo rego-
+<sup>6</sup> Il valore attuale deve essere stabilito secondo le norme attuariali riconosciute. I valori attuali devono figurare nel regolamento sotto forma di tabella.
 
-lamento. Questa prestazione non può superare l’importo più elevato ottenuto confrontando la sua prestazione d’uscita calcolata secondo gli articoli 15 o 16 e quella
-calcolata in base a una tabella conforme all’articolo 17.
-2 La prestazione d’entrata è esigibile quando l’assicurato entra nell’istituto di previ-
+###### Art. 17 Importo minimo all’uscita da un istituto di previdenza
 
-denza e a partire da questo momento sulla stessa deve essere calcolato un interesse
-di mora.
-3 L’ammortamento e gli interessi della parte della prestazione d’entrata che non è
+<sup>1</sup> Quando lascia l’istituto di previdenza, l’assicurato ha diritto almeno alle prestazioni d’entrata che ha portato con sé, compresi gli interessi; vi si aggiungono i contributi che ha versato durante il periodo di contribuzione, aumentati del 4 per cento per anno d’età a partire dai 20 anni, al massimo però del 100 per cento. L’età risulta dalla differenza tra l’anno civile in corso e l’anno di nascita.
 
-coperta dalla prestazione d’uscita del precedente istituto di previdenza, e che non è
-immediatamente pagata, sono disciplinati dalle disposizioni del regolamento o da
-una convenzione stipulata tra l’assicurato e l’istituto di previdenza.
-Art. 11
+<sup>2</sup>
 
-Diritto di consultazione e prestazione d’uscita
+I contributi destinati a finanziare prestazioni e a coprire costi possono essere dedotti dai contributi dell’assicurato soltanto se l’entità dei diversi contributi è fissata nel regolamento e il fabbisogno figura nel conto annuale o nel relativo allegato. Sono ammesse le seguenti deduzioni:
 
-1 L’assicurato deve permettere all’istituto di previdenza di consultare i conteggi della
+- a. contributo destinato a finanziare i diritti a prestazioni d’invalidità fino al limite ordinario d’età;
+- b. contributo destinato a finanziare i diritti a prestazioni per i superstiti che sorgono prima del limite ordinario d’età;
+- c. contributo destinato a finanziare i diritti a rendite transitorie fino al limite ordinario d’età. Il Consiglio federale disciplina dettagliatamente le condizioni di questa eventuale deduzione;
+- d. contributo per spese amministrative;
+- e. contributo destinato a coprire i costi del fondo di garanzia;
+- f. contributo destinato a sanare una copertura insufficiente.[^21]
 
-prestazione d’uscita proveniente dal rapporto di previdenza anteriore.
-2 L’istituto di previdenza può reclamare per conto dell’assicurato la prestazione
+<sup>3</sup> Se il regolamento stabilisce questa deduzione in percentuale dei contributi, anche le somme previste nel regolamento per finanziare l’adeguamento delle rendite in corso all’evoluzione dei prezzi secondo l’articolo 36 LPP[^22] nonché le prestazioni minime per i casi assicurativi durante il periodo transitorio secondo l’articolo 33 LPP possono essere dedotte dai contributi dell’assicurato.[^23]
 
-d’uscita proveniente dal rapporto previdenziale anteriore, nonché il capitale di previdenza proveniente da una forma di mantenimento della previdenza.19
+<sup>4</sup> I contributi destinati a finanziare prestazioni secondo il capoverso 2 lettere a–c possono essere dedotti dai contributi dell’assicurato soltanto se la parte non impiegata per le prestazioni e i costi di cui ai capoversi 2 e 3 frutta interessi.[^24]
 
-17
-18
+<sup>5</sup> Un terzo almeno dei contributi regolamentari complessivi versati dal datore di lavoro e dal lavoratore sono considerati contributi del lavoratore.
 
-19
+<sup>6</sup> L’aumento del 4 per cento per anno d’età a partire dai 20 anni di cui al capoverso 1 non si applica ai contributi di cui all’articolo 33*a* LPP.[^25]
 
-RS 831.40
-Per. introdotto dal n. I 11 della LF del 19 mar. 1999 sul programma di stabilizzazione
-1998 (RU 1999 2374; FF 1999 3). Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010
-(Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-Nuovo testo giusta il n. I 11 della LF del 19 mar. 1999 sul programma di stabilizzazione
-1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
+###### Art. 18 Garanzia della previdenza obbligatoria
 
-5
+Gli istituti di previdenza registrati devono rimettere all’assicurato uscente almeno l’avere di vecchiaia giusta l’articolo 15 LPP[^26].
 
-831.42
-Art. 12
+###### Art. 18a[^27] Liquidazione parziale o liquidazione totale
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>1</sup> In caso di liquidazione parziale o totale dell’istituto di previdenza, al diritto alla prestazione d’uscita si aggiunge un diritto individuale o collettivo ai fondi liberi.
 
-Previdenza
+<sup>2</sup> La liquidazione parziale o totale è disciplinata dagli articoli 53*b*–53*d*, 72*a* capoverso 4 e 72*c* capoverso 1 lettere b e c LPP[^28].[^29]
 
-1 Con l’entrata nell’istituto di previdenza, l’assicurato è coperto per le prestazioni
+###### Art. 19[^30] Disavanzo tecnico
 
-che gli competono, secondo il regolamento, sulla base della prestazione d’entrata
-che deve essere pagata.
-2 Se, entrando nell’istituto di previdenza, si è impegnato a pagare una parte della
+<sup>1</sup> In caso di libero passaggio, gli istituti di previdenza non possono dedurre il disavanzo tecnico dalla prestazione d’uscita.
 
-prestazione d’entrata e non l’ha ancora versata o l’ha versata soltanto parzialmente
-all’insorgere di un caso di previdenza, l’assicurato ha ugualmente diritto alle prestazioni regolamentari. La parte non ancora versata, compresi gli interessi, può tuttavia
-essere dedotta dalle prestazioni.
-Art. 13
+<sup>2</sup> Il disavanzo tecnico può essere dedotto in caso di liquidazione parziale o totale. Gli istituti di previdenza degli enti di diritto pubblico gestiti secondo il sistema della capitalizzazione parziale possono dedurre tale disavanzo soltanto nella misura in cui un grado di copertura iniziale ai sensi dell’articolo 72*a* capoverso 1 lettera b LPP[^31] non sia più raggiunto.[^32]
 
-Prestazione d’uscita non assorbita
+###### Art. 19a[^33] Diritti in caso di scelta della strategia d’investimento da parte dell’assicurato
 
-1 Se,
+<sup>1</sup> Gli istituti di previdenza che assicurano esclusivamente la parte del salario eccedente una volta e mezza l’importo limite superiore di cui all’articolo 8 capoverso 1 LPP[^34] e offrono diverse strategie d’investimento possono prevedere, in deroga agli articoli 15 e 17 della presente legge, che agli assicurati uscenti sia versato il valore effettivo dell’avere di previdenza al momento dell’uscita. In tal caso, devono offrire almeno una strategia con investimenti a basso rischio. Il Consiglio federale definisce gli investimenti a basso rischio.
 
-dopo l’acquisto delle prestazioni regolamentari complete, la prestazione
-d’uscita non è del tutto assorbita, l’assicurato può utilizzare la parte rimanente per
-mantenere la previdenza sotto un’altra forma ammissibile.
-2 L’assicurato può utilizzare la parte rimanente della prestazione d’uscita per acqui-
+<sup>2</sup> Ai fini della scelta della strategia d’investimento, l’istituto di previdenza informa l’assicurato sulle diverse strategie nonché sui rischi e sui costi correlati. L’assicurato conferma per scritto di aver ricevuto tali informazioni.
 
-stare futuri aumenti regolamentari di prestazioni. L’istituto di previdenza è tenuto ad
-allestire un conteggio annuale.
-Art. 14
+<sup>3</sup> La prestazione d’uscita non frutta interessi a partire dal momento in cui diventa esigibile.
 
-Riserve per ragioni di salute
+# Sezione 5: Mantenimento della previdenza in casi particolari
 
-1 La previdenza acquisita con la prestazione d’uscita portata con sé non può essere
+###### Art. 20 Modificazione del grado d’occupazione
 
-ridotta da una nuova riserva per ragioni di salute.
-2 Il tempo di riserva già trascorso nel precedente istituto di previdenza deve essere
+<sup>1</sup> Se l’assicurato modifica il grado d’occupazione per almeno sei mesi, l’istituto di previdenza deve allestire un conteggio come se si trattasse di un caso di libero passaggio.
 
-computato sulla nuova riserva. Le condizioni del nuovo istituto di previdenza sono
-applicabili se sono più favorevoli per l’assicurato.
+<sup>2</sup> Se il regolamento prevede un ordinamento almeno altrettanto favorevole per l’assicurato o il computo dell’attività media, si può rinunciare ad allestire un conteggio.
 
-Sezione 4: Calcolo della prestazione d’uscita e diritto ai fondi liberi20
-Art. 15
+###### Art. 21 Cambiamento all’interno dell’istituto di previdenza
 
-Diritti dell’assicurato nel sistema del primato dei contributi
+<sup>1</sup> Se due datori di lavoro sono affiliati allo stesso istituto di previdenza e l’assicurato passa da uno all’altro, il conteggio è allestito come in un caso di libero passaggio, a condizione che l’assicurato cambi cassa o piano di previdenza.
 
-1 Nei fondi di risparmio, i diritti dell’assicurato corrispondono all’avere a risparmio;
+<sup>2</sup> Se il regolamento prevede un ordinamento almeno altrettanto favorevole per l’assicurato, si può rinunciare ad allestire un conteggio.
 
-negli istituti d’assicurazione gestiti secondo il primato dei contributi, essi corrispondono alla riserva matematica.
-2 L’avere a risparmio è la somma, compresi gli interessi, di tutti i contributi del
+# Sezione 5a: Divorzio e scioglimento giudiziale dell’unione domestica registrata[^35]
 
-datore di lavoro e dell’assicurato accreditati in vista della concessione di prestazioni
-di vecchiaia, nonché degli altri versamenti.
-3 La riserva matematica è calcolata secondo le norme attuariali riconosciute per il
-metodo di capitalizzazione conformemente al principio della compilazione del
-bilancio a cassa chiusa.
+###### Art. 22[^36] Principio
 
-20
+In caso di divorzio, le prestazioni d’uscita e le parti di rendita sono divise conformemente agli articoli 122−124*e* del Codice civile (CC)[^37] e agli articoli 280 e 281 del Codice di procedura civile (CPC)[^38]; gli articoli 3−5 si applicano per analogia all’importo da trasferire.
 
-6
+###### Art. 22a[^39] Calcolo della prestazione d’uscita da dividere
 
-Nuovo testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della
-previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313;
-FF 2013 4151).
+<sup>1</sup> Per ciascun coniuge la prestazione d’uscita da dividere corrisponde alla differenza fra la prestazione d’uscita aumentata degli averi di libero passaggio esistenti al momento del promovimento della procedura di divorzio e la prestazione d’uscita aumentata degli averi di libero passaggio esistenti al momento della celebrazione del matrimonio. Alla prestazione d’uscita e all’avere di libero passaggio esistenti al momento della celebrazione del matrimonio si aggiungono gli interessi dovuti al momento del promovimento della procedura di divorzio. I pagamenti in contanti e le liquidazioni in capitale effettuati durante il matrimonio non sono presi in considerazione.
 
-831.42
+<sup>2</sup> Le parti di un versamento unico finanziate durante il matrimonio da uno dei coniugi con beni che nel regime matrimoniale della partecipazione agli acquisti sarebbero beni propri per legge (art. 198 CC[^40]) devono essere dedotte, compresi gli interessi, dalla prestazione d’uscita da dividere.
 
-L sul libero passaggio
+<sup>3</sup> Se durante il matrimonio sono stati effettuati prelievi anticipati per la proprietà di un’abitazione secondo gli articoli 30*c*LPP[^41] e 331*e* del Codice delle obbligazioni[^42], il deflusso di capitali e gli interessi perduti vengono addebitati proporzionalmente all’avere di previdenza acquisito prima della celebrazione del matrimonio e a quello accumulato successivamente fino al momento del prelievo.
 
-4 I contributi previsti per misure speciali e per prestazioni di solidarietà devono
+<sup>4</sup> Il Consiglio federale disciplina il calcolo da eseguire se è in corso una rendita d’invalidità o se il caso di previdenza vecchiaia sopraggiunge tra il promovimento della procedura di divorzio e il passaggio in giudicato della decisione sul conguaglio della previdenza professionale.
 
-essere presi in considerazione se hanno aumentato l’avere a risparmio personale o la
-riserva matematica.
-Art. 16
+###### Art. 22b[^43] Calcolo della prestazione d’uscita da dividere in caso di matrimonio anteriore al 1° gennaio 1995
 
-Diritti dell’assicurato nel sistema del primato delle prestazioni
+<sup>1</sup> In caso di matrimonio anteriore al 1° gennaio 1995 la prestazione d’uscita esistente al momento della celebrazione del matrimonio è calcolata sulla base di una tabella allestita dal Dipartimento federale dell’interno. Allorché un coniuge, fra la data del matrimonio e il 1° gennaio 1995, non abbia mai cambiato istituto di previdenza, l’importo accertato della sua prestazione d’uscita al momento della celebrazione del matrimonio, calcolato secondo il nuovo diritto, è nondimeno determinante per il calcolo previsto all’articolo 22*a* capoverso 1.
 
-1 Negli istituti di previdenza gestiti secondo il sistema del primato delle prestazioni, i
+<sup>2</sup>
 
-diritti dell’assicurato corrispondono al valore attuale delle prestazioni acquisite.
-2 Le prestazioni acquisite sono calcolate come segue:
+Per il calcolo, a mezzo della tabella, della prestazione d’uscita esistente al momento della celebrazione del matrimonio, sono considerati i seguenti valori:
 
-prestazioni assicurate ×
+- a. la data e l’importo della prima prestazione d’uscita comunicata d’ufficio conformemente all’articolo 24; allorché una prestazione d’uscita sia scaduta fra il momento della celebrazione del matrimonio e il momento della comunicazione della prestazione d’uscita, determinanti per il calcolo sono l’importo della prestazione scaduta e la data della sua scadenza;
+- b. la data e l’importo dell’ultima prestazione d’entrata in un nuovo rapporto di previdenza prima della celebrazione del matrimonio; la data dell’inizio del rapporto di previdenza e il valore zero, allorché non sia nota alcuna prestazione d’entrata.
 
-periodo d’assicurazione computabile
-_________________________________________________________________
+<sup>3</sup> Dal valore ottenuto secondo il capoverso 2 lettera a sono dedotti il valore calcolato secondo il capoverso 2 lettera b e gli eventuali versamenti unici effettuati nell’intervallo, compreso l’interesse fino alla data prevista al capoverso 2 lettera a. La tabella indica quale parte dell’importo così calcolato vale quale prestazione d’uscita esistente al momento della celebrazione del matrimonio. All’importo risultante dalla tabella devono essere aggiunti la prestazione d’entrata dedotta conformemente al capoverso 2 lettera b e i versamenti unici effettuati prima della celebrazione del matrimonio, compreso l’interesse fino a questa data.
 
-periodo d’assicurazione possibile
-3 Le prestazioni assicurate sono fissate dal regolamento. Sono determinate per il
+<sup>4</sup> La tabella tiene conto della durata di contribuzione fra la data del versamento della prestazione d’entrata prevista al capoverso 2 lettera b e la data del versamento della prestazione d’uscita prevista al capoverso 2 lettera a, nonché della durata del matrimonio intercorsa durante questo periodo di contribuzione.
 
-periodo d’assicurazione possibile. Le prestazioni temporanee giusta l’articolo 17
-capoverso 2 possono essere trascurate nel calcolo del valore attuale, se non sono
-finanziate secondo il sistema di capitalizzazione.
-4 Il periodo d’assicurazione computabile si compone del periodo di contribuzione e
+<sup>5</sup> I capoversi 1−3 si applicano per analogia agli averi di libero passaggio acquisiti prima del 1° gennaio 1995.
 
-del periodo d’assicurazione acquistato. Esso ha inizio il più presto con il versamento
-di quote alla previdenza di vecchiaia.
-5 Il periodo d’assicurazione possibile ha inizio contemporaneamente al periodo d’assicurazione computabile e prende fine con il limite d’età ordinario previsto nel regolamento.
-6 Il valore attuale deve essere stabilito secondo le norme attuariali riconosciute. I
-valori attuali devono figurare nel regolamento sotto forma di tabella.
+###### Art. 22c[^44] Trasferimento della prestazione d’uscita e della rendita vitalizia
 
-Art. 17
+<sup>1</sup> La prestazione d’uscita da trasferire è prelevata presso l’istituto di previdenza o di libero passaggio del coniuge debitore proporzionalmente al rapporto tra l’avere di vecchiaia di cui all’articolo 15 LPP[^45] e il rimanente avere di previdenza. La stessa regola si applica per analogia al trasferimento di una rendita vitalizia secondo l’articolo 124*a* CC[^46].
 
-Importo minimo all’uscita da un istituto di previdenza
+<sup>2</sup> Una volta trasferita, la prestazione d’uscita o la rendita è accreditata all’avere obbligatorio e agli altri averi presso l’istituto di previdenza o di libero passaggio del coniuge creditore proporzionalmente al rapporto secondo cui è stata prelevata dalla previdenza del coniuge debitore.
 
-1 Quando lascia l’istituto di previdenza, l’assicurato ha diritto almeno alle presta-
+<sup>3</sup> Il Consiglio federale disciplina le modalità del trasferimento della rendita all’istituto di previdenza o di libero passaggio del coniuge creditore. L’istituto di previdenza del coniuge debitore e il coniuge creditore possono convenire un versamento sotto forma di capitale invece del trasferimento della rendita.
 
-zioni d’entrata che ha portato con sé, compresi gli interessi; vi si aggiungono i contributi che ha versato durante il periodo di contribuzione, aumentati del 4 per cento
-per anno d’età a partire dai 20 anni, al massimo però del 100 per cento. L’età risulta
-dalla differenza tra l’anno civile in corso e l’anno di nascita.
-2 I contributi destinati a finanziare prestazioni e a coprire costi possono essere dedot-
+<sup>4</sup> Gli istituti di previdenza e di libero passaggio rilevano come la prestazione d’uscita o la rendita sia distribuita tra l’avere di vecchiaia e il rimanente avere di previdenza. Trasmettono questa informazione all’istituto di previdenza o di libero passaggio a cui trasferiscono gli averi.
 
-ti dai contributi dell’assicurato soltanto se l’entità dei diversi contributi è fissata nel
-regolamento e il fabbisogno figura nel conto annuale o nel relativo allegato. Sono
-ammesse le seguenti deduzioni:
-a.
+###### Art. 22d[^47] Riacquisto dopo il divorzio
 
-contributo destinato a finanziare i diritti a prestazioni d’invalidità fino al limite ordinario d’età;
+<sup>1</sup> Dopo il divorzio, l’istituto di previdenza deve accordare al coniuge debitore la possibilità di riacquistare la prestazione d’uscita trasferita. Le disposizioni sull’affiliazione a un nuovo istituto di previdenza si applicano per analogia. Gli importi riacquistati sono assegnati all’avere di vecchiaia di cui all’articolo 15 LPP[^48] e al rimanente avere di previdenza proporzionalmente al rapporto impiegato per il prelievo secondo l’articolo 22*c* capoverso 1.
 
-b.
+<sup>2</sup> Dopo il trasferimento di un importo secondo l’articolo 124 capoverso 1 CC[^49] non sussiste diritto al riacquisto.
 
-contributo destinato a finanziare i diritti a prestazioni per i superstiti che sorgono prima del limite ordinario d’età;
+###### Art. 22e[^50] Pagamento per vecchiaia o invalidità
 
-c.
+<sup>1</sup> Se ha diritto a una rendita intera d’invalidità o ha raggiunto l’età minima per il pensionamento anticipato (art. 1 cpv. 3 LPP[^51]), il coniuge creditore può chiedere il pagamento della rendita vitalizia secondo l’articolo 124*a* CC[^52].
 
-contributo destinato a finanziare i diritti a rendite transitorie fino al limite
-ordinario d’età. Il Consiglio federale disciplina dettagliatamente le condizioni di questa eventuale deduzione;
+<sup>2</sup> Se il coniuge creditore ha raggiunto l’età del pensionamento secondo l’articolo 13 capoverso 1 LPP, gli viene pagata la rendita vitalizia. Può chiedere che sia versata nel suo istituto di previdenza se il regolamento di quest’ultimo gli consente ancora di riscattare.
 
-d.
+###### Art. 22f[^53] Indennità
 
-contributo per spese amministrative;
-7
+<sup>1</sup> Nel caso in cui sia versata a uno dei coniugi un’indennità adeguata secondo l’articolo 124*e* capoverso 1 CC[^54], il giudice può prescrivere nella sentenza di divorzio che una parte della prestazione d’uscita sia imputata sull’indennità.
 
-831.42
+<sup>2</sup> Il giudice notifica d’ufficio all’istituto di previdenza l’importo da trasferire e gli fornisce le indicazioni necessarie al mantenimento della previdenza; gli articoli 3–5 si applicano per analogia al trasferimento.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>3</sup> Se un coniuge è obbligato a pagare una liquidazione in capitale secondo l’articolo 124*d*o 124*e*capoverso 1 CC, il giudice può prescrivere nella sentenza di divorzio che l’importo sia versato all’istituto di previdenza del coniuge creditore o, se ciò non è possibile, in un istituto per il mantenimento della previdenza. Il capoverso 2 si applica per analogia.
 
-e.
-
-contributo destinato a coprire i costi del fondo di garanzia;
-
-f.
-
-contributo destinato a sanare una copertura insufficiente.21
-
-3 Se il regolamento stabilisce questa deduzione in percentuale dei contributi, anche
-le somme previste nel regolamento per finanziare l’adeguamento delle rendite in
-corso all’evoluzione dei prezzi secondo l’articolo 36 LPP22 nonché le prestazioni
-minime per i casi assicurativi durante il periodo transitorio secondo l’articolo 33
-LPP possono essere dedotte dai contributi dell’assicurato.23
-4 I contributi destinati a finanziare prestazioni secondo il capoverso 2 lettere a–c
-
-possono essere dedotti dai contributi dell’assicurato soltanto se la parte non impiegata per le prestazioni e i costi di cui ai capoversi 2 e 3 frutta interessi.24
-5 Un terzo almeno dei contributi regolamentari complessivi versati dal datore di
-
-lavoro e dal lavoratore sono considerati contributi del lavoratore.
-6 L’aumento del 4 per cento per anno d’età a partire dai 20 anni di cui al capoverso 1
-
-non si applica ai contributi di cui all’articolo 33a LPP.25
-Art. 18
-
-Garanzia della previdenza obbligatoria
-
-Gli istituti di previdenza registrati devono rimettere all’assicurato uscente almeno
-l’avere di vecchiaia giusta l’articolo 15 LPP26.
-Art. 18a27
-
-Liquidazione parziale o liquidazione totale
-
-1 In caso di liquidazione parziale o totale dell’istituto di previdenza, al diritto alla
-
-prestazione d’uscita si aggiunge un diritto individuale o collettivo ai fondi liberi.
-2 La liquidazione parziale o totale è disciplinata dagli articoli 53b–53d, 72a capo-
-
-verso 4 e 72c capoverso 1 lettere b e c LPP28.29
-
-21
-22
-23
-24
-25
-
-26
-27
-28
-29
-
-8
-
-Nuovo testo giusta il n. 5 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4635; FF 2003 5557).
-RS 831.40
-Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
-in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4635; FF 2003 5557).
-Introdotto dal n. II 2 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione
-al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427;
-FF 2007 5199).
-RS 831.40
-Originario art. 23. Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione
-della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-RS 831.40
-Nuovo testo giusta il n. II 3 della LF del 17 dic. 2010 (Finanziamento degli istituti di
-previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385;
-FF 2008 7339).
-
-L sul libero passaggio
-
-Art. 1930
-
-831.42
-
-Disavanzo tecnico
-
-1 In caso di libero passaggio, gli istituti di previdenza non possono dedurre il disa-
-
-vanzo tecnico dalla prestazione d’uscita.
-2 Il disavanzo tecnico può essere dedotto in caso di liquidazione parziale o totale. Gli
-
-istituti di previdenza degli enti di diritto pubblico gestiti secondo il sistema della
-capitalizzazione parziale possono dedurre tale disavanzo soltanto nella misura in cui
-un grado di copertura iniziale ai sensi dell’articolo 72a capoverso 1 lettera b LPP31
-non sia più raggiunto.32
-Art. 19a33
-
-Diritti in caso di scelta della strategia d’investimento da parte
-dell’assicurato
-
-1 Gli istituti di previdenza che assicurano esclusivamente la parte del salario eccedente una volta e mezza l’importo limite superiore di cui all’articolo 8 capoverso 1
-LPP34 e offrono diverse strategie d’investimento possono prevedere, in deroga agli
-articoli 15 e 17 della presente legge, che agli assicurati uscenti sia versato il valore
-effettivo dell’avere di previdenza al momento dell’uscita. In tal caso, devono offrire
-almeno una strategia con investimenti a basso rischio. Il Consiglio federale definisce
-gli investimenti a basso rischio.
-2 Ai fini della scelta della strategia d’investimento, l’istituto di previdenza informa
-
-l’assicurato sulle diverse strategie nonché sui rischi e sui costi correlati. L’assicurato
-conferma per scritto di aver ricevuto tali informazioni.
-3 La prestazione d’uscita non frutta interessi a partire dal momento in cui diventa
-
-esigibile.
-
-Sezione 5: Mantenimento della previdenza in casi particolari
-Art. 20
-
-Modificazione del grado d’occupazione
-
-1 Se l’assicurato modifica il grado d’occupazione per almeno sei mesi, l’istituto di
-
-previdenza deve allestire un conteggio come se si trattasse di un caso di libero passaggio.
-2 Se il regolamento prevede un ordinamento almeno altrettanto favorevole per l’assi-
-
-curato o il computo dell’attività media, si può rinunciare ad allestire un conteggio.
-
-30
-
-31
-32
-
-33
-34
-
-Nuovo testo giusta il n. II 3 della LF del 17 dic. 2010 (Finanziamento degli istituti di
-previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385;
-FF 2008 7339).
-RS 831.40
-Nuovo testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della
-previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313;
-FF 2013 4151).
-Introdotto dal n. I della LF del 18 dic. 2015, in vigore dal 1° ott. 2017 (RU 2017 5019;
-FF 2015 1527).
-RS 831.40
-
-9
-
-831.42
-Art. 21
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Cambiamento all’interno dell’istituto di previdenza
-
-1 Se due datori di lavoro sono affiliati allo stesso istituto di previdenza e l’assicurato
-
-passa da uno all’altro, il conteggio è allestito come in un caso di libero passaggio, a
-condizione che l’assicurato cambi cassa o piano di previdenza.
-2 Se il regolamento prevede un ordinamento almeno altrettanto favorevole per l’assi-
-
-curato, si può rinunciare ad allestire un conteggio.
-
-Sezione 5a:
-Divorzio e scioglimento giudiziale dell’unione domestica registrata35
-Art. 2236
-
-Principio
-
-In caso di divorzio, le prestazioni d’uscita e le parti di rendita sono divise conformemente agli articoli 122−124e del Codice civile (CC)37 e agli articoli 280 e 281 del
-Codice di procedura civile (CPC)38; gli articoli 3−5 si applicano per analogia all’importo da trasferire.
-Art. 22a39
-
-Calcolo della prestazione d’uscita da dividere
-
-1 Per ciascun coniuge la prestazione d’uscita da dividere corrisponde alla differenza
-
-fra la prestazione d’uscita aumentata degli averi di libero passaggio esistenti al
-momento del promovimento della procedura di divorzio e la prestazione d’uscita
-aumentata degli averi di libero passaggio esistenti al momento della celebrazione del
-matrimonio. Alla prestazione d’uscita e all’avere di libero passaggio esistenti al
-momento della celebrazione del matrimonio si aggiungono gli interessi dovuti al
-momento del promovimento della procedura di divorzio. I pagamenti in contanti e le
-liquidazioni in capitale effettuati durante il matrimonio non sono presi in considerazione.
-2 Le parti di un versamento unico finanziate durante il matrimonio da uno dei coniugi con beni che nel regime matrimoniale della partecipazione agli acquisti sarebbero
-beni propri per legge (art. 198 CC40) devono essere dedotte, compresi gli interessi,
-dalla prestazione d’uscita da dividere.
-
-35
-36
-
-37
-38
-39
-
-40
-
-10
-
-Introdotto dal n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della
-previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313;
-FF 2013 4151).
-RS 210
-RS 272
-Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo
-testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-RS 210
-
-L sul libero passaggio
-
-831.42
-
-3 Se durante il matrimonio sono stati effettuati prelievi anticipati per la proprietà di
-
-un’abitazione secondo gli articoli 30c LPP41 e 331e del Codice delle obbligazioni42,
-il deflusso di capitali e gli interessi perduti vengono addebitati proporzionalmente
-all’avere di previdenza acquisito prima della celebrazione del matrimonio e a quello
-accumulato successivamente fino al momento del prelievo.
-4 Il Consiglio federale disciplina il calcolo da eseguire se è in corso una rendita
-
-d’invalidità o se il caso di previdenza vecchiaia sopraggiunge tra il promovimento
-della procedura di divorzio e il passaggio in giudicato della decisione sul conguaglio
-della previdenza professionale.
-Art. 22b43
-
-Calcolo della prestazione d’uscita da dividere in caso di matrimonio
-anteriore al 1° gennaio 1995
-
-1 In caso di matrimonio anteriore al 1° gennaio 1995 la prestazione d’uscita esistente
-
-al momento della celebrazione del matrimonio è calcolata sulla base di una tabella
-allestita dal Dipartimento federale dell’interno. Allorché un coniuge, fra la data del
-matrimonio e il 1° gennaio 1995, non abbia mai cambiato istituto di previdenza,
-l’importo accertato della sua prestazione d’uscita al momento della celebrazione del
-matrimonio, calcolato secondo il nuovo diritto, è nondimeno determinante per il
-calcolo previsto all’articolo 22a capoverso 1.
-2 Per il calcolo, a mezzo della tabella, della prestazione d’uscita esistente al momen-
-
-to della celebrazione del matrimonio, sono considerati i seguenti valori:
-a.
-
-la data e l’importo della prima prestazione d’uscita comunicata d’ufficio
-conformemente all’articolo 24; allorché una prestazione d’uscita sia scaduta
-fra il momento della celebrazione del matrimonio e il momento della comunicazione della prestazione d’uscita, determinanti per il calcolo sono l’importo della prestazione scaduta e la data della sua scadenza;
-
-b.
-
-la data e l’importo dell’ultima prestazione d’entrata in un nuovo rapporto di
-previdenza prima della celebrazione del matrimonio; la data dell’inizio del
-rapporto di previdenza e il valore zero, allorché non sia nota alcuna prestazione d’entrata.
-
-3 Dal valore ottenuto secondo il capoverso 2 lettera a sono dedotti il valore calcolato
-
-secondo il capoverso 2 lettera b e gli eventuali versamenti unici effettuati nell’intervallo, compreso l’interesse fino alla data prevista al capoverso 2 lettera a. La tabella
-indica quale parte dell’importo così calcolato vale quale prestazione d’uscita esistente al momento della celebrazione del matrimonio. All’importo risultante dalla tabella
-devono essere aggiunti la prestazione d’entrata dedotta conformemente al capoverso 2 lettera b e i versamenti unici effettuati prima della celebrazione del matrimonio,
-compreso l’interesse fino a questa data.
-
-41
-42
-43
-
-RS 831.40
-RS 220
-Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo
-testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-
-11
-
-831.42
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-4 La tabella tiene conto della durata di contribuzione fra la data del versamento della
-
-prestazione d’entrata prevista al capoverso 2 lettera b e la data del versamento della
-prestazione d’uscita prevista al capoverso 2 lettera a, nonché della durata del matrimonio intercorsa durante questo periodo di contribuzione.
-5 I capoversi 1−3 si applicano per analogia agli averi di libero passaggio acquisiti
-prima del 1° gennaio 1995.
-
-Art. 22c44
-
-Trasferimento della prestazione d’uscita e della rendita vitalizia
-
-1 La prestazione d’uscita da trasferire è prelevata presso l’istituto di previdenza o di
-
-libero passaggio del coniuge debitore proporzionalmente al rapporto tra l’avere di
-vecchiaia di cui all’articolo 15 LPP45 e il rimanente avere di previdenza. La stessa
-regola si applica per analogia al trasferimento di una rendita vitalizia secondo l’articolo 124a CC46.
-2 Una volta trasferita, la prestazione d’uscita o la rendita è accreditata all’avere ob-
-
-bligatorio e agli altri averi presso l’istituto di previdenza o di libero passaggio del
-coniuge creditore proporzionalmente al rapporto secondo cui è stata prelevata dalla
-previdenza del coniuge debitore.
-3 Il Consiglio federale disciplina le modalità del trasferimento della rendita all’istituto di previdenza o di libero passaggio del coniuge creditore. L’istituto di previdenza del coniuge debitore e il coniuge creditore possono convenire un versamento sotto
-forma di capitale invece del trasferimento della rendita.
-4 Gli istituti di previdenza e di libero passaggio rilevano come la prestazione d’uscita
-
-o la rendita sia distribuita tra l’avere di vecchiaia e il rimanente avere di previdenza.
-Trasmettono questa informazione all’istituto di previdenza o di libero passaggio a
-cui trasferiscono gli averi.
-Art. 22d47
-
-Riacquisto dopo il divorzio
-
-1 Dopo il divorzio, l’istituto di previdenza deve accordare al coniuge debitore la
-
-possibilità di riacquistare la prestazione d’uscita trasferita. Le disposizioni sull’affiliazione a un nuovo istituto di previdenza si applicano per analogia. Gli importi
-riacquistati sono assegnati all’avere di vecchiaia di cui all’articolo 15 LPP48 e al
-rimanente avere di previdenza proporzionalmente al rapporto impiegato per il prelievo secondo l’articolo 22c capoverso 1.
-2 Dopo il trasferimento di un importo secondo l’articolo 124 capoverso 1 CC49 non
-
-sussiste diritto al riacquisto.
-44
-
-45
-46
-47
-48
-49
-
-12
-
-Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo
-testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-RS 831.40
-RS 210
-Introdotto dal n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-RS 831.40
-RS 210
-
-L sul libero passaggio
-
-Art. 22e50
-
-831.42
-
-Pagamento per vecchiaia o invalidità
-
-1 Se ha diritto a una rendita intera d’invalidità o ha raggiunto l’età minima per il
-
-pensionamento anticipato (art. 1 cpv. 3 LPP51), il coniuge creditore può chiedere il
-pagamento della rendita vitalizia secondo l’articolo 124a CC52.
-2 Se il coniuge creditore ha raggiunto l’età del pensionamento secondo l’articolo 13
-
-capoverso 1 LPP, gli viene pagata la rendita vitalizia. Può chiedere che sia versata
-nel suo istituto di previdenza se il regolamento di quest’ultimo gli consente ancora di
-riscattare.
-Art. 22f53
-
-Indennità
-
-1 Nel caso in cui sia versata a uno dei coniugi un’indennità adeguata secondo l’ar-
-
-ticolo 124e capoverso 1 CC54, il giudice può prescrivere nella sentenza di divorzio
-che una parte della prestazione d’uscita sia imputata sull’indennità.
-2 Il giudice notifica d’ufficio all’istituto di previdenza l’importo da trasferire e gli
-
-fornisce le indicazioni necessarie al mantenimento della previdenza; gli articoli 3–5
-si applicano per analogia al trasferimento.
-3 Se un coniuge è obbligato a pagare una liquidazione in capitale secondo l’artico-
-
-lo 124d o 124e capoverso 1 CC, il giudice può prescrivere nella sentenza di divorzio
-che l’importo sia versato all’istituto di previdenza del coniuge creditore o, se ciò non
-è possibile, in un istituto per il mantenimento della previdenza. Il capoverso 2 si
-applica per analogia.
-Art. 2355
-
-Unione domestica registrata
+###### Art. 23[^55] Unione domestica registrata
 
 Le disposizioni concernenti il divorzio si applicano per analogia in caso di scioglimento giudiziale dell’unione domestica registrata.
 
-50
-51
-52
-53
-54
-55
+# Sezione 6: Informazione dell’assicurato e documentazione in vista di un divorzio[^56]
 
-Introdotto dal n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-RS 831.40
-RS 210
-Introdotto dal n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-RS 210
-Originario art. 22d. Introdotto dal n. 30 dell’all. alla L del 18 giu. 2004 sull’unione
-domestica registrata (RU 2005 5685; FF 2003 1165).
+###### Art. 24
 
-13
+<sup>1</sup> L’istituto di previdenza informa annualmente l’assicurato sulla prestazione d’uscita regolamentare secondo l’articolo 2.[^57]
 
-831.42
+<sup>2</sup> L’istituto di previdenza deve informare l’assicurato che contrae matrimonio o un’unione domestica registrata sulla prestazione di uscita alla data di celebrazione del matrimonio o di registrazione dell’unione domestica.[^58] L’istituto di previdenza deve conservare questo dato e, in caso di uscita dell’assicurato, comunicarlo al nuovo istituto di previdenza o a un eventuale istituto di libero passaggio.[^59]
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>3</sup>
 
-Sezione 6:
-Informazione dell’assicurato e documentazione in vista di un divorzio56
-Art. 24
-1 L’istituto di previdenza informa annualmente l’assicurato sulla prestazione d’uscita
-regolamentare secondo l’articolo 2.57
-2 L’istituto di previdenza deve informare l’assicurato che contrae matrimonio o
-un’unione domestica registrata sulla prestazione di uscita alla data di celebrazione
-del matrimonio o di registrazione dell’unione domestica.58 L’istituto di previdenza
-deve conservare questo dato e, in caso di uscita dell’assicurato, comunicarlo al
-nuovo istituto di previdenza o a un eventuale istituto di libero passaggio.59
-3 In caso di divorzio o di scioglimento giudiziale dell’unione domestica registrata,
+In caso di divorzio o di scioglimento giudiziale dell’unione domestica registrata, l’istituto di previdenza deve informare, su richiesta, l’assicurato o il giudice su:
 
-l’istituto di previdenza deve informare, su richiesta, l’assicurato o il giudice su:
-a.
+- a. l’importo degli averi determinanti per calcolare la prestazione d’uscita da dividere;
+- b. la parte dell’avere di vecchiaia secondo l’articolo 15 LPP[^60] sull’intero avere di previdenza dell’assicurato.[^61]
 
-l’importo degli averi determinanti per calcolare la prestazione d’uscita da
-dividere;
+<sup>4</sup> Il Consiglio federale disciplina gli ulteriori obblighi d’informazione.[^62]
 
-b.
+# Sezione 6a:[^63] Obblighi d’annuncio, Ufficio centrale del 2° pilastro
 
-la parte dell’avere di vecchiaia secondo l’articolo 15 LPP60 sull’intero avere
-di previdenza dell’assicurato.61
+###### Art. 24a[^64] Obbligo d’annuncio degli istituti
 
-4 Il Consiglio federale disciplina gli ulteriori obblighi d’informazione.62
+Gli istituti di previdenza e gli istituti che gestiscono conti o polizze di libero passaggio annunciano entro la fine di gennaio di ogni anno all’Ufficio centrale del 2° pilastro tutte le persone di cui gestivano l’avere nel dicembre dell’anno precedente.
 
-Sezione 6a:63
-Obblighi d’annuncio, Ufficio centrale del 2° pilastro
-Art. 24a64
+###### Art. 24b[^65]
 
-Obbligo d’annuncio degli istituti
-
-Gli istituti di previdenza e gli istituti che gestiscono conti o polizze di libero passaggio annunciano entro la fine di gennaio di ogni anno all’Ufficio centrale del
-56
-57
-58
-59
-60
-61
-
-62
-63
-64
-
-14
-
-Nuovo testo giusta il n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118; FF 1996 I 1).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
-in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-Nuovo testo giusta il n. 30 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118; FF 1996 I 1).
-RS 831.40
-Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza
-professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013
-4151).
-Introdotto dal n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-Introdotta dal n. I della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384;
-FF 1998 4409).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza
-professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013
-4151).
-
-L sul libero passaggio
-
-831.42
-
-2° pilastro tutte le persone di cui gestivano l’avere nel dicembre dell’anno precedente.
-Art. 24b65
-Art. 24c
-
-Contenuto dell’obbligo d’annuncio
+###### Art. 24c Contenuto dell’obbligo d’annuncio
 
 L’annuncio comprende:
-a.
 
-il cognome e il nome dell’assicurato;
+- a. il cognome e il nome dell’assicurato;
+- b. il suo numero d’assicurato dell’AVS;
+- c. la sua data di nascita;
+- d. il nome dell’istituto di previdenza o dell’istituto che gestisce i conti o le polizze di libero passaggio.
 
-b.
+###### Art. 24d Ufficio centrale del 2° pilastro
 
-il suo numero d’assicurato dell’AVS;
+<sup>1</sup> L’Ufficio centrale del 2° pilastro è l’ufficio di collegamento fra gli istituti di previdenza, gli istituti che gestiscono conti e polizze di libero passaggio e gli assicurati.
 
-c.
+<sup>2</sup> Esso annuncia all’Ufficio centrale di compensazione dell’AVS gli averi dimenticati, al fine di ottenere i dati necessari all’identificazione e alla localizzazione degli aventi diritto.
 
-la sua data di nascita;
+<sup>3</sup>
 
-d.
+Per quanto tali dati siano contenuti nei registri centrali o negli incarti elettronici, l’Ufficio centrale di compensazione dell’AVS fornisce:
 
-il nome dell’istituto di previdenza o dell’istituto che gestisce i conti o le polizze di libero passaggio.
+- a. il nome della cassa di compensazione dell’AVS che versa la rendita per le persone domiciliate in Svizzera;
+- b. gli indirizzi di persone all’estero.
 
-Art. 24d
+<sup>4</sup> L’Ufficio centrale del 2° pilastro inoltra i dati ottenuti all’istituto competente. Riceve le domande di singoli assicurati concernenti i loro averi di previdenza e fornisce le informazioni necessarie agli assicurati per l’esercizio dei loro diritti.
 
-Ufficio centrale del 2° pilastro
+<sup>5</sup> Gli istituti di previdenza e gli istituti che gestiscono conti e polizze di libero passaggio collaborano con l’Ufficio centrale del 2° pilastro.
 
-1 L’Ufficio centrale del 2° pilastro è l’ufficio di collegamento fra gli istituti di previ-
+###### Art. 24e Procedura
 
-denza, gli istituti che gestiscono conti e polizze di libero passaggio e gli assicurati.
-2 Esso annuncia all’Ufficio centrale di compensazione dell’AVS gli averi dimenti-
+<sup>1</sup> Il Dipartimento federale competente disciplina la procedura.
 
-cati, al fine di ottenere i dati necessari all’identificazione e alla localizzazione degli
-aventi diritto.
-3 Per quanto tali dati siano contenuti nei registri centrali o negli incarti elettronici,
+<sup>2</sup>
 
-l’Ufficio centrale di compensazione dell’AVS fornisce:
-a.
+L’Ufficio federale competente emana le istruzioni tecniche. Le stesse sono vincolanti:
 
-il nome della cassa di compensazione dell’AVS che versa la rendita per le
-persone domiciliate in Svizzera;
+- a. per le autorità cantonali di vigilanza;
+- b. per gli istituti di previdenza che sottostanno alla presente legge e per gli istituti che gestiscono conti o polizze di libero passaggio.
 
-b.
+###### Art. 24f Conservazione dei dati
 
-gli indirizzi di persone all’estero.
+L’Ufficio centrale del 2° pilastro conserva gli annunci. L’obbligo di conservazione si estingue scaduti dieci anni da quando l’assicurato ha raggiunto l’età conferente il diritto alla rendita conformemente all’articolo 13 capoverso 1 LPP[^66].
 
-4 L’Ufficio centrale del 2° pilastro inoltra i dati ottenuti all’istituto competente.
+# Sezione 6b:[^67] Prescrizione dei diritti e conservazione di documenti
 
-Riceve le domande di singoli assicurati concernenti i loro averi di previdenza e
-fornisce le informazioni necessarie agli assicurati per l’esercizio dei loro diritti.
-5 Gli istituti di previdenza e gli istituti che gestiscono conti e polizze di libero passaggio collaborano con l’Ufficio centrale del 2° pilastro.
+###### Art. 24g
 
-Art. 24e
+L’articolo 41 LPP[^68] è applicabile per analogia alla prescrizione dei diritti e alla conservazione di documenti.
 
-Procedura
+# Sezione 7: Applicabilità della LPP[^69]
 
-1 Il Dipartimento federale competente disciplina la procedura.
-2 L’Ufficio federale competente emana le istruzioni tecniche. Le stesse sono vinco-
+###### Art. 25[^70] Principio
 
-lanti:
+Le disposizioni della LPP[^71] concernenti l’utilizzazione sistematica del numero d’assicurato dell’AVS, il contenzioso, il trattamento e la comunicazione di dati personali, la consultazione degli atti, l’obbligo del segreto, nonché l’assistenza amministrativa si applicano per analogia.
 
-65
+###### Art. 25a[^72] Procedura in caso di divorzio
 
-a.
+<sup>1</sup> Se nella procedura di divorzio è impossibile prendere una decisione sul conguaglio della previdenza professionale conformemente agli articoli 280 o 281 CPC[^73], il giudice del luogo del divorzio competente secondo l’articolo 73 capoverso 1 LPP[^74], dopo che gli è stata rimessa la causa (art. 281 cpv. 3 CPC), procede d’ufficio alla divisione fondandosi sulla chiave di ripartizione determinata dal giudice del divorzio. Nelle procedure di completamento di una sentenza straniera di divorzio, è considerato luogo del divorzio il luogo della procedura di completamento (art. 64 della legge federale del 18 dicembre 1987[^75] sul diritto internazionale privato).[^76]
 
-per le autorità cantonali di vigilanza;
+<sup>2</sup> I coniugi e gli istituti di previdenza professionale hanno qualità di parte in questa procedura. Il giudice impartisce loro un termine adeguato per inoltrare le rispettive conclusioni.
 
-b.
+# Sezione 8:[^77] Coordinamento internazionale[^78]
 
-per gli istituti di previdenza che sottostanno alla presente legge e per gli istituti che gestiscono conti o polizze di libero passaggio.
+###### Art. 25b[^79] Campo d’applicazione
 
-Abrogato dal n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), con effetto dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+<sup>1</sup>
 
-15
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^80] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-831.42
-Art. 24f
+- a. regolamento (CE) n. 883/2004[^81];
+- b. regolamento (CE) n. 987/2009[^82];
+- c. regolamento (CEE) n. 1408/71[^83];
+- d. regolamento (CEE) n. 574/72[^84].
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>2</sup>
 
-Conservazione dei dati
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^85] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
-L’Ufficio centrale del 2° pilastro conserva gli annunci. L’obbligo di conservazione si
-estingue scaduti dieci anni da quando l’assicurato ha raggiunto l’età conferente il
-diritto alla rendita conformemente all’articolo 13 capoverso 1 LPP66.
+- a. regolamento (CE) n. 883/2004;
+- b. regolamento (CE) n. 987/2009;
+- c. regolamento (CEE) n. 1408/71;
+- d. regolamento (CEE) n. 574/72.
 
-Sezione 6b:67 Prescrizione dei diritti e conservazione di documenti
-Art. 24g
-L’articolo 41 LPP68 è applicabile per analogia alla prescrizione dei diritti e alla
-conservazione di documenti.
+<sup>3</sup> Il Consiglio federale adegua i rimandi agli atti normativi dell’Unione europea di cui ai capoversi 1 e 2 ogniqualvolta è adottata una modifica dell’allegato II dell’Accordo sulla libera circolazione delle persone e dell’allegato K appendice 2 della Convenzione AELS.
 
-Sezione 7: Applicabilità della LPP69
-Art. 2570
+<sup>4</sup> Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione delle persone.
 
-Principio
+###### Art. 25c Parità di trattamento
 
-Le disposizioni della LPP71 concernenti l’utilizzazione sistematica del numero d’assicurato dell’AVS, il contenzioso, il trattamento e la comunicazione di dati personali, la consultazione degli atti, l’obbligo del segreto, nonché l’assistenza amministrativa si applicano per analogia.
+<sup>1</sup> Le persone alle quali si applica l’articolo 25*b* capoverso 1, residenti in Svizzera o nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione[^86] non disponga altrimenti.
 
-66
-67
-68
-69
-70
-71
+<sup>2</sup> Le persone alle quali si applica l’articolo 25*b* capoverso 2, residenti in Svizzera o nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché la Convenzione AELS emendata[^87] non disponga altrimenti.
 
-16
+###### Art. 25d Divieto di clausole di residenza
 
-RS 831.40
-Introdotta dal n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-RS 831.40
-Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2693; FF 2000 205).
-Nuovo testo giusta il n. 10 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
-dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-RS 831.40
+Il diritto alle prestazioni in danaro pretese sul fondamento della presente legge non può essere ridotto, modificato, sospeso, ritirato o requisito per il fatto che l’avente diritto risiede:
 
-L sul libero passaggio
+- a. nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione[^88] non disponga altrimenti;
+- b. nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché la Convenzione AELS emendata [^89] non disponga altrimenti.
 
-Art. 25a72
-
-831.42
-
-Procedura in caso di divorzio
-
-1 Se nella procedura di divorzio è impossibile prendere una decisione sul conguaglio
-
-della previdenza professionale conformemente agli articoli 280 o 281 CPC73, il giudice del luogo del divorzio competente secondo l’articolo 73 capoverso 1 LPP74,
-dopo che gli è stata rimessa la causa (art. 281 cpv. 3 CPC), procede d’ufficio alla divisione fondandosi sulla chiave di ripartizione determinata dal giudice del divorzio.
-Nelle procedure di completamento di una sentenza straniera di divorzio, è considerato luogo del divorzio il luogo della procedura di completamento (art. 64 della legge
-federale del 18 dicembre 198775 sul diritto internazionale privato).76
-2 I coniugi e gli istituti di previdenza professionale hanno qualità di parte in questa
-
-procedura. Il giudice impartisce loro un termine adeguato per inoltrare le rispettive
-conclusioni.
-
-Sezione 8:77 Relazione con il diritto europeo
-Art. 25b78
-
-Campo d’applicazione
-
-1 Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono
-
-stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno
-o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti
-di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione
-della presente legge, si applicano i seguenti atti normativi nella versione vincolante
-per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 199979 tra la
-Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
-a.
-
-72
-73
-74
-75
-76
-
-77
-
-78
-
-79
-80
-
-regolamento (CE) n. 883/200480;
-
-Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118; FF 1996 I 1).
-RS 272
-RS 831.40
-RS 291
-Nuovo testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza
-professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013
-4151).
-Introdotta dal n. I 8 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
-Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
-delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Nuovo testo
-giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-Nuovo testo giusta il n. 5 dell’all. al DF del 17 giu. 2016 (estensione alla Croazia
-dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017
-(RU 2016 5233; FF 2016 1899).
-RS 0.142.112.681
-Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile
-2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-
-17
-
-831.42
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-b.
-
-regolamento (CE) n. 987/200981;
-
-c.
-
-regolamento (CEE) n. 1408/7182;
-
-d.
-
-regolamento (CEE) n. 574/7283.
-
-2 Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che
-
-sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della
-Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi
-o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del
-Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in
-merito alle prestazioni che rientrano nel campo d’applicazione della presente legge,
-si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 196084 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
-a.
-
-regolamento (CE) n. 883/2004;
-
-b.
-
-regolamento (CE) n. 987/2009;
-
-c.
-
-regolamento (CEE) n. 1408/71;
-
-d.
-
-regolamento (CEE) n. 574/72.
-
-3 Il Consiglio federale adegua i rimandi agli atti normativi dell’Unione europea di
-cui ai capoversi 1 e 2 ogniqualvolta è adottata una modifica dell’allegato II dell’Accordo sulla libera circolazione delle persone e dell’allegato K appendice 2 della
-Convenzione AELS.
-4 Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati
-membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione
-delle persone.
-
-Art. 25c
-
-Parità di trattamento
-
-1 Le persone alle quali si applica l’articolo 25b capoverso 1, residenti in Svizzera o
-
-nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei
-
-81
-
-82
-
-83
-
-84
-
-18
-
-Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre
-2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo
-al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
-familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
-sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della
-Convenzione AELS riveduta.
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi
-di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che
-si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
-circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-RS 0.632.31
-
-L sul libero passaggio
-
-831.42
-
-cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione85 non disponga altrimenti.
-2 Le persone alle quali si applica l’articolo 25b capoverso 2, residenti in Svizzera o
-nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi
-diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché la Convenzione AELS emendata86 non disponga altrimenti.
-
-Art. 25d
-
-Divieto di clausole di residenza
-
-Il diritto alle prestazioni in danaro pretese sul fondamento della presente legge non
-può essere ridotto, modificato, sospeso, ritirato o requisito per il fatto che l’avente
-diritto risiede:
-a.
-
-nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione87 non disponga altrimenti;
-
-b.
-
-nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché la
-Convenzione AELS emendata 88 non disponga altrimenti.
-
-Art. 25e
-
-Calcolo delle prestazioni
+###### Art. 25e Calcolo delle prestazioni
 
 Le prestazioni comprese nel campo d’applicazione della presente legge sono calcolate esclusivamente secondo le disposizioni della medesima.
-Art. 25f
 
-Restrizioni applicabili al pagamento in contanti negli Stati membri
-della CE, in Islanda, nel Liechtenstein e in Norvegia
+###### Art. 25f Restrizioni applicabili al pagamento in contanti negli Stati membri della CE, in Islanda, nel Liechtenstein e in Norvegia
 
-1 L’assicurato non può esigere il pagamento in contanti, secondo l’articolo 5 capo-
+<sup>1</sup>
 
-verso 1 lettera a, dell’avere di vecchiaia accumulato sino al momento dell’uscita
-dall’istituto di previdenza secondo l’articolo 15 LPP89 fintanto che:
-a.
+L’assicurato non può esigere il pagamento in contanti, secondo l’articolo 5 capoverso 1 lettera a, dell’avere di vecchiaia accumulato sino al momento dell’uscita dall’istituto di previdenza secondo l’articolo 15 LPP[^90] fintanto che:
 
-è affiliato obbligatoriamente a un’assicurazione contro i rischi di vecchiaia,
-morte e invalidità secondo le disposizioni legali di uno Stato membro della
-CE;
+- a. è affiliato obbligatoriamente a un’assicurazione contro i rischi di vecchiaia, morte e invalidità secondo le disposizioni legali di uno Stato membro della CE;
+- b. è affiliato obbligatoriamente a un’assicurazione contro i rischi di vecchiaia, morte e invalidità secondo le disposizioni legali islandesi o norvegesi;
+- c. risiede nel Liechtenstein.
 
-b.
+<sup>2</sup> Il capoverso 1 lettera a entra in vigore cinque anni dopo l’entrata in vigore dell’Accordo sulla libera circolazione[^91].
 
-è affiliato obbligatoriamente a un’assicurazione contro i rischi di vecchiaia,
-morte e invalidità secondo le disposizioni legali islandesi o norvegesi;
+<sup>3</sup> Il capoverso 1 lettera b entra in vigore cinque anni dopo l’entrata in vigore della Convenzione AELS emendata [^92].
 
-c.
+###### Art. 25g[^93] Applicabilità della LPGA
 
-risiede nel Liechtenstein.
+Gli articoli 32 capoverso 3 e 75*a*–75*c* della legge federale del 6 ottobre 2000[^94] sulla parte generale del diritto delle assicurazioni sociali (LPGA) sono applicabili al libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
-2 Il capoverso 1 lettera a entra in vigore cinque anni dopo l’entrata in vigore del-
+# Sezione 9:[^95] Disposizioni finali
 
-l’Accordo sulla libera circolazione90.
-3 Il capoverso 1 lettera b entra in vigore cinque anni dopo l’entrata in vigore della
+###### Art. 26 Esecuzione
 
-Convenzione AELS emendata 91.
-85
-86
-87
-88
-89
-90
-91
+<sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione e disciplina le forme ammissibili del mantenimento della previdenza.
 
-RS 0.142.112.681
-RS 0.632.31
-RS 0.142.112.681
-RS 0.632.31
-RS 831.40
-RS 0.142.112.681
-RS 0.632.31
+<sup>2</sup> Fissa il tasso d’interesse moratorio e determina un margine pari almeno all’uno per cento nei limiti del quale dev’essere fissato il tasso d’interesse tecnico. Il margine dev’essere determinato sulla scorta dei tassi d’interesse tecnico realmente applicati.
 
-19
+<sup>3</sup> Per il calcolo delle prestazioni d’uscita da dividere conformemente all’articolo 22*a*, il Consiglio federale fissa il tasso d’interesse applicabile alle prestazioni d’uscita e di libero passaggio acquisite al momento della celebrazione del matrimonio e ai versamenti unici.[^96]
 
-831.42
+###### Art. 27 Disposizioni transitorie
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>1</sup> Le prestazioni d’entrata e d’uscita sono fissate in base al diritto vigente al momento dell’affiliazione ad un istituto di previdenza o dell’uscita da un istituto.
 
-Sezione 9:92 Disposizioni finali
-Art. 26
+<sup>2</sup> e <sup>3</sup> ...[^97]
 
-Esecuzione
+###### Art. 28 Referendum ed entrata in vigore
 
-1 Il Consiglio federale emana le disposizioni d’esecuzione e disciplina le forme
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-ammissibili del mantenimento della previdenza.
-2 Fissa il tasso d’interesse moratorio e determina un margine pari almeno all’uno per
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-cento nei limiti del quale dev’essere fissato il tasso d’interesse tecnico. Il margine
-dev’essere determinato sulla scorta dei tassi d’interesse tecnico realmente applicati.
-3 Per il calcolo delle prestazioni d’uscita da dividere conformemente all’articolo 22a,
+Data dell’entrata in vigore: 1° gennaio 1995[^98]
 
-il Consiglio federale fissa il tasso d’interesse applicabile alle prestazioni d’uscita e di
-libero passaggio acquisite al momento della celebrazione del matrimonio e ai versamenti unici.93
-Art. 27
+# Disposizione finale della modifica del 18 dicembre 1998[^99]
 
-Disposizioni transitorie
+Gli articoli 24*a* e 24*b* della legge del 17 dicembre 1993[^100] sul libero passaggio si applicano per analogia agli istituti di previdenza che gestiscono averi di previdenza o di libero passaggio costituiti prima dell’entrata in vigore della presente modifica.
 
-1 Le prestazioni d’entrata e d’uscita sono fissate in base al diritto vigente al momen-
+# Disposizioni finali della modifica del 14 dicembre 2001[^101]
 
-to dell’affiliazione ad un istituto di previdenza o dell’uscita da un istituto.
-2 e 3 …94
+<sup>1</sup> L’articolo 5*a* lettere a e b numero 1 entra in vigore cinque anni dopo l’entrata in vigore dell’Accordo del 21 giugno 1999[^102] tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone.
 
-Art. 28
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 199595
-
-Disposizione finale della modifica del 18 dicembre 199896
-Gli articoli 24a e 24b della legge del 17 dicembre 199397 sul libero passaggio si
-applicano per analogia agli istituti di previdenza che gestiscono averi di previdenza o
-di libero passaggio costituiti prima dell’entrata in vigore della presente modifica.
-
-92
-93
-
-94
-95
-96
-97
-
-20
-
-Originaria sezione 8.
-Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo
-testo giusta il n. 5 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-Abrogati dal n. II 42 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-DCF del 3 ott. 1994.
-RU 1999 1384
-RS 831.42
-
-L sul libero passaggio
-
-831.42
-
-Disposizioni finali della modifica del 14 dicembre 200198
-1 L’articolo 5a lettere a e b numero 1 entra in vigore cinque anni dopo l’entrata in
-vigore dell’Accordo del 21 giugno 199999 tra la Comunità europea e i suoi Stati
-membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone.
-2 L’articolo 5a lettere a e b numero 2 entra in vigore cinque anni dopo l’entrata in
-vigore dell’Accordo del 21 giugno 2001100 di emendamento della Convenzione
-istitutiva dell’Associazione europea di libero scambio.
-
-98
-99
-100
-
-RU 2002 685
-RS 0.142.112.681
-RS 0.632.31
-
-21
-
-831.42
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>2</sup> L’articolo 5*a* lettere a e b numero 2 entra in vigore cinque anni dopo l’entrata in vigore dell’Accordo del 21 giugno 2001[^103] di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio.
 
 Allegato
 
-Modifica del diritto vigente
+# Modifica del diritto vigente
+
 Le seguenti altre leggi sono modificate come segue:
-…101
 
-101
+...[^104]
 
-22
-
-Le mod. possono essere consultate alla RU 1994 2386.
+[^1]: [CS 1 3; RU 1973 429]. A queste disp. corrispondono ora gli art. 111 a 113 e 122 della Cost. del 18 apr. 1999 (RS 101).
+[^2]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2693; FF 2000 205).
+[^3]: FF 1992 III 477
+[^4]: RS 831.40
+[^5]: Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 5187; FF 2009 879 887).
+[^6]: Introdotto dall’all. n. 7 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^7]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 5187; FF 2009 879 887).
+[^8]: Introdotto dall’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
+[^9]: RS 831.40
+[^10]: Nuovo testo giusta l’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^11]: Introdotto dal n. I 11 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
+[^12]: Nuovo testo giusta l’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^13]: Nuovo testo giusta l’all. n. 30 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^14]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^15]: Introdotto dal n. I 8 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione (RU 2002 701; FF 1999 5092). Abrogato dall’all. n. 3 della LF del 3 ott. 2003 (1arevisione della LPP), con effetto dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^16]: RS 831.40
+[^17]: RS 831.40
+[^18]: Per. introdotto dal n. I 11 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998 (RU 1999 2374; FF 1999 3). Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^19]: Nuovo testo giusta il n. I 11 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
+[^20]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^21]: Nuovo testo giusta l’all. n. 5 della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^22]: RS 831.40
+[^23]: Nuovo testo giusta l’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^24]: Nuovo testo giusta l’all. n. 5 della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^25]: Introdotto dal n. II 2 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
+[^26]: RS 831.40
+[^27]: Originario art. 23. Nuovo testo giusta l’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^28]: RS 831.40
+[^29]: Nuovo testo giusta il n. II 3 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^30]: Nuovo testo giusta il n. II 3 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^31]: RS 831.40
+[^32]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^33]: Introdotto dal n. I della LF del 18 dic. 2015, in vigore dal 1° ott. 2017 (RU 2017 5019; FF 2015 1527).
+[^34]: RS 831.40
+[^35]: Introdotto dall’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^36]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^37]: RS 210
+[^38]: RS 272
+[^39]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^40]: RS 210
+[^41]: RS 831.40
+[^42]: RS 220
+[^43]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^44]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^45]: RS 831.40
+[^46]: RS 210
+[^47]: Introdotto dall’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^48]: RS 831.40
+[^49]: RS 210
+[^50]: Introdotto dall’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^51]: RS 831.40
+[^52]: RS 210
+[^53]: Introdotto dall’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^54]: RS 210
+[^55]: Originario art. 22d. Introdotto dall’all. n. 30 della L del 18 giu. 2004 sull’unione domestica registrata (RU 2005 5685; FF 2003 1165).
+[^56]: Nuovo testo giusta l’all. n. 7 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^57]: Nuovo testo giusta l’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^58]: Nuovo testo giusta l’all. n. 30 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^59]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^60]: RS 831.40
+[^61]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^62]: Introdotto dall’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^63]: Introdotta dal n. I della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384; FF 1998 4409).
+[^64]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^65]: Abrogato dall’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), con effetto dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^66]: RS 831.40
+[^67]: Introdotta dall’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^68]: RS 831.40
+[^69]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2693; FF 2000 205).
+[^70]: Nuovo testo giusta l’all. n. 10 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^71]: RS 831.40
+[^72]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^73]: RS 272
+[^74]: RS 831.40
+[^75]: RS 291
+[^76]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^77]: Introdotta dal n. I 8 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Nuovo testo giusta l’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^78]: Nuovo testo giusta l’all. n. 5 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^79]: Nuovo testo giusta l’all. n. 5 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^80]: RS 0.142.112.681
+[^81]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^82]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^83]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
+[^84]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+[^85]: RS 0.632.31
+[^86]: RS 0.142.112.681
+[^87]: RS 0.632.31
+[^88]: RS 0.142.112.681
+[^89]: RS 0.632.31
+[^90]: RS 831.40
+[^91]: RS 0.142.112.681
+[^92]: RS 0.632.31
+[^93]: Introdotto dall’all. n. 5 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^94]: RS 830.1
+[^95]: Originaria sezione 8.
+[^96]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^97]: Abrogati dal n. II 42 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^98]: DCF del 3 ott. 1994.
+[^99]: RU 1999 1384
+[^100]: RS 831.42
+[^101]: RU 2002 685
+[^102]: RS 0.142.112.681
+[^103]: RS 0.632.31
+[^104]: Le mod. possono essere consultate alla RU 1994 2386.
