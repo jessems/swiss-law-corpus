@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.48"
 title: "Verordnung über den Abzug der Kranken- und Unfallversicherungsprämien"
 lang: "de"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.48/versions/5301/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.48/versions/6598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5511"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Abzug der Kranken- und Unfallversicherungsprämien
 
-vom 11.11.2013 (Fassung in Kraft getreten am 01.01.2014)
+vom 08.09.2020 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -23,7 +23,9 @@ in Erwägung:
 
 Der Staatsrat bestimmt für jede Versicherungskategorie die abziehbaren Pauschalprämien der Kranken- und Unfallversicherung und stützt sich dabei auf das vom Bundesamt für Gesundheit (BAG) veröffentlichte Zahlenmaterial.
 
-Im Zuge der Struktur- und Sparmassnahmen zur Verbesserung des Finanzhaushaltes des Staates Freiburg will der Staatsrat die abziehbaren Pauschalprämien auf dem Stand der Beträge für 2013 einfrieren.
+Der Staatsrat hat im Zuge der Umsetzung der Struktur- und Sparmassnahmen zur Verbesserung des Finanzhaushaltes des Staates Freiburg beschlossen, die abziehbaren Pauschalprämien auf dem Stand der für 2013 gewährten Beträge einzufrieren.
+
+Der Grosse Rat hat am 20. Dezember 2019 im Rahmen der Behandlung der Motion 2019-GC-152 Dafflon Hubert / Defferrard Francine der teilweisen Wiederzulassung höherer Krankenkassenprämienabzüge zugestimmt.
 
 Auf Antrag der Finanzdirektion,
 
@@ -31,32 +33,28 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Die abziehbaren Kranken- und Unfallversicherungsprämien werden für die einzelnen Versicherungsgruppen pauschal wie folgt festgesetzt:
+<sup>1</sup> Die jährlich abziehbaren Kranken- und Unfallversicherungsprämien werden für die einzelnen Versicherungsgruppen pauschal wie folgt festgesetzt:
 
-- a) für die Erwachsenen: 4380 Franken pro Jahr;
-- b) für die jungen Erwachsenen in Ausbildung (ab vollendetem 18. Altersjahr bis 25. Altersjahr), die unterhalten werden: 4040 Franken pro Jahr;
-- c) für die Kinder (bis zum vollendeten 18. Altersjahr), die unterhalten werden: 1040 Franken pro Jahr.
+- a) Erwachsene:
+- b) junge Erwachsene in Ausbildung (ab vollendetem 18. Altersjahr bis zum 25. Altersjahr), die unterhalten werden:
+- c) Kinder (bis zum vollendeten 18. Altersjahr), die unterhalten werden:
+
+<sup>2</sup> Der Anspruch auf den Abzug wird für jede Versichertenkategorie aufgrund des Alters am 31. Dezember des Steuerjahres oder am Ende der Steuerpflicht festgelegt.
 
 ###### Art. 2
 
-<sup>1</sup> Der Anspruch auf den Abzug wird für jede Versichertenkategorie aufgrund des Alters am 31. Dezember des Steuerjahrs oder am Ende der Steuerpflicht festgelegt.
+<sup>1</sup> Diese Verordnung gilt ab der Steuerperiode 2021.
 
-###### Art. 3
-
-<sup>1</sup> Diese Verordnung gilt ab der Steuerperiode 2014.
-
-<sup>2</sup> Sie tritt am 1. Januar 2014 in Kraft.
-
-2013_104
+2020_111
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 11.11.2013 | Erlass | Grunderlass | 01.01.2014 | 2013_104 |
+| 08.09.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_111 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 11.11.2013 | 01.01.2014 | 2013_104 |
+| Erlass | Grunderlass | 08.09.2020 | 01.01.2021 | 2020_111 |
