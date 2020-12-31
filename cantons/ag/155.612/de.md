@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.612"
 title: "Reglement der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsstelle für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/191624/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1610"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ und Richter (nebenamtliche Richterinnen und Richter an
 den Bezirksgerichten; Fachrichterinnen und Fachrichter
 des Kindes- und Erwachsenenschutzes; Mitglieder der
 Schlichtungsbehörden für Miete und Pacht; Mitglieder der
-Schlichtungsstelle für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen) *
-Vom 7. Juni 2012 (Stand 1. März 2020)
+Schlichtungsstelle für Gleichstellungsfragen;
+Friedensrichterinnen und Friedensrichter nach Kreisen) *
+Vom 7. Juni 2012 (Stand 1. Januar 2021)
 
 Die Justizleitung des Kantons Aargau,
 gestützt auf § 12 Abs. 4 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember
@@ -143,7 +144,6 @@ der der Justizleitung zur Genehmigung vorgelegt wird.
 3
 
 155.612
-
 § 5
 Weitere Mitglieder der Schlichtungsbehörden für Miete und Pacht
 1 Die Anzahl der weiteren Mitglieder besteht je zur Hälfte aus Mieter- und Vermietervetretungen und bestimmt sich gemäss nachfolgender Tabelle.
@@ -221,7 +221,7 @@ Kreis I, Bezirk: Aarau
 
 Kreis II, Bezirk: Aarau
 
-3
+2–3 *
 
 Kreis III, Bezirk: Baden
 
@@ -375,6 +375,10 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 
+16.11.2020
+
+01.01.2021
+
 8
 
 Element
@@ -399,6 +403,10 @@ Erlasstitel
 Zofingen" / "Anzahl
 Friedensrichterinnen
 beziehungsweise
+Friedensrichter"
+§ 7 Abs. 1, Tabelle,
+"Kreis II, Bezirk: Aarau"
+/ "Anzahl Friedensrichterinnen beziehungsweise
 Friedensrichter"
 
 Änderung
@@ -427,6 +435,10 @@ geändert
 AGS 2020/1-09
 AGS 2020/1-09
 
+geändert
+
+AGS 2020/15-25
+
 155.612
 
 Änderungstabelle - Nach Paragraph
@@ -439,6 +451,10 @@ Ingress
 § 3 Abs. 3
 § 7 Abs. 1, Tabelle,
 "Kreis I, Bezirk: Aarau"
+/ "Anzahl Friedensrichterinnen beziehungsweise
+Friedensrichter"
+§ 7 Abs. 1, Tabelle,
+"Kreis II, Bezirk: Aarau"
 / "Anzahl Friedensrichterinnen beziehungsweise
 Friedensrichter"
 § 7 Abs. 1, Tabelle,
@@ -489,6 +505,14 @@ AGS 2013/6-10
 AGS 2013/6-10
 AGS 2016/2-13
 AGS 2017/9-20
+
+16.11.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/15-25
 
 11.01.2016
 
