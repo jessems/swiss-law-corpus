@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/2588/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/2861/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Geschäftsführung und den Finanzhaushalt des Kantons und de
 
 (FHG)
 
-vom 24.06.1980 (Stand 01.01.2020)
+vom 24.06.1980 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -411,6 +411,22 @@ verordnet:
 
 <sup>4</sup> Die Nachfinanzierung des Fonds ist zulässig.
 
+###### Art. 22d \* Finanzpolitische Reserve
+
+<sup>1</sup> Für die Verwaltung der kantonalen Finanzpolitik wird eine Reserve gebildet. Sie trägt zum Ausgleich der Erfolgsrechnung und der Finanzierung bei, wenn es zu neuen, unvorhergesehenen oder ausserordentlichen Aufwendungen oder Ausgaben kommt, die zu den üblichen Budgetkrediten hinzukommen oder wenn ein bestimmtes Ereignis die Finanzierung der Entwicklung der bisherigen öffentlichen Leistungen in Frage stellt. Sie unterstützt die nachhaltige Finanzierung der öffentlichen Leistungen.
+
+<sup>2</sup> Die anfängliche Dotierung der Reserve erfolgt mittels Einlage aus dem Eigenkapital des Staates für einen Betrag von höchstens 100 Millionen Franken. Nachträgliche Dotierungen aus dem Eigenkapital des Staates können vom Grossen Rat genehmigt werden.
+
+<sup>3</sup> Die Reserve kann entweder über das Budget oder durch Zuweisung des realisierten Überschusses der Rechnung gespiesen werden, insofern dies nicht zu einem Aufwandüberschuss oder einem Finanzierungsfehlbetrag führt.
+
+<sup>4</sup> Die Entnahmen aus der Reserve werden beim Rechnungsabschluss bis zur maximalen Höhe der realisierten Fehlbeträge bewilligt. Sie können ebenfalls im Budget vorgesehen werden, wenn die finanzielle Lage des Kantons es nicht ermöglicht, die vollständige Finanzierung der öffentlichen Leistungen sicherzustellen. In jedem Fall werden die Entnahmen im Rahmen der in Absatz 1 dieses Artikels beschriebenen Situationen vorgenommen.
+
+<sup>5</sup> Die Reserve greift subsidiär, wenn das Budget oder andere Fonds es nicht erlauben, die öffentlichen Leistungen zu finanzieren und ersetzt nicht Beiträge Dritter.
+
+<sup>6</sup> Die Einlagen oder Entnahmen werden spezifisch in den Botschaften des Staatsrates zum Budget und der Rechnung und im Bericht zur integrierten Mehrjahresplanung aufgelistet.
+
+<sup>7</sup> Die Reserve kann nicht negativ sein und ihr Vermögen trägt keine Zinsen.
+
 ## 1.4 Integrierte Mehrjahresplanung - Budget - Rechnung - Verwaltungsbericht \*
 
 ###### Art. 23 \* Integrierte Mehrjahresplanung - Zuständigkeit
@@ -648,7 +664,7 @@ verordnet:
 - a) die Departemente mit allen Dienststellen sowie die Staatskanzlei;
 - b) die diesem Gesetz unterstellten Amtsstellen, Betriebe, Körperschaften, Anstalten und Vermögen, sowie die finanziellen Leistungen des Staates an Dritte im Sinne des Artikels 35.
 
-<sup>2</sup> Der Finanzhaushalt der Gerichte ist ebenfalls der Kontrolle des Finanzinspektorates unterstellt.
+<sup>2</sup> Der Finanzhaushalt der Gerichte, der Staatsanwaltschaft und des Justizrates ist ebenfalls der Kontrolle des Finanzinspektorates unterstellt. \*
 
 ###### Art. 48 Zusammenarbeit mit besonderen Organen
 
@@ -724,6 +740,18 @@ verordnet:
 ###### Art. T2-1 \*
 
 <sup>1</sup> Die Rechnung 2017 wird in Anwendung der bisherigen gesetzlichen Bestimmungen, die vor dem 1. September 2017 in Kraft waren, erstellt.
+
+# T3 Übergangsbestimmung der Änderung vom 13.11.2020 \*
+
+###### Art. T3-1 \* Massnahmen für kantonale Finanzhilfen zur Bewältigung der Folgen der Covid-19-Pandemie
+
+<sup>1</sup> Entnahmen aus der finanzpolitischen Reserve gemäss Artikel 22d dieses Gesetzes sind zur Finanzierung der kantonalen Finanzhilfen zur Bewältigung der Folgen der Covid-19-Pandemie zulässig.
+
+<sup>2</sup> Der Kanton kann Unternehmen und Privatpersonen, die aufgrund der Art ihrer Tätigkeit von den Folgen der Covid-19-Pandemie besonders betroffen sind, finanziell unterstützen.
+
+<sup>3</sup> Die kantonalen Finanzhilfen umfassen den Anteil der Bundesmittel, der im Bundesgesetz vom 25. September 2020 auf der gesetzlichen Grundlage der Verordnungen des Bundesrates zur Bewältigung der Covid-19-Pandemie vorgesehen ist.
+
+<sup>4</sup> Der Staatsrat ist befugt, per Beschluss die unterstützungsbedürftigen Bereiche, die branchenspezifischen Bedingungen für die Gewährung und die Begünstigten der kantonalen Finanzhilfen festzulegen.
 
 CSW RO/AGS 1980 f 9, 22 | d 11, 24
 
@@ -966,6 +994,10 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | 11.11.2016 | 01.09.2017 | Titel T2 | eingefügt | BO/Abl. 49/2016, 26/2017 |
 | 11.11.2016 | 01.09.2017 | Art. T2-1 | eingefügt | BO/Abl. 49/2016, 26/2017 |
 | 14.12.2018 | 01.01.2020 | Art. 22c | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 13.11.2020 | 01.01.2021 | Art. 47 Abs. 2 | geändert | RO/AGS 2020-054 |
+| 13.11.2020 | 31.12.2020 | Art. 22d | eingefügt | RO/AGS 2021-022, 2021-023 |
+| 13.11.2020 | 31.12.2020 | Titel T3 | eingefügt | RO/AGS 2021-022, 2021-023 |
+| 13.11.2020 | 31.12.2020 | Art. T3-1 | eingefügt | RO/AGS 2021-022, 2021-023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1121,6 +1153,7 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. 22b | 11.11.2016 | 01.09.2017 | Titel geändert | BO/Abl. 49/2016, 26/2017 |
 | Art. 22b Abs. 1 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
 | Art. 22c | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 22d | 13.11.2020 | 31.12.2020 | eingefügt | RO/AGS 2021-022, 2021-023 |
 | Titel 1.4 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
 | Titel 1.4 | 11.11.2016 | 01.09.2017 | geändert | BO/Abl. 49/2016, 26/2017 |
 | Art. 23 | 15.12.2004 | 01.05.2005 | totalrevidiert | BO/Abl. 2/2005, 17/2005 |
@@ -1198,6 +1231,7 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. 44 Abs. 1 | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
 | Art. 44 Abs. 2 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
 | Art. 45 Abs. 1, e) | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 47 Abs. 2 | 13.11.2020 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 50 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
 | Art. 51 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
 | Art. 52 Abs. 1 | 13.05.2004 | 01.12.2004 | geändert | BO/Abl. 30/2004, 49/2004 |
@@ -1206,3 +1240,5 @@ CSW RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. T1-1 | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
 | Titel T2 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
 | Art. T2-1 | 11.11.2016 | 01.09.2017 | eingefügt | BO/Abl. 49/2016, 26/2017 |
+| Titel T3 | 13.11.2020 | 31.12.2020 | eingefügt | RO/AGS 2021-022, 2021-023 |
+| Art. T3-1 | 13.11.2020 | 31.12.2020 | eingefügt | RO/AGS 2021-022, 2021-023 |

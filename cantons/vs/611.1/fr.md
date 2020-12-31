@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/2588/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.1/versions/2861/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la gestion et le contrôle administratifs et financiers du canton
 
 (LGCAF)
 
-du 24.06.1980 (état 01.01.2020)
+du 24.06.1980 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -411,6 +411,22 @@ arrête:
 
 <sup>4</sup> Le postfinancement du fonds est autorisé.
 
+###### Art. 22d \* Réserve de politique budgétaire
+
+<sup>1</sup> Une réserve est instituée pour la gestion de la politique budgétaire cantonale. Elle contribue à assurer l’équilibre annuel du compte de résultats et du compte de financement lorsque des charges ou dépenses nouvelles, imprévues ou extraordinaires s’ajoutent aux crédits budgétaires habituels ou lorsqu’un événement particulier vient remettre en question le financement du développement ordinaire des prestations publiques. Elle favorise un financement pérenne des prestations publiques.
+
+<sup>2</sup> La dotation initiale de la réserve s’opère par l’affectation du capital propre de l’Etat pour un montant maximal de 100 millions de francs. Des dotations ultérieures par le capital propre de l’Etat peuvent être autorisées par le Grand Conseil.
+
+<sup>3</sup> La réserve peut être alimentée soit par voie budgétaire, soit par l’affectation de tout ou partie des excédents réalisés au compte, à condition qu’il ne s’ensuit ni excédent de charges, ni insuffisance de financement.
+
+<sup>4</sup> Les prélèvements sur la réserve sont autorisés au moment de l’établissement du compte, à hauteur maximale des découverts réalisés. Ils peuvent également être prévus au budget si la situation financière du canton ne permet pas d'assurer le financement intégral des prestations publiques. Dans tous les cas, le prélèvements s'effectuent dans le cadre des situations décrites à l'alinéa 1 du présent article.
+
+<sup>5</sup> La réserve intervient à titre subsidiaire si le budget ou d’autres fonds ne permettent pas de financer les prestations publiques et ne se substitue pas à des financements de tiers.
+
+<sup>6</sup> Les alimentations et prélèvements sont rapportés spécialement dans les messages du Conseil d’Etat accompagnant le projet de budget et le compte et dans le rapport accompagnant la planification intégrée pluriannuelle.
+
+<sup>7</sup> La réserve ne peut pas être négative et sa fortune ne porte pas d’intérêts.
+
 ## 1.4 Planification intégrée pluriannuelle - Budget - Compte - Rapport de gestion \*
 
 ###### Art. 23 \* Planification intégrée pluriannuelle - Compétence
@@ -648,7 +664,7 @@ arrête:
 - a) les départements et leurs services, ainsi que la chancellerie d'Etat;
 - b) les institutions, exploitations, corporations, établissements et patrimoines, selon et dans les limites de l'article 35, soumis à la présente loi et bénéficiaires de prestations financières de l'Etat.
 
-<sup>2</sup> La gestion financière des tribunaux est également soumise au contrôle de l'inspection des finances.
+<sup>2</sup> La gestion financière des tribunaux, du ministère public et du Conseil de la magistrature est également soumise au contrôle de l'inspection des finances. \*
 
 ###### Art. 48 Collaboration avec d'autres organes
 
@@ -724,6 +740,18 @@ arrête:
 ###### Art. T2-1 \*
 
 <sup>1</sup> Le compte 2017 est établi selon les dispositions en vigueur avant le 1<sup>er</sup> septembre 2017.
+
+# T3 Disposition transitoire de la modification du 13.11.2020 \*
+
+###### Art. T3-1 \* Mesures d’aides financières cantonales visant à surmonter les conséquences de la pandémie de Covid-19
+
+<sup>1</sup> Les prélèvements sur la réserve de politique budgétaire de l'article 22d de la présente loi sont autorisés pour financer les mesures d'aides financières cantonales visant à surmonter les conséquences de la pandémie de Covid-19.
+
+<sup>2</sup> Le canton peut soutenir financièrement les entreprises et les personnes privées particulièrement touchées par les conséquences de la pandémie de Covid-19 en raison de la nature même de leur activité.
+
+<sup>3</sup> Les aides financières cantonales incluent la part de financement de la Confédération prévue dans la loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter la pandémie de Covid-19.
+
+<sup>4</sup> Le Conseil d'Etat est compétent pour fixer par décision les secteurs soutenus, les conditions d'octroi spécifiques au secteur et les bénéficiaires des aides financières cantonales.
 
 RCV RO/AGS 1980 f 9, 22 | d 11, 24
 
@@ -966,6 +994,10 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | 11.11.2016 | 01.09.2017 | Titre T2 | introduit | BO/Abl. 49/2016, 26/2017 |
 | 11.11.2016 | 01.09.2017 | Art. T2-1 | introduit | BO/Abl. 49/2016, 26/2017 |
 | 14.12.2018 | 01.01.2020 | Art. 22c | introduit | RO/AGS 2019-105, 2019-106 |
+| 13.11.2020 | 01.01.2021 | Art. 47 al. 2 | modifié | RO/AGS 2020-054 |
+| 13.11.2020 | 31.12.2020 | Art. 22d | introduit | RO/AGS 2021-022, 2021-023 |
+| 13.11.2020 | 31.12.2020 | Titre T3 | introduit | RO/AGS 2021-022, 2021-023 |
+| 13.11.2020 | 31.12.2020 | Art. T3-1 | introduit | RO/AGS 2021-022, 2021-023 |
 
 # Tableau des modifications par disposition
 
@@ -1121,6 +1153,7 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. 22b | 11.11.2016 | 01.09.2017 | titre modifié | BO/Abl. 49/2016, 26/2017 |
 | Art. 22b al. 1 | 11.11.2016 | 01.09.2017 | modifié | BO/Abl. 49/2016, 26/2017 |
 | Art. 22c | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 22d | 13.11.2020 | 31.12.2020 | introduit | RO/AGS 2021-022, 2021-023 |
 | Titre 1.4 | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
 | Titre 1.4 | 11.11.2016 | 01.09.2017 | modifié | BO/Abl. 49/2016, 26/2017 |
 | Art. 23 | 15.12.2004 | 01.05.2005 | révisé totalement | BO/Abl. 2/2005, 17/2005 |
@@ -1198,6 +1231,7 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. 44 al. 1 | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
 | Art. 44 al. 2 | 13.05.2004 | 01.12.2004 | modifié | BO/Abl. 30/2004, 49/2004 |
 | Art. 45 al. 1, e) | 15.12.2004 | 01.05.2005 | introduit | BO/Abl. 2/2005, 17/2005 |
+| Art. 47 al. 2 | 13.11.2020 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 50 al. 1 | 13.05.2004 | 01.12.2004 | modifié | BO/Abl. 30/2004, 49/2004 |
 | Art. 51 al. 1 | 13.05.2004 | 01.12.2004 | modifié | BO/Abl. 30/2004, 49/2004 |
 | Art. 52 al. 1 | 13.05.2004 | 01.12.2004 | modifié | BO/Abl. 30/2004, 49/2004 |
@@ -1206,3 +1240,5 @@ RCV RO/AGS 1980 f 9, 22 | d 11, 24
 | Art. T1-1 | 15.12.2004 | 01.05.2005 | introduit | BO/Abl. 2/2005, 17/2005 |
 | Titre T2 | 11.11.2016 | 01.09.2017 | introduit | BO/Abl. 49/2016, 26/2017 |
 | Art. T2-1 | 11.11.2016 | 01.09.2017 | introduit | BO/Abl. 49/2016, 26/2017 |
+| Titre T3 | 13.11.2020 | 31.12.2020 | introduit | RO/AGS 2021-022, 2021-023 |
+| Art. T3-1 | 13.11.2020 | 31.12.2020 | introduit | RO/AGS 2021-022, 2021-023 |
