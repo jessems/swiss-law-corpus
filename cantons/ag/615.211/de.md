@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.211"
 title: "Verordnung über den Finanzausgleich zwischen den Gemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.211/versions/2495/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.211/versions/2933/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1804"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Finanzausgleich zwischen den Gemeinden
 
 (Finanzausgleichsverordnung, FiAV)
 
-Vom 21.06.2017 (Stand 31.12.2017)
+Vom 21.06.2017 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -57,6 +57,8 @@ beschliesst:
 <sup>2</sup> Zur Berechnung des Ertrags der Einkommens- und Vermögenssteuern der natürlichen Personen bei einem Steuerfuss von 100 % werden die Sollsteuererträge aus jedem Jahr durch den für dieses Jahr geltenden Steuerfuss dividiert und anschliessend mit 100 multipliziert. Für die Erträge aus den Quellensteuern wird dabei der für die Quellensteuern massgebende Steuerfuss verwendet.
 
 <sup>3</sup> Der Ertrag der Einkommens- und Vermögenssteuern der natürlichen Personen bei Anwendung des durchschnittlichen Steuerfusses gemäss § 5 Abs. 2 lit. a FiAG ergibt sich aus der Division des Ertrags bei einem Steuerfuss von 100 % gemäss Absatz 2 durch den Divisor 100 und der anschliessenden Multiplikation mit dem durchschnittlichen Steuerfuss gemäss § 5 Abs. 3 FiAG.
+
+<sup>4</sup> Bei der Berechnung des Normsteuerertrags werden die im Nachsteuerverfahren erhobenen Steuern entsprechend den für die Erträge aus ordentlicher Veranlagung geltenden Regelungen berücksichtigt. \*
 
 ###### § 5 Volksschülerzahl
 
@@ -114,11 +116,13 @@ beschliesst:
 
 <sup>2</sup> Es informiert anschliessend die antragstellende Gemeinde über das Ergebnis der Berechnung und gibt dieser Gelegenheit zur Stellungnahme. Die Gemeinde kann dabei insbesondere auf individuelle Besonderheiten gemäss § 15 hinweisen, die aus ihrer Sicht bei der Berechnung des Beitragsanspruchs zusätzlich zu berücksichtigen sind.
 
-<sup>3</sup> Auf Antrag des DVI erlässt der Regierungsrat eine Verfügung, in der er festlegt,
+<sup>3</sup> Auf Antrag des DVI erlässt der Regierungsrat einen Entscheid, in dem er festlegt, \*
 
-- a) ob dem Gesuch um ordentliche Ergänzungsbeiträge entsprochen wird,
-- b) wie hoch die ordentlichen Ergänzungsbeiträge anzusetzen sind, und
+- a) \* ob den Gesuchen um ordentliche Ergänzungsbeiträge entsprochen wird,
+- b) \* wie hoch die ordentlichen Ergänzungsbeiträge der einzelnen Gemeinden anzusetzen sind, und
 - c) für welche Dauer die ordentlichen Ergänzungsbeiträge gelten.
+
+<sup>4</sup> Das DVI eröffnet den antragstellenden Gemeinden den sie betreffenden Entscheid des Regierungsrats. \*
 
 ###### § 12 Berechnung der Beiträge
 
@@ -175,7 +179,7 @@ beschliesst:
 
 ###### § 17 Beitragsanpassung
 
-<sup>1</sup> Der Kanton nimmt während der Beitragsdauer selbstständig oder auf Gesuch der beitragsberechtigten Gemeinde hin eine Neuberechnung der ordentlichen Ergänzungsbeiträge vor, wenn es Anzeichen gibt, dass sich die für die Berechnung relevanten Faktoren massgeblich verändert haben.
+<sup>1</sup> Der Kanton nimmt während der Beitragsdauer jährlich eine Neuberechnung der ordentlichen Ergänzungsbeiträge vor. \*
 
 <sup>2</sup> Die Neuberechnung erfolgt vollständig gemäss den §§ 12–15. Eine Korrektur nur einzelner Positionen der ursprünglichen Berechnung ist nicht zulässig.
 
@@ -184,7 +188,7 @@ beschliesst:
 - a) der neu berechnete ordentliche Ergänzungsbeitrag weicht um mehr als 25 %, mindestens jedoch um Fr. 20'000.–, vom ursprünglich berechneten ordentlichen Ergänzungsbeitrag ab,
 - b) der neu berechnete ordentliche Ergänzungsbeitrag weicht um mehr als Fr. 40'000.– vom ursprünglich berechneten ordentlichen Ergänzungsbeitrag ab.
 
-<sup>4</sup> Der neu berechnete ordentliche Ergänzungsbeitrag wird unter Vorbehalt von § 16 Abs. 2 wiederum für vier Jahre festgelegt.
+<sup>4</sup> Der neu berechnete ordentliche Ergänzungsbeitrag wird unter Vorbehalt von § 16 Abs. 2 für die restliche Beitragsdauer festgelegt und gemäss § 11 Abs. 4 eröffnet. \*
 
 # 4. Übergangs- und Schlussbestimmungen
 
@@ -203,6 +207,10 @@ beschliesst:
 <sup>3</sup> Für Ergänzungsbeiträge, die in den Jahren 2020–2023 ausbezahlt werden, liegt die Toleranzgrenze für Kürzungen in Abweichung von § 14 Abs. 2 bei 120 % des nicht gewichteten Mittelwerts des anrechenbaren Nettoaufwands pro Kopf einer Gruppe vergleichbarer Gemeinden.
 
 <sup>4</sup> Hat eine Gemeinde in einem Jahr Anspruch auf ordentliche Ergänzungsbeiträge, in dem sie auch noch Übergangsbeiträge gemäss AVBiG erhält, werden die berechneten ordentlichen Ergänzungsbeiträge bei der Auszahlung im Umfang der im gleichen Jahr erhaltenen Übergangsbeiträge reduziert.
+
+###### § 18a \* Übergangsrecht zur Änderung vom 11. November 2020
+
+<sup>1</sup> Die in § 4 Abs. 4 bei der Berechnung des Normsteuerertrags vorgesehene Berücksichtigung der im Nachsteuerverfahren erhobenen Steuern wird erstmals im Finanzausgleich für das Jahr 2022 wirksam.
 
 ###### § 19 Inkrafttreten
 
@@ -227,12 +235,28 @@ Trivigno
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 21.06.2017 | 31.12.2017 | Erlass | Erstfassung | 2017/9-07 |
+| 11.11.2020 | 01.01.2021 | § 4 Abs. 4 | eingefügt | 2020/15-22 |
+| 11.11.2020 | 01.01.2021 | § 11 Abs. 3 | geändert | 2020/15-22 |
+| 11.11.2020 | 01.01.2021 | § 11 Abs. 3, lit. a) | geändert | 2020/15-22 |
+| 11.11.2020 | 01.01.2021 | § 11 Abs. 3, lit. b) | geändert | 2020/15-22 |
+| 11.11.2020 | 01.01.2021 | § 11 Abs. 4 | eingefügt | 2020/15-22 |
+| 11.11.2020 | 01.01.2021 | § 17 Abs. 1 | geändert | 2020/15-22 |
+| 11.11.2020 | 01.01.2021 | § 17 Abs. 4 | geändert | 2020/15-22 |
+| 11.11.2020 | 01.01.2021 | § 18a | eingefügt | 2020/15-22 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.06.2017 | 31.12.2017 | Erstfassung | 2017/9-07 |
+| § 4 Abs. 4 | 11.11.2020 | 01.01.2021 | eingefügt | 2020/15-22 |
+| § 11 Abs. 3 | 11.11.2020 | 01.01.2021 | geändert | 2020/15-22 |
+| § 11 Abs. 3, lit. a) | 11.11.2020 | 01.01.2021 | geändert | 2020/15-22 |
+| § 11 Abs. 3, lit. b) | 11.11.2020 | 01.01.2021 | geändert | 2020/15-22 |
+| § 11 Abs. 4 | 11.11.2020 | 01.01.2021 | eingefügt | 2020/15-22 |
+| § 17 Abs. 1 | 11.11.2020 | 01.01.2021 | geändert | 2020/15-22 |
+| § 17 Abs. 4 | 11.11.2020 | 01.01.2021 | geändert | 2020/15-22 |
+| § 18a | 11.11.2020 | 01.01.2021 | eingefügt | 2020/15-22 |
 
 [^1]: SAR 615.200
 [^2]: SAR 428.500
