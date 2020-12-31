@@ -3,23 +3,25 @@ jurisdiction: "GL"
 number: "I D/24/2"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2014-08-15"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/24/2/versions/1688/show_as_json"
+version: "2021-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/24/2/versions/2198/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7385"
 format: "lexwork"
 ---
 
 I D/24/2
 
-Publikationsverordnung
+Publikationsverordnung \*
 
-Vom 12.08.2014 (Stand 15.08.2014)
+(PubV)
+
+Vom 12.08.2014 (Stand 01.01.2021)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Verfassung des Kantons Glarus[^1] und das Publikationsgesetz[^2],
+gestützt auf das Publikationsgesetz[^1], \*
 
-verordnet:
+erlässt:
 
 ###### Art. 1 Gegenstand
 
@@ -79,23 +81,83 @@ verordnet:
 
 <sup>1</sup> Kantonale Einsichtstelle für Rechtsquellen des Bundes im Sinne der eidgenössischen Publikationsgesetzgebung ist die Staatskanzlei.
 
+###### Art. 9a \* Erscheinungsform des Amtsblattes
+
+<sup>1</sup> Das Amtsblatt wird in elektronischer Form veröffentlicht. Die Staatskanzlei macht die Internetseite bekannt, auf welcher das Amtsblatt veröffentlicht wird.
+
+<sup>2</sup> Massgeblich ist die im PDF-Format im Internet veröffentlichte und mit einer elektronischen Signatur versehene Bekanntmachung.
+
 ###### Art. 10 Erscheinungsweise des Amtsblattes
 
-<sup>1</sup> Das Amtsblatt erscheint in der Regel wöchentlich.
+<sup>1</sup> Das Amtsblatt erscheint einmal wöchentlich, in der Regel mittwochs. \*
 
-<sup>2</sup> Der Vertrieb der gedruckten Ausgabe erfolgt durch Beilage zu speziell auf das Kantonsgebiet ausgerichteten Presseerzeugnissen, durch Gratisabgabe an die Gemeinden sowie durch Zustellung an die Abonnenten.
+<sup>1a</sup> Ausserordentliche Bekanntmachungen werden an dem Tag veröffentlicht, welchen die publizierende Stelle festgelegt hat. \*
 
-###### Art. 11 Bekanntmachungen von Organisationen des Privatrechts
+<sup>2</sup> Auf Ersuchen hin kann bei der Staatskanzlei eine gedruckte Ausgabe des Amtsblattes bezogen werden. \*
 
-<sup>1</sup> Bekanntmachungen von Organisationen des Privatrechts werden zur Veröffentlichung im Amtsblatt entgegen genommen, wenn es um die Erfüllung einer von einem Gemeinwesen übertragenen öffentlichen Aufgabe geht oder die Organisation in Erfüllung einer im öffentlichen Interesse liegenden Tätigkeit darum ersucht.
+<sup>3</sup> Lokale Printmedien können das Amtsblatt teilweise oder vollständig in ihren Presseerzeugnissen abdrucken. Beim Abdruck ist auf die Rechtsverbindlichkeit der elektronischen Form hinzuweisen. \*
 
-###### Art. 12 Kostenpflichtige Veröffentlichungen; Abonnementskosten
+###### Art. 11 \* …
 
-<sup>1</sup> Für die kostenpflichtigen Veröffentlichungen im Amtsblatt werden 2 Franken pro Millimeterzeile erhoben.
+###### Art. 11a \* Publizierende Stellen
 
-<sup>2</sup> Für das Jahresabonnement der gedruckten Ausgabe des Amtsblattes werden 80 Franken zuzüglich Porto erhoben.
+<sup>1</sup> Öffentliche Organe und Private, die Bekanntmachungen zur Veröffentlichung einreichen, werden als publizierende Stellen bezeichnet.
 
-<sup>3</sup> Die Preise gemäss den Absätzen 1 und 2 können bei erheblicher Teuerung entsprechend angepasst werden.
+<sup>2</sup> Publizierende Stellen sind insbesondere:
+
+- a. Behörden und Organisationseinheiten des Kantons inklusive der Gerichte;
+- b. Gemeinden;
+- c. juristischen Personen des kantonalen und kommunalen öffentlichen Rechts, die eine öffentliche Aufgabe erfüllen;
+- d. Private, soweit ihnen von Kanton oder Gemeinden die Erfüllung öffentlicher Aufgaben übertragen ist, sie aufgrund gesetzlicher Bestimmungen zur Publikation verpflichtet sind oder die Bekanntmachung im allgemeinen Interesse liegt.
+
+<sup>3</sup> Publizierende Stellen können auch öffentliche Organe anderer Kantone oder des Bundes sein.
+
+<sup>4</sup> Die publizierenden Stellen sind für die inhaltliche und formelle Richtigkeit der Bekanntmachungen verantwortlich.
+
+###### Art. 11b \* Wiedergabesicherheit und Rückverfolgbarkeit
+
+<sup>1</sup> Die Staatskanzlei stellt sicher, dass die im Amtsblatt veröffentlichten Bekanntmachungen:
+
+- a. tatsächlich von den sie veranlassenden publizierenden Stellen stammen;
+- b. nach der Veröffentlichung nicht unberechtigt oder unbeabsichtigt verändert werden.
+
+<sup>2</sup> Sie ergreift die dazu notwendigen technischen und organisatorischen Massnahmen.
+
+###### Art. 11c \* Erschliessbarkeit
+
+<sup>1</sup> Die im Amtsblatt veröffentlichten Bekanntmachungen sind mit einer Suchfunktion erschlossen, die insbesondere eine Suche nach Rubrik, publizierender Stelle, Gebiet, Datum und nach Stichworten ermöglicht.
+
+<sup>2</sup> Der direkte Zugriff auf einzelne Bekanntmachungen mit der Suchfunktion ist für 90 Tage ab deren Veröffentlichung möglich. Danach bleiben die Bekanntmachungen für maximal fünf Jahre in einem Zwischenarchiv für die Öffentlichkeit zugänglich.
+
+<sup>3</sup> Die publizierenden Stellen können bei der Veröffentlichung der Bekanntmachungen in begründeten Fällen eine längere oder kürzere Dauer vorsehen.
+
+<sup>4</sup> Spezialgesetzliche Regelungen bleiben vorbehalten.
+
+###### Art. 11d \* Berichtigung fehlerhafter Bekanntmachungen
+
+<sup>1</sup> Fehler in Bekanntmachungen, die offensichtlich nicht dem Beschluss der publizierenden Stelle entsprechen, werden berichtigt, soweit sich der korrekte Inhalt zweifelsfrei feststellen lässt.
+
+<sup>2</sup> Die berichtigte Bekanntmachung wird als solche gekennzeichnet. Sie ist mit der ursprünglichen, fehlerhaften Bekanntmachung zu verknüpfen.
+
+###### Art. 12 \* …
+
+###### Art. 12a \* Publikationsgebühren
+
+<sup>1</sup> Für die Veröffentlichung von Bekanntmachungen erhebt die Staatskanzlei bei den publizierenden Stellen Gebühren, sofern dies aufgrund gesetzlicher Regelungen nicht ausgeschlossen ist.
+
+<sup>2</sup> Die Staatskanzlei legt die Publikationsgebühren pauschal pro Rubrik fest. Die Pauschalen betragen 20 bis 200 Franken. Für Bekanntmachungen grossen Umfangs oder mit Anhängen kann sie einen Zuschlag erheben.
+
+<sup>3</sup> Für Bekanntmachungen, die nicht über die Amtsblatt-Applikation online erfasst werden, kann die Staatskanzlei einen Erfassungszuschlag von 50 Franken erheben.
+
+###### Art. 12b \* Bezugsgebühren, Abonnement
+
+<sup>1</sup> Die gedruckte Ausgabe des Amtsblattes kann bei der Staatskanzlei einzeln oder als Abonnement bezogen werden.
+
+<sup>2</sup> Die Gebühr beträgt drei Franken pro Ausgabe.
+
+<sup>3</sup> Ein Abonnement kann jederzeit bestellt werden. Die Mindestlaufdauer beträgt drei Monate. Danach kann das Abonnement jederzeit auf die nächstmögliche Ausgabe hin gekündigt werden.
+
+<sup>4</sup> Die Rechnungstellung für das Abonnement erfolgt jeweils Ende Jahr oder bei Kündigung.
 
 ###### Art. 13 Zuständigkeit
 
@@ -110,12 +172,41 @@ SBE 2014 58
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 12.08.2014 | 15.08.2014 | Erlass | Erstfassung | SBE 2014 58 |
+| 15.12.2020 | 01.01.2021 | Erlasstitel | geändert | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Ingress | geändert | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 9a | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 10 Abs. 1 | geändert | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 10 Abs. 1a | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 10 Abs. 2 | geändert | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 10 Abs. 3 | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 11 | aufgehoben | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 11a | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 11b | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 11c | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 11d | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 12 | aufgehoben | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 12a | eingefügt | SBE 2020 41 |
+| 15.12.2020 | 01.01.2021 | Art. 12b | eingefügt | SBE 2020 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.08.2014 | 15.08.2014 | Erstfassung | SBE 2014 58 |
+| Erlasstitel | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 41 |
+| Ingress | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 41 |
+| Art. 9a | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 10 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 41 |
+| Art. 10 Abs. 1a | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 10 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 41 |
+| Art. 10 Abs. 3 | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 11 | 15.12.2020 | 01.01.2021 | aufgehoben | SBE 2020 41 |
+| Art. 11a | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 11b | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 11c | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 11d | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 12 | 15.12.2020 | 01.01.2021 | aufgehoben | SBE 2020 41 |
+| Art. 12a | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
+| Art. 12b | 15.12.2020 | 01.01.2021 | eingefügt | SBE 2020 41 |
 
-[^1]: GS I A/1/1
-[^2]: GS I D/24/1
+[^1]: GS I D/24/1
