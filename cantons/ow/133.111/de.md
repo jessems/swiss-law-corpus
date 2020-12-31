@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2020-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1412/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1490/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufgaben und Gliederung der Departemente
 
-vom 04.06.2002 (Stand 01.03.2020)
+vom 04.06.2002 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -186,7 +186,7 @@ beschliesst:
   -  Arbeitsvermittlung, Arbeitslosenversicherung, Zivildiensteinsätze,
   -  Aufenthalt und Niederlassung von ausländischen Personen mit Zwangsmassnahmen im Ausländerrecht,
   -  Transnationale Ehe- und Partnerschaftsvermittlung,
-  -  Markt- und Reisendengewerbe mit: Geschicklichkeitsspielautomaten, Spielbanken und Spiellokale,
+  -  Markt- und Reisendengewerbe,
   -  Gastgewerbe, Handel mit alkoholischen Getränken, Campingplätze, Bergführerwesen und Anbieten weiterer Risikoaktivitäten,
   -  Arbeitsinspektorat, Heimarbeit, Schutz vor Passivrauchen,
   -  vorbeugender Brandschutz (ausgenommen Massnahmen bei erhöhter Brandgefahr),
@@ -194,7 +194,7 @@ beschliesst:
   -  Eich- und Messwesen,
   -  Preiskontrolle,
   -  Konsumkredit,
-  -  Lotterien,
+  -  Geldspiele,
   -  allgemeine Kantonsbeiträge und Vergabungen (eingeschlossen Entwicklungshilfe und humanitäre Hilfe);
 - d. Amt für Landwirtschaft und Umwelt:
   -  Agrarpolitik,
@@ -323,7 +323,8 @@ geändert durch:
 - Nachtrag vom 25. Oktober 2016, in Kraft seit 1. November 2016 (OGS 2016, 56),
 - Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
 - Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7),
-- Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung vom 28. Januar 2020, in Kraft seit 1. März 2020 (OGS 2020, 2)
+- Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung vom 28. Januar 2020, in Kraft seit 1. März 2020 (OGS 2020, 2),
+- AB zum Einführungsgesetz zum Geldspielgesetz vom 22. Dezember 2020, in Kraft seit 1.1.2021 (OGS 2021, 2)
 
 OGS 2002, 33
 
@@ -447,6 +448,8 @@ OGS 2002, 33
 | 01.03.2020 | 01.03.2020 | Art. 1 Abs. 1, a., 7. | eingefügt | OGS 2020, 2 |
 | 01.03.2020 | 01.03.2020 | Art. 1 Abs. 1, c., 3. | geändert | OGS 2020, 2 |
 | 01.03.2020 | 01.03.2020 | Art. 1 Abs. 1, c., 4. | eingefügt | OGS 2020, 2 |
+| 22.12.2020 | 01.01.2021 | Art. 4 Abs. 1, c., 5. | geändert | OGS 2021, 2 |
+| 22.12.2020 | 01.01.2021 | Art. 4 Abs. 1, c., 13. | geändert | OGS 2021, 2 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -530,11 +533,13 @@ OGS 2002, 33
 | Art. 4 Abs. 1, b., 10. | 18.10.2005 | 01.01.2006 | eingefügt | OGS 2005, 70 |
 | Art. 4 Abs. 1, b., 11. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
 | Art. 4 Abs. 1, c., 3. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
+| Art. 4 Abs. 1, c., 5. | 22.12.2020 | 01.01.2021 | geändert | OGS 2021, 2 |
 | Art. 4 Abs. 1, c., 6. | 21.05.2013 | 01.01.2014 | geändert | OGS 2013, 28 |
 | Art. 4 Abs. 1, c., 7. | 09.02.2010 | 01.05.2010 | geändert | OGS 2010, 6 |
 | Art. 4 Abs. 1, c., 8. | 02.12.2008 | 01.01.2009 | geändert | OGS 2008, 103 |
 | Art. 4 Abs. 1, c., 12. | 16.12.2003 | 01.01.2004 | geändert | OGS 2003, 65 |
 | Art. 4 Abs. 1, c., 13. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
+| Art. 4 Abs. 1, c., 13. | 22.12.2020 | 01.01.2021 | geändert | OGS 2021, 2 |
 | Art. 4 Abs. 1, c., 14. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
 | Art. 4 Abs. 1, d., 2. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 4 Abs. 1, d., 3. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
