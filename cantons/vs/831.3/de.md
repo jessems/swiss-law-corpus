@@ -3,611 +3,280 @@ jurisdiction: "VS"
 number: "831.3"
 title: "Ausführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/96280/de"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/831.3/versions/2851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18992"
-format: "pdf"
+format: "lexwork"
 ---
 
 831.3
 
-Ausführungsgesetz zum Bundesgesetz über
-Ergänzungsleistungen zur AHV/IV
+Ausführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur AHV/IV
+
 (AGELG)
-vom 29.09.1998 (Stand 01.01.2011)
+
+vom 29.09.1998 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen die Artikel 31 Absatz 3 und 42 Absatz 2 der Kantonsverfassung;
-eingesehen das Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 19. März 1965 (ELG);
-auf Antrag des Staatsrates,
+
+eingesehen das Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006 (ELG);
+
+auf Antrag des Staatsrates, \*
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Das vorliegende Gesetz regelt den kantonalen Vollzug der Bundesgesetzgebung über die Ergänzungsleistungen zur AHV/IV.
-1
+<sup>1</sup> Das vorliegende Gesetz regelt den kantonalen Vollzug der Bundesgesetzgebung über die Ergänzungsleistungen zur AHV/IV.
 
-2
+<sup>2</sup> … \*
 
-…*
+###### Art. 2 Zweck
 
-Art. 2
+<sup>1</sup> Der Zweck der Ergänzungsleistungen ist, den Betagten, Hinterlassenen und Invaliden die Deckung des Existenzbedarfs zu sichern. \*
 
-Zweck
+###### Art. 3 Kantonales Ausführungsorgan
 
-Der Zweck der Ergänzungsleistungen ist, den Betagten, Hinterlassenen
-und Invaliden die Deckung des Existenzbedarfs zu sichern. *
-1
+<sup>1</sup> Die Anwendung der Bestimmungen des Bundes über die Ergänzungsleistungen zur AHV/IV wird der kantonalen Ausgleichskasse (nachstehend: Kasse) übertragen. \*
 
-Art. 3
+<sup>2</sup> Die Kasse wird für die Ausführung dieser Aufgaben vom Kanton entschädigt, nach Abzug der vom Bund gestützt auf Artikel 24 ELG geschuldeten Beträge. \*
 
-Kantonales Ausführungsorgan
+<sup>3</sup> Die Kasse informiert die möglichen Anspruchsberechtigten in angemessener Weise, in Zusammenarbeit mit den kantonalen und kommunalen Organen sowie mit den in dieser Angelegenheit zuständigen Institutionen.
 
-Die Anwendung der Bestimmungen des Bundes über die Ergänzungsleistungen zur AHV/IV wird der kantonalen Ausgleichskasse (nachstehend:
-Kasse) übertragen. *
-1
+<sup>4</sup> Der Staatsrat stellt die Überwachung der Ausführung der kantonalen Aufgaben sicher. \*
 
-Die Kasse wird für die Ausführung dieser Aufgaben vom Kanton entschädigt, nach Abzug der vom Bund gestützt auf Artikel 24 ELG geschuldeten
-Beträge. *
-2
+# 2 Ergänzungsleistungen (EL)
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 4 Anspruchsbedingungen
 
-1
+<sup>1</sup> Personen mit Wohnsitz im Kanton Wallis, welche die Voraussetzungen der Artikel 4 bis 6 ELG erfüllen, haben im Rahmen des vorliegenden Gesetzes Anspruch auf Ergänzungsleistungen. \*
 
-831.3
-Die Kasse informiert die möglichen Anspruchsberechtigten in angemessener Weise, in Zusammenarbeit mit den kantonalen und kommunalen Organen sowie mit den in dieser Angelegenheit zuständigen Institutionen.
-3
+<sup>2</sup> Der Anspruch auf Ergänzungsleistungen ist an die Voraussetzung geknüpft, dass die vom ELG anerkannten Ausgaben die gemäss ELG anrechenbaren Einnahmen übersteigen.
 
-2 Ergänzungsleistungen (EL)
-Art. 4
+<sup>3</sup> Die Ergänzungsleistungen bestehen aus der jährlichen Ergänzungsleistung, die monatlich ausbezahlt wird und der Vergütung von Krankheits- und Behinderungskosten.
 
-Anspruchsbedingungen
+###### Art. 5 Anerkannte Ausgaben
 
-Personen mit Wohnsitz im Kanton Wallis, welche die Voraussetzungen der
-Artikel 4 bis 8 ELG erfüllen, haben im Rahmen des vorliegenden Gesetzes
-Anspruch auf Ergänzungsleistungen. *
-1
+<sup>1</sup> Bei zu Hause wohnenden Personen entsprechen die Beiträge für den allgemeinen Lebensbedarf den nach Artikel 10 Absatz 1 Buchstabe a ELG festgelegten Beträgen. \*
 
-Der Anspruch auf Ergänzungsleistungen ist an die Voraussetzung geknüpft, dass die vom ELG anerkannten Ausgaben die gemäss ELG anrechenbaren Einnahmen übersteigen.
-2
+<sup>2</sup> Der Betrag für die Mietzinsausgaben wird bis zu den durch Artikel 10 Absatz 1 Buchstabe b ELG festgelegten Höchstbeträgen berücksichtigt. \*
 
-Die Ergänzungsleistungen bestehen aus der jährlichen Ergänzungsleistung, die monatlich ausbezahlt wird und der Vergütung von Krankheits- und
-Behinderungskosten.
-3
+<sup>2<sup>bis</sup></sup> Der Staatsrat kann, gemäss Artikel 10 Absatz 1<sup>quinquies</sup> ELG, eine Herabsetzung oder Erhöhung um bis zu 10 Prozent der in einer Gemeinde als Mietzins anerkannten Höchstbeträge beantragen. \*
 
-Art. 5
+<sup>3</sup> Bei Personen, die sich dauernd oder längere Zeit in einem Heim oder Spital aufhalten, setzt der Kanton die zu berücksichtigende Tagespauschale fest. Ebenfalls legt er den Betrag fest, der den heimbewohnenden Personen für persönliche Auslagen überlassen wird. \*
 
-Anerkannte Ausgaben
+###### Art. 6 Anrechenbare Einnahmen
 
-Bei zu Hause wohnenden Personen entsprechen die Beiträge für den allgemeinen Lebensbedarf den nach Artikel 10 Absatz 1 Buchstabe a ELG
-festgelegten Beträgen. *
-1
+<sup>1</sup> Die anrechenbaren Einnahmen werden in den Artikeln 11 und 11a ELG festgelegt. \*
 
-Der Betrag für die Mietzinsausgaben wird bis zu den durch Artikel 10 Absatz 1 Buchstabe b ELG festgelegten Höchstbeträgen berücksichtigt. *
-2
+<sup>2</sup> Der Freibetrag bei selbst bewohntem Wohneigentum und der Ansatz des als Einkommen des Leistungsbezügers anzurechnenden Vermögens werden durch das ELG festgelegt. \*
 
-Bei Personen, die sich dauernd oder längere Zeit in einem Heim oder
-Spital aufhalten, setzt der Kanton die zu berücksichtigende Tagespauschale
-fest. Ebenfalls legt er den Betrag fest, der den heimbewohnenden Personen für persönliche Auslagen überlassen wird. *
-3
+<sup>3</sup> Das kantonale Ausführungsreglement über die Ergänzungsleistungen zur AHV/IV (ELR) legt die Bewertungsgrundsätze für das als Einnahmen des Leistungsbezügers anzurechnende Vermögen fest. \*
 
-Art. 6
-1
+# 3 Rückerstattung des Krankheits- und Invaliditätskosten durch den Kanton
 
-Anrechenbare Einnahmen
+###### Art. 7 \* Grundsätze
 
-Die anrechenbaren Einnahmen werden in Artikel 11 ELG festgelegt. *
+<sup>1</sup> Die im Laufe des Jahres angefallenen Krankheits- und Invaliditätskosten werden den Bezügern einer jährlichen Ergänzungsleistung auf der Grundlage des ELG zurückerstattet.
 
-Der Freibetrag bei selbst bewohntem Wohneigentum und der Ansatz des
-als Einkommen des Leistungsbezügers anzurechnenden Vermögens werden durch das ELG festgelegt. *
-2
+<sup>2</sup> Die Rückerstattung der Krankheits- und Invaliditätskosten umfasst die notwendigen Ausgaben für eine wirtschaftliche und angemessene Leistungserbringung nach Abzug der Beteiligungen der übrigen Sozialversicherungen und Dritter.
 
-Das EL-Ausführungsreglement legt die Bewertungsgrundsätze für das als
-Einkommen des Leistungsbezügers anzurechnende Vermögen fest. *
-3
+<sup>3</sup> Die im Rahmen der obligatorischen Sozialversicherungen gewährten Leistungen gelten als wirtschaftlich und angemessen.
 
-2
+<sup>4</sup> Die hinreichend belegten, zurückbezahlten Krankheits- und Invaliditätskosten dürfen pro Jahr die in Artikel 14 ELG vorgesehenen Beträge nicht übersteigen.
 
-831.3
-3 Rückerstattung des Krankheits- und Invaliditätskosten durch
-den Kanton
-Art. 7 *
+###### Art. 8 \* Zahnarztkosten und andere Kosten
 
-Grundsätze
+<sup>1</sup> Für die von den Sozialversicherungen nicht gedeckten Ausgaben ist eine Rückerstattung vorgesehen im Fall einer medizinischen Notwendigkeit und bei einer einfachen, wirtschaftlichen und angemessenen Behandlung. Die Kasse kann die Vormeinung eines Vertrauens-Zahnarztes oder einer spezialisierten Stelle verlangen.
 
-Die im Laufe des Jahres angefallenen Krankheits- und Invaliditätskosten
-werden den Bezügern einer jährlichen Ergänzungsleistung auf der Grundlage des ELG zurückerstattet.
-1
+###### Art. 9 \* Förderung des Verbleibs zu Hause \*
 
-Die Rückerstattung der Krankheits- und Invaliditätskosten umfasst die notwendigen Ausgaben für eine wirtschaftliche und angemessene Leistungserbringung nach Abzug der Beteiligungen der übrigen Sozialversicherungen
-und Dritter.
-2
+<sup>1</sup> Die Hilfsmittel und Leistungen zur Unterstützung des Verbleibs zu Hause können gemäss den im kantonalen Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (RKEL) festgelegten Regeln zurückbezahlt werden. \*
 
-Die im Rahmen der obligatorischen Sozialversicherungen gewährten Leistungen gelten als wirtschaftlich und angemessen.
-3
+###### Art. 9a \* Rückerstattung von Krankheits- und Invaliditätskosten – kantonale Anpassung
 
-Die hinreichend belegten, zurückbezahlten Krankheits- und Invaliditätskosten dürfen pro Jahr die in Artikel 14 ELG vorgesehenen Beträge nicht
-übersteigen.
-4
+<sup>1</sup> Der Staatsrat wird insbesondere darauf achten, dass die Leistungen zur Förderung des Verbleibs zu Hause, die gemäss RKEL zurückerstattet werden können, in diesem Reglement aufgeführt werden.
 
-Art. 8 *
+# 4 Geltendmachung des Leistungsanspruchs
 
-Zahnarztkosten und andere Kosten
+###### Art. 10 Anmeldung
 
-Für die von den Sozialversicherungen nicht gedeckten Ausgaben ist eine
-Rückerstattung vorgesehen im Fall einer medizinischen Notwendigkeit und
-bei einer einfachen, wirtschaftlichen und angemessenen Behandlung. Die
-Kasse kann die Vormeinung eines Vertrauens-Zahnarztes oder einer
-spezialisierten Stelle verlangen.
-1
+<sup>1</sup> Die gesuchstellende Person hat ein eigens für diesen Zweck bestimmtes Anmeldeformular bei der AHV-Zweigstelle ihres Wohnsitzes einzureichen. Die Zweigstelle kontrolliert die Gesuche und leitet sie an die Kasse weiter.
 
-Art. 9 *
+<sup>2</sup> Die Kasse überprüft die Gesuche, setzt die Leistungen fest und führt die Zahlungen aus.
 
-Förderung der Hauspflege
+<sup>3</sup> … \*
 
-Die Hilfsmittel zur Unterstützung der Hauspflege können gemäss den im
-Reglement festgelegten Regeln zurückbezahlt werden.
-1
+###### Art. 11 Auskunftspflicht
 
-4 Geltendmachung des Leistungsanspruchs
-Art. 10
+<sup>1</sup> Die gesuchstellende Person und/oder deren Vertretung muss vollständige und wahrheitsgetreue Auskünfte erteilen.
 
-Anmeldung
+<sup>2</sup> Die Verwaltungs- und Gerichtsbehörden des Kantons und der Gemeinden, die Arbeitgeber und die den Gesuchstellern beistehenden Personen sind verpflichtet, der Kasse und ihren Zweigstellen alle für die Anwendung des vorliegenden Gesetzes erforderlichen Auskünfte unentgeltlich und innert den durch Reglement festgelegten Fristen zu erteilen und die entsprechenden Belege zu unterbreiten.
 
-Die gesuchstellende Person hat ein eigens für diesen Zweck bestimmtes
-Anmeldeformular bei der AHV-Zweigstelle ihres Wohnsitzes einzureichen.
-Die Zweigstelle kontrolliert die Gesuche und leitet sie an die Kasse weiter.
-1
+<sup>3</sup> Im Rahmen eines Berufungsverfahrens kann die AHV-Kasse unter Einhaltung der Datenschutzbestimmungen auf die Daten der kantonalen Steuerbehörde über die für die Berechnung der massgebenden Einnahmen der Gesuchstellerinnen und Gesuchsteller erforderlichen Einkünfte und Vermögenswerte zugreifen. Sie kann diese Daten auch zur Durchführung des Verfahrens zur Rückerstattung von Leistungen im Sinne von Artikel 16a ELG anfordern und verwenden. \*
 
-3
+###### Art. 12 Verfügung
 
-831.3
-Die Kasse überprüft die Gesuche, setzt die Leistungen fest und führt die
-Zahlungen aus.
-2
+<sup>1</sup> Die Ergänzungsleistung ist Gegenstand einer schriftlichen Verfügung der Kasse, die mit einer Rechtsmittelbelehrung zu versehen ist.
 
-3
+<sup>2</sup> Alle auf Rückerstattung einer unrechtmässig oder rechtmässig bezogenen Ergänzungsleistung oder auf ausstehende Beträge gerichteten Verfügungen der Kasse erwachsen in Rechtskraft, wenn sie innert der gesetzlichen Frist nicht zum Gegenstand einer Beschwerde erhoben wurden. Sie werden dann vollstreckbaren gerichtlichen Entscheiden im Sinne von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibungen und Konkurs gleichgestellt. \*
 
-…*
+###### Art. 13 Zahlung
 
-Art. 11
+<sup>1</sup> In der Regel wird die Ergänzungsleistung monatlich und im Voraus an den Bezugsberechtigten bezahlt. Sie kann zusammen mit der AHV- oder IV-Rente ausgerichtet werden.
 
-Auskunftspflicht
+<sup>2</sup> … \*
 
-Die gesuchstellende Person und/oder deren Vertretung muss vollständige
-und wahrheitsgetreue Auskünfte erteilen.
-1
+<sup>3</sup> Die Bestimmungen nach Artikel 20 ATSG bezüglich der Gewährleistung der zweckmässigen Rentenverwendung sind sinngemäss anwendbar. \*
 
-Die Verwaltungs- und Gerichtsbehörden des Kantons und der Gemeinden, die Arbeitgeber und die den Gesuchstellern beistehenden Personen
-sind verpflichtet, der Kasse und ihren Zweigstellen alle für die Anwendung
-des vorliegenden Gesetzes erforderlichen Auskünfte unentgeltlich und innert den durch Reglement festgelegten Fristen zu erteilen und die entsprechenden Belege zu unterbreiten.
-2
+###### Art. 14 Unabtretbarkeit und Unpfändbarkeit \*
 
-Art. 12
+<sup>1</sup> Der Anspruch auf Ergänzungsleistungen ist unabtretbar und unverpfändbar. Er ist jeder Zwangsvollstreckung entzogen.
 
-Verfügung
+<sup>2</sup> Die Ergänzungsleistungen sind von jeglichen Kantons- oder Gemeindesteuern befreit.
 
-Die Ergänzungsleistung ist Gegenstand einer schriftlichen Verfügung der
-Kasse, die mit einer Rechtsmittelbelehrung zu versehen ist.
-1
+###### Art. 14a \* Rückerstattung von rechtmässig bezogenen Ergänzungsleistungen
 
-Alle auf Rückerstattung einer unrechtmässig bezogenen Ergänzungsleistung oder auf ausstehende Beträge gerichteten Verfügungen der Kasse erwachsen in Rechtskraft, wenn sie innert der gesetzlichen Frist nicht zum
-Gegenstand einer Beschwerde erhoben wurden. Sie werden dann vollstreckbaren Urteilen im Sinne von Artikel 80 Absatz 2 des Bundesgesetzes
-über Schuldbetreibungen und Konkurs gleichgestellt.
-2
+<sup>1</sup> Beim Tod eines Versicherten prüft die kantonale AHV-Ausgleichskasse, ob sein Vermögen im Sinne von Artikel 16a ELG offensichtlich kleiner oder grösser als 40'000 Franken ist.
 
-Art. 13
+<sup>2</sup> Die AHV-Ausgleichskasse informiert einen Erben der Erbengemeinschaft über die Eröffnung des Rückerstattungsverfahrens. Der Erbe ist verpflichtet, die anderen Erben zu benachrichtigen.
 
-Zahlung
+<sup>3</sup> Wird das Erbe bestritten oder ist kein Erbe bekannt, so muss der Gemeinderichter des letzten Wohnsitzes des verstorbenen Anspruchsberechtigten der AHV-Kasse auf Verlangen die Personalien eines bekannten Erben oder jede andere Information mitteilen, die dieser im Rahmen der ihm gemäss dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch zustehenden Befugnisse und Aufgaben in Erbangelegenheiten erhalten kann.
 
-In der Regel wird die Ergänzungsleistung monatlich und im Voraus an den
-Bezugsberechtigten bezahlt. Sie kann zusammen mit der AHV- oder IVRente ausgerichtet werden.
-1
+# 5 Kontrollen - Strafbestimmungen - Beschwerde
 
-Für den Monat, in dessen Verlauf der Leistungsanspruch erlischt, wird sie
-vollständig ausbezahlt.
-2
+###### Art. 15 Kontrolle
 
-Die Bestimmungen nach Artikel 20 ATSG bezüglich der Gewährleistung
-der zweckmässigen Rentenverwendung sind sinngemäss anwendbar. *
-3
+<sup>1</sup> Die Kasse kontrolliert periodisch die persönlichen und wirtschaftlichen Verhältnisse, die für die Gewährung von Ergänzungsleistungen und zusätzlichen kantonalen Zulagen als Grundlage dienten.
 
-Art. 14
+###### Art. 16 Schweigepflicht
 
-Sicherung der Leistung
+<sup>1</sup> Die mit den Anwendungen des vorliegenden Gesetzes beauftragten Personen haben Drittpersonen gegenüber Verschwiegenheit über ihre Feststellungen und Wahrnehmungen zu bewahren.
 
-Der Anspruch auf Ergänzungsleistungen ist unabtretbar und unverpfändbar. Er ist jeder Zwangsvollstreckung entzogen.
-1
+###### Art. 17 Strafbestimmungen
 
-4
+<sup>1</sup> Widerhandlungen gegen das vorliegende Gesetz werden gemäss den in Artikel 31 ELG vorgesehenen Bestimmungen bestraft. \*
 
-831.3
-Die Ergänzungsleistungen sind von jeglichen Kantons- oder Gemeindesteuern befreit.
-2
+<sup>2</sup> Die Ahndung der Widerhandlungen obliegt dem Instruktionsrichter gemäss der kantonalen Strafprozessordnung.
 
-5 Kontrollen - Strafbestimmungen - Beschwerde
-Art. 15
+###### Art. 18 \* Einsprache und Beschwerde
 
-Kontrolle
+<sup>1</sup> Gemäss Artikel 52 ATSG können die Verfügungen der Kasse innert einer Frist von 30 Tagen nach deren Eröffnung mit Einsprache bei der Kasse angefochten werden. Die Einspracheentscheide können innert derselben Frist mittels Beschwerde beim kantonalen Versicherungsgericht angefochten werden.
 
-Die Kasse kontrolliert periodisch die persönlichen und wirtschaftlichen
-Verhältnisse, die für die Gewährung von Ergänzungsleistungen und zusätzlichen kantonalen Zulagen als Grundlage dienten.
-1
+# 6 Aufteilung der Ausgaben
 
-Art. 16
+###### Art. 19
 
-Schweigepflicht
-
-Die mit den Anwendungen des vorliegenden Gesetzes beauftragten Personen haben Drittpersonen gegenüber Verschwiegenheit über ihre Feststellungen und Wahrnehmungen zu bewahren.
-1
-
-Art. 17
-
-Strafbestimmungen
-
-Widerhandlungen gegen das vorliegende Gesetz werden gemäss den in
-Artikel 31 ELG vorgesehenen Bestimmungen bestraft. *
-1
-
-Die Ahndung der Widerhandlungen obliegt dem Instruktionsrichter gemäss
-der kantonalen Strafprozessordnung.
-2
-
-Art. 18 *
-
-Einsprache und Beschwerde
-
-Gemäss Artikel 52 ATSG können die Verfügungen der Kasse innert einer
-Frist von 30 Tagen nach deren Eröffnung mit Einsprache bei der Kasse
-angefochten werden. Die Einspracheentscheide können innert derselben
-Frist mittels Beschwerde beim kantonalen Versicherungsgericht angefochten werden.
-1
-
-5
-
-831.3
-6 Aufteilung der Ausgaben
-Art. 19
-Der dem Kanton auf der Grundlage der Bestimmungen des Bundesgesetzes über die Ergänzungsleistungen zufallende Ausgabenanteil wird entsprechend den Bestimmungen des Gesetzes über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung zwischen Kanton und Gemeinden aufgeteilt. *
-1
-
-2
-
-…*
-
-7 Übergangs- und Schlussbestimmungen
-Art. 20
-
-Zuständigkeit des Staatsrates
-
-Der Staatsrat erlässt alle notwendigen reglementarischen Bestimmungen
-für die Anwendung der Ergänzungsleistungen zur AHV/IV (ELR) und ein
-Reglement über die Rückzahlung der Krankheits- und Invaliditätskosten
-(RKEL). *
-1
-
-2
-
-…*
-
-Art. 21
-
-Schlussbestimmungen
-
-Das Dekret betreffend Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung vom 11. November 1965 sowie sämtliche dem
-vorliegenden Gesetz widersprechenden Bestimmungen werden aufgehoben.
-1
-
-Die vorliegenden Bestimmungen sowie die Reglemente ELR und RKEL
-werden dem Bundesrat zur Genehmigung unterbreitet. *
-2
-
-Das vorliegende Gesetz unterliegt nicht der Volksabstimmung und tritt am
-1. Januar 1999 in Kraft.
-3
-
-6
-
-831.3
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-29.09.1998
-
-Inkrafttreten
-01.01.1999
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-08.04.2004
-
-01.01.2005
-
-Art. 19 Abs. 1
-
-geändert
-
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-
-Art. 1 Abs. 2
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 4 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 7
-Art. 8
-Art. 9
-Art. 10 Abs. 3
-Art. 13 Abs. 3
-Art. 17 Abs. 1
-Art. 18
-Art. 19 Abs. 1
-Art. 19 Abs. 2
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 21 Abs. 2
-
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-
-Quelle Publikation
-RO/AGS 1998 f 179 | d
-192
-RO/AGS 2004 f 66 | d
-396
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-
-7
-
-831.3
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-29.09.1998
-
-Inkrafttreten
-01.01.1999
-
-Änderung
-Erstfassung
-
-Art. 1 Abs. 2
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 4 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 7
-Art. 8
-Art. 9
-Art. 10 Abs. 3
-Art. 13 Abs. 3
-Art. 17 Abs. 1
-Art. 18
-Art. 19 Abs. 1
-
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-08.04.2004
-
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2005
-
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-totalrevidiert
-geändert
-
-Art. 19 Abs. 1
-Art. 19 Abs. 2
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 21 Abs. 2
-
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-
-8
-
-Quelle Publikation
-RO/AGS 1998 f 179 | d
-192
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-RO/AGS 2004 f 66 | d
-396
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
-BO/Abl. 28/2010
+<sup>1</sup> Der dem Kanton auf der Grundlage der Bestimmungen des Bundesgesetzes über die Ergänzungsleistungen zufallende Ausgabenanteil wird entsprechend den Bestimmungen des Gesetzes über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung zwischen Kanton und Gemeinden aufgeteilt. \*
+
+<sup>2</sup> … \*
+
+# 7 Übergangs- und Schlussbestimmungen
+
+###### Art. 20 Zuständigkeit des Staatsrates
+
+<sup>1</sup> Der Staatsrat erlässt alle notwendigen reglementarischen Bestimmungen für die Anwendung der Ergänzungsleistungen zur AHV/IV (ELR) und ein Reglement über die Rückzahlung der Krankheits- und Invaliditätskosten (RKEL). \*
+
+<sup>2</sup> … \*
+
+###### Art. 21 Schlussbestimmungen
+
+<sup>1</sup> Das Dekret betreffend Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 11. November 1965 sowie sämtliche dem vorliegenden Gesetz widersprechenden Bestimmungen werden aufgehoben.
+
+<sup>2</sup> Die vorliegenden Bestimmungen sowie die Reglemente ELR und RKEL werden dem Bundesrat zur Genehmigung unterbreitet. \*
+
+<sup>3</sup> Das vorliegende Gesetz unterliegt nicht der Volksabstimmung und tritt am 1. Januar 1999 in Kraft.
+
+CSW RO/AGS 1998 f 179 | d 192
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 29.09.1998 | 01.01.1999 | Erlass | Erstfassung | RO/AGS 1998 f 179 \| d 192 |
+| 08.04.2004 | 01.01.2005 | Art. 19 Abs. 1 | geändert | RO/AGS 2004 f 66 \| d 396 |
+| 16.06.2010 | 01.01.2011 | Art. 1 Abs. 2 | aufgehoben | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 2 Abs. 1 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 3 Abs. 1 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 3 Abs. 2 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 4 Abs. 1 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 5 Abs. 1 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 5 Abs. 2 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 5 Abs. 3 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 6 Abs. 1 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 6 Abs. 2 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 6 Abs. 3 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 7 | totalrevidiert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 8 | totalrevidiert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 9 | totalrevidiert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 10 Abs. 3 | aufgehoben | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 13 Abs. 3 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 17 Abs. 1 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 18 | totalrevidiert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 19 Abs. 1 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 19 Abs. 2 | aufgehoben | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 20 Abs. 1 | geändert | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 20 Abs. 2 | aufgehoben | BO/Abl. 28/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 21 Abs. 2 | geändert | BO/Abl. 28/2010 |
+| 11.02.2021 | 01.01.2021 | Ingress | geändert | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 3 Abs. 4 | eingefügt | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 4 Abs. 1 | geändert | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 5 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 6 Abs. 1 | geändert | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 6 Abs. 3 | geändert | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 9 | Titel geändert | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 9 Abs. 1 | geändert | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 9a | eingefügt | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 11 Abs. 3 | eingefügt | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 12 Abs. 2 | geändert | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 13 Abs. 2 | aufgehoben | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 14 | Titel geändert | RO/AGS 2021-015 |
+| 11.02.2021 | 01.01.2021 | Art. 14a | eingefügt | RO/AGS 2021-015 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 29.09.1998 | 01.01.1999 | Erstfassung | RO/AGS 1998 f 179 \| d 192 |
+| Ingress | 11.02.2021 | 01.01.2021 | geändert | RO/AGS 2021-015 |
+| Art. 1 Abs. 2 | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010 |
+| Art. 2 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 3 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 3 Abs. 2 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 3 Abs. 4 | 11.02.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-015 |
+| Art. 4 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 4 Abs. 1 | 11.02.2021 | 01.01.2021 | geändert | RO/AGS 2021-015 |
+| Art. 5 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 5 Abs. 2 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 5 Abs. 2<sup>bis</sup> | 11.02.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-015 |
+| Art. 5 Abs. 3 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 6 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 6 Abs. 1 | 11.02.2021 | 01.01.2021 | geändert | RO/AGS 2021-015 |
+| Art. 6 Abs. 2 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 6 Abs. 3 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 6 Abs. 3 | 11.02.2021 | 01.01.2021 | geändert | RO/AGS 2021-015 |
+| Art. 7 | 16.06.2010 | 01.01.2011 | totalrevidiert | BO/Abl. 28/2010 |
+| Art. 8 | 16.06.2010 | 01.01.2011 | totalrevidiert | BO/Abl. 28/2010 |
+| Art. 9 | 16.06.2010 | 01.01.2011 | totalrevidiert | BO/Abl. 28/2010 |
+| Art. 9 | 11.02.2021 | 01.01.2021 | Titel geändert | RO/AGS 2021-015 |
+| Art. 9 Abs. 1 | 11.02.2021 | 01.01.2021 | geändert | RO/AGS 2021-015 |
+| Art. 9a | 11.02.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-015 |
+| Art. 10 Abs. 3 | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010 |
+| Art. 11 Abs. 3 | 11.02.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-015 |
+| Art. 12 Abs. 2 | 11.02.2021 | 01.01.2021 | geändert | RO/AGS 2021-015 |
+| Art. 13 Abs. 2 | 11.02.2021 | 01.01.2021 | aufgehoben | RO/AGS 2021-015 |
+| Art. 13 Abs. 3 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 14 | 11.02.2021 | 01.01.2021 | Titel geändert | RO/AGS 2021-015 |
+| Art. 14a | 11.02.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-015 |
+| Art. 17 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 18 | 16.06.2010 | 01.01.2011 | totalrevidiert | BO/Abl. 28/2010 |
+| Art. 19 Abs. 1 | 08.04.2004 | 01.01.2005 | geändert | RO/AGS 2004 f 66 \| d 396 |
+| Art. 19 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 19 Abs. 2 | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010 |
+| Art. 20 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
+| Art. 20 Abs. 2 | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010 |
+| Art. 21 Abs. 2 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
