@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.61"
 title: "Gesetz über die Steuern und Gebühren für Motorfahrzeuge und Fahrräder"
 lang: "de"
-version: "1993-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.61/versions/3433/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.61/versions/4993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16334"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Steuern und Gebühren für Motorfahrzeuge und Fahrräder
 
-Vom 23.07.1961 (Stand 01.01.1993)
+Vom 23.07.1961 (Stand 01.01.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -45,6 +45,8 @@ beschliesst:
 
 <sup>2</sup> Die Investitionsbeiträge nach § 7 Absätze 2 und 3 des Gesetzes über den öffentlichen Verkehr[^1] sind aus dem Steuer- und Gebührenertrag zu finanzieren.\*
 
+<sup>3</sup> Über die Zuordnung der Motorfahrzeugsteuererträge zu den Verwendungszwecken gemäss Absatz 1 und 2 entscheidet der Kantonsrat im Rahmen des Voranschlags.\*
+
 ###### § 6
 
 <sup>1</sup> Dieses Gesetz tritt nach seiner Annahme durch das Volk auf den vom Kantonsrat zu bestimmenden Zeitpunkt in Kraft.
@@ -63,6 +65,7 @@ GS 82, 115
 |---|---|---|---|---|
 | 23.07.1961 | 01.01.1963 | Erlass | Erstfassung | GS 82, 115 |
 | 27.09.1992 | 01.01.1993 | § 5 Abs. 2 | geändert | - |
+| 23.06.2020 | 01.01.2021 | § 5 Abs. 3 | eingefügt | GS 2020, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -70,6 +73,7 @@ GS 82, 115
 |---|---|---|---|---|
 | Erlass | 23.07.1961 | 01.01.1963 | Erstfassung | GS 82, 115 |
 | § 5 Abs. 2 | 27.09.1992 | 01.01.1993 | geändert | - |
+| § 5 Abs. 3 | 23.06.2020 | 01.01.2021 | eingefügt | GS 2020, 36 |
 
 [^1]: BGS 732.1.
 [^2]: GS 68, 20.
