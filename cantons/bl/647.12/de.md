@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189569/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Schulleitung und die Schulsekretariate *
-Vom 13. Mai 2003 (Stand 1. August 2020)
+Vom 13. Mai 2003 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -227,7 +227,7 @@ GS 34.1027
 Lohneinreihung von Schulleitungsmitgliedern mit pädagogischer Ausbildung
 1
 Die Schulleitungsmitglieder mit pädagogischer Ausbildung werden für ihre
-Schulleitungstätigkeit in folgende Lohnklassen eingereiht:
+Schulleitungstätigkeit in folgende Lohnbänder eingereiht: *
 a. * …
 b. * Kindergarten mit Schulischer Heilpädagogik (SHP)
 Lohnklasse 11;
@@ -241,23 +241,23 @@ Kleinklassen (KK)
 Lohnklasse 10;
 e. * …
 2
-Die Einreihung in die höhere Lohnklasse gemäss Bst. b und d setzt voraus,
+Die Einreihung in das höhere Lohnband gemäss Bst. b und d setzt voraus,
 dass an der Schule mindestens 10 Kinder im Umfang von mindestens 14 Lektionen SHP, ISF oder KK-Unterricht in Anspruch nehmen. *
 3
-Wird die SHP, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in die entsprechend
-höhere Lohnklasse eingereiht. *
+Wird die SHP, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in das entsprechend
+höhere Lohnband eingereiht. *
 4
 Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als
 Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die
-Lohnklassen gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
+Lohnbänder gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
 Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. *
 4 bis
 Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen
 Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum. *
 5
 Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 % als
-Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die
-Lohnklassen gemäss Abs. 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
+Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in das
+Lohnband gemäss Abs. 1 und für das Unterrichtspensum in das ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnband eingereiht. *
 3.1bis Sekundarschule *
 § 13a * Stellenplan
 1
@@ -300,19 +300,19 @@ stehen insgesamt 50 Stellenprozente zur Verfügung. *
 § 13b * Lohneinreihung
 1
 Schulleitungsmitglieder der Sekundarstufe I mit pädagogischer Ausbildung
-sind in die Lohnklasse 9 eingereiht.
+sind in das Lohnband 9 eingereiht. *
 2
 Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als
-Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die
-Lohnklassen gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
-Schule wahrnehmen, an der sie auch als Schulleitung tätig sind.
+Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in das
+Lohnband gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
+Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. *
 3
 Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen
 Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum.
 4
 Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 % als
 Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die
-Lohnklassen gemäss Abs. 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
+Lohnbänder gemäss Abs. 1 und für das Unterrichtspensum in das ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnband eingereiht. *
 3.2 Berufsfachschulen, Gymnasien
 § 14 *
 Amtsauftrag
@@ -370,10 +370,10 @@ zur Verfügung. Diese können in der Schulleitung oder im administrativen Bereic
 Lohneinreihung
 1
 Die Rektorinnen und Rektoren der Berufsfachschulen und Gymnasien mit
-pädagogischer Ausbildung sind in der Lohnklasse 6 eingereiht.
+pädagogischer Ausbildung sind in das Lohnband 6 eingereiht. *
 2
-Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung sind in der
-Lohnklasse 8 eingereiht.
+Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung sind in das
+Lohnband 8 eingereiht. *
 3.3 Musikschulen
 § 18 *
 Auftrag
@@ -392,7 +392,7 @@ Einwohnerzahl auf die Gemeinden verteilt.
 Lohneinreihung
 1
 Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung
-werden je nach Ausbildung in die Lohnklasse 10 oder 11 eingereiht.
+werden je nach Ausbildung in das Lohnband 10 oder 11 eingereiht. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -506,24 +506,15 @@ Lehrerinnen und Lehrer.
 
 GS 34.1027
 
-10
-
 647.12
 
+10
 6 Mitarbeiterinnen- und Mitarbeitergespräch
 6.1 Durchführung *
-§ 24
-Lehrerinnen und Lehrer *
-1
-Die Mitglieder der Schulleitung führen mit den Lehrerinnen und Lehrern folgende Mitarbeiterinnen- und Mitarbeitergespräche durch: *
-a.
-bei unbefristeten und bei auf mehr als 12 Monaten befristeten Arbeitsverträgen spätestens 1 Monat vor Ablauf der allfälligen Probezeit;
-b.
-nach Ablauf der Probezeit regelmässig oder auf Wunsch der Schulleitung
-oder der Mitarbeiterin oder des Mitarbeiters.
-2
-Ort und Termin des Mitarbeiterinnen- und Mitarbeitergesprächs werden einvernehmlich angesetzt. Spezielle Gesprächsgegenstände werden im Voraus
-schriftlich ausgetauscht.
+§ 24 *
+
+…*
+
 § 25 *
 Mitarbeiterinnen und Mitarbeiter der Schulsekretariate
 1
@@ -533,51 +524,17 @@ welcher die betreffende Mitarbeiterin oder der betreffende Mitarbeiter unterstel
 6.2 Mitarbeiterinnen- und Mitarbeitergespräch mit Lehrerinnen und
 Lehrern
 § 26 *
-Protokollierung
-1
-Die Protokolle werden von den Gesprächspartnerinnen und -partnern gegenseitig zur Kenntnis genommen und unterzeichnet.
-§ 27
-Gesprächsinhalt
-1
-Die Schulleitungsmitglieder bringen gegenüber den Lehrerinnen und Lehrern
-folgende Punkte zur Sprache:
-a.
-die Leistung im Unterricht;
-b.
-die Arbeit für die Schule als Ganzes;
-c.
-das zukünftige Arbeitspensum;
-d.
-die Weiterbildung;
-e.
-die allfällige Planung von Urlaub, des Ruhestandes oder anderer persönlicher Ereignisse;
-f.
-die individuelle Zielvereinbarung;
-g.
-die Arbeitsbedingungen an der Schule.
-* Änderungstabellen am Schluss des Erlasses
 
-GS 34.1027
+…
 
-647.12
+§ 27 *
 
-11
-2
+…
 
-Die Lehrerinnen und Lehrer haben das Recht, aus ihrer Sicht die Leistungen
-der Schulleitung zu beurteilen.
-§ 28
-Zweitgespräch *
-1
-Ist eine Lehrerin oder ein Lehrer mit der Beurteilung der Schulleitung nicht
-einverstanden, kann sie oder er innerhalb von 10 Arbeitstagen ein Gespräch
-mit der Präsidentin oder dem Präsidenten des Schulrates verlangen. *
-2
-Die Lehrerin oder der Lehrer kann sich bei diesem Gespräch von einer Vertrauensperson begleiten lassen.
-3
-Das erstbeurteilende Mitglied der Schulleitung wird zum Zweitgespräch beigezogen. *
-4
-Das Ergebnis des Zweitgesprächs wird schriftlich festgehalten. *
+§ 28 *
+
+…*
+
 § 29 *
 
 …
@@ -601,19 +558,15 @@ Rektor geführt. *
 Dabei wird auf die Führungskompetenz der Schulleitungsmitglieder und bei
 Schulleitungsmitgliedern mit einer pädagogischen Ausbildung auf die Beurteilung ihres Unterrichts durch die zugezogene Fachperson eingegangen. *
 6.3 Konfliktfälle
-§ 32
-Vorgehen
-1
-Beim Auftreten eines Konfliktfalles mit allfälligen personalrechtlichen Konsequenzen koordiniert die Schulleitung in Absprache mit dem Schulrat die Vermittlungsbemühungen der betroffenen Lehrerin oder des betroffenen Lehrers,
-des Schulrats, der Bildungs-, Kultur- und Sportdirektion und des allenfalls involvierten Personalverbands.
-2
-Im Übrigen gelten die Bestimmungen der Personalgesetzgebung.
+§ 32 *
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
 
-12
+11
 
 647.12
 
@@ -651,7 +604,7 @@ Der Schulrat setzt auf Antrag der Schulleitung an den Schulen der Sekundarstufe 
 2
 Die Lohnzahlung erfolgt durch den Kanton.
 3
-Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in die Lohnklasse und die Zuweisung der Erfahrungsstufe vor.
+Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in das Lohnband und die Zuweisung zu einer Position im Lohnband vor. *
 § 32d * Stellenplan der Sekundarstufe I *
 1
 Den Schulen der Sekundarstufe I stehen für Schulsekretariatsaufgaben folgende Stellenprozente zur Verfügung: *
@@ -669,7 +622,7 @@ je 50 %;
 
 GS 34.1027
 
-13
+12
 
 647.12
 
@@ -688,8 +641,7 @@ f. * Sissach
 § 32e * Befristete Umwandlung
 1
 Bei speziellem Bedarf kann an den Volksschulen auf Antrag der Schulleitung
-beim Schulrat die Schulleitungszeit in Sekretariatszeit und umgekehrt umgewandelt werden. Der Umrechnungsfaktor erschliesst sich aus der Lohnklassendifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer
-befristet und Bedarf einer schriftlichen Anzeige mit Begründung an den Perso naldienst der BKSD.
+beim Schulrat die Schulleitungszeit in Sekretariatszeit und umgekehrt umgewandelt werden. Der Umrechnungsfaktor erschliesst sich aus der Lohnbanddifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer befristet und bedarf einer schriftlichen Anzeige mit Begründung an den Personaldienst der BKSD. *
 
 8 Schlussbestimmungen *
 § 33
@@ -715,7 +667,7 @@ GS 34.1027
 
 647.12
 
-14
+13
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1114,7 +1066,7 @@ GS 34.1027
 
 647.12
 
-15
+14
 Beschluss
 
 Inkraft seit
@@ -1541,7 +1493,7 @@ GS 34.1027
 
 647.12
 
-16
+15
 Beschluss
 
 Inkraft seit
@@ -1692,13 +1644,193 @@ eingefügt
 
 GS 2020.012
 
+10.11.2020
+
+01.01.2021
+
+§ 13 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 13 Abs. 2
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 13 Abs. 3
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 13 Abs. 4
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 13 Abs. 5
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 13b Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 13b Abs. 2
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 13b Abs. 4
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 17 Abs. 2
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 24
+
+aufgehoben
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 26
+
+aufgehoben
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 27
+
+aufgehoben
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 28
+
+aufgehoben
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 32
+
+aufgehoben
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 32c Abs. 3
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 32e Abs. 1
+
+geändert
+
+GS 2020.087
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
 
 647.12
 
-17
+16
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2061,6 +2193,16 @@ totalrevidiert
 
 GS 37.21
 
+§ 13 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 13 Abs. 1, lit. a.
 
 04.04.2017
@@ -2081,23 +2223,13 @@ geändert
 
 GS 2017.025
 
-§ 13 Abs. 1, lit. e.
-
-04.04.2017
-
-01.08.2017
-
-aufgehoben
-
-GS 2017.025
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
 
 647.12
 
-18
+17
 Element
 
 Beschluss
@@ -2107,6 +2239,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 13 Abs. 1, lit. e.
+
+04.04.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.025
 
 § 13 Abs. 2
 
@@ -2118,6 +2260,16 @@ geändert
 
 GS 2017.025
 
+§ 13 Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 13 Abs. 3
 
 04.04.2017
@@ -2127,6 +2279,16 @@ GS 2017.025
 geändert
 
 GS 2017.025
+
+§ 13 Abs. 3
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 13 Abs. 4
 
@@ -2138,6 +2300,16 @@ geändert
 
 GS 37.1118
 
+§ 13 Abs. 4
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 13 Abs. 4 bis
 
 13.11.2012
@@ -2147,6 +2319,16 @@ GS 37.1118
 eingefügt
 
 GS 37.1118
+
+§ 13 Abs. 5
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 Titel 3.1bis
 
@@ -2187,6 +2369,36 @@ GS 2020.012
 eingefügt
 
 GS 2017.025
+
+§ 13b Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 13b Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 13b Abs. 4
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 14
 
@@ -2258,6 +2470,26 @@ totalrevidiert
 
 GS 37.21
 
+§ 17 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
+§ 17 Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 18
 
 09.02.2010
@@ -2288,6 +2520,16 @@ totalrevidiert
 
 GS 37.21
 
+§ 19 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 Titel 6.1
 
 09.02.2010
@@ -2307,6 +2549,16 @@ GS 37.21
 Titel geändert
 
 GS 37.21
+
+§ 24
+
+10.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.087
 
 § 24 Abs. 1
 
@@ -2338,6 +2590,26 @@ totalrevidiert
 
 GS 37.21
 
+§ 26
+
+10.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.087
+
+§ 27
+
+10.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.087
+
 § 28
 
 25.06.2013
@@ -2347,6 +2619,16 @@ GS 37.21
 Titel geändert
 
 GS 38.200
+
+§ 28
+
+10.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.087
 
 § 28 Abs. 1
 
@@ -2367,6 +2649,23 @@ GS 38.200
 geändert
 
 GS 38.200
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 28 Abs. 4
 
@@ -2417,6 +2716,16 @@ GS 37.21
 eingefügt
 
 GS 37.21
+
+§ 32
+
+10.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.087
 
 Titel 7
 
@@ -2508,6 +2817,16 @@ eingefügt
 
 GS 37.21
 
+§ 32c Abs. 3
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 32d
 
 09.02.2010
@@ -2517,23 +2836,6 @@ GS 37.21
 eingefügt
 
 GS 37.21
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-19
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 32d
 
@@ -2664,6 +2966,16 @@ GS 2017.025
 eingefügt
 
 GS 37.1118
+
+§ 32e Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 Titel 8
 
