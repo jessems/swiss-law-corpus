@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.331"
 title: "Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.331/versions/2549/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.331/versions/3621/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/124"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation der Justizvollzugsanstalt Lenzburg \*
 
-Vom 21.01.2004 (Stand 01.01.2018)
+Vom 21.01.2004 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -82,9 +82,9 @@ beschliesst:
 - k) \* erstellt die Budgets, die Jahresberichte und die alle zwei Jahre erscheinenden Jahrbücher zuhanden des Departements Volkswirtschaft und Inneres;
 - l) \* erstattet die Monatsberichte zuhanden des Amts für Justizvollzug.
 
-###### § 5 2. Verwalterin oder Verwalter \*
+###### § 5 2. Leiterin oder Leiter Gewerbe und Finanzen \*
 
-<sup>1</sup> Die Verwalterin oder der Verwalter \*
+<sup>1</sup> Die Leiterin oder der Leiter Gewerbe und Finanzen \*
 
 - a) \* ist verantwortlich für die kommerziellen, finanziellen und baulichen Belange der Justizvollzugsanstalt;
 - b) \* leitet insbesondere das Finanz-, Bau- und Unterhaltswesen, die Hauswirtschaft sowie die Gewerbebetriebe und die Landwirtschaft;
@@ -123,7 +123,7 @@ beschliesst:
 
 ###### § 8 5. Leitungskonferenz
 
-<sup>1</sup> Die Leitungskonferenz setzt sich zusammen aus der Direktorin oder dem Direktor, der Verwalterin oder dem Verwalter, der Leiterin oder dem Leiter Vollzug, der Chefin oder dem Chef Sicherheitsdienst und der Leiterin oder dem Leiter Zentralgefängnis. Die Direktorin oder der Direktor führt den Vorsitz. \*
+<sup>1</sup> Die Leitungskonferenz setzt sich zusammen aus der Direktorin oder dem Direktor, der Leiterin oder dem Leiter Gewerbe und Finanzen, der Leiterin oder dem Leiter Vollzug, der Chefin oder dem Chef Sicherheitsdienst und der Leiterin oder dem Leiter Zentralgefängnis sowie höchstens zwei weiteren von der Direktorin oder dem Direktor bestimmten Kadermitarbeitenden. Die Direktorin oder der Direktor führt den Vorsitz. \*
 
 <sup>2</sup> Die Mitglieder der Leitungskonferenz beraten und unterstützen die Direktorin oder den Direktor in kommerziellen und finanziellen Belangen, in Fragen des richtigen Vollzugs der ausgesprochenen Sanktionen sowie in der Aufrechterhaltung von Ordnung und Sicherheit in der Justizvollzugsanstalt. \*
 
@@ -330,6 +330,9 @@ Pfirter
 | 25.10.2017 | 01.01.2018 | § 13 Abs. 3 | geändert | 2017/9-21 |
 | 25.10.2017 | 01.01.2018 | § 13 Abs. 4 | geändert | 2017/9-21 |
 | 25.10.2017 | 01.01.2018 | § 14 Abs. 2 | geändert | 2017/9-21 |
+| 23.09.2020 | 01.01.2021 | § 5 | Titel geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 5 Abs. 1 | geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 8 Abs. 1 | geändert | 2020/15-13 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -361,7 +364,9 @@ Pfirter
 | § 4 Abs. 1, lit. l) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 333 |
 | § 4 Abs. 1, lit. l) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 5 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
+| § 5 | 23.09.2020 | 01.01.2021 | Titel geändert | 2020/15-13 |
 | § 5 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 5 Abs. 1 | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
 | § 5 Abs. 1, lit. a) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 5 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 5 Abs. 1, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
@@ -380,6 +385,7 @@ Pfirter
 | § 7a | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 7a Abs. 1, lit. a) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 8 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 8 Abs. 1 | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
 | § 8 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 8 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 9 Abs. 1 | 21.12.2016 | 01.03.2017 | geändert | 2017/1-10 |
