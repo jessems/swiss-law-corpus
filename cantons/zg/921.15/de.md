@@ -1,111 +1,96 @@
 ---
 jurisdiction: "ZG"
 number: "921.15"
-title: "Verordnung über die Überwachung und Bekämpfung von Schadorganismen in der Landwirtschaft"
+title: "Verordnung über die Überwachung und Bekämpfung von schädlichen Organismen"
 lang: "de"
-version: "2007-07-07"
-source: "https://bgs.zg.ch/api/de/texts_of_law/921.15/versions/844/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/921.15/versions/2218/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20584"
 format: "lexwork"
 ---
 
 921.15
 
-Verordnung<br>über die Überwachung und Bekämpfung von Schadorganismen in der Landwirtschaft
+Verordnung<br>über die Überwachung und Bekämpfung von schädlichen Organismen
 
-Vom 26. Juni 2007 (Stand 7. Juli 2007)
+Vom 23. Februar 2021 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf § 5 Abs. 1 und § 2 Abs. 1 Bst. a) des Einführungsgesetzes zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht (EG Landwirtschaft) vom 29. Juni 2000[^1],
+gestützt auf Art. 104 Abs. 3 der Verordnung über den Schutz vor besonders gefährlichen Schadorganismen vom 31. Oktober 2018 (Pflanzengesundheitsverordnung[^1]), § 2 Abs. 1 Bst. a und § 5 Abs. 1 des Einführungsgesetzes zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht vom 29. Juni 2000 (EG Landwirtschaft[^2]),
 
 beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Die Verordnung regelt die Einzelheiten der Überwachungs- und Bekämpfungsmassnahmen für die in der Landwirtschaft bedeutsamen Schadorganismen, welche:
+<sup>1</sup> Die Verordnung regelt die Einzelheiten der Überwachungs- und Bekämpfungsmassnahmen für schädliche Organismen.
 
-- a) gemäss Eidg. Pflanzenschutzverordnung als besonders gefährliche Schadorganismen gelten und gesamtschweizerisch einer Überwachungs-, Melde- und Bekämpfungspflicht unterliegen;
-- b) regional bedeutsam sind und die Gesundheit von Mensch und Vieh oder gärtnerische oder landwirtschaftliche Kulturen bedrohen oder gefährden.
+<sup>2</sup> Als schädliche Organismen gelten:
 
-###### § 2 Besonders gefährliche Schadorganismen
+- a) Organismen, die regional bedeutsam sind und die Gesundheit von Menschen und Tieren oder landwirtschaftliche Kulturen bedrohen.
+- b) Organismen, die gemäss Pflanzengesundheitsverordnung[^3] zu den geregelten Nicht-Quarantäneorganismen mit verfügten Richtlinien gehören.
 
-<sup>1</sup> Als besonders gefährliche Schadorganismen gemäss § 1 Bst. a gelten die in Anhang 1, Teil B und Anhang 2, Teil B der Eidg. Pflanzenschutzverordnung aufgeführten Schadorganismen. Im Kanton Zug sind dies insbesondere:
+<sup>3</sup> Die Verordnung ist nicht anwendbar auf Quarantäneorganismen und potenzielle Quarantäneorganismen im Sinn der Pflanzengesundheitsverordnung[^4].
 
-- a) Feuerbrand (Erwinia amylovora);
-- b) Ambrosia (Ambrosia artemisiifolia, aufrechtes Traubenkraut).
+###### § 2 Zuständigkeit
 
-<sup>2</sup> Im Kanton Zug gilt zusätzlich folgender Schadorganismus als regional bedeutsam: Birnengitterrost (Gymnosporangium fuscum DC).
+<sup>1</sup> Das Landwirtschaftsamt kann regional schädliche Organismen festlegen und ein Reglement erlassen.
 
-###### § 3 Meldepflicht
+###### § 3 Massnahmen des Landwirtschaftsamtes
 
-<sup>1</sup> Wer auf einem Grundstück, das in seinem Eigentum steht oder das er bewirtschaftet, Schadorganismen gemäss § 2 feststellt, hat die Pflicht, diese zu melden und zu bekämpfen.
+<sup>1</sup> Zur Überwachung und Bekämpfung von regional schädlichen Organismen kann das Landwirtschaftsamt in Absprache mit dem kantonalen Pflanzenschutzdienst (KPSD):
 
-###### § 4 Verbot anfälliger Wirtspflanzen
+- a) eine Meldepflicht anordnen;
+- b) eine Bekämpfungspflicht anordnen;
+- c) Gebiete mit geringer Prävalenz festlegen;
+- d) Informations- und Aufklärungskampagnen durchführen;
+- e) gezielte Kontrollaktionen von Kulturen, Betrieben und Grundstücken anordnen;
+- f) die Rodung von mit Schadorganismen befallenen Pflanzen oder die Vernichtung von Schadorganismen verfügen;
+- g) den Anbau und die Pflanzung von Wirtspflanzen untersagen;
+- h) die Rodung von Wirtspflanzen verfügen;
+- i) Schutzobjekte und Schutzgebiete definieren, in deren Umfeld besondere Massnamen getroffen werden müssen.
 
-<sup>1</sup> Das Pflanzen und Inverkehrbringen von anfälligen Wirtspflanzen des Birnengitterrostes ist verboten. Als anfällige Wirtspflanzen gelten Zierwacholderarten (Juniperusarten) gemäss periodisch aktualisierter Liste im Anhang des Merkblattes «Gitterrost auf Birnbaum und Wacholder – Sanierungsmassnahmen bei starkem Befall» der Eidg. Forschungsanstalt Agroscope Changins-Wädenswil.
+<sup>2</sup> Über die spezifischen Bekämpfungsmassenahmen im konkreten Fall entscheidet der KPSD. Er überprüft die Durchführung der Massnahmen und kann unter Benachrichtigung des Landwirtschaftsamts Vereinbarungen mit den Bewirtschafterinnen und Bewirtschaftern abschliessen.
 
-###### § 5 Massnahmen des Landwirtschaftsamtes
-
-<sup>1</sup> Zur Überwachung oder Bekämpfung von Schadorganismen kann das Landwirtschaftsamt:
-
-- a) Informations- und Aufklärungskampagnen durchführen;
-- b) die Meldepflicht auf weitere über § 2 hinausgehende Schadorganismen ausdehnen;
-- c) gezielte Kontrollaktionen von Kulturen, Betrieben und Grundstücken anordnen;
-- d) die Rodung und Vernichtung von Schadorganismen verfügen;
-- e) den Anbau und die Pflanzung von Wirtspflanzen untersagen;
-- f) die Rodung von Wirtspflanzen verfügen;
-- g) Schutzobjekte definieren, in deren Umfeld besondere Massnahmen getroffen werden müssen.
-
-###### § 6 Zutrittsrecht
+###### § 4 Zutrittsrecht
 
 <sup>1</sup> Den mit den Überwachungs- und Bekämpfungsmassnahmen betrauten Organen ist der Zutritt zu Kulturen, Betrieben und Grundstücken zu gewähren.
 
-###### § 7 Pflicht der Gemeinden und Privater
+###### § 5 Pflicht der Gemeinden und Privaten
 
 <sup>1</sup> Gemeinden und Private sind zur Durchführung der vom Landwirtschaftsamt angeordneten Massnahmen verpflichtet.
 
-###### § 8 Vergütungen
+###### § 6 Vergütungen
 
 <sup>1</sup> Die Volkswirtschaftsdirektion legt in einem Reglement folgende Vergütungen fest:
 
-- a) Entschädigungen für die Durchführung von angeordneten Überwachungs- und Bekämpfungsmassnahmen;
-- b) Abfindungen an wirtschaftliche Schäden aufgrund angeordneter Bekämpfungsmassnahmen.
+- a) für den Arbeits- und Maschinenaufwand bei angeordneten Überwachungs- und Bekämpfungsmassnahmen;
+- b) Ersatz für wirtschaftliche Schäden aufgrund angeordneter Bekämpfungsmassnahmen.
 
-<sup>2</sup> Vergütungen werden nur gewährt an:
+<sup>2</sup> Vergütungen werden nur an Bewirtschafterinnen und Bewirtschafter von Landwirtschaftsbetrieben nach Art. 6 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^5] gewährt.
 
-- a) Bewirtschafterinnen und Bewirtschafter von Baumschulen und Gartencentern;
-- b) Bewirtschafterinnen und Bewirtschafter von Landwirtschaftsbetrieben nach Art. 6 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^2].
+<sup>3</sup> Entschädigungen von weniger als Fr. 300.– pro Einzelfall werden nicht ausgerichtet.
 
-<sup>3</sup> Entschädigungen von weniger als Fr. 100.– pro Einzelfall werden nicht ausgerichtet.
+###### § 7 Vollzug
 
-###### § 9 Vollzug
+<sup>1</sup> Das Landwirtschaftsamt ist mit dem Vollzug der Verordnung beauftragt. Soweit erforderlich, koordiniert das Landwirtschaftsamt die Massnahmen mit weiteren betroffenen Fachstellen und umliegenden Kantonen.
 
-<sup>1</sup> Das Landwirtschaftsamt ist mit dem Vollzug der Verordnung beauftragt.
-
-<sup>2</sup> Soweit erforderlich, koordiniert das Landwirtschaftsamt die Massnahmen mit weiteren betroffenen Fachstellen und umliegenden Kantonen.
-
-###### § 10 Schlussbestimmungen
-
-<sup>1</sup> Die Verordnung tritt am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^3].
-
-<sup>2</sup> Die Verordnung über die Bekämpfung von Feuerbrand und Birnengitterrost von 18. März 2003[^4] wird aufgehoben.
-
-GS 29, 239
+GS 2021/012
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 26.06.2007 | 07.07.2007 | Erlass | Erstfassung | GS 29, 239 |
+| 23.02.2021 | 01.01.2021 | Erlass | Erstfassung | GS 2021/012 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 26.06.2007 | 07.07.2007 | Erstfassung | GS 29, 239 |
+| Erlass | 23.02.2021 | 01.01.2021 | Erstfassung | GS 2021/012 |
 
-[^1]: BGS 921.1
-[^2]: SR 910.91
-[^3]: Inkrafttreten am 7. Juli 2007
-[^4]: GS 27, 691 (BGS 921.15)
+[^1]: SR 916.20
+[^2]: BGS 921.1
+[^3]: SR 916.20
+[^4]: SR 916.20
+[^5]: SR 910.91
