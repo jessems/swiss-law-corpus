@@ -5,2951 +5,1385 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/796"
 title: "Ordinanza del 7 novembre 2018 sui giochi in denaro (OGD)"
 short: "OGD"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-796-20190701-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2018-796-20210101-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza
-sui giochi in denaro
-
 935.511
+
+Ordinanza <br>sui giochi in denaro
 
 (OGD)
-del 7 novembre 2018 (Stato 1° luglio 2019)
+
+del 7 novembre 2018 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-vista la legge federale del 29 settembre 20171 sui giochi in denaro (LGD),
+
+vista la legge federale del 29 settembre 2017[^1] sui giochi in denaro (LGD),
+
 ordina:
 
-Capitolo 1: Definizioni
-Art. 1
+# Capitolo 1: Definizioni
 
-Giochi in denaro nella cerchia privata
-(art. 1 cpv. 2 lett. a LGD)
+###### Art. 1 Giochi in denaro nella cerchia privata (art. 1 cpv. 2 lett. a LGD)
 
-È considerato gioco in denaro nella cerchia privata un gioco in denaro che presenta
-le seguenti caratteristiche:
-a.
+È considerato gioco in denaro nella cerchia privata un gioco in denaro che presenta le seguenti caratteristiche:
 
-non è organizzato per mestiere e non è annunciato pubblicamente;
+- a. non è organizzato per mestiere e non è annunciato pubblicamente;
+- b. il numero di giocatori è esiguo; il loro numero è molto esiguo se, al di fuori del gioco, non vi sono tra di loro legami, in particolare di carattere familiare o professionale;
+- c. oltre alle loro poste, i giocatori non pagano altri emolumenti o spese;
+- d. la somma delle vincite è bassa e corrisponde alla somma delle poste.
 
-b.
+###### Art. 2 Giochi di destrezza (art. 3 lett. d LGD)
 
-il numero di giocatori è esiguo; il loro numero è molto esiguo se, al di fuori
-del gioco, non vi sono tra di loro legami, in particolare di carattere familiare
-o professionale;
+È considerato gioco di destrezza un gioco in denaro che presenta in particolare le seguenti caratteristiche:
 
-c.
+- a. su un grande numero di unità di gioco, i giocatori abili possono realizzare vincite maggiori rispetto ad altri giocatori;
+- b. nei giochi alla cieca la probabilità di vincere è esigua;
+- c. i giocatori hanno varie opzioni per influenzare l’andamento del gioco;
+- d. per giocare con successo sono richieste abilità di una certa complessità.
 
-oltre alle loro poste, i giocatori non pagano altri emolumenti o spese;
+###### Art. 3 Giochi da casinò (art. 3 lett. g LGD)
 
-d.
+Possono partecipare allo stesso gioco da casinò al massimo 1000 giocatori. Tale numero massimo non si applica ai jackpot.
 
-la somma delle vincite è bassa e corrisponde alla somma delle poste.
+# Capitolo 2: Case da gioco
 
-Art. 2
+## Sezione 1: Concessioni
 
-Giochi di destrezza
-(art. 3 lett. d LGD)
+###### Art. 4 Valutazione della sostenibilità economica (art. 8 cpv. 1 lett. a n. 3 LGD)
 
-È considerato gioco di destrezza un gioco in denaro che presenta in particolare le
-seguenti caratteristiche:
-a.
+Se il richiedente chiede di estendere la concessione al diritto di proporre giochi da casinò in linea, la Commissione federale delle case da gioco (CFCG) esamina separatamente la sostenibilità economica dell’offerta in linea e dell’offerta terrestre.
 
-su un grande numero di unità di gioco, i giocatori abili possono realizzare
-vincite maggiori rispetto ad altri giocatori;
-
-b.
-
-nei giochi alla cieca la probabilità di vincere è esigua;
-
-c.
-
-i giocatori hanno varie opzioni per influenzare l’andamento del gioco;
-
-d.
-
-per giocare con successo sono richieste abilità di una certa complessità.
-
-Art. 3
-
-Giochi da casinò
-(art. 3 lett. g LGD)
-
-Possono partecipare allo stesso gioco da casinò al massimo 1000 giocatori. Tale
-numero massimo non si applica ai jackpot.
-RU 2018 5155
-1
-RS 935.51
-
-1
-
-935.511
-
-Servizi
-
-Capitolo 2: Case da gioco
-Sezione 1: Concessioni
-Art. 4
-
-Valutazione della sostenibilità economica
-(art. 8 cpv. 1 lett. a n. 3 LGD)
-
-Se il richiedente chiede di estendere la concessione al diritto di proporre giochi da
-casinò in linea, la Commissione federale delle case da gioco (CFCG) esamina separatamente la sostenibilità economica dell’offerta in linea e dell’offerta terrestre.
-Art. 5
-
-Esame dell’interesse economico
-(art. 8 cpv. 1 lett. a n. 5 LGD)
+###### Art. 5 Esame dell’interesse economico (art. 8 cpv. 1 lett. a n. 5 LGD)
 
 La CFCG esamina l’interesse economico della casa da gioco per la regione di ubicazione in base alle ripercussioni:
-a.
 
-sul mercato del lavoro;
+- a. sul mercato del lavoro;
+- b. sul turismo;
+- c. sull’ente pubblico, in particolare riguardo alle entrate fiscali;
+- d. sulle aziende già impiantate in loco;
+- e. sui costi nell’ambito della sanità pubblica e delle opere sociali.
 
-b.
+###### Art. 6 Soci in affari più importanti (art. 8 cpv. 1 lett. b e c LGD)
 
-sul turismo;
+Sono considerati soci in affari più importanti le persone fisiche e giuridiche che, in base alla loro relazione d’affari, possono influenzare l’esercizio della casa da gioco.
 
-c.
+###### Art. 7 Aventi economicamente diritto (art. 8 cpv. 1 lett. b e c LGD)
 
-sull’ente pubblico, in particolare riguardo alle entrate fiscali;
+<sup>1</sup> Sono considerate aventi economicamente diritto le persone la cui partecipazione diretta o indiretta al capitale azionario del richiedente è almeno del 5 per cento e le persone o i gruppi di persone legate da accordi di voto che possiedono almeno il 5 per cento di tutti i diritti di voto.
 
-d.
+<sup>2</sup> Le persone che detengono una partecipazione di cui al capoverso 1 devono fornire alla CFCG una dichiarazione attestante se la partecipazione è a titolo personale o a titolo fiduciario per conto di terzi e se per tale partecipazione hanno concesso ad altri opzioni o diritti analoghi.
 
-sulle aziende già impiantate in loco;
+###### Art. 8 Buona reputazione (art. 8 cpv. 1 lett. b n. 1 LGD)
 
-e.
+<sup>1</sup> Il requisito della buona reputazione non è soddisfatto in particolare se il richiedente, uno dei suoi soci in affari più importanti o i suoi aventi economicamente diritto svolge o ha svolto giochi in denaro senza la necessaria autorizzazione svizzera. Ciò è il caso soprattutto se dall’estero ha influenzato in modo mirato il mercato svizzero mediante le sue pratiche commerciali.
 
-sui costi nell’ambito della sanità pubblica e delle opere sociali.
+<sup>2</sup> Il requisito della buona reputazione non è neppure soddisfatto se il richiedente, uno dei suoi soci in affari più importanti o i suoi aventi economicamente diritto figurano sull’elenco delle offerte di gioco bloccate di cui all’articolo 86 capoverso 3 LGD o vi hanno figurato per vari mesi.
 
-Art. 6
+<sup>3</sup> Il requisito della buona reputazione deve essere soddisfatto durante i cinque anni precedenti la presentazione della richiesta e fino alla conclusione della procedura. L’esame della buona reputazione può riferirsi a un periodo superiore a cinque anni se è giustificato in ragione della gravità dei fatti contestati, eccetto nel caso di cui al capoverso 1 secondo periodo, in cui l’esame non può in nessun caso riferirsi a un periodo superiore a cinque anni.
 
-Soci in affari più importanti
-(art. 8 cpv. 1 lett. b e c LGD)
+<sup>4</sup> I fornitori di giochi in denaro o piattaforme di gioco in linea possono soddisfare il requisito della buona reputazione, anche se forniscono o hanno fornito giochi in denaro o piattaforme di gioco in linea a organizzatori che non soddisfano il requisito della buona reputazione.
 
-Sono considerati soci in affari più importanti le persone fisiche e giuridiche che, in
-base alla loro relazione d’affari, possono influenzare l’esercizio della casa da gioco.
-Art. 7
+<sup>5</sup> Il richiedente verifica la buona reputazione dei suoi aventi economicamente diritto e dei suoi soci in affari più importanti.
 
-Aventi economicamente diritto
-(art. 8 cpv. 1 lett. b e c LGD)
+<sup>6</sup> L’autorizzazione rilasciata dall’Autorità federale di sorveglianza sui mercati finanziari costituisce una prova sufficiente della buona reputazione del titolare.
 
-1 Sono considerate aventi economicamente diritto le persone la cui partecipazione
+<sup>7</sup> Il richiedente fornisce alla CFCG le informazioni necessarie affinché quest’ultima esamini la sua buona reputazione, in particolare un elenco completo delle eventuali condanne penali e degli eventuali procedimenti penali conclusi o pendenti che lo riguardano.
 
-diretta o indiretta al capitale azionario del richiedente è almeno del 5 per cento e le
-persone o i gruppi di persone legate da accordi di voto che possiedono almeno il
-5 per cento di tutti i diritti di voto.
-2 Le persone che detengono una partecipazione di cui al capoverso 1 devono fornire
+<sup>8</sup> Su domanda della CFCG, egli fornisce inoltre le informazioni necessarie per comprovare la buona reputazione dei suoi aventi economicamente diritto e dei suoi soci in affari più importanti.
 
-alla CFCG una dichiarazione attestante se la partecipazione è a titolo personale o a
-titolo fiduciario per conto di terzi e se per tale partecipazione hanno concesso ad altri
-opzioni o diritti analoghi.
-Art. 8
+###### Art. 9 Gestione indipendente (art. 8 cpv. 1 lett. b n. 2 e lett. d LGD)
 
-Buona reputazione
-(art. 8 cpv. 1 lett. b n. 1 LGD)
+<sup>1</sup> Il requisito della garanzia di una gestione indipendente è soddisfatto se il richiedente svolge in modo autonomo tutti i compiti principali previsti dalla LGD.
 
-1 Il requisito della buona reputazione non è soddisfatto in particolare se il richieden-
+<sup>2</sup>
 
-te, uno dei suoi soci in affari più importanti o i suoi aventi economicamente diritto
-svolge o ha svolto giochi in denaro senza la necessaria autorizzazione svizzera. Ciò
+Il richiedente svolge in particolare in modo autonomo le attività centrali per l’adempimento dei seguenti compiti:
 
-2
+- a. svolgimento e sorveglianza dei giochi in denaro nelle case da gioco terrestri, eccettuato il caso di cui all’articolo 59 LGD;
+- b. sorveglianza dello svolgimento dei giochi in linea;
+- c. gestione dei conti clienti;
+- d. cura delle relazioni con i giocatori;
+- e. sorveglianza dei giocatori e attuazione delle misure di protezione sociale e degli obblighi di diligenza per lottare contro il riciclaggio di denaro;
+- f. allestimento dei conteggi del prodotto lordo dei giochi.
 
-Giochi in denaro. O
+<sup>3</sup> Se non svolge un compito in modo autonomo, il richiedente garantisce che i terzi rispettino gli obblighi legali.
 
-935.511
+###### Art. 10 Attività irreprensibile (art. 8 cpv. 1 lett. b n. 2 e lett. d LGD)
 
-è il caso soprattutto se dall’estero ha influenzato in modo mirato il mercato svizzero
-mediante le sue pratiche commerciali.
-2 Il requisito della buona reputazione non è neppure soddisfatto se il richiedente, uno
+<sup>1</sup>
 
-dei suoi soci in affari più importanti o i suoi aventi economicamente diritto figurano
-sull’elenco delle offerte di gioco bloccate di cui all’articolo 86 capoverso 3 LGD o
-vi hanno figurato per vari mesi.
-3 Il requisito della buona reputazione deve essere soddisfatto durante i cinque anni
-precedenti la presentazione della richiesta e fino alla conclusione della procedura.
-L’esame della buona reputazione può riferirsi a un periodo superiore a cinque anni
-se è giustificato in ragione della gravità dei fatti contestati, eccetto nel caso di cui al
-capoverso 1 secondo periodo, in cui l’esame non può in nessun caso riferirsi a un
-periodo superiore a cinque anni.
-4 I fornitori di giochi in denaro o piattaforme di gioco in linea possono soddisfare il
+Il requisito della garanzia di un’attività irreprensibile è soddisfatto se il richiedente, i suoi soci in affari più importanti e i suoi aventi economicamente diritto:
 
-requisito della buona reputazione, anche se forniscono o hanno fornito giochi in
-denaro o piattaforme di gioco in linea a organizzatori che non soddisfano il requisito
-della buona reputazione.
-5 Il richiedente verifica la buona reputazione dei suoi aventi economicamente diritto
+- a. si comportano conformemente al diritto;
+- b. rispettano i principi del buon governo d’impresa; e
+- c. presentano una buona situazione economica.
 
-e dei suoi soci in affari più importanti.
-6 L’autorizzazione rilasciata dall’Autorità federale di sorveglianza sui mercati finan-
+<sup>2</sup> Il richiedente verifica che sia garantita l’attività irreprensibile dei suoi aventi economicamente diritto e dei suoi soci in affari più importanti.
 
-ziari costituisce una prova sufficiente della buona reputazione del titolare.
-7 Il richiedente fornisce alla CFCG le informazioni necessarie affinché quest’ultima
+<sup>3</sup> Fornisce alla CFCG le informazioni in merito a sé stesso nonché ai membri della sua direzione e dei suoi organi, inclusa la persona responsabile della revisione, necessarie alla constatazione del requisito della garanzia di un’attività irreprensibile.
 
-esamini la sua buona reputazione, in particolare un elenco completo delle eventuali
-condanne penali e degli eventuali procedimenti penali conclusi o pendenti che lo
-riguardano.
-8 Su domanda della CFCG, egli fornisce inoltre le informazioni necessarie per
-comprovare la buona reputazione dei suoi aventi economicamente diritto e dei suoi
-soci in affari più importanti.
+<sup>4</sup>
 
-Art. 9
+La CFCG esamina in particolare:
 
-Gestione indipendente
-(art. 8 cpv. 1 lett. b n. 2 e lett. d LGD)
+- a. l’organizzazione del richiedente;
+- b. le sue relazioni d’affari;
+- c. la sua situazione economica e finanziaria.
 
-1 Il requisito della garanzia di una gestione indipendente è soddisfatto se il richie-
+<sup>5</sup>
 
-dente svolge in modo autonomo tutti i compiti principali previsti dalla LGD.
-2 Il
+Su domanda della CFCG, il richiedente fornisce le informazioni in merito:
 
-richiedente svolge in particolare in modo autonomo le attività centrali per
-l’adempimento dei seguenti compiti:
-a.
+- a. al suo personale;
+- b. ai suoi aventi economicamente diritto e ai membri degli organi di questi ultimi;
+- c. ai suoi soci in affari più importanti;
+- d. alle persone o ai gruppi di persone la cui partecipazione al capitale azionario del richiedente è inferiore al 5 per cento.
 
-svolgimento e sorveglianza dei giochi in denaro nelle case da gioco terrestri,
-eccettuato il caso di cui all’articolo 59 LGD;
+###### Art. 11 Obblighi di documentazione
 
-b.
+Il Dipartimento federale di giustizia e polizia (DFGP) stabilisce i documenti che il richiedente deve presentare per provare la sostenibilità economica, la buona reputazione, la gestione indipendente e l’attività irreprensibile.
 
-sorveglianza dello svolgimento dei giochi in linea;
+###### Art 12 Mezzi finanziari propri (art. 8 cpv. 1 lett. c LGD)
 
-c.
+<sup>1</sup> Se il richiedente detiene una partecipazione diretta o indiretta superiore alla metà del capitale o dei diritti di voto in seno a un’impresa oppure esercita in altro modo un influsso dominante, sulla base dell’importo consolidato dei mezzi finanziari propri è stabilito se vi sono sufficienti mezzi finanziari.
 
-gestione dei conti clienti;
+<sup>2</sup> Il capoverso 1 si applica anche se un richiedente costituisce un’unità economica con un’impresa oppure se, sulla base di altre circostanze, si deve ritenere che sia obbligato giuridicamente o di fatto a sostenere finanziariamente tale impresa.
 
-d.
+<sup>3</sup> I capoversi 1 e 2 non sono applicabili qualora la dimensione e l’attività delle imprese di cui ai capoversi 1 e 2 siano irrilevanti ai fini della valutazione dei mezzi finanziari propri del richiedente.
 
-cura delle relazioni con i giocatori;
+###### Art. 13 Comunicazione di cambiamenti
 
-3
+Il richiedente è tenuto a comunicare immediatamente alla CFCG qualsiasi cambiamento importante relativo alle indicazioni e ai documenti presentati nel corso della procedura di rilascio della concessione.
 
-935.511
+###### Art. 14 Richiesta incompleta (art. 10 cpv. 3 LGD)
 
-Servizi
+<sup>1</sup> Se una richiesta è incompleta oppure se la CFCG ritiene necessari ulteriori documenti o informazioni, essa può esigere la rettifica o il completamento e a questo scopo fissare un termine.
 
-e.
+<sup>2</sup> Su richiesta debitamente motivata il termine può essere prorogato. Una volta scaduto il termine, la CFCG propone al Consiglio federale di non entrare nel merito della richiesta.
 
-sorveglianza dei giocatori e attuazione delle misure di protezione sociale e
-degli obblighi di diligenza per lottare contro il riciclaggio di denaro;
-
-f.
-
-allestimento dei conteggi del prodotto lordo dei giochi.
-
-3 Se non svolge un compito in modo autonomo, il richiedente garantisce che i terzi
-
-rispettino gli obblighi legali.
-Art. 10
-
-Attività irreprensibile
-(art. 8 cpv. 1 lett. b n. 2 e lett. d LGD)
-
-1 Il requisito della garanzia di un’attività irreprensibile è soddisfatto se il richiedente,
-
-i suoi soci in affari più importanti e i suoi aventi economicamente diritto:
-a.
-
-si comportano conformemente al diritto;
-
-b.
-
-rispettano i principi del buon governo d’impresa; e
-
-c.
-
-presentano una buona situazione economica.
-
-2 Il
-
-richiedente verifica che sia garantita l’attività irreprensibile dei suoi aventi
-economicamente diritto e dei suoi soci in affari più importanti.
-
-3 Fornisce alla CFCG le informazioni in merito a sé stesso nonché ai membri della
-
-sua direzione e dei suoi organi, inclusa la persona responsabile della revisione,
-necessarie alla constatazione del requisito della garanzia di un’attività irreprensibile.
-4 La CFCG esamina in particolare:
-
-a.
-
-l’organizzazione del richiedente;
-
-b.
-
-le sue relazioni d’affari;
-
-c.
-
-la sua situazione economica e finanziaria.
-
-5 Su domanda della CFCG, il richiedente fornisce le informazioni in merito:
-
-a.
-
-al suo personale;
-
-b.
-
-ai suoi aventi economicamente diritto e ai membri degli organi di questi
-ultimi;
-
-c.
-
-ai suoi soci in affari più importanti;
-
-d.
-
-alle persone o ai gruppi di persone la cui partecipazione al capitale azionario
-del richiedente è inferiore al 5 per cento.
-
-Art. 11
-
-Obblighi di documentazione
-
-Il Dipartimento federale di giustizia e polizia (DFGP) stabilisce i documenti che il
-richiedente deve presentare per provare la sostenibilità economica, la buona reputazione, la gestione indipendente e l’attività irreprensibile.
-Art 12
-
-Mezzi finanziari propri
-(art. 8 cpv. 1 lett. c LGD)
-
-1 Se il richiedente detiene una partecipazione diretta o indiretta superiore alla metà
-
-del capitale o dei diritti di voto in seno a un’impresa oppure esercita in altro modo
-4
-
-Giochi in denaro. O
-
-935.511
-
-un influsso dominante, sulla base dell’importo consolidato dei mezzi finanziari
-propri è stabilito se vi sono sufficienti mezzi finanziari.
-2 Il capoverso 1 si applica anche se un richiedente costituisce un’unità economica
-
-con un’impresa oppure se, sulla base di altre circostanze, si deve ritenere che sia
-obbligato giuridicamente o di fatto a sostenere finanziariamente tale impresa.
-3 I capoversi 1 e 2 non sono applicabili qualora la dimensione e l’attività delle im-
-
-prese di cui ai capoversi 1 e 2 siano irrilevanti ai fini della valutazione dei mezzi
-finanziari propri del richiedente.
-Art. 13
-
-Comunicazione di cambiamenti
-
-Il richiedente è tenuto a comunicare immediatamente alla CFCG qualsiasi cambiamento importante relativo alle indicazioni e ai documenti presentati nel corso della
-procedura di rilascio della concessione.
-Art. 14
-
-Richiesta incompleta
-(art. 10 cpv. 3 LGD)
-
-1 Se una richiesta è incompleta oppure se la CFCG ritiene necessari ulteriori docu-
-
-menti o informazioni, essa può esigere la rettifica o il completamento e a questo
-scopo fissare un termine.
-2 Su
-
-richiesta debitamente motivata il termine può essere prorogato. Una volta
-scaduto il termine, la CFCG propone al Consiglio federale di non entrare nel merito
-della richiesta.
-Art. 15
-
-Inizio dell’esercizio
+###### Art. 15 Inizio dell’esercizio
 
 La casa da gioco può essere messa in esercizio dopo che:
-a.
 
-il Consiglio federale ha rilasciato la concessione;
+- a. il Consiglio federale ha rilasciato la concessione;
+- b. la CFCG ha appurato che le prescrizioni legali sono rispettate e le indicazioni fornite sono corrette;
+- c. tutti i giochi da essa offerti hanno ottenuto l’autorizzazione della CFCG.
 
-b.
+## Sezione 2: Offerta di giochi
 
-la CFCG ha appurato che le prescrizioni legali sono rispettate e le indicazioni fornite sono corrette;
+###### Art. 16 Giochi in denaro nelle case da gioco
 
-c.
+<sup>1</sup> Il DFGP può stabilire l’offerta di giochi da casinò nelle case da gioco.
 
-tutti i giochi da essa offerti hanno ottenuto l’autorizzazione della CFCG.
+<sup>2</sup> Può emanare prescrizioni sullo svolgimento dei giochi da casinò da parte delle case da gioco.
 
-Sezione 2: Offerta di giochi
-Art. 16
+<sup>3</sup> Può emanare prescrizioni sull’autorizzazione e sulla determinazione del prodotto lordo dei giochi di destrezza secondo l’articolo 62 capoverso 1 LGD.
 
-Giochi in denaro nelle case da gioco
+###### Art. 17 Collaborazione con case da gioco in Svizzera (art. 16 cpv. 4 LGD)
 
-1 Il DFGP può stabilire l’offerta di giochi da casinò nelle case da gioco.
-2 Può emanare prescrizioni sullo svolgimento dei giochi da casinò da parte delle case
+La CFCG può autorizzare una casa da gioco a collaborare per i giochi di poker in linea con un’altra casa da gioco titolare di una concessione in Svizzera, se le condizioni seguenti sono soddisfatte:
 
-da gioco.
-3 Può emanare prescrizioni sull’autorizzazione e sulla determinazione del prodotto
+- a. la vigilanza della CFCG può essere esercitata senza lacune;
+- b. una delle case da gioco è designata come responsabile dell’offerta comune;
+- c. il prodotto lordo dei giochi è ripartito tra le case da gioco proporzionalmente alle poste effettuate dai rispettivi giocatori.
 
-lordo dei giochi di destrezza secondo l’articolo 62 capoverso 1 LGD.
+###### Art. 18 Collaborazione con organizzatori esteri di giochi da casinò (art. 16 cpv. 4 LGD)
 
-5
+<sup>1</sup>
 
-935.511
-Art. 17
+La CFCG può autorizzare una casa da gioco a collaborare per giochi di poker in linea con un organizzatore estero di giochi da casinò, se la CFCG può garantire una vigilanza sufficiente sul gioco e il richiedente prova che:
 
-Servizi
+- a. l’organizzatore estero dispone delle autorizzazioni necessarie per svolgere il corrispondente gioco di poker nel suo Stato di sede o in altri Stati;
+- b. l’organizzatore estero garantisce la necessaria affidabilità e dispone della necessaria competenza professionale;
+- c. i giocatori domiciliati o dimoranti abitualmente in Svizzera giocano in linea utilizzando il loro conto giocatore presso il richiedente;
+- d. ha concluso con l’organizzatore estero un contratto che garantisce uno svolgimento sicuro e trasparente del gioco;
+- e. l’organizzatore estero blocca l’accesso ai suoi giochi in denaro non autorizzati in Svizzera in linea a giocatori con domicilio o dimora abituale in Svizzera;
 
-Collaborazione con case da gioco in Svizzera
-(art. 16 cpv. 4 LGD)
+<sup>2</sup> La procedura di conteggio utilizzata per la ripartizione dei prodotti lordi del gioco tra le case da gioco è approvata dalla CFCG.
 
-La CFCG può autorizzare una casa da gioco a collaborare per i giochi di poker in
-linea con un’altra casa da gioco titolare di una concessione in Svizzera, se le condizioni seguenti sono soddisfatte:
-a.
+<sup>3</sup> La collaborazione non può essere in nessun caso autorizzata se l’organizzatore estero ha la sua sede in uno Stato inserito nelle liste degli Stati ad alto rischio e non cooperativi del Gruppo di azione finanziaria (GAFI) od oggetto di sanzioni internazionali secondo la legge del 22 marzo 2002[^2] sugli embarghi.
 
-la vigilanza della CFCG può essere esercitata senza lacune;
+<sup>4</sup> Il richiedente è responsabile in egual misura nei confronti dei suoi giocatori e della CFCG come se svolgesse il gioco autonomamente.
 
-b.
+<sup>5</sup> I giocatori devono essere informati che, per motivi di sicurezza, determinati dati personali sono trasmessi all’organizzatore estero.
 
-una delle case da gioco è designata come responsabile dell’offerta comune;
+###### Art. 19 Obbligo di esercizio per giochi da tavolo
 
-c.
+<sup>1</sup> Ogni casa da gioco terrestre propone almeno due giochi da tavolo diversi.
 
-il prodotto lordo dei giochi è ripartito tra le case da gioco proporzionalmente
-alle poste effettuate dai rispettivi giocatori.
+<sup>2</sup> I giochi da tavolo devono essere offerti durante almeno un terzo del periodo d’apertura giornaliera della casa da gioco.
 
-Art. 18
+<sup>3</sup> La CFCG può autorizzare deroghe ai capoversi 1 e 2 per 270 giorni all’anno alle case da gioco con una concessione B la cui regione di ubicazione dipende in modo marcato da un turismo stagionale e che, nonostante una sana gestione aziendale, non raggiungono una redditività adeguata.
 
-Collaborazione con organizzatori esteri di giochi da casinò
-(art. 16 cpv. 4 LGD)
+###### Art. 20 Requisiti tecnici relativi ai giochi (art. 17 LGD)
 
-1 La CFCG può autorizzare una casa da gioco a collaborare per giochi di poker in
+Il DFGP può emanare prescrizioni tecniche relative ai giochi, ai jackpot, alle piattaforme di gioco in linea, ai sistemi di jackpot, al sistema elettronico di conteggio e di controllo (SECC), al sistema di registrazione dei dati (SRD) e agli strumenti e accessori di gioco tenendo conto al riguardo delle prescrizioni usuali a livello internazionale.
 
-linea con un organizzatore estero di giochi da casinò, se la CFCG può garantire una
-vigilanza sufficiente sul gioco e il richiedente prova che:
-a.
+###### Art. 21 Esame della conformità (art. 17 cpv. 3 LGD)
 
-l’organizzatore estero dispone delle autorizzazioni necessarie per svolgere il
-corrispondente gioco di poker nel suo Stato di sede o in altri Stati;
+<sup>1</sup> Prima di mettere in esercizio i giochi da tavolo, i giochi in denaro automatizzati, i jackpot, le piattaforme di gioco in linea, i sistemi di jackpot, il SECC, il SRD e gli strumenti e accessori di gioco, la casa da gioco assicura, mediante prove e verifiche adeguate, che questi soddisfino i requisiti tecnici.
 
-b.
+<sup>2</sup> Essa documenta i risultati delle prove e delle verifiche effettuate.
 
-l’organizzatore estero garantisce la necessaria affidabilità e dispone della
-necessaria competenza professionale;
+###### Art. 22 Modifiche di sistemi informatici per giochi in linea
 
-c.
+La casa da gioco sottopone previamente alla CFCG per approvazione tutte le modifiche di sistemi informatici necessari allo svolgimento di giochi in linea, se esse hanno un impatto sullo svolgimento del gioco o sull’interazione dei giocatori.
 
-i giocatori domiciliati o dimoranti abitualmente in Svizzera giocano in linea
-utilizzando il loro conto giocatore presso il richiedente;
+###### Art. 23 Consultazione (art. 20 LGD)
 
-d.
+<sup>1</sup> Lo scambio di opinioni tra la CFCG e l’Autorità intercantonale di vigilanza e d’esecuzione (Autorità intercantonale) per stabilire se il gioco oggetto di una richiesta è un gioco da casinò avviene entro 30 giorni dal ricevimento della lettera con cui la CFCG dichiara di voler consultare l’Autorità intercantonale.
 
-ha concluso con l’organizzatore estero un contratto che garantisce uno svolgimento sicuro e trasparente del gioco;
+<sup>2</sup> Se entro tale termine non è raggiunta una soluzione consensuale, la CFCG sottopone il caso all’organo di coordinamento.
 
-e.
+<sup>3</sup> La CFCG e l’Autorità intercantonale possono convenire di prorogare di 30 giorni al massimo il termine di cui al capoverso 1.
 
-l’organizzatore estero blocca l’accesso ai suoi giochi in denaro non autorizzati in Svizzera in linea a giocatori con domicilio o dimora abituale in Svizzera;
+# Capitolo 3: Giochi di grande estensione
 
-2 La procedura di conteggio utilizzata per la ripartizione dei prodotti lordi del gioco
+## Sezione 1: Autorizzazione d’organizzatore
 
-tra le case da gioco è approvata dalla CFCG.
-3 La collaborazione non può essere in nessun caso autorizzata se l’organizzatore
+###### Art. 24 Buona reputazione (art. 22 cpv. 1 lett. b LGD)
 
-estero ha la sua sede in uno Stato inserito nelle liste degli Stati ad alto rischio e non
-cooperativi del Gruppo di azione finanziaria (GAFI) od oggetto di sanzioni internazionali secondo la legge del 22 marzo 20022 sugli embarghi.
-4 Il richiedente è responsabile in egual misura nei confronti dei suoi giocatori e della
+<sup>1</sup> Il requisito della buona reputazione non è soddisfatto in particolare se il richiedente svolge o ha svolto giochi in denaro senza la necessaria autorizzazione rilasciata da un’autorità svizzera. Ciò è il caso in particolare se ha preso di mira il mercato svizzero con le sue pratiche commerciali.
 
-CFCG come se svolgesse il gioco autonomamente.
-5 I giocatori devono essere informati che, per motivi di sicurezza, determinati dati
+<sup>2</sup> Il requisito della buona reputazione non è neppure soddisfatto se il richiedente figura sull’elenco delle offerte di gioco bloccate di cui all’articolo 86 capoverso 3 LGD o vi ha figurato per vari mesi.
 
-personali sono trasmessi all’organizzatore estero.
+<sup>3</sup> Il requisito della buona reputazione deve essere soddisfatto durante i cinque anni precedenti la presentazione della richiesta e fino alla conclusione della procedura. L’esame della buona reputazione può riferirsi a un periodo superiore a cinque anni se è giustificato a causa della gravità dei fatti contestati, salvo nel caso di cui al capoverso 1 secondo periodo, in cui l’esame non può in nessun caso riferirsi a un periodo superiore a cinque anni.
 
-2
+<sup>4</sup> Il richiedente fornisce all’Autorità intercantonale le informazioni necessarie per l’esame della sua buona reputazione, in particolare un elenco completo di eventuali condanne e procedimenti penali conclusi o pendenti che lo riguardano.
 
-6
+###### Art. 25 Gestione indipendente degli affari (art. 22 cpv. 1 lett. f LGD)
 
-RS 946.231
+<sup>1</sup> Il requisito della garanzia di una gestione indipendente degli affari è soddisfatto se il richiedente svolge in modo autonomo tutti i compiti principali previsti dalla LGD.
 
-Giochi in denaro. O
+<sup>2</sup>
 
-Art. 19
+Il richiedente svolge in particolare in modo autonomo le attività centrali per l’adempimento dei seguenti compiti:
 
-935.511
+- a. la sorveglianza dello svolgimento dei giochi e la determinazione dei vincitori;
+- b. la gestione dei conti clienti;
+- c. la cura delle relazioni con i giocatori;
+- d. la sorveglianza dei giocatori nonché l’attuazione del piano di misure sociali e degli obblighi di diligenza per lottare contro il riciclaggio di denaro.
 
-Obbligo di esercizio per giochi da tavolo
+<sup>3</sup> Il richiedente può affidare in parte ai suoi distributori di giochi i compiti di cui al capoverso 2 lettere c e d, sempre che li sorvegli lui stesso.
 
-1 Ogni casa da gioco terrestre propone almeno due giochi da tavolo diversi.
-2 I giochi da tavolo devono essere offerti durante almeno un terzo del periodo
+<sup>4</sup> Se non svolge lui stesso un compito, il richiedente garantisce che i terzi a cui ha affidato tale compito rispettino gli obblighi legali.
 
-d’apertura giornaliera della casa da gioco.
-3 La CFCG può autorizzare deroghe ai capoversi 1 e 2 per 270 giorni all’anno alle
+<sup>5</sup> Il richiedente che intende organizzare lotterie o scommesse sportive fornisce all’autorità competente per il rilascio dell’autorizzazione un elenco delle relazioni d’interesse dei membri del consiglio d’amministrazione e della direzione.
 
-case da gioco con una concessione B la cui regione di ubicazione dipende in modo
-marcato da un turismo stagionale e che, nonostante una sana gestione aziendale, non
-raggiungono una redditività adeguata.
-Art. 20
+<sup>6</sup> Il richiedente che intende organizzare scommesse sportive fornisce, oltre all’elenco di cui al capoverso 5, eventuali contratti di partenariato conclusi con persone fisiche o giuridiche che organizzano corse ippiche o altre competizioni e manifestazioni sportive o che vi partecipano.
 
-Requisiti tecnici relativi ai giochi
-(art. 17 LGD)
+###### Art. 26 Gestione irreprensibile (art. 22 cpv. 1 lett. f LGD)
 
-Il DFGP può emanare prescrizioni tecniche relative ai giochi, ai jackpot, alle piattaforme di gioco in linea, ai sistemi di jackpot, al sistema elettronico di conteggio e di
-controllo (SECC), al sistema di registrazione dei dati (SRD) e agli strumenti e accessori di gioco tenendo conto al riguardo delle prescrizioni usuali a livello internazionale.
-Art. 21
+<sup>1</sup>
 
-Esame della conformità
-(art. 17 cpv. 3 LGD)
+Il requisito della garanzia di una gestione irreprensibile degli affari è soddisfatto se il richiedente:
 
-1 Prima di mettere in esercizio i giochi da tavolo, i giochi in denaro automatizzati, i
+- a. si comporta conformemente al diritto;
+- b. rispetta i principi del buon governo d’impresa; e
+- c. presenta una buona situazione economica.
 
-jackpot, le piattaforme di gioco in linea, i sistemi di jackpot, il SECC, il SRD e gli
-strumenti e accessori di gioco, la casa da gioco assicura, mediante prove e verifiche
-adeguate, che questi soddisfino i requisiti tecnici.
-2 Essa documenta i risultati delle prove e delle verifiche effettuate.
+<sup>2</sup> Il richiedente verifica se è garantita una gestione irreprensibile da parte dei suoi soci in affari più importanti e documenta il risultato della verifica.
 
-Art. 22
+<sup>3</sup>
 
-Modifiche di sistemi informatici per giochi in linea
+L’Autorità intercantonale esamina in particolare:
 
-La casa da gioco sottopone previamente alla CFCG per approvazione tutte le modifiche di sistemi informatici necessari allo svolgimento di giochi in linea, se esse
-hanno un impatto sullo svolgimento del gioco o sull’interazione dei giocatori.
-Art. 23
+- a. l’organizzazione del richiedente;
+- b. le sue relazioni d’affari;
+- c. la sua situazione economica e finanziaria.
 
-Consultazione
-(art. 20 LGD)
+<sup>4</sup> L’Autorità intercantonale tiene conto della situazione delle persone giuridiche interessate e delle persone fisiche che sono membri della direzione o degli organi del richiedente. Può chiedere al richiedente informazioni sul suo personale.
 
-1 Lo scambio di opinioni tra la CFCG e l’Autorità intercantonale di vigilanza e
+<sup>5</sup> Per un richiedente che intende organizzare giochi di destrezza, l’Autorità intercantonale può rinunciare all’esame di cui al capoverso 3 e dispensarlo dall’obbligo di cui al capoverso 2.
 
-d’esecuzione (Autorità intercantonale) per stabilire se il gioco oggetto di una richiesta è un gioco da casinò avviene entro 30 giorni dal ricevimento della lettera con cui
-la CFCG dichiara di voler consultare l’Autorità intercantonale.
-2 Se entro tale termine non è raggiunta una soluzione consensuale, la CFCG sottopo-
+###### Art. 27 Rapporto adeguato tra spese d’esercizio e mezzi destinati a scopi d’utilità pubblica (art. 22 cpv. 1 lett. i LGD)
 
-ne il caso all’organo di coordinamento.
-3 La CFCG e l’Autorità intercantonale possono convenire di prorogare di 30 giorni
+<sup>1</sup> Il richiedente che intende organizzare lotterie o scommesse sportive inoltra all’Autorità intercantonale una panoramica dalla quale si evince il rapporto tra le spese d’esercizio e i mezzi destinati a scopi d’utilità pubblica.
 
-al massimo il termine di cui al capoverso 1.
+<sup>2</sup> Le spese per la pubblicità e le altre attività di comunicazione a fini di marketing nonché gli stipendi vanno esposti separatamente e in modo dettagliato.
 
-7
+## Sezione 2: Autorizzazione di gioco
 
-935.511
+###### Art. 28 Svolgimento sicuro del gioco (art. 25 cpv. 1 lett. a LGD)
 
-Servizi
+<sup>1</sup> Prima di mettere in esercizio un gioco di grande estensione l’organizzatore verifica mediante prove e controlli l’adempimento dei requisiti tecnici e il corretto svolgimento del gioco.
 
-Capitolo 3: Giochi di grande estensione
-Sezione 1: Autorizzazione d’organizzatore
-Art. 24
+<sup>2</sup> Tiene la documentazione corrispondente a disposizione dell’Autorità intercantonale.
 
-Buona reputazione
-(art. 22 cpv. 1 lett. b LGD)
+###### Art. 29 Svolgimento sicuro delle scommesse sportive (art. 25 cpv. 1 lett. a LGD)
 
-1 Il requisito della buona reputazione non è soddisfatto in particolare se il richiedente
+L’organizzatore non può offrire scommesse sportive su eventi che presentano un rischio elevato di manipolazione. Tale rischio elevato può in particolare presentarsi per scommesse su:
 
-svolge o ha svolto giochi in denaro senza la necessaria autorizzazione rilasciata da
-un’autorità svizzera. Ciò è il caso in particolare se ha preso di mira il mercato svizzero con le sue pratiche commerciali.
-2 Il requisito della buona reputazione non è neppure soddisfatto se il richiedente
+- a. competizioni sportive senza valore sportivo;
+- b. eventi che hanno un’importanza esigua sull’esito della competizione sportiva.
 
-figura sull’elenco delle offerte di gioco bloccate di cui all’articolo 86 capoverso 3
-LGD o vi ha figurato per vari mesi.
-3 Il requisito della buona reputazione deve essere soddisfatto durante i cinque anni
-precedenti la presentazione della richiesta e fino alla conclusione della procedura.
-L’esame della buona reputazione può riferirsi a un periodo superiore a cinque anni
-se è giustificato a causa della gravità dei fatti contestati, salvo nel caso di cui al
-capoverso 1 secondo periodo, in cui l’esame non può in nessun caso riferirsi a un
-periodo superiore a cinque anni.
-4 Il richiedente fornisce all’Autorità intercantonale le informazioni necessarie per
+###### Art. 30 Collaborazione con organizzatori di giochi di grande estensione in Svizzera (art. 25 cpv. 3 LGD)
 
-l’esame della sua buona reputazione, in particolare un elenco completo di eventuali
-condanne e procedimenti penali conclusi o pendenti che lo riguardano.
-Art. 25
+L’Autorità intercantonale può autorizzare un organizzatore di giochi di grande estensione a collaborare con un altro organizzatore di giochi di grande estensione che dispone della corrispondente autorizzazione in Svizzera, a condizione che ciò sia compatibile con gli scopi di cui all’articolo 2 LGD.
 
-Gestione indipendente degli affari
-(art. 22 cpv. 1 lett. f LGD)
+###### Art. 31 Collaborazione con organizzatori esteri di giochi di grande estensione (art. 25 cpv. 3 LGD)
 
-1 Il requisito della garanzia di una gestione indipendente degli affari è soddisfatto se
+<sup>1</sup>
 
-il richiedente svolge in modo autonomo tutti i compiti principali previsti dalla LGD.
-2 Il
+L’Autorità intercantonale può autorizzare un organizzatore di lotterie o scommesse sportive a collaborare con un organizzatore estero per lo svolgimento in comune di alcuni giochi di grande estensione se essa può garantire una sorveglianza sufficiente sul gioco e il richiedente comprova che:
 
-richiedente svolge in particolare in modo autonomo le attività centrali per
-l’adempimento dei seguenti compiti:
-a.
+- a. l’organizzatore estero dispone delle necessarie autorizzazioni per svolgere il gioco di grande estensione in questione nel suo Stato di sede o in altri Stati;
+- b l’organizzatore estero gode di buona reputazione;
+- c. per come è concepito, il gioco non può essere svolto da solo con la stessa attrattiva per i giocatori, in particolare poiché richiede il cumulo delle poste di un numero particolarmente elevato di persone;
+- d. il gioco è d’importanza strategica ed economica per lo sviluppo ulteriore dell’offerta di gioco;
+- e. la partecipazione ai giochi in linea di giocatori con domicilio o dimora abituale in Svizzera è gestita mediante il loro conto giocatori presso il richiedente;
+- f. il richiedente ha concluso un contratto con l’organizzatore estero nel quale quest’ultimo può garantire uno svolgimento sicuro e trasparente del gioco;
+- g. l’organizzatore estero blocca l’accesso in linea ai suoi giochi in denaro non autorizzati in Svizzera a giocatori con domicilio o dimora abituale in Svizzera.
 
-la sorveglianza dello svolgimento dei giochi e la determinazione dei vincitori;
+<sup>2</sup> Una collaborazione non può in nessun caso essere autorizzata, se l’organizzatore estero ha la sua sede in uno Stato inserito nelle liste del GAFI o oggetto di sanzioni internazionali ai sensi della legge del 22 marzo 2002[^3] sugli embarghi.
 
-b.
+<sup>3</sup> Il richiedente è responsabile anche nei confronti dell’Autorità intercantonale e dei suoi giocatori, come se svolgesse il gioco lui stesso.
 
-la gestione dei conti clienti;
+###### Art. 32 Contenuto della richiesta (art. 26 LGD)
 
-c.
+<sup>1</sup>
 
-la cura delle relazioni con i giocatori;
+La richiesta di autorizzazione contiene in particolare indicazioni in merito:
 
-d.
+- a. allo svolgimento, alla frequenza e alla durata del gioco;
+- b. alle modalità di distribuzione;
+- c. alle modalità di estrazione o di qualsiasi altra individuazione del risultato decisivo per il gioco;
+- d. alla constatazione dei risultati, alla determinazione della vincita e al relativo versamento;
+- e. al modo di procedere in caso di interruzione improvvisa o mancato svolgimento del gioco;
+- f. al modo di procedere in caso di vincite non riscosse.
 
-la sorveglianza dei giocatori nonché l’attuazione del piano di misure sociali
-e degli obblighi di diligenza per lottare contro il riciclaggio di denaro.
+<sup>2</sup> La richiesta di autorizzazione presentata per una lotteria deve inoltre provare che la lotteria è aperta ad almeno 1000 persone per ogni estrazione.
 
-3 Il richiedente può affidare in parte ai suoi distributori di giochi i compiti di cui al
+<sup>3</sup> La richiesta di autorizzazione presentata per un gioco di destrezza deve inoltre spiegare in che misura la vincita dipende completamente o in modo preponderante dall’abilità del giocatore.
 
-capoverso 2 lettere c e d, sempre che li sorvegli lui s
-tesso.
-4 Se non svolge lui stesso un compito, il richiedente garantisce che i terzi a cui ha
+###### Art. 33 Consultazione (art. 27 LGD)
 
-affidato tale compito rispettino gli obblighi legali.
+<sup>1</sup> Lo scambio di opinioni tra l’Autorità intercantonale e la CFCG per stabilire se il gioco oggetto di una richiesta è un gioco di grande estensione avviene entro 30 giorni dal ricevimento della lettera con cui l’Autorità intercantonale dichiara di voler consultare la CFCG.
 
-8
+<sup>2</sup> Se entro tale termine non è raggiunta una soluzione consensuale, l’Autorità intercantonale sottopone il caso all’organo di coordinamento.
 
-Giochi in denaro. O
+<sup>3</sup> L’Autorità intercantonale e la CFCG possono convenire di prorogare di 30 giorni al massimo il termine di cui al capoverso 1.
 
-935.511
+###### Art. 34 Comunicazione di modifiche successive del gioco
 
-5 Il
+<sup>1</sup> L’organizzatore comunica all’Autorità intercantonale ogni modifica del gioco che intende attuare su un gioco autorizzato.
 
-richiedente che intende organizzare lotterie o scommesse sportive fornisce
-all’autorità competente per il rilascio dell’autorizzazione un elenco delle relazioni
-d’interesse dei membri del consiglio d’amministrazione e della direzione.
+<sup>2</sup> Egli può, in via eccezionale, comunicare all’autorità intercantonale una modifica del gioco soltanto a posteriori se, per motivi di sicurezza o per altri motivi imperativi, ha dovuto agire immediatamente. La comunicazione deve essere effettuata in tal caso senza indugio.
 
-6 Il richiedente che intende organizzare scommesse sportive fornisce, oltre all’elenco
+<sup>3</sup> L’Autorità intercantonale verifica se la modifica comunicata può essere approvata nel quadro dell’autorizzazione di gioco già rilasciata e trasmette il risultato della sua verifica all’organizzatore.
 
-di cui al capoverso 5, eventuali contratti di partenariato conclusi con persone fisiche
-o giuridiche che organizzano corse ippiche o altre competizioni e manifestazioni
-sportive o che vi partecipano.
-Art. 26
+## Sezione 3: Qualifica dei giochi di destrezza
 
-Gestione irreprensibile
-(art. 22 cpv. 1 lett. f LGD)
+###### Art. 35 Test statistici
 
-1 Il requisito della garanzia di una gestione irreprensibile degli affari è soddisfatto se
+<sup>1</sup> Per determinare se un gioco soddisfa le condizioni di cui all’articolo 2 e per verificare altre caratteristiche determinanti del gioco, l’Autorità intercantonale può effettuare o far effettuare test statistici adeguati.
 
-il richiedente:
-a.
+<sup>2</sup> Le spese sono a carico del richiedente.
 
-si comporta conformemente al diritto;
+###### Art. 36 Documenti e altri elementi da presentare
 
-b.
+Oltre alle indicazioni di cui all’articolo 32, l’Autorità intercantonale può chiedere al richiedente di inoltrare o mettere a disposizione in particolare i seguenti documenti ed elementi:
 
-rispetta i principi del buon governo d’impresa; e
+- a. il nome e l’indirizzo del fornitore o del fabbricante, se non sono identici;
+- b. i disegni e i progetti di componenti ed elementi utilizzati;
+- c. i dati e le indicazioni tecniche sull’hardware e il software impiegati;
+- d. il codice sorgente;
+- e. i supporti di memorizzazione;
+- f. un apparecchio o un accesso permanente al sistema che consenta di testare il gioco;
+- g. la descrizione delle abilità che i giocatori devono possedere per poter realizzare una vincita;
+- h. la descrizione degli elementi determinanti e decisivi per il gioco;
+- i. i risultati di un numero sufficiente di giochi di prova, inclusa la statistica delle vincite.
 
-c.
+# Capitolo 4: Giochi di piccola estensione
 
-presenta una buona situazione economica.
+###### Art. 37 Piccole lotterie (art. 34 cpv. 3 LGD)
 
-2 Il richiedente verifica se è garantita una gestione irreprensibile da parte dei suoi
+<sup>1</sup>
 
-soci in affari più importanti e documenta il risultato della verifica.
-3 L’Autorità intercantonale esamina in particolare:
+Gli importi massimi seguenti si applicano alle piccole lotterie:
 
-a.
+- a. 10 franchi per una singola posta;
+- b. 100 000 franchi per la somma totale delle poste.
 
-l’organizzazione del richiedente;
+<sup>2</sup> L’importo massimo secondo il capoverso 1 lettera b è di 500 000 franchi se la piccola lotteria è destinata a finanziare un evento d’importanza sovraregionale secondo l’articolo 34 capoverso 4 LGD.
 
-b.
+<sup>3</sup> Il valore delle vincite ammonta almeno al 50 per cento della somma totale massima delle poste. Almeno un biglietto su dieci è vincente.
 
-le sue relazioni d’affari;
+<sup>4</sup> Un organizzatore può ottenere al massimo un’autorizzazione per due piccole lotterie all’anno.
 
-c.
+###### Art. 38 Scommesse sportive locali (art. 35 cpv. 3 LGD)
 
-la sua situazione economica e finanziaria.
+<sup>1</sup>
 
-4 L’Autorità
+Gli importi massimi seguenti si applicano alle scommesse sportive locali:
 
-intercantonale tiene conto della situazione delle persone giuridiche
-interessate e delle persone fisiche che sono membri della direzione o degli organi del
-richiedente. Può chiedere al richiedente informazioni sul suo personale.
+- a. 200 franchi per una singola posta;
+- b. 200 000 franchi per la somma totale delle poste per giorno di competizione.
 
-5 Per un richiedente che intende organizzare giochi di destrezza, l’Autorità intercan-
+<sup>2</sup> Il valore delle vincite ammonta almeno al 50 per cento della somma totale massima delle poste.
 
-tonale può rinunciare all’esame di cui al capoverso 3 e dispensarlo dall’obbligo di
-cui al capoverso 2.
-Art. 27
+<sup>3</sup> Per organizzatore e luogo d’organizzazione, sono autorizzate scommesse sportive per al massimo 10 giorni all’anno. Le scommesse possono riguardare al massimo 10 eventi sportivi al giorno.
 
-Rapporto adeguato tra spese d’esercizio e mezzi destinati a scopi
-d’utilità pubblica
-(art. 22 cpv. 1 lett. i LGD)
+###### Art. 39 Piccoli tornei di poker (art. 36 cpv. 3 LGD)
 
-1 Il
+<sup>1</sup>
 
-richiedente che intende organizzare lotterie o scommesse sportive inoltra
-all’Autorità intercantonale una panoramica dalla quale si evince il rapporto tra le
-spese d’esercizio e i mezzi destinati a scopi d’utilità pubblica.
+Gli importi massimi seguenti si applicano ai piccoli tornei di poker:
 
-2 Le spese per la pubblicità e le altre attività di comunicazione a fini di marketing
+- a. 200 franchi per la posta di partenza;
+- b. 20 000 franchi per la somma totale delle poste di partenza.
 
-nonché gli stipendi vanno esposti separatamente e in modo dettagliato.
+<sup>2</sup>
 
-9
+Gli importi massimi seguenti si applicano per giorno e luogo d’organizzazione di un torneo:
 
-935.511
+- a. 300 franchi per la somma delle poste di partenza di un giocatore in tutti i tornei;
+- b. 30 000 franchi per la somma totale delle poste di partenza in tutti i tornei.
 
-Servizi
+<sup>3</sup> Possono essere autorizzati al massimo quattro tornei di poker al giorno per lo stesso luogo d’organizzazione.
 
-Sezione 2: Autorizzazione di gioco
-Art. 28
+<sup>4</sup> Il numero minimo di partecipanti è fissato a dieci persone.
 
-Svolgimento sicuro del gioco
-(art. 25 cpv. 1 lett. a LGD)
+<sup>5</sup> Il torneo è concepito per una durata di almeno tre ore.
 
-1 Prima di mettere in esercizio un gioco di grande estensione l’organizzatore verifica
+<sup>6</sup> L’organizzatore perde la sua buona reputazione ai sensi dell’articolo 33 capoverso 1 lettera a numero 2 LGD in particolare se svolge o tollera nei suoi locali giochi illegali.
 
-mediante prove e controlli l’adempimento dei requisiti tecnici e il corretto svolgimento del gioco.
-2 Tiene la documentazione corrispondente a disposizione dell’Autorità intercanto-
+<sup>7</sup> Se intende organizzare 12 o più piccoli tornei di poker all’anno nello stesso luogo, l’organizzatore allega alla richiesta un piano dove figurano le misure concrete attuate per lottare contro il gioco in denaro eccessivo e i giochi illegali nei suoi locali.
 
-nale.
-Art. 29
-
-Svolgimento sicuro delle scommesse sportive
-(art. 25 cpv. 1 lett. a LGD)
-
-L’organizzatore non può offrire scommesse sportive su eventi che presentano un
-rischio elevato di manipolazione. Tale rischio elevato può in particolare presentarsi
-per scommesse su:
-a.
-
-competizioni sportive senza valore sportivo;
-
-b.
-
-eventi che hanno un’importanza esigua sull’esito della competizione sportiva.
-
-Art. 30
-
-Collaborazione con organizzatori di giochi di grande estensione
-in Svizzera
-(art. 25 cpv. 3 LGD)
-
-L’Autorità intercantonale può autorizzare un organizzatore di giochi di grande
-estensione a collaborare con un altro organizzatore di giochi di grande estensione
-che dispone della corrispondente autorizzazione in Svizzera, a condizione che ciò sia
-compatibile con gli scopi di cui all’articolo 2 LGD.
-Art. 31
-
-Collaborazione con organizzatori esteri di giochi
-di grande estensione
-(art. 25 cpv. 3 LGD)
-
-1 L’Autorità intercantonale può autorizzare un organizzatore di lotterie o scommesse
-
-sportive a collaborare con un organizzatore estero per lo svolgimento in comune di
-alcuni giochi di grande estensione se essa può garantire una sorveglianza sufficiente
-sul gioco e il richiedente comprova che:
-
-10
-
-a.
-
-l’organizzatore estero dispone delle necessarie autorizzazioni per svolgere il
-gioco di grande estensione in questione nel suo Stato di sede o in altri Stati;
-
-b
-
-l’organizzatore estero gode di buona reputazione;
-
-c.
-
-per come è concepito, il gioco non può essere svolto da solo con la stessa
-attrattiva per i giocatori, in particolare poiché richiede il cumulo delle poste
-di un numero particolarmente elevato di persone;
-
-d.
-
-il gioco è d’importanza strategica ed economica per lo sviluppo ulteriore
-dell’offerta di gioco;
-
-Giochi in denaro. O
-
-935.511
-
-e.
-
-la partecipazione ai giochi in linea di giocatori con domicilio o dimora abituale in Svizzera è gestita mediante il loro conto giocatori presso il richiedente;
-
-f.
-
-il richiedente ha concluso un contratto con l’organizzatore estero nel quale
-quest’ultimo può garantire uno svolgimento sicuro e trasparente del gioco;
-
-g.
-
-l’organizzatore estero blocca l’accesso in linea ai suoi giochi in denaro non
-autorizzati in Svizzera a giocatori con domicilio o dimora abituale in Svizzera.
-
-2 Una collaborazione non può in nessun caso essere autorizzata, se l’organizzatore
-
-estero ha la sua sede in uno Stato inserito nelle liste del GAFI o oggetto di sanzioni
-internazionali ai sensi della legge del 22 marzo 20023 sugli embarghi.
-3 Il richiedente è responsabile anche nei confronti dell’Autorità intercantonale e dei
-
-suoi giocatori, come se svolgesse il gioco lui stesso.
-Art. 32
-
-Contenuto della richiesta
-(art. 26 LGD)
-
-1 La richiesta di autorizzazione contiene in particolare indicazioni in merito:
-
-a.
-
-allo svolgimento, alla frequenza e alla durata del gioco;
-
-b.
-
-alle modalità di distribuzione;
-
-c.
-
-alle modalità di estrazione o di qualsiasi altra individuazione del risultato
-decisivo per il gioco;
-
-d.
-
-alla constatazione dei risultati, alla determinazione della vincita e al relativo
-versamento;
-
-e.
-
-al modo di procedere in caso di interruzione improvvisa o mancato svolgimento del gioco;
-
-f.
-
-al modo di procedere in caso di vincite non riscosse.
-
-2 La richiesta di autorizzazione presentata per una lotteria deve inoltre provare che la
-
-lotteria è aperta ad almeno 1000 persone per ogni estrazione.
-3 La richiesta di autorizzazione presentata per un gioco di destrezza deve inoltre
-
-spiegare in che misura la vincita dipende completamente o in modo preponderante
-dall’abilità del giocatore.
-Art. 33
-
-Consultazione
-(art. 27 LGD)
-
-1 Lo scambio di opinioni tra l’Autorità intercantonale e la CFCG per stabilire se il
-
-gioco oggetto di una richiesta è un gioco di grande estensione avviene entro
-30 giorni dal ricevimento della lettera con cui l’Autorità intercantonale dichiara di
-voler consultare la CFCG.
-
-3
-
-RS 946.231
-
-11
-
-935.511
-
-Servizi
-
-2 Se entro tale termine non è raggiunta una soluzione consensuale, l’Autorità inter-
-
-cantonale sottopone il caso all’organo di coordinamento.
-3 L’Autorità intercantonale e la CFCG possono convenire di prorogare di 30 giorni
-
-al massimo il termine di cui al capoverso 1.
-Art. 34
-
-Comunicazione di modifiche successive del gioco
-
-1 L’organizzatore comunica all’Autorità intercantonale ogni modifica del gioco che
-
-intende attuare su un gioco autorizzato.
-2 Egli può, in via eccezionale, comunicare all’autorità intercantonale una modifica
-
-del gioco soltanto a posteriori se, per motivi di sicurezza o per altri motivi imperativi, ha dovuto agire immediatamente. La comunicazione deve essere effettuata in tal
-caso senza indugio.
-3 L’Autorità intercantonale verifica se la modifica comunicata può essere approvata
-
-nel quadro dell’autorizzazione di gioco già rilasciata e trasmette il risultato della sua
-verifica all’organizzatore.
-
-Sezione 3: Qualifica dei giochi di destrezza
-Art. 35
-
-Test statistici
-
-1 Per determinare se un gioco soddisfa le condizioni di cui all’articolo 2 e per verifi-
-
-care altre caratteristiche determinanti del gioco, l’Autorità intercantonale può effettuare o far effettuare test statistici adeguati.
-2 Le spese sono a carico del richiedente.
-
-Art. 36
-
-Documenti e altri elementi da presentare
-
-Oltre alle indicazioni di cui all’articolo 32, l’Autorità intercantonale può chiedere al
-richiedente di inoltrare o mettere a disposizione in particolare i seguenti documenti
-ed elementi:
-
-12
-
-a.
-
-il nome e l’indirizzo del fornitore o del fabbricante, se non sono identici;
-
-b.
-
-i disegni e i progetti di componenti ed elementi utilizzati;
-
-c.
-
-i dati e le indicazioni tecniche sull’hardware e il software impiegati;
-
-d.
-
-il codice sorgente;
-
-e.
-
-i supporti di memorizzazione;
-
-f.
-
-un apparecchio o un accesso permanente al sistema che consenta di testare il
-gioco;
-
-g.
-
-la descrizione delle abilità che i giocatori devono possedere per poter realizzare una vincita;
-
-Giochi in denaro. O
-
-935.511
-
-h.
-
-la descrizione degli elementi determinanti e decisivi per il gioco;
-
-i.
-
-i risultati di un numero sufficiente di giochi di prova, inclusa la statistica
-delle vincite.
-
-Capitolo 4: Giochi di piccola estensione
-Art. 37
-
-Piccole lotterie
-(art. 34 cpv. 3 LGD)
-
-1 Gli importi massimi seguenti si applicano alle piccole lotterie:
-
-a.
-
-10 franchi per una singola posta;
-
-b.
-
-100 000 franchi per la somma totale delle poste.
-
-2 L’importo massimo secondo il capoverso 1 lettera b è di 500 000 franchi se la
-
-piccola lotteria è destinata a finanziare un evento d’importanza sovraregionale
-secondo l’articolo 34 capoverso 4 LGD.
-3 Il valore delle vincite ammonta almeno al 50 per cento della somma totale massima
-
-delle poste. Almeno un biglietto su dieci è vincente.
-4 Un
-
-organizzatore può ottenere al massimo un’autorizzazione per due piccole
-lotterie all’anno.
-Art. 38
-
-Scommesse sportive locali
-(art. 35 cpv. 3 LGD)
-
-1 Gli importi massimi seguenti si applicano alle scommesse sportive locali:
-
-a.
-
-200 franchi per una singola posta;
-
-b.
-
-200 000 franchi per la somma totale delle poste per giorno di competizione.
-
-2 Il valore delle vincite ammonta almeno al 50 per cento della somma totale massima
-
-delle poste.
-3 Per organizzatore e luogo d’organizzazione, sono autorizzate scommesse sportive
-
-per al massimo 10 giorni all’anno. Le scommesse possono riguardare al massimo
-10 eventi sportivi al giorno.
-Art. 39
-
-Piccoli tornei di poker
-(art. 36 cpv. 3 LGD)
-
-1 Gli importi massimi seguenti si applicano ai piccoli tornei di poker:
-
-a.
-
-200 franchi per la posta di partenza;
-
-b.
-
-20 000 franchi per la somma totale delle poste di partenza.
-
-2 Gli importi massimi seguenti si applicano per giorno e luogo d’organizzazione di
-
-un torneo:
-a.
-
-300 franchi per la somma delle poste di partenza di un giocatore in tutti i
-tornei;
-13
-
-935.511
-b.
-
-Servizi
-
-30 000 franchi per la somma totale delle poste di partenza in tutti i tornei.
-
-3 Possono essere autorizzati al massimo quattro tornei di poker al giorno per lo
-
-stesso luogo d’organizzazione.
-4 Il numero minimo di partecipanti è fissato a dieci persone.
-5 Il torneo è concepito per una durata di almeno tre ore.
-6 L’organizzatore
-
-perde la sua buona reputazione ai sensi dell’articolo 33 capoverso 1 lettera a numero 2 LGD in particolare se svolge o tollera nei suoi locali
-giochi illegali.
-
-7 Se intende organizzare 12 o più piccoli tornei di poker all’anno nello stesso luogo,
-
-l’organizzatore allega alla richiesta un piano dove figurano le misure concrete attuate per lottare contro il gioco in denaro eccessivo e i giochi illegali nei suoi locali.
-Art. 40
-
-Tombole
-(art. 41 cpv. 3 LGD)
+###### Art. 40 Tombole (art. 41 cpv. 3 LGD)
 
 La somma totale massima delle poste per le tombole è fissata a 50 000 franchi.
 
-Capitolo 5:
-Svolgimento dei giochi da casinò e dei giochi di grande estensione
-Sezione 1: Disposizioni comuni
-Art. 41
+# Capitolo 5: Svolgimento dei giochi da casinò e dei giochi di grande estensione
 
-Piano di misure di sicurezza
-(art. 42 cpv. 3 LGD)
+## Sezione 1: Disposizioni comuni
 
-1 Il piano di misure di sicurezza della casa da gioco o dell’organizzatore di giochi di
+###### Art. 41 Piano di misure di sicurezza (art. 42 cpv. 3 LGD)
 
-grande estensione deve essere concepito in modo da limitare i rischi, prevenire gli
-errori e ottimizzare costantemente i processi.
-2 Nel piano di misure di sicurezza la casa da gioco o l’organizzatore di giochi di
+<sup>1</sup> Il piano di misure di sicurezza della casa da gioco o dell’organizzatore di giochi di grande estensione deve essere concepito in modo da limitare i rischi, prevenire gli errori e ottimizzare costantemente i processi.
 
-grande estensione definisce il modo in cui dà seguito ai suoi obblighi volti a garantire uno svolgimento sicuro e trasparente dei giochi nonché a combattere contro la
-criminalità e il riciclaggio di denaro, tenendo conto dei potenziali rischi delle offerte
-di gioco. Vi presenta in particolare le sue strutture organizzative, i suoi processi e i
-compiti delle persone responsabili.
-3 L’organizzatore di scommesse sportive definisce inoltre il modo in cui intende
+<sup>2</sup> Nel piano di misure di sicurezza la casa da gioco o l’organizzatore di giochi di grande estensione definisce il modo in cui dà seguito ai suoi obblighi volti a garantire uno svolgimento sicuro e trasparente dei giochi nonché a combattere contro la criminalità e il riciclaggio di denaro, tenendo conto dei potenziali rischi delle offerte di gioco. Vi presenta in particolare le sue strutture organizzative, i suoi processi e i compiti delle persone responsabili.
 
-attuare le prescrizioni volte a combattere la manipolazione di competizioni sportive.
-Art. 42
+<sup>3</sup> L’organizzatore di scommesse sportive definisce inoltre il modo in cui intende attuare le prescrizioni volte a combattere la manipolazione di competizioni sportive.
 
-Esclusione dal gioco
+###### Art. 42 Esclusione dal gioco
 
-1 Nel suo piano di misure di sicurezza la casa da gioco o l’organizzatore di giochi di
+<sup>1</sup> Nel suo piano di misure di sicurezza la casa da gioco o l’organizzatore di giochi di grande estensione stabilisce le modalità per escludere dal gioco le persone che perturbano lo svolgimento dei giochi mediante l’inganno o in altro modo.
 
-grande estensione stabilisce le modalità per escludere dal gioco le persone che
-perturbano lo svolgimento dei giochi mediante l’inganno o in altro modo.
-2 A tal fine può tenere un registro di queste persone e scambiare le informazioni ivi
+<sup>2</sup> A tal fine può tenere un registro di queste persone e scambiare le informazioni ivi contenute con altre case da gioco o con altri organizzatori di giochi di grande estensione.
 
-contenute con altre case da gioco o con altri organizzatori di giochi di grande estensione.
-14
+<sup>3</sup> I dati contenuti in tale registro sono cancellati quattro anni dopo il loro rilevamento.
 
-Giochi in denaro. O
+<sup>4</sup> Chiunque è iscritto in tale registro ne è informato e può contestare la sua iscrizione presso la casa da gioco o l’organizzatore di giochi di grande estensione.
 
-935.511
+###### Art. 43 Regole del gioco (art. 44 LGD)
 
-3 I dati contenuti in tale registro sono cancellati quattro anni dopo il loro rileva-
+<sup>1</sup> La casa da gioco o l’organizzatore di giochi di grande estensione mette a disposizione dei giocatori le regole del gioco o un riassunto delle regole del gioco per ogni tipo di gioco.
 
-mento.
-4 Chiunque è iscritto in tale registro ne è informato e può contestare la sua iscrizione
+<sup>2</sup> Le regole del gioco o un riassunto delle regole del gioco sono stilati in un linguaggio facilmente comprensibile e sono accessibili ai giocatori in modo agevole e immediato.
 
-presso la casa da gioco o l’organizzatore di giochi di grande estensione.
-Art. 43
+<sup>3</sup> Il DFGP fissa le indicazioni minime che devono figurare nelle regole dei giochi da casinò.
 
-Regole del gioco
-(art. 44 LGD)
+<sup>4</sup> La casa da gioco emana le regole di gioco applicabili ai giochi da tavolo offerti e le sottopone previamente alla CFCG per approvazione.
 
-1 La casa da gioco o l’organizzatore di giochi di grande estensione mette a disposi-
+###### Art. 44 Presentazione dei conti (art. 48 cpv. 2 LGD)
 
-zione dei giocatori le regole del gioco o un riassunto delle regole del gioco per ogni
-tipo di gioco.
-2 Le regole del gioco o un riassunto delle regole del gioco sono stilati in un linguag-
+La casa da gioco o l’organizzatore di lotterie e scommesse sportive allestisce il proprio conto annuo secondo le Raccomandazioni relative alla presentazione dei conti[^4] della Fondazione per le raccomandazioni relative alla presentazione dei conti.
 
-gio facilmente comprensibile e sono accessibili ai giocatori in modo agevole e
-immediato.
-3 Il DFGP fissa le indicazioni minime che devono figurare nelle regole dei giochi da
+###### Art. 45 Liquidità
 
-casinò.
-4 La casa da gioco emana le regole di gioco applicabili ai giochi da tavolo offerti e le
+La casa da gioco o l’organizzatore di giochi di grande estensione stabilisce la propria liquidità in base ai rischi ai quali si espone in funzione delle poste accettate e dei giochi proposti.
 
-sottopone previamente alla CFCG per approvazione.
-Art. 44
+###### Art. 46 Trattamento dei dati (art. 51 LGD)
 
-Presentazione dei conti
-(art. 48 cpv. 2 LGD)
+<sup>1</sup>
 
-La casa da gioco o l’organizzatore di lotterie e scommesse sportive allestisce il
-proprio conto annuo secondo le Raccomandazioni relative alla presentazione dei
-conti4 della Fondazione per le raccomandazioni relative alla presentazione dei conti.
-Art. 45
+Per adempiere i propri obblighi legali, in particolare in materia di protezione dei giocatori dal gioco in denaro eccessivo e di lotta contro la criminalità e il riciclaggio di denaro, la casa da gioco o l’organizzatore di giochi di grande estensione tratta i dati seguenti:
 
-Liquidità
+- a. i dati rilevati al momento dell’entrata in una casa da gioco e della registrazione in linea dei giocatori;
+- b. i dati sul comportamento di gioco e sulle transazioni finanziarie dei giocatori;
+- c. i dati concernenti la situazione personale, professionale e finanziaria dei giocatori;
+- d. i dati concernenti l’esclusione dei giocatori.
 
-La casa da gioco o l’organizzatore di giochi di grande estensione stabilisce la propria
-liquidità in base ai rischi ai quali si espone in funzione delle poste accettate e dei
-giochi proposti.
-Art. 46
+<sup>2</sup> La casa da gioco o l’organizzatore di giochi di grande estensione possono comunicare tali dati all’autorità di vigilanza.
 
-Trattamento dei dati
-(art. 51 LGD)
+## Sezione 2: Svolgimento in linea dei giochi da casinò e dei giochi di grande estensione
 
-1 Per adempiere i propri obblighi legali, in particolare in materia di protezione dei
+###### Art. 47 Apertura del conto giocatore
 
-giocatori dal gioco in denaro eccessivo e di lotta contro la criminalità e il riciclaggio
-di denaro, la casa da gioco o l’organizzatore di giochi di grande estensione tratta i
-dati seguenti:
+<sup>1</sup> L’accesso a un’offerta di gioco in denaro in linea presuppone l’esistenza di un conto giocatore presso l’organizzatore.
 
-4
+<sup>2</sup> L’organizzatore apre soltanto un conto per giocatore.
 
-a.
+<sup>3</sup>
 
-i dati rilevati al momento dell’entrata in una casa da gioco e della registrazione in linea dei giocatori;
+L’organizzatore apre il conto giocatore soltanto se il giocatore:
 
-b.
+- a. è maggiorenne;
+- b. ha il domicilio o la dimora abituale in Svizzera;
+- c. non è escluso dal gioco (art. 80 LGD);
+- d. non sottostà al divieto di gioco (art. 52 LGD), se l’organizzatore è una casa da gioco.
 
-i dati sul comportamento di gioco e sulle transazioni finanziarie dei giocatori;
+###### Art. 48 Indicazioni minime richieste per l’apertura del conto giocatore
 
-www.fer.ch. Cfr. O del 21 nov. 2012 sulle norme contabili riconosciute (RS 221.432).
+Per aprire un conto giocatore, il giocatore fornisce all’organizzatore almeno le informazioni seguenti:
 
-15
+- a. cognome, nome;
+- b. data di nascita;
+- c. indirizzo di domicilio o di dimora.
 
-935.511
+###### Art. 49 Verifica dell’identità
 
-Servizi
+<sup>1</sup> L’organizzatore apre il conto giocatore dopo aver verificato che le informazioni fornite dal giocatore sono conformi alla realtà e i requisiti di cui all’articolo 47 capoversi 2 e 3 sono soddisfatti.
 
-c.
+<sup>2</sup>
 
-i dati concernenti la situazione personale, professionale e finanziaria dei giocatori;
+La prova dell’identità può essere fornita mediante:
 
-d.
+- a. la copia di un documento ufficiale;
+- b. un’identità elettronica; o
+- c. qualsiasi altro mezzo equivalente autorizzato dall’autorità di vigilanza competente.
 
-i dati concernenti l’esclusione dei giocatori.
+###### Art. 50 Gestione del conto giocatore
 
-2 La casa da gioco o l’organizzatore di giochi di grande estensione possono comuni-
+<sup>1</sup> Il conto giocatore è alimentato dai versamenti del giocatore, dalle sue vincite e dai crediti di gioco gratuiti offerti dall’organizzatore. Le poste del giocatore sono prelevate dal conto giocatore.
 
-care tali dati all’autorità di vigilanza.
+<sup>2</sup> Le vincite e gli averi depositati sul conto giocatore possono essere trasferiti unicamente su un conto di pagamento intestato al titolare del conto giocatore.
 
-Sezione 2:
-Svolgimento in linea dei giochi da casinò e dei giochi di grande
-estensione
-Art. 47
+<sup>3</sup> Il giocatore può in ogni momento chiedere che l’insieme o parte del saldo attivo del suo conto giocatore sia trasferito sul suo conto di pagamento. I crediti di gioco gratuiti offerti dall’organizzatore non sono parte del saldo attivo.
 
-Apertura del conto giocatore
+###### Art. 51 Chiusura del conto giocatore
 
-1 L’accesso a un’offerta di gioco in denaro in linea presuppone l’esistenza di un
+<sup>1</sup>
 
-conto giocatore presso l’organizzatore.
-2 L’organizzatore apre soltanto un conto per giocatore.
-3 L’organizzatore apre il conto giocatore soltanto se il giocatore:
+L’organizzatore chiude il conto giocatore se:
 
-a.
+- a. il giocatore lo chiede;
+- b. egli constata che il giocatore non adempie più le condizioni di cui all’articolo 47 capoverso 3; o
+- c. il conto giocatore è rimasto inattivo per più di due anni.
 
-è maggiorenne;
+<sup>2</sup> Un eventuale saldo attivo è versato su un conto di pagamento intestato al titolare del conto giocatore.
 
-b.
+<sup>3</sup> Se le indicazioni relative al conto fornite dal giocatore non sono corrette e, nonostante un onere ragionevole e proporzionato all’importo in questione, l’organizzatore non riesce a contattare il giocatore, tiene per due anni il saldo a disposizione del giocatore. Trascorso tale termine, tale saldo è versato nel fondo di compensazione AVS, se si tratta di una casa da gioco, o messo a disposizione per scopi d’utilità pubblica, se si tratta di un organizzatore di giochi di grande estensione.
 
-ha il domicilio o la dimora abituale in Svizzera;
+<sup>4</sup> L’organizzatore informa i giocatori in modo trasparente in merito alle conseguenze di indicazioni non valide e di un’inattività prolungata del conto giocatore.
 
-c.
+###### Art. 52 Apertura provvisoria di un conto giocatore
 
-non è escluso dal gioco (art. 80 LGD);
+<sup>1</sup>
 
-d.
+L’organizzatore può aprire provvisoriamente un conto giocatore se:
 
-non sottostà al divieto di gioco (art. 52 LGD), se l’organizzatore è una casa
-da gioco.
+- a. ha ricevuto le informazioni di cui all’articolo 48;
+- b. ha constatato, fondandosi sulle indicazioni fornite dal giocatore, che le condizioni di cui all’articolo 47 capoverso 3 sono soddisfatte;
+- c. ha accertato che il giocatore non figura nel registro dei giocatori esclusi;
+- d. non vi è alcun indizio concreto che le informazioni fornite dal giocatore non siano conformi alla realtà.
 
-Art. 48
+<sup>2</sup> Al più tardi un mese dopo l’apertura provvisoria, l’organizzatore verifica l’identità del giocatore conformemente all’articolo 49. Se il giocatore soddisfa le condizioni di cui all’articolo 47 capoverso 3, il conto giocatore è aperto definitivamente.
 
-Indicazioni minime richieste per l’apertura del conto giocatore
+<sup>3</sup> Fintanto che il conto giocatore non è aperto definitivamente, il giocatore non può versarvi più di 1000 franchi né può riscuotere le sue vincite.
 
-Per aprire un conto giocatore, il giocatore fornisce all’organizzatore almeno le
-informazioni seguenti:
-a.
+<sup>4</sup> Se l’organizzatore constata che il giocatore non soddisfa le condizioni di cui all’articolo 47 capoverso 3, l’eventuale saldo attivo è versato su un conto di pagamento intestato al titolare del conto giocatore; è versata al massimo la somma degli importi versati dal giocatore. Un’eventuale eccedenza è versata nel fondo di compensazione AVS, se si tratta di una casa da gioco, o messa a disposizione per scopi d’utilità pubblica, se si tratta di un organizzatore di giochi di grande estensione.
 
-cognome, nome;
+## Sezione 3: Svolgimento di giochi da casinò
 
-b.
+###### Art. 53 Sorveglianza all’interno delle case da gioco terrestri
 
-data di nascita;
+La casa da gioco terrestre garantisce in ogni momento la sorveglianza del settore di gioco, in particolare dei tavoli da gioco e dei giochi in denaro automatizzati, al fine di impedire o individuare precocemente le azioni e le operazioni vietate.
 
-c.
+###### Art. 54 Poste massime relative ai giochi in denaro automatizzati (art. 6 cpv. 2 LGD)
 
-indirizzo di domicilio o di dimora.
+<sup>1</sup> La posta massima per i giochi in denaro automatizzati nelle case da gioco terrestri con una concessione B è limitata a 25 franchi per gioco.
 
-Art. 49
+<sup>2</sup> La posta massima secondo il capoverso 1 non si applica ai giochi da tavolo automatizzati, a condizione che il ritmo di gioco corrisponda a quello di un gioco da tavolo reale.
 
-Verifica dell’identità
+###### Art. 55 Garanzia del jackpot
 
-1 L’organizzatore apre il conto giocatore dopo aver verificato che le informazioni
+<sup>1</sup> Se gestisce un jackpot, prima della messa in esercizio, la casa da gioco garantisce di poter pagare o versare la somma del jackpot al vincitore al più tardi cinque giorni lavorativi dopo la vincita.
 
-fornite dal giocatore sono conformi alla realtà e i requisiti di cui all’articolo 47
-capoversi 2 e 3 sono soddisfatti.
-2 La prova dell’identità può essere fornita mediante:
+<sup>2</sup> La presente disposizione vale anche nel caso in cui i jackpot di diverse case da gioco sono collegati.
 
-16
+<sup>3</sup> La vincita è pagata dalla casa da gioco nella quale il jackpot è stato attivato.
 
-a.
+###### Art. 56 Controllo dell’identità all’entrata in una casa da gioco terrestre (art. 54 LGD)
 
-la copia di un documento ufficiale;
+<sup>1</sup> Prima di consentire l’accesso di una persona, la casa da gioco terrestre ne controlla l’identità in base a un documento d’identità ufficiale valido. Verifica che la persona in questione non sia oggetto di un divieto di gioco ai sensi dell’articolo 52 LGD.
 
-b.
+<sup>2</sup> La CFCG può autorizzare altri mezzi d’identificazione, sempre che consentano un’identificazione univoca della persona.
 
-un’identità elettronica; o
+###### Art. 57 Sistema di videosorveglianza
 
-c.
+<sup>1</sup> Ogni casa da gioco terrestre è dotata di un sistema di videosorveglianza da essa gestito.
 
-qualsiasi altro mezzo equivalente autorizzato dall’autorità di vigilanza competente.
+<sup>2</sup> Garantisce che abbiano accesso alle videoregistrazioni unicamente le persone che ne necessitano per adempire i loro compiti.
 
-Giochi in denaro. O
+<sup>3</sup> Le videoregistrazioni sono memorizzate in forma appropriata e conservate in un luogo sicuro per almeno quattro settimane.
 
-Art. 50
+<sup>4</sup> La casa da gioco informa la CFCG in caso di disfunzioni del sistema di videosorveglianza se, a causa del guasto, non è più possibile garantire la sorveglianza dei giochi.
 
-935.511
+<sup>5</sup> I reati o le irregolarità di gioco osservate e registrate sono iscritte in un verbale. La casa da gioco ne informa la CFCG.
 
-Gestione del conto giocatore
+<sup>6</sup> La CFCG decide sull’ulteriore utilizzazione dei dati registrati per i casi di cui al capoverso 5. Prima di tale decisione, non è consentito né cancellare né distruggere le registrazioni.
 
-1 Il conto giocatore è alimentato dai versamenti del giocatore, dalle sue vincite e dai
+<sup>7</sup> Il DFGP emana altre disposizioni sui requisiti relativi al sistema di videosorveglianza e al suo esercizio.
 
-crediti di gioco gratuiti offerti dall’organizzatore. Le poste del giocatore sono prelevate dal conto giocatore.
-2 Le vincite e gli averi depositati sul conto giocatore possono essere trasferiti unica-
+###### Art. 58 Ulteriore sorveglianza tecnica dei giochi da tavolo
 
-mente su un conto di pagamento intestato al titolare del conto giocatore.
-3 Il giocatore può in ogni momento chiedere che l’insieme o parte del saldo attivo
+<sup>1</sup> La casa da gioco terrestre sorveglia i giochi da tavolo con un ulteriore sistema tecnico, se la sicurezza o la trasparenza dell’esercizio dei giochi è a rischio.
 
-del suo conto giocatore sia trasferito sul suo conto di pagamento. I crediti di gioco
-gratuiti offerti dall’organizzatore non sono parte del saldo attivo.
-Art. 51
+<sup>2</sup> La CFCG può ordinare l’installazione di tale sistema.
 
-Chiusura del conto giocatore
+###### Art. 59 Sistema elettronico di conteggio e di controllo (art. 42 LGD)
 
-1 L’organizzatore chiude il conto giocatore se:
+<sup>1</sup> La casa da gioco terrestre è dotata di un sistema elettronico di conteggio e di controllo (SECC).
 
-a.
+<sup>2</sup>
 
-il giocatore lo chiede;
+I dati registrati nel SECC consentono di:
 
-b.
+- a. determinare il prodotto lordo dei giochi per giorno, mese e anno;
+- b. tracciare le transazioni finanziarie;
+- c. controllare la sicurezza e la trasparenza del gioco.
 
-egli constata che il giocatore non adempie più le condizioni di cui all’articolo 47 capoverso 3; o
+<sup>3</sup>
 
-c.
+Sono collegati al SECC:
 
-il conto giocatore è rimasto inattivo per più di due anni.
+- a. i giochi da casinò e di destrezza automatizzati;
+- b. i jackpot, salvo se essi soddisfano in altro modo i requisiti di cui al capoverso 2.
 
-2 Un eventuale saldo attivo è versato su un conto di pagamento intestato al titolare
+<sup>4</sup> Il DFGP stabilisce i dati da registrare nel SECC.
 
-del conto giocatore.
-3 Se le indicazioni relative al conto fornite dal giocatore non sono corrette e, nono-
+<sup>5</sup> Prima della messa in esercizio e prima di qualsivoglia modifica del SECC, la casa da gioco trasmette alla CFCG un certificato o un’attestazione di un organismo di valutazione della conformità accreditato, da cui risulta la conformità del sistema alle prescrizioni legali.
 
-stante un onere ragionevole e proporzionato all’importo in questione, l’organizzatore
-non riesce a contattare il giocatore, tiene per due anni il saldo a disposizione del
-giocatore. Trascorso tale termine, tale saldo è versato nel fondo di compensazione
-AVS, se si tratta di una casa da gioco, o messo a disposizione per scopi d’utilità
-pubblica, se si tratta di un organizzatore di giochi di grande estensione.
-4 L’organizzatore informa i giocatori in modo trasparente in merito alle conseguenze
+###### Art. 60 Sistema di registrazione dei dati (art. 42 LGD)
 
-di indicazioni non valide e di un’inattività prolungata del conto giocatore.
-Art. 52
+<sup>1</sup> La casa da gioco che propone giochi in linea è dotata di un sistema di registrazione dei dati (SRD) situato in Svizzera.
 
-Apertura provvisoria di un conto giocatore
+<sup>2</sup>
 
-1 L’organizzatore può aprire provvisoriamente un conto giocatore se:
+La casa da gioco registra nel SRD i dati che la CFCG necessita per:
 
-a.
+- a. verificare la determinazione del prodotto lordo dei giochi e l’insieme delle transazioni finanziarie;
+- b. controllare la sicurezza e la trasparenza del gioco;
+- c. sorvegliare l’attuazione del piano di misure sociali;
+- d. sorvegliare il rispetto degli obblighi di diligenza in materia di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
 
-ha ricevuto le informazioni di cui all’articolo 48;
+<sup>3</sup> Il DFGP stabilisce i dati da registrare nel SRD.
 
-b.
+<sup>4</sup> Il SRD va protetto da accessi non autorizzati. Ogni modifica successiva dei dati conservati deve poter essere individuata.
 
-ha constatato, fondandosi sulle indicazioni fornite dal giocatore, che le condizioni di cui all’articolo 47 capoverso 3 sono soddisfatte;
+<sup>5</sup> Prima della messa in esercizio e prima di qualsivoglia modifica del SRD, la casa da gioco trasmette alla CFCG un certificato o un’attestazione di un organismo di valutazione della conformità accreditato, da cui risulta la conformità del sistema alle prescrizioni legali.
 
-c.
+###### Art. 61 Conservazione dei dati registrati nel SECC e nel SRD
 
-ha accertato che il giocatore non figura nel registro dei giocatori esclusi;
+<sup>1</sup> I dati necessari per determinare il prodotto lordo dei giochi, in particolare i conteggi dei tavoli da gioco e i dati registrati nel SECC, sono conservati in una forma appropriata in un luogo sicuro per almeno cinque anni a partire dal versamento della tassa sulle case da gioco.
 
-d.
+<sup>2</sup> I dati registrati nel SRD devono essere disponibili in linea su richiesta della CFCG per almeno cinque anni a partire dal versamento della tassa sulle case da gioco.
 
-non vi è alcun indizio concreto che le informazioni fornite dal giocatore non
-siano conformi alla realtà.
+###### Art. 62 Organismo di valutazione della conformità accreditato
 
-2 Al più tardi un mese dopo l’apertura provvisoria, l’organizzatore verifica l’identità
+<sup>1</sup> I certificati o le attestazioni di cui agli articoli 59 e 60 sono rilasciati da un organismo di valutazione della conformità accreditato secondo le norme SN EN ISO/IEC 17025 e SN EN ISO/IEC 17020 conformemente all’ordinanza del 17 giugno 1996[^5] sull’accreditamento e sulla designazione specificamente per l’ambito disciplinato dalla presente ordinanza oppure da un organismo che dispone di un accreditamento estero equivalente.
 
-del giocatore conformemente all’articolo 49. Se il giocatore soddisfa le condizioni di
-cui all’articolo 47 capoverso 3, il conto giocatore è aperto definitivamente.
-3 Fintanto che il conto giocatore non è aperto definitivamente, il giocatore non può
+<sup>2</sup> La CFCG pubblica l’elenco degli organismi accreditati.
 
-versarvi più di 1000 franchi né può riscuotere le sue vincite.
-17
+###### Art. 63 Procedura d’esame
 
-935.511
+La CFCG emana direttive sulla procedura d’esame e sul contenuto del rapporto d’esame per i giochi terrestri e i giochi in linea.
 
-Servizi
+###### Art. 64 Obbligo di comunicazione
 
-4 Se
+<sup>1</sup>
 
-l’organizzatore constata che il giocatore non soddisfa le condizioni di cui
-all’articolo 47 capoverso 3, l’eventuale saldo attivo è versato su un conto di pagamento intestato al titolare del conto giocatore; è versata al massimo la somma degli
-importi versati dal giocatore. Un’eventuale eccedenza è versata nel fondo di compensazione AVS, se si tratta di una casa da gioco, o messa a disposizione per scopi
-d’utilità pubblica, se si tratta di un organizzatore di giochi di grande estensione.
+La casa da gioco comunica senza indugio alla CFCG:
 
-Sezione 3: Svolgimento di giochi da casinò
-Art. 53
+- a. ogni fatto insolito individuato in uno dei giochi collegati;
+- b. un guasto o una disfunzione significativa del SECC o del SRD.
 
-Sorveglianza all’interno delle case da gioco terrestri
+<sup>2</sup> La CFCG decide sull’ulteriore modo di procedere e sull’ulteriore utilizzazione dei dati riguardanti un incidente. Prima di tale decisione i dati non possono essere né cancellati né distrutti.
 
-La casa da gioco terrestre garantisce in ogni momento la sorveglianza del settore di
-gioco, in particolare dei tavoli da gioco e dei giochi in denaro automatizzati, al fine
-di impedire o individuare precocemente le azioni e le operazioni vietate.
-Art. 54
+###### Art. 65 Sicurezza informatica dei giochi in linea
 
-Poste massime relative ai giochi in denaro automatizzati
-(art. 6 cpv. 2 LGD)
+<sup>1</sup> La gestione della sicurezza informatica della casa da gioco che propone giochi in linea deve essere certificata secondo la norma ISO/IEC 27001 o assicurata da garanzie di sicurezza equivalenti.
 
-1 La posta massima per i giochi in denaro automatizzati nelle case da gioco terrestri
+<sup>2</sup> La casa da gioco può procurarsi giochi in linea soltanto da fornitori che adempiono i requisiti di cui al capoverso 1.
 
-con una concessione B è limitata a 25 franchi per gioco.
-2 La posta massima secondo il capoverso 1 non si applica ai giochi da tavolo auto-
+###### Art. 66 Altri requisiti
 
-matizzati, a condizione che il ritmo di gioco corrisponda a quello di un gioco da
-tavolo reale.
-Art. 55
+<sup>1</sup>
 
-Garanzia del jackpot
+Il DFGP può emanare altre disposizioni sui requisiti relativi:
 
-1 Se gestisce un jackpot, prima della messa in esercizio, la casa da gioco garantisce
+- a. al SECC e al SRD;
+- b. al loro esercizio e alla loro interconnessione.
 
-di poter pagare o versare la somma del jackpot al vincitore al più tardi cinque giorni
-lavorativi dopo la vincita.
-2 La presente disposizione vale anche nel caso in cui i jackpot di diverse case da
+<sup>2</sup> Può emanare prescrizioni sull’interconnessione di jackpot.
 
-gioco sono collegati.
-3 La vincita è pagata dalla casa da gioco nella quale il jackpot è stato attivato.
+###### Art. 67 Conto d’esercizio separato per lo svolgimento dei giochi da casinò in linea
 
-Art. 56
+La casa da gioco tiene un conto d’esercizio separato per lo svolgimento dei giochi da casinò in linea.
 
-Controllo dell’identità all’entrata in una casa da gioco terrestre
-(art. 54 LGD)
+###### Art. 68 Conto d’esercizio separato per gli esercizi annessi
 
-1 Prima di consentire l’accesso di una persona, la casa da gioco terrestre ne controlla
+La casa da gioco tiene un conto d’esercizio separato per ciascuno dei suoi esercizi annessi.
 
-l’identità in base a un documento d’identità ufficiale valido. Verifica che la persona
-in questione non sia oggetto di un divieto di gioco ai sensi dell’articolo 52 LGD.
-2 La CFCG può autorizzare altri mezzi d’identificazione, sempre che consentano
+###### Art. 69 Rapporto esplicativo relativo alla revisione
 
-un’identificazione univoca della persona.
-Art. 57
+<sup>1</sup> L’ufficio di revisione esegue su mandato della CFCG lavori regolamentari di audit presso le case da gioco previsti dal diritto in materia di vigilanza e trasmette annualmente alla CFCG un rapporto esplicativo.
 
-Sistema di videosorveglianza
+<sup>2</sup> La CFCG può definire le esigenze minime che il rapporto deve soddisfare.
 
-1 Ogni casa da gioco terrestre è dotata di un sistema di videosorveglianza da essa
+###### Art. 70 Utilizzo degli importi versati nel jackpot in caso di sospensione dell’esercizio
 
-gestito.
-18
+<sup>1</sup> Se una casa da gioco sospende, per più di sei mesi o definitivamente, il suo esercizio o l’esercizio di un jackpot che non è interconnesso con varie case da gioco, gli importi dei giocatori versati nel jackpot sono dedotti dal prodotto lordo dei giochi e versati nel fondo di compensazione AVS.
 
-Giochi in denaro. O
+<sup>2</sup> Se una casa da gioco partecipante a un jackpot interconnesso sospende il suo esercizio o l’esercizio del jackpot interconnesso, gli importi da essa versati restano nel jackpot.
 
-935.511
+<sup>3</sup> Se le case da gioco partecipanti a un jackpot interconnesso sospendono, per più di sei mesi o definitivamente, il loro esercizio o l’esercizio del jackpot, l’importo del jackpot è versato nel fondo di compensazione AVS.
 
-2 Garantisce che abbiano accesso alle videoregistrazioni unicamente le persone che
+## Sezione 4: Svolgimento di giochi di grande estensione
 
-ne necessitano per adempire i loro compiti.
-3 Le videoregistrazioni sono memorizzate in forma appropriata e conservate in un
+###### Art. 71 Giochi di grande estensione automatizzati (art. 61 LGD)
 
-luogo sicuro per almeno quattro settimane.
-4 La casa da gioco informa la CFCG in caso di disfunzioni del sistema di videosor-
+<sup>1</sup>
 
-veglianza se, a causa del guasto, non è più possibile garantire la sorveglianza dei
-giochi.
-5 I reati o le irregolarità di gioco osservate e registrate sono iscritte in un verbale. La
+Gli organizzatori possono installare apparecchi automatici per giochi di grande estensione soltanto:
 
-casa da gioco ne informa la CFCG.
-6 La CFCG decide sull’ulteriore utilizzazione dei dati registrati per i casi di cui al
+- a. nelle case da gioco, che nei propri locali propongono giochi di destrezza o scommesse sportive o lotterie di terzi;
+- b. in luoghi accessibili al pubblico con offerte a pagamento di ristorazione o d’intrattenimento; o
+- c. nelle sale da gioco destinate allo svolgimento di giochi di destrezza automatizzati.
 
-capoverso 5. Prima di tale decisione, non è consentito né cancellare né distruggere le
-registrazioni.
-7 Il DFGP emana altre disposizioni sui requisiti relativi al sistema di videosorveglianza e al suo esercizio.
+<sup>2</sup> Gli apparecchi destinati a procurarsi un biglietto di lotteria, a partecipare a un gioco che non si svolge sull’apparecchio stesso oppure a constatare o incassare una vincita (apparecchi a libero servizio) non sono considerati apparecchi automatici per giochi di grande estensione.
 
-Art. 58
+<sup>3</sup> Non è consentito installare apparecchi automatici per giochi di grande estensione in luoghi particolarmente a rischio dal profilo della protezione sociale, in particolare nelle immediate vicinanze di scuole o centri giovanili.
 
-Ulteriore sorveglianza tecnica dei giochi da tavolo
+<sup>4</sup>
 
-1 La casa da gioco terrestre sorveglia i giochi da tavolo con un ulteriore sistema
+Per ogni luogo di cui al capoverso 1 lettera b è ammesso il seguente numero di apparecchi automatici per giochi di grande estensione:
 
-tecnico, se la sicurezza o la trasparenza dell’esercizio dei giochi è a rischio.
-2 La CFCG può ordinare l’installazione di tale sistema.
+- a. due apparecchi automatici per giochi di grande estensione in cui la vincita dipende completamente o principalmente dall’abilità del giocatore (apparecchi automatici per giochi di destrezza);
+- b. due apparecchi automatici per giochi di grande estensione che non rientrano tra quelli della lettera a.
 
-Art. 59
+<sup>5</sup> Nelle sale da gioco di cui al capoverso 1 lettera c possono essere installati soltanto apparecchi automatici per giochi di destrezza.
 
-Sistema elettronico di conteggio e di controllo
-(art. 42 LGD)
+<sup>6</sup> Per ogni sala da gioco di cui al capoverso 1 lettera c sono ammessi al massimo 20 apparecchi automatici per giochi di destrezza. I Cantoni possono stabilire nelle loro legislazioni un numero inferiore.
 
-1 La casa da gioco terrestre è dotata di un sistema elettronico di conteggio e di con-
+<sup>7</sup>
 
-trollo (SECC).
-2 I dati registrati nel SECC consentono di:
+Le limitazioni di cui al presente articolo non si applicano agli apparecchi automatici per giochi di destrezza che soddisfano i requisiti seguenti:
 
-a.
+- a. la posta massima è di cinque franchi;
+- b. la vincita è costituita da premi in natura di scarso valore;
+- c. la vincita massima corrisponde al massimo a 20 volte la posta;
+- d. un’unità di gioco dura almeno 25 secondi.
 
-determinare il prodotto lordo dei giochi per giorno, mese e anno;
+###### Art. 72 Obblighi d’informazione
 
-b.
+<sup>1</sup> Gli organizzatori indicano sui loro apparecchi automatici per giochi di grande estensione che l’apparecchio è autorizzato.
 
-tracciare le transazioni finanziarie;
+<sup>2</sup> Comunicano all’Autorità intercantonale le ubicazioni dei loro apparecchi automatici per giochi di grande estensione e i nominativi delle persone responsabili dei locali di cui all’articolo 71 capoverso 1. Comunicano inoltre ogni installazione, rimozione e sostituzione di apparecchi automatici per giochi di grande estensione.
 
-c.
+<sup>3</sup> Le persone responsabili dei locali in cui sono installati apparecchi automatici per giochi di grande estensione forniscono all’Autorità intercantonale tutte le informazioni di cui necessita per adempiere i suoi compiti.
 
-controllare la sicurezza e la trasparenza del gioco.
+###### Art. 73 Trasmissione da parte dell’Autorità intercantonale di dati concernenti la manipolazione di competizioni sportive (art. 64 e 65 LGD)
 
-3 Sono collegati al SECC:
+<sup>1</sup>
 
-a.
+In quanto sia necessario per lottare e perseguire la manipolazione di una competizione sportiva, l’Autorità intercantonale può trasmettere dati, inclusi dati personali degni di particolare protezione:
 
-i giochi da casinò e di destrezza automatizzati;
+- a. a livello nazionale: alle organizzazioni e autorità di cui all’articolo 64 capoversi 2 e 3 LGD;
+- b. a livello internazionale: agli organismi che all’estero fungono da piattaforma nazionale o che svolgono compiti equiparabili.
 
-b.
+<sup>2</sup>
 
-i jackpot, salvo se essi soddisfano in altro modo i requisiti di cui al capoverso 2.
+Possono essere trasmessi dati concernenti:
 
-4 Il DFGP stabilisce i dati da registrare nel SECC.
-5 Prima della messa in esercizio e prima di qualsivoglia modifica del SECC, la casa
+- a. i giocatori;
+- b. gli organizzatori di scommesse sportive;
+- c. i partecipanti alle competizioni sportive e i loro assistenti;
+- d. le altre persone fisiche o giuridiche che partecipano all’organizzazione, allo svolgimento o alla sorveglianza di eventi sportivi.
 
-da gioco trasmette alla CFCG un certificato o un’attestazione di un organismo di
-valutazione della conformità accreditato, da cui risulta la conformità del sistema alle
-prescrizioni legali.
+<sup>3</sup> L’Autorità intercantonale può trasmettere dati alle organizzazioni con sede all’estero soltanto se la legislazione dello Stato di sede dell’organizzazione garantisce una protezione dei dati adeguata ai sensi dell’articolo 6 della legge federale del 19 giugno 1992[^6] sulla protezione dei dati.
 
-19
+###### Art. 74 Trasmissione all’Autorità intercantonale di dati concernenti la manipolazione di competizioni sportive
 
-935.511
-Art. 60
+In quanto sia necessario per lottare e perseguire la manipolazione di una competizione sportiva, le organizzazioni e le autorità di cui all’articolo 73 capoverso 1 lettera a trasmettono all’Autorità intercantonale i dati di cui all’articolo 73 capoverso 2.
 
-Servizi
+###### Art. 75 Trasmissione da parte delle autorità di perseguimento penale di dati concernenti la manipolazione di competizioni sportive (art. 25c LPSpo)
 
-Sistema di registrazione dei dati
-(art. 42 LGD)
+<sup>1</sup>
 
-1 La casa da gioco che propone giochi in linea è dotata di un sistema di registrazione
+Le autorità di perseguimento penale e giudiziarie competenti per le infrazioni di cui all’articolo 25*a* della legge del 17 giugno 2011[^7] sulla promozione dello sport trasmettono all’Autorità intercantonale le informazioni seguenti:
 
-dei dati (SRD) situato in Svizzera.
-2 La casa da gioco registra nel SRD i dati che la CFCG necessita per:
+- a. le indicazioni concernenti l’imputato;
+- b. il motivo per cui è stata avviata l’inchiesta penale;
+- c. i verbali degli interrogatori;
+- d. le indicazioni idonee a prevenire future manipolazioni di competizioni sportive.
 
-a.
+<sup>2</sup> Se rischia di compromettere il perseguimento penale, la trasmissione delle informazioni è effettuata soltanto dopo la chiusura del procedimento.
 
-verificare la determinazione del prodotto lordo dei giochi e l’insieme delle
-transazioni finanziarie;
+# Capitolo 6: Protezione dei giocatori dal gioco in denaro eccessivo
 
-b.
+## Sezione 1: Disposizioni generali
 
-controllare la sicurezza e la trasparenza del gioco;
+###### Art. 76 Pubblicità indiretta (art. 74 LGD)
 
-c.
+La pubblicità per giochi che non richiedono una posta o non implicano il versamento di vincite soggiace alle limitazioni e ai divieti di cui all’articolo 74 LGD, se:
 
-sorvegliare l’attuazione del piano di misure sociali;
+- a. i giochi sono proposti da un organizzatore la cui offerta principale è costituita da giochi in denaro;
+- b. vi è un nesso chiaro per il giocatore tra i giochi senza posta o senza vincita e i giochi in denaro del medesimo organizzatore.
 
-d.
+###### Art. 77 Divieto di pubblicità (art. 74 LGD)
 
-sorvegliare il rispetto degli obblighi di diligenza in materia di lotta contro il
-riciclaggio di denaro e il finanziamento del terrorismo.
+<sup>1</sup>
 
-3 Il DFGP stabilisce i dati da registrare nel SRD.
-4 Il SRD va protetto da accessi non autorizzati. Ogni modifica successiva dei dati
+Sono considerati ingannevoli in particolare i messaggi pubblicitari che forniscono informazioni distorte su probabilità di vincita o su vincite possibili oppure danno l’impressione che:
 
-conservati deve poter essere individuata.
-5 Prima della messa in esercizio e prima di qualsivoglia modifica del SRD, la casa da
+- a. le conoscenze, le capacità, l’abilità o altre caratteristiche del giocatore influiscano sulle probabilità di vincita, quando invece non è il caso per il tipo di gioco in questione;
+- b. le probabilità di vincita aumentino con la durata o la frequenza del gioco;
+- c. i giochi in denaro siano un mezzo idoneo per risolvere problemi finanziari o personali;
+- d. la partecipazione ai giochi in denaro costituisca un’alternativa all’esercizio di un’attività lavorativa;
+- e. un’accresciuta partecipazione ai giochi in denaro sia un mezzo idoneo per compensare perdite subite precedentemente.
 
-gioco trasmette alla CFCG un certificato o un’attestazione di un organismo di valutazione della conformità accreditato, da cui risulta la conformità del sistema alle
-prescrizioni legali.
-Art. 61
+<sup>2</sup>
 
-Conservazione dei dati registrati nel SECC e nel SRD
+Sono considerate importune in particolare:
 
-1 I dati necessari per determinare il prodotto lordo dei giochi, in particolare i con-
+- a. le attività di vendita per telefono;
+- b. le attività di vendita nei locali d’abitazione o nelle loro immediate vicinanze, nei mezzi di trasporto pubblico nonché a eventi promozionali collegati a un’escursione o a un’analoga occasione;
+- c. la pubblicità inviata a titolo personale per via elettronica senza possibilità di rifiutarla o di disdirla;
+- d. la pubblicità per mezzo di notifiche automatiche (*push*) basate sulla geolocalizzazione di un apparecchio mobile del giocatore o altre forme di pubblicità inviate a titolo personale per via elettronica e basate sulla geolocalizzazione.
 
-teggi dei tavoli da gioco e i dati registrati nel SECC, sono conservati in una forma
-appropriata in un luogo sicuro per almeno cinque anni a partire dal versamento della
-tassa sulle case da gioco.
-2 I dati registrati nel SRD devono essere disponibili in linea su richiesta della CFCG
+<sup>3</sup> La possibilità di rifiuto o di disdetta di cui al capoverso 2 lettera c dev’essere offerta senza ostacoli tecnici inutili né limitazioni della partecipazione al gioco e comunicata in forma adeguata.
 
-per almeno cinque anni a partire dal versamento della tassa sulle case da gioco.
-Art. 62
+<sup>4</sup> È vietata qualsiasi connessione tra offerta di gioco e pubblicità per gli istituti di credito.
 
-Organismo di valutazione della conformità accreditato
+###### Art. 78 Versioni di prova per giochi in linea (art. 74 e 75 LGD)
 
-1 I certificati o le attestazioni di cui agli articoli 59 e 60 sono rilasciati da un orga-
+Se un organizzatore di giochi in denaro in linea propone parallelamente, a fini pubblicitari, dei giochi di dimostrazione che si presentano in una forma identica a un gioco in denaro ma per il quale non è richiesta alcuna posta, le caratteristiche del gioco, in particolare la quota di restituzione simulata, devono essere identiche a quelle del relativo gioco in denaro.
 
-nismo di valutazione della conformità accreditato secondo le norme SN EN
-ISO/IEC 17025 e SN EN ISO/IEC 17020 conformemente all’ordinanza del
-17 giugno 19965 sull’accreditamento e sulla designazione specificamente per
-l’ambito disciplinato dalla presente ordinanza oppure da un organismo che dispone
-di un accreditamento estero equivalente.
-2 La CFCG pubblica l’elenco degli organismi accreditati.
+###### Art. 79 Giochi e crediti di gioco gratuiti (art. 75 cpv. 2 LGD)
 
-Art. 63
+<sup>1</sup> Giochi e crediti di gioco gratuiti consentono ai giocatori di partecipare gratuitamente ai giochi in denaro.
 
-Procedura d’esame
+<sup>2</sup>
 
-La CFCG emana direttive sulla procedura d’esame e sul contenuto del rapporto
-d’esame per i giochi terrestri e i giochi in linea.
-5
+La CFCG autorizza le case da gioco e l’Autorità intercantonale autorizza gli organizzatori di giochi di grande estensione a concedere giochi gratuiti e crediti di gioco gratuiti se sono soddisfatte le seguenti condizioni:
 
-20
+- a. le modalità dell’offerta pubblicitaria sono compatibili con gli obiettivi della legge;
+- b. i giochi gratuiti o i crediti di gioco gratuiti non sono destinati a minorenni o a persone a rischio o escluse dal gioco;
+- c. i giochi gratuiti o i crediti di gioco gratuiti non sono proposti in modo importuno o ingannevole. In particolare, le condizioni dei giochi gratuiti e crediti di gioco gratuiti vanno comunicate ai giocatori in modo chiaro e trasparente.
 
-RS 946.512
+<sup>3</sup>
 
-Giochi in denaro. O
+La CFCG autorizza la concessione di crediti di gioco gratuiti nelle case da gioco terrestri se, oltre alle condizioni di cui al capoverso 2, sono soddisfatte le condizioni seguenti:
 
-Art. 64
+- a. l’importo totale delle poste offerte non supera 200 franchi per cliente e giornata di gioco;
+- b. la concessione di crediti di gioco gratuiti non è vincolata al pagamento di un ingresso o a un’altra controprestazione.
 
-935.511
+<sup>4</sup> Le case da gioco tengono un conteggio separato per i giochi e i crediti di gioco gratuiti.
 
-Obbligo di comunicazione
+###### Art. 80 Prestiti, anticipi e mezzi di pagamento nelle case da gioco (art. 75 cpv. 1 LGD)
 
-1 La casa da gioco comunica senza indugio alla CFCG:
+<sup>1</sup> Nella casa da gioco è vietata la concessione per mestiere di prestiti e anticipi da parte di terzi.
 
-a.
+<sup>2</sup> La CFCG può vietare determinati mezzi di pagamento se il loro utilizzo non è compatibile con gli obiettivi della LGD.
 
-ogni fatto insolito individuato in uno dei giochi collegati;
+###### Art. 81 Piano di misure sociali della casa da gioco e dell’organizzatore di giochi di grande estensione (art. 76 LGD)
 
-b.
+<sup>1</sup>
 
-un guasto o una disfunzione significativa del SECC o del SRD.
+Il piano di misure sociali della casa da gioco o dell’organizzatore di giochi di grande estensione comprende in particolare:
 
-2 La CFCG decide sull’ulteriore modo di procedere e sull’ulteriore utilizzazione dei
+- a. criteri appropriati e pertinenti per l’osservazione del comportamento di gioco dei giocatori;
+- b. un piano di gestione dei conflitti d’interesse delle persone incaricate di applicare le misure di protezione dei giocatori;
+- c. il disciplinamento della collaborazione con i fornitori di prestazioni scelti.
 
-dati riguardanti un incidente. Prima di tale decisione i dati non possono essere né
-cancellati né distrutti.
-Art. 65
+<sup>2</sup> La casa da gioco e l’organizzatore di giochi di grande estensione comunicano all’autorità di vigilanza le modifiche e gli adeguamenti del piano di misure sociali. Le modifiche sostanziali necessitano dell’approvazione preliminare dell’autorità di vigilanza.
 
-Sicurezza informatica dei giochi in linea
+<sup>3</sup> Per garantire l’attuazione efficace delle misure di protezione dei giocatori, le autorità di vigilanza possono ricorrere a clienti civetta.
 
-1 La gestione della sicurezza informatica della casa da gioco che propone giochi in
+###### Art. 82 Requisiti particolari applicabili al piano di misure sociali delle case da gioco
 
-linea deve essere certificata secondo la norma ISO/IEC 27001 o assicurata da garanzie di sicurezza equivalenti.
-2 La casa da gioco può procurarsi giochi in linea soltanto da fornitori che adempiono
+<sup>1</sup> Per ogni misura stabilita nel piano di misure sociali, la casa da gioco illustra come, con quali mezzi e quali strumenti intende attuarla.
 
-i requisiti di cui al capoverso 1.
-Art. 66
+<sup>2</sup> Nel suo piano di misure sociali, specifica l’ubicazione di eventuali apparecchi automatici per il ritiro di contanti e illustra come intende procedere nel caso di prelievi anomali da parte dei giocatori.
 
-Altri requisiti
+<sup>3</sup> Il DFGP emana ulteriori disposizioni sul piano di misure sociali nonché sulla formazione e sulla formazione continua del personale.
 
-1 Il DFGP può emanare altre disposizioni sui requisiti relativi:
+###### Art. 83 Coordinamento delle misure di protezione sociale (art. 76 cpv. 2 e 85 LGD)
 
-a.
+<sup>1</sup> La casa da gioco o l’organizzatore di lotterie e scommesse sportive provvede alla buona integrazione delle sue misure di protezione sociale nelle corrispondenti attività cantonali e comunali.
 
-al SECC e al SRD;
+<sup>2</sup> Nel suo settore d’attività promuove e agevola, nella misura del possibile, l’attuazione di misure cantonali di cui all’articolo 85 LGD.
 
-b.
+###### Art. 84 Revoca dell’esclusione dal gioco volontaria (art. 81 LGD)
 
-al loro esercizio e alla loro interconnessione.
+<sup>1</sup> Le esclusioni dal gioco volontarie possono essere revocate soltanto dopo tre mesi.
 
-2 Può emanare prescrizioni sull’interconnessione di jackpot.
+<sup>2</sup> Le case da gioco e gli organizzatori di giochi di grande estensione possono prevedere una procedura di revoca semplificata per l’esclusione dal gioco volontaria.
 
-Art. 67
+###### Art. 85 Dati del registro delle persone escluse (art. 82 LGD)
 
-Conto d’esercizio separato per lo svolgimento dei giochi da casinò
-in linea
+<sup>1</sup>
 
-La casa da gioco tiene un conto d’esercizio separato per lo svolgimento dei giochi da
-casinò in linea.
-Art. 68
+Per le persone escluse dal gioco secondo l’articolo 80 LGD, la casa da gioco o l’organizzatore di giochi di grande estensione iscrive i seguenti dati nel registro:
 
-Conto d’esercizio separato per gli esercizi annessi
+- a. il cognome e il nome;
+- b. la data di nascita;
+- c. la cittadinanza;
+- d. il tipo di esclusione pronunciata:
+- e. la data di rilascio dell’esclusione;
+- f. il motivo dell’esclusione.
 
-La casa da gioco tiene un conto d’esercizio separato per ciascuno dei suoi esercizi
-annessi.
-Art. 69
+<sup>2</sup> Non appena un’esclusione è revocata, i dati della persona interessata non sono più accessibili alle altre case da gioco o agli altri organizzatori di giochi di grande estensione.
 
-Rapporto esplicativo relativo alla revisione
+<sup>3</sup> La casa da gioco e l’organizzatore di giochi di grande estensione provvedono a una tenuta corretta del registro.
 
-1 L’ufficio di revisione esegue su mandato della CFCG lavori regolamentari di audit
+<sup>4</sup> Le persone escluse dal gioco possono contestare presso la casa da gioco o presso l’organizzatore di giochi di grande estensione l’iscrizione nel registro di dati che le riguardano.
 
-presso le case da gioco previsti dal diritto in materia di vigilanza e trasmette
-annualmente alla CFCG un rapporto esplicativo.
-2 La CFCG può definire le esigenze minime che il rapporto deve soddisfare.
+###### Art. 86 Rapporto sulle misure di protezione sociale (art. 84 LGD)
 
-21
+<sup>1</sup> L’autorità di vigilanza competente controlla il rapporto di cui all’articolo 84 LGD e verifica se dallo stesso si desume che le misure adottate dalla casa da gioco o dall’organizzatore di giochi di grande estensione per proteggere i giocatori sono efficaci. A tal fine può ricorrere a esperti esterni.
 
-935.511
-Art. 70
+<sup>2</sup> Se constata carenze, chiede alla casa da gioco o all’organizzatore di giochi di grande estensione di prendere le misure necessarie e di adeguare il piano di misure sociali.
 
-Servizi
+<sup>3</sup> La CFCG mette a disposizione delle case da gioco un modulo per l’allestimento del rapporto.
 
-Utilizzo degli importi versati nel jackpot in caso di sospensione
-dell’esercizio
+<sup>4</sup> La casa da gioco o l’organizzatore di lotterie e scommesse sportive descrive in particolare il modo in cui coordinano le proprie misure di protezione sociale con quelle dei servizi specializzati in materia di dipendenza riconosciuti dal Cantone o dai Cantoni in cui svolgono la propria attività nonché dei servizi cantonali di protezione dei giocatori e dei consultori per la gestione dei debiti. Descrive in particolare gli sforzi intrapresi per garantire, entro i limiti delle proprie possibilità, una collaborazione consensuale.
 
-1 Se una casa da gioco sospende, per più di sei mesi o definitivamente, il suo eserci-
+## Sezione 2: Disposizioni speciali
 
-zio o l’esercizio di un jackpot che non è interconnesso con varie case da gioco, gli
-importi dei giocatori versati nel jackpot sono dedotti dal prodotto lordo dei giochi e
-versati nel fondo di compensazione AVS.
-2 Se una casa da gioco partecipante a un jackpot interconnesso sospende il suo
-esercizio o l’esercizio del jackpot interconnesso, gli importi da essa versati restano
-nel jackpot.
-3 Se le case da gioco partecipanti a un jackpot interconnesso sospendono, per più di
+###### Art. 87 Limitazioni del gioco e autocontrollo
 
-sei mesi o definitivamente, il loro esercizio o l’esercizio del jackpot, l’importo del
-jackpot è versato nel fondo di compensazione AVS.
+<sup>1</sup>
 
-Sezione 4: Svolgimento di giochi di grande estensione
-Art. 71
+A partire dall’apertura di un conto giocatore, il giocatore deve in ogni momento poter accedere facilmente alle informazioni seguenti concernenti la sua attività di gioco per un periodo di tempo determinato:
 
-Giochi di grande estensione automatizzati
-(art. 61 LGD)
+- a. le poste;
+- b. le vincite;
+- c. il risultato netto della sua attività di gioco.
 
-1 Gli organizzatori possono installare apparecchi automatici per giochi di grande
+<sup>2</sup> A partire dall’apertura del conto giocatore, l’organizzatore chiede al giocatore di fissarsi uno o più limiti massimi concernenti le sue poste o perdite giornaliere, settimanali o mensili.
 
-estensione soltanto:
-a.
+<sup>3</sup> Per i giochi di grande estensione che presentano un pericolo potenziale limitato per i giocatori, l’organizzatore può rinunciare a chiedere al giocatore di fissare limiti massimi. Gli offre tuttavia la possibilità di fissare in ogni momento un tale limite.
 
-nelle case da gioco, che nei propri locali propongono giochi di destrezza o
-scommesse sportive o lotterie di terzi;
+<sup>4</sup> Il giocatore deve poter adeguare in ogni momento i limiti massimi che si è fissato. La riduzione del limite massimo ha effetto immediato. L’aumento ha effetto dopo 24 ore.
 
-b.
+###### Art. 88 Informazione sul gioco in denaro eccessivo
 
-in luoghi accessibili al pubblico con offerte a pagamento di ristorazione o
-d’intrattenimento; o
+L’organizzatore di giochi in linea mette a disposizione del giocatore, in modo ben visibile e facilmente accessibile, le informazioni sul gioco in denaro eccessivo, in particolare:
 
-c.
+- a. un metodo di autovalutazione del proprio comportamento di gioco;
+- b. uno o più strumenti per controllare e limitare il consumo di giochi;
+- c. la possibilità e la procedura concreta per farsi escludere dai giochi;
+- d. le generalità dei responsabili in materia di protezione sociale dell’organizzatore;
+- e. gli indirizzi dei consultori in materia di dipendenza dal gioco riconosciuti dai Cantoni*.*
 
-nelle sale da gioco destinate allo svolgimento di giochi di destrezza automatizzati.
+###### Art. 89 Uscita temporanea dal gioco
 
-2 Gli apparecchi destinati a procurarsi un biglietto di lotteria, a partecipare a un
+<sup>1</sup> L’organizzatore di giochi in linea mette a disposizione del giocatore uno strumento che gli consente di uscire temporaneamente dal gioco per un periodo fissato dal giocatore stesso, ma al massimo per sei mesi.
 
-gioco che non si svolge sull’apparecchio stesso oppure a constatare o incassare una
-vincita (apparecchi a libero servizio) non sono considerati apparecchi automatici per
-giochi di grande estensione.
-3 Non è consentito installare apparecchi automatici per giochi di grande estensione
-in luoghi particolarmente a rischio dal profilo della protezione sociale, in particolare
-nelle immediate vicinanze di scuole o centri giovanili.
-4 Per ogni luogo di cui al capoverso 1 lettera b è ammesso il seguente numero di
+<sup>2</sup> Il giocatore può scegliere di uscire temporaneamente da una o più categorie di giochi o da tutti i giochi proposti dall’organizzatore.
 
-apparecchi automatici per giochi di grande estensione:
-a.
+<sup>3</sup> Non può modificare la durata dell’uscita temporanea dal gioco prima della sua scadenza. Su richiesta motivata del giocatore, l’organizzatore può sospendere l’uscita temporanea, sempre che abbia constatato che le condizioni per un’esclusione ai sensi dell’articolo 80 LGD non siano soddisfatte.
 
-due apparecchi automatici per giochi di grande estensione in cui la vincita
-dipende completamente o principalmente dall’abilità del giocatore (apparecchi automatici per giochi di destrezza);
+###### Art. 90 Individuazione precoce
 
-b.
+<sup>1</sup> Se il pericolo potenziale del gioco lo rende opportuno, l’organizzatore di giochi in linea osserva, con l’ausilio di criteri di osservazione adeguati e utili previsti nel piano di misure sociali, il comportamento di gioco di ogni giocatore per poter individuare precocemente un comportamento di gioco a rischio.
 
-due apparecchi automatici per giochi di grande estensione che non rientrano
-tra quelli della lettera a.
+<sup>2</sup> Se il comportamento osservato adempie uno o più criteri, l’organizzatore adotta rapidamente le misure necessarie. Verifica in particolare se il giocatore soddisfa le condizioni per un’esclusione secondo l’articolo 80 LGD. Se opportuno, contatta direttamente il giocatore.
 
-5 Nelle sale da gioco di cui al capoverso 1 lettera c possono essere installati soltanto
+###### Art. 91 Misure supplementari di protezione
 
-apparecchi automatici per giochi di destrezza.
-22
+<sup>1</sup> La casa da gioco o l’organizzatore di giochi di grande estensione può mettere a disposizione del giocatore ulteriori strumenti per controllare e limitare il consumo di giochi.
 
-Giochi in denaro. O
+<sup>2</sup> Se il pericolo potenziale di un determinato gioco lo richiede, le autorità di vigilanza possono, nell’ambito dell’autorizzazione del gioco, prescrivere ulteriori misure di protezione sociale dei giocatori oltre a quelle di cui agli articoli 87–90.
 
-935.511
+# Capitolo 7: Limitazione dell’accesso a offerte di gioco in linea non autorizzate in Svizzera
 
-6 Per ogni sala da gioco di cui al capoverso 1 lettera c sono ammessi al massimo
+###### Art. 92 Termine per il blocco
 
-20 apparecchi automatici per giochi di destrezza. I Cantoni possono stabilire nelle
-loro legislazioni un numero inferiore.
-7 Le limitazioni di cui al presente articolo non si applicano agli apparecchi automa-
+I fornitori di servizi d’accesso a Internet[^8] bloccano l’accesso alle offerte di gioco comunicate dalla CFCG e dall’Autorità intercantonale al più tardi entro cinque giorni lavorativi.
 
-tici per giochi di destrezza che soddisfano i requisiti seguenti:
-a.
+###### Art. 93 Metodo di blocco
 
-la posta massima è di cinque franchi;
+I fornitori di servizi d’accesso a Internet stabiliscono il metodo di blocco, tenendo conto dello stato della tecnica e del principio di proporzionalità, d’intesa con la CFCG e l’Autorità intercantonale.
 
-b.
+###### Art. 94 Coordinamento con le autorità
 
-la vincita è costituita da premi in natura di scarso valore;
+<sup>1</sup> La CFCG e l’Autorità intercantonale provvedono alla pubblicazione coordinata nel Foglio federale dei loro elenchi delle offerte di gioco bloccate. Entrambe le autorità possono all’occorrenza pubblicare un aggiornamento del proprio elenco anche se l’altra autorità non aggiorna il suo.
 
-c.
+<sup>2</sup> La CFCG e l’Autorità intercantonale elaborano un dispositivo comune volto a informare gli utenti e lo comunicano ai fornitori di servizi d’accesso a Internet.
 
-la vincita massima corrisponde al massimo a 20 volte la posta;
+###### Art. 95 Indennità ai fornitori di servizi d’accesso a Internet
 
-d.
+<sup>1</sup> L’indennità dovuta ai fornitori di servizi d’accesso a Internet è stabilita dall’autorità di vigilanza competente d’intesa con i fornitori e tenendo conto del principio di copertura dei costi. In caso di disaccordo decide l’autorità di vigilanza.
 
-un’unità di gioco dura almeno 25 secondi.
+<sup>2</sup> L’autorità di vigilanza può esigere dai fornitori di servizi d’accesso a Internet un conteggio dettagliato dei costi. Pubblica annualmente l’importo totale delle indennità versate ai fornitori di servizi d’accesso a Internet.
 
-Art. 72
+# Capitolo 8: Autorità
 
-Obblighi d’informazione
+## Sezione 1: Organizzazione ed esercizio della CFCG
 
-1 Gli organizzatori indicano sui loro apparecchi automatici per giochi di grande
+###### Art. 96 Assunzione del personale del segretariato
 
-estensione che l’apparecchio è autorizzato.
-2 Comunicano all’Autorità intercantonale le ubicazioni dei loro apparecchi automa-
+<sup>1</sup> La CFCG assume i collaboratori del segretariato.
 
-tici per giochi di grande estensione e i nominativi delle persone responsabili dei
-locali di cui all’articolo 71 capoverso 1. Comunicano inoltre ogni installazione,
-rimozione e sostituzione di apparecchi automatici per giochi di grande estensione.
-3 Le persone responsabili dei locali in cui sono installati apparecchi automatici per
+<sup>2</sup> Il rapporto di lavoro del personale del segretariato è retto dal diritto in materia di personale della Confederazione. Il personale del segretariato è impiegato mediante contratto di diritto pubblico.
 
-giochi di grande estensione forniscono all’Autorità intercantonale tutte le informazioni di cui necessita per adempiere i suoi compiti.
-Art. 73
+###### Art. 97 Dati trattati dalla CFCG (art. 101 LGD)
 
-Trasmissione da parte dell’Autorità intercantonale di dati
-concernenti la manipolazione di competizioni sportive
-(art. 64 e 65 LGD)
+<sup>1</sup>
 
-1 In quanto sia necessario per lottare e perseguire la manipolazione di una competi-
+La CFCG tratta i dati che le sono comunicati:
 
-zione sportiva, l’Autorità intercantonale può trasmettere dati, inclusi dati personali
-degni di particolare protezione:
-a.
+- a. dalle case da gioco;
+- b. dagli organizzatori di giochi di grande estensione;
+- c. dalle istituzioni sociali;
+- d. da ogni persona che vi si rivolge volontariamente e le comunica dati riguardanti sé stessa o una persona a lei vicina;
+- e. dalle autorità estere di vigilanza;
+- f. dalle autorità federali;
+- g. dall’Autorità intercantonale;
+- h. dalle autorità cantonali di vigilanza nel settore dei giochi di piccola estensione;
+- i. dalle autorità di perseguimento penale e dalla polizia;
+- j. da altre autorità cantonali.
 
-a livello nazionale: alle organizzazioni e autorità di cui all’articolo 64 capoversi 2 e 3 LGD;
+<sup>2</sup>
 
-b.
+Essa tratta tali dati per adempiere i propri compiti legali nell’ambito della vigilanza in materia di:
 
-a livello internazionale: agli organismi che all’estero fungono da piattaforma
-nazionale o che svolgono compiti equiparabili.
+- a. gestione delle case da gioco;
+- b. trasparenza dei giochi;
+- c. sicurezza delle case da gioco;
+- d. attuazione delle misure di protezione sociale;
+- e. attuazione delle misure per lottare contro il riciclaggio di denaro e la criminalità; e
+- f. tassazione e riscossione della tassa sulle case da gioco.
 
-2 Possono essere trasmessi dati concernenti:
+<sup>3</sup>
 
-a.
+Può in particolare trattare i seguenti dati personali, compresi i dati degni di particolare protezione:
 
-i giocatori;
+- a. dati riguardanti la casa da gioco, i suoi organi e i suoi collaboratori;
+- b. dati riguardanti i clienti delle case da gioco;
+- c. dati riguardanti le persone in contatto con le case da gioco.
 
-b.
+<sup>4</sup> Può comunicare tali dati all’Autorità intercantonale di vigilanza e alle autorità cantonali anche in forma grezza.
 
-gli organizzatori di scommesse sportive;
+<sup>5</sup> Per adempiere i loro compiti, i membri della CFCG e i collaboratori del segretariato della CFCG hanno accesso ai dati personali trattati dalla CFCG nell’ambito della sua vigilanza sulle case da gioco.
 
-c.
+###### Art. 98 Conservazione dei dati
 
-i partecipanti alle competizioni sportive e i loro assistenti;
+<sup>1</sup> I dati trattati nell’ambito della vigilanza sono conservati al massimo per dieci anni dopo la fine dell’evento che ha innescato la raccolta di dati. Per i dati relativi al rilascio delle concessioni, il termine inizia a decorrere dalla scadenza della concessione.
 
-d.
+<sup>2</sup> Qualora sia avviato un procedimento prima della scadenza del termine di cui al capoverso 1, il termine decorre dalla conclusione del procedimento.
 
-le altre persone fisiche o giuridiche che partecipano all’organizzazione, allo
-svolgimento o alla sorveglianza di eventi sportivi.
+<sup>3</sup> La CFCG garantisce che i dati conservati in forma elettronica o cartacea siano protetti adeguatamente.
 
-3 L’Autorità
+<sup>4</sup> Trascorso il termine di cui al capoverso 1, la CFCG garantisce la distruzione dei dati. Sono fatte salve le disposizioni della legge federale del 26 giugno 1998[^9] sull’archiviazione.
 
-intercantonale può trasmettere dati alle organizzazioni con sede
-all’estero soltanto se la legislazione dello Stato di sede dell’organizzazione garanti-
-
-23
-
-935.511
-
-Servizi
-
-sce una protezione dei dati adeguata ai sensi dell’articolo 6 della legge federale del
-19 giugno 19926 sulla protezione dei dati.
-Art. 74
-
-Trasmissione all’Autorità intercantonale di dati concernenti
-la manipolazione di competizioni sportive
-
-In quanto sia necessario per lottare e perseguire la manipolazione di una competizione sportiva, le organizzazioni e le autorità di cui all’articolo 73 capoverso 1
-lettera a trasmettono all’Autorità intercantonale i dati di cui all’articolo 73 capoverso 2.
-Art. 75
-
-Trasmissione da parte delle autorità di perseguimento penale
-di dati concernenti la manipolazione di competizioni sportive
-(art. 25c LPSpo)
-
-1 Le autorità di perseguimento penale e giudiziarie competenti per le infrazioni di
-
-cui all’articolo 25a della legge del 17 giugno 20117 sulla promozione dello sport
-trasmettono all’Autorità intercantonale le informazioni seguenti:
-a.
-
-le indicazioni concernenti l’imputato;
-
-b.
-
-il motivo per cui è stata avviata l’inchiesta penale;
-
-c.
-
-i verbali degli interrogatori;
-
-d.
-
-le indicazioni idonee a prevenire future manipolazioni di competizioni sportive.
-
-2 Se rischia di compromettere il perseguimento penale, la trasmissione delle infor-
-
-mazioni è effettuata soltanto dopo la chiusura del procedimento.
-
-Capitolo 6: Protezione dei giocatori dal gioco in denaro eccessivo
-Sezione 1: Disposizioni generali
-Art. 76
-
-Pubblicità indiretta
-(art. 74 LGD)
-
-La pubblicità per giochi che non richiedono una posta o non implicano il versamento
-di vincite soggiace alle limitazioni e ai divieti di cui all’articolo 74 LGD, se:
-
-6
-7
-
-24
-
-a.
-
-i giochi sono proposti da un organizzatore la cui offerta principale è costituita da giochi in denaro;
-
-b.
-
-vi è un nesso chiaro per il giocatore tra i giochi senza posta o senza vincita e
-i giochi in denaro del medesimo organizzatore.
-
-RS 235.1
-RS 415.0
-
-Giochi in denaro. O
-
-Art. 77
-
-935.511
-
-Divieto di pubblicità
-(art. 74 LGD)
-
-1 Sono considerati ingannevoli in particolare i messaggi pubblicitari che forniscono
-
-informazioni distorte su probabilità di vincita o su vincite possibili oppure danno
-l’impressione che:
-a.
-
-le conoscenze, le capacità, l’abilità o altre caratteristiche del giocatore influiscano sulle probabilità di vincita, quando invece non è il caso per il tipo di
-gioco in questione;
-
-b.
-
-le probabilità di vincita aumentino con la durata o la frequenza del gioco;
-
-c.
-
-i giochi in denaro siano un mezzo idoneo per risolvere problemi finanziari o
-personali;
-
-d.
-
-la partecipazione ai giochi in denaro costituisca un’alternativa all’esercizio
-di un’attività lavorativa;
-
-e.
-
-un’accresciuta partecipazione ai giochi in denaro sia un mezzo idoneo per
-compensare perdite subite precedentemente.
-
-2 Sono considerate importune in particolare:
-
-a.
-
-le attività di vendita per telefono;
-
-b.
-
-le attività di vendita nei locali d’abitazione o nelle loro immediate vicinanze,
-nei mezzi di trasporto pubblico nonché a eventi promozionali collegati a
-un’escursione o a un’analoga occasione;
-
-c.
-
-la pubblicità inviata a titolo personale per via elettronica senza possibilità di
-rifiutarla o di disdirla;
-
-d.
-
-la pubblicità per mezzo di notifiche automatiche (push) basate sulla geolocalizzazione di un apparecchio mobile del giocatore o altre forme di pubblicità
-inviate a titolo personale per via elettronica e basate sulla geolocalizzazione.
-
-3 La possibilità di rifiuto o di disdetta di cui al capoverso 2 lettera c dev’essere
-
-offerta senza ostacoli tecnici inutili né limitazioni della partecipazione al gioco e
-comunicata in forma adeguata.
-4 È vietata qualsiasi connessione tra offerta di gioco e pubblicità per gli istituti di
-
-credito.
-Art. 78
-
-Versioni di prova per giochi in linea
-(art. 74 e 75 LGD)
-
-Se un organizzatore di giochi in denaro in linea propone parallelamente, a fini pubblicitari, dei giochi di dimostrazione che si presentano in una forma identica a un
-gioco in denaro ma per il quale non è richiesta alcuna posta, le caratteristiche del
-gioco, in particolare la quota di restituzione simulata, devono essere identiche a
-quelle del relativo gioco in denaro.
-
-25
-
-935.511
-Art. 79
-
-Servizi
-
-Giochi e crediti di gioco gratuiti
-(art. 75 cpv. 2 LGD)
-
-1 Giochi e crediti di gioco gratuiti consentono ai giocatori di partecipare gratuita-
-
-mente ai giochi in denaro.
-2 La CFCG autorizza le case da gioco e l’Autorità intercantonale autorizza gli orga-
-
-nizzatori di giochi di grande estensione a concedere giochi gratuiti e crediti di gioco
-gratuiti se sono soddisfatte le seguenti condizioni:
-a.
-
-le modalità dell’offerta pubblicitaria sono compatibili con gli obiettivi della
-legge;
-
-b.
-
-i giochi gratuiti o i crediti di gioco gratuiti non sono destinati a minorenni o
-a persone a rischio o escluse dal gioco;
-
-c.
-
-i giochi gratuiti o i crediti di gioco gratuiti non sono proposti in modo importuno o ingannevole. In particolare, le condizioni dei giochi gratuiti e crediti
-di gioco gratuiti vanno comunicate ai giocatori in modo chiaro e trasparente.
-
-3 La CFCG autorizza la concessione di crediti di gioco gratuiti nelle case da gioco
-terrestri se, oltre alle condizioni di cui al capoverso 2, sono soddisfatte le condizioni
-seguenti:
-
-a.
-
-l’importo totale delle poste offerte non supera 200 franchi per cliente e giornata di gioco;
-
-b.
-
-la concessione di crediti di gioco gratuiti non è vincolata al pagamento di un
-ingresso o a un’altra controprestazione.
-
-4 Le case da gioco tengono un conteggio separato per i giochi e i crediti di gioco
-
-gratuiti.
-Art. 80
-
-Prestiti, anticipi e mezzi di pagamento nelle case da gioco
-(art. 75 cpv. 1 LGD)
-
-1 Nella casa da gioco è vietata la concessione per mestiere di prestiti e anticipi da
-
-parte di terzi.
-2 La CFCG può vietare determinati mezzi di pagamento se il loro utilizzo non è
-
-compatibile con gli obiettivi della LGD.
-Art. 81
-
-Piano di misure sociali della casa da gioco e dell’organizzatore
-di giochi di grande estensione
-(art. 76 LGD)
-
-1 Il piano di misure sociali della casa da gioco o dell’organizzatore di giochi di
-
-grande estensione comprende in particolare:
-
-26
-
-a.
-
-criteri appropriati e pertinenti per l’osservazione del comportamento di gioco
-dei giocatori;
-
-b.
-
-un piano di gestione dei conflitti d’interesse delle persone incaricate di
-applicare le misure di protezione dei giocatori;
-
-c.
-
-il disciplinamento della collaborazione con i fornitori di prestazioni scelti.
-
-Giochi in denaro. O
-
-935.511
-
-2 La casa da gioco e l’organizzatore di giochi di grande estensione comunicano
-
-all’autorità di vigilanza le modifiche e gli adeguamenti del piano di misure sociali.
-Le modifiche sostanziali necessitano dell’approvazione preliminare dell’autorità di
-vigilanza.
-3 Per
-
-garantire l’attuazione efficace delle misure di protezione dei giocatori, le
-autorità di vigilanza possono ricorrere a clienti civetta.
-Art. 82
-
-Requisiti particolari applicabili al piano di misure sociali delle case
-da gioco
-
-1 Per ogni misura stabilita nel piano di misure sociali, la casa da gioco illustra come,
-
-con quali mezzi e quali strumenti intende attuarla.
-2 Nel suo piano di misure sociali, specifica l’ubicazione di eventuali apparecchi
-
-automatici per il ritiro di contanti e illustra come intende procedere nel caso di
-prelievi anomali da parte dei giocatori.
-3 Il DFGP emana ulteriori disposizioni sul piano di misure sociali nonché sulla
-
-formazione e sulla formazione continua del personale.
-Art. 83
-
-Coordinamento delle misure di protezione sociale
-(art. 76 cpv. 2 e 85 LGD)
-
-1 La casa da gioco o l’organizzatore di lotterie e scommesse sportive provvede alla
-
-buona integrazione delle sue misure di protezione sociale nelle corrispondenti attività cantonali e comunali.
-2 Nel
-
-suo settore d’attività promuove e agevola, nella misura del possibile,
-l’attuazione di misure cantonali di cui all’articolo 85 LGD.
-Art. 84
-
-Revoca dell’esclusione dal gioco volontaria
-(art. 81 LGD)
-
-1 Le esclusioni dal gioco volontarie possono essere revocate soltanto dopo tre mesi.
-2 Le case da gioco e gli organizzatori di giochi di grande estensione possono preve-
-
-dere una procedura di revoca semplificata per l’esclusione dal gioco volontaria.
-Art. 85
-
-Dati del registro delle persone escluse
-(art. 82 LGD)
-
-1 Per le persone escluse dal gioco secondo l’articolo 80 LGD, la casa da gioco o
-
-l’organizzatore di giochi di grande estensione iscrive i seguenti dati nel registro:
-a.
-
-il cognome e il nome;
-
-b.
-
-la data di nascita;
-
-c.
-
-la cittadinanza;
-
-d.
-
-il tipo di esclusione pronunciata:
-
-e.
-
-la data di rilascio dell’esclusione;
-
-27
-
-935.511
-f.
-
-Servizi
-
-il motivo dell’esclusione.
-
-2 Non appena un’esclusione è revocata, i dati della persona interessata non sono più
-
-accessibili alle altre case da gioco o agli altri organizzatori di giochi di grande estensione.
-3 La casa da gioco e l’organizzatore di giochi di grande estensione provvedono a una
-
-tenuta corretta del registro.
-4 Le persone escluse dal gioco possono contestare presso la casa da gioco o presso
-
-l’organizzatore di giochi di grande estensione l’iscrizione nel registro di dati che le
-riguardano.
-Art. 86
-
-Rapporto sulle misure di protezione sociale
-(art. 84 LGD)
-
-1 L’autorità di vigilanza competente controlla il rapporto di cui all’articolo 84 LGD
-
-e verifica se dallo stesso si desume che le misure adottate dalla casa da gioco o
-dall’organizzatore di giochi di grande estensione per proteggere i giocatori sono
-efficaci. A tal fine può ricorrere a esperti esterni.
-2 Se constata carenze, chiede alla casa da gioco o all’organizzatore di giochi di
-
-grande estensione di prendere le misure necessarie e di adeguare il piano di misure
-sociali.
-3 La CFCG mette a disposizione delle case da gioco un modulo per l’allestimento
-
-del rapporto.
-4 La casa da gioco o l’organizzatore di lotterie e scommesse sportive descrive in
-
-particolare il modo in cui coordinano le proprie misure di protezione sociale con
-quelle dei servizi specializzati in materia di dipendenza riconosciuti dal Cantone o
-dai Cantoni in cui svolgono la propria attività nonché dei servizi cantonali di protezione dei giocatori e dei consultori per la gestione dei debiti. Descrive in particolare
-gli sforzi intrapresi per garantire, entro i limiti delle proprie possibilità, una collaborazione consensuale.
-
-Sezione 2: Disposizioni speciali
-Art. 87
-
-Limitazioni del gioco e autocontrollo
-
-1 A partire dall’apertura di un conto giocatore, il giocatore deve in ogni momento
-
-poter accedere facilmente alle informazioni seguenti concernenti la sua attività di
-gioco per un periodo di tempo determinato:
-a.
-
-le poste;
-
-b.
-
-le vincite;
-
-c.
-
-il risultato netto della sua attività di gioco.
-
-2 A partire dall’apertura del conto giocatore, l’organizzatore chiede al giocatore di
-
-fissarsi uno o più limiti massimi concernenti le sue poste o perdite giornaliere,
-settimanali o mensili.
-28
-
-Giochi in denaro. O
-
-935.511
-
-3 Per i giochi di grande estensione che presentano un pericolo potenziale limitato per
-
-i giocatori, l’organizzatore può rinunciare a chiedere al giocatore di fissare limiti
-massimi. Gli offre tuttavia la possibilità di fissare in ogni momento un tale limite.
-4 Il giocatore deve poter adeguare in ogni momento i limiti massimi che si è fissato.
-
-La riduzione del limite massimo ha effetto immediato. L’aumento ha effetto dopo
-24 ore.
-Art. 88
-
-Informazione sul gioco in denaro eccessivo
-
-L’organizzatore di giochi in linea mette a disposizione del giocatore, in modo ben
-visibile e facilmente accessibile, le informazioni sul gioco in denaro eccessivo, in
-particolare:
-a.
-
-un metodo di autovalutazione del proprio comportamento di gioco;
-
-b.
-
-uno o più strumenti per controllare e limitare il consumo di giochi;
-
-c.
-
-la possibilità e la procedura concreta per farsi escludere dai giochi;
-
-d.
-
-le generalità dei responsabili in materia di protezione sociale dell’organizzatore;
-
-e.
-
-gli indirizzi dei consultori in materia di dipendenza dal gioco riconosciuti dai
-Cantoni.
-
-Art. 89
-
-Uscita temporanea dal gioco
-
-1 L’organizzatore di giochi in linea mette a disposizione del giocatore uno strumento
-
-che gli consente di uscire temporaneamente dal gioco per un periodo fissato dal
-giocatore stesso, ma al massimo per sei mesi.
-2 Il giocatore può scegliere di uscire temporaneamente da una o più categorie di
-
-giochi o da tutti i giochi proposti dall’organizzatore.
-3 Non può modificare la durata dell’uscita temporanea dal gioco prima della sua
-
-scadenza. Su richiesta motivata del giocatore, l’organizzatore può sospendere
-l’uscita temporanea, sempre che abbia constatato che le condizioni per un’esclusione
-ai sensi dell’articolo 80 LGD non siano soddisfatte.
-Art. 90
-
-Individuazione precoce
-
-1 Se il pericolo potenziale del gioco lo rende opportuno, l’organizzatore di giochi in
-
-linea osserva, con l’ausilio di criteri di osservazione adeguati e utili previsti nel
-piano di misure sociali, il comportamento di gioco di ogni giocatore per poter individuare precocemente un comportamento di gioco a rischio.
-2 Se il comportamento osservato adempie uno o più criteri, l’organizzatore adotta
-rapidamente le misure necessarie. Verifica in particolare se il giocatore soddisfa le
-condizioni per un’esclusione secondo l’articolo 80 LGD. Se opportuno, contatta
-direttamente il giocatore.
-
-29
-
-935.511
-Art. 91
-
-Servizi
-
-Misure supplementari di protezione
-
-1 La casa da gioco o l’organizzatore di giochi di grande estensione può mettere a
-
-disposizione del giocatore ulteriori strumenti per controllare e limitare il consumo di
-giochi.
-2 Se il pericolo potenziale di un determinato gioco lo richiede, le autorità di vigilan-
-
-za possono, nell’ambito dell’autorizzazione del gioco, prescrivere ulteriori misure di
-protezione sociale dei giocatori oltre a quelle di cui agli articoli 87–90.
-
-Capitolo 7:
-Limitazione dell’accesso a offerte di gioco in linea non autorizzate
-in Svizzera
-Art. 92
-
-Termine per il blocco
-
-I fornitori di servizi di telecomunicazione bloccano l’accesso alle offerte di gioco
-comunicate dalla CFCG e dall’Autorità intercantonale al più tardi entro cinque
-giorni lavorativi.
-Art. 93
-
-Metodo di blocco
-
-I fornitori di servizi di telecomunicazione stabiliscono il metodo di blocco, tenendo
-conto dello stato della tecnica e del principio di proporzionalità, d’intesa con la
-CFCG e l’Autorità intercantonale.
-Art. 94
-
-Coordinamento con le autorità
-
-1 La CFCG e l’Autorità intercantonale provvedono alla pubblicazione coordinata nel
-
-Foglio federale dei loro elenchi delle offerte di gioco bloccate. Entrambe le autorità
-possono all’occorrenza pubblicare un aggiornamento del proprio elenco anche se
-l’altra autorità non aggiorna il suo.
-2 La CFCG e l’Autorità intercantonale elaborano un dispositivo comune volto a
-
-informare gli utenti e lo comunicano ai fornitori di servizi di telecomunicazione.
-Art. 95
-
-Indennità ai fornitori di servizi di telecomunicazione
-
-1 L’indennità
-
-dovuta ai fornitori di servizi di telecomunicazione è stabilita
-dall’autorità di vigilanza competente d’intesa con i fornitori e tenendo conto del
-principio di copertura dei costi. In caso di disaccordo decide l’autorità di vigilanza.
-
-2 L’autorità di vigilanza può esigere dai fornitori di servizi di telecomunicazione un
-
-conteggio dettagliato dei costi. Pubblica annualmente l’importo totale delle indennità versate ai fornitori di servizi di telecomunicazione.
-
-30
-
-Giochi in denaro. O
-
-935.511
-
-Capitolo 8: Autorità
-Sezione 1: Organizzazione ed esercizio della CFCG
-Art. 96
-
-Assunzione del personale del segretariato
-
-1 La CFCG assume i collaboratori del segretariato.
-2 Il rapporto di lavoro del personale del segretariato è retto dal diritto in materia di
-
-personale della Confederazione. Il personale del segretariato è impiegato mediante
-contratto di diritto pubblico.
-Art. 97
-
-Dati trattati dalla CFCG
-(art. 101 LGD)
-
-1 La CFCG tratta i dati che le sono comunicati:
-
-a.
-
-dalle case da gioco;
-
-b.
-
-dagli organizzatori di giochi di grande estensione;
-
-c.
-
-dalle istituzioni sociali;
-
-d.
-
-da ogni persona che vi si rivolge volontariamente e le comunica dati riguardanti sé stessa o una persona a lei vicina;
-
-e.
-
-dalle autorità estere di vigilanza;
-
-f.
-
-dalle autorità federali;
-
-g.
-
-dall’Autorità intercantonale;
-
-h.
-
-dalle autorità cantonali di vigilanza nel settore dei giochi di piccola estensione;
-
-i.
-
-dalle autorità di perseguimento penale e dalla polizia;
-
-j.
-
-da altre autorità cantonali.
-
-2 Essa tratta tali dati per adempiere i propri compiti legali nell’ambito della vigilanza
-
-in materia di:
-a.
-
-gestione delle case da gioco;
-
-b.
-
-trasparenza dei giochi;
-
-c.
-
-sicurezza delle case da gioco;
-
-d.
-
-attuazione delle misure di protezione sociale;
-
-e.
-
-attuazione delle misure per lottare contro il riciclaggio di denaro e la criminalità; e
-
-f.
-
-tassazione e riscossione della tassa sulle case da gioco.
-
-3 Può in particolare trattare i seguenti dati personali, compresi i dati degni di partico-
-
-lare protezione:
-a.
-
-dati riguardanti la casa da gioco, i suoi organi e i suoi collaboratori;
-
-31
-
-935.511
-
-Servizi
-
-b.
-
-dati riguardanti i clienti delle case da gioco;
-
-c.
-
-dati riguardanti le persone in contatto con le case da gioco.
-
-4 Può comunicare tali dati all’Autorità intercantonale di vigilanza e alle autorità
-
-cantonali anche in forma grezza.
-5 Per adempiere i loro compiti, i membri della CFCG e i collaboratori del segretaria-
-
-to della CFCG hanno accesso ai dati personali trattati dalla CFCG nell’ambito della
-sua vigilanza sulle case da gioco.
-Art. 98
-
-Conservazione dei dati
-
-1 I dati trattati nell’ambito della vigilanza sono conservati al massimo per dieci anni
-
-dopo la fine dell’evento che ha innescato la raccolta di dati. Per i dati relativi al
-rilascio delle concessioni, il termine inizia a decorrere dalla scadenza della concessione.
-2 Qualora sia avviato un procedimento prima della scadenza del termine di cui al
-
-capoverso 1, il termine decorre dalla conclusione del procedimento.
-3 La CFCG garantisce che i dati conservati in forma elettronica o cartacea siano
-
-protetti adeguatamente.
-4 Trascorso il termine di cui al capoverso 1, la CFCG garantisce la distruzione dei
-
-dati. Sono fatte salve le disposizioni della legge federale del 26 giugno 19988
-sull’archiviazione.
-Art. 99
-
-Registro
+###### Art. 99 Registro
 
 La CFCG può iscrivere in un registro i dati raccolti in virtù dell’articolo 97.
-Art. 100
 
-Trasmissione dei dati a scopi di ricerca
+###### Art. 100 Trasmissione dei dati a scopi di ricerca
 
-Per scopi di ricerca e su domanda motivata, la CFCG rende accessibili in forma
-anonimizzata alle autorità sociali e sanitarie nonché agli ambienti scientifici i dati
-raccolti nell’ambito della sua vigilanza sulla protezione sociale. Tiene debitamente
-conto del segreto d’affari degli organizzatori di giochi in denaro.
-Art. 101
+Per scopi di ricerca e su domanda motivata, la CFCG rende accessibili in forma anonimizzata alle autorità sociali e sanitarie nonché agli ambienti scientifici i dati raccolti nell’ambito della sua vigilanza sulla protezione sociale. Tiene debitamente conto del segreto d’affari degli organizzatori di giochi in denaro.
 
-Collaborazione con i Cantoni
+###### Art. 101 Collaborazione con i Cantoni
 
-La CFCG può stipulare accordi con i Cantoni e l’Autorità intercantonale allo scopo
-di far capo a periti cantonali, in particolare organi amministrativi e d’inchiesta
-cantonali.
+La CFCG può stipulare accordi con i Cantoni e l’Autorità intercantonale allo scopo di far capo a periti cantonali, in particolare organi amministrativi e d’inchiesta cantonali.
 
-8
+## Sezione 2: Emolumenti della CFCG
 
-32
+###### Art. 102 Calcolo
 
-RS 152.1
+Gli emolumenti sono calcolati in funzione del tempo impiegato e delle necessarie conoscenze specifiche. L’emolumento ammonta a 100–350 franchi l’ora in base alla funzione rivestita dal personale incaricato del disbrigo e a dipendenza del fatto che l’affare sia trattato dalla Commissione o dal segretariato.
 
-Giochi in denaro. O
+###### Art. 103 Esborsi
 
-935.511
+<sup>1</sup> Sono considerati esborsi in particolare le spese di viaggio, di trasporto, per il vitto e l’alloggio.
 
-Sezione 2: Emolumenti della CFCG
-Art. 102
+<sup>2</sup> La CFCG può fatturare tali esborsi alle case da gioco applicando una tariffa uniforme.
 
-Calcolo
+###### Art. 104 Emolumento per indagini straordinarie
 
-Gli emolumenti sono calcolati in funzione del tempo impiegato e delle necessarie
-conoscenze specifiche. L’emolumento ammonta a 100–350 franchi l’ora in base alla
-funzione rivestita dal personale incaricato del disbrigo e a dipendenza del fatto che
-l’affare sia trattato dalla Commissione o dal segretariato.
-Art. 103
+Per le procedure di vigilanza che richiedono una notevole attività di controllo e che non si concludono con una decisione, la CFCG può riscuotere un emolumento nella misura in cui la casa da gioco è all’origine dell’indagine.
 
-Esborsi
+###### Art. 105 Supplemento degli emolumenti
 
-1 Sono considerati esborsi in particolare le spese di viaggio, di trasporto, per il vitto
+La CFCG può riscuotere un supplemento degli emolumenti fino al 50 per cento per i servizi o le decisioni che:
 
-e l’alloggio.
-2 La CFCG può fatturare tali esborsi alle case da gioco applicando una tariffa uni-
+- a. su richiesta devono essere rispettivamente sbrigati o prese urgentemente; o
+- b. devono essere rispettivamente sbrigati o prese fuori degli orari normali di lavoro.
 
-forme.
-Art. 104
+## Sezione 3: Tassa di vigilanza sulle case da gioco
 
-Emolumento per indagini straordinarie
+###### Art. 106 Ripartizione dei costi di vigilanza (art. 99 cpv. 4 LGD)
 
-Per le procedure di vigilanza che richiedono una notevole attività di controllo e che
-non si concludono con una decisione, la CFCG può riscuotere un emolumento nella
-misura in cui la casa da gioco è all’origine dell’indagine.
-Art. 105
+<sup>1</sup> I costi di vigilanza si compongono delle spese della CFCG e di altri servizi di cui si avvale la CFCG.
 
-Supplemento degli emolumenti
+<sup>2</sup> I costi della vigilanza sull’offerta di giochi terrestri delle case da gioco titolari di una concessione sono fatturati a queste ultime in funzione delle loro quote al prodotto lordo dei giochi terrestri realizzato nel periodo di calcolo.
 
-La CFCG può riscuotere un supplemento degli emolumenti fino al 50 per cento per i
-servizi o le decisioni che:
-a.
+<sup>3</sup> I costi della vigilanza sull’offerta di giochi in linea delle case da gioco titolari di una concessione sono fatturati a queste ultime in funzione delle loro quote al prodotto lordo dei giochi in linea realizzato nel periodo di calcolo.
 
-su richiesta devono essere rispettivamente sbrigati o prese urgentemente; o
+###### Art. 107 Calcolo e riscossione (art. 99 cpv. 4 lett. a e c LGD)
 
-b.
+<sup>1</sup> La tassa di vigilanza è riscossa sulla base dei costi effettivi di vigilanza dell’anno precedente.
 
-devono essere rispettivamente sbrigati o prese fuori degli orari normali di
-lavoro.
+<sup>2</sup> Se la concessione non è rilasciata all’inizio di un anno civile, nel primo anno la tassa di vigilanza è dovuta *pro rata temporis*.
 
-Sezione 3: Tassa di vigilanza sulle case da gioco
-Art. 106
+<sup>3</sup> Nel primo anno d’esercizio, la tassa di vigilanza è calcolata in base al prodotto lordo preventivato dei giochi.
 
-Ripartizione dei costi di vigilanza
-(art. 99 cpv. 4 LGD)
+###### Art. 108 Scadenza, interessi e prescrizione
 
-1 I costi di vigilanza si compongono delle spese della CFCG e di altri servizi di cui si
+La scadenza, gli interessi e la prescrizione sono retti per analogia dall’ordinanza generale dell’8 settembre 2004[^10] sugli emolumenti.
 
-avvale la CFCG.
-2 I costi della vigilanza sull’offerta di giochi terrestri delle case da gioco titolari di
+## Sezione 4: Autorità intercantonale di vigilanza e d’esecuzione
 
-una concessione sono fatturati a queste ultime in funzione delle loro quote al prodotto lordo dei giochi terrestri realizzato nel periodo di calcolo.
-3 I costi della vigilanza sull’offerta di giochi in linea delle case da gioco titolari di
+###### Art. 109 Trasmissione di dati a scopi di ricerca
 
-una concessione sono fatturati a queste ultime in funzione delle loro quote al prodotto lordo dei giochi in linea realizzato nel periodo di calcolo.
+Per scopi di ricerca e su domanda motivata, l’Autorità intercantonale rende accessibili in forma anonimizzata alle autorità sociali e sanitarie nonché alle cerchie scientifiche i dati raccolti nell’ambito della sua vigilanza sulla protezione sociale. Tiene debitamente conto del segreto d’affari degli organizzatori di giochi in denaro.
 
-33
+###### Art. 110 Lotta contro la manipolazione di competizioni sportive
 
-935.511
-Art. 107
+<sup>1</sup> L’Autorità intercantonale è designata quale piattaforma nazionale secondo l’articolo 13 della Convenzione del Consiglio d’Europa del 18 settembre 2014[^11] sulla manipolazione delle competizioni sportive.
 
-Servizi
+<sup>2</sup> Quale piattaforma informativa riceve le informazioni sulla lotta contro la manipolazione di competizioni sportive, in particolare su scommesse atipiche o sospette, le raccoglie, le tratta e le trasmette conformemente all’articolo 73.
 
-Calcolo e riscossione
-(art. 99 cpv. 4 lett. a e c LGD)
+## Sezione 5: Segretariato dell’organo di coordinamento
 
-1 La tassa di vigilanza è riscossa sulla base dei costi effettivi di vigilanza dell’anno
+###### Art. 111
 
-precedente.
-2 Se la concessione non è rilasciata all’inizio di un anno civile, nel primo anno la
+<sup>1</sup> Il segretariato prepara gli affari dell’organo di coordinamento ed esegue le sue decisioni.
 
-tassa di vigilanza è dovuta pro rata temporis.
-3 Nel primo anno d’esercizio, la tassa di vigilanza è calcolata in base al prodotto
+<sup>2</sup> È diretto dall’autorità incaricata dell’alta vigilanza sull’esecuzione della LGD.
 
-lordo preventivato dei giochi.
-Art. 108
+<sup>3</sup> I costi del segretariato sono suddivisi a metà tra la Confederazione e i Cantoni.
 
-Scadenza, interessi e prescrizione
+# Capitolo 9: Tassa sulle case da gioco
 
-La scadenza, gli interessi e la prescrizione sono retti per analogia dall’ordinanza
-generale dell’8 settembre 20049 sugli emolumenti.
+## Sezione 1: Oggetto e aliquota della tassa sulle case da gioco
 
-Sezione 4: Autorità intercantonale di vigilanza e d’esecuzione
-Art. 109
+###### Art. 112 Vincite legittime (art. 119 LGD)
 
-Trasmissione di dati a scopi di ricerca
+Una vincita è considerata legittima se conseguita nel rispetto delle regole di gioco, delle prescrizioni tecniche e delle tabelle delle vincite.
 
-Per scopi di ricerca e su domanda motivata, l’Autorità intercantonale rende accessibili in forma anonimizzata alle autorità sociali e sanitarie nonché alle cerchie scientifiche i dati raccolti nell’ambito della sua vigilanza sulla protezione sociale. Tiene
-debitamente conto del segreto d’affari degli organizzatori di giochi in denaro.
-Art. 110
+###### Art. 113 Separazione delle poste gratuite dal prodotto lordo dei giochi
 
-Lotta contro la manipolazione di competizioni sportive
+<sup>1</sup> Le poste gratuite di cui beneficiano i giocatori a causa dei giochi o dei crediti di gioco gratuiti approvati dalla CFCG non fanno parte del prodotto lordo dei giochi.
 
-1 L’Autorità intercantonale è designata quale piattaforma nazionale secondo l’arti-
+<sup>2</sup> Se, per i giochi terrestri, il valore dei giochi gratuiti e dei crediti di gioco gratuiti supera per anno civile lo 0,3 per cento del prodotto lordo dei giochi terrestri realizzato dalla casa da gioco, la quota eccedente lo 0,3 per cento confluisce nel prodotto lordo dei giochi.
 
-colo 13 della Convenzione del Consiglio d’Europa del 18 settembre 201410 sulla
-manipolazione delle competizioni sportive.
-2 Quale piattaforma informativa riceve le informazioni sulla lotta contro la manipolazione di competizioni sportive, in particolare su scommesse atipiche o sospette, le
-raccoglie, le tratta e le trasmette conformemente all’articolo 73.
+###### Art. 114 Aliquota della tassa sul prodotto lordo dei giochi realizzato da case da gioco terrestri (art. 120 LGD)
 
-Sezione 5: Segretariato dell’organo di coordinamento
-Art. 111
-1 Il segretariato prepara gli affari dell’organo di coordinamento ed esegue le sue
+<sup>1</sup> L’aliquota di base della tassa sul prodotto lordo dei giochi realizzato nelle case da gioco terrestri ammonta al 40 per cento. La tassa è riscossa sui prodotti lordi dei giochi fino a 10 milioni di franchi.
 
-decisioni.
-2 È diretto dall’autorità incaricata dell’alta vigilanza sull’esecuzione della LGD.
-3 I costi del segretariato sono suddivisi a metà tra la Confederazione e i Cantoni.
+<sup>2</sup> Per ogni ulteriore milione di franchi l’aliquota della tassa aumenta dello 0,5 per cento fino a raggiungere l’aliquota massima dell’80 per cento.
 
-9
-10
+<sup>3</sup> Il Consiglio federale decide ogni anno in merito a un’eventuale riduzione della tassa secondo l’articolo 120 capoverso 3 LGD.
 
-34
+###### Art. 115 Aliquota della tassa sul prodotto lordo dei giochi realizzato con giochi in linea (art. 120 LGD)
 
-RS 172.041.1
-RS 0.415.4; FF 2018 837
+<sup>1</sup> L’aliquota di base della tassa sul prodotto lordo dei giochi realizzato con giochi in linea ammonta al 20 per cento. La tassa è riscossa su prodotti lordi di giochi fino a 3 milioni di franchi.
 
-Giochi in denaro. O
+<sup>2</sup>
 
-935.511
+L’aliquota della tassa aumenta fino a raggiungere l’aliquota massima dell’80 per cento secondo la progressione seguente:
 
-Capitolo 9: Tassa sulle case da gioco
-Sezione 1: Oggetto e aliquota della tassa sulle case da gioco
-Art. 112
+- a. 2 per cento per ogni *tranche* di 1 milione di franchi del prodotto lordo dei giochi tra 3 e 10 milioni di franchi;
+- b. 1 per cento per ogni *tranche* di 1 milione di franchi del prodotto lordo dei giochi tra 10 e 20 milioni di franchi;
+- c. 0,5 per cento per ogni *tranche* di 1 milione di franchi del prodotto lordo dei giochi tra 20 e 40 milioni di franchi;
+- d. 0,5 per cento per ogni *tranche* di 4 milioni di franchi del prodotto lordo dei giochi tra 40 e 80 milioni di franchi;
+- e. 0,5 per cento per ogni *tranche* di 10 milioni di franchi del prodotto lordo dei giochi a partire da 80 milioni di franchi.
 
-Vincite legittime
-(art. 119 LGD)
+<sup>3</sup> Il Consiglio federale decide ogni anno in merito a un’eventuale riduzione della tassa secondo l’articolo 120 capoverso 3 LGD.
 
-Una vincita è considerata legittima se conseguita nel rispetto delle regole di gioco,
-delle prescrizioni tecniche e delle tabelle delle vincite.
-Art. 113
+###### Art. 116 Investimento dei proventi in progetti d’interesse pubblico per la regione (art. 121 cpv. 1 LGD)
 
-Separazione delle poste gratuite dal prodotto lordo dei giochi
+<sup>1</sup> Le case da gioco titolari di una concessione B beneficiano delle agevolazioni fiscali di cui all’articolo 121 capoverso 1 LGD, se utilizzano i loro proventi in misura importante per progetti d’interesse pubblico per la regione.
 
-1 Le poste gratuite di cui beneficiano i giocatori a causa dei giochi o dei crediti di
+<sup>2</sup> La CFCG decide ogni anno sulla concessione dell’agevolazione fiscale e sulla relativa entità. Quest’ultima è calcolata conformemente all’allegato 1 in funzione del rapporto tra l’importo investito per progetti di interesse pubblico per la regione e il prodotto netto dei giochi risultante dalla differenza tra il prodotto lordo dei giochi e la tassa sulle case da gioco.
 
-gioco gratuiti approvati dalla CFCG non fanno parte del prodotto lordo dei giochi.
-2 Se, per i giochi terrestri, il valore dei giochi gratuiti e dei crediti di gioco gratuiti
+<sup>3</sup>
 
-supera per anno civile lo 0,3 per cento del prodotto lordo dei giochi terrestri realizzato dalla casa da gioco, la quota eccedente lo 0,3 per cento confluisce nel prodotto
-lordo dei giochi.
-Art. 114
+Sono considerati segnatamente d’interesse pubblico i progetti volti a promuovere:
 
-Aliquota della tassa sul prodotto lordo dei giochi realizzato
-da case da gioco terrestri
-(art. 120 LGD)
+- a. la cultura, in particolare le opere artistiche, nonché le manifestazioni culturali;
+- b. lo sport e le manifestazioni sportive;
+- c provvedimenti nel campo sociale, della salute pubblica e della formazione.
 
-1 L’aliquota di base della tassa sul prodotto lordo dei giochi realizzato nelle case da
+<sup>4</sup> I versamenti in favore dei partiti politici, nonché le donazioni ad azionisti della casa da gioco o a istituzioni non indipendenti dalla casa da gioco non comportano un’agevolazione fiscale.
 
-gioco terrestri ammonta al 40 per cento. La tassa è riscossa sui prodotti lordi dei
-giochi fino a 10 milioni di franchi.
-2 Per ogni ulteriore milione di franchi l’aliquota della tassa aumenta dello 0,5 per
+###### Art. 117 Agevolazione per case da gioco titolari di una concessione B dipendenti dal turismo stagionale (art. 121 cpv. 2 LGD)
 
-cento fino a raggiungere l’aliquota massima dell’80 per cento.
-3 Il Consiglio federale decide ogni anno in merito a un’eventuale riduzione della
+<sup>1</sup>
 
-tassa secondo l’articolo 120 capoverso 3 LGD.
-Art. 115
+Le case da gioco titolari di una concessione B beneficiano dell’agevolazione di cui all’articolo 121 capoverso 2 LGD alle condizioni seguenti:
 
-Aliquota della tassa sul prodotto lordo dei giochi realizzato
-con giochi in linea
-(art. 120 LGD)
+- a. sono ubicate in una regione nella quale il turismo svolge un ruolo capitale e presenta un carattere marcatamente stagionale;
+- b. dipendono direttamente dal turismo stagionale.
 
-1 L’aliquota di base della tassa sul prodotto lordo dei giochi realizzato con giochi in
+<sup>2</sup> Il Consiglio federale fissa nella concessione l’agevolazione fiscale; tiene conto dell’importanza e della durata della stagione turistica.
 
-linea ammonta al 20 per cento. La tassa è riscossa su prodotti lordi di giochi fino a
-3 milioni di franchi.
-2 L’aliquota della tassa aumenta fino a raggiungere l’aliquota massima dell’80 per
+<sup>3</sup> Esso valuta in particolare se il prodotto lordo dei giochi è soggetto alle medesime fluttuazioni stagionali del turismo.
 
-cento secondo la progressione seguente:
-a.
+## Sezione 2: Tassazione e riscossione della tassa sulle case da gioco
 
-2 per cento per ogni tranche di 1 milione di franchi del prodotto lordo dei
-giochi tra 3 e 10 milioni di franchi;
+###### Art. 118 Periodo fiscale (art. 123 LGD)
 
-b.
+<sup>1</sup> La tassa sulle case da gioco è riscossa per anno civile.
 
-1 per cento per ogni tranche di 1 milione di franchi del prodotto lordo dei
-giochi tra 10 e 20 milioni di franchi;
+<sup>2</sup> L’obbligo fiscale nasce con l’inizio dell’esercizio della casa da gioco e termina con la sua cessazione.
 
-c.
+<sup>3</sup> L’esercizio commerciale ordinario coincide con l’anno civile.
 
-0,5 per cento per ogni tranche di 1 milione di franchi del prodotto lordo dei
-giochi tra 20 e 40 milioni di franchi;
-35
+<sup>4</sup> Se l’obbligo fiscale inizia o termina nel corso dell’anno civile, per il calcolo dell’aliquota fiscale il prodotto lordo dei giochi è convertito su dodici mesi.
 
-935.511
+###### Art. 119 Conteggi e dichiarazioni d’imposta (art. 123 LGD)
 
-Servizi
+<sup>1</sup> All’inizio di ogni mese la casa da gioco inoltra alla CFCG un conteggio del prodotto lordo dei giochi conseguito nel mese precedente. Allestisce un conteggio separato del prodotto lordo dei giochi da tavolo, degli apparecchi automatici per giochi in denaro e dei giochi in linea.
 
-d.
+<sup>2</sup> All’inizio di ogni trimestre e di ogni anno civile, la casa da gioco inoltra alla CFCG una dichiarazione d’imposta sul prodotto lordo dei giochi conseguito nel trimestre o nell’anno civile precedente.
 
-0,5 per cento per ogni tranche di 4 milioni di franchi del prodotto lordo dei
-giochi tra 40 e 80 milioni di franchi;
+<sup>3</sup> La CFCG mette a disposizione i moduli per i conteggi e le dichiarazioni d’imposta.
 
-e.
+###### Art. 120 Giustificativi supplementari per i giochi da tavolo
 
-0,5 per cento per ogni tranche di 10 milioni di franchi del prodotto lordo dei
-giochi a partire da 80 milioni di franchi.
+Le case da gioco allestiscono quotidianamente un conteggio del prodotto lordo dei giochi da tavolo.
 
-3 Il Consiglio federale decide ogni anno in merito a un’eventuale riduzione della
+###### Art. 121 Giustificativi supplementari per i giochi in denaro automatizzati
 
-tassa secondo l’articolo 120 capoverso 3 LGD.
-Art. 116
+<sup>1</sup> Per consentire la verifica del prodotto lordo dei giochi in denaro automatizzati, le case da gioco verbalizzano giornalmente i dati da registrare mediante il SECC secondo le prescrizioni del DFGP.
 
-Investimento dei proventi in progetti d’interesse pubblico
-per la regione
-(art. 121 cpv. 1 LGD)
+<sup>2</sup> Almeno una volta al mese verbalizzano il rilevamento dei contatori. Registrano eventuali irregolarità e le comunicano alla CFCG. Accertano inoltre i dati corretti e l’origine delle irregolarità.
 
-1 Le case da gioco titolari di una concessione B beneficiano delle agevolazioni
+###### Art. 122 Giustificativi supplementari per i giochi in linea
 
-fiscali di cui all’articolo 121 capoverso 1 LGD, se utilizzano i loro proventi in misura importante per progetti d’interesse pubblico per la regione.
-2 La CFCG decide ogni anno sulla concessione dell’agevolazione fiscale e sulla
+Per consentire la verifica del prodotto lordo dei giochi in linea, le case da gioco verbalizzano giornalmente i dati da registrare nel SRD secondo le prescrizioni del DFGP.
 
-relativa entità. Quest’ultima è calcolata conformemente all’allegato 1 in funzione del
-rapporto tra l’importo investito per progetti di interesse pubblico per la regione e il
-prodotto netto dei giochi risultante dalla differenza tra il prodotto lordo dei giochi e
-la tassa sulle case da gioco.
-3 Sono considerati segnatamente d’interesse pubblico i progetti volti a promuovere:
+###### Art. 123 Versamento di acconti (art. 123 LGD)
 
-a.
+<sup>1</sup> Le case da gioco versano acconti sulla base delle dichiarazioni trimestrali d’imposta applicando l’aliquota della tassa del periodo fiscale precedente. Qualora detta aliquota non sia stata determinata, la riscossione degli acconti avviene applicando l’aliquota stimata dalla CFCG per il periodo fiscale in corso.
 
-la cultura, in particolare le opere artistiche, nonché le manifestazioni culturali;
+<sup>2</sup> Gli acconti sono esigibili entro 30 giorni dopo la fine del trimestre civile.
 
-b.
+<sup>3</sup> Essi sono tenuti in considerazione nel calcolo della tassa definitiva dovuta. Le eccedenze sono rimborsate.
 
-lo sport e le manifestazioni sportive;
+###### Art. 124 Tassazione ed esigibilità (art. 99 cpv. 1 e 123 LGD)
 
-c
+<sup>1</sup> La CFCG determina la tassa sulle case da gioco sulla base dei conteggi e delle dichiarazioni d’imposta.
 
-provvedimenti nel campo sociale, della salute pubblica e della formazione.
+<sup>2</sup> Se, nonostante un sollecito, la casa da gioco non inoltra una dichiarazione d’imposta oppure se, per mancanza di documenti affidabili, il prodotto lordo dei giochi non può essere determinato con la precisione desiderata, la CFCG procede alla tassazione d’ufficio.
 
-4 I versamenti in favore dei partiti politici, nonché le donazioni ad azionisti della
+<sup>3</sup> La CFCG riscuote un emolumento per la tassazione e la riscossione della tassa sulle case da gioco.
 
-casa da gioco o a istituzioni non indipendenti dalla casa da gioco non comportano
-un’agevolazione fiscale.
-Art. 117
+<sup>4</sup> La tassa è esigibile entro 30 giorni dopo la tassazione.
 
-Agevolazione per case da gioco titolari di una concessione B
-dipendenti dal turismo stagionale
-(art. 121 cpv. 2 LGD)
+###### Art. 125 Interessi (art. 123 LGD)
 
-1 Le case da gioco titolari di una concessione B beneficiano dell’agevolazione di cui
+<sup>1</sup> Sugli acconti e sulle tasse versati in ritardo, senza sollecito, è dovuto un interesse di mora.
 
-all’articolo 121 capoverso 2 LGD alle condizioni seguenti:
-a.
+<sup>2</sup> A partire dall’esigibilità della tassa, sugli acconti e sulle tasse riscossi in eccesso è concesso un interesse rimunerativo sulle eccedenze d’imposta da restituire.
 
-sono ubicate in una regione nella quale il turismo svolge un ruolo capitale e
-presenta un carattere marcatamente stagionale;
+<sup>3</sup> Le aliquote degli interessi di mora e degli interessi rimunerativi sulle eccedenze d’imposta da restituire corrispondono alle aliquote stabilite dal Dipartimento federale delle finanze in virtù degli articoli 162–164 della legge federale del 14 dicembre 1990[^12] sull’imposta federale diretta.
 
-b.
+###### Art. 126 Tassazione e riscossione della tassa cantonale (art. 123 cpv. 2 LGD)
 
-dipendono direttamente dal turismo stagionale.
+<sup>1</sup> Nel caso in cui, su domanda di un Cantone, la CFCG riscuota la tassa cantonale, sono applicabili per analogia le disposizioni sulla tassazione e riscossione della tassa sulle case da gioco.
 
-2 Il Consiglio federale fissa nella concessione l’agevolazione fiscale; tiene conto
+<sup>2</sup> La CFCG trasferisce l’importo riscosso direttamente al Cantone.
 
-dell’importanza e della durata della stagione turistica.
-3 Esso valuta in particolare se il prodotto lordo dei giochi è soggetto alle medesime
+<sup>3</sup> I costi sopportati dalla CFCG per la tassazione e la riscossione sono a carico del Cantone.
 
-fluttuazioni stagionali del turismo.
+## Sezione 3: Contabilizzazione della tassa sulle case da gioco e trasmissione all’AVS
 
-36
+###### Art. 127
 
-Giochi in denaro. O
+<sup>1</sup> Il gettito fiscale netto della tassa sulle case da gioco riscosso durante un anno è contabilizzato nel conto finanziario della Confederazione come entrata vincolata in favore del fondo di compensazione dell’AVS.
 
-935.511
+<sup>2</sup> Il gettito fiscale netto corrisponde all’ammontare d’imposta dopo deduzione degli interessi rimunerativi sulle eccedenze d’imposta da restituire.
 
-Sezione 2: Tassazione e riscossione della tassa sulle case da gioco
-Art. 118
+<sup>3</sup> All’inizio del secondo anno successivo alla riscossione della tassa, la Confederazione trasferisce le entrate di cui al capoverso 1 al fondo di compensazione dell’AVS.
 
-Periodo fiscale
-(art. 123 LGD)
+# Capitolo 10: Disposizioni finali
 
-1 La tassa sulle case da gioco è riscossa per anno civile.
-2 L’obbligo fiscale nasce con l’inizio dell’esercizio della casa da gioco e termina con
-la sua cessazione.
-3 L’esercizio commerciale ordinario coincide con l’anno civile.
-4 Se l’obbligo fiscale inizia o termina nel corso dell’anno civile, per il calcolo
-
-dell’aliquota fiscale il prodotto lordo dei giochi è convertito su dodici mesi.
-Art. 119
-
-Conteggi e dichiarazioni d’imposta
-(art. 123 LGD)
-
-1 All’inizio di ogni mese la casa da gioco inoltra alla CFCG un conteggio del prodot-
-
-to lordo dei giochi conseguito nel mese precedente. Allestisce un conteggio separato
-del prodotto lordo dei giochi da tavolo, degli apparecchi automatici per giochi in
-denaro e dei giochi in linea.
-2 All’inizio di ogni trimestre e di ogni anno civile, la casa da gioco inoltra alla
-
-CFCG una dichiarazione d’imposta sul prodotto lordo dei giochi conseguito nel
-trimestre o nell’anno civile precedente.
-3 La CFCG mette a disposizione i moduli per i conteggi e le dichiarazioni d’imposta.
-
-Art. 120
-
-Giustificativi supplementari per i giochi da tavolo
-
-Le case da gioco allestiscono quotidianamente un conteggio del prodotto lordo dei
-giochi da tavolo.
-Art. 121
-
-Giustificativi supplementari per i giochi in denaro automatizzati
-
-1 Per consentire la verifica del prodotto lordo dei giochi in denaro automatizzati, le
-
-case da gioco verbalizzano giornalmente i dati da registrare mediante il SECC
-secondo le prescrizioni del DFGP.
-2 Almeno una volta al mese verbalizzano il rilevamento dei contatori. Registrano
-
-eventuali irregolarità e le comunicano alla CFCG. Accertano inoltre i dati corretti e
-l’origine delle irregolarità.
-Art. 122
-
-Giustificativi supplementari per i giochi in linea
-
-Per consentire la verifica del prodotto lordo dei giochi in linea, le case da gioco
-verbalizzano giornalmente i dati da registrare nel SRD secondo le prescrizioni del
-DFGP.
-
-37
-
-935.511
-Art. 123
-
-Servizi
-
-Versamento di acconti
-(art. 123 LGD)
-
-1 Le
-
-case da gioco versano acconti sulla base delle dichiarazioni trimestrali
-d’imposta applicando l’aliquota della tassa del periodo fiscale precedente. Qualora
-detta aliquota non sia stata determinata, la riscossione degli acconti avviene applicando l’aliquota stimata dalla CFCG per il periodo fiscale in corso.
-
-2 Gli acconti sono esigibili entro 30 giorni dopo la fine del trimestre civile.
-3 Essi sono tenuti in considerazione nel calcolo della tassa definitiva dovuta. Le
-
-eccedenze sono rimborsate.
-Art. 124
-
-Tassazione ed esigibilità
-(art. 99 cpv. 1 e 123 LGD)
-
-1 La CFCG determina la tassa sulle case da gioco sulla base dei conteggi e delle
-
-dichiarazioni d’imposta.
-2 Se,
-
-nonostante un sollecito, la casa da gioco non inoltra una dichiarazione
-d’imposta oppure se, per mancanza di documenti affidabili, il prodotto lordo dei
-giochi non può essere determinato con la precisione desiderata, la CFCG procede
-alla tassazione d’ufficio.
-
-3 La CFCG riscuote un emolumento per la tassazione e la riscossione della tassa
-
-sulle case da gioco.
-4 La tassa è esigibile entro 30 giorni dopo la tassazione.
-
-Art. 125
-
-Interessi
-(art. 123 LGD)
-
-1 Sugli acconti e sulle tasse versati in ritardo, senza sollecito, è dovuto un interesse
-
-di mora.
-2 A partire dall’esigibilità della tassa, sugli acconti e sulle tasse riscossi in eccesso è
-
-concesso un interesse rimunerativo sulle eccedenze d’imposta da restituire.
-3 Le aliquote degli interessi di mora e degli interessi rimunerativi sulle eccedenze
-
-d’imposta da restituire corrispondono alle aliquote stabilite dal Dipartimento federale delle finanze in virtù degli articoli 162–164 della legge federale del 14 dicembre
-199011 sull’imposta federale diretta.
-Art. 126
-
-Tassazione e riscossione della tassa cantonale
-(art. 123 cpv. 2 LGD)
-
-1 Nel caso in cui, su domanda di un Cantone, la CFCG riscuota la tassa cantonale,
-
-sono applicabili per analogia le disposizioni sulla tassazione e riscossione della tassa
-sulle case da gioco.
-2 La CFCG trasferisce l’importo riscosso direttamente al Cantone.
-
-11
-
-38
-
-RS 642.11
-
-Giochi in denaro. O
-
-935.511
-
-3 I costi sopportati dalla CFCG per la tassazione e la riscossione sono a carico del
-Cantone.
-
-Sezione 3:
-Contabilizzazione della tassa sulle case da gioco e trasmissione all’AVS
-Art. 127
-1 Il gettito fiscale netto della tassa sulle case da gioco riscosso durante un anno è
-
-contabilizzato nel conto finanziario della Confederazione come entrata vincolata in
-favore del fondo di compensazione dell’AVS.
-2 Il gettito fiscale netto corrisponde all’ammontare d’imposta dopo deduzione degli
-
-interessi rimunerativi sulle eccedenze d’imposta da restituire.
-3 All’inizio del secondo anno successivo alla riscossione della tassa, la Confedera-
-
-zione trasferisce le entrate di cui al capoverso 1 al fondo di compensazione
-dell’AVS.
-
-Capitolo 10: Disposizioni finali
-Art. 128
-
-Abrogazione e modifica di altri atti normativi
+###### Art. 128 Abrogazione e modifica di altri atti normativi
 
 L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’allegato 2.
-Art. 129
 
-Esclusioni dal gioco secondo il vecchio diritto
+###### Art. 129 Esclusioni dal gioco secondo il vecchio diritto
 
-Le persone, che, in applicazione dell’articolo 22 capoverso 1 lettere a e b e capoverso 4 della legge del 18 dicembre 199812 sulle case da gioco (LCG), sono iscritte nel
-registro delle persone escluse dal gioco allestito dalle case da gioco ai sensi
-dell’articolo 22 capoverso 5 LCG, sono iscritte nel registro delle persone escluse dal
-gioco secondo l’articolo 82 LGD.
-Art. 130
+Le persone, che, in applicazione dell’articolo 22 capoverso 1 lettere a e b e capoverso 4 della legge del 18 dicembre 1998[^13] sulle case da gioco (LCG), sono iscritte nel registro delle persone escluse dal gioco allestito dalle case da gioco ai sensi dell’articolo 22 capoverso 5 LCG, sono iscritte nel registro delle persone escluse dal gioco secondo l’articolo 82 LGD.
 
-Apparecchi automatici per i giochi di destrezza qualificati secondo
-il vecchio diritto
+###### Art. 130 Apparecchi automatici per i giochi di destrezza qualificati secondo il vecchio diritto
 
-Gli apparecchi automatici per i giochi di destrezza qualificati in modo definitivo
-dalla CFCG in virtù della LCG13 sono considerati giochi di destrezza automatizzati
-ai sensi della LGD.
-Art. 131
+Gli apparecchi automatici per i giochi di destrezza qualificati in modo definitivo dalla CFCG in virtù della LCG[^14] sono considerati giochi di destrezza automatizzati ai sensi della LGD.
 
-Entrata in vigore
+###### Art. 131 Entrata in vigore
 
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2019,
+<sup>1</sup>
 
-eccettuate le seguenti disposizioni:
-12
-13
+Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2019, eccettuate le seguenti disposizioni:
 
-[RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
-[RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
+- a. gli articoli 92–95 entrano in vigore il 1° luglio 2019;
+- b. gli articoli 41*a* e 41*c* dell’allegato 2 cifra II numero 3 entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2<sup>bis</sup> lettera a<sup>bis</sup>, 20*a*, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 2018[^15] della legge federale del 13 ottobre 1965[^16] sull’imposta preventiva.
 
-39
-
-935.511
-
-Servizi
-
-a.
-
-gli articoli 92–95 entrano in vigore il 1° luglio 2019;
-
-b.
-
-gli articoli 41a e 41c dell’allegato 2 cifra II numero 3 entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2bis lettera abis,
-20a, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 201814 della legge federale del 13 ottobre 196515 sull’imposta preventiva.
-
-2 Se i risultati della votazione del 10 giugno 2018 sono omologati soltanto dopo il
-
-24 dicembre 2018, la presente ordinanza entra in vigore il 1° gennaio 2020, eccettuate le seguenti disposizioni: gli articoli 41a e 41c dell’allegato 2 cifra II numero 3
-entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2bis lettera abis, 20a, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica
-del 28 settembre 2018 della legge federale del 13 ottobre 1965 sull’imposta preventiva.
-
-14
-15
-
-40
-
-FF 2018 5121
-RS 642.21
-
-935.511
-
-Giochi in denaro. O
+<sup>2</sup> Se i risultati della votazione del 10 giugno 2018 sono omologati soltanto dopo il 24 dicembre 2018, la presente ordinanza entra in vigore il 1° gennaio 2020, eccettuate le seguenti disposizioni: gli articoli 41*a* e 41*c* dell’allegato 2 cifra II numero 3 entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2<sup>bis</sup> lettera a<sup>bis</sup>, 20*a*, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 2018 della legge federale del 13 ottobre 1965 sull’imposta preventiva.
 
 Allegato 1
+
 (art. 116)
 
-Agevolazioni fiscali in relazione all’investimento dei proventi
-in progetti d’interesse generale
-Rapporto tra l’importo investito
-per progetti d’interesse generale per
-la regione e il prodotto netto dei giochi
+# Agevolazioni fiscali in relazione all’investimento dei proventi in progetti d’interesse generale
 
-Riduzione dell’aliquota della tassa
-
-< 1/8
-< 2/8
-< 3/8
-< 4/8
-< 5/8
-da 5/8
-
-0%
-5%
-10 %
-15 %
-20 %
-25 %
-
-41
-
-935.511
-
-Servizi
+| Rapporto tra l’importo investito per progetti d’interesse generale per la regione e il prodotto netto dei giochi | Riduzione dell’aliquota della tassa |
+|---|---|
+| < 1/8 | 0 % |
+| < 2/8 | 5 % |
+| < 3/8 | 10 % |
+| < 4/8 | 15 % |
+| < 5/8 | 20 % |
+| da 5/8 | 25 % |
 
 Allegato 2
+
 (art. 128)
 
-Abrogazione e modifica di altri atti normativi
+# Abrogazione e modifica di altri atti normativi
+
 I
+
 Sono abrogate:
-1.
 
-l’ordinanza del 27 maggio 192416 relativa alla legge federale concernente le
-lotterie e le scommesse professionalmente organizzate;
-
-2.
-
-l’ordinanza del 24 settembre 200417 sulle case da gioco.
+- 1. l’ordinanza del 27 maggio 1924[^17] relativa alla legge federale concernente le lotterie e le scommesse professionalmente organizzate;
+- 2. l’ordinanza del 24 settembre 2004[^18] sulle case da gioco.
 
 II
+
 Gli atti normativi qui appresso sono modificati come segue:
-...18
 
-16
-17
-18
+...[^19]
 
-42
-
-[CS 10 262; RU 1948 1135 art. 1, 1997 2779 n. II 63, 2006 4705 n. II 105, 2007 4477 n.
-IV 79, 2011 4913 art. 4]
-[RU 2004 4395, 2007 3989 all. n. II 9 n. IV 80, 2009 5037, 2010 5545, 2015 4019 all. n.
-4, 2017 27]
-Le mod. possono essere consultate alla RU 2018 5155.
+[^1]: RS 935.51
+[^2]: RS 946.231
+[^3]: RS 946.231
+[^4]: www.fer.ch. Cfr. O del 21 novembre 2012 sulle norme contabili riconosciute (RS 221.432).
+[^5]: RS 946.512
+[^6]: RS 235.1
+[^7]: RS 415.0
+[^8]: Nuova espr. giusta l’all. n. 1 dell’O del 18 novembre 2020, in vigore dal 1° gennaio 2021 (RU 2020 6183). Di detta mod. é tenuto conto in tutto il presente testo.
+[^9]: RS 152.1
+[^10]: RS 172.041.1
+[^11]: RS 0.415.4
+[^12]: RS 642.11
+[^13]: [RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
+[^14]: [RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
+[^15]: FF 2018 5121
+[^16]: RS 642.21
+[^17]: [CS 10 262; RU 1948 1135 art. 1, 1997 2779 n. II 63, 2006 4705 n. II 105, 2007 4477 n. IV 79, 2011 4913 art. 4]
+[^18]: [RU 2004 4395, 2007 3989 all. n. II 9 n. IV 80, 2009 5037, 2010 5545, 2015 4019 all. n. 4, 2017 27]
+[^19]: Le mod. possono essere consultate alla RU 2018 5155.
