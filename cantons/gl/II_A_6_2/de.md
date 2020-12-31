@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/2/versions/2135/show_as_json"
+version: "2021-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/2/versions/2168/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung
 
 (PV)
 
-Vom 06.07.2017 (Stand 01.01.2020)
+Vom 06.07.2017 (Stand 01.01.2021)
 
 Der Regierungsrat,
 
@@ -936,7 +936,7 @@ erlässt:
 
 ###### Art. 90 Erfassung und Ausrichtung
 
-<sup>1</sup> Die Auszahlung der Inkonvenienzentschädigung erfolgt in der Regel vierteljährlich.
+<sup>1</sup> Die Auszahlung der Inkonvenienzentschädigung erfolgt in der Regel monatlich. \*
 
 <sup>2</sup> Sie sind gemäss den Weisungen des Personaldienstes zu erfassen und ihm rechtzeitig für die Auszahlung zu melden.
 
@@ -987,7 +987,7 @@ erlässt:
 
 <sup>1</sup> Die Angestellten der kantonalen Verwaltung haben die Auslagen nach den Vorgaben des Personaldienstes zu erfassen und ihm zusammen mit den Belegen einzureichen.
 
-<sup>2</sup> Die Auszahlung erfolgt in der Regel vierteljährlich.
+<sup>2</sup> Die Auszahlung erfolgt in der Regel monatlich. \*
 
 ###### Art. 96 Kontrolle
 
@@ -1309,12 +1309,16 @@ SBE 2017 12
 |---|---|---|---|---|
 | 06.07.2017 | 01.08.2017 | Erlass | Erstfassung | SBE 2017 12 |
 | 10.12.2019 | 01.01.2020 | Art. A1-1 Abs. 1, a., 3. | eingefügt | SBE 2019 39 |
+| 09.06.2020 | 01.01.2021 | Art. 90 Abs. 1 | geändert | SBE 2020 23 |
+| 09.06.2020 | 01.01.2021 | Art. 95 Abs. 2 | geändert | SBE 2020 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.07.2017 | 01.08.2017 | Erstfassung | SBE 2017 12 |
+| Art. 90 Abs. 1 | 09.06.2020 | 01.01.2021 | geändert | SBE 2020 23 |
+| Art. 95 Abs. 2 | 09.06.2020 | 01.01.2021 | geändert | SBE 2020 23 |
 | Art. A1-1 Abs. 1, a., 3. | 10.12.2019 | 01.01.2020 | eingefügt | SBE 2019 39 |
 
 [^1]: GS II A/6/1
