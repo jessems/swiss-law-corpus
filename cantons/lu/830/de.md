@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "830"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2016-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/830/versions/2798/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/830/versions/3708/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11117"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-vom 28.04.2009 (Stand 01.04.2016)
+vom 28.04.2009 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -83,9 +83,9 @@ beschliesst:
 
 <sup>1</sup> Die Anwendung von Arzneimitteln durch
 
-- a. Chiropraktorinnen und Chiropraktoren richtet sich nach der Verordnung über die universitären Medizinalberufe vom 28. April 2009[^6],
-- b. Dentalhygienikerinnen und -hygieniker, Hebammen und Entbindungshelfer sowie durch Rettungssanitäterinnen und -sanitäter richtet sich nach der Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten vom 28. April 2009[^7],
-- c. Therapeutinnen und Therapeuten der Komplementärmedizin richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^8].
+- a. \* Chiropraktorinnen und Chiropraktoren richtet sich nach der Medizinalberufeverordnung vom 28. April 2009[^6],
+- b. \* Dentalhygienikerinnen und -hygieniker, Hebammen, Rettungssanitäterinnen und -sanitäter sowie durch Naturheilpraktikerinnen und -praktiker richtet sich nach der Gesundheitsberufeverordnung vom 28. April 2009[^7].
+- c. \* …
 
 ###### § 10 Beschriftung
 
@@ -110,18 +110,18 @@ beschliesst:
 <sup>1</sup> Rezepte für Heilmittel sind nur gültig, wenn sie folgende Angaben enthalten:
 
 - a. den Namen der ausstellenden Person und deren Praxis- oder Betriebsadresse in Druckschrift,
-- b. die eigenhändige Unterschrift der ausstellenden Person; eine qualifizierte elektronische Signatur im Sinn von Artikel 14 Absatz 2 bis des schweizerischen Obligationenrechts[^9] ist der eigenhändigen Unterschrift gleichgestellt,
+- b. die eigenhändige Unterschrift der ausstellenden Person; eine qualifizierte elektronische Signatur im Sinn von Artikel 14 Absatz 2 bis des schweizerischen Obligationenrechts[^8] ist der eigenhändigen Unterschrift gleichgestellt,
 - c. den Namen und den Jahrgang des Patienten oder der Patientin,
 - d. das Datum der Ausstellung,
 - e. die Art und die Menge der abzugebenden Heilmittel.
 
 <sup>2</sup> Rezepte für Heilmittel sind, soweit nichts anderes verordnet wurde oder sich aus den Umständen ergibt, längstens ein Jahr gültig. Dauerrezepte sind längstens zwei Jahre gültig.
 
-<sup>3</sup> Rezepte für Betäubungsmittel sind nach den Vorschriften von Artikel 43 der eidgenössischen Betäubungsmittelverordnung vom 29. Mai 1996[^10] auszustellen. Sie sind nur gültig, wenn sie auf den von der Dienststelle Gesundheit und Sport abgegebenen nummerierten Rezeptformularen ausgestellt werden.
+<sup>3</sup> Rezepte für Betäubungsmittel sind nach den Vorschriften von Artikel 43 der eidgenössischen Betäubungsmittelverordnung vom 29. Mai 1996[^9] auszustellen. Sie sind nur gültig, wenn sie auf den von der Dienststelle Gesundheit und Sport abgegebenen nummerierten Rezeptformularen ausgestellt werden.
 
 ###### § 14 Ausführung von Rezepten
 
-<sup>1</sup> Rezepte sind nach den Vorschriften der Person auszuführen, die das Rezept ausstellt. Enthält das Rezept Unstimmigkeiten, nimmt die Abgabestelle mit der rezeptausstellenden Person Kontakt auf. Bei einer Substitution gilt Artikel 52a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^11] auch im überobligatorischen Bereich.
+<sup>1</sup> Rezepte sind nach den Vorschriften der Person auszuführen, die das Rezept ausstellt. Enthält das Rezept Unstimmigkeiten, nimmt die Abgabestelle mit der rezeptausstellenden Person Kontakt auf. Bei einer Substitution gilt Artikel 52a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^10] auch im überobligatorischen Bereich.
 
 <sup>2</sup> Bei auffälligen Rezepten überzeugt sich die Abgabestelle, dass das Rezept von einer berechtigten Person gemäss § 12 ausgestellt wurde.
 
@@ -135,7 +135,7 @@ beschliesst:
 
 <sup>1</sup> Rezepte sind der überbringenden Person auf Verlangen zurückzugeben.
 
-<sup>2</sup> Auffällige oder missbräuchlich verwendete Rezepte sind der Dienststelle Gesundheit und Sport beziehungsweise dem Veterinärdienst[^12] zuzustellen.
+<sup>2</sup> Auffällige oder missbräuchlich verwendete Rezepte sind der Dienststelle Gesundheit und Sport beziehungsweise dem Veterinärdienst[^11] zuzustellen.
 
 # 3 Detailhandelsgeschäfte
 
@@ -151,7 +151,7 @@ beschliesst:
 
 ###### § 19 Hygiene
 
-<sup>1</sup> Hinsichtlich der Hygiene gelten die Artikel 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 2005[^13] als kantonales öffentliches Recht sinngemäss.
+<sup>1</sup> Hinsichtlich der Hygiene gelten die Artikel 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 2005[^12] als kantonales öffentliches Recht sinngemäss.
 
 ## 3.2 Öffentliche Apotheken
 
@@ -200,13 +200,13 @@ beschliesst:
 
 <sup>1</sup> Der verantwortliche Leiter oder die verantwortliche Leiterin einer öffentlichen Apotheke muss in der Regel während der Öffnungszeiten des Betriebs anwesend sein.
 
-<sup>2</sup> Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 16 der Verordnung über die universitären Medizinalberufe vertreten lassen.
+<sup>2</sup> Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 16 der Medizinalberufeverordnung[^13] vertreten lassen. \*
 
 <sup>3</sup> Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
 
 ###### § 26 Tätigkeitsbereich
 
-<sup>1</sup> Der Tätigkeitsbereich der Apothekerinnen und Apotheker, die eine öffentliche Apotheke oder eine Spitalapotheke leiten, richtet sich nach § 14 der Verordnung über die universitären Medizinalberufe.
+<sup>1</sup> Der Tätigkeitsbereich der Apothekerinnen und Apotheker, die eine öffentliche Apotheke oder eine Spitalapotheke leiten, richtet sich nach § 14 der Medizinalberufeverordnung[^14]. \*
 
 ###### § 27 Versandhandel
 
@@ -214,7 +214,7 @@ beschliesst:
 
 <sup>2</sup> Die Bewilligungsvoraussetzungen richten sich nach der Heilmittelgesetzgebung des Bundes.
 
-## 3.3 Privatapotheken
+## 3.3 Privatapotheken von universitären Medizinalpersonen \*
 
 ###### § 28 Betriebsbewilligung
 
@@ -250,11 +250,18 @@ beschliesst:
 
 <sup>3</sup> Es ist verboten, das Behandlungsverhältnis zu beenden, wenn der Patient oder die Patientin beziehungsweise der Tierhalter oder die Tierhalterin die Arzneimittel in einer öffentlichen Apotheke oder in einem anderen Detailhandelsgeschäft beziehen will.
 
-## 3.4 Privatapotheken von Therapeutinnen und Therapeuten der Komplementärmedizin
+## 3.4 Privatapotheken von Naturheilpraktikerinnen und -praktikern \*
 
 ###### § 32
 
-<sup>1</sup> Die Einzelheiten für Privatapotheken von Therapeutinnen und Therapeuten der Komplementärmedizin richten sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport beziehungsweise der Veterinärdienst erteilt Naturheilpraktikerinnen und -praktikern die Betriebsbewilligung für eine Privatapotheke, wenn \*
+
+- a. \* der Gesuchsteller oder die Gesuchstellerin über die kantonale Berufsausübungsbewilligung als Naturheilpraktiker oder -praktikerin für eine Fachrichtung besitzt, welche die Abgabe komplementärmedizinischer Arzneimittel beinhaltet, und
+- b. \* die fachgerechte Lagerung, Überwachung und Abgabe der komplementärmedizinischen Arzneimittel gewährleistet ist.
+
+<sup>2</sup> Die Bewilligung berechtigt dazu, die durch die Swissmedic bezeichneten nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel selbständig abzugeben. \*
+
+<sup>3</sup> Den Bewilligungsinhaberinnen und ‑inhabern ist die Abgabe lediglich für den eigenen Praxisbedarf gestattet. Die Abgabe hat unter der Aufsicht des Bewilligungsinhabers oder der Bewilligungsinhaberin zu erfolgen. Der Handverkauf und die Belieferung von Wiederverkäuferinnen und ‑verkäufern sind verboten. Die Abgabe verschreibungspflichtiger Arzneimittel (Abgabekategorien A und B) ist verboten. \*
 
 ## 3.5 Spitalapotheken und Apotheken in Heimen und anderen Institutionen
 
@@ -304,13 +311,13 @@ beschliesst:
 
 <sup>1</sup> Der verantwortliche Leiter oder die verantwortliche Leiterin einer Drogerie muss in der Regel während der Öffnungszeiten des Betriebs anwesend sein.
 
-<sup>2</sup> Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 20 der Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten vertreten lassen.
+<sup>2</sup> Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 20 der Gesundheitsberufeverordnung[^15] vertreten lassen. \*
 
 <sup>3</sup> Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
 
 ###### § 39 Tätigkeitsbereich
 
-<sup>1</sup> Der Tätigkeitsbereich der Drogistinnen und Drogisten, die eine Drogerie leiten, richtet sich nach § 19 der Verordnung über die anderen bewilligungspflichtige Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten.
+<sup>1</sup> Der Tätigkeitsbereich der Drogistinnen und Drogisten, die eine Drogerie leiten, richtet sich nach § 19 der Gesundheitsberufeverordnung[^16]. \*
 
 ###### § 40 Abgabe aller nicht verschreibungspflichtigen Arzneimittel
 
@@ -328,7 +335,7 @@ beschliesst:
 
 ###### § 43 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Heilmittelverordnung vom 17. Dezember 1985[^14] wird aufgehoben.
+<sup>1</sup> Die Heilmittelverordnung vom 17. Dezember 1985[^17] wird aufgehoben.
 
 ###### § 44 Inkrafttreten
 
@@ -343,7 +350,21 @@ G 2009 113
 | Erlass | 28.04.2009 | 01.06.2009 | Erstfassung | G 2009 113 |
 | § 2 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 4 Abs. 4 | 22.10.2013 | 28.10.2013 | eingefügt | G 2013 566 |
+| § 9 Abs. 1, a. | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 9 Abs. 1, b. | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 9 Abs. 1, c. | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 12 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 25 Abs. 2 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 26 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| Titel 3.3 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| Titel 3.4 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 32 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 32 Abs. 1, a. | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 32 Abs. 1, b. | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 32 Abs. 2 | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 32 Abs. 3 | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 38 Abs. 2 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 39 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -353,18 +374,35 @@ G 2009 113
 | 18.01.2011 | 01.02.2011 | § 2 Abs. 1 | geändert | G 2011 34 |
 | 22.10.2013 | 28.10.2013 | § 4 Abs. 4 | eingefügt | G 2013 566 |
 | 23.02.2016 | 01.04.2016 | § 12 Abs. 1 | geändert | G 2016 12 |
+| 05.01.2021 | 01.01.2021 | § 9 Abs. 1, a. | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 9 Abs. 1, b. | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 9 Abs. 1, c. | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 25 Abs. 2 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 26 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 3.3 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 3.4 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 32 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 32 Abs. 1, a. | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 32 Abs. 1, b. | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 32 Abs. 2 | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 32 Abs. 3 | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 38 Abs. 2 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 39 Abs. 1 | geändert | G 2021-005 |
 
 [^1]: SRL Nr. 800
 [^2]: SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: SR 812.212.27
 [^4]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^5]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 6–8, 11, 13, 16, 17, 20, 21, 27–29 und 33–35 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
-[^6]: SRL Nr. 805 (G 2009 89). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^7]: SRL Nr. 806 (G 2009 97). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^8]: SRL Nr. 806b. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^9]: SR 220
-[^10]: SR 812.121.1
-[^11]: SR 832.10
-[^12]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563) wurde in den §§ 16, 17, 28 und 29 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
-[^13]: SR 817.024.1
-[^14]: G 1985 239 (SRL Nr. 830)
+[^6]: SRL Nr. 805
+[^7]: SRL Nr. 806
+[^8]: SR 220
+[^9]: SR 812.121.1
+[^10]: SR 832.10
+[^11]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563) wurde in den §§ 16, 17, 28 und 29 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
+[^12]: SR 817.024.1
+[^13]: SRL Nr. 805
+[^14]: SRL Nr. 805
+[^15]: SRL Nr. 806
+[^16]: SRL Nr. 806
+[^17]: G 1985 239 (SRL Nr. 830)
