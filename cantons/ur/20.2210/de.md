@@ -1,75 +1,64 @@
 ---
 jurisdiction: "UR"
 number: "20.2210"
-title: "REGLEMENT über den Fonds Prämienverbilligung für die Krankenpflege-Grundversicherung"
+title: "Reglement über den Fonds Prämienverbilligung für die Krankenpflege-Grundversicherung"
 lang: "de"
-version: "2019-12-10"
-source: "https://www.lexfind.ch/tolv/182928/de"
+version: "2021-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.2210/versions/487/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18321"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.2210
-REGLEMENT
-über den Fonds Prämienverbilligung für die Krankenpflege-Grundversicherung
+
+Reglement<br>über den Fonds Prämienverbilligung für die Krankenpflege-Grundversicherung
+
 (Prämienverbilligungsfonds)
-(vom 10. Dezember 2019; Stand am 10. Dezember 2019)
+
+Vom 15.12.2020 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 58 Absatz 1 der Verordnung über den Finanzhaushalt
-des Kantons Uri1 und Artikel 94 Absatz 1 der Verfassung des Kantons Uri2,
+
+gestützt auf Artikel 11b der Verordnung zum Bundesgesetz über die Krankenversicherung (RB 20.2202) und auf Artikel 58 Absatz 1 der Verordnung über den Finanzhaushalt des Kantons Uri (RB 3.2111),
+
 beschliesst:
-Artikel 1
 
-Prämienverbilligungsfonds
+###### Artikel 1 Prämienverbilligungsfonds
 
-1 Es wird ein Fonds Prämienverbilligung für die Krankenpflege-Grundver-
+<sup>1</sup> Es wird ein Fonds Prämienverbilligung für die Krankenpflege-Grundversicherung nach den Bestimmungen der Verordnung über den Finanzhaushalt des Kantons Uri (RB 3.2111) geführt.
 
-sicherung nach den Bestimmungen der Verordnung über den Finanzhaushalt des Kantons Uri3 geführt.
-2 Dem Fonds zugewiesen werden die nicht verwendeten Mittel aus dem
+<sup>2</sup> Dem Fonds zugewiesen werden die zweckgebundenen Beiträge des Bunds und die Mittel für die Prämienverbilligung, die der Landrat im Rahmen des Budgets jährlich genehmigt.
 
-Budgetkredit für die Prämienverbilligung, die der Landrat im Rahmen des
-Budgets jährlich genehmigt.
-Artikel 2
+###### Artikel 2 Zweckbindung
 
-Zweckbindung
+<sup>1</sup> Die zugewendeten finanziellen Mittel des Fonds sind zweckgebunden und ausschliesslich für Prämienverbilligungen an Versicherte in bescheidenen wirtschaftlichen Verhältnissen zu verwenden.
 
-Die zugewendeten finanziellen Mittel des Fonds sind zweckgebunden und
-ausschliesslich für Prämienverbilligungen an Versicherte in bescheidenen
-wirtschaftlichen Verhältnissen zu verwenden.
-Artikel 3
+###### Artikel 3 Zuständigkeit
 
-Zuständigkeit
+<sup>1</sup> Die Zuständigkeit für den Vollzug der Prämienverbilligung und die Verwaltung des Fonds richtet sich nach dem Reglement über die Prämienverbilligung für die Krankenpflege-Versicherung (RB 20.2213).
 
-Der Regierungsrat beschliesst über die Verwendung der Fondsmittel.
+###### Artikel 4 Auflösung
 
-RB 3.2111
-RB 1.1101
-3
-RB 3.2111
-1
-2
+<sup>1</sup> Der Regierungsrat ist zuständig für die Auflösung.
 
-1
+###### Artikel 5 Aufhebung des bisherigen Rechts
 
-20.2210
-Artikel 4
+<sup>1</sup> Das Reglement vom 10. Dezember 2019 über den Fonds Prämienverbilligung für die Krankenpflege-Grundversicherung (Prämienverbilligungsfonds) wird aufgehoben.
 
-Auflösung
+###### Artikel 6 Inkrafttreten
 
-1 Der Prämienverbilligungsfonds wird aufgelöst, falls die finanziellen Mittel
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2021 in Kraft.
 
-des Fonds erschöpft sind.
+AB 08.01.2021
 
-2 Der Regierungsrat ist zuständig für die Auflösung.
+# Änderungstabelle - Nach Beschluss
 
-Artikel 5
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 15.12.2020 | 01.01.2021 | Erlass | Erstfassung | AB 08.01.2021 |
 
-Inkrafttreten
+# Änderungstabelle - Nach Artikel
 
-Dieses Reglement tritt am 1. Januar 2020 in Kraft.
-Im Namen des Regierungsrats
-Der Landammann: Roger Nager
-Der Kanzleidirektor: Roman Balli
-
-2
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.12.2020 | 01.01.2021 | Erstfassung | AB 08.01.2021 |
