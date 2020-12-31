@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185540/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zum Regierungs- und Verwaltungsorganisationsgesetz
 Basel-Landschaft (Regierungs- und
 Verwaltungsorganisationsverordnung Basel-Landschaft,
 RVOV BL)
-Vom 19. Dezember 2017 (Stand 1. April 2020)
+Vom 19. Dezember 2017 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL),
@@ -161,8 +161,9 @@ g.
 Fachstelle Erwachsenenbildung;
 h.
 Schulpsychologischer Dienst;
+*
 i.
-Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft;
+…
 j.
 Sportamt.
 § 9
@@ -181,16 +182,15 @@ e.
 Statistisches Amt;
 f.
 Steuerverwaltung;
+g.
+Zentrale Informatik.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
 
-140.11
-
 4
-g.
 
-Zentrale Informatik.
+140.11
 
 § 10
 Sicherheitsdirektion (SID)
@@ -198,14 +198,14 @@ Sicherheitsdirektion (SID)
 Die Sicherheitsdirektion umfasst folgende Dienststellen:
 a.
 Generalsekretariat;
-abis. * Amt für Justizvollzug;
+bis *
+a . Amt für Justizvollzug;
 b. * Amt für Migration und Bürgerrecht;
 c.
 Amt für Militär und Bevölkerungsschutz;
 d.
 Jugendanwaltschaft;
-e.
-Massnahmenzentrum für junge Erwachsene Arxhof;
+e. * …
 f.
 Motorfahrzeugkontrolle;
 g.
@@ -440,6 +440,16 @@ aufgehoben
 
 GS 2018.075
 
+04.02.2020
+
+01.01.2021
+
+§ 10 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2020.014
+
 18.02.2020
 
 01.04.2020
@@ -459,6 +469,16 @@ GS 2020.017
 eingefügt
 
 GS 2020.017
+
+17.11.2020
+
+01.01.2021
+
+§ 8 Abs. 1, lit. i.
+
+aufgehoben
+
+GS 2020.092
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -559,6 +579,16 @@ geändert
 
 GS 2018.026
 
+§ 8 Abs. 1, lit. i.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.092
+
 § 10 Abs. 1, lit. abis.
 
 20.03.2018
@@ -578,6 +608,16 @@ GS 2018.024
 geändert
 
 GS 2018.040
+
+§ 10 Abs. 1, lit. e.
+
+04.02.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.014
 
 § 10 Abs. 2
 
