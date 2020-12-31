@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "641.11.1"
 title: "RÈGLEMENT sur l'imposition à la source"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/183625/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18798"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2015 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.01.2021 (Actuelle)
+Document généré le : 24.03.2021
 
 RÈGLEMENT
 sur l'imposition à la source
@@ -18,117 +18,62 @@ sur l'imposition à la source
 
 641.11.1
 
-du 2 décembre 2002
+du 9 décembre 2020
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu les articles 149 et 197 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI) [A]
-vu le préavis du Département des finances
-
+vu le préavis du Département des finances et des relations extérieures
 arrête
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
+Chapitre I
 Art. 1
-1 Le présent règlement arrête les dispositions d'application de l'imposition à la source
+
+Introduction
+Champ d'application
+
+1 Le présent règlement arrête les dispositions d'application de l'imposition à la source :
 
 a.
 
 des personnes physiques domiciliées ou en séjour dans le canton au regard du droit fiscal (art. 130 à
-134 et 137 LI) [A] ;
+134 et 137 à 137a LI )[A] ;
 
 b.
 
-des personnes physiques et morales qui ne sont ni domiciliées, ni en séjour en Suisse, au regard du
-droit fiscal (art. 138 à 146 LI).
+des personnes physiques qui ne sont ni domiciliées ni en séjour en Suisse au regard du droit fiscal et
+des personnes morales qui n'ont ni leur siège ni leur administration effective en Suisse (art. 138 à
+146b LI ).
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-Chapitre I
+Chapitre II
+
+Art. 2
 
 Imposition à la source des personnes physiques
 domiciliées ou en séjour dans le canton au regard du droit
 fiscal
 
-Art. 2
-1 Sont soumis à une imposition à la source sur leurs revenus au sens de l'article 131 LI [A] :
+Relations intercommunales
 
-a.
-
-les travailleurs étrangers qui, sans être au bénéfice d'un permis d'établissement, sont au regard du
-droit fiscal, domiciliés ou en séjour dans le canton;
-
-b.
-
-les travailleurs qui, sans être domiciliés ou en séjour en Suisse au regard du droit fiscal, exercent une
-activité lucrative dépendante dans le canton pendant de courtes périodes, durant la semaine ou
-comme frontaliers;
-
-c.
-
-les travailleurs qui, sans être domiciliés ou en séjour en Suisse au regard du droit fiscal, exercent une
-activité dirigeante pour le compte d'une entreprise ayant son siège ou un établissement stable dans
-le canton;
-
-1
-
-d.
-
-les personnes domiciliées à l'étranger qui, travaillant dans le trafic international, à bord d'un bateau,
-d'un aéronef ou d'un véhicule de transports routiers, reçoivent un salaire ou d'autres rémunérations
-d'un employeur ayant son siège ou un établissement stable dans le canton.
-[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-Art. 3
-1 Les conjoints domiciliés ou en séjour en Suisse au regard du droit fiscal et qui font ménage commun
-
-(art. 9 LI) [A] ne sont pas soumis à l'imposition à la source, si l'un d'eux a la nationalité suisse ou est
-bénéficiaire d'un permis d'établissement.
-[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-Art. 4
 1 Si, au cours d'une année, une personne physique déplace son domicile, d'une commune du canton
 
 dans une autre, la situation au 31 décembre fait règle pour l'assujettissement à l'impôt de l'année
 entière.
 
-Art. 5
+Art. 3
+
+Barèmes
+
 1 Le Conseil d'Etat fixe pour chaque année civile les barèmes des impôts à la source, cantonal,
 
 communal et fédéral, frappant les revenus imposables.
 
-Art. 6
+1
 
-4
+Art. 4
 
-1 La personne soumise à l'imposition à la source peut demander la rectification des retenues, pour l'un
+Situation personnelle
 
-des motifs énumérés à l'article 133, alinéa 3 LI [A] ; la charge fiscale est alors déterminée selon les
-barèmes retenus pour l'imposition à la source, en tenant compte des déductions auxquelles le
-contribuable peut prétendre en application des articles 30, 37, alinéa 1, lettres b à g et k, ainsi que des
-articles 40 à 43 LI.
-
-2 Lorsque la rectification est requise uniquement en raison d'un écart significatif entre le coefficient de
-
-la commune de domicile ou de résidence, et le coefficient communal moyen au sens de l'article 132,
-alinéa 2 LI, la rectification porte exclusivement sur ce point. L'écart entre les coefficients est significatif
-lorsqu'il est au moins de 30.
-3 L'impôt à la source rectifié est réparti entre l'Etat et la commune proportionnellement aux coefficients
-
-retenus pour le calcul rectificatif, dans les cas visés à l'article 6, alinéa 1; il est exclusivement à la
-charge de la commune lorsque la rectification est faite sur la base de l'article 6, alinéa 2.
-
-4 En cas de rectification de la retenue à la source, le montant dû au contribuable lui est restitué sans
-
-intérêt.
-
-5 Les montants inférieurs à Fr. 20.-- ne sont pas remboursés.
-
-[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-4
-
-Modifié par le règlement du 21.08.2013 entré en vigueur le 01.01.2014
-
-2
-
-Art. 7
 1 La situation personnelle prise en compte pour l'assujettissement à l'imposition à la source et pour
 
 l'application des barèmes est celle qui existe au moment où la prestation imposable est acquise au
@@ -138,91 +83,214 @@ travailleur.
 
 mois qui suit cet événement.
 
-Art. 8
+Art. 5
 
-1, 4
+Passage de l'imposition à la source à l'imposition ordinaire
 
-1 Si le revenu brut annuel de la personne physique soumise à l'imposition à la source est supérieur à un
+1 Une personne soumise jusqu'alors à l'impôt à la source est imposée selon la procédure de taxation
 
-montant fixé par le Conseil d'Etat pour chaque année civile, une taxation est faite ultérieurement selon
-la procédure ordinaire de déclaration et de taxation ; dans ce cas, l'impôt à la source est imputé sur
-l'impôt dû selon la procédure ordinaire. Il ne sera pas calculé d'intérêts.
-2 Lorsque le revenu annuel brut de l'un des conjoints ou des partenaires enregistrés faisant ménage
+ordinaire pour l'ensemble de la période fiscale lorsqu'elle :
+a.
 
-commun et assujetti à l'impôt perçu à la source, est supérieur à la limite fixée par le Conseil d'Etat, une
-taxation est faite ultérieurement, selon la procédure ordinaire de déclaration et de taxation des deux
-époux ou partenaires enregistrés.
-3 Les contribuables concernés ont l'obligation de produire à l'autorité fiscale compétente les
+obtient un permis d'établissement ;
+
+b.
+
+épouse une personne de nationalité suisse ou au bénéfice d'un permis d'établissement.
+
+2 L'impôt à la source n'est plus dû à compter du mois suivant l'octroi d'un permis d'établissement ou le
+
+mariage. L'impôt retenu jusqu'alors est imputé sans intérêts à l'impôt ordinaire.
+
+Art. 6
+
+Passage de l'imposition ordinaire à l'imposition à la source
+
+1 Si, au cours de la même période fiscale, un revenu est d'abord imposé selon la procédure ordinaire
+
+puis imposé à la source, le contribuable est soumis à la taxation ordinaire ultérieure durant toute
+l'année et jusqu'à la fin de son assujettissement à l'impôt à la source.
+
+2 Le travailleur de nationalité étrangère qui n'est pas titulaire d'un permis d'établissement est soumis à
+
+la perception de l'impôt à la source dès le début du mois suivant sa séparation de fait ou de droit ou
+son divorce d'un époux de nationalité suisse ou titulaire d'un permis d'établissement.
+
+3 Les éventuels paiements anticipés effectués avant le passage à l'imposition à la source ainsi que les
+
+montants prélevés à la source sont imputés.
+
+Art. 7
+
+Taxation ordinaire ultérieure obligatoire
+
+1 Une personne est soumise à la taxation ordinaire ultérieure au sens de l'article 137, alinéa 1, lettre a,
+
+LI[A], lorsque ses revenus bruts provenant d'une activité lucrative dépendante s'élèvent, durant une
+année fiscale, à 120'000 francs au moins.
+
+2 Sont considérés comme revenus bruts provenant d'une activité lucrative dépendante les revenus au
+
+sens de l'article 131, alinéa 2, lettres a et b, LI.
+
+3 Les couples mariés à deux revenus sont soumis à la taxation ordinaire ultérieure lorsque le revenu
+
+brut de l'époux ou de l'épouse s'élève, durant une année fiscale, à 120'000 francs au moins.
+
+4 La procédure de taxation ordinaire ultérieure est maintenue jusqu'à la fin de l'assujettissement à la
+
+source même si le revenu brute est temporairement ou durablement inférieur au montant minimal de
+120'000 francs ou si un couple divorce ou se sépare de fait ou de droit.
+5 Le montant minimal se calcule, en cas d'assujettissement inférieur à douze mois, selon les
+
+dispositions de l'article 79, alinéas 2 et 3, LI[A].
+
+2
+
+6 Les contribuables concernés ont l'obligation de produire à l'autorité fiscale compétente les
 
 attestations d'impôt à la source ou toutes pièces justificatives analogues, en vue de la mise en compte
 des retenues d'impôt à la source effectuées.
+[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+
+Art. 8
+
+Taxation ordinaire ultérieure sur demande
+
+1 La
+
+personne imposée à la source peut adresser, jusqu'au 31 mars de l'année suivant l'année
+fiscale, une demande écrite de taxation ordinaire ultérieure à l'autorité fiscale compétente. Une fois
+déposée, une demande ne peut pas être retirée.
+2 Les
+
+époux ayant demandé une taxation ordinaire ultérieure en vertu de l'article 137a LI[A] restent
+soumis au régime de la taxation ordinaire ultérieure en cas de divorce ou de séparation de fait ou de
+droit jusqu'à la fin de leur assujettissement à l'impôt à la source.
+[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 9
-1 La charge fiscale moyenne communale, au sens de l'article 132, alinéa 2 LI [A] , correspond à la charge
+
+Impôt communal
+
+1 La charge fiscale moyenne communale, au sens de l'article 132, alinéa 2, LI[A], correspond à la charge
 
 fiscale communale moyenne des personnes domiciliées dans les communes qui, selon les dernières
 données disponibles au moment de l'établissement des barèmes, comptent plus de deux cents
 personnes imposées à la source.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
+Chapitre III
+
 Art. 10
 
-4, 5
+Imposition à la source des personnes physiques qui ne
+sont ni domiciliées ni en séjour en Suisse au regard du droit
+fiscal et des personnes morales qui n'ont ni leur siège ni
+leur administration effective en Suisse
 
-1 L'impôt à la source doit également être retenu par le débiteur de la prestation imposable ayant son
+Artistes, sportifs et conférenciers
 
-siège ou un établissement stable dans le canton lorsque le bénéficiaire de la prestation, domicilié ou en
-séjour dans un autre canton au regard du droit fiscal, devrait être soumis à l'imposition à la source s'il
-était assujetti à l'impôt dans le Canton de Vaud.
-2 Le débiteur de la prestation imposable doit alors retenir l'impôt à la source en appliquant les tarifs du
+1 Sont considérés comme des recettes journalières d'artistes, de sportifs ou de conférenciers
 
-canton du domicile du travailleur et verser ensuite la retenue directement à ce canton.
+domiciliés à l'étranger les revenus au sens de l'article 139 LI[A] divisés par le nombre de jours de
+représentation et de répétition. Les recettes journalières comprennent notamment :
+a.
 
-3 Pour les années 2014 et 2015, le débiteur de la prestation imposable peut encore verser la retenue
+les recettes brutes y compris les allocations, les revenus accessoires et les prestations en nature, et
 
-auprès de l'autorité fiscale vaudoise en utilisant les barèmes de ce canton.
+b.
 
-1
-4
-5
+tous les frais, les autres coûts et les impôts à la source acquittés par l'organisateur.
 
-Modifié par le règlement du 31.01.2007 entré en vigueur le 01.01.2007
-Modifié par le règlement du 21.08.2013 entré en vigueur le 01.01.2014
-Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
+2 Pour les groupes, on calcule le revenu journalier moyen par personne lorsque la part de chaque
+
+membre n'est pas connue ou difficile à déterminer.
+
+3 Font également partie des recettes journalières les rémunérations qui ne sont pas versées à la
+
+personne imposée à la source, mais à un tiers.
+
+[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 3
 
-Chapitre II
-
-Imposition à la source des personnes physiques et morales
-qui ne sont ni domiciliées ni en séjour en Suisse au regard
-du droit fiscal
-
 Art. 11
-1 Les frais d'acquisition des prestations imposables des personnes visées par l'article 139 LI [A]
 
-(artistes, sportifs, conférenciers) sont pris en compte de manière forfaitaire, à raison de 20% des
-revenus bruts, pour les contribuables dépendants ou qui se produisent pour un cachet déterminé. La
-preuve de frais effectifs plus élevés demeure réservée.
-2 La déduction forfaitaire se calcule sur le montant brut des prestations (salaire, cachets, gratifications,
+Créanciers hypothécaires
 
-primes, indemnités, prestations en nature, etc.).
+1 Sont considérés comme des revenus imposables de créanciers hypothécaires domiciliés à l'étranger
 
+les revenus bruts provenant de créances au sens de l'article 141 LI[A]. En font également partie les
+intérêts qui ne sont pas versés à la personne imposée à la source, mais à un tiers.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 12
 
-4
+Bénéficiaires de rentes provenant d'institutions de prévoyance domiciliés à
+l'étranger
 
-1 L'Administration cantonale des impôts fixe les montants minima d'imposition des prestations
+1 Les rentes versées à des bénéficiaires domiciliés à l'étranger au sens des articles 142 et 143 LI[A] sont
 
-imposées en application des articles 139 à 143 LI[A] .
+soumises à l'impôt à la source dans la mesure où le droit international n'en dispose pas autrement.
+
+2 Si la retenue à la source n'a pas lieu parce que la compétence d'imposer appartient à l'autre Etat, le
+
+débiteur de la prestation imposable doit se faire confirmer par écrit que le domicile du bénéficiaire est à
+l'étranger et le vérifier périodiquement.
+[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+
+Art. 13
+
+Bénéficiaires de prestations en capital provenant d'institutions de prévoyance
+domiciliés à l'étranger
+
+1 Nonobstant les règles du droit international, les prestations en capital visées à l'article 143 LI[A] de
+
+même que les prestations en capital découlant d'une activité régie par le droit public au sens de l'article
+142 LI[A] sont toujours soumises à l'impôt à la source, conformément à l'article premier, alinéa 2 du
+règlement annuel concernant les barèmes de l'impôt à la source.
+2 L'impôt à la source prélevé sera remboursé, sans intérêt, lorsque le bénéficiaire de la prestation en
+
+capital :
+a.
+
+en fait la demande dans les trois ans depuis l'échéance de la prestation, et
+
+b.
+
+joint à sa demande une attestation de l'autorité fiscale compétente de l'autre Etat contractant,
+certifiant :
+1.
+
+qu'elle a connaissance du versement de cette prestation en capital, et
+
+2.
+
+que le bénéficiaire de la prestation en capital est un résident de cet autre Etat au sens de la
+convention contre les doubles impositions conclue avec la Suisse.
+
+3 L'autorité fiscale peut compenser ces montants avec une créance fiscale cantonale, communale ou
+
+d'impôt fédéral direct.
 
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-Art. 12a
+Art. 14
 
-2, 4
+Seuil minimal de perception
+
+1 L'Administration cantonale des impôts fixe les montants minimaux d'imposition des prestations
+
+imposées en application des articles 139 à 143a LI[A].
+
+4
+
+[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+
+Art. 15
+
+Travailleurs frontaliers au sens de l'Accord franco-suisse du 11 avril 1983
 
 1 Aux termes de l'Accord franco-suisse du 11 avril 1983 sur l'imposition des rémunérations des
 
@@ -243,19 +311,43 @@ l'Administration cantonale des impôts, une liste de ses employés frontaliers a
 précité. Cette liste doit être fournie dans les formes et selon les modalités fixées par l'Administration
 cantonale des impôts.
 
-4
-2
-
-Modifié par le règlement du 21.08.2013 entré en vigueur le 01.01.2014
-Modifié par le règlement du 30.01.2008 entré en vigueur le 01.01.2008
-
-4
-
-Chapitre III
+Chapitre IV
+Art. 16
 
 Dispositions communes
 
-Art. 13
+Nouveau calcul de l'impôt à la source
+
+1 La personne soumise à l'imposition à la source peut demander à l'autorité fiscale, jusqu'au
+
+31 mars de l'année suivant l'année fiscale, un nouveau calcul de l'impôt à la source uniquement
+lorsque:
+a.
+
+le calcul du salaire brut imposé à la source est erroné ;
+
+b.
+
+le calcul du revenu déterminant le taux d'imposition est erroné ;
+
+c.
+
+le barème appliqué est erroné.
+
+2 L'impôt à la source nouvellement calculé est réparti entre l'Etat et la commune proportionnellement
+
+aux coefficients retenus pour le nouveau calcul de l'impôt à la source.
+
+3 En cas de nouveau calcul de la retenue à la source, le montant dû au contribuable lui est restitué sans
+
+intérêt.
+
+4 Les montants inférieurs à 20 francs ne sont ni remboursés ni réclamés.
+
+Art. 17
+
+Retenue de l'impôt à la source
+
 1 Le débiteur de la prestation imposable a l'obligation de retenir l'impôt dû à l'échéance sur les
 
 prestations en espèces et de prélever auprès du contribuable l'impôt dû sur les autres prestations
@@ -264,13 +356,15 @@ prestations en espèces et de prélever auprès du contribuable l'impôt dû sur
 
 rapports de service (notamment bonus).
 
+5
+
 3 L'impôt perçu à la source est échu au moment du paiement de la prestation imposable, de son
 
 virement, de son inscription au crédit ou de son imputation.
 
-Art. 14
+Art. 18
 
-2, 4, 5
+Versement de l'impôt à la source
 
 1 Le débiteur de la prestation imposable a l'obligation de verser à l'autorité fiscale l'impôt retenu à la
 
@@ -279,28 +373,25 @@ source dans les délais fixés par l'Administration cantonale des impôts.
 
 3 Sur demande adressée à l'Administration cantonale des impôts un terme annuel peut être accordé, si
 
-le montant d'impôt retenu par année est inférieur à Fr. 2000.- pour chacun des employés soumis à la
+le montant d'impôt retenu par année est inférieur à 2'000 francs pour chacun des employés soumis à la
 retenue.
+4 Le montant de l'impôt à la source doit être versé à l'Administration cantonale des impôts. L'article
 
-4 Pour les années 2014 et 2015, le terme peut être mensuel, trimestriel ou annuel lorsque le décompte
+137c LI[A] demeure réservé.
 
-par voie électronique n'est pas utilisé.
+[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-5 Le montant de l'impôt à la source doit être versé à l'Administration cantonale des impôts. L'article 30b
+Art. 19
 
-demeure réservé.
-
-Art. 15
-
-4
+Intérêt de retard
 
 1 L'intérêt de retard est dû dès la fin du délai de paiement fixé par l'Administration cantonale des
 
 impôts, au taux fixé par le Conseil d'Etat.
 
-Art. 16
+Art. 20
 
-4
+Obligation d'établir un relevé
 
 1 Dans les formes et selon les modalités fixées par l'Administration cantonale des impôts, le débiteur
 
@@ -310,219 +401,193 @@ concernant le prélèvement opéré.
 2 Il doit également déposer auprès de l'autorité fiscale la liste récapitulative des personnes soumises à
 
 l'impôt source ainsi qu'un décompte de paiement sur les formules prévues à cet effet. Ces documents
-valent décisions concernant l'imposition à la source au sens de l'article 229 LI[A] .
+valent décisions concernant l'imposition à la source au sens de l'article 229 LI[A].
 
 3 Les documents mentionnés à l'alinéa 2 peuvent être transmis à l'autorité fiscale par voie électronique.
 
-2
-4
-5
-
-Modifié par le règlement du 30.01.2008 entré en vigueur le 01.01.2008
-Modifié par le règlement du 21.08.2013 entré en vigueur le 01.01.2014
-Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
-
-5
-
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-Art. 17
+Art. 21
 
-… 3, 4
+Commission de perception
 
-Art. 18
+1 Une commission de perception de 2% du montant total des retenues effectuées est accordée au
 
-4, 5
+débiteur de la prestation imposable pour autant que les décomptes soient effectués par voie
+électronique et que l'impôt retenu soit versé à l'Administration cantonale des impôts dans les délais
+fixés. La commission est de 1% si les décomptes sont effectués dans les temps au moyen du
+formulaire officiel sous format papier.
+2 La commission de perception de 2% est acquise aux débiteurs des prestations imposables tenus de
 
-1 Une commission de perception de 3% du montant d'impôt prélevé est accordée au débiteur de la
+prélever l'impôt à la source sur les prestations spéciales figurant aux articles 139 à 144a LI[A] sous
+réserve de l'alinéa 3.
 
-prestation imposable lorsqu'il transmet le décompte par voie électronique. La commission est de 1%
-lorsque le décompte est transmis par un autre moyen.
-2 Pour les années 2014 et 2015, la commission est de 2% lorsque le décompte est transmis par un
+6
 
-autre moyen.
+3 Pour les prestations en capital, la commission de perception s'élève à 1% du montant total de l'impôt
 
-3 L'autorité fiscale compétente peut supprimer ou réduire la commission de perception si le débiteur de
+à la source, mais au plus à 50 francs par prestation en capital en ce qui concerne l'impôt à la source de
+la Confédération, des cantons et des communes.
+4 L'autorité fiscale compétente peut supprimer ou réduire la commission de perception si le débiteur de
 
 la prestation imposable viole les obligations de procédure.
 
-Art. 19
+[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+
+Art. 22
+
+Contrôle
+
 1 L'autorité fiscale compétente prend toutes les mesures propres à assurer et contrôler l'application
 
 des dispositions relatives à l'imposition à la source. A cet effet, elle peut demander à la personne tenue
 d'opérer la retenue à la source ainsi qu'au contribuable tous les renseignements et pièces justificatives
 utiles.
-2 L'autorité fiscale compétente rend toute décision tendant à corriger les irrégularités constatées.
 
-Art. 20
-1 Si, malgré sommation, la personne tenue d'opérer le prélèvement, ne satisfait pas aux obligations qui
+Art. 23
+
+Évaluation d'office des retenues à la source
+
+1 Si, malgré sommation, la personne tenue d'opérer le prélèvement ne satisfait pas aux obligations qui
 
 lui incombent, l'autorité fiscale compétente procède d'office à l'évaluation des retenues à la source.
 2 Lorsque les agissements de cette personne mettent en péril les droits du fisc, l'Administration
 
 cantonale des impôts peut exiger des sûretés.
 
-Art. 21
-1 Lorsqu'un contribuable domicilié dans le canton bénéficie de prestations ayant fait l'objet d'une
+Art. 24
 
-retenue dans un autre canton, l'impôt à la source est fixé selon les barèmes applicables dans le canton.
-Si son montant est inférieur à celui des retenues effectuées par l'autre canton, la différence est
-restituée au contribuable; dans le cas inverse, la différence est exigée du contribuable, sans intérêt.
+Paiement complémentaire et restitution d'impôt à la source
 
-Art. 22
-1 Lorsque le débiteur de la prestation imposable n'a pas opéré à tort une retenue ou qu'elle est
+1 Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n'en a effectué
 
-insuffisante, l'autorité fiscale exige de lui le paiement de la différence entre la retenue effectuée et
-l'impôt à la source effectivement dû. Si le débiteur de la prestation imposable a procédé à tort à une
-retenue trop élevée, et que celle-ci a été versée à l'autorité fiscale, cette dernière restitue la différence
-au contribuable.
-
-3
-4
-5
-
-Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
-Modifié par le règlement du 21.08.2013 entré en vigueur le 01.01.2014
-Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
-
-6
-
-2 Conformément à l'alinéa premier, le contribuable peut être contraint par l'autorité fiscale compétente
-
-de verser l'impôt à la source dû résultant d'une taxation établie sur l'ensemble des revenus annuels
-réalisés, lorsque celle-ci est manifestement plus élevée que l'imposition à la source effectuée.
-
-3 L'autorité fiscale compétente peut obliger le contribuable à verser l'impôt dû à la source, si celui-ci n'a
+aucune, l'autorité fiscale exige de lui le paiement de la différence entre la retenue effectuée et l'impôt à
+la source effectivement dû. Si le débiteur de la prestation imposable a procédé à une retenue d'impôt
+trop élevée et a déjà effectué le décompte avec l'autorité fiscale, celle-ci peut restituer la différence au
+contribuable.
+2 L'autorité fiscale compétente peut obliger le contribuable à verser l'impôt dû à la source, si celui-ci n'a
 
 pas été prélevé sur la prestation imposable, ou s'il l'a été de manière insuffisante, lorsque la perception
 ultérieure auprès du débiteur de la prestation imposable est impossible.
 
-4 Le contribuable ne peut pas être rendu responsable du paiement d'une retenue à la source opérée par
+3 Le contribuable ne peut pas être rendu responsable du paiement d'une retenue à la source opérée par
 
 le débiteur de la prestation imposable, mais non versée à l'autorité fiscale.
 
-Art. 23
-1 Dans les cas visés aux articles 21 et 22, les montants inférieurs à Fr. 20.-- ne sont ni remboursés ni
-
-réclamés.
-
-Art. 24
-1 Jusqu'à la fin du premier trimestre suivant la fin de l'année d'échéance de la prestation imposable, le
-
-contribuable et la personne tenue d'opérer la retenue à la source peuvent contester, par acte écrit et
-motivé, le bien-fondé de l'assujettissement ou des bases d'imposition.
-
-2 Le débiteur de la prestation imposable est tenu d'opérer et de verser la retenue d'impôt jusqu'à l'entrée
-
-en force de la décision de l'autorité fiscale.
-
 Art. 25
 
-4
+Seuil minimal pour le paiement complémentaire et la restitution de l'impôt à la
+source
+
+1 Dans les cas visés aux articles 24 et 28, alinéa 2, les montants inférieurs à 20 francs ne sont ni
+
+remboursés ni réclamés.
+
+Art. 26
+
+Décisions relatives à l'existence et l'étendue de l'assujettissement
 
 1 Les décisions concernant l'existence et l'étendue de l'assujettissement rendues par l'autorité fiscale
 
 compétente peuvent faire l'objet d'une réclamation écrite et motivée. La réclamation doit être adressée
 à cette autorité dans les trente jours dès la notification de la décision attaquée. Les articles 185 à 188
-LI [A] sont applicables par analogie.
+LI[A] sont applicables par analogie.
+7
+
 2 L'autorité fiscale rend une décision sur réclamation. Celle-ci peut faire l'objet d'un recours au sens de
 
-l'article 199 LI.
+l'article 199 LI[A].
 
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-Art. 26
+Art. 27
 
-4
+Décisions de non-entrée en matière
+
+1 Les décisions de non-entrée en matière peuvent être attaquées par la voie d'une réclamation. L'article
+
+26 s'applique par analogie.
+
+Art. 28
+
+Décisions relatives au nouveau calcul de l'impôt à la source
+
+1 L'autorité fiscale compétente rend toute décision tendant à corriger les irrégularités constatées.
+2 Le contribuable peut être contraint par l'autorité fiscale compétente de verser l'impôt à la source dû
+
+résultant d'un nouveau calcul de la retenue à la source sur l'ensemble des revenus annuels réalisés,
+lorsque celui-ci est manifestement plus élevé que l'imposition à la source effectuée.
+3 Les décisions peuvent être attaquées par la voie d'une réclamation. L'article 26 s'applique par
+
+analogie.
+
+Art. 29
+
+Décisions relatives aux intérêts et à la commission de perception
 
 1 Les décisions relatives aux intérêts, ainsi qu'à la commission de perception peuvent être attaquées
 
-par la voie d'une réclamation. L'article 25 est applicable par analogie.
+par la voie d'une réclamation. L'article 26 est applicable par analogie.
 
-Art. 26a
+Art. 30
 
-4
+Décisions relatives aux sûretés
 
 1 La décision de l'Administration cantonale des impôts relative aux sûretés peut faire l'objet d'un
 
 recours au Tribunal cantonal.
 
-4
+Art. 31
 
-Modifié par le règlement du 21.08.2013 entré en vigueur le 01.01.2014
+Obligation de collaboration des autres autorités
 
-7
-
-Art. 27
 1 Les administrations publiques cantonales et communales sont tenues de fournir aux autorités
 
 fiscales tous renseignements utiles à la perception et à l'imposition à la source et, le cas échéant, d'y
 collaborer.
 
-Art. 28
+Art. 32
+
+Infractions aux prescriptions du règlement
+
 1 Les infractions aux prescriptions du présent règlement sont réprimées conformément aux
 
-dispositions de la sixième partie de la loi sur les impôts directs cantonaux.
-
-Art. 29
-1 Sont réservées les règles de droit fédéral concernant l'interdiction de la double imposition
-
-intercantonale ainsi que les dispositions des conventions en vue d'éviter les doubles impositions dans
-les relations internationales.
-
-Art. 30
-1 Nonobstant les règles du droit international, les prestations en capital visées à l'article 143 LI [A] de
-
-même que les prestations en capital découlant d'une activité régie par le droit public au sens de
-l'article 142 LI sont toujours soumises à l'impôt à la source, conformément à l'article premier,
-alinéa 2 du règlement annuel concernant les barèmes de l'impôt à la source.
-
-2 L'impôt à la source prélevé sera remboursé, sans intérêt, lorsque le bénéficiaire de la prestation en
-
-capital :
-a.
-
-en fait la demande dans les trois ans depuis l'échéance de la prestation, et
-
-b.
-
-joint à sa demande une attestation de l'autorité fiscale compétente de l'autre Etat contractant,
-certifiant qu'elle a connaissance du versement de ce capital.
-
-3 L'autorité fiscale peut compenser ces montants avec une créance fiscale cantonale, communale ou
-
-d'impôt fédéral direct.
-
+dispositions de la sixième partie de la loi sur les impôts directs cantonaux[A].
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-Chapitre IV
-Art. 30a
+Art. 33
 
-Procédure simplifiée selon l'article 137a LI 2
+Interdiction de la double imposition
 
-Droit applicable 2
+1 A l'exception de l'article 13, sont réservées les règles de droit fédéral concernant l'interdiction de la
 
-1 Les dispositions de la LI sur l'imposition à la source et celles du présent règlement s'appliquent par
-
-analogie à la procédure simplifiée pour autant que les articles 137a et 137b LI [A] ainsi que les
-dispositions d'application du présent chapitre n'y dérogent pas.
-[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-2
-
-Modifié par le règlement du 30.01.2008 entré en vigueur le 01.01.2008
+double imposition intercantonale ainsi que les dispositions des conventions en vue d'éviter les doubles
+impositions dans les relations internationales.
 
 8
 
-Art. 30b
+Chapitre V
+Art. 34
 
-Base d'imposition 2
+Procédure simplifiée selon l'article 137b LI
+
+Droit applicable
+
+1 Les dispositions de la LI[A] sur l'imposition à la source et celles du présent règlement s'appliquent par
+
+analogie à la procédure simplifiée pour autant que les articles 137b et 137c LI ainsi que les
+dispositions d'application du présent chapitre n'y dérogent pas.
+[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+
+Art. 35
+
+Base d'imposition
 
 1 L'impôt est prélevé sur la base du salaire brut déclaré à la caisse de compensation AVS.
 
-Art. 30c
+Art. 36
 
-Paiement de l'impôt à la source par l'employeur 2
+Paiement de l'impôt à la source par l'employeur
 
 1 Si, après sommation de la caisse de compensation AVS, l'employeur ne verse pas l'impôt, la caisse en
 
@@ -530,16 +595,21 @@ informe l'autorité fiscale du canton dans lequel l'employeur a son siège ou so
 simplifiée est alors caduque et l'impôt dû par le salarié se perçoit conformément aux règles ordinaires
 de la législation fiscale.
 
-Art. 31
-1 Le présent règlement abroge le règlement du 18 décembre 2000 sur l'imposition à la source.
+Chapitre VI
+Art. 37
 
-Art. 32
-1 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur
+Dispositions finales
 
-le 1er janvier 2003.
+Abrogation
 
-2
+1 Le présent règlement abroge le règlement du 2 décembre 2002 sur l'imposition à la source.
 
-Modifié par le règlement du 30.01.2008 entré en vigueur le 01.01.2008
+Art. 38
+
+Entrée en vigueur
+
+1 Le Département des finances et des relations extérieures est chargé de l'exécution du présent
+
+règlement qui entre en vigueur le 1er janvier 2021.
 
 9
