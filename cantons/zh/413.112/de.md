@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.112"
 title: "Mittel- und Berufsschullehrervollzugsverordnung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/122003/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206574/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22028"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ lich.
 nehmen mit dem Personalamt die Abfindung gemäss § 26 des Personalgesetzes2 fest.
 § 8. Der Altersrücktritt erfolgt auf Ende eines Semesters.
 
-1. 7. 18 - 101
+1. 7. 21 - 113
 
 Altersrücktritt
 
@@ -146,7 +146,7 @@ Reduktion der Pflichtlektionenzahl um zwei Lektionen pro Woche
 ohne Besoldungskürzung. Bei einem Teilpensum erfolgt die Reduktion
 anteilmässig.
 
-1. 7. 18 - 101
+1. 7. 21 - 113
 
 3
 
@@ -217,6 +217,8 @@ unbezahltem Urlaub.
 § 22. Die gemäss §§ 85–90 der VVO13, 4 vorgesehenen Urlaube Persönliche
 können nicht kompensiert werden, falls sie nicht in die Unterrichtszeit Angelegenheiten
 fallen.
+§ 22 a.19 Lehrpersonen müssen den bezahlten Vaterschaftsurlaub Vaterschaftsurlaub
+gemäss § 96 a VVO4 wochenweise beziehen.
 § 23.13 Das Mittelschul- und Berufsbildungsamt kann für Tätig- Tätigkeit an
 keiten von Lehrpersonen an anderen öffentlichen Schulen sowie kan- andern Schulen
 Institutiotonalen oder eidgenössischen Institutionen und Konferenzen Entlas- und
@@ -237,7 +239,7 @@ dem Umfang ihres Pensums und beträgt bei einem Vollpensum Fr. 100.
 § 26. Die Schulleitungen bewilligen die dienstlichen Reisen von Auslandreisen
 Lehrpersonen ins Ausland.
 
-1. 7. 18 - 101
+1. 7. 21 - 113
 
 5
 
@@ -327,8 +329,10 @@ seit 1. August 2017.
 seit 1. August 2018.
 18 Fassung gemäss RRB vom 17. Januar 2018 (OS 73, 126; ABl 2018-01-26). In
 Kraft seit 1. August 2018.
+19 Eingefügt durch RRB vom 31. März 2021 (OS 76, 168; ABl 2021-04-09). In
+Kraft seit 1. Januar 2021.
 2
 
-1. 7. 18 - 101
+1. 7. 21 - 113
 
 7
