@@ -4,107 +4,58 @@ sr: "711.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/931_941_1102"
 title: "Ordinanza del 17 maggio 1972 concernente i circondari federali di stima"
 lang: "it"
-version: "1997-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/931_941_1102/19970101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-931_941_1102-19970101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/931_941_1102/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1972-931_941_1102-20210101-it-xml-9.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente i circondari federali di stima
-
 711.11
 
-del 17 maggio 1972 (Stato 1° gennaio 1997)
+Ordinanza <br>concernente i circondari federali di stima
+
+del 17 maggio 1972 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-visto l’articolo 58 della legge federale del 20 giugno 19301 sull’espropriazione.
+
+visto l’articolo 58 della legge federale del 20 giugno 1930[^1] sull’espropriazione.
+
 ordina:
 
-Art. 1
-Il territorio della Confederazione è ripartito nei seguenti circondari di stima:
-1° circondario:
+###### Art. 1
 
-i Cantoni di Ginevra e Vaud (Nyon, Rolle, Aubonne, Morges,
-Losanna, La Vallée);
+Il territorio della Confederazione è suddiviso nei seguenti circondari di stima:
 
-2° circondario:
+- 1° circondario:[^2] il Cantone di Ginevra e i seguenti distretti del Cantone di Vaud: Nyon, Morges, Losanna, Ouest lausannois;
+- 2° circondario:[^3] i seguenti distretti del Cantone di Vaud: Jura-Nord vaudois, Gros-de-Vaud, Broye-Vully, Lavaux-Oron, Riviera-Pays-d’Enhaut e i Comuni di lingua francese del Cantone di Friburgo;
+- 3° circondario:[^4] il distretto di Aigle nel Cantone di Vaud e i Comuni di lingua francese del Cantone del Vallese;
+- 4° circondario:[^5] i Comuni di lingua tedesca del Cantone del Vallese;
+- 5° circondario:[^6] il Cantone di Neuchâtel, i Comuni di lingua francese del Cantone di Berna e il Cantone del Giura (escluso Ederswiler);
+- 6° circondario:[^7] i Comuni di lingua tedesca dei Cantoni di Berna e Friburgo;
+- 7° circondario:[^8] i Cantoni di Basilea Città, Basilea Campagna, Soletta (escluso Olten-Gösgen) e il seguente Comune del Cantone del Giura: Ederswiler;
+- 8° circondario:[^9] il Cantone di Argovia e Olten-Gösgen nel Cantone di Soletta;
+- 9° circondario:[^10] i Cantoni di Lucerna, Obvaldo, Nidvaldo, Uri, Zugo, Glarona e Svitto;
+- 10° circondario:il Cantone di Zurigo;
+- 11° circondario:i Cantoni di Sciaffusa, Turgovia, San Gallo, Appenzello (ambedue i Rhodes);
+- 12° circondario:il Cantone dei Grigioni (escluse le valli Mesolcina, Bregaglia e di Poschiavo):
+- 13° circondario:[^11] il Cantone del Ticino e i seguenti circondari del Cantone dei Grigioni: valli Mesolcina, Bregaglia e Poschiavo.
 
-i Cantoni di Vaud (Avanches, Cossonay, Echallens, Grandson,
-Lavaux, Moudon, Orbe, Oron, Payerne, Pays-d’Enhaut, Vevey,
-Yverdon) e Friburgo (Comuni di lingua francese);
+###### Art. 2
 
-3° circondario:
-
-i Cantoni di Vaud (Aigle) e del Vallese (Comuni di lingua
-francese);
-
-4° circondario:
-
-il Cantone del Vallese (Comuni di lingua tedesca);
-
-5° circondario:
-
-i Cantoni di Neuchâtel, Berna (Comuni di lingua francese)
-e Giura (escluso Ederswiler);2
-
-6° circondario:
-
-i Cantoni di Berna (Comuni di lingua tedesca) e Friburgo
-(Comuni di lingua tedesca);3
-
-7° circondario:
-
-i Cantoni di Basilea Città, Basilea Campagna, Soletta (escluso
-Olten-Gösgen) e Giura (Ederswiler);4
-
-8° circondario:
-
-i Cantoni di Argovia e Soletta (Olten-Gösgen);
-
-9° circondario:
-
-i Cantoni di Lucerna, Untervaldo (Alto e Basso), Uri, Zugo,
-Glarona e Svitto;
-
-10° circondario:
-
-il Cantone di Zurigo;
-
-11° circondario:
-
-i Cantoni di Sciaffusa, Turgovia, San Gallo, Appenzello
-(ambedue i Rhodes);
-
-RU 1972 1102
-1
-RS 711
-2
-Nuovo testo giusta il n. I dell’O del 15 nov. 1978, in vigore dal 1° gen. 1979
-(RU 1978 1803).
-3
-Nuovo testo giusta il n. I dell’O del 25 set. 1995, in vigore dal 1° gen. 1997
-(RU 1995 4888).
-4
-Nuovo testo giusta il n. I dell’O del 25 set. 1995, in vigore dal 1° gen. 1997
-(RU 1995 4888).
-
-1
-
-711.11
-
-Espropriazione
-
-12° circondario:
-
-il Cantone dei Grigioni (escluse le valli Mesolcina, Bregaglia e
-di Poschiavo):
-
-13° circondario:
-
-i Cantoni del Ticino e dei Grigioni (Valli Mesolcina, Bregaglia e
-di Poschiavo).
-
-Art. 2
 La presente ordinanza entra in vigore il 1° agosto 1972.
 
-2
+# Disposizione transitoria della modifica del 19 agosto 2020[^12]
+
+Le procedure di espropriazione avviate prima dell’entrata in vigore della presente modifica e ancora pendenti sono concluse dal circondario di stima conformemente al diritto previgente.
+
+[^1]: RS 711
+[^2]: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^3]: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^4]: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^5]: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^6]: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^7]: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^8]: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^9]: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^10]: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^11]: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^12]: RU 2020 3995
