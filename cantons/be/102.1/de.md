@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/130090/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/201946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Gesetz
 über das Sonderstatut des Berner Juras und über die
 französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
 (Sonderstatutsgesetz, SStG)
-vom 13.09.2004 (Stand 01.06.2014)
+vom 13.09.2004 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 4 und 5 der Kantonsverfassung1),
+in Ausführung von Artikel 4 und 5 der Kantonsverfassung 1),
 auf Antrag des Regierungsrates,
 beschliesst:
 
@@ -268,8 +268,12 @@ der Erziehungsdirektion.
 Art. 19
 Umfang der Befugnisse
 1
-Der Bernjurassische Rat verfügt an Stelle der Polizei- und Militärdirektion bei
-aus dem Berner Jura stammenden Gesuchen um Staatsbeiträge aus dem Lotteriefonds oder aus dem Sportfonds.
+Der Bernjurassische Rat verfügt an Stelle der Sicherheitsdirektion bei aus
+dem Berner Jura stammenden Gesuchen um Staatsbeiträge aus dem Lotteriefonds oder aus dem Sportfonds. *
+1a
+
+Vorbehalten bleiben die Bestimmungen gemäss Artikel 50 Absatz 2 und Artikel 66 Absatz 1 des Kantonalen Geldspielgesetzes vom 10. Juni 2020
+(KGSG)1). *
 2
 
 Übersteigt die Höhe des in Aussicht gestellten Beitrags die Ausgabenbefugnis
@@ -279,6 +283,11 @@ Art. 20
 Finanzrahmen
 1
 Dem Bernjurassischen Rat stehen jährlich ein Teil der Einnahmen des Lotteriefonds sowie ein Teil der Einnahmen des Sportfonds, die jeweils dem Bevölkerungsanteil des Berner Juras an der gesamten Kantonsbevölkerung entsprechen, zur Verfügung.
+1a
+
+Der Bernjurassische Rat entscheidet jährlich und nach seinem Ermessen
+über die Höhe der Zuweisungen in den Lotteriefonds und den Sportfonds. Er
+richtet sich dabei nach Artikel 41 Absatz 1 KGSG und hört vorgängig die Sicherheitsdirektion an. *
 2
 
 Staatsbeiträge im Sinne von Artikel 19 werden den Anteilen entnommen, die
@@ -290,6 +299,14 @@ Verfahren und Geschäftsverwaltung
 Artikel 16 und 18 gelten sinngemäss für das Verfahren und die Verwaltung
 der Geschäfte.
 
+1)
+
+BSG 935.52
+
+7
+
+102.1
+
 3.5.3 Konzept für eine allgemeine Kulturpolitik
 Art. 22
 1
@@ -299,10 +316,6 @@ Konzepts für eine allgemeine Kulturpolitik.
 
 Für die Ausarbeitung dieses Konzepts kann er die zuständigen Stellen der
 kantonalen Verwaltung beiziehen.
-
-7
-
-102.1
 
 3.5.4 Schulkoordination mit der französischsprachigen Schweiz und
 dem Kanton Jura
@@ -330,6 +343,10 @@ Beziehungen zwischen den beiden Räten
 1
 Der Bernjurassische Rat und der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel erlassen ein gemeinsames Reglement, das ihre Beziehungen und ihre Zusammenarbeit regelt.
 
+102.1
+
+8
+
 3.5.5 Ernennung von Vertreterinnen und Vertretern des Berner Juras
 Art. 26
 1
@@ -338,20 +355,15 @@ a*
 b*
 c
 d
+e
+f
+g
 
 Kommissionen, die durch die Gesetzgebung in den Bereichen Mittelschulen, Berufsbildung und Berufsberatung eingesetzt werden,
 französischsprachige Kommissionen, die durch die Gesetzgebung über
 die Kulturförderung eingesetzt werden,
 Verwaltungsrat des Interregionalen Fortbildungszentrums,
 Organe der Stiftung «Fondation Mémoires d’Ici»,
-
-102.1
-e
-f
-g
-
-8
-
 gemeinsame interjurassische Einrichtungen,
 grenzüberschreitende Einrichtungen,
 Projektgruppen des Espace Mittelland.
@@ -380,6 +392,11 @@ Laufenden.
 Er informiert ausserdem den Rat für französischsprachige Angelegenheiten
 des zweisprachigen Amtsbezirks Biel, wenn auch die französischsprachige
 Minderheit des zweisprachigen Amtsbezirks Biel betroffen ist.
+
+9
+
+102.1
+
 Art. 30
 Entscheidungsbefugnis
 1
@@ -393,20 +410,15 @@ Gegenstand
 Die politische Mitwirkung bezieht sich auf folgende Gegenstände:
 a
 b
-
-1)
+c
+d
+e*
+f
+g
+h
 
 Änderungen der Kantonsverfassung,
 Erlasse im Sinne von Artikel 2 bis 4 des Publikationsgesetzes vom 18. Januar 1993 (PuG)1), sofern sie Gegenstand eines Vernehmlassungsverfahrens sind oder den Berner Jura besonders betreffen,
-BSG 103.1
-
-9
-
-102.1
-
-c
-d
-
 Grundsatzbeschlüsse des Grossen Rates,
 Grossratsbeschlüsse über Ausgabenbewilligungen, Konzessionserteilungen oder Kenntnisnahmen von Berichten, sofern sie den Berner Jura besonders betreffen,
 die Anordnung von Gemeindezusammenschlüssen gemäss Artikel 108
@@ -418,11 +430,6 @@ durch Verordnung bestimmte Ernennungsverfügungen bezüglich Mitarbeiterinnen un
 auf Grund der Organisationsgesetzgebung darin besteht, auf Kaderstufe
 Geschäfte zu behandeln, die den Berner Jura betreffen.
 
-e*
-f
-g
-h
-
 Art. 32
 Inhalt
 1
@@ -432,6 +439,15 @@ einer Vorlage im Sinne von Artikel 31 eine Stellungnahme abzugeben und Anträge 
 
 Der Bernjurassische Rat kann von sich aus zu einem Gegenstand, der für
 den Berner Jura von allgemeinem Interesse ist, der zuständigen Behörde Anträge unterbreiten.
+
+1)
+
+BSG 103.1
+
+102.1
+
+10
+
 Art. 33
 Ausübung
 1
@@ -445,15 +461,11 @@ betreffenden Vorlage zur Kenntnis gebracht.
 
 Der Regierungsrat regelt die weiteren Einzelheiten der Ausübung der politischen Mitwirkung durch Verordnung.
 
-102.1
-
-10
-
 4 Rat für französischsprachige Angelegenheiten des
 zweisprachigen Amtsbezirks Biel (RFB)
 4.1 Wahl
 Art. 34
-Zusammensetzung 1)
+Zusammensetzung1)
 1
 Der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel umfasst 15 Mitglieder mit Wohnsitz in Biel oder Leubringen.
 2
@@ -475,6 +487,15 @@ Amtsdauer
 1
 Die Amtsdauer der Mitglieder des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel entspricht jener der Mitglieder des
 Bernjurassischen Rats.
+1)
+
+Die Anwendung dieses Artikels wird gemäss Artikel 2 der Versuchsverordnung vom 21. Juni
+2017 über die Erweiterung des Wirkungskreises des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel auf den Verwaltungskreis Biel/Bienne (RFB VV;
+BSG 102.111.20) (BAG 17-031) ausgesetzt.
+
+11
+
+102.1
 
 4.2 Organisation
 Art. 37
@@ -488,16 +509,6 @@ Die oder der Ratsälteste leitet die konstituierende Sitzung.
 3
 
 Der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel wählt aus seiner Mitte eine Präsidentin oder einen Präsidenten sowie eine Vizepräsidentin oder einen Vizepräsidenten.
-1)
-
-Die Anwendung dieses Artikels wird gemäss Artikel 2 der Versuchsverordnung vom 21. Juni
-2017 über die Erweiterung des Wirkungskreises des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel auf den Verwaltungskreis Biel/Bienne (RFB VV;
-BSG 102.111.20) (BAG 17-031) ausgesetzt.
-
-11
-
-102.1
-
 Art. 38
 Mehrheit
 1
@@ -528,6 +539,11 @@ wird.
 
 Die Generalsekretärin oder der Generalsekretär arbeitet auf Weisung des
 Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel und ist administrativ der Staatskanzlei angegliedert.
+
+102.1
+
+12
+
 4
 
 Der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel legt die Aufgaben des Generalsekretariats in einem Reglement
@@ -537,11 +553,6 @@ fest.
 Art. 42
 1
 Der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel unterbreitet dem Regierungsrat und der Geschäftsprüfungskommission jährlich einen Tätigkeitsbericht. *
-
-102.1
-
-12
-
 2
 
 Er unterbreitet ihn ebenfalls den Gemeinderäten von Biel und Leubringen,
@@ -571,12 +582,6 @@ dem Kanton Jura
 In Bezug auf Geschäfte der Schulkoordination mit der französischsprachigen
 Schweiz und dem Kanton Jura verfügt der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel über dieselben Befugnisse
 wie der Bernjurassische Rat (Art. 23), mit dem er sie gemeinsam ausübt.
-2
-
-Beschlüsse im Sinne von Artikel 23 Absatz 2 werden von beiden Räten in
-gemeinsamer Sitzung gefasst und bedürfen der doppelten Mehrheit in beiden
-Räten. Können sich die beiden Räte nicht einigen, entscheidet die Erziehungsdirektion.
-
 1)
 2)
 
@@ -587,6 +592,11 @@ Die Anwendung dieses Artikels wird gemäss Artikel 2 RFB VV (BAG 17-031) ausgese
 
 102.1
 
+2
+
+Beschlüsse im Sinne von Artikel 23 Absatz 2 werden von beiden Räten in
+gemeinsamer Sitzung gefasst und bedürfen der doppelten Mehrheit in beiden
+Räten. Können sich die beiden Räte nicht einigen, entscheidet die Erziehungsdirektion.
 Art. 46
 Politische Mitwirkung auf Kantonsebene
 1
@@ -653,7 +663,7 @@ Organisationseinheiten unterhalten.
 Art. 49
 Freie Wahl der Sprache
 1
-Jede Person kann sich in der Amtssprache ihrer Wahl an die für den zwei sprachigen Amtsbezirk Biel zuständigen Behörden wenden.
+Jede Person kann sich in der Amtssprache ihrer Wahl an die für den zweisprachigen Amtsbezirk Biel zuständigen Behörden wenden.
 Art. 50
 Förderung der Zweisprachigkeit
 1
@@ -745,19 +755,11 @@ sechs Monaten von 2000 Stimmberechtigten aus dem Berner Jura unterzeichnet wird.
 Art. 58
 Gültigkeit
 1
-Im Rahmen der Prüfung der Gültigkeit einer Initiative (Art. 59 der Kantonsverfassung1)) erklärt der Grosse Rat eine Regionalinitiative für ungültig, wenn das
+Im Rahmen der Prüfung der Gültigkeit einer Initiative (Art. 59 der Kantonsver fassung1)) erklärt der Grosse Rat eine Regionalinitiative für ungültig, wenn das
 Begehren nicht im Zusammenhang mit der Identität, der sprachlichen oder kulturellen Eigenart des Berner Juras steht.
 
 9a … *
-Art. 58a *
-
-…
-
-Art. 58b *
-
-…
-
-Art. 58c *
+Art. 58a–58c *
 
 …
 
@@ -776,6 +778,7 @@ Berner Juras und des zweisprachigen Amtsbezirks Biel (Gemeindepräsidentenkonfer
 Die Gemeindepräsidentenkonferenz gilt nur dann als rechtsgültig errichtet,
 wenn sich mindestens 20 Gemeinden aus mindestens zwei verschiedenen
 Amtsbezirken dem Vertrag anschliessen.
+
 1)
 
 BSG 101.1
@@ -1075,6 +1078,22 @@ Art. 58c
 
 aufgehoben
 
+10.06.2020
+10.06.2020
+10.06.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 19 Abs. 1
+Art. 19 Abs. 1a
+Art. 20 Abs. 1a
+
+geändert
+eingefügt
+eingefügt
+
 BAG-Fundstelle
 05-43
 08-7
@@ -1101,6 +1120,9 @@ FOJB no 50 |
 FOJB Nr. 50
 FOJB no 50 |
 FOJB Nr. 50
+20-115
+20-115
+20-115
 
 102.1
 
@@ -1113,6 +1135,9 @@ Art. 13 Abs. 1
 Titel 3.5
 Art. 15
 Art. 17
+Art. 19 Abs. 1
+Art. 19 Abs. 1a
+Art. 20 Abs. 1a
 Art. 26 Abs. 1, a
 Art. 26 Abs. 1, b
 Art. 31 Abs. 1, e
@@ -1126,6 +1151,9 @@ Beschluss
 12.06.2012
 12.06.2012
 12.06.2012
+10.06.2020
+10.06.2020
+10.06.2020
 27.03.2007
 12.06.2012
 23.09.2012
@@ -1139,6 +1167,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
 01.08.2008
 01.01.2013
 01.01.2013
@@ -1152,6 +1183,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1221,6 +1255,9 @@ BAG-Fundstelle
 12-91
 12-91
 12-91
+20-115
+20-115
+20-115
 08-7
 12-91
 12-83
