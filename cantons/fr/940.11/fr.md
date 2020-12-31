@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "fr"
-version: "2018-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/6333/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/6777/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'exercice du commerce
 
 (RCom)
 
-du 14.09.1998 (version entrée en vigueur le 01.10.2018)
+du 14.09.1998 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -216,6 +216,10 @@ Arrête:
 
 <sup>3</sup> En cas de refus de l'autorisation, de même que pour toutes les mesures de surveillance de ce secteur d'activité, il est perçu un émolument de 50 à 500 francs, selon l'importance et la complexité du travail accompli.
 
+###### Art. 36b Jeux de distraction
+
+<sup>1</sup> Pour chaque autorisation d'exploiter un jeu de distraction, le Service perçoit un émolument de 100 francs.
+
 ###### Art. 37 …
 
 ###### Art. 38 Commerce d'objets pornographiques
@@ -301,6 +305,7 @@ BL/AGS 1998 f 434 / d 439
 | 04.09.2018 | Art. 3 al. 1, b) | modifié | 01.10.2018 | 2018_072 |
 | 04.09.2018 | Art. 3 al. 1, c) | modifié | 01.10.2018 | 2018_072 |
 | 04.09.2018 | Art. 3 al. 1, d) | introduit | 01.10.2018 | 2018_072 |
+| 23.02.2021 | Art. 36b | introduit | 01.01.2021 | 2021_026 |
 
 # Tableau des modifications – Par article
 
@@ -342,5 +347,6 @@ BL/AGS 1998 f 434 / d 439
 | Art. 30 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 32 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 36a | introduit | 16.12.2003 | 01.01.2004 | 2004_006 |
+| Art. 36b | introduit | 23.02.2021 | 01.01.2021 | 2021_026 |
 | Art. 37 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 37 | abrogé | 23.11.2010 | 01.01.2011 | 2010_129 |

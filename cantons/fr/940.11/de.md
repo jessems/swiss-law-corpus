@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "de"
-version: "2018-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/6333/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/6777/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausübung des Handels
 
 (HAR)
 
-vom 14.09.1998 (Fassung in Kraft getreten am 01.10.2018)
+vom 14.09.1998 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -216,6 +216,10 @@ beschliesst:
 
 <sup>3</sup> Für die Verweigerung einer Bewilligung sowie für alle Aufsichtsmassnahmen in diesem Bereich wird je nach Umfang und Komplexität der geleisteten Arbeit eine Gebühr von 50 bis 500 Franken erhoben.
 
+###### Art. 36b Unterhaltungsspiele
+
+<sup>1</sup> Für jede Bewilligung für die Durchführung eines Unterhaltungsspiels erhebt das Amt eine Gebühr von 100 Franken.
+
 ###### Art. 37 …
 
 ###### Art. 38 Handel mit pornographischen Gegenständen
@@ -301,6 +305,7 @@ BL/AGS 1998 f 434 / d 439
 | 04.09.2018 | Art. 3 Abs. 1, b) | geändert | 01.10.2018 | 2018_072 |
 | 04.09.2018 | Art. 3 Abs. 1, c) | geändert | 01.10.2018 | 2018_072 |
 | 04.09.2018 | Art. 3 Abs. 1, d) | eingefügt | 01.10.2018 | 2018_072 |
+| 23.02.2021 | Art. 36b | eingefügt | 01.01.2021 | 2021_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -342,5 +347,6 @@ BL/AGS 1998 f 434 / d 439
 | Art. 30 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 32 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 36a | eingefügt | 16.12.2003 | 01.01.2004 | 2004_006 |
+| Art. 36b | eingefügt | 23.02.2021 | 01.01.2021 | 2021_026 |
 | Art. 37 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 37 | aufgehoben | 23.11.2010 | 01.01.2011 | 2010_129 |
