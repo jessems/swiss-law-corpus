@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "543.12"
 title: "Verordnung über den Swisslos-Fonds"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/8020/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/252165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2197"
 format: "pdf"
 ---
@@ -15,17 +15,15 @@ format: "pdf"
 
 Verordnung
 über den Swisslos-Fonds
-Vom 29. März 2011 (Stand 1. Januar 2019)
-
+Vom 29. März 2011 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841) und § 17 Abs. 3 des Finanzhaushaltsgesetzes vom
-18. Juni 19872),
+17. Mai 19841) und § 17 Abs. 3 des Finanzhaushaltsgesetzes vom 18. Juni 19872),
 beschliesst:
 § 1*
 Zuweisung der Swisslos-Mittel
 1
-Dem Swisslos-Fonds werden in den Jahren 2019–2020 70 % des dem
+Dem Swisslos-Fonds werden in den Jahren 2021–2028 70 % des dem
 Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonale
 Landeslotterie zugewiesen. *
 § 2
@@ -63,9 +61,9 @@ GS 37.0469
 
 543.12
 
+Swisslos-Fondsgelder werden nicht gewährt, wenn eine zwingende öffentlichrechtliche gesetzliche Verpflichtung des Staates besteht. *
 9
 
-Swisslos-Fondsgelder werden nicht gewährt, wenn eine zwingende öffentlichrechtliche gesetzliche Verpflichtung des Staates besteht. *
 § 3
 
 Ergänzende Bestimmungen für die Verwendung der SwisslosFondsgelder
@@ -150,7 +148,9 @@ h.
 nicht öffentliche Vereinsanlässe und Aktivitäten;
 i.
 Benefizveranstaltungen;
-j. * Projekte von Direktionen, Dienststellen und Abteilungen der kantonalen
+*
+j.
+Projekte von Direktionen, Dienststellen und Abteilungen der kantonalen
 Verwaltung, von Gemeinden und Schulen aller Bildungsstufen gemäss
 Bildungsgesetzgebung, die der Erfüllung einer gesetzlichen Aufgabe dienen.
 
@@ -216,10 +216,10 @@ GS 37.0469
 
 543.12
 
-3
-
 Spätestens zu Beginn des Geschäftsjahres beschliesst der Regierungsrat auf
 Antrag der Sicherheitsdirektion plafonierte Spartenbeträge ohne Bestehen einer Budgetpflicht.
+3
+
 § 13
 Termine
 1
@@ -238,19 +238,17 @@ Rechenschaftsablegung
 Über die Zuwendungen und Zahlungsverpflichtungen erstattet der Regierungsrat dem Landrat im Rahmen der Jahresrechnung Bericht.
 2
 Eine Aufstellung der im Geschäftsjahr bewilligten Beiträge und Projekte wird
-im Internet und auf der Swisslos-Homepage regelmässig publiziert und bis
-Ende Juni des Folgejahres der Lotterie- und Wettkommission Comlot zur
-Kenntnisnahme unterbreitet.
+im Internet und auf der Swisslos-Homepage regelmässig publiziert und bis Ende Juni des Folgejahres der Lotterie- und Wettkommission Comlot zur Kenntnisnahme unterbreitet.
 3
 Die Geschäftsführung der Swisslos-Fondsverwaltung wird von der Finanzkontrolle geprüft.
 § 15
 Aufhebung bisherigen Rechts und Inkrafttreten
 1
-Die Verordnung vom 14. Dezember 2004 1) über den Lotteriefonds wird aufgehoben.
+Die Verordnung vom 14. Dezember 20043) über den Lotteriefonds wird aufgehoben.
 2
 Diese Verordnung tritt am 1. Mai 2011 in Kraft.
 
-1) GS 35.417, SGS 543.12
+3) GS 35.417, SGS 543.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -260,8 +258,8 @@ GS 37.0469
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -335,7 +333,7 @@ GS 38.58
 
 01.03.2013
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 geändert
 
@@ -345,7 +343,7 @@ GS 38.58
 
 01.03.2013
 
-§ 7 Abs. 1, lit. j.
+§ 7 Abs. 1, Bst. j.
 
 geändert
 
@@ -390,6 +388,16 @@ GS 2014.066
 geändert
 
 GS 2018.093
+
+08.12.2020
+
+01.01.2021
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2020.110
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -399,10 +407,10 @@ GS 37.0469
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -439,6 +447,16 @@ GS 2014.066
 geändert
 
 GS 2018.093
+
+§ 1 Abs. 1
+
+08.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.110
 
 § 2 Abs. 1
 
@@ -490,7 +508,7 @@ eingefügt
 
 GS 38.58
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 05.02.2013
 
@@ -500,7 +518,7 @@ geändert
 
 GS 38.58
 
-§ 7 Abs. 1, lit. j.
+§ 7 Abs. 1, Bst. j.
 
 05.02.2013
 
