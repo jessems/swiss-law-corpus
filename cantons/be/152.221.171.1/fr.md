@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Finanzdirektion"
 lang: "fr"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/126952/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22685"
 format: "pdf"
 ---
@@ -16,17 +16,15 @@ format: "pdf"
 Ordonnance de Direction
 sur la délégation de compétences de la Direction des finances * (OD Dél
 FIN)
-du 27.11.1997 (état au 01.02.2009)
+du 27.11.1997 (état au 01.01.2021)
 
 La Direction des finances du canton de Berne,
 vu l’article 43 de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et
 de l’administration (loi d’organisation, LOCA) 1), l’article 19, alinéa 2 de la loi du
-16 septembre 2004 sur le personnel (LPers) 2), les articles 2, alinéa 3, 8, alinéa
-2, 12, alinéa 1, 14, alinéa 1, lettre b, 19, lettre b, 28, 38, alinéa 1, 59, 85, alinéa
-1, 99, alinéa 1, 107, 113, alinéa 1, 118, 128, alinéa 2, 129, alinéa 1, 157, alinéa
-1 et 175, alinéa 2, lettre b de l’ordonnance du 18 mai 2005 sur le personnel
-(OPers)3) et l’article 153 de l’ordonnance du 3 décembre 2003 sur le pilotage
-des finances et des prestations (OFP)4), *
+16 septembre 2004 sur le personnel (LPers) 2), les articles 2, alinéa 2, 8, alinéa
+2, 12, alinéa 1, 14, alinéa 1, lettre b, 28, 38, alinéa 1, 84f, 85, alinéa 1, 99, alinéa 1, 107, 113, alinéa 1, 136a, alinéa 2, 157, alinéa 1 et 175, alinéa 2, lettre b
+de l’ordonnance du 18 mai 2005 sur le personnel (OPers) 3) et l’article 153 de
+l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des prestations (OFP)4), *
 arrête:
 
 1 Dispositions générales
@@ -70,49 +68,48 @@ d'office sont compétents, sous réserve du 4e alinéa, pour créer et pour rés
 les rapports de service relevant de leur domaine d'attribution.
 2
 
-En cas d'empêchement, la compétence prévue au 1er alinéa revient aux
-suppléants et suppléantes.
+En cas d'empêchement, la compétence prévue au 1er alinéa revient aux suppléants et suppléantes.
 3
 
-Une sous-délégation de la compétence prévue à l’alinéa 1 à des unités
-subordonnées n’est admise qu’à l’Intendance des impôts et jusqu’à l’échelon
-du domaine d’activité. *
+Une sous-délégation de la compétence prévue à l’alinéa 1 à des unités subordonnées n’est admise qu’à l’Intendance des impôts et jusqu’à l’échelon du domaine d’activité. *
 4
 
 L'approbation du directeur ou de la directrice des finances est nécessaire
 pour pourvoir les postes suivants: *
 a
 b
-c
+c*
+d*
 
 suppléant(e) du chef ou de la cheffe d'office,
-responsable de domaine d’activité et chef ou cheffe de section des
-offices,
-chef ou cheffe de l'Agence du personnel de l'Etat de la Caisse de
-compensation.
+responsable de domaine d’activité et chef ou cheffe de section des offices,
+chef ou cheffe de l'Agence du personnel de l'Etat de la Caisse de compensation,
+chef ou cheffe d'état-major directement subordonnée au chef ou à la
+cheffe d'office.
 
 Art. 4 *
 Autorisation relevant du droit du personnel
 1
-Le secrétaire général ou la secrétaire générale ainsi que les chefs et cheffes
-d’office sont compétents, sous réserve de l’alinéa 2, pour arrêter toutes les
-autres décisions qui peuvent être prises par les unités administratives
-habilitées à cet effet conformément à l’ordonnance sur le personnel (art. 8, al.
-2, art. 12, al. 1, art. 28, art. 38, al. 1, art. 59, art. 85, al. 1, art. 99, al. 1, art. 107,
-art. 113, al. 1, art. 118, art. 128, al. 2, art. 129, al. 1, art. 157, al. 1 et art. 175,
-al. 2, lit. b OPers).
-2
+Lorsque la Direction est compétente en vertu du droit sur le personnel, sa
+compétence est déléguée au secrétaire général ou à la secrétaire générale ou
+aux chefs ou cheffes d’office. *
+1a
 
-L’habilitation mentionnée à l’alinéa 1 ne s’applique pas au relèvement ou à
-l’abaissement du solde annuel d’heures de travail (art. 129, al. 1 OPers) des
-personnes qui sont directement subordonnées aux chefs ou cheffes d’office. Le
-secrétaire général ou la secrétaire générale se prononce sur les propositions
-des offices en la matière.
+Les chefs et cheffes d'office peuvent, dans le règlement de leur office, déléguer leurs compétences au sens de l'alinéa 1 à des chefs et cheffes de section
+ou à des responsables de domaines d'activités. Le règlement de l'office doit
+être approuvé par le directeur ou la directrice des finances. *
+1b
+
+Lorsque les chefs et cheffes d'office sont compétents en vertu de l'ordonnance sur le personnel, ils peuvent, dans le règlement de leur office, déléguer
+leurs compétences à des chefs et cheffes de section ou à des responsables de
+domaines d'activités. Le règlement de l'office doit être approuvé par le directeur
+ou la directrice des finances. *
+2
 3
 
-Les offices demandent l’avis du secrétariat général sur les propositions
-d’affectation d’un poste nouvellement créé à une classe de traitement ou de
-changement de classe de traitement d’un poste (art. 42 et 43 OPers).
+…*
+
+Les offices demandent l’avis du secrétariat général sur les propositions d’affectation d’un poste nouvellement créé à une classe de traitement ou de changement de classe de traitement d’un poste (art. 42 et 43 OPers).
 
 3
 
@@ -154,11 +151,9 @@ Art. 7 *
 Sous-délégation
 1
 Le secrétaire général ou la secrétaire générale, ainsi que les chefs et cheffes
-d’office peuvent déléguer totalement ou partiellement les compétences en
-matière d’autorisation de dépense dont ils disposent dans leur domaine
-d’attribution respectivement aux secrétaires généraux suppléants ou aux
-secrétaires générales suppléantes, aux responsables de domaine d’activité,
-ainsi qu'aux chefs et cheffes de section.
+d’office peuvent déléguer totalement ou partiellement les compétences en matière d’autorisation de dépense dont ils disposent dans leur domaine d’attribution respectivement aux secrétaires généraux suppléants ou aux secrétaires
+générales suppléantes, aux responsables de domaine d’activité, ainsi qu'aux
+chefs et cheffes de section.
 
 4 Dispositions transitoires et finales
 Art. 8
@@ -169,8 +164,7 @@ cours au moment de son entrée en vigueur.
 Art. 9
 Abrogation de décisions
 1
-La décision du 4 novembre 1996 du directeur des finances concernant la
-nomination de collaborateurs et de collaboratrices ainsi que la décision du 1er
+La décision du 4 novembre 1996 du directeur des finances concernant la nomination de collaborateurs et de collaboratrices ainsi que la décision du 1er
 juillet 1993 du directeur des finances concernant les compétences financières
 au sein de la Direction des finances sont abrogées.
 
@@ -201,8 +195,7 @@ Décision
 21.01.2005
 17.12.2008
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.02.1998
 01.04.2005
 01.04.2005
@@ -214,10 +207,24 @@ vigueur
 17.12.2008
 17.12.2008
 17.12.2008
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
 
 01.02.2009
 01.02.2009
 01.02.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -231,11 +238,17 @@ Art. 5 al. 1
 Art. 5 al. 1, a
 Art. 6 al. 1, a
 Art. 7
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Préambule
 Art. 3 al. 4
 Art. 4
+Préambule
+Art. 3 al. 4, c
+Art. 3 al. 4, d
+Art. 4 al. 1
+Art. 4 al. 1a
+Art. 4 al. 1b
+Art. 4 al. 2
 
 première version
 modifié
@@ -256,10 +269,24 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+abrogé
 
 09-13
 09-13
 09-13
+20-112
+20-112
+20-112
+20-112
+20-112
+20-112
+20-112
 
 152.221.171.1
 
@@ -277,18 +304,23 @@ Référence ROB
 27.11.1997
 17.12.2008
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.02.1998
 01.02.2009
 
 Texte législatif
-Titre de l'acte
-législatif
+Titre de l'acte législatif
+Préambule
 Préambule
 Art. 3 al. 3
 Art. 3 al. 4
+Art. 3 al. 4, c
+Art. 3 al. 4, d
 Art. 4
+Art. 4 al. 1
+Art. 4 al. 1a
+Art. 4 al. 1b
+Art. 4 al. 2
 Art. 5 al. 1
 Art. 5 al. 1, a
 Art. 6 al. 1, a
@@ -301,18 +333,32 @@ modifié
 09-13
 
 17.12.2008
+28.10.2020
 21.01.2005
 17.12.2008
+28.10.2020
+28.10.2020
 17.12.2008
+28.10.2020
+28.10.2020
+28.10.2020
+28.10.2020
 21.01.2005
 21.01.2005
 21.01.2005
 21.01.2005
 
 01.02.2009
+01.01.2021
 01.04.2005
 01.02.2009
+01.01.2021
+01.01.2021
 01.02.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.04.2005
 01.04.2005
 01.04.2005
@@ -322,15 +368,29 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+abrogé
 modifié
 modifié
 modifié
 modifié
 
 09-13
+20-112
 05-10
 09-13
+20-112
+20-112
 09-13
+20-112
+20-112
+20-112
+20-112
 05-10
 05-10
 05-10
