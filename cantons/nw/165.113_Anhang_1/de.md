@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "165.113_Anhang_1"
-title: "Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 1: Elemente und Merkmale für die Funktionsbewertung)"
+title: "Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 1: Kriterien und Merkmale für die Funktionsbewertung)"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/182248/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32204"
 format: "pdf"
 ---
@@ -13,162 +13,201 @@ Entlöhnungsverordnung
 
 Anhang 1 165.113
 
-Elemente und Merkmale für die Funktionsbewertung
-Ausbildung und Weiterbildung
-1
-2
-3
-4
-5
-6
+Anhang 11
+Kriterien und Merkmale für die Funktionsbewertung
+Ausbildung und Weiterbildung (Bewertung bis 120 Punkte)
+1.
+Minimale Schulbildung / kurze Einarbeitung / Anlehre
+2.
+Eidgenössisches Berufsattest (EBA)
+3.
+Eidgenössisches Fähigkeitszeugnis (EFZ)
+4.
+Eidgenössisches Fähigkeitszeugnis (EFZ) zuzüglich Fachausweis
+5.
+Eidgenössisches Fähigkeitszeugnis (EFZ) zuzüglich eidgenössisches Diplom / Bachelor-Abschluss
+6.
+Bachelor zuzüglich Weiterbildungsmaster oder Konsekutivmaster
+7.
+Konsekutivmaster zuzüglicher weiterführender Ausbildung wie Anwaltsdiplom, Weiterbildungsmaster
+Notwendige funktionsrelevante Erfahrungen (Bewertung bis 65 Punkte)
+1.
+Keine bis 2 Jahre
+2.
+Ab 2 Jahre bis weniger als 5 Jahre
+3.
+Ab 5 Jahre bis weniger als 8 Jahre
+4.
+8 Jahre und mehr
+Kommunikationsfähigkeit (Bewertung bis 74 Punkte)
+Flexibilität der
+Schwierigkeitsgrad
+Sprachen
+Kommunikation
+der Botschaft
+mehrheitlich
+mündliche Kenntnisse
+keine speziellen
+1.
+Standardisierte
+in Deutsch
+Anforderungen
+Kommunikation
+ausreichend
+solide mündliche und
+Kommunikation teilweise
+im Rahmen solider
+schriftliche
+2. an die Empfänger anzuBerufspraxis
+Kenntnissse in
+passen
+Deutsch erforderlich
+zusätzliche mündliche
+häufig Flexibilität in der
+Kenntnisse von
+3. Kommunikation geforhohe Anforderungen
+mindstens einer
+dert
+Fremdsprache
+regelmässige Flexibilität
+in der Kommunikation
+mindestens eine
+4.
+erforderlich: Ständig sehr hohe Anforderungen Fremdsprache in Wort
+wechselnde Themen
+und Schrift
+und Empfänger
 
-Minimale Schulbildung. Kurze Einarbeitung
-Kurzlehre oder -ausbildung. Anerkannte Anlehre oder längere Einarbeitung
-Abgeschlossene Berufslehre, Handelsdiplom (auch „Zweitberuf“)
-Mittelschule (Matura, Lehrerseminar) oder Berufsbildung mit intensiver
-Weiterbildung
-Höhere Berufsbildung (Fachhochschule, höhere Fachprüfung, Sekundarlehrerdiplom)
-Universität
+Stand: 1. Januar 2021
 
-Praktische Erfahrungen
-1
-2
-3
-4
-
-Tage bis Wochen
-1-2 Jahre Berufspraxis
-3-5 Jahre Berufspraxis beziehungsweise eingehende Erfahrung auf Spezialgebiet
-Eingehende Erfahrung auf einigen Gebieten
-
-Beweglichkeit und Kommunikation, Sprachen
-1
-2
-3
-4
-
-Keine speziellen Anforderungen
-Mittel. Soweit in der Ausbildung erworben
-Anspruchsvoll
-Sehr hohe Anforderungen
-
-Körperliche Beanspruchung
-1
-2
-3
-4
-
-Gering. Wechselnde Positionen mit leichter Körperbelastung
-Arbeitsführung oft stehend. Dauernde mittlere Körperbelastung
-Erhebliche Körperbelastung über längere Zeit oder starke kurzzeitige Belastungen
-Starke Körperbelastung über längere Zeit
-
-Umfang, Vielfalt des Aufgabenbereichs
-1
-2
-3
-4
-5
-6
-
-Gering. Enges Gebiet
-Homogene Materie
-Mittel. Noch im Rahmen der bewerteten Ausbildung
-Auch Zusatz- oder benachbarte Gebiete
-Hoch. Heterogener Aufgabenkomplex
-Sehr hoch. Verschiedenste Disziplinen
-
-Bestimmtheit der Aufgabenerledigung
-1
-2
-3
-4
-
-Arbeitsausführung nach klaren Vorgaben. Eindeutige Handlungsabläufe
-Arbeitsführung nach bekannten Regeln
-Arbeitsausführung nach umfangreichen, vielfältigen Grundlagen
-Im Rahmen von Grundsätzen, Richtlinien und Usanzen
-
-1.3.2001 - 31
-
-13
+15
 
 165.113 Anhang 1
 
 Entlöhnungsverordnung
 
+Körperliche Beanspruchung (Bewertung bis 74 Punkte)
+1.
+Gering / wechselnde Positionen mit leichter Körperbelastung
+2.
+Arbeitsführung oft stehend / dauernde mittlere Körperbelastung
+3.
+Erhebliche Körperbelastung über längere Zeit oder starke kurzzeitige Belastungen
+4.
+Starke Körperbelastung über längere Zeit
+Umfang, Vielfalt des Aufgabenbereichs (Bewertung bis 111 Punkte)
+1.
+Gering / enges Gebiet
+2.
+Homogene Materie
+3.
+Mittel / innerhalb eines Berufsgebiets
+4.
+Auch Zusatz- oder benachbarte Gebiete
+5.
+Hoch / heterogener Aufgabenkomplex
+6.
+Sehr hoch / verschiedenste Disziplinen
+Bestimmtheit der Aufgabenerledigung (Bewertung bis 74 Punkte)
+1.
+Arbeitsausführung nach klaren Vorgaben / eindeutige Handlungsabläufe
+2.
+Arbeitsausführung nach bekannten Regeln beziehungsweise Handlungsabläufen
+3.
+Arbeitsausführung nach generellen beziehungsweise vielfältigen Grundlagen
+4.
+Arbeitsausführung im Rahmen von Grundsätzen, Richtlinien und Usanzen
 Schwierigkeitsgrad der Entscheidungssituationen
-1
-2
-3
-4
-
+(Bewertung bis 74 Punkte)
+1.
 Keine eigentlichen Entscheide treffen
-Beurteilungselemente und Folgen der Entscheide klar. Entscheide wiederholen sich häufig
-Entscheide basieren zum Teil auf ungewissen Annahmen. Erfahrungswerte
+2.
+Beurteilungselemente und Folgen der Entscheide klar / Entscheide wiederholen sich häufig
+3.
+Entscheide basieren zum Teil auf ungewissen Annahmen / Erfahrungswerte
 bekannt
+4.
 Entscheide sind im allgemeinen komplex und häufig neuartig
+Schwierigkeitsgrad der Tätigkeit (Bewertung bis 74 Punkte)
+Planung
+Ausführung
+keine besondere Planungs-schwie1.
+wenig schwierige Ausführung
+rigkeit
+gute kurzfristige Planung
+Ausführung erfordert vertiefte
+2.
+notwendig
+Berufskenntnisse
+organisatorische Planung mit eiAusführung schwieriger Aufgaben
+3.
+nem Zeithorizont von bis zu einiund Tätigkeiten
+gen Monaten notwendig
+komplexe Planung mit einem ZeitAusführung komplexer Aufgaben
+4.
+horizont von einem bis mehreren
+und Tätigkeiten
+Jahren notwendig
 
-Schwierigkeitsgrad der Realisierung
-1
-2
-3
-4
+16
 
-Realisierung erfordert keine besonderen Vorbereitungen
-Realisierung erfordert eine gute Arbeitsvorbereitung
-Realisierung erfordert eine gute dispositive Planung
-Realisierung erfordert Organisation und Planung
+Entlöhnungsverordnung
+
+Anhang 1 165.113
 
 Ausführungsverantwortung und Fachverantwortung
-1
-2
-3
-4
-5
-6
-
-Keine oder sehr geringe Verantwortung. Unmittelbare Kontrollen durch
-vorgesetzte Person
-Für Sorgfalt und /oder Sachmittel. Häufige Kontrollen durch vorgesetzte
-Person
-Für (formale) Richtigkeit und/oder erhebliche Sachmittel. Gelegentliche
-Kontrollen durch vorgesetzte Person
-Für fachliche Richtigkeit und/oder erhebliche Finanzmittel
-Eigenständige, grosse Fach- beziehungsweise Projektverantwortung
-Für hohe Leistungsqualität und/oder sehr grossen Nutzen
-
-Führungsverantwortung und Durchsetzung
-1
-2
-3
-4
-5
-6
-
-Keine Verantwortung
-Teilweise vorhandene Stellvertretung
-Vorhanden. Folgen sofort feststellbar. Wenig Unterstellte
-Mittel. Gut überblickbar. Mehrere Unterstellte
-Hoch. Überblick nicht leicht. Viele Unterstellte
-Sehr hoch Überblick anspruchsvoll
-
+(Bewertung bis 111 Punkte)
+1.
+Keine oder sehr geringe Verantwortung / unmittelbare Kontrollen durch vorgesetzte Person
+2.
+Verantwortung für Sorgfalt beziehungsweise Sachmittel / häufige Kontrollen
+durch vorgesetzte Person
+3.
+Verantwortung für (formale) Richtigkeit beziehungsweise Sachmittel mit erhöhtem finanziellen Wert / gelegentliche Kontrollen durch vorgesetzte Person
+4.
+Verantwortung für fachliche Richtigkeit beziehungsweise Finanz- oder
+Sachmittel mit erheblichem finanziellen Wert
+5.
+Grosse Verantwortung für fachliche Richtigkeit beziehungsweise Finanz- oder Sachmittel mit erheblichem finanziellen Wert / Verantwortung für grosse
+Projekte
+6.
+Integrierte Qualitäts- und Finanz- beziehungsweise Ressourcenverantwortung für Leistungen mit zentraler Bedeutung für die gesamte Verwaltung
+Führungsverantwortung und Durchsetzung (Bewertung bis 111 Punkte)
+1.
+Reine Ausführungsverantwortung
+2.
+Keine direkte Führungsverantwortung (lediglich indirekte oder temporäre
+Führungsverantwortung)
+3.
+Führungsverantwortung vorhanden / Folgen sofort feststellbar / wenige Unterstellte
+4.
+Mittel / gut überblickbar / mehrere Unterstellte
+5.
+Hoch / Überblick nicht leicht / viele Unterstellte
+6.
+Sehr hoch / komplexer Führungsbereich / Überblick anspruchsvoll
 Arbeitsbedingungen: Umwelt, Arbeitszeit, sonstige Erschwernisse
-1
-2
-3
-
+(Bewertung bis 56 Punkte)
+1.
 Im allgemeinen gute Arbeitsbedingungen
+2.
 Häufige, manchmal starke Beeinträchtigung
+3.
 Dauernd starke Beeinträchtigung
-
-Stresseinflüsse
-1
-2
-3
-
-14
-
-Im allgemeinen keine
-Häufig, manchmal stark
+Stresseinflüsse (Bewertung bis 56 Punkte)
+1.
+Im allgemeinen keine Stresseinflüsse
+2.
+Häufig / manchmal stark
+3.
 Dauernd
+
+____________________
+1
+
+Fassung gemäss Regierungsratsbeschluss vom 17. November 2020, A 2020, 2294; in
+Kraft seit 1. Januar 2021
+
+Stand: 1. Januar 2021
+
+17
