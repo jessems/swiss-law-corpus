@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.11"
 title: "Steuerverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/80353/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16243"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 811.11
 
 Steuerverordnung
-vom 20. Oktober 1998 (Stand 1. Januar 2020)
+vom 20. Oktober 1998 (Stand 1. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -809,46 +809,74 @@ Art. 53bis*
 
 …
 
-Art. 54
+Art. 54*
 
-Steuerbare Leistungen (Art. 106 StG)
-
-Trinkgelder und Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
-1
+…
 
 14
 
 811.11
+Art. 54bis*
+
+Ersatzeinkünfte (Art. 106 Abs. 2 Bst. b StG)
+
+Der Quellensteuer unterworfen sind alle Ersatzeinkünfte aus Arbeitsverhältnissen sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle
+tretende Kapitalleistungen.
+1
+
 Art. 55*
+1
 
 Steuerabzug
 a) Tarifarten (Art. 107 StG)
 
-Der Steuerabzug an der Quelle wird nach Tarifen bemessen für:
-a)* ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Steuerpflichtige, die nicht mit Kindern oder unterstützungsbedürftigen
-Personen im gleichen Haushalt zusammenleben;
-abis* ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
-b)* in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, bei
-welchen nur ein Ehegatte erwerbstätig ist;
-c)* in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die
-beide hauptberuflich erwerbstätig sind;
-d)* Steuerpflichtige mit geringfügigem Nebenerwerbseinkommen. Bei mehreren
-Erwerbstä-tigkeiten eines Steuerpflichtigen gilt die Tätigkeit mit dem höchsten Bruttoeinkommen als Haupterwerbstätigkeit. Dieses wird nach dem gemäss Bst. a bis c dieser Bestimmung geltenden Tarif besteuert;
-e) Steuerpflichtige mit Ersatzeinkünften, welche die Versicherungseinrichtung
-nicht nach Massgabe des versicherten Verdienstes ausrichtet oder die neben
-allfälligen Erwerbseinkünften ausgerichtet werden können.
-1
+…*
 
-Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
+Folgende Tarifcodes werden bei den nachstehend aufgeführten Personen für
+den Quellensteuerabzug angewendet:*
+a) Tarifcode A: bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt
+lebenden und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+b) Tarifcode B: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei welchen nur ein Ehegatte erwerbstätig ist;
+c) Tarifcode C: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei welchen beide Eheleute erwerbstätig sind;
+d) Tarifcode D: bei Personen, die Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember
+194621 erhalten;
+e) Tarifcode E: bei Personen, die im vereinfachten Abrechnungsverfahren besteuert werden;
+f) Tarifcode F: bei Grenzgängern nach der Vereinbarung zwischen der Schweiz
+und Italien über die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden vom 3. Oktober 1974 22,
+die in einer italienischen Grenzgemeinde leben und deren Ehegatte ausserhalb
+der Schweiz erwerbstätig ist;
+g) Tarifcode G: bei Ersatzeinkünften nach Art. 54 bis dieser Verordnung, die nicht
+über die Arbeitgeber an die quellensteuerpflichtigen Personen ausbezahlt werden;
+h) Tarifcode H: bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt
+lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+1bis
+
+21
+22
+
+SR 831.10.
+SR 0.642.045.43.
+
+15
+
+811.11
+i)
+
+Tarifcode L: bei Grenzgängern nach dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen
+und vom Vermögen (DBA-D) vom 11. August 1971 23, welche die Voraussetzungen für den Tarifcode A erfüllen;
+j) Tarifcode M: bei Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen;
+k) Tarifcode N: bei Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen;
+l) Tarifcode P: bei Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen;
+m) Tarifcode Q: bei Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode G erfüllen.
 2
 
-Die Steuerbehörde kann auf Antrag des Steuerpflichtigen zur Milderung von
-Härtefällen bei der Anwendung der Tarife nach Abs. 1 Bst. a bis c dieser Bestimmung Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen.*
+…*
+
+Auf Gesuch von Steuerpflichtigen, die Unterhaltsbeiträge nach
+Art. 45 Abs. 1 Bst. c StG leisten und bei denen der Tarifcode A, B, C oder H angewendet wird, kann die Steuerbehörde zur Milderung von Härtefällen bei der Berechnung der Quellensteuer Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen.*
 3
 
-Wurden die Unterhaltsbeiträge bei der Anwendung der Tarife nach Abs. 3 dieser
-Bestimmung berücksichtigt, wird im Folgejahr die effektive Steuerschuld von
-Amtes wegen nachberechnet.*
+Wurden Unterhaltsbeiträge bei der Anwendung der Tarife nach Abs. 3 dieser Bestimmung berücksichtigt, unterliegt der Steuerpflichtige der nachträglichen ordentlichen Veranlagung nach Art. 112ter des Steuergesetzes.*
 4
 
 Art. 56*
@@ -859,86 +887,90 @@ Die Tarife werden für jede Steuerperiode nach den geltenden Steuersätzen, Abz�
 1
 
 Die Höhe des Staatssteueranteils bestimmt sich nach dem Steuerfuss der Steuerperiode. Für die Ermittlung der Gemeindesteueranteile wird auf das mutmassliche
-gewogene Mittel der Gemeindesteuern der Vorperiode abgestellt.
+gewogene Mittel der Einkommens- und Vermögenssteuern der Gemeinden der
+Vorperiode abgestellt.*
 2
 
-15
-
-811.11
-Der Steuerabzug nach den Tarifen nach Art. 55 Abs. 1 Bst. a bis c dieser Verordnung umfasst auch die Feuerwehrabgabe. Deren Höhe wird nach dem Feuerschutzreglement der Stadt St.Gallen bestimmt..
+Der Steuerabzug nach den Tarifcodes A, B, C, G und H nach Art. 55 Abs. 1bis dieser Verordnung umfasst auch die Feuerwehrabgabe. Deren Höhe wird nach dem
+Feuerschutzreglement der Stadt St.Gallen bestimmt.*
 3
 
-Für die Ermittlung des Steuerabzugs bei hauptberuflicher Tätigkeit werden der
-effektive Bruttolohn für die volle Zahltagsperiode von einem Monat (30 Tage), zuzüglich weitere in der betreffenden Zahltagsperiode ausbezahlte, überwiesene, gutgeschriebene oder verrechnete steuerbare Leistungen berücksichtigt. Unvollständige Zahltagsperioden werden zur Satzbestimmung auf eine Monatsbasis umgerechnet.*
 4
 
-Bei Stundenlohn sind für die Berechnung des Steuersatzes die effektiv geleisteten
-Stunden je Monat massgebend. Wird eine monatliche Stundenanzahl von 180
-nicht erreicht, wird der Stundensatz für die betreffende Zahltagsperiode mit 180
-multipliziert.*
+…*
+
 5
 
-Art. 57
+…*
 
-c) Nachträgliche Gewährung von Abzügen (Art. 108 Abs. 3 StG)
+23
 
-Stellen ausländische Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton ein Begehren um nachträgliche Gewährung von Abzügen, die
-nicht in den Tarifen berücksichtigt sind, wird eine nachträgliche ordentliche Veranlagung nach Art. 112 des Steuergesetzes durchgeführt.*
+16
+
+SR 0.672.913.62.
+
+811.11
+Art. 56bis*
+
+c) Fälligkeit und Berechnung der Quellensteuer
+
+Der Quellensteuerabzug ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig.
 1
+
+Bei der Berechnung der Quellensteuer sind alle steuerpflichtigen Leistungen eines Monats zu berücksichtigen. Das satzbestimmende Einkommen wird auf Monatsbasis ermittelt. Art. 66 Abs. 3 des Steuergesetzes wird sachgemäss angewendet.
+2
+
+Art. 57*
+
+…
+
+Art. 58*
+
+…
+
+Art. 59*
+
+…
+
+Art. 59bis*
+
+Wechsel vom Quellensteuerabzug zur ordentlichen Veranlagung
+(Art. 113 StG)*
+
+Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person, die
+das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen
+bisher der Quellensteuer unterworfene Personen für die ganze Steuerperiode der
+ordentlichen Veranlagung.*
+1
+
+Die Quellensteuer ist ab dem Folgemonat nach der Erteilung der Niederlassungsbewilligung oder der Heirat nicht mehr geschuldet. Die an der Quelle abgezogene Steuer wird zinslos angerechnet.*
+1bis
 
 2
 
 …*
 
-Das Begehren um nachträgliche Gewährung von Abzügen kann bis Ende März
-des auf die Fälligkeit der Leistung folgenden Kalenderjahres schriftlich beim
-kantonalen Steueramt eingereicht werden.*
-3
+Art. 59ter*
 
-Die nachträgliche ordentliche Veranlagung findet bis zum Ende der Quellensteuerpflicht Anwendung.*
-4
-
-5
-
-Zuviel bezahlte Steuern werden zinslos zurückerstattet.*
-
-Art. 58
-
-Ergänzende ordentliche Veranlagung (Art. 111 StG)
-
-Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden allgemeine Abzüge und Sozialabzüge nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt werden.*
-1
-
-Art. 59
-
-Nachträgliche ordentliche Veranlagung (Art. 112 StG)
-
-Die nachträgliche ordentliche Veranlagung nach Art. 112 Abs. 1 des Steuergesetzes wird durchgeführt, wenn die Bruttoeinkünfte in einem Kalenderjahr
-Fr. 120 000.– übersteigen.
-1
-
-16
-
-811.11
-In Fällen, in denen eine nachträgliche ordentliche Veranlagung durchgeführt
-wird, kann auf die Erhebung der Quellensteuer verzichtet werden, wenn der
-Arbeitgeber hinreichende Sicherheit leistet.
-2
-
-Art. 59bis*
-
-Wechsel zwischen Quellensteuerabzug und ordentlicher Veranlagung
+Wechsel von der ordentlichen Veranlagung zum Quellensteuerabzug
 (Art. 113 StG)
 
-Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person, die
-das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen
-bisher der Quellensteuer unterworfene Personen ab Beginn des folgenden Monats
-der ordentlichen Veranlagung.
+Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der ordentlichen Besteuerung und dann der Quellensteuer, wird der Steuerpflichtige für das
+gesamte Jahr und bis zum Ende der Quellensteuerpflicht nachträglich ordentlich
+veranlagt.
 1
 
-Bei rechtlicher oder tatsächlicher Trennung oder Scheidung von einem Ehegatten, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen ausländische Arbeitnehmer, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, ab Beginn des folgenden Monats dem Steuerabzug an der Quelle.
+Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehegatten mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen für einen
+ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des Folgemonats wieder die Besteuerung an der Quelle aus.
 2
 
+Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung sowie an
+der Quelle abgezogene Steuern sind anzurechnen.
+3
+
+17
+
+811.11
 B. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder
 Aufenthalt in der Schweiz
 (2.3.2.)
@@ -953,11 +985,16 @@ Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu
 ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen je Kopf berechnet.
 2
 
-Der Pauschalabzug für Gewinnungskosten beträgt 20 Prozent der Bruttoeinkünfte.
+Zu den Tageseinkünften gehören auch Vergütungen, die nicht dem Steuerpflichtigen selber, sondern einer Drittperson zufliessen.*
+2bis
+
 3
 
-Naturalleistungen werden in der Regel nach den für die eidgenössische Altersund Hinterlassenenversicherung geltenden Ansätzen bewertet.
+…*
+
 4
+
+…*
 
 Art. 61
 
@@ -965,15 +1002,11 @@ Mindesteinkommen (Art. 120 StG)
 
 Ein Steuerabzug an der Quelle entfällt, wenn die steuerbaren Einkünfte weniger
 betragen als:
-a) Fr. 300.– insgesamt bei Künstlern, Sportlern und Referenten;
-b)* Fr. 300.– im Kalenderjahr bei Organen juristischer Personen, Empfängern
-von Mitarbeiterbeteiligungen und Hypothekargläubigern;
-c) Fr. 1000.– im Kalenderjahr bei Empfängern von Vorsorgeleistungen.
+a)* Fr. 300.– je Veranstaltung bei Künstlern, Sportlern und Referenten;
+b)* Fr. 300.– im Kalenderjahr bei Organen juristischer Personen und Hypothekargläubigern;
+c)* Fr. 1000.– im Kalenderjahr bei Empfängern von Renten.
 1
 
-17
-
-811.11
 Bbis. Natürliche Personen mit kleinen Arbeitsentgelten aus unselbständiger
 Erwerbstätigkeit*
 (2.3.2bis.)
@@ -996,11 +1029,16 @@ Abrechnungsperiode (Art. 123 und Art. 187 Abs. 1 StG)
 Die Abrechnungsperiode beträgt:
 a) drei Kalendermonate für Arbeitgeber mit weniger als zehn quellensteuerpflichtigen Arbeitnehmern;
 b) sechs Kalendermonate für Hypothekarschuldner;
-c) ein Kalenderjahr für juristische Personen bezüglich der Leistungen, die deren
-Organen ausgerichtet werden.
 1
 
+18
+
+811.11
+c)
 2
+
+ein Kalenderjahr für juristische Personen bezüglich der Leistungen, die deren
+Organen ausgerichtet werden.
 
 In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
 
@@ -1028,9 +1066,6 @@ b) nachweist, dass der Zufluss der Kapitalleistung der zuständigen Steuerbehör
 seines Wohnsitzstaates bekannt ist.
 1
 
-18
-
-811.11
 Art. 65
 
 b) Verzicht auf Steuerabzug
@@ -1048,6 +1083,26 @@ Wohnsitz des Steuerpflichtigen schriftlich bestätigen zu lassen und diesen peri
 Art. 65bis*
 
 …
+
+Art. 65ter*
+
+Meldepflichten (Art. 184 Bst. a und Art. 185 Abs. 1 StG)
+
+Die Arbeitgeber müssen die Beschäftigung von Personen, die nach Art. 105 oder
+115 des Steuergesetzes quellensteuerpflichtig sind, der zuständigen Steuerbehörde
+innert acht Tagen ab Stellenantritt auf dem dafür vorgesehenen Formular melden.
+1
+
+Übermittelt der Arbeitgeber die Quellensteuerabrechnung elektronisch, kann er
+Neuanstellungen mittels monatlicher Abrechnung melden.
+2
+
+19
+
+811.11
+Die Arbeitnehmer müssen dem Arbeitgeber Änderungen von Sachverhalten melden, die für die Erhebung der Quellensteuer massgebend sind. Der Arbeitgeber
+meldet die Änderungen innerhalb der Fristen nach Abs. 1 und 2 dieser Bestimmung der zuständigen Steuerbehörde.
+3
 
 Vierter Abschnitt: Grundstückgewinnsteuer
 Art. 66
@@ -1087,9 +1142,6 @@ Als Leistungen Dritter, die von den Anlagekosten abgerechnet werden, gelten
 auch Entschädigungen für einen Minderwert, soweit sie nicht mit der Einkommenssteuer erfasst wurden oder werden.
 1
 
-19
-
-811.11
 Fünfter Abschnitt: Erbschafts- und Schenkungssteuern
 Art. 69
 
@@ -1098,9 +1150,16 @@ Art. 69
 Grundsätze der Steuerberechnung (Art. 154 StG)
 
 Die Steuer wird nach den Quoten berechnet, auf die der Erbe oder Bedachte nach
-den Bestimmungen des Erbrechts 21 oder aufgrund einer Verfügung von Todes wegen Anspruch hat.
+den Bestimmungen des Erbrechts 24 oder aufgrund einer Verfügung von Todes wegen Anspruch hat.
 1
 
+24
+
+20
+
+Vgl. Art. 602 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+
+811.11
 Sechster Abschnitt: Organisation und Verfahren
 Art. 70
 
@@ -1122,9 +1181,9 @@ Gemeindesteueramt (Art. 160 StG)
 a) Vorbereitung und Vollzug von Veranlagungen
 
 Die Veranlagungen der Einkommens- und Vermögenssteuern werden vorbereitet und vollzogen:
-a) für die im Kanton unbeschränkt Steuerpflichtigen 22 durch das Steueramt der
+a) für die im Kanton unbeschränkt Steuerpflichtigen 25 durch das Steueramt der
 Gemeinde, in der die Steuerpflicht kraft persönlicher Zugehörigkeit besteht;
-b) für die in einer Gemeinde beschränkt Steuerpflichtigen 23 durch das Steueramt
+b) für die in einer Gemeinde beschränkt Steuerpflichtigen 26 durch das Steueramt
 der Gemeinde, in der die Steuerpflicht kraft wirtschaftlicher Zugehörigkeit besteht;
 c) für die in mehreren Gemeinden beschränkt Steuerpflichtigen durch das Steueramt der Gemeinde, in der die Steuerpflicht kraft wirtschaftlicher Zugehörigkeit mit dem grössten Steueranteil besteht;
 d) für die Steuerpflichtigen, die der ergänzenden ordentlichen Veranlagung nach
@@ -1142,17 +1201,6 @@ b) Ausarbeitung von Veranlagungsvorschlägen
 Das kantonale Steueramt bezeichnet die Fälle, für welche die Veranlagungsvorschläge durch das Gemeindesteueramt ausgearbeitet werden können.
 1
 
-21
-22
-23
-
-20
-
-Vgl. Art. 602 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-Vgl. Art. 15 Abs. 1 StG.
-Vgl. Art. 15 Abs. 2 StG.
-
-811.11
 Art. 73
 
 c) Akten
@@ -1164,6 +1212,15 @@ b) ein Dossier für jeden Steuerpflichtigen mit den Unterlagen für die Veranlag
 c) je eine Liste der veranlagten und der offenen Fälle.
 1
 
+25
+26
+
+Vgl. Art. 15 Abs. 1 StG.
+Vgl. Art. 15 Abs. 2 StG.
+
+21
+
+811.11
 Art. 74
 
 d) Amtsverkehr
@@ -1198,9 +1255,6 @@ abgegolten, die der politischen Gemeinde aus der Erfüllung der dem Gemeindesteu
 sowie aus dem dezentralen Vollzug des Steuergesetzes durch das kantonale Steueramt erwachsen.
 2
 
-21
-
-811.11
 Werden die Veranlagungsvorschläge nicht vorschriftsgemäss ausgearbeitet oder
 die Steuern nicht vorschriftsgemäss bezogen, kann das Finanzdepartement nach
 Anhören des Gemeinderates die Veranlagungs- oder Grundaufwandentschädigung herabsetzen.
@@ -1215,6 +1269,9 @@ Gesuche um Mitteilung rechtskräftiger Steuerfaktoren müssen von Dritten, die
 nicht Vertreter des Steuerpflichtigen sind, schriftlich eingereicht werden.
 1
 
+22
+
+811.11
 Rechtskräftige Einkommens- und Vermögenssteuerfaktoren werden vom
 Gemeindesteueramt, rechtskräftige Gewinn- und Kapitalsteuerfaktoren vom
 kantonalen Steueramt mitgeteilt.
@@ -1261,9 +1318,6 @@ Personen, die den elektronischen Zugriff auf Steuerdaten vornehmen können.
 Der Zugriff auf Steuerdaten wird soweit wie möglich auf Informationen beschränkt, die für den Vollzug von gesetzlichen Vorgaben benötigt werden.
 2
 
-22
-
-811.11
 Der Zugriff ist beschränkt auf Steuerdaten, die für die Aufgabenerfüllung notwendig sind. Die abgerufenen Steuerdaten werden ausschliesslich für die Erfüllung
 der Aufgabe des öffentlichen Organs verwendet.
 3
@@ -1275,11 +1329,16 @@ Meldepflicht (Art. 163 Abs. 3 StG)
 Insbesondere haben unverzüglich zu melden:
 a) die Einwohnerämter alle Veränderungen in den Personendaten an das
 Gemeindesteueramt und, soweit für den Bezug der Quellensteuern notwendig, an das kantonale Steueramt;
+1
+
+23
+
+811.11
 b) die Bestattungsämter am letzten Wohnsitz jeden Todesfall an das Gemeindesteueramt und an das kantonale Steueramt;
 c) die Grundbuchämter jede Handänderung von Grundstücken unter Beilage
 des Kauf- oder Übernahmevertrags an das kantonale Steueramt und das
 Gemeindesteueramt sowie alle Tatsachen, die für eine Schätzung nach den
-Bestimmungen des Gesetzes über die Durchführung der Grundstückschätzung24 massgebend sind, an das kantonale Steueramt;
+Bestimmungen des Gesetzes über die Durchführung der Grundstückschätzung27 massgebend sind, an das kantonale Steueramt;
 d) das Handelsregisteramt jede Eintragung und Löschung im Handelsregister an
 das kantonale Steueramt;
 e) das Migrationsamt und das Amt für Wirtschaft und Arbeit alle Bewilligungen,
@@ -1290,8 +1349,6 @@ g) die Amtsnotariate die Verfügungen von Todes wegen, soweit diese für die Erh
 h)* alle Amtsstellen von Staat und Gemeinden Tatsachen, die Anlass für die Einleitung eines Nachsteuerverfahrens sein können, an das kantonale Steueramt;
 i)* die Einwohnerämter jede Lebensbescheinigung unter Beilage einer Kopie der
 Bescheinigung an das Gemeindesteueramt.
-1
-
 Art. 79
 
 Zustellungsempfänger (Art. 167 Abs. 2 StG)
@@ -1302,18 +1359,9 @@ Wohnsitz oder Sitz in der Schweiz, die zum Empfang aller Mitteilungen, Verfügun
 
 Bezeichnet der Steuerpflichtige trotz Aufforderung keinen Zustellungsempfänger
 in der Schweiz, werden die Mitteilungen sowie der Rechtsspruch von Verfügungen
-und Entscheiden im kantonalen Amtsblatt25 veröffentlicht.
+und Entscheiden im kantonalen Amtsblatt28 veröffentlicht.
 2
 
-24
-25
-
-sGS 814.1.
-Vgl. Art. 7 Abs. 1 GGA, sGS 0.1.
-
-23
-
-811.11
 Art. 79a*
 
 …
@@ -1323,9 +1371,20 @@ Art. 79b*
 Meldepflicht Dritter (Art. 174 Bst. d StG)
 
 Die Meldepflicht der Arbeitgeber über Mitarbeiterbeteiligungen richtet sich nach
-der eidgenössischen Verordnung über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen vom 27. Juni 201226.
+der eidgenössischen Verordnung über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen vom 27. Juni 201229.
 1
 
+27
+28
+29
+
+24
+
+sGS 814.1.
+Vgl. Art. 7 Abs. 1 GGA, sGS 0.1.
+SR 642.115.325.1.
+
+811.11
 Art. 79bis*
 
 Besondere Verfügung über die Grundstückwerte
@@ -1335,7 +1394,7 @@ Die besondere Verfügung über die Grundstückwerte weist die für die nachfolge
 
 Die Ermittlung und die Verfügung der Grundstückwerte sind kostenfrei. Art. 12
 des Gesetzes über die Durchführung der Grundstückschätzung vom 9. November
-200027 bleibt vorbehalten.
+200030 bleibt vorbehalten.
 2
 
 Art. 79ter*
@@ -1355,7 +1414,7 @@ Art. 80bis*
 Nachsteuern
 a) Zins (Art. 199 Abs. 1 StG)
 
-Auf der Nachsteuer werden ab dem Verfalltag der nicht erhobenen Steuer Ausgleichszinsen28 geschuldet.
+Auf der Nachsteuer werden ab dem Verfalltag der nicht erhobenen Steuer Ausgleichszinsen31 geschuldet.
 1
 
 Art. 81*
@@ -1367,17 +1426,6 @@ Verdacht besteht, dass die Voraussetzungen für ein entsprechendes Verfahren
 nach Art. 199 des Steuergesetzes erfüllt sind.
 1
 
-26
-27
-28
-
-24
-
-SR 642.115.325.1.
-sGS 814.1.
-Vgl. Art. 212 StG, sGS 811.1.
-
-811.11
 Art. 82*
 
 c) Steuerberechnung (Art. 201 Abs. 3 StG)
@@ -1387,6 +1435,15 @@ a) des Staates;
 b) der Gemeinden, wenn die Erhebung aufgrund der Veranlagung zur Staatssteuer erfolgt.
 1
 
+30
+31
+
+sGS 814.1.
+Vgl. Art. 212 StG, sGS 811.1.
+
+25
+
+811.11
 Art. 83
 
 Inventar
@@ -1438,13 +1495,13 @@ des Geschäftsjahres.
 Ist der ordentliche Verfalltag nach Abs. 1 dieser Bestimmung noch nicht eingetreten, bestimmt sich in folgenden Fällen der Verfalltag durch Zustellung der
 Schlussrechnung zuzüglich dreissig Tage:
 a) bei Ende der Steuerpflicht in der Schweiz;
-2
-
-25
-
-811.11
 b) bei Konkurseröffnung über die steuerpflichtige juristische Person;
 c) bei erfolgter Anmeldung zur Löschung der juristischen Person im Handelsregister.
+2
+
+26
+
+811.11
 Art. 86bis*
 
 b) Für Einkommens- und Vermögenssteuern
@@ -1487,7 +1544,7 @@ Zahlung (Art. 212 Abs. 1 Bst. a StG)
 Als Zahlung gilt auch die Verrechnungsanzeige der Steuerbehörde und die Überweisung eines andern Kantons.
 1
 
-26
+27
 
 811.11
 
@@ -1503,11 +1560,11 @@ a) Ausscheidungsregeln
 Die Steuerausscheidung der Einkommens- und Vermögenssteuern zwischen den
 politischen Gemeinden und den Kirchgemeinden richtet sich, unter Vorbehalt
 von Abs. 2 dieser Bestimmung, nach den Grundsätzen der Bundesgesetzgebung
-über die Steuerharmonisierung 29 und der bundesgerichtlichen Rechtsprechung
-zum Doppelbesteuerungsverbot 30. Sie gilt sachgemäss auch für Nachsteuern.
+über die Steuerharmonisierung 32 und der bundesgerichtlichen Rechtsprechung
+zum Doppelbesteuerungsverbot 33. Sie gilt sachgemäss auch für Nachsteuern.
 1
 
-Inhaber von Einzelunternehmen und in der Geschäftsführung mitwirkende Gesellschafter von Kollektiv- und Kommanditgesellschaften sowie von einfachen Gesellschaften versteuern in der Gemeinde, in der sie kraft persönlicher Zugehörigkeit unbeschränkt steuerpflichtig 31 sind, die Hälfte der Einkünfte aus selbständiger
+Inhaber von Einzelunternehmen und in der Geschäftsführung mitwirkende Gesellschafter von Kollektiv- und Kommanditgesellschaften sowie von einfachen Gesellschaften versteuern in der Gemeinde, in der sie kraft persönlicher Zugehörigkeit unbeschränkt steuerpflichtig 34 sind, die Hälfte der Einkünfte aus selbständiger
 Erwerbstätigkeit.
 2
 
@@ -1538,9 +1595,11 @@ treffen.
 Die Ausscheidungsvereinbarungen erfolgen schriftlich und bedürfen der Zustimmung des kantonalen Steueramtes.
 2
 
-29
-30
-31
+32
+33
+34
+
+28
 
 BG über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom
 14. Dezember 1990, SR 642.14.
@@ -1548,14 +1607,12 @@ Vgl. Art. 127 Abs. 3 der Bundesverfassung der Schweizerischen Eidgenossenschaft 
 April 1999, SR 101.
 Vgl. Art. 15 Abs. 1 StG, sGS 811.1.
 
-27
-
 811.11
 Art. 92*
 
 Entschädigung für Steuerbezug (Art. 236 StG)
 
-In Streitfällen über die Höhe der Entschädigungen für den Steuerbezug entscheidet das Verwaltungsgericht im Klageverfahren. 32
+In Streitfällen über die Höhe der Entschädigungen für den Steuerbezug entscheidet das Verwaltungsgericht im Klageverfahren. 35
 1
 
 VIERTER TEIL: STEUERSTRAFRECHT
@@ -1569,17 +1626,17 @@ Für die Steuerstrafen werden Art. 81 und 82 dieser Verordnung sachgemäss
 angewendet.
 1
 
-Besteht ein begründeter Verdacht, dass ein Steuervergehen 33 begangen wurde, erhebt das kantonale Steueramt bei der zuständigen Strafverfolgungsbehörde 34 Strafanzeige.*
+Besteht ein begründeter Verdacht, dass ein Steuervergehen 36 begangen wurde, erhebt das kantonale Steueramt bei der zuständigen Strafverfolgungsbehörde 37 Strafanzeige.*
 2
 
 FÜNFTER TEIL: SCHLUSSBESTIMMUNGEN
 Art. 94
 
-35
+38
 
 Art. 95
 
-36
+39
 
 Art. 96
 
@@ -1587,7 +1644,7 @@ Aufhebung bisherigen Rechts
 
 (5.)
 
-Die Vollzugsverordnung zum Steuergesetz vom 10. November 197037 wird aufgehoben.
+Die Vollzugsverordnung zum Steuergesetz vom 10. November 197040 wird aufgehoben.
 1
 
 Art. 97*
@@ -1598,14 +1655,12 @@ Art. 98*
 
 ...
 
-32
-33
-34
 35
 36
 37
-
-28
+38
+39
+40
 
 Vgl. Art. 79 ff. VRP, sGS 951.1.
 Vgl. Art. 272 f. StG.
@@ -1614,15 +1669,17 @@ Vgl. Art. 12 ff. StPO, SR 312.0.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 29–72 (sGS 811.11).
 
+29
+
 811.11
 Art. 98bis*
 
 b) altrechtliche Schätzungswerte
 
 Als Mietwert, Verkehrswert und Ertragswert nach Art. 34 Abs. 1 Bst. b, Art. 57
-Abs. 1, Art. 58 und Art. 100 Abs. 1 des Steuergesetzes vom 9. April 199838 gelten,
-solange diese Werte noch nicht im Verfahren nach dem Gesetz über die Durchführung der Grundstückschätzung vom 9. November 200039 ermittelt wurden, in
-der Regel die letztmals nach den Bestimmungen der Verordnung über die amtlichen Grundstückschätzungen vom 19. Februar 196240 ermittelten Werte. Art.
+Abs. 1, Art. 58 und Art. 100 Abs. 1 des Steuergesetzes vom 9. April 199841 gelten,
+solange diese Werte noch nicht im Verfahren nach dem Gesetz über die Durchführung der Grundstückschätzung vom 9. November 200042 ermittelt wurden, in
+der Regel die letztmals nach den Bestimmungen der Verordnung über die amtlichen Grundstückschätzungen vom 19. Februar 196243 ermittelten Werte. Art.
 14 zweiter Satz und Art. 30bis Abs. 1 zweiter Satz dieser Verordnung werden sachgemäss angewendet.*
 1
 
@@ -1638,28 +1695,28 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. Januar 1999 angewendet.
 
-Übergangsbestimmung des VIII. Nachtrags vom 23. Dezember 200841
+Übergangsbestimmung des VIII. Nachtrags vom 23. Dezember 200844
 II.
 Endet das Geschäftsjahr nach dem 31. Dezember 2008, gilt für Kapitalsteuern, die
 nach bisherigem Recht im Jahr 2008 verfallen sind, der Verfalltag nach Art. 86 dieses Erlasses.
-Übergangsbestimmung des IX. Nachtrags vom 13. Dezember 201142
+Übergangsbestimmung des IX. Nachtrags vom 13. Dezember 201145
 II.
 Für Personen, die bei Vollzugsbeginn dieses Nachtrags nach dem Aufwand besteuert werden, wird noch während drei Jahren Art. 9 dieser Verordnung in der
 Fassung vor Erlass dieses Nachtrags angewendet.
 
-38
-39
-40
 41
 42
+43
+44
+45
+
+30
 
 sGS 811.1.
 sGS 814.1.
 nGS 19–11 (sGS 814.1).
 nGS 44–27.
 nGS 47–25.
-
-29
 
 811.11
 
@@ -1702,8 +1759,6 @@ Art. 29bis
 Art. 29ter
 Art. 29quater
 Art. 29quinquies
-
-30
 
 Änderungstyp
 Grunderlass
@@ -1868,6 +1923,8 @@ keine Angabe
 keine Angabe
 01.01.2019
 
+31
+
 811.11
 Bestimmung
 Art. 29quinquies
@@ -1894,25 +1951,27 @@ Art. 51
 Art. 52
 Art. 52bis
 Art. 53bis
+Art. 54
+Art. 54bis
 Art. 55
+Art. 55, Abs. 1
 Art. 55, Abs. 1, a)
 Art. 55, Abs. 1, abis
 Art. 55, Abs. 1, b)
 Art. 55, Abs. 1, c)
 Art. 55, Abs. 1, d)
+Art. 55, Abs. 1bis
+Art. 55, Abs. 2
+Art. 55, Abs. 3
 Art. 55, Abs. 3
 Art. 55, Abs. 4
+Art. 55, Abs. 4
 Art. 56
+Art. 56, Abs. 2
+Art. 56, Abs. 3
 Art. 56, Abs. 4
-Art. 56, Abs. 5
-Art. 57, Abs. 1
-Art. 57, Abs. 2
-Art. 57, Abs. 3
-Art. 57, Abs. 4
-Art. 57, Abs. 5
-Art. 58, Abs. 1
-Art. 59bis
-Art. 61, Abs. 1, b)
+
+32
 
 Änderungstyp
 aufgehoben
@@ -1939,25 +1998,25 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
+aufgehoben
 eingefügt
 geändert
 aufgehoben
+geändert
 eingefügt
+geändert
+geändert
+geändert
 eingefügt
+aufgehoben
 eingefügt
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 2019-096
@@ -2025,25 +2084,25 @@ keine Angabe
 2019-096
 44–27
 44–27
+2020-103
+2020-103
 41–17
+2020-103
 2014-022
 2014-022
 2014-022
 2014-022
 2014-022
+2020-103
+2020-103
 2014-022
+2020-103
 2014-022
+2020-103
 44–27
+2020-103
+2020-103
 2014-022
-2014-022
-2016-034
-2016-034
-2016-034
-2016-034
-2016-034
-2016-034
-36–20
-48–41
 
 03.12.2019
 12.12.2006
@@ -2051,25 +2110,25 @@ keine Angabe
 03.12.2019
 23.12.2008
 23.12.2008
+08.12.2020
+08.12.2020
 06.12.2005
+08.12.2020
 03.12.2013
 03.12.2013
 03.12.2013
 03.12.2013
 03.12.2013
+08.12.2020
+08.12.2020
 03.12.2013
+08.12.2020
 03.12.2013
+08.12.2020
 23.12.2008
+08.12.2020
+08.12.2020
 03.12.2013
-03.12.2013
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-12.12.2000
-04.12.2012
 
 01.01.2020
 keine Angabe
@@ -2077,30 +2136,54 @@ keine Angabe
 01.01.2020
 keine Angabe
 keine Angabe
+01.01.2021
+01.01.2021
 keine Angabe
+01.01.2021
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2021
+01.01.2021
 01.01.2014
+01.01.2021
 01.01.2014
+01.01.2021
 keine Angabe
+01.01.2021
+01.01.2021
 01.01.2014
-01.01.2014
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-keine Angabe
-01.01.2013
-
-31
 
 811.11
 Bestimmung
+Art. 56, Abs. 4
+Art. 56, Abs. 5
+Art. 56, Abs. 5
+Art. 56bis
+Art. 57
+Art. 57, Abs. 1
+Art. 57, Abs. 2
+Art. 57, Abs. 3
+Art. 57, Abs. 4
+Art. 57, Abs. 5
+Art. 58
+Art. 58, Abs. 1
+Art. 59
+Art. 59bis
+Art. 59bis
+Art. 59bis, Abs. 1
+Art. 59bis, Abs. 1bis
+Art. 59bis, Abs. 2
+Art. 59ter
+Art. 60, Abs. 2bis
+Art. 60, Abs. 3
+Art. 60, Abs. 4
+Art. 61, Abs. 1, a)
+Art. 61, Abs. 1, b)
+Art. 61, Abs. 1, b)
+Art. 61, Abs. 1, c)
 Gliederungstitel 2.3.2bis.
 Art. 61bis
 Art. 61ter
@@ -2108,6 +2191,7 @@ Art. 61quater
 Art. 63
 Art. 63, Abs. 1
 Art. 65bis
+Art. 65ter
 Art. 75
 Art. 77a
 Art. 77b
@@ -2117,6 +2201,194 @@ Art. 78
 Art. 78, Abs. 1, h)
 Art. 78, Abs. 1, i)
 Art. 79a
+
+Änderungstyp
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+
+nGS-Fundstelle
+2020-103
+2014-022
+2020-103
+2020-103
+2020-103
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2020-103
+2016-034
+2020-103
+36–20
+2020-103
+
+Erlassdatum
+08.12.2020
+03.12.2013
+08.12.2020
+08.12.2020
+08.12.2020
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+08.12.2020
+15.12.2015
+08.12.2020
+12.12.2000
+08.12.2020
+
+Vollzugsbeginn
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2021
+01.01.2016
+01.01.2021
+keine Angabe
+01.01.2021
+
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+48–41
+2020-103
+2020-103
+43–45
+44–27
+44–27
+44–27
+48–41
+2019-096
+44–27
+2020-103
+47–25
+2016-034
+2016-034
+2016-034
+46–60
+48–60
+2019-014
+2019-014
+44–27
+
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+04.12.2012
+08.12.2020
+08.12.2020
+04.12.2007
+23.12.2008
+23.12.2008
+23.12.2008
+04.12.2012
+03.12.2019
+23.12.2008
+08.12.2020
+13.12.2011
+15.12.2015
+15.12.2015
+15.12.2015
+11.01.2011
+22.01.2013
+04.12.2018
+04.12.2018
+23.12.2008
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2013
+01.01.2021
+01.01.2021
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+01.01.2020
+keine Angabe
+01.01.2021
+keine Angabe
+01.01.2016
+01.01.2016
+01.01.2016
+keine Angabe
+01.01.2013
+01.01.2019
+01.01.2019
+keine Angabe
+
+33
+
+811.11
+Bestimmung
 Art. 79b
 Art. 79bis
 Art. 79ter
@@ -2142,25 +2414,7 @@ Art. 98bis, Abs. 1
 Art. 98ter
 Art. 99
 
-32
-
 Änderungstyp
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
 eingefügt
 eingefügt
 aufgehoben
@@ -2187,22 +2441,6 @@ aufgehoben
 geändert
 
 nGS-Fundstelle
-43–45
-44–27
-44–27
-44–27
-48–41
-2019-096
-44–27
-47–25
-2016-034
-2016-034
-2016-034
-46–60
-48–60
-2019-014
-2019-014
-44–27
 48–41
 36–23
 44–27
@@ -2222,22 +2460,6 @@ nGS-Fundstelle
 48–41
 
 Erlassdatum
-04.12.2007
-23.12.2008
-23.12.2008
-23.12.2008
-04.12.2012
-03.12.2019
-23.12.2008
-13.12.2011
-15.12.2015
-15.12.2015
-15.12.2015
-11.01.2011
-22.01.2013
-04.12.2018
-04.12.2018
-23.12.2008
 04.12.2012
 05.12.2000
 23.12.2008
@@ -2257,22 +2479,6 @@ Erlassdatum
 04.12.2012
 
 Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2020
-keine Angabe
-keine Angabe
-01.01.2016
-01.01.2016
-01.01.2016
-keine Angabe
-01.01.2013
-01.01.2019
-01.01.2019
-keine Angabe
 01.01.2013
 keine Angabe
 keine Angabe
@@ -2315,7 +2521,38 @@ keine Angabe
 01.01.2013
 keine Angabe
 
-811.11
+Änderungstyp
+Grunderlass
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+nGS-Fundstelle
+33–117
+36–23
+36–23
+36–23
+36–20
+36–20
+36–20
+36–20
+36–20
+36–20
+36–20
+36–20
+36–20
+36–20
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 20.10.1998
@@ -2332,65 +2569,11 @@ Erlassdatum
 12.12.2000
 12.12.2000
 12.12.2000
-12.12.2000
-12.12.2000
-06.12.2005
-06.12.2005
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-04.12.2007
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
+
+34
 
 Vollzugsbeginn
 01.01.1999
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2420,6 +2603,99 @@ Art. 82
 Art. 86bis
 Art. 88
 Art. 88bis
+
+811.11
+Erlassdatum
+12.12.2000
+12.12.2000
+06.12.2005
+06.12.2005
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+04.12.2007
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+23.12.2008
+11.01.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+04.12.2012
+04.12.2012
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+01.01.2013
+
+Bestimmung
 Art. 92
 Art. 99
 Art. 55
@@ -2448,22 +2724,23 @@ Art. 52bis
 Art. 53bis
 Art. 56
 Art. 61bis
+Art. 61ter
+Art. 61quater
+Art. 65bis
+Art. 79a
+Art. 79ter
+Art. 79quater
+Art. 86
+Art. 78
+Art. 4
+Art. 9
+Art. 22
+Art. 30a
+Art. 75
+Art. 13
+Art. 16
 
 Änderungstyp
-Grunderlass
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -2490,24 +2767,25 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 
 nGS-Fundstelle
-33–117
-36–23
-36–23
-36–23
-36–20
-36–20
-36–20
-36–20
-36–20
-36–20
-36–20
-36–20
-36–20
-36–20
 36–20
 36–20
 41–17
@@ -2536,26 +2814,26 @@ nGS-Fundstelle
 44–27
 44–27
 44–27
+44–27
+44–27
+44–27
+44–27
+44–27
+44–27
+44–27
+46–60
+47–25
+47–25
+47–25
+47–25
+47–25
+48–41
+48–41
 
-33
+35
 
 811.11
 Erlassdatum
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
-23.12.2008
-11.01.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-04.12.2012
-04.12.2012
 04.12.2012
 04.12.2012
 04.12.2012
@@ -2567,21 +2845,6 @@ Erlassdatum
 04.12.2012
 
 Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2593,21 +2856,6 @@ keine Angabe
 01.01.2013
 
 Bestimmung
-Art. 61ter
-Art. 61quater
-Art. 65bis
-Art. 79a
-Art. 79ter
-Art. 79quater
-Art. 86
-Art. 78
-Art. 4
-Art. 9
-Art. 22
-Art. 30a
-Art. 75
-Art. 13
-Art. 16
 Art. 29
 Art. 30
 Art. 36
@@ -2637,6 +2885,7 @@ Art. 93
 16.12.2014
 15.12.2015
 15.12.2015
+15.12.2015
 
 01.01.2013
 01.01.2013
@@ -2655,6 +2904,7 @@ Art. 93
 01.01.2014
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2016
 01.01.2016
 
@@ -2677,104 +2927,8 @@ Art. 56, Abs. 5
 Art. 3, Abs. 3
 Art. 9, Abs. 1
 Art. 13, Abs. 2
-
-34
-
-Änderungstyp
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-
-nGS-Fundstelle
-44–27
-44–27
-44–27
-44–27
-44–27
-44–27
-44–27
-46–60
-47–25
-47–25
-47–25
-47–25
-47–25
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–41
-48–47
-48–60
-2014-022
-2014-022
-2014-022
-2014-022
-2014-022
-2014-022
-2014-022
-2014-022
-2014-022
-2015-043
-2016-034
-2016-034
-
-811.11
-Erlassdatum Vollzugsbeginn Bestimmung
-15.12.2015
-01.01.2016
 Art. 14
+
 15.12.2015
 15.12.2015
 15.12.2015
@@ -2810,6 +2964,101 @@ Art. 48
 
 15.12.2015
 15.12.2015
+
+01.01.2016
+01.01.2016
+
+Art. 57, Abs. 1
+Art. 57, Abs. 2
+
+36
+
+Änderungstyp
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Artikeltitel geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+48–41
+48–41
+48–41
+48–41
+48–41
+48–41
+48–41
+48–41
+48–41
+48–41
+48–41
+48–41
+48–41
+48–41
+48–47
+48–60
+2014-022
+2014-022
+2014-022
+2014-022
+2014-022
+2014-022
+2014-022
+2014-022
+2014-022
+2015-043
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+
+811.11
+Erlassdatum
 15.12.2015
 15.12.2015
 15.12.2015
@@ -2819,8 +3068,7 @@ Art. 48
 15.12.2015
 04.12.2018
 
-01.01.2016
-01.01.2016
+Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2830,8 +3078,7 @@ Art. 48
 01.01.2016
 01.01.2019
 
-Art. 57, Abs. 1
-Art. 57, Abs. 2
+Bestimmung
 Art. 57, Abs. 3
 Art. 57, Abs. 4
 Art. 57, Abs. 5
@@ -2856,6 +3103,22 @@ Art. 1
 03.12.2019
 03.12.2019
 03.12.2019
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
 
 01.01.2019
 01.01.2019
@@ -2872,6 +3135,22 @@ Art. 1
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Art. 1, Abs. 1
 Art. 1, Abs. 2
@@ -2888,20 +3167,36 @@ Art. 35
 Art. 48
 Art. 52
 Art. 63, Abs. 1
+Art. 54
+Art. 54bis
+Art. 55, Abs. 1
+Art. 55, Abs. 1bis
+Art. 55, Abs. 2
+Art. 55, Abs. 3
+Art. 55, Abs. 4
+Art. 56, Abs. 2
+Art. 56, Abs. 3
+Art. 56, Abs. 4
+Art. 56, Abs. 5
+Art. 56bis
+Art. 57
+Art. 58
+Art. 59
+Art. 59bis
+
+08.12.2020
+08.12.2020
+08.12.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 59bis, Abs. 1
+Art. 59bis, Abs. 1bis
+Art. 59bis, Abs. 2
 
 Änderungstyp
-Artikeltitel geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-Artikeltitel geändert
-geändert
-aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -2925,20 +3220,27 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+geändert
+eingefügt
+aufgehoben
 
 nGS-Fundstelle
-2016-034
-2016-034
-2016-034
-2016-034
-2016-034
-2016-034
-2016-034
-2016-034
-2016-034
-2016-034
-2016-034
-2016-034
 2016-034
 2016-034
 2016-034
@@ -2962,5 +3264,77 @@ nGS-Fundstelle
 2019-096
 2019-096
 2019-096
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
 
-35
+37
+
+811.11
+Erlassdatum
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+
+38
+
+Vollzugsbeginn
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Bestimmung
+Art. 59ter
+Art. 60, Abs. 2bis
+Art. 60, Abs. 3
+Art. 60, Abs. 4
+Art. 61, Abs. 1, a)
+Art. 61, Abs. 1, b)
+Art. 61, Abs. 1, c)
+Art. 65ter
+
+Änderungstyp
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
+2020-103
