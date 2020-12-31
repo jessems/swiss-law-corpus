@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.1"
 title: "Kantonales Arbeitsgesetz"
 lang: "de"
-version: "2016-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.1/versions/2102/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.1/versions/2907/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19148"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonales Arbeitsgesetz
 
 (kArG)
 
-vom 12.05.2016 (Stand 01.10.2016)
+vom 12.05.2016 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -342,6 +342,12 @@ verordnet:[^1]
 
 <sup>3</sup> Die für die Vorqualifikation der beruflichen Fähigkeiten und die Kontrolle der Einhaltung der sozialen und wirtschaftlichen Bedingungen durch die Auftragnehmer notwendigen Auskünfte, die bei den Kontrollen der kantonalen Beschäftigungsinspektion und der kantonalen Arbeitsinspektion sowie anderer Sozialinstitutionen eingeholt werden, werden in den ständigen Listen eingetragen. Die Bestimmungen des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) müssen beachtet werden.
 
+<sup>4</sup> Folgende Behörden sind verpflichtet, der Dienststelle kostenlos und gebührenfrei die Informationen zu übermitteln, die für die Kontrolle der Unternehmen, die auf den ständigen Listen aufgeführt sind oder aufgeführt werden möchten, erforderlich sind: \*
+
+- a) die aufgrund des Sitzes des Unternehmens oder des Wohnorts der Person zuständigen Betreibungs- und Konkursämter;
+- b) die für die Erhebung der öffentlichen Abgaben zuständigen Behörden;
+- c) die im Falle eines allgemein verbindlichen Gesamtarbeitsvertrags von der Wirtschaftsbranche betroffenen paritätischen Berufskommissionen und die obligatorischen oder überobligatorischen Sozialversicherungen, darunter die Schweizerische Unfallversicherungsanstalt und die Ausgleichskassen.
+
 ###### Art. 28 Weitervergabe von Aufträgen und Solidarhaftung
 
 <sup>1</sup> Die ständigen Listen hinsichtlich des Zugangs zum öffentlichen Beschaffungswesen sind als Berufsregister im Sinne von Artikel 8b Absatz 1 Buchstabe d der eidgenössischen Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer anerkannt. Sie werden der Öffentlichkeit durch das Amtsblatt und das Internet zugänglich gemacht.
@@ -491,9 +497,9 @@ verordnet:[^1]
 
 <sup>1</sup> Beruflich qualifizierte Vertreter, die im Namen eines Arbeitnehmer- oder Arbeitgeberverbands handeln, sind befugt, die Parteien in Angelegenheiten zum Arbeitsvertrag vor den besonderen Behörden zu vertreten (Art. 68 Abs. 2 Bst. d ZPO).
 
-###### Art. 46 Fristwahrung
+###### Art. 46 Fristenlauf und Veröffentlichung \*
 
-<sup>1</sup> Das Gesetz über die Rechtspflege ist für die Fristenberechnung anwendbar.
+<sup>1</sup> Das Gesetz über die Rechtspflege ist für die Fristenlauf und die Veröffentlichung anwendbar. \*
 
 ###### Art. 47 Entschädigungen
 
@@ -713,11 +719,17 @@ CSW BO/Abl. 23/2016, 39/2016
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 12.05.2016 | 01.10.2016 | Erlass | Erstfassung | BO/Abl. 23/2016, 39/2016 |
+| 12.12.2019 | 01.01.2021 | Art. 46 | Titel geändert | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 46 Abs. 1 | geändert | RO/AGS 2020-074, 2020-075 |
+| 12.03.2020 | 01.01.2021 | Art. 27 Abs. 4 | eingefügt | RO/AGS 2020-133 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.05.2016 | 01.10.2016 | Erstfassung | BO/Abl. 23/2016, 39/2016 |
+| Art. 27 Abs. 4 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 46 | 12.12.2019 | 01.01.2021 | Titel geändert | RO/AGS 2020-074, 2020-075 |
+| Art. 46 Abs. 1 | 12.12.2019 | 01.01.2021 | geändert | RO/AGS 2020-074, 2020-075 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
