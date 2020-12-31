@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.21.1"
 title: "RÈGLEMENT d'application de la loi du 13 novembre 2007 sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité et sur le remboursement des frais de maladie et d'invalidité en matière de prestations complémentaires"
 lang: "fr"
-version: "2020-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/15a6f81c-9cc2-4aec-a491-7563a81c0dac/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/08a8cc5c-5757-43da-96ec-669a27d3b693/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21494"
 format: "portal-html"
 ---
@@ -99,13 +99,19 @@ arrête
 
 <sup>2</sup> La Caisse ou l'agence peut demander aux autorités cantonales, notamment fiscales, de la renseigner sur la situation personnelle et financière du requérant.
 
+###### Art. 9a Communication entre l'OVAM et la Caisse[^10]
+
+<sup>1</sup> Dans le cadre de la communication des primes d'assurance-maladie faite par l'Office vaudois de l'assurance-maladie (ci-après l'OVAM) à la Caisse, les données communiquées en fin d'année sont prises en considération dès le 1er janvier suivant, soit dès leur entrée en vigueur.
+
+<sup>2</sup> Les modalités et les processus d'échange de données concernant les primes d'assurance-maladie des bénéficiaires PC entre l'OVAM et la Caisse pourront être précisés par voie de directive.
+
 ## Chapitre II Procédure
 
 ###### Art. 10 Fixation de la prestation complémentaire annuelle
 
 <sup>1</sup> La Caisse prend pour chaque ayant droit une décision fixant la prestation complémentaire annuelle, payable par mensualités.
 
-###### Art. 11 Communication de la décision[^10]
+###### Art. 11 Communication de la décision[^11]
 
 <sup>1</sup> La décision est communiquée :
 
@@ -114,21 +120,23 @@ arrête
 - c. à l'agence concernée ;
 - d. ...
 
-###### Art. 12 Versement de la prestation complémentaire annuelle[^11]
+###### Art. 12 Versement de la prestation complémentaire annuelle[^12]
 
 <sup>1</sup> Le versement de la prestation complémentaire annuelle est en principe effectué sur le compte bancaire ou postal du bénéficiaire.
 
 <sup>2</sup> Lorsque la Caisse est aussi compétente pour le versement de la rente AVS ou AI ou de l'allocation pour impotent, elle réunit ces rentes et la prestation complémentaire annuelle en un seul versement.
 
-<sup>3</sup> Pour des personnes séjournant en home, le Département encourage le versement des prestations sociales aux homes, conformément aux possibilités prévues dans les contrats d'hébergement. Le Département peut imposer ce mode de versement lorsque les conditions de l'article 20 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (ci-après LPGA)[^12] sont réalisées. Dans ces cas, le home tient un compte spécifique et propre à chaque bénéficiaire afin de permettre aux services compétents du Département de vérifier l'affectation conforme des montants reçus.
+<sup>3</sup> Pour des personnes séjournant en home ou en hôpital, moyennant cession par le bénéficiaire, le montant de la prestation complémentaire annuelle peut être versé directement au fournisseur des prestations. Ce versement se fait selon l'ordre établi par l'article 21c OPC AVS-AI[^2].
 
 <sup>4</sup> L'allocation de Noël est versée au bénéficiaire lui-même ou à son représentant légal. Le versement à une tierce personne ou à d'autres institutions, à la demande et pour le compte du bénéficiaire, n'est pas autorisé ; sont réservées les décisions prises par la Caisse en raison de circonstances particulières.
 
-<sup>5</sup> Le versement du montant pour dépenses personnelles (ci-après MDP) se fait conformément à la directive édictée par le Département en la matière.
+<sup>5</sup> Le versement du montant pour dépenses personnelles (ci-après MDP) se fait conformément à la circulaire édictée par le Département en la matière.
 
 ###### Art. 13 Relation avec l'assurance-maladie[^13]
 
 <sup>1</sup> Conformément à l'article 18 de la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (ci-après LVLAMal)[^14], les primes de l'assurance obligatoire des soins dues par les bénéficiaires de PC AVS/AI sont subsidiées par le budget ressortissant à la LVLAMal, jusqu'à concurrence de la prime cantonale de référence.
+
+<sup>2</sup> Le versement du montant reconnu à l'assurance-maladie se fait par l'OVAM conformément à l'article 21a LPC[^1].
 
 ## Chapitre III Modalités de calcul
 
@@ -166,9 +174,9 @@ arrête
 
 <sup>1</sup> Conformément à l'article 3, alinéa 1, lettre f LVPC[^3], le présent règlement fixe les limites du remboursement des frais de maladie et d'invalidité, dûment établis, aux bénéficiaires de PC AVS/AI.
 
-<sup>2</sup> Le bénéficiaire d'une prestation complémentaire annuelle qui présente un excédent de revenu déterminant égal ou inférieur à la prime moyenne cantonale de l'assurance-maladie obligatoire des soins a droit à la prise en charge, au sens du présent règlement, des frais de maladie et d'invalidité.
+<sup>2</sup> Le bénéficiaire d'une prestation complémentaire annuelle a droit à la prise en charge, au sens du présent règlement, des frais de maladie et d'invalidité.
 
-<sup>3</sup> Le bénéficiaire d'une prestation complémentaire qui présente un excédent de revenu déterminant supérieur à la prime moyenne cantonale de l'assurance-maladie obligatoire des soins a droit à la prise en charge, au sens du présent règlement, des frais de maladie et d'invalidité ainsi que des moyens auxiliaires dès qu'il a assumé lui-même une part équivalente à cet excédent réduit d'un montant égal à la prime moyenne cantonale de l'assurance-maladie.
+<sup>3</sup> Les personnes qui, en raison de revenus excédentaires, n'ont pas droit à une prestation complémentaire annuelle, ont droit au remboursement des frais de maladie et d'invalidité qui dépassent la part des revenus excédentaires.
 
 ###### Art. 19 Catalogue des prestations[^16]
 
@@ -181,6 +189,7 @@ arrête
 - e. frais de transport vers le centre de soins le plus proche;
 - f. frais de moyens dentaires;
 - g. frais payés au titre de la participation aux coûts selon l'article 64 LAMal[^17] (quote-part et franchise).
+- h. les frais de séjours courts ou temporaires dans un home ou dans un hôpital, pour une durée maximale de 3 mois.
 
 <sup>2</sup> Le Département peut faire examiner le caractère économique et adéquat des prestations.
 
@@ -290,9 +299,9 @@ arrête
 
 <sup>1</sup> Est considérée comme structure intermédiaire, toute structure ainsi que les prestations délivrées par celle-ci, telles que définies par la LAPRAMS[^4] et la LAIH[^19], permettant de favoriser le maintien à domicile.
 
-###### Art. 35 Frais se rapportant aux courts séjours, aux séjours à temps partiel et aux séjours de transition[^20]
+###### Art. 35 Frais se rapportant aux courts séjours, aux séjours à temps partiel, aux séjours de transition et aux séjours temporaires limités à 3 mois[^20]
 
-<sup>1</sup> Une participation journalière au coût de la prestation, non prise en charge par la LAPRAMS[^4] ou par d'autres régimes sociaux, est remboursée en cas de court séjour, de séjour à temps partiel et de séjour de transition, au sens de la LAPRAMS ou de la LAIH[^19].
+<sup>1</sup> Une participation journalière au coût de la prestation, non prise en charge par d'autres régimes sociaux, est remboursée en cas de court séjour, de séjour à temps partiel, de séjour de transition, au sens de la LAPRAMS[^4] ou de la LAIH[^19] et, de séjour courts ou temporaire, limité à 3 mois au sens du présent règlement.
 
 <sup>2</sup> La directive départementale fixe les modalités et les montants maximaux de cette participation.
 
@@ -457,24 +466,25 @@ arrête
 
 [^1]: Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 [^2]: Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (RS 831.301)
-[^3]: Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (RSV 831.21)
+[^3]: Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (BLV 831.21)
 [^4]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 [^5]: Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11.1)
 [^6]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
 [^7]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes handicapées (BLV 417.51)
 [^8]: Règlement du 13.03.1992 d'application de la loi du 26 novembre 1990 sur le financement des institutions et organismes pour personnes handicapées adultes (BLV 417.51.1)
 [^9]: Règlement du 28.10.2004 sur les agences d'assurances sociales ( BLV 831.15.1)
-[^10]: Historique: Modif. 1 du 11.09.2019 (Abrogation Al. 1, d; entrée en vigueur au 01.01.2020)
-[^11]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 9a; entrée en vigueur au 01.01.2021; Modification Al. 3,5; entrée en vigueur au 01.01.2021; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 19, Al. 1, h; entrée en vigueur au 01.01.2021)
-[^12]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
-[^13]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 9a; entrée en vigueur au 01.01.2021; Introduction Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 19, Al. 1, h; entrée en vigueur au 01.01.2021)
+[^10]: Historique: Modif. 2 du 16.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 9a; entrée en vigueur au 01.01.2021)
+[^11]: Historique: Modif. 1 du 11.09.2019 (Abrogation Al. 1, d; entrée en vigueur au 01.01.2020)
+[^12]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 3,5; entrée en vigueur au 01.01.2021)
+[^13]: Historique: Modif. 2 du 16.12.2020 (Introduction Al. 2; entrée en vigueur au 01.01.2021)
 [^14]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale du 18.03.1994 sur l'assurance-maladie (BLV 832.01)
-[^15]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 9a; entrée en vigueur au 01.01.2021; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2021; Modification Al. 2-3; entrée en vigueur au 01.01.2021; Introduction Art. 19, Al. 1, h; entrée en vigueur au 01.01.2021)
-[^16]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 9a; entrée en vigueur au 01.01.2021; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 1, h; entrée en vigueur au 01.01.2021)
+[^15]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 2-3; entrée en vigueur au 01.01.2021)
+[^16]: Historique: Modif. 2 du 16.12.2020 (Introduction Al. 1, h; entrée en vigueur au 01.01.2021)
 [^17]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 [^18]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
 [^19]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
-[^20]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 9a; entrée en vigueur au 01.01.2021; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 19, Al. 1, h; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^20]: Historique: Modif. 2 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
 [^21]: Historique: Modif. 3 du 12.11.2025 (Modification tArt; entrée en vigueur au 01.11.2025; Modification Al. 1; entrée en vigueur au 01.11.2025)
 [^22]: Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
-[^23]: Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (BLV 831.21)
+[^23]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+[^24]: Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (RSV 831.21)
