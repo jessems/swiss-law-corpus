@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "730.01.5"
 title: "RÈGLEMENT sur le Fonds pour l'énergie"
 lang: "fr"
-version: "2018-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0aeb3faf-02c4-4129-923f-169dc675c434/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/730.01.5?id=6927aaae-7002-4f91-918e-4072201891ac"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23954"
 format: "portal-html"
 ---
@@ -45,19 +45,19 @@ arrête
 
 <sup>1</sup> Le fonds est alimenté par la taxe sur l'électricité prévue par l'article 40 LVLEne[^1] , par les contributions globales de la Confédération allouées en vertu des articles 14a et 15 de la loi fédérale sur l'énergie (LEne)[^5] , par les aides financières globales de la Confédération au sens de l'article 34 de la loi fédérale sur la réduction des émissions de CO2[^6] et par toutes autres contributions, notamment fiscales.
 
-<sup>2</sup> La taxe sur l'électricité est due dès le 1er novembre 2006. Elle s'élève à 0,18 centime par kilowattheure (ci-après : kWh) distribué sur le territoire cantonal au client final.
+<sup>2</sup> La taxe sur l'électricité s'élève à 0,6 centime par kilowattheure (ci-après : kWh) distribué sur le territoire cantonal au client final.
 
 <sup>3</sup> Par kWh distribué au client final, on entend les kWh vendus par le gestionnaire de réseau de distribution (ci-après : GRD) à toute personne physique ou morale qui achète de l'électricité pour sa propre consommation, durant l'année précédant le prélèvement de la taxe.
 
-<sup>4</sup> Les GRD remettent au service en charge de l'énergie (ci-après : le service), au plus tard à la fin du premier trimestre qui suit la fin de l'année civile, le chiffre correspondant au total des kWh distribués l'année précédente sur le territoire cantonal au client final, justificatifs à l'appui.
+<sup>4</sup> Les GRD remettent au service en charge de l'énergie (ci-après : le service)[^7], au plus tard à la fin du premier trimestre qui suit la fin de l'année civile, le chiffre correspondant au total des kWh distribués l'année précédente sur le territoire cantonal au client final, justificatifs à l'appui.
 
 <sup>5</sup> Le service établit les décomptes correspondants et peut exiger des acomptes.
 
 # Chapitre III Prélèvements
 
-###### Art. 4 …[^7]
+###### Art. 4 …[^8]
 
-###### Art. 5 Conditions d'octroi[^8]
+###### Art. 5 Conditions d'octroi[^9]
 
 <sup>1</sup> L'octroi des aides doit répondre aux conditions cumulatives suivantes :
 
@@ -65,7 +65,7 @@ arrête
 - b. le respect des priorités définies par le Conseil d'Etat en matière de politique énergétique et notamment mentionnées dans la Conception cantonale de l'énergie (ci-après : la COCEN) ;
 - c. la présentation d'un dossier complet et parfaitement documenté, ainsi que la production de tous les documents techniques et financiers (budgets, comptes, planifications, etc.) demandés par le service et nécessaires à son évaluation.
 
-###### Art. 6 Procédure[^9]
+###### Art. 6 Procédure[^10]
 
 <sup>1</sup> La présentation des demandes suit la procédure suivante :
 
@@ -79,19 +79,19 @@ arrête
 
 # Chapitre IV Compétences d'utilisation et principes comptables
 
-###### Art. 8 Conseil d'Etat[^10]
+###### Art. 8 Conseil d'Etat[^11]
 
 <sup>1</sup> Le Conseil d'Etat exerce la haute surveillance du fonds. Il approuve le financement des objets dont l'aide cantonale totale dépasse Fr. 250'000.-, ainsi que pour ceux significatifs pour la population.
 
-###### Art. 9 Chef du département[^11]
+###### Art. 9 Chef du département[^12]
 
-<sup>1</sup> Le chef du département en charge de l'énergie (ci-après : le département) statue sur le financement des objets dont l'aide cantonale totale est inférieure ou égale à Fr. 250'000.-. Il peut déléguer ses compétences au service pour les cas inférieurs ou égaux à Fr. 100'000.-.
+<sup>1</sup> Le chef du département en charge de l'énergie (ci-après : le département)[^7] statue sur le financement des objets dont l'aide cantonale totale est inférieure ou égale à Fr. 250'000.-. Il peut déléguer ses compétences au service pour les cas inférieurs ou égaux à Fr. 100'000.-.
 
-###### Art. 10 …[^12]
+###### Art. 10 …[^13]
 
-###### Art. 11 Service de l'environnement et de l'énergie[^13]
+###### Art. 11 Service en charge de l'énergie[^14]
 
-<sup>1</sup> Le SEVEN dispose des compétences suivantes :
+<sup>1</sup> Le service dispose des compétences suivantes :
 
 - a. gérer le fonds ;
 - b. présenter les projets requis au chef du département et au Conseil d'Etat pour approbation ;
@@ -103,7 +103,7 @@ arrête
 
 <sup>2</sup> Il peut déléguer des tâches administratives ou de contrôle à des tiers.
 
-###### Art. 12 Procédure budgétaire[^14]
+###### Art. 12 Procédure budgétaire[^15]
 
 <sup>1</sup> Le fonds figure au bilan de l'Etat. Pour la tenue des comptes, il est fait application du principe du produit brut selon l'article 4 de la loi sur les finances (LFin)[^2] .
 
@@ -111,15 +111,15 @@ arrête
 
 # Chapitre V Contrôle et suivi
 
-###### Art. 13 …[^15]
+###### Art. 13 …[^16]
 
-###### Art. 14 …[^16]
+###### Art. 14 …[^17]
 
-# Chapitre Vbis Montant affecté au pont RPC cantonal[^17]
+# Chapitre Vbis Montant affecté au pont RPC cantonal[^18]
 
-###### Art. 14a Pont RPC cantonal[^18]
+###### Art. 14a Pont RPC cantonal[^19]
 
-<sup>1</sup> La rétribution à prix coûtant (RPC) est le dispositif mis en place par la Confédération sur la base duquel celle-ci rétribue l'électricité produite au moyen des énergies renouvelables à des tarifs permettant d'assurer la rentabilité des installations de production (art. 7a de la loi fédérale sur l'énergie).
+<sup>1</sup> La rétribution à prix coûtant (RPC) est le dispositif mis en place par la Confédération sur la base duquel celle-ci rétribue l'électricité produite au moyen des énergies renouvelables à des tarifs permettant d'assurer la rentabilité des installations de production (art. 7a de la loi fédérale sur l'énergie)[^5].
 
 <sup>2</sup> Un pont RPC cantonal est prévu pour se substituer au dispositif fédéral afin de rétribuer des installations en liste d'attente auprès de la RPC fédérale, sur une base de 90% de cette dernière. Le Conseil d'Etat peut décider d'un taux différent, pour des projets spécifiques.
 
@@ -131,7 +131,7 @@ arrête
 
 <sup>6</sup> Si la production annuelle n'est pas connue, le service la calcule en se basant sur des valeurs estimées.
 
-###### Art. 14b Bénéficiaires[^19]
+###### Art. 14b Bénéficiaires[^20]
 
 <sup>1</sup> Peuvent solliciter le fonds en vertu du pont RPC cantonal, les bénéficiaires du fonds selon l'article 40d LVLEne[^1] , qui ont déposé, avant le 31 décembre 2011, auprès de la RPC fédérale un projet photovoltaïque ou de biomasse humide inscrit en liste d'attente.
 
@@ -139,21 +139,21 @@ arrête
 
 <sup>3</sup> Il n'y a pas de droit à l'octroi d'une aide en vertu du pont RPC cantonal.
 
-###### Art. 14c Procédure[^20]
+###### Art. 14c Procédure[^21]
 
 <sup>1</sup> Chaque demande d'aide est adressée au service ou au tiers délégataire.
 
 <sup>2</sup> Le tiers délégataire devient l'interlocuteur unique du requérant pour le traitement de la demande et le versement de l'aide financière, si la demande a été déposée auprès du tiers délégataire ou transmise à celui-ci par le service.
 
-###### Art. 14d Rétribution par l'entreprise chargée de l'approvisionnement en électricité[^21]
+###### Art. 14d Rétribution par l'entreprise chargée de l'approvisionnement en électricité[^22]
 
 <sup>1</sup> Le bénéficiaire s'engage à faire verser auprès du tiers délégataire désigné les montants qui lui sont dus par l'entreprise chargée de l'approvisionnement en électricité au titre du prix de l'énergie produite.
 
-###### Art. 14e Compétences[^22]
+###### Art. 14e Compétences[^23]
 
 <sup>1</sup> Les compétences d'approbation des décisions sont définies aux articles 8 et 9 en fonction de l'aide cantonale estimée selon l'article 14a.
 
-###### Art. 14f Versement de l'aide financière[^23]
+###### Art. 14f Versement de l'aide financière[^24]
 
 <sup>1</sup> Le tiers délégataire établit un décompte de production et contrôle, le cas échéant, les documents et décomptes fournis.
 
@@ -163,7 +163,7 @@ arrête
 
 <sup>4</sup> Le tiers délégataire verse au bénéficiaire le montant de l'aide financière reçue du service en application de l'alinéa 3, additionné du montant correspondant au prix de l'énergie collecté auprès de l'entreprise chargée de l'approvisionnement en électricité.
 
-###### Art. 14g Vérifications[^24]
+###### Art. 14g Vérifications[^25]
 
 <sup>1</sup> Le service contrôle les installations par pointage ou par recoupement, tant au niveau de la production que des critères techniques.
 
@@ -187,22 +187,22 @@ arrête
 [^4]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 1,3,4,5; entrée en vigueur au 01.05.2018) / Modif. 3 du 24.06.2020 (Modification Al. 2; entrée en vigueur au 01.01.2021)
 [^5]: Loi fédérale du 26.06.1998 sur l'énergie (RS 730.0)
 [^6]: Loi fédérale du 08.10.1999 sur la réduction des émissions de CO2 (RS 641.71)
-[^7]: Historique: Modif. 2 du 18.04.2018 (Abrogation Art. 4; entrée en vigueur au 01.05.2018)
-[^8]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 1 c; entrée en vigueur au 01.05.2018)
-[^9]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 1 a; entrée en vigueur au 01.05.2018)
-[^10]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
+[^7]: Voir l'organigramme de l'Etat de Vaud
+[^8]: Historique: Modif. 2 du 18.04.2018 (Abrogation Art. 4; entrée en vigueur au 01.05.2018)
+[^9]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 1 c; entrée en vigueur au 01.05.2018)
+[^10]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 1 a; entrée en vigueur au 01.05.2018)
 [^11]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
-[^12]: Historique: Modif. 2 du 18.04.2018 (Abrogation Art. 10; entrée en vigueur au 01.05.2018)
-[^13]: Historique: Modif. 1 du 02.07.2012 (Introduction Al. 1 g,2; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 2; entrée en vigueur au 01.05.2018) / Modif. 3 du 24.06.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^14]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 2; entrée en vigueur au 01.05.2018)
-[^15]: Historique: Modif. 2 du 18.04.2018 (Abrogation Art. 13; entrée en vigueur au 01.05.2018)
-[^16]: Historique: Modif. 2 du 18.04.2018 (Abrogation Art. 14; entrée en vigueur au 01.05.2018)
-[^17]: Historique: Modif. 1 du 02.07.2012 (Introduction ; entrée en vigueur au 01.07.2012)
-[^18]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14a; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 3,4; entrée en vigueur au 01.05.2018; Introduction Al. 5,6; entrée en vigueur au 01.05.2018)
-[^19]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14b; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 1,2,3; entrée en vigueur au 01.05.2018)
-[^20]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14c; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 1,2; entrée en vigueur au 01.05.2018)
-[^21]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14d; entrée en vigueur au 01.07.2012)
-[^22]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14e; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
-[^23]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14f; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 2,3,4; entrée en vigueur au 01.05.2018)
-[^24]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14g; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
-[^25]: Voir l'organigramme de l'Etat de Vaud
+[^12]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
+[^13]: Historique: Modif. 2 du 18.04.2018 (Abrogation Art. 10; entrée en vigueur au 01.05.2018)
+[^14]: Historique: Modif. 1 du 02.07.2012 (Introduction Al. 1 g,2; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 2; entrée en vigueur au 01.05.2018) / Modif. 3 du 24.06.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^15]: Historique: Modif. 2 du 18.04.2018 (Modification Al. 2; entrée en vigueur au 01.05.2018)
+[^16]: Historique: Modif. 2 du 18.04.2018 (Abrogation Art. 13; entrée en vigueur au 01.05.2018)
+[^17]: Historique: Modif. 2 du 18.04.2018 (Abrogation Art. 14; entrée en vigueur au 01.05.2018)
+[^18]: Historique: Modif. 1 du 02.07.2012 (Introduction ; entrée en vigueur au 01.07.2012)
+[^19]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14a; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 3,4; entrée en vigueur au 01.05.2018; Introduction Al. 5,6; entrée en vigueur au 01.05.2018)
+[^20]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14b; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 1,2,3; entrée en vigueur au 01.05.2018)
+[^21]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14c; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 1,2; entrée en vigueur au 01.05.2018)
+[^22]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14d; entrée en vigueur au 01.07.2012)
+[^23]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14e; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
+[^24]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14f; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 2,3,4; entrée en vigueur au 01.05.2018)
+[^25]: Historique: Modif. 1 du 02.07.2012 (Introduction Art. 14g; entrée en vigueur au 01.07.2012) / Modif. 2 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
