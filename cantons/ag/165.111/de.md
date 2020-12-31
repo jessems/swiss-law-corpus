@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/4131/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 165.111
 
 Personal- und Lohnverordnung (PLV)
-Vom 25. September 2000 (Stand 1. Januar 2020)
+Vom 25. September 2000 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 1, 6, 15 Abs. 2, 23 Abs. 3, 25 Abs. 1 und 37 Abs. 5 des
@@ -161,10 +161,6 @@ Interner Stellenwechsel
 ein neuer Anstellungsvertrag abzuschliessen.
 2 Der Zeitpunkt des Stellenwechsels kann einvernehmlich festgesetzt werden. Andernfalls erfolgt der Stellenwechsel durch schriftliche Mitteilung und unter Einhaltung der ordentlichen Kündigungsfrist.
 
-4
-
-165.111
-
 4. Beendigung des Anstellungsverhältnisses
 § 12
 Beendigungsarten
@@ -175,14 +171,20 @@ b)
 Kündigung;
 c)
 Fristlose Auflösung;
+
+4
+
+165.111
 d)
-Ablauf einer befristeten Anstellung;
 e)
-Erreichen der Altersgrenze;
 f)
-Auflösung infolge Arbeitsunfähigkeit wegen Krankheit oder Unfall;
 g)
+
+Ablauf einer befristeten Anstellung;
+Erreichen der Altersgrenze;
+Auflösung infolge Arbeitsunfähigkeit wegen Krankheit oder Unfall;
 Tod.
+
 § 13
 Auflösung im gegenseitigen Einvernehmen
 1 Das Anstellungsverhältnis kann durch schriftliche Vereinbarung zwischen der
@@ -211,19 +213,22 @@ ist.
 Erreichen der Altersgrenze
 1 Das Anstellungsverhältnis endet ohne Kündigung am letzten Tag des Monats, in
 dem die Mitarbeiterin oder der Mitarbeiter das 65. Altersjahr vollendet. *
-
-5
-
-165.111
-2 Nach
-
-Erreichen der Altersgrenze kann das Anstellungsverhältnis als befristetes
+2 Nach Erreichen der Altersgrenze kann das Anstellungsverhältnis als befristetes
 Anstellungsverhältnis weitergeführt werden. *
 § 18
 Auflösung infolge Arbeitsunfähigkeit durch Krankheit oder Unfall
 1 Das Arbeitsverhältnis endet ohne Kündigung im Zeitpunkt der Ausrichtung einer
 vollen Invalidenrente gemäss den Bestimmungen des Bundesgesetzes über die Invalidenversicherung 1).
+
+1)
+
+SR 831.20
+
+5
+
+165.111
 2 Bei andauernder teilweiser Arbeitsunfähigkeit, spätestens aber im Zeitpunkt der
+
 Zusprechung einer Teilinvalidenrente klärt die Anstellungsbehörde die Möglichkeiten einer Umgestaltung des Anstellungsverhältnisses oder eines internen Stellenwechsels ab. *
 
 5. Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
@@ -247,20 +252,14 @@ Personalakten, Datenschutz
 1 Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie
 die Direktionen der unselbstständigen Anstalten bezeichnen die zuständigen Stellen
 für die Führung der Personalakten. *
-
-1)
-
-6
-
-SR 831.20
-
-165.111
-2 Personendaten dürfen nur so weit bearbeitet werden, als sie für das Anstellungs-
-
-verhältnis relevante Daten enthalten. *
+2 Personendaten dürfen nur so weit bearbeitet werden, als sie für das Anstellungsverhältnis relevante Daten enthalten. *
 3 Die zur Führung der Personalakten zuständige Stelle gewährt den Mitarbeiterinnen
 und Mitarbeitern auf Gesuch hin Auskunft und Einsicht in ihre persönlichen Akten
 und entscheidet über eine allfällige Berichtigung oder Beseitigung der darin enthaltenen Daten.
+
+6
+
+165.111
 § 22
 Mitarbeiterinnen- und Mitarbeitergespräch
 1 Das Mitarbeiterinnen- und Mitarbeitergespräch wird durch die Vorgesetzten geführt. Auf Grund einer Vereinbarung mit der Mitarbeiterin oder dem Mitarbeiter
@@ -289,15 +288,15 @@ Kompensation beansprucht werden. Die darüber hinausgehende Arbeitszeit muss
 kompensiert werden.
 3 Die Einnahmen aus Nebenbeschäftigungen und öffentlichen Ämtern verbleiben
 den Mitarbeiterinnen und Mitarbeitern.
-
-7
-
-165.111
 § 26
 Arbeitszeugnis
 1 Das Arbeitszeugnis muss der Mitarbeiterin oder dem Mitarbeiter spätestens am
 letzten Arbeitstag ausgehändigt werden. Zwischenzeugnisse werden innerhalb von
 14 Tagen ausgestellt.
+
+7
+
+165.111
 § 26a * Disziplinarmassnahmen gegen Staatsanwältinnen und Staatsanwälte sowie
 gegen Jugendanwältinnen und Jugendanwälte
 1 Bei pflicht- und vorschriftswidrigem Verhalten von Staatsanwältinnen und Staatsanwälten sowie von Jugendanwältinnen und Jugendanwälten kann der Regierungsrat
@@ -324,11 +323,6 @@ auf Anordnung der oder des Vorgesetzten hin geleistet wird.
 nicht möglich, ordnet die Anstellungsbehörde ausnahmsweise die Auszahlung der
 Überstunden an. Diese berechnet sich auf der Grundlage des individuellen Jahreslohns ohne Zulagen mit einem Zuschlag von 25 %. *
 4 An Angestellte sowie Beamtinnen und Beamte ab Lohnstufe 16 gemäss Einreihungsplan werden keine Überstunden ausbezahlt.
-
-8
-
-165.111
-
 § 28
 Ferienanspruch
 1 Der jährliche Ferienanspruch beträgt: *
@@ -339,7 +333,12 @@ b) * 22 Tage vom Beginn des Kalenderjahres an, in dem der 21. Geburtstag begange
 c) * 25 Tage vom Beginn des Kalenderjahres an, in dem der 40. Geburtstag begangen wird,
 d) * 27 Tage vom Beginn des Kalenderjahres an, in dem der 50. Geburtstag begangen wird,
 e) * 30 Tage vom Beginn des Kalenderjahres an, in dem der 60. Geburtstag begangen wird.
+
+8
+
+165.111
 2 Vorbehalten bleiben zusätzliche Ferientage auf Grund des von der Mitarbeiterin
+
 oder dem Mitarbeiter ausgewählten Arbeitszeitmodells.
 § 29
 Berechnung der Ferien
@@ -355,13 +354,7 @@ dies mit den betrieblichen Bedürfnissen der einzelnen Organisationseinheiten ve
 § 30a * Ferien bei Änderung des Beschäftigungsgrads
 1 Vor einer Änderung des Beschäftigungsgrads sind die Ferien anteilsmässig zu
 beziehen.
-
-9
-
-165.111
-2 Die Leitung der Departemente, der Staatskanzlei und der Gerichte sowie der Jus-
-
-tizverwaltung entscheidet auf Antrag der Anstellungsbehörde, ob ausnahmsweise
+2 Die Leitung der Departemente, der Staatskanzlei und der Gerichte sowie der Justizverwaltung entscheidet auf Antrag der Anstellungsbehörde, ob ausnahmsweise
 von Absatz 1 abgewichen werden kann. Gegebenenfalls ist wie folgt vorzugehen:
 a)
 Wurden weniger Ferientage bezogen, werden zur Berechnung der Ferientage
@@ -377,6 +370,10 @@ mathematisch auf Halbtage aufgerundet.
 4 Die Änderung des Beschäftigungsgrads darf erst dann vollzogen werden, wenn
 nach den Berechnungen gemäss den Absätzen 2 und 3 der Ferienanspruch gemäss
 § 28 Abs. 1 gewährleistet ist.
+
+9
+
+165.111
 § 31
 Kürzung der Ferien
 1 Bei unbezahltem Urlaub werden die Ferien für jeden vollen Monat um ein Zwölftel
@@ -388,11 +385,6 @@ Ostermontag, Auffahrtstag, Pfingstmontag, sowie Neujahr, Berchtoldstag, Weihnach
 2 Der Maienzug Aarau, der Rutenzug Brugg, das Jugendfest Lenzburg, das Kinderfest Zofingen sowie der Verenatag Zurzach gelten ebenfalls als Feiertage. An den
 anderen Arbeitsorten können die Mitarbeitenden individuell einen zusätzlichen
 freien Tag beziehen.
-
-10
-
-165.111
-
 § 33
 Bezahlter Kurzurlaub *
 1 Die Mitarbeiterinnen und Mitarbeiter erhalten bezahlten Kurzurlaub für:
@@ -401,8 +393,7 @@ a) * Eigene Heirat oder Eintragung der eigenen Partnerschaft
 b) * Heirat oder Eintragung der Partnerschaft in der eigenen
 Familie
 1 Tag
-c) * Geburt eigener Kinder, für den Vater
-3 Tage
+c) * …
 d) * Beim Tod der Ehe- oder Lebenspartnerin oder des Eheoder Lebenspartners sowie der eingetragenen Partnerin
 oder des eingetragenen Partners, von Kindern, von Eltern, von Schwiegereltern und Geschwistern
 3 Tage
@@ -425,9 +416,18 @@ k) * Pflege bei Krankheit eigener Kinder
 bis 2 Tage
 2 Die Vorgesetzten sind rechtzeitig zu informieren.
 3 Die Anstellungsbehörde kann bei Vorliegen wichtiger persönlicher Gründe weiteren bezahlten Urlaub bis maximal 5 Tage pro Jahr bewilligen.
-4 Mitarbeitende bis zum 30. Altersjahr haben für ausserschulische, unentgeltliche
+4
+Mitarbeitende bis zum 30. Altersjahr haben für ausserschulische, unentgeltliche
 Jugendarbeit Anspruch auf einen unbezahlten Urlaub bis maximal 5 Tage pro Jahr.
 Der gewünschte Zeitpunkt des Jugendurlaubes ist der Anstellungsbehörde mindestens drei Monate im Voraus mitzuteilen. *
+
+1)
+
+10
+
+Verordnung über die Rekrutierung (VREK) vom 10. April 2002 (SR 511.11).
+
+165.111
 § 33a * Bezahlter Urlaub für ausserschulische Jugendarbeit
 1 Handelt es sich bei den Mitarbeitenden gemäss § 33 Abs. 4 um Berufslernende
 beziehungsweise um Personen in einem in Bezug auf den Lohn in einer Berufslehre
@@ -436,21 +436,11 @@ einen bezahlten Urlaub in demselben Ausmass.
 2 Der Zeitpunkt des Urlaubs gemäss Absatz 1 ist mit der Anstellungsbehörde mindestens drei Monate im Voraus zu vereinbaren.
 § 34
 Unbezahlter und bezahlter Urlaub
-1
-Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie
+1 Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie
 die Direktionen der unselbstständigen Anstalten können ihren Mitarbeiterinnen und
 Mitarbeitern unbezahlten Urlaub gewähren, wenn die betrieblichen Verhältnisse dies
 erlauben. Die maximale Dauer beträgt ein Jahr. *
-
-1)
-
-Verordnung über die Rekrutierung (VREK) vom 10. April 2002 (SR 511.11).
-
-11
-
-165.111
 2 Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie
-
 die Direktionen der unselbstständigen Anstalten können bezahlten Urlaub gewähren
 für unbezahlte Arbeitseinsätze, die im öffentlichen Interesse geboten sind. *
 3 Bei den Beamtinnen und Beamten der Gerichte entscheidet die Justizleitung, bei
@@ -460,8 +450,19 @@ den übrigen Beamtinnen und Beamten das zuständige Departement über die Urlaub
 2 Schiebt die Mitarbeiterin den Anspruch auf die Mutterschaftsentschädigung gemäss Art. 16c Abs. 2 EOG 1) zufolge längeren Spitalaufenthaltes des Neugeborenen
 auf, wird der bezahlte Urlaub unterbrochen. Für die betreffende Zeit sind Überstunden zu kompensieren, Ferien zu beziehen, positive Gleitzeitsaldi abzubauen, oder es
 ist unbezahlter Urlaub zu beziehen.
+§ 34b * Vaterschaftsurlaub
+1 Der zweiwöchige Vaterschaftsurlaub ist innerhalb von 6 Monaten ab der Geburt
+des Kindes zu beziehen.
+2 Während dieses Urlaubs wird der bisherige Lohn bezahlt.
 
-7. Lohn 2)
+1)
+
+Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 (SR 834.1)
+
+11
+
+165.111
+7. Lohn 1)
 § 35
 
 Festlegung des Lohns
@@ -486,20 +487,7 @@ die aktuelle Lohnposition der Mitarbeiterin oder des Mitarbeiters innerhalb
 des Leistungsanteils,
 d)
 das pflichtgemässe Ermessen der Anstellungsbehörde.
-
-1)
-
-2)
-
-12
-
-Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 (SR 834.1)
-Inkrafttreten: 1. November 2000
-
-165.111
-2 Bei andauernd ungenügenden Leistungen kann die Anstellungsbehörde den Leis-
-
-tungsanteil des Lohns kürzen.
+2 Bei andauernd ungenügenden Leistungen kann die Anstellungsbehörde den Leistungsanteil des Lohns kürzen.
 3 Die individuelle Lohnentwicklung im Erfahrungsanteil entspricht der durchschnittlichen Lohnentwicklung im Leistungsanteil.
 § 37
 Eröffnung des Lohns
@@ -511,7 +499,17 @@ eine begründete Verfügung verlangen.
 Funktionszulagen
 1 Übernimmt eine Mitarbeiterin oder ein Mitarbeiter für länger als 3 Monate eine
 zusätzliche Funktion, so kann die Anstellungsbehörde für die Dauer der Mehrbelastung eine Funktionszulage gewähren.
-2 Die Höhe der Funktionszulage beträgt 30–50 % der Differenz zwischen dem Positionslohn der angestammten Funktion und dem Positionslohn der vorübergehend
+
+1)
+
+12
+
+Inkrafttreten: 1. November 2000
+
+165.111
+2 Die Höhe der Funktionszulage beträgt 30–50 % der Differenz zwischen dem Posi-
+
+tionslohn der angestammten Funktion und dem Positionslohn der vorübergehend
 übernommenen Funktion.
 3 Die Funktionszulage kann auf mehrere Personen aufgeteilt werden, wenn diese die
 zusätzliche Funktion gemeinsam übernehmen.
@@ -530,16 +528,10 @@ Einmalige Prämien
 1 Die Anstellungsbehörde entscheidet auf Antrag der Vorgesetzten im Rahmen der
 ihr zur Verfügung stehenden ordentlichen Mittel über die Ausrichtung von einmaligen Prämien. Kriterien sind Qualität und bzw. oder Quantität der Leistungen sowie
 das Arbeitsverhalten.
-
-13
-
-165.111
 2 Es werden zwei Arten von Prämien ausgerichtet:
-
 a)
-b)
-
 Spontanprämien im Wert bis Fr. 300.– als Naturalgeschenke,
+b)
 Prämien im Wert von Fr. 300.– bis Fr. 5'000.– als Naturalgeschenke, in bar
 oder in Form von bezahltem Urlaub bis maximal 5 Tage.
 2bis Der Regierungsrat kann dem obersten Kader in besonderen Fällen Prämien im
@@ -552,7 +544,12 @@ Arbeiten beziehen. *
 Funktionsänderung und neue Arbeitsplatzbewertung
 1 Eine neue Arbeitsplatzbewertung wird vorgenommen bei einer wesentlichen und
 dauernden Veränderung der Funktion während der Dauer des Anstellungsverhältnisses oder bei einer wesentlichen Veränderung der Funktion im Rahmen einer Neubesetzung der Stelle. *
+
+13
+
+165.111
 2 Die Arbeitsplatzbewertung wird auf Antrag der Departemente, der Staatskanzlei,
+
 der Gerichte und der Justizverwaltung oder der Direktionen der unselbstständigen
 Anstalten durch die Bewertungskommission durchgeführt. *
 3 Sind die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung
@@ -570,13 +567,7 @@ die Direktionen der unselbstständigen Anstalten entscheiden, ob für Mahlzeiten
 am Arbeitsort eingenommen werden müssen und zu Lasten des Arbeitgebers gehen,
 Abzüge vom Lohn vorgenommen werden. Die Höhe der Abzüge bestimmt sich nach
 den Vorschriften der Sozialversicherungsgesetzgebung. *
-
-14
-
-165.111
-2 Der Mietzins für Dienstwohnungen
-
-wird durch das Departement Finanzen und
+2 Der Mietzins für Dienstwohnungen wird durch das Departement Finanzen und
 Ressourcen festgelegt, soweit dieses die Kompetenz nicht an andere Stellen übertragen hat; allfällige Inkonvenienzen durch die Verpflichtung, eine bestimmte Wohnung zu benutzen, können in Absprache mit den für die Anstellung zuständigen
 Stellen durch einen Mietzinsabzug gemäss den Richtlinien des Regierungsrates berücksichtigt werden. *
 3 Die Lohnabzüge werden im Anstellungsvertrag festgelegt.
@@ -589,6 +580,10 @@ für mindestens 3 Monate wieder aufgenommen, so wird ein neuer Anspruch begründ
 3 Dauert die Arbeitsunfähigkeit länger als 3 Tage, so können die Vorgesetzten ein
 Arztzeugnis verlangen. Bestehen berechtigte Zweifel an der Arbeitsunfähigkeit,
 kann bereits ab dem ersten Tag der Abwesenheit ein Arztzeugnis verlangt werden. *
+
+14
+
+165.111
 § 45
 
 Lohnfortzahlung bei Militär-, Zivilschutz-, Feuerwehr- und zivilem Ersatzdienst
@@ -608,9 +603,7 @@ Aufgaben und Kompetenzen der Personalverantwortlichen
 1 Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung bezeichnen ihre Personalverantwortlichen. *
 2 Die Personalverantwortlichen sind im Rahmen der personalpolitischen und personalrechtlichen Vorschriften sowie der departementalen Regelungen zuständig für die
 Belange des Personalwesens.
-15
 
-165.111
 9. Rechtsschutz 1)
 § 48
 Verfügungen und Entscheide vertraglicher Natur
@@ -629,6 +622,14 @@ Auflösung des Beamtenverhältnisses aus wichtigen Gründen,
 f)
 Entscheid über die Nichtgewährung von Dienstaltersgeschenken.
 2 Alle anderen personalrechtlichen Belange sind vertraglich zu regeln.
+
+1)
+
+Inkrafttreten: 1. November 2000
+
+15
+
+165.111
 § 49
 
 Schlichtungskommission
@@ -644,28 +645,17 @@ b) Sekretariat
 
 § 52
 d) Entschädigung
-1 Die Entschädigung der Präsidentin oder des Präsidenten der Schlichtungskommission richtet sich nach Anhang II zum Lohndekret 2).
+1 Die Entschädigung der Präsidentin oder des Präsidenten der Schlichtungskommission richtet sich nach Anhang II zum Lohndekret 1).
 2 Die Entschädigung der übrigen Mitglieder der Schlichtungskommission richtet
 sich nach den für die Bezirksgerichte geltenden Ansätzen gemäss Dekret über die
 Entschädigung der nebenamtlichen Richterinnen und Richter vom 21. September
-2010 3). *
+2010 2). *
 § 53
 e) Besetzung
 1 Die Schlichtungskommission setzt sich für die Behandlung von Streitfällen aus der
 Präsidentin oder dem Präsidenten und 2 von ihnen bezeichneten Mitgliedern zusammen.
 2 Ist die Präsidentin oder der Präsident verhindert, übernimmt ein Mitglied der
 Schlichtungskommission den Vorsitz.
-1)
-2)
-3)
-
-16
-
-Inkrafttreten: 1. November 2000
-SAR 165.130
-SAR 155.560
-
-165.111
 § 54
 
 Schlichtungsverfahren
@@ -676,7 +666,19 @@ Begründung enthalten.
 b) Sachverhaltsfeststellung; Beweismittel
 1 Die Parteien haben die für die Behandlung des Streitfalles notwendigen Unterlagen
 einzureichen.
-2 Die Schlichtungskommission stellt den Sachverhalt von Amtes wegen fest. Sie
+
+1)
+2)
+
+16
+
+SAR 165.130
+SAR 155.560
+
+165.111
+2 Die Schlichtungskommission
+
+stellt den Sachverhalt von Amtes wegen fest. Sie
 würdigt die eingereichten Unterlagen nach freiem Ermessen und kann die Parteien
 und von diesen bezeichnete Personen formlos befragen, schriftliche Auskünfte einholen und einen Augenschein durchführen. Sie gibt den Beteiligten Gelegenheit zur
 schriftlichen Stellungnahme.
@@ -701,10 +703,6 @@ Bezeichnung der den Parteien zur Verfügung stehenden Rechtsmittel,
 h)
 Unterschrift der Präsidentin oder des Präsidenten.
 
-17
-
-165.111
-
 10. Schluss- und Übergangsbestimmungen
 § 57
 Aufhebung geltenden Rechts
@@ -717,59 +715,47 @@ die Verordnung über das Dienstverhältnis und die Besoldungen der Angestellten 
 c)
 die Verordnung über das Dienstverhältnis und die Besoldung der Aushilfen
 vom 7. März 1969 3);
-d) * die Verordnung über das Dienstverhältnis und die Besoldung der Handwerker,
-Chauffeure und Arbeiter sowie der Strassenwärter des Baudepartementes
-(Personalverordnung Regiebetriebe) vom 5. März 1973 4), mit Ausnahme von
-§ 11 Einleitungssatz und Ziff. 1 sowie § 13 Abs. 4;
-e)
-die Verordnung über das Dienstverhältnis und die Besoldungen der Abwarte
-in den staatlichen Gebäuden vom 18. Dezember 1969 5);
-f)
-die Verordnung über das Dienstverhältnis der Staatsförster, Forstwarte und
-Waldarbeiter der Staatsforstverwaltung (Forstpersonalverordnung) vom
-13. Januar 1975 6).
-§ 58
-Änderung geltenden Rechts
-1 Die Vollziehungsverordnung zum Bundesgesetz über die Gleichstellung von Frau
-und Mann vom 3. Juli 1996 7) wird wie folgt geändert: 8)
-Text im betreffenden Erlass eingefügt.
-§ 58a * Publikation von Änderungen
-1 Änderungen, welche eine Verschlechterung der Stellung der Mitarbeiterinnen und
-Mitarbeiter mit sich bringen, sind 4 Monate vor ihrem Inkrafttreten zu publizieren.
 
 1)
 
 2)
 
 3)
-4)
-
-5)
-6)
-7)
-8)
-
-18
 
 AGS Bd. 8 S. 294; Bd. 9 S. 253, 409, 619; Bd. 10 S. 165; Bd. 11 S. 5; Bd. 12 S. 7, 241;
 Bd. 13 S. 13, 422; Bd. 14 S. 14, 459, 620; 1995 S. 215; 1999 S. 407
 AGS Bd. 8 S. 20; Bd. 9 S. 251, 274, 410, 617; Bd. 10 S. 27, 164; Bd. 11 S. 199; Bd. 12
 S. 9, 173; Bd. 13 S. 469; Bd. 14 S. 14, 459, 618; 1995 S. 215; 1998 S. 225; 1999 S. 407
 AGS Bd. 7 S. 178; Bd. 14 S. 459; 1995 S. 215; 1999 S. 407
-AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12 S. 181, 533;
-Bd. 13 S. 471
-AGS Bd. 7 S. 395; 1999 S. 407
-AGS. Bd. 9 S. 1
-AGS 1996, S. 131; 1998 S. 190 (SAR 221.171)
-Inkrafttreten: 1. November 2000
+
+17
 
 165.111
+d) * die Verordnung über das Dienstverhältnis und die Besoldung der Handwerker,
+Chauffeure und Arbeiter sowie der Strassenwärter des Baudepartementes
+(Personalverordnung Regiebetriebe) vom 5. März 1973 1), mit Ausnahme von
+§ 11 Einleitungssatz und Ziff. 1 sowie § 13 Abs. 4;
+e)
+die Verordnung über das Dienstverhältnis und die Besoldungen der Abwarte
+in den staatlichen Gebäuden vom 18. Dezember 1969 2);
+f)
+die Verordnung über das Dienstverhältnis der Staatsförster, Forstwarte und
+Waldarbeiter der Staatsforstverwaltung (Forstpersonalverordnung) vom
+13. Januar 1975 3).
+§ 58
+Änderung geltenden Rechts
+1 Die Vollziehungsverordnung zum Bundesgesetz über die Gleichstellung von Frau
+und Mann vom 3. Juli 1996 4) wird wie folgt geändert: 5)
+Text im betreffenden Erlass eingefügt.
+§ 58a * Publikation von Änderungen
+1 Änderungen, welche eine Verschlechterung der Stellung der Mitarbeiterinnen und
+Mitarbeiter mit sich bringen, sind 4 Monate vor ihrem Inkrafttreten zu publizieren.
 § 59
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
 2001 in Kraft.
 2 Die Bestimmungen des I., II., III., VII. und IX. Abschnitts sowie § 58 treten gestützt auf Ziffer 1 Abs. 2 von Anhang III des Dekrets über die Löhne des kantonalen
-Personals vom 30. November 1999 1) am 1. November 2000 in Kraft.
+Personals vom 30. November 1999 6) am 1. November 2000 in Kraft.
 
 Aarau, 25. September 2000
 
@@ -781,9 +767,21 @@ PFIRTER
 
 1)
 
-SAR 165.130
+2)
+3)
+4)
+5)
+6)
 
-19
+18
+
+AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12 S. 181, 533;
+Bd. 13 S. 471
+AGS Bd. 7 S. 395; 1999 S. 407
+AGS. Bd. 9 S. 1
+AGS 1996, S. 131; 1998 S. 190 (SAR 221.171)
+Inkrafttreten: 1. November 2000
+SAR 165.130
 
 165.111
 
@@ -852,8 +850,6 @@ Beschluss
 16.10.2019
 16.10.2019
 
-20
-
 Inkrafttreten
 01.04.2001
 01.04.2001
@@ -1110,6 +1106,8 @@ AGS 2019/7-09
 AGS 2019/7-09
 AGS 2019/7-09
 
+19
+
 165.111
 Beschluss
 16.10.2019
@@ -1126,6 +1124,10 @@ Beschluss
 16.10.2019
 16.10.2019
 16.10.2019
+11.11.2020
+11.11.2020
+
+20
 
 Inkrafttreten
 01.01.2020
@@ -1142,6 +1144,8 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
 
 Element
 § 24 Abs. 2
@@ -1158,6 +1162,8 @@ Element
 § 46
 § 46 Abs. 1
 § 47 Abs. 1
+§ 33 Abs. 1, lit. c)
+§ 34b
 
 Änderung
 geändert
@@ -1174,6 +1180,8 @@ geändert
 Titel geändert
 geändert
 geändert
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 2019/7-09
@@ -1190,8 +1198,8 @@ AGS 2019/7-09
 AGS 2019/7-09
 AGS 2019/7-09
 AGS 2019/7-09
-
-21
+AGS 2020/15-19
+AGS 2020/15-19
 
 165.111
 
@@ -1238,6 +1246,7 @@ Ingress
 § 33 Abs. 1, lit. a)
 § 33 Abs. 1, lit. b)
 § 33 Abs. 1, lit. c)
+§ 33 Abs. 1, lit. c)
 § 33 Abs. 1, lit. d)
 § 33 Abs. 1, lit. g)
 § 33 Abs. 1, lit. k)
@@ -1248,6 +1257,7 @@ Ingress
 § 34 Abs. 3
 § 34 Abs. 3
 § 34a
+§ 34b
 § 35 Abs. 2
 § 35 Abs. 2
 § 39 Abs. 2
@@ -1257,10 +1267,6 @@ Ingress
 § 40 Abs. 3
 § 41 Abs. 1
 § 41 Abs. 2
-§ 41 Abs. 3
-§ 42 Abs. 1
-
-22
 
 Beschluss
 16.10.2019
@@ -1304,6 +1310,7 @@ Beschluss
 16.08.2006
 16.08.2006
 16.08.2006
+11.11.2020
 16.08.2006
 16.08.2006
 24.10.2012
@@ -1314,6 +1321,7 @@ Beschluss
 27.06.2012
 16.10.2019
 16.08.2006
+11.11.2020
 27.06.2012
 16.10.2019
 04.11.2015
@@ -1322,8 +1330,6 @@ Beschluss
 17.12.2008
 27.02.2002
 24.10.2012
-16.10.2019
-16.10.2019
 16.10.2019
 
 Inkrafttreten
@@ -1368,6 +1374,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2021
 01.01.2007
 01.01.2007
 01.01.2013
@@ -1378,6 +1385,7 @@ Inkrafttreten
 01.01.2013
 01.01.2020
 01.01.2007
+01.01.2021
 01.01.2013
 01.01.2020
 01.07.2016
@@ -1386,8 +1394,6 @@ Inkrafttreten
 01.01.2009
 01.04.2002
 01.01.2013
-01.01.2020
-01.01.2020
 01.01.2020
 
 Änderung
@@ -1432,6 +1438,7 @@ Titel geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -1441,6 +1448,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1449,8 +1457,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
 geändert
 geändert
 
@@ -1496,6 +1502,7 @@ AGS 2012/7-24
 AGS 2006 S. 166
 AGS 2006 S. 166
 AGS 2006 S. 166
+AGS 2020/15-19
 AGS 2006 S. 166
 AGS 2006 S. 166
 AGS 2012/7-24
@@ -1506,6 +1513,7 @@ AGS 2019/7-09
 AGS 2012/5-9
 AGS 2019/7-09
 AGS 2006 S. 166
+AGS 2020/15-19
 AGS 2012/5-9
 AGS 2019/7-09
 AGS 2016/2-8
@@ -1515,11 +1523,13 @@ AGS 2009 S. 33
 AGS 2002 S. 82
 AGS 2012/7-24
 AGS 2019/7-09
-AGS 2019/7-09
-AGS 2019/7-09
+
+21
 
 165.111
 Element
+§ 41 Abs. 3
+§ 42 Abs. 1
 § 42 Abs. 2
 § 43 Abs. 1
 § 43 Abs. 2
@@ -1535,7 +1545,11 @@ Element
 § 57 Abs. 1, lit. d)
 § 58a
 
+22
+
 Beschluss
+16.10.2019
+16.10.2019
 10.08.2005
 16.10.2019
 29.06.2005
@@ -1552,6 +1566,8 @@ Beschluss
 21.02.2001
 
 Inkrafttreten
+01.01.2020
+01.01.2020
 01.09.2005
 01.01.2020
 01.09.2005
@@ -1574,6 +1590,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1584,6 +1602,8 @@ geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2019/7-09
+AGS 2019/7-09
 AGS 2005 S. 356
 AGS 2019/7-09
 AGS 2005 S. 336
@@ -1598,5 +1618,3 @@ AGS 2010/5-11
 AGS 2012/5-9
 AGS 2001 S. 37
 AGS 2001 S. 37
-
-23
