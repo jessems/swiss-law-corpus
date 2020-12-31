@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.170"
 title: "5-Jahres-Beschluss über die Ausübung der Fischerei im Wallis für die Jahre 2019-2023"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101077/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193058/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19716"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Arrêté
 quinquennal sur l'exercice de la pêche en
 Valais pour les années 2019-2023
-du 28.11.2018 (état 01.01.2019)
+du 28.11.2018 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la pêche du 21 juin 1991 (LFSP);
@@ -62,34 +62,6 @@ f)
 g)
 h)
 i)
-j)
-k)
-l)
-m)
-n)
-o)
-p)
-q)
-r)
-s)
-t)
-u)
-v)
-w)
-x)
-y)
-z)
-aa)
-ab)
-ac)
-ad)
-ae)
-af)
-
-ag)
-ah)
-ai)
-2
 
 le Bietschbach, en aval de la ligne du Lötschberg;
 le Baltschiederbach, en aval de la ligne du Lötschberg;
@@ -97,34 +69,48 @@ le Jolibach, en aval de la ligne du Lötschberg;
 la Gamsa, en aval du pont de Rohrberg;
 la Vispa, depuis son intersection avec celles de Saas et Zermatt en
 aval;
+j)
 le Löübbach, en aval de l’intersection du Ronbach;
+k)
 le Milibach, en aval de l’embouchure du Gorbatbach;
-la Turtmänna, en aval du pont de Eggen;
-la Dala, en aval du pont de la route cantonale à Rumeling;
+l) * la Turtmänna, en aval de la prise d'eau de Hübschweidi;
+m) la Dala, en aval du pont de la route cantonale à Rumeling;
+n)
 la Monderèche, en aval de la route de l’Aminona;
+o)
 la Liène, jusqu’au bassin de compensation de l’usine de Croix inclus;
+p)
 la Navizence, en aval de l’embouchure de la Gougra;
+q)
 la Rèche, en aval du pont d’Itravers;
+r)
 la Manna;
+s)
 la Borgne, en aval de l’embouchure de la Dixence;
+t)
 la Lizerne, en aval de la Tine;
+u)
 la Sionne, en aval du pont de la route cantonale qui mène de Drône à
 Grimisuat;
+v)
 la Morge, en aval du pont du Diable;
-la Printze, en aval du pont de la route principale à Beuson;
+w) la Printze, en aval du pont de la route principale à Beuson;
+x)
 la Fare, en aval de la confluence de la Fare de Chassoure et Rosey;
-la Losentze, en aval du torrent de Cry;
+y) * la Losentze, en aval du chemin des Applayes;
+z)
 la Salentze, en aval du pont le Favouay-Morthey;
-la Dranse de Bagnes, en aval du pont de Champsec;
-la Dranse d’Entremont, en aval du pont de la Tsi;
-la Dranse de Ferret, en aval du pont de Praz-de-Fort;
-le Durnand, en aval du pont du Borgeaud;
-le Trient, en aval du pont des Leysettes;
-la Salanfe/Pissevache, en aval du pied de la cascade; du pied de la
+aa) la Dranse de Bagnes, en aval du pont de Champsec;
+ab) la Dranse d’Entremont, en aval du pont de la Tsi;
+ac) la Dranse de Ferret, en aval du pont de Praz-de-Fort;
+ad) le Durnand, en aval du pont du Borgeaud;
+ae) le Trient, en aval du pont des Leysettes;
+af) la Salanfe/Pissevache, en aval du pied de la cascade; du pied de la
 cascade jusqu’au vieux pont de la centrale EOS, la pêche n’est autorisée que sur la rive droite pour des raison de sécurité;
-le Torrent de Mauvoisin, en aval du pont des Cases;
-le Saint-Barthélemy;
-la Vièze de Champéry, en aval du pont des Moulins à Champéry;
+ag) le Torrent de Mauvoisin, en aval du pont des Cases;
+ah) le Saint-Barthélemy;
+ai) la Vièze de Champéry, en aval du pont des Moulins à Champéry;
+2
 
 923.170
 aj)
@@ -151,65 +137,49 @@ suivants:
 1
 
 a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-n)
-o)
-p)
-
 le Totensee;
-la partie ouest de la digue du lac de Geschinen, seule la pêche à la
-mouche est autorisée;
+b) * le Geschinersee, à l'exception de la partie est du lac, définie par balisage. Dans la partie ouverte du lac, seule la pêche à la mouche est
+autorisée;
+c)
 la retenue de Zen-Binnen;
+d)
 l’Hobschensee;
+e)
 le Mattmarksee;
+f)
 le Ginalsee (Grosssee);
+g)
 le lac Ferdensee jusqu’au pont du Kastlersteg;
+h)
 le Meidsee;
+i)
 l’Illsee;
+j)
 le Lämmerensee;
+k)
 le lac de Moiry;
+l)
 le lac de Zeuzier;
-le lac de la Moubra, à l’exception de la partie ouest du lac, définie par
+m) le lac de la Moubra, à l’exception de la partie ouest du lac, définie par
 balisage;
+n)
 le lac de la Grande-Dixence;
-le lac de Cleuson;
-le lac du Sanetsch;
+o) * le lac du Grand Désert;
 3
 
 923.170
-q)
-r)
-s)
-t)
-u)
-v)
-w)
-x)
-y)
-z)
-
-le lac du Godet (Derborence);
-les trois lacs des Vaux;
-le lac de Louvie, la pêche est autorisée uniquement depuis la berge;
-le lac des Toules;
-le lac de Mauvoisin;
-le grand lac supérieur de Fully;
-le lac d’Emosson;
-le lac de Salanfe;
-le lac d'Anthème;
-le lac de Tanay.
-
+p) * le lac de Cleuson;
+q) * le lac du Sanetsch;
+r) * le lac du Godet (Derborence);
+s) * les trois lacs des Vaux;
+t) * le lac de Louvie, la pêche est autorisée uniquement depuis la berge;
+u) * le lac des Toules;
+v) * le lac de Mauvoisin;
+w) * le grand lac supérieur de Fully;
+x) * le lac d’Emosson;
+y) * le lac de Salanfe;
+z) * le lac d'Anthème;
+aa) * le lac de Tanay.
 Art. 5
 1
 
@@ -296,10 +266,10 @@ Rhône;
 district de Brigue:
 1.
 le Riedbach, sur les communes de Brigue et Ried-Brigue,
-2.
-le Kelchbach, en aval du pont de Blattenstrasse à Naters jusqu’à la confluence avec le Rhône,
-3.
-le Bruchji, de la confluence avec le Kelchbach à Wiichje;
+2. * la Saltina, de la centrale de Grindji à l'entrée des gorges, seule
+la pratique de la pêche à la mouche est autorisée,
+3. * le Kelchbach, de la confluence avec le Rhône au pont de Blattenstrasse à Naters,
+4. * le Bruchji, de la confluence avec le Kelchbach à Wiichje;
 district de Viège:
 1.
 la Vispa, de l’entrée de Saas-Almagell (confluence avec le Leebach) jusqu’au barrage de Mattmark, seuls les leurres artificiels
@@ -317,12 +287,10 @@ district de Sierre:
 1.
 la Navizence, de l’embouchure du torrent de Pinsec au bassin
 d’accumulation de Vissoie,
-2.
-le Torrent de Pinsec;
-
 5
 
 923.170
+
 g)
 h)
 
@@ -331,6 +299,8 @@ i)
 j)
 k)
 
+2.
+le Torrent de Pinsec;
 district de Sion:
 1.
 le Torrent de Drône;
@@ -341,8 +311,10 @@ Cleuson, sans la Printse de Tortin;
 district d’Entremont:
 1.
 le Torrent de Bruson et torrent la Dransette (Le Pessot) à Lourtier, sur la totalité des parcours,
-2.
-les torrents en amont du lac de Champex jusqu’au dépotoir;
+2. * les torrents en amont du lac de Champex jusqu’à la route du
+Lac, en amont du dépotoir,
+3. * le secteur des gouilles de la Bierle, en rive droite du Trient, de la
+confluence avec le Trient jusqu'à la source;
 district de Martigny:
 1.
 les deux torrents du Mont aboutissant au canal de Sarvaz-Gru;
@@ -361,8 +333,6 @@ a)
 b)
 
 c)
-
-d)
 
 6
 
@@ -389,15 +359,9 @@ le canal Mühlackern,
 3.
 le canal du Russen du pont de Zudannazstrasse au pont de la
 Pisciculture;
-district de Sierre:
-1.
-le canal de Crêtelongue du pont du Robinson à l’embouchure de
-la Rèche,
-2.
-le canal de Granges dans les marais de Pouta-Fontana (réserve
-voir affiche),
 
 923.170
+d)
 
 e)
 
@@ -405,6 +369,13 @@ f)
 
 g)
 
+district de Sierre:
+1.
+le canal de Crêtelongue du pont du Robinson à l’embouchure de
+la Rèche,
+2.
+le canal de Granges dans les marais de Pouta-Fontana (réserve
+voir affiche),
 3.
 le canal en aval de la pisciculture de Sierre,
 4.
@@ -423,9 +394,8 @@ le canal des Polonais,
 le canal de Vissigen de la digue de la Borgne en aval jusqu’à la
 route d’Hérens;
 district de Conthey:
-1.
-le canal Sion-Riddes, 500m en aval du pont de la centrale de
-grande Dixence à Bieudron (balisage);
+1. * le canal Sion-Riddes, du viaduc de la Lizerne au premier pont
+en aval (les Carros);
 district de Martigny:
 1.
 tous les canaux du district sont interdits à la pêche, à l'exception
@@ -447,12 +417,7 @@ du pont Mottier au pont de Branson,
 2.2. sur le canal du Syndicat:
 2.2.1.
 du pont Morand à la passerelle d’Ecône,
-2.2.2. de la route d’accès au pont de Saillon à l’ancien pont des Oies,
-2.2.3.
-du barrage à la gare de Saxon au chemin des Pralongs,
-2.2.4.
-du barrage au domaine de la Sarvaz à l’ancien passage à niveau Mon-Moulin,
-2.3. sur le canal du Milieu:
+
 7
 
 923.170
@@ -460,12 +425,19 @@ du barrage au domaine de la Sarvaz à l’ancien passage à niveau Mon-Moulin,
 h)
 i)
 
+2.2.2. *
+de la route d’accès au pont de Saillon à l’ancien pont des
+Oies,
+2.2.3.
+du barrage à la gare de Saxon au chemin des Pralongs,
+2.2.4.
+du barrage au domaine de la Sarvaz à l’ancien passage à niveau Mon-Moulin,
+2.3. sur le canal du Milieu:
 2.3.1.
 du pont du Marais-Neuf à la Salentze,
-2.3.2.
-du carrefour Saillon-Fully à la route des Epeney,
-2.3.3.
-du chemin des Ilots au pont des Grands Glariers,
+2.3.2. * du pont de la route des Chasseurs au carrefour Saillon-Fully,
+2.3.3. * du pont du chemin de Pierre Grosse au pont du chemin de la
+Cantine,
 2.4. sur le canal de Sarvaz-Gru:
 2.4.1.sur toute sa longueur seule la pratique de la pêche à la mouche
 est autorisée;
@@ -505,8 +477,8 @@ Toute pêche est interdite dans le lac Léman, dans un rayon de 300
 mètres aux embouchures du Rhône, du canal Stockalper et de la Bouverette.
 2
 
-Les permis de pêche pour le lac Léman peuvent être obtenus auprès du
-kiosque au Bouveret, au restaurant Le Rivage à St-Gingolph ou via le service.
+Les permis de pêche pour le lac Léman peuvent être obtenus auprès des
+revendeurs officiels ou via le service. *
 3
 
 8
@@ -543,7 +515,7 @@ Les prix des différents permis sont fixés comme suit:
 
 2
 
-Rhône, rivières, lacs de montagne et gouilles
+Rhône, rivières, lacs de montagne et gouilles *
 
 Type de
 permis
@@ -615,10 +587,10 @@ Fr. 20
 
 Fr. 196
 
-Pour les permis journaliers et deux jours, un supplément de 5 francs maximum est perçu pur les frais de délivrance.
+Pour les permis journaliers et deux jours, un supplément de 5 francs maximum est perçu pour les frais de délivrance.
 3
 
-Canaux
+Canaux *
 9
 
 923.170
@@ -850,11 +822,6 @@ pièces par jour.
 
 Tableau des modifications par date de décision
 Décision
-28.11.2018
-
-Entrée en
-vigueur
-01.01.2019
 
 Elément
 
@@ -862,12 +829,177 @@ Modification
 
 Source publication
 
+28.11.2018
+
+Entrée en
+vigueur
+01.01.2019
+
 Acte législatif
+
+RO/AGS 2018-075
+
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+18.11.2020
+
+01.01.2021
+
+modifié
+
+RO/AGS 2020-099
+
+18.11.2020
+
+01.01.2021
+
+modifié
+
+RO/AGS 2020-099
+
+18.11.2020
+18.11.2020
+18.11.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 2 al. 1, l)
+Art. 2 al. 1, y)
+Art. 4 al. 1, b)
+Art. 4 al. 1, o)
+Art. 4 al. 1, p)
+Art. 4 al. 1, q)
+Art. 4 al. 1, r)
+Art. 4 al. 1, s)
+Art. 4 al. 1, t)
+Art. 4 al. 1, u)
+Art. 4 al. 1, v)
+Art. 4 al. 1, w)
+Art. 4 al. 1, x)
+Art. 4 al. 1, y)
+Art. 4 al. 1, z)
+Art. 4 al. 1, aa)
+Art. 8 al. 1, b), 2.
+Art. 8 al. 1, b), 3.
+Art. 8 al. 1, b), 4.
+Art. 8 al. 1, i), 2.
+Art. 8 al. 1, i), 3.
+Art. 9 al. 1, f), 1.
+Art. 9 al. 1, g),
+2.2.2.
+Art. 9 al. 1, g),
+2.3.2.
+Art. 9 al. 1, g),
+2.3.3.
+Art. 12 al. 3
+Art. 15 al. 2
+Art. 15 al. 3
 
 première
 version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
 
-RO/AGS 2018-075
+modifié
+modifié
+modifié
+
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
 
 13
 
@@ -882,17 +1014,175 @@ Acte législatif
 
 28.11.2018
 
-14
-
 Entrée en
 vigueur
 01.01.2019
 
+Art. 2 al. 1, l)
+Art. 2 al. 1, y)
+Art. 4 al. 1, b)
+Art. 4 al. 1, o)
+Art. 4 al. 1, p)
+Art. 4 al. 1, q)
+Art. 4 al. 1, r)
+Art. 4 al. 1, s)
+Art. 4 al. 1, t)
+Art. 4 al. 1, u)
+Art. 4 al. 1, v)
+Art. 4 al. 1, w)
+Art. 4 al. 1, x)
+Art. 4 al. 1, y)
+Art. 4 al. 1, z)
+Art. 4 al. 1, aa)
+Art. 8 al. 1, b), 2.
+Art. 8 al. 1, b), 3.
+Art. 8 al. 1, b), 4.
+Art. 8 al. 1, i), 2.
+Art. 8 al. 1, i), 3.
+Art. 9 al. 1, f), 1.
+Art. 9 al. 1, g),
+2.2.2.
+Art. 9 al. 1, g),
+2.3.2.
+Art. 9 al. 1, g),
+2.3.3.
+Art. 12 al. 3
+Art. 15 al. 2
+Art. 15 al. 3
+
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+
+14
+
 Modification
 
 Source publication
+RO/AGS 2018-075
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 première
 version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
 
-RO/AGS 2018-075
+18.11.2020
+
+01.01.2021
+
+modifié
+
+RO/AGS 2020-099
+
+18.11.2020
+
+01.01.2021
+
+modifié
+
+RO/AGS 2020-099
+
+18.11.2020
+18.11.2020
+18.11.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+modifié
+modifié
+modifié
+
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
