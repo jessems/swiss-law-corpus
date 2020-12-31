@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.41"
 title: "LOI sur la protection des mineurs"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/200466/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/211285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22756"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2019 (Actuelle)
-Document généré le : 25.02.2021
+Entrée en vigueur dès le 01.01.2021 (Actuelle)
+Document généré le : 01.01.2022
 
 LOI
 sur la protection des mineurs
@@ -33,7 +33,7 @@ décrète
 [B] Convention du 29.05.1993 sur la protection des enfants et la coopération en matière d'adoption
 
 internationale (RS 0.211.221.311)
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 [D] Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des fins d'entretien et en
 
 vue d'adoption (RS 211.222.338)
@@ -156,7 +156,7 @@ des compétences éducatives des parents, dans le domaine socio-éducatif.
 
 4 Les compétences des autorités de protection de l'enfant et des autorités judiciaires sont réservées.
 
-[G] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[G] Voir l'organigramme de l'Etat de Vaud
 
 Art. 6a
 
@@ -314,7 +314,7 @@ protection de l'enfance, du droit pénal des mineurs et des organismes publics o
 jeunesse.
 3 Un règlement[F] précise la composition et les missions de cette commission.
 
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 [F] Règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection des mineurs (
 
 BLV 850.41.1)
@@ -588,7 +588,7 @@ modalités d'application dans un règlement.
 4 Dans le cadre de ces mandats d'évaluation, l'autorité judiciaire ou l'autorité de protection de l'enfant
 
 peut également charger le service d'entendre le mineur.
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 
 [H] Modifié par l'adaptation terminologique de l'art.2 de la loi modifiante du 29.05.2012
 
@@ -607,7 +607,7 @@ nommément par l'autorité judiciaire ou l'autorité de protection de l'enfant, 
 
 l'exécution de ces mandats.
 
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 22
 
@@ -630,7 +630,7 @@ Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
 3 Les frais découlant des mesures prises en application de l'alinéa 1 sont en principe mis à la charge
 
 des parents. Le Conseil d'Etat fixe les modalités d'application dans un règlement[F] .
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 
 [F] Règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection des mineurs (
 
@@ -647,7 +647,7 @@ trouve, le service peut être chargé d'un mandat de placement et de garde. Il p
 placement du mineur dans une famille ou une institution, au mieux des intérêts du mineur.
 2 Les fratries placées ne doivent pas être séparées sauf cas exceptionnel et dûment justifié.
 
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 24
 
@@ -703,7 +703,7 @@ Désignation du curateur 10
 curatelle éducative, une curatelle de surveillance des relations personnelles ou de représentation en
 application des articles 21, 22 et 24 de la présente loi, elle désigne nommément un collaborateur du
 service chargé de l'exécution de la curatelle[G], sur proposition de ce dernier.
-[G] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[G] Voir l'organigramme de l'Etat de Vaud
 
 Art. 25
 
@@ -812,7 +812,7 @@ signalement simultanément à l'autorité de protection de l'enfant et au servic
 
 enfant semblant avoir besoin d'aide au sens des articles 301 et ss CC[C] est réglée par la loi vaudoise
 d'application du droit fédéral de la protection de l'adulte et de l'enfant (LVPAE)[R] .
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 
 [R] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV
 
@@ -1122,7 +1122,7 @@ Recherche d'origine
 1 Conformément à l'article 268c CC [C] , le service [H] conseille le mineur ou l'adulte qui veut obtenir des
 
 données relatives à l'identité de ses parents biologiques.
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 
 [H] Modifié par l'adaptation terminologique de l'art.2 de la loi modifiante du 29.05.2012
 
@@ -1134,7 +1134,7 @@ Prononcé d'adoption 12
 
 (art. 11, al. 1, ch. 3 CDPJ[V] ).
 
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 [V] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Section III
@@ -1281,7 +1281,7 @@ dépense d'assistance au sens de la législation fédérale et des conventions i
 législation du canton d'origine est réservée dans les cas où celui-ci supporte la totalité des dépenses
 d'assistance
 [H] Modifié par l'adaptation terminologique de l'art.2 de la loi modifiante du 29.05.2012
-[X] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[X] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 50a
 
@@ -1312,7 +1312,7 @@ Modifié par la loi du 24.10.2006 entrée en vigueur le 01.01.2007
 
 19
 
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 [H] Modifié par l'adaptation terminologique de l'art.2 de la loi modifiante du 29.05.2012
 
 Art. 51
@@ -1331,7 +1331,7 @@ Décision de remboursement
 2 La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 LP [X] .
 
 [H] Modifié par l'adaptation terminologique de l'art.2 de la loi modifiante du 29.05.2012
-[X] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[X] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 53
 
@@ -1355,7 +1355,7 @@ Obligation des mineurs
 [H] peut demander à l'autorité de protection de l'enfant d'autoriser un prélèvement sur les biens du
 
 mineur placé, conformément à l'article 320, alinéa 2 CC [C] .
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 
 [H] Modifié par l'adaptation terminologique de l'art.2 de la loi modifiante du 29.05.2012
 
@@ -1371,7 +1371,7 @@ service [H] assume l'entretien du mineur ou du jeune adulte.
 
 ou le jeune adulte.
 
-[C] Code civil suisse du 10.12.1907 (RS 210)
+[C] Code civil suisse du 10 décembre 1907, RS 210
 [H] Modifié par l'adaptation terminologique de l'art.2 de la loi modifiante du 29.05.2012
 
 20
@@ -1396,7 +1396,7 @@ alimentaires (LRAPA)[Y] , le service est compétent pour porter plainte pour vio
 d'entretien au sens de l'article 217 du Code pénal[Z] .
 
 [Y] Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
-[Z] Code pénal suisse du 21.12.1937 (RS 311.0)
+[Z] Code pénal suisse du 21.12.1937, RS 311.0
 
 Titre V
 
@@ -1769,16 +1769,13 @@ contrat de prestations.
 
 Art. 60
 
-Fonds 6, 12
+Fonds 6, 12, 14
 
 1 Le Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée est
 
 un fonds au bilan, géré administrativement par le service.
 
-2 Le Fonds est alimenté principalement par la cinquième partie du montant des taxes perçues par l'Etat
-
-sur les loteries, tombolas et lotos.
-
+2 Le Fonds est alimenté notamment par un versement éventuel de l'Etat et par les dons et legs.
 3 Le Fonds bénéficie d'un règlement qui précise ses modalités de financement et d'utilisation.
 
 Titre VI
@@ -1804,6 +1801,7 @@ service, conformément à la loi sur la procédure administrative[AB].
 
 Modifié par la loi du 01.03.2016 entrée en vigueur le 01.07.2016
 Modifié par la loi du 02.06.2009 entrée en vigueur le 01.01.2010
+14 Modifié par la loi du 26.01.2021 entrée en vigueur le 01.01.2021
 3
 Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
 5
