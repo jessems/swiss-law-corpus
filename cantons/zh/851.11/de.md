@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/119692/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 1
 
@@ -132,7 +132,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 3
 
@@ -162,8 +162,8 @@ Soziales
 Existenzminimum
 
 § 17. 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
-der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) vom
-April 2005 (4. überarbeitete Ausgabe) in der ab 1. Januar 2020 geltenden Fassung (einschliesslich der ab diesem Datum geltenden Teuerungsanpassung für den Grundbedarf für den Lebensunterhalt)*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.22
+der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in
+der ab 1. Januar 2021 geltenden Fassung*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.22
 2 Soweit in Abs. 1 nichts anderes geregelt wird, gelangt die in den
 SKOS-Richtlinien vorgesehene Teuerungsanpassung nicht zur Anwendung.
 3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung
@@ -218,7 +218,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 5
 
@@ -310,7 +310,7 @@ zuständige Behörde geltend gemacht.
 die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
 Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
 Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 7
 
@@ -403,7 +403,7 @@ c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. N
 d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
 1978.
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 9
 
@@ -456,6 +456,10 @@ Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätesten
 Die Gemeinden wenden die Teuerungsanpassung spätestens nach
 vier Monaten nach Inkrafttreten der Verordnungsänderung an.
 
+Übergangsbestimmungen zur Änderung vom 23. September 2020
+(OS 75, 544)
+Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätestens ab dem 1. Mai 2021 an.
+
 1
 
 OS 48, 255.
@@ -470,7 +474,19 @@ LS 131.1.
 9 Fassung gemäss RRB vom 11. Februar 1998 (OS 54, 494). In Kraft seit 1. Januar 1998.
 10 Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April
 2005.
-11 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
+2
+
+1. 1. 21 - 111
+
+11
+
+851.11
+
+11
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
+Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
 12 Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
@@ -484,19 +500,7 @@ seit 1. Juli 2010.
 seit 1. Juli 2010.
 17 Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft
 seit 1. August 2011.
-2
-
-1. 1. 20 - 107
-
-11
-
-851.11
-
-18
-
-Verordnung zum Sozialhilfegesetz (SHV)
-
-Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In
+18 Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In
 Kraft seit 1. Januar 2012.
 19 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886).
 In Kraft seit 1. Januar 2012.
@@ -504,7 +508,7 @@ In Kraft seit 1. Januar 2012.
 In Kraft seit 1. Januar 2013.
 21 Fassung gemäss RRB vom 4. Dezember 2012 (OS 68, 96; ABl 2012-12-14). In
 Kraft seit 1. April 2013.
-22 Fassung gemäss RRB vom 17. April 2019 (OS 74, 386; ABl 2019-04-26). In Kraft
-seit 1. Januar 2020.
+22 Fassung gemäss RRB vom 23. September 2020 (OS 75, 544; ABl 2020-10-02). In
+Kraft seit 1. Januar 2021.
 
 12
