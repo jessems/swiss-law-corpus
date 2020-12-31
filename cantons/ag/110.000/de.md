@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2019-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/2720/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/2904/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.07.2019)
+Vom 25.06.1980 (Stand 01.01.2021)
 
 Das Aargauer Volk,
 
@@ -419,7 +419,7 @@ gibt sich nachstehende Verfassung:
 
 ###### § 55<sup>bis</sup> \* f<sup>bis</sup>) Lotterien
 
-<sup>1</sup> Der Kanton regelt durch Gesetz die Ausgabe und die Durchführung von Lotterien zu gemeinnützigen oder wohltätigen Zwecken. Er kann nichtstaatliche Lotterien zu gemeinnützigen oder wohltätigen Zwecken zulassen.
+<sup>1</sup> … \*
 
 ###### § 56 g) Obligatorische Versicherungen
 
@@ -1209,6 +1209,7 @@ Bd. 10 S. 561
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. d) | aufgehoben | 2012/4-02 |
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. e) | aufgehoben | 2012/4-02 |
 | 28.08.2018 | 01.07.2019 | § 59 Abs. 3 | eingefügt | 2019/3-02 |
+| 30.06.2020 | 01.01.2021 | § 55<sup>bis</sup> Abs. 1 | aufgehoben | 2020/15-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1237,6 +1238,7 @@ Bd. 10 S. 561
 | § 54 Abs. 2 | 23.06.1998 | 01.09.1999 | eingefügt | 1999 S. 165 |
 | § 55 Abs. 1, lit. g) | 19.06.2011 | 23.09.2012 | eingefügt | 2012/7-07 |
 | § 55<sup>bis</sup> | 20.06.2000 | 01.07.2002 | eingefügt | 2002 S. 140 |
+| § 55<sup>bis</sup> Abs. 1 | 30.06.2020 | 01.01.2021 | aufgehoben | 2020/15-04 |
 | § 59 Abs. 1 | 26.03.1991 | 10.10.1991 | geändert | Bd. 13 S. 621 |
 | § 59 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-02 |
 | § 59 Abs. 3 | 28.08.2018 | 01.07.2019 | eingefügt | 2019/3-02 |
