@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.41"
 title: "Regierungsbeschluss über die Spitalliste Akutsomatik"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188257/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/201871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17284"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Akutsomatik
-vom 20. Juni 2017 (Stand 1. Januar 2020)
+vom 20. Juni 2017 (Stand 1. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -51,100 +51,129 @@ Bestimmung
 Erlass
 Anhang 1
 Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 2
 
 Änderungstyp
 Grunderlass
 Inhalt geändert
+Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Name und Inhalt geändert
+
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 2
 
 nGS-Fundstelle
 2018-008
 2019-008
-2019-023
-2019-054
-2019-079
-2020-014
 2019-023
 
 Erlassdatum
 20.06.2017
 11.09.2018
 18.12.2018
-19.03.2019
-20.08.2019
-31.03.2020
-18.12.2018
 
 Vollzugsbeginn
 01.07.2017
 01.01.2019
 01.01.2019
-01.04.2019
-01.07.2019
-01.01.2020
-01.01.2019
 
-Änderungstyp
-Grunderlass
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-nGS-Fundstelle
-2018-008
-2019-008
-2019-023
-2019-023
 2019-054
 2019-079
 2020-014
+2021-023
+2019-023
+2021-023
+
+19.03.2019
+20.08.2019
+31.03.2020
+15.12.2020
+18.12.2018
+15.12.2020
+
+01.04.2019
+01.07.2019
+01.01.2020
+01.01.2021
+01.01.2019
+01.01.2021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 20.06.2017
 11.09.2018
 18.12.2018
-18.12.2018
-19.03.2019
-20.08.2019
-31.03.2020
-
-2
 
 Vollzugsbeginn
 01.07.2017
 01.01.2019
 01.01.2019
-01.01.2019
-01.04.2019
-01.07.2019
-01.01.2020
 
 Bestimmung
 Erlass
 Anhang 1
 Anhang 1
+
+18.12.2018
+19.03.2019
+20.08.2019
+31.03.2020
+15.12.2020
+15.12.2020
+
+01.01.2019
+01.04.2019
+01.07.2019
+01.01.2020
+01.01.2021
+01.01.2021
+
 Anhang 2
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
+
+2
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+
+nGS-Fundstelle
+2018-008
+2019-008
+2019-023
+2019-023
+2019-054
+2019-079
+2020-014
+2021-023
+2021-023
 
 1
 
-Fassung gemäss V. Nachtrag vom 31. März 2020, nGS 2020-014.
+Dermatologische Onkologie
 
-Hals-NasenOhren
+Schwere Hauterkrankungen
+
+Wundpatienten
 
 Hals-Nasen-Ohren (HNO-Chirurgie)
 
@@ -155,6 +184,12 @@ Tumorchirurgie)
 
 Erweiterte Nasenchirurgie mit Nebenhöhlen
 
+DER1.1
+
+DER1.2
+
+DER2
+
 HNO1
 
 HNO1.1
@@ -162,6 +197,8 @@ HNO1.1
 HNO1.1.1
 
 HNO1.2
+
+Fassung gemäss VI. Nachtrag vom 15. Dezember 2020, nGS 2021-023.
 
 Cochlea Implantate (IVHSM)
 
@@ -188,35 +225,38 @@ Stapesoperationen)
 Erweiterte Ohrchirurgie mit Innenohr und/
 oder Duraeröffnung
 
-Wundpatienten
+Dermatologie (inkl. Geschlechtskrankheiten)
+
+DER1
+u)
+
+Spitalregion Rheintal
+Werdenberg Sarganserland
 
 HNO1.2.1
 
-Schwere Hauterkrankungen
-
-Dermatologische Onkologie
-
-DER1.1
-
-DER2
-
-Dermatologie (inkl. Geschlechtskrankheiten)
-
-DER1.2
-
 Basispaket für elektive Leistungserbringer
-
-DER1
-
-Basispaket Chirurgie und Innere Medizin
-
-BP
 
 BPE
 
+Spitalregion Fürstenland
+Toggenburg
+t)
+
+u)
+
+Hirslanden Klinik
+Stephanshorn
+
+Hals-NasenOhren
+
 Bezeichnung
 
+Basispaket Chirurgie und Innere Medizin
+
 Kürzel
+
+BP
 
 j)
 
@@ -233,6 +273,9 @@ Leistungsbereich
 Anhang 11
 
 Spitalliste Akutsomatik für den Kanton St.Gallen
+Hôpitaux Universitaires
+de Genève
+
 Kantonsspital Graubünden
 
 Inselspital
@@ -247,86 +290,72 @@ Zürich
 Hirslanden Klinik am
 Rosenberg
 
+Geburtshaus St.Gallen GmbH
+
 Rosenklinik
 
 Thurklinik
-
-Hirslanden Klinik
-Stephanshorn
 
 Geriatrische Klinik h)
 
 Ostschweizer Kinderspital
 
-Spitalregion Fürstenland
-Toggenburg
-
 Spital Linth
 
-Spitalregion Rheintal
-Werdenberg Sarganserland
-
 Kantonsspital St.Gallen
-
-Geburtshaus St.Gallen GmbH r)
-
-Hôpitaux Universitaires
-de Genève
-
-NCH1.1
-
-Epileptologie: Komplex-Diagnostik mit
-Intensivmonitoring (IVHSM)
-
-Zerebrovaskuläre Störungen
-
-NEU3
-
-Epileptologie: Komplex-Behandlung
-
-Primäre Neubildung des Zentralnervensystems (ohne Palliativpatienten)
-
-NEU2.1
-
-NEU4.2
-
-Sekundäre bösartige Neubildung des
-Nervensystems
-
-NEU2
-
-NEU4.1
-
-Neurologie
-
-NEU1
-
-Epileptologie: Komplex-Diagnostik
-
-Periphere Neurochirurgie
-
-NCH3
-
-NEU4
-
-Primäre und sekundäre intramedulläre
-Raumforderungen (IVHSM)
-
-NCH2.1
-
-NEU3.1
-
-Spinale Neurochirurgie
-
-NCH2
-
-Zerebrovaskuläre Störungen im
-Stroke Center (IVHSM)
 
 Stereotaktische funktionelle Neurochirurgie
 (IVHSM)
 
+Spinale Neurochirurgie
+
+Primäre und sekundäre intramedulläre
+Raumforderungen (IVHSM)
+
+Periphere Neurochirurgie
+
+Neurologie
+
+Sekundäre bösartige Neubildung des
+Nervensystems
+
+Primäre Neubildung des Zentralnervensystems (ohne Palliativpatienten)
+
+Zerebrovaskuläre Störungen
+
+Zerebrovaskuläre Störungen im
+Stroke Center (IVHSM)
+
+Epileptologie: Komplex-Diagnostik
+
+Epileptologie: Komplex-Behandlung
+
+Epileptologie: Komplex-Diagnostik mit
+Intensivmonitoring (IVHSM)
+
 NCH1.1.2
+
+NCH2
+
+NCH2.1
+
+NCH3
+
+NEU1
+
+NEU2
+
+NEU2.1
+
+NEU3
+
+NEU3.1
+
+NEU4
+
+NEU4.1
+
+NEU4.2
 
 k)
 
@@ -337,7 +366,7 @@ Neurologie
 
 Spezialisierte Neurochirurgie
 
-NCH1
+NCH1.1
 
 Behandlungen von vaskulären Erkrankungen
 NCH1.1.1 des ZNS ohne die komplexen vaskulären
@@ -352,6 +381,7 @@ Kraniale Neurochirurgie
 
 Kürzel
 
+NCH1
 i)
 
 Universitätsspital Zürich
@@ -361,6 +391,9 @@ Neurochirurgie
 Leistungsbereich
 
 331.41
+
+Hôpitaux Universitaires
+de Genève
 
 Kantonsspital Graubünden
 
@@ -375,6 +408,8 @@ Zürich
 
 Hirslanden Klinik am
 Rosenberg
+
+Geburtshaus St.Gallen GmbH
 
 Rosenklinik
 
@@ -394,11 +429,6 @@ Spital Linth
 
 Kantonsspital St.Gallen
 
-Geburtshaus St.Gallen GmbH r)
-
-Hôpitaux Universitaires
-de Genève
-
 Orbita, Lider, Tränenwege
 
 Spezialisierte Vordersegmentchirurgie
@@ -406,8 +436,6 @@ Spezialisierte Vordersegmentchirurgie
 Katarakt
 
 Glaskörper/Netzhautprobleme
-
-AUG1.1
 
 AUG1.2
 
@@ -424,35 +452,36 @@ Spezialisierte Bariatrische Chirurgie
 
 Tiefe Rektumeingriffe (IVHSM)
 
-VIS1.4.1
-
 VIS1.5
 
 Grosse Lebereingriffe (IVHSM)
 
 VIS1.2
 
-VIS1.4
+VIS1.4.1
 
 Grosse Pankreaseingriffe (IVHSM)
 
 VIS1.1
 
-Oesophaguschirurgie (IVHSM)
+VIS1.4
 
 Viszeralchirurgie
 
 VIS1
 
-VIS1.3
+Oesophaguschirurgie (IVHSM)
 
 Spezialisierte Gastroenterologie
 
 GAE1.1
 
-g)
+VIS1.3
 
-n)
+Gastroenterologie
+
+GAE1
+g)
 
 n)
 
@@ -470,13 +499,10 @@ m)
 
 Ostschweizer Kinderspital
 
-Viszeral
-chirurgie
+Viszeralchirurgie
 
 Gastroenterologie
 
-GAE1
-
 n)
 
 n)
@@ -493,18 +519,14 @@ n)
 
 n)
 
-n)
-
-Spital Linth
 n)
 
 Spitalregion Fürstenland
 Toggenburg
 
-Gastroenterologie
+n)
 
-Spitalregion Rheintal
-Werdenberg Sarganserland
+Spital Linth
 n)
 
 n)
@@ -526,7 +548,11 @@ Endokrinologie
 
 Strabologie
 
-AUG1
+AUG1.1
+
+Spitalregion Rheintal
+Werdenberg Sarganserland
+n)
 
 n)
 
@@ -550,6 +576,8 @@ Ophthalmologie
 
 Kürzel
 
+AUG1
+
 n)
 
 n)
@@ -570,6 +598,9 @@ Leistungsbereich
 
 331.41
 
+Hôpitaux Universitaires
+de Genève
+
 Kantonsspital Graubünden
 
 Inselspital
@@ -586,14 +617,11 @@ Universitätsspital Zürich
 Hirslanden Klinik am
 Rosenberg
 
+Geburtshaus St.Gallen GmbH
+
 Geriatrische Klinik h)
 
 Kantonsspital St.Gallen
-
-Geburtshaus St.Gallen GmbH r)
-
-Hôpitaux Universitaires
-de Genève
 
 Herz
 
@@ -615,12 +643,6 @@ Gefässchirurgie periphere Gefässe
 Interventionen und Gefässchirurgie
 intraabdominale Gefässe
 
-Interventionen periphere Gefässe (arteriell)
-
-Gefässchirurgie Carotis
-
-HAE1
-
 HAE1.1
 
 HAE2
@@ -633,9 +655,18 @@ HAE5
 
 GEFA
 
-ANG1
+Interventionen Carotis und extrakranielle
+Gefässe
+Gefässchirurgie intrakranielle Gefässe
+(elektive Eingriffe, exkl. Stroke)
+Interventionen intrakranielle Gefässe
+(elektive Eingriffe, exkl. Stroke)
+Interventionelle Radiologie (bei Gefässen
+nur Diagnostik)
 
 GEF3
+
+ANG3
 
 Einfache Herzchirurgie
 
@@ -661,16 +692,11 @@ ANG4
 
 GEF4
 
-Interventionen Carotis und extrakranielle
-Gefässe
-Gefässchirurgie intrakranielle Gefässe
-(elektive Eingriffe, exkl. Stroke)
-Interventionen intrakranielle Gefässe
-(elektive Eingriffe, exkl. Stroke)
-Interventionelle Radiologie (bei Gefässen
-nur Diagnostik)
+Interventionen periphere Gefässe (arteriell)
 
-ANG3
+Gefässchirurgie Carotis
+
+ANG1
 
 GEF1
 
@@ -680,6 +706,8 @@ Aggressive Lymphome und akute
 Leukämien
 
 Kürzel
+
+HAE1
 
 c)
 
@@ -696,6 +724,9 @@ Leistungsbereich
 
 331.41
 
+Hôpitaux Universitaires
+de Genève
+
 Kantonsspital Graubünden
 
 Inselspital
@@ -711,6 +742,8 @@ Universitätsspital Zürich
 
 Hirslanden Klinik am
 Rosenberg
+
+Geburtshaus St.Gallen GmbH
 
 Rosenklinik
 
@@ -730,11 +763,6 @@ Spital Linth
 
 Kantonsspital St.Gallen
 
-Geburtshaus St.Gallen GmbH r)
-
-Hôpitaux Universitaires
-de Genève
-
 Urologie
 
 Nephrologie
@@ -744,8 +772,6 @@ Offene Eingriffe an der Aortenklappe
 Offene Eingriffe an der Mitralklappe
 
 Kardiologie (inkl. Schrittmacher)
-
-HER1.1.3
 
 HER1.1.4
 
@@ -819,6 +845,8 @@ thorakalen Aorta
 
 Kürzel
 
+HER1.1.3
+
 a)
 
 a)
@@ -831,6 +859,9 @@ Herz
 Leistungsbereich
 
 331.41
+
+Hôpitaux Universitaires
+de Genève
 
 Kantonsspital Graubünden
 
@@ -848,6 +879,8 @@ Universitätsspital Zürich
 Hirslanden Klinik am
 Rosenberg
 
+Geburtshaus St.Gallen GmbH
+
 Rosenklinik
 
 Thurklinik
@@ -864,17 +897,14 @@ Werdenberg Sarganserland
 
 Kantonsspital St.Gallen
 
-Geburtshaus St.Gallen GmbH r)
-
-Hôpitaux Universitaires
-de Genève
-
 Bewegungsapparat
 chirurgisch
 
 Transplantationen
 
 Thoraxchirurgie
+
+Pneumologie mit spez. Beatmungstherapie
 
 Handchirurgie
 
@@ -941,14 +971,9 @@ PNE1.3
 Abklärung zur oder Status nach
 Lungentransplantation
 
-b)
-
 Spitalregion Rheintal
 Werdenberg Sarganserland
-
-Pneumologie mit spez. Beatmungstherapie
-
-PNE1
+b)
 
 a)
 
@@ -961,6 +986,9 @@ Bezeichnung
 Pneumologie
 
 Kürzel
+
+PNE1
+
 a)
 
 Spitalregion Fürstenland
@@ -971,6 +999,9 @@ Pneumologie PNE1.2
 Leistungsbereich
 
 331.41
+
+Hôpitaux Universitaires
+de Genève
 
 Kantonsspital Graubünden
 
@@ -988,6 +1019,8 @@ Universitätsspital Zürich
 Hirslanden Klinik am
 Rosenberg
 
+Geburtshaus St.Gallen GmbH
+
 Rosenklinik
 
 Thurklinik
@@ -1001,13 +1034,6 @@ Ostschweizer Kinderspital
 
 Kantonsspital St.Gallen
 
-Geburtshaus St.Gallen GmbH r)
-
-Hôpitaux Universitaires
-de Genève
-
-Gynäkologie
-
 Rheumatologie
 
 Bewegungsapparat
@@ -1015,12 +1041,23 @@ chirurgisch
 
 Leistungsbereich
 
+Arthroskopie des Knies
+
+Rekonstruktion obere Extremität
+
+Rekonstruktion untere Extremität
+
 Erstprothese Hüfte
 
-Erstprothese Knie
+BEW5
 
-Wechseloperationen Hüft- und
-Knieprothesen
+BEW6
+
+BEW7
+
+BEW7.1
+
+Erstprothese Knie
 
 Wirbelsäulenchirurgie
 
@@ -1036,18 +1073,6 @@ Rheumatologie
 
 Interdisziplinäre Rheumatologie
 
-Gynäkologie
-
-Maligne Neoplasien der Vulva und Vagina
-
-BEW7
-
-BEW7.1
-
-BEW7.2
-
-BEW7.3
-
 BEW8
 
 BEW8.1
@@ -1062,29 +1087,11 @@ RHE1
 
 RHE2
 
-GYN1
+BEW7.2.1 Wechseloperationen Knieprothesen
 
-GYN1.1
+BEW7.2
 
-Gynäkologische Tumore
-
-Rekonstruktion untere Extremität
-
-BEW6
-
-GYNT
-
-Rekonstruktion obere Extremität
-
-BEW5
-
-Maligne Neoplasien des Ovars
-
-Arthroskopie des Knies
-
-BEW4
-
-GYN1.4
+BEW7.1.1 Wechseloperationen Hüftprothesen
 
 Bezeichnung
 
@@ -1093,7 +1100,12 @@ Ellbogens
 
 Kürzel
 
+BEW4
+
 331.41
+
+Hôpitaux Universitaires
+de Genève
 
 Kantonsspital Graubünden
 
@@ -1110,6 +1122,8 @@ Universitätsspital Zürich
 
 Hirslanden Klinik am
 Rosenberg
+
+Geburtshaus St.Gallen GmbH
 
 Rosenklinik
 
@@ -1132,68 +1146,42 @@ Werdenberg Sarganserland
 
 Kantonsspital St.Gallen
 
-Geburtshaus St.Gallen GmbH r)
-
-Hôpitaux Universitaires
-de Genève
-
-Grundversorgung Geburtshilfe
-(ab 34. SSW und >= 2000 g)
-
-Geburtshilfe (ab 32. SSW und >= 1250 g)
-
-Spezialisierte Geburtshilfe
-
-GEB1
-
-GEB1.1
-
-GEB1.1.1
-
-NEO1
-
-Schwere
-Verletzungen
-
-(Radio-)
-Onkologie
-
-Ausgedehnte Verbrennungen (IVHSM)
-
-UNF2
-
-Unfallchirurgie (Polytrauma)
-
-UNF1
-
-Spezialisierte Unfallchirurgie (Schädel-HirnTrauma)
-
-Nuklearmedizin
-
-UNF1.1
-
-Radio-Onkologie
-
-Onkologie
-
-ONK1
-
-NUK1
-
-Hochspezialisierte Neonatologie
-(GA < 28 0/7 SSW und GG < 1000 g)
-
-NEO1.1.1.1
-
-RAO1
+w)
+w)
+w)
 
 Spezialisierte Neonatologie
 (ab GA 28 0/7 SSW und GG 1000 g)
 
+Hochspezialisierte Neonatologie
+NEO1.1.1.1
+(GA < 28 0/7 SSW und GG < 1000 g)
+
+NEO1
+
+NEOG
+
 NEO1.1.1
+
+w)
+
+w)
+
+w)
 
 Neonatologie
 (ab GA 32 0/7 SSW und GG 1250 g)
+
+Kantonsspital St.Gallen
+w)
+
+Spitalregion Rheintal
+Werdenberg Sarganserland
+
+Spezialisierte Geburtshilfe
+
+Spitalregion Fürstenland
+Toggenburg
 
 Grundversorgung Neugeborene
 Geburtshaus
@@ -1201,24 +1189,46 @@ Geburtshaus
 Grundversorgung Neugeborene
 (ab GA 34 0/7 SSW und GG 2000 g)
 
+Ostschweizer Kinderspital
+
+GEB1.1.1
+
+Geriatrische Klinik h)
+
+Geburtshilfe (ab 32. SSW und >= 1250 g)
+
+Hirslanden Klinik
+Stephanshorn
+
+GEB1.1
+
+Thurklinik
+
+Grundversorgung Geburtshilfe
+(ab 34. SSW und >= 2000 g)
+
+Rosenklinik
+
 Geburtshäuser (ab 37. SSW)
+
+Geburtshaus St.Gallen GmbH
+
+GEB1
+
+Hirslanden Klinik am
+Rosenberg
 
 GEBH
 
-NEOG
+Universitätsspital Zürich
 
 Eingriffe im Zusammenhang mit
 Transsexualität
 
-GYN2
+Universitätskinderspital
+Zürich
 
 PLC1
-
-Bezeichnung
-
-Anerkanntes zertifiziertes Brustzentrum
-
-Kürzel
 
 Neugeborene NEO1.1
 
@@ -1226,131 +1236,172 @@ Geburtshilfe
 
 Gynäkologie
 
+Klinik Hirslanden Zürich p)
+
+Gynäkologische Tumore
+
+Klinik Lengg
+
+Anerkanntes zertifiziertes Brustzentrum
+
+Maligne Neoplasien des Ovars
+
+GYN1.4
+
+Inselspital
+
+GYN2
+
+Maligne Neoplasien der Vulva und Vagina
+
+GYN1.1
+
+v)
+
+Kantonsspital Graubünden
+
+GYNT
+
+Bezeichnung
+
+Gynäkologie
+
+Kürzel
+
+GYN1
+
+Spital Linth
+
+Gynäkologie
+
 Leistungsbereich
 
 331.41
 
-Kantonsspital Graubünden
-
-Inselspital
-
-Klinik Lengg
-
-Klinik Hirslanden Zürich p)
-
-Universitätskinderspital
-Zürich
-
-Universitätsspital Zürich
-
-Hirslanden Klinik am
-Rosenberg
-
-Rosenklinik
-
-Thurklinik
-
-Hirslanden Klinik
-Stephanshorn
-
-Geriatrische Klinik h)
-
-Ostschweizer Kinderspital
-
-Spitalregion Fürstenland
-Toggenburg
-
-Spital Linth
-
-Spitalregion Rheintal
-Werdenberg Sarganserland
-
-Kantonsspital St.Gallen
-
-Geburtshaus St.Gallen GmbH r)
-
 Hôpitaux Universitaires
 de Genève
-
-e)
-
-Kantonsspital Graubünden
-
-e)
-
-331.41
-
-Inselspital
-Klinik Lengg
-
-s)
-
-d)
-
-Universitätskinderspital
-Zürich
-
-d)
-
-Klinik Hirslanden Zürich p)
-
-Universitätsspital Zürich
-Hirslanden Klinik am
-Rosenberg
-Rosenklinik
-Thurklinik
-Hirslanden Klinik
-Stephanshorn
-Geriatrische Klinik h)
-Ostschweizer Kinderspital
-Spitalregion Fürstenland
-Toggenburg
-Spital Linth
-Spitalregion Rheintal
-Werdenberg Sarganserland
-f)
-
-Kantonsspital St.Gallen
-Geburtshaus St.Gallen GmbH r)
-
-Basis-Kinderchirurgie/-medizin
 
 Akutgeriatrie Kompetenzzentrum
 
 Palliative Care Kompetenzzentrum
 
-KINBM
-
-GER
+Sonderisolierstation
 
 PAL
 
-Sonderisolierstation
+ISO
 
 Kinderchirurgie
+
 KINC
 
-SonderisolierISO
-station
+GER
 
 Kindermedizin
+
 KINM
 
-Querschnittsbereiche
+f)
+
+Kantonsspital St.Gallen
+
+Basis-Kinderchirurgie/-medizin
+
+Bewachungsstation
+
+BES
+
+Universitätsspital Zürich
+s)
+
+d)
+
+d)
+
+Universitätskinderspital
+Zürich
+
+KINBM
+
+Ausgedehnte Verbrennungen (IVHSM)
+
+UNF2
+
+Unfallchirurgie (Polytrauma)
+
+Spezialisierte Unfallchirurgie (Schädel-HirnTrauma)
+
+Nuklearmedizin
+
+NUK1
+
+UNF1
+
+UNF1.1
+
+Radio-Onkologie
+
+RAO1
 
 Bezeichnung
 
-Bewachungsstation
-BES
-
-Leistungsbereich
+Onkologie
 
 Kürzel
 
-s)
+ONK1
+
+e)
+
+e)
+
+Kantonsspital Graubünden
+
+Querschnittsbereiche
+
+Schwere
+Verletzungen
+
+(Radio-)
+Onkologie
+
+Leistungsbereich
 
 Hôpitaux Universitaires
 de Genève
+s)
+
+331.41
+
+Inselspital
+
+Klinik Lengg
+
+Klinik Hirslanden Zürich p)
+
+Hirslanden Klinik am
+Rosenberg
+
+Geburtshaus St.Gallen GmbH
+
+Rosenklinik
+
+Thurklinik
+
+Hirslanden Klinik
+Stephanshorn
+
+Geriatrische Klinik h)
+
+Ostschweizer Kinderspital
+
+Spitalregion Fürstenland
+Toggenburg
+
+Spital Linth
+
+Spitalregion Rheintal
+Werdenberg Sarganserland
 
 331.41
 Die kantonale Spitalliste steht im Bereich der hochspezialisierten Medizin unter dem Vorbehalt abweichender vollstreckbarer Zuteilungsentscheide durch die Interkantonale Vereinbarung über die hochspezialisierte Medizin (sGS 326.311; abgekürzt IVHSM). Für die
@@ -1358,7 +1409,7 @@ IVHSM-Leistungsaufträge gelten spezifische Qualitätsauflagen. Die IVHSM-Entsch
 sind auf der Homepage der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) aufgeschaltet: http://www.gdk-cds.ch/index.php?id=903.
 
 Legende zur Tabelle
-Leistungsauftrag gültig bis Ende 2020
+Leistungsauftrag gültig bis Ende 2018
 Leistungsauftrag gültig bis Mitte 2022
 a)	Leistungsauftrag beschränkt auf Fälle, die keine Intensivpflegestation benötigen. Eine temporäre Beatmung durch die
 Überwachungsstation muss gewährleistet werden können.
@@ -1376,19 +1427,26 @@ g)	Beschränkt auf ERCP und Endosonographie sowie auf Fälle, die keine IPS ben
 die IMC muss gewährleistet werden können.
 h)
 Die Geriatrische Klinik ist zugelassen für die internmedizinische und geriatrische Behandlung in der Akut- und (Früh-)Reha­
-biliationsphase von betagten, zumeist multimorbiden Patientinnen und Patienten in allen Leistungsgruppenbereichen
+bilitationsphase von betagten, zumeist multimorbiden Patientinnen und Patienten in allen Leistungsgruppenbereichen.
 i)	Beschränkt auf stereotaktische Radiochirurgie. Leistungsauftrag erlischt, sobald die Leistungszuteilung für die Leistungsgruppe NCH1.1.2 «Stereotaktische funktionelle Neurochirurgie (IVHSM)» durch das HSM-Beschlussorgan erfolgt ist.
 j)	Beschränkt auf die mikrographische Chirurgie
 k)	Einschliesslich Führung einer Stroke Unit
 m)	Ausgenommen Eingriffe der komplexen Leberchirurgie bei Kindern gemäss IVHSM-Spitalliste
 n)	Einzelfälle werden übernommen, wenn medizinische Indikation für stationären Aufenthalt vom Kantonsärztlichen Dienst
-bejaht wird
+bejaht wird.
 p)	Befristung des Leistungsauftrags bis Ende 2018 mit Zwischenentscheid des Bundesverwaltungsgerichts vom 28. November 2017 aufgehoben.
-r)
-Leistungsauftrag erlischt am 30. Juni 2019, wenn bis dahin der Betrieb nicht aufgenommen wird.
 s)	Gemäss Empfehlung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)
 vom 24. Mai 2019
+t)	Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung und des Kantons nur für Behandlungen bis
+31. März 2021 möglich
+u)	Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung und des Kantons nur für Behandlungen bis
+30. Juni 2021 möglich
+v)	Erweitert um einfache Eingriffe zur Entfernung gynäkologischer Tumore im Frühstadium gemäss zu entwickelndem Kooperationskonzept zwischen KSSG und Spital Linth, das Patientenpfade und Eingriffe abschliessend definiert. Eingriffe
+bedingen entsprechende Entscheide am KSSG-Tumorboard.
+w)
+Beschränkt auf Frauen und Neugeborene aus dem Wahlkreis Sarganserland
 
+331.41
 Spitalstandorte der innerkantonalen Leistungserbringer
 Kantonsspital St.Gallen
 Spitalregion Rheintal Werdenberg Sarganserland
@@ -1518,15 +1576,16 @@ und gesicherte Implementierung;
 h)	Durchführung von Fortbildungen zu Themen der Infektionsprävention;
 i)	Sicherstellung des Managements (Abklärung und Einleiten von Massnahmen) bei
 Ausbrüchen und Meldung an das Kantonsarztamt.
-Eine interne Kontrolle zu den Arbeiten der Infektionsprävention (Ziele, Um­setzungsgrad,
-Kennzahlen und Ableiten von Massnahmen usw.) erfolgt mittels jährlicher Berichterstattung gegenüber der Geschäftsleitung. Eine externe Überprüfung der Arbeiten der Infek­
-tionsprävention erfolgt alle vier Jahre mit Be­richterstattung zu Handen des Fachpersonals
-der Infektionsprävention und der Geschäftsleitung. Sie sollte idealerweise durch Peers vorgenommen werden. Geeignete Peers sind Expertinnen und Experten im Bereich der
-Infektionspräven­tion, die selber an Institutionen ähnlicher Grösse mit vergleichbaren
-­Patientenkollektiven arbeiten und die Situation der Schweizer Akutspitäler gut kennen.
-Auf Verlangen werden die internen Berichte der Infektionspräventionsverantwortlichen
-an die Geschäftsleitung und die externen Überprüfungen dem Gesundheitsdepartement
-des Kantons St.Gallen zugestellt.
+	
+Eine interne Kontrolle zu den Arbeiten der Infektionsprävention (Ziele, Um­
+setzungsgrad, Kennzahlen und Ableiten von Massnahmen usw.) erfolgt mittels jährlicher Berichterstattung gegenüber der Geschäftsleitung. Eine externe Überprüfung der
+Arbeiten der Infek­tionsprävention erfolgt alle vier Jahre mit Be­richterstattung zu
+Handen des Fachpersonals der Infektionsprävention und der Geschäftsleitung. Sie
+sollte idealerweise durch Peers vorgenommen werden. Geeignete Peers sind Expertinnen und Experten im Bereich der Infektionspräven­tion, die selber an Institutionen
+ähnlicher Grösse mit vergleichbaren ­Patientenkollektiven arbeiten und die Situation
+der Schweizer Akutspitäler gut kennen. Auf Verlangen werden die internen Berichte
+der Infektionspräventionsverantwortlichen an die Geschäftsleitung und die externen
+Überprüfungen dem Gesundheitsdepartement des Kantons St.Gallen zugestellt.
 22.	Das Listenspital verwendet für die Qualitätsberichterstattung die H+-Qualitätsberichtsvorlage.
 23.	Im Einzelfall ist bei Klagen in Bezug auf die medizinische Qualität der Kantonsärztliche Dienst berechtigt, entsprechende Abklärungen/Untersuchungen durchzuführen.
 Dabei müssen ihm alle erforderlichen Unterlagen/Daten zur Verfügung gestellt werden. Der Kantonsärztliche Dienst kann unangemeldete Kontrollbesuche durchführen.
@@ -1536,14 +1595,36 @@ Lage sein, seinen Betrieb in einer Strom-Mangellage für wenigstens 2 Wochen zu
 80 Prozent zu gewährleisten, wobei der Dieselnachschub vertraglich gesichert sein
 muss. Für Spitalunternehmen mit Basispaket elektiv reduziert sich die sicherzustellende Betriebszeit bei Strom-Mangellage auf 5 Tage.
 25.	Das Listenspital muss Vorkehrungen getroffen haben für einen funktionierenden ITBetrieb im Spital während einer Strom-Mangellage.
-26.	Das Listenspital muss über ausreichend Lagermengen an Medikamenten und sonstigen Materialien verfügen, sodass es während wenigstens 14 Tagen autonom seinen
-Betrieb aufrechterhalten kann (kein Medikamentennachschub).
-27.	Das Spitalunternehmen muss über Mindestvorräte an Masken und Handschuhen sowie Überschürzen verfügen. Der Mindestvorrat ist definiert als Bedarf der jeweiligen
-Spitalunternehmung an diesen Utensilien für einen Monat im Regelbetrieb.
-28.	Die Listenspitäler mit Basispaket verfügen gemäss kantonalem Pandemieplan Kanton
-St.Gallen (Version Mai 2016) über je eigene innerbetriebliche Pandemiepläne.
+26.5	…
+
+5	Aufgehoben durch VI. Nachtrag vom 15. Dezember 2020, nGS 2021-023.
 
 331.41
+27.6	Das Spitalunternehmen muss über Mindestvorräte an Schutzmasken, Handschuhen,
+Überschürzen, Desinfektionsmitteln und Medikamenten gemäss nachfolgender Auflistung verfügen. Der Mindestvorrat ist definiert als Bedarf der jeweiligen Spitalunternehmung an diesen Utensilien für einen Monat im Regelbetrieb.
+Mindestvorrat
+Schutzmasken
+
+Vorrat für viereinhalb Monate im Regelbetrieb
+
+Handschuhe
+
+Vorrat für drei Monate im Regelbetrieb
+
+Überschürzen
+
+Vorrat für drei Monate im Regelbetrieb
+
+Desinfektionsmittel
+
+Vorrat für drei Monate im Regelbetrieb
+
+Medikamente
+
+Aufrechterhaltung eines autonomen Betriebs während mindestens einem Monat (d.h. ohne Medikamenten­nachschub)
+
+28.	Die Listenspitäler mit Basispaket verfügen gemäss kantonalem Pandemieplan Kanton
+St.Gallen (Version Mai 2016) über je eigene innerbetriebliche Pandemiepläne.
 Rechnungslegung, Datenlieferung, Controlling und Aufsicht
 29.	Das Listenspital stellt dem Gesundheitsdepartement nach dessen Vorgaben die für eine
 optimale Umsetzung des KVG und der kantonalen Vorgaben im Bereich der Spitalplanung und -finanzierung sowie der Rechnungskontrolle nötigen Daten zu.
@@ -1556,6 +1637,10 @@ die Durchführung der Kodierrevision unter SwissDRG».
 32.	Die Resultate der Kodierrevision werden in einem Bericht festgehalten. Der Leistungserbringer stellt dem Gesundheitsdepartement ein Exemplar dieses Berichts jährlich zu.
 Das Listenspital ist verpflichtet, die für die Weiterentwicklung der Tarifstruktur notwen33.	
 digen Leistungs- und Kostendaten an die SwissDRG AG zu liefern (Netzwerkspital).
+
+6	Geändert durch VI. Nachtrag vom 15. Dezember 2020, nGS 2021-023.
+
+331.41
 34.	Das Listenspital verfügt bis spätestens Ende des Jahres 2018 über die REKOLE-Zertifizierung von H+ Die Spitäler der Schweiz. Zusätzlich muss die Jahresrechnung des
 Listenspitals spätestens ab dem Jahr 2019 dem Rechnungslegungsstandard Swiss
 GAAP FER entsprechen.
@@ -1568,8 +1653,6 @@ Unterassistenzarztstellen vergütet.
 Ausserkantonale Leistungserbringer
 37.	Für ausserkantonale Leistungserbringer gelten bezogen auf den erhaltenen Leistungsauftrag die gleichen Vorgaben und Sanktionen wie für innerkantonale Leistungserbringer. Ausgenommen davon sind Vorgaben betreffend die Aus-, Weiter- und Fortbildung
 von Fachleuten in den Berufen des Gesundheitswesens.
-
-331.41
 38.	Ausserkantonale Leistungserbringer haben das Gesundheitsdepartement über den
 Abschluss von Tarifverträgen und über allfällige Tariffestsetzungsbegehren zeitgleich
 wie die Regierung des Standortkantons zu informieren.
