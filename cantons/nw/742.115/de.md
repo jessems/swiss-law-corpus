@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.115"
 title: "Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von Langzeitpatientinnen und -patienten"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/64145/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/229590/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12267"
 format: "pdf"
 ---
@@ -14,165 +14,217 @@ Regierungsratsbeschluss
 betreffend die Liste der Heime für die Pflege von
 Langzeitpatientinnen und -patienten
 (Pflegeheimliste)
-vom 13. Juni 20161
+vom 30. März 2021 (Stand 1. Januar 2021)
 
-De r Regieru ngsr a t von Nidwal den,
+Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 39
 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung
-(KVG)2 und Art. 5 Ziff. 2 und 3 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)3,
-b e sch li e s st:
-1.
+(KVG)1) und Art. 5 Ziff. 2 und 3 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)2),
+beschliesst:
+Ziff. 1
 Als Leistungserbringer (Pflegeheime und Pflegeabteilungen) für die
 Pflege von Langzeitpatientinnen und -patienten werden zugelassen:
-1. die Stiftung Altersfürsorge Beckenried für das Alterswohnheim
+1.
+die Stiftung Altersfürsorge Beckenried für das Alterswohnheim
 Hungacher;
-2. die Stiftung Altersfürsorge Buochs für das Alterswohnheim Buochs;
-3. die Altersstiftung Ennetbürgen für das Altersheim Oeltrotte;
-4. die Alters- und Pflegeheim Heimet AG, Ennetbürgen für das Altersund Pflegeheim Heimet;
-5. die Stiftung Altersfürsorge Hergiswil NW für das Seniorenzentrum
+2.
+die Stiftung Altersfürsorge Buochs für das Alterswohnheim
+Buochs;
+3.
+die Altersstiftung Ennetbürgen für das Altersheim Oeltrotte;
+4.
+die Alters- und Pflegeheim Heimet AG, Ennetbürgen für das Alters- und Pflegeheim Heimet;
+5.
+die Stiftung Altersfürsorge Hergiswil NW für das Seniorenzentrum
 Zwyden;
-6. die Politische Gemeinde Stans für das Wohnhaus Mettenweg;
-7. die Stiftung Alters- und Pflegeheim Nidwalden für das Wohnheim
+6.
+die Politische Gemeinde Stans für das Wohnhaus Mettenweg;
+7.
+die Stiftung Alters- und Pflegeheim Nidwalden für das Wohnheim
 Nägeligasse.
+1
 
-Stand: 1. September 2016
+Ziff. 2
+Die Pflegeheime und Pflegeabteilungen haben folgende Leistungsaufträge zu erfüllen und einzuhalten:
+1
+
+1)
+2)
+
+SR 832.10
+NG 742.1
+
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 742.115
+2
 
-Pflegeheimliste
+Grundangebote:
 
-2.
-Die Pflegeheime und Pflegeabteilungen haben folgende Leistungsaufträge zu erfüllen und einzuhalten:
+Einrichtung
 
-1-12
+Ort
 
-
+Maximale Pflegestu- Akut- &
+Anzahl
+fe
+ÜberPflegebetgangsten3)
+pflege
 
-Alterswohnheim Buochs
+Ferienbetten
 
+AltersBeckenwohnheim ried
+Hungacher
+
+42
+
+1–12
+
+X
+
+AltersBuochs
+wohnheim
 Buochs
 
 79
 
-1-12
+1–12
 
-
+X
 
-Altersheim Oeltrotte
+Altersheim Ennetbür- 49
+Oeltrotte
+gen
 
-Ennetbürgen
+1–9
 
-47
+X
 
-1-9
+Alters- und Ennetbür- 64
+Pflegegen
+heim Heimet
 
-
+1–12
 
-Alters- und Pflegeheim Heimet
-
-Ennetbürgen
-
-64
-
-1-12
-
-Seniorenzentrum Zwyden
-
-Hergiswil
+Seniorenzentrum
+Zwyden
 
 95
 
-1-12
+1–12
 
-Wohnhaus Mettenweg
-
-Stans
+Wohnhaus Stans
+Mettenweg
 
 24
 
-1-9
+1–9
 
-Wohnheim Nägeligasse
+Wohnheim Stans
+Nägeligasse
 
-Stans
+123
 
-121
+1–12
 
-1-12
-
-*
-
-**
+Hergiswil
 
 1
 
-Tages-& Nachtstrukturen
+X
 
-42
+X
 
-Schwerstpflegebedürftigkeit**
-
-Beckenried
-
-Ferienbetten
-
-Alterswohnheim Hungacher
-
-Akut- & Übergangspflege
-
-Ort
-
-Pflegestufe
-
-Einrichtung
-
-Demenz**
-
-Spezialangebote
-
-Maximale Anzahl
-Pflegebetten*
-
-Grundangebote
-
-
-
-
-
+X
 
 3
 
-
+Spezialangebote:
 
-
+3)
 
-Die maximale Bettenanzahl darf bei begründeten Fällen wie Doppelbelegungen durch Ehepaare oder Geschwister kurzzeitig überschritten werden.
-mit Leistungsvereinbarung4
-
-3.
-Die Pflegeheime und Pflegeabteilungen:
-1. unterstehen einer uneingeschränkten Aufnahmepflicht, sofern sie
-über freie Bettenkapazitäten verfügen;
-2. ziehen bei der Aufnahme Personen mit bisherigem Wohnsitz im
-Kanton Nidwalden vor; abweichende Bestimmungen in Verträgen
-mit anderen Kantonen oder ausserkantonalen Gemeinden bleiben
-vorbehalten; und
-3. benötigen zur Aufnahme von Personen, die weiterhin Wohnsitz
-ausserhalb des Kantons Nidwalden haben, eine Kostengutsprache
-des Wohnsitzkantons.
+Die maximale Bettenanzahl darf bei begründeten Fällen wie Doppelbelegungen durch
+Ehepaare oder Geschwister kurzzeitig überschritten werden.
 
 2
 
-Pflegeheimliste
+742.115
+Einrichtung
+
+Ort
+
+Spezialangebot Demenz4)
+
+Spezialangebot
+Schwerstpflegebedürftigkeit 5)
+
+Spezialangebot Tages-&
+Nachtstrukturen
+
+Alterswohn- Beckenried
+heim Hungacher
+Alterswohn- Buochs
+heim Buochs
+Altersheim
+Oeltrotte
+
+Ennetbürgen
+
+Alters- und
+Pflegeheim
+Heimet
+
+Ennetbürgen
+
+Seniorenzen- Hergiswil
+trum Zwyden
+Wohnhaus
+Mettenweg
+
+Stans
+
+Wohnheim
+Nägeligasse
+
+Stans
+
+3
+
+X
+
+X
+
+Ziff. 3
+Die Pflegeheime und Pflegeabteilungen:
+1.
+unterstehen einer uneingeschränkten Aufnahmepflicht, sofern sie
+über freie Bettenkapazitäten verfügen;
+2.
+ziehen bei der Aufnahme Personen mit bisherigem Wohnsitz im
+Kanton Nidwalden vor; abweichende Bestimmungen in Verträgen
+mit anderen Kantonen oder ausserkantonalen Gemeinden bleiben vorbehalten; und
+3.
+benötigen zur Aufnahme von Personen, die weiterhin Wohnsitz
+ausserhalb des Kantons Nidwalden haben, eine Kostengutsprache des Wohnsitzkantons.
+1
+
+4)
+5)
+
+mit Leistungsvereinbarung; die Vereinbarung ist auf der Direktion einsehbar.
+mit Leistungsvereinbarung; die Vereinbarung ist auf der Direktion einsehbar.
+
+3
 
 742.115
-
-4.
+Ziff. 4
 Der Regierungsratsbeschluss vom 21. April 2015 betreffend die Liste
-der Heime für die Pflege von Langzeitpatientinnen und -patienten (Pflegeheimliste)5 wird aufgehoben.
-5.
+der Heime für die Pflege von Langzeitpatientinnen und -patienten (Pflegeheimliste)6) wird aufgehoben.
+1
+
+Ziff. 5
 1
 
 Dieser Beschluss tritt rückwirkend auf den 1. Mai 2016 in Kraft.
@@ -181,22 +233,63 @@ Er ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
 aufzunehmen.
 2
 
-6.
+Ziff. 6
 Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Veröffentlichung beim Bundesverwaltungsgericht Beschwerde erhoben werden (Art. 53 des Bundesgesetzes über die Krankenversicherung,
-KVG)2.
-_____________________
+KVG)7).
 1
 
-A 2016, 1072
-SR 832.10
-3
-NG 742.1
+6)
+7)
+
 4
-Die Vereinbarung ist auf der Direktion einsehbar.
-5
+
 A 2015, 676
-2
+SR 832.10
 
-Stand: 1. September 2016
+742.115
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-3
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+30.03.2021
+
+01.01.2021
+
+Erlass
+
+Erstfassung
+
+A 2021, 618
+
+5
+
+742.115
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+30.03.2021
+
+01.01.2021
+
+Erstfassung
+
+A 2021, 618
+
+6
