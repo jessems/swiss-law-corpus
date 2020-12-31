@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "935.11"
 title: "Loi sur l'hôtellerie, la restauration et le commerce de boissons alcooliques"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47896/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9021"
 format: "pdf"
 ---
@@ -348,8 +348,9 @@ s'attache la collaboration des organisations professionnelles.
 neuf membres représentant l'Etat et les milieux professionnels. Elle est
 chargée de surveiller les cours et les examens et est présidée par un
 représentant du Département de l'Economie.15)
-5 Le Département de l'Economie peut reconnaître d'autres certificats de
+5 Le Département de l'Economie
 
+peut reconnaître d'autres certificats de
 capacité ou d'aptitude professionnelle jugés équivalents.
 SECTION 3 : Permis
 Conditions
@@ -729,8 +730,11 @@ peuvent être prolongés pour de justes motifs.
 
 la patente ou le permis s'est éteint de plein droit. Il statue sur les
 demandes de prolongation des délais fixés à l'alinéa 1, lettres c et d.
-TITRE TROISIEME : Manifestations dansantes, spectacles, jeux et
+TITRE TROISIEME :
+
+Manifestations dansantes, spectacles, jeux et
 paris
+
 CHAPITRE PREMIER : Manifestations dansantes et spectacles
 SECTION 1 : Manifestations dansantes
 Principe
@@ -840,9 +844,9 @@ CHAPITRE II : Jeux et paris
 Jeux et appareils
 de jeu
 
-Art. 58 L'organisation de jeux, paris, loteries, tombolas ainsi que
-l'installation d'appareils de jeu dans un établissement sont réglées par la
-loi sur le jeu6) et par la loi sur le commerce, l'artisanat et l'industrie7).
+Art. 5817) L'organisation de jeux, loteries, tombolas, ainsi que l'installation
+d'appareils de jeu dans un établissement sont réglées par la loi portant
+introduction de la loi fédérale sur les jeux d'argent6).
 TITRE QUATRIEME : Police des auberges
 CHAPITRE PREMIER : Surveillance
 
@@ -1231,9 +1235,8 @@ nouveau droit.
 du permis au sens de la présente loi sont tenues d'introduire une demande
 dans un délai d'une année dès l'entrée en vigueur des présentes
 dispositions.
-5 Elles sont tenues d'adapter les
+5 Elles sont tenues d'adapter les locaux dans un délai de cinq ans dès
 
-locaux dans un délai de cinq ans dès
 l'entrée en vigueur de la présente loi.
 6 L'article 79 de la présente loi ne s'appliquera aux titulaires d'une patente
 
@@ -1292,7 +1295,7 @@ RSJU 101
 3) RS 942.211
 4) RSJU 213.32
 5) RSJU 935.41
-6) RSJU 935.51
+6) RSJU 935.52
 7) RSJU 930.1
 8) RSJU 641.543.1
 9) RSJU 176.21
@@ -1301,12 +1304,25 @@ RSJU 101
 12) RSJU 211.1
 13) Texte inséré dans ladite loi
 14) 1er juillet 1998
+2)
+
+24
+
+935.11
+
 15) Nouvelle teneur selon le ch. XXIX de la loi du 1 er septembre 2010 modifiant les actes
+
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre
 2010
 16) Nouvelle teneur selon le ch. XXV de la loi du 23 mai 2012 portant modification des
 actes législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
-2)
+17) Nouvelle teneur selon l'article 30, alinéa 4, de la loi du 28 octobre 2020 portant
+introduction de la loi fédérale sur les jeux d'argent (RSJU 935.52), en vigueur depuis le
+1er janvier 2021
 
-24
+25
+
+935.11
+
+26
