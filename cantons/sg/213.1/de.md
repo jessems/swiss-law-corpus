@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/3211/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/3212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulgesetz
 
 (VSG)
 
-vom 13.01.1983 (Stand 01.06.2020)
+vom 13.01.1983 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -213,13 +213,21 @@ als Gesetz:[^3]
 
 ###### Art. 22\* b) Abgabe 1. durch den Staat
 
-<sup>1</sup> Der Staat gibt dem Schulträger und den Trägernanerkannter privater Sonderschulen die obligatorischen und die empfohlenen Lehrmittel unentgeltlich ab.\*
+<sup>1</sup> Der Staat gibt den Schulträgern und den Trägern anerkannter privater Sonderschulen die obligatorischen und die empfohlenen Lehrmittel ab.\*
+
+<sup>2</sup> Der Kanton und der Schulträger tragen die Kosten der abgegebenen Lehrmittel je zur Hälfte. Für Lehrmittel, die der Kanton den Trägern anerkannter privater Sonderschulen abgibt, trägt der Kanton die Kosten vollumfänglich.\*
 
 ###### Art. 23 2. durch den Schulträger\*
 
 <sup>1</sup> Der Schulträger stellt weitere Lehrmittel und das Verbrauchsmaterial zur Verfügung.\*
 
 <sup>2</sup> Der Rat kann für Fächer und Kurse, deren Durchführung einen ausserordentlichen Materialaufwand erfordert, von den Eltern einen Beitrag an die Kosten verlangen.\*
+
+###### Art. 23<sup>bis</sup>\* c) eigene Rechnung
+
+<sup>1</sup> Für die Erstellung, den Einkauf und die Abgabe von Lehrmitteln in seinem Zuständigkeitsbereich führt der Kanton eine eigene Rechnung auf Vollkostenbasis.
+
+<sup>2</sup> Gewinn und Verlust werden auf die nächste Rechnung vorgetragen.
 
 ###### Art. 24 Unterrichtshilfen
 
@@ -1331,10 +1339,13 @@ nGS 18–9
 | Art. 21, Abs. 2 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 22 | geändert | 47–114 | 26.06.2012 | 01.01.2013 |
 | Art. 22, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 22, Abs. 1 | geändert | 2020-094 | 04.08.2020 | 01.01.2021 |
+| Art. 22, Abs. 2 | eingefügt | 2020-094 | 04.08.2020 | 01.01.2021 |
 | Art. 23 | Artikeltitel geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 23, Abs. 1 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 23, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 23, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 23<sup>bis</sup> | eingefügt | 2020-094 | 04.08.2020 | 01.01.2021 |
 | Art. 24, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 24, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 25, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
@@ -2193,6 +2204,9 @@ nGS 18–9
 | 29.01.2019 | 01.04.2019 | Art. 53<sup>ter</sup> | Artikeltitel geändert | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 53<sup>ter</sup>, Abs. 1 | geändert | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 53<sup>ter</sup>, Abs. 2 | aufgehoben | 2019-024 |
+| 04.08.2020 | 01.01.2021 | Art. 22, Abs. 1 | geändert | 2020-094 |
+| 04.08.2020 | 01.01.2021 | Art. 22, Abs. 2 | eingefügt | 2020-094 |
+| 04.08.2020 | 01.01.2021 | Art. 23<sup>bis</sup> | eingefügt | 2020-094 |
 
 [^1]: ABl 1981, 1073.
 [^2]: Aufgehoben; siehe nunmehr Art. 2 Bst. m sowie Art. 3 Bst. a und b KV, sGS 111.1.
