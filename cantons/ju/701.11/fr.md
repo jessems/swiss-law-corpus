@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.11"
 title: "Ordonnance sur les constructions et l’aménagement du territoire"
 lang: "fr"
-version: "1990-08-01"
-source: "https://www.lexfind.ch/tolv/50002/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9448"
 format: "pdf"
 ---
@@ -63,11 +63,12 @@ a) de la sécurité de tous les usagers;
 b) de la lutte contre le bruit;
 c) des particularités du site et de la topographie;
 d) de la nécessité de modérer la circulation;
+e) de la perspective d'un faible trafic.
 
 1
 
 701.11
-e) de la perspective d'un faible trafic.
+
 b) Largeur de la
 chaussée
 
@@ -90,9 +91,9 @@ c) Déclivité
 
 Art. 7 1 La déclivité de la chaussée ne doit pas dépasser 12 % dans
 l'axe de la route.
-2 On peut déroger à cette règle si des places de stationnement utilisables
+2 On peut déroger à cette règle si des cases de stationnement utilisables
 
-l'hiver sont aménagées au bas de la pente.
+l'hiver sont aménagées au bas de la pente.7)
 d) Rue à
 circulation
 modérée, rue
@@ -122,15 +123,15 @@ plan spécial.
 Lorsque l'équipement constitue une charge disproportionnée pour le
 maître de l'ouvrage, l'autorité compétente pour octroyer le permis de
 construire peut admettre un aménagement partiel.
+3
+
+Un aménagement partiel ne peut toutefois être autorisé que si
+l'aménagement ultérieur est garanti en droit et en fait.
 
 2
 
 701.11
 
-3
-
-Un aménagement partiel ne peut toutefois être autorisé que si
-l'aménagement ultérieur est garanti en droit et en fait.
 CHAPITRE III : Protection des sites et des monuments
 1. Principe
 
@@ -181,12 +182,11 @@ dans le plan directeur cantonal.
 
 L'inscription au plan directeur cantonal a pour effet, notamment, de
 signaler aux ayants droit qu'un site ou un objet est digne de protection.
+3 Le plan directeur cantonal peut être consulté par chacun.
 
 3
 
 701.11
-
-3 Le plan directeur cantonal peut être consulté par chacun.
 
 5. Organes
 spécialisés
@@ -221,20 +221,23 @@ antenne extérieure.
 
 notamment d'interdire la pose d'antennes extérieures individuelles, ceci
 particulièrement dans les centres anciens.
-CHAPITRE IV : Places de stationnement pour véhicules
-1. Besoins en
-places de
-stationnement
+CHAPITRE IV : Cases de stationnement pour véhicules7)
+1. Calcul des
+besoins
+a) Voitures de
+tourisme
 
-Art. 16 1 Le nombre des places de stationnement requises pour les
-voitures et les deux-roues se calcule selon les normes de l'Union suisse
-des professionnels de la route.
-2 L’usage de places de stationnement sur du terrain ne faisant pas partie
+Art. 167) 1 Sous réserve que le droit cantonal n'en dispose autrement, le
+nombre adéquat de cases de stationnement pour les voitures de
+tourisme se calcule selon la norme 40 281 (2019) de l'Association suisse
+des professionnels de la route et des transports (ci-après : "VSS")
+relative au stationnement de voitures de tourisme.
+2 Les facteurs de réduction indiqués dans le norme VSS 40 281 (2019)
 
-de l'immeuble doit être assuré par une inscription au registre foncier.
-3 Pour les bâtiments et installations à affectations multiples, les normes
+sont toujours pris en compte.
+3 Pour les bâtiments et installations à affectations multiples, le calcul est
 
-doivent être appliquées au prorata de chaque usage particulier.
+effectué au prorata de chaque usage particulier.
 
 4
 
@@ -242,75 +245,150 @@ doivent être appliquées au prorata de chaque usage particulier.
 
 4 Pour les constructions et installations destinées à des manifestations
 
-ouvertes à un large public, le besoin en places de stationnement est
+ouvertes à un large public, le besoin en cases de stationnement est
 calculé en fonction d'une utilisation moyenne si des possibilités de
 stationnement supplémentaires peuvent être offertes occasionnellement.
-5 Un nombre suffisant de places de stationnement doit être établi pour le
+b) Cycles,
+cyclomoteurs et
+motocycles
 
-stationnement de courte durée.
-2. Autorités
-compétentes
-
-Art. 17 1 Le nombre de places de stationnement est déterminé par
-l'autorité chargée de l'octroi du permis de construire.
+Art. 177) 1 Le nombre suffisant de places de stationnement pour les
+cycles et cyclomoteurs se calcule selon la norme VSS 40 065 (2019).
 2
 
-A moins que le règlement communal n'en dispose autrement, les
-chiffres suivants, tirés de la norme VSS SN 640 601 a, sont applicables :
-a) Tableau 3.
-b) Chiffre 9.
-c) Tableau 5.
-d) Tableau 6.
+Il peut être dérogé au nombre suffisant de places de stationnement
+réservées aux cycles et cyclomoteurs lorsque, compte tenu de
+circonstances locales démontrées par le requérant, la part de ce trafic
+sera manifestement inférieure à la moyenne. Le coefficient de réduction
+à appliquer se calcule sur la base de la différence entre le trafic envisagé
+en l'absence de circonstances locales et le trafic estimé compte tenu de
+ces circonstances.
+3 Le nombre suffisant de places de stationnement pour les motocycles se
 
-3. Exceptions
+détermine en proportion des cases de stationnement adéquates pour les
+voitures de tourisme, sur la base de l’échelle suivante :
+a) 1 place "motocycles" à partir de 10 cases "voiture de tourisme";
+b) 2 places "motocycles" à partir de 40 cases "voiture de tourisme";
+c) 1 place "motocycles" supplémentaire pour chaque tranche de
+20 cases "voiture de tourisme" supplémentaire.
+c) Bornes de
+recharge
+électrique
 
-Immeuble : 1 case pour 100 m2 SBP
-Services : 1 place de travail = 20 m2 SBP
-Visiteurs du groupe 1 = 0,3 case/place de travail
-Visiteurs du groupe 2 = 0,3 case/place de travail
-Personnel
-= 2 cases/100 m2 SV
-Visiteurs du groupe 1 = 8 cases/100 m2 SV
-Visiteurs du groupe 2 = 3 cases/100 m2 SV.
+Art. 187) 1 La proportion de cases de stationnement pour les voitures de
+tourisme qui doivent être conçues de manière à permettre l’installation de
+bornes de recharge électrique (art. 12, al. 4, LCAT) est de vingt pour cent
+au moins.
+2 Cette exigence n’est pas applicable lorsque l’aménagement de cases
 
-Art. 18 En cas de doute, le Service de l'aménagement du territoire
-détermine les besoins en surfaces de stationnement. Lorsque des
-circonstances particulières le justifient, il peut s'écarter de la norme. Il
-tient compte notamment :
-a) de l'accessibilité en transports publics, à pied et à vélo;
-b) de la possibilité d'utiliser les mêmes surfaces de stationnement par
-différentes entreprises à des heures différentes.
+de stationnement résulte d’un changement d’affectation qui ne nécessite
+pas d’autres travaux de construction.
+d) Habitat sans
+voiture ou avec
+peu de voitures
 
-4. Taxe de
-remplacement
-
-Art. 19 1 Si les conditions locales ne permettent pas au maître de
-l'ouvrage de mettre à disposition le nombre de places de stationnement
-fixé pour son projet, ou qu'il n'y parvient qu'au prix d'inconvénients ou de
-frais excessifs, l'autorité qui délivre le permis de construire peut le libérer
-totalement ou partiellement de cette obligation, pour autant qu'il n'en
-résulte pas de situations contraires à l'ordre public.
-2 Le nombre de places de stationnement pour l'aménagement desquelles
-
-le maître de l'ouvrage a été libéré doit être indiqué dans le dispositif du
-permis. Il constitue la base de la perception éventuelle d'une contribution
-compensatoire du propriétaire foncier à titre de remplacement
-conformément à l'article 12 de la loi sur les constructions et
-l'aménagement du territoire.
+Art. 197) 1 Un projet d’habitat sans voiture (0 à 0,2 case par logement)
+ou avec peu de voitures (0,21 à 0,5 case par logement) est autorisé si le
+maître d’ouvrage fournit à l’autorité compétente un dossier attestant :
+a) d’un projet de bâtiment ou d’ensemble de bâtiments comportant au
+moins 4 logements;
+b) d’une bonne desserte en transports publics et d'un bon réseau de
+mobilité douce;
+c) d’un concept de mobilité assurant à long terme l’utilisation minimale
+des cases de stationnement et les modalités de contrôle de cette
+utilisation. Ce concept de mobilité fait partie intégrante du permis de
+construire.
 
 5
 
 701.11
+2 Un nombre adéquat de cases de stationnement doit dans tous les cas
 
-3 Les
+être mis à la disposition des visiteurs conformément à la norme VSS
+40 281 (2019).
+3
 
-modalités relatives à la perception d'une taxe de remplacement
-sont précisées dans le règlement communal traitant des places de
+Le non-respect des exigences fixées dans le concept de mobilité
+expose le contrevenant à une procédure en matière de police des
+constructions au sens de l’article 36 de la loi sur les constructions et
+l'aménagement du territoire1).
+2. Caractéristiques
+techniques
+
+Art. 19a8) 1 Les caractéristiques techniques des cases de stationnement
+pour les voitures de tourisme et celles des places de stationnement pour
+les cycles, cyclomoteurs et motocycles sont déterminées par les normes
+VSS 40 291a (2019), 40 292a (2019), 40 743 (2019) et 40 066 (2019).
+2 Pour le surplus, les règles suivantes doivent toujours être observées :
+
+a) les objets présentant une valeur pour la salubrité de l’habitat, pour
+l’aspect de la localité ou du paysage ou présentant une valeur
+patrimoniale ne peuvent être détruits ou utilisés pour l’aménagement
+d’une case de stationnement;
+b) la qualité, le confort et la sécurité des cases de stationnement situées
+en surface et à l’air libre sont garantis;
+c) si une aire de stationnement dépasse 60 m2, la moitié au moins de la
+surface surnuméraire est aménagée avec des matériaux perméables
+permettant l’infiltration directe des eaux pluviales; une dérogation
+peut être accordée en fonction de circonstances locales, notamment
+en matière de protection des eaux;
+d) un arbre de haut jet, d’essence indigène et adaptée au changement
+climatique, est planté pour l’aménagement de cinq cases de
+stationnement; ces arbres sont plantés à intervalles réguliers et à
+proximité immédiate des cases de stationnement; à l’exception
+d’interventions d’élagage liées à l’accès aux cases de stationnement
+et à la sécurité, le développement naturel de ces arbres doit être
+assuré.
+3. Aménagement
+sur une parcelle
+voisine
+
+Art. 19b8) 1 L’aménagement de cases de stationnement sur une parcelle
+autre que celle sur laquelle est implantée la construction ou l’installation
+desservie fait préalablement l'objet d'une servitude de droit privé inscrite
+au registre foncier.
+2 Cette servitude ne peut être radiée du registre foncier qu'avec l’accord
+
+exprès de l’autorité de police des constructions.
+3 Cet accord ne peut être donné que si les exigences légales relatives
+
+aux cases de stationnement continuent à être remplies.
+
+6
+
+701.11
+
+4. Compétence
+
+Art. 19c8) Sous réserve des cas où il a été fixé au préalable dans un
+plan spécial, le nombre adéquat de cases de stationnement est
+déterminé par l’autorité qui délivre le permis de construire.
+
+5. Taxe de
+remplacement
+
+Art. 19d8) 1 Si les conditions locales ne permettent pas au maître de
+l'ouvrage de mettre à disposition le nombre de cases de stationnement
+fixé pour son projet, ou qu'il n'y parvient qu'au prix d'inconvénients ou de
+frais excessifs, l'autorité qui délivre le permis de construire peut le libérer
+totalement ou partiellement de cette obligation, pour autant qu'il n'en
+résulte pas de situations contraires à l'ordre public.
+2 Le nombre de cases de stationnement pour l'aménagement desquelles
+
+le maître de l'ouvrage a été libéré doit être indiqué dans le dispositif du
+permis. Il constitue la base de la perception éventuelle d'une contribution
+compensatoire du propriétaire foncier à titre de remplacement
+conformément à l'article 12, alinéa 6, lettre b, de la loi sur les
+constructions et l'aménagement du territoire1).
+3
+
+Les modalités relatives à la perception d'une taxe de remplacement
+sont précisées dans le règlement communal traitant des cases de
 stationnement.
 4 La taxe de remplacement est affectée :
 
-a) à la construction, l'exploitation et l'entretien de places de
-stationnement publiques et de parc de stationnement couvert;
+a) à la construction, l'exploitation et l'entretien d’ouvrages de
+stationnement collectif;
 b) au financement de mesures destinées à décharger le centre des
 localités du trafic privé.
 CHAPITRE V : Espaces de détente
@@ -333,6 +411,10 @@ spécial et regroupant au moins dix logements de plus de trois pièces.
 Art. 21 1 La surface réservée aux espaces de détente doit représenter
 au moins 20 % de la surface brute de plancher de tous les logements de
 trois pièces et plus.
+
+7
+
+701.11
 2 Pour les ensembles d'habitations constitués en tout ou en grande partie
 
 de maisons individuelles, la surface requise peut être réduite jusqu'à
@@ -350,11 +432,6 @@ sol dur.
 Les toits des parcs de stationnement couverts et autres toits plats
 peuvent servir d'espace de détente s'ils sont installés d'une manière qui
 s'y prête et s'ils sont pourvus des installations de sécurité nécessaires.
-
-6
-
-701.11
-
 3 Dans les quartiers aménagés selon les principes de la modération de la
 
 circulation, l'espace public réservé à la circulation des véhicules et des
@@ -388,6 +465,11 @@ le plan spécial édicté à cet effet.
 Les règles du présent chapitre doivent être intégrées dans le plan
 spécial, ou pour le moins appliquées lors de la procédure d'octroi du
 permis de construire.
+
+8
+
+701.11
+
 2. Requête du
 propriétaire
 foncier
@@ -405,11 +487,6 @@ c) mettre au point le projet sur la base du rapport d'examen préalable.
 
 plan spécial à un tiers. Les frais d'élaboration et de mise au point du plan
 sont supportés par le requérant.
-
-7
-
-701.11
-
 3. Conditions
 générales
 
@@ -427,9 +504,7 @@ l'aménagement du territoire.
 Art. 27 1 Les constructions et installations particulières ne doivent pas
 gêner exagérément par leur ombre portée les locaux construits ou à
 construire réservés à l'habitation.
-2 Les prescriptions sont applicables pour la durée pendant laquelle
-
-les
+2 Les prescriptions sont applicables pour la durée pendant laquelle les
 
 bâtiments peuvent se trouver à l'ombre, soit :
 a) lors de l'équinoxe de printemps (21 mars) deux heures entre 7 h 30 et
@@ -440,6 +515,11 @@ b) pour un jour moyen d'hiver (8 février) deux heures et demie entre 8 h
 
 de la topographie ou de constructions existantes, les tolérances de la
 durée admissible d'ombre portée devront être réduites en conséquence.
+
+9
+
+701.11
+
 5. Terrains de
 camping :
 définitions;
@@ -463,11 +543,6 @@ LCAT).
 
 eau potable, w.-c., vestiaire, bâtiment de surveillance, kiosque, réception,
 lieux de divertissement.
-
-8
-
-701.11
-
 6. Centres
 d'achat
 a) Définition
@@ -497,6 +572,11 @@ b) permettre aux personnes peu mobiles telles que les personnes
 besoins de consommation quotidiens;
 c) s'intégrer dans le site;
 d) ne pas porter préjudice aux zones d'habitation.
+
+10
+
+701.11
+
 2
 
 Le maître de l'ouvrage doit prendre en charge tous les frais de
@@ -528,10 +608,6 @@ ne doit pas surcharger les voies publiques.
 
 a) des aménagements suffisants pour l'accès et la sortie des véhicules,
 et, le cas échéant, la réalisation de voies de présélection;
-
-9
-
-701.11
 b) l'aménagement des tronçons du réseau routier qui ne seraient pas en
 mesure d'absorber le trafic supplémentaire occasionné par le centre
 d'achat (si les mesures de signalisation ou de police de la circulation
@@ -570,6 +646,10 @@ l'industrie ou du commerce automobile.
 
 L'implantation d'une entreprise de démolition ne peut être autorisée
 qu'en zone industrielle.
+11
+
+701.11
+
 b) Obligation
 d'évacuation
 
@@ -586,12 +666,8 @@ besoin
 Art. 36 L'installation et l'agrandissement de lieux de décharge ne seront
 autorisés que si les emplacements existants ne suffisent pas à
 l'élimination irréprochable des matériaux usagés.
-
-10
-
-701.11
-
 CHAPITRE VII : Sécurité, prévention des incendies, hygiène
+
 1. Généralités
 
 Art. 37 Toute construction doit être édifiée dans les règles de l'art. La
@@ -632,6 +708,11 @@ ainsi que pour les salles de bains, lieux d'aisances, niches à cuire, des
 dérogations aux exigences prévues à l'alinéa 1 peuvent être autorisées,
 si, de manière artificielle, on peut garantir un éclairage et une aération
 suffisants. La loi sur le travail demeure réservée.
+
+12
+
+701.11
+
 5. Hauteur et
 grandeur
 minimales des
@@ -646,16 +727,12 @@ les maisons familiales.
 3
 
 La surface de plancher des locaux d'habitation, salle de ménage et
-cuisine exceptées, doit être au minimum de 8 m 2.
+cuisine exceptées, doit être au minimum de 8 m2.
 6. Isolation
 thermique
 
 Art. 42 Les prescriptions de la législation sur l'énergie relatives aux
 constructions sont applicables pour le chauffage et l'isolation.
-
-11
-
-701.11
 
 7. Isolation
 phonique
@@ -684,8 +761,12 @@ communales
 
 Art. 45 Les communes ont la faculté d'édicter des dispositions plus
 sévères en matière de protection de droit public contre les nuisances.
-CHAPITRE IX : Mesures en faveur des handicapés
 
+13
+
+701.11
+
+CHAPITRE IX : Mesures en faveur des handicapés
 1. Bâtiments
 ouverts au public
 
@@ -706,11 +787,6 @@ particulières
 Art. 47 1 Le Département de l'Environnement et de l'Equipement peut
 déroger partiellement aux dispositions du présent chapitre lorsque ces
 exigences sont disproportionnées en regard de l'ouvrage à réaliser.
-
-12
-
-701.11
-
 2 Le Département de l'Environnement et de l'Equipement peut exiger des
 
 aménagements simples et peu onéreux dans les immeubles existants,
@@ -748,6 +824,11 @@ d'utilisation
 Art. 49 1 L'indice d'utilisation est le rapport entre la surface brute des
 planchers destinée à l'habitation et aux activités et la surface
 déterminante du bien-fonds.
+
+14
+
+701.11
+
 2 La surface brute des planchers est égale à la somme des surfaces de
 
 chaque niveau au-dessous et au-dessus du sol, murs et parois dans leur
@@ -768,11 +849,6 @@ d'énergie;
 h) les balcons et loggias ouverts;
 i) les locaux commerciaux de stockage souterrains qui ne sont ni
 ouverts au public, ni dotés de places de travail.
-
-13
-
-701.11
-
 3 Pour les pièces mansardées, la surface est calculée à 1,5 m au-dessus
 
 du plancher.
@@ -802,6 +878,11 @@ c) les parties de bien-fonds ayant une autre affectation.
 
 vertes et les zones d'utilité publique seront imputables à la surface
 déterminante, dans la mesure où elles servent à la détente.
+
+15
+
+701.11
+
 5. Report de
 l'indice
 d'utilisation
@@ -827,11 +908,6 @@ b) contigu.
 
 Les communes peuvent prescrire un autre ordre de construction,
 notamment l'ordre semi-contigu.
-
-14
-
-701.11
-
 b) Ordre noncontigu
 
 Art. 54 1 Dans l'ordre non-contigu, les constructions doivent respecter
@@ -842,6 +918,11 @@ les distances prescrites à la limite et entre les bâtiments.
 
 une route publique sont celles prescrites par l'article 6 de la loi sur les
 constructions et l'aménagement du territoire.
+
+16
+
+701.11
+
 c) Ordre contigu
 
 Art. 55 1 Dans l'ordre contigu, les constructions sont implantées, en
@@ -851,10 +932,6 @@ alignements, les profondeurs des bâtiments, les gabarits verticaux, les
 distances à observer pour les bâtiments ou parties de bâtiments non
 construits en limite de propriété.
 2 L'ordre contigu est illustré par le schéma suivant :
-
-15
-
-701.11
 
 7. Calcul des
 distances
@@ -885,6 +962,10 @@ de la zone à bâtir
 
 Art. 57 Lorsque la limite de la zone à bâtir sépare un même bien-fonds,
 les distances se calculent par rapport à la limite de la zone.
+
+17
+
+701.11
 
 c) Distance entre
 bâtiments
@@ -917,10 +998,6 @@ L'édification d'une construction annexe à la limite est autorisée aux
 conditions suivantes :
 a) le propriétaire voisin a déjà construit à la limite de propriété et la
 façade contiguë existante ne présente pas d'ouverture;
-
-16
-
-701.11
 b) les deux propriétaires construisent simultanément;
 c) le propriétaire du fonds adjacent donne son accord par écrit.
 3 La distance entre un bâtiment annexe et un bâtiment principal sis sur la
@@ -945,6 +1022,11 @@ Les dispositions relatives au droit de voisinage figurant dans la loi
 d'introduction du Code civil suisse (LiCC)5) sont applicables en tant que
 dispositions communales de droit public en ce qui concerne les murs de
 soutènement, les clôtures, les talus, les fosses d'aisances et à fumier.
+
+18
+
+701.11
+
 f) Constructions
 rapprochées
 
@@ -973,11 +1055,6 @@ existe avant le début des travaux de construction.
 
 des remblais, on considère comme terrain naturel le terrain tel qu'il se
 présentait avant le remblayage.
-
-17
-
-701.11
-
 3 Si le remblai a été effectué sur la base d'un permis de construire, les
 
 conditions de celui-ci déterminent le terrain naturel.
@@ -985,9 +1062,9 @@ conditions de celui-ci déterminent le terrain naturel.
 
 terrain aménagé correspond à celle des parcelles voisines, on considère
 le terrain remblayé comme terrain naturel.
-5 Les
+5
 
-règles ci-dessus s'appliquent également lorsque le terrain a été
+Les règles ci-dessus s'appliquent également lorsque le terrain a été
 creusé.
 9. Niveaux,
 définition
@@ -999,6 +1076,11 @@ Art. 63 1 On compte comme niveaux complets le rez-de-chaussée et les
 a) lorsque la surface au sol des locaux d'habitation ou de travail
 représente plus de 50 % de la surface brute du plancher d'un niveau
 normal;
+
+19
+
+701.11
+
 b) en ordre non-contigu si, sur une façade au moins, il dépasse en
 moyenne le terrain aménagé d'une hauteur de plus de 1,2 m mesurée
 jusqu'à l'arête supérieure du plancher du rez-de-chaussée. Il n'est
@@ -1028,17 +1110,16 @@ b) Hauteur totale
 
 Art. 65 1 La hauteur totale admissible est délimitée par un plan parallèle
 au terrain naturel mesurée à la verticale de celui-ci.
-
-18
-
-701.11
-
 2
 
 Aucune partie de construction ne doit dépasser la hauteur totale
 admissible, à l'exception des cheminées, ventilations et superstructures
 techniques de minime importance.
 3 Le calcul de la hauteur totale est illustré par le schéma suivant :
+
+20
+
+701.11
 
 c) Hauteur
 
@@ -1053,10 +1134,6 @@ bâtiments différenciés en plan et en élévation.
 3 Le calcul de la hauteur à l'intersection de la façade et de la toiture est
 
 illustré par le schéma suivant :
-
-19
-
-701.11
 
 11. Registre des
 résidences
@@ -1084,19 +1161,26 @@ variable (vacances, week-end, etc.).
 Est considéré comme logement de vacances la maison ou
 l'appartement offert dans un catalogue de vacances pour des périodes
 de vacances.
+
+21
+
+701.11
+
 CHAPITRE XI : Procédure d'octroi du permis de construire, police
 des constructions
 1. Compétences
 pour accorder
 des dérogations
 
-Art. 68 Sont compétents pour accorder des dérogations aux dispositions
-de la présente ordonnance :
-a) le Service de l'aménagement du territoire pour les articles 3 à 9, 16 à
-23 ainsi que 40 et 41 dans la mesure où ces dispositions n'attribuent
-pas la compétence à une autre autorité;
-b) le Département de l'Environnement et de l'Equipement dans les
-autres cas.
+Art. 687)
+Sont compétents pour accorder des dérogations aux
+dispositions de la présente ordonnance :
+a) le Service du développement territorial pour les articles 3 à 9, 20 à 23
+ainsi que 40 et 41 dans la mesure où ces dispositions n'attribuent pas
+la compétence à une autre autorité;
+b) l'autorité qui délivre le permis de construire pour les articles 16 à 19d;
+c) le département auquel est rattaché le Service du développement
+territorial dans les autres cas.
 
 2. Police des
 constructions
@@ -1110,11 +1194,6 @@ sont respectées.
 l'aménagement du territoire ont l'obligation de surveiller l'observation des
 dispositions de la présente ordonnance et, au besoin, d'en exiger
 l'application.
-
-20
-
-701.11
-
 CHAPITRE XII : Plans et prescriptions des communes
 1. Elaboration
 des études
@@ -1139,6 +1218,11 @@ Art. 71 1 Avant d'entreprendre toute étude d'aménagement, l'autorité
 communale prend contact avec le Service de l'aménagement du territoire
 qui lui fournit les directives détaillées nécessaires à l'exécution des
 travaux.
+
+22
+
+701.11
+
 2 Le Service de l'aménagement du territoire fixe en particulier la nature
 
 des travaux préparatoires (études de base, objectifs et plans directeurs)
@@ -1170,11 +1254,6 @@ Art. 74 1 Le plan directeur communal détermine l'utilisation future du
 territoire communal, notamment :
 a) le concept général du développement de l'urbanisation et des autres
 domaines qui concernent l'utilisation du sol;
-
-21
-
-701.11
-
 b) les concepts sectoriels tels que l'équipement, les installations de
 communication, les espaces publics, les plantations et autres
 éléments structurants.
@@ -1197,16 +1276,6 @@ communal des
 
 Art. 75 En ce qui concerne l'équipement, le plan directeur sectoriel
 communal peut prévoir :
-
-c) Consultation,
-adoption et
-approbation
-
-Art. 76 1 Le conseil communal transmet au Service de l'aménagement
-du territoire les projets de plans directeurs communaux; ces derniers
-seront accompagnés des rapports techniques et du rapport de
-participation, le tout en cinq exemplaires.
-
 a) le tracé des routes de l'équipement de base, les principes à observer
 pour l'équipement de détail et la modération de la circulation;
 b) les chemins pour piétons et leurs raccordements aux chemins de
@@ -1216,6 +1285,18 @@ d) les autres réseaux essentiels au fonctionnement du système;
 e) la gestion des finances liées à la réalisation de l'équipement (plan
 financier).
 
+23
+
+701.11
+
+c) Consultation,
+adoption et
+approbation
+
+Art. 76 1 Le conseil communal transmet au Service de l'aménagement
+du territoire les projets de plans directeurs communaux; ces derniers
+seront accompagnés des rapports techniques et du rapport de
+participation, le tout en cinq exemplaires.
 2 Le Service de l'aménagement du territoire examine le bien-fondé des
 
 projets, en particulier leur concordance avec le plan directeur cantonal.
@@ -1231,11 +1312,6 @@ Département de l'Environnement et de l'Equipement pour approbation.
 décision d'approbation du Département de l'Environnement et de
 l'Equipement fait l'objet d'une publication par les soins de la commune
 dans le Journal officiel.
-
-22
-
-701.11
-
 d) Effets
 
 Art. 77 1 Dès leur approbation par le Département de l'Environnement et
@@ -1262,6 +1338,10 @@ Art. 79 Les plans et directives des communes doivent pouvoir être
 consultés par quiconque et en tout temps auprès du service communal
 compétent et du Service cantonal de l'aménagement du territoire.
 
+24
+
+701.11
+
 3. Plan de zones,
 réglementation,
 plans spéciaux
@@ -1284,11 +1364,6 @@ réduire à un minimum les atteintes à l'environnement et de réaliser
 une occupation rationnelle du territoire;
 e) si les solutions choisies sont compatibles avec le plan directeur
 cantonal.
-
-23
-
-701.11
-
 3 Le Département de l'Environnement et de l'Equipement procède à une
 
 pesée des intérêts en présence, notamment en fonction du
@@ -1320,6 +1395,10 @@ procès-verbal résume l'essentiel des positions en présence et indique, en
 conclusion, si l'opposition est retirée ou maintenue. Le procès-verbal doit
 être contresigné par les participants.
 
+25
+
+701.11
+
 d) Décision
 communale
 
@@ -1346,10 +1425,6 @@ liquidées.
 a) une liste des oppositions, avec la désignation sur le plan déposé des
 parcelles faisant l'objet de ces oppositions;
 b) les procès-verbaux des pourparlers de conciliation;
-
-24
-
-701.11
 c) un rapport du conseil communal sur les oppositions non liquidées
 avec un avis motivé;
 d) le procès-verbal de la séance de l'organe ayant adopté les plans et
@@ -1382,6 +1457,11 @@ d'importance des plans et prescriptions sans procéder à un dépôt public.
 
 d'opposition de dix jours aux propriétaires fonciers qui n'ont pas donné
 leur accord écrit à la modification.
+
+26
+
+701.11
+
 3
 
 Les documents modifiés doivent être soumis au Service de
@@ -1399,11 +1479,6 @@ les constructions et l'aménagement du territoire.
 
 au point à l'issue de la procédure de participation, et mène les
 pourparlers de conciliation avec les opposants.
-
-25
-
-701.11
-
 3 Sur proposition du Département de l'Environnement et de l'Equipement,
 
 le Gouvernement statue sur les oppositions non liquidées et approuve le
@@ -1436,6 +1511,10 @@ auprès des communes, des associations et organisations d'importance
 cantonale concernées par l'aménagement du territoire.
 2 La population est régulièrement informée des études entreprises.
 
+27
+
+701.11
+
 b) Modifications
 mineures
 
@@ -1453,11 +1532,6 @@ s'agit de nouvelles tâches d'exécution (nouvelle fiche), de nouvelles
 conditions posées à l'exercice d'activités ayant des effets sur
 l'organisation du territoire (suite de la procédure), ainsi que des
 changements de catégorie (coordination en cours, coordination réglée).
-
-26
-
-701.11
-
 4 Les modifications mineures ne sont pas soumises à la procédure visée
 
 à l'article 89, alinéa 1.
@@ -1491,8 +1565,12 @@ e) Publicité
 Art. 93 Le Département de l'Environnement et de l'Equipement publie
 régulièrement l'état de la coordination ainsi que la mise à jour du plan
 directeur cantonal.
-CHAPITRE XIV : Dispositions finales
 
+28
+
+701.11
+
+CHAPITRE XIV : Dispositions finales
 1. Abrogation du
 droit en vigueur
 
@@ -1500,10 +1578,6 @@ Art. 94 Sont abrogées :
 a) l'ordonnance du 6 décembre 1978 sur les constructions;
 b) l'ordonnance du 6 décembre 1978 concernant la construction de
 centres d'achat.
-
-27
-
-701.11
 
 2. Entrée en
 vigueur
@@ -1522,6 +1596,9 @@ Le vice-chancelier : Jean-Claude Montavon
 4)
 5)
 6)
+7)
+
+8)
 
 RSJU 701.1
 RS 814.41
@@ -1529,152 +1606,13 @@ RS 210
 RSJU 701.31
 RSJU 211.1
 RS 700.1
+Nouvelle teneur selon le ch. I de l'ordonnance du 8 septembre 2020, en vigueur
+depuis le 1er janvier 2021
+Introduit par le ch. I de l'ordonnance du 8 septembre 2020, en vigueur depuis le
+1er janvier 2021
 
-28
-
-701.11
-
-TABLE DES MATIERES
-Article
-CHAPITRE PREMIER : Dispositions générales
-1. Champ d'application ................................................................................................... 1
-2. Compétences des communes .................................................................................... 2
-CHAPITRE II : Equipement du terrain à bâtir
-1. Equipement technique................................................................................................ 3
-2. Equipement technique suffisant ................................................................................. 4
-3. Voie d'accès
-a) Définition et généralités.............................................................................................. 5
-b) Largeur de la chaussée.............................................................................................. 6
-c) Déclivité...................................................................................................................... 7
-d) Rue à circulation modérée, rue résidentielle .............................................................. 8
-e) Construction par étapes ............................................................................................. 9
-CHAPITRE III : Protection des sites et des monuments
-1. Principe .................................................................................................................... 10
-2. Exigences................................................................................................................. 11
-3. Obligation d'entretien ............................................................................................... 12
-4. Inventaires................................................................................................................ 13
-5. Organes spécialisés ................................................................................................. 14
-6. Antennes extérieures ............................................................................................... 15
-CHAPITRE IV : Places de stationnement pour véhicules
-1. Besoins en places de stationnement ........................................................................ 16
-2. Autorités compétentes ............................................................................................. 17
-3. Exceptions................................................................................................................ 18
-4. Taxe de remplacement............................................................................................. 19
-CHAPITRE V : Espaces de détente
-1. Principe et définitions ............................................................................................... 20
-2. Etendue .................................................................................................................... 21
-3. Conception ............................................................................................................... 22
-4. Procédure................................................................................................................. 23
-CHAPITRE VI : Constructions et installations particulières
-1. Obligation d'édicter un plan spécial .......................................................................... 24
-2. Requête du propriétaire foncier ................................................................................ 25
-3. Conditions générales ............................................................................................... 26
-4. Ombre portée ........................................................................................................... 27
 29
 
 701.11
-Article
-5. Terrains de camping : définitions; exigences ........................................................... 28
-6. Centres d'achat
-a) Définition .................................................................................................................. 29
-b) Conditions ................................................................................................................ 30
-c) Raccordement aux transports publics ...................................................................... 31
-d) Trafic des véhicules à moteur .................................................................................. 32
-e) Dérogation à l'obligation d'édicter un plan spécial ................................................... 33
-7. Entreprises de démolition d'automobiles
-a) Définition .................................................................................................................. 34
-b) Obligation d'évacuation ............................................................................................ 35
-c) Clause du besoin ..................................................................................................... 36
-CHAPITRE VII : Sécurité, prévention des incendies, hygiène
-1. Généralités ............................................................................................................... 37
-2. Sécurité .................................................................................................................... 38
-3. Prévention des incendies ......................................................................................... 39
-4. Aération, exposition à la lumière, ensoleillement ..................................................... 40
-5. Hauteur et grandeur minimales des locaux .............................................................. 41
-6. Isolation thermique ................................................................................................... 42
-7. Isolation phonique .................................................................................................... 43
-CHAPITRE VIII : Protection contre les nuisances
-1. Généralités ............................................................................................................... 44
-2. Compétences communales ...................................................................................... 45
-CHAPITRE IX : Mesures en faveur des handicapés
-1. Bâtiments ouverts au public ..................................................................................... 46
-2. Exigences particulières ............................................................................................ 47
-CHAPITRE X :
-du territoire
 
-Définitions en matière de constructions et d'aménagement
-
-1. Intensité d'utilisation du sol ...................................................................................... 48
-2. Indice d'utilisation ..................................................................................................... 49
-3. Taux d'occupation .................................................................................................... 50
-4. Surface déterminante du bien-fonds ........................................................................ 51
-5. Report de l'indice d'utilisation ................................................................................... 52
-6. Manières de bâtir
-a) Généralités............................................................................................................... 53
-b) Ordre non-contigu .................................................................................................... 54
-c) Ordre contigu ........................................................................................................... 55
-7. Calcul des distances
-a) Distances par rapport à la limite du bien-fonds ........................................................ 56
-b) Distances par rapport à la limite de la zone à bâtir .................................................. 57
-c) Distance entre bâtiments.......................................................................................... 58
-d) Constructions annexes............................................................................................. 59
 30
-
-701.11
-Article
-e) Empiètements sur la distance à la limite .................................................................. 60
-f) Constructions rapprochées ....................................................................................... 61
-8. Terrain naturel .......................................................................................................... 62
-9. Niveaux, définition .................................................................................................... 63
-10. Hauteurs
-a) Généralités............................................................................................................... 64
-b) Hauteur totale .......................................................................................................... 65
-c) Hauteur .................................................................................................................... 66
-11. Registre des résidences secondaires .................................................................... 67
-CHAPITRE XI :
-constructions
-
-Procédure d'octroi du permis de construire, police des
-
-1. Compétences pour accorder des dérogations .......................................................... 68
-2. Police des constructions........................................................................................... 69
-CHAPITRE XII : Plans et prescriptions des communes
-1. Elaboration des études
-a) Conditions requises ................................................................................................. 70
-b) Conditions préalables .............................................................................................. 71
-c) Commission d'aménagement ................................................................................... 72
-d) Base cadastrale ....................................................................................................... 73
-2. Plan directeur communal
-a) Objet ........................................................................................................................ 74
-b) Plan directeur sectoriel communal des équipements ............................................... 75
-c) Consultation, adoption et approbation ...................................................................... 76
-d) Effets ........................................................................................................................ 77
-e) Modification .............................................................................................................. 78
-f) Publicité .................................................................................................................... 79
-3. Plan de zones, réglementation, plans spéciaux
-a) Examen préalable .................................................................................................... 80
-b) Conventions ............................................................................................................. 81
-c) Opposition, conciliation ............................................................................................ 82
-d) Décision communale ................................................................................................ 83
-e) Obligations de la commune et du Service de l'aménagement du territoire .............. 84
-f) Modifications de peu d'importance ............................................................................ 85
-CHAPITRE XIII : Plans et prescriptions du Canton
-1. Plan spécial cantonal
-a) Procédure ................................................................................................................ 86
-b) Effets ........................................................................................................................ 87
-2. Conception directrice ............................................................................................... 88
-3. Plan directeur cantonal
-a) Consultation ............................................................................................................. 89
-b) Modifications mineures ............................................................................................ 90
-c) Autres modifications ................................................................................................. 91
-d) Coordination............................................................................................................. 92
-31
-
-701.11
-Article
-e) Publicité ................................................................................................................... 93
-CHAPITRE XIV : Dispositions finales
-1. Abrogation du droit en vigueur ................................................................................. 94
-2. Entrée en vigueur ..................................................................................................... 95
-
-32
