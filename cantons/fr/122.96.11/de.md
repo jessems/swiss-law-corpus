@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung"
 lang: "de"
-version: "2019-02-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5946/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/6703/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung
 
-vom 03.11.2015 (Fassung in Kraft getreten am 12.02.2019)
+vom 03.11.2015 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,7 +49,31 @@ beschliesst:
 - d) Er genehmigt den kantonalen Informatikmasterplan.
 - e) Er beschliesst im Rahmen des Voranschlagsverfahrens den Globalkredit für das Informatikbudget.
 - f) Er ernennt die Mitglieder der Informatikkommission des Staates (IKS).
-- g) Er setzt die von der IKS vorgeschlagenen Kommissionen ein.
+- g) Er setzt die Fachkommissionen ein und ernennt deren Mitglieder.
+
+###### Art. 3a Delegation des Staatsrats – Aufgaben und Befugnisse
+
+<sup>1</sup> Die Delegation des Staatsrats für die Digitalisierung und die Informationssysteme (DIS) hat folgende Aufgaben:
+
+- a) Sie erleichtert die Governance der Digitalisierung und der Informationssysteme.
+- b) Sie ist zuständig für die operative Leitung der digitalen Transformation des Staates Freiburg.
+- c) Sie schlägt dem Staatsrat die Massnahmen vor, die für die digitale Transformation des Staates erforderlich sind, und sorgt für ihre Umsetzung.
+
+<sup>2</sup> Sie hat insbesondere folgende Befugnisse:
+
+- a) Sie validiert die Unterlagen, die dem Staatsrat zur Genehmigung unterbreitet werden müssen.
+- b) Sie überwacht die Budgetplanung und -einhaltung im Bereich der Informatik.
+- c) Sie beschliesst bedeutende Informatikprojekte und betreut das Projektportfolio, insbesondere unter den Gesichtspunkten der Projektleitung, der Finanzen und der Einhaltung der Prioritäten des Staatsrats.
+- d) Sie schlichtet im Bereich der Informatik.
+- e) Sie nimmt Stellung zu Verordnungen und Richtlinien, Konzepten und sonstigen wichtigen Informatikfragen, insbesondere solchen, über die der Staatsrat entscheiden muss
+
+###### Art. 3b Delegation des Staatsrats für die Digitalisierung und die Informationssysteme – Arbeitsweise
+
+<sup>1</sup> Die DIS tagt auf Einberufung ihrer Präsidentin oder ihres Präsidenten so oft, wie die Geschäfte dies erfordern.
+
+<sup>2</sup> Das Amt für Informatik und Telekommunikation führt ihr Sekretariat.
+
+<sup>3</sup> Die Staatskanzlerin oder der Staatskanzler und die Direktorin oder der Direktor des Amts für Informatik und Telekommunikation nehmen mit beratender Stimme an den Sitzungen der DIS teil.
 
 ###### Art. 4 Finanzdirektion
 
@@ -61,7 +85,7 @@ beschliesst:
 
 <sup>2</sup> Das ITA hat insbesondere folgende Aufgaben:
 
-- a) Es schlägt zusammen mit den Verwaltungseinheiten zuhanden der IKS die strategischen Ausrichtungen und den Informatikmasterplan für jeden Tätigkeitsbereich vor und sorgt für deren Umsetzung.
+- a) Es schlägt zusammen mit den Verwaltungseinheiten zuhanden der DIS die strategischen Ausrichtungen und den Informatikmasterplan für jeden Tätigkeitsbereich vor und sorgt für deren Umsetzung.
 - b) Es erbringt Informatikdienstleistungen entsprechend den definierten Ausrichtungen und Zielsetzungen.
 - c) Es schlägt die Kriterien für die Priorisierung von Projekten und deren Start entsprechend den verfügbaren Mitteln vor.
 - d) Es führt die IT-Projektportfolios und sorgt dafür, dass das Informatikbudget entsprechend der Prioritätensetzung des Staatsrats auf die Tätigkeitsbereiche verteilt wird.
@@ -79,7 +103,7 @@ beschliesst:
 
 ###### Art. 6 Amt für Informatik und Telekommunikation – Zusammenarbeit
 
-<sup>1</sup> Das ITA erfüllt seine Aufgaben in enger Zusammenarbeit mit den Direktionen des Staatsrats, den Verwaltungseinheiten und allen Stellen, die seine Dienstleistungen in Anspruch nehmen. Sie übermitteln dem ITA alle sachdienlichen Informationen zur Ausführung seiner Aufgaben sowie der Aufgaben der IKS und der Aufgaben der Fachkommissionen.
+<sup>1</sup> Das ITA erfüllt seine Aufgaben in enger Zusammenarbeit mit den Direktionen des Staatsrats, den Verwaltungseinheiten und allen Stellen, die seine Dienstleistungen in Anspruch nehmen. Sie übermitteln dem ITA alle sachdienlichen Informationen zur Ausführung seiner Aufgaben sowie der Aufgaben der DIS und der Aufgaben der Fachkommissionen.
 
 <sup>2</sup> Das ITA berät und unterstützt die Verwaltungseinheiten bei der Projektdefinition, -organisation und -leitung. Es wirkt bei der Anstellung ihres Informatikpersonals mit.
 
@@ -87,7 +111,7 @@ beschliesst:
 
 ###### Art. 7 Informatikkommission des Staates (IKS) – Bildung und Zusammensetzung
 
-<sup>1</sup> Die Informatikkommission des Staates (IKS) ist das Organ des Staatsrats in Informatikbelangen. Sie ist administrativ der Finanzdirektion zugewiesen.
+<sup>1</sup> Die Informatikkommission des Staates (IKS) ist das beratende Organ des Staatsrats in Informatikbelangen. Sie ist administrativ der Finanzdirektion zugewiesen.
 
 <sup>2</sup> Sie wird von der Vorsteherin oder vom Vorsteher der Finanzdirektion präsidiert, und ihr gehören ausserdem sechs bis zehn vom Staatsrat ernannte Mitglieder an:
 
@@ -100,28 +124,17 @@ beschliesst:
 
 ###### Art. 8 Informatikkommission des Staates (IKS) – Aufgaben
 
-<sup>1</sup> Die IKS hat Entscheidungsbefugnis. Sie hat insbesondere folgende Aufgaben:
+<sup>1</sup> Die IKS ist das Verbindungsorgan zwischen der DIS und den Fachkommissionen.
 
-- a) Sie validiert die Unterlagen, die dem Staatsrat zur Genehmigung zu unterbreiten sind.
-- b) Sie definiert, was unter dem Begriff «bedeutende Informatikprojekte» zu verstehen ist.
-- c) Sie beschliesst bedeutende Informatikprojekte und betreut das Projektportfolio, insbesondere unter den Gesichtspunkten der Projektleitung, der Finanzen und der Einhaltung der staatsrätlichen Prioritäten.
-- d) Sie schlichtet bei Uneinigkeit zwischen dem ITA und einer Verwaltungseinheit.
-- e) Sie nimmt Stellung zu Verordnungen und Richtlinien, Konzepten und sonstigen wichtigen Informatikfragen, insbesondere solchen, über die der Staatsrat entscheiden muss.
+- a) …
+- b) …
+- c) …
+- d) …
+- e) …
 
-###### Art. 9 Informatikkommission des Staates (IKS) – Arbeitsweise / Büro
+<sup>2</sup> Sie nimmt zuhanden der DIS Stellung zu bedeutenden Projekten.
 
-<sup>1</sup> Das Büro der IKS ist das Bindeglied zwischen dem Staatsrat und der IKS. Es stellt die operative Leitung der digitalen Transformation des Staates Freiburg sicher. Es schlägt der IKS und/oder dem Staatsrat Massnahmen vor, die für die digitale Transformation des Staates erforderlich sind, und sorgt für ihre Umsetzung.
-
-<sup>2</sup> Die Staatsrätin oder der Staatsrat, welche oder welcher der Finanzdirektion vorsteht, präsidiert das Büro, dem ausserdem folgende Mitglieder angehören:
-
-- a) ein weiteres Mitglied des Staatsrats;
-- b) die Staatskanzlerin oder der Staatskanzler;
-- c) die Chefin oder der Chef des Amts für Personal und Organisation;
-- d) die Direktorin oder der Direktor des ITA.
-
-<sup>3</sup> Das ITA führt das Sekretariat der IKS.
-
-<sup>4</sup> Für die IKS gelten zudem die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
+###### Art. 9 …
 
 ###### Art. 10 Informatikkommission des Staates (IKS) – Entschädigungen
 
@@ -133,7 +146,7 @@ beschliesst:
 
 <sup>2</sup> Eine Fachkommissionen wird jeweils von demjenigen Mitglied der IKS präsidiert, das den betroffenen Tätigkeitsbereich vertritt.
 
-<sup>3</sup> Die Fachkommissionen erhalten ihre Weisungen von der IKS, welche die entsprechenden Mitglieder dafür bezeichnet.
+<sup>3</sup> …
 
 <sup>4</sup> Zusammensetzung, Befugnisse, Aufgaben und Funktionsweise der Fachkommissionen sind in den Anhängen zu dieser Verordnung geregelt.
 
@@ -193,24 +206,24 @@ beschliesst:
 
 <sup>1</sup> Es wird eine Kommission für Informatik im Unterrichtswesen (IKU) eingesetzt.
 
-<sup>2</sup> Diese Kommission ist das Organ der Informatikkommission des Staates (IKS) für Fragen der Informatik im Unterrichtswesen.
+<sup>2</sup> …
 
 ###### Art. A1-2 Zusammensetzung
 
-<sup>1</sup> Der IKU gehören sieben bis zehn Mitglieder an, worunter die oder der Verantwortliche dieses Tätigkeitsbereichs des ITA sowie die oder der Verantwortliche der Fachstelle fri-tic. Die übrigen Mitglieder werden von der IKS ernannt.
+<sup>1</sup> Der IKU gehören sieben bis zehn Mitglieder an, worunter die oder der Verantwortliche dieses Tätigkeitsbereichs des ITA sowie die oder der Verantwortliche der Fachstelle Fritic. Die übrigen Mitglieder werden vom Staatsrat ernannt.
 
 ###### Art. A1-3 Aufgaben – Allgemein
 
 <sup>1</sup> Die IKU hat folgende Aufgaben:
 
 - a) Sie nimmt Stellung zum Gesamtkonzept über die Informations- und Kommunikationstechnologien im Unterrichtswesen, beseitigt Inkompatibilitäten und nutzt alle möglichen Synergien bei seiner Umsetzung.
-- b) Sie erarbeitet die Ausrichtungen und beantragt der IKS das Portfolio der pädagogischen, administrativen und technischen Projekte ihres Zuständigkeitsbereichs.
-- c) Sie gibt zuhanden der IKS ihre Stellungnahme zu den vom ITA in Zusammenarbeit mit der Fachstelle fri-tic aufgestellten technischen und organisatorischen Richtlinien ab.
+- b) Sie erarbeitet die Ausrichtungen und beantragt der DIS das Portfolio der pädagogischen, administrativen und technischen Projekte ihres Zuständigkeitsbereichs.
+- c) Sie gibt zuhanden der DIS ihre Stellungnahme zu den vom ITA in Zusammenarbeit mit der Fachstelle Fritic aufgestellten technischen und organisatorischen Richtlinien ab.
 - d) Sie harmonisiert die Wahl der Informatikmittel, die an den Schulen verwendet werden.
 - e) Sie koordiniert die Budgeteingaben der kantonalen Schulen.
 - f) Sie schlichtet allfällige Uneinigkeiten unter den kantonalen Schulen.
-- g) Sie organisiert Arbeitsgruppen und schlägt der IKS die Bildung von Projektsteuerungsausschüssen vor.
-- h) Sie unterstützt die Fachstelle fri-tic in ihren Koordinationsaufgaben.
+- g) Sie organisiert Arbeitsgruppen und schlägt der DIS die Bildung von Projektsteuerungsausschüssen vor.
+- h) Sie unterstützt die Fachstelle Fritic in ihren Koordinationsaufgaben.
 
 ###### Art. A1-4 Aufgaben – Zuständigkeitsbereich
 
@@ -225,7 +238,7 @@ beschliesst:
 
 <sup>1</sup> Die IKU verfügt über ein Büro und bezeichnet dessen Mitglieder. Das Büro hat die Aufgabe, die Sitzungen der IKU vorzubereiten und die laufenden Geschäfte zu verfolgen. Es analysiert auch die Projekte und leitet seine Analysen gegebenenfalls mit einer Stellungnahme an die IKU weiter.
 
-<sup>2</sup> Das Sekretariat der IKU wird von der Fachstelle fri-tic geführt.
+<sup>2</sup> Das Sekretariat der IKU wird von der Fachstelle Fritic geführt.
 
 <sup>3</sup> Für die IKU gelten zudem die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
 
@@ -235,7 +248,7 @@ beschliesst:
 
 <sup>1</sup> Es wird eine Fachkommission im Bereich des E-Government (E-Governmentkommission, EGovK) eingesetzt.
 
-<sup>2</sup> Diese Kommission ist das Organ der Informatikkommission des Staates (IKS) für Fragen aus diesem Tätigkeitsbereich.
+<sup>2</sup> …
 
 ###### Art. A2-2 Zusammensetzung
 
@@ -269,11 +282,11 @@ beschliesst:
 
 <sup>1</sup> Es wird eine auf das Gerichtswesen spezialisierte Informatikkommission eingesetzt, die Informatikkommission für die Gerichtsbehörden (IKGB).
 
-<sup>2</sup> Diese Kommission ist das Organ der Informatikkommission des Staates (IKS) für Fragen der Informatik im Gerichtswesen.
+<sup>2</sup> …
 
 ###### Art. A3-2 Zusammensetzung
 
-<sup>1</sup> Der IKGB gehören folgende Mitglieder, die von der IKS ernannt werden, an:
+<sup>1</sup> Der IKGB gehören folgende Mitglieder, die vom Staatsrat ernannt werden, an:
 
 - a) eine Kantonsrichterin oder ein Kantonsrichter, die oder der das Präsidium innehat;
 - b) die Generalsekretärin oder der Generalsekretär des Kantonsgerichts, die oder der das Sekretariat führt;
@@ -290,13 +303,13 @@ beschliesst:
 <sup>1</sup> Die IKGB hat folgende Aufgaben:
 
 - a) Sie nimmt die Bedarfsabklärung vor, bestimmt die allgemeinen Ausrichtungen des Informationssystems der Gerichtsbehörden und überwacht ihre Umsetzung.
-- b) Sie erlässt gegebenenfalls und nach Validierung durch die IKS die speziell für die Gerichtsbehörden geltenden Bestimmungen über die Informatikausstattung.
-- c) Sie unterbreitet der IKS das Projektportfolio ihres Zuständigkeitsbereichs sowie alle sonstigen Anträge.
-- d) Sie gibt zuhanden der IKS ihre Stellungnahme zu den vom ITA ausgearbeiteten Richtlinien und zu Vernehmlassungen, welche die Informatik und Telekommunikation betreffen, ab.
-- e) Sie wählt die von den Gerichtsbehörden verwendeten Softwareanwendungen aus; die Zuständigkeit der IKS bleibt vorbehalten.
+- b) Sie erlässt gegebenenfalls und nach Validierung durch die DIS die speziell für die Gerichtsbehörden geltenden Bestimmungen über die Informatikausstattung.
+- c) Sie unterbreitet der DIS das Projektportfolio ihres Zuständigkeitsbereichs sowie alle sonstigen Anträge.
+- d) Sie gibt zuhanden der DIS ihre Stellungnahme zu den vom ITA ausgearbeiteten Richtlinien und zu Vernehmlassungen, welche die Informatik und Telekommunikation betreffen, ab.
+- e) Sie wählt die von den Gerichtsbehörden verwendeten Softwareanwendungen aus; die Zuständigkeit der DIS bleibt vorbehalten.
 - f) Sie nimmt Stellung zu den Budgeteingaben der Gerichtsbehörden.
 - g) Sie schlichtet bei allfälligen Streitigkeiten in IT-Belangen unter den Gerichtsbehörden.
-- h) Sie organisiert Arbeitsgruppen und schlägt der IKS die Bildung von Projektsteuerungsausschüssen vor.
+- h) Sie organisiert Arbeitsgruppen und schlägt der DIS die Bildung von Projektsteuerungsausschüssen vor.
 
 ###### Art. A3-4 Zuständigkeitsbereich
 
@@ -316,7 +329,7 @@ beschliesst:
 
 <sup>1</sup> Es wird eine Kommission der Generalsekretärinnen und Generalsekretäre für Informatikbelange (KGSI) eingesetzt, um die festgelegten Ziele und die für die Informatik bereitgestellten Mittel in den Bereichen, die nicht von anderen Fachkommissionen abgedeckt werden, im Gleichgewicht zu halten.
 
-<sup>2</sup> Die KGSI ist das Organ der Informatikkommission des Staates (IKS) für alle Projekte in diesen Bereichen.
+<sup>2</sup> …
 
 ###### Art. A4-2 Zusammensetzung
 
@@ -331,7 +344,7 @@ beschliesst:
 <sup>1</sup> Die KGSI hat folgende Aufgaben:
 
 - a) Sie koordiniert die Budgeteingaben für Projekte in ihrem Zuständigkeitsbereich und nimmt dazu Stellung.
-- b) Sie stellt sicher, dass das Projektportfolio mit der vom Staatsrat beschlossenen strategischen Ausrichtung (Regierungsprogramm und Finanzplan) übereinstimmt, legt die Prioritäten fest und unterbreitet das Portfolio der IKS.
+- b) Sie stellt sicher, dass das Projektportfolio mit der vom Staatsrat beschlossenen strategischen Ausrichtung (Regierungsprogramm und Finanzplan) übereinstimmt, legt die Prioritäten fest und unterbreitet das Portfolio der DIS.
 - c) Sie überwacht den allgemeinen Verlauf der Projekte des Portfolios.
 
 ###### Art. A4-4 Funktionsweise und Entschädigung
@@ -367,15 +380,61 @@ beschliesst:
 | 12.02.2019 | Art. A4-2 | eingefügt | 12.02.2019 | 2019_012 |
 | 12.02.2019 | Art. A4-3 | eingefügt | 12.02.2019 | 2019_012 |
 | 12.02.2019 | Art. A4-4 | eingefügt | 12.02.2019 | 2019_012 |
+| 14.12.2020 | Art. 3 Abs. 1, g) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 3a | eingefügt | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 3b | eingefügt | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 5 Abs. 2, a) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 6 Abs. 1 | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 7 Abs. 1 | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 Abs. 1 | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 Abs. 1, a) | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 Abs. 1, b) | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 Abs. 1, c) | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 Abs. 1, d) | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 Abs. 1, e) | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 8 Abs. 2 | eingefügt | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 9 | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 11 Abs. 3 | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-1 Abs. 2 | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-2 Abs. 1 | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-3 Abs. 1, b) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-3 Abs. 1, c) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-3 Abs. 1, g) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-3 Abs. 1, h) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A1-5 Abs. 2 | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A2-1 Abs. 2 | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-1 Abs. 2 | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-2 Abs. 1 | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-3 Abs. 1, b) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-3 Abs. 1, c) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-3 Abs. 1, d) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-3 Abs. 1, e) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A3-3 Abs. 1, h) | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A4-1 Abs. 2 | aufgehoben | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. A4-3 Abs. 1, b) | geändert | 01.01.2021 | 2020_185 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 03.11.2015 | 03.11.2015 | 2015_111 |
+| Art. 3 Abs. 1, g) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 3a | eingefügt | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 3b | eingefügt | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. 4 | geändert | 22.08.2017 | 01.10.2017 | 2017_072 |
 | Art. 4 | geändert | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Art. 5 Abs. 2, a) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 6 Abs. 1 | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 7 Abs. 1 | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 Abs. 1 | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 Abs. 1, a) | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 Abs. 1, b) | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 Abs. 1, c) | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 Abs. 1, d) | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 Abs. 1, e) | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 8 Abs. 2 | eingefügt | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. 9 | Titel geändert | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. 9 Abs. 1 | geändert | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. 9 Abs. 2 | geändert | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. 9 Abs. 2, a) | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
@@ -384,10 +443,28 @@ beschliesst:
 | Art. 9 Abs. 2, d) | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. 9 Abs. 3 | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. 9 Abs. 4 | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 11 Abs. 3 | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-1 Abs. 2 | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-2 Abs. 1 | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. A1-3 | geändert | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Art. A1-3 Abs. 1, b) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-3 Abs. 1, c) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-3 Abs. 1, g) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-3 Abs. 1, h) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A1-5 Abs. 2 | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A2-1 Abs. 2 | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Abschnitt A3 | eingefügt | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Art. A3-1 Abs. 2 | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-2 Abs. 1 | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-3 Abs. 1, b) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-3 Abs. 1, c) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-3 Abs. 1, d) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-3 Abs. 1, e) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. A3-3 Abs. 1, h) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Abschnitt A4 | eingefügt | 12.02.2019 | 12.02.2019 | 2019_012 |
 | Art. A4-1 | eingefügt | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-1 Abs. 2 | aufgehoben | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. A4-2 | eingefügt | 12.02.2019 | 12.02.2019 | 2019_012 |
 | Art. A4-3 | eingefügt | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-3 Abs. 1, b) | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. A4-4 | eingefügt | 12.02.2019 | 12.02.2019 | 2019_012 |
