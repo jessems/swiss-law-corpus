@@ -3,107 +3,90 @@ jurisdiction: "ZG"
 number: "841.712"
 title: "Verordnung über die maximal anrechenbaren Kosten für Tagestaxen bei den Ergänzungsleistungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/115234/de"
+version: "2021-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/841.712/versions/2167/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21129"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 841.712
 
-Verordnung
-über die maximal anrechenbaren Kosten für Tagestaxen bei
-den Ergänzungsleistungen
-Vom 15. März 2011 (Stand 1. Januar 2013)
+Verordnung<br>über die maximal anrechenbaren Kosten für Tagestaxen bei den Ergänzungsleistungen
+
+Vom 15. März 2011 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 2 Abs. 1 und 2 Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(EG ELG) vom 8. Mai 20081),
+
+gestützt auf § 2 Abs. 1 und 2 Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EG ELG) vom 8. Mai 2008[^1],
+
 beschliesst:
-§ 1
-1
-Die maximal anrechenbaren Kosten für Tagestaxen für Personen, die dauernd oder längere Zeit in einem kantonal anerkannten Heim bzw. in einem
-Heim mit kantonaler Betriebsbewilligung oder Spital leben sowie für Personen in einem Behindertenwohnheim betragen: *
-a) bei Personen ohne Pflegeeinstufung: 343 %
-b) bei Personen mit der Pflegestufe 1 bis 3: 349 %
-c) bei Personen mit der Pflegestufe 4 bis 6: 354 %
-d) bei Personen mit der Pflegestufe 7 bis 9: 363 %
-e) bei Personen mit der Pflegestufe 10 bis 12: 371 %
-f)
-bei jungen Pflegebedürftigen im Pflegezentrum Baar: 389 %
-g) * bei Aufenthalt in einem Behindertenwohnheim: 343 %
-h) in den übrigen Fällen: 225 %
+
+###### § 1
+
+<sup>1</sup> Die maximal anrechenbaren Kosten für den Aufenthalt von Personen, die dauernd oder längere Zeit in einem kantonal anerkannten Heim bzw. in einem Heim mit kantonaler Betriebsbewilligung oder Spital leben sowie für Personen in einem Behindertenwohnheim betragen: \*
+
+- a) \* bei Aufenthalt in einem Pflegeheim oder Spital: 347 %
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* bei jungen Pflegebedürftigen im Pflegezentrum Baar, die eine spezifische Infrastruktur angemessen nutzen: 389 %
+- g) \* bei Aufenthalt in einem Behindertenwohnheim: 347 %
+- h) \* in den übrigen Fällen: 250 %
+- i) \* bei psychiatrisch erkrankten Personen in der Spezialabteilung im Pflegezentrum Frauensteinmatt oder in einer vergleichbaren Institution: 389 %
+
 des Betrages für den allgemeinen Lebensbedarf bei Alleinstehenden gemäss Art. 10 Abs. 1 Bst. a Ziff. 1 ELG.
-§ 2
-1
-Diese Verordnung tritt rückwirkend am 1. Januar 2011 in Kraft.
 
-1)
+<sup>2</sup> Hat die Person einen Eigenanteil an die Pflege zu leisten, erhöhen sich die maximal anrechenbaren Kosten gemäss Abs. 1 um den im Kanton Zug geltenden Ansatz der Patientenbeteiligung. \*
 
-BGS 841.7
+###### § 1a \* Besitzstand bei Personen in Heimen
+
+<sup>1</sup> Liegen bei unverändertem Heimaufenthalt die anrechenbaren Kosten für den Aufenthalt nach neuem Recht tiefer als nach bisherigem Recht, so werden die Ergänzungsleistungen weiter nach dem bisherigen Recht berechnet.
+
+###### § 2
+
+<sup>1</sup> Diese Verordnung tritt rückwirkend am 1. Januar 2011 in Kraft.
 
 GS 31, 81
 
-1
+# Änderungstabelle - Nach Beschluss
 
-841.712
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 15.03.2011 | 01.01.2011 | Erlass | Erstfassung | GS 31, 81 |
+| 06.12.2011 | 01.01.2013 | § 1 Abs. 1 | geändert | GS 31, 339 |
+| 06.12.2011 | 01.01.2013 | § 1 Abs. 1, g) | geändert | GS 31, 339 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, a) | geändert | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, b) | aufgehoben | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, c) | aufgehoben | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, d) | aufgehoben | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, e) | aufgehoben | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, f) | geändert | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, g) | geändert | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, h) | geändert | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 1, i) | eingefügt | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1 Abs. 2 | eingefügt | GS 2020/078 |
+| 24.11.2020 | 01.01.2021 | § 1a | eingefügt | GS 2020/078 |
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-15.03.2011
-06.12.2011
-06.12.2011
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.03.2011 | 01.01.2011 | Erstfassung | GS 31, 81 |
+| § 1 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | GS 31, 339 |
+| § 1 Abs. 1 | 24.11.2020 | 01.01.2021 | geändert | GS 2020/078 |
+| § 1 Abs. 1, a) | 24.11.2020 | 01.01.2021 | geändert | GS 2020/078 |
+| § 1 Abs. 1, b) | 24.11.2020 | 01.01.2021 | aufgehoben | GS 2020/078 |
+| § 1 Abs. 1, c) | 24.11.2020 | 01.01.2021 | aufgehoben | GS 2020/078 |
+| § 1 Abs. 1, d) | 24.11.2020 | 01.01.2021 | aufgehoben | GS 2020/078 |
+| § 1 Abs. 1, e) | 24.11.2020 | 01.01.2021 | aufgehoben | GS 2020/078 |
+| § 1 Abs. 1, f) | 24.11.2020 | 01.01.2021 | geändert | GS 2020/078 |
+| § 1 Abs. 1, g) | 06.12.2011 | 01.01.2013 | geändert | GS 31, 339 |
+| § 1 Abs. 1, g) | 24.11.2020 | 01.01.2021 | geändert | GS 2020/078 |
+| § 1 Abs. 1, h) | 24.11.2020 | 01.01.2021 | geändert | GS 2020/078 |
+| § 1 Abs. 1, i) | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020/078 |
+| § 1 Abs. 2 | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020/078 |
+| § 1a | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020/078 |
 
-Inkrafttreten
-01.01.2011
-01.01.2013
-01.01.2013
-
-Element
-Erlass
-§ 1 Abs. 1
-§ 1 Abs. 1, g)
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-GS Fundstelle
-GS 31, 81
-GS 31, 339
-GS 31, 339
-
-841.712
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 1 Abs. 1
-§ 1 Abs. 1, g)
-
-Beschluss
-15.03.2011
-06.12.2011
-06.12.2011
-
-Inkrafttreten
-01.01.2011
-01.01.2013
-01.01.2013
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-GS Fundstelle
-GS 31, 81
-GS 31, 339
-GS 31, 339
-
-3
+[^1]: BGS 841.7
