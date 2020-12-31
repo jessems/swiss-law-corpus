@@ -4,18 +4,18 @@ sr: "415.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/975"
 title: "Ordinanza del 18 dicembre 2020 sulla concessione di contributi a fondo perso e di mutui ai club degli sport di squadra di livello professionistico e semiprofessionistico per l'attenuazione delle conseguenze dell'epidemia di COVID-19 (Ordinanza COVID-19 sport di squadra)"
 lang: "it"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/975/20201219/it/xml/fedlex-data-admin-ch-eli-cc-2020-975-20201219-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/975/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-975-20210101-it-xml-1.xml"
 format: "akn"
 ---
 
 415.022
 
-Ordinanza <br>sulla concessione di contributi a fondo perso e di mutui<br>ai club degli sport di squadra di livello professionistico<br>e semiprofessionistico per l’attenuazione delle conseguenze dell’epidemia di COVID-19
+Ordinanza<br>sulla concessione di contributi a fondo perso e di mutui<br>ai club degli sport di squadra di livello professionistico<br>e semiprofessionistico per l’attenuazione delle conseguenze dell’epidemia di COVID-19
 
 (Ordinanza COVID-19 sport di squadra)
 
-del 18 dicembre 2020 (Stato 19 dicembre 2020)
+del 18 dicembre 2020 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -41,17 +41,21 @@ La richiesta deve contenere tutte le informazioni necessarie alla concessione de
 
 - a. le entrate derivanti dalla vendita dei biglietti delle partite del campionato nazionale nella stagione 2018/2019, con indicazione dei biglietti singoli e degli abbonamenti stagionali venduti, dei pacchetti d’ingresso e degli ingressi gratuiti, nonché il numero di spettatori ufficiale per partita di campionato nazionale;
 - b. le categorie di biglietti con i rispettivi prezzi di vendita al dettaglio nella stagione 2020/2021;
-- c. eventuali prestazioni in denaro ricevute nel quadro del pacchetto di aiuti che la Confederazione ha concesso a Swiss Olympic per la stabilizzazione del settore dello sport in virtù dell’articolo 4 della legge del 17 giugno 2011[^2] sulla promozione dello sport (LPSpo) e, se del caso, la prova che tali prestazioni in denaro sono state rimborsate;
-- d. una dichiarazione esplicita che con la richiesta per il 2021 il club rinuncia alle prestazioni in denaro provenienti dal pacchetto di aiuti che la Confederazione ha concesso a Swiss Olympic per la stabilizzazione del settore dello sport in virtù dell’articolo 4 LPSpo;
+- c. e d.[^2] ...
 - e. i salari comprensivi di tutti i premi, i bonus e gli altri vantaggi pecuniari (redditi) delle persone impiegate dal club, corrisposti annualmente, alla fine della stagione 2018/2019 nonché alla data della presentazione della richiesta; i redditi devono essere documentati mediante copia dei rispettivi contratti e certificati di salario;
+- [tab] e<sup>bis</sup>.[^3] i redditi delle persone impiegate dal club, corrisposti annualmente, alla fine della stagione 2019/2020; su richiesta dell’Ufficio federale dello sport (UFSPO), i redditi devono essere documentati mediante copia dei rispettivi contratti e certificati di salario;
 - f. i conti annuali sottoposti a revisione contabile del club dall’inizio della stagione 2018/2019 e un bilancio intermedio attuale;
 - g. le attività e le liberalità del club nel settore della promozione dei settori giovanili e dello sport femminile nella stagione 2018/2019.
 
 <sup>3</sup> Se un club chiede che per il calcolo del reddito medio si tenga conto dei redditi degli impiegati al 13 marzo 2020, la richiesta deve inoltre contenere il reddito a tale data.
 
+<sup>4</sup> Un club che nella richiesta dichiara di non ridurre i redditi secondo l’articolo 6 può rinunciare a presentare le informazioni di cui alla lettera e.[^4]
+
 ###### Art. 3 Entrate derivanti dalla vendita dei biglietti nella stagione 2018/2019
 
 <sup>1</sup> Le entrate medie derivanti dalla vendita dei biglietti nella stagione 2018/2019 sono calcolate sulla base delle entrate derivanti dai biglietti singoli e dagli abbonamenti stagionali venduti nonché dalle entrate derivanti dalla vendita dei pacchetti d’ingresso dedotto il valore dei relativi servizi di ristorazione e di altre prestazioni di servizio particolari.
+
+<sup>1bis</sup> Una volta dedotto il valore dei servizi di ristorazione e di altre prestazioni di servizio particolari, il valore computabile di biglietti che sono parte di pacchetti d’ingresso non può superare l’importo di 250 franchi per partite della massima lega nell’hockey su ghiaccio e nel calcio maschili nonché di 125 franchi per partite nelle leghe rimanenti.[^5]
 
 <sup>2</sup> Se nella stagione 2018/2019 un club ha giocato in una lega inferiore rispetto a quella in cui ha giocato nella stagione 2020/2021, l’importo calcolato secondo il capoverso 1 è aumentato del 100 per cento.
 
@@ -67,22 +71,18 @@ La richiesta deve contenere tutte le informazioni necessarie alla concessione de
 
 <sup>1</sup>
 
-Le richieste riguardanti le partite della stagione 2020/2021 devono essere presentate:
+Le richieste devono essere presentate:
 
-- a. entro il 31 gennaio 2021, per le partite dal 29 ottobre 2020 al 31 dicembre 2020;
-- b. entro il 31 marzo 2021, per le partite dal 1° gennaio 2021 al 28 febbraio 2021;
-- c. entro il 31 maggio 2021, per le partite dal 1° marzo 2021 al 30 aprile 2021;
-- d. entro il 31 luglio 2021, per le partite dal 1° maggio 2021 al 30 giugno 2021;
-- e. entro il 30 settembre 2021, per le partite dal 1° luglio 2021 al 31 agosto 2021;
-- f. entro il 30 novembre 2021, per le partite dal 1° settembre 2021 al 31 ottobre 2021.
+- a. entro il 30 aprile 2021, per le partite dal 1° gennaio 2021 al 31 marzo 2021;
+- b. entro il 31 luglio 2021, per le partite dal 31 marzo 2021 alla fine della stagione 2020/2021.[^6]
 
-<sup>2</sup> L’Ufficio federale dello sport (UFSPO) si pronuncia in merito alle richieste mediante decisione.
+<sup>2</sup> L’UFSPO si pronuncia in merito alle richieste mediante decisione.[^7]
 
 <sup>3</sup>
 
 Non sono versati contributi:
 
-- a. per le partite dal 29 ottobre 2020 al 31 dicembre 2020 se nel 2020 il club ha ricevuto prestazioni in denaro nel quadro del pacchetto di aiuti che la Confederazione ha concesso a Swiss Olympic per la stabilizzazione del settore dello sport in virtù dell’articolo 4 LPSpo[^3] e non le ha rimborsate;
+- a.[^8] ...
 - b. per le partite annullate.
 
 <sup>4</sup> I contributi per le partite rinviate sono versati per il periodo in cui la partita è recuperata, a condizione che in quel momento siano ancora soddisfatte le condizioni per la concessione di contributi.
@@ -97,13 +97,25 @@ Non sono versati contributi:
 
 <sup>4</sup> Se un club lo richiede, l’UFSPO può tenere conto del reddito medio annuo al 13 marzo 2020.
 
-###### Art. 7 Aumento del reddito in caso di promozione in una lega superiore
+<sup>5</sup> Il club deve mantenere il reddito medio ridotto fino al 31 dicembre 2021.[^9]
 
-Il reddito medio delle persone di cui all’articolo 6 capoverso 1 in un club che al termine della stagione 2019/2020 è stato promosso in una lega superiore può aumentare del 50 per cento al massimo.
+###### Art. 6a[^10] Massa salariale della stagione 2019/2020
+
+<sup>1</sup> È considerata massa salariale di un club nella stagione 2019/2020 secondo l’articolo 12*b* capoverso 6 lettera c della legge COVID-19 del 25 settembre 2020 la somma dei redditi concordati contrattualmente per quella stagione.
+
+<sup>2</sup> Adeguamenti strutturali nel club, che non concernono l’esercizio della squadra che partecipa a una delle leghe di cui all’articolo 12*b* capoverso 1 della legge COVID-19, comportano un corrispondente adeguamento della massa salariale.
+
+###### Art. 7[^11] Aumento del reddito in caso di promozione in una lega superiore
+
+I club che al termine della stagione 2019/2020 sono stati promossi in una lega superiore possono aumentare del 50 per cento al massimo la massa salariale di cui all’articolo 12*b* capoverso 6 lettera c della legge COVID-19 del 25 settembre 2020.
 
 ###### Art. 8 Prosecuzione della promozione dei settori giovanili<br>e dello sport femminile
 
 La promozione dei settori giovanili e dello sport femminile comprende tutte le misure del club, in particolare le attività e liberalità nel settore della promozione dello sport di bambini e giovani nonché dello sport femminile.
+
+###### Art. 8a[^12] Determinazione dei contributi
+
+I contributi si basano sui crediti esistenti e sul principio della parità di trattamento di tutti i richiedenti.
 
 **Art. 9** Rapporti e pubblicazione
 
@@ -116,6 +128,10 @@ Per i cinque anni successivi all’ottenimento di contributi, il club deve prese
 - c. le misure nel settore della promozione dei settori giovanili e dello sport femminile.
 
 <sup>2</sup> L’UFSPO informa il pubblico in merito al rapporto presentato dai club.
+
+###### Art. 9a[^13] Restituzione di contributi
+
+Se un club elude le condizioni di cui all’articolo 12*b* capoverso 6 della legge COVID-19 del 25 settembre 2020 o se dissimula l’inosservanza di tali condizioni, i contributi si considerano concessi indebitamente. L’UFSPO chiede la restituzione dei contributi ai sensi della legge sui sussidi del 5 ottobre 1990[^14].
 
 **Art. 10** Rimborso dei contributi
 
@@ -132,7 +148,7 @@ Al club che ne fa richiesta possono essere concessi mutui in via sussidiaria ris
 
 ###### Art. 12 Computo dei mutui precedenti
 
-I mutui che sono stati concessi sulla base dell’ordinanza COVID-19 sport di squadra del 4 novembre 2020[^4] sono computati nel calcolo dell’importo massimo secondo l’articolo 13 capoverso 2 della legge COVID-19 del 25 settembre 2020.
+I mutui che sono stati concessi sulla base dell’ordinanza COVID-19 sport di squadra del 4 novembre 2020[^15] sono computati nel calcolo dell’importo massimo secondo l’articolo 13 capoverso 2 della legge COVID-19 del 25 settembre 2020.
 
 ###### Art. 13 Garanzia
 
@@ -182,7 +198,7 @@ L’UFSPO esegue la presente ordinanza.
 
 ###### Art. 17 Abrogazione di un altro atto normativo
 
-L’ordinanza COVID-19 sport di squadra del 4 novembre 2020[^5] è abrogata.
+L’ordinanza COVID-19 sport di squadra del 4 novembre 2020[^16] è abrogata.
 
 ###### Art. 18 Entrata in vigore e durata di validità
 
@@ -191,7 +207,18 @@ L’ordinanza COVID-19 sport di squadra del 4 novembre 2020[^5] è abrogata.
 <sup>2</sup> Ha effetto sino al 31 dicembre 2021.
 
 [^1]: RS 818.102
-[^2]: RS 415.0
-[^3]: RS 415.0
-[^4]: RU 2020 4581
-[^5]: [RU 2020 4581]
+[^2]: Abrogate dal n. I dell’O del 31 mar. 2021, con effetto dal 1° gen. 2021 (RU 2021 181).
+[^3]: Introdotta dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^4]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^5]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^6]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^7]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^8]: Abrogata dal n. I dell’O del 31 mar. 2021, con effetto dal 1° gen. 2021 (RU 2021 181).
+[^9]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^10]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^11]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^12]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^13]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^14]: RS 616.1
+[^15]: RU 2020 4581
+[^16]: [RU 2020 4581]
