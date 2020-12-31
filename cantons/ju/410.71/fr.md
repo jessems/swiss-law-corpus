@@ -1,540 +1,355 @@
 ---
 jurisdiction: "JU"
 number: "410.71"
-title: "Ordonnance concernant le service de santé scolaire"
+title: "Ordonnance concernant l'unité de santé scolaire"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189699/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/261662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9537"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-410.71
+Ordonnance concernant l'unité de santé scolaire[^1]
 
-Ordonnance
-concernant le service de santé scolaire
 du 5 décembre 2000
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 27, alinéa 4, de la loi fédérale du 19 avril 1978 sur la formation
-professionnelle1),
-vu l'article 23 de l'ordonnance fédérale du 7 novembre 1979 sur la formation
-professionnelle2),
-vu les articles 11 à 26 de la loi fédérale du 18 décembre 1970 sur la lutte contre
-les maladies transmissibles de l'homme3),
-vu l'article 6 de la loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose 4),
-vu les articles 60, 77 et 135 à 137 de la loi scolaire du 20 décembre 19905),
-vu l'article 5, alinéa 2, de la loi du 26 mai 1982 sur la formation du corps
-enseignant6),
-vu l'article 89 de la loi du 9 novembre 1978 sur les écoles moyennes 7) ,
-vu l'article 9 de la loi du 13 décembre 1990 sur la formation professionnelle 8),
-vu l'article 3, alinéa 1, de la loi du 10 mai 1984 sur l'enseignement privé 9),
-vu les articles 7, 9, 10 et 26 de la loi sanitaire du 14 décembre 199010),
-vu l'article 11 de la loi du 19 décembre 1997 sur la formation professionnelle en
-agriculture et en économie familiale11),
+
+vu l'article 21 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l'homme[^2],
+
+vu l'article 137 de la loi du 20 décembre 1990 sur l'école obligatoire[^3],[^4]
+
 arrête :
 
-SECTION 1 : Dispositions générales
-Champ
-d'application
-
-Article premier La présente ordonnance règle l'organisation, les activités et le
-financement du service de santé scolaire.
-
-1
-
-410.71
-
-Terminologie
-
-Art. 2 Les termes de la présente ordonnance qui désignent des personnes
-s'appliquent indifféremment aux femmes et aux hommes.
-
-Objectifs
-
-Art. 3 Le service de santé scolaire vise à :
-a) promouvoir la santé et prévenir les problèmes de santé dans le milieu
-scolaire;
-b) protéger la santé des élèves, des enseignants et du personnel des écoles;
-c) maintenir un environnement scolaire favorable au développement et à la
-santé des élèves.
-
-Destinataires
-
-Art. 4 1 Le service de santé scolaire incite l'élève à utiliser et développer ses
-compétences personnelles; il accompagne et soutient l'élève et son entourage
-dans cette démarche.
-2
+# SECTION 1 : Dispositions générales
 
-Il collabore avec les parents, les associations de parents et les autres
-professionnels concernés.
-Moyens
+###### Article premier Champ d'application
 
-Art. 5 Pour réaliser ses objectifs, le service de santé scolaire utilise notamment
-les moyens suivants :
-a) l'éducation à la santé, des actions de promotion de la santé et de prévention;
-b) le soutien individuel, voire les premiers soins, aux élèves, aux enseignants
-et au personnel des écoles;
-c) le dépistage de maladies, d'infirmités ou de troubles auprès des élèves, des
-enseignants et du personnel des écoles;
-d) la mise en place d'un environnement scolaire favorable au développement
-des élèves.
-
-Ecoles
-
-Art. 6 Les écoles publiques ou privées ouvertes dans le Canton, qui accueillent
-à longueur de journées ou de semaines des enfants ou adolescents, y compris
-les foyers et internats ayant leur propre école, ainsi que les institutions
-spécialisées reconnues par l'assurance-invalidité, assurent la mise en œuvre
-des prestations du service de santé scolaire.
-
-Autorités
-scolaires
-
-Art. 7 1 L'organisation et la surveillance des activités du service de santé
-scolaire incombe à l'autorité scolaire.
-2 Sont réputés autorités scolaires :
-
-a) la commission d'école pour les écoles publiques;
-b) la commission de surveillance pour les foyers, internats et institutions
-spécialisées, les écoles professionnelles et l'Institut pédagogique;
-c) l'organe directeur pour les écoles privées.
-2
-
-410.71
-3 Le directeur d'école veille à la bonne marche du service de santé scolaire.
-
-Service de la
-santé
-
-Art. 8 Le Service de la santé assure l'organisation générale du service de santé
-scolaire dans les écoles en collaboration avec les Services de l'enseignement
-et de la formation professionnelle. Il assiste les autorités scolaires dans leurs
-tâches.
-
-Commission
-cantonale de
-santé scolaire
-a) Période de
-fonction et
-constitution
+La présente ordonnance règle l'organisation, les activités et le financement de l'unité de santé scolaire[^5].
 
-Art. 916) 1 Les membres de la commission cantonale de santé scolaire sont
-nommés pour la législature. Ceux qui sont nommés en cours de période le sont
-pour la fin de celle-ci.18)
-2 Les membres de la commission sont rééligibles.
-3 Le Gouvernement nomme le président de la commission cantonale de santé
-
-scolaire. Pour le surplus, la commission se constitue elle-même.
-4 Le Service de la santé assume
-
-le secrétariat de la commission de santé
-
-scolaire.
-b) Attributions
-
-Art. 9a17) La commission de santé scolaire a les attributions suivantes :
-a) elle préavise, à l'intention du Gouvernement, les questions concernant le
-service de santé scolaire et le service dentaire scolaire;
-b) elle formule les propositions de nomination des dentistes de confiance au
-Département de la Santé et des Affaires sociales (dénommé ci-après :
-"Département");
-c) elle peut proposer des mesures concernant le service de santé scolaire et
-le service dentaire scolaire aux services concernés;
-d) elle accomplit toute autre tâche qui lui est attribuée par la législation ou par
-le Gouvernement ou le Département.
-SECTION 2 : Organisation
-
-Principes
-
-Art. 10 1 Le service de santé scolaire est un service auxiliaire de l'école.
-2
-
-Son organisation est déterminée par la législation scolaire fédérale et
-cantonale.
-3 Les autorités et personnes chargées du service de santé scolaire exercent
-
-une fonction publique; elles collaborent avec les autres services auxiliaires de
-l'école et avec les services spécialisés.
-
-3
-
-410.71
-
-Structure de
-base
-
-Art. 11 1 Le service de santé scolaire est assumé par les infirmières et les
-médecins scolaires.
-2 Les enseignants, les directeurs d'école et les autorités scolaires contribuent,
-
-dans le cadre de leurs activités usuelles, aux objectifs visés par le service de
-santé scolaire.
-3 Des enseignants chargés d'une mission spéciale, notamment en qualité de
-
-médiateur ou d'animateur de santé, collaborent au service de santé scolaire par
-leur intervention, par exemple en matière de dépistage, de prévention et de
-promotion de la santé.
-4 Les acteurs du service de santé scolaire ainsi que les milieux intéressés se
-
-réunissent au sein d'un forum de santé scolaire qui sert de lieu de coordination,
-d'information et d'échange.
-Secteurs de
-santé scolaire
+###### Art. 2 Terminologie
 
-Art. 12 1 Le Département définit, d'entente avec les Départements de
-l'Education et de l'Economie, des secteurs de santé scolaire regroupant
-plusieurs écoles; le Gouvernement arrête leur dotation en personnel.
-2
+Les termes de la présente ordonnance qui désignent des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Le Département désigne, pour chaque secteur, l'école qui sert de base
-administrative aux infirmières et médecins scolaires.
-Médecin et
-infirmière
-scolaires
+###### Art. 3 Objectifs
 
-Art. 13 1 Le Gouvernement engage un ou plusieurs médecins scolaires et une
-ou plusieurs infirmières scolaires pour chaque secteur.
-2
-
-Le Gouvernement peut désigner une infirmière déléguée et un médecin
-délégué responsables de la coordination de la santé scolaire dans l'ensemble
-du Canton; ils secondent le médecin cantonal dans l'accomplissement de ses
-tâches relevant de la santé à l'école.
-3 Seules des personnes titulaires d'une autorisation de pratiquer leur profession
-
-sur le territoire cantonal peuvent être engagées.
-4 Les infirmières et médecins scolaires sont rémunérés à l'heure, au mois ou à
-
-l'année selon les échelles fixées par le Gouvernement.
-
-4
-
-410.71
-5 Pour le surplus, les rapports de service sont régis par le contrat de droit
-
-administratif et la législation applicable aux fonctionnaires cantonaux.
-Mission et tâches
-de l'infirmière
-scolaire
+L'unité de santé scolaire[^5] vise à :
 
-Art. 14 1 L'infirmière scolaire entreprend des actions de dépistage, de
-prévention, de conseil, d'information et d'éducation à la santé.
-2 A cet effet, elle assume notamment les tâches suivantes :
+- a) promouvoir la santé et prévenir les problèmes de santé dans le milieu scolaire;
+- b) protéger la santé des élèves, des enseignants et du personnel des écoles;
+- c) maintenir un environnement scolaire favorable au développement et à la santé des élèves.
 
-a) écouter, informer et soutenir les élèves, les parents et les enseignants;
-b) contribuer à l'éducation à la santé;
-c) effectuer des contrôles de santé, par exemple des dépistages ponctuels, ou
-suivre des situations, notamment celles signalées aux parents;
-d) analyser le bilan de santé des élèves avec le médecin scolaire;
-e) sous la responsabilité médicale du médecin scolaire, procéder à des
-vaccinations d'élèves;
-f) assumer les premiers soins dans le cadre de l'activité scolaire.
-3 L'infirmière scolaire établit et gère les dossiers-santé des élèves; elle établit
+###### Art. 4 Destinataires
 
-un rapport annuel qui résume ses activités.
-4
+<sup>1</sup> L'unité de santé scolaire[^5] incite l'élève à utiliser et développer ses compétences personnelles; elle accompagne et soutient l'élève et son entourage dans cette démarche.
 
-Elle collabore avec la direction et les enseignants, en particulier les
-médiateurs et les animateurs de santé.
-5 Elle peut coordonner les interventions de différents acteurs appelés à assister
+<sup>2</sup> Elle collabore avec les parents, les associations de parents et les autres professionnels concernés.
 
-un élève qui présente un problème de santé.
-6 Pour le surplus, les activités de l'infirmière scolaire sont fixées dans un cahier
-
-des charges défini par le Service de la santé.
-Tâches du
-médecin scolaire
-
-Art. 15 1 Le médecin scolaire est le responsable médical du service de santé
-scolaire du secteur qui lui a été attribué.
-2 Il est le conseiller de l'autorité scolaire et du corps enseignant pour tout ce qui
-
-a trait à la santé.
-3
-
-Il organise et effectue les vaccinations avec le concours de l'infirmière
-scolaire.
-4 Il collabore aux actions de prévention et de promotion de la santé organisées
-
-par l'école.
-
-5
-
-410.71
-5 Il s'occupe particulièrement des élèves victimes de troubles de santé, de
-
-développement ou de comportement, notamment en cas de maltraitance ou
-d'abus; il prend ou propose des mesures propres à y remédier.
-6 Pour le surplus, les activités du médecin scolaire sont fixées dans un cahier
-
-des charges défini par le Service de la santé.
-Art. 1620)
-Rôle des
-enseignants
-
-Art. 17 1 Les enseignants s'efforcent de traiter, dans le cadre de
-l'enseignement, des aspects relevant de l'éducation à la santé.
-2 Ils peuvent participer à des actions de promotion de la santé entreprises au
+###### Art. 5 Moyens
 
-sein de l'école.
-3 Ils signalent au médecin scolaire et/ou à l'infirmière scolaire les élèves qui
+Pour réaliser ses objectifs, l'unité de santé scolaire utilise notamment les moyens suivants[^6] :
 
-rencontrent, à leur avis, des problèmes de santé, de développement ou de
-comportement, ou qui sont victimes d'abus ou de maltraitance.
-Tâches du
-directeur d'école
-
-Art. 18 1 Le directeur d'école assure le bon fonctionnement du service de santé
-scolaire par des mesures d'organisation et d'information à l'intérieur de l'école.
-2 Il seconde l'autorité scolaire dans ses tâches d'organisation et de surveillance.
-
-SECTION 3 : Activités
-Principe
-
-Art. 19 1 Le service de santé scolaire conduit des activités de promotion, de
-protection et de surveillance de la santé des élèves, des enseignants et du
-personnel des écoles; il offre également des contacts et entretiens individuels.
-2 Le Service
-
-de la santé, le Service de l'enseignement et le Service de la
-formation professionnelle encouragent des activités de promotion de santé et
-de prévention dans les écoles.
-Promotion de
-la santé
-
-Art. 20 1 Les actions de promotion de la santé visent à sensibiliser et à
-responsabiliser les élèves et à les amener à un style de vie sain.
-2 …20)
-3 Les enseignants utilisent, dans la mesure du possible, des supports de cours
-
-qui intègrent des éléments d'éducation à la santé dans les différentes branches
-de l'enseignement.
-
-6
-
-410.71
-
-Protection de
-la santé
-
-Art. 21 1 Les mesures de protection de la santé en milieu scolaire visent à
-éviter ou à supprimer la source des risques de maladies ou d'accidents.
-2
-
-L'autorité scolaire veille à ce que les bâtiments, les installations et les
-équipements ne présentent pas de risques évitables pour la santé des usagers.
-Elle prend en particulier des mesures propres à prévenir les altérations
-posturales sur préavis du médecin scolaire.
-3 Le personnel des écoles assure l'hygiène dans les bâtiments scolaires. Il
-
-signale les carences constatées au directeur d'école.
-4 Les enseignants organisent les cours dans de bonnes conditions sanitaires;
-
-ils surveillent en particulier les conditions de température, d'éclairage et
-d'aération dans les locaux scolaires.
-Surveillance de
-la santé
-a) Principe
-
-Art. 22 1 L'état de santé des élèves fait l'objet de contrôles périodiques qui
-servent également au dépistage de problèmes de santé et/ou de
-développement; les enseignants et le personnel peuvent également bénéficier
-de contrôles occasionnels.
-2 Les contrôles sont effectués par l'infirmière ou le médecin scolaire.
-3
-
-Les parents sont tenus informés des résultats des contrôles et des
-propositions qui en découlent.
-4
-
-Pour le surplus, le Service de la santé règle, par voie de directives, la
-fréquence et la nature des contrôles.
-b) Caractère
-obligatoire
-
-Art. 23 Les élèves, les enseignants et le personnel sont tenus de se soumettre
-aux contrôles prescrits par la présente ordonnance et les directives du Service
-de la santé.
-
-c) Contrôle des
-enseignants et
-du personnel
-
-Art. 24 1 Les enseignants et le personnel de l'école doivent, avant leur entrée
-en fonction, fournir un certificat médical attestant qu'ils ne présentent pas
-d'affection incompatible avec leur fonction; le médecin scolaire peut effectuer
-cet examen.
-2 En cas de nécessité, le médecin scolaire peut prescrire des contrôles aux
-
-enseignants et au personnel.
-
-7
-
-410.71
-
-d) Dossierssanté des élèves
-
-Art. 25 1 Les résultats des contrôles des élèves sont inscrits dans les dossierssanté établis et mis à jour par l'infirmière scolaire sous la responsabilité du
-médecin scolaire.
-2 Lorsque l'élève quitte une école, son dossier-santé scolaire est transmis sous
-
-pli fermé :
-a) à la direction de l'école qui va accueillir l'élève, à l'intention du médecin
-scolaire;
-b) à l'élève s'il n'est plus inscrit dans un école publique ou privée.
-3 Dans les deux cas visés à l'alinéa 2, la transmission du dossier-santé incombe
-
-en principe à l'infirmière scolaire; la direction d'école lui fournit les indications
-nécessaires sur l'itinéraire des élèves qui quittent l'école.
-e) Appuis du
-médecin scolaire
-
-Art. 26 1 Le médecin scolaire prête son concours aux activités de contrôle de
-l'infirmière scolaire.
-2 Il examine les cas particuliers signalés par l'infirmière scolaire et lui donne les
-
-conseils nécessaires.
-Mesures
-a) Traitements
-
-Art. 27 1 Si le contrôle ou l'examen révèle qu'un traitement est nécessaire, le
-médecin scolaire recommande à l'intéressé ou à son représentant légal
-d'entreprendre le traitement; il s'assure de la suite donnée à sa
-recommandation. Il peut déléguer ces tâches à l'infirmière scolaire.
-2 Pour le traitement, le choix du médecin est libre.
-3 Les enseignants et les maîtres d'apprentissage sont tenus de collaborer au
-
-traitement si le médecin scolaire le demande.
-b) Protection de
-la santé
-
-Art. 28 1 Le médecin scolaire s'adresse à l'autorité scolaire pour signaler les
-mesures nécessaires en vue de la protection de la santé des élèves et des
-autres personnes travaillant à l'école.
-2
-
-Si des mesures sont nécessaires pour protéger les autres personnes
-occupées dans l'entreprise d'apprentissage, le médecin scolaire en informe
-l'autorité de la commune du siège de l'entreprise.
-3 Les autorités prennent les mesures proposées par le médecin scolaire et
-
-contrôlent leur exécution.
-c) Maladies
-transmissibles
-
-Art. 29 Les prescriptions et mesures prévues par la législation sur la lutte
-contre les maladies transmissibles demeurent réservées.
-8
-
-410.71
-
-Secret
-
-Art. 30 1 Les autorités scolaires, le médecin et l'infirmière scolaires ainsi que
-les enseignants sont tenus au secret de fonction par rapport à toutes les
-informations ayant trait à l'état de santé des élèves; ils ne communiquent que
-les informations indispensables aux autorités qui les demandent dans le cadre
-de leurs activités.
-2
-
-Ils fournissent les informations nécessaires aux parents en respectant la
-personnalité de l’élève.
-3 Le Service de la santé peut lever le secret de fonction si des intérêts publics
-
-ou privés prépondérants le justifient.
-4 L'obligation des autorités scolaires, du médecin scolaire et des enseignants
-
-de dénoncer des parents négligents à l'Autorité de protection de l'enfant et de
-l'adulte (art. 26 LiCC)12) demeure réservée.19)
-SECTION 4 : Financement
-Frais pris en
-charge
-
-Art. 31 1 Les frais d'équipement et de fonctionnement du service de santé
-scolaire sont payés par l'Etat. Ils sont imputables au budget du Service de la
-santé.
-2
-
-Ils comprennent en particulier les traitements et indemnités versés aux
-infirmières et médecins scolaires et les frais des produits de vaccination.
-3 Ils englobent également les frais du matériel d'enseignement utilisé dans le
-
-cadre du service de santé scolaire, sauf si le Service de l'enseignement décide
-de l'imputer directement au budget des écoles.
-Répartition
-
-Art. 32 1 Les frais du service de santé scolaire liés à la scolarité obligatoire
-sont répartis entre l'Etat et les communes selon les critères applicables aux
-dépenses dites générales de l'école.
-2
-
-Les frais du service de santé scolaire des écoles moyennes et
-professionnelles sont pris en charge par l'Etat.
-SECTION 5 : Voies de droit
-Renvoi au Cpa
-
-Art. 33 Les décisions prises par les autorités scolaires et par leurs auxiliaires
-dans le cadre du service de santé scolaire sont sujettes à opposition et à
-recours conformément au Code de procédure administrative13) .
-
-9
-
-410.71
-
-SECTION 6 : Dispositions finales
-Modification du
-droit en vigueur
-
-Art. 34 L'ordonnance scolaire du 29 juin 199314) est modifiée comme il suit :
-Article 258
-…15)
-
-Abrogation
-
-Art. 35 L'ordonnance du 10 janvier 1984 concernant la médecine scolaire est
-abrogée.
-
-Entrée en
-vigueur
-
-Art. 36 La présente ordonnance entre en vigueur le 1er janvier 2001.
+a)[^6] l'éducation à la santé, les actions de promotion de la santé et de prévention mises en œuvre de manière globale et prenant en compte les inégalités sociales et de santé;
+
+- b) le soutien individuel, voire les premiers soins, aux élèves, aux enseignants et au personnel des écoles;
+- c) le dépistage de maladies, d'infirmités ou de troubles auprès des élèves, des enseignants et du personnel des écoles;
+- d) …[^7]
+
+###### Art. 6 Ecoles
+
+Les écoles publiques ou privées ouvertes dans le Canton, qui accueillent à longueur de journées ou de semaines des enfants ou adolescents, y compris les foyers et internats ayant leur propre école, ainsi que les institutions spécialisées reconnues par l'assurance-invalidité, assurent la mise en œuvre des prestations de l'unité de santé scolaire[^5]e.
+
+###### Art. 7[^6] Autorités scolaires
+
+<sup>1</sup> L'organisation et la surveillance des activités de l'unité de santé scolaire incombent à l'autorité scolaire.
+
+<sup>2</sup> Sont réputés autorités scolaires :
+
+- a) le directeur pour les écoles publiques;
+- b) l'organe directeur pour les foyers, internats, institutions spécialisées et écoles privées.
+
+###### Art. 8[^6] Service de la santé publique
+
+Le Service de la santé publique assure l'organisation générale de l'unité de santé scolaire dans les écoles en collaboration avec le Service de l'enseignement et le Service de la formation postobligatoire. Il assiste les autorités scolaires dans leurs tâches.
+
+# SECTION 2 : Organisation
+
+###### Art. 9[^6] Principes
+
+<sup>1</sup> L'unité de santé scolaire est un service auxiliaire de l'école.
+
+<sup>2</sup> Les autorités et personnes chargées de l'unité de santé scolaire exercent une fonction publique; elles collaborent avec les autres services auxiliaires de l'école et avec les services spécialises.
+
+<sup>3</sup> Les activités relatives à la santé scolaire sont gérées par le comité de pilotage de l'unité de santé scolaire (ci-après : "le comité de pilotage") et par les antennes de santé scolaire.
+
+###### Art. 9a[^6] Comité de pilotage de l'unité de santé scolaire
+
+<sup>1</sup> Le comité de pilotage assume la direction stratégique de l'unité de santé scolaire.
+
+<sup>2</sup> Il est composé des huit membres suivants :
+
+- a) un représentant du Service de la santé publique;
+- b) le médecin scolaire délégué;
+- c) l'infirmier scolaire délégué;
+- d) un représentant du Service de l'enseignement;
+- e) le président de la conférence des directeurs des cercles scolaires primaires;
+- f) le président de la conférence des directeurs des cercles scolaires secondaires;
+- g) un représentant du Service de la formation postobligatoire;
+- h) le coordinateur cantonal du réseau suisse d'écoles en santé et durables.
+
+<sup>3</sup> Il peut inviter toute autre personne lorsqu'il l'estime nécessaire.
+
+<sup>4</sup> Le Service de la santé publique assume la présidence et le secrétariat du comité de pilotage.
+
+###### Art. 9b[^8] Attribution du comité de pilotage
+
+<sup>1</sup> Le comité de pilotage a notamment les attributions suivantes :
+
+- a) décider des modifications à apporter au plan de santé des élèves;
+- b) déterminer les activités de prévention et de promotion de la santé susceptibles de concerner l'ensemble des établissements scolaires;
+- c) préaviser, à l'intention du Gouvernement, les questions concernant l'unité de santé scolaire;
+- d) proposer des mesures concernant l'unité de santé scolaire;
+- e) toute autre attribution conférée par la législation.
+
+###### Art. 10[^6] Antennes de santé scolaire
+
+<sup>1</sup> Chaque cercle scolaire dispose d'une antenne de santé scolaire, qui est composée des personnes suivantes :
+
+- a) le directeur du cercle scolaire;
+- b) l'infirmier scolaire;
+- c) le médiateur, le cas échéant.
+
+<sup>2</sup> Les antennes de santé scolaire peuvent inviter toute autre personne lorsqu’elles l’estiment nécessaire.
+
+<sup>3</sup> Elles ont les attributions suivantes :
+
+- a) définir et coordonner la politique de soutien pour les élèves en situation difficile;
+- b) organiser des actions de prévention et de promotion de la santé.
+
+###### Art. 11[^6] Structure de base
+
+<sup>1</sup> Les tâches de l'unité de santé scolaire sont assumées par les infirmiers et les médecins scolaires.
+
+<sup>2</sup> Les enseignants et les autorités scolaires contribuent, dans le cadre de leurs activités usuelles, aux objectifs visés par l'unité de santé scolaire.
+
+<sup>3</sup> Les médiateurs collaborent à l'unité de santé scolaire par leur intervention, par exemple en matière de dépistage, de prévention et de promotion de la santé.
+
+###### Art. 12[^6] Secteurs de santé scolaire
+
+Le Service de la santé publique définit des secteurs de santé scolaire regroupant plusieurs cercles scolaires et désigne, pour chaque secteur, le cercle scolaire qui sert de base administrative aux infirmiers et médecins scolaires.
+
+###### Art. 13 Médecin et infirmier scolaires
+
+<sup>1</sup> L'Etat engage un ou plusieurs médecins scolaires et un ou plusieurs infirmiers scolaires pour chaque secteur.[^6]
+
+<sup>2</sup> Le Gouvernement peut désigner un infirmier délégué et un médecin délégué responsables de la coordination de la santé scolaire dans l'ensemble du Canton; ils secondent le médecin cantonal dans l'accomplissement de ses tâches relevant de la santé à l'école.
+
+<sup>3</sup> Seules des personnes titulaires d'une autorisation de pratiquer leur profession sur le territoire cantonal peuvent être engagées.
+
+<sup>4</sup> Les infirmiers et médecins scolaires sont rémunérés à l'heure, au mois ou à l'année selon les échelles fixées par le Gouvernement.
+
+<sup>5</sup> Pour le surplus, les rapports de service sont régis par le contrat de droit administratif et la législation applicable aux fonctionnaires cantonaux.
+
+###### Art. 14 Mission et tâches de l'infirmier scolaire
+
+<sup>1</sup> L'infirmier scolaire effectue des actions de prévention et de promotion de la santé, de conseil, d'information.[^6]
+
+<sup>2</sup> A cet effet, il assume notamment les tâches suivantes :
+
+- a) écouter, informer et soutenir les élèves, les parents et les enseignants;
+- b) contribuer à l'éducation à la santé;
+- c) effectuer des contrôles de santé, par exemple des dépistages ponctuels, ou suivre des situations, notamment celles signalées aux parents;
+- d) analyser le bilan de santé des élèves avec le médecin scolaire;
+
+e)[^6] participer au besoin à la vaccination dans les écoles;
+
+- f) assumer les premiers soins dans le cadre de l'activité scolaire.
+
+<sup>3</sup> L'infirmier scolaire[^5] établit et gère les dossiers-santé des élèves; il établit un rapport annuel qui résume ses activités.
+
+<sup>4</sup> Il collabore avec la direction et les enseignants, en particulier les médiateurs.[^6]
+
+<sup>5</sup> Il peut coordonner les interventions de différents acteurs appelés à assister un élève qui présente un problème de santé.
+
+<sup>6</sup> Pour le surplus, les activités de l'infirmier scolaire[^5] sont fixées dans un cahier des charges défini par le Service de la santé.
+
+###### Art. 15 Tâches du médecin scolaire
+
+<sup>1</sup> Le médecin scolaire est le responsable médical de l'unité de santé scolaire[^5] du secteur qui lui a été attribué.
+
+<sup>2</sup> Il est le conseiller de l'autorité scolaire et du corps enseignant pour tout ce qui a trait à la santé.
+
+<sup>3</sup> Il peut participer à la vaccination dans le cadre de l'école.[^6]
+
+<sup>4</sup> Il peut collaborer aux actions de prévention et de promotion de la santé organisées par l'école.[^6]
+
+<sup>5</sup> Il s'occupe particulièrement des élèves victimes de troubles de santé, de développement ou de comportement, notamment en cas de maltraitance ou d'abus; il prend ou propose des mesures propres à y remédier.
+
+<sup>6</sup> Pour le surplus, les activités du médecin scolaire sont fixées dans un cahier des charges défini par le Service de la santé.
+
+###### Art. 16[^9]
+
+###### Art. 17 Rôle des enseignants
+
+<sup>1</sup> Les enseignants s'efforcent de traiter, dans le cadre de l'enseignement, des aspects relevant de l'éducation à la santé.
+
+<sup>2</sup> Ils peuvent participer à des actions de promotion de la santé entreprises au sein de l'école.
+
+<sup>3</sup> Ils informent le médecin scolaire et/ou l'infirmier scolaire sur les situations d'élèves qui rencontrent, à leur avis, des problèmes de santé, de développement ou de comportement, ou qui sont victimes d'abus ou de maltraitance.[^6]
+
+###### Art. 18[^7]
+
+# SECTION 3 : Activités
+
+###### Art. 19 Principe
+
+<sup>1</sup> L'unité de santé scolaire[^5] conduit des activités de promotion, de protection et de surveillance de la santé des élèves, des enseignants et du personnel des écoles; elle offre également des contacts et entretiens individuels.
+
+<sup>2</sup> Le Service de la santé publique, le Service de l'enseignement et le Service de la formation postobligatoire encouragent des activités de promotion de santé et de prévention dans les écoles.[^6]
+
+###### Art. 20 Promotion de la santé
+
+<sup>1</sup> Les actions de promotion de la santé visent à sensibiliser et à responsabiliser les élèves vis-à-vis de leur santé dans un environnement scolaire sain.[^6]
+
+<sup>2</sup> …[^9]
+
+<sup>3</sup> Les enseignants utilisent, dans la mesure du possible, des supports de cours qui intègrent des éléments d'éducation à la santé dans les différentes branches de l'enseignement.
+
+###### Art. 21 Protection de la santé
+
+<sup>1</sup> Les mesures de prévention en milieu scolaire visent à éviter ou à supprimer la source des risques de maladies ou d'accidents.[^6]
+
+<sup>2</sup> L'autorité scolaire veille à ce que les bâtiments, les installations et les équipements ne présentent pas de risques évitables pour la santé des usagers. Elle prend en particulier des mesures propres à prévenir les altérations posturales sur préavis du médecin scolaire.
+
+<sup>3</sup> Le personnel des écoles assure l'hygiène dans les bâtiments scolaires. Il signale les carences constatées au directeur d'école.
+
+<sup>4</sup> Les enseignants organisent les cours dans de bonnes conditions sanitaires; ils surveillent en particulier les conditions de température, d'éclairage et d'aération dans les locaux scolaires.
+
+###### Art. 22 Surveillance de la santé a) Principe
+
+<sup>1</sup> L'état de santé des élèves fait l'objet de contrôles périodiques qui servent également au dépistage de problèmes de santé et/ou de développement; les enseignants et le personnel peuvent également bénéficier de contrôles occasionnels.
+
+<sup>2</sup> Les contrôles sont effectués par l'infirmier scolaire[^5] ou le médecin scolaire.
+
+<sup>3</sup> Les parents sont tenus informés des résultats des contrôles et des propositions qui en découlent.
+
+<sup>4</sup> Pour le surplus, le Service de la santé règle, par voie de directives, la fréquence et la nature des contrôles.
+
+###### Art. 23 b) Caractère obligatoire
+
+Les élèves, les enseignants et le personnel sont tenus de se soumettre aux contrôles prescrits par la présente ordonnance et les directives du Service de la santé.
+
+###### Art. 24[^7]
+
+###### Art. 25 d) Dossiers-santé des élèves
+
+<sup>1</sup> Les résultats des contrôles des élèves sont inscrits dans les dossiers-santé établis et mis à jour par l'infirmier scolaire[^5] sous la responsabilité du médecin scolaire.
+
+<sup>2</sup> Lorsque l'élève quitte une école, son dossier-santé scolaire est transmis sous pli fermé :
+
+- a) à la direction de l'école qui va accueillir l'élève, à l'intention du médecin scolaire;
+- b) à l'élève s'il n'est plus inscrit dans un école publique ou privée.
+
+<sup>3</sup> Dans les deux cas visés à l'alinéa 2, la transmission du dossier-santé incombe en principe à l'infirmier scolaire[^5]; la direction d'école lui fournit les indications nécessaires sur l'itinéraire des élèves qui quittent l'école.
+
+###### Art. 26 e) Appuis du médecin scolaire
+
+<sup>1</sup> Le médecin scolaire prête son concours aux activités de contrôle de l'infirmier scolaire[^5].
+
+<sup>2</sup> Il examine les cas particuliers signalés par l'infirmier scolaire[^5] et lui donne les conseils nécessaires.
+
+###### Art. 27 Mesures a) Traitements
+
+<sup>1</sup> Si le contrôle ou l'examen révèle qu'un traitement est nécessaire, le médecin scolaire recommande à l'intéressé ou à son représentant légal d'entreprendre le traitement; il s'assure de la suite donnée à sa recommandation. Il peut déléguer ces tâches à l'infirmier scolaire[^5].
+
+<sup>2</sup> Pour le traitement, le choix du médecin est libre.
+
+<sup>3</sup> Les enseignants et les maîtres d'apprentissage sont tenus de collaborer au traitement si le médecin scolaire le demande.
+
+###### Art. 28 b) Protection de la santé
+
+<sup>1</sup> Le médecin scolaire s'adresse à l'autorité scolaire pour signaler les mesures nécessaires en vue de la protection de la santé des élèves et des autres personnes travaillant à l'école.
+
+<sup>2</sup> Si des mesures sont nécessaires pour protéger les autres personnes occupées dans l'entreprise d'apprentissage, le médecin scolaire en informe l'autorité de la commune du siège de l'entreprise.
+
+<sup>3</sup> Les autorités prennent les mesures proposées par le médecin scolaire et contrôlent leur exécution.
+
+###### Art. 29 c) Maladies transmissibles
+
+Les prescriptions et mesures prévues par la législation sur la lutte contre les maladies transmissibles demeurent réservées.
+
+###### Art. 30[^6] Secret
+
+<sup>1</sup> Les autorités scolaires, le médecin et l'infirmier scolaires, ainsi que les enseignants, sont tenus au secret de fonction. En outre, le médecin et l'infirmier scolaires sont tenus au secret professionnel par rapport à toutes les informations ayant trait à l'état de santé des élèves.
+
+<sup>2</sup> Les autorités scolaires et les enseignants fournissent les informations nécessaires aux parents en respectant la personnalité de l’élève.
+
+<sup>3</sup> Au surplus, il est renvoyé aux articles 12 et 13 de la loi du 22 novembre 2006 sur la politique de la jeunesse[^10].
+
+# SECTION 4 : Financement
+
+###### Art. 31 Frais pris en charge
+
+<sup>1</sup> Les frais d'équipement et de fonctionnement de l'unité de santé scolaire[^5] sont payés par l'Etat. Ils sont imputables au budget du Service de la santé.
+
+<sup>2</sup> Ils comprennent en particulier les traitements et indemnités versés aux infirmières et médecins scolaires et les frais des produits de vaccination.
+
+<sup>3</sup> Ils englobent également les frais du matériel d'enseignement utilisé dans le cadre de l'unité de santé scolaire[^5], sauf si le Service de l'enseignement décide de l'imputer directement au budget des écoles.
+
+###### Art. 32 Répartition
+
+<sup>1</sup> Les frais de l'unité de santé scolaire[^5] liés à la scolarité obligatoire sont répartis entre l'Etat et les communes selon les critères applicables aux dépenses dites générales de l'école.
+
+<sup>2</sup> Les frais de l'unité de santé scolaire[^5] des écoles moyennes et professionnelles sont pris en charge par l'Etat.
+
+# SECTION 5 : Voies de droit
+
+###### Art. 33 Renvoi au Cpa
+
+Les décisions prises par les autorités scolaires et par leurs auxiliaires dans le cadre de l'unité de santé scolaire[^5] sont sujettes à opposition et à recours conformément au Code de procédure administrative[^11] .
+
+# SECTION 6 : Dispositions finales
+
+###### Art. 34 Modification du droit en vigueur
+
+L'ordonnance scolaire du 29 juin 1993[^12] est modifiée comme il suit :
+
+Article 258 …[^13]
+
+###### Art. 35 Abrogation
+
+L'ordonnance du 10 janvier 1984 concernant la médecine scolaire est abrogée.
+
+###### Art. 36 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2001.
+
 Delémont, le 5 décembre 2000
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Pierre Kohler
-Le chancelier : Sigismond Jacquod
-1)
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Pierre Kohler Le chancelier : Sigismond Jacquod
 
-RS 412.10
-RS 412.101
-3) RS 818.101
-4) RS 818.102
-5) RSJU 410.11
-6) RSJU 410.210.1
-7) RSJU 412.11
-8) RSJU 413.11
-9) RSJU 417.1
-10) RSJU 810.01
-11)
-RSJU 915.11
-12)
-RSJU 211.1
-13) RSJU 175.1
-14) RSJU 410.111
-15) Texte inséré dans ladite ordonnance
-16) Nouvelle teneur selon l'art. 19 de l'ordonnance du 27 février 2007 concernant le service
-dentaire scolaire, en vigueur depuis le 1er avril 2007 (RSJU 410.721)
-17) Introduit par l'art. 19 de l'ordonnance du 27 février 2007 concernant le service dentaire
-scolaire, en vigueur depuis le 1er avril 2007 (RSJU 410.721)
-18) Nouvelle teneur selon le ch. V de l'ordonnance du 29 mai 2012 modifiant les actes législatifs
-liés à la prolongation de la législature, en vigueur depuis le 1 er juillet 2012
-19) Nouvelle teneur selon l'article 29 de l'ordonnance du 11 décembre 2012 concernant la
-protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
-20) Abrogé par l’article 33 de l’ordonnance du 22 juin 2020 concernant les allègements de
-programme accordés aux enseignants de la scolarité obligatoire, en vigueur depuis le
-1er août 2020 (RSJU 410.252.3)
-2)
-
-10
+[^1]: Nouvelle teneur du titre selon le ch. I de l'ordonnance du 15 décembre 2020, en vigueur depuis le 1er janvier 2021
+[^2]: RS 818.101
+[^3]: RSJU 410.11
+[^4]: Nouvelle teneur du préambule selon le ch. I de l'ordonnance du 15 décembre 2020, en vigueur depuis le 1er janvier 2021
+[^5]: Nouvelle dénomination selon le ch. II de l'ordonnance du 15 décembre 2020, en vigueur depuis le 1er janvier 2021
+[^6]: Nouvelle teneur selon le ch. I de l'ordonnance du 15 décembre 2020, en vigueur depuis le 1er janvier 2021
+[^7]: Abrogé(e) par le ch. I de l'ordonnance du 15 décembre 2020, en vigueur depuis le 1er janvier 2021
+[^8]: Introduit par le ch. I de l'ordonnance du 15 décembre 2020, en vigueur depuis le 1er janvier 2021
+[^9]: Abrogé par l’article 33 de l’ordonnance du 22 juin 2020 concernant les allègements de programme accordés aux enseignants de la scolarité obligatoire, en vigueur depuis le 1er août 2020 (RSJU 410.252.3)
+[^10]: RSJU 853.21
+[^11]: RSJU 175.1
+[^12]: RSJU 410.111
+[^13]: Texte inséré dans ladite ordonnance
+[^14]: …
+[^15]: …
+[^16]: …
+[^17]: …
+[^18]: …
+[^19]: …
+[^20]: …
+[^21]: …
+[^22]: Nouvelle teneur selon l'art. 19 de l'ordonnance du 27 février 2007 concernant le service dentaire scolaire, en vigueur depuis le 1er avril 2007 (RSJU 410.721)
+[^23]: Introduit par l'art. 19 de l'ordonnance du 27 février 2007 concernant le service dentaire scolaire, en vigueur depuis le 1er avril 2007 (RSJU 410.721)
+[^24]: Nouvelle teneur selon le ch. V de l'ordonnance du 29 mai 2012 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
+[^25]: Nouvelle teneur selon l'article 29 de l'ordonnance du 11 décembre 2012 concernant la protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
