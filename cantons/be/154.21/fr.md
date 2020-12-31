@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189532/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.08.2020)
+du 22.02.1995 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -1299,8 +1299,8 @@ Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2002
 01.01.2001
+01.01.2002
 01.08.2001
 01.01.2002
 01.01.2002
@@ -1614,8 +1614,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-abrogé
 Contenu modifié
+abrogé
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2818,18 +2818,21 @@ Annexe 05A
 20.11.2019
 20.11.2019
 24.06.2020
+02.12.2020
 
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
 01.08.2020
+01.01.2021
 
 Annexe 05B
 Annexe 05C
 Annexe 05A
 Annexe 05C
 Annexe 04B
+Annexe 05A
 
 Titre et contenu
 modifiés
@@ -2856,6 +2859,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Titre et contenu
+modifiés
 
 19-062
 19-062
@@ -2874,6 +2879,7 @@ Contenu modifié
 19-084
 19-084
 20-066
+20-133
 
 154.21
 
@@ -3552,9 +3558,9 @@ Entrée en vigueur
 01.01.2000
 01.08.2000
 01.01.2001
-01.01.2001
 01.08.2001
 01.01.2002
+01.01.2001
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3571,8 +3577,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2014
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2019
@@ -4197,6 +4203,14 @@ Annexe 05A
 01.01.2020
 
 Annexe 05A
+Annexe 05A
+
+20.11.2019
+02.12.2020
+
+01.01.2020
+01.01.2021
+
 Annexe 05B
 Annexe 05B
 Annexe 05B
@@ -4226,12 +4240,9 @@ Annexe 05C
 Annexe 05C
 Annexe 05C
 Annexe 05C
-Annexe 06
-Annexe 06
 Annexe 06
 Annexe 06
 
-20.11.2019
 20.12.1995
 24.04.1996
 20.11.1996
@@ -4263,10 +4274,7 @@ Annexe 06
 20.11.2019
 18.10.1995
 27.11.2002
-20.10.2004
-27.04.2005
 
-01.01.2020
 01.03.1996
 01.07.1996
 01.01.1997
@@ -4298,8 +4306,6 @@ Annexe 06
 01.01.2020
 01.01.1996
 01.01.2003
-01.01.2005
-01.07.2005
 
 Modification
 
@@ -4316,6 +4322,8 @@ modifiés
 Titre et contenu
 modifiés
 Contenu modifié
+Titre et contenu
+modifiés
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4347,8 +4355,6 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
 09-92
 11-134
@@ -4359,6 +4365,7 @@ Contenu modifié
 19-062
 19-076
 19-084
+20-133
 96-10
 96-35
 97-1
@@ -4390,8 +4397,6 @@ Contenu modifié
 19-084
 95-86
 03-4
-04-86
-05-35
 
 35
 
@@ -4406,6 +4411,8 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
+Annexe 06
+Annexe 06
 Annexe 07
 Annexe 07
 Annexe 07
@@ -4426,6 +4433,8 @@ Annexe 07
 Annexe 07
 Annexe 07
 
+20.10.2004
+27.04.2005
 30.06.2010
 09.11.2011
 21.05.2014
@@ -4452,6 +4461,8 @@ Annexe 07
 23.10.2019
 
 Entrée en vigueur
+01.01.2005
+01.07.2005
 01.09.2010
 01.01.2012
 01.08.2014
@@ -4494,8 +4505,6 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
-Annexe 08
-Annexe 08
 
 17.09.1997
 21.01.1998
@@ -4514,8 +4523,6 @@ Annexe 08
 22.09.2010
 24.11.2010
 04.05.2011
-26.10.2011
-09.11.2011
 
 01.01.1998
 01.04.1998
@@ -4534,13 +4541,13 @@ Annexe 08
 01.01.2011
 01.02.2011
 01.08.2011
-01.01.2012
-01.01.2012
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4583,9 +4590,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
+04-86
+05-35
 10-60
 11-134
 14-52
@@ -4627,8 +4634,6 @@ Contenu modifié
 10-76
 10-104
 11-44
-11-125
-11-134
 
 154.21
 
@@ -4649,6 +4654,8 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4664,6 +4671,8 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+26.10.2011
+09.11.2011
 25.01.2012
 17.10.2012
 04.09.2013
@@ -4691,6 +4700,8 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.01.2012
+01.01.2012
 01.04.2012
 01.01.2013
 01.01.2014
@@ -4730,6 +4741,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
@@ -4747,6 +4760,8 @@ Contenu modifié
 introduit
 Contenu modifié
 
+11-125
+11-134
 12-22
 12-86
 13-72
@@ -7819,18 +7834,15 @@ RSB 215.326.2
 
 Annexe 5A: Émoluments de la Direction de la sécurité (sans l'OCRN et la
 Police cantonale)
-(état au 01.01.2020)
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
-régis par l'article 8 de la partie générale.
+(état au 01.01.2021)
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
+4 de la partie générale. Les émoluments fixés en fonction du temps sont régis
+par l'article 8 de la partie générale.
 Points
 1.
 1.1–1.6
-2.–2.1
-3.
-3.1
-3.1.1
+1.7
 
 3.1.1.6
 3.1.1.7
@@ -7839,6 +7851,9 @@ Points
 
 Secrétariat général
 ...
+Examen d'une demande d'autorisation pour des jeux de petite envergure
+Contrôle sur les biens-fonds et dans les locaux affectés ou liés à l'exploitation
+de jeux de petite envergure
 ...
 Office de la population
 Service de l'état civil et des naturalisations
@@ -7868,10 +7883,12 @@ Rejet d'une demande de naturalisation
 3.1.1.11
 
 Suspension ou disjonction d'une demande de naturalisation
-Refus d'entrer en matière sur une demande de naturalisation ou radiation du
-rôle d'une procédure de naturalisation pour une demande déposée par une
-personne étrangère avec ou sans enfants mineurs
 
+1.8
+2.–2.1
+3.
+3.1
+3.1.1
 3.1.1.1
 3.1.1.2
 
@@ -7880,13 +7897,14 @@ personne étrangère avec ou sans enfants mineurs
 3.1.1.4
 3.1.1.5
 
-3.1.1.12
-
 1
 2
 
 RSB 121.1
 RS 141.0
+
+50 à 400
+50 à 200
 
 120
 80
@@ -7904,12 +7922,12 @@ les
 chiffres 3.1.1.1
 à 3.1.1.5
 gratuit
-240 à 1000
 
 2
 
 154.21-A5A
 Points
+3.1.1.12
 
 3.1.1.13
 
@@ -7937,8 +7955,6 @@ Points
 5.3
 
 5.3.1
-5.3.2 à 5.3.4
-5.3.5
 
 1
 2
@@ -7946,9 +7962,11 @@ Points
 4
 
 Refus d'entrer en matière sur une demande de naturalisation ou radiation du
+rôle d'une procédure de naturalisation pour une demande déposée par une
+personne étrangère avec ou sans enfants mineurs
+Refus d'entrer en matière sur une demande de naturalisation ou radiation du
 rôle d'une procédure de naturalisation pour une demande déposée par des
-personnes étrangères mariées ou en partenariat enregistré, avec ou sans
-enfants mineurs
+personnes étrangères mariées ou en partenariat enregistré, avec ou sans enfants mineurs
 Refus d'entrer en matière sur une demande de naturalisation ou radiation du
 rôle d'une procédure de naturalisation pour une demande déposée par une
 personne étrangère mineure naturalisée sans ses parents
@@ -7959,8 +7977,7 @@ a sur demande, dans un cas particulier
 b communication systématique d'événements, par événement
 c liste d'effectifs, par liste
 Traitement de demandes relatives au droit de cité suite à une fusion de communes, par demande (art. 3, al. 2 et 31, al. 1 LDC)
-Les autres émoluments du service de l'état civil sont régis par l'ordonnance
-fédérale sur les émoluments en matière d'état civil (OEEC4)
+Les autres émoluments du service de l'état civil sont régis par l'ordonnance fédérale sur les émoluments en matière d'état civil (OEEC4)
 Service des documents d'identité
 Apposition d'un certificat de conformité sur une copie de document d'identité
 (art. 15 OiLDI)
@@ -7978,17 +7995,16 @@ jusqu'à 100 places
 «Instructions techniques abris privés spéciaux, ITAS 1982», par abri
 ...
 ...
-Réception d'abris construits et équipés, conformément aux «Instructions
-techniques pour la construction d'abris privés, ITAP 1984»
+Réception d'abris construits et équipés, conformément aux «Instructions techniques pour la construction d'abris privés, ITAP 1984»
 Par abri, pour des abris contenant:
 jusqu'à 100 places
-...
-101 places et plus
 
 RS 210
 RS 211.112.2
 RSB 212.121
 RS 172.042.110
+
+240 à 1000
 
 240 à 1500
 
@@ -8010,13 +8026,13 @@ gratuit
 1600
 
 120
-250
 
 3
 
 154.21-A5A
 Points
-
+5.3.2 à 5.3.4
+5.3.5
 5.3.6
 5.4
 5.4.1
@@ -8034,8 +8050,9 @@ Points
 5.12
 
 ...
-Réception d'abris construits et équipés, conformément aux «Instructions
-techniques pour abris spéciaux, ITAS 1982», par abri
+101 places et plus
+...
+Réception d'abris construits et équipés, conformément aux «Instructions techniques pour abris spéciaux, ITAS 1982», par abri
 ...
 ...
 Pour les modifications de projet intervenues après coup ou les demandes de
@@ -8044,16 +8061,14 @@ Examen des demandes de libération de l'obligation de construire des abris, par
 demande
 Examen des demandes de désaffectation d'abris, par demande
 Étude de demandes d'adaptation d'abri, par demande
-Il n'est pas perçu d'émoluments pour des constructions de protection civile
-faisant l'objet de demandes émanant de la Confédération, du canton, de
-communes, d'Églises nationales, de fondations et de homes privés dont la
-participation des collectivités publiques est majoritaire ainsi que lorsqu'il s'agit
-de mesures volontaires.
+Il n'est pas perçu d'émoluments pour des constructions de protection civile faisant l'objet de demandes émanant de la Confédération, du canton, de communes, d'Églises nationales, de fondations et de homes privés dont la participation des collectivités publiques est majoritaire ainsi que lorsqu'il s'agit de mesures volontaires.
 Réception et autorisation d'exploiter, contrôle, fermeture, fermeture partielle et
 suppression d'installations de tir sportif permanentes, par installation
 Autorisation d'exploiter pour installations de tir sportif non permanentes, par
 installation
 Traitement de contrôles de plausibilité, à partir du troisième contrôle par organisation de protection civile et par année, par prise de position
+
+250
 
 800
 
