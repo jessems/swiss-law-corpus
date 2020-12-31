@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2014-08-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/173.000/versions/1508/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/173.000/versions/1845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/838"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gerichtsorganisationsgesetz
 
 (GOG)
 
-vom 25.04.2010 (Stand 01.08.2014)
+vom 25.04.2010 (Stand 01.01.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -174,7 +174,10 @@ beschliesst:
 
 ###### Art. 18 b. Ausnahmen
 
-<sup>1</sup> Der Präsident entscheidet in dessen Zuständigkeits- und Aufsichtsbereich, ob Gerichtsakten herauszugeben oder über Gerichtsverfahren Auskünfte zu erteilen sind.
+<sup>1</sup> Über die Herausgabe von Gerichtsakten oder die Erteilung von Auskünften über Gerichtsverfahren entscheidet: \*
+
+- a) \* der Gerichtspräsident für sein Gericht;
+- b) \* der Bezirksgerichtspräsident bei Vermittlern und Schlichtungsstellen.
 
 <sup>2</sup> Vorbehalten bleibt eine allgemeine Regelung der Ausnahmen vom Amtsgeheimnis durch Reglement oder Weisung.
 
@@ -188,20 +191,37 @@ beschliesst:
 
 <sup>1</sup> Die Aufsicht obliegt:
 
-- a) dem Bezirksgerichtspräsidenten über die Vermittler und die Schlichtungsstellen;
-- b) dem Kantonsgerichtspräsidenten über die Rechtspflege im Allgemeinen, insbesondere über den Bezirksgerichtspräsidenten, das Bezirksgericht und das Jugendgericht.
+- a) \* dem Kantonsgerichtspräsidenten über das Bezirksgericht und das Jugendgericht;
+- b) \* dem Bezirksgerichtspräsidenten über die Vermittler und die Schlichtungsstellen.
 
-<sup>2</sup> Das Bezirksgericht und das Jugendgericht erstatten dem Kantonsgerichtspräsidenten jährlich Statistiken über ihre Amtstätigkeit. Ein Fall gilt in der Statistik als erledigt, wenn der Endentscheid versandt ist.
+<sup>2</sup> Der Kantonsgerichtspräsident kann zudem zur Gewährleistung einer zielgerichteten und gleichförmigen Rechtspflege allgemeine Weisungen erlassen, die auch in den Aufsichtsbereich des Bezirksgerichtspräsidenten reichen können und dessen Weisungen vorgehen. \*
+
+<sup>3</sup> Der Kantonsgerichtspräsident kann zur Wahrnehmung der Aufsicht weitere Mitglieder des Kantonsgerichts beiziehen. \*
+
+<sup>4</sup> Der Kantons- und der Bezirksgerichtspräsident sind unter Vorbehalt anderweitiger gesetzlicher Regelungen in ihrem Aufsichtsbereich für Aufsichtsbeschwerden zuständig. \*
 
 ###### Art. 21 Weisungen
 
-<sup>1</sup> Die Aufsichtsbehörde kann Weisungen über die Geschäftsführung erteilen.
+<sup>1</sup> Die Aufsicht umfasst: \*
+
+- a) \* die organisatorischen, administrativen und personellen Belange;
+- b) \* die Abwicklung der Fälle (Geschäftsführung), ausgenommen die Rechtsanwendung im konkreten Einzelfall;
+- c) \* die Beurteilung von Aufsichtsbeschwerden, soweit die Rüge nicht mit einem anderen Rechtsmittel geltend gemacht werden kann oder konnte.
+
+<sup>2</sup> Die Aufsichtsbehörde hat zur Wahrnehmung ihrer Aufgabe ein Einsichts- und Auskunftsrecht, und sie kann Weisungen erteilen. In Verfahrensakten kann sie nur Einsicht nehmen, wenn dies für die Beurteilung einer Aufsichtsbeschwerde erforderlich ist oder das Verfahren rechtskräftig abgeschlossen ist. \*
+
+<sup>3</sup> Jährlich erstatten über ihre Amtstätigkeit mit Statistiken Bericht: \*
+
+- a) das Bezirksgericht und das Jugendgericht dem Kantonsgerichtspräsidenten;
+- b) die Vermittler und die Schlichtungsstellen dem Bezirksgerichtspräsidenten.
 
 ###### Art. 22 Oberaufsicht des Grossen Rates
 
-<sup>1</sup> Die Gerichte unterstehen der Oberaufsicht des Grossen Rates.
+<sup>1</sup> Der Grosse Rat hat die Oberaufsicht über die Gerichte. \*
 
-<sup>2</sup> Der Kantonsgerichtspräsident erstattet dem Grossen Rat jährlich Bericht über die Amtsführung der Gerichte.
+<sup>2</sup> Er nimmt jährlich den Bericht des Kantonsgerichtspräsidenten über die Amtsführung der Gerichte entgegen; er kann für die Berichterstattung Weisungen erteilen. \*
+
+<sup>3</sup> Der Grosse Rat kann eine Kommission bezeichnen, die bei Bedarf Gespräche mit dem Kantonsgerichtspräsidenten führt. Die Kommission erstattet dem Grossen Rat in angemessener Weise Bericht. \*
 
 ###### Art. 23 Lastenteilung a. Kanton
 
@@ -255,7 +275,7 @@ beschliesst:
 
 <sup>3</sup> Die im Kanton niedergelassenen, praktizierenden Rechtsanwälte sind verpflichtet, die Vertretung einer Partei, der die unentgeltliche Rechtspflege oder die amtliche Verteidigung bewilligt wird, zu einem reduzierten Tarif zu übernehmen.
 
-###### Art. 30 Bevollmächtigte Regel
+###### Art. 30 Weitere Vertretungen und Verbeiständungen \*
 
 <sup>1</sup> Soweit das Gesetz es nicht ausdrücklich ausschliesst, kann eine Partei die Prozessführung oder Verbeiständung vor den Gerichten Personen, die mit ihr verheiratet sind, in eingetragener Partnerschaft leben oder eine faktische Lebensgemeinschaft führen, ihren Verwandten und Verschwägerten in gerader Linie oder bis zum zweiten Grade in der Seitenlinie übertragen.
 
@@ -409,6 +429,24 @@ cGS -
 | 29.04.2012 | 29.04.2012 | Art. 46a | eingefügt | - |
 | 11.03.2014 | 11.03.2014 | Art. 46a | aufgehoben | - |
 | 27.04.2014 | 01.08.2014 | Art. 31 Abs. 2 | geändert | - |
+| 28.04.2019 | 01.01.2021 | Art. 18 Abs. 1 | geändert | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 18 Abs. 1, a) | eingefügt | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 18 Abs. 1, b) | eingefügt | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 20 Abs. 1, a) | geändert | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 20 Abs. 1, b) | geändert | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 20 Abs. 2 | geändert | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 20 Abs. 3 | eingefügt | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 20 Abs. 4 | eingefügt | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 21 Abs. 1 | geändert | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 21 Abs. 1, a) | eingefügt | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 21 Abs. 1, b) | eingefügt | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 21 Abs. 1, c) | eingefügt | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 21 Abs. 2 | eingefügt | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 21 Abs. 3 | eingefügt | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 22 Abs. 1 | geändert | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 22 Abs. 2 | geändert | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 22 Abs. 3 | eingefügt | 2020-27 |
+| 28.04.2019 | 01.01.2021 | Art. 30 | Titel geändert | 2020-27 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -424,7 +462,25 @@ cGS -
 | Art. 13 Abs. 2 | 29.04.2012 | 29.04.2012 | geändert | - |
 | Art. 14 | 29.04.2012 | 29.04.2012 | geändert | - |
 | Art. 16 | 29.04.2012 | 29.04.2012 | geändert | - |
+| Art. 18 Abs. 1 | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
+| Art. 18 Abs. 1, a) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
+| Art. 18 Abs. 1, b) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
 | Art. 20 | 29.04.2012 | 29.04.2012 | geändert | - |
+| Art. 20 Abs. 1, a) | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
+| Art. 20 Abs. 1, b) | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
+| Art. 20 Abs. 2 | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
+| Art. 20 Abs. 3 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
+| Art. 20 Abs. 4 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
+| Art. 21 Abs. 1 | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
+| Art. 21 Abs. 1, a) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
+| Art. 21 Abs. 1, b) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
+| Art. 21 Abs. 1, c) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
+| Art. 21 Abs. 2 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
+| Art. 21 Abs. 3 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
+| Art. 22 Abs. 1 | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
+| Art. 22 Abs. 2 | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
+| Art. 22 Abs. 3 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
+| Art. 30 | 28.04.2019 | 01.01.2021 | Titel geändert | 2020-27 |
 | Art. 31 Abs. 2 | 27.04.2014 | 01.08.2014 | geändert | - |
 | Art. 46a | 29.04.2012 | 29.04.2012 | eingefügt | - |
 | Art. 46a | 11.03.2014 | 11.03.2014 | aufgehoben | - |
