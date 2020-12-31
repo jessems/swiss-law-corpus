@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.15"
 title: "Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/133051/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23707"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ a. für Sitzungen bis zu 2 Stunden Dauer
 b. für Sitzungen bis 4 Stunden
 (Halbtagessitzungen der Synode)
 
-1. 7. 18 - 101
+1. 1. 21 - 111
 
 Sitzungsgeld
 
@@ -93,6 +93,10 @@ Verpflegungspauschale von Fr. 20 ausgerichtet.
 Kommissionen wird eine Verpflegungspauschale von Fr. 10 ausgerichtet.
 3 Finden am gleichen Tag mehrere Sitzungen statt, wird der Zuschlag nur einmal ausgerichtet.
 
+IT-Entschädigung
+
+Art. 6 a6 Für die Bereitstellung der IT-Infrastruktur wird den Synodalen eine jährliche Entschädigung von Fr. 250 ausgerichtet.
+
 Weitere Spesen
 
 Art. 7 1 Reisen zu den Sitzungen der Synode, der Geschäftsleitung und der Kommissionen werden nach dem Tarif des öffentlichen
@@ -100,22 +104,19 @@ Verkehrsmittels 2. Klasse entschädigt.
 2 Der Ersatz weiterer Spesen richtet sich sinngemäss nach den
 Bestimmungen der Anstellungsordnung.
 
-II. Entschädigung der Fraktionen
-Entschädigung
-der Fraktionspräsidentin oder
-des Fraktionspräsidenten
-
-Art. 8 1 Die Fraktionspräsidentin oder der Fraktionspräsident
-erhalten eine Pauschalentschädigung von Fr. 1000 pro Jahr.
-2 Der oder dem Vorsitzenden der Sitzungen der Fraktionen wird
-das doppelte Sitzungsgeld ausgerichtet.
-
 2
 
 Entschädigungsreglement, ER
 
 182.15
 
+II. Entschädigung der Fraktionen
+Art. 8 1 Die Fraktionspräsidentin oder der Fraktionspräsident Entschädigung
+der Fraktionserhalten eine Pauschalentschädigung von Fr. 1000 pro Jahr.
+präsidentin oder
+2 Der oder dem Vorsitzenden der Sitzungen der Fraktionen wird
+des Fraktionspräsidenten
+das doppelte Sitzungsgeld ausgerichtet.
 Art. 9 Bei Fraktionssitzungen werden das Essen und die Getränke Spesen bei Fraktionssitzungen
 nach Abrechnung vergütet.
 
@@ -144,20 +145,22 @@ tungsstufe 12, gemäss Anstellungsordnung.
 Art. 15 Der Spesenersatz der Mitglieder des Synodalrates richtet Spesenersatz
 sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
-II. Entschädigung Kommissionen4
-Art. 15 a4 Den Mitgliedern der Aufsichtskommission über Kirch- Grundgemeinden und Zweckverbände wird folgende Grundentschädigung entschädigung
-ausgerichtet:
-a. für die Mitglieder Fr. 3000 pro Jahr,
-b. für die Vizepräsidentin oder den Vizepräsidenten Fr. 4500 pro Jahr,
-c. für die Präsidentin oder den Präsidenten Fr. 6000 pro Jahr.
-
-1. 7. 18 - 101
+1. 1. 21 - 111
 
 3
 
 182.15
 
 Entschädigungsreglement, ER
+
+II. Entschädigung Kommissionen4
+Grundentschädigung
+
+Art. 15 a4 Den Mitgliedern der Aufsichtskommission über Kirchgemeinden und Zweckverbände wird folgende Grundentschädigung
+ausgerichtet:
+a. für die Mitglieder Fr. 3000 pro Jahr,
+b. für die Vizepräsidentin oder den Vizepräsidenten Fr. 4500 pro Jahr,
+c. für die Präsidentin oder den Präsidenten Fr. 6000 pro Jahr.
 
 Entschädigung
 für Visitationen
@@ -195,10 +198,14 @@ Inkrafttreten
 
 Art. 19 Dieses Reglement tritt auf den 1. Januar 2010 in Kraft.
 
-Übergangsbestimmungen
+4
 
-Art. 20 Für den Synodalrat beträgt die Jahresentschädigung ab
-dem 1. Januar 2010 bis zum Ende der Amtsdauer 2007–2011 anteilsmässig 90% der Ansätze gemäss Art. 12, 13 und 14 dieses Reglementes.
+Entschädigungsreglement, ER
+
+182.15
+
+Art. 20 Für den Synodalrat beträgt die Jahresentschädigung ab Übergangsdem 1. Januar 2010 bis zum Ende der Amtsdauer 2007–2011 anteils- bestimmungen
+mässig 90% der Ansätze gemäss Art. 12, 13 und 14 dieses Reglementes.
 
 1
 
@@ -209,6 +216,10 @@ LS 182.10.
 seit 1. Juli 2018.
 5 Fassung gemäss B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft
 seit 1. Juli 2018.
+6 Eingefügt durch B vom 10. September 2020 (OS 75, 479; ABl 2020-09-25). In
+Kraft seit 1. Januar 2021.
 2
 
-4
+1. 1. 21 - 111
+
+5
