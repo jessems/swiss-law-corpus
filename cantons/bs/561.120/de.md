@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "561.120"
 title: "Verordnung über die Verwendung von Geldern aus dem Swisslos-Fonds"
 lang: "de"
-version: "2015-02-15"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.120/versions/3290/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.120/versions/5132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3678"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über die Verwendung von Geldern aus dem Swisslos-Fonds
 
 (Swisslos-Fonds-Verordnung)
 
-Vom 19. August 2014 (Stand 15. Februar 2015)
+Vom 19. August 2014 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 1 des Einführungsgesetzes vom 9. Oktober 1924[^1] zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1932 sowie auf die Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937 / 18. Januar 1944 / 4. September 1976[^2],
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über Geldspiele (EG BGS) vom 24. Juni 2020[^1] sowie auf Art. 2 der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020)[^2], \*
 
 beschliesst:
 
@@ -132,15 +132,17 @@ KB 23.08.2014
 | 19.08.2014 | 24.08.2014 | Erlass | Erstfassung | KB 23.08.2014 |
 | 10.02.2015 | 15.02.2015 | § 5 Abs. 1 | geändert | KB 14.02.2015 |
 | 10.02.2015 | 15.02.2015 | § 5 Abs. 2 | eingefügt | KB 14.02.2015 |
+| 08.12.2020 | 01.01.2021 | Ingress | geändert | KB 12.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.08.2014 | 24.08.2014 | Erstfassung | KB 23.08.2014 |
+| Ingress | 08.12.2020 | 01.01.2021 | geändert | KB 12.12.2020 |
 | § 5 Abs. 1 | 10.02.2015 | 15.02.2015 | geändert | KB 14.02.2015 |
 | § 5 Abs. 2 | 10.02.2015 | 15.02.2015 | eingefügt | KB 14.02.2015 |
 
-[^1]: SG 561.100.
-[^2]: SG 561.110.
+[^1]: SG 561.100
+[^2]: SG 561.110
 [^3]: Wirksam seit dem 24. 8. 2014.
