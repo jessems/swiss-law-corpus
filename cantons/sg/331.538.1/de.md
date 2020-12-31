@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "331.538.1"
-title: "Regierungsbeschluss über die Prämienverbilligung 2020 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
+title: "Regierungsbeschluss über die Prämienverbilligung 2021 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538.1/versions/2857/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538.1/versions/3056/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16110"
 format: "lexwork"
 ---
 
 331.538.1
 
-Regierungsbeschluss<br>über die Prämienverbilligung 2020 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat
+Regierungsbeschluss<br>über die Prämienverbilligung 2021 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat
 
-vom 03.12.2019 (Stand 01.01.2020)
+vom 08.12.2020 (Stand 01.01.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -38,17 +38,17 @@ als Beschluss:[^2]
 <sup>1</sup> Die regionalen Referenzprämien betragen:
 
 - a) für eine erwachsene Person ab dem 26. Altersjahr:
-  -  Region 1: Fr. 4'917.00
-  -  Region 2: Fr. 4'605.60
-  -  Region 3: Fr. 4'413.00
+  -  Region 1: Fr. 4'989.00
+  -  Region 2: Fr. 4'644.60
+  -  Region 3: Fr. 4'426.80
 - b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr:
-  -  Region 1: Fr. 3'600.00
-  -  Region 2: Fr. 3'392.40
-  -  Region 3: Fr. 3'264.00
+  -  Region 1: Fr. 3'646.80
+  -  Region 2: Fr. 3'447.60
+  -  Region 3: Fr. 3'292.80
 - c) für ein Kind:
-  -  Region 1: Fr. 1'142.40
-  -  Region 2: Fr. 1'056.00
-  -  Region 3: Fr. 1'015.20
+  -  Region 1: Fr. 1'158.00
+  -  Region 2: Fr. 1'071.60
+  -  Region 3: Fr. 1'029.60
 
 # (2.) II. Belastungsgrenzen
 
@@ -81,48 +81,47 @@ als Beschluss:[^2]
 
 ###### Art. 6 Betrag
 
-<sup>1</sup> Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^4] in der Fassung der Änderung vom 17. März 2017[^5] beträgt:
+<sup>1</sup> Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^4] beträgt:
 
-- a) für Alleinstehende ohne Kinder Fr. 51'000.–
-- b) für Alleinstehende mit einem Kind Fr. 80'000.–
-- c) für Alleinstehende mit zwei Kindern Fr. 80'000.–
-- d) für Alleinstehende mit drei Kindern Fr. 86'700.–
-- e) für Alleinstehende mit vier Kindern Fr. 93'300.–
-- f) für Alleinstehende mit fünf und mehr Kindern Fr. 100'000.–
-- g) für Verheiratete ohne Kinder Fr. 76'500.–
-- h) für Verheiratete mit einem Kind Fr. 105'500.–
-- i) für Verheiratete mit zwei Kindern Fr. 105'500.–
-- j) für Verheiratete mit drei Kindern Fr. 112'100.–
-- k) für Verheiratete mit vier Kindern Fr. 118'800.–
-- l) für Verheiratete mit fünf und mehr Kindern Fr. 125'500.–
+- a) für Alleinstehende ohne Kinder Fr. 52'100.–
+- b) für Alleinstehende mit einem Kind Fr. 81'700.–
+- c) für Alleinstehende mit zwei Kindern Fr. 81'700.–
+- d) für Alleinstehende mit drei Kindern Fr. 88'400.–
+- e) für Alleinstehende mit vier Kindern Fr. 95'100.–
+- f) für Alleinstehende mit fünf und mehr Kindern Fr. 101'700.–
+- g) für Verheiratete ohne Kinder Fr. 78'100.–
+- h) für Verheiratete mit einem Kind Fr. 107'800.–
+- i) für Verheiratete mit zwei Kindern Fr. 107'800.–
+- j) für Verheiratete mit drei Kindern Fr. 114'400.–
+- k) für Verheiratete mit vier Kindern Fr. 121'100.–
+- l) für Verheiratete mit fünf und mehr Kindern Fr. 127'800.–
 
-<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^6] wird sachgemäss angewendet.
+<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^5] wird sachgemäss angewendet.
 
 # (4.) IV. Kaufkraftindex
 
 ###### Art. 7 Umrechnung in die Kaufkraft im Wohnsitzstaat
 
-<sup>1</sup> Für die Umrechnung des für Prämienverbilligungen nach Art. 65 Abs. 1 und 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^7] anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2020 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^8] angewendet.
+<sup>1</sup> Für die Umrechnung des für Prämienverbilligungen nach Art. 65 Abs. 1 und 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^6] anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2021 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^7] angewendet.
 
-nGS 2019-087
+nGS 2020-106
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2019-087 | 03.12.2019 | 01.01.2020 |
+| Erlass | Grunderlass | 2020-106 | 08.12.2020 | 01.01.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 03.12.2019 | 01.01.2020 | Erlass | Grunderlass | 2019-087 |
+| 08.12.2020 | 01.01.2021 | Erlass | Grunderlass | 2020-106 |
 
 [^1]: sGS 331.111.
-[^2]: In Vollzug ab 1. Januar 2020.
+[^2]: In Vollzug ab 1. Januar 2021.
 [^3]: sGS 331.111.
 [^4]: SR 832.10.
-[^5]: AS 2018, 1843.
-[^6]: sGS 331.111.
-[^7]: SR 832.10.
-[^8]: SR 832.112.51.
+[^5]: sGS 331.111.
+[^6]: SR 832.10.
+[^7]: SR 832.112.51.
