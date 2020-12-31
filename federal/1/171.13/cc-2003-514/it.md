@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Regolamento del Consiglio nazionale del 3 ottobre 2003 (RCN)"
 short: "RCN"
 lang: "it"
-version: "2020-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20200907/it/xml/fedlex-data-admin-ch-eli-cc-2003-514-20200907-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2003-514-20210101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento del Consiglio nazionale
 
 (RCN)
 
-del 3 ottobre 2003 (Stato 7 settembre 2020)
+del 3 ottobre 2003 (Stato 1° gennaio 2021)
 
 Il Consiglio nazionale,
 
@@ -737,7 +737,7 @@ Sull’elenco nominativo si menziona per ogni deputato se:
 - b. ha votato «no»;
 - c. si è astenuto;
 - d. non ha partecipato al voto; o
-- e.[^52] è scusato; è considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per l’intera durata della stessa a causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl, a causa di un decesso avvenuto nella stretta cerchia familiare o a causa di maternità, infortunio o malattia.[^53]
+- e.[^52] è scusato; è considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per l’intera durata della stessa a causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl, a causa di un decesso avvenuto nella stretta cerchia familiare o a causa di maternità, paternità, infortunio o malattia.[^53]
 
 <sup>5</sup> ...[^54]
 
@@ -882,7 +882,7 @@ L’articolo 28 capoverso 2 secondo periodo si applica agli interventi che diven
 [^49]: Introdotta dal n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 [^50]: Introdotto dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
 [^51]: Nuovo testo giusta il n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^52]: Nuovo testo giusta il n. I del D del CN del 26 set. 2014 (Considerare il decesso di un parente come motivo d’impedimento), in vigore dal 24 nov. 2014 (RU 2014 3621; FF 2014 6193).
+[^52]: Nuovo testo giusta il n. I del D del CN del 18 mar. 2022 (Miglioramenti del funzionamento del Parlamento, in particolare in situazioni di crisi), in vigore dal 1° gen. 2021 (RU 2022 295; FF 2022 301, 433).
 [^53]: Nuovo testo giusta il n. I del D del CN del 1° ott. 2010 (Assenze giustificate dalle votazioni sugli elenchi nominativi), in vigore dal 29 nov. 2010 (RU 2011 1; FF 2010 5261 5271).
 [^54]: Abrogato dal n. I del D del CN del 3 ott. 2008, con effetto dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 [^55]: Nuovo testo giusta il n. I del D del CN del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3473; FF 2017 5807 5873).

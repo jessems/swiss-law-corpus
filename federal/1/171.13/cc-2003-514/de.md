@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Geschäftsreglement des Nationalrates vom 3. Oktober 2003 (GRN)"
 short: "GRN"
 lang: "de"
-version: "2020-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20200907/de/xml/fedlex-data-admin-ch-eli-cc-2003-514-20200907-de-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2003-514-20210101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Geschäftsreglement des Nationalrates
 
 (GRN)
 
-vom 3. Oktober 2003 (Stand am 7. September 2020)
+vom 3. Oktober 2003 (Stand am 1. Januar 2021)
 
 Der Nationalrat (N),
 
@@ -218,7 +218,7 @@ Folgende Sitze werden in sinngemässer Anwendung der Artikel 40 und 41 des Bunde
 - b. die dem Nationalrat zustehenden Sitze in einer Kommission der Vereinigten Bundesversammlung oder in einer gemeinsamen Kommission beider Räte;
 - c. die Präsidentensitze der ständigen Kommissionen.
 
-<sup>2</sup> ...[^10]
+<sup>2</sup> …[^10]
 
 <sup>3</sup> Ein Ratsmitglied darf in der Regel gleichzeitig nicht mehr als zwei Kommissionen nach Artikel 10 angehören.[^11]
 
@@ -302,7 +302,7 @@ Die Beratungsgegenstände nach Artikel 71 ParlG werden von den zuständigen Komm
 
 <sup>2</sup> Ein Vorstoss kann vorberaten werden, wenn die zuständige Kommission oder der Rat dies beschliesst.
 
-<sup>3</sup> ...[^14]
+<sup>3</sup> …[^14]
 
 ###### Art. 22 Zuweisung
 
@@ -360,7 +360,7 @@ Kann der Adressat eines Vorstosses die Frist zur Beantwortung ausnahmsweise nich
 
 <sup>1</sup> Eine im anderen Rat angenommene Motion, eine Kommissionsmotion oder ein Kommissionspostulat muss spätestens in der zweiten ordentlichen Session nach der Annahme im anderen Rat beziehungsweise nach der Stellungnahme des Bundesrates abschliessend behandelt werden.
 
-<sup>2</sup> ...[^21]
+<sup>2</sup> …[^21]
 
 ###### Art. 28b[^22] Vorprüfung von parlamentarischen Initiativen im Rat
 
@@ -370,13 +370,13 @@ Kann der Adressat eines Vorstosses die Frist zur Beantwortung ausnahmsweise nich
 
 <sup>3</sup> Eine parlamentarische Initiative, welcher der Ständerat Folge gegeben hat, wird spätestens in der zweiten ordentlichen Session nach dem Beschluss des Ständerates vom Rat behandelt.
 
-<sup>4</sup> ...[^23]
+<sup>4</sup> …[^23]
 
 ###### Art. 29 Mitunterzeichnerinnen und Mitunterzeichner
 
 <sup>1</sup> Eine parlamentarische Initiative oder ein Vorstoss kann von mehreren Ratsmitgliedern unterzeichnet werden. Als Urheberin oder Urheber gilt das erstunterzeichnende Ratsmitglied.
 
-<sup>1bis</sup> ...[^24]
+<sup>1bis</sup> …[^24]
 
 <sup>2</sup> Die Urheberin oder der Urheber kann die Initiative oder den Vorstoss ohne Zustimmung der Mitunterzeichnerinnen und Mitunterzeichner zurückziehen.
 
@@ -415,7 +415,7 @@ Zuständig für die Dringlicherklärung ist:
 
 <sup>4</sup> Wenn die Fragestellerin oder der Fragesteller anwesend ist, gibt die Vertreterin oder der Vertreter des Bundesrates eine kurze Antwort. Die Fragestellerin oder der Fragesteller kann eine sachbezogene Zusatzfrage stellen.
 
-<sup>4bis</sup> ...[^30]
+<sup>4bis</sup> …[^30]
 
 <sup>5</sup> Gleich lautende oder thematisch zusammengehörende Fragen werden gemeinsam beantwortet.
 
@@ -449,7 +449,7 @@ Zuständig für die Dringlicherklärung ist:
 
 <sup>3</sup> Die Frist zur Einreichung von Anträgen wird den Fraktionen und den Ratsmitgliedern spätestens drei Wochen vor Ablauf mitgeteilt.
 
-<sup>4</sup> ...[^33]
+<sup>4</sup> …[^33]
 
 ###### Art. 33c Organisierte Debatte
 
@@ -459,7 +459,7 @@ Zuständig für die Dringlicherklärung ist:
 
 <sup>3</sup> Jede Fraktion hat mindestens zehn Minuten Redezeit.
 
-### e. ...
+### e. …
 
 ###### Art. 33c<sup>bis</sup>[^35]
 
@@ -518,7 +518,7 @@ Die Tagesordnung wird bekannt gegeben:
 Die Ratssekretärin oder der Ratssekretär erstellt für jede Sitzung ein Protokoll in der Sprache der Präsidentin oder des Präsidenten. Das Protokoll nennt:
 
 - a. die behandelten und zurückgezogenen Beratungsgegenstände;
-- b.[^38] ...
+- b.[^38] …
 - c. die Anträge;
 - d. das Ergebnis der Abstimmungen und Wahlen;
 - e.[^39] die abwesenden Ratsmitglieder; ist ein Ratsmitglied gemäss Artikel 57 Absatz 4 Buchstabe e entschuldigt, so ist dies zu kennzeichnen;
@@ -643,7 +643,7 @@ Die organisierte Debatte kann insbesondere durchgeführt werden:
 
 <sup>2</sup> Das Büro legt eine Gesamtredezeit für die Fraktionen fest und weist diesen gemäss ihrer Stärke im Rat ihren Anteil zu.[^45]
 
-<sup>3</sup> ...[^46]
+<sup>3</sup> …[^46]
 
 <sup>4</sup> Die Fraktionen teilen rechtzeitig mit, wie die ihnen zustehende Redezeit unter den Fraktionsmitgliedern aufgeteilt wird.
 
@@ -737,9 +737,9 @@ Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
 - b. Nein stimmt;
 - c. sich der Stimme enthält;
 - d. an der Abstimmung nicht teilnimmt; oder
-- e.[^52] entschuldigt ist; als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60 ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Unfall oder Krankheit für die ganze Sitzung abgemeldet hat.[^53]
+- e.[^52] entschuldigt ist; als entschuldigt gilt, wer sich bis spätestens bis zu Sitzungsbeginn aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60 ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Vaterschaft, Unfall oder Krankheit für die ganze Sitzung abgemeldet hat.[^53]
 
-<sup>5</sup> ...[^54]
+<sup>5</sup> …[^54]
 
 ###### Art. 58[^55] Ausnahmen von der elektronischen Stimmabgabe
 
@@ -751,7 +751,7 @@ Bei Ausfall der elektronischen Abstimmungsanlage erfolgt die Stimmabgabe unter N
 
 ###### Art. 60 Namensaufruf
 
-<sup>1</sup> ...[^58]
+<sup>1</sup> …[^58]
 
 <sup>2</sup> Bei der Abstimmung unter Namensaufruf antworten die Ratsmitglieder in der alphabetischen Reihenfolge ihrer Namen auf die von der Präsidentin oder vom Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein» oder «Enthaltung».
 
@@ -882,14 +882,14 @@ Artikel 28 Absatz 2 zweiter Satz gilt für Vorstösse, die ab dem Zeitpunkt des 
 [^49]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
 [^50]: Dritter Satz eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
 [^51]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^52]: Fassung gemäss Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen Familienkreis als Entschuldigungsgrund), in Kraft seit 24. Nov. 2014 (AS 2014 3621; BBl 2014 7209).
+[^52]: Fassung gemäss Ziff. I des Beschlusses des N vom 18. März 2022 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 1. Jan. 2021 (AS 2022 295; BBl 2022 301, 433).
 [^53]: Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010 (Entschuldigungen auf Namenslisten bei Abstimmungen), in Kraft seit 29. Nov. 2010 (AS 2011 1; BBl 2010 5997 6007).
 [^54]: Aufgehoben durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
 [^55]: Fassung gemäss Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
 [^56]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
 [^57]: Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
 [^58]: Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
-[^59]: [AS 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782, 1999 161 2612]
+[^59]: [AS 1990 954; 1991 2158; 1992 505; 1994 362, 2150; 1995 530, 4358; 1998 782; 1999 161, 2612]
 [^60]: SR 101. Dieser Art. ist am 1. Jan. 2007 in Kraft getreten.
 [^61]: AS 2009 733
 [^62]: AS 2015 649
