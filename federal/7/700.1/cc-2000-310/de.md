@@ -5,1828 +5,838 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200601-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2000-310-20210101-de-xml-1.xml"
+format: "akn"
 ---
 
-Raumplanungsverordnung
-
 700.1
+
+Raumplanungsverordnung
 
 (RPV)
-vom 28. Juni 2000 (Stand am 1. Juni 2020)
+
+vom 28. Juni 2000 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf das Raumplanungsgesetz vom 22. Juni 19791 (RPG),
+
+gestützt auf das Raumplanungsgesetz vom 22. Juni 1979[^1] (RPG),
+
 verordnet:
 
-1. Kapitel: Einleitung
-Art. 1
+# 1. Kapitel: Einleitung
 
-Raumwirksame Tätigkeiten
+###### Art. 1 Raumwirksame Tätigkeiten
 
-1 Raumwirksam sind Tätigkeiten, welche die Nutzung des Bodens oder die Besied-
+<sup>1</sup> Raumwirksam sind Tätigkeiten, welche die Nutzung des Bodens oder die Besiedlung des Landes verändern oder dazu bestimmt sind, die jeweilige Nutzung des Bodens oder die jeweilige Besiedlung des Landes zu erhalten.
 
-lung des Landes verändern oder dazu bestimmt sind, die jeweilige Nutzung des
-Bodens oder die jeweilige Besiedlung des Landes zu erhalten.
-2 Bund, Kantone und Gemeinden üben insbesondere dann raumwirksame Tätigkeiten aus, wenn sie:
+<sup>2</sup>
 
-a.
+Bund, Kantone und Gemeinden üben insbesondere dann raumwirksame Tätigkeiten aus, wenn sie:
 
-Richt- und Nutzungspläne, Konzepte und Sachpläne sowie dazu erforderliche Grundlagen erarbeiten oder genehmigen;
+- a. Richt- und Nutzungspläne, Konzepte und Sachpläne sowie dazu erforderliche Grundlagen erarbeiten oder genehmigen;
+- b. öffentliche oder im öffentlichen Interesse liegende Bauten und Anlagen planen, errichten, verändern oder nutzen;
+- c. Konzessionen oder Bewilligungen erteilen für Bauten und Anlagen sowie für Rodungen, Wasser-, Schürf-, Transport- oder andere Nutzungsrechte;
+- d. Beiträge ausrichten an Bauten und Anlagen, insbesondere an Gewässerschutz-, Verkehrs- und Versorgungsanlagen und Wohnungsbauten sowie für Bodenverbesserungen, Gewässerkorrektionen oder Schutzmassnahmen.
 
-b.
+###### Art. 2 Planung und Abstimmung raumwirksamer Tätigkeiten
 
-öffentliche oder im öffentlichen Interesse liegende Bauten und Anlagen planen, errichten, verändern oder nutzen;
+<sup>1</sup>
 
-c.
+Im Hinblick auf die anzustrebende räumliche Entwicklung prüfen die Behörden bei der Planung raumwirksamer Tätigkeiten insbesondere:
 
-Konzessionen oder Bewilligungen erteilen für Bauten und Anlagen sowie
-für Rodungen, Wasser-, Schürf-, Transport- oder andere Nutzungsrechte;
+- a. wie viel Raum für die Tätigkeit benötigt wird;
+- b. welche Alternativen und Varianten in Betracht fallen;
+- c. ob die Tätigkeit mit den Zielen und Grundsätzen der Raumplanung vereinbar ist;
+- d. welche Möglichkeiten bestehen, den Boden haushälterisch und umweltschonend zu nutzen sowie die Siedlungsordnung zu verbessern;
+- e. ob die Tätigkeit mit geltenden Plänen und Vorschriften von Bund, Kantonen, Regionen und Gemeinden über die Nutzung des Bodens, insbesondere mit Richt- und Nutzungsplänen, vereinbar ist.
 
-d.
+<sup>2</sup> Die Behörden stellen fest, wie sich ihre raumwirksamen Tätigkeiten auswirken, und unterrichten einander darüber rechtzeitig.
 
-Beiträge ausrichten an Bauten und Anlagen, insbesondere an Gewässerschutz-, Verkehrs- und Versorgungsanlagen und Wohnungsbauten sowie für
-Bodenverbesserungen, Gewässerkorrektionen oder Schutzmassnahmen.
+<sup>3</sup> Sie stimmen die raumwirksamen Tätigkeiten aufeinander ab, wenn diese einander ausschliessen, behindern, bedingen oder ergänzen.
 
-Art. 2
+###### Art. 3 Interessenabwägung
 
-Planung und Abstimmung raumwirksamer Tätigkeiten
+<sup>1</sup>
 
-1 Im Hinblick auf die anzustrebende räumliche Entwicklung prüfen die Behörden bei
+Stehen den Behörden bei Erfüllung und Abstimmung raumwirksamer Aufgaben Handlungsspielräume zu, so wägen sie die Interessen gegeneinander ab, indem sie:
 
-der Planung raumwirksamer Tätigkeiten insbesondere:
-a.
+- a. die betroffenen Interessen ermitteln;
+- b. diese Interessen beurteilen und dabei insbesondere die Vereinbarkeit mit der anzustrebenden räumlichen Entwicklung und die möglichen Auswirkungen berücksichtigen;
+- c. diese Interessen auf Grund der Beurteilung im Entscheid möglichst umfassend berücksichtigen.
 
-wie viel Raum für die Tätigkeit benötigt wird;
+<sup>2</sup> Sie legen die Interessenabwägung in der Begründung ihrer Beschlüsse dar.
 
-b.
+# 2. Kapitel: Kantonaler Richtplan
 
-welche Alternativen und Varianten in Betracht fallen;
+###### Art. 4 Grundlagen
 
-c.
+<sup>1</sup> Die Grundlagen bestehen aus Planungen über die einzelnen Sachbereiche (Art. 6 Abs. 2 und 3 RPG); sie befassen sich insbesondere mit der Trennung des Siedlungsgebiets vom Nichtsiedlungsgebiet.[^2]
 
-ob die Tätigkeit mit den Zielen und Grundsätzen der Raumplanung vereinbar ist;
+<sup>2</sup> Die Planungen über die einzelnen Sachbereiche zeigen die tatsächlichen und rechtlichen Gegebenheiten und die absehbaren Nutzungskonflikte; sie enthalten eine Beurteilung der möglichen Entwicklungen aus gesamtheitlicher Sicht.
 
-d.
+<sup>3</sup> ...[^3]
 
-welche Möglichkeiten bestehen, den Boden haushälterisch und umweltschonend zu nutzen sowie die Siedlungsordnung zu verbessern;
+###### Art. 5 Inhalt und Gliederung
 
-AS 2000 2047
-1
-SR 700
+<sup>1</sup> Der Richtplan zeigt die anzustrebende räumliche Entwicklung und die im Hinblick darauf wesentlichen Ergebnisse der Planung im Kanton und von dessen Zusammenarbeit mit Bund, Nachbarkantonen und benachbartem Ausland; er bestimmt die Richtung der weiteren Planung und Zusammenarbeit, insbesondere mit Vorgaben für die Zuweisung der Bodennutzungen und für die Koordination der einzelnen Sachbereiche, und bezeichnet die dafür erforderlichen Schritte.[^4]
 
-1
+<sup>2</sup>
 
-700.1
+Er zeigt:
 
-Landes-, Regional- und Ortsplanung
+- a. wie die raumwirksamen Tätigkeiten aufeinander abgestimmt sind (Festsetzungen);
+- b. welche raumwirksamen Tätigkeiten noch nicht aufeinander abgestimmt sind und was vorzukehren ist, damit eine zeitgerechte Abstimmung erreicht werden kann (Zwischenergebnisse);
+- c. welche raumwirksamen Tätigkeiten sich noch nicht in dem für die Abstimmung erforderlichen Mass umschreiben lassen, aber erhebliche Auswirkungen auf die Nutzung des Bodens haben können (Vororientierungen).
 
-e.
+###### Art. 5a[^5] Vorgaben im Richtplan zu den Bauzonen
 
-ob die Tätigkeit mit geltenden Plänen und Vorschriften von Bund, Kantonen, Regionen und Gemeinden über die Nutzung des Bodens, insbesondere
-mit Richt- und Nutzungsplänen, vereinbar ist.
+<sup>1</sup> Ergänzend zu den Festlegungen nach Artikel 8*a* Absatz 1 RPG bestimmt der Kanton im Richtplan, von welcher Entwicklung der Wohnbevölkerung und der Beschäftigten er zur Ermittlung seines Bauzonenbedarfes ausgeht.
 
-2 Die Behörden stellen fest, wie sich ihre raumwirksamen Tätigkeiten auswirken,
-und unterrichten einander darüber rechtzeitig.
-3 Sie stimmen die raumwirksamen Tätigkeiten aufeinander ab, wenn diese einander
+<sup>2</sup>
 
-ausschliessen, behindern, bedingen oder ergänzen.
-Art. 3
+Wachstumsannahmen über dem mittleren Szenario des Bundesamts für Statistik (BFS) für die Bevölkerungsentwicklung sind für die Bestimmung der im Kanton insgesamt benötigten Bauzonenkapazitäten zu berücksichtigen, soweit sie das hohe Szenario des BFS nicht überschreiten. Überschreiten sie dieses Szenario, so sind sie nur zu berücksichtigen, soweit:
 
-Interessenabwägung
+- a. die reale Entwicklung sie bestätigt hat; oder
+- b. sie die Beschäftigten betreffen und der Kanton im Richtplan nachweist, dass seine Annahmen plausibler sind als diejenigen der BFS-Szenarien für das Wachstum der Wohnbevölkerung.
 
-1 Stehen den Behörden bei Erfüllung und Abstimmung raumwirksamer Aufgaben
+<sup>3</sup>
 
-Handlungsspielräume zu, so wägen sie die Interessen gegeneinander ab, indem sie:
-a.
+Der Kanton erteilt im Richtplan die Aufträge, die nötig sind, um:
 
-die betroffenen Interessen ermitteln;
+- a. die Grösse und Lage der Bauzonen periodisch zu überprüfen und die notwendigen Massnahmen zu treffen;
+- b. die bestehenden und neu geschaffenen Bauzonen bodensparend und effizient zu bebauen und zu verdichten;
+- c. die für Rückzonungen vorgesehenen Flächen planungsrechtlich zu sichern;
+- d. zeitgerecht, spätestens aber fünf Jahre nach Festlegung der planungsrechtlichen Massnahmen, zum Mittel der Ersatzvornahme zu greifen, sofern die zuständige Gemeinde bis dahin keinen Beschluss zur Umsetzung gefasst hat.
 
-b.
+<sup>4</sup> Kantone mit zu grossen Bauzonen zeigen zusätzlich, mit welchen Massnahmen und innerhalb welcher Frist sie die Anforderungen nach Artikel 15 RPG erfüllen werden. Sind die Bauzonen deutlich zu gross, so macht der Kanton die notwendigen Vorgaben, um die Bauzonen insgesamt zu verkleinern.
 
-diese Interessen beurteilen und dabei insbesondere die Vereinbarkeit mit der
-anzustrebenden räumlichen Entwicklung und die möglichen Auswirkungen
-berücksichtigen;
+###### Art. 6 Form
 
-c.
+<sup>1</sup> Der Richtplan besteht aus Karte und Text, die durch wechselseitige Verweisungen miteinander verbunden sind.
 
-diese Interessen auf Grund der Beurteilung im Entscheid möglichst umfassend berücksichtigen.
+<sup>2</sup> Die Karte zeigt gesamthaft die Richtplanvorhaben aller Sachbereiche in ihrem räumlichen Zusammenhang. Der Massstab ist in der Regel 1:50 000.
 
-2 Sie legen die Interessenabwägung in der Begründung ihrer Beschlüsse dar.
+<sup>3</sup> Der Text enthält, geordnet nach Sachbereichen und Einzelvorhaben, Anweisungen zum weiteren Vorgehen in Bezug auf Raum, Zeit und Organisation sowie Angaben zu den planerischen und finanziellen Mitteln.
 
-2. Kapitel: Kantonaler Richtplan
-Art. 4
+<sup>4</sup>
 
-Grundlagen
+Zum Verständnis des Richtplans geben Karte und Text auch Aufschluss über räumliche und sachliche Zusammenhänge (Ausgangslage), insbesondere über:
 
-1 Die Grundlagen bestehen aus Planungen über die einzelnen Sachbereiche (Art. 6
+- a. bestehende Bauten und Anlagen;
+- b. geltende Pläne und Vorschriften über die Nutzung des Bodens.
 
-Abs. 2 und 3 RPG); sie befassen sich insbesondere mit der Trennung des Siedlungsgebiets vom Nichtsiedlungsgebiet.2
-2 Die Planungen über die einzelnen Sachbereiche zeigen die tatsächlichen und recht-
-
-lichen Gegebenheiten und die absehbaren Nutzungskonflikte; sie enthalten eine
-Beurteilung der möglichen Entwicklungen aus gesamtheitlicher Sicht.
-3 ...3
-
-Art. 5
-
-Inhalt und Gliederung
-
-1 Der Richtplan zeigt die anzustrebende räumliche Entwicklung und die im Hinblick
-
-darauf wesentlichen Ergebnisse der Planung im Kanton und von dessen Zusammenarbeit mit Bund, Nachbarkantonen und benachbartem Ausland; er bestimmt die
-Richtung der weiteren Planung und Zusammenarbeit, insbesondere mit Vorgaben
-
-2
-3
-
-2
-
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Aufgehoben durch Ziff. I der V vom 2. April 2014, mit Wirkung seit 1. Mai 2014
-(AS 2014 909).
-
-Raumplanungsverordnung
-
-700.1
-
-für die Zuweisung der Bodennutzungen und für die Koordination der einzelnen
-Sachbereiche, und bezeichnet die dafür erforderlichen Schritte.4
-2 Er zeigt:
-
-a.
-
-wie die raumwirksamen Tätigkeiten aufeinander abgestimmt sind (Festsetzungen);
-
-b.
-
-welche raumwirksamen Tätigkeiten noch nicht aufeinander abgestimmt sind
-und was vorzukehren ist, damit eine zeitgerechte Abstimmung erreicht werden kann (Zwischenergebnisse);
-
-c.
-
-welche raumwirksamen Tätigkeiten sich noch nicht in dem für die Abstimmung erforderlichen Mass umschreiben lassen, aber erhebliche Auswirkungen auf die Nutzung des Bodens haben können (Vororientierungen).
-
-Art. 5a5
-
-Vorgaben im Richtplan zu den Bauzonen
-
-1 Ergänzend
-
-zu den Festlegungen nach Artikel 8a Absatz 1 RPG bestimmt der
-Kanton im Richtplan, von welcher Entwicklung der Wohnbevölkerung und der
-Beschäftigten er zur Ermittlung seines Bauzonenbedarfes ausgeht.
-2 Wachstumsannahmen über dem mittleren Szenario des Bundesamts für Statistik
-
-(BFS) für die Bevölkerungsentwicklung sind für die Bestimmung der im Kanton
-insgesamt benötigten Bauzonenkapazitäten zu berücksichtigen, soweit sie das hohe
-Szenario des BFS nicht überschreiten. Überschreiten sie dieses Szenario, so sind sie
-nur zu berücksichtigen, soweit:
-a.
-
-die reale Entwicklung sie bestätigt hat; oder
-
-b.
-
-sie die Beschäftigten betreffen und der Kanton im Richtplan nachweist, dass
-seine Annahmen plausibler sind als diejenigen der BFS-Szenarien für das
-Wachstum der Wohnbevölkerung.
-
-3 Der Kanton erteilt im Richtplan die Aufträge, die nötig sind, um:
-
-a.
-
-die Grösse und Lage der Bauzonen periodisch zu überprüfen und die notwendigen Massnahmen zu treffen;
-
-b.
-
-die bestehenden und neu geschaffenen Bauzonen bodensparend und effizient zu bebauen und zu verdichten;
-
-c.
-
-die für Rückzonungen vorgesehenen Flächen planungsrechtlich zu sichern;
-
-d.
-
-zeitgerecht, spätestens aber fünf Jahre nach Festlegung der planungsrechtlichen Massnahmen, zum Mittel der Ersatzvornahme zu greifen, sofern die
-zuständige Gemeinde bis dahin keinen Beschluss zur Umsetzung gefasst hat.
-
-4 Kantone mit zu grossen Bauzonen zeigen zusätzlich, mit welchen Massnahmen
-und innerhalb welcher Frist sie die Anforderungen nach Artikel 15 RPG erfüllen
-werden. Sind die Bauzonen deutlich zu gross, so macht der Kanton die notwendigen
-Vorgaben, um die Bauzonen insgesamt zu verkleinern.
-
-4
-5
-
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-
-3
-
-700.1
-Art. 6
-
-Landes-, Regional- und Ortsplanung
-
-Form
-
-1 Der Richtplan besteht aus Karte und Text, die durch wechselseitige Verweisungen
-
-miteinander verbunden sind.
-2 Die Karte zeigt gesamthaft die Richtplanvorhaben aller Sachbereiche in ihrem
-
-räumlichen Zusammenhang. Der Massstab ist in der Regel 1:50 000.
-3 Der Text enthält, geordnet nach Sachbereichen und Einzelvorhaben, Anweisungen
-
-zum weiteren Vorgehen in Bezug auf Raum, Zeit und Organisation sowie Angaben
-zu den planerischen und finanziellen Mitteln.
-4 Zum Verständnis des Richtplans geben Karte und Text auch Aufschluss über
-räumliche und sachliche Zusammenhänge (Ausgangslage), insbesondere über:
-
-a.
-
-bestehende Bauten und Anlagen;
-
-b.
-
-geltende Pläne und Vorschriften über die Nutzung des Bodens.
-
-Art. 7
-
-Erläuterungen
+###### Art. 7 Erläuterungen
 
 Die Kantone geben Aufschluss:
-a.
 
-über den Ablauf der Richtplanung, insbesondere über die Information und
-Mitwirkung der Bevölkerung und über die Zusammenarbeit mit Gemeinden,
-Regionen, Nachbarkantonen, dem benachbarten Ausland und den Bundesstellen, die mit raumwirksamen Aufgaben betraut sind (Bundesstellen);
+- a. über den Ablauf der Richtplanung, insbesondere über die Information und Mitwirkung der Bevölkerung und über die Zusammenarbeit mit Gemeinden, Regionen, Nachbarkantonen, dem benachbarten Ausland und den Bundesstellen, die mit raumwirksamen Aufgaben betraut sind (Bundesstellen);
+- b. über Zusammenhänge zwischen Sachbereichen, Einzelvorhaben und Grundlagen.
 
-b.
+###### Art. 8[^6] Richtlinien
 
-über Zusammenhänge zwischen Sachbereichen, Einzelvorhaben und Grundlagen.
+Das Bundesamt für Raumentwicklung (ARE) erlässt nach Anhörung der Kantone und der Bundesstellen technische Richtlinien für die Erstellung der Richtpläne.
 
-Art. 86
+###### Art. 9 Zusammenarbeit
 
-Richtlinien
+<sup>1</sup> Die Kantone orientieren das ARE mindestens alle vier Jahre über den Stand der Richtplanung, über deren Umsetzung und über wesentliche Änderungen der Grundlagen.[^7]
 
-Das Bundesamt für Raumentwicklung (ARE) erlässt nach Anhörung der Kantone
-und der Bundesstellen technische Richtlinien für die Erstellung der Richtpläne.
-Art. 9
+<sup>2</sup> Wollen die Kantone ihre Richtpläne anpassen oder überarbeiten (Art. 9 Abs. 2 und 3 RPG), so geben sie dies dem ARE[^8] bekannt.
 
-Zusammenarbeit
+<sup>3</sup> Das ARE berät und unterstützt die Kantone bei der Erstellung und Anpassung ihrer Richtpläne; es vermittelt die erforderlichen Informationen und Kontakte zwischen den Bundesstellen und den Kantonen.
 
-1 Die Kantone orientieren das ARE mindestens alle vier Jahre über den Stand der
+<sup>4</sup> Es kann im Namen des Bundes mit den Kantonen Verwaltungsvereinbarungen zur Regelung der Zusammenarbeit abschliessen.
 
-Richtplanung, über deren Umsetzung und über wesentliche Änderungen der Grundlagen.7
-2 Wollen die Kantone ihre Richtpläne anpassen oder überarbeiten (Art. 9 Abs. 2 und
+###### Art. 10 Prüfung
 
-3 RPG), so geben sie dies dem ARE8 bekannt.
-3 Das ARE berät und unterstützt die Kantone bei der Erstellung und Anpassung ihrer
+<sup>1</sup> Das ARE leitet das Verfahren für die Prüfung des kantonalen Richtplans und seiner Anpassungen sowie die dazu erforderlichen Verhandlungen mit dem Kanton und den Bundesstellen.
 
-Richtpläne; es vermittelt die erforderlichen Informationen und Kontakte zwischen
-den Bundesstellen und den Kantonen.
+<sup>2</sup> Es erstellt den Prüfungsbericht.
 
-6
-7
-8
+<sup>3</sup> Der Kanton kann seinen Richtplan dem ARE zu einer Vorprüfung unterbreiten.
 
-4
+<sup>4</sup> Vorprüfung und Prüfung der vollständigen Unterlagen sollen bei Richtplananpassungen in der Regel zusammen nicht mehr als sechs Monate, bei Gesamtüberarbeitungen nicht mehr als zwölf Monate beanspruchen.[^9]
 
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Ausdruck gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014
-(AS 2014 909). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+###### Art. 11 Genehmigung
 
-Raumplanungsverordnung
+<sup>1</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) beantragt dem Bundesrat nach Anhörung des Kantons und der Nachbarkantone die Genehmigung des kantonalen Richtplans und seiner Anpassungen oder die Anordnung einer Einigungsverhandlung (Art. 12 RPG).[^10]
 
-700.1
+<sup>2</sup> Sind Anpassungen unbestritten, so genehmigt sie das UVEK[^11].
 
-4 Es kann im Namen des Bundes mit den Kantonen Verwaltungsvereinbarungen zur
+<sup>3</sup> Wird der Inhalt des Richtplans im Rahmen seiner Anweisungen fortgeschrieben, so genügt eine unverzügliche Mitteilung an das ARE.
 
-Regelung der Zusammenarbeit abschliessen.
-Art. 10
+###### Art. 12 Begehren um Anpassung
 
-Prüfung
+<sup>1</sup> Die Anpassung eines kantonalen Richtplans (Art. 9 Abs. 2 RPG) kann von den Nachbarkantonen beim Kanton und von den Bundesstellen über das Departement verlangt werden.
 
-1 Das ARE leitet das Verfahren für die Prüfung des kantonalen Richtplans und
+<sup>2</sup> Entspricht der Kanton dem Begehren, so wird das Verfahren für die Genehmigung durchgeführt; lehnt er ab, so beantragt das UVEK dem Bundesrat, eine Einigungsverhandlung anzuordnen (Art. 12 RPG).
 
-seiner Anpassungen sowie die dazu erforderlichen Verhandlungen mit dem Kanton
-und den Bundesstellen.
-2 Es erstellt den Prüfungsbericht.
-3 Der Kanton kann seinen Richtplan dem ARE zu einer Vorprüfung unterbreiten.
-4 Vorprüfung und Prüfung der vollständigen Unterlagen sollen bei Richtplananpas-
+###### Art. 13 Begehren um Bereinigung
 
-sungen in der Regel zusammen nicht mehr als sechs Monate, bei Gesamtüberarbeitungen nicht mehr als zwölf Monate beanspruchen.9
-Art. 11
+<sup>1</sup> Der Kanton, die Nachbarkantone und die Bundesstellen können jederzeit beim UVEK das Bereinigungsverfahren (Art. 7 Abs. 2 und 12 RPG) verlangen.
 
-Genehmigung
+<sup>2</sup> Das UVEK leitet das Begehren an den Bundesrat weiter und beantragt, wer an der Einigungsverhandlung teilnehmen soll und wie vorzugehen ist.
 
-1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+<sup>3</sup> Kommt keine Einigung zustande, so stellt das UVEK dem Bundesrat Antrag zum Entscheid (Art. 12 Abs. 3 RPG).
 
-tion (UVEK) beantragt dem Bundesrat nach Anhörung des Kantons und der Nachbarkantone die Genehmigung des kantonalen Richtplans und seiner Anpassungen
-oder die Anordnung einer Einigungsverhandlung (Art. 12 RPG).10
-2 Sind Anpassungen unbestritten, so genehmigt sie das UVEK11.
-3 Wird der Inhalt des Richtplans im Rahmen seiner Anweisungen fortgeschrieben, so
-genügt eine unverzügliche Mitteilung an das ARE.
+# 3. Kapitel: Besondere Massnahmen des Bundes
 
-Art. 12
+## 1. Abschnitt: Konzepte und Sachpläne
 
-Begehren um Anpassung
+###### Art. 14 Zweck und Inhalt
 
-1 Die Anpassung eines kantonalen Richtplans (Art. 9 Abs. 2 RPG) kann von den
+<sup>1</sup> Der Bund erstellt Konzepte und Sachpläne zur Planung und Koordination seiner Aufgaben, soweit sich diese erheblich auf Raum und Umwelt auswirken.
 
-Nachbarkantonen beim Kanton und von den Bundesstellen über das Departement
-verlangt werden.
-2 Entspricht der Kanton dem Begehren, so wird das Verfahren für die Genehmigung
-durchgeführt; lehnt er ab, so beantragt das UVEK dem Bundesrat, eine Einigungsverhandlung anzuordnen (Art. 12 RPG).
+<sup>2</sup>
 
-Art. 13
+In den Konzepten und Sachplänen zeigt der Bund, wie er von seinem planerischen Ermessen Gebrauch machen will, namentlich:
 
-Begehren um Bereinigung
+- a. welche Sachziele er verfolgt und wie er diese aufeinander und mit den Raumordnungszielen abstimmt; und
+- b. nach welchen Prioritäten, wie und mit welchen Mitteln die Aufgaben des Bundes räumlich umgesetzt werden sollen.
 
-1 Der Kanton, die Nachbarkantone und die Bundesstellen können jederzeit beim
+<sup>3</sup> Sachpläne enthalten zudem räumlich und zeitlich konkrete Aussagen sowie Anweisungen an die zuständigen Bundesbehörden.
 
-UVEK das Bereinigungsverfahren (Art. 7 Abs. 2 und 12 RPG) verlangen.
-2 Das UVEK leitet das Begehren an den Bundesrat weiter und beantragt, wer an der
+###### Art. 15 Formelle und materielle Anforderungen
 
-Einigungsverhandlung teilnehmen soll und wie vorzugehen ist.
-3 Kommt keine Einigung zustande, so stellt das UVEK dem Bundesrat Antrag zum
+<sup>1</sup> Räumlich konkrete Aussagen sind nicht nur im Text, sondern auch kartografisch darzustellen.
 
-Entscheid (Art. 12 Abs. 3 RPG).
-9
-10
-11
+<sup>2</sup> Text und Karten enthalten verbindliche Festlegungen, die nach Festsetzungen, Zwischenergebnissen und Vororientierungen (Art. 5 Abs. 2) gegliedert werden können, sowie allenfalls weitere Informationen. Sie geben zudem Aufschluss über die zum Verständnis der Festlegungen erforderlichen räumlichen und sachlichen Zusammenhänge (Ausgangslage).
 
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Ausdruck gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014
-(AS 2014 909). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+<sup>3</sup>
 
-5
+Ein konkretes Vorhaben darf erst festgesetzt werden, wenn:
 
-700.1
+- a. ein Bedarf dafür besteht;
+- b. eine Prüfung von Alternativstandorten stattgefunden hat und das Vorhaben auf den betreffenden Standort angewiesen ist;
+- c. sich die wesentlichen Auswirkungen des Vorhabens auf Raum und Umwelt in einer der Planungsstufe entsprechenden Weise beurteilen lassen; und
+- d. das Vorhaben mit der massgeblichen Gesetzgebung voraussichtlich vereinbar ist.
 
-Landes-, Regional- und Ortsplanung
+###### Art. 16 Erläuterungen
 
-3. Kapitel: Besondere Massnahmen des Bundes
-1. Abschnitt: Konzepte und Sachpläne
-Art. 14
+Die zuständige Bundesstelle gibt in ihren Erläuterungen insbesondere Aufschluss über:
 
-Zweck und Inhalt
+- a. den Anlass und den Ablauf der Planung;
+- b. die Art und Weise, wie den verschiedenen Interessen Rechnung getragen wurde (Art. 3);
+- c. die Ergebnisse der Zusammenarbeit (Art. 18) sowie des Anhörungs- und Mitwirkungsverfahrens (Art. 19).
 
-1 Der Bund erstellt Konzepte und Sachpläne zur Planung und Koordination seiner
+###### Art. 17 Erarbeitung und Anpassung
 
-Aufgaben, soweit sich diese erheblich auf Raum und Umwelt auswirken.
-2 In den Konzepten und Sachplänen zeigt der Bund, wie er von seinem planerischen
+<sup>1</sup> Die zuständige Bundesstelle erarbeitet die Konzepte und Sachpläne, deren Anpassungen und die nötigen Grundlagen in enger Zusammenarbeit mit dem ARE. Sie berücksichtigt dabei die Richtplanung der Kantone.
 
-Ermessen Gebrauch machen will, namentlich:
-a.
+<sup>2</sup> Das ARE vermittelt bei räumlichen Konflikten zwischen den Bundesstellen sowie zwischen Bund und Kantonen. Es stellt zuhanden des antragstellenden UVEK fest, ob die Voraussetzungen erfüllt sind, um die Planung als Konzept oder Sachplan im Sinne von Artikel 13 RPG verabschieden zu können.
 
-welche Sachziele er verfolgt und wie er diese aufeinander und mit den
-Raumordnungszielen abstimmt; und
+<sup>3</sup> Die zuständige Bundesstelle und das ARE stellen die für die Konzept- und Sachplanarbeiten erforderlichen finanziellen und personellen Mittel nach einem im Einzelfall festzulegenden Verteilschlüssel gemeinsam bereit.
 
-b.
+<sup>4</sup> Haben sich die Verhältnisse geändert, stellen sich neue Aufgaben oder ist eine gesamthaft bessere Lösung möglich, so werden die Konzepte und Sachpläne überprüft und nötigenfalls gesamthaft überarbeitet oder angepasst.
 
-nach welchen Prioritäten, wie und mit welchen Mitteln die Aufgaben des
-Bundes räumlich umgesetzt werden sollen.
+###### Art. 18 Zusammenarbeit
 
-3 Sachpläne enthalten zudem räumlich und zeitlich konkrete Aussagen sowie Anwei-
+<sup>1</sup>
 
-sungen an die zuständigen Bundesbehörden.
-Art. 15
+Um allfällige Konflikte im Rahmen der Planung rechtzeitig erkennen und partnerschaftlich lösen zu können, sorgt die zuständige Bundesstelle für einen möglichst frühzeitigen Einbezug:
 
-Formelle und materielle Anforderungen
+- a. der betroffenen Behörden des Bundes, der Kantone und des benachbarten Auslands;
+- b. der betroffenen Organisationen und Personen des öffentlichen und privaten Rechts, die nicht der Verwaltung angehören, soweit sie mit der Wahrnehmung öffentlicher Aufgaben betraut sind.
 
-1 Räumlich konkrete Aussagen sind nicht nur im Text, sondern auch kartografisch
+<sup>2</sup> Wenn ein geltender kantonaler Richtplan die Erreichung der mit einem Sachplan angestrebten Ziele verhindern oder unverhältnismässig erschweren würde, koordinieren der Kanton und die zuständige Bundesstelle die Verfahren für die entsprechende Anpassung des Richtplans und für die Erarbeitung des Sachplans miteinander.
 
-darzustellen.
-2 Text
+###### Art. 19 Anhörung der Kantone und Gemeinden; Information <br>und Mitwirkung der Bevölkerung
 
-und Karten enthalten verbindliche Festlegungen, die nach Festsetzungen,
-Zwischenergebnissen und Vororientierungen (Art. 5 Abs. 2) gegliedert werden können, sowie allenfalls weitere Informationen. Sie geben zudem Aufschluss über die
-zum Verständnis der Festlegungen erforderlichen räumlichen und sachlichen Zusammenhänge (Ausgangslage).
-3 Ein konkretes Vorhaben darf erst festgesetzt werden, wenn:
+<sup>1</sup> Die zuständige Bundesstelle stellt den Entwurf eines Konzepts oder Sachplans den betroffenen Kantonen zu. Hinsichtlich der räumlich konkreten Sachplaninhalte teilt sie ihnen zusätzlich mit, wie die Information und die Mitwirkungsmöglichkeit der Bevölkerung in den amtlichen Publikationsorganen anzuzeigen sind.[^12]
 
-a.
+<sup>2</sup> Die kantonale Fachstelle für Raumplanung hört die interessierten kantonalen, regionalen und kommunalen Stellen an und sorgt dafür, dass die Bevölkerung in geeigneter Weise mitwirken kann.
 
-ein Bedarf dafür besteht;
+<sup>3</sup> Die zuständige Bundesstelle trägt die Kosten für die Anzeigen in den amtlichen Publikationsorganen.
 
-b.
+<sup>4</sup> Der Entwurf des Konzepts oder Sachplans ist während mindestens 20 Tagen öffentlich aufzulegen. Das Anhörungsverfahren dauert in der Regel 3 Monate. Bei Anpassungen von Konzepten und Sachplänen wird diese Frist angemessen verkürzt.
 
-eine Prüfung von Alternativstandorten stattgefunden hat und das Vorhaben
-auf den betreffenden Standort angewiesen ist;
+###### Art. 20 Bereinigung
 
-c.
+<sup>1</sup> Vor der Verabschiedung des Konzepts oder Sachplans durch den Bundesrat erhalten die Kantone Gelegenheit, noch vorhandene Widersprüche zur kantonalen Richtplanung festzustellen.
 
-sich die wesentlichen Auswirkungen des Vorhabens auf Raum und Umwelt
-in einer der Planungsstufe entsprechenden Weise beurteilen lassen; und
+<sup>2</sup> Können diese Widersprüche nicht ausgeräumt werden, so kann vor der Verabschiedung des Konzepts oder Sachplans das Bereinigungsverfahren verlangt werden.
 
-d.
+<sup>3</sup> Die Bestimmungen über das Bereinigungsverfahren im Zusammenhang mit den kantonalen Richtplänen (Art. 7 Abs. 2 und 12 RPG sowie Art. 13 dieser Verordnung) gelten sinngemäss. Das Verfahren ist so rasch als möglich abzuschliessen.
 
-das Vorhaben mit der massgeblichen Gesetzgebung voraussichtlich vereinbar ist.
+###### Art. 21 Verabschiedung
 
-Art. 16
+<sup>1</sup> Der Bundesrat verabschiedet die Konzepte und Sachpläne sowie deren Anpassungen auf Antrag des in der Sache zuständigen Departements.
 
-Erläuterungen
+<sup>2</sup>
 
-Die zuständige Bundesstelle gibt in ihren Erläuterungen insbesondere Aufschluss
-über:
+Er stellt in Wahrnehmung seines planerischen Ermessens insbesondere sicher, dass:
 
-6
+- a. das Konzept oder der Sachplan mit den Anforderungen des Raumplanungsrechts und des Spezialrechts übereinstimmt;
+- b. allfällige Widersprüche mit den übrigen Konzepten und Sachplänen des Bundes sowie den geltenden kantonalen Richtplänen ausgeräumt sind;
+- c. das Konzept oder der Sachplan die übrigen raumrelevanten Anliegen von Bund und Kantonen sachgerecht berücksichtigt.
 
-a.
+<sup>3</sup> Er genehmigt entsprechende Anpassungen kantonaler Richtpläne wenn möglich gleichzeitig mit der Verabschiedung des Konzepts oder Sachplans.
 
-den Anlass und den Ablauf der Planung;
+<sup>4</sup> Soweit Anpassungen geltender Sachpläne weder zu neuen Konflikten führen noch erhebliche Auswirkungen auf Raum und Umwelt haben, können sie vom zuständigen Departement verabschiedet werden.[^13]
 
-b.
+###### Art. 22 Verbindlichkeit
 
-die Art und Weise, wie den verschiedenen Interessen Rechnung getragen
-wurde (Art. 3);
+<sup>1</sup> Konzepte und Sachpläne sind für die Behörden verbindlich.
 
-Raumplanungsverordnung
+<sup>2</sup> Sie binden überdies Organisationen und Personen des öffentlichen und privaten Rechts, die nicht der Verwaltung angehören, soweit sie mit der Wahrnehmung öffentlicher Aufgaben betraut sind.
 
-c.
+<sup>3</sup> Eine Festsetzung bindet die Behörden insoweit, als sich die damit verbundenen Auswirkungen auf Raum und Umwelt anhand der Sachplangrundlagen und des Standes der Planungen von Bund und Kantonen im Zeitpunkt der Festsetzung beurteilen lassen.
 
-700.1
+###### Art. 23 Verhältnis der Sachpläne zu den kantonalen Richtplänen
 
-die Ergebnisse der Zusammenarbeit (Art. 18) sowie des Anhörungs- und
-Mitwirkungsverfahrens (Art. 19).
+<sup>1</sup> Die im Sachplan mit Bezug auf die Realisierung konkreter Vorhaben getroffenen Anordnungen sind für den Kanton so weit verbindlich, als der Bund im betreffenden Bereich von Verfassungs und Gesetzes wegen über entsprechende Kompetenzen verfügt.
 
-Art. 17
+<sup>2</sup> Soweit die Anpassung eines kantonalen Richtplans auf Anordnungen eines Sachplans beruht, wird sie vom Bund als Fortschreibung zur Kenntnis genommen.
 
-Erarbeitung und Anpassung
+## 2. Abschnitt: Information und Koordination
 
-1 Die zuständige Bundesstelle erarbeitet die Konzepte und Sachpläne, deren Anpas-
+###### Art. 24 Information der Kantone
 
-sungen und die nötigen Grundlagen in enger Zusammenarbeit mit dem ARE. Sie
-berücksichtigt dabei die Richtplanung der Kantone.
-2 Das ARE vermittelt bei räumlichen Konflikten zwischen den Bundesstellen sowie
+Der Bund erstellt zuhanden der Kantone periodisch eine Übersicht über die Konzepte und Sachpläne, die dazu erforderlichen Grundlagen sowie die Bauvorhaben des Bundes.
 
-zwischen Bund und Kantonen. Es stellt zuhanden des antragstellenden UVEK fest,
-ob die Voraussetzungen erfüllt sind, um die Planung als Konzept oder Sachplan im
-Sinne von Artikel 13 RPG verabschieden zu können.
-3 Die zuständige Bundesstelle und das ARE stellen die für die Konzept- und Sachplanarbeiten erforderlichen finanziellen und personellen Mittel nach einem im
-Einzelfall festzulegenden Verteilschlüssel gemeinsam bereit.
-4 Haben sich die Verhältnisse geändert, stellen sich neue Aufgaben oder ist eine
+###### Art. 25 Koordination
 
-gesamthaft bessere Lösung möglich, so werden die Konzepte und Sachpläne überprüft und nötigenfalls gesamthaft überarbeitet oder angepasst.
-Art. 18
+<sup>1</sup> Bei der Leistung von Beiträgen, der Genehmigung von Plänen oder der Erteilung von Bewilligungen und Konzessionen für raumwirksame Massnahmen prüfen die Bundesstellen, ob die Planungspflicht mit Blick auf den Entscheid hinreichend erfüllt ist.
 
-Zusammenarbeit
+<sup>2</sup> Muss ein Richtplan angepasst werden, so koordiniert das ARE die Verfahren zwischen Bund und Kanton.
 
-1 Um allfällige Konflikte im Rahmen der Planung rechtzeitig erkennen und partner-
+# 4. Kapitel: Fruchtfolgeflächen
 
-schaftlich lösen zu können, sorgt die zuständige Bundesstelle für einen möglichst
-frühzeitigen Einbezug:
-a.
+###### Art. 26 Grundsätze
 
-der betroffenen Behörden des Bundes, der Kantone und des benachbarten
-Auslands;
+<sup>1</sup> Fruchtfolgeflächen sind Teil der für die Landwirtschaft geeigneten Gebiete (Art. 6 Abs. 2 Bst. a RPG); sie umfassen das ackerfähige Kulturland, vorab das Ackerland und die Kunstwiesen in Rotation sowie die ackerfähigen Naturwiesen, und werden mit Massnahmen der Raumplanung gesichert.
 
-b.
+<sup>2</sup> Sie sind mit Blick auf die klimatischen Verhältnisse (Vegetationsdauer, Niederschläge), die Beschaffenheit des Bodens (Bearbeitbarkeit, Nährstoff- und Wasserhaushalt) und die Geländeform (Hangneigung, Möglichkeit maschineller Bewirtschaftung) zu bestimmen; die Bedürfnisse des ökologischen Ausgleichs sind zu berücksichtigen.
 
-der betroffenen Organisationen und Personen des öffentlichen und privaten
-Rechts, die nicht der Verwaltung angehören, soweit sie mit der Wahrnehmung öffentlicher Aufgaben betraut sind.
+<sup>3</sup> Ein Mindestumfang an Fruchtfolgeflächen wird benötigt, damit in Zeiten gestörter Zufuhr die ausreichende Versorgungsbasis des Landes im Sinne der Ernährungsplanung gewährleistet werden kann.
 
-2 Wenn ein geltender kantonaler Richtplan die Erreichung der mit einem Sachplan
+###### Art. 27 Richtwerte des Bundes
 
-angestrebten Ziele verhindern oder unverhältnismässig erschweren würde, koordinieren der Kanton und die zuständige Bundesstelle die Verfahren für die entsprechende Anpassung des Richtplans und für die Erarbeitung des Sachplans miteinander.
-Art. 19
+<sup>1</sup> Das UVEK legt mit Zustimmung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für deren Aufteilung auf die Kantone fest; die Verfügung wird im Bundesblatt veröffentlicht.[^14]
 
-Anhörung der Kantone und Gemeinden; Information
-und Mitwirkung der Bevölkerung
+<sup>2</sup> Das Bundesamt für Landwirtschaft unterrichtet die Kantone über Untersuchungen und Planungen, die den Richtwerten zu Grunde liegen.
 
-1 Die zuständige Bundesstelle stellt den Entwurf eines Konzepts oder Sachplans den
-betroffenen Kantonen zu. Hinsichtlich der räumlich konkreten Sachplaninhalte teilt
-sie ihnen zusätzlich mit, wie die Information und die Mitwirkungsmöglichkeit der
-Bevölkerung in den amtlichen Publikationsorganen anzuzeigen sind.12
+###### Art. 28 Erhebungen der Kantone
 
-12
+<sup>1</sup> Die Kantone stellen, im Zuge der Richtplanung (Art. 6–12 RPG), die Fruchtfolgeflächen nach Artikel 26 Absätze 1 und 2 zusammen mit den übrigen für die Landwirtschaft geeigneten Gebieten fest.
 
-Fassung gemäss Ziff. II 1 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 3507).
+<sup>2</sup> Dabei geben sie für jede Gemeinde kartografisch und in Zahlen Lage, Umfang und Qualität der Fruchtfolgeflächen an; sie zeigen, welche Fruchtfolgeflächen in unerschlossenen Bauzonen oder in anderen nicht für die landwirtschaftliche Nutzung bestimmten Zonen liegen.
 
-7
-
-700.1
-
-Landes-, Regional- und Ortsplanung
-
-2 Die
-
-kantonale Fachstelle für Raumplanung hört die interessierten kantonalen,
-regionalen und kommunalen Stellen an und sorgt dafür, dass die Bevölkerung in
-geeigneter Weise mitwirken kann.
-
-3 Die zuständige Bundesstelle trägt die Kosten für die Anzeigen in den amtlichen
-
-Publikationsorganen.
-4 Der Entwurf des Konzepts oder Sachplans ist während mindestens 20 Tagen öf-
-
-fentlich aufzulegen. Das Anhörungsverfahren dauert in der Regel 3 Monate. Bei
-Anpassungen von Konzepten und Sachplänen wird diese Frist angemessen verkürzt.
-Art. 20
-
-Bereinigung
-
-1 Vor der Verabschiedung des Konzepts oder Sachplans durch den Bundesrat erhal-
-
-ten die Kantone Gelegenheit, noch vorhandene Widersprüche zur kantonalen Richtplanung festzustellen.
-2 Können diese Widersprüche nicht ausgeräumt werden, so kann vor der Verab-
-
-schiedung des Konzepts oder Sachplans das Bereinigungsverfahren verlangt werden.
-3 Die Bestimmungen über das Bereinigungsverfahren im Zusammenhang mit den
-
-kantonalen Richtplänen (Art. 7 Abs. 2 und 12 RPG sowie Art. 13 dieser Verordnung) gelten sinngemäss. Das Verfahren ist so rasch als möglich abzuschliessen.
-Art. 21
-
-Verabschiedung
-
-1 Der Bundesrat verabschiedet die Konzepte und Sachpläne sowie deren Anpassun-
-
-gen auf Antrag des in der Sache zuständigen Departements.
-2 Er
-
-stellt in Wahrnehmung seines planerischen Ermessens insbesondere sicher,
-
-dass:
-a.
-
-das Konzept oder der Sachplan mit den Anforderungen des Raumplanungsrechts und des Spezialrechts übereinstimmt;
-
-b.
-
-allfällige Widersprüche mit den übrigen Konzepten und Sachplänen des
-Bundes sowie den geltenden kantonalen Richtplänen ausgeräumt sind;
-
-c.
-
-das Konzept oder der Sachplan die übrigen raumrelevanten Anliegen von
-Bund und Kantonen sachgerecht berücksichtigt.
-
-3 Er genehmigt entsprechende Anpassungen kantonaler Richtpläne wenn möglich
-
-gleichzeitig mit der Verabschiedung des Konzepts oder Sachplans.
-4 Soweit Anpassungen geltender Sachpläne weder zu neuen Konflikten führen noch
-
-erhebliche Auswirkungen auf Raum und Umwelt haben, können sie vom zuständigen Departement verabschiedet werden.13
-Art. 22
-
-Verbindlichkeit
-
-1 Konzepte und Sachpläne sind für die Behörden verbindlich.
-
-13
-
-8
-
-Eingefügt durch Ziff. II 1 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 3507).
-
-Raumplanungsverordnung
-
-700.1
-
-2 Sie binden überdies Organisationen und Personen des öffentlichen und privaten
-
-Rechts, die nicht der Verwaltung angehören, soweit sie mit der Wahrnehmung
-öffentlicher Aufgaben betraut sind.
-3 Eine Festsetzung bindet die Behörden insoweit, als sich die damit verbundenen
-
-Auswirkungen auf Raum und Umwelt anhand der Sachplangrundlagen und des
-Standes der Planungen von Bund und Kantonen im Zeitpunkt der Festsetzung beurteilen lassen.
-Art. 23
-
-Verhältnis der Sachpläne zu den kantonalen Richtplänen
-
-1 Die im Sachplan mit Bezug auf die Realisierung konkreter Vorhaben getroffenen
-
-Anordnungen sind für den Kanton so weit verbindlich, als der Bund im betreffenden
-Bereich von Verfassungs und Gesetzes wegen über entsprechende Kompetenzen
-verfügt.
-2 Soweit die Anpassung eines kantonalen Richtplans auf Anordnungen eines Sach-
-
-plans beruht, wird sie vom Bund als Fortschreibung zur Kenntnis genommen.
-
-2. Abschnitt: Information und Koordination
-Art. 24
-
-Information der Kantone
-
-Der Bund erstellt zuhanden der Kantone periodisch eine Übersicht über die Konzepte und Sachpläne, die dazu erforderlichen Grundlagen sowie die Bauvorhaben
-des Bundes.
-Art. 25
-
-Koordination
-
-1 Bei der Leistung von Beiträgen, der Genehmigung von Plänen oder der Erteilung
-
-von Bewilligungen und Konzessionen für raumwirksame Massnahmen prüfen die
-Bundesstellen, ob die Planungspflicht mit Blick auf den Entscheid hinreichend
-erfüllt ist.
-2 Muss ein Richtplan angepasst werden, so koordiniert das ARE die Verfahren
-zwischen Bund und Kanton.
-
-4. Kapitel: Fruchtfolgeflächen
-Art. 26
-
-Grundsätze
-
-1 Fruchtfolgeflächen sind Teil der für die Landwirtschaft geeigneten Gebiete (Art. 6
-
-Abs. 2 Bst. a RPG); sie umfassen das ackerfähige Kulturland, vorab das Ackerland
-und die Kunstwiesen in Rotation sowie die ackerfähigen Naturwiesen, und werden
-mit Massnahmen der Raumplanung gesichert.
-2 Sie sind mit Blick auf die klimatischen Verhältnisse (Vegetationsdauer, Nieder-
-
-schläge), die Beschaffenheit des Bodens (Bearbeitbarkeit, Nährstoff- und Wasser9
-
-700.1
-
-Landes-, Regional- und Ortsplanung
-
-haushalt) und die Geländeform (Hangneigung, Möglichkeit maschineller Bewirtschaftung) zu bestimmen; die Bedürfnisse des ökologischen Ausgleichs sind zu
-berücksichtigen.
-3 Ein Mindestumfang an Fruchtfolgeflächen wird benötigt, damit in Zeiten gestörter
-
-Zufuhr die ausreichende Versorgungsbasis des Landes im Sinne der Ernährungsplanung gewährleistet werden kann.
-Art. 27
-
-Richtwerte des Bundes
-
-1 Das UVEK legt mit Zustimmung des Eidgenössischen Departements für Wirt-
-
-schaft, Bildung und Forschung Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für deren Aufteilung auf die Kantone fest; die Verfügung wird im
-Bundesblatt veröffentlicht.14
-2 Das Bundesamt für Landwirtschaft unterrichtet die Kantone über Untersuchungen
-und Planungen, die den Richtwerten zu Grunde liegen.
-
-Art. 28
-
-Erhebungen der Kantone
-
-1 Die Kantone stellen, im Zuge der Richtplanung (Art. 6–12 RPG), die Fruchtfolge-
-
-flächen nach Artikel 26 Absätze 1 und 2 zusammen mit den übrigen für die Landwirtschaft geeigneten Gebieten fest.
-2 Dabei geben sie für jede Gemeinde kartografisch und in Zahlen Lage, Umfang und
-Qualität der Fruchtfolgeflächen an; sie zeigen, welche Fruchtfolgeflächen in unerschlossenen Bauzonen oder in anderen nicht für die landwirtschaftliche Nutzung
-bestimmten Zonen liegen.
-
-Art. 29
-
-Sachplan des Bundes
+###### Art. 29 Sachplan des Bundes
 
 Der Bund legt im Sachplan Fruchtfolgeflächen den Mindestumfang der Fruchtfolgeflächen und deren Aufteilung auf die Kantone fest.
-Art. 30
 
-Sicherung der Fruchtfolgeflächen
+###### Art. 30 Sicherung der Fruchtfolgeflächen
 
-1 Die Kantone sorgen dafür, dass die Fruchtfolgeflächen den Landwirtschaftszonen
+<sup>1</sup> Die Kantone sorgen dafür, dass die Fruchtfolgeflächen den Landwirtschaftszonen zugeteilt werden; sie zeigen in ihren Richtplänen die dazu erforderlichen Massnahmen.
 
-zugeteilt werden; sie zeigen in ihren Richtplänen die dazu erforderlichen Massnahmen.
-1bis Fruchtfolgeflächen dürfen nur eingezont werden, wenn:
+<sup>1bis</sup>
 
-14
-15
+Fruchtfolgeflächen dürfen nur eingezont werden, wenn:
 
-10
+- a. ein auch aus der Sicht des Kantons wichtiges Ziel ohne die Beanspruchung von Fruchtfolgeflächen nicht sinnvoll erreicht werden kann; und
+- b. sichergestellt wird, dass die beanspruchten Flächen nach dem Stand der Erkenntnisse optimal genutzt werden.[^15]
 
-a.
+<sup>2</sup> Die Kantone stellen sicher, dass ihr Anteil am Mindestumfang der Fruchtfolgeflächen (Art. 29) dauernd erhalten bleibt.[^16] Soweit dieser Anteil nicht ausserhalb der Bauzonen gesichert werden kann, bestimmen sie Planungszonen (Art. 27 RPG) für unerschlossene Gebiete in Bauzonen.
 
-ein auch aus der Sicht des Kantons wichtiges Ziel ohne die Beanspruchung
-von Fruchtfolgeflächen nicht sinnvoll erreicht werden kann; und
+<sup>3</sup> Der Bundesrat kann zur Sicherung von Fruchtfolgeflächen in Bauzonen vorübergehende Nutzungszonen bestimmen (Art. 37 RPG).
 
-b.
+<sup>4</sup> Die Kantone verfolgen die Veränderungen bei Lage, Umfang und Qualität der Fruchtfolgeflächen; sie teilen die Veränderungen dem ARE mindestens alle vier Jahre mit (Art. 9 Abs. 1).
 
-sichergestellt wird, dass die beanspruchten Flächen nach dem Stand der Erkenntnisse optimal genutzt werden.15
+# 5. Kapitel: Nutzungspläne
 
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+## 1. Abschnitt:[^17] Gesamtgrösse der Bauzonen im Kanton
 
-Raumplanungsverordnung
+###### Art. 30a
 
-700.1
+<sup>1</sup> Die pro Einwohnerin und Einwohner und pro Beschäftigten-Vollzeitäquivalent beanspruchte Bauzonenfläche, die sich ein Kanton bei der Beurteilung seiner Wohn‑, Misch- und Zentrumszonen nach Artikel 15 Absätze 1 und 2 RPG höchstens anrechnen lassen darf, entspricht dem für die Gemeinden des Kantons ermittelten Wert. Ist der Wert für eine Gemeinde höher als der Wert, den die Hälfte der vergleichbaren Gebietseinheiten erreicht, so darf nur dieser tiefere Wert angerechnet werden.
 
-2 Die Kantone stellen sicher, dass ihr Anteil am Mindestumfang der Fruchtfolge-
+<sup>2</sup> Die Ausscheidung neuer Arbeitszonen setzt voraus, dass der Kanton eine Arbeitszonenbewirtschaftung einführt, welche die haushälterische Nutzung der Arbeitszonen insgesamt gewährleistet.
 
-flächen (Art. 29) dauernd erhalten bleibt.16 Soweit dieser Anteil nicht ausserhalb der
-Bauzonen gesichert werden kann, bestimmen sie Planungszonen (Art. 27 RPG) für
-unerschlossene Gebiete in Bauzonen.
-3 Der Bundesrat kann zur Sicherung von Fruchtfolgeflächen in Bauzonen vorüber-
+<sup>3</sup> Das UVEK ist zuständig für die Erarbeitung der Richtlinien nach Artikel 15 Absatz 5 RPG mit den Kantonen.
 
-gehende Nutzungszonen bestimmen (Art. 37 RPG).
-4 Die Kantone verfolgen die Veränderungen bei Lage, Umfang und Qualität der
+## 2. Abschnitt: Erschliessung[^18]
 
-Fruchtfolgeflächen; sie teilen die Veränderungen dem ARE mindestens alle vier
-Jahre mit (Art. 9 Abs. 1).
+###### Art. 31 Übersicht über den Stand der Erschliessung
 
-5. Kapitel: Nutzungspläne
-1. Abschnitt:17 Gesamtgrösse der Bauzonen im Kanton
-Art. 30a
-1 Die pro Einwohnerin und Einwohner und pro Beschäftigten-Vollzeitäquivalent
+<sup>1</sup> Für die Erfüllung seiner Erschliessungsaufgaben nach Bundesrecht und kantonalem Recht erstellt das Gemeinwesen eine Übersicht über den Stand der Erschliessung.
 
-beanspruchte Bauzonenfläche, die sich ein Kanton bei der Beurteilung seiner
-Wohn-, Misch- und Zentrumszonen nach Artikel 15 Absätze 1 und 2 RPG höchstens
-anrechnen lassen darf, entspricht dem für die Gemeinden des Kantons ermittelten
-Wert. Ist der Wert für eine Gemeinde höher als der Wert, den die Hälfte der vergleichbaren Gebietseinheiten erreicht, so darf nur dieser tiefere Wert angerechnet
-werden.
-2 Die Ausscheidung neuer Arbeitszonen setzt voraus, dass der Kanton eine Arbeits-
+<sup>2</sup> Die Übersicht zeigt die Teile der Bauzone, die auf Grund abgeschlossener Planung und Erschliessung baureif sind oder bei zielstrebiger Weiterführung der bisher erbrachten Leistungen voraussichtlich innert fünf Jahren baureif gemacht werden können.
 
-zonenbewirtschaftung einführt, welche die haushälterische Nutzung der Arbeitszonen insgesamt gewährleistet.
-3 Das UVEK ist zuständig für die Erarbeitung der Richtlinien nach Artikel 15 Ab-
+<sup>3</sup> Das Gemeinwesen verfolgt die bauliche Entwicklung, stellt die Nutzungsreserven im weitgehend überbauten Gebiet fest und führt die Übersicht nach.
 
-satz 5 RPG mit den Kantonen.
+<sup>4</sup> Die Übersicht kann von jeder Person eingesehen werden.
 
-2. Abschnitt: Erschliessung18
-Art. 31
+###### Art. 32[^19] Massnahmen der Kantone
 
-Übersicht über den Stand der Erschliessung
+<sup>1</sup> Die kantonale Behörde wacht darüber, dass das Gemeinwesen seine Erschliessungsaufgaben erfüllt und bei Bedarf die Erschliessung etappiert.
 
-1 Für die Erfüllung seiner Erschliessungsaufgaben nach Bundesrecht und kantona-
+<sup>2</sup> Im Kanton dürfen insgesamt nicht mehr Bauzonen erschlossen sein, als unter Annahme eines Wachstums gemäss dem mittleren Szenario des BFS für die Bevölkerungsentwicklung für die jeweils nächsten 15 Jahre benötigt werden.
 
-lem Recht erstellt das Gemeinwesen eine Übersicht über den Stand der Erschliessung.
-2 Die Übersicht zeigt die Teile der Bauzone, die auf Grund abgeschlossener Planung
+<sup>3</sup> Die kantonale Behörde prüft, ob in den Fällen, in denen die Bauzonen durch das Gemeinwesen nicht innerhalb der im Erschliessungsprogramm vorgesehenen Frist erschlossen werden, die Nutzungspläne angepasst werden müssen.
 
-und Erschliessung baureif sind oder bei zielstrebiger Weiterführung der bisher
-erbrachten Leistungen voraussichtlich innert fünf Jahren baureif gemacht werden
-können.
-16
-17
-18
+## 3. Abschnitt:[^20] Solaranlagen
 
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+###### Art. 32a Bewilligungsfreie Solaranlagen
 
-11
+<sup>1</sup>
 
-700.1
+Solaranlagen gelten als auf einem Dach genügend angepasst (Art. 18*a* Abs. 1 RPG), wenn sie:
 
-Landes-, Regional- und Ortsplanung
+- a. die Dachfläche im rechten Winkel um höchstens 20 cm überragen;
+- b. von vorne und von oben gesehen nicht über die Dachfläche hinausragen;
+- c. nach dem Stand der Technik reflexionsarm ausgeführt werden; und
+- d. als kompakte Fläche zusammenhängen.
 
-3 Das Gemeinwesen verfolgt die bauliche Entwicklung, stellt die Nutzungsreserven
+<sup>2</sup> Konkrete Gestaltungsvorschriften des kantonalen Rechts sind anwendbar, wenn sie zur Wahrung berechtigter Schutzanliegen verhältnismässig sind und die Nutzung der Sonnenenergie nicht stärker einschränken als Absatz 1.
 
-im weitgehend überbauten Gebiet fest und führt die Übersicht nach.
-4 Die Übersicht kann von jeder Person eingesehen werden.
+<sup>3</sup> Bewilligungsfreie Vorhaben sind vor Baubeginn der Baubewilligungsbehörde oder einer anderen vom kantonalen Recht für zuständig erklärten Behörde zu melden. Das kantonale Recht legt die Frist sowie die Pläne und Unterlagen, die der Meldung beizulegen sind, fest.
 
-Art. 3219
+###### Art. 32b Solaranlagen auf Kulturdenkmälern
 
-Massnahmen der Kantone
+Als Kulturdenkmäler von kantonaler oder nationaler Bedeutung (Art. 18*a* Abs. 3 RPG) gelten:
 
-1 Die kantonale Behörde wacht darüber, dass das Gemeinwesen seine Erschlies-
+- a.[^21] Kulturgüter gemäss Artikel 1 Buchstaben a und b der Verordnung vom 29. Oktober 2014<sup>[^22]</sup> über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen;
+- b. Gebiete, Baugruppen und Einzelelemente gemäss Bundesinventar der schützenswerten Ortsbilder von nationaler Bedeutung mit Erhaltungsziel A[^23];
+- c. Kulturgüter von nationaler oder regionaler Bedeutung, die in einem anderen Inventar verzeichnet sind, das der Bund gestützt auf das Bundesgesetz vom 1. Juli 1966[^24] über den Natur- und Heimatschutz (NHG) beschlossen hat;
+- d. Kulturgüter von nationaler oder regionaler Bedeutung, für die Bundesbeiträge im Sinne von Artikel 13 NHG zugesprochen wurden;
+- e. Bauten und Anlagen, die aufgrund ihres Schutzes unter Artikel 24*d* Absatz 2 RPG oder unter Artikel 39 Absatz 2 dieser Verordnung fallen;
+- f. Objekte, die im vom Bund genehmigten Richtplan als Kulturdenkmäler von kantonaler Bedeutung im Sinn von Artikel 18*a* Absatz 3 RPG bezeichnet werden.
 
-sungsaufgaben erfüllt und bei Bedarf die Erschliessung etappiert.
-2 Im Kanton dürfen insgesamt nicht mehr Bauzonen erschlossen sein, als unter
-Annahme eines Wachstums gemäss dem mittleren Szenario des BFS für die Bevölkerungsentwicklung für die jeweils nächsten 15 Jahre benötigt werden.
-3 Die kantonale Behörde prüft, ob in den Fällen, in denen die Bauzonen durch das
-Gemeinwesen nicht innerhalb der im Erschliessungsprogramm vorgesehenen Frist
-erschlossen werden, die Nutzungspläne angepasst werden müssen.
+## 4. Abschnitt: Kleinsiedlungen ausserhalb der Bauzone[^25]
 
-3. Abschnitt:20 Solaranlagen
-Art. 32a
+###### Art. 33
 
-Bewilligungsfreie Solaranlagen
+Zur Erhaltung bestehender Kleinsiedlungen ausserhalb der Bauzonen können besondere Zonen nach Artikel 18 RPG, beispielsweise Weiler- oder Erhaltungszonen, bezeichnet werden, wenn der kantonale Richtplan (Art. 8 RPG) dies in der Karte oder im Text vorsieht.
 
-1 Solaranlagen
+## 5. Abschnitt: Zonenkonformität in der Landwirtschaftszone[^26]
 
-gelten als auf einem Dach genügend angepasst (Art. 18a Abs. 1
-RPG), wenn sie:
-a.
+###### Art. 34 Allgemeine Zonenkonformität von Bauten und Anlagen in der Landwirtschaftszone (Art. 16a Abs. 1–3 RPG)
 
-die Dachfläche im rechten Winkel um höchstens 20 cm überragen;
+<sup>1</sup>
 
-b.
+In der Landwirtschaftszone zonenkonform sind Bauten und Anlagen, wenn sie der bodenabhängigen Bewirtschaftung oder der inneren Aufstockung dienen oder – in den dafür vorgesehenen Gebieten gemäss Artikel 16*a* Absatz 3 RPG – für eine Bewirtschaftung benötigt werden, die über eine innere Aufstockung hinausgeht, und wenn sie verwendet werden für:
 
-von vorne und von oben gesehen nicht über die Dachfläche hinausragen;
+- a. die Produktion verwertbarer Erzeugnisse aus Pflanzenbau und Nutztierhaltung;
+- b. die Bewirtschaftung naturnaher Flächen.
 
-c.
+<sup>2</sup>
 
-nach dem Stand der Technik reflexionsarm ausgeführt werden; und
+Zonenkonform sind zudem Bauten und Anlagen, die der Aufbereitung, der Lagerung oder dem Verkauf landwirtschaftlicher oder gartenbaulicher Produkte dienen, wenn:
 
-d.
+- a. die Produkte in der Region und zu mehr als der Hälfte auf dem Standortbetrieb oder auf den in einer Produktionsgemeinschaft zusammengeschlossenen Betrieben erzeugt werden;
+- b. die Aufbereitung, die Lagerung oder der Verkauf nicht industriell-gewerblicher Art ist; und
+- c. der landwirtschaftliche oder gartenbauliche Charakter des Standortbetriebs gewahrt bleibt.
 
-als kompakte Fläche zusammenhängen.
+<sup>3</sup> Zonenkonform sind schliesslich Bauten für den Wohnbedarf, der für den Betrieb des entsprechenden landwirtschaftlichen Gewerbes unentbehrlich ist, einschliesslich des Wohnbedarfs der abtretenden Generation.
 
-2 Konkrete Gestaltungsvorschriften des kantonalen Rechts sind anwendbar, wenn sie
+<sup>4</sup>
 
-zur Wahrung berechtigter Schutzanliegen verhältnismässig sind und die Nutzung der
-Sonnenenergie nicht stärker einschränken als Absatz 1.
-3 Bewilligungsfreie Vorhaben sind vor Baubeginn der Baubewilligungsbehörde oder
-einer anderen vom kantonalen Recht für zuständig erklärten Behörde zu melden.
-Das kantonale Recht legt die Frist sowie die Pläne und Unterlagen, die der Meldung
-beizulegen sind, fest.
+Die Bewilligung darf nur erteilt werden, wenn:
 
-Art. 32b
+- a. die Baute oder Anlage für die in Frage stehende Bewirtschaftung nötig ist;
+- b. der Baute oder Anlage am vorgesehenen Standort keine überwiegenden Interessen entgegenstehen; und
+- c. der Betrieb voraussichtlich längerfristig bestehen kann.
 
-Solaranlagen auf Kulturdenkmälern
+<sup>5</sup> Bauten und Anlagen für die Freizeitlandwirtschaft gelten nicht als zonenkonform.
 
-Als Kulturdenkmäler von kantonaler oder nationaler Bedeutung (Art. 18a Abs. 3
-RPG) gelten:
+###### Art. 34a[^27] Bauten und Anlagen zur Energiegewinnung aus Biomasse <br>(Art. 16a Abs. 1<sup>bis</sup> RPG)
 
-19
-20
+<sup>1</sup>
 
-12
+Zulässig sind Bauten und Anlagen, welche benötigt werden für:
 
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+- a. die Gewinnung von Brenn- oder Treibstoffen;
+- b. die wärmegekoppelte Produktion von Strom aus den gewonnenen Brenn- oder Treibstoffen;
+- c.[^28] ...
+- d. Leitungen für den Transport der Energie zu geeigneten Abnehmern sowie für die Zuführung der Biomasse und den Abtransport der nach der Energiegewinnung anfallenden Stoffe;
+- e. die Aufbereitung der zugeführten Biomasse und der nach der Energiegewinnung anfallenden Stoffe.
 
-Raumplanungsverordnung
+<sup>1bis</sup>
 
-700.1
+Zulässig sind ferner Bauten und Anlagen, die benötigt werden für die Produktion von Wärme aus verholzter Biomasse und die Verteilung dieser Wärme, wenn:
 
-a.21 Kulturgüter gemäss Artikel 1 Buchstaben a und b der Verordnung vom
-29. Oktober 201422 über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen;
-b.
+- a. die notwendigen Installationen in bestehenden, landwirtschaftlich nicht mehr benötigten Bauten innerhalb des Hofbereichs des Standortbetriebs untergebracht werden; und
+- b. die einzelnen Anlageteile den jeweils aktuellen Standards hoher Energieeffizienz entsprechen.[^29]
 
-Gebiete, Baugruppen und Einzelelemente gemäss Bundesinventar der schützenswerten Ortsbilder von nationaler Bedeutung mit Erhaltungsziel A23;
+<sup>2</sup> Die verarbeiteten Substrate müssen zu mehr als der Hälfte ihrer Masse vom Standortbetrieb oder aus Landwirtschaftsbetrieben stammen, die innerhalb einer Fahrdistanz von in der Regel 15 km liegen. Dieser Teil muss mindestens 10 Prozent des Energieinhalts der gesamten verarbeiteten Substrate ausmachen. Die Quellen der restlichen Substrate müssen innerhalb einer Fahrdistanz von in der Regel 50 km liegen. Ausnahmsweise können längere Fahrdistanzen bewilligt werden.
 
-c.
+<sup>3</sup> Die ganze Anlage muss sich dem Landwirtschaftsbetrieb unterordnen und einen Beitrag dazu leisten, dass die erneuerbaren Energien effizient genutzt werden.
 
-Kulturgüter von nationaler oder regionaler Bedeutung, die in einem anderen
-Inventar verzeichnet sind, das der Bund gestützt auf das Bundesgesetz vom
-1. Juli 196624 über den Natur- und Heimatschutz (NHG) beschlossen hat;
+<sup>4</sup> Die Voraussetzungen von Artikel 34 Absatz 4 müssen erfüllt sein.
 
-d.
+###### Art. 34b[^30] Bauten und Anlagen für die Haltung und Nutzung von Pferden <br>(Art. 16a<sup>bis</sup> RPG)
 
-Kulturgüter von nationaler oder regionaler Bedeutung, für die Bundesbeiträge im Sinne von Artikel 13 NHG zugesprochen wurden;
+<sup>1</sup> Als landwirtschaftliche Gewerbe gelten Gewerbe im Sinne von Artikel 5 oder 7 des Bundesgesetzes vom 4. Oktober 1991[^31] über das bäuerliche Bodenrecht (BGBB).
 
-e.
+<sup>2</sup> Auf bestehenden Landwirtschaftsbetrieben, welche die Voraussetzungen nach Artikel 5 oder 7 BGBB hinsichtlich der Standardarbeitskräfte nicht erfüllen, können bauliche Massnahmen für die Haltung von Pferden in bestehenden Bauten und Anlagen sowie die für eine tiergerechte Haltung notwendigen Aussenanlagen bewilligt werden, wenn eine überwiegend betriebseigene Futtergrundlage und Weiden für die Pferdehaltung vorhanden sind.
 
-Bauten und Anlagen, die aufgrund ihres Schutzes unter Artikel 24d Absatz 2
-RPG oder unter Artikel 39 Absatz 2 dieser Verordnung fallen;
+<sup>3</sup>
 
-f.
+Das für den täglichen Auslauf wettertauglich eingerichtete Gehege nach Artikel 2 Absatz 3 Buchstabe f der Tierschutzverordnung vom 23. April 2008[^32] (Allwetterauslauf) muss folgende Voraussetzungen erfüllen:
 
-Objekte, die im vom Bund genehmigten Richtplan als Kulturdenkmäler von
-kantonaler Bedeutung im Sinn von Artikel 18a Absatz 3 RPG bezeichnet
-werden.
+- a. Der Allwetterauslauf muss unmittelbar an den Stall angrenzen. Wo dies nicht möglich ist, dient ein allfälliger Platz für die Nutzung der Pferde zugleich als Allwetterauslauf. Verlangt die Anzahl Pferde eine zusätzliche Auslauffläche, so darf diese vom Stall abgesetzt sein.
+- b. Soweit der Allwetterauslauf die Mindestfläche gemäss Tierschutzgesetzgebung überschreitet, muss die Bodenbefestigung ohne grossen Aufwand wieder entfernt werden können. Der Allwetterauslauf darf jedoch die empfohlene Fläche gemäss Tierschutzgesetzgebung nicht überschreiten.
 
-4. Abschnitt: Kleinsiedlungen ausserhalb der Bauzone25
-Art. 33
-Zur Erhaltung bestehender Kleinsiedlungen ausserhalb der Bauzonen können besondere Zonen nach Artikel 18 RPG, beispielsweise Weiler- oder Erhaltungszonen,
-bezeichnet werden, wenn der kantonale Richtplan (Art. 8 RPG) dies in der Karte
-oder im Text vorsieht.
+<sup>4</sup>
 
-5. Abschnitt: Zonenkonformität in der Landwirtschaftszone26
-Art. 34
+Die Plätze für die Nutzung der Pferde wie beispielsweise Reitplätze, Longierzirkel oder Führanlagen:
 
-Allgemeine Zonenkonformität von Bauten und Anlagen in der
-Landwirtschaftszone (Art. 16a Abs. 1–3 RPG)
+- a. dürfen nur für die Nutzung der auf dem Betrieb gehaltenen Pferde verwendet werden;
+- b. können von mehreren Betrieben gemeinschaftlich genutzt werden;
+- c. dürfen eine Fläche von höchstens 800 m<sup>2</sup> umfassen; Führanlagen werden nicht an die Fläche angerechnet;
+- d. sind in unmittelbarer Nähe der betrieblichen Bauten und Anlagen zu errichten;
+- e. dürfen weder überdacht noch umwandet werden; bei Führanlagen ist eine Überdachung der Laufbahn zulässig;
+- f. können mit einer angemessenen Beleuchtungsanlage ausgestattet werden;
+- g. dürfen nicht mit Lautsprechern ausgestattet werden;
+- h. müssen ohne grossen Aufwand wieder entfernt werden können.
 
-1 In der Landwirtschaftszone zonenkonform sind Bauten und Anlagen, wenn sie der
+<sup>5</sup> Im Zusammenhang mit der Haltung und Nutzung von Pferden ist die Errichtung neuer Wohnbauten nicht zulässig.
 
-bodenabhängigen Bewirtschaftung oder der inneren Aufstockung dienen oder – in
-den dafür vorgesehenen Gebieten gemäss Artikel 16a Absatz 3 RPG – für eine
+<sup>6</sup> Im Übrigen müssen die Voraussetzungen von Artikel 34 erfüllt sein.
 
-21
+###### Art. 35 Gemeinschaftliche Stallbauten
 
-22
-23
+Bauten und Anlagen für die Tierhaltung, die im Alleineigentum einer natürlichen Person stehen, können für mehrere Betriebe gemeinsam erstellt werden, wenn:
 
-24
-25
-26
+- a.[^33] die Betriebe eine von der zuständigen kantonalen Amtsstelle anerkannte Betriebs- oder Betriebszweiggemeinschaft bilden;
+- b. dem Gesuch der von allen Mitgliedern unterzeichnete Gemeinschaftsvertrag beiliegt; und
+- c. der Gemeinschaftsvertrag zum Zeitpunkt der Baubewilligung noch für mindestens zehn Jahre Gültigkeit hat.
 
-Fassung gemäss Anhang Ziff. II 3 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen, in Kraft seit
-1. Jan. 2015 (AS 2014 3555).
-SR 520.31
-Die einzelnen Objekte können beim Koordinationsorgan für Geoinformation des Bundes
-kostenlos abgerufen werden unter map.geo.admin.ch > Geokatalog > Bevölkerung und
-Wirtschaft > Gesellschaft, Kultur > Bundesinventar ISOS.
-SR 451
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+###### Art. 36 Innere Aufstockungen im Bereich der Tierhaltung
 
-13
+<sup>1</sup>
 
-700.1
+Als innere Aufstockung (Art. 16*a* Abs. 2 RPG) gilt die Errichtung von Bauten und Anlagen für die bodenunabhängige Tierhaltung, wenn:[^34]
 
-Landes-, Regional- und Ortsplanung
+- a. der Deckungsbeitrag der bodenunabhängigen Produktion kleiner ist als jener der bodenabhängigen Produktion; oder
+- b. das Trockensubstanzpotenzial des Pflanzenbaus einem Anteil von mindestens 70 Prozent des Trockensubstanzbedarfs des Tierbestandes entspricht.
 
-Bewirtschaftung benötigt werden, die über eine innere Aufstockung hinausgeht, und
-wenn sie verwendet werden für:
-a.
+<sup>2</sup> Deckungsbeitrags- und Trockensubstanzvergleich sind anhand von Standardwerten vorzunehmen. Sofern Standardwerte fehlen, ist auf vergleichbare Kalkulationsdaten abzustellen.
 
-die Produktion verwertbarer Erzeugnisse aus Pflanzenbau und Nutztierhaltung;
+<sup>3</sup> Führt das Deckungsbeitragskriterium zu einem höheren Aufstockungspotenzial als das Trockensubstanzkriterium, so müssen in jedem Fall 50 Prozent des Trockensubstanzbedarfs des Tierbestandes gedeckt sein.
 
-b.
+###### Art. 37 Innere Aufstockungen im Bereich des Gemüsebaus und <br>des produzierenden Gartenbaus
 
-die Bewirtschaftung naturnaher Flächen.
+<sup>1</sup> Als innere Aufstockung (Art. 16*a* Abs. 2 RPG) gilt die Errichtung von Bauten und Anlagen für den bodenunabhängigen Gemüse- und Gartenbau, wenn die bodenunabhängig bewirtschaftete Fläche 35 Prozent der gemüse- oder gartenbaulichen Anbaufläche des Betriebs nicht übersteigt und nicht mehr als 5000 m<sup>2</sup> beträgt.[^35]
 
-2 Zonenkonform sind zudem Bauten und Anlagen, die der Aufbereitung, der Lage-
+<sup>2</sup> Als bodenunabhängig gilt die Bewirtschaftung, wenn kein hinreichend enger Bezug zum natürlichen Boden besteht.
 
-rung oder dem Verkauf landwirtschaftlicher oder gartenbaulicher Produkte dienen,
-wenn:
-a.
+###### Art. 38 Bauten und Anlagen, die über eine innere Aufstockung hinausgehen
 
-die Produkte in der Region und zu mehr als der Hälfte auf dem Standortbetrieb oder auf den in einer Produktionsgemeinschaft zusammengeschlossenen Betrieben erzeugt werden;
+Der Kanton legt im Rahmen seiner Richtplanung oder auf dem Wege der Gesetzgebung die Anforderungen fest, die bei der Ausscheidung von Zonen nach Artikel 16*a* Absatz 3 RPG zu beachten sind; massgebend sind dabei die Ziele und Grundsätze nach den Artikeln 1 und 3 RPG.
 
-b.
+## 6. Abschnitt:[^36] Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
 
-die Aufbereitung, die Lagerung oder der Verkauf nicht industriell-gewerblicher Art ist; und
+###### Art. 39 Bauten in Streusiedlungsgebieten und landschaftsprägende Bauten
 
-c.
+<sup>1</sup>
 
-der landwirtschaftliche oder gartenbauliche Charakter des Standortbetriebs
-gewahrt bleibt.
+In Gebieten mit traditioneller Streubauweise, die im kantonalen Richtplan räumlich festgelegt sind und in denen die Dauerbesiedlung im Hinblick auf die anzustrebende räumliche Entwicklung gestärkt werden soll, können die Kantone als standortgebunden (Art. 24 Bst. a RPG) bewilligen:
 
-3 Zonenkonform sind schliesslich Bauten für den Wohnbedarf, der für den Betrieb
+- a. die Änderung der Nutzung bestehender Bauten, die Wohnungen enthalten, zu landwirtschaftsfremden Wohnzwecken, wenn sie nach der Änderung ganzjährig bewohnt werden;
+- b. die Änderung der Nutzung bestehender Bauten oder Gebäudekomplexe, die Wohnungen enthalten, zu Zwecken des örtlichen Kleingewerbes (beispielsweise Käsereien, holzverarbeitende Betriebe, mechanische Werkstätten, Schlossereien, Detailhandelsläden, Wirtshäuser); der Gewerbeteil darf in der Regel nicht mehr als die Hälfte der Baute oder des Gebäudekomplexes beanspruchen.
 
-des entsprechenden landwirtschaftlichen Gewerbes unentbehrlich ist, einschliesslich
-des Wohnbedarfs der abtretenden Generation.
-4 Die Bewilligung darf nur erteilt werden, wenn:
+<sup>2</sup>
 
-a.
+Die Kantone können die Änderung der Nutzung bestehender, als landschaftsprägend geschützter Bauten als standortgebunden bewilligen, wenn:
 
-die Baute oder Anlage für die in Frage stehende Bewirtschaftung nötig ist;
+- a. Landschaft und Bauten als Einheit schützenswert sind und im Rahmen der Nutzungsplanung unter Schutz gestellt wurden;
+- b. der besondere Charakter der Landschaft vom Bestand der Bauten abhängt;
+- c. die dauernde Erhaltung der Bauten nur durch eine Umnutzung sichergestellt werden kann; und
+- d. der kantonale Richtplan die Kriterien enthält, nach denen die Schutzwürdigkeit der Landschaften und Bauten zu beurteilen ist.
 
-b.
+<sup>3</sup> Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn die äussere Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben.[^37]
 
-der Baute oder Anlage am vorgesehenen Standort keine überwiegenden Interessen entgegenstehen; und
+<sup>4</sup> Bewilligungen nach Absatz 2 fallen dahin, wenn die Schutzwürdigkeit der Baute oder, soweit dies im Verantwortungsbereich der Grundeigentümerin oder des Grundeigentümers liegt, der sie umgebenden Landschaft nicht mehr gegeben ist.[^38]
 
-c.
+<sup>5</sup> Bei rechtswidrigen Veränderungen in Landschaften nach Absatz 2 sorgt eine kantonale Behörde dafür, dass die Wiederherstellung des rechtmässigen Zustandes verfügt und vollzogen wird.[^39]
 
-der Betrieb voraussichtlich längerfristig bestehen kann.
+###### Art. 40[^40] Nichtlandwirtschaftliche Nebenbetriebe (Art. 24b RPG)
 
-5 Bauten und Anlagen für die Freizeitlandwirtschaft gelten nicht als zonenkonform.
+<sup>1</sup>
 
-Art. 34a27
+Die Bewilligung eines nichtlandwirtschaftlichen Nebenbetriebs setzt voraus, dass:
 
-Bauten und Anlagen zur Energiegewinnung aus Biomasse
-(Art. 16a Abs. 1bis RPG)
+- a. dieser innerhalb des Hofbereichs des landwirtschaftlichen Gewerbes liegt;
+- b. dieser so beschaffen ist, dass die Bewirtschaftung des landwirtschaftlichen Gewerbes gewährleistet bleibt;
+- c. der Hofcharakter im Wesentlichen unverändert bleibt;
+- d. es sich um ein Gewerbe im Sinne von Artikel 5 oder 7 BGBB [^41] handelt.
 
-1 Zulässig sind Bauten und Anlagen, welche benötigt werden für:
+<sup>2</sup> Der Nachweis, dass ein Betrieb auf ein Zusatzeinkommen angewiesen ist (Art. 24*b* Abs. 1 RPG), ist mit einem Betriebskonzept zu erbringen.
 
-a.
+<sup>3</sup>
 
-die Gewinnung von Brenn- oder Treibstoffen;
+Als Nebenbetrieb mit einem engen sachlichen Bezug zum landwirtschaftlichen Gewerbe gelten insbesondere:
 
-b.
+- a. Angebote des Agrotourismus wie Besenwirtschaften, Schlafen im Stroh, Gästezimmer auf dem Bauernhof, Heubäder;
+- b. sozialtherapeutische und pädagogische Angebote, bei denen das Leben und soweit möglich die Arbeit auf dem Bauernhof einen wesentlichen Bestandteil der Betreuung ausmachen.
 
-die wärmegekoppelte Produktion von Strom aus den gewonnenen Brennoder Treibstoffen;
+<sup>4</sup> Steht für die Einrichtung eines nichtlandwirtschaftlichen Nebenbetriebs nach Artikel 24*b* Absatz 1<sup>bis</sup> RPG in den bestehenden Bauten und Anlagen kein oder zu wenig Raum zur Verfügung, so dürfen Anbauten oder Fahrnisbauten bis zu einer Fläche von 100 m<sup>2</sup> zugelassen werden.
 
-c.28 ...
-d.
+<sup>5</sup> Sind die Voraussetzungen für eine Bewilligung nach Artikel 24*b* RPG nicht mehr erfüllt, so fällt die Bewilligung dahin. Die zuständige Behörde stellt dies durch Verfügung fest. Auf Gesuch hin ist in einem neuen Bewilligungsverfahren zu entscheiden, ob der nichtlandwirtschaftliche Nebenbetrieb gestützt auf eine andere Bestimmung bewilligt werden kann.
 
-27
-28
+###### Art. 41[^42] Anwendungsbereich von Artikel 24c RPG
 
-14
+<sup>1</sup> Artikel 24*c* RPG ist anwendbar auf Bauten und Anlagen, die rechtmässig erstellt oder geändert worden sind, bevor das betreffende Grundstück Bestandteil des Nichtbaugebiets im Sinne des Bundesrechts wurde (altrechtliche Bauten und Anlagen).
 
-Leitungen für den Transport der Energie zu geeigneten Abnehmern sowie
-für die Zuführung der Biomasse und den Abtransport der nach der Energiegewinnung anfallenden Stoffe;
+<sup>2</sup> Er ist nicht anwendbar auf allein stehende, unbewohnte landwirtschaftliche Bauten und Anlagen.
 
-Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3641).
-Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012
-(AS 2012 5537).
+###### Art. 42 Änderung altrechtlicher Bauten und Anlagen[^43]
 
-Raumplanungsverordnung
+<sup>1</sup> Eine Änderung gilt als teilweise und eine Erweiterung als massvoll, wenn die Identität der Baute oder Anlage einschliesslich ihrer Umgebung in den wesentlichen Zügen gewahrt bleibt. Verbesserungen gestalterischer Art sind zulässig.[^44]
 
-e.
+<sup>2</sup> Massgeblicher Vergleichszustand für die Beurteilung der Identität ist der Zustand, in dem sich die Baute oder Anlage im Zeitpunkt der Zuweisung zum Nichtbaugebiet befand.[^45]
 
-700.1
+<sup>3</sup>
 
-die Aufbereitung der zugeführten Biomasse und der nach der Energiegewinnung anfallenden Stoffe.
+Ob die Identität der Baute oder Anlage im Wesentlichen gewahrt bleibt, ist unter Würdigung der gesamten Umstände zu beurteilen. In jedem Fall gelten folgende Regeln:
 
-1bis Zulässig sind ferner Bauten und Anlagen, die benötigt werden für die Produktion
+- a. Innerhalb des bestehenden Gebäudevolumens darf die anrechenbare Bruttogeschossfläche nicht um mehr als 60 Prozent erweitert werden, wobei das Anbringen einer Aussenisolation als Erweiterung innerhalb des bestehenden Gebäudevolumens gilt.
+- b. Unter den Voraussetzungen von Artikel 24*c* Absatz 4 RPG kann eine Erweiterung ausserhalb des bestehenden Gebäudevolumens erfolgen; die gesamte Erweiterung darf in diesem Fall sowohl bezüglich der anrechenbaren Bruttogeschossfläche als auch bezüglich der Gesamtfläche (Summe von anrechenbarer Bruttogeschossfläche und Brutto-Nebenfläche) weder 30 Prozent noch 100 m<sup>2</sup> überschreiten; die Erweiterungen innerhalb des bestehenden Gebäudevolumens werden nur halb angerechnet.
+- c. Bauliche Veränderungen dürfen keine wesentlich veränderte Nutzung ursprünglich bloss zeitweise bewohnter Bauten ermöglichen.[^46]
 
-von Wärme aus verholzter Biomasse und die Verteilung dieser Wärme, wenn:
-a.
+<sup>4</sup> Eine Baute oder Anlage darf nur wieder aufgebaut werden, wenn sie im Zeitpunkt der Zerstörung oder des Abbruchs noch bestimmungsgemäss nutzbar war und an ihrer Nutzung ein ununterbrochenes Interesse besteht. Das Gebäudevolumen darf nur so weit wieder aufgebaut werden, dass es die nach Absatz 3 zulässige Fläche umfassen kann. Absatz 3 Buchstabe a ist nicht anwendbar. Sofern dies objektiv geboten erscheint, darf der Standort der Ersatzbaute oder -anlage von demjenigen der früheren Baute oder Anlage geringfügig abweichen.[^47]
 
-die notwendigen Installationen in bestehenden, landwirtschaftlich nicht mehr
-benötigten Bauten innerhalb des Hofbereichs des Standortbetriebs untergebracht werden; und
+###### Art. 42a[^48] Änderung neurechtlicher landwirtschaftlicher Wohnbauten <br>(Art. 24d Abs. 1 RPG)[^49]
 
-b.
+<sup>1</sup> Im Rahmen von Artikel 24*d* Absätze 1 und 3 RPG sind Erweiterungen zulässig, welche für eine zeitgemässe Wohnnutzung unumgänglich sind.
 
-die einzelnen Anlageteile den jeweils aktuellen Standards hoher Energieeffizienz entsprechen.29
+<sup>2</sup> ...[^50]
 
-2 Die verarbeiteten Substrate müssen zu mehr als der Hälfte ihrer Masse vom Standortbetrieb oder aus Landwirtschaftsbetrieben stammen, die innerhalb einer Fahrdistanz von in der Regel 15 km liegen. Dieser Teil muss mindestens 10 Prozent des
-Energieinhalts der gesamten verarbeiteten Substrate ausmachen. Die Quellen der
-restlichen Substrate müssen innerhalb einer Fahrdistanz von in der Regel 50 km
-liegen. Ausnahmsweise können längere Fahrdistanzen bewilligt werden.
-3 Die ganze Anlage muss sich dem Landwirtschaftsbetrieb unterordnen und einen
+<sup>3</sup> Der Wiederaufbau kann nach Zerstörung durch höhere Gewalt zugelassen werden.[^51]
 
-Beitrag dazu leisten, dass die erneuerbaren Energien effizient genutzt werden.
-4 Die Voraussetzungen von Artikel 34 Absatz 4 müssen erfüllt sein.
+###### Art. 42b[^52] Hobbymässige Tierhaltung (Art. 24e RPG)[^53]
 
-Art. 34b30
+<sup>1</sup> Die hobbymässige Tierhaltung gilt als Erweiterung der Wohnnutzung der nahe gelegenen Wohnbaute.
 
-Bauten und Anlagen für die Haltung und Nutzung von Pferden
-(Art. 16abis RPG)
+<sup>2</sup> Sie ist an allfällige Möglichkeiten zur Erweiterung der Wohnbaute nach Artikel 42 Absatz 3 anzurechnen.[^54]
 
-1 Als landwirtschaftliche Gewerbe gelten Gewerbe im Sinne von Artikel 5 oder 7
-des Bundesgesetzes vom 4. Oktober 199131 über das bäuerliche Bodenrecht
-(BGBB).
-2 Auf
+<sup>3</sup> Es dürfen nur so viele Tiere gehalten werden, wie die Bewohnerinnen und Bewohner der nahe gelegenen Wohnbaute selber betreuen können.[^55]
 
-bestehenden Landwirtschaftsbetrieben, welche die Voraussetzungen nach
-Artikel 5 oder 7 BGBB hinsichtlich der Standardarbeitskräfte nicht erfüllen, können
-bauliche Massnahmen für die Haltung von Pferden in bestehenden Bauten und
-Anlagen sowie die für eine tiergerechte Haltung notwendigen Aussenanlagen bewilligt werden, wenn eine überwiegend betriebseigene Futtergrundlage und Weiden für
-die Pferdehaltung vorhanden sind.
+<sup>4</sup> Wo das Bundesrecht über die Tierschutzgesetzgebung hinausgehende Anforderungen an eine tierfreundliche Haltung festlegt, müssen die Einrichtungen in den Gebäuden diese Anforderungen erfüllen. Davon ausgenommen ist die in Anhang 6 Buchstabe A Ziffer 2.1 Buchstabe a der Direktzahlungsverordnung vom 23. Oktober 2013[^56] vorgesehene Gruppenhaltung von Pferden.[^57]
 
-3 Das für den täglichen Auslauf wettertauglich eingerichtete Gehege nach Artikel 2
+<sup>5</sup>
 
-Absatz 3 Buchstabe f der Tierschutzverordnung vom 23. April 200832 (Allwetterauslauf) muss folgende Voraussetzungen erfüllen:
-a.
+Als Aussenanlagen gelten Anlagen, die für eine tiergerechte Haltung notwendig und weder überdacht noch umwandet sind, namentlich Allwetterausläufe, Mistlager oder Zäune. Nicht darunter fallen insbesondere:
 
-29
-30
-31
-32
+- a. Anlagen, die ausschliesslich der hobbymässigen Beschäftigung mit den Tieren dienen, wie Reit- oder Übungsplätze;
+- b. Weideunterstände.[^58]
 
-Der Allwetterauslauf muss unmittelbar an den Stall angrenzen. Wo dies
-nicht möglich ist, dient ein allfälliger Platz für die Nutzung der Pferde zugleich als Allwetterauslauf. Verlangt die Anzahl Pferde eine zusätzliche
-Auslauffläche, so darf diese vom Stall abgesetzt sein.
+<sup>6</sup> Der Allwetterauslauf darf nur aus zwingenden Gründen abgesetzt vom Stall errichtet werden. Für die zulässige Fläche gilt Artikel 34*b* Absatz 3 Buchstabe b.[^59]
 
-Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-SR 211.412.11
-SR 455.1
+<sup>7</sup> Sind die Voraussetzungen für eine Bewilligung nach Artikel 24*e* RPG nicht mehr erfüllt, so fällt die Bewilligung dahin. Die zuständige Behörde stellt dies durch Verfügung fest.[^60]
 
-15
+###### Art. 42c[^61]
 
-700.1
+###### Art. 43 Altrechtliche gewerbliche Bauten und Anlagen (Art. 37a RPG)[^62]
 
-Landes-, Regional- und Ortsplanung
+<sup>1</sup>
 
-b.
+Zweckänderungen und Erweiterungen von zonenwidrig gewordenen gewerblichen Bauten und Anlagen, können bewilligt werden, wenn:
 
-Soweit der Allwetterauslauf die Mindestfläche gemäss Tierschutzgesetzgebung überschreitet, muss die Bodenbefestigung ohne grossen Aufwand
-wieder entfernt werden können. Der Allwetterauslauf darf jedoch die empfohlene Fläche gemäss Tierschutzgesetzgebung nicht überschreiten.
+- a. die Baute oder Anlage rechtmässig erstellt oder geändert worden ist;
+- b. keine wesentlichen neuen Auswirkungen auf Raum und Umwelt entstehen;
+- c. die neue Nutzung nach keinem anderen Bundeserlass unzulässig ist;
+- d.–f.[^63] ...
 
-4 Die Plätze für die Nutzung der Pferde wie beispielsweise Reitplätze, Longierzirkel
+<sup>2</sup> Die zonenwidrig genutzte Fläche darf um 30 Prozent erweitert werden; Erweiterungen innerhalb des bestehenden Gebäudevolumens werden nur zur Hälfte angerechnet.
 
-oder Führanlagen:
-a.
+<sup>3</sup> Soll die zonenwidrig genutzte Fläche ausserhalb des bestehenden Gebäudevolumens um mehr als 100 m<sup>2</sup> erweitert werden, so darf dies nur dann bewilligt werden, wenn die Erweiterung für die Fortführung des Betriebs erforderlich ist.
 
-dürfen nur für die Nutzung der auf dem Betrieb gehaltenen Pferde verwendet
-werden;
-
-b.
-
-können von mehreren Betrieben gemeinschaftlich genutzt werden;
-
-c.
-
-dürfen eine Fläche von höchstens 800 m2 umfassen; Führanlagen werden
-nicht an die Fläche angerechnet;
-
-d.
-
-sind in unmittelbarer Nähe der betrieblichen Bauten und Anlagen zu errichten;
-
-e.
-
-dürfen weder überdacht noch umwandet werden; bei Führanlagen ist eine
-Überdachung der Laufbahn zulässig;
-
-f.
-
-können mit einer angemessenen Beleuchtungsanlage ausgestattet werden;
-
-g.
-
-dürfen nicht mit Lautsprechern ausgestattet werden;
-
-h.
-
-müssen ohne grossen Aufwand wieder entfernt werden können.
-
-5 Im Zusammenhang mit der Haltung und Nutzung von Pferden ist die Errichtung
-neuer Wohnbauten nicht zulässig.
-6 Im Übrigen müssen die Voraussetzungen von Artikel 34 erfüllt sein.
-
-Art. 35
-
-Gemeinschaftliche Stallbauten
-
-Bauten und Anlagen für die Tierhaltung, die im Alleineigentum einer natürlichen
-Person stehen, können für mehrere Betriebe gemeinsam erstellt werden, wenn:
-a.33 die Betriebe eine von der zuständigen kantonalen Amtsstelle anerkannte Betriebs- oder Betriebszweiggemeinschaft bilden;
-b.
-
-dem Gesuch der von allen Mitgliedern unterzeichnete Gemeinschaftsvertrag
-beiliegt; und
-
-c.
-
-der Gemeinschaftsvertrag zum Zeitpunkt der Baubewilligung noch für mindestens zehn Jahre Gültigkeit hat.
-
-Art. 36
-
-Innere Aufstockungen im Bereich der Tierhaltung
-
-1 Als innere Aufstockung (Art. 16a Abs. 2 RPG) gilt die Errichtung von Bauten und
-
-Anlagen für die bodenunabhängige Tierhaltung, wenn:34
-
-33
-34
-
-16
-
-Fassung gemäss Ziff. III der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3641).
-
-Raumplanungsverordnung
-
-700.1
-
-a.
-
-der Deckungsbeitrag der bodenunabhängigen Produktion kleiner ist als jener
-der bodenabhängigen Produktion; oder
-
-b.
-
-das Trockensubstanzpotenzial des Pflanzenbaus einem Anteil von mindestens 70 Prozent des Trockensubstanzbedarfs des Tierbestandes entspricht.
-
-2 Deckungsbeitrags- und Trockensubstanzvergleich sind anhand von Standardwerten
-
-vorzunehmen. Sofern Standardwerte fehlen, ist auf vergleichbare Kalkulationsdaten
-abzustellen.
-3 Führt das Deckungsbeitragskriterium zu einem höheren Aufstockungspotenzial als
-
-das Trockensubstanzkriterium, so müssen in jedem Fall 50 Prozent des Trockensubstanzbedarfs des Tierbestandes gedeckt sein.
-Art. 37
-
-Innere Aufstockungen im Bereich des Gemüsebaus und
-des produzierenden Gartenbaus
-
-1 Als innere Aufstockung (Art. 16a Abs. 2 RPG) gilt die Errichtung von Bauten und
-
-Anlagen für den bodenunabhängigen Gemüse- und Gartenbau, wenn die bodenunabhängig bewirtschaftete Fläche 35 Prozent der gemüse- oder gartenbaulichen
-Anbaufläche des Betriebs nicht übersteigt und nicht mehr als 5000 m2 beträgt.35
-2 Als bodenunabhängig gilt die Bewirtschaftung, wenn kein hinreichend enger
-Bezug zum natürlichen Boden besteht.
-
-Art. 38
-
-Bauten und Anlagen, die über eine innere Aufstockung hinausgehen
-
-Der Kanton legt im Rahmen seiner Richtplanung oder auf dem Wege der Gesetzgebung die Anforderungen fest, die bei der Ausscheidung von Zonen nach Artikel 16a Absatz 3 RPG zu beachten sind; massgebend sind dabei die Ziele und
-Grundsätze nach den Artikeln 1 und 3 RPG.
-
-6. Abschnitt:36
-Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
-Art. 39
-
-Bauten in Streusiedlungsgebieten und landschaftsprägende Bauten
-
-1 In Gebieten mit traditioneller Streubauweise, die im kantonalen Richtplan räumlich
-
-festgelegt sind und in denen die Dauerbesiedlung im Hinblick auf die anzustrebende
-räumliche Entwicklung gestärkt werden soll, können die Kantone als standortgebunden (Art. 24 Bst. a RPG) bewilligen:
-a.
-
-35
-36
-
-die Änderung der Nutzung bestehender Bauten, die Wohnungen enthalten,
-zu landwirtschaftsfremden Wohnzwecken, wenn sie nach der Änderung
-ganzjährig bewohnt werden;
-
-Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3641).
-Ursprünglich: 4. Abschn.
-
-17
-
-700.1
-
-Landes-, Regional- und Ortsplanung
-
-b.
-
-die Änderung der Nutzung bestehender Bauten oder Gebäudekomplexe, die
-Wohnungen enthalten, zu Zwecken des örtlichen Kleingewerbes (beispielsweise Käsereien, holzverarbeitende Betriebe, mechanische Werkstätten,
-Schlossereien, Detailhandelsläden, Wirtshäuser); der Gewerbeteil darf in der
-Regel nicht mehr als die Hälfte der Baute oder des Gebäudekomplexes beanspruchen.
-
-2 Die Kantone können die Änderung der Nutzung bestehender, als landschaftsprä-
-
-gend geschützter Bauten als standortgebunden bewilligen, wenn:
-a.
-
-Landschaft und Bauten als Einheit schützenswert sind und im Rahmen der
-Nutzungsplanung unter Schutz gestellt wurden;
-
-b.
-
-der besondere Charakter der Landschaft vom Bestand der Bauten abhängt;
-
-c.
-
-die dauernde Erhaltung der Bauten nur durch eine Umnutzung sichergestellt
-werden kann; und
-
-d.
-
-der kantonale Richtplan die Kriterien enthält, nach denen die Schutzwürdigkeit der Landschaften und Bauten zu beurteilen ist.
-
-3 Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn die äussere
-
-Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben.37
-4 Bewilligungen nach Absatz 2 fallen dahin, wenn die Schutzwürdigkeit der Baute
-oder, soweit dies im Verantwortungsbereich der Grundeigentümerin oder des
-Grundeigentümers liegt, der sie umgebenden Landschaft nicht mehr gegeben ist.38
-5 Bei
-
-rechtswidrigen Veränderungen in Landschaften nach Absatz 2 sorgt eine
-kantonale Behörde dafür, dass die Wiederherstellung des rechtmässigen Zustandes
-verfügt und vollzogen wird.39
-
-Art. 4040
-
-Nichtlandwirtschaftliche Nebenbetriebe (Art. 24b RPG)
-
-1 Die Bewilligung eines nichtlandwirtschaftlichen Nebenbetriebs setzt voraus, dass:
-
-37
-38
-
-39
-
-40
-41
-
-18
-
-a.
-
-dieser innerhalb des Hofbereichs des landwirtschaftlichen Gewerbes liegt;
-
-b.
-
-dieser so beschaffen ist, dass die Bewirtschaftung des landwirtschaftlichen
-Gewerbes gewährleistet bleibt;
-
-c.
-
-der Hofcharakter im Wesentlichen unverändert bleibt;
-
-d.
-
-es sich um ein Gewerbe im Sinne von Artikel 5 oder 7 BGBB 41 handelt.
-
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Eingefügt durch Art. 7 der V vom 22. Aug. 2012 über Zweitwohnungen (AS 2012 4583).
-Fassung gemäss Art. 12 Ziff. 1 der Zweitwohnungsverordnung vom 4. Dez. 2015, in
-Kraft seit 1. Jan. 2016 (AS 2015 5669).
-Eingefügt durch Art. 7 der V vom 22. Aug. 2012 über Zweitwohnungen (AS 2012 4583).
-Fassung gemäss Art. 12 Ziff. 1 der Zweitwohnungsverordnung vom 4. Dez. 2015, in
-Kraft seit 1. Jan. 2016 (AS 2015 5669).
-Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3641).
-SR 211.412.11
-
-Raumplanungsverordnung
-
-700.1
-
-2 Der Nachweis, dass ein Betrieb auf ein Zusatzeinkommen angewiesen ist (Art. 24b
-
-Abs. 1 RPG), ist mit einem Betriebskonzept zu erbringen.
-3 Als Nebenbetrieb mit einem engen sachlichen Bezug zum landwirtschaftlichen
-
-Gewerbe gelten insbesondere:
-a.
-
-Angebote des Agrotourismus wie Besenwirtschaften, Schlafen im Stroh,
-Gästezimmer auf dem Bauernhof, Heubäder;
-
-b.
-
-sozialtherapeutische und pädagogische Angebote, bei denen das Leben und
-soweit möglich die Arbeit auf dem Bauernhof einen wesentlichen Bestandteil der Betreuung ausmachen.
-
-4 Steht
-
-für die Einrichtung eines nichtlandwirtschaftlichen Nebenbetriebs nach
-Artikel 24b Absatz 1bis RPG in den bestehenden Bauten und Anlagen kein oder zu
-wenig Raum zur Verfügung, so dürfen Anbauten oder Fahrnisbauten bis zu einer
-Fläche von 100 m2 zugelassen werden.
-
-5 Sind die Voraussetzungen für eine Bewilligung nach Artikel 24b RPG nicht mehr
-
-erfüllt, so fällt die Bewilligung dahin. Die zuständige Behörde stellt dies durch
-Verfügung fest. Auf Gesuch hin ist in einem neuen Bewilligungsverfahren zu entscheiden, ob der nichtlandwirtschaftliche Nebenbetrieb gestützt auf eine andere
-Bestimmung bewilligt werden kann.
-Art. 4142
-
-Anwendungsbereich von Artikel 24c RPG
-
-1 Artikel 24c RPG ist anwendbar auf Bauten und Anlagen, die rechtmässig erstellt
-
-oder geändert worden sind, bevor das betreffende Grundstück Bestandteil des Nichtbaugebiets im Sinne des Bundesrechts wurde (altrechtliche Bauten und Anlagen).
-2 Er ist nicht anwendbar auf allein stehende, unbewohnte landwirtschaftliche Bauten
-und Anlagen.
-
-Art. 42
-
-Änderung altrechtlicher Bauten und Anlagen43
-
-1 Eine Änderung gilt als teilweise und eine Erweiterung als massvoll, wenn die
-
-Identität der Baute oder Anlage einschliesslich ihrer Umgebung in den wesentlichen
-Zügen gewahrt bleibt. Verbesserungen gestalterischer Art sind zulässig.44
-2 Massgeblicher Vergleichszustand für die Beurteilung der Identität ist der Zustand,
-
-in dem sich die Baute oder Anlage im Zeitpunkt der Zuweisung zum Nichtbaugebiet
-befand.45
-
-42
-43
-44
-45
-
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-
-19
-
-700.1
-
-Landes-, Regional- und Ortsplanung
-
-3 Ob die Identität der Baute oder Anlage im Wesentlichen gewahrt bleibt, ist unter
-
-Würdigung der gesamten Umstände zu beurteilen. In jedem Fall gelten folgende
-Regeln:
-a.
-
-Innerhalb des bestehenden Gebäudevolumens darf die anrechenbare Bruttogeschossfläche nicht um mehr als 60 Prozent erweitert werden, wobei das
-Anbringen einer Aussenisolation als Erweiterung innerhalb des bestehenden
-Gebäudevolumens gilt.
-
-b.
-
-Unter den Voraussetzungen von Artikel 24c Absatz 4 RPG kann eine Erweiterung ausserhalb des bestehenden Gebäudevolumens erfolgen; die gesamte
-Erweiterung darf in diesem Fall sowohl bezüglich der anrechenbaren Bruttogeschossfläche als auch bezüglich der Gesamtfläche (Summe von anrechenbarer Bruttogeschossfläche und Brutto-Nebenfläche) weder 30 Prozent
-noch 100 m2 überschreiten; die Erweiterungen innerhalb des bestehenden
-Gebäudevolumens werden nur halb angerechnet.
-
-c.
-
-Bauliche Veränderungen dürfen keine wesentlich veränderte Nutzung ursprünglich bloss zeitweise bewohnter Bauten ermöglichen.46
-
-4 Eine Baute oder Anlage darf nur wieder aufgebaut werden, wenn sie im Zeitpunkt
-
-der Zerstörung oder des Abbruchs noch bestimmungsgemäss nutzbar war und an
-ihrer Nutzung ein ununterbrochenes Interesse besteht. Das Gebäudevolumen darf
-nur so weit wieder aufgebaut werden, dass es die nach Absatz 3 zulässige Fläche
-umfassen kann. Absatz 3 Buchstabe a ist nicht anwendbar. Sofern dies objektiv
-geboten erscheint, darf der Standort der Ersatzbaute oder -anlage von demjenigen
-der früheren Baute oder Anlage geringfügig abweichen.47
-Art. 42a48
-
-Änderung neurechtlicher landwirtschaftlicher Wohnbauten
-(Art. 24d Abs. 1 RPG)49
-
-1 Im Rahmen von Artikel 24d Absätze 1 und 3 RPG sind Erweiterungen zulässig,
-
-welche für eine zeitgemässe Wohnnutzung unumgänglich sind.
-2 ...50
-3 Der Wiederaufbau kann nach Zerstörung durch höhere Gewalt zugelassen werden.51
-
-46
-47
-48
-49
-50
-51
-
-20
-
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3641).
-Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003
-(AS 2003 1489).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012
-(AS 2012 5537).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-
-Raumplanungsverordnung
-
-Art. 42b52
-
-700.1
-
-Hobbymässige Tierhaltung (Art. 24e RPG)53
-
-1 Die hobbymässige Tierhaltung gilt als Erweiterung der Wohnnutzung der nahe
-
-gelegenen Wohnbaute.
-2 Sie ist an allfällige Möglichkeiten zur Erweiterung der Wohnbaute nach Artikel 42
-
-Absatz 3 anzurechnen.54
-3 Es dürfen nur so viele Tiere gehalten werden, wie die Bewohnerinnen und Bewohner der nahe gelegenen Wohnbaute selber betreuen können.55
-4 Wo das Bundesrecht über die Tierschutzgesetzgebung hinausgehende Anforderun-
-
-gen an eine tierfreundliche Haltung festlegt, müssen die Einrichtungen in den Gebäuden diese Anforderungen erfüllen. Davon ausgenommen ist die in Anhang 6
-Buchstabe A Ziffer 2.1 Buchstabe a der Direktzahlungsverordnung vom 23. Oktober
-201356 vorgesehene Gruppenhaltung von Pferden.57
-5 Als Aussenanlagen gelten Anlagen, die für eine tiergerechte Haltung notwendig
-und weder überdacht noch umwandet sind, namentlich Allwetterausläufe, Mistlager
-oder Zäune. Nicht darunter fallen insbesondere:
-
-a.
-
-Anlagen, die ausschliesslich der hobbymässigen Beschäftigung mit den Tieren dienen, wie Reit- oder Übungsplätze;
-
-b.
-
-Weideunterstände.58
-
-6 Der Allwetterauslauf darf nur aus zwingenden Gründen abgesetzt vom Stall errich-
-
-tet werden. Für die zulässige Fläche gilt Artikel 34b Absatz 3 Buchstabe b.59
-7 Sind die Voraussetzungen für eine Bewilligung nach Artikel 24e RPG nicht mehr
-erfüllt, so fällt die Bewilligung dahin. Die zuständige Behörde stellt dies durch
-Verfügung fest.60
-
-Art. 42c61
-Art. 43
-
-Altrechtliche gewerbliche Bauten und Anlagen (Art. 37a RPG)62
-
-1 Zweckänderungen und Erweiterungen von zonenwidrig gewordenen gewerblichen
-
-Bauten und Anlagen, können bewilligt werden, wenn:
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-
-Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3641).
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-SR 910.13
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Eingefügt durch Ziff. I der V vom 4. Juli 2007 (AS 2007 3641). Aufgehoben durch Ziff. I
-der V vom 2. April 2014, mit Wirkung seit 1. Mai 2014 (AS 2014 909).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-
-21
-
-700.1
-
-Landes-, Regional- und Ortsplanung
-
-a.
-
-die Baute oder Anlage rechtmässig erstellt oder geändert worden ist;
-
-b.
-
-keine wesentlichen neuen Auswirkungen auf Raum und Umwelt entstehen;
-
-c.
-
-die neue Nutzung nach keinem anderen Bundeserlass unzulässig ist;
-
-d.–f.63 ...
-2 Die zonenwidrig genutzte Fläche darf um 30 Prozent erweitert werden; Erweiterungen innerhalb des bestehenden Gebäudevolumens werden nur zur Hälfte angerechnet.
-3 Soll die zonenwidrig genutzte Fläche ausserhalb des bestehenden Gebäudevolu-
-
-mens um mehr als 100 m2 erweitert werden, so darf dies nur dann bewilligt werden,
-wenn die Erweiterung für die Fortführung des Betriebs erforderlich ist.
-Art. 43a64
-
-Gemeinsame Bestimmungen
+###### Art. 43a[^64] Gemeinsame Bestimmungen
 
 Bewilligungen nach diesem Abschnitt dürfen nur erteilt werden, wenn:
-a.
 
-die Baute für den bisherigen zonenkonformen oder standortgebundenen
-Zweck nicht mehr benötigt wird oder sichergestellt wird, dass sie zu diesem
-Zweck erhalten bleibt;
+- a. die Baute für den bisherigen zonenkonformen oder standortgebundenen Zweck nicht mehr benötigt wird oder sichergestellt wird, dass sie zu diesem Zweck erhalten bleibt;
+- b. die neue Nutzung keine Ersatzbaute zur Folge hat, die nicht notwendig ist;
+- c. höchstens eine geringfügige Erweiterung der bestehenden Erschliessung notwendig ist und sämtliche Infrastrukturkosten, die im Zusammenhang mit der bewilligten Nutzung anfallen, auf die Eigentümerin oder den Eigentümer überwälzt werden;
+- d. die landwirtschaftliche Bewirtschaftung der umliegenden Grundstücke nicht gefährdet ist;
+- e. keine überwiegenden Interessen entgegenstehen.
 
-b.
+## 7. Abschnitt:[^65] Anmerkung im Grundbuch
 
-die neue Nutzung keine Ersatzbaute zur Folge hat, die nicht notwendig ist;
+###### Art. 44
 
-c.
+<sup>1</sup>
 
-höchstens eine geringfügige Erweiterung der bestehenden Erschliessung notwendig ist und sämtliche Infrastrukturkosten, die im Zusammenhang mit der
-bewilligten Nutzung anfallen, auf die Eigentümerin oder den Eigentümer
-überwälzt werden;
+Die zuständige kantonale Behörde lässt bei Bewilligungen im Zusammenhang mit Bauten und Anlagen ausserhalb der Bauzonen im Grundbuch auf dem betroffenen Grundstück anmerken:
 
-d.
+- a. die Existenz eines nichtlandwirtschaftlichen Nebenbetriebs (Art. 24*b* RPG);
+- b. auflösende Bedingungen, unter denen eine Bewilligung erteilt worden ist;
+- c. die Verpflichtung zur Wiederherstellung des rechtmässigen Zustands.
 
-die landwirtschaftliche Bewirtschaftung der umliegenden Grundstücke nicht
-gefährdet ist;
+<sup>2</sup> Sie kann weitere Eigentumsbeschränkungen, insbesondere Nutzungs- und Verfügungsbeschränkungen, sowie Bedingungen und Auflagen anmerken lassen.
 
-e.
+<sup>3</sup> Das Grundbuchamt löscht eine Anmerkung von Amtes wegen, wenn das Grundstück rechtskräftig in eine Bauzone einbezogen wurde. In den anderen Fällen darf das Grundbuchamt die Anmerkung nur löschen, wenn die zuständige Behörde verfügt hat, dass die Voraussetzungen für die Anmerkung dahingefallen sind.
 
-keine überwiegenden Interessen entgegenstehen.
+## 8. Abschnitt:[^66] Raumbeobachtung und Berichterstattung
 
-7. Abschnitt:65 Anmerkung im Grundbuch
-Art. 44
-1 Die zuständige kantonale Behörde lässt bei Bewilligungen im Zusammenhang mit
-Bauten und Anlagen ausserhalb der Bauzonen im Grundbuch auf dem betroffenen
-Grundstück anmerken:
+###### Art. 45 Raumbeobachtung
 
-63
-64
-65
+<sup>1</sup> Das ARE überprüft, wie sich die Anwendung der Bestimmungen über das Bauen ausserhalb der Bauzonen auf die räumliche Entwicklung und die Landschaft auswirkt.
 
-22
+<sup>2</sup> Die Kantone erteilen dem ARE die zu diesem Zweck erforderlichen Auskünfte.
 
-a.
+###### Art. 46[^67] Mitteilungen der Kantone
 
-die Existenz eines nichtlandwirtschaftlichen Nebenbetriebs (Art. 24b RPG);
+<sup>1</sup>
 
-b.
+Die Kantone eröffnen dem ARE Entscheide betreffend Genehmigung von Nutzungsplänen nach Artikel 26 RPG und Beschwerdeentscheide unterer Instanzen, wenn sie Folgendes betreffen:
 
-auflösende Bedingungen, unter denen eine Bewilligung erteilt worden ist;
+- a. Ausscheidung von Bauzonen in Kantonen, in denen Artikel 38*a* Absatz 2, 3 oder 5 RPG zur Anwendung gelangt;
+- b. Änderungen von Nutzungsplänen, wenn Fruchtfolgeflächen um mehr als drei Hektaren vermindert werden.
 
-c.
+<sup>2</sup> Das ARE kann in einzelnen Kantonen die Eröffnung von Entscheiden zu bestimmten Sachbereichen verlangen.
 
-die Verpflichtung zur Wiederherstellung des rechtmässigen Zustands.
-Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012
-(AS 2012 5537).
-Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Ursprünglich: 5. Abschn.
+<sup>3</sup> Die Kantone eröffnen dem Bundesamt für Landwirtschaft Entscheide betreffend Genehmigung von Nutzungsplänen nach Artikel 26 RPG und Beschwerdeentscheide unterer Instanzen, wenn sie Änderungen von Nutzungsplänen betreffen, welche die Fruchtfolgeflächen um mehr als drei Hektaren vermindern.[^68]
 
-Raumplanungsverordnung
+###### Art. 47 Berichterstattung gegenüber der kantonalen Genehmigungsbehörde
 
-700.1
+<sup>1</sup> Die Behörde, welche die Nutzungspläne erlässt, erstattet der kantonalen Genehmigungsbehörde (Art. 26 Abs. 1 RPG) Bericht darüber, wie die Nutzungspläne die Ziele und Grundsätze der Raumplanung (Art. 1 und 3 RPG), die Anregungen aus der Bevölkerung (Art. 4 Abs. 2 RPG), die Sachpläne und Konzepte des Bundes (Art. 13 RPG) und den Richtplan (Art. 8 RPG) berücksichtigen und wie sie den Anforderungen des übrigen Bundesrechts, insbesondere der Umweltschutzgesetzgebung, Rechnung tragen.
 
-2 Sie kann weitere Eigentumsbeschränkungen, insbesondere Nutzungs- und Verfügungsbeschränkungen, sowie Bedingungen und Auflagen anmerken lassen.
-3 Das Grundbuchamt löscht eine Anmerkung von Amtes wegen, wenn das Grund-
+<sup>2</sup> Insbesondere legt sie dar, welche Nutzungsreserven in den bestehenden Bauzonen bestehen und welche notwendigen Massnahmen in welcher zeitlichen Folge ergriffen werden, um diese Reserven zu mobilisieren oder die Flächen einer zonenkonformen Überbauung zuzuführen.[^69]
 
-stück rechtskräftig in eine Bauzone einbezogen wurde. In den anderen Fällen darf
-das Grundbuchamt die Anmerkung nur löschen, wenn die zuständige Behörde verfügt hat, dass die Voraussetzungen für die Anmerkung dahingefallen sind.
+# 6. Kapitel: Schlussbestimmungen
 
-8. Abschnitt:66 Raumbeobachtung und Berichterstattung
-Art. 45
+###### Art. 48 Aufgaben und Kompetenzen des ARE
 
-Raumbeobachtung
+<sup>1</sup> Das ARE nimmt zu raumwirksamen Vorhaben des Bundes Stellung.
 
-1 Das ARE überprüft, wie sich die Anwendung der Bestimmungen über das Bauen
+<sup>2</sup> Es erarbeitet Grundlagen für die Abstimmung der raumwirksamen Tätigkeiten des Bundes, für die Zusammenarbeit mit den Kantonen und für die Förderung der Raumplanung in den Kantonen.
 
-ausserhalb der Bauzonen auf die räumliche Entwicklung und die Landschaft auswirkt.
-2 Die Kantone erteilen dem ARE die zu diesem Zweck erforderlichen Auskünfte.
+<sup>3</sup> Es leitet das vom Bundesrat eingesetzte bundesinterne Koordinationsorgan.
 
-Art. 4667
+<sup>4</sup> Es ist im Bereich der Raumplanung zur Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege berechtigt.[^70]
 
-Mitteilungen der Kantone
+###### Art. 49 Verfahrenskoordination
 
-1 Die Kantone eröffnen dem ARE Entscheide betreffend Genehmigung von Nut-
+Die Pflicht zur Verfahrenskoordination durch die für den Entscheid über Bauvorhaben ausserhalb der Bauzonen zuständige kantonale Behörde (Art. 25 Abs. 2 RPG) besteht sinngemäss nach Artikel 4*a* der Verordnung vom 4. Oktober 1993[^71] über das bäuerliche Bodenrecht, wenn sie nicht ausschliessen kann, dass die Bewilligung einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60 BGBB[^72] oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht dem Geltungsbereich des BGBB untersteht.
 
-zungsplänen nach Artikel 26 RPG und Beschwerdeentscheide unterer Instanzen,
-wenn sie Folgendes betreffen:
-a.
+###### Art. 50 Aufhebung bisherigen Rechts
 
-Ausscheidung von Bauzonen in Kantonen, in denen Artikel 38a Absatz 2, 3
-oder 5 RPG zur Anwendung gelangt;
+Die Verordnung vom 2. Oktober 1989[^73] über die Raumplanung wird aufgehoben.
 
-b.
+###### Art. 51 Änderung bisherigen Rechts
 
-Änderungen von Nutzungsplänen, wenn Fruchtfolgeflächen um mehr als
-drei Hektaren vermindert werden.
+...[^74]
 
-2 Das ARE kann in einzelnen Kantonen die Eröffnung von Entscheiden zu bestimmten Sachbereichen verlangen.
-3 Die Kantone eröffnen dem Bundesamt für Landwirtschaft Entscheide betreffend
+###### Art. 52 Übergangsbestimmungen
 
-Genehmigung von Nutzungsplänen nach Artikel 26 RPG und Beschwerdeentscheide
-unterer Instanzen, wenn sie Änderungen von Nutzungsplänen betreffen, welche die
-Fruchtfolgeflächen um mehr als drei Hektaren vermindern.68
-Art. 47
+<sup>1</sup> Verfahren, die bei Inkrafttreten dieser Verordnung und der RPG-Änderung vom 20. März 1998[^75] hängig sind, werden nach neuem Recht beurteilt.
 
-Berichterstattung gegenüber der kantonalen Genehmigungsbehörde
+<sup>2</sup> Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende geführt, sofern das neue Recht für den Gesuchsteller oder die Gesuchstellerin nicht günstiger ist.
 
-1 Die Behörde, welche die Nutzungspläne erlässt, erstattet der kantonalen Genehmi-
+###### Art. 52a[^76] Übergangsbestimmungen zur Änderung vom 2. April 2014
 
-gungsbehörde (Art. 26 Abs. 1 RPG) Bericht darüber, wie die Nutzungspläne die Ziele und Grundsätze der Raumplanung (Art. 1 und 3 RPG), die Anregungen aus der
-Bevölkerung (Art. 4 Abs. 2 RPG), die Sachpläne und Konzepte des Bundes (Art. 13
-RPG) und den Richtplan (Art. 8 RPG) berücksichtigen und wie sie den Anforderun-
+<sup>1</sup> Ist im Zeitpunkt des Inkrafttretens der Änderung vom 2. April 2014 eine Beschwerde hängig gegen den Entscheid der kantonalen Behörde nach Artikel 26 RPG über die Genehmigung einer Einzonung, so ist Artikel 38*a* Absatz 2 RPG auf die Einzonung nicht anwendbar, wenn die Beschwerde weder zu einer Überprüfung noch zu einer materiellen Teilkorrektur des Genehmigungsentscheids führt oder wenn sie mutwillig erhoben worden ist.
 
-66
-67
-68
+<sup>2</sup>
 
-Ursprünglich: 6. Abschn.
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Eingefügt durch Ziff. III der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3909).
+Während der Übergangsfrist nach Artikel 38*a* Absatz 2 RPG dürfen Einzonungen nur genehmigt werden, wenn:
 
-23
+- a. im Kanton seit dem Inkrafttreten dieser Bestimmung mindestens die gleiche Fläche ausgezont wurde oder dies mit dem gleichen Entscheid erfolgt;
+- b. Zonen für öffentliche Nutzungen geschaffen werden, in denen der Kanton sehr wichtige und dringende Infrastrukturen plant; oder
+- c. andere Zonen von kantonaler Bedeutung geschaffen werden, die dringend notwendig sind, und bei der Genehmigung nach Artikel 26 RPG die Fläche festgelegt und planungsrechtlich gesichert ist, die rückgezont werden muss; die Pflicht zur Rückzonung fällt dahin, wenn diese sich aufgrund des genehmigten Richtplans erübrigt.
 
-700.1
+<sup>3</sup> In Kantonen, die ausschliesslich die Gemeinden für die Bestimmung von Planungszonen (Art. 27 RPG) als zuständig erklärt haben, steht diese Kompetenz bis zur Genehmigung der Richtplananpassung nach Artikel 38*a* Absatz 2 RPG auch der Kantonsregierung zu.
 
-Landes-, Regional- und Ortsplanung
+<sup>4</sup> Die Kompetenz zur Aufhebung und zur Verlängerung der Dauer der nach Absatz 3 bestimmten Planungszonen verbleibt auch nach der Genehmigung der Richtplananpassung bei der Kantonsregierung.
 
-gen des übrigen Bundesrechts, insbesondere der Umweltschutzgesetzgebung, Rechnung tragen.
-2 Insbesondere legt sie dar, welche Nutzungsreserven in den bestehenden Bauzonen
+<sup>5</sup> Die Bezeichnung der Kantone nach Artikel 38*a* Absatz 5 zweiter Satz RPG erfolgt auf Ablauf der Frist hin in einem Anhang zu dieser Verordnung.
 
-bestehen und welche notwendigen Massnahmen in welcher zeitlichen Folge ergriffen werden, um diese Reserven zu mobilisieren oder die Flächen einer zonenkonformen Überbauung zuzuführen.69
+<sup>6</sup> Solange der Richtplan mit den nach Artikel 32*b* Buchstabe f bezeichneten Objekten nicht durch den Bund genehmigt ist, längstens aber mit Wirkung von fünf Jahren ab Inkrafttreten dieser Änderung, kann die Kantonsregierung die Liste der Kulturdenkmäler von kantonaler Bedeutung durch einfachen Beschluss provisorisch festlegen.
 
-6. Kapitel: Schlussbestimmungen
-Art. 48
-
-Aufgaben und Kompetenzen des ARE
-
-1 Das ARE nimmt zu raumwirksamen Vorhaben des Bundes Stellung.
-2 Es erarbeitet Grundlagen für die Abstimmung der raumwirksamen Tätigkeiten des
-
-Bundes, für die Zusammenarbeit mit den Kantonen und für die Förderung der
-Raumplanung in den Kantonen.
-3 Es leitet das vom Bundesrat eingesetzte bundesinterne Koordinationsorgan.
-4 Es ist im Bereich der Raumplanung zur Beschwerde nach den allgemeinen Best-
-
-immungen über die Bundesrechtspflege berechtigt.70
-Art. 49
-
-Verfahrenskoordination
-
-Die Pflicht zur Verfahrenskoordination durch die für den Entscheid über Bauvorhaben ausserhalb der Bauzonen zuständige kantonale Behörde (Art. 25 Abs. 2 RPG)
-besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 199371 über das
-bäuerliche Bodenrecht, wenn sie nicht ausschliessen kann, dass die Bewilligung
-einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60
-BGBB72 oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht dem Geltungsbereich des BGBB untersteht.
-Art. 50
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 2. Oktober 198973 über die Raumplanung wird aufgehoben.
-Art. 51
-
-Änderung bisherigen Rechts
-
-...74
-
-69
-70
-
-71
-72
-73
-74
-
-24
-
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-Fassung gemäss Ziff. II 57 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-SR 211.412.110
-SR 211.412.11
-[AS 1989 1985, 1996 1534]
-Die Änderung kann unter AS 2000 2047 konsultiert werden.
-
-Raumplanungsverordnung
-
-Art. 52
-
-700.1
-
-Übergangsbestimmungen
-
-1 Verfahren, die bei Inkrafttreten dieser Verordnung und der RPG-Änderung vom
-
-20. März 199875 hängig sind, werden nach neuem Recht beurteilt.
-2 Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende geführt,
-
-sofern das neue Recht für den Gesuchsteller oder die Gesuchstellerin nicht günstiger
-ist.
-Art. 52a76
-
-Übergangsbestimmungen zur Änderung vom 2. April 2014
-
-1 Ist im Zeitpunkt des Inkrafttretens der Änderung vom 2. April 2014 eine Be-
-
-schwerde hängig gegen den Entscheid der kantonalen Behörde nach Artikel 26 RPG
-über die Genehmigung einer Einzonung, so ist Artikel 38a Absatz 2 RPG auf die
-Einzonung nicht anwendbar, wenn die Beschwerde weder zu einer Überprüfung
-noch zu einer materiellen Teilkorrektur des Genehmigungsentscheids führt oder
-wenn sie mutwillig erhoben worden ist.
-2 Während der Übergangsfrist nach Artikel 38a Absatz 2 RPG dürfen Einzonungen
-
-nur genehmigt werden, wenn:
-a.
-
-im Kanton seit dem Inkrafttreten dieser Bestimmung mindestens die gleiche
-Fläche ausgezont wurde oder dies mit dem gleichen Entscheid erfolgt;
-
-b.
-
-Zonen für öffentliche Nutzungen geschaffen werden, in denen der Kanton
-sehr wichtige und dringende Infrastrukturen plant; oder
-
-c.
-
-andere Zonen von kantonaler Bedeutung geschaffen werden, die dringend
-notwendig sind, und bei der Genehmigung nach Artikel 26 RPG die Fläche
-festgelegt und planungsrechtlich gesichert ist, die rückgezont werden muss;
-die Pflicht zur Rückzonung fällt dahin, wenn diese sich aufgrund des genehmigten Richtplans erübrigt.
-
-3 In Kantonen, die ausschliesslich die Gemeinden für die Bestimmung von Pla-
-
-nungszonen (Art. 27 RPG) als zuständig erklärt haben, steht diese Kompetenz bis
-zur Genehmigung der Richtplananpassung nach Artikel 38a Absatz 2 RPG auch der
-Kantonsregierung zu.
-4 Die Kompetenz zur Aufhebung und zur Verlängerung der Dauer der nach Absatz 3
-
-bestimmten Planungszonen verbleibt auch nach der Genehmigung der Richtplananpassung bei der Kantonsregierung.
-5 Die Bezeichnung der Kantone nach Artikel 38a Absatz 5 zweiter Satz RPG erfolgt
-auf Ablauf der Frist hin in einem Anhang zu dieser Verordnung.
-6 Solange der Richtplan mit den nach Artikel 32b Buchstabe f bezeichneten Objekten nicht durch den Bund genehmigt ist, längstens aber mit Wirkung von fünf Jahren
-ab Inkrafttreten dieser Änderung, kann die Kantonsregierung die Liste der Kulturdenkmäler von kantonaler Bedeutung durch einfachen Beschluss provisorisch festlegen.
-
-75
-76
-
-AS 2000 2042
-Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-
-25
-
-700.1
-Art. 53
-
-Landes-, Regional- und Ortsplanung
-
-Inkrafttreten
+###### Art. 53 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2000 in Kraft.
 
-26
+Anhang
 
-Raumplanungsverordnung
+(Art. 52*a* Abs. 5)
 
-700.1
-Anhang77
-(Art. 52a Abs. 5)
+# Unzulässige Ausscheidung neuer Bauzonen wegen fehlender bundesrechtskonformer Regelung zum Ausgleich von Planungsvorteilen
 
-Unzulässige Ausscheidung neuer Bauzonen
-wegen fehlender bundesrechtskonformer Regelung
-zum Ausgleich von Planungsvorteilen
-In folgenden Kantonen ist die Ausscheidung neuer Bauzonen gestützt auf Artikel 38a Absatz 5 RPG und Artikel 52a Absatz 5 dieser Verordnung unzulässig:
+In folgenden Kantonen ist die Ausscheidung neuer Bauzonen gestützt auf Artikel 38*a* Absatz 5 RPG und Artikel 52*a* Absatz 5 dieser Verordnung unzulässig:
 
-77
+- 1. ...
+- 2. *...*
+- 3. ...
+- 4. ...
 
-1.
-
-...
-
-2.
-
-...
-
-3.
-
-...
-
-4.
-
-Kanton Zürich
-
-Eingefügt durch Ziff. I der V vom 10. April 2019 (AS 2019 1309). Bereinigt gemäss
-Ziff. I der V vom 13. Nov. 2019 (AS 2019 3565), vom 29. Jan. 2020 (AS 2020 405) und
-vom 29. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1651).
-
-27
-
-700.1
-
-28
-
-Landes-, Regional- und Ortsplanung
+[^1]: SR 700
+[^2]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^3]: Aufgehoben durch Ziff. I der V vom 2. April 2014, mit Wirkung seit 1. Mai 2014 (AS 2014 909).
+[^4]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^5]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^6]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^7]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^8]: Ausdruck gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^9]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^10]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^11]: Ausdruck gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^12]: Fassung gemäss Ziff. II 1 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3507).
+[^13]: Eingefügt durch Ziff. II 1 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3507).
+[^14]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^15]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^16]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^17]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^18]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^19]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^20]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^21]: Fassung gemäss Anhang Ziff. II 3 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen, in Kraft seit 1. Jan. 2015 (AS 2014 3555).
+[^22]: SR 520.31
+[^23]: Die einzelnen Objekte können beim Koordinationsorgan für Geoinformation des Bundes kostenlos abgerufen werden unter map.geo.admin.ch > Geokatalog > Bevölkerung und Wirtschaft > Gesellschaft, Kultur > Bundesinventar ISOS.
+[^24]: SR 451
+[^25]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^26]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^27]: Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^28]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012 (AS 2012 5537).
+[^29]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^30]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^31]: SR 211.412.11
+[^32]: SR 455.1
+[^33]: Fassung gemäss Ziff. III der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
+[^34]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^35]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^36]: Ursprünglich: 4. Abschn.
+[^37]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^38]: Eingefügt durch Art. 7 der V vom 22. Aug. 2012 über Zweitwohnungen (AS 2012 4583). Fassung gemäss Art. 12 Ziff. 1 der Zweitwohnungsverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5669).
+[^39]: Eingefügt durch Art. 7 der V vom 22. Aug. 2012 über Zweitwohnungen (AS 2012 4583). Fassung gemäss Art. 12 Ziff. 1 der Zweitwohnungsverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5669).
+[^40]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^41]: SR 211.412.11
+[^42]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^43]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^44]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^45]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^46]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^47]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^48]: Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1489).
+[^49]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^50]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012 (AS 2012 5537).
+[^51]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^52]: Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^53]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^54]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^55]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^56]: SR 910.13
+[^57]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^58]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^59]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^60]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^61]: Eingefügt durch Ziff. I der V vom 4. Juli 2007 (AS 2007 3641). Aufgehoben durch Ziff. I der V vom 2. April 2014, mit Wirkung seit 1. Mai 2014 (AS 2014 909).
+[^62]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^63]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012 (AS 2012 5537).
+[^64]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^65]: Ursprünglich: 5. Abschn.
+[^66]: Ursprünglich: 6. Abschn.
+[^67]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^68]: Eingefügt durch Ziff. III der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
+[^69]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^70]: Fassung gemäss Ziff. II 57 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^71]: SR 211.412.110
+[^72]: SR 211.412.11
+[^73]: [AS 1989 1985, 1996 1534]
+[^74]: Die Änderung kann unter AS 2000 2047 konsultiert werden.
+[^75]: AS 2000 2042
+[^76]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
