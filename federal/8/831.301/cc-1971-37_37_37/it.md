@@ -5,2142 +5,1136 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Ordinanza del 15 gennaio 1971 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (OPC-AVS/AI)"
 short: "OPC-AVS/AI"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20200701-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulle prestazioni complementari all’assicurazione
-per la vecchiaia, i superstiti e l’invalidità
-
 831.301
 
-(OPC-AVS/AI)1 2
-del 15 gennaio 1971 (Stato 1° luglio 2020)
+Ordinanza <br>sulle prestazioni complementari all’assicurazione <br>per la vecchiaia, i superstiti e l’invalidità
+
+(OPC-AVS/AI)**[^1]** **[^2]**
+
+del 15 gennaio 1971 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-visto l’articolo 81 della legge federale del 6 ottobre 20003 sulla parte generale del
-diritto delle assicurazioni sociali (LPGA);
-visti gli articoli 9 capoverso 5, 14 capoverso 4 e 33 della legge federale del 6 ottobre
-20064 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità (LPC),5
+
+visto l’articolo 81 della legge federale del 6 ottobre 2000[^3] sulla parte generale del diritto delle assicurazioni sociali (LPGA);<br>visti gli articoli 4 capoverso 4, 5 capoverso 6, 9 capoverso 5, 10 capoversi 1<sup>ter</sup> e 1<sup>quinquies</sup>, 11*a* capoverso 3, secondo periodo, 14 capoverso 4, 24 capoverso 2, secondo periodo, e 33 della legge federale del 6 ottobre 2006[^4] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC),[^5]
+
 ordina:
 
-Capo primo: Prestazioni complementari6
-A. Diritto e basi per il calcolo7
-I. Somma delle spese riconosciute, dei redditi determinanti e della
-sostanza dei membri della famiglia8
-Art. 1
+# Capo primo: Prestazioni complementari[^6]
 
-Coniugi separati
+## A. Diritto e basi per il calcolo[^7]
 
-1 Se una rendita dell’assicurazione per la vecchiaia e i superstiti o dell’assicurazione
-
-per l’invalidità è versata a entrambi i coniugi o se una rendita completiva dell’assicurazione per la vecchiaia e i superstiti è versata a un coniuge secondo l’articolo
-22bis capoverso 2 della legge federale del 20 dicembre 19469 sull’assicurazione per
-
-RU 1971 37
-1
-Nuovo testo del tit. abbreviato giusta il n. I dell’O del 13 set. 1995, in vigore dal
-1° gen. 1996 (RU 1995 4385).
-2
-Nuovo tit. giusta il n. V dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2338). Secondo la medesima disp. i titoli marginali sono stati accentrati.
-3
-RS 830.1
-4
-RS 831.30
-5
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-6
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-7
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-8
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961)
-9
-RS 831.10
+### I. Diritto [^8]
 
-1
+###### Art. 1[^9] Interruzione della dimora abituale in Svizzera. Soggiorni all’estero senza un valido motivo
 
-831.301
+<sup>1</sup> Se una persona soggiorna all’estero ininterrottamente per oltre tre mesi (90 giorni) o per oltre 90 giorni complessivi nel corso di un anno civile senza un valido motivo, le prestazioni complementari sono sospese retroattivamente dall’inizio del mese in cui la persona ha trascorso il 90° giorno all’estero.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>2</sup> Se una persona si reca nuovamente all’estero nel corso di un anno civile in cui ha già trascorso all’estero almeno 90 giorni, le prestazioni complementari vengono sospese dall’inizio del mese in cui la persona ha lasciato nuovamente la Svizzera.
 
-la vecchiaia e per i superstiti (LAVS), ciascuno dei coniugi ha un diritto proprio a
-prestazioni complementari in caso di separazione legale.10
-2 I coniugi che non hanno diritto né a una rendita né al versamento di una rendita
-completiva dell’assicurazione per la vecchiaia e i superstiti, non possono esigere
-l’assegnazione di prestazioni complementari se vivono separati.11
-3 ...12
-4 I coniugi sono considerati come viventi separati secondo i capoversi 1 e 213
+<sup>3</sup> Il versamento delle prestazioni complementari riprende dal mese seguente il rientro in Svizzera.
 
-a.
+<sup>4</sup> I giorni della partenza e del rientro non sono considerati come giorni di soggiorno all’estero.
 
-se la separazione è stata pronunciata con una decisione giudiziaria o
+###### Art. 1a[^10] Soggiorni all’estero per un valido motivo
 
-b.
+<sup>1</sup> Se una persona soggiorna all’estero per oltre un anno per un valido motivo, le prestazioni complementari sono sospese con effetto dalla fine del mese in cui la persona ha trascorso il 365° giorno all’estero.
 
-se è in corso un’istanza di divorzio o di separazione, o
+<sup>2</sup> Il versamento delle prestazioni complementari riprende dal mese del rientro in Svizzera.
 
-c.
+<sup>3</sup> I giorni della partenza e del rientro non sono considerati come giorni di soggiorno all’estero.
 
-se la separazione di fatto dura ininterrottamente da almeno un anno, o
+<sup>4</sup>
 
-d.
+Sono considerati validi motivi:
 
-se è reso credibile che la separazione di fatto durerà relativamente a lungo.
+- a. una formazione ai sensi dell’articolo 49<sup>bis</sup> dell’ordinanza del 31 ottobre 1947[^11] sull’assicurazione per la vecchiaia e per i superstiti (OAVS), per la quale è indispensabile un soggiorno all’estero;
+- b. una malattia o un infortunio del beneficiario o di un familiare secondo l’articolo 29<sup>septies</sup> della legge federale del 20 dicembre 1946[^12] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) recatosi all’estero insieme con il beneficiario, che rende impossibile il rientro in Svizzera;
+- c. l’impedimento a tornare in Svizzera per cause di forza maggiore.
 
-Art. 1a14
+<sup>5</sup> Se il soggiorno all’estero viene proseguito sebbene il valido motivo su cui basava sia venuto meno, gli ulteriori giorni di soggiorno all’estero sono considerati soggiorno all’estero senza un valido motivo.
 
-Coppie di cui almeno uno dei coniugi vive in un ospizio o in un
-ospedale. Principio
+###### Art. 1b[^13] Interruzione del termine d’attesa
 
-Nel caso di coppie di cui almeno un coniuge vive in permanenza o per un lungo
-periodo in un ospizio o in un ospedale, la prestazione complementare annua per
-ciascuno dei coniugi è calcolata separatamente secondo gli articoli 1b–1d.
-Art. 1b15
+Se durante il termine d’attesa una persona soggiorna all’estero per uno dei motivi di cui all’articolo 1*a* capoverso 4, il termine d’attesa si interrompe solo dopo che la persona ha trascorso il 365° giorno all’estero. L’articolo 1*a* capoverso 5 è applicabile per analogia.
 
-Redditi determinanti
+###### Art. 2[^14] Soglia di sostanza
 
-1 I redditi determinanti (inclusa l’erosione della sostanza secondo l’art. 11 cpv. 1
+<sup>1</sup> Se su un immobile che conformemente all’articolo 9*a* capoverso 2 LPC non è una componente della sostanza netta gravano debiti ipotecari, questi non sono considerati nel calcolo della sostanza netta per la soglia di sostanza di cui all’articolo 9*a* capoverso 1 LPC.
 
-lett. c LPC) dei due coniugi sono sommati. L’ammontare totale è ripartito per metà
-tra ciascuno di essi.16
-2 Le franchigie applicabili sono quelle previste per le coppie.
-3 L’articolo 11 capoverso 2 LPC non è applicabile all’erosione della sostanza se
-soltanto uno dei coniugi vive in un istituto o in un ospedale.17
+<sup>2</sup> Se una persona presenta una domanda per una prestazione complementare annua, la sostanza determinante per il diritto è quella disponibile il primo giorno del mese a partire dal quale è chiesta la prestazione complementare.
 
-10
-11
-12
-13
-14
+###### Art. 3[^15] Coniugi separati
 
-15
-16
+<sup>1</sup> Se una rendita dell’assicurazione per la vecchiaia e i superstiti o dell’assicurazione per l’invalidità è versata a entrambi i coniugi o se una rendita completiva dell’assicurazione per la vecchiaia e i superstiti è versata a un coniuge secondo l’articolo 22<sup>bis</sup> capoverso 2 della legge federale del 20 dicembre 1946[^16] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), ciascuno dei coniugi ha un diritto proprio a prestazioni complementari in caso di separazione legale.[^17]
 
-17
+<sup>2</sup> I coniugi che non hanno diritto né a una rendita né al versamento di una rendita completiva dell’assicurazione per la vecchiaia e i superstiti, non possono esigere l’assegnazione di prestazioni complementari se vivono separati.[^18]
 
-2
+<sup>3</sup> …[^19]
 
-Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5155).
-Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5155).
-Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
-Nuovo testo giusta il n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 1238). Vedi anche le disp. fin. lett. b di detta mod. alla fine del presente testo.
-Introdotto dal n. I dell’O del 21 ott. 1981 (RU 1981 1696). Nuovo testo giusta il n. I
-dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961). Vedi anche le disp.
-fin. di detta mod. alla fine del presente testo.
-Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
+<sup>4</sup> I coniugi sono considerati come viventi separati secondo i capoversi 1 e 2[^20]
 
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
+- a. se la separazione è stata pronunciata con una decisione giudiziaria o
+- b. se è in corso un’istanza di divorzio o di separazione, o
+- c. se la separazione di fatto dura ininterrottamente da almeno un anno, o
+- d. se è reso credibile che la separazione di fatto durerà relativamente a lungo.
 
-831.301
+### II. Somma delle spese riconosciute, dei redditi computabili e della sostanza dei membri della famiglia[^21]
 
-4 Sono esclusi dalla somma e dalla ripartizione per metà:
+###### Art. 3a[^22] Coppie di cui almeno uno dei coniugi vive in un istituto o in un ospedale. Principio
 
-a.
+Nel caso di coppie di cui almeno un coniuge vive in permanenza o per un lungo periodo in un istituto o in un ospedale, la prestazione complementare annua per ciascuno dei coniugi è calcolata separatamente secondo gli articoli 4 e 5.
 
-le prestazioni dell’assicurazione malattie e dell’assicurazione contro gli infortuni per il soggiorno in un ospizio o in un ospedale;
+###### Art. 4[^23] Redditi computabili
 
-b.
+<sup>1</sup> I redditi computabili dei due coniugi sono sommati. L’importo totale è ripartito per metà tra ciascuno di essi.
 
-gli assegni per grandi invalidi, se possono essere computati in virtù dell’articolo 15b;
+<sup>2</sup> Le franchigie applicabili sono quelle previste per le coppie sposate.
 
-c.
+<sup>3</sup> Se soltanto uno dei coniugi vive in un istituto o in un ospedale, l’articolo 11 capoverso 2 LPC è applicabile unicamente a questo coniuge.
 
-il valore locativo dell’immobile abitato da uno dei coniugi.
+<sup>4</sup>
 
-5 I redditi di cui al capoverso 4 sono imputati al coniuge al quale si riferiscono.
+Sono esclusi dalla somma e dalla ripartizione per metà:
 
-Art. 1c18
+- a. le prestazioni dell’assicurazione malattie e dell’assicurazione contro gli infortuni per il soggiorno in un istituto o in un ospedale;
+- b. gli assegni per grandi invalidi, se possono essere computati in virtù dell’articolo 15*b*;
+- c. il valore locativo dell’immobile abitato da uno dei coniugi;
+- d. il consumo della sostanza.
 
-Spese riconosciute
+<sup>5</sup> I redditi di cui al capoverso 4 sono imputati al coniuge al quale si riferiscono.
 
-1 Le spese riconosciute sono imputate al coniuge al quale si riferiscono. Se una spesa
+###### Art. 5[^24] Spese riconosciute
 
-concerne entrambi i coniugi, essa è computata per metà per ciascuno di essi.
-2 Il coniuge che non vive in un ospizio o in un ospedale è ritenuto persona sola
+<sup>1</sup> Le spese riconosciute sono imputate al coniuge al quale si riferiscono. Se una spesa concerne entrambi i coniugi, essa è computata per metà per ciascuno di essi.
 
-riguardo al computo delle spese di pigione.
-Art. 1d19
-Art. 220
-Art. 321
-Art. 422
+<sup>2</sup> Il coniuge che non vive in un istituto[^25] o in un ospedale è ritenuto persona sola riguardo al computo delle spese di pigione.
 
-Superstiti
+###### Art. 6[^26] Superstiti
 
-1 La prestazione complementare annua per superstiti aventi diritto a una rendita è
+<sup>1</sup>
 
-calcolata come segue:23
-a.
+La prestazione complementare annua per superstiti aventi diritto a una rendita è calcolata come segue:[^27]
 
-per gli aventi diritto che vivono in comunione domestica, la prestazione
-complementare è calcolata globalmente;
+- a. per gli aventi diritto che vivono in comunione domestica, la prestazione complementare è calcolata globalmente;
+- b. per gli aventi diritto che vivono separati, la prestazione complementare è calcolata individualmente;
 
-b.
+<sup>2</sup> In caso di calcolo proprio per orfani, è tenuto conto, oltre che di eventuali prestazioni per sostentamento accordate dal patrigno o dalla madrina, del reddito del padre o della madre nella misura in cui esso supera l’importo necessario al proprio sostentamento e a quello degli altri membri della famiglia a suo carico.
 
-per gli aventi diritto che vivono separati, la prestazione complementare è calcolata individualmente;
+###### Art. 7 Figli che danno diritto a una rendita per figli dell’AVS o dell’AI[^28]
 
-2 In caso di calcolo proprio per orfani, è tenuto conto, oltre che di eventuali presta-
+<sup>1</sup>
 
-zioni per sostentamento accordate dal patrigno o dalla madrina, del reddito del padre
+La prestazione complementare annua per i figli che danno diritto a una rendita per figli dell’assicurazione per la vecchiaia e per i superstiti (AVS) o dell’assicurazione per l’invalidità (AI) è calcolata come segue:[^29]
 
-18
-19
+- a. se i figli vivono con i genitori, viene calcolata una prestazione complementare globale;
+- b.[^30] se i figli vivono con un solo genitore che ha diritto a una rendita o può far valere il diritto a una rendita completiva dell’AVS, la prestazione complementare è fissata congiuntamente alla rendita del genitore;
+- c. se il figlio non vive con i genitori oppure vive con un genitore che non ha diritto alla rendita né può far valere alcun diritto ad una rendita completiva, la prestazione complementare è calcolata separatamente.[^31]
 
-20
+<sup>2</sup> Nel caso di computo conformemente al capoverso 1 lettere b e c, il reddito dei genitori è considerato se supera l’importo necessario al sostentamento degli stessi e degli altri membri della famiglia a loro carico.[^32]
 
-21
-22
-23
+###### Art. 8[^33] Figli di cui non si tiene conto
 
-Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 2961). Abrogato dal n. I 18 dell’O
-del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione
-dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5823).
-Abrogato dal n. I dell’O del 13 set. 1995, con effetto dal 1° gen. 1996 (RU 1995 4385).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 695).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
+<sup>1</sup> Per il calcolo della prestazione complementare annua non si tiene conto delle spese riconosciute per legge, dei redditi determinanti e della sostanza dei figli minorenni che non possono pretendere una rendita per orfano, né dare diritto a una rendita per figli dell’AVS o dell’AI.
 
-3
+<sup>2</sup> Conformemente all’articolo 9 capoverso 4 LPC, nel calcolo della prestazione complementare annua non è tenuto conto dei figli che possono pretendere una rendita per orfano o dare diritto a una rendita per figli dell’AVS o dell’AI e i cui redditi computabili raggiungono o superano le spese riconosciute. Per stabilire di quali figli non bisogna tener conto, si confrontano i redditi computabili e le spese riconosciute dei figli suscettibili di essere eliminati dal calcolo, incluso l’importo per l’assicurazione obbligatoria delle cure medico-sanitarie di cui all’articolo 10 capoverso 3 lettera d LPC.[^34]
 
-831.301
+###### Art. 9[^35] Membri della famiglia domiciliati in un altro Cantone
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+Per la somma delle spese riconosciute e dei redditi determinanti non si tiene conto dei membri della famiglia aventi un diritto proprio a una rendita e domiciliati in un altro Cantone.
 
-o della madre nella misura in cui esso supera l’importo necessario al proprio sostentamento e a quello degli altri membri della famiglia a suo carico.
-Art. 5 e 624
-Art. 7
+###### Art. 10 Coniugi o membri della famiglia soggiornanti all’estero per un lungo periodo o il cui luogo di soggiorno è sconosciuto
 
-Figli che danno diritto a una rendita per figli dell’AVS o dell’AI25
+Per il calcolo della prestazione complementare, non si tiene conto del coniuge o di un altro membro della famiglia che soggiorna all’estero per un lungo periodo di tempo o il cui luogo di soggiorno è sconosciuto.
 
-1 La prestazione complementare annua per i figli che danno diritto a una rendita per
+### IIa. Redditi computabili, spese riconosciute e sostanza [^36]
 
-figli dell’assicurazione per la vecchiaia e per i superstiti (AVS) o dell’assicurazione
-per l’invalidità (AI) è calcolata come segue:26
-a.
+###### Art. 11 Valutazione del reddito in natura
 
-se i figli vivono con i genitori, viene calcolata una prestazione complementare globale;
+<sup>1</sup> Il reddito in natura è valutato secondo le prescrizioni valide per l’assicurazione per la vecchiaia e i superstiti. Per i figli che non sottostanno all’obbligo di pagare i contributi previsti dalla LAVS, il valore del vitto e dell’alloggio è pari alla metà delle aliquote previste nell’articolo 11 OAVS[^37].[^38]
 
-b.27 se i figli vivono con un solo genitore che ha diritto a una rendita o può far
-valere il diritto a una rendita completiva dell’AVS, la prestazione complementare è fissata congiuntamente alla rendita del genitore;
-c.
+<sup>2</sup> ...[^39]
 
-se il figlio non vive con i genitori oppure vive con un genitore che non ha
-diritto alla rendita né può far valere alcun diritto ad una rendita completiva,
-la prestazione complementare è calcolata separatamente.28
+###### Art. 11a[^40] Reddito di un’attività lucrativa
 
-2 Nel caso di computo conformemente al capoverso 1 lettere b e c, il reddito dei
+Il reddito annuo di un’attività lucrativa è calcolato deducendo dal reddito lordo le spese per il conseguimento del reddito, debitamente comprovate, e i contributi dovuti alle assicurazioni sociali obbligatorie prelevati sul reddito.
 
-genitori è considerato se supera l’importo necessario al sostentamento degli stessi e
-degli altri membri della famiglia a loro carico.29
-Art. 830
+###### Art. 12[^41] Valore locativo e reddito proveniente dal subaffitto
 
-Figli di cui non si tiene conto
+<sup>1</sup> Il valore locativo dell’abitazione occupata dal proprietario o dall’usufruttuario come pure il reddito proveniente dal subaffitto sono valutati secondo i criteri validi in materia d’imposta cantonale diretta del Cantone di domicilio.
 
-1 Per il calcolo della prestazione complementare annua non si tiene conto delle spese
+<sup>2</sup> Se tali criteri non esistono, sono validi quelli in materia d’imposta federale diretta.
 
-riconosciute per legge, dei redditi determinanti e della sostanza dei figli minorenni
-che non possono pretendere una rendita per orfano, né dare diritto a una rendita per
-figli dell’AVS o dell’AI.
-2 Conformemente
+###### Art. 13 Reddito risultante da un contratto di vitalizio
 
-all’articolo 9 capoverso 4 LPC, nel calcolo della prestazione
-complementare annua non è tenuto conto dei figli che possono pretendere una rendita per orfano o dare diritto a una rendita per figli dell’AVS o dell’AI e i cui redditi
-determinanti raggiungono o superano le spese riconosciute.31 Per stabilire di quali
+<sup>1</sup> Gli assicurati che beneficiano di un contratto di vitalizio che conferisce loro il diritto di essere completamente sostentati e curati, non possono pretendere una prestazione complementare; sono riservati i casi ove è provato che il debitore del contratto di vitalizio non è in grado di fornire le prestazioni dovute o che il sostentamento accordato deve, secondo le condizioni locali, essere qualificato come particolarmente modesto. È riservato il capoverso 2.
 
-24
-25
-26
-27
-28
-29
-30
-31
+<sup>2</sup> Se le prestazioni fornite dal debitore del contratto di vitalizio sono evidentemente sproporzionate in rapporto a quelle che gli sono state accordate dal creditore di questo contratto, le controprestazioni corrispondenti alla sostanza ceduta devono essere messe a conto del creditore.
 
-4
+<sup>3</sup> Le prescrizioni dei capoversi 1 e 2 sono valide anche per le convenzioni analoghe ai contratti di vitalizio.
 
-Abrogati dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 695).
-Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1204).
-Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5155).
-Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5155).
-Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2174).
-Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2174).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
+###### Art. 14[^42]
 
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
+###### Art. 14a[^43] Computo del reddito dell’attività lucrativa per persone parzialmente invalide
 
-831.301
+<sup>1</sup> Agli invalidi si computa in linea di massima come reddito dell’attività lucrativa qualsiasi importo effettivamente conseguito durante il periodo determinante.
 
-figli non bisogna tener conto, si confrontano i redditi determinanti e le spese riconosciute dei figli suscettibili di essere eliminati dal calcolo.
-Art. 932
+<sup>2</sup>
 
-Membri della famiglia domiciliati in un altro Cantone
+Per gli invalidi di età inferiore a 60 anni, il reddito dell’attività lucrativa computato corrisponde almeno:
 
-Per la somma delle spese riconosciute e dei redditi determinanti non si tiene conto
-dei membri della famiglia aventi un diritto proprio a una rendita e domiciliati in un
-altro Cantone.
-Art. 10
+- a.[^44] all’ammontare massimo destinato alla copertura dei bisogni vitali delle persone sole secondo l’articolo 10 capoverso 1 lettera a numero 1 LPC, aumentato di un terzo, per un grado di invalidità fra il 40 e meno del 50 per cento;
+- b. all’ammontare massimo destinato alla copertura dei bisogni vitali secondo la lettera a, per un grado di invalidità fra il 50 e meno del 60 per cento;
+- c. ai due terzi dell’ammontare massimo destinato alla copertura dei bisogni vitali secondo la lettera a, per un grado di invalidità fra il 60 e meno del 70 per cento.[^45]
 
-Coniugi o membri della famiglia soggiornanti all’estero per un lungo
-periodo o il cui luogo di soggiorno è sconosciuto
+<sup>3</sup>
 
-Per il calcolo della prestazione complementare, non si tiene conto del coniuge o di
-un altro membro della famiglia che soggiorna all’estero per un lungo periodo di
-tempo o il cui luogo di soggiorno è sconosciuto.
+Il capoverso 2 non è applicabile:
 
-II. Redditi determinanti, spese riconosciute e sostanza33
-Art. 11
+- a.[^46] se l’invalidità di persone senza attività lucrativa è stata stabilita conformemente all’articolo 28*a* capoverso 2 della legge federale del 19 giugno 1959[^47] sull’assicurazione per l’invalidità (LAI); o
+- b. se l’invalido lavora in un laboratorio ai sensi dell’articolo 3 capoverso 1 lettera a della legge federale del 6 ottobre 2006[^48] sulle istituzioni che promuovono l’integrazione degli invalidi (LIPIn).[^49]
 
-Valutazione del reddito in natura
+###### Art. 14b[^50] Computo del reddito per vedove non invalide
 
-1 Il reddito in natura è valutato secondo le prescrizioni valide per l’assicurazione per
+Per le vedove non invalide senza figli minorenni il reddito dell’attività lucrativa computato corrisponde almeno:
 
-la vecchiaia e i superstiti. Per i figli che non sottostanno all’obbligo di pagare i contributi previsti dalla LAVS, il valore del vitto e dell’alloggio è pari alla metà delle
-aliquote previste nell’articolo 11 dell’ordinanza del 31 ottobre 194734
-sull’assicurazione per la vecchiaia e per i superstiti (OAVS).35
-2 ...36
+- a.[^51] al doppio dell’ammontare massimo destinato alla copertura dei bisogni vitali delle persone sole secondo l’articolo 10 capoverso 1 lettera a numero 1 LPC, fino al compimento del 40° anno di età;
+- b. all’ammontare massimo destinato alla copertura dei bisogni vitali secondo la lettera a, tra il 41° e il 50° anno di età;
+- c. i due terzi dell’ammontare massimo destinato alla copertura dei bisogni vitali secondo la lettera a, tra il 51° e il 60° anno di età.
 
-Art. 11a37
+###### Art. 15 Casi particolari
 
-Reddito di un’attività lucrativa
+<sup>1</sup> Per il calcolo della prestazione complementare, il reddito realizzato dagli invalidi che lavorano nei laboratori ai sensi dell’articolo 3 capoverso 1 lettera a LIPIn è tenuto in conto come reddito di un’attività lucrativa per quanto esso fa parte del reddito determinante sottoposto alla contribuzione nell’AVS o ne farebbe parte se l’invalido fosse ancora obbligato alla contribuzione.[^52]
 
-Il reddito annuo di un’attività lucrativa è calcolato deducendo dal reddito lordo le
-spese per il conseguimento del reddito, debitamente comprovate, e i contributi
-dovuti alle assicurazioni sociali obbligatorie prelevati sul reddito.
+<sup>2</sup> Se un assicurato lavora nell’economia domestica o nell’azienda di un parente consanguineo, le prestazioni in denaro e in natura che quest’ultimo gli versa sono tenute in conto come reddito di un’attività lucrativa per quanto l’assicurato sostituisce un altro salariato.
 
-32
-33
-34
-35
-36
-37
+###### Art. 15a[^53] Rendita anticipata
 
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-RS 831.101
-Nuovo testo del per. 2 giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2174).
-Abrogato dal n. I dell’O del 21 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2119).
-Introdotto dal n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987 (RU 1986 1204).
+In caso di rendita anticipata secondo l’articolo 40 LAVS[^54], per il calcolo della prestazione complementare annua la rendita ridotta è computata come reddito.
 
-5
+###### Art. 15b[^55] Computo dell’assegno per grandi invalidi
 
-831.301
-Art. 1238
+Se la tassa giornaliera di un istituto o di un ospedale comprende anche le spese di cura a favore di un grande invalido, l’assegno per grandi invalidi dell’AVS, dell’AI, dell’assicurazione militare o dell’assicurazione contro gli infortuni sono computati come reddito.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 15c[^56] Computo delle rendite vitalizie con restituzione
 
-Valore locativo e reddito proveniente dal subaffitto
+<sup>1</sup> Il valore di riscatto delle rendite vitalizie con restituzione è computato come sostanza.
 
-1 Il
+<sup>2</sup> Nessun interesse ipotetico del valore di riscatto è computato come reddito computabile[^57].
 
-valore locativo dell’abitazione occupata dal proprietario o dall’usufruttuario
-come pure il reddito proveniente dal subaffitto sono valutati secondo i criteri validi
-in materia d’imposta cantonale diretta del Cantone di domicilio.
-2 Se tali criteri non esistono, sono validi quelli in materia d’imposta federale diretta.
+<sup>3</sup>
 
-Art. 13
+Come reddito computabile sono computate:
 
-Reddito risultante da un contratto di vitalizio
+- a. la singola rendita versata, fino all’80 per cento;
+- b. un’eventuale partecipazione alle eccedenze, integralmente.
 
-1 Gli assicurati che beneficiano di un contratto di vitalizio che conferisce loro il
+###### Art. 15d[^58] Rendita della previdenza professionale in caso di copertura insufficiente
 
-diritto di essere completamente sostentati e curati, non possono pretendere una
-prestazione complementare; sono riservati i casi ove è provato che il debitore del
-contratto di vitalizio non è in grado di fornire le prestazioni dovute o che il sostentamento accordato deve, secondo le condizioni locali, essere qualificato come particolarmente modesto. È riservato il capoverso 2.
-2 Se le prestazioni fornite dal debitore del contratto di vitalizio sono evidentemente
-sproporzionate in rapporto a quelle che gli sono state accordate dal creditore di
-questo contratto, le controprestazioni corrispondenti alla sostanza ceduta devono
-essere messe a conto del creditore.
-3 Le prescrizioni dei capoversi 1 e 2 sono valide anche per le convenzioni analoghe
+Se in virtù dell’articolo 65*d* capoverso 3 lettera b della legge federale del 25 giugno 1982[^59] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, è riscosso dai beneficiari di rendite un contributo destinato a riassorbire l’importo scoperto, per il calcolo della prestazione complementare annuale si tiene conto come reddito della rendita diminuita del contributo.
 
-ai contratti di vitalizio.
-Art. 1439
-Art. 14a40
+###### Art. 15e[^60] Rinuncia a un usufrutto o a un diritto di abitazione
 
-Computo del reddito dell’attività lucrativa per persone parzialmente
-invalide
+<sup>1</sup> Se una persona rinuncia volontariamente a un usufrutto o a un diritto di abitazione, il valore annuo del medesimo va computato quale reddito.
 
-1 Agli invalidi si computa in linea di massima come reddito dell’attività lucrativa
+<sup>2</sup> Il valore annuo corrisponde al valore locativo dedotte le spese che il titolare dell’usufrutto o del diritto di abitazione ha sostenuto o avrebbe dovuto sostenere in relazione con l’usufrutto o il diritto di abitazione.
 
-qualsiasi importo effettivamente conseguito durante il periodo determinante.
-2 Per gli invalidi di età inferiore a 60 anni, il reddito dell’attività lucrativa computato
+###### Art. 16[^61] Spese di manutenzione di fabbricati[^62]
 
-corrisponde almeno:
-a.41 all’ammontare massimo destinato alla copertura dei bisogni vitali delle persone sole secondo l’articolo 10 capoverso 1 lettera a numero 1 LPC, aumentato di un terzo, per un grado di invalidità fra il 40 e meno del 50 per cento;
-b.
+<sup>1</sup> Le spese di manutenzione di fabbricati sono dedotte in base al tasso forfettario dell’imposta cantonale diretta fissato dal Cantone di domicilio.
 
-38
-39
+<sup>2</sup> Se la legislazione fiscale cantonale non prevede alcuna deduzione forfettaria, è valida quella dell’imposta federale diretta.
 
-40
-41
+###### Art. 16a[^63] Forfait per spese accessorie
 
-6
+<sup>1</sup> Nei confronti di persone che abitano un immobile di loro proprietà, per le spese accessorie è previsto soltanto un forfait.
 
-all’ammontare massimo destinato alla copertura dei bisogni vitali secondo la
-lettera a, per un grado di invalidità fra il 50 e meno del 60 per cento;
+<sup>2</sup> Il capoverso 1 si applica pure alle persone che beneficiano di un usufrutto o sono titolari di un diritto di abitazione sull’immobile che esse abitano.
 
-Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2119).
-Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I dell’O del 7 dic. 1987, in vigore dal 1° gen. 1988 (RU 1987 1797).
-Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
+<sup>3</sup> L’importo annuo del forfait è di 2520 franchi.[^64]
 
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
+<sup>4</sup> La limitazione secondo l’articolo 10 capoverso 1 lettera b LPC deve essere rispettata.[^65]
 
-c.
+###### Art. 16b[^66] Forfait per spese di riscaldamento
 
-831.301
+<sup>1</sup> Oltre alle spese accessorie usuali, un forfait per le spese di riscaldamento è concesso alle persone che vivono in locazione in un appartamento da esse stesse riscaldato e non devono pagare al locatore alcuna spesa di riscaldamento ai sensi dell’articolo 257*b* capoverso 1 del Codice delle obbligazioni[^67] (CO).
 
-ai due terzi dell’ammontare massimo destinato alla copertura dei bisogni vitali secondo la lettera a, per un grado di invalidità fra il 60 e meno del 70 per
-cento.42
+<sup>2</sup> L’ammontare annuo del forfait è uguale alla metà dell’ammontare di cui all’articolo 16*a*.
 
-3 Il capoverso 2 non è applicabile:
+###### Art. 16c[^68] Ripartizione della pigione
 
-a.
+<sup>1</sup> Quando appartamenti o case unifamiliari sono occupati anche da persone escluse dal calcolo PC, la pigione computabile deve essere ripartita fra le singole persone. Le parti di pigione delle persone escluse dal calcolo PC non sono prese in considerazione nel calcolo della prestazione complementare annua.
 
-se l’invalidità di persone senza attività lucrativa è stata stabilita conformemente all’articolo 27 dell’ordinanza del 17 gennaio 196143 sull’assicurazione
-per l’invalidità (OAI); o
+<sup>2</sup> Di massima, l’ammontare della pigione è ripartito in parti uguali.
 
-b.
+###### Art. 16c<sup>bis</sup>[^69] Pigione in caso di condivisione dell’alloggio con altre persone
 
-se l’invalido lavora in un laboratorio ai sensi dell’articolo 3 capoverso 1 lettera a della legge federale del 6 ottobre 200644 sulle istituzioni che promuovono l’integrazione degli invalidi (LIPIn).45
+Se più persone per le quali è effettuato un calcolo comune della prestazione complementare annua conformemente all’articolo 9 capoverso 2 LPC condividono l’alloggio con altre persone, i supplementi sull’importo massimo riconosciuto per la pigione di cui all’articolo 10 capoverso 1 lettera b LPC sono concessi soltanto per le persone comprese nel calcolo comune. L’articolo 10 capoverso 1<sup>bis</sup>, primo periodo, LPC non è applicabile.
 
-Art. 14b46
+###### Art. 16d[^70] Premio per l’assicurazione obbligatoria delle cure medico-sanitarie
 
-Computo del reddito per vedove non invalide
+Il premio effettivo di cui all’articolo 10 capoverso 3 lettera d LPC è il premio che l’autorità di vigilanza di cui all’articolo 16 della legge del 26 settembre 2014[^71] sulla vigilanza sull’assicurazione malattie ha approvato per l’assicuratore-malattie, il Cantone e la regione di premi secondo:
 
-Per le vedove non invalide senza figli minorenni il reddito dell’attività lucrativa
-computato corrisponde almeno:
-a.47 al doppio dell’ammontare massimo destinato alla copertura dei bisogni vitali
-delle persone sole secondo l’articolo 10 capoverso 1 lettera a numero 1 LPC,
-fino al compimento del 40° anno di età;
-b.
+- a. il gruppo di età;
+- b. la franchigia;
+- c. la forma particolare di assicurazione;
+- d. la copertura infortuni del beneficiario.
 
-all’ammontare massimo destinato alla copertura dei bisogni vitali secondo la
-lettera a, tra il 41° e il 50° anno di età;
+###### Art. 16e[^72] Spese per la custodia di figli complementare alla famiglia
 
-c.
+<sup>1</sup>
 
-i due terzi dell’ammontare massimo destinato alla copertura dei bisogni vitali secondo la lettera a, tra il 51° e il 60° anno di età.
+Sono riconosciute le spese per la custodia complementare alla famiglia di figli che non hanno ancora compiuto gli 11 anni di età presso:
 
-Art. 15
+- a. strutture di custodia collettiva diurna;
+- b. strutture di custodia parascolastiche; e
+- c. famiglie diurne.
 
-Casi particolari
+<sup>2</sup>
 
-1 Per il calcolo della prestazione complementare, il reddito realizzato dagli invalidi
+Le spese sono riconosciute soltanto se un genitore che educa da solo i figli o entrambi i genitori:
 
-che lavorano nei laboratori ai sensi dell’articolo 3 capoverso 1 lettera a LIPIn è
-tenuto in conto come reddito di un’attività lucrativa per quanto esso fa parte del
-reddito determinante sottoposto alla contribuzione nell’AVS o ne farebbe parte se
-l’invalido fosse ancora obbligato alla contribuzione.48
+- a. esercitano simultaneamente un’attività lucrativa; o
+- b. non sono in grado, per motivi di salute, di provvedere interamente alla custodia necessaria per la tutela del bene dei figli.
 
-42
-43
-44
-45
+###### Art. 17[^73] Calcolo della sostanza netta
 
-46
-47
+<sup>1</sup> La sostanza netta è determinata deducendo dalla sostanza lorda i debiti comprovati.
 
-48
+<sup>2</sup> I debiti ipotecari possono essere dedotti al massimo fino a concorrenza del valore dell’immobile.
 
-Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3877).
-RS 831.201
-RS 831.26
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I dell’O del 7 dic. 1987 (RU 1987 1797). Nuovo testo giusta il n. I dell’O
-del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
+<sup>3</sup>
 
-7
+Dal valore di un immobile di cui il beneficiario delle prestazioni complementari o un’altra persona compresa nel calcolo di queste prestazioni è proprietario e che serve quale abitazione a una di queste persone sono dedotti, nell’ordine:
 
-831.301
+- a. la franchigia di cui all’articolo 11 capoverso 1 lettera c, seconda frase LPC o all’articolo 11 capoverso 1<sup>bis</sup> LPC;
+- b. i debiti ipotecari, nella misura in cui, dopo la deduzione di cui alla lettera a, non eccedono il valore residuo dell’immobile.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 17a[^74] Valutazione della sostanza
 
-2 Se un assicurato lavora nell’economia domestica o nell’azienda di un parente consanguineo, le prestazioni in denaro e in natura che quest’ultimo gli versa sono tenute
-in conto come reddito di un’attività lucrativa per quanto l’assicurato sostituisce un
-altro salariato.
+<sup>1</sup> La valutazione della sostanza computabile deve essere effettuata secondo le regole stabilite dalla legislazione sull’imposta cantonale diretta del Cantone di domicilio.
 
-Art. 15a49
+<sup>2</sup> e <sup>3</sup>…[^75]
 
-Rendita anticipata
+<sup>4</sup> La sostanza immobiliare che non serve di abitazione al richiedente o a una persona compresa nel calcolo delle PC deve essere computata al valore corrente.
 
-In caso di rendita anticipata secondo l’articolo 40 LAVS50, per il calcolo della prestazione complementare annua la rendita ridotta è computata come reddito.
-Art. 15b51
+<sup>5</sup> In caso di alienazione di un immobile, a titolo oneroso o gratuito, il valore venale è determinante per sapere se ci si trova in presenza di una rinuncia a elementi patrimoniali ai sensi dell’articolo 11 capoverso 1 lettera g LPC.[^76] Il valore venale non è applicabile se, per legge, esiste un diritto di acquisire un immobile a un valore inferiore.[^77]
 
-Computo dell’assegno per grandi invalidi
+<sup>6</sup> Invece del valore venale, i Cantoni possono applicare uniformemente il valore di ripartizione determinante per la ripartizione fiscale intercantonale.[^78]
 
-Se la tassa giornaliera di un istituto o di un ospedale comprende anche le spese di
-cura a favore di un grande invalido, l’assegno per grandi invalidi dell’AVS, dell’AI,
-dell’assicurazione militare o dell’assicurazione contro gli infortuni sono computati
-come reddito.
-Art. 15c52
+###### Art. 17b[^79] Rinuncia a parti di sostanza. Principio
 
-Computo delle rendite vitalizie con restituzione
+Vi è rinuncia alla sostanza se una persona:
 
-1 Il valore di riscatto delle rendite vitalizie con restituzione è computato come sostanza.
-2 Nessun interesse ipotetico del valore di riscatto è computato come reddito determinante.
-3 Come reddito determinante sono computate:
+- a. aliena parti di sostanza senza esservi giuridicamente tenuta e la controprestazione equivale a meno del 90 per cento del valore della prestazione; o
+- b. nel periodo da considerare ha speso la sostanza in misura superiore al limite consentito dall’articolo 11*a* capoverso 3 LPC.
 
-a.
+###### Art. 17c[^80] Importo della rinuncia in caso di alienazione
 
-la singola rendita versata, fino all’80 per cento;
+L’importo della rinuncia in caso di alienazione corrisponde alla differenza tra il valore della prestazione e quello della controprestazione.
 
-b.
+###### Art. 17d[^81] Importo della rinuncia in caso di dispendio eccessivo della sostanza
 
-un’eventuale partecipazione alle eccedenze, integralmente.
+<sup>1</sup> L’importo della rinuncia in caso di dispendio eccessivo della sostanza corrisponde alla differenza tra il dispendio della sostanza effettivo e il dispendio della sostanza consentito nel periodo da considerare.
 
-Art. 15d53
+<sup>2</sup> Il dispendio della sostanza consentito è stabilito applicando il limite massimo secondo l’articolo 11*a* capoverso 3 LPC a ogni anno del periodo da considerare e sommando gli importi annui così determinati.
 
-Rendita della previdenza professionale in caso di copertura
-insufficiente
+<sup>3</sup>
 
-Se in virtù dell’articolo 65d capoverso 3 lettera b della legge federale del 25 giugno
-198254 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, è
-riscosso dai beneficiari di rendite un contributo destinato a riassorbire l’importo
-scoperto, per il calcolo della prestazione complementare annuale si tiene conto come
-reddito della rendita diminuita del contributo.
+Per la determinazione dell’importo della rinuncia non sono considerati:
 
-49
-50
-51
+- a. il consumo della sostanza secondo l’articolo 11 capoverso 1 lettera c LPC;
+- b.
+  riduzioni della sostanza dovute a:
+  - 1. spese destinate a preservare il valore di immobili di cui il beneficiario ha la proprietà o l’usufrutto,
+  - 2. spese per cure dentarie,
+  - 3. spese legate a malattia e invalidità non coperte da assicurazioni sociali,
+  - 4. spese per il conseguimento del reddito di un’attività lucrativa,
+  - 5. spese per la formazione e la formazione continua professionali,
+  - 6. spese per il normale sostentamento dell’assicurato negli anni precedenti la riscossione della prestazione complementare annua, se il reddito conseguito era insufficiente;
+- c. perdite di sostanza involontarie, non dovute a dolo o negligenza grave del beneficiario;
+- d. versamenti a titolo di riparazione morale, compreso il contributo di solidarietà secondo l’articolo 4 capoverso 1 della legge federale del 30 settembre 2016[^82] sulle misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981.
 
-52
-53
-54
+###### Art. 17e[^83] Computo della sostanza cui si è rinunciato
 
-8
+<sup>1</sup> Per il calcolo delle prestazioni complementari, l’importo computabile della sostanza cui si è rinunciato secondo l’articolo 11*a* capoversi 2 e 3 LPC è ridotto annualmente di 10 000 franchi.
 
-Introdotto dal n. I dell’O del 29 nov. 1995 RU 1996 695). Nuovo testo giusta il n. I dell’O
-del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-RS 831.10
-Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 2961). Nuovo testo giusta il n. I 18
-dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della
-ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008
-(RU 2007 5823).
-Introdotto dal n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2582).
-Introdotto dall’all. n. 1 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4643).
-RS 831.40
+<sup>2</sup> L’importo della sostanza al momento della rinuncia deve essere riportato invariato al 1° gennaio dell’anno che segue la rinuncia e in seguito ridotto ogni anno.
 
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
+<sup>3</sup> Per il calcolo della prestazione complementare annua è determinante l’importo ridotto della sostanza al 1° gennaio dell’anno per cui è assegnata la prestazione.
 
-Art. 1655
+###### Art. 18[^84] Successione indivisa
 
-831.301
+Fintanto che il coniuge superstite non ha fatto uso del suo diritto di opzione sulla successione del coniuge decesso prima del 1° gennaio 1988, un quarto della successione è considerato sostanza del coniuge superstite e i tre quarti ripartiti in parti uguali fra i figli.
 
-Spese di manutenzione di fabbricati56
+### III. Rimborso di spese di malattia e di invalidità[^85]
 
-1 Le spese di manutenzione di fabbricati sono dedotte in base al tasso forfettario
+###### Art. 19[^86] Spese di malattia e d’invalidità per i figli di cui non si tiene conto
 
-dell’imposta cantonale diretta fissato dal Cantone di domicilio.
-2 Se la legislazione fiscale cantonale non prevede alcuna deduzione forfettaria, è
+Le spese di malattia e d’invalidità per i figli di cui non si tiene conto conformemente all’articolo 8 capoverso 2 vanno rimborsate nella misura in cui superano l’eccedenza dei redditi.
 
-valida quella dell’imposta federale diretta.
-Art. 16a57
+###### Art. 19a[^87]
 
-Forfait per spese accessorie
+###### Art. 19b[^88] Aumento dell’ammontare massimo
 
-1 Nei confronti di persone che abitano un immobile di loro proprietà, per le spese
+<sup>1</sup> Per le persone che vivono a casa e che hanno diritto a un assegno per grandi invalidi dell’AI o dell’assicurazione contro gli infortuni, l’ammontare di cui all’articolo 14 capoverso 3 lettera a numero 1 LPC è aumentato a 60 000 franchi in caso di grande invalidità di grado medio, nella misura in cui i costi per le cure e l’assistenza non siano coperti dall’assegno per grandi invalidi e dal contributo per l’assistenza dell’AVS o dell’AI.[^89]
 
-accessorie è previsto soltanto un forfait.
-2 Il capoverso 1 si applica pure alle persone che beneficiano di un usufrutto o sono
+<sup>2</sup> Per i coniugi che vivono a casa e che hanno diritto a un assegno per grandi invalidi dell’AI o dell’assicurazione contro gli infortuni, l’ammontare di cui all’articolo 14 capoverso 3 lettera a numero 2 LPC è aumentato secondo la seguente tabella, nella misura in cui i costi per le cure e l’assistenza non siano coperti dall’assegno per grandi invalidi e dal contributo per l’assistenza dell’AVS o dell’AI:[^90]
 
-titolari di un diritto di abitazione sull’immobile che esse abitano.
-3 L’ammontare annuo del forfait è di 1680 franchi.
-4 La limitazione secondo l’articolo 10 capoverso 1 lettera b LPC deve essere rispet-
+| Numero di persone | Grado della grande invalidità | Ammontare massimo |
+|---|---|---|
+| entrambi i coniugi | elevato per ognuno | 180 000 franchi |
+| entrambi i coniugi | medio per ognuno | 120 000 franchi |
+| un coniuge | elevato | 150 000 franchi |
+| un coniuge | medio |  |
+| solo un coniuge | elevato | 115 000 franchi |
+| solo un coniuge | medio | 85 000 franchi |
 
-tata.58
-Art. 16b59
+### IV. Disposizioni diverse[^91]
 
-Forfait per spese di riscaldamento
+###### Art. 20[^92] Esercizio del diritto
 
-1 Oltre alle spese accessorie usuali, un forfait per le spese di riscaldamento è con-
+<sup>1</sup> La persona che vuol far valere il diritto a una prestazione complementare annua deve depositare una domanda scritta. L’articolo 67 capoverso 1 OAVS[^93] è applicabile per analogia.
 
-cesso alle persone che vivono in locazione in un appartamento da esse stesse riscaldato e non devono pagare al locatore alcuna spesa di riscaldamento ai sensi dell’articolo 257b capoverso 1 del Codice delle obbligazioni60 (CO).
-2 L’ammontare annuo del forfait è uguale alla metà dell’ammontare di cui all’articolo 16a.
+<sup>2</sup> Il formulario di domanda deve dare indicazioni sulle generalità e sulle condizioni di reddito e di sostanza di tutte le persone incluse nel calcolo della prestazione complementare annua.
 
-Art. 16c61
+###### Art. 21[^94] Durata di trattamento
 
-Ripartizione della pigione
+<sup>1</sup> La decisione sul diritto alla prestazione complementare annua e sull’importo della medesima deve essere presa per principio entro 90 giorni dal ricevimento della relativa domanda.
 
-1 Quando appartamenti o case unifamiliari sono occupati anche da persone escluse
+<sup>2</sup> Se questo termine non può essere rispettato, devono essere versati anticipi ai sensi dell’articolo 19 capoverso 4 LPGA, a condizione che la persona richiedente abbia completamente adempiuto il suo obbligo di collaborare e il diritto sia verosimilmente comprovato.
 
-dal calcolo PC, la pigione computabile deve essere ripartita fra le singole persone.
-Le parti di pigione delle persone escluse dal calcolo PC non sono prese in considerazione nel calcolo della prestazione complementare annua.
-2 Di massima, l’ammontare della pigione è ripartito in parti uguali.
+###### Art. 21a[^95] Arrotondamento degli importi versati
 
-55
-56
-57
-58
+Gli importi mensili della prestazione complementare annua vanno arrotondati al franco superiore.
 
-59
-60
-61
+###### Art. 21b[^96] Pagamento ai coniugi aventi ognuno un diritto proprio alla rendita
 
-Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2119).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-RS 220
-Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+<sup>1</sup> La prestazione complementare annua è versata mensilmente per metà e separatamente a ogni coniuge se ognuno di essi ha un diritto a una rendita dell’AVS o dell’AI. In caso di rimborso unico, gli organi PC possono versare l’importo totale al coniuge interessato.[^97]
 
-9
+<sup>2</sup> Mediante una richiesta comune, i coniugi possono in ogni momento chiedere che l’importo totale della prestazione complementare sia versato soltanto a uno di loro; ogni coniuge può in ogni momento chiedere il versamento separato.
 
-831.301
-Art. 1762
+<sup>3</sup> Sono fatte salve le disposizioni derogatorie imposte dal giudice civile.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 21c[^98] Pagamento per le persone che vivono in un istituto o in un ospedale
 
-Valutazione della sostanza
+Se il beneficiario cede al fornitore di prestazioni l’importo della prestazione complementare annua per il soggiorno in un istituto o in un ospedale conformemente all’articolo 21*a* capoverso 3 LPC, la prestazione complementare annua è versata nell’ordine seguente:
 
-1 La valutazione della sostanza computabile deve essere effettuata secondo le regole
+- a. dapprima è versato all’assicuratore-malattie l’importo per l’assicurazione obbligatoria delle cure medico-sanitarie di cui all’articolo 10 capoverso 3 lettera d LPC;
+- b. dalla prestazione complementare residua, al beneficiario è versato un importo corrispondente al massimo a quello spettantegli per le spese personali di cui all’articolo 10 capoverso 2 lettera b LPC;
+- c. dopo i versamenti di cui alle lettere a e b, dalla prestazione complementare residua è versato al fornitore di prestazioni un importo corrispondente al massimo alla tassa giornaliera di cui all’articolo 10 capoverso 2 lettera a LPC;
+- d. dopo i versamenti di cui alle lettere a–c, l’eventuale importo residuo è versato al beneficiario.
 
-stabilite dalla legislazione sull’imposta cantonale diretta del Cantone di domicilio.
-2 e 3 ...63
-4 La sostanza immobiliare che non serve di abitazione al richiedente o a una persona
-compresa nel calcolo delle PC deve essere computata al valore corrente.
-5 In caso di alienazione di un immobile, a titolo oneroso o gratuito, il valore venale è
-determinante per sapere se ci si trova in presenza di una rinuncia a elementi patrimoniali ai sensi dell’articolo 11 capoverso 1 lettera g LPC.64 Il valore venale non è
-applicabile se, per legge, esiste un diritto di acquisire un immobile a un valore inferiore.65
-6 Invece del valore venale, i Cantoni possono applicare uniformemente il valore di
+###### Art. 22 Pagamento di arretrati
 
-ripartizione determinante per la ripartizione fiscale intercantonale.66
-Art. 17a67
+<sup>1</sup> Se la domanda di una prestazione complementare annua è presentata entro i 6 mesi a partire dalla notifica di una decisione di rendita dell’AVS o dell’AI, il diritto sorge il mese in cui è stata presentata la domanda di rendita, ma al più presto all’inizio del diritto alla rendita.[^99]
 
-Rinuncia alla sostanza
+<sup>2</sup> Il capoverso 1 si applica per analogia nel caso in cui una rendita in corso dell’assicurazione per la vecchiaia e i superstiti o dell’assicurazione per l’invalidità sia modificata mediante decisione.[^100]
 
-1 L’importo computabile delle parti di sostanza alle quali si è rinunciato (art. 11 cpv.
+<sup>3</sup> Il diritto a delle prestazioni complementari già assegnate ma che non hanno potuto essere versate al destinatario si estingue se il pagamento non è richiesto nello spazio di un anno.
 
-1 lett. g LPC) è ridotto annualmente di 10 000 franchi.68
-2 Il valore della sostanza al momento della rinuncia deve essere riportato invariato al
+<sup>4</sup> Se, in attesa dell’assegnazione di prestazioni complementari, un ente assistenziale pubblico o privato ha concesso a una persona anticipi destinati al suo sostentamento durante un periodo per il quale sono versate retroattivamente prestazioni complementari, l’anticipo può essere rimborsato direttamente all’ente in questione al momento del pagamento posticipato.[^101]
 
-1° gennaio dell’anno che segue la rinuncia e in seguito ridotto ogni anno.
-3 Per il calcolo della prestazione complementare annua è determinante l’importo
+<sup>5</sup> Se ha accordato riduzioni di premio nell’assicurazione malattie durante un periodo per il quale sono versate retroattivamente prestazioni complementari, un Cantone può compensare il pagamento di queste ultime con le riduzioni di premio già versate.[^102]
 
-ridotto della sostanza al 1° gennaio dell’anno per cui è assegnata la prestazione.69
-4 ...70
+###### Art. 22a[^103]
 
-Art. 1871
+###### Art. 23[^104] Redditi e sostanza determinanti nel tempo
 
-Successione indivisa
+<sup>1</sup> Di regola, per il calcolo della prestazione complementare annua sono considerati i redditi determinanti ottenuti nel corso dell’anno civile precedente e lo stato della sostanza al 1° gennaio dell’anno in cui è assegnata la prestazione.
 
-Fintanto che il coniuge superstite non ha fatto uso del suo diritto di opzione sulla
-successione del coniuge decesso prima del 1° gennaio 1988, un quarto della succes-
+<sup>2</sup> Per gli assicurati la cui sostanza e i cui redditi da considerare ai sensi della LPC possono essere stabiliti servendosi di una tassazione fiscale, gli organi esecutivi cantonali sono autorizzati a ritenere, come periodo di calcolo, quello su cui si basa l’ultima tassazione fiscale, se nel frattempo non è subentrata nessuna modifica della situazione economica dell’assicurato.
 
-62
-63
-64
+<sup>3</sup> Il calcolo della prestazione complementare annua deve essere effettuato tenendo conto delle rendite, pensioni e altre prestazioni periodiche correnti (art. 11 cpv. 1 lett. d LPC).[^105]
 
-65
-66
-67
-68
+<sup>4</sup> Se la persona che pretende una prestazione complementare annua può rendere credibile nella domanda che durante il periodo per cui essa chiede la prestazione i suoi redditi determinanti saranno notevolmente inferiori a quelli da lei ottenuti nel corso del periodo di calcolo conformemente ai capoversi 1 o 2, occorre fondarsi sui redditi probabili determinanti, convertiti in redditi annui, e sulla sostanza esistente al momento in cui sorge il diritto alla prestazione.
 
-69
-70
-71
+###### Art. 24 Obbligo di informare
 
-10
+La persona che ha diritto o il suo rappresentante legale o, nel caso, il terzo o l’autorità a cui è versata la prestazione complementare, deve comunicare senza ritardo all’organo cantonale competente per le prestazioni complementari ogni mutamento delle condizioni personali ed ogni variazione importante della situazione materiale del beneficiario delle prestazioni. Questo obbligo di informare vale anche per le modifiche che riguardano i membri della famiglia dell’avente diritto.
 
-Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2119).
-Abrogati dal n. I dell’O del 16 set. 1998, con effetto dal 1° gen. 1999 (RU 1998 2582).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2582).
-Introdotto dal n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2582).
-Introdotto dal n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 1238).
-Vedi anche le disp. fin. lett. a di detta mod. alla fine del presente testo.
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Abrogato dal n. I dell’O del 26 set. 1994, con effetto dal 1° gen. 1995 (RU 1994 2174).
-Nuovo testo giusta il n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 1238).
+###### Art. 25[^106] Modificazione della prestazione complementare annua[^107]
 
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
+<sup>1</sup>
 
-831.301
+La prestazione complementare annua deve essere aumentata, ridotta o soppressa:[^108]
 
-sione è considerato sostanza del coniuge superstite e i tre quarti ripartiti in parti
-uguali fra i figli.
+- a.[^109] ad ogni cambiamento nella comunione di persone che è alla base del calcolo della prestazione complementare annua;
+- b. ad ogni modificazione della rendita dell’assicurazione per la vecchiaia e per i superstiti o dell’assicurazione per l’invalidità;
+- c.[^110] ad ogni diminuzione o aumento delle spese riconosciute dalla LPC, dei redditi determinanti e della sostanza, se durerà prevedibilmente per un periodo di tempo abbastanza lungo; determinanti sono i nuovi redditi e spese duraturi, calcolati su un anno, e la sostanza presente alla sopravvenienza del cambiamento; se il cambiamento è inferiore a 120 franchi l’anno, si può rinunciare all’adattamento;
+- d.[^111] quando, durante un controllo periodico, viene constatato un cambiamento delle spese riconosciute dalla LPC, dei redditi determinanti e della sostanza; se il cambiamento è inferiore a 120 franchi l’anno, si può rinunciare all’adattamento.
 
-III. Rimborso di spese di malattia e di invalidità72
-Art. 1973
-Art. 19a74
-Art. 19b75
+<sup>2</sup>
 
-Aumento dell’ammontare massimo
+La prestazione complementare annua deve essere oggetto di una nuova decisione dal momento seguente:[^112]
 
-1 Per le persone che vivono a casa e che hanno diritto a un assegno per grandi invali-
+- a. nei casi previsti dal capoverso 1 lettere a e b; in caso di cambiamento nella comunione di persone senza influenza sulla rendita, dall’inizio del mese che segue quello in cui è avvenuto il cambiamento; in caso di una modificazione della rendita, dall’inizio del mese in cui la nuova rendita è nata o nel corso del quale il diritto alla rendita si estingue;
+- b.[^113] nel caso previsto dal capoverso 1 lettera c, con l’aumento dell’eccedenza delle spese, dall’inizio del mese in cui è stato annunciato il cambiamento, ma al più presto dal mese in cui questo è avvenuto;
+- c.[^114] nel caso previsto dal capoverso 1 lettera c, con la diminuzione dell’eccedenza delle spese, al più tardi dall’inizio del mese seguente quello in cui è stata emanata la nuova decisione; è fatta salva la richiesta di restituzione ove sia stato violato l’obbligo di informare;
+- d.[^115] nel caso previsto dal capoverso 1 lettera d, dall’inizio del mese in cui fu annunciato il cambiamento, ma il più presto dall’inizio del mese in cui tale cambiamento è intervenuto e il più tardi dall’inizio del mese seguente a quello in cui è stata emanata la nuova decisione. È fatta salva la richiesta di restituzione ove sia stato violato l’obbligo di informare.
 
-di dell’AI o dell’assicurazione contro gli infortuni, l’ammontare di cui all’articolo 14
-capoverso 3 lettera a numero 1 LPC è aumentato a 60 000 franchi in caso di grande
-invalidità di grado medio, nella misura in cui i costi per le cure e l’assistenza non
-siano coperti dall’assegno per grandi invalidi e dal contributo per l’assistenza
-dell’AVS o dell’AI.76
-2 Per i coniugi che vivono a casa e che hanno diritto a un assegno per grandi invalidi
-dell’AI o dell’assicurazione contro gli infortuni, l’ammontare di cui all’articolo 14
-capoverso 3 lettera a numero 2 LPC è aumentato secondo la seguente tabella, nella
-misura in cui i costi per le cure e l’assistenza non siano coperti dall’assegno per
-grandi invalidi e dal contributo per l’assistenza dell’AVS o dell’AI:77
-Numero di persone
+<sup>3</sup> Un nuovo calcolo della prestazione complementare annua in seguito all’erosione della sostanza può essere effettuato soltanto una volta all’anno.[^116]
 
-Grado della grande invalidità
+<sup>4</sup> La riduzione di una prestazione complementare in corso in seguito al computo di un reddito minimo giusta gli articoli 14*a* capoverso 2 e 14*b*, non può essere effettuata prima dello scadere di un termine di sei mesi a decorrere dalla notifica della decisione relativa.[^117]
 
-entrambi i coniugi
+###### Art. 25a[^118] Definizione di istituto
 
-elevato per ognuno
+<sup>1</sup> È considerata istituto qualsiasi struttura riconosciuta tale da un Cantone o che dispone di un’autorizzazione d’esercizio cantonale.
 
-180 000 franchi
+<sup>2</sup> Un assicurato che l’ufficio AI, nel contesto della concessione di un assegno per grandi invalidi, ha ritenuto persona soggiornante in un istituto ai sensi dell’articolo 42<sup>ter</sup> capoverso 2 LAI[^119] è considerato tale anche in relazione al diritto a prestazioni complementari.[^120]
 
-entrambi i coniugi
+###### Art. 26[^121] Ripartizione dei Comuni in regioni per la pigione
 
-medio per ognuno
+<sup>1</sup> La regione 1 corrisponde alla categoria 111 della tipologia dei Comuni 2012 (25 tipi). Essa comprende i cinque grandi centri di Berna, Zurigo, Basilea, Ginevra e Losanna.
 
-120 000 franchi
+<sup>2</sup> La ripartizione dei rimanenti Comuni tra le altre due regioni si basa sulla tipologia urbano-rurale 2012. Nella regione 2 rientrano i Comuni delle categorie «urbana» e «intermedia», nella regione 3 quelli della categoria «rurale».
 
-un coniuge
+###### Art. 26a[^122] Riduzione o aumento degli importi massimi per la pigione
 
-elevato
+<sup>1</sup>
 
-un coniuge
+Il Dipartimento federale dell’interno (Dipartimento) stabilisce in un’ordinanza:
 
-medio
+- a. le modalità di calcolo per la riduzione o l’aumento degli importi massimi per la pigione di cui all’articolo 10 capoverso 1<sup>quinquies</sup> LPC;
+- b. al più tardi alla fine di ottobre di ogni anno, la riduzione o l’aumento degli importi massimi per i Comuni interessati dall’anno successivo.
 
-solo un coniuge
+<sup>2</sup> La richiesta di riduzione o di aumento degli importi massimi per la pigione di cui all’articolo 10 capoverso 1<sup>quinquies</sup> LPC va presentata all’Ufficio federale delle assicurazioni sociali (Ufficio federale).
 
-elevato
+<sup>3</sup>
 
-72
-73
+Essa deve indicare in particolare:
 
-74
+- a. il nome dei Comuni per i quali si chiede una riduzione o un aumento degli importi massimi per la pigione;
+- b. l’entità della riduzione o dell’aumento degli importi massimi;
+- c. una motivazione.
 
-75
+<sup>4</sup> La richiesta deve essere presentata entro il 30 giugno dell’anno precedente.
 
-76
-77
+###### Art. 26b[^123] Arrotondamento degli ammontari versati
 
-Ammontare massimo
+<sup>1</sup> Gli ammontari mensili della prestazione complementare annua devono essere arrotondati al franco superiore e a 10 franchi se sono inferiori a quest’ultima somma.
 
-150 000 franchi
-115 000 franchi
+<sup>2</sup> ...[^124]
 
-Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 2961). Abrogato dal n. I 18 dell’O
-del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione
-dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I dell’O del 21 mag. 2003 (RU 2003 3877). Nuovo testo giusta il n. I 18
-dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della
-ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008
-(RU 2007 5823).
-Nuovo testo giusta l’all. n. 1 dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5679).
-Nuovo testo giusta l’all. n. 1 dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5679).
+###### Art. 27[^125] Termine per la restituzione di prestazioni percepite legalmente
 
-11
+<sup>1</sup> Il termine per la restituzione di prestazioni percepite legalmente, conformemente all’articolo 16*a* capoversi 1 e 2 LPC, è di tre mesi a contare dal passaggio in giudicato della decisione di restituzione.
 
-831.301
+<sup>2</sup> Se la restituzione rende necessaria la vendita di uno o più immobili, questo termine è prolungato a un anno, ma al massimo fino a 30 giorni dopo il trasferimento della proprietà.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 27a[^126] Valutazione dell’eredità
 
-Numero di persone
+<sup>1</sup> Per calcolare le prestazioni percepite legalmente da restituire si deve valutare l’eredità secondo le pertinenti regole stabilite dalla legislazione sull’imposta cantonale diretta del Cantone di domicilio. È determinante la sostanza al giorno del decesso.
 
-Grado della grande invalidità
+<sup>2</sup> I beni fondiari vanno computati al valore venale. Sono fatti salvi i casi in cui la legge prevede che alla quota ereditaria venga imputato un valore inferiore.
 
-Ammontare massimo
+<sup>3</sup> Invece del valore venale, i Cantoni possono applicare uniformemente il valore di ripartizione determinante per la ripartizione fiscale intercantonale.
 
-solo un coniuge
+###### Art. 27b[^127] Vertenze in materia di comunicazione di dati[^128]
 
-medio
+L’articolo 209<sup>bis</sup> OAVS[^129] è applicabile per analogia.
 
-85 000 franchi
+###### Art. 27c[^130] Spese di comunicazione e di pubblicazione di dati
 
-IV. Disposizioni diverse78
-Art. 2079
+L’articolo 209<sup>ter</sup> OAVS[^131] è applicabile per analogia.
 
-Esercizio del diritto
+###### Art. 27d[^132] Prestazione transitoria
 
-1 La persona che vuol far valere il diritto a una prestazione complementare annua
+La prestazione transitoria di cui all’articolo 32 LAI[^133] è parificata a una rendita dell’AI.
 
-deve depositare una domanda scritta. L’articolo 67 capoverso 1 OAVS80 è applicabile per analogia.
-2 Il formulario di domanda deve dare indicazioni sulle generalità e sulle condizioni
+## B. Organizzazione e procedura
 
-di reddito e di sostanza di tutte le persone incluse nel calcolo della prestazione
-complementare annua.
-Art. 2181
-Art. 21a82
+### I. Gestione e spese amministrative
 
-Pagamento ai coniugi aventi ognuno un diritto proprio alla rendita
+###### Art. 28[^134] Contabilità
 
-1 La prestazione complementare annua è versata mensilmente per metà e separata-
+<sup>1</sup> Gli organi incaricati di fissare e pagare le prestazioni complementari devono tenere una contabilità che permetta di avere sempre le informazioni necessarie sul servizio dei pagamenti e sui crediti e i debiti inerenti alle prestazioni complementari.
 
-mente a ogni coniuge se ognuno di essi ha un diritto a una rendita dell’AVS o
-dell’AI. In caso di rimborso unico, gli organi PC possono versare l’importo totale al
-coniuge interessato.83
-2 Mediante una richiesta comune, i coniugi possono in ogni momento chiedere che
+<sup>2</sup> Le prestazioni complementari accordate in virtù dell’articolo 4 capoverso 1 lettere a o b LPC (PC all’AVS) vanno conteggiate separatamente da quelle accordate in virtù dell’articolo 4 capoverso 1 lettere c o d LPC (PC all’AI).
 
-l’importo totale della prestazione complementare sia versato soltanto a uno di loro;
-ogni coniuge può in ogni momento chiedere il versamento separato.
-3 Sono fatte salve le disposizioni derogatorie imposte dal giudice civile.
+<sup>3</sup> Anche le prestazioni complementari annue (art. 3 cpv. 1 lett. a LPC) e i rimborsi delle spese di malattia e d’invalidità (art. 3 cpv. 1 lett. b LPC) vanno conteggiati separatamente.
 
-Art. 22
+<sup>4</sup> I capoversi 2 e 3 sono applicabili anche per le restituzioni reclamate, condonate o dichiarate irrecuperabili.
 
-Pagamento di arretrati
+<sup>5</sup> Le prestazioni di cui all’articolo 2 capoverso 2 LPC sono conteggiate separatamente, anche se vengono pagate insieme alle prestazioni complementari.
 
-1 Se la domanda di una prestazione complementare annua è presentata entro i 6 mesi
+###### Art. 28a[^135] Notifica delle spese di malattia
 
-a partire dalla notifica di una decisione di rendita dell’AVS o dell’AI, il diritto sorge
-il mese in cui è stata presentata la domanda di rendita, ma al più presto all’inizio del
-diritto alla rendita.84
-78
-79
-80
-81
+<sup>1</sup> L’importo delle spese di malattia e d’invalidità rimborsate per anno civile va notificato all’Ufficio federale.[^136]
 
-82
-83
-84
+<sup>2</sup> L’Ufficio federale stabilisce tempi e modi della notifica conformemente alla sua facoltà d’impartire istruzioni.
 
-12
+###### Art. 29 Atti
 
-Originario n. III.
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-RS 831.101
-Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 695).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
+<sup>1</sup> Gli atti forniranno, per ogni singolo caso, informazioni chiare sulle condizioni personali ed economiche dell’avente diritto e sul calcolo delle prestazioni complementari.
 
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
+<sup>2</sup> Sono applicabili per analogia le norme dell’assicurazione per la vecchiaia e i superstiti sulla conservazione degli atti.
 
-831.301
+<sup>3</sup> I Cantoni e Comuni che concedono, oltre alle prestazioni complementari, prestazioni proprie d’assicurazione o di aiuto, devono iscriverle separatamente nel foglio del calcolo e nella decisione. Ciò vale anche per le prestazioni complementari pagate indebitamente che sono state oggetto di un ordine di restituzione o di un condono o che hanno dovuto essere dichiarate irrecuperabili.[^137]
 
-2 Il capoverso 1 si applica per analogia nel caso in cui una rendita in corso dell’assi-
+###### Art. 30 Riesame delle condizioni economiche per la prestazione complementare annua[^138]
 
-curazione per la vecchiaia e i superstiti o dell’assicurazione per l’invalidità sia
-modificata mediante decisione.85
-3 Il diritto a delle prestazioni complementari già assegnate ma che non hanno potuto
+Gli organi incaricati di fissare e pagare le prestazioni complementari devono riesaminare periodicamente, ma almeno ogni quattro anni, le condizioni economiche dei beneficiari.
 
-essere versate al destinatario si estingue se il pagamento non è richiesto nello spazio
-di un anno.
-4 Se, in attesa dell’assegnazione di prestazioni complementari, un ente assistenziale
+###### Art. 31[^139]
 
-pubblico o privato ha concesso a una persona anticipi destinati al suo sostentamento
-durante un periodo per il quale sono versate retroattivamente prestazioni complementari, l’anticipo può essere rimborsato direttamente all’ente in questione al momento del pagamento posticipato.86
-5 Se ha accordato riduzioni di premio nell’assicurazione malattie durante un periodo
+###### Art. 32 Spese amministrative
 
-per il quale sono versate retroattivamente prestazioni complementari, un Cantone
-può compensare il pagamento di queste ultime con le riduzioni di premio già versate.87
-Art. 22a88
-Art. 2389
+<sup>1</sup> ...[^140]
 
-Redditi e sostanza determinanti nel tempo
+<sup>2</sup> Se un Cantone ha incaricato la sua cassa di compensazione di fissare e pagare le prestazioni complementari, esso deve rifonderle le spese amministrative occorrenti. Le norme per il rimborso di queste spese vanno sottoposte, per approvazione, all’Ufficio federale.[^141]
 
-1 Di regola, per il calcolo della prestazione complementare annua sono considerati i
+###### Art. 32a[^142] Registro delle prestazioni complementari senza rendita dell’assicurazione per la vecchiaia e i superstiti e l’invalidità
 
-redditi determinanti ottenuti nel corso dell’anno civile precedente e lo stato della
-sostanza al 1° gennaio dell’anno in cui è assegnata la prestazione.
-2 Per gli assicurati la cui sostanza e i cui redditi da considerare ai sensi della LPC
+La Centrale di compensazione tiene un registro di tutti i beneficiari di prestazioni complementari che non ricevono una rendita dell’assicurazione per la vecchiaia, i superstiti o dell’assicurazione per l’invalidità.
 
-possono essere stabiliti servendosi di una tassazione fiscale, gli organi esecutivi
-cantonali sono autorizzati a ritenere, come periodo di calcolo, quello su cui si basa
-l’ultima tassazione fiscale, se nel frattempo non è subentrata nessuna modifica della
-situazione economica dell’assicurato.
-3 Il calcolo della prestazione complementare annua deve essere effettuato tenendo
+### II. Revisioni
 
-conto delle rendite, pensioni e altre prestazioni periodiche correnti (art. 11 cpv. 1
-lett. d LPC).90
-4 Se la persona che pretende una prestazione complementare annua può rendere
+###### Art. 33[^143] Periodicità
 
-credibile nella domanda che durante il periodo per cui essa chiede la prestazione i
-85
-86
-87
-88
+I Cantoni che lasciano ai Comuni il compito di fissare e pagare le prestazioni complementari devono provvedere affinché, di norma, l’organo comunale competente sia oggetto di una revisione ogni anno.
 
-89
-90
+###### Art. 34[^144]
 
-Nuovo testo giusta il n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994
-(RU 1993 2928).
-Introdotto dal n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 1238).
-Introdotto dal n. II 1 dell’O del 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3527).
-Introdotto dal n. I dell’O del 16 set. 1998 (RU 1998 2582). Abrogato dal n. I dell’O
-dell’11 set. 2002, con effetto dal 1° gen. 2003, con effetto dal 1° gen. 2003
-(RU 2002 3726).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
+###### Art. 35 Rapporto di revisione
 
-13
+<sup>1</sup> Ogni revisione di un organo, che fissa e paga prestazioni complementari, dev’essere oggetto di un rapporto.
 
-831.301
+<sup>2</sup> Il rapporto va indirizzato all’Ufficio federale e deve pervenirgli in duplice copia entro un termine da esso fissato.[^145]
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>3</sup> L’articolo 169 capoversi 2 e 3 OAVS[^146] è applicabile per analogia.[^147]
 
-suoi redditi determinanti saranno notevolmente inferiori a quelli da lei ottenuti nel
-corso del periodo di calcolo conformemente ai capoversi 1 o 2, occorre fondarsi sui
-redditi probabili determinanti, convertiti in redditi annui, e sulla sostanza esistente al
-momento in cui sorge il diritto alla prestazione.
-Art. 24
+###### Art. 36[^148] Spese
 
-Obbligo di informare
+Le spese di revisione sono considerate spese amministrative ai sensi dell’articolo 24 LPC.
 
-La persona che ha diritto o il suo rappresentante legale o, nel caso, il terzo o l’autorità a cui è versata la prestazione complementare, deve comunicare senza ritardo
-all’organo cantonale competente per le prestazioni complementari ogni mutamento
-delle condizioni personali ed ogni variazione importante della situazione materiale
-del beneficiario delle prestazioni. Questo obbligo di informare vale anche per le
-modifiche che riguardano i membri della famiglia dell’avente diritto.
-Art. 2591
+###### Art. 37 Attribuzioni dell’Ufficio federale
 
-Modificazione della prestazione complementare annua92
+<sup>1</sup> Conformemente alla sua facoltà d’impartire istruzioni, l’Ufficio federale può definire i punti da esaminare con particolare attenzione nella revisione secondo l’articolo 23 capoverso 1 LPC.[^149]
 
-1 La prestazione complementare annua deve essere aumentata, ridotta o soppressa:93
+<sup>2</sup> Se risulta che prescrizioni di diritto federale non sono state applicate, o lo furono erroneamente, l’Ufficio federale deve esigere l’eliminazione dei difetti, entro un congruo termine.
 
-a.94 ad ogni cambiamento nella comunione di persone che è alla base del calcolo
-della prestazione complementare annua;
-b.
+### III. Contenzioso
 
-ad ogni modificazione della rendita dell’assicurazione per la vecchiaia e per i
-superstiti o dell’assicurazione per l’invalidità;
+###### Art. 38[^150]
 
-c.95 ad ogni diminuzione o aumento delle spese riconosciute dalla LPC, dei redditi determinanti e della sostanza, se durerà prevedibilmente per un periodo
-di tempo abbastanza lungo; determinanti sono i nuovi redditi e spese duraturi, calcolati su un anno, e la sostanza presente alla sopravvenienza del
-cambiamento; se il cambiamento è inferiore a 120 franchi l’anno, si può rinunciare all’adattamento;
-d.96 quando, durante un controllo periodico, viene constatato un cambiamento
-delle spese riconosciute dalla LPC, dei redditi determinanti e della sostanza;
-se il cambiamento è inferiore a 120 franchi l’anno, si può rinunciare
-all’adattamento.
-2 La prestazione complementare annua deve essere oggetto di una nuova decisione
+<sup>1</sup> L’Ufficio federale e gli uffici cantonali che si sono occupati dell’applicazione possono impugnare le decisioni del tribunale cantonale delle assicurazioni davanti al Tribunale federale. L’Ufficio federale è inoltre autorizzato ad impugnare le decisioni del Tribunale amministrativo federale con ricorso.
 
-dal momento seguente:97
-91
-92
-93
-94
-95
-96
-97
+<sup>2</sup> Le decisioni sono notificate alle autorità legittimate a ricorrere mediante invio raccomandato.
 
-14
+## C. Sussidi federali
 
-Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
+### I. Per le prestazioni complementari annue[^151]
 
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
+###### Art. 39[^152] Calcolo della quota a carico della Confederazione
 
-a.
+<sup>1</sup> L’Ufficio federale stabilisce annualmente per ogni Cantone la quota a carico della Confederazione. La quota è arrotondata al primo decimale secondo regole matematiche.
 
-831.301
+<sup>2</sup> Per la fissazione della quota percentuale a carico della Confederazione sono determinanti i casi correnti del mese di maggio dell’anno per cui sono accordati i sussidi.[^153]
 
-nei casi previsti dal capoverso 1 lettere a e b; in caso di cambiamento nella
-comunione di persone senza influenza sulla rendita, dall’inizio del mese che
-segue quello in cui è avvenuto il cambiamento; in caso di una modificazione
-della rendita, dall’inizio del mese in cui la nuova rendita è nata o nel corso
-del quale il diritto alla rendita si estingue;
+<sup>3</sup> Le basi di calcolo relative ai casi di cui al capoverso 2 vanno comunicate all’Ufficio centrale di compensazione entro il 10 giugno dell’anno per cui sono accordati i sussidi. L’Ufficio federale stabilisce i dettagli della comunicazione.[^154]
 
-b.98 nel caso previsto dal capoverso 1 lettera c, con l’aumento dell’eccedenza
-delle spese, dall’inizio del mese in cui è stato annunciato il cambiamento, ma
-al più presto dal mese in cui questo è avvenuto;
-c.99 nel caso previsto dal capoverso 1 lettera c, con la diminuzione dell’eccedenza delle spese, al più tardi dall’inizio del mese seguente quello in cui è
-stata emanata la nuova decisione; è fatta salva la richiesta di restituzione ove
-sia stato violato l’obbligo di informare;
-d.100 nel caso previsto dal capoverso 1 lettera d, dall’inizio del mese in cui fu annunciato il cambiamento, ma il più presto dall’inizio del mese in cui tale
-cambiamento è intervenuto e il più tardi dall’inizio del mese seguente a quello in cui è stata emanata la nuova decisione. È fatta salva la richiesta di restituzione ove sia stato violato l’obbligo di informare.
-3 Un nuovo calcolo della prestazione complementare annua in seguito all’erosione
-della sostanza può essere effettuato soltanto una volta all’anno.101
-4 La riduzione di una prestazione complementare in corso in seguito al computo di
+<sup>4</sup> Nel quadro delle prestazioni complementari la Confederazione non contribuisce all’importo per l’assicurazione obbligatoria delle cure medico-sanitarie di cui all’articolo 10 capoverso 3 lettera d LPC. [^155]
 
-un reddito minimo giusta gli articoli 14a capoverso 2 e 14b, non può essere effettuata prima dello scadere di un termine di sei mesi a decorrere dalla notifica della
-decisione relativa.102
-Art. 25a103
-
-Definizione di istituto
-
-1 È considerata istituto qualsiasi struttura riconosciuta tale da un Cantone o che
-
-dispone di un’autorizzazione d’esercizio cantonale.
-2 Un assicurato che l’ufficio AI, nel contesto della concessione di un assegno per
-
-grandi invalidi, ha ritenuto persona soggiornante in un istituto ai sensi dell’articolo 42ter capoverso 2 della legge federale del 19 giugno 1959104 su l’assicurazione
-
-98
-99
-100
-101
-102
-103
-
-104
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3726).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3726).
-Introdotto dal n. I dell’O del 16 giu. 1986 (RU 1986 1204). Nuovo testo giusta il n. I
-dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-Introdotto dal n. I dell’O del 7 dic. 1987, in vigore dal 1° gen. 1988 (RU 1987 1797).
-Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5823).
-RS 831.20
-
-15
-
-831.301
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-per l’invalidità (LAI) è considerato tale anche in relazione al diritto a prestazioni
-complementari.105
-Art. 26106
-
-Ammontare minimo della prestazione complementare annua
-
-I beneficiari di prestazioni complementari annue ricevono un versamento globale
-(prestazione complementare e ammontare della differenza rispetto alla riduzione di
-premio) di un ammontare almeno uguale a quello della riduzione del premio alla
-quale hanno diritto.
-Art. 26a107
-Art. 26b108
-
-Arrotondamento degli ammontari versati
-
-1 Gli
-
-ammontari mensili della prestazione complementare annua devono essere
-arrotondati al franco superiore e a 10 franchi se sono inferiori a quest’ultima somma.
-2 ...109
-
-Art. 27110
-
-Compensazione
-
-Gli importi da restituire possono essere compensati con le prestazioni complementari
-scadute nonché con le prestazioni scadute versate in virtù di altre leggi relative alle
-assicurazioni sociali, sempreché queste ultime prevedano la possibilità della compensazione.
-Art. 27a111
-
-Vertenze in materia di comunicazione di dati112
-
-L’articolo 209bis OAVS113 è applicabile per analogia.
-Art. 27b114
-
-Spese di comunicazione e di pubblicazione di dati
-
-L’articolo 209ter OAVS115 è applicabile per analogia.
-105
-106
-107
-
-108
-109
-
-110
-111
-112
-113
-114
-115
-
-16
-
-Nuovo testo giusta l’all. n. 1 dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5679).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2961).
-Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 2961). Abrogato dal n. I 18 dell’O
-del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione
-dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3726).
-Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2908).
-RS 831.101
-Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2908).
-RS 831.101
-
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
-
-Art. 27c116
-
-831.301
-
-Prestazione transitoria
-
-La prestazione transitoria di cui all’articolo 32 LAI117 è parificata a una rendita
-dell’AI.
-
-B. Organizzazione e procedura
-I. Gestione e spese amministrative
-Art. 28118
-
-Contabilità
-
-1 Gli organi incaricati di fissare e pagare le prestazioni complementari devono tenere
-
-una contabilità che permetta di avere sempre le informazioni necessarie sul servizio
-dei pagamenti e sui crediti e i debiti inerenti alle prestazioni complementari.
-2 Le prestazioni complementari accordate in virtù dell’articolo 4 capoverso 1 lette-
-
-re a o b LPC (PC all’AVS) vanno conteggiate separatamente da quelle accordate in
-virtù dell’articolo 4 capoverso 1 lettere c o d LPC (PC all’AI).
-3 Anche le prestazioni complementari annue (art. 3 cpv. 1 lett. a LPC) e i rimborsi
-delle spese di malattia e d’invalidità (art. 3 cpv. 1 lett. b LPC) vanno conteggiati
-separatamente.
-4 I capoversi 2 e 3 sono applicabili anche per le restituzioni reclamate, condonate o
-
-dichiarate irrecuperabili.
-5 Le prestazioni di cui all’articolo 2 capoverso 2 LPC sono conteggiate separatamen-
-
-te, anche se vengono pagate insieme alle prestazioni complementari.
-Art. 28a119
-
-Notifica delle spese di malattia
-
-1 L’importo delle spese di malattia e d’invalidità rimborsate per anno civile va
-
-notificato all’Ufficio federale delle assicurazioni sociali (Ufficio federale).
-2 L’Ufficio federale stabilisce tempi e modi della notifica conformemente alla sua
-
-facoltà d’impartire istruzioni.
-Art. 29
-
-Atti
-
-1 Gli atti forniranno, per ogni singolo caso, informazioni chiare sulle condizioni
-
-personali ed economiche dell’avente diritto e sul calcolo delle prestazioni complementari.
-116
-
-Introdotto dall’all. n. 1 dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5679).
-117 RS 831.20
-118 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-119 Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5823).
-
-17
-
-831.301
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-2 Sono applicabili per analogia le norme dell’assicurazione per la vecchiaia e i
-
-superstiti sulla conservazione degli atti.
-3 I Cantoni e Comuni che concedono, oltre alle prestazioni complementari, presta-
-
-zioni proprie d’assicurazione o di aiuto, devono iscriverle separatamente nel foglio
-del calcolo e nella decisione. Ciò vale anche per le prestazioni complementari pagate
-indebitamente che sono state oggetto di un ordine di restituzione o di un condono o
-che hanno dovuto essere dichiarate irrecuperabili.120
-Art. 30
-
-Riesame delle condizioni economiche per la prestazione
-complementare annua121
-
-Gli organi incaricati di fissare e pagare le prestazioni complementari devono riesaminare periodicamente, ma almeno ogni quattro anni, le condizioni economiche dei
-beneficiari.
-Art. 31122
-Art. 32
-
-Spese amministrative
-
-1 ...123
-2 Se un Cantone ha incaricato la sua cassa di compensazione di fissare e pagare le
-prestazioni complementari, esso deve rifonderle le spese amministrative occorrenti.
-Le norme per il rimborso di queste spese vanno sottoposte, per approvazione,
-all’Ufficio federale delle assicurazioni sociali (Ufficio federale).124
-
-Art. 32a125
-
-Registro delle prestazioni complementari senza rendita dell’assicurazione per la vecchiaia e i superstiti e l’invalidità
-
-La Centrale di compensazione tiene un registro di tutti i beneficiari di prestazioni
-complementari che non ricevono una rendita dell’assicurazione per la vecchiaia, i
-superstiti o dell’assicurazione per l’invalidità.
-
-120
-121
-
-122
-123
-
-124
-125
-
-18
-
-Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3726).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
-Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5823).
-Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3726).
-Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 695).
-
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
-
-831.301
-
-II. Revisioni
-Art. 33126
-
-Periodicità
-
-I Cantoni che lasciano ai Comuni il compito di fissare e pagare le prestazioni complementari devono provvedere affinché, di norma, l’organo comunale competente
-sia oggetto di una revisione ogni anno.
-Art. 34127
-Art. 35
-
-Rapporto di revisione
-
-1 Ogni revisione di un organo, che fissa e paga prestazioni complementari, dev’es-
-
-sere oggetto di un rapporto.
-2 Il rapporto va indirizzato all’Ufficio federale e deve pervenirgli in duplice copia
-
-entro un termine da esso fissato.128
-3 L’articolo 169 capoversi 2 e 3 OAVS129 è applicabile per analogia.130
-
-Art. 36131
-
-Spese
-
-Le spese di revisione sono considerate spese di amministrazione ai sensi
-dell’articolo 24 LPC.
-Art. 37
-
-Attribuzioni dell’Ufficio federale
-
-1 Conformemente
-
-alla sua facoltà d’impartire istruzioni, l’Ufficio federale può
-definire i punti da esaminare con particolare attenzione nella revisione secondo
-l’articolo 23 capoverso 1 LPC.132
-
-126
-
-127
-
-128
-
-129
-130
-
-131
-
-132
-
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-RS 831.101
-Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-
-19
-
-831.301
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-2 Se risulta che prescrizioni di diritto federale non sono state applicate, o lo furono
-
-erroneamente, l’Ufficio federale deve esigere l’eliminazione dei difetti, entro un
-congruo termine.
-
-III. Contenzioso
-Art. 38133
-1 L’Ufficio federale e gli uffici cantonali che si sono occupati dell’applicazione
-possono impugnare le decisioni del tribunale cantonale delle assicurazioni davanti al
-Tribunale federale. L’Ufficio federale è inoltre autorizzato ad impugnare le decisioni
-del Tribunale amministrativo federale con ricorso.
-2 Le decisioni sono notificate alle autorità legittimate a ricorrere mediante invio
-raccomandato.
-
-C. Sussidi federali
-I. Per le prestazioni complementari annue134
-Art. 39135
-
-Calcolo della quota a carico della Confederazione
-
-1 L’Ufficio federale stabilisce annualmente per ogni Cantone la quota a carico della
-
-Confederazione. La quota è arrotondata al primo decimale secondo regole matematiche.
-2 Per la fissazione della quota percentuale a carico della Confederazione sono deter-
-
-minanti i casi correnti del mese di maggio dell’anno per cui sono accordati i sussidi.136
-3 Le basi di calcolo relative ai casi di cui al capoverso 2 vanno comunicate all’Ufficio centrale di compensazione entro il 10 giugno dell’anno per cui sono accordati i
-sussidi. L’Ufficio federale stabilisce i dettagli della comunicazione.137
-4 Nel quadro delle PC la Confederazione non contribuisce all’importo forfettario per
-l’assicurazione obbligatoria delle cure medico-sanitarie di cui all’articolo 10 capoverso 3 lettera d LPC.
-133
-
-134
-
-135
-
-136
-137
-
-20
-
-Nuovo testo giusta il n. II 93 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4683).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4683).
-
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
-
-Art. 39a138
-
-831.301
-
-Redditi direttamente legati al soggiorno in un istituto o in un
-ospedale
+###### Art. 39a[^156] Redditi direttamente legati al soggiorno in un istituto o in un ospedale
 
 Sono considerati redditi direttamente legati al soggiorno in un istituto o in un ospedale ai sensi dell’articolo 13 capoverso 2 LPC:
-a.
 
-le prestazioni dell’assicurazione malattie e dell’assicurazione contro gli infortuni per le prestazioni alberghiere e per le cure e l’assistenza nell’istituto
-o ospedale;
+- a. le prestazioni dell’assicurazione malattie e dell’assicurazione contro gli infortuni per le prestazioni alberghiere e per le cure e l’assistenza nell’istituto o ospedale;
+- b. gli assegni per grandi invalidi computabili conformemente all’articolo 15*b*; e
+- c. la parte di erosione della sostanza computabile in virtù dell’articolo 11 capoverso 2 LPC.
 
-b.
+###### Art. 40 Conteggio[^157]
 
-gli assegni per grandi invalidi computabili conformemente all’articolo 15b; e
+<sup>1</sup> I Cantoni effettuano un conteggio delle prestazioni complementari annue.[^158]
 
-c.
+<sup>2</sup>
 
-la parte di erosione della sostanza computabile in virtù dell’articolo 11 capoverso 2 LPC.
+Sono conteggiate separatamente:
 
-Art. 40
+- a. le prestazioni complementari accordate in virtù dell’articolo 4 capoverso 1 lettere a o b LPC (PC all’AVS); e
+- b. le prestazioni complementari accordate in virtù dell’articolo 4 capoverso 1 lettere c o d LPC (PC all’AI).[^159]
 
-Conteggio139
+<sup>2bis</sup> Il conteggio deve fornire indicazioni in particolare sulle prestazioni. L’Ufficio federale definisce i dettagli conformemente alla sua facoltà d’impartire istruzioni e può prescrivere l’uso di determinati moduli.[^160]
 
-1 I Cantoni effettuano un conteggio delle prestazioni complementari annue.140
-2 Sono conteggiate separatamente:
+<sup>3</sup> I Cantoni, che affidano ai Comuni il compito di fissare e pagare le prestazioni complementari, devono verificare i conteggi dei Comuni e farne un riassunto per l’Ufficio federale secondo le sue istruzioni.
 
-a.
+<sup>4</sup> Il conteggio si riferisce all’anno civile e va presentato all’Ufficio federale entro il 31 dicembre dell’anno in corso.[^161]
 
-le prestazioni complementari accordate in virtù dell’articolo 4 capoverso 1
-lettere a o b LPC (PC all’AVS); e
+###### Art. 40a[^162] Fissazione dei sussidi
 
-b.
+L’Ufficio federale fissa i sussidi in base al conteggio del Cantone e alla quota a carico della Confederazione calcolata conformemente all’articolo 39 capoverso 2.
 
-le prestazioni complementari accordate in virtù dell’articolo 4 capoverso 1
-lettere c o d LPC (PC all’AI).141
+###### Art. 41 Pagamento e anticipazioni
 
-2bis Il conteggio deve fornire indicazioni in particolare sulle prestazioni. L’Ufficio
+<sup>1</sup> L’Ufficio federale paga i sussidi, per regola, durante il mese seguente la ricezione del conteggio.
 
-federale definisce i dettagli conformemente alla sua facoltà d’impartire istruzioni e
-può prescrivere l’uso di determinati moduli.142
-3 I Cantoni, che affidano ai Comuni il compito di fissare e pagare le prestazioni complementari, devono verificare i conteggi dei Comuni e farne un riassunto per l’Ufficio federale secondo le sue istruzioni.
-4 Il conteggio si riferisce all’anno civile e va presentato all’Ufficio federale entro il
+<sup>2</sup> L’Ufficio federale accorda trimestralmente ai Cantoni un’anticipazione nell’anno per cui sono accordati i sussidi. L’importo totale delle anticipazioni non supera di regola, per Cantone e per anno, l’80 per cento dei sussidi presumibili.[^163]
 
-31 dicembre dell’anno in corso.143
+###### Art. 42[^164] Restituzione
 
-138
+I sussidi per le prestazioni complementari annue indebitamente pagati devono essere restituiti conformemente all’articolo 28 della legge del 5 ottobre 1990[^165] sui sussidi (LSu).
 
-139
+### II.[^166] Per le spese amministrative
 
-140
+###### Art. 42a Ammontare degli importi forfettari per singolo caso
 
-141
+<sup>1</sup>
 
-142
+La Confederazione versa i seguenti importi forfettari per singolo caso:
 
-143
+- a. 210 franchi per i primi 2 500 casi;
+- b. 135 franchi per i casi dal 2 501 al 15 000;
+- c. 50 franchi per ogni ulteriore caso.
 
-Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994
-(RU 1993 2928).
+<sup>2</sup> Se un Cantone ha affidato la fissazione e il pagamento delle prestazioni complementari a più di un servizio, i casi sono sommati.
 
-21
+###### Art. 42b Determinazione del numero di casi
 
-831.301
-Art. 40a144
+<sup>1</sup> L’Ufficio federale determina il numero di casi di ogni Cantone.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+<sup>2</sup> Fanno stato i casi correnti del mese di maggio dell’anno per cui sono accordati i sussidi.[^167]
 
-Fissazione dei sussidi
+<sup>3</sup> Ogni singolo calcolo è contato come un caso.
 
-L’Ufficio federale fissa i sussidi in base al conteggio del Cantone e alla quota a
-carico della Confederazione calcolata conformemente all’articolo 39 capoverso 2.
-Art. 41
+###### Art. 42c Fissazione e pagamento
 
-Pagamento e anticipazioni
+<sup>1</sup> L’Ufficio federale fissa l’importo dei sussidi.
 
-1 L’Ufficio federale paga i sussidi, per regola, durante il mese seguente la ricezione
+<sup>2</sup> L’Ufficio federale accorda trimestralmente ai Cantoni un’anticipazione nell’anno per cui sono accordati i sussidi. L’importo totale delle anticipazioni non supera di regola, per Cantone e per anno, l’80 per cento dei sussidi presumibili. Il calcolo è effettuato sulla base del numero di casi dell’anno precedente.[^168]
 
-del conteggio.
-2 L’Ufficio federale accorda trimestralmente ai Cantoni un’anticipazione nell’anno
+<sup>3</sup> Il conguaglio è effettuato entro la metà di dicembre dell’anno per cui sono accordati i sussidi.[^169]
 
-per cui sono accordati i sussidi. L’importo totale delle anticipazioni non supera di
-regola, per Cantone e per anno, l’80 per cento dei sussidi presumibili.145
-Art. 42146
+###### Art. 42d[^170] Restituzione
 
-Restituzione
+I sussidi per le spese amministrative indebitamente pagati devono essere restituiti conformemente all’articolo 28 capoverso 1 LSu[^171].
 
-I sussidi indebitamente pagati devono essere restituiti conformemente all’articolo 28
-della legge del 5 ottobre 1990147 sui sussidi.
+### III.[^172] Riduzione dei sussidi federali per le spese amministrative
 
-II.148 Per le spese amministrative
-Art. 42a
+###### Art. 42e Aliquota massima di riduzione
 
-Ammontare degli importi forfettari per singolo caso
+Nei casi di cui all’articolo 24 capoverso 2 LPC i sussidi federali per le spese amministrative possono essere ridotti al massimo del 30 per cento.
 
-1 La Confederazione versa i seguenti importi forfettari per singolo caso:
+###### Art. 42f Procedura
 
-a.
+<sup>1</sup> Se nell’ambito della sua vigilanza (art. 55) constata ripetute violazioni di prescrizioni da parte di un organo esecutivo, l’Ufficio federale accorda a quest’ultimo un termine adeguato per l’eliminazione del difetto rilevato.
 
-210 franchi per i primi 2 500 casi;
+<sup>2</sup> Se l’organo esecutivo non elimina il difetto entro questo termine, i sussidi federali per le spese amministrative sono ridotti con effetto dall’anno seguente.
 
-b.
+<sup>3</sup> La riduzione dei sussidi è applicata fino al momento in cui l’organo esecutivo dimostra di aver eliminato il difetto.
 
-135 franchi per i casi dal 2 501 al 15 000;
+# Capo secondo: Prestazioni delle istituzioni di utilità pubblica
 
-c.
+## I. Sussidi dell’assicurazione per la vecchiaia, i superstiti e l’invalidità[^173]
 
-50 franchi per ogni ulteriore caso.
+###### Art. 43 Fissazione e pagamento
 
-2 Se un Cantone ha affidato la fissazione e il pagamento delle prestazioni comple-
+<sup>1</sup> L’Ufficio federale fissa i sussidi annuali nei limiti dell’articolo 17 capoverso 1 LPC e ne paga una metà all’inizio del mese di gennaio e la restante metà al più tardi nel mese di luglio alla Fondazione Pro Senectute, all’Associazione Pro Infirmis, e alla Fondazione Pro Juventute. L’Ufficio federale può stabilire scadenze di pagamento diverse, ma al massimo quattro pagamenti per anno.[^174]
 
-mentari a più di un servizio, i casi sono sommati.
-Art. 42b
+<sup>2</sup> Le istituzioni di utilità pubblica devono amministrare i sussidi separatamente. Esse devono preparare un bilancio preventivo annuo sull’uso dei sussidi federali. Sui sussidi e le prestazioni concesse con essi, deve essere tenuta una contabilità separata. Eventuali interessi devono essere usati per gli stessi scopi dei sussidi.[^175]
 
-Determinazione del numero di casi
+<sup>3</sup> Non più del 10 per cento dei sussidi può servire a compensare le spese di applicazione comprovate, nella misura in cui questi costi non siano già compensati nell’ambito di un contratto di prestazioni con l’AVS o l’AI. Per quelle che superano i due milioni di franchi la percentuale massima è del 5 per cento. Sono considerate spese d’applicazione i salari e gli oneri sociali, le spese per i locali, il segretariato e i trasporti. L’Ufficio federale può stabilire le spese da prendere in considerazione e autorizzare una partecipazione più elevata alle spese, quando le prove corrispondenti sono prodotte.[^176]
 
-1 L’Ufficio federale determina il numero di casi di ogni Cantone.
+<sup>4</sup> L’articolo 42 è applicabile per analogia.
 
-144
+###### Art. 44 Ripartizione
 
-145
-146
+<sup>1</sup> Dei sussidi accordati alla Fondazione Pro Senectute, conformemente all’articolo 10[^177] capoverso 1 LPC, cinque sesti sono a disposizione degli organi cantonali. L’assegnazione dell’importo rimanente è decisa dal Comitato direttivo con il consenso dell’Ufficio federale.[^178]
 
-147
-148
+<sup>2</sup> Del sussidio assegnato all’Associazione Pro Infirmis, tre quarti sono distribuiti agli organi cantonali designati da questa istituzione e un quarto al segretariato centrale.
 
-22
+<sup>3</sup> Del sussidio assegnato all’Associazione Pro Juventute, un quarto è destinato ai Cantoni, e tre quarti sono messi a disposizione della segreteria centrale.[^179]
 
-Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4683).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-RS 616.1
-Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5823).
+<sup>4</sup> I fondi messi a disposizione degli organi centrali delle istituzioni di utilità pubblica sono assegnati, a meno che non siano adoperati per prestazioni speciali, agli organi cantonali che non possono adempiere il loro compito solo con la loro quota parte.
 
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
+<sup>5</sup> Le istituzioni di utilità pubblica stabiliscono una chiave di ripartizione dei sussidi federali tra i loro organi nei singoli Cantoni.
 
-831.301
+## II. Le prestazioni
 
-2 Fanno stato i casi correnti del mese di maggio dell’anno per cui sono accordati i
+###### Art. 45 Campo di attività delle istituzioni
 
-sussidi.149
-3 Ogni singolo calcolo è contato come un caso.
+Accordano prestazioni ai sensi dell’articolo 18 LPC:[^180]
 
-Art. 42c
+- a.[^181] la Fondazione Pro Senectute agli uomini di più di 65 anni e alle donne di più di 64 anni;
+- b. dall’Associazione Pro Infirmis agli invalidi che non rientrano nella categoria di persone definita nella lettera a;
+- c.[^182] la Fondazione Pro Juventute alle vedove di età inferiore ai 64 anni e agli orfani, per quanto queste persone non siano invalide.
 
-Fissazione e pagamento
+###### Art. 46[^183] Prestazioni ad invalidi bisognosi
 
-1 L’Ufficio federale fissa l’importo dei sussidi.
-2 L’Ufficio federale accorda trimestralmente ai Cantoni un’anticipazione nell’anno
-per cui sono accordati i sussidi. L’importo totale delle anticipazioni non supera di
-regola, per Cantone e per anno, l’80 per cento dei sussidi presumibili. Il calcolo è
-effettuato sulla base del numero di casi dell’anno precedente.150
-3 Il conguaglio è effettuato entro la metà di dicembre dell’anno per cui sono accor-
+Delle prestazioni in denaro possono anche essere concesse agli invalidi bisognosi, non ammessi al beneficio di una rendita o un assegno per grandi invalidi dell’assicurazione per l’invalidità, che beneficeranno verosimilmente di una prestazione di questa assicurazione o a cui, a cagione dell’avvenuta integrazione o di una diminuzione del grado di invalidità, non può più essere accordata una tale prestazione.
 
-dati i sussidi.151
-Art. 42d
+###### Art. 47[^184] Disposizioni generali sulla erogazione delle prestazioni
 
-Restituzione
+<sup>1</sup> Le prestazioni individuali sono pagate su domanda. Il richiedente deve dare agli organi delle istituzioni di utilità pubblica le informazioni necessarie per l’esame della situazione personale. Le istituzioni di utilità pubblica verificano la veridicità delle informazioni fornite e comunicano la decisione per iscritto al richiedente.
 
-È applicabile per analogia l’articolo 42.
+<sup>2</sup> Le prestazioni in denaro sono pagate per mezzo della posta, di una banca o personalmente contro ricevuta.[^185]
 
-Capo secondo: Prestazioni delle istituzioni di utilità pubblica
-I. Sussidi dell’assicurazione per la vecchiaia, i superstiti e l’invalidità152
-Art. 43
+###### Art. 48 Principi[^186]
 
-Fissazione e pagamento
+I principi della Fondazione Pro Senectute, dell’Associazione Pro Infirmis e della Fondazione Pro Juventute devono contenere disposizioni riguardanti:[^187]
 
-1 L’Ufficio federale fissa i sussidi annuali nei limiti dell’articolo 10153 capoverso 1
+- a.[^188] la ripartizione dei sussidi tra gli organi nei singoli Cantoni;
+- b. le condizioni per l’assegnazione delle prestazioni;
+- c. i principi applicabili al calcolo delle prestazioni nei singoli casi;
+- d. la presentazione e il disbrigo delle domande;
+- e. il pagamento delle prestazioni;
+- f. gli uffici di controllo ed il controllo dell’uso corretto dei fondi;
+- g. la restituzione delle prestazioni indebitamente ricevute;
+- h.[^189] la competenza dell’organo centrale d’impartire istruzioni agli organi cantonali circa l’applicazione delle direttive in generale e nei casi particolari.
 
-LPC e ne paga una metà all’inizio del mese di gennaio e la restante metà al più tardi
-nel mese di luglio alla Fondazione Pro Senectute, all’Associazione Pro Infirmis, e
-alla Fondazione Pro Juventute.
-2 Le istituzioni di utilità pubblica devono amministrare i sussidi separatamente. Esse
-devono preparare un bilancio preventivo annuo sull’uso dei sussidi federali. Sui sussidi e le prestazioni concesse con essi, deve essere tenuta una contabilità separata.
-Eventuali interessi devono essere usati per gli stessi scopi dei sussidi.154
-3 Non più del 10 per cento dei sussidi può servire a compensare le spese di appli-
+## III. Controlli e rapporti
 
-cazione comprovate, nella misura in cui questi costi non siano già compensati
-149
-150
-151
-152
-153
-154
+###### Art. 49 Controlli degli uffici di revisione e di controllo
 
-Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4683).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4683).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4683).
-Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-Ora: art. 17 cpv. 1 LPC.
-Nuovo testo giusta il n. V dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2338).
+<sup>1</sup> Gli uffici di revisione che verificano la contabilità delle istituzioni di utilità pubblica devono estendere il loro controllo ai sussidi federali, e ne faranno un rapporto speciale.
 
-23
+<sup>2</sup> Le istituzioni di utilità pubblica provvedono affinché i fondi usati dai loro organi cantonali siano sottoposti a un controllo periodico. I rapporti di controllo sono indirizzati agli organi centrali delle istituzioni di utilità pubblica e all’Ufficio federale.[^190]
 
-831.301
+<sup>3</sup> L’Ufficio federale può affidare ad un ufficio di revisione precisi incarichi di controllo o esigere da lui indicazioni supplementari.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 50 Controlli dell’Ufficio federale
 
-nell’ambito di un contratto di prestazioni con l’AVS o l’AI. Per quelle che superano
-i due milioni di franchi la percentuale massima è del 5 per cento. Sono considerate
-spese d’applicazione i salari e gli oneri sociali, le spese per i locali, il segretariato e i
-trasporti. L’Ufficio federale può stabilire le spese da prendere in considerazione e
-autorizzare una partecipazione più elevata alle spese, quando le prove corrispondenti
-sono prodotte.155
-4 L’articolo 42 è applicabile per analogia.
+<sup>1</sup> L’Ufficio federale controlla periodicamente presso gli organi centrali delle istituzioni di utilità pubblica se i sussidi federali sono stati adoperati conformemente alla legge federale. Esso può fare controlli complementari presso gli organi cantonali.
 
-Art. 44
+<sup>2</sup> Sul risultato del controllo è steso un rapporto che è sottoposto, per parere, alle istituzioni di utilità pubblica.
 
-Ripartizione
+<sup>3</sup> Se appare che prescrizioni applicabili non sono state osservate, o lo furono erroneamente, l’Ufficio federale deve esigere che i difetti siano soppressi entro un congruo termine.
 
-1 Dei sussidi accordati alla Fondazione Pro Senectute, conformemente all’articolo
+###### Art. 51 Rapporti e conti annuali
 
-10156 capoverso 1 LPC, cinque sesti sono a disposizione degli organi cantonali.
-L’assegnazione dell’importo rimanente è decisa dal Comitato direttivo con il consenso dell’Ufficio federale.157
-2 Del sussidio assegnato all’Associazione Pro Infirmis, tre quarti sono distribuiti agli
+Rapporti e conti annuali vanno presentati all’Ufficio federale. Questo può emanare direttive concernenti la presentazione dei rapporti, gli elementi di carattere statistico che questi devono contenere e il termine entro cui vanno presentati.
 
-organi cantonali designati da questa istituzione e un quarto al segretariato centrale.
-3 Del sussidio assegnato all’Associazione Pro Juventute, un quarto è destinato ai
+# Capo terzo: Coordinamento e vigilanza della Confederazione
 
-Cantoni, e tre quarti sono messi a disposizione della segreteria centrale.158
-4 I fondi messi a disposizione degli organi centrali delle istituzioni di utilità pubblica
-sono assegnati, a meno che non siano adoperati per prestazioni speciali, agli organi
-cantonali che non possono adempiere il loro compito solo con la loro quota parte.
-5 Le istituzioni di utilità pubblica stabiliscono una chiave di ripartizione dei sussidi
-federali tra i loro organi nei singoli Cantoni.
+## I. Coordinamento
 
-II. Le prestazioni
-Art. 45
+###### Art. 52 Tra gli organi cantonali
 
-Campo di attività delle istituzioni
+<sup>1</sup> I Cantoni prendono i provvedimenti necessari per evitare che uno o più di essi eseguano doppi versamenti di prestazioni complementari annue. Il sussidio federale è concesso soltanto per una sola prestazione complementare durante il medesimo periodo. L’Ufficio federale può esigere inoltre dai Cantoni che essi prendano dei provvedimenti per riscontrare ed evitare i doppi versamenti.[^191]
 
-Accordano prestazioni ai sensi dell’articolo 18 LPC:159
-a.160 la Fondazione Pro Senectute agli uomini di più di 65 anni e alle donne di più
-di 64 anni;
+<sup>2</sup> ...[^192]
 
-155
-156
-157
-158
-159
+###### Art. 53 Tra gli organi cantonali e le istituzioni di utilità pubblica
 
-160
+<sup>1</sup> <sup>1</sup> e <sup>2</sup> ...[^193]
 
-24
+<sup>3</sup> I Cantoni possono stipulare accordi con le istituzioni di utilità pubblica per coordinare l’attività di queste con quella degli organi cantonali che assegnano le prestazioni complementari.
 
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5637).
-Ora: art. 17 cpv. 1 LPC.
-Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1204).
-Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
+###### Art. 54 Tra le casse di compensazione e gli altri organi
 
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
+<sup>1</sup> ...[^194]
 
-b.
+<sup>2</sup> L’Ufficio federale può esigere che le casse di compensazione informino correntemente gli organi d’esecuzione sulle modificazioni del diritto alla rendita di persone ad esse note come beneficiarie di prestazioni complementari.
 
-831.301
+###### Art. 54a[^195] Coordinamento con la riduzione dei premi nell’assicurazione malattie
 
-dall’Associazione Pro Infirmis agli invalidi che non rientrano nella categoria
-di persone definita nella lettera a;
+<sup>1</sup> I Cantoni non sono autorizzati ad inserire nel conteggio delle prestazioni complementari gli importi annui per l’assicurazione obbligatoria delle cure medico-sanitarie di cui all’articolo 10 capoverso 3 lettera d LPC.[^196]
 
-c.161 la Fondazione Pro Juventute alle vedove di età inferiore ai 64 anni e agli orfani, per quanto queste persone non siano invalide.
-Art. 46162
+<sup>2</sup> ...[^197]
 
-Prestazioni ad invalidi bisognosi
+<sup>3</sup> Il Dipartimento fissa gli importi forfettari annui per l’assicurazione obbligatoria delle cure medico-sanitarie secondo l’articolo 10 capoverso 3 lettera d LPC al più tardi alla fine di ottobre dell’anno corrente per l’anno successivo.[^198]
 
-Delle prestazioni in denaro possono anche essere concesse agli invalidi bisognosi,
-non ammessi al beneficio di una rendita o un assegno per grandi invalidi dell’assicurazione per l’invalidità, che beneficeranno verosimilmente di una prestazione di questa assicurazione o a cui, a cagione dell’avvenuta integrazione o di una diminuzione
-del grado di invalidità, non può più essere accordata una tale prestazione.
-Art. 47163
+<sup>4</sup>
 
-Disposizioni generali sulla erogazione delle prestazioni
+In caso di cambiamento di domicilio del beneficiario, la prestazione complementare, compreso l’importo per l’assicurazione obbligatoria delle cure medico-sanitarie, è versata:[^199]
 
-1 Le prestazioni individuali sono pagate su domanda. Il richiedente deve dare agli
+- a. dal precedente Cantone di domicilio, fino all’estinzione del diritto alla prestazione complementare da versare mensilmente;
+- b. dal nuovo Cantone di domicilio, dall’inizio del diritto alla prestazione complementare da versare mensilmente.
 
-organi delle istituzioni di utilità pubblica le informazioni necessarie per l’esame
-della situazione personale. Le istituzioni di utilità pubblica verificano la veridicità
-delle informazioni fornite e comunicano la decisione per iscritto al richiedente.
-2 Le prestazioni in denaro sono pagate per mezzo della posta, di una banca o perso-
+<sup>5</sup> L’organo cantonale competente per le prestazioni complementari notifica al servizio di cui all’articolo 106*b* capoverso 1 dell’ordinanza del 27 giugno 1995[^200] sull’assicurazione malattie (OAMal) i dati di cui quest’ultimo necessita per la procedura di notifica agli assicuratori. Dati che non sono necessari per la procedura di notifica, come i dettagli del calcolo della prestazione complementare annua, non possono essere notificati.[^201]
 
-nalmente contro ricevuta.164
-Art. 48
+<sup>5bis</sup> Gli assicuratori notificano su richiesta al servizio di cui all’articolo 106*b* capoverso 1 OAMal, entro sette giorni civili, i premi effettivi per l’assicurazione obbligatoria delle cure medico-sanitarie dell’anno corrente o di quello successivo per le persone che hanno diritto a una riduzione dei premi.[^202]
 
-Principi165
+<sup>6</sup> Gli articoli 106*b–*106*e* sono applicabili per analogia.[^203]
 
-I principi della Fondazione Pro Senectute, dell’Associazione Pro Infirmis e della
-Fondazione Pro Juventute devono contenere disposizioni riguardanti:166
-a.167 la ripartizione dei sussidi tra gli organi nei singoli Cantoni;
+## II. Vigilanza della Confederazione
 
-161
+###### Art. 55[^204] Ufficio federale delle assicurazioni sociali
 
-162
-163
-164
+La vigilanza di cui all’articolo 28 LPC è esercitata dall’Ufficio federale. Esso sorveglia l’applicazione uniforme delle prescrizioni legali e può, a tale scopo e con riserva della giurisprudenza, dare agli organi di esecuzione le istruzioni necessarie per l’applicazione delle disposizioni in generale e in casi particolari.
 
-165
+###### Art. 56[^205]
 
-166
+###### Art. 57 Approvazione delle prescrizioni
 
-167
+<sup>1</sup> Le disposizioni d’esecuzione cantonali secondo l’articolo 29 capoverso 1 LPC devono essere sottoposte all’approvazione della Cancelleria federale.[^206]
 
-b.
+<sup>2</sup> Le istituzioni di utilità pubblica sottopongono i propri principi all’approvazione dell’Ufficio federale.[^207]
 
-le condizioni per l’assegnazione delle prestazioni;
+<sup>3</sup> L’Ufficio federale va informato di tutte le altre prescrizioni riguardanti le prestazioni complementari, in specie delle istruzioni e direttive, come pure degli accordi ai termini dell’articolo 53 capoverso 3.
 
-c.
+# Capo quarto: Disposizioni finali e transitorie
 
-i principi applicabili al calcolo delle prestazioni nei singoli casi;
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1204).
-Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1204).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
-(RU 1978 420).
+###### Art. 58[^208] Disposizioni transitorie
 
-25
+<sup>1</sup> La quota a carico della Confederazione per il 2008 è calcolata sulla base dei casi correnti del versamento principale del mese di dicembre dello stesso anno.
 
-831.301
+<sup>2</sup> Il numero di casi da considerare nella fissazione dell’importo forfettario per il 2008 è stabilito sulla base dei casi correnti del versamento principale del mese di dicembre dello stesso anno.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 59 Entrata in vigore ed esecuzione
 
-d.
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1971. Alla medesima data, è abrogata l’ordinanza del 6 dicembre 1965[^209] concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
 
-la presentazione e il disbrigo delle domande;
+<sup>2</sup> Il Dipartimento è incaricato della esecuzione.
 
-e.
+# Disposizioni finali della modifica del 12 giugno 1989[^210]
 
-il pagamento delle prestazioni;
-
-f.
-
-gli uffici di controllo ed il controllo dell’uso corretto dei fondi;
-
-g.
-
-la restituzione delle prestazioni indebitamente ricevute;
-
-h.168 la competenza dell’organo centrale d’impartire istruzioni agli organi cantonali circa l’applicazione delle direttive in generale e nei casi particolari.
-
-III. Controlli e rapporti
-Art. 49
-
-Controlli degli uffici di revisione e di controllo
-
-1 Gli uffici di revisione che verificano la contabilità delle istituzioni di utilità pub-
-
-blica devono estendere il loro controllo ai sussidi federali, e ne faranno un rapporto
-speciale.
-2 Le istituzioni di utilità pubblica provvedono affinché i fondi usati dai loro organi
-
-cantonali siano sottoposti a un controllo periodico. I rapporti di controllo sono indirizzati agli organi centrali delle istituzioni di utilità pubblica e all’Ufficio federale.169
-3 L’Ufficio federale può affidare ad un ufficio di revisione precisi incarichi di con-
-
-trollo o esigere da lui indicazioni supplementari.
-Art. 50
-
-Controlli dell’Ufficio federale
-
-1 L’Ufficio federale controlla periodicamente presso gli organi centrali delle istitu-
-
-zioni di utilità pubblica se i sussidi federali sono stati adoperati conformemente alla
-legge federale. Esso può fare controlli complementari presso gli organi cantonali.
-2 Sul risultato del controllo è steso un rapporto che è sottoposto, per parere, alle
-
-istituzioni di utilità pubblica.
-3 Se appare che prescrizioni applicabili non sono state osservate, o lo furono erro-
-
-neamente, l’Ufficio federale deve esigere che i difetti siano soppressi entro un congruo termine.
-Art. 51
-
-Rapporti e conti annuali
-
-Rapporti e conti annuali vanno presentati all’Ufficio federale. Questo può emanare
-direttive concernenti la presentazione dei rapporti, gli elementi di carattere statistico
-che questi devono contenere e il termine entro cui vanno presentati.
-
-168
-169
-
-26
-
-Introdotta dal n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1204).
-
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
-
-831.301
-
-Capo terzo: Coordinamento e vigilanza della Confederazione
-I. Coordinamento
-Art. 52
-
-Tra gli organi cantonali
-
-1 I Cantoni prendono i provvedimenti necessari per evitare che uno o più di essi
-
-eseguano doppi versamenti di prestazioni complementari annue. Il sussidio federale
-è concesso soltanto per una sola prestazione complementare durante il medesimo
-periodo. L’Ufficio federale può esigere inoltre dai Cantoni che essi prendano dei
-provvedimenti per riscontrare ed evitare i doppi versamenti.170
-2 ...171
-
-Art. 53
-
-Tra gli organi cantonali e le istituzioni di utilità pubblica
-
-1 e 2 ...172
-3 I Cantoni possono stipulare accordi con le istituzioni di utilità pubblica per coordi-
-
-nare l’attività di queste con quella degli organi cantonali che assegnano le prestazioni complementari.
-Art. 54
-
-Tra le casse di compensazione e gli altri organi
-
-1 ...173
-2 L’Ufficio federale può esigere che le casse di compensazione informino corrente-
-
-mente gli organi d’esecuzione sulle modificazioni del diritto alla rendita di persone
-ad esse note come beneficiarie di prestazioni complementari.
-Art. 54a174
-
-Coordinamento con la riduzione dei premi nell’assicurazione malattie
-
-1 I Cantoni non sono autorizzati ad inserire nel conteggio delle prestazioni comple-
-
-mentari gli importi forfettari annui per l’assicurazione obbligatoria delle cure medico-sanitarie di cui all’articolo 10 capoverso 3 lettera d LPC.175
-2 ...176
-
-170
-
-171
-172
-173
-174
-175
-
-176
-
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
-Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
-Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
-Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5823).
-
-27
-
-831.301
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-3 Il Dipartimento federale dell’interno fissa gli importi forfettari annui per l’assicurazione obbligatoria delle cure medico-sanitarie secondo l’articolo 10 capoverso 3
-lettera d LPC al più tardi alla fine di ottobre dell’anno corrente per l’anno successivo.177
-4 Nel caso di cambiamento di domicilio del beneficiario PC, la prestazione comple-
-
-mentare, compreso l’ammontare forfettario per l’assicurazione obbligatoria malattie,
-è versata:
-a.
-
-dal precedente Cantone di domicilio, fino all’estinzione del diritto alla prestazione complementare da versare mensilmente;
-
-b.
-
-dal nuovo Cantone di domicilio, dall’inizio del diritto alla prestazione complementare da versare mensilmente.
-
-5 L’organo cantonale competente per le prestazioni complementari notifica al servi-
-
-zio di cui all’articolo 106b capoverso 1 dell’ordinanza del 27 giugno 1995178
-sull’assicurazione malattie (OAMal) i dati di cui quest’ultimo necessita per la procedura di notifica agli assicuratori. Dati che non sono necessari per la procedura di
-notifica, come i dettagli del calcolo della prestazione complementare annua, non
-possono essere notificati.179
-5bis Gli assicuratori notificano su richiesta al servizio di cui all’articolo 106b capo-
-
-verso 1 OAMal, entro sette giorni civili, i premi effettivi per l’assicurazione obbligatoria delle cure medico-sanitarie dell’anno corrente o di quello successivo per le
-persone che hanno diritto a una riduzione dei premi.180
-6 Gli articoli 106b–106e sono applicabili per analogia.181
-
-II. Vigilanza della Confederazione
-Art. 55182
-
-Ufficio federale delle assicurazioni sociali
-
-La vigilanza di cui all’articolo 28 LPC è esercitata dall’Ufficio federale. Esso sorveglia l’applicazione uniforme delle prescrizioni legali e può, a tale scopo e con riserva
-della giurisprudenza, dare agli organi di esecuzione le istruzioni necessarie per
-l’applicazione delle disposizioni in generale e in casi particolari.
-
-177
-
-178
-179
-180
-181
-182
-
-28
-
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-RS 832.102
-Introdotto dal n. II 1 dell’O del 22 giu. 2011 (RU 2011 3527). Nuovo testo giusta il n. I
-dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6341).
-Introdotto dal n. I dell’O del 29 gen. 2020, in vigore dal 1° lug. 2020 (RU 2020 599).
-Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6341).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
-
-831.301
-
-Art. 56183
-Art. 57
-
-Approvazione delle prescrizioni
-
-1 Le disposizioni d’esecuzione cantonali secondo l’articolo 29 capoverso 1 LPC
-
-devono essere sottoposte all’approvazione della Cancelleria federale.184
-2 Le istituzioni di utilità pubblica sottopongono i propri principi all’approvazione
-dell’Ufficio federale.185
-3 L’Ufficio federale va informato di tutte le altre prescrizioni riguardanti le presta-
-
-zioni complementari, in specie delle istruzioni e direttive, come pure degli accordi ai
-termini dell’articolo 53 capoverso 3.
-
-Capo quarto: Disposizioni finali e transitorie
-Art. 58186
-
-Disposizioni transitorie
-
-1 La quota a carico della Confederazione per il 2008 è calcolata sulla base dei casi
-
-correnti del versamento principale del mese di dicembre dello stesso anno.
-2 Il numero di casi da considerare nella fissazione dell’importo forfettario per il 2008
-
-è stabilito sulla base dei casi correnti del versamento principale del mese di dicembre dello stesso anno.
-Art. 59
-
-Entrata in vigore ed esecuzione
-
-1 La presente ordinanza entra in vigore il 1° gennaio 1971. Alla medesima data, è
-
-abrogata l’ordinanza del 6 dicembre 1965187 concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
-2 Il Dipartimento è incaricato della esecuzione.
-
-183
-184
-
-Abrogato dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4369).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-185 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-186 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-187 [RU 1965 1041, 1969 81 n. II lett. B n. 6, 1969 135 n. V lett. a]
-
-29
-
-831.301
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Disposizioni finali della modifica del 12 giugno 1989188
 a. Applicazione del nuovo articolo 17a (rinuncia alla sostanza)
-1 Le parti della sostanza alle quali si ha rinunciato prima dell’entrata in vigore
 
-dell’articolo 17a, sono sottoposte alla riduzione annua solo dal 1° gennaio 1990.
-2 ...189
+<sup>1</sup> Le parti della sostanza alle quali si ha rinunciato prima dell’entrata in vigore dell’articolo 17*a*, sono sottoposte alla riduzione annua solo dal 1° gennaio 1990.
 
-b. ...190
+<sup>2</sup> ...[^211]
 
-Disposizione finale della modifica del 29 novembre 1995191
-In caso di rendita di vecchiaia per coniugi in corso conformemente alle disposizioni
-transitorie della decima revisione dell’AVS192, ogni coniuge ha un diritto proprio a
-prestazioni complementari in caso di separazione.
+b. ...*[^212]*
 
-Disposizioni finali della modifica del 26 novembre 1997193
+# Disposizione finale della modifica del 29 novembre 1995[^213]
+
+In caso di rendita di vecchiaia per coniugi in corso conformemente alle disposizioni transitorie della decima revisione dell’AVS[^214], ogni coniuge ha un diritto proprio a prestazioni complementari in caso di separazione.
+
+# Disposizioni finali della modifica del 26 novembre 1997[^215]
+
 a. Modifica dell’articolo 1a OPC-AVS/AI
-1 La prestazione complementare annua spettante a coppie che, nel mese che precede
-l’entrata in vigore della 3a revisione PC, hanno diritto a una prestazione comple-
 
-mentare versata mensilmente, calcolata secondo l’ex articolo 1a capoverso 3 OPC, è
-calcolata secondo il nuovo diritto dall’entrata in vigore della 3a revisione PC.
-2 Per le coppie ai sensi del capoverso 1, la limitazione prevista dall’articolo 3a
-capoverso 3 LPC non è applicabile al coniuge che vive in un ospizio o in un ospedale. In compenso, la prestazione complementare annua di detto coniuge è sottoposta
-ai limiti previsti nell’articolo 3a capoverso 2 LPC.
+<sup>1</sup> La prestazione complementare annua spettante a coppie che, nel mese che precede l’entrata in vigore della 3<sup>a</sup> revisione PC, hanno diritto a una prestazione complementare versata mensilmente, calcolata secondo l’ex articolo 1*a* capoverso 3 OPC, è calcolata secondo il nuovo diritto dall’entrata in vigore della 3<sup>a</sup> revisione PC.
 
-b. ...194
+<sup>2</sup> Per le coppie ai sensi del capoverso 1, la limitazione prevista dall’articolo 3*a* capoverso 3 LPC non è applicabile al coniuge che vive in un ospizio o in un ospedale. In compenso, la prestazione complementare annua di detto coniuge è sottoposta ai limiti previsti nell’articolo 3*a* capoverso 2 LPC.
 
-Disposizione finale della modifica del 28 settembre 2007195
-1 La prestazione complementare annua di un figlio che dà diritto ad una rendita per
+b. ...*[^216]*
 
-figli dell’AI e che al 31 dicembre 2007 convive con un genitore separato o divorziato che al 1° gennaio 2008, a causa della soppressione della rendita completiva in
-corso dell’AI, perde il diritto alla prestazione complementare (art. 4 cpv. 2 LPC) è
-188
-189
-190
-191
-192
-193
-194
-195
+# Disposizione finale della modifica del 28 settembre 2007[^217]
 
-30
+<sup>1</sup> La prestazione complementare annua di un figlio che dà diritto ad una rendita per figli dell’AI e che al 31 dicembre 2007 convive con un genitore separato o divorziato che al 1° gennaio 2008, a causa della soppressione della rendita completiva in corso dell’AI, perde il diritto alla prestazione complementare (art. 4 cpv. 2 LPC) è calcolata sulla base delle spese riconosciute e dei redditi determinanti del figlio e del genitore con cui convive.
 
-RU 1989 1238
-Abrogato dal n. IV 46 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Abrogata dal n. IV 46 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-RU 1996 695
-RU 1996 2466
-RU 1997 296. L’art. 2 ha attualmente un nuovo testo.
-Abrogata dal n. IV 46 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-RU 2007 6037
+<sup>2</sup> Il calcolo di cui al capoverso 1 non è applicabile, se:
 
-Prestazioni complementari all’assicurazione per la vecchiaia, i superstiti
-e l’invalidità. O
+- a. il figlio non convive più con il genitore;
+- b. i genitori separati tornano a convivere o il genitore con cui convive il figlio si risposa.
 
-831.301
+<sup>3</sup> La competenza di stabilire e versare la prestazione complementare spetta al Cantone che fino al 31 dicembre 2007 versava la prestazione complementare al genitore che ha perso il diritto alla medesima in seguito alla 5a revisione dell’AI. In caso di cambiamento del Cantone di domicilio sono applicabili le norme generali in materia di competenza.
 
-calcolata sulla base delle spese riconosciute e dei redditi determinanti del figlio e del
-genitore con cui convive.
-2 Il calcolo di cui al capoverso 1 non è applicabile, se:
+# Disposizione finale della modifica del 29 gennaio 2020[^218]
 
-a.
+Gli assicuratori sono tenuti a notificare i dati secondo l’articolo 54*a* capoverso 5<sup>bis</sup> soltanto dal 1° novembre 2020.
 
-il figlio non convive più con il genitore;
-
-b.
-
-i genitori separati tornano a convivere o il genitore con cui convive il figlio
-si risposa.
-
-3 La competenza di stabilire e versare la prestazione complementare spetta al Cantone che fino al 31 dicembre 2007 versava la prestazione complementare al genitore
-che ha perso il diritto alla medesima in seguito alla 5a revisione dell’AI. In caso di
-cambiamento del Cantone di domicilio sono applicabili le norme generali in materia
-di competenza.
-
-Disposizione finale della modifica del 29 gennaio 2020196
-Gli assicuratori sono tenuti a notificare i dati secondo l’articolo 54a capoverso 5bis
-soltanto dal 1° novembre 2020.
-
-196
-
-RU 2020 599
-
-31
-
-831.301
-
-32
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+[^1]: Nuovo testo del tit. abbreviato giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4385).
+[^2]: Nuovo tit. giusta il n. V dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338). Secondo la medesima disp. i titoli marginali sono stati accentrati.
+[^3]: RS 830.1
+[^4]: RS 831.30
+[^5]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^6]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^7]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^8]: Introdotto dal il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^9]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^10]: Introdotto dal n. I dell’O del 21 ott. 1981 (RU 1981 1696). Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^11]: RS 831.101
+[^12]: RS 831.10
+[^13]: Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 2961). Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^14]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^15]: Originario art. 1.
+[^16]: RS 831.10
+[^17]: Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^18]: Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^19]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
+[^20]: Nuovo testo giusta il n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 1238).
+[^21]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^22]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^23]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^24]: Originario art. 1c. Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^25]: Nuova espressione giusta il n. I cpv. 1 dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599). Di detta mod. è tenuto conto in tutto il presente testo.
+[^26]: Originario art. 4. Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 695).
+[^27]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^28]: Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987 (RU 1986 1204).
+[^29]: Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^30]: Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^31]: Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2174).
+[^32]: Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2174).
+[^33]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^34]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^35]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^36]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^37]: RS 831.101
+[^38]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^39]: Abrogato dal n. I dell’O del 21 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2119).
+[^40]: Introdotto dal n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987 (RU 1986 1204).
+[^41]: Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2119).
+[^42]: Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^43]: Introdotto dal n. I dell’O del 7 dic. 1987, in vigore dal 1° gen. 1988 (RU 1987 1797). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^44]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^45]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3877).
+[^46]: Nuovo testo giusta il n. I 2 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^47]: RS 831.20
+[^48]: RS 831.26
+[^49]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^50]: Introdotto dal n. I dell’O del 7 dic. 1987 (RU 1987 1797). Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^51]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^52]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^53]: Introdotto dal n. I dell’O del 29 nov. 1995 RU 1996 695). Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^54]: RS 831.10
+[^55]: Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 2961). Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^56]: Introdotto dal n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2582).
+[^57]: Nuova espressione giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599). Di detta mod. è tenuto conto in tutto il presente testo.
+[^58]: Introdotto dall’all. n. 1 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^59]: RS 831.40
+[^60]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^61]: Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2119).
+[^62]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^63]: Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^64]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^65]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^66]: Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^67]: RS 220
+[^68]: Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^69]: Introdotto dal n. I 2 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^70]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^71]: RS 832.12
+[^72]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^73]: Introdotto dal il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^74]: Originario art. 17. Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2119).
+[^75]: Abrogati dal n. I dell’O del 16 set. 1998, con effetto dal 1° gen. 1999 (RU 1998 2582).
+[^76]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^77]: Introdotto dal n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2582).
+[^78]: Introdotto dal n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2582).
+[^79]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^80]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^81]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^82]: RS 211.223.13
+[^83]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^84]: Nuovo testo giusta il n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 1238).
+[^85]: Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^86]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^87]: Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 2961). Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^88]: Introdotto dal n. I dell’O del 21 mag. 2003 (RU 2003 3877). Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^89]: Nuovo testo giusta l’all. n. 1 dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^90]: Nuovo testo giusta l’all. n. 1 dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^91]: Originario n. III.
+[^92]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^93]: RS 831.101
+[^94]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^95]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^96]: Originario art. 21a. Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 695).
+[^97]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^98]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^99]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^100]: Nuovo testo giusta il n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994 (RU 1993 2928).
+[^101]: Introdotto dal n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 1238).
+[^102]: Introdotto dal n. II 1 dell’O del 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3527).
+[^103]: Introdotto dal n. I dell’O del 16 set. 1998 (RU 1998 2582). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003, con effetto dal 1° gen. 2003 (RU 2002 3726).
+[^104]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^105]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^106]: Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^107]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^108]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^109]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^110]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^111]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^112]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^113]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^114]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3726).
+[^115]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3726).
+[^116]: Introdotto dal n. I dell’O del 16 giu. 1986 (RU 1986 1204). Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^117]: Introdotto dal n. I dell’O del 7 dic. 1987, in vigore dal 1° gen. 1988 (RU 1987 1797).
+[^118]: Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^119]: RS 831.20
+[^120]: Nuovo testo giusta il n. I 2 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^121]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^122]: Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 2961). Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^123]: Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^124]: Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^125]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^126]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^127]: Originario art. 27a. Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^128]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2908).
+[^129]: RS 831.101
+[^130]: Originario art. 27b. Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2908).
+[^131]: RS 831.101
+[^132]: Originario art. 27c. Introdotto dall’all. n. 1 dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^133]: RS 831.20
+[^134]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^135]: Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^136]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^137]: Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3726).
+[^138]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^139]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
+[^140]: Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^141]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^142]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 695).
+[^143]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^144]: Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^145]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^146]: RS 831.101
+[^147]: Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^148]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^149]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^150]: Nuovo testo giusta il n. II 93 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^151]: Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^152]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^153]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4683).
+[^154]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4683).
+[^155]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^156]: Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^157]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^158]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^159]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^160]: Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^161]: Nuovo testo giusta il n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994 (RU 1993 2928).
+[^162]: Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^163]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4683).
+[^164]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^165]: RS 616.1
+[^166]: Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^167]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4683).
+[^168]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4683).
+[^169]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4683).
+[^170]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^171]: RS 616.1
+[^172]: Introdotto dal n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^173]: Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^174]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4617).
+[^175]: Nuovo testo giusta il n. V dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^176]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5637).
+[^177]: Ora: art. 17 cpv. 1 LPC.
+[^178]: Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987 (RU 1986 1204).
+[^179]: Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^180]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^181]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^182]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^183]: Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987 (RU 1986 1204).
+[^184]: Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987 (RU 1986 1204).
+[^185]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^186]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^187]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^188]: Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^189]: Introdotta dal n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^190]: Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987 (RU 1986 1204).
+[^191]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^192]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
+[^193]: Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
+[^194]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
+[^195]: Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
+[^196]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^197]: Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^198]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^199]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^200]: RS 832.102
+[^201]: Introdotto dal n. II 1 dell’O del 22 giu. 2011 (RU 2011 3527). Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6341).
+[^202]: Introdotto dal n. I dell’O del 29 gen. 2020, in vigore dal 1° lug. 2020 (RU 2020 599). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^203]: Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6341).
+[^204]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^205]: Abrogato dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4369).
+[^206]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^207]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^208]: Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^209]: [RU 1965 1041, 1969 81 n. II lett. B n. 6, 1969 135 n. V lett. a]
+[^210]: RU 1989 1238
+[^211]: Abrogato dal n. IV 46 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^212]: Abrogata dal n. IV 46 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^213]: RU 1996 695
+[^214]: RU 1996 2466
+[^215]: RU 1997 296. L’art. 2 ha attualmente un nuovo testo.
+[^216]: Abrogata dal n. IV 46 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^217]: RU 2007 6037
+[^218]: RU 2020 599
