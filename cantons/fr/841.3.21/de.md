@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.21"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2020-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.21/versions/6578/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.21/versions/6727/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6421"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den E
 
 (ELKVF)
 
-vom 06.09.2010 (Fassung in Kraft getreten am 01.09.2020)
+vom 06.09.2010 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -199,7 +199,7 @@ beschliesst:
 
 ###### Art. 20a Schutzmasken
 
-<sup>1</sup> Auf Gesuch hin können die Bezügerinnen und Bezüger von Ergänzungsleistungen für das Jahr 2020 einen Betrag von 30 Franken als Beteiligung an die Kosten von Schutzmasken gegen das Coronavirus erhalten.
+<sup>1</sup> Auf Gesuch hin können die Bezügerinnen und Bezüger von Ergänzungsleistungen für das Jahr 2021 einen Betrag von 30 Franken als Beteiligung an den Kosten von Schutzmasken gegen das Coronavirus erhalten.
 
 <sup>2</sup> Das Gesuch muss schriftlich bei der kantonalen Ausgleichskasse eingereicht werden.
 
@@ -227,6 +227,7 @@ beschliesst:
 | 02.07.2012 | Art. 13 | geändert | 01.07.2012 | 2012_059 |
 | 01.09.2020 | Abschnitt 3a | eingefügt | 01.09.2020 | 2020_104 |
 | 01.09.2020 | Art. 20a | eingefügt | 01.09.2020 | 2020_104 |
+| 19.01.2021 | Art. 20a Abs. 1 | geändert | 01.01.2021 | 2021_007 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -237,3 +238,4 @@ beschliesst:
 | Art. 13 | geändert | 02.07.2012 | 01.07.2012 | 2012_059 |
 | Abschnitt 3a | eingefügt | 01.09.2020 | 01.09.2020 | 2020_104 |
 | Art. 20a | eingefügt | 01.09.2020 | 01.09.2020 | 2020_104 |
+| Art. 20a Abs. 1 | geändert | 19.01.2021 | 01.01.2021 | 2021_007 |
