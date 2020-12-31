@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2020-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2564/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EGStPO)
 
-vom 11.02.2009 (Stand 01.03.2020)
+vom 11.02.2009 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -98,7 +98,7 @@ verordnet:
 - b) die Übertragung eines Falles an einen Staatsanwalt oder einen Substitut seines Amtes;
 - c) den Entzug eines Falles bei einem Staatsanwalt oder einem Substitut seines Amtes, um diesen selber zu behandeln oder einem anderen Staatsanwalt oder Substitut seines Amtes zu übertragen.
 
-<sup>2</sup> Er ist für die Aufsicht über die Staatsanwälte, die Substitute, die Sachbearbeiter und das administrative Personal seines Amtes verantwortlich.
+<sup>2</sup> … \*
 
 <sup>3</sup> Das regionale Amt befasst sich mit Angelegenheiten, die nicht der Zuständigkeit des zentralen Amtes unterliegen.
 
@@ -299,13 +299,17 @@ verordnet:
 
 ###### Art. 31 c) Ersatzmassnahmen
 
-<sup>1</sup> Wenn das Gericht eine Ersatzmassnahme anstelle der Haft anordnet, bestimmt es:
+<sup>1</sup> Die Dienststelle ist die Vollstreckungsbehörde für die vom Gericht angeordneten Ersatzmassnahmen. \*
 
-- a) den Polizeiposten des Kreises, in dem der Betroffene wohnt oder sich aufhält, wenn der Beschuldigte regelmässig bei einer Amtsstelle zu erscheinen hat;
-- b) den zuständigen Arzt, nachdem dieser eingewilligt hat, wenn der Beschuldigte sich einer ärztlichen Behandlung zu unterziehen hat;
-- c) den zuständigen Dienst oder die zuständige Institution mittels einer mindestens fünf Tage vor der Behandlung erteilten Vorinformation, wenn der Beschuldigte sich einer Kontrolle zu unterziehen hat.
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>2</sup> Im Widersetzungsfall ist das Gericht unverzüglich zu informieren.
+<sup>1<sup>bis</sup></sup> Vorbehalten bleiben die in Artikel 237 Absatz 2 Buchstaben a und b der Schweizerischen Strafprozessordnung vorgesehenen Ersatzmassnahmen, deren Vollstreckung durch die Verfahrensleitung gewährleistet wird. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Bestimmungen über den Straf- und Massnahmenvollzug gelten sinngemäss für Personen, die Ersatzmassnahmen unterworfen sind, die von der Dienststelle vollstreckt werden. \*
 
 ###### Art. 32 Aussergewöhnliche Todesfälle
 
@@ -481,6 +485,14 @@ CSW BO/Abl. 13/2009, 26/2010
 | 11.11.2016 | 01.01.2018 | Art. 34a | eingefügt | BO/Abl. 49/2016, 49/2017 |
 | 09.05.2019 | 01.03.2020 | Art. 23 Abs. 2 | geändert | RO/AGS 2019-077, 2019-078 |
 | 09.05.2019 | 01.03.2020 | Art. 23 Abs. 4 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.01.2021 | Art. 8 Abs. 2 | aufgehoben | RO/AGS 2020-054 |
+| 09.09.2020 | 01.01.2021 | Art. 31 Abs. 1 | geändert | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 Abs. 1, a) | aufgehoben | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 Abs. 1, b) | aufgehoben | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 Abs. 1, c) | aufgehoben | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 Abs. 2 | aufgehoben | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 Abs. 3 | eingefügt | RO/AGS 2020-082, 2020-083 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -489,6 +501,7 @@ CSW BO/Abl. 13/2009, 26/2010
 | Erlass | 11.02.2009 | 01.01.2011 | Erstfassung | BO/Abl. 13/2009, 26/2010 |
 | Art. 2 Abs. 1 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
 | Art. 2 Abs. 2 | 13.09.2012 | 01.01.2013 | aufgehoben | BO/Abl. 39/2012, 52/2012 |
+| Art. 8 Abs. 2 | 09.05.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
 | Titel 2.3 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
 | Art. 11 | 13.09.2012 | 01.01.2013 | totalrevidiert | BO/Abl. 39/2012, 52/2012 |
 | Art. 23 Abs. 2 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
@@ -500,6 +513,13 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 29 Abs. 3 | 12.05.2016 | 01.01.2018 | eingefügt | BO/Abl. 24/2016, 40/2017 |
 | Art. 29 Abs. 4 | 12.05.2016 | 01.01.2018 | eingefügt | BO/Abl. 24/2016, 40/2017 |
 | Art. 30 Abs. 1 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
+| Art. 31 Abs. 1 | 09.09.2020 | 01.01.2021 | geändert | RO/AGS 2020-082, 2020-083 |
+| Art. 31 Abs. 1, a) | 09.09.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-082, 2020-083 |
+| Art. 31 Abs. 1, b) | 09.09.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-082, 2020-083 |
+| Art. 31 Abs. 1, c) | 09.09.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-082, 2020-083 |
+| Art. 31 Abs. 1<sup>bis</sup> | 09.09.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-082, 2020-083 |
+| Art. 31 Abs. 2 | 09.09.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-082, 2020-083 |
+| Art. 31 Abs. 3 | 09.09.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-082, 2020-083 |
 | Art. 34a | 11.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 49/2017 |
 | Art. 38 Abs. 2 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 Abs. 2, a) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |

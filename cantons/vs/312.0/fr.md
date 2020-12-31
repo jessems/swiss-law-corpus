@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "fr"
-version: "2020-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2564/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code de procédure pénale suisse
 
 (LACPP)
 
-du 11.02.2009 (état 01.03.2020)
+du 11.02.2009 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -98,7 +98,7 @@ ordonne:
 - b) saisir un procureur ou un substitut de son office d'une cause;
 - c) dessaisir un procureur ou un substitut de son office d'une cause pour s'en charger lui-même, ou la confier à un procureur ou un substitut de son office.
 
-<sup>2</sup> Il est responsable de la surveillance des procureurs, des substituts, des collaborateurs spécialisés et du personnel administratif de son office.
+<sup>2</sup> … \*
 
 <sup>3</sup> L'office régional connaît des affaires qui ne relèvent pas de la compétence de l'office central.
 
@@ -299,13 +299,17 @@ ordonne:
 
 ###### Art. 31 c) Mesures de substitution
 
-<sup>1</sup> Lorsque le tribunal ordonne une mesure de substitution à la détention impliquant:
+<sup>1</sup> Le service est l’autorité d’exécution des mesures de substitution ordonnées par le tribunal. \*
 
-- a) l'obligation de se présenter régulièrement à un service administratif, il désigne le poste de police de l'arrondissement du domicile ou du lieu de séjour de l'intéressé;
-- b) l'obligation de se soumettre à un traitement médical, il désigne le médecin compétent pour y procéder après avoir requis son consentement;
-- c) l'obligation de se soumettre à un contrôle, il désigne le service ou l'institution compétents pour y procéder moyennant une information préalable donnée cinq jours au moins avant le suivi.
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>2</sup> En cas d'insoumission, le tribunal doit être informé sans délai.
+<sup>1<sup>bis</sup></sup> Sont réservées les mesures de substitution prévues à l’article 237 alinéa 2 lettres a et b du Code de procédure pénale suisse dont la direction de la procédure assure l’exécution. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Les dispositions régissant l’exécution des peines et mesures s’appliquent par analogie aux personnes soumises à des mesures de substitution exécutées par le service. \*
 
 ###### Art. 32 Morts suspectes
 
@@ -481,6 +485,14 @@ RCV BO/Abl. 13/2009, 26/2010
 | 11.11.2016 | 01.01.2018 | Art. 34a | introduit | BO/Abl. 49/2016, 49/2017 |
 | 09.05.2019 | 01.03.2020 | Art. 23 al. 2 | modifié | RO/AGS 2019-077, 2019-078 |
 | 09.05.2019 | 01.03.2020 | Art. 23 al. 4 | modifié | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.01.2021 | Art. 8 al. 2 | abrogé | RO/AGS 2020-054 |
+| 09.09.2020 | 01.01.2021 | Art. 31 al. 1 | modifié | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 al. 1, a) | abrogé | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 al. 1, b) | abrogé | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 al. 1, c) | abrogé | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 al. 1<sup>bis</sup> | introduit | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 al. 2 | abrogé | RO/AGS 2020-082, 2020-083 |
+| 09.09.2020 | 01.01.2021 | Art. 31 al. 3 | introduit | RO/AGS 2020-082, 2020-083 |
 
 # Tableau des modifications par disposition
 
@@ -489,6 +501,7 @@ RCV BO/Abl. 13/2009, 26/2010
 | Acte législatif | 11.02.2009 | 01.01.2011 | première version | BO/Abl. 13/2009, 26/2010 |
 | Art. 2 al. 1 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 2 al. 2 | 13.09.2012 | 01.01.2013 | abrogé | BO/Abl. 39/2012, 52/2012 |
+| Art. 8 al. 2 | 09.05.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
 | Titre 2.3 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 11 | 13.09.2012 | 01.01.2013 | révisé totalement | BO/Abl. 39/2012, 52/2012 |
 | Art. 23 al. 2 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
@@ -500,6 +513,13 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 29 al. 3 | 12.05.2016 | 01.01.2018 | introduit | BO/Abl. 24/2016, 40/2017 |
 | Art. 29 al. 4 | 12.05.2016 | 01.01.2018 | introduit | BO/Abl. 24/2016, 40/2017 |
 | Art. 30 al. 1 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
+| Art. 31 al. 1 | 09.09.2020 | 01.01.2021 | modifié | RO/AGS 2020-082, 2020-083 |
+| Art. 31 al. 1, a) | 09.09.2020 | 01.01.2021 | abrogé | RO/AGS 2020-082, 2020-083 |
+| Art. 31 al. 1, b) | 09.09.2020 | 01.01.2021 | abrogé | RO/AGS 2020-082, 2020-083 |
+| Art. 31 al. 1, c) | 09.09.2020 | 01.01.2021 | abrogé | RO/AGS 2020-082, 2020-083 |
+| Art. 31 al. 1<sup>bis</sup> | 09.09.2020 | 01.01.2021 | introduit | RO/AGS 2020-082, 2020-083 |
+| Art. 31 al. 2 | 09.09.2020 | 01.01.2021 | abrogé | RO/AGS 2020-082, 2020-083 |
+| Art. 31 al. 3 | 09.09.2020 | 01.01.2021 | introduit | RO/AGS 2020-082, 2020-083 |
 | Art. 34a | 11.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 49/2017 |
 | Art. 38 al. 2 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 al. 2, a) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
