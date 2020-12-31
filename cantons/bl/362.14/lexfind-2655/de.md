@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/189266/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Finanzierung von Pflegeleistungen
-Vom 22. Februar 2011 (Stand 1. Januar 2020)
+Vom 22. Februar 2011 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kanton Basel-Landschaft,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom
@@ -64,6 +64,14 @@ des Krankenversicherers und der versicherten Person. *
 Der Pflegebedarf sowie die benötigten Produkte der Mittel- und Gegenständeliste sind vorgängig durch das Amt für Gesundheit überprüfen zu lassen. *
 4
 …*
+§ 1ter *
+Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen
+1
+Für die Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen sind die Instrumente BESA LK 2010 und RAI/RUG CH-Index 2016 zugelassen.
+2
+Ohne zugelassenes Bedarfsermittlungsinstrument besteht kein Anspruch
+auf eine Finanzierung der Pflegeleistungen durch die Gemeinde oder den
+Kanton. Die ungedeckten Kosten dürfen nicht der versicherten Person in Rechnung gestellt werden.
 § 1a *
 Anrechenbare Normkosten für ambulante Pflegeleistungen
 1
@@ -808,6 +816,16 @@ geändert
 
 GS 2019.062
 
+17.11.2020
+
+01.01.2021
+
+§ 1ter
+
+eingefügt
+
+GS 2020.091
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -1343,6 +1361,16 @@ GS 2019.013
 aufgehoben
 
 GS 2018.020
+
+§ 1ter
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.091
 
 § 1a
 
