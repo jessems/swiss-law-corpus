@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "935.31"
 title: "LOI sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/195082/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/209775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32165"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2020 (Actuelle)
-Document généré le : 27.01.2021
+Entrée en vigueur dès le 01.01.2021 (Actuelle)
+Document généré le : 14.10.2021
 
 LOI
 sur les auberges et les débits de boissons
@@ -962,17 +962,13 @@ night-clubs, qui ne sont accessibles que dès 18 ans révolus.
 
 Art. 52
 
-Jeux de hasard et autres jeux
+Jeux de hasard et autres jeux 4
 
-1 Les jeux de hasard, à l'exclusion des jeux de loterie exploités dans un but d'utilité publique ou de
+1 Les dispositions légales fédérales en matière de jeux d'argent sont également applicables aux
 
-bienfaisance, sont interdits dans tous les établissements. Les dispositions concernant les casinos[G]
-sont réservées.
+établissements soumis à la présente loi.
+
 2 Les autres jeux ne sont autorisés que pour autant que l'enjeu soit minime au sens du règlement.
-
-[G] Loi du 30.01.2001 d'application de la loi fédérale du 18.12.1998 sur les jeux de hasard et les
-
-maisons de jeu (BLV 935.51)
 
 Art. 52a
 
@@ -1012,8 +1008,10 @@ armes les objets que les personnes fouillées lui auront spontanément remis pou
 Les titulaires de la licence doivent veiller au respect de ceux-ci dans l'établissement et à ses abords
 immédiats.
 
+4
 2
 
+Modifié par la loi du 26.01.2021 entrée en vigueur le 01.01.2021
 Modifié par la loi du 13.01.2015 entrée en vigueur le 01.07.2015
 
 14
@@ -1048,8 +1046,8 @@ Force exécutoire des décisions de taxation 1
 1 Les décisions relatives aux taxes, émoluments et contributions qui n'ont pas fait l'objet d'un recours,
 
 de même que les décisions cantonales de dernière instance ont force exécutoire au sens de l'article 80
-de la loi fédérale sur la poursuite pour dettes et la faillite [H] .
-[H] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+de la loi fédérale sur la poursuite pour dettes et la faillite [G] .
+[G] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 53d
 
@@ -1470,11 +1468,11 @@ lorsqu'il est saisi d'un recours.
 
 les contraventions aux décisions prises et aux ordres donnés par les autorités compétentes en
 application de la présente loi ou de ses règlements d'exécution, sont punies de l'amende jusqu'à vingt
-mille francs, conformément à la loi sur les contraventions [I] .
+mille francs, conformément à la loi sur les contraventions [H] .
 [C] Règlement du 09.12.2009 d'exécution de la loi du 26.03.2002 sur les auberges et les débits de
 
 boissons ( BLV 935.31.1)
-[I] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[H] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Titre XIII
 
