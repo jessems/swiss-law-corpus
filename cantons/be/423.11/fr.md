@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.11"
 title: "Kantonales Kulturförderungsgesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/117774/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21405"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l’encouragement des activités culturelles (LEAC)
-du 12.06.2012 (état au 01.01.2013)
+du 12.06.2012 (état au 01.01.2021)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 48 de la Constitution cantonale 1),
@@ -78,16 +78,14 @@ Art. 4
 Tâches du canton
 1
 Le canton soutient les acteurs et les actrices culturels ainsi que les institutions
-et les organisations culturelles au moyen de subventions et par d’autres
-mesures appropriées.
+et les organisations culturelles au moyen de subventions et par d’autres mesures appropriées.
 2
 
 Il peut participer à des institutions et à des organisations culturelles ou en
 créer.
 3
 
-Il veille à préserver l’héritage culturel conformément aux dispositions de la
-législation spéciale.
+Il veille à préserver l’héritage culturel conformément aux dispositions de la législation spéciale.
 4
 
 Il peut assumer d’autres tâches dans le domaine de la culture.
@@ -95,9 +93,7 @@ Il peut assumer d’autres tâches dans le domaine de la culture.
 Art. 5
 Principes
 1
-Le canton encourage la culture sous toutes ses formes d’expression,
-notamment la littérature, la musique, le théâtre, la danse, les arts visuels, la
-photographie, le cinéma, les arts appliqués et le design ainsi que l’architecture.
+Le canton encourage la culture sous toutes ses formes d’expression, notamment la littérature, la musique, le théâtre, la danse, les arts visuels, la photographie, le cinéma, les arts appliqués et le design ainsi que l’architecture.
 2
 
 Il soutient en particulier
@@ -156,8 +152,7 @@ l’importance et le rayonnement,
 l’originalité et le particularisme,
 le professionnalisme.
 4
-Il subventionne les offres de médiation culturelle en tenant compte
-notamment de
+Il subventionne les offres de médiation culturelle en tenant compte notamment de
 a
 b
 c
@@ -169,8 +164,7 @@ la contribution à l’offre de formation.
 Art. 8
 Droit aux prestations cantonales
 1
-La présente loi ne confère aucun droit à des subventions ou à d’autres
-mesures de la part du canton.
+La présente loi ne confère aucun droit à des subventions ou à d’autres mesures de la part du canton.
 2
 
 Les subventions visées aux articles 17 et 18 sont réservées.
@@ -179,8 +173,7 @@ Art. 9
 Collaboration
 1
 Pour l’exécution de ses tâches, le canton collabore avec la Confédération,
-d’autres cantons, d’autres organisations publiques ou privées et des
-particuliers.
+d’autres cantons, d’autres organisations publiques ou privées et des particuliers.
 Art. 10
 Stratégie culturelle
 1
@@ -233,8 +226,7 @@ Art. 13
 Conditions générales
 1
 En règle générale, le canton n’alloue des subventions qu’en cas de besoin de
-financement avéré et que si le ou la bénéficiaire fournit une contribution
-personnelle raisonnable.
+financement avéré et que si le ou la bénéficiaire fournit une contribution personnelle raisonnable.
 Art. 14
 Participation de tiers
 1
@@ -251,14 +243,10 @@ c
 d
 e
 
-pour l’encouragement à caractère individuel d’acteurs et d’actrices
-culturels;
+pour l’encouragement à caractère individuel d’acteurs et d’actrices culturels;
 pour des organisations culturelles ayant une portée suprarégionale;
-pour des investissements entrepris par des institutions ou des
-organisations culturelles dont le financement est assuré par le canton
-indépendamment de la participation des communes;
-pour des projets particuliers d’importance et de rayonnement
-internationaux;
+pour des investissements entrepris par des institutions ou des organisations culturelles dont le financement est assuré par le canton indépendamment de la participation des communes;
+pour des projets particuliers d’importance et de rayonnement internationaux;
 dans d’autres cas si cela permet de soutenir de manière particulièrement
 efficace les objectifs de l’encouragement des activités culturelles ou la
 stratégie culturelle du Conseil-exécutif.
@@ -280,43 +268,36 @@ lorsque la présente loi le prévoit.
 
 Dans d’autres cas motivés, il peut allouer des subventions sur la base de
 contrats de prestations de droit public, en particulier si le ou la bénéficiaire est
-tenue de fournir une contribution particulière ou si le financement est
-également assuré par d’autres organismes.
+tenue de fournir une contribution particulière ou si le financement est également assuré par d’autres organismes.
 Art. 16
 Droit supplétif
 1
-En l’absence de dispositions particulières dans la présente loi, les
-subventions sont régies par la législation sur les subventions cantonales.
+En l’absence de dispositions particulières dans la présente loi, les subventions sont régies par la législation sur les subventions cantonales.
 
 3.2 Subventions d’exploitation à des institutions culturelles importantes
 3.2.1 Institutions culturelles d’importance nationale
 Art. 17
 1
 Le canton verse des subventions d’exploitation aux institutions culturelles
-d’importance au moins nationale et dotées d’une offre unique en Suisse,
-indépendamment d’une participation financière des communes.
+d’importance au moins nationale et dotées d’une offre unique en Suisse, indépendamment d’une participation financière des communes.
 2
 
 Le Conseil-exécutif désigne les institutions culturelles. Auparavant, il consulte
-les institutions culturelles et les communes ainsi que les organisations
-régionales les représentant.
+les institutions culturelles et les communes ainsi que les organisations régionales les représentant.
 
 3.2.2 Institutions culturelles d’importance régionale
 Art. 18
 Principe
 1
-Le canton et les communes versent conjointement des subventions
-d’exploitation à des institutions culturelles d’importance au moins régionale.
+Le canton et les communes versent conjointement des subventions d’exploitation à des institutions culturelles d’importance au moins régionale.
 2
 
 Le Conseil-exécutif désigne les institutions culturelles pour chaque région
-conformément à la législation sur les communes (conférences régionales).
-Auparavant, il consulte les institutions culturelles et les communes ainsi que les
+conformément à la législation sur les communes (conférences régionales). Auparavant, il consulte les institutions culturelles et les communes ainsi que les
 organisations régionales les représentant.
 3
 
-Toutes les communes de la région concernée sont tenues de verser des
-subventions aux institutions culturelles désignées par le Conseil-exécutif.
+Toutes les communes de la région concernée sont tenues de verser des subventions aux institutions culturelles désignées par le Conseil-exécutif.
 
 423.11
 
@@ -349,8 +330,7 @@ cent.
 3
 Dans des cas motivés et à titre exceptionnel, il est possible de déroger à la
 répartition des coûts définie aux alinéas 1 et 2 moyennant l’accord des organes
-compétents du canton, de la commune-siège et de l’organisation régionale
-représentant les communes.
+compétents du canton, de la commune-siège et de l’organisation régionale représentant les communes.
 Art. 20
 Subvention à l’organisation régionale
 1
@@ -363,8 +343,7 @@ La subvention est définie en fonction des besoins financiers des institutions
 culturelles de la région et de la répartition des coûts prévue à l’article 19.
 3
 
-Le Conseil-exécutif fixe dans un contrat de prestations conclu avec
-l’organisation régionale représentant les communes, en particulier
+Le Conseil-exécutif fixe dans un contrat de prestations conclu avec l’organisation régionale représentant les communes, en particulier
 a
 b
 c
@@ -374,8 +353,7 @@ l’offre culturelle devant être financée à l’aide de la subvention;
 les modalités du rapport devant être fourni par l’organisation régionale.
 4
 L’organisation régionale représentant les communes décide de l’allocation
-des fonds aux différentes institutions culturelles dans les limites des
-prescriptions figurant dans le contrat de prestations.
+des fonds aux différentes institutions culturelles dans les limites des prescriptions figurant dans le contrat de prestations.
 
 7
 
@@ -400,8 +378,7 @@ Art. 22
 Soutien conjoint par le canton et les communes
 1
 Les contrats de prestations réglant le soutien apporté conjointement par le
-canton et les communes aux institutions culturelles régissent aussi les
-subventions versées par chaque commune.
+canton et les communes aux institutions culturelles régissent aussi les subventions versées par chaque commune.
 2
 
 a
@@ -423,8 +400,7 @@ Art. 23
 Conférences régionales
 1
 Dans les cas où il existe une conférence régionale au sens des dispositions
-de la loi du 16 mars 1998 sur les communes (LCo) 1), l’assemblée régionale
-décide
+de la loi du 16 mars 1998 sur les communes (LCo) 1), l’assemblée régionale décide
 a
 b
 
@@ -492,9 +468,7 @@ suivant la décision.
 Cinq pour cent du corps électoral ou 20 pour cent des communes membres
 du syndicat peuvent exiger la résiliation d’un contrat de prestations conclu avec
 une institution culturelle par une initiative, dans la mesure où le contrat en
-question comporte une clause de résiliation. Les initiatives sont déposées
-auprès du syndicat dans les six mois à compter du début de la collecte des
-signatures.
+question comporte une clause de résiliation. Les initiatives sont déposées auprès du syndicat dans les six mois à compter du début de la collecte des signatures.
 3
 
 Le syndicat de communes soumet dans les six mois aux communes
@@ -512,8 +486,7 @@ Les communes membres du syndicat rendent leur décision dans les six mois.
 Art. 26
 Sous-régions
 1
-Le Conseil-exécutif peut diviser une région en plusieurs sous-régions pour
-assurer le soutien conjoint aux institutions culturelles au sens de l’article 18.
+Le Conseil-exécutif peut diviser une région en plusieurs sous-régions pour assurer le soutien conjoint aux institutions culturelles au sens de l’article 18.
 2
 
 Il définit les territoires des sous-régions. Certaines communes peuvent être
@@ -535,12 +508,10 @@ Art. 27
 Plusieurs communes-sièges
 1
 Sur proposition des communes concernées, le Conseil-exécutif peut désigner,
-pour une institution culturelle d’importance au moins régionale, deux
-communes ou plus assumant les tâches de commune-siège.
+pour une institution culturelle d’importance au moins régionale, deux communes ou plus assumant les tâches de commune-siège.
 2
 
-Les communes désignées assument conjointement les droits et les
-obligations de la commune-siège au sens de la présente loi.
+Les communes désignées assument conjointement les droits et les obligations de la commune-siège au sens de la présente loi.
 3
 
 Elles règlent leurs rapports internes.
@@ -550,8 +521,7 @@ Art. 28
 Distinctions
 1
 Le canton peut récompenser des prestations artistiques d’exception et des
-initiatives culturelles dignes d’attention par des prix et d’autres marques de
-reconnaissance.
+initiatives culturelles dignes d’attention par des prix et d’autres marques de reconnaissance.
 Art. 29
 Mandats, acquisition d’œuvres
 1
@@ -559,8 +529,7 @@ Le canton peut confier des mandats à des acteurs et des actrices culturels et
 acquérir des œuvres d’art.
 2
 
-Il peut attribuer des mandats de réalisation d’œuvres d’art dans l’espace
-public ou pour des bâtiments et des installations publics.
+Il peut attribuer des mandats de réalisation d’œuvres d’art dans l’espace public ou pour des bâtiments et des installations publics.
 
 423.11
 
@@ -590,8 +559,7 @@ Le canton peut déléguer à des tiers des tâches déterminées relevant de la
 présente loi.
 2
 
-Les personnes mandatées exécutent ces tâches conformément aux
-prescriptions de la présente loi.
+Les personnes mandatées exécutent ces tâches conformément aux prescriptions de la présente loi.
 Art. 32
 Compétences, contrat de prestations
 1
@@ -603,8 +571,7 @@ contrat de prestations avec les tiers mandatés.
 3
 
 Le contrat de prestations régit en particulier les tâches et les attributions des
-tiers mandatés, le financement de leur activité, l’établissement de rapports
-ainsi que les responsabilités.
+tiers mandatés, le financement de leur activité, l’établissement de rapports ainsi que les responsabilités.
 
 6 Financement
 Art. 33
@@ -612,12 +579,11 @@ Moyens
 1
 Les tâches du canton relevant de la présente loi sont financées
 a
-b
+b*
 
-au moyen des fonds publics généraux alloués par le budget pour
-l’encouragement des activités culturelles et
-par le Fonds de loterie conformément à la législation sur le Fonds de
-loterie et par le Fonds d’encouragement des activités culturelles.
+au moyen des fonds publics généraux alloués par le budget pour l’encouragement des activités culturelles et
+par le Fonds de loterie conformément à la législation sur les jeux d'argent
+et par le Fonds d’encouragement des activités culturelles.
 
 Art. 34
 Fonds d’encouragement des activités culturelles
@@ -632,10 +598,10 @@ des activités culturelles.
 
 Le Fonds d’encouragement des activités culturelles est alimenté par
 
-a
+a*
 
 des allocations du Fonds de loterie conformément à la législation sur les
-loteries et
+jeux d'argent et
 b
 des fonds publics généraux alloués par le budget pour l’encouragement
 des activités culturelles.
@@ -645,14 +611,13 @@ quelles ressources budgétaires seront affectées au Fonds d’encouragement
 des activités culturelles.
 4
 
-Les ressources du Fonds d’encouragement des activités culturelles sont
-affectées à des subventions et à d’autres mesures prévues par la présente loi,
+Les ressources du Fonds d’encouragement des activités culturelles sont affectées à des subventions et à d’autres mesures prévues par la présente loi,
 dans la mesure où il ne s’agit pas de subventions d’exploitation allouées à des
 institutions culturelles importantes.
 5
 
-La législation sur les loteries s’applique par analogie au paiement des
-intérêts, à la présentation des comptes et à la surveillance financière.
+La législation sur les jeux d'argent s’applique par analogie au paiement des
+intérêts, à la présentation des comptes et à la surveillance financière. *
 Art. 35
 Autorisation de dépenses
 1
@@ -660,15 +625,12 @@ Le Conseil-exécutif décide seul pour le canton des contrats de prestations
 suivants:
 a
 
-les contrats de prestations conclus avec les organisations régionales
-représentant les communes;
+les contrats de prestations conclus avec les organisations régionales représentant les communes;
 b
 les contrats de prestations qui concernent les subventions d’exploitation
 allouées aux institutions culturelles d’importance au moins nationale et
 c
-les contrats de prestations qui concernent le soutien apporté
-conjointement par le canton et les communes aux institutions culturelles
-d’importance au moins régionale.
+les contrats de prestations qui concernent le soutien apporté conjointement par le canton et les communes aux institutions culturelles d’importance au moins régionale.
 2
 Il décide des dépenses liées aux contrats de prestations en même temps qu’il
 statue sur ces contrats.
@@ -713,8 +675,7 @@ d’activité qui leur ont été attribués.
 Art. 38
 Dispositions d’exécution
 1
-Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution de la
-présente loi.
+Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution de la présente loi.
 2
 
 Il désigne par voie d’ordonnance
@@ -769,23 +730,19 @@ La procédure et les voies de droit sont régies par la loi du 23 mai 1989 sur l
 procédure et la juridiction administratives (LPJA)1).
 2
 
-Les dispositions dérogatoires de la loi du 16 septembre 1992 sur les
-subventions cantonales (LCSu)2) relatives aux voies de droit ne sont pas
-applicables.
+Les dispositions dérogatoires de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)2) relatives aux voies de droit ne sont pas applicables.
 
 8 Dispositions transitoires et dispositions finales
 Art. 40
 Subventions d’exploitation aux institutions culturelles
 1
-Les subventions d’exploitation allouées aux institutions culturelles
-d’importance au moins nationale et dotées d’une offre unique en Suisse (art.
-17) sont versées conformément aux dispositions de la présente loi à partir du
-1er janvier 2014.
+Les subventions d’exploitation allouées aux institutions culturelles d’importance au moins nationale et dotées d’une offre unique en Suisse (art. 17) sont
+versées conformément aux dispositions de la présente loi à partir du 1 er janvier
+2014.
 2
 
-Les subventions d’exploitation allouées aux institutions culturelles
-d’importance au moins régionale (art. 18) sont versées conformément aux
-dispositions de la présente loi à partir du 1er janvier 2017.
+Les subventions d’exploitation allouées aux institutions culturelles d’importance au moins régionale (art. 18) sont versées conformément aux dispositions
+de la présente loi à partir du 1er janvier 2017.
 3
 
 Le Conseil-exécutif peut décider que les subventions d’exploitation allouées
@@ -798,12 +755,16 @@ sous-région concernée en fait la demande et
 b
 si un règlement a été convenu avec les communes de la région ou de la
 sous-région qui, conformément à l’ancien droit, sont tenues de verser des
-subventions à des institutions culturelles d’une autre région ou sousrégion.
+subventions à des institutions culturelles d’une autre région ou sous-région.
 4
 Jusqu’à l’entrée en vigueur de la nouvelle réglementation prévue aux alinéas
 1 à 3, les subventions allouées à des institutions culturelles importantes sont
 régies par les contrats de subventionnement conformément à l’ancien droit.
+5
 
+En raison de la nouvelle réglementation régissant la participation du canton et
+des communes aux subventions d’exploitation versées aux institutions culturelles importantes, le remboursement des subventions allouées conformément
+à l’ancien droit ne peut pas être exigé.
 1)
 2)
 
@@ -814,12 +775,6 @@ RSB 641.1
 
 14
 
-5
-
-En raison de la nouvelle réglementation régissant la participation du canton et
-des communes aux subventions d’exploitation versées aux institutions
-culturelles importantes, le remboursement des subventions allouées
-conformément à l’ancien droit ne peut pas être exigé.
 Art. 41
 Organisation régionale représentant les communes
 1
@@ -830,8 +785,7 @@ qui, ensemble, constituent au moins la majorité de la population de la région
 concernée (art. 24).
 2
 
-Si aucune décision sur le règlement d’organisation n’intervient d’ici au 31
-décembre 2014, celui-ci sera arrêté par le Conseil-exécutif.
+Si aucune décision sur le règlement d’organisation n’intervient d’ici au 31 décembre 2014, celui-ci sera arrêté par le Conseil-exécutif.
 Art. 42
 
 Fonds pour les actions culturelles et financement spécial destiné
@@ -841,8 +795,7 @@ Le Fonds pour les actions culturelles et le financement spécial alloué aux
 commissions culturelles sont dissous à l’entrée en vigueur de la présente loi.
 2
 
-Le solde du fonds et du financement spécial est transféré dans le Fonds
-d’encouragement des activités culturelles.
+Le solde du fonds et du financement spécial est transféré dans le Fonds d’encouragement des activités culturelles.
 Art. 43
 Modification d’actes législatifs
 1
@@ -852,8 +805,7 @@ Les actes législatifs suivants sont modifiés:
 3.
 
 Loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
-minorité francophone du district bilingue de Bienne (loi sur le statut
-particulier, LStP)1):
+minorité francophone du district bilingue de Bienne (loi sur le statut particulier, LStP)1):
 Loi du 16 septembre 1992 sur les subventions cantonales (LCSu) 2):
 Loi du 4 mai 1993 sur les loteries (LLot)3):
 
@@ -863,29 +815,29 @@ Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
 1.
 2.
-1)
-2)
-3)
 
 loi du 11 février 1975 sur l’encouragement des activités culturelles (LEAC)
 (RSB 423.11),
 décret du 11 mars 1998 sur les commissions culturelles (DCC) (RSB
 423.411).
-RSB 102.1
-RSB 641.1
-RSB 935.52
-
-15
-
-423.11
 
 Art. 45
 Entrée en vigueur
 1
 La présente loi entre en vigueur le 1er janvier 2013.
 
+1)
+2)
+3)
+
+RSB 102.1
+RSB 641.1
+RSB 935.52
+
+15
 Berne, le 12 juin 2012
 
+423.11
 Au nom du Grand Conseil,
 la présidente: Rufer-Wüthrich
 la vice-chancelière: Aeschmann
@@ -897,10 +849,15 @@ la vice-chancelière: Aeschmann
 Tableau des modifications par date de décision
 Décision
 12.06.2012
+10.06.2020
+10.06.2020
+10.06.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -909,10 +866,19 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 33 al. 1, b
+Art. 34 al. 2, a
+Art. 34 al. 5
 
 première version
+modifié
+modifié
+modifié
 
 12-91
+20-115
+20-115
+20-115
 
 17
 
@@ -924,17 +890,31 @@ Elément
 Décision
 
 Texte législatif
+Art. 33 al. 1, b
+Art. 34 al. 2, a
+Art. 34 al. 5
 
 12.06.2012
+10.06.2020
+10.06.2020
+10.06.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 
 12-91
+20-115
+20-115
+20-115

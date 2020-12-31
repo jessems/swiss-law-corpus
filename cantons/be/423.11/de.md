@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.11"
 title: "Kantonales Kulturförderungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/117774/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21405"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.11
 
 Kantonales Kulturförderungsgesetz (KKFG)
-vom 12.06.2012 (Stand 01.01.2013)
+vom 12.06.2012 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 48 der Kantonsverfassung1),
@@ -543,10 +543,10 @@ Mittel
 1
 Die Aufgaben des Kantons nach diesem Gesetz werden finanziert
 a
-b
+b*
 
 mit den mit dem Voranschlag bewilligten allgemeinen Mitteln für die Kulturförderung sowie
-aus dem Lotteriefonds gemäss Lotteriegesetzgebung und dem Kulturförderungsfonds.
+aus dem Lotteriefonds gemäss Geldspielgesetzgebung und dem Kulturförderungsfonds.
 
 Art. 34
 Kulturförderungsfonds
@@ -556,9 +556,9 @@ Die Erziehungsdirektion führt den Kulturförderungsfonds.
 
 Der Kulturförderungsfonds wird geäufnet
 
-a
+a*
 
-durch Zuwendungen aus dem Lotteriefonds nach Massgabe der Lotteriegesetzgebung und
+durch Zuwendungen aus dem Lotteriefonds nach Massgabe der Geldspielgesetzgebung und
 b
 durch allgemeine, mit dem Voranschlag bewilligte Mittel für die Kulturförderung.
 3
@@ -570,7 +570,7 @@ andere Massnahmen nach diesem Gesetz, sofern es sich nicht um Betriebsbeiträge 
 5
 
 Die Verzinsung, die Rechnungsablage und die Finanzaufsicht richten sich
-sinngemäss nach der Lotteriegesetzgebung.
+sinngemäss nach der Geldspielgesetzgebung. *
 Art. 35
 Bewilligung von Ausgaben
 1
@@ -713,7 +713,7 @@ Art. 41
 Regionale Organisation der Gemeinden
 1
 Besteht in einer Region bis zum 31. Dezember 2014 keine Regionalkonferenz, beschliessen die Gemeinden bis zu diesem Zeitpunkt mit Zustimmung
-der Mehrheit der Gemeinden, die zusammen mindestens die Mehrheit der Bevölkerung in der betreffenden Region aufweisen, das Organisationsreglement
+der Mehrheit der Gemeinden, die zusammen mindestens die Mehrheit der Be völkerung in der betreffenden Region aufweisen, das Organisationsreglement
 des Gemeindeverbandes (Art. 24).
 2
 
@@ -783,18 +783,33 @@ Die Vizestaatsschreiberin: Aeschmann
 Änderungstabelle - nach Beschluss
 Beschluss
 12.06.2012
+10.06.2020
+10.06.2020
+10.06.2020
 
 Inkrafttreten
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
+Art. 33 Abs. 1, b
+Art. 34 Abs. 2, a
+Art. 34 Abs. 5
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 12-91
+20-115
+20-115
+20-115
 
 423.11
 
@@ -803,15 +818,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 33 Abs. 1, b
+Art. 34 Abs. 2, a
+Art. 34 Abs. 5
 
 Beschluss
 12.06.2012
+10.06.2020
+10.06.2020
+10.06.2020
 
 Inkrafttreten
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 12-91
+20-115
+20-115
+20-115
