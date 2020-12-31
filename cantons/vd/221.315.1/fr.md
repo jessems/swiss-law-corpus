@@ -3,65 +3,70 @@ jurisdiction: "VD"
 number: "221.315.1"
 title: "ARRÊTÉ sur l'obligation de l'utilisation de la formule officielle au changement de locataire"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/183355/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200713/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18465"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.04.2014 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.01.2021 (Actuelle)
+Document généré le : 24.03.2021
 
 ARRÊTÉ
 221.315.1
 sur l'obligation de l'utilisation de la formule officielle au
 changement de locataire
 (ALFOCL)
-du 26 mars 2014
+du 16 décembre 2020
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu l'article 4 de la loi du 7 mars 1993 sur l'utilisation d'une formule officielle au changement de
-locataire
-vu le préavis du Département des institutions et de la sécurité
-
+locataire [A]
+vu le préavis du Département des institutions et du territoire
 arrête
+[A] Loi du 07.03.1993 sur l'utilisation d'une formule officielle au changement de locataire (BLV
+
+221.315)
+
 Art. 1
 
-Formule obligatoire
+Formule officielle
 
-1 Le taux de logements vacants en location au 1er juin 2013 est de 0,6 % du parc locatif pour l'ensemble
+1 Pour l'année civile 2021, l'utilisation de la formule officielle au changement de locataire dûment
 
-du canton. Par conséquent, l'utilisation de la formule officielle agréée par le Canton de Vaud est
-obligatoire.
+agréée par le canton, au contenu conforme au spécimen annexé, est obligatoire dans tous les districts,
+sauf dans ceux d'Aigle et de Broye-Vully.
 
 Art. 2
 
 Abrogation
 
-1 L'arrêté du 9 juillet 2001 rendant obligatoire la formule officielle au changement de locataire est
+1 L'arrêté du 26 mars 2014 sur l'obligation de l'utilisation de la formule officielle au changement de
 
-abrogé.
+locataire est abrogé.
 
 Art. 3
 
 Exécution
 
-1 Le Département des institutions et de la sécurité est chargé de l'exécution du présent arrêté qui entre
+1 Le Département des institutions et du territoire est chargé de l'exécution du présent arrêté qui entre
 
-en vigueur le 1er avril 2014.
+en vigueur le 1er janvier 2021.
 
 Annexes
-1. Formule officielle
+1. Spécimen de formule officielle au changement de locataire
 
 1
 
-Formule officielle
+Spécimen de formule
+officielle au
+changement de
+locataire
 
 Texte de la formule officielle au changement de locataire
 pouvant comporter pour seul ajout le logo de celui qui en fait l’usage
 
 NOTIFICATION DE LOYER
 LORS DE LA CONCLUSION D’UN NOUVEAU BAIL
-
 Bailleur ou représentant :
 
 Locataire :
@@ -73,9 +78,9 @@ suit :
 LOYER DU PAR LE PRECEDENT LOCATAIRE DEPUIS LE :
 Annuel
 
-Trimestriel
+CHF
 
-Mensuel
+Trimestriel
 
 Loyer net
 
@@ -83,10 +88,9 @@ CHF
 
 CHF
 
-CHF
-
-Acpte chauffage, eau chaude
+Frais chauffage, eau chaude
 et frais accessoires
+Acpte  ou Forfait 
 
 CHF
 
@@ -101,13 +105,15 @@ CHF
 CHF
 
 CHF
+
+Mensuel
 
 NOUVEAU LOYER DES L’ENTREE EN VIGUEUR DU BAIL :
 Annuel
 
-Trimestriel
+CHF
 
-Mensuel
+Trimestriel
 
 Loyer net
 
@@ -115,10 +121,9 @@ CHF
 
 CHF
 
-CHF
-
-Acpte chauffage, eau chaude
+Frais chauffage, eau chaude
 et frais accessoires
+Acpte  ou Forfait 
 
 CHF
 
@@ -133,6 +138,8 @@ CHF
 CHF
 
 CHF
+
+Mensuel
 
 Motifs de la hausse éventuelle :
 
@@ -150,7 +157,7 @@ Page 1 sur 2
 
 Liste des commissions de conciliation
 Préfecture d’Aigle
-Rue de la Gare 4A
+Place du Marché 2
 1860 Aigle
 
 Préfecture de la Riviera
@@ -159,7 +166,7 @@ Rue du Simplon 22
 1800 Vevey
 
 Préfecture de Lavaux-Oron
-Rue du Temple 17
+Chemin de Versailles 6
 1096 Cully
 
 Préfecture de la Broye-Vully
@@ -219,7 +226,6 @@ a. s'il a été contraint de conclure le bail par nécessité personnelle ou fam
 situation sur le marché local du logement et des locaux commerciaux; ou
 b. si le bailleur a sensiblement augmenté le loyer initial pour la même chose par rapport au
 précédent loyer.
-
 2
 
 En cas de pénurie de logements, les cantons peuvent rendre obligatoire, sur tout ou partie de leur
