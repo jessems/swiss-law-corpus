@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/49090/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Verordnung über die Bevorschussung von
 Unterhaltsbeiträgen für unterhaltsberechtigte Kinder *
-Vom 31. Mai 1986 (Stand 1. Januar 2019)
+Vom 31. Mai 1986 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 293 Abs. 2 des Schweizerischen Zivilgesetzbuches (ZGB) 1) und
-Art. 51b2) des kantonalen Einführungsgesetzes zum ZGB 3)
+Art. 51b2) des kantonalen Einführungsgesetzes zum ZGB3)
 vom Grossen Rat erlassen am 31. Mai 19864)
 Art. 1 *
 Grundsatz
@@ -40,7 +40,7 @@ Art. 3 *
 Begrenzung
 1. Leistungen
 1
-Die Unterhaltsbeiträge werden höchstens bis zum Betrag von 736 Franken je Kind
+Die Unterhaltsbeiträge werden höchstens bis zum Betrag von 730 Franken je Kind
 und Monat bevorschusst. *
 1)
 2)
@@ -65,15 +65,15 @@ Art. 4
 Der Anspruch auf Bevorschussung von Unterhaltsbeiträgen besteht nur soweit, als
 zusammen mit den bevorschussten Unterhaltsbeiträgen folgende Einkommensgrenzen nicht überschritten werden: *
 a) * beim nicht verpflichteten alleinstehenden Elternteil ein jährliches Einkommen
-von 44 183 Franken zuzüglich 7364 Franken für jedes weitere unterhaltsberechtigte Kind;
+von 43 823 Franken zuzüglich 7304 Franken für jedes weitere unterhaltsberechtigte Kind;
 b) * beim nicht verpflichteten verheirateten oder in eheähnlichem Verhältnis lebenden Elternteil ein unter Einschluss des Einkommens des Partners jährliches
-Nettoeinkommen von 58 910 Franken zuzüglich 7364 Franken für jedes weitere unterhaltsberechtigte Kind;
-c) * beim Halbwaisenkind ein jährliches Nettoeinkommen von 14 728 Franken.
+Nettoeinkommen von 58 430 Franken zuzüglich 7304 Franken für jedes weitere unterhaltsberechtigte Kind;
+c) * beim Halbwaisenkind ein jährliches Nettoeinkommen von 14 608 Franken.
 2
 Hat der nichtverpflichtete Elternteil oder sein Partner den Unterhalt für Kinder zu
 erbringen, die sich nicht unter seiner Obhut befinden, so erhöht sich die Einkommensgrenze um den Betrag der effektiven Unterhaltszahlungen.
 3
-Der den Freibetrag von 73 638 Franken übersteigende Teil des gesamten Nettovermögens wird zu einem Zehntel dem Einkommen zugerechnet. *
+Der den Freibetrag von 73 038 Franken übersteigende Teil des gesamten Nettovermögens wird zu einem Zehntel dem Einkommen zugerechnet. *
 Art. 5 *
 3. Bemessungsgrundlagen
 1
@@ -212,6 +212,11 @@ Beschluss
 18.12.2018
 18.12.2018
 18.12.2018
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 
 Inkrafttreten
 01.01.1987
@@ -237,6 +242,11 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -262,6 +272,11 @@ Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, c)
 Art. 4 Abs. 3
+Art. 3 Abs. 1
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 1, c)
+Art. 4 Abs. 3
 
 Änderung
 Erstfassung
@@ -273,6 +288,11 @@ totalrevidiert
 geändert
 geändert
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -301,6 +321,11 @@ AGS Fundstelle
 2018-021
 2018-021
 2018-021
+2020-068
+2020-068
+2020-068
+2020-068
+2020-068
 
 5
 
@@ -314,16 +339,21 @@ Art. 1
 Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 1
+Art. 3 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, c)
 Art. 4 Abs. 1, c)
 Art. 4 Abs. 1, c)
+Art. 4 Abs. 1, c)
+Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 4 Abs. 3
@@ -341,19 +371,24 @@ Beschluss
 15.01.2013
 22.12.2016
 18.12.2018
+15.12.2020
 21.12.2010
 15.01.2013
 22.12.2016
 18.12.2018
+15.12.2020
 15.01.2013
 22.12.2016
 18.12.2018
+15.12.2020
 15.01.2013
 22.12.2016
 18.12.2018
+15.12.2020
 15.01.2013
 22.12.2016
 18.12.2018
+15.12.2020
 29.11.1995
 29.11.1995
 06.12.2006
@@ -366,19 +401,24 @@ Inkrafttreten
 01.01.2013
 01.01.2017
 01.01.2019
+01.01.2021
 01.01.2011
 01.01.2013
 01.01.2017
 01.01.2019
+01.01.2021
 01.01.2013
 01.01.2017
 01.01.2019
+01.01.2021
 01.01.2013
 01.01.2017
 01.01.2019
+01.01.2021
 01.01.2013
 01.01.2017
 01.01.2019
+01.01.2021
 01.01.1996
 01.01.1996
 01.04.2007
@@ -404,6 +444,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -412,13 +457,18 @@ totalrevidiert
 AGS Fundstelle
 2016-035
 2018-021
+2020-068
 2016-035
 2018-021
+2020-068
 2016-035
 2018-021
+2020-068
 2016-035
 2018-021
+2020-068
 2016-035
 2018-021
+2020-068
 2007, 1028
 2006, 4266
