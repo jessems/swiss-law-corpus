@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.110"
 title: "Verordnung zum Bürgerrechtsgesetz"
 lang: "de"
-version: "2019-08-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.110/versions/4697/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.110/versions/5170/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4448"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Bürgerrechtsgesetz
 
 (BüRV)
 
-Vom 12. Dezember 2017 (Stand 26. August 2019)
+Vom 12. Dezember 2017 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -127,9 +127,11 @@ beschliesst:
 - a) Auszug aus dem Betreibungs- und Verlustscheinregister;
 - b) Auszug aus dem Strafregister;
 - c) Angaben der Sozialhilfebehörden über allfällige bezogene finanzielle Leistungen;
-- d) Wohnsitzbescheinigung.
+- d) \* Wohnsitzbescheinigung;
+- e) \* Angaben der für Sozialbeiträge zuständigen Behörden über allfällige bezogene Ergänzungsleistungen;
+- f) \* weitere zur Prüfung der jeweiligen Kriterien erforderliche Unterlagen.
 
-<sup>3</sup> Die Zivilstandsurkunden, der Steuerausweis, die Auszüge aus dem Betreibungs- und Verlustscheinregister bzw. aus dem Strafregister sowie die Angaben der Sozialhilfebehörden dürfen nicht älter als drei Monate sein.
+<sup>3</sup> Die Zivilstandsurkunden, der Steuerausweis, die Auszüge aus dem Betreibungs- und Verlustscheinregister bzw. aus dem Strafregister sowie die Angaben der Sozialhilfebehörden und der für Sozialbeiträge zuständigen Behörden dürfen nicht älter als drei Monate sein. \*
 
 <sup>4</sup> Die Referenzpersonen müssen Schweizer Bürgerinnen bzw. Bürger sein und Wohnsitz in der Schweiz haben. Diese beiden Voraussetzungen gelten nicht für die Vorgesetzte bzw. den Vorgesetzten der Bewerberin bzw. des Bewerbers. Ehepaare sowie in eingetragener Partnerschaft oder im Konkubinat lebende Paare gelten als eine Referenzperson.
 
@@ -176,7 +178,7 @@ beschliesst:
 - a) in § 11 Abs. 1 Bst. a, b, f und g genannte Unterlagen;
 - b) für die Gesuchsbearbeitung erforderliche Zivilstandsurkunden.
 
-<sup>2</sup> § 11 Abs. 2 ist anwendbar, mit Ausnahme von Bst. c und d.
+<sup>2</sup> § 11 Abs. 2 ist anwendbar, mit Ausnahme von Bst. d. \*
 
 <sup>3</sup> § 11 Abs. 3 ist sinngemäss anwendbar.
 
@@ -304,19 +306,33 @@ beschliesst:
 - b) Personen über 25 Jahre:
 - c) Familien:
 
-<sup>2</sup> Das Migrationsamt erhebt von Schweizer Bürgerinnen und Bürgern für die Aufnahme in das Bürgerrecht folgende Gebühren (Einzelpersonen und Familien): Fr. 300.
+<sup>2</sup> Das Migrationsamt erhebt von Schweizer Bürgerinnen und Bürgern für die Aufnahme in das Bürgerrecht folgende Gebühren (Einzelpersonen und Familien): Fr. 300. \*
 
 <sup>3</sup> Die Gebühren können in Ausnahmefällen bis zum doppelten Betrag erhöht oder bis zur Hälfte reduziert werden, wenn die Behandlung des Geschäfts einen erheblich über oder unter dem Durchschnitt liegenden Arbeitsaufwand erfordert.
 
-<sup>4</sup> Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und Bürger werden bis zur Vollendung des 19. Lebensjahres bei der erstmaligen Gesuchseinreichung von den Gebühren gemäss Abs. 1 und 2 befreit.
+<sup>4</sup> … \*
 
-<sup>5</sup> Ist bei verheirateten oder in eingetragener Partnerschaft lebenden Paaren eine Person gemäss Abs. 4 von den Gebühren befreit, so trägt die andere die Gebühren für Einzelpersonen.
+<sup>5</sup> … \*
 
 <sup>6</sup> Für den Erlass der übrigen bürgerrechtlichen Verfügungen erhebt das Migrationsamt je nach Zeitaufwand: Fr. 100 bis 300.
 
+###### § 30a \* Erlass der kantonalen Gebühren
+
+<sup>1</sup> Personen, die aufgrund von Erwerbsarmut, der Wahrnehmung von Betreuungsaufgaben, einer erstmaligen formalen Ausbildung oder wegen einer körperlichen, geistigen oder psychischen Behinderung oder einer schweren oder lang andauernden Krankheit Leistungen der Sozialhilfe beziehen, können einen Erlass der kantonalen Gebühren beantragen.
+
+<sup>2</sup> Personen, die Ergänzungsleistungen beziehen, können einen hälftigen Erlass der kantonalen Gebühren beantragen.
+
+<sup>3</sup> Ein Gebührenerlass gemäss Abs. 1 oder 2 ist nur bei der erstmaligen Gesuchseinreichung möglich.
+
+<sup>4</sup> Will sich ein Ehepaar oder ein gleichgeschlechtliches Paar in eingetragener Partnerschaft von den Gebühren befreien lassen, so müssen die Kriterien gemäss Abs. 1 oder 2 von beiden Personen erfüllt werden.
+
+<sup>5</sup> Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und Bürger werden bis zur Vollendung des 19. Lebensjahres bei der erstmaligen Gesuchseinreichung von den Gebühren gemäss § 30 Abs. 1 und 2 befreit.
+
+<sup>6</sup> Ist bei verheirateten oder in eingetragener Partnerschaft lebenden Paaren eine Person gemäss Abs. 5 von den Gebühren befreit, so trägt die andere die Gebühren für Einzelpersonen.
+
 ###### § 31 Vorauszahlung
 
-<sup>1</sup> Das Migrationsamt bzw. die Bürgergemeinde, deren Bürgerrecht betroffen ist, setzt zur Vorauszahlung der Gebühren eine angemessene Frist. Wird die Vorauszahlung nicht innert Frist geleistet, so fällt das Gesuch dahin.
+<sup>1</sup> Das Migrationsamt bzw. die Bürgergemeinde, deren Bürgerrecht betroffen ist, setzt zur Vorauszahlung der Gebühren eine angemessene Frist. Wird die Vorauszahlung nicht innert Frist geleistet, so fällt das Gesuch dahin. Von den Gebühren befreite Personen sind im Umfang dieser Befreiung von der Vorauszahlungspflicht ausgenommen. \*
 
 ###### § 32 Rückerstattung der kantonalen Gebühren
 
@@ -335,6 +351,16 @@ KB 16.12.2017
 | 12.12.2017 | 01.01.2018 | Erlass | Erstfassung | KB 16.12.2017 |
 | 13.08.2019 | 26.08.2019 | § 3 Abs. 1 | aufgehoben | KB 21.08.2019 |
 | 13.08.2019 | 26.08.2019 | § 3 Abs. 3 | aufgehoben | KB 21.08.2019 |
+| 12.01.2021 | 01.01.2021 | § 11 Abs. 2, lit. d) | geändert | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 11 Abs. 2, lit. e) | eingefügt | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 11 Abs. 2, lit. f) | eingefügt | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 11 Abs. 3 | geändert | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 15 Abs. 2 | geändert | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 30 Abs. 2 | geändert | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 30 Abs. 4 | aufgehoben | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 30 Abs. 5 | aufgehoben | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 30a | eingefügt | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 31 Abs. 1 | geändert | KB 16.01.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -343,5 +369,15 @@ KB 16.12.2017
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | KB 16.12.2017 |
 | § 3 Abs. 1 | 13.08.2019 | 26.08.2019 | aufgehoben | KB 21.08.2019 |
 | § 3 Abs. 3 | 13.08.2019 | 26.08.2019 | aufgehoben | KB 21.08.2019 |
+| § 11 Abs. 2, lit. d) | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
+| § 11 Abs. 2, lit. e) | 12.01.2021 | 01.01.2021 | eingefügt | KB 16.01.2021 |
+| § 11 Abs. 2, lit. f) | 12.01.2021 | 01.01.2021 | eingefügt | KB 16.01.2021 |
+| § 11 Abs. 3 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
+| § 15 Abs. 2 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
+| § 30 Abs. 2 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
+| § 30 Abs. 4 | 12.01.2021 | 01.01.2021 | aufgehoben | KB 16.01.2021 |
+| § 30 Abs. 5 | 12.01.2021 | 01.01.2021 | aufgehoben | KB 16.01.2021 |
+| § 30a | 12.01.2021 | 01.01.2021 | eingefügt | KB 16.01.2021 |
+| § 31 Abs. 1 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
 
 [^1]: SG 121.100.
