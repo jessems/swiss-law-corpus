@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/188195/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/221727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "pdf"
 ---
@@ -14,14 +14,12 @@ format: "pdf"
 1
 
 Sozialhilfeverordnung (SHV)
-Vom 25. September 2001 (Stand 1. Januar 2019)
-
+Vom 25. September 2001 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung1) sowie gestützt auf die
 §§ 4c Abs. 3, 6 Abs. 3, 7 Abs. 3, 11 Abs. 4, 18 Abs. 1, 33 Abs. 4, 34 Abs. 2
 und 42a Abs. 8 des Sozialhilfegesetzes (SHG) vom 21. Juni 20012), *
 beschliesst:
-
 1 Allgemeine Bestimmungen
 § 1
 Regelungsbereich
@@ -69,7 +67,7 @@ kann durch die Einrichtung von Sozialdiensten oder durch den Beizug von qualifiz
 Übertragungsverbot (§ 37 Abs. 1 SHG)
 1
 Die Gemeinden dürfen die Verfügungskompetenz der Sozialhilfebehörden
-nicht an andere Stellen übertragen. Vorbehalten bleibt § 34a des Gemeindegesetzes2).
+nicht an andere Stellen übertragen. Vorbehalten bleibt § 34a des Gemeindegesetzes5).
 
 2 Unterstützung
 2. 1 *
@@ -102,9 +100,9 @@ Mass des Grundbedarfs bei Haushalt (§ 6 Abs. 3 SHG)
 1
 Das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf
 beträgt monatlich bei einem Haushalt mit: *
-a. * 1 Person CHF 986.–;
-b. * 2 Personen CHF 1'509.–;
-2) SGS 180
+a. * 1 Person CHF 997.–;
+b. * 2 Personen CHF 1'525.–;
+5) SGS 180
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -114,10 +112,10 @@ GS 34.0262
 
 850.11
 
-c. * 3 Personen CHF 1'834.–;
-d. * 4 Personen CHF 2'110.–;
-e. * 5 Personen CHF 2'386.–;
-f. * pro weitere Person plus CHF 200.–.
+c. * 3 Personen CHF 1'854.–;
+d. * 4 Personen CHF 2'134.–;
+e. * 5 Personen CHF 2'413.–;
+f. * pro weitere Person plus CHF 202.–.
 g. * …
 h. * …
 2
@@ -130,8 +128,8 @@ um 10 % gekürzt. *
 Wohnen unterstützte volljährige Kinder im Haushalt der nicht unterstützten
 Eltern oder umgekehrt, wird die Unterstützung für den Grundbedarf entsprechend ihrem Anteil an der Haushaltsgrösse gemäss Abs. 1 reduziert (Kopfquote) und um 20 % gekürzt. *
 3
-Wohnen unterstützte Personen, die zwischen 18 und 25 Jahre alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Aufwendungen
-für den Grundbedarf in der Regel monatlich CHF 755.–. *
+Wohnen unterstützte Personen, die zwischen 18 und 25 Jahren alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Aufwendungen
+für den Grundbedarf in der Regel monatlich CHF 763.–. *
 § 10
 Mass des Grundbedarfs ohne Haushalt (§ 6 Abs. 2 SHG)
 1
@@ -163,8 +161,6 @@ GS 34.0262
 
 850.11
 
-3bis
-
 Wohnen unterstützte volljährige Kinder im Haushalt der nicht unterstützten
 Eltern oder umgekehrt, werden grundsätzlich keine Wohnungskosten angerechnet. *
 4
@@ -174,6 +170,8 @@ einen 2-Personen- Haushalt. *
 5
 Übersteigen die effektiven Wohnungskosten die angemessenen Wohnungskosten gemäss Abs. 1, werden in der Regel die effektiven Kosten während
 6 Monaten übernommen. *
+3bis
+
 § 12
 
 Aufwendungen für obligatorische Versicherungen (§ 6 Abs. 1
@@ -201,7 +199,7 @@ b. * unerlässliche Aufwendungen, die durch die obligatorische Krankenpflegevers
 c.
 schmerzstillende Zahnbehandlungen;
 d.
-einfache, wirtschaftliche und zweckmässige Zahnsanierungen im Rahmen des Sozialversicherungstarifes1);
+einfache, wirtschaftliche und zweckmässige Zahnsanierungen im Rahmen des Sozialversicherungstarifes6);
 e.
 Elternbeiträge aufgrund der Kinder- und Jugendzahnpflegegesetzgebung.
 § 13a * Überprüfung von Arztzeugnissen durch den Vertrauensarzt
@@ -209,7 +207,7 @@ Elternbeiträge aufgrund der Kinder- und Jugendzahnpflegegesetzgebung.
 Die Sozialhilfebehörde kann von der unterstützten oder gesuchstellenden
 Person eine Überprüfung des vorgelegten Arztzeugnisses durch einen Vertrauensarzt ihrer Wahl verlangen.
 
-1) Verordnung des Eidgenössischen Departements des Innern vom 29. Dezember 1997 über die Vergütung von Krankheitsund Behinderungskosten bei den Ergänzungsleistungen (ELKV), SR 831.301.1.
+6) Verordnung des Eidgenössischen Departements des Innern vom 29. Dezember 1997 über die Vergütung von Krankheitsund Behinderungskosten bei den Ergänzungsleistungen (ELKV), SR 831.301.1.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -218,11 +216,12 @@ GS 34.0262
 850.11
 
 5
-2
 
 Die Kosten der Überprüfung trägt die Sozialhilfebehörde, sofern sie nicht von
 der Krankenversicherung der unterstützten oder gesuchstellenden Person
 übernommen werden.
+2
+
 § 14
 Verfahren bei Zahnarztkosten
 1
@@ -421,23 +420,12 @@ haben.
 2
 Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise. *
 3
-Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton einzureichen. *
+Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton inklusiv aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen
+gelten die Verfügungen und die Rechnungsbelege der Leistungserbringenden.
+Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt. *
 4
 Bei nicht fristgemässer Einreichung verwirkt der Anspruch. *
-§ 21
-Kantonale Entschädigungen an die Gemeinden für Flüchtlinge
-1
-Der Kanton entschädigt die Gemeinden für die Kosten für die anerkannten
-Flüchtlinge und die Schutzbedürftigen mit Aufenthaltsbewilligung für:
-a.
-den Grundbedarf,
-b.
-die Wohnung,
-c.
-die obligatorischen Versicherungen,
-d.
-die medizinische Behandlung und Pflege,
-e. * die Eingliederung.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -446,28 +434,82 @@ GS 34.0262
 
 850.11
 
-2
+§ 21
 
-Die Dauer der Entschädigung richtet sich nach der Dauer der erhaltenen Bundesgelder.
+Kantonale Entschädigungen an die Gemeinden für Flüchtlinge
+(§ 32 Abs. 3 SHG) *
+1
+Der Kanton entschädigt die Gemeinden für die Kosten für die anerkannten
+Flüchtlinge und die Schutzbedürftigen mit Aufenthaltsbewilligung mit pauschal
+CHF 42.– pro Person und Tag. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
+1bis
+Die Gemeinden finanzieren mit dieser Pauschale: *
+a.
+den Grundbedarf,
+b.
+angemessene Wohnungskosten,
+c.
+obligatorische Versicherungen,
+d.
+medizinische Behandlungen und Pflege,
+e.
+Tagesbetreuung und familienstützende Massnahmen,
+f.
+weitere notwendige Aufwendungen.
+1ter
+Die Gemeinden können mit dieser Pauschale weitere zweckdienliche Aufwendungen finanzieren. Dazu zählen insbesondere: *
+a.
+Betreuungsleistungen, Begleitungen, niederschwellige Angebote zur Alltagsbewältigung;
+b.
+interne Verrechnungen aus anderen Verwaltungsbereichen, die für den
+Asyl- und Flüchtlingsbereich Leistungen erbracht haben;
+c.
+Unterstützungen von Projekten im Asyl- und Flüchtlingsbereich.
+1quater
+Allfällige Überschüsse sind durch die Gemeinde einem Fonds zuzuweisen. Unterdeckungen werden maximal im Umfang der im Fonds erhaltenen
+Mittel diesem entnommen. *
+1quinquies
+Über die Verwendung des Fonds befindet der Gemeinderat auf Antrag
+der Sozialhilfebehörde. *
+1sexies
+Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen
+entstanden sind durch die Eingliederungsmassnahmen. *
+2
+Die Dauer der Entschädigungen richtet sich nach der Dauer der erhaltenen
+Bundesgelder. *
 2bis
-Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise. *
+Der Kanton entrichtet den Gemeinden die Kosten quartalsweise. *
 2ter
-Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton
-einzureichen. *
-2quater
-Bei nicht fristgemässer Einreichung verwirkt der Anspruch. *
+Die Abrechnung für die Aufwendungen gemäss Abs. 1sexies ist spätestens 3 Monate nach Quartalsende dem Kanton inklusive aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen gelten die Verfügungen und
+die Rechnungsbelege der Leistungserbringenden. Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+10
+
+Bei nicht fristgemässer Einreichung der Abrechnung gemäss Abs. 2ter verwirkt der Anspruch. *
 2quinquies
 Die Entschädigung für die Eingliederung erfolgt unter Vorbehalt einer
 möglichen Rückerstattungspflicht gegenüber dem Bund. *
 3
-Der Kanton entrichtet den Gemeinden jährlich die erhaltenen, nicht verwendeten Bundesgelder, exkl. Integrationspauschale, soweit diese eine ständige
-kantonale Rückbehaltsreserve von CHF 100'000.– übersteigen. *
-§ 22
-Weitere Zahlungen für Spezialfälle
-1
-Der Kanton leitet der Gemeinde die vom Bund erhaltene Betreuungs- und
-Verwaltungskostenpauschale für die anerkannten Spezialfälle, sog. medical
-und human cases, sowie die für diese Fälle erhaltenen ausserordentlichen Vergütungen weiter.
+Reicht die Pauschale gemäss Abs. 1 über die Dauer von jeweils 3 Jahren
+nachweislich nicht aus, um die Aufwendungen gemäss Abs. 1bis zu finanzieren,
+wird diese Unterdeckung durch den Kanton entschädigt, sofern die Unterdeckung nicht mit Mitteln aus dem Fonds finanziert werden kann. *
+2quater
+
+§ 22 *
+
+…
+
 § 23
 
 Entschädigungen unter den Gemeinden (§ 4 Abs. 2 und
@@ -495,14 +537,6 @@ b.
 13. Monatslohn, Bonus und Gratifikation;
 c.
 Kinder- und Erziehungszulagen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-10
-
-850.11
-
 d.
 Renten- und Pensionsansprüche;
 e.
@@ -513,7 +547,15 @@ g.
 Vermögenserträge;
 h.
 Unterhaltsansprüche.
-5
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+11
+
+850.11
+
 Anerkannte Ausgaben gemäss Abs. 2 sind: *
 a.
 allgemeiner Lebensbedarf pro Jahr:
@@ -574,22 +616,23 @@ Ausgeschlossen sind Rückforderungen, die nach Massgabe des bis
 Ende 2015 geltenden Rechts bereits verjährt waren. *
 9
 Die Rückerstattung kann auch mit einer Vereinbarung erfolgen. *
+5
+
 § 24a * Aufwandsentschädigung (§ 33 Abs. 4 SHG) *
 1
 Der Tarif nach Zeitaufwand beträgt CHF 90.– pro Stunde. *
+2
+Auslagen für Porti und Kopien werden zusätzlich in Rechnung gestellt. Für
+Fotokopien wird CHF 1.– pro Kopie erhoben. Die Auslagen für Porti werden
+nach effektiven Kosten festgelegt. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
 
 850.11
 
-11
-2
-
-Auslagen für Porti und Kopien werden zusätzlich in Rechnung gestellt. Für
-Fotokopien wird CHF 1.– pro Kopie erhoben. Die Auslagen für Porti werden
-nach effektiven Kosten festgelegt. *
-
+12
 3 Eingliederung
 § 25 *
 
@@ -639,7 +682,7 @@ GS 34.0262
 
 850.11
 
-12
+13
 3.01 Verfügungen *
 
 § 26a * Unterstützungsausrichtung ohne Verfügung
@@ -691,7 +734,7 @@ zur Auskunft verpflichtet.
 
 GS 34.0262
 
-13
+14
 
 850.11
 
@@ -738,11 +781,11 @@ Ergebnisse, die Sanktionen, die Dauer und Kosten der Abklärungen, eingereichte 
 
 GS 34.0262
 
+15
+
 850.11
 
-14
 5 Übergangs- und Schlussbestimmungen *
-
 § 31b * Übergangsbestimmung der Änderung vom 11. Dezember 2018
 1
 Die Gemeinden können dem Kanton noch nicht eingereichte Abrechnungen
@@ -762,41 +805,33 @@ b.
 ins Eigenkapital überführt werden, oder
 c.
 in einen Fonds gemäss § 19 Absatz 2 der Verordnung vom 24. November
-19981) über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) überführt werden.
+19987) über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) überführt werden.
 § 33
 Änderung der Genehmigungsverordnung
 1
-Die Verordnung vom 9. März 1999 2) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ... 3)
+Die Verordnung vom 9. März 1999 8) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ... 9)
 § 34
 Änderung der Dienstordnung der Finanz- und Kichendirektion
 1
-Die Dienstordnung vom 21. Dezember 1999 4) der Finanz- und Kirchendirektion wird wie folgt geändert: ... 5)
+Die Dienstordnung vom 21. Dezember 1999 10) der Finanz- und Kirchendirektion wird wie folgt geändert: ... 11)
 § 35
 Änderung der Personalverordnung
 1
-Die Verordnung vom 19. Dezember 2000 6) zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung) wird wie folgt geändert: ...7)
+Die Verordnung vom 19. Dezember 2000 12) zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung) wird wie folgt geändert: ...13)
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-GS 33.414, SGS 180.10
-GS 33.0634, SGS 140.25
-GS 34.271
-GS 33.0996, SGS 142.11
-GS 34.271
-GS 33.1471, SGS 150.11
-GS 34.272
+7) GS 33.414, SGS 180.10
+8) GS 33.0634, SGS 140.25
+9) GS 34.271
+10) GS 33.0996, SGS 142.11
+11) GS 34.271
+12) GS 33.1471, SGS 150.11
+13) GS 34.272
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
 
-15
+16
 
 850.11
 
@@ -806,40 +841,40 @@ GS 34.0262
 Die Bezeichnung «Fürsorgeamt» wird in folgenden Bestimmungen durch
 "Kantonales Sozialamt" ersetzt:
 a.
-§ 1 der Verordnung vom 6. April 19993) über die Zuordnung der Dienststellen,
+§ 1 der Verordnung vom 6. April 1999 14) über die Zuordnung der Dienststellen,
 b.
 §§ 11, 15 und 16 der Kantonalen Asylverordnung vom 20. Februar
-20014).
+200115).
 2
-Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss vom 9. Februar 19515) betreffend Bezeichnung der zuständigen Behörden gemäss Art. 217 Ziff. 2 des Schweizerischen Strafgesetzbuches durch
+Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss vom 9. Februar 195116) betreffend Bezeichnung der zuständigen Behörden gemäss Art. 217 Ziff. 2 des Schweizerischen Strafgesetzbuches durch
 «Kantonales Sozialamt» ersetzt.
 § 37
 Änderung der Gemeindefinanzverordnung
 1
-Die Verordnung vom 24. November 1998 6) über den Finanzhaushalt und das
+Die Verordnung vom 24. November 1998 17) über den Finanzhaushalt und das
 Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird wie folgt
-geändert: ...7)
+geändert: ...18)
 § 38
 Änderung der Finanzausgleichsverordnung
 1
-Die Regierungsratsverordnung vom 21. Dezember 1982 8) über die Durchführung des Finanzausgleichs wird wie folgt geändert: ... 9)
+Die Regierungsratsverordnung vom 21. Dezember 1982 19) über die Durchführung des Finanzausgleichs wird wie folgt geändert: ... 20)
 § 39
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 25. November 1997 10) über Art und Mass der Fürsorgeunterstützungen wird aufgehoben.
+Die Verordnung vom 25. November 1997 21) über Art und Mass der Fürsorgeunterstützungen wird aufgehoben.
 § 40
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-3) GS 33.0641
-4) GS 34.49
-5) A 1951 I 106
-6) GS 33.414
-7) GS 34.272
-8) GS 28.274
-9) GS 34.273
-10) GS 32.950, SGS 851.12
+14) GS 33.0641
+15) GS 34.49
+16) A 1951 I 106
+17) GS 33.414
+18) GS 34.272
+19) GS 28.274
+20) GS 34.273
+21) GS 32.950, SGS 851.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -847,10 +882,10 @@ GS 34.0262
 
 850.11
 
-16
+17
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1246,8 +1281,8 @@ GS 34.0262
 
 850.11
 
-17
-Beschluss
+18
+Beschlussdatum
 
 Inkraft seit
 
@@ -1673,8 +1708,8 @@ GS 34.0262
 
 850.11
 
-18
-Beschluss
+19
+Beschlussdatum
 
 Inkraft seit
 
@@ -2100,8 +2135,8 @@ GS 34.0262
 
 850.11
 
-19
-Beschluss
+20
+Beschlussdatum
 
 Inkraft seit
 
@@ -2461,18 +2496,315 @@ eingefügt
 
 GS 2018.080
 
+12.05.2020
+
+01.01.2021
+
+§ 9 Abs. 1, lit. a.
+
+geändert
+
+GS 2020.043
+
+12.05.2020
+
+01.01.2021
+
+§ 9 Abs. 1, lit. b.
+
+geändert
+
+GS 2020.043
+
+12.05.2020
+
+01.01.2021
+
+§ 9 Abs. 1, lit. c.
+
+geändert
+
+GS 2020.043
+
+12.05.2020
+
+01.01.2021
+
+§ 9 Abs. 1, lit. d.
+
+geändert
+
+GS 2020.043
+
+12.05.2020
+
+01.01.2021
+
+§ 9 Abs. 1, lit. e.
+
+geändert
+
+GS 2020.043
+
+12.05.2020
+
+01.01.2021
+
+§ 9 Abs. 1, lit. f.
+
+geändert
+
+GS 2020.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
 
 850.11
 
-20
+21
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+12.05.2020
+
+01.01.2021
+
+§ 9 Abs. 3
+
+geändert
+
+GS 2020.043
+
+17.11.2020
+
+01.01.2021
+
+§ 20 Abs. 3
+
+geändert
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21
+
+Titel geändert
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1
+
+geändert
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1bis
+
+eingefügt
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1ter
+
+eingefügt
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1quater
+
+eingefügt
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1quinquies
+
+eingefügt
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 2
+
+geändert
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 2bis
+
+geändert
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 2ter
+
+geändert
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 2quater
+
+geändert
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 21 Abs. 3
+
+geändert
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 22
+
+aufgehoben
+
+GS 2020.090
+
+24.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1quinquies
+
+geändert
+
+GS 2020.097
+
+24.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1sexies
+
+eingefügt
+
+GS 2020.097
+
+24.11.2020
+
+01.01.2021
+
+§ 21 Abs. 2ter
+
+geändert
+
+GS 2020.097
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+22
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2630,6 +2962,16 @@ geändert
 
 GS 2015.072
 
+§ 9 Abs. 1, lit. a.
+
+12.05.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.043
+
 § 9 Abs. 1, lit. b.
 
 24.11.2015
@@ -2639,6 +2981,16 @@ GS 2015.072
 geändert
 
 GS 2015.072
+
+§ 9 Abs. 1, lit. b.
+
+12.05.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.043
 
 § 9 Abs. 1, lit. c.
 
@@ -2650,6 +3002,16 @@ geändert
 
 GS 2015.072
 
+§ 9 Abs. 1, lit. c.
+
+12.05.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.043
+
 § 9 Abs. 1, lit. d.
 
 24.11.2015
@@ -2659,6 +3021,16 @@ GS 2015.072
 geändert
 
 GS 2015.072
+
+§ 9 Abs. 1, lit. d.
+
+12.05.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.043
 
 § 9 Abs. 1, lit. e.
 
@@ -2670,6 +3042,16 @@ geändert
 
 GS 2015.072
 
+§ 9 Abs. 1, lit. e.
+
+12.05.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.043
+
 § 9 Abs. 1, lit. f.
 
 24.11.2015
@@ -2679,6 +3061,16 @@ GS 2015.072
 geändert
 
 GS 2015.072
+
+§ 9 Abs. 1, lit. f.
+
+12.05.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.043
 
 § 9 Abs. 1, lit. g.
 
@@ -2770,6 +3162,16 @@ geändert
 
 GS 2015.072
 
+§ 9 Abs. 3
+
+12.05.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.043
+
 § 10 Abs. 2
 
 06.04.2004
@@ -2789,6 +3191,23 @@ GS 35.74
 geändert
 
 GS 37.66
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+23
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 10 Abs. 2
 
@@ -2859,23 +3278,6 @@ GS 36.309
 geändert
 
 GS 2015.072
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-850.11
-
-21
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 11 Abs. 5
 
@@ -3217,6 +3619,23 @@ eingefügt
 
 GS 2015.072
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+24
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 17
 
 24.10.2006
@@ -3286,23 +3705,6 @@ GS 2015.072
 eingefügt
 
 GS 2015.072
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-850.11
-
-22
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 18 Abs. 5
 
@@ -3374,6 +3776,16 @@ eingefügt
 
 GS 2018.080
 
+§ 20 Abs. 3
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.090
+
 § 20 Abs. 4
 
 11.12.2018
@@ -3383,6 +3795,66 @@ GS 2018.080
 eingefügt
 
 GS 2018.080
+
+§ 21
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+GS 2020.090
+
+§ 21 Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.090
+
+§ 21 Abs. 1, lit. a.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.090
+
+§ 21 Abs. 1, lit. b.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.090
+
+§ 21 Abs. 1, lit. c.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.090
+
+§ 21 Abs. 1, lit. d.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.090
 
 § 21 Abs. 1, lit. e.
 
@@ -3394,6 +3866,86 @@ geändert
 
 GS 36.308
 
+§ 21 Abs. 1, lit. e.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.090
+
+§ 21 Abs. 1bis
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.090
+
+§ 21 Abs. 1ter
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.090
+
+§ 21 Abs. 1quater
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.090
+
+§ 21 Abs. 1quinquies
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.090
+
+§ 21 Abs. 1quinquies
+
+24.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.097
+
+§ 21 Abs. 1sexies
+
+24.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.097
+
+§ 21 Abs. 2
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.090
+
 § 21 Abs. 2bis
 
 11.12.2018
@@ -3403,6 +3955,16 @@ GS 36.308
 eingefügt
 
 GS 2018.080
+
+§ 21 Abs. 2bis
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.090
 
 § 21 Abs. 2ter
 
@@ -3414,6 +3976,26 @@ eingefügt
 
 GS 2018.080
 
+§ 21 Abs. 2ter
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.090
+
+§ 21 Abs. 2ter
+
+24.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.097
+
 § 21 Abs. 2quater
 
 11.12.2018
@@ -3423,6 +4005,16 @@ GS 2018.080
 eingefügt
 
 GS 2018.080
+
+§ 21 Abs. 2quater
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.090
 
 § 21 Abs. 2quinquies
 
@@ -3443,6 +4035,43 @@ GS 2018.080
 geändert
 
 GS 2018.080
+
+§ 21 Abs. 3
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.090
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+25
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 22
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.090
 
 § 23 Abs. 1
 
@@ -3714,23 +4343,6 @@ eingefügt
 
 GS 2018.080
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-850.11
-
-23
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 25b Abs. 4
 
 11.12.2018
@@ -3860,6 +4472,23 @@ GS 2017.002
 eingefügt
 
 GS 2015.072
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+26
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 27 Abs. 1, lit. b.
 
