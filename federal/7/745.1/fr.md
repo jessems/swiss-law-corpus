@@ -5,2326 +5,1099 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Loi du 20 mars 2009 sur le transport de voyageurs (LTV)"
 short: "LTV"
 lang: "fr"
-version: "2020-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20200926/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20200926-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-680-20210101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi
-sur le transport de voyageurs
-
 745.1
+
+Loi<br>sur le transport de voyageurs**<sup>[^1]∗</sup>**
 
 (LTV)
-du 20 mars 20091 (Etat le 26 septembre 2020)
+
+du 20 mars 2009[^2] (Etat le 1<sup>er</sup> janvier 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 87, 92, 95, al. 1, et 122 de la Constitution2,
-vu le message du Conseil fédéral du 23 février 20053,
-vu le message complémentaire du 9 mars 20074,
+
+vu les art. 87, 92, 95, al. 1, et 122 de la Constitution[^3], <br>vu le message du Conseil fédéral du 23 février 2005[^4], <br>vu le message complémentaire du 9 mars 2007[^5],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Champ d’application
 
-Art. 1
+<sup>1</sup> La présente loi régit la régale du transport de voyageurs ainsi que l’utilisation des installations et des véhicules destinés audit transport.[^6]
 
-Champ d’application
+<sup>2</sup> La régale du transport de voyageurs comprend le transport régulier et professionnel de voyageurs par chemin de fer, par route, sur l’eau, par installation à câbles, par ascenseur et par d’autres moyens de transport guidés le long d’un tracé fixe.
 
-1 La présente loi régit la régale du transport de voyageurs ainsi que l’utilisation des
+###### Art. 2 Définitions
 
-installations et des véhicules destinés audit transport.5
-2 La régale du transport de voyageurs comprend le transport régulier et professionnel
+<sup>1</sup>
 
-de voyageurs par chemin de fer, par route, sur l’eau, par installation à câbles, par
-ascenseur et par d’autres moyens de transport guidés le long d’un tracé fixe.
-Art. 2
+Dans la présente loi, un transport de voyageurs est considéré comme:
 
-Définitions
+- a. *régulier,* lorsqu’il est effectué plus de deux fois entre les mêmes lieux à des intervalles de quinze jours au plus; dans le trafic international de voyageurs, les courses sont considérées comme régulières lorsqu’elles ont lieu selon une fréquence reconnaissable;
+- b.
+  *professionnel,* lorsqu’une personne:
+  - 1. transporte des voyageurs contre rémunération, que celle-ci soit payée par les voyageurs ou par des tiers,
+  - 2. transporte gratuitement des voyageurs pour obtenir un avantage commercial.
 
-1 Dans la présente loi, un transport de voyageurs est considéré comme:
+<sup>2</sup>
 
-a.
+En outre, on entend par:
 
-régulier, lorsqu’il est effectué plus de deux fois entre les mêmes lieux à des
-intervalles de quinze jours au plus; dans le trafic international de voyageurs,
-les courses sont considérées comme régulières lorsqu’elles ont lieu selon une
-fréquence reconnaissable;
+- a. *station*, une gare, un arrêt, un débarcadère ou une station d’installation de transport à câbles;
+- b. *véhicules,* outre les moyens de transport routiers et ferroviaires, les bateaux, les cabines, les banquettes des télésièges et les nacelles des installations de transport à câbles;
+- c. *transport de voyageurs,* outre le transport de personnes, le transport de voitures de tourisme, de voitures de tourisme lourdes, de minibus et d’autocars, lorsque ces véhicules sont accompagnés.
 
-b.
+<sup>3</sup> Le transport de voyageurs comprend le transport de bagages.
 
-professionnel, lorsqu’une personne:
-1. transporte des voyageurs contre rémunération, que celle-ci soit payée
-par les voyageurs ou par des tiers,
-2. transporte gratuitement des voyageurs pour obtenir un avantage commercial.
+###### Art. 3 Fonction de desserte
 
-RO 2009 5631
-
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-Annexe 1 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2 (RO 2009 5597).
-2
-RS 101
-3
-FF 2005 2269
-4
-FF 2007 2517
-5
-Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
-1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+<sup>1</sup> Le transport régulier et professionnel de voyageurs remplit une fonction de desserte lorsqu’il dessert des localités habitées toute l’année.
 
-1
+<sup>2</sup> Le Conseil fédéral détermine à quelles conditions un groupe d’habitations est considéré comme une localité au sens de l’al. 1, en particulier le nombre minimal d’habitants.
 
-745.1
+# Section 2 Régale du transport de voyageurs
 
-Transport de voyageurs
+###### Art. 4[^7] Principe
 
-2 En outre, on entend par:
+La Confédération a le droit exclusif d’assurer le transport régulier et professionnel de voyageurs tant que ce droit n’est pas limité par d’autres actes normatifs ou des traités internationaux.
 
-a.
-
-station, une gare, un arrêt, un débarcadère ou une station d’installation de
-transport à câbles;
-
-b.
-
-véhicules, outre les moyens de transport routiers et ferroviaires, les bateaux,
-les cabines, les banquettes des télésièges et les nacelles des installations de
-transport à câbles;
-
-c.
-
-transport de voyageurs, outre le transport de personnes, le transport de voitures de tourisme, de voitures de tourisme lourdes, de minibus et d’autocars,
-lorsque ces véhicules sont accompagnés.
-
-3 Le transport de voyageurs comprend le transport de bagages.
-
-Art. 3
-
-Fonction de desserte
-
-1 Le transport régulier et professionnel de voyageurs remplit une fonction de des-
-
-serte lorsqu’il dessert des localités habitées toute l’année.
-2 Le Conseil fédéral détermine à quelles conditions un groupe d’habitations est
-
-considéré comme une localité au sens de l’al. 1, en particulier le nombre minimal
-d’habitants.
-
-Section 2
-
-Régale du transport de voyageurs
-
-Art. 46
-
-Principe
-
-La Confédération a le droit exclusif d’assurer le transport régulier et professionnel
-de voyageurs tant que ce droit n’est pas limité par d’autres actes normatifs ou des
-traités internationaux.
-Art. 5
-
-Dérogations
+###### Art. 5 Dérogations
 
 Le Conseil fédéral peut autoriser des dérogations à la régale du transport de voyageurs.
-Art. 6
 
-Concessions de transport de voyageurs
+###### Art. 6 Concessions de transport de voyageurs
 
-1 Après avoir consulté les cantons concernés, la Confédération peut octroyer à des
+<sup>1</sup> Après avoir consulté les cantons concernés, la Confédération peut octroyer à des entreprises des concessions de transport de voyageurs professionnel et régulier (concessions). Les art. 7 et 8 sont réservés.
 
-entreprises des concessions de transport de voyageurs professionnel et régulier
-(concessions). Les art. 7 et 8 sont réservés.
-2 L’entreprise est tenue d’appliquer le droit du transport de voyageurs conformément
+<sup>2</sup> L’entreprise est tenue d’appliquer le droit du transport de voyageurs conformément à la législation et à la concession.
 
-à la législation et à la concession.
+<sup>3</sup> La concession est octroyée pour une durée maximale de 25 ans et, pour les installations à câbles, pour une durée maximale de 40 ans.[^8] Elle peut être transférée, modifiée et renouvelée.
 
-6
+<sup>4</sup> L’Office fédéral des transports (OFT) est compétent pour l’octroi, le transfert, la modification, le renouvellement, le retrait, l’annulation et la révocation des concessions.[^9]
 
-2
+<sup>5</sup> Une concession de transport de voyageurs au sens de la présente loi n’est pas considérée comme un marché public au sens de l’art. 9 de la loi fédérale du 21 juin 2019 sur les marchés publics[^10].[^11]
 
-Erratum de la CdR de l’Ass. féd. du 25 fév. 2020, publié le 3 mars 2020 (RO 2020 627).
+###### Art. 7 Transports de moindre importance de voyageurs
 
-Transport de voyageurs. L
+<sup>1</sup> Les téléskis et les petits téléphériques et funiculaires sans fonction de desserte sont soumis à une autorisation du canton.
 
-745.1
+<sup>2</sup> Le Conseil fédéral peut prévoir que les cantons accordent des autorisations pour d’autres offres de transport de moindre importance.
 
-3 La concession est octroyée pour une durée maximale de 25 ans et, pour les installa-
+<sup>3</sup> Il peut prévoir des allégements pour ces transports.
 
-tions à câbles, pour une durée maximale de 40 ans.7 Elle peut être transférée, modifiée et renouvelée.
-4 L’Office fédéral des transports (OFT) est compétent pour l’octroi, le transfert, la
+<sup>4</sup> L’autorisation est octroyée pour une durée maximale de dix ans. Elle peut être transférée, modifiée et renouvelée.
 
-modification, le renouvellement, le retrait, l’annulation et la révocation des concessions.8
-Art. 7
+###### Art. 8 Transport international de voyageurs
 
-Transports de moindre importance de voyageurs
+<sup>1</sup> Le DETEC peut octroyer des autorisations portant exclusivement sur le transport international de voyageurs.
 
-1 Les téléskis et les petits téléphériques et funiculaires sans fonction de desserte sont
+<sup>2</sup> Afin d’unifier les normes sur le transport international de voyageurs, le Conseil fédéral peut édicter des dispositions dérogeant à la présente loi.
 
-soumis à une autorisation du canton.
-2 Le Conseil fédéral peut prévoir que les cantons accordent des autorisations pour
+<sup>3</sup> Le Conseil fédéral peut conclure des accords avec des États étrangers qui prévoient la reconnaissance réciproque d’autorisations et de dispositions dérogeant à la présente loi.
 
-d’autres offres de transport de moindre importance.
-3 Il peut prévoir des allégements pour ces transports.
-4 L’autorisation est octroyée pour une durée maximale de dix ans. Elle peut être
+<sup>4</sup> L’autorisation est octroyée pour une durée maximale de cinq ans. Elle peut être modifiée et renouvelée, mais ne peut être transmise.
 
-transférée, modifiée et renouvelée.
-Art. 8
+<sup>5</sup> La modification et le renouvellement des autorisations relèvent de la compétence de l’OFT.
 
-Transport international de voyageurs
+###### Art. 9 Conditions de l’octroi, du retrait et de la révocation de concessions et d’autorisations
 
-1 Le DETEC peut octroyer des autorisations portant exclusivement sur le transport
+<sup>1</sup> L’entreprise requérante doit disposer des autorisations nécessaires pour emprunter les voies de communications et les stations. En ce qui concerne l’exploitation de trolleybus, l’entreprise doit notamment disposer d’une autorisation cantonale d’utiliser la voie publique pour des installations électriques.
 
-international de voyageurs.
-2 Afin d’unifier les normes sur le transport international de voyageurs, le Conseil
+<sup>2</sup>
 
-fédéral peut édicter des dispositions dérogeant à la présente loi.
-3 Le Conseil fédéral peut conclure des accords avec des États étrangers qui prévoient
+L’entreprise doit prouver:
 
-la reconnaissance réciproque d’autorisations et de dispositions dérogeant à la présente loi.
-4 L’autorisation est octroyée pour une durée maximale de cinq ans. Elle peut être
-modifiée et renouvelée, mais ne peut être transmise.
-5 La modification et le renouvellement des autorisations relèvent de la compétence
+- a. que la prestation de transport prévue peut être fournie de façon appropriée et économique, notamment sans être contraire à des intérêts essentiels de l’aménagement du territoire et de la protection de l’environnement;
+- b. qu’elle ne crée pas, du point de vue de l’économie nationale, une concurrence préjudiciable à l’offre des autres entreprises de transports, notamment:
+- 1. qu’elle ne met pas en péril l’existence des offres de transport qui font l’objet d’une concession fédérale (trafic grandes lignes),
+- 2. qu’elle complète les offres de transport cofinancées par des contributions d’exploitation ou d’investissement des pouvoirs publics (trafic régional);
+- c. qu’elle dispose de tous les droits requis pour l’utilisation des voies de circulation;
+- d. qu’elle garantit le respect des dispositions légales;
+- e. qu’elle respecte les prescriptions du droit du travail et garantit les conditions de travail usuelles dans la branche.[^12]
 
-de l’OFT.
-Art. 9
+<sup>3</sup>
 
-Conditions de l’octroi, du retrait et de la révocation de concessions et
-d’autorisations
+L’OFT retire la concession ou l’autorisation après consultation des cantons concernés, sans indemnisation, entièrement ou partiellement, dans les cas suivants:
 
-1 L’entreprise requérante doit disposer des autorisations nécessaires pour emprunter
-les voies de communications et les stations. En ce qui concerne l’exploitation de
-trolleybus, l’entreprise doit notamment disposer d’une autorisation cantonale d’utiliser la voie publique pour des installations électriques.
-2 L’entreprise doit prouver:
+- a. l’entreprise n’exerce pas ou n’exerce que partiellement les droits qui lui sont conférés;
+- b. les conditions d’octroi ne sont plus remplies;
+- c. l’entreprise manque gravement ou à plusieurs reprises aux obligations prévues par la loi, la concession ou l’autorisation.[^13]
 
-7
-8
+<sup>4</sup> L’OFT peut en outre retirer la concession pour les prestations commandées si l’entreprise n’atteint pas en plusieurs points ou en un point essentiel les objectifs d’une convention d’objectifs (art. 33) ou d’une convention d’adjudication (art. 32k).[^14]
 
-Nouvelle teneur selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
+<sup>5</sup> Il révoque la concession ou l’autorisation si des intérêts publics prépondérants le justifient. L’entreprise est indemnisée en conséquence.[^15]
 
-3
-
-745.1
-
-Transport de voyageurs
-
-a.
-
-que la prestation de transport prévue peut être fournie de façon appropriée et
-économique, notamment sans être contraire à des intérêts essentiels de l’aménagement du territoire et de la protection de l’environnement;
-
-b.
-
-qu’elle ne crée pas, du point de vue de l’économie nationale, une concurrence
-préjudiciable à l’offre des autres entreprises de transports, notamment:
-1. qu’elle ne met pas en péril l’existence des offres de transport qui font
-l’objet d’une concession fédérale (trafic grandes lignes),
-2. qu’elle complète les offres de transport cofinancées par des contributions
-d’exploitation ou d’investissement des pouvoirs publics (trafic régional);
-
-c.
-
-qu’elle dispose de tous les droits requis pour l’utilisation des voies de circulation;
-
-d.
-
-qu’elle garantit le respect des dispositions légales;
-
-e.
-
-qu’elle respecte les prescriptions du droit du travail et garantit les conditions
-de travail usuelles dans la branche.9
-
-3 L’OFT retire la concession ou l’autorisation après consultation des cantons concer-
-
-nés, sans indemnisation, entièrement ou partiellement, dans les cas suivants:
-a.
-
-l’entreprise n’exerce pas ou n’exerce que partiellement les droits qui lui sont
-conférés;
-
-b.
-
-les conditions d’octroi ne sont plus remplies;
-
-c.
-
-l’entreprise manque gravement ou à plusieurs reprises aux obligations prévues par la loi, la concession ou l’autorisation.10
-
-4 L’OFT peut en outre retirer la concession pour les prestations commandées si
-l’entreprise n’atteint pas en plusieurs points ou en un point essentiel les objectifs
-d’une convention d’objectifs (art. 33) ou d’une convention d’adjudication (art.
-32k).11
-5 Il révoque la concession ou l’autorisation si des intérêts publics prépondérants le
-
-justifient. L’entreprise est indemnisée en conséquence.12
-Art. 10
-
-Allègements pour raisons importantes
+###### Art. 10 Allègements pour raisons importantes
 
 Pour des raisons importantes, notamment en situation d’urgence, l’autorité compétente pour l’octroi de la concession ou de l’autorisation peut autoriser des allègements en dérogation aux dispositions de la loi, de la concession ou de l’autorisation.
 
-9
+###### Art. 11 Conditions supplémentaires pour les offres de trafic intérieur sans fonction de desserte
 
-10
+Les concessions et les autorisations portant sur des offres sans fonction de desserte ne peuvent être octroyées que si les conditions supplémentaires suivantes sont remplies:
 
-11
-12
+- a. l’emplacement, le mode de transport et la prestation offerte sont appropriés;
+- b. le point de départ des courses planifiées est facilement accessible par les transports publics;
+- c. la nouvelle offre ne met pas économiquement en danger l’offre existante, adaptée aux besoins;
+- d. l’équipement touristique existant ou projeté dans le domaine de l’offre planifiée permet une demande suffisante pour couvrir les coûts d’exploitation;
+- e. l’offre existante d’une région est bien utilisée et la nouvelle offre ne réduit pas considérablement cette utilisation;
+- f. le financement et la rentabilité prévus permettent un entretien conforme aux exigences en matière de sécurité de l’exploitation et un amortissement suffisant des constructions, installations et véhicules nécessaires.
 
-4
+# Section 3 Obligations fondamentales des entreprises
 
-Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de
-l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
-FF 2016 8399).
-Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de
-l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
-FF 2016 8399).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+###### Art. 12 Obligation de transporter
 
-Transport de voyageurs. L
+<sup>1</sup>
 
-Art. 11
+Les entreprises doivent effectuer le transport si les conditions suivantes sont remplies:
 
-745.1
+- a. le voyageur ou l’expéditeur se conforme aux dispositions légales et tarifaires;
+- b. le transport est possible avec le personnel et les moyens qui permettent d’assurer le trafic normal;
+- c. aucune circonstance que l’entreprise ne peut prévenir et dont elle ne peut éviter les conséquences n’empêche le transport.
 
-Conditions supplémentaires pour les offres de trafic intérieur sans
-fonction de desserte
+<sup>2</sup> Le Conseil fédéral détermine les personnes et les objets qui, pour des motifs d’hygiène et de sécurité, peuvent être exclus du transport ou n’y être admis qu’à certaines conditions.
 
-Les concessions et les autorisations portant sur des offres sans fonction de desserte
-ne peuvent être octroyées que si les conditions supplémentaires suivantes sont remplies:
-a.
+<sup>3</sup> Lorsqu’une entreprise ne s’acquitte pas de son obligation de transporter, l’ayant droit peut demander des dommages-intérêts.
 
-l’emplacement, le mode de transport et la prestation offerte sont appropriés;
+###### Art. 13 Obligation d’établir des horaires
 
-b.
+<sup>1</sup> Les entreprises qui disposent d’une concession selon l’art. 6 ou d’une autorisation selon l’art. 8 sont tenues d’établir des horaires.
 
-le point de départ des courses planifiées est facilement accessible par les
-transports publics;
+<sup>2</sup> Les horaires des entreprises qui disposent d’une concession selon l’art. 6 doivent être réunis dans un recueil commun et public. Leur diffusion hors du recueil public n’est soumise à aucune restriction et ne peut être soumise à aucun émolument.
 
-c.
+<sup>3</sup> Le Conseil fédéral règle la procédure d’élaboration et de publication des horaires en tenant compte des dispositions internationales et des délais qui y sont fixés. Il prévoit dans le cadre de cette procédure une consultation des cantons et des entreprises de transport ferroviaire.[^16] [^17]
 
-la nouvelle offre ne met pas économiquement en danger l’offre existante,
-adaptée aux besoins;
+###### Art. 14 Obligation d’exploiter
 
-d.
+<sup>1</sup> Les entreprises doivent effectuer toutes les courses figurant dans les horaires, sauf si elles en sont empêchées par des circonstances qu’elles ne pouvaient prévenir et dont elles ne pouvaient éviter les conséquences.
 
-l’équipement touristique existant ou projeté dans le domaine de l’offre planifiée permet une demande suffisante pour couvrir les coûts d’exploitation;
+<sup>2</sup> Lorsqu’une entreprise ne s’acquitte pas de l’obligation d’exploiter, l’ayant droit peut demander des dommages-intérêts.
 
-e.
+###### Art. 15[^18] Obligation d’établir les tarifs
 
-l’offre existante d’une région est bien utilisée et la nouvelle offre ne réduit
-pas considérablement cette utilisation;
+<sup>1</sup> Les entreprises établissent les tarifs de leurs prestations. Le tarif énumère les conditions auxquelles est applicable le prix défini pour le transport et les autres prestations y afférentes.
 
-f.
+<sup>2</sup> Les tarifs sont définis en fonction de l’ampleur et de la qualité de la prestation ainsi que des coûts de l’offre. Ils servent à obtenir des recettes adéquates.
 
-le financement et la rentabilité prévus permettent un entretien conforme aux
-exigences en matière de sécurité de l’exploitation et un amortissement suffisant des constructions, installations et véhicules nécessaires.
+<sup>3</sup> Ils prévoient des conditions comparables pour les clients qui se trouvent dans des situations comparables. Ils ne restreignent pas de manière disproportionnée le choix entre diverses offres de prestations.
 
-Section 3
+<sup>4</sup>
 
-Obligations fondamentales des entreprises
+Les entreprises peuvent fixer leurs tarifs:
 
-Art. 12
+- a. de sorte qu’un équilibrage des produits de lignes d’un même secteur soit possible;
+- b. de manière à atténuer les pics de demande et à équilibrer le taux d’utilisation des véhicules et de l’infrastructure, étant entendu que les titres de transport à tarif normal doivent être valables pour toutes les catégories d’un moyen de transport, indépendamment du créneau horaire.
 
-Obligation de transporter
+<sup>5</sup> Les tarifs doivent être appliqués à tous de manière identique. Ils doivent être publiés.
 
-1 Les entreprises doivent effectuer le transport si les conditions suivantes sont rem-
+<sup>6</sup> Les entreprises peuvent conclure des accords particuliers prévoyant des réductions de prix ou d’autres avantages.
 
-plies:
-a.
+<sup>7</sup> Elles présentent à l’OFT, sur demande, toutes les bases de calcul, notamment les comptes de résultats par ligne.
 
-le voyageur ou l’expéditeur se conforme aux dispositions légales et tarifaires;
+###### Art. 15a[^19] Obligation d’informer
 
-b.
+<sup>1</sup> Les entreprises informent les voyageurs avant et pendant les courses, notamment sur les retards et les suppressions de courses.
 
-le transport est possible avec le personnel et les moyens qui permettent
-d’assurer le trafic normal;
+<sup>2</sup> Elles informent le voyageur des droits que lui confère la présente loi.
 
-c.
+###### Art. 16 Service direct
 
-aucune circonstance que l’entreprise ne peut prévenir et dont elle ne peut
-éviter les conséquences n’empêche le transport.
+<sup>1</sup> Pour le trafic longues distances, le trafic régional ainsi que le trafic local, les entreprises offrent en règle générale un seul contrat de transport au voyageur qui doit emprunter le réseau de différentes entreprises. Si le besoin en est avéré, elles sont tenues de proposer un service direct pour le trafic longues distances et le trafic régional.
 
-2 Le Conseil fédéral détermine les personnes et les objets qui, pour des motifs
+<sup>2</sup> À cet effet, les entreprises établissent en commun des tarifs et des titres de transport.
 
-d’hygiène et de sécurité, peuvent être exclus du transport ou n’y être admis qu’à
-certaines conditions.
-3 Lorsqu’une entreprise ne s’acquitte pas de son obligation de transporter, l’ayant
-droit peut demander des dommages-intérêts.
+###### Art. 17 Organisation
 
-Art. 13
+<sup>1</sup>
 
-Obligation d’établir des horaires
+Afin de garantir le service direct, les entreprises règlent leurs relations réciproques. Elles fixent notamment:
 
-1 Les entreprises qui disposent d’une concession selon l’art. 6 ou d’une autorisation
+- a. les domaines de collaboration;
+- b. les conditions de participation au service direct;
+- c. la répartition des coûts administratifs communs;
+- d. la répartition des recettes provenant du transport de voyageurs;
+- e. la responsabilité collective et l’action récursoire.
 
-selon l’art. 8 sont tenues d’établir des horaires.
+<sup>2</sup> Lorsqu’un service direct est particulièrement important, l’OFT peut imposer d’autres exigences à l’organisation.
 
-5
+<sup>3</sup> Les accords sur le service direct et la responsabilité ne doivent tenir compte des intérêts particuliers des entreprises que dans la mesure où les intérêts globaux des transports publics ne sont pas lésés. Ces accords doivent être soumis à l’approbation de l’OFT.
 
-745.1
+<sup>4</sup> Si les entreprises n’assurent pas dans un délai raisonnable un service direct répondant aux besoins, l’OFT prend les décisions nécessaires.
 
-Transport de voyageurs
+###### Art. 18 Autres obligations
 
-2 Les horaires des entreprises qui disposent d’une concession selon l’art. 6 doivent
+<sup>1</sup>
 
-être réunis dans un recueil commun et public. Leur diffusion hors du recueil public
-n’est soumise à aucune restriction et ne peut être soumise à aucun émolument.
-3 Le Conseil fédéral règle la procédure d’élaboration et de publication des horaires
+Les entreprises sont tenues:
 
-en tenant compte des dispositions internationales et des délais qui y sont fixés. Il
-prévoit dans le cadre de cette procédure une consultation des cantons et des entreprises de transport ferroviaire.13 14
-Art. 14
+- a. de coordonner leurs prestations, si nécessaire, avec celles des autres entreprises de transports publics;
+- b. de respecter les normes minimales en matière de qualité, de sécurité et de statut des employés;
+- c.[^20] de mettre en place une procédure de traitement des recours liés aux droits des voyageurs fixés dans la présente loi.
 
-Obligation d’exploiter
+<sup>2</sup> Le Conseil fédéral fixe les normes minimales.
 
-1 Les entreprises doivent effectuer toutes les courses figurant dans les horaires, sauf
+# Section 3a[^21] Utilisation des installations et des véhicules
 
-si elles en sont empêchées par des circonstances qu’elles ne pouvaient prévenir et
-dont elles ne pouvaient éviter les conséquences.
-2 Lorsqu’une entreprise ne s’acquitte pas de l’obligation d’exploiter, l’ayant droit
-peut demander des dommages-intérêts.
+###### Art. 18a Prescriptions d’utilisation
 
-Art. 1515
+<sup>1</sup> Les entreprises peuvent édicter des prescriptions relatives à l’utilisation des installations et des véhicules, dans la mesure où ces prescriptions sont nécessaires à la sécurité et au bon déroulement de l’exploitation des installations et des véhicules et où les comportements imposés par ces prescriptions ne résultent pas du contrat de transport.
 
-Obligation d’établir les tarifs
+<sup>2</sup> Elles peuvent édicter des décisions d’exécution des prescriptions d’utilisation.
 
-1 Les entreprises établissent les tarifs de leurs prestations. Le tarif énumère les
+<sup>3</sup> Elles publient les prescriptions d’utilisation.
 
-conditions auxquelles est applicable le prix défini pour le transport et les autres
-prestations y afférentes.
-2 Les tarifs sont définis en fonction de l’ampleur et de la qualité de la prestation ainsi
+###### Art. 18b Utilisations annexes
 
-que des coûts de l’offre. Ils servent à obtenir des recettes adéquates.
-3 Ils prévoient des conditions comparables pour les clients qui se trouvent dans des
+<sup>1</sup>
 
-situations comparables. Ils ne restreignent pas de manière disproportionnée le choix
-entre diverses offres de prestations.
-4 Les entreprises peuvent fixer leurs tarifs:
+Les entreprises peuvent mettre les installations et les véhicules à la disposition de tiers en vue d’utilisations commerciales annexes autres que le transport si:
 
-a.
+- a. ces utilisations commerciales annexes n’entravent pas le transport;
+- b. les installations et les véhicules sont également accessibles à des utilisations annexes non commerciales.
 
-de sorte qu’un équilibrage des produits de lignes d’un même secteur soit
-possible;
+<sup>2</sup> Les entreprises peuvent soumettre à autorisation les utilisations annexes lorsqu’elles relèvent de l’usage commun accru de leurs installations et véhicules.
 
-b.
+<sup>3</sup> La rémunération pour les utilisations annexes non commerciales relevant de l’usage commun ou accru des installations et véhicules ne doit pas dépasser les frais qu’elles occasionnent.
 
-de manière à atténuer les pics de demande et à équilibrer le taux d’utilisation
-des véhicules et de l’infrastructure, étant entendu que les titres de transport à
-tarif normal doivent être valables pour toutes les catégories d’un moyen de
-transport, indépendamment du créneau horaire.
+<sup>4</sup> Les litiges entre les utilisateurs commerciaux et les entreprises relèvent de la juridiction civile.
 
-5 Les tarifs doivent être appliqués à tous de manière identique. Ils doivent être pu-
+# Section 4 Contrat de transport de voyageurs
 
-bliés.
+###### Art. 19 Contrat
 
-13
+<sup>1</sup> Par le contrat de transport de voyageurs, l’entreprise s’engage, moyennant un prix, à transporter une personne d’une station à une autre.
 
-14
+<sup>2</sup> Le contrat confère au voyageur le droit d’utiliser les prestations annoncées dans l’horaire ainsi que les prestations supplémentaires accessibles au public.
 
-15
+<sup>3</sup> Lorsqu’elle effectue un trafic international de voyageurs selon l’art. 8, l’entreprise délivre à tous les voyageurs un titre de transport individuel ou collectif. L’OFT fixe les normes minimales.
 
-6
+###### Art. 20 Voyageurs sans titre de transport
 
-Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation
-de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
-FF 2016 8399).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
+<sup>1</sup> Le voyageur qui ne peut présenter un titre de transport valable doit attester de son identité et payer le prix de sa course ainsi qu’un supplément.[^22] S’il ne paie pas immédiatement, il est appelé à fournir des sûretés. À défaut, il peut être exclu du transport.
 
-Transport de voyageurs. L
+<sup>2</sup> Les tarifs fixent le montant du supplément. Ils règlent les cas de dispense ou de restitution.
 
-745.1
+<sup>3</sup>
 
-6 Les entreprises peuvent conclure des accords particuliers prévoyant des réductions
-de prix ou d’autres avantages.
-7 Elles présentent à l’OFT, sur demande, toutes les bases de calcul, notamment les
+Le montant du supplément est fixé en fonction des facteurs suivants:
 
-comptes de résultats par ligne.
-Art. 16
+- a. le manque à gagner qu’occasionnent les voyageurs sans titre de transport valable;
+- b. les frais que le voyageur occasionne.
 
-Service direct
+<sup>4</sup>
 
-1 Pour le trafic longues distances, le trafic régional ainsi que le trafic local, les entre-
+Le supplément peut être réduit ou annulé si le voyageur:
 
-prises offrent en règle générale un seul contrat de transport au voyageur qui doit
-emprunter le réseau de différentes entreprises. Si le besoin en est avéré, elles sont
-tenues de proposer un service direct pour le trafic longues distances et le trafic
-régional.
-2 À cet effet, les entreprises établissent en commun des tarifs et des titres de trans-
+- a. a annoncé spontanément qu’il n’avait pas de titre de transport valable;
+- b. présente un titre de transport qu’il aurait dû oblitérer lui-même.
 
-port.
-Art. 17
+<sup>5</sup> Le supplément peut être augmenté en cas de récidive.
 
-Organisation
+<sup>6</sup> Tout titre de transport utilisé abusivement peut être retiré.
 
-1 Afin de garantir le service direct, les entreprises règlent leurs relations réciproques.
+<sup>7</sup> Les poursuites pénales sont réservées.
 
-Elles fixent notamment:
-a.
+###### Art. 20a[^23] Systèmes d’information sur les voyageurs sans titre de transport valable
 
-les domaines de collaboration;
+<sup>1</sup>
 
-b.
+Les entreprises concessionnaires peuvent exploiter des systèmes d’information automatisés pour:
 
-les conditions de participation au service direct;
+- a. percevoir des suppléments pour voyage sans titre de transport valable;
+- b. augmenter le supplément pour voyage sans titre de transport valable si le voyageur récidive dans les deux ans;
+- c. porter plainte pour utilisation d’un véhicule sans titre de transport valable.
 
-c.
+<sup>2</sup>
 
-la répartition des coûts administratifs communs;
+Elles peuvent y traiter les données suivantes:
 
-d.
+- a. les informations nécessaires à l’identification de la personne concernée;
+- b. le motif de la perception du supplément;
+- c. la date et l’heure de la perception du supplément;
+- d. les données actuelles des systèmes d’information d’autres entreprises concessionnaires afin de définir le montant du supplément pour voyage sans titre de transport valable;
+- e. les informations sur les plaintes déposées et sur l’état d’avancement des procédures pénales.
 
-la répartition des recettes provenant du transport de voyageurs;
+<sup>3</sup> Elles peuvent rendre les données visées à l’al. 2, let. a à d, accessibles en ligne à d’autres entreprises concessionnaires ou leur communiquer ces données d’une autre manière, afin que ces entreprises puissent définir le montant du supplément pour voyage sans titre de transport valable. Si les entreprises communiquent ces données d’une autre manière, elles informent ces dernières sans délai des mutations de ces données.
 
-e.
+<sup>4</sup>
 
-la responsabilité collective et l’action récursoire.
+Les données sont effacées:
 
-2 Lorsqu’un
+- a. immédiatement s’il est établi que la personne concernée n’a pas occasionné de manque à gagner;
+- b. au bout de deux ans à condition que la personne concernée ait acquitté les suppléments et qu’elle n’ait pas récidivé durant cette période; les données peuvent être conservées durant dix ans au plus si elles sont nécessaires au recouvrement des créances de la personne concernée.
 
-service direct est particulièrement important, l’OFT peut imposer
-d’autres exigences à l’organisation.
+<sup>5</sup> Les systèmes d’information visés à l’al. 1 peuvent également être exploités par l’organisation faîtière des entreprises de transports publics; dans ce cas, les al. 2 à 4 sont applicables par analogie.
 
-3 Les accords sur le service direct et la responsabilité ne doivent tenir compte des
+<sup>6</sup>
 
-intérêts particuliers des entreprises que dans la mesure où les intérêts globaux des
-transports publics ne sont pas lésés. Ces accords doivent être soumis à l’approbation
-de l’OFT.
-4 Si les entreprises n’assurent pas dans un délai raisonnable un service direct répondant aux besoins, l’OFT prend les décisions nécessaires.
+Le Conseil fédéral règle notamment:
 
-Art. 18
+- a. les modalités de l’accès en ligne aux données;
+- b. l’exercice, par la personne concernée, du droit d’accès aux données et de rectification de celles-ci;
+- c. les exigences auxquelles doit satisfaire la sécurité des données;
+- d. les délais de suppression et de destruction des données.
 
-Autres obligations
+###### Art. 21[^24] Retards: droit de poursuivre le voyage
 
-1 Les entreprises sont tenues:
+Si un voyageur manque une course du fait du retard ou de la suppression d’une course en trafic concessionnaire, il a le droit de poursuivre son voyage avec la prochaine course appropriée sans frais supplémentaires.
 
-a.
+###### Art. 21a[^25] Retards: remboursement
 
-de coordonner leurs prestations, si nécessaire, avec celles des autres entreprises de transports publics;
+Si le voyageur peut rendre vraisemblable que le but du voyage ne peut plus être réalisé du fait du retard ou de la suppression d’une course en trafic concessionnaire, il peut:
 
-b.
+- a. ne pas entamer le voyage et exiger le remboursement intégral du prix de la course;
+- b. retourner immédiatement à la station de départ et exiger le remboursement intégral du prix de la course;
+- c. renoncer à poursuivre son voyage et exiger le remboursement au prorata du prix de la course.
 
-de respecter les normes minimales en matière de qualité, de sécurité et de
-statut des employés.
+###### Art. 21b[^26] Retards: indemnisation
 
-2 Le Conseil fédéral fixe les normes minimales.
+<sup>1</sup> Lorsqu’un retard ou la suppression d’une course en trafic concessionnaire n’a pas donné lieu au remboursement du prix de la course, le voyageur peut exiger de l’entreprise une indemnisation.
 
-7
+<sup>2</sup> Le Conseil fédéral règle les modalités de l’indemnisation.
 
-745.1
+###### Art. 21c[^27] Retards: assistance
 
-Transport de voyageurs
+<sup>1</sup> En cas de retard de plus de 60 minutes à l’arrivée ou au départ en trafic concessionnaire, l’entreprise offre aux voyageurs une assistance adéquate.
 
-Section 3a16 Utilisation des installations et des véhicules
-Art. 18a
+<sup>2</sup> Le Conseil fédéral règle les modalités de l’obligation d’assistance.
 
-Prescriptions d’utilisation
+###### Art. 21d[^28] Retards: responsabilité
 
-1 Les entreprises peuvent édicter des prescriptions relatives à l’utilisation des instal-
+<sup>1</sup> Dans le trafic concessionnaire, l’entreprise répond du dommage direct résultant de l’inobservation de l’horaire, comme les frais d’hébergement et de nourriture, lorsque cela entraîne pour le voyageur la rupture de la dernière correspondance prévue à l’horaire ou que le voyageur n’atteint pas la dernière destination prévue.
 
-lations et des véhicules, dans la mesure où ces prescriptions sont nécessaires à la
-sécurité et au bon déroulement de l’exploitation des installations et des véhicules et
-où les comportements imposés par ces prescriptions ne résultent pas du contrat de
-transport.
-2 Elles peuvent édicter des décisions d’exécution des prescriptions d’utilisation.
-3 Elles publient les prescriptions d’utilisation.
+<sup>2</sup> Elle est déchargée de sa responsabilité si elle prouve que le dommage est dû à une faute du voyageur ou à des circonstances que l’entreprise ne pouvait prévenir et dont elle ne pouvait éviter les conséquences.
 
-Art. 18b
+<sup>3</sup> Les autres prétentions à des dommages-intérêts pour retard sont exclues.
 
-Utilisations annexes
+###### Art. 22[^29] Conditions générales
 
-1 Les entreprises peuvent mettre les installations et les véhicules à la disposition de
+Les entreprises peuvent édicter des conditions générales relatives à l’utilisation des installations et des véhicules ainsi qu’au comportement des voyageurs durant le transport. Elles peuvent y prévoir des indemnisations en cas d’infraction aux prescriptions d’utilisation.
 
-tiers en vue d’utilisations commerciales annexes autres que le transport si:
-a.
+###### Art. 23 Bagages à main
 
-ces utilisations commerciales annexes n’entravent pas le transport;
+<sup>1</sup> Pour autant que les conditions le permettent, le voyageur peut prendre gratuitement avec lui dans le véhicule des objets faciles à porter (bagages à main).
 
-b.
+<sup>2</sup>
 
-les installations et les véhicules sont également accessibles à des utilisations
-annexes non commerciales.
+L’entreprise répond de la perte ou de l’avarie des bagages à main:
 
-2 Les entreprises peuvent soumettre à autorisation les utilisations annexes lorsqu’elles relèvent de l’usage commun accru de leurs installations et véhicules.
-3 La
+- a. lorsque cette perte ou cette avarie résulte d’un accident au cours duquel le voyageur qui transportait les bagages a été blessé ou tué et que l’entreprise répond des lésions corporelles subies;
+- b. lorsqu’elle a causé cette perte ou cette avarie d’une autre manière, sauf si elle prouve qu’aucune faute ne lui est imputable.
 
-rémunération pour les utilisations annexes non commerciales relevant de
-l’usage commun ou accru des installations et véhicules ne doit pas dépasser les frais
-qu’elles occasionnent.
+<sup>3</sup> Le voyageur répond de tout dommage causé par ses bagages à main, sauf s’il prouve qu’aucune faute ne lui est imputable.
 
-4 Les litiges entre les utilisateurs commerciaux et les
+###### Art. 23a[^30] Bicyclettes
 
-entreprises relèvent de la
+L’entreprise autorise le voyageur à emporter sa bicyclette dans le véhicule si cela ne porte pas préjudice au transport. Elle peut exiger un paiement pour cette prestation.
 
-juridiction civile.
+# Section 5 Transport de bagages
 
-Section 4
+###### Art. 24 Contrat
 
-Contrat de transport de voyageurs
+<sup>1</sup> Par le contrat de transport de bagages, l’entreprise s’engage envers l’expéditeur, moyennant un prix, à déplacer un bagage d’une station à une autre et à le délivrer contre une pièce justificative.
 
-Art. 19
+<sup>2</sup> Le contrat est conclu dès que l’entreprise a accepté le bagage en vue de son transport.
 
-Contrat
+<sup>3</sup> En règle générale, l’expédition du bagage ne s’effectue que sur présentation d’un titre de transport valable. Toutefois, les tarifs peuvent prévoir la possibilité d’expédier un bagage sans présentation d’un titre de transport valable, moyennant un prix de transport majoré.
 
-1 Par le contrat de transport de voyageurs, l’entreprise s’engage, moyennant un prix,
+###### Art. 25 Obligations accessoires de l’expéditeur
 
-à transporter une personne d’une station à une autre.
-2 Le contrat confère au voyageur le droit d’utiliser les prestations annoncées dans
+<sup>1</sup>
 
-l’horaire ainsi que les prestations supplémentaires accessibles au public.
-3 Lorsqu’elle effectue un trafic international de voyageurs selon l’art. 8, l’entreprise
+Il incombe à l’expéditeur:
 
-délivre à tous les voyageurs un titre de transport individuel ou collectif. L’OFT fixe
-les normes minimales.
+- a. de remettre à l’entreprise les pièces qu’exigent les douanes, la police ou d’autres autorités;
+- b. d’emballer le bagage de telle sorte qu’il ne risque pas de causer un dommage corporel ou matériel et qu’il soit préservé de la perte ou de l’avarie.
 
-16
+<sup>2</sup> Les tarifs peuvent prévoir que l’expéditeur procède lui-même au chargement, au transbordement et au déchargement du bagage ou y prête son concours.
 
-8
+<sup>3</sup> L’expéditeur qui enfreint une obligation accessoire en supporte les conséquences. Il doit réparer le dommage subi par l’entreprise s’il ne prouve pas qu’il n’a commis aucune faute.
 
-Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
-(RO 2015 3205; FF 2013 6441).
+###### Art. 26 Modalités du transport
 
-Transport de voyageurs. L
+<sup>1</sup> Si un obstacle empêche le transport du bagage, l’entreprise prend les mesures nécessaires pour préserver les intérêts de l’expéditeur. Dans le doute, elle lui demande des instructions.
 
-Art. 20
+<sup>2</sup> Si l’expéditeur ne retire pas le bagage dans les délais, l’entreprise lui demande des instructions. Dans les cas urgents, elle peut prendre de son propre chef les mesures appropriées.
 
-745.1
+<sup>3</sup> Le Conseil fédéral règle les modalités et les conditions applicables à l’exécution du contrat, notamment les délais de livraison.
 
-Voyageurs sans titre de transport
+###### Art. 27 Responsabilité de l’entreprise résultant du contrat de transport
 
-1 Le voyageur qui ne peut présenter un titre de transport valable doit attester de son
+<sup>1</sup> L’entreprise est responsable du dommage résultant de la perte ou de l’avarie du bagage ainsi que de l’inobservation du délai de livraison.
 
-identité et payer le prix de sa course ainsi qu’un supplément.17 S’il ne paie pas
-immédiatement, il est appelé à fournir des sûretés. À défaut, il peut être exclu du
-transport.
-2 Les tarifs fixent le montant du supplément. Ils règlent les cas de dispense ou de
+<sup>2</sup> L’entreprise est déchargée de cette responsabilité si elle prouve que le dommage est dû à une faute de la personne lésée ou à des circonstances qu’elle ne pouvait prévenir et dont elle ne pouvait éviter les conséquences.
 
-restitution.
-3 Le montant du supplément est fixé en fonction des facteurs suivants:
+<sup>3</sup> Le dommage constaté est présumé résulter du transport. Toutefois, lorsque l’entreprise établit l’existence de circonstances particulières, définies par le Conseil fédéral, qui font supposer que le dommage a d’autres causes, l’entreprise n’est responsable que dans la mesure où la personne lésée prouve que le dommage n’est pas dû à ces circonstances.
 
-a.
+# Section 6 Prestations de transport commandées: dispositions générales[^31]
 
-le manque à gagner qu’occasionnent les voyageurs sans titre de transport valable;
+###### Art. 28 Indemnisation des coûts non couverts des prestations de transport commandées[^32]
 
-b.
+<sup>1</sup> Pour la prestation du transport régional de voyageurs qu’ils commandent conjointement, la Confédération et les cantons (commanditaires) indemnisent les entreprises pour les coûts non couverts selon les comptes planifiés.[^33]
 
-les frais que le voyageur occasionne.
+<sup>1bis</sup> Pour l’année 2020, ils indemnisent en outre, dans la proportion des parts fixées conformément à l’art. 30, les entreprises pour les pertes qui subsistent après dissolution de la réserve spéciale visée à l’art. 36, al. 2. Les autres réserves des entreprises ne sont pas prises en considération. L’indemnisation a lieu sur la base des comptes de résultats par ligne des entreprises.[^34]
 
-4 Le supplément peut être réduit ou annulé si le voyageur:
+<sup>2</sup> Le trafic local et les lignes sans fonction de desserte sont exclus des prestations fédérales.
 
-a.
+<sup>2bis</sup> Pour l’année 2020, en dérogation à l’al. 2, la Confédération verse des indemnités au titre du trafic local à hauteur du tiers des pertes financières dues au COVID-19. L’indemnisation a lieu sur la base des comptes de résultats par ligne des entreprises.[^35]
 
-a annoncé spontanément qu’il n’avait pas de titre de transport valable;
+<sup>3</sup> La Confédération prend intégralement en charge les coûts non couverts planifiés des prestations d’importance nationale qu’elle commande. Elle peut indemniser les coûts de prestations relatives à l’offre de transport lorsque celles-ci servent à toutes les entreprises ou sont à leur disposition.[^36]
 
-b.
+<sup>4</sup> La Confédération, les cantons et les communes peuvent commander d’autres offres, des améliorations de l’offre ou des réductions de tarif. Ils supportent les coûts non couverts de ces offres, tels qu’ils résultent du compte planifié.
 
-présente un titre de transport qu’il aurait dû oblitérer lui-même.
+<sup>5</sup> ...[^37]
 
-5 Le supplément peut être augmenté en cas de récidive.
-6 Tout titre de transport utilisé abusivement peut être retiré.
-7 Les poursuites pénales sont réservées.
+###### Art. 28a[^38] Offres touristiques
 
-Art. 20a18
+<sup>1</sup> Si un canton soutient des offres touristiques soumises à concession de transport de voyageurs ou à autorisation cantonale permettant d’exploiter des installations de transport à câbles, la Confédération peut participer au financement.
 
-Systèmes d’information sur les voyageurs sans titre de
-transport valable
+<sup>2</sup>
 
-1 Les entreprises concessionnaires peuvent exploiter des systèmes d’information
-automatisés pour:
+Les aides financières de la Confédération présupposent que:
 
-a.
+- a. les pertes financières dues au COVID-19 subies entre le 1<sup>er</sup> mars et le 30 septembre 2020 dépassent le bénéfice net généré par l’entreprise au cours des exercices 2017 à 2019, déduction faite de toutes les réserves;
+- b. l’entreprise ne verse pas de dividendes pour les exercices 2020 et 2021.
 
-percevoir des suppléments pour voyage sans titre de transport valable;
+<sup>3</sup> L’aide financière fédérale s’élève à 80 % du soutien cantonal.
 
-b.
+###### Art. 28b[^39] Chargement d’automobiles
 
-augmenter le supplément pour voyage sans titre de transport valable si le
-voyageur récidive dans les deux ans;
+<sup>1</sup> Afin de compenser les pertes financières dues au COVID-19 dans le domaine du chargement d’automobiles, la Confédération peut participer au financement de celui-ci pour les années 2020 et 2021.
 
-c.
+<sup>2</sup> Les aides financières de la Confédération sont octroyées à fonds perdus.
 
-porter plainte pour utilisation d’un véhicule sans titre de transport valable.
+<sup>3</sup> Elles sont octroyées à condition que l’entreprise ne verse aucun dividende pour les exercices 2020 et 2021.
 
-2 Elles peuvent y traiter les données suivantes:
+###### Art. 29 Conditions
 
-17
-18
+<sup>1</sup>
 
-a.
+La Confédération indemnise les entreprises répondant aux conditions suivantes:
 
-les informations nécessaires à l’identification de la personne concernée;
+- a. leurs comptes sont présentés conformément aux dispositions de la section 7;
+- b. les comptes, subdivisés en secteurs, attestent les coûts non couverts de chaque secteur;
+- c. le transport régional de voyageurs et, le cas échéant, l’infrastructure ferroviaire sont gérés comme des secteurs distincts;
+- d. la personnalité juridique est indépendante des commanditaires;
+- e. le conseil d’administration ou l’organe comparable ne comprend aucune personne qui participe directement au processus de commande ou est employée dans une unité administrative participant à ce processus.
 
-b.
+<sup>2</sup> La Confédération peut accorder des allègements aux entreprises à faible trafic et aux entreprises étrangères qui exploitent peu de lignes en Suisse.
 
-le motif de la perception du supplément;
+###### Art. 30[^40] Répartition financière
 
-c.
+<sup>1</sup> La part de l’indemnité prise en charge par la Confédération pour les offres commandées par la Confédération et les cantons pour le trafic régional est de 50 %.
 
-la date et l’heure de la perception du supplément;
+<sup>2</sup> Le Conseil fédéral fixe au moins tous les quatre ans les parts respectives de la Confédération et de chacun des cantons dans l’indemnisation. Il consulte les cantons au préalable et tient compte de leurs conditions structurelles.
 
-d.
+<sup>3</sup> Il définit l’écart maximal autorisé d’une période à l’autre pour la part fédérale selon l’al. 1.
 
-les données actuelles des systèmes d’information d’autres entreprises concessionnaires afin de définir le montant du supplément pour voyage sans
-titre de transport valable;
+<sup>4</sup> Si plusieurs cantons participent au financement d’une ligne, leurs parts se calculent, sauf accord contraire, en fonction de la desserte des stations et de la longueur de la ligne exploitée sur leur territoire.
 
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
-Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
-(RO 2015 3205; FF 2013 6441).
+<sup>5</sup> Les cantons déterminent si les communes ou d’autres collectivités participent à l’indemnité.
 
-9
+###### Art. 30a[^41] Crédit d’engagement
 
-745.1
+L’Assemblée fédérale vote tous les quatre ans un crédit d’engagement destiné à indemniser les coûts non couverts des prestations de transport commandées.
 
-Transport de voyageurs
+###### Art. 31[^42] Aides financières
 
-e.
+<sup>1</sup> Lorsqu’une entreprise procède à des investissements dans le secteur des transports, la Confédération peut accorder un cautionnement en faveur des créanciers pour autant que cette opération serve les intérêts des commanditaires. L’OFT règle la forme et les conditions du cautionnement.
 
-les informations sur les plaintes déposées et sur l’état d’avancement des procédures pénales.
+<sup>2</sup> La Confédération peut, dans des cas particuliers, notamment pour promouvoir des solutions innovantes, accorder des contributions pour l’acquisition de véhicules et l’aménagement d’installations et d’équipements et octroyer des prêts sans intérêts.
 
-3 Elles peuvent rendre les données visées à l’al. 2, let. a à d, accessibles en ligne à
-d’autres entreprises concessionnaires ou leur communiquer ces données d’une autre
-manière, afin que ces entreprises puissent définir le montant du supplément pour
-voyage sans titre de transport valable. Si les entreprises communiquent ces données
-d’une autre manière, elles informent ces dernières sans délai des mutations de ces
-données.
-4 Les données sont effacées:
+<sup>3</sup> Pour financer les investissements permettant de renouveler et de moderniser le matériel dans le domaine des transports, elle peut convertir les prêts remboursables en prêts conditionnellement remboursables ou suspendre leur remboursement.
 
-a.
+<sup>4</sup> Les prêts conditionnellement remboursables de la Confédération peuvent, sous réserve des décisions requises par le droit de la société anonyme, être convertis en capital propre, notamment afin de participer à un redressement nécessaire du bilan.[^43]
 
-immédiatement s’il est établi que la personne concernée n’a pas occasionné
-de manque à gagner;
+###### Art. 31a[^44] Prestations de transport et procédure de commande
 
-b.
+<sup>1</sup> Les prestations de transport et l’indemnisation du trafic régional des voyageurs sont fixées au préalable par les commanditaires et l’entreprise dans une convention de prestations écrite basée sur les comptes prévisionnels de l’entreprise. Ces comptes prévisionnels sont fondés sur la convention d’objectifs ou la convention d’adjudication passée entre les commanditaires et l’entreprise.
 
-au bout de deux ans à condition que la personne concernée ait acquitté les
-suppléments et qu’elle n’ait pas récidivé durant cette période; les données
-peuvent être conservées durant dix ans au plus si elles sont nécessaires au
-recouvrement des créances de la personne concernée.
+<sup>2</sup> Le Conseil fédéral établit la procédure de commande, ainsi que les principes des prestations de transport et de l’indemnisation, d’entente avec les cantons. En présence d’une convention d’adjudication, il peut définir une procédure de commande simplifiée. Il respecte l’autonomie des entreprises en matière de gestion.
 
-5 Les systèmes d’information visés à l’al. 1 peuvent également être exploités par
+<sup>3</sup>
 
-l’organisation faîtière des entreprises de transports publics; dans ce cas, les al. 2 à 4
-sont applicables par analogie.
-6 Le Conseil fédéral règle notamment:
+L’offre de transport et l’indemnité sont d’abord déterminées par la demande et par l’infrastructure disponible.[^45] Sont également pris en considération:
 
-a.
+- a. une desserte de base appropriée;
+- b. les enjeux en matière de politique régionale, en particulier les besoins du développement économique de régions périphériques et de montagne;
+- c. les enjeux en matière d’aménagement du territoire;
+- d. les enjeux en matière de protection de l’environnement;
+- e. les intérêts des personnes handicapées.
 
-les modalités de l’accès en ligne aux données;
+<sup>4</sup>
 
-b.
+La convention de prestations contient en particulier les éléments suivants:
 
-l’exercice, par la personne concernée, du droit d’accès aux données et de
-rectification de celles-ci;
+- a. le plan directeur de l’offre et l’horaire;
+- b. la vente et les points de vente ainsi que leur service;
+- c. l’offre concernant le transport de bagages;
+- d. les tarifs à appliquer.
 
-c.
+<sup>5</sup> La conclusion de la convention de prestations confère aux entreprises de transport un droit subjectif à l’indemnité envers chaque commanditaire.
 
-les exigences auxquelles doit satisfaire la sécurité des données;
+<sup>6</sup> En cas de divergences entre les commanditaires et les entreprises lors de la négociation ou de l’exécution d’une convention de prestations, l’OFT fixe les prestations de transport et l’indemnité, compte tenu des principes figurant à l’al. 3.
 
-d.
-
-les délais de suppression et de destruction des données.
-
-Art. 21
-
-Responsabilité de l’entreprise en raison du contrat de transport
-de voyageurs
-
-1 L’entreprise concessionnaire selon l’art. 6 répond du dommage résultant de l’inob-
-
-servation de l’horaire lorsqu’elle entraîne pour le voyageur la rupture de la dernière
-correspondance prévue à l’horaire.
-2 Le Conseil fédéral peut prescrire à l’entreprise d’offrir au voyageur qui manque
-une correspondance autre que la dernière prévue à l’horaire la possibilité de retourner gratuitement à la station de départ ou de continuer son voyage par un autre
-itinéraire sans frais supplémentaires.
-3 L’entreprise est déchargée de cette responsabilité si elle prouve que le dommage
-est dû à une faute du voyageur ou à des circonstances que l’entreprise ne pouvait
-prévenir et dont elle ne pouvait éviter les conséquences.
-
-10
-
-Transport de voyageurs. L
-
-Art. 2219
-
-745.1
-
-Conditions générales
-
-Les entreprises peuvent édicter des conditions générales relatives à l’utilisation des
-installations et des véhicules ainsi qu’au comportement des voyageurs durant le
-transport. Elles peuvent y prévoir des indemnisations en cas d’infraction aux prescriptions d’utilisation.
-Art. 23
-
-Bagages à main
-
-1 Pour autant que les conditions le permettent, le voyageur peut prendre gratuitement
-
-avec lui dans le véhicule des objets faciles à porter (bagages à main).
-2 L’entreprise répond de la perte ou de l’avarie des bagages à main:
-
-a.
-
-lorsque cette perte ou cette avarie résulte d’un accident au cours duquel le
-voyageur qui transportait les bagages a été blessé ou tué et que l’entreprise
-répond des lésions corporelles subies;
-
-b.
-
-lorsqu’elle a causé cette perte ou cette avarie d’une autre manière, sauf si
-elle prouve qu’aucune faute ne lui est imputable.
-
-3 Le voyageur répond de tout dommage causé par ses bagages à main, sauf s’il
-prouve qu’aucune faute ne lui est imputable.
-
-Section 5
-
-Transport de bagages
-
-Art. 24
-
-Contrat
-
-1 Par le contrat de transport de bagages, l’entreprise s’engage envers l’expéditeur,
-
-moyennant un prix, à déplacer un bagage d’une station à une autre et à le délivrer
-contre une pièce justificative.
-2 Le contrat est conclu dès que l’entreprise a accepté le bagage en vue de son trans-
-
-port.
-3 En règle générale, l’expédition du bagage ne s’effectue que sur présentation d’un
-
-titre de transport valable. Toutefois, les tarifs peuvent prévoir la possibilité d’expédier un bagage sans présentation d’un titre de transport valable, moyennant un prix
-de transport majoré.
-Art. 25
-
-Obligations accessoires de l’expéditeur
-
-1 Il incombe à l’expéditeur:
-
-19
-
-a.
-
-de remettre à l’entreprise les pièces qu’exigent les douanes, la police ou
-d’autres autorités;
-
-b.
-
-d’emballer le bagage de telle sorte qu’il ne risque pas de causer un dommage
-corporel ou matériel et qu’il soit préservé de la perte ou de l’avarie.
-
-Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
-1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-
-11
-
-745.1
-
-Transport de voyageurs
-
-2 Les tarifs peuvent prévoir que l’expéditeur procède lui-même au chargement, au
-transbordement et au déchargement du bagage ou y prête son concours.
-3 L’expéditeur qui enfreint une obligation accessoire en supporte les conséquences.
-
-Il doit réparer le dommage subi par l’entreprise s’il ne prouve pas qu’il n’a commis
-aucune faute.
-Art. 26
-
-Modalités du transport
-
-1 Si un obstacle empêche le transport du bagage, l’entreprise prend les mesures
-
-nécessaires pour préserver les intérêts de l’expéditeur. Dans le doute, elle lui demande des instructions.
-2 Si l’expéditeur ne retire pas le bagage dans les délais, l’entreprise lui demande des
-
-instructions. Dans les cas urgents, elle peut prendre de son propre chef les mesures
-appropriées.
-3 Le Conseil fédéral règle les modalités et les conditions applicables à l’exécution du
-contrat, notamment les délais de livraison.
-
-Art. 27
-
-Responsabilité de l’entreprise résultant du contrat de transport
-
-1 L’entreprise est responsable du dommage résultant de la perte ou de l’avarie du
-
-bagage ainsi que de l’inobservation du délai de livraison.
-2 L’entreprise est déchargée de cette responsabilité si elle prouve que le dommage
-est dû à une faute de la personne lésée ou à des circonstances qu’elle ne pouvait
-prévenir et dont elle ne pouvait éviter les conséquences.
-3 Le
-
-dommage constaté est présumé résulter du transport. Toutefois, lorsque
-l’entreprise établit l’existence de circonstances particulières, définies par le Conseil
-fédéral, qui font supposer que le dommage a d’autres causes, l’entreprise n’est
-responsable que dans la mesure où la personne lésée prouve que le dommage n’est
-pas dû à ces circonstances.
-
-12
-
-Transport de voyageurs. L
-
-745.1
-
-Section 6
-Prestations de transport commandées: dispositions générales20
-Art. 28
-
-Indemnisation des coûts non couverts des prestations de transport
-commandées21
-
-1 Pour la prestation du transport régional de voyageurs qu’ils commandent conjointement, la Confédération et les cantons (commanditaires) indemnisent les entreprises
-pour les coûts non couverts selon les comptes planifiés.22
-1bis Pour l’année 2020, ils indemnisent en outre, dans la proportion des parts fixées
-conformément à l’art. 30, les entreprises pour les pertes qui subsistent après dissolution de la réserve spéciale visée à l’art. 36, al. 2. Les autres réserves des entreprises
-ne sont pas prises en considération. L’indemnisation a lieu sur la base des comptes
-de résultats par ligne des entreprises.23
-2 Le trafic local et les lignes sans fonction de desserte sont exclus des prestations
-
-fédérales.
-2bis Pour l’année 2020, en dérogation à l’al. 2, la Confédération verse des indemnités
-
-au titre du trafic local à hauteur du tiers des pertes financières dues au COVID-19.
-L’indemnisation a lieu sur la base des comptes de résultats par ligne des entreprises.24
-3 La Confédération prend intégralement en charge les coûts non couverts planifiés
-
-des prestations d’importance nationale qu’elle commande. Elle peut indemniser les
-coûts de prestations relatives à l’offre de transport lorsque celles-ci servent à toutes
-les entreprises ou sont à leur disposition.25
-4 La
-
-Confédération, les cantons et les communes peuvent commander d’autres
-offres, des améliorations de l’offre ou des réductions de tarif. Ils supportent les coûts
-non couverts de ces offres, tels qu’ils résultent du compte planifié.
-
-20
-
-21
-
-22
-
-23
-
-24
-
-25
-
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutient des transports publics
-durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021
-(RO 2020 3825; FF 2020 6493).
-Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutient des transports publics
-durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021
-(RO 2020 3825;
-FF 2020 6493).
-Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation
-de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
-FF 2016 8399).
-
-13
-
-745.1
-
-Transport de voyageurs
-
-5 ...26
-
-Art. 28a27
-
-Offres touristiques
-
-1 Si un canton soutient des offres touristiques soumises à concession de transport de
-
-voyageurs ou à autorisation cantonale permettant d’exploiter des installations de
-transport à câbles, la Confédération peut participer au financement.
-2 Les aides financières de la Confédération présupposent que:
-
-a.
-
-les pertes financières dues au COVID-19 subies entre le 1er mars et le
-30 septembre 2020 dépassent le bénéfice net généré par l’entreprise au cours
-des exercices 2017 à 2019, déduction faite de toutes les réserves;
-
-b.
-
-l’entreprise ne verse pas de dividendes pour les exercices 2020 et 2021.
-
-3 L’aide financière fédérale s’élève à 80 % du soutien cantonal.
-
-Art. 28b28
-
-Chargement d’automobiles
-
-1 Afin de compenser les pertes financières dues au COVID-19 dans le domaine du
-
-chargement d’automobiles, la Confédération peut participer au financement de celuici pour les années 2020 et 2021.
-2 Les aides financières de la Confédération sont octroyées à fonds perdus.
-3 Elles sont octroyées à condition que l’entreprise ne verse aucun dividende pour les
-exercices 2020 et 2021.
-
-Art. 29
-
-Conditions
-
-1 La Confédération indemnise les entreprises répondant aux conditions suivantes:
-
-26
-27
-
-28
-
-14
-
-a.
-
-leurs comptes sont présentés conformément aux dispositions de la section 7;
-
-b.
-
-les comptes, subdivisés en secteurs, attestent les coûts non couverts de
-chaque secteur;
-
-c.
-
-le transport régional de voyageurs et, le cas échéant, l’infrastructure ferroviaire sont gérés comme des secteurs distincts;
-
-d.
-
-la personnalité juridique est indépendante des commanditaires;
-
-e.
-
-le conseil d’administration ou l’organe comparable ne comprend aucune personne qui participe directement au processus de commande ou est employée
-dans une unité administrative participant à ce processus.
-
-Abrogé par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutient des transports publics
-durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021
-(RO 2020 3825; FF 2020 6493).
-Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutient des transports publics
-durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021
-(RO 2020 3825; FF 2020 6493).
-
-Transport de voyageurs. L
-
-745.1
-
-2 La Confédération peut accorder des allègements aux entreprises à faible trafic et
-aux entreprises étrangères qui exploitent peu de lignes en Suisse.
-
-Art. 3029
-
-Répartition financière
-
-1 La part de l’indemnité prise en charge par la Confédération pour les offres com-
-
-mandées par la Confédération et les cantons pour le trafic régional est de 50 %.
-2 Le Conseil fédéral fixe au moins tous les quatre ans les parts respectives de la
-
-Confédération et de chacun des cantons dans l’indemnisation. Il consulte les cantons
-au préalable et tient compte de leurs conditions structurelles.
-3 Il définit l’écart maximal autorisé d’une période à l’autre pour la part fédérale
-
-selon l’al. 1.
-4 Si plusieurs cantons participent au financement d’une ligne, leurs parts se calcu-
-
-lent, sauf accord contraire, en fonction de la desserte des stations et de la longueur
-de la ligne exploitée sur leur territoire.
-5 Les cantons déterminent si les communes ou d’autres collectivités participent à
-
-l’indemnité.
-Art. 30a30
-
-Crédit d’engagement
-
-L’Assemblée fédérale vote tous les quatre ans un crédit d’engagement destiné à
-indemniser les coûts non couverts des prestations de transport commandées.
-Art. 3131
-
-Aides financières
-
-1 Lorsqu’une entreprise procède à des investissements dans le secteur des transports,
-
-la Confédération peut accorder un cautionnement en faveur des créanciers pour
-autant que cette opération serve les intérêts des commanditaires. L’OFT règle la
-forme et les conditions du cautionnement.
-2 La Confédération peut, dans des cas particuliers, notamment pour promouvoir des
-solutions innovantes, accorder des contributions pour l’acquisition de véhicules et
-l’aménagement d’installations et d’équipements et octroyer des prêts sans intérêts.
-3 Pour financer les investissements permettant de renouveler et de moderniser le
-
-matériel dans le domaine des transports, elle peut convertir les prêts remboursables
-en prêts conditionnellement remboursables ou suspendre leur remboursement.
-
-29
-
-30
-
-31
-
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I de la LF du
-16 juin 2017, en vigueur depuis le 1er mars 2018 (RO 2018 869; FF 2016 8553).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-
-15
-
-745.1
-
-Transport de voyageurs
-
-4 Les prêts conditionnellement remboursables de la Confédération peuvent, sous
-
-réserve des décisions requises par le droit de la société anonyme, être convertis en
-capital propre, notamment afin de participer à un redressement nécessaire du bilan.32
-Art. 31a33
-
-Prestations de transport et procédure de commande
-
-1 Les prestations de transport et l’indemnisation du trafic régional des voyageurs
-
-sont fixées au préalable par les commanditaires et l’entreprise dans une convention
-de prestations écrite basée sur les comptes prévisionnels de l’entreprise. Ces
-comptes prévisionnels sont fondés sur la convention d’objectifs ou la convention
-d’adjudication passée entre les commanditaires et l’entreprise.
-2 Le Conseil fédéral établit la procédure de commande, ainsi que les principes des
-
-prestations de transport et de l’indemnisation, d’entente avec les cantons. En présence d’une convention d’adjudication, il peut définir une procédure de commande
-simplifiée. Il respecte l’autonomie des entreprises en matière de gestion.
-3 L’offre de transport et l’indemnité sont d’abord déterminées par la demande et par
-l’infrastructure disponible.34 Sont également pris en considération:
-
-a.
-
-une desserte de base appropriée;
-
-b.
-
-les enjeux en matière de politique régionale, en particulier les besoins du développement économique de régions périphériques et de montagne;
-
-c.
-
-les enjeux en matière d’aménagement du territoire;
-
-d.
-
-les enjeux en matière de protection de l’environnement;
-
-e.
-
-les intérêts des personnes handicapées.
-
-4 La convention de prestations contient en particulier les éléments suivants:
-
-a.
-
-le plan directeur de l’offre et l’horaire;
-
-b.
-
-la vente et les points de vente ainsi que leur service;
-
-c.
-
-l’offre concernant le transport de bagages;
-
-d.
-
-les tarifs à appliquer.
-
-5 La conclusion de la convention de prestations confère aux entreprises de transport
-
-un droit subjectif à l’indemnité envers chaque commanditaire.
-6 En cas de divergences entre les commanditaires et les entreprises lors de la négociation ou de l’exécution d’une convention de prestations, l’OFT fixe les prestations
-de transport et l’indemnité, compte tenu des principes figurant à l’al. 3.
-
-32
-33
-34
-
-16
-
-Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure
-ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de
-l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
-FF 2016 8399).
-
-Transport de voyageurs. L
-
-Art. 31b35
-
-745.1
-
-Périodicité de la procédure de commande
+###### Art. 31b[^46] Périodicité de la procédure de commande
 
 La procédure de commande a lieu tous les deux ans. L’OFT synchronise la procédure de commande avec la période horaire.
-Art. 31c36
 
-Planification de la mise au concours
+###### Art. 31c[^47] Planification de la mise au concours
 
-1 Les commanditaires
+<sup>1</sup> Les commanditaires planifient leurs mises au concours afférentes au transport régional de voyageurs par route et par chemin de fer, notamment en ce qui concerne la date et les motifs de la mise au concours. Ce faisant, ils tiennent compte dans leurs réflexions des exigences et des besoins locaux et régionaux. Ils établissent un plan dans lequel ils inscrivent également les lignes qu’ils mettent au concours en commun sans les commander ensemble.
 
-planifient leurs mises au concours afférentes au transport
-régional de voyageurs par route et par chemin de fer, notamment en ce qui concerne
-la date et les motifs de la mise au concours. Ce faisant, ils tiennent compte dans
-leurs réflexions des exigences et des besoins locaux et régionaux. Ils établissent un
-plan dans lequel ils inscrivent également les lignes qu’ils mettent au concours en
-commun sans les commander ensemble.
+<sup>2</sup> La planification de la mise au concours se fait par canton. Les cantons sont compétents pour la mener. L’OFT veille à une planification uniformisée des mises au concours et à la coordination entre les cantons.
 
-2 La planification de la mise au concours se fait par canton. Les cantons sont compétents pour la mener. L’OFT veille à une planification uniformisée des mises au
-concours et à la coordination entre les cantons.
-3 La planification de la mise au concours est contraignante pour les autorités. Elle
+<sup>3</sup> La planification de la mise au concours est contraignante pour les autorités. Elle n’est pas susceptible de recours.
 
-n’est pas susceptible de recours.
+# Section 6a Prestations de transport commandées: procédure de mise au concours[^48]
 
-Section 6a
-Prestations de transport commandées: procédure de mise au concours37
-Art. 3238
+###### Art. 32[^49] Mise au concours
 
-Mise au concours
+<sup>1</sup> Les commanditaires mettent au concours les prestations relevant du transport régional de voyageurs par route commandées en commun.
 
-1 Les
+<sup>2</sup>
 
-commanditaires mettent au concours les prestations relevant du transport
-régional de voyageurs par route commandées en commun.
-2 Une mise au concours n’a pas lieu dans les cas suivants:
+Une mise au concours n’a pas lieu dans les cas suivants:
 
-35
-36
-37
-38
+- a. une convention d’objectifs a été conclue et l’entreprise atteint ces derniers;
+- b. l’indemnisation est inférieure à un montant déterminé;
+- c. la mise au concours n’est pas planifiée;
+- d. la nouvelle prestation de transport est partie intégrante d’un réseau régional préexistant;
+- e. pour des raisons d’ordre technique, d’exploitation ou de spécificité régionale, il n’y a pas à attendre plus d’une soumission pour une prestation de transport;
+- f. la prestation de transport consiste en la modification d’une concession préexistante;
+- g. une concession est transférée sans changement à une autre entreprise.
 
-a.
+<sup>3</sup> Par entente mutuelle, les commanditaires peuvent mettre au concours les prestations du transport ferroviaire régional de voyageurs commandées en commun.
 
-une convention d’objectifs a été conclue et l’entreprise atteint ces derniers;
+<sup>4</sup> Les prestations de transport préexistantes ne peuvent être mises au concours que si elles ont été intégrées à l’avance dans la planification de la mise au concours.
 
-b.
+<sup>5</sup> Les commanditaires peuvent mettre au concours ensemble des prestations de transport même si elles ne sont commandées que par les cantons sans participation fédérale.
 
-l’indemnisation est inférieure à un montant déterminé;
+###### Art. 32a[^50] Mise au concours de prestations de transport avec sections de ligne dans des pays voisins
 
-c.
+<sup>1</sup> Les mises au concours de prestations de transport qui comprennent des sections de ligne dans des pays voisins sont coordonnées avec la procédure de mise au concours de l’État concerné.
 
-la mise au concours n’est pas planifiée;
+<sup>2</sup> Le Conseil fédéral peut régler la mise au concours des prestations de ce type en passant des conventions avec les pays voisins.
 
-d.
+<sup>3</sup> S’il n’existe pas de convention, l’OFT peut renoncer à une mise au concours et commander la prestations à l’entreprise qui a obtenu l’adjudication pour la section de ligne située dans le pays voisin lors de la procédure de mise au concours.
 
-la nouvelle prestation de transport est partie intégrante d’un réseau régional
-préexistant;
+###### Art. 32b[^51] Coordination avec la concession
 
-e.
+<sup>1</sup> La procédure de mise au concours est coordonnée avec la procédure d’octroi ou de renouvellement de la concession. La décision d’adjudication prise à l’issue de la procédure de mise au concours et l’octroi de la concession ou son renouvellement font partie de la même décision.
 
-pour des raisons d’ordre technique, d’exploitation ou de spécificité régionale, il n’y a pas à attendre plus d’une soumission pour une prestation de
-transport;
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
+<sup>2</sup> La durée de la concession correspond à la durée de validité de la prestation de transport prévue dans la mise au concours.
 
-17
+###### Art. 32c[^52] Dispositions particulières applicables à la mise au concours de prestations de transport par route
 
-745.1
+<sup>1</sup> Une prestation de transport relevant du trafic régional des voyageurs par route commandée en commun est mise au concours lors de tout nouvel octroi d’une concession.
 
-Transport de voyageurs
+<sup>2</sup>
 
-f.
+Pendant la durée de la concession, les commanditaires mettent au concours la prestation de transport dans les cas suivants:
 
-la prestation de transport consiste en la modification d’une concession préexistante;
+- a. l’entreprise n’exerce pas ou n’exerce que partiellement les droits qui lui sont attribués ou manque gravement ou à plusieurs reprises aux obligations prévues par la loi ou la concession;
+- b. l’entreprise ne remplit pas sur plusieurs points ou sur un point essentiel les objectifs fixés dans une convention d’objectifs alors que celle-ci prévoit une mise au concours comme sanction;
+- c. une baisse de prix ou une amélioration de la prestation de transport fixée dans la convention d’adjudication est demandée et n’est pas réalisée alors que la convention prévoit une mise au concours comme sanction.
 
-g.
+<sup>3</sup> À l’occasion du renouvellement de la concession, les commanditaires mettent au concours la prestation de transport commandée, lorsque leur planification le prévoit.
 
-une concession est transférée sans changement à une autre entreprise.
+###### Art. 32d[^53] Principes de procédure
 
-3 Par entente mutuelle, les commanditaires peuvent mettre au concours les presta-
+<sup>1</sup>
 
-tions du transport ferroviaire régional de voyageurs commandées en commun.
-4 Les prestations de transport préexistantes ne peuvent être mises au concours que si
+Lors de la procédure de mise au concours, les commanditaires respectent les principes suivants:
 
-elles ont été intégrées à l’avance dans la planification de la mise au concours.
-5 Les
+- a. ils veillent à l’égalité de traitement des entreprises durant toutes les phases de la procédure;
+- b. ils adjugent une prestation de transport uniquement à une entreprise qui garantit le respect des dispositions relatives à la sécurité du travail et des conditions de travail des employés; ils fixent les dispositions déterminantes dans les documents de mise au concours et prennent en considération les contrats existants;
+- c. ils n’adjugent le mandat qu’à une entreprise qui garantit la parité salariale entre hommes et femmes;
+- d. ils respectent le caractère confidentiel des données des entreprises.
 
-commanditaires peuvent mettre au concours ensemble des prestations de
-transport même si elles ne sont commandées que par les cantons sans participation
-fédérale.
-Art. 32a39
+<sup>2</sup>
 
-Mise au concours de prestations de transport avec sections de ligne
-dans des pays voisins
+Les entreprises respectent les principes suivants:
 
-1 Les mises au concours de prestations de transport qui comprennent des sections de
+- a. les offres sont complètes et sont déposées dans les délais;
+- b. la mise en service se fait à la date prévue; si celle-ci est retardée en raison d’un recours, l’entreprise est libérée de son engagement.
 
-ligne dans des pays voisins sont coordonnées avec la procédure de mise au concours
-de l’État concerné.
-2 Le Conseil fédéral peut régler la mise au concours des prestations de ce type en
+###### Art. 32e[^54] Qualification
 
-passant des conventions avec les pays voisins.
-3 S’il n’existe pas de convention, l’OFT peut renoncer à une mise au concours et
+<sup>1</sup> Les commanditaires peuvent demander aux entreprises d’attester leur capacité financière, économique, technique et d’exploitation. Ils déterminent les critères pertinents.
 
-commander la prestations à l’entreprise qui a obtenu l’adjudication pour la section
-de ligne située dans le pays voisin lors de la procédure de mise au concours.
-Art. 32b40
+<sup>2</sup> Ils indiquent lors de la mise au concours les critères de qualification et les documents qui doivent être fournis.
 
-Coordination avec la concession
+###### Art. 32f[^55] Exclusion de la procédure de mise au concours
 
-1 La procédure de mise au concours est coordonnée avec la procédure d’octroi ou de
+Les commanditaires peuvent exclure une entreprise de la procédure de mise au concours, notamment dans les cas suivants:
 
-renouvellement de la concession. La décision d’adjudication prise à l’issue de la
-procédure de mise au concours et l’octroi de la concession ou son renouvellement
-font partie de la même décision.
-2 La durée de la concession correspond à la durée de validité de la prestation de
+- a. elle ne satisfait pas aux critères de qualification;
+- b. elle a transmis de faux renseignements aux commanditaires;
+- c. elle n’a pas payé ses impôts ou ses cotisations sociales;
+- d. elle ne respecte pas les principes de la procédure;
+- e. elle a conclu des accords qui restreignent sensiblement ou qui suppriment toute concurrence efficace;
+- f. elle fait l’objet d’une procédure de faillite.
 
-transport prévue dans la mise au concours.
-Art. 32c41
+###### Art. 32g[^56] Décision d’adjudication
 
-Dispositions particulières applicables à la mise au concours de
-prestations de transport par route
+<sup>1</sup> Les commanditaires adjugent la prestation de transport mise au concours à l’entreprise qui a soumis l’offre la plus avantageuse du point de vue économique.
 
-1 Une prestation de transport relevant du trafic régional des voyageurs par route
+<sup>2</sup> Pour déterminer l’offre la plus avantageuse du point de vue économique, ils prennent notamment en compte la qualité et la conception de l’offre, les recettes, les frais et l’impact environnemental.
 
-commandée en commun est mise au concours lors de tout nouvel octroi d’une concession.
+<sup>3</sup> La prestation de transport est adjugée pour la durée prévue dans la mise au concours.
 
-39
-40
-41
+###### Art. 32h[^57] Révocation de la décision d’adjudication
 
-18
+Les commanditaires peuvent révoquer la décision d’adjudication pour les mêmes motifs que ceux pour lesquels ils peuvent exclure une entreprise de la procédure de mise au concours.
 
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+###### Art. 32i[^58] Décisions
 
-Transport de voyageurs. L
+<sup>1</sup>
 
-745.1
+L’OFT arrête les décisions suivantes:
 
-2 Pendant la durée de la concession, les commanditaires mettent au concours la
+- a. la mise au concours;
+- b. l’exclusion de la procédure de mise au concours;
+- c. l’interruption de la procédure de mise au concours;
+- d. l’adjudication;
+- e. la renonciation à une mise au concours en raison d’une exception prévue à l’art. 32, al. 2.
 
-prestation de transport dans les cas suivants:
-a.
+<sup>2</sup> Il peut notifier la décision visée à l’al. 1, let. b, avec la décision visée à l’al. 1, let. c ou d.
 
-l’entreprise n’exerce pas ou n’exerce que partiellement les droits qui lui sont
-attribués ou manque gravement ou à plusieurs reprises aux obligations prévues par la loi ou la concession;
+###### Art. 32j[^59] Publication
 
-b.
+<sup>1</sup> L’OFT publie les décisions visées à l’art. 32*i*, al. 1, let. a, c, d et e.
 
-l’entreprise ne remplit pas sur plusieurs points ou sur un point essentiel les
-objectifs fixés dans une convention d’objectifs alors que celle-ci prévoit une
-mise au concours comme sanction;
+<sup>2</sup> Le Conseil fédéral règle les exceptions et désigne l’organe de publication.
 
-c.
+###### Art. 32k[^60] Convention d’adjudication
 
-une baisse de prix ou une amélioration de la prestation de transport fixée
-dans la convention d’adjudication est demandée et n’est pas réalisée alors
-que la convention prévoit une mise au concours comme sanction.
+<sup>1</sup> Dès que la décision d’adjudication est entrée en force, les commanditaires et l’entreprise concluent une convention d’adjudication.
 
-3 À l’occasion du renouvellement de la concession, les commanditaires mettent au
-concours la prestation de transport commandée, lorsque leur planification le prévoit.
+<sup>2</sup> La convention d’adjudication fixe essentiellement, sur la base de l’offre, la durée de validité, la prestation de transport, la qualité, les coûts, les recettes, les mécanismes d’adaptation et le contrôle.
 
-Art. 32d42
+###### Art. 32l[^61] Changement d’entreprise adjudicataire
 
-Principes de procédure
+<sup>1</sup> Lorsqu’une prestation relevant du trafic régional de voyageurs est commandée à une nouvelle entreprise sur la base d’une mise au concours, l’entreprise précédemment mandatée doit céder à la nouvelle entreprise les moyens d’exploitation acquis spécialement pour la prestation de transport concernée à la valeur comptable résiduelle si les commanditaires l’exigent et que les moyens d’exploitation sont essentiels pour les lignes du trafic régional des voyageurs mises au concours.
 
-1 Lors de la procédure de mise au concours, les commanditaires respectent les prin-
+<sup>2</sup> La nouvelle entreprise doit reprendre ces moyens d’exploitation à la valeur comptable résiduelle si l’entreprise précédemment mandatée ou les commanditaires l’exigent.
 
-cipes suivants:
-a.
+<sup>3</sup> La nouvelle entreprise doit proposer les postes de travail supplémentaires nécessaires à la prestation de transport concernée aux employés de l’entreprise précédemment mandatée aux conditions en usage dans la branche.
 
-ils veillent à l’égalité de traitement des entreprises durant toutes les phases
-de la procédure;
+# Section 6b Prestations de transport commandées: dispositions spécifiques aux prestations qui ne sont pas mises au concours[^62]
 
-b.
+###### Art. 33[^63] Convention d’objectifs
 
-ils adjugent une prestation de transport uniquement à une entreprise qui garantit le respect des dispositions relatives à la sécurité du travail et des conditions de travail des employés; ils fixent les dispositions déterminantes dans
-les documents de mise au concours et prennent en considération les contrats
-existants;
+<sup>1</sup> La Confédération et les cantons peuvent conclure une convention d’objectifs avec l’entreprise concernée pour les prestations de transport qui ne sont pas mises au concours.
 
-c.
+<sup>2</sup> La convention d’objectifs peut comprendre notamment des objectifs de prestations en termes de qualité, de quantité, de recettes et de coût que l’entreprise doit atteindre en un temps déterminé. Elle peut prévoir des mesures pour le cas où les objectifs ne sont pas atteints.
 
-ils n’adjugent le mandat qu’à une entreprise qui garantit la parité salariale
-entre hommes et femmes;
+<sup>3</sup> Elle peut comprendre des systèmes de bonus-malus applicables à la qualité et aux indices financiers.
 
-d.
+<sup>4</sup> Elle est conclue pour une durée minimale de deux périodes horaire.
 
-ils respectent le caractère confidentiel des données des entreprises.
+###### Art. 33a[^64] Mesures de réalisation des objectifs et réduction de l’indemnité
 
-2 Les entreprises respectent les principes suivants:
+Après avoir consulté les cantons, l’OFT peut ordonner des mesures afin d’atteindre les objectifs ou exiger le remboursement de prestations financières si l’entreprise:
 
-a.
+- a. ne fournit pas les prestations commandées comme convenu;
+- b. n’atteint pas les objectifs prescrits;
+- c. ne respecte pas les délais fixés, ou
+- d. ne pratique pas une gestion économique.
 
-les offres sont complètes et sont déposées dans les délais;
+###### Art. 34[^65]
 
-b.
+# Section 7 Comptabilité
 
-la mise en service se fait à la date prévue; si celle-ci est retardée en raison
-d’un recours, l’entreprise est libérée de son engagement.
+###### Art. 35 Principes
 
-Art. 32e43
+<sup>1</sup> Après consultation du Département fédéral des finances et des cantons, le DETEC règle, par voie d’ordonnance, la présentation des comptes des entreprises concessionnaires au sens de l’art. 6 de la présente loi ou de l’art. 5 de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^66].
 
-Qualification
+<sup>2</sup> Le DETEC peut édicter d’autres dispositions, notamment sur la comptabilisation, l’inscription au bilan et les amortissements, ainsi que sur les réserves, le compte de construction, la subdivision en secteurs, le compte de résultats par ligne et l’obligation de renseigner la Confédération et les cantons.
 
-1 Les
+<sup>3</sup> Les dispositions du code des obligations[^67]<sup></sup>sur la comptabilité commerciale sont en outre applicables.
 
-commanditaires peuvent demander aux entreprises d’attester leur capacité
-financière, économique, technique et d’exploitation. Ils déterminent les critères
-pertinents.
+###### Art. 36 Présentation du résultat par secteurs
 
-42
-43
+<sup>1</sup> L’entreprise répond elle-même du déficit si le produit obtenu ainsi que les prestations financières fournies par la Confédération et par les cantons ne lui permettent pas de couvrir les dépenses globales d’un secteur de transport. Elle porte ce déficit au compte du nouvel exercice.
 
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+<sup>2</sup> Lorsque les recettes et les prestations financières fournies par la Confédération et les cantons dépassent les dépenses globales d’un secteur de transport bénéficiant d’indemnités, l’entreprise affecte au moins deux tiers de cet excédent à une réserve spéciale destinée à couvrir les futurs déficits des secteurs indemnisés. Si cette réserve spéciale atteint 25 % du chiffre d’affaires annuel des secteurs bénéficiant d’indemnités ou si elle atteint 12 millions de francs, le bénéfice est à la libre disposition de l’entreprise.
 
-19
+<sup>2bis</sup> En dérogation à l’al. 2, l’excédent est attribué dans sa totalité à la réserve spéciale en 2020 et en 2021. Les entreprises qui reçoivent une indemnité supplémentaire pour l’année 2020 au titre de l’art. 28, al. 1<sup>bis</sup> et 2<sup>bis</sup>, ne peuvent pas distribuer de dividendes au titre des exercices 2020 et 2021.[^68]
 
-745.1
+<sup>3</sup> Si l’entreprise cesse son activité dans les secteurs de transport bénéficiant d’indemnités, elle doit dissoudre la réserve spéciale.
 
-Transport de voyageurs
+<sup>4</sup> Si le produit d’un secteur relevant de la concession et ne bénéficiant pas d’indemnités dépasse les dépenses globales de ce secteur, l’entreprise peut disposer librement de l’excédent. Elle peut le provisionner en tout ou en partie pour couvrir de futurs déficits du même secteur. Si elle cesse son activité dans le secteur relevant de la concession, elle doit libérer la provision.
 
-2 Ils indiquent lors de la mise au concours les critères de qualification et les documents qui doivent être fournis.
+###### Art. 37 Vérification par l’autorité de surveillance
 
-Art. 32f44
+<sup>1</sup> Les comptes et bilans doivent être bouclés à la fin de l’exercice. Les entreprises qui sont au bénéfice de contributions ou de prêts des pouvoirs publics soumettent leurs comptes annuels à l’OFT avec les justificatifs correspondants.[^69] L’OFT peut exiger des documents supplémentaires.
 
-Exclusion de la procédure de mise au concours
+<sup>2</sup> L’OFT vérifie périodiquement ou en fonction des besoins si les comptes sont conformes aux dispositions légales et aux conventions sur les contributions et les prêts des pouvoirs publics qui en découlent.[^70] Il précise l'étendue de ce contrôle. L’examen des comptes par l’autorité de surveillance sous l’angle du droit des subventions complète le contrôle du service de révision de l’entreprise.
 
-Les commanditaires peuvent exclure une entreprise de la procédure de mise au
-concours, notamment dans les cas suivants:
-a.
+<sup>3</sup> L’entreprise publie dans son rapport de gestion le résultat de l’examen des comptes sous l’angle du droit des subventions.
 
-elle ne satisfait pas aux critères de qualification;
+<sup>4</sup> L’OFT peut effectuer auprès de l’entreprise des contrôles plus approfondis que celui des comptes sous l’angle du droit des subventions. Si nécessaire, l’OFT est autorisé à examiner toute la gestion de l’entreprise.[^71]
 
-b.
+###### Art. 38 Litiges
 
-elle a transmis de faux renseignements aux commanditaires;
+<sup>1</sup> Si les comptes et les attestations présentés ne sont pas conformes aux art. 35 à 37, l’OFT ordonne les mesures appropriées, après avoir entendu l’entreprise.
 
-c.
+<sup>2</sup> Si l’approbation est refusée en raison de contestations portant sur l’affectation du bénéfice net, le montant litigieux n’est disponible qu’une fois la décision exécutoire.
 
-elle n’a pas payé ses impôts ou ses cotisations sociales;
+###### Art. 39 Organe de révision
 
-d.
+Quelle que soit sa forme juridique, l’entreprise désigne un organe de révision conformément aux dispositions du code des obligations[^72] sur la révision dans les sociétés anonymes.
 
-elle ne respecte pas les principes de la procédure;
+# Section 8 Prestations particulières en faveur des administrations publiques
 
-e.
+###### Art. 40 Principe
 
-elle a conclu des accords qui restreignent sensiblement ou qui suppriment
-toute concurrence efficace;
+Sauf dispositions contraires de la présente loi et sauf conventions contraires entre les intéressés, les prestations particulières des entreprises en faveur de la Confédération, des cantons, des communes et des autres collectivités de droit public, ainsi que de leurs établissements et services doivent être indemnisées selon les principes généralement admis dans le commerce.
 
-f.
+###### Art. 41 Transports effectués dans le cadre de la coopération nationale en matière de sécurité
 
-elle fait l’objet d’une procédure de faillite.
+Les entreprises sont tenues, dans des situations particulières ou extraordinaires, d’effectuer les transports pour la Confédération et les cantons en priorité. À cet effet, le Conseil fédéral peut lever l’obligation d’exploiter, de transporter et d’établir des tarifs et des horaires.
 
-Art. 32g45
+# Section 9 Responsabilité contractuelle
 
-Décision d’adjudication
+###### Art. 42 Responsabilité de l’entreprise pour les opérations en cours de service
 
-1 Les
+L’entreprise est responsable du dommage que causent, dans l’accomplissement de leur service, les personnes qu’elle emploie pour l’exécution du transport. Les sous-traitants et leurs employés sont assimilés auxdites personnes.
 
-commanditaires adjugent la prestation de transport mise au concours à
-l’entreprise qui a soumis l’offre la plus avantageuse du point de vue économique.
+###### Art. 43 Dommages-intérêts
 
-2 Pour déterminer l’offre la plus avantageuse du point de vue économique, ils pren-
+<sup>1</sup> Le Conseil fédéral fixe les montants maximaux des dommages-intérêts.
 
-nent notamment en compte la qualité et la conception de l’offre, les recettes, les frais
-et l’impact environnemental.
-3 La prestation de transport est adjugée pour la durée prévue dans la mise au con-
+<sup>2</sup> Si le dommage résulte d’un dol ou d’une faute grave, l’entreprise doit indemniser intégralement l’ayant droit.
 
-cours.
-Art. 32h46
+###### Art. 44 Limites conventionnelles de la responsabilité
 
-Révocation de la décision d’adjudication
+Toute disposition tarifaire et convention passée entre l’entreprise et le client qui exclut d’avance, totalement ou partiellement, la responsabilité de l’entreprise ou qui met le fardeau de la preuve à la charge du client est nulle. Au demeurant, le contrat de transport reste valable.
 
-Les commanditaires peuvent révoquer la décision d’adjudication pour les mêmes
-motifs que ceux pour lesquels ils peuvent exclure une entreprise de la procédure de
-mise au concours.
-Art. 32i47
+###### Art. 44a[^73] Avances en cas de décès ou de blessure
 
-Décisions
+<sup>1</sup> Lorsqu’un voyageur par chemin de fer est tué ou blessé lors d’un accident, l’entreprise ferroviaire verse sans délai au voyageur ou à ses proches l’avance nécessaire pour couvrir les besoins économiques immédiats, proportionnellement au préjudice subi.
 
-1 L’OFT arrête les décisions suivantes:
+<sup>2</sup> Le versement d’une avance ne constitue pas une reconnaissance de responsabilité, et l’avance peut être déduite de toute somme payée ultérieurement en vertu de la présente loi. Elle n’est toutefois remboursable que lorsque le préjudice a été causé par la négligence ou la faute de la victime ou que la personne à laquelle l’avance a été versée n’était pas celle ayant droit à une indemnisation.
 
-44
-45
-46
-47
+<sup>3</sup> Le Conseil fédéral peut fixer le montant de l’avance à verser en cas de décès.
 
-20
-
-a.
-
-la mise au concours;
-
-b.
-
-l’exclusion de la procédure de mise au concours;
-
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-
-Transport de voyageurs. L
-
-745.1
-
-c.
-
-l’interruption de la procédure de mise au concours;
-
-d.
-
-l’adjudication;
-
-e.
-
-la renonciation à une mise au concours en raison d’une exception prévue à
-l’art. 32, al. 2.
-
-2 Il peut notifier la décision visée à l’al. 1, let. b, avec la décision visée à l’al. 1, let. c
-
-ou d.
-Art. 32j48
-
-Publication
-
-1 L’OFT publie les décisions visées à l’art. 32i, al. 1, let. a, c, d et e.
-2 Le Conseil fédéral règle les exceptions et désigne l’organe de publication.
-
-Art. 32k49
-
-Convention d’adjudication
-
-1 Dès
-
-que la décision d’adjudication est entrée en force, les commanditaires et
-l’entreprise concluent une convention d’adjudication.
-
-2 La convention d’adjudication fixe essentiellement, sur la base de l’offre, la durée
-de validité, la prestation de transport, la qualité, les coûts, les recettes, les mécanismes d’adaptation et le contrôle.
-
-Art. 32l50
-
-Changement d’entreprise adjudicataire
-
-1 Lorsqu’une prestation relevant du trafic régional de voyageurs est commandée à
-
-une nouvelle entreprise sur la base d’une mise au concours, l’entreprise précédemment mandatée doit céder à la nouvelle entreprise les moyens d’exploitation acquis
-spécialement pour la prestation de transport concernée à la valeur comptable résiduelle si les commanditaires l’exigent et que les moyens d’exploitation sont essentiels pour les lignes du trafic régional des voyageurs mises au concours.
-2 La nouvelle entreprise doit reprendre ces moyens d’exploitation à la valeur comp-
-
-table résiduelle si l’entreprise précédemment mandatée ou les commanditaires
-l’exigent.
-3 La nouvelle entreprise doit proposer les postes de travail supplémentaires néces-
-
-saires à la prestation de transport concernée aux employés de l’entreprise précédemment mandatée aux conditions en usage dans la branche.
-
-48
-49
-50
-
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-
-21
-
-745.1
-
-Transport de voyageurs
-
-Section 6b
-Prestations de transport commandées: dispositions spécifiques aux
-prestations qui ne sont pas mises au concours51
-Art. 3352
-
-Convention d’objectifs
-
-1 La Confédération et les cantons peuvent conclure une convention d’objectifs avec
-
-l’entreprise concernée pour les prestations de transport qui ne sont pas mises au
-concours.
-2 La convention d’objectifs peut comprendre notamment des objectifs de prestations
-
-en termes de qualité, de quantité, de recettes et de coût que l’entreprise doit atteindre
-en un temps déterminé. Elle peut prévoir des mesures pour le cas où les objectifs ne
-sont pas atteints.
-3 Elle peut comprendre des systèmes de bonus-malus applicables à la qualité et aux
-
-indices financiers.
-4 Elle est conclue pour une durée minimale de deux périodes horaire.
-
-Art. 33a53
-
-Mesures de réalisation des objectifs et réduction de l’indemnité
-
-Après avoir consulté les cantons, l’OFT peut ordonner des mesures afin d’atteindre
-les objectifs ou exiger le remboursement de prestations financières si l’entreprise:
-a.
-
-ne fournit pas les prestations commandées comme convenu;
-
-b.
-
-n’atteint pas les objectifs prescrits;
-
-c.
-
-ne respecte pas les délais fixés, ou
-
-d.
-
-ne pratique pas une gestion économique.
-
-Art. 3454
-
-51
-
-52
-
-53
-
-54
-
-22
-
-Introduite par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I 9 de la LF du
-28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le
-1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-Abrogé par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-
-Transport de voyageurs. L
-
-Section 7
-
-Comptabilité
-
-Art. 35
-
-Principes
-
-745.1
-
-1 Après consultation du Département fédéral des finances et des cantons, le DETEC
-
-règle, par voie d’ordonnance, la présentation des comptes des entreprises concessionnaires au sens de l’art. 6 de la présente loi ou de l’art. 5 de la loi fédérale du
-20 décembre 1957 sur les chemins de fer55.
-2 Le DETEC peut édicter d’autres dispositions, notamment sur la comptabilisation,
-l’inscription au bilan et les amortissements, ainsi que sur les réserves, le compte de
-construction, la subdivision en secteurs, le compte de résultats par ligne et l’obligation de renseigner la Confédération et les cantons.
-3 Les dispositions du code des obligations56 sur la comptabilité commerciale sont en
-outre applicables.
-
-Art. 36
-
-Présentation du résultat par secteurs
-
-1 L’entreprise répond elle-même du déficit si le produit obtenu ainsi que les presta-
-
-tions financières fournies par la Confédération et par les cantons ne lui permettent
-pas de couvrir les dépenses globales d’un secteur de transport. Elle porte ce déficit
-au compte du nouvel exercice.
-2 Lorsque les recettes et les prestations financières fournies par la Confédération et
-
-les cantons dépassent les dépenses globales d’un secteur de transport bénéficiant
-d’indemnités, l’entreprise affecte au moins deux tiers de cet excédent à une réserve
-spéciale destinée à couvrir les futurs déficits des secteurs indemnisés. Si cette réserve spéciale atteint 25 % du chiffre d’affaires annuel des secteurs bénéficiant
-d’indemnités ou si elle atteint 12 millions de francs, le bénéfice est à la libre disposition de l’entreprise.
-2bis En dérogation à l’al. 2, l’excédent est attribué dans sa totalité à la réserve spéciale en 2020 et en 2021. Les entreprises qui reçoivent une indemnité supplémentaire pour l’année 2020 au titre de l’art. 28, al. 1bis et 2bis, ne peuvent pas distribuer
-de dividendes au titre des exercices 2020 et 2021.57
-3 Si
-
-l’entreprise cesse son activité dans les secteurs de transport bénéficiant
-d’indemnités, elle doit dissoudre la réserve spéciale.
-
-4 Si le produit d’un secteur relevant de la concession et ne bénéficiant pas d’indem-
-
-nités dépasse les dépenses globales de ce secteur, l’entreprise peut disposer librement de l’excédent. Elle peut le provisionner en tout ou en partie pour couvrir de
-futurs déficits du même secteur. Si elle cesse son activité dans le secteur relevant de
-la concession, elle doit libérer la provision.
-
-55
-56
-57
-
-RS 742.101
-RS 220
-Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutient des transports publics
-durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021
-(RO 2020 3825; FF 2020 6493).
-
-23
-
-745.1
-Art. 37
-
-Transport de voyageurs
-
-Vérification par l’autorité de surveillance
-
-1 Les comptes et bilans doivent être bouclés à la fin de l’exercice. Les entreprises qui
-
-sont au bénéfice de contributions ou de prêts des pouvoirs publics soumettent leurs
-comptes annuels à l’OFT avec les justificatifs correspondants.58 L’OFT peut exiger
-des documents supplémentaires.
-2 L’OFT vérifie périodiquement ou en fonction des besoins si les comptes sont
-
-conformes aux dispositions légales et aux conventions sur les contributions et les
-prêts des pouvoirs publics qui en découlent.59 Il précise l'étendue de ce contrôle.
-L’examen des comptes par l’autorité de surveillance sous l’angle du droit des subventions complète le contrôle du service de révision de l’entreprise.
-3 L’entreprise publie dans son rapport de gestion le résultat de l’examen des comptes
-sous l’angle du droit des subventions.
-4 L’OFT peut effectuer auprès de l’entreprise des contrôles plus approfondis que
-
-celui des comptes sous l’angle du droit des subventions. Si nécessaire, l’OFT est
-autorisé à examiner toute la gestion de l’entreprise.60
-Art. 38
-
-Litiges
-
-1 Si les comptes et les attestations présentés ne sont pas conformes aux art. 35 à 37,
-
-l’OFT ordonne les mesures appropriées, après avoir entendu l’entreprise.
-2 Si l’approbation est refusée en raison de contestations portant sur l’affectation du
-
-bénéfice net, le montant litigieux n’est disponible qu’une fois la décision exécutoire.
-Art. 39
-
-Organe de révision
-
-Quelle que soit sa forme juridique, l’entreprise désigne un organe de révision conformément aux dispositions du code des obligations61 sur la révision dans les sociétés anonymes.
-
-Section 8
-Prestations particulières en faveur des administrations publiques
-Art. 40
-
-Principe
-
-Sauf dispositions contraires de la présente loi et sauf conventions contraires entre les
-intéressés, les prestations particulières des entreprises en faveur de la Confédération,
-des cantons, des communes et des autres collectivités de droit public, ainsi que de
-58
-
-59
-60
-61
-
-24
-
-Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 17 mars 2017 sur le programme
-de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
-FF 2016 4519).
-Nouvelle teneur selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-Erratum de la CdR de l’Ass. féd. du 31 août 2016, publié le 13 sept. 2016, ne concerne
-que le texte allemand (RO 2016 3169).
-RS 220
-
-Transport de voyageurs. L
-
-745.1
-
-leurs établissements et services doivent être indemnisées selon les principes généralement admis dans le commerce.
-Art. 41
-
-Transports effectués dans le cadre de la coopération nationale en
-matière de sécurité
-
-Les entreprises sont tenues, dans des situations particulières ou extraordinaires,
-d’effectuer les transports pour la Confédération et les cantons en priorité. À cet effet,
-le Conseil fédéral peut lever l’obligation d’exploiter, de transporter et d’établir des
-tarifs et des horaires.
-
-Section 9
-
-Responsabilité contractuelle
-
-Art. 42
-
-Responsabilité de l’entreprise pour les opérations en cours de service
-
-L’entreprise est responsable du dommage que causent, dans l’accomplissement de
-leur service, les personnes qu’elle emploie pour l’exécution du transport. Les soustraitants et leurs employés sont assimilés auxdites personnes.
-Art. 43
-
-Dommages-intérêts
-
-1 Le Conseil fédéral fixe les montants maximaux des dommages-intérêts.
-2 Si le dommage résulte d’un dol ou d’une faute grave, l’entreprise doit indemniser
-intégralement l’ayant droit.
-
-Art. 44
-
-Limites conventionnelles de la responsabilité
-
-Toute disposition tarifaire et convention passée entre l’entreprise et le client qui
-exclut d’avance, totalement ou partiellement, la responsabilité de l’entreprise ou qui
-met le fardeau de la preuve à la charge du client est nulle. Au demeurant, le contrat
-de transport reste valable.
-Art. 45
-
-Qualité pour agir
+###### Art. 45 Qualité pour agir
 
 Les personnes suivantes peuvent exercer à l’égard de l’entreprise les droits découlant du contrat de transport:
-a.
 
-le voyageur;
+- a. le voyageur;
+- b. le porteur de la pièce justificative visée à l’art. 24, lors du transport de bagages.
 
-b.
+###### Art. 46 Exercice des droits
 
-le porteur de la pièce justificative visée à l’art. 24, lors du transport de bagages.
+<sup>1</sup>
 
-Art. 46
+Les droits découlant du contrat de transport peuvent être exercés, au choix, contre:
 
-Exercice des droits
+- a. l’entreprise expéditrice;
+- b. l’entreprise destinataire;
+- c. l’entreprise qui exploite la ligne sur laquelle s’est produit le fait déterminant.
 
-1 Les droits découlant du contrat de transport peuvent être exercés, au choix, contre:
+<sup>2</sup> Dès que l’action a été intentée contre l’une de ces entreprises, elle ne peut plus l’être contre les autres.
 
-a.
+<sup>3</sup> Si une autre entreprise agit contre l’ayant droit, celui-ci peut, par voie de demande reconventionnelle ou d’exception, exercer également ses droits à l’égard de cette entreprise.
 
-l’entreprise expéditrice;
+###### Art. 47 Extinction des actions
 
-b.
+<sup>1</sup> L’action contre l’entreprise s’éteint 30 jours après le fait dommageable.
 
-l’entreprise destinataire;
-25
+<sup>2</sup> Le voyageur qui manque une correspondance prévue à l’horaire doit le déclarer immédiatement à la station s’il entend exercer ses droits à des dommages-intérêts.
 
-745.1
+<sup>3</sup>
 
-Transport de voyageurs
+L’action n’est pas éteinte:
 
-c.
+- a. si l’ayant droit prouve que le dommage est dû à un dol ou à une faute grave;
+- b. si, en cas d’inobservation du délai de livraison, la réclamation est faite dans les 30 jours;
+- c. si, en cas de perte partielle ou d’avarie, celles-ci ont été constatées avant que l’ayant droit n’ait pris livraison du bagage ou si, par la faute de l’entreprise, le dommage n’a pas été constaté;
+- d. si, en cas de dommage non apparent subi par le bagage et constaté dans les délais fixés par le Conseil fédéral, l’ayant droit prouve que le dommage s’est produit entre la remise en vue du transport et la livraison;
+- e. si la réclamation immédiate selon l’al. 2 n’est pas possible parce que la station n’est pas pourvue de personnel et qu’elle ne dispose pas d’installations permettant de communiquer avec une station pourvue de personnel.
 
-l’entreprise qui exploite la ligne sur laquelle s’est produit le fait déterminant.
+###### Art. 48 Prescription de l’action
 
-2 Dès que l’action a été intentée contre l’une de ces entreprises, elle ne peut plus
+<sup>1</sup> L’action fondée sur le contrat de transport se prescrit par un an.
 
-l’être contre les autres.
-3 Si une autre entreprise agit contre l’ayant droit, celui-ci peut, par voie de demande
+<sup>2</sup> La prescription est suspendue lorsqu’une réclamation est adressée à l’entreprise. Elle reprend son cours à compter du jour où l’entreprise rejette la réclamation. Les réclamations ultérieures portant sur le même objet ne suspendent pas la prescription.
 
-reconventionnelle ou d’exception, exercer également ses droits à l’égard de cette
-entreprise.
-Art. 47
+###### Art. 49 Responsabilité collective des entreprises
 
-Extinction des actions
+<sup>1</sup> L’entreprise qui a conclu le contrat de transport répond de son exécution sur tout le parcours.
 
-1 L’action contre l’entreprise s’éteint 30 jours après le fait dommageable.
-2 Le voyageur qui manque une correspondance prévue à l’horaire doit le déclarer
-immédiatement à la station s’il entend exercer ses droits à des dommages-intérêts.
-3 L’action n’est pas éteinte:
+<sup>2</sup> L’entreprise subséquente qui assume le transport adhère au contrat de transport avec les droits et obligations qui en découlent.
 
-a.
+###### Art. 50 Droit de gage
 
-si l’ayant droit prouve que le dommage est dû à un dol ou à une faute grave;
+L’entreprise a sur le bagage les droits d’un créancier gagiste pour la totalité des créances résultant du contrat de transport. Ces droits subsistent aussi longtemps que le bagage se trouve en la possession de l’entreprise ou d’un tiers auquel elle peut le réclamer.
 
-b.
+# Section 10 Responsabilité extracontractuelle
 
-si, en cas d’inobservation du délai de livraison, la réclamation est faite dans
-les 30 jours;
+###### Art. 51
 
-c.
+<sup>1</sup> Les art. 40*b* à 40*f* de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^74] s’appliquent à la responsabilité extracontractuelle des entreprises concessionnaires.
 
-si, en cas de perte partielle ou d’avarie, celles-ci ont été constatées avant que
-l’ayant droit n’ait pris livraison du bagage ou si, par la faute de l’entreprise,
-le dommage n’a pas été constaté;
+<sup>2</sup> Les dispositions de la loi du 19 décembre 1958 sur la circulation routière[^75] relatives à la responsabilité civile s’appliquent aux véhicules à moteur.
 
-d.
+# Section 11 Surveillance
 
-si, en cas de dommage non apparent subi par le bagage et constaté dans les
-délais fixés par le Conseil fédéral, l’ayant droit prouve que le dommage s’est
-produit entre la remise en vue du transport et la livraison;
+###### Art. 52 Autorité de surveillance
 
-e.
+Les transports publics sont soumis à la surveillance de l’OFT. Si les décisions et les instructions des organes ou des services des entreprises lèsent des intérêts fondamentaux du pays ou violent la présente loi, la concession, l’autorisation ou des conventions internationales, l’OFT peut les abroger ou en empêcher l’application.
 
-si la réclamation immédiate selon l’al. 2 n’est pas possible parce que la station n’est pas pourvue de personnel et qu’elle ne dispose pas d’installations
-permettant de communiquer avec une station pourvue de personnel.
+###### Art. 52a[^76] Information relative à la surveillance
 
-Art. 48
+<sup>1</sup> L’OFT informe le public de son activité de surveillance.
 
-Prescription de l’action
+<sup>2</sup> La loi du 17 décembre 2004 sur la transparence[^77] ne s’applique pas aux rapports concernant les audits, les contrôles d’exploitation et les inspections de l’OFT ni aux autres documents officiels qui contiennent des données personnelles concernant la sécurité technique ou d’exploitation.
 
-1 L’action fondée sur le contrat de transport se prescrit par un an.
-2 La prescription est suspendue lorsqu’une réclamation est adressée à l’entreprise.
-Elle reprend son cours à compter du jour où l’entreprise rejette la réclamation. Les
-réclamations ultérieures portant sur le même objet ne suspendent pas la prescription.
+###### Art. 53 Traitement des données par l’OFT
 
-Art. 49
+<sup>1</sup> Dans le cadre de ses activités de surveillance, l’OFT est habilité à collecter les données nécessaires auprès des entreprises et à les traiter. Les entreprises fournissent les données nécessaires à la statistique officielle des transports.[^78]
 
-Responsabilité collective des entreprises
+<sup>2</sup> L’OFT peut collecter auprès des personnes concernées les données servant à l’établissement d’un permis et les traiter.[^79]
 
-1 L’entreprise qui a conclu le contrat de transport répond de son exécution sur tout le
+<sup>3</sup> À des fins de planification des transports, l’OFT peut aussi exiger des entreprises qu’elles collectent et présentent des données relatives aux tronçons. Il peut publier ces données, dans la mesure où cette publication est nécessaire pour atteindre les objectifs fixés et répond à un intérêt public majeur.
 
-parcours.
-2 L’entreprise subséquente qui assume le transport adhère au contrat de transport
+<sup>4</sup>
 
-avec les droits et obligations qui en découlent.
-Art. 50
+Après avoir procédé à un examen fondé sur le principe de la proportionnalité, l’OFT peut publier des données sensibles lorsque celles-ci permettent de tirer des conclusions sur le respect par l’entreprise des dispositions relatives à la sécurité. Il peut notamment publier des informations concernant:
 
-Droit de gage
+- a. le retrait ou la révocation de concessions et d’autorisations;
+- b. des infractions aux dispositions concernant la protection des employés ou les conditions de travail.
 
-L’entreprise a sur le bagage les droits d’un créancier gagiste pour la totalité des
-créances résultant du contrat de transport. Ces droits subsistent aussi longtemps que
-26
+<sup>5</sup> Le Conseil fédéral règle les modalités, notamment la forme de la publication.
 
-Transport de voyageurs. L
+###### Art. 54 Traitement des données par les concessionnaires
 
-745.1
+<sup>1</sup> Pour leurs activités relevant de la concession et de l’autorisation, les entreprises sont soumises aux art. 16 à 25<sup>bis</sup> de la loi féderale du 19 juin 1992 sur la protection des données (LPD)[^80]. Si elles agissent selon le droit privé, elles sont assujetties aux art. 12 à 15 LPD.
 
-le bagage se trouve en la possession de l’entreprise ou d’un tiers auquel elle peut le
-réclamer.
+<sup>2</sup> Les entreprises peuvent traiter des données sensibles et des profils de la personnalité si cela est nécessaire au transport des voyageurs ou à l’exploitation ou encore à la sécurité des voyageurs, de l’exploitation ou de l’infrastructure. Il en va de même des tiers qui assurent des tâches incombant à l’entreprise titulaire d’une concession ou d’une autorisation au sens des art. 6 à 8. L’entreprise répond du respect de la législation sur la protection des données.
 
-Section 10
+<sup>3</sup> La surveillance est régie par l’art. 27 LPD.
 
-Responsabilité extracontractuelle
+###### Art. 55 Vidéosurveillance
 
-Art. 51
-1 Les art. 40b à 40f de la loi fédérale du 20 décembre 1957 sur les chemins de fer62
+<sup>1</sup> Pour protéger les voyageurs, l’exploitation et l’infrastructure, les entreprises peuvent installer une vidéosurveillance.
 
-s’appliquent à la responsabilité extracontractuelle des entreprises concessionnaires.
-2 Les dispositions de la loi du 19 décembre 1958 sur la circulation routière63 rela-
+<sup>2</sup> Elles peuvent déléguer la vidéosurveillance aux tiers auxquels elles ont confié le service de sécurité. Les entreprises répondent du respect de la législation sur la protection des données.
 
-tives à la responsabilité civile s’appliquent aux véhicules à moteur.
+<sup>3</sup> Les signaux vidéo peuvent être enregistrés. En règle générale, ils doivent être analysés le jour ouvrable qui suit l’enregistrement.
 
-Section 11
+<sup>4</sup> Après analyse, les signaux vidéo doivent être conservés dans un lieu protégé contre le vol. Ils doivent être protégés des abus et détruits au plus tard après 100 jours.
 
-Surveillance
+<sup>5</sup> Les enregistrements ne peuvent être communiqués qu’aux autorités de poursuite pénale ou aux autorités devant lesquelles les entreprises portent plainte ou font valoir des droits.
 
-Art. 52
+<sup>6</sup> Le Conseil fédéral règle les modalités, notamment la manière dont les signaux vidéo doivent être conservés et protégés des abus.
 
-Autorité de surveillance
+# Section 12 Administration de la justice, dispositions pénales et mesures administratives
 
-Les transports publics sont soumis à la surveillance de l’OFT. Si les décisions et les
-instructions des organes ou des services des entreprises lèsent des intérêts fondamentaux du pays ou violent la présente loi, la concession, l’autorisation ou des conventions internationales, l’OFT peut les abroger ou en empêcher l’application.
-Art. 52a64
+###### Art. 56 Voies de droit
 
-Information relative à la surveillance
+<sup>1</sup> Les litiges d’ordre pécuniaire qui opposent le client et l’entreprise relèvent de la juridiction civile.
 
-1 L’OFT informe le public de son activité de surveillance.
-2 La loi du 17 décembre 2004 sur la transparence65 ne s’applique pas aux rapports
-concernant les audits, les contrôles d’exploitation et les inspections de l’OFT ni aux
-autres documents officiels qui contiennent des données personnelles concernant la
-sécurité technique ou d’exploitation.
+<sup>2</sup> Les autres litiges sont soumis aux dispositions générales sur la procédure administrative fédérale.[^81]
 
-Art. 53
+<sup>3</sup> Lors de la procédure de recours contre une décision prise en vertu de l’art. 32*i*, le grief de l’inopportunité n’est pas recevable.[^82]
 
-Traitement des données par l’OFT
+###### Art. 57[^83] Contraventions
 
-1 Dans le cadre de ses activités de surveillance, l’OFT est habilité à collecter les
+<sup>1</sup>
 
-données nécessaires auprès des entreprises et à les traiter. Les entreprises fournissent
-les données nécessaires à la statistique officielle des transports.66
+Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
-62
-63
-64
-65
-66
+- a. transporte des personnes sans concession ou sans autorisation;
+- b. contrevient à une concession ou à une autorisation octroyée sur la base de la présente loi;
+- c. transporte des personnes en contrevenant à une décision qui porte la mention de la sanction visée au présent article.
 
-RS 742.101
-RS 741.01
-Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure
-ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-RS 152.3
-Phrase introduite par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des
-chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
+<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 50 000 francs au plus.
 
-27
+<sup>3</sup> Est puni, sur plainte, d’une amende quiconque, intentionnellement ou par négligence, fait usage d’un véhicule sans détenir de titre de transport valable ou sans y être autrement autorisé.
 
-745.1
+<sup>4</sup>
 
-Transport de voyageurs
+Est puni, sur plainte, d’une amende quiconque, intentionnellement:
 
-2 L’OFT peut collecter auprès des personnes concernées les données servant à
-l’établissement d’un permis et les traiter.67
-3 À des fins de planification des transports, l’OFT peut aussi exiger des entreprises
+- a. pénètre dans un véhicule, en descend ou en ouvre une porte, alors que le véhicule est en marche;
+- b. jette un objet au-dehors d’un véhicule;
+- c. fait un usage abusif des dispositifs de sécurité d’un véhicule, notamment du signal d’arrêt d’urgence;
+- d. obstrue des chemins de sauvetage ou des voies de fuite;
+- e. bloque une porte afin de retarder le départ;
+- f. fait un usage non autorisé d’une salle d’attente;
+- g. urine ou défèque ailleurs que dans l’installation prévue à cet effet;
+- h. mendie alors que les prescriptions d’utilisation l’interdisent.
 
-qu’elles collectent et présentent des données relatives aux tronçons. Il peut publier
-ces données, dans la mesure où cette publication est nécessaire pour atteindre les
-objectifs fixés et répond à un intérêt public majeur.
-4 Après avoir procédé à un examen fondé sur le principe de la proportionnalité,
+<sup>5</sup> Le Conseil fédéral peut déclarer punissables les infractions aux dispositions d’exécution ou aux prescriptions d’utilisation.
 
-l’OFT peut publier des données sensibles lorsque celles-ci permettent de tirer des
-conclusions sur le respect par l’entreprise des dispositions relatives à la sécurité. Il
-peut notamment publier des informations concernant:
-a.
+###### Art. 58[^84] Délits
 
-le retrait ou la révocation de concessions et d’autorisations;
+<sup>1</sup> Quiconque enregistre, conserve, utilise ou fait connaître intentionnellement des signaux vidéo en contrevenant à l’art. 55 est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-b.
+<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.
 
-des infractions aux dispositions concernant la protection des employés ou les
-conditions de travail.
+###### Art. 59 Poursuite d’office
 
-5 Le Conseil fédéral règle les modalités, notamment la forme de la publication.
+Les infractions prévues par le code pénal[^85] sont poursuivies d’office lorsqu’elles sont commises contre les personnes suivantes dans l’exercice de leurs fonctions:
 
-Art. 54
+- a. les employés des entreprises qui disposent d’une concession ou d’une autorisation selon les art. 6 à 8;
+- b. les personnes qui exécutent une tâche à la place d’un employé visé à la let. a.
 
-Traitement des données par les concessionnaires
+###### Art. 60[^86] Compétence
 
-1 Pour leurs activités relevant de la concession et de l’autorisation, les entreprises
+<sup>1</sup> La poursuite et le jugement des contraventions visées à l’art. 57, al. 1 et 2, relèvent de la compétence de l’OFT.[^87]
 
-sont soumises aux art. 16 à 25bis LPD68.69 Si elles agissent selon le droit privé, elles
-sont assujetties aux art. 12 à 15 LPD.
-2 Les entreprises peuvent traiter des données sensibles et des profils de la personna-
+<sup>2</sup> La poursuite et le jugement des contraventions visées aux art. 57, al. 3 à 5, et des délits visés à l’art. 58 relèvent de la compétence des cantons.[^88]
 
-lité si cela est nécessaire au transport des voyageurs ou à l’exploitation ou encore à
-la sécurité des voyageurs, de l’exploitation ou de l’infrastructure. Il en va de même
-des tiers qui assurent des tâches incombant à l’entreprise titulaire d’une concession
-ou d’une autorisation au sens des art. 6 à 8. L’entreprise répond du respect de la
-législation sur la protection des données.
-3 La surveillance est régie par l’art. 27 LPD.
+<sup>3</sup> La procédure devant l’OFT est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^89].
 
-Art. 55
+###### Art. 61 Mesures administratives
 
-Vidéosurveillance
+<sup>1</sup>
 
-1 Pour protéger les voyageurs, l’exploitation et l’infrastructure, les entreprises peu-
+L’OFT et l’autorité concédante peuvent retirer temporairement ou définitivement les autorisations, les permis et les certificats ou limiter l’étendue de leur validité lorsque:
 
-vent installer une vidéosurveillance.
-2 Elles peuvent déléguer la vidéosurveillance aux tiers auxquels elles ont confié le
-service de sécurité. Les entreprises répondent du respect de la législation sur la
-protection des données.
-3 Les signaux vidéo peuvent être enregistrés. En règle générale, ils doivent être
-analysés le jour ouvrable qui suit l’enregistrement.
+- a. la présente loi ou ses dispositions d’exécution sont enfreintes;
+- b. les restrictions ou charges liées à la concession ne sont pas respectées.
 
-67
+<sup>2</sup> Ils retirent les autorisations, les permis et les certificats lorsque les conditions légales de leur octroi ne sont plus remplies.
 
-68
-69
+<sup>3</sup> Les employés, les sous-traitants ou les membres des organes d’une entreprise au bénéfice d’une concession ou d’une autorisation selon les art. 6 à 8 qui, dans l’exercice de leurs fonctions, ont donné lieu à plusieurs reprises à des plaintes fondées doivent être relevés de ces fonctions lorsque l’OFT le requiert.
 
-28
+<sup>4</sup> S’il y a lieu de suspecter une contravention visée à l’art. 57, al. 1 et 2, la course des véhicules concernés peut être subordonnée au dépôt du montant de l’amende présumée.[^90]
 
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-RS 235.1
-Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de
-l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
-FF 2016 8399).
+<sup>5</sup> Les mesures prévues aux al. 1 à 4 peuvent être prises indépendamment de l’ouverture et de l’issue d’une procédure pénale.[^91]
 
-Transport de voyageurs. L
+###### Art. 62 Obligation de signaler
 
-745.1
+Les autorités pénales et policières ainsi que les bureaux de douane signalent aux autorités compétentes toutes les infractions qui pourraient entraîner une mesure mentionnée à l’art. 61.
 
-4 Après analyse, les signaux vidéo doivent être conservés dans un lieu protégé contre
+# Section 13 Dispositions finales
 
-le vol. Ils doivent être protégés des abus et détruits au plus tard après 100 jours.
-5 Les enregistrements ne peuvent être communiqués qu’aux autorités de poursuite
+###### Art. 63 Exécution
 
-pénale ou aux autorités devant lesquelles les entreprises portent plainte ou font
-valoir des droits.
-6 Le Conseil fédéral règle les modalités, notamment la manière dont les signaux
-vidéo doivent être conservés et protégés des abus.
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il règle notamment les modalités des contrats de transport.
 
-Section 12
-Administration de la justice, dispositions pénales et mesures
-administratives
-Art. 56
+<sup>2</sup> Il fixe les émoluments et les taxes à percevoir en application de la présente loi.
 
-Voies de droit
+<sup>3</sup> Il peut édicter des dispositions concernant le délai de garde et la mise aux enchères des objets trouvés dans le périmètre de l’entreprise.
 
-1 Les litiges d’ordre pécuniaire qui opposent le client et l’entreprise relèvent de la
+<sup>4</sup> Le DETEC peut, en cas de difficultés particulières d’exploitation, autoriser les entreprises à déroger temporairement aux dispositions relatives à l’exécution des transports.
 
-juridiction civile.
-2 Les autres litiges sont soumis aux dispositions générales sur la procédure adminis-
+###### Art. 64 Abrogation du droit en vigueur
 
-trative fédérale.70
-3 Lors de la procédure de recours contre une décision prise en vertu de l’art. 32i, le
+La loi du 18 juin 1993 sur le transport de voyageurs[^92] est abrogée.
 
-grief de l’inopportunité n’est pas recevable.71
-Art. 5772
+###### Art. 65 Disposition transitoire
 
-Contraventions
+Les membres de conseils d’administration ou d’organes comparables qui ne remplissent pas les conditions prévues à l’art. 29, al. 1, let. e, peuvent rester en fonction jusqu’à trois ans après l’entrée en vigueur de la présente loi, sans que l’entreprise perde son droit à l’indemnisation.
 
-1 Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
+###### Art. 66[^93]
 
-a.
+###### Art. 67[^94] Disposition transitoire relative à la modification du 17 mars 2017
 
-transporte des personnes sans concession ou sans autorisation;
+Les concessions pour les installations à câbles qui ont été octroyées ou renouvelées avant la modification du 17 mars 2017 pour la durée maximale prévue selon l’ancien droit sont considérées comme octroyées ou renouvelées pour une durée de 40 ans.
 
-b.
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010<br>Art. 29, al. 1, let. d: 1<sup>er</sup> janvier 2012[^95]
 
-contrevient à une concession ou à une autorisation octroyée sur la base de la
-présente loi;
-
-c.
-
-transporte des personnes en contrevenant à une décision qui porte la mention
-de la sanction visée au présent article.
-
-2 Si l’auteur agit par négligence, il est puni d’une amende de 50 000 francs au plus.
-3 Est puni, sur plainte, d’une amende quiconque, intentionnellement ou par négligence, fait usage d’un véhicule sans détenir de titre de transport valable ou sans y
-être autrement autorisé.
-4 Est puni, sur plainte, d’une amende quiconque, intentionnellement:
-
-70
-71
-72
-
-a.
-
-pénètre dans un véhicule, en descend ou en ouvre une porte, alors que le véhicule est en marche;
-
-b.
-
-jette un objet au-dehors d’un véhicule;
-
-RO 2010 3621
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
-1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-
-29
-
-745.1
-
-Transport de voyageurs
-
-c.
-
-fait un usage abusif des dispositifs de sécurité d’un véhicule, notamment du
-signal d’arrêt d’urgence;
-
-d.
-
-obstrue des chemins de sauvetage ou des voies de fuite;
-
-e.
-
-bloque une porte afin de retarder le départ;
-
-f.
-
-fait un usage non autorisé d’une salle d’attente;
-
-g.
-
-urine ou défèque ailleurs que dans l’installation prévue à cet effet;
-
-h.
-
-mendie alors que les prescriptions d’utilisation l’interdisent.
-
-5 Le
-
-Conseil fédéral peut déclarer punissables les infractions aux dispositions
-d’exécution ou aux prescriptions d’utilisation.
-Art. 5873
-
-Délits
-
-1 Quiconque enregistre, conserve, utilise ou fait connaître intentionnellement des
-
-signaux vidéo en contrevenant à l’art. 55 est puni d’une peine privative de liberté de
-trois ans au plus ou d’une peine pécuniaire.
-2 Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-
-
-amende au plus.
-Art. 59
-
-Poursuite d’office
-
-Les infractions prévues par le code pénal74 sont poursuivies d’office lorsqu’elles
-sont commises contre les personnes suivantes dans l’exercice de leurs fonctions:
-a.
-
-les employés des entreprises qui disposent d’une concession ou d’une autorisation selon les art. 6 à 8;
-
-b.
-
-les personnes qui exécutent une tâche à la place d’un employé visé à la let. a.
-
-Art. 6075
-
-Compétence
-
-1 La poursuite et le jugement des contraventions visées à l’art. 57, al. 1 et 2, relèvent
-
-de la compétence de l’OFT.76
-2 La poursuite et le jugement des contraventions visées aux art. 57, al. 3 à 5, et des
-délits visés à l’art. 58 relèvent de la compétence des cantons.77
-3 La procédure devant l’OFT est régie par la loi fédérale du 22 mars 1974 sur le droit
-pénal administratif78.
-
-73
-74
-75
-76
-77
-78
-
-30
-
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
-RS 311.0
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
-Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
-1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
-1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-RS 313.0
-
-Transport de voyageurs. L
-
-Art. 61
-
-745.1
-
-Mesures administratives
-
-1 L’OFT et l’autorité concédante peuvent retirer temporairement ou définitivement
-
-les autorisations, les permis et les certificats ou limiter l’étendue de leur validité
-lorsque:
-a.
-
-la présente loi ou ses dispositions d’exécution sont enfreintes;
-
-b.
-
-les restrictions ou charges liées à la concession ne sont pas respectées.
-
-2 Ils retirent les autorisations, les permis et les certificats lorsque les conditions
-légales de leur octroi ne sont plus remplies.
-3 Les employés, les sous-traitants ou les membres des organes d’une entreprise au
-
-bénéfice d’une concession ou d’une autorisation selon les art. 6 à 8 qui, dans
-l’exercice de leurs fonctions, ont donné lieu à plusieurs reprises à des plaintes fondées doivent être relevés de ces fonctions lorsque l’OFT le requiert.
-4 S’il y a lieu de suspecter une contravention visée à l’art. 57, al. 1 et 2, la course des
-véhicules concernés peut être subordonnée au dépôt du montant de l’amende présumée.79
-5 Les mesures prévues aux al. 1 à 4 peuvent être prises indépendamment de l’ouverture et de l’issue d’une procédure pénale.80
-
-Art. 62
-
-Obligation de signaler
-
-Les autorités pénales et policières ainsi que les bureaux de douane signalent aux
-autorités compétentes toutes les infractions qui pourraient entraîner une mesure
-mentionnée à l’art. 61.
-
-Section 13
-
-Dispositions finales
-
-Art. 63
-
-Exécution
-
-1 Le
-
-Conseil fédéral édicte les dispositions d’exécution. Il règle notamment les
-modalités des contrats de transport.
-
-2 Il fixe les émoluments et les taxes à percevoir en application de la présente loi.
-3 Il peut édicter des dispositions concernant le délai de garde et la mise aux enchères
-des objets trouvés dans le périmètre de l’entreprise.
-4 Le DETEC peut, en cas de difficultés particulières d’exploitation, autoriser les
-entreprises à déroger temporairement aux dispositions relatives à l’exécution des
-transports.
-
-79
-80
-
-Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
-1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
-(RO 2015 3205; FF 2013 6441).
-
-31
-
-745.1
-Art. 64
-
-Transport de voyageurs
-
-Abrogation du droit en vigueur
-
-La loi du 18 juin 1993 sur le transport de voyageurs81 est abrogée.
-Art. 65
-
-Disposition transitoire
-
-Les membres de conseils d’administration ou d’organes comparables qui ne remplissent pas les conditions prévues à l’art. 29, al. 1, let. e, peuvent rester en fonction
-jusqu’à trois ans après l’entrée en vigueur de la présente loi, sans que l’entreprise
-perde son droit à l’indemnisation.
-Art. 6682
-Art. 6783
-
-Disposition transitoire relative à la modification du 17 mars 2017
-
-Les concessions pour les installations à câbles qui ont été octroyées ou renouvelées
-avant la modification du 17 mars 2017 pour la durée maximale prévue selon l’ancien
-droit sont considérées comme octroyées ou renouvelées pour une durée de 40 ans.
-Date de l’entrée en vigueur: 1er janvier 2010
-Art. 29, al. 1, let. d: 1er janvier 201284
-
-81
-82
-
-83
-84
-
-32
-
-[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
-annexe ch. 2]
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2 (RO 2012 5619; FF 2011 857). Abrogé par le ch. I de la LF du 16 juin 2017, avec
-effet au 1er mars 2018 (RO 2018 869; FF 2016 8553).
-Introduit par le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation
-2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-ACF du 4 nov. 2009 (RO 2009 5597).
+[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: Annexe 1 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2 (RO 2009 5597).
+[^3]: RS 101
+[^4]: FF 2005 2269
+[^5]: FF 2007 2517
+[^6]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^7]: Erratum de la CdR de l’Ass. féd. du 25 fév. 2020, publié le 3 mars 2020 (RO 2020 627).
+[^8]: Nouvelle teneur selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^9]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^10]: RS 172.056.1
+[^11]: Introduit par l’annexe 7 ch. II 6 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^12]: Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^13]: Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^14]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^15]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^16]: Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^17]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^18]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^19]: Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^20]: Introduite par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^21]: Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^22]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
+[^23]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^24]: Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^25]: Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^26]: Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^27]: Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^28]: Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^29]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^30]: Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^31]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^32]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^33]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^34]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
+[^35]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la cri-se du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
+[^36]: Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^37]: Abrogé par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^38]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
+[^39]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
+[^40]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^41]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er mars 2018 (RO 2018 869; FF 2016 8553).
+[^42]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^43]: Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^44]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^45]: Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^46]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^47]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^48]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^49]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^50]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^51]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^52]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^53]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^54]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^55]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^56]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^57]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^58]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^59]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^60]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^61]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^62]: Introduite par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^63]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^64]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^65]: Abrogé par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^66]: RS 742.101
+[^67]: RS 220
+[^68]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493)
+[^69]: Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^70]: Nouvelle teneur selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^71]: Erratum de la CdR de l’Ass. féd. du 31 août 2016, publié le 13 sept. 2016, ne concerne que le texte allemand (RO 2016 3169).
+[^72]: RS 220
+[^73]: Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^74]: RS 742.101
+[^75]: RS 741.01
+[^76]: Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^77]: RS 152.3
+[^78]: Phrase introduite par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^79]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
+[^80]: RS 235.1
+[^81]: RO 2010 3621
+[^82]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^83]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^84]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
+[^85]: RS 311.0
+[^86]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
+[^87]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^88]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^89]: RS 313.0
+[^90]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^91]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^92]: [RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753 annexe ch. 2]
+[^93]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2 (RO 2012 5619; FF 2011 857). Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1er mars 2018 (RO 2018 869; FF 2016 8553).
+[^94]: Introduit par le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^95]: ACF du 4 nov. 2009 (RO 2009 5597).
