@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "636.20"
 title: "Loi sur les chiens"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/182389/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11404"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les chiens (LChiens)
 
 État au
-1er janvier 2020
+1er janvier 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'État, du 6 mars 2019,
@@ -53,7 +53,7 @@ Le Conseil d'État arrête les dispositions d'exécution.
 2
 
 Le service placé sous la responsabilité du vétérinaire cantonal ou de la
-vétérinaire cantonale (ci-après : le service) est chargé de l'exécution des
+vétérinaire cantonale (ci-après le service) est chargé de l'exécution des
 tâches découlant de la législation en matière de chiens.
 3
 
@@ -249,7 +249,7 @@ RS 916.401
 636.20
 Espaces
 
-Art. 15 1Les communes veillent à ce que soient disponibles des espaces
+Art. 15 Les communes veillent à ce que soient disponibles des espaces
 permettant aux chiens de s'ébattre librement conformément à la législation
 sur la protection des animaux.
 
@@ -313,13 +313,17 @@ chiens qui présentent un comportement d'agression supérieur à la norme.
 
 Prévention
 
-Art. 19 1Le service est chargé de fournir des informations au sujet du
+Art. 192) 1Le service est chargé de fournir des informations au sujet du
 comportement à adopter à l'égard des chiens, notamment des chiens
-agressifs, aux détenteurs et aux détentrices de chiens, aux écoles, aux
+2)
 
 4
 
+Teneur selon L du 3 septembre 2019 (FO 2019 N° 8) et A de promulgation du 20 novembre
+2019 (FO 2019 N° 47), l’alinéa 2 entre en vigueur au 1er janvier 2021
+
 636.20
+agressifs, aux détenteurs et aux détentrices de chiens, aux écoles, aux
 communes, à la police ainsi qu'à toute personne souhaitant obtenir de telles
 informations.
 2
@@ -342,14 +346,14 @@ Tribunal cantonal.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19792).
+juridiction administratives (LPJA), du 27 juin 19793).
 
 CHAPITRE 7
 Dispositions finales
 Abrogation
 
 Art. 22 La loi sur la taxe et la police des chiens (LTPC), du 11 février
-19973), est abrogée.
+19974), est abrogée.
 
 Référendum,
 promulgation et
@@ -370,11 +374,9 @@ Le Conseil d'État pourvoit, s'il y a lieu, à sa promulgation et à son exécut
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'État le 20 novembre 2019.
-L’entrée en vigueur est fixée avec effet au 1er janvier 2020, à l’exception de
-l’article 19, alinéa 2, qui entrera en vigueur au 1er janvier 2021.
 
-2)
 3)
+4)
 
 RSN 152.130
 FO 1997 N° 15
