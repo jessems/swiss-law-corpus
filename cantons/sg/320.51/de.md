@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.51"
 title: "Taxordnung der Psychiatrieverbunde des Kantons St.Gallen"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.51/versions/2110/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.51/versions/3071/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17283"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Taxordnung<br>der Psychiatrieverbunde des Kantons St.Gallen
 
-vom 20.05.2016 (Stand 01.06.2016)
+vom 20.05.2016 (Stand 01.01.2021)
 
 Der Verwaltungsrat der Psychiatrieverbunde
 
@@ -31,7 +31,7 @@ als Taxordnung:[^2]
 
 ###### Art. 2 Taxtarif
 
-<sup>1</sup> Der Verwaltungsrat erlässt gestützt auf diesen Erlass einen Taxtarif für die Psychiatrieverbunde, der die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthält.
+<sup>1</sup> Der Verwaltungsrat erlässt gestützt auf diesen Erlass Taxtarife für die Psychiatrieverbunde und die weiteren Leistungserbringer, der die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthält.\*
 
 ###### Art. 3 Vereinbarungen
 
@@ -118,7 +118,7 @@ als Taxordnung:[^2]
 
 <sup>1</sup> Für stationäre Patientinnen und Patienten erheben die Psychiatrieverbunde Tagestaxen und Taxen für besondere Leistungen.
 
-<sup>2</sup> Die Taxen werden nach den im Taxtarif der Psychiatrieverbunde festgesetzten Ansätzen erhoben.
+<sup>2</sup> Die Taxen werden nach den in den entsprechenden Taxtarifen der Psychiatrieverbunde festgesetzten Ansätzen erhoben.\*
 
 <sup>3</sup> Für Personen im Straf- oder Massnahmenvollzug ohne Wohnsitz im Kanton St.Gallen werden der einweisenden Behörde diejenigen Kosten in Rechnung gestellt, die nach Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^11] nicht von einem Versicherer übernommen werden.
 
@@ -142,10 +142,10 @@ als Taxordnung:[^2]
 
 ###### Art. 17 b) Vergütung durch Patientin oder Patient
 
-<sup>1</sup> Der Patientin oder dem Patient werden insbesondere in Rechnung gestellt:
+<sup>1</sup> Der Patientin oder dem Patienten werden insbesondere in Rechnung gestellt:\*
 
 - a) Leistungen, die nicht der Leistungspflicht nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^12] unterliegen;
-- b) Kosten für auf Wunsch der Patientin oder des Patienten bzw. von Angehörigen oder der gesetzlichen Vertretung zugezogene externe Ärztinnen oder Ärzte;
+- b)\* Kosten für auf Wunsch der Patientin oder des Patienten bzw. von Angehörigen oder der gesetzlichen Vertretung zugezogenen externen Ärztinnen oder Ärzten;
 - c) Anschaffungen, Reparaturen und Reinigung von Kleidern, Wäsche, Schuhen, Toilettengegenständen und dergleichen;
 - d) Aufwendungen der Psychiatrieverbunde bei Urlaub oder Flucht;
 - e) Kosten für Begleitungen;
@@ -162,7 +162,7 @@ als Taxordnung:[^2]
 
 <sup>1</sup> Für tagesklinische Patientinnen und Patienten erheben die Psychiatrieverbunde Tagestaxen.
 
-<sup>2</sup> Die Taxen werden nach den im Taxtarif der Psychiatrieverbunde festgesetzten Ansätzen erhoben.
+<sup>2</sup> Die Taxen werden nach den in den entsprechenden Taxtarifen der Psychiatrieverbunde festgesetzten Ansätzen erhoben.\*
 
 ## (3.3.) 3. Ambulante Patientinnen und Patienten
 
@@ -185,12 +185,22 @@ nGS 2016-061
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2016-061 | 20.05.2016 | 01.06.2016 |
+| Art. 2, Abs. 1 | geändert | 2020-120 | 10.12.2020 | 01.01.2021 |
+| Art. 13, Abs. 2 | geändert | 2020-120 | 10.12.2020 | 01.01.2021 |
+| Art. 17, Abs. 1 | geändert | 2020-120 | 10.12.2020 | 01.01.2021 |
+| Art. 17, Abs. 1, b) | geändert | 2020-120 | 10.12.2020 | 01.01.2021 |
+| Art. 18, Abs. 2 | geändert | 2020-120 | 10.12.2020 | 01.01.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 20.05.2016 | 01.06.2016 | Erlass | Grunderlass | 2016-061 |
+| 10.12.2020 | 01.01.2021 | Art. 2, Abs. 1 | geändert | 2020-120 |
+| 10.12.2020 | 01.01.2021 | Art. 13, Abs. 2 | geändert | 2020-120 |
+| 10.12.2020 | 01.01.2021 | Art. 17, Abs. 1 | geändert | 2020-120 |
+| 10.12.2020 | 01.01.2021 | Art. 17, Abs. 1, b) | geändert | 2020-120 |
+| 10.12.2020 | 01.01.2021 | Art. 18, Abs. 2 | geändert | 2020-120 |
 
 [^1]: sGS 320.5.
 [^2]: In Vollzug ab 1. Juni 2016.
