@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.720"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/187284/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/223090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4658"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ bei den Ergänzungsleistungen
 (KBV)
 1)
 
-Vom 18. Dezember 2007 (Stand 1. Juli 2017)
+Vom 18. Dezember 2007 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 6 des Gesetzes über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987 2),
 beschliesst:
@@ -55,7 +55,7 @@ Bei Anwendung von Art. 14 Abs. 5 ELG gelten die Abs. 2 und 3 sinngemäss.
 
 § 3 4)
 
-Vergütung nach dem Tod des Versicherten
+…
 
 § 4
 
@@ -158,6 +158,22 @@ Abs. 2 der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) vo
 1947 abgezogen.
 1
 
+§ 10a 5)
+
+Kosten bei einem vorübergehenden Aufenthalt in einem Heim oder in einem Spital mit
+Langzeitpflege
+
+Kosten für einen vorübergehenden Aufenthalt in einem Heim oder Spital bis längstens 90 Tage werden vergütet.
+2
+Die Vergütung der Heim- oder Spitaltaxen richtet sich nach den §§ 4 bis 6 der Verordnung betreffend
+Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung
+(VELG) vom 12. Dezember 1989. Die versicherte Person hat einen angemessenen Selbstbehalt in
+Form des Betrages für volle Verpflegung nach Art. 11 Abs. 2 AHVV selber zu tragen.
+3
+Die Höchstbeträge gemäss Art. 14 Abs. 3 lit. a ELG werden in diesen Fällen auf 40‘000 Franken für
+Einzelpersonen und Vollwaisen bzw. 80‘000 Franken für Ehepaare erhöht.
+1
+
 § 11
 
 Kosten von Erholungskuren und Erholungsaufenthalten
@@ -167,82 +183,161 @@ Spital gemäss Pflegeheimliste bzw. Spitalliste des Standortkantons durchgeführ
 Erholungsaufenthalten zur Entlastung von Angehörigen werden ebenfalls berücksichtigt, wenn der
 Aufenthalt in einem Heim oder Spital gemäss Pflegeheimliste bzw. Spitalliste des Standortkantons erfolgte.
 2
-Die versicherte Person hat einen angemessenen Selbstbehalt in Form des Betrages für volle Verpflegung nach Art. 11 Abs. 2 AHVV selber zu tragen.
+Die Vergütung der Heim- oder Spitaltaxen richtet sich nach den §§ 4 bis 6 der Verordnung betreffend
+Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung
+(VELG) vom 12. Dezember 1989. Die versicherte Person hat einen angemessenen Selbstbehalt in
+Form des Betrages für volle Verpflegung nach Art. 11 Abs. 2 AHVV selber zu tragen. 6)
 1
 
 § 12
 
 Kosten bei Aufenthalt in einem Heilbad
 
-Kosten für ärztlich verordnete Badekuren werden berücksichtigt, wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle stand.
+Kosten für ärztlich verordnete Badekuren, die unter ärztlicher Aufsicht erfolgen und an welche die
+Krankenversicherung den Beitrag nach Art. 25 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995 übernimmt, werden für maximal 21 Tage pro Kalenderjahr und zu maximal 170 Franken pro
+Tag vergütet. 7)
 2
 Die versicherte Person hat einen angemessenen Selbstbehalt in Form des Betrages für volle Verpflegung nach Art. 11 Abs. 2 AHVV selber zu tragen.
 1
 
 § 13
 
-Kosten für Hilfe, Pflege und Betreuung zu Hause durch Anbieter mit einer kantonalen
-Spitex-Bewilligung
+Kosten für Hilfe und Betreuung zu Hause 8)
 
-Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig ist und von öffentlichen oder gemeinnützigen Trägern erbracht wird, werden vergütet, sofern sie
-nicht in den Geltungsbereich der Behindertenhilfe fallen. Massgebend sind dabei die vom Regierungsrat genehmigten Spitex-Tarife. 5)
+Als Hilfe und Betreuung zu Hause gelten die im Anhang 1 erwähnten Tätigkeiten des Grundbedarfs. 9)
 2
-Die Vergütung kann von der Zustimmung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig gemacht werden.
-3
-Kosten für Leistungen privater Träger werden vergütet, soweit sie den Kosten öffentlicher oder
-gemeinnütziger Träger entsprechen.
-1
-
-§ 13a 6)
-
-Kosten für Pflege in einem Heim durch Anbieter mit einer kantonalen Spitexbewilligung
-
-Kosten für Pflege in einer anerkannten Institution gemäss dem Bundesgesetz über die Institutionen
-zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006 werden vergütet, wenn die Pflegeleistungen durch eine Organisation oder eine Fachperson mit einer kantonalen
-Spitexbewilligung erbracht werden, die Kosten aus der Behindertenhilfe ausgeschieden sind und die
-Pflege in Folge Alter, Invalidität, Unfall oder Krankheit notwendig ist. 7)
-2
-Der Höchstbetrag gemäss Art. 14 Abs. 3 lit. b ELG wird in Fällen nach Abs. 1 auf 9’000 Franken er höht. 8)
+Organisationen oder Einzelpersonen mit einer kantonalen Spitex-Bewilligung sind verpflichtet, die
+Tätigkeiten des Grundbedarfs nach den im Anhang 2 genannten Grundsätzen zu leisten. 10)
 1
 
 5)
 6)
 7)
 8)
+9)
+10)
 
-Fassung vom 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
-§ 13a eingefügt durch RRB vom 25. 10. 2011 (wirksam seit 1. 1. 2012).
-Fassung vom 4. April 2017, in Kraft seit 1. April 2017 (KB 08.04.2017)
-Eingefügt am 4. April 2017, in Kraft seit 1. April 2017 (KB 08.04.2017)
+Eingefügt am 7. April 2020, in Kraft seit 1. Januar 2021 (KB 11.04.2020). Vom Eidgenössischen Departement des Innern genehmigt am: 1. Dezember 2020 (KB 19.12.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
 
 3
 
 Krankheits- und Behindertenkosten: Verordnung
 
+832.720
+
+Kosten für Hilfe und Betreuung im Haushalt werden vergütet, wenn die Hilfe und Betreuung infolge
+Alter, Invalidität, Unfall oder Krankheit notwendig ist, die Kosten nicht in den Geltungsbereich der
+Behindertenhilfe fallen und die Hilfe und Betreuung erbracht wird: 11)
+a) 12)
+von einer Organisation oder einer Einzelperson mit einer kantonalen Spitex-Bewilligung;
+b) 13)
+von einer juristischen Person;
+14)
+c)
+von einer natürlichen Person, die nicht im selben Haushalt lebt.
+3
+
+4
+
+Die Vergütungen betragen pro Haushalt: 15)
+a)
+im Fall von Abs. 3 lit. a höchstens 50 Franken pro Stunde, höchstens 800 Franken pro
+Monat und höchstens 9‘600 Franken pro Kalenderjahr; oder
+b)
+im Fall von Abs. 3 lit. b höchstens 38 Franken pro Stunde, höchstens 608 Franken pro
+Monat und höchstens 7‘296 Franken pro Kalenderjahr; oder
+c)
+im Fall von Abs. 3 lit. c höchstens 30 Franken pro Stunde, höchstens 480 Franken pro
+Monat und höchstens 5‘760 Franken pro Kalenderjahr.
+
+§ 13a
+
+Kosten für Hilfe und Betreuung zu Hause durch Institutionen der Behindertenhilfe und
+Institutionen für Wohnungen mit Serviceangebot für Betagte 16)
+
+Beim Bezug von notwendigen Leistungen durch eine anerkannte Institution gemäss § 27 des Gesetzes über die Behindertenhilfe (BHG) vom 14. September 2016 werden bei Personen mit Behinderung
+im Sinne von § 4 BHG die Kosten für die nicht personalen Leistungen vergütet, bei allen übrigen Personen die Kosten für die personalen und die nicht personalen Leistungen. Die Höchstbeträge gemäss
+Art. 14 Abs. 3 lit. a. ELG werden in diesen Fällen auf 60’000 Franken für Einzelpersonen und Voll waisen bzw. 120’000 Franken für Ehepaare erhöht. 17)
+2
+Bei Personen, die notwendige Leistungen durch eine anerkannte Einrichtung gemäss kantonaler Liste
+der anerkannten Institutionen für Wohnungen mit Serviceangebot für Betagte beziehen, werden höchstens die in der Leistungsvereinbarung festgelegten Tarife vergütet. 18)
+1
+
 § 14
+1
+
+Kosten für die ambulante Pflege zu Hause 19)
+
+Als Pflege gelten alle Leistungen gemäss Art. 7 Abs. 2 KLV. 20)
+a) 21)
+…
+22)
+b)
+…
+c) 23)
+…
+
+Vergütet an die Kosten für Leistungen gemäss Abs. 1 wird nur der Eigenbeitrag nach Art. 25a Abs. 5
+KVG, soweit dieser von der versicherten Person zu tragen ist. 24)
+3
+… 25)
+2
+
+11)
+12)
+13)
+14)
+15)
+16)
+17)
+18)
+19)
+20)
+21)
+22)
+23)
+24)
+25)
+
+Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
+Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
+Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
+Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
+Eingefügt am 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Aufgehoben am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Aufgehoben am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Aufgehoben am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Aufgehoben am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+
+4
+
+Krankheits- und Behindertenkosten: Verordnung
+
+§ 14a 26)
 
 832.720
 
-Kosten für Hilfe und Betreuung zu Hause durch Anbieter ohne kantonale SpitexBewilligung
+Kosten für Pflege in einem Heim gemäss IFEG
 
-Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden pro Haushalt bis
-höchstens 27 Franken pro Stunde, höchstens 432 Franken pro Monat und höchstens 5'184 Franken pro
-Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche: 9)
-a)
-nicht im gleichen Haushalt lebt; oder
-b) 10) nicht über einen Anbieter mit einer kantonalen Spitex-Bewilligung eingesetzt wird; und
-c) 11) nicht im Rahmen der Behindertenhilfe vergütet werden kann.
-1
-
-Beim Bezug von Leistungen durch eine anerkannte Institution gemäss § 27 des Gesetzes über die Be hindertenhilfe (BHG) vom 14. September 2016 werden bei Personen mit Behinderung im Sinne von §
-4 BHG die Kosten für die nicht personalen Leistungen vergütet, bei allen übrigen Personen die Kosten
-für die personalen und die nicht personalen Leistungen. Die Höchstbeträge gemäss Art. 14 Abs. 3 lit.
-a. ELG werden in diesen Fällen auf 60’000 Franken für Einzelpersonen und Vollwaisen bzw. 120’000
-Franken für Ehepaare erhöht. 12)
-3
-Bei Personen, die Leistungen durch eine anerkannte Einrichtung gemäss kantonaler Liste der anerkannten Institutionen für Wohnungen mit Serviceangebot für Betagte beziehen, werden höchstens die
-in der Leistungsvereinbarung festgelegten Tarife vergütet. 13)
+Kosten für Pflege gemäss Art. 7 Abs. 2 KLV in einer anerkannten Institution gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom
+6. Oktober 2006 werden vergütet, wenn die Pflegeleistungen durch eine Organisation oder eine Fachperson mit einer kantonalen Spitex-Bewilligung erbracht werden und die Kosten aus der Behindertenhilfe ausgeschieden sind.
 2
+Der Höchstbetrag gemäss Art. 14 Abs. 3 lit. b ELG wird in Fällen nach Abs. 1 auf 9’000 Franken er höht.
+3
+Vergütet wird nur der Eigenbeitrag nach Art. 25a Abs. 5 KVG, soweit dieser von der versicherten
+Person zu tragen ist.
+1
 
 § 15
 
@@ -268,7 +363,8 @@ Kosten für Pflege und Betreuung, die durch Familienangehörige erbracht wird, w
 wenn die betreffenden Familienangehörigen:
 a)
 nicht in der Ergänzungsleistungsberechnung eingeschlossen sind; und
-b) durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
+b)
+durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erlei den.
 1
 
 Die Pflegebedürftigkeit muss durch Arztzeugnis ausgewiesen sein. Die Vergütung kann von der Zustimmung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig gemacht werden.
@@ -279,36 +375,32 @@ werden in die Berechnung der Vergütung einbezogen.
 Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet.
 2
 
-9)
-10)
-11)
-12)
-13)
-
-Fassung vom 27. Juni 2017, in Kraft seit 1. Juli 2017 (KB 13.09.2017)
-Fassung vom 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
-Eingefügt am 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
-Fassung vom 27. Juni 2017, in Kraft seit 1. Juli 2017 (KB 13.09.2017)
-§ 14 Abs. 3 beigefügt durch RRB vom 10. 1. 2012 (wirksam seit 1. 1. 2012, publiziert am 14. 1. 2012).
-
-4
-
-Krankheits- und Behindertenkosten: Verordnung
-
 § 17
-
-832.720
 
 Kosten für Hilfe, Pflege und Betreuung in Tages- und Nachtstrukturen
 
-Bei zu Hause lebenden Personen werden Kosten für Hilfe, Pflege und Betreuung, die in einem Tagesheim, einem Tagesspital, einem Ambulatorium, einer Beschäftigungsstätte oder einer ähnlichen Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger erbracht wird, vergütet, sofern sie nicht in den Geltungsbereich der Behindertenhilfe fallen. Von diesem Betrag ist der Natural lohnansatz für die Essen (Art. 11 Abs. 2 AHVV), welche die Person in der Tagesstruktur erhält, abzu ziehen. 14)
+Bei zu Hause lebenden Personen werden Kosten für Hilfe, Pflege und Betreuung, die in einem Tagesheim, einem Tagesspital, einem Ambulatorium, einer Beschäftigungsstätte oder einer ähnlichen Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger erbracht wird, vergütet, sofern sie nicht in den Geltungsbereich der Behindertenhilfe fallen. Von diesem Betrag ist der Natural lohnansatz für die Essen (Art. 11 Abs. 2 AHVV), welche die Person in der Tagesstruktur erhält, abzu ziehen. 27)
 2
 Abs. 1 gilt sinngemäss auch für die Vergütung der Kosten für Hilfe, Pflege und Betreuung in Nachtstrukturen.
 3
-… 15)
+… 28)
 1
 
+26)
+27)
+28)
+
+Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Fassung vom 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
+Aufgehoben am 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
+
+5
+
+Krankheits- und Behindertenkosten: Verordnung
+
 § 18
+
+832.720
 
 Transportkosten
 
@@ -318,7 +410,8 @@ Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen m
 auf die Benützung eines andern Transportmittels angewiesen, so werden die Kosten wie folgt vergütet:
 a)
 Personenwagen (Abgabe oder Amortisation durch IV): 25 Rappen pro km;
-b) Personenwagen: höchstens 65 Rappen pro km;
+b)
+Personenwagen: höchstens 65 Rappen pro km;
 c)
 Taxi: Tatsächliche Auslagen.
 1
@@ -328,9 +421,9 @@ Tages- und Nachtstrukturen nach § 17 sind den medizinischen Behandlungsorten im
 von Werkstätten und Tagesstätten auf private Anbieter für Behindertentransporte angewiesen sind,
 werden diese Kosten vergütet, sofern eine Bewilligung des Leistungsbezugs gemäss § 14 BHG für den
 Aufenthalt in der Werk- oder Tagesstätte vorliegt. Der Höchstbetrag gemäss Art. 14 Abs. 3 lit. b ELG
-wird in diesen Fällen auf 25'000 Franken erhöht. 16)
+wird in diesen Fällen auf 25'000 Franken erhöht. 29)
 4
-Kosten für Fahrbegleitungen werden nicht vergütet. 17)
+Kosten für Fahrbegleitungen werden nicht vergütet. 30)
 3
 
 III. Hilfsmittel und Hilfsgeräte
@@ -340,38 +433,19 @@ Anspruch
 
 Bezügerinnen und Bezüger von Ergänzungsleistungen haben im Rahmen von Art. 14 Abs. 1 lit. f
 ELG Anspruch auf die Vergütung der Anschaffungskosten oder der Mietkosten der in der Liste des
-Departements für Wirtschaft, Soziales und Umwelt aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die Hilfsmittel und Hilfsgeräte, für die nur die Mietkosten vergütet werden, sind in der Liste zu bezeichnen. 18)
+Departements für Wirtschaft, Soziales und Umwelt aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die Hilfsmittel und Hilfsgeräte, für die nur die Mietkosten vergütet werden, sind in der Liste zu bezeichnen. 31)
 2
 Bezügerinnen und Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in
 Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln:
 a)
 die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA) vom 28. August 1978 aufgeführt sind; und
-b) an welche die AHV einen Kostenbeitrag geleistet hat.
+b)
+an welche die AHV einen Kostenbeitrag geleistet hat.
 1
 
 Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen
 Eingriffes eingesetzt werden.
-3
-
-14)
-15)
-16)
-17)
-18)
-
-Fassung vom 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
-Aufgehoben am 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
-Fassung vom 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
-§ 18 Abs. 4 eingefügt durch RRB vom 22. 12. 2009 (wirksam seit 1. 1. 2010).
-§ 19 Abs. 1 geändert durch § 3 Ziff. 110 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
-153.110).
-
-5
-
-Krankheits- und Behindertenkosten: Verordnung
-
-832.720
-
+4
 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht aufgrund der Be stimmungen der AHV, der IV oder der Krankenversicherung abgegeben bzw. vergütet werden. Bei
 den Hilfsgeräten gemäss Liste des Departements für Wirtschaft, Soziales und Umwelt werden die
 Mietkosten nur für die Hauspflege vergütet.
@@ -381,7 +455,7 @@ und zweckmässig ist.
 6
 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten
 sinngemäss die Vorschriften der Invalidenversicherung.
-4
+3
 
 § 20
 
@@ -390,12 +464,28 @@ Abklärung
 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder dessen Ausführung
 einfach und zweckmässig ist, hat die Bezügerin oder der Bezüger die Bescheinigung einer Ärztin oder
 eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-2
+1
+
+29)
+30)
+31)
+
+Fassung vom 29. November 2016, wirksam seit 1. Januar 2017 (KB 29.12.2016)
+§ 18 Abs. 4 eingefügt durch RRB vom 22. 12. 2009 (wirksam seit 1. 1. 2010).
+§ 19 Abs. 1 geändert durch § 3 Ziff. 110 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
+153.110).
+
+6
+
+Krankheits- und Behindertenkosten: Verordnung
+
+832.720
+
 Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes von einer oder einem
 von der Invalidenversicherung für die Begutachtung von Hörmitteln anerkannten Expertin oder Experten bescheinigt sein.
 3
 Die Kosten für die Abklärungen gelten als Kosten im Sinne von Art. 14 Abs. 1 lit. f ELG.
-1
+2
 
 IV. Schlussbestimmungen
 § 21
@@ -404,11 +494,111 @@ Wirksamkeit
 
 Diese Verordnung ist zu publizieren. Sie wird gleichzeitig mit der Änderung des Gesetzes über die
 Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Inva lidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 7. November
-2007 wirksam. 19)
+2007 wirksam. 32)
 1
 
-19)
+32)
 
 Wirksam seit 1. 1. 2008.
 
-6
+7
+
+Krankheits- und Behindertenkosten: Verordnung
+
+Anhang 1 832.720
+
+Anhang 1
+Tätigkeiten des Grundbedarfs
+1
+
+Der Grundbedarf ist durch folgende Tätigkeiten definiert:
+1. Waschen und Kleiderpflege
+a) Waschen
+b) Wäsche in Waschküche transportieren
+c) Aufhängen und Abhängen
+d) Zusammenlegen
+e) Bettwäsche wechseln
+f) Bügeln
+g) Flicken
+2. Einkaufen
+a) Einkaufen, wenn möglich mit Kunde/Kundin
+b) Einkaufsliste schreiben, besprechen und beraten
+c) Einkäufe versorgen
+d) Vorrats- und Kühlschrankkontrolle
+e) Notwendige Botengänge (z.B. Gang zur Post, Bank o. ä.)
+3. Essenszubereitung
+a) Essen rüsten, erwärmen, kochen, vorkochen
+b) Abwaschen
+4. Abfallentsorgung
+a) Kehricht, Leergut und Papier
+5. Handreichungen
+a) Briefkasten
+b) Aufräumen / Ordnung
+c) Weitere kurze Handreichungen nach Bedarf
+6. Tierpflege
+a) Futterplatz und -geschirr reinigen
+b) Käfig / Katzenkiste reinigen
+7. Pflanzenpflege
+a) nach Bedarf
+8. Begleiten und Betreuen
+a) kurze Spaziergänge oder Betreuungstätigkeiten. Es sind durchschnittlich max. 30 Minuten
+pro Tag und Kunde verrechenbar.
+9. Reinigung der Wohnung
+Wöchentlich:
+a) Reinigung von Bad, Küche
+14-täglich, bei Bedarf wöchentlich:
+b) Reinigung von Wohnzimmer, Schlafzimmer, Gang, weiteren bewohnten Zimmern
+Monatlich:
+c) Reinigung von Balkon, Terrasse, Treppenhaus im selbst bewohnten Wohnbereich
+
+1
+
+Krankheits- und Behindertenkosten: Verordnung
+
+Anhang 1 832.720
+
+1- bis 2-mal pro Jahr:
+d) Reinigung von Polster, Kühlschrank, Tiefkühltruhe, Backofen, Lampen, Türen und Rahmen, Schränken innen und aussen, Fenstern, Heizkörpern, Keller, Estrich, unbewohnten
+Zimmern
+Bei Bedarf:
+e) Spinnweben, Fussleisten etc.
+2
+
+Die Aufzählung ist abschliessend. In begründeten Situationen kann bei Bedarf davon abgewichen
+werden.
+
+2
+
+Krankheits- und Behindertenkosten: Verordnung
+
+Anhang 2 832.720
+
+Anhang 2 1)
+Grundsätze bei den Tätigkeiten des Grundbedarfs durch hauswirtschaftliche Spitex
+1
+
+Vom Kanton unterstützt werden Leistungen, welche dem hauswirtschaftlichen Spitex-Grundbedarf
+entsprechen. Mit Grundbedarf werden unterstützende Aktivitäten für Personen mit gesundheitlichen
+oder gesundheitsgefährdenden Einschränkungen bezeichnet, die unabdingbar sind, um die Alltagsbewältigung zuhause zu gewährleisten.
+2
+
+Die Leistungserbringung wird nach dem Grundsatz der Früherkennung und Prävention erbracht. Das
+Personal wird in diesen Bereichen geschult. Das Gesundheitsdepartement regelt die Einzelheiten in
+einem Merkblatt.
+3
+
+Die Tätigkeiten sind in Art und Umfang nach den Prinzipien der Notwendigkeit, Zweckmässigkeit
+und Verhältnismässigkeit auszuführen.
+4
+
+Die Leistungen müssen ärztlich verordnet sein. Dem Departement ist jederzeit Einsicht in die ärztlichen Verordnungen zu gewähren.
+5
+
+Die Tätigkeiten sind grundsätzlich in Anwesenheit der Kundin oder des Kunden auszuführen. In begründeten Ausnahmen kann davon abgewichen werden. Die Kundin oder der Kunde ist im Sinne des
+Prävention- und Früherkennungsauftrags, wo sinnvoll und verhältnismässig, in die Tätigkeiten einzubinden.
+
+1)
+
+Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
+
+1
