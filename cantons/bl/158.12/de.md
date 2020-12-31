@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2019-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/2421/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/3728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen
 
-Vom 23.03.2010 (Stand 01.08.2019)
+Vom 23.03.2010 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 40 Absatz 1 und § 41 Absatz 1 des Dekrets zum Personalgesetz vom 8. Juni 2000[^1],
+gestützt auf § 40 Abs. 1 und § 41 Abs. 1 des Dekrets zum Personalgesetz vom 8. Juni 2000[^1],
 
 beschliesst:
 
@@ -39,25 +39,25 @@ beschliesst:
 
 ###### § 3 Mitarbeitende des Kantons
 
-<sup>1</sup> Mitarbeitende im Sinne der Personalgesetzgebung haben keinen Anspruch auf eine Vergütung, wenn die Ausübung eines Nebenamtes oder die Tätigkeit in einer Arbeitsgruppe zu ihrem Stelleninhalt gehört.
+<sup>1</sup> Mitarbeitende im Sinne der Personalgesetzgebung haben keinen Anspruch auf eine Vergütung, wenn die Ausübung eines Nebenamts oder die Tätigkeit in einer Arbeitsgruppe zu ihrem Stelleninhalt gehört.
 
-<sup>2</sup> Die Anstellungsbehörde entscheidet über die Zugehörigkeit der Ausübung eines Nebenamtes oder der Tätigkeit in einer Arbeitsgruppe zum Stelleninhalt.
+<sup>2</sup> Die Anstellungsbehörde entscheidet über die Zugehörigkeit der Ausübung eines Nebenamts oder der Tätigkeit in einer Arbeitsgruppe zum Stelleninhalt.
 
-<sup>3</sup> Erhalten Mitarbeitende für die Ausübung eines Nebenamtes oder die Tätigkeit in einer Arbeitsgruppe eine Vergütung, kann die Anstellungsbehörde eine kostendeckende Entschädigung verlangen, wenn Einrichtungen oder Personal des Kantons zur Ausübung in Anspruch genommen werden.
+<sup>3</sup> Erhalten Mitarbeitende für die Ausübung eines Nebenamts oder die Tätigkeit in einer Arbeitsgruppe eine Vergütung, kann die Anstellungsbehörde eine kostendeckende Entschädigung verlangen, wenn Einrichtungen oder Personal des Kantons zur Ausübung in Anspruch genommen werden.
 
 <sup>4</sup> Die Mitarbeitenden sind verpflichtet, die Anstellungsbehörde über die Inanspruchnahme von Einrichtungen oder Personal des Kantons zu informieren.
 
 ###### § 4 Auslagenersatz
 
-<sup>1</sup> Es gelten die Bestimmungen der Verordnung vom 15. Juni 1999[^2] über den Auslagenersatz.
+<sup>1</sup> Es gelten die Bestimmungen der Verordnung über den Auslagenersatz vom 15. Juni 1999[^2].
 
-<sup>2</sup> § 11 Absatz 1 gilt sinngemäss.
+<sup>2</sup> § 11 Abs. 1 gilt sinngemäss.
 
 ###### § 5 Vergütung von Pikettdienst
 
-<sup>1</sup> Es gelten die Bestimmungen der Verordnung vom 4. Januar 2000[^3] zur Arbeitszeit. § 16 Absätze 2 und 3 bleiben vorbehalten.
+<sup>1</sup> Es gelten die Bestimmungen der Verordnung zur Arbeitszeit vom 4. Januar 2000[^3]. § 16 Abs. 2 und 3 bleiben vorbehalten.
 
-<sup>2</sup> § 11 Absatz 1 gilt sinngemäss.
+<sup>2</sup> § 11 Abs. 1 gilt sinngemäss.
 
 ###### § 6 Ferien
 
@@ -67,30 +67,30 @@ beschliesst:
 
 ###### § 7 Vergütung
 
-<sup>1</sup> Die Vergütung für die Ausübung eines kantonalen Nebenamtes in Form eines Einzelmandats richtet sich nach den Grundsätzen des im Dekret vom 8. Juni 2000[^4] zum Personalgesetz festgelegten Lohnsystems.
+<sup>1</sup> Die Vergütung für die Ausübung eines kantonalen Nebenamts in Form eines Einzelmandats richtet sich nach den Grundsätzen des im Dekret zum Personalgesetz vom 8. Juni 2000[^4] festgelegten Lohnsystems.
 
 ###### § 8 Friedensrichterinnen und Friedensrichter
 
-<sup>1</sup> Friedensrichterinnen und Friedensrichter erhalten für die Teilnahme an einer Tagung eine Pauschalvergütung von CHF 140 pro halben Tag.
+<sup>1</sup> Friedensrichterinnen und Friedensrichter erhalten für die Teilnahme an einer Tagung eine Pauschalvergütung von CHF 140.– pro halben Tag.
 
 ###### § 8a \* Ausserordentliche Staatsanwältinnen und ausserordentliche Staatsanwälte
 
-<sup>1</sup> Die Vergütung für die ausserordentlichen Staatsanwältinnen und die ausserordentlichen Staatsanwälte, welche selbständig erwerbend im Auftragsverhältnis tätig sind, orientiert sich am Ansatz für die unentgeltliche Verbeiständung und amtliche Verteidigung gemäss der Tarifordnung vom 17. November 2003[^5] für die Anwältinnen und Anwälte.
+<sup>1</sup> Die Vergütung für die ausserordentlichen Staatsanwältinnen und die ausserordentlichen Staatsanwälte, welche selbständig erwerbend im Auftragsverhältnis tätig sind, orientiert sich am Ansatz für die unentgeltliche Verbeiständung und amtliche Verteidigung gemäss der Tarifordnung für die Anwältinnen und Anwälte vom 17. November 2003[^5].
 
-<sup>2</sup> Die Vergütung nach Absatz 1 wird vom Regierungsrat im Rahmen des Wahlbeschlusses festgelegt.
+<sup>2</sup> Die Vergütung nach Abs. 1 wird vom Regierungsrat im Rahmen des Wahlbeschlusses festgelegt.
 
 <sup>3</sup> Die Vergütung für die ausserordentlichen Staatsanwältinnen und die ausserordentlichen Staatsanwälte, welche die Funktion unselbständig erwerbend wahrnehmen, richtet sich nach § 7.
 
 ###### § 8b \* Nicht tierärztliche seuchenpolizeiliche Verrichtungen
 
-<sup>1</sup> Die Vergütung für seuchenpolizeiliche Verrichtungen erfolgt nach Zeitaufwand gemäss den geltenden Lohntabellen nach Lohnklasse (LK) und Erfahrungsstufe (ES) für:
+<sup>1</sup> Die Vergütung für seuchenpolizeiliche Verrichtungen erfolgt nach Zeitaufwand gemäss den geltenden Lohntabellen nach Lohnband (LB) und Position im Lohnband für: \*
 
-- a. die Schätzungsexpertinnen und Schätzungsexperten
-- b. die kantonale Bieneninspektorin bzw. den kantonalen Bieneninspektor
-- c. die Bieneninspektorinnen bzw. Bieneninspektoren
-- d. die Helferinnen und Helfer bei Sanierungsarbeiten
-- e. die Jagdaufseherinnen und Jagdaufseher
-- f. die Jagdberechtigten
+- a. \* die Schätzungsexpertinnen und Schätzungsexperten
+- b. \* die kantonale Bieneninspektorin bzw. den kantonalen Bieneninspektor
+- c. \* die Bieneninspektorinnen bzw. Bieneninspektoren
+- d. \* die Helferinnen und Helfer bei Sanierungsarbeiten
+- e. \* die Jagdaufseherinnen und Jagdaufseher
+- f. \* die Jagdberechtigten
 
 <sup>2</sup> Die Volkswirtschafts- und Gesundheitsdirektion bestimmt im Einzelfall, ob die Jagdaufseherinnen und Jagdaufseher und die Jagdberechtigten eine Vergütung erhalten.
 
@@ -100,11 +100,11 @@ beschliesst:
 
 ###### § 8c \* Veterinärdienstliche Expertinnen und Experten
 
-<sup>1</sup> Die zur Abklärung von speziellen Sachverhalten und zur Prüfung von speziellen Tierhaltungen zugezogenen Fachleute erhalten pro Stunde eine Vergütung von CHF 100.
+<sup>1</sup> Die zur Abklärung von speziellen Sachverhalten und zur Prüfung von speziellen Tierhaltungen zugezogenen Fachleute erhalten pro Stunde eine Vergütung von CHF 100.–.
 
 ###### § 8d \* Tierärztliche seuchenpolizeiliche Verrichtungen
 
-<sup>1</sup> Für Probenerhebungen und Bestandesuntersuchungen, die auf Anordnung der Kantonstierärztin oder des Kantonstierarztes erfolgen, betragen die Vergütungen:
+<sup>1</sup> Für Probenerhebungen und Bestandesuntersuchungen, die auf Anordnung der Kantonstierärztin oder des Kantonstierarzts erfolgen, betragen die Vergütungen:
 
 - a. Grundtaxe je Bestand
 - b. Blutprobe je Tier
@@ -125,27 +125,27 @@ beschliesst:
 - b. eigentliche Impfung für das 1. Tier
 - c. eigentliche Impfung für jedes weitere Tier
 - d. für eingeforderte Impfrapporte je geimpftes Tier
-- e. Die Auslagen für den Impfstoff können zusätzlich in Rechnung gestellt werden.
+- e. die Auslagen für den Impfstoff können zusätzlich in Rechnung gestellt werden.
 
 <sup>4</sup> In diesen Beträgen sind Verpackung und Einsendung der Proben, Ausfertigung der Begleitberichte zu den eingesandten Proben sowie die Kennzeichnung von Tieren mit Ohrmarken inbegriffen.
 
 <sup>5</sup> Versandporti der Proben bzw. der Kadaver können separat in Rechnung gestellt werden.
 
-<sup>6</sup> Wird der übliche Zeitaufwand für die Probeentnahmen in Freilaufstallungen erheblich überschritten, erfolgt die Vergütung nach Zeitaufwand mit CHF 140 pro Stunde.
+<sup>6</sup> Wird der übliche Zeitaufwand für die Probeentnahmen in Freilaufstallungen erheblich überschritten, erfolgt die Vergütung nach Zeitaufwand mit CHF 140.– pro Stunde.
 
-<sup>7</sup> Für andere, nicht namentlich erwähnte seuchenpolizeiliche Verrichtungen, wie Mithilfe bei der Tilgung von Seuchenherden, beträgt die Vergütung CHF 140 pro Stunde.
+<sup>7</sup> Für andere, nicht namentlich erwähnte seuchenpolizeiliche Verrichtungen, wie Mithilfe bei der Tilgung von Seuchenherden, beträgt die Vergütung CHF 140.– pro Stunde.
 
 <sup>8</sup> In sämtlichen Beträgen ist die Wegvergütung zwischen mehreren Einsatzorten inbegriffen.
 
 ###### § 8e \* Amtliche Tierärztinnen und Tierärzte
 
-<sup>1</sup> Die Vergütung für von amtlichen Tierärztinnen und Tierärzte ausgeführte Tätigkeiten im Auftrag der Kantonstierärztin oder des Kantonstierarztes betragen CHF 140 pro Stunde.
+<sup>1</sup> Die Vergütung für von amtlichen Tierärztinnen und Tierärzten ausgeführte Tätigkeiten im Auftrag der Kantonstierärztin oder des Kantonstierarzts betragen CHF 140.– pro Stunde.
 
-<sup>2</sup> Für die Bereitstellung des EDV-Zugangs zu der Bundesverwaltung und das regelmässige Selbststudium der einschlägigen gesetzlichen Bestimmungen wird eine Jahrespauschale von CHF 2'500 entrichtet.
+<sup>2</sup> Für die Bereitstellung des EDV-Zugangs zur Bundesverwaltung und das regelmässige Selbststudium der einschlägigen gesetzlichen Bestimmungen wird eine Jahrespauschale von CHF 2'500.– entrichtet.
 
 ###### § 8f \* Beurteilung von potenziell gefährlichen Hunden
 
-<sup>1</sup> Die Expertentätigkeit wird nach effektivem Zeitaufwand pauschal mit CHF 100 pro Stunde entschädigt.
+<sup>1</sup> Die Expertentätigkeit wird nach effektivem Zeitaufwand pauschal mit CHF 100.– pro Stunde entschädigt.
 
 <sup>2</sup> Mit der Pauschale sind allfällige Auslagen abgegolten.
 
@@ -173,7 +173,7 @@ beschliesst:
 
 ###### § 11 Pauschalvergütungen
 
-<sup>1</sup> Anstelle von Ansätzen gemäss den Bestimmungen dieser Verordnung kann die Wahlbehörde eine pauschale Jahresvergütung von maximal CHF 1'000 pro Jahr festlegen.
+<sup>1</sup> Anstelle von Ansätzen gemäss den Bestimmungen dieser Verordnung kann die Wahlbehörde eine pauschale Jahresvergütung von maximal CHF 1'000.– pro Jahr festlegen.
 
 <sup>2</sup> Pauschale Jahresvergütungen werden anteilmässig ausgerichtet, wenn die Tätigkeit nicht ganzjährig ausgeübt wird.
 
@@ -209,45 +209,45 @@ beschliesst:
 
 ###### § 17 Schulräte der Sekundarstufe I
 
-<sup>1</sup> Das Präsidium erhält für Plenarsitzungen CHF 70 pro Stunde vergütet.
+<sup>1</sup> Das Präsidium erhält für Plenarsitzungen CHF 70.– pro Stunde vergütet.
 
-<sup>2</sup> Das Präsidium erhält als Pauschalabgeltung pro Kalenderjahr CHF 2'500 sowie CHF 120 pro Klasse vergütet.
+<sup>2</sup> Das Präsidium erhält als Pauschalabgeltung pro Kalenderjahr CHF 2'500.– sowie CHF 120.– pro Klasse vergütet.
 
 <sup>3</sup> Das protokollführende Mitglied erhält für die Protokollführung von Plenarsitzungen CHF 52.50 pro Stunde vergütet.
 
-<sup>4</sup> Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag und im Rahmen des gesetzlichen Auftrags des Schulrates CHF 35 pro Stunde vergütet.
+<sup>4</sup> Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag und im Rahmen des gesetzlichen Auftrags des Schulrats CHF 35.– pro Stunde vergütet.
 
-<sup>5</sup> Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit CHF 70 pro Plenarsitzung vergütet.
+<sup>5</sup> Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit CHF 70.– pro Plenarsitzung vergütet.
 
 ###### § 18 Schulräte der Sekundarstufe II
 
-<sup>1</sup> Das Präsidium erhält für Plenarsitzungen CHF 70 pro Stunde vergütet.
+<sup>1</sup> Das Präsidium erhält für Plenarsitzungen CHF 70.– pro Stunde vergütet.
 
-<sup>2</sup> Das Präsidium erhält als Pauschalabgeltung pro Kalenderjahr CHF 2'500 vergütet.
+<sup>2</sup> Das Präsidium erhält als Pauschalabgeltung pro Kalenderjahr CHF 2'500.– vergütet.
 
-<sup>3</sup> Das Präsidium erhält für Subkommissionssitzungen im Auftrag und im Rahmen des gesetzlichen Auftrags des Schulrates CHF 35 pro Stunde vergütet.
+<sup>3</sup> Das Präsidium erhält für Subkommissionssitzungen im Auftrag und im Rahmen des gesetzlichen Auftrags des Schulrats CHF 35.– pro Stunde vergütet.
 
-<sup>4</sup> Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag des Präsidiums CHF 35 pro Stunde vergütet.
+<sup>4</sup> Die Mitglieder erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag des Präsidiums CHF 35.– pro Stunde vergütet.
 
-<sup>5</sup> Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit CHF 70 pro Plenarsitzung vergütet.
+<sup>5</sup> Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit CHF 70.– pro Plenarsitzung vergütet.
 
 ###### § 19 Vertretungen der Lehrerinnen und Lehrer und der Schülerinnen und Schüler der Sekundarstufen I und II
 
-<sup>1</sup> Die Vertretungen der Lehrerinnen und Lehrer und der Schülerinnen und Schüler erhalten für Plenarsitzungen CHF 35 pro Stunde vergütet.
+<sup>1</sup> Die Vertretungen der Lehrerinnen und Lehrer und der Schülerinnen und Schüler erhalten für Plenarsitzungen CHF 35.– pro Stunde vergütet.
 
-<sup>2</sup> Das Aktenstudium sowie alle anderen Verpflichtungen der Vertretungen der Lehrerinnen und Lehrer und der Schülerinnen und Schüler werden mit CHF 35 pro Sitzung vergütet.
+<sup>2</sup> Das Aktenstudium sowie alle anderen Verpflichtungen der Vertretungen der Lehrerinnen und Lehrer und der Schülerinnen und Schüler werden mit CHF 35.– pro Sitzung vergütet.
 
 ###### § 20 Bildungsrat
 
-<sup>1</sup> Die Mitglieder des Bildungsrates erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag des Bildungsrates CHF 49.50 pro Stunde vergütet. \*
+<sup>1</sup> Die Mitglieder des Bildungsrats erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag des Bildungsrats CHF 49.50 pro Stunde vergütet. \*
 
-<sup>2</sup> Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit CHF 100 pro Plenarsitzung vergütet. \*
+<sup>2</sup> Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit CHF 100.– pro Plenarsitzung vergütet. \*
 
-<sup>3</sup> Die Vergütung der Arbeit des Präsidiums einer bildungsrätlichen Kommission im Auftrag des Bildungsrates, welches ein Mitglied des Bildungsrates übernimmt, wird mit dem Entscheid zum Projektauftrag der Bildungs-, Kultur- und Sportdirektion geregelt. \*
+<sup>3</sup> Die Vergütung der Arbeit des Präsidiums einer bildungsrätlichen Kommission im Auftrag des Bildungsrats, welches ein Mitglied des Bildungsrats übernimmt, wird mit dem Entscheid zum Projektauftrag der Bildungs-, Kultur- und Sportdirektion geregelt. \*
 
 ###### § 21 Tripartite Kommission Flankierende Massnahmen
 
-<sup>1</sup> Die Vertreterinnen und Vertreter der Arbeitgebenden- und Arbeitnehmendenorganisationen erhalten eine pauschale Vergütung für Sitzungen, Augenscheine und sonstige Verrichtungen von CHF 60 pro angebrochene Stunde. Damit sind insbesondere sämtliche Auslagen und sämtliche Vorbereitungshandlungen, wie etwa das Aktenstudium, abgegolten. § 4 findet keine Anwendung.
+<sup>1</sup> Die Vertreterinnen und Vertreter der Arbeitgebenden- und Arbeitnehmendenorganisationen erhalten eine pauschale Vergütung für Sitzungen, Augenscheine und sonstige Verrichtungen von CHF 60.– pro angebrochene Stunde. Damit sind insbesondere sämtliche Auslagen und sämtliche Vorbereitungshandlungen, wie etwa das Aktenstudium, abgegolten. § 4 findet keine Anwendung.
 
 ###### § 22 Baurekurskommission
 
@@ -266,25 +266,25 @@ beschliesst:
 - b. für Aufgabenstellung, Bewertung und Gegenlesen einer Klausurarbeit, wobei die Anwaltsprüfungskommission über die Aufteilung zwischen aufgabenstellender und gegenlesender Person beschliesst,
 - c. Aufgabenstellung und Bewertung einer mündlichen Prüfung
 
-<sup>2</sup> Die beobachtenden und protokollierenden Mitglieder erhalten pro Kandidatin oder Kandidat eine Vergütung von CHF 40 für 1 mündliche Prüfung.
+<sup>2</sup> Die beobachtenden und protokollierenden Mitglieder erhalten pro Kandidatin oder Kandidat eine Vergütung von CHF 40.– für 1 mündliche Prüfung.
 
 ###### § 24 Anwaltsaufsichtskommission
 
-<sup>1</sup> Die Mitglieder erhalten für Sitzungen, Anhörungen, Aktenstudium, Mitwirkung bei Zirkulationsbeschlüssen und sonstigen amtlichen Verrichtungen eine Vergütung von CHF 60 pro Stunde.
+<sup>1</sup> Die Mitglieder erhalten für Sitzungen, Anhörungen, Aktenstudium, Mitwirkung bei Zirkulationsbeschlüssen und sonstigen amtlichen Verrichtungen eine Vergütung von CHF 60.– pro Stunde.
 
-<sup>2</sup> Die Präsidentin oder der Präsident erhält einen Zuschlag von CHF 120 pro Sitzung.
+<sup>2</sup> Die Präsidentin oder der Präsident erhält einen Zuschlag von CHF 120.– pro Sitzung.
 
-<sup>3</sup> Die Übernahme des Referates wird mit einem durch das Präsidium festzusetzenden Zuschlag von CHF 50-200 pro Referat vergütet.
+<sup>3</sup> Die Übernahme des Referats wird mit einem durch das Präsidium festzusetzenden Zuschlag von CHF 50–200.– pro Referat vergütet.
 
 <sup>4</sup> In ausserordentlichen Fällen kann das Präsidium die Vergütung für das Referat entsprechend der Beanspruchung angemessen erhöhen.
 
 ###### § 25 \* Notariatskommission
 
-<sup>1</sup> Die Mitglieder der Notariatskommission erhalten für Sitzungen, Anhörungen, Aktenstudium, Mitwirkung bei Zirkulationsbeschlüssen und sonstigen amtlichen Verrichtungen eine Vergütung von CHF 60 pro Stunde.
+<sup>1</sup> Die Mitglieder der Notariatskommission erhalten für Sitzungen, Anhörungen, Aktenstudium, Mitwirkung bei Zirkulationsbeschlüssen und sonstigen amtlichen Verrichtungen eine Vergütung von CHF 60.– pro Stunde.
 
-<sup>2</sup> Die Präsidentin oder der Präsident der Notariatskommission oder eines Ausschusses erhält einen Zuschlag von CHF 120 pro Sitzung.
+<sup>2</sup> Die Präsidentin oder der Präsident der Notariatskommission oder eines Ausschusses erhält einen Zuschlag von CHF 120.– pro Sitzung.
 
-<sup>3</sup> Die Übernahme des Referates wird mit einem durch das Präsidium festzusetzenden Zuschlag von CHF 50-200 pro Referat vergütet. In ausserordentlichen Fällen kann das Präsidium die Vergütung für das Referat entsprechend der Beanspruchung angemessen erhöhen.
+<sup>3</sup> Die Übernahme des Referats wird mit einem durch das Präsidium festzusetzenden Zuschlag von CHF 50–200.– pro Referat vergütet. In ausserordentlichen Fällen kann das Präsidium die Vergütung für das Referat entsprechend der Beanspruchung angemessen erhöhen.
 
 <sup>4</sup> Die Examinatoren der Notariatsprüfung erhalten pro Kandidatin oder Kandidat folgende Vergütungen:
 
@@ -309,17 +309,17 @@ beschliesst:
 
 ###### § 28 Zentrale Aufsichtskommission für Familienzulagen
 
-<sup>1</sup> Die Mitglieder erhalten für die Prüfung der Geschäfts- und Revisionsberichte der zugelassenen Familienausgleichskassen eine pauschale Jahresvergütung von CHF 430.
+<sup>1</sup> Die Mitglieder erhalten für die Prüfung der Geschäfts- und Revisionsberichte der zugelassenen Familienausgleichskassen eine pauschale Jahresvergütung von CHF 430.–.
 
 ###### § 29 Expertenkommission für Meliorationen
 
-<sup>1</sup> Die Präsidentin oder der Präsident erhält für Sitzungen, das Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer oder seiner Expertentätigkeit eine Vergütung von CHF 65 pro Stunde.
+<sup>1</sup> Die Präsidentin oder der Präsident erhält für Sitzungen, das Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer oder seiner Expertentätigkeit eine Vergütung von CHF 65.– pro Stunde.
 
-<sup>2</sup> Die Kommissionsmitglieder und die Aktuarin oder der Aktuar erhalten für Sitzungen, das Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer Expertentätigkeit eine Vergütung von CHF 60 pro Stunde.
+<sup>2</sup> Die Kommissionsmitglieder und die Aktuarin oder der Aktuar erhalten für Sitzungen, das Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer Expertentätigkeit eine Vergütung von CHF 60.– pro Stunde.
 
 <sup>3</sup> Die Aktuarin oder der Aktuar erhält neben der Sitzungszeit auch diejenige Zeit vergütet, welche für die Protokollführung, die Vorbereitung von Augenscheinen und Beschwerdeverhandlungen, die Erarbeitungen von Entwürfen von Regierungsratsbeschlüssen sowie die Erarbeitung von Stellungnahmen zuhanden des Kantonsgerichts aufgewendet wird.
 
-<sup>4</sup> Die Präsidentin oder der Präsident erhält einen Zuschlag von CHF 120 pro Sitzung.
+<sup>4</sup> Die Präsidentin oder der Präsident erhält einen Zuschlag von CHF 120.– pro Sitzung.
 
 ###### § 30 Finanzstrukturkommission
 
@@ -327,19 +327,19 @@ beschliesst:
 
 ###### § 30a \* Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft.
 
-<sup>1</sup> Die Präsidentin oder der Präsident der Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft erhält für Sitzungen, Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer oder seiner Tätigkeit eine Vergütung von CHF 120 pro Stunde.
+<sup>1</sup> Die Präsidentin oder der Präsident der Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft erhält für Sitzungen, Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer oder seiner Tätigkeit eine Vergütung von CHF 120.– pro Stunde.
 
-<sup>2</sup> Die Mitglieder der Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft erhalten für Sitzungen, Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer Tätigkeit eine Vergütung von CHF 80 pro Stunde.
+<sup>2</sup> Die Mitglieder der Fachkommission Aufsicht über die Staatsanwaltschaft und die Jugendanwaltschaft erhalten für Sitzungen, Aktenstudium sowie alle anderen Verrichtungen im Rahmen ihrer Tätigkeit eine Vergütung von CHF 80.– pro Stunde.
 
 ###### § 31 Weitere Kommissionen
 
-<sup>1</sup> Die Mitglieder der folgenden Kommissionen erhalten eine Vergütung von CHF 60 pro Stunde:
+<sup>1</sup> Die Mitglieder der folgenden Kommissionen erhalten eine Vergütung von CHF 60.– pro Stunde:
 
-- a. Prüfungskommission für Komplementärmedizin,
-- b. Fachkommission für Psychotherapeuten beider Basel,
-- c. Kommission zur Beurteilung von Risikoermittlungen,
-- d. Arealbaukommission,
-- e. Nomenklaturkommission,
+- a. Prüfungskommission für Komplementärmedizin;
+- b. Fachkommission für Psychotherapeuten beider Basel;
+- c. Kommission zur Beurteilung von Risikoermittlungen;
+- d. Arealbaukommission;
+- e. Nomenklaturkommission;
 - f. \* …
 
 <sup>2</sup> Die Kommissionsmitglieder erhalten neben der Sitzungszeit auch diejenige Zeit vergütet, welche sie für ihre Expertentätigkeit, für Prüfungsvorbereitung und für Aktenstudium benötigen, sofern dies durch die Präsidentin, den Präsidenten oder durch die Kommission angeordnet wird.
@@ -348,7 +348,7 @@ beschliesst:
 
 ###### § 32 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 30. März 2004[^6] über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen vom 30. März 2004[^6] wird aufgehoben.
 
 ###### § 33 Inkrafttreten
 
@@ -376,6 +376,13 @@ GS 37.0044
 | 04.06.2019 | 01.08.2019 | § 20 Abs. 1 | geändert | GS 2019.025 |
 | 04.06.2019 | 01.08.2019 | § 20 Abs. 2 | geändert | GS 2019.025 |
 | 04.06.2019 | 01.08.2019 | § 20 Abs. 3 | eingefügt | GS 2019.025 |
+| 10.11.2020 | 01.01.2021 | § 8b Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 8b Abs. 1, Bst. a. | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 8b Abs. 1, Bst. b. | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 8b Abs. 1, Bst. c. | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 8b Abs. 1, Bst. d. | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 8b Abs. 1, Bst. e. | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 8b Abs. 1, Bst. f. | geändert | GS 2020.087 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -384,6 +391,13 @@ GS 37.0044
 | Erlass | 23.03.2010 | 01.04.2010 | Erstfassung | GS 37.0044 |
 | § 8a | 24.05.2011 | 01.07.2011 | eingefügt | GS 37.554 |
 | § 8b | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
+| § 8b Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 8b Abs. 1, Bst. a. | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 8b Abs. 1, Bst. b. | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 8b Abs. 1, Bst. c. | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 8b Abs. 1, Bst. d. | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 8b Abs. 1, Bst. e. | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 8b Abs. 1, Bst. f. | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 8c | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
 | § 8d | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
 | § 8e | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
@@ -398,9 +412,9 @@ GS 37.0044
 | § 31 Abs. 1, Bst. f. | 19.04.2011 | 01.05.2011 | eingefügt | GS 37.504 |
 | § 31 Abs. 1, Bst. f. | 13.03.2018 | 01.04.2018 | aufgehoben | GS 2018.013 |
 
-[^1]: GS 33.1248, SGS 150.1
-[^2]: GS 33.691, SGS 153.15
-[^3]: GS 33.1033, SGS 153.11
-[^4]: GS 33.1248, SGS 150.1
-[^5]: GS 34.1303, SGS 178.112
-[^6]: GS 35.65, SGS 158.12
+[^1]: SGS 150.1
+[^2]: SGS 153.15
+[^3]: SGS 153.11
+[^4]: SGS 150.1
+[^5]: SGS 178.112
+[^6]: GS 35.65
