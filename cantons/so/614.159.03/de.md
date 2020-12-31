@@ -3,346 +3,1836 @@ jurisdiction: "SO"
 number: "614.159.03"
 title: "Steuerverordnung Nr. 3: Erhebung der Quellensteuer"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.03/versions/4881/show_as_json"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/237840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15468"
-format: "lexwork"
+format: "pdf"
 ---
 
 614.159.03
-
-Steuerverordnung Nr. 3: Erhebung der Quellensteuer
-
-Vom 27.09.1994 (Stand 01.01.2020)
+Steuerverordnung Nr. 3: Erhebung der
+Quellensteuer
+Vom 27. September 1994 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Solothurn
-
-gestützt auf §§ 115<sup>quinquies</sup> Absatz 2, 115<sup>sexies</sup> Absatz 2, 118 Absatz 2, 152, 157, 177-179 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern (StG) vom 1. Dezember 1985[^1]\*
-
+gestützt auf §§ 115quinquies Absatz 2, 115sexies Absatz 2, 118 Absatz 2, 152,
+158, 177-179 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern (StG) vom 1. Dezember 19851)*
 beschliesst:
 
-# 1. Arbeitnehmer und Arbeitnehmerinnen\*
-
-###### § 1 1. Steuertarife a) Für Erwerbseinkünfte\*
-
-<sup>1</sup> Der Steuerabzug an der Quelle wird aufgrund der nachstehenden Tarife vorgenommen, die für die steuerpflichtigen Arbeitnehmer und Arbeitnehmerinnen wie folgt gelten:\*
-
-- a)\* Tarif A: ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
-- b)\* Tarif B: verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, wenn nur ein Ehegatte erwerbstätig ist;
-- c)\* Tarif C: verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, wenn beide Ehegatten erwerbstätig sind;
-- d)\* Tarif D:
-  -  Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte;
-  -  Personen, die von einem Versicherungsunternehmen Ersatzeinkünfte gemäss § 2 Absatz 4 beziehen, für diese Einkünfte;
-- e)\* Tarif E: Personen, deren Einkünfte im vereinfachten Abrechnungsverfahren nach § 47<sup>bis</sup> StG besteuert werden;
-- f)\* Tarif F: Grenzgänger und Grenzgängerinnen nach der Vereinbarung vom 3. Oktober 1974[^2] zwischen der Schweiz und Italien über die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen Grenzgemeinde leben und deren Ehemann oder Ehefrau ausserhalb der Schweiz erwerbstätig ist;
-- g)\* Tarif H: ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
-- h)\* Tarif L: Grenzgänger und Grenzgängerinnen nach dem Abkommen vom 11. August 1971[^3] zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarif A erfüllen;
-- i)\* Tarif M: Grenzgänger und Grenzgängerinnen nach dem DBA-D, welche die Voraussetzungen für den Tarif B erfüllen;
-- j)\* Tarif N: Grenzgänger und Grenzgängerinnen nach dem DBA-D, welche die Voraussetzungen für den Tarif C erfüllen;
-- k)\* Tarif O: Grenzgänger und Grenzgängerinnen nach dem DBA-D, welche die Voraussetzungen für den Tarif D erfüllen;
-- l)\* Tarif P: Grenzgänger und Grenzgängerinnen nach dem DBA-D, welche die Voraussetzungen für den Tarif H erfüllen.
-
-<sup>2</sup> Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
-
-<sup>3</sup> Das satzbestimmende Gesamteinkommen von Ehegatten im Tarif C wird, wenn beide erwerbstätig sind, aufgrund der vorhandenen statistischen Daten und der aktuellen Lohnverhältnisse berechnet. Die Ermässigungen für Kinder stehen den Ehegatten je zur Hälfte zu.\*
-
-<sup>4</sup> Tarif D ist bei mehreren Erwerbstätigkeiten auf jene Tätigkeiten anzuwenden, die zusätzlich zu einer Haupterwerbstätigkeit ausgeübt werden. Als Haupterwerbstätigkeit gilt jene mit dem höchsten Bruttoeinkommen.\*
-
-<sup>5</sup> In den Tarifen A, B, C und H ist die Steuer der Kirchgemeinde enthalten. Für Steuerpflichtige, die keiner Landeskirche angehören, werden diese Tarife auch in einer Fassung ohne Kirchensteuer-Anteil erstellt.\*
-
-<sup>6</sup> In den Tarifen A und B ist je eine ganze, im Tarif C für beide Ehegatten je eine halbe Feuerwehrersatzabgabe im Sinne von § 78 des Gebäudeversicherungsgesetzes vom 24. September 1972[^4] enthalten.\*
-
-###### § 2 b) Für Ersatzeinkünfte\*
-
-<sup>1</sup> Die Tarife gemäss § 1 sind auch auf Ersatzeinkünfte anwendbar.\*
-
-<sup>2</sup> Kapitalabfindungen aus Arbeitsverhältnis für wiederkehrende Leistungen werden unter Berücksichtigung der Erwerbseinkünfte zu dem Steuersatz besteuert, der sich ergäbe, wenn an der Stelle der einmaligen Leistung eine entsprechende jährliche Leistung ausgerichtet würde.
-
-<sup>3</sup> Taggelder und übrige Ersatzeinkünfte, welche der Arbeitgeber oder die Arbeitgeberin ausbezahlt, werden zusammen mit den Arbeitseinkünften besteuert.
-
-<sup>4</sup> Für Ersatzeinkünfte, die ein Versicherungsunternehmen nicht nach Massgabe des versicherten Verdienstes oder die es neben einem Erwerbseinkommen ausrichtet, gilt Tarif D (§ 1 Abs. 1 lit. d).
-
-###### § 3\* …
-
-###### § 4 2. Berücksichtigung zusätzlicher Abzüge; § 155 StG
-
-<sup>1</sup> Macht der oder die Steuerpflichtige Abzüge für Schuldenzinsen, Renten und dauernde Lasten, Unterhaltsbeiträge an den geschiedenen oder getrennten Ehegatten oder für Kinder, Beiträge an Einrichtungen der gebundenen Selbstvorsorge, Krankheitskosten oder freiwillige Zuwendungen geltend, ist die Bemessungsgrundlage entsprechend zu reduzieren.
-
-<sup>2</sup> Das Begehren um Reduktion der Bemessungsgrundlage ist unter Beilage der entsprechenden Beweismittel bis spätestens Ende März des folgenden Jahres beim Kantonalen Steueramt[^5] einzureichen.
-
-<sup>3</sup> Dieses entscheidet über die Tarifkorrektur und erstattet, wenn das Begehren gutgeheissen wird, den zuviel abgezogenen Steuerbetrag direkt dem oder der Steuerpflichtigen zurück.\*
-
-<sup>4</sup> Das Kantonale Steueramt kann auf Gesuch von Steuerpflichtigen, die nach Tarif A, B, C oder H besteuert werden und die Unterhaltsbeiträge leisten, bei der Anwendung der Tarife zur Vermeidung von Härtefällen Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen und diese Tarifkorrekturen für höchstens ein Jahr gegenüber dem Schuldner oder der Schuldnerin der steuerbaren Leistung verfügen.\*
-
-<sup>5</sup> Wurden bei der Anwendung der Tarife nach Absatz 4 Unterhaltsbeiträge berücksichtigt, so wird die effektive Steuerschuld im Folgejahr von Amtes wegen nachberechnet.\*
-
-# 1<sup>bis</sup>. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton\*
-
-###### § 5 1. Ordentliche Veranlagungen a) Ergänzende ordentliche Veranlagung; § 114<sup>sexies</sup> Abs. 1 StG\*
-
-<sup>1</sup> Verfügen Personen, die der Quellensteuer unterliegen, über Einkommen, das dem Steuerbezug an der Quelle nicht unterworfen ist, z.B. aus beweglichem oder unbeweglichem Vermögen, aus selbständiger Erwerbstätigkeit, aus Lotterien, aus Nutzniessung oder Alimenten, oder über Vermögen, werden sie dafür im ordentlichen Verfahren veranlagt.
-
-<sup>2</sup> Die an der Quelle besteuerten Einkünfte werden für die Bestimmung des Steuersatzes mitberücksichtigt.
-
-<sup>3</sup> Für die Gemeindesteuern ist der Steuerfuss der steuerberechtigten Gemeinde, ohne Berücksichtigung der Feuerwehrersatzabgabe, massgebend.
-
-<sup>4</sup> Wer die Voraussetzungen für eine ergänzende ordentliche Veranlagung erfüllt, ist verpflichtet, fristgerecht eine Steuererklärung einzureichen.
-
-###### § 6 b) Nachträgliche ordentliche Veranlagung; § 114<sup>sexies</sup> Abs. 2 StG
-
-<sup>1</sup> Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, wird eine nachträgliche ordentliche Veranlagung durchgeführt, wenn die auf zwölf Monate umgerechneten Bruttoeinkünfte den vom Finanzdepartement[^6] festgelegten Betrag übersteigen.
-
-<sup>2</sup> Für die Gemeindesteuern ist der Steuerfuss der steuerberechtigten Gemeinde massgebend.
-
-###### § 7 2. Wechsel zwischen Quellensteuer und ordentlicher Veranlagung; § 114 Abs. 2 StG\*
-
-<sup>1</sup> Erhält eine bisher an der Quelle besteuerte Person oder ihr Ehegatte die Niederlassungsbewilligung oder heiratet sie eine Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, wird sie ab Beginn des folgenden Monats im ordentlichen Verfahren veranlagt.
-
-<sup>2</sup> Bei tatsächlicher oder rechtlicher Trennung oder Scheidung von einem Ehegatten, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen ausländische Arbeitnehmer und Arbeitnehmerinnen ohne Niederlassungsbewilligung ab Beginn des folgenden Monats dem Steuerabzug an der Quelle.\*
-
-###### § 8 3. Vergütungen aus dem Ausland\*
-
-<sup>1</sup> Steuerpflichtige, die Vergütungen von Leistungsschuldnern im Ausland erhalten, werden im ordentlichen Verfahren veranlagt, wenn diese Vergütungen nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz getragen werden.
-
-# 2. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
-
-###### § 9 1. Künstler, Künstlerinnen, Sportler, Sportlerinnen, Referenten und Referentinnen; § 115<sup>bis</sup> StG
-
-<sup>1</sup> Als Tageseinkünfte gelten die Einkünfte nach § 115<sup>bis</sup> Absatz 3 StG, geteilt durch die Zahl der Auftritts- und Probetage.
-
-<sup>2</sup> Ist bei Gruppen der Anteil der einzelnen Mitglieder nicht bekannt oder schwer zu ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen pro Kopf berechnet.
-
-###### § 10 2. Empfänger und Empfängerinnen von Renten; §§ 115<sup>quinquies</sup> und 115<sup>sexies</sup> StG
-
-<sup>1</sup> Renten nach den §§ 115<sup>quinquies</sup> und 115<sup>sexies</sup> StG unterliegen der Quellensteuer, sofern keine abweichende staatsvertragliche Regelung besteht.
-
-<sup>2</sup> Wenn die Besteuerung dem andern Vertragsstaat zusteht, wird die Quellensteuer nicht erhoben. In diesem Fall hat sich der Schuldner oder die Schuldnerin der steuerbaren Leistung den ausländischen Wohnsitz des Rentenempfängers oder der Rentenempfängerin schriftlich bestätigen zu lassen und ihn periodisch zu überprüfen.
-
-###### § 11 3. Empfänger und Empfängerinnen von Kapitalleistungen; §§ 115<sup>quinquies</sup> und 115<sup>sexies</sup> StG
-
-<sup>1</sup> Kapitalleistungen nach den §§ 115<sup>quinquies</sup> und 115<sup>sexies</sup> StG unterliegen ungeachtet der staatsvertraglichen Regelung immer der Quellensteuer.
-
-<sup>2</sup> Die Quellensteuer wird zinslos zurückerstattet, wenn der Empfänger oder die Empfängerin der Kapitalleistung innerhalb von drei Jahren seit deren Fälligkeit einen entsprechenden Antrag stellt und dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat.
-
-<sup>3</sup> Die Steuer beträgt mit Einschluss der direkten Bundessteuer:
-
-0.0% von den ersten 10‘000 Franken
-
-1.5% von den nächsten 10‘000 Franken
-
-5.0% von den nächsten 30‘000 Franken
-
-6.0% von den nächsten 25‘000 Franken
-
-7.0% von den nächsten 25‘000 Franken
-
-8.0% von den nächsten 30‘000 Franken
-
-9.0% von den nächsten 70‘000 Franken
-
-9.5% von den nächsten 400‘000 Franken.
-
-Für Kapitalleistungen ab 600‘000 Franken beträgt die Steuer 8,6%.\*
-
-# 3. Behörden und Verfahren
-
-###### § 12\* 1. Zuständige Behörde; § 152 StG
-
-<sup>1</sup> Die Erhebung der Quellensteuer obliegt dem Kantonalen Steueramt in Zusammenarbeit mit den Schuldnern der steuerbaren Leistung.
-
-<sup>2</sup> Es nimmt die erforderlichen Veranlagungen vor und kann Verfügungen über den anwendbaren Tarif erlassen. Ebenso veranlagt es die Nachsteuern und Bussen.
-
-###### § 13 2. Meldewesen
-
-<sup>1</sup> Die zuständigen kantonalen Ämter melden nach Weisung des Finanzdepartements dem Kantonalen Steueramt die Bewilligungen oder Bewilligungsänderungen für ausländische Arbeitnehmer, Arbeitnehmerinnen, Künstler, Künstlerinnen, Sportler, Sportlerinnen, Referenten oder Referentinnen.\*
-
-<sup>2</sup> Die Einwohnergemeinden melden dem Kantonalen Steueramt nach Weisung des Finanzdepartementes den Zu- und Wegzug der ausländischen Arbeitnehmer und Arbeitnehmerinnen sowie Anlässe, an denen ausländische Künstler, Künstlerinnen, Sportler, Sportlerinnen, Referenten und Referentinnen auftreten.
-
-<sup>2<sup>bis</sup></sup> Arbeitgeber und Arbeitgeberinnen sind verpflichtet, dem Kantonalen Steueramt die Beschäftigung von quellensteuerpflichtigen Personen innert acht Tagen ab Stellenantritt auf dem dafür vorgesehenen Formular zu melden. Wenn sie die Quellensteuerabrechnung im elektronischen Verfahren übermitteln, können sie diese Meldung mittels monatlicher Abrechnung vornehmen.\*
-
-<sup>3</sup> In rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, die beide einer Erwerbstätigkeit nachgehen, sind verpflichtet, ihrem Arbeitgeber oder ihrer Arbeitgeberin Kenntnis von der Erwerbstätigkeit des andern Ehegatten zu geben.\*
-
-###### § 14 3. Abrechnung und Fälligkeit; § 153 StG
-
-<sup>1</sup> Die Schuldner der steuerbaren Leistung haben monatlich auf dem offiziellen Abrechnungsformular mit dem Kantonalen Steueramt über die abgezogene Quellensteuer abzurechnen.
-
-<sup>2</sup> Wenn während des ganzen Jahres weniger als zehn Steuerpflichtige dem Steuerabzug unterworfen sind, kann er oder sie vierteljährlich, auf das Ende jeden Quartals, abrechnen. In besonderen Fällen (sehr geringe Steuerbetreffnisse) kann das Kantonale Steueramt auf Gesuch hin längere, höchstens jährliche Abrechnungsperioden bewilligen.
-
-<sup>3</sup> Die Abrechnungen sind innert 15 Tagen nach Ablauf der Abrechnungsperiode dem Kantonalen Steueramt einzureichen (Abrechnungsfrist).
-
-<sup>4</sup> Die aufgrund der Abrechnung geschuldeten Quellensteuern sind innert 30 Tagen nach Zustellung der Veranlagung und Rechnung dem Kantonalen Steueramt abzuliefern (Zahlungsfrist).\*
-
-<sup>5</sup> Auf verspäteten Zahlungen wird ein Verzugszins entsprechend den Bestimmungen über die Verzinsung der direkten Staatssteuern erhoben.
-
-###### § 14<sup>bis</sup>\* 3<sup>bis</sup>. Ausserkantonale Steuerpflichtige und Steuerschuldner; §§ 153 Abs. 2 und 158 StG
-
-<sup>1</sup> Das Kantonale Steueramt kann dem Schuldner oder der Schuldnerin der steuerbaren Leistung im Einvernehmen mit dem nach § 153 Absatz 2 StG berechtigten Kanton gestatten, für Personen, die in einem anderen Kanton steuerpflichtig sind, die Steuer nach den Bestimmungen des berechtigten Kantons zu erheben und direkt mit diesem abzurechnen.
-
-<sup>2</sup> Ausserkantonale Schuldner oder Schuldnerinnen der steuerbaren Leistung können im Einvernehmen mit den Steuerbehörden ihres Kantons für Personen, die im Kanton Solothurn steuerpflichtig sind, die Steuer nach solothurnischem Recht erheben und direkt an das Kantonale Steueramt überweisen.
-
-###### § 15 4. Bezugsprovision; § 153 Abs. 4 StG
-
-<sup>1</sup> Verletzt der Schuldner oder die Schuldnerin der steuerbaren Leistung seine oder ihre Verfahrenspflichten, wird die Bezugsprovision auf die Hälfte herabgesetzt.
-
-<sup>2</sup> Sie entfällt ganz, wenn das Kantonale Steueramt eine Schätzung der Quellensteuer vornehmen muss, weil der Schuldner oder die Schuldnerin der steuerbaren Leistung keine Abrechnung eingereicht hat.\*
-
-###### § 16 5. Bezugsminima
-
-<sup>1</sup> Die Quellensteuer wird nicht erhoben, wenn
-
-- a) bei Künstlern, Künstlerinnen, Sportlern, Sportlerinnen, Referenten und Referentinnen die steuerbaren Einkünfte je Verpflichtung insgesamt weniger als 300 Franken betragen;
-- b) die steuerbaren Leistungen an im Ausland wohnhafte Organe juristischer Personen im Sinne von § 115<sup>bis</sup> StG oder die Zinsen an im Ausland wohnhafte Hypothekargläubiger oder Hypothekargläubigerinnen im Sinne von § 115<sup>quater</sup> StG weniger als 300 Franken im Kalenderjahr betragen;
-- c) die Kapitalleistung beziehungsweise die jährliche Rente nach §§ 115<sup>quinquies</sup> und 115<sup>sexies</sup> StG weniger als 1000 Franken beträgt.
-
-<sup>2</sup> Im übrigen gelten die Bezugs- und Rückerstattungsminima gemäss § 2 der Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Haupt- und Nebensteuern vom 5. Juli 1994[^7].
-
-###### § 17 6. Verteilung der Quellensteuer; § 157 StG
-
-<sup>1</sup> Die Quellensteuer steht, nach Abzug der Bezugsprovision des Schuldners oder der Schuldnerin der steuerbaren Leistung und des Anteils für die direkte Bundessteuer, dem Staat, der Einwohnergemeinde und der Kirchgemeinde im Verhältnis der gewichteten Steuerfüsse zu, die den Steuertarifen zu Grunde gelegt sind.\*
-
-<sup>2</sup> Von den Anteilen der Gemeinden erhält der Staat eine Veranlagungs- und Bezugsprovision von 3%.
-
-<sup>3</sup> Anspruchsberechtigt ist jene Einwohnergemeinde, in welcher die steuerpflichtige Person ihren Wohnsitz oder Aufenthalt hat.
-
-<sup>4</sup> Anspruchsberechtigt ist die Kirchgemeinde, in deren Gebiet die steuerpflichtige Person ihren Wohnsitz oder Aufenthalt hat, und jener Kirche, zu deren Glauben sie sich bekennt.
-
-<sup>5</sup> Die aufgrund einer ergänzenden oder nachträglichen ordentlichen Veranlagung (§§ 5 und 6) erhobenen Steuern werden nach Massgabe der in der Steuerperiode geltenden Steuerfüsse auf den Staat und die steuerberechtigten Gemeinden aufgeteilt.\*
-
-<sup>6</sup> Das Kantonale Steueramt überweist den berechtigten Gemeinden ihren Anteil an den vollständig ausgeglichenen Quellensteuerrechnungen jeweils bis zum Ende des nachfolgenden Quartals.\*
-
-###### § 18 7. Rückerstattung der Kirchensteuer und der Feuerwehrersatzabgabe; §§ 155 und 156 Abs. 3 und 4 StG
-
-<sup>1</sup> Steuerpflichtigen, von denen mit der Quellensteuer die Kirchensteuer erhoben wurde, obwohl sie keiner Landeskirche angehören, erstattet das Kantonale Steueramt auf Antrag den Anteil der Kirchensteuer zinslos zurück.
-
-<sup>2</sup> Steuerpflichtigen, die nicht oder nur teilweise feuerwehrersatzabgabepflichtig sind, erstattet das Kantonale Steueramt auf Antrag die Feuerwehrersatzabgabe aufgrund einer entsprechenden Bescheinigung der anspruchsberechtigten Einwohnergemeinde zinslos zurück.
-
-<sup>3</sup> Das Rückerstattungsbegehren ist unter Beilage der entsprechenden Beweismittel bis spätestens Ende März des folgenden Jahres beim Kantonalen Steueramt einzureichen.
-
-<sup>4</sup> Die Rückerstattung erfolgt frühestens am Ende der Steuerperiode oder der Steuerpflicht.\*
-
-# 4. Schlussbestimmungen
-
-###### § 19 Inkrafttreten und Aufhebung bisherigen Rechts
-
-<sup>1</sup> Diese Verordnung tritt, vorbehältlich des Einspruchsrechts des Kantonsrates, am 1. Januar 1995 in Kraft. Sie ist auf alle ab diesem Datum ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten Leistungen anwendbar.
-
-<sup>2</sup> Mit dem Inkrafttreten dieser Verordnung wird die Steuerverordnung Nr. 3 über die Organisation des kantonalen Steuerwesens für die Veranlagung der dem Sicherungsbezug und der Quellensteuer unterliegenden Steuerpflichtigen vom 23. Dezember 1986[^8] aufgehoben.
+1. Arbeitnehmer und Arbeitnehmerinnen*
+§ 1
+Anwendbare Quellensteuertarife*
+1
+Der Steuerabzug an der Quelle wird aufgrund der nachstehenden Tarife
+vorgenommen, die für die steuerpflichtigen Arbeitnehmer und Arbeitnehmerinnen wie folgt gelten:*
+a)*
+Tarif A: ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+b)* Tarif B: verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, wenn nur ein Ehegatte erwerbstätig ist;
+c)*
+Tarif C: verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, wenn beide Ehegatten erwerbstätig sind;
+d)* Tarif D: Personen, die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG)
+vom 20. Dezember 19462) erhalten.
+1.*
+…
+2.*
+…
+e)*
+Tarif E: Personen, deren Einkünfte im vereinfachten Abrechnungsverfahren nach § 47bis StG besteuert werden;
+f)*
+Tarif F: Grenzgänger und Grenzgängerinnen nach der Vereinbarung
+vom 3. Oktober 19743) zwischen der Schweiz und Italien über die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen
+Grenzgemeinde leben und deren Ehemann oder Ehefrau ausserhalb
+der Schweiz erwerbstätig ist;
+fbis)* Tarif G: Ersatzeinkünfte nach § 2, die nicht über die Arbeitgeber an
+die quellensteuerpflichtigen Personen ausbezahlt werden;
+1)
+2)
+3)
+
+BGS 614.11.
+SR 831.10.
+SR 0.642.045.43.
 
 GS 93, 273
 
-# \* Änderungstabelle - Nach Beschluss
+1
 
-| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| 27.09.1994 | 01.01.1995 | Erlass | Erstfassung | GS 93, 273 |
-| 12.09.2000 | 01.01.2001 | § 3 | aufgehoben | - |
-| 12.09.2000 | 01.01.2001 | § 7 Abs. 2 | geändert | - |
-| 12.09.2000 | 01.01.2001 | § 12 | totalrevidiert | - |
-| 12.09.2000 | 01.01.2001 | § 13 Abs. 1 | geändert | - |
-| 12.09.2000 | 01.01.2001 | § 13 Abs. 3 | eingefügt | - |
-| 12.09.2000 | 01.01.2001 | § 14 Abs. 4 | geändert | - |
-| 12.09.2000 | 01.01.2001 | § 14<sup>bis</sup> | eingefügt | - |
-| 12.09.2000 | 01.01.2001 | § 17 Abs. 5 | geändert | - |
-| 12.09.2000 | 01.01.2001 | § 17 Abs. 6 | geändert | - |
-| 12.09.2000 | 01.01.2001 | § 18 Abs. 4 | geändert | - |
-| 22.10.2002 | 01.01.2003 | § 13 Abs. 2<sup>bis</sup> | eingefügt | - |
-| 23.09.2003 | 01.01.2004 | § 17 Abs. 1 | geändert | - |
-| 14.05.2013 | 01.01.2014 | Titel 1. | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 | Sachüberschrift geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1 | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, a) | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, b) | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, c) | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, d) | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, d), 1. | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, d), 2. | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, e) | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, f) | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, g) | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, h) | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, i) | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, j) | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, k) | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 1, l) | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 3 | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 4 | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 5 | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 1 Abs. 6 | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 2 | Sachüberschrift geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 2 Abs. 1 | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 4 Abs. 3 | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 4 Abs. 4 | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 4 Abs. 5 | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | Titel 1<sup>bis</sup>. | eingefügt | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 5 | Sachüberschrift geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 7 | Sachüberschrift geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 8 | Sachüberschrift geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 13 Abs. 2<sup>bis</sup> | geändert | GS 2013, 16 |
-| 14.05.2013 | 01.01.2014 | § 13 Abs. 3 | geändert | GS 2013, 16 |
-| 31.08.2015 | 01.01.2016 | Ingress | geändert | GS 2015, 35 |
-| 31.08.2015 | 01.01.2016 | § 11 Abs. 3 | eingefügt | GS 2015, 35 |
-| 29.10.2019 | 01.01.2020 | § 15 Abs. 2 | geändert | GS 2019, 40 |
-| 29.10.2019 | 01.01.2020 | § 17 Abs. 6 | geändert | GS 2019, 40 |
+614.159.03
+g)*
 
-# \* Änderungstabelle - Nach Artikel
+Tarif H: ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben
+und deren Unterhalt zur Hauptsache bestreiten;
+h)* Tarif L: Grenzgänger und Grenzgängerinnen nach dem Abkommen
+vom 11. August 19711) zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der
+Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen
+und vom Vermögen (DBA-D), welche die Voraussetzungen für den
+Tarif A erfüllen;
+i)*
+Tarif M: Grenzgänger und Grenzgängerinnen nach dem DBA-D, welche die Voraussetzungen für den Tarif B erfüllen;
+j)*
+Tarif N: Grenzgänger und Grenzgängerinnen nach dem DBA-D, welche die Voraussetzungen für den Tarif C erfüllen;
+k)*
+…
+l)*
+Tarif P: Grenzgänger und Grenzgängerinnen nach dem DBA-D, welche die Voraussetzungen für den Tarif H erfüllen.
+m)* Tarif Q: Grenzgänger und Grenzgängerinnen nach dem DBA-D, welche die Voraussetzungen für den Tarif G erfüllen.
+2
+Der Quellensteuerabzug ist im Zeitpunkt der Auszahlung, Überweisung,
+Gutschrift oder Verrechnung der steuerbaren Leistung fällig. Der Schuldner
+der steuerbaren Leistung muss die Quellensteuer ungeachtet allfälliger
+Einwände (§ 155 StG) oder Lohnpfändungen abziehen.*
+3
+Das satzbestimmende Gesamteinkommen von Ehegatten im Tarif C wird,
+wenn beide erwerbstätig sind, aufgrund der vorhandenen statistischen Daten und der aktuellen Lohnverhältnisse berechnet. Die Ermässigungen für
+Kinder stehen den Ehegatten je zur Hälfte zu.*
+4
+Der Steuersatz der einfachen Staatssteuer für Einkünfte, die nach Absatz
+1 Buchstabe fbis der Quellensteuer unterliegen, richtet sich nach Ziffer 1 des
+Anhangs. Im Übrigen gilt § 114ter StG sinngemäss. Der geltende Tarif G
+wird jährlich veröffentlicht.*
+5
+In den Tarifen A, B, C und H ist die Steuer der Kirchgemeinde enthalten.
+Für Steuerpflichtige, die keiner Landeskirche angehören, werden diese Tarife auch in einer Fassung ohne Kirchensteuer-Anteil erstellt.*
+6
+In den Tarifen A und B ist je eine ganze, im Tarif C für beide Ehegatten je
+eine halbe Feuerwehrersatzabgabe im Sinne von § 78 des Gebäudeversicherungsgesetzes vom 24. September 19722) enthalten.*
+7
+Für die Berechnung der Quellensteuer gilt § 74 Absatz 3 StG sinngemäss.*
+§ 2
+Ersatzeinkünfte*
+1
+Der Quellensteuer unterworfen sind alle Ersatzeinkünfte aus Arbeitsverhältnissen sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten
+und an deren Stelle tretende Kapitalleistungen.*
+2
+Kapitalabfindungen aus Arbeitsverhältnis für wiederkehrende Leistungen
+werden unter Berücksichtigung der Erwerbseinkünfte zu dem Steuersatz
+besteuert, der sich ergäbe, wenn an der Stelle der einmaligen Leistung eine entsprechende jährliche Leistung ausgerichtet würde.
+1)
+2)
 
-| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| Erlass | 27.09.1994 | 01.01.1995 | Erstfassung | GS 93, 273 |
-| Ingress | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 35 |
-| Titel 1. | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 1 | 14.05.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 16 |
-| § 1 Abs. 1 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 1 Abs. 1, a) | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 1 Abs. 1, b) | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 1 Abs. 1, c) | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 1 Abs. 1, d) | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 1 Abs. 1, d), 1. | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 1 Abs. 1, d), 2. | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 1 Abs. 1, e) | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 1 Abs. 1, f) | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 1 Abs. 1, g) | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 1 Abs. 1, h) | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 1 Abs. 1, i) | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 1 Abs. 1, j) | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 1 Abs. 1, k) | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 1 Abs. 1, l) | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 1 Abs. 3 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 1 Abs. 4 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 1 Abs. 5 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 1 Abs. 6 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 2 | 14.05.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 16 |
-| § 2 Abs. 1 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 3 | 12.09.2000 | 01.01.2001 | aufgehoben | - |
-| § 4 Abs. 3 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 4 Abs. 4 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 4 Abs. 5 | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| Titel 1<sup>bis</sup>. | 14.05.2013 | 01.01.2014 | eingefügt | GS 2013, 16 |
-| § 5 | 14.05.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 16 |
-| § 7 | 14.05.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 16 |
-| § 7 Abs. 2 | 12.09.2000 | 01.01.2001 | geändert | - |
-| § 8 | 14.05.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 16 |
-| § 11 Abs. 3 | 31.08.2015 | 01.01.2016 | eingefügt | GS 2015, 35 |
-| § 12 | 12.09.2000 | 01.01.2001 | totalrevidiert | - |
-| § 13 Abs. 1 | 12.09.2000 | 01.01.2001 | geändert | - |
-| § 13 Abs. 2<sup>bis</sup> | 22.10.2002 | 01.01.2003 | eingefügt | - |
-| § 13 Abs. 2<sup>bis</sup> | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 13 Abs. 3 | 12.09.2000 | 01.01.2001 | eingefügt | - |
-| § 13 Abs. 3 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
-| § 14 Abs. 4 | 12.09.2000 | 01.01.2001 | geändert | - |
-| § 14<sup>bis</sup> | 12.09.2000 | 01.01.2001 | eingefügt | - |
-| § 15 Abs. 2 | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
-| § 17 Abs. 1 | 23.09.2003 | 01.01.2004 | geändert | - |
-| § 17 Abs. 5 | 12.09.2000 | 01.01.2001 | geändert | - |
-| § 17 Abs. 6 | 12.09.2000 | 01.01.2001 | geändert | - |
-| § 17 Abs. 6 | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
-| § 18 Abs. 4 | 12.09.2000 | 01.01.2001 | geändert | - |
+2
 
-[^1]: BGS 614.11.
-[^2]: SR 0.642.045.43.
-[^3]: SR 0.672.913.62.
-[^4]: BGS 618.111.
-[^5]: Amtsbezeichnung im ganzen Erlass vom 12. September 2000.
-[^6]: Im ganzen Erlass neue Schreibweise ab 1. August 2000.
-[^7]: BGS 614.159.10.
-[^8]: GS 90, 720 (BGS 614.159.03).
+SR 0.672.913.62.
+BGS 618.111.
+
+614.159.03
+Taggelder und übrige Ersatzeinkünfte, welche der Arbeitgeber oder die
+Arbeitgeberin ausbezahlt, werden zusammen mit den Arbeitseinkünften
+besteuert.
+4
+…*
+3
+
+§ 3*
+
+…
+
+§ 4
+Regelung von Härtefällen*
+1
+…*
+2
+…*
+3
+…*
+4
+Das Kantonale Steueramt kann auf Gesuch von Steuerpflichtigen, die
+nach Tarif A, B, C oder H besteuert werden und die Unterhaltsbeiträge leisten, bei der Anwendung der Tarife zur Vermeidung von Härtefällen Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen.*
+5
+Wurden bei der Anwendung der Tarife nach Absatz 4 Unterhaltsbeiträge
+berücksichtigt, so wird die nachträgliche ordentliche Veranlagung nur auf
+Antrag der quellensteuerpflichtigen Person durchgeführt. Wird die nachträgliche ordentliche Veranlagung beantragt, so wird diese bis zum Ende
+der Quellensteuerpflicht durchgeführt.*
+
+1bis. Natürliche Personen mit steuerrechtlichem
+Wohnsitz oder Aufenthalt im Kanton*
+§ 5
+
+1. Ordentliche Veranlagungen
+a) Obligatorische nachträgliche ordentliche Veranlagung; § 114quinquies
+Abs. 1 StG*
+1
+Als Bruttoeinkommen aus unselbständiger Erwerbstätigkeit gelten die
+Einkünfte nach § 114bis Absatz 2 Buchstaben a und b StG.*
+2
+Zweiverdienerehepaare werden nachträglich ordentlich veranlagt, wenn
+das Bruttoeinkommen von Ehemann oder Ehefrau in einem Steuerjahr
+mindestens den vom Eidgenössischen Finanzdepartement festgelegten Betrag beträgt.*
+3
+Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpflicht beibehalten, und zwar unabhängig davon, ob das Bruttoeinkommen vorübergehend oder dauernd unter den vom Eidgenössischen
+Finanzdepartement festgelegten Betrag fällt, Eheleute sich scheiden lassen
+oder sich tatsächlich oder rechtlich trennen.*
+4
+Bei unterjähriger Steuerpflicht richtet sich die Berechnung des Mindestbetrags nach § 74 Absatz 3 StG.*
+§ 6
+
+b) Nachträgliche ordentliche Veranlagung auf Antrag; § 114sexies
+StG*
+1
+Die quellensteuerpflichtige Person kann beim Kantonalen Steueramt bis
+zum 31. März des auf das Steuerjahr folgenden Jahres schriftlich einen Antrag um Durchführung einer nachträglichen ordentlichen Veranlagung einreichen. Ein gestellter Antrag kann nicht mehr zurückgezogen werden.*
+
+3
+
+614.159.03
+Geschiedene sowie tatsächlich oder rechtlich getrennte Eheleute, die
+nach § 114sexies StG auf Antrag nachträglich ordentlich veranlagt werden,
+werden bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.*
+2
+
+§ 7
+
+2. Wechsel zwischen Quellensteuer und ordentlicher Veranlagung; § 114 Abs. 2 StG*
+1
+Erhält eine bisher an der Quelle besteuerte Person oder ihr Ehegatte die
+Niederlassungsbewilligung oder heiratet sie eine Person, die das Schweizer
+Bürgerrecht oder die Niederlassungsbewilligung besitzt, wird sie für die
+ganze Steuerperiode im ordentlichen Verfahren veranlagt.*
+1bis
+Die Quellensteuer ist ab dem Folgemonat nach der Erteilung der Niederlassungsbewilligung oder der Heirat nicht mehr geschuldet. Die an der
+Quelle abgezogene Steuer wird zinslos angerechnet.*
+1ter
+Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der
+ordentlichen Besteuerung und dann der Quellensteuer, so wird die steuerpflichtige Person für das gesamte Jahr und bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.*
+2
+Bei tatsächlicher oder rechtlicher Trennung oder Scheidung von einem
+Ehegatten, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen ausländische Arbeitnehmer und Arbeitnehmerinnen ohne Niederlassungsbewilligung ab Beginn des folgenden Monats
+dem Steuerabzug an der Quelle.*
+3
+Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung
+sowie an der Quelle abgezogene Steuern sind anzurechnen.*
+§ 8
+3. Vergütungen aus dem Ausland*
+1
+Erhält eine steuerpflichtige Person die Vergütungen von einem nicht in
+der Schweiz ansässigen Schuldner der steuerbaren Leistung, so wird sie im
+ordentlichen Verfahren veranlagt.*
+2
+Sie wird jedoch in der Schweiz an der Quelle besteuert, wenn:*
+a)
+die Vergütung der Leistung von einer in der Schweiz gelegenen
+Betriebsstätte oder festen Einrichtung des Arbeitgebers getragen
+wird;
+b)
+eine Arbeitnehmerentsendung unter verbundenen Gesellschaften
+vorliegt und die Gesellschaft mit Sitz in der Schweiz als faktischer
+Arbeitgeber zu qualifizieren ist; oder
+c)
+ein ausländischer Personalverleiher in Widerspruch zu Artikel 12 Absatz 2 des Arbeitsvermittlungsgesetzes vom 6. Oktober 19891) Personal an einen Einsatzbetrieb in der Schweiz verleiht und die Vergütung der Leistung von diesem Einsatzbetrieb getragen wird.
+
+1)
+
+4
+
+SR 823.11.
+
+614.159.03
+2. Natürliche Personen ohne steuerrechtlichen
+Wohnsitz oder Aufenthalt in der Schweiz sowie
+juristische Personen ohne Sitz oder tatsächliche
+Verwaltung in der Schweiz*
+§ 9
+
+1. Künstler, Künstlerinnen, Sportler, Sportlerinnen, Referenten
+und Referentinnen; § 115bis StG
+1
+Als Tageseinkünfte gelten die Einkünfte nach § 115bis Absatz 3 StG, geteilt
+durch die Zahl der Auftritts- und Probetage. Zu den Tageseinkünften zählen insbesondere:*
+a)*
+die Bruttoeinkünfte einschliesslich aller Zulagen und Nebeneinkünfte sowie Naturalleistungen; und
+b)* alle vom Veranstalter übernommenen Spesen, Kosten und Quellensteuern.
+2
+Ist bei Gruppen der Anteil der einzelnen Mitglieder nicht bekannt oder
+schwer zu ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen pro Kopf berechnet.
+§ 10
+
+2. Empfänger und Empfängerinnen von Renten; §§ 115quinquies und
+115sexies StG
+1
+Renten nach den §§ 115quinquies und 115sexies StG unterliegen der Quellensteuer, sofern keine abweichende staatsvertragliche Regelung besteht.
+2
+Wenn die Besteuerung dem andern Vertragsstaat zusteht, wird die Quellensteuer nicht erhoben. In diesem Fall hat sich der Schuldner oder die
+Schuldnerin der steuerbaren Leistung den ausländischen Wohnsitz des
+Rentenempfängers oder der Rentenempfängerin schriftlich bestätigen zu
+lassen und ihn periodisch zu überprüfen.
+§ 11
+
+3. Empfänger und Empfängerinnen von Kapitalleistungen;
+§§ 115quinquies und 115sexies StG
+1
+Kapitalleistungen nach den §§ 115quinquies und 115sexies StG unterliegen ungeachtet der staatsvertraglichen Regelung immer der Quellensteuer.
+2
+Die Quellensteuer wird zinslos zurückerstattet, wenn der Empfänger oder
+die Empfängerin der Kapitalleistung innerhalb von drei Jahren seit deren
+Fälligkeit einen entsprechenden Antrag stellt und dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Wohnsitzstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat und
+der Empfänger oder die Empfängerin der Kapitalleistung eine im Sinne des
+Doppelbesteuerungsabkommens mit der Schweiz dort ansässige Person
+ist.*
+3
+Die Steuer richtet sich nach Ziffer 2 des Anhangs.*
+
+3. Behörden und Verfahren
+§ 12* 1. Zuständige Behörde; § 152 StG
+1
+Die Erhebung der Quellensteuer obliegt dem Kantonalen Steueramt in
+Zusammenarbeit mit den Schuldnern der steuerbaren Leistung.
+
+5
+
+614.159.03
+Es nimmt die erforderlichen Veranlagungen vor und kann Verfügungen
+über den anwendbaren Tarif erlassen. Ebenso veranlagt es die Nachsteuern
+und Bussen.
+2
+
+§ 13
+2. Meldewesen
+1
+Die zuständigen kantonalen Ämter melden nach Weisung des Finanzdepartements dem Kantonalen Steueramt die Bewilligungen oder Bewilligungsänderungen für ausländische Arbeitnehmer, Arbeitnehmerinnen,
+Künstler, Künstlerinnen, Sportler, Sportlerinnen, Referenten oder Referentinnen.*
+2
+Die Einwohnergemeinden melden dem Kantonalen Steueramt nach Weisung des Finanzdepartementes den Zu- und Wegzug der ausländischen
+Arbeitnehmer und Arbeitnehmerinnen sowie Anlässe, an denen ausländische Künstler, Künstlerinnen, Sportler, Sportlerinnen, Referenten und Referentinnen auftreten.
+2bis
+Arbeitgeber und Arbeitgeberinnen sind verpflichtet, dem Kantonalen
+Steueramt die Beschäftigung von quellensteuerpflichtigen Personen innert
+acht Tagen ab Stellenantritt auf dem dafür vorgesehenen Formular zu melden. Wenn sie die Quellensteuerabrechnung im elektronischen Verfahren
+übermitteln, können sie diese Meldung mittels monatlicher Abrechnung
+vornehmen.*
+3
+Die Arbeitnehmerinnen und Arbeitnehmer müssem dem Arbeitgeber Änderungen von Sachverhalten melden, die für die Erhebung der Quellensteuer massgebend sind. Der Arbeitgeber meldet die Änderungen innerhalb der Fristen nach Absatz 2bis dem Kantonalen Steueramt.*
+§ 14
+3. Abrechnung und Fälligkeit; § 153 StG
+1
+Die Schuldner der steuerbaren Leistung haben monatlich auf dem offiziellen Abrechnungsformular mit dem Kantonalen Steueramt über die abgezogene Quellensteuer abzurechnen.
+2
+Wenn während des ganzen Jahres weniger als zehn Steuerpflichtige dem
+Steuerabzug unterworfen sind, kann er oder sie vierteljährlich, auf das Ende jeden Quartals, abrechnen. In besonderen Fällen (sehr geringe Steuerbetreffnisse) kann das Kantonale Steueramt auf Gesuch hin längere, höchstens jährliche Abrechnungsperioden bewilligen.
+3
+Die Abrechnungen sind innert 30 Tagen nach Ablauf der Abrechnungsperiode dem Kantonalen Steueramt einzureichen (Abrechnungsfrist).*
+4
+Die aufgrund der Abrechnung geschuldeten Quellensteuern sind innert
+30 Tagen nach Zustellung der Veranlagung und Rechnung dem Kantonalen Steueramt abzuliefern (Zahlungsfrist).*
+5
+Auf verspäteten Zahlungen wird ein Verzugszins entsprechend den Bestimmungen über die Verzinsung der direkten Staatssteuern erhoben.
+§ 14bis* …
+§ 15
+4. Bezugsprovision; § 153 Abs. 4 StG
+1
+Verletzt der Schuldner oder die Schuldnerin der steuerbaren Leistung seine oder ihre Verfahrenspflichten, wird die Bezugsprovision auf die Hälfte
+herabgesetzt.
+
+6
+
+614.159.03
+Sie entfällt ganz, wenn das Kantonale Steueramt eine Schätzung der
+Quellensteuer vornehmen muss, weil der Schuldner oder die Schuldnerin
+der steuerbaren Leistung keine Abrechnung eingereicht hat.*
+2
+
+§ 16
+5. Bezugsminima
+1
+Die Quellensteuer wird nicht erhoben, wenn
+a)
+bei Künstlern, Künstlerinnen, Sportlern, Sportlerinnen, Referenten
+und Referentinnen die steuerbaren Einkünfte je Verpflichtung insgesamt weniger als 300 Franken betragen;
+b)* die steuerbaren Leistungen an im Ausland wohnhafte Organe juristischer Personen im Sinne von § 115ter StG oder die Zinsen an im Ausland wohnhafte Hypothekargläubiger oder Hypothekargläubigerinnen im Sinne von § 115quater StG weniger als 300 Franken im Kalenderjahr betragen;
+c)
+die Kapitalleistung beziehungsweise die jährliche Rente nach
+§§ 115quinquies und 115sexies StG weniger als 1000 Franken beträgt.
+2
+Im übrigen gelten die Bezugs- und Rückerstattungsminima gemäss § 2
+der Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der
+Haupt- und Nebensteuern vom 5. Juli 19941).
+§ 17
+6. Verteilung der Quellensteuer; § 158 StG*
+1
+Die Quellensteuer steht, nach Abzug der Bezugsprovision des Schuldners
+oder der Schuldnerin der steuerbaren Leistung und des Anteils für die direkte Bundessteuer, dem Staat, der Einwohnergemeinde und der Kirchgemeinde im Verhältnis der gewichteten Steuerfüsse zu, die den Steuertarifen zu Grunde gelegt sind.*
+2
+Von den Anteilen der Gemeinden erhält der Staat eine Veranlagungsund Bezugsprovision von 3%.
+3
+Anspruchsberechtigt ist jene Einwohnergemeinde, in welcher die steuerpflichtige Person ihren Wohnsitz oder Aufenthalt hat.
+4
+Anspruchsberechtigt ist die Kirchgemeinde, in deren Gebiet die steuerpflichtige Person ihren Wohnsitz oder Aufenthalt hat, und jener Kirche, zu
+deren Glauben sie sich bekennt.
+5
+Die Quellensteuer der ordentlich veranlagten Steuerpflichtigen (§§ 5, 6
+und 7) wird nach dem gewogenen Mittel der Steuern des Staates und der
+Gemeinden auf den Staat und die steuerberechtigte Einwohnergemeinde
+(inkl. Anteil Kirchgemeinde und Feuerwehrersatzabgabe) aufgeteilt. Der
+Anteil des Bundes wird effektiv abgerechnet.*
+6
+Das Kantonale Steueramt überweist den berechtigten Gemeinden ihren
+Anteil an den vollständig ausgeglichenen Quellensteuerrechnungen jeweils bis zum Ende des nachfolgenden Quartals.*
+§ 18
+
+7. Rückerstattung der Kirchensteuer und der Feuerwehrersatzabgabe und Neuberechnung der Quellensteuer; §§ 155 und 156 Abs.
+3 und 4 StG*
+1
+Steuerpflichtigen, von denen mit der Quellensteuer die Kirchensteuer erhoben wurde, obwohl sie keiner Landeskirche angehören, erstattet das
+Kantonale Steueramt auf Antrag den Anteil der Kirchensteuer zinslos zurück.
+
+1)
+
+BGS 614.159.10.
+
+7
+
+614.159.03
+Steuerpflichtigen, die nicht oder nur teilweise feuerwehrersatzabgabepflichtig sind, erstattet das Kantonale Steueramt auf Antrag die Feuerwehrersatzabgabe aufgrund einer entsprechenden Bescheinigung der anspruchsberechtigten Einwohnergemeinde zinslos zurück.
+3
+Das Rückerstattungsbegehren ist unter Beilage der entsprechenden Beweismittel bis spätestens Ende März des folgenden Jahres beim Kantonalen Steueramt einzureichen.
+4
+Die Rückerstattung erfolgt frühestens am Ende der Steuerperiode oder
+der Steuerpflicht.*
+5
+Steuerpflichtige können in den folgenden Fällen bis Ende März des auf
+die Fälligkeit der Leistung folgenden Jahres eine Neuberechnung der Quellensteuer beantragen:*
+a)
+Falsche Ermittlung des der Quellensteuer unterliegenden Bruttolohns;
+b)
+falsche Ermittlung des satzbestimmenden Einkommens;
+c)
+falsche Tarifanwendung.
+6
+Das Kantonale Steueramt kann von Amtes wegen eine Neuberechnung
+der Quellensteuer oder anstelle der Neuberechnung der Quellensteuer eine nachträgliche ordentliche Veranlagung durchführen.*
+2
+
+4. Schlussbestimmungen
+§ 19
+Inkrafttreten und Aufhebung bisherigen Rechts
+1
+Diese Verordnung tritt, vorbehältlich des Einspruchsrechts des Kantonsrates, am 1. Januar 1995 in Kraft. Sie ist auf alle ab diesem Datum ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten Leistungen anwendbar.
+2
+Mit dem Inkrafttreten dieser Verordnung wird die Steuerverordnung
+Nr. 3 über die Organisation des kantonalen Steuerwesens für die Veranlagung der dem Sicherungsbezug und der Quellensteuer unterliegenden
+Steuerpflichtigen vom 23. Dezember 19861) aufgehoben.
+
+1)
+
+8
+
+GS 90, 720 (BGS 614.159.03).
+
+614.159.03
+* Änderungstabelle - Nach Beschluss
+Beschluss
+12.09.2000
+12.09.2000
+12.09.2000
+12.09.2000
+12.09.2000
+12.09.2000
+12.09.2000
+12.09.2000
+12.09.2000
+12.09.2000
+22.10.2002
+23.09.2003
+14.05.2013
+14.05.2013
+
+Inkrafttreten
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2003
+01.01.2004
+01.01.2014
+01.01.2014
+
+Element
+§3
+§ 7 Abs. 2
+§ 12
+§ 13 Abs. 1
+§ 13 Abs. 3
+§ 14 Abs. 4
+§ 14bis
+§ 17 Abs. 5
+§ 17 Abs. 6
+§ 18 Abs. 4
+§ 13 Abs. 2bis
+§ 17 Abs. 1
+Titel 1.
+§1
+
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+14.05.2013
+
+01.01.2014
+
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+§ 1 Abs. 1
+§ 1 Abs. 1, a)
+§ 1 Abs. 1, b)
+§ 1 Abs. 1, c)
+§ 1 Abs. 1, d)
+§ 1 Abs. 1, d),
+1.
+§ 1 Abs. 1, d),
+2.
+§ 1 Abs. 1, e)
+§ 1 Abs. 1, f)
+§ 1 Abs. 1, g)
+§ 1 Abs. 1, h)
+§ 1 Abs. 1, i)
+§ 1 Abs. 1, j)
+§ 1 Abs. 1, k)
+§ 1 Abs. 1, l)
+§ 1 Abs. 3
+§ 1 Abs. 4
+§ 1 Abs. 5
+§ 1 Abs. 6
+§2
+
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+§ 2 Abs. 1
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4 Abs. 5
+Titel 1bis.
+§5
+
+14.05.2013
+
+01.01.2014
+
+§7
+
+14.05.2013
+
+01.01.2014
+
+§8
+
+14.05.2013
+
+01.01.2014
+
+§ 13 Abs. 2bis
+
+Änderung
+aufgehoben
+geändert
+totalrevidiert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2013, 16
+GS 2013, 16
+
+eingefügt
+
+GS 2013, 16
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+Sachüberschrift
+geändert
+Sachüberschrift
+geändert
+geändert
+
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+
+9
+
+614.159.03
+Beschluss
+14.05.2013
+31.08.2015
+31.08.2015
+29.10.2019
+29.10.2019
+27.10.2020
+27.10.2020
+
+Inkrafttreten
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2020
+01.01.2020
+01.01.2021
+01.01.2021
+
+Element
+§ 13 Abs. 3
+Ingress
+§ 11 Abs. 3
+§ 15 Abs. 2
+§ 17 Abs. 6
+Ingress
+§1
+
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+
+27.10.2020
+
+01.01.2021
+
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+§ 1 Abs. 1, d)
+§ 1 Abs. 1, d),
+1.
+§ 1 Abs. 1, d),
+2.
+§ 1 Abs. 1, fbis)
+§ 1 Abs. 1, k)
+§ 1 Abs. 1, m)
+§ 1 Abs. 2
+§ 1 Abs. 4
+§ 1 Abs. 7
+§2
+
+27.10.2020
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+§ 2 Abs. 1
+§ 2 Abs. 4
+§4
+
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4 Abs. 5
+§5
+
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§6
+
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 7 Abs. 1
+§ 7 Abs. 1bis
+§ 7 Abs. 1ter
+§ 7 Abs. 3
+§ 8 Abs. 1
+§ 8 Abs. 2
+Titel 2.
+§ 9 Abs. 1
+§ 9 Abs. 1, a)
+§ 9 Abs. 1, b)
+§ 11 Abs. 2
+§ 11 Abs. 3
+§ 13 Abs. 3
+
+10
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2013, 16
+GS 2015, 35
+GS 2015, 35
+GS 2019, 40
+GS 2019, 40
+GS 2020, 63
+GS 2020, 63
+
+aufgehoben
+
+GS 2020, 63
+
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+
+GS 2020, 63
+GS 2020, 63
+
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+
+614.159.03
+Beschluss
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+§ 14 Abs. 3
+§ 14bis
+§ 16 Abs. 1, b)
+§ 17
+
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+
+§ 17 Abs. 5
+§ 18
+
+27.10.2020
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+22.12.2020
+
+01.01.2021
+
+§ 18 Abs. 5
+§ 18 Abs. 6
+Anhang
+614.159.031
+Anhang
+614.159.031(1)
+
+Änderung
+geändert
+aufgehoben
+geändert
+Sachüberschrift
+geändert
+geändert
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+
+eingefügt
+
+GS 2020, 92
+
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+
+11
+
+614.159.03
+* Änderungstabelle - Nach Artikel
+Element
+Ingress
+Ingress
+Titel 1.
+§1
+
+Beschluss
+31.08.2015
+27.10.2020
+14.05.2013
+14.05.2013
+
+Inkrafttreten
+01.01.2016
+01.01.2021
+01.01.2014
+01.01.2014
+
+GS Fundstelle
+GS 2015, 35
+GS 2020, 63
+GS 2013, 16
+GS 2013, 16
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2014
+
+Änderung
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+§1
+
+27.10.2020
+
+01.01.2021
+
+§ 1 Abs. 1
+§ 1 Abs. 1, a)
+§ 1 Abs. 1, b)
+§ 1 Abs. 1, c)
+§ 1 Abs. 1, d)
+§ 1 Abs. 1, d)
+§ 1 Abs. 1, d),
+1.
+§ 1 Abs. 1, d),
+1.
+§ 1 Abs. 1, d),
+2.
+§ 1 Abs. 1, d),
+2.
+§ 1 Abs. 1, e)
+§ 1 Abs. 1, f)
+§ 1 Abs. 1, fbis)
+§ 1 Abs. 1, g)
+§ 1 Abs. 1, h)
+§ 1 Abs. 1, i)
+§ 1 Abs. 1, j)
+§ 1 Abs. 1, k)
+§ 1 Abs. 1, k)
+§ 1 Abs. 1, l)
+§ 1 Abs. 1, m)
+§ 1 Abs. 2
+§ 1 Abs. 3
+§ 1 Abs. 4
+§ 1 Abs. 4
+§ 1 Abs. 5
+§ 1 Abs. 6
+§ 1 Abs. 7
+§2
+
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+27.10.2020
+14.05.2013
+27.10.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020, 63
+
+14.05.2013
+
+01.01.2014
+
+eingefügt
+
+GS 2013, 16
+
+27.10.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020, 63
+
+14.05.2013
+14.05.2013
+27.10.2020
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+27.10.2020
+14.05.2013
+27.10.2020
+27.10.2020
+14.05.2013
+14.05.2013
+27.10.2020
+14.05.2013
+14.05.2013
+27.10.2020
+14.05.2013
+
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2021
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2014
+
+GS 2013, 16
+GS 2013, 16
+GS 2020, 63
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2020, 63
+GS 2013, 16
+GS 2020, 63
+GS 2020, 63
+GS 2013, 16
+GS 2013, 16
+GS 2020, 63
+GS 2013, 16
+GS 2013, 16
+GS 2020, 63
+GS 2013, 16
+
+§2
+
+27.10.2020
+
+01.01.2021
+
+§ 2 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 4
+§3
+§4
+
+14.05.2013
+27.10.2020
+27.10.2020
+12.09.2000
+27.10.2020
+
+01.01.2014
+01.01.2021
+01.01.2021
+01.01.2001
+01.01.2021
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+
+12
+
+GS 2020, 63
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2013, 16
+GS 2020, 63
+GS 2013, 16
+
+GS 2020, 63
+GS 2013, 16
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+
+614.159.03
+Element
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4 Abs. 4
+§ 4 Abs. 5
+§ 4 Abs. 5
+Titel 1bis.
+§5
+
+Beschluss
+27.10.2020
+27.10.2020
+14.05.2013
+27.10.2020
+14.05.2013
+27.10.2020
+14.05.2013
+27.10.2020
+14.05.2013
+14.05.2013
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2014
+
+§5
+
+27.10.2020
+
+01.01.2021
+
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§6
+
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+§ 6 Abs. 1
+§ 6 Abs. 2
+§7
+
+27.10.2020
+27.10.2020
+14.05.2013
+
+01.01.2021
+01.01.2021
+01.01.2014
+
+§ 7 Abs. 1
+§ 7 Abs. 1bis
+§ 7 Abs. 1ter
+§ 7 Abs. 2
+§ 7 Abs. 3
+§8
+
+27.10.2020
+27.10.2020
+27.10.2020
+12.09.2000
+27.10.2020
+14.05.2013
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2001
+01.01.2021
+01.01.2014
+
+§ 8 Abs. 1
+§ 8 Abs. 2
+Titel 2.
+§ 9 Abs. 1
+§ 9 Abs. 1, a)
+§ 9 Abs. 1, b)
+§ 11 Abs. 2
+§ 11 Abs. 3
+§ 11 Abs. 3
+§ 12
+§ 13 Abs. 1
+§ 13 Abs. 2bis
+§ 13 Abs. 2bis
+§ 13 Abs. 3
+§ 13 Abs. 3
+§ 13 Abs. 3
+§ 14 Abs. 3
+§ 14 Abs. 4
+§ 14bis
+§ 14bis
+§ 15 Abs. 2
+§ 16 Abs. 1, b)
+§ 17
+
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
+31.08.2015
+27.10.2020
+12.09.2000
+12.09.2000
+22.10.2002
+14.05.2013
+12.09.2000
+14.05.2013
+27.10.2020
+27.10.2020
+12.09.2000
+12.09.2000
+27.10.2020
+29.10.2019
+27.10.2020
+27.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2016
+01.01.2021
+01.01.2001
+01.01.2001
+01.01.2003
+01.01.2014
+01.01.2001
+01.01.2014
+01.01.2021
+01.01.2021
+01.01.2001
+01.01.2001
+01.01.2021
+01.01.2020
+01.01.2021
+01.01.2021
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Sachüberschrift
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+totalrevidiert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+Sachüberschrift
+geändert
+
+GS Fundstelle
+GS 2020, 63
+GS 2020, 63
+GS 2013, 16
+GS 2020, 63
+GS 2013, 16
+GS 2020, 63
+GS 2013, 16
+GS 2020, 63
+GS 2013, 16
+GS 2013, 16
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2013, 16
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2013, 16
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2015, 35
+GS 2020, 63
+GS 2013, 16
+GS 2013, 16
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+GS 2019, 40
+GS 2020, 63
+GS 2020, 63
+
+13
+
+614.159.03
+Element
+§ 17 Abs. 1
+§ 17 Abs. 5
+§ 17 Abs. 5
+§ 17 Abs. 6
+§ 17 Abs. 6
+§ 18
+
+Beschluss
+23.09.2003
+12.09.2000
+27.10.2020
+12.09.2000
+29.10.2019
+27.10.2020
+
+Inkrafttreten
+01.01.2004
+01.01.2001
+01.01.2021
+01.01.2001
+01.01.2020
+01.01.2021
+
+§ 18 Abs. 4
+§ 18 Abs. 5
+§ 18 Abs. 6
+Anhang
+614.159.031
+Anhang
+614.159.031(1)
+
+12.09.2000
+27.10.2020
+27.10.2020
+27.10.2020
+22.12.2020
+
+14
+
+GS Fundstelle
+GS 2020, 63
+GS 2019, 40
+GS 2020, 63
+
+01.01.2001
+01.01.2021
+01.01.2021
+01.01.2021
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+01.01.2021
+
+eingefügt
+
+GS 2020, 92
+
+GS 2020, 63
+GS 2020, 63
+GS 2020, 63
+
+614.159.031
+Anhang: Quellensteuertarife
+(Stand 01. Januar 2021)
+
+1.
+
+Die Quellensteuer auf Ersatzeinkünften nach § 2 mit dem Tarifcode G
+(einfache Staatssteuer) beträgt:
+bis
+für
+für
+für
+für
+für
+für
+für
+für
+
+2.
+
+18'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+24'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+36'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+48'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+60'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+90'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+120'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+180'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+819'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+
+Franken
+0.00
+1.50 mehr;
+90.00
+5.10 mehr;
+702.00
+7.20 mehr;
+1'566.00
+7.80 mehr;
+2'502.00
+7.80 mehr;
+4'842.00
+8.40 mehr;
+7'362.00
+8.80 mehr;
+13'182.00
+9.70 mehr;
+75'165.00
+9.20 mehr.
+
+Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach
+§ 11 beträgt mit Einschluss der direkten Bundessteuer:
+a.
+
+Für alleinstehende Personen:
+1.5%
+von den ersten 20'000 Franken
+4.5%
+von den nächsten 5'000 Franken
+6.0%
+von den nächsten 25'000 Franken
+6.5%
+von den nächsten 25'000 Franken
+7.5%
+von den nächsten 25'000 Franken
+8.5%
+von den nächsten 25'000 Franken
+9.0%
+von den nächsten 25'000 Franken
+9.5%
+von den nächsten 150'000 Franken
+8.9%
+von den nächsten 450'000 Franken.
+Für Kapitalleistungen ab 750'000 Franken beträgt die Steuer
+8.6%
+
+1
+
+614.159.031
+b.
+
+2
+
+Für verheiratete Personen:
+0.0%
+von den ersten 20'000 Franken
+1.5%
+von den nächsten 5'000 Franken
+4.5%
+von den nächsten 25'000 Franken
+6.0%
+von den nächsten 25'000 Franken
+6.5%
+von den nächsten 25'000 Franken
+7.8%
+von den nächsten 25'000 Franken
+8.5%
+von den nächsten 25'000 Franken
+9.3%
+Von den nächsten 600'000 Franken.
+Für Kapitalleistungen ab 750'000 Franken beträgt die Steuer
+8.6%.
+
+614.159.031
+Anhang: Quellensteuertarife
+(Stand 01. Januar 2021)
+
+1.
+
+Die Quellensteuer auf Ersatzeinkünften nach § 2 mit dem Tarifcode G
+(einfache Staatssteuer) beträgt:
+bis
+für
+für
+für
+für
+für
+für
+für
+für
+
+2.
+
+18'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+24'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+36'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+48'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+60'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+90'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+120'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+180'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+819'000 Franken jährliche Bruttoeinkünfte
+und für je weitere 100 Franken Bruttoeinkünfte
+
+Franken
+0.00
+1.50 mehr;
+90.00
+5.10 mehr;
+702.00
+7.20 mehr;
+1'566.00
+7.80 mehr;
+2'502.00
+7.80 mehr;
+4'842.00
+8.40 mehr;
+7'362.00
+8.80 mehr;
+12'642.00
+9.70 mehr;
+74'625.00
+9.20 mehr.
+
+Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach
+§ 11 beträgt mit Einschluss der direkten Bundessteuer:
+a.
+
+Für alleinstehende Personen:
+1.5%
+von den ersten 20'000 Franken
+4.5%
+von den nächsten 5'000 Franken
+6.0%
+von den nächsten 25'000 Franken
+6.5%
+von den nächsten 25'000 Franken
+7.5%
+von den nächsten 25'000 Franken
+8.5%
+von den nächsten 25'000 Franken
+9.0%
+von den nächsten 25'000 Franken
+9.5%
+von den nächsten 150'000 Franken
+8.9%
+von den nächsten 450'000 Franken.
+Für Kapitalleistungen ab 750'000 Franken beträgt die Steuer
+8.6%
+
+1
+
+614.159.031
+b.
+
+2
+
+Für verheiratete Personen:
+0.0%
+von den ersten 20'000 Franken
+1.5%
+von den nächsten 5'000 Franken
+4.5%
+von den nächsten 25'000 Franken
+6.0%
+von den nächsten 25'000 Franken
+6.5%
+von den nächsten 25'000 Franken
+7.8%
+von den nächsten 25'000 Franken
+8.5%
+von den nächsten 25'000 Franken
+9.3%
+Von den nächsten 600'000 Franken.
+Für Kapitalleistungen ab 750'000 Franken beträgt die Steuer
+8.6%.
