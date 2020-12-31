@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "941.24"
 title: "Verordnung zum Energiegesetz über Staatsbeiträge"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/79011/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/237861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15885"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 941.24
 Verordnung zum Energiegesetz über
 Staatsbeiträge (EnGVB)
-Vom 25. September 2012 (Stand 1. Januar 2020)
+Vom 25. September 2012 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 3, 5, 19 Absatz 2 Buchstabe b des kantonalen Energiegesetzes (EnGSO) vom 3. März 19911) sowie auf § 165 Absatz 1 Buchstabe b des
@@ -62,20 +62,16 @@ Beiträge nach dem Energiegesetz des Kantons Solothurn vom 3. März
 1991 (EnGSO)3) können gewährt werden für Programm-Förderung, individuelle Projektförderung und für Massnahmen mit indirekter Förderwirkung.*
 a)*
 …
-b)*
-…
+b)* …
 c)*
 …
-d)*
-…
+d)* …
 e)*
 …
 f)*
 …
-g)*
-…
-h)*
-…
+g)* …
+h)* …
 i)*
 …
 k)*
@@ -102,8 +98,7 @@ Vorhaben, die der Erprobung und Beurteilung von neuen Energietechnologien dienen
 c)
 Demonstrationsanlagen;
 d)
-Spezialprojekte im Sinne der Energieeffizienz bzw. der erneuerbaren
-Energien;
+Spezialprojekte im Sinne der Energieeffizienz bzw. der erneuerbaren Energien;
 e)
 Beiträge für die Ausarbeitung von Beurteilungs-/Zertifizierungsinstrumenten.
 1quater
@@ -180,7 +175,7 @@ gewährt.
 § 8
 Auszahlung
 1
-Die Auszahlung von Beiträgen nach § 2 erfolgt in der Regel an den Ge bäudeeigentümer oder an eine von ihm bevollmächtigte Person.
+Die Auszahlung von Beiträgen nach § 2 erfolgt in der Regel an den Gebäudeeigentümer oder an eine von ihm bevollmächtigte Person.
 2
 Die Beiträge werden aufgrund von vollständigen und geordneten Abrechnungsunterlagen nach Abschluss der Arbeiten ausbezahlt. Der Abschluss der Arbeiten muss von den Gesuchstellenden unterschriftlich bestätigt werden.
 3
@@ -338,6 +333,12 @@ Anhang 1
 § 10 Abs. 1
 Anhang 1
 
+15.09.2020
+
+01.01.2021
+
+Anhang 1
+
 Änderung
 Inhalt geändert
 geändert
@@ -371,6 +372,7 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 
 GS Fundstelle
@@ -407,6 +409,7 @@ GS 2019, 26
 GS 2019, 26
 GS 2019, 26
 GS 2019, 26
+GS 2020, 54
 
 5
 
@@ -523,6 +526,12 @@ Anhang 1
 
 01.01.2020
 
+Anhang 1
+
+15.09.2020
+
+01.01.2021
+
 6
 
 Änderung
@@ -556,6 +565,7 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -594,6 +604,7 @@ GS 2019, 26
 GS 2015, 50
 GS 2016, 25
 GS 2019, 26
+GS 2020, 54
 
 941.24
 Anhang I1)
@@ -645,7 +656,7 @@ ab CHF 100´000
 
 1)
 
-Anhang I Fassung vom 17. September 2019.
+Anhang I Fassung vom 15. September 2020.
 
 1
 
@@ -719,13 +730,11 @@ Erstinstallation neues, wasserführendes
 Wärmeverteilsystem, z.B. beim Ersatz von
 direkt-elektrischen Bodenheizungen
 
-•
-
 Automatische Holzfeuerung bis
 70 kW
 
-CHF 4‘200 +
-CHF 50 pro kWth
+CHF 7‘500 +
+CHF 125 pro kWth2)
 
 Erstinstallation neues, wasserführendes
 Wärmeverteilsystem, z.B. beim Ersatz von
@@ -738,14 +747,15 @@ Bonus
 Automatische Holzfeuerung
 ab 70 kW ohne Wärmenetz
 
-bis 500 kWth:
-CHF 180 pro kWth
+CHF 10'000 +
+CHF 250 pro kWth3)
 
 •
 
-ab 500 kWth:
-CHF 40‘000 +
-CHF 100 pro kWth
+•
+
+…4)
+
 •
 
 Automatische Holzfeuerung
@@ -755,19 +765,27 @@ ab CHF 100´000
 individuelle
 Förderung
 
-CHF 180 pro kWth
-Keine Doppelförderung mit
-Anschluss an
-Wärmenetz
+CHF 10'000 +
+CHF 250 pro kWth5)
+…6)
 
 1)
+2)
+3)
+4)
+5)
+6)
 
 Fassung vom 17. September 2019.
+Fassung vom 15. September 2020.
+Fassung vom 15. September 2020.
+Aufgehoben am 15. September 2020.
+Fassung vom 15. September 2020.
+Aufgehoben am 15. September 2020.
 
 3
 
 941.24
-
 Wärmepumpen
 (Wärmepumpen als Ersatz für bestehende
 Öl-, Erdgas- oder Elektroheizungen
@@ -826,7 +844,6 @@ ab CHF 100´000
 Bonus) individuelle Förderung
 
 941.24
-
 Anschluss an Wärmenetz
 (Falls die bezogene Wärme hauptsächlich
 aus erneuerbaren Energien oder Abwärme kommt und der Anschluss eine
@@ -836,11 +853,11 @@ bestehende Öl-, Erdgas- oder Elektroheizung ersetzt)
 Einzelanschluss
 
 Bis 500 kWth:
-CHF 4‘000 +
-CHF 20 pro kWth
+CHF 8‘000 +
+CHF 40 pro kWth1)
 Ab 500 kWth:
-CHF 9‘000 +
-CHF 10 pro kWth
+CHF 18‘000 +
+CHF 20 pro kWth2)
 
 Erstinstallation neues, wasserführendes
 Wärmeverteilsystem, z.B. beim Ersatz
@@ -849,13 +866,12 @@ von direkt-elektrischen Bodenheizungen
 CHF 1‘600 +
 CHF 40 pro kWth
 als Bonus
-Keine Doppelförderung mit
-autom. Holzfeuerung
+…3)
 
 Neubau/Erweiterung
 Wärmenetz und
 Neubau/Erweiterung
-Wärmeerzeugungsanlage1)
+Wärmeerzeugungsanlage4)
 (Falls die bezogene Wärme hauptsächlich
 aus erneuerbaren Energien oder Abwärme kommt und der Anschluss eine
 bestehende Öl-, Erdgas- oder Elektroheizung ersetzt)
@@ -875,12 +891,20 @@ Wärmeerzeugungsanlage
 CHF 130 pro
 MWh/Jahr
 ab CHF 100´000
-individuelle Förderung, keine
-Doppelförderung
-mit autom. Holzfeuerung
+individuelle Förderung
+
+…5)
 
 1)
+2)
+3)
+4)
+5)
 
+Fassung vom 15. September 2020.
+Fassung vom 15. September 2020.
+Aufgehoben am 15. September 2020.
 Tabelle angefügt am 17. September 2019.
+Aufgehoben am 15. September 2020.
 
 5
