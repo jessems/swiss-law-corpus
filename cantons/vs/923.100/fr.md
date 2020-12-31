@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.100"
 title: "Verordnung über die Fischerei"
 lang: "fr"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/923.100/versions/2478/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/923.100/versions/2741/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19070"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur l'exercice de la pêche \*
 
 (OcPê)
 
-du 19.11.2008 (état 01.01.2019)
+du 19.11.2008 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -213,7 +213,9 @@ ordonne:
   -  les rivières de plaine,
   -  les canaux,
   -  les gouilles;
-- b) \* le premier dimanche de juin pour les autres eaux soumises à la régale.
+- b) \* …
+- c) \* le troisième dimanche d'avril pour les eaux affermées, pour autant que cette spécification soit inscrite au contrat d'affermage individuel;
+- d) \* le premier dimanche de juin pour les autres eaux soumises à la régale.
 
 <sup>2</sup> La capture des appâts est autorisée une semaine avant les dates d'ouverture mentionnées au premier alinéa.
 
@@ -222,7 +224,7 @@ ordonne:
 <sup>1</sup> La fermeture de la pêche intervient comme il suit:
 
 - a) le premier dimanche d'octobre pour: toutes les rivières, y compris le haut Rhône et ses affluents en amont du pont de Massaboden;
-- b) le dernier dimanche de novembre: les lacs de montagne selon article 1 lettre c de l'arrêté quinquennal et les gouilles de la plaine du Rhône;
+- b) \* le dernier dimanche de novembre: les lacs de montagne selon article 4 de l'arrêté quinquennal et les gouilles de la plaine du Rhône;
 - c) le dernier dimanche d'octobre pour toutes les autres eaux soumises à la régale.
 
 ###### Art. 21 Jours de trêve
@@ -314,6 +316,10 @@ RCV RO/GS 2008 f 284 | d 294
 | 28.11.2018 | 01.01.2019 | Art. 19 al. 1, a) | modifié | RO/AGS 2018-074 |
 | 28.11.2018 | 01.01.2019 | Art. 19 al. 1, b) | modifié | RO/AGS 2018-074 |
 | 28.11.2018 | 01.01.2019 | Art. 21 al. 1 | modifié | RO/AGS 2018-074 |
+| 18.11.2020 | 01.01.2021 | Art. 19 al. 1, b) | abrogé | RO/AGS 2020-098 |
+| 18.11.2020 | 01.01.2021 | Art. 19 al. 1, c) | introduit | RO/AGS 2020-098 |
+| 18.11.2020 | 01.01.2021 | Art. 19 al. 1, d) | introduit | RO/AGS 2020-098 |
+| 18.11.2020 | 01.01.2021 | Art. 20 al. 1, b) | modifié | RO/AGS 2020-098 |
 
 # Tableau des modifications par disposition
 
@@ -369,6 +375,10 @@ RCV RO/GS 2008 f 284 | d 294
 | Art. 18 al. 3 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 19 al. 1, a) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 19 al. 1, b) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 19 al. 1, b) | 18.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-098 |
+| Art. 19 al. 1, c) | 18.11.2020 | 01.01.2021 | introduit | RO/AGS 2020-098 |
+| Art. 19 al. 1, d) | 18.11.2020 | 01.01.2021 | introduit | RO/AGS 2020-098 |
+| Art. 20 al. 1, b) | 18.11.2020 | 01.01.2021 | modifié | RO/AGS 2020-098 |
 | Art. 21 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 23 al. 1, d) | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
 | Art. 23 al. 1, e) | 27.11.2013 | 01.01.2014 | introduit | BO/Abl. 49/2013 |
