@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/88141/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/214238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Beitragsleistungen an die Schulgemeinden
 (Beitragsverordnung)
-vom 28. September 2010 (Stand 1. Januar 2020)
+vom 28. September 2010 (Stand 1. Januar 2021)
 
 1. Beiträge an den Besoldungsaufwand
 1.1. Besoldungspauschale
@@ -24,7 +24,7 @@ Durchschnittliche Lehrerbesoldung pro Lektion
 Lektion dient die gesamte Bruttolohnsumme des Kantons pro Stufe. Die entsprechende Besoldung wird durch das erteilte Pensum pro Stufe dividiert.
 2 Der Regierungsrat legt die durchschnittliche Lehrerbesoldung pro Lektion jährlich
 fest.
-3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 20.1 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. *
+3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19.9 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. *
 § 2
 Lektionenfaktor
 1 Zur Berechnung des Lektionenfaktors werden folgende Grössen verwendet:
@@ -57,8 +57,9 @@ Besoldung Schulleitung
 Beitragsverordnung
 
 Die anrechenbare Besoldung der Schulleitung pro Schülerin oder Schüler ergibt
-sich aus der Berechnung des Minimalpensums gemäss § 19 Absatz 1 der Verordnung des Regierungsrates über die Volksschule1).
-3 Die anrechenbare Besoldung der Schulleitung erhöht sich um den in § 1 Absatz 3
+sich aus der Berechnung des Minimalpensums gemäss § 19 Abs. 1 der Verordnung
+des Regierungsrates über die Volksschule1).
+3 Die anrechenbare Besoldung der Schulleitung erhöht sich um den in § 1 Abs. 3
 festgelegten Satz zur Deckung der Besoldungsnebenkosten. *
 2
 
@@ -70,7 +71,7 @@ Besoldungspauschale
 § 5
 Beitrag für Mehrklassen auf der Primarstufe und für die Basisstufe *
 1 Als zusätzlicher Beitrag für Schülerinnen und Schüler der Basisstufe oder auf der
-Primarstufe in Mehrklassen mit drei oder mehr Klassen wird 10 % der durchschnittlichen Lehrerbesoldung pro Lektion gemäss § 1 Absatz 3 angerechnet. *
+Primarstufe in Mehrklassen mit drei oder mehr Klassen wird 10 % der durchschnittlichen Lehrerbesoldung pro Lektion gemäss § 1 Abs. 3 angerechnet. *
 § 6
 Beitrag aufgrund der Grösse einer Sekundarschule
 1 Der zusätzliche Beitrag für Sekundarschulen wird auf der Basis des Lektionenfaktors mit folgenden zusätzlichen Lektionenfaktoren angerechnet:
@@ -85,7 +86,7 @@ Anzahl ausländische Schülerinnen und Schüler
 § 8
 Beitrag für gezielte Entlastungen
 1 Für die gezielte Entlastung von einzelnen Lehrpersonen wird den Schulgemeinden
-ein Beitrag in der Höhe von Fr. 30.– pro Schülerin oder Schüler angerechnet.
+ein Beitrag in der Höhe von Fr. 30 pro Schülerin oder Schüler angerechnet.
 
 1)
 
@@ -101,8 +102,8 @@ Beitragsverordnung
 § 9
 Gebäudeaufwand
 1 Der Gebäudeaufwand ergibt sich aus dem Betrag für die Abschreibung und Verzinsung sowie dem Gebäudeunterhalt.
-2 Das Departement legt zur Berechnung der Abschreibung und Verzinsung den Investitionswert pro Schülerin oder Schüler für eine durchschnittliche Schulgemeinde
-fest, welcher sich aus dem Sollraumprogramm ergibt.
+2 Der Investitionswert ergibt sich aus dem Richtraumprogramm. Das Departement
+legt ihn zur Berechnung der Abschreibung und Verzinsung pro Schülerin oder Schüler für eine durchschnittliche Schulgemeinde fest. *
 3 Die Abschreibungsdauer beträgt linear 33 Jahre. Der Zinssatz liegt bei 1.5 %. Der
 Gebäudeunterhalt wird mit 3 % des Investitionswertes in der Betriebspauschale berücksichtigt. *
 4 Das Departement erlässt eine Richtlinie über die Schulbauten.
@@ -113,9 +114,9 @@ Betriebspauschale
 2. * Primarschule:
 3. * Sekundarschule:
 
-Fr. 4 500.–;
-Fr. 6 700.–;
-Fr. 9 000.–.
+Fr. 4'500;
+Fr. 6'700;
+Fr. 9'000.
 
 3. Weitere Leistungen
 § 11
@@ -127,8 +128,8 @@ Sonderschulung.
 § 12
 Begabtenförderung
 1 Der Kanton richtet den anerkannten Schulen mit Begabtenförderung in Sport oder
-Tanz und Musik einen Koordinationsbeitrag von pauschal Fr. 8 000.– sowie
-Fr. 500.– pro anerkannte Schülerin oder anerkannten Schüler aus. *
+Tanz und Musik einen Koordinationsbeitrag von pauschal Fr. 8'000 sowie Fr. 500
+pro anerkannte Schülerin oder anerkannten Schüler aus. *
 § 13 *
 
 …
@@ -144,7 +145,7 @@ Integrationsklassen
 
 Der Kanton leistet für Mehrkosten, die mit der Führung der Integrationskurse im
 Rahmen des kantonalen Integrationsprogramms anfallen, eine jährliche Pauschale
-von Fr. 70 000.– pro Integrationsklasse. Das Departement schliesst mit den verantwortlichen Schulgemeinden Leistungsvereinbarungen ab.
+von Fr. 70'000 pro Integrationsklasse. Das Departement schliesst mit den verantwortlichen Schulgemeinden Leistungsvereinbarungen ab.
 1
 
 § 14
@@ -163,7 +164,7 @@ Anzahl Schülerinnen und Schüler
 Durchschnitt der Schülerbestände am 15. Februar und 15. September.
 2 Schülerinnen und Schüler, deren Wohn- oder tatsächlicher Aufenthaltsort sich ausserhalb des Kantons befindet, werden bei der Ermittlung der massgebenden Schülerzahl nicht angerechnet. Vorbehalten bleiben anderslautende Vereinbarungen in
 Staatsverträgen. Das Departement regelt die Anrechnung weiterer Sonderfälle. *
-3 Erfolgt durch die Schulaufsicht eine Umteilung im Rahmen von § 36 Absatz 2 des
+3 Erfolgt durch die Schulaufsicht eine Umteilung im Rahmen von § 36 Abs. 2 des
 Gesetzes über die Volksschule oder besucht eine Schülerin oder ein Schüler im Rahmen der Begabtenförderung eine andere Schule, werden die Schülerinnen und Schüler dieser Schulgemeinde angerechnet.
 § 17
 Rechnungsjahr
@@ -171,9 +172,8 @@ Rechnungsjahr
 Jahr.
 § 18
 Bekanntgabe der Daten und Säumnisfolgen
-1 Das Amt legt die zu erhebenden Daten, die Fristen und die Form der Bekanntgabe
-fest, welche zur Festlegung der Berechnungselemente notwendig sind. *
-
+1 Das Amt legt die zu erhebenden Daten, die Fristen
+und die Form der Bekanntgabe fest, welche zur Festlegung der Berechnungselemente notwendig sind. *
 1)
 
 4
@@ -185,45 +185,27 @@ Beitragsverordnung
 411.611
 
 Säumigen Schulgemeinden ist eine Nachfrist zur Einreichung der Daten zu gewähren mit dem Hinweis auf die Säumnisfolgen. *
-3 Nach unbenütztem Ablauf der Nachfrist verfällt bei beitragsberechtigten Schulgemeinden der Beitragsanspruch. Bei ausgleichszahlungspflichtigen Schulgemeinden
-legt das Amt die Ausgleichszahlung nach Ermessen fest.
+3 Nach unbenütztem Ablauf der Nachfrist verfällt für beitragsberechtigte Schulgemeinden der Beitragsanspruch. Für Schulgemeinden, die zur Zahlung eines Abschöpfungsbeitrages verpflichtet sind, legt das Amt den Abschöpfungsbeitrag nach
+Ermessen fest. *
 2
 
-§ 19
-Festlegung der Beiträge
-1 Die Höhe der Beiträge des Kantons sowie der Ausgleichszahlungen der Schulgemeinden werden von Amt festgelegt.
+§ 19 *
+
+…
+
 § 20
-Beitragszahlung und Ausgleichszahlung
-1 Die Beiträge werden mit deren rechtskräftigen Festsetzung ausbezahlt beziehungsweise den Schulgemeinden in Rechnung gestellt.
-2 Ende März und Ende Juli werden den beitragsberechtigten Schulgemeinden Teilzahlungen von je 40 % der zu erwartenden Kantonsbeiträge ausgerichtet. Die Restzahlung erfolgt Ende Oktober.
-3 Den zu Ausgleichszahlungen verpflichteten Schulgemeinden wird Ende Juli 70 %
-ihrer mutmasslichen Zahlung, Ende Oktober der Restbetrag in Rechnung gestellt.
+Festlegung der Beitragszahlungen *
+1 Die Höhe der Beiträge wird vom Amt zu Beginn des Jahres aufgrund der Daten des
+Vorjahres provisorisch festgelegt. Um die kantonalen Beiträge oder Abschöpfungsbeiträge einzelner Schulgemeinden zu klären, können auf Verlangen anfechtbare
+Zwischenentscheide gefällt werden. *
+2 Ende März und Ende Juli werden den voraussichtlich beitragsberechtigten Schulgemeinden Teilzahlungen von je 40 % der zu erwartenden Kantonsbeiträge ausgerichtet. *
+3 Ende Juli werden den voraussichtlich zur Zahlung eines Abschöpfungsbeitrages
+verpflichteten Schulgemeinden 80 % der mutmasslichen Zahlung in Rechnung gestellt. *
+4 Die Kantonsbeiträge und Abschöpfungsbeiträge werden vom Amt per Oktober
+durch Entscheid festgesetzt. Die entsprechenden Restbeträge werden den Schulgemeinden Ende Oktober ausbezahlt oder in Rechnung gestellt. *
 
 5. Übergangs- und Schlussbestimmungen
-§ 21 *
-
-…
-
-§ 21a *
-
-…
-
-§ 22 *
-
-…
-
-§ 23 *
-
-…
-
-§ 24
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die
-Kosten der Volksschule und des Kindergartens (Beitragsverordnung) vom
-6. Juli 2001 wird aufgehoben.
-§ 25
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
+§ 21–25 * …
 
 5
 
@@ -234,6 +216,7 @@ Beitragsverordnung
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 3
@@ -250,6 +233,7 @@ Erlass
 § 5 Abs. 1
 § 6 Abs. 1, 1.
 § 6 Abs. 1, 2.
+§ 9 Abs. 2
 § 9 Abs. 3
 § 9 Abs. 3
 § 10 Abs. 1, 1.
@@ -270,11 +254,11 @@ Erlass
 § 16 Abs. 2
 § 18 Abs. 1
 § 18 Abs. 2
-§ 21
-§ 21a
-§ 21a
-§ 22
-§ 23
+§ 18 Abs. 3
+§ 19
+§ 20
+§ 20 Abs. 1
+§ 20 Abs. 2
 
 6
 
@@ -283,6 +267,7 @@ Beschluss
 20.12.2011
 17.12.2013
 17.12.2019
+15.12.2020
 12.08.2014
 20.12.2011
 06.12.2016
@@ -296,6 +281,7 @@ Beschluss
 17.12.2019
 12.08.2014
 12.08.2014
+15.12.2020
 17.12.2013
 17.12.2019
 17.12.2013
@@ -316,17 +302,18 @@ Beschluss
 06.12.2016
 17.12.2013
 17.12.2013
-17.12.2013
-20.12.2011
-17.12.2013
-17.12.2013
-17.12.2013
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 
 Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2014
 01.01.2020
+01.01.2021
 01.01.2015
 01.01.2012
 01.01.2017
@@ -340,6 +327,7 @@ Inkrafttreten
 01.01.2020
 01.01.2015
 01.01.2015
+01.01.2021
 01.01.2014
 01.01.2020
 01.01.2014
@@ -360,14 +348,15 @@ Inkrafttreten
 01.01.2017
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -398,23 +387,25 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
 geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 aufgehoben
-aufgehoben
+Titel geändert
+geändert
+geändert
 
 Amtsblatt
 ABl. 39/2010
 51/2011
 51/2013
 51/2019
+51/2020
 33/2014
 51/2011
 49/2016
@@ -428,6 +419,7 @@ ABl. 39/2010
 51/2019
 33/2014
 33/2014
+51/2020
 51/2013
 51/2019
 51/2013
@@ -448,8 +440,69 @@ ABl. 39/2010
 49/2016
 51/2013
 51/2013
+51/2020
+51/2020
+51/2020
+51/2020
+51/2020
+
+411.611
+
+Beitragsverordnung
+
+Element
+§ 20 Abs. 3
+§ 20 Abs. 4
+§ 21
+§ 21a
+§ 21a
+§ 22
+§ 23
+§ 24
+§ 25
+
+Beschluss
+15.12.2020
+15.12.2020
+17.12.2013
+20.12.2011
+17.12.2013
+17.12.2013
+17.12.2013
+15.12.2020
+15.12.2020
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2014
+01.01.2012
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2021
+
+Änderung
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+Amtsblatt
+51/2020
+51/2020
 51/2013
 51/2011
 51/2013
 51/2013
 51/2013
+51/2020
+51/2020
+
+7
