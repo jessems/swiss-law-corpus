@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.611"
 title: "Ausführungsbestimmungen zur Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2016-03-15"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.611/versions/1054/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.611/versions/1670/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13878"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zur Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts
 
-vom 12.06.2012 (Stand 15.03.2016)
+(AB KESR)
+
+vom 12.06.2012 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -108,7 +110,7 @@ beschliesst:
 
 ###### Art. 6 Höhe der Entschädigung und des Spesenersatzes
 
-<sup>1</sup> Die Entschädigung der Beiständin oder des Beistandes für die Mandatsführung beträgt mindestens Fr. 350.–, jedoch höchstens Fr. 5 000.– pro Jahr.
+<sup>1</sup> Die Entschädigung der Beiständin oder des Beistandes für die Mandatsführung beträgt höchstens Fr. 5 000.– pro Jahr. \*
 
 <sup>2</sup> Ausnahmsweise kann eine höhere Entschädigung festgelegt werden, wenn sehr umfangreiche, komplexe oder spezielle Aufgaben übertragen wurden.
 
@@ -123,6 +125,12 @@ beschliesst:
 <sup>2</sup> Sind mit der Mandatsführung Aufgaben verbunden, die spezifische Fachkenntnisse voraussetzen und sich nicht mit den Aufgaben der Beiständin oder des Beistandes decken, kann die Entschädigung gemäss detaillierten Honorarnoten nach Ermessen festgesetzt werden. Soweit vorhanden sind die unteren Tarife des jeweiligen Berufsverbundes heranzuziehen.
 
 # 4. Schluss- und Übergangsbestimmungen
+
+###### Art. 7a \* Hinterlegung von Vorsorgeaufträgen
+
+<sup>1</sup> Personen mit Wohnsitz im Kanton Obwalden können ihre Vorsorgeaufträge bei der Kindes- und Erwachsenenschutzbehörde hinterlegen.
+
+<sup>2</sup> Bei einem Wohnsitzwechsel in einen anderen Kanton hat die hinterlegende Person den Vorsorgeauftrag bei der Kindes- und Erwachsenenschutzbehörde abzuholen und gegebenenfalls das Zivilstandsamt über den neuen Hinterlegungsort zu informieren.
 
 ###### Art. 8 Übergabe der Akten
 
@@ -150,7 +158,8 @@ Ursprüngliche Fundstelle: OGS 2012, 48
 
 geändert durch:
 
-- Nachtrag vom 2. Februar 2016, in Kraft seit 15. März 2016 (OGS 2016, 11)
+- Nachtrag vom 2. Februar 2016, in Kraft seit 15. März 2016 (OGS 2016, 11),
+- Nachtrag vom 7. Dezember 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 58)
 
 OGS 2012, 48
 
@@ -170,6 +179,8 @@ OGS 2012, 48
 | 02.02.2016 | 15.03.2016 | Art. 1 Abs. 2, k1. | eingefügt | OGS 2016, 11 |
 | 02.02.2016 | 15.03.2016 | Art. 1 Abs. 2, l. | geändert | OGS 2016, 11 |
 | 02.02.2016 | 15.03.2016 | Art. 1 Abs. 2, l1. | eingefügt | OGS 2016, 11 |
+| 07.12.2020 | 01.01.2021 | Art. 6 Abs. 1 | geändert | OGS 2020, 58 |
+| 07.12.2020 | 01.01.2021 | Art. 7a | eingefügt | OGS 2020, 58 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -187,6 +198,8 @@ OGS 2012, 48
 | Art. 1 Abs. 2, k1. | 02.02.2016 | 15.03.2016 | eingefügt | OGS 2016, 11 |
 | Art. 1 Abs. 2, l. | 02.02.2016 | 15.03.2016 | geändert | OGS 2016, 11 |
 | Art. 1 Abs. 2, l1. | 02.02.2016 | 15.03.2016 | eingefügt | OGS 2016, 11 |
+| Art. 6 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | OGS 2020, 58 |
+| Art. 7a | 07.12.2020 | 01.01.2021 | eingefügt | OGS 2020, 58 |
 
 [^1]: GDB 211.61
 [^2]: SR 210
