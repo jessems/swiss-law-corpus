@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/6362/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/6667/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les droits de mutation et les droits sur les gages immobiliers
 
 (LDMG)
 
-du 01.05.1996 (version entrée en vigueur le 01.04.2019)
+du 01.05.1996 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -46,19 +46,20 @@ Décrète:
 
 ###### Art. 3 Transferts immobiliers – En général
 
-<sup>1</sup> Sont considérés comme transferts immobiliers:
+<sup>1</sup> Sont considérées comme transferts immobiliers:
 
 - a) toute acquisition de la propriété juridique d'un immeuble, y compris la constitution de droits distincts et permanents immatriculés au registre foncier;
-- b) la constitution de droits d'usufruit ou d'habitation ainsi que la constitution et la cession de droits de superficie;
-- c) la constitution et la cession d'un droit d'exploitation de la substance d'un immeuble, notamment les mines, les carrières, les gravières, les tourbières.
+- b) la constitution de droits d'usufruit ou d'habitation ainsi que la constitution et la cession de droits de superficie et de droits d'usage de places de parc, de terrasses, de balcons et de locaux annexes;
+- c) …
 
 <sup>2</sup> Le renouvellement ou la prolongation de droits visés à l'alinéa 1 valent constitution.
 
 ###### Art. 4 Transferts immobiliers – Cas particuliers
 
-<sup>1</sup> Sont assimilées à des transferts immobiliers:
+<sup>1</sup> Sont assimilés à des transferts immobiliers:
 
 - a) l'acquisition résultant d'un changement des personnes au sein d'une communauté en main commune ou d'une modification des parts des personnes composant cette communauté, notamment à l'occasion d'un partage;
+- a1) l'exercice d'un droit préalablement acquis portant sur l'exploitation de la substance d'un immeuble, notamment les mines, les carrières, les gravières, les tourbières;
 - b) l'acquisition d'une construction consécutive à l'extinction ou au retour relatifs à un droit de superficie;
 - c) la cession du droit d'acquérir un immeuble ou une part d'immeuble ainsi que la renonciation à un tel droit;
 - d) la cession d'un droit de préemption lorsqu'elle est opérée à partir de la survenance du cas de préemption et la renonciation à un droit de préemption qualifié lorsqu'elle est opérée à partir d'une pareille survenance et en faveur d'un tiers;
@@ -96,13 +97,15 @@ Décrète:
 
 <sup>1</sup> Sont exonérés des droits de mutation:
 
-- a) les transferts immobiliers à des établissements ou corporations de droit public cantonal, ou à des groupements de telles corporations, dans la mesure où les immeubles sont affectés à un but d'éducation, d'instruction et de santé publiques ou d'aide et de prévoyance sociales;
+- a) les transferts immobiliers à des établissements ou corporations de droit public cantonal, ou à des groupements de telles corporations, dans la mesure où les immeubles sont directement et durablement affectés à un but d'éducation, d'instruction et de santé publiques ou d'aide et de prévoyance sociales;
+- a1) les transferts immobiliers aux communes, aux associations de communes, aux bourgeoisies et aux agglomérations, dans la mesure où les immeubles sont directement et durablement affectés à des fins publiques;
 - b) les transferts immobiliers aux corporations ecclésiastiques et aux personnes juridiques canoniques reconnues de droit public, dans la mesure où les immeubles sont directement et irrévocablement affectés à un but religieux, éducatif ou social;
 - c) les transferts immobiliers à des institutions privées, dans la mesure où les immeubles sont directement et irrévocablement affectés à un but d'utilité publique dans le domaine de l'instruction et de la santé publiques ou de l'aide et de la prévoyance sociales et aident ainsi les collectivités publiques du canton dans leurs tâches légalement prescrites;
 - d) les transferts immobiliers effectués à titre de dotation d'institutions de prévoyance professionnelle conformes à la législation spéciale, pour autant qu'ils portent sur des objets destinés à être affectés durablement et exclusivement à la prévoyance en faveur du personnel;
-- e) les transferts immobiliers en cas de restructuration au sens des articles 8 al. 3 et 24 al. 3 et 3<sup>quater</sup> de la loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes;
+- e) les transferts immobiliers en cas de restructuration au sens des articles 20 al. 1 et 103 al. 1 et 4 de la loi du 6 juin 2000 sur les impôts cantonaux directs; les droits de mutation sont prélevés en cas de réalisation des conditions d'un rappel d'impôt au sens des articles 20 al. 2 et 103 al. 3 et 5 de la loi du 6 juin 2000 sur les impôts cantonaux directs;
 - e<sup>bis</sup>) les transferts immobiliers au sens de l'article 4 let. e dans une société immobilière dont les immeubles représentent le principal actif, dans la mesure où la société les affecte en tout ou en partie à l'exploitation de son commerce ou de son industrie;
 - f) les transferts immobiliers entre parents en ligne directe ou entre époux;
+- f1) les transferts immobiliers tenant lieu de partage entre ex-époux, lorsqu'ils portent sur le logement familial occupé par l'un ou l'autre des ex-époux;
 - g) les transferts immobiliers dans la mesure où ces derniers éteignent une obligation d'entretien ou d'aliments fondée sur le droit de la famille ou une obligation d'indemnisation fondée sur le droit du divorce;
 - h) les transferts immobiliers tenant lieu de partage total ou partiel entre parents, ou consécutifs à de telles opérations, lorsqu'ils portent sur des objets provenant de ligne directe; ces transferts sont par ailleurs exonérés lorsqu'ils sont opérés entre ces parents et le conjoint survivant; ils sont également exonérés s'ils sont opérés entre ces parents et le conjoint divorcé lorsqu'ils portent sur des objets acquis sur la base d'un jugement de divorce;
 - i) la transformation d'une forme de propriété collective immobilière en une autre forme, sans que les personnes ni les parts changent;
@@ -164,6 +167,14 @@ Décrète:
 
 <sup>2</sup> Les taux nécessaires pour opérer la capitalisation sont fixés par le Conseil d'Etat.
 
+###### Art. 16a Transferts immobiliers – Cas particuliers d1) Exploitation de la substance d'un immeuble
+
+<sup>1</sup> Pour l'exploitation de la substance d'un immeuble, notamment les mines, les carrières, les gravières, les tourbières, la base de calcul est donnée par la prestation due pour l'acquisition du droit et par la prestation due pour l'exercice du droit.
+
+<sup>2</sup> Lorsque les prestations dues pour l'acquisition ou l'exercice du droit consistent en des prestations périodiques, les droits sont prélevés annuellement pour chaque période fiscale.
+
+<sup>3</sup> La période fiscale correspond à l'année civile ou, le cas échéant, à l'exercice commercial.
+
 ###### Art. 17 Transferts immobiliers – Cas particuliers e) Acte mixte
 
 <sup>1</sup> Si la valeur de la prestation de l'acquéreur est disproportionnée par rapport à la valeur de l'objet acquis, l'opération est assimilée à un transfert à titre onéreux dans sa totalité, à moins que les circonstances ne permettent de retenir qu'une telle différence de valeur correspond à l'intention d'effectuer une libéralité.
@@ -213,7 +224,11 @@ Décrète:
 - c) les Registres fonciers;
 - d) le service chargé de l'encaissement[^3].
 
-<sup>2</sup> Le Service cantonal des contributions communique sur demande les éléments nécessaires à l'application de la présente loi. Ces données peuvent être rendues accessibles au moyen d'une procédure d'appel électronique.
+<sup>2</sup> Le Service chargé des impôts directs[^4] communique sur demande les éléments nécessaires à l'application de la présente loi. Ces données peuvent être rendues accessibles au moyen d'une procédure d'appel électronique.
+
+<sup>3</sup> Le Service chargé des impôts directs communique d'office au Registre foncier compétent les cas de transfert d'actions ou de parts sociales au sens de l'article 4 al. 1 let. e qui sont parvenus à sa connaissance ainsi que les cas de rappel d'impôt au sens des articles 20 al. 2 et 103 al. 3 et 5 de la loi du 6 juin 2000 sur les impôts cantonaux directs.
+
+<sup>4</sup> La Direction chargée de l'aménagement du territoire et des constructions[^5] communique d'office au Registre foncier compétent les autorisations d'exploitation de la substance d'un immeuble qu'elle délivre.
 
 ###### Art. 25 Attributions – Conseil d'Etat
 
@@ -264,6 +279,8 @@ Décrète:
 <sup>1</sup> Dans le cas où une inscription au registre foncier n'est pas nécessaire, le débiteur des droits ou son représentant à l'acte est tenu d'annoncer au Registre foncier compétent l'opération soumise aux droits ou la réalisation de la condition fondant le prélèvement des droits dans les trente jours dès la passation de l'acte ou dès la réalisation de la condition. Si une autorisation est nécessaire, le délai est suspendu tant que dure la procédure, et l'annonce doit avoir lieu dans les trente jours suivant la réception de l'autorisation.
 
 <sup>2</sup> Les transferts d'actions ou de parts sociales au sens de l'article 4 let. e doivent être annoncés au Registre foncier dans les trente jours dès la première opération imposable, puis, le cas échéant, dans les trente jours à compter de chaque opération ultérieure.
+
+<sup>2a</sup> L'exercice du droit d'exploiter la substance d'un immeuble doit être annoncé au Registre foncier dans les trente jours. Lorsque la taxation est annuelle, le bénéficiaire du droit communique chaque année, dans les trois mois dès la fin de la période fiscale, les pièces nécessaires à la fixation de la base de calcul, tel le décompte des mètres cubes extraits.
 
 <sup>3</sup> La personne instrumentant l'opération est tenue d'informer le débiteur ou son représentant à l'acte de son obligation d'en faire l'annonce dans les délais.
 
@@ -469,6 +486,8 @@ Décrète:
 
 <sup>2</sup> Il se périme par dix ans à compter de ce jour, sous réserve d'un délai plus long du droit de sanctionner.
 
+<sup>3</sup> En matière d'exploitation de la substance d'un immeuble, le droit de procéder à la taxation annuelle se prescrit par cinq ans à compter de la fin de la période fiscale. La péremption est acquise dix ans après la fin de la période fiscale, sous réserve d'un délai plus long du droit de sanctionner.
+
 ###### Art. 61 Droits et centimes additionnels – Rappel
 
 <sup>1</sup> Le droit de procéder au rappel des droits et des centimes additionnels se périme par dix ans à compter du jour où la taxation est devenue définitive, sous réserve d'une délai plus long du droit de sanctionner.
@@ -501,9 +520,13 @@ Décrète:
 
 # 10 Dispositions transitoires et finales
 
-###### Art. 67 Droit transitoire
+###### Art. 67 Droit transitoire relatif à la modification du 8 octobre 2013
 
 <sup>1</sup> Les modifications introduites par la loi du 8 octobre 2013 s'appliquent aux actes donnant lieu au transfert conclus dès le 1<sup>er</sup> janvier 2014.
+
+###### Art. 67a Droit transitoire relatif à la modification du 16 octobre 2020
+
+<sup>1</sup> L'article 9 al. 1 let. a1, de même que les articles 16a, 30 al. 2a et 60 al. 3 s'appliquent aux opérations passées avant l'entrée en vigueur de la modification du 16 octobre 2020 de la présente loi et ne faisant pas l'objet d'une taxation entrée en force.
 
 ###### Art. 68 Modifications – Loi sur les droits d'enregistrement
 
@@ -569,7 +592,7 @@ Décrète:
 
 ###### Art. 78 Entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^4]
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^6]
 
 **Approbation**
 
@@ -628,26 +651,56 @@ BL/AGS 1996 f 185 / d 187
 | 15.12.2015 | Art. 37 | modifié | 01.01.2016 | 2015_147 |
 | 15.12.2015 | Art. 46 | modifié | 01.01.2016 | 2015_147 |
 | 02.04.2019 | Art. 9 al. 1, l) | modifié | 01.04.2019 | 2019_023 |
+| 16.10.2020 | Art. 3 al. 1 | modifié | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 3 al. 1, b) | modifié | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 3 al. 1, c) | abrogé | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 4 al. 1 | modifié | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 4 al. 1, a1) | introduit | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 9 al. 1, a) | modifié | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 9 al. 1, a1) | introduit | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 9 al. 1, e) | modifié | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 9 al. 1, f1) | introduit | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 16a | introduit | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 24 al. 2 | modifié | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 24 al. 3 | introduit | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 24 al. 4 | introduit | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 30 al. 2a | introduit | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 60 al. 3 | introduit | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 67 | titre modifié | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 67a | introduit | 01.01.2021 | 2020_141 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 01.05.1996 | 01.01.1997 | BL/AGS 1996 f 185 / d 187 |
+| Art. 3 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 3 al. 1, b) | modifié | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 3 al. 1, c) | abrogé | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 4 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 4 al. 1, a1) | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 9 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 9 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 9 | modifié | 09.10.2008 | 01.01.2009 | 2008_120 |
+| Art. 9 al. 1, a) | modifié | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 9 al. 1, a1) | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 9 al. 1, e) | modifié | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 9 al. 1, f1) | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 9 al. 1, l) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 11 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 12 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 12 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 14 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 15 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
+| Art. 16a | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 24 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 24 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
+| Art. 24 al. 2 | modifié | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 24 al. 3 | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 24 al. 4 | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 26 | modifié | 09.10.2008 | 01.01.2009 | 2008_120 |
 | Art. 27 | modifié | 05.11.2003 | 01.01.2003 | 2003_156 |
 | Art. 28 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -656,6 +709,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 29 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 29 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 30 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 30 al. 2a | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 32 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 32 | modifié | 09.10.2008 | 01.01.2009 | 2008_120 |
 | Art. 33 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
@@ -677,11 +731,16 @@ BL/AGS 1996 f 185 / d 187
 | Art. 50 | abrogé | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 58 | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 59 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 60 al. 3 | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 63 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 64 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 67 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
+| Art. 67 | titre modifié | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 67a | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 
 [^1]: Actuellement: Service de l'agriculture.
 [^2]: Actuellement: Direction des finances.
 [^3]: Actuellement: Service financier cantonal.
-[^4]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1997 (ACE 10.09.1996).
+[^4]: Actuellement: Service cantonal des contributions.
+[^5]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
+[^6]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1997 (ACE 10.09.1996).
