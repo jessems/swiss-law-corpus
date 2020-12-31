@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "494.300"
 title: "Kulturfördergesetz"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.lexfind.ch/tolv/186560/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4707"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kulturfördergesetz
 494.300
 
 Kulturfördergesetz
-Vom 21. Oktober 2009 (Stand 26. Januar 2014)
+Vom 21. Oktober 2009 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 09.0218.01 vom 17. März 2009 so wie in den Bericht der Bildungs- und Kulturkommission Nr. 09.0218.02 vom 11. Juni 2009, gestützt
 auf § 35 Abs. 1 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1),
@@ -41,7 +41,9 @@ Vorbehalten bleiben:
 
 Leitlinien und Rahmenbedingungen
 
-Der Kanton fördert ein vielfältiges und qualitativ hochwertiges Kulturschaffen und Kulturangebot.
+Der Kanton fördert ein vielfältiges und qualitativ hochwertiges Kulturschaffen und Kulturangebot. Er
+fördert inklusive Angebote. 7)
+2
 Er setzt sich für gute Rahmenbedingungen für das Kulturschaffen und Kulturangebot ein.
 3
 Er setzt sich für die Verbesserung der sozialen Sicherheit der Kulturschaffenden ein.
@@ -53,9 +55,8 @@ Er garantiert die Freiheit der Kunst.
 6
 Er zeigt sich offen gegenüber neuen kulturellen Ausdrucksformen.
 7
-Er setzt sich insbesondere für die Förderung der Jugendkultur und entsprechende Rahmenbedingungen ein. 7)
+Er setzt sich insbesondere für die Förderung der Jugendkultur und entsprechende Rahmenbedingungen ein. 8)
 1
-2
 
 § 3
 
@@ -75,6 +76,7 @@ Er strebt die Zusammenarbeit mit Privaten an, die im Leitbild definiert ist.
 5)
 6)
 7)
+8)
 
 SG 111.100.
 SG 153.600.
@@ -82,6 +84,7 @@ SG 451.100.
 SG 440.400.
 SG 497.100.
 Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien vom 9. 6. 2010 (SG 569.100).
+Fassung vom 18. September 2019, in Kraft seit 1. Januar 2021 (KB 19.10.2019)
 § 2 Abs. 7 beigefügt durch GRB vom 10. 4. 2013 (wirksam seit 8. 6. 2013; Geschäftsnr. 11.1570).
 
 1
@@ -97,12 +100,15 @@ Kapitel 2: Instrumente und Bereiche der Kulturförderung
 Instrumente der Kulturförderung
 
 Der Kanton fördert die Kultur insbesondere durch folgende Mittel und Massnahmen:
-a) 8) er gewährt Finanzhilfen;
-b) er schliesst Verträge;
+a) 9)
+er gewährt Finanzhilfen;
+b)
+er schliesst Verträge;
 c)
-er trifft die erforderlichen Massnahmen im Bereich der Infrastruktur und der Vermittlung und
-berät Kulturschaffende;
-d) er setzt weitere zur Förderung geeignete Mittel ein.
+er trifft die erforderlichen Massnahmen im Bereich der Infrastruktur und der Vermittlung
+und berät Kulturschaffende;
+d)
+er setzt weitere zur Förderung geeignete Mittel ein.
 
 Er zeichnet Personen oder Institutionen aus, die sich um die Kultur besonders verdient gemacht ha ben.
 2
@@ -125,7 +131,7 @@ Der Kanton fördert die Kulturvermittlung und den Zugang zur Kultur.
 Er unterstützt Dritte, insbesondere auch Bildungsinstitutionen, bei der Kulturvermittlung und bei der
 Förderung des Zugangs zur Kultur.
 3
-Er unterstützt insbesondere junge Menschen im Rahmen der Kulturvermittlung und durch die Förderung ihres Zugangs zur Kultur. 9)
+Er unterstützt insbesondere junge Menschen im Rahmen der Kulturvermittlung und durch die Förderung ihres Zugangs zur Kultur. 10)
 1
 2
 
@@ -165,18 +171,21 @@ Es kann Vergabeentscheide an Fachkommissionen delegieren und beratende Organe ei
 § 10
 1
 
-8)
-9)
-
 Fachbehörde
 
 Die Fachbehörde vollzieht das Kulturfördergesetz und hat insbesondere folgende Aufgaben:
 a)
 Sie führt die ihr zugeordneten Dienststellen;
-b) sie ist die Anlaufstelle des Kantons für alle Fragen der Kulturförderung;
+b)
+sie ist die Anlaufstelle des Kantons für alle Fragen der Kulturförderung;
 c)
 sie bearbeitet Fördergesuche;
-d) sie veröffentlicht jährlich einen Tätigkeitsbericht;
+d)
+sie veröffentlicht jährlich einen Tätigkeitsbericht;
+
+9)
+10)
+
 § 4 Abs. 1 lit. a in der Fassung von § 23 Ziff. 5 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
 § 6 Abs. 3 beigefügt durch GRB vom 10. 4. 2013 (wirksam seit 8. 6. 2013; Geschäftsnr. 11.1570).
 
@@ -208,10 +217,10 @@ Dieses Gesetz gewährt keinen Rechtsanspruch auf staatliche Leistungen.
 
 Publikation und Wirksamkeit
 
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 10)
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 11)
 1
 
-10)
+11)
 
 Wirksam seit 1. 1. 2010.
 
