@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.1"
 title: "Dekret zum Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/195142/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2992"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Dekret
 zum Gesetz über die Organisation der Gerichte *
 (Gerichtsorganisationsdekret, GOD)
-Vom 22. Februar 2001 (Stand 1. Januar 2019)
+Vom 22. Februar 2001 (Stand 1. Januar 2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 4 Abs. 3, § 9 Abs. 4, § 31 Abs. 5 und § 56 des Gerichtsorganisationsgesetzes vom 22. Februar 20011), *
@@ -70,7 +70,7 @@ Die Abteilung Zivilrecht besteht aus 2 Präsidien mit einem Gesamtpensum
 von 130 % und insgesamt 2 Richterinnen und Richtern. *
 2bis
 Die Abteilung Strafrecht besteht aus 2 Präsidien mit einem Gesamtpensum
-von 170 % und insgesamt 6 Richterinnen und Richtern. *
+von 200 % und insgesamt 6 Richterinnen und Richtern. *
 3
 Die Abteilung Sozialversicherungsrecht besteht aus 2 Präsidien mit einem
 Gesamtpensum von 130 % und 6 Richterinnen und Richtern. *
@@ -623,6 +623,26 @@ Inhalt geändert
 
 GS 2018.069
 
+11.03.2021
+
+01.01.2021
+
+§ 2 Abs. 2bis
+
+geändert
+
+GS 2021.026
+
+11.03.2021
+
+01.01.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0216
@@ -771,6 +791,16 @@ GS 2014.116
 geändert
 
 GS 38.267
+
+§ 2 Abs. 2bis
+
+11.03.2021
+
+01.01.2021
+
+geändert
+
+GS 2021.026
 
 § 2 Abs. 3
 
@@ -1012,16 +1042,6 @@ eingefügt
 
 GS 37.102
 
-Anhang 1
-
-04.09.2014
-
-01.01.2015
-
-Inhalt geändert
-
-GS 2014.090
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0216
@@ -1038,6 +1058,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+Anhang 1
+
+04.09.2014
+
+01.01.2015
+
+Inhalt geändert
+
+GS 2014.090
 
 Anhang 1
 
@@ -1059,14 +1089,23 @@ Inhalt geändert
 
 GS 2018.069
 
+Anhang 1
+
+11.03.2021
+
+01.01.2021
+
+Inhalt geändert
+
+GS 2021.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0216
 
 Erlasstitel
 
-Dekret zum Gesetz über die Organisation der Gerichte
-(Gerichtsorganisationsdekret, GOD)
+Dekret zum Gesetz über die Organisation der Gerichte (Gerichtsorganisationsdekret, GOD)
 
 SGS-Nr.
 
@@ -1076,125 +1115,107 @@ GS-Nr.
 
 34.0216
 
-Erlassdatum 22. Februar 2001 (Traktandum 3; Landratsgeschäft 2000/090)
+Erlassdatum 22.02.2001 (2000/090, Weiterführung der Gerichtsreform)
 In Kraft seit
 
-1. April 2002
+01.04.2002
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+11.03.2021
+
+2021.026
+
+01.01.2021 2020/614, Erhöhung Gesamtpensum
+Strafrecht Kantonsgericht auf 200 %
 
 17.05.2018
 
 2018.069
 
-01.01.2019
-
-LRV 2017-115
+01.01.2019 2017/115, Teilrevision des Gerichtsorganisations- und Prozessrechts
 
 11.12.2014
 
 2014.116
 
-01.01.2015
-
-LRV 2014-372
+01.01.2015 2014/372, Reduktion nebenamtliche RichterInnen Kantonsgericht
 
 04.09.2014
 
 2014.090
 
-01.01.2015
-
-LRV 2010-295
+01.01.2015 2010/295, Anpassung Pensum Kantonsgerichtspräsidium
 
 17.10.2013
 
 38.267
 
-01.04.2014
-
-LRV 2013-120
+01.04.2014 2013/120, Erhöhung Pensum Präsidium Zivilrecht, Reduktion nebenamtliche Richter etc.
 
 21.06.2012
 
 37.1054a
 
-01.01.2013
-
-LRV 2012-014
+01.01.2013 2012/014, Teilrevision GOG/GOD
 
 22.03.2012
 
 38.42
 
-01.04.2014
-
-wg. Entlastungspaket
+01.04.2014 2011/296, Entlastungspaket 12/15
 
 23.09.2010
 
 37.256
 
-01.01.2011
-
-mit EG ZPO
-
-12.03.2009
-
-37.85
-
-01.01.2011
-
-mit EG StPO; u.a. Erlasstitel geändert
+01.01.2011 2010/114, EG ZPO
 
 12.11.2009
 
 36.1233
 
-01.04.2010
+01.04.2010 2009/219, Anpassung der Präsidialpensen
 
-Änderung von § 4 Abs. 1 tritt am
-1.1.2011 in Kraft
+Abt.
 
+01.01.2011
 12.03.2009
+08.05.2008
 
 36.1043
 
-12.03.2009
+12.03.2009 2008/148, EG StPO und Verfassungsänderung
 
-Traktandum 5
+37.103
 
-08.05.2008
+01.01.2011
 
 36.654
 
+08.05.2008 2008/034, Anpassung der Präsidialpensen und
 01.01.2009
 
-08.05.2008
-
-36.654
-
-08.05.2008
-
+Wahl von 2 a.o. RichterInnen am Kantonsgericht
 22.09.2005
 
 35.663
 
-01.04.2006
+01.04.2006 2005/203, Anpassung der Präsidialpensen und
+der Zahl der nebenamtlichen Gerichtsmitglieder
 
 08.12.2004
 
 35.374
 
-01.01.2005
+01.01.2005 2004/255, Befristete Weiterführung a.o. Strafgerichtspräsidium mit 100-%-Pensum bis
+31.03.2006
