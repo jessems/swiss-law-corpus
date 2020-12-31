@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/3152/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/3154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 10.03.1976 (Stand 01.01.2020)
+vom 10.03.1976 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -847,7 +847,7 @@ beschliesst:
 
 <sup>1</sup> Die Vermögenssteuer beträgt:
 
-| Klassen | Steuersatz in Prozent | Steuer |
+| Klassen | Steuersatz in Promille | Steuer |
 |---|---|---|
 | 1'000 bis 10'000 | 1.0 | 10 |
 | 11'000 bis 20'000 | 1.2 | 24 |
@@ -1369,154 +1369,265 @@ Die Steuer beträgt mindestens 200 Franken.
 
 ### 1.3.1 Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt in der Schweiz
 
-###### Art. 108 Der Quellensteuer unterworfene Personen
+###### Art. 108 Der Quellensteuer unterworfene Arbeitnehmer \*
 
-<sup>1</sup> Ausländische Arbeitnehmer und Arbeitnehmerinnen, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, werden für ihr Einkommen aus unselbständiger Erwerbstätigkeit einem Steuerabzug an der Quelle unterworfen. \*
+<sup>1</sup> Arbeitnehmer ohne Niederlassungsbewilligung, die im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihr Einkommen aus unselbstständiger Erwerbstätigkeit einer Quellensteuer. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach Artikel 33a unterstehen. \*
 
-<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt. \*
+<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, unterliegen nicht der Quellensteuer, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt. \*
 
-<sup>3</sup> Die Quellensteuer wird von den Bruttoeinkünften berechnet und erstreckt sich auf alle Einkünfte aus unselbständiger Erwerbstätigkeit, einschliesslich Nebeneinkünfte, geldwerte Vorteile aus Mitarbeiterbeteiligungen und Naturalleistungen sowie auf die Ersatzeinkünfte. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Steuerbar sind alle Einkünfte aus Arbeitsverhältnis, mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen (insbesondere Kinder- und Familienzulagen), Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen und andere geldwerte Vorteile sowie die Ersatzeinkünfte wie Taggelder aus Kranken- und Unfallversicherung und Arbeitslosenversicherung. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet. \*
+<sup>5</sup> … \*
 
-<sup>6</sup> Die kantonale Steuerverwaltung bestimmt die Höhe des Steuerabzuges entsprechend den für die Einkommenssteuer natürlicher Personen geltenden Steuersätzen der direkten Bundessteuer, der Kantons- und Gemeindesteuer. Die Gemeindesteuer wird zu einer durchschnittlichen Indexierung und einem durchschnittlichen Koeffizienten berechnet. \*
+<sup>6</sup> … \*
 
-<sup>7</sup> Bei der Festsetzung der Steuertarife werden Pauschalen für Berufskosten (Art. 22) und Versicherungsprämien (Art. 29 Abs. 1 Bst. d, e und g) sowie Abzüge für Familienlasten (Art. 31 Abs. 1 Bst. b und c und Art. 32) und der Abzug bei Erwerbstätigkeit beider Ehegatten (Art. 29 Abs. 2) berücksichtigt. \*
+<sup>7</sup> … \*
 
-<sup>8</sup> Die der Quellensteuer unterliegenden Personen werden für Vermögen und Einkommen, die dem Steuerabzug an der Quelle nicht unterworfen sind, im ordentlichen Verfahren veranlagt. Für den Steuersatz ist das gesamte Einkommen und Vermögen zu berücksichtigen. \*
+<sup>8</sup> … \*
 
-<sup>9</sup> Übersteigt das jährliche der Quellensteuer unterliegende Bruttoeinkommen des Steuerpflichtigen oder seines im gemeinsamen Haushalt lebenden Ehegatten einen durch das Finanzdepartement festgesetzten Betrag, wird nachträglich eine ordentliche Veranlagung durchgeführt. Die an der Quelle abgezogene Steuer wird dabei angerechnet. \*
+<sup>9</sup> … \*
 
-### 1.3.2 Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+### 1.3.2 Besteuerungsgrundsätze \*
 
-###### Art. 108a \* Pflichten des Schuldners
+###### Art. 108a \* Steuerbare Leistungen \*
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung (Art. 108 und 108b ff.) haftet für die Entrichtung der Quellensteuer. Er ist verpflichtet: \*
+<sup>1</sup> Die Quellensteuer wird von den Bruttoeinkünften berechnet. \*
 
-- a) bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen, insbesondere Naturalleistungen und Trinkgeldern, die geschuldete Steuer vom Arbeitnehmer einzufordern;
-- b) dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung des Steuerabzugs auszustellen;
-- c) die Steuern periodisch der zuständigen Steuerbehörde abzuliefern, mit ihr hierüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren;
-- d) die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; der Arbeitgeber schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
-<sup>2</sup> Der Steuerabzug ist auch dann vorzunehmen, wenn der Arbeitnehmer in einem anderen Kanton Wohnsitz oder Aufenthalt hat.
+<sup>2</sup> Steuerbar sind: \*
 
-<sup>3</sup> Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer.
+- a) \* die Einkommen aus unselbstständiger Erwerbstätigkeit nach Artikel 108 Absatz 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach Artikel 13 Absatz 1;
+- b) \* die Ersatzeinkünfte, und
+- c) \* die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG).
 
-<sup>4</sup> Der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von zwei Prozent der bezahlten Steuern. \*
+<sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet. \*
 
-###### Art. 108b \* Ausländische Arbeitnehmer und Arbeitnehmerinnen
+<sup>4</sup> Die in Artikel 32 Absatz 6 vorgesehene Mindeststeuer wird an der Quelle erhoben. \*
 
-<sup>1</sup> Arbeitnehmer und Arbeitnehmerinnen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die im Kanton für kurze Dauer oder als Grenzgänger oder Wochenaufenthalter in unselbständiger Stellung erwerbstätig sind, entrichten für ihr Erwerbseinkommen die Quellensteuer nach Artikel 108.
+###### Art. 108b \* Quellensteuerabzug \*
 
-###### Art. 108c \* Künstler und Sportler
+<sup>1</sup> Die kantonale Steuerverwaltung bestimmt die Höhe des Steuerabzuges entsprechend den für die Einkommenssteuer geltenden Steuersätzen der direkten Bundessteuer, der Kantons- und Gemeindesteuer. Die Gemeindesteuer wird mit einer durchschnittlichen Indexierung und einem durchschnittlichen Koeffizienten berechnet. Die kantonale Steuerverwaltung berechnet auf diese Weise die Höhe des Quellensteuerabzugs. \*
 
-<sup>1</sup> Im Ausland wohnhafte Künstler, wie Bühnen-, Film-, Rundfunk- oder Fernsehkünstler, Musiker und Artisten, sowie Sportler und Referenten sind für Einkünfte aus ihrer im Kanton ausgeübten persönlichen Tätigkeit und für weitere damit verbundene Entschädigungen steuerpflichtig. Dies gilt auch für Einkünfte und Entschädigungen, die nicht dem Künstler oder Referenten selber, sondern einem Dritten zufliessen, der seine Tätigkeit organisiert hat.
+<sup>2</sup> Der Quellensteuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, die beide erwerbstätig sind, trägt ihrem Gesamteinkommen Rechnung. \*
 
-<sup>2</sup> Die Steuer beträgt:
+<sup>3</sup> Berufskosten, Versicherungsprämien sowie der Abzug für Familienlasten und der Abzug bei Erwerbstätigkeit beider Ehegatten werden pauschal berücksichtigt. Die kantonale Steuerverwaltung veröffentlicht die einzelnen Pauschalen. \*
 
-- a) 4 Prozent für den Kanton und 4 Prozent für die Gemeinde bei Tageseinkünften bis Franken 200;
-- b) 6 Prozent für den Kanton und 6 Prozent für die Gemeinde bei Tageseinkünften von Franken 201 bis Franken 1000;
-- c) 8 Prozent für den Kanton und 8 Prozent für die Gemeinde bei Tageseinkünften von Franken 1001 bis Franken 3000;
-- d) 10 Prozent für den Kanton und 10 Prozent für die Gemeinde bei Tageseinkünften über Franken 3001.
+<sup>4</sup> Die Eidgenössische Steuerverwaltung (ESTV) legt zusammen mit den Kantonen einheitlich fest, wie insbesondere der 13. Monatslohn, Gratifikationen, unregelmässige Beschäftigung, Stundenlöhne, Teilzeit- oder Nebenerwerb sowie Leistungen nach Artikel 18 Absatz 3 AHVG und welche satzbestimmenden Elemente zu berücksichtigen sind. Die ESTV regelt zusammen mit den Kantonen weiter wie bei Tarifwechsel, rückwirkenden Gehaltsanpassungen und -korrekturen sowie Leistungen vor Beginn und nach Beendigung der Anstellung zu verfahren ist. \*
 
-Das Finanzdepartement überprüft periodisch diese Beträge unter Berücksichtigung der Entwicklung der Lebenshaltungskosten.
+###### Art. 108c \* Obligatorische nachträgliche ordentliche Veranlagung \*
 
-<sup>3</sup> Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten.
+<sup>1</sup> Personen, die nach Artikel 108 Absatz 1 der Quellensteuer unterliegen, werden nachträglich im ordentlichen Verfahren veranlagt, wenn: \*
 
-<sup>4</sup> Der mit der Organisation der Darbietung im Kanton beauftragte Veranstalter ist für die Steuer solidarisch haftbar. \*
+- a) \* ihr Bruttoeinkommen in einem Steuerjahr einen bestimmten Betrag erreicht oder übersteigt, oder
+- b) \* sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer unterliegen.
 
-###### Art. 108d \* Verwaltungsräte
+<sup>2</sup> Das Eidgenössische Finanzdepartement legt den Betrag nach Absatz 1 Buchstabe a in Zusammenarbeit mit den Kantonen fest. \*
 
-<sup>1</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit Sitz oder tatsächlicher Verwaltung im Kanton sind für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig. \*
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
-<sup>2</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von ausländischen Unternehmungen, welche im Kanton Betriebsstätten unterhalten, sind für die ihnen zu Lasten dieser Betriebsstätten ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig. \*
+<sup>3</sup> Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer Person nach Absatz 1 in rechtlich und tatsächlich ungetrennter Ehe lebt. \*
+
+<sup>4</sup> Personen mit Vermögen und Einkünften nach Absatz 1 Buchstabe b müssen das Formular für die Steuererklärung bis am 31. März des auf das Steuerjahr folgenden Jahres bei der zuständigen Behörde verlangen. \*
+
+<sup>5</sup> Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht. \*
+
+<sup>6</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet. \*
+
+###### Art. 108d \* Nachträgliche ordentliche Veranlagung auf Antrag \*
+
+<sup>1</sup> Personen, die nach Artikel 108 Absatz 1 der Quellensteuer unterliegen und keine der Voraussetzungen nach Artikel 108c Absatz 1 erfüllen, werden auf Antrag hin nachträglich im ordentlichen Verfahren veranlagt. \*
+
+<sup>2</sup> Der Antrag erstreckt sich auch auf den Ehegatten, der mit dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt. \*
+
+<sup>3</sup> Er muss bis am 31. März des auf das Steuerjahr folgenden Jahres eingereicht werden. Für Personen, die die Schweiz verlassen, endet die Frist für die Einreichung des Antrags zum Zeitpunkt der Abmeldung. \*
+
+<sup>4</sup> Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden direkten Bundessteuer, Kantons- und Gemeindesteuer auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt. \*
+
+<sup>5</sup> Artikel 108c Absätze 5 und 6 ist anwendbar. \*
+
+###### Art. 108e \* Pflichten des Schuldners der steuerbaren Leistung \*
+
+<sup>1</sup> Der Schuldner der steuerbaren Leistung ist verpflichtet: \*
+
+- a) \* bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer vom Arbeitnehmer einzufordern;
+- b) \* dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den Steuerabzug auszustellen;
+- c) \* die Steuern periodisch der zuständigen Steuerbehörde abzuliefern, mit ihr hierüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle erforderlichen Unterlagen zu gewähren.
+
+<sup>2</sup> Der Steuerabzug ist auch dann vorzunehmen, wenn der Arbeitnehmer in einem andern Kanton Wohnsitz oder Aufenthalt hat. \*
+
+<sup>3</sup> Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer. \*
+
+<sup>4</sup> Der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von 2 Prozent des gesamten Quellensteuerbetrags. Für Kapitalleistungen beträgt die Bezugsprovision 1 Prozent des gesamten Quellensteuerbetrags, jedoch höchstens 50 Franken pro Kapitalleistung für die Quellensteuer von Bund, Kanton und Gemeinde. Die Bezugsprovision wird auf 1 Prozent herabgesetzt, falls der Schuldner der steuerbaren Leistung die Abrechnungen in Papierform einreicht. Die zuständige Steuerbehörde kann die Bezugsprovision streichen, wenn der Schuldner der steuerbaren Leistung Verfahrenspflichten verletzt. \*
+
+###### Art. 108f \* …
+
+###### Art. 108g \* …
+
+###### Art. 108h \* …
+
+###### Art. 108i \* …
+
+###### Art. 108j \* …
+
+### 1.3.3 Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sowie juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz \*
+
+###### Art. 109 \* Der Quellensteuer unterworfene Arbeitnehmer \*
+
+<sup>1</sup> Im Ausland wohnhafte Grenzgänger, Wochenaufenthalter und Kurzaufenthalter unterliegen für ihr in der Schweiz erzieltes Einkommen aus unselbstständiger Erwerbstätigkeit der Quellensteuer nach den Artikeln 108a und 108b. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach Artikel 33a unterstehen. \*
+
+<sup>2</sup> Ebenfalls der Quellensteuer nach den Artikeln 108a und 108b unterliegen im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte in der Schweiz erhalten; davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffes. \*
+
+###### Art. 109a \* Künstler, Sportler und Referenten
+
+<sup>1</sup> Im Ausland wohnhafte Künstler, wie Bühnen-, Film-, Rundfunk- oder Fernsehkünstler, Musiker und Artisten sowie Sportler und Referenten sind für Einkünfte aus ihrer in der Schweiz ausgeübten persönlichen Tätigkeit und für weitere damit verbundene Entschädigungen steuerpflichtig. Dies gilt auch für Einkünfte und Entschädigungen, die nicht dem Künstler, Sportler oder Referenten selbst, sondern einem Dritten zufliessen, der seine Tätigkeit organisiert hat.
+
+<sup>2</sup> Der Steuersatz beträgt:
+
+- a) 4 Prozent für den Kanton und 4 Prozent für die Gemeinde bei Tageseinkünften bis 200 Franken;
+- b) 6 Prozent für den Kanton und 6 Prozent für die Gemeinde bei Tageseinkünften von 201 bis 1'000 Franken;
+- c) 8 Prozent für den Kanton und 8 Prozent für die Gemeinde bei Tageseinkünften von 1'001 bis 3'000 Franken;
+- d) 10 Prozent für den Kanton und 10 Prozent für die Gemeinde bei Tageseinkünften über 3'001 Franken.
+
+Das Departement, dem die Finanzen zugeteilt sind, überprüft periodisch diese Beträge unter Berücksichtigung der Entwicklung der Lebenshaltungskosten.
+
+<sup>3</sup> Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten. Diese betragen:
+
+- a) 50 Prozent der Bruttoeinkünfte bei Künstlern;
+- b) 20 Prozent der Bruttoeinkünfte bei Sportlern sowie Referenten.
+
+<sup>4</sup> Der mit der Organisation der Darbietung im Kanton beauftragte Veranstalter ist für die Steuer solidarisch haftbar.
+
+###### Art. 109b \* Verwaltungsräte
+
+<sup>1</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit Sitz oder tatsächlicher Verwaltung in der Schweiz sind für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig. Dies gilt auch, wenn diese Vergütungen einem Dritten zufliessen.
+
+<sup>2</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von ausländischen Unternehmungen, die im Kanton Betriebsstätten unterhalten, sind für die ihnen zu Lasten dieser Betriebsstätten ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig.
 
 <sup>3</sup> Die Steuer beträgt 10 Prozent der Bruttoeinkünfte für den Kanton und 10 Prozent für die Gemeinde.
 
-###### Art. 108e \* Hypothekargläubiger
+###### Art. 109c \* Hypothekargläubiger
 
 <sup>1</sup> Im Ausland wohnhafte Gläubiger oder Nutzniesser von Forderungen, die durch Grund- oder Faustpfand auf Grundstücken im Kanton gesichert sind, sind für die ihnen ausgerichteten Zinsen steuerpflichtig.
 
-<sup>2</sup> Die Steuer beträgt 7.5 Prozent der Bruttoeinkünfte für den Kanton und 7.5 Prozent für die Gemeinde.
+<sup>2</sup> Die Steuer beträgt 7,5 Prozent der Bruttoeinkünfte für den Kanton und 7,5 Prozent für die Gemeinde.
 
-###### Art. 108f \* Rentner
+###### Art. 109d \* Empfänger von Vorsorgeleistungen aus öffentlich-rechtlichem Arbeitsverhältnis
 
-<sup>1</sup> Im Ausland wohnhafte Rentner, die aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber oder einer Vorsorgekasse mit Sitz im Kanton Pensionen, Ruhegehälter oder andere Vergütungen erhalten, sind für diese Leistungen steuerpflichtig. \*
+<sup>1</sup> Im Ausland wohnhafte Empfänger von Pensionen, Ruhegehältern oder anderen Vergütungen, die sie aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz im Kanton Wallis erhalten, sind für diese Leistungen steuerpflichtig. Kapitalleistungen werden nach Massgabe von Artikel 33b besteuert.
 
-<sup>2</sup> Die Steuer für den Kanton beträgt:
-
-- a) 4 Prozent für Bruttoeinkünfte von 0 bis 40'000 Franken;
-- b) 7 Prozent für Bruttoeinkünfte von 40'001 bis 80'000 Franken;
-- c) 10 Prozent für Bruttoeinkünfte über 80'001 Franken.
-
-<sup>3</sup> Für die Gemeinde gelten die gleichen Sätze.
-
-###### Art. 108g \* Empfänger gebundener Vorsorgeleistungen
-
-<sup>1</sup> Im Ausland wohnhafte Empfänger von Leistungen aus privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton sind hierfür steuerpflichtig.
-
-<sup>2</sup> Die Steuer für den Kanton beträgt:
+<sup>2</sup> Der kantonale Steuersatz beträgt:
 
 - a) 4 Prozent für Bruttoeinkünfte von 0 bis 40'000 Franken;
 - b) 7 Prozent für Bruttoeinkünfte von 40'001 bis 80'000 Franken;
 - c) 10 Prozent für Bruttoeinkünfte über 80'001 Franken.
 
-<sup>3</sup> Für die Gemeinde gelten die gleichen Sätze.
+<sup>3</sup> Für die Gemeinde gelten die gleichen Steuersätze.
 
-###### Art. 108h \* Transportunternehmen
+###### Art. 109e \* Empfänger von privatrechtlichen Vorsorgeleistungen
 
-<sup>1</sup> Im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, werden für diese Leistungen nach Artikel 108 besteuert.
+<sup>1</sup> Im Ausland wohnhafte Empfänger von Leistungen aus privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton sind hierfür steuerpflichtig. Kapitalleistungen werden nach Massgabe von Artikel 33b besteuert.
 
-###### Art. 108i \* Empfänger von gesperrten oder nicht börsenkotierten Optionen
+<sup>2</sup> Der kantonale Steuersatz beträgt:
+
+- a) 4 Prozent für Bruttoeinkünfte von 0 bis 40'000 Franken;
+- b) 7 Prozent für Bruttoeinkünfte von 40'001 bis 80'000 Franken;
+- c) 10 Prozent für Bruttoeinkünfte über 80'001 Franken.
+
+<sup>3</sup> Für die Gemeinde gelten die gleichen Steuersätze.
+
+###### Art. 109f \* Empfänger von gesperrten oder nicht börsenkotierten Optionen
 
 <sup>1</sup> Personen, die zum Zeitpunkt des Zuflusses von geldwerten Vorteilen aus Mitarbeiterbeteiligungen gemäss Artikel 13b Absatz 3 im Ausland wohnhaft sind, werden für den geldwerten Vorteil nach Artikel 13d anteilsmässig besteuert.
 
-<sup>2</sup> Die Steuer beträgt zehn Prozent des geldwerten Vorteils für den Kanton und zehn Prozent für die Gemeinde.
+<sup>2</sup> Der Steuersatz beträgt 10 Prozent des geldwerten Vorteils für den Kanton und 10 Prozent für die Gemeinde.
 
-###### Art. 108j \* Substitution
+###### Art. 109g \* Abgegoltene Steuer
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden direkten Bundessteuer, der Kantons- und Gemeindesteuer.
+<sup>1</sup> Die Quellensteuer tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des Bundes, des Kantons und der Gemeinde auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt.
 
-### 1.3.3 Erhebung der Quellensteuer im interkantonalen und interkommunalen Verhältnis \*
+###### Art. 109h \* Nachträgliche ordentliche Veranlagung auf Antrag
 
-###### Art. 109 \* 1. Amts- und Rechtshilfe
+<sup>1</sup> Personen, die nach Artikel 109 der Quellensteuer unterliegen, können für jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nachträgliche ordentliche Veranlagung beantragen, wenn:
 
-<sup>1</sup> Die Kantone leisten einander bei der Erhebung der Quellensteuer unentgeltliche Amts- und Rechtshilfe.
+- a) der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der Einkünfte des Ehegatten, in der Schweiz steuerbar ist;
+- b) ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist, oder
+- c) eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in einem Doppelbesteuerungsabkommen vorgesehen sind.
 
-<sup>2</sup> Unterliegt der Steuerpflichtige nicht der Steuer im Kanton, so überweist die zuständige Behörde die eingegangenen Steuerbeträge dem Kanton, der zur Besteuerung befugt ist.
+<sup>2</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
 
-###### Art. 110 \* 2. Interkantonale Steuerpflicht
+<sup>3</sup> Das eidgenössische Finanzdepartement präzisiert in Zusammenarbeit mit den Kantonen die Voraussetzungen nach Absatz 1 und regelt das Verfahren.
 
-<sup>1</sup> Steuerpflichtige gemäss den Artikeln 108b und 108c unterliegen in dem Kanton der Steuer, in dem sie ihre Tätigkeit ausüben.
+###### Art. 109i \* Nachträgliche ordentliche Veranlagung von Amtes wegen
 
-<sup>2</sup> Steuerpflichtige gemäss den Artikeln 108d, 108f und 108h unterliegen in dem Kanton der Steuer, in dem sich der Sitz, die tatsächliche Verwaltung oder die Betriebsstätte der Unternehmung oder die Institution, die ihnen die Leistungen ausrichtet, befindet.
+<sup>1</sup> Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, können die zuständigen kantonalen Steuerbehörden von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder zuungunsten der steuerpflichtigen Person verlangen.
 
-<sup>3</sup> Steuerpflichtige gemäss Artikel 108e unterliegen in dem Kanton der Steuer, in dem sich das Grundstück befindet.
+<sup>2</sup> Das Eidgenössische Finanzdepartement legt in Zusammenarbeit mit den Kantonen die Voraussetzungen fest.
 
-<sup>4</sup> Steuerpflichtige gemäss Artikel 108g unterliegen in dem Kanton der Steuer, in dem sie ihren letzten Wohnsitz hatten und in Ermangelung eines solchen in dem Kanton, in dem sich der Sitz oder die Niederlassung der Institution befindet, die ihnen die Leistung ausrichtet.
+###### Art. 109j \* Pflichten des Schuldners der steuerbaren Leistung
 
-###### Art. 110a \* 3. Zugehörigkeit
+<sup>1</sup> Der Schuldner der steuerbaren Leistung ist verpflichtet:
 
-<sup>1</sup> Die Verpflichtung des Schuldners zum Steuerabzug richtet sich nach dem Recht des Kantons, in welchem der Schuldner Sitz oder Betriebsstätte hat.
+- a) bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen die geschuldete Steuer vom Steuerpflichtigen einzufordern;
+- b) dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den Steuerabzug auszustellen;
+- c) die Steuern periodisch der zuständigen Steuerbehörde abzuliefern;
+- d) die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; der Arbeitgeber schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
 
-<sup>2</sup> Der Steuerpflichtige wird nach dem Recht des Kantons besteuert, der zur Besteuerung befugt ist. Die von einem ausserkantonalen Schuldner abgezogene und überwiesene Steuer wird an die geschuldete Steuer angerechnet; zuviel bezogene Steuern werden zurückerstattet, zuwenig bezogene Steuern nachgefordert.
+<sup>2</sup> Der Quellensteuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem andern Kanton steuerpflichtig ist.
 
-<sup>3</sup> Verlegt eine nach Artikel 108 Absatz 1 steuerpflichtige natürliche Person innerhalb der Schweiz ihren Wohnsitz oder Aufenthalt, so steht dem jeweiligen Wohnsitz- oder Aufenthaltskanton das Besteuerungsrecht im Verhältnis zur Dauer der Steuerpflicht zu. \*
+<sup>3</sup> Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer.
 
-###### Art. 110b \* 4. Interkommunale Steuerpflicht
+<sup>4</sup> Der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von 2 Prozent des gesamten Quellensteuerbetrags. Für Kapitalleistungen beträgt die Bezugsprovision 1 Prozent des gesamten Quellensteuerbetrags, jedoch höchstens 50 Franken pro Kapitalleistung für die Quellensteuer von Bund, Kanton und Gemeinde. Die Bezugsprovision wird auf 1 Prozent herabgesetzt, falls der Schuldner der steuerbaren Leistung die Abrechnungen in Papierform einreicht. Die zuständige Steuerbehörde kann die Bezugsprovision streichen, wenn der Schuldner der steuerbaren Leistung Verfahrenspflichten verletzt.
+
+### 1.3.4 Erhebung der Quellensteuer im interkantonalen und interkommunalen Verhältnis \*
+
+###### Art. 110 \* Örtliche Zuständigkeit \*
+
+<sup>1</sup> Der Schuldner der steuerbaren Leistung berechnet und erhebt die Quellensteuer wie folgt: \*
+
+- a) \* für Arbeitnehmer nach Artikel 108: nach dem Recht jenes Kantons, in dem der Arbeitnehmer bei Fälligkeit der steuerbaren Leistung seinen steuerrechtlichen Wohnsitz oder Aufenthalt hat;
+- b) \* für Personen nach den Artikeln 109, 109b, 109d, 109e und 109f: nach dem Recht jenes Kantons, in dem der Schuldner der steuerbaren Leistung bei Fälligkeit der steuerbaren Leistung seinen steuerrechtlichen Wohnsitz oder Aufenthalt oder nach dem Recht jenes Kantons seinen Sitz oder die Verwaltung hat; wird die steuerbare Leistung von einer Betriebsstätte in einem anderen Kanton oder von der Betriebsstätte eines Unternehmens ohne Sitz oder tatsächliche Verwaltung in der Schweiz ausgerichtet, richten sich die Berechnung und die Erhebung der Quellensteuer nach dem Recht des Kantons, in dem die Betriebsstätte liegt;
+- c) \* für Personen nach Artikel 109a: nach dem Recht jenes Kantons, in dem der Künstler, Sportler oder Referent seine Tätigkeit ausübt;
+- d) \* für Personen nach Artikel 109c: nach dem Recht jenes Kantons, in dem sich das Grundstück befindet.
+
+<sup>2</sup> Ist der Arbeitnehmer nach Artikel 109 Wochenaufenthalter, so gilt Absatz 1 Buchstabe a sinngemäss. \*
+
+<sup>3</sup> Der Schuldner der steuerbaren Leistung überweist die Quellensteuer an den nach Absatz 1 zuständigen Kanton. \*
+
+<sup>4</sup> Für die nachträgliche ordentliche Veranlagung ist zuständig: \*
+
+- a) \* für Arbeitnehmer nach Absatz 1 Buchstabe a: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht ihren steuerrechtlichen Wohnsitz oder Aufenthalt hatte;
+- b) \* für Personen nach Absatz 1 Buchstabe b: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht erwerbstätig war;
+- c) \* für Arbeitnehmer nach Absatz 2: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht Wochenaufenthalt hatte.
+
+###### Art. 110a \* Interkantonales Verhältnis \*
+
+<sup>1</sup> Der nach Artikel 110 Absatz 4 zuständige Kanton hat Anspruch auf allfällige im Kalenderjahr an andere Kantone überwiesene Quellensteuerbeträge. Zu viel bezogene Steuern werden dem Arbeitnehmer zurückerstattet, zu wenig bezogene Steuern nachgefordert. \*
+
+<sup>2</sup> Die Kantone leisten einander bei der Erhebung der Quellensteuer unentgeltliche Amts- und Rechtshilfe. \*
+
+<sup>3</sup> … \*
+
+###### Art. 110b \* Interkommunale Steuerpflicht \*
 
 <sup>1</sup> Die kantonale Steuerverwaltung erhebt sämtliche Quellensteuern (Bundes-, Kantons- und Gemeindesteuern) und teilt sie auf.
 
-<sup>2</sup> Der kommunale Besteuerungsort befindet sich:
+<sup>2</sup> Der kommunale Besteuerungsort befindet sich für: \*
 
-- a) Steuerpflichtige gemäss Artikel 108 Absatz 1 in der Wohnsitzgemeinde;
-- b) Steuerpflichtige gemäss den Artikeln 108b und 108c in der Gemeinde, in der sie ihre Erwerbstätigkeit ausüben;
-- c) Steuerpflichtige gemäss den Artikeln 108d, 108f, 108g und 108h in der Gemeinde, in der sich der Sitz, die tatsächliche Verwaltung oder die Betriebsstätte der Unternehmung oder die Einrichtung, welche die Leistungen ausrichtet, befindet;
-- d) Steuerpflichtige gemäss Artikel 108e in der Gemeinde, in der sich die Liegenschaft befindet.
+- a) \* Steuerpflichtige gemäss Artikel 108: in der Wohnsitzgemeinde;
+- b) \* Steuerpflichtige gemäss den Artikeln 109 und 109a: in der Gemeinde, in der sie ihre Erwerbstätigkeit ausüben;
+- c) \* Steuerpflichtige gemäss den Artikeln 109b, 109d und 109e: in der Gemeinde, in der sich der Sitz, die tatsächliche Verwaltung oder die Betriebsstätte der Unternehmung oder die Einrichtung, welche die Leistungen ausrichtet, befindet;
+- d) \* Steuerpflichtige gemäss Artikel 109c: in der Gemeinde, in der sich die Liegenschaft befindet.
 
-<sup>3</sup> Die kantonale Steuerverwaltung erstellt jährlich bis zum 30. Juni eine Abrechnung der Anteile, die dem Bund, dem Kanton und den Gemeinden zustehen.
+<sup>3</sup> Die kantonale Steuerverwaltung erstellt mindestens einmal jährlich eine Abrechnung der Anteile, die dem Bund, dem Kanton und den Gemeinden zustehen. \*
 
 ###### Art. 110c \* 5. Entschädigung
 
@@ -1849,23 +1960,32 @@ Das Finanzdepartement überprüft periodisch diese Beträge unter Berücksichtig
 
 <sup>5</sup> Die Bestimmungen über die Veranlagung im ordentlichen Verfahren finden sinngemäss Anwendung.
 
-### 1.6.4 Rechtsmittel bei Erhebung der Quellensteuer
+### 1.6.4 Rechtsmittel bei Erhebung der Quellensteuer \*
 
 ###### Art. 146 Rechtsmittel
 
 <sup>1</sup> Der Steuerpflichtige und der Schuldner der steuerbaren Leistung müssen auf Verlangen über die für die Erhebung der Quellensteuer massgebenden Verhältnisse mündlich und schriftlich Auskunft erteilen. Die Artikel 131 bis 136 gelten sinngemäss. \*
 
-<sup>2</sup> Ist der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, so kann er bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres von der Veranlagungsbehörde eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen. \*
+<sup>2</sup> Die steuerpflichtige Person kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen, wenn sie: \*
 
-<sup>3</sup> Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet. \*
+- a) \* mit dem Quellensteuerabzug gemäss Bescheinigung nach Artikel 108e oder 109j nicht einverstanden ist, oder
+- b) \* die Bescheinigung nach Artikel 108e oder 109f vom Arbeitgeber nicht erhalten hat.
 
-<sup>4</sup> Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, so verpflichtet ihn die Veranlagungsbehörde zur Nachzahlung. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt vorbehalten. \*
+<sup>3</sup> Der Schuldner der steuerbaren Leistung kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen. \*
 
-<sup>5</sup> Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen. \*
+<sup>4</sup> Er bleibt bis zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer zu erheben. \*
 
-<sup>6</sup> Verfügungen über Quellensteuern stehen Veranlagungsverfügungen gleich. \*
+<sup>5</sup> Die steuerpflichtige Person kann von der Veranlagungsbehörde zur Nachzahlung der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn die ausbezahlte steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt wurde und ein Nachbezug beim Schuldner der steuerbaren Leistung nicht möglich ist. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt vorbehalten. \*
 
-<sup>7</sup> Den Betroffenen steht das Recht auf Einsprache und Rekurs zu. \*
+<sup>6</sup> Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen. \*
+
+<sup>7</sup> … \*
+
+###### Art. 146a \* Notwendige Vertretung
+
+<sup>1</sup> Die Steuerbehörden können von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland verlangen, dass sie einen Vertreter in der Schweiz bezeichnet.
+
+<sup>2</sup> Personen, die nach Artikel 109h eine nachträgliche ordentliche Veranlagung beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse bezeichnet oder verliert die Zustelladresse während des Veranlagungsverfahrens ihre Gültigkeit, so gewährt die zuständige Behörde der steuerpflichtigen Person eine angemessene Frist für die Bezeichnung einer gültigen Zustelladresse. Läuft diese Frist unbenutzt ab, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden direkten Bundessteuer, Kantons- und Gemeindesteuer auf dem Erwerbseinkommen. Artikel 140 Absatz 3 gilt sinngemäss.
 
 ### 1.6.5 Veranlagung der Erbschafts- und Schenkungssteuern
 
@@ -3931,10 +4051,119 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | 12.03.2020 | 01.01.2020 | Art. 100 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 101 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 104 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 Abs. 3 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 Abs. 4 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 Abs. 5 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 Abs. 6 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 Abs. 7 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 Abs. 8 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 Abs. 9 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Titel 1.3.2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 1, a) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 1, b) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 1, c) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 1, d) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 2, a) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 2, b) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 2, c) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a Abs. 4 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108b | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108b Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108b Abs. 2 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108b Abs. 3 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108b Abs. 4 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 1, a) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 1, b) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 2, a) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 2, b) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 2, c) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 2, d) | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 4 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 5 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c Abs. 6 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d Abs. 4 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d Abs. 5 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e Abs. 1, a) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e Abs. 1, b) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e Abs. 1, c) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e Abs. 3 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e Abs. 4 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108f | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108g | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108h | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108i | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108j | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Titel 1.3.3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109a | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109b | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109c | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109d | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109e | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109f | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109g | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109h | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109i | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109j | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Titel 1.3.4 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 1, a) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 1, b) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 1, c) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 1, d) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 4 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 4, a) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 4, b) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 Abs. 4, c) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110a | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110a Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110a Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110a Abs. 3 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b Abs. 2, a) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b Abs. 2, b) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b Abs. 2, c) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b Abs. 2, d) | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 127 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 133 Abs. 4 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 134a | eingefügt | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 135 Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Titel 1.6.4 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 Abs. 2, a) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 Abs. 2, b) | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 Abs. 4 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 Abs. 5 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 Abs. 6 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 Abs. 7 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146a | eingefügt | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 177 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 178 Abs. 3 | geändert | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 178 Abs. 3, a) | geändert | RO/AGS 2020-065, 2020-066 |
@@ -4477,57 +4706,155 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 107 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 107 Abs. 2 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 107 Abs. 2 | 13.09.2001 | 01.01.2003 | geändert | BO/Abl. 43/2001 |
+| Art. 108 | 12.03.2020 | 01.01.2021 | Titel geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 108 Abs. 1 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 108 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 108 Abs. 2 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 108 Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 108 Abs. 3 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108 Abs. 3 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 108 Abs. 3 | 14.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 5/2013 |
+| Art. 108 Abs. 3 | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 108 Abs. 4 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108 Abs. 4 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 Abs. 4 | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 108 Abs. 5 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108 Abs. 5 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 Abs. 5 | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 108 Abs. 6 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108 Abs. 6 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 Abs. 6 | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 108 Abs. 7 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 Abs. 7 | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 108 Abs. 8 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 Abs. 8 | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 108 Abs. 9 | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 Abs. 9 | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Titel 1.3.2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 108a | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108a | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108a | 12.03.2020 | 01.01.2021 | Titel geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 108a Abs. 1 | 14.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 5/2013 |
+| Art. 108a Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108a Abs. 1, a) | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 108a Abs. 1, b) | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 108a Abs. 1, c) | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 108a Abs. 1, d) | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 108a Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108a Abs. 2, a) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108a Abs. 2, b) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108a Abs. 2, c) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108a Abs. 3 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 108a Abs. 4 | 12.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014 |
 | Art. 108a Abs. 4 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 108a Abs. 4 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 108b | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108b | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108b | 12.03.2020 | 01.01.2021 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108b Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108b Abs. 2 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108b Abs. 3 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108b Abs. 4 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 108c | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108c | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108c | 12.03.2020 | 01.01.2021 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 1, a) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 1, b) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 2, a) | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 2, b) | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 2, c) | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 2, d) | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 3 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 108c Abs. 4 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
+| Art. 108c Abs. 4 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 5 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108c Abs. 6 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 108d | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108d | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108d | 12.03.2020 | 01.01.2021 | Titel geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 108d Abs. 1 | 14.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 5/2013 |
+| Art. 108d Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 108d Abs. 2 | 14.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 5/2013 |
+| Art. 108d Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108d Abs. 3 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108d Abs. 4 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108d Abs. 5 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 108e | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108e | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108e | 12.03.2020 | 01.01.2021 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108e Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108e Abs. 1, a) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108e Abs. 1, b) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108e Abs. 1, c) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108e Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 108e Abs. 3 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 108e Abs. 4 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 108f | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108f | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108f | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 108f Abs. 1 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
 | Art. 108g | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108g | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
+| Art. 108g | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 108h | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108h | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
 | Art. 108h | 01.03.2003 | 01.03.2003 | totalrevidiert | Redaktionelle Berichtigung |
+| Art. 108h | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 108i | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108i | 14.09.2012 | 01.01.2013 | totalrevidiert | BO/Abl. 39/2012, 5/2013 |
+| Art. 108i | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 108j | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 29/2000, 51/2000 |
+| Art. 108j | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Titel 1.3.3 | 13.09.2001 | 01.01.2003 | geändert | BO/Abl. 43/2001 |
+| Titel 1.3.3 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 109 | 15.05.1992 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 109 | 12.03.2020 | 01.01.2021 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 109 Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 109 Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 109a | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 109b | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 109c | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 109d | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 109e | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 109f | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 109g | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 109h | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 109i | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 109j | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Titel 1.3.4 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 110 | 15.05.1992 | 01.01.1993 | totalrevidiert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 110 | 27.06.2000 | 01.01.2001 | totalrevidiert | BO/Abl. 29/2000, 51/2000 |
 | Art. 110 | 13.09.2001 | 01.01.2003 | totalrevidiert | BO/Abl. 43/2001 |
+| Art. 110 | 12.03.2020 | 01.01.2021 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 1, a) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 1, b) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 1, c) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 1, d) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 3 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 4 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 4, a) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 4, b) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 110 Abs. 4, c) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 110a | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 110a | 12.03.2020 | 01.01.2021 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110a Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110a Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 110a Abs. 3 | 13.09.2001 | 01.01.2003 | eingefügt | BO/Abl. 43/2001 |
+| Art. 110a Abs. 3 | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
 | Art. 110b | 13.09.2001 | 01.01.2003 | eingefügt | BO/Abl. 43/2001 |
+| Art. 110b | 12.03.2020 | 01.01.2021 | Titel geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110b Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110b Abs. 2, a) | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110b Abs. 2, b) | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110b Abs. 2, c) | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110b Abs. 2, d) | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 110b Abs. 3 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 110c | 17.06.2005 | 01.01.2006 | eingefügt | BO/Abl. 28/2005 |
 | Art. 110c | 10.09.2010 | 01.01.2011 | eingefügt | BO/Abl. 39/2010 |
 | Art. 111 Abs. 2 | 15.05.1992 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -4591,13 +4918,24 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 143 | 26.09.1986 | 01.01.1987 | aufgehoben | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 144 | 26.09.1986 | 01.01.1987 | aufgehoben | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 145 Abs. 4 | 26.09.1986 | 01.01.1987 | geändert | RO/AGS 1986 f 18, 221 \| d 19, 234 |
+| Titel 1.6.4 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 146 Abs. 1 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 146 Abs. 2 | 15.05.1992 | 01.01.1993 | geändert | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
+| Art. 146 Abs. 2, a) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 146 Abs. 2, b) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 146 Abs. 3 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 Abs. 3 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 146 Abs. 4 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 Abs. 4 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 146 Abs. 5 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 Abs. 5 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 146 Abs. 6 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 Abs. 6 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 146 Abs. 7 | 15.05.1992 | 01.01.1993 | eingefügt | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 Abs. 7 | 12.03.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-065, 2020-066 |
+| Art. 146a | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-065, 2020-066 |
 | Art. 150 | 06.10.1976 | 02.01.1978 | Titel geändert | RO/AGS 1976 f 285 \| d 291, RO/AGS 1977 f 175 \| d 138 |
 | Art. 150 Abs. 2 | 13.11.1995 | 01.09.1996 | aufgehoben | RO/AGS 1996 f 40, 507 \| d 41, 517 |
 | Art. 150 Abs. 2 | 09.11.2006 | 01.07.2007 | eingefügt | BO/Abl. 48/2006, 22/2007 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/3152/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/3154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>fiscale
 
 (LF)
 
-du 10.03.1976 (état 01.01.2020)
+du 10.03.1976 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -847,7 +847,7 @@ arrête:
 
 <sup>1</sup> L'impôt sur la fortune est de:
 
-| Classes de fortune imposable | Taux en pour cent | Produit de l'impôt |
+| Classes de fortune imposable | Taux en pour mille | Produit de l'impôt |
 |---|---|---|
 | Fr. 1'000 à 10'000 | 1.0 | Fr. 10 |
 | Fr. 11'000 à 20'000 | 1.2 | Fr. 24 |
@@ -1369,154 +1369,265 @@ L'impôt ne peut cependant être inférieur à 200 francs.
 
 ### 1.3.1 Personnes physiques domiciliées ou en séjour au regard du droit fiscal
 
-###### Art. 108 Personnes soumises à l'impôt à la source
+###### Art. 108 Travailleurs soumis à l’impôt à la source \*
 
-<sup>1</sup> Les travailleurs et travailleuses étrangers qui, sans être au bénéfice d'un permis d'établissement, sont, au regard du droit fiscal, domiciliés ou en séjour dans le canton, sont assujettis à un impôt perçu à la source sur le revenu de leur activité lucrative dépendante. \*
+<sup>1</sup> Les travailleurs sans permis d’établissement qui sont domiciliés ou en séjour dans le canton au regard du droit fiscal sont assujettis à un impôt perçu à la source sur le revenu de leur activité lucrative dépendante. En sont exclus les revenus soumis à l’imposition selon la procédure simplifiée de l’article 33a. \*
 
-<sup>2</sup> Les époux qui vivent en ménage commun sont imposés selon la procédure ordinaire si l'un d'eux a la nationalité suisse ou est au bénéfice d'un permis d'établissement. \*
+<sup>2</sup> Les époux qui vivent en ménage commun ne sont pas imposés à la source si l’un d’eux a la nationalité suisse ou est au bénéfice d’un permis d’établissement. \*
 
-<sup>3</sup> L’impôt est calculé sur le revenu brut et frappe la totalité du produit de l’activité lucrative dépendante, y compris les revenus accessoires, les avantages appréciables en argent dérivant de participations de collaborateur et les prestations en nature, ainsi que les revenus acquis en compensation. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Sont imposables tous les revenus provenant d'une activité pour le compte d'autrui, y compris les revenus accessoires tels que les indemnités pour prestations spéciales, les commissions, les allocations (en particulier les allocations pour enfants et les allocations familiales) les primes pour ancienneté de service, les gratifications, les pourboires, les tantièmes et tout autre avantage appréciable en argent, de même que les revenus acquis en compensation tels que les indemnités journalières d'assurances maladie, d'assurances contre les accidents ou de l'assurance chômage. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> Les prestations en nature et les pourboires sont évalués, en règle générale, selon les normes de l'assurance vieillesse et survivants fédérale. \*
+<sup>5</sup> … \*
 
-<sup>6</sup> Le Service cantonal des contributions établit les barèmes de retenues d'après les taux de l'impôt fédéral direct, de l'impôt cantonal et de l'impôt communal sur le revenu. L'impôt communal est calculé avec une indexation et un coefficient moyens. \*
+<sup>6</sup> … \*
 
-<sup>7</sup> Le barème tient compte des frais professionnels (art. 22), des primes et cotisations d'assurance (art. 29 al. 1 let. d, e et g) sous forme de forfait, des charges de famille (art. 31 al. 1 let. b et c et 32) et de la déduction pour couple en cas d'activité des deux conjoints (art. 29 al. 2). \*
+<sup>7</sup> … \*
 
-<sup>8</sup> Les personnes assujetties à l'impôt à la source sont imposables selon la procédure ordinaire sur leur fortune et leur revenu qui ne sont pas soumis à l'impôt à la source. L'ensemble du revenu et de la fortune doit être pris en considération pour déterminer le taux de l'impôt. \*
+<sup>8</sup> … \*
 
-<sup>9</sup> Si le revenu brut annuel soumis à l'impôt à la source du contribuable ou de son conjoint vivant en ménage commun dépasse un montant fixé par le Département des finances, une taxation ordinaire est faite ultérieurement et l'impôt à la source est déduit. \*
+<sup>9</sup> … \*
 
-### 1.3.2 Personnes physiques et morales qui ne sont ni domiciliées ni en séjour en Suisse, au regard du droit fiscal
+### 1.3.2 Principes d'imposition \*
 
-###### Art. 108a \* Obligations du débiteur
+###### Art. 108a \* Prestations imposables \*
 
-<sup>1</sup> Le débiteur des prestations imposables (art. 108 et 108b et ss) est responsable du paiement de l’impôt à la source. Il est tenu: \*
+<sup>1</sup> L’impôt à la source est calculé sur le revenu brut. \*
 
-- a) de retenir l'impôt dû à l'échéance des prestations en espèces et de prélever auprès du travailleur l'impôt dû sur les autres prestations, notamment les prestations en nature et pourboires;
-- b) de remettre au contribuable un relevé ou une attestation indiquant le montant de l'impôt retenu;
-- c) de verser périodiquement les impôts à l'autorité fiscale compétente, d'établir à son intention les relevés y relatifs et de lui permettre de consulter tous les documents utiles au contrôle de la perception de l'impôt;
-- d) de verser la part proportionnelle de l'impôt sur les options de collaborateur exercées à l'étranger; l'employeur doit la part proportionnelle de l'impôt même si l'avantage appréciable en argent est versé par une société du groupe à l'étranger.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
-<sup>2</sup> L'impôt doit également être retenu lorsque le travailleur est domicilié ou en séjour dans un autre canton.
+<sup>2</sup> Sont soumis à l’impôt à la source: \*
 
-<sup>3</sup> Le débiteur de la prestation imposable est responsable du paiement de l'impôt retenu à la source.
+- a) \* les revenus provenant d’une activité lucrative dépendante au sens de l’article 108 alinéa 1, les revenus accessoires, tels que les avantages appréciables en argent dérivant de participations de collaborateur, ainsi que les prestations en nature, exception faite des frais de formation et de formation continue à des fins professionnelles assumés par l’employeur au sens de l’article 13 alinéa 1;
+- b) \* les revenus acquis en compensation, et
+- c) \* les prestations au sens de l’article 18 alinéa 3 de la loi fédérale sur l’assurance-vieillesse et survivants (LAVS).
 
-<sup>4</sup> Le débiteur de la prestation imposable reçoit une commission de perception de deux pour cent des impôts versés. \*
+<sup>3</sup> Les prestations en nature et les pourboires sont évalués, en règle générale, selon les normes de l'assurance-vieillesse et survivants fédérale. \*
 
-###### Art. 108b \* Travailleurs et travailleuses étrangers
+<sup>4</sup> L’impôt minimum prévu à l’article 32 alinéa 6 sur le revenu est prélevé à la source. \*
 
-<sup>1</sup> Les travailleurs et travailleuses qui, sans être domiciliés ni en séjour en Suisse, exercent dans le canton une activité lucrative dépendante pendant de courtes périodes, durant la semaine ou comme frontaliers, sont soumis à l'impôt à la source sur le revenu de leur activité conformément à l'article 108.
+###### Art. 108b \* Retenue de l’impôt à la source \*
 
-###### Art. 108c \* Artistes et sportifs
+<sup>1</sup> Le Service cantonal des contributions établit les barèmes de retenues d’après les taux de l’impôt fédéral direct, de l’impôt cantonal et de l’impôt communal sur le revenu. L’impôt communal est calculé avec une indexation et un coefficient moyens. Le Service cantonal des contributions calcule ainsi le montant de l’impôt retenu à la source. \*
 
-<sup>1</sup> S'ils sont domiciliés à l'étranger, les artistes tels que les artistes de théâtre, de cinéma, de radio, de télévision, de spectacles de variétés et les musiciens, ainsi que les sportifs et conférenciers, doivent l'impôt sur le revenu de leur activité personnelle dans le canton, y compris les indemnités qui y sont liées. Il en va de même, pour les revenus et indemnités qui ne sont pas versés à l'artiste, au sportif ou au conférencier lui-même, mais au tiers qui a organisé ses activités.
+<sup>2</sup> Lorsque des époux vivant en ménage commun exercent tous deux une activité lucrative, les retenues de l’impôt à la source sont calculées sur la base du cumul des revenus des conjoints. \*
+
+<sup>3</sup> Les dépenses professionnelles, les primes d’assurances, les déductions pour charges de famille et les déductions accordées en cas d’activité lucrative des deux époux sont prises en considération forfaitairement. Le Service cantonal des contributions publie le montant des différents forfaits. \*
+
+<sup>4</sup> L’Administration fédérale des contributions (AFC) fixe avec les cantons de manière uniforme, d’une part, comment notamment le 13<sup>e</sup> salaire, les gratifications, les horaires variables, le travail rémunéré à l’heure, le travail à temps partiel ou l’activité lucrative accessoire ainsi que les prestations au sens de l’article 18 alinéa 3 LAVS doivent être pris en compte et, d’autre part, quels sont les éléments déterminants pour le calcul du taux de l’impôt. Elle fixe aussi avec les cantons la procédure à suivre en cas de changement de tarif, d’adaptation ou de correction rétroactive des salaires ainsi que de prestations fournies avant ou après l’engagement. \*
+
+###### Art. 108c \* Taxation ordinaire ultérieure obligatoire \*
+
+<sup>1</sup> Les personnes imposées à la source en vertu de l’article 108 alinéa 1 sont soumises à une taxation ordinaire ultérieure: \*
+
+- a) \* si leurs revenus bruts atteignent ou dépassent un certain montant durant une année fiscale, ou
+- b) \* si la fortune et les revenus dont elles disposent ne sont pas soumis à l’impôt à la source.
+
+<sup>2</sup> Le Département fédéral des finances fixe le montant visé à l’alinéa 1 lettre a en collaboration avec les cantons. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+
+<sup>3</sup> Sont également soumis à la taxation ordinaire ultérieure, les conjoints des personnes définies à l’alinéa 1 dans la mesure où les époux vivent en ménage commun. \*
+
+<sup>4</sup> Les personnes qui disposent d’une fortune et de revenus visés à l’alinéa 1 lettre b ont jusqu’au 31 mars de l’année suivant l’année fiscale concernée pour demander le formulaire de déclaration d’impôt à l’autorité compétente. \*
+
+<sup>5</sup> La taxation ordinaire ultérieure s’applique jusqu’à la fin de l’assujettissement à la source. \*
+
+<sup>6</sup> Le montant de l’impôt perçu à la source est imputé sans intérêts. \*
+
+###### Art. 108d \* Taxation ordinaire ultérieure sur demande \*
+
+<sup>1</sup> Les personnes imposées à la source en vertu de l’article 108 alinéa 1 qui ne remplissent aucune des conditions fixées à l’article 108c alinéa 1 peuvent, si elles en font la demande, être soumises à une taxation ultérieure selon la procédure ordinaire. \*
+
+<sup>2</sup> La demande s’étend également au conjoint qui vit en ménage commun avec la personne qui a demandé une taxation ordinaire ultérieure. \*
+
+<sup>3</sup> La demande doit avoir été déposée au plus tard le 31 mars de l’année suivant l’année fiscale concernée. Les personnes qui quittent la Suisse doivent avoir demandé la taxation ordinaire ultérieure au moment du dépôt de la déclaration de départ. \*
+
+<sup>4</sup> A défaut d’une taxation ordinaire ultérieure sur demande, l’impôt à la source se substitue aux impôts fédéral, cantonal et communal sur le revenu de l’activité lucrative perçus selon la procédure ordinaire. Aucune déduction ultérieure supplémentaire n’est accordée. \*
+
+<sup>5</sup> L’article 108c alinéas 5 et 6 est applicable. \*
+
+###### Art. 108e \* Obligations du débiteur de la prestation imposable \*
+
+<sup>1</sup> Le débiteur de la prestation imposable a l'obligation: \*
+
+- a) \* de retenir l'impôt dû à l'échéance des prestations en espèces et de prélever auprès du travailleur l'impôt dû sur les autres prestations (notamment les prestations en nature et en pourboires);
+- b) \* de remettre au contribuable un relevé ou une attestation indiquant le montant de l'impôt retenu;
+- c) \* de verser périodiquement les impôts à l'autorité fiscale compétente, d'établir à son intention les relevés y relatifs et de lui permettre de consulter tous les documents utiles au contrôle de la perception de l'impôt.
+
+<sup>2</sup> Il doit également retenir l’impôt à la source lorsque le travailleur est domicilié ou en séjour dans un autre canton. \*
+
+<sup>3</sup> Le débiteur de la prestation imposable est responsable du paiement de l'impôt à la source. \*
+
+<sup>4</sup> Le débiteur de la prestation imposable reçoit une commission de perception de 2 pour cent du montant total de l’impôt à la source. Pour les prestations en capital, la commission de perception s’élève à 1 pour cent du montant total de l’impôt à la source, mais au plus à 50 francs par prestation en capital en ce qui concerne l’impôt à la source de la Confédération, des cantons et des communes. La commission de perception est réduite à 1 pour cent si le débiteur de la prestation imposable utilise le décompte sur support papier. L'autorité fiscale compétente peut supprimer la commission de perception si le débiteur de la prestation imposable viole les obligations de procédure. \*
+
+###### Art. 108f \* …
+
+###### Art. 108g \* …
+
+###### Art. 108h \* …
+
+###### Art. 108i \* …
+
+###### Art. 108j \* …
+
+### 1.3.3 Personnes physiques qui ne sont ni domiciliées ni en séjour en Suisse au regard du droit fiscal et personnes morales qui n’ont ni leur siège ni leur administration effective en Suisse \*
+
+###### Art. 109 \* Travailleurs soumis à l’impôt à la source \*
+
+<sup>1</sup> Les frontaliers, les résidents à la semaine et les résidents de courte durée domiciliés à l’étranger qui exercent une activité lucrative dépendante en Suisse sont soumis à l’impôt à la source sur le revenu de leur activité en Suisse, conformément aux articles 108a et 108b. En sont exclus les revenus soumis à l’imposition selon la procédure simplifiée de l’article 33a. \*
+
+<sup>2</sup> Sont également soumises à l’impôt à la source selon les articles 108a et 108b, les personnes domiciliées à l’étranger qui travaillent dans le trafic international, à bord d’un bateau, d’un aéronef ou d’un véhicule de transports routiers et reçoivent un salaire ou d’autres rémunérations d’un employeur ayant son siège ou un établissement stable en Suisse; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt. \*
+
+###### Art. 109a \* Artistes, sportifs et conférenciers
+
+<sup>1</sup> S'ils sont domiciliés à l'étranger, les artistes tels que les artistes de théâtre, de cinéma, de radio, de télévision, de spectacles de variétés et les musiciens, ainsi que les sportifs et conférenciers, doivent l'impôt sur le revenu de leur activité personnelle en Suisse, y compris les indemnités qui y sont liées. Il en va de même pour les revenus et indemnités qui ne sont pas versés à l'artiste, au sportif ou au conférencier lui-même, mais au tiers qui a organisé ses activités.
 
 <sup>2</sup> Le taux de l'impôt s'élève à:
 
-- a) quatre pour cent pour le canton et quatre pour cent pour la commune pour des recettes journalières jusqu'à 200 francs;
-- b) six pour cent pour le canton et six pour cent pour la commune pour des recettes journalières de 201 à 1000 francs;
-- c) huit pour cent pour le canton et huit pour cent pour la commune pour des recettes journalières de 1001 à 3000 francs;
-- d) dix pour cent pour le canton et dix pour cent pour la commune pour des recettes journalières de plus de 3001 francs.
+- a) 4 pour cent pour le canton et 4 pour cent pour la commune pour des recettes journalières jusqu'à 200 francs;
+- b) 6 pour cent pour le canton et 6 pour cent pour la commune pour des recettes journalières de 201 à 1000 francs;
+- c) 8 pour cent pour le canton et 8 pour cent pour la commune pour des recettes journalières de 1001 à 3000 francs;
+- d) 10 pour cent pour le canton et 10 pour cent pour la commune pour des recettes journalières de plus de 3001 francs.
 
-Le Département des finances revoit périodiquement les montants compte tenu de l'évolution du coût de la vie.
+Le Département en charge des finances revoit périodiquement les montants compte tenu de l'évolution du coût de la vie.
 
-<sup>3</sup> Les recettes journalières comprennent les recettes brutes, y compris tous revenus accessoires et les indemnités, déduction faite des frais d'acquisition.
+<sup>3</sup> Les recettes journalières comprennent les recettes brutes, y compris tous les revenus accessoires et les indemnités, déduction faite des frais d’acquisition. Ces derniers s’élèvent:
 
-<sup>4</sup> L'organisateur du spectacle dans le canton est solidairement responsable du paiement de l'impôt. \*
+- a) à 50 pour cent des revenus bruts pour les artistes;
+- b) à 20 pour cent des revenus bruts pour les sportifs et les conférenciers.
 
-###### Art. 108d \* Administration
+<sup>4</sup> L'organisateur du spectacle dans le canton est solidairement responsable du paiement de l'impôt.
 
-<sup>1</sup> Les personnes domiciliées à l'étranger, qui sont membres de l'administration ou de la direction de personnes morales ayant leur siège ou leur administration effective dans le canton, doivent l'impôt sur les tantièmes, les jetons de présence, les indemnités fixes, participations de collaborateur et autres rémunérations similaires qui leur sont versés. \*
+###### Art. 109b \* Administrateurs
 
-<sup>2</sup> Les personnes domiciliées à l'étranger, qui sont membres de l'administration ou de la direction d'entreprises étrangères ayant un établissement stable dans le canton, doivent l'impôt sur les tantièmes, les jetons de présence, les indemnités fixes, participations de collaborateur et autres rémunérations similaires qui leur sont versés par l'intermédiaire de l'établissement stable. \*
+<sup>1</sup> Les personnes domiciliées à l'étranger qui sont membres de l'administration ou de la direction de personnes morales ayant leur siège ou leur administration effective en Suisse doivent l'impôt sur les tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et autres rémunérations qui leur sont versés. Il en va de même si ces rémunérations sont versées à un tiers.
 
-<sup>3</sup> Le taux de l'impôt est fixé à dix pour cent du revenu brut pour le canton et à dix pour cent pour la commune.
+<sup>2</sup> Les personnes domiciliées à l'étranger, qui sont membres de l'administration ou de la direction d'entreprises étrangères ayant un établissement stable dans le canton, doivent l'impôt sur les tantièmes, les jetons de présence, les indemnités fixes, participations de collaborateur et autres rémunérations similaires qui leur sont versés par l'intermédiaire de l'établissement stable.
 
-###### Art. 108e \* Créanciers hypothécaires
+<sup>3</sup> Le taux de l'impôt est fixé à 10 pour cent du revenu brut pour le canton et à 10 pour cent pour la commune.
+
+###### Art. 109c \* Créanciers hypothécaires
 
 <sup>1</sup> Les personnes domiciliées à l'étranger, qui sont titulaires ou usufruitières de créances garanties par un gage immobilier ou un nantissement sur des immeubles sis dans le canton doivent l'impôt sur les intérêts qui leur sont versés.
 
-<sup>2</sup> Le taux de l'impôt est fixé à sept et demi pour cent du revenu brut pour le canton et à sept et demi pour cent pour la commune.
+<sup>2</sup> Le taux de l'impôt est fixé à 7,5 pour cent du revenu brut pour le canton et à 7,5 pour cent pour la commune.
 
-###### Art. 108f \* Rentiers
+###### Art. 109d \* Bénéficiaires de prestations de prévoyance découlant de rapports de travail de droit public
 
-<sup>1</sup> Les personnes domiciliées à l'étranger qui, ensuite d'une activité pour le compte d'autrui régie par le droit public, reçoivent des pensions, des retraites ou d'autres prestations d'un employeur ou d'une caisse de prévoyance ayant son siège en Valais doivent l'impôt sur ces prestations. \*
-
-<sup>2</sup> Les taux de l'impôt cantonal sont fixés à:
-
-- a) quatre pour cent pour un revenu brut de 0 à 40'000 francs;
-- b) sept pour cent pour un revenu brut de 40'001 à 80'000 francs;
-- c) dix pour cent pour un revenu brut supérieur à 80'001 francs.
-
-<sup>3</sup> Les taux de l'impôt communal sont identiques.
-
-###### Art. 108g \* Bénéficiaires de prévoyances liées
-
-<sup>1</sup> Les personnes domiciliées à l'étranger, qui sont bénéficiaires de prestations provenant d'institutions de droit privé de prévoyance professionnelle ou fournies selon des formes reconnues de prévoyance individuelle liée, avec siège ou établissement stable dans le canton, doivent l'impôt sur ces prestations.
+<sup>1</sup> Les personnes domiciliées à l'étranger qui, ensuite d'une activité pour le compte d'autrui régie par le droit public, reçoivent des pensions, des retraites ou d'autres prestations d'un employeur ou d'une caisse de prévoyance ayant son siège en Valais doivent l'impôt sur ces prestations. Les prestations en capital sont imposées conformément à l’article 33b.
 
 <sup>2</sup> Les taux de l'impôt cantonal sont fixés à:
 
-- a) quatre pour cent pour un revenu brut de 0 à 40'000 francs;
-- b) sept pour cent pour un revenu brut de 40'001 à 80'000 francs;
-- c) dix pour cent pour un revenu brut supérieur à 80'001 francs.
+- a) 4 pour cent pour un revenu brut de 0 à 40'000 francs;
+- b) 7 pour cent pour un revenu brut de 40'001 à 80'000 francs;
+- c) 10 pour cent pour un revenu brut supérieur à 80'001 francs.
 
 <sup>3</sup> Les taux de l'impôt communal sont identiques.
 
-###### Art. 108h \* Entreprises de transport
+###### Art. 109e \* Bénéficiaires de prestations provenant d'institutions de prévoyance de droit privé
 
-<sup>1</sup> Les personnes domiciliées à l'étranger qui, travaillant dans le trafic international, à bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers, reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou son établissement stable dans le canton, doivent l'impôt sur ces prestations conformément à l'article 108.
+<sup>1</sup> Les personnes domiciliées à l'étranger, qui sont bénéficiaires de prestations provenant d'institutions de droit privé de prévoyance professionnelle ou fournies selon des formes reconnues de prévoyance individuelle liée, avec siège ou établissement stable dans le canton, doivent l'impôt sur ces prestations. Les prestations en capital sont imposées conformément à l’article 33b.
 
-###### Art. 108i \* Bénéficiaire d'options de collaborateur non négociables ou non cotées
+<sup>2</sup> Les taux de l'impôt cantonal sont fixés à:
+
+- a) 4 pour cent pour un revenu brut de 0 à 40'000 francs;
+- b) 7 pour cent pour un revenu brut de 40'001 à 80'000 francs;
+- c) 10 pour cent pour un revenu brut supérieur à 80'001 francs.
+
+<sup>3</sup> Les taux de l'impôt communal sont identiques.
+
+###### Art. 109f \* Bénéficiaire d'options de collaborateur non négociables ou non cotées
 
 <sup>1</sup> Les personnes domiciliées à l’étranger au moment où elles perçoivent des avantages appréciables en argent provenant de participations de collaborateur au sens de l’article 13b alinéa 3 sont imposées proportionnellement en vertu de l’article 13d.
 
-<sup>2</sup> L’impôt est fixé à dix pour cent du montant de l’avantage appréciable en argent pour le canton et à dix pour cent pour la commune.
+<sup>2</sup> L’impôt est fixé à 10 pour cent du montant de l’avantage appréciable en argent pour le canton et à 10 pour cent pour la commune.
 
-###### Art. 108j \* Substitution
+###### Art. 109g \* Impôt pris en considération
 
-<sup>1</sup> L'impôt à la source se substitue à l'impôt fédéral direct, à l'impôt cantonal et à l'impôt communal perçus selon la procédure ordinaire.
+<sup>1</sup> L’impôt à la source se substitue aux impôts fédéral, cantonal et communal sur le revenu de l’activité lucrative perçus selon la procédure ordinaire. Aucune déduction ultérieure supplémentaire n’est accordée.
 
-### 1.3.3 Perception dans les relations intercantonales et intercommunales \*
+###### Art. 109h \* Taxation ordinaire ultérieure sur demande
 
-###### Art. 109 \* 1. Entraide
+<sup>1</sup> Les personnes soumises à l’impôt à la source en vertu de l’article 109, peuvent demander, au plus tard le 31 mars de l’année suivant l’année fiscale concernée, une taxation ordinaire ultérieure pour chaque période fiscale dans un des cas suivants:
 
-<sup>1</sup> Les cantons se prêtent gratuitement l'assistance administrative et juridique pour le prélèvement de l'impôt à la source.
+- a) une part prépondérante de leurs revenus mondiaux, y compris les revenus de leur conjoint, est imposable en Suisse;
+- b) leur situation est comparable à celle d’un contribuable domicilié en Suisse, ou
+- c) une taxation ordinaire ultérieure est nécessaire pour faire valoir leur droit à des déductions prévues par une convention contre les doubles impositions.
 
-<sup>2</sup> Lorsque le contribuable n'est pas assujetti à l'impôt dans le canton, l'autorité compétente vire les impôts encaissés à l'autorité fiscale du canton auquel appartient le droit d'imposer.
+<sup>2</sup> Le montant perçu à la source est imputé sans intérêts.
 
-###### Art. 110 \* 2. Assujettissement dans les relations intercantonales
+<sup>3</sup> Le Département fédéral des finances précise, en collaboration avec les cantons, les conditions fixées à l’alinéa 1 et règle la procédure.
 
-<sup>1</sup> Les contribuables mentionnés aux articles 108b et 108c sont imposables dans le canton où s'exerce leur activité.
+###### Art. 109i \* Taxation ordinaire ultérieure d’office
 
-<sup>2</sup> Les contribuables mentionnés aux articles 108d, 108f et 108h sont imposables dans le canton du siège, de l'administration effective ou de l'établissement stable de l'entreprise ou de l'institution qui leur verse les prestations.
+<sup>1</sup> En cas de situation problématique manifeste, notamment en ce qui concerne les déductions forfaitaires calculées dans le taux d’imposition à la source, les autorités cantonales compétentes peuvent demander d’office une taxation ordinaire ultérieure en faveur ou en défaveur du contribuable.
 
-<sup>3</sup> Les contribuables mentionnés à l'article 108e sont imposables dans le canton de situation de l'immeuble.
+<sup>2</sup> Le Département fédéral des finances définit les conditions en collaboration avec les cantons.
 
-<sup>4</sup> Les contribuables mentionnés à l'article 108g sont imposables dans le canton de leur dernier domicile en Suisse, à défaut dans le canton du siège ou de l'établissement de l'institution qui leur verse la prestation.
+###### Art. 109j \* Obligations du débiteur des prestations imposables
 
-###### Art. 110a \* 3. Rattachement
+<sup>1</sup> Le débiteur des prestations imposables a l’obligation:
 
-<sup>1</sup> L'obligation du débiteur de retenir l'impôt à la source est régie par le droit du canton dans lequel il a son siège ou son établissement stable.
+- a) de retenir l'impôt dû à l'échéance des prestations en espèces et de prélever auprès du contribuable l'impôt dû sur les autres prestations;
+- b) de remettre au contribuable une attestation indiquant le montant de la retenue;
+- c) de verser l'impôt à l'autorité compétente;
+- d) de verser la part proportionnelle de l'impôt sur les options de collaborateur exercées à l'étranger; l'employeur doit la part proportionnelle de l'impôt même si l'avantage appréciable en argent est versé par une société du groupe à l'étranger.
 
-<sup>2</sup> Le contribuable est imposé conformément au droit du canton auquel appartient le droit d'imposer. Les impôts retenus et versés par le débiteur hors du canton sont déduits des impôts dus; les impôts payés en trop sont restitués au contribuable; si les impôts sont insuffisants, la différence est exigée.
+<sup>2</sup> Il doit également retenir l’impôt à la source lorsque le contribuable est assujetti dans un autre canton.
 
-<sup>3</sup> En cas de transfert à l'intérieur de la Suisse du domicile ou de la résidence des personnes physiques imposables selon l'article 108 alinéa 1, chaque canton exerce son droit d'imposer proportionnellement à la durée de l'assujettissement. \*
+<sup>3</sup> Le débiteur des prestations imposables est responsable du paiement de l'impôt à la source.
 
-###### Art. 110b \* 4. Assujettissement dans les relations intercommunales
+<sup>4</sup> Il reçoit une commission de perception de 2 pour cent du montant total de l’impôt à la source. Pour les prestations en capital, la commission de perception s’élève à 1 pour cent du montant total de l’impôt à la source, mais au plus à 50 francs par prestation en capital en ce qui concerne l’impôt à la source de la Confédération, des cantons et des communes. La commission de perception est réduite à 1 pour cent si le débiteur de la prestation imposable utilise le décompte sur support papier. L'autorité fiscale compétente peut supprimer la commission de perception si le débiteur de la prestation imposable viole les obligations de procédure.
+
+### 1.3.4 Perception dans les relations intercantonales et intercommunales \*
+
+###### Art. 110 \* Compétence territoriale \*
+
+<sup>1</sup> Le débiteur de la prestation imposable calcule et prélève l’impôt à la source comme suit: \*
+
+- a) \* pour les travailleurs définis à l’article 108: selon le droit du canton dans lequel le travailleur est domicilié ou en séjour au regard du droit fiscal à l’échéance de la prestation imposable;
+- b) \* pour les personnes définies aux articles 109 et 109b, 109d, 109e, 109f: selon le droit du canton dans lequel le débiteur de la prestation imposable est domicilié ou séjourne au regard du droit fiscal ou selon le droit du canton dans lequel il a son siège ou son administration à l’échéance de la prestation imposable; lorsque la prestation imposable est versée par un établissement stable situé dans un autre canton ou par un établissement stable appartenant à une entreprise dont le siège ou l’administration effective ne se situe pas en Suisse, le calcul et le prélèvement sont régis par le droit du canton dans lequel l’établissement stable se situe;
+- c) \* pour les personnes définies à l’article 109a: selon le droit du canton dans lequel les artistes, sportifs ou conférenciers exercent leur activité;
+- d) \* pour les contribuables mentionnés à l'article 109c: selon le droit du canton de situation de l'immeuble.
+
+<sup>2</sup> Si le travailleur au sens de l’article 109 est un résident à la semaine, l’alinéa 1 lettre a s’applique par analogie. \*
+
+<sup>3</sup> Le débiteur de la prestation imposable verse l’impôt retenu au canton compétent cité à l’alinéa 1. \*
+
+<sup>4</sup> Est compétent pour la taxation ordinaire ultérieure: \*
+
+- a) \* pour les travailleurs au sens de l’alinéa 1 lettre a: le canton dans lequel le contribuable était domicilié ou en séjour au regard du droit fiscal à la fin de la période fiscale ou de l’assujettissement;
+- b) \* pour les personnes au sens de l’alinéa 1 lettre b: le canton dans lequel le contribuable exerçait son activité à la fin de la période fiscale ou de l’assujettissement;
+- c) \* pour les travailleurs au sens de l’alinéa 2: le canton dans lequel le contribuable séjournait à la semaine à la fin de la période fiscale ou de l’assujettissement.
+
+###### Art. 110a \* Relations intercantonales \*
+
+<sup>1</sup> Le canton compétent pour la taxation en vertu de l’article 110 alinéa 4 a droit aux montants d’impôt à la source retenus par d’autres cantons au cours de l’année civile. Si l’impôt perçu est trop élevé, la différence est remboursée au travailleur; s’il est insuffisant, la différence est réclamée a posteriori. \*
+
+<sup>2</sup> Les cantons se prêtent gratuitement l’assistance administrative et l’entraide judiciaire pour le prélèvement de l’impôt à la source. \*
+
+<sup>3</sup> … \*
+
+###### Art. 110b \* Assujettissement dans les relations intercommunales \*
 
 <sup>1</sup> Le Service cantonal des contributions perçoit la totalité des impôts retenus à la source (impôt fédéral, cantonal, communal) et les répartit.
 
-<sup>2</sup> Le for de l'imposition communale se trouve:
+<sup>2</sup> Le for de l'imposition communale se trouve: \*
 
-- a) dans la commune de domicile, pour les contribuables mentionnés à l'article 108 alinéa 1;
-- b) dans les communes où s'exerce l'activité, pour les contribuables mentionnés aux articles 108b et 108c;
-- c) dans la commune du siège, de l'administration effective ou de l'établissement stable de l'entreprise ou de l'institution qui verse les prestations, pour les contribuables mentionnés aux articles 108d, 108f, 108g et 108h;
-- d) dans la commune de situation de l'immeuble pour les contribuables mentionnés à l'article 108e.
+- a) \* dans la commune de domicile, pour les contribuables mentionnés à l'article 108;
+- b) \* dans les communes où s'exerce l'activité, pour les contribuables mentionnés aux articles 109 et 109a;
+- c) \* dans la commune du siège de l'administration effective ou de l'établissement stable de l'entreprise ou de l'institution qui verse les prestations, pour les contribuables mentionnés aux articles 109b, 109d et 109e;
+- d) \* dans la commune de situation de l'immeuble, pour les contribuables mentionnés à l'article 109c.
 
-<sup>3</sup> Le Service cantonal des contributions établit chaque année jusqu'au 30 juin, le décompte des parts revenant à la Confédération, au canton et aux communes.
+<sup>3</sup> Le Service cantonal des contributions établit au moins une fois par année le décompte des parts revenant à la Confédération, au canton et aux communes. \*
 
 ###### Art. 110c \* 5. Dédommagement
 
@@ -1831,7 +1942,7 @@ Le Département des finances revoit périodiquement les montants compte tenu de 
 
 <sup>3</sup> La procédure de réclamation est gratuite. Toutefois, tout ou partie des frais d'expertises comptables ou d'autres mesures d'instruction peuvent être mis à la charge du contribuable, lorsque celui-ci les a rendues nécessaires par une grave infraction à ses obligations de procédure.
 
-### 1.6.3 Procédure de taxation de l'impôt sur les gainsimmobiliers
+### 1.6.3 Procédure de taxation de l'impôt sur les gains immobiliers
 
 ###### Art. 143 \* …
 
@@ -1849,23 +1960,32 @@ Le Département des finances revoit périodiquement les montants compte tenu de 
 
 <sup>5</sup> Les dispositions relatives à la procédure de taxation ordinaire s'appliquent par analogie.
 
-### 1.6.4 Voie de droit en cas de perception de l'impôt à la source.
+### 1.6.4 Voie de droit en cas de perception de l'impôt à la source \*
 
 ###### Art. 146 Voie de droit
 
 <sup>1</sup> Le contribuable et le débiteur des prestations imposables doivent, sur demande, donner tous renseignements oraux ou écrits sur les éléments déterminants pour la perception de l'impôt à la source. Les articles 131 à 136 s'appliquent par analogie. \*
 
-<sup>2</sup> Si la retenue d'impôt est contestée, le contribuable ou le débiteur d'une prestation imposable peut, jusqu'à la fin mars de l'année qui suit l'échéance de la prestation, exiger que l'autorité rende une décision sur l'existence et l'étendue de l'assujettissement. \*
+<sup>2</sup> Le contribuable peut, jusqu’au 31 mars de l’année fiscale qui suit l’échéance de la prestation, exiger que l’autorité de taxation rende une décision relative à l’existence et l’étendue de l’assujettissement: \*
 
-<sup>3</sup> Le débiteur de la prestation imposable est tenu d'opérer la retenue jusqu'à l'entrée en force de la décision. \*
+- a) \* s’il conteste l’impôt à la source indiqué sur l’attestation mentionnée aux articles 108e ou 109j, ou
+- b) \* si l’employeur ne lui a pas remis l’attestation mentionnée aux articles 108e ou 109f.
 
-<sup>4</sup> Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n'en a effectué aucune, l'autorité de taxation l'oblige à s'acquitter de l'impôt qui n'a pas été retenu. Le droit du débiteur de se retourner contre le contribuable est réservé. \*
+<sup>3</sup> Le débiteur de la prestation imposable peut, jusqu’au 31 mars de l’année fiscale qui suit l’échéance de la prestation, exiger que l’autorité de taxation rende une décision relative à l’existence et l’étendue de l’assujettissement. \*
 
-<sup>5</sup> Si le débiteur a opéré une retenue d'impôt trop élevée, il doit restituer la différence au contribuable. \*
+<sup>4</sup> Il est tenu d’opérer la retenue jusqu’à l’entrée en force de la décision. \*
 
-<sup>6</sup> Les décisions concernant l'impôt à la source sont assimilées à des décisions de taxation. \*
+<sup>5</sup> Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n’en a effectué aucune et que l’autorité de taxation n’est pas en mesure de recouvrer ultérieurement cet impôt auprès du débiteur, elle peut obliger le contribuable à acquitter l’impôt à la source dû. Le droit du débiteur de la prestation imposable de se retourner contre le contribuable est réservé. \*
 
-<sup>7</sup> Les intéressés jouissent du droit de réclamation et de recours. \*
+<sup>6</sup> Si le débiteur a opéré une retenue d'impôt trop élevée, il doit restituer la différence au contribuable. \*
+
+<sup>7</sup> … \*
+
+###### Art. 146a \* Obligation d’être représenté
+
+<sup>1</sup> Les autorités fiscales peuvent exiger que le contribuable qui a son domicile ou son siège à l’étranger désigne un représentant en Suisse.
+
+<sup>2</sup> Les personnes qui demandent une taxation ordinaire ultérieure en application de l’article 109h doivent fournir les documents requis et indiquer une adresse de notification en Suisse. A défaut d’une telle adresse ou si l’adresse indiquée perd sa validité pendant la procédure de taxation, l’autorité compétente impartit au contribuable un délai approprié pour l’indication d’une nouvelle adresse de notification. Si ce délai échoit sans avoir été utilisé, l’impôt à la source se substitue aux impôts fédéral, cantonal et communal sur le revenu de l’activité lucrative perçu selon la procédure ordinaire. L’article 140 alinéa 3 est applicable par analogie.
 
 ### 1.6.5 Procédure de taxation des impôts sur les successions et les donations
 
@@ -3929,10 +4049,119 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | 12.03.2020 | 01.01.2020 | Art. 100 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 101 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 104 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 al. 3 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 al. 4 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 al. 5 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 al. 6 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 al. 7 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 al. 8 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108 al. 9 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Titre 1.3.2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 1, a) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 1, b) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 1, c) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 1, d) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 2, a) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 2, b) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 2, c) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108a al. 4 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108b | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108b al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108b al. 2 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108b al. 3 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108b al. 4 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 1, a) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 1, b) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 2, a) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 2, b) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 2, c) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 2, d) | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 4 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 5 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108c al. 6 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d al. 4 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108d al. 5 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e al. 1, a) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e al. 1, b) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e al. 1, c) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e al. 3 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108e al. 4 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108f | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108g | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108h | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108i | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 108j | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Titre 1.3.3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109a | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109b | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109c | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109d | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109e | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109f | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109g | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109h | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109i | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 109j | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Titre 1.3.4 | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 1, a) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 1, b) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 1, c) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 1, d) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 4 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 4, a) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 4, b) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110 al. 4, c) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110a | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110a al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110a al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110a al. 3 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b | titre modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b al. 2, a) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b al. 2, b) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b al. 2, c) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b al. 2, d) | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 110b al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 127 | abrogé | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 133 al. 4 | introduit | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 134a | introduit | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 135 al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Titre 1.6.4 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 al. 2, a) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 al. 2, b) | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 al. 4 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 al. 5 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 al. 6 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146 al. 7 | abrogé | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2021 | Art. 146a | introduit | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 177 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 178 al. 3 | modifié | RO/AGS 2020-065, 2020-066 |
 | 12.03.2020 | 01.01.2020 | Art. 178 al. 3, a) | modifié | RO/AGS 2020-065, 2020-066 |
@@ -4475,57 +4704,155 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 107 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 107 al. 2 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 107 al. 2 | 13.09.2001 | 01.01.2003 | modifié | BO/Abl. 43/2001 |
+| Art. 108 | 12.03.2020 | 01.01.2021 | titre modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 108 al. 1 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 108 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 108 al. 2 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 108 al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 108 al. 3 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108 al. 3 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 108 al. 3 | 14.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 5/2013 |
+| Art. 108 al. 3 | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 108 al. 4 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108 al. 4 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 al. 4 | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 108 al. 5 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108 al. 5 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 al. 5 | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 108 al. 6 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108 al. 6 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 al. 6 | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 108 al. 7 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 al. 7 | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 108 al. 8 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 al. 8 | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 108 al. 9 | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 108 al. 9 | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Titre 1.3.2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 108a | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108a | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
+| Art. 108a | 12.03.2020 | 01.01.2021 | titre modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 108a al. 1 | 14.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 5/2013 |
+| Art. 108a al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108a al. 1, a) | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 108a al. 1, b) | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 108a al. 1, c) | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 108a al. 1, d) | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 108a al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108a al. 2, a) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108a al. 2, b) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108a al. 2, c) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108a al. 3 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 108a al. 4 | 12.03.2014 | 01.01.2015 | modifié | BO/Abl. 15/2014 |
 | Art. 108a al. 4 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 108a al. 4 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 108b | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108b | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
+| Art. 108b | 12.03.2020 | 01.01.2021 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108b al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108b al. 2 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108b al. 3 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108b al. 4 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 108c | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108c | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
+| Art. 108c | 12.03.2020 | 01.01.2021 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 1, a) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 1, b) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 2, a) | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 2, b) | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 2, c) | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 2, d) | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 3 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 108c al. 4 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
+| Art. 108c al. 4 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 5 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108c al. 6 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 108d | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108d | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
+| Art. 108d | 12.03.2020 | 01.01.2021 | titre modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 108d al. 1 | 14.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 5/2013 |
+| Art. 108d al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 108d al. 2 | 14.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 5/2013 |
+| Art. 108d al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108d al. 3 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108d al. 4 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108d al. 5 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 108e | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108e | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
+| Art. 108e | 12.03.2020 | 01.01.2021 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108e al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108e al. 1, a) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108e al. 1, b) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108e al. 1, c) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108e al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 108e al. 3 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 108e al. 4 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 108f | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108f | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
+| Art. 108f | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 108f al. 1 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
 | Art. 108g | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108g | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
+| Art. 108g | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 108h | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108h | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
 | Art. 108h | 01.03.2003 | 01.03.2003 | révisé totalement | Redaktionelle Berichtigung |
+| Art. 108h | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 108i | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 108i | 14.09.2012 | 01.01.2013 | révisé totalement | BO/Abl. 39/2012, 5/2013 |
+| Art. 108i | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 108j | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 29/2000, 51/2000 |
+| Art. 108j | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Titre 1.3.3 | 13.09.2001 | 01.01.2003 | modifié | BO/Abl. 43/2001 |
+| Titre 1.3.3 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 109 | 15.05.1992 | 01.01.1993 | révisé totalement | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 109 | 12.03.2020 | 01.01.2021 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 109 al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 109 al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 109a | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 109b | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 109c | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 109d | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 109e | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 109f | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 109g | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 109h | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 109i | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 109j | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Titre 1.3.4 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 110 | 15.05.1992 | 01.01.1993 | révisé totalement | RO/AGS 1992 f 141, 359 \| d 149, 379 |
 | Art. 110 | 27.06.2000 | 01.01.2001 | révisé totalement | BO/Abl. 29/2000, 51/2000 |
 | Art. 110 | 13.09.2001 | 01.01.2003 | révisé totalement | BO/Abl. 43/2001 |
+| Art. 110 | 12.03.2020 | 01.01.2021 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 1, a) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 1, b) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 1, c) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 1, d) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 3 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 4 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 4, a) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 4, b) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 110 al. 4, c) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 110a | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 110a | 12.03.2020 | 01.01.2021 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110a al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110a al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 110a al. 3 | 13.09.2001 | 01.01.2003 | introduit | BO/Abl. 43/2001 |
+| Art. 110a al. 3 | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
 | Art. 110b | 13.09.2001 | 01.01.2003 | introduit | BO/Abl. 43/2001 |
+| Art. 110b | 12.03.2020 | 01.01.2021 | titre modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110b al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110b al. 2, a) | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110b al. 2, b) | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110b al. 2, c) | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110b al. 2, d) | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 110b al. 3 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 110c | 17.06.2005 | 01.01.2006 | introduit | BO/Abl. 28/2005 |
 | Art. 110c | 10.09.2010 | 01.01.2011 | introduit | BO/Abl. 39/2010 |
 | Art. 111 al. 2 | 15.05.1992 | 01.01.1993 | abrogé | RO/AGS 1992 f 141, 359 \| d 149, 379 |
@@ -4589,13 +4916,24 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 143 | 26.09.1986 | 01.01.1987 | abrogé | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 144 | 26.09.1986 | 01.01.1987 | abrogé | RO/AGS 1986 f 18, 221 \| d 19, 234 |
 | Art. 145 al. 4 | 26.09.1986 | 01.01.1987 | modifié | RO/AGS 1986 f 18, 221 \| d 19, 234 |
+| Titre 1.6.4 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 146 al. 1 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 146 al. 2 | 15.05.1992 | 01.01.1993 | modifié | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
+| Art. 146 al. 2, a) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 146 al. 2, b) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 146 al. 3 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 al. 3 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 146 al. 4 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 al. 4 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 146 al. 5 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 al. 5 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 146 al. 6 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 al. 6 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 146 al. 7 | 15.05.1992 | 01.01.1993 | introduit | RO/AGS 1992 f 141, 359 \| d 149, 379 |
+| Art. 146 al. 7 | 12.03.2020 | 01.01.2021 | abrogé | RO/AGS 2020-065, 2020-066 |
+| Art. 146a | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-065, 2020-066 |
 | Art. 150 | 06.10.1976 | 02.01.1978 | titre modifié | RO/AGS 1976 f 285 \| d 291, RO/AGS 1977 f 175 \| d 138 |
 | Art. 150 al. 2 | 13.11.1995 | 01.09.1996 | abrogé | RO/AGS 1996 f 40, 507 \| d 41, 517 |
 | Art. 150 al. 2 | 09.11.2006 | 01.07.2007 | introduit | BO/Abl. 48/2006, 22/2007 |
