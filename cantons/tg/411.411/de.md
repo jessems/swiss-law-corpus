@@ -3,17 +3,19 @@ jurisdiction: "TG"
 number: "411.411"
 title: "Verordnung des Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung, Spitalschulung und spezielle Unterstützungsangebote"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.411/versions/1325/show_as_json"
+version: "2021-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.411/versions/2105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17697"
 format: "lexwork"
 ---
 
 411.411
 
-Verordnung des Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung, Spitalschulung und spezielle Unterstützungsangebote (SonderschulV) \*
+Verordnung des Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung, Spitalschulung und spezielle Unterstützungsangebote \*
 
-vom 28.09.2010 (Stand 01.01.2017)
+(SonderschulV)
+
+vom 28.09.2010 (Stand 01.01.2021)
 
 # 1. Allgemeine Bestimmungen
 
@@ -89,7 +91,7 @@ vom 28.09.2010 (Stand 01.01.2017)
 
 <sup>1</sup> Die Leitung und Personen, die mit der Schulung, Erziehung und Durchführung von therapeutischen Massnahmen betraut sind, sowie die medizinischen Hilfspersonen müssen über die für ihre Tätigkeit erforderliche Ausbildung und Eignung verfügen.
 
-<sup>2</sup> Personen ohne ausreichende Ausbildung dürfen vorübergehend für die Durchführung der in Absatz 1 genannten Belange eingesetzt werden, wenn sie unter der Leitung und Verantwortung einer ausgebildeten Fachperson arbeiten.
+<sup>2</sup> Personen ohne ausreichende Ausbildung dürfen vorübergehend für die Durchführung der in Abs. 1 genannten Belange eingesetzt werden, wenn sie unter der Leitung und Verantwortung einer ausgebildeten Fachperson arbeiten.
 
 ###### § 9 Daten der Schülerinnen und Schüler \*
 
@@ -107,27 +109,29 @@ vom 28.09.2010 (Stand 01.01.2017)
 
 <sup>1</sup> Die Sonderschulen erheben bei den Eltern einen Beitrag an die Kosten für Betreuung, Unterkunft und Verpflegung entsprechend dem Amtsentscheid über die Sonderschulung.
 
-<sup>2</sup> Bei Externatsplatzierungen werden Fr. 1 440.– und bei Internatsplatzierungen Fr. 2 880.– pro Jahr erhoben. \*
+<sup>2</sup> Bei Externatsplatzierungen werden Fr. 1'440 und bei Internatsplatzierungen Fr. 2'880 pro Jahr erhoben. \*
 
-<sup>3</sup> Die Sonderschule kann anstelle einer Jahrespauschale eine Abrechnung pro beanspruchter Leistung vornehmen. Pro Mittagessen gilt eine maximale Pauschale von Fr. 10.–, bei Unterkunft und Verpflegung Fr. 20.–. Die Ansätze gemäss Absatz 1 dürfen dabei nicht überschritten werden. \*
+<sup>3</sup> Die Sonderschule kann anstelle einer Jahrespauschale eine Abrechnung pro beanspruchter Leistung vornehmen. Pro Mittagessen gilt eine maximale Pauschale von Fr. 10, bei Unterkunft und Verpflegung Fr. 20. Die Ansätze gemäss Abs. 1 dürfen dabei nicht überschritten werden. \*
 
 ## 2.2. Sonderschulungsmassnahmen \*
 
 ###### § 11 \* …
 
-###### § 11a \* Sonderschulbedarf
+###### § 11a \* Entscheid \*
 
-<sup>1</sup> Das Amt entscheidet über den Sonderschulbedarf, die Dauer der Massnahme sowie deren Finanzierung.
+<sup>1</sup> Das Amt stellt den Sonderschulbedarf fest und entscheidet über die Durchführung einer separativen oder integrativen Sonderschulung, die Dauer der Massnahme sowie deren Finanzierung. Die Erziehungsberechtigten und die Schulgemeinde sind anzuhören. \*
 
-<sup>2</sup> Bei einer separativen Sonderschulung entscheidet das Amt zudem über den Ort der Beschulung, Internat oder Externat sowie den Elternbeitrag.
+<sup>2</sup> Bei einer separativen Sonderschulung entscheidet das Amt zudem über den Ort der Beschulung, Internat oder Externat sowie den Elternbeitrag. Es besteht kein Wahlrecht auf eine bestimmte Sonderschule. \*
 
-<sup>3</sup> Die Eltern und die Schulgemeinde sind anzuhören. Es besteht kein Wahlrecht auf eine bestimmte Sonderschule.
+<sup>3</sup> … \*
 
-<sup>4</sup> Bei einer integrativen Sonderschulung entscheidet die Schulgemeinde über deren Durchführung. Sie trifft dazu mit einer anerkannten Sonderschule eine Vereinbarung über die fachliche Begleitung.
+<sup>4</sup> Bei einer integrativen Sonderschulung beschliesst die Schulgemeinde anhand von vom Amt festgelegten Kriterien, ob sie der Durchführung zustimmt. Das Amt entscheidet auf der Grundlage des Antrags der Schulgemeinde. \*
+
+<sup>5</sup> Wird eine integrative Sonderschulung durchgeführt, schliesst die Schulgemeinde in der Regel eine Vereinbarung über die Begleitung mit einer fachlich anerkannten Sonderschule. \*
 
 ###### § 12 Berichterstattung
 
-<sup>1</sup> Das Amt ist von den Leistungserbringern jährlich über den Stand der Umsetzung der Massnahmen bei Sonderschülerinnen und Sonderschülern mit dem kantonalen Formular "Förderbericht" zu informieren. \*
+<sup>1</sup> Das Amt ist von den Leistungserbringern jährlich über den Stand der Umsetzung der Massnahmen bei Sonderschülerinnen und Sonderschülern mit dem kantonalen Formular «Förderbericht» zu informieren. \*
 
 ###### § 13 \* Sonderschulplatzierung
 
@@ -147,7 +151,7 @@ vom 28.09.2010 (Stand 01.01.2017)
 
 ###### § 15 Entlastungsaufenthalte
 
-<sup>1</sup> Das Amt kann in Ausnahmefällen Aufenthalte von Kindern mit Heilpädagogischer Früherziehung sowie Sonderschülerinnen und Sonderschüler in dafür vorgesehenen Institutionen zur Entlastung von Eltern bewilligen. Es werden Elternbeiträge von bis zu Fr. 20.– pro Aufenthaltstag erhoben. \*
+<sup>1</sup> Das Amt kann in Ausnahmefällen Aufenthalte von Kindern mit Heilpädagogischer Früherziehung sowie Sonderschülerinnen und Sonderschüler in dafür vorgesehenen Institutionen zur Entlastung von Eltern bewilligen. Es werden Elternbeiträge von bis zu Fr. 20 pro Aufenthaltstag erhoben. \*
 
 ###### § 16 \* …
 
@@ -199,7 +203,7 @@ vom 28.09.2010 (Stand 01.01.2017)
 
 <sup>1</sup> Für die in der Leistungsvereinbarung festgelegte Platzzahl bezahlt der Kanton pro Platz und Tag 30 Prozent der Tagespauschale als Sockelbeitrag. Die Tagespauschale basiert auf 360 Tagen pro Jahr. Diese wird per Ende April für die Zeit vom 1. Januar bis 31. Juli sowie per Ende Juli für die Zeit vom 1. August bis 31. Dezember von den Sonderschulen in Rechnung gestellt. \*
 
-<sup>2</sup> Für vorgenommene Platzierungen leistet der Kanton während der Aufenthaltsdauer zusätzlich zu den Leistungen gemäss Absatz 1 70 Prozent der Tagespauschale pro Abrechnungstag. Die Schulen stellen hierfür nachschüssig per Ende April, Juli und Dezember Rechnung. \*
+<sup>2</sup> Für vorgenommene Platzierungen leistet der Kanton während der Aufenthaltsdauer zusätzlich zu den Leistungen gemäss Abs. 1 70 Prozent der Tagespauschale pro Abrechnungstag. Die Schulen stellen hierfür nachschüssig per Ende April, Juli und Dezember Rechnung. \*
 
 <sup>3</sup> Bei Übertritten von Jugendlichen nach Erfüllung der Schulpflicht in Erwachseneninstitutionen während des Schuljahres leistet der Kanton bis Ende des laufenden Schuljahres 30 Prozent der Tagespauschale pro Tag. \*
 
@@ -259,7 +263,7 @@ vom 28.09.2010 (Stand 01.01.2017)
 
 <sup>3</sup> Für Transport-, Verwaltungs- und Betriebskosten wird ein Zuschlag von 25 Prozent gewährt.
 
-<sup>4</sup> Für Einzelbeschulungen gemäss § 27 Absatz 3 kann das Amt eine Kostengutsprache leisten. \*
+<sup>4</sup> Für Einzelbeschulungen gemäss § 27 Abs. 3 kann das Amt eine Kostengutsprache leisten. \*
 
 ###### § 29 Spezielle Unterstützungsangebote
 
@@ -275,7 +279,7 @@ vom 28.09.2010 (Stand 01.01.2017)
 
 <sup>1</sup> Unter bisherigem Recht erteilte Bewilligungen und abgeschlossene Vereinbarungen behalten ihre Geltung, es sei denn, es werde im Einzelfall ein abweichender Entscheid erlassen.
 
-<sup>2</sup> Die Finanzierung der Spitalschulung nach den §§ 26 und 27 gilt ab 2012.
+<sup>2</sup> Die Finanzierung der Spitalschulung nach den § 26 und § 27 gilt ab 2012.
 
 ###### § 31 Aufhebung bisherigen Rechtes
 
@@ -309,6 +313,12 @@ ABl. 39/2010
 | Titel 2.2. | 04.10.2016 | 01.01.2017 | geändert | 40/2016 |
 | § 11 | 04.10.2016 | 01.01.2017 | aufgehoben | 40/2016 |
 | § 11a | 04.10.2016 | 01.01.2017 | eingefügt | 40/2016 |
+| § 11a | 22.12.2020 | 01.01.2021 | Titel geändert | 53/2020 |
+| § 11a Abs. 1 | 22.12.2020 | 01.01.2021 | geändert | 53/2020 |
+| § 11a Abs. 2 | 22.12.2020 | 01.01.2021 | geändert | 53/2020 |
+| § 11a Abs. 3 | 22.12.2020 | 01.01.2021 | aufgehoben | 53/2020 |
+| § 11a Abs. 4 | 22.12.2020 | 01.01.2021 | geändert | 53/2020 |
+| § 11a Abs. 5 | 22.12.2020 | 01.01.2021 | eingefügt | 53/2020 |
 | § 12 Abs. 1 | 04.10.2016 | 01.01.2017 | geändert | 40/2016 |
 | § 13 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 13 Abs. 1 | 04.10.2016 | 01.01.2017 | geändert | 40/2016 |
@@ -343,7 +353,7 @@ ABl. 39/2010
 | § 27 Abs. 3 | 04.10.2016 | 01.01.2017 | eingefügt | 40/2016 |
 | § 28 Abs. 4 | 04.10.2016 | 01.01.2017 | eingefügt | 40/2016 |
 
-[^1]: 850.71
-[^2]: 411.111
-[^3]: 850.71
-[^4]: 411.11
+[^1]: RB 850.71
+[^2]: RB 411.111
+[^3]: RB 850.71
+[^4]: RB 411.11
