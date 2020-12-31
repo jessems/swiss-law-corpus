@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/1685/show_as_json"
+version: "2021-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/1858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters
 
 (TG ELV)
 
-vom 11.12.2007 (Stand 01.01.2020)
+vom 11.12.2007 (Stand 01.01.2021)
 
 # 1. Allgemeine Bestimmungen
 
@@ -41,7 +41,7 @@ vom 11.12.2007 (Stand 01.01.2020)
 
 ###### § 4 Transportkosten
 
-<sup>1</sup> Vergütet werden Kosten bis insgesamt höchstens 4 800 Franken pro Jahr:
+<sup>1</sup> Vergütet werden Kosten bis insgesamt höchstens Fr. 4'800 pro Jahr:
 
 - 1. für einen Notfalltransport in der Schweiz;
 - 2. für eine notwendige Verlegung;
@@ -62,7 +62,7 @@ vom 11.12.2007 (Stand 01.01.2020)
 
 <sup>1</sup> Die Vergütung für ausgewiesene Krankheits- und Behinderungskosten ist an die anspruchsberechtigten Bezügerinnen und Bezüger einer jährlichen Ergänzungsleistung auszurichten.
 
-<sup>2</sup> Von Zahnärztinnen und Zahnärzten, Hörzentren, Elektrobetten-Lieferanten, der Pro Senectute und anerkannten Spitexorganisationen in Rechnung gestellte Kosten, die ausgewiesen und noch nicht bezahlt sind, können diesen direkt vergütet werden. \*
+<sup>2</sup> Von Zahnärztinnen und Zahnärzten, Hörzentren, Elektrobetten-Lieferanten, Sterbehospizen, der Pro Senectute und anerkannten Spitexorganisationen in Rechnung gestellte Kosten, die ausgewiesen und noch nicht bezahlt sind, können diesen direkt vergütet werden. \*
 
 # 2. Heim-, Spital- oder Kuraufenthalte
 
@@ -79,7 +79,7 @@ vom 11.12.2007 (Stand 01.01.2020)
 
 ###### § 6 Maximal anrechenbare Tagestaxe \*
 
-<sup>1a</sup> Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Alters- oder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 165.– angerechnet. Hat die versicherte Person einen Eigenanteil an die Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden Kosten. \*
+<sup>1a</sup> Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Alters- oder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 165 angerechnet. Hat die versicherte Person einen Eigenanteil an die Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden Kosten. \*
 
 <sup>1</sup> Bei Aufenthalt in einem anderen inner- oder ausserkantonal anerkannten Heim werden höchstens folgende Tagestaxen für Hotellerie und Betreuung angerechnet: \*
 
@@ -101,7 +101,7 @@ vom 11.12.2007 (Stand 01.01.2020)
 
 <sup>2</sup> Kosten für ärztlich angeordnete Badekuren in einem Heilbad werden nur vergütet, wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle stand.
 
-<sup>3</sup> Für Kuraufenthalte wird höchstens eine Tagestaxe von 120 Franken und insgesamt maximal 4 800 Franken pro Jahr vergütet. \*
+<sup>3</sup> Für Kuraufenthalte wird höchstens eine Tagestaxe von Fr. 120 und insgesamt maximal Fr. 4'800 pro Jahr vergütet. \*
 
 ###### § 8 Verpflegungsbeitrag
 
@@ -133,7 +133,7 @@ vom 11.12.2007 (Stand 01.01.2020)
 - 2. \* durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden und
 - 3. \* das ordentliche Rentenalter noch nicht erreicht haben und keine vorbezogene AHV-Altersrente beziehen.
 
-<sup>2</sup> Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit 40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
+<sup>2</sup> Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit Fr. 40'000 pro Jahr (einschliesslich der Sozialversicherungsabgaben).
 
 <sup>3</sup> Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, die Partnerin oder den Partner in faktischer Lebensgemeinschaft, anerkannte ambulante Organisationen oder Dritte werden nicht zusätzlich vergütet. \*
 
@@ -141,11 +141,11 @@ vom 11.12.2007 (Stand 01.01.2020)
 
 ###### § 12 Tagesstätten und andere anerkannte ambulante Organisationen \*
 
-<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)[^11] oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit höchstens Fr. 50.– und ab fünf zusammenhängenden Stunden mit höchstens Fr. 100.– pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist. \*
+<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)[^11] oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit höchstens Fr. 50 und ab fünf zusammenhängenden Stunden mit höchstens Fr. 100 pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist. \*
 
 <sup>2</sup> Keine Kosten werden vergütet:
 
-- 1. bei Beschäftigung mit einer Entlöhnung von über 100 Franken pro Monat;
+- 1. bei Beschäftigung mit einer Entlöhnung von über Fr. 100 pro Monat;
 - 2. bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^12].
 
 ###### § 12a \* Anerkannte gemeinnützige Entlastungsdienste
@@ -154,22 +154,22 @@ vom 11.12.2007 (Stand 01.01.2020)
 
 ###### § 13 Haushaltshilfe
 
-<sup>1</sup> Kosten für Hilfe und Betreuung im Haushalt durch anerkannte ambulante Organisationen werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist, vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch Fr. 25.– pro Stunde und Haushalt. \*
+<sup>1</sup> Kosten für Hilfe und Betreuung im Haushalt durch anerkannte ambulante Organisationen werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist, vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch Fr. 25 pro Stunde und Haushalt. \*
 
-<sup>2</sup> Kosten für Hilfe und Betreuung im Haushalt werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist, mit höchstens Fr. 25.– pro Stunde und Haushalt und Fr. 4 800.– pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird, welche: \*
+<sup>2</sup> Kosten für Hilfe und Betreuung im Haushalt werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist, mit höchstens Fr. 25 pro Stunde und Haushalt und Fr. 4'800 pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird, welche: \*
 
 - 1. nicht im gleichen Haushalt lebt oder
 - 2. \* nicht über eine anerkannte ambulante Organisation eingesetzt wird.
 
 ###### § 14 Begleitetes Wohnen \*
 
-<sup>1</sup> Die Kosten für begleitetes Wohnen zu Hause werden mit höchstens Fr. 50.– pro Stunde und Fr. 9 600.– pro Jahr vergütet, wenn die Begleitung durch eine vom zuständigen Departement anerkannte ambulante gemeinnützige Organisation oder Einrichtung für Menschen mit Behinderung erfolgt. \*
+<sup>1</sup> Die Kosten für begleitetes Wohnen zu Hause werden mit höchstens Fr. 50 pro Stunde und Fr. 9'600 pro Jahr vergütet, wenn die Begleitung durch eine vom zuständigen Departement anerkannte ambulante gemeinnützige Organisation oder Einrichtung für Menschen mit Behinderung erfolgt. \*
 
 <sup>2</sup> … \*
 
 ###### § 14a \* Betreutes Wohnen
 
-<sup>1</sup> Die Kosten für die Bereitstellung von Grundleistungen für betreutes Wohnen zu Hause werden mit höchstens Fr. 8 400.– pro Jahr und Wohnung vergütet, wenn:
+<sup>1</sup> Die Kosten für die Bereitstellung von Grundleistungen für betreutes Wohnen zu Hause werden mit höchstens Fr. 8'400 pro Jahr und Wohnung vergütet, wenn:
 
 - 1. die Wohnung an ein kantonal anerkanntes Heim angegliedert ist,
 - 2. das Heim die Weisungen des Departementes für Finanzen und Soziales betreffend die Bewilligung und den Betrieb von Einrichtungen für pflegebedürftige Menschen (Pflegeheime) erfüllt und
@@ -177,7 +177,7 @@ vom 11.12.2007 (Stand 01.01.2020)
 
 ###### § 15 Anrechnung der Hilflosenentschädigung
 
-<sup>1</sup> Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG[^13], so wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den Pflege- und Betreuungskosten nach den §§ 9 bis 11 abgezogen. Der Mindestbeitrag nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
+<sup>1</sup> Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG[^13], so wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den Pflege- und Betreuungskosten nach den § 9 bis § 11 abgezogen. Der Mindestbeitrag nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
 
 <sup>2</sup> Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den Kosten abgezogen.
 
@@ -216,7 +216,7 @@ vom 11.12.2007 (Stand 01.01.2020)
 
 <sup>1</sup> Für die Vergütung von Zahnbehandlungskosten ist der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
 
-<sup>2</sup> Liegen die Kosten einer Zahnbehandlung (inklusive Labor) voraussichtlich höher als 1 000 Franken, ist der kantonalen Ausgleichskasse vor der Behandlung ein detaillierter Kostenvoranschlag einzureichen.
+<sup>2</sup> Liegen die Kosten einer Zahnbehandlung (inklusive Labor) voraussichtlich höher als Fr. 1'000, ist der kantonalen Ausgleichskasse vor der Behandlung ein detaillierter Kostenvoranschlag einzureichen.
 
 <sup>3</sup> Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
 
@@ -224,7 +224,7 @@ vom 11.12.2007 (Stand 01.01.2020)
 
 ###### § 21 Diäten
 
-<sup>1</sup> Mehrkosten für vom Arzt angeordnete lebensnotwendige Diäten von Personen, die weder in einem Heim noch Spital leben, werden mit höchstens 2 400 Franken pro Jahr vergütet.
+<sup>1</sup> Mehrkosten für vom Arzt angeordnete lebensnotwendige Diäten von Personen, die weder in einem Heim noch Spital leben, werden mit höchstens Fr. 2'400 pro Jahr vergütet.
 
 # 6. Schlussbestimmung
 
@@ -252,6 +252,7 @@ ABl. 50/2007
 | § 4 Abs. 4 | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
 | § 5a | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 5a Abs. 2 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
+| § 5a Abs. 2 | 01.09.2020 | 01.01.2021 | geändert | 36/2020 |
 | § 5b | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
 | § 6 | 28.10.2014 | 01.01.2015 | Titel geändert | 44/2014 |
 | § 6 Abs. 1a | 10.11.2015 | 01.01.2016 | eingefügt | 46/2015 |
