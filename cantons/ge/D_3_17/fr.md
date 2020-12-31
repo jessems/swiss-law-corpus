@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/190375/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -27,7 +27,8 @@ Art. 1 Champ d’application
 La présente loi est applicable aux impôts régis par les lois suivantes et forme avec ces dernières la législation désignée ci-après législation fiscale :
 a) loi sur l'imposition des personnes physiques, du 27 septembre 2009; (15)
 b) loi sur l’imposition des personnes morales, du 23 septembre 1994;
-c) loi générale sur les contributions publiques, du 9 novembre 1887, 1 re partie (titres I, II et IV) et 2 e partie (titres I et II).
+c) loi générale sur les contributions publiques, du 9 novembre 1887, 1 re partie (titres I, II et IV) et 2 e partie (titres I et II);
+d) loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020. (38)
 Art. 2 Hiérarchie des normes
 1 Les dispositions spéciales contenues dans d’autres lois cantonales genevoises sont applicables si elles dérogent à la présente loi.
 2 La loi sur la procédure administrative, du 12 septembre 1985, est applicable pour autant que la présente loi n’y déroge pas.
@@ -248,8 +249,8 @@ les 30 jours après la fin de l’empêchement.
 Art. 27 Délai pour le retour de la déclaration d’impôt
 1 La formule de déclaration doit être retournée au département dans le délai fixé par lui sur cette formule. Ce délai doit être de 30 jours au moins à compter de la remise de la formule
 au contribuable.
-
 2 Le département peut accorder des prolongations de délai.
+
 3 Le contribuable doit retourner la formule de déclaration, même s’il n’est pas taxable ni imposable.
 Art. 28 Obligation de réclamer la formule et publication
 1 Le fait de n’avoir pas reçu de formule de déclaration ne dispense pas du paiement des impôts, ni de l’obligation de faire une déclaration.
@@ -328,9 +329,9 @@ taux d’imposition, le montant de l’impôt et, le cas échéant, la période 
 Art. 37 Taxation d’office
 1 Le département procède à une taxation d’office sur la base d’une appréciation consciencieuse si, malgré sommation, le contribuable n’a pas satisfait à ses obligations de procédure ou
 si les éléments imposables ne peuvent être déterminés avec toute la précision voulue faute de données suffisantes. Elle se fonde sur tous les indices concluants dont elle a
-
 connaissance et peut prendre notamment en considération les coefficients expérimentaux, l’évolution de la fortune et le train de vie du contribuable, l’évolution du bénéfice net, la réalité
 économique, à l’exclusion des formes juridiques qui servent à éluder l’impôt.
+
 2 La sommation est notifiée au contribuable sous forme d’un rappel recommandé avec fixation d’un délai de 10 jours et à ses frais.
 Art. 38 Taxation provisoire
 1 Le département peut procéder à une taxation provisoire sur la base des éléments déclarés, sans modification.
@@ -339,6 +340,92 @@ Art. 38 Taxation provisoire
 a) si le contribuable personne physique dépose sa formule de déclaration après la fin du premier semestre qui suit l’année fiscale;
 b) si le contribuable personne morale dépose sa formule de déclaration après la fin du neuvième mois qui suit la clôture de l’exercice social.
 4 Les articles 22, alinéas 2 à 4, et 37 sont réservés.
+
+Titre IIIA(38) Procédure en matière d’impôt à la source
+Art. 38A(38) Obligations du débiteur de la prestation imposable
+1 Le débiteur de la prestation imposable est responsable du paiement de l’impôt à la source. Il est tenu :
+a) de retenir l’impôt dû à l’échéance des prestations en espèces et de prélever auprès du contribuable l’impôt dû sur les autres prestations, en particulier sur les revenus en
+nature et les pourboires;
+b) de remettre au contribuable un relevé ou une attestation indiquant le montant de l’impôt retenu;
+c) de verser périodiquement les impôts à l’autorité fiscale compétente, d’établir à son intention les relevés y relatifs (listes récapitulatives) et de lui permettre de consulter tous les
+documents utiles au contrôle de la perception de l’impôt;
+d) de verser la part proportionnelle de l’impôt sur les options de collaborateur exercées à l’étranger; l’employeur doit la part proportionnelle de l’impôt même si l’avantage
+appréciable en argent est versé par une société du groupe à l’étranger.
+2 Il doit également retenir l’impôt lorsque le contribuable est assujetti dans un autre canton.
+3 Il reçoit une commission de perception fixée à 2% du montant total de l’impôt à la source. Pour les prestations en capital, la commission de perception s’élève à 1% du montant total
+de l’impôt à la source, mais au plus à 50 francs par prestation en capital en ce qui concerne l’impôt à la source de la Confédération, des cantons et des communes. Le Conseil d’Etat
+fixe les modalités relatives à la commission de perception par voie réglementaire.
+Art. 38B(38) Compétence territoriale
+1 Le débiteur de la prestation imposable calcule et prélève l’impôt à la source comme suit :
+a) pour les travailleurs définis à l’article 1 de la loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020 : selon le droit du canton dans lequel le
+travailleur est domicilié ou en séjour au regard du droit fiscal à l’échéance de la prestation imposable;
+b) pour les personnes définies aux articles 6 et 8 à 13 de la loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020 : selon le droit du canton dans
+lequel le débiteur de la prestation imposable est domicilié ou séjourne au regard du droit fiscal ou selon le droit du canton dans lequel il a son siège ou son administration à
+l’échéance de la prestation imposable; lorsque la prestation imposable est versée par un établissement stable situé dans un autre canton ou par un établissement stable
+appartenant à une entreprise dont le siège ou l’administration effective ne se situe pas en Suisse, le calcul et le prélèvement sont régis par le droit du canton dans lequel
+l’établissement stable se situe;
+c) pour les personnes définies à l’article 7 de la loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020 : selon le droit du canton dans lequel les
+artistes, sportifs ou conférenciers exercent leur activité.
+2 Si le travailleur au sens de l’article 6 de la loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020, est un résident à la semaine, l’alinéa 1, lettre a, du
+présent article, s’applique par analogie.
+3 Le débiteur de la prestation imposable verse l’impôt retenu au canton compétent prévu à l’alinéa 1 du présent article.
+4 Est compétent pour la taxation ordinaire ultérieure :
+a) pour les travailleurs au sens de l’alinéa 1, lettre a, du présent article : le canton dans lequel le contribuable était domicilié ou en séjour au regard du droit fiscal à la fin de la
+période fiscale ou de l’assujettissement;
+b) pour les personnes au sens de l’alinéa 1, lettre b, du présent article : le canton dans lequel le contribuable exerçait son activité à la fin de la période fiscale ou de
+l’assujettissement;
+c) pour les travailleurs au sens de l’alinéa 2 du présent article : le canton dans lequel le contribuable séjournait à la semaine à la fin de la période fiscale ou de l’assujettissement.
+Art. 38C(38) Collaboration du contribuable et du débiteur de la prestation imposable
+Le contribuable et le débiteur de la prestation imposable doivent, sur demande de l’autorité fiscale, donner tous renseignements oraux ou écrits sur les éléments déterminants pour la
+perception de l’impôt à la source. Les articles 25 à 34 s’appliquent par analogie.
+Art. 38D(38) Obligation d’être représenté
+Les personnes qui demandent une taxation ordinaire ultérieure en application de l’article 15 de la loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier
+2020,doivent fournir les documents requis et indiquer une adresse de notification en Suisse. A défaut d’une telle adresse ou si l’adresse indiquée perd de sa validité pendant la
+procédure de taxation, l’autorité fiscale impartit au contribuable un délai approprié pour l’indication d’une nouvelle adresse de notification. Si ce délai échoit sans avoir été utilisé, l’impôt
+à la source se substitue à l’impôt cantonal et communal sur le revenu de l’activité lucrative perçu selon la procédure ordinaire. L’article 41, alinéa 3, de la présente loi est applicable par
+analogie.
+Art. 38E (38) Rectification de l’impôt à la source à la demande du contribuable et du débiteur de la prestation imposable
+1 Le contribuable peut, jusqu’au 31 mars de l’année fiscale qui suit l’échéance de la prestation, exiger que l’autorité fiscale rende une décision relative à l’existence et l’étendue de
+l’assujettissement :
+a) s’il conteste l’impôt à la source indiqué sur l’attestation mentionnée à l’article 38A, alinéa 1, lettre b, ou;
+b) si l’employeur ne lui a pas remis l’attestation mentionnée à l’article 38A, alinéa 1, lettre b.
+2 Le débiteur de la prestation imposable peut, jusqu’au 31 mars de l’année fiscale qui suit l’échéance de la prestation, exiger que l’autorité fiscale rende une décision relative à
+l’existence et à l’étendue de l’assujettissement.
+3 Le débiteur de la prestation imposable est tenu d’opérer la retenue jusqu’à l’entrée en force de la décision.
+Art. 38F(38) Rectification de l’impôt à la source par l’autorité fiscale
+1 Afin de tenir compte des revenus réellement perçus par le contribuable, l’autorité fiscale rectifie l’imposition dans les cas suivants :
+a) lorsque les époux vivant en ménage commun exercent tous deux une activité lucrative ou perçoivent des revenus acquis en compensation (doubles gagnants) et sont, de ce
+fait, soumis à la retenue calculée selon le barème C intégrant un revenu théoriquement perçu par le conjoint, tel que prévu dans le règlement d’exécution visé à l’article 19 de la
+loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020;
+b) lorsque le contribuable a exercé au cours de l’exercice plusieurs activités;
+c) lorsque le contribuable a acquis des revenus en compensation, tels que définis dans le règlement d’exécution visé à l’article 19 de la loi sur l’imposition à la source des
+personnes physiques et morales, du 16 janvier 2020.
+2 La rectification au sens de l’alinéa 1, lettre a, du présent article, est calculée au moyen des barèmes prévus dans le règlement d’exécution visé à l’article 19 de la loi sur l’imposition à
+la source des personnes physiques et morales, du 16 janvier 2020.
+3 La prescription du droit de taxer prévue à l’article 22 de la présente loi s’applique.
+Art. 38G(38) Décisions
+1 En application des articles 38E et 38F, l’autorité fiscale rend une décision qui peut rectifier ou confirmer l’impôt à la source prélevé par le débiteur de la prestation imposable.
+2 La facture émise par l’autorité fiscale sur la base de la liste récapitulative établie par le débiteur de la prestation imposable, conformément à l’article 38A, alinéa 1, lettre c, est
+assimilée à une décision de taxation.
+Art. 38H(38) Taxation d’office
+Le contribuable ou le débiteur de la prestation imposable qui n’a pas répondu à une demande de renseignements ou de justification que l’autorité fiscale lui a adressée est taxé d’office
+après notification, à ses frais, d’un rappel recommandé avec fixation d’un délai. L’article 37 s’applique.
+Art. 38I(38) Paiement complémentaire et restitution de l’impôt
+1 Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n’en a effectué aucune, l’autorité fiscale l’oblige à s’acquitter de l’impôt qui n’a pas été retenu. Le
+droit du débiteur de se retourner contre le contribuable est réservé.
+2 Lorsque le débiteur de la prestation imposable a opéré une retenue d’impôt insuffisante ou n’en a effectué aucune et que l’autorité fiscale n’est pas en mesure de recouvrer
+
+ultérieurement cet impôt auprès de ce débiteur, elle oblige le contribuable à acquitter l’impôt à la source dû.
+3 Si le débiteur de la prestation imposable a opéré une retenue trop élevée, il doit restituer la différence au contribuable.
+4 Si le débiteur de la prestation imposable a procédé à une retenue d’impôt trop élevée et a déjà remis la liste récapitulative visée à l’article 38A, alinéa 1, lettre c, à l’autorité fiscale
+compétente, celle-ci restitue le surplus directement au contribuable.
+Art. 38J (38) Relations intercantonales
+1 Le canton compétent pour la taxation en vertu de l’article 38B, alinéa 4, a droit aux montants d’impôt à la source retenus par d’autres cantons au cours de l’année civile. Si l’impôt
+perçu est trop élevé, la différence est remboursée au travailleur; s’il est insuffisant, la différence est réclamée a posteriori.
+2 Les cantons se prêtent gratuitement l’assistance administrative et l’entraide judiciaire pour le prélèvement de l’impôt à la source.
+Art. 38K(38) Voies de droit
+Le contribuable ou le débiteur de la prestation imposable peut s’opposer à une décision en matière d’imposition à la source en présentant une réclamation selon l’article 39. Les articles
+40 à 43 s’appliquent par analogie.
 
 Titre IV Réclamation
 Art. 39 Conditions
@@ -476,8 +563,8 @@ au moins 48 heures à l’avance. La convocation précise que les héritiers ont
 5 Les héritiers peuvent proposer au juge de paix la désignation d’un notaire de leur choix.
 6 Le département ou le notaire procède conformément aux articles 106 à 109 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012,
 et consigne toutes observations faites par les héritiers ou l'Etat.(27)
-
 7 L’inventaire est dressé sous le contrôle du département.
+
 8 L’inventaire peut être complété et corrigé en tout temps.
 9 L’inventaire est signé par les personnes ayant assisté à l’opération, le notaire et le fonctionnaire membre du département. Les héritiers doivent déclarer, avant la signature, que
 l’inventaire est sincère, exact et complet. La signature de l’inventaire officiel par les héritiers n’emporte pas pour eux acceptation de la succession.
@@ -543,8 +630,9 @@ Chapitre II Soustraction d’impôt
 Art. 69 Soustraction consommée
 1 Le contribuable qui, intentionnellement ou par négligence, fait en sorte qu’une taxation ne soit pas effectuée alors qu’elle aurait dû l’être, ou qu’une taxation entrée en force soit
 incomplète,
+celui qui, tenu de percevoir l’impôt à la source, ne le retient pas ou ne retient qu’un montant insuffisant, que ce soit intentionnellement ou par négligence,
 celui qui, intentionnellement ou par négligence, obtient une restitution d’impôt illégale ou une remise d’impôt injustifiée,
-est puni d’une amende.
+est puni d’une amende. (38)
 2 En règle générale, l’amende est fixée au montant de l’impôt soustrait. Si la faute est légère, l’amende peut être réduite jusqu’au tiers de ce montant; si la faute est grave, elle peut au
 plus être triplée.
 3 Lorsque le contribuable dénonce spontanément et pour la première fois une soustraction d’impôt, il est renoncé à la poursuite pénale (dénonciation spontanée non punissable), à
@@ -555,8 +643,8 @@ c) qu’il s’efforce d’acquitter le rappel d’impôt dû. (18)
 4 Pour toute dénonciation spontanée ultérieure, l’amende est réduite au cinquième de l’impôt soustrait si les conditions prévues à l’alinéa 3 sont remplies. (18)
 Art. 70 Tentative de soustraction
 1 Celui qui tente de se soustraire à l’impôt sera puni d’une amende.
-
 2 L’amende est fixée aux deux tiers de la peine qui serait infligée si la soustraction avait été commise intentionnellement et consommée.
+
 Art. 71 Instigation, complicité, participation
 1 Celui qui incite à une soustraction d’impôt, y prête son assistance, la commet intentionnellement en qualité de représentant du contribuable ou y participe sera puni d’une amende
 fixée indépendamment de la peine encourue par le contribuable.
@@ -636,9 +724,9 @@ opposable tant au contribuable qu’à ces autres personnes. Un nouveau délai c
 moitié de sa durée initiale.
 
 Chapitre VI Perception et prescription des amendes et des frais
-
 Art. 78(10)
 Les amendes et les frais résultant de la procédure pénale sont perçus selon les dispositions de la loi relative à la perception et aux garanties des impôts des personnes physiques et
+
 des personnes morales, du 26 juin 2008.
 
 Titre II Délits
@@ -649,6 +737,11 @@ peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.(4)
 2 La répression de la soustraction d’impôt demeure réservée.
 3 En cas de dénonciation spontanée d’une soustraction d’impôt au sens des articles 69, alinéa 3, ou 74A, alinéa 1, il est renoncé à la poursuite pénale pour toutes les autres infractions
 commises dans le but de soustraire des impôts. Cette disposition s’applique également aux cas visés aux articles 71, alinéa 3, et 74A, alinéas 3 et 4. (18)
+Art. 79A(38) Détournement de l’impôt à la source
+1 Celui qui, tenu de percevoir l’impôt à la source, détourne les montants perçus à son profit ou à celui d’un tiers sera puni d’une peine privative de liberté de 3 ans au plus ou d’une
+peine pécuniaire. Une peine avec sursis peut être assortie d’une amende de 10 000 francs au plus.
+2 En cas de dénonciation spontanée au sens des articles 69, alinéa 3, ou 74A, alinéa 1, il est renoncé à la poursuite pénale pour détournement de l’impôt à la source et pour les autres
+infractions commises dans le but de détourner des impôts à la source. Cette disposition s’applique également aux cas visés aux articles 71, alinéa 3, et 74A, alinéas 3 et 4.
 Art. 80(4) Procédure
 1 Le département dénonce le délit fiscal au Ministère public. (19)
 2 Les dispositions du code de procédure pénale suisse, du 5 octobre 2007, s’appliquent. (25)
@@ -805,26 +898,25 @@ n.t. : 12/1s
 
 34. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr. 1;
 n.t. : 12/1k
+35. n.t. : 62/10
 
 25.01.2018 24.03.2018
 
-35. n.t. : 62/10
-
-s
-
 a. annulation de la loi 11803 (ad 34/1e, 34/2, 34/4)
-(Arrêt de la chambre constitutionnelle
-de la Cour de justice ACST/20/2017
-du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018)
+(Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018)
 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/1f)
-37. n.: 29/3; n.t. : 39/1
+37. n. : 29/3; n.t. : 39/1
+38. n. : 1/d, titre IIIA de la 2 e partie, 38A, 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A;
+
+—
+
+n.t. : 69/1
 
 15.02.2014 15.02.2014
 
 27.04.2018 01.01.2019
 —
 
-—
-
 18.02.2019 18.02.2019
 19.05.2019 01.01.2020
+16.01.2020 01.01.2021
