@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/99904/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/202032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'hôtellerie et la restauration (LHR)
-du 11.11.1993 (état au 01.05.2019)
+du 11.11.1993 (état au 01.01.2021)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 31 et 32quater de la Constitution fédérale,
@@ -234,33 +234,23 @@ tient compte de l'étendue et de l'importance des différentes catégories
 d'établissements.
 
 Art. 10
-1
+1–2
 …*
-
-Vente de boissons alcooliques *
-
-2
-
-…*
-
 3
-
-Les autorisations R et S sont délivrées exclusivement
 
 a
 b
 c
 d
 
+Vente de boissons alcooliques *
+
+Les autorisations R et S sont délivrées exclusivement
 aux magasins d'alimentation,
 aux magasins spécialisés dans les boissons et aux établissements de
 production de boissons,
 aux services de livraison à domicile, et
 aux drogueries et pharmacies.
-
-5
-
-935.11
 
 3 Heures d'ouverture
 Art. 11
@@ -268,6 +258,11 @@ Horaire d'exploitation
 1
 Les établissements d'hôtellerie et de restauration ne peuvent pas ouvrir avant
 05.00 heures et doivent fermer au plus tard à 00.30 heure le lendemain.
+
+5
+
+935.11
+
 2
 
 Les établissements peuvent fixer librement leur horaire d'exploitation dans
@@ -311,33 +306,34 @@ L’autorité compétente peut autoriser une prolongation de l’horaire jusqu�
 choisir librement.
 2
 
+Les autorisations de manifestations à choisir librement
+
 a
 b
 c
-
-Les autorisations de manifestations à choisir librement
 
 doivent être payées d’avance;
 échoient à la fin de l'année civile sans possibilité de remboursement et
 ne peuvent pas être transmises à un autre établissement.
 3
 L’autorité compétente peut autoriser une prolongation de l’horaire jusqu’à 5
-heures du lendemain au plus tard au moyen d’autorisations uniques supplémentaires pour des manifestations spéciales ou au moyen d’autorisations générales de dépassement de l’horaire.
-
-935.11
-
-6
-
+heures du lendemain au plus tard au moyen d’autorisations uniques supplé mentaires pour des manifestations spéciales ou au moyen d’autorisations générales de dépassement de l’horaire.
 Art. 15
 Exceptions
 1
 Une autorisation de dépassement d'horaire n'est pas nécessaire pour
 a
 b
-c
 
 les nuits libres,
 le service des clients hébergés dans le même établissement,
+
+935.11
+
+6
+
+c
+
 les manifestations privées dans des locaux au bénéfice d'une autorisation
 d'exploiter E, et
 d
@@ -367,18 +363,14 @@ dans les exploitations viticoles.
 3
 S'il est servi plus que des échantillons, une autorisation d'établissement occasionnel est requise.
 Art. 17
-Jeux
+Jeux d'argent *
 1
-Les jeux dont les gains en espèces ou en nature dépendent uniquement du
-hasard sont interdits dans les établissements d'hôtellerie et de restauration.
-2
+Les jeux d'argent dans les établissements d'hôtellerie et de restauration sont
+régis par les législations fédérale et cantonale sur les jeux d'argent. *
+2–3
 
-La législation fédérale sur les loteries est réservée.
+…*
 
-3
-
-L'exploitation des casinos nécessite, en plus de l'autorisation d'exploiter, une
-concession de jeu selon l'article 35 de la Constitution fédérale.
 Art. 18
 Boîtes de nuit
 1
@@ -386,14 +378,14 @@ Le striptease et les autres représentations analogues nécessitent une autorisa
 2
 
 L'autorité compétente fixe les charges nécessaires à la protection des artistes.
+3
+
+Elle interdit toute représentation qui constitue une violation de la dignité humaine.
 
 7
 
 935.11
 
-3
-
-Elle interdit toute représentation qui constitue une violation de la dignité humaine.
 Art. 18a * Prostitution
 1
 La mise à disposition de locaux destinés à l’exercice de la prostitution requiert
@@ -505,7 +497,7 @@ Art. 22
 Remplacement
 1
 La personne responsable qui s'absente plus d'un mois désigne une personne
-appropriée pour la remplacer et communique le nom de cette dernière à l'auto rité qui délivre les autorisations.
+appropriée pour la remplacer et communique le nom de cette dernière à l'autorité qui délivre les autorisations.
 2
 
 Elle reste responsable du respect de toutes les prescriptions.
@@ -683,19 +675,7 @@ l'article 20, l'autorité qui délivre les autorisations lui impartit un délai 
 L’autorité qui délivre les autorisations peut refuser d’impartir un délai selon
 l’alinéa 2 si un tel délai a déjà été octroyé pour le même établissement au
 cours des cinq dernières années. *
-Art. 33 *
-
-…
-
-Art. 34 *
-
-…
-
-Art. 35 *
-
-…
-
-Art. 36 *
+Art. 33–36 *
 
 …
 
@@ -718,30 +698,29 @@ Fermeture
 L'autorité qui délivre les autorisations ordonne la fermeture d'un établissement
 a
 b
-c
-d
-e
 
 lorsqu'il est exploité sans autorisation;
 lorsqu'il n'y a pas de personne responsable ou qu'elle ne possède pas les
 aptitudes requises;
+c
 lorsque la tranquillité ou l'ordre dans un établissement sont sérieusement
 troublés ou des personnes directement menacées;
+d
 lorsque la sécurité n'est plus assurée;
+e
 lorsque les améliorations nécessaires de l'établissement ou de ses installations n'ont pas été effectuées en dépit d'une sommation écrite, ou
-
-13
-
-935.11
-
 f
-
 lorsque les redevances selon l'article 41 n'ont pas été payées en dépit
 d'une sommation écrite.
 2
 Elle peut en outre ordonner la fermeture temporaire de l’établissement jusqu’à
 trois mois lorsque la personne responsable ne remplit qu’insuffisamment ses
 obligations. *
+
+13
+
+935.11
+
 3
 
 La décision doit indiquer si la fermeture est ordonnée en vertu de l’alinéa 1 ou
@@ -788,10 +767,6 @@ l’acquisition d’une formation selon l’article 20 ou la fréquentation de c
 spécialisés,
 la mise à disposition d’un service d’ordre.
 
-935.11
-
-14
-
 8 Redevances
 Art. 41
 Principe
@@ -800,6 +775,11 @@ Le canton perçoit pour les autorisations qui comprennent le droit de servir ou
 de vendre des boissons alcooliques une redevance d'alcool qu'il verse au
 Fonds de lutte contre les toxicomanies de la Direction cantonale de la santé
 publique et de la prévoyance sociale aux fins de lutter contre l'alcoolisme.
+
+935.11
+
+14
+
 2
 
 Les redevances sont fixées à la réception de l'établissement et perçues annuellement pour les autorisations d'exploiter; pour les autorisations uniques,
@@ -854,15 +834,11 @@ Perception
 1
 L'autorité qui délivre les autorisations perçoit les redevances ou charge la
 commune où se trouve l'établissement d'en assurer la perception.
-
-15
 2
 
-935.11
+a
 
 Répondent solidairement de la redevance annuelle
-
-a
 
 toutes les personnes qui ont dirigé l'établissement en question au cours
 de l'année, ainsi que
@@ -871,6 +847,11 @@ le ou la propriétaire de l'immeuble.
 3
 La redevance est réduite de quatre cinquièmes sur requête si l'établissement
 reste fermé pendant plus de six mois.
+
+15
+
+935.11
+
 Art. 45
 Recouvrement
 1
@@ -878,10 +859,10 @@ La redevance est perçue a posteriori si les activités soumises à la présente
 sont exercées sans les autorisations nécessaires.
 2
 
-Il peut être perçu, en sus, une redevance répressive qui n'excède pas le quin tuple du montant normalement dû.
+Il peut être perçu, en sus, une redevance répressive qui n'excède pas le quintuple du montant normalement dû.
 3
 
-La plainte pénale est réservée dans les cas graves en lieu et place de la re devance répressive.
+La plainte pénale est réservée dans les cas graves en lieu et place de la redevance répressive.
 Art. 46
 Remboursement et remise
 1
@@ -915,15 +896,21 @@ sont jugés par la Direction de l'économie publique. *
 Les décisions rendues par les associations professionnelles bernoises d'hôtellerie et de restauration concernant l'admission aux cours et aux examens ou
 le refus de délivrer un certificat de capacité selon l'article 20 ne peuvent être attaquées que si elles sont liées à la reprise d'un établissement d'hôtellerie et de
 restauration.
+3
+
+Au surplus, la loi de coordination du 21 mars 1994 (LCoord) 1) et la loi du 23
+mai 1989 sur la procédure et la juridiction administratives (LPJA) 2) sont applicables. *
+
+1)
+2)
+
+RSB 724.1
+RSB 155.21
 
 935.11
 
 16
 
-3
-
-Au surplus, la loi de coordination du 21 mars 1994 (LCoord) 1) et la loi du 23
-mai 1989 sur la procédure et la juridiction administratives (LPJA) 2) sont applicables. *
 Art. 49
 Dispositions pénales *
 1
@@ -964,34 +951,33 @@ a
 b
 c
 d
-e
-f
-g
-1)
-2)
 
 d'autres autorités chargées de l'exécution de la présente loi,
 la police du feu et la police des denrées alimentaires,
 la Régie fédérale des alcools,
 les services cantonaux chargés de l’exécution du droit du travail et des
 étrangers,
+e
 les services cantonaux chargés de la formation professionnelle,
+f
 l'Office de contrôle de la Convention collective nationale de travail pour
 les hôtels, restaurants et cafés, et
+g
 les autorités de poursuite pénale.
-RSB 724.1
-RSB 155.21
-
-17
-
-935.11
-
 3
-
 L’ouverture ou la reprise d’un établissement ainsi que l’organisation d’une manifestation peuvent en outre être communiquées aux autorités fiscales.
 4
 
 L'autorité qui délivre les autorisations est compétente pour les communications prescrites par la loi sur l'alcool1).2)
+1)
+2)
+
+RS 680
+Ancien alinéa 3
+
+17
+
+935.11
 
 10 Dispositions transitoires et finales
 Art. 52
@@ -1012,7 +998,7 @@ Fonds de l'hôtellerie et de la restauration
 1
 L'avoir du Fonds de l'hôtellerie et de la restauration est transféré au Fonds de
 l'hôtellerie conformément à la loi du 12 février 1990 sur l'encouragement du
-tourisme3).
+tourisme1).
 2
 
 Il est employé en premier lieu pour honorer les engagements pris en vertu de
@@ -1033,27 +1019,23 @@ doivent en général être adaptées à ce dernier.
 3
 
 Si, pour des raisons particulières, l'adaptation est impossible, les établissements sont maintenus.
-1)
-2)
-3)
-
-RS 680
-Ancien alinéa 3
-Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
-
-935.11
-
-18
-
 Art. 56
 Modification d'actes législatifs
 1
 Les actes législatifs ci-après sont modifiés comme suit:
 1.
 2.
+1)
+2)
 
-Loi du 12 février sur l'encouragement du tourisme (RSB 935.211)4)
+Loi du 12 février sur l'encouragement du tourisme (RSB 935.211)2)
 Loi du 3 décembre 1961 sur les œuvres sociales (RSB 860.1)
+Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
+Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
+
+935.11
+
+18
 
 Art. 57
 Abrogation de textes législatifs
@@ -1079,16 +1061,12 @@ dans un délai de deux ans à compter de l'entrée en vigueur de la présente mo
 
 Berne, le 11 novembre 1993
 
-Au nom du Grand Conseil,
-le président: Bieri
-le vice-chancelier: Krähenbühl
-
 ACE n° 1205 du 13 avril 1994:
 entrée en vigueur le 1er juillet 1994
 
-4)
-
-Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
+Au nom du Grand Conseil,
+le président: Bieri
+le vice-chancelier: Krähenbühl
 
 19
 
@@ -1323,6 +1301,10 @@ Décision
 13.06.2018
 13.06.2018
 13.06.2018
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 20
 Entrée en vigueur
@@ -1334,6 +1316,10 @@ Entrée en vigueur
 01.05.2019
 01.05.2019
 01.05.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -1349,6 +1335,10 @@ Art. 18a
 Art. 21a
 Titre T1
 Art. T1-1
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17 al. 3
 
 modifié
 modifié
@@ -1358,6 +1348,10 @@ introduit
 introduit
 introduit
 introduit
+titre modifié
+modifié
+abrogé
+abrogé
 
 08-51
 09-26
@@ -1367,6 +1361,10 @@ introduit
 19-013
 19-013
 19-013
+20-115
+20-115
+20-115
+20-115
 
 21
 
@@ -1388,6 +1386,10 @@ Art. 14
 Art. 15 al. 3
 Art. 16 al. 1
 Art. 16 al. 2, a
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17 al. 3
 Art. 18a
 Art. 20 al. 1
 Art. 21a
@@ -1414,10 +1416,6 @@ Art. 38 al. 4
 Art. 39
 Art. 40
 Art. 48 al. 1
-Art. 48 al. 1
-Art. 48 al. 3
-Art. 49
-Art. 49 al. 1
 
 11.11.1993
 21.11.2007
@@ -1430,6 +1428,10 @@ Art. 49 al. 1
 21.11.2007
 10.04.2000
 10.04.2000
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 07.06.2012
 29.10.1997
 13.06.2018
@@ -1456,10 +1458,6 @@ Art. 49 al. 1
 21.11.2007
 21.11.2007
 10.04.2000
-29.10.2008
-10.04.2000
-10.04.2000
-21.11.2007
 
 Entrée en vigueur
 01.07.1994
@@ -1473,6 +1471,10 @@ Entrée en vigueur
 01.07.2008
 01.12.2000
 01.12.2000
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.04.2013
 01.01.1998
 01.05.2019
@@ -1499,10 +1501,6 @@ Entrée en vigueur
 01.07.2008
 01.07.2008
 01.12.2000
-01.01.2009
-01.12.2000
-01.12.2000
-01.07.2008
 
 Modification
 
@@ -1519,6 +1517,10 @@ modifié
 abrogé
 modifié
 modifié
+titre modifié
+modifié
+abrogé
+abrogé
 introduit
 modifié
 introduit
@@ -1544,10 +1546,6 @@ introduit
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-titre modifié
 modifié
 
 94-37
@@ -1561,6 +1559,10 @@ modifié
 08-51
 00-74
 00-74
+20-115
+20-115
+20-115
+20-115
 13-1
 97-94
 19-013
@@ -1587,10 +1589,6 @@ modifié
 08-51
 08-51
 00-74
-08-123
-00-74
-00-74
-08-51
 
 935.11
 
@@ -1600,6 +1598,10 @@ Elément
 
 Décision
 
+Art. 48 al. 1
+Art. 48 al. 3
+Art. 49
+Art. 49 al. 1
 Art. 49 al. 1, f
 Art. 49 al. 2
 Art. 49 al. 2
@@ -1609,6 +1611,10 @@ Art. 51
 Titre T1
 Art. T1-1
 
+29.10.2008
+10.04.2000
+10.04.2000
+21.11.2007
 21.11.2007
 14.12.2004
 10.09.2008
@@ -1619,6 +1625,10 @@ Art. T1-1
 13.06.2018
 
 Entrée en vigueur
+01.01.2009
+01.12.2000
+01.12.2000
+01.07.2008
 01.07.2008
 01.01.2007
 01.07.2009
@@ -1632,6 +1642,10 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+titre modifié
+modifié
 abrogé
 modifié
 modifié
@@ -1641,6 +1655,10 @@ modifié
 introduit
 introduit
 
+08-123
+00-74
+00-74
+08-51
 08-51
 06-129
 09-26
