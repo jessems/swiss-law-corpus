@@ -1,86 +1,71 @@
 ---
 jurisdiction: "NW"
 number: "742.111"
-title: "Verordnung zur Prämienverbilligung für das Jahr 2020"
+title: "Verordnung zur Prämienverbilligung für das Jahr 2021"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/180956/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.111/versions/729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32110"
-format: "pdf"
+format: "lexwork"
 ---
 
 742.111
-Verordnung
-zur Prämienverbilligung für das Jahr 2020
-vom 17. Dezember 20191
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 5, 12,
-18, 19, 20, 25 und 37 des Einführungsgesetzes vom 25. Oktober 2006
-zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)2,
-bes c h l ies s t:
-§1
-1
+Verordnung<br>zur Prämienverbilligung für das Jahr 2021
 
-Selbstbehalt, Anteil Reinvermögen
+vom 15.12.2020 (Stand 01.01.2021)
 
-Der Selbstbehalt für das Jahr 2020 beträgt 12 Prozent.
+Der Regierungsrat von Nidwalden,
 
-2 Der für die Berechnung des Selbstbehalts massgebende Anteil des
-anrechenbaren Reinvermögens beträgt 20 Prozent.
+gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 5, 12, 18, 19, 20, 25 und 37 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)[^1],
 
-§2
+beschliesst:
 
-Richtprämien
+###### § 1 Selbstbehalt, Anteil Reinvermögen
 
-1 Die Richtprämien für das Jahr 2020 betragen für Bezügerinnen und
-Bezüger von Ergänzungsleistungen bei Erwachsenen Fr. 4'632.-, für
-junge Erwachsene Fr. 3'504.- und für Kinder Fr. 1'116.-.
-2 Die Richtprämien für die übrigen Personen betragen für Erwachsene
-Fr. 4'428.-, für junge Erwachsene Fr. 3'408.- und für Kinder Fr. 1'056.-.
+<sup>1</sup> Der Selbstbehalt für das Jahr 2021 beträgt 11 Prozent.
 
-§3
+<sup>2</sup> Der für die Berechnung des Selbstbehalts massgebende Anteil des anrechenbaren Reinvermögens beträgt 20 Prozent.
 
-Steuerperiode
+###### § 2 Richtprämien
 
-Für die Prämienverbilligung im Jahre 2020 ist die Steuerperiode 2018
-massgebend; ist diese nicht rechtskräftig veranlagt, ist die Steuerperiode
-2017 massgebend.
-§4
+<sup>1</sup> Die Richtprämien für das Jahr 2021 betragen für Bezügerinnen und Bezüger von Ergänzungsleistungen bei Erwachsenen Fr. 4'716.–, für junge Erwachsene Fr. 3'540.– und für Kinder Fr. 1'140.–.
 
-Prämienverbilligung bei Quellensteuer
+<sup>2</sup> Die Richtprämien für die übrigen Personen betragen für Erwachsene Fr. 4'428.–, für junge Erwachsene Fr. 3'408.– und für Kinder Fr. 1'056.–.
 
-Für das Jahr 2020 gelten bei Personen, die an der Quelle besteuert werden, 80 Prozent des der Quellensteuer zugrunde liegenden Einkommens
-als massgebender Steuerwert.
+###### § 3 Steuerperiode
 
-Stand: 15. Januar 2020
+<sup>1</sup> Für die Prämienverbilligung im Jahre 2021 ist die Steuerperiode 2019 massgebend; ist diese nicht rechtskräftig veranlagt, ist die Steuerperiode 2018 massgebend.
 
-1
+###### § 4 Prämienverbilligung bei Quellensteuer
 
-742.111
-§5
+<sup>1</sup> Für das Jahr 2021 gelten bei Personen, die an der Quelle besteuert werden, 80 Prozent des der Quellensteuer zugrunde liegenden Einkommens als massgebender Steuerwert. Massgebende Steuerperiode ist das Jahr 2020.
 
-Ausschluss geringfügiger Beträge
+###### § 5 Ausschluss geringfügiger Beträge
 
-Beträge unter Fr. 100.- sind von der Auszahlung ausgeschlossen.
-§6
+<sup>1</sup> Beträge unter Fr. 100.– sind von der Auszahlung ausgeschlossen.
 
-Aufhebung bisherigen Rechts
+###### § 6 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Dezember 2018 zur Prämienverbilligung für das
-Jahr 20193 wird aufgehoben.
-§7
+<sup>1</sup> Die Verordnung vom 17. Dezember 2019 zur Prämienverbilligung für das Jahr 2020[^2] wird aufgehoben.
 
-Inkrafttreten
+###### § 7 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2020 in Kraft.
-__________________
-1
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 
-A 2020, 20
-NG 742.1
-3
-A 2019, 12
-2
+A 2020, 2517
 
-2
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.12.2020 | 01.01.2021 | Erlass | Erstfassung | A 2020, 2517 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.12.2020 | 01.01.2021 | Erstfassung | A 2020, 2517 |
+
+[^1]: NG 742.1
+[^2]: A 2020, 20
