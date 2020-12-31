@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (avec annexe)"
 lang: "fr"
-version: "2020-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20200121/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20200121-fr-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20210101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 22 septembre 1987
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1988
 
-(Etat le 21 janvier 2020)
+(Etat le 1<sup>er</sup> janvier 2021)
 
 *Préambule*
 
@@ -122,7 +122,7 @@ Les pays développés Parties contractantes fournissent aux pays en développeme
 
 <sup>3.</sup> Ses réunions sont convoquées par le Secrétaire général et sauf décision contraire des Parties contractantes, se tiennent au siège du Conseil.
 
-<sup>4.</sup> Au sein du Comité du système harmonisé, chaque Partie contractante a droit à une voix, néanmoins, aux fins de la présente Convention et sans préjudice de toute Convention qui serait conclue à l’avenir, lorsqu’une Union douanière ou économique ainsi qu’un ou plusieurs de ses Etats membres sont Parties contractantes, ces Parties contractantes n’émettent ensemble qu’un seul vote. De même, lorsque tous les Etats membres d’une Union douanière ou économique qui peut devenir Partie contractante aux termes des dispositions de l’art. 11 b) deviennent Parties contractantes, ils n’émettent ensemble qu’un seul vote.
+<sup>4.</sup> Au sein du Comité du système harmonisé, chaque Partie contractante a droit à une voix, néanmoins, aux fins de la présente Convention et sans préjudice de toute Convention qui serait conclue à l’avenir, lorsqu’une Union douanière ou économique ainsi qu’un ou plusieurs de ses États membres sont Parties contractantes, ces Parties contractantes n’émettent ensemble qu’un seul vote. De même, lorsque tous les États membres d’une Union douanière ou économique qui peut devenir Partie contractante aux termes des dispositions de l’art. 11 b) deviennent Parties contractantes, ils n’émettent ensemble qu’un seul vote.
 
 <sup>5.</sup> Le Comité du système harmonisé élit son Président ainsi qu’un ou plusieurs Vice‑Présidents.
 
@@ -142,19 +142,25 @@ Le Comité du système harmonisé exerce, compte tenu des dispositions de l’ar
 - b) il rédige des notes explicatives, des avis de classement et d’autres avis pour l’interprétation du Système harmonisé;
 - c) il formule des recommandations afin d’assurer une interprétation et une application uniformes du Système harmonisé,
 - d) il réunit et diffuse tous renseignements relatifs à l’application du Système harmonisé;
-- e) il fournit, d’office ou sur demande, des renseignements ou conseils sur toutes les questions relatives au classement des marchandises dans le Système harmonisé aux Parties contractantes, aux Etats membres du Conseil ainsi qu’aux organisations intergouvernementales et autres organisations internationales que le Comité estime appropriées;
+- e) il fournit, d’office ou sur demande, des renseignements ou conseils sur toutes les questions relatives au classement des marchandises dans le Système harmonisé aux Parties contractantes, aux États membres du Conseil ainsi qu’aux organisations intergouvernementales et autres organisations internationales que le Comité estime appropriées;
 - f) il présente à chaque session du Conseil des rapports sur ses activités, y compris des propositions d’amendement, de notes explicatives, d’avis de classement et d’autres avis;
 - g) il exerce, en ce qui concerne le Système harmonisé, tous autres pouvoirs ou fonctions que le Conseil ou les Parties contractantes peuvent juger utiles.
 
 <sup>2.</sup> Les décisions administratives du Comité du système harmonisé qui ont des incidences budgétaires sont soumises à l’approbation du Conseil.
 
-###### Art. 8 Rôle du Conseil
+###### Art. 8[^4] Rôle du Conseil et procédure de réexamen
 
-<sup>1.</sup> Le Conseil examine les propositions d’amendement à la présente Convention élaborées par le Comité du système harmonisé et les recommande aux Parties contractantes conformément à la procédure de l’art. 16, à moins qu’un Etat membre du Conseil qui est Partie contractante à la présente Convention ne demande que tout ou partie des propositions en cause ne soit renvoyé devant le Comité pour un nouvel examen.
+<sup>1.</sup> Le Conseil examine les propositions d’amendement à la présente Convention élaborées par le Comité du Système harmonisé et les recommande aux Parties contractantes conformément à la procédure de l’art. 16, à moins qu’un État membre du Conseil qui est Partie contractante à la présente Convention ne demande que tout ou partie des propositions en cause ne soit renvoyé devant le Comité pour un nouvel examen.
 
-<sup>2.</sup> Les notes explicatives, les avis de classement, les autres avis se rapportant à l’interprétation du Système harmonisé et les recommandations visant à assurer une interprétation et une application uniformes du Système harmonisé qui ont été rédigés au cours d’une session du Comité du système harmonisé conformément aux dispositions du par. 1 de l’art. 7, sont réputés avoir été approuvés par le Conseil si, avant la fin du deuxième mois qui suit celui au cours duquel cette session a été close, aucune Partie contractante à la présente Convention n’a notifié au Secrétaire général qu’elle demande que la question soit soumise au Conseil.
+<sup>2.</sup> Sous réserve des par. 3 à 6 du présent article, toute Partie contractante à la présente Convention peut, à l’égard des notes explicatives, des avis de classement, des autres avis se rapportant à l’interprétation du Système harmonisé et des recommandations visant à assurer une interprétation et une application uniformes du Système harmonisé rédigés par le Comité du Système harmonisé, formuler une demande 1°) de réexamen de la question par le Comité du Système harmonisé ou 2°) de soumission de la question au Conseil. Aucune Partie contractante ne peut demander le réexamen par le Comité du Système harmonisé ou la soumission au Conseil d’une question au titre du présent paragraphe, dès lors que la question a déjà été réexaminée à deux reprises par le Comité du Système harmonisé.
 
-<sup>3.</sup> Lorsque le Conseil est saisi d’une question conformément aux dispositions du par. 2 du présent article, il approuve lesdits notes explicatives, avis de classement, autres avis ou recommandations, à moins qu’un Etat membre du Conseil qui est Partie contractante à la présente Convention ne demande à les renvoyer en totalité ou en partie devant le Comité pour un nouvel examen.
+<sup>3.</sup> Les notes explicatives, les avis de classement, les autres avis se rapportant à l’interprétation du Système harmonisé et les recommandations visant à assurer une interprétation et une application uniformes du Système harmonisé qui ont été rédigés au cours d’une session du Comité du Système harmonisé conformément aux dispositions du par. 1 de l’art. 7, sont réputés avoir été approuvés par le Conseil si, à la fin du deuxième mois qui suit celui au cours duquel cette session a été close, aucune Partie contractante à la présente Convention n’a notifié au Secrétaire général qu’elle formule une demande de réexamen par le Comité du Système harmonisé ou de soumission au Conseil conformément aux dispositions du par. 2 du présent article.
+
+<sup>4.</sup> Dès lors que le Conseil est saisi d’une question conformément aux dispositions du par. 2 du présent article, il approuve lesdites notes explicatives, avis de classement, autres avis ou recommandations, à moins qu’un État membre du Conseil qui est Partie contractante à la présente Convention ne demande à les renvoyer en totalité ou en partie devant le Comité du Système harmonisé pour un nouvel examen.
+
+<sup>5.</sup> Le Comité du Système harmonisé examine toute question ayant fait l’objet d’une demande de réexamen à la première session suivant son renvoi, conformément aux par. 2 à 4 du présent article, et prend une décision lors de la même session, sauf si des circonstances s’y opposent.
+
+<sup>6.</sup> Conformément aux dispositions du par. 2 du présent article, le Comité du Système harmonisé peut réexaminer toute note explicative, tout avis de classement, tout autre avis se rapportant à l’interprétation du Système harmonisé ou toute recommandation relative au Système harmonisé, deux fois au plus après leur première rédaction par le Comité du Système harmonisé.
 
 ###### Art. 9 Taux des droits de douane
 
@@ -174,33 +180,33 @@ Les Parties contractantes ne prennent, par la présente Convention, aucun engage
 
 Peuvent devenir Parties contractantes à la présente Convention:
 
-- a) les Etats membres du Conseil;
-- b) les Unions douanières ou économiques auxquelles la compétence a été transférée pour conclure des traités à l’égard de certaines ou de toutes les matières régies par la présente Convention; et
-- c) tout autre Etat auquel le Secrétaire général adresse une invitation à cette fin conformément aux instructions du Conseil.
+- a) les États membres du Conseil;
+- b) les Unions douanières ou économiques auxquelles la compétence a été transférée pour conclure des traités à l’égard de certaines ou de toutes les matières régies par la présente Convention, et
+- c) tout autre État auquel le Secrétaire général adresse une invitation à cette fin conformément aux instructions du Conseil.
 
 ###### Art. 12 Procédure pour devenir Partie contractante
 
 <sup>1.</sup>
 
-Tout Etat ou Union douanière ou économique remplissant les conditions requises peut devenir Partie contractante à la présente Convention:
+Tout État ou Union douanière ou économique remplissant les conditions requises peut devenir Partie contractante à la présente Convention:
 
 - a) en la signant, sans réserve de ratification;
-- b) en déposant un instrument de ratification après l’avoir signée sous réserve de ratification; ou
+- b) en déposant un instrument de ratification après l’avoir signée sous réserve de ratification, ou
 - c) en y adhérant après que la Convention a cessé d’être ouverte à la signature.
 
-<sup>2.</sup> La présente Convention est ouverte jusqu’au 31 décembre 1986 au siège du Conseil, à Bruxelles, à la signature des Etats et des Unions douanières ou économiques visés à l’art. 11. Après cette date, elle sera ouverte à leur adhésion.
+<sup>2.</sup> La présente Convention est ouverte jusqu’au 31 décembre 1986 au siège du Conseil, à Bruxelles, à la signature des États et des Unions douanières ou économiques visés à l’art. 11. Après cette date, elle sera ouverte à leur adhésion.
 
 <sup>3.</sup> Les instruments de ratification ou d’adhésion sont déposés auprès du Secrétaire général.
 
 ###### Art. 13 Entrée en vigueur
 
-1.[^4] La présente Convention entre en vigueur le 1<sup>er</sup> janvier qui suit immédiatement après trois mois au moins la date à laquelle un minimum de dix‑sept Etats ou Unions douanières ou économiques visés à l’art. 11 ci‑dessus l’ont signée sans réserve de ratification ou ont déposé leurs instruments de ratification ou d’adhésion, mais pas avant le 1<sup>er</sup> janvier 1988.
+1.[^5] La présente Convention entre en vigueur le 1<sup>er</sup> janvier qui suit immédiatement après trois mois au moins la date à laquelle un minimum de dix‑sept États ou Unions douanières ou économiques visés à l’art. 11 ci‑dessus l’ont signée sans réserve de ratification ou ont déposé leurs instruments de ratification ou d’adhésion, mais pas avant le 1<sup>er</sup> janvier 1988.
 
-<sup>2.</sup> A l’égard de tout Etat ou Union douanière ou économique qui signe la présente Convention sans réserve de ratification, qui la ratifie ou y adhère après que le nombre minimal requis au par. 1 du présent article a été atteint, la présente Convention entre en vigueur le 1<sup>er</sup> janvier qui suit dans un délai de douze mois au moins et de vingt‑quatre mois au plus la date à laquelle, sans préciser une date plus rapprochée, cet Etat ou cette Union douanière ou économique a signé la Convention sans réserve de ratification ou déposé son instrument de ratification ou d’adhésion. Toutefois, la date d’entrée en vigueur découlant des dispositions du présent paragraphe ne peut pas être antérieure à celle prévue au par. 1 du présent article.
+<sup>2.</sup> À l’égard de tout État ou Union douanière ou économique qui signe la présente Convention sans réserve de ratification, qui la ratifie ou y adhère après que le nombre minimal requis au par. 1 du présent article a été atteint, la présente Convention entre en vigueur le 1<sup>er</sup> janvier qui suit dans un délai de douze mois au moins et de vingt‑quatre mois au plus la date à laquelle, sans préciser une date plus rapprochée, cet État ou cette Union douanière ou économique a signé la Convention sans réserve de ratification ou déposé son instrument de ratification ou d’adhésion. Toutefois, la date d’entrée en vigueur découlant des dispositions du présent paragraphe ne peut pas être antérieure à celle prévue au par. 1 du présent article.
 
 ###### Art. 14 Application par les territoires dépendants
 
-<sup>1.</sup> Tout Etat peut, soit au moment de devenir Partie contractante à la présente Convention, soit ultérieurement, notifier au Secrétaire général que cette Convention s’étend à l’ensemble ou à certains des territoires dont les relations internationales sont placées sous sa responsabilité et qui sont désignés dans la notification. Cette notification prend effet le 1<sup>er</sup> janvier qui suit dans un délai de douze mois au moins et de vingt‑quatre mois au plus la date à laquelle le Secrétaire général la reçoit, sauf si une date plus rapprochée y est précisée. Toutefois, la présente Convention ne peut devenir applicable à ces territoires avant son entrée en vigueur à l’égard de l’Etat intéressé.
+<sup>1.</sup> Tout État peut, soit au moment de devenir Partie contractante à la présente Convention, soit ultérieurement, notifier au Secrétaire général que cette Convention s’étend à l’ensemble ou à certains des territoires dont les relations internationales sont placées sous sa responsabilité et qui sont désignés dans la notification. Cette notification prend effet le 1<sup>er</sup> janvier qui suit dans un délai de douze mois au moins et de vingt‑quatre mois au plus la date à laquelle le Secrétaire général la reçoit, sauf si une date plus rapprochée y est précisée. Toutefois, la présente Convention ne peut devenir applicable à ces territoires avant son entrée en vigueur à l’égard de l’État intéressé.
 
 <sup>2.</sup> La présente Convention cesse d’être applicable au territoire désigné à la date à laquelle les relations internationales de ce territoire ne sont plus placées sous la responsabilité de la Partie contractante ou à toute date antérieure notifiée au Secrétaire général dans les conditions prévues à l’art. 15.
 
@@ -223,16 +229,16 @@ Les amendements acceptés entrent en vigueur pour toutes les Parties contractant
 - a) dans le cas où l’amendement recommandé est notifié avant le 1<sup>er</sup> avril, le 1<sup>er</sup> janvier de la deuxième année qui suit la date de cette notification, ou
 - b) dans le cas où l’amendement recommandé est notifié le 1<sup>er</sup> avril ou ultérieurement, le 1<sup>er</sup> janvier de la troisième année qui suit la date de cette notification.
 
-<sup>5.</sup> A la date visée au par. 4 de présent article, les nomenclatures statistiques de chaque Partie contractante ainsi que sa nomenclature tarifaire ou, dans le cas prévu au par. 1 c) de l’art. 3 sa nomenclature tarifaire et statistique combinée, doivent être rendues conformes au Système harmonisé amendé.
+<sup>5.</sup> À la date visée au par. 4 de présent article, les nomenclatures statistiques de chaque Partie contractante ainsi que sa nomenclature tarifaire ou, dans le cas prévu au par. 1 c) de l’art. 3 sa nomenclature tarifaire et statistique combinée, doivent être rendues conformes au Système harmonisé amendé.
 
-<sup>6.</sup> Tout Etat ou Union douanière ou économique qui signe la présente Convention sans réserve de ratification, qui la ratifie ou qui y adhère est réputé avoir accepté les amendements qui, à la date à laquelle cet Etat ou cette Union est devenu Partie contractante, sont entrés en vigueur ou ont été acceptés conformément aux dispositions du par. 3 du présent article.
+<sup>6.</sup> Tout État ou Union douanière ou économique qui signe la présente Convention sans réserve de ratification, qui la ratifie ou qui y adhère est réputé avoir accepté les amendements qui, à la date à laquelle cet État ou cette Union est devenu Partie contractante, sont entrés en vigueur ou ont été acceptés conformément aux dispositions du par. 3 du présent article.
 
 ###### Art. 17 Droits des Parties contractantes à l’égard du Système harmonisé
 
 En ce qui concerne les questions relatives au Système harmonisé, le par. 4 de l’art. 6, l’art. 8 et le par. 2 de l’art. 16 confèrent à chaque Partie contractante des droits:
 
-- a) à l’égard de toutes les parties du Système harmonisé qu’elle applique conformément aux dispositions de la présente Convention; ou
-- b) jusqu’à la date à laquelle la présente Convention entre en vigueur à son égard conformément aux dispositions de l’art. 13, à l’égard de toutes les parties du Système harmonisé qu’elle est tenue d’appliquer à cette date conformément aux dispositions de la présente Convention; ou
+- a) à l’égard de toutes les parties du Système harmonisé qu’elle applique conformément aux dispositions de la présente Convention, ou
+- b) jusqu’à la date à laquelle la présente Convention entre en vigueur à son égard conformément aux dispositions de l’art. 13, à l’égard de toutes les parties du Système harmonisé qu’elle est tenue d’appliquer à cette date conformément aux dispositions de la présente Convention, ou
 - c) à l’égard de toutes les parties du Système harmonisé à condition qu’elle se soit formellement engagée à appliquer le Système harmonisé complet à six chiffres dans le délai de trois ans visé au par. 5 de l’art. 4 et jusqu’à l’expiration de ce délai.
 
 ###### Art. 18 Réserves
@@ -241,7 +247,7 @@ Aucune réserve à la présente Convention n’est admise.
 
 ###### Art. 19 Notifications par le Secrétaire général
 
-Le Secrétaire général notifie aux Parties contractantes, aux autres Etats signataires, aux Etats membres du Conseil qui ne sont pas Parties contractantes à la présente Convention et au Secrétaire général de l’Organisation des Nations Unies:
+Le Secrétaire général notifie aux Parties contractantes, aux autres États signataires, aux États membres du Conseil qui ne sont pas Parties contractantes à la présente Convention et au Secrétaire général de l’Organisation des Nations Unies:
 
 - a) les notifications reçues conformément à l’art. 4;
 - b) les signatures, ratifications et adhésions visées à l’art. 12;
@@ -254,11 +260,11 @@ Le Secrétaire général notifie aux Parties contractantes, aux autres Etats sig
 
 ###### Art. 20 Enregistrement auprès des Nations Unies
 
-Conformément à l’Art. 102 de la Charte des Nations Unies[^5], la présente Convention est enregistrée au Secrétariat des Nations Unies à la requête du Secrétaire général du Conseil.
+Conformément à l’Art. 102 de la Charte des Nations Unies[^6], la présente Convention est enregistrée au Secrétariat des Nations Unies à la requête du Secrétaire général du Conseil.
 
 *En foi de quoi,* les soussignés à ce dûment autorisés ont signé la présente Convention.
 
-Fait à Bruxelles, le 14 juin 1983, en langues française et anglaise, les deux textes faisant également foi, en un seul exemplaire qui est déposé auprès du Secrétaire général du Conseil qui en transmet des copies certifiées conformes à tous les Etats et à toutes les Unions douanières ou économiques visés dans l’art. 11.
+Fait à Bruxelles, le 14 juin 1983, en langues française et anglaise, les deux textes faisant également foi, en un seul exemplaire qui est déposé auprès du Secrétaire général du Conseil qui en transmet des copies certifiées conformes à tous les États et à toutes les Unions douanières ou économiques visés dans l’art. 11.
 
 (Suivent les signatures)
 
@@ -278,7 +284,7 @@ Les modifications de l’annexe ont été notifiées de la manière suivante par
 
 Champ d’application le 21 janvier 2020
 
-| Etats parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 25 novembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Albanie | 16 mai | 2012 A | 1<sup>er</sup> janvier | 2014 |
@@ -324,19 +330,19 @@ Champ d’application le 21 janvier 2020
 | Cuba | 3 novembre | 1995 A | 1<sup>er</sup> janvier | 1997 |
 | Danemark | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Djibouti | 12 juin | 2015 A | 1<sup>er</sup> septembre | 2015 |
-| Egypte | 27 mai | 1999 A | 1<sup>er</sup> janvier | 2000 |
-| Emirats arabes unis | 27 juin | 2002 A | 1<sup>er</sup> juillet | 2002 |
-| Equateur | 22 octobre | 2008 A | 1<sup>er</sup> janvier | 2010 |
-| Erythrée | 17 janvier | 2003 A | 17 janvier | 2003 |
+| Égypte | 27 mai | 1999 A | 1<sup>er</sup> janvier | 2000 |
+| Émirats arabes unis | 27 juin | 2002 A | 1<sup>er</sup> juillet | 2002 |
+| Équateur | 22 octobre | 2008 A | 1<sup>er</sup> janvier | 2010 |
+| Érythrée | 17 janvier | 2003 A | 17 janvier | 2003 |
 | Espagne | 28 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Estonie | 26 mai | 1993 A | 1<sup>er</sup> janvier | 1995 |
 | Eswatini | 26 novembre | 1985 Si | 1<sup>er</sup> janvier | 1988 |
-| Etats-Unis | 31 octobre | 1988 A | 1<sup>er</sup> janvier | 1989 |
-| Ethiopie | 1<sup>er</sup> mars | 1995 A | 1<sup>er</sup> mars | 1995 |
+| États-Unis | 31 octobre | 1988 A | 1<sup>er</sup> janvier | 1989 |
+| Éthiopie | 1<sup>er</sup> mars | 1995 A | 1<sup>er</sup> mars | 1995 |
 | Fidji | 23 décembre | 1997 A | 1<sup>er</sup> janvier | 1998 |
 | Finlande | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | France | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
-| [tab] Iles de Wallis-et-Futuna | 24 mai | 1989 | 1<sup>er</sup> avril | 1989 |
+| [tab] Îles de Wallis-et-Futuna | 24 mai | 1989 | 1<sup>er</sup> avril | 1989 |
 | [tab] Nouvelle-Calédonie | 20 avril | 1988 | 1<sup>er</sup> janvier | 1988 |
 | [tab] Polynésie française | 20 avril | 1988 | 1<sup>er</sup> janvier | 1989 |
 | [tab] Saint-Pierre-et-Miquelon | 20 avril | 1988 | 1<sup>er</sup> janvier | 1988 |
@@ -410,7 +416,7 @@ Champ d’application le 21 janvier 2020
 | Roumanie | 5 décembre | 1996 A | 1<sup>er</sup> janvier | 1997 |
 | Royaume-Uni | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | [tab] Guernesey | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
-| [tab] Ile de Man | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
+| [tab] Île de Man | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | [tab] Jersey | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Russie | 18 juin | 1996 | 1<sup>er</sup> janvier | 1997 |
 | Rwanda | 27 juillet | 1992 A | 1<sup>er</sup> janvier | 1993 |
@@ -445,5 +451,6 @@ Champ d’application le 21 janvier 2020
 [^1]: RO 1987 2685
 [^2]: RO 1960 311. Cette Conv. a été dénoncée par la Suisse avec effet au 31 déc. 1988 (RO 1988 1299).
 [^3]: RS 0.631.121.2
-[^4]: Nouvelle teneur selon l’art. 1er du Prot. d’amendement du 24 juin 1986, en vigueur pour la Suisse depuis le 1er janv. 1988 (RO 1987 2699).
-[^5]: RS 0.120
+[^4]: Nouvelle teneur selon l'amendement adopté par le secrétaire général de l’Organisation mondiale des douanes du 11 juil. 2018, en vigueur le 1er janv. 2021 (RO 2021 225)
+[^5]: Nouvelle teneur selon l’art. 1er du Prot. d’amendement du 24 juin 1986, en vigueur pour la Suisse depuis le 1er janv. 1988 (RO 1987 2699).
+[^6]: RS 0.120
