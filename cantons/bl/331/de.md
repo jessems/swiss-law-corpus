@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2020-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/331/versions/2549/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/331/versions/2718/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2762"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Staats- und Gemeindesteuern \*
 
 (Steuergesetz)
 
-Vom 07.02.1974 (Stand 01.01.2020)
+Vom 07.02.1974 (Stand 01.01.2021)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^1]
 
@@ -319,7 +319,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^1]
 - e.<sup>ter</sup> \* Einkünfte aus Anteilen an kollektiven Kapitalanlagen sind steuerbar, soweit die Gesamterträge die Erträge aus direktem Grundbesitz übersteigen;
 - e.<sup>quater</sup> \* Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie, die nach dem 31.12.1998 abgeschlossen wurden, im Erlebensfall oder beim Rückkauf, ausser wenn diese Versicherungen der Vorsorge dienen. Als der Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60. Altersjahr des Versicherten auf Grund eines mindestens fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres begründet wurde. In diesem Fall ist die Leistung steuerfrei;
 - f. \* Unterhaltsbeiträge, die der geschiedene oder getrennt lebende Ehegatte für sich und die unter seiner elterlichen Sorge stehenden Kinder erhält;
-- g. \* die einzelnen Gewinne von über CHF 1'000 aus einer Lotterie oder einer lotterieähnlichen Veranstaltung;
+- g. \* …
 - h. jeder andere Anfall von Vermögen, der nach basellandschaftlichem Recht nicht der für Erbschaften, Schenkungen und dergleichen vorgesehenen Sonderbesteuerung unterliegt;
 - i. \* ein bei der Rückgabe von Beteiligungsrechten im Sinne von Art. 4a des Bundesgesetzes vom 13. Oktober 1965 über die Verrechnungssteuer an die Kapitalgesellschaft oder Genossenschaft erzielter Vermögensertrag gilt in dem Jahr als realisiert, in welchem die Verrechnungssteuerforderung entsteht.
 
@@ -478,8 +478,10 @@ Bei einem steuerlichen Brandlagerwert von über CHF 435'000 beträgt der Eigenmi
 - i. \* der Erlös aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen gehören;
 - k. \* die Ergänzungsleistungen, Hilflosenentschädigungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung, sowie die Hilflosenrenten der Schweizerischen Unfallversicherungsanstalt;
 - l. \* die Zahlung von Genugtuungssummen;
-- m. \* die bei Glücksspielen in Spielbanken gemäss Bundesgesetz vom 18. Dezember 1998 über Glücksspiele und Spielbanken erzielten Gewinne;
-- n. \* die einzelnen Gewinne bis zu einem Betrag von CHF 1'000 aus einer Lotterie oder einer lotterieähnlichen Veranstaltung.
+- m. \* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Bundesgesetz vom 29. September 2017[^6] über Geldspiele (Geldspielgesetz, BGS) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
+- n. \* die einzelnen Gewinne bis zum Betrag von CHF 1 Mio. aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+- o. \* die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
+- p. \* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e BGS diesem nicht unterstehen, sofern die Grenze von CHF 1‘000.– nicht überschritten wird.
 
 ###### § 29 III. Ermittlung des Reineinkommens – 1. Abzüge
 
@@ -491,7 +493,7 @@ Bei einem steuerlichen Brandlagerwert von über CHF 435'000 beträgt der Eigenmi
 - c. \* die nachgewiesenen und selbst getragenen Kosten, jedoch höchstens CHF 10'000.– pro Jahr, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
 - d. \* die Beiträge des Arbeitgebers an Einrichtungen der beruflichen Vorsorge zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 - d<sup>bis</sup>. \* die von Arbeitnehmern und Selbständigerwerbenden nach Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und anderen Beiträge zum Erwerb von Ansprüchen aus Einrichtungen der beruflichen Vorsorge;
-- d<sup>ter</sup>. \* Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge im Sinne und im Umfang von Art. 82 BVG[^6];
+- d<sup>ter</sup>. \* Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge im Sinne und im Umfang von Art. 82 BVG[^7];
 - d<sup>quater</sup>. \* Beiträge des Versicherten für den Einkauf von Beitragsjahren der beruflichen Vorsorge, wenn die Altersleistungen nach dem 31. Dezember 2001 zu laufen beginnen oder fällig werden;
 - e. die notwendigen Kosten für die Verwaltung des Vermögens, dazu bei Liegenschaften die Aufwendungen für den Unterhalt;
 - f. \* die privaten Schuldzinsen im Umfang des nach § 24 steuerbaren Vermögensertrages und weiterer CHF 50'000;
@@ -504,10 +506,10 @@ Bei einem steuerlichen Brandlagerwert von über CHF 435'000 beträgt der Eigenmi
   -  ein 1. Abschluss auf der Sekundarstufe II vorliegt; oder
   -  das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum 1. Abschluss auf der Sekundarstufe II handelt;
 - l. \* die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind, sowie an Bund, Kantone, Gemeinden und deren Anstalten;
-- l<sup>bis</sup>. \* die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von CHF 10'000 an politische Parteien, die im Parteienregister nach Art. 76a des Bundesgesetzes vom 17. Dezember 1976[^7] über die politischen Rechte eingetragen sind, im Landrat vertreten sind oder bei den letzten Wahlen des Landrates mindestens 3% der Stimmen erreicht haben;
-- m. \* die behinderungsbedingten Kosten des Steuerpflichtigen und der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002[^8], soweit der Steuerpflichtige die Kosten selber trägt;
+- l<sup>bis</sup>. \* die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von CHF 10'000 an politische Parteien, die im Parteienregister nach Art. 76a des Bundesgesetzes vom 17. Dezember 1976[^8] über die politischen Rechte eingetragen sind, im Landrat vertreten sind oder bei den letzten Wahlen des Landrates mindestens 3% der Stimmen erreicht haben;
+- m. \* die behinderungsbedingten Kosten des Steuerpflichtigen und der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002[^9], soweit der Steuerpflichtige die Kosten selber trägt;
 - n. \* die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt;
-- o. \* die Einsatzkosten im Umfang von 5% der einzelnen Gewinne aus einer Lotterie oder einer lotterieähnlichen Veranstaltung, jedoch höchstens CHF 5'000.
+- o. \* als Einsatzkosten 5 %, jedoch höchstens CHF 5‘000.– von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach § 28 Bst. n–p steuerfrei sind; von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach § 28 Bst. n werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens CHF 25‘000.– abgezogen.
 
 <sup>2</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Der Steuerpflichtige kann für solche Liegenschaften für jede Steuerperiode anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Der Pauschalabzug beträgt bei über 10-jährigen Gebäuden 25 % und bei bis zu 10-jährigen Gebäuden 20 % des Eigenmietwertes für selbst genutzte Liegenschaften oder des Bruttomietertrages. Das Nähere regelt der Regierungsrat. \*
 
@@ -613,7 +615,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 36<sup>ter</sup> \* 5. Vereinfachtes Abrechnungsverfahren
 
-<sup>1</sup> Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5% zu erheben. Voraussetzung dazu ist, dass der Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Art. 2 und 3 des Bundesgesetzes vom 17. Juni 2005[^9] gegen die Schwarzarbeit entrichtet. Damit sind die Einkommenssteuern für diese Erwerbseinkünfte von Kanton, Gemeinde und Kirche abgegolten.
+<sup>1</sup> Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5% zu erheben. Voraussetzung dazu ist, dass der Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Art. 2 und 3 des Bundesgesetzes vom 17. Juni 2005[^10] gegen die Schwarzarbeit entrichtet. Damit sind die Einkommenssteuern für diese Erwerbseinkünfte von Kanton, Gemeinde und Kirche abgegolten.
 
 <sup>2</sup> § 68f Absatz 1 Buchstabe a gilt sinngemäss.
 
@@ -728,7 +730,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>2</sup> Kapitalgesellschaften im Sinne von Absatz 1 Buchstabe a sind die Aktiengesellschaften, die Kommanditaktiengesellschaften und die Gesellschaften mit beschränkter Haftung. Andere juristische Personen gelten als Kapitalgesellschaften, wenn sie den Reingewinn ausschliesslich oder vorwiegend nach der Kapitalbeteiligung der Mitglieder verteilen.
 
-<sup>2<sup>bis</sup></sup> Den übrigen juristischen Personen im Sinne von Absatz 1 Buchstabe b gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Art. 58 des Kollektivanlagengesetzes vom 23. Juni 2006[^10] (KAG). Die Investmentgesellschaften mit festem Kapital nach Art. 110 KAG werden wie Kapitalgesellschaften besteuert. \*
+<sup>2<sup>bis</sup></sup> Den übrigen juristischen Personen im Sinne von Absatz 1 Buchstabe b gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Art. 58 des Kollektivanlagengesetzes vom 23. Juni 2006[^11] (KAG). Die Investmentgesellschaften mit festem Kapital nach Art. 110 KAG werden wie Kapitalgesellschaften besteuert. \*
 
 <sup>3</sup> Ausländische juristische Personen, Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit werden den inländischen juristischen Personen gleichgestellt, denen sie nach ihrer rechtlichen Natur oder tatsächlichen Gestalt am ähnlichsten sind. \*
 
@@ -751,17 +753,17 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>1</sup> Als Patente gelten:
 
-- a. Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000[^11] mit Benennung Schweiz;
-- b. Patente nach dem Patentgesetz vom 25. Juni 1954[^12];
+- a. Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000[^12] mit Benennung Schweiz;
+- b. Patente nach dem Patentgesetz vom 25. Juni 1954[^13];
 - c. ausländische Patente, die den Patenten nach den Bst. a und b entsprechen.
 
 <sup>2</sup> Als vergleichbare Rechte gelten:
 
-- a. ergänzende Schutzzertifikate nach dem Patentgesetz vom 25 Juni 1954[^13] und deren Verlängerung;
-- b. Topographien, die nach dem Topographiengesetz vom 9. Oktober 1992[^14] geschützt sind;
-- c. Pflanzensorten, die nach dem Sortenschutzgesetz vom 20. März 1975[^15] geschützt sind;
-- d. Unterlagen, die nach dem Heilmittelgesetz vom 15. Dezember 2000[^16] geschützt sind;
-- e. Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz vom 29. April 1998[^17] ein Berichtschutz besteht;
+- a. ergänzende Schutzzertifikate nach dem Patentgesetz vom 25 Juni 1954[^14] und deren Verlängerung;
+- b. Topographien, die nach dem Topographiengesetz vom 9. Oktober 1992[^15] geschützt sind;
+- c. Pflanzensorten, die nach dem Sortenschutzgesetz vom 20. März 1975[^16] geschützt sind;
+- d. Unterlagen, die nach dem Heilmittelgesetz vom 15. Dezember 2000[^17] geschützt sind;
+- e. Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz vom 29. April 1998[^18] ein Berichtschutz besteht;
 - f. ausländische Rechte, die den Rechten nach den Bst. a–e entsprechen.
 
 <sup>3</sup> Der Reinertrag aus Patenten und vergleichbaren Rechten wird auf Antrag der steuerpflichtigen Person im Verhältnis des qualifizierenden Forschungs- und Entwicklungsaufwands zum gesamten Forschungs- und Entwicklungsaufwand pro Patent oder vergleichbares Recht (Nexusquotient) mit einer Ermässigung von 90 % in die Berechnung des steuerbaren Reinertrags einbezogen.
@@ -772,7 +774,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>6</sup> In begründeten Fällen kann auf Antrag die Hinzurechnung gemäss Abs. 5 auf die ersten 5 Jahre seit der erstmaligen ermässigten Besteuerung verteilt werden.
 
-<sup>7</sup> Für die Anwendung der Abs. 3–5 gelten, gestützt auf Art. 24b Abs. 4 des Bundesgesetzes vom 14. Dezember 1990[^18] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden, die vom Bundesrat erlassenen Ausführungsbestimmungen.
+<sup>7</sup> Für die Anwendung der Abs. 3–5 gelten, gestützt auf Art. 24b Abs. 4 des Bundesgesetzes vom 14. Dezember 1990[^19] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden, die vom Bundesrat erlassenen Ausführungsbestimmungen.
 
 ###### § 53b \* 1b. Aufdeckung stiller Reserven bei Beginn der Steuerpflicht
 
@@ -806,7 +808,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>1</sup> Forschungs- und Entwicklungsaufwand, welcher der steuerpflichtigen Person direkt oder durch Dritte im Inland indirekt entstanden ist, kann auf Antrag über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand hinaus zu 20 % abgezogen werden.
 
-<sup>2</sup> Als Forschung und Entwicklung gelten die wissenschaftliche Forschung und die wissenschaftsbasierte Innovation nach Art. 2 des Bundesgesetzes vom 14. Dezember 2012[^19] über die Förderung der Forschung und der Innovation.
+<sup>2</sup> Als Forschung und Entwicklung gelten die wissenschaftliche Forschung und die wissenschaftsbasierte Innovation nach Art. 2 des Bundesgesetzes vom 14. Dezember 2012[^20] über die Förderung der Forschung und der Innovation.
 
 <sup>3</sup> Ein erhöhter Abzug ist zulässig auf:
 
@@ -973,7 +975,11 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>1</sup> Die Steuer wird von den Bruttoeinkünften berechnet.
 
-<sup>2</sup> Steuerbar sind alle Einkünfte aus Arbeitsverhältnissen, eingeschlossen Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, geldwerte Vorteile aus Mitarbeiterbeteiligungen und Naturalleistungen sowie die Ersatzeinkünfte wie Taggelder aus Kranken-, Unfall- und Arbeitslosenversicherung. \*
+<sup>2</sup> Steuerbar sind: \*
+
+- a. \* die Einkommen aus unselbstständiger Erwerbstätigkeit nach § 68a Abs. 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach § 24 Abs. 1 Bst. a;
+- b. \* die Ersatzeinkünfte wie Taggelder aus Kranken-, Unfall- und Arbeitslosenversicherung; und
+- c. \* die Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes vom 20. Dezember 1946[^21] über die Alters- und Hinterlassenenversicherung (AHVG).
 
 <sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
@@ -991,7 +997,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 68e \* 5. Abgegoltene Steuer
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren vom Erwerbseinkommen zu veranlagenden Staats- und Gemeindesteuer. Im Fall von § 68h bleibt die ordentliche Veranlagung vorbehalten.
+<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren vom Erwerbseinkommen zu veranlagenden Staats- und Gemeindesteuer. Nachträglich werden keine zusätzlichen Abzüge gewährt; in den Fällen von § 68h und § 68h<sup>bis</sup> bleibt die ordentliche Veranlagung vorbehalten. \*
 
 ###### § 68f \* 6. Mitwirkung des Schuldners der steuerbaren Leistung
 
@@ -1000,7 +1006,7 @@ insgesamt aber nicht mehr als 4,5%.
 - a. bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer vom Arbeitnehmer einzufordern;
 - b. dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den Steuerabzug auszustellen;
 - c. die Steuern periodisch der kantonalen Steuerverwaltung abzuliefern, mit ihr hierüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren;
-- d. im Falle von § 68h Absatz 2 die entsprechenden Steuerpflichtigen der kantonalen Steuerverwaltung zu melden.
+- d. \* im Falle von § 68h Abs. 1 Bst. a die entsprechenden Steuerpflichtigen der kantonalen Steuerverwaltung zu melden.
 
 <sup>2</sup> Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer. Der Steuerabzug an der Quelle ist auch dann vorzunehmen, wenn der Steuerpflichtige in einem anderen Kanton steuerpflichtig ist. \*
 
@@ -1012,11 +1018,34 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>2</sup> Der von der kantonalen Steuerverwaltung eingezogene Kirchensteueranteil wird im Verhältnis der im Kanton wohnhaften Glaubensangehörigen auf die 3 Landeskirchen aufgeteilt.
 
-###### § 68h \* 8. Vorbehalt der ordentlichen Veranlagung
+###### § 68h \* 8. Obligatorische nachträgliche ordentliche Veranlagung \*
 
-<sup>1</sup> Personen, die der Quellensteuer unterliegen, werden für Einkommen, das dem Steuerabzug an der Quelle nicht unterworfen ist, im ordentlichen Verfahren veranlagt. Für den Steuersatz gilt § 18 sinngemäss.
+<sup>1</sup> Personen, die nach § 68a Abs. 1 der Quellensteuer unterliegen, werden nachträglich im ordentlichen Verfahren veranlagt, wenn: \*
 
-<sup>2</sup> Sind die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte des Steuerpflichtigen oder seiner in ungetrennter Ehe lebenden Ehefrau in einem Kalenderjahr höher als ein durch den Regierungsrat festgelegter Betrag, so wird eine nachträgliche Veranlagung durchgeführt. Die an der Quelle abgezogene Steuer wird angerechnet.
+- a. \* ihr Bruttoeinkommen in einem Steuerjahr einen bestimmten Betrag erreicht oder übersteigt; oder
+- b. \* sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer unterliegen.
+
+<sup>2</sup> Das Eidgenössische Finanzdepartement legt den Betrag nach Abs. 1 Bst. a fest. \*
+
+<sup>3</sup> Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer Person nach Abs. 1 in rechtlich und tatsächlich ungetrennter Ehe lebt. \*
+
+<sup>4</sup> Personen mit Vermögen und Einkünften nach Abs. 1 Bst. b müssen das Formular für die Steuererklärung bis am 31. März des auf das Steuerjahr folgenden Jahres bei der kantonalen Steuerverwaltung verlangen. \*
+
+<sup>5</sup> Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht. \*
+
+<sup>6</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet. \*
+
+###### § 68h<sup>bis</sup> \* 9. Nachträgliche ordentliche Veranlagung auf Antrag
+
+<sup>1</sup> Personen, die nach § 68a Abs. 1 der Quellensteuer unterliegen und keine der Voraussetzungen nach § 68h Abs. 1 erfüllen, werden auf Antrag hin nachträglich im ordentlichen Verfahren veranlagt.
+
+<sup>2</sup> Der Antrag erstreckt sich auch auf den Ehegatten, der mit dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt.
+
+<sup>3</sup> Der Antrag muss bis am 31. März des auf das Steuerjahr folgenden Jahres eingereicht werden. Für Personen, welche die Schweiz verlassen, endet die Frist für die Einreichung des Antrags im Zeitpunkt der Abmeldung.
+
+<sup>4</sup> Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt.
+
+<sup>5</sup> § 68h Abs. 5 und 6 sind anwendbar.
 
 ###### § 68i \* II. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz – 1. Begriffsbestimmung
 
@@ -1024,15 +1053,23 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 68k \* 2. Arbeitnehmer
 
-<sup>1</sup> Wer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz für kurze Dauer oder als Grenzgänger oder Wochenaufenthalter in unselbständiger Stellung im Kanton erwerbstätig ist, entrichtet für sein Erwerbseinkommen die Quellensteuer nach den §§ 68a-68h.
+<sup>1</sup> Wer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz für kurze Dauer oder als Grenzgänger oder Wochenaufenthalter in unselbstständiger Stellung im Kanton erwerbstätig ist, entrichtet für sein Erwerbseinkommen die Quellensteuer nach den §§ 68a–68g. \*
 
-<sup>2</sup> Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus Mitarbeiterbeteiligungen gemäss § 24b Absatz 3 im Ausland wohnhaft sind, entrichten für diese geldwerten Vorteile die Quellensteuer nach den §§ 68a-68h anteilsmässig gemäss § 24d.
+<sup>2</sup> Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus Mitarbeiterbeteiligungen nach § 24b Abs. 3 im Ausland wohnhaft sind, entrichten für diese geldwerten Vorteile die Quellensteuer anteilsmässig nach § 24d. Die Steuer auf den geldwerten Vorteilen beträgt: \*
+
+- a. \* 14 % für die Staatssteuer;
+- b. \* 7 % für die Gemeindesteuer.
+
+<sup>3</sup> Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 36<sup>ter</sup> unterstehen. \*
 
 ###### § 68l \* 3. Künstler, Sportler und Referenten
 
 <sup>1</sup> Im Ausland wohnhafte Künstler, wie Bühnen-, Film-, Rundfunk- oder Fernsehkünstler, Musiker und Artisten, sowie Sportler und Referenten sind für Einkünfte aus ihrer im Kanton ausgeübten persönlichen Tätigkeit und damit verbundene Entschädigungen steuerpflichtig. Dies gilt auch für Einkünfte und Entschädigungen, die nicht ihm selber, sondern einem Dritten zufliessen, der seine Tätigkeit organisiert hat.
 
-<sup>2</sup> Der Regierungsrat setzt für die Staatssteuer den Steuertarif von den Bruttoeinkünften unter Berücksichtigung der Gewinnungskosten fest.
+<sup>2</sup> Der Regierungsrat setzt für die Staatsteuer den Steuertarif von den Bruttoeinkünften nach Abzug der Gewinnungskosten fest. Die Gewinnungskosten betragen: \*
+
+- a. \* 50 % der Bruttoeinkünfte bei Künstlern;
+- b. \* 20 % der Bruttoeinkünfte bei Sportlern sowie Referenten.
 
 <sup>3</sup> Die kantonale Steuerverwaltung ermittelt im Sinne von § 68d den für die Staats-, Gemeinde- und direkte Bundessteuer geltenden Gesamttarif.
 
@@ -1079,13 +1116,17 @@ insgesamt aber nicht mehr als 4,5%.
 - b. für über CHF 400'000 liegende Beträge
 - c. insgesamt aber nicht mehr als
 
+###### § 68o<sup>ter</sup> \*
+
+<sup>1</sup> Im Ausland wohnhafte Empfänger, die Leistungen nach Art. 18 Abs. 3 AHVG[^22] erhalten, werden für diese Leistungen an der Quelle besteuert. Der Regierungsrat setzt den Steuertarif fest.
+
 ###### § 68p \* 7. Arbeitnehmer bei internationalen Transporten
 
-<sup>1</sup> Im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, werden hiefür nach den §§ 68a-68h besteuert.
+<sup>1</sup> Im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffs oder eines Luftfahrzeugs oder bei einem Transport auf der Strasse für diese Leistungen Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, werden für diese Einkünfte nach den §§ 68a–68g besteuert; davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffs. \*
 
 ###### § 68q \* 8. Abgegoltene Steuer
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Staats- und Gemeindesteuer.
+<sup>1</sup> Die Quellensteuer tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Staats- und Gemeindesteuern auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt. \*
 
 ###### § 68r \* 9. Mitwirkung des Schuldners der steuerbaren Leistung
 
@@ -1105,6 +1146,24 @@ insgesamt aber nicht mehr als 4,5%.
 <sup>1</sup> Die kantonale Steuerverwaltung rechnet vierteljährlich mit Bund und Gemeinden über die an der Quelle erhobenen Steuern ab.
 
 <sup>2</sup> Einen prozentualen Anteil des Staats an den Quellensteuern gemäss § 68l erhält diejenige Gemeinde, in deren Gebiet die betreffenden Auftritte stattgefunden haben. Der Landrat legt den Prozentsatz des Anteils fest.
+
+###### § 68t \* 11. Nachträgliche ordentliche Veranlagung auf Antrag
+
+<sup>1</sup> Personen, die nach § 68k oder § 68p der Quellensteuer unterliegen, können für jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nachträgliche ordentliche Veranlagung beantragen, wenn:
+
+- a. der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der Einkünfte des Ehegatten, in der Schweiz steuerbar ist;
+- b. ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist; oder
+- c. eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in einem Doppelbesteuerungsabkommen vorgesehen sind.
+
+<sup>2</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+
+<sup>3</sup> Die Voraussetzungen nach Abs. 1 und das Verfahren regelt das Eidgenössische Finanzdepartement.
+
+###### § 68u \* 12. Nachträgliche ordentliche Veranlagung von Amtes wegen
+
+<sup>1</sup> Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, kann die kantonale Steuerverwaltung von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder zuungunsten der steuerpflichtigen Person verlangen.
+
+<sup>2</sup> Die Voraussetzungen dazu regelt das Eidgenössische Finanzdepartement.
 
 ## 1.3 Immobiliensteuern
 
@@ -1190,7 +1249,7 @@ insgesamt aber nicht mehr als 4,5%.
 - a. Kosten für Bauten, Umbauten, Bodenmeliorationen und andere dauernde Verbesserungen, die eine Werterhöhung des Grundstückes bewirkt haben;
 - b. Grundeigentümerbeiträge für den Anschluss des Grundstückes an Strassen und öffentliche Werke;
 - c. \* Kosten, die mit dem Erwerb und der Veräusserung des Grundstücks verbunden sind, mit Einschluss der üblichen Maklerprovision;
-- d. \* die Mehrwertabgabe gemäss § 3 Abs. 6 des Gesetzes vom 27. September 2018[^20] über die Abgeltung von Planungsmehrwerten.
+- d. \* die Mehrwertabgabe gemäss § 3 Abs. 6 des Gesetzes vom 27. September 2018[^23] über die Abgeltung von Planungsmehrwerten.
 
 <sup>2</sup> Aufwendungen, die bei der Einkommenssteuer bzw. Ertragssteuer als Abzüge berücksichtigt worden sind, können nicht mehr geltend gemacht werden.
 
@@ -1395,7 +1454,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>2</sup> Die Einreichungsfrist kann auf Gesuch hin verlängert werden.
 
-<sup>3</sup> Die vom Steuerpflichtigen oder von dessen gesetzlichem Vertreter unterschriebene Steuererklärung ist der Gemeindekanzlei des Wohnsitzes einzureichen.
+<sup>3</sup> Die vom Steuerpflichtigen oder von dessen gesetzlichem Vertreter unterschriebene Steuererklärung ist dem aufgedruckten Einreichungsort einzureichen. Bei elektronisch eingereichten Steuererklärungen wird nach Abs. 6 vorgegangen. \*
 
 <sup>4</sup> Juristische Personen sowie Inhaber und Teilhaber der im Handelsregister eingetragenen Geschäftsunternehmungen haben ihre Steuererklärung der kantonalen Steuerverwaltung einzureichen.
 
@@ -1437,7 +1496,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 107 III. Mitwirkung der Gemeinden bei der Steuerveranlagung
 
-<sup>1</sup> Die Gemeinden überprüfen die gemäss § 102 Absatz 3 bei ihnen einzureichenden Steuererklärungen auf Vollständigkeit. Sie verfahren gemäss § 105.
+<sup>1</sup> Die Gemeinden überprüfen die nach § 102 Abs. 3 ihnen zugewiesenen Steuererklärungen auf Vollständigkeit. Sie verfahren nach § 105. \*
 
 <sup>2</sup> Sie berichtigen und ergänzen die Steuerakten mit allen ihnen bekannten Tatsachen, die einer vollständigen Erfassung des steuerbaren Einkommens und Vermögens des Steuerpflichtigen dienlich sind. \*
 
@@ -1500,7 +1559,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 112 VI. Ausstandspflicht
 
-<sup>1</sup> Für den Ausstand von Beamten und Behördenmitgliedern gelten die Entsprechenden Vorschriften des Verwaltungsverfahrengesetz vom 13. Juni 1988[^21]. \*
+<sup>1</sup> Für den Ausstand von Beamten und Behördenmitgliedern gelten die Entsprechenden Vorschriften des Verwaltungsverfahrengesetz vom 13. Juni 1988[^24]. \*
 
 <sup>2</sup> ... \*
 
@@ -1583,7 +1642,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 121b \* 2. Verfügung
 
-<sup>1</sup> Ist der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, so kann er bis Ende März des auf die Fälligkeit der Steuer folgenden Kalenderjahres von der kantonalen Steuerverwaltung eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
+<sup>1</sup> Ist der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, oder hat der Steuerpflichtige von seinem Arbeitgeber keine Bescheinigung über den Steuerabzug erhalten, so kann er bis Ende März des auf die Fälligkeit der Steuer folgenden Steuerjahres von der kantonalen Steuerverwaltung eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen. \*
 
 <sup>2</sup> Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
 
@@ -1661,7 +1720,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 130 \* V. Gesetz über die Verfassungs- und Verwaltungsprozessordnung
 
-<sup>1</sup> Im Übrigen gelten für das Rekursverfahren die Vorschriften des Gesetzes vom 16. Dezember 1993[^22] über die Verfassungs- und Verwaltungsprozessordnung.
+<sup>1</sup> Im Übrigen gelten für das Rekursverfahren die Vorschriften des Gesetzes vom 16. Dezember 1993[^25] über die Verfassungs- und Verwaltungsprozessordnung.
 
 ### 2.2.3 Verwaltungsgerichtliche Beschwerde
 
@@ -1852,7 +1911,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 
-<sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes vom 11. April 1889[^23] über Schuldbetreibung und Konkurs ist nicht zulässig.
+<sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes vom 11. April 1889[^26] über Schuldbetreibung und Konkurs ist nicht zulässig.
 
 ###### § 145 \* XV. Löschung im Handelsregister
 
@@ -1919,7 +1978,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 149 II. Allgemeine Bestimmungen
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^24] (Art. 1-110) sind unter Vorbehalt nachstehender Vorschriften anwendbar. \*
+<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^27] (Art. 1-110) sind unter Vorbehalt nachstehender Vorschriften anwendbar. \*
 
 <sup>2</sup> In besonders leichten Fällen kann der Richter die Strafe nach freiem Ermessen mildern oder von einer Bestrafung Umgang nehmen.
 
@@ -1933,7 +1992,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 150 III. Verfahren
 
-<sup>1</sup> Die Steuervergehen nach § 148 werden nach der Schweizerischen Strafprozessordnung (StPO[^25]) verfolgt und beurteilt. \*
+<sup>1</sup> Die Steuervergehen nach § 148 werden nach der Schweizerischen Strafprozessordnung (StPO[^28]) verfolgt und beurteilt. \*
 
 <sup>2</sup> Für die Verfolgung dieser Delikte sind die basellandschaftlichen Strafverfolgungsbehörden auch dann ausschliesslich zuständig, wenn der Täter wegen einer anderen strafbaren Handlung gleichzeitig ausserhalb des Kantons verfolgt wird.
 
@@ -1990,7 +2049,7 @@ insgesamt aber nicht mehr als 4,5%.
 <sup>4</sup> Die straflose Selbstanzeige kann auch eingereicht werden: \*
 
 - a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
-- b. nach einer Umwandlung nach den Art. 53-68 des Fusionsgesetzes vom 3. Oktober 2003[^26] (FusG) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
+- b. nach einer Umwandlung nach den Art. 53-68 des Fusionsgesetzes vom 3. Oktober 2003[^29] (FusG) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
 - c. nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung (Art. 29 Bst. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>5</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt. \*
@@ -2040,7 +2099,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>1</sup> Der Angeschuldigte ist verpflichtet, Vorladungen Folge zu leisten, sämtliche von ihm verlangten Auskünfte zu geben, auf Verlangen die in seinem Besitz befindlichen Urkunden, Aufzeichnungen und sonstigen Belege vorzuweisen, Bescheinigungen zu beschaffen und Verzeichnisse anzufertigen.
 
-<sup>2</sup> Dritte sind unter Vorbehalt abweichender Vorschriften des Bundesrechts zu jeder Auskunft verpflichtet und haben auf Verlangen die in ihrem Besitz befindlichen Urkunden und sonstigen Beweismittel vorzulegen. Die Auskunft kann von denjenigen Personen verweigert werden, denen nach Schweizerischer Strafprozessordnung[^27] ein Zeugnisverweigerungsrecht zusteht sowie von Personen, die zum Steuerpflichtigen in einem Arbeitsverhältnis stehen. \*
+<sup>2</sup> Dritte sind unter Vorbehalt abweichender Vorschriften des Bundesrechts zu jeder Auskunft verpflichtet und haben auf Verlangen die in ihrem Besitz befindlichen Urkunden und sonstigen Beweismittel vorzulegen. Die Auskunft kann von denjenigen Personen verweigert werden, denen nach Schweizerischer Strafprozessordnung[^30] ein Zeugnisverweigerungsrecht zusteht sowie von Personen, die zum Steuerpflichtigen in einem Arbeitsverhältnis stehen. \*
 
 <sup>3</sup> Leistet der Angeschuldigte einer Aufforderung keine Folge, so wird aufgrund der vorhandenen Akten entschieden.
 
@@ -2162,28 +2221,28 @@ insgesamt aber nicht mehr als 4,5%.
 
 <sup>2</sup> Insbesondere sind als im Widerspruch stehend aufgehoben:
 
-- 1. das Gesetz vom 7. Juli 1952[^28] über die kantonalen Steuern;
-- 2. die Vollziehungsverordnung vom 22. Januar 1953[^29] zum Gesetz über die kantonalen Steuern;
-- 3. die Verordnung vom 30. November 1964[^30] für die Katasterschätzung;
+- 1. das Gesetz vom 7. Juli 1952[^31] über die kantonalen Steuern;
+- 2. die Vollziehungsverordnung vom 22. Januar 1953[^32] zum Gesetz über die kantonalen Steuern;
+- 3. die Verordnung vom 30. November 1964[^33] für die Katasterschätzung;
 - 4. die Steuerreglemente der Gemeinden über die Einkommens- und Vermögenssteuern der natürlichen sowie die Ertrags- und Kapitalsteuern der juristischen Personen;
-- 5. der Landratsbeschluss vom 27. September 1956[^31] über die Berechnung der finanziellen Leistungsfähigkeit der Gemeinden;
-- 6. § 3 des Gesetzes vom 12. Mai 1952[^32] Über die Beteiligung des Kantons und der Gemeinden an der finanziellen Erleichterung privatwirtschaftlicher Reservebildung für die Arbeitsbeschaffung.
+- 5. der Landratsbeschluss vom 27. September 1956[^34] über die Berechnung der finanziellen Leistungsfähigkeit der Gemeinden;
+- 6. § 3 des Gesetzes vom 12. Mai 1952[^35] Über die Beteiligung des Kantons und der Gemeinden an der finanziellen Erleichterung privatwirtschaftlicher Reservebildung für die Arbeitsbeschaffung.
 
 <sup>3</sup> Ferner werden aufgehoben:
 
-- 1. das Gesetz vom 22. Februar 1932[^33] betreffend ausserordentliche Staatsbeiträge an die Gemeinden;
-- 2. § 4 Absatz 2 des Gesetzes vom 14. Mai 1923[^34] betreffend das Kinematographenwesen;
+- 1. das Gesetz vom 22. Februar 1932[^36] betreffend ausserordentliche Staatsbeiträge an die Gemeinden;
+- 2. § 4 Absatz 2 des Gesetzes vom 14. Mai 1923[^37] betreffend das Kinematographenwesen;
 
 <sup>4</sup> Nachstehende Erlasse werden wie folgt geändert:
 
-- 1. das Besoldungsgesetz vom 14. November 1944[^35] ...[^36]
-- 2. das Gesetz vom 29. November 1951[^37] betreffend Abänderung von § 8 des Gesetzes über das Strassenwesen vom 30. November 1916 ...[^38]
-- 3. das Gesetz vom 24. Januar 1946[^39] über die Ergänzung des Gesetzes betreffend Felderregulierungen und Anregung von Feldwegen vom 2. September 1895/30. November 1931 ...[^40]
-- 4. das Schulgesetz vom 13. Juni 1946[^41] für den Kanton Basel-Landschaft ...[^42]
-- 5. das Gesetz vom 5. Oktober 1953[^43] über die finanzielle Beteiligung des Staates an der Errichtung, am Umbau und der Erweiterung der Schiessanlagen in den Gemeinden ...[^44]
-- 6. das Gesetz vom 18. April 1963[^45] betreffend die finanzielle Beteiligung des Staates an der Errichtung von Turn- und Sportanlagen ...[^46]
-- 7. das Gesetz vom 27. September 1948[^47] betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ...[^48]
-- 8. das Gesetz vom 21. Mai 1953[^49] über die Beitragsleistung an einfache Wohnbauten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen ...[^50]
+- 1. das Besoldungsgesetz vom 14. November 1944[^38] ...[^39]
+- 2. das Gesetz vom 29. November 1951[^40] betreffend Abänderung von § 8 des Gesetzes über das Strassenwesen vom 30. November 1916 ...[^41]
+- 3. das Gesetz vom 24. Januar 1946[^42] über die Ergänzung des Gesetzes betreffend Felderregulierungen und Anregung von Feldwegen vom 2. September 1895/30. November 1931 ...[^43]
+- 4. das Schulgesetz vom 13. Juni 1946[^44] für den Kanton Basel-Landschaft ...[^45]
+- 5. das Gesetz vom 5. Oktober 1953[^46] über die finanzielle Beteiligung des Staates an der Errichtung, am Umbau und der Erweiterung der Schiessanlagen in den Gemeinden ...[^47]
+- 6. das Gesetz vom 18. April 1963[^48] betreffend die finanzielle Beteiligung des Staates an der Errichtung von Turn- und Sportanlagen ...[^49]
+- 7. das Gesetz vom 27. September 1948[^50] betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ...[^51]
+- 8. das Gesetz vom 21. Mai 1953[^52] über die Beitragsleistung an einfache Wohnbauten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen ...[^53]
 
 ###### § 194 VI. Verhältnis zu anderen Erlassen
 
@@ -2191,7 +2250,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 195 VII. Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach seiner Annahme durch das Volk[^51] am 1. Januar 1975 in Kraft. Es wird erstmals auf die Steuern des Jahres 1975 angewendet.
+<sup>1</sup> Dieses Gesetz tritt nach seiner Annahme durch das Volk[^54] am 1. Januar 1975 in Kraft. Es wird erstmals auf die Steuern des Jahres 1975 angewendet.
 
 <sup>2</sup> Nachsteuern und Bussen werden nach dem bisherigen Recht erhoben, sofern das Nachsteuerverfahren im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits eröffnet ist. Widerhandlungen, die während der Gültigkeit der durch dieses Gesetz aufgehobenen Bestimmungen begangen worden sind, dürfen nicht schärfer bestraft werden, als nach dem bisherigen Recht möglich wäre.
 
@@ -2252,14 +2311,14 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 201 \* XIII. Aufhebung anderer Gesetzesbestimmungen
 
-<sup>1</sup> Mit dem Inkrafttreten des neuen Rechts wird ersatzlos aufgehoben: § 12 des Dekrets vom 13. März 1967[^52] zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965.
+<sup>1</sup> Mit dem Inkrafttreten des neuen Rechts wird ersatzlos aufgehoben: § 12 des Dekrets vom 13. März 1967[^55] zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965.
 
 ###### § 202 \* Änderung bisherigen Rechts
 
 <sup>1</sup>
 
-- 1. Das Gesetz vom 12. Januar 1981[^53] über den Feuerschutz wird wie folgt geändert: ...[^54]
-- 2. Das Kirchengesetz vom 3. April 1950[^55] wird wie folgt geändert: ...[^56]
+- 1. Das Gesetz vom 12. Januar 1981[^56] über den Feuerschutz wird wie folgt geändert: ...[^57]
+- 2. Das Kirchengesetz vom 3. April 1950[^58] wird wie folgt geändert: ...[^59]
 
 ###### § 203 \* XIV. Nachbesteuerung von Bausparkapital
 
@@ -2301,7 +2360,7 @@ insgesamt aber nicht mehr als 4,5%.
 
 ###### § 208 \* XIX. Anteil der Einwohnergemeinden an der direkten Bundessteuer
 
-<sup>1</sup> Vom Kantonsanteil an der direkten Bundessteuer gemäss Art. 196 Abs. 1 des Bundesgesetzes vom 14. Dezember 1990[^57] über die direkte Bundessteuer (Bundessteueranteil) erhalten die Einwohnergemeinden 6,8 %.
+<sup>1</sup> Vom Kantonsanteil an der direkten Bundessteuer gemäss Art. 196 Abs. 1 des Bundesgesetzes vom 14. Dezember 1990[^60] über die direkte Bundessteuer (Bundessteueranteil) erhalten die Einwohnergemeinden 6,8 %.
 
 <sup>2</sup> Der Anteil der einzelnen Einwohnergemeinden richtet sich nach dem Verhältnis ihrer Einwohnerzahl zur gesamten Einwohnerzahl aller Gemeinden sowie nach dem Verhältnis ihrer Steuerkraft juristischer Personen zur gesamten Steuerkraft juristischer Personen aller Gemeinden.
 
@@ -2325,7 +2384,7 @@ GS 25.427
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6422)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7048)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -2912,6 +2971,45 @@ GS 25.427
 | 06.06.2019 | 01.01.2020 | § 208 | eingefügt | GS 2019.075 |
 | 06.06.2019 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2019.075 |
 | 06.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.075 |
+| 11.06.2020 | 01.01.2021 | § 24 Abs. 1, Bst. g. | aufgehoben | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 28 Abs. 1, Bst. m. | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 28 Abs. 1, Bst. n. | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 28 Abs. 1, Bst. o. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 28 Abs. 1, Bst. p. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 29 Abs. 1, Bst. o. | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68b Abs. 2 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68b Abs. 2, Bst. a. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68b Abs. 2, Bst. b. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68b Abs. 2, Bst. c. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68e Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68f Abs. 1, Bst. d. | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h | Titel geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 1, Bst. a. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 1, Bst. b. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 2 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 3 | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 4 | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 5 | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 6 | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h<sup>bis</sup> | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68k Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68k Abs. 2 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68k Abs. 2, Bst. a. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68k Abs. 2, Bst. b. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68k Abs. 3 | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68l Abs. 2 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68l Abs. 2, Bst. a. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68l Abs. 2, Bst. b. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68o<sup>ter</sup> | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68p Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68q Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68t | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68u | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 102 Abs. 3 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 107 Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 121b Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2020.066 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -2989,6 +3087,7 @@ GS 25.427
 | § 24 Abs. 1, Bst. e.<sup>quater</sup> | 18.05.2000 | 01.01.2001 | eingefügt | GS 33.1335 |
 | § 24 Abs. 1, Bst. f. | 21.09.2006 | 01.01.2007 | geändert | GS 35.1050 |
 | § 24 Abs. 1, Bst. g. | 25.04.2013 | 01.01.2014 | geändert | GS 38.209 |
+| § 24 Abs. 1, Bst. g. | 11.06.2020 | 01.01.2021 | aufgehoben | GS 2020.066 |
 | § 24 Abs. 1, Bst. i. | 18.05.2000 | 01.01.2001 | eingefügt | GS 33.1335 |
 | § 24a | 25.04.2013 | 01.01.2013 | eingefügt | GS 38.209 |
 | § 24a Abs. 1, Bst. a. | 25.04.2013 | 01.01.2013 | geändert | GS 38.209 |
@@ -3106,7 +3205,11 @@ GS 25.427
 | § 28 Abs. 1, Bst. l. | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 28 Abs. 1, Bst. m. | 13.12.2000 | 01.01.2001 | eingefügt | GS 34.44 |
 | § 28 Abs. 1, Bst. m. | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 28 Abs. 1, Bst. m. | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
 | § 28 Abs. 1, Bst. n. | 25.04.2013 | 01.01.2014 | eingefügt | GS 38.209 |
+| § 28 Abs. 1, Bst. n. | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
+| § 28 Abs. 1, Bst. o. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 28 Abs. 1, Bst. p. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
 | § 29 Abs. 1, Bst. a. | 28.05.1990 | 01.01.1991 | geändert | GS 30.427 |
 | § 29 Abs. 1, Bst. a. | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
 | § 29 Abs. 1, Bst. a. | 29.09.2016 | 01.01.2017 | geändert | GS 2016.066 |
@@ -3132,6 +3235,7 @@ GS 25.427
 | § 29 Abs. 1, Bst. m. | 08.12.2004 | 01.01.2005 | geändert | GS 35.460 |
 | § 29 Abs. 1, Bst. n. | 08.12.2004 | 01.01.2005 | geändert | GS 35.460 |
 | § 29 Abs. 1, Bst. o. | 25.04.2013 | 01.01.2014 | eingefügt | GS 38.209 |
+| § 29 Abs. 1, Bst. o. | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
 | § 29 Abs. 2 | 25.04.2013 | 01.01.2013 | geändert | GS 38.209 |
 | § 29 Abs. 2 | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
 | § 29 Abs. 2 | 28.06.2018 | 01.01.2018 | geändert | GS 2018.087 |
@@ -3250,16 +3354,40 @@ GS 25.427
 | § 68a Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 68b | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
 | § 68b Abs. 2 | 25.04.2013 | 01.01.2013 | geändert | GS 38.209 |
+| § 68b Abs. 2 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
+| § 68b Abs. 2, Bst. a. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68b Abs. 2, Bst. b. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68b Abs. 2, Bst. c. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
 | § 68c | 21.09.2006 | 01.01.2007 | totalrevidiert | GS 35.1050 |
 | § 68d | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
 | § 68e | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
+| § 68e Abs. 1 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
 | § 68f | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
+| § 68f Abs. 1, Bst. d. | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
 | § 68f Abs. 2 | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
 | § 68g | 08.12.2004 | 01.01.2005 | totalrevidiert | GS 35.460 |
 | § 68h | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
+| § 68h | 11.06.2020 | 01.01.2021 | Titel geändert | GS 2020.066 |
+| § 68h Abs. 1 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
+| § 68h Abs. 1, Bst. a. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68h Abs. 1, Bst. b. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68h Abs. 2 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
+| § 68h Abs. 3 | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68h Abs. 4 | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68h Abs. 5 | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68h Abs. 6 | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68h<sup>bis</sup> | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
 | § 68i | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
 | § 68k | 25.04.2013 | 01.01.2013 | totalrevidiert | GS 38.209 |
+| § 68k Abs. 1 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
+| § 68k Abs. 2 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
+| § 68k Abs. 2, Bst. a. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68k Abs. 2, Bst. b. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68k Abs. 3 | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
 | § 68l | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
+| § 68l Abs. 2 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
+| § 68l Abs. 2, Bst. a. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68l Abs. 2, Bst. b. | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
 | § 68m | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
 | § 68m Abs. 1 | 25.04.2013 | 01.01.2013 | geändert | GS 38.209 |
 | § 68m Abs. 2 | 25.04.2013 | 01.01.2013 | geändert | GS 38.209 |
@@ -3268,12 +3396,17 @@ GS 25.427
 | § 68o Abs. 3 | 18.05.2000 | 01.01.2001 | eingefügt | GS 33.1335 |
 | § 68o<sup>bis</sup> | 18.05.2000 | 01.01.2001 | eingefügt | GS 33.1335 |
 | § 68o<sup>bis</sup> Abs. 3 | 25.04.2013 | 01.01.2014 | geändert | GS 38.209 |
+| § 68o<sup>ter</sup> | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
 | § 68p | 18.05.2000 | 01.01.2001 | totalrevidiert | GS 33.1335 |
+| § 68p Abs. 1 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
 | § 68q | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
+| § 68q Abs. 1 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
 | § 68r | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
 | § 68r Abs. 1, Bst. c. | 25.04.2013 | 01.01.2013 | geändert | GS 38.209 |
 | § 68r Abs. 1, Bst. d. | 25.04.2013 | 01.01.2013 | eingefügt | GS 38.209 |
 | § 68s | 02.11.2000 | 01.01.2001 | totalrevidiert | GS 34.41 |
+| § 68t | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
+| § 68u | 11.06.2020 | 01.01.2021 | eingefügt | GS 2020.066 |
 | § 73 | 29.09.2016 | 01.01.2017 | Titel geändert | GS 2016.066 |
 | § 73 Abs. 1 | 29.09.2016 | 01.01.2017 | geändert | GS 2016.066 |
 | § 73 Abs. 1, Bst. a. | 13.12.2000 | 01.01.2001 | geändert | GS 34.44 |
@@ -3323,12 +3456,14 @@ GS 25.427
 | § 100 | 11.03.1999 | 01.01.2001 | totalrevidiert | GS 33.702 |
 | § 101 Abs. 1 | 20.10.2005 | 01.01.2006 | geändert | GS 35.841 |
 | § 101 Abs. 2 | 25.06.1986 | 01.01.1987 | eingefügt | GS 29.316 |
+| § 102 Abs. 3 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
 | § 102 Abs. 5 | 11.03.1999 | 01.01.2001 | geändert | GS 33.702 |
 | § 102 Abs. 6 | 26.03.2015 | 01.01.2016 | eingefügt | GS 2015.036 |
 | § 103 Abs. 1, Bst. a<sup>bis</sup>. | 25.06.1986 | 01.01.1987 | eingefügt | GS 29.316 |
 | § 103 Abs. 1, Bst. c. | 29.09.2016 | 01.01.2017 | geändert | GS 2016.066 |
 | § 106 Abs. 1 | 07.02.2013 | 01.05.2013 | geändert | GS 38.113 |
 | § 106 Abs. 3 | 18.05.2000 | 01.01.2001 | geändert | GS 33.1335 |
+| § 107 Abs. 1 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
 | § 107 Abs. 2 | 23.06.1982 | 01.01.1983 | geändert | GS 28.154 |
 | § 107 Abs. 3 | 23.06.1982 | 01.01.1983 | geändert | GS 28.154 |
 | § 107 Abs. 3 | 26.03.2015 | 01.01.2016 | geändert | GS 2015.036 |
@@ -3351,6 +3486,7 @@ GS 25.427
 | § 120 Abs. 3 | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.416 |
 | § 121a | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
 | § 121b | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
+| § 121b Abs. 1 | 11.06.2020 | 01.01.2021 | geändert | GS 2020.066 |
 | § 121c | 28.05.1990 | 01.01.1993 | eingefügt | GS 30.427 |
 | § 121d | 20.10.2005 | 01.01.2006 | eingefügt | GS 35.841 |
 | § 122 | 18.05.2000 | 01.01.2001 | totalrevidiert | GS 33.1335 |
@@ -3498,61 +3634,65 @@ GS 25.427
 | Anhang 1 | 27.09.2018 | 01.05.2019 | Inhalt geändert | GS 2019.019 |
 | Anhang 1 | 06.06.2019 | 01.01.2019 | Inhalt geändert | GS 2019.075 |
 | Anhang 1 | 06.06.2019 | 01.01.2020 | Inhalt geändert | GS 2019.075 |
+| Anhang 1 | 11.06.2020 | 01.01.2021 | Inhalt geändert | GS 2020.066 |
 
 [^1]: In der Volksabstimmung vom 9. Juni 1974 angenommen.
 [^2]: SR 951.31
 [^3]: SR 192.12
 [^4]: SR 831.40
 [^5]: GS 27.690, SGS 350
-[^6]: SR 831.40
-[^7]: SR 161.1
-[^8]: SR 151.3
-[^9]: SR 822.41
-[^10]: SR 951.31
-[^11]: SR 0.232.142.2
-[^12]: SR 232.14
+[^6]: SR 935.51
+[^7]: SR 831.40
+[^8]: SR 161.1
+[^9]: SR 151.3
+[^10]: SR 822.41
+[^11]: SR 951.31
+[^12]: SR 0.232.142.2
 [^13]: SR 232.14
-[^14]: SR 231.2
-[^15]: SR 232.16
-[^16]: SR 812.21
-[^17]: SR 910.1
-[^18]: SR 642.14
-[^19]: SR 420.1
-[^20]: GS 2019.019, SGS 404
-[^21]: GS 29.677, SGS 175
-[^22]: GS 31.847, SGS 271
-[^23]: SR 281.1
-[^24]: SR 311.0
-[^25]: SR 312.0
-[^26]: SR 221.301
-[^27]: SR 312.0
-[^28]: GS 20.445
-[^29]: GS 20.552
-[^30]: GS 22.729
-[^31]: GS 21.131
-[^32]: GS 20.428
-[^33]: GS 17.541
-[^34]: GS 17.17
-[^35]: GS 19.141
-[^36]: GS 25.485
-[^37]: GS 20.378
-[^38]: GS 25.485
-[^39]: GS 19.363
-[^40]: GS 25.486
-[^41]: GS 19.427
-[^42]: GS 25.486
-[^43]: GS 20.700
-[^44]: GS 25.486
-[^45]: GS 22.460
-[^46]: GS 25.486
-[^47]: GS 19.722
-[^48]: GS 25.486
-[^49]: GS 20.609
-[^50]: GS 25.487
-[^51]: In der Volksabstimmung vom 9. Juni 1974 angenommen.
-[^52]: GS 23.391, SGS 336.3
-[^53]: GS 27.704, SGS 761
-[^54]: GS 34.46
-[^55]: GS 20.131, SGS 191
-[^56]: GS 34.46
-[^57]: SR 642.11
+[^14]: SR 232.14
+[^15]: SR 231.2
+[^16]: SR 232.16
+[^17]: SR 812.21
+[^18]: SR 910.1
+[^19]: SR 642.14
+[^20]: SR 420.1
+[^21]: SR 831.10
+[^22]: SR 831.10
+[^23]: GS 2019.019, SGS 404
+[^24]: GS 29.677, SGS 175
+[^25]: GS 31.847, SGS 271
+[^26]: SR 281.1
+[^27]: SR 311.0
+[^28]: SR 312.0
+[^29]: SR 221.301
+[^30]: SR 312.0
+[^31]: GS 20.445
+[^32]: GS 20.552
+[^33]: GS 22.729
+[^34]: GS 21.131
+[^35]: GS 20.428
+[^36]: GS 17.541
+[^37]: GS 17.17
+[^38]: GS 19.141
+[^39]: GS 25.485
+[^40]: GS 20.378
+[^41]: GS 25.485
+[^42]: GS 19.363
+[^43]: GS 25.486
+[^44]: GS 19.427
+[^45]: GS 25.486
+[^46]: GS 20.700
+[^47]: GS 25.486
+[^48]: GS 22.460
+[^49]: GS 25.486
+[^50]: GS 19.722
+[^51]: GS 25.486
+[^52]: GS 20.609
+[^53]: GS 25.487
+[^54]: In der Volksabstimmung vom 9. Juni 1974 angenommen.
+[^55]: GS 23.391, SGS 336.3
+[^56]: GS 27.704, SGS 761
+[^57]: GS 34.46
+[^58]: GS 20.131, SGS 191
+[^59]: GS 34.46
+[^60]: SR 642.11
