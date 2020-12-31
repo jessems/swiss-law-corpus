@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/128425/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/195158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ ursachen, tragen in der Regel die zumutbaren Kosten.
 2 Bei der Kostenüberwälzung wird insbesondere auf die sozialen
 und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-1. 4. 18 - 100
+1. 1. 21 - 111
 
 1
 
@@ -146,7 +146,7 @@ die Leistungen vergleichbarer Leistungserbringer, soweit dies zweckmässig und m
 die Entwicklungsschwerpunkte,
 die benötigten finanziellen Mittel.
 
-1. 4. 18 - 100
+1. 1. 21 - 111
 
 3
 
@@ -239,7 +239,7 @@ nachteilige Folgen hätte,
 b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
 
-1. 4. 18 - 100
+1. 1. 21 - 111
 
 5
 
@@ -320,7 +320,7 @@ gen zwischen Leistungsgruppen für intern erbrachte Leistungen.
 2 Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich
 sind.
 
-1. 4. 18 - 100
+1. 1. 21 - 111
 
 7
 
@@ -409,7 +409,7 @@ wenn er unter dem Vorbehalt bestimmter finanzieller Beiträge bewilligt wird.
 4 Verpflichtungskredite können eine Bestimmung enthalten, wonach
 sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-1. 4. 18 - 100
+1. 1. 21 - 111
 
 9
 
@@ -424,8 +424,8 @@ a. bei einem Einzelvorhaben als Objektkredit,
 b. bei einem Programm als Rahmenkredit für die gesamten Ausgaben.
 2 Der Regierungsrat entscheidet über die Aufteilung eines Rahmenkredits. Der Kantonsrat kann sich bei der Bewilligung eines Rahmenkredits diese Kompetenz vorbehalten.
 
-c. Grundsatz der
-Einheit
+c. Grundsatz
+der Einheit
 
 § 40.12 Ausgaben für ein bestimmtes Vorhaben, die in einem sachlichen und zeitlichen Zusammenhang stehen oder die sich gegenseitig
 bedingen, werden in denselben Verpflichtungskredit aufgenommen.
@@ -505,7 +505,7 @@ veräussert werden können. Das Verwaltungsvermögen umfasst jene
 Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung
 dienen.
 3 Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
-1. 4. 18 - 100
+1. 1. 21 - 111
 
 11
 
@@ -585,7 +585,7 @@ Nutzungsdauer berücksichtigt.
 3 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-1. 4. 18 - 100
+1. 1. 21 - 111
 
 13
 
@@ -628,33 +628,19 @@ d. die Erstellung der Staatsfinanzstatistik.
 2 Die Grundstücke des Strassenfonds werden von der für diesen
 verantwortlichen Direktion verwaltet, die übrigen Grundstücke des
 Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.13
+§§ 61 und 62.27
 
-F. Lotteriefonds und Sportfonds18
-Lotteriefonds
+F.26 Schlussbestimmungen17
+Aufhebung bisherigen Rechts
 
-§ 61.18 1 Der Kanton führt einen Lotteriefonds.
-2 Der Fonds wird aus Erträgen der Genossenschaft Interkantonale
-Landeslotterie gespiesen.
+§ 63.12 Das Finanzhaushaltsgesetz vom 2. September 1979 wird
+aufgehoben.
 14
 
 Gesetz über Controlling und Rechnungslegung (CRG)
 
 611
 
-3 Der Regierungsrat entscheidet über Ausgaben bis 500 000 Franken pro Vorhaben und insgesamt bis 20 Millionen Franken pro Jahr.
-4 Der Kantonsrat entscheidet über Ausgaben von mehr als
-500 000 Franken pro Vorhaben abschliessend.
-
-§ 62.12 1 Der Kanton führt einen Sportfonds.
-Sportfonds
-2 Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft
-sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.19
-3 Die Mittel werden vom Regierungsrat für die Förderung des
-Jugend-, Breiten- und Amateursports verwendet.
-
-G. Schlussbestimmungen17
-§ 63.12 Das Finanzhaushaltsgesetz vom 2. September 1979 wird Aufhebung bisherigen Rechts
-aufgehoben.
 § 64. Das bisherige Recht wird gemäss Anhang geändert.
 
 Änderung bisherigen Rechts
@@ -673,21 +659,20 @@ vom 12. März 2008 (OS 63, 134)
 Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008,
 für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung
 2008 durch den Kantonsrat weiter.
-
-1. 4. 18 - 100
-
-15
-
-611
-
-Gesetz über Controlling und Rechnungslegung (CRG)
-
 Die mit dem CRG, der Rechnungslegungsverordnung vom 29. August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung
 entfernt.
 
 Übergangsbestimmung zur Änderung vom 24. November 2008
 (OS 64, 111)
 Bis zur Verselbstständigung der Versicherungskasse für das Staatspersonal (BVK) ist die für die Finanzen zuständige Direktion verantwortlich für die Verwaltung der BVK-Grundstücke des Finanzvermögens.
+
+1. 1. 21 - 111
+
+15
+
+611
+
+Gesetz über Controlling und Rechnungslegung (CRG)
 
 Übergangsbestimmung zur Änderung vom 5. Mai 2014 (OS 69, 372)
 Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten
@@ -709,17 +694,7 @@ ABl 2004, 89.
 gesetzt auf 1. April 2008 (OS 63, 134).
 11 Text siehe OS 62, 354.
 12 Inkrafttreten: 1. April 2008 (OS 63, 134).
-2
-
-16
-
-Gesetz über Controlling und Rechnungslegung (CRG)
-
-611
-
-13
-
-Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In
+13 Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In
 Kraft seit 1. April 2009.
 14 Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In
 Kraft seit 1. April 2009.
@@ -737,7 +712,17 @@ seit 1. Januar 2016.
 1. Januar 2016.
 21 Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit
 1. Januar 2017.
-22 Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit
+2
+
+16
+
+Gesetz über Controlling und Rechnungslegung (CRG)
+
+611
+
+22
+
+Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit
 1. Januar 2017.
 23 Fassung gemäss Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl
 2016-01-22). In Kraft seit 1. April 2017.
@@ -745,6 +730,10 @@ seit 1. Januar 2016.
 ABl 2016-01-22). In Kraft seit 1. April 2017.
 25 Fassung gemäss G vom 4. September 2017 (OS 73, 73; ABl 2016-06-24). In Kraft
 seit 1. März 2018.
-1. 4. 18 - 100
+26 Fassung gemäss Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl
+2019-02-15). In Kraft seit 1. Januar 2021.
+27 Aufgehoben durch Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663;
+ABl 2019-02-15). In Kraft seit 1. Januar 2021.
+1. 1. 21 - 111
 
 17
