@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2020-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892a/versions/3553/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892a/versions/3675/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfeverordnung
 
 (SHV)
 
-vom 24.11.2015 (Stand 01.03.2020)
+vom 24.11.2015 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -139,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> In Abweichung von den Skos-Richtlinien kann bei einer Verletzung von gesetzlichen Pflichten oder bei Nichtbefolgen von Auflagen und Weisungen der Grundbedarf für den Lebensunterhalt sanktionsweise um 5 bis höchstens 35 Prozent gekürzt werden. Kürzungen von 20 Prozent und mehr sind auf maximal 9 Monate zu befristen. Zusätzlich können der Einkommensfreibetrag und die Integrationszulage gekürzt oder gestrichen werden. Die Situation von mitbetroffenen Personen in einer Unterstützungseinheit ist angemessen zu berücksichtigen.
 
-<sup>2</sup> Der Sozialdienst hat vor Ablauf der festgesetzten Frist gemäss Absatz 1 zu prüfen, ob die Voraussetzungen für eine Kürzung oder Streichung weiterhin gegeben sind. Trifft dies zu, kann erneut eine Massnahme nach Absatz 1 getroffen werden.
+<sup>2</sup> Der Sozialdienst hat vor Ablauf der festgesetzten Frist gemäss Absatz 1 zu prüfen, ob die Voraussetzungen für eine Kürzung oder Streichung weiterhin gegeben sind. Trifft dies zu, kann erneut eine Massnahme nach Absatz 1 getroffen werden. Werden die Auflagen und Weisungen inzwischen befolgt, werden die Kürzungen und Streichungen aufgehoben, abweichend von den Skos-Richtlinien jedoch erst nach Ablauf der festgesetzten Frist gemäss Absatz 1. Vorbehalten bleibt § 5 des Sozialhilfegesetzes. \*
 
 <sup>3</sup> Die ganze oder teilweise Einstellung der wirtschaftlichen Sozialhilfe ist insbesondere möglich, wenn sich eine hilfebedürftige Person weigert, eine zumutbare und konkret zur Verfügung stehende Arbeit anzunehmen oder einen ihr zustehenden, bezifferbaren und durchsetzbaren Rechtsanspruch auf Ersatzeinkommen geltend zu machen. Die wirtschaftliche Sozialhilfe kann eingestellt werden, wenn die Hilfebedürftigkeit nicht mehr nachgewiesen ist.
 
@@ -349,6 +349,7 @@ G 2015 273
 |---|---|---|---|---|
 | Erlass | 24.11.2015 | 01.01.2016 | Erstfassung | G 2015 273 |
 | § 3 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | G 2016-38 |
+| § 14 Abs. 2 | 24.11.2020 | 01.01.2021 | geändert | G 2020-091 |
 | § 29 Abs. 1 | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
 | § 29 Abs. 1, b. | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
 | § 29 Abs. 1, c. | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
@@ -380,6 +381,7 @@ G 2015 273
 | 11.02.2020 | 01.03.2020 | § 32 Abs. 1, c. | geändert | G 2020-009 |
 | 11.02.2020 | 01.03.2020 | § 32 Abs. 1, d. | geändert | G 2020-009 |
 | 11.02.2020 | 01.03.2020 | § 32 Abs. 1, e. | geändert | G 2020-009 |
+| 24.11.2020 | 01.01.2021 | § 14 Abs. 2 | geändert | G 2020-091 |
 
 [^1]: SRL Nr. 892
 [^2]: SRL Nr. 40
