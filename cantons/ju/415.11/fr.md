@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "415.11"
 title: "Ordonnance portant exécution de la loi visant à encourager les activités physiques et le sport"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51053/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9664"
 format: "pdf"
 ---
@@ -144,8 +144,9 @@ adultes
 
 Art. 9 1 L’Office des sports peut organiser des cours de formation et de
 perfectionnement destinés aux moniteurs pour le sport des adultes.
-2 Les prestations et les frais généraux sont pris en charge par l’Etat de la
+2 Les prestations et les frais généraux sont
 
+pris en charge par l’Etat de la
 même manière que dans le cadre du programme Jeunesse+Sport.
 Journées
 sportives
@@ -196,9 +197,10 @@ toute activité sous forme de camp annoncée à Jeunesse+Sport.
 
 pour des raisons indépendantes de l’organisateur, l’activité sous forme de
 camp n’a pas pu être annoncée à Jeunesse+Sport.
-3 La
+3 La subvention accordée correspond au maximum au tarif
 
-subvention accordée correspond au maximum au tarif des indemnités
+des indemnités
+
 dans le cadre du programme Jeunesse+Sport.
 Installations
 sportives à
@@ -412,9 +414,8 @@ peuvent bénéficier d’un soutien financier.
 2 Le montant accordé est défini sur la base des critères indiqués à l'article 5,
 
 alinéa 4.
-3 Les organisateurs de manifestations
+3 Les organisateurs de manifestations sportives qui n'exercent pas d'autres
 
-sportives qui n'exercent pas d'autres
 activités sportives régulières peuvent, en sus, bénéficier d'un soutien financier
 pour l’acquisition de matériel lié à la sécurité des participants et des
 spectateurs. Le soutien financier correspond au maximum à 40 % des frais
@@ -497,34 +498,34 @@ du
 
 programme
 
-a) Cours de formation de base et de formation continue pour les experts
-et les moniteurs
+a)4) Cours de formation de base et de formation continue pour les
+experts et les moniteurs
 Indemnité journalière
 Chef de cours
 
-Fr. 300.-/ j
+Fr. 360.-/ j
 (min. 4h)
 
-Fr. 225.-/3 h
+Fr. 270.-/3 h
 
-Fr. 150.-/2 h
+Fr. 180.-/2 h
 
-Fr. 100.-/1h30
+Fr. 135.-/1h30
 
-Fr.75.-/ 1h
+Fr.90.-/ 1h
 
 Chef de classe
 
-Fr. 300.-/ j
+Fr. 360.-/ j
 (min. 4h)
 
-Fr. 225.-/3 h
+Fr. 270.-/3 h
 
-Fr. 150.-/2 h
+Fr. 180.-/2 h
 
-Fr. 100.-/1h30
+Fr. 135.-/1h30
 
-Fr.75.-/ 1h
+Fr.90.-/ 1h
 
 Fr. 400.- / j
 
@@ -550,22 +551,25 @@ Conférencier
 Fr. 150.- par conférence et frais de déplacement, sous réserve d'un accord
 particulier avec l'Office des sports.
 Frais de déplacement par jour de cours
- Transports publics : remboursement d'un billet 2ème classe aller-retour, mais
-au maximum Fr. 150.- par partie de cours;
-ou
- Véhicule privé : tarif applicable aux employés de l'Etat, mais au maximum
-Fr. 150.- par partie de cours (si le déplacement en véhicule privé est
-justifié).
-Remarques
-1. Les tarifs ci-dessus ne sont pas valables pour le personnel de l'Office des
-sports, sauf si celui-ci est engagé pendant son temps libre.
-2. Aucune indemnité n'est prévue pour le matériel, le remboursement de
-l'abonnement général de saison aux remontées mécaniques et l'achat de
-boissons.
+En principe en transports publics, les experts et moniteurs bénéficient de la
+gratuité par l'intermédiaire de l'Office fédéral du sport.
+Si le déplacement en véhicule privé est justifié, le tarif applicable aux employés
+de l'Etat est pris en considération, mais au maximum Fr. 150.- par partie de
+cours.
+Abonnement général de saison
+Une indemnité journalière de 15 francs, mais l'indemnité totale annuelle ne
+peut pas dépasser la contre-valeur de l'abonnement général de saison.
+
 10
 
 415.11
-
+Séance de cadres organisée par l'Office des sports
+Fr. 30.- pour une séance de moins de quatre heures
+Fr. 60.- pour une séance de plus de quatre heures
+Remarques
+1. Les tarifs ci-dessus ne sont pas valables pour le personnel de l'Office des
+sports, sauf si celui-ci est engagé pendant son temps libre.
+2. Aucune indemnité n'est prévue pour le matériel et l'achat de boissons.
 b) Cours et camps de sport destinés aux jeunes
 Tarif par jour
 (Francs)
@@ -661,6 +665,9 @@ au maximum Fr. 150.- par partie de cours;
 ou
  Véhicule privé : tarif applicable aux employés de l'Etat, mais au maximum
 Fr. 150.- par partie de cours (si le déplacement en véhicule privé est justifié).
+11
+
+415.11
 Remarques
 1. Le nombre de personnes engagées peut varier en fonction de
 l'environnement (repas de midi au lieu de logement ou pique-nique,
@@ -668,7 +675,7 @@ difficultés d'accès, etc.).
 2. Les tarifs ci-dessus ne sont pas valables pour le personnel de l'Office des
 sports, sauf si celui-ci est engagé pendant son temps libre.
 
-11
+12
 
 415.11
 
@@ -695,20 +702,27 @@ les deux cas, au maximum Fr. 150.-.
 
 Personnel de l'Office des sports et membres du corps enseignant :
  Aucune indemnité accordée
-b) Autres activités :
+b)4) Autres activités
  Indemnité :
  Frais de déplacement :
 
 1)
 2)
 3)
+4)
 
-Fr. 50.- par séance de 60 minutes
+Fr. 60.- au maximum par séance de 60 minutes
 Pas de frais de déplacement, sauf cas
 exceptionnel.
 
 RSJU 415.1
 RSJU 172.356
 RSJU 621
+Nouvelle teneur selon le ch. I de l'ordonnance du 27 octobre 2020, en vigueur depuis le
+1er janvier 2021
 
-12
+13
+
+415.11
+
+14
