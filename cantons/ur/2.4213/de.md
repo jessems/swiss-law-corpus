@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "2.4213"
 title: "PERSONALREGLEMENT"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/88880/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17969"
 format: "pdf"
 ---
 
 2.4213
 PERSONALREGLEMENT
-(vom 24. Oktober 20001; Stand am 1. Januar 2016)
+(vom 24. Oktober 20001; Stand am 1. Januar 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 74 der Personalverordnung vom 15. Dezember 1999
@@ -506,17 +506,20 @@ Bezahlte Absenzen
 Absenz:
 a) eigene Vermählung oder Eintragung der eigenen Partnerschaft
 einschliesslich Ab- und Anmeldung bei Amtsstellen: 3 Tage;
-b) Geburt eigener Kinder: 5 Tage. Für Frauen bleibt der bezahlte Mutterschaftsurlaub nach Artikel 59 der Personalverordnung vorbehalten.
+b) Geburt eigener Kinder (Vaterschaftsurlaub): zehn Tage. Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kinds
+bezogen werden; er kann wochen- oder tageweise bezogen werden. Die
+Entschädigung richtet sich nach dem Bundesgesetz über den Erwerbsersatz für Dienstleistende, bei Mutterschaft und bei Vaterschaft 17. Für
+Frauen gilt der bezahlte Mutterschaftsurlaub nach Artikel 59 der Personalverordnung.18
 Fällt diese bezahlte Absenz in die Ferien oder auf Feiertage (ausgenommen
-Sonntage und Samstage), kann sie nachbezogen werden.17
+Sonntage und Samstage), kann sie nachbezogen werden.19
 2 Die angestellte Person hat in folgenden Fällen Anspruch auf bezahlte
 
 Absenz, sofern diese unvermeidlicherweise in die Arbeitszeit fällt:
 a) Vermählung der Eltern, Geschwister oder Kinder oder Eintragung der
-Partnerschaft eines Elternteils, Geschwisters oder Kindes: 1 Tag; 18
+Partnerschaft eines Elternteils, Geschwisters oder Kindes: 1 Tag; 20
 b) Todesfall des Ehegatten oder der Ehegattin, des eingetragenen Partners
 oder der eingetragenen Partnerin, eigener Kinder oder Eltern:
-bis 3 Tage;19
+bis 3 Tage;21
 c) Todesfall der Schwiegereltern, Grosseltern oder Geschwister: 1 Tag;
 d) Beerdigung von Mitarbeiterinnen oder Mitarbeitern: ½ Tag;
 e) zwingende Teilnahme an einer Beerdigung: ½ Tag;
@@ -526,28 +529,33 @@ h) Stellensuche nach der Kündigung der Arbeitsstelle: 3 Tage;
 i) Blutspenden: gemäss Aufgebot;
 k) Besuch von Jugend+Sport-Leiterkursen oder Ausübung der Leiter- oder
 Expertenfunktion in Jugend+Sport-Kursen: bis 5 Tage pro Jahr;
+
+SR 834.1
+Fassung gemäss RRB vom 24. November 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 4. Dezember 2020).
+19
+Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 6. Februar 2015).
+20
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
+21
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
+17
+18
+
+9
+
+2.4213
 l) Besuch von Feuerwehrkursen, kantonalen Fachrapporten, Tagungen
 oder Inspektionen: bis 5 Tage pro Jahr;
 m) Mitwirkung in öffentlichen Ämtern: bis höchstens 15 Arbeitstage pro
 Jahr;
 n) bei Krankheit von eigenen Kindern oder Abwesenheit der Pflegeperson:
 bis 2 Tage pro Jahr;
-
-Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 6. Februar 2015).
-18
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-19
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-17
-
-9
-
-2.4213
 o) Arzt- und Zahnarztbesuch, sofern diese unvermeidlicherweise in die
-Blockzeit fallen.20
+Blockzeit fallen.22
 3 Die bezahlten Absenzen nach Absatz 2 dürfen nur bezogen werden,
 
 soweit sie erforderlich sind, um die entsprechenden Tätigkeiten auszuüben.
@@ -558,7 +566,7 @@ Zusätzliche Absenzen
 
 1 Andere oder weitergehende bezahlte Absenzen können bewilligen:
 
-a) der Generalsekretär oder die Generalsekretärin 21 bzw. der Amtsvorsteher oder die Amtsvorsteherin: 3 Arbeitstage pro Jahr;
+a) der Generalsekretär oder die Generalsekretärin 23 bzw. der Amtsvorsteher oder die Amtsvorsteherin: 3 Arbeitstage pro Jahr;
 b) der Direktionsvorsteher oder die Direktionsvorsteherin: 10 Arbeitstage
 pro Jahr;
 c) der Regierungsrat: in allen anderen Fällen.
@@ -566,7 +574,17 @@ c) der Regierungsrat: in allen anderen Fällen.
 
 bewilligen.
 
-Artikel 2622
+Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 6. Februar 2015).
+23
+Redaktionelle Änderung gemäss Beschluss Ratsleitung/Redaktionskommission vom
+28. August 2015; in Kraft gesetzt auf den 1. Januar 2016.
+22
+
+10
+
+2.4213
+Artikel 2624
 4. Kapitel:
 
 RECHTE DER ANGESTELLTEN
@@ -589,24 +607,7 @@ derlichen Unterlagen zur Verfügung zu stellen.
 
 3 Der im Anhang enthaltene Einreihungsplan ist verbindlich. Er gilt als
 
-Bestandteil dieses Reglements.23
-
-Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 6. Februar 2015).
-21
-Redaktionelle Änderung gemäss Beschluss Ratsleitung/Redaktionskommission vom
-28. August 2015; in Kraft gesetzt auf den 1. Januar 2016.
-22
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-23
-Fassung gemäss RRB vom 14. September 2010, in Kraft gesetzt auf den 1. Oktober
-2010 (AB vom 1. Oktober 2010).
-20
-
-10
-
-2.4213
+Bestandteil dieses Reglements.25
 Artikel 28
 
 b) Einreihung im Einzelfall
@@ -631,7 +632,20 @@ grades zu begründen sowie die allenfalls geänderten Unterlagen, wie Organigram
 4 Gesuche um eine Neubewertung aus nicht organisatorischen Gründen mit
 
 Wirkung auf das Folgejahr sind dem Amt für Personal jeweils spätestens bis
-zum 15. November einzureichen.24
+zum 15. November einzureichen.26
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
+25
+Fassung gemäss RRB vom 14. September 2010, in Kraft gesetzt auf den 1. Oktober
+2010 (AB vom 1. Oktober 2010).
+26
+Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 6. Februar 2015).
+24
+
+11
+
+2.4213
 Artikel 30
 
 Ausserordentliche Zuwendungen
@@ -652,22 +666,11 @@ Stundenlohn und Fixum
 1 Angestellte, die weniger als drei Monate oder mit einem Beschäftigungs-
 
 grad unter 40 Prozent oder mit einem stark schwankenden Beschäftigungsgrad angestellt sind, können mit einem Stundenlohn oder einem Fixum
-entschädigt werden.25
+entschädigt werden.27
 2 Der Stundenlohn ist auf der Grundlage der Normalarbeitszeit anhand des
 
 Schwierigkeitsgrades und der Lohnklasse gemäss dem Einreihungsplan zu
 berechnen. Das Fixum ist nach den gleichen Kriterien festzulegen.
-
-Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 6. Februar 2015).
-25
-Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 6. Februar 2015).
-24
-
-11
-
-2.4213
 3 Das Amt für Personal stellt den Direktionen eine entsprechende Stunden-
 
 lohntabelle zur Verfügung.
@@ -696,6 +699,13 @@ Dienstaltersgeschenk und Stellvertretung
 Dienstaltersgeschenk
 
 Der Anspruch auf ein Dienstaltersgeschenk besteht nur, wenn die entsprechenden Dienstjahre voll erfüllt sind. Er wird bei 25 und 40 Dienstjahren
+Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 6. Februar 2015).
+27
+
+12
+
+2.4213
 durch einen Regierungsratsbeschluss und bei den übrigen durch einen
 Direktionsbeschluss festgelegt.
 Artikel 34
@@ -712,10 +722,6 @@ Aufgabenbereich der angestellten Person gehört, keine besonderen Anforderungen 
 3 Die Vergütung beträgt pro Arbeitstag höchstens 1/260der Verbesserung,
 
 die für die höher eingestufte Aufgabe in Frage kommt.
-
-12
-
-2.4213
 2. Unterabschnitt:
 Artikel 35
 
@@ -760,6 +766,9 @@ benützen.
 
 Kosten für ein Billett zweiter Klasse.
 
+13
+
+2.4213
 3 Anspruch auf die Vergütung der Kosten eines Erstklassbillettes haben:
 
 a) Angestellte ab der Lohnklasse 12 und höhere;
@@ -774,12 +783,7 @@ Private Motorfahrzeuge
 a) Bewilligung
 
 Können erheblich Zeit und Kosten eingespart werden oder ist der Einsatz
-eines Motorfahrzeuges bedeutend zweckmässiger, so kann die Anstellungs-
-
-13
-
-2.4213
-behörde die Benützung des privaten Motorfahrzeuges generell oder im
+eines Motorfahrzeuges bedeutend zweckmässiger, so kann die Anstellungsbehörde die Benützung des privaten Motorfahrzeuges generell oder im
 Einzelfall bewilligen.
 Artikel 38
 
@@ -814,6 +818,10 @@ besonders schwierigen Verhältnissen auf Dienstfahrten einsetzen oder
 deren Fahrzeug ausserordentlich beansprucht wird, kann die Direktion im
 Einvernehmen mit dem Amt für Personal einen Zuschlag bis zehn Rappen
 pro Kilometer bewilligen.
+
+14
+
+2.4213
 Artikel 40
 
 Reisen ins Ausland
@@ -823,15 +831,7 @@ Artikel 41
 
 Abrechnung
 
-Spesenvergütungen sind spätestens quartalsweise geltend zu machen. 26
-
-Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 6. Februar 2015).
-26
-
-14
-
-2.4213
+Spesenvergütungen sind spätestens quartalsweise geltend zu machen. 28
 3. Unterabschnitt:
 
 Sitzungen
@@ -841,7 +841,7 @@ Artikel 42
 
 grössten Teil ausserhalb der normalen Arbeitszeit oder an dienstfreien
 Tagen stattfinden, kann sie die gleiche Entschädigung beanspruchen wie
-die beauftragten Personen nach der Nebenamtsverordnung 27.
+die beauftragten Personen nach der Nebenamtsverordnung 29.
 
 2 Bei solchen Sitzungen enthält die Zeitausweiskarte als Arbeitsende den
 
@@ -873,26 +873,27 @@ satzes.
 
 3 Sitzungen und Delegationen gelten nicht als Sonntagsdienst.
 
-Artikel 44
-
-Nachtdienst
-
-1 Die angestellte Person hat für Dienstleistungen in der Zeit zwischen
-
-20.00 Uhr und 06.00 Uhr Anspruch auf eine Vergütung. Die Vergütung
-beträgt Fr. 5.— pro Arbeitsstunde.
-2 Nacht-, Samstags- und Sonntagszulagen werden nicht kumulativ ausge-
-
-richtet. Massgeblich ist jene Zulage, die für die Angestellten am günstigsten
-ist.
-
-27
-
+Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 6. Februar 2015).
+29
 RB 2.2251
+28
 
 15
 
 2.4213
+Artikel 44
+
+Nachtdienst
+
+1 Die angestellte Person hat für Dienstleistungen in der Zeit zwischen 20.00
+
+Uhr und 06.00 Uhr Anspruch auf eine Vergütung. Die Vergütung beträgt Fr.
+13.— pro Arbeitsstunde.30
+2 Nacht-, Samstags- und Sonntagszulagen werden nicht kumulativ ausge-
+
+richtet. Massgeblich ist jene Zulage, die für die Angestellten am günstigsten
+ist.
 3 Beträgt die zusammenhängend geleistete Nachtarbeit vier und mehr
 
 Stunden, wird der angestellten Person eine Verpflegungsentschädigung von
@@ -929,6 +930,14 @@ Anspruch auf Zulagen für Sonntags-, Nacht- und Pikettdienste.
 Artikel 46
 Die Direktionen bestimmen, welchen Angestellten Dienst- und Schutzkleider
 zugeteilt werden.
+
+Fassung gemäss RRB vom 10. November 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 20. November 2020).
+30
+
+16
+
+2.4213
 3. Abschnitt:
 
 Ferien
@@ -941,10 +950,6 @@ Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur Dauer des
 Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch
 wird auf halbe Tage aufgerundet. Für zu viel bezogene Ferientage im
 Austrittsjahr bleibt eine Lohnrückforderung vorbehalten.
-
-16
-
-2.4213
 Artikel 48
 
 Nachbezug
@@ -987,6 +992,10 @@ Monat Abwesenheit um einen Zwölftel gekürzt.
 
 Dienstaussetzung infolge Krankheit oder Nichtbetriebsunfall und nach dem
 30. Tag bei Militär-, Zivilschutz- oder Zivildienst.
+
+17
+
+2.4213
 Artikel 52
 
 Krankheit, Unfall und Schwangerschaft
@@ -997,15 +1006,8 @@ oder erleidet sie einen Unfall, dass dem Ferienzweck der Erholung nicht
 mehr entsprochen werden kann, darf sie die Anzahl Ferientage nachbeziehen; einzelne Tage vorübergehender Unpässlichkeit genügen dazu nicht.
 2 Ferien, die mit dem Mutterschaftsurlaub zusammenfallen, werden nach-
 
-gewährt.28
+gewährt.31
 
-Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 6. Februar 2015).
-28
-
-17
-
-2.4213
 Artikel 53
 
 Ferien bei Stundenlohn
@@ -1025,7 +1027,7 @@ Weiterbildungsprogramm
 nahmen innerhalb der Verwaltung. Es orientiert über die Weiterbildungsmöglichkeiten und legt dem Regierungsrat jährlich ein Weiterbildungsprogramm zur Genehmigung vor.
 2 Die Fachausbildung ist Sache der Direktionen.
 
-Artikel 5529
+Artikel 5532
 
 Weiterbildungsurlaub und Kostenbeiträge
 
@@ -1045,11 +1047,20 @@ Person ab.
 dungsurlaub werden nur gewährt, wenn die Weiterbildung der angestellten
 Person der beruflichen Funktion unmittelbar zugute kommt. Hat der Kanton
 nur ein teilweises oder mittelbares Interesse an der Weiterbildung, ist die
+Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 6. Februar 2015).
+32
+Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 6. Februar 2015).
+31
+
+18
+
+2.4213
 Kostenübernahme und der bezahlte Weiterbildungsurlaub angemessen zu
 kürzen. Die Angestellten können bei Weiterbildungen mit Kostenbeiträgen
 über 3 000 Franken, unabhängig der Lohnklasse, die Vergütung der Kosten
 eines Billetts zweiter Klasse beanspruchen.
-
 4 Bei freiwilligem Austritt aus dem Staatsdienst oder bei selbst verschuldeter
 
 Entlassung innert fünf Jahren nach Kursabschluss hat die angestellte
@@ -1066,13 +1077,6 @@ im 3. Jahr nach Kursabschluss
 d)
 im 4. Jahr nach Kursabschluss
 35 Prozent;
-Fassung gemäss RRB vom 27. Januar 2015, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 6. Februar 2015).
-29
-
-18
-
-2.4213
 e)
 im 5. Jahr nach Kursabschluss
 20 Prozent.
@@ -1107,6 +1111,10 @@ Finanzdirektion
 
 Die Finanzdirektion kann der Verwaltung in den Bereichen Personal und
 Organisation Weisungen erteilen.
+
+19
+
+2.4213
 Artikel 58
 
 Amt für Personal
@@ -1122,15 +1130,7 @@ diesem vorgängig zur Stellungnahme vorgelegt. Bei Uneinigkeit entscheidet
 der Regierungsrat.
 3 Die Aufgaben richten sich nach der Personalverordnung und nach dem
 
-Organisationsreglement30.
-
-30
-
-RB 2.3322
-
-19
-
-2.4213
+Organisationsreglement33.
 7. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -1139,7 +1139,7 @@ Artikel 59
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 2. Dezember 1985 zur Dienst- und Besoldungsverordnung für die Mitarbeiter der kantonalen Verwaltung (DBR) 31 wird aufgehoben.
+Das Reglement vom 2. Dezember 1985 zur Dienst- und Besoldungsverordnung für die Mitarbeiter der kantonalen Verwaltung (DBR) 34 wird aufgehoben.
 Artikel 60
 
 Inkrafttreten
@@ -1151,20 +1151,22 @@ Der Kanzleidirektor: Dr. Peter Huber
 Anhang:
 – Anhang gemäss Artikel 27 Absatz 3
 
-31
+33
+34
 
+RB 2.3322
 RB 2.4213
 
 20
 
 2.4213
 Anhang
-Anhang gemäss Artikel 27 Absatz 332
+Anhang gemäss Artikel 27 Absatz 335
 Der Anhang wird gestützt auf Artikel 1c des Reglements vom 20. Juni 1983
 über das Amtsblatt und das Rechtsbuch (RB 3.1311) durch Verweis veröffentlicht. Er kann im Internet unter www.ur.ch und bei der Standeskanzlei
 eingesehen werden.
 
 Fassung gemäss RRB vom 14. September 2010, in Kraft gesetzt auf den 1. Oktober 2010 (AB vom 1. Oktober 2010).
-32
+35
 
 21
