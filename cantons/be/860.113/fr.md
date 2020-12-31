@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189577/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199185/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les prestations d’insertion sociale (OPIS)
-du 02.11.2011 (état au 01.08.2020)
+du 02.11.2011 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 71a, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LA-Soc) 1),
@@ -1433,7 +1433,7 @@ Montant maximal des subventions imputables
 Le montant maximal notifié dans les autorisations d’admission à la compensation des charges se compose *
 a*
 
-d'un montant de base de 80,25 francs multiplié par le nombre d'enfants et
+d'un montant de base de 80,57 francs multiplié par le nombre d'enfants et
 d'adolescents jusqu'à l’âge de 20 ans révolus du bassin de population
 considéré,
 b
@@ -2096,6 +2096,7 @@ Décision
 03.02.2020
 20.05.2020
 20.05.2020
+29.01.2021
 
 32
 Entrée en vigueur
@@ -2138,6 +2139,7 @@ Entrée en vigueur
 01.01.2020
 01.08.2020
 01.08.2020
+01.01.2021
 
 Elément
 
@@ -2184,6 +2186,7 @@ Titre T5
 Art. T5-1
 Art. 43a al. 2
 Art. 43a al. 2a
+Art. 59 al. 1, a
 
 introduit
 introduit
@@ -2224,6 +2227,7 @@ introduit
 introduit
 modifié
 introduit
+modifié
 
 19-009
 19-009
@@ -2264,6 +2268,7 @@ introduit
 20-017
 20-052
 20-052
+21-012
 
 33
 
@@ -2758,6 +2763,7 @@ Art. 59 al. 1, a
 Art. 59 al. 1, a
 Art. 59 al. 1, a
 Art. 59 al. 1, a
+Art. 59 al. 1, a
 Art. 60
 Titre T1
 Art. T1-1
@@ -2798,6 +2804,7 @@ Annexe 1a
 09.02.2018
 08.02.2019
 03.02.2020
+29.01.2021
 13.12.2017
 16.11.2016
 16.11.2016
@@ -2839,6 +2846,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2019
 01.01.2017
 01.01.2017
@@ -2875,6 +2883,7 @@ modifié
 introduit
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -2923,6 +2932,7 @@ introduit
 18-017
 19-005
 20-017
+21-012
 17-071
 16-083
 16-083
