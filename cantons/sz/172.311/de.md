@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.311"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188172/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206631/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16614"
 format: "pdf"
 ---
@@ -12,21 +12,18 @@ format: "pdf"
 172.311
 Quellensteuerverordnung (KQStV) 1
 
-(Vom 13. Februar 2001)
+(Vom 24. November 2020)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf §§ 122 Abs. 2, 125 Abs. 1, 132 Abs. 3, 160, 187 Abs. 1, 188, 199
 Abs. 3, 200 Abs. 2 und 231 des Steuergesetzes vom 9. Februar 2000 (StG)2
 sowie Art. 139 Abs. 2 des Bundesgesetzes über die direkte Bundessteuer vom
-14. Dezember 1990 (DBG),3
+14. Dezember 1990 (DBG)3,
 beschliesst:
-I.
+I. Allgemeine Bestimmungen
+§1
 
-Allgemeine Bestimmungen
-
-§14
-
-1. Gegenstand und Verweis auf Bundessteuerrecht
+Gegenstand und Verweis auf Bundessteuerrecht
 
 1 Diese Verordnung enthält die Ausführungsbestimmungen für die Besteuerung an
 
@@ -34,391 +31,428 @@ der Quelle.
 2 Soweit sich aus dieser Verordnung nichts anderes ergibt, gelten die bundes-
 
 steuerlichen Bestimmungen über das vereinfachte Abrechnungsverfahren nach
-dem Bundesgesetz gegen die Schwarzarbeit vom 17. Juni 2005 (BGSA)5 sinngemäss auch für die kantonalen Steuern.
-§26
+dem Bundesgesetz gegen die Schwarzarbeit vom 17. Juni 2005 (BGSA)4 und
+über den Abzug besonderer Berufskosten von Expatriates nach der Verordnung des
+Eidgenössischen Finanzdepartementes (EFD) über den Abzug besonderer Berufskosten von Expatriates bei der direkten Bundessteuer vom 3. Oktober 2000 (ExpaV)5 sinngemäss auch für die kantonalen Steuern.
+§2
 
-2. Eingetragene Partnerschaft
+Steuertarife
 
-Die Stellung eingetragener Partnerinnen und Partner im Sinne des eidgenössischen Partnerschaftsgesetzes entspricht in dieser Verordnung derjenigen von Ehegatten.
-II.	Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im
-Kanton
-§3
-
-1. Steuerbare Leistungen
-
-1 Überwälzt der Schuldner der steuerbaren Leistung die Quellensteuer nicht auf
-
-die steuerpflichtige Person, erbringt er damit eine zusätzliche steuerbare Leistung.
-2 Naturalleistungen werden zum Marktwert angerechnet, soweit nicht auf Pauschalansätze gemäss Bundesrecht abgestellt werden kann.
-§47
-
-2. Steuertarife
-a) Im Allgemeinen
-
-1 Der Steuerabzug an der Quelle richtet sich nach folgenden Tarifen:
+1 Der Steuerabzug an der Quelle richtet sich nach den folgenden Tarifen:
 
 a) Tarif A für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
 und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
-SRSZ 1.2.2020
-
-1
-
-172.311
-b) Tarif B für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten,
+b) Tarif B für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehepaare,
 bei welchen nur ein Ehegatte erwerbstätig ist;
-c) Tarif C für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten,
+c) Tarif C für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehepaare,
 bei welchen beide Ehegatten erwerbstätig sind;
-d) Tarif D für Personen, die im Sinne von § 89 Abs. 2 StG8 eine Nebenerwerbstätigkeit ausüben oder Ersatzeinkünfte von Versicherungseinrichtungen erhalten;
-e) Tarif E für Personen, die im vereinfachten Abrechnungsverfahren gemäss
+d) Tarif E für Personen, die im vereinfachten Abrechnungsverfahren gemäss
 § 39a StG besteuert werden;
+e) Tarif G für Ersatzeinkünfte nach § 4, die nicht über die Arbeitgeber an die
+quellensteuerpflichtigen Personen ausbezahlt werden;
 f) Tarif H für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
 und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen
 Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur
 Hauptsache bestreiten;
+SRSZ 1.2.2021
+
+1
+
+172.311
 g) Tarif L für Grenzgänger nach dem Abkommen vom 11. August 1971 zwischen
 der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland
 zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
-Einkommen und vom Vermögen (DBA-D)9, welche die Voraussetzungen für
+Einkommen und vom Vermögen (DBA-D)6, welche die Voraussetzungen für
 den Tarif A erfüllen;
 h) Tarif M für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den
 Tarif B erfüllen;
 i) Tarif N für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den
 Tarif C erfüllen;
-j) Tarif O für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den
-Tarif D erfüllen;
-k) Tarif P für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den
-Tarif H erfüllen.
+j) Tarif P für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den
+Tarif H erfüllen;
+k) Tarif Q für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den
+Tarif G erfüllen.
 2 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
-§ 4a 10
+§3
 
-b) Härtefälle
+Steuerbare Leistungen
 
-1 Auf Gesuch von steuerpflichtigen Personen nach § 4 Abs. 1 mit dem Tarif A, B,
+1 Überwälzt der Schuldner der steuerbaren Leistung die Quellensteuer nicht auf
 
-C oder H, die Unterhaltsbeiträge leisten, kann die kantonale Steuerverwaltung zur
-Milderung von Härtefällen bei der Anwendung der Tarife Kinderabzüge bis zur
-Höhe der Unterhaltsbeiträge berücksichtigen.
-2 Werden Unterhaltsbeiträge bei der Anwendung der Tarife nach Abs. 1 berücksichtigt, so wird im Folgejahr die effektive Steuerschuld von steuerpflichtigen
-Personen mit diesen Tarifen von Amtes wegen nachberechnet.
-§ 5 11
+die steuerpflichtige Person, erbringt er damit eine zusätzliche steuerbare Leistung.
+2 Naturalleistungen werden zum Marktwert angerechnet, soweit nicht auf Pauschalansätze gemäss Bundesrecht abgestellt werden kann.
+§4
 
-b) Ersatzeinkünfte
+Ersatzeinkünfte
 
-1 Auf Taggeldern und übrigen Ersatzeinkünften ist der Quellensteuerabzug zusam-
+Der Quellensteuer unterworfen sind alle Ersatzeinkünfte aus Arbeitsverhältnissen
+sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Dazu gehören insbesondere Taggelder, Entschädigungen, Teilrenten und an deren Stelle
+tretende Kapitalleistungen.
+§5
 
-men mit den Arbeitseinkünften nach dem entsprechenden Quellensteuertarif gemäss § 4 vorzunehmen. Vorbehalten bleibt § 89 Abs. 2 Buchstabe b StG.
-2 Kapitalabfindungen für wiederkehrende Leistungen werden unter Berücksichtigung der übrigen Erwerbseinkünfte zu dem Quellensteuersatz berechnet, der sich
-ergäbe, wenn an Stelle der einmaligen Leistung eine entsprechende jährliche
-Leistung ausgerichtet würde.
+Ordentliche Veranlagung bei Vergütungen aus dem Ausland
+
+1 Erhält eine quellensteuerpflichtige Person die Vergütungen von einem nicht in
+
+der Schweiz ansässigen Schuldner der steuerbaren Leistung, so wird sie im ordentlichen Verfahren veranlagt.
+2 Sie wird jedoch in der Schweiz an der Quelle besteuert, wenn:
+a) die Vergütung der Leistung von einer in der Schweiz gelegenen Betriebsstätte
+oder festen Einrichtung des Arbeitgebers getragen wird;
+b) eine Arbeitnehmerentsendung unter verbundenen Gesellschaften vorliegt und
+die Gesellschaft mit Sitz in der Schweiz als faktischer Arbeitgeber zu qualifizieren ist oder
+c) ein ausländischer Personalverleiher im Widerspruch zu Art. 12 Abs. 2 des
+Arbeitsvermittlungsgesetzes vom 6. Oktober 1989 (AVG)7 Personal an einen
+Einsatzbetrieb in der Schweiz verleiht und die Vergütung der Leistung von
+diesem Einsatzbetrieb getragen wird.
+
 2
 
 172.311
 §6
 
-3. Besondere Berufskosten von Expatriates
+Neuberechnung
+a) Antrag
 
-1 Vorübergehend in der Schweiz tätige leitende Angestellte und Spezialisten (Ex-
+1 Jede
 
-patriates) können besondere Berufskosten in Abzug bringen.
-2 Die bundessteuerliche Expatriates-Verordnung vom 3. Oktober 2000 findet
-sinngemäss Anwendung.
+quellensteuerpflichtige Person kann eine Neuberechnung der Quellensteuer beantragen. Als Gründe für eine Neuberechnung kann sie lediglich vorbringen:
+a) eine falsche Ermittlung des der Quellensteuer unterliegenden Bruttolohnes
+oder des satzbestimmenden Einkommens;
+b) eine falsche Tarifanwendung.
+2 Mit der Neuberechnung der Quellensteuer können keine zusätzlichen Abzüge
+geltend gemacht werden.
+3 Der Antrag für eine Neuberechnung der Quellensteuer ist bis zum 31. März des
+auf die Fälligkeit der steuerbaren Leistung folgenden Steuerjahres bei der
+kantonalen Steuerverwaltung zu stellen.
 §7
 
-4. Vorbehalt der ordentlichen Veranlagung
-a) Nachträgliche ordentliche Veranlagung
+b) Entscheid
 
-1 Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, erfolgt eine nach-
+1 Die kantonale Steuerverwaltung entscheidet darüber, ob anstelle einer Neube-
 
-trägliche ordentliche Veranlagung nach § 93 Abs. 2 StG, wenn die auf ein Jahr
-umgerechneten Bruttoeinkünfte den für die direkte Bundessteuer festgelegten
-Betrag übersteigen.
-2 Steuerpflichtige Personen, die nachträglich ordentlich veranlagt wurden, unterliegen auch in den Folgejahren dieser Besteuerung, selbst wenn die Limite nach
-§ 93 Abs. 2 StG vorübergehend oder dauernd unterschritten wird.
+rechnung der Quellensteuer eine nachträgliche ordentliche Veranlagung durchgeführt wird. Sie kann auch von Amtes wegen eine Neuberechnung durchführen.
+2 Allfällige Differenzen zum bisherigen Quellensteuerbetrag werden nicht verzinst.
+II. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton
 §8
 
-b) Wechsel zwischen Quellensteuerpflicht und ordentlicher Veranlagung
+Nachträgliche ordentliche Veranlagung von Amtes wegen
+a) Voraussetzungen
 
-1 Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person, die
+1 Eine nachträgliche ordentliche Veranlagung wird von Amtes wegen vorgenom-
 
-das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen bisher der Quellensteuer unterworfene Personen ab Beginn des folgenden
-Monats der ordentlichen Veranlagung.
-2 Bei tatsächlicher oder rechtlicher Trennung oder Scheidung von einem Ehegatten, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt,
-unterliegen ausländische Arbeitnehmer, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, ab Beginn des folgenden Monats dem Steuerabzug an der Quelle.
-3 Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der Quellensteuer und dann der ordentlichen Besteuerung oder umgekehrt unterliegt, hat der
-Übergang von der einen zur anderen Besteuerungsart dieselben Folgen, wie wenn
-eine steuerpflichtige Person ihren Wohnsitz ins Ausland verlegt oder in der Schweiz
-Wohnsitz begründet.
+men, wenn:
+a) das Bruttoeinkommen einer Person aus unselbstständiger Erwerbstätigkeit in
+einem Steuerjahr mindestens 120 000 Franken beträgt;
+b) das Bruttoeinkommen eines der beiden unselbstständig erwerbstätigen Ehegatten in einem Steuerjahr mindestens 120 000 Franken beträgt.
+Als Bruttoeinkommen aus unselbstständiger Erwerbstätigkeit gelten die Einkünfte
+nach § 88 Abs. 2 Bst. a und b StG.
+2 Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, sind für die Ermittlung des massgebenden Bruttoeinkommens die regelmässigen, an der Quelle besteuerten Bruttoeinkünfte auf ein Jahr umzurechnen und die unregelmässigen
+Bruttoeinkünfte dazuzurechnen.
 §9
 
-c) Vergütungen aus dem Ausland
+b) Dauer
 
-Der Quellensteuer unterworfene Personen werden für Vergütungen, die sie von
-einem Leistungsschuldner im Ausland erhalten und die nicht von einer Betriebsstätte oder festen Einrichtung in der Schweiz getragen werden, im ordentlichen
-Verfahren veranlagt.
-III.	Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder
-Aufenthalt in der Schweiz
-§ 10
-
-1. Steuerbare Leistungen
-
-Zur Bestimmung der steuerbaren Leistung findet § 3 sinngemäss Anwendung.
-SRSZ 1.2.2020
+Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpflicht beibehalten, unabhängig davon, ob das Bruttoeinkommen vorübergehend
+oder dauernd unter den Mindestbetrag von 120 000 Franken fällt, Ehepaare sich
+scheiden lassen oder sich tatsächlich oder rechtlich trennen.
+SRSZ 1.2.2021
 
 3
 
 172.311
-§ 11 12
+§ 10
 
-2. Arbeitnehmer nach § 94 StG
+Nachträgliche ordentliche Veranlagung auf Antrag
 
-Der Steuerabzug bestimmt sich nach den §§ 4 bis 6.
+1 Die quellensteuerpflichtige Person kann bei der kantonalen Steuerverwaltung bis
+
+zum 31. März des auf das Steuerjahr folgenden Jahres schriftlich einen Antrag um
+Durchführung einer nachträglichen ordentlichen Veranlagung einreichen.
+2 Bei Fristversäumnis gilt das Antragrecht als verwirkt. Ein gestellter Antrag kann
+nicht zurückgezogen werden.
+3 Bei Scheidung sowie tatsächlicher oder rechtlicher Trennung werden Ehepaare,
+die auf Antrag nachträglich ordentlich veranlagt wurden, bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
+§ 11
+
+Härtefälle
+
+1 Auf Antrag von quellensteuerpflichtigen Personen, die Unterhaltsbeiträge nach
+
+§ 33 Abs. 1 Bst. c StG leisten und bei denen der Tarif A, B, C oder H angewendet
+wird, kann die kantonale Steuerverwaltung zur Milderung von Härtefällen bei der
+Berechnung der Quellensteuer Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen.
+2 Wurden Unterhaltsbeiträge bei der Anwendung eines dieser Tarife berücksichtigt, so wird die nachträgliche ordentliche Veranlagung nur auf Antrag der quellensteuerpflichtigen Person durchgeführt. Wird die nachträgliche ordentliche Veranlagung beantragt, so wird diese bis zum Ende der Quellensteuerpflicht beibehalten.
 § 12
 
-3. Künstler, Sportler und Referenten
+Wechsel von der Quellenbesteuerung zur ordentlichen Besteuerung
 
-1 Zur Berechnung der Tageseinkünfte werden die Einkünfte durch die Zahl der
+1 Eine bisher an der Quelle besteuerte Person wird für die ganze Steuerperiode im
 
-Auftritts- und Probetage geteilt.
-2 Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer
+ordentlichen Verfahren veranlagt, wenn sie:
+a) die Niederlassungsbewilligung erhält;
+b) eine Person mit Schweizer Bürgerrecht oder Niederlassungsbewilligung heiratet.
+2 Die Quellensteuer ist ab dem Folgemonat nach der Erteilung der Niederlassungsbewilligung oder der Heirat nicht mehr geschuldet.
+3 Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+§ 13
 
-zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
-§ 13 13
+Wechsel von der ordentlichen Besteuerung zur Quellenbesteuerung
 
-4. Bezugsgrenze
+1 Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der ordentli-
 
-Ein Steuerabzug an der Quelle entfällt, wenn die steuerbaren Bruttoeinkünfte die
-für die direkte Bundessteuer festgelegte Limite nicht erreichen. Für Kapitalleistungen aus Vorsorge beträgt die Limite zweitausend Franken.
+chen Besteuerung und dann der Quellensteuer, so wird die steuerpflichtige Person
+für das gesamte Jahr und bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
+2 Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehegatten mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen für einen
+ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des Folgemonats die Besteuerung an der Quelle aus.
+3 Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung sowie an
+der Quelle abgezogene Steuern sind anzurechnen.
 
-IV. Organisation und Verfahren
-§ 14
-
-1. Vollzugsbehörde
-
-Die Durchführung der Quellenbesteuerung inklusive Bezug obliegt der kantonalen
-Steuerverwaltung.
-§ 15
-
-2. Verfahren
-a) Im Allgemeinen
-
-Soweit keine besonderen Verfahrensbestimmungen bestehen, richtet sich das Verfahren sinngemäss nach den allgemeinen Vorschriften des Steuergesetzes und
-dessen übrigen Ausführungsbestimmungen.
-§ 16
-
-b) Einheitliches Verfahrensrecht (Art. 139 Abs. 2 DBG)
-
-Beruht der streitige Quellensteuerabzug sowohl auf Bundesrecht wie auf kantonalem Recht, richtet sich das Verfahren auch hinsichtlich der direkten Bundessteuer
-nach den für die Anfechtung und Überprüfung einer Verfügung über kantonalrechtliche Quellensteuern massgebenden kantonalen Verfahrensvorschriften.
-§ 17 14
-
-3. Mitwirkung anderer Behörden
-
-Die Gemeinden, die kantonale Fremdenpolizei und das kantonale Amt für Industrie, Gewerbe und Arbeit sind verpflichtet, der kantonalen Steuerverwaltung nach
-deren Weisung kostenlos quellensteuerrelevante Sachverhalte zu melden.
 4
 
 172.311
-§ 18
+III. Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt sowie
+juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz
+§ 14
 
-4. Pflichten der Schuldner der steuerbaren Leistungen
-a) Im Allgemeinen
+Nachträgliche ordentliche Veranlagung auf Antrag bei Quasi-Ansässigkeit
 
-Die Schuldner der steuerbaren Leistungen sind verpflichtet, sämtliche zur richtigen Steuererhebung notwendigen Massnahmen zu treffen, insbesondere:
-a) vor Auszahlung der steuerbaren Leistungen die Quellensteuerpflicht und den
-anwendbaren Tarif festzustellen;
-b) ungeachtet allfälliger Einwände oder Lohnpfändungen die geschuldete Steuer
-zurückzubehalten;
-c) den Steuerabzug auch dann vorzunehmen, wenn die steuerpflichtige Person
-in einem anderen Kanton der Besteuerung unterliegt;
-d) steuerpflichtige Personen, die der nachträglichen Veranlagung gemäss § 93
-Abs. 2 StG unterliegen, der kantonalen Steuerverwaltung alljährlich unaufgefordert mit den nötigen Angaben zu melden.
-§ 19 15
+1 Eine Person, die nach § 5 Abs. 2 StG steuerpflichtig ist und in der Regel min-
 
-b) Abrechnungsperiode
+destens 90 Prozent ihrer weltweiten Bruttoeinkünfte, einschliesslich derjenigen
+des Ehegatten, in der Schweiz versteuert (Quasi-Ansässigkeit), kann bei der kantonalen Steuerverwaltung bis zum 31. März des auf das Steuerjahr folgenden
+Jahres schriftlich einen Antrag um Durchführung einer nachträglichen ordentlichen Veranlagung einreichen.
+2 Bei Fristversäumnis gilt das Antragrecht als verwirkt. Ein gestellter Antrag kann
+nicht zurückgezogen werden.
+3 Die kantonale Steuerverwaltung prüft im Veranlagungsverfahren, ob die steuerpflichtige Person im Steuerjahr die Voraussetzungen der Quasi-Ansässigkeit erfüllt. Dazu ermittelt sie zuerst die weltweiten Bruttoeinkünfte nach den §§ 17 ff.
+sowie 21 ff. StG und danach den Anteil der in der Schweiz steuerbaren Bruttoeinkünfte.
+§ 15
 
-1 Die Abrechnungsperiode gemäss § 92 Abs. 1 Buchstabe c StG beträgt:
+Nachträgliche ordentliche Veranlagung von Amtes wegen
 
-a) drei Kalendermonate für Arbeitgeber mit weniger als zehn quellensteuerpflichtigen Personen, wobei die Steuerbeträge jeweils pro Kalendermonat zu berechnen und zu deklarieren sind;
-b) sechs Kalendermonate für Hypothekarschuldner;
-c) ein Kalenderjahr für juristische Personen bezüglich der Leistungen, die deren
-Organen ausgerichtet werden;
-d) einen Kalendermonat in den übrigen Fällen und für Schuldner der steuerbaren
-Leistungen, welche elektronisch über den hierzu zur Verfügung gestellten
-Kanal abrechnen.
-2 Die kantonale Steuerverwaltung ist ermächtigt, abweichende Vereinbarungen zu
-treffen.
-§ 20
+1 Die kantonale Steuerverwaltung kann von Amtes wegen eine nachträgliche or-
 
-c) Doppelbesteuerungsabkommen
+dentliche Veranlagung durchführen, wenn sich aus der Aktenlage der begründete
+Verdacht ergibt, dass stossende Verhältnisse zugunsten oder zuungunsten der
+steuerpflichtigen Person vorliegen.
+2 Für die Einleitung einer nachträglichen ordentlichen Veranlagung von Amtes
+wegen gilt § 139 StG über die Veranlagungsverjährung.
+§ 16
 
-1 Kapitalleistungen
+Künstler, Sportler und Referenten
 
-aus Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge sind auch dann um die Quellensteuer zu kürzen, wenn sie auf Grund eines Doppelbesteuerungsabkommens im
-Wohnsitzstaat steuerbar sind.
-2 Renten aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen
-der gebundenen Selbstvorsorge sind nur dann um die Quellensteuer zu
-kürzen, wenn nicht ein Doppelbesteuerungsabkommen das Recht zur Besteuerung dem Wohnsitzstaat zuweist. Kommt die Besteuerungsbefugnis dem ausländischen Wohnsitzstaat zu, kann der Steuerabzug unterbleiben, wenn und solange der Wohnsitz in diesem Staat vom Empfänger der steuerbaren Leistung
-nachgewiesen wird.
-3 Im Übrigen sind die Schuldner der steuerbaren Leistungen nach den §§ 95 bis
-97 StG zur ungekürzten Auszahlung oder Gutschrift ermächtigt, wenn ein Doppelbesteuerungsabkommen die steuerpflichtige Person von einer Besteuerung im
-Kanton befreit.
+1 Als Tageseinkünfte von im Ausland wohnhaften Künstlern, Sportlern und Refe-
 
-SRSZ 1.2.2020
+renten gelten die Bruttoeinkünfte einschliesslich aller Zulagen und Nebeneinkünfte sowie Naturalleistungen und alle vom Veranstalter übernommenen Spesen,
+Kosten und Quellensteuern, geteilt durch die Anzahl der Auftritts- und Probetage.
+2 Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu
+ermitteln, wird für dessen Bestimmung das durchschnittliche Tageseinkommen
+pro Kopf berechnet.
+§ 17
+
+Bezugsgrenze
+
+1 Ein Steuerabzug an der Quelle entfällt, wenn die steuerbaren Bruttoeinkünfte
+
+den für die direkte Bundessteuer festgelegten Grenzbetrag nicht erreichen.
+2 Für Kapitalleistungen aus Vorsorge beträgt der Grenzbetrag 2000 Franken.
+
+SRSZ 1.2.2021
 
 5
 
 172.311
-§ 20a 16
+IV. Organisation und Verfahren
+§ 18
 
-d) Meldepflicht der Arbeitgeber
+Vollzugsbehörde
 
-1 Arbeitgeber haben die Beschäftigung von Personen, die nach §§ 87 oder 94 StG
+Die kantonale Steuerverwaltung ist für das Verfahren und den Bezug der Quellensteuer zuständig.
+§ 19
 
-quellensteuerpflichtig sind, der kantonalen Steuerverwaltung innert acht Tagen ab
-Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
-2 Arbeitgeber, welche elektronisch über den hierzu zur Verfügung gestellten Kanal
-abrechnen, können diese Meldung mittels monatlicher Abrechnung vornehmen.
+Verfahren
+a) Grundsätze
+
+1 Soweit keine besonderen Verfahrensbestimmungen bestehen, richtet sich das
+
+Quellensteuerverfahren sinngemäss nach den allgemeinen Vorschriften des Steuergesetzes und dessen übrigen Ausführungsbestimmungen.
+2 Beruht der streitige Quellensteuerabzug auch auf Bundesrecht, richtet sich das
+Verfahren auch für die direkte Bundessteuer nach den massgebenden kantonalen
+Vorschriften.
+§ 20
+
+b) Mitwirkung anderer Behörden
+
+Die Gemeinden, das Amt für Migration, das Amt für Wirtschaft und das Amt für
+Arbeit sind verpflichtet, der kantonalen Steuerverwaltung nach deren Weisung
+kostenlos quellensteuerrelevante Sachverhalte zu melden.
 § 21
 
-5. Steuerbezug
+Verfahrenspflichten
+a) Allgemeine Pflichten des Schuldners der steuerbaren Leistung
+
+Der Schuldner der steuerbaren Leistung ist verpflichtet, sämtliche zur richtigen
+Steuererhebung notwendigen Massnahmen zu treffen, insbesondere:
+a) vor Auszahlung der steuerbaren Leistung die Quellensteuerpflicht und den
+anwendbaren Tarif festzustellen;
+b) ungeachtet allfälliger Einwände oder Lohnpfändungen die geschuldete Steuer
+zurückzubehalten.
+§ 22
+
+b) Meldepflichten des Arbeitgebers und Arbeitnehmers
+
+1 Der Arbeitgeber meldet die Beschäftigung von Personen, die nach §§ 87 oder
+
+94 StG quellensteuerpflichtig sind, innert acht Tagen ab Stellenantritt der kantonalen Steuerverwaltung auf dem hierfür vorgesehenen Formular.
+2 Übermittelt der Arbeitgeber die Quellensteuerabrechnung elektronisch, so kann
+er diese Meldung mittels monatlicher Abrechnung vornehmen.
+3 Der Arbeitnehmer meldet dem Arbeitgeber unverzüglich Änderungen von Sachverhalten, die für die Erhebung der Quellensteuer massgebend sind. Der Arbeitgeber leitet die Änderungen innerhalb der Fristen nach Abs. 1 und 2 der kantonalen Steuerverwaltung weiter.
+
+6
+
+172.311
+§ 23
+
+c) Quellensteuerabzug bei Vorsorgeleistungen
+
+1 Kapitalleistungen an Empfänger mit Wohnsitz im Ausland gemäss § 98 StG sind
+
+auch dann um die Quellensteuer zu kürzen, wenn sie aufgrund eines Doppelbesteuerungsabkommens im Wohnsitzstaat steuerbar sind.
+2 Renten an Empfänger mit Wohnsitz im Ausland gemäss § 98 StG sind nur dann
+um die Quellensteuer zu kürzen, wenn nicht ein Doppelbesteuerungsabkommen
+das Recht zur Besteuerung dem Wohnsitzstaat zuweist. Kommt die Besteuerungsbefugnis dem ausländischen Wohnsitzstaat zu, kann der Steuerabzug unterbleiben, wenn sich der Schuldner der steuerbaren Leistung den ausländischen Wohnsitz des Empfängers schriftlich bestätigen lässt und diesen periodisch überprüft.
+3 Im Übrigen sind die Schuldner der steuerbaren Leistungen nach §§ 95 bis 97
+StG zur ungekürzten Auszahlung oder Gutschrift ermächtigt, wenn ein Doppelbesteuerungsabkommen die steuerpflichtige Person von einer Besteuerung im
+Kanton befreit.
+§ 24
+
+d) Abrechnungsperiode
+
+1 Die Abrechnungsperiode nach § 92 Abs. 1 Bst. c StG beträgt:
+
+a) drei Kalendermonate für Arbeitgeber mit weniger als zehn quellensteuerpflichtigen Personen, wobei die Steuerbeträge jeweils pro Kalendermonat zu berechnen und zu deklarieren sind;
+b) sechs Kalendermonate für Hypothekarschuldner;
+c) ein Kalenderjahr für juristische Personen bezüglich der Leistungen an ihre
+Organe;
+d) ein Kalendermonat in den übrigen Fällen und für Schuldner der steuerbaren
+Leistung, die elektronisch abrechnen.
+2 Die kantonale Steuerverwaltung kann von Abs. 1 abweichende Vereinbarungen
+treffen.
+§ 25
+
+Steuerbezug
 a) Fälligkeit
 
-Die an der Quelle zu erhebende Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig.
-§ 22 17
+Die Quellensteuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder
+Verrechnung der steuerbaren Leistung fällig.
+§ 26
 
 b) Abrechnungs- und Zahlungsfristen
 
-1 Die Schuldner der steuerbaren Leistungen haben innert 30 Tagen nach Ablauf
+1 Der Schuldner der steuerbaren Leistung hat innert 30 Tagen nach Ablauf der
 
-der Abrechnungsperiode im Sinne von § 19 der kantonalen Steuerverwaltung eine
-Abrechnung einzureichen.
+Abrechnungsperiode gemäss § 24 der kantonalen Steuerverwaltung eine Abrechnung einzureichen.
 2 Nach Rechnungsstellung durch die kantonale Steuerverwaltung ist der Steuerbetrag innert 30 Tagen zu bezahlen.
-3 Die kantonale Steuerverwaltung ist ermächtigt, abweichende Vereinbarungen zu
-treffen.
-§ 23 18
+3 Die kantonale Steuerverwaltung kann von Abs. 1 und 2 abweichende Vereinbarungen treffen.
+
+SRSZ 1.2.2021
+
+7
+
+172.311
+§ 27
 
 c) Zinsen
 
 1 Auf Quellensteuern, deren Abrechnungen verspätet eingereicht werden, sowie
 
-auf in Rechnung gestellten Quellensteuern, die nicht fristgerecht überwiesen werden, wird ein Verzugszins berechnet.
-2 Auf zu viel bezahlten Quellensteuern wird ein Vergütungszins entrichtet, der
-frühestens am Tag nach Ablauf der Zahlungsfrist zu laufen beginnt.
-3 Anwendbar ist der Zinssatz für die direkte Bundessteuer.
-§ 24
-1 Das
+auf in Rechnung gestellten Quellensteuern, die nicht fristgerecht überwiesen werden, wird ein Verzugszins geschuldet.
+2 Anwendbar ist der Zinssatz für die direkte Bundessteuer.
+§ 28
 
 d) Rückerstattung
 
-Verfahren betreffend Rückerstattungsgesuche, insbesondere hinsichtlich
-Kirchensteuer und individueller Abzüge, richtet sich nach § 157 StG. Eine Verfügung ergeht nur, wenn der Abzug umstritten ist.
-2 Weist ein Doppelbesteuerungsabkommen das Besteuerungsrecht an einer Kapitalleistung aus einer Einrichtung der beruflichen Vorsorge oder aus einer anerkannten Form der gebundenen Selbstvorsorge dem Wohnsitzstaat zu, wird die
-Steuer der steuerpflichtigen Person zinslos zurückerstattet, wenn sie innerhalb
-von drei Jahren seit deren Fälligkeit einen entsprechenden Antrag stellt und dem
-Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat.
-3 Bei verspäteten Gesuchen gilt das Antragsrecht als verwirkt.
-§ 25 19
-6
+1 Weist ein Doppelbesteuerungsabkommen das Besteuerungsrecht an einer Kapi-
+
+talleistung aus Vorsorge im Sinne von § 98 StG dem ausländischen Wohnsitzstaat
+zu, wird die darauf erhobene Quellensteuer dem Empfänger der Kapitalleistung
+zinslos zurückerstattet, wenn dieser:
+a) innerhalb von drei Jahren seit Auszahlung der Kapitalleistung einen entsprechenden Antrag bei der kantonalen Steuerverwaltung stellt und
+b) dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Wohnsitzstaates beilegt, wonach diese von der Kapitalleistung
+Kenntnis genommen hat und er eine im Sinne des Doppelbesteuerungsabkommens dort ansässige Person ist.
+2 Bei Fristversäumnis gilt das Antragsrecht als verwirkt.
+3 Abgelieferte Quellensteuern, die einem anderen Kanton zustehen, werden dem
+Schuldner der steuerbaren Leistung zinslos zurückerstattet. Im Weiteren weist
+ihm die kantonale Steuerverwaltung die eingereichte Quellensteuerabrechnung
+zurück, soweit diese Personen betrifft, die in einem anderen Kanton quellensteuerpflichtig sind.
+§ 29
+
+Vollstreckung und Steuersicherung
+
+Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 20008 über
+das Vollstreckungsverfahren und die Steuersicherung gelten sinngemäss.
+§ 30
+
+Bezugsprovision
+
+1 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Be-
+
+zugsprovision in der Höhe von zwei Prozent des Steuerbetrages. Die kantonale
+Steuerverwaltung regelt die Modalitäten.
+2 Für Kapitalleistungen im Sinne von § 98 StG beträgt die Bezugsprovision ein
+Prozent des gesamten Quellensteuerbetrages, jedoch höchstens 50 Franken pro
+Kapitalleistung für die Quellensteuer von Bund, Kanton und Gemeinde.
+3 Die kantonale Steuerverwaltung kann die Bezugsprovision herabsetzen oder
+streichen, wenn der Schuldner der steuerbaren Leistung seine Verfahrenspflichten
+verletzt.
+4 Die AHV-Ausgleichskasse erhält eine Bezugsprovision von zehn Prozent der für
+kleine Arbeitsentgelte im Sinne von § 39a StG abgelieferten Quellensteuer.
+
+8
 
 172.311
-§ 26
+§ 31
 
-7. Vollstreckung und Steuersicherung
-
-Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000 über
-Vollstreckungsverfahren und Steuersicherung gelten sinngemäss.
-§ 27 20
-
-8. Bezugsprovision
-
-1 Die Schuldner der steuerbaren Leistungen erhalten für ihre Mitwirkung Bezugs-
-
-provisionen in der Höhe von 2 Prozent des Steuerbetrags. Die kantonale Steuerverwaltung regelt die Modalitäten.
-2 Verletzen die Schuldner der steuerbaren Leistungen ihre Verfahrenspflichten,
-kann die kantonale Steuerverwaltung die Bezugsprovisionen herabsetzen oder
-streichen.
-3 Die AHV-Ausgleichskassen erhalten eine Bezugsprovision von 10 Prozent der für
-kleine Arbeitsentgelte im Sinne von § 39a StG abgelieferten Quellensteuern.
-§ 28
-
-9. Abrechnung unter Gemeinwesen
+Abrechnung unter den Gemeinwesen
 
 1 Die Steueraufteilung unter den Gemeinwesen erfolgt gemäss § 199 Abs. 2 StG,
 
 wobei allfällige Überschüsse und Fehlbeträge gegenüber dem gewogenen Mittel
 auszugleichen sind. Die Bussen verbleiben dem Kanton.
 2 Die kantonale Steuerverwaltung erstellt auf Ende Jahr eine Abrechnung und
-überweist den berechtigten Gemeinwesen deren Anteile.
+überweist den berechtigten Gemeinwesen ihre Anteile.
 3 Die Gemeinwesen erhalten von den bis Mitte Jahr eingegangenen Quellensteuern angemessene Akontozahlungen.
 V. Schlussbestimmungen
-§ 29
+§ 32
 
-1. Übergangsbestimmung
+Übergangsbestimmung
 
 Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem
-31. Dezember 2000 ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten Leistungen unterworfen. Zuvor angefallene Leistungen werden nach
-bisherigem Recht besteuert.
-§ 29a 21
+31. Dezember 2020 ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten Leistungen unterworfen.
+§ 33
 
-1a. Übergangsbestimmung zur Änderung vom 10. Dezember 2013
+Aufhebung bisherigen Rechts
 
-Für die Anwendung der geänderten Bestimmungen gilt das Übergangsrecht von
-§ 29 analog mit Stichtag 31. Dezember 2013.
-§ 29b 22
+Mit dem Inkrafttreten dieser Verordnung wird die Quellensteuerverordnung vom
+13. Februar 20019 aufgehoben.
+§ 34
 
-1b. Übergangsbestimmung zur Änderung vom 21. Oktober 2014
+Veröffentlichung, Inkrafttreten
 
-Für die Anwendung der geänderten Bestimmungen gilt das Übergangsrecht von
-§ 29 analog mit Stichtag 31. Dezember 2014.
-§ 30
+1 Diese Verordnung tritt am 1. Januar 2021 in Kraft.10
+2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
 
-2. In-Kraft-Treten und Aufhebung bisherigen Rechts
+lung aufgenommen.
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft23 und ersetzt
-die Verordnung über die Quellensteuer vom 20. Dezember 1994.24
-SRSZ 1.2.2020
-
-7
-
-172.311
-§ 31
-
-3. Veröffentlichung
-
-Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
-aufgenommen.
-
-1 GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213), vom 19. Dezember 2006 (GS 21-
-
-108), vom 15. Dezember 2009 (GS 22-85b), vom 10. Dezember 2013 (GS 23-95), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19c), vom
-27. November 2018 (GS 25-34) und vom 10. Dezember 2019 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 25-66c).
+1 GS 26-33.
 2 SRSZ 172.200.
 3 SR 642.11.
-4 Fassung vom 15. Dezember 2009 (Abs. 2 neu).
-5 SR 822.41.
-6 Überschrift und Absatz in der Fassung vom 21. Oktober 2014.
-7 Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 10. Dezember 2013.
-8 SRSZ 172.200.
-9 SR 0.672.913.62.
-10 Neu eingefügt am 10. Dezember 2013.
-11 Überschrift in der Fassung vom 10. Dezember 2013.
-12 Fassung vom 21. Oktober 2014.
-13 Fassung vom 19. Dezember 2006.
-14 Fassung vom 19. Dezember 2006.
-15 Abs. 1 Bst. a und d in der Fassung vom 10. Dezember 2013.
-16 Abs. 2 in der Fassung vom 10. Dezember 2013; Abs. 1 in der Fassung vom 21. Oktober 2014.
-17 Abs. 1 in der Fassung vom 19. Dezember 2006; Abs. 2 und 3 in der Fassung vom und Abs. 1a
-aufgehoben am 10. Dezember 2013.
-18 Abs. 1 in der Fassung vom 19. Dezember 2006.
-19 Aufgehoben am 10. Dezember 2019.
-20 Abs. 3 neu eingefügt am 15. Dezember 2009; Abs. 2 in der Fassung vom 21. Oktober 2014;
-Abs. 1 in der Fassung vom 27. November 2018.
-21 Neu eingefügt am 10. Dezember 2013.
-22 Neu eingefügt am 21. Oktober 2014.
-23 Abl 2001 348; Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297), vom 15. Dezember 2009 am 1. Januar 2010
-(Abl 2009 2933), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2979), vom 21. Oktober
-2014 am 1. Januar 2015 (Abl 2014 2452), vom 27. November 2018 am 1. Januar 2019 (Abl 2018
-2706) und vom 10. Dezember 2019 am 1. Januar 2020 (Abl 2019 3001) in Kraft getreten.
-24 GS 18-523.
+4 SR 822.41.
+5 SR 642.118.3.
+6 SR 0.672.913.62.
+7 SR 823.11.
+8 SRSZ 172.212.
+9 GS 20-56.
+10 Abl 2020 3005.
 
-8
+SRSZ 1.2.2021
+
+9
