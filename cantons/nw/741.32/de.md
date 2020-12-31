@@ -1,54 +1,52 @@
 ---
 jurisdiction: "NW"
 number: "741.32"
-title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2020"
+title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2021"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/183096/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/741.32/versions/532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13504"
-format: "pdf"
+format: "lexwork"
 ---
 
 741.32
-Verordnung
-zur Begrenzung der anrechenbaren Pflegeheimkosten
-im Bereich der Ergänzungsleistungen für das Jahr 2020
-vom 3. Dezember 20191
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 4
-Ziff. 2a des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen und Invalidenversicherung (Ergänzungsleistungsgesetz, kELG)2,
-bes c h l ies s t:
-§1
+Verordnung<br>zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2021
 
-Begrenzung der anrechenbaren Pflegeheimkosten
+vom 01.12.2020 (Stand 01.01.2021)
 
-Die anrechenbaren Kosten bei Aufenthalt in einem vom Kanton anerkannten Pflegeheim werden bezogen auf den Betrag für den allgemeinen
-Lebensbedarf für alleinstehende Personen gemäss Art. 10 Abs. 1 lit. a
-des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)3 auf höchstens 368 Prozent begrenzt.
-§2
+Der Regierungsrat von Nidwalden,
 
-Aufhebung bisherigen Rechts
+gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 4 Ziff. 2a des Einführungsgesetzes vom 24. Oktober 2007 zum Bundesgesetz über Ergänzungsleistungen zur Alters‑, Hinterlassenen und Invalidenversicherung (Ergänzungsleistungsgesetz, kELG)[^1],
 
-Die Verordnung vom 4. Dezember 2018 zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das
-Jahr 20194 wird aufgehoben.
-§3
+beschliesst:
 
-Inkrafttreten
+###### § 1 Begrenzung der anrechenbaren Pflegeheimkosten
 
-Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund
-am 1. Januar 2020 in Kraft.
-___________________
-1
+<sup>1</sup> Die anrechenbaren Kosten bei Aufenthalt in einem vom Kanton anerkannten Pflegeheim werden bezogen auf den Betrag für den allgemeinen Lebensbedarf für alleinstehende Personen gemäss Art. 10 Abs. 1 lit. a des Bundesgesetzes über Ergänzungsleistungen zur Alters‑, Hinterlassenen- und Invalidenversicherung (ELG)[^2] auf höchstens 365 Prozent begrenzt.
 
-A 2019, 2123; vom Bund genehmigt am 11. Februar 2020
-NG 741.3
-3
-SR 831.30
-4
-A 2018, 2116
-2
+###### § 2 Aufhebung bisherigen Rechts
 
-Stand: 1. März 2020
+<sup>1</sup> Die Verordnung vom 3. Dezember 2019 zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2020[^3] wird aufgehoben.
 
-1
+###### § 3 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt unter dem Vorbehalt der Genehmigung durch den Bund am 1. Januar 2021 in Kraft.
+
+A 2020, 2402
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.12.2020 | 01.01.2021 | Erlass | Erstfassung | A 2020, 2402 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.12.2020 | 01.01.2021 | Erstfassung | A 2020, 2402 |
+
+[^1]: NG 741.3
+[^2]: SR 831.30
+[^3]: A 2019, 2123
