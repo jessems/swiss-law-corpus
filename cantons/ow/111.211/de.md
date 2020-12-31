@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "111.211"
 title: "Ausführungsbestimmungen zur Bürgerrechtsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/111.211/versions/1275/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/111.211/versions/1645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13866"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zur Bürgerrechtsverordnung
 
-vom 19.12.2017 (Stand 01.01.2018)
+(AB BRV)
+
+vom 19.12.2017 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -98,25 +100,25 @@ beschliesst:
 - a. Einzelperson
 - b. Ehepaare
 - c. pro Kind (im Gesuch einbezogen)
-- d. unmündige, nichterwerbstätige Personen, Schüler, Studenten
+- d. \* minderjährige Personen, die nicht erwerbstätig sind, Schüler und Schülerinnen, Studierende
 
 <sup>2</sup> Es gelten folgende pauschale Gebühren für Einbürgerungsgesuche von Personen mit Schweizer Bürgerrecht (Beträge in Fr.)
 
 - a. Einzelperson
 - b. Ehepaare
 - c. pro Kind (im Gesuch einbezogen)
-- d. unmündige, nichterwerbstätige Personen, Schüler, Studenten
+- d. \* minderjährige Personen, die nicht erwerbstätig sind, Schüler und Schülerinnen, Studierende
 
 <sup>3</sup> Es gelten folgende pauschale Gebühren für Gesuche um Entlassung aus dem Bürgerrecht (Beträge in Fr.):
 
 - a. Einzelperson
 - b. Ehepaar
 - c. pro Kind (im Gesuch einbezogen)
-- d. unmündige, nichterwerbstätige Personen, Schüler, Studenten
+- d. \* minderjährige Personen, die nicht erwerbstätig sind, Schüler und Schülerinnen, Studierende
 
 <sup>4</sup> Für besonders umfangreiche Abklärungen im Zusammenhang mit einem Einbürgerungs- oder Entlassungsgesuch kann entsprechend dem Aufwand die Gebühr angemessen erhöht werden, jedoch höchstens um das Doppelte.
 
-<sup>5</sup> Die Gebührenberechnung bezieht sich auf den Zeitpunkt des Zusicherungs- oder Entlassungsentscheids. Ist das einbezogene Kind in diesem Zeitpunkt mündig, gelten die entsprechend höheren Ansätze. Ehepaare müssen in diesem Zeitpunkt verheiratet sein.
+<sup>5</sup> Die Gebührenberechnung bezieht sich auf den Zeitpunkt des Zusicherungs- oder Entlassungsentscheids. Ist das einbezogene Kind in diesem Zeitpunkt volljährig, gelten die entsprechend höheren Ansätze. Ehepaare müssen in diesem Zeitpunkt verheiratet sein. \*
 
 ###### Art. 12 Sprachstandsanalyse und Prüfung der staatsbürgerlichen Grundkenntnisse
 
@@ -151,6 +153,10 @@ Aufgehobener Erlass:
 
 AB zur Bürgerrechtsverordnung vom 8. November 2011 (OGS 2011, 63, OGS 2012, 79)
 
+Geändert durch:
+
+- Nachtrag zu den Ausführugsbestimmungen zur Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 7. Dezember 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 58)
+
 OGS 2017, 69
 
 # Änderungstabelle - Nach Beschluss
@@ -158,12 +164,20 @@ OGS 2017, 69
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.12.2017 | 01.01.2018 | Erlass | Erstfassung | OGS 2017, 69 |
+| 07.12.2020 | 01.01.2021 | Art. 11 Abs. 1, d. | geändert | OGS 2020, 58 |
+| 07.12.2020 | 01.01.2021 | Art. 11 Abs. 2, d. | geändert | OGS 2020, 58 |
+| 07.12.2020 | 01.01.2021 | Art. 11 Abs. 3, d. | geändert | OGS 2020, 58 |
+| 07.12.2020 | 01.01.2021 | Art. 11 Abs. 5 | geändert | OGS 2020, 58 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2017 | 01.01.2018 | Erstfassung | OGS 2017, 69 |
+| Art. 11 Abs. 1, d. | 07.12.2020 | 01.01.2021 | geändert | OGS 2020, 58 |
+| Art. 11 Abs. 2, d. | 07.12.2020 | 01.01.2021 | geändert | OGS 2020, 58 |
+| Art. 11 Abs. 3, d. | 07.12.2020 | 01.01.2021 | geändert | OGS 2020, 58 |
+| Art. 11 Abs. 5 | 07.12.2020 | 01.01.2021 | geändert | OGS 2020, 58 |
 
 [^1]: GDB 111.21
 [^2]: SR 141.0
