@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188854/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)
-vom 11.06.2001 (Stand 01.07.2020)
+vom 11.06.2001 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -1597,7 +1597,8 @@ Unter der Bezeichnung «Fonds für Suchtprobleme» besteht eine Spezialfinanzier
 2
 
 Der Fonds wird geäufnet aus dem Anteil des Kantons am Reinertrag der Eidgenössischen Alkoholverwaltung, aus der Alkoholabgabe gemäss Artikel 41 Absatz 1 des Gastgewerbegesetzes vom 11. November 1993 (GGG) 2) und aus
-der Spielbankenabgabe gemäss Artikel 24a Absatz 5 des Gesetzes vom 4. November 1992 über Handel und Gewerbe (HGG) 3). Dem Fonds können von Dritten weitere Mittel zugewiesen werden.
+der Spielbankenabgabe gemäss Artikel 22 Absatz 1 des Kantonalen Geldspielgesetzes vom 10. Juni 2020 (KGSG)3). Dem Fonds können von Dritten weitere
+Mittel zugewiesen werden. *
 3
 
 Die Mittel des Fonds werden zur Finanzierung von Massnahmen und Einrichtungen der allgemeinen Gesundheitsförderung, der Suchtprävention und der
@@ -1628,8 +1629,8 @@ Beratung und Betreuung für Menschen, welche die Prostitution ausüben.
 
 Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
 620.0
-BSG 935.1
-BSG 930.1
+BSG 935.11
+BSG 935.52
 
 31
 
@@ -3058,6 +3059,7 @@ Beschluss
 03.12.2019
 03.12.2019
 03.12.2019
+10.06.2020
 
 48
 Inkrafttreten
@@ -3077,6 +3079,7 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.07.2020
+01.01.2021
 
 Element
 Titel 4a.3
@@ -3095,6 +3098,7 @@ Art. 46a Abs. 2a
 Art. 46b
 Art. 46c Abs. 1
 Art. 80 Abs. 1, d1
+Art. 70 Abs. 2
 
 Änderung
 eingefügt
@@ -3113,6 +3117,7 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
+geändert
 
 BAG-Fundstelle
 13-89
@@ -3131,6 +3136,7 @@ BAG-Fundstelle
 20-053
 20-053
 20-053
+20-115
 
 49
 
@@ -3606,6 +3612,7 @@ Art. 67 Abs. 3
 Art. 68
 Art. 68 Abs. 3
 Art. 69 Abs. 1
+Art. 70 Abs. 2
 Art. 71
 Art. 71 Abs. 1, e
 Art. 71a
@@ -3640,7 +3647,6 @@ Titel 4a.3
 Art. 77l
 Art. 77m
 Art. 77n
-Art. 79 Abs. 1, a
 
 860.1
 Beschluss
@@ -3654,6 +3660,7 @@ Beschluss
 01.02.2011
 01.02.2011
 01.02.2011
+10.06.2020
 01.02.2011
 07.06.2012
 01.02.2011
@@ -3688,7 +3695,6 @@ Beschluss
 13.06.2013
 13.06.2013
 13.06.2013
-01.02.2011
 
 Inkrafttreten
 01.01.2012
@@ -3701,6 +3707,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2021
 01.01.2012
 01.04.2013
 01.01.2012
@@ -3735,7 +3742,6 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2012
 
 Änderung
 eingefügt
@@ -3747,6 +3753,7 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -3782,7 +3789,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
 
 BAG-Fundstelle
 11-104
@@ -3795,6 +3801,7 @@ BAG-Fundstelle
 11-105
 11-105
 11-105
+20-115
 11-105
 13-1
 11-105
@@ -3829,10 +3836,10 @@ BAG-Fundstelle
 13-89
 13-89
 13-89
-11-105
 
 860.1
 Element
+Art. 79 Abs. 1, a
 Art. 79 Abs. 1, d
 Art. 80
 Art. 80 Abs. 1, d1
@@ -3854,6 +3861,7 @@ Art. T1-1
 Beschluss
 01.02.2011
 01.02.2011
+01.02.2011
 03.12.2019
 01.02.2011
 01.02.2011
@@ -3872,6 +3880,7 @@ Beschluss
 Inkrafttreten
 01.01.2012
 01.01.2012
+01.01.2012
 01.07.2020
 01.01.2012
 01.01.2012
@@ -3888,6 +3897,7 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+geändert
 eingefügt
 geändert
 eingefügt
@@ -3906,6 +3916,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+11-105
 11-105
 11-105
 20-053
