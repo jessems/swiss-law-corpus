@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "451.100"
 title: "Gesetz über die Museen des Kantons Basel-Stadt"
 lang: "de"
-version: "2005-04-10"
-source: "https://www.lexfind.ch/tolv/187301/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/240685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4212"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Museumsgesetz
 
 Gesetz über die Museen des Kantons Basel-Stadt
 (Museumsgesetz)
-Vom 16. Juni 1999 (Stand 10. April 2005)
+Vom 16. Juni 1999 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag seiner Kommission,
 beschliesst:
@@ -46,7 +46,7 @@ Organisatorische und strukturelle Veränderungen der in § 1 genannten Museen si
 3. Kultur- und Bildungsauftrag
 
 Die Museen haben die Aufgabe, kulturelle Werte zu sammeln, zu bewahren, zu dokumentieren, zu
-erforschen und zu vermitteln.
+erforschen und zu vermitteln. Sie fördern ein inklusives Angebot. *
 1
 
 § 4
@@ -112,10 +112,10 @@ Departementes gewählt.
 Die Museumsdirektorenkonferenz nimmt museumsübergreifende Aufgaben wahr und koordiniert die
 Museen, soweit dies sinnvoll und notwendig ist.
 2
-Die Museumsdirektorenkonferenz setzt sich aus den Direktoren und Direktorinnen der Museen zusammen. 1)
+Die Museumsdirektorenkonferenz setzt sich aus den Direktoren und Direktorinnen der Museen zusammen. *
 1
 
-§ 9 2)
+§ 9*
 
 4. Globalbudget
 
@@ -123,8 +123,7 @@ Die Museen erhalten die finanziellen Mittel für die Leistungserbringung in Form
 pro Produktgruppe zugewiesen. Jedes Museum umfasst mindestens eine Produktgruppe.
 2
 Mit der Budgetvorlage erhält der Grosse Rat Kosten- und Leistungsinformationen auf der Stufe der
-Produktgruppen zur Kenntnis, bestehend aus Kosten, Erlösen, Vollkosten, Teilkosten (Vollkosten
-ohne gesamtstaatliche Umlagen und ohne kalkulatorische Kapitalkosten auf Investitionen über CHF
+Produktgruppen zur Kenntnis, bestehend aus Kosten, Erlösen, Vollkosten, Teilkosten (Vollkosten ohne gesamtstaatliche Umlagen und ohne kalkulatorische Kapitalkosten auf Investitionen über CHF
 300'000) sowie der Umschreibung der Produktgruppen, ihrer Wirkungs- und Leistungsziele mit Indikatoren und Sollwerten.
 3
 Der Grosse Rat beschliesst gleichzeitig mit dem Globalbudget die Definition und die Wirkungsziele
@@ -145,12 +144,6 @@ Werden einem Museum nach der Bewilligung des Globalbudgets zusätzliche Aufgaben
 oder fallen unvorhersehbare ausserordentliche Aufwendungen an, kann der Grosse Rat die dafür nötigen Mittel in Form eines Nachtragskredites sprechen.
 1
 
-1)
-2)
-
-§ 8 Abs. 2 in der Fassung des GRB vom 23. 2. 2005 (wirksam seit 10. 4. 2005; Ratschlag Nr. 9424, 04.2014.01).
-§ 9 in der Fassung des GRB vom 23. 2. 2005 (wirksam seit 10. 4. 2005; Ratschlag Nr. 9424, 04.2014.01).
-
 2
 
 451.100
@@ -159,10 +152,10 @@ Museumsgesetz
 
 § 11
 
-6. Kreditübertragung, Bonus- und Malusvortrag 3)
+6. Kreditübertragung, Bonus- und Malusvortrag *
 
 Der Regierungsrat entscheidet über die Übertragung nicht beanspruchter Beträge des Globalbudgets
-und über den Bonus- und Malusvortrag auf nachfolgende Rechnungsperioden. 4)
+und über den Bonus- und Malusvortrag auf nachfolgende Rechnungsperioden. *
 2
 Stiftungen und Fonds zur Förderung der Museen werden gesondert verwaltet und führen eine von der
 Rechnung der einzelnen Museen getrennte Rechnung.
@@ -184,21 +177,191 @@ Der Kanton Basel-Stadt arbeitet auch im Museumsbereich mit den regionalen Partne
 gewinnen.
 1
 
-§ 14 5)
+§ 14 *
+
+…
 
 4. Teil: Schlussbestimmung
 § 15
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 6)
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 1)
 1
 
-3)
-4)
-5)
-6)
+1)
 
-§ 11 Titel geändert durch GRB vom 23. 2. 2005 (wirksam seit 10. 4. 2005; Ratschlag Nr. 9424, 04.2014.01).
-§ 11 Abs. 1 in der Fassung des GRB vom 23. 2. 2005 (wirksam seit 10. 4. 2005; Ratschlag Nr. 9424, 04.2014.01).
-§ 14 aufgehoben durch GRB vom 23. 2. 2005 (wirksam seit 10. 4. 2005; Ratschlag Nr. 9424, 04.2014.01).
 Mit Ausnahme von § 7 Abs. 3 wirksam seit 1. 1. 2001, § 7 Abs. 3 wirksam seit 1. 7. 2001.
 
 3
+
+451.100
+
+Museumsgesetz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+16.06.1999
+
+01.01.2001
+
+Erlass
+
+Erstfassung
+
+KB 19.06.1999
+
+23.02.2005
+
+10.04.2005
+
+§ 8 Abs. 2
+
+geändert
+
+-
+
+23.02.2005
+
+10.04.2005
+
+§9
+
+totalrevidiert
+
+-
+
+23.02.2005
+
+10.04.2005
+
+§ 11
+
+Titel geändert
+
+-
+
+23.02.2005
+
+10.04.2005
+
+§ 11 Abs. 1
+
+geändert
+
+-
+
+23.02.2005
+
+10.04.2005
+
+§ 14
+
+aufgehoben
+
+-
+
+18.09.2019
+
+01.01.2021
+
+§ 3 Abs. 1
+
+geändert
+
+KB 19.10.2019
+
+4
+
+451.100
+
+Museumsgesetz
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+16.06.1999
+
+01.01.2001
+
+Erstfassung
+
+KB 19.06.1999
+
+§ 3 Abs. 1
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+KB 19.10.2019
+
+§ 8 Abs. 2
+
+23.02.2005
+
+10.04.2005
+
+geändert
+
+-
+
+§9
+
+23.02.2005
+
+10.04.2005
+
+totalrevidiert
+
+-
+
+§ 11
+
+23.02.2005
+
+10.04.2005
+
+Titel geändert
+
+-
+
+§ 11 Abs. 1
+
+23.02.2005
+
+10.04.2005
+
+geändert
+
+-
+
+§ 14
+
+23.02.2005
+
+10.04.2005
+
+aufgehoben
+
+-
+
+5
