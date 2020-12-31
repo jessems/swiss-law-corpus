@@ -5,3028 +5,1374 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092"
 title: "Verordnung vom 7. Dezember 1998 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV)"
 short: "SVV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20190101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20210101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Strukturverbesserungen
-in der Landwirtschaft
-
 913.1
+
+Verordnung<br>über die Strukturverbesserungen <br>in der Landwirtschaft
 
 (Strukturverbesserungsverordnung, SVV)
-vom 7. Dezember 1998 (Stand am 1. Januar 2019)
+
+vom 7. Dezember 1998 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 89 Absatz 2, 93 Absatz 4, 95 Absatz 2, 96 Absatz 3, 97
-Absatz 6, 104 Absatz 3, 105 Absatz 3, 106 Absatz 5, 107 Absatz 3, 107a
-Absatz 2, 108 Absatz 1 und 177 des Landwirtschaftsgesetzes vom
-29. April 19981 (LwG),2
+
+gestützt auf die Artikel 89 Absatz 2, 93 Absatz 4, 95 Absatz 2, 96 Absatz 3, 97 Absatz 6, 104 Absatz 3, 105 Absatz 3, 106 Absatz 5, 107 Absatz 3, 107*a*Absatz 2, 108 Absatz 1, 166 Absatz 4 und 177 des Landwirtschaftsgesetzes <br>vom 29. April 1998[^1] (LwG),[^2]
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-1. Abschnitt: Gegenstand
-Art. 1
-1 Diese Verordnung regelt die Gewährung von Finanzhilfen an Strukturverbesserun-
+# 1. Kapitel: Allgemeine Bestimmungen
 
-gen in Form von Investitionshilfen.
-2 Die Investitionshilfen umfassen Bundesbeiträge (Beiträge) und Investitionskredite.
+## 1. Abschnitt: Gegenstand
 
-2. Abschnitt: Einzelbetriebliche Massnahmen
-Art. 23
+###### Art. 1
 
-Begriff
+<sup>1</sup> Diese Verordnung regelt die Gewährung von Finanzhilfen an Strukturverbesserungen in Form von Investitionshilfen.
 
-1 Als einzelbetriebliche Massnahmen gelten Strukturverbesserungen für einen Be-
+<sup>2</sup> Die Investitionshilfen umfassen Bundesbeiträge (Beiträge) und Investitionskredite.
 
-trieb, eine Betriebsgemeinschaft, eine Betriebszweiggemeinschaft oder ähnliche
-Gemeinschaften, für den produzierenden Gartenbau, für die Fischerei oder die
-Fischzucht und für gewerbliche Kleinbetriebe.4
+## 2. Abschnitt: Einzelbetriebliche Massnahmen
 
-AS 1998 3092
-1
-SR 910.1
-2
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-3
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-4
-Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 1755).
+###### Art. 2[^3] Begriff
 
-1
+<sup>1</sup> Als einzelbetriebliche Massnahmen gelten Strukturverbesserungen für einen Betrieb, eine Betriebsgemeinschaft, eine Betriebszweiggemeinschaft oder ähnliche Gemeinschaften, für den produzierenden Gartenbau, für die Fischerei oder die Fischzucht und für gewerbliche Kleinbetriebe.[^4]
 
-913.1
+<sup>2</sup>
 
-Landwirtschaftliche Strukturverbesserungen
+Sinngemäss anwendbar sind:
 
-2 Sinngemäss anwendbar sind:
+- a. für Pilz-, Sprossen- und ähnliche Produktionsbetriebe des Pflanzenbaus, den produzierenden Gartenbau, die Fischerei und die Fischzucht: die Artikel 3–9;
+- b.[^5] für gewerbliche Kleinbetriebe: die Artikel 8*a*und 9.
 
-a.
+###### Art. 3[^6] Erforderliche Betriebsgrösse
 
-für Pilz-, Sprossen- und ähnliche Produktionsbetriebe des Pflanzenbaus, den
-produzierenden Gartenbau, die Fischerei und die Fischzucht: die Artikel 3–9;
+<sup>1</sup> Investitionshilfen werden nur ausgerichtet, wenn die Betriebsgrösse mindestens einer Standardarbeitskraft (SAK) entspricht.
 
-b.5 für gewerbliche Kleinbetriebe: die Artikel 8a und 9.
-Erforderliche Betriebsgrösse
+<sup>2</sup> Für Massnahmen und Einrichtungen der Diversifizierung nach Artikel 44 Absatz 1 Buchstabe d gilt die minimale Betriebsgrösse für landwirtschaftliche Gewerbe nach den Artikeln 5 und 7 des Bundesgesetzes vom 4. Oktober 1991[^7] über das bäuerliche Bodenrecht (BGBB).
 
-Art. 36
+<sup>3</sup> Das Bundesamt für Landwirtschaft (BLW) kann ergänzend zu Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^8] für spezielle Betriebszweige sowie für den produzierenden Gartenbau für die Berechnung der SAK zusätzliche Faktoren festlegen.
 
-1 Investitionshilfen werden nur ausgerichtet, wenn die Betriebsgrösse mindestens
+###### Art. 3a[^9] Erforderliche Betriebsgrösse in gefährdeten Gebieten
 
-einer Standardarbeitskraft (SAK) entspricht.
-2 Für Massnahmen und Einrichtungen der Diversifizierung nach Artikel 44 Absatz 1
+<sup>1</sup> In Gebieten des Berg- und Hügelgebiets, in denen die Bewirtschaftung oder eine genügende Besiedelungsdichte gefährdet ist, beträgt die erforderliche Betriebsgrösse mindestens 0,60 SAK.
 
-Buchstabe d gilt die minimale Betriebsgrösse für landwirtschaftliche Gewerbe nach
-den Artikeln 5 und 7 des Bundesgesetzes vom 4. Oktober 19917 über das bäuerliche
-Bodenrecht (BGBB).
-3 Das Bundesamt für Landwirtschaft (BLW) kann ergänzend zu Artikel 3 der Land-
+<sup>2</sup> Das BLW legt die Kriterien für den Entscheid fest, ob ein Betrieb in einem gefährdeten Gebiet liegt.
 
-wirtschaftlichen Begriffsverordnung vom 7. Dezember 19988 für spezielle Betriebszweige sowie für den produzierenden Gartenbau für die Berechnung der SAK zusätzliche Faktoren festlegen.
-Art. 3a9
+###### Art. 4 Persönliche Voraussetzungen
 
-Erforderliche Betriebsgrösse in gefährdeten Gebieten
+<sup>1</sup>
 
-1 In Gebieten des Berg- und Hügelgebiets, in denen die Bewirtschaftung oder eine
+Eine geeignete Ausbildung nach Artikel 89 Absatz 1 Buchstabe f LwG liegt vor, wenn der Gesuchsteller oder die Gesuchstellerin über eine der folgenden Qualifikationen verfügt:
 
-genügende Besiedelungsdichte gefährdet ist, beträgt die erforderliche Betriebsgrösse
-mindestens 0,60 SAK.
-2 Das BLW legt die Kriterien für den Entscheid fest, ob ein Betrieb in einem gefähr-
+- a. eine berufliche Grundbildung als Landwirtin/Landwirt mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes vom 13. Dezember 2002[^10] (BBG);
+- b. eine Berufsbildung als Bäuerin mit Fachausweis nach Artikel 42 BBG; oder
+- c. eine gleichwertige Qualifikation in einem landwirtschaftlichen Spezialberuf.[^11]
 
-deten Gebiet liegt.
-Art. 4
+<sup>1bis</sup> Bei verheirateten oder in eingetragener Partnerschaft lebenden Gesuchstellern oder Gesuchstellerinnen muss eine der beiden Personen die Voraussetzungen nach Absatz 1 erfüllen.[^12]
 
-Persönliche Voraussetzungen
+<sup>1ter</sup> Ist eine juristische Person Gesuchstellerin, so müssen die beteiligten natürlichen Personen, die mindestens über zwei Drittel der Stimmrechte und bei Kapitalgesellschaften über zwei Drittel des Kapitals verfügen, die Voraussetzungen nach Absatz 1 erfüllen.[^13]
 
-1 Eine geeignete Ausbildung nach Artikel 89 Absatz 1 Buchstabe f LwG liegt vor,
+<sup>2</sup> Eine während mindestens drei Jahren ausgewiesene, erfolgreiche Betriebsführung ist den Qualifikationen nach Absatz 1 gleichgestellt.[^14]
 
-wenn der Gesuchsteller oder die Gesuchstellerin über eine der folgenden Qualifikationen verfügt:
-a.
+<sup>3</sup> Für Bewirtschafter oder Bewirtschafterinnen von Betrieben in Gebieten nach Artikel 3*a* Absatz 1 ist der beruflichen Grundbildung nach Absatz 1 Buchstabe a eine andere berufliche Grundbildung mit einem eidgenössischen Berufsattest nach Artikel 37 BBG oder einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG gleichgestellt.[^15]
 
-5
-6
-7
-8
-9
-10
+<sup>4</sup> Bei vorübergehender Verpachtung des Betriebes im Hinblick auf dessen Übergabe an einen Nachkommen werden Investitionshilfen auch Eigentümern oder Eigentümerinnen gewährt, die den Betrieb nicht selbst bewirtschaften.
 
-2
+<sup>4bis</sup> Bei verheirateten oder in eingetragener Partnerschaft lebenden Gesuchstellern oder Gesuchstellerinnen werden Investitionshilfen auch Eigentümern oder Eigentümerinnen gewährt, die den Betrieb durch den Partner oder die Partnerin bewirtschaften lassen.[^16]
 
-eine berufliche Grundbildung als Landwirtin/Landwirt mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes vom
-13. Dezember 200210 (BBG);
+<sup>5</sup> Das BLW legt Inhalte und Beurteilungskriterien für die erfolgreiche Betriebsführung fest.[^17]
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-SR 211.412.11
-SR 910.91
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I
-der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
-SR 412.10
+###### Art. 5[^18]
 
-Strukturverbesserungsverordnung
+###### Art. 6[^19] Betriebskonzept
 
-913.1
+Bei Starthilfen und baulichen Investitionen in Ökonomiegebäude über 500 000 Franken müssen die Zweckmässigkeit der vorgesehenen Investition, die strategische Ausrichtung und die Entwicklung des Betriebes mit einem Betriebskonzept belegt werden.
 
-b.
+###### Art. 7[^20] Kürzung von Beiträgen aufgrund von Vermögen
 
-eine Berufsbildung als Bäuerin mit Fachausweis nach Artikel 42 BBG; oder
+<sup>1</sup> Übersteigt das veranlagte steuerbare Vermögen des Gesuchstellers oder der Gesuchstellerin vor der Investition 1 000 000 Franken, so wird der Beitrag pro 20 000 Franken Mehrvermögen um 5 000 Franken gekürzt.
 
-c.
+<sup>2</sup> Bauland ist zum ortsüblichen Verkehrswert anzurechnen, ausgenommen landwirtschaftlich genutzte Hofparzellen.
 
-eine gleichwertige Qualifikation in einem landwirtschaftlichen Spezialberuf.11
+<sup>3</sup> Ist eine juristische Person oder eine Personengesellschaft Gesuchstellerin, so ist das arithmetische Mittel des veranlagten steuerbaren Vermögens der daran beteiligten natürlichen Personen massgebend.
 
-1bis Bei verheirateten Gesuchstellern oder Gesuchstellerinnen genügt es, wenn ein
-Ehepartner die Voraussetzungen nach Absatz 1 erfüllt.12
-2 Eine während mindestens drei Jahren ausgewiesene, erfolgreiche Betriebsführung
+###### Art. 8 Tragbare Belastung
 
-ist den Qualifikationen nach Absatz 1 gleichgestellt.13
-3 Für Bewirtschafter oder Bewirtschafterinnen von Betrieben in Gebieten nach
-Artikel 3a Absatz 1 ist der beruflichen Grundbildung nach Absatz 1 Buchstabe a
-eine andere berufliche Grundbildung mit einem eidgenössischen Berufsattest nach
-Artikel 37 BBG oder einem eidgenössischen Fähigkeitszeugnis nach Artikel 38
-BBG gleichgestellt.14
-4 Bei vorübergehender Verpachtung des Betriebes im Hinblick auf dessen Übergabe
+<sup>1</sup> Die Finanzierbarkeit und die Tragbarkeit der vorgesehenen Investition müssen vor der Gewährung der Investitionshilfe ausgewiesen sein.
 
-an einen Nachkommen werden Investitionshilfen auch Eigentümern oder Eigentümerinnen gewährt, die den Betrieb nicht selbst bewirtschaften.
-5 Das BLW legt Inhalte und Beurteilungskriterien für die erfolgreiche Betriebsfüh-
+<sup>2</sup>
 
-rung fest.15
-Art. 516
-Art. 617
+Die vorgesehene Investition ist tragbar, wenn der Gesuchsteller oder die Gesuchstellerin in der Lage ist:
 
-Betriebskonzept
+- a. die laufenden Ausgaben für Betrieb und Familie zu decken;
+- b. die anfallenden Zinsverpflichtungen zu erfüllen;
+- c. den Rückzahlungsverpflichtungen nachzukommen;
+- d. die künftig notwendigen Investitionen zu tätigen; und
+- e.[^21] zahlungsfähig zu bleiben.
 
-Bei Starthilfen und baulichen Investitionen in Ökonomiegebäude über 500 000
-Franken müssen die Zweckmässigkeit der vorgesehenen Investition, die strategische
-Ausrichtung und die Entwicklung des Betriebes mit einem Betriebskonzept belegt
-werden.
+<sup>3</sup> Der Gesuchsteller oder die Gesuchstellerin muss mit geeigneten Planungsinstrumenten für eine Periode von mindestens fünf Jahren nach der Gewährung der Investitionshilfen belegen, dass die Voraussetzungen nach Absatz 2 auch unter künftigen wirtschaftlichen Rahmenbedingungen erfüllt sind. Dazu gehört auch eine Risikobeurteilung der vorgesehenen Investition.[^22]
 
-11
-12
-13
-14
-15
-16
-17
+<sup>4</sup> Bei Investitionen unter 100 000 Franken kann die Tragbarkeit ohne Planungsinstrument belegt werden.[^23]
 
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
+###### Art. 8a[^24] Eigenmittel
 
-3
+<sup>1</sup> Investitionshilfen, mit Ausnahme der Starthilfe nach Artikel 43, werden gewährt, wenn der Gesuchsteller oder die Gesuchstellerin mindestens 15 Prozent der Restkosten (Investitionskosten abzüglich öffentlicher Beiträge) mit eigenen Mitteln finanziert.
 
-913.1
+<sup>2</sup> Das BLW legt fest, wie die Eigenmittel berechnet werden.
 
-Landwirtschaftliche Strukturverbesserungen
+###### Art. 9[^25] Pachtbetriebe
 
-Art. 718
+<sup>1</sup> Pächter und Pächterinnen von Betrieben im Eigentum juristischer oder natürlicher Personen ausserhalb der Familie können Investitionshilfen erhalten, wenn ein selbstständiges und dauerndes Baurecht von mindestens 30 Jahren errichtet wird und ein landwirtschaftlicher Pachtvertrag für den übrigen Betrieb mit gleicher Dauer abgeschlossen wird; für Bodenverbesserungen nach Artikel 14 genügt ein 20-jähriger Pachtvertrag. Der Pachtvertrag ist im Grundbuch vorzumerken.[^26]
 
-Vermögen
+<sup>2</sup> Für Pächter oder Pächterinnen nach Absatz 1 reicht ein unselbstständiges Baurecht aus, sofern der Grundeigentümer oder die Grundeigentümerin dem Pächter oder der Pächterin für die Dauer von mindestens 20 Jahren ermöglicht, ein Grundpfandrecht in der Höhe des benötigten Fremdkapitals zu errichten.[^27]
 
-1 Übersteigt das bereinigte Vermögen des Gesuchstellers oder der Gesuchstellerin
+<sup>3</sup> Wird ein Bauvorhaben von Pächtern oder Pächterinnen nur mit einem Investitionskredit unterstützt, so richtet sich die Dauer der grundpfändlichen Sicherheit des Kredits sowie des Pachtvertrags nach der vertraglich vereinbarten Rückzahlungsfrist.[^28]
 
-vor der Investition 800 000 Franken, so wird die Investitionshilfe pro 20 000 Franken Mehrvermögen um 5000 Franken gekürzt.19
-2 Werden neben dem zu unterstützenden Objekt innerhalb von fünf Jahren weitere
+<sup>4</sup> Voraussetzung für die Gewährung von Investitionshilfen nach den Absätzen 1–3 ist ein gut strukturierter, zukunftsträchtiger Betrieb, der einer Bauernfamilie ein angemessenes landwirtschaftliches Einkommen bietet.
 
-betriebsnotwendige bauliche Investitionen getätigt, so erhöht sich die Vermögenslimite von 800 000 Franken um 50 Prozent der zusätzlichen, kostengünstigen Investition, jedoch um höchstens 300 000 Franken.
-3 Das
+<sup>5</sup> Für die Starthilfe nach Artikel 43 sowie für die Massnahmen zur Verbesserung der Produktion von Spezialkulturen und deren Marktanpassung und für die Erneuerung von Dauerkulturen nach Artikel 44 Absatz 1 Buchstabe e genügt ein Pachtvertrag mit einer Mindestdauer von neun Jahren für landwirtschaftliche Gewerbe und sechs Jahren für einzelne Grundstücke.[^29]
 
-bereinigte Vermögen umfasst sämtliche Vermögensbestandteile abzüglich
-Fremdkapital, Dauerkulturen und Betriebsinventar ohne Finanzvermögen. Bei
-verheirateten Gesuchstellern und Gesuchstellerinnen werden davon 200 000 Franken
-in Abzug gebracht.
+###### Art. 10 Anrechenbares Raumprogramm
 
-4 Bauland ist zum ortsüblichen Verkehrswert anzurechnen, ausgenommen landwirt-
+<sup>1</sup> Investitionshilfen für Hochbaumassnahmen werden aufgrund eines anrechenbaren Raumprogramms gewährt, das sich auf die langfristig gesicherte landwirtschaftliche Nutzfläche und die Produktionsmöglichkeiten abstützt. In die Beurteilung werden nur landwirtschaftliche Nutzflächen einbezogen, die nicht in einer Fahrdistanz von mehr als 15 km vom Betriebszentrum entfernt liegen. Das BLW[^30] kann für traditionelle Stufenbetriebe Ausnahmen vorsehen. Sömmerungsmöglichkeiten des Betriebs werden angerechnet.[^31]
 
-schaftlich genutzte Hofparzellen.
-5 Ist die Gesuchstellerin eine Personengesellschaft, so ist das arithmetische Mittel
+<sup>2</sup> Für die Festsetzung des anrechenbaren Raumprogrammes werden Hofdüngerabnahmeverträge nicht berücksichtigt.
 
-des bereinigten Vermögens der Beteiligten massgebend.
-6 Wird sowohl ein Beitrag als auch ein Investitionskredit gewährt, so betrifft die
+<sup>3</sup> Die bestehende Bausubstanz ist, soweit sinnvoll und wirtschaftlich vorteilhaft, in das Sanierungskonzept einzubeziehen.
 
-Kürzung zuerst den Beitrag und nachher den Investitionskredit.
-Art. 8
+<sup>4</sup> Der Gesuchsteller oder die Gesuchstellerin kann ein grösseres Raumprogramm realisieren, wenn die Finanzierbarkeit und die Tragbarkeit der gesamten Investition nachgewiesen sind.
 
-Tragbare Belastung
+###### Art. 10a[^32] Gewerbliche Kleinbetriebe
 
-1 Die Finanzierbarkeit und die Tragbarkeit der vorgesehenen Investition müssen vor
+<sup>1</sup>
 
-der Gewährung der Investitionshilfe ausgewiesen sein.
-2 Die vorgesehene Investition ist tragbar, wenn der Gesuchsteller oder die Gesuch-
+Gewerbliche Kleinbetriebe können Investitionshilfen erhalten, wenn sie die folgenden Voraussetzungen erfüllen:[^33]
 
-stellerin in der Lage ist:
-a.
+- a. Sie müssen eigenständige Unternehmen sein.
+- b. Ihre Tätigkeit muss mindestens die erste Verarbeitungsstufe landwirtschaftlicher Rohstoffe umfassen.
+- c.[^34] Sie dürfen vor der Investition Mitarbeiter und Mitarbeiterinnen im Umfang von höchstens 2000 Stellenprozenten beschäftigen oder einen Gesamtumsatz von höchstens 10 Millionen Franken ausweisen.
+- d. Die Finanzierbarkeit und die Tragbarkeit der vorgesehenen Investition müssen vor der Gewährung der Investitionshilfen ausgewiesen sein.
 
-die laufenden Ausgaben für Betrieb und Familie zu decken;
+<sup>2</sup> Der gewerbliche Kleinbetrieb muss für die landwirtschaftlichen Rohstoffe mindestens den gleichen Preis bezahlen wie für vergleichbare Produkte im Einzugsgebiet des Unternehmens.
 
-b.
+<sup>3</sup> Die Wirtschaftlichkeit des Unternehmens ist im Rahmen eines Businessplanes zu belegen.
 
-die anfallenden Zinsverpflichtungen zu erfüllen;
+## 3. Abschnitt: Gemeinschaftliche Massnahmen
 
-c.
+###### Art. 11 Begriff[^35]
 
-den Rückzahlungsverpflichtungen nachzukommen;
+<sup>1</sup>
 
-d.
+Als gemeinschaftliche Massnahmen gelten:
 
-die künftig notwendigen Investitionen zu tätigen; und
+- a.[^36] Bodenverbesserungen, die mindestens zwei Landwirtschaftsbetriebe oder zwei Betriebe des produzierenden Gartenbaus massgebend betreffen;
+- b.[^37] Strukturverbesserungen für einen Sömmerungsbetrieb;
+- c. Projekte zur regionalen Entwicklung und zur Förderung von einheimischen und regionalen Produkten nach Artikel 93 Absatz 1 Buchstabe c LwG (Projekte zur regionalen Entwicklung);
+- d.[^38] Unterstützungen nach den Artikeln 18 Absatz 2, 19*e* und 49 Absatz 1 Buchstaben b und c, die mindestens zwei Landwirtschaftsbetriebe betreffen;
+- e.[^39] Unterstützungen nach Artikel 49 Absatz 1 Buchstabe d, die mindestens zwei Landwirtschaftsbetriebe oder zwei Betriebe des produzierenden Gartenbaus massgebend betreffen.[^40]
 
-e.20 zahlungsfähig zu bleiben.
-3 Der Gesuchsteller oder die Gesuchstellerin muss mit geeigneten Planungsinstru-
+<sup>2</sup>
 
-menten für eine Periode von mindestens fünf Jahren nach der Gewährung der Investitionshilfen belegen, dass die Voraussetzungen nach Absatz 2 auch unter künftigen
-wirtschaftlichen Rahmenbedingungen erfüllt sind. Dazu gehört auch eine Risikobeurteilung der vorgesehenen Investition.21
-18
-19
-20
-21
+Als umfassende gemeinschaftliche Massnahmen im Sinne von Artikel 88 LwG gelten folgende Bodenverbesserungen:
 
-4
+- a.[^41] Landumlegungen mit Arrondierung des Grundeigentums unter Einbezug des Pachtlandes sowie mit Infrastruktur- und Biodiversitätsfördermassnahmen (Gesamtmeliorationen);
+- b.[^42] Massnahmen nach Artikel 14, die einen erheblichen Abstimmungsbedarf erfordern, von mindestens regionaler Bedeutung für die Landwirtschaft sind und in deren Beizugsgebiet eine Gesamtmelioration nicht angezeigt ist.
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 1755).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
+###### Art. 11a[^43] Projekte zur regionalen Entwicklung
 
-Strukturverbesserungsverordnung
+<sup>1</sup> Projekte zur regionalen Entwicklung müssen zur Schaffung von Wertschöpfung vorwiegend in der Landwirtschaft und zur Stärkung der regionalen Zusammenarbeit beitragen.
 
-Art. 8a22
+<sup>2</sup>
 
-913.1
+Als Projekte zur regionalen Entwicklung gelten:
 
-Eigenmittel
+- a. Projekte, die mehrere Wertschöpfungsketten umfassen und auch nichtlandwirtschaftliche Sektoren einschliessen;
+- b. Projekte, die mehrere Akteure innerhalb einer Wertschöpfungskette umfassen.
 
-1 Investitionshilfen, mit Ausnahme der Starthilfe nach Artikel 43, werden gewährt,
+<sup>3</sup>
 
-wenn der Gesuchsteller oder die Gesuchstellerin mindestens 15 Prozent der Restkosten (Investitionskosten abzüglich öffentlicher Beiträge) mit eigenen Mitteln finanziert.
-2 Das BLW legt fest, wie die Eigenmittel berechnet werden.
+Projekte zur regionalen Entwicklung müssen folgende Voraussetzungen erfüllen:
 
-Art. 923
+- a. Die Mitglieder der Projektträgerschaft sind mehrheitlich direktzahlungsberechtigte Bewirtschafter und Bewirtschafterinnen; diese besitzen die Stimmenmehrheit.
+- b. Das Projekt besteht aus mindestens drei Teilprojekten mit je eigener Rechnungsführung und jeweils unterschiedlicher Ausrichtung.
+- c. Die Teilprojekte sind inhaltlich auf ein Gesamtkonzept abgestimmt und mit der Regionalentwicklung, den Pärken von nationaler Bedeutung sowie der Raumplanung koordiniert.
 
-Pachtbetriebe
+###### Art. 11b[^44] Voraussetzungen
 
-1 Pächter und Pächterinnen von Betrieben im Eigentum juristischer oder natürlicher
+Für die Unterstützung nach Artikel 11 Absatz 1 Buchstaben d und e müssen die folgenden Voraussetzungen erfüllt sein:[^45]
 
-Personen ausserhalb der Familie können Investitionshilfen erhalten, wenn ein selbstständiges und dauerndes Baurecht von mindestens 30 Jahren errichtet wird und ein
-landwirtschaftlicher Pachtvertrag für den übrigen Betrieb mit gleicher Dauer abgeschlossen wird; für Bodenverbesserungen nach Artikel 14 genügt ein 20-jähriger
-Pachtvertrag. Der Pachtvertrag ist im Grundbuch vorzumerken.24
-2 Für Pächter oder Pächterinnen nach Absatz 1 reicht ein unselbstständiges Baurecht
+- a.[^46] Die Betriebe der Produzenten und Produzentinnen, mit Ausnahme von Betrieben des produzierenden Gartenbaus, erfüllen den ökologischen Leistungsnachweis nach Artikel 11 der Direktzahlungsverordnung vom 23. Oktober 2013[^47] (DZV).
+- b. In jeder Gemeinschaft müssen mindestens zwei betroffene Betriebe die Voraussetzungen für eine einzelbetriebliche Massnahme nach den Artikeln 3 und 3*a* erfüllen.
+- c.[^48] Die Produzenten und Produzentinnen verfügen mindestens über zwei Drittel der Stimmrechte und bei Kapitalgesellschaften über zwei Drittel des Kapitals in der Gemeinschaft.
+- d. Für die vorgesehene Massnahme liegt ein Betriebskonzept vor.
+- e.[^49] Die Wirtschaftlichkeit des Unternehmens ist mittels eines Businessplans nachgewiesen.
 
-aus, sofern der Grundeigentümer oder die Grundeigentümerin dem Pächter oder der
-Pächterin für die Dauer von mindestens 20 Jahren ermöglicht, ein Grundpfandrecht
-in der Höhe des benötigten Fremdkapitals zu errichten.25
-3 Wird ein Bauvorhaben von Pächtern oder Pächterinnen nach Absatz 2 nur mit
+## 4. Abschnitt: Ausschluss von den Investitionshilfen, keine Konkurrenzierung <br>von Unternehmen[^50]
 
-einem Investitionskredit unterstützt, so richtet sich die Dauer der grundpfändlichen
-Sicherheit des Kredits sowie des Pachtvertrags nach der vertraglich vereinbarten
-Rückzahlungsfrist.26
-4 Voraussetzung für die Gewährung von Investitionshilfen nach den Absätzen 1–3
+###### Art. 12 Ausschluss von Investitionshilfen
 
-ist ein gut strukturierter, zukunftsträchtiger Betrieb, der einer Bauernfamilie ein
-angemessenes landwirtschaftliches Einkommen bietet.
-5 Für die Starthilfe nach Artikel 43 sowie für die Massnahmen zur Verbesserung der
+<sup>1</sup>
 
-Produktion von Spezialkulturen und deren Marktanpassung und für die Erneuerung
-von Dauerkulturen nach Artikel 44 Absatz 1 Buchstabe e genügt ein Pachtvertrag
-mit einer Mindestdauer von neun Jahren für landwirtschaftliche Gewerbe und sechs
-Jahren für einzelne Grundstücke.27
+Der Bund gewährt keine Investitionshilfen für:
 
-22
-23
-24
-25
-26
-27
+- a. Massnahmen, bei denen der Kanton oder eine kantonale Anstalt Bauherr oder mehrheitlich beteiligt ist;
+- b.[^51] landwirtschaftliche Gebäude, Gebäude des produzierenden Gartenbaus oder Gebäude gewerblicher Kleinbetriebe im Eigentum einer öffentlich-rechtlichen Körperschaft oder Anstalt; ausgenommen sind Projekte zur regionalen Entwicklung nach Artikel 11*a* sowie Alpgebäude.
 
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3909). Fassung gemäss Ziff. I
-der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016 (AS 2015 1755).
+<sup>2</sup>
 
-5
+Der Bund gewährt keine Investitionshilfen für einzelbetriebliche Massnahmen von Betrieben:
 
-913.1
+- a.[^52] im Eigentum von juristischen Personen; ausgenommen sind Kapitalgesellschaften nach Artikel 3 Absatz 2 DZV[^53];
+- b. deren Bewirtschaftung primär nichtlandwirtschaftlichen Zwecken dient;
+- c.[^54] deren Bewirtschafter oder Bewirtschafterin nach der Investition die Voraussetzungen nach den Artikeln 3 und 4 sowie 12–34 DZV nicht erfüllt.
 
-Landwirtschaftliche Strukturverbesserungen
+<sup>3</sup> Die Ausschlussgründe nach Absatz 2 gelten nicht für Betriebe nach Artikel 2 Absatz 2.[^55]
 
-Art. 10
+###### Art. 13[^56] Wettbewerbsneutralität
 
-Anrechenbares Raumprogramm
+<sup>1</sup> An Massnahmen nach den Artikeln 93 Absatz 1 Buchstaben c und d, 94 Absatz 2 Buchstabe c, 105 Absatz 1 Buchstabe c, 106 Absätze 1 Buchstabe c und 2 Buchstabe d, 107 Absatz 1 Buchstaben b–d und 107*a* LwG werden Investitionshilfen nur gewährt, wenn im wirtschaftlich relevanten Einzugsgebiet keine direkt betroffenen Gewerbebetriebe im Zeitpunkt der Publikation des Gesuches bereit und in der Lage sind, die vorgesehene Aufgabe gleichwertig zu erfüllen oder eine gleichwertige Dienstleistung zu erbringen.
 
-1 Investitionshilfen für Hochbaumassnahmen werden aufgrund eines anrechenbaren
+<sup>2</sup> Bei Projekten mit erheblichen Auswirkungen auf den Wettbewerb kann der Kanton die direkt betroffenen Gewerbebetriebe und deren gewerbliche Organisationen und Branchenverbände im wirtschaftlich relevanten Einzugsgebiet anhören.
 
-Raumprogramms gewährt, das sich auf die langfristig gesicherte landwirtschaftliche
-Nutzfläche und die Produktionsmöglichkeiten abstützt. In die Beurteilung werden
-nur landwirtschaftliche Nutzflächen einbezogen, die nicht in einer Fahrdistanz von
-mehr als 15 km vom Betriebszentrum entfernt liegen. Das BLW28 kann für traditionelle Stufenbetriebe Ausnahmen vorsehen. Sömmerungsmöglichkeiten des Betriebs
-werden angerechnet.29
-2 Für
+<sup>3</sup> Der Kanton publiziert vor der Genehmigung des Projekts die Gesuche für Massnahmen nach Absatz 1 im kantonalen Amtsblatt mit dem Hinweis auf diesen Artikel.
 
-die Festsetzung des anrechenbaren Raumprogrammes werden Hofdüngerabnahmeverträge nicht berücksichtigt.
+<sup>4</sup> Direkt betroffene Gewerbebetriebe im wirtschaftlich relevanten Einzugsgebiet können während der Publikation nach Absatz 3 bei der zuständigen kantonalen Stelle Einsprache gegen die staatliche Mitfinanzierung erheben.
 
-3 Die bestehende Bausubstanz ist, soweit sinnvoll und wirtschaftlich vorteilhaft, in
+<sup>5</sup> Die Feststellung der Wettbewerbsneutralität und das Verfahren bei Einsprachen betroffener Gewerbebetriebe richtet sich nach dem kantonalen Recht.
 
-das Sanierungskonzept einzubeziehen.
-4 Der Gesuchsteller oder die Gesuchstellerin kann ein grösseres Raumprogramm
+# 2. Kapitel: Beiträge
 
-realisieren, wenn die Finanzierbarkeit und die Tragbarkeit der gesamten Investition
-nachgewiesen sind.
-Art. 10a30
+## 1. Abschnitt: Beitragsgewährung
 
-Gewerbliche Kleinbetriebe
+###### Art. 14 Bodenverbesserungen
 
-1 Gewerbliche Kleinbetriebe können Investitionshilfen erhalten, wenn sie die fol-
+<sup>1</sup>
 
-genden Voraussetzungen erfüllen:31
-a.
+Beiträge werden gewährt für:
 
-Sie müssen eigenständige Unternehmen sein.
+- a.[^57] Landumlegungen, Pachtlandarrondierungen und weitere Massnahmen zur Verbesserung der Bewirtschaftungsstruktur;
+- b. Erschliessungsanlagen wie Wege, Seilbahnen und ähnliche Transportanlagen;
+- c. Massnahmen zur Erhaltung und Verbesserung von Struktur und Wasserhaushalt des Bodens;
+- d.[^58] Wiederherstellung nach Elementarschäden und Sicherung von landwirtschaftlichen Bauten und Anlagen sowie Kulturland;
+- e.[^59] Wiederherstellungs- und Ersatzmassnahmen nach Artikel 18 Absatz 1<sup>ter</sup> des Bundesgesetzes vom 1. Juli 1966[^60] über den Natur- und Heimatschutz sowie Ersatzmassnahmen nach Artikel 7 des Bundesgesetzes vom 4. Oktober 1985[^61] über Fuss- und Wanderwege;
+- f.[^62] weitere Massnahmen zur Aufwertung von Natur und Landschaft oder zur Erfüllung anderer Anforderungen der Umweltschutzgesetzgebung in Zusammenhang mit Massnahmen nach den Buchstaben a–d, insbesondere die Förderung der Biodiversität und der Landschaftsqualität;
+- g. naturnahen Rückbau von Kleingewässern im Zusammenhang mit Massnahmen nach den Buchstaben a–d;
+- h. Grundlagenbeschaffungen und Untersuchungen in Zusammenhang mit Strukturverbesserungen;
+- i.[^63] Basiserschliessungen mit Wasser und Elektrizität für Betriebe mit Spezialkulturen und für landwirtschaftliche Siedlungen;
+- j.[^64] landwirtschaftliche Planungen;
+- k.[^65] Anschlüsse der Grundversorgung im Fernmeldewesen an fernmeldetechnisch nicht erschlossenen Orten.
 
-b.
+<sup>2</sup> Beiträge für Wasser- und Elektrizitätsversorgungen und für Milchleitungen werden nur im Berg- und Hügelgebiet sowie im Sömmerungsgebiet gewährt.
 
-Ihre Tätigkeit muss mindestens die erste Verarbeitungsstufe landwirtschaftlicher Rohstoffe umfassen.
+<sup>3</sup>
 
-c.32 Sie dürfen vor der Investition Mitarbeiter und Mitarbeiterinnen im Umfang
-von höchstens 2000 Stellenprozenten beschäftigen oder einen Gesamtumsatz
-von höchstens 10 Millionen Franken ausweisen.
-d.
+Beiträge werden gewährt für die periodische Wiederinstandstellung von:
 
-Die Finanzierbarkeit und die Tragbarkeit der vorgesehenen Investition müssen vor der Gewährung der Investitionshilfen ausgewiesen sein.
+- a. Erschliessungsanlagen nach Absatz 1 Buchstabe b;
+- b. Anlagen zur Erhaltung und Verbesserung des Wasserhaushaltes des Bodens nach Absatz 1 Buchstabe c;
+- c. Wasserversorgungen nach Absatz 2;
+- d.[^66] Trockenmauern nach Absatz 1 Buchstabe f, die einer landwirtschaftlichen Nutzung dienen.
 
-2 Der gewerbliche Kleinbetrieb muss für die landwirtschaftlichen Rohstoffe min-
+<sup>4</sup> Für den produzierenden Gartenbau können Beiträge für Massnahmen nach Absatz 1 gewährt werden.[^67]
 
-destens den gleichen Preis bezahlen wie für vergleichbare Produkte im Einzugsgebiet des Unternehmens.
-3 Die Wirtschaftlichkeit des Unternehmens ist im Rahmen eines Businessplanes zu
+###### Art. 15 Beitragsberechtigte Kosten von Bodenverbesserungen[^68]
 
-belegen.
+<sup>1</sup>
 
-28
-29
-30
-31
-32
+Bei Bodenverbesserungen nach Artikel 14 Absätze 1 und 2 sind die folgenden Kosten beitragsberechtigt:[^69]
 
-6
+- a. Baukosten inklusive mögliche Eigenleistungen und Materiallieferungen;
+- b. Kosten für Projektierung und Bauleitung;
+- c. Kosten für vermessungstechnische und planerische Arbeiten bei Landumlegungen inklusive Verpflockung und Vermarkung, soweit diese den Minimalanforderungen des Bundes entsprechen und für die Erkennung und Bewirtschaftung der neuen Parzellen notwendig sind;
+- d.[^70] Kosten für den Landerwerb im Zusammenhang mit dem naturnahen Rück-bau von Kleingewässern nach Artikel 14 Absatz 1 Buchstabe g und bei umfassenden gemeinschaftlichen Massnahmen für die Schaffung ökologischer Vernetzungen, wobei ein Erwerbspreis bis maximal zum achtfachen Ertragswert berücksichtigt wird;
+- e.[^71] Kosten für die Nachführung der amtlichen Vermessung im Zusammenhang mit Massnahmen nach Artikel 14 Absatz 1 Buchstaben b–g;
+- f.[^72] Gebühren aufgrund von Bundesgesetzen und Gebühren für Baubewilligungen;
+- g.[^73] eine einmalige Entschädigung bis höchstens 1200 Franken pro Hektar an Verpächter und Verpächterinnen für das Recht zur Weitergabe des Pachtlandes durch eine Pachtlandorganisation, sofern das Pachtland 12 Jahre zur Verfügung gestellt wird;
+- h.[^74] bei Anschlüssen nach Artikel 14 Absatz 1 Buchstabe k nur die Kosten, die nach Artikel 18 Absatz 2 der Verordnung vom 9. März 2007[^75] über Fernmeldedienste von den Kunden und Kundinnen übernommen werden müssen.
 
-Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909). Die Anpassung wurde im ganzen Text vorgenommen.
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
+<sup>2</sup> Die Kosten nach Absatz 1 Buchstaben a–c werden in einem Submissionsverfahren nach kantonalem Recht ermittelt. Das wirtschaftlich günstigste Angebot ist die Grundlage für die Festlegung der beitragsberechtigten Kosten.[^76]
 
-Strukturverbesserungsverordnung
+<sup>3</sup>
 
-913.1
+Nicht beitragsberechtigt sind insbesondere:[^77]
 
-3. Abschnitt: Gemeinschaftliche Massnahmen
-Art. 11
+- a. Kosten von nicht projekt- oder fachgemäss ausgeführten Arbeiten sowie Mehrkosten infolge offensichtlich unsorgfältiger Projektierung, mangelhafter Bauleitung oder nicht bewilligter Projektänderungen;
+- b. Kosten für den Landerwerb, ausgenommen diejenigen nach Absatz 1 Buchstabe d, sowie Kultur- und Inkonvenienzentschädigungen;
+- c. Entschädigungen für Durchleitungs- und Quellrechte, Wegrechte und Ähnliches, soweit sie an Beteiligte ausgerichtet werden;
+- d.[^78] Kosten von Inneninstallationen bei Wasser- und Elektrizitätsversorgungen nach Artikel 14 Absatz 1 Buchstabe i und 2;
+- e. Aufwendungen für die Anschaffung von beweglichem Inventar;
+- f.[^79] Verwaltungskosten, Sitzungsgelder, Zinsen, Versicherungsprämien, Gebühren und Ähnliches, ausgenommen Gebühren nach Absatz 1 Buchstabe f;
+- g. Kosten für Betrieb und Unterhalt.
 
-Begriff33
+<sup>4</sup>
 
-1 Als gemeinschaftliche Massnahmen gelten:
+Die beitragsberechtigten Kosten werden projektweise nach folgenden Kriterien bestimmt:
 
-a.34 Bodenverbesserungen, die mindestens zwei Landwirtschaftsbetriebe oder
-zwei Betriebe des produzierenden Gartenbaus massgebend betreffen;
-b.35 Strukturverbesserungen für einen Sömmerungsbetrieb;
-c.
+- a. landwirtschaftliches Interesse;
+- b. weitere Interessen der Öffentlichkeit.[^80]
 
-Projekte zur regionalen Entwicklung und zur Förderung von einheimischen
-und regionalen Produkten nach Artikel 93 Absatz 1 Buchstabe c LwG (Projekte zur regionalen Entwicklung);
+###### Art. 15a[^81] Beitragsberechtigte Arbeiten für die periodische <br>Wiederinstandstellung
 
-d.36 Unterstützungen nach den Artikeln 18 Absatz 2, 19e und 49 Absatz 1 Buchstaben b und c, die mindestens zwei Landwirtschaftsbetriebe betreffen;
-e.37 Unterstützungen nach Artikel 49 Absatz 1 Buchstabe d, die mindestens zwei
-Landwirtschaftsbetriebe oder zwei Betriebe des produzierenden Gartenbaus
-massgebend betreffen.38
-2 Als umfassende gemeinschaftliche Massnahmen im Sinne von Artikel 88 LwG
+<sup>1</sup>
 
-gelten folgende Bodenverbesserungen:
-a.39 Landumlegungen mit Arrondierung des Grundeigentums unter Einbezug des
-Pachtlandes sowie mit Infrastruktur- und Biodiversitätsfördermassnahmen
-(Gesamtmeliorationen);
-b.40 Massnahmen nach Artikel 14, die einen erheblichen Abstimmungsbedarf erfordern, von mindestens regionaler Bedeutung für die Landwirtschaft sind
-und in deren Beizugsgebiet eine Gesamtmelioration nicht angezeigt ist.
-Art. 11a41
+Für die periodische Wiederinstandstellung nach Artikel 14 Absatz 3 sind folgende Arbeiten beitragsberechtigt:
 
-Projekte zur regionalen Entwicklung
+- a. Wege: die Erneuerung der Fahrbahnabdeckung von Kieswegen und Belagswegen sowie die Instandstellung der Wegentwässerung und von Kunstbauten;
+- b. Seilbahnen: die periodischen Revisionen;
+- c.[^82] landwirtschaftliche Entwässerungen: die Reinigung und Instandstellung von Entwässerungsleitungen, von Ableitungen und von Entwässerungsgräben;
+- d. Bewässerungsanlagen: die Revision und Instandstellung von Bauwerken und Anlagen und von Hauptgräben zur Wasserzufuhr;
+- e. Wasserversorgungen: die Revision und Instandstellung von Bauwerken und Anlagen;
+- f.[^83] Trockenmauern: die umfassende Instandstellung und Sicherung von Fundation, Krone und Treppen sowie der örtliche Wiederaufbau.
 
-1 Projekte
+<sup>2</sup> Das BLW legt den genauen Umfang der beitragsberechtigten Arbeiten, die Abgrenzung zur Wiederherstellung nach Artikel 14 Absatz 1 Buchstabe d und zum Ersatz nach Ablauf der Lebensdauer sowie die minimalen Wiederkehrperioden fest.
 
-zur regionalen Entwicklung müssen Massnahmen zur Schaffung von
-Wertschöpfung in der Landwirtschaft sowie Massnahmen zur Stärkung der bran-
+###### Art. 15b[^84]
 
-33
-34
-35
-36
-37
-38
-39
-40
-41
+###### Art. 16[^85] Beitragssätze für Bodenverbesserungen
 
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 1755).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss Ziff. I
-der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
+<sup>1</sup> Für Bodenverbesserungen gelten folgende maximale Beitragssätze:
 
-7
+|  | Prozent |
+|---|---|
+| a. für umfassende gemeinschaftliche Massnahmen: | [tab] |
+| 1. in der Talzone | 34 |
+| 2. in der Hügelzone und in der Bergzone I | 37 |
+| 3. in den Bergzonen II–IV und im Sömmerungsgebiet | 40 |
+| b. für übrige gemeinschaftliche Massnahmen: | [tab] |
+| 1. in der Talzone | 27 |
+| 2. in der Hügelzone und in der Bergzone I | 30 |
+| 3. in den Bergzonen II–IV und im Sömmerungsgebiet | 33 |
+| c. für einzelbetriebliche Massnahmen: | [tab] |
+| 1. in der Talzone | 20 |
+| 2. in der Hügelzone und in der Bergzone I | 23 |
+| 3. in den Bergzonen II–IV und im Sömmerungsgebiet | 26 |
 
-913.1
+<sup>2</sup> Die Beiträge für Bodenverbesserungen können auch pauschal ausgerichtet werden. Die Pauschale bemisst sich nach dem Beitragssatz nach Absatz 1 und den Zusatzbeiträgen nach Artikel 17.
 
-Landwirtschaftliche Strukturverbesserungen
+###### Art. 16a[^86] Beitragsberechtigte Kosten und Beitragssätze für die periodische Wiederinstandstellung
 
-chenübergreifenden Zusammenarbeit zwischen der Landwirtschaft und landwirtschaftsnahen Sektoren, namentlich dem Gewerbe, dem Tourismus oder der Holzund Forstwirtschaft umfassen.42
-2 Zusätzlich zu den Massnahmen nach Absatz 1 können sie auch Massnahmen zur
+<sup>1</sup> Für die periodische Wiederinstandstellung von Wegen (Art. 15*a* Abs. 1 Bst. a) und landwirtschaftlichen Entwässerungen (Art. 15*a* Abs. 1 Bst. c) sind im Maximum die folgenden Kosten beitragsberechtigt:[^87]
 
-Realisierung öffentlicher Anliegen mit ökologischen, sozialen oder kulturellen
-Aspekten beinhalten.
-3 Die Massnahmen eines Projekts sind inhaltlich auf ein Gesamtkonzept abzustim-
+| a.[^88] für die Erneuerung der Fahrbahnabdeckung auf Kies- oder Belagswegen, einschliesslich der Instandstellung der Wegentwässerung, pro km Weg: | <br><br>Franken |
+|---|---|
+| 1. bei geringen technischen Schwierigkeiten (Normalfall) | 30 000 |
+| 2. bei mässigen technischen Schwierigkeiten | 45 000 |
+| 3. bei grossen technischen Schwierigkeiten | 60 000 |
+| b.[^89] bei landwirtschaftlichen Entwässerungen für das Spülen von Entwässerungsleitungen oder die Instandstellung von Entwässerungsgräben, pro km: | <br><br> 5 000 |
 
-men und mit der Regionalentwicklung und der Raumplanung zu koordinieren.
-4 Die Landwirtschaft gilt als an einem Projekt vorwiegend beteiligt, sofern:
+<sup>2</sup> Für wesentliche Mehraufwendungen bei der Wiederinstandstellung von Kunstbauten und Wegentwässerungen (Abs. 1 Bst. a) beziehungsweise Entwässerungsleitungen (Abs. 1 Bst. b) können die beitragsberechtigten Kosten nach Absatz 1 um einen Viertel erhöht werden.[^90]
 
-a.
+<sup>3</sup> Das BLW legt die Ansätze der beitragsberechtigten Kosten nach Absatz 1 fest.
 
-mindestens die Hälfte des Angebots eine landwirtschaftliche Herkunft aus
-der Region aufweist;
+<sup>4</sup> Die beitragsberechtigten Kosten für Arbeiten nach Absatz 1 werden nach Artikel 15 Absatz 4 Buchstabe a bestimmt. Der Beitragssatz richtet sich nach Artikel 16 Absatz 1 Buchstabe b. Zusatzbeiträge nach Artikel 17 werden nicht gewährt.[^91]
 
-b.
+<sup>4bis</sup> Werden Massnahmen zur periodischen Wiederinstandstellung von landwirtschaftlichen Entwässerungen im Rahmen eines Gesamtkonzeptes vorgenommen, so sind die Kosten nach Artikel 15 beitragsberechtigt.[^92]
 
-mindestens die Hälfte der für das Angebot erforderlichen Arbeitsleistungen
-durch Bewirtschafter oder Bewirtschafterinnen oder deren Familien erbracht
-wird; oder
+<sup>5</sup> Für die periodischen Wiederinstandstellungen nach Artikel 15*a* Absatz 1 Buchstaben b, d, e und f bemessen sich die baukostenabhängigen Beiträge nach den Artikeln 15 und 16. Zusatzbeiträge nach Artikel 17 werden nicht gewährt.[^93]
 
-c.
+###### Art. 17[^94] Zusatzbeiträge für Bodenverbesserungen[^95]
 
-die Mitglieder der Trägerorganisation mehrheitlich Bewirtschafter oder Bewirtschafterinnen sind und diese die Stimmenmehrheit besitzen.
+<sup>1</sup>
 
-Art. 11b43
+Die Beitragssätze nach Artikel 16 können für folgende Zusatzleistungen maximal um je 3 Prozentpunkte erhöht werden:
 
-Voraussetzungen
+- a.[^96] ...
+- b. Aufwertung von Kleingewässern in der Landwirtschaftszone;
+- c.[^97] Massnahmen des Bodenschutzes oder zur Qualitätssicherung von Fruchtfolgeflächen;
+- d. andere besondere ökologische Massnahmen;
+- e.[^98] Erhaltung und Aufwertung von Kulturlandschaften oder von Bauten mit kulturhistorischer Bedeutung;
+- f. Umsetzung übergeordneter regionaler Ziele;
+- g.[^99] Produktion von erneuerbarer Energie oder Einsatz ressourcenschonender Technologien;
+- h. Erhöhung der Wertschöpfung bei gemeinschaftlichen Massnahmen nach Artikel 11 Absatz 1 Buchstaben a und b sowie bei umfassenden gemeinschaftlichen Massnahmen nach Artikel 11 Absatz 2.
 
-Für die Unterstützung nach Artikel 11 Absatz 1 Buchstaben d und e müssen die
-folgenden Voraussetzungen erfüllt sein:44
-a.45 Die Betriebe der Produzenten und Produzentinnen, mit Ausnahme von Betrieben des produzierenden Gartenbaus, erfüllen den ökologischen Leistungsnachweis nach Artikel 11 der Direktzahlungsverordnung vom
-23. Oktober 201346 (DZV).
-b.
+<sup>2</sup> Die Beitragssätze nach Artikel 16 können für Wiederherstellungen und Sicherungen nach Artikel 14 Absatz 1 Buchstabe d um bis zu 10 Prozentpunkte erhöht werden.
 
-In jeder Gemeinschaft müssen mindestens zwei betroffene Betriebe die Voraussetzungen für eine einzelbetriebliche Massnahme nach den Artikeln 3
-und 3a erfüllen.
+<sup>3</sup> Die Beitragssätze nach Artikel 16 können im Berggebiet und in der Hügelzone sowie im Sömmerungsgebiet für besondere Erschwernisse, wie ausserordentliche Transportkosten, Baugrundschwierigkeiten, besondere Terrainverhältnisse oder Anforderungen des Landschaftsschutzes, um bis zu 4 Prozentpunkte erhöht werden.
 
-c.47 Die Produzenten und Produzentinnen besitzen die Stimmenmehrheit in der
-Gemeinschaft.
+<sup>4</sup> Die Beitragssätze für Bodenverbesserungen dürfen im Talgebiet insgesamt maximal 40 Prozent, im Berggebiet und im Sömmerungsgebiet insgesamt maximal 50 Prozent betragen. Vorbehalten bleiben Zusatzbeiträge nach Artikel 95 Absatz 3 LwG.
 
-42
-43
-44
-45
-46
-47
+###### Art. 18 Landwirtschaftliche Gebäude sowie bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer Ziele und zur Erfüllung der Anforderungen des Heimat- und Landschaftsschutzes[^100]
 
-8
+<sup>1</sup>
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-SR 910.13
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
+Beiträge werden im Berg- und Hügelgebiet sowie im Sömmerungsgebiet gewährt für:
 
-Strukturverbesserungsverordnung
+- a. den Neubau, den Umbau und die Sanierung von Ökonomiegebäuden für raufutterverzehrende Tiere sowie von Remisen;
+- b. den Neubau, den Umbau und die Sanierung von Alpgebäuden inklusive Einrichtungen;
+- c. den Kauf bestehender Ökonomie- und Alpgebäude von Dritten anstelle einer baulichen Massnahme;
 
-d.
+<sup>2</sup> Beiträge werden im Berggebiet und im Sömmerungsgebiet gewährt für gemeinschaftliche Bauten und Einrichtungen für die Verarbeitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Erzeugnisse, wie milchwirtschaftliche Anlagen, Gebäude zur Vermarktung von Nutz- und Schlachttieren, Trocknungsanlagen oder Kühl- und Lagerräume.[^101]
 
-913.1
+<sup>3</sup> In allen Zonen werden Beiträge gewährt für bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer Ziele sowie zur Erfüllung der Anforderungen des Heimat- und Landschaftsschutzes. Das BLW legt die zu unterstützenden Massnahmen und Einrichtungen fest.[^102]
 
-Für die vorgesehene Massnahme liegt ein Betriebskonzept vor.
+###### Art. 19[^103] Höhe der Beiträge für landwirtschaftliche Gebäude sowie <br>für bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer Ziele und zur Erfüllung der Anforderungen <br>des Heimat- und Landschaftsschutzes
 
-e.48 Die Wirtschaftlichkeit des Unternehmens ist mittels eines Businessplans
-nachgewiesen.
+<sup>1</sup> Für Ökonomie- und Alpgebäude werden pauschale Beiträge gewährt. Diese werden aufgrund des anrechenbaren Raumprogrammes pro Element, Gebäudeteil oder Einheit festgelegt.
 
-4. Abschnitt:
-Ausschluss von den Investitionshilfen, keine Konkurrenzierung
-von Unternehmen49
-Art. 12
+<sup>2</sup> Die pauschalen Beiträge werden vom BLW in einer Verordnung festgelegt.
 
-Ausschluss von Investitionshilfen
+<sup>3</sup> Bei Umbauten oder der Weiterverwendung bestehender Bausubstanz werden die pauschalen Beiträge angemessen reduziert.
 
-1 Der Bund gewährt keine Investitionshilfen für:
+<sup>4</sup> Die Beiträge für Ökonomiegebäude dürfen insgesamt pro Betrieb in der Hügelzone und in der Bergzone I maximal 155 000 Franken und in den Bergzonen II–IV maximal 215 000 Franken betragen.
 
-a.
+<sup>5</sup> Für besondere Erschwernisse, wie ausserordentliche Transportkosten, Baugrundschwierigkeiten oder besondere Terrainverhältnisse, kann zusätzlich zu Absatz 4 ein Zuschlag gewährt werden. Dieser wird anhand der beitragsberechtigten Kosten ermittelt. Es gelten die folgenden Beitragssätze:
 
-Massnahmen, bei denen der Kanton oder eine kantonale Anstalt Bauherr oder mehrheitlich beteiligt ist;
+|  | Prozent |
+|---|---|
+| a. in der Hügelzone und in der Bergzone I | 40 |
+| b. in den Bergzonen II–IV und im Sömmerungsgebiet | 50 |
 
-b.50 landwirtschaftliche Gebäude, Gebäude des produzierenden Gartenbaus oder
-Gebäude gewerblicher Kleinbetriebe im Eigentum einer öffentlich-rechtlichen Körperschaft oder Anstalt; ausgenommen sind Projekte zur regionalen
-Entwicklung nach Artikel 11a sowie Alpgebäude.
-2 Der Bund gewährt keine Investitionshilfen für einzelbetriebliche Massnahmen von
+<sup>6</sup> Der Beitrag für gemeinschaftliche Bauten und Einrichtungen für die Verarbeitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Erzeugnisse wird bei einem Beitragssatz von 22 Prozent anhand der beitragsberechtigten Kosten ermittelt. Der Beitrag kann auch als Pauschale je Einheit, wie kg verarbeiteter Milch, festgelegt werden.
 
-Betrieben:
-a.51 im Eigentum von juristischen Personen; ausgenommen sind Kapitalgesellschaften nach Artikel 3 Absatz 2 DZV52;
-b.
+<sup>7</sup> Der Beitrag für bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer Ziele sowie zur Erfüllung der Anforderungen des Heimat- und Landschaftsschutzes beträgt höchstens 100 000 Franken pro Betrieb. Dieser Beitrag kann zusätzlich zu Absatz 4 gewährt werden. Das BLW legt die Beitragssätze in einer Verordnung fest; die Beitragssätze betragen höchstens 25 Prozent der beitragsberechtigten Kosten.
 
-deren Bewirtschaftung primär nichtlandwirtschaftlichen Zwecken dient;
+<sup>8</sup> Für Massnahmen und Einrichtungen nach Absatz 7 kann befristet ein Zuschlag von höchstens 25 Prozent der beitragsberechtigten Kosten gewährt werden. Das BLW legt die Massnahmen und Einrichtungen sowie die Befristung und die Höhe des Zuschlags in einer Verordnung fest.
 
-c.53 deren Bewirtschafter oder Bewirtschafterin nach der Investition die Voraussetzungen nach den Artikeln 3 und 4 sowie 12–34 DZV nicht erfüllt.
-3 Die Ausschlussgründe nach Absatz 2 gelten nicht für Betriebe nach Artikel 2
+###### Art. 19a–19c[^104]
 
-Absatz 2.54
+###### Art. 19d[^105] Gewerbliche Kleinbetriebe
 
-48
-49
-50
-51
-52
-53
-54
+<sup>1</sup> Gewerblichen Kleinbetrieben werden Beiträge gewährt für Bauten und Einrichtungen für die Verarbeitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Produkte, sofern sie die Voraussetzungen nach Artikel 10*a* erfüllen.
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-SR 910.13
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I
-der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss
-Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+<sup>2</sup> Die Höhe der Beiträge richtet sich nach Artikel 19 Absatz 6.[^106]
 
-9
+<sup>3</sup> ...[^107]
 
-913.1
+###### Art. 19e[^108] Gemeinschaftliche Initiativen von Produzenten und Produzentinnen
 
-Landwirtschaftliche Strukturverbesserungen
+<sup>1</sup> Produzenten und Produzentinnen werden Beiträge gewährt für die Vorabklärung, die Gründung, die fachliche Begleitung während der Startphase oder für die Weiterentwicklung von Zusammenarbeitsformen zur Senkung der Produktionskosten.
 
-Art. 1355
+<sup>2</sup> Der Beitrag beträgt höchstens 30 Prozent der beitragsberechtigten Kosten, jedoch höchstens 20 000 Franken je Initiative.
 
-Wettbewerbsneutralität
+<sup>3</sup> Das BLW legt die technischen und administrativen Anforderungen an die Initiativen und die Berechnung der beitragsberechtigten Kosten fest.
 
-1 An Massnahmen nach den Artikeln 93 Absatz 1 Buchstaben c und d, 94 Absatz 2
+<sup>4</sup> Die Artikel 25 Absatz 2 Buchstabe b, 35–38 und 42 finden auf gemeinschaftliche Initiativen keine Anwendung.
 
-Buchstabe c, 105 Absatz 1 Buchstabe c, 106 Absätze 1 Buchstabe c und 2 Buchstabe d, 107 Absatz 1 Buchstaben b–d und 107a LwG werden Investitionshilfen nur
-gewährt, wenn im wirtschaftlich relevanten Einzugsgebiet keine direkt betroffenen
-Gewerbebetriebe im Zeitpunkt der Publikation des Gesuches bereit und in der Lage
-sind, die vorgesehene Aufgabe gleichwertig zu erfüllen oder eine gleichwertige
-Dienstleistung zu erbringen.
-2 Bei Projekten mit erheblichen Auswirkungen auf den Wettbewerb kann der Kanton
+###### Art. 19f[^109] Beitragsberechtigte Massnahmen und Beitragssätze für Projekte <br>zur regionalen Entwicklung
 
-die direkt betroffenen Gewerbebetriebe und deren gewerbliche Organisationen und
-Branchenverbände im wirtschaftlich relevanten Einzugsgebiet anhören.
-3 Der Kanton publiziert vor der Genehmigung des Projekts die Gesuche für Mass-
+<sup>1</sup> Die Grundlagenbeschaffung für die Vorbereitung eines Projekts zur regionalen Entwicklung ist beitragsberechtigt.
 
-nahmen nach Absatz 1 im kantonalen Amtsblatt mit dem Hinweis auf diesen Artikel.
-4 Direkt
+<sup>2</sup> Massnahmen zur Realisierung von öffentlichen Anliegen mit ökologischen, sozialen oder kulturellen Aspekten sind im Rahmen eines Projekts zur regionalen Entwicklung beitragsberechtigt.
 
-betroffene Gewerbebetriebe im wirtschaftlich relevanten Einzugsgebiet
-können während der Publikation nach Absatz 3 bei der zuständigen kantonalen
-Stelle Einsprache gegen die staatliche Mitfinanzierung erheben.
+<sup>3</sup>
 
-5 Die Feststellung der Wettbewerbsneutralität und das Verfahren bei Einsprachen
+Werden Massnahmen, die nach dieser Verordnung beitragsberechtigt sind, im Rahmen eines Projekts zur regionalen Entwicklung umgesetzt, so werden die Beitragssätze für die einzelnen Massnahmen wie folgt erhöht:
 
-betroffener Gewerbebetriebe richtet sich nach dem kantonalen Recht.
+- a. bei Projekten nach Artikel 11*a* Absatz 2 Buchstabe a: um 20 Prozent;
+- b. bei Projekten nach Artikel 11*a* Absatz 2 Buchstabe b: um 10 Prozent.
 
-2. Kapitel: Beiträge
-1. Abschnitt: Beitragsgewährung
-Art. 14
+<sup>4</sup> Für Massnahmen, die nur im Rahmen eines Projekts zur regionalen Entwicklung beitragsberechtigt sind, sowie für die Grundlagenbeschaffung gelten die folgenden maximalen Beitragssätze:
 
-Bodenverbesserungen
+|  | Prozent |
+|---|---|
+| a. in der Talzone | 34 |
+| b. in der Hügelzone und in der Bergzone I | 37 |
+| c. in den Bergzonen II–IV und im Sömmerungsgebiet | 40 |
 
-1 Beiträge werden gewährt für:
+<sup>5</sup> Die beitragsberechtigten Kosten werden für Massnahmen nach Absatz 4, die nur im Rahmen eines Projekts zur regionalen Entwicklung beitragsberechtigt sind, reduziert. Das BLW legt die Massnahmenkategorien und die prozentuale Reduktion der beitragsberechtigten Kosten pro Massnahmenkategorie fest.
 
-a.56 Landumlegungen, Pachtlandarrondierungen und weitere Massnahmen zur
-Verbesserung der Bewirtschaftungsstruktur;
-b.
+<sup>6</sup> Die Beiträge für Projekte zur regionalen Entwicklung werden in einer Vereinbarung nach Artikel 28*a* festgelegt.
 
-Erschliessungsanlagen wie Wege, Seilbahnen und ähnliche Transportanlagen;
+<sup>7</sup> Kosten für nichtbauliche Massnahmen, die bereits während der Grundlagenbeschaffung anfallen, können nachträglich angerechnet werden, sofern das Projekt zur regionalen Entwicklung umgesetzt wird. Artikel 26 des Subventionsgesetzes vom 5. Oktober 1990[^110] bleibt vorbehalten.
 
-c.
+###### Art. 20[^111] Kantonale Leistung
 
-Massnahmen zur Erhaltung und Verbesserung von Struktur und Wasserhaushalt des Bodens;
+<sup>1</sup>
 
-d.57 Wiederherstellung nach Elementarschäden und Sicherung von landwirtschaftlichen Bauten und Anlagen sowie Kulturland;
+Die Gewährung eines Beitrags setzt einen Kantonsbeitrag in Form einer nichtrückzahlbaren Geldleistung voraus. Der minimale Kantonsbeitrag beträgt:[^112]
 
-55
-56
-57
+- a.[^113] 80 Prozent des Beitrages bei umfassenden gemeinschaftlichen Massnahmen;
+- b.[^114] 90 Prozent des Beitrags bei den übrigen gemeinschaftlichen Massnahmen nach den Artikeln 11 Absatz 1 Buchstaben a und b, 18 Absatz 2 sowie 19*e*.
+- c. 100 Prozent des Beitrages bei einzelbetrieblichen Massnahmen nach Artikel 2.[^115]
 
-10
+<sup>1bis</sup> Kein Kantonsbeitrag ist erforderlich für Beiträge nach den Artikeln 17 und 19 Absätze 5 und 8.[^116]
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
+<sup>1ter</sup> Bei Projekten zur regionalen Entwicklung bemisst sich der minimale Kantonsbeitrag bei Massnahmen, die auch ausserhalb solcher Projekte beitragsberechtigt sind, nach Absatz 1. Bei den anderen Massnahmen beträgt der minimale Kantonsbeitrag 80 Prozent.[^117]
 
-Strukturverbesserungsverordnung
+<sup>2</sup>
 
-913.1
+An den Kantonsbeitrag angerechnet werden können:
 
-e.58 Wiederherstellungs- und Ersatzmassnahmen nach Artikel 18 Absatz 1ter des
-Bundesgesetzes vom 1. Juli 196659 über den Natur- und Heimatschutz sowie
-Ersatzmassnahmen nach Artikel 7 des Bundesgesetzes vom 4. Oktober
-198560 über Fuss- und Wanderwege;
-f.61 weitere Massnahmen zur Aufwertung von Natur und Landschaft oder zur
-Erfüllung anderer Anforderungen der Umweltschutzgesetzgebung in Zusammenhang mit Massnahmen nach den Buchstaben a–d, insbesondere die Förderung der Biodiversität und der Landschaftsqualität;
-g.
+- a. Beiträge von öffentlich-rechtlichen Gebietskörperschaften, die nicht unmittelbar am Unternehmen beteiligt sind;
+- b. Beiträge von Gemeinden, welche diese aufgrund kantonal-rechtlicher Be- stimmungen als Anteil am Kantonsbeitrag obligatorisch zu leisten haben.[^118]
 
-naturnahen Rückbau von Kleingewässern im Zusammenhang mit Massnahmen nach den Buchstaben a–d;
+<sup>3</sup> Für Bodenverbesserungen zur Behebung von besonders schwerer Folgen von aus- serordentlichen Naturereignissen sowie für Massnahmen nach Artikel 14 Absatz 1 Buchstabe h kann das BLW die kantonale Mindestleistung nach Absatz 1 im Einzelfall herabsetzen.
 
-h.
+## 2. Abschnitt: Gesuche, Projektgenehmigung, Zahlungen
 
-Grundlagenbeschaffungen und Untersuchungen in Zusammenhang mit
-Strukturverbesserungen;
+###### Art. 21 Gesuche
 
-i.62 Basiserschliessungen mit Wasser und Elektrizität für Betriebe mit Spezialkulturen und für landwirtschaftliche Siedlungen;
-j.63 landwirtschaftliche Planungen.
-2 Beiträge für Wasser- und Elektrizitätsversorgungen und für Milchleitungen werden
+<sup>1</sup> Gesuche um Beiträge sind dem Kanton einzureichen.
 
-nur im Berg- und Hügelgebiet sowie im Sömmerungsgebiet gewährt.
-3 Beiträge werden gewährt für die periodische Wiederinstandstellung von:
+<sup>2</sup> Der Kanton prüft die Gesuche.
 
-a.
+<sup>3</sup> Sind nach Ansicht des Kantons die Voraussetzungen für die Gewährung eines Beitrages erfüllt, so reicht er dem BLW ein entsprechendes Beitragsgesuch ein. Das Gesuch ist elektronisch einzureichen.[^119]
 
-Erschliessungsanlagen nach Absatz 1 Buchstabe b;
+###### Art. 22[^120] Kombinierte Unterstützung von Gebäuden, Bauten und Einrichtungen
 
-b.
+Werden für landwirtschaftliche Gebäude oder für Bauten und Einrichtungen gewerblicher Kleinbetriebe sowohl Beiträge als auch Investitionskredite gewährt (kombinierte Unterstützung), so müssen dem BLW das Beitragsgesuch sowie die sachdienlichen Daten für die Meldung des Investitionskredites (Art. 53) gleichzeitig eingereicht werden. Die Einreichung muss elektronisch erfolgen.
 
-Anlagen zur Erhaltung und Verbesserung des Wasserhaushaltes des Bodens
-nach Absatz 1 Buchstabe c;
+###### Art. 23 Stellungnahme des BLW
 
-c.
+<sup>1</sup> Bevor der Kanton das Beitragsgesuch einreicht, holt er zum Projekt die Stellungnahme des BLW ein. Vorbehalten bleibt Artikel 24.
 
-Wasserversorgungen nach Absatz 2;
+<sup>2</sup>
 
-d.64
+Das BLW äussert sich zum Projekt in Form:
 
-Trockenmauern nach Absatz 1 Buchstabe f, die einer landwirtschaftlichen
-Nutzung dienen.
+- a. einer Auskunft, wenn lediglich eine Vorstudie mit grober Kostenschätzung vorliegt oder die Durchführung des Projektes zeitlich nicht festgelegt werden kann;
+- b. eines Vorbescheides mit den vorgesehenen Auflagen und Bedingungen, wenn ein Vorprojekt mit Kostenschätzung vorliegt;
+- c. eines verbindlichen Mitberichtes nach Artikel 22 der Verordnung vom 19. Oktober 1988[^121] über die Umweltverträglichkeitsprüfung, wenn ein Umweltverträglichkeitsprüfungs-Verfahren durchgeführt wird.
 
-4 Für den produzierenden Gartenbau können Beiträge für Massnahmen nach Ab-
-
-satz 1 gewährt werden.65
-
-58
-59
-60
-61
-62
-63
-64
-65
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-SR 451
-SR 704
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-11
-
-913.1
-Art. 15
-
-Landwirtschaftliche Strukturverbesserungen
-
-Beitragsberechtigte Kosten von Bodenverbesserungen66
-
-1 Bei Bodenverbesserungen nach Artikel 14 Absätze 1 und 2 sind die folgenden
-
-Kosten beitragsberechtigt:67
-a.
-
-Baukosten inklusive mögliche Eigenleistungen und Materiallieferungen;
-
-b.
-
-Kosten für Projektierung und Bauleitung;
-
-c.
-
-Kosten für vermessungstechnische und planerische Arbeiten bei Landumlegungen inklusive Verpflockung und Vermarkung, soweit diese den Minimalanforderungen des Bundes entsprechen und für die Erkennung und Bewirtschaftung der neuen Parzellen notwendig sind;
-
-d.68 Kosten für den Landerwerb im Zusammenhang mit dem naturnahen Rückbau von Kleingewässern nach Artikel 14 Absatz 1 Buchstabe g und bei umfassenden gemeinschaftlichen Massnahmen für die Schaffung ökologischer
-Vernetzungen, wobei ein Erwerbspreis bis maximal zum achtfachen Ertragswert berücksichtigt wird;
-e.69 Kosten für die Nachführung der amtlichen Vermessung im Zusammenhang
-mit Massnahmen nach Artikel 14 Absatz 1 Buchstaben b–g;
-f.
-
-Gebühren aufgrund von Bundesgesetzen;
-
-g.70 eine einmalige Entschädigung bis höchstens 1200 Franken pro Hektar an
-Verpächter und Verpächterinnen für das Recht zur Weitergabe des Pachtlandes durch eine Pachtlandorganisation, sofern das Pachtland 12 Jahre zur
-Verfügung gestellt wird.
-2 Die Kosten nach Absatz 1 Buchstaben a–c werden in einem Submissionsverfahren
-
-nach kantonalem Recht ermittelt. Das wirtschaftlich günstigste Angebot ist die
-Grundlage für die Festlegung der beitragsberechtigten Kosten.71
-3 Nicht beitragsberechtigt sind insbesondere:72
-
-66
-67
-68
-69
-70
-71
-72
-
-12
-
-a.
-
-Kosten von nicht projekt- oder fachgemäss ausgeführten Arbeiten sowie
-Mehrkosten infolge offensichtlich unsorgfältiger Projektierung, mangelhafter Bauleitung oder nicht bewilligter Projektänderungen;
-
-b.
-
-Kosten für den Landerwerb, ausgenommen diejenigen nach Absatz 1 Buchstabe d, sowie Kultur- und Inkonvenienzentschädigungen;
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss Ziff. I
-der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-Strukturverbesserungsverordnung
-
-c.
-
-913.1
-
-Entschädigungen für Durchleitungs- und Quellrechte, Wegrechte und Ähnliches, soweit sie an Beteiligte ausgerichtet werden;
-
-d.73 Kosten von Inneninstallationen bei Wasser- und Elektrizitätsversorgungen
-nach Artikel 14 Absatz 1 Buchstabe i und 2;
-e.
-
-Aufwendungen für die Anschaffung von beweglichem Inventar;
-
-f.
-
-Verwaltungskosten, Sitzungsgelder, Zinsen, Versicherungsprämien, Gebühren und Ähnliches;
-
-g.
-
-Kosten für Betrieb und Unterhalt.
-
-4 Die beitragsberechtigten Kosten werden projektweise nach folgenden Kriterien
-
-bestimmt:
-a.
-
-landwirtschaftliches Interesse;
-
-b.
-
-weitere Interessen der Öffentlichkeit.74
-
-Art. 15a75
-
-Beitragsberechtigte Arbeiten für die periodische
-Wiederinstandstellung
-
-1 Für die periodische Wiederinstandstellung nach Artikel 14 Absatz 3 sind folgende
-
-Arbeiten beitragsberechtigt:
-a.
-
-Wege:
-die Erneuerung der Fahrbahnabdeckung von Kieswegen und Belagswegen
-sowie die Instandstellung der Wegentwässerung und von Kunstbauten;
-
-b.
-
-Seilbahnen:
-die periodischen Revisionen;
-
-c.76 landwirtschaftliche Entwässerungen:
-die Reinigung und Instandstellung von Entwässerungsleitungen, von Ableitungen und von Entwässerungsgräben;
-d.
-
-Bewässerungsanlagen:
-die Revision und Instandstellung von Bauwerken und Anlagen und von
-Hauptgräben zur Wasserzufuhr;
-
-e.
-
-Wasserversorgungen:
-die Revision und Instandstellung von Bauwerken und Anlagen;
-
-f.77 Trockenmauern:
-die umfassende Instandstellung und Sicherung von Fundation, Krone und
-Treppen sowie der örtliche Wiederaufbau.
-
-73
-74
-75
-76
-
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-
-13
-
-913.1
-
-Landwirtschaftliche Strukturverbesserungen
-
-2 Das BLW legt den genauen Umfang der beitragsberechtigten Arbeiten, die Ab-
-
-grenzung zur Wiederherstellung nach Artikel 14 Absatz 1 Buchstabe d und zum
-Ersatz nach Ablauf der Lebensdauer sowie die minimalen Wiederkehrperioden fest.
-Art. 15b78
-
-Beitragsberechtigte Kosten für Projekte zur regionalen Entwicklung
-
-1 Die
-
-beitragsberechtigten Kosten für Projekte zur regionalen Entwicklung nach
-Artikel 11a werden spezifisch für die einzelnen Massnahmen des Projekts vereinbart. Die Grundlagenbeschaffung für die Vorbereitung von Projekten ist beitragsberechtigt.
-
-2 Die beitragsberechtigten Kosten werden nach folgenden Kriterien bestimmt:
-
-a.
-
-Interesse der Landwirtschaft unter Einbezug der landwirtschaftsnahen, im
-Projekt direkt eingebundenen Sektoren;
-
-b.
-
-weitere Interessen der Öffentlichkeit.
-
-Art. 1679
-
-Beitragssätze
-
-1 Für Bodenverbesserungen und Projekte zur regionalen Entwicklung gelten fol-
-
-gende maximale Beitragssätze:
-Prozent
-
-a.
-
-b.
-
-c.
-
-77
-78
-79
-
-14
-
-für umfassende gemeinschaftliche Massnahmen nach Artikel 11
-Absatz 2 und für Projekte zur regionalen Entwicklung nach Artikel
-11 Absatz 1 Buchstabe c:
-1. in der Talzone
-2. in der Hügelzone und in der Bergzone I
-3. in den Bergzonen II–IV und im Sömmerungsgebiet
-
-34
-37
-40
-
-für übrige gemeinschaftliche Massnahmen nach Artikel 11 Absatz
-1 Buchstaben a und b:
-1. in der Talzone
-2. in der Hügelzone und in der Bergzone I
-3. in den Bergzonen II–IV und im Sömmerungsgebiet
-
-27
-30
-33
-
-für einzelbetriebliche Massnahmen nach Artikel 2:
-1. in der Talzone
-2. in der Hügelzone und in der Bergzone I
-3. in den Bergzonen II–IV und im Sömmerungsgebiet
-
-20
-23
-26
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-Strukturverbesserungsverordnung
-
-913.1
-
-2 Die Beiträge für Bodenverbesserungen können auch pauschal ausgerichtet werden.
-
-Die Pauschale bemisst sich nach dem Beitragssatz nach Absatz 1, den Zusatzbeiträgen nach Artikel 17 sowie den beitragsberechtigten Kosten nach Artikel 15.
-3 Die Beiträge für Projekte zur regionalen Entwicklung werden in einer Verein-
-
-barung nach Artikel 28a pauschal festgelegt. Die Pauschale bemisst sich nach dem
-Beitragssatz nach Absatz 1 Buchstabe a, den Zusatzbeiträgen nach Artikel 17 sowie
-den beitragsberechtigten Kosten nach Artikel 15b.80
-4 In Abweichung von Absatz 3 kann in der Vereinbarung vorgesehen werden, dass
-
-einzelne Massnahmen nach Aufwand abgerechnet werden können.81
-Art. 16a82
-
-Beitragsberechtigte Kosten und Beitragssätze für die periodische
-Wiederinstandstellung
-
-1 Für die periodische Wiederinstandstellung von Wegen (Art. 15a Abs. 1 Bst. a) und
-
-landwirtschaftlichen Entwässerungen (Art. 15a Abs. 1 Bst. c) sind im Maximum die
-folgenden Kosten beitragsberechtigt:83
-a.84 für die Erneuerung der Fahrbahnabdeckung auf Kies- oder Belagswegen, einschliesslich der Instandstellung der Wegentwäs-Franken
-serung, pro km Weg:
-1. bei geringen technischen Schwierigkeiten (Normalfall)
-30 000
-2. bei mässigen technischen Schwierigkeiten
-45 000
-3. bei grossen technischen Schwierigkeiten
-60 000
-b.85 bei landwirtschaftlichen Entwässerungen für das Spülen von
-Entwässerungsleitungen oder die Instandstellung von Entwässe5 000
-rungsgräben, pro km:
-2 Für wesentliche Mehraufwendungen bei der Wiederinstandstellung von Kunstbau-
-
-ten und Wegentwässerungen (Abs. 1 Bst. a) beziehungsweise Entwässerungsleitungen (Abs. 1 Bst. b) können die beitragsberechtigten Kosten nach Absatz 1 um einen
-Viertel erhöht werden.86
-3 Das BLW legt die Ansätze der beitragsberechtigten Kosten nach Absatz 1 fest.
-
-80
-81
-82
-83
-84
-85
-86
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-
-15
-
-913.1
-
-Landwirtschaftliche Strukturverbesserungen
-
-4 Die pauschal ausgerichteten Beiträge für Arbeiten nach Absatz 1 bemessen sich
-
-nach Artikel 16 Absatz 1 Buchstabe b und Artikel 15 Absatz 4 Buchstabe a. Zusatzbeiträge nach Artikel 17 werden nicht gewährt.87
-5 Für die periodischen Wiederinstandstellungen nach Artikel 15a Absatz 1 Buch-
-
-staben b, d, e und f bemessen sich die baukostenabhängigen Beiträge nach den
-Artikeln 15 und 16. Zusatzbeiträge nach Artikel 17 werden nicht gewährt.88
-Art. 1789
-
-Zusatzbeiträge
-
-1 Die Beitragssätze nach Artikel 16 können für folgende Zusatzleistungen maximal
-
-um je 3 Prozentpunkte erhöht werden:
-a.
-
-Erleichterung der landwirtschaftlichen Bewirtschaftung bei Projekten zur
-regionalen Entwicklung nach Artikel 11 Absatz 1 Buchstabe c;
-
-b.
-
-Aufwertung von Kleingewässern in der Landwirtschaftszone;
-
-c.90 Massnahmen des Bodenschutzes oder zur Qualitätssicherung von Fruchtfolgeflächen;
-d.
-
-andere besondere ökologische Massnahmen;
-
-e.91
-
-Erhaltung und Aufwertung von Kulturlandschaften oder von Bauten mit kulturhistorischer Bedeutung;
-
-f.
-
-Umsetzung übergeordneter regionaler Ziele;
-
-g.92 Produktion von erneuerbarer Energie oder Einsatz ressourcenschonender
-Technologien;
-h.
-
-Erhöhung der Wertschöpfung bei gemeinschaftlichen Massnahmen nach Artikel 11 Absatz 1 Buchstaben a und b sowie bei umfassenden gemeinschaftlichen Massnahmen nach Artikel 11 Absatz 2.
-
-2 Die Beitragssätze nach Artikel 16 können für Wiederherstellungen und Sicherun-
-
-gen nach Artikel 14 Absatz 1 Buchstabe d um bis zu 10 Prozentpunkte erhöht werden.
-3 Die Beitragssätze nach Artikel 16 können im Berggebiet und in der Hügelzone
-
-sowie im Sömmerungsgebiet für besondere Erschwernisse, wie ausserordentliche
-Transportkosten, Baugrundschwierigkeiten, besondere Terrainverhältnisse oder
-Anforderungen des Landschaftsschutzes, um bis zu 4 Prozentpunkte erhöht werden.
-87
-88
-89
-90
-91
-92
-
-16
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4529).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-
-913.1
-
-Strukturverbesserungsverordnung
-
-4 Die Beitragssätze für Bodenverbesserungen dürfen im Talgebiet insgesamt maxi-
-
-mal 40 Prozent, im Berggebiet und im Sömmerungsgebiet insgesamt maximal
-50 Prozent betragen. Vorbehalten bleiben Zusatzbeiträge nach Artikel 95 Absatz 3
-LwG.
-Art. 18
-
-Landwirtschaftliche Gebäude
-
-1 Beiträge werden im Berg- und Hügelgebiet sowie im Sömmerungsgebiet gewährt
-
-für:
-a.
-
-den Neubau, den Umbau und die Sanierung von Ökonomiegebäuden für raufutterverzehrende Tiere sowie von Remisen;
-
-b.
-
-den Neubau, den Umbau und die Sanierung von Alpgebäuden inklusive Einrichtungen;
-
-c.
-
-den Kauf bestehender Ökonomie- und Alpgebäude von Dritten anstelle einer
-baulichen Massnahme;
-
-2 Beiträge werden im Berggebiet und im Sömmerungsgebiet gewährt für gemein-
-
-schaftliche Bauten und Einrichtungen für die Verarbeitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Erzeugnisse, wie milchwirtschaftliche
-Anlagen, Gebäude zur Vermarktung von Nutz- und Schlachttieren, Trocknungsanlagen oder Kühl- und Lagerräume.93
-3 In allen Zonen werden Beiträge gewährt für bauliche Massnahmen und Einrichtun-
-
-gen zur Verwirklichung ökologischer Ziele. Das BLW legt die zu unterstützenden
-Massnahmen fest.94
-Art. 19
-
-Höhe der Beiträge für landwirtschaftliche Gebäude
-
-1 Für Ökonomie- und Alpgebäude werden pauschale Beiträge gewährt. Diese wer-
-
-den aufgrund des anrechenbaren Raumprogrammes pro Element, Gebäudeteil oder
-Einheit festgelegt.
-2 Die Grundpauschale setzt sich zusammen aus einem Sockelbetrag von höchstens
-
-15 000 Franken pro Fall und einer Pauschale je Grossvieheinheit (GVE). Sie beträgt
-bei:
-
-a.
-
-93
-94
-
-je GVE
-
-Maximale
-Grundpauschale
-pro Betrieb
-
-Franken
-
-Franken
-
-Ökonomiegebäuden für raufutterverzehrende Tiere je GVE, jedoch maximal pro Betrieb:
-1. in der Hügelzone und in der Bergzone I
-3050
-2. in den Bergzonen II–IV
-4400
-
-155 000
-215 000
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-
-17
-
-913.1
-
-b.
-
-Landwirtschaftliche Strukturverbesserungen
-
-Alpgebäuden
-
-je GVE
-
-Maximale
-Grundpauschale
-pro Betrieb
-
-Franken
-
-Franken
-
-2600
-
-keine Begrenzung.95
-
-3 …96
-4 Die Abstufung der Beiträge pro Element, Gebäudeteil oder Einheit werden vom
-
-BLW in einer Verordnung festgesetzt.97
-5 Bei Umbauten oder der Weiterverwendung bestehender Bausubstanz werden die
-
-pauschalen Beiträge angemessen reduziert.
-6 Für besondere Erschwernisse, wie ausserordentliche Transportkosten, Baugrund-
-
-schwierigkeiten, besondere Terrainverhältnisse oder Anforderungen des Heimatschutzes, wird ein Zuschlag gewährt. Für die beitragsberechtigten Mehrkosten gelten
-höchstens die folgenden Beitragssätze:
-Prozent
-
-a.
-
-in der Hügelzone und in der Bergzone I
-
-40
-
-b.
-
-in den Bergzonen II–IV und im Sömmerungsgebiet
-
-50.98
-
-7 Der Beitrag für gemeinschaftliche Bauten und Einrichtungen für die Verarbeitung,
-
-Lagerung und Vermarktung regionaler landwirtschaftlicher Produkte wird bei einem
-Beitragssatz von 22 Prozent anhand der beitragsberechtigten Kosten ermittelt. Der
-Beitrag kann auch als Pauschale je Einheit, wie kg verarbeiteter Milch, festgelegt
-werden.99
-8 Der Beitrag nach Artikel 18 Absatz 3 beträgt höchstens 25 Prozent der beitragsbe-
-
-rechtigten Kosten, jedoch höchstens 50 000 Franken pro Betrieb. Dieser Beitrag
-wird zusätzlich zur Grundpauschale nach Absatz 2 gewährt. Das BLW legt die Höhe
-der pauschalen Beiträge fest.100
-
-95
-
-Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4185).
-96
-Aufgehoben durch Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019
-(AS 2018 4185).
-97
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-98
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-99
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-100 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-
-18
-
-Strukturverbesserungsverordnung
-
-913.1
-
-Art. 19a–19c101
-Art. 19d102
-
-Gewerbliche Kleinbetriebe
-
-1 Gewerblichen Kleinbetrieben werden Beiträge gewährt für Bauten und Einrichtun-
-
-gen für die Verarbeitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Produkte, sofern sie die Voraussetzungen nach Artikel 10a erfüllen.
-2 Die Höhe der Beiträge richtet sich nach Artikel 19 Absatz 7.
-3 Der Beitrag je Unternehmen beträgt höchstens 300 000 Franken.
-
-Art. 19e103
-
-Gemeinschaftliche Initiativen von Produzenten und Produzentinnen
-
-1 Produzenten und Produzentinnen werden Beiträge gewährt für die Vorabklärung,
-
-die Gründung, die fachliche Begleitung während der Startphase oder für die Weiterentwicklung von Zusammenarbeitsformen zur Senkung der Produktionskosten.
-2 Der Beitrag beträgt höchstens 30 Prozent der beitragsberechtigten Kosten, jedoch
-
-höchstens 20 000 Franken je Initiative.
-3 Das BLW legt die technischen und administrativen Anforderungen an die Initia-
-
-tiven und die Berechnung der beitragsberechtigten Kosten fest.
-4 Die Artikel 25 Absatz 2 Buchstabe b, 35–38 und 42 finden auf gemeinschaftliche
-
-Initiativen keine Anwendung.
-Art. 20104
-
-Kantonale Leistung
-
-1 Die Gewährung eines Beitrags setzt einen Kantonsbeitrag in Form einer nichtrück-
-
-zahlbaren Geldleistung voraus. Der minimale Kantonsbeitrag beträgt:105
-a.
-
-80 Prozent des Beitrages bei umfassenden gemeinschaftlichen Massnahmen
-nach Artikel 11 Absatz 2 und bei Projekten zur regionalen Entwicklung nach
-Artikel 11 Absatz 1 Buchstabe c;
-
-b.106 90 Prozent des Beitrags bei den übrigen gemeinschaftlichen Massnahmen
-nach den Artikeln 11 Absatz 1 Buchstaben a und b, 18 Absatz 2 sowie 19e.
-
-101
-102
-103
-104
-105
-106
-
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006 (AS 2006 4839). Aufgehoben durch
-Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-
-19
-
-913.1
-
-Landwirtschaftliche Strukturverbesserungen
-
-c.
-
-100 Prozent des Beitrages bei einzelbetrieblichen Massnahmen nach Artikel 2.107
-
-1bis Kein Kantonsbeitrag ist erforderlich für Beiträge nach den Artikeln 17 und 19
-Absatz 6.108
-2 An den Kantonsbeitrag angerechnet werden können:
-
-a.
-
-Beiträge von öffentlich-rechtlichen Gebietskörperschaften, die nicht unmittelbar am Unternehmen beteiligt sind;
-
-b.
-
-Beiträge von Gemeinden, welche diese aufgrund kantonal-rechtlicher Bestimmungen als Anteil am Kantonsbeitrag obligatorisch zu leisten haben.109
-
-3 Für Bodenverbesserungen zur Behebung von besonders schwerer Folgen von aus-
-
-serordentlichen Naturereignissen sowie für Massnahmen nach Artikel 14 Absatz 1
-Buchstabe h kann das BLW die kantonale Mindestleistung nach Absatz 1 im Einzelfall herabsetzen.
-
-2. Abschnitt: Gesuche, Projektgenehmigung, Zahlungen
-Art. 21
-
-Gesuche
-
-1 Gesuche um Beiträge sind dem Kanton einzureichen.
-2 Der Kanton prüft die Gesuche.
-3 Sind nach Ansicht des Kantons die Voraussetzungen für die Gewährung eines
-
-Beitrages erfüllt, so reicht er dem BLW ein entsprechendes Beitragsgesuch ein.
-Art. 22110
-
-Kombinierte Unterstützung von Gebäuden
-
-Werden für landwirtschaftliche Gebäude oder für Bauten und Einrichtungen gewerblicher Kleinbetriebe sowohl Beiträge als auch Investitionskredite gewährt
-(kombinierte Unterstützung), so müssen dem BLW das Beitragsgesuch und das
-Meldeblatt für den Investitionskredit (Art. 53) gleichzeitig eingereicht werden.
-Art. 23
-
-Stellungnahme des BLW
-
-1 Bevor der Kanton das Beitragsgesuch einreicht, holt er zum Projekt die Stellung-
-
-nahme des BLW ein. Vorbehalten bleibt Artikel 24.
-2 Das BLW äussert sich zum Projekt in Form:
-
-107
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-108 Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss
-Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
-109 Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-110 Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-
-20
-
-Strukturverbesserungsverordnung
-
-913.1
-
-a.
-
-einer Auskunft, wenn lediglich eine Vorstudie mit grober Kostenschätzung
-vorliegt oder die Durchführung des Projektes zeitlich nicht festgelegt werden
-kann;
-
-b.
-
-eines Vorbescheides mit den vorgesehenen Auflagen und Bedingungen,
-wenn ein Vorprojekt mit Kostenschätzung vorliegt;
-
-c.
-
-eines verbindlichen Mitberichtes nach Artikel 22 der Verordnung vom
-19. Oktober 1988111 über die Umweltverträglichkeitsprüfung, wenn ein
-Umweltverträglichkeitsprüfungs-Verfahren durchgeführt wird.
-
-Art. 24
-
-Projekte ohne vorgängige Stellungnahme des BLW
+###### Art. 24 Projekte ohne vorgängige Stellungnahme des BLW
 
 Eine Stellungnahme des BLW ist nicht erforderlich, wenn:
-a.112 der voraussichtliche Beitrag an das Projekt 100 000 Franken nicht übersteigt
-oder bei kombinierter Unterstützung der Beitrag und der Investitionskredit
-(einschliesslich Saldo früherer Investitionskredite und Betriebshilfedarlehen)
-zusammen nicht mehr als 300 000 Franken ausmachen;
-b.
 
-das Projekt ausserhalb von Bundesinventaren der Objekte von nationaler
-Bedeutung liegt;
+- a.[^122] der voraussichtliche Beitrag an das Projekt 100 000 Franken nicht übersteigt oder bei kombinierter Unterstützung der Beitrag und der Investitionskredit (einschliesslich Saldo früherer Investitionskredite und Betriebshilfedarlehen) zusammen nicht mehr als 300 000 Franken ausmachen;
+- b. das Projekt ausserhalb von Bundesinventaren der Objekte von nationaler Bedeutung liegt;
+- c. das Projekt weder eine Bewilligung einer Bundesstelle erfordert noch einer gesetzlichen Koordinations- oder Mitwirkungspflicht auf Bundesebene unterliegt; und
+- d.[^123] der Zuschlag nach Artikel 19 Absatz 5 unter 15 Prozent des pauschalen Beitrages liegt.
 
-c.
+###### Art. 25 Unterlagen für ein Beitragsgesuch[^124]
 
-das Projekt weder eine Bewilligung einer Bundesstelle erfordert noch einer
-gesetzlichen Koordinations- oder Mitwirkungspflicht auf Bundesebene unterliegt; und
+<sup>1</sup> Der Kanton hat im Beitragsgesuch über die Umstände Auskunft zu geben, die für die Beitragsfestsetzung wesentlich sind.
 
-d.
+<sup>2</sup>
 
-der Zuschlag nach Artikel 19 Absatz 6 unter 15 Prozent des pauschalen Beitrages liegt.
+Das Beitragsgesuch muss die folgenden Unterlagen enthalten:
 
-Art. 25
+- a.[^125] die rechtskräftige Verfügung über die Genehmigung des Projektes und den Entscheid der zuständigen kantonalen Stellen über die Finanzhilfe des Kantons;
+- b.[^126] Nachweis der Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
+- c. Verfügungen über die Finanzhilfen öffentlich-rechtlicher Gebietskörperschaften, soweit der Kanton deren Anrechnung an die kantonale Finanzhilfe verlangt;
+- d.[^127] die sachdienlichen Daten für die Meldung des Investitionskredits (Art. 53) bei kombinierten Unterstützungen;
+- e. Bedingungen und Auflagen des Kantons.
 
-Unterlagen für ein Beitragsgesuch113
+<sup>3</sup> Das BLW bezeichnet die technischen Unterlagen, die zusätzlich dem Beitragsgesuch beizulegen sind.
 
-1 Der Kanton hat im Beitragsgesuch über die Umstände Auskunft zu geben, die für
+###### Art. 25a[^128] Unterlagen für eine Vereinbarung
 
-die Beitragsfestsetzung wesentlich sind.
-2 Das Beitragsgesuch muss die folgenden Unterlagen enthalten:
+<sup>1</sup>
 
-a.114 die rechtskräftige Verfügung über die Genehmigung des Projektes und den
-Entscheid der zuständigen kantonalen Stellen über die Finanzhilfe des Kantons;
-b.115 Nachweis der Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
+Als Grundlage für eine Vereinbarung nach Artikel 28*a*hat der Kanton folgende Unterlagen bereitzustellen:
 
-111
-112
+- a. Genehmigung des Projekts durch die zuständige kantonale Behörde;
+- b.[^129] Nachweis der Publikation im kantonalen Amtsblatt nach Artikel 97 LwG; falls bei der Unterzeichnung der Vereinbarung der Nachweis noch nicht erbracht werden kann, ist die Publikation in der Vereinbarung zu regeln;
+- c. Bedingungen und Auflagen des Kantons;
+- d. technische Unterlagen;
+- e.[^130] ...
 
-SR 814.011
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-113 Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
-114 Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 1755).
-115 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
+<sup>2</sup> Bei Projekten zur regionalen Entwicklung nach Artikel 11*a* sind zusätzlich zu den Unterlagen nach Absatz 1 das Wertschöpfungspotenzial, die öffentlichen Anliegen, die Wirtschaftlichkeit der Massnahmen und die Koordination mit der Regionalentwicklung, den Pärken von nationaler Bedeutung sowie der Raumplanung aufzuzeigen.
 
-21
+###### Art. 26 Projektprüfung durch das BLW
 
-913.1
+Das BLW überprüft die Konformität des Projektes mit dem Bundesrecht, die Berücksichtigung der Auflagen und Bedingungen der Stellungnahme und überwacht die landwirtschaftliche und technisch-konzeptionelle Zweckmässigkeit.
 
-Landwirtschaftliche Strukturverbesserungen
+###### Art. 27[^131] Beitragszusicherung
 
-c.
+Das BLW sichert den Beitrag in Form einer Verfügung oder einer Vereinbarung dem Kanton zu. Bei einer kombinierten Unterstützung nach Artikel 22 genehmigt es gleichzeitig den Investitionskredit.
 
-Verfügungen über die Finanzhilfen öffentlich-rechtlicher Gebietskörperschaften, soweit der Kanton deren Anrechnung an die kantonale Finanzhilfe
-verlangt;
+###### Art. 27a[^132] Beitragsverfügung
 
-d.
+<sup>1</sup> Mit der Beitragsverfügung legt das BLW die erforderlichen Bedingungen und Auflagen fest*.*
 
-Meldeblatt für den Investitionskredit (Art. 53) bei kombinierten Unterstützungen;
+<sup>2</sup> Es setzt für die Durchführung des Projekts und die Einreichung der Abrechnung Fristen fest.
 
-e.
+###### Art. 28 Grundsatzverfügung
 
-Bedingungen und Auflagen des Kantons.
+<sup>1</sup>
 
-3 Das
+Das BLW erlässt eine Grundsatzverfügung:
 
-BLW bezeichnet die technischen Unterlagen, die zusätzlich dem Beitragsgesuch beizulegen sind.
-Art. 25a116
+- a. auf Antrag des Kantons;
+- b.[^133] ...
+- c. zu Projekten mit etappenweiser Ausführung.
 
-Unterlagen für eine Vereinbarung
+<sup>2</sup> Es hält darin fest, ob das Projekt die Anforderungen für Investitionshilfen erfüllt.[^134]
 
-1 Als Grundlage für eine Vereinbarung nach Artikel 28a hat der Kanton folgende
+<sup>3</sup> Weist die Projektplanung Beitragsleistungen von über 5 Millionen Franken aus, so wird die Grundsatzverfügung im Einvernehmen mit der Eidgenössischen Finanzverwaltung erlassen.[^135]
 
-Unterlagen bereitzustellen:
-a.
+<sup>4</sup> Die Grundsatzverfügung stützt sich auf ein Vorprojekt mit Kostenschätzung und ein Ausführungsprogramm mit dem voraussichtlichen jährlichen Kreditbedarf.
 
-Genehmigung des Projekts durch die zuständige kantonale Behörde;
+###### Art. 28a[^136] Vereinbarung
 
-b.117 Nachweis der Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
-falls bei der Unterzeichnung der Vereinbarung der Nachweis noch nicht erbracht werden kann, ist die Publikation in der Vereinbarung zu regeln;
-c.
+<sup>1</sup> Die Vereinbarung zwischen Bund, Kanton und gegebenenfalls Leistungserbringer wird in der Form eines öffentlich-rechtlichen Vertrags abgeschlossen. Sie hat die Realisierung eines oder mehrerer Projekte zum Inhalt.[^137]
 
-Bedingungen und Auflagen des Kantons;
+<sup>1bis</sup> Sie hält fest, ob das Projekt die Anforderungen für Investitionshilfen erfüllt.[^138]
 
-d.
+<sup>2</sup>
 
-technische Unterlagen;
+Sie regelt insbesondere:
 
-e.118 …
-2 Bei Projekten zur regionalen Entwicklung nach Artikel 11a sind zusätzlich zu den
+- a. die Zielsetzungen des Projekts;
+- b. die Massnahmen zur Erreichung des Gesamtkonzepts;
+- c.[^139] die beitragsberechtigten Kosten und den Beitragsansatz des Bundes;
+- d. das Controlling;
+- e. die Auszahlung der Beiträge;
+- f. die Sicherung der unterstützten Werke;
+- g. die Auflagen und Bedingungen des Bundes;
+- h.[^140] die Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
+- i. die Vorkehrungen bei Nichterreichung der Zielsetzungen;
+- j. die Befristung und Auflösung der Vereinbarung.
 
-Unterlagen nach Absatz 1 das Wertschöpfungspotenzial, die öffentlichen Anliegen,
-die Wirtschaftlichkeit der Massnahmen und die Koordination mit der Regionalentwicklung, den Pärken von nationaler Bedeutung sowie der Raumplanung aufzuzeigen.
-Art. 26
+<sup>2bis</sup> Weist die Projektplanung Beitragsleistungen von über 5 Millionen Franken aus, so wird die Vereinbarung im Einvernehmen mit der Eidgenössischen Finanzverwaltung abgeschlossen.[^141]
 
-Projektprüfung durch das BLW
+<sup>2ter</sup> Die Vereinbarung kann während der Umsetzungsphase angepasst und um neue Massnahmen ergänzt werden. Für solche Massnahmen legt das BLW eine Reduktion der beitragsberechtigten Kosten fest.[^142]
 
-Das BLW überprüft die Konformität des Projektes mit dem Bundesrecht, die Berücksichtigung der Auflagen und Bedingungen der Stellungnahme und überwacht
-die landwirtschaftliche und technisch-konzeptionelle Zweckmässigkeit.
-Art. 27119
+<sup>3</sup> Beim Abschluss des Projekts ist zu überprüfen, wie die Zielsetzungen erreicht wurden und ob Vorkehrungen wegen Nichterreichung zu treffen sind.
 
-Beitragszusicherung
+###### Art. 29 Kontrolle durch das BLW
 
-Das BLW sichert den Beitrag in Form einer Verfügung oder einer Vereinbarung
-dem Kanton zu. Bei einer kombinierten Unterstützung nach Artikel 22 genehmigt es
-gleichzeitig den Investitionskredit.
-116
+Das BLW kontrolliert stichprobenweise die Ausführung der Massnahme und die Verwendung der ausgerichteten Bundesmittel.
 
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
-117 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-118 Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Aufgehoben durch
-Ziff. I der V vom 25. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2385).
-119 Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
+###### Art. 30 Auszahlung an den Kanton
 
-22
+<sup>1</sup> Der Kanton kann für jedes Projekt, entsprechend dem Baufortschritt, Teilzahlungen verlangen.[^143]
 
-Strukturverbesserungsverordnung
+<sup>2</sup> Mit Teilzahlungen werden höchstens 80 Prozent des genehmigten Gesamtbeitrages ausbezahlt.[^144]
 
-Art. 27a120
+<sup>3</sup> Die Schlusszahlung erfolgt projektbezogen aufgrund eines Einzelantrages des Kantons.
 
-913.1
+## 3. Abschnitt: Baubeginn und Anschaffungen sowie Ausführung der Projekte
 
-Beitragsverfügung
+###### Art. 31[^145] Baubeginn und Anschaffungen
 
-1 Mit der Beitragsverfügung legt das BLW die erforderlichen Bedingungen und
+<sup>1</sup> Mit dem Bau darf erst begonnen und Anschaffungen dürfen erst getätigt werden, wenn der Beitrag rechtskräftig verfügt oder vereinbart ist und die zuständige kantonale Behörde die entsprechende Bewilligung erteilt hat.
 
-Auflagen fest.
-2 Es setzt für die Durchführung des Projekts und die Einreichung der Abrechnung
+<sup>2</sup> Die zuständige kantonale Behörde kann einen vorzeitigen Baubeginn oder eine vorzeitige Anschaffung bewilligen, wenn das Abwarten der Rechtskraft der Verfügung mit schwerwiegenden Nachteilen verbunden wäre. Die kantonale Behörde darf die Bewilligung nur mit Zustimmung des BLW erteilen. Solche Bewilligungen geben jedoch keinen Anspruch auf einen Beitrag.
 
-Fristen fest.
-Art. 28
+<sup>3</sup> Bei vorzeitigem Baubeginn oder bei vorzeitigen Anschaffungen ohne vorgängige schriftliche Bewilligung wird kein Beitrag gewährt.
 
-Grundsatzverfügung
+###### Art. 32 Ausführung der Bauprojekte
 
-1 Das BLW erlässt eine Grundsatzverfügung:
+<sup>1</sup> Die Ausführung muss dem für die Investitionshilfe massgebenden Projekt beziehungsweise Raumprogramm entsprechen.
 
-a.
+<sup>2</sup>
 
-auf Antrag des Kantons;
+Wesentliche Projektänderungen bedürfen der vorgängigen Genehmigung durch das BLW. Wesentlich sind Projektänderungen, welche:
 
-b.121 …
-c.
+- a. zu Änderungen an den für den Entscheid über die Investitionshilfen massgebenden Grundlagen und Kriterien führen;
+- b. Projekte in Inventaren des Bundes betreffen oder welche einer gesetzlichen Koordinations- oder Mitwirkungspflicht auf Bundesebene unterliegen.
 
-zu Projekten mit etappenweiser Ausführung.
+<sup>3</sup> Mehrkosten, die 100 000 Franken überschreiten und mehr als 20 Prozent des genehmigten Voranschlages betragen, bedürfen der Genehmigung durch das BLW, sofern dafür um einen Beitrag nachgesucht wird.[^146]
 
-2 Es hält darin fest, ob das Projekt die Anforderungen für Investitionshilfen er-
+## 4. Abschnitt: Sicherung der Werke
 
-füllt.122
-3 Weist die Projektplanung Beitragsleistungen von über 5 Millionen Franken aus, so
+###### Art. 33[^147] Aufsicht
 
-wird die Grundsatzverfügung im Einvernehmen mit der Eidgenössischen Finanzverwaltung erlassen.123
-4 Die Grundsatzverfügung stützt sich auf ein Vorprojekt mit Kostenschätzung und
+<sup>1</sup> Die Kantone orientieren das BLW auf dessen Verlangen über ihre Vorschriften und ihre Organisation für die Kontrolle des Verbotes der Zweckentfremdung und der Zerstückelung (Art. 102 LwG) sowie der Überwachung des Unterhaltes und der Bewirtschaftung (Art. 103 LwG).
 
-ein Ausführungsprogramm mit dem voraussichtlichen jährlichen Kreditbedarf.
-Art. 28a124
+<sup>2</sup> Sie erstatten dem BLW auf dessen Verlangen Bericht über die Zahl der Kontrollen, deren Ergebnisse und allfällige Anordnungen und Massnahmen.
 
-Vereinbarung
+###### Art. 34[^148] Oberaufsicht
 
-1 Die Vereinbarung zwischen Bund, Kanton und gegebenenfalls Leistungserbringer
+<sup>1</sup> Das BLW übt die Oberaufsicht aus. Es kann Kontrollen vor Ort durchführen.
 
-wird in der Form eines öffentlich-rechtlichen Vertrags abgeschlossen. Sie hat die
-Realisierung eines oder mehrerer Projekte zum Inhalt.125
-1bis Sie hält fest, ob das Projekt die Anforderungen für Investitionshilfen erfüllt.126
-2 Sie regelt insbesondere:
+<sup>2</sup> Stellt das BLW im Rahmen seiner Oberaufsicht nicht bewilligte Zweckentfremdungen oder Zerstückelungen, grobe Vernachlässigungen des Unterhaltes oder der Bewirtschaftung, Verletzungen von Rechtsvorschriften, zu Unrecht gewährte Beiträge oder andere Rückerstattungsgründe fest, so kann es verfügen, dass der Kanton ihm den zu Unrecht gewährten Betrag zurückerstattet.
 
-120
-121
-122
-123
-124
-125
-126
+###### Art. 35 Zweckentfremdung und Zerstückelung
 
-a.
+<sup>1</sup>
 
-die Zielsetzungen des Projekts;
+Als Zweckentfremdung gilt insbesondere:
 
-b.
+- a. die Überbauung oder anderweitige Verwendung von Kulturland oder landwirtschaftlichen Gebäuden zu nichtlandwirtschaftlichen Zwecken;
+- b.[^149] die Aufgabe der landwirtschaftlichen Nutzung unterstützter Gebäude; als solche ist auch die Verminderung der Futterbasis zu verstehen, wenn dadurch die Voraussetzungen für eine Unterstützung nach Artikel 10 nicht mehr erfüllt sind;
+- c. der Verzicht auf den Wiederaufbau oder die Wiederherstellung unterstützter Bauten und Anlagen nach der Zerstörung durch Feuer oder Naturereignisse;
+- d. bei Wasser- und Elektrizitätsversorgungen: die Aufgabe der landwirtschaftlichen Nutzung angeschlossener Gebäude oder der Anschluss nichtlandwirtschaftlicher Gebäude, sofern dieser im für die Beitragsverfügung massgebenden Projekt nicht vorgesehen war.
 
-die Massnahmen zur Erreichung des Gesamtkonzepts;
+<sup>2</sup> Nicht dem Zweckentfremdungsverbot unterliegen Parzellen, welche im Zeitpunkt der Beitragsverfügung nicht landwirtschaftlich genutzt oder im Rahmen des Projekts für eine nichtlandwirtschaftliche Verwendung ausgeschieden wurden.
 
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
-Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4839).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
+<sup>3</sup> Boden, welcher Gegenstand einer Güterzusammenlegung war, darf nicht zerstückelt werden.
 
-23
+<sup>4</sup> Das Verbot der Zweckentfremdung gilt ab der Zusicherung eines Bundesbeitrages, das Zerstückelungsverbot ab dem Erwerb des Eigentums an den neuen Grundstücken.
 
-913.1
+<sup>5</sup> Das Verbot der Zweckentfremdung und die Rückerstattungspflicht enden nach Ablauf der bestimmungsgemässen Verwendungsdauer nach Artikel 37 Absatz 6, jedoch spätestens 20 Jahre nach der Schlusszahlung des Bundes.[^150]
 
-Landwirtschaftliche Strukturverbesserungen
+###### Art. 36 Ausnahmen vom Verbot der Zweckentfremdung <br>und der Zerstückelung
 
-c.127 die beitragsberechtigten Kosten und den Beitragsansatz des Bundes;
-d.
-
-das Controlling;
-
-e.
-
-die Auszahlung der Beiträge;
-
-f.
-
-die Sicherung der unterstützten Werke;
-
-g.
-
-die Auflagen und Bedingungen des Bundes;
-
-h.128 die Publikation im kantonalen Amtsblatt nach Artikel 97 LwG;
-i.
-
-die Vorkehrungen bei Nichterreichung der Zielsetzungen;
-
-j.
-
-die Befristung und Auflösung der Vereinbarung.
-
-2bis Weist die Projektplanung Beitragsleistungen von über 5 Millionen Franken aus,
-
-so wird die Vereinbarung im Einvernehmen mit der Eidgenössischen Finanzverwaltung abgeschlossen.129
-3 Beim Abschluss des Projekts ist zu überprüfen, wie die Zielsetzungen erreicht
-
-wurden und ob Vorkehrungen wegen Nichterreichung zu treffen sind.
-Art. 29
-
-Kontrolle durch das BLW
-
-Das BLW kontrolliert stichprobenweise die Ausführung der Massnahme und die
-Verwendung der ausgerichteten Bundesmittel.
-Art. 30
-
-Auszahlung an den Kanton
-
-1 Der Kanton kann für jedes Projekt, entsprechend dem Baufortschritt, Teilzahlun-
-
-gen verlangen. Der minimale Auszahlungsbetrag pro Teilzahlung beträgt 40 000
-Franken.
-2 Mit Teilzahlungen werden höchstens 80 Prozent des genehmigten Gesamtbeitrages
-ausbezahlt.130
-3 Die
-
-Schlusszahlung erfolgt projektbezogen aufgrund eines Einzelantrages des
-Kantons.
-
-127
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-128 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-129 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-130 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-24
-
-Strukturverbesserungsverordnung
-
-913.1
-
-3. Abschnitt:
-Baubeginn und Anschaffungen sowie Ausführung der Projekte
-Art. 31
-
-Baubeginn und Anschaffungen
-
-1 Mit dem Bau darf erst begonnen und Anschaffungen dürfen erst getätigt werden,
-
-wenn die Investitionshilfe rechtskräftig verfügt oder vereinbart ist und die zuständige kantonale Behörde die entsprechende Bewilligung erteilt hat.131
-2 Die zuständige kantonale Behörde kann einen vorzeitigen Baubeginn oder eine
-
-vorzeitige Anschaffung bewilligen, wenn das Abwarten der Rechtskraft der Verfügung mit schwerwiegenden Nachteilen verbunden wäre. Solche Bewilligungen
-geben jedoch keinen Anspruch auf eine Investitionshilfe.
-3 Für Vorhaben, welche mit einem Investitionskredit über dem Grenzbetrag nach
-
-Artikel 55 Absatz 2 oder mit einem Beitrag unterstützt werden, darf die kantonale
-Behörde die Bewilligung zum vorzeitigen Baubeginn oder für vorzeitige Anschaffungen nur mit Zustimmung des BLW erteilen.132
-4 Bei vorzeitigem Baubeginn oder bei vorzeitigen Anschaffungen ohne vorgängige
-
-schriftliche Bewilligung wird keine Investitionshilfe gewährt.
-Art. 32
-
-Ausführung der Bauprojekte
-
-1 Die Ausführung muss dem für die Investitionshilfe massgebenden Projekt bezie-
-
-hungsweise Raumprogramm entsprechen.
-2 Wesentliche Projektänderungen bedürfen der vorgängigen Genehmigung durch das
-
-BLW. Wesentlich sind Projektänderungen, welche:
-a.
-
-zu Änderungen an den für den Entscheid über die Investitionshilfen massgebenden Grundlagen und Kriterien führen;
-
-b.
-
-Projekte in Inventaren des Bundes betreffen oder welche einer gesetzlichen
-Koordinations- oder Mitwirkungspflicht auf Bundesebene unterliegen.
-
-3 Mehrkosten, die 50 000 Franken überschreiten und mehr als 10 Prozent des geneh-
-
-migten Voranschlages betragen, bedürfen der Genehmigung durch das BLW, sofern
-dafür um einen Beitrag nachgesucht wird.
-
-131
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-132 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-
-25
-
-913.1
-
-Landwirtschaftliche Strukturverbesserungen
-
-4. Abschnitt: Sicherung der Werke
-Art. 33133
-
-Aufsicht
-
-1 Die Kantone orientieren das BLW auf dessen Verlangen über ihre Vorschriften
-
-und ihre Organisation für die Kontrolle des Verbotes der Zweckentfremdung und der
-Zerstückelung (Art. 102 LwG) sowie der Überwachung des Unterhaltes und der
-Bewirtschaftung (Art. 103 LwG).
-2 Sie erstatten dem BLW auf dessen Verlangen Bericht über die Zahl der Kontrollen,
-
-deren Ergebnisse und allfällige Anordnungen und Massnahmen.
-Art. 34134
-
-Oberaufsicht
-
-Das BLW übt die Oberaufsicht aus. Es kann Kontrollen vor Ort durchführen.
-Art. 35
-
-Zweckentfremdung und Zerstückelung
-
-1 Als Zweckentfremdung gilt insbesondere:
-
-a.
-
-die Überbauung oder anderweitige Verwendung von Kulturland oder landwirtschaftlichen Gebäuden zu nichtlandwirtschaftlichen Zwecken;
-
-b.
-
-die Aufgabe der landwirtschaftlichen Nutzung unterstützter Gebäude, als
-solche ist auch die Verminderung der Futterbasis zu verstehen, wenn
-dadurch die Voraussetzungen für eine Unterstützung nach Artikel 3 oder 10
-nicht mehr erfüllt sind;
-
-c.
-
-der Verzicht auf den Wiederaufbau oder die Wiederherstellung unterstützter
-Bauten und Anlagen nach der Zerstörung durch Feuer oder Naturereignisse;
-
-d.
-
-bei Wasser- und Elektrizitätsversorgungen: die Aufgabe der landwirtschaftlichen Nutzung angeschlossener Gebäude oder der Anschluss nichtlandwirtschaftlicher Gebäude, sofern dieser im für die Beitragsverfügung massgebenden Projekt nicht vorgesehen war.
-
-2 Nicht dem Zweckentfremdungsverbot unterliegen Parzellen, welche im Zeitpunkt
-
-der Beitragsverfügung nicht landwirtschaftlich genutzt oder im Rahmen des Projekts
-für eine nichtlandwirtschaftliche Verwendung ausgeschieden wurden.
-3 Boden, welcher Gegenstand einer Güterzusammenlegung war, darf nicht zerstü-
-
-ckelt werden.
-4 Das Verbot der Zweckentfremdung gilt ab der Zusicherung eines Bundesbeitrages,
-
-das Zerstückelungsverbot ab dem Erwerb des Eigentums an den neuen Grundstücken.
-5 Das Verbot der Zweckentfremdung und die Rückerstattungspflicht enden 20 Jahre
-
-nach der Schlusszahlung des Bundes.
-133
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-134 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-
-26
-
-Strukturverbesserungsverordnung
-
-Art. 36
-
-913.1
-
-Ausnahmen vom Verbot der Zweckentfremdung
-und der Zerstückelung
+<sup>1</sup>
 
 Als wichtige Gründe für die Bewilligung von Zweckentfremdungen und Zerstückelungen gelten insbesondere:
-a.
 
-rechtskräftige Einzonungen in Bauzonen, Schutzzonen oder andere nichtlandwirtschaftliche Nutzungszonen;
+- a. rechtskräftige Einzonungen in Bauzonen, Schutzzonen oder andere nichtlandwirtschaftliche Nutzungszonen;
+- b. rechtskräftige Baubewilligungen nach Artikel 24 des Bundesgesetzes vom 22. Juni 1979[^151] über die Raumplanung;
+- c. fehlender landwirtschaftlicher Bedarf für die Wiederherstellung von Bauten und Anlagen, welche durch Feuer oder Naturereignisse zerstört worden sind;
+- d. der Bedarf für Bauten des Bundes, für Bundesbahnen oder für Nationalstrassen;
+- e.[^152] agrarpolitisch erwünschte Produktionsumstellungen, sofern die Schlusszahlung mindestens 10 Jahre zurückliegt;
+- f.[^153] Bewilligung von Ausnahmen nach Artikel 60 Absatz 1 Buchstaben a, c, d und f des Bundesgesetzes vom 4. Oktober 1991[^154] über das bäuerliche Bodenrecht (BGBB).
 
-b.
+<sup>2</sup> Im Verfahren um die Bewilligung von Zerstückelungen nach Absatz 1 Buchstabe f stellt die Behörde nach dieser Verordnung der kantonalen Bewilligungsbehörde nach dem BGBB die Akten zum Erlass einer Verfügung zu. Die Bewilligungsbehörde entscheidet erst, wenn eine rechtskräftige bodenrechtliche Verfügung vorliegt.[^155]
 
-rechtskräftige Baubewilligungen nach Artikel 24 des Bundesgesetzes vom
-22. Juni 1979135 über die Raumplanung;
+###### Art. 37 Rückerstattung von Beiträgen aufgrund von Zweckentfremdungen und Zerstückelungen
 
-c.
+<sup>1</sup> Bewilligt der Kanton eine Zweckentfremdung oder eine Zerstückelung, so entscheidet er gleichzeitig über die Rückerstattung der geleisteten Beiträge.
 
-fehlender landwirtschaftlicher Bedarf für die Wiederherstellung von Bauten
-und Anlagen, welche durch Feuer oder Naturereignisse zerstört worden sind;
+<sup>2</sup> Verfügungen des Kantons über Zweckentfremdungen und Rückerstattungen sind dem BLW nur zu eröffnen, wenn auf eine Rückerstattung ganz oder teilweise verzichtet wird.
 
-d.
+<sup>2bis</sup> Der Kanton kann auf geringfügige Rückerstattungen von weniger als 1000 Franken im Einzelfall sowie auf Rückerstattungen von Beiträgen gemäss Artikel 14 Absatz 3 verzichten.[^156]
 
-der Bedarf für Bauten des Bundes, für Bundesbahnen oder für Nationalstrassen;
+<sup>3</sup> Erteilt der Kanton eine Bewilligung gestützt auf Artikel 36 Buchstabe d, so sind die Beiträge nicht zurückzuerstatten.
 
-e.136 agrarpolitisch erwünschte Produktionsumstellungen, sofern die Schlusszahlung mindestens 10 Jahre zurückliegt.
-Art. 37
+<sup>4</sup> Bei Zweckentfremdungen oder Zerstückelungen ohne Bewilligung des Kantons sind die Beiträge in vollem Umfange zurückzuerstatten.
 
-Rückerstattung von Beiträgen aufgrund von Zweckentfremdungen
-und Zerstückelungen
+<sup>5</sup>
 
-1 Bewilligt der Kanton eine Zweckentfremdung oder eine Zerstückelung, so ent-
+Massgebend für die Höhe der Rückerstattung sind insbesondere:
 
-scheidet er gleichzeitig über die Rückerstattung der geleisteten Beiträge.
-2 Verfügungen des Kantons über Zweckentfremdungen und Rückerstattungen sind
+- a. die zweckentfremdete Fläche;
+- b. das Mass der nichtlandwirtschaftlichen Nutzung; und
+- c. das Verhältnis der tatsächlichen zur bestimmungsgemässen Verwendungsdauer (Art. 29 Abs. 1 des Subventionsgesetzes vom 5. Okt. 1990[^157]).
 
-dem BLW nur zu eröffnen, wenn auf eine Rückerstattung ganz oder teilweise verzichtet wird.
-2bis Der Kanton kann auf geringfügige Rückerstattungen von weniger als 1000 Franken im Einzelfall sowie auf Rückerstattungen von Beiträgen gemäss Artikel 14
-Absatz 3 verzichten.137
-3 Erteilt der Kanton eine Bewilligung gestützt auf Artikel 36 Buchstabe d, so sind
+<sup>6</sup> Die bestimmungsgemässe Verwendungsdauer beträgt:
 
-die Beiträge nicht zurückzuerstatten.
-4 Bei Zweckentfremdungen oder Zerstückelungen ohne Bewilligung des Kantons
+| a. für Bodenverbesserungen | 40 Jahre |
+|---|---|
+| b.[^158] für landwirtschaftliche Gebäude | 20 Jahre |
+| c. für milchwirtschaftliche Verarbeitungsbetriebe und<br>mechanische Anlagen wie Seilbahnen | 20 Jahre |
+| d.[^159] für Einrichtungen, Maschinen und Fahrzeuge | 10 Jahre |
+| e.[^160] für bauliche Massnahmen und Einrichtungen zur <br>Verwirklichung ökologischer Ziele sowie zur Erfüllung <br>der Anforderungen des Heimat- und Landschaftsschutzes | 10 Jahre |
 
-sind die Beiträge in vollem Umfange zurückzuerstatten.
-5 Massgebend für die Höhe der Rückerstattung sind insbesondere:
+###### Art. 38 Unterhalts- und Bewirtschaftungspflicht
 
-a.
+<sup>1</sup> Biodiversitäts- und Landschaftsqualitätsförderflächen, die im Rahmen einer umfassenden gemeinschaftlichen Massnahme ausgeschieden wurden, sind nach den Artikeln 55–64 DZV[^161] zu bewirtschaften.[^162]
 
-die zweckentfremdete Fläche;
+<sup>2</sup> Die Pflege von Biotopen richtet sich nach den für das betreffende Objekt geltenden Schutzbestimmungen. Wo solche fehlen, erlässt der Kanton die nötigen Anordnungen.
 
-b.
+<sup>3</sup> Landwirtschaftliche Nutzflächen, die Teil einer Strukturverbesserung waren, unterliegen der Duldungspflicht nach Artikel 165*b* LwG.[^163]
 
-das Mass der nichtlandwirtschaftlichen Nutzung; und
+<sup>4</sup> Bei andauernder grober Vernachlässigung der Bewirtschaftung oder des Unterhaltes sowie bei unsachgemässer Pflege von Biotopen fordert der Kanton nach erfolgloser Mahnung die Beiträge zurück. Massgebend für die Berechnung sind die zugunsten der nicht bewirtschafteten Flächen oder des mangelhaft unterhaltenen Werkes entrichteten Beiträge.
 
-c.
+###### Art. 39 Rückerstattung aus andern Gründen
 
-das Verhältnis der tatsächlichen zur bestimmungsgemässen Verwendungsdauer (Art. 29 Abs. 1 des Subventionsgesetzes vom 5. Okt. 1990138).
+<sup>1</sup>
 
-135
-136
+Beiträge sind insbesondere auch zurückzuerstatten:
 
-SR 700
-Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-137 Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I
-der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
-138 SR 616.1
+- a. wenn sie den Kantonen aufgrund unwahrer oder täuschender Angaben von Beteiligten oder von amtlichen Organen ausgerichtet wurden;
+- b. wenn Finanzhilfen von Kantonen, Gemeinden oder andern öffentlich-rechtlichen Körperschaften, die bei der Festsetzung der Bundesunterstützung mitbestimmend waren, nachträglich nicht ausgerichtet oder wieder zurückbezahlt wurden;
+- c. bei schwerwiegenden Mängeln der Ausführung oder bei Nichteinhaltung von Bedingungen und Auflagen;
+- d. wenn nachträglich Änderungen vorgenommen werden, die den Voraussetzungen der Bundesunterstützung zuwiderlaufen oder wenn durch irgendwelche Massnahmen der Werk- oder Grundeigentümer die Wirkung der unterstützten Verbesserung wesentlich geschmälert wird;
+- e.[^164] bei gewinnbringender Veräusserung eines Betriebs oder Betriebsteils, der mit einer einzelbetrieblichen Massnahme gefördert wurde;
+- f.[^165] wenn bei Projekten zur regionalen Entwicklung die in der Vereinbarung festgelegte Zusammenarbeit vorzeitig beendet wird.
 
-27
+<sup>1bis</sup> Bei gewinnbringender Veräusserung nach Absatz 1 Buchstabe e entspricht der Gewinn der Differenz zwischen dem Veräusserungs- und dem Anrechnungswert abzüglich Realersatz, Steuern und öffentlich-rechtlicher Abgaben. Das BLW legt die Anrechnungswerte fest.[^166]
 
-913.1
+<sup>2</sup>
 
-Landwirtschaftliche Strukturverbesserungen
+Der zurückzuerstattende Beitrag wird bemessen:
 
-6 Die bestimmungsgemässe Verwendungsdauer beträgt:
+- a. in den Fällen von Absatz 1 Buchstaben a–d nach den Artikeln 28 und 30 des Subventionsgesetzes vom 5. Oktober 1990[^167];
+- b. im Fall von Absatz 1 Buchstabe e nach Artikel 37 Absatz 5;
+- c.[^168] im Fall von Absatz 1 Buchstabe f nach den in der Vereinbarung festgehaltenen Kriterien.
 
-a.
+###### Art. 40 Veranlassung der Rückerstattung
 
-für Bodenverbesserungen
+<sup>1</sup> Rückerstattungen von Beiträgen werden vom Kanton gegenüber den Werk- oder Grundeigentümern verfügt. Bei gemeinschaftlichen Unternehmen haften diese anteilmässig nach Massgabe ihrer Beteiligung.
 
-40 Jahre
+<sup>2</sup> ...[^169]
 
-b.139 für landwirtschaftliche Gebäude
+<sup>3</sup> Der Rückgriff der Werk- oder Grundeigentümer auf Personen, die durch schuldhaftes Verhalten Anlass zur Rückforderung gegeben haben, bleibt vorbehalten.
 
-20 Jahre
+###### Art. 41 Abrechnung über die zurückerstatteten Beiträge
 
-c.
+Die Kantone rechnen mit dem Bund jährlich bis zum 30. April über die im Vorjahr zurückerstatteten Beiträge ab. In ihrer Abrechnung nennen sie:
 
-20 Jahre
+- a. die seinerzeitige Geschäftsnummer des Bundes;
+- b. die Gründe für die Rückerstattung;
+- c. die Berechnung des zurückgeforderten Beitrages.
 
-für milchwirtschaftliche Verarbeitungsbetriebe und
-mechanische Anlagen wie Seilbahnen
+###### Art. 42 Grundbuchanmerkung
 
-d.140 für Einrichtungen, Maschinen und Fahrzeuge
-Art. 38
+<sup>1</sup>
 
-10 Jahre
+Auf eine Grundbuchanmerkung kann verzichtet werden:
 
-Unterhalts- und Bewirtschaftungspflicht
+- a. beim Fehlen eines Grundbuches oder einer genügenden kantonalen Ersatzeinrichtung;
+- b. wenn der Eintrag mit einem unverhältnismässig hohen Aufwand verbunden wäre;
+- c. bei nicht flächengebundenen Bodenverbesserungen (z.B. Wasser- und Elektrizitätsversorgung);
+- d.[^170] bei periodischen Wiederinstandstellungen;
+- e.[^171] für bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer Ziele sowie zur Erfüllung der Anforderungen des Heimat- und Landschaftsschutzes.
 
-1 Biodiversitäts- und Landschaftsqualitätsförderflächen, die im Rahmen einer umfas-
+<sup>2</sup> An die Stelle der Grundbuchanmerkung tritt in den Fällen nach Absatz 1 Buchstaben a–c und e eine Erklärung des Werkeigentümers, worin er sich zur Einhaltung des Zweckentfremdungsverbotes, der Bewirtschaftungs- und Unterhaltspflicht, der Rückerstattungspflicht sowie allfälliger weiterer Bedingungen und Auflagen verpflichtet.[^172]
 
-senden gemeinschaftlichen Massnahme ausgeschieden wurden, sind nach den Artikeln 55–64 DZV141 zu bewirtschaften.142
-2 Die Pflege von Biotopen richtet sich nach den für das betreffende Objekt geltenden
+<sup>3</sup> Der Nachweis der Grundbuchanmerkung oder die Erklärung sind dem BLW spätestens mit dem Gesuch für die Schlusszahlung einzureichen, bei etappenweise subventionierten Unternehmen mit dem ersten Schlusszahlungsgesuch einer Etappe.[^173]
 
-Schutzbestimmungen. Wo solche fehlen, erlässt der Kanton die nötigen Anordnungen.
-3 Landwirtschaftliche
+<sup>4</sup> Der Kanton meldet dem zuständigen Grundbuchamt das Datum, an dem das Verbot der Zweckentfremdung und die Rückerstattungspflicht enden. Das Grundbuchamt trägt dieses Datum in der Anmerkung nach.
 
-Nutzflächen, die Teil einer Strukturverbesserung waren,
-unterliegen der Duldungspflicht nach Artikel 165b LwG.143
+<sup>5</sup> Das Grundbuchamt löscht die Anmerkung des Zweckentfremdungsverbotes und der Rückerstattungspflicht nach deren Ablauf von Amtes wegen.
 
-4 Bei andauernder grober Vernachlässigung der Bewirtschaftung oder des Unterhal-
+<sup>6</sup> Auf Antrag des Belasteten und mit Zustimmung des Kantons kann die Grundbuchanmerkung gelöscht werden auf Flächen, für welche eine Zweckentfremdung oder eine Zerstückelung bewilligt worden ist oder für welche die Beiträge zurückerstattet worden sind.
 
-tes sowie bei unsachgemässer Pflege von Biotopen fordert der Kanton nach erfolgloser Mahnung die Beiträge zurück. Massgebend für die Berechnung sind die zugunsten der nicht bewirtschafteten Flächen oder des mangelhaft unterhaltenen Werkes entrichteten Beiträge.
-Art. 39
+# 3. Kapitel: Investitionskredite
 
-Rückerstattung aus andern Gründen
+## 1. Abschnitt: Investitionskredite für einzelbetriebliche Massnahmen
 
-1 Beiträge sind insbesondere auch zurückzuerstatten:
+###### Art. 43 Starthilfe
 
-139
-140
-141
-142
-143
+<sup>1</sup> Die Starthilfe wird bis zur Vollendung des 35. Altersjahres gewährt.[^174]
 
-28
+<sup>2</sup> Die Starthilfe ist für Massnahmen zu verwenden, die in direktem Zusammenhang mit dem bäuerlichen Betrieb stehen.
 
-a.
+<sup>3</sup> ...[^175]
 
-wenn sie den Kantonen aufgrund unwahrer oder täuschender Angaben von
-Beteiligten oder von amtlichen Organen ausgerichtet wurden;
+<sup>3bis</sup> ...[^176]
 
-b.
+<sup>4</sup> Der Investitionskredit für die Starthilfe beträgt für Betriebe ab einer Betriebsgrösse von 5,0 SAK höchstens 270 000 Franken.[^177]
 
-wenn Finanzhilfen von Kantonen, Gemeinden oder andern öffentlich-rechtlichen Körperschaften, die bei der Festsetzung der Bundesunterstützung mitbestimmend waren, nachträglich nicht ausgerichtet oder wieder zurückbezahlt wurden;
+<sup>5</sup> Das BLW legt die Ansätze für die Starthilfe fest. Es sieht dabei Abstufungen nach Anzahl SAK vor.[^178]
 
-c.
+<sup>6</sup> Im Haupterwerb tätige Fischer, Fischerinnen, Fischzüchter und Fischzüchterinnen erhalten eine einmalige Starthilfe von 110 000 Franken, wenn sie einen Betrieb in Pacht oder Eigentum führen. Sie müssen die Einhaltung der Bestimmungen der Tierschutzverordnung vom 23. April 2008[^179] nachweisen.[^180]
 
-bei schwerwiegenden Mängeln der Ausführung oder bei Nichteinhaltung
-von Bedingungen und Auflagen;
+###### Art. 44[^181] Bauliche Massnahmen
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-SR 910.13
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 1755).
+<sup>1</sup>
 
-Strukturverbesserungsverordnung
+Eigentümer und Eigentümerinnen, die den Betrieb selber bewirtschaften, können Investitionskredite erhalten für:[^182]
 
-d.
+- a. den Neubau, den Umbau und die Sanierung von Ökonomiegebäuden, von Gewächshäusern sowie von landwirtschaftlichen Wohnhäusern;
+- b.[^183] ...
+- c.[^184] den Kauf von Wohn- und Ökonomiegebäuden von Dritten, anstelle einer baulichen Massnahme;
+- d. bauliche Massnahmen und Einrichtungen zur Diversifizierung der Tätigkeit im landwirtschaftlichen und landwirtschaftsnahen Bereich;
+- e.[^185] Massnahmen zur Verbesserung der Produktion von Spezialkulturen und deren Marktanpassung sowie für die Erneuerung von Dauerkulturen, ausgenommen Maschinen und mobile Einrichtungen;
+- f.[^186] bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer Ziele sowie zur Erfüllung der Anforderungen des Heimat- und Landschaftsschutzes.
 
-913.1
+<sup>2</sup>
 
-wenn nachträglich Änderungen vorgenommen werden, die den Voraussetzungen der Bundesunterstützung zuwiderlaufen oder wenn durch irgendwelche Massnahmen der Werk- oder Grundeigentümer die Wirkung der unterstützten Verbesserung wesentlich geschmälert wird;
+Pächter und Pächterinnen erhalten Investitionskredite für:[^187]
 
-e.144 bei gewinnbringender Veräusserung, wobei der Gewinn nach den Artikeln 31 Absatz 1, 32 und 33 des BGBB145 berechnet wird; das BLW legt die
-Anrechnungswerte fest;
-f.146 wenn bei Projekten zur regionalen Entwicklung die in der Vereinbarung
-festgelegte Zusammenarbeit vorzeitig beendet wird.
-2 Der zurückzuerstattende Beitrag wird bemessen:
+- a. die Massnahmen nach Absatz 1, sofern die Voraussetzungen nach Artikel 9 erfüllt sind;
+- b.[^188] den Kauf eines landwirtschaftlichen Gewerbes von Dritten, sofern sie dieses mindestens sechs Jahre selbst bewirtschaftet haben.
 
-a.
+<sup>3</sup>
 
-in den Fällen von Absatz 1 Buchstaben a–d nach den Artikeln 28 und 30 des
-Subventionsgesetzes vom 5. Oktober 1990147;
+Der produzierende Gartenbau erhält Investitionskredite für:
 
-b.
+- a. Gewächshäuser;
+- b. den Neubau, den Umbau und die Sanierung betriebsnotwendiger Produktions- und Lagergebäude;
+- c. den Kauf von Bauten nach den Buchstaben a und b von Dritten, anstelle einer baulichen Massnahme;
+- d. Massnahmen zur Verbesserung der Produktion von Spezialkulturen, ausgenommen Pflanzgut, Maschinen und mobile Einrichtungen.
 
-im Fall von Absatz 1 Buchstabe e nach Artikel 37 Absatz 5;
+###### Art. 45[^189] Fischerei und Fischzucht
 
-c.148 im Fall von Absatz 1 Buchstabe f nach den in der Vereinbarung festgehaltenen Kriterien.
-Art. 40
+<sup>1</sup> Im Haupterwerb tätige Fischer, Fischerinnen, Fischzüchter und Fischzüchterinnen erhalten Investitionskredite für bauliche Massnahmen und Einrichtungen zur tierschutzkonformen Produktion, zur Verarbeitung und zur Vermarktung.
 
-Veranlassung der Rückerstattung
+<sup>2</sup> Die Unterstützung ist auf bauliche Massnahmen und Einrichtungen beschränkt, die dem einheimischen Fischfang und der inländischen Produktion dienen.
 
-1 Rückerstattungen von Beiträgen werden vom Kanton gegenüber den Werk- oder
+###### Art. 45a[^190] Gewerbliche Kleinbetriebe
 
-Grundeigentümern verfügt. Bei gemeinschaftlichen Unternehmen haften diese
-anteilmässig nach Massgabe ihrer Beteiligung.
-2 Stellt das BLW im Rahmen seiner Oberaufsicht nicht bewilligte Zweckentfremdungen oder Zerstückelungen, grobe Vernachlässigungen des Unterhaltes oder
-der Bewirtschaftung oder andere Rückerstattungsgründe fest, so verpflichtet es den
-Kanton, die Rückerstattung zu verfügen. Nötigenfalls verfügt das BLW die Rückerstattung gegenüber dem Kanton.
-3 Der Rückgriff der Werk- oder Grundeigentümer auf Personen, die durch schuld-
+<sup>1</sup> Gewerblichen Kleinbetrieben werden Investitionskredite gewährt für Bauten und Einrichtungen für die Verarbeitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Produkte, sofern sie die Voraussetzungen nach Artikel 10*a* erfüllen.
 
-haftes Verhalten Anlass zur Rückforderung gegeben haben, bleibt vorbehalten.
-Art. 41
+<sup>2</sup> Die Höhe der Investitionskredite beträgt 30–50 Prozent der anrechenbaren Kosten, die nach Abzug allfälliger öffentlicher Beiträge verbleiben.
 
-Abrechnung über die zurückerstatteten Beiträge
+<sup>3</sup> ...[^191]
 
-Die Kantone rechnen mit dem Bund jährlich bis zum 30. April über die im Vorjahr
-zurückerstatteten Beiträge ab. In ihrer Abrechnung nennen sie:
+<sup>4</sup> Die Rückzahlungsfristen richten sich nach Artikel 52.
 
-144
-145
-146
-147
-148
+###### Art. 46[^192] Höhe der Investitionskredite für bauliche Massnahmen
 
-a.
+<sup>1</sup>
 
-die seinerzeitige Geschäftsnummer des Bundes;
+Für bauliche Massnahmen nach Artikel 44 werden die Investitionskredite wie folgt festgelegt:
 
-b.
+- a. für Ökonomie- und Alpgebäude: aufgrund des anrechenbaren Raumprogramms als Pauschale pro Element, Gebäudeteil oder Einheit;
+- b. für Wohnhäuser: als Pauschale für Betriebsleiterwohnung und Altenteil.
 
-die Gründe für die Rückerstattung;
+<sup>2</sup> Die Pauschalen werden vom BLW in einer Verordnung festgelegt.
 
-c.
+<sup>3</sup> Bei Umbauten oder der Weiterverwendung bestehender Bausubstanz werden die Pauschalen angemessen reduziert.
 
-die Berechnung des zurückgeforderten Beitrages.
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-SR 211.412.11
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-SR 616.1
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
+<sup>4</sup> Für Ökonomiegebäude für Schweine und Geflügel, welche die Anforderungen für besonders tierfreundliche Stallhaltungssysteme nach Artikel 74 DZV[^193] erfüllen, kann zur Pauschale ein Zuschlag von 20 Prozent gewährt werden.
 
-29
+<sup>5</sup>
 
-913.1
-Art. 42
+Der Investitionskredit beträgt höchstens 50 Prozent der anrechenbaren Kosten nach Abzug allfälliger öffentlicher Beiträge für:
 
-Landwirtschaftliche Strukturverbesserungen
+- a. Gewächshäuser und Ökonomiegebäude für pflanzenbauliche Produkte und deren Aufbereitung oder Veredelung;
+- b. Massnahmen nach Artikel 44 Absatz 1 Buchstaben e und f, Absatz 2 Buchstabe b und Absatz 3 sowie Artikel 45.
 
-Grundbuchanmerkung
+<sup>6</sup> Bei baulichen Massnahmen und Einrichtungen zur Diversifizierung der Tätigkeit im landwirtschaftlichen und im landwirtschaftsnahen Bereich nach Artikel 44 Absatz 1 Buchstabe d beträgt der Investitionskredit höchstens 50 Prozent der anrechenbaren Kosten nach Abzug allfälliger öffentlicher Beiträge, jedoch höchstens 200 000 Franken. Die Beschränkung von 200 000 Franken gilt nicht für Anlagen zur Produktion von erneuerbarer Energie aus Biomasse.
 
-1 Auf eine Grundbuchanmerkung kann verzichtet werden:
-
-a.
-
-beim Fehlen eines Grundbuches oder einer genügenden kantonalen Ersatzeinrichtung;
-
-b.
-
-wenn der Eintrag mit einem unverhältnismässig hohen Aufwand verbunden
-wäre;
-
-c.
-
-bei nicht flächengebundenen Bodenverbesserungen (z.B. Wasser- und Elektrizitätsversorgung);
-
-d.149 bei periodischen Wiederinstandstellungen.
-2 An die Stelle der Grundbuchanmerkung tritt in den Fällen nach Absatz 1 Buchsta-
-
-ben a–c eine Erklärung des Werkeigentümers, worin er sich zur Einhaltung des
-Zweckentfremdungsverbotes, der Bewirtschaftungs- und Unterhaltspflicht, der
-Rückerstattungspflicht sowie allfälliger weiterer Bedingungen und Auflagen verpflichtet.150
-3 Der Nachweis der Grundbuchanmerkung oder die Erklärung sind dem BLW spä-
-
-testens mit dem Gesuch für die Schlusszahlung einzureichen, bei etappenweise
-subventionierten Unternehmen mit dem ersten Schlusszahlungsgesuch einer Etappe.151
-4 Der Kanton meldet dem zuständigen Grundbuchamt das Datum, an dem das Ver-
-
-bot der Zweckentfremdung und die Rückerstattungspflicht enden. Das Grundbuchamt trägt dieses Datum in der Anmerkung nach.
-5 Das Grundbuchamt löscht die Anmerkung des Zweckentfremdungsverbotes und
-
-der Rückerstattungspflicht nach deren Ablauf von Amtes wegen.
-6 Auf Antrag des Belasteten und mit Zustimmung des Kantons kann die Grund-
-
-buchanmerkung gelöscht werden auf Flächen, für welche eine Zweckentfremdung
-oder eine Zerstückelung bewilligt worden ist oder für welche die Beiträge zurückerstattet worden sind.
-
-3. Kapitel: Investitionskredite
-1. Abschnitt: Investitionskredite für einzelbetriebliche Massnahmen
-Art. 43
-
-Starthilfe
-
-1 Die Starthilfe wird bis zur Vollendung des 35. Altersjahres gewährt.152
-
-149
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-150 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-151 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-152 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-
-30
-
-Strukturverbesserungsverordnung
-
-913.1
-
-2 Die Starthilfe ist für Massnahmen zu verwenden, die in direktem Zusammenhang
-
-mit dem bäuerlichen Betrieb stehen.
-3 …153
-3bis …154
-4 Der Investitionskredit für die Starthilfe beträgt für Betriebe ab einer Betriebsgrösse
-von 5,0 SAK höchstens 270 000 Franken.155
-5 Das BLW legt die Ansätze für die Starthilfe fest. Es sieht dabei Abstufungen nach
-
-Anzahl SAK vor.156
-6 Im Haupterwerb tätige Fischer, Fischerinnen, Fischzüchter und Fischzüchterinnen
-
-erhalten eine einmalige Starthilfe von 110 000 Franken, wenn sie einen Betrieb in
-Pacht oder Eigentum führen. Sie müssen die Einhaltung der Bestimmungen der
-Tierschutzverordnung vom 23. April 2008157 nachweisen.158
-Art. 44159
-
-Bauliche Massnahmen
-
-1 Eigentümer und Eigentümerinnen, die den Betrieb selber bewirtschaften, können
-
-Investitionskredite erhalten für:160
-a.
-
-den Neubau, den Umbau und die Sanierung von Ökonomiegebäuden, von
-Gewächshäusern sowie von landwirtschaftlichen Wohnhäusern;
-
-b.161 …
-c.162 den Kauf von Wohn- und Ökonomiegebäuden von Dritten, anstelle einer
-baulichen Massnahme;
-d.
-
-153
-154
-155
-156
-157
-158
-159
-160
-161
-162
-
-bauliche Massnahmen und Einrichtungen zur Diversifizierung der Tätigkeit
-im landwirtschaftlichen und landwirtschaftsnahen Bereich;
-
-Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Aufgehoben durch
-Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-SR 455.1
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 382). Fassung gemäss Ziff. I
-der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-
-31
-
-913.1
-
-Landwirtschaftliche Strukturverbesserungen
-
-e.163 Massnahmen zur Verbesserung der Produktion von Spezialkulturen und deren Marktanpassung sowie für die Erneuerung von Dauerkulturen, ausgenommen Maschinen und mobile Einrichtungen.
-2 Pächter und Pächterinnen erhalten Investitionskredite für:164
-
-a.
-
-die Massnahmen nach Absatz 1, sofern die Voraussetzungen nach Artikel 9
-erfüllt sind;
-
-b.165 den Kauf eines landwirtschaftlichen Gewerbes von Dritten, sofern sie dieses
-mindestens sechs Jahre selbst bewirtschaftet haben.
-3 Der produzierende Gartenbau erhält Investitionskredite für:
-
-a.
-
-Gewächshäuser;
-
-b.
-
-den Neubau, den Umbau und die Sanierung betriebsnotwendiger Produktions- und Lagergebäude;
-
-c.
-
-den Kauf von Bauten nach den Buchstaben a und b von Dritten, anstelle einer baulichen Massnahme;
-
-d.
-
-Massnahmen zur Verbesserung der Produktion von Spezialkulturen, ausgenommen Pflanzgut, Maschinen und mobile Einrichtungen.
-
-Art. 45166
-
-Fischerei und Fischzucht
-
-1 Im Haupterwerb tätige Fischer, Fischerinnen, Fischzüchter und Fischzüchterinnen
-
-erhalten Investitionskredite für bauliche Massnahmen und Einrichtungen zur tierschutzkonformen Produktion, zur Verarbeitung und zur Vermarktung.
-2 Die Unterstützung ist auf bauliche Massnahmen und Einrichtungen beschränkt, die
-
-dem einheimischen Fischfang und der inländischen Produktion dienen.
-Art. 45a167
-
-Gewerbliche Kleinbetriebe
-
-1 Gewerblichen Kleinbetrieben werden Investitionskredite gewährt für Bauten und
-
-Einrichtungen für die Verarbeitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Produkte, sofern sie die Voraussetzungen nach Artikel 10a erfüllen.
-2 Die Höhe der Investitionskredite beträgt 30–50 Prozent der anrechenbaren Kosten,
-
-die nach Abzug allfälliger öffentlicher Beiträge verbleiben.
-3 Der Investitionskredit je Unternehmen beträgt höchstens 1,5 Millionen Franken.
-4 Die Rückzahlungsfristen richten sich nach Artikel 52.
-163
-164
-165
-166
-167
-
-32
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-
-913.1
-
-Strukturverbesserungsverordnung
-
-Art. 46
-
-Pauschalen für bauliche Massnahmen
-
-1 Für bauliche Massnahmen nach Artikel 44 werden die Investitionskredite wie folgt
-
-festgelegt:
-a.
-
-für Ökonomie- und Alpgebäude: aufgrund eines anrechenbaren Raumprogramms pro Element, Gebäudeteil oder Einheit;
-
-b.
-
-für Wohnhäuser: nach Betriebsleiterwohnung und Altenteil.168
-
-2 Der maximale Investitionskredit bei Neubauten beträgt für:
-
-a.169 Ökonomiegebäude für Raufutter verzehrende Tiere je
-GVE:
-
-Franken
-
-1.
-
-in der Talzone
-
-9 000
-
-2.
-
-in der Hügelzone und in der Bergzone I
-
-6 000
-
-3.
-
-in den Bergzonen II–IV
-
-b.170 Ökonomiegebäude für Schweine und Geflügel je GVE
-
-6 000
-9 000
-
-c.171 …
-d.
-
-Wohnhäuser
-
-200 000.172
-
-3 Verzichtet der Gesuchsteller oder die Gesuchstellerin freiwillig auf Beiträge nach
-Artikel 19 Absatz 2 Buchstabe a, so werden für Ökonomiegebäude die pauschalen
-Ansätze des Talgebietes ausgerichtet.173
-4 Für Ökonomiegebäude nach Absatz 2 Buchstabe b, welche die Anforderungen für
-
-besonders tierfreundliche Stallhaltungssysteme nach Artikel 74 DZV174 erfüllen,
-wird zusätzlich zur Pauschale nach Absatz 2 Buchstabe b ein Zuschlag von 20
-Prozent gewährt.175
-5 Die Abstufungen der Investitionskredite pro Element, Gebäudeteil oder Einheit
-
-werden durch das BLW in einer Verordnung festgesetzt.
-6 Bei Umbauten oder der Weiterverwendung bestehender Bausubstanz werden die
-
-pauschalen Investitionskredite angemessen reduziert.
-
-168
-169
-170
-171
-172
-173
-174
-175
-
-Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4529).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-SR 910.13
-Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4185).
-
-33
-
-913.1
-
-Landwirtschaftliche Strukturverbesserungen
-
-7 Die Pauschale beträgt höchstens 50 Prozent der anrechenbaren Kosten nach Abzug
-
-allfälliger öffentlicher Beiträge für:176
-a.
-
-Gewächshäuser und Ökonomiegebäude für pflanzenbauliche Produkte und
-deren Aufbereitung oder Veredelung;
-
-b.
-
-Massnahmen nach Artikel 44 Absatz 1 Buchstaben d–e, Absatz 2 Buchstabe b und Absatz 3 sowie Artikel 45.177
-
-8 Bei baulichen Massnahmen und Einrichtungen zur Diversifizierung der Tätigkeit
-
-im landwirtschaftlichen und im landwirtschaftsnahen Bereich beträgt die Pauschale
-höchstens 200 000 Franken. Diese Beschränkung gilt nicht für Anlagen zur Produktion von erneuerbarer Energie aus Biomasse.178
-Art. 47179
-
-Minimaler Investitionskredit
+###### Art. 47[^194] Minimaler Investitionskredit
 
 Investitionskredite unter 20 000 Franken werden nicht gewährt.
-Art. 48
 
-Rückzahlungsfristen
+###### Art. 48 Rückzahlungsfristen
 
-1 Die Investitionskredite sind innert folgender Fristen zurückzuzahlen:
+<sup>1</sup>
 
-a.
+Die Investitionskredite sind innert folgender Fristen zurückzuzahlen:
 
-12 Jahre für Starthilfe;
+- a. 12 Jahre für Starthilfe;
+- b.[^195] 20 Jahre für alle übrigen Massnahmen.[^196]
 
-b.
+<sup>1bis</sup> Unabhängig von den Fristen nach Absatz 1 beträgt die minimale jährliche Rückzahlung 4000 Franken.[^197]
 
-18 Jahre für alle übrigen Massnahmen.180
+<sup>2</sup>
 
-1bis Unabhängig von den Fristen nach Absatz 1 beträgt die minimale jährliche Rückzahlung 4000 Franken.181
-2 Der Kanton kann die Rückzahlungen innerhalb der maximalen Fristen nach Ab-
+Der Kanton kann die Rückzahlungen innerhalb der maximalen Fristen nach Absatz 1:[^198]
 
-satz 1:182
+- a. um höchstens zwei Jahre aufschieben;
+- b. für ein Jahr stunden, falls sich die wirtschaftlichen Verhältnisse des Kreditempfängers oder der Kreditempfängerin unverschuldet verschlechtern.[^199]
 
-176
-177
-178
-179
-180
-181
-182
-183
+## 2. Abschnitt: Investitionskredite für gemeinschaftliche Massnahmen
 
-34
+###### Art. 49[^200] Unterstützte Massnahmen
 
-a.
+<sup>1</sup>
 
-um höchstens zwei Jahre aufschieben;
+Mit Investitionskrediten werden unterstützt:
 
-b.
+- a. Bodenverbesserungen nach Artikel 11;
+- b.[^201] gemeinschaftliche Bauten, Einrichtungen, Maschinen und Fahrzeuge, die Produzenten und Produzentinnen in gemeinsamer Selbsthilfe erstellen oder anschaffen, um ihre Betriebe zu rationalisieren oder um die Aufbereitung, Lagerung und Vermarktung in der Region erzeugter Produkte zu erleichtern;
+- c.[^202] der Aufbau von bäuerlichen Selbsthilfeorganisationen im Bereich der marktgerechten Produktion und Betriebsführung oder die Erweiterung von deren Geschäftstätigkeit;
+- d. Anlagen zur Produktion von erneuerbarer Energie aus Biomasse;
+- e. Projekte zur regionalen Entwicklung nach Artikel 11*a*;
+- f.[^203] der Neubau, der Umbau und die Sanierung von Alpgebäuden inklusive Einrichtungen sowie der Kauf derselben von Dritten anstelle des Neubaus.
 
-für ein Jahr stunden, falls sich die wirtschaftlichen Verhältnisse des Kreditempfängers oder der Kreditempfängerin unverschuldet verschlechtern.183
+<sup>2</sup> Der produzierende Gartenbau wird unterstützt für Massnahmen nach Absatz 1 Buchstaben a und d.
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I
-der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
+###### Art. 49a[^204] Bäuerliche Selbsthilfeorganisationen
 
-Strukturverbesserungsverordnung
+Organisationen nach Artikel 49 Absatz 1 Buchstabe c können Investitionskredite erhalten für:
 
-913.1
+- a. die Gründungskosten;
+- b. die Kosten für die Aufnahme einer neuen Geschäftstätigkeit oder die Erweiterung der bestehenden Tätigkeit;
+- c. die Kosten für die Anschaffung von Mobiliar und Hilfsmitteln;
+- d. die Lohnkosten für das erste Jahr der Geschäftstätigkeit im neuen Bereich.
 
-2. Abschnitt: Investitionskredite für gemeinschaftliche Massnahmen
-Art. 49184
+###### Art. 50 Eigenmittel
 
-Unterstützte Massnahmen
+<sup>1</sup> Investitionskredite für gemeinschaftliche Massnahmen werden gewährt, wenn der Gesuchsteller oder die Gesuchstellerin mindestens 15 Prozent der Restkosten (Investitionskosten abzüglich öffentlicher Beiträge) mit eigenen Mitteln finanziert und die Tragbarkeit ausgewiesen ist.[^205]
 
-1 Mit Investitionskrediten werden unterstützt:
+<sup>2</sup> Leistungen Dritter können als Eigenkapital angerechnet werden.
 
-a.
+###### Art. 51[^206] Höhe der Investitionskredite
 
-Bodenverbesserungen nach Artikel 11;
+<sup>1</sup> Die Investitionskredite für gemeinschaftliche Massnahmen betragen 30–50 Prozent der anrechenbaren Kosten, die nach Abzug allfälliger öffentlicher Beiträge verbleiben.[^207]
 
-b.185 gemeinschaftliche Bauten, Einrichtungen, Maschinen und Fahrzeuge, die
-Produzenten und Produzentinnen in gemeinsamer Selbsthilfe erstellen oder
-anschaffen, um ihre Betriebe zu rationalisieren oder um die Aufbereitung,
-Lagerung und Vermarktung in der Region erzeugter Produkte zu erleichtern;
-c.186 der Aufbau von bäuerlichen Selbsthilfeorganisationen im Bereich der marktgerechten Produktion und Betriebsführung oder die Erweiterung von deren
-Geschäftstätigkeit;
-d.
+<sup>2</sup> Bei besonders innovativen Projekten und solchen, die nur schlecht tragbar, aber unbedingt notwendig sind, kann der Ansatz auf bis zu 65 Prozent erhöht werden. Das BLW legt die Voraussetzungen für die erhöhten Ansätze fest.
 
-Anlagen zur Produktion von erneuerbarer Energie aus Biomasse;
+<sup>3</sup> Investitionskredite unter 30 000 Franken werden nicht gewährt.[^208]
 
-e.
+<sup>4</sup> Baukredite nach Artikel 107 Absatz 2 LwG können bis zur Höhe von 75 Prozent der Summe der öffentlichen Beiträge gewährt werden.[^209]
 
-Projekte zur regionalen Entwicklung nach Artikel 11a;
+<sup>5</sup> Die Höhe der Investitionskredite an ein Projekt zur regionalen Entwicklung nach Artikel 11*a* bemisst sich nach den einzelnen Massnahmen des Programms.[^210]
 
-f.187 der Neubau, der Umbau und die Sanierung von Alpgebäuden inklusive Einrichtungen sowie der Kauf derselben von Dritten anstelle des Neubaus.
-2 Der produzierende Gartenbau wird unterstützt für Massnahmen nach Absatz 1
+<sup>6</sup> Der maximale Investitionskredit bei Neubauten beträgt für Alpgebäude je GVE 6000 Franken. Die Abstufungen der Investitionskredite pro Element, Gebäudeteil oder Einheit werden durch das BLW in einer Verordnung festgesetzt.[^211]
 
-Buchstaben a und d.
-Art. 49a188
+<sup>7</sup> Verzichtet der Gesuchsteller oder die Gesuchstellerin freiwillig auf Beiträge für Alpgebäude, so wird der zweifache Ansatz für Investitionskredite ausgerichtet.[^212]
 
-Bäuerliche Selbsthilfeorganisationen
+###### Art. 52 Rückzahlungsfristen
 
-Organisationen nach Artikel 49 Absatz 1 Buchstabe c können Investitionskredite
-erhalten für:
-a.
+<sup>1</sup>
 
-die Gründungskosten;
+Die Investitionskredite sind innert folgender Fristen zurückzuzahlen:[^213]
 
-b.
+- a.[^214] zehn Jahre für Maschinen und Einrichtungen sowie den Aufbau bäuerlicher Selbsthilfeorganisationen;
+- b. 20 Jahre für bauliche Massnahmen;
+- c. drei Jahre für Baukredite;
+- d.[^215] ...
 
-die Kosten für die Aufnahme einer neuen Geschäftstätigkeit oder die Erweiterung der bestehenden Tätigkeit;
+<sup>1bis</sup> Unabhängig von den Fristen nach Absatz 1 Buchstaben a und b beträgt die minimale jährliche Rückzahlung 6000 Franken.[^216]
 
-c.
+<sup>2</sup>
 
-die Kosten für die Anschaffung von Mobiliar und Hilfsmitteln;
+Der Kanton kann die Rückzahlungen innerhalb der Fristen nach Absatz 1 Buchstaben a und b:
 
-d.
+- a. um höchstens zwei Jahre aufschieben;
+- b. für ein Jahr stunden, falls sich die wirtschaftlichen Verhältnisse des Kreditempfängers oder der Kreditempfängerin unverschuldet verschlechtern.[^217]
 
-die Lohnkosten für das erste Jahr der Geschäftstätigkeit im neuen Bereich.
+## 3. Abschnitt: Verfahren
 
-Art. 50
+###### Art. 53 Gesuche, Prüfung und Entscheid
 
-Eigenmittel
+<sup>1</sup> Gesuche um Investitionskredite sind dem Kanton einzureichen.
 
-1 Investitionskredite für gemeinschaftliche Massnahmen werden gewährt, wenn der
+<sup>2</sup> Der Kanton prüft das Gesuch, beurteilt die Zweckmässigkeit der geplanten Massnahmen, entscheidet über das Gesuch und legt im Einzelfall die Bedingungen und Auflagen fest.
 
-Gesuchsteller oder die Gesuchstellerin mindestens 15 Prozent der Restkosten (In184
-185
-186
-187
-188
+<sup>3</sup> Bei Gesuchen bis zum Grenzbetrag übermittelt der Kanton gleichzeitig mit der Eröffnung der Verfügung an den Gesuchsteller oder die Gesuchstellerin dem BLW die sachdienlichen Daten elektronisch. Die kantonale Verfügung muss dem BLW nicht eröffnet werden.[^218]
 
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I
-der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+<sup>4</sup> Bei Gesuchen über dem Grenzbetrag unterbreitet der Kanton seinen Entscheid dem BLW. Er übermittelt die sachdienlichen Daten elektronisch. Er eröffnet dem Gesuchsteller oder der Gesuchstellerin den Entscheid nach der Genehmigung durch das BLW.[^219]
 
-35
+###### Art. 54 Kombinierte Unterstützung[^220]
 
-913.1
+<sup>1</sup> Bei einer kombinierten Unterstützung nach Artikel 22 müssen dem BLW das Beitragsgesuch und das Meldeblatt für den Investitionskredit (Art. 53) gleichzeitig eingereicht werden.[^221]
 
-Landwirtschaftliche Strukturverbesserungen
+<sup>2</sup> Bei einer kombinierten Unterstützung richtet sich das Gesuchsverfahren nach den Artikeln 23–27.
 
-vestitionskosten abzüglich öffentlicher Beiträge) mit eigenen Mitteln finanziert und
-die Tragbarkeit ausgewiesen ist.189
-2 Leistungen Dritter können als Eigenkapital angerechnet werden.
+###### Art. 55 Genehmigungsverfahren
 
-Art. 51190
+<sup>1</sup> Die Genehmigungsfrist von 30 Tagen beginnt am Tag der elektronischen Übermittlung der vollständigen Akten ans BLW.[^222]
 
-Höhe der Investitionskredite
+<sup>2</sup>
 
-1 Die Investitionskredite für gemeinschaftliche Massnahmen betragen 30–50 Prozent
+Der Grenzbetrag beträgt:
 
-der anrechenbaren Kosten, die nach Abzug allfälliger öffentlicher Beiträge verbleiben.191
-2 Bei besonders innovativen Projekten und solchen, die nur schlecht tragbar, aber
+- a. 500 000 Franken bei Investitionskrediten;
+- b. 600 000 Franken bei Baukrediten.[^223]
 
-unbedingt notwendig sind, kann der Ansatz auf bis zu 65 Prozent erhöht werden.
-Das BLW legt die Voraussetzungen für die erhöhten Ansätze fest.
-3 Investitionskredite unter 30 000 Franken werden nicht gewährt.192
-4 Baukredite nach Artikel 107 Absatz 2 LwG können bis zur Höhe von 75 Prozent
+<sup>3</sup> Der Saldo früherer Investitionskredite und Betriebshilfedarlehen ist bei Absatz 2 Buchstabe a zu berücksichtigen.[^224]
 
-der Summe der öffentlichen Beiträge gewährt werden.193
-5 Die Höhe der Investitionskredite an ein Projekt zur regionalen Entwicklung nach
+<sup>4</sup> ...[^225]
 
-Artikel 11a bemisst sich nach den einzelnen Massnahmen des Programms.194
-6 Der maximale Investitionskredit bei Neubauten beträgt für Alpgebäude je GVE
+## 4. Abschnitt: Baubeginn und Anschaffungen sowie Ausführung der Projekte
 
-6000 Franken. Die Abstufungen der Investitionskredite pro Element, Gebäudeteil
-oder Einheit werden durch das BLW in einer Verordnung festgesetzt.195
-7 Verzichtet der Gesuchsteller oder die Gesuchstellerin freiwillig auf Beiträge nach
-Artikel 19 Absatz 2 Buchstabe b, so wird für Alpgebäude der zweifache Ansatz für
-Investitionskredite ausgerichtet.196
+###### Art. 56[^226] Baubeginn und Anschaffungen
 
-Art. 52
+<sup>1</sup> Mit dem Bau darf erst begonnen und Anschaffungen dürfen erst getätigt werden, wenn der Investitionskredit rechtskräftig verfügt ist und die zuständige kantonale Behörde die entsprechende Bewilligung erteilt hat.
 
-Rückzahlungsfristen
+<sup>2</sup> Die zuständige kantonale Behörde kann einen vorzeitigen Baubeginn oder eine vorzeitige Anschaffung bewilligen, wenn das Abwarten der Rechtskraft der Verfügung mit schwerwiegenden Nachteilen verbunden wäre. Solche Bewilligungen geben jedoch keinen Anspruch auf einen Investitionskredit.
 
-1 Die Investitionskredite sind innert folgender Fristen zurückzuzahlen:197
+<sup>3</sup> Bei vorzeitigem Baubeginn oder bei vorzeitigen Anschaffungen ohne vorgängige schriftliche Bewilligung wird kein Investitionskredit gewährt.
 
-189
-190
-191
-192
-193
-194
-195
-196
-197
+###### Art. 57 Ausführung der Bauprojekte
 
-36
+Für die Ausführung der Bauprojekte gilt Artikel 32 Absätze 1 und 2 Buchstabe a sinngemäss.
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
+## 5. Abschnitt: Sicherung, Widerruf und Rückzahlung von Investitionskrediten
 
-Strukturverbesserungsverordnung
+###### Art. 58 Sicherung von Investitionskrediten
 
-913.1
+<sup>1</sup> Investitionskredite sind wenn möglich gegen Realsicherheiten zu gewähren.
 
-a.198 zehn Jahre für Maschinen und Einrichtungen sowie den Aufbau bäuerlicher
-Selbsthilfeorganisationen;
-b.
+<sup>2</sup> Soweit der Kreditnehmer oder die Kreditnehmerin kein bestehendes Grundpfandrecht auf den Kanton übertragen kann, ist der Kanton befugt, zusammen mit dem Entscheid über die Kreditgewährung die Errichtung einer Grundpfandverschreibung oder eines Register-Schuldbriefes zu verfügen. Eine solche Verfügung gilt als Ausweis für das Grundbuchamt zur Eintragung der Grundpfandverschreibung oder des Register-Schuldbriefes im Grundbuch.[^227]
 
-20 Jahre für bauliche Massnahmen;
+<sup>3</sup> Der Kanton kann die jährlichen Rückzahlungen mit den fälligen Leistungen des Bundes an den Kreditnehmer verrechnen.
 
-c.
+###### Art. 59 Widerruf von Investitionskrediten
 
-drei Jahre für Baukredite;
+<sup>1</sup>
 
-d.199 …
-1bis Unabhängig von den Fristen nach Absatz 1 Buchstaben a und b beträgt die
-minimale jährliche Rückzahlung 6000 Franken.200
-2 Der Kanton kann die Rückzahlungen innerhalb der Fristen nach Absatz 1 Buchsta-
+Als wichtige Gründe für den Widerruf eines Investitionskredites gelten insbesondere:
 
-ben a und b:
-a.
+- a. Veräusserung der mit Investitionskrediten gekauften oder erstellten Betriebe und Anlagen;
+- b. Überbauung oder Verwendung von Boden zu anderen als landwirtschaftlichen Zwecken;
+- c. Aufgabe der Selbstbewirtschaftung nach Artikel 9 des BGBB[^228], ausser bei Verpachtung an einen Nachkommen;
+- d. dauernde Verwendung von wesentlichen Betriebsteilen für nichtlandwirtschaftliche Zwecke;
+- e. Nichterfüllung von Bedingungen und Auflagen gemäss Verfügung;
+- f. Verzicht auf den Gebrauch von Einrichtungen und Gegenständen im Sinne von Artikel 107 Absatz 1 Buchstabe b LwG;
+- g. mangelnde Behebung der durch den Kanton festgestellten Vernachlässigung der Bewirtschaftungs- und Unterhaltspflicht innerhalb der eingeräumten Frist;
+- h. Nichtbezahlung einer Tilgungsrate trotz Mahnung innerhalb von sechs Monaten nach der Fälligkeit;
+- i. Gewährung eines Kredites auf Grund irreführender Angaben.
 
-um höchstens zwei Jahre aufschieben;
+<sup>2</sup> Anstelle eines Widerrufs gestützt auf Absatz 1 Buchstabe a oder c kann der Kanton bei einer Verpachtung ausserhalb der Familie oder bei einem Verkauf des Betriebes oder des Unternehmens den Investitionskredit zu gleichen Bedingungen an den Nachfolger oder die Nachfolgerin übertragen, sofern dieser oder diese die Bedingungen nach Artikel 8 Absatz 1 erfüllt, die verlangte Sicherheit gewährleistet und kein Ausschlussgrund nach Artikel 12 vorliegt. Artikel 60 bleibt vorbehalten.[^229]
 
-b.
+###### Art. 60[^230] Gewinnbringende Veräusserung
 
-für ein Jahr stunden, falls sich die wirtschaftlichen Verhältnisse des Kreditempfängers oder der Kreditempfängerin unverschuldet verschlechtern.201
+<sup>1</sup> Wird der Betrieb oder ein unterstützter Betriebsteil gewinnbringend veräussert, so ist der noch nicht zurückbezahlte Teil des Investitionskredites für einzelbetriebliche Massnahmen zurückzuzahlen.
 
-3. Abschnitt: Verfahren
-Art. 53
+<sup>2</sup> Der Gewinn entspricht der Differenz zwischen dem Veräusserungs- und dem Anrechnungswert abzüglich Realersatz, Steuern und öffentlich-rechtlicher Abgaben. Das BLW legt die Anrechnungswerte fest.
 
-Gesuche, Prüfung und Entscheid
+## 6. Abschnitt: Finanzierung und Aufsicht
 
-1 Gesuche um Investitionskredite sind dem Kanton einzureichen.
-2 Der Kanton prüft das Gesuch, beurteilt die Zweckmässigkeit der geplanten Mass-
+###### Art. 61 Verwaltung der Bundesmittel
 
-nahmen, entscheidet über das Gesuch und legt im Einzelfall die Bedingungen und
-Auflagen fest.
-3 Bei
+<sup>1</sup> Das Gesuch des Kantons für Bundesmittel ist nach Massgabe des Bedarfs an das BLW zu richten.
 
-Gesuchen bis zum Grenzbetrag orientiert der Kanton gleichzeitig mit der
-Eröffnung der Verfügung an den Gesuchsteller oder die Gesuchstellerin das BLW
-mittels Meldeblatt. Die kantonale Verfügung eröffnet er dem BLW auf dessen
-Verlangen.202
+<sup>2</sup> Das BLW prüft die Gesuche und überweist die Mittel im Rahmen der bewilligten Kredite an den Kanton.
 
-4 Bei Gesuchen über dem Grenzbetrag unterbreitet der Kanton seinen Entscheid dem
+<sup>2bis</sup>
 
-BLW unter Beilage der sachdienlichen Unterlagen. Die Eröffnung an den Gesuchsteller oder die Gesuchstellerin erfolgt nach der Genehmigung durch das BLW.
+Der Kanton meldet dem BLW bis zum 10. Januar folgende Bestände des vorangehenden Rechnungsjahres per 31. Dezember:
 
-198
-199
-200
-201
-202
+- a. den Gesamtbestand der Bundesmittel;
+- b. die aufgelaufenen Zinsen;
+- c. die liquiden Mittel;
+- d. die Summe der gewährten, jedoch noch nicht ausbezahlten Investitionskredite.[^231]
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
-(AS 2017 6097).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
+<sup>3</sup> Der Kanton verwaltet die vom Bund zur Verfügung gestellten Mittel mit unabhängiger Rechnung und legt dem BLW den Jahresabschluss bis Ende April vor.
 
-37
+<sup>4</sup>
 
-913.1
-Art. 54
+Er meldet dem BLW bis zum 15. Juli folgende Bestände per 30. Juni:
 
-Landwirtschaftliche Strukturverbesserungen
+- a. die liquiden Mittel;
+- b. die Summe der gewährten, jedoch noch nicht ausbezahlten Investitionskredite.[^232]
 
-Kombinierte Unterstützung203
+###### Art. 62 Rückforderung und Neuzuteilung von Bundesmitteln
 
-1 Bei
+<sup>1</sup>
 
-einer kombinierten Unterstützung nach Artikel 22 müssen dem BLW das
-Beitragsgesuch und das Meldeblatt für den Investitionskredit (Art. 53) gleichzeitig
-eingereicht werden.204
+Nach Rücksprache mit dem Kanton kann das BLW nicht benötigte Mittel, welche den Betrag des zweifachen minimalen Kassabestandes während eines Jahres übersteigen, zurückfordern und:[^233]
 
-2 Bei einer kombinierten Unterstützung richtet sich das Gesuchsverfahren nach den
-Artikeln 23–27.
+- a. einem anderen Kanton zuteilen; oder
+- b. bei ausgewiesenem Bedarf in die Betriebshilfe überführen, sofern die entsprechende kantonale Leistung erbracht wird.
 
-Art. 55
+<sup>2</sup> Der minimale Kassabestand beträgt bei einem Fonds-de-roulement von:
 
-Genehmigungsverfahren
+|  | Franken |
+|---|---|
+| a. bis 50 Millionen Franken | 1 Millionen |
+| b. 50–150 Millionen Franken | 2 Millionen |
+| c. über 150 Millionen Franken | 3 Millionen.[^234] |
 
-1 Die Genehmigungsfrist von 30 Tagen beginnt am Tage nach dem Posteingang der
+<sup>3</sup> Werden die Mittel einem anderen Kanton zugeteilt, so beträgt die Kündigungsfrist drei Monate.[^235]
 
-vollständigen Akten beim BLW.
-2 Der Grenzbetrag beträgt:
+###### Art. 62a[^236] Oberaufsicht
 
-a.
+<sup>1</sup> Das BLW übt die Oberaufsicht aus. Es kann Kontrollen vor Ort durchführen.
 
-500 000 Franken bei Investitionskrediten;
+<sup>2</sup> Stellt das BLW im Rahmen seiner Oberaufsicht Verletzungen von Rechtsvorschriften, zu Unrecht gewährte Investitionskredite oder andere Widerrufsgründe fest, so kann es verfügen, dass der Kanton ihm den zu Unrecht gewährten Betrag zurückerstattet.
 
-b.
+# 4. Kapitel: Schlussbestimmungen[^237]
 
-600 000 Franken bei Baukrediten.205
+###### Art. 63 Übergangsbestimmungen
 
-3 Der Saldo früherer Investitionskredite und Betriebshilfedarlehen ist bei Absatz 2
+<sup>1</sup> Bei etappenweise ausgeführten Projekten bleiben die Beitragssätze nach dem bisherigen Recht der Bodenverbesserungs-Verordnung vom 14. Juni 1971[^238] anwendbar, sofern eine Grundsatzverfügung vor dem Inkrafttreten dieser Verordnung erlassen wurde.
 
-Buchstabe a zu berücksichtigen.206
-4 …207
+<sup>2</sup> ...[^239]
 
-4. Abschnitt:
-Baubeginn und Anschaffungen sowie Ausführung der Projekte
-Art. 56
+###### Art. 63a[^240] Übergangsbestimmungen zur Änderung vom 14. November 2007
 
-Baubeginn und Anschaffungen
+Bei Projekten, zu denen die Verfügung vor dem 1. Januar 2008 erlassen oder die Vereinbarung vor dem 1. Januar 2008 abgeschlossen wurde, bleiben die bisherigen Beitragssätze anwendbar.
 
-Für den Baubeginn und die Anschaffung gilt Artikel 31 sinngemäss.
-Art. 57
+###### Art. 63b[^241]
 
-Ausführung der Bauprojekte
-
-Für die Ausführung der Bauprojekte gilt Artikel 32 Absätze 1 und 2 Buchstabe a
-sinngemäss.
-
-203
-204
-205
-206
-207
-
-38
-
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3651).
-Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 3909).
-
-Strukturverbesserungsverordnung
-
-913.1
-
-5. Abschnitt:
-Sicherung, Widerruf und Rückzahlung von Investitionskrediten
-Art. 58
-
-Sicherung von Investitionskrediten
-
-1 Investitionskredite sind wenn möglich gegen Realsicherheiten zu gewähren.
-2 Soweit der Kreditnehmer oder die Kreditnehmerin kein bestehendes Grundpfand-
-
-recht auf den Kanton übertragen kann, ist der Kanton befugt, zusammen mit dem
-Entscheid über die Kreditgewährung die Errichtung einer Grundpfandverschreibung
-zu verfügen. Eine solche Verfügung gilt als Ausweis für das Grundbuchamt zur
-Eintragung der Grundpfandverschreibung im Grundbuch.
-3 Der Kanton kann die jährlichen Rückzahlungen mit den fälligen Leistungen des
-
-Bundes an den Kreditnehmer verrechnen.
-Art. 59
-
-Widerruf von Investitionskrediten
-
-1 Als wichtige Gründe für den Widerruf eines Investitionskredites gelten insbeson-
-
-dere:
-a.
-
-Veräusserung der mit Investitionskrediten gekauften oder erstellten Betriebe
-und Anlagen;
-
-b.
-
-Überbauung oder Verwendung von Boden zu anderen als landwirtschaftlichen Zwecken;
-
-c.
-
-Aufgabe der Selbstbewirtschaftung nach Artikel 9 des BGBB208, ausser bei
-Verpachtung an einen Nachkommen;
-
-d.
-
-dauernde Verwendung von wesentlichen Betriebsteilen für nichtlandwirtschaftliche Zwecke;
-
-e.
-
-Nichterfüllung von Bedingungen und Auflagen gemäss Verfügung;
-
-f.
-
-Verzicht auf den Gebrauch von Einrichtungen und Gegenständen im Sinne
-von Artikel 107 Absatz 1 Buchstabe b LwG;
-
-g.
-
-mangelnde Behebung der durch den Kanton festgestellten Vernachlässigung
-der Bewirtschaftungs- und Unterhaltspflicht innerhalb der eingeräumten
-Frist;
-
-h.
-
-Nichtbezahlung einer Tilgungsrate trotz Mahnung innerhalb von sechs Monaten nach der Fälligkeit;
-
-i.
-
-Gewährung eines Kredites auf Grund irreführender Angaben.
-
-2 Anstelle eines Widerrufs gestützt auf Absatz 1 Buchstabe a oder c kann der Kanton
-
-bei einer Verpachtung ausserhalb der Familie oder bei einem Verkauf des Betriebes
-oder des Unternehmens den Investitionskredit zu gleichen Bedingungen an den
-Nachfolger oder die Nachfolgerin übertragen, sofern dieser oder diese die Bedin-
-
-208
-
-SR 211.412.11
-
-39
-
-913.1
-
-Landwirtschaftliche Strukturverbesserungen
-
-gungen nach Artikel 8 Absatz 1 erfüllt, die verlangte Sicherheit gewährleistet und
-kein Ausschlussgrund nach Artikel 12 vorliegt. Artikel 60 bleibt vorbehalten.209
-Art. 60
-
-Gewinnbringende Veräusserung
-
-1 Bei
-
-gewinnbringender Veräusserung vor Ablauf der ursprünglich vereinbarten
-Rückzahlungsfrist sind Investitionskredite zurückzuzahlen.210
-
-2 Der Gewinn wird nach den Artikeln 31 Absatz 1, 32 und 33 des BGBB211 berech-
-
-net. Das BLW legt die Anrechnungswerte fest.212
-3 …213
-
-6. Abschnitt: Finanzierung und Aufsicht
-Art. 61
-
-Verwaltung der Bundesmittel
-
-1 Das Gesuch des Kantons für Bundesmittel ist nach Massgabe des Bedarfs an das
-
-BLW zu richten.
-2 Das BLW prüft die Gesuche und überweist die Mittel im Rahmen der bewilligten
-
-Kredite an den Kanton.
-2bis Der Kanton meldet dem BLW bis zum 10. Januar folgende Bestände des voran-
-
-gehenden Rechnungsjahres per 31. Dezember:
-a.
-
-den Gesamtbestand der Bundesmittel;
-
-b.
-
-die aufgelaufenen Zinsen;
-
-c.
-
-die liquiden Mittel;
-
-d.
-
-die Summe der gewährten, jedoch noch nicht ausbezahlten Investitionskredite.214
-
-3 Der Kanton verwaltet die vom Bund zur Verfügung gestellten Mittel mit unabhän-
-
-giger Rechnung und legt dem BLW den Jahresabschluss bis Ende April vor.
-4 Er meldet dem BLW bis zum 15. Juli folgende Bestände per 30. Juni:
-
-209
-210
-211
-212
-213
-214
-
-40
-
-Eingefügt durch Ziff. I der V vom 25. Mai 2011 (AS 2011 2385). Fassung gemäss Ziff. I
-der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-SR 211.412.11
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5369).
-Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6187).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss Ziff. I
-der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
-
-913.1
-
-Strukturverbesserungsverordnung
-
-a.
-
-die liquiden Mittel;
-
-b.
-
-die Summe der gewährten, jedoch noch nicht ausbezahlten Investitionskredite.215
-
-Art. 62
-
-Rückforderung und Neuzuteilung von Bundesmitteln
-
-1 Nach Rücksprache mit dem Kanton kann das BLW nicht benötigte Mittel, welche
-
-den Betrag des zweifachen minimalen Kassabestandes während eines Jahres übersteigen, zurückfordern und:216
-a.
-
-einem anderen Kanton zuteilen; oder
-
-b.
-
-bei ausgewiesenem Bedarf in die Betriebshilfe überführen, sofern die entsprechende kantonale Leistung erbracht wird.
-
-2 Der minimale Kassabestand beträgt bei einem Fonds-de-roulement von:
-Franken
-
-a.
-
-bis 50 Millionen Franken
-
-1 Millionen
-
-b.
-
-50–150 Millionen Franken
-
-2 Millionen
-
-c.
-
-über 150 Millionen Franken
-
-3 Millionen.217
-
-3 Werden die Mittel einem anderen Kanton zugeteilt, so beträgt die Kündigungsfrist
-
-drei Monate.218
-
-4. Kapitel: Schlussbestimmungen219
-Art. 63
-
-Übergangsbestimmungen
-
-1 Bei etappenweise ausgeführten Projekten bleiben die Beitragssätze nach dem bis-
-
-herigen Recht der Bodenverbesserungs-Verordnung vom 14. Juni 1971220 anwendbar, sofern eine Grundsatzverfügung vor dem Inkrafttreten dieser Verordnung erlassen wurde.
-2 …221
-215
-216
-217
-218
-219
-220
-
-221
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3909).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2385).
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
-(AS 2000 382).
-[AS 1971 996, 1974 146 Art. 5 Ziff. 13, 1975 1089, 1977 338 Ziff. I 21 2273 Ziff. I 13.1,
-1985 685 Ziff. I 1, 1987 916, 1993 879 Anhang 3 Ziff. 22, 1994 10 Ziff. I 2, 1997 2779
-Ziff. II 60. AS 1999 295 Art. 7 Bst. b]
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5369).
-
-41
-
-913.1
-Art. 63a222
-
-Landwirtschaftliche Strukturverbesserungen
-
-Übergangsbestimmungen zur Änderung vom 14. November 2007
-
-Bei Projekten, zu denen die Verfügung vor dem 1. Januar 2008 erlassen oder die
-Vereinbarung vor dem 1. Januar 2008 abgeschlossen wurde, bleiben die bisherigen
-Beitragssätze anwendbar.
-Art. 63b223
-
-Übergangsbestimmung zur Änderung vom 18. Oktober 2017
-
-Gesuche, die vor dem Inkrafttreten der Änderung vom 18. Oktober 2017 beim
-Kanton eingereicht wurden, werden in Bezug auf die nach Artikel 4 Absatz 5 festgelegten persönlichen Voraussetzungen und auf die Eigenmittel nach Artikel 8a noch
-bis zum 1. Januar 2020 nach bisherigem Recht beurteilt.
-Art. 64
-
-Inkrafttreten
+###### Art. 64 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-222
-
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6187).
-223 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6097).
-
-42
+[^1]: SR 910.1
+[^2]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^3]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^4]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016 (AS 2015 1755).
+[^5]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^6]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^7]: SR 211.412.11
+[^8]: SR 910.91
+[^9]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^10]: SR 412.10
+[^11]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^12]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^13]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^14]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^15]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^16]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^17]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^18]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6097).
+[^19]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^20]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^21]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^22]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^23]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^24]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^25]: Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3651).
+[^26]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^27]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^28]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^29]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3909). Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016 (AS 2015 1755).
+[^30]: Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909). Die Anpassung wurde im ganzen Text vorgenommen.
+[^31]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^32]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^33]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^34]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^35]: Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4839).
+[^36]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^37]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016 (AS 2015 1755).
+[^38]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^39]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^40]: Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4839).
+[^41]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^42]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^43]: Eingefügt durch Ziff. I der V vom 8. Nov. 2006 (AS 2006 4839). Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^44]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^45]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^46]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^47]: SR 910.13
+[^48]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^49]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^50]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^51]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^52]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^53]: SR 910.13
+[^54]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^55]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^56]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^57]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^58]: Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3651).
+[^59]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^60]: SR 451
+[^61]: SR 704
+[^62]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^63]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^64]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^65]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^66]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^67]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^68]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^69]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^70]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^71]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^72]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^73]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^74]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^75]: SR 784.101.1
+[^76]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^77]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^78]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^79]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^80]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^81]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^82]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^83]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^84]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5495).
+[^85]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^86]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^87]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^88]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^89]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^90]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^91]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^92]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^93]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^94]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^95]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^96]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5495).
+[^97]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^98]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4529).
+[^99]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^100]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^101]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^102]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6097). Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^103]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^104]: Eingefügt durch Ziff. I der V vom 8. Nov. 2006 (AS 2006 4839). Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6187).
+[^105]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^106]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^107]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5495).
+[^108]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^109]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^110]: SR 616.1
+[^111]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^112]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^113]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^114]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^115]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^116]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^117]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^118]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^119]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^120]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^121]: SR 814.011
+[^122]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^123]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^124]: Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4839).
+[^125]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016 (AS 2015 1755).
+[^126]: Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3651).
+[^127]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^128]: Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4839).
+[^129]: Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3651).
+[^130]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Aufgehoben durch Ziff. I der V vom 25. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2385).
+[^131]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^132]: Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4839).
+[^133]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6187).
+[^134]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^135]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^136]: Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4839).
+[^137]: Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3651).
+[^138]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^139]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^140]: Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3651).
+[^141]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^142]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^143]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^144]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^145]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^146]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^147]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^148]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^149]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^150]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^151]: SR 700
+[^152]: Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^153]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^154]: SR 211.412.11
+[^155]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^156]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^157]: SR 616.1
+[^158]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^159]: Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^160]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^161]: SR 910.13
+[^162]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^163]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2016 (AS 2015 1755).
+[^164]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^165]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^166]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^167]: SR 616.1
+[^168]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^169]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5495).
+[^170]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^171]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^172]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^173]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^174]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^175]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3909).
+[^176]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3909).
+[^177]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^178]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^179]: SR 455.1
+[^180]: Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 382). Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^181]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^182]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^183]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6097).
+[^184]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^185]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^186]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^187]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^188]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^189]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^190]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^191]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5495).
+[^192]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^193]: SR 910.13
+[^194]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^195]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^196]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^197]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^198]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^199]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^200]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^201]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^202]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^203]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^204]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5369). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^205]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^206]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^207]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^208]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^209]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^210]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^211]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^212]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6097). Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^213]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^214]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5369).
+[^215]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6097).
+[^216]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^217]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^218]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^219]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^220]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^221]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^222]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^223]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^224]: Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3651).
+[^225]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3909).
+[^226]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^227]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^228]: SR 211.412.11
+[^229]: Eingefügt durch Ziff. I der V vom 25. Mai 2011 (AS 2011 2385). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6097).
+[^230]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^231]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6187). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^232]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3909).
+[^233]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^234]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^235]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2385).
+[^236]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5495).
+[^237]: Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000 (AS 2000 382).
+[^238]: [AS 1971 996, 1974 146 Art. 5 Ziff. 13, 1975 1089, 1977 338 Ziff. I 21 2273 Ziff. I 13.1, 1985 685 Ziff. I 1, 1987 916, 1993 879 Anhang 3 Ziff. 22, 1994 10 Ziff. I 2, 1997 2779 Ziff. II 60. AS 1999 295 Art. 7 Bst. b]
+[^239]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5369).
+[^240]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6187).
+[^241]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6097). Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5495).
