@@ -4,335 +4,173 @@ sr: "442.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/290"
 title: "Verordnung des EDI vom 6. Mai 2016 über das Förderungskonzept für Schweizer Preise, Schweizer Grand Prix und Ankäufe"
 lang: "de"
-version: "2016-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/290/20160601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-290-20160601-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/290/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-290-20210101-de-xml-5.xml"
+format: "akn"
 ---
 
 442.123
-Verordnung des EDI
-über das Förderungskonzept 2017–2020
-für Schweizer Preise, Schweizer Grand Prix und Ankäufe
-vom 6. Mai 2016 (Stand am 1. Juni 2016)
+
+Verordnung des EDI <br>über das Förderungskonzept <br>für Schweizer Preise, Schweizer Grand Prix und Ankäufe[^1]
+
+vom 6. Mai 2016 (Stand am 1. Januar 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf Artikel 28 Absatz 1 des Kulturförderungsgesetzes vom
-11. Dezember 20091 (KFG),
+
+gestützt auf Artikel 28 Absatz 1 des Kulturförderungsgesetzes vom <br>11. Dezember 2009[^2] (KFG),
+
 verordnet:
 
-1. Abschnitt: Förderziele
-Art. 1
+# 1. Abschnitt: Förderziele
 
-Ziele der Verleihung von Schweizer Preisen und von Schweizer
-Grand Prix
+###### Art. 1 Ziele der Verleihung von Schweizer Preisen und von Schweizer Grand Prix
 
 Die Verleihung von Schweizer Preisen und von Schweizer Grand Prix hat zum Ziel:
-a.
 
-herausragendes Schweizer Kulturschaffen zu fördern und seine Qualitäten
-zu stärken;
+- a. herausragendes Schweizer Kulturschaffen zu fördern und seine Qualitäten zu stärken;
+- b. die Kulturschaffenden für ihre kulturellen Leistungen, namentlich für ihre Werke, Projekte und Vermittlungstätigkeit, auszuzeichnen;
+- c. einen Promotionseffekt für die ausgezeichneten Kulturschaffenden und ihre kulturellen Leistungen zu erzielen;
+- d. ein breites Publikum für herausragendes Schweizer Kulturschaffen zu sensibilisieren.
 
-b.
-
-die Kulturschaffenden für ihre kulturellen Leistungen, namentlich für ihre
-Werke, Projekte und Vermittlungstätigkeit, auszuzeichnen;
-
-c.
-
-einen Promotionseffekt für die ausgezeichneten Kulturschaffenden und ihre
-kulturellen Leistungen zu erzielen;
-
-d.
-
-ein breites Publikum für herausragendes Schweizer Kulturschaffen zu sensibilisieren.
-
-Art. 2
-
-Ziele der Ankäufe
+###### Art. 2 Ziele der Ankäufe
 
 Der Ankauf von Kunstwerken und Designarbeiten hat zum Ziel:
-a.
 
-herausragendes Schweizer Kulturschaffen zu fördern und seine Qualitäten
-zu stärken;
+- a. herausragendes Schweizer Kulturschaffen zu fördern und seine Qualitäten zu stärken;
+- b. die Entwicklung des Schweizer Kunst- und Designschaffens zu dokumentieren;
+- c. die Ausstattung der Räumlichkeiten im Eigentum des Bundes zu bereichern;
+- d. die Ausstellungstätigkeit von Institutionen Dritter durch Leihgaben zu fördern.
 
-b.
+# 2. Abschnitt: Förderinstrumente
 
-die Entwicklung des Schweizer Kunst- und Designschaffens zu dokumentieren;
+###### Art. 3 Verleihung von Schweizer Preisen und von Schweizer Grand Prix
 
-c.
+<sup>1</sup> Die Schweizer Preise und die Schweizer Grand Prix werden in den Kultursparten bildende Künste (einschliesslich Architektur), Design, Literatur, darstellende Künste und Musik verliehen.[^3]
 
-die Ausstattung der Räumlichkeiten im Eigentum des Bundes zu bereichern;
+<sup>2</sup> Die Schweizer Preise und die Schweizer Grand Prix werden an öffentlichen Anlässen verliehen. Die ausgezeichneten kulturellen Leistungen werden in geeigneter Form der Öffentlichkeit vorgestellt.
 
-d.
+<sup>3</sup> Es besteht kein Anspruch auf einen Schweizer Preis oder einen Schweizer Grand Prix.
 
-die Ausstellungstätigkeit von Institutionen Dritter durch Leihgaben zu fördern.
+###### Art. 4 Tätigung von Ankäufen
 
-AS 2016 1511
-1
-SR 442.1
+<sup>1</sup> Angekauft werden Kunstwerke und Designarbeiten.
 
-1
+<sup>2</sup> Beträgt der Kaufpreis mehr als 100 000 Franken, so kann ein Kunstwerk gemeinsam mit einer Drittinstitution erworben werden. Der Miteigentumsanteil des Bundes beträgt 50 Prozent.
 
-442.123
+<sup>3</sup> Angekaufte Kunstwerke dienen der Ausstattung der Räumlichkeiten des Bundes oder werden Drittinstitutionen als Dauerleihgaben oder für temporäre Ausstellungen ausgeliehen.
 
-Kulturförderung
+<sup>4</sup>
 
-2. Abschnitt: Förderinstrumente
-Art. 3
+Drittinstitutionen müssen für einen gemeinsamen Ankauf oder eine Leihgabe folgende Voraussetzungen erfüllen:
 
-Verleihung von Schweizer Preisen und von Schweizer Grand Prix
+- a. Sie werden zu einem überwiegenden Teil von der öffentlichen Hand finanziert.
+- b. Ihre Sammlung ist von Bedeutung, öffentlich zugänglich und wird nach einem hohen konservatorischen Standard betreut.
+- c. Sie sind Mitglied des Verbandes der Museen der Schweiz.
 
-1 Die Schweizer Preise und die Schweizer Grand Prix werden in den Kultursparten
+<sup>5</sup> Besteht kein Eigenbedarf der Bundeskunstsammlung, so werden Designarbeiten dem Museum für Gestaltung in Zürich, dem mudac in Lausanne oder anderen Drittmuseen als Leihgaben zur Verfügung gestellt. Das Schweizerische Nationalmuseum kann bei Bedarf auf die deponierten Leihgaben zugreifen.
 
-Bildende Künste (einschliesslich Architektur), Design, Literatur, Tanz, Theater und
-Musik verliehen.
-2 Die Schweizer Preise und die Schweizer Grand Prix werden an öffentlichen Anläs-
+# 3. Abschnitt: Fördervoraussetzungen
 
-sen verliehen. Die ausgezeichneten kulturellen Leistungen werden in geeigneter
-Form der Öffentlichkeit vorgestellt.
-3 Es besteht kein Anspruch auf einen Schweizer Preis oder einen Schweizer Grand
+###### Art. 5 Fördervoraussetzungen für die Verleihung der Schweizer Preise
 
-Prix.
-Art. 4
+<sup>1</sup> Für die Schweizer Preise können sich Kulturschaffende mit Schweizer Staatsangehörigkeit und Kulturschaffende mit Wohnsitz oder Sitz in der Schweiz bewerben.
 
-Tätigung von Ankäufen
+<sup>2</sup>
 
-1 Angekauft werden Kunstwerke und Designarbeiten.
-2 Beträgt der Kaufpreis mehr als 100 000 Franken, so kann ein Kunstwerk gemein-
+Das Bundesamt für Kultur (BAK) regelt in der Ausschreibung die Einzelheiten, namentlich:
 
-sam mit einer Drittinstitution erworben werden. Der Miteigentumsanteil des Bundes
-beträgt 50 Prozent.
-3 Angekaufte Kunstwerke dienen der Ausstattung der Räumlichkeiten des Bundes
+- a. die Preiskategorien in den einzelnen Kultursparten;
+- b. die Preissummen;
+- c. die Fristen für die Eingabe der Gesuche;
+- d. das Eingabeformat; und
+- e. die Zustimmung, dass das BAK das Werk nutzen kann für Publikationen, die in direktem Zusammenhang mit dem Schweizer Preis stehen.
 
-oder werden Drittinstitutionen als Dauerleihgaben oder für temporäre Ausstellungen
-ausgeliehen.
-4 Drittinstitutionen
+###### Art. 6 Fördervoraussetzungen für die Verleihung der Schweizer Grand Prix
 
-müssen für einen gemeinsamen Ankauf oder eine Leihgabe
-folgende Voraussetzungen erfüllen:
-a.
+<sup>1</sup> Die Schweizer Grand Prix werden an Kulturschaffende mit Schweizer Staatsangehörigkeit und Kulturschaffende mit Wohnsitz oder Sitz in der Schweiz verliehen.
 
-Sie werden zu einem überwiegenden Teil von der öffentlichen Hand finanziert.
+<sup>2</sup> Wer mit einem Schweizer Grand Prix ausgezeichnet wird, erklärt sich mit der Annahme der Auszeichnung damit einverstanden, dass das BAK Werke für Publikationen nutzen kann, die in direktem Zusammenhang mit dem Schweizer Grand Prix stehen.
 
-b.
+# 4. Abschnitt: Förderkriterien
 
-Ihre Sammlung ist von Bedeutung, öffentlich zugänglich und wird nach einem hohen konservatorischen Standard betreut.
+###### Art. 7 Förderkriterien für die Verleihung der Schweizer Preise
 
-c.
+Die Werke, mit denen sich Kunstschaffende für die Schweizer Preise bewerben, werden nach folgenden Kriterien beurteilt:
 
-Sie sind Mitglied des Verbandes der Museen der Schweiz.
+- a. Qualität;
+- b. Ausstrahlung;
+- c. Aktualität;
+- d. Innovationskraft.
 
-5 Besteht kein Eigenbedarf der Bundeskunstsammlung, so werden Designarbeiten
-
-dem Museum für Gestaltung in Zürich, dem mudac in Lausanne oder anderen Drittmuseen als Leihgaben zur Verfügung gestellt. Das Schweizerische Nationalmuseum
-kann bei Bedarf auf die deponierten Leihgaben zugreifen.
-
-3. Abschnitt: Fördervoraussetzungen
-Art. 5
-
-Fördervoraussetzungen für die Verleihung der Schweizer Preise
-
-1 Für die Schweizer Preise können sich Kulturschaffende mit Schweizer Staatsange-
-
-hörigkeit und Kulturschaffende mit Wohnsitz oder Sitz in der Schweiz bewerben.
-
-2
-
-Förderungskonzept 2017–2020 für Schweizer Preise, Schweizer Grand Prix
-und Ankäufe. V des EDI
-
-442.123
-
-2 Das Bundesamt für Kultur (BAK) regelt in der Ausschreibung die Einzelheiten,
-
-namentlich:
-a.
-
-die Preiskategorien in den einzelnen Kultursparten;
-
-b.
-
-die Preissummen;
-
-c.
-
-die Fristen für die Eingabe der Gesuche;
-
-d.
-
-das Eingabeformat; und
-
-e.
-
-die Zustimmung, dass das BAK das Werk nutzen kann für Publikationen, die
-in direktem Zusammenhang mit dem Schweizer Preis stehen.
-
-Art. 6
-
-Fördervoraussetzungen für die Verleihung der Schweizer Grand Prix
-
-1 Die Schweizer Grand Prix werden an Kulturschaffende mit Schweizer Staatsange-
-
-hörigkeit und Kulturschaffende mit Wohnsitz oder Sitz in der Schweiz verliehen.
-2 Wer mit einem Schweizer Grand Prix ausgezeichnet wird, erklärt sich mit der
-
-Annahme der Auszeichnung damit einverstanden, dass das BAK Werke für Publikationen nutzen kann, die in direktem Zusammenhang mit dem Schweizer Grand Prix
-stehen.
-
-4. Abschnitt: Förderkriterien
-Art. 7
-
-Förderkriterien für die Verleihung der Schweizer Preise
-
-Die Werke, mit denen sich Kunstschaffende für die Schweizer Preise bewerben,
-werden nach folgenden Kriterien beurteilt:
-a.
-
-Qualität;
-
-b.
-
-Ausstrahlung;
-
-c.
-
-Aktualität;
-
-d.
-
-Innovationskraft.
-
-Art. 8
-
-Förderkriterien für die Verleihung der Schweizer Grand Prix
+###### Art. 8 Förderkriterien für die Verleihung der Schweizer Grand Prix
 
 Die Schweizer Grand Prix werden aufgrund folgender Kriterien verliehen:
-a.
 
-Qualität der kulturellen Leistung;
+- a. Qualität der kulturellen Leistung;
+- b. Ausstrahlung der kulturellen Leistung;
+- c. bisherige künstlerische Laufbahn der oder des Kulturschaffenden.
 
-b.
+###### Art. 9 Förderkriterien für Ankäufe
 
-Ausstrahlung der kulturellen Leistung;
+<sup>1</sup>
 
-c.
+Kunstwerke und Designarbeiten werden aufgrund folgender Kriterien angekauft:
 
-bisherige künstlerische Laufbahn der oder des Kulturschaffenden.
+- a. Qualität des Kunstwerkes oder der Designarbeit;
+- b. Stellenwert der oder des Kulturschaffenden;
+- c. Bedarf der Bundeskunstsammlung und Übereinstimmung mit ihrem Sammlungsprofil;
+- d. Bedarf potenzieller Leihnehmerinnen und Leihnehmer.
 
-Art. 9
+<sup>2</sup>
 
-Förderkriterien für Ankäufe
+Für Ankäufe von Kunstwerken zusammen mit Drittinstitution sind folgende zusätzlichen Kriterien massgebend:
 
-1 Kunstwerke und Designarbeiten werden aufgrund folgender Kriterien angekauft:
+- a. herausragende Qualität des Werkes;
+- b. internationale Ausstrahlung der oder des Kunstschaffenden;
+- c. Kohärenz des Werkes in Bezug auf das Sammlungsprofil der Drittinstitution;
+- d. Sichtbarkeit des Werkes für die Öffentlichkeit im Rahmen der Dauerausstellung oder wiederkehrend im Rahmen temporärer Ausstellungen;
+- e. Erwähnung des Miteigentums der Schweizerischen Eidgenossenschaft.
 
-a.
+# 5. Abschnitt: Verfahren und weitere Bestimmungen
 
-Qualität des Kunstwerkes oder der Designarbeit;
+###### Art. 10 Verfahren für die Verleihung von Schweizer Preisen und von Schweizer Grand Prix
 
-3
+<sup>1</sup> Das BAK schreibt die Schweizer Preise für die einzelnen Sparten auf seiner Internetseite aus. Die Ausschreibung wird auch in anderen geeigneten Publikationsorganen veröffentlicht.
 
-442.123
+<sup>2</sup> In der Sparte Musik schlagen vom BAK ernannte Expertinnen und Experten Preisträgerinnen und Preisträger vor, in der Sparte darstellende Künste die zuständige Jury.[^4]
 
-Kulturförderung
+<sup>3</sup> Das BAK verleiht die Schweizer Grand Prix. Es findet keine Ausschreibung statt.
 
-b.
-
-Stellenwert der oder des Kulturschaffenden;
-
-c.
-
-Bedarf der Bundeskunstsammlung und Übereinstimmung mit ihrem Sammlungsprofil;
-
-d.
-
-Bedarf potenzieller Leihnehmerinnen und Leihnehmer.
-
-2 Für Ankäufe von Kunstwerken zusammen mit Drittinstitution sind folgende zu-
-
-sätzlichen Kriterien massgebend:
-a.
-
-herausragende Qualität des Werkes;
-
-b.
-
-internationale Ausstrahlung der oder des Kunstschaffenden;
-
-c.
-
-Kohärenz des Werkes in Bezug auf das Sammlungsprofil der Drittinstitution;
-
-d.
-
-Sichtbarkeit des Werkes für die Öffentlichkeit im Rahmen der Dauerausstellung oder wiederkehrend im Rahmen temporärer Ausstellungen;
-
-e.
-
-Erwähnung des Miteigentums der Schweizerischen Eidgenossenschaft.
-
-5. Abschnitt: Verfahren und weitere Bestimmungen
-Art. 10
-
-Verfahren für die Verleihung von Schweizer Preisen und von
-Schweizer Grand Prix
-
-1 Das BAK schreibt die Schweizer Preise für die einzelnen Sparten auf seiner Inter-
-
-netseite aus. Die Ausschreibung wird auch in anderen geeigneten Publikationsorganen veröffentlicht.
-2 In der Sparte Musik schlagen vom BAK ernannte Expertinnen und Experten Preis-
-
-trägerinnen und Preisträger vor, in der Sparte Theater die zuständige Jury.
-3 Das BAK verleiht die Schweizer Grand Prix. Es findet keine Ausschreibung statt.
-
-Art. 11
-
-Verfahren für Ankäufe
+###### Art. 11 Verfahren für Ankäufe
 
 Das BAK kauft Kunstwerke und Designarbeiten ohne Ausschreibung auf Empfehlung der Eidgenössischen Kunstkommission oder der Eidgenössischen Designkommission an.
-Art. 12
 
-Vorrangregel
+###### Art. 12 Vorrangregel
 
-Beim Entscheid über die Verleihung der Schweizer Preise und Schweizer Grand
-Prix sowie über die Ankäufe werden die einzelnen Förderkriterien gewichtet. Vorrangig berücksichtigt wird, wer die Förderkriterien in einer Gesamtbetrachtung am
-besten erfüllt.
+Beim Entscheid über die Verleihung der Schweizer Preise und Schweizer Grand Prix sowie über die Ankäufe werden die einzelnen Förderkriterien gewichtet. Vorrangig berücksichtigt wird, wer die Förderkriterien in einer Gesamtbetrachtung am besten erfüllt.
 
-4
+# 6. Abschnitt: Schlussbestimmungen
 
-Förderungskonzept 2017–2020 für Schweizer Preise, Schweizer Grand Prix
-und Ankäufe. V des EDI
+###### Art. 13 Aufhebung anderer Erlasse
 
-442.123
+Die Verordnung des EDI vom 25. November 2015[^5] über das Förderungskonzept 2016 für Preise, Auszeichnungen und Ankäufe wird aufgehoben.
 
-6. Abschnitt: Schlussbestimmungen
-Art. 13
+###### Art. 14[^6] Übergangsbestimmung zur Änderung vom 13. November 2020
 
-Aufhebung anderer Erlasse
+Für Ausschreibungen, die bei Inkrafttreten der Änderung vom 13. November 2020 bereits publiziert wurden, gilt das bisherige Recht.
 
-Die Verordnung des EDI vom 25. November 20152 über das Förderungskonzept
-2016 für Preise, Auszeichnungen und Ankäufe wird aufgehoben.
-Art. 14
+###### Art. 15 Inkrafttreten und Geltungsdauer
 
-Übergangsbestimmung
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 2016 in Kraft.
 
-Für Verfahren, die bei Inkrafttreten dieser Verordnung nicht abgeschlossen sind, gilt
-das bisherige Recht.
-Art. 15
+<sup>2</sup> Sie gilt bis zum 31. Dezember 2020.
 
-Inkrafttreten und Geltungsdauer
+<sup>3</sup> Sie gilt ab dem 1. Januar 2021 unbefristet.[^7]
 
-1 Diese Verordnung tritt am 1. Juni 2016 in Kraft.
-2 Sie gilt bis zum 31. Dezember 2020.
-
-2
-
-[AS 2015 5601]
-
-5
-
-442.123
-
-6
-
-Kulturförderung
+[^1]: Fassung gemäss Ziff. I der V des EDI vom 13. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5225).
+[^2]: SR 442.1
+[^3]: Fassung gemäss Ziff. I der V des EDI vom 13. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5225).
+[^4]: Fassung gemäss Ziff. I der V des EDI vom 13. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5225).
+[^5]: [AS 2015 5601]
+[^6]: Fassung gemäss Ziff. I der V des EDI vom 13. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5225).
+[^7]: Eingefügt durch Ziff. I der V des EDI vom 13. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5225).
