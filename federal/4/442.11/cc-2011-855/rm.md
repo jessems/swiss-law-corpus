@@ -2,379 +2,188 @@
 jurisdiction: "CH"
 sr: "442.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/855"
-title: "Verordnung vom 23. November 2011 über die Förderung der Kultur (Kulturförderungsverordnung, KFV)"
+title: "Ordinaziun dals 23 da november 2011 davart la promoziun da la cultura (OPCu)"
+short: "OPCu"
 lang: "rm"
-version: "2013-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20130611/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20130611-rm-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-2011-855-20210101-rm-xml-6.xml"
+format: "akn"
 ---
 
 442.11
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
-Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant
-nagina validitad legala.
 
-Ordinaziun
-davart la promoziun da la cultura
-(OPCu)1
-dals 23 da november 2011 (versiun dal 11. da zercladur 2013)
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+
+Ordinaziun<br>davart la promoziun da la cultura
+
+(OPCu)[^1]
+
+dals 23 da november 2011 (versiun dal 1. da schaner 2021)
 
 Il Cussegl federal svizzer,
-sa basond sin l’artitgel 46 da la Lescha federala dals 11 da december 20092 davart la
-promoziun da la cultura (LPCu),
+
+sa basond sin l’artitgel 46 da la Lescha federala dals 11 da december 2009[^2] davart la promoziun da la cultura (LPCu),
+
 ordinescha:
 
-1. part
+# 1. part Coordinaziun e collavuraziun (art. 5 LPCu)
 
-Coordinaziun e collavuraziun
-(Art. 5 LPCu)
+###### Art. 1
 
-Art. 1
-La collavuraziun tranter la Confederaziun ed ils chantuns, las citads e las vischnancas ha lieu en furma d’in dialog cultural naziunal. Ils detagls dal dialog cultural
-vegnan reglads en ina cunvegna tranter questas communitads. Ils circuls interessads,
-en spezial instituziuns culturalas betg statalas, vegnan integrads en furma adequata
-en il dialog cultural.
+La collavuraziun tranter la Confederaziun ed ils chantuns, las citads e las vischnancas ha lieu en furma d’in dialog cultural naziunal. Ils detagls dal dialog cultural vegnan reglads en ina cunvegna tranter questas communitads. Ils circuls interessads, en spezial instituziuns culturalas betg statalas, vegnan integrads en furma adequata en il dialog cultural.
 
-2. part
+# 2. part Projects accessibels publicamain[^3] (art. 7 LPCu)
 
-Projects accessibels publicamain3
-(Art. 7 LPCu)
-
-Art. 2
-
-...4
+###### Art. 2 ...[^4]
 
 I vegnan sustegnids mo projects che na fan betg dependent l’access al public da l’appartegnientscha ad ina gruppa d’interess speziala.
 
-AS 2011 6143
-1
-La rectificaziun dal 11 da zer. 2013, concerna mo il text franzos (AS 2013 1599).
-2
-SR 442.1
-3
-Versiun tenor la cifra I da l’O dals 7 da nov. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6079).
-4
-Abolì tras la cifra I da l’O dals 7 da nov. 2012, cun effect dapi il 1. da schan. 2013
-(AS 2012 6079).
+# 2a. part Mesiras da promoziun e da sustegn[^5]
 
-1
+###### Art. 2a[^6] Segirezza sociala per persunas che lavuran en il champ cultural (art. 9 LPCu)
 
-442.11
+<sup>1</sup> L’artitgel 9 LPCu po vegnir applitgà per persunas che lavuran en il champ cultural e ch’èn assicuradas tar l’Assicuranza federala per vegls e survivents (AVS).
 
-2a. part
-Art. 2a6
+<sup>2</sup> Per las mesiras tenor l’artitgel 9 LPCu èn responsabels l’Uffizi federal da cultura (UFC) e la fundaziun Pro Helvetia.
 
-Promoziun da la cultura
+<sup>3</sup> La procentuala dals subsidis tenor l’artitgel 9 alinea 1 LPCu importa 12 pertschient da la lavur subvenziunada. Per la calculaziun na vegnan betg resguardadas spaisas e custs cumparegliabels. Sch’i n’è betg pussaivel d’identifitgar las spaisas ed ils custs cumparegliabels entaifer temp util, vala ina deducziun pauschala da 20 pertschient da la prestaziun. Imports sut 50 francs na vegnan betg pajads.
 
-Mesiras da promoziun e da sustegn5
-Segirezza sociala per persunas che lavuran en il champ cultural
-(Art. 9 LPCu)
+<sup>4</sup> Las persunas ch’inoltreschan ina dumonda communitgeschan al UFC ed a la fundaziun Pro Helvetia las infurmaziuns necessarias per transferir ils subsidis il mument ch’ellas inoltreschan lur dumonda ubain il pli tard 60 dis suenter la communicaziun d’ina decisiun positiva davart la finanziaziun. Avant che avair retschavì questas infurmaziuns na vegnan pajads nagins subsidis.
 
-1 L’artitgel 9 LPCu po vegnir applitgà per persunas che lavuran en il champ cultural
+<sup>5</sup> Sch’il UFC na survegn betg questas infurmaziuns fin 5 onns suenter la communicaziun d’ina decisiun davart la finanziaziun, vegnan ils subsidis transferids al fond social da l’associaziun Suisseculture Sociale. Ulteriuras pretensiuns da subsidis dal UFC scadan.
 
-e ch’èn assicuradas tar l’Assicuranza federala per vegls e survivents (AVS).
+###### Art. 3 Mesiras per conservar il patrimoni cultural (art. 10 LPCu)
 
-2 Per las mesiras tenor l’artitgel 9 LPCu èn responsabels l’Uffizi federal da cultura
+<sup>1</sup> Sco raits d’instituziuns independentas valan fusiuns d’instituziuns ordaifer l’administraziun federala che s’engaschan communablamain per la conservaziun, per l’avertura u per l’intermediaziun dal patrimoni cultural.
 
-(UFC) e la fundaziun Pro Helvetia.
+<sup>2</sup> Sco custs da project valan expensas che resultan per in museum u per ina collecziun tras servetschs d’instituziuns independentas che vegnan furnids per mantegnair bains culturals.
 
-3 La procentuala dals subsidis tenor l’alinea 1 da l’artitgel 9 LPCu importa 12
+<sup>3</sup> Sco custs da gestiun valan tut las expensas per il manaschi constant d’in museum, d’ina collecziun u d’ina rait d’instituziuns independentas.
 
-procent da la lavur subvenziunada. Per la calculaziun na vegnan betg resguardadas
-spaisas e custs cumparegliabels. Sch’i n’è betg pussaivel d’identifitgar las spaisas ed
-ils custs cumparegliabels entaifer temp util vala ina deducziun pauschala da 20
-procent da la prestaziun. Imports sut 50 francs na vegnan betg pajads.
+###### Art. 4 Promoziun da la generaziun giuvna (art. 11 LPCu)
 
-4 Las
+Sco generaziun giuvna valan persunas:[^7]
 
-persunas ch’inoltreschan ina dumonda communitgeschan al UFC ed a la
-fundaziun Pro Helvetia las infurmaziuns necessarias per transferir ils subsidis il
-mument ch’ellas inoltreschan lur dumonda ubain il pli tard 60 dis suenter la
-communicaziun d’ina decisiun positiva davart la finanziaziun. Avant d’avair
-retschavì questas infurmaziuns na vegnan pajads nagins subsidis.
+- a. che han – il mument ch’ellas inoltreschan la dumonda da promoziun – terminà lur furmaziun professiunala artistica en la disciplina correspundenta avant maximalmain 5 onns; u
+- b. che han – il mument ch’ellas inoltreschan la dumonda da promoziun – preschentà per l’emprima giada publicamain in’ovra avant maximalmain 5 onns, sch’ellas n’han betg absolvì ina furmaziun professiunala u sch’ellas han absolvì quella en in’autra disciplina artistica.
 
-5 Sche l’UFC na survegn betg questas infurmaziuns fin tschintg onns suenter la
+###### Art. 5 Premis, distincziuns ed acquisiziuns (art. 13 LPCu)
 
-communicaziun d’ina decisiun davart la finanziaziun, vegnan ils subsidis transferids
-al fond social da l’associaziun Suisseculture Sociale. Ulteriuras pretensiuns da
-subsidis da l’UFC scadan.
-Art. 3
+<sup>1</sup> Premis e distincziuns vegnan surdads per lavurs culturalas ch’èn gia vegnidas realisadas.
 
-Mesiras per conservar il patrimoni cultural
-(Art. 10 LPCu)
+<sup>2</sup> Premis vegnan concedids a basa d’ina publicaziun. Els vegnan surdads en furma d’ina summa da daners u d’ina prestaziun en natiralias. La summa da daners vegn pajada a la persuna premiada u ad ina terza persuna che ha prestà in servetsch a favur da la persuna premiada.
 
-1 Sco
+<sup>3</sup> Distincziuns vegnan surdadas tras nominaziun. Ellas vegnan concedidas en furma d’ina summa da daners.
 
-raits d’instituziuns independentas valan fusiuns d’instituziuns ordaifer
-l’administraziun federala che s’engaschan communablamain per la conservaziun, per
-l’avertura u per l’intermediaziun dal patrimoni cultural.
+<sup>4</sup> Las ovras d’art e las lavurs da design acquistadas fan part da la collecziun d’art federala e vegnan tgiradas da quella.
 
-2 Sco custs da project valan expensas che resultan per in museum u per ina collecziun tras servetschs d’instituziuns independentas che vegnan furnids per mantegnair
-bains culturals.
-3 Sco custs da gestiun valan tut las expensas per il manaschi constant d’in museum,
+###### Art. 6 Sustegn d’organisaziuns culturalas (art. 14 LPCu)
 
-d’ina collecziun u d’ina rait d’instituziuns independentas.
-Art. 4
+<sup>1</sup> Sustegnidas vegnan organisaziuns da persunas che lavuran professiunalmain en il champ cultural ed organisaziuns da persunas laicas activas en il champ cultural.
 
-Promoziun da la generaziun giuvna
-(Art. 11 LPCu)
+<sup>2</sup> Sco persunas che lavuran professiunalmain en il champ cultural valan persunas natiralas che finanzieschan cun lur activitad artistica almain la mesadad da lur custs da viver ubain persunas che impundan almain la mesadad dal temp da lavur normal per lur activitad artistica. Gruppaziuns libras da persunas che lavuran professiunalmain en il champ cultural, sco gruppas da saut u furmaziuns da musica, han il medem status sco persunas natiralas.
 
-Sco generaziun giuvna valan persunas sut 35 onns:
+<sup>3</sup> Sco persunas laicas activas en il champ cultural valan persunas che pratitgeschan regularmain in’activitad culturala, ma che n’adempleschan betg las premissas tenor l’alinea 2.
 
-5
-6
+<sup>4</sup> Contribuziuns structuralas da la Confederaziun na vegnan betg concedidas ad ina federaziun tetgala d’organisaziuns culturalas ed a medem temp ad in commember da questa federaziun tetgala.
 
-2
+###### Art. 7 Occurrenzas culturalas e projects (art. 16 LPCu)
 
-Integrà tras la cifra I da l’O dals 7 da nov. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6079).
-Integrà tras la cifra I da l’O dals 7 da nov. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6079).
+<sup>1</sup> Occurrenzas valan sco singularas, sch’ellas han ina concepziun unica.
 
-442.11
+<sup>2</sup> Sco unicas valan er festas da la cultura populara che sa drizzan ad in vast public.
 
-Ordinaziun
+<sup>3</sup> In project vala sco spezialmain innovativ, sch’el cuntegna elements essenzials, novs u progressivs areguard l’intermediaziun d’art, areguard la lavur culturala u areguard il barat cultural.
 
-a.
+###### Art. 8 Promoziun da l’intermediaziun da l’art (art. 19 LPCu)
 
-che han – il mument ch’ellas inoltreschan la dumonda da promoziun – terminà lur furmaziun professiunala artistica en la disciplina correspundenta
-avant maximalmain 5 onns; u
+Sco mesiras da l’intermediaziun da l’art valan mesiras che animeschan il public da s’occupar autonomamain da l’art e che rendan uschia pli enconuschentas las ovras e las preschentaziuns artisticas.
 
-b.
+###### Art. 9 Lavur artistica (art. 20 LPCu)
 
-che han – il mument ch’ellas inoltreschan la dumonda da promoziun – preschentà per l’emprima giada publicamain in’ovra avant maximalmain 5
-onns, sch’ellas n’han betg absolvì ina furmaziun professiunala u sch’ellas
-han absolvì quella en in’autra disciplina artistica.
+<sup>1</sup> Contribuziuns ad ovras permettan la realisaziun d’ovras d’art.
 
-Art. 5
+<sup>2</sup> Contribuziuns a projects promovan la preschentaziun, l’intermediaziun e la derasaziun d’ovras d’art.
 
-Premis, distincziuns ed acquisiziuns
-(Art. 13 LPCu)
+<sup>3</sup> Contribuziuns ad ovras ed a projects pon vegnir surdadas en furma d’incumbensas.
 
-1 Premis e distincziuns vegnan surdads per lavurs culturalas ch’èn gia vegnidas reali-
+# 3. part Cumissiuns extraparlamentaras e giurias
 
-sadas.
-2 Premis vegnan concedids a basa d’ina publicaziun. Els vegnan surdads en furma
+###### Art. 10 Cumissiun federala d’art e Cumissiun federala per design
 
-d’ina summa da daners u d’ina prestaziun en natiralias. La summa da daners vegn
-pajada a la persuna premiada u ad ina terza persuna che ha prestà in servetsch a
-favur da la persuna premiada.
-3 Distincziuns vegnan surdadas tras nominaziun. Ellas vegnan concedidas en furma
+<sup>1</sup> La Cumissiun federala d’art (CFA) è cumpetenta per la surdada da premis e da distincziuns e per acquisiziuns en il sectur da l’art figurativ. Ella cusseglia il UFC davart tut las mesiras da promoziun en il sectur da l’art contemporan e da l’architectura sco er l’Uffizi federal per edifizis e logistica en il sectur da l’art vi d’edifizis.[^8]
 
-d’ina summa da daners.
+<sup>2</sup> La Cumissiun federala per design (CFD) è cumpetenta per la surdada da premis e da distincziuns e per acquisiziuns en il sectur dal design.
 
-4 Las ovras d’art e las lavurs da design acquistadas fan part da la collecziun d’art fe-
+<sup>3</sup> La CFA e la CFD èn cumissiuns extraparlamentaras en il senn da l’artitgel 8*a* alinea 2 da l’Ordinaziun dals 25 da november 1998[^9] davart l’organisaziun da la regenza e da l’administraziun.
 
-derala e vegnan tgiradas da quella.
-Art. 6
+<sup>4</sup> Il Cussegl federal elegia il president ed ils ulteriurs commembers da la CFA e da la CFD.
 
-Sustegn d’organisaziuns culturalas
-(Art. 14 LPCu)
+<sup>5</sup> La perioda d’uffizi dals commembers da la CFA e da la CFD è limitada ad 8 onns.
 
-1 Sustegnidas vegnan organisaziuns da persunas che lavuran professiunalmain en il
+<sup>6</sup> La CFA e la CFD s’organiseschan sezzas.
 
-champ cultural ed organisaziuns da persunas laicas activas en il champ cultural.
-2 Sco persunas che lavuran professiunalmain en il champ cultural valan persunas
+###### Art. 11 Giurias per la litteratura, per il saut, per il teater e per la musica
 
-natiralas che finanzieschan cun lur activitad artistica almain la mesadad da lur custs
-da viver ubain persunas che impundan almain la mesadad dal temp da lavur normal
-per lur activitad artistica. Gruppaziuns libras da persunas che lavuran
-professiunalmain en il champ cultural, sco gruppas da saut u furmaziuns da musica,
-han il medem status sco persunas natiralas.
-3 Sco persunas laicas activas en il champ cultural valan persunas che pratitgeschan
+<sup>1</sup> Per la surdada da premis e da distincziuns en ils secturs da la litteratura, dal saut, dal teater e da la musica engascha il Departament federal da l’intern (DFI) ina giuria per sparta. Questas giurias han il status da gremis da cussegliaziun en il senn da l’artitgel 57 da la Lescha dals 21 da mars 1997[^10] davart l’organisaziun da la regenza e da l’administraziun.
 
-regularmain in’activitad culturala, ma che n’adempleschan betg las premissas tenor
-l’alinea 2.
-4 Contribuziuns structuralas da la Confederaziun na vegnan betg concedidas ad ina
+<sup>2</sup> Il Cussegl federal nominescha il president ed ils ulteriurs commembers da las giurias. El procura per ina represchentanza adequata dals singuls secturs spezials, da las schlattainas e da las regiuns linguisticas.
 
-federaziun tetgala d’organisaziuns culturalas ed a medem temp ad in commember da
-questa federaziun tetgala.
-Art. 7
+<sup>3</sup> Ils commembers da las giurias vegnan tschernids per ina perioda da 2 onns. L’activitad da cussegliaziun è limitada a totalmain 6 onns.
 
-Occurrenzas culturalas e projects
-(Art. 16 LPCu)
+<sup>4</sup> Il DFI po revocar commembers da las giurias per motivs impurtants.
 
-1 Occurrenzas valan sco singularas, sch’ellas han ina concepziun unica.
-2 Sco unicas valan er festas da la cultura populara che sa drizzan ad in vast public.
+<sup>5</sup> Ils commembers da las giurias vegnan indemnisads a basa d’in mandat.
 
-3
+<sup>6</sup> Las giurias s’organiseschan sezzas. Il DFI approvescha ils reglaments da gestiun da las giurias.
 
-442.11
+###### Art. 12 Cumposiziun da las cumissiuns e da las giurias e recusaziun da commembers
 
-Promoziun da la cultura
+<sup>1</sup> Las cumissiuns e las giurias sa cumponan da 7 fin 9 commembers qualifitgads.
 
-3 In project vala sco spezialmain innovativ, sch’el cuntegna elements essenzials,
-novs u progressivs areguard l’intermediaziun d’art, areguard la lavur culturala u areguard il barat cultural.
+<sup>2</sup> Ellas pon nominar ord lur circul giuntas per incumbensas specificas.
 
-Art. 8
+<sup>3</sup> En il cas singul e cun il consentiment dal UFC pon ellas consultar ulteriuras persunas spezialisadas.
 
-Promoziun da l’intermediaziun da l’art
-(Art. 19 LPCu)
+<sup>4</sup> Per la recusaziun da commembers da las cumissiuns e da las giurias sco er da persunas spezialisadas consultadas vala l’artitgel 10 da la Lescha federala dals 20 da december 1968[^11] davart la procedura administrativa confurm al senn.
 
-Sco mesiras da l’intermediaziun da l’art valan mesiras che animeschan il public da
-s’occupar autonomamain da l’art e che rendan uschia pli enconuschentas las ovras e
-las preschentaziuns artisticas.
-Art. 9
+###### Art. 13 Procedura da decisiun
 
-Lavur artistica
-(Art. 20 LPCu)
+<sup>1</sup> Il UFC decida davart l’adempliment da las premissas da promoziun formalas, en spezial l’observaziun dals termins d’inoltraziun u las prescripziuns davart il domicil, senza che las cumissiuns e las giurias fetschian ina proposta.
 
-1 Contribuziuns ad ovras permettan la realisaziun d’ovras d’art.
-2 Contribuziuns a projects promovan la preschentaziun, l’intermediaziun e la derasa-
+<sup>2</sup> Las cumissiuns e las giurias examineschan las premissas da promoziun materialas e fan ina proposta al UFC concernent las singulas mesiras da promoziun tenor ils artitgels 10 ed 11. Ellas protocolleschan lur discussiuns e lur propostas.
 
-ziun d’ovras d’art.
+<sup>3</sup> Las decisiuns dal UFC pon divergiar da las propostas da las cumissiuns e da las giurias. Las decisiuns divergentas ston vegnir motivadas.
 
-3 Contribuziuns ad ovras ed a projects pon vegnir surdadas en furma d’incumbensas.
+<sup>4</sup> Il UFC maina il secretariat da las cumissiuns e da las giurias. In represchentant dal UFC sa participescha senza dretg da votar a las sesidas da las cumissiuns e da las giurias.
 
-3. part
+<sup>5</sup> En cas d’acquisiziuns sa participescha il manader da la collecziun federala d’art cun dretg da votar a las sesidas da las cumissiuns.
 
-Cumissiuns extraparlamentaras e giurias
+# 4. part Disposiziuns finalas
 
-Art. 10
-
-Cumissiun federala d’art e Cumissiun federala per design
-
-1 La Cumissiun federala d’art (CFA) è cumpetenta per la surdada da premis e da di-
-
-stincziuns e per acquisiziuns en il sectur da l’art figurativ. Ella cusseglia l’Uffizi
-federal da cultura (UFC) davart tut las mesiras da promoziun en il sectur da l’art
-contemporan e da l’architectura sco er l’Uffizi federal per edifizis e logistica en il
-sectur da l’art vi d’edifizis.7
-2 La Cumissiun federala per design (CFD) è cumpetenta per la surdada da premis e
-da distincziuns e per acquisiziuns en il sectur dal design.
-3 La CFA e la CFD èn cumissiuns extraparlamentaras en il senn da l’artitgel 8a
-alinea 2 da l’Ordinaziun dals 25 da november 19988 davart l’organisaziun da la
-regenza e da l’administraziun.
-4 Il Cussegl federal elegia il president ed ils ulteriurs commembers da la CFA e da la
-
-CFD.
-
-5 La perioda d’uffizi dals commembers da la CFA e da la CFD è limitada ad 8 onns.
-6 La CFA e la CFD s’organiseschan sezzas.
-
-7
-8
-
-4
-
-Versiun tenor la cifra I da l’O dals 7 da nov. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6079).
-SR 172.010.1
-
-442.11
-
-Ordinaziun
-
-Art. 11
-
-Giurias per la litteratura, per il saut, per il teater e per la musica
-
-1 Per la surdada da premis e da distincziuns en ils secturs da la litteratura, dal saut,
-
-dal teater e da la musica engascha il Departament federal da l’intern (DFI) ina giuria
-per sparta. Questas giurias han il status da gremis da cussegliaziun en il senn da
-l’artitgel 57 da la Lescha dals 21 da mars 19979 davart l’organisaziun da la regenza e
-da l’administraziun.
-2 Il Cussegl federal nominescha il president ed ils ulteriurs commembers da las
-
-giurias. El procura per ina represchentanza adequata dals singuls secturs spezials, da
-las schlattainas e da las regiuns linguisticas.
-3 Ils
-
-commembers da las giurias vegnan tschernids per ina perioda da 2 onns.
-L’activitad da cussegliaziun è limitada a totalmain 6 onns.
-4 Il DFI po revocar commembers da las giurias per motivs impurtants.
-5 Ils commembers da las giurias vegnan indemnisads a basa d’in mandat.
-6 Las giurias s’organiseschan sezzas. Il DFI approvescha ils reglaments da gestiun
-
-da las giurias.
-Art. 12
-
-Cumposiziun da las cumissiuns e da las giurias e recusaziun da
-commembers
-
-1 Las cumissiuns e las giurias sa cumponan da 7 fin 9 commembers qualifitgads.
-2 Ellas pon nominar ord lur circul giuntas per incumbensas specificas.
-3 En il cas singul e cun il consentiment da l’UFC pon ellas consultar ulteriuras per-
-
-sunas spezialisadas.
-
-4 Per la recusaziun da commembers da las cumissiuns e da las giurias sco er da
-persunas spezialisadas consultadas vala l’artitgel 10 da la Lescha federala dals 20 da
-december 196810 davart la procedura administrativa confurm al senn.
-
-Art. 13
-
-Procedura da decisiun
-
-1 L’UFC decida davart l’adempliment da las premissas da promoziun formalas, en
-
-spezial l’observaziun dals termins d’inoltraziun u las prescripziuns davart il domicil,
-senza che las cumissiuns e las giurias fetschian ina proposta.
-2 Las cumissiuns e las giurias examineschan las premissas da promoziun materialas
-
-e fan ina proposta a l’UFC concernent las singulas mesiras da promoziun tenor ils
-artitgels 10 ed 11. Ellas protocolleschan lur discussiuns e lur propostas.
-3 Las decisiuns da l’UFC pon divergiar da las propostas da las cumissiuns e da las
-
-giurias. Las decisiuns divergentas ston vegnir motivadas.
-
-4 L’UFC maina il secretariat da las cumissiuns e da las giurias. In represchentant da
-
-l’UFC sa participescha senza dretg da votar a las sesidas da las cumissiuns e da las
-giurias.
-9
-10
-
-SR 172.010
-SR 172.021
-
-5
-
-442.11
-
-Promoziun da la cultura
-
-5 En cas d’acquisiziuns sa participescha il manader da la collecziun federala d’art
-
-cun dretg da votar a las sesidas da las cumissiuns.
-
-4. part
-
-Disposiziuns finalas
-
-Art. 14
-
-Aboliziun dal dretg vertent
+###### Art. 14 Aboliziun dal dretg vertent
 
 Las suandantas ordinaziuns vegnan abolidas:
-1.
 
-Ordinaziun dals 16 da mars 200111 davart il gudogn dal batter munaida;
+- 1. Ordinaziun dals 16 da mars 2001[^12] davart il gudogn dal batter munaida;
+- 2. Ordinaziun dals 29 da settember 1924[^13] davart la protecziun da l’art tras la Confederaziun;
+- 3. Ordinaziun dals 7 da december 2007[^14] davart la promoziun dal design.
 
-2.
-
-Ordinaziun dals 29 da settember 192412 davart la protecziun da l’art tras la
-Confederaziun;
-
-3.
-
-Ordinaziun dals 7 da december 200713 davart la promoziun dal design.
-
-Art. 15
-
-Entrada en vigur
+###### Art. 15 Entrada en vigur
 
 Questa ordinaziun entra en vigur il 1. da schaner 2012.
 
-11
-12
-13
-
-6
-
-[AS 2001 1026, 2006 4705 cifra II 106]
-[BS 4 200; AS 1971 1164, 1979 219, 1994 1427, 2006 4705 cifra II 32]
-[AS 2007 7043]
+[^1]: La rectificaziun dal 11 da zer. 2013, concerna mo il text franzos ed il text talian (AS 2013 1599).
+[^2]: SR 442.1
+[^3]: Versiun tenor la cifra I da l’O dals 7 da nov. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6079).
+[^4]: Abolì tras la cifra I da l’O dals 7 da nov. 2012, cun effect dapi il 1. da schan. 2013 (AS 2012 6079).
+[^5]: Integrà tras la cifra I da l’O dals 7 da nov. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6079).
+[^6]: Integrà tras la cifra I da l’O dals 7 da nov. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6079).
+[^7]: Versiun tenor la cifra I da l’O dals 25 da nov. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 5429).
+[^8]: Versiun tenor la cifra I da l’O dals 7 da nov. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6079).
+[^9]: SR 172.010.1
+[^10]: SR 172.010
+[^11]: SR 172.021
+[^12]: [AS 2001 1026, 2006 4705 cifra II 106]
+[^13]: [BS 4 200; AS 1971 1164, 1979 219, 1994 1427, 2006 4705 cifra II 32]
+[^14]: [AS 2007 7043]
