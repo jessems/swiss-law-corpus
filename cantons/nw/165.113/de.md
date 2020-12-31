@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.113"
 title: "Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/67829/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/229236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13218"
 format: "pdf"
 ---
@@ -12,29 +12,26 @@ format: "pdf"
 165.113
 Vollzugsverordnung
 zum Personalgesetz betreffend das Lohnsystem und
-die Entlöhnung
-(Entlöhnungsverordnung, EntlV)20
-vom 01. Dezember 19981
+die Entlöhnung *
+(Entlöhnungsverordnung, EntlV)
+vom 1. Dezember 1998 (Stand 1. Januar 2021)
 
-De r Regieru ngsr a t von Nidwal den,
+Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
-von Art. 84 Abs. 2 Ziff. 2-5, 7, 8 des Gesetzes vom 3. Juni 1998 über
-das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)2,
-b e sch li e s st:
-
-I.
-
-ALLGEMEINE BESTIMMUNGEN
-
-§1
+von Art. 84 Abs. 2 Ziff. 2–5, 7, 8 des Gesetzes vom 3. Juni 1998 über
+das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz)1),
+beschliesst:
+1 Allgemeine Bestimmungen
+§ 1
 
 Geltungsbereich
 
-Diese Verordnung gilt im Rahmen der Art. 1-3 des Personalgesetzes für
-alle im öffentlichrechtlichen Arbeitsverhältnis beschäftigten Personen,
-soweit die Spezialgesetzgebung für einzelne Personalkategorien keine
-abweichenden Bestimmungen enthält.
-§2
+Diese Verordnung gilt im Rahmen der Art. 1–3 des Personalgesetzes
+für alle im öffentlichrechtlichen Arbeitsverhältnis beschäftigten Personen, soweit die Spezialgesetzgebung für einzelne Personalkategorien
+keine abweichenden Bestimmungen enthält.
+1
+
+§ 2
 
 Verantwortung der Direktionen, Ämter und Gerichte
 
@@ -48,231 +45,280 @@ Abweichungen von der Lohnsumme sind dem Personalamt unverzüglich zu melden.
 Der Regierungsrat entscheidet über die Aufteilung von Mutationsgewinnen und -verlusten.
 3
 
-Stand: 1. Januar 2012
+1)
+
+NG 165.1
+
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 165.113
-II.
+2 Stellenbewertung und Funktionsstufen
+§ 3*
 
-Entlöhnungsverordnung, EntlV
+Funktionswert
 
-STELLENBEWERTUNG UND FUNKTIONSSTUFEN
-
-§3
-
-Bewertungselemente
-
-Jede Stelle wird unter Berücksichtigung folgender Elemente bewertet:
-1. Ausbildung und Weiterbildung;
-2. praktische Erfahrungen;
-3. Beweglichkeit und Kommunikation, Sprache;
-4. körperliche Beanspruchung;
-5. Umfang und Vielfalt des Aufgabenbereiches;
-6. Bestimmtheit der Aufgabenerledigung;
-7. Schwierigkeitsgrad der Entscheidungssituationen;
-8. Schwierigkeitsgrad der Realisierung;
-9. Ausführungsverantwortung und Fachverantwortung;
+Jede Stelle wird unter Berücksichtigung folgender Kriterien bewertet:
+1.
+Ausbildung und Weiterbildung;
+2.
+notwendige funktionsrelevante Erfahrung;
+3.
+Kommunikationsfähigkeit;
+4.
+körperliche Beanspruchung;
+5.
+Umfang und Vielfalt des Aufgabenbereiches;
+6.
+Bestimmtheit der Aufgabenerledigung;
+7.
+Schwierigkeitsgrad der Entscheidungssituationen;
+8.
+Schwierigkeitsgrad der Tätigkeit;
+9.
+Ausführungsverantwortung und Fachverantwortung;
 10. Führungsverantwortung und Durchsetzung;
 11. Arbeitsbedingungen;
 12. Stresseinflüsse.
 1
 
+Diese Kriterien werden gemäss Anhang 1 gewichtet und mit einer
+Punktzahl bewertet.
 2
 
-Diese Elemente werden gemäss Anhang 1 gewichtet.
-
-§4
-
-Funktionswert
-
-Der Funktionswert einer Stelle ergibt sich aus der Summe der Einzelbewertungen.
-1
-
-Das Personalamt bewertet die Stelle im Einvernehmen mit der jeweiligen Direktion beziehungsweise Gerichtsinstanz. Wird kein Einvernehmen erzielt, entscheidet der Regierungsrat.
-2
-
-§5
-
-Zuordnung
-
-Jede Stelle wird aufgrund des Funktionswertes einem Funktions- und
-Leistungslohnband gemäss Anhang 2 zugeordnet.
-1
-
-Für die Schulleitungen an Gemeindeschulen wird der Funktionswert
-sowie das anzuwendende Funktions- und Leistungslohnband in Anhang
-7 festgelegt.16
-2
-
-III.
-§6
-
-LOHNSYSTEM UND ENTLÖHNUNG
-Funktions- und Leistungslohnband
-
-Das Minimum eines Leistungslohnbandes entspricht dem Funktionslohn, das heisst dem Grundeinkommen der Mitarbeiterinnen und Mitar1
-
-2
-
-Entlöhnungsverordnung, EntlV
-
-165.113
-
-beiter einer Funktionsstufe, unabhängig von Leistung und Erfahrung.
-Der Funktionslohn beträgt 5/8 des höchstmöglichen Lohnes.
-2
-
-Das Leistungslohnband beträgt 3/8 des höchstmöglichen Lohnes.
-
-Das Leistungslohnband zwischen Minimum und Maximum bildet den
-Rahmen für die individuelle leistungsgerechte Lohnentwicklung.
+Der Funktionswert einer Stelle ergibt sich aus der Summe der Bewertung der einzelnen Kriterien.
 3
 
-Innerhalb der Leistungslohnbänder werden die Lohnleitlinien gemäss
-Anhang 3 festgelegt.
+§ 4*
+1
+
+Zuordnung in ein Lohnband
+
+Jede Stelle wird einem Lohnband zugeordnet.
+
+Die Zuordnung ergibt sich aus dem Funktionswert und der Einteilung
+gemäss Anhang 2. Weicht der Funktionswert einer Stelle höchstens vier
+Punkte vom nächsthöheren oder nächsttieferen Lohnband ab, kann eine
+Zuordnung in dieses Lohnband erfolgen, wenn sachliche Gründe dies
+rechtfertigen und die rechtsgleiche Behandlung des Personals sichergestellt ist.
+2
+
+Für die Schulleitungen an Gemeindeschulen richtet sich die Zuordnung nach Anhang 7.
+3
+
+§ 5*
+
+Zuständigkeit
+
+Das Personalamt nimmt im Einvernehmen mit der jeweiligen Direktion
+beziehungsweise Gerichtsinstanz die Stellenbewertung und die Zuordnung der Stelle zum Lohnband vor.
+1
+
+2
+
+2
+
+Wird kein Einvernehmen erzielt, entscheidet der Regierungsrat.
+
+165.113
+3 Lohnsystem und Entlöhnung
+§ 6*
+
+Lohnbänder
+
+Das Lohnsystem umfasst 12 Lohnbänder gemäss Anhang 2; diese bestehen jeweils aus einem Funktions- und Leistungslohnband gemäss
+Art. 29 PersG2).
+1
+
+Der Funktionslohn bildet das Lohnminimum innerhalb des Lohnbandes
+ab (Funktionslohnband); er beträgt 5/8 des höchstmöglichen Lohnes.
+2
+
+Das Leistungslohnband bildet den Rahmen für die individuelle leistungsgerechte Lohnentwicklung; es umfasst 3/8 des höchstmöglichen
+Lohnes.
+3
+
+§ 6a *
+
+Lohnleitlinie
+
+Der Regierungsrat legt innerhalb der Leistungslohnbänder je eine
+Lohnleitlinie fest. Diese gilt für alle Personen, die dem Personalgesetz 3)
+unterstehen.
+1
+
+Die Lohnleitlinien steigen degressiv bis zu 75 Prozent der Differenz
+zwischen dem Lohnmaximum und dem Lohnminimum an.
+2
+
+Sie dienen als Berechnungsgrundlage für die Festlegung der jährlichen individuellen Lohnanpassungsvorschläge.
+3
+
+Aus den Lohnleitlinien lassen sich keine direkten Lohnansprüche für
+Mitarbeiterinnen und Mitarbeiter ableiten.
 4
 
-§7
+Mitarbeiterinnen und Mitarbeiter können die massgebende Lohnleitlinie
+beim Personalamt oder bei der vorgesetzten Person einsehen.
+5
+
+§ 7
 
 Lohnvergleiche
 
 Das Personalamt orientiert den Regierungsrat über die Ergebnisse der
 periodischen, systematischen Lohnvergleiche mit dem Arbeitsmarkt. Sie
 werden anonym dargestellt und können von Mitarbeiterinnen und Mitarbeitern sowie den Personalverbänden eingesehen werden.
-§8
-
-Personalgespräch
-
-Das Personalamt erarbeitet Grundlagen für das Personalgespräch
-und sorgt für eine einheitliche Durchführung der Leistungsbeurteilung.
 1
 
-Das Personalgespräch mit der Leistungsbeurteilung ist jährlich bis
-spätestens am 30. September zu führen.
-2
+§ 8
 
-§9
+Personalgespräche *
 
-Gesamtbeurteilung
-
-Vor dem Personalgespräch mit der Mitarbeiterin oder dem Mitarbeiter
-bespricht die vorgesetzte Person ihre Gesamtbeurteilung im Hinblick auf
-die Lohngerechtigkeit mit der indirekt vorgesetzten Person.
-§ 10
-
-Berechnung der Lohnerhöhungsbeträge für die Ämter19
-
-Für die Festlegung der individuellen Lohnerhöhungen wird je Direktion ein Gesamtbetrag zur Verfügung gestellt.
+Das Personalamt erarbeitet Grundlagen für das Personalgespräch und
+sorgt für eine einheitliche Durchführung der Leistungsbeurteilung.
 1
 
-Das Personalamt berechnet diesen Gesamtbetrag auf der Basis der
-aktuellen Löhne der einzelnen Mitarbeiterinnen und Mitarbeiter mittels
-Lohnentwicklungsindex.
-2
+2)
+3)
 
-Der Lohnentwicklungsindex wird aufgrund der Position im Leistungslohnband gemäss der Lohnentwicklungsmatrix in Anhang 4 und einem
-die Lohnleitlinie berücksichtigenden Berechnungsfaktor berechnet.
-3
-
-Stand: 1. Januar 2012
+NG 165.1
+NG 165.1
 
 3
 
 165.113
-§ 11
-
-Entlöhnungsverordnung, EntlV
-
-Lohnfestsetzung19
-
-Die Vorgesetzten bestimmen die individuellen Lohnerhöhungen unter
-Berücksichtigung der Gesamtbeurteilung.
-1
-
-Sie sind an den ihnen zur Verfügung gestellten Gesamtbetrag für die
-individuellen Lohnerhöhungen gebunden.
+Die zuständigen Stellen gemäss dem Anhang zur Vollzugsverordnung
+zum Personalgesetz (Personalverordnung, PersV) 4) führen das Personalgespräch mit der Leistungsbeurteilung bis spätestens am 30. November durch. *
 2
 
+Bei Neuanstellungen ist spätestens nach drei Monaten ein Personalgespräch durchzuführen. *
 3
 
-Die Monatslöhne werden auf zehn Franken gerundet.
+§ 9*
 
-§ 12
+Lohnanpassungsvorschläge
 
-Mitteilungen19
+Das Personalamt berechnet jährlich für alle Mitarbeiterinnen und Mitarbeiter individuelle Lohnanpassungsvorschläge für das kommende Kalenderjahr.
+1
 
-Die direkten Vorgesetzten teilen den Mitarbeiterinnen und Mitarbeitern die individuellen Lohnerhöhungen persönlich mit.
+Diese individuellen Lohnanpassungsvorschläge berechnen sich gestützt auf:
+1.
+die für die individuellen Lohnanpassungen insgesamt zur Verfügung stehenden Mittel;
+2.
+die Position des individuellen Lohnes im Verhältnis zur Lohnleitlinie; und
+3.
+die Steigung der Lohnleitlinie im Alter der jeweiligen Mitarbeiterin
+oder des jeweiligen Mitarbeiters.
+2
+
+Das Personalamt stellt jeder Organisationseinheit einen Gesamtbetrag
+für die individuelle Lohnanpassung zur Verfügung. Der Gesamtbetrag
+ergibt sich aus der Summe der Lohnanpassungsvorschläge gemäss
+Abs. 1 der betreffenden Organisationseinheit.
+3
+
+§ 10 *
+
+Lohnfestsetzung
+
+Die gemäss dem Anhang zur Personalverordnung 5) zuständigen Stellen setzen im Rahmen der ihnen zur Verfügung gestellten Mittel die individuellen Lohnanpassungen für ihre Mitarbeiterinnen und Mitarbeiter
+fest.
+1
+
+Bei der Lohnfestsetzung sind die Leistungsbeurteilung und die Kriterien gemäss § 9 Abs. 2 Ziff. 2 und 3 zu berücksichtigen.
+2
+
+Bei der erstmaligen Lohnfestsetzung sind anstelle der Gesamtbeurteilung gemäss Abs. 2 insbesondere die für die Stelle nutzbare Berufserfahrung, externe Marktfaktoren und die Lohngerechtigkeit innerhalb der
+Organisationseinheit zu berücksichtigen.
+3
+
+4)
+5)
+
+4
+
+NG 165.111
+NG 165.111
+
+165.113
+§ 11 *
+
+Lohngerechtigkeit
+
+Die vorgesetzte Person bespricht die individuellen Lohnanpassungen
+für die Mitarbeiterinnen und Mitarbeiter im Hinblick auf die Lohngerechtigkeit mit der ihr vorgesetzten Person.
+1
+
+§ 12 *
+
+Mitteilungen
+
+Die direkten Vorgesetzten teilen den Mitarbeiterinnen und Mitarbeitern
+die individuellen Lohnerhöhungen persönlich mit.
 1
 
 Die Lohnlisten werden von den direkten Vorgesetzten unterzeichnet
 und dem Personalamt zugestellt. Sie gelten als Belege für die Lohnauszahlungen.
 2
 
-§ 13
+§ 13 *
+1
 
 Auszahlung des Lohnes
 
-Der Jahreslohn wird in der Regel anteilsweise monatlich ausbezahlt; der
-13. Monatslohn wird zusammen mit dem Novemberlohn ausbezahlt.
+Der Jahreslohn wird in 13 gleichen Teilen ausbezahlt.
 
-IV.
+Die Lohnauszahlung erfolgt monatlich; der 13. Monatslohn wird zusammen mit dem Novemberlohn ausbezahlt.
+2
 
-ZULAGEN
-
-A.
-
-Sozialzulagen
-
+4 Zulagen
+4.1 Sozialzulagen
 § 14
 
 Geburtszulage
 
-Bei der Geburt eines Kindes wird den Mitarbeiterinnen und Mitarbeitern eine Geburtszulage entrichtet. Sie beträgt Fr. 500.-.15
+Bei der Geburt eines Kindes wird den Mitarbeiterinnen und Mitarbeitern eine Geburtszulage entrichtet. Sie beträgt Fr. 500.–. *
 1
 
-Die Arbeitgeberin oder der Arbeitgeber entrichtet je Geburt eine Geburtszulage. Haben beide Elternteile Anspruch auf dieselbe Geburtszulage, wird sie anteilsmässig entrichtet.15
+Die Arbeitgeberin oder der Arbeitgeber entrichtet je Geburt eine Geburtszulage. Haben beide Elternteile Anspruch auf dieselbe Geburtszulage, wird sie anteilsmässig entrichtet. *
 2
 
 Die Auszahlung der Geburtszulage erfolgt nach eingegangener Meldung der Geburt eines Kindes mit der nächstfolgenden Lohnzahlung.
 3
 
-§ 15
-
-Familienzulage17
-
-Mitarbeiterinnen und Mitarbeiter, die gestützt auf das Bundesgesetz
-vom 24. März 2006 über die Familienzulagen (FamZG)18 sowie das Einführungsgesetz vom 25. Juni 2008 zum Bundesgesetz über die Familien1
-
-4
-
-Entlöhnungsverordnung, EntlV
+5
 
 165.113
+§ 15 *
 
-zulagen (kFamZG)4 eine Kinder- oder Ausbildungszulage erhalten, haben
-Anspruch auf eine Familienzulage im Betrage Fr. 100.- je Monat.
-Erhält eine Mitarbeiterin oder ein Mitarbeiter aufgrund der Anspruchskonkurrenz gemäss Art. 7 FamZG18 keine Kinder- oder Ausbildungszulage, wird die Familienzulage trotzdem ausbezahlt.
+Familienzulage
+
+Mitarbeiterinnen und Mitarbeiter, die gestützt auf das Bundesgesetz
+vom 24. März 2006 über die Familienzulagen (FamZG) 6) sowie das Einführungsgesetz vom 25. Juni 2008 zum Bundesgesetz über die Familienzulagen (kFamZG)7) eine Kinder- oder Ausbildungszulage erhalten,
+haben Anspruch auf eine Familienzulage im Betrage Fr. 100.– je Monat.
+1
+
+Erhält eine Mitarbeiterin oder ein Mitarbeiter aufgrund der Anspruchskonkurrenz gemäss Art. 7 FamZG8) keine Kinder- oder Ausbildungszulage, wird die Familienzulage trotzdem ausbezahlt.
 2
 
 Die Familienzulage wird entsprechend dem Beschäftigungsrad anteilsmässig ausbezahlt.
 3
 
-Je Familie wird höchstens eine Zulage entrichtet. Haben mehrere
-Personen Anspruch auf dieselbe Familienzulage, wird sie anteilsmässig
+Je Familie wird höchstens eine Zulage entrichtet. Haben mehrere Personen Anspruch auf dieselbe Familienzulage, wird sie anteilsmässig
 entrichtet.
 4
 
-§ 16
+§ 16 *
 
-Kinder- und Ausbildungszulagen17
+Kinder- und Ausbildungszulagen
 
 Für die Kinder- und Ausbildungszulagen finden die Bestimmungen des
-Bundesgesetzes über die Familienzulagen18 sowie des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen4 Anwendung.
-B.
+Bundesgesetzes über die Familienzulagen 9) sowie des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen10) Anwendung.
+1
 
-Anerkennungsprämien
-
+4.2 Anerkennungsprämien
 § 17
 
 Grundsatz
@@ -281,7 +327,8 @@ Anerkennungsprämien werden für ausserordentliche Leistungen in
 Form von materiellen oder nichtmateriellen Belohnungen entrichtet.
 1
 
-Sie stehen den Mitarbeiterinnen und Mitarbeitern in den verschiedenen Formen gemäss Anhang 5 zur Auswahl.
+Sie stehen den Mitarbeiterinnen und Mitarbeitern in den verschiedenen
+Formen gemäss Anhang 5 zur Auswahl.
 2
 
 3
@@ -296,6 +343,20 @@ Der Regierungsrat beziehungsweise das Obergericht verteilt die vom
 Landrat bewilligten Mittel für Anerkennungsprämien.
 1
 
+SR 836.2
+NG 762.1
+8)
+SR 836.2
+9)
+SR 836.2
+10)
+NG 762.1
+6)
+7)
+
+6
+
+165.113
 Über die Gewährung und die Höhe entscheidet die vorgesetzte Person. Das Personalamt ist schriftlich zu orientieren.
 2
 
@@ -303,25 +364,20 @@ Die Höhe der Anerkennungsprämie richtet sich nach der Bedeutung
 der erbrachten Leistung.
 3
 
-Stand: 1. Januar 2012
-
-5
-
-165.113
-C.
+4.3 Treueprämien
 § 19
 
-Entlöhnungsverordnung, EntlV
-
-Treueprämien
 Grundsatz
 
 Mitarbeiterinnen und Mitarbeitern wird ab dem erfüllten 10. Anstellungsjahr unter Vorbehalt von § 35 alle fünf Jahre eine Treueprämie wie
 folgt ausgerichtet:
-1. 10. beziehungsweise 15. Anstellungsjahr: ¼ des individuellen Monatslohnes ohne Sozial- und andere Zulagen;
-2. 20. Anstellungsjahr: ½ des individuellen Monatslohnes ohne Sozialund andere Zulagen;
-3. ab 25. Anstellungsjahr: 1 individueller Monatslohn ohne Sozial- und
-andere Zulagen.
+1.
+10. beziehungsweise 15. Anstellungsjahr: ¼ des individuellen Monatslohnes ohne Sozial- und andere Zulagen;
+2.
+20. Anstellungsjahr: ½ des individuellen Monatslohnes ohne
+Sozial- und andere Zulagen;
+3.
+ab 25. Anstellungsjahr: 1 individueller Monatslohn ohne Sozialund andere Zulagen.
 1
 
 Scheiden Mitarbeiterinnen oder Mitarbeiter wegen Invalidität, Pensionierung oder Tod aus dem Arbeitsverhältnis aus, ist ihnen oder ihren
@@ -340,32 +396,31 @@ Treueprämien gelangen entsprechend dem durchschnittlichen Beschäftigungsgrad d
 Sie werden am Ende jenes Monats ausbezahlt, in welchem das entsprechende Anstellungsjahr erfüllt wird.
 2
 
-Treueprämien können ganz oder teilweise in Form von Ferien bezogen werden, sofern dies aus betrieblichen Gründen möglich ist. Ein
-Zwanzigstel eines Monatslohnes wird einem Ferientag gleichgestellt.
+Treueprämien können ganz oder teilweise in Form von Ferien bezogen
+werden, sofern dies aus betrieblichen Gründen möglich ist. Ein Zwanzigstel eines Monatslohnes wird einem Ferientag gleichgestellt.
 3
 
-D.
+7
 
-Inkonvenienzzulagen
-
+165.113
+4.4 Inkonvenienzzulagen
 § 21
 
 Grundsatz
 
 Inkonvenienzzulagen werden entrichtet für:
-1. Nacht- und Ruhetagsarbeit gemäss § 23 der Arbeitszeitverordnung5;
-2. Bereitschaftsdienst, gemäss § 24 der Arbeitszeitverordnung;
-3. Präsenzdienst gemäss § 25 der Arbeitszeitverordnung;
-4. Auslagen gemäss Anhang 6.
-
-6
-
-Entlöhnungsverordnung, EntlV
+1.
+Nacht- und Ruhetagsarbeit gemäss § 23 der Arbeitszeitverordnung11);
+2.
+Bereitschaftsdienst, gemäss § 24 der Arbeitszeitverordnung;
+3.
+Präsenzdienst gemäss § 25 der Arbeitszeitverordnung;
+4.
+Auslagen gemäss Anhang 6.
+1
 
 § 22
 1
-
-165.113
 
 Festlegung
 
@@ -376,46 +431,50 @@ Pauschalbeträgen festgelegt werden.
 2
 
 § 23
+1
 
 Ansätze
 
 Die Ansätze der Inkonvenienzzulagen richten sich nach Anhang 6.
-E.
 
-Überzeitentschädigung
-
+4.5 Überzeitentschädigung
 § 24
 
 Auszahlung von Überzeit
 
-Von der vorgesetzten Person angeordnete Überzeit gemäss Art. 25 des
-Personalgesetzes wird je Stunde mit 1/2000 des Jahreslohnes ohne
-Sozial- und andere Zulagen entschädigt.
-F.
+Von der vorgesetzten Person angeordnete Überzeit gemäss Art. 25
+des Personalgesetzes wird je Stunde mit 1/2'000 des Jahreslohnes
+ohne Sozial- und andere Zulagen entschädigt.
+1
 
-Zusätzliche Entschädigungen
+4.6 Zusätzliche Entschädigungen
+§ 25 *
 
-§ 25
-
-Für Sitzungen15
+Für Sitzungen
 1. als Mitarbeiterin oder Mitarbeiter
 
-Für Mitarbeiterinnen und Mitarbeiter, die in Ausübung ihrer Funktion
-an Behörden-, Kommissions- oder Ausschusssitzungen teilnehmen
-müssen, gilt die entsprechende Zeit als Arbeitszeit.
+Für Mitarbeiterinnen und Mitarbeiter, die in Ausübung ihrer Funktion an
+Behörden , Kommissions- oder Ausschusssitzungen teilnehmen müssen, gilt die entsprechende Zeit als Arbeitszeit.
 1
 
 2
 
 Es besteht kein Anspruch auf Sitzungsgelder.
 
-§ 26
+11)
 
-2. als Behördenmitglied19
+8
+
+NG 165.112
+
+165.113
+§ 26 *
+
+2. als Behördenmitglied
 
 Mitarbeiterinnen und Mitarbeiter, die einer auf Amtsdauer gewählten
 kantonalen oder kommunalen Behörde oder Kommission angehören
-und als solche an Sitzungen teilnehmen, haben Anspruch auf die Entschädigung gemäss Entschädigungsgesetz6.
+und als solche an Sitzungen teilnehmen, haben Anspruch auf die Entschädigung gemäss Entschädigungsgesetz12).
 1
 
 Sie dürfen für ihre nebenamtliche Behördentätigkeit, die sie während
@@ -431,45 +490,53 @@ oder Ferien bezogen werden.
 
 Art. 49 des Personalgesetzes bleibt vorbehalten.
 
-Stand: 1. Januar 2012
-
-7
-
-165.113
 § 27
-
-Entlöhnungsverordnung, EntlV
 
 Berufliche Inanspruchnahme
 
 Mitarbeiterinnen und Mitarbeiter beziehen für berufliche Inanspruchnahme:
-1.13 innerhalb des Kantons Fr. 22.-, wenn auswärts das Mittagessen
+1. * innerhalb des Kantons Fr. 22.–, wenn auswärts das Mittagessen
 eingenommen werden muss;
-2. ausserhalb des Kantons:
-a) eine Spesenentschädigung von Fr. 10.- je Halbtag;
-b) eine Spesenentschädigung von Fr. 30.- je auswärts eingenommene Hauptmahlzeit, wenn diese nicht von der Arbeitgeberin beziehungsweise vom Arbeitgeber oder Dritten übernommen wird;
-c) eine Entschädigung von Fr. 100.-, sofern auswärts übernachtet werden muss und die Kosten nicht von der Arbeitgeberin
-beziehungsweise vom Arbeitgeber oder Dritten übernommen
-werden; kostet die Übernachtung mit dem Frühstück mehr,
-können die tatsächlichen Kosten in Rechnung gestellt werden.
+2.
+ausserhalb des Kantons:
+a)
+eine Spesenentschädigung von Fr. 10.– je Halbtag;
+b)
+eine Spesenentschädigung von Fr. 30.– je auswärts eingenommene Hauptmahlzeit, wenn diese nicht von der Arbeitgeberin beziehungsweise vom Arbeitgeber oder Dritten
+übernommen wird;
+c)
+eine Entschädigung von Fr. 100.–, sofern auswärts übernachtet werden muss und die Kosten nicht von der Arbeitgeberin beziehungsweise vom Arbeitgeber oder Dritten
+übernommen werden; kostet die Übernachtung mit dem
+Frühstück mehr, können die tatsächlichen Kosten in Rechnung gestellt werden.
+1
+
 § 28
 
 Reiseentschädigung
 
 Mitarbeiterinnen und Mitarbeiter beziehen bei beruflicher Inanspruchnahme ausserhalb ihres Arbeitsortes:
-1. bei Benützung der öffentlichen Verkehrsmittel die Fahrkarte zweiter
-Klasse;
-2. bei Benützung von Privatfahrzeugen je Fahrkilometer:
-a) Auto Fr. -.70
-Mit dieser Entschädigung sind auch Parkplatzgebühren abgegolten.
-b) Motorrad Fr. -.25
+1.
+bei Benützung der öffentlichen Verkehrsmittel die Fahrkarte zweiter Klasse;
+2.
+bei Benützung von Privatfahrzeugen je Fahrkilometer:
+a)
+Auto: Fr. –.70 (Mit dieser Entschädigung sind auch Parkplatzgebühren abgegolten.)
 1
 
-Für die Benützung von Privatfahrzeugen ausserhalb des Kantons
-wird die Entschädigung gemäss Abs. 1 Ziff. 2 bis höchstens 20 Fahrkilometer ab Kantonsgrenze entrichtet, mit Ausnahme der Fälle, in denen
-mehrere Personen sich mit dem gleichen Fahrzeug für eine berufliche
-Inanspruchnahme ausserhalb des Kantons begeben und sich dadurch
-für die Arbeitgeberin beziehungsweise den Arbeitgeber keine Mehrbelastung ergibt, sowie der Fälle, in denen durch die Direktionsvorsteherin
+12)
+
+NG 161.3
+
+9
+
+165.113
+b)
+
+Motorrad Fr. –.25
+
+Für die Benützung von Privatfahrzeugen ausserhalb des Kantons wird
+die Entschädigung gemäss Abs. 1 Ziff. 2 bis höchstens 20 Fahrkilometer ab Kantonsgrenze entrichtet, mit Ausnahme der Fälle, in denen mehrere Personen sich mit dem gleichen Fahrzeug für eine berufliche Inanspruchnahme ausserhalb des Kantons begeben und sich dadurch für
+die Arbeitgeberin beziehungsweise den Arbeitgeber keine Mehrbelastung ergibt, sowie der Fälle, in denen durch die Direktionsvorsteherin
 oder den Direktionsvorsteher die Benützung eines Privatfahrzeuges aus
 Zweckmässigkeitsgründen bewilligt wird.
 2
@@ -477,12 +544,6 @@ Zweckmässigkeitsgründen bewilligt wird.
 Der Regierungsrat kann anstelle der Entschädigung je Fahrkilometer
 eine Pauschalentschädigung ausrichten.
 3
-
-8
-
-Entlöhnungsverordnung, EntlV
-
-165.113
 
 Mitarbeiterinnen und Mitarbeitern ab Lohnband 8 wird die Fahrkarte
 erster Klasse vergütet.
@@ -493,10 +554,7 @@ Mitarbeitern das Halbpreis-Abonnement, wenn sie je Kalenderjahr
 durchschnittlich für mehr als die Kosten des Abonnements aus beruflichen Gründen die öffentlichen Verkehrsmittel benützen müssen.
 5
 
-V.
-
-ENTLÖHNUNG UNTER BESONDEREN UMSTÄNDEN
-
+5 Entlöhnung unter besonderen Umständen
 § 29
 
 Entlöhnung während des Militär- oder
@@ -506,22 +564,32 @@ Bevölkerungsschutzdienstes
 Mitarbeiterinnen und Mitarbeiter haben während eines Militär- oder Bevölkerungsschutzdienstes (obligatorische Kurse, Instruktionsdienst oder
 Gradabverdienen) Anspruch auf die volle Entlöhnung, sofern die Dauer
 des Dienstes im Kalenderjahr fünf Wochen nicht übersteigt.
+1
+
 § 30
 
 2. Herabsetzung
 
 Übersteigt die Dienstleistung je Kalenderjahr die Dauer von fünf Wochen, erfährt die Entlöhnung während der zusätzlichen Dienstzeit folgende Herabsetzung:
-1. für Verheiratete auf 90%;
-2. für Ledige auf 80%.
+1.
+für Verheiratete auf 90%;
+2.
+für Ledige auf 80%.
 1
 
 Während der Rekrutenschule gilt für die Entlöhnung folgende Herabsetzung:
-1. für Verheiratete 80%;
-2. für Ledige 60%.
+1.
+für Verheiratete 80%;
 2
 
-Auf jeden Fall hat jedoch die Entlöhnung mindestens die Höhe der
-Erwerbsausfallentschädigung zu erreichen.
+10
+
+165.113
+2.
+
+für Ledige 60%.
+
+Auf jeden Fall hat jedoch die Entlöhnung mindestens die Höhe der Erwerbsausfallentschädigung zu erreichen.
 3
 
 Mitarbeiterinnen und Mitarbeiter, die nach Leistung des Militär- und
@@ -534,23 +602,15 @@ Angestellte bei der Arbeitgeberin oder beim Arbeitgeber verbleiben, haben die En
 3. Erwerbsausfallentschädigung
 
 Wird Mitarbeiterinnen oder Mitarbeitern während eines Militär- oder
-Bevölkerungsschutzdienstes, J+S-Kurses und dergleichen die Entlöh1
-
-Stand: 1. Januar 2012
-
-9
-
-165.113
-
-Entlöhnungsverordnung, EntlV
-
-nung durch die Arbeitgeberin oder den Arbeitgeber ganz oder teilweise
+Bevölkerungsschutzdienstes, J+S-Kurses und dergleichen die Entlöhnung durch die Arbeitgeberin oder den Arbeitgeber ganz oder teilweise
 ausbezahlt, fallen die durch die Ausgleichskasse zu entrichtenden Erwerbsausfallentschädigungen an die Arbeitgeberin oder den Arbeitgeber.
+1
+
 Mitarbeiterinnen und Mitarbeiter haben Anspruch auf die Erwerbsausfallentschädigung, wenn die Dienstleistung nur an einzelnen arbeitsfreien Tagen erfolgt.
 2
 
-Die Dienstmeldekarte für die Geltendmachung der Erwerbsausfallentschädigung ist binnen zehn Tagen nach Beendigung des Dienstes
-der Arbeitgeberin oder dem Arbeitgeber unterschrieben zu übergeben.
+Die Dienstmeldekarte für die Geltendmachung der Erwerbsausfallentschädigung ist binnen zehn Tagen nach Beendigung des Dienstes der
+Arbeitgeberin oder dem Arbeitgeber unterschrieben zu übergeben.
 3
 
 § 32
@@ -558,28 +618,38 @@ der Arbeitgeberin oder dem Arbeitgeber unterschrieben zu übergeben.
 4. freiwilliger Militärdienst
 
 Freiwillige Militär- oder Bevölkerungsschutzdienste bedürfen der Bewilligung durch den Regierungsrat, sofern hiefür nicht Ferien oder Kompensationszeit eingesetzt werden kann. Für bewilligte freiwillige Dienstleistungen wird keine Entlöhnung entrichtet.
+1
+
 § 33
+1
 
 5. Ernstfalleinsätze
 
 Für den Ernstfalleinsatz bleibt eine besondere Regelung vorbehalten.
-§ 33a
 
-Übergangsrente19
+§ 33a *
 
-Als Ruhestand gemäss Art. 72 des Personalgesetzes2 gilt die ganze
+Übergangsrente
+
+Als Ruhestand gemäss Art. 72 des Personalgesetzes13) gilt die ganze
 oder teilweise Aufgabe der Erwerbstätigkeit.
 1
 
-Eine teilweise Aufgabe der Erwerbstätigkeit kann nur von Mitarbeiterinnen oder Mitarbeitern mit einem Pensum von mindestens 50 Prozent
-in höchstens drei Teilschritten von jeweils mindestens 20 Prozent eines
+13)
+
+NG 165.1
+
+11
+
+165.113
+Eine teilweise Aufgabe der Erwerbstätigkeit kann nur von Mitarbeiterinnen oder Mitarbeitern mit einem Pensum von mindestens 50 Prozent in
+höchstens drei Teilschritten von jeweils mindestens 20 Prozent eines
 vollen Pensums und im Einvernehmen mit der Arbeitgeberin oder dem
 Arbeitgeber vollzogen werden. Die Übergangsrente wird dabei anteilsmässig ausbezahlt.
 2
 
 Wenn neues Erwerbseinkommen bei einer ganzen oder teilweisen
-Aufgabe der Erwerbstätigkeit von mehr als 20 Prozent des vorher erzielten gesamten Erwerbseinkommens erarbeitet wird, ist die Übergangsrente um den Betrag zu kürzen, welcher den Grenzbetrag von 20 Prozent übersteigt. Das massgebende Erwerbseinkommen wird auf der
-Basis eines Vollpensums je Kalenderjahr berechnet.
+Aufgabe der Erwerbstätigkeit von mehr als 20 Prozent des vorher erzielten gesamten Erwerbseinkommens erarbeitet wird, ist die Übergangsrente um den Betrag zu kürzen, welcher den Grenzbetrag von 20 Prozent übersteigt. Das massgebende Erwerbseinkommen wird auf der Basis eines Vollpensums je Kalenderjahr berechnet.
 3
 
 Das gesamte Erwerbseinkommen und die Übergangsrente dürfen in
@@ -587,13 +657,8 @@ jedem Fall nicht mehr als 80 Prozent des vor dem Ruhestand erzielten
 gesamten Erwerbseinkommens betragen.
 4
 
-10
-
-Entlöhnungsverordnung, EntlV
-
-165.113
-
-Die Bezügerin oder der Bezüger einer Übergangsrente ist verpflichtet, dem Personalamt unaufgefordert und ohne Verzug zu melden, wenn
+Die Bezügerin oder der Bezüger einer Übergangsrente ist verpflichtet,
+dem Personalamt unaufgefordert und ohne Verzug zu melden, wenn
 der Anspruch auf eine Übergangsrente ganz oder teilweise entfällt.
 5
 
@@ -602,25 +667,35 @@ der Anspruch auf eine Übergangsrente ganz oder teilweise entfällt.
 Entlöhnungsnachgenuss
 
 Beim Tod von Mitarbeiterinnen und Mitarbeitern sind zuhanden der Erben ab dem Todestag zwei Monatsbetreffnisse der bisherigen Entlöhnung auszubezahlen.
+1
 
-VI.
+6 Übergangs- und Schlussbestimmungen
 § 35
 
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 Übergangsbestimmung betreffend Treueprämien
 
 Mitarbeiterinnen oder Mitarbeiter, die am 31. Dezember 1998 das 10.
 oder 15. Anstellungsjahr bereits überschritten haben und noch keine
 Treueprämie gemäss § 19 erhalten haben, erhalten die Treueprämie
 nach erfülltem 15. beziehungsweise 20. Anstellungsjahr wie folgt:
-1. 15. Anstellungsjahr: ½ des individuellen Monatslohnes ohne Sozialund andere Zulagen;
-2. 20. Anstellungsjahr: 1 individueller Monatslohn ohne Sozial- und
+1.
+15. Anstellungsjahr: ½ des individuellen Monatslohnes ohne
+Sozial- und andere Zulagen;
+2.
+20. Anstellungsjahr: 1 individueller Monatslohn ohne Sozial- und
 andere Zulagen.
+1
+
+12
+
+165.113
 § 36
 
 Gradzulagen für Polizeigefreite
 
-Bis zur Änderung der Polizeiverordnung wird den Gefreiten des Polizeikorps eine jährliche Gradzulage in der Höhe von Fr. 1200.- entrichtet.
+Bis zur Änderung der Polizeiverordnung wird den Gefreiten des Polizeikorps eine jährliche Gradzulage in der Höhe von Fr. 1'200.– entrichtet.
+1
+
 § 37
 
 Inkrafttreten
@@ -628,69 +703,1764 @@ Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1999 in Kraft; sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 1
 
-Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 8. Juli 1991 über die Festsetzung der Höhe der Gradzulage für Gefreite sowie die ausserordentlichen Entschädigungen des Polizeikorps7, das Reglement vom 22. Juli
-1991 über die ausserordentlichen Entschädigungen an die Gefängnisbeamten8, das Reglement vom 8. Juli 1991 über ausserordentliche Entschädigungen an das Kasernenpersonal9, das Reglement vom 20. Januar 1992 über ausserordentliche Entschädigungen der Revierförster10
-sowie das Reglement vom 8. Juli 1991 über die ausserordentlichen
-Entschädigungen des Strassenunterhaltsdienstes11.
+Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 8. Juli 1991 über die Festsetzung der Höhe der Gradzulage für Gefreite sowie die ausserordentlichen Entschädigungen des Polizeikorps 14), das Reglement vom 22. Juli
+1991 über die ausserordentlichen Entschädigungen an die Gefängnisbeamten15), das Reglement vom 8. Juli 1991 über ausserordentliche
+Entschädigungen an das Kasernenpersonal16), das Reglement vom
+20. Januar 1992 über ausserordentliche Entschädigungen der Revierförster17) sowie das Reglement vom 8. Juli 1991 über die ausserordentlichen Entschädigungen des Strassenunterhaltsdienstes18).
 2
 
-Stand: 1. Januar 2012
-
-11
-
-165.113
-
-Entlöhnungsverordnung, EntlV
-
-______________________
+A1 Anhang 1: Kriterien und Merkmale für die Funktionsbewertung *
+§ A1-1 *
+Ausbildung und Weiterbildung (Bewertung bis 120 Punkte):
+1.
+Minimale Schulbildung / kurze Einarbeitung / Anlehre
+2.
+Eidgenössisches Berufsattest (EBA)
+3.
+Eidgenössisches Fähigkeitszeugnis (EFZ)
+4.
+Eidgenössisches Fähigkeitszeugnis (EFZ) zuzüglich Fachausweis
+5.
+Eidgenössisches Fähigkeitszeugnis (EFZ) zuzüglich eidgenössisches Diplom / Bachelor-Abschluss
+6.
+Bachelor zuzüglich Weiterbildungsmaster oder Konsekutivmaster
+7.
+Konsekutivmaster zuzüglicher weiterführender Ausbildung wie
+Anwaltsdiplom, Weiterbildungsmaster
 1
 
-A 1998, 2209
-NG 165.1
-3
-NG 165.111
-4
-NG 762.1
-5
-NG 165.112
-6
-NG 161.3
-7
 A 1991, 1148
-8
 A 1991, 1143
-9
+16)
 A 1991, 1146
-10
+17)
 A 1992, 114
-11
+18)
 A 1991, 1151
-12
-Fassung gemäss Regierungsratsbeschluss vom 28. November 2000, A 2000, 1643; in
-Kraft seit 1. Januar 2001
+14)
+15)
+
 13
-Fassung gemäss Regierungsratsbeschluss vom 12. November 2002, A 2002, 1858; in
-Kraft seit 1. Januar 2003
-14
-Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2002, A 2002, 2061; in
-Kraft seit 1. Januar 2003
-15
-Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1873; in
-Kraft seit 1. Januar 2008
-16
-Fassung gemäss Regierungsratsbeschluss vom 11. November 2008, A 2008, 2274; in
-Kraft seit 1. Januar 2009
-17
-Fassung gemäss Regierungsratsbeschluss vom 18. November 2008, A 2008, 2317; in
-Kraft seit 1. Januar 2009
-18
-SR 836.2
-19
-Fassung gemäss Regierungsratsbeschluss vom 19. Oktober 2010, A 2010, 1835; in
-Kraft seit 1. Dezember 2010
-20
-Fassung gemäss Regierungsratsbeschluss vom 15. November 2011, A 2011, 1603; in
-Kraft seit 1. Januar 2012
+
+165.113
+Notwendige funktionsrelevante Erfahrungen (Bewertung bis 65 Punkte):
+1.
+Keine bis 2 Jahre
+2.
+Ab 2 Jahre bis weniger als 5 Jahre
+3.
+Ab 5 Jahre bis weniger als 8 Jahre
+4.
+8 Jahre und mehr
 2
 
+3
+
+Kommunikationsfähigkeit (Bewertung bis 74 Punkte)
+
+Flexibilität der Kommunikation
+
+Schwierigkeitsgrad
+der Botschaft
+
+mehrheitlich Standardisierte Kommunikation
+
+keine speziellen Anfor- mündliche Kenntnisse
+derungen
+in Deutsch ausreichend
+
+Kommunikation teilweise an die Empfänger anzupassen
+
+im Rahmen solider
+Berufspraxis
+
+häufig Flexibilität in der hohe Anforderungen
+Kommunikation gefordert
+
+Sprachen
+
+solide mündliche und
+schriftliche Kenntnissse in Deutsch erforderlich
+zusätzliche mündliche
+Kenntnisse von mindstens einer Fremdsprache
+
+regelmässige Flexibili- sehr hohe Anforderun- mindestens eine
+tät in der Kommunika- gen
+Fremdsprache in Wort
+tion erforderlich: Stänund Schrift
+dig wechselnde Themen und Empfänger
+Körperliche Beanspruchung (Bewertung bis 74 Punkte):
+1.
+Gering / wechselnde Positionen mit leichter Körperbelastung
+2.
+Arbeitsführung oft stehend / dauernde mittlere Körperbelastung
+3.
+Erhebliche Körperbelastung über längere Zeit oder starke kurzzeitige Belastungen
+4.
+Starke Körperbelastung über längere Zeit
+4
+
+Umfang, Vielfalt des Aufgabenbereichs (Bewertung bis 111 Punkte):
+1.
+Gering / enges Gebiet
+2.
+Homogene Materie
+3.
+Mittel / innerhalb eines Berufsgebiets
+4.
+Auch Zusatz- oder benachbarte Gebiete
+5.
+Hoch / heterogener Aufgabenkomplex
+6.
+Sehr hoch / verschiedenste Disziplinen
+5
+
+14
+
+165.113
+Bestimmtheit der Aufgabenerledigung (Bewertung bis 74 Punkte):
+1.
+Arbeitsausführung nach klaren Vorgaben / eindeutige Handlungsabläufe
+2.
+Arbeitsausführung nach bekannten Regeln beziehungsweise
+Handlungsabläufen
+3.
+Arbeitsausführung nach generellen beziehungsweise vielfältigen
+Grundlagen
+4.
+Arbeitsausführung im Rahmen von Grundsätzen, Richtlinien und
+Usanzen
+6
+
+Schwierigkeitsgrad der Entscheidungssituationen (Bewertung bis 74
+Punkte):
+1.
+Keine eigentlichen Entscheide treffen
+2.
+Beurteilungselemente und Folgen der Entscheide klar / Entscheide wiederholen sich häufig
+3.
+Entscheide basieren zum Teil auf ungewissen Annahmen / Erfahrungswerte bekannt
+4.
+Entscheide sind im allgemeinen komplex und häufig neuartig
+7
+
+8
+
+Schwierigkeitsgrad der Tätigkeit (Bewertung bis 74 Punkte):
+
+Planung
+
+Ausführung
+
+keine besondere Planungsschwie- wenig schwierige Ausführung
+rigkeit
+gute kurzfristige Planung notwendig
+
+Ausführung erfordert vertiefte
+Berufskenntnisse
+
+organisatorische Planung mit einem Zeithorizont von bis zu einigen Monaten notwendig
+
+Ausführung schwieriger Aufgaben
+und Tätigkeiten
+
+komplexe Planung mit einem Zeit- Ausführung komplexer Aufgaben
+horizont von einem bis mehreren und Tätigkeiten
+Jahren notwendig
+Ausführungsverantwortung und Fachverantwortung (Bewertung bis
+111 Punkte):
+1.
+Keine oder sehr geringe Verantwortung / unmittelbare Kontrollen
+durch vorgesetzte Person
+2.
+Verantwortung für Sorgfalt beziehungsweise Sachmittel / häufige
+Kontrollen durch vorgesetzte Person
+3.
+Verantwortung für (formale) Richtigkeit beziehungsweise Sachmittel mit erhöhtem finanziellen Wert / gelegentliche Kontrollen
+durch vorgesetzte Person
+9
+
+15
+
+165.113
+4.
+
+Verantwortung für fachliche Richtigkeit beziehungsweise Finanzoder Sachmittel mit erheblichem finanziellen Wert
+Grosse Verantwortung für fachliche Richtigkeit beziehungsweise
+Finanz- oder Sachmittel mit erheblichem finanziellen Wert / Verantwortung für grosse Projekte
+Integrierte Qualitäts- und Finanz- beziehungsweise Ressourcenverantwortung für Leistungen mit zentraler Bedeutung für die gesamte Verwaltung
+
+5.
+6.
+
+Führungsverantwortung und Durchsetzung (Bewertung bis 111 Punkte):
+1.
+Reine Ausführungsverantwortung
+2.
+Keine direkte Führungsverantwortung (lediglich indirekte oder
+temporäre Führungsverantwortung)
+3.
+Führungsverantwortung vorhanden / Folgen sofort feststellbar /
+wenige Unterstellte
+4.
+Mittel / gut überblickbar / mehrere Unterstellte
+5.
+Hoch / Überblick nicht leicht / viele Unterstellte
+6.
+Sehr hoch / komplexer Führungsbereich / Überblick anspruchsvoll
+10
+
+Arbeitsbedingungen: Umwelt, Arbeitszeit, sonstige Erschwernisse
+(Bewertung bis 56 Punkte):
+1.
+Im allgemeinen gute Arbeitsbedingungen
+2.
+Häufige, manchmal starke Beeinträchtigung
+3.
+Dauernd starke Beeinträchtigung
+11
+
 12
+
+1.
+2.
+3.
+
+Stresseinflüsse (Bewertung bis 56 Punkte):
+Im allgemeinen keine Stresseinflüsse
+Häufig / manchmal stark
+Dauernd
+
+A2 Anhang 2: Lohnbänder
+§ A2-1 *
+1
+
+Lohnbänder:
+
+16
+
+165.113
+Band Funktionslohn (5/8
+des maximalen
+Funktions- und
+Leistungslohnes)
+
+Maximaler
+FunktionsLeistungs- und Leislohn (3/8
+tungslohn
+des maxiim Maximalen Funk- mum
+tions- und
+Leistungslohnes)
+
+Funktionswert
+
+1
+
+45'630 | 3'510
+
+27'378 |
+2'106
+
+73'008 |
+5'616
+
+< 338
+
+2
+
+50'180 | 3'860
+
+30'108 |
+2'316
+
+80'288 |
+6'176
+
+338–393
+
+3
+
+55'250 | 4'250
+
+33'150 |
+2'550
+
+88'400 |
+6'800
+
+394–430
+
+4
+
+60'840 | 4'680
+
+36'504 |
+2'808
+
+97'344 |
+7'488
+
+431–467
+
+5
+
+66'950 | 5'150
+
+40'170 |
+3'090
+
+107'120 |
+8'240
+
+468–504
+
+6
+
+73'710 | 5'670
+
+44'226 |
+3'402
+
+117'936 |
+9'072
+
+505–541
+
+7
+
+81'120 | 6'240
+
+48'672 |
+3'744
+
+129'792 |
+9'984
+
+542–578
+
+8
+
+89'180 | 6'860
+
+53'508 |
+4'116
+
+142'688 |
+10'976
+
+579–615
+
+9
+
+98'150 | 7'550
+
+58'890 |
+4'530
+
+157'040 |
+12'080
+
+616–652
+
+10
+
+107'900 | 8'300
+
+64'740 |
+4'980
+
+172'640 |
+13'280
+
+653–689
+
+11
+
+118'690 | 9'130
+
+71'214 |
+5'478
+
+189'904 |
+14'608
+
+690–745
+
+12
+
+130'520 | 10'040
+
+78'312 |
+6'024
+
+208'832 |
+16'064
+
+> 745
+
+A3 … *
+§ A3-1 *
+
+…
+17
+
+165.113
+A4 Anhang 4: Berechnung der Lohnanpassungsvorschläge
+gemäss § 9 EntlV *
+§ A4-1
+1
+
+*
+
+Berechnung der Lohnanpassungsvorschläge gemäss § 9 EntlV:
+
+A5 Anhang 5: Bezugsformen für Anerkennungsprämien *
+§ A5-1 *
+1
+
+Bezugsformen für Anerkennungsprämien:
+
+Belohnung
+
+Wert
+
+1 Tag Ferien
+
+1/240 des Jahreslohnes
+
+1-tägiges Weiterbildungsseminar
+
+Fr. 250.–
+
+1 Gutschein
+
+Fr. 50.–
+
+1 Cafeteria-Punkt
+19)
+
+19)
+
+Fr. 50.–
+
+«Cafeteria-Punkte» können gesammelt und kumuliert eingelöst werden. Sie müssen bis
+zum Ende des übernächsten Kalenderjahres bezogen werden und dürfen nicht auf Dritte übertragen werden.
+
+18
+
+165.113
+A6 Anhang 6: Inkonvenienzzulagen *
+§ A6-1 *
+1
+
+Zulagen für Ruhetage und Nachtarbeit
+
+Ruhetagszulage je Stunde:
+Mo–FR
+
+Ruhetage
+
+nach Arbeitsplan
+
+–
+
+6.–
+
+aus dem Bereitschaftsdienst
+
+–
+
+9.–
+
+nach unvorhersehbarem Aufgebot
+
+–
+
+12.–
+
+2
+
+Nachtarbeit gemäss § 23 Arbeitszeitverordnung:
+Mo–Fr
+
+Ruhetage
+
+nach Arbeitsplan
+
+6.50
+
+6.50
+
+aus dem Bereitschaftsdienst
+
+9.–
+
+9.–
+
+nach unvorhersehbarem Aufgebot
+
+12.–
+
+12.–
+
+§ A6-2 *
+1
+
+Bereitschaftsdienst
+
+Allgemeiner Bereitschaftsdienst:
+
+Bereitschaftsdienst
+
+Mo–Fr
+
+Ruhetage
+
+allgemeiner Bereitschaftsdienst:
+Pauschale je Stunde
+
+5.–
+
+7.50
+
+oder allgemeiner Bereitschaftsdienst:
+Pauschale je Stunde
+und Zeitausgleich
+
+1.20 + Zeitausgleich
+9.0%
+
+3.60 + Zeitausgleich
+9.0%
+
+Winterdienst,
+Pauschale je Winter
+
+1'500.–
+
+inkl.
+
+Hauswartspersonen
+270.–
+mit öffentlichem Saal
+oder öffentlicher Aula,
+je Monat
+§ A6-3 *
+1
+
+inkl.
+
+Präsenzdienst
+
+Pauschale je Stunde (Mo–Fr und Ruhetage): 11.–
+
+19
+
+165.113
+Der gleichzeitige Bezug einer Bereitschaftsdienst- oder Präsenzdienstzulage und einer Ruhetags- oder Nachtzulage ist nicht zulässig.
+2
+
+§ A6-4
+
+Überzeit
+
+Grundsätzlich Kompensation (zuzüglich Ruhetagszulage an Ruhetagen) oder Auszahlung (1/2000) (zuzüglich Ruhetagszulage an Ruhetagen).
+1
+
+Überzeit
+
+Mo-Fr Ruhetage
+
+Grundsätzlich Kompensation, zuzüglich
+
+–
+
+Ruhetagszulage
+
+oder Auszahlung (1/2000), zuzüglich
+
+–
+
+Ruhetagszulage
+
+2
+
+Während der Nachtarbeit gemäss § 23 Arbeitszeitverordnung:
+
+Überzeit, Nachtarbeit
+
+Mo-Fr
+
+Ruhetage
+
+Kompensation, zuzüglich
+
+Nachtarbeitszulage Ruhetags- und Nachtarbeitszulage
+
+oder Auszahlung (1/2000), Nachtarbeitszulage Ruhetags- und Nachtzuzüglich
+arbeitszulage
+§ A6-5 *
+1
+
+Verpflegungszulagen
+
+Verpflegungszulagen:
+
+Verpflegung:
+
+Mo-Fr Ruhetage
+
+Morgenessen (Einsatz vor 06.00 und Ende nach
+09.00 Uhr)
+
+8.80
+
+8.80
+
+Hauptmahlzeiten (Mittagessen und Nachtessen)
+
+22.–
+
+22.–
+
+Nachtverpflegung (Einsatz von mindestens 4 Stunden)
+
+13.20 13.20
+
+Rucksackverpflegung
+
+13.20 13.20
+
+§ A6-6 *
+1
+
+Einsatz privater Personenwagen
+
+Einsatz privater Personenwagen:
+
+Einsatz
+
+Entschädigung
+
+Fahrt zum Arbeitsplatz, je km (aus Bereitschaftsdienst und bei Arbeitsaufgebot)
+
+–.70
+
+Wildhüter Pauschale je Monat
+
+900.–
+
+20
+
+165.113
+Einsatz
+
+Entschädigung
+
+Revierförster Pauschale je Monat
+
+1'200.–
+
+§ A6-7 *
+1
+
+Berufskleider, persönliche Ausrüstung
+
+Berufskleider, persönliche Ausrüstung:
+
+Kleider / Ausrüstung
+
+Entschädigung
+
+Wildhüter, Revierförster, je Jahr
+
+800.–
+
+Angehörige des Polizeikorps für Einsätze in Zivil, je
+Jahr
+
+300.–
+
+Angehörige des Polizeikorps für nicht bezogene Uni- 200.–
+form, alle drei Jahre (wird für einen kleineren Betrag
+bezogen, wird die Differenz erstattet)
+Angehörige der Alpinen Einsatzgruppe und der
+100.–
+Sondergruppe Intervention für die private Ausrüstung,
+je Jahr
+§ A6-8
+1
+
+Instruktionsdienst
+
+Instruktionsdienst:
+
+Instruktionsdienst
+
+Entschädigung
+
+Entschädigung je Instruktionstag
+
+20.–
+
+§ A6-9 *
+1
+
+Haltung von Polizeihunden
+
+Haltung von Polizeihunden:
+
+Art
+
+Entschädigung
+
+Ankaufsentschädigung (nach Bestehen der obligatori- 1'000.–
+schen Wesensprüfung)
+monatliches Futtergeld
+
+150.–
+
+Abgangsentschädigung für einsatzfähige Hunde mit
+Wesensprüfung
+
+500.–
+
+Abgangsentschädigung für einsatzfähige Hunde mit
+Brevet A/B
+
+750.–
+
+Abgangsentschädigung für einsatzfähige Hunde mit
+Brevet C
+
+1'000.–
+
+21
+
+165.113
+Die Halterhaftpflichtversicherung, die Tierarztkosten sowie die jährliche
+Hundetaxe gehen zu Lasten des Kantons.
+2
+
+A7 Anhang 7: Einreihung von Schulleitungen an Gemeindeschulen
+in Lohnbänder *
+§ A7-1 *
+1
+
+Einreihung von Schulleitungen an Gemeindeschulen in Lohnbänder:
+
+Funktion
+
+Funktionswert Lohnband
+
+Schulhausleitung
+
+33
+
+8
+
+Gesamtschulleitung (Schulen ohne ORS) 34
+
+9
+
+Gesamtschulleitung (Schulen mit ORS)
+
+10
+
+22
+
+35
+
+165.113
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+01.12.1998
+
+01.01.1999
+
+Erlass
+
+Erstfassung
+
+A 1998, 2209
+
+28.11.2000
+
+01.01.2001
+
+§ 10
+
+totalrevidiert
+
+A 2000, 1643
+
+20.11.2001
+
+01.01.2002
+
+Titel A5
+
+geändert
+
+A 2001, 1701
+
+20.11.2001
+
+01.01.2002
+
+§ A5-1
+
+totalrevidiert
+
+A 2001, 1701
+
+20.11.2001
+
+01.01.2002
+
+Titel A6
+
+geändert
+
+A 2001, 1701
+
+12.11.2002
+
+01.01.2003
+
+§ 27 Abs. 1, 1.
+
+geändert
+
+A 2002, 1858
+
+12.11.2002
+
+01.01.2003
+
+§ A6-5
+
+totalrevidiert
+
+A 2002, 1858
+
+17.12.2002
+
+01.01.2003
+
+§ 15
+
+totalrevidiert
+
+A 2002, 2061
+
+17.12.2002
+
+01.01.2003
+
+§ 16
+
+totalrevidiert
+
+A 2002, 2061
+
+24.06.2003
+
+01.01.2004
+
+§ A6-2
+
+totalrevidiert
+
+A 2003, 776
+
+03.02.2004
+
+01.01.2004
+
+§ A6-6
+
+totalrevidiert
+
+A 2004, 167
+
+13.11.2007
+
+01.01.2008
+
+§ 14 Abs. 1
+
+geändert
+
+A 2007, 1873
+
+13.11.2007
+
+01.01.2008
+
+§ 14 Abs. 2
+
+geändert
+
+A 2007, 1873
+
+13.11.2007
+
+01.01.2008
+
+§ 25
+
+totalrevidiert
+
+A 2007, 1873
+
+11.11.2008
+
+01.01.2009
+
+§5
+
+totalrevidiert
+
+A 2008, 2274
+
+11.11.2008
+
+01.01.2009
+
+Titel A7
+
+eingefügt
+
+A 2008, 2274
+
+11.11.2008
+
+01.01.2009
+
+§ A7-1
+
+eingefügt
+
+A 2008, 2274
+
+18.11.2008
+
+01.01.2009
+
+§ 15
+
+totalrevidiert
+
+A 2008, 2317
+
+18.11.2008
+
+01.01.2009
+
+§ 16
+
+totalrevidiert
+
+A 2008, 2317
+
+19.10.2010
+
+01.12.2010
+
+§ 12
+
+totalrevidiert
+
+A 2010, 1835
+
+19.10.2010
+
+01.12.2010
+
+§ 26
+
+totalrevidiert
+
+A 2010, 1835
+
+19.10.2010
+
+01.12.2010
+
+§ 33a
+
+eingefügt
+
+A 2010, 1835
+
+15.11.2011
+
+01.01.2012
+
+Erlasstitel
+
+geändert
+
+A 2011, 1603
+
+15.11.2011
+
+01.01.2012
+
+§ A6-1
+
+totalrevidiert
+
+A 2011, 1603
+
+15.11.2011
+
+01.01.2012
+
+§ A6-2
+
+totalrevidiert
+
+A 2011, 1603
+
+15.11.2011
+
+01.01.2012
+
+§ A6-3
+
+totalrevidiert
+
+A 2011, 1603
+
+14.10.2014
+
+01.11.2014
+
+§ A6-7
+
+totalrevidiert
+
+A 2014, 1790
+
+14.10.2014
+
+01.11.2014
+
+§ A6-9
+
+eingefügt
+
+A 2014, 1790
+
+17.11.2020
+
+01.01.2021
+
+§3
+
+totalrevidiert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§4
+
+totalrevidiert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§5
+
+totalrevidiert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§6
+
+totalrevidiert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§ 6a
+
+eingefügt
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§8
+
+Titel geändert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§ 8 Abs. 2
+
+geändert
+
+A 2020, 2294
+
+23
+
+165.113
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+17.11.2020
+
+01.01.2021
+
+§ 8 Abs. 3
+
+geändert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§9
+
+totalrevidiert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§ 10
+
+totalrevidiert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§ 11
+
+totalrevidiert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§ 13
+
+totalrevidiert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+Titel A1
+
+geändert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§ A1-1
+
+totalrevidiert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§ A2-1
+
+totalrevidiert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+Titel A3
+
+aufgehoben
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§ A3-1
+
+aufgehoben
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+Titel A4
+
+geändert
+
+A 2020, 2294
+
+17.11.2020
+
+01.01.2021
+
+§ A4-1
+
+Titel geändert
+
+A 2020, 2294
+
+24
+
+165.113
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+01.12.1998
+
+01.01.1999
+
+Erstfassung
+
+A 1998, 2209
+
+Erlasstitel
+
+15.11.2011
+
+01.01.2012
+
+geändert
+
+A 2011, 1603
+
+§3
+
+17.11.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2294
+
+§4
+
+17.11.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2294
+
+§5
+
+11.11.2008
+
+01.01.2009
+
+totalrevidiert
+
+A 2008, 2274
+
+§5
+
+17.11.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2294
+
+§6
+
+17.11.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2294
+
+§ 6a
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+A 2020, 2294
+
+§8
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+A 2020, 2294
+
+§ 8 Abs. 2
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+A 2020, 2294
+
+§ 8 Abs. 3
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+A 2020, 2294
+
+§9
+
+17.11.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2294
+
+§ 10
+
+28.11.2000
+
+01.01.2001
+
+totalrevidiert
+
+A 2000, 1643
+
+§ 10
+
+17.11.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2294
+
+§ 11
+
+17.11.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2294
+
+§ 12
+
+19.10.2010
+
+01.12.2010
+
+totalrevidiert
+
+A 2010, 1835
+
+§ 13
+
+17.11.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2294
+
+§ 14 Abs. 1
+
+13.11.2007
+
+01.01.2008
+
+geändert
+
+A 2007, 1873
+
+§ 14 Abs. 2
+
+13.11.2007
+
+01.01.2008
+
+geändert
+
+A 2007, 1873
+
+§ 15
+
+17.12.2002
+
+01.01.2003
+
+totalrevidiert
+
+A 2002, 2061
+
+§ 15
+
+18.11.2008
+
+01.01.2009
+
+totalrevidiert
+
+A 2008, 2317
+
+§ 16
+
+17.12.2002
+
+01.01.2003
+
+totalrevidiert
+
+A 2002, 2061
+
+§ 16
+
+18.11.2008
+
+01.01.2009
+
+totalrevidiert
+
+A 2008, 2317
+
+§ 25
+
+13.11.2007
+
+01.01.2008
+
+totalrevidiert
+
+A 2007, 1873
+
+§ 26
+
+19.10.2010
+
+01.12.2010
+
+totalrevidiert
+
+A 2010, 1835
+
+§ 27 Abs. 1, 1.
+
+12.11.2002
+
+01.01.2003
+
+geändert
+
+A 2002, 1858
+
+§ 33a
+
+19.10.2010
+
+01.12.2010
+
+eingefügt
+
+A 2010, 1835
+
+Titel A1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+A 2020, 2294
+
+§ A1-1
+
+17.11.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2294
+
+§ A2-1
+
+17.11.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2294
+
+Titel A3
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+A 2020, 2294
+
+§ A3-1
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+A 2020, 2294
+
+Titel A4
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+A 2020, 2294
+
+§ A4-1
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+A 2020, 2294
+
+Titel A5
+
+20.11.2001
+
+01.01.2002
+
+geändert
+
+A 2001, 1701
+
+25
+
+165.113
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ A5-1
+
+20.11.2001
+
+01.01.2002
+
+totalrevidiert
+
+A 2001, 1701
+
+Titel A6
+
+20.11.2001
+
+01.01.2002
+
+geändert
+
+A 2001, 1701
+
+§ A6-1
+
+15.11.2011
+
+01.01.2012
+
+totalrevidiert
+
+A 2011, 1603
+
+§ A6-2
+
+24.06.2003
+
+01.01.2004
+
+totalrevidiert
+
+A 2003, 776
+
+§ A6-2
+
+15.11.2011
+
+01.01.2012
+
+totalrevidiert
+
+A 2011, 1603
+
+§ A6-3
+
+15.11.2011
+
+01.01.2012
+
+totalrevidiert
+
+A 2011, 1603
+
+§ A6-5
+
+12.11.2002
+
+01.01.2003
+
+totalrevidiert
+
+A 2002, 1858
+
+§ A6-6
+
+03.02.2004
+
+01.01.2004
+
+totalrevidiert
+
+A 2004, 167
+
+§ A6-7
+
+14.10.2014
+
+01.11.2014
+
+totalrevidiert
+
+A 2014, 1790
+
+§ A6-9
+
+14.10.2014
+
+01.11.2014
+
+eingefügt
+
+A 2014, 1790
+
+Titel A7
+
+11.11.2008
+
+01.01.2009
+
+eingefügt
+
+A 2008, 2274
+
+§ A7-1
+
+11.11.2008
+
+01.01.2009
+
+eingefügt
+
+A 2008, 2274
+
+26
