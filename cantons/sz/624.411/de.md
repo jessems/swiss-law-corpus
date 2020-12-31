@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.411"
 title: "Reglement über die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/84021/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17010"
 format: "pdf-layout"
 ---
@@ -29,9 +29,9 @@ Das Reglement gilt sowohl für die kantonal wie auch für die privat geführten 
 
 ###### § 2[^7] Zweck
 
-<sup>1</sup> Das Reglement regelt die Aufnahme von Schülern aus Schwyzer Abgeberschulen in die Fachmittelschulen im Kanton Schwyz.
+<sup>1</sup> Das Reglement regelt die Aufnahme von Schülern in die Fachmittelschulen im Kanton Schwyz.
 
-<sup>2</sup> Die Aufnahme von Schülern aus ausserkantonalen Abgeberschulen liegt im Entscheidungsbereich der Schulleitung. Das Aufnahmeverfahren schliesst in der Regel eine Prüfung ein.
+<sup>2</sup> Die Aufnahme von Schülern aus ausserkantonalen Abgeberschulen liegt im Entscheidungsbereich der Schulleitung.
 
 ###### § 3[^8] Bildungsweg
 
@@ -41,7 +41,7 @@ Das Reglement gilt sowohl für die kantonal wie auch für die privat geführten 
 
 ###### § 4[^9] Aufnahmeverfahren
 
-<sup>1</sup> Sämtliche Bewerber haben sich einem Aufnahmeverfahren zu unterziehen. Das Verfahren besteht im Wesentlichen aus einer Beurteilung der abgebenden Stufe sowie einer Aufnahmeprüfung. Es ist in den §§ 9 - 10 detailliert geregelt.
+<sup>1</sup> Sämtliche Bewerber haben sich einem Aufnahmeverfahren zu unterziehen. Das Verfahren besteht im Wesentlichen aus einer Beurteilung der abgebenden Stufe sowie einer Aufnahmeprüfung. Es ist in den §§ 9 – 10 detailliert geregelt.
 
 <sup>2</sup> Mit dem Aufnahmeverfahren wird festgestellt, ob die Bewerber die Voraussetzungen für den Besuch der Fachmittelschule mitbringen.
 
@@ -49,7 +49,7 @@ Das Reglement gilt sowohl für die kantonal wie auch für die privat geführten 
 
 <sup>1</sup> Die ordentliche Aufnahmeprüfung für die ersten Klassen findet im zweiten Semester der dritten Klasse der Sekundarstufe I statt. Ausserordentliche Termine können festgesetzt werden, wenn besondere Gründe vorliegen.
 
-<sup>2</sup> Die ordentliche Aufnahmeprüfung gemäss §§ 9 - 10 findet an allen Fachmittelschulen zum gleichen Zeitpunkt statt.
+<sup>2</sup> Die ordentliche Aufnahmeprüfung gemäss §§ 9 – 10 findet an allen Fachmittelschulen zum gleichen Zeitpunkt statt.
 
 <sup>3</sup> Für eine ausserordentliche Aufnahmeprüfung und in Fällen, wo sich jemand während der Prüfung zurückzieht oder nach derselben auf den Schuleintritt verzichtet, wird gemäss § 9 Abs. 3 der Vollzugsverordnung zum Mittelschulgesetz[^11] eine Gebühr von Fr. 100.-- erhoben.
 
@@ -61,7 +61,7 @@ Das Reglement gilt sowohl für die kantonal wie auch für die privat geführten 
 
 ###### § 6a[^13] Unredlichkeiten
 
-<sup>1</sup> Das Benützen unerlaubter Hilfsmittel oder jede andere Unredlichkeit hat die sofortige Wegweisung von der Aufnahmeprüfung durch die Schulleitung zu Folge.
+<sup>1</sup> Das Benützen unerlaubter Hilfsmittel oder jede andere Unredlichkeit hat die sofortige Wegweisung von der Aufnahmeprüfung durch die Schulleitung zu Folge. Die Prüfung gilt als nicht bestanden.
 
 <sup>2</sup> Wird der Betrug erst nach Beendigung der Prüfung entdeckt, gilt die Prüfung als nicht bestanden. Liegt nur der begründete Verdacht eines solchen Betruges vor, entscheidet die Schulleitung über eine Wiederholung der Prüfung.
 
@@ -81,13 +81,16 @@ Im Aufnahmeverfahren sind aus den folgenden zwei Bereichen Teilpunktzahlen zu er
 
 - a) Beurteilung abgebende Stufe:
 
-| − | Fachleistung 1 Note Mittelwert aus dem Durchschnitt der folgenden Fächergruppen: |
+| – Fachleistung | 1 Note |
 |---|---|
-|  | − Deutsch (Durchschnitt schriftlich/mündlich) |
-|  | − Fremdsprachen (Durchschnitt aus Englisch und Französisch) |
+| Mittelwert aus dem Durchschnitt der folgenden |  |
 
-  - − Mathematik
-  - − Natur, Mensch, Gesellschaft (Durchschnitt aus "Natur und Technik" und "Räume, Zeiten, Gesellschaften").
+Fächergruppen:
+
+  - – Deutsch (Durchschnitt schriftlich/mündlich)
+  - – Fremdsprachen (Durchschnitt aus Englisch und Französisch)
+  - – Mathematik
+    - – Natur, Mensch, Gesellschaft (Durchschnitt aus «Natur und Technik» und «Räume, Zeiten, Gesellschaften»).
 
 Massgebend ist das letzte vor der Aufnahmeprüfung ausgestellte Zeugnis. Bei Noten der kooperativen Sekundarstufe I aus Niveau-Fächern B wird je 1 Punkt in Abzug gebracht. Der Mittelwert wird auf zwei Dezimalen ausgerechnet. Diese Note wird dreifach gezählt.
 
@@ -95,12 +98,10 @@ Teilpunktzahl max. 18
 
 - b) Aufnahmeprüfung:
 
-| − | Deutsch (schriftlich) | 1 Note |
-|---|---|---|
-| − | Fremdsprachen (Französisch und Englisch) (Eine Fremdsprache wird schriftlich, die andere mündlich geprüft. Das Bildungsdepartement entscheidet über die genaue Festlegung der Prüfungsmodalität.) | 1 Note |
-
-| − | Mathematik (schriftlich) | 1 Note |
-|---|---|---|
+| – Deutsch (schriftlich) | 1 Note |
+|---|---|
+| – Fremdsprachen (Französisch und Englisch) (Eine Fremdsprache wird schriftlich, die andere mündlich geprüft. Das Bildungsdepartement entscheidet über die genaue Festlegung der Prüfungsmodalität.) | 1 Note |
+| – Mathematik (schriftlich) | 1 Note |
 
 Teilpunktzahl max. 18
 
@@ -108,15 +109,19 @@ Teilpunktzahl max. 18
 
 <sup>1</sup> Die Dauer der schriftlichen Prüfung wird wie folgt festgelegt:
 
-| − | Deutsch: Textkomposition: Sprachprüfung: | 45‘ 45‘ | 90‘ |
-|---|---|---|---|
-| − | Fremdsprache: (Französisch oder Englisch) |  | 45‘ |
-| − | Mathematik: |  | 60‘ |
+| – Deutsch: |  | 90’ |
+|---|---|---|
+| Textkomposition: | 45’ |  |
+| Sprachprüfung: | 45’ |  |
+| – Fremdsprache: (Französisch oder Englisch) |  | 45’ |
+| – Mathematik: |  | 60’ |
 
 <sup>2</sup> Die Dauer der mündlichen Prüfung wird wie folgt festgelegt:
 
-| − | Fremdsprache: (Englisch oder Französisch) | 10‘ |
-|---|---|---|
+| – Fremdsprache: | 10’ |
+|---|---|
+
+(Englisch oder Französisch)
 
 ###### § 11[^17] Prüfungsaufgaben und Bewertung
 
@@ -126,39 +131,47 @@ Teilpunktzahl max. 18
 
 ###### § 12[^18] Aufnahme
 
-<sup>1</sup> Wer mindestens 27 Punkte erreicht, wird definitiv aufgenommen.
+<sup>1</sup> Wer unter Berücksichtigung der Beurteilung der abgebenden Stufe gemäss § 9 mindestens 27 Punkte erreicht, wird definitiv aufgenommen.
 
 <sup>2</sup> Bei Abweichung der Noten von höchstens einem Punkt nach unten kann die Schulleitung einen Kandidaten zulassen, um besonderen Umständen Rechnung zu tragen.
 
-<sup>3</sup> Eine Aufnahme gilt in der Regel für den Eintritt in das nächste Schuljahr. In Ausnahmefällen verlängert sich die Gültigkeit der Aufnahme bis zum übernächsten Schuljahr.
+<sup>3</sup> Eine Aufnahme mit oder ohne Vornoten gilt in der Regel für den Eintritt in das nächste Schuljahr. In Ausnahmefällen verlängert sich die Gültigkeit der Aufnahme bis zum übernächsten Schuljahr.
 
-###### § 13[^19] Anerkennung
+###### § 12a[^19] Aufnahme ohne Vornoten
 
-Ein an anerkannten Fachmittelschulen erfolgreich durchlaufenes Aufnahmeverfahren oder eine bestandene Aufnahmeprüfung von Schülern aus andern Kantonen wird anerkannt. § 12 Abs. 3 gilt sinngemäss.
+<sup>1</sup> Eine Beurteilung der abgebenden Stufe wird in der Regel nur dann berücksichtigt, wenn zum Zeitpunkt der Anmeldung die 3. Klasse einer anerkannten Sekundarschule besucht wird.
 
-###### § 14[^20] Übertritt von gymnasialen Maturitätsschulen
+<sup>2</sup> Wer ohne Berücksichtigung der Beurteilung der abgebenden Stufe mindestens 13.5 Punkte erreicht, wird definitiv aufgenommen.
+
+<sup>3</sup> Bei Abweichung der Noten von höchstens 0.5 Punkten nach unten kann die Schulleitung einen Kandidaten zulassen, um besonderen Umständen Rechnung zu tragen.
+
+###### § 13[^20] Anerkennung
+
+Ein an anerkannten Fachmittelschulen erfolgreich durchlaufenes Aufnahmeverfahren oder eine bestandene Aufnahmeprüfung von Schülern mit Wohnsitz in andern Kantonen wird anerkannt. § 12 Abs. 3 gilt sinngemäss.
+
+###### § 14[^21] Übertritt von gymnasialen Maturitätsschulen
 
 Ein Übertritt nach der ersten Klasse einer eidgenössisch anerkannten, gymnasialen Maturitätsschule in die Eintrittsklasse der Fachmittelschule ist ohne Aufnahmeprüfung möglich, wenn der betreffende Schüler an der Maturitätsschule definitiv promoviert war. War der Schüler an der entsprechenden Schule lediglich provisorisch promoviert, hat er eine Aufnahmeprüfung zu bestehen.
 
-###### § 15[^21] Promotionsbestimmungen
+###### § 15[^22] Promotionsbestimmungen
 
 Alle aufgenommen Schüler unterliegen nach der definitiven Aufnahme dem entsprechenden Reglement über die Notengebung und die Promotion an den Fachmittelschulen.
 
 # III. Übertritt in höhere Klassen und Wiedereintritt
 
-###### § 16[^22] Übertritt in höhere Klassen
+###### § 16[^23] Übertritt in höhere Klassen
 
 <sup>1</sup> Schüler, die aus andern Fachmittelschulen im Kanton übertreten, werden im Promotionsstand der Abgeberschulen übernommen.
 
 <sup>2</sup> Bei allen übrigen Bewerbern aus andern Schulen oder Ausbildungsangeboten der Sekundarstufe II erfolgt der Übertritt nach einer individuellen Abklärung und Aufnahmeprüfung in der Regel auf Schuljahresbeginn. Über die Klasseneinteilung wird fallweise durch die Schulleitung entschieden.
 
-###### § 17[^23] Wiedereintritt
+###### § 17[^24] Wiedereintritt
 
 Schüler, die den Ausbildungsgang an der Fachmittelschule unterbrochen haben, müssen bei ihrem Wiedereintritt eine Aufnahmeprüfung bestehen, wenn der Unterbruch mehr als ein Jahr gedauert hat.
 
 # IV. Schlussbestimmungen
 
-###### § 18[^24] Rechtsmittel
+###### § 18[^25] Rechtsmittel
 
 <sup>1</sup> Entscheide, die auf Grund dieses Reglements gefällt werden, können nach den Bestimmungen über die Verwaltungsrechtspflege beim Regierungsrat angefochten werden (§ 39 des Mittelschulgesetzes).
 
@@ -166,35 +179,41 @@ Schüler, die den Ausbildungsgang an der Fachmittelschule unterbrochen haben, m�
 
 ###### § 19 Inkraftsetzung
 
-Dieses Reglement tritt am 1. August 2002[^25] in Kraft und findet erstmals Anwendung für die Eintritte im Schuljahr 2003/04. Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Dieses Reglement tritt am 1. August 2002[^26] in Kraft und findet erstmals Anwendung für die Eintritte im Schuljahr 2003/2004. Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-## Übergangsbestimmung zur Änderung vom15. Juni 2016[^26]
+## Übergangsbestimmung zur Änderung vom15. Juni 2016[^27]
 
 Die Änderung vom 15. Juni 2016 findet erstmals Anwendung für die Aufnahme der Schülerinnen und Schüler, die im Schuljahr 2017/2018 in eine Fachmittelschule eintreten wollen.
 
-[^1]: GS 20-249 mit Änderungen vom 22. Mai 2003 (Weisungen über Schülerbeurteilung, Promotion und Übertritte an der Volksschule; GS 20-409), vom 11. September 2009 (Änderung regierungsrätliche Weisungen, GS 22-75c), vom 14. November 2013 (GS 23-84), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 15. Juni 2016 (GS 24-75), vom 1. Dezember 2017 (ERB Änderung der Aufnahmebedingungen für die Fachmittelschulen und die gymnasialen Maturitätsschulen, GS 25-17a) und vom 27. September 2018 (GS 25-33).
+## Übergangsbestimmung zur Änderung vom 14. Oktober 2020[^28]
+
+Die Änderung vom 14. Oktober 2020 findet erstmals Anwendung für die Aufnahme der Schülerinnen und Schüler, die im Schuljahr 2021/2022 in eine Fachmittelschule eintreten wollen.
+
+[^1]: GS 20-249 mit Änderungen vom 22. Mai 2003 (Weisungen über Schülerbeurteilung, Promotion und Übertritte an der Volksschule; GS 20-409), vom 11. September 2009 (Änderung regierungsrätliche Weisungen, GS 22-75c), vom 14. November 2013 (GS 23-84), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 15. Juni 2016 (GS 24-75), vom 1. Dezember 2017 (ERB Änderung der Aufnahmebedingungen für die Fachmittelschulen und die gymnasialen Maturitätsschulen, GS 25-17a), vom 27. September 2018 (GS 25-33) und vom 14. Oktober 2020 (GS 26-29).
 [^2]: Titel in der Fassung vom 11. September 2009.
 [^3]: Ingress in der Fassung vom 11. September 2009.
 [^4]: SRSZ 623.110.
 [^5]: Aufgehoben am 15. Juni 2016.
 [^6]: Fassung vom 11. September 2009.
-[^7]: Fassung vom 11. September 2009.
+[^7]: Fassung vom 14. Oktober 2020.
 [^8]: Abs. 1 aufgehoben am 14. November 2013, Abs. 2 und 3 werden zu Abs. 1 und 2.
 [^9]: Abs. 2 in der Fassung vom 11. September 2009.
 [^10]: Abs. 2in der Fassung vom 11. September 2009; Abs. 3 in der Fassung vom 12. Dezember 2013.
 [^11]: SRSZ 623.111.
 [^12]: Abs. 1 in der Fassung vom 11. September.
-[^13]: Neu eingefügt am 11. September 2009.
+[^13]: Neu eingefügt am 11. September 2009; Abs. 1 in der Fassung vom 14. Oktober 2020.
 [^14]: Fassung vom 12. Dezember 2013.
 [^15]: Bst. b in der Fassung vom 15. Juni 2016; Bst. a in der Fassung vom 27. September 2018.
 [^16]: Abs. 1 und 2 in der Fassung vom 15. Juni 2016.
 [^17]: Abs. 1 in der Fassung vom 11. September 2009; Abs. 2 in der Fassung vom 14. November 2013.
-[^18]: Abs. 3 in der Fassung vom 14. November 2013; Abs. 1 und 2 in der Fassung vom 15. Juni 2016.
-[^19]: Fassung vom 1. Dezember 2017.
-[^20]: Fassung vom 14. November 2013.
-[^21]: Fassung vom 11. September 2009.
-[^22]: Abs. 1 in der Fassung vom 11. September 2009.
-[^23]: Fassung vom 12. Dezember 2013.
-[^24]: Abs. 1 in der Fassung vom 11. September 2009.
-[^25]: Abl 2002 1286; Änderungen vom 22. Mai 2003 am 1. August 2003 (Abl 2003 975), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 14. November 2013 am 1. Januar 2014 (Abl 2013 2741), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 15. Juni 2016 am 1. Januar 2017 (Abl 2016 1640), vom 1. Dezember 2017 am 1. Januar 2018 (Abl 2018 16) und vom 27. September 2018 am 1. Januar 2019 (Abl 2018 2532) in Kraft getreten.
-[^26]: Neu eingefügt am 15. Juni 2016.
+[^18]: Fassung vom 14. Oktober 2020.
+[^19]: Neu eingefügt am 14. Oktober 2020.
+[^20]: Fassung vom 14. Oktober 2020.
+[^21]: Fassung vom 14. November 2013.
+[^22]: Fassung vom 11. September 2009.
+[^23]: Abs. 1 in der Fassung vom 11. September 2009.
+[^24]: Fassung vom 12. Dezember 2013.
+[^25]: Abs. 1 in der Fassung vom 11. September 2009.
+[^26]: Abl 2002 1286; Änderungen vom 22. Mai 2003 am 1. August 2003 (Abl 2003 975), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 14. November 2013 am 1. Januar 2014 (Abl 2013 2741), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 15. Juni 2016 am 1. Januar 2017 (Abl 2016 1640), vom 1. Dezember 2017 am 1. Januar 2018 (Abl 2018 16), vom 27. September 2018 am 1. Januar 2019 (Abl 2018 2532) und vom 14. Oktober 2020 am 1. Januar 2021 (Abl 2020 2919) in Kraft getreten.
+[^27]: Neu eingefügt am 15. Juni 2016.
+[^28]: Neu eingefügt am 14. Oktober 2020.
