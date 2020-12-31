@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2020-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2719/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation des Conseils et les rapports entre les pouvoirs
 
 (LOCRP)
 
-du 28.03.1996 (état 01.11.2020)
+du 28.03.1996 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -1152,8 +1152,8 @@ ordonne:
 
 <sup>1</sup> Dans le cadre de l'exercice de la haute surveillance, la commission de justice peut notamment:
 
-- a) entendre des représentants du ministère public ainsi que des membres des autorités judiciaires, en général après avoir entendu le président du Tribunal cantonal;
-- b) exiger la production de dossiers administratifs des autorités judiciaires et les consulter.
+- a) \* entendre des représentants du ministère public, des membres des autorités judiciaires et du Conseil de la magistrature après avoir, en principe, entendu le procureur général, le président du Tribunal cantonal et le président du Conseil de la magistrature;
+- b) \* exiger la production de dossiers administratifs du ministère public, des autorités judiciaires et du Conseil de la magistrature, et les consulter.
 
 <sup>2</sup> La commission de justice peut également exercer les droits prévus à l'article 130.
 
@@ -1171,7 +1171,7 @@ ordonne:
 - b) interroger des personnes appelées à fournir des renseignements;
 - c) demander des renseignements écrits ou oraux à des services de l'administration, des membres d'autorité, des fonctionnaires de l'administration cantonale et des particuliers;
 - d) \* faire appel à des experts lorsque son mandat nécessite des connaissances particulières, la présidence entendue;
-- e) exiger la production de tous documents de l'administration cantonale et du Conseil d'Etat, ainsi que des dossiers administratifs des autorités judiciaires;
+- e) \* exiger la production de tous documents de l'administration cantonale et du Conseil d'Etat, ainsi que des dossiers administratifs du ministère public, des autorités judiciaires et du Conseil de la magistrature;
 - f) procéder à des inspections des lieux.
 
 <sup>2</sup> L'administration des preuves est au surplus régie par le code de procédure civile suisse. \*
@@ -1208,11 +1208,11 @@ ordonne:
 
 <sup>2</sup> Si le maintien du secret de fonction l'exige, le Conseil d'Etat peut rédiger un rapport au lieu de produire des dossiers.
 
-<sup>3</sup> Le président du Tribunal cantonal dispose de la même compétence en ce qui concerne les demandes émanant de la commission de justice.
+<sup>3</sup> Le procureur général, respectivement le président du Tribunal cantonal et le président du Conseil de la magistrature disposent de la même compétence en ce qui concerne les demandes émanant de la commission de justice. \*
 
 ###### Art. 136 Consultation des documents
 
-<sup>1</sup> Dans la mesure où l'exercice de la haute surveillance l'exige, les commissions de haute surveillance et leurs sections peuvent consulter des dossiers soumis au secret de fonction, après que le rapport au sens de l'article 135 alinéa 2 a été présenté et après que le Conseil d'Etat ou le président du Tribunal cantonal a été entendu. \*
+<sup>1</sup> Dans la mesure où l'exercice de la haute surveillance l'exige, les commissions de haute surveillance et leurs sections peuvent consulter des dossiers soumis au secret de fonction, après que le rapport au sens de l'article 135 alinéas 2 et 3 a été présenté et après que le Conseil d'Etat, le procureur général, le président du Tribunal cantonal ou le président du Conseil de la magistrature a été entendu. \*
 
 <sup>2</sup> Les autorités ne peuvent pas invoquer le secret de fonction pour refuser la consultation de ces dossiers.
 
@@ -1220,7 +1220,7 @@ ordonne:
 
 <sup>1</sup> La libération du secret de fonction au sens de l'article 135 est superflue lorsque la commission d'enquête parlementaire demande à se faire communiquer des renseignements, à consulter des documents et lorsqu'elle cite des témoins à comparaître.
 
-<sup>2</sup> Après avoir entendu le Conseil d'Etat ou le président du Tribunal cantonal, la commission d'enquête parlementaire détermine quels sont les documents et déclarations soumis au secret de fonction au sens de l'article 14 de la présente loi.
+<sup>2</sup> Après avoir entendu le Conseil d'Etat, le procureur général, le président du Tribunal cantonal ou le président du Conseil de la magistrature, la commission d'enquête parlementaire détermine quels sont les documents et déclarations soumis au secret de fonction au sens de l'article 14 de la présente loi. \*
 
 # 5 Dispositions finales et transitoires
 
@@ -1408,6 +1408,12 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | 16.11.2017 | 01.08.2018 | Art. 139 al. 2 | abrogé | BO/Abl. 48/2017, 25/2018 |
 | 16.11.2017 | 01.08.2018 | Art. 139 al. 3 | abrogé | BO/Abl. 48/2017, 25/2018 |
 | 16.11.2017 | 01.11.2020 | Art. 54 al. 1 | modifié | RO/AGS 2020-080, 2020-081 |
+| 13.09.2019 | 01.01.2021 | Art. 131 al. 1, a) | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 131 al. 1, b) | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 133 al. 1, e) | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 135 al. 3 | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 136 al. 1 | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 137 al. 2 | modifié | RO/AGS 2020-054 |
 
 # Tableau des modifications par disposition
 
@@ -1517,8 +1523,11 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 128 al. 3 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 129 | 11.02.2009 | 01.01.2011 | abrogé | BO/Abl. 13/2009 |
 | Art. 130a | 15.12.2004 | 01.05.2005 | introduit | BO/Abl. 2/2005, 17/2005 |
+| Art. 131 al. 1, a) | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 131 al. 1, b) | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 132 al. 1 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
 | Art. 133 al. 1, d) | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
+| Art. 133 al. 1, e) | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 133 al. 2 | 28.06.2001 | 01.05.2002 | introduit | BO/Abl. 33/2001 |
 | Art. 133 al. 2 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009 |
 | Art. 133 al. 3 | 28.06.2001 | 01.05.2002 | introduit | BO/Abl. 33/2001 |
@@ -1526,7 +1535,10 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 133 al. 5 | 28.06.2001 | 01.05.2002 | introduit | BO/Abl. 33/2001 |
 | Art. 133a | 28.06.2001 | 01.05.2002 | introduit | BO/Abl. 33/2001 |
 | Art. 133b | 28.06.2001 | 01.05.2002 | introduit | BO/Abl. 33/2001 |
+| Art. 135 al. 3 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 136 al. 1 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
+| Art. 136 al. 1 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 137 al. 2 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 138 al. 2 | 16.11.2017 | 01.08.2018 | modifié | BO/Abl. 48/2017, 25/2018 |
 | Art. 138 al. 3 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
 | Art. 139 | 16.11.2017 | 01.08.2018 | titre modifié | BO/Abl. 48/2017, 25/2018 |

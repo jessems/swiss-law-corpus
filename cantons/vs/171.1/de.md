@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2020-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2719/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Räte und die Beziehungen zwischen den Gewa
 
 (GORBG)
 
-vom 28.03.1996 (Stand 01.11.2020)
+vom 28.03.1996 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -1152,8 +1152,8 @@ verordnet:
 
 <sup>1</sup> Im Rahmen der Ausübung der Oberaufsicht kann die Justizkommission namentlich:
 
-- a) die Vertreter der Staatsanwaltschaft und die Mitglieder der Gerichtsbehörden anhören, dies grundsätzlich nach Kontaktnahme mit dem Präsidenten des Kantonsgerichts;
-- b) die Herausgabe der Verwaltungsdossiers der Gerichtsbehörden verlangen und in sie Einsicht nehmen.
+- a) \* die Vertreter der Staatsanwaltschaft und die Mitglieder der Gerichtsbehörden und des Justizrates anhören, dies grundsätzlich nach Kontaktnahme mit dem Generalstaatsanwalt, dem Präsidenten des Kantonsgerichts und dem Präsidenten des Justizrates;
+- b) \* die Herausgabe der Verwaltungsdossiers der Staatsanwaltschaft, der Gerichtsbehörden und des Justizrates verlangen und in sie Einsicht nehmen.
 
 <sup>2</sup> Die Justizkommission kann die in Artikel 130 vorgesehenen Rechte ausüben.
 
@@ -1171,7 +1171,7 @@ verordnet:
 - b) die Personen befragen, die aufgerufen sind, Auskünfte zu erteilen;
 - c) schriftliche oder mündliche Auskünfte von den Dienststellen der Verwaltung, den Behördenmitgliedern, den Beamten der kantonalen Verwaltung und Privatpersonen verlangen;
 - d) \* im Einvernehmen mit dem Präsidium Experten beiziehen, wenn der Auftrag besondere Kenntnisse erfordert;
-- e) die Herausgabe aller Akten der kantonalen Verwaltung und des Staatsrates sowie der Verwaltungsdossiers der Gerichtsbehörden verlangen;
+- e) \* die Herausgabe aller Akten der kantonalen Verwaltung und des Staatsrates sowie der Verwaltungsdossiers der Staatsanwaltschaft, der Gerichtsbehörden und des Justizrates verlangen;
 - f) Ortsschauen vornehmen.
 
 <sup>2</sup> Die Beweiserhebung ist überdies in der Schweizerischen Zivilprozessordnung geregelt. \*
@@ -1208,11 +1208,11 @@ verordnet:
 
 <sup>2</sup> Der Staatsrat kann anstelle der Herausgabe von Amtsakten einen besonderen Bericht erstatten, wenn dies zur Wahrung eines Amtsgeheimnisses unerlässlich ist.
 
-<sup>3</sup> Beim Begehren der Justizkommission steht die entsprechende Befugnis dem Präsidenten des Kantonsgerichts zu.
+<sup>3</sup> Der Generalstaatsanwalt respektive der Präsidenten des Kantonsgerichts und der Präsidenten des Justizrates haben dieselbe Kompetenz, falls das Begehren von der Justizkommission ausgeht. \*
 
 ###### Art. 136 Einsichtnahme in die Akten
 
-<sup>1</sup> Soweit es im Rahmen der Oberaufsicht notwendig ist, können die Oberaufsichtskommissionen und ihre Sektionen nach Vorliegen eines allfälligen Berichtes gemäss Artikel 135 Absatz 2 und nach Anhören des Staatsrates oder des Präsidenten des Kantonsgerichts in die dem Amtsgeheimnis unterstellten Akten Einsicht nehmen. \*
+<sup>1</sup> Soweit es im Rahmen der Oberaufsicht notwendig ist, können die Oberaufsichtskommissionen und ihre Sektionen nach Vorliegen eines allfälligen Berichtes gemäss Artikel 135 Absätze 2 und 3 und nach Anhören des Staatsrates, des Generalstaatsanwaltes, des Präsidenten des Kantonsgerichts oder des Präsidenten des Justizrates in die dem Amtsgeheimnis unterstellten Akten Einsicht nehmen. \*
 
 <sup>2</sup> Die Einsicht in solche Akten können die Behörden nicht mit dem Hinweis auf das Amtsgeheimnis verweigern.
 
@@ -1220,7 +1220,7 @@ verordnet:
 
 <sup>1</sup> Eine Entbindung vom Amtsgeheimnis nach Artikel 135 entfällt bei Begehren um Auskunft und Aktenherausgabe sowie bei Einvernahme durch die parlamentarische Untersuchungskommission.
 
-<sup>2</sup> Die parlamentarische Untersuchungskommission bestimmt nach Anhören des Staatsrates oder des Präsidenten des Kantonsgerichts, welche Aktenstücke oder Äusserungen dem Amtsgeheimnis nach Artikel 14 dieses Gesetzes unterstehen.
+<sup>2</sup> Die parlamentarische Untersuchungskommission bestimmt nach Anhören des Staatsrates, des Generalstaatsanwaltes, des Präsidenten des Kantonsgerichts oder des Präsidenten des Justizrates, welche Aktenstücke oder Äusserungen dem Amtsgeheimnis nach Artikel 14 dieses Gesetzes unterstehen. \*
 
 # 5 Schluss- und Übergangsbestimmungen
 
@@ -1408,6 +1408,12 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | 16.11.2017 | 01.08.2018 | Art. 139 Abs. 2 | aufgehoben | BO/Abl. 48/2017, 25/2018 |
 | 16.11.2017 | 01.08.2018 | Art. 139 Abs. 3 | aufgehoben | BO/Abl. 48/2017, 25/2018 |
 | 16.11.2017 | 01.11.2020 | Art. 54 Abs. 1 | geändert | RO/AGS 2020-080, 2020-081 |
+| 13.09.2019 | 01.01.2021 | Art. 131 Abs. 1, a) | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 131 Abs. 1, b) | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 133 Abs. 1, e) | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 135 Abs. 3 | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 136 Abs. 1 | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 137 Abs. 2 | geändert | RO/AGS 2020-054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1517,8 +1523,11 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 128 Abs. 3 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 129 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009 |
 | Art. 130a | 15.12.2004 | 01.05.2005 | eingefügt | BO/Abl. 2/2005, 17/2005 |
+| Art. 131 Abs. 1, a) | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 131 Abs. 1, b) | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 132 Abs. 1 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
 | Art. 133 Abs. 1, d) | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
+| Art. 133 Abs. 1, e) | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 133 Abs. 2 | 28.06.2001 | 01.05.2002 | eingefügt | BO/Abl. 33/2001 |
 | Art. 133 Abs. 2 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009 |
 | Art. 133 Abs. 3 | 28.06.2001 | 01.05.2002 | eingefügt | BO/Abl. 33/2001 |
@@ -1526,7 +1535,10 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 133 Abs. 5 | 28.06.2001 | 01.05.2002 | eingefügt | BO/Abl. 33/2001 |
 | Art. 133a | 28.06.2001 | 01.05.2002 | eingefügt | BO/Abl. 33/2001 |
 | Art. 133b | 28.06.2001 | 01.05.2002 | eingefügt | BO/Abl. 33/2001 |
+| Art. 135 Abs. 3 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 136 Abs. 1 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
+| Art. 136 Abs. 1 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 137 Abs. 2 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 138 Abs. 2 | 16.11.2017 | 01.08.2018 | geändert | BO/Abl. 48/2017, 25/2018 |
 | Art. 138 Abs. 3 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
 | Art. 139 | 16.11.2017 | 01.08.2018 | Titel geändert | BO/Abl. 48/2017, 25/2018 |
