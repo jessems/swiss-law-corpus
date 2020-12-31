@@ -1,576 +1,203 @@
 ---
 jurisdiction: "UR"
 number: "70.3915"
-title: "VERORDNUNG über Lotterien, gewerbsmässige Wetten und Spiele"
+title: "Verordnung über Geldspiele"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/90271/de"
+version: "2021-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.3915/versions/987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18187"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.3915
-VERORDNUNG
-über Lotterien, gewerbsmässige Wetten und Spiele
-(vom 16. November 20051; Stand am 1. Juli 2006)
+
+Verordnung<br>über Geldspiele
+
+(Geldspielverordnung, GSV)
+
+Vom 18.05.2020 (Stand 01.01.2021)
 
 Der Landrat des Kantons Uri,
-gestützt auf die Bundesgesetzgebung über Lotterien, gewerbsmässige
-Wetten und in Ausführung der Interkantonalen Vereinbarung vom
-7. Januar 2005 über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien
-und Wetten (IVLW)2,
-beschliesst:3
-1. Abschnitt:
-
-Allgemeines
-
-Artikel 1
-
-Geltungsbereich
 
-Diese Verordnung regelt die nach dem Bundesgesetz erlaubten Lotterien,
-Wetten und Spiele mit Ausnahme der Spielautomaten.
-2. Abschnitt:
+gestützt auf Artikel 41 und 127 des Bundesgesetzes vom 29. September 2017 über Geldspiele (Geldspielgesetz, BGS, SR 935.51) und Artikel 90 Absatz 2 der Verfassung des Kantons Uri (RB 1.1101),
 
-Lotterien zu gemeinnützigen oder wohltätigen Zwecken
+beschliesst:
 
-Artikel 24
+# 1 Allgemeine Bestimmungen
 
-Begriffe
+###### Artikel 1 Zweck
 
-1 Grosslotterien sind Lotterieveranstaltungen mit einer Plansumme von
+<sup>1</sup> Diese Verordnung stellt den Vollzug des Geldspielgesetzes sicher. Sie regelt die Zulässigkeit von Gross- und Kleinspielen, die Bewilligung und Aufsicht von Kleinspielen, die zu entrichtenden Abgaben sowie die Verwendung der Reingewinne von Grossspielen.
 
-mehr als Fr. 1.50 pro Kopf der Bevölkerung des Ausgabekantons pro Jahr.
-2 Kleinlotterien sind Lotterieveranstaltungen mit einer Plansumme von
+# 2 Bewilligungen
 
-weniger als Fr. 1.50 pro Kopf der Bevölkerung des Ausgabekantons pro
-Jahr. Die Durchführung von Kleinlotterien ist auf den Ausgabekanton
-beschränkt.
+###### Artikel 2 Zuständigkeiten
 
-AB vom 29. April 1983. Gemäss LRB vom 8. Juni 2005 hat der Landrat beschlossen, diesen Erlass durchgehend geschlechtsneutral zu formulieren.
-2
-RB 70.3911
-3
-Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-4
-Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-1
+<sup>1</sup> Der Regierungsrat bezeichnet die zuständigen Behörden für:
 
-1
+- a) die Bewilligung und Aufsicht von Kleinspielen
+- b) die Erhebung von Abgaben
+- c) die Massnahmen zur Prävention von exzessivem Geldspiel und
+- d) die Beratung- und Behandlungsangebote für spielsuchtgefährdete und spielsüchtige Personen und deren Umfeld
 
-70.3915
-1. Unterabschnitt:5 G r o s s l o t t e r i e n
-Artikel 2a6
+###### Artikel 3 Zulässigkeit von Spielen
 
-Anwendbares Recht
+<sup>1</sup> Im Kanton Uri sind alle im Geldspielgesetz vorgesehenen Gross- und Kleinspiele zulässig.
 
-Grosslotterien zu gemeinnützigen oder wohltätigen Zwecken richten sich
-nach den Bestimmungen der Interkantonalen Vereinbarung über die
-Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal
-oder gesamtschweizerisch durchgeführten Lotterien und Wetten (IVLW).
-Artikel 2b7
+###### Artikel 4 Kleinlotterien
 
-Durchführungsbewilligung
-a) Zuständigkeit und Verfahren
+<sup>1</sup> Gesuche um Bewilligung von Kleinlotterien sind bei der kantonalen Aufsichts- und Vollzugsbehörde bis zum 1. Dezember im Jahr vor der Veranstaltung schriftlich einzureichen.
 
-1 Gestützt auf die Zulassungsverfügung der interkantonalen Lotterie- und
+<sup>2</sup> Der Regierungsrat regelt das weitere Verfahren und legt die Bewilligungsvoraussetzungen fest.
 
-Wettkommission erteilt die zuständige Direktion8 die Durchführungsbewilligung.
-2 Sie berücksichtigt dabei das Suchtpotenzial, das mit der betreffenden
+###### Artikel 5 Kleinlotterien an einem Unterhaltungsanlass
 
-Lotterie verbunden ist, und kann Auflagen und Bedingungen verfügen, die
-die Massnahmen der Zulassungsverfügung zur Suchtprävention
-verschärfen und den Anliegen des Jugendschutzes Rechnung tragen.
-3
+<sup>1</sup> Kleinlotterien an einem Unterhaltungsanlass sind bewilligungspflichtig, sofern die Summe aller Einsätze den Betrag von 5'000 Franken übersteigt.
 
-Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege9, die Gebührenpflicht nach der Gebührenverordnung 10 und dem
-Gebührenreglement11.
-Artikel 2c12
+<sup>2</sup> Werden durch die Organisation oder die Durchführung Dritte beigezogen, dürfen diese mit maximal 15 Prozent der Summe aller Einsätze entschädigt werden.
 
-Durchführungsbewilligung
+<sup>3</sup> Gesuche um Bewilligung von Kleinlotterien an einem Unterhaltungsanlass müssen 30 Tage vor dem Durchführungsdatum beim Gemeinderat des Durchführungsorts eingereicht werden. Der Gemeinderat leitet die Gesuche mit seiner Stellungnahme an die kantonale Aufsichts- und Vollzugsbehörde weiter. Dieses entscheidet über die Bewilligung.
 
-1 Der Regierungsrat kann mit anderen Kantonen vereinbaren, dass die
+<sup>4</sup> Veranstalterinnen und Veranstalter von nicht bewilligungspflichtigen Kleinlotterien unterstehen einer Meldepflicht. Ausgenommen von der Meldepflicht sind Kleinlotterien, die nicht öffentlich angekündigt und in einer geschlossenen Gesellschaft durchgeführt werden und die Summe aller Einsätze den Betrag von 1'500 Franken nicht übersteigt.
 
-Durchführungsbewilligung nur einer einzigen Anbieterin oder einem einzigen
-Anbieter erteilt wird.
-2 Die zuständige Direktion13 hat sich beim Entscheid über die Durchfüh-
+<sup>5</sup> Der Regierungsrat regelt das weitere Verfahren und legt die Bewilligungsvoraussetzungen fest. Er kann bestimmte Spielarten von der Bewilligungspflicht ausnehmen.
 
-rungsbewilligung daran zu halten.
+###### Artikel 6 Spiellokale
 
-Eingefügt durch LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-6
-Eingefügt durch LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-7
-Eingefügt durch LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-8
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-9
-RB 2.2345
-10
-RB 3.2512
-11
-RB 3.2521
-12
-Eingefügt durch LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-13
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-5
+<sup>1</sup> Der Betrieb von Spiellokalen ist bewilligungspflichtig.
 
-2
+<sup>2</sup> Gesuche um Bewilligung von Spiellokalen sind bei der kantonalen Aufsichts- und Bewilligungsbehörde schriftlich einzureichen. Diese entscheidet über die Bewilligung. Der Gemeinderat der Standortgemeinde ist vorgängig anzuhören.
 
-70.3915
-Artikel 2d14
+<sup>3</sup> Spiellokale dürfen werktags von 10:00 bis 22:00 Uhr und an Sonn- und Feiertagen von 13:00 bis 22:00 Uhr geöffnet sein.
 
-Lotteriefonds und Sportfonds
+<sup>4</sup> Zu Spiellokalen dürfen Jugendliche erst zugelassen werden, wenn sie das 16. Altersjahr erfüllt haben. Diese Vorschrift ist beim Zugang zum Spiellokal und im Lokal selbst deutlich anzuschlagen und muss von der Aufsichtsperson kontrolliert werden.
 
-1 Der Kanton errichtet einen Lotteriefonds und einen Sportfonds.
-2 Beide Fonds werden durch die Reinerträge und deren Zinsen gespiesen,
+<sup>5</sup> Der Regierungsrat regelt das weitere Verfahren und legt die Bewilligungsvoraussetzungen fest.
 
-die die Lotterieveranstalterinnen und -veranstalter dem Kanton abliefern.
+# 3 Reingewinne von Grossspielen
 
-3 Der Regierungsrat bestimmt, welche Anteile der Reinerträge den beiden
+###### Artikel 7 Lotteriefonds und Sportfonds
 
-Fonds zugewiesen werden.
-Artikel 2e15
+<sup>1</sup> Der Kanton errichtet einen Lotteriefonds und einen Sportfonds.
 
-Verwendung der Mittel
+<sup>2</sup> Beide Fonds werden durch die Reingewinne und deren Zinsen gespiesen, die Veranstalterinnen und Veranstalter von Geldspielen dem Kanton abliefern.
 
-1 Der Regierungsrat verfügt über den Lotteriefonds und den Sportfonds. Er
+<sup>3</sup> Der Regierungsrat bestimmt, in welchem Verhältnis die Reingewinne den beiden Fonds zugewiesen werden.
 
-kann dieses Recht ganz oder teilweise einer oder mehreren Kommissionen
-delegieren.
-2 Die Mittel dürfen nur für gemeinnützige, wohltätige und kulturelle Zwecke
+###### Artikel 8 Verwendung der Mittel
 
-verwendet werden. Sportliche Zwecke gelten als gemeinnützig, sofern der
-kommerzielle Charakter der unterstützten Massnahme nicht überwiegt.
-3 Im Rahmen des Absatzes 2 sind insbesondere folgende Kriterien zu
+<sup>1</sup> Der Regierungsrat verfügt über den Lotteriefonds und den Sportfonds. Er kann dieses Recht ganz oder teilweise einer oder mehreren Kommissionen übertragen.
 
-berücksichtigen und zu gewichten, um eine Organisation oder eine Massnahme zu unterstützen:
-a) Bedeutung für den Kanton Uri und seine Regionen;
-b) Einmaligkeit oder Seltenheit;
-c) nachhaltende Wirkung;
-d) gesellschaftlicher und kultureller Wert;
-e) Finanzierbarkeit der zu unterstützenden Massnahme.
-4 Aufgaben, die der Kanton kraft einer öffentlich-rechtlichen Verpflichtung zu
+<sup>2</sup> Die Mittel dürfen nur für gemeinnützige Zwecke, namentlich in den Bereichen Kultur, Soziales und Sport, verwendet werden.
 
-erfüllen hat, dürfen nicht mit Mitteln der beiden Fonds unterstützt werden.
-5 Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen aus
+<sup>3</sup> Im Rahmen von Absatz 2 sind insbesondere folgende Kriterien zu berücksichtigen und zu gewichten, um eine Organisation oder eine Massnahme zu unterstützen:
 
-den Fonds.
+- a) Bedeutung für den Kanton Uri und seine Regionen
+- b) Einmaligkeit oder Seltenheit
+- c) nachhaltende Wirkung
+- d) gesellschaftlicher und kultureller Wert
+- e) Finanzierbarkeit der zu unterstützenden Massnahme
 
-6 Der Regierungsrat ordnet das Nähere in einem Reglement.
+<sup>4</sup> Aufgaben, die der Kanton kraft einer öffentlich-rechtlichen Verpflichtung zu erfüllen hat, dürfen nicht mit Mitteln der beiden Fonds unterstützt werden.
 
-Artikel 2f16
+<sup>5</sup> Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen aus den Fonds.
 
-Bericht
+###### Artikel 9 Verfahren
 
-1 Der Regierungsrat veröffentlicht jährlich einen Bericht über die Verwen-
+<sup>1</sup> Der Regierungsrat regelt das Verfahren und legt die weiteren Kriterien für die Gewährung der Beiträge fest.
 
-dung der Fondsmittel.
+<sup>2</sup> Für Beiträge für sportliche Belange gilt die Verordnung über die Förderung des Sports (Sportverordnung, RB 10.4111).
 
-Eingefügt durch LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-15
-Eingefügt durch LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-16
-Eingefügt durch LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-14
+###### Artikel 10 Bericht
 
-3
+<sup>1</sup> Der Regierungsrat veröffentlicht jährlich einen Bericht über die Verwendung der Fondsmittel.
 
-70.3915
-2 Dieser Bericht nennt die unterstützten Projekte und die Namen der aus
+<sup>2</sup> Dieser Bericht nennt die unterstützten Projekte und die Namen der aus den Fonds begünstigten Personen oder Organisationen. Beiträge, die 1'000 Franken nicht übersteigen, müssen nicht erwähnt werden.
 
-den Fonds begünstigten Personen oder Organisationen. Beiträge, die
-Fr. 1 000.– nicht übersteigen, müssen nicht erwähnt werden.
-2. Unterabschnitt:17 K l e i n l o t t e r i e n
-Artikel 3
+###### Artikel 11 Kürzung, Verweigerung oder Rückforderung
 
-Verfahren
-a) Zuständigkeit und Eingabefrist
+<sup>1</sup> Werden Vorschriften dieser Verordnung oder der darauf gestützten Rechtserlasse missachtet, Beiträge zu Unrecht beansprucht oder unterstützte Projekte durch Beitragsberechtigte zweckentfremdet oder zerstört, können Beitragsleistungen gekürzt, verweigert oder zurückgefordert werden.
 
-Wer eine Lotterie zu gemeinnützigen oder wohltätigen Zwecken durchführen
-will, hat der zuständigen Direktion18 bis zum 1. Dezember im Jahr vor der
-Veranstaltung das Gesuch zur Bewilligung schriftlich einzureichen.
-Artikel 4
+<sup>2</sup> Die strafrechtliche Verfolgung bleibt vorbehalten.
 
-b) Gesuchsunterlagen
+###### Artikel 12 Aufsicht über die Gewährung von Beiträgen
 
-1 Das Gesuch muss enthalten:
+<sup>1</sup> Die Finanzkontrolle prüft die Einhaltung der rechtlichen Vorgaben über die Verwendung der Mittel.
 
-a) Name und Sitz der Veranstalterin oder des Veranstalters und die Namen
-der leitenden Organe;
-b) Bezeichnung des Lotteriezwecks und die vorgesehene Verwendung des
-Lotterieertrages;
-c) einen Lotterieplan, der die Zahl der Lose, den Lospreis, die Anzahl und
-Art der Gewinne sowie die Gewinnsumme enthält;
-d) Angaben über die Art und Weise, den Zeitpunkt und die Dauer des
-Losverkaufs, über das Ziehungsverfahren und dessen Durchführung;
-e) die Bezeichnung einer verantwortlichen Person.
-2 Ausserkantonale Veranstalterinnen oder Veranstalter müssen eine im
+# 4 Abgaben
 
-Kanton Uri niedergelassene verantwortliche Person bezeichnen.
+###### Artikel 13 Geschicklichkeitsspielautomaten
 
-3 Die zuständige Direktion19 kann weitere Angaben und die Vorlage aller
+<sup>1</sup> Die Betreiberin oder der Betreiber hat für das Aufstellen und den Betrieb von bewilligungspflichtigen Geschicklichkeitsspielautomaten für jedes einzelne Gerät eine Abgabe zu entrichten.
 
-Belege verlangen, die für die Beurteilung des Gesuchs wesentlich sind.
-Artikel 5
+<sup>2</sup> Der Regierungsrat legt die Abgabe innerhalb folgender Bandbreite fest, wobei er insbesondere die Art des Automaten sowie den mutmasslichen Umsatz berücksichtigt:
 
-Bewilligungsvoraussetzungen
-a) Bedürfnis
+- a) Betreiben eines Automaten mit Geldgewinn oder geldwerten Vorteilen, pro Jahr:
+- b) Betreiben eines Automaten mit geringem Einsatz und Sachgewinn, pro Jahr:
 
-Eine Lotterie wird ganz oder teilweise bewilligt, wenn ein Bedürfnis dafür
-nachgewiesen wird.
+<sup>3</sup> Die Veranlagung erfolgt gestützt auf die Angaben der interkantonalen Aufsichts- und Vollzugsbehörde. Die Veranstalterinnen und Veranstalter haben die für die Veranlagung notwendigen Auskünfte der kantonalen Behörde zu erteilen.
 
-Eingefügt durch LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-18
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-19
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-17
+<sup>4</sup> Der Regierungsrat regelt die Zuständigkeit und das Verfahren zur Abgabeerhebung.
 
-4
+###### Artikel 14 Spiellokale
 
-70.3915
-Artikel 6
+<sup>1</sup> Die Betreiberin oder der Betreiber eines Spiellokals hat eine Abgabe zu entrichten.
 
-b) Gewinnausschüttung
+<sup>2</sup> Die Abgabe beträgt pro Spiellokal 500 Franken pro Jahr.
 
-1 Bargeld- und Naturallotterien können miteinander verbunden werden.
-2 Mindestens vierzig Prozent der Lotteriesumme (Anzahl Lose mal Lospreis)
+<sup>3</sup> Der Regierungsrat regelt die Zuständigkeit und das Verfahren zur Abgabeerhebung.
 
-müssen als Gewinn an die Lotteriespielerinnen und Lotteriespieler ausgerichtet werden.
-Artikel 7
+###### Artikel 15 Kleinspiele
 
-Ziehung und Publikation
+<sup>1</sup> Veranstalterinnen und Veranstalter bewilligungspflichtiger Kleinspiele haben eine Abgabe zu entrichten.
 
-1 Die Ziehung ist unter Beizug einer Amtsperson vorzunehmen.
-2 Die Veranstalterin oder der Veranstalter hat im Amtsblatt zu publizieren:
+<sup>2</sup> Die Abgabe beträgt:
 
-a) den Zeitpunkt der erfolgten Ziehung;
-b) die Bezugsquellen für Ziehungslisten;
-c) den Hinweis darauf, dass Gewinne, welche nicht innert eines halben
-Jahres nach Publikation abgeholt werden, der Veranstalterin oder dem
-Veranstalter verfallen.
-Artikel 8
+- a) für Kleinlotterien und Lotterien an einem Unterhaltungsanlass 1 bis 10 Prozent der Summe aller Einsätze
+- b) für lokale Sportwetten 50 Franken bis 500 Franken pro Wettkampftag
+- c) für kleine Pokerturniere 50 Franken bis 500 Franken pro Turnier und Tag und Veranstaltungsort
 
-Ziehungsprotokoll
+<sup>3</sup> Der Regierungsrat legt die Abgabe innerhalb der Bandbreite gemäss Absatz 2 fest.
 
-1 Innert vierzehn Tagen nach der Ziehung ist der zuständigen Direktion 20 ein
+<sup>4</sup> Der Regierungsrat regelt die Zuständigkeit und das Verfahren zur Abgabeerhebung.
 
-Ziehungsprotokoll zuzustellen.
+# 5 Gebühren und Rechtspflege
 
-2 Das Ziehungsprotokoll muss enthalten:
+###### Artikel 16 Gebühren
 
-a) Angaben über Ort, Zeitpunkt und Durchführung der Ziehung;
-b) Namen und Adressen aller mitwirkenden Personen, insbesondere der
-Amtsperson;
-c) die Ziehungsliste mit den gezogenen Nummern und Treffern.
-Artikel 9
+<sup>1</sup> Die Gebühren für Entscheidungen und Verfügungen nach dieser Verordnung und der darauf gestützten Rechtserlasse richten sich nach der Gebührenverordnung (RB 3.2512) und dem Gebürenreglement (RB 3.2521).
 
-Lotterieabrechnung
+###### Artikel 17 Rechtspflege
 
-1 Innert dreissig Tagen nach Ausrichtung aller Gewinne oder nach deren
+<sup>1</sup> Die Rechtspflege richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-Verfall gemäss Artikel 7 Absatz 2 Buchstabe c ist der zuständigen Direktion21 eine Abrechnung zuzustellen.
-2 Die Lotterieabrechnung muss folgende Angaben enthalten:
+# 6 Schlussbestimmungen
 
-a) die Gesamtzahl der verkauften Lose und den Gesamterlös aus dem
-Losverkauf;
-b) die Unkosten der Lotteriedurchführung;
-c) die ausgerichtete Gewinnsumme;
-20
-21
+###### Artikel 18 Aufhebung bisherigen Rechts
 
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-5
+- 1. Verordnung über Geldspielautomaten und Spiellokale vom 7. April 1982
+- 2. Verordnung über Lotterien, gewerbsmässige Wetten und Spiele vom 20. April 1983
 
-70.3915
-d) die den Veranstalterinnen oder Veranstaltern zufallende Gewinnsumme;
-e) den Lotteriereinertrag;
-f) die Art der Verwendung des Reinertrages.
-Artikel 10
+###### Artikel 19 Inkrafttreten
 
-Kontrolle
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-Die zuständige Direktion22 überwacht die Durchführung der Lotterien. Sie ist
-befugt, jederzeit Einsicht in die Akten der Veranstalterin oder des Veranstalters zu nehmen und sich über die richtige Durchführung der Lotterie zu
-vergewissern.
-Artikel 11
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^1].
 
-Gebühren
+AB 29.05.2020
 
-1 Die Veranstalterin oder der Veranstalter hat eine Gebühr in der Höhe von
+# Änderungstabelle - Nach Beschluss
 
-zwei Prozent der Lotteriesumme zu bezahlen.
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 18.05.2020 | 01.01.2021 | Erlass | Erstfassung | AB 29.05.2020 |
 
-2 Die Gebühr wird fällig bei Beginn des Losverkaufs. Eine Gebührenminde-
+# Änderungstabelle - Nach Artikel
 
-rung bei unbefriedigendem Losverkauf wird nicht gewährt.
-Artikel 12
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.05.2020 | 01.01.2021 | Erstfassung | AB 29.05.2020 |
 
-Erleichterungen
-
-Wenn die Lotteriesumme den Betrag von 5 000 Franken nicht übersteigt,
-kann die zuständige Direktion23 Erleichterungen im Kontrollaufwand zugestehen. Die einwandfreie Durchführung der Lotterie muss gewährleistet
-bleiben.
-Artikel 12a24
-3. Abschnitt:
-
-Unterhaltungslotterien
-
-Artikel 13
-
-Begriff
-
-1 Als Unterhaltungslotterie werden Tombolas und Lottos bezeichnet, deren
-
-Gewinne nicht in Geldbeträgen bestehen und die in unmittelbarem
-Zusammenhang mit einem Unterhaltungsanlass durchgeführt werden.
-2 Eine Lottoveranstaltung gilt als Unterhaltungsanlass.
-
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Aufgehoben durch LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2006).
-22
-23
-24
-
-6
-
-70.3915
-Artikel 14
-
-Bewilligungspflicht
-
-1 Die Durchführung von Unterhaltungslotterien ist bewilligungspflichtig.
-2 Unterhaltungslotterien, die nicht öffentlich angekündigt, in einer geschlos-
-
-senen Gesellschaft durchgeführt werden und deren Lotteriesumme 1 500
-Franken nicht übersteigt, sind weder bewilligungs- noch gebührenpflichtig.
-Artikel 15
-
-Verfahren
-a) Zuständigkeit
-
-1 Gesuche um Bewilligung von Unterhaltungslotterien müssen 30 Tage vor
-
-dem Durchführungsdatum beim Gemeinderat des Durchführungsortes
-eingereicht werden.
-
-2 Der Gemeinderat leitet Gesuche mit seiner Stellungnahme an die zustän-
-
-dige Direktion25 weiter. Diese entscheidet über die Bewilligung.
-Artikel 16
-
-b) Gesuchsunterlagen
-
-1 Das Gesuch muss enthalten:
-
-a) Name und Sitz der Veranstalterin oder des Veranstalters;
-b) Angabe der Grössenordnung der vorgesehenen Lotteriesumme,
-c) Angaben über die Art und Weise, den Zeitpunkt und den Ort der Durchführung des Unterhaltungsanlasses;
-d) die Bezeichnung einer verantwortlichen Person.
-2 Der Gemeinderat und die zuständige Direktion 26 können weitere Angaben
-
-und die Vorlage aller Belege verlangen, die für die Beurteilung des Gesuches wesentlich sind.
-Artikel 17
-
-Bewilligungsvoraussetzungen
-a) Veranstalterinnen oder Veranstalter
-
-Veranstalterinnen oder Veranstalter von Unterhaltungslotterien können nur
-Vereine oder andere juristische Personen mit Sitz im Kanton Uri sein.
-Artikel 18
-
-b) zulässige Lotteriesumme
-
-1 Die Lotteriesumme bei Unterhaltungslotterien darf 10 000 Franken nicht
-
-übersteigen.
-
-25
-26
-
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-
-7
-
-70.3915
-2 Die zuständige Direktion27 kann Vereinen, die ein besonderes Bedürfnis
-
-nachweisen, eine Lotteriesumme von maximal 20 000 Franken bewilligen.
-Artikel 19
-
-c) Gewinnanteil
-
-Mindestens vierzig Prozent der Lotteriesumme müssen als Gewinn an die
-Lotteriespielerinnen und Lotteriespieler ausgerichtet werden.
-Artikel 20
-
-d) zahlenmässige Beschränkung
-
-1 Der gleichen Gesuchstellerin oder dem gleichen Gesuchsteller können pro
-
-Jahr höchstens zwei Bewilligungen für Unterhaltungslotterien erteilt werden.
-Dabei wird nur eine Lottoveranstaltung bewilligt.
-2 Lottoveranstaltungen dürfen nur zusammenhängend, höchstens auf drei
-
-Tage verteilt, durchgeführt werden.
-Artikel 21
-
-Durchführung und Kontrolle
-
-1 Die zuständige Direktion28 überwacht die Durchführung der Unterhaltungs-
-
-lotterien. Sie kann Durchführungsrichtlinien erlassen.
-
-2 Innert dreissig Tagen nach Abschluss der Unterhaltungslotterie ist der
-
-zuständigen Direktion29 eine Lotterieabrechnung nach Artikel 9 Absatz 2
-einzureichen.
-Artikel 22
-
-Gebühr
-
-1 Die Veranstalterin oder der Veranstalter hat eine Gebühr von zwei Prozent
-
-der Lotteriesumme zu bezahlen.
-
-2 Die Gebühr wird bei Beginn des Unterhaltungsanlasses fällig.
-
-4. Abschnitt:
-
-Spiele und Wetten
-
-Artikel 23
-
-Verbot von Spielen
-
-Karten-, Würfel-, Hazard-, Roulette- und ähnliche Spiele sind verboten,
-wenn sie mit Einsätzen gespielt werden, die das Gewinnen und Verlieren
-erheblicher Beträge in verhältnismässig kurzer Zeit ermöglichen, wodurch
-das Spiel den Unterhaltungscharakter verliert.
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-29
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-27
-28
-
-8
-
-70.3915
-Artikel 24
-
-Wetten
-
-Die gewerbsmässige Vermittlung und Eingehung von Wetten am Totalisator
-bei Sportveranstaltungen (insbesondere Pferde- und Bootsrennen sowie
-Fussballspielen) kann vom Regierungsrat bewilligt werden. Dieser setzt die
-Bedingungen im Einzelfall fest.
-5. Abschnitt:
-
-Handel mit Prämienlosen
-
-Artikel 25
-
-Bewilligungspflicht
-
-1 Der gewerbsmässige Handel mit Prämienlosen ist bewilligungspflichtig.
-2 Der Regierungsrat erteilt die Bewilligung und legt die Auflagen im Einzel-
-
-fall fest.
-
-6. Abschnitt:
-
-Strafbestimmungen
-
-Artikel 2630
-
-Straftatbestände
-
-Mit Busse wird bestraft:
-a) wer ohne die notwendige Bewilligung eine Lotterie durchführt, mit Prämienlosen handelt oder Wetten durchführt;
-b) wer die Auflagen und Bedingungen einer Zulassungs- oder Durchführungsbewilligung missachtet;
-c) wer den Bestimmungen über Unterhaltungslotterien zuwiderhandelt;
-d) wer an verbotenen Spielen teilnimmt.
-Artikel 27
-
-Strafverfahren
-
-1 Die Artikel 43 bis 46 sowie die Artikel 48 bis 50 des Bundesgesetzes vom
-
-8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten 31
-finden auf das kantonale Strafverfahren wegen Verletzung kantonaler
-Tatbestände Anwendung.
-
-2 Im Übrigen richtet sich das Strafverfahren nach dem Gerichtsorganisati-
-
-onsgesetz32 und der Strafprozessordnung33.
-
-Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Juli 2006
-(AB vom 25. November 2005).
-31
-SR 935.51
-32
-RB 2.3221
-33
-RB 3.9222
-30
-
-9
-
-70.3915
-7. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 28
-
-Meldepflicht
-
-1 Die zuständige Direktion34 erfüllt die in der Bundesgesetzgebung vorgese-
-
-henen Meldepflichten an die Bundesstellen.
-
-2 Die kantonalen Gerichte haben alle Urteile nach Artikel 52 des Bundesge-
-
-setzes35 der zuständigen Direktion36 mitzuteilen.
-Artikel 29
-
-Aufhebung bisherigen Rechts
-
-Die kantonale Vollziehungsverordnung vom 7. April 1927 zum Bundesgesetz betreffend die Lotterien und gewerbsmässigen Wetten 37 wird aufgehoben.
-Artikel 30
-
-Referendum und Inkrafttreten
-
-1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt das Inkrafttreten38.
-
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-SR 935.51
-36
-Sicherheitsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-37
-RB 70.3911
-38
-Vom Regierungsrat in Kraft gesetzt auf den 1. September 1983 (AB vom 5. August 1983).
-34
-35
-
-10
+[^1]: Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2021 (AB vom 13. November 2020).
