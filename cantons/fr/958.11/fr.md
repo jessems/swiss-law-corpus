@@ -1,120 +1,238 @@
 ---
 jurisdiction: "FR"
 number: "958.11"
-title: "Ausführungsreglement zum Lotteriegesetz"
+title: "Geldspielverordnung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.11/versions/6339/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.11/versions/6782/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5910"
 format: "lexwork"
 ---
 
 958.11
 
-Règlement d'exécution de la loi sur les loteries
+Ordonnance sur les jeux d'argent
 
-du 01.05.2001 (version entrée en vigueur le 01.01.2003)
+(OAJAr)
+
+du 14.12.2020 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi du 14 décembre 2000 sur les loteries;
+Vu la loi du 17 septembre 2020 sur les jeux d'argent (LAJAr);
 
-Sur la proposition de la Direction de la justice, de la police et des affaires militaires,
+Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête:
 
-# 1 Loteries
+# 1 Jeux d'adresse de grande envergure
 
-###### Art. 1 Demande d'autorisation
+###### Art. 1 Taxe d'exploitation
 
-<sup>1</sup> La demande d'autorisation d'organiser une loterie est adressée par écrit au Service de la police du commerce (ci-après: le Service), accompagnée des renseignements suivants:
+<sup>1</sup> La personne exploitant des jeux d'adresse de grande envergure transmet chaque année au Service de la police du commerce (ci-après: le Service) la liste des jeux exploités, accompagnée de l'autorisation de l'autorité intercantonale et de la période d'exploitation de chaque appareil.
 
-- a) les nom et adresse de la corporation, de l'institution, du groupement de personnes ou de la fondation sollicitant l'autorisation;
-- b) le but auquel est destiné le produit de la loterie;
-- c) le genre et la valeur totale des lots;
-- d) le nombre de billets émis et le prix du billet;
-- e) la durée d'exploitation de la loterie;
-- f) la date du tirage.
+###### Art. 2 Voies de droit
 
-###### Art. 2 Délai
+<sup>1</sup> Les décisions fixant la taxe d'exploitation d'un jeu d'adresse de grande envergure peuvent, dans les trente jours, faire l'objet d'une réclamation auprès du Service.
 
-<sup>1</sup> La demande d'autorisation doit être faite au plus tard trente jours avant la mise en circulation des billets.
+<sup>2</sup> Les décisions sur réclamation sont sujettes à recours au Tribunal cantonal.
 
-# 2 Paris professionnels
+# 2 Salles de jeux
 
-###### Art. 3 Demande d'autorisation
+###### Art. 3 Procédure de requête pour une nouvelle salle de jeu
 
-<sup>1</sup> La demande d'autorisation d'organiser des paris professionnels est adressée par écrit au Service, accompagnée des renseignements mentionnés à l'article premier let. a.
+<sup>1</sup> La demande de patente pour une nouvelle salle de jeu est adressée par écrit au Service, accompagnée des documents et renseignements suivants:
 
-<sup>2</sup> Elle doit en outre contenir les renseignements et documents suivants:
+- a) une copie du permis de construire;
+- b) un extrait du registre foncier ou de l'acte notarié attestant que le requérant ou la requérante est propriétaire ou le consentement écrit de celui-ci ou de celle-ci;
+- c) la dénomination de la salle;
+- d) un extrait du casier judiciaire du requérant ou de la requérante;
+- e) une autorisation de séjour pour les requérants ou requérantes étrangers ressortant d'un Etat non-membre de l'Union européenne ou de l'Association européenne de libre-échange;
+- f) une attestation de la justice de paix attestant que le requérant ou la requérante dispose de l'exercice des droits civils;
+- g) une attestation de domicile;
+- h) une déclaration de l'office des poursuites et de l'office des faillites du ou des domiciles du requérant ou de la requérante pour les cinq années précédentes, attestant l'absence d'actes de défaut de biens;
+- i) un curriculum vitæ.
 
-- a) un acte constitutif ou des statuts;
-- b) un règlement de course;
-- c) les décisions d'homologation des terminaux utilisés;
-- d) une description du site d'implantation ainsi qu'une copie du permis d'aménager ou de construire.
+<sup>2</sup> Les requérants ou requérantes étrangers doivent fournir, en lieu et place des documents énumérés à l'alinéa 1 let. d, f et h, les documents jugés équivalents ou les attestations nécessaires délivrées par l'autorité compétente du pays d'origine.
 
-###### Art. 4 Délai
+<sup>3</sup> Lorsque la patente est accordée à une personne gérante responsable pour le compte d'une personne morale, conformément à l'article 12 LAJAr, la demande doit être complétée par les documents suivants:
 
-<sup>1</sup> La demande d'autorisation doit être faite au plus tard nonante jours avant l'ouverture des paris.
+- a) un extrait du registre du commerce;
+- b) un extrait de l'office des poursuites du siège de la personne morale pour les cinq années précédentes;
+- c) en lieu et place des documents visés par l'alinéa 1 let. b, un extrait du registre foncier ou de l'acte notarié attestant que la personne morale est propriétaire ou le consentement écrit de celle-ci.
 
-###### Art. 5 Calcul de la taxe
+<sup>4</sup> Les documents visés à l'alinéa 1 let. d, f, g et h ainsi qu'à l'alinéa 3 let. b ne doivent pas dater, lors de leur production, de plus de trois mois.
 
-<sup>1</sup> Pour permettre le calcul de la taxe, l'organisateur ou l'organisatrice est tenu/e de remettre mensuellement au Service un rapport détaillé sur les résultats financiers réalisés.
+###### Art. 4 Procédure de requête pour une salle de jeu en activité
 
-# 3 Lotos
+<sup>1</sup> En cas de reprise d'une salle de jeu en activité, la demande de patente est adressée par écrit au Service, accompagnée des documents énumérés à l'article 3 al. 1 let. b à i.
 
-###### Art. 6 Demande d'autorisation
+###### Art. 5 Constitution du dossier
 
-<sup>1</sup> La demande d'autorisation d'organiser un loto est adressée par écrit au préfet, accompagnée des renseignements énumérés à l'article premier let. a à d.
+<sup>1</sup> Le Service procède au contrôle des documents produits et constitue le dossier nécessaire à l'examen de la demande.
 
-<sup>2</sup> Elle doit en outre mentionner:
+<sup>2</sup> Sur requête de l'autorité de décision, il peut exiger d'autres renseignements.
 
-- a) la date et le lieu précis du loto;
-- b) la valeur des lots mis en jeu;
-- c) le cas échéant, le montant de la rétribution allouée à un tiers organisateur et les coordonnées précises de ce dernier.
+###### Art. 6 Délais
 
-###### Art. 7 Délai
+<sup>1</sup> La demande de patente pour une nouvelle salle de jeu doit être précédée d'une demande de permis de construire. Afin que la coordination des procédures soit garantie, le respect des exigences formulées par les organes chargés d'appliquer la loi sur l'aménagement du territoire et les constructions demeure expressément réservé dans la décision d'octroi de patente.
 
-<sup>1</sup> La demande d'autorisation doit être faite au plus tard trente jours avant la manifestation.
+<sup>2</sup> En cas de reprise d'une salle de jeu en activité, la demande de patente doit être faite au moins soixante jours avant le début de l'exploitation.
 
-###### Art. 8 Communication
+###### Art. 7 Procédure de préavis
 
-<sup>1</sup> Le préfet communique chaque autorisation à la commune sur le territoire de laquelle le loto est organisé.
+<sup>1</sup> Toute demande de patente pour une nouvelle salle de jeu ou pour la reprise d'une salle de jeu en activité est soumise aux préavis des autorités communale et préfectorale.
 
-# 4 Dispositions finales
+###### Art. 8 Activités d'une salle de jeu
 
-###### Art. 9 Abrogation
+<sup>1</sup> Les salles de jeu sont affectées exclusivement à l'exploitation de jeux d'adresse de grande envergure et à l'exploitation de jeux de distraction au sens de la loi sur l'exercice du commerce.
 
-<sup>1</sup> L'arrêté du 19 décembre 1972 concernant les loteries, tombolas, lotos et autres jeux publics avec prix (RSF 958.11) est abrogé.
+<sup>2</sup> La vente et le service de mets et de boissons y sont notamment interdits.
 
-###### Art. 10 Modification
+<sup>3</sup> Cette interdiction n'englobe pas la mise à disposition d'un distributeur automatique de boissons sans alcool et d'aliments.
 
-<sup>1</sup> Le tarif du 9 janvier 1968 des émoluments administratifs (RSF 126.21) est modifié comme il suit:
+###### Art. 9 Echéance et renouvellement de patente
 
-...
+<sup>1</sup> La durée de validité d'une patente de salle de jeu échoit le 31 décembre.
 
-###### Art. 11 Entrée en vigueur et publication
+<sup>2</sup> Avant de procéder au renouvellement, le Service requiert le préavis du préfet et de la commune.
 
-<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> juillet 2001.
+###### Art. 10 Retrait de patente
 
-<sup>2</sup> Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
+<sup>1</sup> Dans les cas de retrait de patente visés par l'article 15 LAJAr, l'autorité statue après avoir donné à l'exploitant ou à l'exploitante l'occasion de se déterminer, conformément au code de procédure et de juridiction administrative.
 
-BL/AGS 2001 f 213 / d 216
+<sup>2</sup> Le retrait facultatif est, dans les cas de peu de gravité, remplacé par un avertissement.
+
+<sup>3</sup> Si les circonstances le justifient, l'autorité compétente requiert le préavis du préfet et de la Police cantonale.
+
+###### Art. 11 Emoluments
+
+<sup>1</sup> L'octroi d'une patente de salle de jeu est soumis au paiement d'un émolument de 500 à 800 francs.
+
+<sup>2</sup> En cas de reprise d'une salle de jeu en activité ou de renouvellement de patente, l'émolument est fixé à 300 francs.
+
+<sup>3</sup> Pour tout refus ou retrait de patente, l'autorité compétente perçoit un émolument de 100 à 300 francs.
+
+# 3 Petits tournois de poker
+
+###### Art. 12 Procédure de requête
+
+<sup>1</sup> La demande d'autorisation d'exploiter un petit tournoi de poker est adressée par écrit au Service, accompagnée des documents et renseignements suivants:
+
+- a) le nom de la personne morale requérante;
+- b) un extrait du registre du commerce;
+- c) une attestation de l'office des poursuites du siège de la personne requérante pour les cinq années précédentes, attestant l'absence d'actes de défaut de biens;
+- d) l'identité et les coordonnées complètes des organisateurs et organisatrices du tournoi;
+- e) un extrait du casier judiciaire pour chaque organisateur ou organisatrice;
+- f) une déclaration de l'office des poursuites du ou des domiciles de chaque organisateur ou organisatrice pour les cinq années précédentes, attestant l'absence d'actes de défaut de biens;
+- g) le nom et l'adresse de chaque lieu destiné à abriter le tournoi et le consentement écrit du ou de la propriétaire;
+- h) la période d'exploitation ainsi que les dates et les horaires du tournoi;
+- i) le déroulement et les règles du jeu;
+- j) les informations sur la protection des joueurs et joueuses contre le jeu excessif.
+
+<sup>2</sup> Les organisateurs ou organisatrices étrangers doivent fournir, en lieu et place des documents énumérés à l'alinéa 1 let. e et f, les documents jugés équivalents ou les attestations nécessaires délivrées par l'autorité compétente du pays d'origine.
+
+<sup>3</sup> Les documents visés à l'alinéa 1 let. c, e et f ne doivent pas dater, lors de leur production, de plus de trois mois.
+
+<sup>4</sup> Pour un tournoi régulier, la demande doit en outre être complétée par les documents suivants:
+
+- a) un plan de mesures concrètes pour lutter contre le jeu excessif et le jeu illégal;
+- b) un concept de formation régulière du personnel;
+- c) un système d'interdiction de participation au tournoi pour les organisateurs et organisatrices et pour leur personnel;
+- d) un système de traçage des joueurs et joueuses.
+
+###### Art. 13 Constitution du dossier
+
+<sup>1</sup> Le Service procède au contrôle des documents produits et constitue le dossier nécessaire à l'examen de la demande.
+
+<sup>2</sup> Au besoin, il exige d'autres renseignements.
+
+###### Art. 14 Délai
+
+<sup>1</sup> La demande d'autorisation doit être faite au moins soixante jours avant le début de l'exploitation.
+
+###### Art. 15 Procédure de préavis
+
+<sup>1</sup> Toute demande d'autorisation d'exploiter un petit tournoi de poker est soumise aux préavis des autorités communale et préfectorale, de la Police cantonale et de la Direction chargée de la prévention du jeu excessif, soit la Direction de la santé et des affaires sociales.
+
+###### Art. 16 Renouvellement d'autorisation
+
+<sup>1</sup> Avant de procéder au renouvellement de l'autorisation, le Service procède à un réexamen du dossier.
+
+<sup>2</sup> Il exige de l'exploitant ou de l'exploitante la production de nouveaux documents.
+
+<sup>3</sup> Il sollicite au besoin le préavis des autorités énumérées à l'article 15.
+
+###### Art. 17 Emoluments
+
+<sup>1</sup> L'octroi d'une autorisation d'exploiter un petit tournoi de poker occasionnel est soumis au paiement d'un émolument de 150 francs.
+
+<sup>2</sup> L'octroi d'une autorisation semestrielle d'exploiter un petit tournoi de poker régulier est soumis au paiement d'un émolument de 1000 francs.
+
+# 4 Petites loteries et lotos
+
+###### Art. 18 Procédure de requête pour une petite loterie
+
+<sup>1</sup> La demande d'autorisation d'exploiter une petite loterie est adressée par écrit au Service, accompagnée des renseignements suivants:
+
+- a) le nom de la personne morale requérante;
+- b) l'utilisation prévue des bénéfices nets réalisés;
+- c) si la loterie est confiée à un tiers organisateur, le nom de ce dernier et le but d'utilité publique qu'il poursuit;
+- d) le concept du jeu garantissant sa transparence et un risque faible de jeu excessif;
+- e) le montant maximal de la mise;
+- f) la somme totale des mises;
+- g) le plan de redistribution aux joueurs et joueuses;
+- h) la proportion de billets gagnants;
+- i) la durée de la loterie.
+
+###### Art. 19 Procédure de requête pour un loto
+
+<sup>1</sup> La demande d'autorisation d'exploiter un loto est adressée par écrit au préfet, accompagnée des renseignements énumérés à l'article 18 al. 1 let. a à h.
+
+<sup>2</sup> L'exploitant ou l'exploitante indique en outre la date et le lieu de la réunion récréative.
+
+###### Art. 20 Délai
+
+<sup>1</sup> La demande d'autorisation doit être faite au moins trente jours avant le début de l'exploitation.
+
+###### Art. 21 Emolument
+
+<sup>1</sup> L'octroi d'une autorisation d'exploiter une petite loterie ou un loto est soumis au paiement d'un émolument de 100 francs.
+
+# 5 Tombolas
+
+###### Art. 22 Annonce préalable
+
+<sup>1</sup> L'exploitant ou l'exploitante d'une tombola, soit d'une petite loterie ou d'un loto organisés à l'occasion d'une réunion récréative, dont la valeur des mises ne dépasse pas 50'000 francs et dont les lots sont uniquement en nature, communique au préfet, préalablement à son déroulement, les informations suivantes:
+
+- a) le lieu et la date de la manifestation;
+- b) la somme totale des mises;
+- c) le genre de lots.
+
+# 6 Dispositions communes
+
+###### Art. 23 Débiteur
+
+<sup>1</sup> Les émoluments auxquels sont soumises les autorisations d'exploiter un jeu de petite envergure sont dus par la personne titulaire de l'autorisation.
+
+###### Art. 24 Intérêts de retard
+
+<sup>1</sup> Des intérêts de retard sont dus dès l'échéance mentionnée sur la facture.
+
+<sup>2</sup> Leur taux correspond à celui qui est fixé chaque année en matière de créances fiscales par la Direction dont relèvent les impôts directs, soit la Direction des finances.
+
+2020_183
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 01.05.2001 | Acte | acte de base | 01.07.2001 | BL/AGS 2001 f 213 / d 216 |
-| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 5 | modifié | 01.01.2003 | 2002_120 |
+| 14.12.2020 | Acte | acte de base | 01.01.2021 | 2020_183 |
+| 24.02.2021 | Art. 19 al. 1 | modifié | 01.01.2021 | 2021_029 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 01.05.2001 | 01.07.2001 | BL/AGS 2001 f 213 / d 216 |
-| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Acte | acte de base | 14.12.2020 | 01.01.2021 | 2020_183 |
+| Art. 19 al. 1 | modifié | 24.02.2021 | 01.01.2021 | 2021_029 |
