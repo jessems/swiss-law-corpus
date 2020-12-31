@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "640.100"
 title: "Gesetz über den Zivilschutz des Kantons Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52700/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/238022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9901"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Gesetz über den Zivilschutz des Kantons Graubünden
 (Zivilschutzgesetz)
-Vom 17. Juni 2015 (Stand 1. Januar 2016)
+Vom 17. Juni 2015 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf das Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz2) sowie Art. 79 der Kantonsverfassung3),
-nach Einsicht in die Botschaft der Regierung vom 17. Februar 2015 4),
+nach Einsicht in die Botschaft der Regierung vom 17. Februar 20154),
 beschliesst:
 
 1. Allgemeines
@@ -137,7 +137,8 @@ Einsätze zu Gunsten der Gemeinschaft
 Schutzdienstpflichtige können für einen Einsatz zu Gunsten der Gemeinschaft eingesetzt werden, wenn es sich um einen Anlass von überregionalem oder kantonalem
 Interesse handelt.
 2
-Die Gesuchstellerin oder der Gesuchsteller hat die für den Arbeitseinsatz notwendigen Sachmittel und eine Einsatzleitung bereitzustellen und die vom Kanton nicht ge tragenen Kosten zu übernehmen.
+Die Gesuchstellerin oder der Gesuchsteller hat die für den Arbeitseinsatz notwendigen Sachmittel und eine Einsatzleitung bereitzustellen und die vom Kanton nicht
+getragenen Kosten zu übernehmen.
 
 3. Schutzbauten
 Art. 8
@@ -176,8 +177,8 @@ m)
 n)
 o)
 
-die Bewilligung der Aufhebung und die Anordnung der Wiederherstellung von
-Schutzräumen;
+die Bewilligung der Aufhebung und die Anordnung der Wiederherstellung
+von Schutzräumen;
 die Baukontrollen von öffentlichen Schutzräumen und von Schutzanlagen;
 die Schlusskontrollen von Schutzräumen;
 die Kontrollen der Betriebsbereitschaft und des Unterhalts der Schutzbauten
@@ -265,7 +266,7 @@ Die Spezialfinanzierung wird mit den vom Kanton erhobenen Ersatzbeiträgen gespi
 Das Vermögen der Spezialfinanzierung ist marktkonform zu verzinsen.
 4
 Die jährlich anfallenden Kosten gemäss Artikel 16 Absatz 1 können bis zu maximal einem Drittel der Spezialfinanzierung belastet werden, sofern die Finanzierung
-der Beiträge des Kantons an die anerkannten Mehrkosten der Erstellung von öffent lichen Schutzräumen zur Behebung des Schutzplatzdefizites und an die anerkannten
+der Beiträge des Kantons an die anerkannten Mehrkosten der Erstellung von öffentlichen Schutzräumen zur Behebung des Schutzplatzdefizites und an die anerkannten
 Kosten der Erneuerung privater Schutzräume gesichert ist.
 Art. 16
 Kanton
@@ -351,8 +352,8 @@ c)
 den mit der Kontrolle des Schutzraumes beauftragten Personen den Zutritt zu
 den Schutzräumen nicht gewährt.
 2
-Handelt die Täterin oder der Täter berufsmässig mit Immobilien oder wurde die Tat
-wiederholt begangen, so kann auf Busse bis 100 000 Franken erkannt werden.
+Handelt die Täterin oder der Täter berufsmässig mit Immobilien oder wurde die
+Tat wiederholt begangen, so kann auf Busse bis 100 000 Franken erkannt werden.
 3
 Wer die Tat fahrlässig begeht, wird mit Busse bis 10 000 Franken bestraft.
 4
@@ -369,41 +370,74 @@ dem Zivilschutz.
 7
 
 640.100
+6. Übergangsbestimmung *
+Art. 21 *
+Befristete Verlängerung der Schutzdienstpflicht
+1
+Die Schutzdienstpflicht für Schutzdienstpflichtige, die bei Inkrafttreten des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz bereits zwölf Jahre
+schutzdienstpflichtig waren oder 245 Diensttage geleistet haben, wird bis zum Ende
+des Jahres, in dem sie 40 Jahre alt werden, verlängert.
+2
+Die Verlängerung der Schutzdienstpflicht gilt bis zum 31. Dezember 2025.
+
+8
+
+640.100
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 17.06.2015
-
-8
+08.12.2020
+08.12.2020
 
 Inkrafttreten
 01.01.2016
+01.01.2021
+01.01.2021
 
 Element
 Erlass
+Titel 6.
+Art. 21
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-039
+2021-015
+2021-015
+
+9
 
 640.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Titel 6.
+Art. 21
+
+10
 
 Beschluss
 17.06.2015
+08.12.2020
+08.12.2020
 
 Inkrafttreten
 01.01.2016
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-039
-
-9
+2021-015
+2021-015
