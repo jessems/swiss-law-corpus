@@ -3,493 +3,242 @@ jurisdiction: "VS"
 number: "412.500"
 title: "Vollzugsreglement zum Gesetz über den kantonalen Berufsbildungsfonds"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/98785/de"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.500/versions/2753/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19340"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.500
 
-Vollzugsreglement zum Gesetz über den
-kantonalen Berufsbildungsfonds
-vom 03.05.2006 (Stand 01.01.2013)
+Vollzugsreglement zum Gesetz über den kantonalen Berufsbildungsfonds
+
+vom 03.05.2006 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen das Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung;
-eingesehen das Gesetz über den kantonalen Berufsbildungsfonds vom 17.
-Juni 2005 (GBBF);
+
+eingesehen das Gesetz über den kantonalen Berufsbildungsfonds vom 17. Juni 2005 (GBBF);
+
 eingesehen das Gesetz über die Familienzulagen an die selbständigerwerbenden Landwirte vom 6. Februar 1958 (FZSG);
-eingesehen das Gesetz über die Familienzulagen an die Arbeitnehmer und
-über den kantonalen Familienfonds vom 20. Mai 1949;
+
+eingesehen das Gesetz über die Familienzulagen an die Arbeitnehmer und über den kantonalen Familienfonds vom 20. Mai 1949;
+
 auf Antrag des Departements für Erziehung, Kultur und Sport,
+
 beschliesst:
 
-1 Inkasso-Modalitäten
-Art. 1
+# 1 Inkasso-Modalitäten
 
-Beitragserhebung und Übermittlung an den kantonalen Berufsbildungsfonds
+###### Art. 1 Beitragserhebung und Übermittlung an den kantonalen Berufsbildungsfonds
 
-Der Staatsrat legt jedes Jahr im September den Beitragssatz für das folgende Jahr fest.
-1
+<sup>1</sup> Der Staatsrat legt jedes Jahr im September den Beitragssatz für das folgende Jahr fest.
 
-Die Familienzulagenkassen erheben von den Arbeitgebern einen zusätzlichen Beitrag zum ordentlichen Familienzulagenbeitrag, wie er im Gesetz
-über die Familienzulagen an die Arbeitnehmer vorgesehen ist.
-2
+<sup>2</sup> Die Familienzulagenkassen erheben von den Arbeitgebern einen zusätzlichen Beitrag zum ordentlichen Familienzulagenbeitrag, wie er im Gesetz über die Familienzulagen an die Arbeitnehmer vorgesehen ist.
 
-Der Beitrag für die landwirtschaftlichen Arbeitnehmer wird mit den Leistungen an die Familienzulagenkasse der selbständigerwerbenden Landwirte
-erhoben.
-3
+<sup>3</sup> Der Beitrag für die landwirtschaftlichen Arbeitnehmer wird mit den Leistungen an die Familienzulagenkasse der selbständigerwerbenden Landwirte erhoben.
 
-In Fällen nach Artikel 10 Absatz 2 des Gesetzes über den kantonalen
-Berufsbildungsfonds (Berufsverbände, die über eigene Bildungsfonds verfügen) unterstehen die Inkasso-Modalitäten dem jeweiligen Reglement.
-4
+<sup>4</sup> In Fällen nach Artikel 10 Absatz 2 des Gesetzes über den kantonalen Berufsbildungsfonds (Berufsverbände, die über eigene Bildungsfonds verfügen) unterstehen die Inkasso-Modalitäten dem jeweiligen Reglement.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>4<sup>bis</sup></sup> Die Familienzulagenkassen erhalten den unter Artikel 9 Absatz 2 des Gesetzes über den kantonalen Berufsbildungsfonds (GBBF) vorgesehenen Beitrag an den Weiterbildungsfonds. \*
 
-1
+<sup>5</sup> Die Beitragsbeschlüsse der Familienzulagenkassen müssen die Gesetzesgrundlage über die Beitragspflicht des kantonalen Berufsbildungsfonds, des Weiterbildungsfonds und der Familienzulagen für Arbeitnehmer gesondert angeben. \*
 
-412.500
-Die Beitragsbeschlüsse der Familienzulagenkassen müssen die Gesetzesgrundlage über die Beitragspflicht des kantonalen Berufsbildungsfonds
-genau aufzeigen.
-5
+<sup>6</sup> Der Berufsbildungsfonds stellt den anerkannten und bewilligten Familienzulagenkassen, den bewilligten Unternehmen, dem Staat Wallis und den bewilligten öffentlich rechtlichen Institutionen einmal jährlich im August auf der Grundlage der letzten Lohnmeldungen an den kantonalen Familienfonds Rechnung für den Beitrag.
 
-Der Berufsbildungsfonds stellt den anerkannten und bewilligten Familienzulagenkassen, den bewilligten Unternehmen, dem Staat Wallis und den
-bewilligten öffentlich rechtlichen Institutionen einmal jährlich im August auf
-der Grundlage der letzten Lohnmeldungen an den kantonalen Familienfonds Rechnung für den Beitrag.
-6
+<sup>7</sup> Die Beiträge der Selbstständigerwerbenden an den KBBF werden auf dem gleichen Teil des Einkommens erhoben wie bei den Familienzulagen (art. 16 Abs. 4 des Bundesgesetzes über die Familienzulagen vom 24. März 2006, Familienzulagengesetz, FamZG). \*
 
-Die Beiträge der Selbstständigerwerbenden an den KBBF werden auf
-dem gleichen Teil des Einkommens erhoben wie bei den Familienzulagen
-(art. 16 Abs. 4 des Bundesgesetzes über die Familienzulagen vom 24.
-März 2006, Familienzulagengesetz, FamZG). *
-7
+<sup>8</sup> Falls die finanzielle Lage es erfordert und im Hinblick auf eine raschere Rückvergütung der verschiedenen Kosten an die Lehrbetriebe kann die Verwaltungskommission von der Fondsverwaltung verlangen, den in Artikel 1 Absatz 6 aufgeführten Organen im März auf Grundlage der Lohnmeldungen aus dem Vorjahr an den kantonalen Familienfonds eine Anzahlung (höchstens 30%) der Beiträge in Rechnung zu stellen. Die Endrechnung, abzüglich der Anzahlung, wird im August zugestellt. \*
 
-Falls die finanzielle Lage es erfordert und im Hinblick auf eine raschere
-Rückvergütung der verschiedenen Kosten an die Lehrbetriebe kann die
-Verwaltungskommission von der Fondsverwaltung verlangen, den in Artikel
-1 Absatz 6 aufgeführten Organen im März auf Grundlage der Lohnmeldungen aus dem Vorjahr an den kantonalen Familienfonds eine Anzahlung
-(höchstens 30%) der Beiträge in Rechnung zu stellen. Die Endrechnung,
-abzüglich der Anzahlung, wird im August zugestellt. *
-8
+###### Art. 2 Verwaltungskosten der mit dem Inkasso der Beiträge des kantonalen Berufsbildungsfonds betrauten Organe
 
-Art. 2
+<sup>1</sup> Die Verwaltungskosten werden auf drei Franken pro an den Berufsbildungsfonds angeschlossenen Arbeitgeber, mindestens aber auf ein Prozent des Beitrages an den Fonds, festgesetzt.
 
-Verwaltungskosten der mit dem Inkasso der Beiträge des
-kantonalen Berufsbildungsfonds betrauten Organe
+<sup>2</sup> Diese Verwaltungskosten werden direkt von der Rechnung des kantonalen Berufsbildungsfonds abgezogen.
 
-Die Verwaltungskosten werden auf drei Franken pro an den Berufsbildungsfonds angeschlossenen Arbeitgeber, mindestens aber auf ein Prozent
-des Beitrages an den Fonds, festgesetzt.
-1
+<sup>3</sup> Die bewilligten Unternehmungen, der Staat Wallis und bewilligten öffentlich rechtlichen Institutionen haben keinen Anspruch auf Entschädigung für die Verwaltungskosten.
 
-Diese Verwaltungskosten werden direkt von der Rechnung des kantonalen Berufsbildungsfonds abgezogen.
-2
+###### Art. 3 Geschäftsjahr
 
-Die bewilligten Unternehmungen, der Staat Wallis und bewilligten öffentlich rechtlichen Institutionen haben keinen Anspruch auf Entschädigung für
-die Verwaltungskosten.
-3
+<sup>1</sup> Als Geschäftsjahr gilt das Kalenderjahr.
 
-Art. 3
-1
+###### Art. 4 Zusammenarbeit zwischen Verwaltung und Inkasso-Organen
 
-2
+<sup>1</sup> Die Verwaltung des Berufsbildungsfonds und die mit dem Inkasso betrauten Organe arbeiten in der Umsetzung der gesetzlichen und reglementarischen Vorschriften zusammen.
 
-Geschäftsjahr
+# 2 Bedingungen für die Gewährung von Leistungen des Fonds
 
-Als Geschäftsjahr gilt das Kalenderjahr.
+###### Art. 5 Grundsätze
 
-412.500
-Art. 4
+<sup>1</sup> Der Artikel 4 des Gesetzes über den Berufsbildungsfonds setzt die Prioritätsordnung der Leistungen fest.
 
-Zusammenarbeit zwischen Verwaltung und Inkasso-Organen
+<sup>2</sup> Die Verwaltungskommission des Fonds kann Höchstbeiträge und/oder Selbstbehalte für jeden Leistungstyp festlegen.
 
-Die Verwaltung des Berufsbildungsfonds und die mit dem Inkasso betrauten Organe arbeiten in der Umsetzung der gesetzlichen und reglementarischen Vorschriften zusammen.
-1
+<sup>3</sup> Die Weisungen berücksichtigen die Beiträge der Begünstigten im Sinne von Artikel 16 Absatz 2 des Gesetzes über den Berufsbildungsfonds.
 
-2 Bedingungen für die Gewährung von Leistungen des Fonds
-Art. 5
+###### Art. 6 Bedingungen für die Gewährung von Leistungen
 
-Grundsätze
+<sup>1</sup> Die Verwaltungskommission des Fonds erlässt Weisungen über die Bedingungen für die Gewährung von Leistungen sowie die damit verbundenen Verfahren, namentlich über:
 
-Der Artikel 4 des Gesetzes über den Berufsbildungsfonds setzt die Prioritätsordnung der Leistungen fest.
-1
+- a) die detaillierten Belege für die Ausrichtung von Leistungen;
+- b) die einzuhaltenden Fristen für die Hinterlegung der Unterlagen;
+- c) die Arten von zu übernehmenden Kosten sowie die möglichen Bezüger,
+- d) die Zusammenstellung und die Formulierung des Beitragsgesuches.
 
-Die Verwaltungskommission des Fonds kann Höchstbeiträge und/oder
-Selbstbehalte für jeden Leistungstyp festlegen.
-2
+###### Art. 7 Leistungen
 
-Die Weisungen berücksichtigen die Beiträge der Begünstigten im Sinne
-von Artikel 16 Absatz 2 des Gesetzes über den Berufsbildungsfonds.
-3
+<sup>1</sup> Die Leistungen werden dem Antragssteller gemäss den Weisungen der Verwaltungskommission ausgerichtet.
 
-Art. 6
+###### Art. 8 Rückerstattung der Leistungen
 
-Bedingungen für die Gewährung von Leistungen
+<sup>1</sup> Die gewährten finanziellen Leistungen werden eingestellt oder zurückverlangt, namentlich wenn:
 
-Die Verwaltungskommission des Fonds erlässt Weisungen über die Bedingungen für die Gewährung von Leistungen sowie die damit verbundenen
-Verfahren, namentlich über:
-1
+- a) der Begünstigte deren Verwendungszweck ändert;
+- b) der Begünstigte sie durch falsche Angaben oder durch absichtliches Verschweigen wesentlicher Tatsachen erhalten hat.
 
-a)
-b)
-c)
-d)
+# 3 Verwaltungskommission
 
-die detaillierten Belege für die Ausrichtung von Leistungen;
-die einzuhaltenden Fristen für die Hinterlegung der Unterlagen;
-die Arten von zu übernehmenden Kosten sowie die möglichen Bezüger,
-die Zusammenstellung und die Formulierung des Beitragsgesuches.
+###### Art. 9 Ernennung und Zusammensetzung
 
-Art. 7
+<sup>1</sup> Die Verwaltungskommission setzt sich aus sieben oder neun Mitgliedern zusammen, die vom Staatsrat für eine Amtsperiode von vier Jahren ernannt werden. Das Mandat jedes Mitglieds kann höchstens zweimal erneuert werden (ausser jenes des Chefs der Dienststelle für Berufsbildung). \*
 
-Leistungen
+<sup>2</sup> Sie setzt sich wie folgt zusammen:
 
-Die Leistungen werden dem Antragssteller gemäss den Weisungen der
-Verwaltungskommission ausgerichtet.
-1
+- a) \* zwei Vertreter des Staates, darunter der Chef der Dienststelle für Berufsbildung;
+- b) vier oder sechs Vertreter der Berufsverbände;
+- c) ein Vertreter der übrigen Organisationen der Arbeitswelt.
 
-Art. 8
+<sup>3</sup> Der Staatsrat holt vor Ernennung ihrer Kommissionsmitglieder die Meinung der Berufsverbände ein.
 
-Rückerstattung der Leistungen
+###### Art. 10 Zuständigkeiten
 
-Die gewährten finanziellen Leistungen werden eingestellt oder zurückverlangt, namentlich wenn:
-1
+<sup>1</sup> Die Verwaltungskommission ist für die Verwaltung des Fonds verantwortlich. Zu diesem Zweck muss sie namentlich:
 
-a)
+- a) das Budget des Fonds genehmigen;
+- b) dem Staatsrat den Beitragssatz an den Fonds vorschlagen;
+- c) die Beziehungen zu bestehenden Fonds behandeln;
+- d) die Weisungen erlassen;
+- e) den Verwalter ernennen und sein Pflichtenheft erstellen;
+- f) die Anwendung der Weisungen beaufsichtigen;
+- g) die Beschwerden behandeln;
+- h) über Beitragsgesuche entscheiden, die von besonderer Art sind oder von den erlassenen Weisungen abweichen;
+- i) die Rechnung genehmigen;
+- j) am Ende jedes Geschäftsjahres dem Staatsrat ihren Verwaltungsbericht und die vom Kontrollorgan genehmigte Rechnung unterbreiten.
 
-der Begünstigte deren Verwendungszweck ändert;
+<sup>2</sup> Sie nimmt ihre Aufgabe im allgemeinen Interesse der Ausbildung der Jugendlichen wahr.
 
-3
+###### Art. 11 Sitzungen
 
-412.500
-b)
+<sup>1</sup> Die Kommission tritt so oft wie nötig zusammen, aber mindestens einmal pro Semester.
 
-der Begünstigte sie durch falsche Angaben oder durch absichtliches
-Verschweigen wesentlicher Tatsachen erhalten hat.
+<sup>2</sup> Drei Mitglieder können ihre Einberufung verlangen.
 
-3 Verwaltungskommission
-Art. 9
+<sup>3</sup> Die Kommission tagt rechtmässig, wenn mindestens fünf Mitglieder anwesend sind.
 
-Ernennung und Zusammensetzung
+###### Art. 12 Abstimmungsverfahren
 
-Die Verwaltungskommission setzt sich aus sieben oder neun Mitgliedern
-zusammen, die vom Staatsrat für eine Amtsperiode von vier Jahren ernannt werden. Das Mandat jedes Mitglieds kann höchstens zweimal erneuert werden (ausser jenes des Chefs der Dienststelle für Berufsbildung). *
-1
+<sup>1</sup> Alle Mitglieder haben gleiches Stimmrecht.
 
-2
+<sup>2</sup> Die Kommission trifft ihre Entscheide mit der Mehrheit der anwesenden Mitglieder.
 
-Sie setzt sich wie folgt zusammen:
+###### Art. 13 Präsidium und Vize- Präsidium
 
-a) * zwei Vertreter des Staates, darunter der Chef der Dienststelle für
-Berufsbildung;
-b)
-vier oder sechs Vertreter der Berufsverbände;
-c)
-ein Vertreter der übrigen Organisationen der Arbeitswelt.
-Der Staatsrat holt vor Ernennung ihrer Kommissionsmitglieder die Meinung der Berufsverbände ein.
-3
+<sup>1</sup> Die Kommission konstituiert sich selbst.
 
-Art. 10
+<sup>2</sup> Sie bestimmt ihren Präsidenten und Vize-Präsidenten.
 
-Zuständigkeiten
+###### Art. 14 Arbeitsgruppen und Experten
 
-Die Verwaltungskommission ist für die Verwaltung des Fonds verantwort lich. Zu diesem Zweck muss sie namentlich:
-1
+<sup>1</sup> Die Verwaltungskommission kann zur Bearbeitung besonderer Fragen Arbeitsgruppen einsetzen.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
+<sup>2</sup> Sie kann Experten hinzuziehen.
 
-4
+###### Art. 15 Entschädigungen
 
-das Budget des Fonds genehmigen;
-dem Staatsrat den Beitragssatz an den Fonds vorschlagen;
-die Beziehungen zu bestehenden Fonds behandeln;
-die Weisungen erlassen;
-den Verwalter ernennen und sein Pflichtenheft erstellen;
-die Anwendung der Weisungen beaufsichtigen;
-die Beschwerden behandeln;
-über Beitragsgesuche entscheiden, die von besonderer Art sind oder
-von den erlassenen Weisungen abweichen;
-die Rechnung genehmigen;
-am Ende jedes Geschäftsjahres dem Staatsrat ihren Verwaltungsbericht und die vom Kontrollorgan genehmigte Rechnung unterbreiten.
+<sup>1</sup> Die Kommissionsmitglieder sowie die Mitglieder der Arbeitsgruppen erhalten eine vom Staatsrat im Beschluss über die Kommissionsentschädigungen vom 18. Juni 2008 festgesetzte Entschädigung, die dem Fonds belastet wird. \*
 
-412.500
-Sie nimmt ihre Aufgabe im allgemeinen Interesse der Ausbildung der Jugendlichen wahr.
-2
+###### Art. 16 Kontrollorgan
 
-Art. 11
+<sup>1</sup> Das Kontrollorgan wird vom Staatsrat bestimmt.
 
-Sitzungen
+# 4 Verwaltung
 
-Die Kommission tritt so oft wie nötig zusammen, aber mindestens einmal
-pro Semester.
-1
+###### Art. 17 Zuständigkeiten
 
-2
+<sup>1</sup> Der Verwalter ist mit der Förderung des Fonds gegenüber den Empfängern betraut. Zu diesem Zweck hat er namentlich folgende Pflichten:
 
-Drei Mitglieder können ihre Einberufung verlangen.
+- a) den Fonds vertreten und fördern;
+- b) die Organisationen der Arbeitwelt informieren.
 
-Die Kommission tagt rechtmässig, wenn mindestens fünf Mitglieder anwesend sind.
-3
+<sup>2</sup> Der Verwalter ist mit der Förderung des Fonds gegenüber den Empfängern betraut. Zu diesem Zweck hat er namentlich folgende Pflichten: \*
 
-Art. 12
-1
+- a) die Rechnungen auf der Grundlage der Angaben der Kantonalen Ausgleichskasse des Kantons Wallis an die Inkasso-Organe erstellen und die Beiträge kassieren;
+- b) die Gesuche gemäss den Weisungen behandeln;
+- c) die Zahlungsaufträge ausführen;
+- d) laufend die Akten der Leistungsempfänger überarbeiten;
+- e) die Buchhaltung des Fonds führen;
+- f) den jährlichen Verwaltungsbericht des Fonds erstellen;
+- g) das Jahresbudget vorbereiten und der Verwaltungskommission unterbreiten;
+- h) der Verwaltungskommission den Beitragssatz vorschlagen;
+- i) \* den Vorschlag der Verwaltungskommission für den Beitragssatz des folgenden Jahres alljährlich im Mai an den Staatsrat weiterleiten.
 
-Abstimmungsverfahren
+<sup>3</sup> Der Verwalter beruft die Verwaltungskommission ein, nimmt mit beratender Stimme an den Sitzungen teil und führt das Protokoll.
 
-Alle Mitglieder haben gleiches Stimmrecht.
+###### Art. 18 Verhältnis zu den Begünstigten
 
-Die Kommission trifft ihre Entscheide mit der Mehrheit der anwesenden
-Mitglieder.
-2
+<sup>1</sup> Der Verwalter gewährleistet den Kontakt zu den Begünstigten. \*
 
-Art. 13
+# 5 Übergangs- und Schlussbestimmungen
 
-Präsidium und Vize- Präsidium
+###### Art. 19 Beschwerde
 
-1
+<sup>1</sup> Gegen die Entscheide des Verwalters kann innert 30 Tagen ab Zustellung der Verfügung bei der Verwaltungskommission Beschwerde eingereicht werden.
 
-Die Kommission konstituiert sich selbst.
+<sup>2</sup> Gegen die Entscheide der Verwaltungskommission kann nach den Vorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege beim Staatsrat innert 30 Tagen ab Zustellung der Verfügung Beschwerde eingereicht werden.
 
-2
+###### Art. 20 Übergangsbestimmungen
 
-Sie bestimmt ihren Präsidenten und Vize-Präsidenten.
+<sup>1</sup> Die Beiträge werden ab dem 1. Januar 2006 erhoben.
 
-Art. 14
+<sup>2</sup> Für das Schuljahr 2005-2006 übernimmt der Fonds die in Artikel 4 Buchstaben a, d und g des Gesetzes vorgesehenen Leistungen; sie werden ausgerichtet, sobald der Fonds die Beiträge kassiert hat.
 
-Arbeitsgruppen und Experten
+<sup>3</sup> Die Kosten der Einführung trägt der Fonds.
 
-Die Verwaltungskommission kann zur Bearbeitung besonderer Fragen
-Arbeitsgruppen einsetzen.
-1
+###### Art. 21 Inkrafttreten
 
-2
+<sup>1</sup> Das vorliegende Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2006 in Kraft.
 
-Sie kann Experten hinzuziehen.
+CSW BO/Abl. 20/2006
 
-Art. 15
+# Änderungstabelle - Nach Beschluss
 
-Entschädigungen
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 03.05.2006 | 01.01.2006 | Erlass | Erstfassung | BO/Abl. 20/2006 |
+| 18.12.2013 | 01.01.2013 | Art. 1 Abs. 7 | eingefügt | BO/Abl. 52/2013 |
+| 18.12.2013 | 01.01.2013 | Art. 1 Abs. 8 | eingefügt | BO/Abl. 52/2013 |
+| 18.12.2013 | 01.01.2013 | Art. 9 Abs. 1 | geändert | BO/Abl. 52/2013 |
+| 18.12.2013 | 01.01.2013 | Art. 9 Abs. 2, a) | geändert | BO/Abl. 52/2013 |
+| 18.12.2013 | 01.01.2013 | Art. 15 Abs. 1 | geändert | BO/Abl. 52/2013 |
+| 18.12.2013 | 01.01.2013 | Art. 17 Abs. 2 | geändert | BO/Abl. 52/2013 |
+| 18.12.2013 | 01.01.2013 | Art. 17 Abs. 2, i) | eingefügt | BO/Abl. 52/2013 |
+| 18.11.2020 | 01.01.2021 | Art. 1 Abs. 4<sup>bis</sup> | eingefügt | RO/AGS 2020-100 |
+| 18.11.2020 | 01.01.2021 | Art. 1 Abs. 5 | geändert | RO/AGS 2020-100 |
+| 18.11.2020 | 01.01.2021 | Art. 18 Abs. 1 | geändert | RO/AGS 2020-100 |
 
-Die Kommissionsmitglieder sowie die Mitglieder der Arbeitsgruppen erhalten eine vom Staatsrat im Beschluss über die Kommissionsentschädigungen vom 18. Juni 2008 festgesetzte Entschädigung, die dem Fonds belastet wird. *
-1
+# Änderungstabelle - Nach Artikel
 
-Art. 16
-1
-
-Kontrollorgan
-
-Das Kontrollorgan wird vom Staatsrat bestimmt.
-
-5
-
-412.500
-4 Verwaltung
-Art. 17
-
-Zuständigkeiten
-
-Der Verwalter ist mit der Förderung des Fonds gegenüber den Empfängern betraut. Zu diesem Zweck hat er namentlich folgende Pflichten:
-1
-
-a)
-b)
-
-den Fonds vertreten und fördern;
-die Organisationen der Arbeitwelt informieren.
-
-Der Verwalter ist mit der Förderung des Fonds gegenüber den Empfängern betraut. Zu diesem Zweck hat er namentlich folgende Pflichten: *
-2
-
-a)
-
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i) *
-
-die Rechnungen auf der Grundlage der Angaben der Kantonalen Ausgleichskasse des Kantons Wallis an die Inkasso-Organe erstellen und
-die Beiträge kassieren;
-die Gesuche gemäss den Weisungen behandeln;
-die Zahlungsaufträge ausführen;
-laufend die Akten der Leistungsempfänger überarbeiten;
-die Buchhaltung des Fonds führen;
-den jährlichen Verwaltungsbericht des Fonds erstellen;
-das Jahresbudget vorbereiten und der Verwaltungskommission unterbreiten;
-der Verwaltungskommission den Beitragssatz vorschlagen;
-den Vorschlag der Verwaltungskommission für den Beitragssatz des
-folgenden Jahres alljährlich im Mai an den Staatsrat weiterleiten.
-
-Der Verwalter beruft die Verwaltungskommission ein, nimmt mit beratender Stimme an den Sitzungen teil und führt das Protokoll.
-3
-
-Art. 18
-
-Verhältnis zu den Begünstigten
-
-Der Verwalter gewährleistet den Kontakt zu den Begünstigten. Er berät
-sie und hilft ihnen hinsichtlich der Vorbereitung ihrer Gesuche.
-1
-
-6
-
-412.500
-5 Übergangs- und Schlussbestimmungen
-Art. 19
-
-Beschwerde
-
-Gegen die Entscheide des Verwalters kann innert 30 Tagen ab Zustellung
-der Verfügung bei der Verwaltungskommission Beschwerde eingereicht
-werden.
-1
-
-Gegen die Entscheide der Verwaltungskommission kann nach den Vorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege beim Staatsrat innert 30 Tagen ab Zustellung der Verfügung Beschwerde eingereicht werden.
-2
-
-Art. 20
-1
-
-Übergangsbestimmungen
-
-Die Beiträge werden ab dem 1. Januar 2006 erhoben.
-
-Für das Schuljahr 2005-2006 übernimmt der Fonds die in Artikel 4 Buchstaben a, d und g des Gesetzes vorgesehenen Leistungen; sie werden
-ausgerichtet, sobald der Fonds die Beiträge kassiert hat.
-2
-
-3
-
-Die Kosten der Einführung trägt der Fonds.
-
-Art. 21
-
-Inkrafttreten
-
-Das vorliegende Reglement wird im Amtsblatt veröffentlicht und tritt am 1.
-Januar 2006 in Kraft.
-1
-
-7
-
-412.500
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-03.05.2006
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-
-8
-
-Inkrafttreten
-01.01.2006
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Element
-Erlass
-Art. 1 Abs. 7
-Art. 1 Abs. 8
-Art. 9 Abs. 1
-Art. 9 Abs. 2, a)
-Art. 15 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 2, i)
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 20/2006
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-
-412.500
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 1 Abs. 7
-Art. 1 Abs. 8
-Art. 9 Abs. 1
-Art. 9 Abs. 2, a)
-Art. 15 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 2, i)
-
-Beschluss
-03.05.2006
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-
-Inkrafttreten
-01.01.2006
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 20/2006
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-
-9
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 03.05.2006 | 01.01.2006 | Erstfassung | BO/Abl. 20/2006 |
+| Art. 1 Abs. 4<sup>bis</sup> | 18.11.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-100 |
+| Art. 1 Abs. 5 | 18.11.2020 | 01.01.2021 | geändert | RO/AGS 2020-100 |
+| Art. 1 Abs. 7 | 18.12.2013 | 01.01.2013 | eingefügt | BO/Abl. 52/2013 |
+| Art. 1 Abs. 8 | 18.12.2013 | 01.01.2013 | eingefügt | BO/Abl. 52/2013 |
+| Art. 9 Abs. 1 | 18.12.2013 | 01.01.2013 | geändert | BO/Abl. 52/2013 |
+| Art. 9 Abs. 2, a) | 18.12.2013 | 01.01.2013 | geändert | BO/Abl. 52/2013 |
+| Art. 15 Abs. 1 | 18.12.2013 | 01.01.2013 | geändert | BO/Abl. 52/2013 |
+| Art. 17 Abs. 2 | 18.12.2013 | 01.01.2013 | geändert | BO/Abl. 52/2013 |
+| Art. 17 Abs. 2, i) | 18.12.2013 | 01.01.2013 | eingefügt | BO/Abl. 52/2013 |
+| Art. 18 Abs. 1 | 18.11.2020 | 01.01.2021 | geändert | RO/AGS 2020-100 |
