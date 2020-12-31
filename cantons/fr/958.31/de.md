@@ -1,179 +1,206 @@
 ---
 jurisdiction: "FR"
 number: "958.31"
-title: "Reglement über die Verteilung des Anteils des Kantons Freiburg am Nettogewinn der Gesellschaft der Loterie Romande"
+title: "Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.31/versions/5747/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.31/versions/6691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5699"
 format: "lexwork"
 ---
 
 958.31
 
-Reglement über die Verteilung des Anteils des Kantons Freiburg am Nettogewinn der Gesellschaft der Loterie Romande
+Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande
 
-vom 27.11.1989 (Fassung in Kraft getreten am 01.01.2016)
+vom 09.12.2020 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten;
+gestützt auf Artikel 106 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 (BV);
 
-...
+gestützt auf die Artikel 125 ff. des Bundesgesetzes vom 29. September 2017 über Geldspiele (BGS);
 
-gestützt auf das Gesetz vom 22. September 1982 betreffend die Dauer der öffentlichen Nebenämter;
+gestützt auf das Gesamtschweizerische Geldspielkonkordat vom 20. Mai 2019 (GSK);
 
-gestützt auf die 8. Vereinbarung über die Loterie Romande vom 4. April 1979 und deren Nachträge vom 30. November 1981, vom 4. November 1983, vom 6. Februar 1985 und vom 9. Dezember 1987;
+gestützt auf die Westschweizer Vereinbarung über Geldspiele vom 29. November 2019 (CORJA);
 
-gestützt auf die Statuten der Gesellschaft der Loterie Romande vom 6. Dezember 1986, geändert am 2. Juni 1987;
+gestützt auf das Gesetz vom 17. September 2020 über Geldspiele (EGBGS);
 
-auf Antrag der Finanzdirektion,
+gestützt auf die Statuten vom 31. Januar 2020 der Gesellschaft der Loterie Romande;
+
+auf Antrag der Finanzdirektion und der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 
 # 1 Allgemeine Bestimmungen
 
-###### Art. 1 Anwendungsbereich
+###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Dieses Reglement regelt die Verteilung des Anteils des Kantons Freiburg am Nettogewinn der Gesellschaft der Loterie Romande.
+<sup>1</sup> In dieser Verordnung wird die Verteilung des Anteils des Kantons Freiburg an den Nettogewinnen der Gesellschaft der Loterie Romande (die LORO-Gewinne) geregelt.
 
-###### Art. 2 Verwendung der Gewinne
+###### Art. 2 Zuständigkeit
 
-<sup>1</sup> Die Nettogewinne der Gesellschaft der Loterie Romande werden gemeinnützigen Institutionen des Kantons zugesprochen.
+<sup>1</sup> Die LORO-Gewinne werden von den Verteilorganen, die in dieser Verordnung bestimmt werden, zugesprochen.
 
-<sup>2</sup> Sie müssen ausschliesslich dazu dienen, gemeinnützige Tätigkeiten zu ermöglichen oder zu erleichtern.
+<sup>2</sup> Ein Anteil von 7 % dieser Gewinne wird allerdings vom Staatsrat sowie über den kantonalen Kulturfonds, den kantonalen Sozialfonds und den kantonalen Sportfonds zugesprochen.
 
-<sup>3</sup> Sie dürfen auf keinen Fall zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen verwendet werden (Art. 5 des Bundesgesetzes vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten).
+<sup>3</sup> Dieser Anteil wird bis zum Betrag von je 500'000 Franken pro Jahr unter diesen drei Bereichen (Kultur, Soziales und Sport) aufgeteilt, und der Restbetrag dem Staatsrat zur Verfügung gestellt.
 
-<sup>4</sup> …
+###### Art. 3 Verbuchung
 
-###### Art. 3 Gemeinnützigkeit
+<sup>1</sup> Gemäss Artikel 126 Abs. 1 BGS müssen die LORO-Gewinne, einschliesslich der Beträge zur Verfügung des Staatsrats und der Beträge, die über den kantonalen Kulturfonds, den kantonalen Sozialfonds und den kantonalen Sportfonds verteilt werden, separat verwaltet werden und dürfen nicht in die Erfolgsrechnung des Staats einfliessen.
 
-<sup>1</sup> Gemeinnützig im Sinne von Artikel 2 Abs. 2 sind Institutionen, die keinen Gewinn erzielen wollen und, ohne einen Meinungs-, Ideologie- und Glaubenszwang auszuüben, dem Gemeinwohl dienen.
+<sup>2</sup> Der Betrag zur Verfügung des Staates wird in einen in Artikel 4 dieser Verordnung geregelten Spezialfonds eingezahlt.
 
-<sup>2</sup> Gemeinnützig sind Tätigkeiten, die eine soziale Zielsetzung haben und geeignet sind, die Lebensbedingungen aller oder eines Teils der Bevölkerung zu verbessern, sowie Tätigkeiten, die zum Zweck haben, im Dienste des Gemeinwohls das kulturelle Leben oder die wissenschaftliche Forschung zu fördern.
+<sup>3</sup> Die kantonalen Verteilorgane können die Beträge aus den LORO-Gewinnen auch in Spezialfonds, bei der Finanzverwaltung eröffnet wurden, einzahlen; die Finanzverwaltung kann für die Verwaltung dieser Fonds eine Gebühr erheben.
 
-# 2 Ausführende Organe
+###### Art. 4 Fonds des Staatsrats zur Förderung von Kultur-, Sozial- und Sportprojekten
 
-###### Art. 4 Staatsrat
+<sup>1</sup> Es wird ein Fonds des Staatsrats zur Förderung von Kultur-, Sozial- und Sportprojekten gebildet, der den Fonds der Lotterieabgaben ersetzt.
+
+<sup>2</sup> Der Staatsrat beschliesst über die Verwendung des Fonds entsprechend der Bundesgesetzgebung über die Geldspiele und dem sich daraus ableitenden interkantonalen Recht.
+
+<sup>3</sup> Der Fonds wird von der Finanzverwaltung verwaltet.
+
+###### Art. 5 Gewinnverwendung
+
+<sup>1</sup> Die LORO-Gewinne dürfen nur für die gemeinnützigen Zwecke nach Artikel 17 CORJA, die der Bevölkerung des Kantons zugutekommen, verwendet werden.
+
+# 2 Organisation
+
+## 2.1 Staatsrat
+
+###### Art. 6 Befugnisse
 
 <sup>1</sup> Der Staatsrat hat folgende Befugnisse:
 
-- a) er ernennt für eine Amtsperiode den Präsidenten und die weiteren Mitglieder der kantonalen Kommission für die Loterie Romande (nachstehend: die Kommission). Er achtet dabei auf eine gleichmässige Vertretung der Kreise, die sich mit den sozialen Problemen und dem kulturellen Leben des Kantons befassen;
-- b) er ernennt wenn nötig den Sekretär der Kommission für eine ganze oder einen Teil einer Amtsperiode;
-- c) er wacht darüber, dass die Kommission das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten und dieses Reglement einhält;
-- d) er prüft die ihm von der Kommission unterbreiteten Vorschläge über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande und bringt seinerseits Vorschläge und Bemerkungen an;
-- e) er genehmigt in einem Beschluss die von der Kommission getroffenen Verteilungsentscheide.
+- a) Er ernennt für eine Amtsperiode die Präsidentin oder den Präsidenten und die weiteren Mitglieder der mit der Verteilung der LORO-Gewinne beauftragten Organe. Er achtet dabei auf eine gleichmässige Vertretung der betroffenen Kreise des Kantons.
+- b) Er achtet darauf, dass die Verteilorgane die Bundesgesetzgebung über Geldspiele und die interkantonalen Geldspielkonkordate einhalten.
+- c) Er prüft die ihm von den Verteilorganen unterbreiteten Vorschläge über die Verteilung der LORO-Gewinne und bringt seinerseits Vorschläge und Bemerkungen an.
+- d) Er genehmigt in einem Beschluss die Verteilungs- und Widerrufsentscheide der Verteilorgane.
+- e) Im Rahmen des Betrags, der ihm zur Verfügung steht, prüft er die an ihn gerichteten Beitragsgesuche und entscheidet darüber.
 
-###### Art. 5 Kantonale Kommission der Loterie Romande – Organisation
+## 2.2 Kantonale Verteilorgane
 
-<sup>1</sup> Die Kommission besteht aus einem Präsidenten und sechs oder acht Mitgliedern. In der Kommission nehmen ausserdem zwei Mitglieder mit beratender Stimme als Vertreter der Dienststellen für kulturelle Angelegenheiten und des Sozialfürsorgewesens Einsitz.
+###### Art. 7 Kantonale LORO-Kommissionen
 
-<sup>2</sup> Das Sekretariat wird von einem Mitglied oder auf Beschluss des Staatsrates von einer aussenstehenden Person geführt.
+<sup>1</sup> Es werden die folgenden zwei Organe zur Beschlussfassung über die Beitragsgesuche eingesetzt:
 
-###### Art. 6 Kantonale Kommission der Loterie Romande – Befugnisse
+- a) die kantonale Kommission der Loterie Romande für die Bereiche Kultur und Soziales (LORO-Sozial- und Kulturkommission);
+- b) die kantonale Kommission der Loterie Romande für den Sport (LORO-Sport-Kommission).
 
-<sup>1</sup> Die Kommission hat folgende Befugnisse:
+<sup>2</sup> Gemäss Artikel 8 Abs. 1 Bst. b CORJA fallen die Beiträge für den Behindertensport in den Zuständigkeitsbereich der LORO-Sozial- und Kulturkommission.
 
-- a) sie prüft die Beitragsgesuche, die an sie gerichtet werden;
-- b) sie unterbreitet dem Staatsrat Vorschläge zur Entscheidung über die Gesuche;
-- c) sie prüft die vom Staatsrat auf diese Vorschläge gemachten Anregungen und Einwendungen;
-- d) sie entscheidet über die geprüften Beitragsgesuche;
-- e) sie kontrolliert die Verwendung des gewährten Beitrags;
-- f) sie entscheidet über die Aufhebung und die Rückzahlung von Beiträgen, die ihre Rechtfertigung verloren haben.
+###### Art. 8 Zusammensetzung der LORO-Sozial- und Kulturkommission
 
-###### Art. 7 Finanzverwaltung
+<sup>1</sup> Die Mitglieder der LORO-Sozial- und Kulturkommission werden vom Staatsrat ernannt.
 
-<sup>1</sup> Die dem Kanton aus dem Gewinn der Loterie Romande zufliessenden Gelder werden nach Abzug der Gebühren auf einem von der Finanzverwaltung verwalteten besonderen Konto zur Verfügung der Kommission gehalten.
+<sup>2</sup> Die Kommission besteht aus einer Präsidentin oder einem Präsidenten und sechs oder acht Mitgliedern. In der Kommission sind ausserdem das Amt für Kultur und das Kantonale Sozialamt durch je ein Mitglied mit beratender Stimme vertreten.
 
-# 3 Verfahren
+###### Art. 9 Zusammensetzung der LORO-Sport-Kommission
 
-###### Art. 8 Beitragsgesuche – Grundsätze
+<sup>1</sup> Die Mitglieder der LORO-Sport-Kommission werden vom Staatsrat ernannt.
 
-<sup>1</sup> Beitragsgesuche sind schriftlich an die Kommission zu richten.
+<sup>2</sup> Die Kommission besteht aus einer Präsidentin oder einem Präsidenten und vier oder sechs Mitgliedern. Die kantonale Dachorganisation der Sportverbände ist mit zwei Personen und das Amt für Sport und das Hochbauamt sind je mit einer Person in der Kommission vertreten.
 
-<sup>2</sup> Sie sind von der Institution einzureichen, die in den Genuss eines solchen Beitrags gelangen möchte. Dem Gesuch sind die dienlichen Beweisstücke beizulegen (insbesondere Statuten, Stiftungsurkunde, Liste der Komiteemitglieder, genehmigte Jahresrechnung mit dem Revisorenbericht, angenommenes Budget, Kostenvoranschläge, Finanzierungsplan).
+###### Art. 10 Befugnisse
 
-<sup>3</sup> Niemand hat einen Rechtsanspruch auf einen Beitrag.
+<sup>1</sup> Die kantonalen Verteilorgane haben folgende Befugnisse:
 
-###### Art. 9 Beitragsgesuche – Unzulässige Gesuche
+- a) Sie prüfen die Beitragsgesuche, die an sie gerichtet werden.
+- b) Sie unterbreiten dem Staatsrat Vorschläge für Entscheide über die Gesuche.
+- c) Sie prüfen die Anregungen und Einwendungen, die der Staatsrat zu diesen Vorschlägen macht.
+- d) Sie entscheiden über die geprüften Beitragsgesuche.
+- e) Sie kontrollieren die Verwendung der gewährten Beiträge.
+- f) Sie entscheiden über den Widerruf und die Rückzahlung von Beiträgen, die ihre Rechtfertigung verloren haben.
 
-<sup>1</sup> Auf Gesuche einer Privatperson oder einer Personengruppe ohne Rechtspersönlichkeit wird nicht eingetreten.
+###### Art. 11 Zuteilung der LORO-Gewinne an die Kommissionen
 
-<sup>2</sup> Auf Gesuche für eine Defizitgarantie wird nicht eingetreten.
+<sup>1</sup> Der Anteil der LORO-Gewinne, der jeder der beiden kantonalen LORO-Kommissionen zugeteilt wird, bestimmt sich nach Artikel 41 Abs. 2 Bst. b der Statuten vom 31. Januar 2020 der Gesellschaft der Loterie Romande.
 
-###### Art. 10 Beitragsgesuche – Fristen
+## 2.3 Kantonale Amtsstellen
 
-<sup>1</sup> Die Kommission verteilt die Beiträge vierteljährlich. Die Beitragsgesuche müssen jeweils vor Ende Januar, April, Juli oder Oktober eingereicht werden.
+###### Art. 12 Kultur, Sozial und Sport
+
+<sup>1</sup> Das Amt für Kultur, das Sozialamt und das Amt für Sport verwalten die Fonds in ihrem jeweiligen Zuständigkeitsbereich, in die der Anteil der LORO-Gewinne nach Artikel 2 Abs. 2 dieser Verordnung einfliesst, oder wirken bei deren Verwaltung mit.
+
+# 3 Gemeinsame Bestimmungen für die kantonalen Verteilorgane
+
+###### Art. 13 Organisation und Arbeitsweise
+
+<sup>1</sup> Die Organisation und die Arbeitsweise der kantonalen Verteilorgane werden in den Artikeln 8–13 CORJA geregelt. Jede Kommission beschliesst im Besonderen ein internes Reglement.
+
+<sup>2</sup> Ergänzend gelten die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates sinngemäss.
+
+<sup>3</sup> Die Amtsdauer der Mitglieder der kantonalen Verteilorgane richtet sich nach dem Gesetz betreffend die Dauer der öffentlichen Nebenämter.
+
+<sup>4</sup> Die Betriebskosten der kantonalen Verteilorgane werden über den auf ihre jeweiligen Bereiche entfallenden Anteil der LORO-Gewinne finanziert.
+
+###### Art. 14 Rechnungsprüfung
+
+<sup>1</sup> Die Rechnungen der kantonalen Verteilorgane werden jedes Jahr vom Finanzinspektorat geprüft. Dies gilt auch für die mit den LORO-Gewinnen geäufneten kantonalen Fonds.
+
+###### Art. 15 Jahresbericht
+
+<sup>1</sup> Die kantonalen Verteilorgane veröffentlichen jährlich ihre Tätigkeitsberichte, die namentlich die folgenden Angaben enthalten:
+
+- a) die Namen der Begünstigten und die Höhe der nach Bereich gewährten Beträge;
+- b) die Art der unterstützten Aktivitäten und Projekte;
+- c) eine Übersicht des Jahresabschlusses.
+
+# 4 Kriterien für die Gewährung von Beiträgen und Verfahren
+
+###### Art. 16 Grundsatz
+
+<sup>1</sup> Die Kriterien für die Gewährung der Beiträge und das Verfahren richten sich nach den Vorschriften von Artikel 17 ff. CORJA und der folgenden Artikel.
+
+<sup>2</sup> Die kantonalen Verteilorgane können in ihrem internen Reglement detailliertere Kriterien für die Gewährung der Beiträge vorsehen.
+
+###### Art. 17 Beitragsgesuche – Grundsätze
+
+<sup>1</sup> Die Beitragsgesuche müssen schriftlich an das zuständige Verteilorgan gerichtet werden.
+
+<sup>2</sup> Die an die LORO-Sozial- und Kulturkommission gerichteten Gesuche sind grundsätzlich von den Gesuchstellern einzureichen, die in den Genuss eines solchen Beitrags gelangen möchten. Mit dem Gesuch müssen alle sachdienlichen Belege eingereicht werden (insbesondere Statuten, Stiftungsurkunde, Liste der Vorstandsmitglieder, genehmigte Jahresrechnung mit dem Revisorenbericht, Projektbeschrieb, angenommenes Budget, Kostenvoranschläge, Finanzierungsplan, Bilanz bisheriger Aktivitäten).
+
+<sup>3</sup> Die an die LORO-Sport-Kommission gerichteten Gesuche sind von den Vereinen, Verbänden, Klubs und weiteren gemeinnützigen Institutionen einzureichen. Schulen können Gesuche für den freiwilligen Schulsport einreichen. Mit dem Gesuch müssen alle sachdienlichen Belege eingereicht werden (z. B. Statuten, Stiftungsurkunde, Liste der Vorstandsmitglieder, Mitgliederliste, genehmigte Jahresrechnung mit dem Revisionsbericht, Projektbeschrieb, angenommenes Budget, Kostenvoranschläge, Finanzierungsplan, Bilanz bisheriger Aktivitäten).
+
+###### Art. 18 Beitragsgesuche – Fristen
+
+<sup>1</sup> Die kantonalen Verteilorgane verteilen die Beiträge vierteljährlich. Die Beitragsgesuche müssen jeweils vor Ende Januar, April, Juli oder Oktober eingereicht werden.
 
 <sup>2</sup> Beitragsgesuche, die beim Ablauf dieser Fristen unvollständig sind, werden erst im darauffolgenden Quartal behandelt.
 
-###### Art. 11 Beitragsgesuche – Erneute Einreichung eines Gesuches
+###### Art. 19 Beitragsgesuche – Erneute Einreichung eines Gesuches
 
-<sup>1</sup> Der Empfänger eines Beitrags kann in der Regel im gleichen Jahr nicht erneut ein Gesuch stellen.
+<sup>1</sup> Wer einen Beitrag erhalten hat, kann im gleichen Jahr in der Regel kein neues Gesuch stellen.
 
-###### Art. 12 Prüfung der Gesuche – Zusätzliche Angaben
+###### Art. 20 Prüfung der Gesuche – Zusätzliche Angaben
 
-<sup>1</sup> Wer ein Beitragsgesuch gestellt hat, kann von der Kommission jederzeit angehalten werden, die Angaben zu vervollständigen.
+<sup>1</sup> Wer ein Beitragsgesuch gestellt hat, kann von den kantonalen Verteilorganen jederzeit aufgefordert werden, die gemachten Angaben zu vervollständigen.
 
-###### Art. 13 Prüfung der Gesuche – Anhörung der Amtsstellen
+###### Art. 21 Prüfung der Gesuche – Anhörung der Amtsstellen
 
-<sup>1</sup> Die Kommission prüft die ihr unterbreiteten Beitragsgesuche und gibt den betroffenen Amtsstellen die Möglichkeit zur Stellungnahme.
+<sup>1</sup> Die kantonalen Verteilorgane prüfen die ihnen unterbreiteten Beitragsgesuche und geben den betroffenen Amtsstellen die Möglichkeit zur Stellungnahme.
 
-###### Art. 14 Prüfung der Gesuche – Übermittlung der Vorschläge
+###### Art. 22 Prüfung der Gesuche – Übermittlung der Vorschläge
 
-<sup>1</sup> Wenn die Kommission die Prüfung der Gesuche, auf die einzutreten ist, abgeschlossen hat, teilt sie der Finanzdirektion zuhanden des Staatsrats die vorgeschlagenen Entscheidungen mit.
+<sup>1</sup> Hat das kantonale Verteilorgan die Prüfung der Gesuche, auf die einzutreten ist, abgeschlossen, so teilt es der Finanzdirektion zuhanden des Staatsrats die vorgeschlagenen Entscheide mit.
 
-###### Art. 15 Entscheid
+###### Art. 23 Entscheid
 
-<sup>1</sup> Die Kommission entscheidet nach Kenntnisnahme eventueller Anregungen und Einwendungen des Staatsrates über die vollständige oder teilweise Annahme oder Ablehnung des Beitragsgesuches.
+<sup>1</sup> Das kantonale Verteilorgan entscheidet nach Kenntnisnahme eventueller Anregungen und Einwendungen des Staatsrates völlig unabhängig über die vollständige oder teilweise Annahme oder Ablehnung des jeweiligen Beitragsgesuchs.
 
-<sup>2</sup> Die von der Kommission getroffenen und vom Staatsrat genehmigten Entscheide sind endgültig.
-
-# 4 Schlussbestimmungen
-
-###### Art. 16 Inkrafttreten
-
-<sup>1</sup> Dieses Reglement tritt am 1. Dezember 1989 in Kraft.
-
-<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
-
-BL/AGS 1989 f 436 / d 442
+2020_179
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 27.11.1989 | Erlass | Grunderlass | 01.12.1989 | BL/AGS 1989 f 436 / d 442 |
-| 30.11.1999 | Ingress | geändert | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| 30.11.1999 | Art. 2 | geändert | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| 30.11.1999 | Art. 5 | geändert | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| 30.11.1999 | Art. 8 | geändert | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| 30.11.1999 | Art. 10 | geändert | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 |
-| 07.12.2015 | Art. 6 | geändert | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 8 | geändert | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 10 | geändert | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 11 | geändert | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 12 | geändert | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 13 | geändert | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 15 | geändert | 01.01.2016 | 2015_131 |
+| 09.12.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_179 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 27.11.1989 | 01.12.1989 | BL/AGS 1989 f 436 / d 442 |
-| Ingress | geändert | 30.11.1999 | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| Art. 2 | geändert | 30.11.1999 | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| Art. 5 | geändert | 30.11.1999 | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| Art. 6 | geändert | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 8 | geändert | 30.11.1999 | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| Art. 8 | geändert | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 10 | geändert | 30.11.1999 | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| Art. 10 | geändert | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 11 | geändert | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 12 | geändert | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 13 | geändert | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 15 | geändert | 07.12.2015 | 01.01.2016 | 2015_131 |
+| Erlass | Grunderlass | 09.12.2020 | 01.01.2021 | 2020_179 |
