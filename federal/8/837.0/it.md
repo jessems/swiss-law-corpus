@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Legge federale del 25 giugno 1982 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Legge sull'assicurazione contro la disoccupazione, LADI)"
 short: "LADI"
 lang: "it"
-version: "2020-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20200926/it/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20200926-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20210101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’assicurazione obbligatoria contro<br>la disoccupazione 
 
 (Legge sull’assicurazione contro la disoccupazione, LADI**[^1]**)
 
-del 25 giugno 1982 (Stato 26 settembre 2020)
+del 25 giugno 1982 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -118,7 +118,7 @@ Per prevenire e combattere la disoccupazione, l’assicurazione versa contributi
 Essa versa le seguenti prestazioni:
 
 - a. indennità di disoccupazione;
-- b.[^33] …
+- b.[^33] ...
 - c. indennità per lavoro ridotto;
 - d. indennità per intemperie;
 - e. indennità nel caso d’insolvenza del datore di lavoro (indennità per insolvenza).
@@ -206,7 +206,7 @@ Il termine quadro per la riscossione della prestazione da parte di un assicurato
 
 <sup>1</sup> La perdita di lavoro è computabile se provoca una perdita di guadagno e dura almeno due giorni lavorativi interi consecutivi.
 
-<sup>2</sup> …[^40]
+<sup>2</sup> ...[^40]
 
 <sup>3</sup> Non è computabile la perdita di lavoro per la quale il disoccupato ha diritto al salario o a risarcimenti a cagione dello scioglimento anticipato del rapporto di lavoro.
 
@@ -239,7 +239,7 @@ Sono parimente computati:
 - c.[^47] i periodi in cui l’assicurato è vincolato da un rapporto di lavoro, ma, per malattia (art. 3 LPGA[^48]) o infortunio (art. 4 LPGA), non riceve salario e non paga quindi contributi;
 - d.[^49] le interruzioni di lavoro dovute a maternità (art. 5 LPGA), purché prescritte nelle norme sulla protezione del lavoratore o convenute nei contratti collettivi di lavoro.
 
-<sup>2bis</sup> e <sup>2ter</sup>…[^50]
+<sup>2bis</sup> e <sup>2ter</sup>...[^50]
 
 <sup>3</sup> Per impedire la riscossione ingiustificata e simultanea di prestazioni di vecchiaia della previdenza professionale e di indennità di disoccupazione, il Consiglio federale può derogare alle regole concernenti il computo dei periodi di contribuzione per le persone che sono state pensionate prima del raggiungimento dell’età di cui all’articolo 21 capoverso 1 LAVS[^51], ma che intendono continuare a esercitare un’attività lucrativa dipendente.[^52]
 
@@ -261,9 +261,9 @@ Sono esonerate dall’adempimento del periodo di contribuzione le persone che, e
 
 <sup>3</sup> Gli Svizzeri che rimpatriano dopo un soggiorno di oltre un anno in uno Stato che non è membro né della Comunità europea né dell’Associazione europea di libero scambio (AELS) sono esentati per un anno dall’adempimento del periodo di contribuzione, purché possano certificare di avere svolto un’attività dipendente all’estero ed abbiano svolto in Svizzera durante almeno sei mesi un’occupazione soggetta a contribuzione.[^60] Alle stesse condizioni sono esonerati dall’adempimento del periodo di contribuzione i cittadini degli Stati membri della Comunità europea o dell’AELS il cui permesso di domicilio non è scaduto. Il Consiglio federale stabilisce inoltre a quali condizioni gli stranieri il cui permesso di domicilio non è scaduto e che non sono cittadini di uno Stato membro della Comunità europea o dell’AELS e il cui permesso di domicilio non è scaduto, sono esentati dall’adempimento del periodo di contribuzione se rientrano in Svizzera dopo un soggiorno all’estero di oltre un anno.[^61]
 
-<sup>4</sup> …[^62]
+<sup>4</sup> ...[^62]
 
-<sup>5</sup> e <sup>5bis</sup> …[^63]
+<sup>5</sup> e <sup>5bis</sup> ...[^63]
 
 ###### Art. 15 Idoneità al collocamento
 
@@ -333,9 +333,9 @@ Il diritto all’indennità inizia dopo un periodo di attesa di cinque giorni di
 
 <sup>3</sup> Se l’assicurato diventa disoccupato alla fine di un’attività stagionale o alla fine di un’attività in una professione in cui sono usuali frequenti cambiamenti di posto di lavoro o rapporti d’impiego di durata limitata, la perdita di lavoro non è computata durante un periodo di attesa stabilito dal Consiglio federale.[^77]
 
-<sup>4</sup> …[^78]
+<sup>4</sup> ...[^78]
 
-<sup>5</sup> …[^79]
+<sup>5</sup> ...[^79]
 
 ###### Art. 18a[^80] Periodo di controllo
 
@@ -361,7 +361,7 @@ Il Consiglio federale disciplina in che modo deve essere determinato il diritto 
 
 <sup>3</sup> Il diritto si estingue se non è fatto valere entro tre mesi dalla fine del periodo di controllo, cui si riferisce. Le indennità che non sono state riscosse decadono tre anni dopo la fine del periodo di controllo.
 
-<sup>4</sup> …[^84]
+<sup>4</sup> ...[^84]
 
 ###### Art. 21 Forma dell’indennità di disoccupazione
 
@@ -386,7 +386,7 @@ Ricevono un’indennità giornaliera pari al 70 per cento del guadagno assicurat
 
 <sup>3</sup> Il Consiglio federale adegua l’aliquota minima di cui al capoverso 2 lettera b di regola ogni due anni all’inizio dell’anno civile, secondo i principi dell’AVS.[^90]
 
-<sup>4</sup> e <sup>5</sup> …[^91]
+<sup>4</sup> e <sup>5</sup> ...[^91]
 
 ###### Art. 22a[^92] Contributi alle assicurazioni sociali
 
@@ -410,15 +410,15 @@ Ricevono un’indennità giornaliera pari al 70 per cento del guadagno assicurat
 
 <sup>3bis</sup> Il guadagno conseguito partecipando a un provvedimento inerente al mercato del lavoro finanziato dall’ente pubblico non è assicurato. Sono fatti salvi i provvedimenti di cui agli articoli 65 e 66*a*.[^103]
 
-<sup>4</sup> …[^104]
+<sup>4</sup> ...[^104]
 
-<sup>5</sup> …[^105]
+<sup>5</sup> ...[^105]
 
 ###### Art. 24[^106] Computo del guadagno intermedio
 
 <sup>1</sup> È considerato guadagno intermedio il reddito proveniente da un’attività lucrativa dipendente o indipendente che il disoccupato ottiene entro un periodo di controllo. L’assicurato ha diritto alla compensazione della perdita di guadagno. Il tasso d’indennità è determinato secondo l’articolo 22. Il Consiglio federale determina in che modo deve essere calcolato il reddito proveniente da un’attività lucrativa indipendente.[^107]
 
-<sup>2</sup> …[^108]
+<sup>2</sup> ...[^108]
 
 <sup>3</sup> È considerata perdita di guadagno la differenza tra il guadagno intermedio ottenuto nel periodo di controllo, ma corrispondente almeno all’aliquota usuale per la professione ed il luogo, e il guadagno assicurato. Un guadagno accessorio (art. 23 cpv. 3) non è preso in considerazione.
 
@@ -461,7 +461,7 @@ L’assicurato ha diritto a:
 
 <sup>1</sup> Gli assicurati la cui capacità lavorativa o la cui idoneità al collocamento è temporaneamente inesistente o ridotta per malattia (art. 3 LPGA[^120]), infortunio (art. 4 LPGA) o gravidanza e che non possono pertanto adempiere le prescrizioni di controllo hanno diritto all’intera indennità giornaliera purché soddisfino gli altri presupposti. Questo diritto dura al massimo sino al 30° giorno dopo l’inizio dell’incapacità totale o parziale al lavoro ed è limitato a 44 indennità giornaliere entro il termine quadro.[^121]
 
-<sup>1bis</sup> …[^122]
+<sup>1bis</sup> ...[^122]
 
 <sup>2</sup> Le indennità giornaliere dell’assicurazione contro le malattie o gli infortuni, se compensative della perdita di guadagno, sono dedotte dall’indennità di disoccupazione.[^123]
 
@@ -686,7 +686,7 @@ La perdita di lavoro è computabile se:
 
 <sup>4</sup> È considerato periodo di conteggio un periodo di un mese o di quattro settimane consecutive.
 
-<sup>5</sup> …[^158]
+<sup>5</sup> ...[^158]
 
 ###### Art. 43a[^159] Perdita di lavoro non computabile
 
@@ -711,7 +711,7 @@ Il calcolo dell’indennità si conforma all’articolo 34.
 
 <sup>1</sup> Il Consiglio federale disciplina la procedura di annuncio.[^162]
 
-<sup>2</sup> e <sup>3</sup> …[^163]
+<sup>2</sup> e <sup>3</sup> ...[^163]
 
 <sup>4</sup> Il servizio cantonale, se ha dubbi sulla computabilità della perdita di lavoro, procede agli adeguati chiarimenti. Se non considera computabile la perdita di lavoro o se l’annuncio è tardivo, si oppone mediante decisione al pagamento dell’indennità per intemperie. Esso informa, in ogni caso, il datore di lavoro e la cassa da questo designata.
 
@@ -943,7 +943,7 @@ Per provvedimenti di occupazione si intendono in particolare le occupazioni temp
 
 ###### Art. 64b Estensione delle prestazioni
 
-<sup>1</sup> …[^205]
+<sup>1</sup> ...[^205]
 
 <sup>2</sup> Il Consiglio federale può emanare, per un’occupazione temporanea nell’ambito di periodi di pratica professionale, prescrizioni minime sulla partecipazione finanziaria del datore di lavoro.
 
@@ -953,7 +953,7 @@ Per provvedimenti di occupazione si intendono in particolare le occupazioni temp
 
 Agli assicurati difficilmente collocabili, che assolvono un periodo d’introduzione in un’azienda e ricevono un salario ridotto, possono essere concessi assegni per il periodo d’introduzione se:[^208]
 
-- a.[^209] …
+- a.[^209] ...
 - b. il salario ridotto corrisponde almeno alla prestazione lavorativa fornita durante questo periodo e
 - c. l’assicurato, dopo l’introduzione, può contare su un impiego alle condizioni usuali nel ramo e nella regione, tenuto, se del caso, conto di una capacità lavorativa durevolmente ridotta.
 
@@ -977,7 +977,7 @@ Agli assicurati difficilmente collocabili, che assolvono un periodo d’introduz
 
 L’assicurazione può concedere assegni per una formazione di una durata massima di tre anni ai disoccupati che:
 
-- a.[^219] …
+- a.[^219] ...
 - b. hanno almeno 30 anni e
 - c.[^220] non dispongono di una formazione professionale completa o riconosciuta in Svizzera oppure hanno notevoli difficoltà nel trovare un impiego nell’ambito della loro professione.
 
@@ -1042,7 +1042,7 @@ Il sussidio per gli assicurati soggiornanti settimanali copre le spese che gli a
 Gli assicurati possono pretendere il sostegno previsto nell’articolo 71*a*capoverso 1 se:
 
 - a.[^240] senza colpa propria, sono disoccupati;
-- b.[^241] …
+- b.[^241] ...
 - c. hanno almeno 20 anni e
 - d. presentano un progetto schematico di attività lucrativa indipendente, economicamente sostenibile e duratura.
 
@@ -1127,7 +1127,7 @@ Sono incaricati dell’esecuzione dell’assicurazione contro la disoccupazione:
 
 <sup>2</sup> Il Cantone è il titolare della cassa.
 
-<sup>3</sup> …[^261]
+<sup>3</sup> ...[^261]
 
 <sup>4</sup> Più Cantoni possono, con il consenso della Segreteria di Stato dell’economia (SECO) [^262], gestire una cassa pubblica in comune per i loro territori.
 
@@ -1278,7 +1278,7 @@ I servizi cantonali:
 - j.[^304] fanno periodicamente rapporto all’ufficio di compensazione, a destinazione della commissione di sorveglianza, sulle loro decisioni nel settore dei provvedimenti inerenti al mercato del lavoro;
 - k.[^305] rendono periodicamente conto alla commissione di sorveglianza, secondo le istruzioni dell’ufficio di compensazione, delle spese amministrative del servizio cantonale, degli uffici regionali di collocamento e dei servizi logistici per l’approntamento di provvedimenti inerenti al mercato del lavoro.
 
-<sup>2</sup> …[^306]
+<sup>2</sup> ...[^306]
 
 ###### Art. 85a[^307]
 
@@ -1395,7 +1395,7 @@ I datori di lavoro:
 
 <sup>2</sup> I datori di lavoro rispondono verso la Confederazione di tutti i danni che essi stessi o persone da loro incaricate cagionano intenzionalmente o per negligenza. È applicabile per analogia l’articolo 82 capoversi 3 e 4.[^324]
 
-<sup>2bis</sup> Se la riscossione indebita di prestazioni cagiona spese supplementari nell’ambito del controllo dei datori di lavoro, queste spese sono a carico dei datori di lavoro.[^325]
+<sup>2bis</sup> Se la riscossione indebita o il tentativo di riscossione indebita di prestazioni cagiona spese supplementari nell’ambito del controllo dei datori di lavoro, dette spese sono a carico di questi ultimi.[^325]
 
 <sup>2ter</sup> Se il datore di lavoro ha ottenuto indebitamente indennità per lavoro ridotto o per intemperie, l’ufficio di compensazione può decidere, in deroga all’articolo 25 capoverso 1 LPGA[^326], di fargli pagare un importo fino al doppio delle prestazioni riscosse. La cassa è incaricata dell’incasso.[^327]
 
@@ -1591,7 +1591,7 @@ Purché nessun interesse privato preponderante vi si opponga, gli organi incaric
   - 5. alle autorità fiscali, qualora ne necessitino per l’applicazione delle leggi in materia fiscale,
   - 6.[^397] alle autorità di protezione dei minori e degli adulti, conformemente all’articolo 448 capoverso 4 del Codice civile svizzero[^398];
   - 7.[^399] alle autorità competenti in materia di stranieri, qualora ne necessitino per l’applicazione della legge federale del 16 dicembre 2005[^400] sugli stranieri e la loro integrazione e dell’accordo del 21 giugno 1999[^401] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con allegati, protocolli e atto finale, nonché la relativa legislazione svizzera d’esecuzione,
-  - 8.[^402] …[^403]
+  - 8.[^402] ...[^403]
 
 <sup>2</sup> Le autorità federali, cantonali e comunali interessate possono comunicare i dati necessari per la lotta contro il lavoro nero conformemente agli articoli 11 e 12 della legge del 17 giugno 2005[^404] contro il lavoro nero.[^405]
 
@@ -1720,7 +1720,7 @@ I Cantoni:
 - f.[^439] provvedono per una collaborazione efficace tra i servizi competenti per l’assicurazione contro la disoccupazione e per il collocamento;
 - g.[^440] designano cinque giorni festivi in cui sussiste il diritto all’indennità di disoccupazione secondo l’articolo 19[^441].
 
-<sup>3</sup> …[^442]
+<sup>3</sup> ...[^442]
 
 ## Capitolo 2: Modificazioni, abrogazioni e proroga
 
@@ -1730,17 +1730,17 @@ I Cantoni:
 
 ###### Art. 115 Legge federale sul contratto d’assicurazione
 
-…[^444]
+...[^444]
 
 ###### Art. 116[^445]
 
 ###### Art. 117 Codice delle obbligazioni
 
-…[^446]
+...[^446]
 
 ###### Art. 117a[^447] Legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-…[^448]
+...[^448]
 
 ### Sezione 2: Abrogazioni
 
@@ -1757,7 +1757,7 @@ Sono abrogati:
 
 <sup>2</sup> Le disposizioni abrogate s’applicano ancora ai fatti avvenuti prima dell’entrata in vigore della presente legge.
 
-### Sezione 3: …
+### Sezione 3: ...
 
 ###### Art. 119[^454]
 
@@ -2100,7 +2100,7 @@ Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazi
 [^278]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
 [^279]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
 [^280]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
-[^281]: Nuovo testo giusta l’all. n. 16 della a LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^281]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^282]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
 [^283]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
 [^284]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
@@ -2144,7 +2144,7 @@ Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazi
 [^322]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^323]: RS 830.1
 [^324]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^325]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^325]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta l’all. n. 10 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^326]: RS 830.1
 [^327]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^328]: RS 220
