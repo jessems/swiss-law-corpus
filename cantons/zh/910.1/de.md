@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "910.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/910.1-099.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/910.1-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22453"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -60,9 +60,9 @@ Der Regierungsrat oder die zuständige Direktion stellt die Schuldirektoren und 
 
 Die zuständige Direktion erlässt für jede Schule eine Schulordnung.
 
-###### § 8 Stipendien
+###### § 8 Ausbildungsbeiträge
 
-<sup>1</sup> Die Bestimmungen über die Stipendien im beruflichen Bildungswesen[^8] gelten sinngemäss im landwirtschaftlichen Bildungswesen.
+<sup>1</sup> Die Bestimmungen über die Ausbildungsbeiträge der Bildungsgesetzgebung gelten sinngemäss im landwirtschaftlichen Bildungswesen.[^8]
 
 <sup>2</sup> Schul- und Kostgeld können Schülern erlassen werden, sofern sie und ihre nächsten Angehörigen zur Bezahlung nicht in der Lage sind.
 
@@ -1333,7 +1333,7 @@ Dieses Gesetz tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlus
 [^5]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
 [^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 [^7]: LS 177.10.
-[^8]: LS 416.1, LS 416.11.
+[^8]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich von Ausbildungsbeiträgen (Stipendienreform) vom 27. April 2015 (OS 71, 483; ABl 2015-02-20). In Kraft seit 1. Januar 2021 (OS 75, 425).
 [^9]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
 [^10]: SR 220.
 [^11]: SR 210.
@@ -1366,10 +1366,11 @@ Dieses Gesetz tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlus
 [^38]: Vom Bundesrat genehmigt am 9. Oktober 1979. In Kraft seit 1. Januar 1980.
 [^39]: LS 175.2.
 [^40]: LS 271.
-[^41]: SR 910.1.
-[^42]: SR 921.0.
-[^43]: Eingefügt durch G vom 6. September 1987 (OS 50, 213). In Kraft seit 1. Januar 1988 (OS 50, 291).
-[^44]: Fassung gemäss G vom 6. September 1987 (OS 50, 213). In Kraft seit 1. Januar 1988 (OS 50, 291).
-[^45]: Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^46]: Heute 30 Tage gemäss Verwaltungsrechtspflegegesetz in der Fassung vom 8. Juni 1997 (OS 54, 268).
-[^47]: Eingefügt durch G über das Sozialversicherungsgericht vom 30. August 2004 (OS 59, 398). In Kraft seit 1. Januar 2005 (OS 59, 410).
+[^41]: LS 416.1, LS 416.11.
+[^42]: SR 910.1.
+[^43]: SR 921.0.
+[^44]: Eingefügt durch G vom 6. September 1987 (OS 50, 213). In Kraft seit 1. Januar 1988 (OS 50, 291).
+[^45]: Fassung gemäss G vom 6. September 1987 (OS 50, 213). In Kraft seit 1. Januar 1988 (OS 50, 291).
+[^46]: Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^47]: Heute 30 Tage gemäss Verwaltungsrechtspflegegesetz in der Fassung vom 8. Juni 1997 (OS 54, 268).
+[^48]: Eingefügt durch G über das Sozialversicherungsgericht vom 30. August 2004 (OS 59, 398). In Kraft seit 1. Januar 2005 (OS 59, 410).
