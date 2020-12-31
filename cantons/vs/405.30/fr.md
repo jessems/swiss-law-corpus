@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.30"
 title: "Verordnung über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182064/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32194"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ scolarité obligatoire et de l'enseignement
 secondaire du deuxième degré général et
 professionnel
 (OTSO)
-du 20.06.2012 (état 01.01.2020)
+du 20.06.2012 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 de la Constitution du canton du Valais;
@@ -377,11 +377,21 @@ Art. 20
 Congé paternité
 
 Un congé paternité d’une durée équivalente à deux fois l’horaire hebdomadaire à plein temps - prorata temporis à son taux d’engagement - est
-accordé sur présentation de la copie de l'extrait de naissance ou de la reconnaissance en paternité, à prendre dans les deux mois qui suivent la
-date de l’accouchement ou le retour de l’enfant au domicile familial en cas
-d’hospitalisation prolongée de celui-ci.
+accordé sur présentation de la copie de l'extrait de naissance ou de la reconnaissance en paternité, à prendre dans les six mois qui suivent la date
+de l’accouchement ou le retour de l’enfant au domicile familial en cas d’hospitalisation prolongée de celui-ci. *
 1
 
+Ces jours peuvent se prendre sous forme de semaines ou par jours isolés
+en tenant compte dans la mesure du possible de l’organisation scolaire. *
+2
+
+L’indemnité de la caisse de compensation appartient à l’employeur qui
+poursuit le versement du traitement dans sa totalité. *
+3
+
+7
+
+405.30
 Art. 21
 
 Congés non payés
@@ -394,9 +404,6 @@ congé maternité ou d’adoption, le personnel est rendu attentif au fait que l
 droit au traitement du congé précité sera réduit s’il ne reprend pas son acti vité dans les six mois suivant l’accouchement ou l’adoption. *
 1
 
-7
-
-405.30
 L'application au requérant des articles 2 et suivants de la loi fixant le traitement du personnel du 14 septembre 2011 est suspendu pendant la durée
 du congé non payé. Sont de même suspendues, pendant ce laps de
 temps, les dispositions de la loi sur la responsabilité des collectivités publiques et de leurs agents du 10 mai 1978.
@@ -432,6 +439,9 @@ Le taux d’activité et sa rémunération ne peuvent dépasser les 100 pour
 cent, à l’exception de l’application d’une moyenne pluriannuelle.
 2
 
+8
+
+405.30
 Le personnel qui commence ou qui cesse son activité en cours d'année
 scolaire reçoit un traitement proportionnel à la durée de son activité.
 3
@@ -444,9 +454,6 @@ Art. 23a * Affiliation à l’institution de prévoyance
 L’assurance pour les prestations de retraite débute le 1er janvier de l’année qui suit le 21ème anniversaire.
 1
 
-8
-
-405.30
 L’obligation d’affiliation est fondée lorsque le traitement annuel est supérieur au salaire minimum selon l’article 2 de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP). Les dispositions du règlement de base de CPVAL s’appliquent.
 2
 
@@ -481,6 +488,9 @@ Les enseignants retraités peuvent être autorisés par le Département à effec
 lorsque les circonstances le justifient. *
 1
 
+9
+
+405.30
 Le nombre maximal de périodes admissibles rémunérées pendant une
 année scolaire est l’équivalent de l’horaire de 8 semaines effectives (à plein
 temps). *
@@ -497,9 +507,6 @@ début de l’année scolaire mais au plus tard 3 mois avant l’accomplissement
 de l’âge légal AVS. *
 1
 
-9
-
-405.30
 Pour autant que les besoins du service ne s’y opposent pas, l’autorité
 d’engagement peut prolonger totalement ou partiellement les rapports de
 service du personnel ayant atteint l’âge légal AVS qui le demande aux
@@ -534,6 +541,9 @@ a exercé son activité pendant 19 semaines effectives au moins au cours
 d'une même année scolaire.
 1
 
+10
+
+405.30
 En cas d'insuffisance d'un enseignant, le Département peut, sur rapport
 motivé de la direction d’école ou de l'inspecteur, réduire ou supprimer l'évolution des parts d'expérience.
 2
@@ -547,16 +557,12 @@ a)
 
 b)
 
-10
+c)
 
 enseignement ou activité professionnelle antérieure identique ou analogue avec le domaine d'enseignement ou la profession enseignée:
 jusqu'à deux pour cent par an (maximum 145%);
 enseignement ou activité professionnelle antérieure partiellement
 comparable ou activité antérieure dans le domaine socio-pédagogique: jusqu'à un pour cent par an (maximum 145%);
-
-405.30
-c)
-
 activité antérieure sans rapport avec l'enseignement ou le monde professionnel ou activité consacrée à l'éducation des enfants ou à des
 soins à des personnes dépendantes: 0.5 pour cent par an (maximum
 145%).
@@ -590,6 +596,9 @@ Pour le personnel à temps partiel, la limite maximale de 20 pour cent est
 réduite proportionnellement au taux d'activité. *
 2
 
+11
+
+405.30
 3
 
 …*
@@ -606,9 +615,6 @@ ans, mais au plus tard jusqu’à la fin de l’année scolaire durant laquelle 
 personnel a atteint l’âge légal AVS. *
 6
 
-11
-
-405.30
 Cette mesure peut être cumulée avec celles prévues aux articles 29a et
 29b de la présente ordonnance. *
 7
@@ -637,6 +643,9 @@ Cette mesure peut être cumulée avec celles prévues aux articles 29 et
 29b de la présente ordonnance.
 6
 
+12
+
+405.30
 Art. 29b * Renoncement à une fonction avec reprise d’un poste de niveau
 inférieur
 Dans le cadre de la mobilité professionnelle, le personnel occupant une
@@ -658,9 +667,6 @@ L'Etat prend à sa charge le versement de la totalité des cotisations ordinaire
 traitement assuré à son niveau antérieur.
 3
 
-12
-
-405.30
 La prise en charge selon l’alinéa 3 dure au maximum trois années administratives consécutives, mais au plus tard jusqu’à la fin de l’année administrative au cours de laquelle le personnel a atteint l’âge légal AVS. Si le personnel poursuit son activité professionnelle après ces trois années administratives ou au-delà de la fin de l’année administrative au cours de laquelle il
 a atteint l’âge légal AVS, cette mesure ne sera plus appliquée et l’ensemble
 des conditions liées au nouveau poste prendront effet.
@@ -683,6 +689,9 @@ Le principe et le montant sont arrêtés par le Conseil d'Etat principalement
 selon la situation du marché du travail et l'orientation de la politique du personnel. Une fraction d'année est prise en compte pro rata temporis. *
 2
 
+13
+
+405.30
 Si, durant les cinq dernières années, le taux d'activité n'a pas été en per manence de 100 pour cent, ce montant est réduit proportionnellement au
 taux d'activité moyen durant cette période. Une réduction d'activité au sens
 des articles 17 et 18 de la loi sur le traitement du personnel de la scolarité
@@ -702,9 +711,6 @@ La reconnaissance de la fidélité du personnel en activité ou mis au bénéfic
 d’Etat. *
 1
 
-13
-
-405.30
 Art. 32
 
 Jeunesse et Sport
@@ -738,6 +744,9 @@ La demande de congé payé relative aux lettres a, b, et c doit être présenté
 la nature, la date et la durée du cours.
 2
 
+14
+
+405.30
 En cas de désaccord, la demande de congé Jeunesse et Sport peut être
 transmise au chef du Département pour décision. *
 3
@@ -764,9 +773,6 @@ commune de domicile de l'intéressé.
 Dans le cadre des activités citées à l’alinéa 1, l’indemnité servie par l’autorité organisatrice revient à l’Etat.
 2
 
-14
-
-405.30
 Les autres activités (notamment cours OCVS) et la participation à une
 commission de feu locale doivent faire l’objet d’une demande de congé non
 payé auprès de la direction d’école. Dans ce cas, l'indemnité servie au personnel lui est acquise. *
@@ -796,6 +802,9 @@ Le congé non payé de longue durée ne peut être cumulé avec les autres
 congés définis dans la présente ordonnance.
 4
 
+15
+
+405.30
 L'application au requérant des articles 2 et suivants de la loi sur le traitement du personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel est suspendu pendant la
 durée du congé non payé. Sont de même suspendues, pendant ce laps de
 temps, les dispositions de la loi sur la responsabilité des collectivités publiques et de leurs agents du 10 mai 1978.
@@ -811,9 +820,6 @@ Le personnel parent d’enfants de 0 à 12 ans a droit à un congé parental
 sans traitement correspondant à deux fois l’horaire hebdomadaire au maximum par année scolaire (pro rata temporis).
 1
 
-15
-
-405.30
 Pendant cette période, l’Etat du Valais prend à sa charge les cotisations
 ordinaires liées à la prévoyance professionnelle (part employé et employeur) pour la durée du congé non payé.
 2
@@ -843,6 +849,9 @@ Le requérant dépose sa demande au Département une année au moins
 avant la date présumée du congé.
 2
 
+16
+
+405.30
 3
 
 La demande est accompagnée des documents suivants:
@@ -872,9 +881,6 @@ longue durée prévu à l’article 34 de la présente ordonnance.
 Les conditions de prise en charge financière sont décrites dans un Règlement du Conseil d'Etat.
 7
 
-16
-
-405.30
 Art. 36
 
 Congés spéciaux
@@ -884,44 +890,37 @@ Des congés spéciaux, à prendre en relation avec l’événement, sont accord�
 
 a)
 
-b)
-
-c)
-
-d)
-
 décès:
-1.
-cinq jours: conjoint, partenaire, enfant,
+1. * cinq jours: conjoint, partenaire enregistré, concubin, enfant,
 2.
 trois jours: père, mère,
 3.
 deux jours: frère, sœur, beau-père, belle-mère;
-décès, si l'ensevelissement a lieu un jour ouvrable:
-1.
-un jour: petit-enfant, grand-parent, arrière-grand-parent, beaufrère, belle-sœur, oncle, tante, neveu, nièce,
+b) * décès, si l'ensevelissement a lieu un jour de travail:
+1. * un jour: petit-enfant, grand-parent, arrière-grand-parent, beaufrère, belle-sœur, oncle, tante, neveu, nièce,beau-fils, belle-fille,
+gendre, bru,
 2.
 demi-jour: cousin(e) 1er degré, parrain, marraine, filleul(e);
-de mariage:
-1.
-six jours ouvrables: son propre mariage,
-2.
-un jour: mariage d'un ascendant ou d'un descendant (enfant et
-petit-enfant, frère ou sœur, beau-frère ou belle-sœur), à condition que la cérémonie ait lieu un jour ouvrable,
-3.
-pour les cas particuliers (notamment événement à l'étranger), le
-chef du Département décide;
-déménagement de la résidence principale: un jour ouvrable.
+c) * de mariage civil/partenariat enregistré:
+1. * six jours ouvrables consécutifs à prendre dans les douze mois
+suivants: son propre mariage civil/partenariat enregistré. Ces
+jours peuvent être répartis au maximum en deux fois,
+2. * un jour de travail: mariage civil/partenariat enregistré d'un parent jusqu’au deuxième degré inclus à condition que la cérémonie ait lieu un jour de travail,
+3. * …
 
-Pour les cas de maladie ou d'accident d'un proche, le chef de service est
-compétent pour accorder un congé ne dépassant pas la durée équivalente
-à un horaire hebdomadaire, pour une seule et même maladie ou accident.
-Ce nombre de jours est déterminé selon les besoins et la gravité de la ma ladie ou de l'accident. Toutefois, un maximum d’une durée équivalente au
-double de l’horaire hebdomadaire par année peut être accordé à un
-membre du personnel.
+17
+
+405.30
+d) * déménagement de la résidence principale au maximum une fois par
+année scolaire: un jour de travail;
+e) * pour les cas particuliers (notamment événement à l'étranger), le chef
+du Département décide.
 2
 
-Pour le personnel engagé à temps partiel, les congés spéciaux sont accordés pour autant que l'événement intervienne un jour de cours.
+…*
+
+Les congés spéciaux d’un jour sont accordés pour autant que l'événement
+intervienne un jour où l’enseignant donne des cours. *
 3
 
 Les concubins sont bénéficiaires des congés spéciaux susmentionnés au
@@ -930,9 +929,15 @@ considérées comme concubins, les personnes vivant en couple sous le
 même toit.
 4
 
-17
+Art. 36a * Congé pour la prise en charge de proches
+Pour les cas de maladie ou d'accident d'un membre de la famille ou du
+partenaire, le chef de service est compétent pour accorder un congé ne dépassant pas la durée équivalente à un horaire hebdomadaire, pour une
+seule et même maladie ou accident. Ce nombre de jours est déterminé selon les besoins et la gravité de la maladie ou de l'accident. Toutefois, un
+maximum d’une durée équivalente au double de l’horaire hebdomadaire par
+année scolaire peut être accordé à un enseignant au cas où plusieurs maladies ou accidents d’un ou des proches devaient se présenter au cours
+d’une même année scolaire.
+1
 
-405.30
 Art. 37
 
 Enterrement d'un collègue de l'école ou d'un membre de la famille proche d'un collègue de l'école
@@ -951,6 +956,9 @@ scolaire pour les degrés de la scolarité obligatoire et postobligatoire) pour
 trois ans.
 1
 
+18
+
+405.30
 Art. 39
 
 Rétribution des remplaçants
@@ -997,9 +1005,6 @@ jusqu'à 38 semaines effectives
 
 huit semaines
 
-18
-
-405.30
 En cas d'accident, lorsque le remplaçant est assuré obligatoirement
 contre les accidents, le traitement ne lui est pas versé, mais il perçoit direc tement les prestations de l'assurance.
 2
@@ -1017,6 +1022,9 @@ Les remplaçants, quel que soit le taux et la durée du remplacement, bénéfici
 du congé de maternité. Sont applicables au surplus les dispositions de l'article 19 de la présente ordonnance.
 2
 
+19
+
+405.30
 Art. 42
 
 Allocation de maternité pour les remplaçantes
@@ -1051,9 +1059,6 @@ une action de formation au profit des collègues;
 un soutien à des projets validés par le Département;
 un engagement pour l'exécution d'un mandat attribué par le Département.
 
-19
-
-405.30
 La rémunération (temps ou défraiement) des tâches non comprises dans
 les cahiers des charges est réglée soit au travers du contrat de prestations
 (tâches de proximité pour la scolarité obligatoire), soit au travers de directives du Département, en se fondant sur les dispositions régissant le personnel de l’Etat du Valais.
@@ -1070,6 +1075,9 @@ L’ordonnance concernant les directions d’école (scolarité obligatoire et
 postobligatoire) arrête, au regard de critères, la répartition des périodes.
 5
 
+20
+
+405.30
 Art. 44
 
 Réduction du temps d'enseignement pour les enseignants en
@@ -1098,9 +1106,6 @@ personnel engagé à plein temps et dont le taux d'activité est exprimé en
 pourcentage (notamment engagement pour tâches spéciales, pour fonctions pédagogiques particulières - prorata temporis pour le personnel engagé à temps partiel). *
 1
 
-20
-
-405.30
 Les actions liées aux champs "Collaborations et tâches diverses" et "Formation continue" sont de la responsabilité première de l'enseignant. Le directeur, en qualité de supérieur hiérarchique, est tenu de veiller à l'accomplissement de ces champs d'activité par tous les enseignants de son établissement.
 2
 
@@ -1111,6 +1116,9 @@ tâches entre tous les enseignants.
 Le cahier des charges, spécifique à chaque degré d’enseignement, détaille les tâches diverses et incompressibles.
 4
 
+21
+
+405.30
 Art. 46
 
 Durée du travail pour les conseillers pédagogiques et les inspecteurs
@@ -1142,7 +1150,7 @@ Les cas particuliers sont du ressort du Département.
 
 Art. 48
 
-Traitement par période
+Traitement du chargé de cours par période *
 
 Dans le cas d’intervention ponctuelle au sein d’une école professionnelle,
 le chargé de cours bénéficie d’un tarif horaire basé sur la classe de traitement (y compris 13e, parts d'expérience et droit aux vacances) correspondant à ses qualifications.
@@ -1151,9 +1159,6 @@ le chargé de cours bénéficie d’un tarif horaire basé sur la classe de trai
 Il bénéficie des dispositions des articles 40 à 42 de la présente ordonnance.
 2
 
-21
-
-405.30
 6 Enseignement primaire
 Art. 49
 
@@ -1163,6 +1168,9 @@ Les tarifs des périodes de remplacement sont définis dans l'annexe de la
 présente ordonnance.
 1
 
+22
+
+405.30
 S'il dispose des titres et diplômes requis pour l’enseignement qu’il dispense, le remplaçant perçoit un traitement correspondant aux 90 pour cent
 de la classe de traitement usuelle (y compris la part du 13e salaire, parts
 d'expérience et droit aux vacances) attribuée à un enseignant diplômé engagé à l'année. Dans le cas contraire, le traitement d'un remplaçant non diplômé correspond aux 60 pour cent de la classe de traitement usuelle attribuée à un enseignant diplômé engagé à l'année.
@@ -1197,15 +1205,15 @@ de la classe de traitement usuelle (y compris la part du 13e salaire, parts
 d'expérience et droit aux vacances) attribuée à un enseignant diplômé engagé à l'année. Dans le cas contraire, le traitement d'un remplaçant non diplômé correspond aux 60 pour cent de la classe de traitement usuelle attribuée à un enseignant diplômé engagé à l'année.
 2
 
-22
-
-405.30
 En principe, les décharges (titulaires, activités parascolaires et culturelles,
 etc.) accordées aux maîtres remplacés ne sont pas payées aux remplaçants. Dans les cas particuliers, à la demande de la direction, le Service
 compétent décide si ces périodes de décharge leur sont partiellement ou
 totalement rétribuées.
 3
 
+23
+
+405.30
 Les maîtres du cycle d'orientation engagés pour un programme à temps
 partiel, mais régulier pendant toute l'année scolaire, sont rétribués sur la
 base de leur traitement pour les périodes de remplacement effectuées
@@ -1247,15 +1255,15 @@ exigences de formation. En fonction de situations particulières ce délai peut
 être réexaminé par l’autorité de nomination.
 2
 
-23
-
-405.30
 Les enseignants diplômés du secondaire II général intervenant dans le
 secondaire II professionnel ne sont pas soumis à la classe d'attente prévue
 à l'alinéa précédent. Le délai de deux ans pour répondre aux exigences de
 la formation professionnelle est prévu.
 3
 
+24
+
+405.30
 Art. 54
 
 Remplaçants
@@ -1296,9 +1304,6 @@ dédoublement, la direction d'école examine de cas en cas la nécessité du
 remplacement ou la possibilité de regroupement sans remplacement.
 6
 
-24
-
-405.30
 Art. 55 *
 
 …
@@ -1307,6 +1312,9 @@ Art. 56 *
 
 …
 
+25
+
+405.30
 9 Dispositions finales et transitoires
 Art. 57
 
@@ -1328,11 +1336,8 @@ Art. 59
 
 Litiges
 
-Les difficultés qui peuvent résulter de l'interprétation ou de l'application de
-la présente ordonnance sont tranchées par le Département de l’éducation,
-de la culture et du sport, le Département des finances, des institutions et de
-la santé entendu, sous réserve de recours au Conseil d'Etat dans les 30
-jours.
+Le Département décide, le Département en charge des finances entendu,
+sous réserve de recours au Conseil d'Etat dans les 30 jours. *
 1
 
 La procédure de recours est régie par la loi sur la procédure et la juridic tion administratives.
@@ -1348,7 +1353,7 @@ La présente ordonnance entre en vigueur le 1er septembre 2012.
 Elle abroge l’ordonnance concernant le traitement du personnel enseignant des écoles primaires, du cycle d’orientation et des écoles secondaires du deuxième degré du 30 septembre 1983.
 2
 
-25
+26
 
 405.30
 
@@ -1465,8 +1470,8 @@ modifié
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
+01.09.2020
+01.09.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1569,8 +1574,6 @@ modifié
 modifié
 modifié
 
-26
-
 BO/Abl. 13/2016,
 8/2015
 RO/AGS 2020-011
@@ -1620,6 +1623,8 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 
+27
+
 405.30
 Décision
 18.12.2019
@@ -1634,6 +1639,25 @@ Décision
 18.12.2019
 18.12.2019
 18.12.2019
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+
+28
 
 Entrée en
 vigueur
@@ -1649,6 +1673,23 @@ vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -1668,6 +1709,23 @@ Art. 52
 Art. 55
 Art. 56
 Art. 57 al. 1
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 36 al. 1, a), 1.
+Art. 36 al. 1, b)
+Art. 36 al. 1, b), 1.
+Art. 36 al. 1, c)
+Art. 36 al. 1, c), 1.
+Art. 36 al. 1, c), 2.
+Art. 36 al. 1, c), 3.
+Art. 36 al. 1, d)
+Art. 36 al. 1, e)
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 36a
+Art. 48
+Art. 59 al. 1
 
 modifié
 introduit
@@ -1681,6 +1739,23 @@ abrogé
 abrogé
 abrogé
 modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+abrogé
+modifié
+introduit
+titre modifié
+modifié
 
 RO/AGS 2020-011
 RO/AGS 2020-011
@@ -1694,8 +1769,23 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
-
-27
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
 
 405.30
 
@@ -1721,6 +1811,9 @@ Art. 15 al. 7
 Art. 16 al. 2
 Art. 18 al. 1
 Art. 18 al. 2
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
 Art. 21 al. 1
 Art. 21 al. 3
 Art. 23a
@@ -1757,9 +1850,6 @@ Art. 32 al. 1
 Art. 32 al. 3
 Art. 33 al. 1
 Art. 33 al. 3
-Art. 34 al. 1
-Art. 34 al. 6
-Art. 34a
 
 18.12.2019
 18.12.2019
@@ -1770,9 +1860,9 @@ Art. 34a
 18.12.2019
 18.12.2019
 18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
+23.12.2020
+23.12.2020
+23.12.2020
 18.12.2019
 18.12.2019
 18.12.2019
@@ -1819,6 +1909,9 @@ Art. 34a
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1847,19 +1940,14 @@ Art. 34a
 01.01.2020
 01.01.2020
 01.01.2020
+01.09.2020
+01.09.2020
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-28
 
 Modification
 
@@ -1877,6 +1965,9 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+modifié
 modifié
 introduit
 modifié
@@ -1912,9 +2003,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
 
 BO/Abl. 27/2012
 RO/AGS 2020-011
@@ -1926,6 +2014,9 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
@@ -1962,14 +2053,44 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
+
+29
 
 405.30
 Elément
 
 Décision
+
+Art. 34 al. 1
+Art. 34 al. 6
+Art. 34a
+Art. 35 al. 1, b)
+Art. 35 al. 1, c)
+Art. 36 al. 1, a), 1.
+Art. 36 al. 1, b)
+Art. 36 al. 1, b), 1.
+Art. 36 al. 1, c)
+Art. 36 al. 1, c), 1.
+Art. 36 al. 1, c), 2.
+Art. 36 al. 1, c), 3.
+Art. 36 al. 1, d)
+Art. 36 al. 1, e)
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 36a
+Art. 45 al. 1
+Art. 46 al. 1, c)
+Art. 46 al. 1, d)
+Art. 48
+Art. 50
+Art. 50 al. 1
+Art. 52
+Art. 55
+Art. 56
+Art. 57 al. 1
+Art. 59 al. 1
+
+30
 
 Modification
 
@@ -1980,6 +2101,22 @@ Source publication
 18.12.2019
 18.12.2019
 18.12.2019
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+18.12.2019
+18.12.2019
+18.12.2019
+23.12.2020
 18.12.2019
 16.03.2016
 
@@ -1990,17 +2127,31 @@ vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2021
 01.01.2020
 01.08.2015
 
-Art. 35 al. 1, b)
-Art. 35 al. 1, c)
-Art. 45 al. 1
-Art. 46 al. 1, c)
-Art. 46 al. 1, d)
-Art. 50
-Art. 50 al. 1
-
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2008,20 +2159,33 @@ modifié
 modifié
 abrogé
 modifié
+introduit
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+titre modifié
+abrogé
+modifié
 
 18.12.2019
 18.12.2019
 18.12.2019
 18.12.2019
+23.12.2020
 
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
 
 abrogé
 abrogé
 abrogé
+modifié
 modifié
 
 RO/AGS 2020-011
@@ -2029,6 +2193,22 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-129
 RO/AGS 2020-011
 BO/Abl. 13/2016,
 8/2015
@@ -2036,10 +2216,4 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
-
-Art. 52
-Art. 55
-Art. 56
-Art. 57 al. 1
-
-29
+RO/AGS 2020-129
