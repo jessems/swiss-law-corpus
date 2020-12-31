@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Lescha dals 30 da settember 2016 d'energia (LEn)"
 short: "LEn"
 lang: "rm"
-version: "2018-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20180515/rm/xml/fedlex-data-admin-ch-eli-cc-2017-762-20180515-rm-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-2017-762-20210101-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha d’energia
 
 (LEn)
 
-dals 30 da settember 2016 (versiun dal 1. da schaner 2018)
+dals 30 da settember 2016 (versiun dal 1. da schaner 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -879,7 +879,7 @@ Tut las persunas ch’èn incaricadas cun l’execuziun da questa lescha èn sut
 
 <sup>1</sup> Per construir stabiliments d’interess public che servan ad explotar geotermia u idrocarbons, ad accumular energia u ad utilisar ed a distribuir chalur persa, pon ils chantuns far expropriaziuns u delegar quest dretg a terzas persunas.
 
-<sup>2</sup> En lur prescripziuns pon ils chantuns declerar che la Lescha federala dals 20 da zercladur 1930[^19] davart l’expropriaziun saja applitgabla. Els prevesan ch’il president da la Cumissiun federala da stimaziun possia permetter la procedura scursanida, sche las persunas ch’èn pertutgadas da l’expropriaziun pon vegnir determinadas exactamain.
+<sup>2</sup> En lur prescripziuns pon ils chantuns declerar che la Lescha federala dals 20 da zercladur 1930[^19] davart l’expropriaziun saja applitgabla. ...[^20]
 
 <sup>3</sup> Per stabiliments tenor l’alinea 1 che sa chattan sin il territori da plirs chantuns, po il dretg d’expropriaziun vegnir dumandà tenor la Lescha federala dals 20 da zercladur 1930 davart l’expropriaziun.
 
@@ -903,7 +903,7 @@ Cun ina multa fin a 100 000 francs vegn chastià, tgi che fa intenziunadamain il
 
 ###### Art. 71 Persecuziun e giudicament
 
-<sup>1</sup> La persecuziun ed il giudicament da cuntravenziuns cunter questa lescha sa drizzan tenor la Lescha federala dals 22 da mars 1974[^20] davart il dretg penal administrativ (DPA). L’autoritad cumpetenta è il UFE.
+<sup>1</sup> La persecuziun ed il giudicament da cuntravenziuns cunter questa lescha sa drizzan tenor la Lescha federala dals 22 da mars 1974[^21] davart il dretg penal administrativ (DPA). L’autoritad cumpetenta è il UFE.
 
 <sup>2</sup> Sch’ina multa da maximalmain 20 000 francs vegn en consideraziun e sche la retschertga da las persunas chastiablas tenor l’artitgel 6 DPA pretendess mesiras d’inquisiziun che fissan sproporziunadas en vista al chasti scadì, po l’autoritad desister da persequitar questas persunas e sentenziar – empè dad ellas – l’interpresa (art. 7 DPA) da pajar la multa.
 
@@ -911,7 +911,7 @@ Cun ina multa fin a 100 000 francs vegn chastià, tgi che fa intenziunadamain il
 
 ###### Art. 72 Disposiziuns transitoricas tar il sistem d’indemnisaziun per la furniziun d’electricitad e tar il supplement da rait
 
-<sup>1</sup> Ils gestiunaris da stabiliments che survegnan, il mument da l’entrada en vigur da questa lescha, gia ina indemnisaziun tenor il dretg vertent (art. 7*a* da la Lescha d’energia dals 26 da zercladur 1998[^21]), han vinavant il dretg da tala. Per il manaschi current vala il dretg nov; il Cussegl federal po prevair regulaziuns divergentas, sche quai è inditgà sin basa d’interess degns da vegnir protegids dals gestiunaris.
+<sup>1</sup> Ils gestiunaris da stabiliments che survegnan, il mument da l’entrada en vigur da questa lescha, gia ina indemnisaziun tenor il dretg vertent (art. 7*a* da la Lescha d’energia dals 26 da zercladur 1998[^22]), han vinavant il dretg da tala. Per il manaschi current vala il dretg nov; il Cussegl federal po prevair regulaziuns divergentas, sche quai è inditgà sin basa d’interess degns da vegnir protegids dals gestiunaris.
 
 <sup>2</sup>
 
@@ -943,7 +943,7 @@ Per gestiunaris, als quals l’indemnisaziun è vegnida garantida avant l’entr
 
 <sup>4</sup>
 
-Per contracts existents tranter ils gestiunaris da raits ed ils producents independents per la retratga d’electricitad da stabiliments che utiliseschan energias regenerablas (finanziaziun dals custs supplementars), valan las cundiziuns da colliaziun tenor l’artitgel 7 dal dretg vertent en la versiun dals 26 da zercladur 1998[^22]:
+Per contracts existents tranter ils gestiunaris da raits ed ils producents independents per la retratga d’electricitad da stabiliments che utiliseschan energias regenerablas (finanziaziun dals custs supplementars), valan las cundiziuns da colliaziun tenor l’artitgel 7 dal dretg vertent en la versiun dals 26 da zercladur 1998[^23]:
 
 - a. per ovras idraulicas fin ils 31 da december 2035;
 - b. per tut ils ulteriurs stabiliments fin ils 31 da december 2025.
@@ -976,7 +976,7 @@ L’aboliziun e la midada d’auters decrets vegnan regladas en l’agiunta.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2018[^23]
+Data da l’entrada en vigur: 1. da schaner 2018[^24]
 
 Agiunta
 
@@ -986,13 +986,13 @@ Agiunta
 
 I
 
-La Lescha d’energia dals 26 da zercladur 1998[^24] vegn abolida.
+La Lescha d’energia dals 26 da zercladur 1998[^25] vegn abolida.
 
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-…[^25]
+…[^26]
 
 [^1]: SR 101
 [^2]: BBl 2013 7561
@@ -1013,9 +1013,10 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^17]: SR 734.7
 [^18]: SR 172.010
 [^19]: SR 711
-[^20]: SR 313.0
-[^21]: AS 2007 3425
-[^22]: AS 1999 197
-[^23]: COCF dal 1 da nov. 2017
-[^24]: [AS 1999 197, 2004 4719 agiunta cifra II 6, 2006 2197 agiunta cifra 69, 2007 3425 agiunta cifra 2, 2010 4285 cifra II 2 5061 cifra I 2 5065, 2012 3231, 2013 4505, 2014 899 cifra II]
-[^25]: Las midadas pon vegnir consultadas en la AS 2017 6839.
+[^20]: Abolì tras la cifra 10 da l’agiunta da la LF dals 19 da zer. 2020, cun effect dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^21]: SR 313.0
+[^22]: AS 2007 3425
+[^23]: AS 1999 197
+[^24]: COCF dal 1 da nov. 2017.
+[^25]: [AS 1999 197, 2004 4719 agiunta cifra II 6, 2006 2197 agiunta cifra 69, 2007 3425 agiunta cifra 2, 2010 4285 cifra II 2 5061 cifra I 2 5065, 2012 3231, 2013 4505, 2014 899 cifra II]
+[^26]: Las midadas pon vegnir consultadas en la AS 2017 6839.
