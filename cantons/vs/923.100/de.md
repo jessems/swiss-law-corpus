@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.100"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/923.100/versions/2478/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/923.100/versions/2741/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19070"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fischerei \*
 
 (kVGF)
 
-vom 19.11.2008 (Stand 01.01.2019)
+vom 19.11.2008 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -213,7 +213,9 @@ verordnet:
   -  die Talbäche,
   -  die Kanäle,
   -  die Teiche;
-- b) \* am ersten Sonntag im Juni alle anderen dem Regal unterstellten Gewässer.
+- b) \* …
+- c) \* am dritten Sonntag im April für gepachtete Gewässer, sofern dies im Pachtvertrag speziell erwähnt ist;
+- d) \* am ersten Sonntag im Juni alle anderen dem Regal unterstellten Gewässer.
 
 <sup>2</sup> Das Fangen von Ködern ist eine Woche vor den in Absatz 1 aufgeführten Eröffnungsdaten gestattet.
 
@@ -222,7 +224,7 @@ verordnet:
 <sup>1</sup> Die Schliessung der Fischerei ist wie folgt geregelt:
 
 - a) am ersten Sonntag im Oktober: alle Bäche, inbegriffen die obere Rhone und ihre Zuflüsse von der Massabrücke aufwärts;
-- b) am letzten Sonntag im November: die Bergseen gemäss Artikel 1 Buchstabe c des 5-Jahresbeschlusses und die Teiche der Rhoneebene;
+- b) \* am letzten Sonntag im November: die Bergseen gemäss Artikel 4 des 5-Jahresbeschlusses und die Teiche der Rhoneebene;
 - c) am letzten Sonntag im Oktober: alle anderen dem Regal unterstellen Gewässer.
 
 ###### Art. 21 Schontage
@@ -314,6 +316,10 @@ CSW RO/GS 2008 f 284 | d 294
 | 28.11.2018 | 01.01.2019 | Art. 19 Abs. 1, a) | geändert | RO/AGS 2018-074 |
 | 28.11.2018 | 01.01.2019 | Art. 19 Abs. 1, b) | geändert | RO/AGS 2018-074 |
 | 28.11.2018 | 01.01.2019 | Art. 21 Abs. 1 | geändert | RO/AGS 2018-074 |
+| 18.11.2020 | 01.01.2021 | Art. 19 Abs. 1, b) | aufgehoben | RO/AGS 2020-098 |
+| 18.11.2020 | 01.01.2021 | Art. 19 Abs. 1, c) | eingefügt | RO/AGS 2020-098 |
+| 18.11.2020 | 01.01.2021 | Art. 19 Abs. 1, d) | eingefügt | RO/AGS 2020-098 |
+| 18.11.2020 | 01.01.2021 | Art. 20 Abs. 1, b) | geändert | RO/AGS 2020-098 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -369,6 +375,10 @@ CSW RO/GS 2008 f 284 | d 294
 | Art. 18 Abs. 3 | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
 | Art. 19 Abs. 1, a) | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
 | Art. 19 Abs. 1, b) | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
+| Art. 19 Abs. 1, b) | 18.11.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-098 |
+| Art. 19 Abs. 1, c) | 18.11.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-098 |
+| Art. 19 Abs. 1, d) | 18.11.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-098 |
+| Art. 20 Abs. 1, b) | 18.11.2020 | 01.01.2021 | geändert | RO/AGS 2020-098 |
 | Art. 21 Abs. 1 | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
 | Art. 23 Abs. 1, d) | 27.11.2013 | 01.01.2014 | geändert | BO/Abl. 49/2013 |
 | Art. 23 Abs. 1, e) | 27.11.2013 | 01.01.2014 | eingefügt | BO/Abl. 49/2013 |
