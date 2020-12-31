@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/191051/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -209,9 +209,9 @@ Habitants
 
 plus de
 
-30 000
-
 16. 80 membres pour la Ville de Genève.
+
+30 000
 
 Art. 6 (42) Nombre des conseillers municipaux
 Le Conseil d'Etat arrête avant toute élection générale le nombre des conseillers municipaux à élire dans chaque commune en se fondant sur l'état de la population au 30 juin de l'année
@@ -291,11 +291,11 @@ Le conseil municipal édicte un règlement fixant la procédure des délibérati
 Art. 18(23) Publicité des séances
 1 Les séances sont publiques.
 2 Le conseil municipal siège à huis clos :
-
 a) pour délibérer sur les demandes de naturalisation d’étrangers de plus de 25 ans;
 b) pour délibérer sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux;
 c) lorsqu’il en décide ainsi en raison d’un intérêt prépondérant.
 Art. 19 Quorum de présence
+
 1 Sauf dispositions contraires de la présente loi, le conseil municipal délibère valablement quel que soit le nombre des membres présents.
 Naturalisations
 
@@ -378,13 +378,13 @@ g) les emprunts et les cautionnements communaux, les mises en gage de biens comm
 48, lettre j;
 h) la garantie financière accordée à des entreprises privées ou à des personnes morales de droit public;
 i) les comptes annuels des institutions dont l’administration ou la surveillance incombe à la commune;
-
 j) l’acceptation des donations et les legs à la commune avec ou sans destination mais avec charges et conditions sous réserve de l’article 48, lettre i;
 k) les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels;
 toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les actes authentiques concernant :
 1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines,
 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement,
 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci, (21)
+
 4° les constitutions de servitudes et autres droits réels à la charge de la commune et au profit de l’Etat de Genève, d’une autre commune et des régies publiques
 cantonales,(41)
 5° les changements d’assiettes de voies publiques communales,
@@ -463,7 +463,6 @@ Art. 36 Objets soumis au droit d’initiative
 1 Dans les limites des lois fédérales et cantonales, le droit d’initiative s’exerce sur les objets suivants :
 a) la construction, la démolition et l’acquisition d’immeubles communaux;
 b) l’ouverture ou la suppression de rues ou de chemins communaux;
-
 c) les travaux d’utilité publique communaux;
 d) les études d’aménagement du territoire communal;
 e) la constitution de fondations d’intérêt communal de droit public ou privé;
@@ -472,6 +471,7 @@ Procédure
 
 2 L’initiative populaire communale s’exerce conformément aux articles 58, 59 et 71 à 76 de la constitution de la République et canton de Genève, du 14 octobre 2012, et à la loi sur
 l’exercice des droits politiques, du 15 octobre 1982.(40)
+
 [Art. 36A, 36B] (40)
 Art. 36C(5) Décision sur la prise en considération
 1 Au plus tard avant l’échéance d’un délai de 3 mois suivant la publication dans la Feuille d’avis officielle de la décision du Conseil d’Etat sur la validité de l’initiative, celle-ci est portée à
@@ -540,13 +540,13 @@ Répartition
 3 Les adjoints rendent compte au maire de leurs activités déléguées.
 4 Dans le cadre de ses fonctions déléguées, l’adjoint agit au nom du maire, à moins qu’il n’en soit stipulé autrement.
 5 Le Conseil d’Etat est informé de la répartition des fonctions entre le maire et ses adjoints, ainsi que des délégations de compétences du maire à ceux-ci.
-
 Art. 45 Remplacement
 1 En cas d’absence ou d’empêchement momentané, le maire doit déléguer ses fonctions à l’un de ses adjoints.
 2 Cette délégation doit être approuvée par le Conseil d’Etat.
 Art. 46 Révocation pour des raisons de santé
 Le Conseil d’Etat révoque, par décision motivée, les conseillers administratifs, les maires ou les adjoints qui, en raison d’incapacité due à leur état de santé, ne sont plus en mesure
 d’exercer leurs fonctions.
+
 Art. 47 Incompatibilités
 1 Les incompatibilités sont régies par l’article 142 de la constitution de la République et canton de Genève, du 14 octobre 2012. (40)
 2 Les conseillers administratifs, maires et adjoints ne doivent être, notamment par l’entreprise dont ils sont propriétaires ou dans laquelle ils exercent une influence sensible, ni
@@ -621,7 +621,6 @@ Art. 52 Constitution
 3 Les statuts ne peuvent contenir de restrictions à l’exercice du droit de référendum municipal.
 Art. 53 Personnalité juridique
 L’arrêté du Conseil d’Etat, qui approuve la délibération créant le groupement, confère à ce dernier le caractère de corporation de droit public.
-
 Art. 54 Responsabilité civile
 1 La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, (2) est applicable par analogie.
 2 Les communes membres sont toutefois solidairement responsables des dettes découlant de la responsabilité civile du groupement.
@@ -631,6 +630,7 @@ a) l’énumération des communes membres;
 b) le nom, le but, la durée et le siège;
 c) le mode d’établissement du budget et des comptes;
 d) les organes, leur composition, leurs compétences respectives et leur procédure de décisions;
+
 e) la participation de chaque membre à la constitution du capital, aux bénéfices ou aux déficits;
 f) les conditions d’admission et de retrait des membres;
 g) la procédure de liquidation en cas de dissolution.
@@ -652,6 +652,25 @@ La commune qui entend se retirer du groupement doit faire approuver sa décision
 Art. 60 Dissolution
 1 La dissolution du groupement s’opère par décisions des conseils municipaux des communes membres, approuvées par le Conseil d’Etat.
 2 La liquidation est faite par les organes du groupement.
+Art. 60A(61) Groupements imposés par une loi
+1 Lorsque l’exécution de tâches communales s’impose à une échelle régionale, l’adhésion à un groupement peut être déclarée obligatoire par une loi spéciale.
+2 Les projets de loi prévoyant une telle adhésion obligatoire doivent être présentés par le Conseil d’Etat, sur proposition de l’assemblée générale de l’Association des communes
+genevoises.
+3 Si un tel groupement regroupe plus de 30 communes, l’adoption initiale de ses statuts est du ressort de l’assemblée générale de l’Association des communes genevoises. Seules les
+communes concernées par l’adhésion audit groupement prennent part au vote. L’adoption requiert au moins deux tiers de leurs voix, exprimées conformément aux règles statutaires de
+l’Association précitée.
+4 Les statuts initiaux ainsi adoptés sont soumis à l’approbation constitutive du Conseil d’Etat.
+5 La révision des statuts se fait conformément aux règles propres du groupement.
+6 Le conseil intercommunal délibère sur les objets qui lui sont attribués par les statuts, par analogie avec les compétences délibératives confiées aux conseils municipaux par l’article
+30, alinéa 1, de la présente loi.
+7 Les délibérations du conseil intercommunal sont soumises au corps électoral de l’ensemble des communes membres, réuni en une circonscription unique, si le référendum est
+demandé par 4% des titulaires des droits politiques communaux de ce corps électoral.
+8 Le référendum dirigé contre le budget du groupement, qui doit détailler la contribution financière mise à la charge de chaque commune membre, est ouvert aux conditions fixées par
+l’article 78, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, appliqué par analogie.
+9 La procédure référendaire est régie par application analogique de l’article 68 de la constitution de la République et canton de Genève, du 14 octobre 2012, et des articles 85 à 94 de
+la loi sur l’exercice des droits politiques, du 15 octobre 1982. Les prérogatives des conseils municipaux sont assumées par l’organe délibératif du groupement, celles des exécutifs
+municipaux par son organe exécutif et celles qui relèvent des maires par son président.
+10 Les coûts liés à l’exercice des droits politiques qui sont mis à la charge des communes dans la législation sur les droits politiques relèvent de celles‑ci.
 
 Chapitre II(46) Communautés de communes
 Art. 61(46) Définition
@@ -690,6 +709,7 @@ a) le conseil de communauté;
 b) le bureau;
 c) l'organe de révision.
 Art. 66(46) Conseil de communauté
+
 1 Le conseil de communauté (ci-après : conseil) constitue l'assemblée délibérante de la communauté.
 2 Il est composé de conseillers municipaux élus, au début de chaque législature municipale, par les conseillers municipaux de chacune des communes membres, en veillant, dans la
 mesure du possible, à une représentation complète et proportionnelle des divers groupes qui le composent.
@@ -700,7 +720,6 @@ revu à chaque début de législature municipale. D'autres clés de répartition
 5 Les compétences, la périodicité des séances et la procédure de décision du conseil sont fixées par les statuts ou par le règlement du conseil.
 6 Le conseil édicte un règlement fixant les modalités de son fonctionnement.
 7 L'article 29, alinéa 2, de la présente loi concernant les délibérations soumises à référendum est applicable aux délibérations du conseil. Pour le surplus et sauf dispositions contraires
-
 des statuts en matière de quorum, les dispositions des chapitres III et IV du titre II sont applicables par analogie aux délibérations du conseil.
 Art. 67(46) Fonctions délibérative et consultative
 Le conseil dispose des fonctions délibératives et consultatives prévues au chapitre IV du titre II dans les domaines qui sont de la compétence de la communauté.
@@ -764,6 +783,7 @@ b) d’un tiers au moins des communes, si ces communes représentent au moins la
 4 Le délai de 45 jours au sens de l’alinéa 2 ne court pas en dehors des deux périodes prévues à l’article 13, alinéa 1.
 5 La procédure d’opposition des conseils municipaux contre les décisions de l’Association des communes genevoises est précisée par un règlement adopté par son assemblée
 générale.
+
 Art. 80(46) Surveillance cantonale
 1 Sont soumis à l'approbation du Conseil d’Etat :
 a) les règlements adoptés par l’Association des communes genevoises;
@@ -773,7 +793,6 @@ développement de l’intercommunalité, du 3 avril 2009.
 
 Chapitre IV(46) Autres formes d'intercommunalité
 Art. 81 Contrat de droit administratif
-
 1 Pour déléguer à l’une d’elles l’exécution de tâches administratives ou collaborer entre elles à cet effet, les communes peuvent conclure entre elles des contrats de droit administratif.
 2 En aucun cas, ces contrats ne peuvent instituer des structures dotées de la personnalité juridique.
 3 Ces contrats sont portés à la connaissance des conseils municipaux pour information. Ils ne peuvent d’aucune manière porter atteinte aux compétences de ces conseils.
@@ -842,6 +861,7 @@ i) l’approbation du principe de fusion et de la convention de fusion. (51)
 4 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une autorisation partielle lorsqu’il le juge opportun.
 5 Lorsqu'une délibération du conseil municipal est annulée totalement ou partiellement par le Conseil d'Etat, ce dernier communique sa décision au conseil administratif ou au maire de
 la commune, qui peut recourir à la chambre administrative de la Cour de justice (36) dans un délai de 30 jours.
+
 6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 Art. 92(46) Naturalisations
 Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
@@ -849,7 +869,6 @@ Art. 93(46) Approbation en vertu d’une loi
 La création de fondations d’intérêt public communal ne peut être autorisée qu’en vertu d’une loi.
 
 Chapitre III(49) Sommation – Suspension – Administration provisoire
-
 Art. 94(49) Sommation
 Lorsque le conseil municipal sort de ses attributions légales ou ne se conforme pas aux lois, le Conseil d’Etat le somme de respecter la légalité.
 Art. 95(49) Suspension des débats
@@ -921,6 +940,7 @@ Performance de l'action publique
 Légalité
 
 5 Toute dépense publique doit être fondée sur une base légale matérielle ou une décision de justice.
+
 Délibération
 
 6 En principe, toute dépense doit être préalablement autorisée par une délibération en application de l’article 30. Le Conseil d’Etat définit les exceptions. La délibération approuvant le
@@ -930,7 +950,6 @@ Non-affectation des impôts généraux
 7 L'affectation d'une part fixe des impôts généraux pour couvrir directement le financement de dépenses déterminées n'est pas autorisée.
 Art. 105 (49) Référentiel comptable
 1 Les principes et méthodes comptables applicables en matière de présentation du budget et des comptes annuels sont définis par le modèle comptable harmonisé pour les cantons et
-
 les communes MCH2 publié par la Conférence des directeurs cantonaux des finances.
 2 Demeurent réservées une interprétation spécifique ou une exception résultant de la présente loi et de son règlement d'application.
 Art. 106 (49) Principes régissant l'établissement du budget et des comptes
@@ -1002,12 +1021,12 @@ charges qui lui paraissent susceptibles de réduction, soit en proposant au Gran
 Art. 116 (49) Recours au Grand Conseil
 1 La commune qui s’estime lésée par les décisions prises par le Conseil d’Etat en vertu des articles 114 et 115 peut recourir au Grand Conseil. Le recours doit être adressé dans les 30
 jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances.
+
 2 Si le recours est renvoyé à une commission, celle-ci doit entendre 2 délégués désignés par la commune intéressée.
 3 Le recours a un effet suspensif.
 Art. 117 (49) Informations aux communes
 1 Le département des finances et des ressources humaines (54) transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à
 l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
-
 2 Le département et le département des finances et des ressources humaines (54) coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
 Art. 118 (49) Evaluation des recettes fiscales
 1 Les communes demeurent responsables de leurs évaluations budgétaires en matière fiscale.
@@ -1078,10 +1097,10 @@ Titre VIII(49) Dispositions finales et transitoires
 Art. 128 (49) Clause abrogatoire
 La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à l’exception des articles 6 et 10 qui demeurent en vigueur jusqu’à la fin de la législature 1983-1987.
 Art. 129 (49) Entrée en vigueur
+
 1 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi sous réserve des articles 5, 7 et 9, alinéa 2.
 2 L’article 5 entre en vigueur par arrêté du Conseil d’Etat pour l’organisation des élections municipales prévues en 1987.
 3 Les articles 7 et 9, alinéa 2, entrent en vigueur après les élections municipales prévues en 1987.
-
 Art. 130 (49) Dispositions transitoires
 1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
 Modification du 19 novembre 2010
@@ -1298,3 +1317,7 @@ a. : chap. III du titre V ( d. : chap. IV-V du titre V >> chap. III-IV du titre 
 14.05.2019 14.05.2019
 18.10.2019 01.01.2020
 26.06.2020 01.06.2020
+
+61. n. : 60A
+
+30.10.2020 01.01.2021
