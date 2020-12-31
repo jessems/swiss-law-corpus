@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.500"
 title: "Verordnung über Gebühren im Bestattungswesen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/186298/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3084"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gebühren im Bestattungswesen: Verordnung
 390.500
 
 Verordnung über Gebühren im Bestattungswesen
-Vom 14. Dezember 2004 (Stand 1. Januar 2019)
+Vom 14. Dezember 2004 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz betreffend die Bestattungen vom 9. Juli 1931 1) und auf das Gesetz über die
 Verwaltungsgebühren vom 9. März 1972 2),
@@ -33,20 +33,23 @@ Grundsatz
 Im Rahmen des Anspruchs auf eine unentgeltliche Bestattung erfolgen grundsätzlich folgende Leistungen gebührenfrei:
 a)
 Die Lieferung eines einfachen Sarges inkl. Einsargung und eines einfachen Leichenhemds,
-b) die Überführung der verstorbenen Person auf einen Friedhof im Kanton Basel-Stadt,
+b)
+die Überführung der verstorbenen Person auf einen Friedhof im Kanton Basel-Stadt,
 c)
 die Aufbahrung der verstorbenen Person in einem Aufbahrungsraum,
-d) die Zurverfügungstellung der Räume und Einrichtungen sowie einer Kapelle für die Abdankungsfeier mit Orgelbegleitung von 45 Min. inkl. Orgelspiel auf dem Friedhof am Hörnli
-oder dem Wolfgottesacker,
+d)
+die Zurverfügungstellung der Räume und Einrichtungen sowie einer Kapelle für die Abdankungsfeier mit Orgelbegleitung von 45 Min. inkl. Orgelspiel auf dem Friedhof am
+Hörnli oder dem Wolfgottesacker,
 e)
 die Benützung eines Erd-, Urnenreihengrabes oder eines Urnenplatzes im anonymen
 Gemeinschaftsgrab für die Dauer der gesetzlichen Ruhefrist von 20 Jahren,
 f)
-bei Erdbestattungen die Überführung der verstorbenen Person vom Friedhofgebäude bis zum
-Grabe und deren Beisetzung,
-g) bei Kremation die Einäscherung der verstorbenen Person und die Lieferung und Beisetzung
-der Urne im Grabe,
-h) Zurverfügungstellung eines Sargtuches.
+bei Erdbestattungen die Überführung der verstorbenen Person vom Friedhofgebäude bis
+zum Grabe und deren Beisetzung,
+g)
+bei Kremation die Einäscherung der verstorbenen Person und die Lieferung und Beisetzung der Urne im Grabe,
+h)
+Zurverfügungstellung eines Sargtuches.
 1
 
 Für sämtliche weiteren Leistungen, die nicht unter vom Anspruch auf unentgeltliche Bestattung abgedeckt sind, werden die ordentlichen Gebühren gemäss dieser Verordnung erhoben.
@@ -58,9 +61,6 @@ Umfang des Anspruchs bei einer Beisetzung ausserhalb des Kantons
 
 Wird die verstorbene Person nicht im Kanton Basel-Stadt beigesetzt, besteht lediglich ein Anspruch
 auf unentgeltliche Lieferung des einfachen Sarges inkl. Einsargung und eines einfachen Leichenhemds.
-2
-Wird ein privater Sarg gekauft, gehen dessen Kosten vollumfänglich zu Lasten der Hinterlassenschaft
-oder der Angehörigen.
 1
 
 1)
@@ -85,8 +85,11 @@ Gebühren im Bestattungswesen: Verordnung
 
 390.500
 
-Soll die verstorbene Person im Kanton Basel-Stadt kremiert, die Urne aber ausgeführt werden, so erfolgen alle Leistungen bis zur Übergabe der plombierten Urne im Krematorium unentgeltlich.
+Wird ein privater Sarg gekauft, gehen dessen Kosten vollumfänglich zu Lasten der Hinterlassenschaft
+oder der Angehörigen.
 3
+Soll die verstorbene Person im Kanton Basel-Stadt kremiert, die Urne aber ausgeführt werden, so erfolgen alle Leistungen bis zur Übergabe der plombierten Urne im Krematorium unentgeltlich.
+2
 
 § 1c 8)
 
@@ -110,9 +113,11 @@ Gebühren für eingeführte Leichen und Urnen
 Für eingeführte Leichen von Personen, denen kein Anspruch auf unentgeltliche Bestattung zusteht,
 sind folgende Gebühren zu entrichten:
 a)
-eine Bestattungsgebühr für die Kosten der Aufbahrung der eingesargten Leiche im Leichenhaus, der Benützung der Friedhofeinrichtungen sowie der Bestattung der Leiche in einem
-Sarggrab oder ihrer Einäscherung nebst der Beisetzung der Urne;
-b) eine Gebühr für die Einäscherung einer Leiche einer auswärts verstorbenen Person im Kre matorium, wenn die Urne unmittelbar nachher auswärts beigesetzt wird.
+eine Bestattungsgebühr für die Kosten der Aufbahrung der eingesargten Leiche im Leichenhaus, der Benützung der Friedhofeinrichtungen sowie der Bestattung der Leiche in
+einem Sarggrab oder ihrer Einäscherung nebst der Beisetzung der Urne;
+b)
+eine Gebühr für die Einäscherung einer Leiche einer auswärts verstorbenen Person im
+Krematorium, wenn die Urne unmittelbar nachher auswärts beigesetzt wird.
 1
 
 Für die Beisetzung eingeführter Urnen von Personen, denen kein Anspruch auf unentgeltliche Bestattung zusteht, ist eine Beisetzungsgebühr zu entrichten.
@@ -139,8 +144,6 @@ Im Allgemeinen 13)
 Die Höhe der Gebühren richtet sich in der Regel nach dem Gebührentarif im Anhang zu dieser Verordnung.
 2
 Für besonders umfangreiche und zeitraubende Tätigkeiten können Zuschläge zu den ordentlichen Gebühren nach der Gesetzgebung über die Verwaltungsgebühren erhoben werden.
-3
-Für Arbeiten zwischen 20 Uhr und 6 Uhr sowie an Samstagen, Sonn- und Feiertagen wird ein Zuschlag von 50% erhoben.
 1
 
 8)
@@ -163,8 +166,10 @@ Gebühren im Bestattungswesen: Verordnung
 
 390.500
 
-Wird eine Bewilligung verweigert, können die Gebühren ermässigt werden, wenn der Aufwand we sentlich unter dem Durchschnitt liegt.
+Für Arbeiten zwischen 20 Uhr und 6 Uhr sowie an Samstagen, Sonn- und Feiertagen wird ein Zuschlag von 50% erhoben.
 4
+Wird eine Bewilligung verweigert, können die Gebühren ermässigt werden, wenn der Aufwand we sentlich unter dem Durchschnitt liegt.
+3
 
 § 3
 
@@ -173,7 +178,8 @@ Gebühren für Leistungen Dritter 14)
 Wenn der Gebührentarif nichts anderes vorsieht, setzen sich die Gebühren für Leistungen bei Bestattungen, die von Dritten erbracht werden, zusammen aus:
 a)
 dem Beschaffungspreis,
-b) einem Zuschlag zum Beschaffungspreis von 5% und
+b)
+einem Zuschlag zum Beschaffungspreis von 5% und
 c)
 der Differenz zum nächsten vollen Franken.
 1
@@ -212,7 +218,8 @@ Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgeb�
 a)
 erste Mahnung
 gratis
-b) Mahngebühren ab zweiter Mahnung
+b)
+Mahngebühren ab zweiter Mahnung
 je CHF 40
 c)
 Umtriebsgebühr für Inkassomassnahmen
@@ -291,7 +298,7 @@ CHF
 
 e)
 
-Grabmahlbewilligung inkl. Standfestigkeitsprüfung und vorgezogene
+Grabmalbewilligung inkl. Standfestigkeitsprüfung und vorgezogene
 Grabmalentsorgungsgebühr pro 20 Nutzungsjahre
 
 CHF
@@ -427,7 +434,7 @@ CHF
 
 35
 
-Anhang in der Fassung von § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013) und geändert durch RRB vom 29. 11. 2016 (wirksam seit 18. 12. 2016; Rektifikation vom 17. 12. 2016). Ziffer 4 geändert durch RRB vom 6. 11. 2018 (in Kraft seit 1. 1. 2019).
+Anhang in der Fassung von § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013) und geändert durch RRB vom 29. 11. 2016 (wirksam seit 18. 12. 2016; Rektifikation vom 17. 12. 2016). Ziffer 4 geändert durch RRB vom 10. 11. 2020 (in Kraft seit 1. 1. 2021).
 
 1
 
@@ -600,98 +607,98 @@ a)
 
 Urnenreihengrab
 
-CHF 63
+CHF 69
 
-CHF 169
+CHF 173
 
 b)
 
 Erdreihengrab
 
-CHF 82
+CHF 89
 
-CHF 225
+CHF 230
 
 c)
 
 Kindererdreihengrab
 
-CHF 63
+CHF 69
 
-CHF 169
+CHF 173
 
 d)
 
 Erdbestattungs-Familiengrab
 2 Belegungen
 
-CHF 158
+CHF 171
 
-CHF 400
+CHF 433
 
 4 Belegungen
 
-CHF 202
+CHF 219
 
-CHF 526
+CHF 562
 
 6 Belegungen
 
-CHF 254
+CHF 275
 
-CHF 662
+CHF 707
 
 3 Belegungen
 
-CHF 214
+CHF 232
 
-CHF 572
+CHF 606
 
 5 Belegungen
 
-CHF 248
+CHF 269
 
-CHF 655
+CHF 700
 
 8 Belegungen
 
-CHF 298
+CHF 323
 
-CHF 842
+CHF 891
 
 4 Belegungen
 
-CHF 110
+CHF 119
 
-CHF 297
+CHF 315
 
 8 Belegungen
 
-CHF 170
+CHF 184
 
-CHF 501
+CHF 530
 
 Abt. 1 und 8
 
 –
 
-CHF 154
+CHF 163
 
 Abt. 7
 
 –
 
-CHF 135
+CHF 143
 
 Abt. 12
 
 –
 
-CHF 198
+CHF 210
 
-CHF 284
+CHF 307
 
-CHF 570
+CHF 609
 
 unausgemauert
 
