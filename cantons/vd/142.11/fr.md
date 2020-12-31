@@ -1,806 +1,457 @@
 ---
 jurisdiction: "VD"
 number: "142.11"
-title: "LOI d'application dans le Canton de Vaud de la législation fédérale sur les étrangers"
+title: "LOI d'application dans le Canton de Vaud de la loi fédérale sur les étrangers et l'intégration"
 lang: "fr"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/192253/fr"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/142.11?id=53de95f7-61f0-4aa1-9df0-08ba21193bcc"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23433"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.09.2017 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 11.12.2020
-
 LOI
-142.11
-d'application dans le Canton de Vaud de la législation fédérale
-sur les étrangers
-(LVLEtr)
+
+d'application dans le Canton de Vaud de la loi fédérale sur les étrangers et l'intégration
+
+(LVLEI)
+
 du 18 décembre 2007
+
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr) [A]
-vu la loi fédérale du 26 juin 1998 sur l'asile (LAsi) [B]
-vu l'ordonnance fédérale du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice
-d'une activité lucrative (OASA) [C]
+
+vu la loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI)[^1]
+
+vu la loi fédérale du 26 juin 1998 sur l'asile (LAsi)[^2]
+
+vu l'ordonnance fédérale du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)[^3]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[B] Loi sur l’asile du 26.06.1998 (RS 142.31)
-[C] Ordonnance du 24.10.2007 relative à l'admission, au séjour et à l'exercice d'une activité
 
-lucrative (RS 142.201)
+# Chapitre I Dispositions générales
 
-Chapitre I
-Art. 1
+###### Art. 1 Objet et but[^4]
 
-Dispositions générales
-Objet et but 4
+<sup>1</sup> La présente loi fixe les modalités d'application sur le territoire cantonal de la législation fédérale sur les étrangers[^1], ainsi que du code pénal[^5] et du code pénal militaire[^6] dans le cadre de la mise en œuvre de l'article 121, alinéas 3 à 6 de la Constitution fédérale[^7] .
 
-1 La présente loi fixe les modalités d'application sur le territoire cantonal de la législation fédérale sur
+<sup>2</sup> Toute désignation de personne, de statut ou de fonction dans la présente loi vise indifféremment un homme ou une femme.
 
-les étrangers[A], ainsi que du code pénal[D] et du code pénal militaire[E] dans le cadre de la mise en œuvre
-de l'article 121, alinéas 3 à 6 de la Constitution fédérale[F] .
-2 Toute désignation de personne, de statut ou de fonction dans la présente loi vise indifféremment un
+###### Art. 2 Compétences du département
 
-homme ou une femme.
+<sup>1</sup> Le département compétent en matière de police des étrangers (ci-après : le département)[^8] exerce toutes les fonctions relatives à la police des étrangers qui ne sont pas dévolues à l'autorité fédérale ou que la présente loi n'attribue pas à une autre autorité.
 
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[D] Code pénal suisse du 21.12.1937 (RS 311.0)
-[E] Code pénal militaire du 13.06.1927 (RS 321.0)
-[F] Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+###### Art. 3 Compétences du service[^9]
 
-4
+<sup>1</sup> Le service cantonal compétent en matière de police des étrangers et d'asile (ci-après : le service[^8] ) a, sous réserve de l'article 5, notamment les attributions suivantes :
 
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
+- 1. octroyer, le cas échéant prolonger, les autorisations de courte durée, frontalières, de séjour, d'établissement (art. 40, al.1 LEI) ou régler le séjour dans l'attente d'une décision (art. 17, al. 2 LEI) ;
+- 2. prononcer les refus d'autorisations précitées ou de leur prolongation ainsi que leur révocation (art. 32 à 35, 61a et 62 LEI) ;
+- 2bis. prononcer les décisions de renvoi de Suisse (art. 64 LEI) ;
+- 2ter. prononcer les décisions de renvoi du canton (art. 37 LEI) ;
+- 3. mettre en œuvre les décisions de renvoi (art. 69 LEI) ;
+- 3bis. prononcer, mettre en œuvre et lever les mesures de rétention (art. 73 LEI), d'assignation d'un lieu de résidence (art. 74 LEI) et de détention administrative (art. 75 à 80a LEI) ;
+- 3ter. mettre en œuvre les décisions d'expulsion judiciaire (art. 66a , 66a bis et 66b CP, 49a , 49a bis et 49b CPM), y compris statuer sur leur report (art. 66d CP et 49c CPM) ;
+- 4. examiner préalablement à l'exécution du renvoi son caractère exécutoire (art. 83 LEI et 46, al. 2 LAsi ).
 
-1
+###### Art. 3a Collaboration avec la police cantonale[^10]
 
-Art. 2
+<sup>1</sup> Dans le cadre de l'accomplissement des tâches prévues à l'article 3, le service peut solliciter le concours de la police cantonale (ci-après : la police).
 
-Compétences du département
+<sup>2</sup> Celle-ci reste maître des moyens qu'elle engage conformément à la loi sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (LUsC)[^11] .
 
-1 Le département compétent en matière de police des étrangers (ci-après : le département)[G] exerce
+###### Art. 3b[^12]
 
-toutes les fonctions relatives à la police des étrangers qui ne sont pas dévolues à l'autorité fédérale ou
-que la présente loi n'attribue pas à une autre autorité.
-[G] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+<sup>1</sup> Pour les étrangers n'ayant fait l'objet d'aucune condamnation pénale, en dehors de leur situation de séjour, les autorités compétentes privilégient les départs volontaires. Les mesures de contraintes ne doivent être ordonnées qu'en dernier recours.
 
-Art. 3
+<sup>2</sup> La situation des personnes vulnérables est prise en compte dans le cadre des modalités de renvoi.
 
-Compétences du service 4
+###### Art. 4 Bureaux communaux de contrôle des habitants[^13]
 
-1 Le service cantonal compétent en matière de police des étrangers et d'asile (ci-après : le service[G] ) a,
+<sup>1</sup> Le service peut déléguer aux bureaux communaux de contrôle des habitants des tâches en matière de police des étrangers.
 
-sous réserve de l'article 5, notamment les attributions suivantes :
-1.
+###### Art. 5 Compétences du chef du département[^14]
 
-octroyer, le cas échéant prolonger, les autorisations de courte durée, frontalières, de séjour,
-d'établissement (art. 40, al . 1 LEtr ) ou régler le séjour dans l'attente d'une décision (art. 17, al
-. 2 LEtr ) ;
+<sup>1</sup> Le chef du département est compétent pour révoquer l'autorisation d'établissement et, dans ce cas, pour prononcer le renvoi de Suisse (art. 63 et 64 LEI), respectivement proposer l'admission provisoire (art. 83 LEI).
 
-2.
+# Chapitre II Logeurs
 
-prononcer les refus d'autorisations précitées ou de leur prolongation ainsi que leur révocation
-(art. 32 à 35 et 62 LEtr ) ;
+###### Art. 6 Obligation du logeur
 
-2bis. prononcer les décisions de renvoi de Suisse (art. 64 LEtr ) ou du canton (art. 37 LEtr ) ;
-3.
+<sup>1</sup> Celui qui loge un étranger à titre lucratif doit le déclarer au bureau communal de contrôle des habitants, selon les modalités prescrites dans la loi du 9 mai 1983 sur le contrôle des habitants[^15] .
 
-mettre en œuvre les décisions de renvoi (art. 69 LEtr ) ;
+# Chapitre III Ecoles reconnues
 
-3bis. prononcer, mettre en œuvre et lever les mesures de rétention (art. 73 LEtr ), d'assignation d'un lieu
-de résidence (art. 74 LEtr ) et de détention administrative (art. 75 à 80a LEtr ) ;
-3ter. mettre en œuvre les décisions d'expulsion judiciaire (art. 66a , 66a bis et 66b CP, 49a , 49a bis
-et 49b CPM [E]), y compris statuer sur leur report (art. 66d CP et 49c CPM ) ;
-4.
+###### Art. 7 Reconnaissance des écoles[^16]
 
-examiner préalablement à l'exécution du renvoi son caractère exécutoire (art. 83 LEtr et 46, al
-. 2 LAsi ).
-[E] Code pénal militaire du 13.06.1927 (RS 321.0)
-[G] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+<sup>1</sup> Le service tient une liste des écoles privées reconnues sur le territoire cantonal au sens de l'article 24, alinéa 1 OASA.
 
-Art. 3a
+<sup>2</sup> Sur préavis du service en charge du niveau de formation visé, le service reconnaît ces écoles pour autant que les conditions suivantes soient remplies :
 
-Collaboration avec la police cantonale 4
+- 1. enseignement prodigué dans des locaux appropriés par des enseignants qualifiés et selon un programme publié définissant ses principales caractéristiques et, le cas échéant, le type de diplôme délivré ;
+- 2. affiliation aux institutions de prévoyance sociale obligatoire ;
+- 3. existence d'un règlement de fonctionnement répondant aux critères fixés selon l'alinéa 3.
 
-1 Dans le cadre de l'accomplissement des tâches prévues à l'article 3, le service peut solliciter le
+<sup>3</sup> Les conditions mentionnées à l'alinéa 2 ainsi que leurs modalités d'évaluation sont précisées dans des directives communes du département et du département en charge de la formation[^8], lesquels peuvent déléguer cette compétence à l'un de leurs services.
 
-concours de la police cantonale (ci-après : la police).
+# Chapitre IV Mesures de contrainte et exécution du renvoi
 
-2 Celle-ci reste maître des moyens qu'elle engage conformément à la loi sur l'usage de la contrainte et
+## Section I La rétention
 
-de mesures policières dans les domaines relevant de la compétence de la Confédération (LUsC)[H] .
-[H] Loi du 20.03.2008 sur l'usage de la contrainte et de mesures policières dans les domaines
+###### Art. 8 Réquisition[^17]
 
-relevant de la compétence de la Confédération (RS 364)
+<sup>1</sup> Sur réquisition du service, la police retient l'étranger qui ne possède pas d'autorisation régulière de courte durée, de séjour ou d'établissement et qui remplit les conditions permettant sa rétention selon la législation fédérale (art. 73 LEI).
 
-4
+<sup>2</sup> Le service indique dans sa réquisition la durée probable et les motifs de la rétention, ainsi que la possibilité pour l'étranger de demander, par une simple requête, un contrôle a posteriori de la mesure par l'autorité judiciaire.
 
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
+<sup>3</sup> Une copie de la réquisition est remise à l'étranger concerné lors de son interpellation. Si nécessaire, elle lui est traduite dans une langue qu'il comprend.
 
-2
+<sup>4</sup> La rétention doit avoir lieu dans des locaux adaptés. L'étranger doit pouvoir en tout temps contacter les personnes chargées de sa surveillance s'il a besoin d'aide.
 
-Art. 3b
+<sup>5</sup> Le service prend immédiatement les mesures nécessaires pour aviser le représentant légal et le mandataire constitué dans la procédure d'asile ou de police des étrangers, ou la personne que désigne l'intéressé, de l'arrestation de ce dernier.
 
-4
+###### Art. 9 Affaires urgentes
 
-1 Pour les étrangers n'ayant fait l'objet d'aucune condamnation pénale, en dehors de leur situation de
+<sup>1</sup> La personne concernée doit avoir la possibilité de régler ou faire régler au préalable ses affaires personnelles urgentes, quelle que soit la durée probable de la rétention.
 
-séjour, les autorités compétentes privilégient les départs volontaires. Les mesures de containtes ne
-doivent être ordonnées qu'en dernier recours.
+###### Art. 10 Autres compétences du service
 
-2 La situation des personnes vulnérables est prise en compte dans le cadre des modalités de renvoi.
+<sup>1</sup> Le service a notamment les compétences suivantes :
 
-Art. 4
+- 1. désigner le lieu de rétention ;
+- 2. ordonner la fin de la rétention lorsque les conditions ne sont plus remplies.
 
-Bureaux communaux de contrôle des habitants 4
+###### Art. 11 Contrôle judiciaire[^18]
 
-1 Le service peut déléguer aux bureaux communaux de contrôle des habitants des tâches en matière de
+<sup>1</sup> Le Tribunal des mesures de contrainte (ci-après : le Tribunal) est compétent pour examiner la légalité et l'adéquation de la rétention.
 
-police des étrangers.
+<sup>2</sup> Il statue sur la base d'une requête motivée ainsi que des pièces remises, après avoir entendu la personne concernée. A sa demande ou sur requête du Tribunal, le service peut également être entendu.
 
-Art. 5
+<sup>3</sup> Un procès-verbal sommaire des opérations et décisions est établi. Les auditions sont résumées dans ce qu'elles ont d'utile à retenir.
 
-Compétences du chef du département 4
+<sup>4</sup> Les décisions sont notifiées par écrit et mentionnent l'autorité, les formes et le délai de recours. Au terme de l'audience, le contenu de la décision est communiqué par oral à la personne concernée dans une langue qu'elle comprend.
 
-1 Le chef du département est compétent pour révoquer l'autorisation d'établissement et, dans ce cas,
+###### Art. 12[^19]
 
-pour prononcer le renvoi de Suisse (art. 63 et 64 LEtr[A] ), respectivement proposer l'admission
-provisoire (art. 83 LEtr).
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+<sup>1</sup> Les articles 24 et 25 sont applicables.
 
-Chapitre II
-Art. 6
+## Section II L'assignation d'un lieu de résidence et l'interdiction de pénétrer dans une région déterminée
 
-Logeurs
+###### Art. 13 Autorités compétentes[^20]
 
-Obligation du logeur
+<sup>1</sup> Le service est compétent pour ordonner ou lever une assignation d'un lieu de résidence (art. 74 LEI).
 
-1 Celui qui loge un étranger à titre lucratif doit le déclarer au bureau communal de contrôle des
+<sup>1bis</sup> La police est compétente pour ordonner ou lever une interdiction de pénétrer dans une région déterminée (art. 74 LEI).
 
-habitants, selon les modalités prescrites dans la loi du 9 mai 1983 sur le contrôle des habitants [I] .
-[I] Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
+<sup>2</sup> …
 
-Chapitre III
-Art. 7
+###### Art. 14 Laissez-passer[^21]
 
-Ecoles reconnues
+<sup>1</sup> L'autorité compétente pour ordonner l'assignation d'un lieu de résidence ou l'interdiction de pénétrer dans une région déterminée peut émettre des laissez-passer ponctuels autorisant l'étranger concerné à pénétrer dans la région interdite ou à sortir du lieu assigné, notamment pour effectuer une démarche administrative ou pour des raisons médicales.
 
-Reconnaissance des écoles 4
+## Section III La détention administrative
 
-1 Le service tient une liste des écoles privées reconnues sur le territoire cantonal au sens de l'article 24,
+###### Art. 15 Autorité compétente[^22]
 
-alinéa 1 OASA[C] .
+<sup>1</sup> Le service est compétent pour ordonner la détention conformément aux articles 75 à 80a LEI, respectivement lever la détention lorsque les conditions ne sont plus remplies.
 
-2 Sur préavis du service en charge du niveau de formation visé, le service reconnaît ces écoles pour
+<sup>1bis</sup> Sur réquisition du service, la police retient l'étranger et lui notifie personnellement l'ordre de détention. Si nécessaire, ce dernier est traduit oralement dans une langue que l'étranger comprend.
 
-autant que les conditions suivantes soient remplies :
+<sup>2</sup> …
 
-4
+<sup>3</sup> La possibilité est donnée à la personne faisant l'objet de l'interpellation de contacter son mandataire ou la personne de son choix.
 
-1.
+###### Art. 16 Ordre de détention[^23]
 
-enseignement prodigué dans des locaux appropriés par des enseignants qualifiés et selon un
-programme publié définissant ses principales caractéristiques et, le cas échéant, le type de
-diplôme délivré ;
+<sup>1</sup> …
 
-2.
+<sup>2</sup> …
 
-affiliation aux institutions de prévoyance sociale obligatoire ;
+<sup>3</sup> L'ordre de détention mentionne notamment :
 
-3.
+- 1. les motifs, la durée et le lieu de la détention ;
+- 2. l'existence d'un contrôle judiciaire dans les délais prévus à l'article 16a ;
+- 3. la possibilité de se faire assister par un conseil lors de la comparution devant le Tribunal ;
+- 4. le droit de demander une mise en liberté conformément à l'article 18, alinéas 1 ou 2<sup>bis</sup>.
 
-existence d'un règlement de fonctionnement répondant aux critères fixés selon l'alinéa 3.
+<sup>4</sup> Le service transmet immédiatement l'ordre de détention au Tribunal en vue du contrôle de la légalité et de l'adéquation de la détention (art. 80, al. 2 LEI).
 
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
+<sup>5</sup> Il informe sans délai le représentant légal et le conseil désigné par l'intéressé de la mise en détention de ce dernier.
 
-3
+###### Art. 16a Examen de la détention[^24]
 
-3 Les conditions mentionnées à l'alinéa 2 ainsi que leurs modalités d'évaluation sont précisées dans
+<sup>1</sup> Le Tribunal statue sur la légalité et l'adéquation de la détention ou de son maintien dans un délai de 72 heures. Ce délai est porté à 96 heures lorsqu'il concerne une personne détenue relevant d'une autorité d'un autre canton.
 
-des directives communes du département et du département en charge de la formation[G], lesquels
-peuvent déléguer cette compétence à l'un de leurs services.
-[C] Ordonnance du 24.10.2007 relative à l'admission, au séjour et à l'exercice d'une activité
+<sup>2</sup> Sur demande de la personne détenue dans le cadre de la procédure Dublin, le Tribunal statue sur la légalité et l'adéquation de la détention conformément à l'article 80a, alinéa 3 LEI .
 
-lucrative (RS 142.201)
-[G] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+<sup>3</sup> Sur requête du service, le Tribunal statue également sur la prolongation de la détention en vertu de l'article 79, alinéa 2 LEI.
 
-Chapitre IV
+<sup>4</sup> En cas de procédure orale, le Tribunal fait appel à un interprète lorsque la personne concernée ne comprend pas le français ou n'est pas en mesure de s'exprimer suffisamment bien dans cette langue
 
-Mesures de contrainte et exécution du renvoi
+<sup>5</sup> Les décisions du Tribunal sont notifiées par écrit à la personne concernée, à son conseil ainsi qu'au service.
 
-Section I
+###### Art. 17 …[^25]
 
-La rétention
+###### Art. 18 Mise en liberté[^26]
 
-Art. 8
+<sup>1</sup> La personne détenue peut demander au Tribunal sa mise en liberté en tout temps dès la fin du premier mois de détention, conformément à l'article 80, alinéa 5 LEI.
 
-Réquisition
+<sup>2</sup> …
 
-1 Sur réquisition du service, la police retient l'étranger qui ne possède pas d'autorisation régulière de
+<sup>2bis</sup> La personne détenue dans le cadre de la procédure Dublin peut demander au Tribunal sa mise en liberté en tout temps, conformément à l'article 80a, alinéa 4 LEI.
 
-courte durée, de séjour ou d'établissement et qui remplit les conditions permettant sa rétention selon la
-législation fédérale (art. 73 LEtr) [A] .
-2 Le service indique dans sa réquisition la durée probable et les motifs de la rétention, ainsi que la
+<sup>3</sup> Le Tribunal et le Tribunal cantonal peuvent ordonner d'office la mise en liberté.
 
-possibilité pour l'étranger de demander, par une simple requête, un contrôle a posteriori de la mesure
-par l'autorité judiciaire.
-3 Une copie de la réquisition est remise à l'étranger concerné lors de son interpellation. Si nécessaire,
+###### Art. 19 Surveillance
 
-elle lui est traduite dans une langue qu'il comprend.
+<sup>1</sup> Le Tribunal cantonal exerce une haute surveillance sur les conditions de la détention et sur l'existence des raisons qui la justifient.
 
-4 La rétention doit avoir lieu dans des locaux adaptés. L'étranger doit pouvoir en tout temps contacter
+<sup>2</sup> A ces fins, le service lui adresse chaque deux mois, à compter du prononcé de la mesure, un rapport circonstancié.
 
-les personnes chargées de sa surveillance s'il a besoin d'aide.
+###### Art. 20 …[^27]
 
-5 Le service prend immédiatement les mesures nécessaires pour aviser le représentant légal et le
+###### Art. 21 …[^28]
 
-mandataire constitué dans la procédure d'asile ou de police des étrangers, ou la personne que désigne
-l'intéressé, de l'arrestation de ce dernier.
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+###### Art. 22 …[^29]
 
-Art. 9
+###### Art. 23 …[^30]
 
-Affaires urgentes
+###### Art. 24 Assistance d'un conseil[^31]
 
-1 La personne concernée doit avoir la possibilité de régler ou faire régler au préalable ses affaires
+<sup>1</sup> La personne qui fait l'objet d'un ordre de détention peut se faire assister par un conseil.
 
-personnelles urgentes, quelle que soit la durée probable de la rétention.
+<sup>2</sup> Elle peut demander au Tribunal, qui statue, la désignation d'un conseil d'office.
 
-Art. 10
+<sup>3</sup> Si la détention dure plus de trente jours ou lorsque les besoins de l'assistance l'exigent, le Tribunal désigne un conseil d'office à la personne qui n'a pas fait le choix d'un conseil.
 
-Autres compétences du service
+<sup>4</sup> …
 
-1 Le service a notamment les compétences suivantes :
+###### Art. 25 Rémunération du conseil d'office[^32]
 
-1.
+<sup>1</sup> Lorsque la personne détenue est indigente, le conseil d'office reçoit une indemnité à la charge de la caisse de l'Etat ; les dispositions relatives à la rémunération des défenseurs d'office en matière pénale sont applicables.
 
-désigner le lieu de rétention ;
+<sup>2</sup> Lorsque la personne détenue n'est pas indigente, le conseil d'office a le droit de lui réclamer une indemnité correspondant à des honoraires normaux.
 
-2.
+<sup>3</sup> Le montant de cette indemnité est fixé par le Tribunal avec un recours possible contre sa décision auprès du Tribunal cantonal.
 
-ordonner la fin de la rétention lorsque les conditions ne sont plus remplies.
+###### Art. 26 Régime et conditions de détention[^33]
 
-4
+<sup>1</sup> Lorsque la détention a lieu dans un établissement concordataire, le régime et les modalités de la détention ordonnée en application de la législation fédérale sont réglés par le concordat du 4 juillet 1996 sur l'exécution de la détention administrative à l'égard des étrangers[^34] , le règlement d'application de ce concordat et le règlement de l'établissement concordataire concerné.
 
-Art. 11
+<sup>2</sup> Lorsque la détention a lieu dans un établissement non concordataire, les dispositions du concordat du 4 juillet 1996 sur l'exécution de la détention administrative à l'égard des étrangers et du règlement d'application de ce concordat sont applicables par analogie, pour autant que les exigences en matière de sécurité et d'organisation de cet établissement le permettent.
 
-Contrôle judiciaire 4
+<sup>3</sup> Il en va de même lorsque, pour des raisons de sécurité exceptionnelles, la détention doit avoir lieu dans un établissement de détention pénale.
 
-1 Le Tribunal des mesures de contrainte (ci-après : le Tribunal) est compétent pour examiner la légalité
+<sup>4</sup> L'article 81 LEI est applicable aux conditions de détention.
 
-et l'adéquation de la rétention.
+###### Art. 27 Réclamation[^35]
 
-2 Il statue sur la base d'une requête motivée ainsi que des pièces remises, après avoir entendu la
+<sup>1</sup> Toute réclamation concernant la détention doit être adressée au Tribunal cantonal.
 
-personne concernée. A sa demande ou sur requête du Tribunal, le service peut également être entendu.
-3 Un procès-verbal sommaire des opérations et décisions est établi. Les auditions sont résumées dans
+###### Art. 28 Modalités d'arrestation[^36]
 
-ce qu'elles ont d'utile à retenir.
+<sup>1</sup> Toute arrestation doit se faire dans le respect de la dignité.
 
-4 Les décisions sont notifiées par écrit et mentionnent l'autorité, les formes et le délai de recours. Au
+<sup>2</sup> L'arrestation est interdite dans les locaux du service lorsque l'étranger s'y rend pour répondre à une convocation ou recevoir une prestation d'urgence. Nul ne peut être arrêté durant les deux heures qui précèdent et suivent une convocation.
 
-terme de l'audience, le contenu de la décision est communiqué par oral à la personne concernée dans
-une langue qu'elle comprend.
+<sup>3</sup> Le second alinéa ne s'applique pas :
 
-Art. 12
+- 1. aux étrangers ayant été condamnés pénalement ;
+- 2. aux étrangers qui ont franchi la frontière malgré une interdiction d'entrée en Suisse dûment notifiée à l'intéressé.
 
-4
+###### Art. 29 Exception[^37]
 
-1 Les articles 24 et 25 sont applicables.
+<sup>1</sup> En principe, les mères accompagnées de leurs enfants mineurs de moins de 15 ans ne sont pas détenues et bénéficient en lieu et place du régime prévu à l'article 13, alinéa 1.
 
-Section II
-Art. 13
+## Section IV Procédure de recours
 
-L'assignation d'un lieu de résidence et l'interdiction de pénétrer
-dans une région déterminée
-Autorités compétentes 4
+###### Art. 30 Autorité de recours[^38]
 
-1 Le service est compétent pour ordonner ou lever une assignation d'un lieu de résidence (art. 74 LEtr
-[A]).
+<sup>1</sup> Les décisions prononcées par le service et par la police en vertu de l'article 13, ainsi que les décisions prononcées par le Tribunal dans le cadre du présent chapitre, peuvent faire l'objet d'un recours au Tribunal cantonal.
 
-1bis La police est compétente pour ordonner ou lever une interdiction de pénétrer dans une région
+<sup>2</sup> Le recours est adressé au Tribunal cantonal dans les dix jours dès notification de la décision attaquée. L'acte de recours est signé et sommairement motivé.
 
-déterminée (art. 74 LEtr).
-2…
+<sup>3</sup> …
 
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+###### Art. 31 Procédure[^39]
 
-Art. 14
+<sup>1</sup> Le Tribunal cantonal revoit librement la décision de première instance.
 
-Laissez-passer 4
+<sup>2</sup> Il établit les faits d'office et peut ordonner à cet effet toutes les mesures d'instruction qu'il juge utiles.
 
-1 L'autorité compétente pour ordonner l'assignation d'un lieu de résidence ou l'interdiction de pénétrer
+<sup>3</sup> Le recours est communiqué au service, qui peut se déterminer dans un délai de sept jours.
 
-dans une région déterminée peut émettre des laissez-passer ponctuels autorisant l'étranger concerné à
-pénétrer dans la région interdite ou à sortir du lieu assigné, notamment pour effectuer une démarche
-administrative ou pour des raisons médicales.
+<sup>4</sup> Le Tribunal cantonal statue à bref délai. Il peut accorder l'effet suspensif au recours, à l'exception des mesures d'assignation d'un lieu de résidence et d'interdiction de pénétrer dans une région déterminée.
 
-Section III
-Art. 15
+<sup>5</sup> Il n'y a pas de féries.
 
-La détention administrative
-Autorité compétente 4
+<sup>6</sup> Pour le surplus, la loi sur la procédure administrative (LPA-VD)[^40] est applicable.
 
-1 Le service est compétent pour ordonner la détention conformément aux articles 75 à 80a LEtr[A] ,
+## Section V Perquisition et fouille
 
-respectivement lever la détention lorsque les conditions ne sont plus remplies.
+###### Art. 32 Perquisition[^41]
 
-4
+<sup>1</sup> Sur requête du service, le Tribunal peut ordonner la perquisition d'un appartement ou d'autres locaux dans les cas prévus par la législation fédérale (art. 70 LEI).
 
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
+<sup>2</sup> Le Tribunal requiert la police de procéder à la perquisition.
 
-5
+<sup>3</sup> Les perquisitions ne peuvent être exécutées :
 
-1bis Sur réquisition du service, la police retient l'étranger et lui notifie personnellement l'ordre de
+- 1. entre 20 heures et 6 heures ;
+- 2. le dimanche ;
+- 3. les jours fériés légaux.
 
-détention. Si nécessaire, ce dernier est traduit oralement dans une langue que l'étranger comprend.
-2…
-3 La possibilité est donnée à la personne faisant l'objet de l'interpellation de contacter son mandataire
+<sup>4</sup> Si les contraintes horaires d'un renvoi l'imposent, il peut être dérogé à l'alinéa 3.
 
-ou la personne de son choix.
+###### Art. 33 Fouille[^42]
 
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+<sup>1</sup> Sur réquisition du service, la police procède à la fouille de l'étranger ou de ses biens dans les cas prévus par la législation fédérale (art. 70 LEI et art. 9 LAsi).
 
-Art. 16
+<sup>2</sup> La fouille corporelle doit être effectuée par une personne de même sexe.
 
-Ordre de détention 2, 4
+<sup>3</sup> La fouille effectuée lors d'une perquisition est soumise à la procédure prévue par l'article 32. La fouille des biens doit être opérée en présence de l'intéressé ou d'un tiers.
 
-1…
-2…
-3 L'ordre de détention mentionne notamment :
+###### Art. 34 Réclamation[^43]
 
-1.
+<sup>1</sup> Toute réclamation concernant une fouille ou une perquisition doit être adressée au Tribunal cantonal.
 
-les motifs, la durée et le lieu de la détention ;
+# Chapitre IVbis Opposition[^44]
 
-2.
+###### Art. 34a Opposition[^45]
 
-l'existence d'un contrôle judiciaire dans les délais prévus à l'article 16a ;
+<sup>1</sup> Les décisions rendues conformément à l'article 3, alinéa 1, chiffre 2, ainsi que les décisions de renvoi du canton prévues à l'article 3, alinéa 1, chiffre 2ter, peuvent faire l'objet d'une opposition auprès du service.
 
-3.
+<sup>2</sup> Les articles 66 et suivants de la loi sur la procédure administrative (LPA-VD) sont applicables.
 
-la possibilité de se faire assister par un conseil lors de la comparution devant le Tribunal ;
+# Chapitre V Protection des données personnelles
 
-4.
+###### Art. 35 Traitement des données[^46]
 
-le droit de demander une mise en liberté conformément à l'article 18, alinéas 1 ou 2bis.
+<sup>1</sup> Le service peut traiter ou faire traiter les données personnelles nécessaires à l'accomplissement de ses tâches de police des étrangers et d'asile, y compris des données sensibles et des profils de la personnalité. A cette fin, il exploite un système de gestion électronique des dossiers.
 
-4 Le service transmet immédiatement l'ordre de détention au Tribunal en vue du contrôle de la légalité
+<sup>2</sup> Il peut traiter des données biométriques à des fins d'identification. La collecte de ces données peut être déléguée aux services de police.
 
-et de l'adéquation de la détention (art. 80, al. 2 LEtr[A] ).
+###### Art. 36 Communication au service[^47]
 
-5 Il informe sans délai le représentant légal et le conseil désigné par l'intéressé de la mise en détention
+<sup>1</sup> …
 
-de ce dernier.
+<sup>2</sup> Les autorités policières, judiciaires et pénitentiaires ainsi que les autorités d'instruction pénale communiquent spontanément au service chaque ouverture ou suspension d'instruction pénale, arrestation, incarcération et libération, ainsi que les jugements pénaux, qui concernent des étrangers. L'accès par procédure d'appel aux données gérées par le service pénitentiaire peut être accordé au service.
 
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+<sup>3</sup> Les autorités judiciaires civiles, l'Office des curatelles et tutelles professionnelles, les offices d'état civil, les autorités chargées de verser des prestations d'aide sociale, les autorités chargées de l'application de l'assurance-chômage ainsi que les autorités chargées de fixer et de verser les prestations complémentaires communiquent spontanément au service les données nécessaires.
 
-Art. 16a
+###### Art. 37 Communication par le service[^48]
 
-Examen de la détention 4
+<sup>1</sup> Le service communique aux autorités fédérales de police des étrangers et d'asile les informations nécessaires à l'accomplissement de leurs tâches légales.
 
-1 Le Tribunal statue sur la légalité et l'adéquation de la détention ou de son maintien dans un délai
+<sup>2</sup> Il communique au service cantonal chargé du contrôle du marché du travail les informations nécessaires à sa décision préalable sur les demandes de main-d'œuvre étrangère.
 
-de 72 heures. Ce délai est porté à 96 heures lorsqu'il concerne une personne détenue relevant d'une
-autorité d'un autre canton.
-2 Sur demande de la personne détenue dans le cadre de la procédure Dublin, le Tribunal statue sur la
+<sup>2bis</sup> Il communique aux autorités judiciaires les informations nécessaires à l'accomplissement de leurs tâches légales.
 
-légalité et l'adéquation de la détention conformément à l'article 80a, alinéa 3 LEtr[A] .
+<sup>3</sup> Il transmet aux autres autorités cantonales et communales chargées de l'application de la présente loi les informations nécessaires à l'accomplissement de leurs tâches légales.
 
-3 Sur requête du service, le Tribunal statue également sur la prolongation de la détention en vertu de
+<sup>4</sup> ...
 
-l'article 79, alinéa 2 LEtr.
+<sup>5</sup> Le service collabore avec les autorités d'assistance dans le cadre de la détermination du droit à l'assistance sociale ou à l'aide d'urgence d'un étranger.
 
-4 En cas de procédure orale, le Tribunal fait appel à un interprète lorsque la personne concernée ne
+###### Art. 37a Accès par procédure d'appel[^49]
 
-comprend pas le français ou n'est pas en mesure de s'exprimer suffisamment bien dans cette langue
-5 Les décisions du Tribunal sont notifiées par écrit à la personne concernée, à son conseil ainsi qu'au
+<sup>1</sup> Le Conseil d'Etat règle les modalités d'accès en ligne aux données du système de gestion électronique des dossiers par les autorités qui en ont besoin dans l'accomplissement de leurs tâches légales.
 
-service.
-2
-4
+###### Art. 38 Information aux personnes concernées[^50]
 
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
+<sup>1</sup> Le service n'est pas tenu d'informer les personnes concernées de la communication et du traitement des données visées à l'article 36.
 
-6
+# Chapitre VI Emoluments[^51]
 
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+###### Art. 39 Répartition des émoluments[^52]
 
-Art. 17
+<sup>1</sup> Le Conseil d'Etat règle la répartition entre le canton et les communes des émoluments perçus conformément au règlement fixant les émoluments en matière de police des étrangers et d'asile[^53].
 
-…4
+<sup>2</sup> Il communique au service cantonal chargé du contrôle du marché du travail les informations nécessaires à sa décision préalable sur les demandes de main-d'œuvre étrangère.
 
-Art. 18
+# Chapitre VII Responsabilité des communes
 
-Mise en liberté 4
+###### Art. 40 …[^54]
 
-1 La personne détenue peut demander au Tribunal sa mise en liberté en tout temps dès la fin du
+###### Art. 41 Devoir de dénoncer[^55]
 
-premier mois de détention, conformément à l'article 80, alinéa 5 LEtr[A] .
-2…
+<sup>1</sup> Lorsqu'une infraction à la LEI vient à leur connaissance, le syndic et les préposés aux bureaux communaux de contrôle des habitants sont tenus de la signaler au Ministère public conformément à l'article 77 de la loi sur les communes[^56].
 
-2bis La personne détenue dans le cadre de la procédure Dublin peut demander au Tribunal sa mise en
+###### Art. 42 Autres mesures d'exécution
 
-liberté en tout temps, conformément à l'article 80a, alinéa 4 LEtr.
+<sup>1</sup> Le Conseil d'Etat est autorisé à régler le dépôt des papiers de légitimation.
 
-3 Le Tribunal et le Tribunal cantonal peuvent ordonner d'office la mise en liberté.
+###### Art. 42a Évaluation des effets de l'article 34a[^57]
 
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+<sup>1</sup> Le Conseil d'Etat procède à l'évaluation des effets de l'article 34a dans les trois ans suivant son entrée en vigueur. Cette évaluation fait l'objet d'un rapport au Grand Conseil.
 
-Art. 19
+###### Art. 43 Abrogation
 
-Surveillance
+<sup>1</sup> La loi du 29 août 1934 d'application dans le Canton de Vaud de la loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers est abrogée dès l'entrée en vigueur de la présente loi.
 
-1 Le Tribunal cantonal exerce une haute surveillance sur les conditions de la détention et sur l'existence
+###### Art. 44 Entrée en vigueur
 
-des raisons qui la justifient.
+<sup>1</sup> La présente loi entre en vigueur le 1er janvier 2008.
 
-2 A ces fins, le service lui adresse chaque deux mois, à compter du prononcé de la mesure, un rapport
+<sup>2</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'alinéa 1 ci-dessus.
 
-circonstancié.
-
-Art. 20
-
-…4
-
-Art. 21
-
-…4
-
-Art. 22
-
-…4
-
-Art. 23
-
-…4
-
-Art. 24
-
-Assistance d'un conseil 4
-
-1 La personne qui fait l'objet d'un ordre de détention peut se faire assister par un conseil.
-2 Elle peut demander au Tribunal, qui statue, la désignation d'un conseil d'office.
-3 Si la détention dure plus de trente jours ou lorsque les besoins de l'assistance l'exigent, le Tribunal
-
-désigne un conseil d'office à la personne qui n'a pas fait le choix d'un conseil.
-4…
-
-4
-
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
-
-7
-
-Art. 25
-
-Rémunération du conseil d'office 4
-
-1 Lorsque la personne détenue est indigente, le conseil d'office reçoit une indemnité à la charge de la
-
-caisse de l'Etat ; les dispositions relatives à la rémunération des défenseurs d'office en matière pénale
-sont applicables.
-2 Lorsque la personne détenue n'est pas indigente, le conseil d'office a le droit de lui réclamer une
-
-indemnité correspondant à des honoraires normaux.
-
-3 Le montant de cette indemnité est fixé par le Tribunal avec un recours possible contre sa décision
-
-auprès du Tribunal cantonal.
-
-Art. 26
-
-Régime et conditions de détention 4
-
-1 Lorsque la détention a lieu dans un établissement concordataire, le régime et les modalités de la
-
-détention ordonnée en application de la législation fédérale sont réglés par le concordat
-du 4 juillet 1996 sur l'exécution de la détention administrative à l'égard des étrangers[J] , le règlement
-d'application de ce concordat et le règlement de l'établissement concordataire concerné.
-2 Lorsque la détention a lieu dans un établissement non concordataire, les dispositions du concordat
-
-du 4 juillet 1996 sur l'exécution de la détention administrative à l'égard des étrangers et du règlement
-d'application de ce concordat sont applicables par analogie, pour autant que les exigences en matière
-de sécurité et d'organisation de cet établissement le permettent.
-3 Il en va de même lorsque, pour des raisons de sécurité exceptionnelles, la détention doit avoir lieu
-
-dans un établissement de détention pénale.
-
-4 L'article 81 LEtr[A] est applicable aux conditions de détention.
-
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[J] Concordat du 04.07.1996 sur l'exécution de la détention administrative à l'égard des étrangers
-
-(BLV 142.91)
-
-Art. 27
-
-Réclamation 4
-
-1 Toute réclamation concernant la détention doit être adressée au Tribunal cantonal.
-
-Art. 28
-
-Modalités d'arrestation 4
-
-1 Toute arrestation doit se faire dans le respect de la dignité.
-2 L'arrestation est interdite dans les locaux du service lorsque l'étranger s'y rend pour répondre à une
-
-convocation ou recevoir une prestation d'urgence. Nul ne peut être arrêté durant les deux heures qui
-précèdent et suivent une convocation.
-3 Le second alinéa ne s'applique pas :
-
-1.
-
-4
-
-aux étrangers ayant été condamnés pénalement ;
-
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
-
-8
-
-2.
-
-aux étrangers qui ont franchi la frontière malgré une interdiction d'entrée en Suisse dûment notifiée à
-l'intéressé.
-
-Art. 29
-
-Exception 4
-
-1 En principe, les mères accompagnées de leurs enfants mineurs de moins de 15 ans ne sont pas
-
-détenues et bénéficient en lieu et place du régime prévu à l'article 13, alinéa 1.
-
-Section IV
-Art. 30
-
-Procédure de recours
-Autorité de recours 4
-
-1 Les décisions prononcées par le service et par la police en vertu de l'article 13, ainsi que les décisions
-
-prononcées par le Tribunal dans le cadre du présent chapitre, peuvent faire l'objet d'un recours au
-Tribunal cantonal.
-2 Le recours est adressé au Tribunal cantonal dans les dix jours dès notification de la décision
-
-attaquée. L'acte de recours est signé et sommairement motivé.
-3…
-
-Art. 31
-
-Procédure 1, 4
-
-1 Le Tribunal cantonal revoit librement la décision de première instance.
-2 Il établit les faits d'office et peut ordonner à cet effet toutes les mesures d'instruction qu'il juge utiles.
-3 Le recours est communiqué au service, qui peut se déterminer dans un délai de sept jours.
-4 Le Tribunal cantonal statue à bref délai. Il peut accorder l'effet suspensif au recours, à l'exception des
-
-mesures d'assignation d'un lieu de résidence et d'interdiction de pénétrer dans une région déterminée.
-5 Il n'y a pas de féries.
-6 Pour le surplus, la loi sur la procédure administrative (LPA-VD)[K] est applicable.
-
-[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Section V
-Art. 32
-
-Perquisition et fouille
-Perquisition 4
-
-1 Sur requête du service, le Tribunal peut ordonner la perquisition d'un appartement ou d'autres locaux
-
-dans les cas prévus par la législation fédérale (art. 70 LEtr[A] ).
-2 Le Tribunal requiert la police de procéder à la perquisition.
-3 Les perquisitions ne peuvent être exécutées :
-
-4
-1
-
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-
-9
-
-1.
-
-entre 20 heures et 6 heures ;
-
-2.
-
-le dimanche ;
-
-3.
-
-les jours fériés légaux.
-
-4 Si les contraintes horaires d'un renvoi l'imposent, il peut être dérogé à l'alinéa 3.
-
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-
-Art. 33
-
-Fouille 4
-
-1 Sur réquisition du service, la police procède à la fouille de l'étranger ou de ses biens dans les cas
-
-prévus par la législation fédérale (art. 70 LEtr [A] et art. 9 LAsi [B] ).
-
-2 La fouille corporelle doit être effectuée par une personne de même sexe.
-3 La fouille effectuée lors d'une perquisition est soumise à la procédure prévue par l'article 32. La fouille
-
-des biens doit être opérée en présence de l'intéressé ou d'un tiers.
-
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[B] Loi sur l’asile du 26.06.1998 (RS 142.31)
-
-Art. 34
-
-Réclamation 4
-
-1 Toute réclamation concernant une fouille ou une perquisition doit être adressée au Tribunal cantonal.
-
-Chapitre V
-Art. 35
-
-Protection des données personnelles
-
-Traitement des données 4
-
-1 Le service peut traiter ou faire traiter les données personnelles nécessaires à l'accomplissement de
-
-ses tâches de police des étrangers et d'asile, y compris des données sensibles et des profils de la
-personnalité. A cette fin, il exploite un système de gestion électronique des dossiers.
-
-2 Il peut traiter des données biométriques à des fins d'identification. La collecte de ces données peut
-
-être déléguée aux services de police.
-
-Art. 36
-
-Communication au service 2, 3, 4
-
-1…
-2 Les autorités policières, judiciaires et pénitentiaires ainsi que les autorités d'instruction pénale
-
-communiquent spontanément au service chaque ouverture ou suspension d'instruction pénale,
-arrestation, incarcération et libération, ainsi que les jugements pénaux, qui concernent des étrangers.
-L'accès par procédure d'appel aux données gérées par le service pénitentiaire peut être accordé au
-service.
-
-4
-2
-3
-
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-
-10
-
-3 Les autorités judiciaires civiles, ainsi que l'Office des curatelles et tutelles professionnelles, les offices
-
-d'état civil et les autorités d'assistance communiquent spontanément au service les données
-nécessaires.
-
-Art. 37
-
-Communication par le service 4
-
-1 Le service communique aux autorités fédérales de police des étrangers et d'asile les informations
-
-nécessaires à l'accomplissement de leurs tâches légales.
-
-2 Il communique au service cantonal chargé du contrôle du marché du travail les informations
-
-nécessaires à sa décision préalable sur les demandes de main-d'œuvre étrangère.
-
-2bis Il communique aux autorités judiciaires les informations nécessaires à l'accomplissement de leurs
-
-tâches légales.
-
-3 Il transmet aux autres autorités cantonales et communales chargées de l'application de la présente
-
-loi les informations nécessaires à l'accomplissement de leurs tâches légales.
-
-4 Il communique au service cantonal chargé du contrôle du marché du travail les informations
-
-nécessaires à sa décision préalable sur les demandes de main-d'œuvre étrangère.
-
-5 Le service collabore avec les autorités d'assistance dans le cadre de la détermination du droit à
-
-l'assistance sociale ou à l'aide d'urgence d'un étranger.
-
-Art. 37a
-
-Accès par procédure d'appel 4
-
-1 Le Conseil d'Etat règle les modalités d'accès en ligne aux données du système de gestion
-
-électronique des dossiers par les autorités qui en ont besoin dans l'accomplissement de leurs tâches
-légales.
-
-Art. 38
-
-Information aux personnes concernées 4
-
-1 Le service n'est pas tenu d'informer les personnes concernées de la communication et du traitement
-
-des données visées à l'article 36.
-
-Chapitre VI
-Art. 39
-
-Emoluments 4
-
-Répartition des émoluments 4
-
-1 Le Conseil d'Etat règle la répartition entre le canton et les communes des émoluments perçus
-
-conformément au règlement fixant les émoluments en matière de police des étrangers et d'asile[L].
-2 Il communique au service cantonal chargé du contrôle du marché du travail les informations
-
-nécessaires à sa décision préalable sur les demandes de main-d'œuvre étrangère.
-
-[L] Règlement du 02.04.2008 fixant les taxes de police des étrangers et d'asile ( BLV 142.11.1)
-
-4
-
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
-
-11
-
-Chapitre VII
-
-Responsabilité des communes
-
-Art. 40
-
-…4
-
-Art. 41
-
-Devoir de dénoncer 2
-
-1 Lorsqu'une infraction à la LEtr [A] vient à leur connaissance, le syndic et les préposés aux bureaux
-
-communaux de contrôle des habitants sont tenus de la signaler au Ministère public conformément à
-l'article 77 de la loi sur les communes [M] .
-[A] Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[M] Loi du 28.02.1956 sur les communes (BLV 175.11)
-
-Art. 42
-
-Autres mesures d'exécution
-
-1 Le Conseil d'Etat est autorisé à régler le dépôt des papiers de légitimation.
-
-Art. 43
-
-Abrogation
-
-1 La loi du 29 août 1934 d'application dans le Canton de Vaud de la loi fédérale du 26 mars 1931 sur le
-
-séjour et l'établissement des étrangers est abrogée dès l'entrée en vigueur de la présente loi.
-
-Art. 44
-
-Entrée en vigueur
-
-1 La présente loi entre en vigueur le 1er janvier 2008.
-2 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 84, alinéa 1, lettre a) de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté,
-conformément à l'alinéa 1 ci-dessus.
-
-4
-2
-
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.09.2017
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-
-12
+[^1]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+[^2]: Loi sur l’asile du 26.06.1998 (RS 142.31)
+[^3]: Ordonnance du 24.10.2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (RS 142.201)
+[^4]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
+[^5]: Code pénal suisse du 21.12.1937, RS 311.0
+[^6]: Code pénal militaire du 13.06.1927, RS 321.0
+[^7]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^8]: Voir l'organigramme de l'Etat de Vaud
+[^9]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1 ch.1-4; entrée en vigueur au 01.09.2017; Introduction Al. 1 ch. 2bis, ch. 3bis, ch. 3ter; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 1, 1,2,2bis; entrée en vigueur au 01.01.2021; Introduction Al. 1, 2ter; entrée en vigueur au 01.01.2021; Modification Al. 1, 3,3bis,4; entrée en vigueur au 01.01.2021)
+[^10]: Historique: Modif. 4 du 14.03.2017 (Introduction Art. 3a; entrée en vigueur au 01.09.2017)
+[^11]: Loi du 20.03.2008 sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (RS 364)
+[^12]: Historique: Modif. 4 du 14.03.2017 (Introduction Art. 3b; entrée en vigueur au 01.09.2017)
+[^13]: Historique: Modif. 4 du 14.03.2017 (Modification Al. t; entrée en vigueur au 01.09.2017)
+[^14]: Historique: Modif. 4 du 14.03.2017 (Modification Al. t,1; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^15]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
+[^16]: Historique: Modif. 4 du 14.03.2017 (Modification Al. t,1,2; entrée en vigueur au 01.09.2017; Introduction Al. 3; entrée en vigueur au 01.09.2017)
+[^17]: Historique: Modif. 5 du 09.06.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^18]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1,2,4; entrée en vigueur au 01.09.2017)
+[^19]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
+[^20]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017; Introduction Al. 1bis; entrée en vigueur au 01.09.2017; Abrogation Al. 2; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 1,1bis; entrée en vigueur au 01.01.2021)
+[^21]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
+[^22]: Historique: Modif. 4 du 14.03.2017 (Modification Al. t,1; entrée en vigueur au 01.09.2017; Introduction Al. 1bis; entrée en vigueur au 01.09.2017; Abrogation Al. 2; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^23]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 4 du 14.03.2017 (Modification Al. t; entrée en vigueur au 01.09.2017; Abrogation Al. 1,2; entrée en vigueur au 01.09.2017; Introduction Al. 3-5; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 4; entrée en vigueur au 01.01.2021)
+[^24]: Historique: Modif. 4 du 14.03.2017 (Introduction Art. 16a; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 2-3; entrée en vigueur au 01.01.2021)
+[^25]: Historique: Modif. 4 du 14.03.2017 (Abrogation Art. 17; entrée en vigueur au 01.09.2017)
+[^26]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1,3; entrée en vigueur au 01.09.2017; Abrogation Al. 2; entrée en vigueur au 01.09.2017; Introduction Al. 2bis; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 1,2bis; entrée en vigueur au 01.01.2021)
+[^27]: Historique: Modif. 4 du 14.03.2017 (Abrogation Art. 20; entrée en vigueur au 01.09.2017)
+[^28]: Historique: Modif. 4 du 14.03.2017 (Abrogation Art. 21; entrée en vigueur au 01.09.2017)
+[^29]: Historique: Modif. 4 du 14.03.2017 (Abrogation Art. 22; entrée en vigueur au 01.09.2017)
+[^30]: Historique: Modif. 4 du 14.03.2017 (Abrogation Art. 23; entrée en vigueur au 01.09.2017)
+[^31]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1-3; entrée en vigueur au 01.09.2017; Abrogation Al. 4; entrée en vigueur au 01.09.2017)
+[^32]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 3; entrée en vigueur au 01.09.2017)
+[^33]: Historique: Modif. 4 du 14.03.2017 (Modification Al. t,2; entrée en vigueur au 01.09.2017; Introduction Al. 4; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 4; entrée en vigueur au 01.01.2021)
+[^34]: Concordat du 04.07.1996 sur l'exécution de la détention administrative à l'égard des étrangers (BLV 142.91)
+[^35]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
+[^36]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 2,3; entrée en vigueur au 01.09.2017)
+[^37]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
+[^38]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1,2; entrée en vigueur au 01.09.2017)
+[^39]: Historique: Modif. 1 du 28.10.2008 (Introduction Al. 5-6; entrée en vigueur au 01.01.2009) / Modif. 4 du 14.03.2017 (Modification Al. 6; entrée en vigueur au 01.09.2017)
+[^40]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^41]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1,2,4; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^42]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 3; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^43]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
+[^44]: Historique: Modif. 5 du 09.06.2020 (Introduction ; entrée en vigueur au 01.01.2021)
+[^45]: Historique: Modif. 5 du 09.06.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 34a; entrée en vigueur au 01.01.2021)
+[^46]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
+[^47]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 3 du 29.05.2012 (Modification Al. 3; entrée en vigueur au 01.01.2013) / Modif. 4 du 14.03.2017 (Abrogation Al. 1; entrée en vigueur au 01.09.2017; Modification Al. t,2,3; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Modification Al. 3; entrée en vigueur au 01.01.2021)
+[^48]: Historique: Modif. 4 du 14.03.2017 (Introduction Al. 2bis; entrée en vigueur au 01.09.2017; Modification Al. t,3,5; entrée en vigueur au 01.09.2017) / Modif. 5 du 09.06.2020 (Abrogation Al. 4; entrée en vigueur au 01.01.2021)
+[^49]: Historique: Modif. 4 du 14.03.2017 (Introduction Art. 37a; entrée en vigueur au 01.09.2017)
+[^50]: Historique: Modif. 4 du 14.03.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
+[^51]: Historique: Modif. 4 du 14.03.2017 (Modification ; entrée en vigueur au 01.09.2017)
+[^52]: Historique: Modif. 4 du 14.03.2017 (Modification Al. t,1; entrée en vigueur au 01.09.2017)
+[^53]: Règlement du 02.04.2008 fixant les taxes de police des étrangers et d'asile ( BLV 142.11.1)
+[^54]: Historique: Modif. 4 du 14.03.2017 (Abrogation Art. 40; entrée en vigueur au 01.09.2017)
+[^55]: Historique: Modif. 2 du 19.05.2009 (Modification Art. 41; entrée en vigueur au 01.01.2011) / Modif. 5 du 09.06.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^56]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^57]: Historique: Modif. 5 du 09.06.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 42a; entrée en vigueur au 01.01.2021)
+[^58]: Service de la population
+[^59]: Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le séjour et l'établissement des étrangers (BLV 142.11)
+[^60]: Code pénal militaire du 13.06.1927 (RS 321.0)
