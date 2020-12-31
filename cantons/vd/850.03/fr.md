@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.03"
 title: "LOI sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/184091/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/209754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24295"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2020 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 10.03.2020
+Entrée en vigueur dès le 01.01.2021 jusqu'au 31.07.2025 (Actuelle)
+Document généré le : 16.10.2021
 
 LOI
 850.03
@@ -21,7 +21,6 @@ cantonales vaudoises
 du 9 novembre 2010
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Chapitre I
@@ -94,7 +93,7 @@ prestations circonstancielles :
 -
 
 prestations d'aide et de maintien à domicile au sens de l'article 4a de la loi sur l'aide aux
-personnes recourant à l'action médico-sociale [A] ;
+personnes recourant à l'action médico-sociale[A] ;
 
 -
 
@@ -117,13 +116,7 @@ attribution d'un logement liée à l'aide à la pierre ;
 
 ...
 
--
-
-offre d'accueil de jour des enfants (en vigueur au 01.08.2020)[B] .
-
-[A] Loi du 11.12.1991 d'aide aux personnes recourant à l'action médico-social ( BLV 850.11)
-
-[B] Voir arrêté de mise en vigueur du 30.05.2012 (RL 170.50)
+[A] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 
 Art. 3
 
@@ -176,12 +169,15 @@ présente loi.
 
 a.
 
-du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LI[C] ) A, majoré des
-montants affectés aux formes reconnues de prévoyance individuelle liée (3e pilier A), du montant net
-dépassant les déductions forfaitaires pour frais d'entretien d'immeubles et investissements destinés
-à économiser l'énergie et à ménager l'environnement, des pertes commerciales de l'activité
-indépendante, des pertes commerciales non compensées ainsi que des pertes sur participations
-commerciales qualifiées ;
+du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LI[B]), majoré des
+montants affectés aux formes reconnues de prévoyance individuelle liée (3e pilier A), des montants
+déduits fiscalement pour frais d'entretien d'immeubles et investissements destinés à économiser
+l'énergie et à ménager l'environnement, des pertes commerciales de l'activité indépendante, des
+pertes commerciales non compensées, des pertes sur participations commerciales qualifiées, ainsi
+que des montants affectés aux versements, cotisations et primes d'assurance-maladie ayant fait
+l'objet d'une déduction fiscale, puis diminué d'un forfait fixe pour frais d'entretien d'immeubles et
+investissements destinés à économiser l'énergie et à ménager l'environnement et d'un forfait fixe
+pour frais de maladie. L'alinéa 6 demeure réservé ;
 
 b.
 
@@ -201,9 +197,22 @@ revenu déterminant les charges non reconnues par la LI.
 
 fiscale, notamment les contribuables imposés à la source, ainsi que des personnes disposant d'une
 taxation non entrée en force ou taxées d'office.
+
+6 En cas d'actualisation financière au sens de l'article 8, alinéa 2, ainsi qu'en présence d'une situation
+
+particulière de taxation au sens de l'alinéa 5, des forfaits fixes s'appliquent aux frais d'acquisition du
+revenu (frais de transport et de repas, ainsi que d'autres frais professionnels).
 7 Le Conseil d'Etat est compétent pour fixer les forfaits au sens de l'article 6, alinéas 2, lettre a et 6.
 
-[C] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[B] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+
+2
+4
+
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.03.2016
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+
+3
 
 Art. 7
 
@@ -223,14 +232,6 @@ Fortune commerciale 2
 
 sa fortune commerciale, au sens de l'article 6, alinéa 2, lettre b, est réduite du montant d'une franchise
 par unité économique fixée par le Conseil d'Etat.
-
-2
-4
-
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.03.2016
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
-
-3
 
 Art. 8
 
@@ -272,7 +273,7 @@ le conjoint ;
 
 c.
 
-le partenaire enregistré au sens des lois fédérale [D] et cantonale sur le partenariat enregistré [E] ;
+le partenaire enregistré au sens des lois fédérale [C] et cantonale sur le partenariat enregistré [D] ;
 
 d.
 
@@ -287,11 +288,16 @@ droit, son conjoint, son partenaire enregistré ou la personne avec qui elle vit
 
 l'alinéa 1.
 
-[D] Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS
+2
 
-211.231)
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.03.2016
 
-[E] Loi du 19.12.2006 d'application dans le Canton de Vaud de la loi fédérale sur le partenariat
+4
+
+[C] Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS
+
+211.231
+[D] Loi du 19.12.2006 d'application dans le Canton de Vaud de la loi fédérale sur le partenariat
 
 (BLV 211.23)
 
@@ -313,8 +319,6 @@ des unités économiques de référence, le revenu déterminant unifié ainsi qu
 financiers nécessaires pour le calcul du revenu déterminant de la prestation demandée et renseigne
 sur les prestations exigibles, requises et obtenues.
 
-4
-
 3 Elle répertorie les coordonnées personnelles des personnes faisant partie d'une unité économique de
 
 référence, les prestations financières relevant du revenu d'insertion, ainsi que sur les prestations
@@ -322,8 +326,8 @@ complémentaires AVS/AI, sous réserve de l'article 12, alinéa 4.
 
 4 Dans le cadre de l'échange des données, les autorités mentionnées à l'article 12 sont habilitées à
 
-utiliser systématiquement le numéro d'assuré au sens de l'article 50e de la loi fédérale sur l'assurancevieillesse et survivants [F] .
-[F] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+utiliser systématiquement le numéro d'assuré au sens de l'article 50e de la loi fédérale sur l'assurancevieillesse et survivants [E] .
+[E] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 12
 
@@ -334,7 +338,7 @@ Traitement des données 2, 4
 l'article 2 échangent, par l'intermédiaire de la base centralisée des données, les données mentionnées à
 l'article 11. A cette fin, elles communiquent ces données à la base centralisée et peuvent accéder à ces
 données par le biais d'une procédure d'appel. Les autorités d'application de la loi sur la protection des
-mineurs [G] ne communiquent pas de données.
+mineurs [F] ne communiquent pas de données.
 2 Les autorités d'application de la loi sur l'action sociale vaudoise, de l'assistance judiciaire, de
 
 prestations complémentaires cantonales pour familles et prestations cantonales de la rente-pont et de
@@ -344,7 +348,16 @@ l'aide individuelle à l'hébergement des personnes handicapées ou en grandes d
 
 règlementations renvoyant à la présente loi pour définir un revenu déterminant à traiter les données
 nécessaires à l'accomplissement de leurs tâches. Il fait figurer les autorités concernées dans une liste
-annexée au règlement d'application de la présente loi.
+annexée au règlement d'application[G] de la présente loi.
+
+2
+4
+
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.03.2016
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+
+5
+
 3 L'Administration cantonale des impôts, le Service cantonal en charge des relations avec la
 
 Confédération en matière de registres des habitants et autres registres de personnes au sens de
@@ -355,26 +368,22 @@ prestations. Le secret fiscal est levé à cet égard.
 4 La Caisse cantonale vaudoise de compensation de l'assurance-vieillesse et survivants communique à
 
 la base centralisée les informations sur les prestations complémentaires dans les conditions posées
-par l'article 50a de la loi fédérale sur l'assurance-vieillesse et survivants [J] .
+par l'article 50a de la loi fédérale sur l'assurance-vieillesse et survivants[J] .
 5 Les organes responsables pour l'organisation, la gestion et l'exploitation de la base centralisée de
 
 données ont accès à cette base et exploitent les données y répertoriées pour l'exécution de leurs
 tâches.
-[G] Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[F] Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
 
+[G] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
+
+coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
+cantonales vaudoises (BLV 850.03.1)
 [H] Loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autre registres
 
 officiels de personnes (RS 431.02)
 [I] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[J] Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse,
-survivants et invalidité (RS 831.30)
-2
-4
-
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.03.2016
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
-
-5
+[J] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 
 Art. 13
 
@@ -417,6 +426,8 @@ il précise quelles données sont saisissables par le biais de la base centralis
 autorités concernées, les droits d'accès aux données et de traitement de ces dernières ; il prévoit des
 règles de confidentialité ;
 
+6
+
 b.
 
 il précise le processus de transmission des données à la base centralisée de données ;
@@ -435,11 +446,9 @@ Art. 16
 
 Loi sur la protection des données
 
-1 Pour le surplus, la loi vaudoise sur la protection des données personnelles [K] est applicable.
+1 Pour le surplus, la loi vaudoise sur la protection des données personnelles[K] est applicable.
 
-[K] Loi du 25.05.1981 sur les fichiers informatiques et la protection des données personnelles (BLV
-
-172.65)
+[K] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
 
 Chapitre V
 Art. 17
@@ -452,8 +461,6 @@ Mise en application de la loi
 
 sens de l'article 2.
 
-6
-
 Art. 17a
 
 Entrée en vigueur de l'article 7a 3
@@ -462,8 +469,11 @@ Entrée en vigueur de l'article 7a 3
 
 l'aide aux études et à la formation professionnelle (LAEF)[L] octroyées pour l'année de formation en
 cours au moment de son entrée en vigueur. Ces aides demeurent soumises à l'article 22, alinéa 2 LAEF,
-que la décision d'octroi ait été rendue avant ou après l'entrée en vigueur de l'article 7a LHPS.
+que la décision d'octroi ait été rendue avant ou après l'entrée en vigueur de l'article 7a LHPS[M].
 [L] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
+[M] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+
+d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 
 Art. 18
 
@@ -486,6 +496,12 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
+3
+
+Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+
+7
+
 Art. 20
 
 Dispositions transitoires de la loi modifiante du 11.12.2019 4
@@ -495,13 +511,13 @@ Dispositions transitoires de la loi modifiante du 11.12.2019 4
 constitué :
 a.
 
-du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LI), majoré des montants
-affectés aux formes reconnues de prévoyance individuelle liée (3e pilier A), des montants déduits
-fiscalement pour frais d'entretien d'immeubles et investissements destinés à économiser l'énergie et
-à ménager l'environnement, des pertes commerciales de l'activité indépendante, des pertes
-commerciales non compensées, ainsi que des pertes sur participations commerciales qualifiées,
-puis diminué d'un forfait fixe pour frais d'entretien d'immeubles et investissements destinés à
-économiser l'énergie et à ménager l'environnement. L'alinéa 6 demeure réservé ;
+du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LI[B]), majoré des
+montants affectés aux formes reconnues de prévoyance individuelle liée (3e pilier A), des montants
+déduits fiscalement pour frais d'entretien d'immeubles et investissements destinés à économiser
+l'énergie et à ménager l'environnement, des pertes commerciales de l'activité indépendante, des
+pertes commerciales non compensées, ainsi que des pertes sur participations commerciales
+qualifiées, puis diminué d'un forfait fixe pour frais d'entretien d'immeubles et investissements
+destinés à économiser l'énergie et à ménager l'environnement. L'alinéa 6 demeure réservé ;
 
 b.
 
@@ -516,10 +532,8 @@ l'alinéa 5, des forfaits fixes s'appliquent aux frais d'acquisition du revenu (
 ainsi que d'autres frais professionnels) et aux frais de maladie.
 3 Le Conseil d'Etat est compétent pour fixer les forfaits au sens de l'article 20, alinéas 1, lettre a et 2.
 
-3
 4
 
-Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
 
-7
+8
