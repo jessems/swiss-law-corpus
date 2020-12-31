@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185537/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.04.2020)
+vom 13.11.2013 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -290,7 +290,7 @@ des Gesuchs oder leitet dieses an das für die Gewährung des Beitrags zuständi
 Art. 17
 Bewirtschaftung
 1
-Für die Anlage und Verwaltung des Kulturförderungsfonds und die Verwaltungskosten gelten die Artikel 30 und 32 der Lotterieverordnung vom 20. Oktober 2004 (LV)1) sinngemäss.
+Für die Anlage und Verwaltung des Kulturförderungsfonds und die Verwaltungskosten gelten die Bestimmungen der Geldspielgesetzgebung sinngemäss. *
 Art. 18
 Koordination und Information
 1
@@ -319,19 +319,14 @@ Die zuständige Stelle der zuständigen Direktion kann für die Vorbereitung bes
 
 Sie kann insbesondere eine Jury mit der Durchführung eines Wettbewerbs
 und der Beurteilung der eingereichten Arbeiten beauftragen.
-
-1)
-
-BSG 935.520
-
-7
-
-423.411.1
-
 3
 
 Für nicht ständige Gremien gelten die Artikel 39 bis 45 und 47 sinngemäss,
 soweit die einsetzende Stelle nichts anderes anordnet.
+
+7
+
+423.411.1
 
 4.3 Vertreterinnen und Vertreter des Kantons in Kulturinstitutionen
 Art. 20
@@ -373,6 +368,9 @@ Zuständigkeiten
 Massnahmen zugunsten besonderer Bedürfnisse der Fahrenden obliegen der
 zuständigen Stelle der Direktion, in deren Aufgabenbereich das betreffende
 Geschäft fällt.
+2
+
+Die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsfonds richtet sich nach Artikel 16.
 
 1)
 
@@ -382,9 +380,6 @@ BSG 153.15
 
 8
 
-2
-
-Die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsfonds richtet sich nach Artikel 16.
 Art. 23
 Arbeitsgruppe
 1
@@ -1153,6 +1148,7 @@ Beschluss
 27.11.2019
 27.11.2019
 27.11.2019
+02.12.2020
 
 Inkrafttreten
 01.01.2014
@@ -1196,6 +1192,7 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
+01.01.2021
 
 Element
 Erlass
@@ -1239,6 +1236,7 @@ Art. A1-3 Abs. 2, g
 Art. A1-5 Abs. 2
 Art. A1-6 Abs. 2, d
 Art. A1-6 Abs. 2, e
+Art. 17 Abs. 1
 
 Änderung
 Erstfassung
@@ -1282,6 +1280,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 
 BAG-Fundstelle
 13-103
@@ -1325,6 +1324,7 @@ BAG-Fundstelle
 20-001
 20-001
 20-001
+20-133
 
 423.411.1
 
@@ -1339,6 +1339,7 @@ Art. 16 Abs. 2, a
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, c
 Art. 16 Abs. 2a
+Art. 17 Abs. 1
 Art. 38 Abs. 3
 Art. 38 Abs. 4
 Titel T1
@@ -1382,6 +1383,7 @@ Beschluss
 06.12.2017
 06.12.2017
 21.12.2016
+02.12.2020
 23.05.2018
 23.05.2018
 23.05.2018
@@ -1425,6 +1427,7 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.01.2017
+01.01.2021
 01.07.2018
 01.07.2018
 01.07.2018
@@ -1469,6 +1472,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1511,6 +1515,7 @@ BAG-Fundstelle
 18-003
 18-003
 17-002
+20-133
 18-043
 18-043
 18-041
