@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2020-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/2589/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/2783/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaf
 
 (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL)
 
-Vom 19.12.2017 (Stand 01.04.2020)
+Vom 19.12.2017 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -111,7 +111,7 @@ beschliesst:
 - f. \* Dienststelle Berufsbildung, Mittelschulen und Hochschulen;
 - g. Fachstelle Erwachsenenbildung;
 - h. Schulpsychologischer Dienst;
-- i. Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft;
+- i. \* …
 - j. Sportamt.
 
 ###### § 9 Finanz- und Kirchendirektion (FKD)
@@ -135,7 +135,7 @@ beschliesst:
 - b. \* Amt für Migration und Bürgerrecht;
 - c. Amt für Militär und Bevölkerungsschutz;
 - d. Jugendanwaltschaft;
-- e. Massnahmenzentrum für junge Erwachsene Arxhof;
+- e. \* …
 - f. Motorfahrzeugkontrolle;
 - g. Polizei Basel-Landschaft;
 - h. Rechtsdienst von Regierungsrat und Landrat;
@@ -182,8 +182,10 @@ GS 2017.086
 | 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. g. | geändert | GS 2018.048 |
 | 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. h. | geändert | GS 2018.048 |
 | 27.11.2018 | 01.01.2019 | § 10 Abs. 2 | aufgehoben | GS 2018.075 |
+| 04.02.2020 | 01.01.2021 | § 10 Abs. 1, Bst. e. | aufgehoben | GS 2020.014 |
 | 18.02.2020 | 01.04.2020 | § 7 Abs. 2, Bst. e. | geändert | GS 2020.017 |
 | 18.02.2020 | 01.04.2020 | § 7 Abs. 2, Bst. f. | eingefügt | GS 2020.017 |
+| 17.11.2020 | 01.01.2021 | § 8 Abs. 1, Bst. i. | aufgehoben | GS 2020.092 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -197,8 +199,10 @@ GS 2017.086
 | § 7 Abs. 2, Bst. f. | 18.02.2020 | 01.04.2020 | eingefügt | GS 2020.017 |
 | § 8 Abs. 1, Bst. b. | 10.04.2018 | 01.07.2018 | aufgehoben | GS 2018.026 |
 | § 8 Abs. 1, Bst. f. | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
+| § 8 Abs. 1, Bst. i. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.092 |
 | § 10 Abs. 1, Bst. a<sup>bis</sup>. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 10 Abs. 1, Bst. b. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 10 Abs. 1, Bst. e. | 04.02.2020 | 01.01.2021 | aufgehoben | GS 2020.014 |
 | § 10 Abs. 2 | 27.11.2018 | 01.01.2019 | aufgehoben | GS 2018.075 |
 | § 10 Abs. 2, Bst. c. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
 | § 10 Abs. 2, Bst. d. | 20.03.2018 | 01.01.2019 | geändert | GS 2018.024 |
