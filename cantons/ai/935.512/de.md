@@ -1,37 +1,38 @@
 ---
 jurisdiction: "AI"
 number: "935.512"
-title: "Standeskommissionsbeschluss über die Verwendung und Verteilung der Sport-Toto-Gewinnanteile"
+title: "Standeskommissionsbeschluss über den Sportfonds"
 lang: "de"
-version: "2004-11-23"
-source: "https://ai.clex.ch/api/de/texts_of_law/935.512/versions/1576/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/935.512/versions/1851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1482"
 format: "lexwork"
 ---
 
 935.512
 
-Standeskommissionsbeschluss über die Verwendung und Verteilung der Sport-Toto-Gewinnanteile \*
+Standeskommissionsbeschluss über den Sportfonds \*
 
-vom 26.11.1985 (Stand 23.11.2004)
+vom 26.11.1985 (Stand 01.01.2021)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
-gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,
+gestützt auf Art. 11 des Einführungsgesetzes zum Geldspielgesetz vom 23. August 2020, \*
 
 beschliesst:
 
-###### Art. 1 \* Verwendung der Gewinnanteile
+###### Art. 1 \* …
 
-<sup>1</sup> Die Sport-Toto-Gewinnanteile werden zur Förderung des Breitensportes, insbesondere der sportlichen Tätigkeit der Jugend verwendet.
+###### Art. 2 \* Zuweisung des Ertrags aus Geldspielen \*
 
-###### Art. 2 \* Zuweisung der Gewinnanteile
+<sup>1</sup> Der Anteil des Ertrags aus Geldspielen, der zur Förderung des Sports einzusetzen ist (Art. 10 Abs. 2 lit. a und Abs. 3 des Einführungsgesetzes zum Geldspielgesetz), wird dem Sportfonds zugewiesen. \*
 
-<sup>1</sup> Der «Sport-Toto-Gewinnanteil» von Swisslos wird der Kantonalen Sport-Toto-Rechnung zugewiesen.
+###### Art. 3 Verwendung der Fondsmittel \*
 
-###### Art. 3 Verteilung der Gewinnanteile
+<sup>1</sup> Die Mittel des Sportsfonds werden verwendet: \*
 
-<sup>1</sup> Von diesem Anteil werden jährlich bis 80% für Beiträge gemäss Art. 5 dieses Standeskommissionsbeschlusses verwendet. Der Rest wird dem Sport-Toto-Fonds zugewiesen. \*
+- a) \* für jährliche Beiträge nach Art. 5 dieses Standeskommissionsbeschlusses; diese Beiträge dürfen in einem Kalenderjahr gesamthaft 80% des Anteils des im Vorjahr an den Kanton ausgeschütteten Ertrags aus Geldspielen, der zur Förderung des Sports einzusetzen ist, nicht überschreiten;
+- b) \* für einmalige Beiträge nach Art. 6 dieses Standeskommissionsbeschlusses.
 
 ###### Art. 4 Beitragsberechtigung
 
@@ -49,16 +50,16 @@ beschliesst:
 - d) für die Leiteraus- und -fortbildung;
 - e) in Ausnahmefällen für die Organisation von Sportanlässen als Defizitbeiträge.
 
-###### Art. 6 Beiträge aus dem Sport-Toto-Fonds
+###### Art. 6 Einmalige Beiträge \*
 
-<sup>1</sup> Aus dem Sport-Toto-Fonds werden nach Prüfung der Vermögenslage ausgerichtet: \*
+<sup>1</sup> Aus dem Sportfonds werden nach Prüfung der Vermögenslage ausgerichtet: \*
 
 - a) Beiträge an die Erstellung, Erneuerung und Erweiterung von Sport- und Spielplatzanlagen sowie Sportbauten;
 - b) Beiträge an die Beschaffung von Turn- und Sportgeräten;
 - c) Darlehen an Bauten und Anlagen.
 - d) \* Beiträge an einmalige, spezielle Grossveranstaltungen.
 - e) \* Beiträge an die Auszeichnung von erfolgreichen Sportlerinnen und Sportlern;
-- f) \* Beiträge an die Nachwuchsförderung gemäss den Richtlinien von Swiss Olympic Talents.
+- f) \* Beiträge an die Nachwuchsförderung.
 
 <sup>2</sup> Diese Beiträge dürfen in der Regel 20% der Baukosten einerseits und 20% des Fondsbestandes andererseits nicht übersteigen. \*
 
@@ -81,18 +82,18 @@ beschliesst:
 
 <sup>1</sup> Der Sportkommission fallen folgende Aufgaben zu:
 
-- a) Erstellen von Erhebungsformularen über die Beitragsleistung aus dem Sport-Toto-Fonds;
+- a) \* Erstellen von Erhebungsformularen über die Beitragsleistung aus dem Sportfonds;
 - b) Prüfung der Beitragsgesuche;
 - c) Antragstellung zur Festlegung der Beiträge zuhanden der Standeskommission;
-- d) Kontrolle der Bauabrechnungen von Sportanlagen und Bauten, die durch Sport-Toto-Gelder finanziert werden.
+- d) \* Kontrolle der Bauabrechnungen von Sportanlagen und Bauten, die durch Gelder aus dem Sportfonds finanziert werden.
 
 ###### Art. 10 \* Beitragszusicherung
 
-<sup>1</sup> Die Standeskommission beschliesst über die Zusicherung von Sport-Toto-Beiträgen.
+<sup>1</sup> Die Standeskommission beschliesst über die Zusicherung von Beiträgen aus dem Sportfonds. \*
 
 ###### Art. 11 \* Beitragsgesuche
 
-<sup>1</sup> Gesuche für jährliche Beiträge sowie Leistungen aus dem Sport-Toto-Fonds sind jeweils bis Ende Januar einzureichen.
+<sup>1</sup> Gesuche für jährliche Beiträge sowie Leistungen aus dem Sportfonds sind jeweils bis Ende Januar einzureichen. \*
 
 <sup>2</sup> Den Beitragsgesuchen für die Erstellung, Erneuerung und Erweiterung von Sport- und Spielplatzanlagen sowie Sportbauten sind folgende Unterlagen beizulegen:
 
@@ -139,6 +140,22 @@ cGS -
 | 23.11.2004 | 23.11.2004 | Art. 10 | geändert | - |
 | 23.11.2004 | 23.11.2004 | Art. 11 | geändert | - |
 | 23.11.2004 | 23.11.2004 | Art. 12 | geändert | - |
+| 01.09.2020 | 01.01.2021 | Erlasstitel | geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Ingress | geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 1 | aufgehoben | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 2 | Titel geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 2 Abs. 1 | geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 3 | Titel geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 3 Abs. 1 | geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 3 Abs. 1, a) | eingefügt | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 3 Abs. 1, b) | eingefügt | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 6 | Titel geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 6 Abs. 1 | geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 6 Abs. 1, f) | geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 9 Abs. 1, a) | geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 9 Abs. 1, d) | geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 10 Abs. 1 | geändert | 2020-30 |
+| 01.09.2020 | 01.01.2021 | Art. 11 Abs. 1 | geändert | 2020-30 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -146,25 +163,41 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 26.11.1985 | 26.11.1985 | Erstfassung | - |
 | Erlasstitel | 16.08.2004 | 16.08.2004 | geändert | - |
+| Erlasstitel | 01.09.2020 | 01.01.2021 | geändert | 2020-30 |
+| Ingress | 01.09.2020 | 01.01.2021 | geändert | 2020-30 |
 | Art. 1 | 20.02.2001 | 20.02.2001 | geändert | - |
 | Art. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 1 | 01.09.2020 | 01.01.2021 | aufgehoben | 2020-30 |
 | Art. 2 | 23.11.2004 | 23.11.2004 | geändert | - |
+| Art. 2 | 01.09.2020 | 01.01.2021 | Titel geändert | 2020-30 |
+| Art. 2 Abs. 1 | 01.09.2020 | 01.01.2021 | geändert | 2020-30 |
+| Art. 3 | 01.09.2020 | 01.01.2021 | Titel geändert | 2020-30 |
 | Art. 3 Abs. 1 | 05.07.1994 | 05.07.1994 | geändert | - |
+| Art. 3 Abs. 1 | 01.09.2020 | 01.01.2021 | geändert | 2020-30 |
+| Art. 3 Abs. 1, a) | 01.09.2020 | 01.01.2021 | eingefügt | 2020-30 |
+| Art. 3 Abs. 1, b) | 01.09.2020 | 01.01.2021 | eingefügt | 2020-30 |
 | Art. 5 Abs. 1, b) | 23.11.2004 | 23.11.2004 | geändert | - |
 | Art. 5 Abs. 1, c) | 23.11.2004 | 23.11.2004 | geändert | - |
+| Art. 6 | 01.09.2020 | 01.01.2021 | Titel geändert | 2020-30 |
 | Art. 6 Abs. 1 | 05.07.1994 | 05.07.1994 | geändert | - |
+| Art. 6 Abs. 1 | 01.09.2020 | 01.01.2021 | geändert | 2020-30 |
 | Art. 6 Abs. 1, d) | 20.02.2001 | 20.02.2001 | eingefügt | - |
 | Art. 6 Abs. 1, e) | 23.11.2004 | 23.11.2004 | eingefügt | - |
 | Art. 6 Abs. 1, f) | 23.11.2004 | 23.11.2004 | eingefügt | - |
+| Art. 6 Abs. 1, f) | 01.09.2020 | 01.01.2021 | geändert | 2020-30 |
 | Art. 6 Abs. 2 | 20.02.2001 | 20.02.2001 | geändert | - |
 | Art. 6 Abs. 3 | 23.11.2004 | 23.11.2004 | eingefügt | - |
 | Art. 7 | 23.11.2004 | 23.11.2004 | geändert | - |
 | Art. 8 Abs. 1, d) | 05.07.1994 | 05.07.1994 | eingefügt | - |
 | Art. 9 | 20.02.2001 | 20.02.2001 | geändert | - |
 | Art. 9 | 23.11.2004 | 23.11.2004 | geändert | - |
+| Art. 9 Abs. 1, a) | 01.09.2020 | 01.01.2021 | geändert | 2020-30 |
+| Art. 9 Abs. 1, d) | 01.09.2020 | 01.01.2021 | geändert | 2020-30 |
 | Art. 10 | 23.11.2004 | 23.11.2004 | geändert | - |
+| Art. 10 Abs. 1 | 01.09.2020 | 01.01.2021 | geändert | 2020-30 |
 | Art. 11 | 05.07.1994 | 05.07.1994 | geändert | - |
 | Art. 11 | 20.02.2001 | 20.02.2001 | geändert | - |
 | Art. 11 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Art. 11 | 23.11.2004 | 23.11.2004 | geändert | - |
+| Art. 11 Abs. 1 | 01.09.2020 | 01.01.2021 | geändert | 2020-30 |
 | Art. 12 | 23.11.2004 | 23.11.2004 | geändert | - |
