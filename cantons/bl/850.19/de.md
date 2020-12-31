@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/14233/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "pdf"
 ---
@@ -14,10 +14,11 @@ format: "pdf"
 850.19
 
 Kantonale Asylverordnung (kAV)
-Vom 16. Oktober 2007 (Stand 1. Januar 2019)
+Vom 16. Oktober 2007 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft sowie auf die §§ 6 Absatz 3 und 32 Absatz 3 des Gesetzes vom
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) sowie auf die §§ 6 Abs. 3 und 32 Abs. 3 des Gesetzes vom
 21. Juni 20012) über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz),
 beschliesst:
 
@@ -47,9 +48,9 @@ Zuweisung
 Der Kanton weist die Personen gemäss § 1, Personen mit einer vorläufigen
 Aufnahme als Flüchtling sowie Personen mit einem positiven Asylentscheid den Gemeinden zu. Er unterstützt diese bei deren Zusammenarbeit. *
 
-1) SGS 100, GS 29.276
-2) SGS 850, GS 34.143
-3) GS 34.0262, SGS 850.11
+1) SGS 100
+2) SGS 850
+3) SGS 850.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -77,14 +78,13 @@ einer vorläufigen Aufnahme als Flüchtling sowie von Personen mit einem positiv
 Eingliederung
 1
 Die Gemeinden vollziehen die Eingliederungsmassnahmen gemäss den
-§§ 16 - 19 des Sozialhilfegesetzes wie folgt:
+§§ 16–19 des Sozialhilfegesetzes wie folgt:
 a.
-die Förderungsprogramme und die Anreizbeiträge gegenüber den Personen gemäss § 1 Buchstaben b und c,
+die Förderungsprogramme und die Anreizbeiträge gegenüber den Personen gemäss § 1 Bst. b und c,
 b.
 die Beschäftigungen gegenüber allen Personen gemäss § 1.
 2
-Die Entschädigungen des Kantons an die Gemeinden richten sich in Abweichung von § 34 des Sozialhilfegesetzes nach § 18 Absatz 3 Buchstaben a und
-abis.
+Die Entschädigungen des Kantons an die Gemeinden richten sich in Abweichung von § 34 des Sozialhilfegesetzes nach § 18 Abs. 3 Bst. a und abis.
 § 4a *
 Assessmentcenter
 1
@@ -123,10 +123,10 @@ Die Verfügungskompetenz ist nicht übertragbar.
 § 7
 Anrechnung von Einkünften und Vermögen
 1
-Zur Festlegung der Unterstützung von Personen gemäss § 1 werden alle Einkünfte sowie alle Vermögen angerechnet. Vorbehalten bleibt Absatz 2.
+Zur Festlegung der Unterstützung von Personen gemäss § 1 werden alle Einkünfte sowie alle Vermögen angerechnet. Vorbehalten bleibt Abs. 2.
 2
-Bei Personen gemäss § 1 Buchstaben a, b und c werden Erwerbseinkünfte
-von CHF 400 pro Person und Monat oder von CHF 700 pro Haushalt und Monat anteilsmässig nicht angerechnet (freie Einkünfte). Der Anteil richtet sich
+Bei Personen gemäss § 1 Bst. a, b und c werden Erwerbseinkünfte von
+CHF 400.– pro Person und Monat oder von CHF 700.– pro Haushalt und Monat anteilsmässig nicht angerechnet (freie Einkünfte). Der Anteil richtet sich
 nach dem Beschäftigungsgrad.
 3
 Gefälligkeitszuwendungen bei der Teilnahme an einem Förderungprogramm
@@ -135,31 +135,31 @@ angerechnet. *
 § 8
 Mass des Grundbedarfs in einer Individualunterkunft *
 1
-Die Unterstützungen an bedürftige Personen gemäss § 1 Buchstaben a, b
-und c in Individualunterkünften betragen pro Haushalt und Monat bei *
+Die Unterstützungen an bedürftige Personen gemäss § 1 Bst. a, b und c in
+Individualunterkünften betragen pro Haushalt und Monat bei: *
 a.
-1 Person: CHF 589;
+1 Person CHF 589.–;
 b.
-2 Personen: CHF 961;
+2 Personen CHF 961.–;
 c.
-3 Personen: CHF 1'364;
+3 Personen CHF 1'364.–;
 d.
-4 Personen: CHF 1'733;
+4 Personen CHF 1'733.–;
 e.
-5 Personen: CHF 2'060;
+5 Personen CHF 2'060.–;
 f.
-6 Personen: CHF 2'322;
+6 Personen CHF 2'322.–;
 g.
-7 Personen: CHF 2'512;
+7 Personen CHF 2'512.–;
 h.
-8 Personen: CHF 2'676;
+8 Personen CHF 2'676.–;
 i.
-9 Personen: CHF 2'846;
+9 Personen CHF 2'846.–;
 k.
-10 Personen: CHF 2'949;
+10 Personen CHF 2'949.–;
 l.
-11 Personen: CHF 3'144;
-m. 12 Personen: CHF 3'357.
+11 Personen CHF 3'144.–;
+m. 12 Personen CHF 3'357.–.
 2
 Sie decken pauschal alle Aufwendungen ab, so insbesondere für Nahrung,
 Kleidung, persönliche Auslagen, Haushaltsverbrauchsmaterial, Post, Telefon,
@@ -175,16 +175,16 @@ GS 36.0303
 § 9
 Mass des Grundbedarfs in einer Kollektivunterkunft *
 1
-Die Unterstützung an bedürftige Personen gemäss § 1 Buchstaben a, b und c
-in Kollektivunterkünften beträgt pro Person und Monat CHF 412, jedoch höchstens die Beträge gemäss § 8 Absatz 1. *
+Die Unterstützung an bedürftige Personen gemäss § 1 Bst. a, b und c in
+Kollektivunterkünften beträgt pro Person und Monat CHF 412.–, jedoch höchstens die Beträge gemäss § 8 Abs. 1. *
 2
 Sie deckt pauschal alle Aufwendungen ab, so insbesondere für Nahrung,
 Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
 § 10
 Mass des Grundbedarfs für Personen gemäss § 1 Bst. d und e *
 1
-Die Unterstützung an bedürftige Personen gemäss § 1 Buchstaben d und e
-beträgt pro Person und Tag CHF 8.
+Die Unterstützung an bedürftige Personen gemäss § 1 Bst. d und e beträgt
+pro Person und Tag CHF 8.–.
 2
 Sie deckt pauschal alle Aufwendungen für den Lebensunterhalt ab und ist
 nach Möglichkeit in Form von Sachleistungen abzugeben.
@@ -194,8 +194,7 @@ Sie wird nur auf Verlangen hin abgegeben.
 1
 Bei Personen in einer Pflegefamilie, in einem Heim, in einer Klinik oder in einer ähnlichen Einrichtung richtet sich das Mass der Unterstützung an die Aufwendungen für den Grundbedarf nach den aktuellen Bedürfnissen.
 2
-Das Mass der Unterstützung beträgt monatlich höchstens CHF 200 für Personen gemäss § 1 Bst. a, b und c und monatlich höchstens CHF 80 für Personen
-gemäss § 1 Bst. d und e.
+Das Mass der Unterstützung beträgt monatlich höchstens CHF 200.– für Personen gemäss § 1 Bst. a, b und c und monatlich höchstens CHF 80.– für Personen gemäss § 1 Bst. d und e.
 3
 Das Mass der Unterstützung deckt pauschal alle Aufwendungen ab, so insbesondere für Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
 § 11 *
@@ -208,10 +207,11 @@ Aufwendungen für medizinische Behandlung und Pflege
 1
 Der Kanton gewährt in Ausnahmefällen bedürftigen Personen gemäss § 1
 Unterstützungen an die Aufwendungen für absolut unerlässliche medizinische
-Behandlung und Pflege, die durch die obligatorische Kranken- und Unfallversicherung nicht gedeckt sind. Vorbehalten bleibt Absatz 2.
+Behandlung und Pflege, die durch die obligatorische Kranken- und Unfallversicherung nicht gedeckt sind. Vorbehalten bleibt Abs. 2.
 2
-Bei bedürftigen Personen gemäss § 1 Buchstabe b, die länger als 7 Jahre
-seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss Absatz 1.
+Bei bedürftigen Personen gemäss § 1 Bst. b, die länger als 7 Jahre seit der
+Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss
+Abs. 1.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -235,7 +235,9 @@ Zahnbehandlungen, Kostenvoranschlag
 1
 Die Gemeinden gewähren bedürftigen Personen gemäss § 1 Unterstützungen an die Aufwendungen für schmerzstillende Zahnbehandlungen.
 2
-Sie gewähren bedürftigen Personen gemäss § 1 Buchstabe b Unterstützungen für einfache, wirtschaftliche und zweckmässige Zahnsanierungen im Rahmen des Sozialversicherungstarifs.
+Sie gewähren bedürftigen Personen gemäss § 1 Bst. b Unterstützungen für
+einfache, wirtschaftliche und zweckmässige Zahnsanierungen im Rahmen des
+Sozialversicherungstarifs.
 3
 Die gesuchstellende Person hat vor Durchführung einer Behandlung einen
 Kostenvoranschlag einzureichen. Ausgenommen sind die Fälle notfallmässig
@@ -245,10 +247,11 @@ Verfahren bei Zahnbehandlungen *
 1
 Gesuche um Unterstützung gemäss § 14 sind der Sozialhilfebehörde einzureichen.
 2
-Die Sozialhilfebehörde entscheidet über die Gesuche bis CHF 300 direkt. Höhere Gesuche leitet sie an das Amt weiter.
+Die Sozialhilfebehörde entscheidet über die Gesuche bis CHF 300.– direkt.
+Höhere Gesuche leitet sie an das Amt weiter.
 3
-Das Amt unterbreitet die Gesuche der zuständigen zahnärztlichen Person gemäss § 14 Absatz 3 der Sozialhilfeverordnung1). Die zahnärztliche Person erstattet dem Amt Bericht nach Massgabe des Vertrags gemäss § 14 Absatz 3
-der Sozialhilfeverordnung. *
+Das Amt unterbreitet die Gesuche der zuständigen zahnärztlichen Person gemäss § 14 Abs. 3 der Sozialhilfeverordnung1). Die zahnärztliche Person erstattet dem Amt Bericht nach Massgabe des Vertrags gemäss § 14 Abs. 3 der
+Sozialhilfeverordnung. *
 4
 Das Amt kann von der gesuchstellenden Person eine Überprüfung durch den
 Vertrauenszahnarzt seiner Wahl verlangen. Die Kosten der Überprüfung trägt
@@ -258,7 +261,7 @@ Das Amt leitet den Bericht der zahnärztlichen Person sowie gegebenenfalls
 des Vertrauenszahnarztes an die Sozialhilfebehörde zum Entscheid über das
 Gesuch weiter. *
 
-1) SGS 850.11, GS 34.262
+1) SGS 850.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -285,26 +288,26 @@ Krankenversicherung der unterstützten oder gesuchstellenden Person übernommen 
 § 18
 Art und Höhe
 1
-Der Kanton entschädigt die Gemeinden für die Kosten für die Betreuung, Unterbringung, Unterstützung und Verwaltung *
-a. * der bedürftigen Personen gemäss § 1 Buchstaben a, b und c pauschal
-mit CHF 37.50 pro Person und Tag,
+Der Kanton entschädigt die Gemeinden für die Kosten für die Betreuung, Unterbringung, Unterstützung und Verwaltung: *
+a. * der bedürftigen Personen gemäss § 1 Bst. a, b und c pauschal mit
+CHF 37.50 pro Person und Tag,
 *
 b.
-der bedürftigen Personen gemäss § 1 Buchstaben d und e pauschal mit
-CHF 26 pro Person und Tag.
+der bedürftigen Personen gemäss § 1 Bst. d und e pauschal mit
+CHF 26.– pro Person und Tag.
 1 bis
 Er entschädigt die Gemeinden für die Kosten der obligatorischen Krankenund Unfallversicherung der bedürftigen Personen gemäss § 1 *
 a. * für die Prämien pauschal in der Höhe von 90 % der regionalen Durchschnittsprämie für Erwachsene, junge Erwachsene und Kinder pro Person und Tag gemäss dem Eidgenössischen Departement des Innern;
 b.
-für die Franchisen und Selbstbehalte pauschal nach Massgabe von Artikel 103 Absätze 1 bzw. 2 der Verordnung vom 27. Juni 1995 2) über die
-Krankenversicherung (KVV) für die Altersguppe pro Person und Tag.
+für die Franchisen und Selbstbehalte pauschal nach Massgabe von
+Art. 103 Abs. 1 bzw. 2 der Verordnung vom 27. Juni 19952) über die Krankenversicherung (KVV) für die Altersguppe pro Person und Tag.
 2
-Von den Beträgen gemäss Absatz 1 werden die an die Unterstützung angerechneten Einkünfte abgezogen.
+Von den Beträgen gemäss Abs. 1 werden die an die Unterstützung angerechneten Einkünfte abgezogen.
 3
-Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen entstanden sind
+Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen entstanden sind:
 a. * durch die Förderungsprogramme und Beschäftigungen, in der doppelten
-Höhe gemäss § 25b Absatz 2 Buchstaben a bzw. b der Sozialhilfeverordnung;
-1) GS 34.0262, SGS 850.11
+Höhe gemäss § 25b Abs. 2 Bst. a bzw. b der Sozialhilfeverordnung;
+1) SGS 850.11
 2) SR 832.102
 
 * Änderungstabellen am Schluss des Erlasses
@@ -318,14 +321,18 @@ GS 36.0303
 abis. * durch die Anreizbeiträge;
 b.
 durch die Unterstützungen an die Aufwendungen für Zahnbehandlungen
-gemäss § 14 Absätze 1 und 2;
+gemäss § 14 Abs. 1 und 2;
 c.
-durch die Überprüfung von Arztzeugnissen gemäss § 17 Absatz 2;
+durch die Überprüfung von Arztzeugnissen gemäss § 17 Abs. 2;
 d.
 im Zusammenhang mit der Ausreise von Personen gemäss § 1.
 4
 Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise. Die
-Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton einzureichen. Widrigenfalls verwirkt der Anspruch. *
+Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton inklusiv
+aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen gelten
+die Verfügungen und die Rechnungsbelege der Leistungserbringenden. Zu
+vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende
+Quartal fällt. Bei nicht fristgemässer Einreichung verwirkt der Anspruch. *
 5
 Die Entschädiung gemäss Abs. 3 Bst. a und abis erfolgt unter Vorbehalt einer
 möglichen Rückerstattungspflicht gegenüber dem Bund. *
@@ -334,31 +341,24 @@ Dauer
 1
 Der Kanton richtet die Entschädigungen wie folgt aus:
 a.
-für Personen gemäss § 1 Buchstabe a längstens bis zum Tag der Wegweisung,
-b. * für Personen gemäss § 1 Buchstabe b diejenigen gemäss § 18 Absatz 1 Buchstabe a, Absatz 1bis sowie Absatz 3 Buchstaben b und c
-längstens während 7 Jahren seit Einreise in die Schweiz,
+für Personen gemäss § 1 Bst. a längstens bis zum Tag der Wegweisung,
+*
+b.
+für Personen gemäss § 1 Bst. b diejenigen gemäss § 18 Abs. 1 Bst. a,
+Abs. 1bis sowie Abs. 3 Bst. b und c längstens während 7 Jahren seit Einreise in die Schweiz,
 c.
-für Personen gemäss § 1 Buchstabe b diejenige gemäss § 4 Absatz 2
-längstens bis zur Erteilung einer kantonalen Aufenthaltsbewilligung,
+für Personen gemäss § 1 Bst. b diejenige gemäss § 4 Abs. 2 längstens
+bis zur Erteilung einer kantonalen Aufenthaltsbewilligung,
 d.
-für Personen gemäss § 1 Buchstabe c längstens bis zur Erteilung einer
-kantonalen Aufenthaltsbewilligung und danach die Hälfte längstens bis
-zur Erteilung einer Niederlassungsbewilligung,
+für Personen gemäss § 1 Bst. c längstens bis zur Erteilung einer kantonalen Aufenthaltsbewilligung und danach die Hälfte längstens bis zur Erteilung einer Niederlassungsbewilligung,
 e.
-für Personen gemäss § 1 Buchstaben d und e für die Dauer der erfolgten
-Unterstützung.
+für Personen gemäss § 1 Bst. d und e für die Dauer der erfolgten Unterstützung.
 
 4 Übergangs- und Schlussbestimmungen *
 § 19a * Übergangsbestimmung der Änderung vom 11. Dezember 2018
 1
 Die Gemeinden können dem Kanton noch nicht eingereichte Abrechnungen
 für die Perioden vor Inkraftsetzung der Verordnungsänderung vom 11. Dezember 2018 gestützt auf § 18 bis zum 30. Juni 2019 einreichen, widrigenfalls verwirkt der Anspruch.
-§ 20
-Änderung der Sozialhilfeverordnung
-1
-Die Sozialhilfeverordnung (SHV) vom 25. September 2001 1) wird wie folgt geändert: ...2)
-1) SGS 850.11, GS 34.262
-2) GS 36.308
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -368,6 +368,10 @@ GS 36.0303
 
 850.19
 
+§ 20
+Änderung der Sozialhilfeverordnung
+1
+Die Sozialhilfeverordnung (SHV) vom 25. September 2001 1) wird wie folgt geändert: ...2)
 § 21
 Aufhebung bisherigen Rechts
 1
@@ -377,6 +381,8 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
+1) SGS 850.11
+2) GS 36.308
 3) GS 34.49, SGS 850.19
 
 * Änderungstabellen am Schluss des Erlasses
@@ -758,6 +764,16 @@ eingefügt
 
 GS 2018.080
 
+17.11.2020
+
+01.01.2021
+
+§ 18 Abs. 4
+
+geändert
+
+GS 2020.090
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0303
@@ -1096,6 +1112,16 @@ GS 38.290
 eingefügt
 
 GS 2018.080
+
+§ 18 Abs. 4
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.090
 
 § 18 Abs. 5
 
