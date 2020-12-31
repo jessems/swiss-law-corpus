@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "212.478.42"
 title: "Verordnung über die Katasterschätzung"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/77561/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15565"
 format: "pdf"
 ---
 
 212.478.42
 Verordnung über die Katasterschätzung
-Vom 1. September 1953 (Stand 1. Januar 1993)
+Vom 1. September 1953 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Solothurn
 in Vollziehung von § 312 des Gesetzes betreffend die Einführung des
@@ -27,12 +27,12 @@ I. Umfang
 1
 Die im Kanton Solothurn aufgrund der Verordnungen über die Katasterschätzungen vom 27. August 1940 und 16. Mai 1944 durchgeführte Katasterschätzung ist nach den gleichen Grundsätzen weiterzuführen.
 2
-Die für die Schätzung errichteten Katasterplankopien mit den eingezeichneten Zonengrenzen (Katasterschätzungspläne), die Journale und die Gebäudeverbale bilden Hilfsmittel zur Weiterführung der Katasterschätzung.
+Die für die Schätzung errichteten Katasterplankopien mit den eingezeichneten Zonengrenzen (Katasterschätzungspläne), die Journale und die
+Gebäudeverbale bilden Hilfsmittel zur Weiterführung der Katasterschätzung.
 3
 Die Schätzung hat sich auch auf die steuerfreien Liegenschaften, Gebäude und Anlagen zu erstrecken.
 § 2
 II. Neuschätzung des Bodens und der Gebäude
-1
 Die Landschätzung ist durch die Organe der Katasterschätzung neu festzulegen, wenn auf einem Grundstück ein neues Gebäude erstellt worden
 ist oder wenn ein überbautes Grundstück geteilt wird.
 2
@@ -42,6 +42,8 @@ Bodenverbesserungsgebiet, nach Abschluss dieser Arbeiten, neu festzulegen.
 Neue Gebäude sowie Wertvermehrungen und Wertverminderungen an
 bestehenden Gebäuden sind nach den in dieser Verordnung aufgestellten
 Bestimmungen zu schätzen.
+1
+
 1)
 
 2)
@@ -59,13 +61,13 @@ GS 79, 125
 212.478.42
 § 3
 III. Revision der Schätzung
-1
 Das gesamte Schätzungswerk wird mindestens alle 20 Jahre nach Massgabe der Gesetzgebung überprüft.
 2
 Voraussetzungen und Verfahren für die Gesamtrevision der Schätzungen
 werden durch eine besondere Verordnung geregelt.
 3
 Die Revision einzelner Schätzungen kann vom Eigentümer jederzeit verlangt werden. Die Organe der Katasterschätzung können überholte Schätzungen jederzeit von sich aus abändern.
+1
 
 2. Aufsicht
 § 4
@@ -75,7 +77,6 @@ Die Katasterschätzung untersteht der Aufsicht des Regierungsrates, der
 sie durch das Finanz-Departement ausübt.1)
 § 5
 II. Finanz-Departement
-1
 Das Finanz-Departement sorgt für eine gleichmässige Anwendung der
 Schätzungsvorschriften und für eine ausgeglichene Bewertung der Liegenschaften im ganzen Kanton.
 2
@@ -88,18 +89,22 @@ Es stellt die erforderlichen Formulare auf.
 …*
 6
 Das Finanz-Departement kann beim Regierungsrat gegen Schätzungsorgane, die ihre Pflichten vorsätzlich oder fahrlässig verletzen, Disziplinarmassnahmen im Sinne des Gesetzes über das Staatspersonal2) beantragen.
+1
+
 § 6
 III. Sekretär der Katasterschätzung
-1
 Der Sekretär der Katasterschätzung hat insbesondere folgende Obliegenheiten:3)
 a)
 Er ist verantwortlich für die Erledigung der administrativen Arbeiten. Er veranlasst die notwendig werdenden neuen Landschätzungen und organisiert in Verbindung mit der Solothurnischen Gebäudeversicherung die Weiterführung der Gebäudekatasterschätzung
-(§ 2). Er sorgt für Bekanntgabe der Schätzungen sowie für die Erledigung der eingereichten Einsprachen und Rekurse. Er kann zur Vorbereitung der Geschäfte der Rekursschätzungskommission und zur
-Führung des Protokolls dieser Kommission beigezogen werden.
+(§ 2). Er sorgt für Bekanntgabe der Schätzungen sowie für die Erledigung der eingereichten Einsprachen und Rekurse. Er kann zur
+Vorbereitung der Geschäfte der Rekursschätzungskommission und
+zur Führung des Protokolls dieser Kommission beigezogen werden.
 b)
 Er sorgt für eine geordnete Weiterführung der Katasterschätzung.
 c)
 Er bereitet die einzelnen Formulare vor.
+
+1
 
 1)
 2)
@@ -158,8 +163,9 @@ und das Land in der Verkehrswertzone zu schätzen.
 Sie können für die Schätzung von landwirtschaftlichen Liegenschaften
 landwirtschaftliche Schätzer beiziehen. Für grössere landwirtschaftliche
 Neubauten oder wertvollere Umbauten ist die Mitwirkung eines solchen
-Schätzers erforderlich. Für die Schätzung von nichtlandwirtschaftlichen Liegenschaften, die besondere Fachkenntnisse voraussetzen, insbesondere industrielle Liegenschaften sowie Gebäude und Anlagen, können Fachleute
-beigezogen werden.
+Schätzers erforderlich. Für die Schätzung von nichtlandwirtschaftlichen
+Liegenschaften, die besondere Fachkenntnisse voraussetzen, insbesondere
+industrielle Liegenschaften sowie Gebäude und Anlagen, können Fachleute beigezogen werden.
 6
 Eine Neuschätzung des Waldes hat durch das kantonale Oberforstamt zu
 erfolgen. Dieses Amt ist zur Schätzung des privaten wie auch des im öffentlichen Eigentum stehenden Waldes zuständig.
@@ -186,7 +192,6 @@ Sie ist zuständig, wenn einzelne Gemeinden ganz oder teilweise neu geschätzt w
 In diesen Fällen obliegt ihr die Neuschätzung des landwirtschaftlich genutzten Bodens und der landwirtschaftlichen Gebäude.
 § 10
 2. Funktionen
-1
 Die landwirtschaftliche Schätzungskommission erhebt für die ganz oder
 teilweise neu einzuschätzenden Gemeindegebiete das neue Gemeindemittel für die Schätzung des landwirtschaftlich genutzten Bodens und stellt
 fest, welche Fluren diesem Gemeindemittel entsprechen.
@@ -201,6 +206,8 @@ Sie besorgt im Einvernehmen mit der zuständigen Schätzungskommission
 Sie ermittelt aufgrund des von ihr erhobenen Gemeindemittels für jede
 Flur der Ertrags- und Mittelwertzone die Mittelwerte je Quadratmeter und
 besorgt anschliessend die Detailschätzungen in diesen Zonen.
+1
+
 § 11
 
 IV Rekursschätzungskommissionen
@@ -217,10 +224,11 @@ Jede dieser Kommissionen besteht aus 3 Mitgliedern und 2 Ersatzmännern, die vom
 Die Rekursschätzungskommissionen entscheiden endgültig. Sie sind berechtigt, Sachverständige beizuziehen.
 § 12
 2. Für nichtlandwirtschaftliche Liegenschaften
-1
 Als Rekursschätzungskommission für Rekurse gegen die Schätzung des
 Bodens in der Verkehrswertzone und aller Gebäude mit nichtlandwirtschaftlichem Charakter wird die nach Gesetz für die Gebäudeversicherung
-und die Feuerpolizei vom 7. September 1947 1) bestellte Rekursschätzungskommission bezeichnet.
+und die Feuerpolizei vom 7. September 19471) bestellte Rekursschätzungskommission bezeichnet.
+
+1
 
 1)
 
@@ -242,8 +250,8 @@ zu bilden.
 § 14
 I. Grundsatz
 1
-Wird ein nichtüberbautes Grundstück geteilt, so ist die im Grundbuch eingetragene Katasterschätzung durch den Grundbuchverwalter im Verhältnis
-zur abgetrennten Fläche auf die Teilstücke zu übertragen.
+Wird ein nichtüberbautes Grundstück geteilt, so ist die im Grundbuch
+eingetragene Katasterschätzung durch den Grundbuchverwalter im Verhältnis zur abgetrennten Fläche auf die Teilstücke zu übertragen.
 2
 Wenn nichtüberbaute Grundstücke vereinigt oder wenn nur überbaute
 Grundstücke zusammen vereinigt werden, sind die Landschätzungen der
@@ -264,7 +272,6 @@ wenn es sich um eine landwirtschaftliche Neubaute handelt und wenn
 demzufolge der Boden nicht in eine andere Zone eingeteilt werden muss.
 § 16
 2. Planskizze
-1
 Sobald die Überbauung eines Grundstückes bekannt wird, hat der Sekretär der Katasterschätzung beim zuständigen Grundbuchamt eine Planskizze über die zu überbauende Liegenschaft zu beschaffen.
 2
 Auf dieser Skizze, die nicht massstabgetreu sein muss, sind aufzuführen:
@@ -272,6 +279,7 @@ Plannummer, Grundbuchnummer, allfällige frühere Grundbuchnummern,
 Inhalt des Grundstückes und Grundstückeigentümer.
 3
 Die vorgenommene Landschätzung ist durch den Sekretär der Katasterschätzung im Katasterschätzungsplan anhand dieser Skizze nachzutragen.
+1
 
 5
 
@@ -289,21 +297,20 @@ müsse.
 2
 Der Grundbuchverwalter muss für die grundbuchliche Behandlung der
 Grundstückteilung und der Vereinigung die Neuschätzung nicht abwarten.
-Er überträgt im Falle der Grundstückteilung die im Grundbuch eingeschriebene Katasterschätzung im Verhältnis zur abgetrennten Fläche auf die
-Teilstücke. Im Falle der Vereinigung sind die Schätzungen der einzelnen
-Grundstücke im Total auf das zu vereinigende Grundstück zu übertragen.
-Die neue Schätzung ist nach Eingang der Meldung bei den betreffenden
-Grundstücken nachzutragen.
+Er überträgt im Falle der Grundstückteilung die im Grundbuch eingeschriebene Katasterschätzung im Verhältnis zur abgetrennten Fläche auf
+die Teilstücke. Im Falle der Vereinigung sind die Schätzungen der einzelnen Grundstücke im Total auf das zu vereinigende Grundstück zu übertragen. Die neue Schätzung ist nach Eingang der Meldung bei den betreffenden Grundstücken nachzutragen.
 § 18
 2. Schätzungsauftrag
-1
 Die Neuschätzung ist in jedem Falle durch das Grundbuchamt beim Sekretariat der Katasterschätzung durch Übersenden einer Planskizze oder
 durch vorübergehende Überlassung des Mutationsplanes zu veranlassen.
 2
-Gleichzeitig sind bekanntzugeben: Plannummer, Grundbuchnummer, allfällige frühere Grundbuchnummern, Inhalt und Eigentümer des Restgrundstückes sowie der abgetrennten Parzellen.
+Gleichzeitig sind bekanntzugeben: Plannummer, Grundbuchnummer,
+allfällige frühere Grundbuchnummern, Inhalt und Eigentümer des Restgrundstückes sowie der abgetrennten Parzellen.
 3
 Die durch die Grundbuchämter zu meldenden Mutationen sind durch den
 Sekretär der Katasterschätzung auf dem Katasterschätzungsplan einzureichen. Die Einzeichnung muss nicht massstabgetreu sein.
+1
+
 § 19
 
 IV Neuschätzung nach durchgeführten Bodenverbesserungen
@@ -335,16 +342,16 @@ Der landwirtschaftliche Ertragswert ist gegeben durch die Durchschnittszahl aus 
 Eignung im Mittel einer längeren Zeitperiode liefert.
 § 21
 b) Flurmittelzahlen
-1
 Die landwirtschaftliche Schätzungskommission legt aufgrund des von ihr
 erhobenen Gemeindemittels den Schätzungswert je Quadratmeter für jede
 einzelne Flur (Flurmittelzahl) fest.
 2
 Die Flurmittelzahlen werden vom Sekretär der Katasterschätzung in die
 Katasterschätzungspläne eingetragen.
+1
+
 § 22
 c) Detailschätzung
-1
 Nach der Festlegung der Flurmittelzahlen nimmt die landwirtschaftliche
 Schätzungskommission die Detailschätzung vor. Sie legt dabei für diejenigen Grundstücke, die aufgrund besonderer wertvermehrender oder wertvermindernder Eigenschaften nicht dem Durchschnitt der Flur entsprechen,
 den Schätzungswert je Quadratmeter neu fest oder berücksichtigt die besonderen Faktoren durch pauschale Zuschläge oder Abzüge.
@@ -354,17 +361,20 @@ Alle Abweichungen von der Flurmittelzahl sind im Protokoll zu begründen.
 Aufgrund der nach Absatz 1 festgelegten Mittelzahlen rechnet der Sekretär der Katasterschätzung die Schätzung der einzelnen Grundstücke aus.
 Die in Franken errechneten Werte sind dabei auf eine durch 10 teilbare
 Zahl auf- oder abzurunden.
+1
+
 § 23
 3. Mittelwertzone
-1
-Die Mittelwertzone wird ebenfalls aufgrund des Ertragswertes eingeschätzt; jedoch ist der Verkehrswert angemessen durch Zuschläge zum Ertragswert zu berücksichtigen. Für rein landwirtschaftliche Grundstücke
+Die Mittelwertzone wird ebenfalls aufgrund des Ertragswertes eingeschätzt; jedoch ist der Verkehrswert angemessen durch Zuschläge zum
+Ertragswert zu berücksichtigen. Für rein landwirtschaftliche Grundstücke
 dürfen die Zuschläge höchstens 50% betragen.*
 2
 Das Verfahren entspricht demjenigen für die Ertragswertzone. Flurmittelzahlen und Detailschätzung werden gleichzeitig für die Ertragswert- und
 Mittelwertzone erhoben.
+1
+
 § 24
 4. Verkehrswertzone
-1
 Die Grundstücke in der Verkehrswertzone werden nach dem Verkehrswert geschätzt.
 2
 Als Richtlinien für die Bestimmung des Verkehrswertes gelten die in der
@@ -372,6 +382,8 @@ betreffenden Gegend in den Jahren 1920-1940 bezahlten normalen Handänderungspre
 3
 Ausserdem sind besondere wertvermehrende oder wertvermindernde
 Verhältnisse zu berücksichtigen.
+1
+
 § 25
 
 5. Gemeinsame Bestimmungen
@@ -408,25 +420,28 @@ Die von einem Gebäude bedeckte Fläche ist in der Gebäudeschätzung
 nicht eingeschlossen.
 § 28
 II. Landwirtschaftliche Gebäude
-1
 Landwirtschaftliche Gebäude werden mit Einschluss der für den Betrieb
 erforderlichen Wohnräume zum Ertragswert geschätzt. Der Ertragswert
 der Gebäude wird festgestellt, indem der Gebäudeanteil auf der Grundlage der Ertragswertschätzung des gesamten Betriebes ausgeschieden wird.
 2
-Für den Betrieb nicht erforderliche Wohnräume sind nach den Vorschriften über die Schätzung der Wohngebäude besonders zu schätzen und dem
-Ertragswert zuzuschlagen.
+…*
 3
 Bei Gebäuden, die hinsichtlich ihres Zustandes, ihrer Bauart oder ihrer
 Einrichtung den Durchschnitt über- oder unterschreiten, ist der Zustandswert durch angemessene Zuschläge oder Abzüge zu berücksichtigen.
 4
-Bei Kleinbetrieben, das heisst bei solchen Betrieben, die nicht wenigstens
-3 ha Land bewirtschaften, erfolgt die Schätzung der Gebäude nach den
-Vorschriften über die Schätzung der Wohnhäuser.
+Bei Betrieben, welche kein landwirtschaftliches Gewerbe im Sinne des
+bäuerlichen Bodenrechts sind, erfolgt die Schätzung der Wohngebäude
+nach den Vorschriften über die Schätzung der Wohnhäuser. Die in der
+Landwirtschaftszone liegenden Ökonomiegebäude werden nach dem
+landwirtschaftlichen Ertragswert bewertet.*
+1
+
 § 29
 III. Wohngebäude
-1
 Für Wohnhäuser (Miethäuser, Einfamilienhäuser, Villen) und für gewerbliche Gebäude, die vorwiegend Wohnzwecken dienen, entspricht die
 Schätzung der halben Summe aus Zustandswert und Ertragswert.
+
+1
 
 1)
 2)
@@ -445,7 +460,6 @@ Ertrag abwerfen (Kirchen, Schulhäuser, öffentliche Verwaltungsgebäude
 usw.), werden nach dem Zustandswert geschätzt.
 § 31
 V. Gewerbliche Gebäude
-1
 Gewerbliche Gebäude, die nicht unter §§ 28, 29 oder 30 fallen, werden
 nach dem Zustandswert geschätzt. Jedoch sind die Faktoren, die einen
 über den Zustandswert hinausgehenden Ertragswert bedingen, wie Betriebseinrichtung und Organisation, günstige Verkehrslage, objektiv günstiger Geschäftsgang undsoweiter, in einem angemessenen Zuschlag zum
@@ -455,6 +469,7 @@ Erscheint der Zustandswert im Hinblick auf diese Faktoren als übersetzt,
 so ist ein angemessener Abzug vorzunehmen.
 3
 Zuschlag und Abzug dürfen nicht mehr als 20% des Zustandswertes ausmachen.
+1
 
 5. Rekursverfahren
 § 32
@@ -465,14 +480,15 @@ Regel gleichzeitig mit den nach dem Gesetz über die Gebäudeversicherung
 und Feuerpolizei vom 7. September 19471) festgestellten Versicherungssummen den Eigentümern schriftlich anzuzeigen.
 § 33
 II. Rekurs
-1
 Die Eigentümer sind berechtigt, innert 102) Tagen nach Erhalt der Anzeige
 beim Finanz-Departement oder, wenn gleichzeitig ein Rekurs gegen die
-Gebäudeversicherung erfolgt, bei der Verwaltung der Solothurnischen Gebäudeversicherung Rekurs zu erheben. Der Rekurs ist schriftlich einzureichen und zu begründen.
+Gebäudeversicherung erfolgt, bei der Verwaltung der Solothurnischen
+Gebäudeversicherung Rekurs zu erheben. Der Rekurs ist schriftlich einzureichen und zu begründen.
 2
 Gegen den Entscheid der Rekursschätzungskommission und jenen der
 Verwaltung der Solothurnischen Gebäudeversicherung besteht das Recht
 zur Beschwerde beim Kantonalen Verwaltungsgericht.3)
+1
 
 6. Rechtskraft der Schätzungen
 § 34
@@ -497,13 +513,14 @@ Fassung in Angleichung an § 49 GO.
 212.478.42
 § 35
 II. Mitteilung
-1
 Die rechtskräftigen Schätzungen sind den zuständigen Grundbuchämtern
 mitzuteilen.
 2
-Bei Neuschätzung nach §§ 27 ff. sind die rechtskräftigen Schätzungen ferner d er Gemeinde und der Steuerkommission bekanntzugeben.
+Bei Neuschätzung nach §§ 27 ff. sind die rechtskräftigen Schätzungen
+ferner d er Gemeinde und der Steuerkommission bekanntzugeben.
 3
 Im Grundbuch sind sie nach den Weisungen des Regierungsrates einzuschreiben.
+1
 
 7. Kosten
 § 36
@@ -513,12 +530,14 @@ Die Kosten der Katasterschätzung werden vom Staate getragen. Zulasten
 der Gemeinden gehen lediglich die Kosten der von ihnen zu leistenden
 Vorarbeiten und für die Besoldung der von den Schätzungsorganen beigezogenen Gemeindevertreter und Gehilfen.
 2
-Den Grundeigentümern werden, unter Vorbehalt der nachfolgenden Bestimmungen, keine Kosten auferlegt.
+Den Grundeigentümern werden, unter Vorbehalt der nachfolgenden
+Bestimmungen, keine Kosten auferlegt.
 § 37
 II. Schätzungsorgane
-1
 Der Regierungsrat setzt in besonderen Beschlüssen die Entschädigungen
 der Schätzungsorgane fest.
+1
+
 § 38
 III. Rekurse
 1
@@ -530,14 +549,17 @@ oder teilweise zu überbinden.
 Die Kosten der Rekurse werden nach prozessualen Grundsätzen auferlegt.
 § 39
 IV. Organisation
-1
 Der Zahlungsverkehr und die Kontrolle des Rechnungswesens erfolgen
 durch die Kantonale Finanzverwaltung.
+
+1
+
 § 40
 V. Rechtsöffnungstitel
-1
 Die Kostenentscheide der Schätzungsorgane sind Rechtsöffnungstitel im
 Sinne von Artikel 81 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 18891).
+
+1
 
 8. Übergangs- und Schlussbestimmungen
 § 41
@@ -554,11 +576,11 @@ SR 281.1.
 212.478.42
 Soweit die bisher erlassenen Schätzungsreglemente mit dieser Verordnung nicht im Widerspruch stehen, bleiben sie weiterhin in Kraft.
 3
-In Gemeinden, in welchen die Katasterschätzung infolge hängiger Bodenverbesserungen noch nicht endgültig durchgeführt werden konnte, ist das
-Verfahren nach der Verordnung vom 16. Mai 19441) zu beendigen.
+In Gemeinden, in welchen die Katasterschätzung infolge hängiger Bodenverbesserungen noch nicht endgültig durchgeführt werden konnte, ist
+das Verfahren nach der Verordnung vom 16. Mai 19441) zu beendigen.
 4
 Für diese Fälle gelten die alte Grundbuchschätzung und die Gebäudeversicherung weiterhin als Steuergrundlage. 5 Unter diesem Vorbehalt wird
-die Verordnung über die Katasterschätzung vom 16. Mai 1944 2) aufgehoben.
+die Verordnung über die Katasterschätzung vom 16. Mai 19442) aufgehoben.
 2
 
 Inkrafttreten der Verordnung am 11. September 1953.
@@ -572,47 +594,65 @@ GS 76, 204.
 11
 
 212.478.42
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 25.11.1955
 22.09.1992
+27.10.2020
+27.10.2020
 
 12
 
 Inkrafttreten
 23.11.1955
 01.01.1993
+01.01.2021
+01.01.2021
 
 Element
 § 23 Abs. 1
 § 5 Abs. 5
+§ 28 Abs. 2
+§ 28 Abs. 4
 
 Änderung
 geändert
 aufgehoben
+aufgehoben
+geändert
 
 GS Fundstelle
--
+GS 2020, 65
+GS 2020, 65
 
 212.478.42
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 5 Abs. 5
 § 23 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 4
 
 Beschluss
 22.09.1992
 25.11.1955
+27.10.2020
+27.10.2020
 
 Inkrafttreten
 01.01.1993
 23.11.1955
+01.01.2021
+01.01.2021
 
 Änderung
 aufgehoben
 geändert
+aufgehoben
+geändert
 
 GS Fundstelle
--
+GS 2020, 65
+GS 2020, 65
 
 13
