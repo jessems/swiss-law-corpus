@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.51"
 title: "Taxordnung der Psychiatrieverbunde des Kantons St.Gallen"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/185492/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/219559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17283"
 format: "pdf"
 ---
@@ -13,8 +13,9 @@ Gesetzessammlung des Kantons St.Gallen
 
 320.51
 
-Taxordnung der Psychiatrieverbunde des Kantons St.Gallen
-vom 20. Mai 2016 (Stand 1. Juni 2016)
+Taxordnung
+der Psychiatrieverbunde des Kantons St.Gallen
+vom 20. Mai 2016 (Stand 1. Januar 2021)
 
 Der Verwaltungsrat der Psychiatrieverbunde
 erlässt
@@ -36,8 +37,9 @@ Art. 2
 
 Taxtarif
 
-Der Verwaltungsrat erlässt gestützt auf diesen Erlass einen Taxtarif für die
-Psychiatrieverbunde, der die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthält.
+Der Verwaltungsrat erlässt gestützt auf diesen Erlass Taxtarife für die
+Psychiatrieverbunde und die weiteren Leistungserbringer, der die jeweils gültigen
+betragsmässigen Preise und Abrechnungsregeln enthält.*
 1
 
 Art. 3
@@ -48,24 +50,24 @@ Die Taxen für stationäre Patientinnen und Patienten der Allgemeinen Abteilung,
 für tagesklinische und für ambulante Patientinnen und Patienten, die bei folgenden Versicherern versichert sind, werden durch Vereinbarung geregelt:
 a) Krankenversicherer nach Art. 11 des Bundesgesetzes über die Krankenversicherung vom 18. März 19943;
 b) Unfallversicherer nach Art. 58 und 61 ff. des Bundesgesetzes über die Unfallversicherung vom 20. März 19814;
-c) eidgenössische Militärversicherung nach dem Bundesgesetz über die Militärversicherung vom 19. Juni 19925;
 1
 
 1
 2
 3
 4
-5
 
 sGS 320.5.
 In Vollzug ab 1. Juni 2016.
 SR 832.10.
 SR 832.20.
-SR 833.1.
 
 nGS 2016-061
 
 320.51
+c)
+
+eidgenössische Militärversicherung nach dem Bundesgesetz über die Militärversicherung vom 19. Juni 19925;
 d) eidgenössische Invalidenversicherung nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni 19596.
 Art. 4
 
@@ -108,12 +110,9 @@ a) von mindestens 24 Stunden;
 b) von weniger als 24 Stunden, bei denen während einer Nacht ein Bett belegt
 wird;
 c) bei Überweisung in eine andere stationäre Einrichtung;
-d) bei Todesfällen.
 1
 
-Als tagesklinische Patientin oder tagesklinischer Patient gilt, wer in einer Tagesklinik behandelt wird.
-2
-
+5
 6
 7
 8
@@ -121,6 +120,7 @@ Als tagesklinische Patientin oder tagesklinischer Patient gilt, wer in einer Tag
 
 2
 
+SR 833.1.
 SR 831.20.
 Vgl. Art. 13 des Steuergesetzes, sGS 811.1.
 Vgl. Art. 2 Abs. 2 der Vereinbarung über die Aufnahme von Patienten aus dem Fürstentum
@@ -130,6 +130,10 @@ Vgl. Art. 3der Verordnung über die Kostenermittlung und die Leistungserfassung 
 832.104.
 
 320.51
+d) bei Todesfällen.
+Als tagesklinische Patientin oder tagesklinischer Patient gilt, wer in einer Tagesklinik behandelt wird.
+2
+
 Die übrigen Patientinnen und Patienten gelten als ambulante Patientinnen und
 Patienten.
 3
@@ -181,9 +185,6 @@ anderer Garant aufkommt, bringen beim Eintritt, spätestens aber bis zum fünfte
 Aufenthaltstag, eine Kostengutsprache bei.
 2
 
-Wird die Kostengutsprache nicht rechtzeitig beigebracht oder lehnt der Kostenträger nachträglich eine Übernahme der Kosten ab, wird die Patientin oder der Patient als Selbstzahler betrachtet.
-3
-
 10
 
 SR 281.1.
@@ -191,6 +192,9 @@ SR 281.1.
 3
 
 320.51
+Wird die Kostengutsprache nicht rechtzeitig beigebracht oder lehnt der Kostenträger nachträglich eine Übernahme der Kosten ab, wird die Patientin oder der Patient als Selbstzahler betrachtet.
+3
+
 Die Psychiatrieverbunde teilen dem Krankenversicherer vor Ablauf von 40 Tagen
 Aufenthalt unaufgefordert und begründet mit, ob und wie lange die Spitalbedürftigkeit einer Patientin oder eines Patienten voraussichtlich andauern wird.
 4
@@ -228,8 +232,7 @@ Grundsatz
 Für stationäre Patientinnen und Patienten erheben die Psychiatrieverbunde Tagestaxen und Taxen für besondere Leistungen.
 1
 
-Die Taxen werden nach den im Taxtarif der Psychiatrieverbunde festgesetzten
-Ansätzen erhoben.
+Die Taxen werden nach den in den entsprechenden Taxtarifen der Psychiatrieverbunde festgesetzten Ansätzen erhoben.*
 2
 
 Für Personen im Straf- oder Massnahmenvollzug ohne Wohnsitz im Kanton
@@ -281,11 +284,11 @@ Art. 17
 
 b) Vergütung durch Patientin oder Patient
 
-Der Patientin oder dem Patient werden insbesondere in Rechnung gestellt:
+Der Patientin oder dem Patienten werden insbesondere in Rechnung gestellt:*
 a) Leistungen, die nicht der Leistungspflicht nach dem Bundesgesetz über die
 Krankenversicherung vom 18. März 199412 unterliegen;
-b) Kosten für auf Wunsch der Patientin oder des Patienten bzw. von Angehörigen oder der gesetzlichen Vertretung zugezogene externe Ärztinnen oder
-Ärzte;
+b)* Kosten für auf Wunsch der Patientin oder des Patienten bzw. von Angehörigen oder der gesetzlichen Vertretung zugezogenen externen Ärztinnen oder
+Ärzten;
 c) Anschaffungen, Reparaturen und Reinigung von Kleidern, Wäsche, Schuhen,
 Toilettengegenständen und dergleichen;
 d) Aufwendungen der Psychiatrieverbunde bei Urlaub oder Flucht;
@@ -320,8 +323,7 @@ Für tagesklinische Patientinnen und Patienten erheben die Psychiatrieverbunde
 Tagestaxen.
 1
 
-Die Taxen werden nach den im Taxtarif der Psychiatrieverbunde festgesetzten
-Ansätzen erhoben.
+Die Taxen werden nach den in den entsprechenden Taxtarifen der Psychiatrieverbunde festgesetzten Ansätzen erhoben.*
 2
 
 3. Ambulante Patientinnen und Patienten
@@ -364,27 +366,83 @@ PV Nord: www.psychiatrie-nord.sg.ch; PV Süd: www.psych.ch.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 2, Abs. 1
+Art. 13, Abs. 2
+Art. 17, Abs. 1
+Art. 17, Abs. 1, b)
+Art. 18, Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2016-061
+2020-120
+2020-120
+2020-120
+2020-120
+2020-120
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 20.05.2016
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+
+Vollzugsbeginn
 01.06.2016
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2016-061
+2020-120
+2020-120
+2020-120
+2020-120
+2020-120
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 20.05.2016
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+
+Vollzugsbeginn
 01.06.2016
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2016-061
+Art. 2, Abs. 1
+Art. 13, Abs. 2
+Art. 17, Abs. 1
+Art. 17, Abs. 1, b)
+Art. 18, Abs. 2
 
 7
